@@ -1,4 +1,6 @@
-# PSYCHE · 2.6
+# PSYCHE · 3.0
+
+A #center nézet témára és időkeretre szűrhető ajánlásokat ad. A becslés a fennmaradó tételek arányán alapul. A személyes összevetés az azonos skála korábbi mérését használja. Az idővonal csúszkával vagy a pontokra kattintva bejárható.
 
 Az Összkép (#overview) 13 témában 59 kérdőívet kapcsol össze. Az eredménylapokon a mérésig tartó időszak választható. A riport kizárólag kijelölt mérésekből készül, oldalanként legfeljebb hat skálával. Ellenőrzés a `node analysis-test.mjs` paranccsal.
 

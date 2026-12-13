@@ -19,3 +19,15 @@ export function reportPages(rows,limit=6){
  }
  return pages
 }
+
+export const optionalTests=['phq9','gad7','asrs','audit','des','iief','pedt']
+export function chooseStep({list,C,goals,favorites,started,answered,latest,linked,minutes,allow}){
+  const target=new Set(goals.map(g=>g.id))
+  const choices=list.map(k=>{
+   const time=Math.max(1,Math.ceil(C[k].min*(C[k].count-answered(k))/C[k].count))
+   const rank=started(k)?0:target.has(k)?1:favorites.includes(k)?2:linked===k?3:4
+   return {k,time,rank}
+  }).filter(({k})=>(allow||!optionalTests.includes(k))&&(started(k)||!latest(k))).sort((a,b)=>a.rank-b.rank||a.time-b.time)
+  const pick=choices.find(c=>!minutes||c.time<=minutes)
+  return {choices,pick}
+}

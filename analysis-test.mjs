@@ -19,3 +19,22 @@ for(const t of Object.values(tests)){
  assert.deepEqual(pages.flatMap(p=>p.scales),x.scales)
 }
 console.log('OK: 59 riport, idősorrend, időablak, medián és skálaazonosság')
+
+import {chooseStep,optionalTests} from './analysis.mjs'
+import {catalog as C} from './catalog.mjs'
+import {readFileSync,existsSync} from 'node:fs'
+const args={C,list:Object.keys(C),goals:[],favorites:[],started:()=>false,answered:()=>0,latest:()=>false,minutes:0}
+assert.equal(chooseStep({...args,list:optionalTests}).pick,undefined)
+assert.ok(chooseStep({...args,list:optionalTests,allow:true}).pick)
+assert.equal(chooseStep({...args,goals:[{id:'bf'}],favorites:['who5']}).pick.k,'bf')
+assert.equal(chooseStep({...args,started:k=>k==='ysq',favorites:['who5']}).pick.k,'ysq')
+assert.equal(chooseStep({...args,started:k=>k==='ysq',minutes:5,favorites:['who5']}).pick.k,'who5')
+assert.equal(chooseStep({...args,latest:()=>true}).pick,undefined)
+const assets=JSON.parse(readFileSync('sw.js','utf8').split('const assets=')[1].split(']')[0]+']')
+for(const p of assets)assert.ok(existsSync(p),p)
+for(const k of Object.keys(C)){
+ const pick=chooseStep({...args,list:[k],allow:true}).pick
+ assert.equal(pick.k,k)
+ assert.ok(pick.time>0)
+}
+console.log('OK: ajánlási sorrend, időkeret, szűrők, 59 adatlap és '+assets.length+' offline útvonal')
