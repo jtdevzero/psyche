@@ -175,6 +175,11 @@ for(const [kind,title,desc,path,src] of index8()){
  assert.ok(!body.includes('undefined'),path)
 }
 assert.equal(questions8.size,248)
+import {essays10} from './essays10.mjs'
+assert.equal(new Set(Object.values(essays10)).size,248)
+for(const [kind,,,path] of index8()){
+ if(kind==='Skála')assert.ok(essays10[path.split('/').slice(1).join('.')],path)
+}
 import {chapter9,lessons9,day9} from './studio9.mjs'
 for(const [kind,,,path] of index8()){
  if(kind!=='Skála')continue
@@ -197,3 +202,9 @@ for(const [key,fields] of Object.entries(compare81)){
  assert.ok(depth8('ysq',key).includes('href="#read/ysq/'+fields[0]+'"'))
 }
 console.log('OK: 401 szócikk és útmutató, 248 kérdés és hatlépéses példa')
+
+import {personal10} from './studio9.mjs'
+assert.equal(personal10([], 'ysq','ed'),'')
+const first10=history7.find(r=>r.id==='ysq')
+assert.match(personal10([first10,{...first10,time:first10.time-1000}], 'ysq','ed'),/eltérés/)
+assert.ok(!personal10([first10,{...first10,time:first10.time-1000,revision:99}], 'ysq','ed').includes('eltérés'))

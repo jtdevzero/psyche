@@ -1,3 +1,4 @@
+import {essays10,story10} from './essays10.mjs'
 import {loadReading} from './reading-index.mjs'
 import {catalog} from './catalog.mjs'
 import {scaleLabels,fieldScenes} from './examples8.mjs'
@@ -26,9 +27,9 @@ function art9(n){
  return '<svg class="art9" viewBox="0 0 300 230" aria-hidden="true"><circle cx="150" cy="115" r="95" fill="#69dcc5" opacity=".09"/>'+Array.from({length:24},(_,i)=>'<ellipse cx="150" cy="115" rx="'+(46+i*1.6)+'" ry="104" fill="none" stroke="'+(i%3?'#8ce7d7':'#ffc697')+'" stroke-width=".95" opacity=".72" transform="rotate('+(i*(5+n%5))+' 150 115)"/>').join('')+'<circle cx="150" cy="115" r="12" fill="#ffce91"/><circle cx="235" cy="56" r="6" fill="#fff"/></svg>'
 }
 export function gateway9(){
- return '<a class="gate9" href="#studio9"><span><small>PSYCHE 9.0 · ÖNISMERETI MŰHELY</small><b>Mi történik bennem?</b>Hat témakör, döntési helyzetek és saját gyakorlási terv</span>'+art9(3)+'<strong>↗</strong></a>'
+ return '<a class="gate9" href="#studio9"><span><small>PSYCHE 10.0 · ÖNISMERETI MŰHELY</small><b>Mi történik bennem?</b>Hat témakör, döntési helyzetek és saját gyakorlási terv</span>'+art9(3)+'<strong>↗</strong></a>'
 }
-const nav9=()=>'<div class="rail9">'+link9('studio9','Műhely')+link9('insight9','Összkép')+link9('plan9','Gyakorlási terv')+link9('lexicon','Enciklopédia')+'</div>'
+const nav9=()=>'<div class="rail9">'+link9('library10','Olvasó')+link9('studio9','Műhely')+link9('insight9','Összkép')+link9('plan9','Gyakorlási terv')+link9('lexicon','Enciklopédia')+'</div>'
 export function chapter9(id,key){
  const slug=id+'.'+key
  if(!Object.hasOwn(fieldScenes,slug))return ''
@@ -37,7 +38,7 @@ export function chapter9(id,key){
  const [scene,phrase,task]=fieldScenes[slug],ys=id==='ysq'?compare81[key]:null
  const probe=probes8[slug]||schemaProbes8[slug],scope=schemaCases8[slug]?'Skálapélda':'Kérdőívpélda'
  const entries=[
- ['Kérdőív',c.what], [ys?'Séma':'Témakör',ys?ys[1]:l[4]+' Mióta ismerős ez a helyzet, és mikor alakult másképp?'],
+ ['Kérdőív',c.what+' A következő magyarázatok lehetséges olvasatok. Egy múltbeli esemény vagy személyes ok nem következik az értékből.'], [ys?'Séma':'Témakör',ys?ys[1]:l[4]+' Mióta ismerős ez a helyzet, és mikor alakult másképp?'],
  ['Önreflexió',probe+' Milyen igényedet vagy értékedet szeretnéd itt megőrizni?'],
  ['Skálapélda',scene],[scope,event+' „'+thought+'” '+feeling],['Témakör',l[6]],['Témakör',l[7]+' Egy lehetséges válasz: „'+l[10]+'” '+l[11]],
  [scope,response+' Mitől óvhat ez a reakció rövid távon? Van egyszerűbb magyarázat, például időhiány vagy fáradtság?'],
@@ -45,7 +46,7 @@ export function chapter9(id,key){
  [ys?'Séma':'Kérdőív',ys?ys[2]:focus+' Milyen ellenpéldát találsz a saját hetedből?'],
  [scope,ys?ys[3]:other],['Skálapélda','„'+phrase+'”'],['Skálagyakorlat',task+' '+(ys?ys[4]:probe)],
  ['Kérdőív',c.ver+' '+c.limit+' A témakör példái fiktívek. A hivatkozások háttéranyagok, nem igazolják a helyi tesztváltozatot.']]
- return heading9('OLVASÓ · 15 RÉSZ',scaleLabels[id][key],c.n)+'<div class="rail9">'+link9('read/'+id+'/'+key,'Eredeti skálaleírás')+link9('lesson9/'+topic,l[0])+link9('work8/'+id+'/'+key,'Saját helyzet')+'</div><div class="reader9">'+entries.map(([kind,body],i)=>'<details '+(i===0?'open':'')+'><summary><b>'+String(i+1).padStart(2,'0')+'</b>'+titles9[i]+'</summary><small>'+kind+'</small><p>'+e9(body)+'</p>'+(i===14?[...new Set([src,l[2]])].map(source9).join(''):i===10&&ys?link9('chapter9/ysq/'+ys[0],scaleLabels.ysq[ys[0]]):i===13?link9('work8/'+id+'/'+key,'Megfigyelés leírása'):'')+'</details>').join('')+'</div>'
+ return heading9('OLVASÓ · 15 RÉSZ',scaleLabels[id][key],c.n)+'<div class="rail9">'+link9('read/'+id+'/'+key,'Eredeti skálaleírás')+link9('lesson9/'+topic,l[0])+link9('work8/'+id+'/'+key,'Saját helyzet')+'</div>'+intro10(id,key)+'<div class="reader9">'+entries.map(([kind,body],i)=>'<details '+(i===0?'open':'')+'><summary><b>'+String(i+1).padStart(2,'0')+'</b>'+titles9[i]+'</summary><small>'+kind+'</small><p>'+e9(body)+'</p>'+(i===14?[...new Set([src,l[2]])].map(source9).join(''):i===10&&ys?link9('chapter9/ysq/'+ys[0],scaleLabels.ysq[ys[0]]):i===13?link9('work8/'+id+'/'+key,'Megfigyelés leírása'):'')+'</details>').join('')+'</div>'
 }
 function lesson9(i){
  const l=lessons9[i]
@@ -106,10 +107,11 @@ export function insight9(history,groups){
 }
 export function render9({main,state,save,view,id,groups}){
  const key=location.hash.split('/')[2],i=/^[0-5]$/.test(id)?+id:0
+ if(view==='library10')return library10(main)
  if(view==='plan9')return plan9(main,state,save,i,key)
  const page=view==='chapter9'?chapter9(id,key):view==='insight9'?insight9(state.history,groups):view==='lesson9'?lesson9(i):''
- main.innerHTML=nav9()+(page||heading9('MŰHELY','Mi történik bennem?','Válassz egy élethelyzetet. Próbálj ki több választ, majd figyeld meg, mi változik egy saját példádban.')+'<div class="grid9">'+lessons9.map(([title,q],n)=>'<a href="#lesson9/'+n+'" class="tile9"><small>0'+(n+1)+' · '+title+'</small>'+symbol9(n)+'<h2>'+q+'</h2><b>Eset megnyitása ↗</b></a>').join('')+'</div>'+link9('lexicon','A 248 skála fejezetei'))
- if(view==='chapter9')enrich9(main,id,key)
+ main.innerHTML=nav9()+(page||heading9('MŰHELY','Mi történik bennem?','Válassz egy élethelyzetet. Próbálj ki több választ, majd figyeld meg, mi változik egy saját példádban.')+'<div class="grid9">'+lessons9.map(([title,q],n)=>'<a href="#lesson9/'+n+'" class="tile9"><small>0'+(n+1)+' · '+title+'</small>'+symbol9(n)+'<h2>'+q+'</h2><b>Eset megnyitása ↗</b></a>').join('')+'</div>'+link9('library10','A 248 skála fejezetei'))
+ if(view==='chapter9')enrich9(main,id,key,state.history)
  main.querySelectorAll('[data-option9]').forEach(b=>b.onclick=()=>{
  main.querySelectorAll('[data-option9]').forEach(t=>t.setAttribute('aria-pressed',String(t===b)))
  main.querySelector('#feedback9').textContent=lessons9[i][Number(b.dataset.option9)+1]
@@ -131,9 +133,11 @@ function symbol9(n){
  draw(11,i=>curve(i,'M'+(28+i*10)+' 190 V95 Q'+(28+i*10)+' '+(18+i*6)+' 144 '+(18+i*6))+curve(i,'M'+(272-i*10)+' 40 V135 Q'+(272-i*10)+' '+(212-i*6)+' 156 '+(212-i*6)))+dot(150,115)]
  return '<svg class="art9" viewBox="0 0 300 230" aria-hidden="true">'+motifs[n]+'</svg>'
 }
-function enrich9(main,id,key){
+function enrich9(main,id,key,history){
  const target=main.querySelector('.reader9')
  if(!target)return
+ target.insertAdjacentHTML('beforebegin',personal10(history,id,key))
+ const recount=bind10(main,id,key,target)
  loadReading(id).then(book=>{
  if(!target.isConnected||!book)return
  const sections=target.querySelectorAll('details')
@@ -143,6 +147,7 @@ function enrich9(main,id,key){
  }
  const x=book.deep?.[key]
  if(x){
+ add(8,'A kör fennmaradása',x.fennmarad);add(11,'Lépésenként',x.lepesek);add(13,'További kérdések',x.kerdesek)
  add(0,'Séma',x.mitJelent);add(1,'Lehetséges háttér',x.gyoker);add(2,'Szükséglet',x.szukseglet);add(3,'Helyzetek',book.links?.[key]?.triggerek);add(5,'Kapcsolatok és munka',x.kapcsolat)
  for(const [k,t] of [['megadas','Megadás'],['elkerules','Elkerülés'],['tulkomp','Túlkompenzálás']])add(7,t,x.megkuzdes?.[k])
  }else{
@@ -155,5 +160,71 @@ function enrich9(main,id,key){
  add(11,'Kérdőív · további lépések',book.lepesek)
  add(13,'Kérdőív · önreflexió',book.kerdesek)
  }
+ recount()
  }).catch(()=>{target.insertAdjacentHTML('afterbegin','<p>A kiegészítő olvasmány nem töltődött be. Próbáld meg újra online.</p>')})
+}
+
+
+export function intro10(id,key){
+ const slug=id+'.'+key
+ if(!Object.hasOwn(essays10,slug))return ''
+ const [scene,phrase,task]=fieldScenes[slug]
+ return '<section class="intro10"><small>SAJÁT SZEMPONT · '+e9(scaleLabels[id][key])+'</small><p>'+e9(essays10[slug])+'</p><div class="rail9">'+['Röviden','Részletesen','Mélyebben'].map((t,n)=>'<button class="pill9" data-depth10="'+n+'" aria-pressed="'+(n===1)+'">'+t+'</button>').join('')+'<small id="count10" role="status"></small><div id="short10" hidden><h2>Egy hétköznapi példa</h2><p>'+e9(scene)+'</p><blockquote>'+e9(phrase)+'</blockquote><p>'+e9(task)+'</p></div></section>'
+}
+function bind10(main,id,key,target){
+ const slug=id+'.'+key,deep=document.createElement('article')
+ deep.className='deep10';deep.hidden=true
+ const parts=slug==='ysq.ed'?story10.split('\n#'):[]
+ const ctx=Object.entries(essays10).filter(([k])=>k!==slug&&k.startsWith(id+'.'))
+ const pairs={ecr:'kotodes',kotodes:'ecr',smi:'ysq',ysq:'smi',scs:'rses',rses:'scs',phq9:'who5',gad7:'pss',pss:'gad7',iief:'sdi',sdi:'nsss',tki:'gott',gott:'tki',uwes:'cbi',cbi:'uwes',sci:'ess',ess:'sci',tas:'ders',ders:'tas',maia2:'maas',maas:'maia2',saps:'grit',grit:'saps',ucla:'bpns',bpns:'ucla'}
+ const near=pairs[id]
+ const other=near?Object.keys(essays10).find(k=>k.startsWith(near+'.')):null
+ const choices=ctx.slice(0,2).map(([k])=>k)
+ if(other)choices.push(other)
+
+ deep.innerHTML=parts.map(part=>{const [h,...ps]=part.split('\n');return '<section><h2>'+e9(h)+'</h2>'+ps.map(p=>'<p>'+e9(p)+'</p>').join('')+'</section>'}).join('')+'<section><small>ÖNREFLEXIÓ · FIKTÍV HELYZET</small><h2>Mit látnál kívülről?</h2><p>'+e9(fieldScenes[slug][0])+'</p><p>'+e9(probes8[slug]||schemaProbes8[slug])+'</p><p>Írd le, mit látna egy jelenlévő, majd azt, ami csak belülről érzékelhető. Melyik részletet lenne érdemes megkérdezni a másiktól, mielőtt következtetést vonsz le?</p>'+link9('work8/'+id+'/'+key,'Feldolgozás a naplóban')+'</section>'+(choices.length?'<section><h2>Másik nézőpont ugyanarra a helyzetre</h2><p>Olvasd el a kapcsolódó szempontokat. Melyik segít pontosabban megfogalmazni, amit átéltél? A párosítás szerkesztői javaslat, nem mért összefüggés.</p>'+choices.map(k=>{const [a,b]=k.split('.');return '<h3>'+e9(scaleLabels[a][b])+'</h3><p>'+e9(essays10[k])+'</p>'+link9('chapter9/'+a+'/'+b,catalog[a].n)}).join('')+'</section>':'')
+ target.before(deep)
+ const buttons=main.querySelectorAll('[data-depth10]'),short=main.querySelector('#short10')
+ let level=1
+ function count(){
+ const extract=el=>Array.from(el.querySelectorAll('p,blockquote,h2,h3,summary')).map(p=>p.textContent).join(' ').trim().split(/\s+/).filter(Boolean).length
+ const n=essays10[slug].split(/\s+/).length+(level===0?extract(short):extract(target)+(level===2?extract(deep):0))
+ main.querySelector('#count10').textContent='Kb. '+n.toLocaleString('hu-HU')+' szó · '+Math.ceil(n/200)+' perc'+(level?' az összes részt elolvasva':'')
+ }
+ function set(n){
+ level=n;short.hidden=n!==0;target.hidden=n===0;deep.hidden=n!==2
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(n===j)))
+ target.querySelectorAll('details').forEach((el,j)=>el.open=n===2||j===0)
+ count()
+ }
+ buttons.forEach((b,j)=>b.onclick=()=>set(j))
+ set(location.hash.split('/')[3]==='deep'?2:location.hash.split('/')[3]==='quick'?0:1)
+ return count
+}
+
+function library10(main){
+ main.innerHTML=nav9()+heading9('OLVASÓ · 248 FEJEZET','Pszichológiai olvasó','Válassz témát kitöltés nélkül. Minden fejezetben külön jelölést kap a skála, a kérdőív és a tágabb témakör.')+'<section class="sheet9"><label>Keresés a címekben és a bevezetőkben<input id="filter10" type="search" placeholder="Például érzelmi depriváció"></label><p role="status" id="matches10"></p><div id="list10"></div></section>'
+ const norm=v=>v.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
+ function display(){
+ const words=norm(main.querySelector('#filter10').value).split(/\s+/)
+ let total=0
+ main.querySelector('#list10').innerHTML=Object.entries(scaleLabels).map(([id,labels])=>{
+ const cards=Object.entries(labels).filter(([k,label])=>words.every(w=>norm(label+' '+id+' '+catalog[id].n+' '+essays10[id+'.'+k]).includes(w)))
+ total+=cards.length
+ return cards.length?'<details class="result9" '+(words[0]?'open':'')+'><summary>'+e9(catalog[id].n)+' · '+cards.length+'</summary>'+cards.map(([k,label])=>link9('chapter9/'+id+'/'+k,label)).join('')+'</details>':''
+ }).join('')
+ main.querySelector('#matches10').textContent=total+' fejezet'
+ }
+ main.querySelector('#filter10').oninput=display;display()
+}
+export function personal10(history,id,key){
+ const rows=history.filter(r=>r.id===id&&Object.hasOwn(r.d||{},key)&&Array.isArray(r.d[key])).sort((a,b)=>b.time-a.time)
+ if(!rows.length)return ''
+ const r=rows[0],v=r.d[key],prev=rows[1],old=prev?.d[key],probe=probes8[id+'.'+key]||schemaProbes8[id+'.'+key]
+ const comparable=old&&r.revision===prev.revision&&[0,2,3].every(j=>old[j]===v[j])&&[old[1],v[1]].every(Number.isFinite)
+ const date=m=>new Date(m.time).toLocaleDateString('hu-HU')
+ const score=m=>e9(m.d[key][1]).replace('.',',')
+ const diff=comparable?Math.round((v[1]-old[1])*100)/100:0
+ const prompt=!comparable?'Melyik közelmúltbeli esemény jutott eszedbe a kitöltéskor? Keress egy eltérő példát is.':diff===0?'Az érték változatlan. Miben különbözött mégis a két időszak?':'Mi változott a két kitöltés körülményeiben? A különbség önmagában nem igazol tartós változást.'
+ return '<details class="sheet9 personal10"><summary>Saját eredményem megjelenítése</summary><h3>'+e9(v[0])+'</h3><p>'+date(r)+' · <b>'+score(r)+'</b> · tartomány '+e9(v[2])+'–'+e9(v[3])+'</p>'+(comparable?'<p>'+date(prev)+' · '+score(prev)+' · eltérés '+(diff>0?'+':'')+diff.toLocaleString('hu-HU')+'</p>':'')+'<p>'+prompt+'</p><p>'+e9(probe)+'</p>'+link9('work8/'+id+'/'+key,'Válasz a naplóban')+link9('history','Teljes eredmények')+'</details>'
 }

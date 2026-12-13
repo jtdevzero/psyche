@@ -1,4 +1,6 @@
-# PSYCHE · 9.0
+# PSYCHE · 10.0
+
+#library10 · 248 kereshető bevezető. #chapter9/ysq/ed/deep · hosszú olvasmány három szerkesztett esettel. Az olvasási idő becslés 200 szó/perc alapján. A többi fejezetben az új egyedi szöveg a korábbi skálaanyagokkal és jelölt közös témaszövegekkel együtt olvasható. A kiadás nem független klinikai lektorálás.
 
 #studio9 • Hat interaktív eset, 18 válasz. #chapter9/ysq/ed • 15 részes olvasó 248 skálához, megjelölt közös témaszövegekkel. #insight9 • A teljes mérések témák szerint. #plan9 • 30, 60 vagy 90 nap, közös napi kérdéssor 3 külön kontextusban. A haladás a naplóbejegyzésekből épül, törlésükkel megszűnik.
 
@@ -43,3 +45,5 @@ A riport csökkentett adattartalmú módja kihagyja a dátumokat, az összefogla
 A statikus oldal build nélkül fut. Fejlesztéshez használj helyi HTTP-szervert. Az első online megnyitásnál a service worker az offline használathoz letölti az erőforrásokat. A kérdőívek JavaScript-moduljai igény szerint töltődnek be.
 
 Node.js 24 alatt futtasd a check.mjs, partial-test.mjs, analysis-test.mjs, backup-test.mjs és v4-test.mjs fájlokat a node paranccsal. Az audit.mjs az adatlapokon szereplő megjegyzésekből készít leltárt. A bundle.mjs önálló PSYCHE.html fájlt készít. A külön fájl és a weboldal helyi adatai böngészőtől és eredettől függően elkülönülnek.
+
+A 9.0 alapnézet 3968 bekezdésében 1657 különböző szöveg szerepelt a dinamikusan betöltött olvasmányok nélkül. A 10.0 kiadás 248 egyedi bevezetőt és egy önálló, három történetet feldolgozó hosszú esszét ad hozzá. Az azonos skálaazonosítójú eredményeket külön kérésre lehet megnyitni. Eltérést csak azonos skálanév, tartomány és verzió esetén mutatunk.
