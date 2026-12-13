@@ -1,4 +1,6 @@
-# PSYCHE · 4.0
+# PSYCHE · 4.1
+
+Az eredeti jtdevzero/onismeret projekt assets/ysq-mely.js, ysq.html, assets/mely-*.js állományainak értelmezései a readings-*.mjs modulokból nyílnak meg. Az eredeti szövegek általános lehetőségeket mutatnak be. Hiányos mérésnél nem történik végleges besorolás. A hat kiegészítő összesített skálán önálló rövid útmutató szerepel. A DM Sans betűtípus helyi példánya a google/fonts tárolóból származik (DM-Sans-OFL.txt).
 
 A böngészőben futó magyar önismereti alkalmazás 59 kérdőívet, 1 443 tételt, 13 profilnézetet és 20 saját gyakorlatot tartalmaz. A Műhely feladatai önreflexióra szolgálnak. A kérdőívek független szakmai és jogi ellenőrzése nyitott. Az adatlapok ellenőrzési állapota a #quality oldalon látható.
 

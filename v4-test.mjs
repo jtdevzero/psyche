@@ -32,3 +32,16 @@ assert.equal(restored.notes[0].step,0)
 await assert.rejects(unpack({...profile,log:{'day-2026-02-31':rows[0][1]}}))
 await assert.rejects(unpack({...profile,log:{'wheel-2026-01-01':rows[0][1]}}))
 console.log('OK: 59 kérdőív, 20 gyakorlat, grafika, időszak, korreláció és titkosított napló')
+
+import {loadReading} from './reading-index.mjs'
+for(const id of Object.keys(catalog)){
+ const m=await loadReading(id)
+ if(id==='ysq'){
+  assert.equal(Object.keys(m.deep).length,19)
+  for(const [k,v] of Object.entries(m.deep)){
+   assert.ok(v.mag&&v.mitJelent.length&&v.gyoker.length&&v.megkuzdes&&v.kapcsolat&&v.fennmarad&&v.lepesek.length&&v.kerdesek.length,k)
+   assert.ok(m.meta[k]&&m.links[k]&&m.extra[k])
+  }
+ }else assert.ok(m?.bevezeto?.length,id)
+}
+console.log('OK: 19 YSQ-séma, 58 további részletes értelmezés')

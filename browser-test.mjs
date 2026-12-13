@@ -8,7 +8,7 @@ const server=http.createServer(async(req,res)=>{
  const path=new URL(req.url,'http://localhost').pathname
  if(!/^\/(?:content\/)?[a-z0-9.-]*$/.test(path)||path.includes('..'))return res.writeHead(404).end()
  const file=path==='/'?'index.html':path.slice(1)
- const mime={mjs:'text/javascript',js:'text/javascript',css:'text/css',html:'text/html',png:'image/png',svg:'image/svg+xml',webmanifest:'application/manifest+json'}
+ const mime={mjs:'text/javascript',js:'text/javascript',css:'text/css',html:'text/html',png:'image/png',svg:'image/svg+xml',ttf:'font/ttf',webmanifest:'application/manifest+json'}
  try{const b=await readFile(file);res.writeHead(200,{'Content-Type':mime[file.split('.').at(-1)]||'application/octet-stream'});res.end(b)}
  catch{res.writeHead(404).end()}
 })
@@ -41,6 +41,19 @@ try{
  await view('wheel','[data-meter]')
  await view('periods','#periodTable')
  for(const id of Object.keys(catalog))await view('info/'+id,'a[href="#test/'+id+'"]')
+ await view('test/ysq','[data-opt]')
+ for(let i=1;i<=2;i++){
+  await page.waitForFunction(n=>document.querySelector('main small')?.textContent.includes('· '+n+' / 244'),i)
+  await page.locator('[data-opt]').nth(1).click()
+ }
+ await page.waitForFunction(()=>document.querySelector('main small')?.textContent.includes('· 3 / 244'))
+ await view('preview/ysq','#resume')
+ await page.click('[data-scale="ed"] summary')
+ await page.waitForSelector('.readBody .readIntro')
+ assert.ok((await page.locator('.readBody').textContent()).includes('Honnan eredhet?'))
+ assert.ok((await page.locator('.arithmetic').innerText()).includes('(2 + 2) ÷ 2 = 2'))
+ await page.click('[data-chapter="2"]')
+ await page.waitForFunction(()=>[...document.querySelectorAll('.chapter[open] summary')].some(s=>s.textContent==='Honnan eredhet?'))
  await view('test/who5','[data-opt]')
  for(let i=1;i<=5;i++){
   await page.waitForFunction(n=>document.querySelector('main small')?.textContent.includes('· '+n+' / 5'),i)
