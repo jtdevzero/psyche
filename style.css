@@ -60,3 +60,13 @@ body.dark{color-scheme:dark;--surface:#1b2236;--muted:#c0c8db;--line:#394359;--b
 .radar{padding:18px;border-radius:20px;background:#8489c511}.radar svg{width:100%;display:block;max-height:350px;color:var(--blue);font-weight:bold}.traitbar button{flex:1;padding:9px;white-space:nowrap}.traitbar button[aria-pressed=true],.dark .traitbar button[aria-pressed=true]{background:var(--blue);color:var(--surface)}
 .source{border-left:3px solid #6f9d96;padding:8px 15px}.source summary{font-weight:bold}.week h3{margin:8px 0 12px}
 @media(max-width:850px){.week{grid-template-columns:minmax(0,1fr);padding:20px;gap:16px}.days{flex-wrap:nowrap}.days a{flex:1;width:auto;min-width:0;font-size:12px}.radar{padding:12px}.profilegrid{grid-template-columns:minmax(0,1fr)}}
+
+body{background:radial-gradient(ellipse at 10% 5%,#e0efe9,transparent 38rem),#f6f6f2}
+header{border-bottom:1px solid var(--line)}.hero{background:radial-gradient(circle at 79% 50%,#517b7a 0,#29495c 27%,#182844 70%);border-radius:30px}
+.portals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.portals a{padding:24px;border-radius:22px;background:#193e42;color:#fff}.portals a+a{background:#393558}.portals small{color:#d5e5e2;letter-spacing:.14em}.portals h3{margin:12px 0 0}.portals a:hover{filter:brightness(1.15)}
+.coursegrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}.coursegrid a{gap:7px;overflow-wrap:anywhere;padding:16px}.coursegrid .completed{border-color:#40816e;background:#50af9326}
+.quiztools{padding:8px 0;font-size:14px}.quiztools a{border:1px solid var(--line);padding:8px 14px;border-radius:24px;font-size:14px}.quiztools input{accent-color:var(--blue)}
+.partialrow,.reviewitem{width:100%;text-align:left;padding:16px;margin:6px 0;border:1px solid var(--line);border-radius:14px;overflow-wrap:anywhere}.partialrow strong{font:26px Georgia;color:var(--blue)}
+.option:disabled{opacity:1}.option{min-height:54px}.panel:has(.quiztools){border-top:5px solid #518b7f}
+@media(max-width:850px){.coursegrid{grid-template-columns:repeat(2,minmax(0,1fr))}.portals{grid-template-columns:1fr}.portals a{padding:18px}.quiztools{gap:6px}.quiztools a{padding:7px 10px}.quiztools label{font-size:13px}}
+@media print{body{background:white}#monthPick{display:block;color:black}}

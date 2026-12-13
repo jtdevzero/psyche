@@ -1,4 +1,4 @@
-# PSYCHE · 1.2
+# PSYCHE · 1.5
 
 59 kérdőív, 1 443 tétel, 17 témakör. Keresés, vezetett utak, automatikus helyi mentés, újramérés, napló, PDF-nyomtatás és JSON-export.
 
@@ -29,3 +29,10 @@ A Profil Big Five nézetében a 12–60 pontos skálák azonos tartománya jelen
 - [WHO-5 magyar PDF](https://cdn.who.int/media/docs/default-source/mental-health/five-well-being-index-%28who-5%29/who-5_hungarian.pdf) – az időszak, tételszám, válaszskála pontértékei és szorzó egyeznek, mind az öt megfogalmazás eltér.
 - [Magyar PSS vizsgálat](https://real.mtak.hu/58534/) – az eredeti mintán megadott alfa nem tekinthető a saját fordítás megbízhatóságának. [Engedélykérés](https://www.cmu.edu/dietrich/psychology/stress-immunity-disease-lab/scales/index.html).
 - [IPIP](https://ipip.ori.org/newPermission.htm) – az eredeti tételbank szabadon használható. A helyi tételmegfeleltetés nyitott.
+
+
+## 1.5
+
+Az automatikus léptetés kikapcsolható. Az utolsó válasz után külön gomb véglegesíti a mérést. A részeredmény 32 kérdőívnél a megválaszolt tételek összegét vagy átlagát és az elérhető végértékek tartományát mutatja. Más teszteknél a válaszgyakoriság és a tételes áttekintés érhető el. Ellenőrzés: node partial-test.mjs.
+
+Három 30 napos program naplóbejegyzésekkel. A havi összegzés helyi naptári hónapokkal dolgozik. Az új forrásjegyzetek a MAIA-2, GQ-6 és SWLS pontozási szabályait vizsgálják. A GQ-6 összeg mellett az átlag is megjelenik.
