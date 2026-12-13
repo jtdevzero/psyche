@@ -151,3 +151,28 @@ assert.equal(html7.split('data-chapter7=').length,13)
 assert.equal((await unpack({...profile,history:history7})).history[0].revision,1)
 await assert.rejects(unpack({...profile,history:[{...history7[0],revision:99}]}),/Érvénytelen PSYCHE/)
 console.log('OK: 59/59 könyvbejegyzés, 12 fejezet, 107 tesztpár, 21 önreflexió')
+import {depth8,index8,articleCount8} from './depth8.mjs'
+import {sources8,concepts8} from './glossary8.mjs'
+import {cases8} from './cases8.mjs'
+import {schemaCases8} from './schema8.mjs'
+assert.equal(articleCount8,401)
+assert.equal(new Set(index8().map(row=>row[3])).size,401)
+assert.equal(concepts8.length,94)
+assert.equal(Object.keys(schemaCases8).length,32)
+assert.equal(Object.keys(cases8).length,59)
+assert.equal((html7.match(/class="bookDepth8"/g)||[]).length,59)
+for(const row of Object.values({...cases8,...schemaCases8})){
+ assert.equal(row.length,8)
+ assert.ok(row.every(Boolean))
+}
+const questions8=new Set()
+for(const [kind,title,desc,path,src] of index8()){
+ assert.ok(title&&desc&&sources8[src],path)
+ if(kind!=='Skála')continue
+ questions8.add(desc)
+ const body=depth8(...path.split('/').slice(1))
+ assert.equal(body.match(/<li><details>/g)?.length,6,path)
+ assert.ok(!body.includes('undefined'),path)
+}
+assert.equal(questions8.size,248)
+console.log('OK: 401 szócikk és útmutató, 248 kérdés és hatlépéses példa')

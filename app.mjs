@@ -1,3 +1,4 @@
+import {content8} from './depth8.mjs'
 import {nav7} from './model7.mjs'
 import {view7,applyTheme7,theme7} from './views7.mjs'
 import {clusters,portrait6,wheelSummary6,bindMap6,scaleMap6,hero6,responseStyle6} from './atlas6.mjs'
@@ -253,7 +254,7 @@ function panel(html){main.innerHTML='<section class="panel">'+html+'</section>'}
 function info(id){
  const m=C[id],d=state.drafts[id],t=tests[id]
  panel(`<div class="row"><a class="tag" href="#home">← Tesztkönyvtár</a>${bookmark(id)}</div><h2>${esc(m.title)}</h2>
- <a class="readChip" href="#read/${id}">Mit mér részletesen? ↗</a><small>${m.count} kérdés · kb. ${m.min} perc</small><p>${clean(m.what)}</p>${versionNote(m)}${sourceNote(id)}<p>${clean(m.who)} ${clean(m.period)}</p>
+ <a class="readChip" href="#read/${id}">Pszichológiai háttér és példák ↗</a><small>${m.count} kérdés · kb. ${m.min} perc</small><p>${clean(m.what)}</p>${versionNote(m)}${sourceNote(id)}<p>${clean(m.who)} ${clean(m.period)}</p>
  <p>${clean(t.header?.intro)}</p><div class="warn">${clean(m.limit)}<br>Mire nem alkalmas? ${clean(m.notFor)}</div>
  <details><summary>Forrás és változat</summary>${clean(m.ver)}</details>
  <a class="btn" href="#test/${id}">${d?'Folytatás · '+Object.keys(d.a).length+' / '+m.count:'Kezdés'} →</a>
@@ -643,7 +644,7 @@ function settings(){
  $('#erase').onclick=()=>{if(confirm('Végleg törlöd az összes PSYCHE-mérést, félbehagyott választ és jegyzetet?')){state=empty();if(!temporary)rememberHub(null);save().then(ok=>{settings();$('#msg').textContent=ok||temporary?'A munkamenetet kiürítettük.':'A törlés nem menthető.'})}}
 }
 function library(){
- main.innerHTML=`<span class="tag">MÓDSZERTAN · 59 ADATLAP</span><h1>Tudástár</h1>${nav7()}<p><a class="readChip" href="#books">184 forrás és gyakorlat →</a> <a class="readChip" href="#paths">8 olvasási útvonal →</a></p><a class="readBanner" href="#read/ysq/ed"><span><small>19 SÉMA · 5 TÉMAKÖR</small><b>Korai sémák kézikönyve</b>Jelentés, eredet, megküzdés és kapcsolatok</span><strong>↗</strong></a>
+ main.innerHTML=`<span class="tag">MÓDSZERTAN · 59 ADATLAP</span><h1>Tudástár</h1><a class="readBanner encyclopedia8" href="#lexicon"><span><small>401 BEJEGYZÉS · 23 HÁTTÉRFORRÁS</small><b>Pszichológiai enciklopédia</b>Fogalmak, élethelyzetek és interaktív folyamatábrák</span><strong>↗</strong></a>${nav7()}<p><a class="readChip" href="#books">184 forrás és gyakorlat →</a> <a class="readChip" href="#paths">8 olvasási útvonal →</a></p><a class="readBanner" href="#read/ysq/ed"><span><small>19 SÉMA · 5 TÉMAKÖR</small><b>Korai sémák kézikönyve</b>Jelentés, eredet, megküzdés és kapcsolatok</span><strong>↗</strong></a>
  <div class="grid">
  <article class="card"><h3>Mit jelent a pontszám?</h3><p>A skála két széle a lehetséges értékeket mutatja. A 60 pont egy 100-as skálán nem jelenti azt, hogy az emberek 60 százalékánál magasabb az eredményed.</p></article>
  <article class="card"><h3>Mit érdemes összevetni?</h3><p>Válaszd ugyanazt a kérdőívet és alskálát. Jegyezd fel, milyen időszakra gondoltál. Egy mozgalmas hét után más válaszok juthatnak eszedbe.</p></article>
@@ -958,7 +959,7 @@ function center(raw){
  const [title,question,list,reflection]=clusters[index]
  const done=ids.filter(k=>latest(k)),count=list.filter(k=>latest(k)).length
  const row=state.history.find(x=>list.includes(x.id))
- main.innerHTML=`<section class="hubHero"><div><small>Ψ &nbsp; PSYCHE 7.0 &nbsp; / &nbsp; SAJÁT KÖZPONT</small>
+ main.innerHTML=`<section class="hubHero"><div><small>Ψ &nbsp; PSYCHE 8.0 &nbsp; / &nbsp; SAJÁT KÖZPONT</small>
  <h1>${done.length?'Hol tartok most?':'Mivel kezdjem?'}</h1>
  <p>${state.history.length} mérés · ${drafts.length} folyamatban · ${goals.length} aktív cél</p>
  <a href="#overview/${index}">Összkép ↗</a> &nbsp; <a href="#reports">Riportok ↗</a> &nbsp; <a href="#month">Havi áttekintés ↗</a></div>
@@ -1143,10 +1144,10 @@ function today(){
  const target=draft?'test/'+draft:active?'practice/'+active:goal?'profile/'+goal.id:done.length?'portrait':'center'
  const label=draft?'Folytatás · '+C[draft].n:active?'Mai gyakorlat · '+C[active].n:goal?'Célom megnyitása':done.length?'Profilom megnyitása':'Segíts tesztet választani'
  const hr=new Date().getHours()
- main.innerHTML=`<section class="welcome"><div><small>${new Date().toLocaleDateString('hu-HU',{weekday:'long',month:'long',day:'numeric'}).toUpperCase()} &nbsp; / &nbsp; PSYCHE 7.0</small>
+ main.innerHTML=`<section class="welcome"><div><small>${new Date().toLocaleDateString('hu-HU',{weekday:'long',month:'long',day:'numeric'}).toUpperCase()} &nbsp; / &nbsp; PSYCHE 8.0</small>
  <h1>${draft?'Folytasd a saját tempódban.':day?'Mire figyelsz ma?':hr<11?'Hogy indul a napod?':hr<18?'Hogy vagy most?':'Milyen volt a napod?'}</h1>
  <p>${draft?answered(draft)+' / '+C[draft].count+' válasz · '+esc(C[draft].title):day?'A mai bejegyzésed elkészült.':'Egy perc magadra. Rögzítsd, hogyan érzed magad.'}</p>
- <div class="tools"><a class="btn" href="#${draft||day?target:'day'}">${draft||day?esc(label):'Napi állapot →'}</a><a href="#${draft||day?'day':target}">${draft||day?day?'Mai bejegyzés':'Napi állapot':esc(label)} ↗</a></div></div>${hero6()}</section><div class="tabs50"><a href="#model">Működésem</a><a href="#network">Háló</a><a href="#book7">Saját könyv</a><a href="#portrait">Térkép</a><a href="#reflect6">Heti önreflexió</a><a href="#plan6/0">Saját útvonal</a><a href="#books">Könyvtár</a></div>
+ <div class="tools"><a class="btn" href="#${draft||day?target:'day'}">${draft||day?esc(label):'Napi állapot →'}</a><a href="#${draft||day?'day':target}">${draft||day?day?'Mai bejegyzés':'Napi állapot':esc(label)} ↗</a></div></div>${hero6()}</section><div class="tabs50"><a href="#lexicon">Enciklopédia</a><a href="#model">Működésem</a><a href="#network">Háló</a><a href="#book7">Saját könyv</a><a href="#portrait">Térkép</a><a href="#reflect6">Heti önreflexió</a><a href="#plan6/0">Saját útvonal</a><a href="#books">Könyvtár</a></div>
  <div class="quick"><a href="#portrait"><b>${done.length}/59</b>Teszt</a><a href="#timeline"><b>${surveyRows(state.log,7).length}/7</b>Naplózott nap</a><a href="#profile"><b>${state.goals.filter(g=>!g.done).length}</b>Aktív cél</a></div>
  ${reminders.map(([key,x])=>`<div class="hubLine"><a href="#info/${x.text}">Újramérés · ${esc(C[x.text].title)} →</a><button data-dismiss="${key}">Elvetés</button></div>`).join('')}
  ${goal?`<a class="practiceLink" href="#profile/${goal.id}">${esc(goal.text)}<b>${goal.due?goal.due<=localDay()?'Esedékes · '+goal.due:goal.due:'Célom'} →</b></a>`:''}
@@ -1199,7 +1200,8 @@ function route(){
   return
  }
  const life=()=>lifeViews({state,main,$,esc,fmt,save,stamp,notice,art})
- if(['model','network','lab7','pairs7','book7','themes'].includes(view))view7({view,id,state,main,save})
+ if(['lexicon','work8','concept8','sources8'].includes(view))content8({main,view,id,key:location.hash.split('/')[2],state,save})
+ else if(['model','network','lab7','pairs7','book7','themes'].includes(view))view7({view,id,state,main,save})
  else if(['plan6','reflect6','journal6'].includes(view))practice6({main,state,view,id,groups:clusters,C,save,esc,stamp,latest,route})
  else if(view==='summary6'){
   main.innerHTML=wheelSummary6(state.history,clusters,C,patterns50(state.history).fired,stamp)

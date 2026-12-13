@@ -1,3 +1,4 @@
+import {bookDepth8} from './depth8.mjs'
 import {catalog} from './catalog.mjs'
 import {clean7,date7,source7,measures7,evidence7,nav7} from './model7.mjs'
 import {hero6} from './atlas6.mjs'
@@ -16,7 +17,7 @@ export function volume7(m,masked=false){
    if(!t.done.length)continue
    content+='<h3>'+clean7(t.question)+'</h3>'+t.done.map(k=>{
     const r=m.now.get(k),c=catalog[k]
-    return '<article class="entry7" data-instrument="'+k+'"><h3>'+clean7(c.title)+'</h3><small>'+clean7(c.n)+(masked?'':' · '+date7(r.time))+'</small><p>'+clean7(c.what)+'</p><p><strong>'+clean7(r.h)+'</strong></p>'+measures7(r,m.previous.get(k))+'<p>'+clean7(c.limit)+'</p><p>'+clean7(c.q)+'</p>'+(masked?'':source7(r))+'</article>'
+    return '<article class="entry7" data-instrument="'+k+'"><h3>'+clean7(c.title)+'</h3><small>'+clean7(c.n)+(masked?'':' · '+date7(r.time))+'</small><p>'+clean7(c.what)+'</p><p><strong>'+clean7(r.h)+'</strong></p>'+measures7(r,m.previous.get(k))+bookDepth8(k)+'<p>'+clean7(c.limit)+'</p><p>'+clean7(c.q)+'</p>'+(masked?'':source7(r))+'</article>'
    }).join('')+'<blockquote>'+clean7(t.prompt)+'</blockquote>'
   }
   if(i===9)content=m.fired.length?'<p>Az alábbi jelzések akár eltérő időpontokból származnak. Mindegyikhez legalább két különböző kérdőív szükséges. A kapcsolat nem bizonyít ok-okozati viszonyt.</p>'+m.fired.map(f=>masked?'<article><h3>'+clean7(f.r.title)+'</h3><p>'+clean7(f.r.text)+'</p><p>'+f.hits.map(s=>clean7(s.label)).join(' · ')+'</p><p>'+clean7(f.r.q)+'</p></article>':evidence7(f,m)).join(''):'<p>A jelenlegi eredmények egyetlen többtesztes jelzés küszöbét sem érték el. A hiányzó mérések is befolyásolják ezt.</p>'
@@ -24,7 +25,7 @@ export function volume7(m,masked=false){
   if(i===11)content=details.map(r=>'<div class="ref7"><b>'+clean7(catalog[r.id].n)+'</b> · '+clean7(catalog[r.id].ver)+'<p>'+clean7(catalog[r.id].notFor)+'</p><small>PSYCHE · pontozás '+(r.revision||1)+'</small></div>').join('')
   return '<section class="leaf7" id="leaf7-'+i+'"><small>PSYCHE　 /　'+String(i+1).padStart(2,'0')+'</small><h2>'+title+'</h2>'+content+'</section>'
  }).join('')
- return '<article class="volume7"><section class="cover7"><small>PSYCHE　 /　07</small>'+hero6()+'<h1>Saját önismereti könyvem</h1><p>'+details.length+' kérdőív · '+visible.length+' fejezet · személyes példány</p></section><section class="leaf7 toc7"><h2>Tartalom</h2>'+toc+'</section>'+body+'</article>'
+ return '<article class="volume7"><section class="cover7"><small>PSYCHE　 /　08</small>'+hero6()+'<h1>Saját önismereti könyvem</h1><p>'+details.length+' kérdőív · '+visible.length+' fejezet · személyes példány</p></section><section class="leaf7 toc7"><h2>Tartalom</h2>'+toc+'</section>'+body+'</article>'
 }
 export function book7(m,main){
  main.innerHTML=nav7()+'<div class="tools"><button id="pdf7" class="btn">Nyomtatás / Mentés PDF-ként</button><label><input id="mask7" type="checkbox" checked> Mérési dátumok elrejtése</label></div><p class="screen">A könyv személyes eredményeket tartalmaz. A napló szövegét nem tesszük bele. Nyomtatáskor kapcsold ki a böngésző fejlécét és láblécét. A PDF külön, titkosítás nélküli fájl.</p><div id="preview7"></div>'

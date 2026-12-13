@@ -495,3 +495,36 @@ body main .toc7 button{display:block;width:100%;padding:14px;text-align:left;whi
  .volume7 .measure7 :is(.rail6,small){grid-column:auto}
  body main .volume7 .toc7 button{display:block!important;background:white;color:#133044;border:0;border-bottom:1px solid #bbb;padding:8pt}
 }
+
+/* PSYCHE 8 – értelmezés */
+.study8{background:var(--mist6);padding:clamp(14px,2.4vw,25px);border:1px solid var(--line);border-radius:20px;margin-block:1.4rem;line-height:1.66;overflow-wrap:anywhere}
+.study8 h3{margin:.65rem 0}
+.study8>small,.ref8 small{font-weight:750;letter-spacing:.055em;color:var(--jade6);font-size:.77rem}
+.study8 .tools{margin:.9rem 0 0}
+.walk8,.lens8{background:var(--surface);padding:12px 16px;margin:9px 0;border-radius:14px;border:1px solid var(--line)}
+.walk8>summary,.lens8>summary,.flow8 summary{font-weight:700;cursor:pointer}
+.question8{border-inline-start:3px solid var(--jade6);padding:.7rem 1rem;margin:1.2rem 0;font-weight:600;line-height:1.62}
+.flow8{padding:0;list-style:none;counter-reset:stage8}
+.flow8 li{position:relative;counter-increment:stage8;padding:0 0 28px 42px}
+.flow8 li:last-child{padding-bottom:0}
+.flow8 li:before{content:counter(stage8);background:#20555c;color:#fff;position:absolute;left:0;top:3px;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;font-weight:650}
+.flow8 li:not(:last-child):after{content:"↓";position:absolute;bottom:1px;left:10px;font-size:1.2rem;color:var(--jade6)}
+.flow8 li:last-child:before{background:#ffdfaa;color:#192637}
+.flow8 summary{display:block;color:var(--jade6);padding-top:5px}
+.flow8 summary b:after{content:" ＋";font-size:.87rem}
+.flow8 details[open] summary b:after{content:" −"}
+.flow8 summary span{display:block;color:var(--ink);font-weight:450;margin-top:3px}
+.flow8 details>p{padding:12px;background:var(--mist6);border-radius:12px}
+.ref8{overflow-wrap:anywhere;padding-block:10px;border-bottom:1px solid var(--line)}
+.ref8 a{text-decoration:underline;text-underline-offset:3px}
+.search8{display:grid;grid-template-columns:2fr 1fr;gap:14px;background:var(--mist6);padding:17px;border-radius:18px}
+.search8 label,.workRow8{display:grid;gap:6px;min-width:0}
+.search8 input,.search8 select,.workRow8 textarea{width:100%;max-width:100%;min-width:0;box-sizing:border-box;font:inherit}
+.workRow8{padding-block:14px}
+.workRow8 b{color:var(--jade6)}
+#hits8 .card{overflow-wrap:anywhere}
+#hits8 .card h3{margin:.4em 0}
+#more8{margin:18px 0}
+.bookDepth8{border-left:3px solid var(--jade6);margin-block:18px;padding:4px 16px;background:var(--mist6);border-radius:0 14px 14px 0}
+@media(max-width:600px){.search8{grid-template-columns:1fr}.walk8,.lens8{padding:12px}.flow8 li{padding-left:34px}.flow8 li:before{width:25px;height:25px}.study8{padding:12px}.study8 .readChip{white-space:normal}}
+@media print{.bookDepth8{font-size:10pt;break-inside:avoid}.bookDepth8 details{display:block}.bookDepth8 summary{font-weight:700}}
