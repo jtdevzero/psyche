@@ -52,3 +52,11 @@ body.dark{color-scheme:dark;--surface:#1b2236;--muted:#c0c8db;--line:#394359;--b
 @media(max-width:800px){.profilegrid{grid-template-columns:1fr}#goalForm input{flex-basis:100%}.printhead small{display:block;float:none}.scoreline progress{width:100%;order:4}}
 @page{size:A4;margin:16mm}
 @media print{.sheet{box-shadow:none;padding:12pt}.printhead{border-bottom:2px solid #232944}.scoreline{padding:5pt}.scoreline progress{width:24%;order:0;print-color-adjust:exact}#report{font-size:10pt}.sheet h3{font-size:16pt}}
+
+.week{display:grid;grid-template-columns:1fr auto;align-items:center;gap:26px;padding:26px 30px;border:1px solid var(--line);border-radius:24px;margin:20px 0 32px;background:linear-gradient(115deg,#519e9216,#7270cf18),var(--surface)}
+.days,.traitbar{display:flex;gap:6px;flex-wrap:wrap}
+.days a{border:1px solid var(--line);border-radius:25px;padding:12px 0;width:46px;text-align:center;background:var(--surface);font-size:13px;font-weight:600}
+.days b{display:block;font-size:20px}.days .today{box-shadow:0 0 0 2px var(--blue)}.days .written{background:#236e62;color:#fff}.days a:hover{border-color:var(--blue)}
+.radar{padding:18px;border-radius:20px;background:#8489c511}.radar svg{width:100%;display:block;max-height:350px;color:var(--blue);font-weight:bold}.traitbar button{flex:1;padding:9px;white-space:nowrap}.traitbar button[aria-pressed=true],.dark .traitbar button[aria-pressed=true]{background:var(--blue);color:var(--surface)}
+.source{border-left:3px solid #6f9d96;padding:8px 15px}.source summary{font-weight:bold}.week h3{margin:8px 0 12px}
+@media(max-width:850px){.week{grid-template-columns:minmax(0,1fr);padding:20px;gap:16px}.days{flex-wrap:nowrap}.days a{flex:1;width:auto;min-width:0;font-size:12px}.radar{padding:12px}.profilegrid{grid-template-columns:minmax(0,1fr)}}

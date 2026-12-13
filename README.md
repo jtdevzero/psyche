@@ -1,4 +1,4 @@
-# PSYCHE · 1.1
+# PSYCHE · 1.2
 
 59 kérdőív, 1 443 tétel, 17 témakör. Keresés, vezetett utak, automatikus helyi mentés, újramérés, napló, PDF-nyomtatás és JSON-export.
 
@@ -19,3 +19,13 @@ A kérdéslista bármelyik tételre ugrik. Hiányos válaszsor esetén az utols�
 A Profil nézetben a skálák, a tematikus kapcsolatok és saját célok érhetők el. A célok a teljes mentés részei. Régebbi, célok nélküli PSYCHE-mentések is betölthetők. A megosztható riport a célokat kihagyja.
 
 HTTPS-en vagy localhoston az első betöltéskor a service worker csak a felsorolt statikus fájlokat menti. Az offline kész állapot megjelenése után az alkalmazás hálózat nélkül is használható. Új kiadásnál frissítsd a sw.js gyorsítótár-verzióját és a fájllistát. A telepítés elérhetősége a böngészőtől függ.
+
+## 1.2
+
+A Profil Big Five nézetében a 12–60 pontos skálák azonos tartománya jelenik meg. A heti program hétfővel kezdődik, a napi feladatot a kérdésből mentett naplóbejegyzés jelöli teljesítettnek. Az Utak nézet előre veszi a megkezdett állomásokat.
+
+### Forrásellenőrzés
+
+- [WHO-5 magyar PDF](https://cdn.who.int/media/docs/default-source/mental-health/five-well-being-index-%28who-5%29/who-5_hungarian.pdf) – az időszak, tételszám, válaszskála pontértékei és szorzó egyeznek, mind az öt megfogalmazás eltér.
+- [Magyar PSS vizsgálat](https://real.mtak.hu/58534/) – az eredeti mintán megadott alfa nem tekinthető a saját fordítás megbízhatóságának. [Engedélykérés](https://www.cmu.edu/dietrich/psychology/stress-immunity-disease-lab/scales/index.html).
+- [IPIP](https://ipip.ori.org/newPermission.htm) – az eredeti tételbank szabadon használható. A helyi tételmegfeleltetés nyitott.

@@ -102,7 +102,7 @@ function home(){
  <article><span class="tag">ÖNISMERETI TÉRKÉP · ${done.size} / 59</span>
  <h1>${next?'Folytasd ott, ahol abbahagytad.':done.size?'Merre indulnál tovább?':'Hogy vagy most, igazán?'}</h1>
  <p>${clean(C[pick].what)}</p><a class="btn" href="#info/${pick}">${next?'Folytatás · ':''}${esc(C[pick].n)} · ${C[pick].min} perc →</a></article></section>
- ${dashboard(done)}<div class="row"><h2>Tesztkönyvtár</h2><small id="count"></small></div>
+ ${dashboard(done)}${weekly()}<div class="row"><h2>Tesztkönyvtár</h2><small id="count"></small></div>
  <div class="tools"><input type="search" aria-label="Keresés" placeholder="Keresés témára vagy tesztre…" value="${esc(query)}">
  <select aria-label="Témakör"><option value="">Minden témakör</option>${[...new Set(ids.map(id=>C[id].cat))].map(x=>'<option '+(x===category?'selected':'')+'>'+esc(x)+'</option>').join('')}</select>
  <button aria-pressed="${short}" class="${short?'chosen':''}" id="quick">Legfeljebb 5 perc</button><button id="clear">Alaphelyzet</button></div><div class="grid" id="list"></div>`
@@ -116,7 +116,7 @@ function panel(html){main.innerHTML='<section class="panel">'+html+'</section>'}
 function info(id){
  const m=C[id],d=state.drafts[id],t=tests[id]
  panel(`<a class="tag" href="#home">← Tesztkönyvtár</a><h2>${esc(m.title)}</h2>
- <small>${m.count} kérdés · kb. ${m.min} perc</small><p>${clean(m.what)}</p>${versionNote(m)}<p>${clean(m.who)} ${clean(m.period)}</p>
+ <small>${m.count} kérdés · kb. ${m.min} perc</small><p>${clean(m.what)}</p>${versionNote(m)}${sourceNote(id)}<p>${clean(m.who)} ${clean(m.period)}</p>
  <p>${clean(t.header?.intro)}</p><div class="warn">${clean(m.limit)}<br>Mire nem alkalmas? ${clean(m.notFor)}</div>
  <details><summary>Forrás és változat</summary>${clean(m.ver)}</details>
  <a class="btn" href="#test/${id}">${d?'Folytatás · '+Object.keys(d.a).length+' / '+m.count:'Kezdés'} →</a>
@@ -237,7 +237,7 @@ function result(r){
  $('#print').onclick=()=>window.print()
 }
 function notes(id){
- const pos=location.hash.split('/')[2],prompt=ids.includes(id)&&/^\d+$/.test(pos)?guide[id][Number(pos)]:null
+ const pos=location.hash.split('/')[2],prompt=id==='week'&&/^[0-6]$/.test(pos)?weekData()[Number(pos)].prompt:id==='bf'&&/^trait-[OCEAN]$/.test(pos)?traits[pos.at(-1)][1]:ids.includes(id)&&/^\d+$/.test(pos)?guide[id][Number(pos)]:null
  const m=ids.includes(id)?C[id]:null
  panel(`<span class="tag">SAJÁT JEGYZETEK</span><h2>Napló</h2><p>${clean(prompt||m?.q||'Mi az, amit ma észrevettél magadon?')}</p>
  <textarea aria-label="Bejegyzés" maxlength="8000"></textarea><button class="btn" id="add">Mentés</button>
@@ -316,7 +316,7 @@ function library(){
   $('#entries').innerHTML=list.map(id=>{
    const m=C[id]
    return `<details class="entry"><summary>${esc(m.title)}<small>${esc(m.cat)}</small></summary><p>${clean(m.what)}</p>
-   ${versionNote(m)}<dl>${[['Kinek szól?',m.who],['Időszak',m.period],['Változat és forrás',m.ver],['Értelmezési korlát',m.limit],['Mire nem alkalmas?',m.notFor],['Önreflexió',m.q]].map(([k,v])=>'<dt>'+k+'</dt><dd>'+clean(v)+'</dd>').join('')}</dl>
+   ${versionNote(m)}${sourceNote(id)}<dl>${[['Kinek szól?',m.who],['Időszak',m.period],['Változat és forrás',m.ver],['Értelmezési korlát',m.limit],['Mire nem alkalmas?',m.notFor],['Önreflexió',m.q]].map(([k,v])=>'<dt>'+k+'</dt><dd>'+clean(v)+'</dd>').join('')}</dl>
    <div class="tools"><a class="btn" href="#info/${id}">Kérdőív · ${m.min} perc</a><a href="#map/${topics.indexOf(m.cat)}">Tématérkép →</a></div></details>`
   }).join('')||'<p>Nincs találat. Próbálkozz rövidebb kereséssel.</p>'
  }
@@ -360,6 +360,80 @@ function reports(){
  }
  choices()
 }
+const references={
+ bf:['Az IPIP tételei szabadon használhatók. A jelenlegi 60 magyar tétel eredeti azonosítói hiányoznak, így a pontos változat és annak megbízhatósága nem igazolt.', ['IPIP · felhasználási feltételek','https://ipip.ori.org/newPermission.htm']],
+ who5:['Az öt válasz összege négyszeres szorzóval kerül a 0–100-as skálára. Az időszak és a pontozás egyezik a WHO-nál közzétett magyar változattal. Mind az öt tétel megfogalmazása eltér.', ['WHO · magyar kérdőív, PDF','https://cdn.who.int/media/docs/default-source/mental-health/five-well-being-index-%28who-5%29/who-5_hungarian.pdf']],
+ pss:['Stauder és Konkolÿ Thege 2006-os mintájában a tíztételes változat belső konzisztenciája 0,85 volt (Cronbach-alfa). A PSYCHE saját fordítására ez az érték nem vihető át. A felhasználási engedély még nincs igazolva.', ['Magyar vizsgálat · 2006','https://real.mtak.hu/58534/'],['Engedélykérés · Carnegie Mellon','https://www.cmu.edu/dietrich/psychology/stress-immunity-disease-lab/scales/index.html']]
+}
+function sourceNote(id){
+ const ref=references[id]
+ return ref?`<details class="source"><summary>Forrásellenőrzés · a magyar változatról</summary><p>${ref[0]}</p>${ref.slice(1).map(([name,url])=>`<a class="tag" href="${url}" rel="noreferrer" target="_blank">${name} ↗</a>`).join('<br>')}</details>`:''
+}
+const traits={
+ O:['Nyitottság','Mikor választasz új ötletet a már bevált megoldás helyett?','Próbálj ki két eltérő módszert ugyanarra az apró feladatra. Melyik működött jobban?'],
+ C:['Lelkiismeretesség','Mennyire segít, ha előre megtervezed egy feladat lépéseit?','Írj fel egy rövid tervet, és hagyj benne helyet egy váratlan változásnak.'],
+ E:['Extraverzió','Melyik társas helyzetben szoktál kezdeményezni?','Figyeld meg, hogyan változik az energiaszinted egy közös program és egy csendes óra után.'],
+ A:['Barátságosság','Mit teszel, ha a másik igénye eltér a sajátodtól?','Egy beszélgetésben foglald össze a másik álláspontját, majd mondd el a saját kérésedet is.'],
+ N:['Neuroticizmus','Milyen helyzetekben veszed észre hamar a feszültséget?','Válassz egy közelmúltbeli eseményt. Írd le külön, mi történt és mire számítottál előtte.']
+}
+function radar(current,old){
+ const keys=Object.keys(traits)
+ const usable=x=>keys.every(k=>x?.d[k]?.[2]===12&&x.d[k][3]===60)
+ if(!usable(current))return ''
+ const point=(i,r)=>[180+Math.sin(i*2*Math.PI/5)*r,170-Math.cos(i*2*Math.PI/5)*r]
+ const shape=x=>keys.map((k,i)=>point(i,typeof x==='number'?x:(x.d[k][1]-12)*2.5)).join(' ')
+ return `<section class="radar"><h3>Az öt vonásod</h3><svg viewBox="0 0 360 328" role="img" aria-label="Big Five, a középpont 12, a külső vonal 60 pont">
+ ${[30,60,90,120].map(r=>`<polygon points="${shape(r)}" fill="none" stroke="currentColor" opacity=".22"/>`).join('')}
+ ${keys.map((k,i)=>`<path d="M180 170L${point(i,120)}" stroke="currentColor" opacity=".28"/><text x="${point(i,146)[0]}" y="${point(i,146)[1]+5}" text-anchor="middle" fill="currentColor">${k}</text>`).join('')}
+ ${usable(old)?`<polygon id="oldShape" points="${shape(old)}" stroke="#b37c3a" stroke-dasharray="6 4" stroke-width="3" fill="none"/>`:''}
+ <polygon points="${shape(current)}" stroke="var(--blue)" fill="var(--blue)" fill-opacity=".16" stroke-width="3"/>
+ ${keys.map((k,i)=>{const [x,y]=point(i,(current.d[k][1]-12)*2.5);return `<circle cx="${x}" cy="${y}" r="5" fill="var(--blue)"/>`}).join('')}</svg>
+ ${usable(old)?'<label><input id="compareBF" type="checkbox" checked> Előző mérés · szaggatott vonal</label>':''}
+ <p>Belül 12, kívül 60 pont. A vonalak 12 pontonként követik egymást. A távolság a saját skálapontodat mutatja, népességi rangsor nélkül.</p>
+ <div class="traitbar">${keys.map(k=>`<button data-trait="${k}" aria-pressed="false">${k} · ${fmt(current.d[k][1])}</button>`).join('')}</div>
+ <div id="reading" aria-live="polite"></div></section>`
+}
+function connectRadar(current,old){
+ if(!$('#reading'))return
+ if($('#compareBF'))$('#compareBF').onchange=e=>$('#oldShape').style.display=e.target.checked?'':'none'
+ const buttons=main.querySelectorAll('[data-trait]')
+ buttons.forEach(b=>b.onclick=()=>{
+  const k=b.dataset.trait,[label,question,idea]=traits[k],v=current.d[k][1],prev=$('#oldShape')?old.d[k][1]:null
+  buttons.forEach(t=>t.setAttribute('aria-pressed',String(t===b)))
+  $('#reading').innerHTML=`<h3>${label} · ${fmt(v)}</h3><p>${prev==null?'Első összehasonlítható mérés.':prev===v?'Az előző érték is ennyi volt.':'Az előző méréshez képest '+fmt(Math.abs(v-prev))+' ponttal '+(v>prev?'magasabb.':'alacsonyabb.')}</p><strong>${question}</strong><p>${idea}</p><a class="tag" href="#notes/bf/trait-${k}">Válasz a naplóban →</a>`
+ })
+ buttons[0].click()
+}
+const weekPrompts=[
+ ['Figyelem','Melyik pillanatban érezted ma igazán jelen magad?'],
+ ['Energia','Mi töltött fel ma, és mi vitt el több energiát a vártnál?'],
+ ['Kapcsolódás','Melyik beszélgetés maradt meg benned? Miért?'],
+ ['Határok','Mire szerettél volna ma több vagy kevesebb időt szánni?'],
+ ['Erősségek','Melyik tulajdonságod segített ma egy konkrét helyzetben?'],
+ ['Kísérlet','Mi volt a héten egy apró változtatás, amit kipróbáltál?'],
+ ['Visszatekintés','Mit vinnél át ebből a hétből a következőbe?']
+]
+function weekData(){
+ const now=new Date(),today=(now.getDay()+6)%7
+ return weekPrompts.map(([title,q],i)=>{
+  const day=new Date(now.getFullYear(),now.getMonth(),now.getDate()+i-today)
+  const date=day.toLocaleDateString('hu-HU',{month:'short',day:'numeric',weekday:'short'})
+  const prompt=day.getFullYear()+'. '+date+' · '+q
+  const completed=state.notes.some(n=>n.text.startsWith(prompt+'\n\n'))
+  return {date,title,prompt,completed,today:i===today}
+ })
+}
+function weekly(){
+ const days=weekData(),today=days.findIndex(d=>d.today)
+ return `<section class="week"><div><span class="tag">HETI ÖNREFLEXIÓ · ${days.filter(d=>d.completed).length} / 7</span><h3>${weekPrompts[today][1]}</h3><a class="tag" href="#notes/week/${today}">${days[today].completed?'Újabb bejegyzés':'Mai bejegyzés'} →</a></div><div class="days">${days.map((d,i)=>`<a href="#notes/week/${i}" aria-label="${d.date} · ${d.title} ${d.completed?'kész':''}" class="${d.today?'today ':''}${d.completed?'written':''}">${['H','K','Sze','Cs','P','Szo','V'][i]}<b>${d.completed?'✓':'·'}</b></a>`).join('')}</div></section>`
+}
+function routes(){
+ main.innerHTML='<h1>Önismereti utak</h1>'+weekly()+paths.map(([name,desc,list])=>{
+  const todo=list.filter(k=>!latest(k)),next=todo.find(k=>state.drafts[k])||todo[0]
+  return `<section class="sp pane"><div class="row"><h2>${name}</h2><span class="tag">${list.length-todo.length} / ${list.length} kész</span></div><progress value="${list.length-todo.length}" max="${list.length}"></progress><p>${desc} · ${todo.length?'Hátralévő tesztek · kb. '+todo.reduce((n,k)=>n+C[k].min,0)+' perc':'Minden tesztet kitöltöttél.'}</p>
+  <a class="btn" href="${next?'#info/'+next:'#profile/'+list[0]}">${next?(state.drafts[next]?'Folytatás · ':'Következő · ')+esc(C[next].n):'Profil megnyitása'} →</a><details><summary>Az út állomásai</summary><div class="grid sp">${list.map(card).join('')}</div></details></section>`
+ }).join('')
+}
 function profile(id){
  const done=ids.filter(k=>latest(k))
  const pick=ids.includes(id)?id:latest('bf')?'bf':state.history[0]?.id||'bf'
@@ -367,11 +441,11 @@ function profile(id){
  const links=[...new Set([related(pick),...ids.filter(k=>related(k)===pick),...ids.filter(k=>C[k].cat===m.cat)])].filter(k=>k&&k!==pick).slice(0,5)
  const goals=state.goals
  const rows=r?Object.entries(r.d):[]
- const prev=state.history.find(x=>x.id===pick&&x.time<r.time)
+ const prev=r&&state.history.find(x=>x.id===pick&&x.time<r.time)
  main.innerHTML=`<div class="row"><div><span class="tag">SZEMÉLYES PROFIL · ${done.length} / 59</span><h1>A saját mintáim</h1></div>
  <select id="focusTest" aria-label="Kiemelt kérdőív">${[...done,...ids.filter(k=>!latest(k))].map(k=>`<option value="${k}" ${k===pick?'selected':''}>${latest(k)?'✓ ':''}${esc(C[k].title)}</option>`).join('')}</select></div>
  <div class="profilegrid"><section class="pane"><span class="tag">${esc(m.cat)}</span><h2>${esc(m.title)}</h2>
- ${r?`<small>Legutóbb · ${stamp(r.time)}</small><p>${clean(r.h||m.what)}</p>
+ ${r?`<small>Legutóbb · ${stamp(r.time)}</small><p>${clean(r.h||m.what)}</p>${pick==='bf'?radar(r,prev):''}
  ${rows.map(([k,[name,v,lo,hi]])=>{
   const earlier=prev?.d[k],comparable=earlier&&earlier[2]===lo&&earlier[3]===hi
   return `<div class="axis"><div class="row"><strong>${clean(name)}</strong><b>${fmt(v)}</b></div><progress max="${hi-lo}" value="${v-lo}"></progress><div class="row"><small>${lo} – ${hi}</small><small>${comparable?'Előző mérés · '+fmt(earlier[1]):''}</small></div></div>`
@@ -386,6 +460,7 @@ function profile(id){
  <form id="goalForm" class="tools"><input required maxlength="250" aria-label="Új cél" placeholder="Például pénteken felírok három feltöltő pillanatot."><input type="date" aria-label="Határidő"><button class="btn">Cél hozzáadása</button></form>
  <small>Az új cél ehhez a kérdőívhez kapcsolódik · ${esc(m.title)}</small>
  ${goals.map((g,j)=>`<div class="row goal"><label><input data-goal="${j}" type="checkbox" ${g.done?'checked':''}><span>${esc(g.text)}</span></label><a class="tag" href="#profile/${g.id}">${esc(C[g.id].n)} ${esc(g.due)}</a><button data-drop="${j}">Törlés</button></div>`).join('')}</section>`
+ if(pick==='bf')connectRadar(r,prev)
  $('#focusTest').onchange=e=>location.hash='profile/'+e.target.value
  const refresh=()=>{save();profile(pick);$('#goalForm').scrollIntoView({block:'center'})}
  $('#goalForm').onsubmit=e=>{
@@ -417,9 +492,9 @@ function route(){
  else if(view==='info'&&valid)info(id)
  else if(view==='test'&&valid)question(id)
  else if(view==='result'&&r)result(r)
- else if(view==='notes')notes(valid?id:null)
+ else if(view==='notes')notes(valid||id==='week'?id:null)
  else if(view==='settings')settings()
- else if(view==='paths')main.innerHTML='<h1>Önismereti utak</h1>'+paths.map(([name,desc,list])=>`<section class="sp"><h2>${name}</h2><p>${desc} · ${list.reduce((s,id)=>s+C[id].min,0)} perc</p><div class="grid">${list.map(card).join('')}</div></section>`).join('')
+ else if(view==='paths')routes()
  else if(view==='history')panel('<div class="row"><h2>Eredményeim</h2><a class="tag" href="#reports">Riport készítése →</a></div>'+Object.keys(state.drafts).map(card).join('')+(state.history.map(x=>`<a href="#result/${x.time}" class="card sp"><small>${stamp(x.time)}</small><h3>${esc(C[x.id].title)}</h3>${clean(x.h)} →</a>`).join('')||'<p>Itt találod majd a befejezett méréseidet.</p><a class="btn" href="#home">Tesztet választok</a>'))
  else home()
  main.focus();scrollTo(0,0)
