@@ -1,0 +1,159 @@
+import {loadReading} from './reading-index.mjs'
+import {catalog} from './catalog.mjs'
+import {scaleLabels,fieldScenes} from './examples8.mjs'
+import {cases8} from './cases8.mjs'
+import {schemaCases8,compare81} from './schema8.mjs'
+import {probes8,schemaProbes8} from './questions8.mjs'
+import {sources8} from './glossary8.mjs'
+export const lessons9=[
+['Védekezés','Mit próbálok megóvni?','dynamic','Egy elutasított pályázat után könnyű azt mondani, hogy soha nem is érdekelt az állás. A magyarázat akár igaz is lehet. A racionalizálás lehetősége akkor érdekes, ha a jól hangzó indok mellett eltűnik valami, ami előtte fontos volt.','Projekciónak nevezik a saját belső tartalom másnak tulajdonítását. Az „ő irigy rám” mondat önmagában ezt nem bizonyítja. Az elfojtás elméleti fogalma tudattalan folyamatra utal. Más, amikor tudatosan későbbre hagysz egy nehéz témát. Emlékezetkiesésből egyikre sem lehet következtetni.','A csalódás tompítása időt adhat. Ha minden kritikát azonnal félresöprök, a tanuláshoz szükséges részleteket is elveszíthetem.','A párod csalódottnak lát, de te rögtön felsorolod, miért jobb így. Mi változna, ha az indokok előtt az érzést is megneveznéd?','Elutasították az ötleted. A kollégád megkérdezi, mit gondolsz a döntésről.','Úgyis rossz projekt lett volna.','Ez rövidre zárja a beszélgetést. Ha valóban volt gond a projekttel, nevezz meg egy konkrétumot.','Csalódott vagyok. Holnap rákérdezek, mi hiányzott.','Időt hagysz az érzésre és nyitva tartasz egy tanulási lehetőséget. A visszajelzést utána is mérlegelheted.','Nem szeretném most megbeszélni.','Jogos lehet a magánszféra védelme. Ha később mégis beszélnél róla, jelezd, mikor.','Írd két oszlopba, amit a döntés előtt reméltél, és ahogyan utólag magyaráztad.','Melyik mondatodban férne meg egyszerre csalódás és megkönnyebbülés?'],
+['Kötődés','Mi történik közöttünk, amikor távolodunk?','attach','Egy elmaradt válasz kétféle bizonytalanságot is kelthet. Az egyik fél azt kérdezi, fontos-e még. A másik azt, lesz-e elég ideje megnyugodni. Ugyanaz az ember más helyzetben másik szerepbe kerülhet.','Kövesd a kölcsönhatást. Egy újabb üzenet a küldőnek kapcsolatkeresés, a fogadónak sürgetés lehet. Ha ettől még távolabb húzódik, a csend tovább növelheti a bizonytalanságot. A kölcsönhatás leírása nem teszi egyenlővé a felelősséget bántó viselkedés esetén.','A közelség keresése segíthet helyreállítani a kapcsolatot. A tér igénye segíthet lehiggadni. A közös időpont hidat adhat a kettő között.','A társad szünetet kér vita közben. Más érzés, ha tudod, hogy vacsora után visszatértek rá?','Egy közös munka után a társad azt írja, hogy most egyedül lenne. Nincs megbeszélve a folytatás.','Azonnal tisztázzuk, különben nem tudok figyelni.','Világossá teszed a sürgető igényt, de kevés mozgástér marad. Mi az, ami tényleg nem várhat?','Rendben, este hétkor rákérdezhetek, hogy vagy?','Van kapaszkodó, és a másik módosíthatja az időpontot. A visszatérés betartása külön megfigyelés.','Akkor én sem fogok keresni.','Átmenetileg védhet az újabb csalódástól. A másik viszont nem feltétlenül tudja, hogy vársz rá.','Írd le, mire lenne szükséged a szünet előtt, alatt és után.','Melyik kérés hagy mindkét félnek valódi választási lehetőséget?'],
+['Korai tapasztalatok','Régi szabály vagy mai körülmény?','origins81','A „csak akkor kérhetek, ha már mindent megpróbáltam” szabály egy időben segíthetett eligazodni. A jelenben érdemes külön megfigyelni, hogy valóban nincs segítség, vagy előre erre számítasz.','A gyermekkori tapasztalatokat vizsgáló kutatások csoportszintű összefüggései nem rekonstruálják egy ember múltját. Csak olyan emlékkel dolgozz, amely magától hozzáférhető és elég biztonságos. A jelenből vett példa önmagában is elég.','Az önállóság erőforrás. Akkor lehet költséges, ha kimerülésig kell várnod ahhoz, hogy elfogadható legyen a segítség.','Otthon automatikusan átveszed a szervezést. Tudja-e a másik, melyik feladatot adnád át szívesen?','Egy túlterhelt héten egy kolléga felajánlja, hogy átvesz egy részfeladatot.','Majd megoldom egyedül.','Megmarad a kontroll. Nézd meg, valóban kevesebb munka-e egyedül befejezni, mint átadni egy darabot.','Átnéznéd holnap délig az első oldalt?','Egyértelmű a feladat és a határidő. A visszajelzésből kiderülhet, mennyire működik most az együttműködés.','Vedd át az egészet.','Nagy teher kerülhet le rólad. Tisztázzátok, erre szólt-e az ajánlat, és ki felel a végső változatért.','Fejezd be a mondatot egy régi és egy mai változatban. „Akkor kérhetek segítséget, ha…”','Ki mellett működik másképp ez a szabály?'],
+['Személyiség','Mikor válik egy erősség költségessé?','traits','A gyakori viselkedés és a pillanatnyi döntés eltérhet. Lehetsz rendszerint alapos, miközben sürgős helyzetben gyorsan döntesz. Érdemes összevetni a határidőt, a tétet és a rendelkezésre álló információt.','A vakfoltot konkrét eltéréseken keresd. Te gondosságot látsz az újabb ellenőrzésben, a társad késést tapasztal. A szándék és a hatás egyszerre lehet valós. Egyetlen visszajelzésből ne alkoss állandó jellemrajzot.','Az alaposság kiszűrheti a hibákat. Ha nincs közös befejezési feltétel, felemésztheti a javításra szánt időt.','Közös utazás előtt részletes tervet készítesz. Melyik rész ad mindkettőtöknek biztonságot, és hol lenne jó szabadon dönteni?','Egy belső vázlatot várnak tőled. A lényeg kész, az ábrákon még javítanál.','Minden részletet újra ellenőrzök.','Nagy tétű anyagnál indokolt lehet. Belső vázlatnál a késői visszajelzés lehet a nagyobb költség.','Elküldöm vázlatként, jelzem a két nyitott pontot.','A többiek időben reagálhatnak. Mondd meg azt is, mely számok ellenőrzöttek már.','Átadom magyarázat nélkül.','Gyors, de könnyen véglegesnek tekinthetik. Mi az az egy mondat, ami ezt megelőzné?','Kérj egy konkrét példát arra, mikor segített és mikor lassított ugyanaz a szokásod.','Milyen jelből tudod legközelebb, hogy érdemes váltani?'],
+['Érzelemszabályozás','Mi fér el az érzés és a válasz között?','regulation','Különítsd el az eseményt, a testi változást, az érzés nevét és a cselekvési késztetést. Az, hogy valaki félbeszakít, megfigyelhető. A „semmibe vesz” már értelmezés. A kettő közötti különbség új válaszokat tehet elérhetővé.','Ha bizonytalan vagy az érzés nevében, próbálj két lehetőséget. A düh egy határ jelzését, a zavar tisztázást tehet fontossá. Ugyanaz a testi jel többféle állapotot kísérhet, önmagában nem dönti el, melyik van jelen.','A gyors reakció időben jelezhet problémát. Egy rövid szünet annak eldöntésében segíthet, mit érdemes ténylegesen kimondani.','Fáradtan érsz haza, és egy hétköznapi kérdés számonkérésnek hangzik. Mit hallottál szó szerint?','Egy megbeszélésen kétszer félbeszakítanak. Észreveszed, hogy egyre gyorsabban beszélsz.','Felemelem a hangom.','Lehet, hogy visszakapod a szót, de a hangerőre terelődhet a figyelem. Mi a legfontosabb befejezendő mondat?','Szeretném befejezni ezt a gondolatot, aztán meghallgatlak.','Megnevezed a kívánt változást. Ha megint félbeszakítanak, kérhetsz segítséget a moderátortól.','Most inkább leírom és később visszatérek rá.','Ez működhet, ha később is van döntési tér. Mikorra kell eljutnia az információnak a többiekhez?','Egy enyhe feszültségnél jegyezz fel egy testi jelet, két lehetséges érzést és egy szándékosan választott választ.','Mi változott az érzés erősségében, és mi változott a helyzetben?'],
+['Határok','Hogyan fogalmazzak világos kérést?','mind','A megfigyelés, a kérés és a saját határ külön mondatba fér. „Ma kétszer változott a kezdés. Meg tudjuk erősíteni a holnapit? Ha délutánig nincs időpont, másik napot választok.” Az utolsó mondat a saját döntésedről szól.','A másik szándékát nem mindig ismered. Kérdezz rá, és külön figyeld, hogy a megállapodás a gyakorlatban működik-e. Fenyegetés vagy kényszer esetén hagyd ki a konfrontációt, és helyezd előre a biztonságot.','A rugalmasság segíthet együttműködni. Ha az alkalmazkodás költsége mindig ugyanarra az emberre jut, a megállapodás felülvizsgálatra szorulhat.','Megbeszélt közös idő helyett a párod más programot szervez. Melyik fáj inkább, az elmaradt este vagy az egyeztetés hiánya?','Zárás előtt újabb feladatot kapsz. Két korábbi vállalásod határideje ma jár le.','Megoldom ma mindhármat.','Lehet, hogy most belefér. Gondold végig, melyik vállalás minősége vagy a saját pihenésed kerül veszélybe.','Ma kettő fér bele. Melyiket tegyük holnapra?','A másik fél látja a döntés következményét. Érdemes írásban is rögzíteni az új sorrendet.','Ez most nem fér bele.','Rövid és világos határ. Ha van mozgástér, hozzáadhatod, hogy mikor tudsz visszatérni rá.','Fogalmazz meg egy kérést úgy, hogy a másik nemet is mondhasson. Írd mellé, mit teszel ebben az esetben.','A válasz után mindketten ugyanúgy értettétek a következő lépést?']
+]
+const e9=x=>String(x??'').replace(/<[^>]*>/g,' ').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const link9=(url,text)=>'<a class="pill9" href="#'+url+'">'+e9(text)+' ↗</a>'
+const source9=k=>{
+ const [author,type,url]=sources8[k]
+ return '<a class="ref9" target="_blank" rel="noopener noreferrer" href="'+(url.startsWith('https:')?url:'https://pubmed.ncbi.nlm.nih.gov/'+url+'/')+'">'+e9(type)+' · '+e9(author)+' ↗</a>'
+}
+const titles9=['Mit jelent?','Milyen előzmények jöhetnek szóba?','Szükséglet és erőforrás','Kiváltó helyzet','Belső mondat','Közeli kapcsolatban','Munkahelyen','Védekezés és alkalmazkodás','Mi tarthatja fenn?','Mikor lehet előny?','Mit érdemes különválasztani?','Egy másik lehetőség','Hogyan mondhatom el?','Saját gyakorlat','Források és korlátok']
+const topic9=id=>[['des','scs','saps','rses','bfne'],['kotodes','ecr','love','las','imago','ucla','sisses','sdi','nsss','saq','ssss','iief','pedt'],['ysq','smi','bpns'],['bf','via','pvq','fti','grit','gse','kolbe','mlq','lotr','swls','gq6'],[],['tki','gott','apo','uwes','cbi']].findIndex(x=>x.includes(id))
+const heading9=(n,name,subtitle)=>'<section class="banner9"><div><small>PSYCHE / '+n+'</small><h1>'+e9(name)+'</h1><p>'+e9(subtitle)+'</p></div>'+art9(n.length)+'</section>'
+function art9(n){
+ return '<svg class="art9" viewBox="0 0 300 230" aria-hidden="true"><circle cx="150" cy="115" r="95" fill="#69dcc5" opacity=".09"/>'+Array.from({length:24},(_,i)=>'<ellipse cx="150" cy="115" rx="'+(46+i*1.6)+'" ry="104" fill="none" stroke="'+(i%3?'#8ce7d7':'#ffc697')+'" stroke-width=".95" opacity=".72" transform="rotate('+(i*(5+n%5))+' 150 115)"/>').join('')+'<circle cx="150" cy="115" r="12" fill="#ffce91"/><circle cx="235" cy="56" r="6" fill="#fff"/></svg>'
+}
+export function gateway9(){
+ return '<a class="gate9" href="#studio9"><span><small>PSYCHE 9.0 · ÖNISMERETI MŰHELY</small><b>Mi történik bennem?</b>Hat témakör, döntési helyzetek és saját gyakorlási terv</span>'+art9(3)+'<strong>↗</strong></a>'
+}
+const nav9=()=>'<div class="rail9">'+link9('studio9','Műhely')+link9('insight9','Összkép')+link9('plan9','Gyakorlási terv')+link9('lexicon','Enciklopédia')+'</div>'
+export function chapter9(id,key){
+ const slug=id+'.'+key
+ if(!Object.hasOwn(fieldScenes,slug))return ''
+ const topic=topic9(id)<0?4:topic9(id),l=lessons9[topic],c=catalog[id]
+ const [src,event,thought,feeling,response,effect,other,focus]=schemaCases8[slug]||cases8[id]
+ const [scene,phrase,task]=fieldScenes[slug],ys=id==='ysq'?compare81[key]:null
+ const probe=probes8[slug]||schemaProbes8[slug],scope=schemaCases8[slug]?'Skálapélda':'Kérdőívpélda'
+ const entries=[
+ ['Kérdőív',c.what], [ys?'Séma':'Témakör',ys?ys[1]:l[4]+' Mióta ismerős ez a helyzet, és mikor alakult másképp?'],
+ ['Önreflexió',probe+' Milyen igényedet vagy értékedet szeretnéd itt megőrizni?'],
+ ['Skálapélda',scene],[scope,event+' „'+thought+'” '+feeling],['Témakör',l[6]],['Témakör',l[7]+' Egy lehetséges válasz: „'+l[10]+'” '+l[11]],
+ [scope,response+' Mitől óvhat ez a reakció rövid távon? Van egyszerűbb magyarázat, például időhiány vagy fáradtság?'],
+ [scope,effect+' Mi történne, ha legközelebb egyetlen ponton változtatnál?'],['Témakör',l[5]],
+ [ys?'Séma':'Kérdőív',ys?ys[2]:focus+' Milyen ellenpéldát találsz a saját hetedből?'],
+ [scope,ys?ys[3]:other],['Skálapélda','„'+phrase+'”'],['Skálagyakorlat',task+' '+(ys?ys[4]:probe)],
+ ['Kérdőív',c.ver+' '+c.limit+' A témakör példái fiktívek. A hivatkozások háttéranyagok, nem igazolják a helyi tesztváltozatot.']]
+ return heading9('OLVASÓ · 15 RÉSZ',scaleLabels[id][key],c.n)+'<div class="rail9">'+link9('read/'+id+'/'+key,'Eredeti skálaleírás')+link9('lesson9/'+topic,l[0])+link9('work8/'+id+'/'+key,'Saját helyzet')+'</div><div class="reader9">'+entries.map(([kind,body],i)=>'<details '+(i===0?'open':'')+'><summary><b>'+String(i+1).padStart(2,'0')+'</b>'+titles9[i]+'</summary><small>'+kind+'</small><p>'+e9(body)+'</p>'+(i===14?[...new Set([src,l[2]])].map(source9).join(''):i===10&&ys?link9('chapter9/ysq/'+ys[0],scaleLabels.ysq[ys[0]]):i===13?link9('work8/'+id+'/'+key,'Megfigyelés leírása'):'')+'</details>').join('')+'</div>'
+}
+function lesson9(i){
+ const l=lessons9[i]
+ return heading9('0'+(i+1)+' · '+l[0],l[1],l[3])+'<div class="split9"><article class="sheet9"><h2>Mit érdemes észrevenni?</h2><p>'+l[4]+'</p><p>'+l[5]+'</p><h3>Közeli kapcsolatban</h3><p>'+l[6]+'</p>'+source9(l[2])+'</article><section class="sheet9"><small>FIKTÍV HELYZET · PRÓBÁLD KI</small><h2>Mit választanál?</h2><p>'+l[7]+'</p>'+[8,10,12].map((j,k)=>'<button class="choice9" aria-pressed="false" data-option9="'+j+'">'+String.fromCharCode(65+k)+' · '+l[j]+'</button>').join('')+'<div role="status" id="feedback9"></div></section></div><section class="sheet9"><h2>Vidd magaddal</h2><p>'+l[14]+'</p><p>'+l[15]+'</p>'+link9('plan9/'+i+'/30','Terv ehhez a témához')+link9('lesson9/'+((i+1)%6),'Következő téma')+'</section>'
+}
+const prompts9=[
+ 'Írj le egy helyzetet értelmezés nélkül.','Mit vártál előre? Mi történt ténylegesen?','Mi volt az első jel, amit észrevettél?','Mit szerettél volna abban a pillanatban?','Keress egy kivételt. Mi volt akkor más?',
+ 'Mi segített a megszokott reakcióban?','Mi volt az ára később?','Mi lehet egy másik magyarázat?','Mi függött a körülményektől?','Fogalmazd meg, mi az, amit még nem tudsz.',
+ 'Válassz egy apró, visszafordítható változtatást.','Próbáld el egy mondatban.','Milyen feltétel mellett biztonságos kipróbálni?','Mi segítene megállni, ha túl sok lenne?','Próbáld ki, vagy képzeld el egy kis tétű helyzetben.',
+ 'Mit vettél észre közvetlenül utána?','Miben tért el a hatás a szándékodtól?','Mire lenne szükséged egy újabb próbához?','Milyen visszajelzést kérnél?','Melyik lépésen változtatnál?',
+ 'Melyik saját erősséged segített?','Melyik erőforrás hiányzott?','Fogalmazz meg egy határt.','Írd le, mire mondanál igent.','Mikor lenne célszerű inkább pihenni?',
+ 'Mi ismétlődött legalább kétszer?','Mi mond ellent az első értelmezésednek?','Mit tartanál meg egy nehéz héten is?','Mi legyen az emlékeztető jeled?','Nézd vissza az első napot. Mi változott, mit hagynál el?']
+const phases9=['Saját reakció egy ismerős helyzetben','Ugyanez egy másik kapcsolatban vagy közegben','Önálló alkalmazás egy új helyzetben']
+export function day9(i,d){
+ const l=lessons9[i],p=Math.floor((d-1)/30),j=(d-1)%30
+ return [phases9[p], [l[7],l[6],l[14],l[15],l[5],l[1]][Math.floor(j/5)],prompts9[j]]
+}
+function plan9(main,state,save,i,key){
+ const len=[30,60,90].includes(+key)?+key:30,l=lessons9[i]
+ const tag=d=>'[PSYCHE 9 · '+l[0]+' · '+d+'. nap] '
+ const done=new Map()
+ for(const n of state.notes){if(n.id!==null||!n.text.startsWith('[PSYCHE 9 · '))continue
+ const d=Number(n.text.match(/ · (\d+)\. nap\]/)?.[1])
+ if(n.text.startsWith(tag(d))&&!done.has(d))done.set(d,n.text.slice(tag(d).length))}
+ const days=Array.from({length:len},(_,j)=>j+1)
+ function show(d){
+ const [phase,context,task]=day9(i,d),count=days.filter(n=>done.has(n)).length
+ main.innerHTML=nav9()+heading9('GYAKORLÁS',l[0],l[1])+'<section class="sheet9"><label>Témakör <select id="path9">'+lessons9.map(([title],n)=>'<option value="'+n+'" '+(n===i?'selected':'')+'>'+title+'</option>').join('')+'</select></label><div class="rail9">'+[30,60,90].map(n=>'<a class="pill9" aria-current="'+(n===len?'page':'false')+'" href="#plan9/'+i+'/'+n+'">'+n+' nap</a>').join('')+'</div><p>A hosszabb terv folytatja a rövidebbet. Saját tempóban haladhatsz. A mentett válaszok a helyi naplóban jelennek meg.</p><progress max="'+len+'" value="'+count+'"></progress> '+count+' / '+len+' nap<div class="dates9">'+days.map(n=>'<button data-day9="'+n+'" aria-current="'+(d===n?'step':'false')+'">'+n+(done.has(n)?' ✓':'')+'</button>').join('')+'</div></section><form id="task9" class="sheet9"><small>'+d+'. NAP · '+phase+'</small><p>'+context+'</p><h2>'+task+'</h2>'+(done.has(d)?'<p>Legutóbb · '+e9(done.get(d))+'</p>':'')+'<label>Saját megfigyelés<textarea required maxlength="1600" rows="3"></textarea></label><button class="btn">Mentés a naplóba</button> '+link9('journal6','Napló')+'<p role="status"></p></form>'
+ main.querySelector('#path9').onchange=e=>location.hash='plan9/'+e.target.value+'/'+len
+ main.querySelectorAll('[data-day9]').forEach(b=>b.onclick=()=>{show(+b.dataset.day9);main.querySelector('textarea').focus()})
+ main.querySelector('form').onsubmit=e=>{
+ e.preventDefault();const text=main.querySelector('textarea').value.trim()
+ if(!text){main.querySelector('form [role=status]').textContent='Írj egy rövid megfigyelést.';return}
+ state.notes.unshift({id:null,text:tag(d)+text,time:Date.now()});save();done.set(d,text)
+ show(days.find(n=>!done.has(n))||d)
+ main.querySelector('form [role=status]').textContent='A(z) '+d+'. nap bejegyzése mentve.'+(days.every(n=>done.has(n))?' A terv végére értél.':'')
+ }
+ }
+ show(days.find(n=>!done.has(n))||len)
+}
+export function insight9(history,groups){
+ const latest=new Map()
+ for(const r of history)if(!latest.has(r.id)||latest.get(r.id).time<r.time)latest.set(r.id,r)
+ const covered=new Set(groups.flatMap(g=>g[2]))
+ const sets=[...groups,['További nézőpontok','Mi egészíti ki az eddigi képet?',Object.keys(catalog).filter(id=>!covered.has(id)),'Milyen körülmények között töltötted ki ezeket a teszteket?']]
+ const blocks=sets.map(([title,q,ids,prompt])=>{
+ const records=ids.filter(id=>latest.has(id))
+ if(!records.length)return ''
+ return '<article class="sheet9"><small>'+title+' · '+records.length+' mérés</small><h2>'+q+'</h2>'+records.map(id=>{
+ const r=latest.get(id),prev=history.filter(h=>h.id===id&&h.time<r.time).sort((a,b)=>b.time-a.time)[0]
+ return '<details class="result9"><summary>'+e9(catalog[id].n)+' · '+new Date(r.time).toLocaleDateString('hu-HU')+'</summary>'+Object.entries(r.d||{}).map(([k,v])=>{
+ const old=prev?.d?.[k],same=old&&old[0]===v[0]&&old[2]===v[2]&&old[3]===v[3]&&prev.revision===r.revision
+ return '<p>'+e9(v[0])+' · <b>'+e9(v[1])+'</b> ('+e9(v[2])+'–'+e9(v[3])+')'+(same?' · korábban '+e9(old[1])+' ('+new Date(prev.time).toLocaleDateString('hu-HU')+')':'')+'</p>'+(Object.hasOwn(fieldScenes,id+'.'+k)?link9('chapter9/'+id+'/'+k,'Fejezet'):'')
+ }).join('')+link9('read/'+id,'Értelmezés')+'</details>'
+ }).join('')+'<p>'+prompt+'</p>'+(records.length>1?'<p>'+e9(catalog[records[0]].n)+' és '+e9(catalog[records[1]].n)+' · Keress egy helyzetet, amelyben mindkét szempont megjelent, majd egyet, amelyben különváltak.</p>':ids.find(k=>!latest.has(k))?link9('info/'+ids.find(k=>!latest.has(k)),'Másik nézőpont'):'')+'</article>'
+ }).filter(Boolean)
+ return heading9('SZEMÉLYES ÖSSZKÉP',latest.size+' kérdőív · '+blocks.length+' témakör','A legutóbbi teljes méréseid saját skálájukon. A közös téma önmagában nem bizonyít kapcsolatot. A kitöltés ideje és a kérdezett időszak is eltérhet.')+(blocks.length?'<div class="split9">'+blocks.join('')+'</div>':'<section class="sheet9"><h2>Az első mentett mérés után itt látod az eredményed.</h2>'+link9('home','Kérdőívek')+link9('demo6','Mintaprofil')+'</section>')+link9('patterns','Tesztek közötti jelzések')+link9('portrait','Teljes térkép')
+}
+export function render9({main,state,save,view,id,groups}){
+ const key=location.hash.split('/')[2],i=/^[0-5]$/.test(id)?+id:0
+ if(view==='plan9')return plan9(main,state,save,i,key)
+ const page=view==='chapter9'?chapter9(id,key):view==='insight9'?insight9(state.history,groups):view==='lesson9'?lesson9(i):''
+ main.innerHTML=nav9()+(page||heading9('MŰHELY','Mi történik bennem?','Válassz egy élethelyzetet. Próbálj ki több választ, majd figyeld meg, mi változik egy saját példádban.')+'<div class="grid9">'+lessons9.map(([title,q],n)=>'<a href="#lesson9/'+n+'" class="tile9"><small>0'+(n+1)+' · '+title+'</small>'+symbol9(n)+'<h2>'+q+'</h2><b>Eset megnyitása ↗</b></a>').join('')+'</div>'+link9('lexicon','A 248 skála fejezetei'))
+ if(view==='chapter9')enrich9(main,id,key)
+ main.querySelectorAll('[data-option9]').forEach(b=>b.onclick=()=>{
+ main.querySelectorAll('[data-option9]').forEach(t=>t.setAttribute('aria-pressed',String(t===b)))
+ main.querySelector('#feedback9').textContent=lessons9[i][Number(b.dataset.option9)+1]
+ })
+}
+
+function symbol9(n){
+ const draw=(m,fn)=>Array.from({length:m},(_,j)=>fn(j)).join('')
+ const stroke=i=>' fill="none" stroke="'+(i%4?'#95e8de':'#ffce99')+'" stroke-width="1.5"'
+ const dot=(x,y,r=8)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="#ffcf96"/>'
+ const curve=(i,d)=>'<path d="'+d+'"'+stroke(i)+'/>'
+ const ring=(x,y,r,i)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'"'+stroke(i)+'/>'
+ const motifs=[
+ draw(12,i=>curve(i,'M150 '+(15+7*i)+' Q195 '+(41+6*i)+' '+(244-8*i)+' '+(45+6*i)+' Q'+(246-7*i)+' 156 150 '+(216-9*i)+' Q'+(54+7*i)+' 156 '+(56+8*i)+' '+(45+6*i)+' Q105 '+(41+6*i)+' 150 '+(15+7*i)))+dot(150,110),
+ draw(10,i=>ring(103,115,29+6*i,i)+ring(197,115,29+6*i,i+1))+dot(103,115)+dot(197,115),
+ draw(12,i=>curve(i,'M150 203 Q150 '+(157-i*8)+' '+(48+i*18)+' '+(103-Math.sin(i*Math.PI/11)*70))+dot(48+i*18,103-Math.sin(i*Math.PI/11)*70,5))+dot(150,203),
+ draw(12,i=>'<ellipse cx="150" cy="73" rx="26" ry="60" transform="rotate('+i*30+' 150 115)"'+stroke(i)+'/>')+dot(150,115),
+ draw(15,i=>curve(i,'M15 '+(66+i*7)+' C110 '+(-70+16*i)+' 168 '+(288-i*13)+' 285 '+(65+i*7)))+dot(150,115),
+ draw(11,i=>curve(i,'M'+(28+i*10)+' 190 V95 Q'+(28+i*10)+' '+(18+i*6)+' 144 '+(18+i*6))+curve(i,'M'+(272-i*10)+' 40 V135 Q'+(272-i*10)+' '+(212-i*6)+' 156 '+(212-i*6)))+dot(150,115)]
+ return '<svg class="art9" viewBox="0 0 300 230" aria-hidden="true">'+motifs[n]+'</svg>'
+}
+function enrich9(main,id,key){
+ const target=main.querySelector('.reader9')
+ if(!target)return
+ loadReading(id).then(book=>{
+ if(!target.isConnected||!book)return
+ const sections=target.querySelectorAll('details')
+ const add=(i,title,values)=>{
+ const lines=[].concat(values||[]).filter(x=>typeof x==='string'&&x.trim())
+ if(lines.length)sections[i].insertAdjacentHTML('beforeend','<small>'+title+'</small>'+lines.map(x=>'<p>'+e9(x)+'</p>').join(''))
+ }
+ const x=book.deep?.[key]
+ if(x){
+ add(0,'Séma',x.mitJelent);add(1,'Lehetséges háttér',x.gyoker);add(2,'Szükséglet',x.szukseglet);add(3,'Helyzetek',book.links?.[key]?.triggerek);add(5,'Kapcsolatok és munka',x.kapcsolat)
+ for(const [k,t] of [['megadas','Megadás'],['elkerules','Elkerülés'],['tulkomp','Túlkompenzálás']])add(7,t,x.megkuzdes?.[k])
+ }else{
+ const sc=book.skalak?.[id==='kotodes'?({anx:'anxiety',avo:'avoidance'}[key]||key):key]
+ add(0,'Kérdőív · háttér',book.bevezeto)
+ for(const [k,t] of [['lo','Alacsonyabb'],['mid','Köztes'],['hi','Magasabb']])add(0,t+' érték · általános leírás',sc?.[k])
+ add(1,'Kérdőív · lehetséges előzmények',book.gyoker)
+ add(3,'Kérdőív · mindennapok',book.mindennap)
+ add(8,'Kérdőív · fennmaradás',book.fennmarad)
+ add(11,'Kérdőív · további lépések',book.lepesek)
+ add(13,'Kérdőív · önreflexió',book.kerdesek)
+ }
+ }).catch(()=>{target.insertAdjacentHTML('afterbegin','<p>A kiegészítő olvasmány nem töltődött be. Próbáld meg újra online.</p>')})
+}

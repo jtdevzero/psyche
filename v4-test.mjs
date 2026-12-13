@@ -175,6 +175,20 @@ for(const [kind,title,desc,path,src] of index8()){
  assert.ok(!body.includes('undefined'),path)
 }
 assert.equal(questions8.size,248)
+import {chapter9,lessons9,day9} from './studio9.mjs'
+for(const [kind,,,path] of index8()){
+ if(kind!=='Skála')continue
+ const html=chapter9(...path.split('/').slice(1))
+ assert.equal(html.match(/<summary>/g)?.length,15,path)
+ assert.ok(!/undefined|\[object Object\]/.test(html),path)
+}
+assert.equal(lessons9.length,6)
+for(const [i,l] of lessons9.entries()){
+ assert.ok(sources8[l[2]]&&l.length===16&&l.every(Boolean))
+ const days=Array.from({length:90},(_,j)=>day9(i,j+1).join(' '))
+ assert.equal(new Set(days).size,90)
+}
+console.log('OK: 248 fejezet, 6 eset, 3 gyakorlási szakasz')
 import {compare81} from './schema8.mjs'
 assert.equal(Object.keys(compare81).length,19)
 for(const [key,fields] of Object.entries(compare81)){

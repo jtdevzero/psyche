@@ -54,6 +54,7 @@ export function depth8(id,key){
  const excerpt=concepts8.map(([k,name],i)=>k===src?list8('concept8/'+i,name):'').filter(Boolean).slice(0,4).join('')
  return '<section class="study8"><small>PSZICHOLÓGIAI HÁTTÉR · '+html8(title)+'</small><h3>Mit érdemes különválasztani?</h3><p>'+html8(focus)+'</p>'+
  (id==='ysq'?'<p>A hivatkozott sémamodell 18 sémát ír le. Ez a kérdőív a társas nemkívánatosságot külön kezeli, így 19 skálát mutat.</p>':'')+
+ list8('chapter9/'+id+'/'+key,'Részletes fejezet · 15 rész')+
  '<p class="question8">'+html8(questionsFor8(id,key))+'</p>'+
  (id==='ysq'?contrast81(key):'')+
  '<details class="walk8"><summary>Élethelyzet lépésről lépésre</summary><p>Fiktív példa '+(specific?'ehhez a skálához':'a teljes kérdőív témájához')+'. Nyisd le a pontokat a saját kérdéseidhez.</p><ol class="flow8">'+[event,thought,feeling,response,effect,other].map((v,i)=>'<li><details><summary><b>'+stages8[i]+'</b><span>'+html8(v)+'</span></summary><p>'+guide8[i]+'</p></details></li>').join('')+'</ol><p>Ha a következményt az eredeti gondolat bizonyítékának tekintjük, a kör újraindulhat. Az utolsó pont egy lehetséges elágazás.</p></details>'+
