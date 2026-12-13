@@ -94,6 +94,8 @@ header .wrap{gap:12px}nav{gap:15px}.brand{letter-spacing:3px}
 .jumpgrid button.marked{box-shadow:inset 0 -5px #d79125}
 #reviewTabs button[aria-pressed=true]{color:var(--surface);background:var(--blue)}#reviewTabs{gap:7px}
 @media print{.reviewnotice,.markbar{display:none}}
+#themePicker{display:none}
+@media(max-width:760px){#themePicker{display:block;width:100%;margin-bottom:16px}.tools.themeList{display:none}}
 .overviewLink,.constellation{background:#152c40;color:white;border-radius:22px;padding:20px;display:block;margin:16px 0}
 .overviewLink{background:linear-gradient(110deg,#192c49,#195b60);font-weight:600}
 .profilegrid{display:grid;grid-template-columns:2fr 3fr;gap:20px;align-items:start;margin-top:20px}
