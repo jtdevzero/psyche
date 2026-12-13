@@ -1,4 +1,6 @@
-# PSYCHE · 10.0
+# PSYCHE · 10.1
+
+#chapter9/ysq/ab/deep · Elhagyatottság és instabilitás. Három fiktív történet, párbeszédek és a visszatérés megfigyelése. A lehetséges előzményeket és reakciókat a rész- és végeredmény is feltételesen tárgyalja.
 
 #library10 · 248 kereshető bevezető. #chapter9/ysq/ed/deep · hosszú olvasmány három szerkesztett esettel. Az olvasási idő becslés 200 szó/perc alapján. A többi fejezetben az új egyedi szöveg a korábbi skálaanyagokkal és jelölt közös témaszövegekkel együtt olvasható. A kiadás nem független klinikai lektorálás.
 

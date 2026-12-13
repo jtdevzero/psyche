@@ -9,7 +9,7 @@ const DOMAINS = [
 ];
 const CONNECTIONS = {
   ed:{kapcsolatok:["ab","ma","si","ds","ss"],leiras:"Az Érzelmi Depriváció gyakran együtt jár az Elhagyatottsággal (mindkettő a gondoskodás hiányából ered), a Bizalmatlansággal (ha soha nem kaptál érzelmi támaszt, nehéz megbízni másokban), a Társas Izolációval, a Fogyatékossággal (ha nem szeretnek, talán azért van, mert hibás vagyok), és az Önfeláldozással (ha én adok, talán kapok is).",triggerek:"Egyedüllét, intim kapcsolatok, amikor valaki nem érhető el érzelmileg, ünnepnapok, mélységes személyes megnyilvánulások."},
-  ab:{kapcsolatok:["ed","ma","ds","em","sb"],leiras:"Az Elhagyatottság szorosan kapcsolódik az Érzelmi Deprivációhoz (mindkettő a biztonságos kötődés hiányát tükrözi), a Bizalmatlansághoz (ha elhagynak, az megerősíti, hogy nem lehet megbízni), a Fogyatékossággal (azért hagynak el, mert hibás vagyok), a Behálózottsággal és a Leigázottsággal (behódolok, hogy ne hagyjanak el).",triggerek:"Partner késése, kritika, kapcsolat bizonytalansága, távolság, halál és veszteség témák."},
+  ab:{kapcsolatok:["ed","ma","ds","em","sb"],leiras:"A folytonosság miatti aggodalom mellett megjelenhet a megértés hiánya vagy a bizalom kérdése is. Az egyes sémák leírásai segíthetnek különválasztani ezeket a tapasztalatokat.",triggerek:"Elmaradt jelzés, váratlan változás, hosszabb távollét vagy egy vita utáni csend."},
   ma:{kapcsolatok:["ab","ds","et","ei","sb"],leiras:"A Bizalmatlanság összefonódik az Elhagyatottsággal, a Fogyatékossággal (azért bántanak, mert megérdemlem), a Feljogosítottsággal (én üssek először, védekezésből), az Érzelmi Gátoltsággal (nem mutatom ki érzéseim, mert felhasználnák) és a Leigázottsággal.",triggerek:"Mások kedvessége, ismeretlen szándékok, közeledési kísérletek, sebezhető helyzetek."},
   si:{kapcsolatok:["ed","ds","su","fa","as"],leiras:"A Társas Izoláció kapcsolódik az Érzelmi Deprivációhoz (senki sem ért meg), a Fogyatékossággal (azért vagyok kívülálló, mert hibás vagyok), a Társas Nemkívánatossággal, a Teljesítmény Kudarcával és az Elismerés Keresésével.",triggerek:"Csoportos helyzetek, bemutatások, társasági összejövetelek, valahová nem meghívás."},
   ds:{kapcsolatok:["ed","ab","ma","si","pu"],leiras:"A Fogyatékosság/Szégyen az egyik legtöbb sémával összekapcsolódó séma. Táplálja az Érzelmi Deprivációt, az Elhagyatottságot, a Bizalmatlanságot, a Társas Izolációt és a Büntető Készenlétet (megérdemlem a büntetést).",triggerek:"Kritika, kudarc, intimitás, siker (nem érdemlem), mások dicsérete."},
@@ -80,33 +80,35 @@ lepesek:[
 kerdesek:["Kihez fordultál gyerekként, ha szomorú voltál – és mi történt ilyenkor?","Mikor kértél utoljára érzelmi támogatást úgy, hogy ki is mondtad?","Ki az, aki adni próbált neked, és te eltávolodtál tőle?"]
 },
 ab:{
-mag:"„Akit szeretek, az előbb-utóbb elmegy. Semmi nem marad meg.”",
-mitJelent:[
-"Az Elhagyatottság/Instabilitás séma azt a meggyőződést hordozza, hogy a fontos emberek <strong>nem lesznek ott tartósan</strong>: elmennek, mást választanak, meghalnak, kiszámíthatatlanul eltűnnek, vagy egyszerűen nem lehet rájuk számítani. A kapcsolat ezért mindig törékenynek érződik, és a kötődés maga is fenyegetéssé válik: minél fontosabb valaki, annál nagyobb a tét.",
-"Belülről ez <strong>riadókészültség</strong>: folyamatos figyelés a jelekre (késik, nem válaszol, másképp néz), és nagyon gyors, nagyon erős reakció, ha a jel megjön. Pánik, kapaszkodás, féltékenység, vagy éppen hirtelen hidegség és szakítás, mielőtt a másik tehetné meg. Az érzelmi hullám aránytalan a kiváltó okhoz képest, mert nem a jelenlegi helyzetre, hanem a régi veszteségre reagál.",
-"Fontos különbség az Érzelmi Deprivációhoz képest: ott az a hit, hogy <strong>nem kapok</strong>; itt az, hogy <strong>amit kapok, azt elveszítem</strong>. Az elhagyatottság-sémás ember gyakran tud nagyon intenzív, meleg kapcsolatot teremteni – a gond az, hogy nem hisz a tartósságában, és ez a hitetlenség lassan felőrli a kapcsolatot."
-],
-szukseglet:"Stabilitás és kiszámíthatóság a kötődésben: annak megtapasztalása, hogy a fontos emberek megmaradnak, és a kapcsolat kibírja a távolságot és a konfliktust.",
-gyoker:[
-"Tipikus háttér a <strong>korai veszteség</strong> (szülő halála, válás, egyik szülő eltávolodása), a gyakori költözés vagy gondozóváltás, a kórházi elszakadás, illetve az olyan szülő, aki <strong>hol jelen volt, hol nem</strong>: alkohol, depresszió, hangulati ingadozás, vagy egy kapcsolat, amelyben a szülő érzelmileg kivonult, amikor új partnere lett. Gyakran nem is a tényleges elhagyás, hanem a <strong>kiszámíthatatlanság</strong> a legerősebb tényező: soha nem tudtad, melyik szülőt kapod aznap.",
-"A gyerek ilyen környezetben megtanulja, hogy a kötődés veszélyes és figyelni kell: a jelek olvasása, a szülő kedvében járás vagy épp a kapaszkodás növelte az esélyét, hogy marad. Az erősen reaktív, intenzíven érző temperamentum erősíti ezt a mintát. Felnőttként ugyanez az éberség kimeríti a partnert, és pont azt a távolodást idézheti elő, amitől a séma fél."
-],
-megkuzdes:{
-megadas:"Kiszámíthatatlan, elérhetetlen, elkötelezni nem tudó vagy más kapcsolatban élő partnereket választasz, és kapaszkodsz beléjük. Ismerős a hullámvasút.",
-elkerules:"Nem kötődsz mélyen, rövid kapcsolatokba menekülsz, vagy ki sem lépsz kapcsolatba, mert „úgyis vége lesz”.",
-tulkomp:"Te hagysz el elsőként, kontrollálod, ellenőrzöd a másikat, féltékenységi jeleneteket rendezel, vagy próbára teszed: „ha szeret, úgyis visszajön”."
-},
-kapcsolat:"A legerősebb vonzalom gyakran olyan emberek iránt jelenik meg, akik közelítenek és eltávolodnak: a bizonytalanság intenzív kémiaként élhető meg, a stabil, kiszámítható partner pedig „langyosnak” tűnhet. A párkapcsolatban jellegzetes a tiltakozó viselkedés (sok üzenet, vádaskodás, visszahúzódás, hogy a másik utánad jöjjön), a szakítás utáni hosszú elakadás és a no-contact nehézsége. Barátságokban és munkahelyen is felerősödhet az elutasítás-érzékenység.",
-fennmarad:"A szorongó kapaszkodás és a próbára tétel valóban eltávolítja az embereket, a „biztonságos” partnerek elutasítása pedig azt jelenti, hogy újra és újra instabil kapcsolatokba kerülsz – így a séma minden alkalommal igazolva látja magát.",
-lepesek:[
-"<strong>Ismerd fel a riasztást.</strong> Ha egy késés, egy olvasatlan üzenet aránytalan érzelmi reakciót vált ki, mondd ki magadban: „ez az elhagyatottság-séma, nem a jelen”. A felismerés már csökkenti az intenzitást.",
-"<strong>Bizonyítékvizsgálat.</strong> Mi a tényleges bizonyíték, hogy a másik elmegy? Milyen más magyarázat lehetséges? Mit mutat a kapcsolat eddigi története?",
-"<strong>Egyedüllét-tolerancia.</strong> Fokozatosan gyakorold, hogy egy-egy estét kapcsolódás nélkül töltesz, és megfigyeled, hogy a szorongás hullám – csúcsra ér, majd lecseng.",
-"<strong>Tiltakozó viselkedés helyett közvetlen kérés.</strong> A „ha szeretne, írna” helyett: „jól esne, ha napközben egyszer jelentkeznél”.",
-"<strong>Partnerválasztás.</strong> Tudatosan adj esélyt a kiszámítható, megbízható embereknek, és figyeld meg, mi történik benned a „nyugalommal” – sokszor ez az első valóban biztonságos kapcsolat-élmény.",
-"<strong>Mélyebb munka.</strong> Gyászmunka a régi veszteségekre és képzeleti átírás: a felnőtt éned megy vissza ahhoz a gyerekhez, akit egyedül hagytak."
-],
-kerdesek:["Ki volt az első, akit elveszítettél – vagy aki kiszámíthatatlan volt?","Milyen jelek indítják el benned leggyorsabban a pánikot?","Mikor hagytál ott valakit, mielőtt ő hagyhatott volna el?"]
+  "mag": "„Ha most eltávolodunk, vajon visszatalálunk egymáshoz?”",
+  "mitJelent": [
+    "Az elhagyatottság vagy instabilitás sémája a fontos emberek elérhetőségével kapcsolatos visszatérő bizonytalanságot írja le. Központi kérdése, hogy a kapcsolat tartósan képes-e támaszt adni. A bizonytalanság akkor is megjelenhet, ha a másik fizikailag jelen van, de kiszámíthatatlan, hogy mikor lehet érzelmileg elérni.",
+    "Egy hosszabb csend alatt több lépés szinte összeolvadhat. Észreveszed, hogy elmaradt egy jelzés. Elképzeled, mi történhetett. Ezután már annak megfelelően válaszolsz, amit a kapcsolat jövőjéről feltételezel. Az egyik legfontosabb megfigyelés, hogy melyik pillanatban vált a lehetőség bizonyosságnak érződő következtetéssé.",
+    "Az érzelmi deprivációnál inkább az kerül előtérbe, milyen fajta gondoskodást kapsz. Itt a folytonosság a kérdés. Lehet valaki nagyon megértő, amikor jelen van, miközben ritkán tudod, hogy számíthatsz-e rá. A két tapasztalat egyszerre is előfordulhat."
+  ],
+  "szukseglet": "A kiszámíthatóság személyenként eltérő formát ölthet. Van, akinek egy előre egyeztetett időpont segít. Más számára az számít, hogy egy konfliktus után a másik is kezdeményezze a rendezést. A szükségletet érdemes olyan viselkedésre lefordítani, amelyet mindketten fel tudtok ismerni.",
+  "gyoker": [
+    "Egyeseknek korábbi veszteség, költözés, gondozóváltás vagy egy fontos ember változó elérhetősége jut eszébe. Ugyanazt az életeseményt két ember másként élheti át. Számíthatott, mennyire volt érthető a változás, ki maradt mellettük, és milyen lehetőségük volt tartani a kapcsolatot.",
+    "A jelenlegi bizonytalanságnak lehet egészen friss, konkrét alapja is. Gondold végig, mikor kezdődött és mely kapcsolatokban enyhül. Ha nem jut eszedbe korai előzmény, nincs szükség emlékek keresésére. A pontszám egyetlen lehetséges okot sem igazol."
+  ],
+  "megkuzdes": {
+    "megadas": "Amikor előre biztosnak tűnik, hogy a másik úgyis elmegy, könnyen lemondhatsz arról, hogy kiszámíthatóbb megállapodást kérj. Milyen feltételt fogadsz el ilyenkor, amelyet nyugodtabban megkérdőjeleznél?",
+    "elkerules": "Ha egy kapcsolat kezd fontossá válni, felmerülhet, hogy jobb volna kevesebbet találkozni. Külön kérdés, hogy valóban kevesebb közelséget szeretnél, vagy a későbbi csalódástól próbálod óvni magad.",
+    "tulkomp": "A bizonytalanság ellen megjelenhet az igény, hogy minden részletet előre tudj. A kérés közös megbeszélése teret ad mindkettőtök határainak. A másik magánszféráját akkor is tiszteletben kell tartani, ha nagyon szeretnél megnyugodni."
+  },
+  "kapcsolat": "Egy barátságban a találkozók ritkulása, munkahelyen egy támogató vezető távozása vetheti fel a folytonosság kérdését. Hasznos lehet pontosan megnevezni, mi változott. Elveszett egy biztos találkozási pont, megszűnt egy szerep, vagy még nem tisztázott, kihez lehet ezután fordulni?",
+  "fennmarad": "Ha a csendet elutasításként értelmezed, lehet, hogy te is visszahúzódsz. A másik ebből arra következtethet, hogy egyedüllétre vágysz. Így elmaradhat az a beszélgetés, amely tisztázhatná a helyzetet. Ez csak egy lehetséges kölcsönhatás. Az ismételt ígéretszegésért az felel, aki a vállalását megszegi.",
+  "lepesek": [
+    "Írd le a tényleges megállapodást. Mi hangzott el szó szerint, és mit vártál a korábbi szokás alapján?",
+    "Jegyezd fel, mitől tartasz, majd keress egy további magyarázatot is. Melyik új információ segítene különbséget tenni közöttük?",
+    "Ha biztonságos, kérj egy konkrét jelzést. „Ha változik az időpont, tudnál szólni, hogy én is tervezhessek?”",
+    "Utólag figyeld meg a választ és a tetteket is. A következő alkalommal a történtek alapján módosítsd a várakozásodat."
+  ],
+  "kerdesek": [
+    "Melyik kapcsolatodban könnyebb kivárni egy választ? Mi ad ott biztonságot?",
+    "Mi jelzi számodra, hogy egy vita után ismét elérhető a másik?",
+    "Mikor lenne fontosabb egy gyakorlati megállapodás, mint egy újabb megnyugtató mondat?"
+  ]
 },
 ma:{
 mag:"„Ha leengedem a védelmemet, bántani fognak vagy kihasználnak.”",
