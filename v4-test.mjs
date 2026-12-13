@@ -66,3 +66,10 @@ const encrypted=await seal({...profile,history:[row]},pass)
 assert.deepEqual((await unpack(encrypted,pass)).history[0].x,row.x)
 await assert.rejects(unpack({...profile,history:[{...row,x:{...row.x,neg:[false]}}]}))
 console.log('OK: '+covered+' részpontszám tétellistája, Imágó-rangsor és titkosított visszatöltés')
+
+import {scenarioPrompt} from './reading-ui.mjs'
+for(const t of Object.values(tests)){
+ const a=Object.fromEntries(t.items.map(i=>[i.n,t.options(i).length-1]))
+ for(const g of partial(t,a).groups)assert.ok(scenarioPrompt(t.id,g.key),t.id+'.'+g.key)
+}
+for(let n=48;n<=57;n++)assert.ok(scenarioPrompt('imago','n'+n))

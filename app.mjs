@@ -1,4 +1,4 @@
-import {scaleTerms,scoreFold,bookFold,readingHooks,readPage} from './reading-ui.mjs'
+import {scenarioPrompt,scaleTerms,scoreFold,bookFold,readingHooks,readPage} from './reading-ui.mjs'
 import {connectStore} from './storage.mjs'
 import {lifeViews,localDay,surveyRows} from './life.mjs'
 import {art,navIcon} from './visual.mjs'
@@ -544,10 +544,11 @@ function notes(id){
  const earlier=course?state.notes.filter(n=>Array.from({length:Math.floor(+index/10)+1},(_,j)=>+index-10*j).some(i=>n.text.startsWith(daily(+track,i)+'\n\n'))):[]
 
  const day=ids.includes(id)&&/^day-[0-6]$/.test(track)
- const pos=location.hash.split('/')[2],prompt=day?practicePrompt(id,+track.at(-1)):id==='overview'&&validTheme(pos)?clusters[+pos][3]:course?daily(+track,+index):id==='week'&&/^[0-6]$/.test(pos)?weekData()[Number(pos)].prompt:id==='bf'&&/^trait-[OCEAN]$/.test(pos)?traits[pos.at(-1)][1]:ids.includes(id)&&/^\d+$/.test(pos)?guide[id][Number(pos)]:null
+ const exercise=ids.includes(id)&&track==='scale'?scenarioPrompt(id,index):''
+ const pos=location.hash.split('/')[2],prompt=exercise?exercise:day?practicePrompt(id,+track.at(-1)):id==='overview'&&validTheme(pos)?clusters[+pos][3]:course?daily(+track,+index):id==='week'&&/^[0-6]$/.test(pos)?weekData()[Number(pos)].prompt:id==='bf'&&/^trait-[OCEAN]$/.test(pos)?traits[pos.at(-1)][1]:ids.includes(id)&&/^\d+$/.test(pos)?guide[id][Number(pos)]:null
  const m=ids.includes(id)?C[id]:null
  panel(`<span class="tag">SAJÁT JEGYZETEK</span><h2>Napló</h2><a href="#timeline" class="tag">Keresés és címkék →</a><p>${clean(prompt||m?.q||'Mi az, amit ma észrevettél magadon?')}</p>
- ${day?`<a class="tag" href="#practice/${id}">← Saját program</a>`:''}${course?`<a href="#program/${track}" class="tag">← Program</a>${earlier.map(x=>`<details><summary>${stamp(x.time)} · Korábbi válasz</summary><p class="note">${esc(x.text)}</p></details>`).join('')}`:''}
+ ${exercise?`<a class="tag" href="#read/${id}/${encodeURIComponent(index)}">← Vissza a magyarázathoz</a>`:''}${day?`<a class="tag" href="#practice/${id}">← Saját program</a>`:''}${course?`<a href="#program/${track}" class="tag">← Program</a>${earlier.map(x=>`<details><summary>${stamp(x.time)} · Korábbi válasz</summary><p class="note">${esc(x.text)}</p></details>`).join('')}`:''}
  <textarea aria-label="Bejegyzés" maxlength="8000"></textarea><button class="btn" id="add">Mentés</button>
  ${state.notes.map((n,j)=>`<div class="sp"><small>${stamp(n.time)} · ${esc(C[n.id]?.title||'Reflexió')}</small><p class="note">${esc(n.text)}</p><button data-remove="${j}">Törlés</button></div>`).join('')}`)
  $('#add').onclick=()=>{const text=$('textarea').value.trim();if(text){state.notes.unshift({...(day?{step:+track.at(-1)}:{}),id:m?id:null,text:prompt?prompt+"\n\n"+text:text,time:Date.now()});save();if(day)location.hash='practice/'+id;else if(course)location.hash='program/'+track;else notes(id)}}
@@ -943,7 +944,7 @@ function center(raw){
  const [title,question,list,reflection]=clusters[index]
  const done=ids.filter(k=>latest(k)),count=list.filter(k=>latest(k)).length
  const row=state.history.find(x=>list.includes(x.id))
- main.innerHTML=`<section class="hubHero"><div><small>Ψ &nbsp; PSYCHE 4.2 &nbsp; / &nbsp; SAJÁT KÖZPONT</small>
+ main.innerHTML=`<section class="hubHero"><div><small>Ψ &nbsp; PSYCHE 4.3 &nbsp; / &nbsp; SAJÁT KÖZPONT</small>
  <h1>${done.length?'Hol tartok most?':'Mivel kezdjem?'}</h1>
  <p>${state.history.length} mérés · ${drafts.length} folyamatban · ${goals.length} aktív cél</p>
  <a href="#overview/${index}">Összkép ↗</a> &nbsp; <a href="#reports">Riportok ↗</a> &nbsp; <a href="#month">Havi áttekintés ↗</a></div>
@@ -1128,7 +1129,7 @@ function today(){
  const target=draft?'test/'+draft:active?'practice/'+active:goal?'profile/'+goal.id:done.length?'portrait':'center'
  const label=draft?'Folytatás · '+C[draft].n:active?'Mai gyakorlat · '+C[active].n:goal?'Célom megnyitása':done.length?'Profilom megnyitása':'Segíts tesztet választani'
  const hr=new Date().getHours()
- main.innerHTML=`<section class="welcome"><div><small>${new Date().toLocaleDateString('hu-HU',{weekday:'long',month:'long',day:'numeric'}).toUpperCase()} &nbsp; / &nbsp; PSYCHE 4.2</small>
+ main.innerHTML=`<section class="welcome"><div><small>${new Date().toLocaleDateString('hu-HU',{weekday:'long',month:'long',day:'numeric'}).toUpperCase()} &nbsp; / &nbsp; PSYCHE 4.3</small>
  <h1>${draft?'Folytasd a saját tempódban.':day?'Mire figyelsz ma?':hr<11?'Hogy indul a napod?':hr<18?'Hogy vagy most?':'Milyen volt a napod?'}</h1>
  <p>${draft?answered(draft)+' / '+C[draft].count+' válasz · '+esc(C[draft].title):day?'A mai bejegyzésed elkészült.':'Egy perc magadra. Rögzítsd, hogyan érzed magad.'}</p>
  <div class="tools"><a class="btn" href="#${draft||day?target:'day'}">${draft||day?esc(label):'Napi állapot →'}</a><a href="#${draft||day?'day':target}">${draft||day?day?'Mai bejegyzés':'Napi állapot':esc(label)} ↗</a></div></div>${art(new Date().getDay())}</section>

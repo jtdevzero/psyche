@@ -319,3 +319,9 @@ body main .readShortcuts button:hover{background:#176358;color:white}
 @media print{.readShortcuts{display:none!important}}
 
 .savePortrait{display:block;padding:16px;margin:12px 0;border-radius:16px;background:#26987918}.savePortrait input{width:auto}.readShortcuts button{overflow-wrap:anywhere}.readBody h3{margin:18px 0 12px}
+
+.scene43{border:1px solid #639fa566;border-radius:18px;background:linear-gradient(125deg,#39b6aa15,transparent);padding:clamp(16px,3vw,28px);margin:18px 0;line-height:1.6;overflow-wrap:anywhere}
+.scene43 small{font-weight:750;letter-spacing:.04em}
+.scene43 p{margin:.4em 0 1em;max-width:68ch}
+.scene43 blockquote{margin:.6em 0 1.3em;padding:.6em 1em;border-left:3px solid #409d93;font-size:1.08em}
+.scene43 a{display:inline-block;padding:.65em 0;font-weight:700;text-decoration:underline;text-underline-offset:4px}

@@ -1,4 +1,4 @@
-# PSYCHE · 4.2
+# PSYCHE · 4.3
 
 A részpontok mellett a számításba belépő válaszok és a pontértékek is elérhetők. Az Imágó kérdőív eredményének mentésekor külön választható a három szöveges rangsor megtartása a teljes mentésben. A régi összegzésekből nem állíthatók vissza a hiányzó rangsorok.
 
