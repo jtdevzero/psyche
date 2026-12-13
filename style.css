@@ -37,3 +37,5 @@ body.dark{color-scheme:dark;--surface:#1b2236;--muted:#c0c8db;--line:#394359;--b
 .dark .trend text{fill:#fff}.dark .trend polyline{stroke:#b9c5ff}.dark .trend circle{fill:#83dfcf}
 .dark aside strong{color:#bbbdff}.dark .hero{border:1px solid var(--line)}}
 @media print{.questions,.summary{display:none}body{background:white}}
+
+[hidden]{display:none!important}.vault{display:grid;gap:14px;padding:18px;border:1px solid var(--line);border-radius:16px;margin-bottom:24px;grid-template-columns:minmax(0,1fr)}.vault input{display:block;width:100%;margin-top:5px}.jumpgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(45px,1fr));gap:5px;max-height:34vh;overflow:auto;padding:5px;margin:12px 0}.jumpgrid button{padding:9px 0}.jumpgrid [aria-current=true]{outline:2px solid #ca863b}#msg{font-weight:600;color:var(--blue)}#jump{margin:8px 0}#jump summary{font-size:14px}

@@ -1,3 +1,4 @@
+import {seal,unpack,mergeProfile} from './backup.mjs'
 import {tests} from './bank.mjs'
 import {catalog as C} from './catalog.mjs'
 const $=s=>document.querySelector(s), main=$('main'),statusLine=$('#status')
@@ -124,20 +125,31 @@ function info(id){
 const support='<p class="warn">Ha önsértéssel kapcsolatos gondolataid vannak, kérj még ma segítséget egy megbízható embertől vagy szakembertől. Közvetlen veszélyben hívd a helyi segélyhívót.</p>'
 function question(id){
  const t=tests[id],m=C[id],d=state.drafts[id]??={a:{},pos:0},i=t.items[d.pos],opts=t.options(i),last=d.pos===m.count-1
+ const missing=t.items.findIndex(x=>d.a[x.n]==null)
  const selected=d.a[i.n],safety=id==='phq9'&&d.a[9]>0
  panel(`<div class="row"><a href="#info/${id}" class="tag">← Szünet</a><small>${esc(m.n)} · ${i.n} / ${m.count}</small></div>
  <progress value="${Object.keys(d.a).length}" max="${m.count}"></progress>
- <p>${clean(m.period)} · ${clean(i.sec.title)}</p>${i.sec.desc?'<p>'+clean(i.sec.desc)+'</p>':''}
+ <details id="jump"><summary>Kérdések · ${m.count-Object.keys(d.a).length} megválaszolatlan</summary><p>A színes gombok a megválaszolt kérdéseket jelölik.</p><div class="jumpgrid"></div>${missing>=0?'<button id="gap">Első üres kérdés →</button>':''}</details>
+ <p>${clean(i.sec.title||m.period)}</p>${i.sec.desc?'<p>'+clean(i.sec.desc)+'</p>':''}
  <h3>${clean(i.t)}</h3>
  ${opts.map((o,j)=>`<button class="option ${selected===j?'chosen':''}" aria-pressed="${selected===j}" data-opt="${j}"><b>${j+1}</b> ${clean(o.l)}</button>`).join('')}
  ${safety?support:''}
- <div class="row sp"><button id="prev" ${d.pos?'':'disabled'}>← Előző</button><button class="btn" id="next" ${selected==null?'disabled':''}>${last?'Kiértékelés':'Tovább →'}</button></div>`)
+ <div class="row sp"><button id="prev" ${d.pos?'':'disabled'}>← Előző</button><button class="btn" id="next" ${selected==null?'disabled':''}>${last&&missing>=0?'Hiányzó válasz →':last?'Kiértékelés':'Tovább →'}</button></div>`)
+ const move=pos=>{d.pos=pos;d.updated=Date.now();save();question(id);main.focus();scrollTo(0,0)}
+ const jump=$('#jump')
+ jump.ontoggle=()=>{
+  if(!jump.open)return
+  $('.jumpgrid').innerHTML=t.items.map((x,j)=>`<button data-index="${j}" aria-label="${x.n}. kérdés, ${d.a[x.n]==null?'üres':'kész'}" class="${d.a[x.n]!=null?'chosen':''}" aria-current="${d.pos===j}">${x.n}</button>`).join('')
+  $('.jumpgrid').onclick=e=>{if(e.target.dataset.index!=null)move(+e.target.dataset.index)}
+  if($('#gap'))$('#gap').onclick=()=>move(missing)
+ }
  main.querySelectorAll('[data-opt]').forEach(b=>b.onclick=()=>{
   d.updated=Date.now();d.a[i.n]=Number(b.dataset.opt);save();question(id);$('#next').focus({preventScroll:true})
  })
  $('#prev').onclick=()=>{d.pos--;save();question(id);main.focus()}
  $('#next').onclick=()=>{
-  if(!last){d.pos++;save();question(id);main.focus();scrollTo(0,0);return}
+  if(!last)return move(d.pos+1)
+  if(missing>=0)return move(missing)
   const answers=Object.fromEntries(t.items.map(x=>[x.n,t.options(x)[d.a[x.n]].v]))
   const r=t.evaluate(answers),time=Date.now()
   state.history.unshift({time,id,h:r.h,d:r.d,safety})
@@ -232,12 +244,62 @@ function notes(id){
  $('#add').onclick=()=>{const text=$('textarea').value.trim();if(text){state.notes.unshift({id:m?id:null,text:prompt?prompt+"\n\n"+text:text,time:Date.now()});save();notes(id)}}
  main.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{if(confirm('Törlöd ezt a bejegyzést?')){state.notes.splice(+b.dataset.remove,1);save();notes(id)}})
 }
+function backupControls(){
+ const message=$('#msg'),pass=$('#pass'),file=$('#backupFile'),apply=$('#apply'),preview=$('#preview')
+ let pending=null
+ const reset=()=>{pending=null;apply.hidden=true;preview.textContent='';message.textContent=''}
+ file.onchange=pass.oninput=reset
+ $('#lock').onclick=async e=>{
+  const b=e.currentTarget
+  reset()
+  if(pass.value.length<12){message.textContent='Legalább 12 karakteres jelszót adj meg.';return}
+  if(pass.value!==$('#repeat').value){message.textContent='A két jelszó eltér.';return}
+  b.disabled=true
+  try{
+   const data=await seal(structuredClone(state),pass.value)
+   const a=document.createElement('a')
+   a.href=URL.createObjectURL(new Blob([JSON.stringify(data)],{type:'application/json'}))
+   a.download='psyche-'+new Date().toISOString().slice(0,10)+'.locked.json';a.click()
+   setTimeout(()=>URL.revokeObjectURL(a.href),3000)
+   pass.value=$('#repeat').value='';message.textContent='Elindult a titkosított fájl letöltése.'
+  }catch{message.textContent='Nem sikerült a titkosítás. Használj HTTPS-kapcsolatot támogató böngészőt.'}
+  finally{b.disabled=false}
+ }
+ $('#inspect').onclick=async e=>{
+  reset()
+  const f=file.files[0],b=e.currentTarget
+  if(!f){message.textContent='Előbb válassz mentési fájlt.';return}
+  if(f.size>50*1024*1024){message.textContent='A fájl meghaladja az 50 MB-os importkorlátot.';return}
+  b.disabled=pass.disabled=file.disabled=true
+  try{
+   const data=await unpack(JSON.parse(await f.text()),pass.value)
+   if(!db)throw Error()
+   pending=mergeProfile(state,data)
+   const count=x=>x.history.length+x.notes.length+Object.keys(x.drafts).length
+   const added=count(pending)-count(state)
+   preview.textContent=`Új mérés: ${pending.history.length-state.history.length} · Új jegyzet: ${pending.notes.length-state.notes.length} · Új piszkozat: ${Object.keys(pending.drafts).length-Object.keys(state.drafts).length} · Kihagyva: ${count(data)-added}`
+   apply.hidden=!added
+   message.textContent=added?'Ellenőrizd az összesítést, majd kattints a hozzáadásra.':'Nincs új adat a mentésben.'
+  }catch{message.textContent=db?'Hibás jelszó vagy érvénytelen mentés. A riport nem tölthető vissza.':'A helyi tárhely nem érhető el.'}
+  finally{pass.value=$('#repeat').value='';b.disabled=pass.disabled=file.disabled=false}
+ }
+ apply.onclick=()=>{
+  if(!pending||!db)return
+  const next=pending
+  reset()
+  const tx=db.transaction('local','readwrite')
+  tx.onabort=()=>message.textContent='A mentés sikertelen, az adatok változatlanok.'
+  tx.oncomplete=()=>{state=next;file.value='';message.textContent='A helyi mentés frissült.'}
+  tx.objectStore('local').put(next,'profile')
+ }
+}
 function settings(){
  panel(`<h2>Saját adatok</h2><p>A PSYCHE ezen a böngészőn tárolja a félbehagyott válaszokat, a kész mérések pontszámait és a naplót. A kitöltés végén a tételes válaszokat eldobja. A régi oldal mentéseihez nem nyúl.</p>
- <p>A helyi adatok és az exportált fájl titkosítatlanok. Az ugyanazon webhelyen futó alkalmazások hozzáférhetnek a helyi tárhoz. Kerüld a megosztott eszközöket és az egyidejű szerkesztést több lapon.</p>
- <div class="tools"><button id="export" class="btn">JSON letöltése</button><button id="erase">PSYCHE-adatok törlése</button></div><p id="msg" role="status"></p>`)
+ <p>A böngésző helyi adatai és a sima JSON-fájl titkosítatlanok. A jelszó csak a titkosított mentési fájlt védi. Az ugyanazon webhelyen futó alkalmazások hozzáférhetnek a helyi tárhoz. Kerüld a megosztott eszközöket és az egyidejű szerkesztést több lapon.</p>
+ <h3>Teljes biztonsági mentés</h3><p>Jelszó nélkül a védett fájlt nem lehet visszaállítani. A jelszót külön őrizd meg.</p><div class="vault"><label>Jelszó a mentéshez vagy megnyitáshoz<input id="pass" type="password" autocomplete="off" placeholder="Legalább 12 karakter"></label><label>Jelszó újra · csak új mentéshez<input id="repeat" type="password" autocomplete="off"></label><button class="btn" id="lock">Titkosított másolat letöltése</button></div><h3>Visszatöltés</h3><p>PSYCHE teljes mentést válassz. Azonos időpontú méréseknél és jegyzeteknél, illetve azonos teszt piszkozatánál a helyi változat marad meg. A többi PSYCHE-lapot előbb zárd be.</p><div class="vault"><input id="backupFile" type="file" accept=".json" aria-label="PSYCHE-mentés"><button id="inspect">Fájl ellenőrzése</button><strong id="preview"></strong><button hidden class="btn" id="apply">Új adatok hozzáadása</button></div><div class="tools"><button id="export" class="btn">Sima JSON letöltése</button><button id="erase">PSYCHE-adatok törlése</button></div><p id="msg" role="status"></p>`)
+ backupControls()
  $('#export').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({version:1,...state},null,2)],{type:'application/json'}));a.download='psyche.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
- $('#erase').onclick=()=>{if(confirm('Végleg törlöd az összes PSYCHE-mérést, félbehagyott választ és jegyzetet?')){state=empty();save();$('#msg').textContent='A munkamenetet kiürítettük.'}}
+ $('#erase').onclick=()=>{if(confirm('Végleg törlöd az összes PSYCHE-mérést, félbehagyott választ és jegyzetet?')){state=empty();save();settings();$('#msg').textContent='A munkamenetet kiürítettük.'}}
 }
 function library(){
  main.innerHTML=`<span class="tag">MÓDSZERTAN · 59 ADATLAP</span><h1>Tudástár</h1>

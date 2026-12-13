@@ -1,4 +1,4 @@
-# PSYCHE · 1.0 RC1
+# PSYCHE · 1.0 RC2
 
 59 kérdőív, 1 443 tétel, 17 témakör. Keresés, vezetett utak, automatikus helyi mentés, újramérés, napló, PDF-nyomtatás és JSON-export.
 
@@ -12,3 +12,5 @@ A korábbi mentések átvétele szándékosan kimarad. A kérdőívek forrása a
 A Tudástár az eredeti adatlapok között keres. A Riportok nézetben a szűrő módosítása törli a kijelölést. A riport JSON-fájl kizárólag kijelölt méréseket tartalmaz. Az Adatok menü teljes exportja a naplót és a megkezdett kitöltéseket is tartalmazza.
 
 A [kiadási ellenőrzés](AUDIT.md) újragenerálásához futtasd a `node audit.mjs` parancsot. A megjelenés beállítása a böngészőben marad. A személyes medián az adott skála előző legfeljebb 11 azonos tartományú mérését használja. Az önreflexiós kérdések forrása a korábbi projekt mélyelemzése, a YSQ-L kérdései új szövegek.
+
+A kérdéslista bármelyik tételre ugrik. Hiányos válaszsor esetén az utolsó kérdésről az első üres tételhez tér vissza. A teljes PSYCHE JSON és a jelszavas mentés importálható (50 MB-ig). A riport erre nem alkalmas. A helyi tárolás változatlanul titkosítatlan. Az opcionális fájlvédelem AES-256-GCM, PBKDF2-SHA256, 600 000 iteráció. A helyi változat élvez elsőbbséget. Tesztelés: `node backup-test.mjs`.
