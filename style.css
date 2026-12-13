@@ -4,3 +4,12 @@
 .atlas{min-height:330px;display:flex;align-items:center}.atlas svg{pointer-events:auto;top:3%;height:94%;right:1%;width:37%}.atlas small{color:#d7dcff}.atlas a:hover circle{stroke:white;stroke-width:2}.explore{display:grid;grid-template-columns:32% 1fr;gap:4%}aside a{display:grid;grid-template-columns:24px 1fr 30px;font-size:14px;gap:8px;padding:12px;border-radius:12px}aside a:hover,aside .current{background:#e5e5f7;color:#373a86}aside strong{font-weight:500;color:#6971a0}#theme{display:none}.trend,.reflection{padding:22px;border-radius:18px;background:#f1f2fa;margin:18px 0}.reflection{background:#f6f3eb}.trend svg{width:100%;font-size:12px;display:block;margin-bottom:12px}.trend p{font-size:14px}#metric{display:block;width:100%;font-size:16px;margin-top:8px}.panel,.card{overflow-wrap:anywhere}nav .active{color:#303475}
 @media(max-width:800px){.explore{display:block}aside{display:none}#theme{display:block;width:100%}.atlas{display:flex;flex-direction:column-reverse;padding:22px}.atlas article{max-width:none}.atlas svg{position:static;width:min(280px,100%);height:auto;opacity:1}.atlas h2{font-size:26px}nav{flex-wrap:wrap;gap:4px 16px}.trend{padding:14px}}
 @media print{.trend,.reflection{break-inside:avoid}select{appearance:none}}
+.entry,.sheet,#choices{background:white;border:1px solid var(--line);border-radius:16px;padding:20px;margin:12px 0;overflow-wrap:anywhere}
+.entry summary{font-weight:600}.entry summary small{display:block;margin-left:18px;font-weight:400}
+dt{font-weight:600}dd{margin:0 0 15px;color:var(--muted)}
+#choices{max-height:340px;overflow:auto;padding:6px}
+#choices label,.scoreline{display:flex;align-items:center;gap:12px;padding:12px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+#choices label{cursor:pointer}#choices label:has(:checked){background:#eeefff}
+#choices input{accent-color:var(--blue);width:20px;height:20px}
+#choices small,.scoreline strong{margin-left:auto}.scoreline small{min-width:80px;text-align:right}
+@media print{.screen{display:none!important}.scoreline,.sheet{break-inside:avoid}.sheet h3{break-after:avoid}#report{color:black}}

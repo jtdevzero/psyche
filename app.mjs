@@ -196,18 +196,78 @@ function settings(){
  $('#export').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({version:1,...state},null,2)],{type:'application/json'}));a.download='psyche.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
  $('#erase').onclick=()=>{if(confirm('Végleg törlöd az összes PSYCHE-mérést, félbehagyott választ és jegyzetet?')){state=empty();save();$('#msg').textContent='A munkamenetet kiürítettük.'}}
 }
+function library(){
+ main.innerHTML=`<span class="tag">MÓDSZERTAN · 59 ADATLAP</span><h1>Tudástár</h1>
+ <div class="grid">
+ <article class="card"><h3>Mit jelent a pontszám?</h3><p>A skála két széle a lehetséges értékeket mutatja. A 60 pont egy 100-as skálán nem jelenti azt, hogy az emberek 60 százalékánál magasabb az eredményed.</p></article>
+ <article class="card"><h3>Mit érdemes összevetni?</h3><p>Válaszd ugyanazt a kérdőívet és alskálát. Jegyezd fel, milyen időszakra gondoltál. Egy mozgalmas hét után más válaszok juthatnak eszedbe.</p></article>
+ <article class="card"><h3>Honnan van a kérdőív?</h3><p>Az adatlapok a kiinduló projekt forrásmegjelöléseit őrzik. Az eredeti skálától eltérhet a magyar változat. A saját fordítás önmagában nem igazolja a mérés pontosságát.</p></article>
+ </div><div class="tools"><input type="search" id="lookup" aria-label="Keresés a tudástárban" placeholder="Név, fogalom, szerző vagy év…"><select id="topic" aria-label="Téma"><option value="">Minden témakör</option>${topics.map(t=>'<option>'+esc(t)+'</option>').join('')}</select><span id="matches" role="status"></span></div><section id="entries"></section>`
+ function refresh(){
+  const q=norm($('#lookup').value.trim()),cat=$('#topic').value
+  const list=ids.filter(id=>(!cat||C[id].cat===cat)&&norm([id,...Object.values(C[id])].join(' ')).includes(q))
+  $('#matches').textContent=list.length+' adatlap'
+  $('#entries').innerHTML=list.map(id=>{
+   const m=C[id]
+   return `<details class="entry"><summary>${esc(m.title)}<small>${esc(m.cat)}</small></summary><p>${clean(m.what)}</p>
+   <dl>${[['Kinek szól?',m.who],['Időszak',m.period],['Változat és forrás',m.ver],['Értelmezési korlát',m.limit],['Mire nem alkalmas?',m.notFor],['Önreflexió',m.q]].map(([k,v])=>'<dt>'+k+'</dt><dd>'+clean(v)+'</dd>').join('')}</dl>
+   <div class="tools"><a class="btn" href="#info/${id}">Kérdőív · ${m.min} perc</a><a href="#map/${topics.indexOf(m.cat)}">Tématérkép →</a></div></details>`
+  }).join('')||'<p>Nincs találat. Próbálkozz rövidebb kereséssel.</p>'
+ }
+ $('#lookup').oninput=refresh
+ $('#topic').onchange=refresh
+ refresh()
+}
+function reports(){
+ const rows=state.history
+ if(!rows.length){panel('<h2>Riportok</h2><p>Az első kitöltés után itt választhatod ki a riportba kerülő méréseket.</p><a class="btn" href="#home">Tesztet választok</a>');return}
+ main.innerHTML=`<div class="screen"><span class="tag">SAJÁT MÉRÉSEK</span><h1>Riportközpont</h1>
+ <p>Jelöld ki a megosztani kívánt méréseket. A napló, a tételes válaszok és a félbehagyott tesztek kimaradnak. A letöltött fájl titkosítatlan.</p>
+ <div class="tools"><select id="scope" aria-label="Teszt kiválasztása"><option value="">Minden kérdőív</option>${ids.filter(id=>latest(id)).map(id=>'<option value="'+id+'">'+esc(C[id].title)+'</option>').join('')}</select><button id="recent">Tesztenként a legutóbbi</button><button id="none">Kijelölés törlése</button></div>
+ <div id="choices"></div>
+ <div class="tools"><span id="selected" role="status"></span><button class="btn" id="pdf">Nyomtatás / PDF</button><button id="json">Kijelöltek JSON-fájlba</button></div></div><div id="report"></div>`
+ const picked=new Set()
+ let payload=[]
+ function preview(){
+  payload=rows.filter(x=>picked.has(x.time)).map(x=>({id:x.id,title:C[x.id].title,date:new Date(x.time).toISOString(),summary:x.h||'',scales:Object.entries(x.d).map(([key,[name,value,min,max]])=>({key,name,value,min,max}))}))
+  $('#selected').textContent=payload.length+' mérés kijelölve'
+  $('#pdf').disabled=$('#json').disabled=!payload.length
+  $('#report').innerHTML=payload.length?`<h2>PSYCHE · Mérési riport</h2><p>Önreflexiós összesítés. Eltérő skálák értékei közvetlenül nem hasonlíthatók össze.</p>`+payload.map(x=>`<article class="sheet"><small>${stamp(x.date)}</small><h3>${esc(x.title)}</h3><p>${clean(x.summary)}</p>
+   ${x.scales.map(s=>`<div class="scoreline"><span>${clean(s.name)}</span><strong>${fmt(s.value)}</strong><small>${s.min} – ${s.max}</small></div>`).join('')||'Nincs külön skálaérték.'}
+   <p>${clean(C[x.id].limit)}</p></article>`).join(''):'<p>A kijelölt mérések előnézete itt jelenik meg.</p>'
+ }
+ function choices(){
+  const id=$('#scope').value
+  const visible=rows.filter(r=>!id||id===r.id)
+  $('#choices').innerHTML=visible.map(r=>`<label><input type="checkbox" value="${r.time}" ${picked.has(r.time)?'checked':''}><span>${esc(C[r.id].title)}</span><small>${stamp(r.time)}</small></label>`).join('')
+  $('#recent').onclick=()=>{picked.clear();visible.filter(r=>latest(r.id)===r).forEach(r=>picked.add(r.time));choices()}
+  preview()
+ }
+ $('#scope').onchange=()=>{picked.clear();choices()}
+ $('#none').onclick=()=>{picked.clear();choices()}
+ $('#choices').onchange=e=>{const b=e.target;b.checked?picked.add(+b.value):picked.delete(+b.value);preview()}
+ $('#pdf').onclick=()=>window.print()
+ $('#json').onclick=()=>{
+  const a=document.createElement('a')
+  a.href=URL.createObjectURL(new Blob([JSON.stringify({version:1,measurements:payload},null,2)],{type:'application/json'}))
+  a.download='psyche-riport.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)
+ }
+ choices()
+}
 function route(){
  const [view,id]=location.hash.slice(1).split('/')
  const valid=ids.includes(id),r=state.history.find(x=>String(x.time)===id)
  document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('active',a.hash==='#'+(view==='result'?'history':view||'home')))
- if(view==='map')atlas(topics[Number(id)]||C[state.history[0]?.id]?.cat||topics[11])
+ if(view==='library')library()
+ else if(view==='reports')reports()
+ else if(view==='map')atlas(topics[Number(id)]||C[state.history[0]?.id]?.cat||topics[11])
  else if(view==='info'&&valid)info(id)
  else if(view==='test'&&valid)question(id)
  else if(view==='result'&&r)result(r)
  else if(view==='notes')notes(valid?id:null)
  else if(view==='settings')settings()
  else if(view==='paths')main.innerHTML='<h1>Önismereti utak</h1>'+paths.map(([name,desc,list])=>`<section class="sp"><h2>${name}</h2><p>${desc} · ${list.reduce((s,id)=>s+C[id].min,0)} perc</p><div class="grid">${list.map(card).join('')}</div></section>`).join('')
- else if(view==='history')panel('<h2>Eredményeim</h2>'+Object.keys(state.drafts).map(card).join('')+(state.history.map(x=>`<a href="#result/${x.time}" class="card sp"><small>${stamp(x.time)}</small><h3>${esc(C[x.id].title)}</h3>${clean(x.h)} →</a>`).join('')||'<p>Itt találod majd a befejezett méréseidet.</p><a class="btn" href="#home">Tesztet választok</a>'))
+ else if(view==='history')panel('<div class="row"><h2>Eredményeim</h2><a class="tag" href="#reports">Riport készítése →</a></div>'+Object.keys(state.drafts).map(card).join('')+(state.history.map(x=>`<a href="#result/${x.time}" class="card sp"><small>${stamp(x.time)}</small><h3>${esc(C[x.id].title)}</h3>${clean(x.h)} →</a>`).join('')||'<p>Itt találod majd a befejezett méréseidet.</p><a class="btn" href="#home">Tesztet választok</a>'))
  else home()
  main.focus();scrollTo(0,0)
 }
