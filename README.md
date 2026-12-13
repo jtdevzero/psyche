@@ -1,4 +1,6 @@
-# PSYCHE · 2.1
+# PSYCHE · 2.5
+
+Az Összkép (#overview) öt témában 25 kérdőívet kapcsol össze. Az eredménylapokon a mérésig tartó időszak választható. A riport kizárólag kijelölt mérésekből készül, oldalanként legfeljebb hat skálával. Ellenőrzés a `node analysis-test.mjs` paranccsal.
 
 59 kérdőív, 1 443 tétel, 17 témakör. Keresés, vezetett utak, automatikus helyi mentés, újramérés, napló, PDF-nyomtatás és JSON-export.
 
