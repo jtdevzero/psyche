@@ -1,4 +1,6 @@
-# PSYCHE · 3.0
+# PSYCHE · 3.1
+
+A Központ a kézzel választott témát és időkeretet a böngészőben tárolja. Az érzékeny szűrők engedélyezését nem jegyzi meg. A visszaállítás csak a Központ két beállítását törli.
 
 A #center nézet témára és időkeretre szűrhető ajánlásokat ad. A becslés a fennmaradó tételek arányán alapul. A személyes összevetés az azonos skála korábbi mérését használja. Az idővonal csúszkával vagy a pontokra kattintva bejárható.
 

@@ -203,7 +203,7 @@ function home(){
  main.innerHTML=`<section class="hero"><svg viewBox="-200 -200 400 400" aria-hidden="true">
  ${Array.from({length:36},(_,i)=>'<ellipse rx="87" ry="157" fill="none" stroke="#f8d5a5" stroke-width=".7" opacity=".58" transform="rotate('+i*5+') translate(0 -14)"/>').join('')}
  <circle r="41" fill="#ffe1ae"/><circle cx="142" cy="-108" r="7" fill="#fff"/><circle r="179" fill="none" stroke="white" opacity=".24"/></svg>
- <article><span class="tag">PSYCHE 3.0 · ÖNISMERETI TÉRKÉP · ${done.size} / 59</span>
+ <article><span class="tag">PSYCHE 3.1 · ÖNISMERETI TÉRKÉP · ${done.size} / 59</span>
  <h1>${next?'Folytasd ott, ahol abbahagytad.':done.size?'Merre indulnál tovább?':'Hogy vagy most, igazán?'}</h1>
  <p>${clean(C[pick].what)}</p><a class="btn" href="#${next?'test':'info'}/${pick}">${next?'Folytatás · ':''}${esc(C[pick].n)} · ${C[pick].min} perc →</a><button id="browse">Tesztkönyvtár ↓</button></article></section>
  <a class="overviewLink" href="#center">Saját központ · Időkeret, ajánlások és célok →</a><a class="tag" href="#overview">Személyes összkép · ${clusters.length} interaktív tématérkép és mérési előzmények →</a>${dashboard(done)}${continuation()}<div class="portals"><a href="#program"><small>01 / GYAKORLÁS</small><h3>30 napos programok →</h3></a><a href="#month"><small>02 / VISSZATEKINTÉS</small><h3>Havi összegzés →</h3></a></div>${weekly()}<div class="row" id="shelf"><h2>Tesztkönyvtár</h2><small id="count"></small></div>
@@ -543,7 +543,7 @@ function settings(){
  <h3>Teljes biztonsági mentés</h3><p>Jelszó nélkül a védett fájlt nem lehet visszaállítani. A jelszót külön őrizd meg.</p><div class="vault"><label>Jelszó a mentéshez vagy megnyitáshoz<input id="pass" type="password" autocomplete="off" placeholder="Legalább 12 karakter"></label><label>Jelszó újra · csak új mentéshez<input id="repeat" type="password" autocomplete="off"></label><button class="btn" id="lock">Titkosított másolat letöltése</button></div><h3>Visszatöltés</h3><p>PSYCHE teljes mentést válassz. Azonos időpontú méréseknél és jegyzeteknél, illetve azonos teszt piszkozatánál a helyi változat marad meg. A többi PSYCHE-lapot előbb zárd be.</p><div class="vault"><input id="backupFile" type="file" accept=".json" aria-label="PSYCHE-mentés"><button id="inspect">Fájl ellenőrzése</button><strong id="preview"></strong><button hidden class="btn" id="apply">Új adatok hozzáadása</button></div><div class="tools"><button id="export" class="btn">Sima JSON letöltése</button><button id="erase">PSYCHE-adatok törlése</button></div><p id="msg" role="status"></p>`)
  backupControls()
  $('#export').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({version:1,...state},null,2)],{type:'application/json'}));a.download='psyche.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
- $('#erase').onclick=()=>{if(confirm('Végleg törlöd az összes PSYCHE-mérést, félbehagyott választ és jegyzetet?')){state=empty();save();settings();$('#msg').textContent='A munkamenetet kiürítettük.'}}
+ $('#erase').onclick=()=>{if(confirm('Végleg törlöd az összes PSYCHE-mérést, félbehagyott választ és jegyzetet?')){state=empty();rememberHub(null);save();settings();$('#msg').textContent='A munkamenetet kiürítettük.'}}
 }
 function library(){
  main.innerHTML=`<span class="tag">MÓDSZERTAN · 59 ADATLAP</span><h1>Tudástár</h1>
@@ -851,15 +851,30 @@ function personalReading(r){
  <div class="tools"><a class="tag" href="#notes/${r.id}/${prior.length?1:0}">Gondold végig · ${clean(guide[r.id][prior.length?1:0])} ↗</a>
  <a class="tag" href="#profile/${r.id}">${goal?'Aktív célom megnyitása':'Célt választok'} →</a></div></section>`
 }
+const hubKey='psyche-center-v1'
+function hubPrefs(raw,minutes,fallback){
+ let prefs
+ try{prefs=JSON.parse(localStorage.getItem(hubKey))}catch{}
+ const duration=v=>['0','5','10','20','30'].includes(v)
+ return {index:validTheme(raw)?Number(raw):validTheme(prefs?.theme)?Number(prefs.theme):fallback,
+  budget:duration(minutes)?minutes:duration(prefs?.budget)?prefs.budget:'0'}
+}
+function rememberHub(theme,budget){
+ try{
+  if(theme==null)localStorage.removeItem(hubKey)
+  else localStorage.setItem(hubKey,JSON.stringify({theme,budget}))
+  return true
+ }catch{return false}
+}
 function center(raw){
  const recent=state.history[0], drafts=ids.filter(started).sort((a,b)=>(state.drafts[b].updated||0)-(state.drafts[a].updated||0))
  const goals=state.goals.filter(g=>!g.done)
  const anchor=drafts[0]||goals[0]?.id||recent?.id||state.favorites[0]||'who5'
- const index=validTheme(raw)?Number(raw):Math.max(0,clusters.findIndex(c=>c[2].includes(anchor)))
+ const {index,budget:selected}=hubPrefs(raw,location.hash.split('/')[2],Math.max(0,clusters.findIndex(c=>c[2].includes(anchor))))
  const [title,question,list,reflection]=clusters[index]
  const done=ids.filter(k=>latest(k)),count=list.filter(k=>latest(k)).length
  const row=state.history.find(x=>list.includes(x.id))
- main.innerHTML=`<section class="hubHero"><div><small>Ψ &nbsp; PSYCHE 3.0 &nbsp; / &nbsp; SAJÁT KÖZPONT</small>
+ main.innerHTML=`<section class="hubHero"><div><small>Ψ &nbsp; PSYCHE 3.1 &nbsp; / &nbsp; SAJÁT KÖZPONT</small>
  <h1>${done.length?'Hol tartok most?':'Mivel kezdjem?'}</h1>
  <p>${state.history.length} mérés · ${drafts.length} folyamatban · ${goals.length} aktív cél</p>
  <a href="#overview/${index}">Összkép ↗</a> &nbsp; <a href="#reports">Riportok ↗</a> &nbsp; <a href="#month">Havi áttekintés ↗</a></div>
@@ -867,6 +882,7 @@ function center(raw){
  <div class="hubGrid"><section class="pane"><small>01 &nbsp; / &nbsp; SAJÁT ÚTVONAL</small><h2>${question}</h2>
  <div class="tools"><label>Téma<select id="hubTheme">${clusters.map(([n],i)=>`<option value="${i}" ${index===i?'selected':''}>${n}</option>`).join('')}</select></label>
  <label>Időkeret<select id="budget"><option value="0">Korlátlan</option>${[5,10,20,30].map(t=>'<option value="'+t+'">'+t+' perc</option>').join('')}</select></label></div>
+ <div class="tools"><button id="hubReset">Automatikus beállítások visszaállítása</button><small role="status" id="hubStatus">A téma és az időkeret módosítását ezen az eszközön mentjük.</small></div>
  ${list.some(k=>optionalTests.includes(k))?'<label class="optTests"><input type="checkbox" id="optionalTests"> Szűrők és érzékeny kérdőívek is szerepelhetnek az ajánlásban</label>':''}
  <div id="nextSteps" aria-live="polite"></div></section>
  <section class="pane"><small>02 &nbsp; / &nbsp; ${title.toUpperCase()} · ${count}/${list.length}</small>
@@ -875,9 +891,24 @@ function center(raw){
  <section class="pane sp"><h2>Folyamatban</h2>${drafts.map(k=>`<a class="hubLine" href="#test/${k}">${esc(C[k].title)}<b>${answered(k)}/${C[k].count} →</b></a>`).join('')||'<p>Nincs félbehagyott teszted.</p>'}
  ${goals.map(g=>`<a class="hubLine" href="#profile/${g.id}">${esc(g.text)}<b>Cél →</b></a>`).join('')}
  <div class="tools"><a class="tag" href="#profile">Célok és profil →</a><a class="tag" href="#paths">Vezetett utak →</a><a class="tag" href="#notes">Napló →</a></div></section>`
- $('#hubTheme').onchange=e=>location.hash='center/'+e.target.value+'/'+$('#budget').value
- const budget=$('#budget'),saved=location.hash.split('/')[2]
- if(['5','10','20','30'].includes(saved))budget.value=saved
+ const budget=$('#budget'),theme=$('#hubTheme')
+ budget.value=selected
+ function remember(){
+  const ok=rememberHub(theme.value,budget.value)
+  $('#hubStatus').textContent=ok?'A témát és az időkeretet megjegyeztem ezen az eszközön.':'A beállítást csak most tudod használni.'
+  return ok
+ }
+ theme.onchange=()=>{
+  const ok=remember()
+  location.hash='center/'+theme.value+'/'+budget.value
+  if(!ok)statusLine.textContent='A témaválasztást nem sikerült menteni.'
+ }
+ $('#hubReset').onclick=()=>{
+  if(!rememberHub(null)){ $('#hubStatus').textContent='Nem sikerült törölni a beállítást.';return }
+  history.replaceState(null,'','#center')
+  route()
+  $('#hubStatus').textContent='Automatikus témaválasztás, korlátlan időkeret.'
+ }
  function plan(){
   const allow=$('#optionalTests')?.checked
   const {choices,pick}=chooseStep({list,C,goals,favorites:state.favorites,started,answered,latest,linked:row&&related(row.id),minutes:+budget.value,allow})
@@ -889,7 +920,11 @@ function center(raw){
   <details><summary>Mi alapján ajánlunk?</summary>A kiválasztott témában a hátralévő idő becslése után a félbehagyott tesztek, célok, kedvencek és kapcsolódó kérdőívek élveznek elsőbbséget. A pontszámaid nem befolyásolják a sorrendet.</details>`
  }
  if($('#optionalTests'))$('#optionalTests').onchange=plan
- budget.onchange=plan;plan();if(row)bindTimeline(row)
+ budget.onchange=()=>{
+  remember()
+  history.replaceState(null,'','#center/'+index+'/'+budget.value)
+  plan()
+ };plan();if(row)bindTimeline(row)
 }
 function inspectPoint(input){
  const section=input.closest('.evolution'),links=section.querySelectorAll('details a'),idx=Number(input.value)
