@@ -1,4 +1,10 @@
-# PSYCHE · 6.0
+# PSYCHE · 7.0
+
+A #model a legfrissebb mentett méréseket csoportosítja 13 téma szerint. A #network csomópontjain a mentazöld szín kitöltést, az arany összekötés közös szabályjelzést mutat. A #pairs7 107 témán belüli összevetést kínál, ezekhez továbbra is 25 többtesztes jelzési szabály tartozik. Az összevetés önmagában nem jelent bizonyított kapcsolatot.
+
+A #book7 a böngésző nyomtatásával menthető PDF-ként. Az alapbeállítás elrejti a mérési dátumokat, a személyes skálapontokat megtartja. A könyv nem tartalmaz naplószöveget. A mentett PDF a helyi profil zárolása után is olvasható marad. A #lab7 alatt 21 saját, pontozás nélküli önreflexió található. A #themes három helyi megjelenést kínál.
+
+Az előzmények a korábban jelöletlen PSYCHE-pontozáshoz betöltéskor az 1-es verziót kapják. A fájlformátum verziója továbbra is 1. A visszaállítási pont titkosított, letöltött fájl. Teljes visszaállításkor az aktív profil felülíródik, ezért előtte külön mentsd az aktuális állapotot. A beállításokban továbbra is választható az összefésülés.
 
 A profil 13 témája a kitöltések arányát mutatja. A #summary6 összegzése és a #journal6 idővonala érzékeny adatokat jeleníthet meg. A #demo6 fiktív értékekkel működik. A #plan6/0 nézet 30, 60 vagy 90 saját tempóban végezhető lépésből áll. Az útvonal előrehaladását a naplóbejegyzések jelzik, törlésük a lépést is visszavonja. A #reflect6 négy saját, pontozás nélküli önreflexiós kérdéssort tartalmaz az 59 teszten felül.
 

@@ -1,3 +1,5 @@
+import {nav7} from './model7.mjs'
+import {view7,applyTheme7,theme7} from './views7.mjs'
 import {clusters,portrait6,wheelSummary6,bindMap6,scaleMap6,hero6,responseStyle6} from './atlas6.mjs'
 import {practice6} from './practice6.mjs'
 import {studio50,patterns50} from './studio.mjs'
@@ -5,7 +7,7 @@ import {scenarioPrompt,scaleTerms,scoreFold,bookFold,readingHooks,readPage} from
 import {connectStore} from './storage.mjs'
 import {lifeViews,localDay,surveyRows} from './life.mjs'
 import {art,navIcon} from './visual.mjs'
-import {seal,unpack,mergeProfile} from './backup.mjs'
+import {seal,unpack,mergeProfile,migrate7} from './backup.mjs'
 import {tests} from './engine.mjs'
 import {ensureTest} from './loader.mjs'
 import {catalog as C} from './catalog.mjs'
@@ -43,11 +45,11 @@ async function open(){
    panel('<h2>Zárolt profil · '+slot+'</h2><form id="unlock"><label>Helyi jelszó<input id="secret" type="password" autocomplete="current-password" required></label><button class="btn">Feloldás</button><p role="status" id="wrong"></p></form><a href="?private=1#center">Privát munkamenet →</a><p>Másik profil · '+[1,2,3,4,5].filter(i=>i!=slot).map(i=>'<a class="tag" href="?profile='+i+'#settings">'+i+'</a>').join(' ')+' </p>')
    $('#unlock').onsubmit=async e=>{
     e.preventDefault()
-    try{state=await db.unlock($('#secret').value);locked=false;idle();route()}
+    try{state=migrate7(await db.unlock($('#secret').value));locked=false;idle();route()}
     catch{$('#wrong').textContent='Nem sikerült a feloldás. Ellenőrizd a jelszót.'}
    };return
   }
-  state=db.read()
+  state=migrate7(db.read())
   state.goals??=[];state.favorites??=[]
   statusLine.textContent='Helyi mentés · '+slot+'. profil'
  }catch{failed();notice('A helyi tár nem érhető el. Az új adatokat exportáld a lap bezárása előtt.')}
@@ -202,17 +204,13 @@ function imagoPreview(t,a){
  }).join('')
 }
 import {guide} from './guide.mjs'
-function appearance(dark){
- document.body.classList.toggle('dark',dark)
- $('#mode').textContent=dark?'☀ Világos':'☾ Sötét'
- $('#mode').setAttribute('aria-pressed',String(dark))
-}
-let night=matchMedia('(prefers-color-scheme: dark)').matches
-try{night=JSON.parse(localStorage.getItem('psyche-mode')??'null')??night}catch{}
-appearance(night)
+let start7=matchMedia('(prefers-color-scheme: dark)').matches?'obsidian':'porcelain'
+try{start7=localStorage.getItem('psyche-theme7')||({true:'obsidian',false:'porcelain'})[localStorage.getItem('psyche-mode')]||start7}catch{}
+applyTheme7(start7)
 $('#mode').onclick=()=>{
- night=!night;appearance(night)
- try{localStorage.setItem('psyche-mode',JSON.stringify(night))}catch{}
+ const order=['porcelain','obsidian','aurora']
+ theme7(order[(order.indexOf(document.body.dataset.theme)+1)%3])
+ if(location.hash==='#themes')route()
 }
 function versionNote(m){
  const flags=[]
@@ -312,7 +310,7 @@ function previewTest(id){
  if(full)$('#finish').onclick=e=>{
   e.currentTarget.disabled=true
   const time=Date.now()
-  undo4=null;state.history.unshift({...(id==='kotodes'&&$('#saveAttachment')?.checked?{detail:full.detail}:{}),...(id==='imago'&&$('#keepPortrait')?.checked?{x:full.x}:{}),time,id,h:full.h,d:full.d,safety:risk})
+  undo4=null;state.history.unshift({...(id==='kotodes'&&$('#saveAttachment')?.checked?{detail:full.detail}:{}),...(id==='imago'&&$('#keepPortrait')?.checked?{x:full.x}:{}),time,id,h:full.h,d:full.d,safety:risk,revision:1})
   delete state.drafts[id];save();location.replace('#result/'+time)
  }
 }
@@ -337,17 +335,26 @@ function question(id){
  const selected=d.a[i.n],safety=id==='phq9'&&d.a[9]>0
  panel(`<div class="row"><a href="#info/${id}" class="tag">← Szünet</a><small>${esc(m.n)} · ${i.n} / ${m.count} · ~${eta} perc</small></div>
  <progress value="${Object.keys(d.a).length}" max="${m.count}"></progress>
- <div class="row quiztools"><label><input id="auto" type="checkbox" ${automatic?'checked':''}> Automatikus továbblépés</label><a class="tag" href="#preview/${id}">${missing<0?'Eredmény':'Részeredmény'} ↗</a></div>
+ <div class="row quiztools"><button id="zen7" aria-pressed="false">Fókusz</button><button id="fullscreen7">Teljes képernyő</button><label><input id="auto" type="checkbox" ${automatic?'checked':''}> Automatikus továbblépés</label><a class="tag" href="#preview/${id}">${missing<0?'Eredmény':'Részeredmény'} ↗</a></div>
  <div class="row"><button id="undo4" ${undo4?.d===d?'':'disabled'}>↶ Visszavonás</button><details><summary>Tempó</summary><select id="delay4" aria-label="Továbblépés ideje"><option value="0">Azonnal</option><option value="180">0,18 mp</option><option value="500">0,5 mp</option><option value="1000">1 mp</option></select><p>1–9 válaszadás · Backspace visszavonás</p></details></div>
  ${!returnToReview&&i.n>1&&(i.n-1)%30===0?'<a class="tag" href="#info/'+id+'">Tartanál szünetet? Folytathatod később →</a>':''}
  <details id="liveScores" ${liveTests.has(id)?'open':''}><summary>Élő részpontok</summary><div aria-live="polite"></div></details>
  <details id="jump"><summary>Kérdések · ${m.count-Object.keys(d.a).length} megválaszolatlan</summary><p>A színes gombok a megválaszolt kérdéseket jelölik.</p><div class="jumpgrid"></div>${missing>=0?'<button id="gap">Első üres kérdés →</button>':''}</details>
  <p>${clean(i.sec.title||m.period)}</p>${i.sec.desc?'<p>'+clean(i.sec.desc)+'</p>':''}
  <div class="row markbar"><button id="mark" aria-pressed="${!!d.flags?.includes(i.n)}">${flagLabel(d,i.n)}</button><a class="tag" id="reviewLink" href="#${returnToReview?overview:'review/'+id}">Áttekintés · ${d.flags?.length||0} jelölt</a></div>
- <h3>${clean(i.t)}</h3>
+ <h3 id="prompt7" tabindex="-1">${clean(i.t)}</h3>
  ${opts.map((o,j)=>`<button class="option ${selected===j?'chosen':''}" aria-pressed="${selected===j}" data-opt="${j}"><b>${j+1}</b> ${clean(o.l)}</button>`).join('')}
  ${safety?support:''}
  <div class="row sp"><button id="prev" ${d.pos?'':'disabled'}>← Előző</button><button class="btn" id="next" ${selected==null?'disabled':''}>${returnToReview?'Vissza az áttekintéshez':missing<0?'Kiértékelés':last?'Hiányzó válasz →':'Tovább →'}</button></div>`)
+ const zen=$('#zen7')
+ zen.setAttribute('aria-pressed',String(document.body.classList.contains('zen7')))
+ zen.onclick=()=>{zen.setAttribute('aria-pressed',String(document.body.classList.toggle('zen7')));$('#prompt7').focus()}
+ const fullScreen=$('#fullscreen7')
+ fullScreen.hidden=!document.fullscreenEnabled
+ const label7=()=>{fullScreen.textContent=document.fullscreenElement?'Kilépés a teljes képernyőből':'Teljes képernyő'}
+ label7()
+ document.onfullscreenchange=label7
+ fullScreen.onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{notice('A böngésző nem engedte a teljes képernyőt.')}}
  const move=pos=>{d.pos=pos;d.updated=Date.now();save();question(id);main.focus();scrollTo(0,0)}
  $('#delay4').value=String(delay4)
  $('#delay4').onchange=e=>delay4=+e.target.value
@@ -561,8 +568,11 @@ function notes(id){
 }
 function backupControls(){
  const message=$('#msg'),pass=$('#pass'),file=$('#backupFile'),apply=$('#apply'),preview=$('#preview')
- let pending=null
- const reset=()=>{pending=null;apply.hidden=true;preview.textContent='';message.textContent=''}
+ const restore=document.createElement('button')
+ restore.hidden=true;restore.textContent='Teljes profil visszaállítása ebből a fájlból'
+ apply.after(restore)
+ let pending=null,point=null
+ const reset=()=>{pending=null;point=null;restore.hidden=true;apply.hidden=true;preview.textContent='';message.textContent=''}
  file.onchange=pass.oninput=reset
  $('#lock').onclick=async e=>{
   const b=e.currentTarget
@@ -571,11 +581,14 @@ function backupControls(){
   if(pass.value!==$('#repeat').value){message.textContent='A két jelszó eltér.';return}
   b.disabled=true
   try{
-   const data=await seal(structuredClone(state),pass.value)
+   const key7=pass.value
+   const data=await seal(structuredClone(state),key7)
+   await unpack(data,key7)
+   if(locked||!pass.isConnected)return
    const a=document.createElement('a')
    a.href=URL.createObjectURL(new Blob([JSON.stringify(data)],{type:'application/json'}))
    if(!temporary){state.log??={};state.log['custom-0']={time:Date.now(),text:'',values:[]};save()}
-   a.download='psyche-'+new Date().toISOString().slice(0,10)+'.locked.json';a.click()
+   a.download='psyche-'+new Date().toISOString().replace(/[:.]/g,'-')+'.locked.json';a.click()
    setTimeout(()=>URL.revokeObjectURL(a.href),3000)
    pass.value=$('#repeat').value='';message.textContent='Elindult a titkosított fájl letöltése.'
   }catch{message.textContent='Nem sikerült a titkosítás. Használj HTTPS-kapcsolatot támogató böngészőt.'}
@@ -588,16 +601,27 @@ function backupControls(){
   if(f.size>50*1024*1024){message.textContent='A fájl meghaladja az 50 MB-os importkorlátot.';return}
   b.disabled=pass.disabled=file.disabled=true
   try{
-   const data=await unpack(JSON.parse(await f.text()),pass.value)
+   const data=migrate7(await unpack(JSON.parse(await f.text()),pass.value))
    if(!db)throw Error()
-   pending=mergeProfile(state,data)
-   const count=x=>Object.keys(x.log||{}).length+x.favorites.length+x.goals.length+x.history.length+x.notes.length+Object.keys(x.drafts).length
+   if(locked||!pass.isConnected)return
+   point=data;restore.hidden=false
+   try{pending=mergeProfile(state,data)}catch{
+    message.textContent='Az ellenőrzött mentés nem egyesíthető a jelenlegi profillal. Ellenőrizd az aktív fókuszok számát. A teljes visszaállítás felülírja a profilt.'
+    return
+   }
+   const count=x=>Object.values(x.studio||{}).reduce((n,list)=>n+list.length,0)+Object.keys(x.log||{}).length+x.favorites.length+x.goals.length+x.history.length+x.notes.length+Object.keys(x.drafts).length
    const added=count(pending)-count(state)
-   preview.textContent=`Új megfigyelés: ${Object.keys(pending.log||{}).length-Object.keys(state.log||{}).length} · Új kedvenc: ${pending.favorites.length-state.favorites.length} · Új cél: ${pending.goals.length-state.goals.length} · Új mérés: ${pending.history.length-state.history.length} · Új jegyzet: ${pending.notes.length-state.notes.length} · Új piszkozat: ${Object.keys(pending.drafts).length-Object.keys(state.drafts).length} · Kihagyva: ${count(data)-added}`
+   preview.textContent=`Összes új elem: ${added} · Új megfigyelés: ${Object.keys(pending.log||{}).length-Object.keys(state.log||{}).length} · Új kedvenc: ${pending.favorites.length-state.favorites.length} · Új cél: ${pending.goals.length-state.goals.length} · Új mérés: ${pending.history.length-state.history.length} · Új jegyzet: ${pending.notes.length-state.notes.length} · Új piszkozat: ${Object.keys(pending.drafts).length-Object.keys(state.drafts).length} · Kihagyva: ${count(data)-added}`
    apply.hidden=!added
    message.textContent=added?'Ellenőrizd az összesítést, majd kattints a hozzáadásra.':'Nincs új adat a mentésben.'
   }catch{message.textContent=db?'Hibás jelszó vagy érvénytelen mentés. A riport nem tölthető vissza.':'A helyi tárhely nem érhető el.'}
   finally{pass.value=$('#repeat').value='';b.disabled=pass.disabled=file.disabled=false}
+ }
+ restore.onclick=async()=>{
+  if(!point||locked||stale||!db||!confirm('A kiválasztott mentés felülírja az aktív profil összes adatát, a frissebb bejegyzéseket is. Csak akkor folytasd, ha már mentetted az aktuális profilt. Visszaállítod?'))return
+  const snapshot=point
+  reset();main.inert=true
+  try{if(await save(snapshot)){state=snapshot;file.value='';location.reload()}else message.textContent='A visszaállítás nem sikerült.'}finally{main.inert=stale}
  }
  apply.onclick=async()=>{
   if(!pending||!db)return
@@ -612,14 +636,14 @@ function backupControls(){
 function settings(){
  panel(`<h2>Saját adatok</h2>${privacy()}<p>A PSYCHE ezen a böngészőn tárolja a félbehagyott válaszokat, a kész mérések pontszámait, a célokat és a naplót. A kitöltés végén a tételes válaszokat eldobja. A régi oldal mentéseihez nem nyúl.</p>
  <p>A sima JSON-fájl titkosítatlan. A fájl jelszava és a helyi védelem külön állítható be. Az ugyanazon webhelyen futó alkalmazások hozzáférhetnek a helyi tárhoz. Kerüld a megosztott eszközöket és az egyidejű szerkesztést több lapon.</p>
- <h3>Teljes biztonsági mentés</h3><p>Jelszó nélkül a védett fájlt nem lehet visszaállítani. A jelszót külön őrizd meg.</p><div class="vault"><label>Jelszó a mentéshez vagy megnyitáshoz<input id="pass" type="password" autocomplete="off" placeholder="Legalább 12 karakter"></label><label>Jelszó újra · csak új mentéshez<input id="repeat" type="password" autocomplete="off"></label><button class="btn" id="lock">Titkosított másolat letöltése</button></div><h3>Visszatöltés</h3><p>PSYCHE teljes mentést válassz. Azonos időpontú méréseknél és jegyzeteknél, illetve azonos teszt piszkozatánál a helyi változat marad meg. A többi PSYCHE-lapot előbb zárd be.</p><div class="vault"><input id="backupFile" type="file" accept=".json" aria-label="PSYCHE-mentés"><button id="inspect">Fájl ellenőrzése</button><strong id="preview"></strong><button hidden class="btn" id="apply">Új adatok hozzáadása</button></div><div class="tools"><button id="export" class="btn">Sima JSON letöltése</button><button id="erase">PSYCHE-adatok törlése</button></div><p id="msg" role="status"></p>`)
+ <h3>Visszaállítási pont</h3><p>A titkosított másolat jelszóval védett helyreállítási pont. Az ellenőrzés után külön választható a teljes profil visszaállítása vagy az új elemek hozzáadása.</p><p>Jelszó nélkül a védett fájlt nem lehet visszaállítani. A jelszót külön őrizd meg.</p><div class="vault"><label>Jelszó a mentéshez vagy megnyitáshoz<input id="pass" type="password" autocomplete="off" placeholder="Legalább 12 karakter"></label><label>Jelszó újra · csak új mentéshez<input id="repeat" type="password" autocomplete="off"></label><button class="btn" id="lock">Ellenőrzött, titkosított másolat letöltése</button></div><h3>Visszatöltés</h3><p>PSYCHE teljes mentést válassz. Azonos időpontú méréseknél és jegyzeteknél, illetve azonos teszt piszkozatánál a helyi változat marad meg. A többi PSYCHE-lapot előbb zárd be.</p><div class="vault"><input id="backupFile" type="file" accept=".json" aria-label="PSYCHE-mentés"><button id="inspect">Fájl ellenőrzése</button><strong id="preview"></strong><button hidden class="btn" id="apply">Új adatok hozzáadása</button></div><div class="tools"><button id="export" class="btn">Sima JSON letöltése</button><button id="erase">PSYCHE-adatok törlése</button></div><p id="msg" role="status"></p>`)
  backupControls()
  privacyEvents()
  $('#export').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({version:1,...state},null,2)],{type:'application/json'}));a.download='psyche.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
  $('#erase').onclick=()=>{if(confirm('Végleg törlöd az összes PSYCHE-mérést, félbehagyott választ és jegyzetet?')){state=empty();if(!temporary)rememberHub(null);save().then(ok=>{settings();$('#msg').textContent=ok||temporary?'A munkamenetet kiürítettük.':'A törlés nem menthető.'})}}
 }
 function library(){
- main.innerHTML=`<span class="tag">MÓDSZERTAN · 59 ADATLAP</span><h1>Tudástár</h1><p><a class="readChip" href="#books">184 forrás és gyakorlat →</a> <a class="readChip" href="#paths">8 olvasási útvonal →</a></p><a class="readBanner" href="#read/ysq/ed"><span><small>19 SÉMA · 5 TÉMAKÖR</small><b>Korai sémák kézikönyve</b>Jelentés, eredet, megküzdés és kapcsolatok</span><strong>↗</strong></a>
+ main.innerHTML=`<span class="tag">MÓDSZERTAN · 59 ADATLAP</span><h1>Tudástár</h1>${nav7()}<p><a class="readChip" href="#books">184 forrás és gyakorlat →</a> <a class="readChip" href="#paths">8 olvasási útvonal →</a></p><a class="readBanner" href="#read/ysq/ed"><span><small>19 SÉMA · 5 TÉMAKÖR</small><b>Korai sémák kézikönyve</b>Jelentés, eredet, megküzdés és kapcsolatok</span><strong>↗</strong></a>
  <div class="grid">
  <article class="card"><h3>Mit jelent a pontszám?</h3><p>A skála két széle a lehetséges értékeket mutatja. A 60 pont egy 100-as skálán nem jelenti azt, hogy az emberek 60 százalékánál magasabb az eredményed.</p></article>
  <article class="card"><h3>Mit érdemes összevetni?</h3><p>Válaszd ugyanazt a kérdőívet és alskálát. Jegyezd fel, milyen időszakra gondoltál. Egy mozgalmas hét után más válaszok juthatnak eszedbe.</p></article>
@@ -934,7 +958,7 @@ function center(raw){
  const [title,question,list,reflection]=clusters[index]
  const done=ids.filter(k=>latest(k)),count=list.filter(k=>latest(k)).length
  const row=state.history.find(x=>list.includes(x.id))
- main.innerHTML=`<section class="hubHero"><div><small>Ψ &nbsp; PSYCHE 6.0 &nbsp; / &nbsp; SAJÁT KÖZPONT</small>
+ main.innerHTML=`<section class="hubHero"><div><small>Ψ &nbsp; PSYCHE 7.0 &nbsp; / &nbsp; SAJÁT KÖZPONT</small>
  <h1>${done.length?'Hol tartok most?':'Mivel kezdjem?'}</h1>
  <p>${state.history.length} mérés · ${drafts.length} folyamatban · ${goals.length} aktív cél</p>
  <a href="#overview/${index}">Összkép ↗</a> &nbsp; <a href="#reports">Riportok ↗</a> &nbsp; <a href="#month">Havi áttekintés ↗</a></div>
@@ -1105,10 +1129,10 @@ function duo(){
  $('#clearDuo').onclick=duo
 }
 function more(){
- main.innerHTML='<h1>Továbbiak</h1><div class="tabs50"><a href="#patterns">Mintázatok</a><a href="#books">Könyvtár</a><a href="#partners">Párban</a></div>'+links4([['settings','Adatok és védelem','Zárolás, mentés, visszaállítás, privát használat'],['reports','Riportok','Kijelölt mérések és nyomtatható lapok'],['history','Eredményeim','Korábbi mérések, ismétlések és törlés'],['compare','Összehasonlítás','Két mérés egy nézetben'],['library','Tudástár','Módszerek, források és korlátok'],['quality','Forrásjegyzék','Az 59 kérdőív ellenőrzési állapota'],['map','Térkép','Tesztek és célok témakörönként'],['center','Ajánlások','Szűrés időkeret és téma szerint']])
+ main.innerHTML='<h1>Továbbiak</h1>'+nav7()+'<div class="tabs50"><a href="#patterns">Mintázatok</a><a href="#books">Könyvtár</a><a href="#partners">Párban</a></div>'+links4([['settings','Adatok és védelem','Zárolás, mentés, visszaállítás, privát használat'],['reports','Riportok','Kijelölt mérések és nyomtatható lapok'],['history','Eredményeim','Korábbi mérések, ismétlések és törlés'],['compare','Összehasonlítás','Két mérés egy nézetben'],['library','Tudástár','Módszerek, források és korlátok'],['quality','Forrásjegyzék','Az 59 kérdőív ellenőrzési állapota'],['map','Térkép','Tesztek és célok témakörönként'],['center','Ajánlások','Szűrés időkeret és téma szerint']])
 }
 function progressPage(){
- main.innerHTML='<h1>Fejlődés</h1><div class="tabs50"><a href="#plan6/0">30 / 60 / 90 nap</a><a href="#reflect6">Önreflexió</a><a href="#journal6">Idővonal</a></div><div class="tabs50"><a href="#focus">Heti fókusz</a><a href="#training">Önbizalom-edzés</a><a href="#partners">Páros összevetés</a><a href="#paths">Olvasási utak</a></div>'+practiceLink(state.notes.find(n=>n.step!=null)?.id||state.history[0]?.id||'who5')+links4([['day','Napi állapot','Hét rövid skála és egy gondolat'],['periods','Időszakok','Két tetszőleges időszak és együttjárások'],['duo','Két nézőpont','Közös gyakorlat két résztvevővel'],['timeline','Idővonal','7 és 30 napos átlagok, hőtérkép, események'],['wheel','Életkerék','Nyolc életterület saját értékelése'],['exercise','Műhely','20 önreflexiós gyakorlat és saját kérdéssor'],['notes','Napló','Feljegyzések és címkék'],['paths','Vezetett utak','Összetartozó kérdőívek'],['program','30 napos programok','Egyensúly, kapcsolódás, fejlődés'],['month','Havi összegzés','Célok, jegyzetek és mérések'],['profile','Saját célok','Válassz tesztet és határidőt']])+weekly()
+ main.innerHTML='<h1>Fejlődés</h1>'+nav7()+'<div class="tabs50"><a href="#plan6/0">30 / 60 / 90 nap</a><a href="#reflect6">Önreflexió</a><a href="#journal6">Idővonal</a></div><div class="tabs50"><a href="#focus">Heti fókusz</a><a href="#training">Önbizalom-edzés</a><a href="#partners">Páros összevetés</a><a href="#paths">Olvasási utak</a></div>'+practiceLink(state.notes.find(n=>n.step!=null)?.id||state.history[0]?.id||'who5')+links4([['day','Napi állapot','Hét rövid skála és egy gondolat'],['periods','Időszakok','Két tetszőleges időszak és együttjárások'],['duo','Két nézőpont','Közös gyakorlat két résztvevővel'],['timeline','Idővonal','7 és 30 napos átlagok, hőtérkép, események'],['wheel','Életkerék','Nyolc életterület saját értékelése'],['exercise','Műhely','20 önreflexiós gyakorlat és saját kérdéssor'],['notes','Napló','Feljegyzések és címkék'],['paths','Vezetett utak','Összetartozó kérdőívek'],['program','30 napos programok','Egyensúly, kapcsolódás, fejlődés'],['month','Havi összegzés','Célok, jegyzetek és mérések'],['profile','Saját célok','Válassz tesztet és határidőt']])+weekly()
 }
 function today(){
  const done=ids.filter(k=>latest(k)),draft=ids.filter(started).sort((a,b)=>(state.drafts[b].updated||0)-(state.drafts[a].updated||0))[0]
@@ -1119,10 +1143,10 @@ function today(){
  const target=draft?'test/'+draft:active?'practice/'+active:goal?'profile/'+goal.id:done.length?'portrait':'center'
  const label=draft?'Folytatás · '+C[draft].n:active?'Mai gyakorlat · '+C[active].n:goal?'Célom megnyitása':done.length?'Profilom megnyitása':'Segíts tesztet választani'
  const hr=new Date().getHours()
- main.innerHTML=`<section class="welcome"><div><small>${new Date().toLocaleDateString('hu-HU',{weekday:'long',month:'long',day:'numeric'}).toUpperCase()} &nbsp; / &nbsp; PSYCHE 6.0</small>
+ main.innerHTML=`<section class="welcome"><div><small>${new Date().toLocaleDateString('hu-HU',{weekday:'long',month:'long',day:'numeric'}).toUpperCase()} &nbsp; / &nbsp; PSYCHE 7.0</small>
  <h1>${draft?'Folytasd a saját tempódban.':day?'Mire figyelsz ma?':hr<11?'Hogy indul a napod?':hr<18?'Hogy vagy most?':'Milyen volt a napod?'}</h1>
  <p>${draft?answered(draft)+' / '+C[draft].count+' válasz · '+esc(C[draft].title):day?'A mai bejegyzésed elkészült.':'Egy perc magadra. Rögzítsd, hogyan érzed magad.'}</p>
- <div class="tools"><a class="btn" href="#${draft||day?target:'day'}">${draft||day?esc(label):'Napi állapot →'}</a><a href="#${draft||day?'day':target}">${draft||day?day?'Mai bejegyzés':'Napi állapot':esc(label)} ↗</a></div></div>${hero6()}</section><div class="tabs50"><a href="#portrait">Térkép</a><a href="#reflect6">Heti önreflexió</a><a href="#plan6/0">Saját útvonal</a><a href="#books">Könyvtár</a></div>
+ <div class="tools"><a class="btn" href="#${draft||day?target:'day'}">${draft||day?esc(label):'Napi állapot →'}</a><a href="#${draft||day?'day':target}">${draft||day?day?'Mai bejegyzés':'Napi állapot':esc(label)} ↗</a></div></div>${hero6()}</section><div class="tabs50"><a href="#model">Működésem</a><a href="#network">Háló</a><a href="#book7">Saját könyv</a><a href="#portrait">Térkép</a><a href="#reflect6">Heti önreflexió</a><a href="#plan6/0">Saját útvonal</a><a href="#books">Könyvtár</a></div>
  <div class="quick"><a href="#portrait"><b>${done.length}/59</b>Teszt</a><a href="#timeline"><b>${surveyRows(state.log,7).length}/7</b>Naplózott nap</a><a href="#profile"><b>${state.goals.filter(g=>!g.done).length}</b>Aktív cél</a></div>
  ${reminders.map(([key,x])=>`<div class="hubLine"><a href="#info/${x.text}">Újramérés · ${esc(C[x.text].title)} →</a><button data-dismiss="${key}">Elvetés</button></div>`).join('')}
  ${goal?`<a class="practiceLink" href="#profile/${goal.id}">${esc(goal.text)}<b>${goal.due?goal.due<=localDay()?'Esedékes · '+goal.due:goal.due:'Célom'} →</b></a>`:''}
@@ -1136,7 +1160,7 @@ function portrait(){
  const count=ids.filter(k=>latest(k)).length
  const hits=patterns50(state.history).fired
  main.innerHTML=`<div class="row"><h1>Profilom 360°</h1><a class="tag" href="#patterns">Mintázatok · ${hits.length} jelzés →</a></div>
- ${portrait6(clusters,latest,C,index,hits)}
+ ${portrait6(clusters,latest,C,index,hits)}${nav7()}
  <a class="btn" href="#profile">Skálák és célok →</a>
  <div class="tools"><a href="#history">Eredményeim</a><a href="#compare">Összehasonlítás</a><a href="#reports">Riportok</a><button id="portraitPrint">PDF / nyomtatás</button></div>
  <p>${count} / 59 teszt · A sávok a kitöltöttséget mutatják. A témáknak nincs közös pontszámuk.</p>
@@ -1161,11 +1185,12 @@ function route(){
 
  const [view='today',id]=(location.hash.slice(1)||'today').split('/')
  const valid=ids.includes(id),r=state.history.find(x=>String(x.time)===id)
+ if(view!=='test'||!valid){document.body.classList.remove('zen7');document.onfullscreenchange=null;if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})}
  document.body.classList.toggle('focus4',view==='test'&&valid)
  if(db?.encrypted&&!$('#fastLock')){
  const button=document.createElement('button');button.id='fastLock';button.textContent='Zárolás';button.onclick=lockNow;$('#mode').after(button)
  }
- const area=['today','center'].includes(view)?0:['home','info','test','review','preview'].includes(view)?1:['portrait','profile','overview','result','compare','history','patterns','summary6','demo6'].includes(view)?2:['growth','periods','duo','day','wheel','exercise','timeline','program','paths','practice','month','notes','plan6','reflect6','journal6','focus','training','partners'].includes(view)?3:4
+ const area=['today','center'].includes(view)?0:['home','info','test','review','preview'].includes(view)?1:['portrait','profile','overview','result','compare','history','model','network','pairs7','book7','patterns','summary6','demo6'].includes(view)?2:['growth','periods','duo','day','wheel','exercise','timeline','program','paths','practice','month','notes','plan6','reflect6','journal6','focus','training','partners','lab7'].includes(view)?3:4
  document.querySelectorAll('header nav a').forEach((a,i)=>{a.classList.toggle('active',i===area);if(i===area)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})
  if(valid&&['info','test','review','preview'].includes(view)&&!tests[id]){
   const hash=location.hash
@@ -1174,7 +1199,8 @@ function route(){
   return
  }
  const life=()=>lifeViews({state,main,$,esc,fmt,save,stamp,notice,art})
- if(['plan6','reflect6','journal6'].includes(view))practice6({main,state,view,id,groups:clusters,C,save,esc,stamp,latest,route})
+ if(['model','network','lab7','pairs7','book7','themes'].includes(view))view7({view,id,state,main,save})
+ else if(['plan6','reflect6','journal6'].includes(view))practice6({main,state,view,id,groups:clusters,C,save,esc,stamp,latest,route})
  else if(view==='summary6'){
   main.innerHTML=wheelSummary6(state.history,clusters,C,patterns50(state.history).fired,stamp)
   $('#print6').onclick=()=>window.print()

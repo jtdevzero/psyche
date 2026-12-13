@@ -135,3 +135,19 @@ const studio={books:['atomszokasok'],steps:['onbizalom-6-0'],ladder:[{text:'Egy 
 assert.deepEqual((await unpack(await seal({...profile,studio},pass),pass)).studio,studio)
 assert.deepEqual(mergeProfile({...profile,studio},{...profile,studio}).studio,studio)
 console.log('OK: 25 szabály, ebből jelzett: '+seen50.size+', 12 páros teszt, műhelymentés')
+import {topics7} from './topics7.mjs'
+import {model7,catalog7} from './model7.mjs'
+import {volume7} from './book7.mjs'
+assert.equal(topics7.length,21)
+for(const [,g,p] of topics7){assert.ok(g>=0&&g<13);assert.equal(p.split('|').length,4)}
+const history7=Object.values(tests).map((t,i)=>({time:1700000000000-i*86400000,id:t.id,safety:false,revision:1,...t.evaluate(Object.fromEntries(t.items.map(it=>[it.n,t.options(it).at(-1).v])))}))
+const m7=model7(history7)
+assert.equal(catalog7.length,107)
+assert.equal(m7.pairs.length,107)
+const html7=volume7(m7,true)
+assert.ok(!html7.includes('undefined')&&!html7.includes('NaN'))
+for(const k of Object.keys(tests))assert.equal(html7.split('data-instrument="'+k+'"').length,2,k)
+assert.equal(html7.split('data-chapter7=').length,13)
+assert.equal((await unpack({...profile,history:history7})).history[0].revision,1)
+await assert.rejects(unpack({...profile,history:[{...history7[0],revision:99}]}),/Érvénytelen PSYCHE/)
+console.log('OK: 59/59 könyvbejegyzés, 12 fejezet, 107 tesztpár, 21 önreflexió')
