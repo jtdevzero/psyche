@@ -3,6 +3,11 @@ import {catalog} from './catalog.mjs'
 import assert from 'node:assert/strict'
 assert.equal(Object.keys(tests).length,59)
 assert.equal(Object.keys(catalog).length,59)
+assert.equal(new Set(Object.values(catalog).map(m=>m.cat)).size,17)
+for(const [id,m] of Object.entries(catalog)){
+ assert.ok(m.q && m.ver && m.limit,id)
+ assert.ok(catalog[m.next?.[0]] || Object.entries(catalog).some(([k,x])=>k!==id&&x.cat===m.cat),id)
+}
 let count=0,runs=0
 for(const [id,m] of Object.entries(catalog)){
  const t=tests[id]
@@ -19,7 +24,7 @@ for(const [id,m] of Object.entries(catalog)){
   const r=t.evaluate(a)
   assert.deepEqual(t.evaluate(a),r,id)
   for(const [name,v,lo,hi] of Object.values(r.d)){
-   assert.ok(name && [v,lo,hi].every(Number.isFinite) && lo<hi,id+' '+name)
+   assert.ok(name && [v,lo,hi].every(Number.isFinite) && lo<hi && v>=lo-0.001 && v<=hi+0.001,id+' '+name)
   }
   runs++
  }
