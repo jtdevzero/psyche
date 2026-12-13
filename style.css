@@ -132,3 +132,37 @@ header .wrap{gap:12px}nav{gap:15px}.brand{letter-spacing:3px}
 
 .evolution circle{cursor:pointer}
 .optTests{display:block;margin:12px 0;font-size:14px}.optTests input{width:auto;accent-color:var(--blue)}
+
+.practiceDays{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr));gap:18px}
+.practiceDays .pane,.explorer{min-width:0;overflow-wrap:anywhere}
+.practiceDays .today{border:2px solid #39988c}
+.practiceLink{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding:17px 22px;background:linear-gradient(115deg,#18334b,#186359);color:#fff;border-radius:20px;margin:18px 0}
+.practiceLink b{color:#ffdcaa}.practiceLink:hover{text-decoration:underline}
+.explorer{margin:18px auto}.explorer select,#practicePick,#focusTest{display:block;width:100%;max-width:100%;margin:8px 0}
+.spider{display:block;margin:auto;max-width:440px;width:100%;color:var(--blue)}
+.spider g{cursor:pointer}.spider path{pointer-events:none}.spider g:is(:hover,:focus) circle{stroke:#f9b251;stroke-width:3}
+.explorer progress{width:100%;accent-color:#24877b}
+@media screen{
+body:not(.dark){background:radial-gradient(ellipse at 10% 0%,#dcefe9,transparent 48rem),#f6f6f1}
+body.dark{background:radial-gradient(ellipse at 10% 0%,#163643,transparent 48rem),#101626}
+header{background:#ffffffb8;border-bottom:1px solid var(--line)}.dark header{background:#101626cf}
+nav a.active,.dark nav a.active{background:#185960;color:white;padding:7px 12px;border-radius:30px}
+nav{gap:12px}
+.pane,.panel,.card,.sheet{border-radius:22px;box-shadow:0 6px 26px #102e4210}
+.pane,.card{border:1px solid var(--line)}
+.btn,.dark .btn{background:linear-gradient(110deg,#174957,#18695e);color:white;border-color:transparent}
+h1,h2{letter-spacing:-.025em;text-wrap:balance}
+:focus-visible{outline:3px solid #cd8126;outline-offset:3px}
+main :is(input,textarea,select){max-width:100%}
+main :is(.row,.tools)>*{max-width:100%;min-width:0;overflow-wrap:anywhere}
+}
+@media screen and (max-width:760px){
+header .wrap{padding:10px 0}header nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));width:100%;gap:3px;overflow:visible}
+header nav a,header nav a.active,.dark header nav a.active{display:grid;place-items:center;min-height:42px;padding:4px 1px;text-align:center;font-size:clamp(10px,2.7vw,13px);line-height:1.15;overflow-wrap:anywhere;border-radius:12px}
+main.wrap{width:94%}main :is(.pane,.panel,.card,.taskBox){padding:15px}
+main :is(select,textarea,input){font-size:16px}
+main :is(button,.btn){min-height:44px}
+main .profilegrid{gap:14px}.practiceDays{grid-template-columns:100%}.explorer{padding:10px!important}
+}
+@media(prefers-reduced-motion:no-preference){.card,.practiceLink,.btn{transition:box-shadow .18s,transform .18s}a.card:hover,.practiceLink:hover,.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px #19374620}}
+@media print{.practiceLink{display:none}.spider{width:75mm}.explorer .taskBox{break-inside:avoid}}

@@ -1,4 +1,6 @@
-# PSYCHE · 3.1
+# PSYCHE · 3.5
+
+A #practice oldalon 59 hétnapos program választható. A naplóbejegyzések jelzik az előrehaladást. Az eredménylapokon a skála minimuma és maximuma közé vetített érték látható, három skálától radardiagrammal. Ez a helyzet nem népességi percentilis.
 
 A Központ a kézzel választott témát és időkeretet a böngészőben tárolja. Az érzékeny szűrők engedélyezését nem jegyzi meg. A visszaállítás csak a Központ két beállítását törli.
 
