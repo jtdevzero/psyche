@@ -1,4 +1,4 @@
-# PSYCHE · 0.8
+# PSYCHE · 1.0 RC1
 
 59 kérdőív, 1 443 tétel, 17 témakör. Keresés, vezetett utak, automatikus helyi mentés, újramérés, napló, PDF-nyomtatás és JSON-export.
 
@@ -10,3 +10,5 @@ A korábbi mentések átvétele szándékosan kimarad. A kérdőívek forrása a
 
 
 A Tudástár az eredeti adatlapok között keres. A Riportok nézetben a szűrő módosítása törli a kijelölést. A riport JSON-fájl kizárólag kijelölt méréseket tartalmaz. Az Adatok menü teljes exportja a naplót és a megkezdett kitöltéseket is tartalmazza.
+
+A [kiadási ellenőrzés](AUDIT.md) újragenerálásához futtasd a `node audit.mjs` parancsot. A megjelenés beállítása a böngészőben marad. A személyes medián az adott skála előző legfeljebb 11 azonos tartományú mérését használja. Az önreflexiós kérdések forrása a korábbi projekt mélyelemzése, a YSQ-L kérdései új szövegek.

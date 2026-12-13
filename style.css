@@ -13,3 +13,27 @@ dt{font-weight:600}dd{margin:0 0 15px;color:var(--muted)}
 #choices input{accent-color:var(--blue);width:20px;height:20px}
 #choices small,.scoreline strong{margin-left:auto}.scoreline small{min-width:80px;text-align:right}
 @media print{.screen{display:none!important}.scoreline,.sheet{break-inside:avoid}.sheet h3{break-after:avoid}#report{color:black}}
+
+body{background:linear-gradient(150deg,#f6f7fa,#f3f0e9 70%);min-height:100vh;--surface:#fff;--line:#dfe2e9}
+header{background:var(--surface)}nav{gap:17px}#mode{font-size:13px;border-radius:30px;padding:8px 14px}
+.hero{margin-bottom:20px;box-shadow:0 12px 32px #23294414}
+.summary{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 32px}
+.summary a,.questions a{border:1px solid var(--line);border-radius:18px;background:var(--surface);padding:18px;color:var(--muted);font-size:14px}
+.summary a:hover,.questions a:hover{border-color:var(--blue)}
+.summary b{display:block;color:var(--blue);font:32px Georgia;margin-bottom:6px}
+.questions a{display:flex;align-items:center;gap:14px;margin-bottom:9px;font-size:16px}
+.questions strong{font:22px Georgia;color:var(--blue)}.questions span{flex:1}
+.context{border-left:3px solid #67988e;padding:4px 18px;margin:24px 0}
+.flag{display:inline-block;background:#fcf1d8;color:#74470f;padding:6px 12px;font-size:14px;border-radius:12px}
+.card{box-shadow:0 5px 16px #2b314305}.card .row{border-color:var(--line)}
+@media(max-width:1050px){nav{order:3;flex-basis:100%;justify-content:center;flex-wrap:wrap}header .wrap{gap:8px}}
+@media(max-width:720px){.summary{grid-template-columns:repeat(2,1fr);gap:8px}.summary a{font-size:12px;padding:13px}.summary b{font-size:26px}nav{gap:3px 14px;justify-content:flex-start}nav a{font-size:13px}}
+@media screen{
+body.dark{color-scheme:dark;--surface:#1b2236;--muted:#c0c8db;--line:#394359;--blue:#b8baff;background:#101626;color:#f5f4fb}
+.dark :is(.card,.panel,.entry,.sheet,#choices,textarea,select,input,button){background:var(--surface);border-color:var(--line)}
+.dark :is(.trend,.reflection,.chosen,button:hover,aside .current,aside a:hover,#choices label:has(:checked)){background:#303958;color:#f5f4ff}
+.dark :is(.btn,.chosen b){background:#b8baff;color:#191d3a}
+.dark .warn,.dark .flag{background:#462f22;color:#ffe0b0}
+.dark .trend text{fill:#fff}.dark .trend polyline{stroke:#b9c5ff}.dark .trend circle{fill:#83dfcf}
+.dark aside strong{color:#bbbdff}.dark .hero{border:1px solid var(--line)}}
+@media print{.questions,.summary{display:none}body{background:white}}
