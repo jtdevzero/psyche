@@ -1,12 +1,17 @@
-const cacheName='psyche-static-3.5.0'
+const cacheName='psyche-static-4.0.0'
 const assets=[
   "./",
   "./index.html",
   "./style.css",
+  "./psyche.svg",
   "./manifest.webmanifest",
   "./icon-192.png",
   "./icon-512.png",
   "./app.mjs",
+  "./loader.mjs",
+  "./visual.mjs",
+  "./life.mjs",
+  "./storage.mjs",
   "./analysis.mjs",
   "./partial.mjs",
   "./catalog.mjs",
@@ -45,6 +50,7 @@ self.addEventListener('activate',e=>e.waitUntil((async()=>{
 self.addEventListener('fetch',e=>{
  const url=new URL(e.request.url)
  url.hash=''
+ if(e.request.mode==='navigate'&&url.origin===self.location.origin&&url.pathname===new URL(self.registration.scope).pathname)url.search=''
  if(e.request.method!=='GET'||!urls.has(url.href))return
  e.respondWith((async()=>{
   const cache=await caches.open(cacheName)

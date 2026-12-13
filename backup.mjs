@@ -1,4 +1,6 @@
-import {tests} from './bank.mjs'
+import {tests} from './engine.mjs'
+import {catalog} from './catalog.mjs'
+import {ensureTest} from './loader.mjs'
 function requireValid(value){if(!value)throw Error('Érvénytelen PSYCHE-mentés')}
 function record(x){return !!x&&typeof x==='object'&&!Array.isArray(x)}
 function moment(t){return Number.isSafeInteger(t)&&t>0&&t<=8640000000000000}
@@ -6,7 +8,7 @@ export function readProfile(file){
  requireValid(record(file)&&file.version===1&&record(file.drafts)&&Array.isArray(file.history)&&Array.isArray(file.notes))
  const drafts={}
  for(const [id,d] of Object.entries(file.drafts)){
-  requireValid(Object.hasOwn(tests,id)&&record(d)&&record(d.a))
+  requireValid(Object.hasOwn(catalog,id)&&record(d)&&record(d.a))
   const t=tests[id],a={}
   requireValid(Number.isInteger(d.pos)&&d.pos>=0&&d.pos<t.items.length)
   for(const [k,v] of Object.entries(d.a)){
@@ -21,7 +23,7 @@ export function readProfile(file){
  }
  const seen=new Set()
  const history=file.history.map(x=>{
-  requireValid(record(x)&&moment(x.time)&&!seen.has(x.time)&&typeof x.id==='string'&&Object.hasOwn(tests,x.id)&&record(x.d))
+  requireValid(record(x)&&moment(x.time)&&!seen.has(x.time)&&typeof x.id==='string'&&Object.hasOwn(catalog,x.id)&&record(x.d))
   seen.add(x.time)
   requireValid((x.h==null||typeof x.h==='string')&&typeof x.safety==='boolean')
   const d={}
@@ -34,19 +36,36 @@ export function readProfile(file){
   return {time:x.time,id:x.id,h:x.h,d,safety:x.safety}
  })
  const notes=file.notes.map(x=>{
-  requireValid(record(x)&&moment(x.time)&&(x.id===null||typeof x.id==='string'&&Object.hasOwn(tests,x.id))&&typeof x.text==='string')
-  return {time:x.time,id:x.id,text:x.text}
+  requireValid(record(x)&&moment(x.time)&&(x.id===null||typeof x.id==='string'&&Object.hasOwn(catalog,x.id))&&typeof x.text==='string')
+  const note={time:x.time,id:x.id,text:x.text}
+  if(x.step!=null){requireValid(x.id&&Number.isInteger(x.step)&&x.step>=0&&x.step<7);note.step=x.step}
+  return note
  })
  const favorites=file.favorites??[]
- requireValid(Array.isArray(favorites)&&favorites.every(k=>typeof k==='string'&&Object.hasOwn(tests,k)))
+ requireValid(Array.isArray(favorites)&&favorites.every(k=>typeof k==='string'&&Object.hasOwn(catalog,k)))
  const goals=file.goals??[]
  requireValid(Array.isArray(goals))
- for(const g of goals)requireValid(record(g)&&moment(g.time)&&typeof g.id==='string'&&Object.hasOwn(tests,g.id)&&typeof g.done==='boolean'&&typeof g.text==='string'&&g.text.length<=250&&typeof g.due==='string'&&/^(?:\d{4,}-\d\d-\d\d)?$/.test(g.due))
- return {favorites:[...new Set(favorites)],drafts,history,notes,goals:goals.map(({time,id,text,due,done})=>({time,id,text,due,done}))}
+ for(const g of goals)requireValid(record(g)&&moment(g.time)&&typeof g.id==='string'&&Object.hasOwn(catalog,g.id)&&typeof g.done==='boolean'&&typeof g.text==='string'&&g.text.length<=250&&typeof g.due==='string'&&/^(?:\d{4,}-\d\d-\d\d)?$/.test(g.due))
+ const log={}
+ if(file.log!=null){
+  requireValid(record(file.log))
+  for(const [key,x] of Object.entries(file.log)){
+   requireValid(/^(day|wheel|exercise|custom)-[0-9-]+$/.test(key)&&record(x)&&(moment(x.time)||key.startsWith('exercise-7-')&&Number.isSafeInteger(x.time)&&x.time>=-2209075200000&&x.time<=0)&&typeof x.text==='string'&&x.text.length<=8000&&Array.isArray(x.values)&&x.values.length<=30&&x.values.every(v=>Number.isInteger(v)&&v>=0&&v<=10))
+   requireValid(!key.startsWith('day-')||x.values.length===7)
+   requireValid(!key.startsWith('wheel-')||x.values.length===8)
+   if(key.startsWith('day-')||key.startsWith('wheel-')){
+    const day=key.slice(key.indexOf('-')+1)
+    requireValid(/^\d{4}-\d\d-\d\d$/.test(day)&&Number.isFinite(Date.parse(day))&&new Date(day).toISOString().slice(0,10)===day)
+   }else if(key.startsWith('exercise-'))requireValid(/^exercise-(?:[0-9]|1\d)-\d+$/.test(key))
+   else requireValid(key==='custom-0'||/^custom-1-\d+$/.test(key)&&Object.hasOwn(catalog,x.text))
+   log[key]={time:x.time,text:x.text,values:x.values}
+  }
+ }
+ return {...(file.log?{log}:{}),favorites:[...new Set(favorites)],drafts,history,notes,goals:goals.map(({time,id,text,due,done})=>({time,id,text,due,done}))}
 }
 export function mergeProfile(current,incoming){
  const add=(a,b)=>{const seen=new Set(a.map(x=>x.time));return [...a,...b.filter(x=>!seen.has(x.time))].sort((a,b)=>b.time-a.time)}
- return {favorites:[...new Set([...(current.favorites||[]),...(incoming.favorites||[])])],goals:add(current.goals||[],incoming.goals||[]),drafts:{...incoming.drafts,...current.drafts},history:add(current.history,incoming.history),notes:add(current.notes,incoming.notes)}
+ return {...(incoming.log||current.log?{log:{...incoming.log,...current.log}}:{}),favorites:[...new Set([...(current.favorites||[]),...(incoming.favorites||[])])],goals:add(current.goals||[],incoming.goals||[]),drafts:{...incoming.drafts,...current.drafts},history:add(current.history,incoming.history),notes:add(current.notes,incoming.notes)}
 }
 const utf8=new TextEncoder()
 function encode(bytes){
@@ -66,9 +85,13 @@ export async function seal(data,password){
  return {format:'psyche-aes-v1',salt:encode(salt),iv:encode(iv),payload:encode(new Uint8Array(bytes))}
 }
 export async function unpack(file,password){
- if(file?.format!=='psyche-aes-v1')return readProfile(file)
+ async function ready(data){
+  await Promise.all(Object.keys(data?.drafts||{}).map(ensureTest))
+  return readProfile(data)
+ }
+ if(file?.format!=='psyche-aes-v1')return ready(file)
  const salt=decode(file.salt),iv=decode(file.iv)
  requireValid(salt.length===16&&iv.length===12)
  const bytes=await crypto.subtle.decrypt({name:'AES-GCM',iv},await derive(password,salt),decode(file.payload))
- return readProfile(JSON.parse(new TextDecoder().decode(bytes)))
+ return ready(JSON.parse(new TextDecoder().decode(bytes)))
 }

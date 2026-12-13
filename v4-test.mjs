@@ -1,0 +1,34 @@
+import assert from 'node:assert/strict'
+import {tests} from './engine.mjs'
+import {catalog} from './catalog.mjs'
+import {ensureTest} from './loader.mjs'
+import {averages,connection,rangeDays,exercises,pastDay,surveyRows} from './life.mjs'
+import {seal,unpack,mergeProfile} from './backup.mjs'
+import {art} from './visual.mjs'
+assert.equal(Object.keys(tests).length,0)
+for(const [id,m] of Object.entries(catalog)){
+ const t=await ensureTest(id)
+ assert.equal(t.id,id)
+ assert.equal(t.items.length,m.count)
+}
+assert.equal(new Set(Array.from({length:59},(_,i)=>art(i))).size,59)
+assert.equal(exercises.length,20)
+const log={}
+for(let i=0;i<30;i++)log['day-'+pastDay(i)]={time:Date.now(),text:'teszt',values:[i%10,10-i%10,3,4,5,6,7]}
+const profile={version:1,drafts:{},history:[],favorites:[],goals:[],notes:[{id:'bf',text:'Teszt',step:0,time:10}],log}
+const rows=surveyRows(log)
+assert.equal(rows.length,30)
+assert.equal(surveyRows(log,7).length,7)
+assert.equal(rangeDays(log,pastDay(4),pastDay(1)).length,4)
+assert.equal(averages(rows)[0],4.5)
+assert.equal(connection(rows,0,1),-1)
+assert.equal(connection(rows,0,2),null)
+assert.equal(connection(rows.slice(0,13),0,1),null)
+const pass='regression-password'
+const restored=await unpack(await seal(profile,pass),pass)
+assert.deepEqual(restored.log,log)
+assert.deepEqual(mergeProfile(restored,restored),restored)
+assert.equal(restored.notes[0].step,0)
+await assert.rejects(unpack({...profile,log:{'day-2026-02-31':rows[0][1]}}))
+await assert.rejects(unpack({...profile,log:{'wheel-2026-01-01':rows[0][1]}}))
+console.log('OK: 59 kérdőív, 20 gyakorlat, grafika, időszak, korreláció és titkosított napló')
