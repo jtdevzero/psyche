@@ -16,7 +16,7 @@ await new Promise(r=>server.listen(0,'127.0.0.1',r))
 const url='http://127.0.0.1:'+server.address().port+'/'
 let browser
 try{
- browser=await chromium.launch()
+ browser=await chromium.launch({channel:'chrome'})
  const context=await browser.newContext({viewport:{width:360,height:780}})
  const page=await context.newPage()
  const errors=[]
