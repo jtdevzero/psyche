@@ -1,7 +1,14 @@
 import {catalog} from './catalog.mjs'
 import {sources8,concepts8} from './glossary8.mjs'
 import {cases8} from './cases8.mjs'
-import {schemaCases8} from './schema8.mjs'
+import {schemaCases8,compare81} from './schema8.mjs'
+function contrast81(key){
+ const [other,origin,difference,trial,review]=compare81[key]
+ const label=html8(scaleLabels.ysq[other])
+ return '<details class="walk8"><summary>Mi a különbség? Összevetés ezzel a sémával · '+label+'</summary><p>'+html8(difference)+'</p><p>Mindkettő ismerős lehet. Keress egy helyzetet is, ahol egyik magyarázat sem illik.</p>'+list8('read/ysq/'+other,label+' →')+'</details>'+
+ '<details class="walk8"><summary>Honnan lehet ismerős?</summary><p>'+html8(origin)+'</p><p>Ha a kérdés előfeltevése nem illik rád, nyugodtan hagyd ki. Mi szól amellett, hogy a jelenlegi körülmények önmagukban is magyarázzák a reakciódat?</p><p>A kutatások csoportokban vizsgáltak összefüggéseket. Egy pontszámból nem állapítható meg a személyes előzmény.</p>'+ref8('origins81')+'</details>'+
+ '<details class="walk8"><summary>Próbáld ki egy hétköznapi helyzetben</summary><h4>Előtte</h4><p>Mit vársz, mi fog történni? Válassz kis tétű, biztonságos alkalmat, és hagyd abba, ha kényelmetlen.</p><h4>Egy konkrét lépés</h4><p>'+html8(trial)+'</p><h4>Utána</h4><p>'+html8(review)+'</p>'+list8('work8/ysq/'+key,'Saját megfigyelés leírása →')+'</details>'
+}
 import {probes8,schemaProbes8} from './questions8.mjs'
 import {scaleLabels,fieldScenes} from './examples8.mjs'
 
@@ -48,6 +55,7 @@ export function depth8(id,key){
  return '<section class="study8"><small>PSZICHOLÓGIAI HÁTTÉR · '+html8(title)+'</small><h3>Mit érdemes különválasztani?</h3><p>'+html8(focus)+'</p>'+
  (id==='ysq'?'<p>A hivatkozott sémamodell 18 sémát ír le. Ez a kérdőív a társas nemkívánatosságot külön kezeli, így 19 skálát mutat.</p>':'')+
  '<p class="question8">'+html8(questionsFor8(id,key))+'</p>'+
+ (id==='ysq'?contrast81(key):'')+
  '<details class="walk8"><summary>Élethelyzet lépésről lépésre</summary><p>Fiktív példa '+(specific?'ehhez a skálához':'a teljes kérdőív témájához')+'. Nyisd le a pontokat a saját kérdéseidhez.</p><ol class="flow8">'+[event,thought,feeling,response,effect,other].map((v,i)=>'<li><details><summary><b>'+stages8[i]+'</b><span>'+html8(v)+'</span></summary><p>'+guide8[i]+'</p></details></li>').join('')+'</ol><p>Ha a következményt az eredeti gondolat bizonyítékának tekintjük, a kör újraindulhat. Az utolsó pont egy lehetséges elágazás.</p></details>'+
  (slug==='ysq.ed'?'<details class="walk8"><summary>Munkahelyi példa · amikor a tanács kevés</summary><p>Egy nehéz ügyfélhívás után a vezetőd csak a megoldási időre kérdez rá. Megfordulhat benned, hogy senkit sem érdekel, mennyire megterhelő volt. Röviden válaszolsz, majd egyedül viszed tovább a következő ügyet. A vezetőd közben azt hiheti, hogy már túl vagy rajta.</p><p>Lehetséges kérés: „A számokat elküldöm. Előtte lenne tíz perced átbeszélni, hogyan érintett a hívás?” Ha a vezető nem elérhető, másik kolléga vagy előre egyeztetett megbeszélés is szóba jöhet.</p><p>Más kérdés, hogy előre számítasz-e a támogatás hiányára, és hogy a környezeted valóban biztosítja-e. A kettő egyszerre is igaz lehet.</p></details>':'')+
  '<details class="walk8"><summary>Többféle nézőpont</summary><p>Válassz egy kérdést, amely most illik a helyzetedhez. Ezek gondolkodási keretek, nem bizonyítékok arra, hogy mi okozta a tapasztalatodat.</p>'+perspectives8(src)+'</details>'+

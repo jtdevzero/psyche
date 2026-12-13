@@ -1,4 +1,4 @@
-# PSYCHE · 8.0
+# PSYCHE · 8.1
 
 A #lexicon 94 új fogalmat, 59 kérdőívet és 248 skálát kapcsol össze. A #sources8 a szakirodalmi háttér. Minden skálán külön kérdés érhető el. Az 59 kérdőívhez egyenként egy szerkesztett eset tartozik, a 19 YSQ és 13 SMI skálához további külön példák. A #work8/ysq/ed útvonalon kipróbálható a hatlépéses feldolgozás. A mentett bejegyzés a helyi naplóba kerül. A példák nem diagnózisok, a hivatkozások nem igazolják a helyi változatok validáltságát.
 

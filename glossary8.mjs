@@ -1,5 +1,6 @@
 // Sources describe the framework. Examples and reflective questions are original.
 export const sources8={
+ origins81:['Pilkington és mtsai · Adverse childhood experiences and early maladaptive schemas in adulthood','Szisztematikus áttekintés és metaanalízis','33270299'],
  schema:['Schema Therapy Institute · 18 Early Schemas Defined','Elméleti modell','https://www.schematherapy.com/id73.htm'],
  mode:['Schema Therapy Institute · Schema Mode Listing','Elméleti modell','https://www.schematherapy.com/id72.htm'],
  smi:['Lobbestael és mtsai · Short Schema Mode Inventory','Mérőeszköz-vizsgálat','20487590'],

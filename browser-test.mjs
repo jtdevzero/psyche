@@ -184,6 +184,8 @@ try{
  await page.click('#hits8 a[href="#read/ysq/ed"]')
  await page.waitForSelector('.study8')
  await page.locator('.study8 .walk8 > summary').first().click()
+ await page.waitForSelector('.study8 a[href="#read/ysq/ab"]')
+ await page.locator('.study8 .walk8 > summary').filter({hasText:'Élethelyzet lépésről lépésre'}).click()
  assert.equal(await page.locator('.flow8 li').count(),6)
  await page.locator('.flow8 summary').first().click()
  await view('work8/ysq/ed','#work8')

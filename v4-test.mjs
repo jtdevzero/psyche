@@ -175,4 +175,11 @@ for(const [kind,title,desc,path,src] of index8()){
  assert.ok(!body.includes('undefined'),path)
 }
 assert.equal(questions8.size,248)
+import {compare81} from './schema8.mjs'
+assert.equal(Object.keys(compare81).length,19)
+for(const [key,fields] of Object.entries(compare81)){
+ assert.equal(fields.length,5)
+ assert.ok(fields.every(Boolean)&&fields[0]!==key&&compare81[fields[0]])
+ assert.ok(depth8('ysq',key).includes('href="#read/ysq/'+fields[0]+'"'))
+}
 console.log('OK: 401 szócikk és útmutató, 248 kérdés és hatlépéses példa')
