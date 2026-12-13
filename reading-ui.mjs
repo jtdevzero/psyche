@@ -38,6 +38,7 @@ function ysqText(book,key){
  ${section('Kérdések magadhoz',steps(x.kerdesek)+'<a href="#notes/ysq" class="tag">Napló megnyitása →</a>')}
  ${section('Az eredeti oldal könyv- és podcastajánlói',paras(ex?.konyvek)+paras(ex?.podcast))}`
 }
+export function scaleTerms(id){return Object.values(scaleLabels[id]||{}).join(' ')}
 function general(book,record){
  let pattern=[]
  if(record&&book.profil){
@@ -49,8 +50,11 @@ function general(book,record){
   }
   try{pattern=book.profil({...record,d},levels)}catch{pattern=[]}
  }
- return `<h3>${rxText(book.cim||'Értelmezési útmutató')}</h3>${paras(book.bevezeto)}
- ${section('A skálák együtt',paras(pattern),true)}
+ const tabs=[['Háttér','Milyen tapasztalatok'],['Hétköznapok','Hogyan jelenhet'],['Gyakorlatok','Gyakorlati lépések'],['Kérdések','Önreflexiós kérdések']]
+ return `<div class="readShortcuts">${tabs.map(([label,needle])=>'<button data-needle="'+needle+'">'+label+'</button>').join('')}</div>
+ ${record?.id==='imago'&&!record.x?'<p class="boundary">A három részletes rangsor nem szerepel ebben a mentésben. Alább az általános útmutatót olvashatod.</p>':''}
+ <h3>${rxText(book.cim||'Értelmezési útmutató')}</h3>${paras(book.bevezeto)}
+ ${section(record?.id==='imago'?'Saját Imágó-portré':'A skálák együtt',paras(pattern),true)}
  ${section('Milyen tapasztalatok befolyásolhatják?',paras(book.gyoker))}
  ${section('Hogyan jelenhet meg a hétköznapokban?',paras(book.mindennap))}
  ${section('Mi tarthatja fenn?',paras(book.fennmarad))}
@@ -60,6 +64,7 @@ function general(book,record){
 }
 function scaleText(book,id,key,d,withGeneral){
  if(id==='ysq')return ysqText(book,key)
+ if(id==='imago')return '<p>Ez a pont a szükségletre adott saját jelölésed erősségét mutatja 0–3 között. Azonos pontoknál a tételsorrend dönt a megjelenítésről.</p>'+general(book)
  const sc=book.skalak?.[alias(id,key)]
  if(!sc)return paras(supplements[key])+(withGeneral?general(book):'')
  const labels={lo:'Alacsonyabb érték',mid:'Köztes érték',hi:'Magasabb érték',...book.szint}
@@ -69,7 +74,15 @@ function scaleText(book,id,key,d,withGeneral){
  ${withGeneral?general(book):''}`
 }
 function breakdown(g,t,draft){
- if(t.id!=='ysq')return ''
+ if(t.id!=='ysq'){
+  if(!g.parts?.length)return ''
+  const sum=g.parts.reduce((n,[,v])=>n+v,0),avg=sum/g.parts.length
+  const formula=g.method==='center'?rxFmt(avg)+' − '+rxFmt(g.all)+' (összes válasz átlaga)':g.method==='mean'?rxFmt(sum)+' ÷ '+g.parts.length+(Math.abs(avg-g.value)>.001?' → '+rxFmt(avg)+' · átszámítva':''):g.parts.length+' tétel pontösszege'
+  const details=g.parts.map(([n,v])=>{const i=t.items[n-1],choice=t.options(i)[draft.a[n]]
+   return '<p><b>'+n+'. '+rxText(i.t)+'</b><br>'+rxText(choice.l)+' · '+rxFmt(v)+' pont</p>'
+  }).join('')
+  return '<div class="arithmetic"><b>Hogyan jött ki az érték?</b><p>'+formula+' = '+rxFmt(g.value)+'</p>'+section('Mely válaszok számítanak bele?',details+'<small>A pontok a teszt saját pontozását követik, ideértve a fordított tételeket is. A megjelenített számokat kerekítjük.</small>')+'</div>'
+ }
  const items=t.items.filter(i=>i.s===g.key&&draft.a[i.n]!=null)
  const nums=items.map(i=>t.options(i)[draft.a[i.n]].v)
  const total=nums.reduce((a,b)=>a+b,0)
@@ -98,10 +111,11 @@ export function bookFold(id){
 }
 export function readingHooks(main,getResult){
  main.addEventListener('click',e=>{
-  const jump=e.target.closest('[data-chapter]')
+  const jump=e.target.closest('[data-chapter],[data-needle]')
   if(!jump)return
   const body=jump.closest('.readBody,.readArticle')
-  const target=body.querySelectorAll(':scope > .chapter')[+jump.dataset.chapter]
+  const all=[...body.querySelectorAll(':scope > .chapter')]
+  const target=jump.dataset.needle?all.find(x=>x.querySelector('summary').textContent.startsWith(jump.dataset.needle)):all[+jump.dataset.chapter]
   if(target){target.open=true;target.querySelector('summary').focus({preventScroll:true});target.scrollIntoView({block:'start'})}
  })
  main.addEventListener('toggle',async e=>{

@@ -1,4 +1,6 @@
-# PSYCHE · 4.1
+# PSYCHE · 4.2
+
+A részpontok mellett a számításba belépő válaszok és a pontértékek is elérhetők. Az Imágó kérdőív eredményének mentésekor külön választható a három szöveges rangsor megtartása a teljes mentésben. A régi összegzésekből nem állíthatók vissza a hiányzó rangsorok.
 
 Az eredeti jtdevzero/onismeret projekt assets/ysq-mely.js, ysq.html, assets/mely-*.js állományainak értelmezései a readings-*.mjs modulokból nyílnak meg. Az eredeti szövegek általános lehetőségeket mutatnak be. Hiányos mérésnél nem történik végleges besorolás. A hat kiegészítő összesített skálán önálló rövid útmutató szerepel. A DM Sans betűtípus helyi példánya a google/fonts tárolóból származik (DM-Sans-OFL.txt).
 

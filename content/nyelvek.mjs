@@ -221,14 +221,14 @@ const SECTIONS = {
 };
 
 function topN(sub, n){
-  return ITEMS.filter(it=>it.s===sub).map(it=>({t:it.t,v:responses[it.n]||0,n:it.n})).sort((a,b)=>b.v-a.v).slice(0,n);
+  return ITEMS.filter(it=>it.s===sub).map(it=>({t:it.t,v:responses[it.n]||0,n:it.n})).sort((a,b)=>b.v-a.v).filter(x=>x.v>0).slice(0,n);
 }
 function __run(){
   const topNeg=topN('NEG',5);
   const topPos=topN('POS',5);
   const topWnd=topN('WND',5);
   const topNeed=topN('NEED',5);
-  return {oni:{n:'Imágó',h:'Fő kielégítetlen szükséglet: '+(topNeed[0]?topNeed[0].t.split('—')[0].trim():'–'),d:Object.fromEntries(topNeed.filter(x=>x.v>0).map(x=>['n'+x.n,['Szükséglet: '+x.t.split('—')[0].trim().slice(0,40),x.v,0,3]])),x:{need:topNeed.slice(0,3).map(x=>x.t),wound:topWnd.slice(0,3).map(x=>x.t),neg:topNeg.slice(0,3).map(x=>x.t)}}};
+  return {oni:{n:'Imágó',h:topNeed.length?'Legerősebben jelölt szükséglet · '+topNeed[0].t.split('—')[0].trim():'Nem jelöltél meg kiemelt szükségletet.',d:Object.fromEntries(topNeed.filter(x=>x.v>0).map(x=>['n'+x.n,['Szükséglet: '+x.t.split('—')[0].trim().slice(0,40),x.v,0,3]])),x:{need:topNeed.slice(0,3).map(x=>x.t),wound:topWnd.slice(0,3).map(x=>x.t),neg:topNeg.slice(0,3).map(x=>x.t)}}};
 }
 makeTest({
   id:"imago",key:"imago-responses-v1",name:"Imago",c1:"#7c3aed",c2:"#d4a017",

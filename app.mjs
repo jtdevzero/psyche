@@ -1,4 +1,4 @@
-import {scoreFold,bookFold,readingHooks,readPage} from './reading-ui.mjs'
+import {scaleTerms,scoreFold,bookFold,readingHooks,readPage} from './reading-ui.mjs'
 import {connectStore} from './storage.mjs'
 import {lifeViews,localDay,surveyRows} from './life.mjs'
 import {art,navIcon} from './visual.mjs'
@@ -275,6 +275,12 @@ function previewNote(id,sum){
  const average=['ecr','smi','des','gott','brs','maas','bas','bscs','maia2','ysq','sisses','las','tki','grit','uwes','scs','obgy','bpns','cbi'].includes(id)
  return '<p>'+(reasons[id]||(average?'A megválaszolt tételek átlaga skálánként.':'A már megszerzett pontok összege skálánként.'))+'</p>'
 }
+function completedPreview(){
+ const [,id]=location.hash.split('/')
+ const d=state.drafts[id],t=tests[id]
+ if(!location.hash.startsWith('#preview/')||!d||!t||t.items.some(i=>d.a[i.n]==null))return null
+ return {id,...t.evaluate(Object.fromEntries(t.items.map(i=>[i.n,t.options(i)[d.a[i.n]].v])))}
+}
 function previewTest(id){
  const t=tests[id],d=state.drafts[id]
  if(!d){location.replace('#info/'+id);return}
@@ -287,7 +293,7 @@ function previewTest(id){
  <svg viewBox="0 0 90 90" aria-hidden="true"><circle cx="45" cy="45" r="38" fill="none" stroke="#ffffff30" stroke-width="6"/><circle cx="45" cy="45" r="38" fill="none" stroke="#9ce6cf" pathLength="100" stroke-width="6" stroke-linecap="round" stroke-dasharray="${answers.length*100/t.items.length} 100" transform="rotate(-90 45 45)"/><text x="45" y="51" fill="#fff" text-anchor="middle" font-weight="700" font-size="17">${answers.length>0&&answers.length*100<t.items.length?'&lt;1':Math.floor(answers.length*100/t.items.length)}%</text></svg></div>
  ${!full?'<button id="resume" class="btn">Folytatás az első üres kérdéstől →</button>':''}</div>
  ${risk?support:''}
- ${full?`<p>${clean(full.h)}</p><p>Mentés után a pontszámok az előzményekbe kerülnek, a tételes válaszokat és a jelöléseket töröljük.</p><button class="btn" id="finish">Eredmény mentése és megnyitása</button>`:`<small>Az előnézet nem kerül a mérési előzményekbe.</small>`}
+ ${full?`<p>${clean(full.h)}</p><p>Mentés után a pontszámok az előzményekbe kerülnek, a tételes válaszokat és a jelöléseket töröljük.</p>${id==='imago'?'<label class="savePortrait"><input type="checkbox" id="keepPortrait"> A három Imágó-rangsor szövegét is megőrzöm a profilomban és a teljes mentésben. Enélkül később csak az összegzés és a kiemelt szükségletek pontjai maradnak meg.</label>':''}<button class="btn" id="finish">Eredmény mentése és megnyitása</button>`:`<small>Az előnézet nem kerül a mérési előzményekbe.</small>`}
  ${full?Object.entries(full.d).map(([key,final])=>scoreFold(id,{key,name:final[0],value:final[1]},{final})).join(''):
  id==='imago'&&answers.length?imagoPreview(t,d.a):groups.length?`<div class="partialIntro"><h3>Eddigi skálaértékek</h3><p>A sáv a kitöltöttséget jelzi. A pontszám még változhat.</p></div>
  ${groups.map(g=>scoreFold(id,g,{t,draft:d})).join('')}<details class="chapter"><summary>Hogyan számolunk?</summary>${previewNote(id,sum)}<p>A lehetséges tartomány azt mutatja, meddig változhat az érték a hiányzó válaszokkal.</p></details>`:
@@ -302,7 +308,7 @@ function previewTest(id){
  if(full)$('#finish').onclick=e=>{
   e.currentTarget.disabled=true
   const time=Date.now()
-  undo4=null;state.history.unshift({time,id,h:full.h,d:full.d,safety:risk})
+  undo4=null;state.history.unshift({...(id==='imago'&&$('#keepPortrait')?.checked?{x:full.x}:{}),time,id,h:full.h,d:full.d,safety:risk})
   delete state.drafts[id];save();location.replace('#result/'+time)
  }
 }
@@ -313,7 +319,7 @@ function livePanel(t,d){
  const recent=groups.filter(g=>g.n<g.total).sort((a,b)=>b.n/b.total-a.n/a.total)
  const completed=groups.filter(g=>g.n===g.total)
  const rows=[...recent,...completed.reverse()].slice(0,3)
- if(!rows.length)return t.id==='imago'?imagoPreview(t,d.a):'Nincs még pontozható válasz.'
+ if(!rows.length)return (t.id==='imago'?imagoPreview(t,d.a):'Nincs még pontozható válasz.')+bookFold(t.id)
  return rows.map(g=>scoreFold(t.id,g,{t,draft:d})).join('')+`<small>Előzetes értékek · ${completed.length} lezárt skála. <a href="#preview/${t.id}">Összes részlet →</a></small>`
 }
 function question(id){
@@ -612,10 +618,10 @@ function library(){
  <article class="card"><h3>Mit jelent a pontszám?</h3><p>A skála két széle a lehetséges értékeket mutatja. A 60 pont egy 100-as skálán nem jelenti azt, hogy az emberek 60 százalékánál magasabb az eredményed.</p></article>
  <article class="card"><h3>Mit érdemes összevetni?</h3><p>Válaszd ugyanazt a kérdőívet és alskálát. Jegyezd fel, milyen időszakra gondoltál. Egy mozgalmas hét után más válaszok juthatnak eszedbe.</p></article>
  <article class="card"><h3>Honnan van a kérdőív?</h3><p>Az adatlapok a kiinduló projekt forrásmegjelöléseit őrzik. Az eredeti skálától eltérhet a magyar változat. A saját fordítás önmagában nem igazolja a mérés pontosságát.</p></article>
- </div><div class="tools"><input type="search" id="lookup" aria-label="Keresés a tudástárban" placeholder="Név, fogalom, szerző vagy év…"><select id="topic" aria-label="Téma"><option value="">Minden témakör</option>${topics.map(t=>'<option>'+esc(t)+'</option>').join('')}</select><span id="matches" role="status"></span></div><section id="entries"></section>`
+ </div><div class="tools"><input type="search" id="lookup" aria-label="Keresés a tudástárban" placeholder="Teszt, skála, séma vagy szerző…"><select id="topic" aria-label="Téma"><option value="">Minden témakör</option>${topics.map(t=>'<option>'+esc(t)+'</option>').join('')}</select><span id="matches" role="status"></span></div><section id="entries"></section>`
  function refresh(){
   const q=norm($('#lookup').value.trim()),cat=$('#topic').value
-  const list=ids.filter(id=>(!cat||C[id].cat===cat)&&norm([id,id==='ysq'?"Érzelmi Depriváció Elhagyatottság / Instabilitás Bizalmatlanság / Abúzus Társas Izoláció Fogyatékosság / Szégyen Társas Nemkívánatosság Teljesítmény Kudarc Funkcionális Függőség Sérülékenység Behálózottság Leigázottság Önfeláldozás Érzelmi Gátoltság Könyörtelen Mércék Feljogosítottság Elégtelen Önkontroll Elismerés Keresése Negativizmus Büntető Készenlét":'',...Object.values(C[id])].join(' ')).includes(q))
+  const list=ids.filter(id=>(!cat||C[id].cat===cat)&&norm([id,scaleTerms(id),...Object.values(C[id])].join(' ')).includes(q))
   $('#matches').textContent=list.length+' adatlap'
   $('#entries').innerHTML=list.map(id=>{
    const m=C[id]
@@ -937,7 +943,7 @@ function center(raw){
  const [title,question,list,reflection]=clusters[index]
  const done=ids.filter(k=>latest(k)),count=list.filter(k=>latest(k)).length
  const row=state.history.find(x=>list.includes(x.id))
- main.innerHTML=`<section class="hubHero"><div><small>Ψ &nbsp; PSYCHE 4.1 &nbsp; / &nbsp; SAJÁT KÖZPONT</small>
+ main.innerHTML=`<section class="hubHero"><div><small>Ψ &nbsp; PSYCHE 4.2 &nbsp; / &nbsp; SAJÁT KÖZPONT</small>
  <h1>${done.length?'Hol tartok most?':'Mivel kezdjem?'}</h1>
  <p>${state.history.length} mérés · ${drafts.length} folyamatban · ${goals.length} aktív cél</p>
  <a href="#overview/${index}">Összkép ↗</a> &nbsp; <a href="#reports">Riportok ↗</a> &nbsp; <a href="#month">Havi áttekintés ↗</a></div>
@@ -1122,7 +1128,7 @@ function today(){
  const target=draft?'test/'+draft:active?'practice/'+active:goal?'profile/'+goal.id:done.length?'portrait':'center'
  const label=draft?'Folytatás · '+C[draft].n:active?'Mai gyakorlat · '+C[active].n:goal?'Célom megnyitása':done.length?'Profilom megnyitása':'Segíts tesztet választani'
  const hr=new Date().getHours()
- main.innerHTML=`<section class="welcome"><div><small>${new Date().toLocaleDateString('hu-HU',{weekday:'long',month:'long',day:'numeric'}).toUpperCase()} &nbsp; / &nbsp; PSYCHE 4.1</small>
+ main.innerHTML=`<section class="welcome"><div><small>${new Date().toLocaleDateString('hu-HU',{weekday:'long',month:'long',day:'numeric'}).toUpperCase()} &nbsp; / &nbsp; PSYCHE 4.2</small>
  <h1>${draft?'Folytasd a saját tempódban.':day?'Mire figyelsz ma?':hr<11?'Hogy indul a napod?':hr<18?'Hogy vagy most?':'Milyen volt a napod?'}</h1>
  <p>${draft?answered(draft)+' / '+C[draft].count+' válasz · '+esc(C[draft].title):day?'A mai bejegyzésed elkészült.':'Egy perc magadra. Rögzítsd, hogyan érzed magad.'}</p>
  <div class="tools"><a class="btn" href="#${draft||day?target:'day'}">${draft||day?esc(label):'Napi állapot →'}</a><a href="#${draft||day?'day':target}">${draft||day?day?'Mai bejegyzés':'Napi állapot':esc(label)} ↗</a></div></div>${art(new Date().getDay())}</section>
@@ -1205,6 +1211,6 @@ function route(){
  else home()
  main.focus();scrollTo(0,0)
 }
-readingHooks(main,()=>location.hash.startsWith('#result/')?state.history.find(x=>x.time===+location.hash.split('/')[1]):null)
+readingHooks(main,()=>location.hash.startsWith('#result/')?state.history.find(x=>x.time===+location.hash.split('/')[1]):completedPreview())
 offline()
 open().then(()=>window.onhashchange=route)

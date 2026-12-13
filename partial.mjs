@@ -333,12 +333,13 @@ function expanded(t,a){
   })
   if(!items.length)continue
   const mean=isMean||key==='cbiP'
+  const parts=[]
   let n=0,value=0,low=0,high=0
   for(const i of items){
    const opts=t.options(i),nums=opts.map(x=>x.v)
    const values=choice?i.opts.map(o=>Number((o.s??o.v)===key)):nums.map(v=>(i.r||i.reverse?Math.max(...nums)+Math.min(...nums)-v:v)*(key==='who5'?4:1))
    const v=values[a[i.n]]
-   if(v!=null){n++;value+=v;low+=v;high+=v}
+   if(v!=null){parts.push([i.n,v]);n++;value+=v;low+=v;high+=v}
    else{low+=Math.min(...values);high+=Math.max(...values)}
   }
   if(!n)continue
@@ -353,9 +354,9 @@ function expanded(t,a){
     else{const span=nums.map(x=>x*weight);low+=Math.min(...span);high+=Math.max(...span)}
    }
    value-=all/answered
-   out.push({key,name,n:answered,total:t.items.length,value,low,high});continue
+   out.push({parts,method:"center",all:all/answered,key,name,n:answered,total:t.items.length,value,low,high});continue
   }
-  out.push({key,name,n,total,value:convert(value),low:convert(low),high:convert(high)})
+  out.push({parts,method:mean?"mean":"sum",key,name,n,total,value:convert(value),low:convert(low),high:convert(high)})
  }
  return out
 }
@@ -372,12 +373,12 @@ export function partial(t,a){
   }
   if(!scored)continue
   const key=grouped?(t.id==='pss'?i.s.toUpperCase():i.s):'total'
-  if(!groups.has(key))groups.set(key,{key,name:grouped?dimensionNames[t.id][key]:t.name,n:0,total:0,value:0,low:0,high:0})
+  if(!groups.has(key))groups.set(key,{parts:[],method:sum?'sum':'mean',key,name:grouped?dimensionNames[t.id][key]:t.name,n:0,total:0,value:0,low:0,high:0})
   const g=groups.get(key),vs=options.map(x=>x.v),lo=Math.min(...vs),hi=Math.max(...vs),factor=t.id==='who5'?4:1
   g.total++
   if(choice){
    const value=factor*(i.r&&t.id!=='scs'?lo+hi-choice.v:choice.v)
-   g.n++;g.value+=value;g.low+=value;g.high+=value
+   g.parts.push([i.n,value]);g.n++;g.value+=value;g.low+=value;g.high+=value
   }else{
    g.low+=lo*factor;g.high+=hi*factor
   }

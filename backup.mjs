@@ -33,7 +33,17 @@ export function readProfile(file){
    requireValid(typeof label==='string'&&[v,lo,hi].every(Number.isFinite)&&lo<hi&&v>=lo-.001&&v<=hi+.001)
    d[k]=a
   }
-  return {time:x.time,id:x.id,h:x.h,d,safety:x.safety}
+  const row={time:x.time,id:x.id,h:x.h,d,safety:x.safety}
+  if(x.id==='imago'&&x.x!=null){
+   requireValid(record(x.x))
+   row.x={}
+   for(const k of ['need','wound','neg']){
+    const values=x.x[k]
+    requireValid(Array.isArray(values)&&values.length<=3&&values.every(v=>typeof v==='string'&&v.length<=800))
+    row.x[k]=values.slice()
+   }
+  }
+  return row
  })
  const notes=file.notes.map(x=>{
   requireValid(record(x)&&moment(x.time)&&(x.id===null||typeof x.id==='string'&&Object.hasOwn(catalog,x.id))&&typeof x.text==='string')

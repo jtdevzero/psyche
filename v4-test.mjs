@@ -45,3 +45,24 @@ for(const id of Object.keys(catalog)){
  }else assert.ok(m?.bevezeto?.length,id)
 }
 console.log('OK: 19 YSQ-séma, 58 további részletes értelmezés')
+
+import {partial} from './partial.mjs'
+let covered=0
+for(const t of Object.values(tests)){
+ const a=Object.fromEntries(t.items.map(i=>[i.n,t.options(i).length-1]))
+ for(const g of partial(t,a).groups){
+  assert.ok(g.parts.length>0,t.id+' '+g.key)
+  for(const [n,v] of g.parts)assert.ok(a[n]!=null&&Number.isFinite(v))
+  if(g.method!=='center')assert.equal(g.n,g.parts.length)
+  covered++
+ }
+}
+const imago=tests.imago
+const ranked=i=>imago.evaluate(Object.fromEntries(imago.items.map(it=>[it.n,imago.options(it).at(i).v])))
+assert.deepEqual(ranked(0).x,{need:[],wound:[],neg:[]})
+const row={id:'imago',time:12345,safety:false,...ranked(-1)}
+assert.equal(row.x.need.length,3)
+const encrypted=await seal({...profile,history:[row]},pass)
+assert.deepEqual((await unpack(encrypted,pass)).history[0].x,row.x)
+await assert.rejects(unpack({...profile,history:[{...row,x:{...row.x,neg:[false]}}]}))
+console.log('OK: '+covered+' részpontszám tétellistája, Imágó-rangsor és titkosított visszatöltés')

@@ -317,3 +317,5 @@ body main .readShortcuts button{font:650 14px/1.35 var(--type);padding:9px 13px;
 body main .readShortcuts button:hover{background:#176358;color:white}
 .chapter{scroll-margin:20px}
 @media print{.readShortcuts{display:none!important}}
+
+.savePortrait{display:block;padding:16px;margin:12px 0;border-radius:16px;background:#26987918}.savePortrait input{width:auto}.readShortcuts button{overflow-wrap:anywhere}.readBody h3{margin:18px 0 12px}
