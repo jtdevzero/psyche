@@ -1,3 +1,4 @@
+import {bandReadings,attachmentReport} from './bands.mjs'
 import {readings,loadReading} from './reading-index.mjs'
 const rxText=x=>String(x??'').replace(/<[^>]*>/g,'').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const rxFmt=n=>n.toLocaleString('hu-HU',{maximumFractionDigits:2})
@@ -54,6 +55,7 @@ function general(book,record){
  const tabs=[['Háttér','Milyen tapasztalatok'],['Hétköznapok','Hogyan jelenhet'],['Gyakorlatok','Gyakorlati lépések'],['Kérdések','Önreflexiós kérdések']]
  return `<div class="readShortcuts">${tabs.map(([label,needle])=>'<button data-needle="'+needle+'">'+label+'</button>').join('')}</div>
  ${record?.id==='imago'&&!record.x?'<p class="boundary">A három részletes rangsor nem szerepel ebben a mentésben. Alább az általános útmutatót olvashatod.</p>':''}
+ ${attachmentReport(record).map(([title,html],i)=>section(title,html,i===0)).join('')}
  <h3>${rxText(book.cim||'Értelmezési útmutató')}</h3>${paras(book.bevezeto)}
  ${section(record?.id==='imago'?'Saját Imágó-portré':'A skálák együtt',paras(pattern),true)}
  ${section('Milyen tapasztalatok befolyásolhatják?',paras(book.gyoker))}
@@ -67,6 +69,14 @@ function scaleText(book,id,key,d,withGeneral){
  if(id==='ysq')return ysqText(book,key)
  if(id==='imago')return '<p>Ez a pont a szükségletre adott saját jelölésed erősségét mutatja 0–3 között. Azonos pontoknál a tételsorrend dönt a megjelenítésről.</p>'+sceneCard(id,key)+(withGeneral?general(book):'')
  const sc=book.skalak?.[alias(id,key)]
+ const bands=bandReadings(id,key,d?.[1])
+ if(bands){
+  const intro=d?'A kiemelt sáv a teljes válaszsor eredményét mutatja.':'Az összes sávot megnézheted. Személyes besorolás a teljes kitöltés után jelenik meg.'
+  return '<div class="bandGuide"><p>'+intro+' A határok a kérdőív saját skálájára vonatkoznak. Az értelmezés önismereti támpont, nem diagnózis.</p>'+
+    bands.map(b=>section(rxText(b.range+' · '+b.label)+(b.active?' · A mérésed sávja':''),'<p>'+rich(b.text)+'</p>',b.active)).join('')+'</div>'+
+    (sc?section('További magyarázatok és ötletek',['lo','mid','hi'].map((l,i)=>sc[l]?'<h4>'+['Alacsonyabb érték','Köztes érték','Magasabb érték'][i]+'</h4>'+paras(sc[l])+paras(i===0?sc.tipLo:i===2?sc.tipHi:null):'').join('')):'')+
+    sceneCard(id,key)+(withGeneral?general(book):'')
+ }
  if(!sc)return paras(supplements[key])+sceneCard(id,key)+(withGeneral?general(book):'')
  const labels={lo:'Alacsonyabb érték',mid:'Köztes érték',hi:'Magasabb érték',...book.szint}
  const gradeKey=d?grade(sc,d):null

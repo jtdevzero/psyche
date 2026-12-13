@@ -34,6 +34,10 @@ export function readProfile(file){
    d[k]=a
   }
   const row={time:x.time,id:x.id,h:x.h,d,safety:x.safety}
+  if(x.id==='kotodes'&&x.detail!=null){
+   requireValid(Array.isArray(x.detail)&&x.detail.length===23&&x.detail.every((n,i)=>i<12?Number.isFinite(n)&&n>=0&&n<=100:typeof n==='boolean'))
+   row.detail=x.detail.slice()
+  }
   if(x.id==='imago'&&x.x!=null){
    requireValid(record(x.x))
    row.x={}

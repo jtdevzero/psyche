@@ -293,7 +293,7 @@ function previewTest(id){
  <svg viewBox="0 0 90 90" aria-hidden="true"><circle cx="45" cy="45" r="38" fill="none" stroke="#ffffff30" stroke-width="6"/><circle cx="45" cy="45" r="38" fill="none" stroke="#9ce6cf" pathLength="100" stroke-width="6" stroke-linecap="round" stroke-dasharray="${answers.length*100/t.items.length} 100" transform="rotate(-90 45 45)"/><text x="45" y="51" fill="#fff" text-anchor="middle" font-weight="700" font-size="17">${answers.length>0&&answers.length*100<t.items.length?'&lt;1':Math.floor(answers.length*100/t.items.length)}%</text></svg></div>
  ${!full?'<button id="resume" class="btn">Folytatás az első üres kérdéstől →</button>':''}</div>
  ${risk?support:''}
- ${full?`<p>${clean(full.h)}</p><p>Mentés után a pontszámok az előzményekbe kerülnek, a tételes válaszokat és a jelöléseket töröljük.</p>${id==='imago'?'<label class="savePortrait"><input type="checkbox" id="keepPortrait"> A három Imágó-rangsor szövegét is megőrzöm a profilomban és a teljes mentésben. Enélkül később csak az összegzés és a kiemelt szükségletek pontjai maradnak meg.</label>':''}<button class="btn" id="finish">Eredmény mentése és megnyitása</button>`:`<small>Az előnézet nem kerül a mérési előzményekbe.</small>`}
+ ${full?`<p>${clean(full.h)}</p><p>Mentés után a pontszámok az előzményekbe kerülnek, a tételes válaszokat és a jelöléseket töröljük.</p>${id==='imago'?'<label class="savePortrait"><input type="checkbox" id="keepPortrait"> A három Imágó-rangsor szövegét is megőrzöm a profilomban és a teljes mentésben. Enélkül később csak az összegzés és a kiemelt szükségletek pontjai maradnak meg.</label>':''}${id==='kotodes'?'<label class="savePortrait"><input type="checkbox" id="saveAttachment"> Megőrzöm a részletes kötődési mutatókat és a kapcsolati helyzetek jelzéseit a profilban és a teljes mentésben. Ezek szükségesek a fejlesztési terv későbbi megnyitásához. Enélkül csak a két fő pontszám és a stílus marad meg.</label>':''}<button class="btn" id="finish">Eredmény mentése és megnyitása</button>`:`<small>Az előnézet nem kerül a mérési előzményekbe.</small>`}
  ${full?Object.entries(full.d).map(([key,final])=>scoreFold(id,{key,name:final[0],value:final[1]},{final})).join(''):
  id==='imago'&&answers.length?imagoPreview(t,d.a):groups.length?`<div class="partialIntro"><h3>Eddigi skálaértékek</h3><p>A sáv a kitöltöttséget jelzi. A pontszám még változhat.</p></div>
  ${groups.map(g=>scoreFold(id,g,{t,draft:d})).join('')}<details class="chapter"><summary>Hogyan számolunk?</summary>${previewNote(id,sum)}<p>A lehetséges tartomány azt mutatja, meddig változhat az érték a hiányzó válaszokkal.</p></details>`:
@@ -308,7 +308,7 @@ function previewTest(id){
  if(full)$('#finish').onclick=e=>{
   e.currentTarget.disabled=true
   const time=Date.now()
-  undo4=null;state.history.unshift({...(id==='imago'&&$('#keepPortrait')?.checked?{x:full.x}:{}),time,id,h:full.h,d:full.d,safety:risk})
+  undo4=null;state.history.unshift({...(id==='kotodes'&&$('#saveAttachment')?.checked?{detail:full.detail}:{}),...(id==='imago'&&$('#keepPortrait')?.checked?{x:full.x}:{}),time,id,h:full.h,d:full.d,safety:risk})
   delete state.drafts[id];save();location.replace('#result/'+time)
  }
 }
@@ -944,7 +944,7 @@ function center(raw){
  const [title,question,list,reflection]=clusters[index]
  const done=ids.filter(k=>latest(k)),count=list.filter(k=>latest(k)).length
  const row=state.history.find(x=>list.includes(x.id))
- main.innerHTML=`<section class="hubHero"><div><small>Ψ &nbsp; PSYCHE 4.3 &nbsp; / &nbsp; SAJÁT KÖZPONT</small>
+ main.innerHTML=`<section class="hubHero"><div><small>Ψ &nbsp; PSYCHE 4.4 &nbsp; / &nbsp; SAJÁT KÖZPONT</small>
  <h1>${done.length?'Hol tartok most?':'Mivel kezdjem?'}</h1>
  <p>${state.history.length} mérés · ${drafts.length} folyamatban · ${goals.length} aktív cél</p>
  <a href="#overview/${index}">Összkép ↗</a> &nbsp; <a href="#reports">Riportok ↗</a> &nbsp; <a href="#month">Havi áttekintés ↗</a></div>
@@ -1129,7 +1129,7 @@ function today(){
  const target=draft?'test/'+draft:active?'practice/'+active:goal?'profile/'+goal.id:done.length?'portrait':'center'
  const label=draft?'Folytatás · '+C[draft].n:active?'Mai gyakorlat · '+C[active].n:goal?'Célom megnyitása':done.length?'Profilom megnyitása':'Segíts tesztet választani'
  const hr=new Date().getHours()
- main.innerHTML=`<section class="welcome"><div><small>${new Date().toLocaleDateString('hu-HU',{weekday:'long',month:'long',day:'numeric'}).toUpperCase()} &nbsp; / &nbsp; PSYCHE 4.3</small>
+ main.innerHTML=`<section class="welcome"><div><small>${new Date().toLocaleDateString('hu-HU',{weekday:'long',month:'long',day:'numeric'}).toUpperCase()} &nbsp; / &nbsp; PSYCHE 4.4</small>
  <h1>${draft?'Folytasd a saját tempódban.':day?'Mire figyelsz ma?':hr<11?'Hogy indul a napod?':hr<18?'Hogy vagy most?':'Milyen volt a napod?'}</h1>
  <p>${draft?answered(draft)+' / '+C[draft].count+' válasz · '+esc(C[draft].title):day?'A mai bejegyzésed elkészült.':'Egy perc magadra. Rögzítsd, hogyan érzed magad.'}</p>
  <div class="tools"><a class="btn" href="#${draft||day?target:'day'}">${draft||day?esc(label):'Napi állapot →'}</a><a href="#${draft||day?'day':target}">${draft||day?day?'Mai bejegyzés':'Napi állapot':esc(label)} ↗</a></div></div>${art(new Date().getDay())}</section>

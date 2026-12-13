@@ -325,3 +325,6 @@ body main .readShortcuts button:hover{background:#176358;color:white}
 .scene43 p{margin:.4em 0 1em;max-width:68ch}
 .scene43 blockquote{margin:.6em 0 1.3em;padding:.6em 1em;border-left:3px solid #409d93;font-size:1.08em}
 .scene43 a{display:inline-block;padding:.65em 0;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+
+.bandGuide .chapter[open],.rm{border-inline-start:4px solid #399c92;background:#53b6a914;padding:1rem;border-radius:12px;margin:1rem 0}
+.rm-n{font-size:.84rem;letter-spacing:.08em}.rm-t{font-size:1.16rem;font-weight:700}.rm-d,.rm-cadence{margin-top:.65rem;line-height:1.65}.rm-cadence{font-weight:600}

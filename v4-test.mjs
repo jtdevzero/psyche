@@ -73,3 +73,34 @@ for(const t of Object.values(tests)){
  for(const g of partial(t,a).groups)assert.ok(scenarioPrompt(t.id,g.key),t.id+'.'+g.key)
 }
 for(let n=48;n<=57;n++)assert.ok(scenarioPrompt('imago','n'+n))
+
+import {bandReadings,attachmentReport} from './bands.mjs'
+let bandsChecked=0
+for(const [id,cuts] of Object.entries({maia2:[0,1,2,3,4,5],sisses:[1,1.6,2.2,2.8,3.4,4],kotodes:[0,30,50,70,100]})){
+ const t=tests[id]
+ for(let j=0;j<21;j++){
+  const answers=Object.fromEntries(t.items.map((it,i)=>[it.n,t.options(it)[j<7?j%t.options(it).length:(i*j+1)%t.options(it).length].v]))
+  const r={id,...t.evaluate(answers),time:12345,safety:false}
+  if(id==='kotodes'){
+   const report=attachmentReport(r)
+   assert.equal(report.length,8)
+   assert.ok(report.every(([,s])=>s&&!/undefined|NaN/.test(s)))
+   assert.deepEqual((await unpack({...profile,history:[r]})).history[0].detail,r.detail)
+   assert.equal(attachmentReport({...r,detail:null}).length,3)
+  }
+  if(j)continue
+  for(const key of Object.keys(r.d)){
+   const list=bandReadings(id,key)
+   assert.ok(list.every(b=>b.text&&!b.active))
+   bandsChecked+=list.length
+   cuts.forEach((v,i)=>{
+    for(const n of i?[v-1e-8,v]:[v]){
+     const active=bandReadings(id,key,n).map((b,j)=>b.active?j:-1).filter(j=>j>=0)
+     assert.deepEqual(active,[Math.min(i-(n<v?1:0),cuts.length-2)])
+    }
+   })
+  }
+ }
+}
+assert.equal(bandsChecked,63)
+console.log('OK: 63 sáv, kötődési terv és visszatöltés')
