@@ -1,3 +1,5 @@
+import {clusters,portrait6,wheelSummary6,bindMap6,scaleMap6,hero6,responseStyle6} from './atlas6.mjs'
+import {practice6} from './practice6.mjs'
 import {studio50,patterns50} from './studio.mjs'
 import {scenarioPrompt,scaleTerms,scoreFold,bookFold,readingHooks,readPage} from './reading-ui.mjs'
 import {connectStore} from './storage.mjs'
@@ -294,6 +296,7 @@ function previewTest(id){
  <svg viewBox="0 0 90 90" aria-hidden="true"><circle cx="45" cy="45" r="38" fill="none" stroke="#ffffff30" stroke-width="6"/><circle cx="45" cy="45" r="38" fill="none" stroke="#9ce6cf" pathLength="100" stroke-width="6" stroke-linecap="round" stroke-dasharray="${answers.length*100/t.items.length} 100" transform="rotate(-90 45 45)"/><text x="45" y="51" fill="#fff" text-anchor="middle" font-weight="700" font-size="17">${answers.length>0&&answers.length*100<t.items.length?'&lt;1':Math.floor(answers.length*100/t.items.length)}%</text></svg></div>
  ${!full?'<button id="resume" class="btn">Folytatás az első üres kérdéstől →</button>':''}</div>
  ${risk?support:''}
+ ${responseStyle6(t,d.a)}
  ${full?`<p>${clean(full.h)}</p><p>Mentés után a pontszámok az előzményekbe kerülnek, a tételes válaszokat és a jelöléseket töröljük.</p>${id==='imago'?'<label class="savePortrait"><input type="checkbox" id="keepPortrait"> A három Imágó-rangsor szövegét is megőrzöm a profilomban és a teljes mentésben. Enélkül később csak az összegzés és a kiemelt szükségletek pontjai maradnak meg.</label>':''}${id==='kotodes'?'<label class="savePortrait"><input type="checkbox" id="saveAttachment"> Megőrzöm a részletes kötődési mutatókat és a kapcsolati helyzetek jelzéseit a profilban és a teljes mentésben. Ezek szükségesek a fejlesztési terv későbbi megnyitásához. Enélkül csak a két fő pontszám és a stílus marad meg.</label>':''}<button class="btn" id="finish">Eredmény mentése és megnyitása</button>`:`<small>Az előnézet nem kerül a mérési előzményekbe.</small>`}
  ${full?Object.entries(full.d).map(([key,final])=>scoreFold(id,{key,name:final[0],value:final[1]},{final})).join(''):
  id==='imago'&&answers.length?imagoPreview(t,d.a):groups.length?`<div class="partialIntro"><h3>Eddigi skálaértékek</h3><p>A sáv a kitöltöttséget jelzi. A pontszám még változhat.</p></div>
@@ -470,10 +473,11 @@ function result(r){
  ${old?`<a class="tag" href="#compare/${r.id}"> · Összehasonlítás →</a>`:''}${r.safety?support:''}<h3>${clean(r.h||'Skálaértékek')}</h3>
  ${r.id==='ysq'?'<a class="readChip" href="#read/ysq/ed">A 19 séma kézikönyve →</a>':bookFold(r.id)}
  ${Object.keys(r.d).length?`<label class="tag">Méréstörténet <select id="metric">${Object.entries(r.d).map(([k,[name]])=>'<option value="'+esc(k)+'">'+clean(name)+'</option>').join('')}</select></label><label> Időszak <select id="windowDays"><option value="0">Összes mérés</option><option value="30">30 nap</option><option value="90">90 nap</option><option value="365">365 nap</option></select></label><div id="trend"></div>`:'<p>Ehhez a kitöltéshez nincs kiemelt skálaérték.</p>'}
- <h3>Mit jelentenek az eredményeid?</h3>
+ ${scaleMap6(r,old)}<h3>Mit jelentenek az eredményeid?</h3>
  ${Object.entries(r.d).map(([key,final])=>scoreFold(r.id,{key,name:final[0],value:final[1]},{final,old})).join('')}
  <a class="tag" href="#profile/${r.id}">Kapcsolódási térkép és saját célok →</a>${r.id==='gq6'&&r.d.total?`<p>Hat tétel átlaga · ${fmt(r.d.total[1]/6)} / 7</p>`:''}${sourceNote(r.id)}${explorer(r)}${personalReading(r)}${relatedMap(r.id)}${journalGuide(r.id)}${insight(r)}
  <div class="tools"><button id="print">Nyomtatás / PDF</button><a href="#info/${r.id}">Új mérés</a></div>`)
+ bindMap6(main)
  if($('#metric')){
   const show=()=>$('#trend').innerHTML=evolution(r,$('#metric').value,+$('#windowDays').value)+($('#windowDays').value==='0'?comparison(r,$('#metric').value):'')
   $('#windowDays').onchange=$('#metric').onchange=show
@@ -637,21 +641,6 @@ function library(){
  refresh()
 }
 import {seriesFor,measures,reportPages,chooseStep,optionalTests} from './analysis.mjs'
-const clusters=[
- ['Feltöltődés','Mikor marad energiám a nap végére?',['who5','pss','brs','sci','cbi'],'Gondolj egy sűrű hétre. Hogyan alakult a pihenésed és a közérzeted ugyanezeken a napokon?'],
- ['Kapcsolatok','Mi segít közel maradni másokhoz?',['ecr','kotodes','ucla','bpns','tki'],'Melyik helyzetben volt könnyű támogatást kérni, és mikor maradtál inkább egyedül a feladattal?'],
- ['Önbizalom','Hogyan állok magam mellett?',['rses','gse','scs','bfne','obgy'],'Egy nehéz feladatnál mit gondoltál a képességeidről, és hogyan szóltál magadhoz utána?'],
- ['Irány és cél','Mihez igazítom a döntéseimet?',['bf','pvq','grit','mlq','uwes'],'Írj le egy döntést, amelyben a személyes értékeid és a kitartásod is szerepet kapott.'],
- ['Figyelem','Mit veszek észre magamon?',['maia2','maas','ders','tas'],'Melyik testi jelzésre figyeltél fel utoljára, és mit tettél utána?'],
- ['Belső minták','Hogyan reagálok nehéz helyzetekben?',['ysq','smi','des','phq9','gad7'],'Mi történt legutóbb, amikor egy ismerős reakciódat vetted észre? Mi segített abban a pillanatban?'],
- ['Párbeszéd','Hogyan mutatom ki, hogy fontos vagy nekem?',['love','apo','imago','las','gott'],'Mikor érezted utoljára, hogy megértettétek egymást? Mit tettetek ezért mindketten?'],
- ['Intimitás','Mikor érzem magam biztonságban a közelségben?',['ssss','sisses','sdi','nsss','saq'],'Milyen körülmények között tudsz szabadon beszélni a vágyaidról és a határaidról?'],
- ['Testélmény','Hogyan viszonyulok a testem jelzéseihez?',['bas','tfeq','iief','pedt'],'Mikor tudtál legutóbb elvárások nélkül figyelni arra, amit a tested jelzett?'],
- ['Erősségek','Hogyan fogok hozzá egy kihíváshoz?',['via','fti','ft','kolbe','saps'],'Melyik erősségedre támaszkodtál egy friss feladatban? Mikor érezted késznek a munkát?'],
- ['Napi ritmus','Mikor tudok a legjobban figyelni?',['meq','ess','ips','asrs'],'Melyik napszakban indult a legkönnyebben a munka, és mi segített elkezdeni?'],
- ['Életminőség','Mi ad most örömet a hétköznapokban?',['pulse','swls','lotr','gq6'],'Melyik apró eseményre emlékszel szívesen ebből a hónapból? Mit ismételnél meg belőle?'],
- ['Szokások','Mi alakítja a mindennapi szokásaimat?',['sas','audit','bscs'],'Mikor választottál tudatosan mást a megszokott reakciód helyett? Mi könnyítette meg a döntést?']
-]
 function validTheme(n){return /^(0|[1-9]\d*)$/.test(n)&&Number(n)<clusters.length}
 function dateOnly(t){return new Date(t).toLocaleDateString('hu-HU')}
 function deltaText(v){return (v>0?'+':'')+fmt(v)}
@@ -945,7 +934,7 @@ function center(raw){
  const [title,question,list,reflection]=clusters[index]
  const done=ids.filter(k=>latest(k)),count=list.filter(k=>latest(k)).length
  const row=state.history.find(x=>list.includes(x.id))
- main.innerHTML=`<section class="hubHero"><div><small>Ψ &nbsp; PSYCHE 5.0 &nbsp; / &nbsp; SAJÁT KÖZPONT</small>
+ main.innerHTML=`<section class="hubHero"><div><small>Ψ &nbsp; PSYCHE 6.0 &nbsp; / &nbsp; SAJÁT KÖZPONT</small>
  <h1>${done.length?'Hol tartok most?':'Mivel kezdjem?'}</h1>
  <p>${state.history.length} mérés · ${drafts.length} folyamatban · ${goals.length} aktív cél</p>
  <a href="#overview/${index}">Összkép ↗</a> &nbsp; <a href="#reports">Riportok ↗</a> &nbsp; <a href="#month">Havi áttekintés ↗</a></div>
@@ -1119,7 +1108,7 @@ function more(){
  main.innerHTML='<h1>Továbbiak</h1><div class="tabs50"><a href="#patterns">Mintázatok</a><a href="#books">Könyvtár</a><a href="#partners">Párban</a></div>'+links4([['settings','Adatok és védelem','Zárolás, mentés, visszaállítás, privát használat'],['reports','Riportok','Kijelölt mérések és nyomtatható lapok'],['history','Eredményeim','Korábbi mérések, ismétlések és törlés'],['compare','Összehasonlítás','Két mérés egy nézetben'],['library','Tudástár','Módszerek, források és korlátok'],['quality','Forrásjegyzék','Az 59 kérdőív ellenőrzési állapota'],['map','Térkép','Tesztek és célok témakörönként'],['center','Ajánlások','Szűrés időkeret és téma szerint']])
 }
 function progressPage(){
- main.innerHTML='<h1>Fejlődés</h1><div class="tabs50"><a href="#focus">Heti fókusz</a><a href="#training">Önbizalom-edzés</a><a href="#partners">Páros összevetés</a><a href="#paths">Olvasási utak</a></div>'+practiceLink(state.notes.find(n=>n.step!=null)?.id||state.history[0]?.id||'who5')+links4([['day','Napi állapot','Hét rövid skála és egy gondolat'],['periods','Időszakok','Két tetszőleges időszak és együttjárások'],['duo','Két nézőpont','Közös gyakorlat két résztvevővel'],['timeline','Idővonal','7 és 30 napos átlagok, hőtérkép, események'],['wheel','Életkerék','Nyolc életterület saját értékelése'],['exercise','Műhely','20 önreflexiós gyakorlat és saját kérdéssor'],['notes','Napló','Feljegyzések és címkék'],['paths','Vezetett utak','Összetartozó kérdőívek'],['program','30 napos programok','Egyensúly, kapcsolódás, fejlődés'],['month','Havi összegzés','Célok, jegyzetek és mérések'],['profile','Saját célok','Válassz tesztet és határidőt']])+weekly()
+ main.innerHTML='<h1>Fejlődés</h1><div class="tabs50"><a href="#plan6/0">30 / 60 / 90 nap</a><a href="#reflect6">Önreflexió</a><a href="#journal6">Idővonal</a></div><div class="tabs50"><a href="#focus">Heti fókusz</a><a href="#training">Önbizalom-edzés</a><a href="#partners">Páros összevetés</a><a href="#paths">Olvasási utak</a></div>'+practiceLink(state.notes.find(n=>n.step!=null)?.id||state.history[0]?.id||'who5')+links4([['day','Napi állapot','Hét rövid skála és egy gondolat'],['periods','Időszakok','Két tetszőleges időszak és együttjárások'],['duo','Két nézőpont','Közös gyakorlat két résztvevővel'],['timeline','Idővonal','7 és 30 napos átlagok, hőtérkép, események'],['wheel','Életkerék','Nyolc életterület saját értékelése'],['exercise','Műhely','20 önreflexiós gyakorlat és saját kérdéssor'],['notes','Napló','Feljegyzések és címkék'],['paths','Vezetett utak','Összetartozó kérdőívek'],['program','30 napos programok','Egyensúly, kapcsolódás, fejlődés'],['month','Havi összegzés','Célok, jegyzetek és mérések'],['profile','Saját célok','Válassz tesztet és határidőt']])+weekly()
 }
 function today(){
  const done=ids.filter(k=>latest(k)),draft=ids.filter(started).sort((a,b)=>(state.drafts[b].updated||0)-(state.drafts[a].updated||0))[0]
@@ -1130,10 +1119,10 @@ function today(){
  const target=draft?'test/'+draft:active?'practice/'+active:goal?'profile/'+goal.id:done.length?'portrait':'center'
  const label=draft?'Folytatás · '+C[draft].n:active?'Mai gyakorlat · '+C[active].n:goal?'Célom megnyitása':done.length?'Profilom megnyitása':'Segíts tesztet választani'
  const hr=new Date().getHours()
- main.innerHTML=`<section class="welcome"><div><small>${new Date().toLocaleDateString('hu-HU',{weekday:'long',month:'long',day:'numeric'}).toUpperCase()} &nbsp; / &nbsp; PSYCHE 5.0</small>
+ main.innerHTML=`<section class="welcome"><div><small>${new Date().toLocaleDateString('hu-HU',{weekday:'long',month:'long',day:'numeric'}).toUpperCase()} &nbsp; / &nbsp; PSYCHE 6.0</small>
  <h1>${draft?'Folytasd a saját tempódban.':day?'Mire figyelsz ma?':hr<11?'Hogy indul a napod?':hr<18?'Hogy vagy most?':'Milyen volt a napod?'}</h1>
  <p>${draft?answered(draft)+' / '+C[draft].count+' válasz · '+esc(C[draft].title):day?'A mai bejegyzésed elkészült.':'Egy perc magadra. Rögzítsd, hogyan érzed magad.'}</p>
- <div class="tools"><a class="btn" href="#${draft||day?target:'day'}">${draft||day?esc(label):'Napi állapot →'}</a><a href="#${draft||day?'day':target}">${draft||day?day?'Mai bejegyzés':'Napi állapot':esc(label)} ↗</a></div></div>${art(new Date().getDay())}</section>
+ <div class="tools"><a class="btn" href="#${draft||day?target:'day'}">${draft||day?esc(label):'Napi állapot →'}</a><a href="#${draft||day?'day':target}">${draft||day?day?'Mai bejegyzés':'Napi állapot':esc(label)} ↗</a></div></div>${hero6()}</section><div class="tabs50"><a href="#portrait">Térkép</a><a href="#reflect6">Heti önreflexió</a><a href="#plan6/0">Saját útvonal</a><a href="#books">Könyvtár</a></div>
  <div class="quick"><a href="#portrait"><b>${done.length}/59</b>Teszt</a><a href="#timeline"><b>${surveyRows(state.log,7).length}/7</b>Naplózott nap</a><a href="#profile"><b>${state.goals.filter(g=>!g.done).length}</b>Aktív cél</a></div>
  ${reminders.map(([key,x])=>`<div class="hubLine"><a href="#info/${x.text}">Újramérés · ${esc(C[x.text].title)} →</a><button data-dismiss="${key}">Elvetés</button></div>`).join('')}
  ${goal?`<a class="practiceLink" href="#profile/${goal.id}">${esc(goal.text)}<b>${goal.due?goal.due<=localDay()?'Esedékes · '+goal.due:goal.due:'Célom'} →</b></a>`:''}
@@ -1143,8 +1132,12 @@ function today(){
  main.querySelectorAll('[data-dismiss]').forEach(b=>b.onclick=()=>{delete state.log[b.dataset.dismiss];save();today()})
 }
 function portrait(){
+ const index=Number(location.hash.split('/')[1]||0)
  const count=ids.filter(k=>latest(k)).length
- main.innerHTML=`<div class="row"><h1>Profilom 360°</h1><a class="btn" href="#patterns">Mintázatok · ${patterns50(state.history).fired.length} jelzés →</a><a class="btn" href="#profile">Skálák és célok →</a></div>
+ const hits=patterns50(state.history).fired
+ main.innerHTML=`<div class="row"><h1>Profilom 360°</h1><a class="tag" href="#patterns">Mintázatok · ${hits.length} jelzés →</a></div>
+ ${portrait6(clusters,latest,C,index,hits)}
+ <a class="btn" href="#profile">Skálák és célok →</a>
  <div class="tools"><a href="#history">Eredményeim</a><a href="#compare">Összehasonlítás</a><a href="#reports">Riportok</a><button id="portraitPrint">PDF / nyomtatás</button></div>
  <p>${count} / 59 teszt · A sávok a kitöltöttséget mutatják. A témáknak nincs közös pontszámuk.</p>
  <div class="grid portraitGrid">${clusters.map(([name,q,list],i)=>{
@@ -1154,6 +1147,7 @@ function portrait(){
  ${last?`<a class="hubLine" href="#result/${last.time}">${esc(C[last.id].n)} · ${dateOnly(last.time)} ↗</a>`:''}
  <a class="tag" href="#overview/${i}">Tématérkép →</a> <a class="tag" href="#center/${i}">Terv →</a></article>`
  }).join('')}</div>`
+ $('#theme6').onchange=e=>location.hash='portrait/'+e.target.value
  $('#portraitPrint').onclick=()=>window.print()
 }
 function quality(){
@@ -1171,8 +1165,8 @@ function route(){
  if(db?.encrypted&&!$('#fastLock')){
  const button=document.createElement('button');button.id='fastLock';button.textContent='Zárolás';button.onclick=lockNow;$('#mode').after(button)
  }
- const area=['today','center'].includes(view)?0:['home','info','test','review','preview'].includes(view)?1:['portrait','profile','overview','result','compare','history'].includes(view)?2:['growth','periods','duo','day','wheel','exercise','timeline','program','paths','practice','month','notes'].includes(view)?3:4
- document.querySelectorAll('nav a').forEach((a,i)=>{a.classList.toggle('active',i===area);if(i===area)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})
+ const area=['today','center'].includes(view)?0:['home','info','test','review','preview'].includes(view)?1:['portrait','profile','overview','result','compare','history','patterns','summary6','demo6'].includes(view)?2:['growth','periods','duo','day','wheel','exercise','timeline','program','paths','practice','month','notes','plan6','reflect6','journal6','focus','training','partners'].includes(view)?3:4
+ document.querySelectorAll('header nav a').forEach((a,i)=>{a.classList.toggle('active',i===area);if(i===area)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})
  if(valid&&['info','test','review','preview'].includes(view)&&!tests[id]){
   const hash=location.hash
   panel('<p role="status">Kérdőív betöltése…</p>')
@@ -1180,7 +1174,17 @@ function route(){
   return
  }
  const life=()=>lifeViews({state,main,$,esc,fmt,save,stamp,notice,art})
- if(['patterns','books','paths','partners','training','focus'].includes(view))studio50({view,id,main,state,save,esc,C,notice,route})
+ if(['plan6','reflect6','journal6'].includes(view))practice6({main,state,view,id,groups:clusters,C,save,esc,stamp,latest,route})
+ else if(view==='summary6'){
+  main.innerHTML=wheelSummary6(state.history,clusters,C,patterns50(state.history).fired,stamp)
+  $('#print6').onclick=()=>window.print()
+ }
+ else if(view==='demo6'){
+  const demo={id:'kotodes',d:{anx:['Szorongás',56,0,100],avo:['Elkerülés',24,0,100]}}
+  main.innerHTML='<section class="pane"><small>FIKTÍV PÉLDA · NEM KERÜL AZ ELŐZMÉNYEKBE</small><h1>Mintaprofil</h1><a href="#portrait">← Saját térkép</a>'+scaleMap6(demo,{d:{anx:['Szorongás',61,0,100],avo:['Elkerülés',38,0,100]}})+Object.entries(demo.d).map(([key,final])=>scoreFold('kotodes',{key,name:final[0],value:final[1]},{final})).join('')+'</section>'
+  bindMap6(main)
+ }
+ else if(['patterns','books','paths','partners','training','focus'].includes(view))studio50({view,id,main,state,save,esc,C,notice,route})
  else if(view==='read'&&valid)readPage(main,id,location.hash.split('/')[2],C)
  else if(view==='today')today()
  else if(view==='more')more()

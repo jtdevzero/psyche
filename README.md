@@ -1,4 +1,6 @@
-# PSYCHE · 5.0
+# PSYCHE · 6.0
+
+A profil 13 témája a kitöltések arányát mutatja. A #summary6 összegzése és a #journal6 idővonala érzékeny adatokat jeleníthet meg. A #demo6 fiktív értékekkel működik. A #plan6/0 nézet 30, 60 vagy 90 saját tempóban végezhető lépésből áll. Az útvonal előrehaladását a naplóbejegyzések jelzik, törlésük a lépést is visszavonja. A #reflect6 négy saját, pontozás nélküli önreflexiós kérdéssort tartalmaz az 59 teszten felül.
 
 A Profilom nézetből elérhető a #patterns (25 tesztközi szabály a legfrissebb mentett eredmények alapján). A #books 184 forrást tartalmaz, a #paths nyolc útvonalat. A #training alatt tíz gyakorlat és bátorságlétra található, a #focus legfeljebb három aktív vállalást követ. Ezeket a profilmentés tartalmazza. Összefésülés előtt legfeljebb három közös aktív vállalás maradjon.
 

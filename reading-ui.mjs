@@ -106,7 +106,7 @@ function breakdown(g,t,draft){
 export function scoreFold(id,g,opts={}){
  const {t,draft,final,old}=opts
  const key=g.key,v=g.value,complete=!!final||g.n===g.total
- const meta=final?'Skála · '+final[2]+'–'+final[3]:(complete?'Kész':'Folyamatban')+' · '+g.n+'/'+g.total+' válasz'
+ const meta=final?'Pontszám · '+final[2]+'–'+final[3] :(complete?'Kitöltöttség · kész':'Kitöltöttség')+' · '+g.n+'/'+g.total+' válasz'
  const fraction=final?(v-final[2])/(final[3]-final[2]):g.n/g.total
  const prior=final&&old?.d[key]
  return `<details class="readCard" data-book="${rxText(id)}" data-scale="${rxText(key)}" ${final?'data-final="'+[v,final[2],final[3]].join(',')+'"':''}>

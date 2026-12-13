@@ -344,3 +344,94 @@ body main .readShortcuts button:hover{background:#176358;color:white}
 .summary50{background:linear-gradient(115deg,#13887721,#8270df14);padding:1.25rem;border-radius:18px;border:1px solid #50938655}
 .studio50 .readChip{white-space:normal;max-width:100%;box-sizing:border-box}
 @media(max-width:540px){.studio50 .tools{display:grid;grid-template-columns:minmax(0,1fr)}.studio50 .scene43{padding:12px}.tabs50 a{font-size:.92rem}}
+
+
+/* PSYCHE 6 · közös felületek */
+.heat6{display:grid;grid-template-columns:repeat(auto-fit,minmax(56px,1fr));gap:6px}
+body main .heat6 button{background:color-mix(in srgb,#42c4a8 var(--level6),#eff9f9);color:#092731;padding:7px 3px;border:1px solid #2955554a;border-radius:12px;line-height:1.5}
+.branch6{display:grid;grid-template-columns:1fr 1fr;align-items:center;margin-block:1.3rem;gap:22px}
+.branch6 b{padding:14px;background:var(--mist6);border-radius:16px;position:relative}
+.branch6 b:after,.branch6 a:before{content:"";position:absolute;top:50%;width:22px;border-top:1px solid var(--jade6)}
+.branch6 b:after{right:-22px}
+.branch6 a:before{left:-22px}
+.branch6>div{border-inline-start:1px solid var(--jade6);display:grid;gap:6px;padding-left:21px}
+.branch6 a{position:relative;margin:0;justify-self:start}
+.bars6{counter-reset:metric}
+.metric6>span:first-child:before{counter-increment:metric;content:counter(metric) " · ";color:var(--jade6);font-variant-numeric:tabular-nums}
+body{--jade6:#12665b;--mist6:#e6f4f0;--gold6:#92642a;--rim6:1px solid var(--line);--shadow6:0 12px 38px #12373b0a;background:#f6f5ef;color:#132e38;line-height:1.62}
+body.dark{--jade6:#95ebd6;--mist6:#1c3c45;--gold6:#f6cd91;background:#0d1928;color:#edf4fa}
+body main :is(h1,h2,h3,button,summary,input,select,textarea){font-family:var(--type)}
+body main h2{letter-spacing:-.03em;line-height:1.18}
+body main h3{line-height:1.35}
+body main :is(.card,.pane,.readCard,.paper){box-shadow:var(--shadow6);border-radius:20px}
+body main .readCard{margin-block:14px}
+body main .readCard summary{scroll-margin:100px}
+body main .welcome,.atlas6{background:radial-gradient(ellipse at 82% 45%,#255c65,transparent 58%),linear-gradient(115deg,#102037,#133e48);color:#f3fbfc;border:1px solid #7998a43b;border-radius:28px;overflow:hidden}
+body main .welcome{display:grid;grid-template-columns:1.45fr 1fr;padding:clamp(22px,4vw,48px);align-items:center}
+body main .welcome p,.atlas6 p,.atlas6 small,body main .welcome small{color:#d5e8e8}
+body main .welcome h1,.atlas6 h2,.atlas6 label{color:#fff}
+.homeArt6{width:100%;max-height:284px;display:block}
+.atlas6{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);align-items:center;padding:clamp(14px,2.4vw,32px);gap:clamp(16px,3vw,48px);margin-top:20px}
+.detail6{min-width:0;padding:12px}
+.detail6 small,.summaryPage6>small,.scene43>small{font-size:.77rem;letter-spacing:.085em;font-weight:700}
+.atlas6 h2{font-size:clamp(30px,4vw,52px);margin:14px 0}
+.atlas6 select{display:block;width:100%;margin-top:5px;border:1px solid #94bcc1;background:#173248;color:white;border-radius:14px;padding:12px}
+body main .atlas6 a:not(.btn),body main .welcome a:not(.btn){color:#a7f2e3}
+body main .atlas6 a.btn{background:#ffdfb8;color:#172939}
+.compass6{width:100%;display:block;max-height:440px}
+.compass6 a:is(:hover,:focus) path{stroke:#fff;stroke-width:2}
+.compass6 a path{transition:stroke .18s,fill-opacity .18s}
+.tabs50{align-items:center;padding-block:.4rem}
+body main .tabs50 a{color:var(--jade6);background:var(--surface);border:var(--rim6);font-size:.93rem;line-height:1.3;min-height:42px;display:inline-flex;align-items:center}
+body main .tabs50 a:is([aria-current=page],:hover){color:white;background:#176558}
+body .portraitGrid .card{display:flex;flex-direction:column;align-items:stretch}
+.portraitGrid .card progress{height:6px}
+.portraitGrid .card .art4{height:106px;object-fit:cover}
+body main .paper{border-top:5px solid var(--jade6);padding:clamp(18px,3vw,36px)}
+body main .paper h2{margin-block:.65em}
+.map6{background:var(--mist6);padding:clamp(14px,2.6vw,26px);border-radius:20px;margin-block:22px}
+.map6 h3{margin-top:0}
+.bars6{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:10px}
+body main button.metric6{background:var(--surface);color:inherit;border:var(--rim6);border-radius:14px;padding:15px;display:grid;grid-template-columns:1fr auto;text-align:left;gap:8px;align-content:center;line-height:1.36;white-space:normal;min-width:0;font-size:1rem}
+body main button.metric6:hover{border-color:var(--jade6)}
+.metric6 b{font-size:1.12rem;color:var(--jade6)}
+.metric6 small{grid-column:1/-1;color:var(--muted)}
+.rail6{display:block;height:8px;position:relative;grid-column:1/-1;background:var(--line);border-radius:9px}
+.rail6 i,.readLine i{display:block;height:100%;background:linear-gradient(90deg,#468b96,#38ae94);border-radius:8px}
+.rail6 em{position:absolute;top:-3px;height:14px;width:3px;background:var(--gold6)}
+.readCard:not([data-final]) .readLine i{background:repeating-linear-gradient(120deg,#827bb4 0 6px,#aba6d5 6px 9px)}
+.quadrant6{width:100%;display:block;max-height:320px;margin:auto}
+.event6,.summaryBlock6{border-inline-start:3px solid var(--jade6);padding:8px 18px;margin-block:18px;background:var(--mist6);border-radius:0 16px 16px 0;overflow-wrap:anywhere}
+.choice6{display:inline-flex;align-items:center;padding:10px;gap:6px}
+.choice6 input{width:18px;height:18px;accent-color:var(--jade6)}
+#reflectForm6 fieldset{min-width:0}
+#step6 textarea{display:block;width:100%;margin-block:1rem}
+#area6,#search6{max-width:100%}
+body.focus4 main .option{min-height:56px;border-radius:16px;box-shadow:none;padding-block:14px}
+body.focus4 main .option.chosen{box-shadow:inset 4px 0 var(--jade6)}
+body.focus4 main .quiztools{padding:10px 0}
+body main progress{accent-color:var(--jade6)}
+body main :focus-visible{outline:3px solid #c68335;outline-offset:3px}
+@media(max-width:720px){
+ body main .welcome,.atlas6{grid-template-columns:1fr;border-radius:22px;gap:0}
+ .homeArt6{max-height:118px;grid-row:1}
+ .compass6{max-height:310px}
+ .detail6{padding:8px}
+ .atlas6 p{margin-block:.55em}
+ body main .tabs50 a{font-size:.88rem;padding:.65rem .8rem}
+ .portraitGrid .card .art4{height:88px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .rail6 i,.compass6 path,.homeArt6{animation:appear6 .45s ease-out both}
+ .rail6 i{transform-origin:left;animation-name:bar6}
+ @keyframes appear6{from{opacity:0}}
+ @keyframes bar6{from{transform:scaleX(0)}}
+}
+@media print{
+ .tabs50,.summaryPage6 .tools,.summaryPage6 a[href^="#plan6"]{display:none!important}
+ .summaryPage6,.summaryPage6 .scene43,.summaryBlock6,.paper{color:#102730!important;background:white!important;box-shadow:none!important}
+ body main .summaryPage6{break-inside:auto!important}
+ .summaryPage6 .scene43,.summaryBlock6,.metric6{break-inside:avoid}
+ .summaryPage6 h2{break-after:avoid}
+ .atlas6,.welcome,.metric6,.rail6,.paper{print-color-adjust:exact}
+}
