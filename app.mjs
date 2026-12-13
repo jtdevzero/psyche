@@ -5,7 +5,7 @@ const $=s=>document.querySelector(s), main=$('main'),statusLine=$('#status')
 const esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const clean=x=>esc(String(x||'').replace(/<[^>]+>/g,' ').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&'))
 const stamp=t=>new Date(t).toLocaleString('hu-HU',{dateStyle:'medium',timeStyle:'short'})
-const ids=Object.keys(C),empty=()=>({drafts:{},history:[],notes:[]})
+const ids=Object.keys(C),empty=()=>({drafts:{},history:[],notes:[],goals:[]})
 let state=empty(),db,query='',category='',short=false
 function failed(){db=null;statusLine.textContent='Átmeneti mód · Frissítés előtt exportáld az adataidat'}
 async function open(){
@@ -21,6 +21,7 @@ async function open(){
    r.onsuccess=()=>ok(r.result||empty())
    r.onerror=no
   })
+  state.goals??=[]
   statusLine.textContent='Helyi mentés ezen az eszközön'
  }catch{failed()}
  route()
@@ -64,7 +65,7 @@ $('#mode').onclick=()=>{
 }
 function dashboard(done){
  const unfinished=Object.keys(state.drafts).filter(id=>ids.includes(id)&&Object.keys(state.drafts[id].a).length)
- return `<div class="summary">
+ return `<div class="summary"><a href="#profile"><b>${state.goals.filter(g=>!g.done).length}</b>Aktív cél · Profil ↗</a>
  <a href="#map"><b>${new Set([...done].map(id=>C[id].cat)).size} / 17</b>Felfedezett témák ↗</a>
  <a href="#history"><b>${state.history.length}</b>Elkészült mérés ↗</a>
  <a href="#history"><b>${unfinished.length}</b>Folyamatban ↗</a>
@@ -226,7 +227,7 @@ function result(r){
  ${r.safety?support:''}<h3>${clean(r.h||'Skálaértékek')}</h3>
  ${Object.keys(r.d).length?`<label class="tag">Méréstörténet <select id="metric">${Object.entries(r.d).map(([k,[name]])=>'<option value="'+esc(k)+'">'+clean(name)+'</option>').join('')}</select></label><div id="trend"></div>`:'<p>Ehhez a kitöltéshez nincs kiemelt skálaérték.</p>'}
  ${Object.entries(r.d).map(([k,[name,v,lo,hi]])=>`<div class="sp"><div class="row"><strong>${clean(name)}</strong><b>${num(v)}</b></div><progress max="${hi-lo}" value="${v-lo}"></progress><small>Skála · ${lo} – ${hi} ${old?.d[k]?' · Előző mérés: '+num(old.d[k][1]):''}</small></div>`).join('')}
- ${journalGuide(r.id)}${insight(r)}
+ <a class="tag" href="#profile/${r.id}">Kapcsolódási térkép és saját célok →</a>${journalGuide(r.id)}${insight(r)}
  <div class="tools"><button id="print">Nyomtatás / PDF</button><a href="#info/${r.id}">Új mérés</a></div>`)
  if($('#metric')){
   const show=()=>$('#trend').innerHTML=trend(r,$('#metric').value)+comparison(r,$('#metric').value)
@@ -275,9 +276,9 @@ function backupControls(){
    const data=await unpack(JSON.parse(await f.text()),pass.value)
    if(!db)throw Error()
    pending=mergeProfile(state,data)
-   const count=x=>x.history.length+x.notes.length+Object.keys(x.drafts).length
+   const count=x=>x.goals.length+x.history.length+x.notes.length+Object.keys(x.drafts).length
    const added=count(pending)-count(state)
-   preview.textContent=`Új mérés: ${pending.history.length-state.history.length} · Új jegyzet: ${pending.notes.length-state.notes.length} · Új piszkozat: ${Object.keys(pending.drafts).length-Object.keys(state.drafts).length} · Kihagyva: ${count(data)-added}`
+   preview.textContent=`Új cél: ${pending.goals.length-state.goals.length} · Új mérés: ${pending.history.length-state.history.length} · Új jegyzet: ${pending.notes.length-state.notes.length} · Új piszkozat: ${Object.keys(pending.drafts).length-Object.keys(state.drafts).length} · Kihagyva: ${count(data)-added}`
    apply.hidden=!added
    message.textContent=added?'Ellenőrizd az összesítést, majd kattints a hozzáadásra.':'Nincs új adat a mentésben.'
   }catch{message.textContent=db?'Hibás jelszó vagy érvénytelen mentés. A riport nem tölthető vissza.':'A helyi tárhely nem érhető el.'}
@@ -294,7 +295,7 @@ function backupControls(){
  }
 }
 function settings(){
- panel(`<h2>Saját adatok</h2><p>A PSYCHE ezen a böngészőn tárolja a félbehagyott válaszokat, a kész mérések pontszámait és a naplót. A kitöltés végén a tételes válaszokat eldobja. A régi oldal mentéseihez nem nyúl.</p>
+ panel(`<h2>Saját adatok</h2><p>A PSYCHE ezen a böngészőn tárolja a félbehagyott válaszokat, a kész mérések pontszámait, a célokat és a naplót. A kitöltés végén a tételes válaszokat eldobja. A régi oldal mentéseihez nem nyúl.</p>
  <p>A böngésző helyi adatai és a sima JSON-fájl titkosítatlanok. A jelszó csak a titkosított mentési fájlt védi. Az ugyanazon webhelyen futó alkalmazások hozzáférhetnek a helyi tárhoz. Kerüld a megosztott eszközöket és az egyidejű szerkesztést több lapon.</p>
  <h3>Teljes biztonsági mentés</h3><p>Jelszó nélkül a védett fájlt nem lehet visszaállítani. A jelszót külön őrizd meg.</p><div class="vault"><label>Jelszó a mentéshez vagy megnyitáshoz<input id="pass" type="password" autocomplete="off" placeholder="Legalább 12 karakter"></label><label>Jelszó újra · csak új mentéshez<input id="repeat" type="password" autocomplete="off"></label><button class="btn" id="lock">Titkosított másolat letöltése</button></div><h3>Visszatöltés</h3><p>PSYCHE teljes mentést válassz. Azonos időpontú méréseknél és jegyzeteknél, illetve azonos teszt piszkozatánál a helyi változat marad meg. A többi PSYCHE-lapot előbb zárd be.</p><div class="vault"><input id="backupFile" type="file" accept=".json" aria-label="PSYCHE-mentés"><button id="inspect">Fájl ellenőrzése</button><strong id="preview"></strong><button hidden class="btn" id="apply">Új adatok hozzáadása</button></div><div class="tools"><button id="export" class="btn">Sima JSON letöltése</button><button id="erase">PSYCHE-adatok törlése</button></div><p id="msg" role="status"></p>`)
  backupControls()
@@ -337,9 +338,9 @@ function reports(){
   payload=rows.filter(x=>picked.has(x.time)).map(x=>({id:x.id,title:C[x.id].title,date:new Date(x.time).toISOString(),summary:x.h||'',scales:Object.entries(x.d).map(([key,[name,value,min,max]])=>({key,name,value,min,max}))}))
   $('#selected').textContent=payload.length+' mérés kijelölve'
   $('#pdf').disabled=$('#json').disabled=!payload.length
-  $('#report').innerHTML=payload.length?`<h2>PSYCHE · Mérési riport</h2><p>Önreflexiós összesítés. Eltérő skálák értékei közvetlenül nem hasonlíthatók össze.</p>`+payload.map(x=>`<article class="sheet"><small>${stamp(x.date)}</small><h3>${esc(x.title)}</h3><p>${clean(x.summary)}</p>
-   ${x.scales.map(s=>`<div class="scoreline"><span>${clean(s.name)}</span><strong>${fmt(s.value)}</strong><small>${s.min} – ${s.max}</small></div>`).join('')||'Nincs külön skálaérték.'}
-   <p>${clean(C[x.id].limit)}</p></article>`).join(''):'<p>A kijelölt mérések előnézete itt jelenik meg.</p>'
+  $('#report').innerHTML=payload.length?`<div class="printhead"><strong>Ψ PSYCHE</strong><small>${stamp(Date.now())} · ${payload.length} mérés</small><h2>Személyes mérési riport</h2></div><p>Önreflexiós összesítés. Eltérő skálák értékei közvetlenül nem hasonlíthatók össze.</p>`+payload.map(x=>`<article class="sheet"><small>${stamp(x.date)}</small><h3>${esc(x.title)}</h3><p>${clean(x.summary)}</p>
+   ${x.scales.map(s=>`<div class="scoreline"><span>${clean(s.name)}</span><progress max="${s.max-s.min}" value="${s.value-s.min}"></progress><strong>${fmt(s.value)}</strong><small>${s.min} – ${s.max}</small></div>`).join('')||'Nincs külön skálaérték.'}
+   <p>${clean(C[x.id].limit)}</p><small>${clean(C[x.id].ver)}</small></article>`).join(''):'<p>A kijelölt mérések előnézete itt jelenik meg.</p>'
  }
  function choices(){
   const id=$('#scope').value
@@ -359,11 +360,58 @@ function reports(){
  }
  choices()
 }
+function profile(id){
+ const done=ids.filter(k=>latest(k))
+ const pick=ids.includes(id)?id:latest('bf')?'bf':state.history[0]?.id||'bf'
+ const r=latest(pick),m=C[pick]
+ const links=[...new Set([related(pick),...ids.filter(k=>related(k)===pick),...ids.filter(k=>C[k].cat===m.cat)])].filter(k=>k&&k!==pick).slice(0,5)
+ const goals=state.goals
+ const rows=r?Object.entries(r.d):[]
+ const prev=state.history.find(x=>x.id===pick&&x.time<r.time)
+ main.innerHTML=`<div class="row"><div><span class="tag">SZEMÉLYES PROFIL · ${done.length} / 59</span><h1>A saját mintáim</h1></div>
+ <select id="focusTest" aria-label="Kiemelt kérdőív">${[...done,...ids.filter(k=>!latest(k))].map(k=>`<option value="${k}" ${k===pick?'selected':''}>${latest(k)?'✓ ':''}${esc(C[k].title)}</option>`).join('')}</select></div>
+ <div class="profilegrid"><section class="pane"><span class="tag">${esc(m.cat)}</span><h2>${esc(m.title)}</h2>
+ ${r?`<small>Legutóbb · ${stamp(r.time)}</small><p>${clean(r.h||m.what)}</p>
+ ${rows.map(([k,[name,v,lo,hi]])=>{
+  const earlier=prev?.d[k],comparable=earlier&&earlier[2]===lo&&earlier[3]===hi
+  return `<div class="axis"><div class="row"><strong>${clean(name)}</strong><b>${fmt(v)}</b></div><progress max="${hi-lo}" value="${v-lo}"></progress><div class="row"><small>${lo} – ${hi}</small><small>${comparable?'Előző mérés · '+fmt(earlier[1]):''}</small></div></div>`
+ }).join('')}
+ <p>${clean(m.limit)}</p><a class="btn" href="#result/${r.time}">Részletes értelmezés →</a>`:`<p>${clean(m.what)}</p><p>Kitöltés után itt láthatod az egyes skálák értékeit és a változást a korábbi méréshez képest.</p>`}
+ <div class="tools"><a class="tag" href="#info/${pick}">${r?'Ismétlés':'Kérdőív indítása'} · ${m.min} perc →</a></div>
+ </section><section class="pane"><span class="tag">KAPCSOLÓDÁSI TÉRKÉP</span><h3>${clean(m.q)}</h3>
+ <p>Válassz egy másik nézőpontot. A vonalak tematikus kapcsolatot jelölnek. A pontszámokból nem következik ok-okozati összefüggés.</p>
+ <div class="branch">${links.map(k=>`<a href="#profile/${k}"><b>${esc(C[k].title)}</b><small>${latest(k)?'Kitöltve · '+stamp(latest(k).time):C[k].min+' perc'}</small><span>${clean(C[k].q)}</span></a>`).join('')}</div>
+ </section></div>
+ <section class="pane sp"><span class="tag">SAJÁT CÉLOK · ${goals.filter(g=>g.done).length} / ${goals.length} KÉSZ</span><h2>Mit próbálok ki?</h2>
+ <form id="goalForm" class="tools"><input required maxlength="250" aria-label="Új cél" placeholder="Például pénteken felírok három feltöltő pillanatot."><input type="date" aria-label="Határidő"><button class="btn">Cél hozzáadása</button></form>
+ <small>Az új cél ehhez a kérdőívhez kapcsolódik · ${esc(m.title)}</small>
+ ${goals.map((g,j)=>`<div class="row goal"><label><input data-goal="${j}" type="checkbox" ${g.done?'checked':''}><span>${esc(g.text)}</span></label><a class="tag" href="#profile/${g.id}">${esc(C[g.id].n)} ${esc(g.due)}</a><button data-drop="${j}">Törlés</button></div>`).join('')}</section>`
+ $('#focusTest').onchange=e=>location.hash='profile/'+e.target.value
+ const refresh=()=>{save();profile(pick);$('#goalForm').scrollIntoView({block:'center'})}
+ $('#goalForm').onsubmit=e=>{
+  e.preventDefault()
+  const [field,date]=e.target.elements
+  if(!field.value.trim())return
+  goals.unshift({time:Date.now(),id:pick,text:field.value.trim(),due:date.value,done:false});refresh()
+ }
+ main.querySelectorAll('[data-goal]').forEach(b=>b.onchange=()=>{goals[b.dataset.goal].done=b.checked;refresh()})
+ main.querySelectorAll('[data-drop]').forEach(b=>b.onclick=()=>{if(confirm('Törlöd ezt a célt?')){goals.splice(+b.dataset.drop,1);refresh()}})
+}
+function offline(){
+ const status=$('#offline')
+ if(location.protocol==='file:'){status.textContent='Önálló fájl';return}
+ if(!('serviceWorker' in navigator)){status.textContent='Csak online';return}
+ const show=()=>status.textContent=navigator.onLine?'Offline használatra kész':'Offline mód'
+ navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{
+  show();window.addEventListener('online',show);window.addEventListener('offline',show)
+ }).catch(()=>status.textContent='Offline mentés nem érhető el')
+}
 function route(){
  const [view,id]=location.hash.slice(1).split('/')
  const valid=ids.includes(id),r=state.history.find(x=>String(x.time)===id)
  document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('active',a.hash==='#'+(view==='result'?'history':view||'home')))
- if(view==='library')library()
+ if(view==='profile')profile(id)
+ else if(view==='library')library()
  else if(view==='reports')reports()
  else if(view==='map')atlas(topics[Number(id)]||C[state.history[0]?.id]?.cat||topics[11])
  else if(view==='info'&&valid)info(id)
@@ -376,4 +424,5 @@ function route(){
  else home()
  main.focus();scrollTo(0,0)
 }
+offline()
 open().then(()=>window.onhashchange=route)

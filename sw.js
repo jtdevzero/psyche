@@ -1,0 +1,55 @@
+const cacheName='psyche-static-1.1.1'
+const assets=[
+  "./",
+  "./index.html",
+  "./style.css",
+  "./manifest.webmanifest",
+  "./icon-192.png",
+  "./icon-512.png",
+  "./app.mjs",
+  "./catalog.mjs",
+  "./guide.mjs",
+  "./bank.mjs",
+  "./engine.mjs",
+  "./backup.mjs",
+  "./content/terkepek.mjs",
+  "./content/funkcio.mjs",
+  "./content/attitudok.mjs",
+  "./content/nyelvek.mjs",
+  "./content/szemelyiseg.mjs",
+  "./content/kapcsolat.mjs",
+  "./content/cselekves.mjs",
+  "./content/szabalyozas.mjs",
+  "./content/allapot.mjs",
+  "./content/onbizalom.mjs",
+  "./content/havi.mjs",
+  "./content/jollet.mjs",
+  "./content/ertelem.mjs",
+  "./content/alvas.mjs",
+  "./content/munka.mjs",
+  "./content/eroforras.mjs",
+  "./content/szokasok.mjs",
+  "./content/special.mjs"
+]
+const urls=new Set(assets.map(p=>new URL(p,self.registration.scope).href))
+self.addEventListener('install',e=>e.waitUntil((async()=>{
+ const cache=await caches.open(cacheName)
+ await cache.addAll(assets.map(p=>new Request(new URL(p,self.registration.scope),{cache:'reload'})))
+})()))
+self.addEventListener('activate',e=>e.waitUntil((async()=>{
+ for(const key of await caches.keys())if(key.startsWith('psyche-static-')&&key!==cacheName)await caches.delete(key)
+ await self.clients.claim()
+})()))
+self.addEventListener('fetch',e=>{
+ const url=new URL(e.request.url)
+ url.hash=''
+ if(e.request.method!=='GET'||!urls.has(url.href))return
+ e.respondWith((async()=>{
+  const cache=await caches.open(cacheName)
+  try{
+   const response=await fetch(e.request)
+   if(response.ok)return response
+   return await cache.match(url.href)||response
+  }catch{return await cache.match(url.href)||Response.error()}
+ })())
+})
