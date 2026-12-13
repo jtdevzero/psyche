@@ -3,7 +3,7 @@ import {tests} from './bank.mjs'
 import {readProfile,mergeProfile,seal,unpack} from './backup.mjs'
 const state={favorites:['bf'],goals:[{id:"bf",time:5,done:true,due:"2026-12-30",text:"Cél"}],drafts:{},notes:[{id:null,time:1,text:'Minta'}],history:[]}
 for(const [id,t] of Object.entries(tests)){
- state.drafts[id]={a:{1:0},pos:0,updated:1}
+ state.drafts[id]={a:{1:0},pos:0,updated:1,flags:[1,t.items.length]}
  for(let k=0;k<3;k++){
   const result=t.evaluate(Object.fromEntries(t.items.map(i=>[i.n,t.options(i).at(k===0?0:k===1?-1:1).v])))
   state.history.unshift({id,time:state.history.length+1,d:result.d,h:result.h,safety:false})
@@ -29,3 +29,6 @@ assert.throws(()=>readProfile({...plain,goals:[{text:'bad'}]}))
 
 assert.deepEqual(readProfile({...plain,favorites:undefined}).favorites,[])
 assert.throws(()=>readProfile({...plain,favorites:['unknown']}))
+
+assert.throws(()=>readProfile({...plain,drafts:{ysq:{pos:0,a:{},flags:[245]}}}))
+assert.deepEqual(readProfile({...plain,drafts:{ysq:{pos:1,a:{1:0},updated:1}}}).drafts.ysq.a,{1:0})

@@ -14,7 +14,10 @@ export function readProfile(file){
    requireValid(i&&String(i.n)===k&&Number.isInteger(v)&&v>=0&&v<t.options(i).length)
    a[k]=v
   }
+  const flags=d.flags??[]
+  requireValid(Array.isArray(flags)&&flags.every(n=>Number.isInteger(n)&&n>=1&&n<=t.items.length))
   drafts[id]={a,pos:d.pos,updated:moment(d.updated)?d.updated:0}
+  if(d.flags!=null)drafts[id].flags=[...new Set(flags)].sort((a,b)=>a-b)
  }
  const seen=new Set()
  const history=file.history.map(x=>{

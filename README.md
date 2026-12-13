@@ -1,4 +1,4 @@
-# PSYCHE · 2.0
+# PSYCHE · 2.1
 
 59 kérdőív, 1 443 tétel, 17 témakör. Keresés, vezetett utak, automatikus helyi mentés, újramérés, napló, PDF-nyomtatás és JSON-export.
 
@@ -42,3 +42,8 @@ Három 30 napos program naplóbejegyzésekkel. A havi összegzés helyi naptári
 A részeredmény 58 tesztben tartalmaz skálaértéket, amikor a megfelelő tételekre érkezett válasz. Az Imágó a már jelölt tételek intenzitását rendezi. Az előnézet csak tájékoztató jellegű. A végleges pontozás és az eredeti válaszazonosítók változatlanok. A mérési előzményekben két időpont azonos skálái vethetők össze. A kedvenceket a teljes mentés tartalmazza, korábbi mentésből hiányozhatnak.
 
 Futtatás kiadás előtt: node check.mjs, node partial-test.mjs, node backup-test.mjs, node bundle.mjs. A technikai ellenőrzés nem igazolja a fordítások érvényességét vagy a felhasználási engedélyeket.
+
+
+## 2.1
+
+Kitöltés közben üres és megválaszolt kérdés is megjelölhető. Az áttekintő számra, szövegre és csoportra szűrhető. A jelölések a piszkozat részei, a végleges eredménybe és a megosztható riportba nem kerülnek. A régebbi mentések változatlanul használhatók.

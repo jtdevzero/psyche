@@ -86,3 +86,11 @@ header .wrap{gap:12px}nav{gap:15px}.brand{letter-spacing:3px}
 @media print{.pairFields,.star,#browse{display:none}.axis{break-inside:avoid}}
 
 #liveScores{margin:8px 0;font-size:14px}#liveScores>div{background:#64978515;padding:12px;border-radius:12px;max-height:180px;overflow:auto}#liveScores .row{gap:4px;padding:4px 0}#liveScores a{color:var(--blue);text-decoration:underline}#liveScores summary{font-weight:600}
+
+.reviewrow,.reviewnotice{border:1px solid var(--line);border-radius:16px;padding:16px;margin:14px 0;overflow-wrap:anywhere}
+.reviewrow p{color:inherit}.reviewrow button,.markbar button,#reviewTabs button{padding:9px 13px;font-size:14px}
+.reviewrow b{max-width:100%;flex:1;min-width:130px;color:var(--blue)}
+.markbar{padding:6px 0;gap:8px}.markbar button[aria-pressed=true],.reviewrow button[aria-pressed=true]{background:#ffe5ac;color:#553b17}
+.jumpgrid button.marked{box-shadow:inset 0 -5px #d79125}
+#reviewTabs button[aria-pressed=true]{color:var(--surface);background:var(--blue)}#reviewTabs{gap:7px}
+@media print{.reviewnotice,.markbar{display:none}}
