@@ -619,5 +619,5 @@ function scoreTest(answers) {
   };
 }
 const keys=SECTIONS.flatMap(d=>d.items.map((i,j)=>d.id+'_'+j))
-makeTest({id:'kotodes',scale:LIKERT_LABELS.map((l,i)=>({l,v:i+1})),sections:SECTIONS.map(d=>({title:d.title,items:d.items.map(i=>({t:i.text,s:d.id}))})),score:R=>scoreTest(Object.fromEntries(R.items.map((i,j)=>[keys[j],i.raw]))),sum:s=>({h:s.style,d:{anx:['Szorongás',s.anxiety,0,100],avo:['Elkerülés',s.avoidance,0,100]}})})
+makeTest({id:'kotodes',scale:LIKERT_LABELS.map((l,i)=>({l,v:i+1})),sections:SECTIONS.map(d=>({title:d.title,items:d.items.map(i=>({t:i.text,s:d.id,reverse:i.r}))})),score:R=>scoreTest(Object.fromEntries(R.items.map((i,j)=>[keys[j],i.raw]))),sum:s=>({h:s.style,d:{anx:['Szorongás',s.anxiety,0,100],avo:['Elkerülés',s.avoidance,0,100]}})})
 }

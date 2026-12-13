@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import {tests} from './bank.mjs'
 import {readProfile,mergeProfile,seal,unpack} from './backup.mjs'
-const state={goals:[{id:"bf",time:5,done:true,due:"2026-12-30",text:"Cél"}],drafts:{},notes:[{id:null,time:1,text:'Minta'}],history:[]}
+const state={favorites:['bf'],goals:[{id:"bf",time:5,done:true,due:"2026-12-30",text:"Cél"}],drafts:{},notes:[{id:null,time:1,text:'Minta'}],history:[]}
 for(const [id,t] of Object.entries(tests)){
  state.drafts[id]={a:{1:0},pos:0,updated:1}
  for(let k=0;k<3;k++){
@@ -26,3 +26,6 @@ console.log('OK',restored.history.length,'mérés,',Object.keys(restored.drafts)
 
 assert.deepEqual(readProfile({...plain,goals:undefined}).goals,[])
 assert.throws(()=>readProfile({...plain,goals:[{text:'bad'}]}))
+
+assert.deepEqual(readProfile({...plain,favorites:undefined}).favorites,[])
+assert.throws(()=>readProfile({...plain,favorites:['unknown']}))

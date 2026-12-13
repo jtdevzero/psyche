@@ -34,14 +34,16 @@ export function readProfile(file){
   requireValid(record(x)&&moment(x.time)&&(x.id===null||typeof x.id==='string'&&Object.hasOwn(tests,x.id))&&typeof x.text==='string')
   return {time:x.time,id:x.id,text:x.text}
  })
+ const favorites=file.favorites??[]
+ requireValid(Array.isArray(favorites)&&favorites.every(k=>typeof k==='string'&&Object.hasOwn(tests,k)))
  const goals=file.goals??[]
  requireValid(Array.isArray(goals))
  for(const g of goals)requireValid(record(g)&&moment(g.time)&&typeof g.id==='string'&&Object.hasOwn(tests,g.id)&&typeof g.done==='boolean'&&typeof g.text==='string'&&g.text.length<=250&&typeof g.due==='string'&&/^(?:\d{4,}-\d\d-\d\d)?$/.test(g.due))
- return {drafts,history,notes,goals:goals.map(({time,id,text,due,done})=>({time,id,text,due,done}))}
+ return {favorites:[...new Set(favorites)],drafts,history,notes,goals:goals.map(({time,id,text,due,done})=>({time,id,text,due,done}))}
 }
 export function mergeProfile(current,incoming){
  const add=(a,b)=>{const seen=new Set(a.map(x=>x.time));return [...a,...b.filter(x=>!seen.has(x.time))].sort((a,b)=>b.time-a.time)}
- return {goals:add(current.goals||[],incoming.goals||[]),drafts:{...incoming.drafts,...current.drafts},history:add(current.history,incoming.history),notes:add(current.notes,incoming.notes)}
+ return {favorites:[...new Set([...(current.favorites||[]),...(incoming.favorites||[])])],goals:add(current.goals||[],incoming.goals||[]),drafts:{...incoming.drafts,...current.drafts},history:add(current.history,incoming.history),notes:add(current.notes,incoming.notes)}
 }
 const utf8=new TextEncoder()
 function encode(bytes){

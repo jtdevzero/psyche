@@ -1,4 +1,4 @@
-# PSYCHE · 1.5
+# PSYCHE · 2.0
 
 59 kérdőív, 1 443 tétel, 17 témakör. Keresés, vezetett utak, automatikus helyi mentés, újramérés, napló, PDF-nyomtatás és JSON-export.
 
@@ -36,3 +36,9 @@ A Profil Big Five nézetében a 12–60 pontos skálák azonos tartománya jelen
 Az automatikus léptetés kikapcsolható. Az utolsó válasz után külön gomb véglegesíti a mérést. A részeredmény 32 kérdőívnél a megválaszolt tételek összegét vagy átlagát és az elérhető végértékek tartományát mutatja. Más teszteknél a válaszgyakoriság és a tételes áttekintés érhető el. Ellenőrzés: node partial-test.mjs.
 
 Három 30 napos program naplóbejegyzésekkel. A havi összegzés helyi naptári hónapokkal dolgozik. Az új forrásjegyzetek a MAIA-2, GQ-6 és SWLS pontozási szabályait vizsgálják. A GQ-6 összeg mellett az átlag is megjelenik.
+
+## 2.0
+
+A részeredmény 58 tesztben tartalmaz skálaértéket, amikor a megfelelő tételekre érkezett válasz. Az Imágó a már jelölt tételek intenzitását rendezi. Az előnézet csak tájékoztató jellegű. A végleges pontozás és az eredeti válaszazonosítók változatlanok. A mérési előzményekben két időpont azonos skálái vethetők össze. A kedvenceket a teljes mentés tartalmazza, korábbi mentésből hiányozhatnak.
+
+Futtatás kiadás előtt: node check.mjs, node partial-test.mjs, node backup-test.mjs, node bundle.mjs. A technikai ellenőrzés nem igazolja a fordítások érvényességét vagy a felhasználási engedélyeket.

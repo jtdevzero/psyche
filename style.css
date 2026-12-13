@@ -70,3 +70,19 @@ header{border-bottom:1px solid var(--line)}.hero{background:radial-gradient(circ
 .option:disabled{opacity:1}.option{min-height:54px}.panel:has(.quiztools){border-top:5px solid #518b7f}
 @media(max-width:850px){.coursegrid{grid-template-columns:repeat(2,minmax(0,1fr))}.portals{grid-template-columns:1fr}.portals a{padding:18px}.quiztools{gap:6px}.quiztools a{padding:7px 10px}.quiztools label{font-size:13px}}
 @media print{body{background:white}#monthPick{display:block;color:black}}
+
+body{background:linear-gradient(145deg,#ecf4f1,#f7f6f1 42rem);--blue:#284e79}
+header .wrap{gap:12px}nav{gap:15px}.brand{letter-spacing:3px}
+.hero:not(.atlas){background:radial-gradient(circle at 76% 80%,#416761,transparent 36%),linear-gradient(125deg,#15283e,#203e49 74%,#224a50);padding:clamp(28px,5vw,62px)}
+.hero:not(.atlas) svg{width:50%;right:-1%}.hero .btn,#browse{border-radius:28px;padding:13px 22px}
+#browse{border:1px solid #ffffff50;background:transparent;color:#fff;margin:8px 0 0 8px}#browse:hover{background:#ffffff17}
+.tile{position:relative;display:grid;min-width:0}.tile .card{padding-top:26px}.tile .tag{padding-right:36px;min-height:26px}
+.star{border:0;font-size:23px;border-radius:50%;padding:0;width:38px;height:38px;color:var(--muted);background:transparent}
+.tile .star{position:absolute;top:14px;right:13px}.star[aria-pressed=true]{color:#a75c04;background:#fcf1d8}.dark .star[aria-pressed=true]{color:#ffdc95;background:#58402a}
+#statusBar button{border-radius:30px;font-weight:500;font-size:14px}#statusBar button[aria-pressed=true]{color:var(--surface);background:var(--blue)}#statusBar small{color:inherit;margin-left:4px}
+#shelf{scroll-margin:20px;margin-top:48px}.continue{margin:24px 0}.continue .card .row{margin-top:16px}
+.pairFields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.pairFields label:first-child{grid-column:1/-1}.pairFields select{width:100%;margin-top:6px}#differences progress:first-of-type{accent-color:#658c81}#differences .axis{break-inside:avoid}
+@media(max-width:730px){.hero:not(.atlas) svg{width:115%;right:-42%}#browse{margin-left:0}.pairFields{grid-template-columns:1fr}#statusBar{gap:6px}#statusBar button{padding:9px 11px}.tile .tag{padding-right:30px}}
+@media print{.pairFields,.star,#browse{display:none}.axis{break-inside:avoid}}
+
+#liveScores{margin:8px 0;font-size:14px}#liveScores>div{background:#64978515;padding:12px;border-radius:12px;max-height:180px;overflow:auto}#liveScores .row{gap:4px;padding:4px 0}#liveScores a{color:var(--blue);text-decoration:underline}#liveScores summary{font-weight:600}
