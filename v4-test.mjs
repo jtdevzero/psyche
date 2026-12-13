@@ -104,3 +104,34 @@ for(const [id,cuts] of Object.entries({maia2:[0,1,2,3,4,5],sisses:[1,1.6,2.2,2.8
 }
 assert.equal(bandsChecked,63)
 console.log('OK: 63 sáv, kötődési terv és visszatöltés')
+import {patterns50,pairRead50,pairData50,pairInsights50} from './studio.mjs'
+const patternsEmpty=patterns50([])
+assert.equal(patternsEmpty.all.length,25)
+assert.equal(patternsEmpty.locked.length,25)
+const seen50=new Set()
+for(let j=0;j<20;j++){
+ const data=Object.values(tests).map((t,index)=>{
+  const pick=j===0?0:j===1?-1:((index*17+j*7)%13<6?0:-1)
+  return {id:t.id,...t.evaluate(Object.fromEntries(t.items.map(i=>[i.n,t.options(i).at(pick).v])))}
+ })
+ const check=patterns50(data)
+ assert.equal(check.locked.length,0)
+ for(const rule of check.all)for(const signal of rule.sig)assert.doesNotThrow(()=>signal.fn(),rule.id)
+ for(const f of check.fired){
+  seen50.add(f.r.id)
+  assert.ok(new Set(f.hits.map(s=>s.test)).size>=f.r.min)
+ }
+ for(const row of data)assert.equal(patterns50([row]).fired.length,0)
+ const pair=pairRead50({format:'psyche-pair-1',data:pairData50(data)})
+ assert.equal(Object.keys(pair).length,12)
+ assert.ok(Array.isArray(pairInsights50(pair,pair,String)))
+}
+const specific50={pvq:{SD:.5,CO:-.5},ft:{U:1,Q:5,R:2,O:2},kolbe:{qs:7},love:{A:4,B:9},gott:{turn:3},swls:{total:26},lotr:{total:19},gq6:{total:39},brs:{total:4.5},bpns:{RS:4}}
+const sample50=Object.entries(specific50).map(([id,values])=>({id,d:Object.fromEntries(Object.entries(values).map(([k,v])=>[k,[k,v]]))}))
+for(const f of patterns50(sample50).fired)seen50.add(f.r.id)
+assert.equal(seen50.size,25)
+assert.throws(()=>pairRead50({format:'psyche-pair-1',data:{bf:{N:999}}}))
+const studio={books:['atomszokasok'],steps:['onbizalom-6-0'],ladder:[{text:'Egy lépés',level:2,done:false}],focus:[{text:'Most',done:false}]}
+assert.deepEqual((await unpack(await seal({...profile,studio},pass),pass)).studio,studio)
+assert.deepEqual(mergeProfile({...profile,studio},{...profile,studio}).studio,studio)
+console.log('OK: 25 szabály, ebből jelzett: '+seen50.size+', 12 páros teszt, műhelymentés')

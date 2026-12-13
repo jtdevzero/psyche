@@ -4,6 +4,23 @@ import {ensureTest} from './loader.mjs'
 function requireValid(value){if(!value)throw Error('Érvénytelen PSYCHE-mentés')}
 function record(x){return !!x&&typeof x==='object'&&!Array.isArray(x)}
 function moment(t){return Number.isSafeInteger(t)&&t>0&&t<=8640000000000000}
+function studioState50(s){
+ requireValid(record(s)&&['books','steps','ladder','focus'].every(k=>Array.isArray(s[k])))
+ for(const k of ['books','steps'])requireValid(s[k].every(x=>typeof x==='string'&&x.length<=160))
+ for(const k of ['ladder','focus'])requireValid(s[k].every(x=>record(x)&&typeof x.text==='string'&&x.text.length<=600&&typeof x.done==='boolean'&&(k!=='ladder'||Number.isInteger(x.level)&&x.level>=1&&x.level<=10)))
+ requireValid(s.focus.filter(x=>!x.done).length<=3)
+ return {books:[...new Set(s.books)],steps:[...new Set(s.steps)],ladder:s.ladder.map(({text,level,done})=>({text,level,done})),focus:s.focus.map(({text,done})=>({text,done}))}
+}
+function mergeStudio50(a,b){
+ const res={}
+ for(const k of ['books','steps'])res[k]=[...new Set([...(a?.[k]||[]),...(b?.[k]||[])])]
+ for(const k of ['ladder','focus']){
+  res[k]=[...(a?.[k]||[])]
+  for(const entry of b?.[k]||[])if(!res[k].some(x=>x.text===entry.text&&x.done===entry.done&&x.level===entry.level))res[k].push(entry)
+ }
+ requireValid(res.focus.filter(x=>!x.done).length<=3)
+ return res
+}
 export function readProfile(file){
  requireValid(record(file)&&file.version===1&&record(file.drafts)&&Array.isArray(file.history)&&Array.isArray(file.notes))
  const drafts={}
@@ -75,11 +92,11 @@ export function readProfile(file){
    log[key]={time:x.time,text:x.text,values:x.values}
   }
  }
- return {...(file.log?{log}:{}),favorites:[...new Set(favorites)],drafts,history,notes,goals:goals.map(({time,id,text,due,done})=>({time,id,text,due,done}))}
+ return {...(file.studio?{studio:studioState50(file.studio)}:{}),...(file.log?{log}:{}),favorites:[...new Set(favorites)],drafts,history,notes,goals:goals.map(({time,id,text,due,done})=>({time,id,text,due,done}))}
 }
 export function mergeProfile(current,incoming){
  const add=(a,b)=>{const seen=new Set(a.map(x=>x.time));return [...a,...b.filter(x=>!seen.has(x.time))].sort((a,b)=>b.time-a.time)}
- return {...(incoming.log||current.log?{log:{...incoming.log,...current.log}}:{}),favorites:[...new Set([...(current.favorites||[]),...(incoming.favorites||[])])],goals:add(current.goals||[],incoming.goals||[]),drafts:{...incoming.drafts,...current.drafts},history:add(current.history,incoming.history),notes:add(current.notes,incoming.notes)}
+ return {...(current.studio||incoming.studio?{studio:mergeStudio50(current.studio,incoming.studio)}:{}),...(incoming.log||current.log?{log:{...incoming.log,...current.log}}:{}),favorites:[...new Set([...(current.favorites||[]),...(incoming.favorites||[])])],goals:add(current.goals||[],incoming.goals||[]),drafts:{...incoming.drafts,...current.drafts},history:add(current.history,incoming.history),notes:add(current.notes,incoming.notes)}
 }
 const utf8=new TextEncoder()
 function encode(bytes){

@@ -1,4 +1,8 @@
-# PSYCHE · 4.4
+# PSYCHE · 5.0
+
+A Profilom nézetből elérhető a #patterns (25 tesztközi szabály a legfrissebb mentett eredmények alapján). A #books 184 forrást tartalmaz, a #paths nyolc útvonalat. A #training alatt tíz gyakorlat és bátorságlétra található, a #focus legfeljebb három aktív vállalást követ. Ezeket a profilmentés tartalmazza. Összefésülés előtt legfeljebb három közös aktív vállalás maradjon.
+
+A #partners nézet 12 tesztből enged választani. Az új psyche-pair-1 fájl csak a kijelölt skálák azonosítóit és értékeit viszi át, titkosítás nélkül. A partner adatai nem kerülnek a profilba. A fájl megosztása külön felhasználói döntés. Az eredeti tartalom forrása a jtdevzero/onismeret b17f154 változatának oni-rules.js, konyvtar-data.js, par.html és edzes.html fájlja. A besorolások önreflexiós segédletek, a külső hivatkozások elérhetősége változhat.
 
 A részpontok mellett a számításba belépő válaszok és a pontértékek is elérhetők. Az Imágó kérdőív eredményének mentésekor külön választható a három szöveges rangsor megtartása a teljes mentésben. A régi összegzésekből nem állíthatók vissza a hiányzó rangsorok.
 
