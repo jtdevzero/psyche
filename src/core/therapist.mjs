@@ -1,0 +1,147 @@
+// Terapeutamód: adatmodell, titkosítás és külön tároló (docs/MASTER-PROMPT.md, 10/B pont).
+// A tároló kizárólag a lezárt (AES-GCM) tárolót tartalmazza, titkosítatlan ügyféladat soha nem kerül a lemezre.
+// Nincs hálózat, nincs szinkron. A saját profil tárolójától (psyche-v1 / psyche-v4-N) teljesen független.
+export const TH_FORMAT='psyche-th-vault-v1'
+export const TH_CLIENT_FORMAT='psyche-th-client-v1'
+export const TH_DB='psyche-therapist-v1'
+export const TH_MIN_PASSWORD=12
+export const TH_IDLE_DEFAULT=5
+const thUtf8=new TextEncoder()
+const thB64=bytes=>{let s='';for(let i=0;i<bytes.length;i+=8192)s+=String.fromCharCode(...bytes.subarray(i,i+8192));return btoa(s)}
+const thUnB64=s=>Uint8Array.from(atob(s),x=>x.charCodeAt(0))
+const thFail=msg=>{throw new Error(msg)}
+
+async function thDerive(password,salt){
+ const key=await crypto.subtle.importKey('raw',thUtf8.encode(password),'PBKDF2',false,['deriveKey'])
+ return crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:600000,hash:'SHA-256'},key,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])
+}
+async function thSealJson(kind,format,data,password){
+ if(typeof password!=='string'||password.length<TH_MIN_PASSWORD)thFail('A terapeutamód jelszava legalább '+TH_MIN_PASSWORD+' karakter.')
+ const salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12))
+ const bytes=await crypto.subtle.encrypt({name:'AES-GCM',iv},await thDerive(password,salt),thUtf8.encode(JSON.stringify({kind,data})))
+ return {format,salt:thB64(salt),iv:thB64(iv),payload:thB64(new Uint8Array(bytes))}
+}
+async function thOpenJson(kind,format,file,password){
+ if(file?.format!==format)thFail('Ez nem terapeutamódos fájl.')
+ const salt=thUnB64(file.salt),iv=thUnB64(file.iv)
+ if(salt.length!==16||iv.length!==12)thFail('A fájl sérült.')
+ let bytes
+ try{bytes=await crypto.subtle.decrypt({name:'AES-GCM',iv},await thDerive(password,salt),thUnB64(file.payload))}
+ catch{thFail('Hibás jelszó vagy sérült fájl.')}
+ const body=JSON.parse(new TextDecoder().decode(bytes))
+ if(body.kind!==kind)thFail('A fájl típusa nem megfelelő.')
+ return body.data
+}
+
+export const thEmpty=()=>({version:1,settings:{idleMin:TH_IDLE_DEFAULT,consent:false},clients:{}})
+export const thSealVault=(vault,password)=>thSealJson('vault',TH_FORMAT,vault,password)
+export async function thOpenVault(file,password){
+ const v=await thOpenJson('vault',TH_FORMAT,file,password)
+ if(!v||typeof v!=='object'||typeof v.clients!=='object')thFail('A tároló sérült.')
+ v.settings={idleMin:TH_IDLE_DEFAULT,consent:false,...(v.settings||{})}
+ return v
+}
+
+// Ügyfélazonosító: csak kód és álnév. Teljes név, e-mail, telefon, születési dátum nem tárolható.
+const codeRe=/^[A-Za-z0-9][A-Za-z0-9-]{0,15}$/
+export const thValidCode=c=>typeof c==='string'&&codeRe.test(c)
+export function thCheckAlias(alias){
+ const a=String(alias??'').trim()
+ if(a.length>30)thFail('Az álnév legfeljebb 30 karakter.')
+ if(/@|https?:|www\./i.test(a))thFail('Az álnév nem lehet e-mail-cím vagy hivatkozás.')
+ if((a.match(/\d/g)||[]).length>=5)thFail('Az álnév nem tartalmazhat telefonszámot vagy dátumot.')
+ return a
+}
+const thId=()=>'c'+Date.now().toString(36)+Array.from(crypto.getRandomValues(new Uint8Array(4)),b=>b.toString(16).padStart(2,'0')).join('')
+export function thAddClient(vault,{code,alias=''}){
+ if(!thValidCode(code))thFail('A kód 1–16 karakter lehet: betű, szám, kötőjel (pl. K-014).')
+ const clean=thCheckAlias(alias)
+ if(Object.values(vault.clients).some(c=>c.code.toLowerCase()===code.toLowerCase()))thFail('Ez a kód már létezik.')
+ const id=thId()
+ vault.clients[id]={id,code,alias:clean,created:Date.now(),sessions:[],assigned:[],results:[]}
+ return id
+}
+const thClient=(vault,id)=>vault.clients[id]||thFail('Ismeretlen ügyfél.')
+const thTag=t=>String(t).trim().slice(0,30)
+export function thAddSession(vault,cid,{date,minutes,tags=[],intensity,note='',next=''}){
+ const c=thClient(vault,cid)
+ if(!/^\d{4}-\d{2}-\d{2}$/.test(date||''))thFail('Az ülés dátuma ÉÉÉÉ-HH-NN.')
+ const m=Number(minutes),i=intensity===''||intensity==null?null:Number(intensity)
+ if(!Number.isFinite(m)||m<1||m>600)thFail('Az időtartam 1–600 perc.')
+ if(i!==null&&!(Number.isInteger(i)&&i>=0&&i<=10))thFail('Az intenzitás 0–10 egész.')
+ const s={id:'s'+Date.now().toString(36)+c.sessions.length,time:Date.now(),date,minutes:m,tags:tags.map(thTag).filter(Boolean).slice(0,8),intensity:i,note:String(note).slice(0,5000),next:String(next).slice(0,1000)}
+ c.sessions.unshift(s)
+ c.sessions.sort((a,b)=>b.date.localeCompare(a.date)||b.time-a.time)
+ return s.id
+}
+export function thAssign(vault,cid,test){
+ const c=thClient(vault,cid)
+ if(!c.assigned.includes(test))c.assigned.push(test)
+}
+export function thUnassign(vault,cid,test){const c=thClient(vault,cid);c.assigned=c.assigned.filter(x=>x!==test)}
+// Kitöltött kérdőív eredménye: csak a pontszámok és a sávok, a tételes válaszok nem maradnak meg.
+export function thRecordResult(vault,cid,test,{d,h,crisis=[]}){
+ const c=thClient(vault,cid)
+ const r={id:'r'+Date.now().toString(36)+c.results.length,time:Date.now(),test,d:JSON.parse(JSON.stringify(d||{})),h:h||'',crisis:[...new Set(crisis)]}
+ c.results.unshift(r)
+ return r.id
+}
+// Végleges törlés: az ügyfél minden adata kikerül a tárolóból. Az újrazárás (új só, új IV) felülírja a régi lezárt adatot.
+export function thDeleteClient(vault,cid){
+ thClient(vault,cid)
+ delete vault.clients[cid]
+}
+export const thSortedClients=vault=>Object.values(vault.clients).sort((a,b)=>a.code.localeCompare(b.code,'hu'))
+// Idősor: ugyanazon kérdőív ismételt kitöltései időrendben, az első mérőszám változásával.
+export function thSeries(client,test){
+ const rows=client.results.filter(r=>r.test===test).sort((a,b)=>a.time-b.time)
+ return rows.map((r,i)=>{
+  const keys=Object.keys(r.d),first=keys[0],val=first?r.d[first][1]:null,prev=i&&first&&rows[i-1].d[first]?rows[i-1].d[first][1]:null
+  return {id:r.id,time:r.time,label:first?r.d[first][0]:'',value:val,change:prev==null||val==null?null:Math.round((val-prev)*100)/100}
+ })
+}
+
+// Ügyfélenkénti export és import. Az exportfájl jelszóval védett, az importnál ütköző kód nem írható felül.
+export const thExportClient=(vault,cid,password)=>thSealJson('client',TH_CLIENT_FORMAT,thClient(vault,cid),password)
+export async function thImportClient(vault,file,password){
+ const c=await thOpenJson('client',TH_CLIENT_FORMAT,file,password)
+ if(!thValidCode(c?.code)||!Array.isArray(c.sessions)||!Array.isArray(c.results)||!Array.isArray(c.assigned))thFail('Az ügyfélfájl hibás.')
+ thCheckAlias(c.alias)
+ if(Object.values(vault.clients).some(x=>x.code.toLowerCase()===c.code.toLowerCase()))thFail('Ilyen kódú ügyfél már van a tárolóban.')
+ const id=thId()
+ vault.clients[id]={id,code:c.code,alias:c.alias||'',created:c.created||Date.now(),sessions:c.sessions,assigned:c.assigned,results:c.results}
+ return id
+}
+
+// Inaktivitási zárolás. A hívó köti be az eseményeket (touch), a lejáratkor onLock fut.
+export function thIdleLock(minutes,onLock,{setTimer=setTimeout,clearTimer=clearTimeout}={}){
+ let timer=null
+ const ms=Math.max(1,Number(minutes)||TH_IDLE_DEFAULT)*60000
+ const touch=()=>{if(timer)clearTimer(timer);timer=setTimer(()=>{timer=null;onLock()},ms)}
+ const stop=()=>{if(timer)clearTimer(timer);timer=null}
+ touch()
+ return {touch,stop,ms}
+}
+
+// Külön IndexedDB-adatbázis, amely csak a lezárt tárolót őrzi. Az `idb` paraméter tesztben cserélhető.
+export function thOpenStore(idb=globalThis.indexedDB){
+ const open=()=>new Promise((ok,no)=>{
+  const req=idb.open(TH_DB,1)
+  req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('vault'))req.result.createObjectStore('vault')}
+  req.onsuccess=()=>ok(req.result);req.onerror=()=>no(req.error)
+ })
+ const run=async(mode,fn)=>{
+  const db=await open()
+  try{
+   return await new Promise((ok,no)=>{
+    const tx=db.transaction('vault',mode),store=tx.objectStore('vault'),req=fn(store)
+    tx.oncomplete=()=>ok(req?.result);tx.onerror=()=>no(tx.error);tx.onabort=()=>no(tx.error)
+   })
+  }finally{db.close()}
+ }
+ return {
+  load:()=>run('readonly',s=>s.get('sealed')),
+  save:sealed=>run('readwrite',s=>s.put(sealed,'sealed')),
+  wipe:()=>run('readwrite',s=>s.delete('sealed'))
+ }
+}

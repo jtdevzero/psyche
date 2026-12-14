@@ -2,6 +2,15 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.6 – Terapeutamód (2026-12-14)
+
+- **Új:** `src/core/therapist.mjs` (adatmodell, AES-GCM + PBKDF2 titkosítás, inaktivitási zárolás, külön IndexedDB: `psyche-therapist-v1`) és `src/features/therapist.mjs` (nézetek). Belépés: Beállítások → Terapeutamód.
+- **Adatvédelem:** a tároló csak lezárt adatot tartalmaz; jelszó nélkül (legalább 12 karakter) nem kapcsolható be; a jelszó nem állítható vissza; kód és álnév van, teljes név, e-mail, telefon és dátum nem fogadható el álnévként; alapból 5 perc után zár és elsötétül; ügyfélenkénti titkosított export, import és végleges törlés a kód beírásával; nincs hálózat.
+- **Funkciók:** ügyféllista, ülésnapló (dátum, időtartam, címkék, intenzitás, jegyzet, következő lépés), kérdőív kitöltése az eszközön (csak a pontszám marad meg), ismételt kitöltések változása, krízisblokk a terapeutának szóló szöveggel, ügyfélnek (jegyzet nélkül) és terapeutának (jegyzettel) szóló nyomtatási nézet.
+- **Tesztek:** `tests/therapist-test.mjs`, `tests/browser-therapist-test.mjs`; a bundle-teszt a terapeutamód indulását is ellenőrzi.
+- **Nincs kész:** a titkosított kiosztó- és visszaküldő fájl (az ügyfél saját eszközén kitöltve), valódi PDF-generálás, a YSQ kiegészítő mutató. Szakmai és jogi lektorálás nem történt.
+- **Mentés:** a saját profil mentésformátuma és tárolója nem változott; a régi mentések terapeutamód nélkül is betölthetők (teszt).
+
 ## 10.5 – Érzelmi gátoltság (2026-12-14)
 
 - **Tartalom:** `ysq.ei` fejezet, A-szint, 15/15 szakasz, 3 fiktív eset, 4 gyakorlat. Szószám és közös szöveg: `AUDIT-CONTENT.md`. Lektorálás nem történt.
