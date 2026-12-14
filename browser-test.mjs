@@ -205,7 +205,7 @@ try{
   }
   assert.equal(replies.size,3)
  }
- await view('chapter9/ysq/is','.reader9')
+ await view('chapter9/ysq/et','.reader9')
  assert.equal(await page.locator('.reader9 summary').count(),15)
  await page.waitForSelector('.reader9 details:first-child small:nth-of-type(2)')
  await page.click('[data-depth10="0"]')

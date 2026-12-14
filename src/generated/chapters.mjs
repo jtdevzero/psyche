@@ -1,5 +1,5 @@
 // GENERÁLT FÁJL – ne szerkeszd. Forrás: content/scales/**/*.md. Generálja: node tools/build-index.mjs
-export const chapterVersion="178c64123ba2"
+export const chapterVersion="4eddea7402de"
 export const chapters={
  "ysq.ab": {
   "id": "ysq.ab",
@@ -560,6 +560,703 @@ export const chapters={
      }
     ],
     "words": 161
+   }
+  ]
+ },
+ "ysq.as": {
+  "id": "ysq.as",
+  "title": "Elismerés keresése",
+  "instrument": "ysq",
+  "tier": "A",
+  "status": "mintafejezet",
+  "review": "nincs",
+  "updated": "2026-12-14",
+  "sources": [
+   "schema",
+   "origins81",
+   "gerber2018",
+   "mccarthy2020",
+   "peng2026"
+  ],
+  "related": [
+   "ysq.ds",
+   "ysq.si",
+   "ysq.us",
+   "ysq.sb"
+  ],
+  "sections": [
+   {
+    "h": "Röviden",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Egy megbeszélésen elmondasz valamit, és közben végig a többiek arcát figyeled. Ha valaki bólint, jó érzés önt el. Ha csend marad, hazáig azon rágódsz, mi lehetett rossz. A véleményed lényege talán még jó is volt, de a hangulatodat a visszhang döntötte el.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Az elismerés keresése séma azt jelenti, hogy az önértékelésed nagyban attól függ, mások mit gondolnak rólad: megbecsülnek, észrevesznek, megdicsérnek, elfogadnak-e. Ilyenkor a saját értékeid, vágyaid és ízlésed kevésbé számítanak, mint a külső visszajelzés. A hangsúly lehet a megjelenésen, a teljesítményen, a státuszon vagy a társas elfogadottságon.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "A pontszám azt mutatja, mennyire válik a külső helyeslés a belső nyugalom feltételévé. Nem azt méri, hogy szeretsz-e jól teljesíteni vagy jól kinézni; ezek természetes törekvések. A séma ott kezdődik, ahol a tapsra szükséged van ahhoz, hogy értékesnek érezd magad."
+     },
+     {
+      "k": "p",
+      "t": "A külső visszajelzés időleges: ami ma tapsot kap, holnap közömbös lehet. Ezért a mások véleményére épített önkép ingatag, és állandó figyelmet, ellenőrzést kér.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Mikor döntöttél utoljára úgy, hogy közben nem azt kérdezted, mit szólnak majd mások?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 164
+   },
+   {
+    "h": "Mit mér a skála, és mit nem",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A skála tételei azt kérdezik, mennyire fontos számodra mások elismerése, mennyire alakítod a viselkedésedet a megítélésük szerint, és mennyire érzed úgy, hogy az értéked a külső jelzésektől (pénz, cím, megjelenés, népszerűség) függ. Az eredmény a hatfokú válaszok átlaga. Az alapot Young sématerápiás modellje adja; a magyar szöveg helyi fordítás, hitelesített validációt nem találtam hozzá."
+     },
+     {
+      "k": "p",
+      "t": "Nem azt méri, hogy hiú vagy-e, és nem is személyiségzavar-jelző. Aki szereti a visszajelzést, még nem él ebben a sémában: a kérdés az, hogy elviseled-e, ha elmarad. A skála nem különíti el, hogy az elismerést a bizonytalanság, a kultúra vagy a szakmád (színész, eladó, vezető) hajtja. Kényszeres közösségimédia-használatot, társas szorongást vagy narcizmust sem mér, bár ezekkel kapcsolódhat."
+     },
+     {
+      "k": "p",
+      "t": "A skála nem választja szét a státusz-, a megjelenés- és a teljesítményalapú elismerést. Két ember azonos átlaggal is más területen érzi a nyomást: az egyiknek a külső, a másiknak a szakmai megbecsülés számít. Ezért az eredmény mellett érdemes megnézned, melyik tételeknél jelöltél magas értéket."
+     }
+    ],
+    "words": 155
+   },
+   {
+    "h": "Hogyan működik",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A minta lényege egy belső mérleg. Ha a környezet visszajelzése pozitív, a mérleg feljebb megy, és megkönnyebbülsz. Ha elmarad vagy negatív, a mérleg lejjebb csúszik, és szorongás, szégyen vagy bizonytalanság követi. A saját belső mérce, amely független a visszhangtól, gyenge vagy hiányzik."
+     },
+     {
+      "k": "p",
+      "t": "Valaki feltölt egy képet, és a következő órában ötvenszer ránéz, hány szívet kapott. Ha a szám nagy, jókedvű lesz; ha kicsi, elrejti, és napokig a testével elégedetlen. A kép ugyanaz maradt, csak a mérleg billent.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Egy 2018-as metaanalízis, amely a társas összehasonlítás hatvan év kutatásait foglalta össze, azt találta, hogy az emberek, ha két lehetőség közül választhatnak, ha nincs fenyegetés, erősen inkább felfelé hasonlítanak, vagyis nálunk jobb helyzetűekhez. A hatásokat illetően a kontraszt volt a domináns válasz: a felfelé való összehasonlítás átlagosan lehúzta az önértékelést, különösen képességek és hangulat esetében (hatásbecslések kb. −0,65 és −0,83 között). A szerzők maguk is felvetik a kérdést, miért választ az ember felfelé, ha a leggyakoribb eredmény az önértékelés csökkenése.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Ez összefügghet az elismeréskereséssel: aki mások szemén át méri magát, folyamatosan összehasonlít, és ha gyakrabban néz fel, mint oldalra vagy lefelé, a mérlege többször billen rossz irányba. A kutatás ugyanakkor csoportszintű; egyéni szinten az irány eltérhet.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "A minta nem mindig látványos. Sokan csendes, szorgalmas emberként élik meg: nem keresik a reflektort, de rosszul viselik, ha nem kapnak visszajelzést, és a hallgatást elutasításként értelmezik. Az elismeréskeresés ezért nem egyenlő a hangoskodással."
+     }
+    ],
+    "words": 227
+   },
+   {
+    "h": "Honnan alakulhat ki",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A kérdőív nem mutatja meg, hogy nálad honnan ered a minta. Az alábbi útvonalak közül több is szerepelhet, de egyik sem biztos."
+     },
+     {
+      "k": "p",
+      "t": "Az elmélet szerint a séma olyan környezetben erősödhet, ahol a szeretet vagy a figyelem feltételekhez volt kötve: a gyereket a teljesítményéért, a jó viselkedéséért vagy a megjelenéséért dicsérték, a „csak úgy” szeretet pedig kevésbé volt tapasztalható. Más útvonalon a család a státuszt, a tekintélyt, a „mit szólnak a szomszédok” szempontját emelte kiemelt értékké. Egy harmadik lehetőség a kortárs környezet: ahol az elfogadottság az iskolai vagy baráti közegben a dolgok mércéje volt, ott a visszajelzésre való ráállás is megerősödhetett. A kisebbségi vagy bizonytalan helyzet, amelyben az elfogadás tétje magas, szintén szerepelhet.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "A szociális szorongás kutatásában a negatív megítéléstől való félelem központi kognitív elem. Egy 2026-os metaanalízis 143 vizsgálat 146 független mintáját (N = 80 285) összegezve közepes pozitív összefüggést talált a negatív megítéléstől való félelem és a szociális szorongás között (r = 0,53; 95%-os CI: 0,50–0,55). A kapcsolat nyugati mintákban erősebb volt (r = 0,59), mint keletiekben (r = 0,52). A heterogenitás nagy volt (I² = 88,6%).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Az elismeréskeresés és a szociális szorongás nem azonos, de átfedhetnek: mindkettő a mások véleményére hangolt figyelemből táplálkozik. A korrelációs adat nem mutatja az irányt.",
+      "layer": "magyarázat"
+     }
+    ],
+    "words": 197
+   },
+   {
+    "h": "Kielégítetlen szükségletek és belső konfliktus",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A séma mögött a feltétel nélküli elfogadás szükséglete áll: az a tapasztalat, hogy értékes vagy akkor is, ha nem vagy kiemelkedő, nem teljesítettél, és nem kapsz tapsot."
+     },
+     {
+      "k": "p",
+      "t": "**Feltétel nélküli értékesség.** Átéled, hogy a puszta létezésed is elég a kapcsolathoz."
+     },
+     {
+      "k": "p",
+      "t": "**Saját ízlés és értékrend.** Megismered, mi tetszik neked akkor is, ha mások nem osztják."
+     },
+     {
+      "k": "p",
+      "t": "**Valódi kapcsolódás.** A figyelem és a szeretet nem tér el a szerepedtől: engedheted, hogy a másik lássa a hibáidat."
+     },
+     {
+      "k": "p",
+      "t": "A belső konfliktus abban áll, hogy a megerősítés rövid ideig tölt, utána ismét éhes vagy. Közben a kapcsolatokban az a félelem él, hogy ha lekerül a maszk, nem marad semmi, amiért szeretnének."
+     }
+    ],
+    "words": 104
+   },
+   {
+    "h": "Hogyan néz ki a hajsza a testben",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az állandó figyelés mások reakcióira fáradtságot okoz. A test gyakran feszült: összehúzott váll, gyors légzés, remegő kéz egy bemutató előtt, tekintet-kerülés, ha valaki kritikát mond. Napok múlva is visszajátszhatod a beszélgetést, és az éjszakai agyalás rontja az alvást."
+     },
+     {
+      "k": "p",
+      "t": "Ha a feszültség erős, tartós vagy pánikszerű, mindenképp érdemes orvosi, pszichológiai kivizsgálás is."
+     }
+    ],
+    "words": 51
+   },
+   {
+    "h": "Tipikus automatikus gondolatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az elismeréskeresés mondatai általában a kívülről nézett énre vonatkoznak."
+     },
+     {
+      "k": "ul",
+      "items": [
+       "„Mit gondolnak most rólam?”",
+       "„Ha ezt nem csinálom meg tökéletesen, nem fognak tisztelni.”",
+       "„Jól nézek ki? Elég jó vagyok ehhez a társasághoz?”",
+       "„Ha nem lájkolják, akkor nem volt jó.”",
+       "„Biztos láttak valami hibát, amit én nem.”",
+       "„Az én véleményem nem fontos, hacsak nem tetszik nekik.”",
+       "„Kell valami, amivel kitűnök.”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "A „mit gondolnak rólam?” különösen jellemző: a figyelem a saját élmény helyett folyamatosan a külső nézőpontot követi, ezért a pillanat öröme is elvész."
+     }
+    ],
+    "words": 81
+   },
+   {
+    "h": "Aktiváló helyzetek és fenntartó körök",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Leginkább társas helyzetekben kapcsol be: bemutatkozás, értékelés, előadás, új közösség, közösségi média, ünnepi összejövetel. Erősödik, ha nagy a státuszkülönbség, ha rangsor van, vagy ha éppen kritikát kaptál."
+     },
+     {
+      "k": "p",
+      "t": "Három tipikus válaszmód.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "**Behódolás.** Úgy alakítod magad, ahogy a környezet kedvelné: a véleményed, az öltözeted, a szókincsed folyamatosan igazodik. Kívülről sikeres, belül üres lehet."
+     },
+     {
+      "k": "p",
+      "t": "**Elkerülés.** Kerülöd azokat a helyzeteket, ahol megmérettetsz: nem jelentkezel, nem mutatod meg a munkádat, nem kérsz visszajelzést, mert a kudarc elviselhetetlen."
+     },
+     {
+      "k": "p",
+      "t": "**Túlkompenzálás.** Mindent megteszel a feltűnésért: hangosabb vagy, többet dicsekszel, drága jelképeket szerzel. Ez a másik póluson is a külső visszajelzésre épül, nem a belső biztonságra."
+     },
+     {
+      "k": "p",
+      "t": "A fenntartó kör: a megerősítés ideiglenes megnyugvást ad, ami megerősíti, hogy a külső visszajelzés a megoldás. Közben a belső mérce nem épül, ezért a következő megmérettetés újra szorongást hoz."
+     },
+     {
+      "k": "p",
+      "t": "Egy 2020-as szisztematikus áttekintés és metaanalízis klinikai mintákban a társas összehasonlítás értékelése és a depresszió között −0,53, a szorongással pedig −0,39 súlyozott korrelációt talált (az 54 áttekintett vizsgálatból 14 került a metaanalízisbe). Vagyis akik rosszabbul ítélik meg a helyzetüket másokhoz képest, jellemzően több depressziós és szorongásos tünetet mutatnak. A szerzők szerint a klinikai mintákban végzett vizsgálatok száma kevés, és a depresszió és a szorongás eltérő összehasonlítási mintázatáról nincs elég összevető kutatás.",
+      "layer": "kutatás"
+     }
+    ],
+    "words": 197
+   },
+   {
+    "h": "Életterületek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Párkapcsolat.** A társ visszajelzése szinte az egyetlen mérce lehet: dicséret nélkül bizonytalanság, kritika után összeomlás. A másik nyomást érezhet, hogy folyamatosan megerősítsen."
+     },
+     {
+      "k": "p",
+      "t": "**Család.** A szülők vagy a rokonok véleménye felnőttként is meghatározó lehet, és a döntéseidnél a „mit szólnak” előtérbe kerül."
+     },
+     {
+      "k": "p",
+      "t": "**Munka.** Hajtasz az elismerésre, a titulusra, a kiemelésre; a csendes, jól végzett munka kevésbé elégít ki. A kudarc kritikája aránytalanul fáj."
+     },
+     {
+      "k": "p",
+      "t": "**Barátság.** Sok barátod lehet, de kevés olyan, akinek az igazi arcodat mutatod. A közösségben a kedvelt szerepbe zárkózol."
+     },
+     {
+      "k": "p",
+      "t": "**Megjelenés és test.** Az öltözet, az edzés, a plasztikai döntések mögött a külső elfogadás igénye állhat. Ez nem baj önmagában, de az elégedettség ritkán tartós."
+     },
+     {
+      "k": "p",
+      "t": "**Online tér.** A közösségi média azonnali, számszerű visszajelzést ad, ezért különösen alkalmas az elismeréskeresés fenntartására."
+     }
+    ],
+    "words": 120
+   },
+   {
+    "h": "Erősségek és vakfoltok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "*Erősségek.* Az elismerés iránti érzékenység gyakran jár együtt szociális tehetséggel: érzed, mi hat másokra, jól kommunikálsz, motivált vagy, megbízható. Sok vezető és előadó éppen ezért sikeres."
+     },
+     {
+      "k": "p",
+      "t": "*Vakfoltok.* A leggyakoribb, hogy az eredményeid nem hoznak megnyugvást, mert a következő cél mindig újabb tapsot kér. Egy másik, hogy elveszíted az érintkezést a saját vágyaiddal. A harmadik, hogy a kapcsolataidat a szerep, nem az őszinte jelenlét tartja össze, és a legközelebbi emberek sem tudják, mi zajlik benned."
+     }
+    ],
+    "words": 74
+   },
+   {
+    "h": "Megkülönböztetés",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Feljogosítottság.** Ott a különleges bánásmód elvárása áll; itt az elfogadás iránti éhség, a bizonytalanság. Egyszerre is jelen lehet, de az indíték eltérő."
+     },
+     {
+      "k": "p",
+      "t": "**Társas izolációs séma.** A társas izolációnál a „nem tartozom közéjük” érzés a fő; itt a közéjük tartozáshoz szükséges visszajelzés hajszolása."
+     },
+     {
+      "k": "p",
+      "t": "**Hibásság és szégyen.** A hibásság sémánál a „velem valami nincs rendben” a fő meggyőződés; az elismeréskeresésnél ennek ellensúlya a külső taps."
+     },
+     {
+      "k": "p",
+      "t": "**Egészséges ambíció.** Aki motivált és élvezi a sikert, de egy kudarc után is a helyén marad, nem ebben a sémában él."
+     },
+     {
+      "k": "p",
+      "t": "**Kulturális elvárások.** Egyes közösségekben a „szégyenvesztés” (arcvesztés) elkerülése kötelesség. A séma ott kezdődik, ahol az elvárás már szorongást okoz, és nincs más választás."
+     },
+     {
+      "k": "p",
+      "t": "**Társas szorongás.** A szociális szorongás hasonló félelmet takar, de ott a tünetek (pirulás, remegés, elkerülés) a középpontban állnak. A kettő keveredhet."
+     }
+    ],
+    "words": 128
+   },
+   {
+    "h": "Alacsony, közepes és magas pontszám",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az átlag 1 és 6 között mozog. A sávhatárok (2,7 és 4,3) a platform helyi megállapodásai, nem publikált klinikai küszöbök."
+     },
+     {
+      "k": "p",
+      "t": "**Alacsony.** A külső visszajelzés örömet ad, de nem dönt az önértékelésedről. Ez nem azt jelenti, hogy mindenki véleménye közömbös: választhatsz, mit veszel figyelembe."
+     },
+     {
+      "k": "p",
+      "t": "**Közepes.** Bizonyos helyzetekben (munka, közösségi média, új társaság) jobban rád nehezedik a megítélés. Érdemes felderíteni, hol a legerősebb."
+     },
+     {
+      "k": "p",
+      "t": "**Magas.** Az elismerés keresése gyakran meghatározza a döntéseidet és a hangulatodat. Ez nem hiúság és nem diagnózis; jelzés, hogy a belső mérce megerősítése érdemes lehet."
+     },
+     {
+      "k": "p",
+      "t": "Érdemes ezt a mérlegelést naplóban is követni: milyen helyzetben kapcsol be, és mennyi idő múlva csillapodik."
+     }
+    ],
+    "words": 102
+   },
+   {
+    "h": "A belső mérce építése",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A feltétel nélküli értékességet nem lehet pusztán megtanulni, de lehet tapasztalatokkal erősíteni. Az alábbi lépések ebben segíthetnek."
+     },
+     {
+      "k": "p",
+      "t": "**Saját értékek tisztázása.** Mi fontos neked, ha senki nem látná? Írj le három értéket (például őszinteség, kíváncsiság, törődés), és nézd meg, melyik döntésedben jelentek meg a héten."
+     },
+     {
+      "k": "p",
+      "t": "**A visszajelzés szétválasztása.** Kérdezd meg magadtól: ez a visszajelzés információ, vagy ítélet rólam? A „a prezentáció második fele zavaros volt” tárgyi információ. Az „alkalmatlan vagy” ítélet, amely nem következik belőle."
+     },
+     {
+      "k": "p",
+      "t": "**Kis kockázat a megítéléssel.** Vállalj fel egy apró, de saját véleményt kifejező lépést: egy ellenvéleményt, egy szokatlan ruhadarabot, egy kérdést, amit eddig nem mertél feltenni. Figyeld meg, mi történik valójában."
+     },
+     {
+      "k": "p",
+      "t": "**Elismerés belülről.** Este írd le, mit tettél a nap folyamán, amire büszke vagy, akkor is, ha senki nem tudott róla."
+     },
+     {
+      "k": "p",
+      "t": "**Közelség az őszinte emberekkel.** Keress olyan kapcsolatot, ahol hibázhatsz és gyengének mutatkozhatsz. Az ilyen tapasztalat lassan átírja a feltételességet."
+     }
+    ],
+    "words": 143
+   },
+   {
+    "h": "A taps és a kapcsolat különbsége",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az elismerés és a szeretet nem ugyanaz, bár a mindennapokban összekeveredhetnek. Az elismerés a teljesítményre, a szerepre vagy a megjelenésre vonatkozik; a szeretet, ha valóban az, rád mint személyre. A séma egyik nehézsége, hogy az elismerés könnyebben mérhető és gyorsabban kapható, ezért a szeretetet is hajlamos vagy azzal pótolni."
+     },
+     {
+      "k": "p",
+      "t": "**Hogyan ismered fel a különbséget?** Az elismerés általában feltételes: „ügyes vagy, mert…”. A kapcsolódás megmarad akkor is, ha épp nincs mivel büszkélkedned. Ha egy kapcsolatban csak akkor érzed jól magad, amikor sikerült valami, érdemes megnézned, milyen mértékű a feltétel."
+     },
+     {
+      "k": "p",
+      "t": "**Mit adhat a közelség?** Az olyan kapcsolat, ahol hibázhatsz, és az nem rontja el a másik rólad alkotott képét, lassan módosíthatja a belső mérleget. Nem azonnal és nem kényszerből, hanem ismételt tapasztalatokból."
+     },
+     {
+      "k": "p",
+      "t": "**Mit ne várj?** Ha valakitől a hiányzó elfogadást szeretnéd megkapni, aki erre nem képes (például egy hűvös szülőtől), az újabb csalódást hozhat. Ilyenkor a pótlás más kapcsolatokból, esetleg terápiából érkezhet."
+     }
+    ],
+    "words": 150
+   },
+   {
+    "h": "Összehasonlítás: kitől mit tanulsz?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az elismeréskeresés fontos része a társas összehasonlítás. Nem kell teljesen leállítani; az összehasonlítás információt is ad. A kérdés az, hogy kivel, mire és milyen céllal hasonlítasz."
+     },
+     {
+      "k": "p",
+      "t": "**Felfelé nézés.** Ha a nálad jobban teljesítőt példaként látod („ő is így kezdte, megtanulom a módszerét”), motiváló lehet. Ha mércének („nekem is ennyinek kellene lennem”), lehúz."
+     },
+     {
+      "k": "p",
+      "t": "**Oldalra nézés.** A hozzád hasonló helyzetű emberekkel való beszélgetés gyakran reálisabb képet ad, és csökkenti az egyedüllét érzését."
+     },
+     {
+      "k": "p",
+      "t": "**Lefelé nézés.** Átmenetileg megnyugtat, de nem épít stabil önképet, és a másikat is leértékeli."
+     },
+     {
+      "k": "p",
+      "t": "**Önmagadhoz hasonlítás.** Hasznos kérdés: ahhoz képest, ahol egy éve voltam, mi változott? Ez a mérce a saját fejlődésedhez kötődik, nem mások reakciójához."
+     },
+     {
+      "k": "p",
+      "t": "Mivel a kutatás szerint a felfelé nézés gyakori és a hatás sokszor lehúzó, érdemes tudatosan megválogatni, milyen forrásokat követsz, különösen a közösségi médiában.",
+      "layer": "magyarázat"
+     }
+    ],
+    "words": 129
+   },
+   {
+    "h": "Amikor a siker sem elég",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Sokan azt hiszik, hogy ha elérnek egy célt (előléptetés, elismerés, népszerűség), megnyugszanak. A séma működésében viszont a siker rövid ideig csillapít, majd a mérce följebb csúszik. Ezt gyakran „hedonikus futópadnak” nevezik, és ebben a fejezetben nem klinikai állításként, hanem szemléltetésként használjuk."
+     },
+     {
+      "k": "p",
+      "t": "**Ismerős jelek.** A siker utáni üresség, a gyors átállás a következő célra, az, hogy a dicséretet kisebbítve fogadod („ez semmi”), vagy hogy a hiányzó elismerést kritikaként éled meg."
+     },
+     {
+      "k": "p",
+      "t": "**Mit érdemes kipróbálni?** A megállás: egy percre elidőzni az eredménynél, és megkérdezni, mi esik jól belőle. Ez nem elbizakodottság, hanem a siker befogadása."
+     }
+    ],
+    "words": 92
+   },
+   {
+    "h": "Mikor érdemes segítséget kérni?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Ha az elismerés hiánya miatt tartósan szorongsz, magadat értéktelennek érzed, kerülöd a megmérettetést, vagy a megfelelés miatt elvész az érintkezés a saját vágyaiddal, érdemes pszichológussal vagy sématerápiában jártas szakemberrel beszélni. A beszélgetés nem ítélet: a minta ismert és változtatható."
+     }
+    ],
+    "words": 39
+   },
+   {
+    "h": "Esetek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A három történet kitalált, valós személyekre nem utal. Lehetséges mintákat mutatnak, a te helyzeted másként is alakulhat."
+     },
+     {
+      "k": "h3",
+      "t": "Réka, 28 éves, marketingmenedzser"
+     },
+     {
+      "k": "p",
+      "t": "Réka a csapatmegbeszéléseken mindig a legjobb ötletet akarja hozni. Ha a vezetője dicséri, napokig lelkes; ha egy kolléga más irányt javasol, hazamegy, és órákig azon töpreng, tehetségtelen-e. Közösségi médián is figyeli, ki hány kedvelést kap. A hétvégéi sokszor a következő heti bemutatók körül forognak."
+     },
+     {
+      "k": "p",
+      "t": "Réka hangulata és önbecsülése szinte kizárólag a külső visszajelzéstől függ. A jó munka megvan, de a belső nyugalom hiányzik.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Egy barátja megkérdezi:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Ha senki nem dicsérné, mit éreznél a munkádról?”",
+       "„Fogalmam sincs. Nem szoktam így gondolkodni.”",
+       "„Próbáld meg: mi tetszett a legjobban abban a kampányban?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Réka hosszú gondolkodás után azt mondja: „A szlogen. Mert pontosan azt mondta, amit akartam.” Hetente egyszer leírja, mire büszke, mielőtt bárki visszajelezne. Három hét után észreveszi, hogy a kritika kevésbé rázza meg."
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? A büszkeség forrása áthelyeződött: nem a taps, hanem a saját mérce lett az első jelzés. A kritika nem szűnt meg fájni, de nem ítélet lett belőle."
+     },
+     {
+      "k": "p",
+      "t": "Mire vagy büszke ebből a hétből, amiről senkinek sem szóltál?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Tamás, 45 éves, ügyvezető"
+     },
+     {
+      "k": "p",
+      "t": "Tamás sikeres cégvezető, de a jelentős döntéseit mindig a „mit szólnak a partnerek” szempontja szerint hozza. Drága órát hord, a legjobb éttermeket foglalja le. Ha egy tárgyaláson valaki kritikát fogalmaz meg, hetekig dühöng. A felesége szerint soha nem pihen: mindig bizonyít valamit."
+     },
+     {
+      "k": "p",
+      "t": "Tamásnál a séma a státuszra és az anyagi jelképekre épül. A siker nem hozott nyugalmat, mert a következő megmérettetés újra a mérlegre teszi.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A mentora egyszer megkérdezi:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Mi lenne, ha holnap senki nem tudná, mekkora a cégetek?”",
+       "„Akkor nem lennék senki.”",
+       "„Szerinted az, aki a családodnak vagy, ugyanaz?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Tamás hallgat. Következő héten elmegy a lányával egy túrára, és telefon nélkül tölt egy napot. Este azt mondja a feleségének: „Furcsa volt, hogy senki nem nézett fel rám. De jó volt.”"
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? A séma nem a sikert, hanem a siker nélküli énképet fenyegeti. A kis tapasztalat, hogy a kapcsolat státusz nélkül is él, az első repedés volt."
+     },
+     {
+      "k": "p",
+      "t": "Kinek vagy fontos akkor is, ha semmit nem mutatsz magadból?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Hanna, 19 éves, egyetemista"
+     },
+     {
+      "k": "p",
+      "t": "Hanna az egyetem első évében új városba költözött. A csoporttársak előtt nagy lelkesedéssel nevet minden viccen, és egyetért mindenben. Hazaérve kimerült és üres. Úgy érzi, nem tudja, ki is ő valójában. A szülei otthon mindig a jegyeit dicsérték."
+     },
+     {
+      "k": "p",
+      "t": "Hannánál a séma a megfelelés és a rokonszenv keresése, és a személyes ízlés háttérbe szorul. A váltás időszaka, az új közeg felerősítette a mintát.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Egy tanára megkérdezi:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Mi az, amit szívesen csinálsz, ha senki nem figyel?”",
+       "„Rajzolok. De azt senkinek nem mutatom meg.”",
+       "„Mutass meg egyet valakinek, akiben megbízol.”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Hanna egy szobatársának megmutatja a vázlatfüzetét. A szobatárs azt mondja: „Ezek jók, és olyan, mintha te lennél bennük.” Hanna nem a dicséretre emlékszik, hanem arra, hogy a megmutatás után nem történt semmi rossz."
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? A kockázat a megmutatásban volt, nem a dicséretben. Az igazi énrész megosztása adott több biztonságot, mint a sok udvarias nevetés."
+     },
+     {
+      "k": "p",
+      "t": "Mi az az apró dolog, amit szeretsz, és még nem mutattál meg senkinek?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "p",
+      "t": "**Mit mutat a három történet együtt?** Mindhárom ember sikeresnek, kedveltnek látszik, mégis a külső visszajelzés vezérli. Réka belső mércét épített, Tamás kapcsolatot talált státusz nélkül, Hanna megmutatott valamit magából. A közös elem a kis, kockázatos, de biztonságos őszinteség."
+     }
+    ],
+    "words": 542
+   },
+   {
+    "h": "Kommunikációs példák",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Példák arra, hogyan lehet másképp reagálni a visszajelzésre és a megítélés kényszerére. Nem előírások."
+     },
+     {
+      "k": "ul",
+      "items": [
+       "Dicséret után: „Köszönöm, jólesik. Én is elégedett vagyok ezzel a résszel.”",
+       "Kritika után: „Értem, mit mondasz. Átgondolom, mi az, amit érdemes belőle átvenni.”",
+       "Ellenvélemény esetén: „Én ezt másképp látom, és szívesen elmondom, miért.”",
+       "Kérés visszautasításakor: „Erre nem vállalkozom, de köszönöm, hogy rám gondoltál.”",
+       "Közösségi médiában: „Ezt azért osztom meg, mert nekem fontos, nem a számok miatt.”"
+      ]
+     }
+    ],
+    "words": 70
+   },
+   {
+    "h": "Gyakorlatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A gyakorlatok apró lépések. Ha a gyakorlás közben erős szorongás, pánik vagy önsértő gondolat jelenik meg, hagyd abba, és beszélj bizalmas személlyel vagy szakemberrel."
+     },
+     {
+      "k": "h3",
+      "t": "1. Belső visszajelzés"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a saját mérce megerősítése. *Idő:* két hét, napi két perc."
+     },
+     {
+      "k": "p",
+      "t": "Esténként írd le, mi sikerült ma a saját mércéd szerint, és mit éreztél közben. Ne írd bele, mit mondtak mások. Két hét után nézd át, melyik érték jelent meg többször."
+     },
+     {
+      "k": "p",
+      "t": "*Vigyázz:* ha önkritika kerekedik, elég egy mondat; a cél nem a tökéletes napló."
+     },
+     {
+      "k": "h3",
+      "t": "2. A visszajelzés szétválogatása"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* az információ és az ítélet szétválasztása. *Idő:* egy hét."
+     },
+     {
+      "k": "p",
+      "t": "Amikor kritikát vagy dicséretet kapsz, írd két oszlopba: mi a tárgyi információ, mi az ítélet rólad. Döntsd el, melyiket veszed át."
+     },
+     {
+      "k": "p",
+      "t": "*Vigyázz:* ha a kritika bántó vagy lekicsinylő, nem kell elfogadnod; a határ meghúzása is jogos."
+     },
+     {
+      "k": "h3",
+      "t": "3. Láthatatlan jó cselekedet"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* az elismerés nélküli tett örömének megtapasztalása. *Idő:* egy hét."
+     },
+     {
+      "k": "p",
+      "t": "Tegyél meg naponta egy jó apróságot úgy, hogy senki nem tud róla. Figyeld meg, mit érzel utána."
+     },
+     {
+      "k": "p",
+      "t": "*Vigyázz:* ne várj azonnali változást; ez lassan érlelődő tapasztalat."
+     },
+     {
+      "k": "h3",
+      "t": "4. Közösségi média szünet"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a számszerű visszajelzés hatásának felismerése. *Idő:* három nap."
+     },
+     {
+      "k": "p",
+      "t": "Három napig ne tegyél közzé semmit, és ne nézd a megtekintéseket. Jegyezd fel, mikor érzed késztetést, és mit éreztél a szünet végén."
+     },
+     {
+      "k": "p",
+      "t": "*Vigyázz:* ha a megvonás erős szorongást vagy nyugtalanságot okoz, rövidítsd le, és kérj segítséget."
+     }
+    ],
+    "words": 220
+   },
+   {
+    "h": "Szakirodalom és korlátok",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A fejezet három áttekintésre épül: a társas összehasonlítás hatvanéves kutatásainak metaanalízise (2018), a társas összehasonlítás és a depresszió, szorongás összefüggésének áttekintése (2020), és a negatív megítéléstől való félelem és a szociális szorongás kapcsolatának metaanalízise (2026). Mindegyik csoportszintű, nagyrészt keresztmetszeti adat, és az okok irányát nem dönti el. Közvetlenül az elismeréskeresés sémáját nem vizsgálják, ezért az összekapcsolásuk értelmezés.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Korlátok. A szöveg saját szerkesztésű, szakember nem lektorálta, diagnózist nem ad, a sávhatárok nem klinikai küszöbök. Ha a megítélés miatti félelem miatt elkerülöd a munkát, a kapcsolatokat, tartósan lehangolt vagy, vagy önsértő gondolatok jelennek meg, fordulj háziorvoshoz, pszichológushoz vagy megbízható emberhez. A Lelki Elsősegély Telefonszolgálat (116-123) bármikor hívható, közvetlen veszélyben a 112."
+     }
+    ],
+    "words": 109
    }
   ]
  },
@@ -4318,6 +5015,668 @@ export const chapters={
    }
   ]
  },
+ "ysq.is": {
+  "id": "ysq.is",
+  "title": "Elégtelen önkontroll",
+  "instrument": "ysq",
+  "tier": "A",
+  "status": "mintafejezet",
+  "review": "nincs",
+  "updated": "2026-12-14",
+  "sources": [
+   "schema",
+   "origins81",
+   "deridder2012",
+   "hagger2010",
+   "hagger2016",
+   "li2019"
+  ],
+  "related": [
+   "ysq.et",
+   "ysq.us",
+   "ysq.di",
+   "ysq.pu"
+  ],
+  "sections": [
+   {
+    "h": "Röviden",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Tegnap este megfogadtad, hogy ma reggel hatkor felkelsz és elkezded a beadandót. A telefon megszólal, kinyomod, és még tíz percet alszol. Aztán még tízet. Délre azzal vigasztalod magad, hogy „már úgyis késő, holnap majd rendesen”. Közben pontosan tudod, mit kellene tenni, és ettől csak rosszabbul érzed magad.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Az elégtelen önkontroll sémája azt a tartós nehézséget jelenti, hogy a hosszabb távú célok érdekében nehéz elviselni a kényelmetlenséget, az unalmat vagy a frusztrációt, és a pillanatnyi indulatokat, vágyakat is nehéz fékezni. Enyhébb formában a kellemetlen dolgok kerülése: a fáradságos feladat, a konfliktus, a felelősség halogatása a saját céljaid rovására.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "A pontszám azt jelzi, mennyire ismerős számodra ez a küzdelem. Nem a jellemedről mond ítéletet, és nem azt, hogy mennyire vagy tehetséges vagy szorgalmas: a tehetségesek is küzdhetnek vele."
+     },
+     {
+      "k": "p",
+      "t": "A séma nem az információ hiánya. Általában tudod, mit kellene tenni, a nehézség a pillanatnyi kényelmetlenség elviselésében van.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Melyik helyzetben tudod legkevésbé elviselni a kellemetlen érzést, és mit teszel helyette?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 156
+   },
+   {
+    "h": "Mit mér a skála, és mit nem",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A kérdések azt firtatják, mennyire nehéz kitartanod a fáradságos feladat mellett, mennyire hagyod, hogy az indulat vagy a kedv döntsön helyetted, és mennyire kerülöd a kellemetlen helyzeteket. A hatfokú válaszok átlagából áll az eredmény. A háttér Young sématerápiás modellje; a magyar szöveg helyi fordítás, az eredetivel tételenként még nem vetették össze."
+     },
+     {
+      "k": "p",
+      "t": "A pontszám nem szenvedélybetegséget, figyelemhiányos zavart vagy impulzuskontroll-zavart jelez, és nem is zárja ki őket. Az ilyen állapotok szakmai vizsgálatot igényelnek. A kérdőív nem méri az akaraterőt mint állandó tulajdonságot: az önkontroll helyzetfüggő, és fáradtság, stressz vagy alváshiány idején mindenkinél romlik."
+     },
+     {
+      "k": "p",
+      "t": "A séma működését az is segíti, hogy a pillanatnyi kényelem azonnal és biztosan érkezik, a hosszú távú jutalom viszont távoli és bizonytalan. Az agy ezt a különbséget természetes módon felértékeli, ezért a tervezett viselkedés mellett folyamatos belső erőfeszítést kell fenntartani. Aki fáradt, éhes vagy feszült, annál ez az erőfeszítés még nehezebb."
+     }
+    ],
+    "words": 143
+   },
+   {
+    "h": "Hogyan működik",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A séma lényege egy gyors alkudozás a pillanatnyi kényelem és a távoli cél között. Amikor a feladat kellemetlen, a figyelem a kényelmesebb lehetőség felé tolódik, és a „majd később” hang meggyőzően szól. A kellemetlen érzés elmúlik, a feladat viszont megmarad, és a következő alkalommal a belső alku még könnyebben megy."
+     },
+     {
+      "k": "p",
+      "t": "Valaki nekiáll a háztartási feladatoknak, de a második percben kinyitja a telefont, hogy csak „megnézi az időt”. Fél óra múlva a feladat érintetlen, ő pedig bosszús. A bosszúság viszont újabb kellemetlen érzés, amit az újabb képernyőnézés enyhít.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Egy 2012-es metaanalízis 102 vizsgálatot (összesen 32 648 résztvevő) összegzett arról, hogyan függ össze a személyiségvonásként mért önkontroll a viselkedéssel. A hatás kicsi és közepes között volt, hasonló a kívánt viselkedés végrehajtásánál és a nemkívánt viselkedés visszatartásánál, de az élet területei szerint nagyon változott. Erősebb volt az összefüggés az automatikus, mint a tudatosan irányított viselkedésnél. Az eredmény csoportszintű, és nem mond semmit egyetlen ember sikeréről.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Ebből az következik, hogy az önkontroll nem mindenhol egyformán működik: valaki a munkában kitartó, a testmozgásban viszont nem. Ezért a séma pontszáma sem azt jelenti, hogy „semmihez nincs kitartásod”.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "A séma gyakran a környezettel együtt erősödik: ha a halogatást mindig valaki más oldotta meg (átvette a feladatot, kifizette a következményt, kiszabadította a szorult helyzetből), a kellemetlenség elviselése nem tanulódott meg. Ugyanez fordítva is igaz: ha a kudarcot szigorúan büntették, a gyerek a hibázás elkerülésével védekezett, és a nehéz feladatot kezdeni sem mert.",
+      "layer": "magyarázat"
+     }
+    ],
+    "words": 234
+   },
+   {
+    "h": "Honnan alakulhat ki",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A kérdőív az eredetről nem tud semmit. Az alábbiak lehetséges útvonalak, amelyek keveredhetnek, és egyik sem biztos magyarázat."
+     },
+     {
+      "k": "p",
+      "t": "Az elmélet szerint a séma olyan környezetből erősödhet, amelyben a gyerek keveset tapasztalta a következetességet, a szabályokat és a frusztrációtűrés gyakorlását: kiszámíthatatlanul változó elvárások, túl engedékeny vagy túl szigorú, de következetlen nevelés. Máskor a gyerek mindent megkapott, amit akart, és nem tanulta meg, hogyan kell várni. Egy harmadik út, amikor a fegyelem fenyegetésen alapult, és a felnőtt a büntetés elmúltával a kontroll belsővé tételére is képtelen maradt.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Egy 2020-as metaanalízis 191 cikk (1540 hatásméret, összesen 164 459 résztvevő) alapján azt találta, hogy a szülői nevelés és a serdülők önkontrollja pozitívan függ össze, egyidejű vizsgálatban r = 0,204, követéses vizsgálatban r = 0,157. A kapcsolat kétirányú volt: a serdülők önkontrollja is befolyásolta a későbbi szülői viselkedést (r = 0,155). Az összefüggések kulturális, nemi és életkori csoportok szerint nagyjából egyformák voltak. Ez átlagos, csoportszintű összefüggés: nem bizonyítja, hogy egy adott felnőtt nehézsége a gyerekkori nevelésből származik.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Vagyis a szülői bánásmód és az önkontroll kölcsönösen hat egymásra. Aki nehezebben fegyelmezhető gyerek volt, más választ kaphatott a környezetétől, és ez tovább formálhatta a mintát. A temperamentum, az alvás, a figyelmi nehézségek és a kortárs közeg is szerepet játszhat.",
+      "layer": "magyarázat"
+     }
+    ],
+    "words": 199
+   },
+   {
+    "h": "Kielégítetlen szükségletek és belső konfliktus",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A mögöttes szükséglet a realisztikus határok és a kompetenciaélmény: az a tapasztalat, hogy a kényelmetlenség kibírható, a nehéz feladat megoldható, és az igények néha várhatnak."
+     },
+     {
+      "k": "p",
+      "t": "**Következetes keretek.** A gyerek a következetes, kiszámítható szabályokból tanulja meg, hogy a vágy nem azonnal teljesül, és ez nem fenyegető."
+     },
+     {
+      "k": "p",
+      "t": "**Kudarctűrés.** Az a tapasztalat, hogy egy elrontott kísérlet után is lehet újra próbálni."
+     },
+     {
+      "k": "p",
+      "t": "**Hatékonyságélmény.** Az a tudat, hogy egy kitartóan végzett feladat eredménnyel jár."
+     },
+     {
+      "k": "p",
+      "t": "A belső konfliktus abban rejlik, hogy a hosszabb távú célod valóban fontos, a pillanatnyi kényelem viszont erősebben húz. A szégyen, amelyet utána érzel, ritkán segít, mert a kellemetlen érzés újabb menekülést kelt."
+     }
+    ],
+    "words": 101
+   },
+   {
+    "h": "Hogyan néz ki az önkontroll-nehézség a testben",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A kellemetlen feladat előtt gyakran jelentkezik testi nyugtalanság: szorító érzés a mellkasban, feszültség a hasban, az a késztetés, hogy felálljunk, nassoljunk vagy a telefon után nyúljunk. Ezek az érzések rövid ideig tartanak, ha nem engedsz nekik azonnal, és hullámszerűen csökkennek."
+     },
+     {
+      "k": "p",
+      "t": "Aki a testi jelzést „veszélynek” értelmezi, hamar menekül; aki megfigyeli, és megvárja a lecsengését, azt tapasztalja, hogy a kényelmetlenség elviselhető. Tartós alvászavar, fáradtság vagy figyelmi nehézség esetén érdemes orvossal is átbeszélni, mert az önkontroll fizikai állapottól is függ."
+     }
+    ],
+    "words": 78
+   },
+   {
+    "h": "Tipikus automatikus gondolatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A halogatás és az engedés mondatai gyakran észszerűnek hangzanak, ezért nehéz őket észrevenni."
+     },
+     {
+      "k": "ul",
+      "items": [
+       "„Majd holnap jobb kedvem lesz hozzá.”",
+       "„Ez most túl nehéz, nem bírom.”",
+       "„Egy kis szünet nem árt.”",
+       "„Úgyis mindegy, mit számít egy nap.”",
+       "„Megérdemlem, nehéz napom volt.”",
+       "„Nincs kedvem, tehát nem is megy.”",
+       "„Majd kezdek egy hétfőn.”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "A „nincs kedvem, tehát nem megy” különösen alattomos: a kedvet a cselekvés feltételének tekinti, holott a kedv gyakran csak a cselekvés közben, vagy után jön."
+     }
+    ],
+    "words": 75
+   },
+   {
+    "h": "Aktiváló helyzetek és fenntartó körök",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Leginkább akkor lép működésbe, ha a feladat unalmas, hosszú vagy bizonytalan kimenetelű, ha kimerült vagy stresszes vagy, és ha a kísértés kéznél van: telefon, étel, alkohol, vásárlás, streaming. Erősebb lehet, ha nincs külső határidő vagy számonkérés."
+     },
+     {
+      "k": "p",
+      "t": "A sémára háromféle válasz adható.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "**Behódolás.** Engedsz a pillanatnak: megszakítod a feladatot, elfogadod a kényelmet, és később bánod. Gyakori a halogatás, az éjszakai képernyőzés és az ígéretek újabb ígéretekre cserélése."
+     },
+     {
+      "k": "p",
+      "t": "**Elkerülés.** Eleve kerülöd azokat a helyzeteket, amelyek tartós erőfeszítést kívánnak: nem vállalsz hosszú projektet, nem kezdesz tanfolyamot, mert tudod, hogy nem fogod befejezni."
+     },
+     {
+      "k": "p",
+      "t": "**Túlkompenzálás.** Szigorú szabályokat állítasz fel (merev napirend, drasztikus diéta), amelyek az első kisiklásnál összeomlanak, és utána „úgyis mindegy” következik."
+     },
+     {
+      "k": "p",
+      "t": "A fenntartó kör: az engedés rövid távon megnyugtat, hosszú távon bűntudatot és romló önbizalmat hoz, ami még kevésbé teszi lehetővé a kitartást."
+     },
+     {
+      "k": "p",
+      "t": "Egy 2010-es metaanalízis 83 vizsgálat alapján azt találta, hogy az előzetes önkontroll-megerőltetés után a következő önkontroll-feladat teljesítménye gyengébb volt, és ezt a szerzők a kimerüléssel hozták összefüggésbe. Egy 2016-os, 23 laboratóriumban végzett, előre regisztrált ismétlés (összesen 2141 résztvevő) viszont csak elhanyagolható hatást talált (d = 0,04; 95%-os konfidenciaintervallum [–0,07; 0,15]), ezért ezt az eredményt óvatosan kell kezelni.",
+      "layer": "kutatás"
+     }
+    ],
+    "words": 186
+   },
+   {
+    "h": "Életterületek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Munka és tanulás.** A halogatás, a határidő előtti rohanás, a félbehagyott projektek. A külső nyomás gyakran segít, a kötetlen munkavégzés viszont nehéz."
+     },
+     {
+      "k": "p",
+      "t": "**Pénz.** Impulzív vásárlás, szokásos túlköltés, a költségvetés követésének elhalasztása. A kellemetlen számok kerülése miatt a helyzet romlik."
+     },
+     {
+      "k": "p",
+      "t": "**Egészség.** Mozgás, alvás, étkezés: a jó szándék gyakran az első nehéz napon feladódik. Szerhasználat vagy kényszeres szokások esetén szakmai segítség indokolt."
+     },
+     {
+      "k": "p",
+      "t": "**Kapcsolatok.** Konfliktus kerülése, nehéz beszélgetések halogatása, ígéretek betartásának nehézsége. A környezet megbízhatatlannak éli meg, ami tovább rontja a kapcsolatot."
+     },
+     {
+      "k": "p",
+      "t": "**Háztartás és adminisztráció.** A kisebb, ismétlődő teendők felhalmozódása, majd a megelégelés pillanata, amikor egyszerre kellene mindent elintézni."
+     },
+     {
+      "k": "p",
+      "t": "**Szabadidő.** A pihenés és a halogatás határa elmosódik: a képernyő előtt töltött idő nem regenerál, mégis nehéz abbahagyni."
+     }
+    ],
+    "words": 114
+   },
+   {
+    "h": "Erősségek és vakfoltok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "*Erősségek.* Aki így működik, gyakran spontán, rugalmas, jól tud az adott pillanatnak élni, és nem ragaszkodik merev szabályokhoz. Sokan kreatívak és barátságosak, és jól alkalmazkodnak a változó helyzethez."
+     },
+     {
+      "k": "p",
+      "t": "*Vakfoltok.* A leggyakoribb, hogy a jó szándék és a megvalósítás szétválik, ezért az ígéretek hitelét veszítik. Egy másik, hogy a halogatás hosszú távon felhalmozódó terhet hoz. A harmadik, hogy az önbizalom lassan romlik: aki sokszor nem tartja be a saját szavát, megszűnik hinni magának."
+     },
+     {
+      "k": "p",
+      "t": "A séma rokon vonása a türelmetlenség is: aki nehezen viseli a várakozást, a lassú folyamatokat hamar feladja, és ez tovább rontja az eredményét."
+     }
+    ],
+    "words": 95
+   },
+   {
+    "h": "Megkülönböztetés",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Figyelemhiányos zavar (ADHD).** Az ADHD-ban a figyelmi és végrehajtó funkciók nehézsége gyerekkor óta fennáll, és a környezetet sokféle helyzetben érinti. A séma ettől függetlenül is előfordulhat. Ha a figyelemzavar jelei hosszú ideje fennállnak, szakmai vizsgálat segíthet."
+     },
+     {
+      "k": "p",
+      "t": "**Depresszió.** Lehangoltság, érdektelenség és energiahiány miatt az indítás nehéz. Ilyenkor a nehézség nem a kitartás hiányából fakad, hanem az állapotból, ezért kezelést igényel."
+     },
+     {
+      "k": "p",
+      "t": "**Függőség és szenvedélybetegség.** Ha a kontroll elvesztése egy meghatározott szerhez vagy viselkedéshez köthető, és tartósan károsítja az életedet, szakmai segítség szükséges."
+     },
+     {
+      "k": "p",
+      "t": "**Funkcionális függőség.** Ott a bizonytalanság és a támaszkeresés áll a középpontban; itt a kellemetlenség elviselése és a kitartás."
+     },
+     {
+      "k": "p",
+      "t": "**Könyörtelen mércék.** A két séma gyakran ellentétes: ott a mérce túl magas, itt az erőfeszítés vállalása nehéz. Sokan a kettő között ingadoznak."
+     },
+     {
+      "k": "p",
+      "t": "**Nem séma okozta nehézség.** Alváshiány, krónikus fáradtság, túlterhelés és külső akadályok is csökkentik az önkontrollt, és ilyenkor nem a belső mintázat a fő ok."
+     }
+    ],
+    "words": 144
+   },
+   {
+    "h": "Alacsony, közepes és magas pontszám",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az eredmény 1 és 6 közötti átlag. A sávokat a skála alsó és felső harmada jelöli (2,7 és 4,3): ez szerkesztői megállapodás, nem publikált határérték."
+     },
+     {
+      "k": "p",
+      "t": "**Alacsony.** Általában ki tudod bírni a kényelmetlenséget a távoli cél kedvéért. Ez nem jelenti, hogy sosem halogatsz."
+     },
+     {
+      "k": "p",
+      "t": "**Közepes.** Egyes területeken (munka) következetes vagy, máshol (egészség, pénz) kevésbé. Érdemes kideríteni, hol a legnehezebb."
+     },
+     {
+      "k": "p",
+      "t": "**Magas.** A kitartás gyakran megbicsaklik, és ez a mindennapjaidat is befolyásolja. Ez nem jellemhiba és nem diagnózis: azt mutatja, hogy érdemes kisebb lépésekben, külső támasszal gyakorolni."
+     }
+    ],
+    "words": 83
+   },
+   {
+    "h": "Az indítás művészete",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A séma legnagyobb gátja gyakran a kezdés. Aki egyszer elkezdett valamit, a folytatás könnyebb. A kezdés megkönnyítésére néhány gyakorlati elv szolgál."
+     },
+     {
+      "k": "p",
+      "t": "**Először kicsinyítsd le a lépést.** A „megírom a jelentést” helyett az első lépés lehet: „megnyitom a dokumentumot, és leírom a címet”. Ha a lépés nevetségesen kicsi, a belső ellenállás alig reagál."
+     },
+     {
+      "k": "p",
+      "t": "**Másodszor tedd láthatóvá a kezdés helyét.** Készítsd elő az eszközöket este: az anyag az asztalon, a futócipő az ajtónál. Ez csökkenti a döntések számát."
+     },
+     {
+      "k": "p",
+      "t": "**Harmadszor kösd időponthoz és helyhez.** „Ha megittam a kávét, akkor tíz percig dolgozom.” Az ilyen, előre eldöntött terv kevesebb pillanatnyi mérlegelést igényel."
+     },
+     {
+      "k": "p",
+      "t": "**Negyedszer vezess be külső felelősséget.** Egy megbeszélt időpont, egy társ, egy közös határidő segít átvészelni a belső alkudozást."
+     },
+     {
+      "k": "p",
+      "t": "**Végül ünnepeld a kezdést, ne csak a befejezést.** Az a nap, amikor elindultál, akkor is sikernek számít, ha csak tíz percet bírtál."
+     }
+    ],
+    "words": 138
+   },
+   {
+    "h": "Kísértés és környezet",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az önkontroll nem csak belső erő kérdése. A környezet jelentősen formálja, mennyi erőfeszítést igényel a jó döntés. Ha a telefon kéznél van, minden unalmas pillanat kísértés. Ha az édesség a konyhaasztalon áll, az akaraterőre tartósan nagy nyomás nehezedik."
+     },
+     {
+      "k": "p",
+      "t": "Ezért az egyik leghatékonyabb stratégia a környezet átrendezése: a kísértés távolabb kerül (a telefon másik szobában, az értesítések kikapcsolva), a kívánt viselkedés pedig közelebb (a könyv az ágy mellett, a víz az asztalon). Ez nem gyengeség beismerése, hanem észszerű tervezés."
+     },
+     {
+      "k": "p",
+      "t": "A séma gyakran úgy értelmezi a kudarcot, mintha az „akaraterő hiánya” volna. A gyakorlatban viszont a legtöbb ember, aki kitartó, nem a kísértésnek áll ellen folyamatosan, hanem eleve kevesebb kísértésnek van kitéve.",
+      "layer": "magyarázat"
+     }
+    ],
+    "words": 110
+   },
+   {
+    "h": "Mikor segít a támogatás, és mikor nem",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az önkontroll-nehézségek mellé gyakran társul egy hasznos külső támogatás: társ, barát, mentor, csoport vagy terapeuta. A támogatás akkor működik, ha a felelősség a tiéd marad, és a másik a keretet adja. Nem segít, ha a másik átveszi a feladatot, kritizál vagy ellenőrizget, mert ez vagy függőséget, vagy ellenállást szül."
+     },
+     {
+      "k": "p",
+      "t": "Jó támasz például egy közös időpont („szerdán együtt dolgozunk két órát”), egy rövid esti üzenet („elkezdtem”), vagy egy egyszerű nyilvános vállalás. Ha a támogató személy nyugodtan reagál a kisiklásra, könnyebb újra elindulni."
+     },
+     {
+      "k": "p",
+      "t": "Ha a nehézség mellett tartós lehangoltság, nyugtalanság, figyelmi problémák vagy szerhasználat is fennáll, érdemes szakemberhez fordulni. A kognitív viselkedésterápia és a sématerápia is használ olyan eszközöket, amelyek az indítást, a tervezést és a kisiklás kezelését gyakoroltatják."
+     }
+    ],
+    "words": 117
+   },
+   {
+    "h": "Esetek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A három történet fiktív, nem valós emberekről szól. A mintát szemléltetik, a te helyzeted eltérhet."
+     },
+     {
+      "k": "h3",
+      "t": "Réka, 27 éves, fordító"
+     },
+     {
+      "k": "p",
+      "t": "Réka szabadúszóként dolgozik, és mindig az utolsó napon végzi el a munkát. A megbízói szeretik a minőségét, ő viszont ismétlődően alváshiányos a határidő előtt. Az elmúlt hónapokban egy nagyobb könyvfordítás is csúszott, és Réka szégyelli, hogy nem tudja „felnőttként” beosztani az idejét."
+     },
+     {
+      "k": "p",
+      "t": "Réka a halogatással a kellemetlen érzést kerüli: a bizonytalan, hosszú munka előtt mindig talál valami sürgősebbet. A határidő előtti pánik elvégzi a munkát, ezért a minta megerősödik.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A barátnője azt mondja:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Mi lenne, ha minden reggel csak húsz percet dolgoznál rajta, mielőtt bármi mást csinálsz?”",
+       "„Húsz perc semmire sem elég.”",
+       "„Lehet. De a nulla percnél több.”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Réka két héten át minden reggel húsz percet fordít, mielőtt megnyitja a levelezést. Az első héten ritkán marad tovább, a másodikban már gyakran fél órát dolgozik. A fejezet a határidő előtt két nappal elkészül."
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? A kis, fix, külső feltételhez kötött lépés (reggel, a levelezés előtt) volt a döntő, nem az elhatározás."
+     },
+     {
+      "k": "p",
+      "t": "Melyik feladatot kezdhetnéd el holnap húsz perccel, és mihez kötnéd az indulást?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Márk, 34 éves, értékesítő"
+     },
+     {
+      "k": "p",
+      "t": "Márk szociális, népszerű ember, de a pénzével nem bánik jól. A fizetése nagy részét a hónap második hetére elkölti, és a hónap végén hitelből él. A megtakarításról szóló beszélgetéseket mindig elhárítja: „majd rendbe jövök”. A párja egyre aggodalmasabb."
+     },
+     {
+      "k": "p",
+      "t": "Márknál a séma a kellemetlen számok elkerüléseként jelenik meg. A költekezés pillanatnyi örömet és megnyugvást ad, a hónap végi számla viszont szorongást, amit újabb vásárlás enyhít.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A párja egy este így szól:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Nem azt akarom, hogy ne költs. Azt akarom, hogy ne féljünk a hónap végétől.”",
+       "„Én sem szeretem ezt. Csak nem tudom, hol kezdjem.”",
+       "„Nézzük meg együtt egy este, mi megy ki a számláról.”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Átnézik három hónap kiadásait. Márk elborzad az egyik tételtől, aztán beállít egy automatikus átutalást a fizetés napján egy külön számlára, hogy a megtakarítás a költés előtt kiváljon."
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? A döntést előre, automatizálással hozta meg, és ezzel kikerülte az akaraterő napi próbáját."
+     },
+     {
+      "k": "p",
+      "t": "Melyik ismétlődő döntést tudnád egyszer meghozni, hogy ne kelljen mindennap újra elbírálni?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Erzsébet, 52 éves, óvodapedagógus"
+     },
+     {
+      "k": "p",
+      "t": "Erzsébet az orvosa tanácsára egy éve próbál mozogni és diétázni a vérnyomása miatt. Háromszor kezdett bele szigorú tervvel, és háromszor adta fel az első kisiklás után. Ma már azt mondja: „Nekem nincs akaraterőm.” A családja kedvesen biztatja, ő viszont szégyenli magát."
+     },
+     {
+      "k": "p",
+      "t": "Erzsébet túlzottan szigorú szabályokat állít fel, amelyek az első kisiklásnál összeomlanak, és ilyenkor az „úgyis mindegy” gondolat vesz át mindent. A séma így nem a hiányzó, hanem a rosszul tervezett kontrollban működik.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Az orvosa javasolja:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Ne a tökéletes hetet tervezd. Azt tervezd meg, mit teszel, ha kimarad egy nap.”",
+       "„Mit tennék?”",
+       "„Másnap folytatod. Egy kimaradt nap nem a vége.”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Erzsébet heti háromszori fél órás sétát vállal, és azt is megtervezi, hogy ha kimarad, melyik napon pótolja. Három hónap múlva a séták nagy része megvan, és a vérnyomása is javul."
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? A rugalmas terv, a kisiklás előre megtervezett kezelése és a mérsékelt cél tette lehetővé a kitartást. A szigor itt nem segített."
+     },
+     {
+      "k": "p",
+      "t": "Mit tennél, ha a következő kisiklás után nem az „úgyis mindegy” hang szólalna meg, hanem egy előre elkészített válasz?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "p",
+      "t": "**Mit mutat a három történet együtt?** Réka kerüli a kellemetlen munkát, Márk a kellemetlen számokat, Erzsébet a kisiklás utáni szégyent. Mindhármuknál a változás nem az akaraterő fokozásából jött, hanem egy kis, konkrét, előre eltervezett lépésből, és mindhármuknál a környezet vagy egy másik ember is szerepet játszott."
+     }
+    ],
+    "words": 568
+   },
+   {
+    "h": "Kommunikációs példák",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Példák arra, hogyan tehetsz hitelesebb ígéretet, és hogyan kérhetsz támogatást. Nem előírások."
+     },
+     {
+      "k": "ul",
+      "items": [
+       "Ehelyett: „Majd megcsinálom.” Próbáld így: „Szerdán délután négykor megcsinálom, és este szólok, ha kész.”",
+       "Ehelyett: ígéret, amit nem tudsz betartani. Próbáld így: „Ezt most nem tudom vállalni, de a következő hétre igen.”",
+       "Ehelyett: elhallgatás a csúszásról. Próbáld így: „Elcsúszott, mert alábecsültem. Az új határidő péntek.”",
+       "Ehelyett: „Segíts, mert nem bírom.” Próbáld így: „Segítenél úgy, hogy este megkérdezed, elkezdtem-e?”",
+       "Ehelyett: önostorozás. Próbáld így: „Ez most nem sikerült, holnap újra megpróbálom.”"
+      ]
+     }
+    ],
+    "words": 81
+   },
+   {
+    "h": "Gyakorlatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az alábbi gyakorlatok apró kísérletek. Ha túl nehéz, kisebbítsd a lépést, és ha tartós lehangoltság vagy figyelemzavar gyanúja merül fel, kérj szakmai segítséget."
+     },
+     {
+      "k": "h3",
+      "t": "1. Kényelmetlenség-napló"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* megfigyelni, mikor és hogyan menekülsz a kellemetlen érzés elől. *Időtartam:* egy hét, napi 3 perc."
+     },
+     {
+      "k": "p",
+      "t": "Esténként írd fel, mikor halogattál valamit vagy engedtél egy késztetésnek. Jegyezd le, mi volt a kellemetlen érzés, milyen erős volt (0–10), és mit tettél helyette."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* a cél a megfigyelés, nem az ítélkezés. Ha a napló szégyent kelt, fogalmazd át tényszerűen."
+     },
+     {
+      "k": "h3",
+      "t": "2. Tíz perc szabály"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a kezdés küszöbének csökkentése. *Időtartam:* két hét."
+     },
+     {
+      "k": "p",
+      "t": "Válassz egy elhalasztott feladatot. Mondd magadnak, hogy csak tíz percet dolgozol rajta, utána szabadon abbahagyhatod. Ha letelt az idő, döntsd el, folytatod-e."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* ha a feladat tartós erős szorongást kelt, kérj segítséget, és ne erőltesd."
+     },
+     {
+      "k": "h3",
+      "t": "3. Hullámlovaglás"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a késztetés elviselése. *Időtartam:* 10 perc, szükség szerint."
+     },
+     {
+      "k": "p",
+      "t": "Amikor erős késztetést érzel (nassolni, telefon után nyúlni), ne tegyél semmit tíz percig. Figyeld meg, hol érzed a testedben, és hogyan változik az intenzitása. Jegyezd fel, mi történt."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* szerhasználati késztetésnél ne egyedül próbáld ki: kérj szakmai segítséget."
+     },
+     {
+      "k": "h3",
+      "t": "4. Ha–akkor terv"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a döntés előre eldöntése. *Időtartam:* 10 perc."
+     },
+     {
+      "k": "p",
+      "t": "Írj egy mondatot: „Ha [helyzet], akkor [konkrét lépés].” Például: „Ha hazaérek, akkor először átöltözöm és kimegyek tíz percet sétálni.” Tegyél a naptárba emlékeztetőt, és egy hétig figyeld meg, hányszor sikerült."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* egyszerre egy tervet próbálj, és ha kisiklik, ne büntesd magad, hanem módosítsd."
+     },
+     {
+      "k": "p",
+      "t": "Melyik kényelmetlen érzést tudnád a héten tudatosan kibírni, anélkül hogy azonnal megszüntetnéd, és mit tennél helyette ugyanabban a percben?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "p",
+      "t": "**Egy gyakorlati megjegyzés a haladásról.** A változás ritkán lineáris. Lesznek jó hetek és kisiklások, és mindkettő információ. Ha a kisiklás után a következő lépés ugyanaz marad, mint ami eddig működött, a haladás megmarad. A kitartás nem azt jelenti, hogy sosem hibázol, hanem hogy a hibázás után mindig van következő lépés."
+     }
+    ],
+    "words": 305
+   },
+   {
+    "h": "Szakirodalom és korlátok",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A fejezet négy forrásra épül: a személyiségvonásként mért önkontroll és a viselkedés kapcsolatáról (102 vizsgálat), az önkontroll-kimerülésről (83 vizsgálat), annak előre regisztrált ismétléséről (23 laboratórium) és a nevelés és a serdülők önkontrollja összefüggéséről (191 cikk). Mindhárom csoportszintű adat, nagyrészt nem klinikai mintákon, és az okokat nem döntik el. Az ego-kimerülés hatásának létezését az ismétlés kétségessé tette.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Korlátok. Ez a szöveg saját fordítású, szakember nem lektorálta, a sávhatárok szerkesztői döntések. Nem diagnosztizál. Ha az önkontroll-nehézség mellé szerhasználat, tartós lehangoltság, reménytelenség vagy önsértő gondolatok társulnak, beszélj háziorvossal, pszichológussal vagy egy megbízható emberrel. A Lelki Elsősegély Telefonszolgálat (116-123) éjjel-nappal hívható, közvetlen veszélyben a 112."
+     }
+    ],
+    "words": 101
+   }
+  ]
+ },
  "ysq.ma": {
   "id": "ysq.ma",
   "title": "Bizalmatlanság / abúzus",
@@ -4897,6 +6256,2075 @@ export const chapters={
      }
     ],
     "words": 164
+   }
+  ]
+ },
+ "ysq.np": {
+  "id": "ysq.np",
+  "title": "Negativizmus és pesszimizmus",
+  "instrument": "ysq",
+  "tier": "A",
+  "status": "mintafejezet",
+  "review": "nincs",
+  "updated": "2026-12-14",
+  "sources": [
+   "schema",
+   "origins81",
+   "kovacs2020",
+   "tariq2021"
+  ],
+  "related": [
+   "ysq.ds",
+   "ysq.ei",
+   "ysq.fa",
+   "ysq.pu"
+  ],
+  "sections": [
+   {
+    "h": "Röviden",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A hétvége jól sikerült: kirándultál, jót ettél, a barátaid is jók voltak. Vasárnap este mégis az jár a fejedben, hogy hétfőn biztos baj lesz a munkahelyen, a tegnapi vita egy mondata rosszul sült el, és a nyaralás pénze is kevés lesz. A jó dolgok elhalványulnak, a rosszak előtérbe kerülnek.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A negativizmus és pesszimizmus séma azt jelenti, hogy a figyelmed tartósan a rossz oldalra áll: a veszteségre, a kudarcra, a hibára, a lehetséges bajra. A jó eseményeket kicsinyíted vagy átmenetinek látod, a rosszakat nagyítod, és a jövőt kedvezőtlenre becsülöd. Gyakran jár együtt aggodalmaskodással, óvatoskodással és azzal a hittel, hogy a bajra előre kell készülni.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "A pontszám azt mutatja, mennyire hangolódik rá a gondolkodásod a negatívra. Nem azt méri, hogy realista vagy-e: a reális gondolkodás a jót és a rosszat egyaránt látja. Itt a hangsúly eltolódik, és nehéz belőle kimozdulni."
+     },
+     {
+      "k": "p",
+      "t": "A pesszimizmus biztonságérzetet adhat („ha nem remélek, nem csalódom”), de ára van: a jó pillanatok nem töltenek fel, és a környezeted is elfáradhat.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Mi lett volna a mai nap, ha csak azt jegyzed meg, ami jól sikerült?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 175
+   },
+   {
+    "h": "Mit mér a skála, és mit nem",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A kérdések azt tapogatják, számítasz-e rá, hogy a dolgok rosszra fordulnak, mennyit időzöl a veszteségnél és a hibánál, és milyen nehezen tudsz örülni egy jó hírnek. Az 1–6-os válaszok átlaga az eredmény. Young sématerápiás elmélete adja a keretet; a tételek magyar változata helyi fordítás, hazai érvényességi vizsgálatot nem találtam."
+     },
+     {
+      "k": "p",
+      "t": "Nem azt méri, hogy depressziós vagy-e. A depresszió diagnózisa klinikai vizsgálatot kíván, és a kedvetlenség, alvásváltozás, érdektelenség és más tünetek együttesét jelenti. A pontszám csak a gondolkodás és a figyelem irányát mutatja. Nem azonos az aggodalmaskodással, a szorongásos zavarokkal és a valóban nehéz élethelyzettel, bár ezekkel kapcsolódhat. Aki nehéz időszakban él, reális okokból is magasabb értéket jelölhet."
+     }
+    ],
+    "words": 106
+   },
+   {
+    "h": "Hogyan működik",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A séma lényege egy szűrő. A tapasztalatok közül azt veszed észre és tárolod el, ami a rossz végkimenetelt támasztja alá, a jót pedig kivételnek vagy szerencsének könyveled el. Ez a szűrő gyors és automatikus, ezért a gondolataid „tényeknek” tűnnek."
+     },
+     {
+      "k": "p",
+      "t": "Valaki hallja a főnöke szavát: „Alapvetően elégedett vagyok, de a jelentés végén a számokat még finomítsd.” Három mondatból az utolsót viszi haza. Este azon gondolkodik, vajon rejtegetnek-e még többet, és másnap a kollégák arcát fürkészi.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A depresszió kutatásában a rágódás (rumináció) ismétlődő gondolkodás az érzelmileg fontos élményekről. Egy magyar kutatócsoport 2020-as metaanalízise 12 vizsgálat 2071 klinikai beteg adatát vizsgálta, és azt találta, hogy a depressziós és a bipoláris zavarban élők között a rágódás mértékében összességében nem volt szignifikáns különbség; a bipoláris betegek viszont több rágódást jeleztek a pozitív érzelmekről. A szerzők szerint a rágódás mindkét zavarban jelentős folyamat. Az elemzés csak néhány önbeszámolós vizsgálatra épült, és több módosító tényezőt nem tudtak vizsgálni.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "A rágódás és a negativizmus séma nem azonos, de rokon: mindkettő a negatív tartalom ismételgetésén és nagyításán alapul. Ez az adat azt sugallja, hogy a rágódás sokféle hangulati állapotban előfordul, és érdemes vele külön foglalkozni. Arra nem következtethetünk belőle, hogy a séma pontszáma depressziót vagy bipoláris zavart jelez.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "A pontszám változhat is: hosszabb stresszes időszak, betegség vagy veszteség után sokan átmenetileg magasabb értéket jelölnek. Ezért érdemes az eredményt a mostani élethelyzeteddel együtt olvasni, és később újra kitölteni."
+     }
+    ],
+    "words": 228
+   },
+   {
+    "h": "Honnan alakulhat ki",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Hogy a te negatív szűrőd honnan ered, azt a kérdőív nem árulja el. Az alábbi utak együtt is előfordulhatnak, és egyiket sem lehet bizonyosként állítani."
+     },
+     {
+      "k": "p",
+      "t": "Az elmélet szerint a séma olyan környezetben erősödhet, ahol a negatív gondolkodás modell volt: a szülők aggodalmaskodtak, a bajt jósolták, a jót kétkedéssel fogadták („ne örülj korán”). Máshol a gyerek hirtelen veszteséggel, betegséggel vagy bizonytalan helyzettel találkozott, és megtanulta, hogy a jó nem tart sokáig. Egy további útvonal a kritikus közeg: ahol a hibákat észrevették, a sikert természetesnek vették, ott a figyelem a hibára hangolódott. Előfordul, hogy a pesszimizmus védekezés: a rossz előre elképzelése kisebbíti a váratlan csalódás fájdalmát.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Hét adatbázisból összegyűjtött 24 vizsgálat (serdülők 10–18, fiatal felnőttek 19–29 évesek) alapján a sémák összesített mértéke és a depressziós tünetek között nagy korrelációt számoltak (r = 0,56; 95%-os CI: 0,49–0,63). A kapcsolat a leszakadás és elutasítás, a korlátozott önállóság és teljesítmény, illetve a másokra irányítottság területén kissé erősebbnek adódott. A kor és a nem nem módosította érdemben az eredményt.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "A negativizmus séma nem szerepel az említett területek között a vizsgálatban elkülönítve, ezért ebből közvetlenül nem lehet rá következtetni; az eredmény általánosan azt mutatja, hogy a korai sémák és a depressziós tünetek együtt járnak. A korrelációs adat nem jelzi az irányt.",
+      "layer": "magyarázat"
+     }
+    ],
+    "words": 203
+   },
+   {
+    "h": "Kielégítetlen szükségletek és belső konfliktus",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Itt a biztonság és az öröm szükséglete marad kielégítetlen: annak átélése, hogy a jóban meg lehet bízni, a rosszra fel lehet készülni, de nem kell benne lakni."
+     },
+     {
+      "k": "p",
+      "t": "**Megnyugvás.** Átéled, hogy a baj lehetősége nem jelenti, hogy be is következik."
+     },
+     {
+      "k": "p",
+      "t": "**Öröm befogadása.** Megengeded, hogy a jó pillanat jó legyen, és ne kelljen rögtön védekezned."
+     },
+     {
+      "k": "p",
+      "t": "**Támogatott bizonytalanság.** Tudod, hogy ha baj lesz, nem leszel egyedül."
+     },
+     {
+      "k": "p",
+      "t": "A belső konfliktus abban áll, hogy a pesszimizmus védelmet ígér a csalódás ellen, közben viszont elveszi az örömöt. A figyelem a lehetséges bajra szegezve fárasztó, és a jelen eltűnik."
+     }
+    ],
+    "words": 92
+   },
+   {
+    "h": "Hogyan néz ki az örökös készenlét a testben",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A negatív várakozás testi nyomot hagy: állandó feszültség a vállakban és a nyakban, gyomorgörcs, nyugtalan alvás, korai ébredés a gondolatok forgása miatt. Sokan úgy érzik, hogy a testük állandóan „készenléti üzemben” van."
+     },
+     {
+      "k": "p",
+      "t": "Ha a tünetek tartósak vagy erősek, vagy ha az alvás, étvágy és kedv tartósan romlik, érdemes orvosi és pszichológiai kivizsgálást kérni."
+     }
+    ],
+    "words": 53
+   },
+   {
+    "h": "Tipikus automatikus gondolatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A negativizmus mondatai általában a jóslat és a hibakeresés között ingadoznak."
+     },
+     {
+      "k": "ul",
+      "items": [
+       "„Úgyis rosszul sül el.”",
+       "„Ez túl szép ahhoz, hogy igaz legyen.”",
+       "„Mindig történik valami.”",
+       "„Nem érdemes remélni.”",
+       "„Ha jól alakul, az csak szerencse volt.”",
+       "„Biztos van valami hiba, amit nem látok.”",
+       "„Jobb, ha felkészülök a legrosszabbra.”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "A „jobb, ha felkészülök a legrosszabbra” különösen jellemző: a felkészülés célszerű, de itt nem terv, hanem állandó lelki jelenlét a rossz forgatókönyvben."
+     }
+    ],
+    "words": 69
+   },
+   {
+    "h": "Aktiváló helyzetek és fenntartó körök",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Leginkább változás, bizonytalanság, vizsgák, orvosi leletek, pénzügyi döntések és az olyan helyzetek váltják ki, ahol valami jól megy, és a „most biztos jön a baj” gondolat feltör. Fáradtságban, stresszben és magányban erősebb."
+     },
+     {
+      "k": "p",
+      "t": "A sémára három tipikus válaszmód adható.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "**Behódolás.** Elfogadod a negatív jóslatot, és a helyzethez igazodsz: nem kezdesz el semmit, mert „úgysem sikerül”."
+     },
+     {
+      "k": "p",
+      "t": "**Elkerülés.** Kerülöd a kockázatot és a reménykeltő helyzeteket: nem jelentkezel, nem tervezel, hogy ne érjen csalódás."
+     },
+     {
+      "k": "p",
+      "t": "**Túlkompenzálás.** Mindent ellenőrzöl, előre tervezel, aggodalmaskodsz, vagy a környezetet is a bajra figyelmezteted. Ez kimerít, és a környezet tehernek érezheti."
+     },
+     {
+      "k": "p",
+      "t": "A fenntartó kör: a negatív várakozás aggodalmat és elkerülést hoz, ez csökkenti a jó tapasztalatok esélyét, ami viszont megerősíti, hogy „nem is jön jó”."
+     }
+    ],
+    "words": 114
+   },
+   {
+    "h": "Életterületek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Párkapcsolat.** A pesszimizmus visszafoghatja az örömöt, és a társ úgy érezheti, hogy semmi nem elég jó. Közben az aggodalom a kapcsolatot védi, de a spontaneitás kárát látja."
+     },
+     {
+      "k": "p",
+      "t": "**Család.** A gyerekek átvehetik a szülő negatív látásmódját, vagy ellenhatásként elfordulhatnak."
+     },
+     {
+      "k": "p",
+      "t": "**Munka.** Alapos, előrelátó munkatárs lehetsz, de a kockázatvállalás és a hosszú távú tervezés nehezebb. A siker után is a hibákon járhat az eszed."
+     },
+     {
+      "k": "p",
+      "t": "**Barátság.** A panaszkodás vagy a borúlátás fáraszthatja a környezetet, ezért a barátságok egy része eltávolodhat."
+     },
+     {
+      "k": "p",
+      "t": "**Egészség.** Kisebb tünetnél is a legrosszabbra gondolhatsz, vagy az orvoshoz sem mersz menni. Az aggodalom és az elkerülés egyaránt veszélyes."
+     },
+     {
+      "k": "p",
+      "t": "**Pénz.** Az óvatosság hasznos lehet, de a kényszeres spórolás vagy a halogatott döntés is a negatív várakozás jele."
+     }
+    ],
+    "words": 114
+   },
+   {
+    "h": "Erősségek és vakfoltok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "*Erősségek.* Az óvatosság, az előrelátás és a hibák észrevétele értékes. Aki így gondolkodik, gyakran alapos, megbízható, jó kockázatbecslő, és ritkán csalódik váratlanul."
+     },
+     {
+      "k": "p",
+      "t": "*Vakfoltok.* A leggyakoribb, hogy a jó pillanatok nem töltik fel. Egy másik, hogy a környezet a negatívumot hallja, ezért nem kérdez vagy kevésbé számít rád. A harmadik, hogy a kitartó negatív jóslat önbeteljesítő lehet: ha nem próbálsz, nem is sikerülhet."
+     }
+    ],
+    "words": 62
+   },
+   {
+    "h": "Megkülönböztetés",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Depresszió.** Tartós lehangoltság, érdektelenség, energiahiány, alvás- és étvágyváltozás: ezek klinikai állapotot jelezhetnek, amit szakember tud megítélni. A séma gondolkodási minta, de depresszióval együtt is előfordulhat."
+     },
+     {
+      "k": "p",
+      "t": "**Szorongás és aggodalmaskodás.** Itt a jövőbeni fenyegetés miatti feszültség a fő; a negativizmus a kedvezőtlen várakozás és a jó kicsinyítése. A kettő gyakran fedi egymást."
+     },
+     {
+      "k": "p",
+      "t": "**Érzelmi gátoltság.** Az érzelmi gátoltságnál az érzelmek kifejezése van visszatartva; a negativizmusnál a figyelem tartalma torzul."
+     },
+     {
+      "k": "p",
+      "t": "**Realizmus.** A realista a jót és a rosszat egyaránt látja, és a rossz lehetőségére tervet készít. A séma ott kezdődik, ahol a rossz nem lehetőség, hanem vélt biztosság."
+     },
+     {
+      "k": "p",
+      "t": "**Valós nehézség.** Betegség, veszteség vagy szűkös anyagi helyzet reális alapot adhat a borúlátásnak. Ilyenkor nem a gondolkodás hibás, hanem a helyzet nehéz."
+     },
+     {
+      "k": "p",
+      "t": "**Kulturális minták.** Egyes közösségekben a „ne dicsekedj, mert elszólod” szemlélet elfogadott. A séma ott kezdődik, ahol ez megakadályozza az örömöt."
+     },
+     {
+      "k": "p",
+      "t": "Az átlag mellett érdemes megnézni, mely tételeknél jelöltél magas értéket: a jövőre, a veszteségre vagy az örömre vonatkozó kérdéseknél. Ez megmutatja, melyik területen kell a legtöbb figyelem."
+     }
+    ],
+    "words": 163
+   },
+   {
+    "h": "Alacsony, közepes és magas pontszám",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az eredmény 1 és 6 közötti átlag. A 2,7-es és 4,3-as határ az oldal saját konvenciója, nem közölt klinikai érték."
+     },
+     {
+      "k": "p",
+      "t": "**Alacsony.** A jót és a rosszat általában egyensúlyban látod. Ez nem jelenti, hogy sosem aggódsz, csak azt, hogy a negatívum nem uralja a figyelmedet."
+     },
+     {
+      "k": "p",
+      "t": "**Közepes.** Bizonyos területeken (pénz, egészség, kapcsolatok) a borúlátás erősebb. Érdemes megnézni, hol és milyen helyzetben."
+     },
+     {
+      "k": "p",
+      "t": "**Magas.** A rossz várakozás sokszor eldönti a napod hangulatát és a döntéseidet. Nem jellemhiba, nem diagnózis: arra utal, hogy a figyelem egyensúlyát érdemes gyakorolni, szükség esetén szakember társaságában."
+     }
+    ],
+    "words": 87
+   },
+   {
+    "h": "A figyelem átállítása",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A negatív szűrő nem kapcsolható ki egy mozdulattal, de a figyelem irányítható. Az alábbi lépések apró gyakorlatok."
+     },
+     {
+      "k": "p",
+      "t": "**A jó észrevétele.** Nem tagadása a rossznak: a jó kiegészítő információ. Naponta jegyezz le három dolgot, ami jól ment, és mi járult hozzá, hogy sikerült."
+     },
+     {
+      "k": "p",
+      "t": "**Jóslat-ellenőrzés.** Írd le a rossz jóslatodat és az esélyét százalékban. Utána jegyezd fel, mi történt valójában. Néhány hét múlva látod, milyen gyakran vált be."
+     },
+     {
+      "k": "p",
+      "t": "**Aggódási idő.** Jelölj ki napi tíz percet az aggodalmakra, és a nap többi részében halaszd el őket erre az időre. Ez csökkentheti a folyamatos rágódást."
+     },
+     {
+      "k": "p",
+      "t": "**Terv a legrosszabbra.** Ha valami valóban aggaszt, írd le, mit tennél, ha bekövetkezne. A terv megnyugtat, mert a bizonytalanság helyett cselekvést ad."
+     },
+     {
+      "k": "p",
+      "t": "**Öröm megállítása.** Amikor jó dolog történik, maradj ott egy percig, mielőtt a következő gondolatra váltasz."
+     }
+    ],
+    "words": 128
+   },
+   {
+    "h": "Jövőkép és remény",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A pesszimizmus legnagyobb költsége a jövőkép beszűkülése. Aki a jót eleve valószínűtlennek tartja, nem tervez, nem kezd bele, és ezzel kevesebb esélyt ad a kedvező kimenetnek."
+     },
+     {
+      "k": "p",
+      "t": "**Reális remény.** Nem kell mindenben bizakodni. Elég, ha a „nem biztos, hogy rossz lesz” mondat helyet kap a „biztosan rossz lesz” mellett."
+     },
+     {
+      "k": "p",
+      "t": "**Kis tervek.** Egy hétvégi program, egy tanfolyam, egy beszélgetés időpontja: apró, jövőbe mutató lépések, amelyek tapasztalatot adnak a kedvező kimenetről is."
+     },
+     {
+      "k": "p",
+      "t": "**A csalódás elviselése.** A pesszimizmus gyakran a csalódás elkerülésére szolgál. Érdemes külön gyakorolni, hogy a csalódás kellemetlen, de túlélhető: ha túl lettél rajta, a következő kevésbé fenyeget."
+     },
+     {
+      "k": "p",
+      "t": "**Közös gondolkodás.** Egy bizalmas ember kérdései („mi a legvalószínűbb kimenetel?”, „mi segítene, ha mégis baj lenne?”) kiegyensúlyozhatják a szűrőt anélkül, hogy kioktatna."
+     }
+    ],
+    "words": 118
+   },
+   {
+    "h": "Mi a különbség a megoldható és a megoldhatatlan aggodalom között?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Nem minden aggodalom ugyanaz. A megoldható aggodalomra („lejár az útlevelem”) tennivaló van: időpontot kérsz, intézed. A megoldhatatlan aggodalomra („mi lesz tíz év múlva?”) nincs közvetlen lépés, és a rágódás itt csak a feszültséget növeli."
+     },
+     {
+      "k": "p",
+      "t": "**Hogyan szortírozd?** Kérdezd meg: tehetek ma valamit ezért? Ha igen, írd le a lépést és az időpontot. Ha nem, jelöld „nem megoldható ma”-ként, és tereld át a figyelmet valamire, ami a jelenben van."
+     },
+     {
+      "k": "p",
+      "t": "**Mi segíthet a megoldhatatlannál?** Testmozgás, beszélgetés, légzés, kézzel végzett tevékenység. A cél nem az aggodalom megszüntetése, hanem az, hogy ne tölts vele több időt, mint ami a helyzethez szükséges."
+     }
+    ],
+    "words": 96
+   },
+   {
+    "h": "Mikor érdemes segítséget kérni?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Ha a negatív várakozás tartós, nehezíti a munkát és a kapcsolatokat, ha heteken át nem tudsz örülni semminek, vagy ha a jövőtől való félelem miatt kerülsz fontos döntéseket, érdemes pszichológussal vagy sématerápiában jártas szakemberrel beszélni. A beszélgetés nem kudarc: a minta jól ismert, és kis lépésekben formálható."
+     }
+    ],
+    "words": 47
+   },
+   {
+    "h": "Hogyan beszélj a környezeteddel?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A pesszimizmus a kapcsolatokban is megjelenik: a környezet gyakran a rossz híreket hallja tőled, és eltávolodik, vagy próbál lelket önteni beléd, ami frusztráló lehet mindkettőtöknek."
+     },
+     {
+      "k": "p",
+      "t": "**Mondd meg, mire van szükséged.** „Most nem megoldást keresek, csak szeretném elmondani” vagy „most szükségem van egy más nézőpontra”. A kettő különböző válaszra számít."
+     },
+     {
+      "k": "p",
+      "t": "**Jelezd az öröm mellett az aggodalmat is.** „Örülök neki, és egy kicsit félek is.” Ez őszintébb, mint a hallgatás, és a környezet jobban tud rá reagálni."
+     },
+     {
+      "k": "p",
+      "t": "**Kérdezd meg a másik nézőpontját.** Ha egy közeli ember szerint a helyzet nem olyan rossz, nem biztos, hogy tagad: lehet, hogy olyat lát, amit a szűrőd kiszűrt."
+     },
+     {
+      "k": "p",
+      "t": "**Hagyd, hogy segítsenek.** A negatív várakozás gyakran a segítség elfogadását is megnehezíti („úgysem tud segíteni”). Egy kisebb kérés kipróbálása korrigálhatja a jóslatot."
+     }
+    ],
+    "words": 124
+   },
+   {
+    "h": "Mi történik, ha beválik a jóslat?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Előfordul, hogy a rossz várakozás beigazolódik. Ilyenkor a séma azt üzeni: „látod, tudtam.” Érdemes ezt külön megvizsgálni, mert egyetlen beválás nem igazolja, hogy a legtöbb jóslat is helyes volt."
+     },
+     {
+      "k": "p",
+      "t": "**Számold a nem bevált jóslatokat is.** Az emlékezet a beváltakat jobban őrzi. A jóslat-napló ezt egyensúlyba hozza."
+     },
+     {
+      "k": "p",
+      "t": "**Különítsd el a hatást és a jóslatot.** Ha a rossz kimenetelt részben a saját elkerülésed okozta (nem jelentkeztél, ezért nem kaptad meg), a beválás nem a jóslatot, hanem a viselkedést igazolja."
+     },
+     {
+      "k": "p",
+      "t": "**A beválás után is kérdezz.** Mi volt benne, amire felkészültem? Mi segített? Mi az, ami nem lett olyan rossz, mint vártam? Ez a reális kép része, nem a negatív szűrő győzelme."
+     }
+    ],
+    "words": 108
+   },
+   {
+    "h": "Esetek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Zsófi, Gergő és Edit kitalált alak, valódi emberre nem hasonlítanak. Egy-egy elképzelhető menetet mutatnak, a tiéd más is lehet."
+     },
+     {
+      "k": "h3",
+      "t": "Zsófi, 30 éves, könyvelő"
+     },
+     {
+      "k": "p",
+      "t": "Zsófi sikeresen letette a szakvizsgát, de hazafelé azon járt az esze, hogy a szóbeli utolsó kérdésére rosszul válaszolt. A barátnői gratuláltak, ő viszont azt mondta: „Biztos valami hiba volt a rendszerben.” Egy hétig nem kereste az eredményt, mert úgy érezte, ha rosszat lát, még rosszabb lesz."
+     },
+     {
+      "k": "p",
+      "t": "Zsófinál a séma a jó eredményt is kétkedéssel fogadja, és a figyelem a lehetséges hibára szegeződik. Az elkerülés az eredmény megnézését is akadályozza.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A barátnője azt kérdezi:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Ha egy másik valakinek mondanák ezt az eredményt, mit mondanál neki?”",
+       "„Hogy örüljön. De én nem tudok.”",
+       "„Mi lenne, ha ma csak annyit mondanál: megcsináltam?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Zsófi elmosolyodik, és azt mondja: „Megcsináltam.” Este felírja a naplóba, hogy mi segített a vizsgán. Később mondja, hogy a szó hangosan kimondva furcsa volt, de jó."
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? A kétkedés az örömöt is elvitte; a mondat kimondása és a felírás lehetővé tette, hogy a siker valóság legyen."
+     },
+     {
+      "k": "p",
+      "t": "Mit mondanál egy barátodnak, ha azt hallanád tőle, amit magadnak mondasz?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Gergő, 52 éves, műszaki vezető"
+     },
+     {
+      "k": "p",
+      "t": "Gergő a munkahelyén ő a „rossz hírek embere”: minden projektnél felsorolja, mi mehet félre. Ezt a csapata értékeli, de egyre kevésbé hívják a kreatív megbeszélésekre. Otthon a családja azt mondja, hogy „sosem lehet örülni vele”. Gergő viszont úgy érzi, hogy ő csak védi őket."
+     },
+     {
+      "k": "p",
+      "t": "Gergőnél a séma a gondos óvatosság és a negatív várakozás keveréke. A munkában értékes, de a kapcsolatokban elszigetel.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A felesége egyszer megkérdezi:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Szerinted a gyerekek tudják, hogy te értük aggódsz?”",
+       "„Nem tudom. Szerintem azt hiszik, hogy dühös vagyok.”",
+       "„Mondd el nekik.”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Gergő a vacsoránál azt mondja a lányának: „Aggódom, hogy későn érsz haza, de örülök, hogy elmentél a barátaiddal.” A lánya meglepődik, és megölelte. Gergő megjegyzi: „Furcsa, hogy az aggodalmam szeretetnek hangzott.”"
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? Az aggodalom és az öröm kimondása együtt kevésbé volt fenyegető, mint a csak aggodalom. A környezet is másképp reagált."
+     },
+     {
+      "k": "p",
+      "t": "Melyik aggodalmadat tudnád úgy kimondani, hogy közben a mögötte lévő szeretetet is hallják?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Edit, 66 éves, nyugdíjas tanárnő"
+     },
+     {
+      "k": "p",
+      "t": "Edit férje két éve meghalt. A lányai szeretnék elvinni nyaralni, de Edit mindig azt mondja: „Minek, úgyis csak baj lesz.” A kertjét is elhanyagolja, mert „már úgysem érdemes”. A lánya aggódik, de nem tudja, mit mondjon."
+     },
+     {
+      "k": "p",
+      "t": "Editnél a gyász és a séma összefonódik: a veszteség a „nem érdemes remélni” gondolatot erősíti. Ebben az esetben nem csak séma, hanem gyász is jelen van, ami szakmai figyelmet kérhet.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A háziorvosa, aki az éves kontrollon megérzi a változást, megkérdezi:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Mi az, amit a legjobban hiányol az elmúlt két évből?”",
+       "„Hogy volt kinek főzni.”",
+       "„Van valaki, akinek most főzhetne?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Edit másnap felhívja a szomszédasszonyát, és meghívja ebédre. Később mondja a lányának: „Nem tudom, miért, de jó volt főzni.” Az orvos javasol gyászcsoportot is."
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? A veszteség feldolgozása és a séma külön szálak. A kis, konkrét tevékenység (főzés valakinek) hozta vissza az értelmet. Tartós lehangoltságnál szakember bevonása indokolt."
+     },
+     {
+      "k": "p",
+      "t": "Mi az, amit régen szívesen csináltál, és a „már úgysem érdemes” gondolat miatt abbahagytál?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "p",
+      "t": "**Mit mutat a három történet együtt?** Zsófi a jót nem fogadta be, Gergő az aggodalmat szeretetként nem hallatta, Edit a veszteség miatt feladott mindent. Mindhármuknál a változás egy apró, konkrét, kimondott vagy megtett lépéssel indult, és mindhármuknál volt valaki, aki a negatívumot nem vitatta, hanem mellé tett valami mást."
+     }
+    ],
+    "words": 549
+   },
+   {
+    "h": "Kommunikációs példák",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Példák arra, hogyan lehet másképp megfogalmazni a gondolataidat. Nem előírások."
+     },
+     {
+      "k": "ul",
+      "items": [
+       "„Úgyis rosszul sül el” helyett: „Lehet, hogy nehéz lesz, de megpróbálom.”",
+       "„Mindig baj van” helyett: „Most sok minden nehéz, de ez nem ugyanaz, mint mindig.”",
+       "Aggodalom megosztásakor: „Aggódom emiatt, és szeretném, ha együtt átgondolnánk.”",
+       "Dicséret után: „Köszönöm. Örülök neki, bár még nem tudom teljesen elhinni.”",
+       "Társ vagy barát felé: „Tudom, hogy ma borúlátó vagyok. Segít, ha meghallgatsz, nem kell megoldanod.”"
+      ]
+     }
+    ],
+    "words": 70
+   },
+   {
+    "h": "Gyakorlatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Kis kísérletek következnek. Ha a negatív gondolatok mellé tartós reménytelenség, értéktelenség vagy önsértő késztetés társul, ne várj: keress orvost, pszichológust vagy bizalmas embert, hívd a 116-123-at, közvetlen veszélyben a 112-t."
+     },
+     {
+      "k": "h3",
+      "t": "1. Három jó dolog"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a figyelem kiegyensúlyozása. *Idő:* két hét, napi öt perc."
+     },
+     {
+      "k": "p",
+      "t": "Esténként írj le három dolgot, ami jól ment, és mellé, mi járult hozzá. Ne kelljen nagy dolognak lennie."
+     },
+     {
+      "k": "p",
+      "t": "*Vigyázz:* ha a gyakorlat hamisnak tűnik, elég egy dolog; a cél a figyelem gyakorlása, nem az erőltetett pozitivitás."
+     },
+     {
+      "k": "h3",
+      "t": "2. Jóslat-napló"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a negatív jóslatok pontosságának ellenőrzése. *Idő:* három hét."
+     },
+     {
+      "k": "p",
+      "t": "Írd le a jóslatodat, az esélyét százalékban, és később a valós kimenetet. A hét végén nézd meg, hányszor volt igazad."
+     },
+     {
+      "k": "p",
+      "t": "*Vigyázz:* ha a jóslatok többsége beválik, az fontos információ: lehet, hogy valós nehézségről van szó, és segítséget érdemes kérni."
+     },
+     {
+      "k": "h3",
+      "t": "3. Aggódási idő"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a folyamatos rágódás korlátozása. *Idő:* egy hét."
+     },
+     {
+      "k": "p",
+      "t": "Napi tíz percet szánj aggodalmakra, lehetőleg mindig ugyanabban az időpontban. Közben jegyezd fel őket, és nézd meg, mi tartozik megoldható problémához."
+     },
+     {
+      "k": "p",
+      "t": "*Vigyázz:* ha az aggodalmak erősödnek vagy pánikroham jelentkezik, szakítsd meg és kérj segítséget."
+     },
+     {
+      "k": "h3",
+      "t": "4. Öröm megállítása"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a jó pillanat befogadása. *Idő:* egy hét."
+     },
+     {
+      "k": "p",
+      "t": "Naponta egyszer, amikor valami jó történik, állj meg egy percre, és figyeld meg, mit érzel a testedben."
+     },
+     {
+      "k": "p",
+      "t": "*Vigyázz:* ha az öröm hirtelen szorongást vált ki, ne kényszerítsd magad; lassan, rövidebb időkkel próbáld."
+     }
+    ],
+    "words": 218
+   },
+   {
+    "h": "Szakirodalom és korlátok",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Két metaanalízisre támaszkodtam: az egyik a rágódást hasonlította össze depressziós és bipoláris zavarban (12 vizsgálat, 2071 fő), a másik a sémák és a depresszió kapcsolatát vizsgálta fiataloknál (24 vizsgálat). Csoportszintű adatok, az ok-okozati irányt nem döntik el. A rágódás nem egyenlő a negativizmus sémával, és a pontszám betegséget nem jelez.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "A szöveg határai: saját szerkesztés, szakmai lektorálás nélkül; nem állít diagnózist, a sávok nem klinikai küszöbök. Ha heteken át lehangolt vagy reménytelen vagy, romlik az alvásod, az étvágyad vagy a munkád, esetleg önsértő gondolatok jönnek, kérj segítséget háziorvostól, pszichológustól vagy valakitől, akiben bízol. A 116-123-as Lelki Elsősegély Telefonszolgálat éjjel-nappal hívható, közvetlen veszélyben a 112."
+     }
+    ],
+    "words": 104
+   }
+  ]
+ },
+ "ysq.pu": {
+  "id": "ysq.pu",
+  "title": "Büntető készenlét",
+  "instrument": "ysq",
+  "tier": "A",
+  "status": "mintafejezet",
+  "review": "nincs",
+  "updated": "2026-12-14",
+  "sources": [
+   "schema",
+   "origins81",
+   "low2020",
+   "wakelin2022",
+   "macbeth2012"
+  ],
+  "related": [
+   "ysq.us",
+   "ysq.ds",
+   "ysq.fa",
+   "ysq.ei"
+  ],
+  "sections": [
+   {
+    "h": "Röviden",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A kollégád elfelejtett visszahívni egy ügyfelet. Te nem szóltál rá, de az egész délutánt azzal töltöd, hogy magadban elmondod, mi mindent kellene tennie. Este egy saját apró hibádon, egy rosszul megírt mondaton fordul meg a gondolatod, és még a vacsoránál is azt mérlegeled, milyen büntetést érdemelnél érte.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A büntető készenlét sémája azt a belső meggyőződést jelenti, hogy aki hibázik, azt szigorúan meg kell büntetni. Ez magunkra és másokra egyaránt vonatkozik: nehéz megbocsátani, nehéz figyelembe venni a körülményeket, és gyorsan jön a harag, a türelmetlenség vagy a megvetés. A büntetés itt nem mindig kimondott, lehet csak belső ítélet, hideg távolságtartás vagy elégtelenség-érzés.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "A pontszám azt mutatja meg, mennyire jelen van benned a szigorú belső bíró. Nem azt állítja, hogy rossz ember vagy, és nem is azt, hogy az igazságérzeted téves: a következetesség és a méltányosság érték."
+     },
+     {
+      "k": "p",
+      "t": "A séma ára gyakran a kapcsolatokban és a belső békében jelentkezik: ha minden hibára szigorúság a válasz, a tanulás és a közelség kevesebb teret kap.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Kinek a hibáját tudod a legnehezebben megbocsátani, és mit mondana róla egy kívülálló, aki ismeri a körülményeket?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 177
+   },
+   {
+    "h": "Mit mér a skála, és mit nem",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A tételek azt firtatják, mennyire tartod természetesnek, hogy a hibát szigorú következménynek kell követnie, mennyire nehezen bocsátasz meg magadnak és másoknak, és mennyire fogy el a türelmed, ha valaki nem felel meg a várakozásnak. Hatfokú válaszok átlaga adja az eredményt. A háttér Young sématerápiás elmélete; a magyar szöveg helyi fordítás, az angol eredetivel tételenként még nem vetették egybe."
+     },
+     {
+      "k": "p",
+      "t": "A pontszám nem azonos a harag- vagy agressziókezelési problémával, a személyiségzavarral vagy a haragtartással mint klinikai jelenséggel. Nem mond ítéletet az igazságérzetedről, és nem azt méri, hogy mennyire vagy kritikus a munkádban. A skála a belső hozzáállást rögzíti, amely helyzettől és ember szerint is eltérhet."
+     }
+    ],
+    "words": 103
+   },
+   {
+    "h": "Hogyan működik",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A séma két irányba is működhet. Befelé ostorozásként: a hiba után belső vád, önmegvetés, a jó dolgok megtagadása („nem érdemlem meg”). Kifelé szigorúságként: másoknak nem bocsátasz meg, kevés türelmed van a lassabb vagy hibázó emberekkel, és a körülményeket kifogásnak tartod."
+     },
+     {
+      "k": "p",
+      "t": "Valaki egy rossz döntés után hetekig magát gyötri, pedig senki más nem emlékszik rá. Később a párja ugyanilyen kisebb hibát követ el, és ő hideg csendben hetekig nem szól hozzá. Mindkét esetben ugyanaz a szabály működik: a hiba bűn, a bűnért pedig lakolni kell.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Egy metaanalízis 49 követéses vizsgálat (56 független hatásméret, 3277 beteg) alapján azt találta, hogy a kezelés előtti magasabb önkritika gyengébb pszichoterápiás eredménnyel függ össze (r = –0,20, 95%-os konfidenciaintervallum –0,25 és –0,16 között). Az összefüggés erősebb volt bizonyos zavaroknál, például evészavaroknál. Az önkritika változásáról szóló vizsgálatok eredménye ellentmondásos volt. Ez csoportszintű összefüggés, nem jósolja meg egy ember kimenetelét.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Vagyis a szigorú belső hang nem a változás motorja, hanem inkább akadálya lehet: aki folyamatosan ítél, nehezebben tanul a hibáiból.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "A séma működésére jellemző, hogy a szigor logikusnak és igazságosnak tűnik. A belső bíró nem kegyetlenségből ítélkezik, hanem azért, mert úgy érzi, a hiba következmény nélkül maradása igazságtalan és veszélyes. Ez az érvelés megmagyarázza, miért nehéz elengedni: a szigor elengedése ilyenkor a rend elengedésének érződik."
+     },
+     {
+      "k": "p",
+      "t": "Mindkét irány fenntartja a másikat: aki magával szigorú, hajlamos a másokkal szemben is annak lenni, és fordítva, mert ugyanaz a belső szabály működik mindkét helyen."
+     }
+    ],
+    "words": 231
+   },
+   {
+    "h": "Honnan alakulhat ki",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az eredetről a kérdőív semmit nem tud. Ami következik, csak lehetséges útvonal, amely másokkal keveredhet, és egyik sem biztos magyarázat."
+     },
+     {
+      "k": "p",
+      "t": "Az elmélet szerint a séma olyan környezetben gyökerezhet, ahol a hibát szigorú vagy hideg büntetés követte: kiabálás, megszégyenítés, szeretet-visszavonás, elvárás a tökéletes viselkedésre. A gyerek ilyenkor átveheti a büntető hangot, és később maga mond ítéletet magán, vagy másokon. Máshol a minta a felnőttek egymás közötti viszonyából tanulódott: a szülők megbocsátás nélküli, haragtartó légköre. Egy harmadik út a szorongás kezelése: aki úgy érzi, a világ veszélyes és a hibák következményei súlyosak, az szigorú szabályokkal próbálja visszaszerezni az ellenőrzést.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Nem szükséges, hogy valaki bántalmazást éljen át ahhoz, hogy a séma kialakuljon: egy teljesítmény- vagy erkölcsi értékekre épülő, nagyon szigorú családi vagy vallási közeg is elegendő lehet. Ugyanez a minta ritkábban a temperamentumból és a környezet kölcsönhatásából is magyarázható.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Fontos különbséget tenni a hiba és a hibázó között. A séma a kettőt összevonja: a hibából az emberre ítélet lesz. A változás egyik első lépése ezek szétválasztása: a viselkedés lehet elfogadhatatlan anélkül, hogy a személyt elutasítanád.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "A séma sokszor úgy működik, hogy a környezet a szigort értékként látja: a következetes, igazságos ember tekintélyt kelt. Ezért a változás nem az értékek feladása, hanem egy másféle kifejezésük: ugyanaz az igazságérzet, amelyben helye van a megértésnek, a következetesség mellett pedig a kapcsolat megőrzése is cél."
+     }
+    ],
+    "words": 218
+   },
+   {
+    "h": "Kielégítetlen szükségletek és belső konfliktus",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A mögöttes szükséglet a megbocsátás, a megértés és a biztonságos hibázás: az a tapasztalat, hogy egy hiba után is érték maradsz, és a kapcsolat helyreállítható."
+     },
+     {
+      "k": "p",
+      "t": "**Biztonságos hibázás.** A hiba lehetősége nem veszélyezteti a kapcsolatot."
+     },
+     {
+      "k": "p",
+      "t": "**Megértés.** Az a tapasztalat, hogy valaki a körülményeidet is látja, nem csak a végeredményt."
+     },
+     {
+      "k": "p",
+      "t": "**Helyreállítás.** A hibát jóvátétel és tanulás követi, nem pusztán büntetés."
+     },
+     {
+      "k": "p",
+      "t": "A belső konfliktus abban áll, hogy a szigor védelmet ígér a jövőbeli hibák ellen, miközben fenntartja azt a feszültséget, amelytől védeni akarna. A kemény belső bíró és a megértésre vágyó rész gyakran egyszerre szólal meg."
+     }
+    ],
+    "words": 93
+   },
+   {
+    "h": "Hogyan néz ki a büntető hang a testben",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A belső vád vagy a harag a testben feszültségként jelenik meg: összeszorított állkapocs, hideg, merev tartás, kipirult arc, gyors szívverés, hasi feszülés. Magunkra irányulva fáradtság, lehangoltság, nehéz mellkas, a testtől való elfordulás is jelezheti."
+     },
+     {
+      "k": "p",
+      "t": "Ha ezek az érzések gyakoriak és elviselhetetlenek, vagy ha a harag miatt félsz, hogy elveszíted az uralmat, érdemes szakemberrel beszélni."
+     }
+    ],
+    "words": 54
+   },
+   {
+    "h": "A harag és a szigor árnyalatai",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A büntető készenlét nem egyetlen érzelem, hanem több rétegű: a felszínen a harag, alatta gyakran a csalódottság, a fájdalom vagy a félelem áll. Aki szigorú, ritkán érzi magát nyugodtnak: a szigor általában feszültséggel és fáradtsággal jár."
+     },
+     {
+      "k": "p",
+      "t": "**A harag felszíne.** Ítélkező mondatok, hideg csend, éles hang, megtorló gondolatok. Ez a látható réteg, és a környezet leginkább ezt érzékeli."
+     },
+     {
+      "k": "p",
+      "t": "**A csalódottság rétege.** „Azt hittem, számíthatok rád.” Itt a vágy egy megbízható, jóindulatú kapcsolat iránt jelenik meg, amely nem teljesült."
+     },
+     {
+      "k": "p",
+      "t": "**A fájdalom rétege.** A hiba valóban bántott: sértett a bizalmatlanság, a figyelmetlenség vagy a hűtlenség. A szigor ilyenkor védelem, amely a fájdalmat fedi."
+     },
+     {
+      "k": "p",
+      "t": "**A félelem rétege.** „Ha nem vagyok szigorú, újra megtörténhet.” A szigor a jövőbeli sebezhetőség elleni védekezés."
+     },
+     {
+      "k": "p",
+      "t": "Ha az alsóbb rétegeket is meg tudod nevezni, a szigor gyakran enyhül, mert a mögötte álló szükséglet kimondhatóvá válik: „megsértődtem”, „féltem”, „hiányzott a törődés”. Ez a kimondás sokszor hatékonyabban hat, mint a büntetés."
+     }
+    ],
+    "words": 149
+   },
+   {
+    "h": "Bocsánatkérés és megbocsátás",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A séma a bocsánatkérést és a megbocsátást is nehézzé teszi. Aki szigorú másokkal, gyakran magával is az, ezért a saját hibáit nehéz bevallani: a bocsánatkérés a saját büntetésének elfogadását jelentené."
+     },
+     {
+      "k": "p",
+      "t": "**A bocsánatkérés összetevői.** A tényszerű elismerés („ezt tettem”), a hatás felismerése („ez neked ezt okozta”), a felelősség vállalása (kifogás nélkül) és a jóvátétel vagy változtatás vállalása. Nem kell önmegvetéssel kísérni: a „rettenetes ember vagyok” kijelentés valójában a figyelmet a bocsánatkérőre tereli."
+     },
+     {
+      "k": "p",
+      "t": "**A megbocsátás nem felejtés.** A megbocsátás azt jelenti, hogy lemondasz a megtorlásról, és eldöntöd, hogyan viszonyulsz a jövőben. Nem kötelező érzelem, hanem folyamat, amely hetekig vagy évekig tarthat, és nem jelent bizalmat vagy a kapcsolat folytatását."
+     },
+     {
+      "k": "p",
+      "t": "**A határok megmaradnak.** Aki megbocsát, továbbra is meghúzhatja a határait: dönthet úgy, hogy a másikat nem engedi közel, vagy hogy feltételeket szab. A szigor és a határ nem azonos."
+     }
+    ],
+    "words": 136
+   },
+   {
+    "h": "Tipikus automatikus gondolatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A büntető hang tömör, ítélő mondatokban szólal meg."
+     },
+     {
+      "k": "ul",
+      "items": [
+       "„Ezt nem lehet megbocsátani.”",
+       "„Aki hibázik, annak lakolnia kell.”",
+       "„Megérdemli, ami történt.”",
+       "„Nem érdemlem meg, hogy jól érezzem magam.”",
+       "„Ha most engedek, legközelebb megint megteszi.”",
+       "„Ezt nekem is meg kellene fizetnem.”",
+       "„Mi az ürügye ezúttal?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "A „ha engedek, megint megteszi” gondolat azt a hiedelmet fejezi ki, hogy csak a szigor tartja kordában a hibázást. Ennek igazságtartalma kapcsolatonként más, de a séma általánosítja, és minden helyzetre ráveti."
+     }
+    ],
+    "words": 74
+   },
+   {
+    "h": "Aktiváló helyzetek és fenntartó körök",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Leginkább akkor lép működésbe, ha valaki megsért egy szabályt vagy elvárást: késés, megígért dolog elmaradása, figyelmetlenség, hűtlenség, a saját hibád, a gyerek rossz viselkedése. A fáradtság, a stressz és az igazságtalanság érzése erősíti."
+     },
+     {
+      "k": "p",
+      "t": "A sémára háromféle válasz adható.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "**Behódolás.** Elfogadod a szigorú szabályt, és eszerint ítélkezel: magadat és másokat is. A harag vagy az önmarcangolás természetesnek tűnik."
+     },
+     {
+      "k": "p",
+      "t": "**Elkerülés.** Eltolsz magadtól minden helyzetet, amelyben hibázhatnál vagy ítélkezhetnél: nem vállalsz felelősséget, nem kérsz bocsánatot, kerülöd a konfliktust. A feszültség ilyenkor lappang."
+     },
+     {
+      "k": "p",
+      "t": "**Túlkompenzálás.** Kivételesen engedékeny vagy, vagy túlzottan elnéző: nem mersz ítélni, mert félsz a saját szigorodtól. Később váratlanul, nagy erővel törhet ki a harag."
+     },
+     {
+      "k": "p",
+      "t": "A fenntartó kör: a szigor rövid távon rendet és kontrollérzést ad, hosszú távon viszont a környezet elhúzódik vagy védekezik, ami tovább erősíti a „nem megbízható emberek” hiedelmét."
+     },
+     {
+      "k": "p",
+      "t": "Egy 2012-es metaanalízis szerint az önegyüttérzés és a pszichés tünetek között erős negatív összefüggés van (r = –0,54, 95%-os konfidenciaintervallum –0,57 és –0,51 között; 14 vizsgálat, 20 minta). A szerzők nagy heterogenitást találtak, és nem mutattak ki publikációs torzítást. Az eredmény korrelációs, nem mutatja az ok-okozati irányt.",
+      "layer": "kutatás"
+     }
+    ],
+    "words": 175
+   },
+   {
+    "h": "Életterületek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Párkapcsolat.** A bocsánatkérés és a megbocsátás nehézsége, hosszú ideig fennmaradó harag, hideg csend. A társ gyakran azt érzi, hogy hibázni itt nem biztonságos."
+     },
+     {
+      "k": "p",
+      "t": "**Család és szülőség.** A gyerekek hibáira adott szigorú válasz, a „megérdemli” logika. A szigorú nevelés gyakran szeretetből fakad, de a gyerek számára fenyegetésként élhető meg."
+     },
+     {
+      "k": "p",
+      "t": "**Munka.** A kollégákkal vagy a beosztottakkal szemben elvárt tökéletesség, a türelmetlenség és az ítélkezés. Magaddal szemben ugyanez, hajszolás és önostorozás."
+     },
+     {
+      "k": "p",
+      "t": "**Barátság.** A kisebb sértések hosszú ideig megmaradnak, és a kapcsolat elhidegül. Sokan inkább elkerülik az embereket, mint hogy megbocsássanak."
+     },
+     {
+      "k": "p",
+      "t": "**Egészség.** A testi vagy lelki gondozás megtagadása („nem érdemlem meg”), a gyógyulás késleltetése, a bűntudat miatti önsorsrontó szokások."
+     },
+     {
+      "k": "p",
+      "t": "**Társadalmi nézetek.** A büntetés iránti erős igény a közéleti vitákban. Ez önmagában nem séma, de ha az ítélkezés a mindennapi kapcsolatokat is uralja, érdemes figyelni rá."
+     }
+    ],
+    "words": 131
+   },
+   {
+    "h": "Erősségek és vakfoltok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "*Erősségek.* Akinek ez a mintája, annak jellemzően erős az igazságérzete, következetes és felelősségteljes. Az értékeihez hű marad, és kiáll mellettük."
+     },
+     {
+      "k": "p",
+      "t": "*Vakfoltok.* A leggyakoribb, hogy a szigor elriasztja a környezetet, és a hibázás titokká válik. Egy másik, hogy a megbocsátás hiánya fenntartja a fájdalmat: aki nem tud megbocsátani, sokszor maga is bennmarad a sérelemben. A harmadik, hogy az önmagával szembeni szigor kimerít és lehangol."
+     },
+     {
+      "k": "p",
+      "t": "Hasznos kérdés a megkülönböztetéshez: a szigorod a hibázás utáni tanulást szolgálja, vagy a hibázó lakolását? Az előbbi tanulási, a második büntetési szemlélet, és a séma ez utóbbira jellemző."
+     }
+    ],
+    "words": 91
+   },
+   {
+    "h": "Megkülönböztetés",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Könyörtelen mércék.** Ott a mérce az elvárás a teljesítményre; itt a hiba utáni büntetés a fő kérdés. A kettő gyakran együtt jár."
+     },
+     {
+      "k": "p",
+      "t": "**Fogyatékosság és szégyen.** A szégyennél az a fő meggyőződés, hogy te magad hibás vagy; itt a hibához kapcsolódó büntetési igény áll középen."
+     },
+     {
+      "k": "p",
+      "t": "**Bizalmatlanság.** Ott a másik szándékától való félelem; itt a másik hibájának megtorlása."
+     },
+     {
+      "k": "p",
+      "t": "**Haragkezelési nehézség vagy indulatkitörés.** Ha a harag kontrollálhatatlan, másokat vagy magadat fenyegeti, vagy tettlegességhez vezet, szakmai segítség szükséges."
+     },
+     {
+      "k": "p",
+      "t": "**Depresszió.** Az erős önvád, értéktelenség-érzés és reménytelenség depressziós állapotban is megjelenhet, ezért tartós lehangoltság esetén érdemes szakemberhez fordulni."
+     },
+     {
+      "k": "p",
+      "t": "**Erkölcsi meggyőződés.** Az erkölcsi elvekhez való ragaszkodás önmagában nem séma. Az a kérdés, hogy az elveket rugalmasan alkalmazod-e, és megfér-e mellettük a megértés."
+     }
+    ],
+    "words": 115
+   },
+   {
+    "h": "Alacsony, közepes és magas pontszám",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az eredmény 1 és 6 közé eső átlag, a sávok a skála szélső harmadait jelölik (2,7 és 4,3). Ezek szerkesztői megállapodások, nem publikált határértékek."
+     },
+     {
+      "k": "p",
+      "t": "**Alacsony.** Többnyire megbocsátó vagy magaddal és másokkal, és a hibát tanulási lehetőségnek látod. Ez nem jelenti, hogy nincsenek határaid."
+     },
+     {
+      "k": "p",
+      "t": "**Közepes.** Bizonyos helyzetekben (munka, szülőség) szigorúbb vagy, máshol megértőbb. Érdemes megnézni, melyik területen a legnagyobb a feszültség."
+     },
+     {
+      "k": "p",
+      "t": "**Magas.** A szigorú belső hang és a harag gyakran irányítja a viselkedésedet. Ez nem jellemhiba és nem diagnózis: jelzés, hogy érdemes a megbocsátás, a megértés és a helyreállítás készségeit gyakorolni."
+     }
+    ],
+    "words": 90
+   },
+   {
+    "h": "Igazságérzet és szigor: hol a különbség?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az igazságérzet érték, és a séma nem ellene szól. A kérdés az, hogy a szigor arányos-e, helyreállítást szolgál-e, és hagy-e teret a megértésnek."
+     },
+     {
+      "k": "p",
+      "t": "**Az arányosság kérdése.** A hibára adott válasz nagysága tükrözi-e a hiba súlyát? A séma gyakran ugyanúgy reagál egy elfelejtett üzenetre, mint egy komoly árulásra."
+     },
+     {
+      "k": "p",
+      "t": "**A cél kérdése.** Mit akarsz elérni a szigorral: tanulást, védelmet vagy megtorlást? Ha a cél a tanulás vagy a védelem, a szigor sokszor kevesebb, a világos kommunikáció több eredményt hoz."
+     },
+     {
+      "k": "p",
+      "t": "**A körülmények kérdése.** Mit tudsz a másik helyzetéről, szándékáról, terheiről? A séma a körülményeket kifogásnak minősíti, pedig a megértés nem azonos a hibázás elfogadásával."
+     },
+     {
+      "k": "p",
+      "t": "**A jóvátétel kérdése.** Mi hozná helyre a kárt? A büntetés nem mindig jóvátétel: sok esetben a bocsánatkérés, a magyarázat vagy a változtatás többet ér."
+     }
+    ],
+    "words": 125
+   },
+   {
+    "h": "Önegyüttérzés mint ellensúly",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A kutatások szerint az önegyüttérzés az önkritika enyhítésének egyik ígéretes útja. Az önegyüttérzés három összetevője a kedvesség önmagunkhoz, a közös emberi tapasztalat felismerése („mások is hibáznak”) és a tudatos jelenlét (a fájdalom észlelése anélkül, hogy elnyomnánk vagy eltúlozzuk)."
+     },
+     {
+      "k": "p",
+      "t": "Egy 2022-es metaanalízis 19 véletlen besorolású vizsgálat (összesen 1350 résztvevő) adatait összegezte, és azt találta, hogy az önegyüttérzésre épülő beavatkozások közepes mértékben csökkentették az önkritikát a kontrollcsoporthoz képest (Hedges g = 0,51; 95%-os konfidenciaintervallum 0,33–0,69). Hosszabb beavatkozásokkal és passzív kontrollcsoporthoz mérve nagyobb volt a csökkenés. A vizsgálatok minősége közepes volt, ezért az eredményt ígéretesnek, nem véglegesnek tekintik.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Az önegyüttérzés nem engedékenység és nem lemondás a mércéről: a cél, hogy a hibára való reakció ne a támadás, hanem a támogató korrekció legyen. Sokan attól tartanak, hogy az önegyüttérzés ellazítaná őket. A kutatás ezt nem igazolja, de a saját tapasztalatod a mérvadó: érdemes kipróbálni, mi történik, ha a hibára nem büntetéssel, hanem érthetően reagálsz.",
+      "layer": "magyarázat"
+     }
+    ],
+    "words": 149
+   },
+   {
+    "h": "Esetek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Tamás, Lilla és Gizella kitalált szereplők, valós emberre nem utalnak. A mintát mutatják meg, a te helyzeted másként is alakulhat."
+     },
+     {
+      "k": "h3",
+      "t": "Tamás, 44 éves, műszakvezető"
+     },
+     {
+      "k": "p",
+      "t": "Tamás megbízható, pontos vezető, de a csapata fél tőle. Ha valaki hibázik, Tamás hűvös, éles hangon kérdőre vonja, és hetekig emlékezteti rá. A múltkori hiba után az egyik munkatársa felmondott. Tamás ezt úgy éli meg, hogy „ő nem bírta a rendet”, de éjjel sokszor azon rágódik, mit csinált rosszul."
+     },
+     {
+      "k": "p",
+      "t": "Tamás a szigorral védi a munka minőségét, de elveszíti az embereket. A saját hibáit is hasonló szigorral kezeli, ezért nem mer kérdezni, ha elakad.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Egy kollégája megkérdezi:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Mikor hibáztál utoljára, és mit szóltak hozzá?”",
+       "„Elszámoltam egy rendelést. Magamnak szóltam be hetekig.”",
+       "„És ha a beosztottad csinálja ugyanezt?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Tamás hosszan hallgat, aztán így szól: „Annak is szólnék.” Aztán hozzáteszi: „De nem hetekig.” A következő héten megpróbál egy hibát egyszer, tárgyilagosan megbeszélni, és utána lezárni."
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? A kérdés a saját mércét tükrözte vissza: Tamás megérezte, hogy magával és a csapatával szemben azonos szigort alkalmaz. Egy mondat, amely lezárja a témát, új lehetőség volt."
+     },
+     {
+      "k": "p",
+      "t": "Mikor adtál utoljára egy hibára tárgyilagos választ, és utána valóban lezártad a témát?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Lilla, 31 éves, könyvelő"
+     },
+     {
+      "k": "p",
+      "t": "Lilla a párját egy kisebb hűtlenségi esemény miatt egy éve nem tudja megbocsátani. A férfi bocsánatot kért, elismerte a hibáját, és terápiába is jár. Lilla mégis újra és újra felhozza, és hideg csenddel válaszol, ha a párja örülni próbál. Titokban fél, hogy ha megbocsát, újra megsebezhetik."
+     },
+     {
+      "k": "p",
+      "t": "Lillánál a büntetés védelmi szerepet is betölt: a távolság biztonságot ad. A megbocsátás hiánya viszont fenntartja a sebet, és tönkreteszi a közelséget, amelyre vágyik.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A párterapeutájuk megjegyzi:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„A megbocsátás nem azt jelenti, hogy helyes volt, ami történt.”",
+       "„Hanem?”",
+       "„Hogy eldöntöd, mit kezdesz vele a jövőben. Nem muszáj ma dönteni.”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Lilla kezdetben nem ért egyet, de a következő hónapokban elkezdi külön kezelni a kérdést: mi az, amit bocsánattal lezárhat, és mi az, amit újra kell építeni (bizalom, átláthatóság). A hideg csend lassan oldódik."
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? A megbocsátás és a bizalom nem ugyanaz: az egyik döntés, a másik lassan épül. A séma ezt gyakran összekeveri."
+     },
+     {
+      "k": "p",
+      "t": "Mit jelentene számodra a megbocsátás, ha nem kellene egyben a bizalommal és a felejtéssel is járnia?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Gizella, 67 éves, nyugdíjas"
+     },
+     {
+      "k": "p",
+      "t": "Gizella a lányával évek óta feszült viszonyban él, mert a lánya szerinte „nem becsülte meg” a családi hagyományokat. A lánya egyre ritkábban látogatja. Gizella magában sokszor szemrehányást tesz magának is: elég jó anya voltam-e? A nagyfiával is hűvös, mert „ő is ugyanolyan lesz”."
+     },
+     {
+      "k": "p",
+      "t": "A séma Gizellánál generációkon átívelő szigorként jelenik meg. Ahogy ő is megkapta gyerekként a szigort, úgy adta tovább, és most a magány az ára.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Gizella a háziorvosa tanácsára beszélgetőcsoportba jár. Egy alkalommal így szól:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Én csak azt akartam, hogy rendes emberek legyenek.”",
+       "„Sikerült. Most azt kérdezem: mit szeretnél, hogy a lányod lásson önben?”",
+       "„Hogy szeretem.”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Gizella egy levelet ír a lányának, amelyben nem a múltról, hanem arról szól, hogy hiányzik neki. A lány nem válaszol azonnal, de egy hét múlva felhívja."
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? A szigor mögött szeretet és félelem is volt. A levél azt az üzenetet vitte át, amelyet a szigor eddig elnyomott."
+     },
+     {
+      "k": "p",
+      "t": "Mi az az üzenet, amelyet a szigor mögött szeretnél átadni valakinek, és hogyan mondanád ki a szigor nélkül?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "p",
+      "t": "**Mit mutat a három történet együtt?** Tamás hibákra reagál szigorral, Lilla a megbocsátást összekeveri a bizalommal, Gizella a szigort adja tovább. Mindhármuknál a szigor mögött értékek és félelem is állt, és mindhármuknál a változást nem az igazságérzet feladása, hanem egy új kifejezési forma hozta: egy lezáró mondat, egy különválasztott kérdés, egy levél."
+     }
+    ],
+    "words": 580
+   },
+   {
+    "h": "Kommunikációs példák",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Példák arra, hogyan lehet ítélkezés nélkül jelezni egy problémát. Nem előírások."
+     },
+     {
+      "k": "ul",
+      "items": [
+       "Ehelyett: „Ezt hogy tehetted?” Próbáld így: „Ez engem megviselt. Segítesz megérteni, mi történt?”",
+       "Ehelyett: hideg csend. Próbáld így: „Most haragszom. Szeretnék visszatérni rá, ha lenyugodtam.”",
+       "Ehelyett: „Mindig ezt csinálod.” Próbáld így: „Ez a mostani eset zavart, és szeretném megbeszélni.”",
+       "Ehelyett: magad ostorozása. Próbáld így: „Hibáztam. Ezt javítom, és ebből ezt tanulom.”",
+       "Ehelyett: megtorlás. Próbáld így: „Mit tehetnénk, hogy ez legközelebb másképp legyen?”"
+      ]
+     }
+    ],
+    "words": 73
+   },
+   {
+    "h": "Gyakorlatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az alábbiak kis lépések. Ha a harag vagy az önvád túl erős, szakíts félbe, és kérj szakmai támogatást."
+     },
+     {
+      "k": "h3",
+      "t": "1. Ítéletnapló"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* az ítélkező mondatok felfedezése. *Időtartam:* egy héten át, naponta 3 perc."
+     },
+     {
+      "k": "p",
+      "t": "Írd fel naponta, mikor ítélkeztél magad vagy más felett. Jegyezd le a helyzetet, az ítélet szövegét, és azt, hogy mennyire volt arányos a hibával (0–10)."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* itt csak figyelsz, nem javítasz. Ha a feljegyzés bántó, szakíts félbe, és fogalmazd át semlegesen."
+     },
+     {
+      "k": "h3",
+      "t": "2. A barát hangja"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a kemény belső hang mellé egy másik hang állítása. *Időtartam:* 10 perc."
+     },
+     {
+      "k": "p",
+      "t": "Egy hibára írd le, mit mondana a belső bírád. Utána írd le, mit mondanál egy jó barátodnak, ha ugyanezt csinálná. Olvasd fel mindkettőt, és figyeld, melyik segít jobban a javításban."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* ha nem tudod elképzelni, mit mondana egy jó barát, az fontos jelzés, érdemes ezt szakemberrel megbeszélni."
+     },
+     {
+      "k": "h3",
+      "t": "3. Három körülmény"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a körülmények figyelembevétele. *Időtartam:* 5 perc."
+     },
+     {
+      "k": "p",
+      "t": "Gondolj egy emberre, akire haragszol. Írj három lehetséges körülményt, amely magyarázhatja a viselkedését, anélkül, hogy kifogásnak tekintenéd. Aztán döntsd el, melyik változtatja meg a legtöbbet."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* bántalmazás vagy veszély esetén ne magyarázd a másik viselkedését: a saját biztonságod az első."
+     },
+     {
+      "k": "h3",
+      "t": "4. Helyreállítási terv"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a büntetés helyett jóvátétel. *Időtartam:* 10 perc."
+     },
+     {
+      "k": "p",
+      "t": "Vegyél egy hibát (a sajátodat vagy másét). Írd le, mi volt a kár, mit lehet javítani, és mi a legkisebb lépés, amellyel elindulhatnál. A büntetés helyett ezt a lépést tedd meg."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* a jóvátétel nem jelenti, hogy az őszinte megbeszélést elkerülöd."
+     },
+     {
+      "k": "p",
+      "t": "Ha a hibára adott legközelebbi válaszod ugyanolyan határozott, de egy fokkal kevésbé ítélkező lenne, mit mondanál, és mit nyernél vele?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 263
+   },
+   {
+    "h": "Szakirodalom és korlátok",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Három összefoglaló munka adja a tudományos hátteret: az önkritika és a terápiás kimenetel összefüggése (49 vizsgálat), az önegyüttérzésen alapuló beavatkozások hatása az önkritikára (19 vizsgálat) és az önegyüttérzés és a tünetek kapcsolata (14 vizsgálat). Mindhárom csoportszintű adat, az okok irányát nem dönti el, és magyar mintára nem ellenőrzött.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Korlátok. Saját fordítású szöveg, szakember nem nézte át, a sávhatárok szerkesztői döntések, diagnózist nem ad. Ha a haragtól tartasz, hogy másnak árthatsz, vagy az önvád mellett reménytelenség vagy önsértő gondolatok jönnek, fordulj háziorvoshoz, pszichológushoz vagy megbízható emberhez. Éjjel-nappal hívható a Lelki Elsősegély Telefonszolgálat (116-123), közvetlen veszélyben a 112."
+     }
+    ],
+    "words": 96
+   }
+  ]
+ },
+ "ysq.sb": {
+  "id": "ysq.sb",
+  "title": "Leigázottság",
+  "instrument": "ysq",
+  "tier": "A",
+  "status": "mintafejezet",
+  "review": "nincs",
+  "updated": "2026-12-14",
+  "sources": [
+   "schema",
+   "origins81",
+   "bruysters2023",
+   "ryan2026",
+   "zeng2026",
+   "tariq2021"
+  ],
+  "related": [
+   "ysq.ei",
+   "ysq.ss",
+   "ysq.di",
+   "ysq.em"
+  ],
+  "sections": [
+   {
+    "h": "Röviden",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A barátaid vacsorázni mennének, és olyan helyet javasolnak, ahol te nem szívesen ennél. Hallgatsz, aztán azt mondod: „Nekem mindegy.” Pedig nem mindegy. Hazafelé azon gondolkodsz, miért nem szóltál, és kicsit haragszol rájuk is, bár ők nem tudhatták.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A leigázottság sémája azt jelenti, hogy túlzottan átadod az irányítást másoknak, mert úgy érzed, ellenkezni nem lehet vagy nem biztonságos. Ennek két formája van: az igényeid, döntéseid háttérbe szorítása, illetve az érzéseid, különösen a haragod elfojtása. A háttérben gyakran a másik haragjától, megtorlásától vagy elhagyásától való félelem áll.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Az eredmény azt jelzi, mennyire van jelen benned az a belső tiltás, hogy a „nem” kimondható. Nem azt méri, milyen kedves vagy; az engedékenység önmagában erény lehet, és csak ott válik sémává, ahol már nem érzed szabadnak a döntést."
+     },
+     {
+      "k": "p",
+      "t": "Az elfojtott igény és harag nem tűnik el: gyakran fáradtságban, testi panaszokban, váratlan kitörésben vagy csendes visszavonulásban bukkan fel.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Melyik kapcsolatban mondasz leggyakrabban igent, amikor nemet gondolsz, és mitől félsz, ha kimondanád?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 156
+   },
+   {
+    "h": "Mit mér a skála, és mit nem",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A kérdések azt firtatják, hogy mások akarata mennyire szabja meg a napjaidat, mersz-e ellentmondani, és a békéért mennyit nyelsz le a vágyaidból vagy a haragodból. A tételekre adott hatfokú válaszok átlaga adja az eredményt. A háttér Young sématerápiás elmélete; a magyar tételek helyi fordítások, az eredetivel való tételenkénti egyeztetés nem történt meg."
+     },
+     {
+      "k": "p",
+      "t": "Ez nem függő személyiségzavar-szűrő, és nem is annak mérése, hogy bántalmaznak-e. Nem derül ki belőle, hogy a környezeted tényleg nyomasztó-e, és nem minősíti az alkalmazkodó természetedet. A belső tapasztalatot rögzíti, amely egy valóban kemény kapcsolatban átmenetileg meg is emelkedhet, anélkül hogy ez állandó vonásod lenne."
+     }
+    ],
+    "words": 97
+   },
+   {
+    "h": "Hogyan működik",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A séma lényege egy gyors belső számolás: „ha ellentmondok, baj lesz.” A baj lehet a másik haragja, elhidegülése, megtorlása vagy a kapcsolat megszakadása. Ez a számítás gyakran már a gondolat előtt lezajlik, ezért észre sem veszed, hogy volt választásod."
+     },
+     {
+      "k": "p",
+      "t": "Egy munkatárs sürgősen átad egy feladatot, amely nem a tiéd. Úgy érzed, hogy „nem szoktunk nemet mondani”, ezért elvállalod. Este a saját munkád marad félbe, te pedig csendes dühvel pakolsz a táskádba. Másnap a munkatárs hálásan köszön, és te mosolyogsz, mintha semmi sem lett volna.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Egy 2023-as áttekintés és metaanalízis 16 cikk adatai alapján azt vizsgálta, hogyan függ össze a túlvédő nevelésre való visszaemlékezés a Young-féle sémákkal. Több séma esetében kis pozitív összefüggést találtak: az anyai túlvédéssel r = 0,15 és r = 0,29 között, az apaival r = 0,15 és r = 0,24 között. A kapcsolat főként a leszakadás és az elutasítás, valamint a korlátozott önállóság és teljesítmény területén mutatkozott. A szerzők kiemelik, hogy a vizsgálatok visszaemlékezésen alapulnak, ezért az ok-okozati irány nem tisztázott.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Ez azt sugallja, hogy a túlságosan irányító vagy védelmező környezet és az alkalmazkodás között lehet összefüggés, de nem azt, hogy a leigázottság biztosan így alakul ki. A hatás átlagos, csoportszintű, és az egyéni útvonalak sokfélék.",
+      "layer": "magyarázat"
+     }
+    ],
+    "words": 195
+   },
+   {
+    "h": "Honnan alakulhat ki",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A kérdőívből nem derül ki, honnan ered a minta. Az alábbi útvonalak közül több is érvényes lehet egyszerre, de egyikről sem állítható, hogy nálad biztosan így történt."
+     },
+     {
+      "k": "p",
+      "t": "Az elmélet szerint a séma olyan légkörben erősödhet, ahol a gyerek akaratát letörték vagy figyelmen kívül hagyták: a szülő vagy más felnőtt szigorúan irányított, a dacot büntették, a gyerek haragja a szeretet elvesztésével járt. Máshol a másik érzelmi állapota volt a tét: a szülő beteg, szomorú, ingerlékeny vagy kiszámíthatatlan volt, és a gyerek megtanulta, hogy a saját igénye „teher”. Egy harmadik út a felnőttkori kapcsolat: egy domináns társ, főnök vagy közösség, ahol az ellentmondás ára magas.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Egy 2026-os, háromszintű metaanalízis 36 vizsgálat (192 hatásméret, összesen 29 815 gyermek és serdülő) adataiból azt találta, hogy a szülői pszichológiai kontroll és a szociális szorongás pozitívan függ össze. Az összefüggés erősebb volt az anyai kontrollnál, és a hatást a kultúra, a kontroll típusa és a közlés éve is módosította: a szeretet visszavonása és a tekintély érvényesítése erősebben járt együtt a szorongással, mint a bűntudatkeltés. Ugyanez a kutatás szerint az összefüggés az idők során erősödni látszik. Ez korrelációs adat, és nem jelenti, hogy a szülői kontroll okozza a szorongást.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Egy másik 2026-os, 231 vizsgálatot összegző metaanalízis az intruzív nevelés (pszichológiai kontroll, túlvédés, „helikopter” szülőség, az önállóság támogatásának hiánya) és a fiatalok belső tüneteinek összefüggését találta pozitívnak (r = 0,24). A pszichológiai kontrollal erősebb volt, mint a helikopter-szülőséggel. A nagy heterogenitás miatt az eredmény egyéni esetekre nem alkalmazható.",
+      "layer": "magyarázat"
+     }
+    ],
+    "words": 239
+   },
+   {
+    "h": "Kielégítetlen szükségletek és belső konfliktus",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A séma mögött az önrendelkezés szükséglete áll: az a tapasztalat, hogy igényed, véleményed, sőt haragod is lehet, és a kapcsolat ezt elbírja."
+     },
+     {
+      "k": "p",
+      "t": "**Saját akarat.** Megéled, hogy a döntésed súlyt kap, és mások is figyelembe veszik."
+     },
+     {
+      "k": "p",
+      "t": "**Biztonságos ellenkezés.** Tudod, hogy az ellentmondás nem teszi kockára a ragaszkodást."
+     },
+     {
+      "k": "p",
+      "t": "**Kölcsönösség.** A kapcsolatban mindkét fél igénye megjelenhet, és a kompromisszum nem csak egy oldalon jelentkezik."
+     },
+     {
+      "k": "p",
+      "t": "A belső konfliktus abban áll, hogy az alkalmazkodás békét hoz, az elfojtott igény viszont keserűséget és fáradtságot. A „jó ember” képe és a „feszültségem rejtett oka” egyszerre van jelen."
+     }
+    ],
+    "words": 90
+   },
+   {
+    "h": "Hogyan néz ki az elfojtott akarat a testben",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az állandó alkalmazkodás testi nyomot hagyhat: fáradtság, fej- és hátfájás, gyomorfeszülés, összeszorított állkapocs, alvászavar. Sokan úgy érzik, hogy a testük „nemet mond” helyettük: kimerülnek, megbetegszenek, vagy nem tudnak elmenni egy eseményre."
+     },
+     {
+      "k": "p",
+      "t": "Tartós vagy erős panasznál mindenképp orvosi kivizsgálás kell: a tünet testi oka sem zárható ki a lelki magyarázattal."
+     }
+    ],
+    "words": 49
+   },
+   {
+    "h": "Tipikus automatikus gondolatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A leigázottság mondatai általában az udvariasság és a félelem határán szólalnak meg."
+     },
+     {
+      "k": "ul",
+      "items": [
+       "„Nem akarok problémát okozni.”",
+       "„Majd ő jobban tudja.”",
+       "„Nem érdemes vitatkozni.”",
+       "„Ha nemet mondok, megharagszik.”",
+       "„Az ő igénye fontosabb, az enyém úgyis apróság.”",
+       "„Majd én alkalmazkodom, így lesz béke.”",
+       "„Nem lehet, hogy ez nekem is számít?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "A „nem akarok problémát okozni” különösen jellemző: a kapcsolat békéjét a saját igény felett tartja, miközben a másik jellemzően nem is kérte az áldozatot."
+     }
+    ],
+    "words": 72
+   },
+   {
+    "h": "Aktiváló helyzetek és fenntartó körök",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Leginkább akkor lép működésbe, ha valaki határozottan kér vagy követel valamit, ha tekintélyszemély (főnök, szülő, orvos) van jelen, ha a másik haragos, ingerült vagy sértődött, és ha a döntésed következménye a kapcsolat elvesztése is lehet. Fáradtságban és nyomás alatt erősebb."
+     },
+     {
+      "k": "p",
+      "t": "A sémára háromféle válaszmód ismert.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "**Behódolás.** Átengeded a döntést, és követed a másik akaratát. Kívülről együttműködőnek látszol, belül viszont fokozódik a feszültség."
+     },
+     {
+      "k": "p",
+      "t": "**Elkerülés.** Kerülöd a helyzeteket, ahol dönteni vagy nemet mondani kellene: nem veszel részt a megbeszéléseken, elhalasztod a nehéz beszélgetéseket, vagy elköltözöl a kapcsolatból anélkül, hogy kimondanád az okot."
+     },
+     {
+      "k": "p",
+      "t": "**Túlkompenzálás.** Időnként ellenkezel, de a megszokott módon: hirtelen, indulatosan vagy rejtett formában (késés, „elfelejtés”, hallgatás). A környezet számára ez érthetetlen és fenyegető."
+     },
+     {
+      "k": "p",
+      "t": "A fenntartó kör: az alkalmazkodás békét ad, de felgyűlik az elfojtott igény és harag. Ez fokozza az utálat és a fáradtság érzését, amit a séma újabb alkalmazkodással próbál kezelni."
+     },
+     {
+      "k": "p",
+      "t": "Egy 2021-es metaanalízis (24 vizsgálat serdülők és fiatal felnőttek körében) azt találta, hogy a korai maladaptív sémák összesített mutatója és a depressziós tünetek között nagy összefüggés van (r = 0,56). A leszakadás és elutasítás, a korlátozott önállóság és teljesítmény, valamint a másokra irányítottság területei voltak különösen szorosan kapcsolatban a depresszióval. A kapcsolat korrelációs, és nem mutatja az irányt.",
+      "layer": "kutatás"
+     }
+    ],
+    "words": 198
+   },
+   {
+    "h": "Életterületek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Párkapcsolat.** Kényelmes lehet a béke, de ha az egyik fél mindig enged, a kapcsolat egyoldalúvá válik. A másik gyakran nem is sejti, mennyi mindenről lemondasz."
+     },
+     {
+      "k": "p",
+      "t": "**Család.** A szülőkkel vagy a testvérekkel szemben felnőttként is gyerekként viselkedsz: nem mondasz nemet a vasárnapi látogatásra, a pénzkérésre, a „segítségre”."
+     },
+     {
+      "k": "p",
+      "t": "**Munka.** Átvállalod mások feladatát, nem kérsz fizetésemelést, nem mondasz ellent a főnöknek. A túlórák és a fásultság később kiégéshez vezethetnek."
+     },
+     {
+      "k": "p",
+      "t": "**Barátság.** Mindig te alkalmazkodsz a programokhoz, és a barátság sodródik. Közben rejtetten elégedetlen vagy, és ez eltávolíthat."
+     },
+     {
+      "k": "p",
+      "t": "**Egészség.** Az orvosi vizit alatt sem mersz kérdezni, ha valamit nem értesz, vagy nem szólsz, ha a kezelés nem megfelelő."
+     },
+     {
+      "k": "p",
+      "t": "**Pénz és mindennapi ügyek.** A közös költségekben, a vásárlásokban és az időbeosztásban a másik igénye dönt. A rejtett harag gyakran itt ütközik ki."
+     }
+    ],
+    "words": 126
+   },
+   {
+    "h": "Erősségek és vakfoltok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "*Erősségek.* Aki így működik, általában együttműködő, empatikus, figyelmes mások igényeire, és jól teremt békét. Sok embernek éppen ezek az erényei teszik kedveltté és megbízhatóvá."
+     },
+     {
+      "k": "p",
+      "t": "*Vakfoltok.* A leggyakoribb, hogy a környezet nem ismeri a valódi igényeidet, ezért nem is tudja teljesíteni. Egy másik, hogy a felgyűlt harag váratlanul vagy testi tünetekben tör elő. A harmadik, hogy egy idő után a saját akaratodat sem ismered fel: nem tudod megmondani, mit szeretnél."
+     }
+    ],
+    "words": 69
+   },
+   {
+    "h": "Megkülönböztetés",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Funkcionális függőség.** Ott a bizonytalanság és a támaszkeresés a lényeg („egyedül nem megy”); a leigázottságnál az engedést a másik haragjától való félelem hajtja."
+     },
+     {
+      "k": "p",
+      "t": "**Önfeláldozás.** Az önfeláldozásnál a másik szükséglete és a segítés iránti belső késztetés hajt; a leigázottságnál a kényszer és a félelem."
+     },
+     {
+      "k": "p",
+      "t": "**Érzelmi gátoltság.** Az érzelmi gátoltságnál a spontán megnyilvánulás visszatartása a fő; itt az akarat és a döntés átadása, bár a kettő gyakran együtt jár."
+     },
+     {
+      "k": "p",
+      "t": "**Udvariasság és kultúra.** Sok közösségben az alkalmazkodás elvárás és érték. A séma nem ott kezdődik, ahol engedsz, hanem ahol már nem is érzed, hogy választhatnál."
+     },
+     {
+      "k": "p",
+      "t": "**Bántalmazó kapcsolat.** Ha a másik megfélemlít, fenyeget vagy erőszakos, az engedés biztonsági stratégia, nem séma. Ilyenkor szakmai és biztonsági segítség kell, és a változtatás előtt a biztonságod az első."
+     },
+     {
+      "k": "p",
+      "t": "**Depresszió vagy szorongás.** Ha a kedvetlenség, az érdektelenség vagy a szorongás hetek óta tart, az kezelhető állapot jele is lehet; ilyenkor szakember véleménye segít."
+     }
+    ],
+    "words": 145
+   },
+   {
+    "h": "Alacsony, közepes és magas pontszám",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az átlag 1 és 6 között mozog. A 2,7 és 4,3 közti sávhatár a platform saját megállapodása, nem közölt klinikai küszöb."
+     },
+     {
+      "k": "p",
+      "t": "**Alacsony.** Többnyire ki tudod mondani, mit szeretnél, és el tudod viselni az ellenkezést. Ez nem jelenti, hogy sosem alkalmazkodsz: a választás a tiéd."
+     },
+     {
+      "k": "p",
+      "t": "**Közepes.** Van, ahol könnyen kiállsz magadért, máshol (család, munkahely) elakadsz. Érdemes megkeresni, melyik helyzetben és kivel a legerősebb a gát."
+     },
+     {
+      "k": "p",
+      "t": "**Magas.** A mások szerinti élet és a lenyelt igény sokszor eldönti a napodat. Ez nem jellemhiba és nem diagnózis; jelzés arra, hogy kis lépésekben érdemes gyakorolni az igények kimondását."
+     }
+    ],
+    "words": 93
+   },
+   {
+    "h": "A nemet mondás fokozatai",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A „nem” kimondása nem egyetlen lépés. Fokozatokban gyakorolható, kicsi tétekkel kezdve."
+     },
+     {
+      "k": "p",
+      "t": "**Az első fokozat: a preferencia kimondása.** „Én inkább a másik helyet választanám.” Ez még nem elutasítás, csak a saját vélemény megjelenítése, és a kockázata kicsi."
+     },
+     {
+      "k": "p",
+      "t": "**A második fokozat: az időhúzás.** „Ezt át kell gondolnom, holnap válaszolok.” Ez időt ad, hogy a reflexszerű igent ne kelljen azonnal kimondani."
+     },
+     {
+      "k": "p",
+      "t": "**A harmadik fokozat: a részleges nem.** „Ebben tudok segíteni, abban nem.” Itt megmarad a kapcsolat, a határ viszont már látható."
+     },
+     {
+      "k": "p",
+      "t": "**A negyedik fokozat: a teljes nem.** „Ezt nem vállalom.” Indoklás nélkül is kimondható, és nem kell magyarázkodni."
+     },
+     {
+      "k": "p",
+      "t": "**Az ötödik fokozat: a nem fenntartása.** A másik újra kérhet, nyomást gyakorolhat. Ilyenkor a „értem, de a döntésem ugyanaz” mondat elég."
+     },
+     {
+      "k": "p",
+      "t": "Az egyes fokozatok után a bűntudat természetes, és nem jelzi, hogy rosszat tettél. Az idő előrehaladtával, ismétléssel enyhül."
+     }
+    ],
+    "words": 134
+   },
+   {
+    "h": "Harag és igény: a rejtett üzenet",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A leigázottság egyik legnehezebb része az elfojtott harag. Sokan úgy tartják, hogy a harag veszélyes vagy rossz. Valójában információ: valami fontos számodra sérült. A haragot nem kell kiabálással kifejezni; sokszor egy nyugodt, világos mondat is elég."
+     },
+     {
+      "k": "p",
+      "t": "**A harag mögötti igény.** Mi volt fontos, amit nem kaptál meg? Tisztelet, idő, pihenés, beleszólás, elismerés? Ha ezt megnevezed, a harag kevésbé tölti el a testedet."
+     },
+     {
+      "k": "p",
+      "t": "**A kimondás útja.** „Amikor ez történt, én azt éreztem, hogy nem számít az igényem. Szeretném, ha legközelebb megkérdeznél.” Az ilyen mondat a másik viselkedéséről és a saját igényedről szól, nem támadja a másik személyét."
+     },
+     {
+      "k": "p",
+      "t": "**A másik reakciója.** Előfordulhat, hogy a másik meglepődik, vagy ellenáll. Ez nem bizonyítja, hogy tévedtél; a kapcsolat az új mintához igazodik, ami időbe telik."
+     },
+     {
+      "k": "p",
+      "t": "Ha a kimondás következtében valaki fenyeget, megfélemlít vagy erőszakos, az nem a nyílt beszélgetés következménye, hanem a biztonságot érintő kérdés. Ilyen helyzetben a fokozatos lépések helyett a biztonságos kapcsolatfelvétel és a külső segítség a fontosabb.",
+      "layer": "magyarázat"
+     }
+    ],
+    "words": 155
+   },
+   {
+    "h": "Mit tehetsz a környezeteddel",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A változás ritkán csak belső munka: a környezet is hozzászokott a régi mintához. Aki mindig rábólintott, annak a környezete nem is tud az igényeiről, ezért az első reakció gyakran a meglepetés, nem a megtorlás."
+     },
+     {
+      "k": "p",
+      "t": "**Előre jelezd a változást.** Egy mondat, mint „mostanában szeretnék többször kimondani, mit szeretnék”, megkönnyíti, hogy a másik ne értse félre a változást."
+     },
+     {
+      "k": "p",
+      "t": "**Kérj visszajelzést.** Egy megbízható ember megmondhatja, hogyan hat rá az új, határozottabb megszólalás. Gyakran kisebb a különbség, mint a félelem sejteti."
+     },
+     {
+      "k": "p",
+      "t": "**Számíts hullámzásra.** Lesz nap, amikor ismét automatikusan igent mondasz. Ez nem kudarc, hanem a minta megszokott húzása; a következő helyzetben újra próbálkozhatsz."
+     },
+     {
+      "k": "p",
+      "t": "**Védd a biztonságodat.** Ha a másik a határhúzásra fenyegetéssel vagy erőszakkal reagál, ne egyedül birkózz meg a helyzettel. Ilyenkor a bizalmas személy, szakember vagy segélyvonal segítsége fontosabb, mint a minta megváltoztatása."
+     },
+     {
+      "k": "p",
+      "t": "**Mikor érdemes szakembert keresni?** Ha az alkalmazkodás tartós szorongással, kedvetlenséggel, alvászavarral vagy a saját igények teljes elvesztésével jár, érdemes pszichológussal vagy sématerápiában jártas szakemberrel beszélni. A beszélgetés nem azt jelenti, hogy „baj van veled”: a minta ismerős, jól kutatott, és kis lépésekben, biztonságos keretben változtatható. A terápiás kapcsolat maga is gyakorlóterep: itt először kipróbálhatod, hogy kimondhatsz egy eltérő véleményt, és a kapcsolat megmarad."
+     },
+     {
+      "k": "p",
+      "t": "**Mi számít kis lépésnek?** Egy étteremválasztás, egy rövid „most nem érek rá”, egy kimondott „ez nekem nem tetszik”. A kis lépések azért fontosak, mert ezekből szerzel olyan tapasztalatot, amely a félelem jóslatát felülírhatja."
+     }
+    ],
+    "words": 226
+   },
+   {
+    "h": "Esetek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Mindhárom történet kitalált; valós személyre nem utal. Egy-egy lehetséges mintát mutatnak, a te életed ettől eltérhet."
+     },
+     {
+      "k": "h3",
+      "t": "Nóra, 33 éves, adminisztrátor"
+     },
+     {
+      "k": "p",
+      "t": "Nóra a főnökénél nem tud nemet mondani. Rendszeresen túlórázik, mert „nincs más, aki megcsinálja”. A hétvégi programját is lemondja, ha a főnök üzenetet küld. A barátai szerint olyan, mintha mindig a főnök telefonját figyelné. Nóra közben egyre fáradtabb, és egyre többször van migrénes."
+     },
+     {
+      "k": "p",
+      "t": "Nórában a séma a másik igényét helyezi előtérbe. A fejfájás és a fáradtság rejtett jelzés, hogy a rendszer túlterhelt.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Egy barátnője megkérdezi:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Mit szólna a főnököd, ha azt mondanád, hogy pénteken nem tudsz maradni?”",
+       "„Biztos azt gondolná, hogy lusta vagyok.”",
+       "„Ezt ő mondta, vagy te gondolod?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Nóra hosszú gondolkodás után azt mondja: „Ezt még sosem hallottam tőle.” Egy hétig vezeti, hányszor kér a főnök extrát. A következő héten egyszer nemet mond, rövid, udvarias mondattal. A főnök bólint és mást keres."
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? A félelem előzte meg a tapasztalatot. A kis, udvarias nem azt mutatta, hogy a következmény kisebb volt, mint a jóslat."
+     },
+     {
+      "k": "p",
+      "t": "Mit gondolsz, mi történne valójában, ha a legkisebb kérést visszautasítanád, és honnan tudod?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Gábor, 40 éves, szakács"
+     },
+     {
+      "k": "p",
+      "t": "Gábor a párjával él, aki határozott és szervező típus. A lakberendezést, a nyaralást és a pénzügyeket is a párja dönti el, Gábor pedig mindig rábólint. Néha egy-egy váratlan, éles megjegyzést tesz, amit aztán meg is bán. A párja azt mondja, Gábor „kiszámíthatatlan”, Gábor viszont úgy érzi, hogy „sosem kérdezik meg”."
+     },
+     {
+      "k": "p",
+      "t": "Gábor a döntés átadásával kerüli a konfliktust, a felgyülemlett harag viszont alkalmanként váratlanul tör ki. A párja a kitörést látja, a mögötte lévő hallgatást nem.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A párja egy beszélgetés közben azt mondja:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Szeretném, ha mondanád, ha valami nem tetszik. Nem fogok megsértődni.”",
+       "„Nem tudom. Nem szoktam.”",
+       "„Próbáld meg egy kis dologban. Például, hova menjünk vacsorázni.”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Gábor azt mondja: „Inkább a kis étterem a sarkon.” A párja elmosolyodik, és oda mennek. Gábor megdöbben, milyen könnyű volt. Egy hónapig így gyakorol: minden héten egy dologban ő dönt."
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? A páros közös szándéka és a kis tét tette lehetővé a gyakorlást. A kapcsolat nem veszélyeztetett, ha a másik fél nyitott."
+     },
+     {
+      "k": "p",
+      "t": "Melyik apró döntést vennéd át a következő héten, és kinek mondanád meg előre?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Ilka, 61 éves, nyugdíjas ápoló"
+     },
+     {
+      "k": "p",
+      "t": "Ilka a férjével élt negyven évig. A férje elhunyt, és Ilka most a lányai tanácsait követi minden kérdésben: hova költözzön, mit vegyen, mikor utazzon. Sok mindent szeretne, de nem tudja megmondani, mit. Néha azon kapja magát, hogy a lánya mondatait ismétli."
+     },
+     {
+      "k": "p",
+      "t": "Ilkánál a séma az egész életét átszőtte, ezért a saját akarat megtalálása nehéz. A gyász tovább bonyolítja: a támasz elveszett, és az új irányt senki nem adja meg.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A helyi gyászcsoport vezetője megkérdezi:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Ha ma bármit csinálhatna, mit választana?”",
+       "„Nem tudom. Régen nem kérdeztek.”",
+       "„Akkor ma csak azt írja fel, mi esik jól egy héten át.”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Ilka egy füzetbe írja a napi kis örömöket: egy sétát, egy teát az erkélyen, egy régi dalt. Két hét múlva azt mondja: „Úgy tűnik, szeretek a napon ülni, és szeretem, ha csend van.” Ez az első mondata, amelyet a saját nevében mond."
+     },
+     {
+      "k": "p",
+      "t": "Figyeld meg: Ilkánál a saját akarat nem nagy elhatározással, hanem apró jóleső pillanatok följegyzésével kezdett előkerülni. A gyásznak és a mintának is idő kell."
+     },
+     {
+      "k": "p",
+      "t": "Mi az, ami az elmúlt héten kifejezetten jólesett, és ezt kinek mondtad el?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "p",
+      "t": "**Mit mutat a három történet együtt?** Nóra a félelem miatt enged, Gábor a békéért, Ilka megszokásból. Mindhármuknál a változás nem a nagy szembeszegülésből, hanem egy kicsi, kimondott preferenciából indult, és mindhármuknál volt valaki, aki nyitott maradt a válaszra."
+     }
+    ],
+    "words": 574
+   },
+   {
+    "h": "Kommunikációs példák",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Példák arra, hogyan fejezheted ki az igényeidet nyugodtan, a kapcsolat megőrzésével. Nem előírások."
+     },
+     {
+      "k": "ul",
+      "items": [
+       "Ehelyett: „Nekem mindegy.” Próbáld így: „Én inkább ezt választanám, de nyitott vagyok.”",
+       "Igen helyett, amit nem gondolsz komolyan: „Most nem fér bele, a jövő héten szívesen.”",
+       "Ehelyett: hallgatás. Próbáld így: „Ez zavart, szeretném megbeszélni, ha van rá egy perced.”",
+       "Szabadkozás helyett: „Ebben szeretnék én dönteni.”",
+       "Ehelyett: elfelejtés, késés. Próbáld így: „Ezt nem szívesen csinálom, mondjuk meg inkább őszintén.”"
+      ]
+     }
+    ],
+    "words": 71
+   },
+   {
+    "h": "Gyakorlatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az alábbi gyakorlatok apró lépések. Ha veszélyben érzed magad, vagy a másik megfélemlít, ne egyedül próbálkozz: kérj segítséget."
+     },
+     {
+      "k": "h3",
+      "t": "1. Igény-napló"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* észrevenni azokat a pillanatokat, amikor igent mondasz, de nemet gondolsz. *Idő:* egy hét, naponta három perc."
+     },
+     {
+      "k": "p",
+      "t": "Esténként jegyezd fel az eseteket, amikor úgy engedtél, hogy nem akartál. Írd mellé, kinek engedtél, miben, és mit éreztél utána. A hét végén keresd meg, melyik kapcsolatban sűrűsödtek."
+     },
+     {
+      "k": "p",
+      "t": "*Vigyázz:* még nem kell változtatnod, a megfigyelés is elég lépés. Ha a visszaidézés fájdalmas, hagyd abba, és pihenj."
+     },
+     {
+      "k": "h3",
+      "t": "2. Kis preferencia"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a saját vélemény kimondásának gyakorlása. *Időtartam:* egy hét."
+     },
+     {
+      "k": "p",
+      "t": "Naponta egyszer mondj ki egy saját preferenciát egy kis ügyben (étel, program, zene). Figyeld meg a másik reakcióját és a saját testi érzeteidet."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* olyan emberrel próbáld, akivel biztonságban érzed magad, és ne olyan helyzetben, ahol a következmény súlyos lenne."
+     },
+     {
+      "k": "h3",
+      "t": "3. Időhúzás"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a reflexszerű igen megszakítása. *Időtartam:* két hét."
+     },
+     {
+      "k": "p",
+      "t": "Amikor kérnek tőled valamit, mondd: „Átgondolom, és holnap válaszolok.” A másnapi válaszban döntsd el, mit vállalsz."
+     },
+     {
+      "k": "p",
+      "t": "*Vigyázz:* ha a másik erőszakosan nyomást gyakorol vagy fenyeget, nem kell magyarázkodnod; ilyenkor külső segítséget kérj."
+     },
+     {
+      "k": "h3",
+      "t": "4. A harag üzenete"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* az elfojtott harag mögötti igény felismerése. *Időtartam:* 10 perc."
+     },
+     {
+      "k": "p",
+      "t": "Idézz fel egy helyzetet, amelyben csendben dühös voltál. Írd le, mi volt fontos számodra, mi sérült, és mit kértél volna, ha lett volna bátorságod. Utána fogalmazz meg egy mondatot, amelyet legközelebb kimondhatsz."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* ha az emlék erős felindulást vagy fájdalmat kelt, szakíts félbe, és beszélj egy megbízható emberrel vagy szakemberrel."
+     }
+    ],
+    "words": 243
+   },
+   {
+    "h": "Szakirodalom és korlátok",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A fejezet négy áttekintésre épül: a túlvédő nevelés és a korai sémák kapcsolatáról (16 cikk), az intruzív nevelés és a fiatalok tüneteinek összefüggéséről (231 vizsgálat), a szülői pszichológiai kontroll és a szociális szorongás kapcsolatáról (36 vizsgálat) és a korai sémák és a depresszió összefüggéséről (24 vizsgálat). Mindegyik csoportszintű, nagyrészt keresztmetszeti vagy visszaemlékezésen alapuló adat, és az okok irányát nem döntik el.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Mire jó ez a fejezet, és mire nem? Saját szerkesztésű, szakmailag nem lektorált összefoglaló: diagnózist nem ad, a sávhatárok pedig nem klinikai értékek. Ha félelem miatt engedsz, ha bántanak vagy fenyegetnek, vagy ha az elfojtott érzések mellé reménytelenség vagy önsértő gondolat társul, keress meg egy háziorvost, pszichológust vagy bizalmas embert. A Lelki Elsősegély Telefonszolgálat (116-123) bármikor hívható, közvetlen veszélyben a 112."
+     }
+    ],
+    "words": 122
    }
   ]
  },

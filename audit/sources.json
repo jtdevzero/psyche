@@ -1,8 +1,8 @@
 {
  "generatedOn": "2026-12-14",
  "networkRan": true,
- "total": 61,
- "verified": 61,
+ "total": 74,
+ "verified": 74,
  "mismatched": 0,
  "notRun": 0,
  "sources": {
@@ -1049,6 +1049,240 @@
    "yearMatch": true,
    "titleOverlap": 1,
    "detail": "Szerző és cím egyezik, az év egyezik (2024)."
+  },
+  "deridder2012": {
+   "label": "de Ridder és mtsai · Taking stock of self-control: a meta-analysis of how trait self-control relates to a wide range of behaviors",
+   "type": "Metaanalízis",
+   "ref": "21878607",
+   "kind": "pubmed",
+   "storedYear": 2012,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Taking stock of self-control: a meta-analysis of how trait self-control relates to a wide range of behaviors.",
+    "firstAuthor": "de Ridder DT",
+    "year": "2012",
+    "journal": "Pers Soc Psychol Rev"
+   },
+   "authorMatch": null,
+   "yearMatch": true,
+   "titleOverlap": 0.86,
+   "detail": "Szerző és cím egyezik, az év egyezik (2012)."
+  },
+  "hagger2010": {
+   "label": "Hagger és mtsai · Ego depletion and the strength model of self-control: a meta-analysis",
+   "type": "Metaanalízis",
+   "ref": "20565167",
+   "kind": "pubmed",
+   "storedYear": 2010,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Ego depletion and the strength model of self-control: a meta-analysis.",
+    "firstAuthor": "Hagger MS",
+    "year": "2010",
+    "journal": "Psychol Bull"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2010)."
+  },
+  "hagger2016": {
+   "label": "Hagger és mtsai · A Multilab Preregistered Replication of the Ego-Depletion Effect",
+   "type": "Előre regisztrált ismétlés",
+   "ref": "27474142",
+   "kind": "pubmed",
+   "storedYear": 2016,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "A Multilab Preregistered Replication of the Ego-Depletion Effect.",
+    "firstAuthor": "Hagger MS",
+    "year": "2016",
+    "journal": "Perspect Psychol Sci"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2016)."
+  },
+  "li2019": {
+   "label": "Li és mtsai · Parenting and Self-Control Across Early to Late Adolescence: A Three-Level Meta-Analysis",
+   "type": "Metaanalízis",
+   "ref": "31491364",
+   "kind": "pubmed",
+   "storedYear": 2019,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Parenting and Self-Control Across Early to Late Adolescence: A Three-Level Meta-Analysis.",
+    "firstAuthor": "Li JB",
+    "year": "2019",
+    "journal": "Perspect Psychol Sci"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2019)."
+  },
+  "low2020": {
+   "label": "Löw és mtsai · Self-criticism and psychotherapy outcome: A systematic review and meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "31864153",
+   "kind": "pubmed",
+   "storedYear": 2020,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Self-criticism and psychotherapy outcome: A systematic review and meta-analysis.",
+    "firstAuthor": "Löw CA",
+    "year": "2020",
+    "journal": "Clin Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2020)."
+  },
+  "wakelin2022": {
+   "label": "Wakelin és mtsai · Effectiveness of self-compassion-related interventions for reducing self-criticism: A systematic review and meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "33749936",
+   "kind": "pubmed",
+   "storedYear": 2022,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Effectiveness of self-compassion-related interventions for reducing self-criticism: A systematic review and meta-analysis.",
+    "firstAuthor": "Wakelin KE",
+    "year": "2022",
+    "journal": "Clin Psychol Psychother"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2022)."
+  },
+  "bruysters2023": {
+   "label": "Bruysters és mtsai · Overprotective parenting experiences and early maladaptive schemas in adolescence and adulthood: A systematic review and meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "35927065",
+   "kind": "pubmed",
+   "storedYear": 2023,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Overprotective parenting experiences and early maladaptive schemas in adolescence and adulthood: A systematic review and meta-analysis.",
+    "firstAuthor": "Bruysters NYF",
+    "year": "2023",
+    "journal": "Clin Psychol Psychother"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2023)."
+  },
+  "tariq2021": {
+   "label": "Tariq és mtsai · A meta-analysis of the relationship between early maladaptive schemas and depression in adolescence and young adulthood",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "34109934",
+   "kind": "pubmed",
+   "storedYear": 2021,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "A meta-analysis of the relationship between early maladaptive schemas and depression in adolescence and young adulthood.",
+    "firstAuthor": "Tariq A",
+    "year": "2021",
+    "journal": "Psychol Med"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2021)."
+  },
+  "ryan2026": {
+   "label": "Ryan és mtsai · Intrusive parenting and adolescent internalizing and externalizing symptoms: Three-level meta-analytic reviews considering parenting concepts and methodology",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "41511635",
+   "kind": "pubmed",
+   "storedYear": 2026,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Intrusive Parenting and Adolescent Internalizing and Externalizing Symptoms: Three-level Meta-analytic Reviews Considering Parenting Concepts and Methodology.",
+    "firstAuthor": "Ryan KM",
+    "year": "2026",
+    "journal": "Clin Child Fam Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2026)."
+  },
+  "zeng2026": {
+   "label": "Zeng és mtsai · The association between parental psychological control and social anxiety among children and adolescents: A three-level meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "42538526",
+   "kind": "pubmed",
+   "storedYear": 2026,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Association Between Parental Psychological Control and Social Anxiety Among Children and Adolescents: A Three-Level Meta-Analysis.",
+    "firstAuthor": "Zeng M",
+    "year": "2026",
+    "journal": "Psychol Rep"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2026)."
+  },
+  "gerber2018": {
+   "label": "Gerber és mtsai · A social comparison theory meta-analysis 60+ years on",
+   "type": "Metaanalízis",
+   "ref": "29144145",
+   "kind": "pubmed",
+   "storedYear": 2018,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "A social comparison theory meta-analysis 60+ years on.",
+    "firstAuthor": "Gerber JP",
+    "year": "2018",
+    "journal": "Psychol Bull"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2018)."
+  },
+  "mccarthy2020": {
+   "label": "McCarthy és mtsai · Exploring the association of social comparison with depression and anxiety: A systematic review and meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "32222022",
+   "kind": "pubmed",
+   "storedYear": 2020,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Exploring the association of social comparison with depression and anxiety: A systematic review and meta-analysis.",
+    "firstAuthor": "McCarthy PA",
+    "year": "2020",
+    "journal": "Clin Psychol Psychother"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2020)."
+  },
+  "kovacs2020": {
+   "label": "Kovács és mtsai · Rumination in major depressive and bipolar disorder - a meta-analysis",
+   "type": "Metaanalízis",
+   "ref": "32777651",
+   "kind": "pubmed",
+   "storedYear": 2020,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Rumination in major depressive and bipolar disorder - a meta-analysis.",
+    "firstAuthor": "Kovács LN",
+    "year": "2020",
+    "journal": "J Affect Disord"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2020)."
   }
  }
 }

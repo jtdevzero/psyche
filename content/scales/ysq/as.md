@@ -1,0 +1,309 @@
+---
+id: ysq.as
+title: Elismerés keresése
+instrument: ysq
+tier: A
+status: mintafejezet
+review: nincs
+sources: [schema, origins81, gerber2018, mccarthy2020, peng2026]
+related: [ysq.ds, ysq.si, ysq.us, ysq.sb]
+updated: 2026-12-14
+---
+
+## Röviden {r}
+
+[példa] Egy megbeszélésen elmondasz valamit, és közben végig a többiek arcát figyeled. Ha valaki bólint, jó érzés önt el. Ha csend marad, hazáig azon rágódsz, mi lehetett rossz. A véleményed lényege talán még jó is volt, de a hangulatodat a visszhang döntötte el.
+
+[modell] Az elismerés keresése séma azt jelenti, hogy az önértékelésed nagyban attól függ, mások mit gondolnak rólad: megbecsülnek, észrevesznek, megdicsérnek, elfogadnak-e. Ilyenkor a saját értékeid, vágyaid és ízlésed kevésbé számítanak, mint a külső visszajelzés. A hangsúly lehet a megjelenésen, a teljesítményen, a státuszon vagy a társas elfogadottságon.
+
+A pontszám azt mutatja, mennyire válik a külső helyeslés a belső nyugalom feltételévé. Nem azt méri, hogy szeretsz-e jól teljesíteni vagy jól kinézni; ezek természetes törekvések. A séma ott kezdődik, ahol a tapsra szükséged van ahhoz, hogy értékesnek érezd magad.
+
+[magyarázat] A külső visszajelzés időleges: ami ma tapsot kap, holnap közömbös lehet. Ezért a mások véleményére épített önkép ingatag, és állandó figyelmet, ellenőrzést kér.
+
+[kérdés] Mikor döntöttél utoljára úgy, hogy közben nem azt kérdezted, mit szólnak majd mások?
+
+## Mit mér a skála, és mit nem {d}
+
+A skála tételei azt kérdezik, mennyire fontos számodra mások elismerése, mennyire alakítod a viselkedésedet a megítélésük szerint, és mennyire érzed úgy, hogy az értéked a külső jelzésektől (pénz, cím, megjelenés, népszerűség) függ. Az eredmény a hatfokú válaszok átlaga. Az alapot Young sématerápiás modellje adja; a magyar szöveg helyi fordítás, hitelesített validációt nem találtam hozzá.
+
+Nem azt méri, hogy hiú vagy-e, és nem is személyiségzavar-jelző. Aki szereti a visszajelzést, még nem él ebben a sémában: a kérdés az, hogy elviseled-e, ha elmarad. A skála nem különíti el, hogy az elismerést a bizonytalanság, a kultúra vagy a szakmád (színész, eladó, vezető) hajtja. Kényszeres közösségimédia-használatot, társas szorongást vagy narcizmust sem mér, bár ezekkel kapcsolódhat.
+
+A skála nem választja szét a státusz-, a megjelenés- és a teljesítményalapú elismerést. Két ember azonos átlaggal is más területen érzi a nyomást: az egyiknek a külső, a másiknak a szakmai megbecsülés számít. Ezért az eredmény mellett érdemes megnézned, melyik tételeknél jelöltél magas értéket.
+
+## Hogyan működik {d}
+
+A minta lényege egy belső mérleg. Ha a környezet visszajelzése pozitív, a mérleg feljebb megy, és megkönnyebbülsz. Ha elmarad vagy negatív, a mérleg lejjebb csúszik, és szorongás, szégyen vagy bizonytalanság követi. A saját belső mérce, amely független a visszhangtól, gyenge vagy hiányzik.
+
+[példa] Valaki feltölt egy képet, és a következő órában ötvenszer ránéz, hány szívet kapott. Ha a szám nagy, jókedvű lesz; ha kicsi, elrejti, és napokig a testével elégedetlen. A kép ugyanaz maradt, csak a mérleg billent.
+
+[kutatás] Egy 2018-as metaanalízis, amely a társas összehasonlítás hatvan év kutatásait foglalta össze, azt találta, hogy az emberek, ha két lehetőség közül választhatnak, ha nincs fenyegetés, erősen inkább felfelé hasonlítanak, vagyis nálunk jobb helyzetűekhez. A hatásokat illetően a kontraszt volt a domináns válasz: a felfelé való összehasonlítás átlagosan lehúzta az önértékelést, különösen képességek és hangulat esetében (hatásbecslések kb. −0,65 és −0,83 között). A szerzők maguk is felvetik a kérdést, miért választ az ember felfelé, ha a leggyakoribb eredmény az önértékelés csökkenése.
+
+[magyarázat] Ez összefügghet az elismeréskereséssel: aki mások szemén át méri magát, folyamatosan összehasonlít, és ha gyakrabban néz fel, mint oldalra vagy lefelé, a mérlege többször billen rossz irányba. A kutatás ugyanakkor csoportszintű; egyéni szinten az irány eltérhet.
+
+A minta nem mindig látványos. Sokan csendes, szorgalmas emberként élik meg: nem keresik a reflektort, de rosszul viselik, ha nem kapnak visszajelzést, és a hallgatást elutasításként értelmezik. Az elismeréskeresés ezért nem egyenlő a hangoskodással.
+
+## Honnan alakulhat ki {d}
+
+A kérdőív nem mutatja meg, hogy nálad honnan ered a minta. Az alábbi útvonalak közül több is szerepelhet, de egyik sem biztos.
+
+[modell] Az elmélet szerint a séma olyan környezetben erősödhet, ahol a szeretet vagy a figyelem feltételekhez volt kötve: a gyereket a teljesítményéért, a jó viselkedéséért vagy a megjelenéséért dicsérték, a „csak úgy” szeretet pedig kevésbé volt tapasztalható. Más útvonalon a család a státuszt, a tekintélyt, a „mit szólnak a szomszédok” szempontját emelte kiemelt értékké. Egy harmadik lehetőség a kortárs környezet: ahol az elfogadottság az iskolai vagy baráti közegben a dolgok mércéje volt, ott a visszajelzésre való ráállás is megerősödhetett. A kisebbségi vagy bizonytalan helyzet, amelyben az elfogadás tétje magas, szintén szerepelhet.
+
+[kutatás] A szociális szorongás kutatásában a negatív megítéléstől való félelem központi kognitív elem. Egy 2026-os metaanalízis 143 vizsgálat 146 független mintáját (N = 80 285) összegezve közepes pozitív összefüggést talált a negatív megítéléstől való félelem és a szociális szorongás között (r = 0,53; 95%-os CI: 0,50–0,55). A kapcsolat nyugati mintákban erősebb volt (r = 0,59), mint keletiekben (r = 0,52). A heterogenitás nagy volt (I² = 88,6%).
+
+[magyarázat] Az elismeréskeresés és a szociális szorongás nem azonos, de átfedhetnek: mindkettő a mások véleményére hangolt figyelemből táplálkozik. A korrelációs adat nem mutatja az irányt.
+
+## Kielégítetlen szükségletek és belső konfliktus
+
+A séma mögött a feltétel nélküli elfogadás szükséglete áll: az a tapasztalat, hogy értékes vagy akkor is, ha nem vagy kiemelkedő, nem teljesítettél, és nem kapsz tapsot.
+
+**Feltétel nélküli értékesség.** Átéled, hogy a puszta létezésed is elég a kapcsolathoz.
+
+**Saját ízlés és értékrend.** Megismered, mi tetszik neked akkor is, ha mások nem osztják.
+
+**Valódi kapcsolódás.** A figyelem és a szeretet nem tér el a szerepedtől: engedheted, hogy a másik lássa a hibáidat.
+
+A belső konfliktus abban áll, hogy a megerősítés rövid ideig tölt, utána ismét éhes vagy. Közben a kapcsolatokban az a félelem él, hogy ha lekerül a maszk, nem marad semmi, amiért szeretnének.
+
+## Hogyan néz ki a hajsza a testben
+
+Az állandó figyelés mások reakcióira fáradtságot okoz. A test gyakran feszült: összehúzott váll, gyors légzés, remegő kéz egy bemutató előtt, tekintet-kerülés, ha valaki kritikát mond. Napok múlva is visszajátszhatod a beszélgetést, és az éjszakai agyalás rontja az alvást.
+
+Ha a feszültség erős, tartós vagy pánikszerű, mindenképp érdemes orvosi, pszichológiai kivizsgálás is.
+
+## Tipikus automatikus gondolatok
+
+Az elismeréskeresés mondatai általában a kívülről nézett énre vonatkoznak.
+
+- „Mit gondolnak most rólam?”
+- „Ha ezt nem csinálom meg tökéletesen, nem fognak tisztelni.”
+- „Jól nézek ki? Elég jó vagyok ehhez a társasághoz?”
+- „Ha nem lájkolják, akkor nem volt jó.”
+- „Biztos láttak valami hibát, amit én nem.”
+- „Az én véleményem nem fontos, hacsak nem tetszik nekik.”
+- „Kell valami, amivel kitűnök.”
+
+A „mit gondolnak rólam?” különösen jellemző: a figyelem a saját élmény helyett folyamatosan a külső nézőpontot követi, ezért a pillanat öröme is elvész.
+
+## Aktiváló helyzetek és fenntartó körök
+
+Leginkább társas helyzetekben kapcsol be: bemutatkozás, értékelés, előadás, új közösség, közösségi média, ünnepi összejövetel. Erősödik, ha nagy a státuszkülönbség, ha rangsor van, vagy ha éppen kritikát kaptál.
+
+[modell] Három tipikus válaszmód.
+
+**Behódolás.** Úgy alakítod magad, ahogy a környezet kedvelné: a véleményed, az öltözeted, a szókincsed folyamatosan igazodik. Kívülről sikeres, belül üres lehet.
+
+**Elkerülés.** Kerülöd azokat a helyzeteket, ahol megmérettetsz: nem jelentkezel, nem mutatod meg a munkádat, nem kérsz visszajelzést, mert a kudarc elviselhetetlen.
+
+**Túlkompenzálás.** Mindent megteszel a feltűnésért: hangosabb vagy, többet dicsekszel, drága jelképeket szerzel. Ez a másik póluson is a külső visszajelzésre épül, nem a belső biztonságra.
+
+A fenntartó kör: a megerősítés ideiglenes megnyugvást ad, ami megerősíti, hogy a külső visszajelzés a megoldás. Közben a belső mérce nem épül, ezért a következő megmérettetés újra szorongást hoz.
+
+[kutatás] Egy 2020-as szisztematikus áttekintés és metaanalízis klinikai mintákban a társas összehasonlítás értékelése és a depresszió között −0,53, a szorongással pedig −0,39 súlyozott korrelációt talált (az 54 áttekintett vizsgálatból 14 került a metaanalízisbe). Vagyis akik rosszabbul ítélik meg a helyzetüket másokhoz képest, jellemzően több depressziós és szorongásos tünetet mutatnak. A szerzők szerint a klinikai mintákban végzett vizsgálatok száma kevés, és a depresszió és a szorongás eltérő összehasonlítási mintázatáról nincs elég összevető kutatás.
+
+## Életterületek
+
+**Párkapcsolat.** A társ visszajelzése szinte az egyetlen mérce lehet: dicséret nélkül bizonytalanság, kritika után összeomlás. A másik nyomást érezhet, hogy folyamatosan megerősítsen.
+
+**Család.** A szülők vagy a rokonok véleménye felnőttként is meghatározó lehet, és a döntéseidnél a „mit szólnak” előtérbe kerül.
+
+**Munka.** Hajtasz az elismerésre, a titulusra, a kiemelésre; a csendes, jól végzett munka kevésbé elégít ki. A kudarc kritikája aránytalanul fáj.
+
+**Barátság.** Sok barátod lehet, de kevés olyan, akinek az igazi arcodat mutatod. A közösségben a kedvelt szerepbe zárkózol.
+
+**Megjelenés és test.** Az öltözet, az edzés, a plasztikai döntések mögött a külső elfogadás igénye állhat. Ez nem baj önmagában, de az elégedettség ritkán tartós.
+
+**Online tér.** A közösségi média azonnali, számszerű visszajelzést ad, ezért különösen alkalmas az elismeréskeresés fenntartására.
+
+## Erősségek és vakfoltok
+
+*Erősségek.* Az elismerés iránti érzékenység gyakran jár együtt szociális tehetséggel: érzed, mi hat másokra, jól kommunikálsz, motivált vagy, megbízható. Sok vezető és előadó éppen ezért sikeres.
+
+*Vakfoltok.* A leggyakoribb, hogy az eredményeid nem hoznak megnyugvást, mert a következő cél mindig újabb tapsot kér. Egy másik, hogy elveszíted az érintkezést a saját vágyaiddal. A harmadik, hogy a kapcsolataidat a szerep, nem az őszinte jelenlét tartja össze, és a legközelebbi emberek sem tudják, mi zajlik benned.
+
+## Megkülönböztetés
+
+**Feljogosítottság.** Ott a különleges bánásmód elvárása áll; itt az elfogadás iránti éhség, a bizonytalanság. Egyszerre is jelen lehet, de az indíték eltérő.
+
+**Társas izolációs séma.** A társas izolációnál a „nem tartozom közéjük” érzés a fő; itt a közéjük tartozáshoz szükséges visszajelzés hajszolása.
+
+**Hibásság és szégyen.** A hibásság sémánál a „velem valami nincs rendben” a fő meggyőződés; az elismeréskeresésnél ennek ellensúlya a külső taps.
+
+**Egészséges ambíció.** Aki motivált és élvezi a sikert, de egy kudarc után is a helyén marad, nem ebben a sémában él.
+
+**Kulturális elvárások.** Egyes közösségekben a „szégyenvesztés” (arcvesztés) elkerülése kötelesség. A séma ott kezdődik, ahol az elvárás már szorongást okoz, és nincs más választás.
+
+**Társas szorongás.** A szociális szorongás hasonló félelmet takar, de ott a tünetek (pirulás, remegés, elkerülés) a középpontban állnak. A kettő keveredhet.
+
+## Alacsony, közepes és magas pontszám {d}
+
+Az átlag 1 és 6 között mozog. A sávhatárok (2,7 és 4,3) a platform helyi megállapodásai, nem publikált klinikai küszöbök.
+
+**Alacsony.** A külső visszajelzés örömet ad, de nem dönt az önértékelésedről. Ez nem azt jelenti, hogy mindenki véleménye közömbös: választhatsz, mit veszel figyelembe.
+
+**Közepes.** Bizonyos helyzetekben (munka, közösségi média, új társaság) jobban rád nehezedik a megítélés. Érdemes felderíteni, hol a legerősebb.
+
+**Magas.** Az elismerés keresése gyakran meghatározza a döntéseidet és a hangulatodat. Ez nem hiúság és nem diagnózis; jelzés, hogy a belső mérce megerősítése érdemes lehet.
+
+Érdemes ezt a mérlegelést naplóban is követni: milyen helyzetben kapcsol be, és mennyi idő múlva csillapodik.
+
+## A belső mérce építése
+
+A feltétel nélküli értékességet nem lehet pusztán megtanulni, de lehet tapasztalatokkal erősíteni. Az alábbi lépések ebben segíthetnek.
+
+**Saját értékek tisztázása.** Mi fontos neked, ha senki nem látná? Írj le három értéket (például őszinteség, kíváncsiság, törődés), és nézd meg, melyik döntésedben jelentek meg a héten.
+
+**A visszajelzés szétválasztása.** Kérdezd meg magadtól: ez a visszajelzés információ, vagy ítélet rólam? A „a prezentáció második fele zavaros volt” tárgyi információ. Az „alkalmatlan vagy” ítélet, amely nem következik belőle.
+
+**Kis kockázat a megítéléssel.** Vállalj fel egy apró, de saját véleményt kifejező lépést: egy ellenvéleményt, egy szokatlan ruhadarabot, egy kérdést, amit eddig nem mertél feltenni. Figyeld meg, mi történik valójában.
+
+**Elismerés belülről.** Este írd le, mit tettél a nap folyamán, amire büszke vagy, akkor is, ha senki nem tudott róla.
+
+**Közelség az őszinte emberekkel.** Keress olyan kapcsolatot, ahol hibázhatsz és gyengének mutatkozhatsz. Az ilyen tapasztalat lassan átírja a feltételességet.
+
+## A taps és a kapcsolat különbsége
+
+Az elismerés és a szeretet nem ugyanaz, bár a mindennapokban összekeveredhetnek. Az elismerés a teljesítményre, a szerepre vagy a megjelenésre vonatkozik; a szeretet, ha valóban az, rád mint személyre. A séma egyik nehézsége, hogy az elismerés könnyebben mérhető és gyorsabban kapható, ezért a szeretetet is hajlamos vagy azzal pótolni.
+
+**Hogyan ismered fel a különbséget?** Az elismerés általában feltételes: „ügyes vagy, mert…”. A kapcsolódás megmarad akkor is, ha épp nincs mivel büszkélkedned. Ha egy kapcsolatban csak akkor érzed jól magad, amikor sikerült valami, érdemes megnézned, milyen mértékű a feltétel.
+
+**Mit adhat a közelség?** Az olyan kapcsolat, ahol hibázhatsz, és az nem rontja el a másik rólad alkotott képét, lassan módosíthatja a belső mérleget. Nem azonnal és nem kényszerből, hanem ismételt tapasztalatokból.
+
+**Mit ne várj?** Ha valakitől a hiányzó elfogadást szeretnéd megkapni, aki erre nem képes (például egy hűvös szülőtől), az újabb csalódást hozhat. Ilyenkor a pótlás más kapcsolatokból, esetleg terápiából érkezhet.
+
+## Összehasonlítás: kitől mit tanulsz?
+
+Az elismeréskeresés fontos része a társas összehasonlítás. Nem kell teljesen leállítani; az összehasonlítás információt is ad. A kérdés az, hogy kivel, mire és milyen céllal hasonlítasz.
+
+**Felfelé nézés.** Ha a nálad jobban teljesítőt példaként látod („ő is így kezdte, megtanulom a módszerét”), motiváló lehet. Ha mércének („nekem is ennyinek kellene lennem”), lehúz.
+
+**Oldalra nézés.** A hozzád hasonló helyzetű emberekkel való beszélgetés gyakran reálisabb képet ad, és csökkenti az egyedüllét érzését.
+
+**Lefelé nézés.** Átmenetileg megnyugtat, de nem épít stabil önképet, és a másikat is leértékeli.
+
+**Önmagadhoz hasonlítás.** Hasznos kérdés: ahhoz képest, ahol egy éve voltam, mi változott? Ez a mérce a saját fejlődésedhez kötődik, nem mások reakciójához.
+
+[magyarázat] Mivel a kutatás szerint a felfelé nézés gyakori és a hatás sokszor lehúzó, érdemes tudatosan megválogatni, milyen forrásokat követsz, különösen a közösségi médiában.
+
+## Amikor a siker sem elég
+
+Sokan azt hiszik, hogy ha elérnek egy célt (előléptetés, elismerés, népszerűség), megnyugszanak. A séma működésében viszont a siker rövid ideig csillapít, majd a mérce följebb csúszik. Ezt gyakran „hedonikus futópadnak” nevezik, és ebben a fejezetben nem klinikai állításként, hanem szemléltetésként használjuk.
+
+**Ismerős jelek.** A siker utáni üresség, a gyors átállás a következő célra, az, hogy a dicséretet kisebbítve fogadod („ez semmi”), vagy hogy a hiányzó elismerést kritikaként éled meg.
+
+**Mit érdemes kipróbálni?** A megállás: egy percre elidőzni az eredménynél, és megkérdezni, mi esik jól belőle. Ez nem elbizakodottság, hanem a siker befogadása.
+
+## Mikor érdemes segítséget kérni?
+
+Ha az elismerés hiánya miatt tartósan szorongsz, magadat értéktelennek érzed, kerülöd a megmérettetést, vagy a megfelelés miatt elvész az érintkezés a saját vágyaiddal, érdemes pszichológussal vagy sématerápiában jártas szakemberrel beszélni. A beszélgetés nem ítélet: a minta ismert és változtatható.
+
+## Esetek
+
+A három történet kitalált, valós személyekre nem utal. Lehetséges mintákat mutatnak, a te helyzeted másként is alakulhat.
+
+### Réka, 28 éves, marketingmenedzser
+
+Réka a csapatmegbeszéléseken mindig a legjobb ötletet akarja hozni. Ha a vezetője dicséri, napokig lelkes; ha egy kolléga más irányt javasol, hazamegy, és órákig azon töpreng, tehetségtelen-e. Közösségi médián is figyeli, ki hány kedvelést kap. A hétvégéi sokszor a következő heti bemutatók körül forognak.
+
+[példa] Réka hangulata és önbecsülése szinte kizárólag a külső visszajelzéstől függ. A jó munka megvan, de a belső nyugalom hiányzik.
+
+Egy barátja megkérdezi:
+
+> „Ha senki nem dicsérné, mit éreznél a munkádról?”
+> „Fogalmam sincs. Nem szoktam így gondolkodni.”
+> „Próbáld meg: mi tetszett a legjobban abban a kampányban?”
+
+Réka hosszú gondolkodás után azt mondja: „A szlogen. Mert pontosan azt mondta, amit akartam.” Hetente egyszer leírja, mire büszke, mielőtt bárki visszajelezne. Három hét után észreveszi, hogy a kritika kevésbé rázza meg.
+
+Mit érdemes megfigyelni? A büszkeség forrása áthelyeződött: nem a taps, hanem a saját mérce lett az első jelzés. A kritika nem szűnt meg fájni, de nem ítélet lett belőle.
+
+[kérdés] Mire vagy büszke ebből a hétből, amiről senkinek sem szóltál?
+
+### Tamás, 45 éves, ügyvezető
+
+Tamás sikeres cégvezető, de a jelentős döntéseit mindig a „mit szólnak a partnerek” szempontja szerint hozza. Drága órát hord, a legjobb éttermeket foglalja le. Ha egy tárgyaláson valaki kritikát fogalmaz meg, hetekig dühöng. A felesége szerint soha nem pihen: mindig bizonyít valamit.
+
+[példa] Tamásnál a séma a státuszra és az anyagi jelképekre épül. A siker nem hozott nyugalmat, mert a következő megmérettetés újra a mérlegre teszi.
+
+A mentora egyszer megkérdezi:
+
+> „Mi lenne, ha holnap senki nem tudná, mekkora a cégetek?”
+> „Akkor nem lennék senki.”
+> „Szerinted az, aki a családodnak vagy, ugyanaz?”
+
+Tamás hallgat. Következő héten elmegy a lányával egy túrára, és telefon nélkül tölt egy napot. Este azt mondja a feleségének: „Furcsa volt, hogy senki nem nézett fel rám. De jó volt.”
+
+Mit érdemes megfigyelni? A séma nem a sikert, hanem a siker nélküli énképet fenyegeti. A kis tapasztalat, hogy a kapcsolat státusz nélkül is él, az első repedés volt.
+
+[kérdés] Kinek vagy fontos akkor is, ha semmit nem mutatsz magadból?
+
+### Hanna, 19 éves, egyetemista
+
+Hanna az egyetem első évében új városba költözött. A csoporttársak előtt nagy lelkesedéssel nevet minden viccen, és egyetért mindenben. Hazaérve kimerült és üres. Úgy érzi, nem tudja, ki is ő valójában. A szülei otthon mindig a jegyeit dicsérték.
+
+[példa] Hannánál a séma a megfelelés és a rokonszenv keresése, és a személyes ízlés háttérbe szorul. A váltás időszaka, az új közeg felerősítette a mintát.
+
+Egy tanára megkérdezi:
+
+> „Mi az, amit szívesen csinálsz, ha senki nem figyel?”
+> „Rajzolok. De azt senkinek nem mutatom meg.”
+> „Mutass meg egyet valakinek, akiben megbízol.”
+
+Hanna egy szobatársának megmutatja a vázlatfüzetét. A szobatárs azt mondja: „Ezek jók, és olyan, mintha te lennél bennük.” Hanna nem a dicséretre emlékszik, hanem arra, hogy a megmutatás után nem történt semmi rossz.
+
+Mit érdemes megfigyelni? A kockázat a megmutatásban volt, nem a dicséretben. Az igazi énrész megosztása adott több biztonságot, mint a sok udvarias nevetés.
+
+[kérdés] Mi az az apró dolog, amit szeretsz, és még nem mutattál meg senkinek?
+
+**Mit mutat a három történet együtt?** Mindhárom ember sikeresnek, kedveltnek látszik, mégis a külső visszajelzés vezérli. Réka belső mércét épített, Tamás kapcsolatot talált státusz nélkül, Hanna megmutatott valamit magából. A közös elem a kis, kockázatos, de biztonságos őszinteség.
+
+## Kommunikációs példák
+
+Példák arra, hogyan lehet másképp reagálni a visszajelzésre és a megítélés kényszerére. Nem előírások.
+
+- Dicséret után: „Köszönöm, jólesik. Én is elégedett vagyok ezzel a résszel.”
+- Kritika után: „Értem, mit mondasz. Átgondolom, mi az, amit érdemes belőle átvenni.”
+- Ellenvélemény esetén: „Én ezt másképp látom, és szívesen elmondom, miért.”
+- Kérés visszautasításakor: „Erre nem vállalkozom, de köszönöm, hogy rám gondoltál.”
+- Közösségi médiában: „Ezt azért osztom meg, mert nekem fontos, nem a számok miatt.”
+
+## Gyakorlatok
+
+A gyakorlatok apró lépések. Ha a gyakorlás közben erős szorongás, pánik vagy önsértő gondolat jelenik meg, hagyd abba, és beszélj bizalmas személlyel vagy szakemberrel.
+
+### 1. Belső visszajelzés
+
+*Cél:* a saját mérce megerősítése. *Idő:* két hét, napi két perc.
+
+Esténként írd le, mi sikerült ma a saját mércéd szerint, és mit éreztél közben. Ne írd bele, mit mondtak mások. Két hét után nézd át, melyik érték jelent meg többször.
+
+*Vigyázz:* ha önkritika kerekedik, elég egy mondat; a cél nem a tökéletes napló.
+
+### 2. A visszajelzés szétválogatása
+
+*Cél:* az információ és az ítélet szétválasztása. *Idő:* egy hét.
+
+Amikor kritikát vagy dicséretet kapsz, írd két oszlopba: mi a tárgyi információ, mi az ítélet rólad. Döntsd el, melyiket veszed át.
+
+*Vigyázz:* ha a kritika bántó vagy lekicsinylő, nem kell elfogadnod; a határ meghúzása is jogos.
+
+### 3. Láthatatlan jó cselekedet
+
+*Cél:* az elismerés nélküli tett örömének megtapasztalása. *Idő:* egy hét.
+
+Tegyél meg naponta egy jó apróságot úgy, hogy senki nem tud róla. Figyeld meg, mit érzel utána.
+
+*Vigyázz:* ne várj azonnali változást; ez lassan érlelődő tapasztalat.
+
+### 4. Közösségi média szünet
+
+*Cél:* a számszerű visszajelzés hatásának felismerése. *Idő:* három nap.
+
+Három napig ne tegyél közzé semmit, és ne nézd a megtekintéseket. Jegyezd fel, mikor érzed késztetést, és mit éreztél a szünet végén.
+
+*Vigyázz:* ha a megvonás erős szorongást vagy nyugtalanságot okoz, rövidítsd le, és kérj segítséget.
+
+## Szakirodalom és korlátok {d}
+
+[kutatás] A fejezet három áttekintésre épül: a társas összehasonlítás hatvanéves kutatásainak metaanalízise (2018), a társas összehasonlítás és a depresszió, szorongás összefüggésének áttekintése (2020), és a negatív megítéléstől való félelem és a szociális szorongás kapcsolatának metaanalízise (2026). Mindegyik csoportszintű, nagyrészt keresztmetszeti adat, és az okok irányát nem dönti el. Közvetlenül az elismeréskeresés sémáját nem vizsgálják, ezért az összekapcsolásuk értelmezés.
+
+Korlátok. A szöveg saját szerkesztésű, szakember nem lektorálta, diagnózist nem ad, a sávhatárok nem klinikai küszöbök. Ha a megítélés miatti félelem miatt elkerülöd a munkát, a kapcsolatokat, tartósan lehangolt vagy, vagy önsértő gondolatok jelennek meg, fordulj háziorvoshoz, pszichológushoz vagy megbízható emberhez. A Lelki Elsősegély Telefonszolgálat (116-123) bármikor hívható, közvetlen veszélyben a 112.

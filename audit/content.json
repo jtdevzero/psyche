@@ -2,16 +2,16 @@
  "generated": "2026-12-14",
  "summary": {
   "scales": 248,
-  "meetMinimum": 12,
-  "coveragePct": 4.8,
+  "meetMinimum": 17,
+  "coveragePct": 6.9,
   "tiers": {
    "A": {
     "scales": 55,
-    "meetMinimum": 12,
-    "avgDeep": 1306,
-    "avgShort": 76,
-    "avgDetailed": 821,
-    "avgShared": 64
+    "meetMinimum": 17,
+    "avgDeep": 1506,
+    "avgShort": 85,
+    "avgDetailed": 833,
+    "avgShared": 60.3
    },
    "B": {
     "scales": 160,
@@ -19,7 +19,7 @@
     "avgDeep": 719,
     "avgShort": 42,
     "avgDetailed": 680,
-    "avgShared": 88.7
+    "avgShared": 88.8
    },
    "C": {
     "scales": 33,
@@ -27,14 +27,14 @@
     "avgDeep": 653,
     "avgShort": 47,
     "avgDetailed": 611,
-    "avgShared": 66.2
+    "avgShared": 66.1
    }
   },
   "ready": 0,
-  "sharedPctSite": 73.6,
-  "totalWords": 274160,
-  "uniqueWords": 73665,
-  "sectionsFull": 12,
+  "sharedPctSite": 70.7,
+  "totalWords": 282718,
+  "uniqueWords": 84096,
+  "sectionsFull": 17,
   "reviewed": 0
  },
  "scales": [
@@ -369,10 +369,10 @@
     "deep": 859,
     "essay": 0,
     "total": 1177,
-    "unique": 192,
+    "unique": 195,
     "readMinutes": 5
    },
-   "sharedPct": 84.2,
+   "sharedPct": 84,
    "sections": {
     "found": 0,
     "of": 15
@@ -475,10 +475,10 @@
     "deep": 870,
     "essay": 0,
     "total": 1195,
-    "unique": 216,
+    "unique": 217,
     "readMinutes": 5
    },
-   "sharedPct": 82.6,
+   "sharedPct": 82.5,
    "sections": {
     "found": 0,
     "of": 15
@@ -528,10 +528,10 @@
     "deep": 867,
     "essay": 0,
     "total": 1190,
-    "unique": 199,
+    "unique": 202,
     "readMinutes": 5
    },
-   "sharedPct": 83.8,
+   "sharedPct": 83.6,
    "sections": {
     "found": 0,
     "of": 15
@@ -581,10 +581,10 @@
     "deep": 894,
     "essay": 0,
     "total": 1222,
-    "unique": 228,
+    "unique": 230,
     "readMinutes": 5
    },
-   "sharedPct": 81.9,
+   "sharedPct": 81.8,
    "sections": {
     "found": 0,
     "of": 15
@@ -634,10 +634,10 @@
     "deep": 895,
     "essay": 0,
     "total": 1217,
-    "unique": 230,
+    "unique": 231,
     "readMinutes": 5
    },
-   "sharedPct": 81.7,
+   "sharedPct": 81.6,
    "sections": {
     "found": 0,
     "of": 15
@@ -2685,10 +2685,10 @@
     "deep": 714,
     "essay": 0,
     "total": 978,
-    "unique": 120,
+    "unique": 115,
     "readMinutes": 4
    },
-   "sharedPct": 88.1,
+   "sharedPct": 88.6,
    "sections": {
     "found": 0,
     "of": 15
@@ -4534,10 +4534,10 @@
     "deep": 707,
     "essay": 0,
     "total": 940,
-    "unique": 99,
+    "unique": 89,
     "readMinutes": 4
    },
-   "sharedPct": 89.7,
+   "sharedPct": 90.8,
    "sections": {
     "found": 0,
     "of": 15
@@ -6362,10 +6362,10 @@
     "deep": 746,
     "essay": 0,
     "total": 1041,
-    "unique": 96,
+    "unique": 101,
     "readMinutes": 4
    },
-   "sharedPct": 91,
+   "sharedPct": 90.6,
    "sections": {
     "found": 0,
     "of": 15
@@ -8576,10 +8576,10 @@
     "deep": 754,
     "essay": 0,
     "total": 1020,
-    "unique": 587,
+    "unique": 583,
     "readMinutes": 4
    },
-   "sharedPct": 43.5,
+   "sharedPct": 43.9,
    "sections": {
     "found": 0,
     "of": 15
@@ -8626,10 +8626,10 @@
     "deep": 689,
     "essay": 0,
     "total": 936,
-    "unique": 487,
+    "unique": 496,
     "readMinutes": 4
    },
-   "sharedPct": 49,
+   "sharedPct": 48.1,
    "sections": {
     "found": 0,
     "of": 15
@@ -8775,10 +8775,10 @@
     "deep": 650,
     "essay": 0,
     "total": 885,
-    "unique": 485,
+    "unique": 480,
     "readMinutes": 4
    },
-   "sharedPct": 46.3,
+   "sharedPct": 46.9,
    "sections": {
     "found": 0,
     "of": 15
@@ -9702,10 +9702,10 @@
     "deep": 623,
     "essay": 0,
     "total": 875,
-    "unique": 455,
+    "unique": 450,
     "readMinutes": 4
    },
-   "sharedPct": 48.8,
+   "sharedPct": 49.4,
    "sections": {
     "found": 0,
     "of": 15
@@ -10323,10 +10323,10 @@
     "deep": 609,
     "essay": 0,
     "total": 885,
-    "unique": 101,
+    "unique": 106,
     "readMinutes": 4
    },
-   "sharedPct": 88.8,
+   "sharedPct": 88.3,
    "sections": {
     "found": 0,
     "of": 15
@@ -10685,10 +10685,10 @@
     "deep": 525,
     "essay": 0,
     "total": 772,
-    "unique": 374,
+    "unique": 381,
     "readMinutes": 3
    },
-   "sharedPct": 52.4,
+   "sharedPct": 51.5,
    "sections": {
     "found": 0,
     "of": 15
@@ -12049,10 +12049,10 @@
     "deep": 3179,
     "essay": 0,
     "total": 3179,
-    "unique": 2996,
+    "unique": 2985,
     "readMinutes": 16
    },
-   "sharedPct": 6.5,
+   "sharedPct": 6.9,
    "sections": {
     "found": 15,
     "of": 15
@@ -12226,10 +12226,10 @@
     "deep": 3019,
     "essay": 0,
     "total": 3019,
-    "unique": 2792,
+    "unique": 2784,
     "readMinutes": 16
    },
-   "sharedPct": 8.2,
+   "sharedPct": 8.4,
    "sections": {
     "found": 15,
     "of": 15
@@ -12287,10 +12287,10 @@
     "deep": 3019,
     "essay": 0,
     "total": 3019,
-    "unique": 2794,
+    "unique": 2764,
     "readMinutes": 16
    },
-   "sharedPct": 8.3,
+   "sharedPct": 9.3,
    "sections": {
     "found": 15,
     "of": 15
@@ -12347,10 +12347,10 @@
     "deep": 3156,
     "essay": 0,
     "total": 3156,
-    "unique": 2992,
+    "unique": 2958,
     "readMinutes": 16
    },
-   "sharedPct": 5.9,
+   "sharedPct": 7,
    "sections": {
     "found": 15,
     "of": 15
@@ -12405,10 +12405,10 @@
     "deep": 3016,
     "essay": 0,
     "total": 3016,
-    "unique": 2793,
+    "unique": 2792,
     "readMinutes": 16
    },
-   "sharedPct": 7.8,
+   "sharedPct": 7.9,
    "sections": {
     "found": 15,
     "of": 15
@@ -12461,10 +12461,10 @@
     "deep": 3016,
     "essay": 0,
     "total": 3016,
-    "unique": 2810,
+    "unique": 2800,
     "readMinutes": 16
    },
-   "sharedPct": 7.2,
+   "sharedPct": 7.5,
    "sections": {
     "found": 15,
     "of": 15
@@ -12516,10 +12516,10 @@
     "deep": 3128,
     "essay": 0,
     "total": 3128,
-    "unique": 2981,
+    "unique": 2951,
     "readMinutes": 16
    },
-   "sharedPct": 5.2,
+   "sharedPct": 6.2,
    "sections": {
     "found": 15,
     "of": 15
@@ -12572,10 +12572,10 @@
     "deep": 3043,
     "essay": 0,
     "total": 3043,
-    "unique": 2847,
+    "unique": 2836,
     "readMinutes": 16
    },
-   "sharedPct": 6.9,
+   "sharedPct": 7.3,
    "sections": {
     "found": 15,
     "of": 15
@@ -12620,28 +12620,28 @@
    "instrumentName": "YSQ-L",
    "scale": "Leigázottság",
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
-   "structure": "régi (JS-objektum)",
+   "structure": "Markdown (content/scales)",
    "words": {
-    "short": 55,
-    "detailed": 794,
-    "deep": 837,
+    "short": 156,
+    "detailed": 902,
+    "deep": 3030,
     "essay": 0,
-    "total": 1343,
-    "unique": 714,
-    "readMinutes": 5
+    "total": 3030,
+    "unique": 2839,
+    "readMinutes": 16
    },
-   "sharedPct": 48.1,
+   "sharedPct": 7,
    "sections": {
-    "found": 0,
+    "found": 15,
     "of": 15
    },
-   "cases": 1,
-   "exercises": 6,
-   "sources": 2,
+   "cases": 3,
+   "exercises": 4,
+   "sources": 6,
    "sourceStatus": "nem ellenőrzött",
-   "meetsMinimum": false,
+   "meetsMinimum": true,
    "limits": {
     "short": [
      150,
@@ -12657,14 +12657,18 @@
     ]
    },
    "checks": {
-    "short": false,
-    "detailed": false,
-    "deep": false
+    "short": true,
+    "detailed": true,
+    "deep": true
    },
    "updated": "2026-12-14",
    "sourceKeys": [
     "schema",
-    "origins81"
+    "origins81",
+    "bruysters2023",
+    "ryan2026",
+    "zeng2026",
+    "tariq2021"
    ]
   },
   {
@@ -12682,10 +12686,10 @@
     "deep": 845,
     "essay": 0,
     "total": 1344,
-    "unique": 688,
+    "unique": 695,
     "readMinutes": 5
    },
-   "sharedPct": 49.7,
+   "sharedPct": 49.2,
    "sections": {
     "found": 0,
     "of": 15
@@ -12735,10 +12739,10 @@
     "deep": 3006,
     "essay": 0,
     "total": 3006,
-    "unique": 2810,
+    "unique": 2742,
     "readMinutes": 16
    },
-   "sharedPct": 7.4,
+   "sharedPct": 9.6,
    "sections": {
     "found": 15,
     "of": 15
@@ -12791,10 +12795,10 @@
     "deep": 3015,
     "essay": 0,
     "total": 3015,
-    "unique": 2897,
+    "unique": 2769,
     "readMinutes": 16
    },
-   "sharedPct": 4.6,
+   "sharedPct": 8.8,
    "sections": {
     "found": 15,
     "of": 15
@@ -12847,7 +12851,7 @@
     "deep": 814,
     "essay": 0,
     "total": 1315,
-    "unique": 693,
+    "unique": 694,
     "readMinutes": 5
    },
    "sharedPct": 48.6,
@@ -12891,28 +12895,28 @@
    "instrumentName": "YSQ-L",
    "scale": "Elégtelen Önkontroll",
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
-   "structure": "régi (JS-objektum)",
+   "structure": "Markdown (content/scales)",
    "words": {
-    "short": 61,
-    "detailed": 786,
-    "deep": 830,
+    "short": 156,
+    "detailed": 916,
+    "deep": 3005,
     "essay": 0,
-    "total": 1320,
-    "unique": 695,
-    "readMinutes": 5
+    "total": 3005,
+    "unique": 2784,
+    "readMinutes": 16
    },
-   "sharedPct": 48.6,
+   "sharedPct": 8.1,
    "sections": {
-    "found": 0,
+    "found": 15,
     "of": 15
    },
-   "cases": 1,
-   "exercises": 7,
-   "sources": 2,
+   "cases": 3,
+   "exercises": 4,
+   "sources": 6,
    "sourceStatus": "nem ellenőrzött",
-   "meetsMinimum": false,
+   "meetsMinimum": true,
    "limits": {
     "short": [
      150,
@@ -12928,14 +12932,18 @@
     ]
    },
    "checks": {
-    "short": false,
-    "detailed": false,
-    "deep": false
+    "short": true,
+    "detailed": true,
+    "deep": true
    },
    "updated": "2026-12-14",
    "sourceKeys": [
     "schema",
-    "origins81"
+    "origins81",
+    "deridder2012",
+    "hagger2010",
+    "hagger2016",
+    "li2019"
    ]
   },
   {
@@ -12944,28 +12952,28 @@
    "instrumentName": "YSQ-L",
    "scale": "Elismerés Keresése",
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
-   "structure": "régi (JS-objektum)",
+   "structure": "Markdown (content/scales)",
    "words": {
-    "short": 70,
-    "detailed": 780,
-    "deep": 828,
+    "short": 164,
+    "detailed": 954,
+    "deep": 3067,
     "essay": 0,
-    "total": 1319,
-    "unique": 679,
-    "readMinutes": 5
+    "total": 3067,
+    "unique": 2866,
+    "readMinutes": 16
    },
-   "sharedPct": 49.6,
+   "sharedPct": 7.3,
    "sections": {
-    "found": 0,
+    "found": 15,
     "of": 15
    },
-   "cases": 1,
-   "exercises": 6,
-   "sources": 2,
+   "cases": 3,
+   "exercises": 4,
+   "sources": 5,
    "sourceStatus": "nem ellenőrzött",
-   "meetsMinimum": false,
+   "meetsMinimum": true,
    "limits": {
     "short": [
      150,
@@ -12981,14 +12989,17 @@
     ]
    },
    "checks": {
-    "short": false,
-    "detailed": false,
-    "deep": false
+    "short": true,
+    "detailed": true,
+    "deep": true
    },
    "updated": "2026-12-14",
    "sourceKeys": [
     "schema",
-    "origins81"
+    "origins81",
+    "gerber2018",
+    "mccarthy2020",
+    "peng2026"
    ]
   },
   {
@@ -12997,28 +13008,28 @@
    "instrumentName": "YSQ-L",
    "scale": "Negativizmus",
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
-   "structure": "régi (JS-objektum)",
+   "structure": "Markdown (content/scales)",
    "words": {
-    "short": 70,
-    "detailed": 791,
-    "deep": 832,
+    "short": 175,
+    "detailed": 903,
+    "deep": 3002,
     "essay": 0,
-    "total": 1328,
-    "unique": 683,
-    "readMinutes": 5
+    "total": 3002,
+    "unique": 2834,
+    "readMinutes": 16
    },
-   "sharedPct": 49.7,
+   "sharedPct": 6.5,
    "sections": {
-    "found": 0,
+    "found": 15,
     "of": 15
    },
-   "cases": 1,
-   "exercises": 6,
-   "sources": 2,
+   "cases": 3,
+   "exercises": 4,
+   "sources": 4,
    "sourceStatus": "nem ellenőrzött",
-   "meetsMinimum": false,
+   "meetsMinimum": true,
    "limits": {
     "short": [
      150,
@@ -13034,14 +13045,16 @@
     ]
    },
    "checks": {
-    "short": false,
-    "detailed": false,
-    "deep": false
+    "short": true,
+    "detailed": true,
+    "deep": true
    },
    "updated": "2026-12-14",
    "sourceKeys": [
     "schema",
-    "origins81"
+    "origins81",
+    "kovacs2020",
+    "tariq2021"
    ]
   },
   {
@@ -13050,28 +13063,28 @@
    "instrumentName": "YSQ-L",
    "scale": "Büntető Készenlét",
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
-   "structure": "régi (JS-objektum)",
+   "structure": "Markdown (content/scales)",
    "words": {
-    "short": 63,
-    "detailed": 795,
-    "deep": 841,
+    "short": 177,
+    "detailed": 915,
+    "deep": 3099,
     "essay": 0,
-    "total": 1335,
-    "unique": 701,
-    "readMinutes": 5
+    "total": 3099,
+    "unique": 2896,
+    "readMinutes": 16
    },
-   "sharedPct": 48.6,
+   "sharedPct": 7.5,
    "sections": {
-    "found": 0,
+    "found": 15,
     "of": 15
    },
-   "cases": 1,
-   "exercises": 7,
-   "sources": 2,
+   "cases": 3,
+   "exercises": 4,
+   "sources": 5,
    "sourceStatus": "nem ellenőrzött",
-   "meetsMinimum": false,
+   "meetsMinimum": true,
    "limits": {
     "short": [
      150,
@@ -13087,14 +13100,17 @@
     ]
    },
    "checks": {
-    "short": false,
-    "detailed": false,
-    "deep": false
+    "short": true,
+    "detailed": true,
+    "deep": true
    },
    "updated": "2026-12-14",
    "sourceKeys": [
     "schema",
-    "origins81"
+    "origins81",
+    "low2020",
+    "wakelin2022",
+    "macbeth2012"
    ]
   }
  ]
