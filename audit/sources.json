@@ -1,8 +1,8 @@
 {
  "generatedOn": "2026-12-14",
  "networkRan": true,
- "total": 74,
- "verified": 74,
+ "total": 78,
+ "verified": 78,
  "mismatched": 0,
  "notRun": 0,
  "sources": {
@@ -1283,6 +1283,78 @@
    "yearMatch": true,
    "titleOverlap": 1,
    "detail": "Szerző és cím egyezik, az év egyezik (2020)."
+  },
+  "grubbs2016": {
+   "label": "Grubbs és mtsai · Trait entitlement: A cognitive-personality source of vulnerability to psychological distress",
+   "type": "Elméleti áttekintés",
+   "ref": "27504935",
+   "kind": "pubmed",
+   "storedYear": 2016,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Trait entitlement: A cognitive-personality source of vulnerability to psychological distress.",
+    "firstAuthor": "Grubbs JB",
+    "year": "2016",
+    "journal": "Psychol Bull"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2016)."
+  },
+  "rasmussen2016": {
+   "label": "Rasmussen és mtsai · Entitled vengeance: A meta-analysis relating narcissism to provoked aggression",
+   "type": "Metaanalízis",
+   "ref": "26522921",
+   "kind": "pubmed",
+   "storedYear": 2016,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Entitled vengeance: A meta-analysis relating narcissism to provoked aggression.",
+    "firstAuthor": "Rasmussen K",
+    "year": "2016",
+    "journal": "Aggress Behav"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2016)."
+  },
+  "helgeson1998": {
+   "label": "Helgeson és mtsai · A theory of unmitigated communion",
+   "type": "Elméleti áttekintés",
+   "ref": "15647153",
+   "kind": "pubmed",
+   "storedYear": 1998,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "A theory of unmitigated communion.",
+    "firstAuthor": "Helgeson VS",
+    "year": "1998",
+    "journal": "Pers Soc Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (1998)."
+  },
+  "fritz1998": {
+   "label": "Fritz és mtsai · Distinctions of unmitigated communion from communion: self-neglect and overinvolvement with others",
+   "type": "Empirikus vizsgálat (4 tanulmány)",
+   "ref": "9686454",
+   "kind": "pubmed",
+   "storedYear": 1998,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Distinctions of unmitigated communion from communion: self-neglect and overinvolvement with others.",
+    "firstAuthor": "Fritz HL",
+    "year": "1998",
+    "journal": "J Pers Soc Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (1998)."
   }
  }
 }

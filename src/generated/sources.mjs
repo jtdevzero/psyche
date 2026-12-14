@@ -443,5 +443,29 @@ export const sources8={
   "Metaanalízis",
   "32777651",
   2020
+ ],
+ "grubbs2016": [
+  "Grubbs és mtsai · Trait entitlement: A cognitive-personality source of vulnerability to psychological distress",
+  "Elméleti áttekintés",
+  "27504935",
+  2016
+ ],
+ "rasmussen2016": [
+  "Rasmussen és mtsai · Entitled vengeance: A meta-analysis relating narcissism to provoked aggression",
+  "Metaanalízis",
+  "26522921",
+  2016
+ ],
+ "helgeson1998": [
+  "Helgeson és mtsai · A theory of unmitigated communion",
+  "Elméleti áttekintés",
+  "15647153",
+  1998
+ ],
+ "fritz1998": [
+  "Fritz és mtsai · Distinctions of unmitigated communion from communion: self-neglect and overinvolvement with others",
+  "Empirikus vizsgálat (4 tanulmány)",
+  "9686454",
+  1998
  ]
 }
