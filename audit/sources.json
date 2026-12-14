@@ -1,8 +1,8 @@
 {
  "generatedOn": "2026-12-14",
  "networkRan": true,
- "total": 35,
- "verified": 35,
+ "total": 40,
+ "verified": 40,
  "mismatched": 0,
  "notRun": 0,
  "sources": {
@@ -581,6 +581,96 @@
    "yearMatch": true,
    "titleOverlap": 1,
    "detail": "Szerző és cím egyezik, az év egyezik (2024)."
+  },
+  "kim2011": {
+   "label": "Kim és mtsai · Shame, guilt, and depressive symptoms: a meta-analytic review",
+   "type": "Metaanalízis",
+   "ref": "21219057",
+   "kind": "pubmed",
+   "storedYear": 2011,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Shame, guilt, and depressive symptoms: a meta-analytic review.",
+    "firstAuthor": "Kim S",
+    "year": "2011",
+    "journal": "Psychol Bull"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2011)."
+  },
+  "macbeth2012": {
+   "label": "MacBeth és Gumley · Exploring compassion: a meta-analysis of the association between self-compassion and psychopathology",
+   "type": "Metaanalízis",
+   "ref": "22796446",
+   "kind": "pubmed",
+   "storedYear": 2012,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Exploring compassion: a meta-analysis of the association between self-compassion and psychopathology.",
+    "firstAuthor": "MacBeth A",
+    "year": "2012",
+    "journal": "Clin Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2012)."
+  },
+  "kelly2013": {
+   "label": "Kelly és Carter · Why self-critical patients present with more severe eating disorder pathology: the mediating role of shame",
+   "type": "Empirikus vizsgálat",
+   "ref": "24215145",
+   "kind": "pubmed",
+   "storedYear": 2013,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Why self-critical patients present with more severe eating disorder pathology: the mediating role of shame.",
+    "firstAuthor": "Kelly AC",
+    "year": "2013",
+    "journal": "Br J Clin Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2013)."
+  },
+  "wijk2018": {
+   "label": "van Wijk-Herbrink és mtsai · Internalizing and Externalizing Behaviors Share a Common Predictor: the Effects of Early Maladaptive Schemas Are Mediated by Coping Responses and Schema Modes",
+   "type": "Empirikus vizsgálat",
+   "ref": "29330671",
+   "kind": "pubmed",
+   "storedYear": 2018,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Internalizing and Externalizing Behaviors Share a Common Predictor: the Effects of Early Maladaptive Schemas Are Mediated by Coping Responses and Schema Modes.",
+    "firstAuthor": "van Wijk-Herbrink MF",
+    "year": "2018",
+    "journal": "J Abnorm Child Psychol"
+   },
+   "authorMatch": null,
+   "yearMatch": true,
+   "titleOverlap": 0.8,
+   "detail": "Szerző és cím egyezik, az év egyezik (2018)."
+  },
+  "kirby2017": {
+   "label": "Kirby és mtsai · A Meta-Analysis of Compassion-Based Interventions: Current State of Knowledge and Future Directions",
+   "type": "Metaanalízis",
+   "ref": "29029675",
+   "kind": "pubmed",
+   "storedYear": 2017,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "A Meta-Analysis of Compassion-Based Interventions: Current State of Knowledge and Future Directions.",
+    "firstAuthor": "Kirby JN",
+    "year": "2017",
+    "journal": "Behav Ther"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2017)."
   }
  }
 }

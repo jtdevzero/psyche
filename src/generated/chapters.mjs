@@ -1,5 +1,5 @@
 // GENERÁLT FÁJL – ne szerkeszd. Forrás: content/scales/**/*.md. Generálja: node tools/build-index.mjs
-export const chapterVersion="3606f987b046"
+export const chapterVersion="2c3ac80678e5"
 export const chapters={
  "ysq.ab": {
   "id": "ysq.ab",
@@ -560,6 +560,596 @@ export const chapters={
      }
     ],
     "words": 161
+   }
+  ]
+ },
+ "ysq.ds": {
+  "id": "ysq.ds",
+  "title": "Fogyatékosság / szégyen",
+  "instrument": "ysq",
+  "tier": "A",
+  "status": "mintafejezet",
+  "review": "nincs",
+  "updated": "2026-12-14",
+  "sources": [
+   "schema",
+   "origins81",
+   "may2022",
+   "saggino2018",
+   "kim2011",
+   "macbeth2012",
+   "kelly2013",
+   "wijk2018",
+   "kirby2017",
+   "zhang2023"
+  ],
+  "related": [
+   "ysq.ed",
+   "ysq.ma",
+   "ysq.si",
+   "ysq.fa"
+  ],
+  "sections": [
+   {
+    "h": "Röviden",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Valaki megdicsér egy előadás után, te pedig már a következő mondatnál azon gondolkodsz, mit vett észre belőle, amit te is látsz magadon. A dicséretet elteszed, de nem hiszed el. Hazafelé fejben lejátszod azt a két helyet, ahol megakadtál. A többiek már rég mást csinálnak.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A sématerápia a fogyatékosság / szégyen sémáját azzal a mély meggyőződéssel írja le, hogy valami alapvetően hibás, értéktelen vagy szeretetre méltatlan vagy bennem, és ha ezt mások meglátnák, elfordulnának tőlem. A „fogyatékosság” itt nem testi vagy értelmi állapotot jelent, hanem azt az érzést, hogy valami hiányzik belőlem ahhoz, hogy teljes értékű legyek.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "A skálán kapott szám azt jelzi, mennyire ismerős ez az önkép. Azt nem mondja meg, hogy valóban van-e rajtad valami szégyellnivaló: a szégyen gyakran a legrokonszenvesebb embereket is megtalálja. A fejezet abban segít, hogy elkülöníthesd a belső ítélőt attól, ami valójában rólad igaz."
+     },
+     {
+      "k": "p",
+      "t": "Mi az a tulajdonságod, amelyet a legszívesebben elrejtenél, és ki az, aki tud róla?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 152
+   },
+   {
+    "h": "Mit mér a skála, és mit nem",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A skála állításai azt kérdezik, mennyire érzed magad hibásnak, szeretetre méltatlannak, másokhoz képest kevesebbnek, és mennyire tartasz attól, hogy kiderül a „valódi” éned. Hatfokú válaszokból átlag készül. A mérőeszköz mögött Jeffrey Young sématerápiás modellje áll, a magyar változat helyi fordítás, tételenként nem ellenőrzött."
+     },
+     {
+      "k": "p",
+      "t": "A hosszú változat olasz felmérésében közel ezer nem klinikai és másfél száz klinikai személy vett részt. Az egyes skálák következetesen mértek, az egész modell felépítése viszont csak részben jött ki. Hazai mintán nem találtunk hasonló ellenőrzést.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Hasznos tudni, mit nem mér. Nem méri a tényleges teljesítményedet vagy értékedet: a szégyen és a valós képességek között sokkal lazább a kapcsolat, mint hinnéd. Nem méri a múltadat sem, csak azt, hogyan ítéled meg ma magad. És nem dönti el, hogy egy adott szégyenérzet jogos bűntudatból vagy tévedésből ered-e: aki valóban kárt okozott, annak a bűntudata lehet helyénvaló, a szégyen viszont az egész személyre vonatkozik, és ritkán segít jóvátenni valamit."
+     },
+     {
+      "k": "p",
+      "t": "Ha a szégyen mellett tartós reménytelenséget vagy önértékelési összeomlást érzel, vagy az önsértés gondolata felmerül, ne maradj egyedül vele. Az elsődleges lépés ilyenkor nem a séma feltárása, hanem a biztonságod és egy szakember elérése: hívhatod a Lelki Elsősegély Telefonszolgálatot (116-123), közvetlen veszélyben pedig a 112-t."
+     }
+    ],
+    "words": 195
+   },
+   {
+    "h": "Hogyan működik",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A szégyen sémája belső figyelőrendszerként működik. Folyamatosan azt méri, hogyan látnak mások, és hol lehet hiba. Mivel a hibát előre keresi, hamar talál is."
+     },
+     {
+      "k": "p",
+      "t": "Új munkahelyen a vezető rád néz, és csak ennyit mond: „Ezt még átnézzük.” A fejedben már a bizonyíték áll: nem vagy elég jó. Hirtelen forróság, torokszorítás, a tekinteted lesüllyed. A délután hátralévő részében óvatosabban beszélsz, kevesebbet kérdezel. A kolléga ebből azt látja, hogy visszahúzódó vagy, a vezető azt, hogy talán nem érdekel a feladat. A kör bezárult.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A szégyenkutatás egyik nagy áttekintése 108 vizsgálatot és 22 411 résztvevőt összegzett. A szégyen erősebben függött össze a depressziós tünetekkel (r = 0,43), mint a bűntudat (r = 0,28), és a külső szégyen, amikor magadat mások szemén át látod rossznak, erősebb összefüggést mutatott (r = 0,56), mint a belső (r = 0,42). Az adatok korrelációsak, a szerzők óvatosan fogalmaznak az okságról.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Ebből az következhet, hogy nem maga a hiba, hanem a másik szeme okozza a legtöbb fájdalmat. Ha így van, érthető, miért nehéz kimondani azt, amiről szégyellünk beszélni: a megosztás kockázatnak tűnik, a titok pedig a szégyent éppen fenntartja.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "A kör két ponton törhető meg: a belső mondatnál (amikor észreveszed az ítéletet) és a viselkedésnél (amikor a visszahúzódás helyett egy kis lépést teszel)."
+     }
+    ],
+    "words": 200
+   },
+   {
+    "h": "Honnan alakulhat ki",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az eredet kérdésében nem tudhatsz meg többet, mint amit a saját emlékeid és a kérdőív adnak, és ez kevés ahhoz, hogy bármit biztosra mondjunk. A szégyen sémájának többféle útja lehet."
+     },
+     {
+      "k": "p",
+      "t": "Az elmélet szerint a szégyen sémája gyakran olyan környezetben szilárdul meg, ahol a gyerek értékét teljesítményhez, megfelelő viselkedéshez vagy külső szabályokhoz kötötték, ahol sokat bírálták, megszégyenítették vagy elutasították, vagy ahol egy családi titok, függőség, betegség, anyagi gond miatt szégyen vette körül a családot. Hatása lehet egy kortárscsoport kiközösítésének, bántalmazásának vagy gúnyolódásnak is, amelyet a gyerek magáról szóló ítéletként él meg.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Egy felnőtt mintákat összegző, kiterjedt áttekintés az ártalmas gyerekkori élmények és a korai maladaptív sémák között kapcsolatot talált. Serdülőkori vizsgálatok metaanalízise szerint az érzelmi bántalmazás összefüggött a sémapontszámokkal, az érzelmi depriváció skálával r = 0,33 értékkel. Ezek az eredmények csoportszintűek és többnyire keresztmetszetiek, ezért egyéni életútról nem mondanak ki semmit.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Az útvonalak nem zárják ki egymást. Egy érzékeny temperamentumú gyerek kisebb bírálatot is mélyebben élhet meg, egy kiemelkedően teljesítő gyerek pedig megtanulhatja, hogy az értéke a teljesítménytől függ. Felnőttként egy megalázó kapcsolat vagy munkahely is felerősítheti a mintát. Az sem kizárt, hogy a szégyen nem a múltból jön, hanem egy mostani, valóban bíráló környezetből.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Serdülőkori mintán (699 fő) a kapcsolat megszakadásához és elutasításhoz kötődő sémák, köztük a szégyen, mind a befelé forduló, mind a kifelé forduló problémákkal összefüggtek, és ezt a megküzdési válaszok, valamint a sémamódok közvetítették. A vizsgálat keresztmetszeti, és nem mutat egyéni utat.",
+      "layer": "kutatás"
+     }
+    ],
+    "words": 234
+   },
+   {
+    "h": "Kielégítetlen szükségletek és belső konfliktus",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Mögötte az elfogadás szükséglete húzódik: az a tapasztalat, hogy olyannak szeretnek, amilyen vagy, a hibáiddal együtt."
+     },
+     {
+      "k": "p",
+      "t": "**Feltétel nélküli elfogadás.** A kisgyerek számára a szülő szeme tükör: ha abban elismerést lát, megtanulja, hogy értékes. Ha a tükörben bírálatot vagy távolságtartást lát, abból azt a következtetést vonhatja le, hogy vele van a baj."
+     },
+     {
+      "k": "p",
+      "t": "**Biztonságos sebezhetőség.** Az a lehetőség, hogy hibázhatsz, elbizonytalanodhatsz vagy megmutathatsz valamit, és nem fordul ellened."
+     },
+     {
+      "k": "p",
+      "t": "**Reális önkép.** Az a tapasztalat, hogy erősségeid és gyengeségeid egyaránt vannak, és ez rendjén való. A szégyen az összetettet egyetlen ítéletre szűkíti: „hibás vagyok”."
+     },
+     {
+      "k": "p",
+      "t": "Két ellentétes húzás feszül egymásnak. Vágysz arra, hogy valaki igazán megismerjen, ugyanakkor biztos vagy abban, hogy ha megismer, elmegy. Ha elrejted magad, biztonságban érzed magad, de senki sem szeret téged, hanem azt, akit megmutatsz. Ha megmutatod magad, szembesülsz azzal a kockázattal, hogy a legrosszabb félelmed igazolódik.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "A szégyen és a józan önismeret között az a különbség, hogy az önismeret megnevezi a hibát, és tovább tud menni, a szégyen viszont ítéletet hoz, és ott marad. Ha azt mondod: „Ebben a helyzetben nem voltam felkészült”, az információ. Ha azt, hogy „Én vagyok az, aki sosem készül fel rendesen”, az már a séma hangja. Érdemes megfigyelned, hogy a mondatod egy helyzetre vagy az egész személyedre vonatkozik, és hogy hagy-e kiutat a változtatásra."
+     }
+    ],
+    "words": 209
+   },
+   {
+    "h": "Hogyan néz ki a szégyen a testben",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A szégyen az egyik legtestibb érzelem. Sokan arcpírulásként, lesütött tekintetként, összegömbölyödő testtartásként vagy a gyomorban érzett ürességként élik meg, és az az ösztönös vágy, hogy eltűnj, vagy ne lásson senki. Egyesek ilyenkor túl hangosak vagy túl viccesek lesznek, mert a feszültséget oldani próbálják. Mások lefagynak, és a beszélgetésből utólag alig emlékeznek valamire. A testi jelek hasznosak, mert gyorsabban jönnek, mint a gondolat. Ha észreveszed, hogy a tekinteted már lefelé fordult, megkérdezheted: mi történt az előbb, és mi igaz belőle?"
+     }
+    ],
+    "words": 79
+   },
+   {
+    "h": "Tipikus automatikus gondolatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Így szokott szólni a belső ítélő. Nem tények, csak hangok."
+     },
+     {
+      "k": "ul",
+      "items": [
+       "„Ha igazán megismernének, nem szeretnének.”",
+       "„Mindenki látja, hogy nem vagyok elég jó.”",
+       "„Nekem nem szabad hibázni, mert az kiderítené, mi vagyok valójában.”",
+       "„A dicséret csak udvariasság.”",
+       "„Más ezt könnyen megcsinálja, én mindig elrontom.”",
+       "„Nem érdemlem meg, hogy törődjenek velem.”",
+       "„Jobb, ha nem szólok, mert úgyis kiderül, mennyire nem értek hozzá.”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "A negyedik gondolat külön figyelmet érdemel: a séma a pozitív visszajelzést is képes úgy átértelmezni, hogy ne kerülhessen vele ellentmondásba. Így a belső kép nem kap javítást, bármennyi dicséretet kapsz."
+     }
+    ],
+    "words": 90
+   },
+   {
+    "h": "Aktiváló helyzetek és fenntartó körök",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Leggyakrabban ott szólal meg, ahol mérlegre kerülsz: vizsga, állásinterjú, teljesítményértékelés, nyilvános beszéd, párkapcsolati kritika. De ugyanúgy megszólalhat nagyon hétköznapi helyzetekben is: egy fénykép, egy tükör, egy elmaradt válasz, egy mellékes megjegyzés a külsődről vagy a hangodról. Erősebb a hatása, ha fáradt vagy, ha korábbi kudarcra emlékeztet a helyzet, vagy ha a másik fél számodra fontos."
+     },
+     {
+      "k": "p",
+      "t": "A három megküzdési stílus a szégyen esetében így jelenhet meg.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "**Behódolás.** Elfogadod az ítéletet, és úgy viselkedsz, mintha igaz lenne: nem kérsz, nem vállalsz el, kisebbnek tartod magad, bocsánatot kérsz akkor is, ha nem te hibáztál. Olyan kapcsolatokban is megragadhatsz, ahol lekezelnek, mert ez ismerős."
+     },
+     {
+      "k": "p",
+      "t": "**Elkerülés.** Kerülöd azokat a helyzeteket, ahol megmérettetnél: nem jelentkezel, nem beszélsz, nem mutatod meg az alkotásod, nem engedsz senkit igazán közel. Rövid távon megkönnyebbülés jön, hosszú távon a séma érintetlen marad."
+     },
+     {
+      "k": "p",
+      "t": "**Túlkompenzálás.** Bizonyítasz: tökéletesre törekszel, szakmai vagy külső mércéket állítasz magadnak, másokat bírálsz, vagy folyamatosan elismerésre vágysz. A látványos siker mögött sokszor ott a félelem, hogy egyetlen hiba lerombolhatja az egészet."
+     },
+     {
+      "k": "p",
+      "t": "Evészavar miatt kezelt 74 betegen végzett vizsgálat szerint az önkritika és a súlyosabb evészavari tünetek kapcsolatát a szégyen közvetítette: a vizsgált tényezők közül csak a szégyen járult hozzá szignifikánsan a modellhez. A minta kicsi és klinikai, az eredmény ezért nem általánosítható minden emberre, de jól mutatja, hogy az önkritika és a szégyen szorosan összefonódhat.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "A fenntartó kör közös vonása, hogy a védekezés elejét veszi annak, hogy a belső ítélet új adatot kapjon. Ha nem mutatod magad, soha nem kapsz arra választ, hogy elfogadnának-e. Ha soha nem hibázol, nem tapasztalhatod meg, hogy a hiba túlélhető."
+     }
+    ],
+    "words": 255
+   },
+   {
+    "h": "Életterületek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Párkapcsolat.** A kitettség miatt a szégyen itt kapja a legtöbb táplálékot. Nehéz lehet elhinni, hogy a másik tényleg szeret, vagy megmutatni a testedet, a hibáidat, a múltadat. Gyakori, hogy a kritikát a teljes kapcsolat elleni ítéletnek hallod, és vagy visszahúzódsz, vagy védekezően támadsz."
+     },
+     {
+      "k": "p",
+      "t": "**Barátság.** Előfordul, hogy sokáig csak a „jól mutató” oldaladat vállalod, és ettől a barátságok kevésbé mélyek. Más esetben az a gondolat, hogy teher vagy másoknak, visszatart attól, hogy segítséget kérj."
+     },
+     {
+      "k": "p",
+      "t": "**Család.** A családban a kimondatlan szabályok és a régi szerepek különösen erősek lehetnek. Itt érdemes különválasztani, ki mit mondott neked akkor, és mit gondolsz magadról ma."
+     },
+     {
+      "k": "p",
+      "t": "**Munka és tanulás.** A szégyen erős hajtóerő is lehet, de kimerítő. A „csaló” érzése, a kiemelkedő munka ellenére is, vagy az észrevétlenségre törekvés mind jelezhetik a sémát. Itt is fontos, hogy a környezeted valóban lehet bíráló vagy lekezelő, és akkor a szégyen nem pusztán belső jelenség."
+     },
+     {
+      "k": "p",
+      "t": "**Test és külső.** Sokaknál a szégyen a testen jelenik meg: a testalkat, a bőr, a hang vagy a mozgás miatti rejtőzködés. Ez nem felszínesség, hanem a sérülékenység egy formája."
+     }
+    ],
+    "words": 174
+   },
+   {
+    "h": "Erősségek és vakfoltok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "*Erősségek.* Sokan közülük lelkiismeretesek, érzékeny másokra, igényes a munkájában, és nem könnyen lesz önelégült. Sokan különösen jól értik mások szégyenét, és gyengéden bánnak velük. A szégyen felől érkező alázat jó társas tulajdonság is lehet."
+     },
+     {
+      "k": "p",
+      "t": "*Vakfoltok.* Sokszor a szégyen tényként jelenik meg, nem érzésként. Egy másik, hogy a megerősítés nem marad meg: a dicséret pár perc után elillan, és a belső ítélet marad. A harmadik, hogy a rejtőzködés elveszi a lehetőséget, hogy elfogadást kapj."
+     }
+    ],
+    "words": 73
+   },
+   {
+    "h": "Megkülönböztetés",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Bűntudat és szégyen.** A bűntudat egy tettre vonatkozik („rosszat tettem”), a szégyen az egész emberre („rossz vagyok”). A bűntudat jóvátételre ösztönözhet, a szégyen inkább elrejtőzésre."
+     },
+     {
+      "k": "p",
+      "t": "**Érzelmi depriváció.** Az érzelmi deprivációnál az a fájdalom, hogy nem kapsz törődést, a szégyennél az, hogy nem érdemled meg."
+     },
+     {
+      "k": "p",
+      "t": "**Bizalmatlanság / abúzus.** Ott a másik rosszindulata a fenyegetés, itt a saját hibásságod."
+     },
+     {
+      "k": "p",
+      "t": "**Kudarc.** A kudarc sémája a teljesítményről szól, a szégyené az értékről. A kettő gyakran együtt jár, de más: aki sikeres, még szégyellheti magát."
+     },
+     {
+      "k": "p",
+      "t": "**Tartósan alacsony hangulat.** Ha a szégyenhez tartós levertség, érdeklődésvesztés, reménytelenség vagy önsértő gondolatok társulnak, ez már nem csak séma-kérdés. Fordulj háziorvoshoz vagy pszichológushoz, és szükség esetén hívd a 116-123-at."
+     },
+     {
+      "k": "p",
+      "t": "**Testképzavar vagy evészavar.** Ha a szégyen elsősorban a testtel, evéssel vagy súlylyal kapcsolatos, és ez uralja a mindennapokat, érdemes szakemberhez fordulni."
+     }
+    ],
+    "words": 129
+   },
+   {
+    "h": "Alacsony, közepes és magas pontszám",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A pontszám a hatfokú válaszok számtani közepe. Alacsonynak a 2,7 alatti, magasnak a 4,3 feletti átlagot neveztük, vagyis a tartomány két szélső harmadát. Ez a beosztás saját döntésünk, publikált határérték nem áll mögötte."
+     },
+     {
+      "k": "p",
+      "t": "**Alacsony.** A tételek többsége nem illik rád. Alapvetően elfogadhatónak érzed magad, és a hibáidat is el tudod viselni. Ettől még előfordulhat szégyen konkrét helyzetekben, ez egészséges."
+     },
+     {
+      "k": "p",
+      "t": "**Közepes.** Bizonyos helyzetekben (munka, külső, kapcsolatok) erősebb a belső ítélő, máshol nem. Érdemes megfigyelni, melyik területen jelentkezik leginkább, és kitől félsz a legjobban a megítéléstől."
+     },
+     {
+      "k": "p",
+      "t": "**Magas.** A szégyen gyakran jelen van, és befolyásolja a döntéseidet vagy a kapcsolataidat. Ez nem azt jelenti, hogy valóban hibás vagy, és nem is betegség. Azt jelzi, hogy ez a téma sokat vesz el az energiádból, és megérheti, hogy bizalmas emberrel vagy szakemberrel beszélj róla. A kérdőív a pillanatnyi állapotodat rögzíti: egy közelmúltbeli megaláztatás, kudarc vagy szakítás is magasabbra tolhatja."
+     }
+    ],
+    "words": 144
+   },
+   {
+    "h": "Esetek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A következő történetek szerkesztett, fiktív helyzetek. Nem diagnózisok, és nem kell hasonlítaniuk az életedre."
+     },
+     {
+      "k": "h3",
+      "t": "Bence, 34 éves, informatikus"
+     },
+     {
+      "k": "p",
+      "t": "Bence kiváló fejlesztő, a kollégái szerint a csapat egyik legmegbízhatóbb tagja. Ő viszont minden megbeszélés előtt azon izgul, hogy ma végre kiderül, hogy nem ért hozzá. Egy hibát, amit kollégája talált a kódjában, napokig nem tud elengedni. Közben mindenkinek gyorsan segít, és soha nem kér segítséget."
+     },
+     {
+      "k": "p",
+      "t": "Bence a túlkompenzálás útját járja: a magas teljesítményen keresztül védi magát. A munkájában valóban jó, a szégyen mégsem csökken, mert minden siker mögött ott a gondolat, hogy ez még nem bizonyíték.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Egy kolléga fél mondattal megjegyzi:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Te mindig mindent tudsz, én meg folyton beszoruló vagyok.”",
+       "„Én is gyakran bizonytalan vagyok, csak nem mutatom.”",
+       "„Komolyan? Nekem sosem tűnt úgy.”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Bence meglepődik, hogy a beismerés nem rontott a megítélésén. Másnap egy megbeszélésen kimondja, hogy nem biztos egy megoldásban, és kér egy második szempontot. A csapat érdemben reagál, és a megoldás jobb lesz."
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? Az őszinteség nem vonta maga után az elutasítást. Egy eset nem cáfolja a sémát, de egy első adat, amely nem illik hozzá."
+     },
+     {
+      "k": "p",
+      "t": "Melyik helyzetben mutathatnál meg egy kisebb bizonytalanságot anélkül, hogy valódi kockázata lenne?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Zita, 27 éves, grafikus"
+     },
+     {
+      "k": "p",
+      "t": "Zita szívesen rajzol, de a munkáit senkinek sem mutatja meg. Ha valaki megkéri, azt mondja, hogy „még nem jó”. Egy barátnője végül kikérte az egyik rajzát, és kitette a közösségi oldalára. Zita egész héten nem mert ránézni a kommentekre."
+     },
+     {
+      "k": "p",
+      "t": "Zita stílusa az elkerülés: a megmérettetést kerüli, hogy a szégyent megússza. Ára, hogy a tehetsége és az öröme is magánügy marad, és a kérdés, hogy „jó vagyok-e”, megválaszolatlan.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A barátnője egy este megkérdezi:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Mitől félsz, ha valaki meglátja?”",
+       "„Hogy kiderül, hogy az egész semmi.”",
+       "„És ha nem derül ki?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Zita beleegyezik, hogy az egyik képet, amelyet nem érez kiemelkedőnek, megmutassa egy kisebb csoportnak. Három ember válaszol, egyikük kritikus, de építő módon. Zita a kritikát nem személyes ítéletnek, hanem szakmai megjegyzésnek éli meg, először életében."
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? A kritikus visszajelzés és a szégyen különböző dolgok. Az első információt ad, a második ítéletet."
+     },
+     {
+      "k": "p",
+      "t": "Mit tennél, ha biztosan tudnád, hogy a visszajelzés a munkádra szól, és nem rád?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Margit, 58 éves, adminisztrátor"
+     },
+     {
+      "k": "p",
+      "t": "Margit egész életében visszahúzódott. Ha valaki dicséri, azt mondja: „Ugyan, semmiség.” Amikor a lánya azt kéri, mondja el, mit érez, Margit azt válaszolja, hogy nem fontos. Egyszer a lányától hallotta, hogy „te soha nem kérsz semmit”, és ez hónapokig fájt."
+     },
+     {
+      "k": "p",
+      "t": "Margit stílusa a behódolás: kicsinyíti önmagát, és úgy tesz, mintha nem lenne igénye. Közben a környezete nem tudja, mire lenne szüksége, és ez újabb magányt hoz.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A lánya másnap felhívja, és megkérdezi:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Anya, mit szeretnél a születésnapodra?”",
+       "„Semmit, nem kell semmi.”",
+       "„Nem azt kérdeztem, hogy kell-e. Azt, hogy mit szeretnél.”",
+       "„…Szeretném, ha egyszer együtt ebédelnénk, csak ketten.”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Margit szívverése hevesebb lesz, de kimondta. A lánya örömmel mond igent. Margit észreveszi, hogy a kérés nem terhelte meg a kapcsolatot."
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? A szégyen néha úgy szól, hogy nem „érdemled”, nem hogy nem „akarod”. Az igényed kimondása nem önzés, hanem információ a másiknak."
+     },
+     {
+      "k": "p",
+      "t": "Mi az az apró dolog, amit szeretnél, de eddig nem kértél?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "p",
+      "t": "**Mit mutat a három történet együtt?** Bence túlteljesít, Zita elrejtőzik, Margit kisebbre veszi magát. Mindhárman ugyanazt védik: azt a meggyőződést, hogy ha kiderül a hiba, elveszítik az elfogadást. Egyiküknél sem a szégyen tűnt el, hanem egy kis, kockázatos lépés után kaptak egy adatot, amely nem illett a régi jóslathoz. A sémák ilyen apró eltérésekből veszítenek az erejükből."
+     }
+    ],
+    "words": 564
+   },
+   {
+    "h": "Kommunikációs példák",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Ezek nem kötelező szövegek. Azt mutatják, hogyan lehet kimondani a sebezhetőséget anélkül, hogy védekezés vagy önmarcangolás lenne belőle."
+     },
+     {
+      "k": "ul",
+      "items": [
+       "Ehelyett: „Ugyan, semmiség.” Próbáld így: „Köszönöm, jólesik.”",
+       "Ehelyett: „Ne haragudj, hogy zavarlak.” Próbáld így: „Kérhetnék tőled egy kis segítséget?”",
+       "Ehelyett: elhallgatás egy hiba után. Próbáld így: „Elrontottam ezt, és megpróbálom helyrehozni.”",
+       "Ehelyett: önbüntető mondat („hülye vagyok”). Próbáld így: „Ez most rosszul sikerült. Mit tanulhatok belőle?”",
+       "Ehelyett: elutasítás, mielőtt elutasítanának. Próbáld így: „Félek, hogy ez a dolog eltávolít tőled. Beszélhetnénk róla?”"
+      ]
+     }
+    ],
+    "words": 78
+   },
+   {
+    "h": "Gyakorlatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Mindegyik apró lépés. Ha bármelyik túl erős érzést vált ki, hagyd abba, és beszélj bizalmas emberrel vagy szakemberrel."
+     },
+     {
+      "k": "h3",
+      "t": "1. A belső ítélő hangjának lejegyzése"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* felismerni, mikor beszél a séma. *Időtartam:* 10 perc."
+     },
+     {
+      "k": "p",
+      "t": "Idézz fel egy helyzetet, amikor szégyent éreztél. Írd le szó szerint, mit mondott a belső hang. Utána írd le, mit mondana egy jóindulatú barát ugyanabban a helyzetben."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* ha a hang nagyon kegyetlen, vagy önsértő gondolatot tartalmaz, ne folytasd egyedül, és hívd a 116-123-at, veszélyben a 112-t."
+     },
+     {
+      "k": "h3",
+      "t": "2. Bűntudat vagy szégyen?"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* különválasztani a tettet a személytől. *Időtartam:* 10 perc."
+     },
+     {
+      "k": "p",
+      "t": "Vegyél egy hibát. Írd fel, mi volt a konkrét tett, és mi hozható helyre belőle. Majd külön írd fel, mit állít a szégyen rólad. Nézd meg, melyik mondat szól a tettről, és melyik rólad mint emberről."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* ha valódi kárt okoztál valakinek, a jóvátétel jogos. A cél nem az, hogy a felelősséget elhárítsd."
+     },
+     {
+      "k": "h3",
+      "t": "3. Egy kis megosztás"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* tapasztalat arról, mi történik, ha megmutatsz valamit. *Időtartam:* egy hét."
+     },
+     {
+      "k": "p",
+      "t": "Válassz egy embert, akivel biztonságos a kapcsolatod, és egy kis, nem túl kényes dolgot magadról. Oszd meg vele. Figyeld meg a saját testi reakciódat és a másik válaszát."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* ne a legkényesebb témával kezdd. Ha a reakció bántó, az információ a kapcsolatról, nem rólad."
+     },
+     {
+      "k": "h3",
+      "t": "4. Önegyüttérző levél"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a szigorú belső hang mellé egy támogató hangot tenni. *Időtartam:* 15 perc."
+     },
+     {
+      "k": "p",
+      "t": "Írj magadnak levelet úgy, mintha egy jó barátodnak írnál, aki ugyanazt a hibát követte el. Mit mondanál neki? Olvasd el magadnak hangosan, vagy tedd el, és egy hét múlva nézd meg újra."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* ha a levél írása erős fájdalmat hoz elő, szüneteltesd, és beszélj róla valakivel."
+     }
+    ],
+    "words": 271
+   },
+   {
+    "h": "Szakirodalom és korlátok",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A fejezet kutatási állításai a hivatkozott vizsgálatokra támaszkodnak: a szégyen és a depressziós tünetek összefüggésére (108 vizsgálat összegzése), az önegyüttérzés és a pszichés tünetek kapcsolatára (14 vizsgálat, 20 minta, r = −0,54), az önkritika és a szégyen szerepére evészavarban, a kapcsolat megszakadásához és elutasításhoz kötődő sémák és a serdülőkori problémák kapcsolatára, valamint az együttérzésen alapuló beavatkozások hatására.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Az együttérzésalapú beavatkozásokat 21 randomizált vizsgálat (1285 résztvevő) összegzése szerint az önegyüttérzés (d = 0,70) és a depresszió (d = 0,64) mutatói a kontrollcsoporthoz képest kedvezően változtak. A szerzők szerint a bizonyítékok jórészt kis mintákra épülnek. A sématerápia személyiségzavarokban mért hatásáról szóló metaanalízis kis-közepes átlagos hatást talált (g = 0,359). Egyik sem önismereti kérdőívről szól, és nem bizonyítja, hogy egy gyakorlat vagy egy fejezet ugyanilyen hatást hoz.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Korlátok. A magyar változat saját fordítás, tételenként nem ellenőrzött, szakmai lektorálása nem történt meg. A sávhatárok helyi szerkesztői konvenciók. A kutatások nagy része keresztmetszeti és önbeszámolós, ezért ok-okozati következtetést nem enged. A fejezet nem diagnosztizál, és nem helyettesíti a szakmai segítséget. Ha a szégyen mellett tartós reménytelenséget, önsértő gondolatokat vagy a mindennapok működését akadályozó levertséget tapasztalsz, fordulj háziorvoshoz vagy pszichológushoz. A Lelki Elsősegély Telefonszolgálat a 116-123 számon éjjel-nappal elérhető, közvetlen veszélyben hívd a 112-t."
+     }
+    ],
+    "words": 194
    }
   ]
  },

@@ -210,6 +210,36 @@
    "type": "Mérőeszköz-vizsgálat (olasz változat)",
    "ref": "39664641",
    "year": 2024
+  },
+  "kim2011": {
+   "label": "Kim és mtsai · Shame, guilt, and depressive symptoms: a meta-analytic review",
+   "type": "Metaanalízis",
+   "ref": "21219057",
+   "year": 2011
+  },
+  "macbeth2012": {
+   "label": "MacBeth és Gumley · Exploring compassion: a meta-analysis of the association between self-compassion and psychopathology",
+   "type": "Metaanalízis",
+   "ref": "22796446",
+   "year": 2012
+  },
+  "kelly2013": {
+   "label": "Kelly és Carter · Why self-critical patients present with more severe eating disorder pathology: the mediating role of shame",
+   "type": "Empirikus vizsgálat",
+   "ref": "24215145",
+   "year": 2013
+  },
+  "wijk2018": {
+   "label": "van Wijk-Herbrink és mtsai · Internalizing and Externalizing Behaviors Share a Common Predictor: the Effects of Early Maladaptive Schemas Are Mediated by Coping Responses and Schema Modes",
+   "type": "Empirikus vizsgálat",
+   "ref": "29330671",
+   "year": 2018
+  },
+  "kirby2017": {
+   "label": "Kirby és mtsai · A Meta-Analysis of Compassion-Based Interventions: Current State of Knowledge and Future Directions",
+   "type": "Metaanalízis",
+   "ref": "29029675",
+   "year": 2017
   }
  }
 }
