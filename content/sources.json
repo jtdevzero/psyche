@@ -330,6 +330,24 @@
    "type": "Empirikus vizsgálat",
    "ref": "35323999",
    "year": 2022
+  },
+  "eilert2026": {
+   "label": "Eilert és mtsai · Emotional Expressive Flexibility and Mental Health: A Systematic Review and Meta-Analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "42939294",
+   "year": 2026
+  },
+  "amini2026": {
+   "label": "Amini-Tehrani és mtsai · Meta-analysis of associations between childhood emotional abuse and adulthood emotion regulation",
+   "type": "Metaanalízis",
+   "ref": "42314507",
+   "year": 2026
+  },
+  "sloan2026": {
+   "label": "Sloan és mtsai · Emotion regulation impairment across psychiatric disorders: a systematic review and meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "42215453",
+   "year": 2026
   }
  }
 }

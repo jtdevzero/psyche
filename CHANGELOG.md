@@ -2,6 +2,11 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.5 – Érzelmi gátoltság (2026-12-14)
+
+- **Tartalom:** `ysq.ei` fejezet, A-szint, 15/15 szakasz, 3 fiktív eset, 4 gyakorlat. Szószám és közös szöveg: `AUDIT-CONTENT.md`. Lektorálás nem történt.
+- **Források:** 3 új, PubMed-ellenőrzött bejegyzés (Eilert 2026, Amini-Tehrani 2026, Sloan 2026); összesen 58, a `verify-sources` 58/58-at ellenőrzött.
+
 ## 10.4 – Öt újabb A-szintű fejezet (2026-12-14)
 
 - **Tartalom:** Társas nemkívánatosság, Teljesítmény kudarc, Funkcionális függőség, Sérülékenység és Behálózottság fejezet (`ysq.su/fa/di/vh/em`), A-szint, 15/15 szakasz, 3–3 fiktív eset, 4–4 gyakorlat. Szószám, közös szöveg: `AUDIT-CONTENT.md`. Lektorálás nem történt.

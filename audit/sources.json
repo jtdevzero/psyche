@@ -1,8 +1,8 @@
 {
  "generatedOn": "2026-12-14",
  "networkRan": true,
- "total": 55,
- "verified": 55,
+ "total": 58,
+ "verified": 58,
  "mismatched": 0,
  "notRun": 0,
  "sources": {
@@ -941,6 +941,60 @@
    "yearMatch": true,
    "titleOverlap": 1,
    "detail": "Szerző és cím egyezik, az év egyezik (2022)."
+  },
+  "eilert2026": {
+   "label": "Eilert és mtsai · Emotional Expressive Flexibility and Mental Health: A Systematic Review and Meta-Analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "42939294",
+   "kind": "pubmed",
+   "storedYear": 2026,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Emotional Expressive Flexibility and Mental Health: A Systematic Review and Meta-Analysis.",
+    "firstAuthor": "Eilert DW",
+    "year": "2026",
+    "journal": "Brain Sci"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2026)."
+  },
+  "amini2026": {
+   "label": "Amini-Tehrani és mtsai · Meta-analysis of associations between childhood emotional abuse and adulthood emotion regulation",
+   "type": "Metaanalízis",
+   "ref": "42314507",
+   "kind": "pubmed",
+   "storedYear": 2026,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Meta-analysis of associations between childhood emotional abuse and adulthood emotion regulation.",
+    "firstAuthor": "Amini-Tehrani M",
+    "year": "2026",
+    "journal": "Clin Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2026)."
+  },
+  "sloan2026": {
+   "label": "Sloan és mtsai · Emotion regulation impairment across psychiatric disorders: a systematic review and meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "42215453",
+   "kind": "pubmed",
+   "storedYear": 2026,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Emotion regulation impairment across psychiatric disorders: a systematic review and meta-analysis.",
+    "firstAuthor": "Sloan ME",
+    "year": "2026",
+    "journal": "Transl Psychiatry"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2026)."
   }
  }
 }

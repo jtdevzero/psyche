@@ -329,5 +329,23 @@ export const sources8={
   "Empirikus vizsgálat",
   "35323999",
   2022
+ ],
+ "eilert2026": [
+  "Eilert és mtsai · Emotional Expressive Flexibility and Mental Health: A Systematic Review and Meta-Analysis",
+  "Szisztematikus áttekintés és metaanalízis",
+  "42939294",
+  2026
+ ],
+ "amini2026": [
+  "Amini-Tehrani és mtsai · Meta-analysis of associations between childhood emotional abuse and adulthood emotion regulation",
+  "Metaanalízis",
+  "42314507",
+  2026
+ ],
+ "sloan2026": [
+  "Sloan és mtsai · Emotion regulation impairment across psychiatric disorders: a systematic review and meta-analysis",
+  "Szisztematikus áttekintés és metaanalízis",
+  "42215453",
+  2026
  ]
 }
