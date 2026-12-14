@@ -7,6 +7,9 @@ import {readFileSync,writeFileSync,existsSync,readdirSync,mkdirSync} from 'node:
 import {execFileSync} from 'node:child_process'
 import {fileURLToPath,pathToFileURL} from 'node:url'
 import {dirname,join} from 'node:path'
+import {parseScale} from './build-index.mjs'
+import {words,tokens,readMinutes} from '../src/core/text.mjs'
+export {words,tokens}
 const root=join(dirname(fileURLToPath(import.meta.url)),'..')
 export const TIERS={
  A:{short:[150,250],detailed:[900,1400],deep:[3000,4500]},
@@ -19,9 +22,6 @@ export const SECTIONS=[ // 7. pont: a 15 kötelező szakasz, fejléc-felismerés
  ['Életterületek',/életterület/],['Erősségek és vakfoltok',/erősség|vakfolt/],['Megkülönböztetés',/megkülönböztet/],['Alacsony, közepes és magas pontszám',/alacsony|magas pontszám/],
  ['Esetek',/^esetek?|eset(ek)?\b/],['Kommunikációs példák',/kommunikáci/],['Gyakorlatok',/gyakorlat/],['Szakirodalom és korlátok',/szakirodalom|korlát/]
 ]
-const WORD=/[\p{L}\p{N}]/u
-export const words=t=>String(t).split(/\s+/).filter(w=>WORD.test(w)).length
-export const tokens=t=>String(t).toLowerCase().match(/[\p{L}\p{N}]+/gu)||[]
 const ent=s=>s.replace(/&nbsp;/g,' ').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&amp;/g,'&')
 // HTML-ből szöveges blokkok: csak bekezdés, idézet, listaelem (a feliratok és címkék nem tartalom)
 export function blocks(html){
@@ -33,24 +33,19 @@ export function blocks(html){
  })
  return out
 }
-// Markdown-fejezet: egyszerű frontmatter + törzs
-export function parseChapter(text){
- const m=/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/.exec(text.replace(/\r\n/g,'\n'))
- if(!m)throw new Error('hiányzó frontmatter')
- const fm={}
- for(const line of m[1].split('\n')){
-  const kv=/^([A-Za-z_]+):\s*(.*)$/.exec(line)
-  if(!kv)continue
-  let v=kv[2].trim()
-  if(/^\[.*\]$/.test(v))v=v.slice(1,-1).split(',').map(x=>x.trim().replace(/^["']|["']$/g,'')).filter(Boolean)
-  else v=v.replace(/^["']|["']$/g,'')
-  fm[kv[1]]=v
- }
- const body=m[2]
- const heads=[...body.matchAll(/^#{2,3}\s+(.+)$/gm)].map(x=>x[1].toLowerCase())
- const paras=body.split(/\n{2,}/).map(p=>p.trim()).filter(p=>p&&!/^#/.test(p)&&!/^<!--/.test(p))
- const sections=SECTIONS.map(([,rx])=>heads.some(h=>rx.test(h))?1:0)
- return {fm,paras,sections}
+// Markdown-fejezet: a build-index parserével (egy definíció)
+const blockTexts=b=>b.k==='ul'||b.k==='ol'?b.items:b.k==='q'?b.lines:b.k==='h3'?[]:[b.t]
+export function chapterParts(text,where){
+ const {fm,sections,errors}=parseScale(text,where)
+ const texts=ss=>ss.flatMap(x=>x.blocks.flatMap(blockTexts))
+ const heads=sections.map(x=>x.h.toLowerCase())
+ const h3under=rx=>sections.filter(x=>rx.test(x.h.toLowerCase())).reduce((n,x)=>n+x.blocks.filter(b=>b.k==='h3').length,0)
+ return {fm,errors,
+  short:texts(sections.filter(x=>x.level==='r')),
+  detailed:texts(sections.filter(x=>x.level==='r'||x.level==='d')),
+  all:texts(sections),
+  sectionFlags:SECTIONS.map(([,rx])=>heads.some(h=>rx.test(h))?1:0),
+  cases:h3under(/eset/),exercises:h3under(/gyakorlat/)}
 }
 async function legacy(slug,id,key,mods){
  const {chapter9,readingAdds9}=mods.studio
@@ -86,15 +81,11 @@ export async function collect(tiersOverride){
   const mdPath=join(root,'content/scales',id,key+'.md')
   let parts,sections=0,sectionList=SECTIONS.map(()=>0),src=[],fm=null,structure='régi (JS-objektum)',updated=gitDate('essays10.mjs')
   if(existsSync(mdPath)){
-   const ch=parseChapter(readFileSync(mdPath,'utf8'))
-   fm=ch.fm;sectionList=ch.sections;sections=sectionList.reduce((a,b)=>a+b,0)
-   const wordsOf=a=>a.reduce((n,x)=>n+words(x),0)
-   const bodyBlocks=ch.paras
-   parts={short:bodyBlocks.slice(0,1),detailed:bodyBlocks,deepExtra:[],study:[]}
-   parts.deepExtra=[]
+   const ch=chapterParts(readFileSync(mdPath,'utf8'),'content/scales/'+id+'/'+key+'.md')
+   fm=ch.fm;sectionList=ch.sectionFlags;sections=sectionList.reduce((a,b)=>a+b,0)
+   parts={short:ch.short,detailed:ch.detailed,deepExtra:[],study:[],mdAll:ch.all,cases:ch.cases,exercises:ch.exercises,mdErrors:ch.errors}
    src=[].concat(fm.sources||[])
    structure='Markdown (content/scales)';updated=gitDate('content/scales/'+id+'/'+key+'.md')||updated
-   parts.mdAll=bodyBlocks
   }else{
    parts=await legacy(slug,id,key,mods)
    const [csrc]=(sc.schemaCases8[slug]||cs.cases8[id])
@@ -145,6 +136,7 @@ export async function audit(opts={}){
   const wShort=md?sum(parts.short):sum(parts.short)
   const wDetailed=sum(parts.detailed)
   const wDeep=md?sum(parts.mdAll):sum(parts.detailed)+sum(parts.deepExtra)
+  for(const e of parts.mdErrors||[])errors.push(e)
   const wTotal=sum(corpus)
   const lim=TIERS[tr.tier]
   const checks={short:wShort>=lim.short[0],detailed:wDetailed>=lim.detailed[0],deep:lim.deep?wDeep>=lim.deep[0]:null}
@@ -156,9 +148,9 @@ export async function audit(opts={}){
   const deepArticle=['ysq.ed','ysq.ab','ysq.ma'].includes(r.slug)
   const srcRows=r.src.map(k=>({key:k,state:'nem ellenőrzött'}))
   out.push({slug:r.slug,instrument:r.id,instrumentName:cat.n,scale:D.labels[r.id][r.key],tier:tr.tier,status:tr.status,review:tr.review,structure:r.structure,
-   words:{short:wShort,detailed:wDetailed,deep:wDeep,essay:sum(parts.essay||[]),total:wTotal,unique:st.unique,readMinutes:Math.max(1,Math.ceil(wDeep/200))},
+   words:{short:wShort,detailed:wDetailed,deep:wDeep,essay:sum(parts.essay||[]),total:wTotal,unique:st.unique,readMinutes:readMinutes(wDeep)},
    sharedPct,sections:{found:r.sections,of:SECTIONS.length},
-   cases:(specificCase?1:0)+(deepArticle?3:0),exercises:1+(parts.steps||0),sources:r.src.length,
+   cases:md?parts.cases:(specificCase?1:0)+(deepArticle?3:0),exercises:md?parts.exercises:1+(parts.steps||0),sources:r.src.length,
    sourceStatus:r.src.length?'nem ellenőrzött':'nincs forrás',meetsMinimum:meets,limits:lim,checks,updated:r.updated,sourceKeys:r.src})
  }
  // kész státusz kapuja

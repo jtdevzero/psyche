@@ -1,8 +1,8 @@
 {
  "generatedOn": "2026-12-14",
  "networkRan": true,
- "total": 24,
- "verified": 23,
+ "total": 35,
+ "verified": 35,
  "mismatched": 0,
  "notRun": 0,
  "sources": {
@@ -11,7 +11,7 @@
    "type": "Szisztematikus áttekintés és metaanalízis",
    "ref": "33270299",
    "kind": "pubmed",
-   "storedYear": null,
+   "storedYear": 2021,
    "status": "ellenőrzött",
    "resolved": {
     "title": "Adverse childhood experiences and early maladaptive schemas in adulthood: A systematic review and meta-analysis.",
@@ -20,8 +20,9 @@
     "journal": "Clin Psychol Psychother"
    },
    "authorMatch": true,
+   "yearMatch": true,
    "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik. Az évet a tárolt adat nem tartalmazza, a feloldott év: 2021."
+   "detail": "Szerző és cím egyezik, az év egyezik (2021)."
   },
   "schema": {
    "label": "Schema Therapy Institute · 18 Early Schemas Defined",
@@ -54,7 +55,7 @@
    "type": "Mérőeszköz-vizsgálat",
    "ref": "20487590",
    "kind": "pubmed",
-   "storedYear": null,
+   "storedYear": 2010,
    "status": "ellenőrzött",
    "resolved": {
     "title": "Reliability and validity of the short Schema Mode Inventory (SMI).",
@@ -63,34 +64,39 @@
     "journal": "Behav Cogn Psychother"
    },
    "authorMatch": true,
+   "yearMatch": true,
    "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik. Az évet a tárolt adat nem tartalmazza, a feloldott év: 2010."
+   "detail": "Szerző és cím egyezik, az év egyezik (2010)."
   },
   "attach": {
    "label": "Simpson és Rholes · Adult Attachment, Stress, and Romantic Relationships",
    "type": "Áttekintés",
    "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4845754/",
-   "kind": "url",
+   "kind": "pmc",
    "storedYear": null,
    "status": "ellenőrzött",
    "resolved": {
-    "title": "Adult Attachment, Stress, and Romantic Relationships - PMC"
+    "title": "Adult Attachment, Stress, and Romantic Relationships.",
+    "firstAuthor": "Simpson JA",
+    "year": "2017"
    },
    "titleOverlap": 1,
-   "detail": "Az oldal elérhető, a cím egyezik. Webes forrás: tartalmi egyezését szerkesztő nézze át."
+   "detail": "A PMC-rekord címe egyezik."
   },
   "mind": {
    "label": "Making visible the clinical practice of mentalization-based therapy",
    "type": "Klinikai szemléltetés",
    "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13022091/",
-   "kind": "url",
+   "kind": "pmc",
    "storedYear": null,
    "status": "ellenőrzött",
    "resolved": {
-    "title": "Making visible the clinical practice of mentalization-based therapy as illustrated by the therapy session material - PMC"
+    "title": "Making visible the clinical practice of mentalization-based therapy as illustrated by the therapy session material.",
+    "firstAuthor": "Keinänen M",
+    "year": "2026"
    },
    "titleOverlap": 1,
-   "detail": "Az oldal elérhető, a cím egyezik. Webes forrás: tartalmi egyezését szerkesztő nézze át."
+   "detail": "A PMC-rekord címe egyezik."
   },
   "cbt": {
    "label": "NHS · Thought record",
@@ -110,7 +116,7 @@
    "type": "Szisztematikus áttekintés és metaanalízis",
    "ref": "38615492",
    "kind": "pubmed",
-   "storedYear": null,
+   "storedYear": 2024,
    "status": "ellenőrzött",
    "resolved": {
     "title": "Examining domains of psychological flexibility and inflexibility as treatment mechanisms in acceptance and commitment therapy: A comprehensive systematic and meta-analytic review.",
@@ -119,8 +125,9 @@
     "journal": "Clin Psychol Rev"
    },
    "authorMatch": null,
+   "yearMatch": true,
    "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik. Az évet a tárolt adat nem tartalmazza, a feloldott év: 2024."
+   "detail": "Szerző és cím egyezik, az év egyezik (2024)."
   },
   "stress": {
    "label": "WHO · Doing What Matters in Times of Stress",
@@ -140,7 +147,7 @@
    "type": "Áttekintés",
    "ref": "12212647",
    "kind": "pubmed",
-   "storedYear": null,
+   "storedYear": 2002,
    "status": "ellenőrzött",
    "resolved": {
     "title": "Emotion regulation: affective, cognitive, and social consequences.",
@@ -149,15 +156,16 @@
     "journal": "Psychophysiology"
    },
    "authorMatch": true,
+   "yearMatch": true,
    "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik. Az évet a tárolt adat nem tartalmazza, a feloldott év: 2002."
+   "detail": "Szerző és cím egyezik, az év egyezik (2002)."
   },
   "regulation": {
    "label": "Aldao és mtsai · Emotion-regulation strategies",
    "type": "Metaanalízis",
    "ref": "20015584",
    "kind": "pubmed",
-   "storedYear": null,
+   "storedYear": 2010,
    "status": "ellenőrzött",
    "resolved": {
     "title": "Emotion-regulation strategies across psychopathology: A meta-analytic review.",
@@ -166,15 +174,16 @@
     "journal": "Clin Psychol Rev"
    },
    "authorMatch": true,
+   "yearMatch": true,
    "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik. Az évet a tárolt adat nem tartalmazza, a feloldott év: 2010."
+   "detail": "Szerző és cím egyezik, az év egyezik (2010)."
   },
   "needs": {
    "label": "Interpersonal supports for basic psychological needs",
    "type": "Metaanalízis",
    "ref": "38635183",
    "kind": "pubmed",
-   "storedYear": null,
+   "storedYear": 2024,
    "status": "ellenőrzött",
    "resolved": {
     "title": "Interpersonal supports for basic psychological needs and their relations with motivation, well-being, and performance: A meta-analysis.",
@@ -183,15 +192,16 @@
     "journal": "J Pers Soc Psychol"
    },
    "authorMatch": null,
+   "yearMatch": true,
    "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik. Az évet a tárolt adat nem tartalmazza, a feloldott év: 2024."
+   "detail": "Szerző és cím egyezik, az év egyezik (2024)."
   },
   "body": {
    "label": "Mehling és mtsai · MAIA-2",
    "type": "Mérőeszköz-vizsgálat",
    "ref": "30513087",
    "kind": "pubmed",
-   "storedYear": null,
+   "storedYear": 2018,
    "status": "ellenőrzött",
    "resolved": {
     "title": "The Multidimensional Assessment of Interoceptive Awareness, Version 2 (MAIA-2).",
@@ -200,21 +210,24 @@
     "journal": "PLoS One"
    },
    "authorMatch": true,
+   "yearMatch": true,
    "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik. Az évet a tárolt adat nem tartalmazza, a feloldott év: 2018."
+   "detail": "Szerző és cím egyezik, az év egyezik (2018)."
   },
   "traits": {
    "label": "Trajectories of Big Five Personality Traits",
    "type": "16 követéses minta elemzése",
    "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7869960/",
-   "kind": "url",
+   "kind": "pmc",
    "storedYear": null,
-   "status": "elérhető, kézi ellenőrzés kell",
+   "status": "ellenőrzött",
    "resolved": {
-    "title": "Checking your browser - reCAPTCHA"
+    "title": "Trajectories of Big Five Personality Traits: A Coordinated Analysis of 16 Longitudinal Samples.",
+    "firstAuthor": "Graham EK",
+    "year": "2020"
    },
-   "titleOverlap": 0,
-   "detail": "Az oldal elérhető, de a címe eltér: kézi ellenőrzés kell."
+   "titleOverlap": 1,
+   "detail": "A PMC-rekord címe egyezik."
   },
   "sexuality": {
    "label": "WHO · Sexual health",
@@ -273,7 +286,7 @@
    "type": "Áttekintés",
    "ref": "35961039",
    "kind": "pubmed",
-   "storedYear": null,
+   "storedYear": 2023,
    "status": "ellenőrzött",
    "resolved": {
     "title": "Self-Compassion: Theory, Method, Research, and Intervention.",
@@ -282,15 +295,16 @@
     "journal": "Annu Rev Psychol"
    },
    "authorMatch": true,
+   "yearMatch": true,
    "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik. Az évet a tárolt adat nem tartalmazza, a feloldott év: 2023."
+   "detail": "Szerző és cím egyezik, az év egyezik (2023)."
   },
   "positive": {
    "label": "Interventions fostering strengths and virtues",
    "type": "21 áttekintés összegzése",
    "ref": "40825671",
    "kind": "pubmed",
-   "storedYear": null,
+   "storedYear": 2025,
    "status": "ellenőrzött",
    "resolved": {
     "title": "A synthesis of RCTs on psychological interventions fostering strengths and virtues: Evidence from 21 systematic reviews.",
@@ -299,15 +313,16 @@
     "journal": "Appl Psychol Health Well Being"
    },
    "authorMatch": null,
+   "yearMatch": true,
    "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik. Az évet a tárolt adat nem tartalmazza, a feloldott év: 2025."
+   "detail": "Szerző és cím egyezik, az év egyezik (2025)."
   },
   "plan": {
    "label": "Psychology of Planning",
    "type": "Szakirodalmi háttér",
    "ref": "39823206",
    "kind": "pubmed",
-   "storedYear": null,
+   "storedYear": 2025,
    "status": "ellenőrzött",
    "resolved": {
     "title": "Psychology of Planning.",
@@ -316,15 +331,16 @@
     "journal": "Annu Rev Psychol"
    },
    "authorMatch": null,
+   "yearMatch": true,
    "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik. Az évet a tárolt adat nem tartalmazza, a feloldott év: 2025."
+   "detail": "Szerző és cím egyezik, az év egyezik (2025)."
   },
   "dynamic": {
    "label": "Psychoanalytic Therapy · StatPearls",
    "type": "Elméleti áttekintés",
    "ref": "37276295",
    "kind": "pubmed",
-   "storedYear": null,
+   "storedYear": 2023,
    "status": "ellenőrzött",
    "resolved": {
     "title": "Psychoanalytic Therapy.",
@@ -333,8 +349,9 @@
     "journal": ""
    },
    "authorMatch": null,
+   "yearMatch": true,
    "titleOverlap": 0.67,
-   "detail": "Szerző és cím egyezik. Az évet a tárolt adat nem tartalmazza, a feloldott év: 2023."
+   "detail": "Szerző és cím egyezik, az év egyezik (2023)."
   },
   "audit": {
    "label": "WHO · AUDIT guidelines for use in primary care",
@@ -354,7 +371,7 @@
    "type": "Egyéni adatok metaanalízise",
    "ref": "30967483",
    "kind": "pubmed",
-   "storedYear": null,
+   "storedYear": 2019,
    "status": "ellenőrzött",
    "resolved": {
     "title": "Accuracy of Patient Health Questionnaire-9 (PHQ-9) for screening to detect major depression: individual participant data meta-analysis.",
@@ -363,8 +380,207 @@
     "journal": "BMJ"
    },
    "authorMatch": true,
+   "yearMatch": true,
    "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik. Az évet a tárolt adat nem tartalmazza, a feloldott év: 2019."
+   "detail": "Szerző és cím egyezik, az év egyezik (2019)."
+  },
+  "may2022": {
+   "label": "May és mtsai · Adolescent maladaptive schemas and childhood abuse and neglect: A systematic review and meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "35060262",
+   "kind": "pubmed",
+   "storedYear": 2022,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Adolescent maladaptive schemas and childhood abuse and neglect: A systematic review and meta-analysis.",
+    "firstAuthor": "May T",
+    "year": "2022",
+    "journal": "Clin Psychol Psychother"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2022)."
+  },
+  "vaillancourt2023": {
+   "label": "Vaillancourt-Morel és mtsai · Maltreatment in Childhood and Perceived Partner Responsiveness in Adult Romantic Relationships: A Dyadic Daily Diary and Longitudinal Study",
+   "type": "Párokon végzett napló- és követéses vizsgálat",
+   "ref": "34866414",
+   "kind": "pubmed",
+   "storedYear": 2023,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Maltreatment in Childhood and Perceived Partner Responsiveness in Adult Romantic Relationships: A Dyadic Daily Diary and Longitudinal Study.",
+    "firstAuthor": "Vaillancourt-Morel MP",
+    "year": "2023",
+    "journal": "Child Maltreat"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2023)."
+  },
+  "arican2023": {
+   "label": "Arican-Dinc és Gable · Responsiveness in romantic partners' interactions",
+   "type": "Áttekintő tanulmány",
+   "ref": "37515977",
+   "kind": "pubmed",
+   "storedYear": 2023,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Responsiveness in romantic partners' interactions.",
+    "firstAuthor": "Arican-Dinc B",
+    "year": "2023",
+    "journal": "Curr Opin Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2023)."
+  },
+  "gable2006": {
+   "label": "Gable és mtsai · Will you be there for me when things go right? Supportive responses to positive event disclosures",
+   "type": "Párokon végzett megfigyeléses vizsgálat",
+   "ref": "17059309",
+   "kind": "pubmed",
+   "storedYear": 2006,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Will you be there for me when things go right? Supportive responses to positive event disclosures.",
+    "firstAuthor": "Gable SL",
+    "year": "2006",
+    "journal": "J Pers Soc Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2006)."
+  },
+  "saggino2018": {
+   "label": "Saggino és mtsai · Psychometric Properties of the Italian Version of the Young Schema Questionnaire L-3: Preliminary Results",
+   "type": "Mérőeszköz-vizsgálat (olasz változat)",
+   "ref": "29636710",
+   "kind": "pubmed",
+   "storedYear": 2018,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Psychometric Properties of the Italian Version of the Young Schema Questionnaire L-3: Preliminary Results.",
+    "firstAuthor": "Saggino A",
+    "year": "2018",
+    "journal": "Front Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2018)."
+  },
+  "zhang2023": {
+   "label": "Zhang és mtsai · The efficacy of schema therapy for personality disorders: a systematic review and meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "37402124",
+   "kind": "pubmed",
+   "storedYear": 2023,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The efficacy of schema therapy for personality disorders: a systematic review and meta-analysis.",
+    "firstAuthor": "Zhang K",
+    "year": "2023",
+    "journal": "Nord J Psychiatry"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2023)."
+  },
+  "gong2018": {
+   "label": "Gong és Chan · Early maladaptive schemas as mediators between childhood maltreatment and later psychological distress among Chinese college students",
+   "type": "Keresztmetszeti vizsgálat (1102 egyetemista)",
+   "ref": "29154171",
+   "kind": "pubmed",
+   "storedYear": 2018,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Early maladaptive schemas as mediators between childhood maltreatment and later psychological distress among Chinese college students.",
+    "firstAuthor": "Gong J",
+    "year": "2018",
+    "journal": "Psychiatry Res"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2018)."
+  },
+  "eisenberger2012": {
+   "label": "Eisenberger · The neural bases of social pain: evidence for shared representations with physical pain",
+   "type": "Áttekintő tanulmány (idegtudomány)",
+   "ref": "22286852",
+   "kind": "pubmed",
+   "storedYear": 2012,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The neural bases of social pain: evidence for shared representations with physical pain.",
+    "firstAuthor": "Eisenberger NI",
+    "year": "2012",
+    "journal": "Psychosom Med"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2012)."
+  },
+  "spithoven2017": {
+   "label": "Spithoven és mtsai · It is all in their mind: A review on information processing bias in lonely individuals",
+   "type": "Szisztematikus áttekintés",
+   "ref": "29102150",
+   "kind": "pubmed",
+   "storedYear": 2017,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "It is all in their mind: A review on information processing bias in lonely individuals.",
+    "firstAuthor": "Spithoven AWM",
+    "year": "2017",
+    "journal": "Clin Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2017)."
+  },
+  "xu2024": {
+   "label": "Xu és mtsai · The Role of Parent-Child Attachment, Hostile Attribution Bias in Aggression: A Meta-Analytic Review",
+   "type": "Metaanalízis",
+   "ref": "37970850",
+   "kind": "pubmed",
+   "storedYear": 2024,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Role of Parent-Child Attachment, Hostile Attribution Bias in Aggression: A Meta-Analytic Review.",
+    "firstAuthor": "Xu X",
+    "year": "2024",
+    "journal": "Trauma Violence Abuse"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2024)."
+  },
+  "gazzellini2024": {
+   "label": "Gazzellini és mtsai · Validation of the schema coping inventory for dysfunctional coping strategies",
+   "type": "Mérőeszköz-vizsgálat (olasz változat)",
+   "ref": "39664641",
+   "kind": "pubmed",
+   "storedYear": 2024,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Validation of the schema coping inventory for dysfunctional coping strategies.",
+    "firstAuthor": "Gazzellini S",
+    "year": "2024",
+    "journal": "Front Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2024)."
   }
  }
 }

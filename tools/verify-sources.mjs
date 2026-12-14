@@ -12,15 +12,15 @@ const STOP=new Set(['and','the','for','with','from','guide','use','von','des'])
 export const overlap=(a,b)=>{const A=new Set(toks(a).filter(x=>!STOP.has(x))),B=new Set(toks(b).filter(x=>!STOP.has(x)));if(!A.size)return 0;let n=0;for(const x of A)if(B.has(x))n++;return n/A.size}
 // A tárolt bejegyzés: [szerző · cím, típus, azonosító vagy URL]
 export function parseStored(entry){
- const [label,type,ref]=entry
+ const [label,type,ref,year]=entry
  const [head,...rest]=label.split(' · ')
  // szerzőnek csak a „Vezetéknév” vagy „Vezetéknév és mtsai / és Másik” alak számít; a szervezet vagy téma nem
  const hasAuthor=rest.length>0&&/^\p{Lu}[\p{L}'-]+(\s+és\s+(mtsai|\p{Lu}[\p{L}'-]+))?$/u.test(head)
- return {label,type,ref,author:hasAuthor?head:null,title:hasAuthor?rest.join(' · '):label,
+ return {label,type,ref,year:year??null,author:hasAuthor?head:null,title:hasAuthor?rest.join(' · '):label,
   kind:/^\d+$/.test(ref)?'pubmed':/doi\.org\/(10\.\S+)/i.test(ref)?'doi':'url',
   doi:(/doi\.org\/(10\.\S+)/i.exec(ref)||[])[1]||null}
 }
-const surname=a=>fold(a).replace(/\s+(es|and)\s+mtsai.*$/,'').replace(/\s+et al.*$/,'').trim().split(/\s+/).at(-1)||''
+const surname=a=>fold(a).split(/\s+(?:es|and)\s+/)[0].replace(/\s+et al.*$/,'').trim().split(/\s+/).at(-1)||''
 const sleep=ms=>new Promise(r=>setTimeout(r,ms))
 // 429 (sebességkorlát) és 5xx esetén újrapróbál; ha így sem sikerül, hálózati hibának számít, nem „nem található”-nak
 async function getJson(fetchFn,url,wait=sleep){
@@ -33,7 +33,7 @@ async function getJson(fetchFn,url,wait=sleep){
 }
 export async function verifyOne(key,entry,fetchFn){
  const s=parseStored(entry)
- const base={label:s.label,type:s.type,ref:s.ref,kind:s.kind,storedYear:null}
+ const base={label:s.label,type:s.type,ref:s.ref,kind:s.kind,storedYear:s.year}
  try{
   if(s.kind==='pubmed'){
    const r=await getJson(fetchFn,'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id='+s.ref)
@@ -42,9 +42,10 @@ export async function verifyOne(key,entry,fetchFn){
    const firstAuthor=rec.authors?.[0]?.name||'',year=(rec.pubdate||'').slice(0,4)
    const authorOk=s.author?fold(firstAuthor).includes(surname(s.author)):null
    const titleScore=overlap(s.title,rec.title||'')
-   const ok=(authorOk!==false)&&(titleScore>=.5||authorOk===true&&titleScore>=.3)
-   return {...base,status:ok?'ellenőrzött':'eltér',resolved:{title:rec.title,firstAuthor,year,journal:rec.source},authorMatch:authorOk,titleOverlap:Math.round(titleScore*100)/100,
-    detail:ok?'Szerző és cím egyezik. Az évet a tárolt adat nem tartalmazza, a feloldott év: '+year+'.':'A feloldott rekord eltér a tárolt szerzőtől vagy címtől.'}
+   const yearOk=s.year==null||Math.abs(s.year-Number(year))<=1
+   const ok=(authorOk!==false)&&(titleScore>=.5||authorOk===true&&titleScore>=.3)&&yearOk
+   return {...base,status:ok?'ellenőrzött':'eltér',resolved:{title:rec.title,firstAuthor,year,journal:rec.source},authorMatch:authorOk,yearMatch:s.year==null?null:yearOk,titleOverlap:Math.round(titleScore*100)/100,
+    detail:ok?'Szerző és cím egyezik'+(s.year==null?'. A tárolt adat évet nem tartalmaz, a feloldott év: '+year+'.':', az év egyezik ('+year+').'):'A feloldott rekord eltér a tárolt szerzőtől, címtől vagy évtől.'}
   }
   if(s.kind==='doi'){
    const r=await getJson(fetchFn,'https://api.crossref.org/works/'+encodeURIComponent(s.doi))
@@ -53,6 +54,15 @@ export async function verifyOne(key,entry,fetchFn){
    const authorOk=s.author?fold(first).includes(surname(s.author)):null,score=overlap(s.title,title)
    const ok=(authorOk!==false)&&score>=.5
    return {...base,status:ok?'ellenőrzött':'eltér',resolved:{title,firstAuthor:first,year},authorMatch:authorOk,titleOverlap:Math.round(score*100)/100,detail:ok?'Szerző és cím egyezik.':'A feloldott rekord eltér.'}
+  }
+  const pmc=/pmc\.ncbi\.nlm\.nih\.gov\/articles\/PMC(\d+)/i.exec(s.ref)
+  if(pmc){ // a PMC-oldal botvédelmet adhat: az NCBI API-ján oldjuk fel
+   const r=await getJson(fetchFn,'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&retmode=json&id='+pmc[1])
+   const rec=r.json?.result?.[pmc[1]]
+   if(!rec||rec.error)return {...base,status:'nem található',detail:'A PMC-azonosító nem oldódik fel.'}
+   const score=overlap(s.title,rec.title||''),year=(rec.pubdate||'').slice(0,4),yearOk=s.year==null||Math.abs(s.year-Number(year))<=1
+   const ok=score>=.5&&yearOk
+   return {...base,status:ok?'ellenőrzött':'eltér',kind:'pmc',resolved:{title:rec.title,firstAuthor:rec.authors?.[0]?.name||'',year},titleOverlap:Math.round(score*100)/100,detail:ok?'A PMC-rekord címe egyezik.':'A PMC-rekord eltér a tárolt adattól.'}
   }
   const r=await fetchFn(s.ref,{redirect:'follow'})
   if(r.status===429||r.status>=500||r.status===403)throw new Error('HTTP '+r.status+' (a webhely nem engedi az automatikus lekérést)')
@@ -78,7 +88,7 @@ async function main(){
   const r=spawnSync(process.execPath,['--disable-warning=UNDICI-EHPA',...process.argv.slice(1)],{stdio:'inherit',env:{...process.env,NODE_USE_ENV_PROXY:'1'}})
   process.exit(r.status??1)
  }
- const {sources8}=await import(pathToFileURL(join(root,'glossary8.mjs')).href)
+ const {sources8}=await import(pathToFileURL(join(root,'src/generated/sources.mjs')).href)
  const res=await verifyAll(sources8,globalThis.fetch,400)
  mkdirSync(join(root,'audit'),{recursive:true})
  writeFileSync(join(root,'audit/sources.json'),JSON.stringify(res,null,1)+'\n')

@@ -22,6 +22,7 @@ jobs:
           node tests/backup-large-test.mjs
           node tests/content-audit-test.mjs
           node tests/verify-sources-test.mjs
+          node tools/build-index.mjs --check
           node tools/content-audit.mjs --check
       # A hálózati forrásellenőrzés tájékoztató: a webes források botokat tilthatnak. A kapu a "kész" fejezetekre a content-audit.
       - run: node tools/verify-sources.mjs
@@ -30,3 +31,5 @@ jobs:
       - run: |
           node browser-test.mjs
           node tests/browser-security-test.mjs
+          node tests/browser-chapter-test.mjs
+          node tests/browser-bundle-test.mjs

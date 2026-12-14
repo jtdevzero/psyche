@@ -29,7 +29,7 @@ export function crisisKindsOfDraft(id,tests,a){
  }
  return []
 }
-const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const escCr=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const lead={
  'self-harm':'Ha önsértéssel vagy azzal kapcsolatos gondolataid vannak, hogy jobb lenne meghalni, nem kell egyedül maradnod velük.',
  'severe-mood':'Az eredmény súlyos lehangoltságra utaló tünetgyakoriságot mutat. Ez nem diagnózis, de érdemes szakemberrel beszélned róla.',
@@ -47,7 +47,7 @@ export function crisisBlock(kinds,audience='self'){
  const t=audience==='therapist'
  const intro=list.map(k=>(t?lead_t:lead)[k]).join(' ')
  const body=t
-  ?`<p>Fontold meg a közvetlen megbeszélést, a biztonsági terv áttekintését és a szükséges szakmai lépéseket. Az ügyfél számára elérhető: ${esc(HELPLINE.name)}: <strong>${HELPLINE.number}</strong> (${HELPLINE.hours}); közvetlen veszélyben: <strong>${EMERGENCY}</strong>.</p>`
-  :`<p>Ma is kérhetsz segítséget. A <strong>${esc(HELPLINE.name)}</strong> a <strong>${HELPLINE.number}</strong> számon hívható, ${HELPLINE.hours}. Ha közvetlen veszélyben vagy, vagy attól tartasz, hogy bántani fogod magad, hívd a <strong>${EMERGENCY}</strong>-t.</p><p>Beszélj a háziorvosoddal vagy egy pszichológussal, pszichiáterrel is. Ha van olyan ember, akiben megbízol, mondd el neki, hogyan érzed magad.</p>`
- return `<section class="crisis" role="region" aria-label="Támogatás és segítség" data-crisis="${list.join(' ')}"><h3>Nem vagy egyedül ezzel</h3><p>${esc(intro)}</p>${body}</section>`
+  ?`<p>Fontold meg a közvetlen megbeszélést, a biztonsági terv áttekintését és a szükséges szakmai lépéseket. Az ügyfél számára elérhető: ${escCr(HELPLINE.name)}: <strong>${HELPLINE.number}</strong> (${HELPLINE.hours}); közvetlen veszélyben: <strong>${EMERGENCY}</strong>.</p>`
+  :`<p>Ma is kérhetsz segítséget. A <strong>${escCr(HELPLINE.name)}</strong> a <strong>${HELPLINE.number}</strong> számon hívható, ${HELPLINE.hours}. Ha közvetlen veszélyben vagy, vagy attól tartasz, hogy bántani fogod magad, hívd a <strong>${EMERGENCY}</strong>-t.</p><p>Beszélj a háziorvosoddal vagy egy pszichológussal, pszichiáterrel is. Ha van olyan ember, akiben megbízol, mondd el neki, hogyan érzed magad.</p>`
+ return `<section class="crisis" role="region" aria-label="Támogatás és segítség" data-crisis="${list.join(' ')}"><h3>Nem vagy egyedül ezzel</h3><p>${escCr(intro)}</p>${body}</section>`
 }

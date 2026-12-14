@@ -1,0 +1,215 @@
+{
+ "_megjegyzes": "Az egyetlen forrásjegyzék. label: \"Szerző · Cím\" (szerzőnek csak a vezetéknév vagy \"Vezetéknév és mtsai\" számít). ref: PubMed-azonosító vagy URL. year: megjelenés éve, ha ismert. Ellenőrzés: node tools/verify-sources.mjs. Módosítás után: node tools/build-index.mjs",
+ "sources": {
+  "origins81": {
+   "label": "Pilkington és mtsai · Adverse childhood experiences and early maladaptive schemas in adulthood",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "33270299",
+   "year": 2021
+  },
+  "schema": {
+   "label": "Schema Therapy Institute · 18 Early Schemas Defined",
+   "type": "Elméleti modell",
+   "ref": "https://www.schematherapy.com/id73.htm",
+   "year": null
+  },
+  "mode": {
+   "label": "Schema Therapy Institute · Schema Mode Listing",
+   "type": "Elméleti modell",
+   "ref": "https://www.schematherapy.com/id72.htm",
+   "year": null
+  },
+  "smi": {
+   "label": "Lobbestael és mtsai · Short Schema Mode Inventory",
+   "type": "Mérőeszköz-vizsgálat",
+   "ref": "20487590",
+   "year": 2010
+  },
+  "attach": {
+   "label": "Simpson és Rholes · Adult Attachment, Stress, and Romantic Relationships",
+   "type": "Áttekintés",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4845754/",
+   "year": null
+  },
+  "mind": {
+   "label": "Making visible the clinical practice of mentalization-based therapy",
+   "type": "Klinikai szemléltetés",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13022091/",
+   "year": null
+  },
+  "cbt": {
+   "label": "NHS · Thought record",
+   "type": "Gyakorlati útmutató",
+   "ref": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/thought-record/",
+   "year": null
+  },
+  "act": {
+   "label": "Psychological flexibility in acceptance and commitment therapy",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "38615492",
+   "year": 2024
+  },
+  "stress": {
+   "label": "WHO · Doing What Matters in Times of Stress",
+   "type": "Gyakorlati útmutató",
+   "ref": "https://tdr.who.int/home/our-work/global-engagement/9789240003927",
+   "year": null
+  },
+  "emotion": {
+   "label": "Gross · Emotion regulation",
+   "type": "Áttekintés",
+   "ref": "12212647",
+   "year": 2002
+  },
+  "regulation": {
+   "label": "Aldao és mtsai · Emotion-regulation strategies",
+   "type": "Metaanalízis",
+   "ref": "20015584",
+   "year": 2010
+  },
+  "needs": {
+   "label": "Interpersonal supports for basic psychological needs",
+   "type": "Metaanalízis",
+   "ref": "38635183",
+   "year": 2024
+  },
+  "body": {
+   "label": "Mehling és mtsai · MAIA-2",
+   "type": "Mérőeszköz-vizsgálat",
+   "ref": "30513087",
+   "year": 2018
+  },
+  "traits": {
+   "label": "Trajectories of Big Five Personality Traits",
+   "type": "16 követéses minta elemzése",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7869960/",
+   "year": null
+  },
+  "sexuality": {
+   "label": "WHO · Sexual health",
+   "type": "Fogalmi keret",
+   "ref": "https://www.who.int/en/health-topics/sexual-health",
+   "year": null
+  },
+  "sleep": {
+   "label": "NHLBI · How Sleep Affects Your Health",
+   "type": "Tájékoztató",
+   "ref": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
+   "year": null
+  },
+  "work": {
+   "label": "WHO · Burn-out an occupational phenomenon",
+   "type": "Fogalmi keret",
+   "ref": "https://www.who.int/standards/classifications/frequently-asked-questions/burn-out-an-occupational-phenomenon",
+   "year": null
+  },
+  "social": {
+   "label": "WHO · Social connection",
+   "type": "Tájékoztató",
+   "ref": "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+   "year": null
+  },
+  "compassion": {
+   "label": "Neff · Self-Compassion",
+   "type": "Áttekintés",
+   "ref": "35961039",
+   "year": 2023
+  },
+  "positive": {
+   "label": "Interventions fostering strengths and virtues",
+   "type": "21 áttekintés összegzése",
+   "ref": "40825671",
+   "year": 2025
+  },
+  "plan": {
+   "label": "Psychology of Planning",
+   "type": "Szakirodalmi háttér",
+   "ref": "39823206",
+   "year": 2025
+  },
+  "dynamic": {
+   "label": "Psychoanalytic Therapy · StatPearls",
+   "type": "Elméleti áttekintés",
+   "ref": "37276295",
+   "year": 2023
+  },
+  "audit": {
+   "label": "WHO · AUDIT guidelines for use in primary care",
+   "type": "Módszertani útmutató",
+   "ref": "https://www.who.int/publications/i/item/WHO-MSD-MSB-01.6a",
+   "year": null
+  },
+  "phq": {
+   "label": "Levis és mtsai · PHQ-9 screening accuracy",
+   "type": "Egyéni adatok metaanalízise",
+   "ref": "30967483",
+   "year": 2019
+  },
+  "may2022": {
+   "label": "May és mtsai · Adolescent maladaptive schemas and childhood abuse and neglect: A systematic review and meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "35060262",
+   "year": 2022
+  },
+  "vaillancourt2023": {
+   "label": "Vaillancourt-Morel és mtsai · Maltreatment in Childhood and Perceived Partner Responsiveness in Adult Romantic Relationships: A Dyadic Daily Diary and Longitudinal Study",
+   "type": "Párokon végzett napló- és követéses vizsgálat",
+   "ref": "34866414",
+   "year": 2023
+  },
+  "arican2023": {
+   "label": "Arican-Dinc és Gable · Responsiveness in romantic partners' interactions",
+   "type": "Áttekintő tanulmány",
+   "ref": "37515977",
+   "year": 2023
+  },
+  "gable2006": {
+   "label": "Gable és mtsai · Will you be there for me when things go right? Supportive responses to positive event disclosures",
+   "type": "Párokon végzett megfigyeléses vizsgálat",
+   "ref": "17059309",
+   "year": 2006
+  },
+  "saggino2018": {
+   "label": "Saggino és mtsai · Psychometric Properties of the Italian Version of the Young Schema Questionnaire L-3: Preliminary Results",
+   "type": "Mérőeszköz-vizsgálat (olasz változat)",
+   "ref": "29636710",
+   "year": 2018
+  },
+  "zhang2023": {
+   "label": "Zhang és mtsai · The efficacy of schema therapy for personality disorders: a systematic review and meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "37402124",
+   "year": 2023
+  },
+  "gong2018": {
+   "label": "Gong és Chan · Early maladaptive schemas as mediators between childhood maltreatment and later psychological distress among Chinese college students",
+   "type": "Keresztmetszeti vizsgálat (1102 egyetemista)",
+   "ref": "29154171",
+   "year": 2018
+  },
+  "eisenberger2012": {
+   "label": "Eisenberger · The neural bases of social pain: evidence for shared representations with physical pain",
+   "type": "Áttekintő tanulmány (idegtudomány)",
+   "ref": "22286852",
+   "year": 2012
+  },
+  "spithoven2017": {
+   "label": "Spithoven és mtsai · It is all in their mind: A review on information processing bias in lonely individuals",
+   "type": "Szisztematikus áttekintés",
+   "ref": "29102150",
+   "year": 2017
+  },
+  "xu2024": {
+   "label": "Xu és mtsai · The Role of Parent-Child Attachment, Hostile Attribution Bias in Aggression: A Meta-Analytic Review",
+   "type": "Metaanalízis",
+   "ref": "37970850",
+   "year": 2024
+  },
+  "gazzellini2024": {
+   "label": "Gazzellini és mtsai · Validation of the schema coping inventory for dysfunctional coping strategies",
+   "type": "Mérőeszköz-vizsgálat (olasz változat)",
+   "ref": "39664641",
+   "year": 2024
+  }
+ }
+}

@@ -6,6 +6,7 @@ import {cases8} from './cases8.mjs'
 import {schemaCases8,compare81} from './schema8.mjs'
 import {probes8,schemaProbes8} from './questions8.mjs'
 import {sources8} from './glossary8.mjs'
+import {hasChapter,getChapter,renderSections,renderSources,renderRelated,visibleAt,levelWords,levelMinutes,chapterStatusNote} from './src/features/chapter.mjs'
 export const lessons9=[
 ['Védekezés','Mit próbálok megóvni?','dynamic','Egy elutasított pályázat után könnyű azt mondani, hogy soha nem is érdekelt az állás. A magyarázat akár igaz is lehet. A racionalizálás lehetősége akkor érdekes, ha a jól hangzó indok mellett eltűnik valami, ami előtte fontos volt.','Projekciónak nevezik a saját belső tartalom másnak tulajdonítását. Az „ő irigy rám” mondat önmagában ezt nem bizonyítja. Az elfojtás elméleti fogalma tudattalan folyamatra utal. Más, amikor tudatosan későbbre hagysz egy nehéz témát. Emlékezetkiesésből egyikre sem lehet következtetni.','A csalódás tompítása időt adhat. Ha minden kritikát azonnal félresöprök, a tanuláshoz szükséges részleteket is elveszíthetem.','A párod csalódottnak lát, de te rögtön felsorolod, miért jobb így. Mi változna, ha az indokok előtt az érzést is megneveznéd?','Elutasították az ötleted. A kollégád megkérdezi, mit gondolsz a döntésről.','Úgyis rossz projekt lett volna.','Ez rövidre zárja a beszélgetést. Ha valóban volt gond a projekttel, nevezz meg egy konkrétumot.','Csalódott vagyok. Holnap rákérdezek, mi hiányzott.','Időt hagysz az érzésre és nyitva tartasz egy tanulási lehetőséget. A visszajelzést utána is mérlegelheted.','Nem szeretném most megbeszélni.','Jogos lehet a magánszféra védelme. Ha később mégis beszélnél róla, jelezd, mikor.','Írd két oszlopba, amit a döntés előtt reméltél, és ahogyan utólag magyaráztad.','Melyik mondatodban férne meg egyszerre csalódás és megkönnyebbülés?'],
 ['Kötődés','Mi történik közöttünk, amikor távolodunk?','attach','Egy elmaradt válasz kétféle bizonytalanságot is kelthet. Az egyik fél azt kérdezi, fontos-e még. A másik azt, lesz-e elég ideje megnyugodni. Ugyanaz az ember más helyzetben másik szerepbe kerülhet.','Kövesd a kölcsönhatást. Egy újabb üzenet a küldőnek kapcsolatkeresés, a fogadónak sürgetés lehet. Ha ettől még távolabb húzódik, a csend tovább növelheti a bizonytalanságot. A kölcsönhatás leírása nem teszi egyenlővé a felelősséget bántó viselkedés esetén.','A közelség keresése segíthet helyreállítani a kapcsolatot. A tér igénye segíthet lehiggadni. A közös időpont hidat adhat a kettő között.','A társad szünetet kér vita közben. Más érzés, ha tudod, hogy vacsora után visszatértek rá?','Egy közös munka után a társad azt írja, hogy most egyedül lenne. Nincs megbeszélve a folytatás.','Azonnal tisztázzuk, különben nem tudok figyelni.','Világossá teszed a sürgető igényt, de kevés mozgástér marad. Mi az, ami tényleg nem várhat?','Rendben, este hétkor rákérdezhetek, hogy vagy?','Van kapaszkodó, és a másik módosíthatja az időpontot. A visszatérés betartása külön megfigyelés.','Akkor én sem fogok keresni.','Átmenetileg védhet az újabb csalódástól. A másik viszont nem feltétlenül tudja, hogy vársz rá.','Írd le, mire lenne szükséged a szünet előtt, alatt és után.','Melyik kérés hagy mindkét félnek valódi választási lehetőséget?'],
@@ -27,12 +28,13 @@ function art9(n){
  return '<svg class="art9" viewBox="0 0 300 230" aria-hidden="true"><circle cx="150" cy="115" r="95" fill="#69dcc5" opacity=".09"/>'+Array.from({length:24},(_,i)=>'<ellipse cx="150" cy="115" rx="'+(46+i*1.6)+'" ry="104" fill="none" stroke="'+(i%3?'#8ce7d7':'#ffc697')+'" stroke-width=".95" opacity=".72" transform="rotate('+(i*(5+n%5))+' 150 115)"/>').join('')+'<circle cx="150" cy="115" r="12" fill="#ffce91"/><circle cx="235" cy="56" r="6" fill="#fff"/></svg>'
 }
 export function gateway9(){
- return '<a class="gate9" href="#studio9"><span><small>PSYCHE 10.2 · ÖNISMERETI MŰHELY</small><b>Mi történik bennem?</b>Hat témakör, döntési helyzetek és saját gyakorlási terv</span>'+art9(3)+'<strong>↗</strong></a>'
+ return '<a class="gate9" href="#studio9"><span><small>PSYCHE 10.3 · ÖNISMERETI MŰHELY</small><b>Mi történik bennem?</b>Hat témakör, döntési helyzetek és saját gyakorlási terv</span>'+art9(3)+'<strong>↗</strong></a>'
 }
 const nav9=()=>'<div class="rail9">'+link9('library10','Olvasó')+link9('studio9','Műhely')+link9('insight9','Összkép')+link9('plan9','Gyakorlási terv')+link9('lexicon','Enciklopédia')+'</div>'
 export function chapter9(id,key){
  const slug=id+'.'+key
  if(!Object.hasOwn(fieldScenes,slug))return ''
+ if(hasChapter(slug))return mdChapter9(id,key)
  const topic=topic9(id)<0?4:topic9(id),l=lessons9[topic],c=catalog[id]
  const [src,event,thought,feeling,response,effect,other,focus]=schemaCases8[slug]||cases8[id]
  const [scene,phrase,task]=fieldScenes[slug],ys=id==='ysq'?compare81[key]:null
@@ -133,6 +135,31 @@ function symbol9(n){
  draw(11,i=>curve(i,'M'+(28+i*10)+' 190 V95 Q'+(28+i*10)+' '+(18+i*6)+' 144 '+(18+i*6))+curve(i,'M'+(272-i*10)+' 40 V135 Q'+(272-i*10)+' '+(212-i*6)+' 156 '+(212-i*6)))+dot(150,115)]
  return '<svg class="art9" viewBox="0 0 300 230" aria-hidden="true">'+motifs[n]+'</svg>'
 }
+// Markdown-alapú fejezet (content/scales): Röviden / Részletesen / Mélyebben egy oldalon, tartalomjegyzékkel
+function mdChapter9(id,key){
+ const slug=id+'.'+key,ch=getChapter(slug),c=catalog[id],topic=topic9(id)<0?4:topic9(id),l=lessons9[topic]
+ return heading9('OLVASÓ · '+ch.tier+'-SZINT',scaleLabels[id][key],c.n)+'<div class="rail9">'+link9('read/'+id+'/'+key,'Eredeti skálaleírás')+link9('lesson9/'+topic,l[0])+link9('work8/'+id+'/'+key,'Saját helyzet')+'</div>'+
+ '<section class="intro10"><small>SAJÁT SZEMPONT · '+e9(scaleLabels[id][key])+'</small><p>'+e9(essays10[slug])+'</p><div class="rail9">'+['Röviden','Részletesen','Mélyebben'].map((t,n)=>'<button class="pill9" data-depth10="'+n+'" aria-pressed="false">'+t+'</button>').join('')+'<small id="count10" role="status"></small></div></section>'+
+ '<details class="sheet9" id="toc10"><summary></summary><div></div></details><article class="deep10 md10root" id="md10">'+renderSections(ch)+renderSources(ch)+renderRelated(ch,r=>{const [a,b]=r.split('.');return scaleLabels[a][b]})+'</article><p class="boundary">'+e9(chapterStatusNote(ch))+' A példák szerkesztett, fiktív helyzetek. Az eredményből nem állítható fel diagnózis.</p>'
+}
+function bindMd9(main,id,key,history){
+ const slug=id+'.'+key,ch=getChapter(slug),root=main.querySelector('#md10')
+ root.insertAdjacentHTML('beforebegin',personal10(history,id,key))
+ const toc=main.querySelector('#toc10'),buttons=main.querySelectorAll('[data-depth10]')
+ function set(n){
+ const secs=[...root.querySelectorAll(':scope > section')]
+ secs.forEach(el=>{const lv=el.dataset.level;el.hidden=!(n>=2||(n===1&&lv!=='x')||(n===0&&lv==='r'))})
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===n)))
+ const heads=secs.filter(el=>!el.hidden).map(el=>el.querySelector('h2'))
+ toc.querySelector('summary').textContent='Tartalomjegyzék · '+heads.length+' rész'
+ const box=toc.querySelector('div');box.textContent=''
+ heads.forEach((h,i)=>{const b=document.createElement('button');b.className='choice9';b.textContent=(i+1)+'. '+h.textContent;b.onclick=()=>{h.focus({preventScroll:true});h.scrollIntoView({block:'start'});window.scrollBy(0,-95)};box.append(b)})
+ const w=levelWords(ch,n)
+ main.querySelector('#count10').textContent=w.toLocaleString('hu-HU')+' szó · kb. '+levelMinutes(ch,n)+' perc olvasás'
+ }
+ buttons.forEach((b,j)=>b.onclick=()=>set(j))
+ set(location.hash.split('/')[3]==='deep'?2:location.hash.split('/')[3]==='quick'?0:1)
+}
 // Az olvasó kiegészítő szövegei a kérdőív-olvasmányból: [szakaszindex, felirat, bekezdések]. Tiszta függvény, az audit is ezt használja.
 export function readingAdds9(book,id,key){
  const out=[]
@@ -158,6 +185,7 @@ export function readingAdds9(book,id,key){
  return out
 }
 function enrich9(main,id,key,history){
+ if(hasChapter(id+'.'+key))return bindMd9(main,id,key,history)
  const target=main.querySelector('.reader9')
  if(!target)return
  target.insertAdjacentHTML('beforebegin',personal10(history,id,key))
