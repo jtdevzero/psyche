@@ -1,0 +1,73 @@
+# Változásnapló
+
+A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
+
+## 10.2.1 – Alapozás (2026-12-14)
+
+Tartalmi bővítés nélküli kiadás.
+
+- **Új:** `AGENTS.md`, `CLAUDE.md` és `docs/MASTER-PROMPT.md` az ügynöki munkához.
+- **Új:** `tools/content-audit.mjs` → `AUDIT-CONTENT.md`, `audit/content.json`: skálánként szószám három olvasási szinten, közös szöveg aránya (5 szavas sorozatok), kötelező szakaszok, esetek, források, lektorálási állapot. A „kész” státuszt kapu védi.
+- **Új:** `content/tiers.json`: 248 skála A/B/C szintbesorolása (javaslat, szerkesztői felülvizsgálatra vár). Generálja: `tools/propose-tiers.mjs`.
+- **Új:** `tools/verify-sources.mjs` → `audit/sources.json`: PubMed-azonosítók és webes források feloldása és összevetése. Hálózat nélkül jelzi, hogy nem futott.
+- **Új:** egységes krízisblokk (`src/features/crisis.mjs`): PHQ-9 9. tétel > 0, PHQ-9 ≥ 20, AUDIT ≥ 20 esetén Lelki Elsősegély Telefonszolgálat (116-123), 112 és a szakember felkeresésének javaslata. Mentett és új eredményeken, kérdés közben és piszkozat-előnézetben is megjelenik. Nem kapcsolható ki. Korábban csak a PHQ-9 9. tételére reagált, telefonszám nélkül.
+- **Biztonság:** CSP (`default-src 'self'`, `object-src 'none'`, `base-uri 'none'`, `form-action 'none'`) és `no-referrer` az `index.html`-ben. A `bundle.mjs` az önálló fájlba hash-alapú CSP-t ír.
+- **Tesztek:** `tests/crisis-test.mjs`, `tests/backup-large-test.mjs` (600 jegyzet, 1180 mérés, sima és titkosított körút), `tests/browser-security-test.mjs` (CSP él, XSS-próba, krízisblokk), `tests/content-audit-test.mjs`, `tests/verify-sources-test.mjs`.
+- **Hibajavítás:** a mobilnézetben a stílusok minden `aside` elemet elrejtenek, ezért a krízisblokk `section` elem.
+- **Hibajavítás:** a `serve.mjs` és a böngészős teszt szervere kiszolgálja a `src/` alatti modulokat; a `serve.mjs` az SVG- és TTF-fájlokat is.
+- **Dokumentáció:** a README rövid termékleírás és fejlesztői útmutató lett, a `DEVELOPMENT.md` téves állítása („a mentés nincs titkosítva”) javítva.
+- **Fejlesztési terv:** `ROADMAP.md`.
+
+## 10.2 és korábbi
+
+#chapter9/ysq/ma/deep · Bizalmatlanság és abúzus. Három szerkesztett eset és írás nélkül is használható gyakorlat. A hosszú esszék saját tartalomjegyzékkel érhetők el.
+
+#chapter9/ysq/ab/deep · Elhagyatottság és instabilitás. Három fiktív történet, párbeszédek és a visszatérés megfigyelése. A lehetséges előzményeket és reakciókat a rész- és végeredmény is feltételesen tárgyalja.
+
+#library10 · 248 kereshető bevezető. #chapter9/ysq/ed/deep · hosszú olvasmány három szerkesztett esettel. Az olvasási idő becslés 200 szó/perc alapján. A többi fejezetben az új egyedi szöveg a korábbi skálaanyagokkal és jelölt közös témaszövegekkel együtt olvasható. A kiadás nem független klinikai lektorálás.
+
+#studio9 • Hat interaktív eset, 18 válasz. #chapter9/ysq/ed • 15 részes olvasó 248 skálához, megjelölt közös témaszövegekkel. #insight9 • A teljes mérések témák szerint. #plan9 • 30, 60 vagy 90 nap, közös napi kérdéssor 3 külön kontextusban. A haladás a naplóbejegyzésekből épül, törlésükkel megszűnik.
+
+A #lexicon 94 új fogalmat, 59 kérdőívet és 248 skálát kapcsol össze. A #sources8 a szakirodalmi háttér. Minden skálán külön kérdés érhető el. Az 59 kérdőívhez egyenként egy szerkesztett eset tartozik, a 19 YSQ és 13 SMI skálához további külön példák. A #work8/ysq/ed útvonalon kipróbálható a hatlépéses feldolgozás. A mentett bejegyzés a helyi naplóba kerül. A példák nem diagnózisok, a hivatkozások nem igazolják a helyi változatok validáltságát.
+
+A #model a legfrissebb mentett méréseket csoportosítja 13 téma szerint. A #network csomópontjain a mentazöld szín kitöltést, az arany összekötés közös szabályjelzést mutat. A #pairs7 107 témán belüli összevetést kínál, ezekhez továbbra is 25 többtesztes jelzési szabály tartozik. Az összevetés önmagában nem jelent bizonyított kapcsolatot.
+
+A #book7 a böngésző nyomtatásával menthető PDF-ként. Az alapbeállítás elrejti a mérési dátumokat, a személyes skálapontokat megtartja. A könyv nem tartalmaz naplószöveget. A mentett PDF a helyi profil zárolása után is olvasható marad. A #lab7 alatt 21 saját, pontozás nélküli önreflexió található. A #themes három helyi megjelenést kínál.
+
+Az előzmények a korábban jelöletlen PSYCHE-pontozáshoz betöltéskor az 1-es verziót kapják. A fájlformátum verziója továbbra is 1. A visszaállítási pont titkosított, letöltött fájl. Teljes visszaállításkor az aktív profil felülíródik, ezért előtte külön mentsd az aktuális állapotot. A beállításokban továbbra is választható az összefésülés.
+
+A profil 13 témája a kitöltések arányát mutatja. A #summary6 összegzése és a #journal6 idővonala érzékeny adatokat jeleníthet meg. A #demo6 fiktív értékekkel működik. A #plan6/0 nézet 30, 60 vagy 90 saját tempóban végezhető lépésből áll. Az útvonal előrehaladását a naplóbejegyzések jelzik, törlésük a lépést is visszavonja. A #reflect6 négy saját, pontozás nélküli önreflexiós kérdéssort tartalmaz az 59 teszten felül.
+
+A Profilom nézetből elérhető a #patterns (25 tesztközi szabály a legfrissebb mentett eredmények alapján). A #books 184 forrást tartalmaz, a #paths nyolc útvonalat. A #training alatt tíz gyakorlat és bátorságlétra található, a #focus legfeljebb három aktív vállalást követ. Ezeket a profilmentés tartalmazza. Összefésülés előtt legfeljebb három közös aktív vállalás maradjon.
+
+A #partners nézet 12 tesztből enged választani. Az új psyche-pair-1 fájl csak a kijelölt skálák azonosítóit és értékeit viszi át, titkosítás nélkül. A partner adatai nem kerülnek a profilba. A fájl megosztása külön felhasználói döntés. Az eredeti tartalom forrása a jtdevzero/onismeret b17f154 változatának oni-rules.js, konyvtar-data.js, par.html és edzes.html fájlja. A besorolások önreflexiós segédletek, a külső hivatkozások elérhetősége változhat.
+
+A részpontok mellett a számításba belépő válaszok és a pontértékek is elérhetők. Az Imágó kérdőív eredményének mentésekor külön választható a három szöveges rangsor megtartása a teljes mentésben. A régi összegzésekből nem állíthatók vissza a hiányzó rangsorok.
+
+Az eredeti jtdevzero/onismeret projekt assets/ysq-mely.js, ysq.html, assets/mely-*.js állományainak értelmezései a readings-*.mjs modulokból nyílnak meg. Az eredeti szövegek általános lehetőségeket mutatnak be. Hiányos mérésnél nem történik végleges besorolás. A hat kiegészítő összesített skálán önálló rövid útmutató szerepel. A DM Sans betűtípus helyi példánya a google/fonts tárolóból származik (DM-Sans-OFL.txt).
+
+A böngészőben futó magyar önismereti alkalmazás 59 kérdőívet, 1 443 tételt, 13 profilnézetet és 20 saját gyakorlatot tartalmaz. A Műhely feladatai önreflexióra szolgálnak. A kérdőívek független szakmai és jogi ellenőrzése nyitott. Az adatlapok ellenőrzési állapota a #quality oldalon látható.
+
+## Használat
+
+- #today – napi áttekintés, folytatás, célok és esedékes újramérések.
+- #home – kereshető tesztkönyvtár, kilencesével betöltött kártyák. Az 1–9 billentyűk választanak, a Backspace visszavonja a legutóbbi választ a kérdésnézetben.
+- #portrait – 360°-os profil. A sávok a kitöltések arányát jelzik.
+- #growth – életkerék, napi állapot, idővonal, programok, műhely és közös gyakorlat.
+- #more – riportok, profilok, mentés, adatvédelem és forrásjegyzék.
+
+## Adatok és korlátok
+
+Az első profil a korábbi psyche-v1 adatbázist használja. A verzióváltás előtt érdemes biztonsági másolatot készíteni, a többi nyitott lapot pedig bezárni. Az új tároló az első sikeres íráskor egy tranzakcióban vált át a régi profilról. Az előző alkalmazásverzió közvetlenül nem tudja olvasni a v2 adatbázist. Ütközéskor a második lapon frissítés szükséges.
+
+Az öt helyi profil ugyanabban a böngészőben érhető el. Alapértelmezésben titkosítatlanok. A jelszavas mód teljes titkosított pillanatképet ment, öt perc inaktivitás után zárol. A jelszó nem állítható vissza. A webhely és a böngésző megbízhatósága továbbra is fontos. A privát mód memóriaalapú és üresen indul. A böngésző előzményeit és a letöltéseket nem törli. A mérési emlékeztetők az alkalmazásban jelennek meg. A páros gyakorlat nem ment adatokat.
+
+A riport csökkentett adattartalmú módja kihagyja a dátumokat, az összefoglalókat és az idősorokat. A pontszámok is személyes adatok lehetnek. Az időszakos átlag csak a tényleges bejegyzéseket veszi figyelembe. A Pearson-együttható legalább 14 megfigyelés és mindkét változó pozitív szórása esetén jelenik meg, feltáró jelleggel.
+
+## Technika
+
+A statikus oldal build nélkül fut. Fejlesztéshez használj helyi HTTP-szervert. Az első online megnyitásnál a service worker az offline használathoz letölti az erőforrásokat. A kérdőívek JavaScript-moduljai igény szerint töltődnek be.
+
+Node.js 24 alatt futtasd a check.mjs, partial-test.mjs, analysis-test.mjs, backup-test.mjs és v4-test.mjs fájlokat a node paranccsal. Az audit.mjs az adatlapokon szereplő megjegyzésekből készít leltárt. A bundle.mjs önálló PSYCHE.html fájlt készít. A külön fájl és a weboldal helyi adatai böngészőtől és eredettől függően elkülönülnek.
+
+A 9.0 alapnézet 3968 bekezdésében 1657 különböző szöveg szerepelt a dinamikusan betöltött olvasmányok nélkül. A 10.0 kiadás 248 egyedi bevezetőt és egy önálló, három történetet feldolgozó hosszú esszét ad hozzá. Az azonos skálaazonosítójú eredményeket külön kérésre lehet megnyitni. Eltérést csak azonos skálanév, tartomány és verzió esetén mutatunk.

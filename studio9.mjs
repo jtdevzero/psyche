@@ -133,24 +133,19 @@ function symbol9(n){
  draw(11,i=>curve(i,'M'+(28+i*10)+' 190 V95 Q'+(28+i*10)+' '+(18+i*6)+' 144 '+(18+i*6))+curve(i,'M'+(272-i*10)+' 40 V135 Q'+(272-i*10)+' '+(212-i*6)+' 156 '+(212-i*6)))+dot(150,115)]
  return '<svg class="art9" viewBox="0 0 300 230" aria-hidden="true">'+motifs[n]+'</svg>'
 }
-function enrich9(main,id,key,history){
- const target=main.querySelector('.reader9')
- if(!target)return
- target.insertAdjacentHTML('beforebegin',personal10(history,id,key))
- const recount=bind10(main,id,key,target)
- loadReading(id).then(book=>{
- if(!target.isConnected||!book)return
- const sections=target.querySelectorAll('details')
+// Az olvasó kiegészítő szövegei a kérdőív-olvasmányból: [szakaszindex, felirat, bekezdések]. Tiszta függvény, az audit is ezt használja.
+export function readingAdds9(book,id,key){
+ const out=[]
  const add=(i,title,values)=>{
  const lines=[].concat(values||[]).filter(x=>typeof x==='string'&&x.trim())
- if(lines.length)sections[i].insertAdjacentHTML('beforeend','<small>'+title+'</small>'+lines.map(x=>'<p>'+e9(x)+'</p>').join(''))
+ if(lines.length)out.push([i,title,lines])
  }
- const x=book.deep?.[key]
+ const x=book?.deep?.[key]
  if(x){
  add(8,'A kör fennmaradása',x.fennmarad);add(11,'Lépésenként',x.lepesek);add(13,'További kérdések',x.kerdesek)
  add(0,'Séma',x.mitJelent);add(1,'Lehetséges háttér',x.gyoker);add(2,'Szükséglet',x.szukseglet);add(3,'Helyzetek',book.links?.[key]?.triggerek);add(5,'Kapcsolatok és munka',x.kapcsolat)
  for(const [k,t] of [['megadas','Megadás'],['elkerules','Elkerülés'],['tulkomp','Túlkompenzálás']])add(7,t,x.megkuzdes?.[k])
- }else{
+ }else if(book){
  const sc=book.skalak?.[id==='kotodes'?({anx:'anxiety',avo:'avoidance'}[key]||key):key]
  add(0,'Kérdőív · háttér',book.bevezeto)
  for(const [k,t] of [['lo','Alacsonyabb'],['mid','Köztes'],['hi','Magasabb']])add(0,t+' érték · általános leírás',sc?.[k])
@@ -160,6 +155,17 @@ function enrich9(main,id,key,history){
  add(11,'Kérdőív · további lépések',book.lepesek)
  add(13,'Kérdőív · önreflexió',book.kerdesek)
  }
+ return out
+}
+function enrich9(main,id,key,history){
+ const target=main.querySelector('.reader9')
+ if(!target)return
+ target.insertAdjacentHTML('beforebegin',personal10(history,id,key))
+ const recount=bind10(main,id,key,target)
+ loadReading(id).then(book=>{
+ if(!target.isConnected||!book)return
+ const sections=target.querySelectorAll('details')
+ for(const [i,title,lines] of readingAdds9(book,id,key))sections[i].insertAdjacentHTML('beforeend','<small>'+title+'</small>'+lines.map(x=>'<p>'+e9(x)+'</p>').join(''))
  recount()
  }).catch(()=>{target.insertAdjacentHTML('afterbegin','<p>A kiegészítő olvasmány nem töltődött be. Próbáld meg újra online.</p>')})
 }

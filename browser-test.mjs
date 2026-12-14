@@ -6,7 +6,7 @@ import {readFile} from 'node:fs/promises'
 import {catalog} from './catalog.mjs'
 const server=http.createServer(async(req,res)=>{
  const path=new URL(req.url,'http://localhost').pathname
- if(!/^\/(?:content\/)?[a-z0-9.-]*$/.test(path)||path.includes('..'))return res.writeHead(404).end()
+ if(!/^\/(?:(?:content|src\/(?:core|features|ui))\/)?[a-z0-9.-]*$/.test(path)||path.includes('..'))return res.writeHead(404).end()
  const file=path==='/'?'index.html':path.slice(1)
  const mime={mjs:'text/javascript',js:'text/javascript',css:'text/css',html:'text/html',png:'image/png',svg:'image/svg+xml',ttf:'font/ttf',webmanifest:'application/manifest+json'}
  try{const b=await readFile(file);res.writeHead(200,{'Content-Type':mime[file.split('.').at(-1)]||'application/octet-stream'});res.end(b)}
