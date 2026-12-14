@@ -240,6 +240,24 @@
    "type": "Metaanalízis",
    "ref": "29029675",
    "year": 2017
+  },
+  "hawkley2010": {
+   "label": "Hawkley és Cacioppo · Loneliness matters: a theoretical and empirical review of consequences and mechanisms",
+   "type": "Elméleti és empirikus áttekintés",
+   "ref": "20652462",
+   "year": 2010
+  },
+  "masi2011": {
+   "label": "Masi és mtsai · A meta-analysis of interventions to reduce loneliness",
+   "type": "Metaanalízis",
+   "ref": "20716644",
+   "year": 2011
+  },
+  "leighhunt2017": {
+   "label": "Leigh-Hunt és mtsai · An overview of systematic reviews on the public health consequences of social isolation and loneliness",
+   "type": "Szisztematikus áttekintés",
+   "ref": "28915435",
+   "year": 2017
   }
  }
 }

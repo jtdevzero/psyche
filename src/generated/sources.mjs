@@ -239,5 +239,23 @@ export const sources8={
   "Metaanalízis",
   "29029675",
   2017
+ ],
+ "hawkley2010": [
+  "Hawkley és Cacioppo · Loneliness matters: a theoretical and empirical review of consequences and mechanisms",
+  "Elméleti és empirikus áttekintés",
+  "20652462",
+  2010
+ ],
+ "masi2011": [
+  "Masi és mtsai · A meta-analysis of interventions to reduce loneliness",
+  "Metaanalízis",
+  "20716644",
+  2011
+ ],
+ "leighhunt2017": [
+  "Leigh-Hunt és mtsai · An overview of systematic reviews on the public health consequences of social isolation and loneliness",
+  "Szisztematikus áttekintés",
+  "28915435",
+  2017
  ]
 }

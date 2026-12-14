@@ -22,11 +22,11 @@ const saved=JSON.parse(readFileSync(new URL('../audit/content.json',import.meta.
 assert.equal(saved.scales.length,248)
 // a „kész” státusz kapuja: minimum alatti, közös szöveges, ellenőrizetlen forrású fejezet nem lehet kész
 const tiers=JSON.parse(readFileSync(new URL('../content/tiers.json',import.meta.url),'utf8')).scales
-const forced=structuredClone(tiers);forced['ysq.si'].status='kész'
+const forced=structuredClone(tiers);forced['ysq.su'].status='kész'
 const gate=await audit({tiers:forced})
-assert.ok(gate.errors.some(e=>/ysq\.si.*minimuma alatt/.test(e)),gate.errors.join('|'))
-assert.ok(gate.errors.some(e=>/ysq\.si.*közös szöveg/.test(e)))
-assert.ok(gate.errors.some(e=>/ysq\.si.*ellenőrizetlen forrás/.test(e)))
+assert.ok(gate.errors.some(e=>/ysq\.su.*minimuma alatt/.test(e)),gate.errors.join('|'))
+assert.ok(gate.errors.some(e=>/ysq\.su.*közös szöveg/.test(e)))
+assert.ok(gate.errors.some(e=>/ysq\.su.*ellenőrizetlen forrás/.test(e)))
 // hibás tiers.json
 const broken=structuredClone(tiers);delete broken['bf.O'];broken['xx.yy']={tier:'A',status:'bevezető',review:'nincs'};broken['bf.C'].tier='Z'
 const bad=await audit({tiers:broken})

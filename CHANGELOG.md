@@ -5,11 +5,11 @@ A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnapló
 ## 10.3 – Markdown-fejezetek és három mintafejezet (2026-12-14)
 
 - **Új:** `content/scales/<kérdőív>/<skála>.md` frontmatterrel; `tools/build-index.mjs` ellenőrzi és generálja a `src/generated/` modulokat (`--check` a CI-ban).
-- **Új:** `content/sources.json` az egyetlen forrásjegyzék (40 bejegyzés, évvel); `glossary8.mjs` ebből olvas.
+- **Új:** `content/sources.json` az egyetlen forrásjegyzék (43 bejegyzés, évvel); `glossary8.mjs` ebből olvas.
 - **Új:** `src/features/chapter.mjs` (mindent escape-el), `src/core/text.mjs`; a fejezetnézet három szintet, tartalomjegyzéket és az `#md10` tárolót használja.
-- **Tartalom:** az Érzelmi depriváció, Elhagyatottság / instabilitás, Bizalmatlanság / abúzus és Fogyatékosság / szégyen fejezet írva, A-szint, 15/15 szakasz, 3–3 fiktív eset, 4–4 gyakorlat. Az audit szerint: lásd `AUDIT-CONTENT.md`. Lektorálás nem történt.
+- **Tartalom:** az Érzelmi depriváció, Elhagyatottság / instabilitás, Bizalmatlanság / abúzus, Fogyatékosság / szégyen és Társas izoláció fejezet írva, A-szint, 15/15 szakasz, 3–3 fiktív eset, 4–4 gyakorlat. Az audit szerint: lásd `AUDIT-CONTENT.md`. Lektorálás nem történt.
 - **Változás:** a három skála korábbi, JS-ben írt hosszú esszéje helyett az új Markdown-fejezet jelenik meg; a régi útvonalak (`#read/…`, `/deep`, `/quick`) működnek.
-- **Tesztek:** `tests/browser-chapter-test.mjs`, `tests/browser-bundle-test.mjs`; a böngészős teszt a régi felépítést az `ysq/si` fejezeten ellenőrzi.
+- **Tesztek:** `tests/browser-chapter-test.mjs`, `tests/browser-bundle-test.mjs`; a böngészős teszt a régi felépítést az `ysq/su` fejezeten ellenőrzi.
 - **Technika:** a bundle egy hatókörbe kerül, ezért a modulok azonosítói egyediek (`escCr`, `escMd` stb.).
 
 ## 10.2.1 – Alapozás (2026-12-14)

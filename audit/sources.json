@@ -1,8 +1,8 @@
 {
  "generatedOn": "2026-12-14",
  "networkRan": true,
- "total": 40,
- "verified": 40,
+ "total": 43,
+ "verified": 43,
  "mismatched": 0,
  "notRun": 0,
  "sources": {
@@ -666,6 +666,60 @@
     "firstAuthor": "Kirby JN",
     "year": "2017",
     "journal": "Behav Ther"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2017)."
+  },
+  "hawkley2010": {
+   "label": "Hawkley és Cacioppo · Loneliness matters: a theoretical and empirical review of consequences and mechanisms",
+   "type": "Elméleti és empirikus áttekintés",
+   "ref": "20652462",
+   "kind": "pubmed",
+   "storedYear": 2010,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Loneliness matters: a theoretical and empirical review of consequences and mechanisms.",
+    "firstAuthor": "Hawkley LC",
+    "year": "2010",
+    "journal": "Ann Behav Med"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2010)."
+  },
+  "masi2011": {
+   "label": "Masi és mtsai · A meta-analysis of interventions to reduce loneliness",
+   "type": "Metaanalízis",
+   "ref": "20716644",
+   "kind": "pubmed",
+   "storedYear": 2011,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "A meta-analysis of interventions to reduce loneliness.",
+    "firstAuthor": "Masi CM",
+    "year": "2011",
+    "journal": "Pers Soc Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2011)."
+  },
+  "leighhunt2017": {
+   "label": "Leigh-Hunt és mtsai · An overview of systematic reviews on the public health consequences of social isolation and loneliness",
+   "type": "Szisztematikus áttekintés",
+   "ref": "28915435",
+   "kind": "pubmed",
+   "storedYear": 2017,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "An overview of systematic reviews on the public health consequences of social isolation and loneliness.",
+    "firstAuthor": "Leigh-Hunt N",
+    "year": "2017",
+    "journal": "Public Health"
    },
    "authorMatch": true,
    "yearMatch": true,
