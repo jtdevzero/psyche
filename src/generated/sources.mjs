@@ -365,5 +365,83 @@ export const sources8={
   "Szisztematikus áttekintés és metaanalízis",
   "39279628",
   2024
+ ],
+ "deridder2012": [
+  "de Ridder és mtsai · Taking stock of self-control: a meta-analysis of how trait self-control relates to a wide range of behaviors",
+  "Metaanalízis",
+  "21878607",
+  2012
+ ],
+ "hagger2010": [
+  "Hagger és mtsai · Ego depletion and the strength model of self-control: a meta-analysis",
+  "Metaanalízis",
+  "20565167",
+  2010
+ ],
+ "hagger2016": [
+  "Hagger és mtsai · A Multilab Preregistered Replication of the Ego-Depletion Effect",
+  "Előre regisztrált ismétlés",
+  "27474142",
+  2016
+ ],
+ "li2019": [
+  "Li és mtsai · Parenting and Self-Control Across Early to Late Adolescence: A Three-Level Meta-Analysis",
+  "Metaanalízis",
+  "31491364",
+  2019
+ ],
+ "low2020": [
+  "Löw és mtsai · Self-criticism and psychotherapy outcome: A systematic review and meta-analysis",
+  "Szisztematikus áttekintés és metaanalízis",
+  "31864153",
+  2020
+ ],
+ "wakelin2022": [
+  "Wakelin és mtsai · Effectiveness of self-compassion-related interventions for reducing self-criticism: A systematic review and meta-analysis",
+  "Szisztematikus áttekintés és metaanalízis",
+  "33749936",
+  2022
+ ],
+ "bruysters2023": [
+  "Bruysters és mtsai · Overprotective parenting experiences and early maladaptive schemas in adolescence and adulthood: A systematic review and meta-analysis",
+  "Szisztematikus áttekintés és metaanalízis",
+  "35927065",
+  2023
+ ],
+ "tariq2021": [
+  "Tariq és mtsai · A meta-analysis of the relationship between early maladaptive schemas and depression in adolescence and young adulthood",
+  "Szisztematikus áttekintés és metaanalízis",
+  "34109934",
+  2021
+ ],
+ "ryan2026": [
+  "Ryan és mtsai · Intrusive parenting and adolescent internalizing and externalizing symptoms: Three-level meta-analytic reviews considering parenting concepts and methodology",
+  "Szisztematikus áttekintés és metaanalízis",
+  "41511635",
+  2026
+ ],
+ "zeng2026": [
+  "Zeng és mtsai · The association between parental psychological control and social anxiety among children and adolescents: A three-level meta-analysis",
+  "Szisztematikus áttekintés és metaanalízis",
+  "42538526",
+  2026
+ ],
+ "gerber2018": [
+  "Gerber és mtsai · A social comparison theory meta-analysis 60+ years on",
+  "Metaanalízis",
+  "29144145",
+  2018
+ ],
+ "mccarthy2020": [
+  "McCarthy és mtsai · Exploring the association of social comparison with depression and anxiety: A systematic review and meta-analysis",
+  "Szisztematikus áttekintés és metaanalízis",
+  "32222022",
+  2020
+ ],
+ "kovacs2020": [
+  "Kovács és mtsai · Rumination in major depressive and bipolar disorder - a meta-analysis",
+  "Metaanalízis",
+  "32777651",
+  2020
  ]
 }

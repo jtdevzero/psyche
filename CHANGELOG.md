@@ -2,6 +2,12 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.9 – Öt új YSQ-fejezet (2026-12-14)
+
+- **Tartalom:** `ysq.is`, `ysq.pu`, `ysq.sb`, `ysq.as`, `ysq.np` fejezetek, A-szint, 15/15 szakasz, 3 fiktív eset, 4 gyakorlat. Szószám és közös szöveg: `AUDIT-CONTENT.md`. Lektorálás nem történt. (Az `ysq.et` és `ysq.ss` fejezethez nem találtam ellenőrzött forrást, ezek bevezető szinten maradnak.)
+- **Források:** új, PubMed-ellenőrzött bejegyzések (deRidder 2012, Hagger 2010 és 2016, Li 2019, Löw 2020, Wakelin 2022, Bruysters 2023, Tariq 2021, Ryan 2026, Zeng 2026, Gerber 2018, McCarthy 2020, Kovács 2020); a `verify-sources` 74/74-et ellenőrzött.
+- **Tesztek:** a régi szerkezetű fejezetet ellenőrző tesztek a `ysq.et` skálára kerültek át.
+
 ## 10.8 – YSQ kiegészítő mutató (2026-12-14)
 
 - **Új:** a YSQ eredményénél az átlag mellett skálánként az 5–6-os válaszok száma és aránya (kiegészítő mutató, nem határérték, nem diagnózis). A kitöltéskor számolódik, és az eredménysor opcionális `ext.high` mezőjében mentődik; a terapeutamódban is tárolódik.
