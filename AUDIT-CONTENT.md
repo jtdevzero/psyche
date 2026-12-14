@@ -31,7 +31,7 @@
 
 ## Források
 
-Forrásjegyzék: 24 forrás, ebből ellenőrzött: 0. A forrásellenőrzés **nem futott le** (nincs hálózat), ezért egyik forrás sem számít ellenőrzöttnek.
+Forrásjegyzék: 24 forrás, ebből ellenőrzött: 23. A forrásellenőrzés lefutott.
 
 ## Skálák
 

@@ -14,7 +14,7 @@ Az ütemterv forrása a `docs/MASTER-PROMPT.md` 8. pontja. Egy kiadás akkor ké
 | Közös szöveg aránya az egész oldalon | **79,9%** (cél 11.0-ra: < 15%) | `audit/content.json` |
 | Mintafejezetek hosszú esszéje (`words.essay`) | ed 1369 · ab 1756 · ma 1712 szó (cél: A-szint 3000+ a „Mélyebben” nézeten) | `audit/content.json` |
 | Skálabevezetők (`essays10`) átlaga | 22,7 szó (15–53) | mérve a szkriptből |
-| Forrás ellenőrzése | **0 / 24 ellenőrzött** (a feloldás nem futott le, a hálózat tiltott) | `audit/sources.json` |
+| Forrás ellenőrzése | **23 / 24 ellenőrzött** (PubMed-azonosítók szerző és cím szerint, webes források címe szerint; 1 kézi ellenőrzést kér: a PMC reCAPTCHA-oldalt adott). A tárolt adat évet nem tartalmaz, ezért az év egyeztetése még nem történt meg | `audit/sources.json` |
 | Lektorált fejezet | 0 | `content/tiers.json` |
 
 A prompt 2. pontjának adatai a tesztszámokban egyeznek a mérésekkel. Eltérés: a forrásjegyzék 24 bejegyzést tartalmaz. A mintafejezetek szószáma a prompt szerinti 1426/1803/1768 helyett 1369/1756/1712 (fejléceket és címkéket nem számolom).
@@ -27,7 +27,7 @@ Elkészült és tesztelt: AGENTS.md/CLAUDE.md/MASTER-PROMPT, tartalmi audit és 
 
 **Nem készült el, vagy nem ellenőrzött, és miért**
 
-- **Forrásellenőrzés valós feloldással:** a munkamenet hálózata nem engedi a PubMed-, NCBI- és Crossref-hosztokat. A szkript logikáját kamu-lekéréssel teszteltem, a 24 valós forrást nem oldottam fel. A CI-ban (hálózattal) lefut, de egyelőre tájékoztató jellegű (`continue-on-error`), mert a webes források tilthatják a botokat; a kapu a „kész” fejezetekre a `content-audit`-ban él.
+- **Források teljes ellenőrzése:** 23/24 forrás feloldódott és egyezik, a `traits` (PMC) botvédelem miatt kézi ellenőrzést kér. A webes források esetén csak az oldalcím egyezését vizsgáltam, a tartalom egyezését nem. Az év egyeztetéséhez a forrásjegyzéknek (10.3, `content/sources.json`) évet kell tárolnia.
 - **Krízisblokk számai:** a 116-123 és a 112 hivatalos forrásból való ellenőrzése nem történt meg (a hivatalos oldalak nem érhetők el). **Kiadás előtt kötelező.**
 - **DES-II krízisküszöb:** a prompt nem ad értéket, ellenőrzött publikált határérték nélkül nem vezettem be. A DES-II (disszociáció) eredményhez ezért még nincs támogatási blokk. Teendő: forrásból ellenőrzött küszöb, vagy tételalapú jelzés.
 - **Valós mobil/Lighthouse/axe ellenőrzés:** nem futott (a 11. pont szerinti 8 méretű képernyőellenőrzés a 11.6-os kiadás tétele).

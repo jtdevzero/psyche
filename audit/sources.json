@@ -1,10 +1,10 @@
 {
  "generatedOn": "2026-12-14",
- "networkRan": false,
+ "networkRan": true,
  "total": 24,
- "verified": 0,
+ "verified": 23,
  "mismatched": 0,
- "notRun": 24,
+ "notRun": 0,
  "sources": {
   "origins81": {
    "label": "Pilkington és mtsai · Adverse childhood experiences and early maladaptive schemas in adulthood",
@@ -12,8 +12,16 @@
    "ref": "33270299",
    "kind": "pubmed",
    "storedYear": null,
-   "status": "nem futott",
-   "detail": "Hálózati hiba: ENOTFOUND"
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Adverse childhood experiences and early maladaptive schemas in adulthood: A systematic review and meta-analysis.",
+    "firstAuthor": "Pilkington PD",
+    "year": "2021",
+    "journal": "Clin Psychol Psychother"
+   },
+   "authorMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik. Az évet a tárolt adat nem tartalmazza, a feloldott év: 2021."
   },
   "schema": {
    "label": "Schema Therapy Institute · 18 Early Schemas Defined",
@@ -21,8 +29,12 @@
    "ref": "https://www.schematherapy.com/id73.htm",
    "kind": "url",
    "storedYear": null,
-   "status": "nem futott",
-   "detail": "Hálózati hiba: ENOTFOUND"
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "18 Early Schemas Defined"
+   },
+   "titleOverlap": 1,
+   "detail": "Az oldal elérhető, a cím egyezik. Webes forrás: tartalmi egyezését szerkesztő nézze át."
   },
   "mode": {
    "label": "Schema Therapy Institute · Schema Mode Listing",
@@ -30,8 +42,12 @@
    "ref": "https://www.schematherapy.com/id72.htm",
    "kind": "url",
    "storedYear": null,
-   "status": "nem futott",
-   "detail": "Hálózati hiba: ENOTFOUND"
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Schema Mode Listing"
+   },
+   "titleOverlap": 1,
+   "detail": "Az oldal elérhető, a cím egyezik. Webes forrás: tartalmi egyezését szerkesztő nézze át."
   },
   "smi": {
    "label": "Lobbestael és mtsai · Short Schema Mode Inventory",
@@ -39,8 +55,16 @@
    "ref": "20487590",
    "kind": "pubmed",
    "storedYear": null,
-   "status": "nem futott",
-   "detail": "Hálózati hiba: ENOTFOUND"
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Reliability and validity of the short Schema Mode Inventory (SMI).",
+    "firstAuthor": "Lobbestael J",
+    "year": "2010",
+    "journal": "Behav Cogn Psychother"
+   },
+   "authorMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik. Az évet a tárolt adat nem tartalmazza, a feloldott év: 2010."
   },
   "attach": {
    "label": "Simpson és Rholes · Adult Attachment, Stress, and Romantic Relationships",
@@ -48,8 +72,12 @@
    "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4845754/",
    "kind": "url",
    "storedYear": null,
-   "status": "nem futott",
-   "detail": "Hálózati hiba: ENOTFOUND"
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Adult Attachment, Stress, and Romantic Relationships - PMC"
+   },
+   "titleOverlap": 1,
+   "detail": "Az oldal elérhető, a cím egyezik. Webes forrás: tartalmi egyezését szerkesztő nézze át."
   },
   "mind": {
    "label": "Making visible the clinical practice of mentalization-based therapy",
@@ -57,8 +85,12 @@
    "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13022091/",
    "kind": "url",
    "storedYear": null,
-   "status": "nem futott",
-   "detail": "Hálózati hiba: ENOTFOUND"
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Making visible the clinical practice of mentalization-based therapy as illustrated by the therapy session material - PMC"
+   },
+   "titleOverlap": 1,
+   "detail": "Az oldal elérhető, a cím egyezik. Webes forrás: tartalmi egyezését szerkesztő nézze át."
   },
   "cbt": {
    "label": "NHS · Thought record",
@@ -66,8 +98,12 @@
    "ref": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/thought-record/",
    "kind": "url",
    "storedYear": null,
-   "status": "nem futott",
-   "detail": "Hálózati hiba: ENOTFOUND"
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Thought record CBT exercise - Every Mind Matters - NHS"
+   },
+   "titleOverlap": 1,
+   "detail": "Az oldal elérhető, a cím egyezik. Webes forrás: tartalmi egyezését szerkesztő nézze át."
   },
   "act": {
    "label": "Psychological flexibility in acceptance and commitment therapy",
@@ -75,8 +111,16 @@
    "ref": "38615492",
    "kind": "pubmed",
    "storedYear": null,
-   "status": "nem futott",
-   "detail": "Hálózati hiba: ENOTFOUND"
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Examining domains of psychological flexibility and inflexibility as treatment mechanisms in acceptance and commitment therapy: A comprehensive systematic and meta-analytic review.",
+    "firstAuthor": "Macri JA",
+    "year": "2024",
+    "journal": "Clin Psychol Rev"
+   },
+   "authorMatch": null,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik. Az évet a tárolt adat nem tartalmazza, a feloldott év: 2024."
   },
   "stress": {
    "label": "WHO · Doing What Matters in Times of Stress",
@@ -84,8 +128,12 @@
    "ref": "https://tdr.who.int/home/our-work/global-engagement/9789240003927",
    "kind": "url",
    "storedYear": null,
-   "status": "nem futott",
-   "detail": "Hálózati hiba: ENOTFOUND"
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Doing What Matters in Times of Stress"
+   },
+   "titleOverlap": 1,
+   "detail": "Az oldal elérhető, a cím egyezik. Webes forrás: tartalmi egyezését szerkesztő nézze át."
   },
   "emotion": {
    "label": "Gross · Emotion regulation",
@@ -93,8 +141,16 @@
    "ref": "12212647",
    "kind": "pubmed",
    "storedYear": null,
-   "status": "nem futott",
-   "detail": "Hálózati hiba: ENOTFOUND"
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Emotion regulation: affective, cognitive, and social consequences.",
+    "firstAuthor": "Gross JJ",
+    "year": "2002",
+    "journal": "Psychophysiology"
+   },
+   "authorMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik. Az évet a tárolt adat nem tartalmazza, a feloldott év: 2002."
   },
   "regulation": {
    "label": "Aldao és mtsai · Emotion-regulation strategies",
@@ -102,8 +158,16 @@
    "ref": "20015584",
    "kind": "pubmed",
    "storedYear": null,
-   "status": "nem futott",
-   "detail": "Hálózati hiba: ENOTFOUND"
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Emotion-regulation strategies across psychopathology: A meta-analytic review.",
+    "firstAuthor": "Aldao A",
+    "year": "2010",
+    "journal": "Clin Psychol Rev"
+   },
+   "authorMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik. Az évet a tárolt adat nem tartalmazza, a feloldott év: 2010."
   },
   "needs": {
    "label": "Interpersonal supports for basic psychological needs",
@@ -111,8 +175,16 @@
    "ref": "38635183",
    "kind": "pubmed",
    "storedYear": null,
-   "status": "nem futott",
-   "detail": "Hálózati hiba: ENOTFOUND"
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Interpersonal supports for basic psychological needs and their relations with motivation, well-being, and performance: A meta-analysis.",
+    "firstAuthor": "Slemp GR",
+    "year": "2024",
+    "journal": "J Pers Soc Psychol"
+   },
+   "authorMatch": null,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik. Az évet a tárolt adat nem tartalmazza, a feloldott év: 2024."
   },
   "body": {
    "label": "Mehling és mtsai · MAIA-2",
@@ -120,8 +192,16 @@
    "ref": "30513087",
    "kind": "pubmed",
    "storedYear": null,
-   "status": "nem futott",
-   "detail": "Hálózati hiba: ENOTFOUND"
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Multidimensional Assessment of Interoceptive Awareness, Version 2 (MAIA-2).",
+    "firstAuthor": "Mehling WE",
+    "year": "2018",
+    "journal": "PLoS One"
+   },
+   "authorMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik. Az évet a tárolt adat nem tartalmazza, a feloldott év: 2018."
   },
   "traits": {
    "label": "Trajectories of Big Five Personality Traits",
@@ -129,8 +209,12 @@
    "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7869960/",
    "kind": "url",
    "storedYear": null,
-   "status": "nem futott",
-   "detail": "Hálózati hiba: ENOTFOUND"
+   "status": "elérhető, kézi ellenőrzés kell",
+   "resolved": {
+    "title": "Checking your browser - reCAPTCHA"
+   },
+   "titleOverlap": 0,
+   "detail": "Az oldal elérhető, de a címe eltér: kézi ellenőrzés kell."
   },
   "sexuality": {
    "label": "WHO · Sexual health",
@@ -138,8 +222,12 @@
    "ref": "https://www.who.int/en/health-topics/sexual-health",
    "kind": "url",
    "storedYear": null,
-   "status": "nem futott",
-   "detail": "Hálózati hiba: ENOTFOUND"
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Sexual health"
+   },
+   "titleOverlap": 1,
+   "detail": "Az oldal elérhető, a cím egyezik. Webes forrás: tartalmi egyezését szerkesztő nézze át."
   },
   "sleep": {
    "label": "NHLBI · How Sleep Affects Your Health",
@@ -147,8 +235,12 @@
    "ref": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
    "kind": "url",
    "storedYear": null,
-   "status": "nem futott",
-   "detail": "Hálózati hiba: ENOTFOUND"
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Sleep Deprivation and Deficiency - How Sleep Affects Your Health | NHLBI, NIH"
+   },
+   "titleOverlap": 1,
+   "detail": "Az oldal elérhető, a cím egyezik. Webes forrás: tartalmi egyezését szerkesztő nézze át."
   },
   "work": {
    "label": "WHO · Burn-out an occupational phenomenon",
@@ -156,8 +248,12 @@
    "ref": "https://www.who.int/standards/classifications/frequently-asked-questions/burn-out-an-occupational-phenomenon",
    "kind": "url",
    "storedYear": null,
-   "status": "nem futott",
-   "detail": "Hálózati hiba: ENOTFOUND"
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Burn-out an occupational phenomenon"
+   },
+   "titleOverlap": 1,
+   "detail": "Az oldal elérhető, a cím egyezik. Webes forrás: tartalmi egyezését szerkesztő nézze át."
   },
   "social": {
    "label": "WHO · Social connection",
@@ -165,8 +261,12 @@
    "ref": "https://www.who.int/news-room/questions-and-answers/item/social-connection",
    "kind": "url",
    "storedYear": null,
-   "status": "nem futott",
-   "detail": "Hálózati hiba: ENOTFOUND"
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Social connection"
+   },
+   "titleOverlap": 1,
+   "detail": "Az oldal elérhető, a cím egyezik. Webes forrás: tartalmi egyezését szerkesztő nézze át."
   },
   "compassion": {
    "label": "Neff · Self-Compassion",
@@ -174,8 +274,16 @@
    "ref": "35961039",
    "kind": "pubmed",
    "storedYear": null,
-   "status": "nem futott",
-   "detail": "Hálózati hiba: ENOTFOUND"
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Self-Compassion: Theory, Method, Research, and Intervention.",
+    "firstAuthor": "Neff KD",
+    "year": "2023",
+    "journal": "Annu Rev Psychol"
+   },
+   "authorMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik. Az évet a tárolt adat nem tartalmazza, a feloldott év: 2023."
   },
   "positive": {
    "label": "Interventions fostering strengths and virtues",
@@ -183,8 +291,16 @@
    "ref": "40825671",
    "kind": "pubmed",
    "storedYear": null,
-   "status": "nem futott",
-   "detail": "Hálózati hiba: ENOTFOUND"
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "A synthesis of RCTs on psychological interventions fostering strengths and virtues: Evidence from 21 systematic reviews.",
+    "firstAuthor": "Cebolla A",
+    "year": "2025",
+    "journal": "Appl Psychol Health Well Being"
+   },
+   "authorMatch": null,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik. Az évet a tárolt adat nem tartalmazza, a feloldott év: 2025."
   },
   "plan": {
    "label": "Psychology of Planning",
@@ -192,8 +308,16 @@
    "ref": "39823206",
    "kind": "pubmed",
    "storedYear": null,
-   "status": "nem futott",
-   "detail": "Hálózati hiba: ENOTFOUND"
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Psychology of Planning.",
+    "firstAuthor": "Gollwitzer PM",
+    "year": "2025",
+    "journal": "Annu Rev Psychol"
+   },
+   "authorMatch": null,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik. Az évet a tárolt adat nem tartalmazza, a feloldott év: 2025."
   },
   "dynamic": {
    "label": "Psychoanalytic Therapy · StatPearls",
@@ -201,8 +325,16 @@
    "ref": "37276295",
    "kind": "pubmed",
    "storedYear": null,
-   "status": "nem futott",
-   "detail": "Hálózati hiba: ENOTFOUND"
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Psychoanalytic Therapy.",
+    "firstAuthor": "Sharma NP",
+    "year": "2023",
+    "journal": ""
+   },
+   "authorMatch": null,
+   "titleOverlap": 0.67,
+   "detail": "Szerző és cím egyezik. Az évet a tárolt adat nem tartalmazza, a feloldott év: 2023."
   },
   "audit": {
    "label": "WHO · AUDIT guidelines for use in primary care",
@@ -210,8 +342,12 @@
    "ref": "https://www.who.int/publications/i/item/WHO-MSD-MSB-01.6a",
    "kind": "url",
    "storedYear": null,
-   "status": "nem futott",
-   "detail": "Hálózati hiba: ENOTFOUND"
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "AUDIT : the Alcohol Use Disorders Identification Test : guidelines for use in primary health care"
+   },
+   "titleOverlap": 1,
+   "detail": "Az oldal elérhető, a cím egyezik. Webes forrás: tartalmi egyezését szerkesztő nézze át."
   },
   "phq": {
    "label": "Levis és mtsai · PHQ-9 screening accuracy",
@@ -219,8 +355,16 @@
    "ref": "30967483",
    "kind": "pubmed",
    "storedYear": null,
-   "status": "nem futott",
-   "detail": "Hálózati hiba: ENOTFOUND"
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Accuracy of Patient Health Questionnaire-9 (PHQ-9) for screening to detect major depression: individual participant data meta-analysis.",
+    "firstAuthor": "Levis B",
+    "year": "2019",
+    "journal": "BMJ"
+   },
+   "authorMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik. Az évet a tárolt adat nem tartalmazza, a feloldott év: 2019."
   }
  }
 }

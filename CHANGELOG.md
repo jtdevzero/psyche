@@ -9,7 +9,7 @@ Tartalmi bővítés nélküli kiadás.
 - **Új:** `AGENTS.md`, `CLAUDE.md` és `docs/MASTER-PROMPT.md` az ügynöki munkához.
 - **Új:** `tools/content-audit.mjs` → `AUDIT-CONTENT.md`, `audit/content.json`: skálánként szószám három olvasási szinten, közös szöveg aránya (5 szavas sorozatok), kötelező szakaszok, esetek, források, lektorálási állapot. A „kész” státuszt kapu védi.
 - **Új:** `content/tiers.json`: 248 skála A/B/C szintbesorolása (javaslat, szerkesztői felülvizsgálatra vár). Generálja: `tools/propose-tiers.mjs`.
-- **Új:** `tools/verify-sources.mjs` → `audit/sources.json`: PubMed-azonosítók és webes források feloldása és összevetése. Hálózat nélkül jelzi, hogy nem futott.
+- **Új:** `tools/verify-sources.mjs` → `audit/sources.json`: PubMed-azonosítók és webes források feloldása és összevetése. Hálózat nélkül jelzi, hogy nem futott. Kezeli a PubMed sebességkorlátját (429), és a Node 22 `fetch`-éhez automatikusan bekapcsolja a proxyt.
 - **Új:** egységes krízisblokk (`src/features/crisis.mjs`): PHQ-9 9. tétel > 0, PHQ-9 ≥ 20, AUDIT ≥ 20 esetén Lelki Elsősegély Telefonszolgálat (116-123), 112 és a szakember felkeresésének javaslata. Mentett és új eredményeken, kérdés közben és piszkozat-előnézetben is megjelenik. Nem kapcsolható ki. Korábban csak a PHQ-9 9. tételére reagált, telefonszám nélkül.
 - **Biztonság:** CSP (`default-src 'self'`, `object-src 'none'`, `base-uri 'none'`, `form-action 'none'`) és `no-referrer` az `index.html`-ben. A `bundle.mjs` az önálló fájlba hash-alapú CSP-t ír.
 - **Tesztek:** `tests/crisis-test.mjs`, `tests/backup-large-test.mjs` (600 jegyzet, 1180 mérés, sima és titkosított körút), `tests/browser-security-test.mjs` (CSP él, XSS-próba, krízisblokk), `tests/content-audit-test.mjs`, `tests/verify-sources-test.mjs`.

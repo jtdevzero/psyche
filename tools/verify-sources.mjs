@@ -16,12 +16,21 @@ export function parseStored(entry){
  const [head,...rest]=label.split(' · ')
  // szerzőnek csak a „Vezetéknév” vagy „Vezetéknév és mtsai / és Másik” alak számít; a szervezet vagy téma nem
  const hasAuthor=rest.length>0&&/^\p{Lu}[\p{L}'-]+(\s+és\s+(mtsai|\p{Lu}[\p{L}'-]+))?$/u.test(head)
- return {label,type,ref,author:hasAuthor?head:null,title:rest.length?rest.join(' · '):label,
+ return {label,type,ref,author:hasAuthor?head:null,title:hasAuthor?rest.join(' · '):label,
   kind:/^\d+$/.test(ref)?'pubmed':/doi\.org\/(10\.\S+)/i.test(ref)?'doi':'url',
   doi:(/doi\.org\/(10\.\S+)/i.exec(ref)||[])[1]||null}
 }
 const surname=a=>fold(a).replace(/\s+(es|and)\s+mtsai.*$/,'').replace(/\s+et al.*$/,'').trim().split(/\s+/).at(-1)||''
-async function getJson(fetchFn,url){const r=await fetchFn(url,{headers:{accept:'application/json'}});if(!r.ok)return {status:r.status};return {status:r.status,json:await r.json()}}
+const sleep=ms=>new Promise(r=>setTimeout(r,ms))
+// 429 (sebességkorlát) és 5xx esetén újrapróbál; ha így sem sikerül, hálózati hibának számít, nem „nem található”-nak
+async function getJson(fetchFn,url,wait=sleep){
+ for(let n=0;n<4;n++){
+  const r=await fetchFn(url,{headers:{accept:'application/json'}})
+  if(r.status===429||r.status>=500){if(n===3)throw new Error('HTTP '+r.status);await wait(1000*(n+1));continue}
+  if(!r.ok)return {status:r.status}
+  return {status:r.status,json:await r.json()}
+ }
+}
 export async function verifyOne(key,entry,fetchFn){
  const s=parseStored(entry)
  const base={label:s.label,type:s.type,ref:s.ref,kind:s.kind,storedYear:null}
@@ -46,6 +55,7 @@ export async function verifyOne(key,entry,fetchFn){
    return {...base,status:ok?'ellenőrzött':'eltér',resolved:{title,firstAuthor:first,year},authorMatch:authorOk,titleOverlap:Math.round(score*100)/100,detail:ok?'Szerző és cím egyezik.':'A feloldott rekord eltér.'}
   }
   const r=await fetchFn(s.ref,{redirect:'follow'})
+  if(r.status===429||r.status>=500||r.status===403)throw new Error('HTTP '+r.status+' (a webhely nem engedi az automatikus lekérést)')
   if(!r.ok)return {...base,status:'nem található',detail:'HTTP '+r.status}
   const html=(await r.text()).slice(0,200000),t=(/<title[^>]*>([\s\S]*?)<\/title>/i.exec(html)||[])[1]||''
   const score=overlap(s.title.split(' · ').at(-1),t)
@@ -53,17 +63,23 @@ export async function verifyOne(key,entry,fetchFn){
    detail:score>=.5?'Az oldal elérhető, a cím egyezik. Webes forrás: tartalmi egyezését szerkesztő nézze át.':'Az oldal elérhető, de a címe eltér: kézi ellenőrzés kell.'}
  }catch(e){return {...base,status:'nem futott',detail:'Hálózati hiba: '+(e?.cause?.code||e?.message||e)}}
 }
-export async function verifyAll(sources,fetchFn=globalThis.fetch){
+export async function verifyAll(sources,fetchFn=globalThis.fetch,pause=0){
  const out={}
- for(const [k,v] of Object.entries(sources))out[k]=await verifyOne(k,v,fetchFn)
+ for(const [k,v] of Object.entries(sources)){out[k]=await verifyOne(k,v,fetchFn);if(pause)await sleep(pause)}
  const vals=Object.values(out)
  const networkRan=vals.some(v=>v.status!=='nem futott')
  return {generatedOn:new Date().toISOString().slice(0,10),networkRan,total:vals.length,verified:vals.filter(v=>v.status==='ellenőrzött').length,
   mismatched:vals.filter(v=>v.status==='eltér'||v.status==='nem található').length,notRun:vals.filter(v=>v.status==='nem futott').length,sources:out}
 }
 async function main(){
+ // A Node 22 fetch-e csak NODE_USE_ENV_PROXY=1-gyel használja a HTTPS_PROXY változót: ha van proxy, újraindítjuk magunkat vele.
+ if((process.env.HTTPS_PROXY||process.env.https_proxy)&&!process.env.NODE_USE_ENV_PROXY){
+  const {spawnSync}=await import('node:child_process')
+  const r=spawnSync(process.execPath,['--disable-warning=UNDICI-EHPA',...process.argv.slice(1)],{stdio:'inherit',env:{...process.env,NODE_USE_ENV_PROXY:'1'}})
+  process.exit(r.status??1)
+ }
  const {sources8}=await import(pathToFileURL(join(root,'glossary8.mjs')).href)
- const res=await verifyAll(sources8)
+ const res=await verifyAll(sources8,globalThis.fetch,400)
  mkdirSync(join(root,'audit'),{recursive:true})
  writeFileSync(join(root,'audit/sources.json'),JSON.stringify(res,null,1)+'\n')
  if(!res.networkRan)console.log(`Forrásellenőrzés: NEM FUTOTT LE (nincs hálózat). ${res.total} forrás, 0 ellenőrzött. Az eredmény: audit/sources.json`)
