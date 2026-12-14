@@ -60,6 +60,16 @@ export function readProfile(file){
    requireValid(Array.isArray(x.detail)&&x.detail.length===23&&x.detail.every((n,i)=>i<12?Number.isFinite(n)&&n>=0&&n<=100:typeof n==='boolean'))
    row.detail=x.detail.slice()
   }
+  if(x.ext!=null){
+   // YSQ kiegészítő mutató: skálánként az 5–6-os válaszok száma és a tételek száma (nem határérték)
+   requireValid(x.id==='ysq'&&record(x.ext)&&record(x.ext.high))
+   const high={}
+   for(const [k,v] of Object.entries(x.ext.high)){
+    requireValid(/^[a-z]{2}$/.test(k)&&Array.isArray(v)&&v.length===2&&Number.isInteger(v[0])&&Number.isInteger(v[1])&&v[0]>=0&&v[0]<=v[1]&&v[1]<=50)
+    high[k]=[v[0],v[1]]
+   }
+   row.ext={high}
+  }
   if(x.id==='imago'&&x.x!=null){
    requireValid(record(x.x))
    row.x={}

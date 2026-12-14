@@ -2,6 +2,13 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.8 – YSQ kiegészítő mutató (2026-12-14)
+
+- **Új:** a YSQ eredményénél az átlag mellett skálánként az 5–6-os válaszok száma és aránya (kiegészítő mutató, nem határérték, nem diagnózis). A kitöltéskor számolódik, és az eredménysor opcionális `ext.high` mezőjében mentődik; a terapeutamódban is tárolódik.
+- **Mentésformátum:** csak bővült (opcionális mező, csak `ysq` sorban, ellenőrzött érték: skálakód, két egész, 0 ≤ db ≤ tételszám ≤ 50). A régi mentések változatlanul betöltődnek és nem kapnak új mezőt; a korábbi kiadások az ismeretlen mezőt eldobják.
+- **Pontozás:** az átlag és a sávhatárok nem változtak (regressziós teszt a régi képlettel), ezért a pontozási verzió nem nő.
+- **Tesztek:** `tests/ysq-extra-test.mjs` (szélső esetek, régi és új mentés, titkosított körút, összefésülés, érvénytelen adat), `tests/browser-ysq-extra-test.mjs`.
+
 ## 10.7 – Könyörtelen mércék (2026-12-14)
 
 - **Tartalom:** `ysq.us` fejezet, A-szint, 15/15 szakasz, 3 fiktív eset, 4 gyakorlat. Szószám és közös szöveg: `AUDIT-CONTENT.md`. Lektorálás nem történt.

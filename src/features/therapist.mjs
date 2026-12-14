@@ -176,7 +176,7 @@ async function thFill(main,c,testId,{tests,ensureTest,C,crisisKinds,persist,go})
   const r=t.evaluate(answers)
   const total=Array.isArray(r.d?.total)?Number(r.d.total[1]):NaN
   const crisis=crisisKinds(testId,{answers,total})
-  thRecordResult(thS.vault,c.id,testId,{d:r.d,h:r.h,crisis})
+  thRecordResult(thS.vault,c.id,testId,{d:r.d,h:r.h,crisis,ext:r.ext})
   await persist();go('#therapist/c/'+c.id)
  }
 }

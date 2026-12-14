@@ -47,7 +47,7 @@ Elkészült és tesztelt: AGENTS.md/CLAUDE.md/MASTER-PROMPT, tartalmi audit és 
 | 10.6 | Határok-domén és Másokra irányultság (5 séma) | – |
 | 10.7 | Túlzott éberség-domén (4 séma), 19/19 séma A-szinten | – |
 | 10.8 | 13 sémamód, YPI, Egészséges Felnőtt, sémanapló intenzitással; a 2/B táblázat lezárása | – |
-| 10.8.1 | Terapeutamód (10/B) és a YSQ kiegészítő mutató (5–6-os válaszok száma és aránya) | **részben kész (10.6-ban előrehozva)**: külön titkosított tároló, kötelező jelszó, ügyféllista kóddal és álnévvel, ülésnapló, kérdőív az eszközön, trend, zárolás, ügyfélenkénti export/import és végleges törlés, krízisblokk terapeutának. Hátravan: a titkosított kiosztó- és visszaküldő fájl, valódi PDF-készítés (jelenleg a böngésző nyomtatása), a YSQ kiegészítő mutató, lektorálás |
+| 10.8.1 | Terapeutamód (10/B) és a YSQ kiegészítő mutató (5–6-os válaszok száma és aránya) | **részben kész (10.6-ban előrehozva; a YSQ kiegészítő mutató 10.8-ban kész)**: külön titkosított tároló, kötelező jelszó, ügyféllista kóddal és álnévvel, ülésnapló, kérdőív az eszközön, trend, zárolás, ügyfélenkénti export/import és végleges törlés, krízisblokk terapeutának. Hátravan: a titkosított kiosztó- és visszaküldő fájl, valódi PDF-készítés (jelenleg a böngésző nyomtatása), lektorálás |
 | 10.9 | Kötődés és párkapcsolat | – |
 | 11.0 | Sablonszövegek kivezetése (`depth8.mjs` blokkjai), közös szöveg < 15% | – |
 | 11.1–11.5 | B/C-szintű skálák | – |

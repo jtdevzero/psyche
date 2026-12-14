@@ -1,6 +1,6 @@
 import {makeTest,H} from '../engine.mjs'
-function domains(id,scale,sections,names,lo,hi){
- makeTest({id,scale,sections,score:R=>R,sum:R=>({h:'Területenkénti átlag',d:Object.fromEntries(Object.entries(names).map(([k,n])=>[k,[n,R.mean(k),lo,hi]]))})})
+function domains(id,scale,sections,names,lo,hi,extra){
+ makeTest({id,scale,sections,score:R=>R,sum:R=>({h:'Területenkénti átlag',d:Object.fromEntries(Object.entries(names).map(([k,n])=>[k,[n,R.mean(k),lo,hi]])),...(extra?{ext:extra(R)}:{})})})
 }
 
 {
@@ -377,7 +377,7 @@ const SCHEMAS = [
 ];
 
 
-domains('ysq',[{"v":1,"l":"Egyáltalán nem jellemző"},{"v":2,"l":"Többnyire nem jellemző"},{"v":3,"l":"Néha igen, néha nem"},{"v":4,"l":"Valamennyire jellemző"},{"v":5,"l":"Többnyire jellemző"},{"v":6,"l":"Tökéletesen jellemző"}],SCHEMAS.map(d=>({title:d.nev,items:d.items.map(t=>({t,s:d.kod}))})),Object.fromEntries(SCHEMAS.map(d=>[d.kod,d.nev])),1,6)
+domains('ysq',[{"v":1,"l":"Egyáltalán nem jellemző"},{"v":2,"l":"Többnyire nem jellemző"},{"v":3,"l":"Néha igen, néha nem"},{"v":4,"l":"Valamennyire jellemző"},{"v":5,"l":"Többnyire jellemző"},{"v":6,"l":"Tökéletesen jellemző"}],SCHEMAS.map(d=>({title:d.nev,items:d.items.map(t=>({t,s:d.kod}))})),Object.fromEntries(SCHEMAS.map(d=>[d.kod,d.nev])),1,6,R=>({high:Object.fromEntries(SCHEMAS.map(d=>{const v=R.items.filter(i=>i.s===d.kod).map(i=>i.v);return [d.kod,[v.filter(x=>x>=5).length,v.length]]}))}))
 }
 
 {
