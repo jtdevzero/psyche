@@ -21,7 +21,7 @@ async function thPersist(){
 function thStartIdle(){
  thS.idle?.stop()
  thS.idle=thIdleLock(thS.vault.settings.idleMin,()=>thLock('Inaktivitás miatt zárolva.'))
- for(const ev of ['pointerdown','keydown','scroll'])addEventListener(ev,thTouch,{passive:true})
+ if(!thS.bound){thS.bound=true;for(const ev of ['pointerdown','keydown','scroll'])addEventListener(ev,thTouch,{passive:true})}
 }
 function thTouch(){thS.idle?.touch()}
 function thBadge(client){
