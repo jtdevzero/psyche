@@ -1,5 +1,5 @@
 // GENERÁLT FÁJL – ne szerkeszd. Forrás: content/scales/**/*.md. Generálja: node tools/build-index.mjs
-export const chapterVersion="4399ce95f30a"
+export const chapterVersion="521bab047d68"
 export const chapters={
  "ysq.ab": {
   "id": "ysq.ab",
@@ -107,7 +107,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Az elhagyatottság sémájának többféle útja lehet, és a kérdőív egyiket sem tudja megmutatni."
+      "t": "Az eredetről csak feltételesen beszélhetünk: a skála a mai tapasztalatodat méri."
      },
      {
       "k": "p",
@@ -130,7 +130,7 @@ export const chapters={
       "layer": "kutatás"
      }
     ],
-    "words": 228
+    "words": 226
    },
    {
     "h": "Kielégítetlen szükségletek és belső konfliktus",
@@ -323,7 +323,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "A következő történetek szerkesztett, fiktív helyzetek. Nem diagnózisok, és nem kell hasonlítaniuk az életedre."
+      "t": "Az alábbi három történet kitalált szereplőkről szól. Nem klinikai esetek, és nem is neked szólnak."
      },
      {
       "k": "h3",
@@ -443,7 +443,7 @@ export const chapters={
       "t": "Az elhagyatottság három különböző arcot mutatott: a kapaszkodást, a megelőző kilépést és a beletörődést. Márknál a feszültség kifelé irányult, Kingánál a kapcsolattól elfelé, Zsófinál befelé, a saját igény elnyomása felé. Mindhárom megküzdés védeni akar valamit, és mindhárom ára az, hogy a másik nem tudhatja meg, mire van szükséged. A változás első lépése egyiküknél sem a séma legyőzése volt. Egyetlen kimondott mondat volt, amelyre a másik válaszolhatott."
      }
     ],
-    "words": 663
+    "words": 664
    },
    {
     "h": "Kommunikációs példák",
@@ -451,7 +451,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Ezek nem kötelező szövegek. Azt mutatják, hogyan lehet kimondani a bizonytalanságot anélkül, hogy követelés vagy védekezés lenne belőle."
+      "t": "Mondatminták, nem szabályok: arra valók, hogy lásd, hogyan lehet a félelmet kimondani vádaskodás nélkül."
      },
      {
       "k": "ul",
@@ -464,7 +464,7 @@ export const chapters={
       ]
      }
     ],
-    "words": 115
+    "words": 111
    },
    {
     "h": "Gyakorlatok",
@@ -472,7 +472,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Mindegyik apró lépés. Ha bármelyik túl erős érzést vált ki, hagyd abba, és beszélj bizalmas emberrel vagy szakemberrel."
+      "t": "Minden gyakorlat kicsi, és bármikor megszakítható. Ha a kellemetlenség túl nagy, állj meg, és fordulj valakihez, akiben megbízol."
      },
      {
       "k": "h3",
@@ -563,6 +563,652 @@ export const chapters={
    }
   ]
  },
+ "ysq.di": {
+  "id": "ysq.di",
+  "title": "Funkcionális függőség",
+  "instrument": "ysq",
+  "tier": "A",
+  "status": "mintafejezet",
+  "review": "nincs",
+  "updated": "2026-12-14",
+  "sources": [
+   "schema",
+   "origins81",
+   "bornstein2012",
+   "kidd2022"
+  ],
+  "related": [
+   "ysq.em",
+   "ysq.vh",
+   "ysq.fa",
+   "ysq.ab"
+  ],
+  "sections": [
+   {
+    "h": "Röviden",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Új telefonszolgáltatót kellene választanod. Három ajánlatot is megnéztél, mégsem döntesz: megkérdezed a testvéredet, a kollégádat, aztán a párodat. Mindhárman mást mondanak, és neked jobb lett volna, ha egyikük egyszerűen eldönti. Közben tudod, hogy ez apróság, és ettől még kínosabban érzed magad.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A funkcionális függőség sémája azt a meggyőződést jelenti, hogy a hétköznapi életet egyedül nem tudom elég jól megoldani: döntések, pénzügyek, hivatalos ügyek, problémamegoldás. Ezért folyamatosan támaszra vagy iránymutatásra van szükségem. A séma nem a közelség vágyáról szól, hanem arról a bizalomról, hogy a saját ítéleted elég.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "A szám a bizonytalanságodat jelzi, nem az önállóságodat: sokan, akik mindennap kitűnően helytállnak, mégis kételkednek a saját döntéseikben."
+     },
+     {
+      "k": "p",
+      "t": "A támaszkeresés gyakran észrevétlen marad, mert udvarias kérdésnek tűnik: „te mit csinálnál?”, „szerinted jó lesz így?”. A mintát az árulja el, hogy a válasz után sem lesz nyugodtabb a döntés, hanem a következő bizonytalanság is hasonló kérdést hív.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Melyik területen kérsz a legtöbbször megerősítést, és ott mikor döntöttél utoljára egyedül?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 155
+   },
+   {
+    "h": "Mit mér a skála, és mit nem",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A tételek azt kérdezik, mennyire hiszed, hogy a hétköznapi ügyeket egyedül nem tudod jól intézni, és mennyire érzed szükségét valaki másnak a döntéseknél. Hatfokú válaszokból átlag készül. Az alap Young sématerápiás elmélete; a magyar szöveg helyi fordítás, tételenként még nem vetették össze az angol eredetivel."
+     },
+     {
+      "k": "p",
+      "t": "Fontos, hogy mit nem állít a pontszám. Nem állítja, hogy tehetetlen vagy, hanem a saját megítélésedről szól. Nem azonos a függő személyiségzavarral: az klinikai diagnózis, amelyet szakember állít fel, és a kérdőív erre nem alkalmas. Végül nem mond ítéletet a támaszkodásról általában: a kölcsönös függés, a segítségkérés és a közös döntés az emberi kapcsolatok természetes része. A séma ott kezdődik, ahol a támaszkodás nem választás, hanem kényszer, és az önbizalom hiányából fakad."
+     }
+    ],
+    "words": 117
+   },
+   {
+    "h": "Hogyan működik",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A séma olyan belső hangot ad, amely minden új helyzetben azt kérdezi: „Tudom ezt egyedül?” A válasz előre megvan, ezért a döntés kimarad, és a segítségkérés automatikussá válik."
+     },
+     {
+      "k": "p",
+      "t": "A lakásbiztosításod lejár. Kinyomtatod az ajánlatokat, aztán a fiókba teszed őket. Két hét múlva felhívod az édesapádat, aki azt mondja, hogy ő majd elintézi. Megkönnyebbülsz, aztán szégyenkezel is. Az apád fáradt hangján azt hallod, hogy teher vagy, és ezért legközelebb még kevésbé mersz kérdezni, de nem is döntesz.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Felnőttek körében, 57 vizsgálat áttekintése alapján a hangulati és szorongásos zavarral élők több túlvédést és kevesebb törődést említettek gyerekkoruk szülői kapcsolatairól, mint akiknek nincs ilyen diagnózisuk. Az összes vizsgálat esetkontrollos és visszaemlékezésre épül.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Ez azt sugallhatja, hogy a túlzott védelem és a függőségérzet összefügghet, de az irány nem ismert: lehet, hogy a túlvédés csökkenti az önálló tapasztalatszerzést, és az is, hogy a már szorongó gyerekhez a szülők védelmezőbben viszonyultak.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Két ponton lehet közbeavatkozni: a döntésnél, ha egyedül vállalsz egy kisebb lépést, és a segítségkérésnél, ha megkülönbözteted a valódi igényt a megszokott reflextől."
+     },
+     {
+      "k": "p",
+      "t": "A séma a hétköznapokban többnyire három lépésben jelenik meg. Először egy feladat vagy döntés előtt gyors bizonytalanság érkezik: „elrontom, nem látom át az összes következményt”. Másodszor a bizonytalanság elviselhetetlennek hat, ezért kapaszkodót keresel: kérdezel, keresel, vársz valakire, vagy az egész ügyet átadod. Harmadszor a könnyebbség átmeneti, és a tapasztalat, amit az agyad levon belőle, nem az, hogy „megoldható volt”, hanem az, hogy „jó, hogy volt, aki segített”.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Ezért a séma nem a nehézség mértékével arányos. Ugyanaz a bizonytalanság megjelenhet egy bankszámla-nyitás, egy bútorvásárlás vagy egy munkahelyi döntés előtt. A feladat objektív súlya kevesebbet számít, mint az a belső mondat, hogy „ezt nem bízhatom magamra”.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Egy ember mindig megkérdezi az apját, mielőtt autót szervizeltet, pedig az apja sem szerelő. A kérdés nem információt keres: a döntés felelősségét osztja meg. Ha a szerviz végül drágább lesz a vártnál, legalább nem ő „hibázott egyedül”.",
+      "layer": "példa"
+     }
+    ],
+    "words": 309
+   },
+   {
+    "h": "Honnan alakulhat ki",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az eredet felől a kérdőív nem ad választ. Az itt felsoroltak lehetséges tényezők, nem ítéletek."
+     },
+     {
+      "k": "p",
+      "t": "Az elmélet szerint a séma olyan helyzetekből táplálkozhat, ahol a gyerek helyett a felnőttek döntöttek és cselekedtek, a próbálkozásokat korán megállították, a hibát elkerülendő katasztrófának tekintették, vagy ahol a gyerek meggyőződhetett róla, hogy egyedül nem boldogul. Szerepe lehet krónikus betegségnek, szorongó szülőnek, vagy olyan környezetnek, amelyben a „védelem” volt a szeretet nyelve.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Az utak keveredhetnek. Egy aggódó szülő jó szándékkal is elvehet a gyerektől sok önálló tapasztalatot. Egy félénk vagy lassabban alkalmazkodó gyerek is többször kaphatta a „majd én” választ. Felnőttként egy hosszú betegség, egy szakítás vagy egy domináns partner is megerősítheti a mintát. És az is lehet, hogy a környezet valóban kevés lehetőséget hagy az önállóságra.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "A függőségről szóló egyik áttekintés szerint a magas vonásfüggőség és a függő személyiségzavar a testi betegségek, a partner- és gyerekbántalmazás, az öngyilkosság kockázatának növekedésével, valamint a működési zavarral és a magasabb egészségügyi kiadással járt együtt. Ezek klinikai és vonásszintű adatok, nem a kérdőív skálájáról szólnak, és nem jelentik, hogy a függésérzés önmagában ilyen kimenetet jósolna.",
+      "layer": "kutatás"
+     }
+    ],
+    "words": 177
+   },
+   {
+    "h": "Kielégítetlen szükségletek és belső konfliktus",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az önállóság és a kompetencia igénye áll mögötte: az a tapasztalat, hogy el tudsz intézni valamit, és ha segítséget kérsz, azt szabadon teszed."
+     },
+     {
+      "k": "p",
+      "t": "**Önálló tapasztalat.** A gyerek az önálló lépések során tanulja meg, hogy a világ kezelhető. Ha minden lépésnél beavatkoznak, a kompetenciaérzés nem tud kialakulni."
+     },
+     {
+      "k": "p",
+      "t": "**Biztonságos hibázás.** Az a lehetőség, hogy elronthatsz valamit, és a következmény vállalható."
+     },
+     {
+      "k": "p",
+      "t": "**Egyenrangú támaszkodás.** Az a tudat, hogy segítséget kérhetsz anélkül, hogy kevesebb lennél."
+     },
+     {
+      "k": "p",
+      "t": "A belső konfliktus abból fakad, hogy vágysz az önállóságra, de azt is hiszed, hogy nem vagy rá képes. Ha egyedül döntesz, felelősséget vállalsz egy olyan helyzetben, amelyben nem bízol magadban. Ha másra hagyod, megkönnyebbülsz, de az önbizalmad tovább csökken. A segítséget így egyszerre kéred és utálod.",
+      "layer": "modell"
+     }
+    ],
+    "words": 116
+   },
+   {
+    "h": "Hogyan néz ki a függőség érzése a testben",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A döntéshelyzetekben sokan szorítást éreznek a mellkasukban vagy a gyomrukban, ugyanakkor a megkönnyebbülés is testi: ha valaki átvállalja a dolgot, a vállak leereszkednek. Ez a megkönnyebbülés a séma legnehezebben észrevehető fenntartója, mert jóleső érzés. Érdemes megfigyelni a kettőt egymás mellett: a döntés előtti feszültséget és a delegálás utáni megnyugvást. A következő gyakorlatban erre építünk."
+     },
+     {
+      "k": "p",
+      "t": "A függőség és a bizalom megkülönböztetése is segít. Aki megbízik egy szakemberben, és követi a tanácsát, nem függő: választott támaszra épít. A séma ott kezdődik, ahol a támaszkodás automatikus, nem választás, és a saját ítéleted szinte soha nem számít. Érdemes megkérdezned magadtól, hogy egy adott helyzetben azért kérsz tanácsot, mert hasznos a másik tudása, vagy azért, hogy ne kelljen te dönteni. A válasz nem lesz mindig egyértelmű, de a kérdés maga is gyakorlás."
+     }
+    ],
+    "words": 127
+   },
+   {
+    "h": "Döntéshozatal lépésenként",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A függőség sémája leggyakrabban nem a döntés pillanatában, hanem előtte és utána dolgozik. Érdemes a döntést kisebb szakaszokra bontani, hogy lásd, melyik szakaszban adod át a kormányt."
+     },
+     {
+      "k": "p",
+      "t": "**Az első szakasz a kérdés megfogalmazása.** Sokszor már itt elakad a folyamat: nem tudod, mit akarsz eldönteni, és ezért mindenkitől mást kérdezel. Ha leírod egy mondatban, hogy „azt kell eldöntenem, hogy…”, a kérdés kisebbé és kezelhetőbbé válik."
+     },
+     {
+      "k": "p",
+      "t": "**A második szakasz az információgyűjtés.** Itt a séma gyakran túlzásba visz: egyre több forrást nézel meg, mert az elegendő információ érzete nem jön el. Segít, ha előre megszabod, hány forrást nézel meg, és mikor állsz meg."
+     },
+     {
+      "k": "p",
+      "t": "**A harmadik szakasz a mérlegelés.** Két-három szempontot írj le, amely számodra fontos, nem azt, amit mások fontosnak tartanának. Ha a szempontok mások hangján szólalnak meg, érdemes megállni: „ez az én szempontom, vagy az, amit más mondana?”"
+     },
+     {
+      "k": "p",
+      "t": "**A negyedik szakasz a döntés kimondása.** A döntést mondd ki hangosan vagy írd le, mielőtt bárkinek megmutatnád. Ez a pillanat az, amit a séma a leggyakrabban kihagy: a döntés rögtön véleménykéréssé válik, és a saját álláspont sosem fogalmazódik meg."
+     },
+     {
+      "k": "p",
+      "t": "**Az ötödik szakasz a következmények vállalása.** A „rossz döntés” és a „tanulságos döntés” között sokszor csak az utólagos hozzáállás a különbség. Ha egy döntés nem váltotta be a hozzá fűzött reményt, az még nem bizonyítja, hogy nem tudsz dönteni."
+     }
+    ],
+    "words": 214
+   },
+   {
+    "h": "Tipikus automatikus gondolatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A bizonytalan önállóság belső szövege jön, amely sokszor meggyőzően hangzik, mégsem tény."
+     },
+     {
+      "k": "ul",
+      "items": [
+       "„Te jobban tudod, döntsd el helyettem.”",
+       "„Ha rosszul döntök, nem fogom tudni helyrehozni.”",
+       "„Nem vagyok elég ügyes ehhez.”",
+       "„Mindig kell valaki, aki átnézi.”",
+       "„Nem tudom egyedül elintézni.”",
+       "„Még nem vagyok kész rá.”",
+       "„Ha elrontom, mindenki látni fogja, hogy nem megy.”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "A „még nem vagyok kész” különösen jellemző: elhalasztja az első lépést arra az időre, amikor majd biztos lesz, és ez a pillanat sosem jön el, mert az önbizalom a próbálkozásból épül."
+     }
+    ],
+    "words": 83
+   },
+   {
+    "h": "Aktiváló helyzetek és fenntartó körök",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Leggyakrabban új vagy nagy tétű feladatoknál lép működésbe: költözés, pénzügyek, hivatali ügyek, autóvásárlás, munkahelyváltás, szülővé válás, egészségügyi döntések. Erősebb lehet fáradtságban, stresszben, vagy ha a környezet hirtelen változik (költözés, válás, gyász)."
+     },
+     {
+      "k": "p",
+      "t": "A függőségsémára háromféle válasz adható.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "**Behódolás.** Átadod a döntéseket valaki másnak, és követed az útmutatását. Gyakran a partnered, a szülőd vagy egy főnök veszi át a vezetést, és egyre inkább rájuk hagyatkozol."
+     },
+     {
+      "k": "p",
+      "t": "**Elkerülés.** Halogatod vagy elkerülöd a felelősségteljes helyzeteket, a hivatalos ügyeket, a vállalásokat. A teendők felgyülemlenek, és a helyzet valóban nehezebbé válik."
+     },
+     {
+      "k": "p",
+      "t": "**Túlkompenzálás.** Mindent maga akarsz intézni, nem fogadsz el segítséget, vagy ellenkezőleg: túlzottan független vagy, hogy ne derüljön ki a bizonytalanságod. Ez kimerítő, és az igazi támaszkodást is megakadályozza."
+     },
+     {
+      "k": "p",
+      "t": "A közös vonás, hogy mindhárom stílus megvédi az önbizalmad ellenőrzésétől. Aki mindig delegál, nem tudja meg, hogy menne-e egyedül. Aki mindent maga csinál, nem tudja meg, hogy a segítség elfogadása is lehet erő."
+     }
+    ],
+    "words": 145
+   },
+   {
+    "h": "Életterületek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Párkapcsolat.** A függő mintázat sokszor úgy jelenik meg, hogy a párod hozza a döntéseket, te pedig alkalmazkodsz. Eleinte kényelmes lehet, később azonban a kapcsolat egyenlőtlenné válik, és mindkettőtöket terheli. Ha a döntések kontrollként vagy kényszerként jelennek meg, az már biztonsági kérdés."
+     },
+     {
+      "k": "p",
+      "t": "**Barátság.** Sok ember a barátaitól kér megerősítést minden lépésnél. A barátság ilyenkor tanácsadói szereppé szűkülhet."
+     },
+     {
+      "k": "p",
+      "t": "**Család.** A felnőtt gyerek és a szülő kapcsolatában gyakori, hogy a szülő továbbra is dönt a gyerek helyett, a gyerek pedig ezt természetesnek veszi. Érdemes megvizsgálni, mi a közös megállapodás és mi a megszokás."
+     },
+     {
+      "k": "p",
+      "t": "**Munka.** Sokan alacsonyabb szintű feladatnál maradnak, nem vállalnak vezetést, vagy minden lépést jóváhagyatnak. A szakmai tanácskérés természetes, a séma ott kezdődik, ahol a döntés elmarad."
+     },
+     {
+      "k": "p",
+      "t": "**Pénz és hivatalos ügyek.** A számlák, a szerződések, az adóügyek gyakori terület. Itt a gyakorlati képzés és az apró lépések sokat segíthetnek."
+     },
+     {
+      "k": "p",
+      "t": "A hétköznapi önállóság építése apró, ismételhető egységekből áll. Egy időpontfoglalás, egy számla befizetése, egy nyilvános közlekedési útvonal megtervezése, egy kisebb vásárlás ilyen. Mindegyiknél érdemes előre leírni, mi a feladat, mi a legrosszabb lehetséges kimenetel és mi lenne rá a terved. Ez a három mondat elég ahhoz, hogy a döntés ne érződjön olyan homályosnak. A megoldás után pedig érdemes feljegyezned, mi sikerült: a séma emlékezete szelektív, ezért a külső feljegyzés pótolja azt, amit a belső kép elfelejt."
+     }
+    ],
+    "words": 213
+   },
+   {
+    "h": "Az önállóság fokozatai",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az önállóság nem „vagy van, vagy nincs” állapot. Egy skálán gondolkodhatsz róla, amelynek egyik végén az áll, hogy mindent megkérdezel, a másikon az, hogy semmit nem akarsz kérdezni senkitől, és ez utóbbi sem egészséges. A cél a rugalmas közép: tudod, mikor van szükséged tanácsra, és mikor elég a saját ítéleted."
+     },
+     {
+      "k": "p",
+      "t": "**Az első fokozat az, amikor te döntesz, de megerősítést kérsz.** Már megvan a választásod, csak szeretnéd, ha valaki rábólintana. Ez a legkisebb lépés a saját ítélet felé, hiszen te hoztad meg a döntést."
+     },
+     {
+      "k": "p",
+      "t": "**A második fokozat az, amikor döntesz, és csak utólag számolsz be róla.** A tájékoztatás is kapcsolódás, de már nem engedélykérés. Ezt a váltást érdemes kis ügyekkel kezdeni: például előre eldöntöd, mit rendelsz, és csak utána meséled el."
+     },
+     {
+      "k": "p",
+      "t": "**A harmadik fokozat az, amikor a hibázás lehetőségét is vállalod.** Ez a nehéz szakasz, mert itt kell elviselni, hogy a döntésnek lehet rossz kimenetele. Ha a kudarc nem katasztrófa, hanem korrigálható esemény, a séma ereje csökken."
+     },
+     {
+      "k": "p",
+      "t": "**A negyedik fokozat az, amikor másokat is támogatsz.** Aki segít valakinek, megtapasztalja, hogy a kompetencia nem kötődik a tökéletességhez. Ez a tapasztalat átvihető a saját helyzetedre is."
+     },
+     {
+      "k": "p",
+      "t": "Melyik fokozatnál tartasz most egy konkrét területen, és mi lenne a következő apró lépés?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 197
+   },
+   {
+    "h": "Erősségek és vakfoltok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "*Erősségek.* Aki így működik, gyakran együttműködő, hallgat másokra, nem makacs, és könnyen elfogadja a tanácsot. A kapcsolatait gondozza, és tud másokra támaszkodni."
+     },
+     {
+      "k": "p",
+      "t": "*Vakfoltok.* A leggyakoribb, hogy a segítség mindig kéznél van, ezért nem derül ki, mire vagy képes egyedül. Egy másik, hogy a döntések elhalasztása felhalmozza a feladatokat. A harmadik, hogy a szeretett személy elvesztése vagy távozása esetén a támasz megszűnik, és az érintett váratlanul magára marad."
+     }
+    ],
+    "words": 67
+   },
+   {
+    "h": "Megkülönböztetés",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Összeolvadás.** Az összeolvadás a másik emberrel való érzelmi átfedésről szól (alig van külön „én”). A függőség a gyakorlati önállóság hiányáról: „nem tudom elintézni”."
+     },
+     {
+      "k": "p",
+      "t": "**Elhagyatottság.** Ott a másik távozása a rettegés, itt az, hogy nélküle nem boldogulnál; a kettő gyakran társul."
+     },
+     {
+      "k": "p",
+      "t": "**Sérülékenység.** A sérülékenységnél a katasztrófa közeledtét várod, a függőségnél azt, hogy nem tudnád kezelni."
+     },
+     {
+      "k": "p",
+      "t": "**Kudarc.** A kudarcnál az eredményről szóló ítélet a fő, itt a hétköznapi cselekvés bizonytalansága."
+     },
+     {
+      "k": "p",
+      "t": "**Függő személyiségzavar vagy más zavar.** Ha a támaszkodás kényszerré válik, a partner nélkül való élet elviselhetetlennek tűnik, vagy a mindennapi működést tartósan akadályozza, érdemes szakemberhez fordulni."
+     },
+     {
+      "k": "p",
+      "t": "**Egyéb okok.** Értelmi vagy tanulási nehézség, szorongás, depresszió is okozhat döntési bizonytalanságot, és ilyenkor a segítség nem csak lelki jellegű."
+     }
+    ],
+    "words": 114
+   },
+   {
+    "h": "Alacsony, közepes és magas pontszám",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Egy 1–6 közötti átlag az eredmény. Hogy mi az alacsony és mi a magas, azt a tartomány szélső harmadaival jelöltük (2,7 és 4,3), publikált alap nélkül."
+     },
+     {
+      "k": "p",
+      "t": "**Alacsony.** Alapvetően bízol benne, hogy a hétköznapi ügyeket megoldod, és ha kell, segítséget kérsz."
+     },
+     {
+      "k": "p",
+      "t": "**Közepes.** Egyes területeken (pénz, hivatali ügyek, nagy döntések) bizonytalan vagy, máshol magabiztos. Érdemes kideríteni, hol erősebb a támaszkodás."
+     },
+     {
+      "k": "p",
+      "t": "**Magas.** A bizonytalanság sokszor megjelenik, és befolyásolja, mennyit döntesz egyedül. Ez nem gyengeség és nem diagnózis; azt jelzi, hogy érdemes lépésenként gyakorolni az önálló döntést. A kérdőív a pillanatnyi állapotot méri: egy friss válság vagy gyász átmenetileg megemelheti."
+     }
+    ],
+    "words": 96
+   },
+   {
+    "h": "Esetek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A következő szereplők és helyzetek kitaláltak. Szemléltetnek, nem minősítenek."
+     },
+     {
+      "k": "h3",
+      "t": "Lilla, 29 éves, grafikus"
+     },
+     {
+      "k": "p",
+      "t": "Lilla párja évek óta intézi a pénzügyeket, a szerződéseket és a lakásügyeket. Lilla szereti ezt, mert nem érti a számokat, és nem szeretne hibázni. A párja azonban egyre fáradtabb, és egy este azt mondja: „Néha jó lenne, ha te is döntenél.” Lilla megijed."
+     },
+     {
+      "k": "p",
+      "t": "Lilla a behódolás útján jár: átadja a felelősséget, és elfogadja a másik vezetését. A kapcsolat addig működik, amíg a másik is vállalja. A kimerülés jele annak, hogy az egyenlőtlenség mindkettőjüknek terhes.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Egy barátnője megkérdezi:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Mi az a legkisebb pénzügyi ügy, amit te el tudnál intézni?”",
+       "„Talán a villanyszámla befizetése.”",
+       "„Akkor kezdd azzal. És mondd meg Zolinak, hogy ez az első lépés.”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Lilla megtanulja az online banki felületet, és egy hónap alatt kezelni kezdi a havi számlákat. Az első hibájánál megijed, de a párja csak annyit mond: „Javítsuk ki együtt.”"
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? A kis, látható terület és a másik fél támogatása. A függőségből a közös munkába lépés nem szakítás, hanem átrendeződés."
+     },
+     {
+      "k": "p",
+      "t": "Melyik apró ügyet vennéd vissza ma, ha tudnád, hogy a segítség mindig mellette marad?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "István, 34 éves, raktáros"
+     },
+     {
+      "k": "p",
+      "t": "István a szüleivel él, és minden fontos döntésüket velük egyeztet: munkahelyváltás, lakásvásárlás, párkapcsolat. Az édesanyja gondoskodó, és mindig kész tanácsot adni. Istvánt zavarja, hogy harmincnégy évesen nem tud önállóan dönteni, de ha meg is próbálja, a felelősség félelmet kelt."
+     },
+     {
+      "k": "p",
+      "t": "István a halogatás és a rábízás között mozog. A szülei védelme valódi szeretet, de szűkíti az ő saját tapasztalatszerzését.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Egy munkatársa megkérdezi:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Ha nem kérdeznéd meg anyukádat, mit választanál?”",
+       "„Nem tudom, sosem gondolkodtam rajta.”",
+       "„Gondold végig most, és ne mondd el senkinek, amíg nem döntöttél.”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "István egy hétig titokban gondolkodik egy új munkahelyi lehetőségen. Végül a saját döntése szerint jelentkezik. Anyja először aggódik, majd megkérdezi: „Segíthetek valamiben?” István azt mondja: „Majd szólok, ha kell.”"
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? A saját döntésnek volt egy szakasza a másik beavatkozása előtt. Ezt a „védett időt” érdemes tudatosan kialakítani."
+     },
+     {
+      "k": "p",
+      "t": "Mi lenne, ha egy döntésről csak akkor beszélnél, ha már meghoztad?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Katalin, 47 éves, irodai asszisztens"
+     },
+     {
+      "k": "p",
+      "t": "Katalin húsz éve dolgozik ugyanabban az irodában. Minden feladatot jóváhagyat a főnökével, még a rutinügyeket is. Amikor a főnök szabadságon van, Katalin szorong, és a kollégákat kérdezgeti. Közben mindenki tudja róla, hogy kiváló szervező."
+     },
+     {
+      "k": "p",
+      "t": "Katalin a megerősítés keresésével kezeli a bizonytalanságát. A teljesítménye kiváló, a séma mégis azt mondja, hogy mindez csak az ellenőrzéssel működik. A „kiváló szervező” kép és a „nem merek dönteni” érzés egyszerre létezik.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A főnöke egy napon azt mondja:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„A héten nem leszek elérhető. A döntéseket rád bízom, bármit eldönthetsz.”",
+       "„De ha elrontom?”",
+       "„Akkor megbeszéljük. Húsz éve nem rontottál el semmi komolyat.”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Katalin a héten három kisebb döntést hoz egyedül. Egy dolgot utólag másképp csinálna, de a következmény kicsi. Az utolsó napon azt mondja magában: „Ez nem is volt olyan rossz.”"
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? A kontrollált, kisebb tétű próba és a másik fél bizalma. A tapasztalatot a séma általában „kivételként” kezeli, ezért hasznos, ha többször ismétlődik."
+     },
+     {
+      "k": "p",
+      "t": "Melyik ismétlődő feladatot intéznéd el jóváhagyás nélkül, és mi lenne a legrosszabb következmény?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "p",
+      "t": "**Mit mutat a három történet együtt?** Lilla átadja, István halogatja, Katalin jóváhagyatja a döntéseit. Mindhárman kisméretű lépéssel kezdtek, amelyet a környezetük támogatott, nem vett át. Egyiküknek sem szűnt meg a bizonytalanság, de mindegyik tapasztalt valamit, ami nem illett a „nem megy egyedül” jóslathoz."
+     }
+    ],
+    "words": 540
+   },
+   {
+    "h": "Kommunikációs példák",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Példák arra, hogyan kérhetsz segítséget úgy, hogy a döntés a tiéd marad. Nem előírások."
+     },
+     {
+      "k": "ul",
+      "items": [
+       "Ehelyett: „Mit csináljak?” Próbáld így: „Én így gondolom, és kíváncsi vagyok a véleményedre.”",
+       "Ehelyett: „Intézd el helyettem.” Próbáld így: „Segítenél átnézni, miután megcsináltam?”",
+       "Ehelyett: „majd később.” Próbáld így: „Ma csak az első lépést teszem meg.”",
+       "Ehelyett: a felelősség elhárítása. Próbáld így: „Ezt én döntöm el, és vállalom.”",
+       "Ehelyett: mindent magad csinálsz. Próbáld így: „Ebben kérek segítséget, a többit megoldom.”"
+      ]
+     }
+    ],
+    "words": 73
+   },
+   {
+    "h": "Gyakorlatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Egy-egy gyakorlat kis terhet jelent. Ha elbizonytalanít, tarts szünetet, és kérj tanácsot valakitől, de ne a döntést."
+     },
+     {
+      "k": "h3",
+      "t": "1. Döntési napló"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* észrevenni, mikor és kitől kérsz megerősítést. *Időtartam:* egy hétig napi 3 perc."
+     },
+     {
+      "k": "p",
+      "t": "Írd fel, mikor kérdeztél meg valakit egy döntés előtt, mit kérdeztél, és mit éreztél előtte és utána. A hét végén nézd át, melyik ügyben volt valódi tanácskérés, és melyikben szokás."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* nem a segítségkérést kell megszüntetni; a tanácskérés természetes."
+     },
+     {
+      "k": "h3",
+      "t": "2. Védett időablak"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* saját döntés kialakítása másik fél bevonása előtt. *Időtartam:* egy döntés."
+     },
+     {
+      "k": "p",
+      "t": "Válassz egy kisebb döntést. Szánj rá 24 órát, és ne beszélj róla senkivel. Írd le, mit választanál és miért. Csak utána kérj véleményt."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* egészségi vagy nagyobb pénzügyi döntéssel ne kezdj."
+     },
+     {
+      "k": "h3",
+      "t": "3. Egy apró feladat egyedül"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* kompetenciatapasztalat. *Időtartam:* egy hét."
+     },
+     {
+      "k": "p",
+      "t": "Válassz egy teendőt, amelyet mások helyett eddig más intézett (egy hivatalos levél, egy időpontfoglalás, egy kisebb vásárlás). Intézd el egyedül. Jegyezd fel, mi ment jól, és mi volt nehéz."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* ha hibázol, az információ, nem ítélet. Kérj segítséget a javításhoz."
+     },
+     {
+      "k": "h3",
+      "t": "4. Elég jó döntés"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a tökéletes döntés követelményének enyhítése. *Időtartam:* 10 perc."
+     },
+     {
+      "k": "p",
+      "t": "Vegyél egy ügyet, amelyben két-három lehetőség közül választanod kell. Szabj magadnak időhatárt, és az időhatár végén válassz. Írd le, mi történt."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* ha a döntés biztonságot vagy egészséget érint, kérj szakmai tanácsot."
+     }
+    ],
+    "words": 216
+   },
+   {
+    "h": "Szakirodalom és korlátok",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A fejezet két forrásra épül: a szülői kötődés és a felnőttkori hangulati, szorongásos zavarok kapcsolatát vizsgáló áttekintésre (57 vizsgálat), valamint a vonásfüggőség következményeit tárgyaló összefoglalóra. Mindkettő csoportszintű, nagyrészt keresztmetszeti vagy emlékezetre épülő adat, egyéni életútra nem vonatkoztatható.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Korlátok. A szöveg saját fordítás, szakmai lektor nem nézte át, a sávhatárok szerkesztői megállapodások. A fejezet nem diagnosztizál. Ha a függőségérzés mellé tartós reménytelenség, önsértő gondolat vagy kapcsolati erőszak társul, kérj segítséget háziorvostól, pszichológustól vagy bizalmas embertől. A 116-123-as Lelki Elsősegély vonal éjjel-nappal hívható, közvetlen veszélyben a 112."
+     }
+    ],
+    "words": 85
+   }
+  ]
+ },
  "ysq.ds": {
   "id": "ysq.ds",
   "title": "Fogyatékosság / szégyen",
@@ -575,7 +1221,6 @@ export const chapters={
    "schema",
    "origins81",
    "may2022",
-   "saggino2018",
    "kim2011",
    "macbeth2012",
    "kelly2013",
@@ -632,13 +1277,9 @@ export const chapters={
      {
       "k": "p",
       "t": "Hasznos tudni, mit nem mér. Nem méri a tényleges teljesítményedet vagy értékedet: a szégyen és a valós képességek között sokkal lazább a kapcsolat, mint hinnéd. Nem méri a múltadat sem, csak azt, hogyan ítéled meg ma magad. És nem dönti el, hogy egy adott szégyenérzet jogos bűntudatból vagy tévedésből ered-e: aki valóban kárt okozott, annak a bűntudata lehet helyénvaló, a szégyen viszont az egész személyre vonatkozik, és ritkán segít jóvátenni valamit."
-     },
-     {
-      "k": "p",
-      "t": "Ha a szégyen mellett tartós reménytelenséget vagy önértékelési összeomlást érzel, vagy az önsértés gondolata felmerül, ne maradj egyedül vele. Az elsődleges lépés ilyenkor nem a séma feltárása, hanem a biztonságod és egy szakember elérése: hívhatod a Lelki Elsősegély Telefonszolgálatot (116-123), közvetlen veszélyben pedig a 112-t."
      }
     ],
-    "words": 195
+    "words": 150
    },
    {
     "h": "Hogyan működik",
@@ -676,7 +1317,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Az eredet kérdésében nem tudhatsz meg többet, mint amit a saját emlékeid és a kérdőív adnak, és ez kevés ahhoz, hogy bármit biztosra mondjunk. A szégyen sémájának többféle útja lehet."
+      "t": "Hogy a szégyen honnan jött, arról a kérdőív nem árulkodik. Az alábbi utak mind elképzelhetők, egyik sem biztos."
      },
      {
       "k": "p",
@@ -699,7 +1340,7 @@ export const chapters={
       "layer": "kutatás"
      }
     ],
-    "words": 234
+    "words": 222
    },
    {
     "h": "Kielégítetlen szükségletek és belső konfliktus",
@@ -750,7 +1391,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Így szokott szólni a belső ítélő. Nem tények, csak hangok."
+      "t": "Így szól a belső ítélő, ha szégyen van jelen. Hangok, nem megállapítások."
      },
      {
       "k": "ul",
@@ -769,7 +1410,7 @@ export const chapters={
       "t": "A negyedik gondolat külön figyelmet érdemel: a séma a pozitív visszajelzést is képes úgy átértelmezni, hogy ne kerülhessen vele ellentmondásba. Így a belső kép nem kap javítást, bármennyi dicséretet kapsz."
      }
     ],
-    "words": 90
+    "words": 92
    },
    {
     "h": "Aktiváló helyzetek és fenntartó körök",
@@ -887,7 +1528,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "A pontszám a hatfokú válaszok számtani közepe. Alacsonynak a 2,7 alatti, magasnak a 4,3 feletti átlagot neveztük, vagyis a tartomány két szélső harmadát. Ez a beosztás saját döntésünk, publikált határérték nem áll mögötte."
+      "t": "A számítás egyszerű átlag. A 2,7 és a 4,3 körüli határt a skála harmadolásával kaptuk, tehát helyi megállapodás, nem szakirodalmi érték."
      },
      {
       "k": "p",
@@ -902,7 +1543,7 @@ export const chapters={
       "t": "**Magas.** A szégyen gyakran jelen van, és befolyásolja a döntéseidet vagy a kapcsolataidat. Ez nem azt jelenti, hogy valóban hibás vagy, és nem is betegség. Azt jelzi, hogy ez a téma sokat vesz el az energiádból, és megérheti, hogy bizalmas emberrel vagy szakemberrel beszélj róla. A kérdőív a pillanatnyi állapotodat rögzíti: egy közelmúltbeli megaláztatás, kudarc vagy szakítás is magasabbra tolhatja."
      }
     ],
-    "words": 144
+    "words": 132
    },
    {
     "h": "Esetek",
@@ -910,7 +1551,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "A következő történetek szerkesztett, fiktív helyzetek. Nem diagnózisok, és nem kell hasonlítaniuk az életedre."
+      "t": "A szereplők kitaláltak, a helyzetek szerkesztettek. Nem diagnosztikai minták, csak szemléltetés."
      },
      {
       "k": "h3",
@@ -1032,7 +1673,7 @@ export const chapters={
       "t": "**Mit mutat a három történet együtt?** Bence túlteljesít, Zita elrejtőzik, Margit kisebbre veszi magát. Mindhárman ugyanazt védik: azt a meggyőződést, hogy ha kiderül a hiba, elveszítik az elfogadást. Egyiküknél sem a szégyen tűnt el, hanem egy kis, kockázatos lépés után kaptak egy adatot, amely nem illett a régi jóslathoz. A sémák ilyen apró eltérésekből veszítenek az erejükből."
      }
     ],
-    "words": 564
+    "words": 561
    },
    {
     "h": "Kommunikációs példák",
@@ -1040,7 +1681,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Ezek nem kötelező szövegek. Azt mutatják, hogyan lehet kimondani a sebezhetőséget anélkül, hogy védekezés vagy önmarcangolás lenne belőle."
+      "t": "A következő mondatok kipróbálható változatok, amelyekkel a sebezhetőséget lehet kimondani önmarcangolás nélkül."
      },
      {
       "k": "ul",
@@ -1053,7 +1694,7 @@ export const chapters={
       ]
      }
     ],
-    "words": 78
+    "words": 72
    },
    {
     "h": "Gyakorlatok",
@@ -1061,7 +1702,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Mindegyik apró lépés. Ha bármelyik túl erős érzést vált ki, hagyd abba, és beszélj bizalmas emberrel vagy szakemberrel."
+      "t": "Mindegyik lépés kicsi, és bármikor abbahagyható. Ha nagyon fáj, ne erőltesd, hanem keress bizalmas embert vagy szakembert."
      },
      {
       "k": "h3",
@@ -1128,7 +1769,23 @@ export const chapters={
       "t": "*Biztonsági megjegyzés:* ha a levél írása erős fájdalmat hoz elő, szüneteltesd, és beszélj róla valakivel."
      }
     ],
-    "words": 271
+    "words": 270
+   },
+   {
+    "h": "Szégyen és láthatóság",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A szégyen természete, hogy elrejtésre késztet, a rejtőzködés viszont fenntartja a hiedelmet, hogy a rejtett rész elfogadhatatlan. A változás ritkán a teljes feltárással indul. Egy megbízható embernek kimondott kisebb nehézség már megmutatja, hogy a kapcsolat kibírja a valóságot, és ez a tapasztalat lassan átrajzolja a „ha látnának, elfordulnának” meggyőződést."
+     },
+     {
+      "k": "p",
+      "t": "Mi az a dolog, amelyet régóta rejtegetsz, és kinek a reakcióját képzeled el, amikor a rejtegetés ismerősségére gondolsz? Érdemes azt is megnézni, mennyire tükrözi a képzelt reakció valódi tapasztalatodat, és mennyire a séma régi hangját.",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 84
    },
    {
     "h": "Szakirodalom és korlátok",
@@ -1705,6 +2362,1303 @@ export const chapters={
    }
   ]
  },
+ "ysq.em": {
+  "id": "ysq.em",
+  "title": "Behálózottság / összeolvadás",
+  "instrument": "ysq",
+  "tier": "A",
+  "status": "mintafejezet",
+  "review": "nincs",
+  "updated": "2026-12-14",
+  "sources": [
+   "schema",
+   "origins81",
+   "cohen2015",
+   "kivisto2015",
+   "jin2022",
+   "yap2015"
+  ],
+  "related": [
+   "ysq.di",
+   "ysq.vh",
+   "ysq.sb",
+   "ysq.ab"
+  ],
+  "sections": [
+   {
+    "h": "Röviden",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az édesanyád felhív, és hangja alapján már tudod, hogy valami nincs rendben vele. Nem is kell kérdezned: a saját napod is megborul. Aznap este a barátaid moziba hívnak, de nem tudsz menni, mert „nem lehet, hogy ő itt szomorú, én meg szórakozom”. Utána arra gondolsz, hogy talán a te érzéseid sem valódiak, csak az övéi visszhangja.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A behálózottság sémája (angolul enmeshment / undeveloped self) azt jelenti, hogy egy vagy több közeli személlyel, gyakran a szülőddel vagy a partnereddel, olyan szoros érzelmi összefonódásban élsz, hogy a saját identitásod, irányod és határaid elmosódnak. Nehéz megmondani, mit akarsz te, mi a másik érzése, és mi a közös.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "A szám az összefonódás ismerősségét mutatja. Nem mondja ki, hogy a kapcsolataid betegek: a közelség sok kultúrában és családban érték, a séma ott kezdődik, ahol az összefonódás az önállóság rovására megy."
+     },
+     {
+      "k": "p",
+      "t": "Ennek ritkán van köze rossz kapcsolathoz; gyakran éppen a meleg, szoros kapcsolatokban jelenik meg, ahol a közös döntés természetesnek tűnik, és az egyéni vélemény kimondása árulásnak hat.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Mikor tudtad utoljára, hogy mit szeretnél, anélkül, hogy végiggondoltad volna, ki mit szeretne?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 174
+   },
+   {
+    "h": "Mit mér a skála, és mit nem",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A tételek azt kérdezik, mennyire érzed magad egybeforrva egy közeli emberrel, mennyire nehéz a saját érzéseidet és céljaidat elkülöníteni az övétől, és mennyire éreznéd magad elveszve távolságban. Hatfokú válaszokból átlag lesz. A háttér Young sématerápiás elmélete; a magyar szöveg saját fordítás, tételenként nem ellenőrzött."
+     },
+     {
+      "k": "p",
+      "t": "Három dolgot érdemes tisztán látni. Az összefonódás a pontszám szerint egy meggyőződés, nem a család vagy a kapcsolat minősítése: aki szoros családban él, és ezt jó érzéssel éli meg, nem feltétlenül magas pontszámú. Nem mond ítéletet a szüleidről vagy a partneredről: a séma a te belső élményedet jelzi. És nem választja szét, hogy a helyzet a te sémádból, a kapcsolat valós igényeiből (betegség, gondozás) vagy a kulturális hagyományból ered."
+     }
+    ],
+    "words": 113
+   },
+   {
+    "h": "Hogyan működik",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A séma olyan érzelmi „kapcsolt edényként” működik, amelyben a másik kedve, igényei és véleménye közvetlenül átíródik a sajátodba. Ezért a saját nyomod gyakran elveszik."
+     },
+     {
+      "k": "p",
+      "t": "A párod egy este rossz hangulatban érkezik. Anélkül, hogy kérdeznéd, te is lehangolt leszel, és elhalasztod a barátnőddel tervezett találkozót. Később a párod kijelenti, hogy már jobban van, és megkérdezi, miért nem mentél el. Te nem tudod megmondani, hogy valójában mit szerettél volna. A következő alkalommal már eleve nem szervezel semmit, mert „úgyis a másik kedve számít”.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Egy vizsgálat az enmeshment sémát (érzelmi túlzott bevonódás, a családtól való különbségtétel hiánya) a magasabb szorongással, depresszióval és gyengébb kapcsolati elégedettséggel hozta összefüggésbe. A társas szorongás közvetítette az enmeshment és az életminőség kapcsolatát, különösen a személyes fejlődés, a társas működés és a teljesítmény területén. A vizsgálat keresztmetszeti, ezért az irány nem dönthető el.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Elképzelhető, hogy ha minden döntés a másik reakcióján át megy, kevesebb tér marad az önálló tapasztalatra, és ez a társas helyzetektől való félelmet is növelheti.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Két ponton lehet közbeavatkozni: ha észreveszed, hogy a másik érzését éled meg a sajátod helyett, és ha egy apró döntést a másik hozzájárulása nélkül hozol meg."
+     }
+    ],
+    "words": 185
+   },
+   {
+    "h": "Honnan alakulhat ki",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az összefonódás történetét a kérdőív nem ismeri. A lentiek lehetséges magyarázatok, egyik sem tény."
+     },
+     {
+      "k": "p",
+      "t": "Az elmélet szerint a séma olyan családban alakulhat ki, ahol a gyerek érzelmi támasza volt egy szülőnek, ahol a határok elmosódtak, a magánszférát nem tisztelték, vagy ahol a közelség ára a lojalitás volt. Hatása lehet annak is, ha a gyerek hamar tudta, hogy a másik fél érzéseit kell kezelnie, vagy ha a családot kívülről fenyegetésnek érezték, és a belső összetartás volt a védelem.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Egy 64 serdülőt vizsgáló kísérletben a családi összefonódást magasabbra értékelő fiatalok érzelmi szabályozási nehézségei nagyobbak voltak: negatívabban ítélték meg a distressztűrő képességüket, a feladat után erősebben romlott a hangulatuk, és alacsonyabb volt a nyugalmi vagus-tónusuk. A nemek között különbségek jelentkeztek: a lányok összességében negatívabban értékelték a megterhelést, az összefonódott fiúk pedig több szabályozási nehézséget mutattak. A minta kicsi, az eredmény nem általánosítható.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Egy 98 dél-koreai bevándorló családot vizsgáló tanulmány szerint a szoros családi összefonódás a 9–14 éves gyerekek szocioemocionális működésére inkább kedvező hatású volt, különösen az alacsonyabb akkulturációs szinten. A szerzők szerint az összefonódás jelentése kulturálisan változik, és nem értelmezhető mindenhol károsként.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Az utak keveredhetnek. Egy szoros, védelmező család a gyereknek biztonságot adhat, ugyanakkor kevesebb önálló teret. Egy beteg szülő mellett hamar kialakulhat az a szerep, amelyben a gyerek a gondozó. A kulturális háttér is számít: ami az egyik helyen ragaszkodás, a másikon összefonódás. Felnőttként egy domináns vagy érzelmileg igénylő partner is felerősítheti a mintát.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "A gyerekkori belső problémákról szóló áttekintés szerint a túlzott szülői bevonódás megbízhatóan együtt járt ezekkel a problémákkal; a felnőtt hangulati, szorongásos zavarokról szóló metaanalízis szerint az érintettek több túlvédést említettek. Mindkét kutatás korlátozottan általánosítható, és emlékezetre épül.",
+      "layer": "kutatás"
+     }
+    ],
+    "words": 269
+   },
+   {
+    "h": "Kielégítetlen szükségletek és belső konfliktus",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A séma mögött az autonómia és a saját identitás szükséglete áll: az a tapasztalat, hogy külön ember vagy, saját érzésekkel és céllal, és ez nem veszélyezteti a kapcsolatot."
+     },
+     {
+      "k": "p",
+      "t": "**Magánszféra.** A gyerek számára fontos, hogy legyen saját tere, gondolata, titka, és ez nem tekinthető árulásnak."
+     },
+     {
+      "k": "p",
+      "t": "**Különbségek elfogadása.** Az a tapasztalat, hogy másképp is érezhetsz, mint a szüleid, és ez nem sérti őket."
+     },
+     {
+      "k": "p",
+      "t": "**Választott közelség.** Az a tudat, hogy a szeretet nem azonos az egyetértéssel vagy a teljes beszámolással."
+     },
+     {
+      "k": "p",
+      "t": "A feszültség forrása: szeretnéd megtalálni a saját hangodat, de a távolodást árulásnak érzed. Ha közel maradsz, az identitásod elmosódik. Ha távolodsz, bűntudat és szorongás jön. A séma mindkét lépést bünteti.",
+      "layer": "modell"
+     }
+    ],
+    "words": 107
+   },
+   {
+    "h": "Hogyan néz ki az összefonódás a testben",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A másik érzelmeinek átvétele gyakran testi: a másik szomorúságától te is elnehezülsz, a feszültségétől megfeszülsz. Sokan úgy írják le, mintha „átfolyna” rajtuk a másik hangulata. A távolodás ellenben szorítást, bűntudatot, néha fizikai nyugtalanságot okoz. Érdemes megfigyelni, hol kezdődik a másik érzése, és hol a tied. Ha el tudsz képzelni egy olyan helyzetet, amelyben a másik rosszul van, te pedig nyugodt maradsz, és ez nem árulás, már megérintetted a különbséget."
+     },
+     {
+      "k": "p",
+      "t": "Az összefonódás nem mindig fojtogató: sokszor melegségnek, hűségnek, gondoskodásnak érződik, és valóban az. A kérdés az, hogy van-e választási lehetőséged. Ha a közelség azért marad fenn, mert szereted, és szabadon dönthetsz róla, az nem séma. Ha viszont azért, mert a távolság kimondhatatlan, bűntudatot vagy pánikot váltana ki, akkor a közelség már nem választás. Ennek a megkülönböztetése az első lépés, még akkor is, ha semmit sem változtatsz."
+     }
+    ],
+    "words": 135
+   },
+   {
+    "h": "Tipikus automatikus gondolatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az összefonódás belső mondatai: hűségnek hangzanak, de nem biztos, hogy a te hangod."
+     },
+     {
+      "k": "ul",
+      "items": [
+       "„Ha ő szenved, nem lehet nekem jó.”",
+       "„Nem tudom, mit akarok, amíg nem tudom, ő mit akar.”",
+       "„Ha eltávolodom, az árulás.”",
+       "„Nincs olyan, hogy külön.”",
+       "„Ha ő nincs, én sem vagyok.”",
+       "„Mindent el kell mondanom neki, nincs titkom.”",
+       "„Nem lehet, hogy mást gondolok, mint ő.”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "A hatodik mondat az őszinteséget a teljes megosztással azonosítja, így a magánszférát is árulásnak tekinti."
+     }
+    ],
+    "words": 73
+   },
+   {
+    "h": "Aktiváló helyzetek és fenntartó körök",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Leginkább ott lép működésbe, ahol a másik távolsága, kritikája vagy szomorúsága jelenik meg, vagy ahol te kezdenél saját utat járni: költözés, párválasztás, munkahelyváltás, külföldi tanulás, határhúzás. Ünnepeken, családi eseményeken is erős lehet."
+     },
+     {
+      "k": "p",
+      "t": "Az összefonódás ellen háromféleképp védekezhetsz.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "**Behódolás.** Átveszed a másik érzéseit és igényeit, és azokhoz igazítod az életed. A saját döntéseid a másik elfogadásától függnek."
+     },
+     {
+      "k": "p",
+      "t": "**Elkerülés.** A közelség elől menekülsz: kerülöd a közeli kapcsolatokat, vagy a nagy távolságban találod meg a biztonságot. Gyakran bűntudattal vagy magányérzettel jár."
+     },
+     {
+      "k": "p",
+      "t": "**Túlkompenzálás.** Hirtelen, éles határokat húzol, szakítasz, eltávolodsz, vagy kapcsolatot szakítasz a családdal. Ez gyakran fájdalmas, és később a mintázat más kapcsolatban újra megjelenhet."
+     },
+     {
+      "k": "p",
+      "t": "A közös vonás, hogy egyik stílus sem ad lehetőséget a középső útra: a közelségre a saját identitás megtartásával. Aki mindig alkalmazkodik, nem tudja meg, ki ő. Aki elmenekül, nem tudja meg, hogy a közelség kezelhető lett volna."
+     }
+    ],
+    "words": 138
+   },
+   {
+    "h": "Életterületek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Párkapcsolat.** Az összefonódás gyakran szenvedélyes közelségként indul, majd a határok elmosódnak, és a konfliktus az egyéni önállóságot fenyegeti. Fontos a két ember külön élete is: barátok, hobbik, egyéni célok."
+     },
+     {
+      "k": "p",
+      "t": "**Szülő–gyerek kapcsolat.** Felnőtt gyerekként gyakori, hogy a szülő napi szinten bevonódik az életedbe, a döntésekbe vagy az érzelmekbe. Szülőként ugyanez fordítva is előfordul: a gyerek az érzelmi támaszod lesz."
+     },
+     {
+      "k": "p",
+      "t": "**Barátság.** Néhány ember egy-két közeli baráthoz olyan szorosan kötődik, hogy a barátság kizárólagossá válik, és a konfliktus az egész kapcsolatot veszélyezteti."
+     },
+     {
+      "k": "p",
+      "t": "**Munka és tanulás.** A pályaválasztásnál, a költözésnél vagy a külföldi lehetőségeknél jelentkezik a legerősebben: „Anyáék mit szólnának?”"
+     },
+     {
+      "k": "p",
+      "t": "**Kultúra és hagyomány.** Egyes családi és kulturális közegekben a szoros összetartás érték, és az önállóság másként értelmeződik. A séma nem a hagyomány ellen szól: ott kezdődik, ahol a közösség rovására az egyén hangja eltűnik."
+     },
+     {
+      "k": "p",
+      "t": "Az identitás építése apró választásokkal kezdődik: mit szeretsz enni, milyen zenét hallgatsz, mit olvasnál, mivel töltenéd a szabadidődet, ha senki nem kérdezné. Sok összefonódott ember nehezen válaszol ezekre, mert évekig a másik igényeihez igazodott. Érdemes kis jegyzetfüzetet vezetni a „saját válaszaimról”, és fokozatosan bővíteni. A kapcsolat ettől nem gyengül, hanem két külön ember közötti kapcsolattá válhat, ami hosszú távon tartósabb lehet, mint az, amelyikben mindkét fél a másikban oldódik fel."
+     }
+    ],
+    "words": 200
+   },
+   {
+    "h": "Határok és kötődés: nem ugyanaz a távolság",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az összefonódás sémájáról szóló beszélgetésekben gyakori félreértés, hogy a cél a távolság. A cél nem a kapcsolatok lazítása, hanem az, hogy a közelség mellett legyen saját döntés, saját vélemény és saját idő."
+     },
+     {
+      "k": "p",
+      "t": "A határ két dolgot választ el: ami a másiké, és ami a tiéd. A kapcsolatban sok minden közös, ugyanakkor van olyan terület, amelyen te vagy az illetékes: a testi állapotod, a munkád, a barátaid, a pénzed egy része, az érzéseid. Ha ezt a területet a másik átveszi vagy te adod át, az összefonódás tárgyilagos jele.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "**A határ nem fal.** Egy jó határ átjárható: beszélhetsz róla, módosíthatod, és a másik is látja. Aki határt húz, nem büntet, hanem tájékoztat arról, mire van szüksége."
+     },
+     {
+      "k": "p",
+      "t": "**A határ nem azonnali.** Ha évek óta az a minta, hogy mindent megbeszéltek, a változás eleinte kellemetlen lesz mindkét félnek. Érdemes előre jelezni: „szeretnék ebben egyedül dönteni, és utána elmesélem.”"
+     },
+     {
+      "k": "p",
+      "t": "**A határ nem bűntudat nélküli.** A bűntudat jellemzően megjelenik, és nem azt jelzi, hogy rosszat teszel, hanem hogy a régi szabályokon változtatsz. Kibírható, és idővel alábbhagy."
+     },
+     {
+      "k": "p",
+      "t": "Egy nő megbeszéli az anyjával, hogy a heti telefon marad, de a ruhaválasztásról és az étkezésről többet nem kérdezik egymást. Az első hónap feszült, a harmadik hónapban az anya spontán érdeklődni kezd a munkájáról.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Mi az, amit a másik felé „elmondasz”, mert megszoktad, nem pedig mert ő kéri?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 218
+   },
+   {
+    "h": "Erősségek és vakfoltok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "*Erősségek.* Aki így él, gyakran nagyon empatikus, lojális, gondoskodó és kapcsolatorientált. Jól érzékeli mások érzéseit, és mély kapcsolatokat tud építeni."
+     },
+     {
+      "k": "p",
+      "t": "*Vakfoltok.* Az egyik, hogy a saját igényeid kevésbé hallhatók, ezért a környezeted sem ismerheti őket. A másik, hogy a másik érzelmeit nemcsak megérted, hanem átveszed, és ez kimerítő lehet. A harmadik, hogy a kapcsolat a másik változása vagy távozása esetén a saját identitásod bizonytalanságát is előhozza."
+     }
+    ],
+    "words": 66
+   },
+   {
+    "h": "Megkülönböztetés",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Funkcionális függőség.** Ott a hétköznapi cselekvés bizonytalansága a lényeg, itt az érzelmi határok elmosódása."
+     },
+     {
+      "k": "p",
+      "t": "**Elhagyatottság.** Az elhagyatottságnál a távozástól való félelem a lényeg, az összefonódásnál a különválás érzése: „ha eltávolodom, nem létezem”."
+     },
+     {
+      "k": "p",
+      "t": "**Leigázottság és önfeláldozás.** Ezeknél a másik igényeihez való alkalmazkodás a központ. Az összeolvadásnál ennél több: a másik érzéseit a sajátodnak éled meg."
+     },
+     {
+      "k": "p",
+      "t": "**Kulturális közelség.** Ha a családod szoros, és ez mindenkinek természetes és jó, az nem feltétlenül séma. A különbség az, hogy a közelség választott vagy kényszerű, és hogy te mennyire tudsz külön döntéseket hozni."
+     },
+     {
+      "k": "p",
+      "t": "**Gondozói helyzet.** Ha a szülőd vagy a partnered tényleg beteg és gondozásra szorul, az összefonódás részben a helyzetből ered; a séma és a valóság összefonódik."
+     },
+     {
+      "k": "p",
+      "t": "**Nem biztonságos kapcsolat.** Ha az összefonódás mellett kontroll, fenyegetés vagy erőszak van, az nem séma-kérdés: kérj segítséget."
+     }
+    ],
+    "words": 129
+   },
+   {
+    "h": "Alacsony, közepes és magas pontszám",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A hatfokú tételekből átlagot számolunk. A 2,7 alatti és a 4,3 fölötti sáv a tartomány szélső harmada, ezt a beosztást mi döntöttük el."
+     },
+     {
+      "k": "p",
+      "t": "**Alacsony.** A közelség és az önállóság egyensúlyban van: a kapcsolataidban külön emberként tudsz maradni."
+     },
+     {
+      "k": "p",
+      "t": "**Közepes.** Bizonyos kapcsolatokban (szülő, partner, közeli barát) erősebb az összefonódás, máshol nem. Érdemes megnézni, melyik kapcsolatban nehéz a határok megtartása."
+     },
+     {
+      "k": "p",
+      "t": "**Magas.** Az összefonódás érzése sokszor jelen van, és befolyásolja a döntéseidet. Ez nem betegség, és nem a kapcsolatod hibája; érdemes a saját hangoddal és határaiddal foglalkozni, szükség esetén szakemberrel. A kérdőív a pillanatnyi állapotot rögzíti: egy válság, betegség vagy veszteség átmenetileg megemelheti."
+     }
+    ],
+    "words": 99
+   },
+   {
+    "h": "Esetek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A szereplők kitaláltak; a helyzetek az összefonódás lehetséges megjelenéseit mutatják, nem a te életedet."
+     },
+     {
+      "k": "h3",
+      "t": "Eszter, 28 éves, tanárnő"
+     },
+     {
+      "k": "p",
+      "t": "Eszter naponta többször beszél az édesanyjával. Mindent megbeszélnek: a munkát, a barátokat, a párkapcsolati nehézségeket. Amikor Eszter egy külföldi ösztöndíjra pályázna, az édesanyja szomorúan azt mondja: „Persze, menj, csak nem tudom, hogyan fogok boldogulni.” Eszter visszalép."
+     },
+     {
+      "k": "p",
+      "t": "Eszter a behódolás útján jár: a saját terve a másik érzelmi igényének rendelődik alá. Az anyja valóban magányos, és a szeretet is valós, a séma azonban azt súgja, hogy a távolság árulás.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Egy barátnője megkérdezi:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Ha nem lenne bűntudatod, elmennél?”",
+       "„Igen. De nem tudom elképzelni, hogy ne legyen.”",
+       "„Akkor lehet, hogy a bűntudat és a döntés két külön dolog.”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Eszter elmondja az édesanyjának, hogy pályázik. Az anyja sír, majd néhány nap múlva megkérdezi, hogy segíthet-e valamiben. Eszter nem tudja, mi lesz a kimenetel, de az első alkalommal érzi, hogy a döntés az övé."
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? A bűntudat és a döntés különválasztása. A bűntudat jelezheti a szeretetet, de nem kötelező szabály."
+     },
+     {
+      "k": "p",
+      "t": "Melyik terved vár arra, hogy a bűntudatod elmúljon?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Dániel, 36 éves, informatikus"
+     },
+     {
+      "k": "p",
+      "t": "Dániel a párjával tizenkét éve él együtt. Mindent közösen csinálnak: a barátaik közösek, a hobbijuk közös, a döntések is. Amikor a párja egy hétvégére egyedül szeretne menni egy túrára, Dánielben pánik ébred. „Mit csináljak nélküled?”, kérdezi. A párja megsértődik."
+     },
+     {
+      "k": "p",
+      "t": "Dániel az összeolvadás és az elhagyatottságtól való félelem keverékét éli: a másik távolléte az identitását is megrendíti. A kapcsolat szeretetteljes, de a határok hiánya mindkettőjüket szorítja.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Egy pszichológus megkérdezi:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Mi történik veled, amikor ő nincs ott?”",
+       "„Mintha eltűnnék. Nem tudom, mit kezdjek az idővel.”",
+       "„Mi az, amit régen szívesen csináltál egyedül?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Dániel emlékszik, hogy gimnazistaként rajzolt. A következő hétvégén, amíg a párja túrázik, megvesz egy vázlatfüzetet. Az első órán feszült, a másodikon már rajzol."
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? Az egyedül töltött idő nem üres, hanem feltöltendő. A saját érdeklődés újrafelfedezése az identitás egyik támasza."
+     },
+     {
+      "k": "p",
+      "t": "Mit csináltál régen szívesen egyedül, amit azóta elhagytál?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Gabriella, 52 éves, könyvelő"
+     },
+     {
+      "k": "p",
+      "t": "Gabriella a lányával nagyon szoros kapcsolatban él. A lány huszonhat éves, de Gabriella minden lépését követi, naponta többször ír neki, és nehezen viseli, ha a lánya nem válaszol. Amikor a lány elköltözik a párjához, Gabriella napokig nem tud aludni. Közben tudja, hogy ez nem helyes, de nem tud mit tenni."
+     },
+     {
+      "k": "p",
+      "t": "Gabriella szülőként éli át az összefonódást: a lánya élete az ő identitása része lett. A séma és az anyai szeretet itt összeolvad, és a távolodás a saját értékének elvesztéseként jelenik meg.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A lánya egy hétvégén azt mondja:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Anya, szeretlek, de az üzenetek száma nyomasztó.”",
+       "„Csak aggódom érted.”",
+       "„Tudom. De szeretném, ha megbíznál bennem.”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Gabriella csoportterápiára jelentkezik. Az első alkalmakon hallja, hogy másoknál is ugyanez a minta. Fokozatosan csökkenti az üzeneteket, és közben egy régi hobbit, a hímzést kezdi újra."
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? A szülői oldalon is megjelenik a séma, és itt a megoldás szintén a saját élet újrafelépítése. A lány kérése nem elutasítás, hanem határ."
+     },
+     {
+      "k": "p",
+      "t": "Mi töltené ki az idődet és az energiádat, ha a másik élete nem lenne a fókuszban?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "p",
+      "t": "**Mit mutat a három történet együtt?** Eszter alkalmazkodik, Dániel pánikol, Gabriella szülőként ragaszkodik. Mindhármuknál valós szeretet áll a háttérben, és a séma ennek az identitásra gyakorolt hatását erősíti. A változás mindhármuknál egy kis lépéssel indult: egy kimondott döntéssel, egy egyedül töltött időszakkal, egy elengedett üzenettel. A kapcsolat nem szűnt meg, hanem átrendeződött."
+     }
+    ],
+    "words": 544
+   },
+   {
+    "h": "Kommunikációs példák",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Példamondatok a határ vagy a külön igény kimondására; nem kötelező, nem is teljes."
+     },
+     {
+      "k": "ul",
+      "items": [
+       "Ehelyett: „Ahogy te szeretnéd.” Próbáld így: „Én ezt szeretném, és kíváncsi vagyok, te mit gondolsz.”",
+       "Ehelyett: lemondás a bűntudat miatt. Próbáld így: „Szeretném megtenni, és tudom, hogy neked nehéz lesz. Hogyan tudunk ebben együtt lenni?”",
+       "Ehelyett: állandó beszámolás. Próbáld így: „Ezt a témát most magamnak tartom meg, később talán elmondom.”",
+       "Ehelyett: hirtelen szakítás. Próbáld így: „Több időre van szükségem magamra, de fontos vagy nekem.”",
+       "Ehelyett: a másik érzelmeinek átvétele. Próbáld így: „Látom, hogy szomorú vagy. Itt vagyok, de most nem tudom megoldani helyetted.”"
+      ]
+     }
+    ],
+    "words": 96
+   },
+   {
+    "h": "Gyakorlatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A gyakorlatok kicsik. Ha túl nagy a bűntudat vagy a feszültség, állj meg, és beszélj egy külső, megbízható emberrel."
+     },
+     {
+      "k": "h3",
+      "t": "1. Az én és a te különválasztása"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* felismerni, mi a saját érzésed, és mi a másiké. *Időtartam:* 10 perc."
+     },
+     {
+      "k": "p",
+      "t": "Idézz fel egy helyzetet, amikor átvetted a másik hangulatát. Írd le két oszlopba: mit érzett a másik, és mit érzel te. Nézd meg, hol esik egybe, hol különbözik."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* nem az együttérzést kell csökkenteni, az érték."
+     },
+     {
+      "k": "h3",
+      "t": "2. Saját döntés"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a saját hang gyakorlása. *Időtartam:* egy hét."
+     },
+     {
+      "k": "p",
+      "t": "Válassz egy kisebb döntést (étel, program, könyv), és hozd meg anélkül, hogy megkérdeznéd a másik véleményét. Figyeld meg a bűntudatot és a megkönnyebbülést."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* kis tétű döntéssel kezdj. Ha a másik reakciója bántó vagy fenyegető, kérj segítséget."
+     },
+     {
+      "k": "h3",
+      "t": "3. Magánidő"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* az egyedül töltött idő újrafelfedezése. *Időtartam:* hetente 1-2 óra."
+     },
+     {
+      "k": "p",
+      "t": "Szervezz magadnak rendszeres, rövid, egyedül töltött időt, amely valamilyen számodra fontos tevékenységről szól. Ne szervezd át a másik kérésére. Figyeld meg, mi történik."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* ha az egyedüllét erős pánikot vagy üresség-érzést vált ki, beszélj szakemberrel."
+     },
+     {
+      "k": "h3",
+      "t": "4. A határmondat"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a határ kimondásának gyakorlása. *Időtartam:* 10 perc előkészület."
+     },
+     {
+      "k": "p",
+      "t": "Írj le egy mondatot, amellyel egy kisebb helyzetben határt jelölnél („ezt most nem szeretném megbeszélni”). Mondd el magadnak hangosan, majd egy biztonságos helyzetben a másiknak."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* ha a másik megfélemlítően reagál, ne vállald egyedül; kérj segítséget."
+     }
+    ],
+    "words": 222
+   },
+   {
+    "h": "Gyakori nehézségek a változtatás közben",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**A másik reakciója.** Ha egy kapcsolatban megszokás volt a mindenről való beszámolás, a változás miatt a másik is kérdezhet: „Haragszol? Mi történt?” Érdemes előre, nyugodtan elmondani, hogy nem haragszol, csak szeretnél egy kis saját teret."
+     },
+     {
+      "k": "p",
+      "t": "**A saját üresség érzése.** Amikor az első egyedül hozott döntés után megnyugvás helyett bizonytalanság jön, az nem azt jelenti, hogy rosszul tetted. Az üresség gyakran a régi összekapcsoltság hiánya, és idővel a saját preferenciák helyét kezdi betölteni."
+     },
+     {
+      "k": "p",
+      "t": "**A visszalépés kísértése.** Egy-egy nehéz héten a régi mintához nyúlás megszokott lépés. Nem kudarc, ha ez megtörténik; a következő döntésnél újra elindulhatsz."
+     },
+     {
+      "k": "p",
+      "t": "**A közös érték megtartása.** A cél nem a távolodás: a közös ebédek, a napi hívások és a közös tervek maradhatnak, ha választásként maradnak, nem kötelességként."
+     },
+     {
+      "k": "p",
+      "t": "Ha holnap egyetlen döntést csak a saját véleményed alapján hoznál meg, melyik lenne az, és mitől félnél leginkább a kimondás előtt? A válasz megmutatja, hol a legerősebb az összefonódás hatása, és honnan érdemes elindulni.",
+      "layer": "kérdés"
+     },
+     {
+      "k": "p",
+      "t": "**Gyakorlati megjegyzés a mérés értelmezéséhez.** A skála magas pontszáma nem jelenti, hogy a kapcsolataid károsak. Sok kulturális és családi környezetben a szoros összetartozás érték, és a séma ott kezdődik, ahol a közelség már nem választás, hanem kényszer vagy félelem."
+     }
+    ],
+    "words": 192
+   },
+   {
+    "h": "Szakirodalom és korlátok",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A fejezet az enmeshment séma és a társas szorongás kapcsolatát (Cohen és mtsai), a családi összefonódás és a serdülők érzelmi szabályozását (64 fiatal), valamint a szoros családi kapcsolatok kulturálisan eltérő jelentését (98 koreai bevándorló család) vizsgáló kutatásokra épül, kiegészítve a szülői bevonódásról szóló áttekintésekkel. Kis és közepes mintákról van szó, többségük keresztmetszeti.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Korlátok. A szöveg helyi fordításra épül, szakmai lektor nem nézte át, a sávok saját megállapodások. Az összefonódás kulturálisan eltérően értelmezhető, a fejezet nem normatív a családi közelségre. Nem diagnosztizál. Ha az összefonódás mellé kényszer, erőszak, tartós reménytelenség vagy önsértő gondolat társul, fordulj háziorvoshoz, pszichológushoz vagy bizalmas emberhez. A 116-123-as Lelki Elsősegély vonal éjjel-nappal hívható, közvetlen veszélyben a 112."
+     }
+    ],
+    "words": 110
+   }
+  ]
+ },
+ "ysq.fa": {
+  "id": "ysq.fa",
+  "title": "Teljesítmény kudarc",
+  "instrument": "ysq",
+  "tier": "A",
+  "status": "mintafejezet",
+  "review": "nincs",
+  "updated": "2026-12-14",
+  "sources": [
+   "schema",
+   "origins81",
+   "limburg2017",
+   "kim2011",
+   "macbeth2012"
+  ],
+  "related": [
+   "ysq.ds",
+   "ysq.us",
+   "ysq.su",
+   "ysq.si"
+  ],
+  "sections": [
+   {
+    "h": "Röviden",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Megkaptad az eredményt: jó lett, sőt, a csoport egyik legjobbja. Egy percig örülsz, aztán jön a gondolat: biztos könnyű volt a feladat, vagy csak szerencséd volt. Közben már a következő megmérettetésre gondolsz, ahol minden ki fog derülni. A siker nem pihenést hozott, hanem a következő vizsga lehetőségét.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A teljesítmény kudarc sémája azt a tartós meggyőződést írja le, hogy a képességeim elmaradnak másokétól, ezért előbb-utóbb kudarcot vallok, vagy már most kudarcot vallok, akár a tanulásban, a munkában, a sportban vagy a hétköznapi feladatokban. Nem arról van szó, hogy valaki valóban gyengébben teljesít: a séma a hozzáértés megítélését színezi át.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "A pontszám a vélekedésedet rögzíti, a tényleges eredményességedről nem mond semmit, és azt sem, hogy a környezeted elvárásai ésszerűek-e."
+     },
+     {
+      "k": "p",
+      "t": "Mikor éreztél utoljára valódi elégedettséget egy eredményed után, és mi történt utána?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "p",
+      "t": "A séma sokszor éppen a legjobban teljesítőket is utoléri: a kimagasló eredmény mellett az a gyanú maradhat meg, hogy a következő alkalommal kiderül az igazság. Ezért a kudarcérzés nem mindig a gyenge teljesítmény következménye."
+     }
+    ],
+    "words": 163
+   },
+   {
+    "h": "Mit mér a skála, és mit nem",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A tételek azt firtatják, mennyire érzed magad elmaradottnak tudásban, ügyességben vagy eredményben másokhoz képest, és mennyire számítasz arra, hogy a következő próba is rosszul sül el. Az átlag hatfokú válaszokból áll össze. A háttere Young sématerápiás elmélete; a magyar szöveg saját fordítás, tételenként senki nem vetette össze az angol eredetivel."
+     },
+     {
+      "k": "p",
+      "t": "A skála három félreértéssel szemben érdemel óvatosságot. Nem a tényleges teljesítményedet méri, hanem a róla alkotott meggyőződésedet, és a kettő közötti eltérés gyakran nagy: kiváló eredményekkel rendelkező emberek is magas pontszámot kaphatnak. Nem méri a motivációdat vagy az akaraterődet. És nem dönti el, hogy egy adott kudarcod mögött képességhiány, rossz körülmény vagy pusztán szerencsétlenség áll-e."
+     }
+    ],
+    "words": 105
+   },
+   {
+    "h": "Hogyan működik",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A séma egyfajta belső könyvelőként viselkedik: a sikert a „szerencse” rovatba, a hibát a „bizonyíték” rovatba írja. Mivel a hiba ott marad, a siker pedig elillan, az egyenleg mindig negatív."
+     },
+     {
+      "k": "p",
+      "t": "A főnököd szerint a prezentációd jó volt, két ponton viszont pontosítani kell. Te csak a két pontot hallod. Este átírod az egészet, hajnalig dolgozol, és másnap kimerülten, de megnyugodva adod le. A főnök nem érti, miért kellett ennyit dolgoznod, és legközelebb nagyobb feladatot bíz rád. Te ebből azt veszed ki, hogy a félelmed jogos volt: csak az utolsó pillanatban mentettél meg valamit.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A perfekcionizmus és a pszichopatológia kapcsolatát vizsgáló metaanalízis 284 vizsgálatot (2047 hatásméretet) elemzett. Az eredmények szerint mind a perfekcionista törekvések, mind a perfekcionista aggodalmak összefüggést mutattak a különböző pszichés zavarok tüneteivel, ami a szerzők szerint a perfekcionizmus transzdiagnosztikus szerepére utal. A kapcsolat korrelációs, a séma és a perfekcionizmus nem azonos fogalom.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Ebből az következhet, hogy a magas mérce és a kudarctól való félelem együtt különösen megterhelő, mert a siker nem csökkenti a félelmet, a kudarc pedig megerősíti. Érdemes két dolgot szétválasztani: a törekvést (amely lehet egészséges) és az aggodalmat (amely a sérülékenységet jelzi).",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Két helyen lehet közbeavatkozni: ha az eredményről szóló belső ítéletet észreveszed, és ha a „még többet kell dolgoznom” reflex helyett előre kijelölt, kisebb lépést választasz."
+     },
+     {
+      "k": "p",
+      "t": "A kudarcsémát a figyelem szelektivitása is táplálja. Aki az eredményeit „szerencsének” könyveli el, a hibáit pedig „bizonyítéknak”, az idővel egyoldalú képet épít: a siker kivételnek, a kudarc szabálynak tűnik. Ez a belső könyvelés nem tudatos döntés, hanem begyakorolt értelmezési szokás, és éppen ezért lehet változtatni rajta: ha tudatosan két oszlopba írod az eredményeket és az okaikat, hamar látszik, mennyire nem egyenlő a mérleg."
+     }
+    ],
+    "words": 273
+   },
+   {
+    "h": "Honnan alakulhat ki",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A múltadról a kérdőív semmit sem tud, ezért ami következik, csak hipotézis."
+     },
+     {
+      "k": "p",
+      "t": "Az elmélet szerint a séma olyan helyzetekből táplálkozhat, amelyekben a gyereket sokat hasonlították másokhoz, szigorúan értékelték, a hibáit kiemelték, a sikert természetesnek vették, vagy ahol a szeretet a teljesítménytől függött. Hatása lehet annak is, ha a gyerek tanulási nehézséggel, figyelemzavarral vagy lassabb tempóval küzdött, de ezt senki nem ismerte fel, és ő magát tartotta „butának”. Szerepe lehet egy korábbi, nyilvános kudarcnak (felelés, vizsga, kiesés) is.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Az ártalmas gyerekkori élményekről és a sémákról szóló metaanalízis kapcsolatot talált kettejük között. Mivel az adatok többnyire emlékekre épülnek és keresztmetszetiek, a teljesítményérzés eredetéről egyénre szabottan nem mondanak semmit.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Az utak keveredhetnek. Egy tehetséges gyerek, akit folyton a testvéréhez mértek, úgy is megtanulhatta, hogy sosem elég jó. Egy másik, akinek a tanulás valóban nehezebben ment, a felnőttek bírálatából vonhatta le a következtetést. Felnőttként egy elbocsátás, egy megbukott vizsga vagy egy kiégés is felélesztheti a mintát. És az is lehet, hogy a mostani környezet valóban túl magas vagy változó elvárásokat támaszt.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Egy nagy metaanalízis szerint a szégyen szorosabban kötődik a depressziós tünetekhez, mint a bűntudat. Ez nem a kudarcsémáról szól, mégis jelzi: a kudarc akkor fáj igazán, ha a tett helyett az egész személyről szóló ítéletté lesz.",
+      "layer": "kutatás"
+     }
+    ],
+    "words": 203
+   },
+   {
+    "h": "Kielégítetlen szükségletek és belső konfliktus",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A séma mögött a kompetencia és a biztonságos próbálkozás szükséglete áll: az a tapasztalat, hogy megpróbálhatsz valamit, elronthatod, és ettől még értékes maradsz."
+     },
+     {
+      "k": "p",
+      "t": "**Támogatott próbálkozás.** A gyerek akkor tanul meg bízni a képességeiben, ha hibázhat, és a felnőtt segít kijavítani, nem pedig megszégyeníti."
+     },
+     {
+      "k": "p",
+      "t": "**Pontos visszajelzés.** Az a tapasztalat, hogy a dicséret és a bírálat a konkrét teljesítményről szól, nem az egész emberről."
+     },
+     {
+      "k": "p",
+      "t": "**A lassabb tempó helye.** Az a lehetőség, hogy valamit nem azonnal értesz meg, és ez nem tesz kevesebbé."
+     },
+     {
+      "k": "p",
+      "t": "A belső konfliktus gyakran ez: szeretnél jó lenni, mert a siker biztonságot ígér, ugyanakkor azt hiszed, hogy a próbálkozás leleplezi a hiányosságaidat. Ha vállalsz, szembesülsz a kudarc kockázatával. Ha nem vállalsz, nem kaphatsz bizonyítékot arra, hogy képes vagy rá. Mindkét út a séma felé tereli a következtetést.",
+      "layer": "modell"
+     }
+    ],
+    "words": 127
+   },
+   {
+    "h": "Hogyan néz ki a kudarcfélelem a testben",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A teljesítménnyel kapcsolatos félelem gyakran feszültségként, gyomorszorításként, alvásproblémaként jelentkezik. Sokan vizsga vagy beadás előtt rosszul vannak, mások halogatnak, és az utolsó pillanatban kapkodnak. Van, aki elkészülés után sem tud megnyugodni, és újra meg újra ellenőrzi a munkáját. A testi jelzés abban segít, hogy korán észrevedd: a félelem nem azt jelenti, hogy rosszul csinálod, hanem hogy fontos neked. A különbség sokat számít, mert az első leállít, a második mozgásba hozhat."
+     }
+    ],
+    "words": 69
+   },
+   {
+    "h": "Siker és kudarc másképp mérve",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A kudarcérzés gyakran egyetlen mércére épül: az eredményre. Pedig minden teljesítménynek három összetevője van, amelyek közül kettő rajtad kívül vagy csak részben rajtad múlik. Az első a ráfordított munka és a tudás, amelyet befolyásolhatsz. A második a körülmények: ki értékel, mennyi idő van, milyen az aznapi állapotod, mekkora a verseny. A harmadik a szerencse. Ha egy kudarc után mindhárom tényezőt végiggondolod, a „hibás vagyok” helyett gyakran konkrét, javítható kérdés marad: több időre volt szükség, más felkészülési mód kellett, vagy egyszerűen nehéz volt a helyzet."
+     },
+     {
+      "k": "p",
+      "t": "Hasznos az „elég jó” mérce is. Nem arról van szó, hogy leszállítod az igényed, hanem hogy előre meghatározod, mi számít kielégítő eredménynek, és ennél megállsz. Aki mindig a lehető legjobbat követeli, sosem mondhatja, hogy kész van. Egy előre kitűzött, konkrét határ legalább lehetőséget ad a befejezésre és az elégedettségre."
+     },
+     {
+      "k": "p",
+      "t": "Végül érdemes különválasztani az eredményt a tanulástól. Aki kezd valamit, szükségszerűen hibázik; a hibák a tanulási folyamat természetes részei. Ha a hibát információnak tekinted („itt még nem megy”), nem pedig ítéletnek („nem vagyok jó”), a következő próbálkozás kisebb félelemmel jár."
+     }
+    ],
+    "words": 173
+   },
+   {
+    "h": "A halogatás és a séma",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A halogatás sokszor a kudarcfélelem leggyakoribb látható jele. Aki fél attól, hogy a munkája nem lesz elég jó, hajlamos az utolsó pillanatra hagyni, mert így a gyenge eredményt a kevés időre foghatja, nem a képességeire. Ez rövid távon védi az önképet, hosszú távon viszont megerősíti a sémát, mert a kapkodás tényleg rosszabb eredményhez vezet."
+     },
+     {
+      "k": "p",
+      "t": "A kiút nem az akaraterő fokozása, hanem a feladat felosztása és a kezdés megkönnyítése. Az első lépés legyen olyan kicsi, hogy a félelem alig reagáljon rá: megnyitni a dokumentumot, felírni három pontot, megnézni az első kérdést. A kezdés után a feszültség jellemzően csökken, mert a feladat valósága kisebb, mint a róla alkotott kép. Érdemes megfigyelni és feljegyezni ezt a tapasztalatot is: az a gondolat, hogy „nem tudom elkezdeni”, legtöbbször gyorsabban elmúlik a munka közben, mint ahogy a halogatás idején gondolnád."
+     }
+    ],
+    "words": 134
+   },
+   {
+    "h": "Tipikus automatikus gondolatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A kudarcfélelem tipikus belső mondatai; hallhatod őket, anélkül hogy igazat adnál nekik."
+     },
+     {
+      "k": "ul",
+      "items": [
+       "„Úgyis elrontom.”",
+       "„Mindenki jobban csinálja, mint én.”",
+       "„Szerencsém volt, ennyi az egész.”",
+       "„Ha kiderül, hogy nem értek hozzá, vége.”",
+       "„Nem fogom tudni befejezni.”",
+       "„Nem vagyok elég okos ehhez.”",
+       "„Minek kezdjek bele, ha úgysem sikerül?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Az utolsó gondolat azért veszélyes, mert a halogatást indokolja, és a halogatás aztán tényleg rosszabb eredményhez vezet, ami a sémát igazolja."
+     }
+    ],
+    "words": 67
+   },
+   {
+    "h": "Aktiváló helyzetek és fenntartó körök",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Leginkább ott lép működésbe, ahol értékelnek: vizsga, állásinterjú, határidő, nyilvános szereplés, új feladat, összehasonlítás a kollégákkal. A közösségi média is táplálhatja, mert mások eredményei folyamatosan láthatók, a kudarcai pedig nem."
+     },
+     {
+      "k": "p",
+      "t": "A séma a megküzdési stílusoktól függően háromféleképp jelenhet meg.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "**Behódolás.** Elfogadod, hogy gyengébb vagy, és ehhez igazodsz: nem pályázol, a kisebb feladatot választod, a dicséretet elhárítod, és úgy dolgozol, mintha eleve alacsonyabb szinten kellene teljesítened."
+     },
+     {
+      "k": "p",
+      "t": "**Elkerülés.** Halogatsz, kerülöd a kihívásokat, nem mész el a vizsgára, vagy csak olyan helyzetet vállalsz, ahol nincs mit veszíteni. Rövid távú megkönnyebbülést ad, hosszú távon a képességeid kihasználatlanok maradnak."
+     },
+     {
+      "k": "p",
+      "t": "**Túlkompenzálás.** Mindent megteszel, hogy ne legyen hiba: túldolgozod magad, túlkészülsz, minden részletet ellenőrzöl. Gyakran kiváló eredmény születik, de a feszültség nem csökken, mert a siker egyetlen bizonyíték sem."
+     },
+     {
+      "k": "p",
+      "t": "A három stílus közös vonása, hogy elveszi a lehetőséget az új tapasztalatra: aki sosem próbálkozik, nem tudja meg, mire képes. Aki mindig túlkészül, nem tudja meg, elég lett volna-e kevesebb."
+     }
+    ],
+    "words": 152
+   },
+   {
+    "h": "Életterületek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Párkapcsolat.** A kudarcséma a kapcsolatban is megjelenhet: úgy érzed, nem vagy elég jó társ, szülő vagy kereső. Sokan többet vállalnak a kelleténél, hogy bizonyítsanak, vagy elkerülik a közös terveket, mert félnek a kudarctól."
+     },
+     {
+      "k": "p",
+      "t": "**Barátság.** Aki úgy érzi, hogy mások sikeresebbek, eltávolodhat a barátaitól, vagy irigységet és szégyent érezhet, amit nem mer kimondani."
+     },
+     {
+      "k": "p",
+      "t": "**Család.** A családi összehasonlítások, a testvérek, unokatestvérek mércéje sokszor ma is hallható. Érdemes külön tartani, amit akkor mondtak, és amit ma te hiszel."
+     },
+     {
+      "k": "p",
+      "t": "**Munka és tanulás.** Itt a legközvetlenebb a hatása: alulértékelt vállalások, elmaradt előléptetés, halogatás, túlórázás, kiégés. Sokan a képességeiknél alacsonyabb szinten maradnak, mert a következő lépés kitettséggel jár."
+     },
+     {
+      "k": "p",
+      "t": "**Önbecsülés és egészség.** A tartós teljesítménykényszer vagy kudarcfélelem az alvást, az étkezést, a hangulatot is érintheti. Ha a mindennapokat akadályozza, érdemes szakembert keresni."
+     },
+     {
+      "k": "p",
+      "t": "**Sport és hobbi.** A kudarcséma a szabadidős tevékenységekben is megjelenhet: sokan abbahagyják, ami nem megy elsőre, vagy csak olyat vállalnak, amiben már jók. Pedig a hobbi az a terep, ahol a hiba tétje kicsi, és ahol a „nem baj, hogy nem megy” érzés gyakorolható."
+     }
+    ],
+    "words": 169
+   },
+   {
+    "h": "Erősségek és vakfoltok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "*Erősségek.* Sokan közülük szorgalmasak, alaposak, megbízhatóak, és komolyan veszik a feladataikat. A kudarctól való félelem sokszor jó előkészítést és körültekintést hoz, a tapasztalat alázatot."
+     },
+     {
+      "k": "p",
+      "t": "*Vakfoltok.* Az egyik, hogy a sikert külső tényezőnek, a hibát belső hiányosságnak tulajdonítod. A másik, hogy a megoldás mindig „még több munka”, soha nem a „másképp gondolkodás”. A harmadik, hogy a halogatás és a túlzott készülés elzárja az utat az ellenőrzött, elég jó eredmények elől."
+     }
+    ],
+    "words": 69
+   },
+   {
+    "h": "Visszajelzések fogadása",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A kudarcséma torzítja a visszajelzések fogadását. Egy dicséret mellett a figyelem a hozzáfűzött „de”-re ugrik, a kritika pedig az egész személyre szóló ítéletté nő. Érdemes megtanulni, hogyan lehet a visszajelzést ténybeli információvá alakítani."
+     },
+     {
+      "k": "p",
+      "t": "**Először kérj pontosítást.** „Melyik részre gondolsz pontosan?” kérdéssel a kritika konkréttá válik, és kevésbé fenyeget."
+     },
+     {
+      "k": "p",
+      "t": "**Másodszor különítsd el a tartalmat az értékedtől.** „Ez a jelentés pontatlan” nem azonos azzal, hogy „te pontatlan ember vagy”."
+     },
+     {
+      "k": "p",
+      "t": "**Harmadszor írd le a visszajelzésből levonható két javító lépést.** A feladat így előrevisz, nem csak fáj."
+     },
+     {
+      "k": "p",
+      "t": "**Negyedszer jegyezd meg a pozitív visszajelzést is.** Ez ellensúlyozza a séma szelektív emlékezetét: ha a dicséretet nem rögzíted, a mérleg mindig a kritika felé billen."
+     }
+    ],
+    "words": 108
+   },
+   {
+    "h": "Megkülönböztetés",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Könyörtelen mércék.** A mércéknél a szigor a lényeg: „mindig többet kell nyújtanom”. A kudarcsémánál az a meggyőződés áll a középpontban, hogy már most is elmaradok."
+     },
+     {
+      "k": "p",
+      "t": "**Fogyatékosság / szégyen.** A szégyen az embert egészében érinti, a kudarc a teljesítményt. Lehet valaki sikeres, mégis szégyenkező, és lehet szégyenkező nélkül is bukni."
+     },
+     {
+      "k": "p",
+      "t": "**Társas nemkívánatosság.** Ott a társas hatás és a külső a tét, itt a képesség és az eredmény."
+     },
+     {
+      "k": "p",
+      "t": "**Tanulási nehézség vagy figyelemzavar.** Ha a nehézség tartós és tanulási helyzetekben jelentkezik (olvasás, számolás, figyelem), érdemes szakemberrel kivizsgáltatni. Ezeknél a séma másodlagos lehet, és a segítség nem pusztán lelki."
+     },
+     {
+      "k": "p",
+      "t": "**Kiégés vagy depresszió.** Ha a teljesítménykudarc-érzés mellé tartós kimerültség, érdeklődésvesztés, alvás- vagy étvágyzavar társul, érdemes háziorvost vagy pszichológust keresni."
+     }
+    ],
+    "words": 113
+   },
+   {
+    "h": "Alacsony, közepes és magas pontszám",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az átlag a hatfokú tételekből jön ki. A két sávhatár (2,7 és 4,3) a tartomány harmadolása, vagyis szerkesztői konvenció."
+     },
+     {
+      "k": "p",
+      "t": "**Alacsony.** Nagyjából bízol a képességeidben, és a kudarcot is el tudod viselni. Bizonytalanság egy-egy új helyzetben természetes."
+     },
+     {
+      "k": "p",
+      "t": "**Közepes.** Bizonyos területeken (tanulás, munka, sport) erősebb a kudarcérzés, másokon kevésbé. Érdemes megnézni, melyik terület és melyik összehasonlítás okozza a legtöbb nehézséget."
+     },
+     {
+      "k": "p",
+      "t": "**Magas.** A kudarc érzése gyakori társad, és formálja a választásaidat. Ez nem azt jelenti, hogy gyenge vagy, inkább azt, hogy a téma sok erődet viszi el. Érdemes bizalmas emberrel vagy szakemberrel átbeszélni. A kérdőív a mostani állapotot méri: egy friss kudarc vagy elbocsátás ideiglenesen feljebb viheti."
+     }
+    ],
+    "words": 104
+   },
+   {
+    "h": "Esetek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Három kitalált történet jön. Nem diagnosztikus példák, és a te életedhez sem kell igazodniuk."
+     },
+     {
+      "k": "h3",
+      "t": "Flóra, 26 éves, jogász"
+     },
+     {
+      "k": "p",
+      "t": "Flóra kiváló eredménnyel végezte az egyetemet, de minden ügy előtt sokszor átnézi az anyagot. A tárgyalások után hónapokig rágódik a kisebb hibákon. Kollégái szerint az egyik legmegbízhatóbb ügyvéd, ő viszont azt hiszi, csak azért marad el a leleplezés, mert túlórázik."
+     },
+     {
+      "k": "p",
+      "t": "Flóra a túlkompenzálás útját járja: a magas teljesítmény mögött kimerítő készenlét áll. A munkája valóban jó, a séma azonban azt mondja: ennek ára van, és ha abbahagyja, minden kiderül.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Egy mentora megkérdezi:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Ha csak negyven százalékkal készülnél kevesebbet, mi történne?”",
+       "„Az derülne ki, hogy nem vagyok elég jó.”",
+       "„Kinek derülne ki, és mikor?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Flóra egy kisebb ügyben kipróbálja: kevesebb átolvasás, egy előre meghatározott határidővel. Az ügy rendben lezárul. Flóra először nem megkönnyebbülést, hanem szorongást érez, aztán hosszabb idő után egy kis nyugalmat."
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? A kisebb tét lehetővé tette, hogy teszteld a jóslatot. Egy ügy nem bizonyít semmit, de adat."
+     },
+     {
+      "k": "p",
+      "t": "Melyik munkádnál mernéd megpróbálni a gyorsabb, kevésbé tökéletes változatot?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Marcell, 41 éves, műszaki ügyintéző"
+     },
+     {
+      "k": "p",
+      "t": "Marcell tíz éve ugyanazon a beosztáson van. Többször felajánlottak neki előléptetést, de mindig visszalépett, mert „nem biztos, hogy meg tudná csinálni”. Közben gyakran segít kollégáinak, akik később előrébb jutnak nála. Haragszik magára, de nem szól."
+     },
+     {
+      "k": "p",
+      "t": "Marcell az elkerülés és a behódolás között mozog: a nagyobb kihívást kerüli, és a jelenlegi szintet tartja „biztonságosnak”. A visszalépés rövid távon enyhíti a félelmet, de hosszú távon fenntartja a meggyőződést, hogy képtelen lenne rá.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A felesége egy este megkérdezi:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Mi az, amiről azt hiszed, hogy nem tudnád megcsinálni?”",
+       "„Hogy vezetnem kellene másokat. És ha hibázok, mindenki látja.”",
+       "„És hány embert segítettél már úgy, hogy közben vezetted őket?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Marcell eltűnődik. Végül elvállal egy kisebb, ideiglenes projektvezetést. Az első héten feszült, a másodikon észreveszi, hogy amit addig informálisan csinált, az valójában ez volt."
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? Marcell már rendelkezett a szükséges tapasztalattal, de nem vette észre, mert a séma kivette a képességei közül."
+     },
+     {
+      "k": "p",
+      "t": "Mit csinálsz már most, amit másoknak is hasznosnak találsz, de saját magad nem számolsz?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Anna, 17 éves, gimnazista"
+     },
+     {
+      "k": "p",
+      "t": "Anna tanulási nehézséggel küzd (olvasás), de ezt nem vallja be senkinek. A dolgozatokra hosszan készül, mégis sokszor gyengén sikerülnek. A tanárai szerint lusta, ő pedig kezd ebben hinni. A következő félévben jelentkezni akar egy kiválasztott tárgyra, de nem meri."
+     },
+     {
+      "k": "p",
+      "t": "Annánál a séma és a valós nehézség összefonódik: a tanulási zavar valós, de a „buta vagyok” következtetés nem következik belőle. A teljesítményt rontja, hogy a megoldást a „még többet kell tanulnom” jelenti, nem a tanulási módszer vagy a támogatás.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Egy iskolapszichológus megkérdezi:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Mikor olvasol könnyebben, és mikor nehezebben?”",
+       "„Ha hangosan olvasom, vagy ha meghallgatom. Gyorsan feledkezem a sorokról.”",
+       "„Ez a tanulási stílusról és az olvasás nehézségéről is szól, nem arról, hogy buta vagy.”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Anna megbeszéli a tanáraival a vizsgálatot, és egy hónap múlva megkapja az első támogatott módszert. A jegyei nem ugrásszerűen javulnak, de Anna először mondja azt: „nem lusta vagyok, máshogy kell tanulnom.”"
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? A segítség keresése nem a kudarc beismerése volt, hanem a probléma pontos megnevezése."
+     },
+     {
+      "k": "p",
+      "t": "Mi az, amiben valódi nehézséged van, és amiről nem kértél még segítséget?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "p",
+      "t": "**Mit mutat a három történet együtt?** Flóra túldolgozza magát, Marcell visszalép, Anna elbújik a nehézsége mögött. Mindhármuknál volt valós alap, és a séma ebből az egész személyre szóló következtetést vonta le. A változást nem a nagy siker hozta, hanem egy kisebb, kontrollált próbálkozás vagy a nehézség pontos megnevezése."
+     }
+    ],
+    "words": 557
+   },
+   {
+    "h": "Kommunikációs példák",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Kipróbálható mondatok, amelyekkel a bizonytalanság kimondható anélkül, hogy kudarcnak élnéd meg."
+     },
+     {
+      "k": "ul",
+      "items": [
+       "Ehelyett: „Biztos elrontom.” Próbáld így: „Ebben bizonytalan vagyok, megnézem, hol kérhetek segítséget.”",
+       "Ehelyett: a dicséret elhárítása. Próbáld így: „Köszönöm, sok munka volt benne.”",
+       "Ehelyett: a vállalás elutasítása. Próbáld így: „Ezt még nem csináltam, de szívesen kipróbálom.”",
+       "Ehelyett: a hiba titkolása. Próbáld így: „Elrontottam ezt, így javítom.”",
+       "Ehelyett: „majd valamikor.” Próbáld így: „Ma tíz percet foglalkozom vele.”"
+      ]
+     }
+    ],
+    "words": 67
+   },
+   {
+    "h": "Gyakorlatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A lépések szándékosan kicsik. Ha a feszültség túl nagy, hagyd félbe, és fordulj egy megbízható emberhez vagy szakemberhez."
+     },
+     {
+      "k": "h3",
+      "t": "1. Siker- és hibanapló"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* kiegyenlíteni a belső könyvelést. *Időtartam:* két hétig napi 3 perc."
+     },
+     {
+      "k": "p",
+      "t": "Írd fel naponta egy sikeredet, bármilyen kicsit, és egy hibádat. A hibához írd mellé, mit tanultál belőle, és mi javítható. Két hét múlva olvasd át a kettőt együtt."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* ha nehezen jut eszedbe siker, kérd meg valakit, aki ismer, hogy emlékeztessen."
+     },
+     {
+      "k": "h3",
+      "t": "2. Elég jó előkészület"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a túlkészülés tesztelése. *Időtartam:* egy feladat."
+     },
+     {
+      "k": "p",
+      "t": "Válassz egy kisebb tétű feladatot. Előre döntsd el, mennyi időt szánsz rá (például a szokásos időd 70%-át). Tartsd magad hozzá, és figyeld meg az eredményt és a szorongásodat."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* ne olyan feladattal kezdj, amelynek komoly következménye lehet."
+     },
+     {
+      "k": "h3",
+      "t": "3. Tények és ítéletek"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* szétválasztani, mi történt, és mit gondolsz róla. *Időtartam:* 10 perc."
+     },
+     {
+      "k": "p",
+      "t": "Írd le egy kudarcélményedet két oszlopba: mi történt (tények), és mit mond ez rólad (ítélet). Keress egy másik magyarázatot is."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* ha az ítéletek oszlopa túl nehéz, tedd félre, és beszélj valakivel."
+     },
+     {
+      "k": "h3",
+      "t": "4. Levél a kudarc után"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* együttérző hang hozzáadása. *Időtartam:* 15 perc."
+     },
+     {
+      "k": "p",
+      "t": "Fogalmazz meg egy levelet egy barátodnak, aki ugyanazt a kudarcot élte át, mint te. Mi lenne benne? Aztán olvasd el úgy, mintha neked szólna."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* ha fájdalmas a levélírás, szüneteltesd, és keress támaszt."
+     }
+    ],
+    "words": 218
+   },
+   {
+    "h": "Mit jelent a „jó elég”?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Ha holnapra döntened kellene arról, mi az a három dolog, amiben szeretnél fejlődni, és mi az a három, amiben már elég jó vagy, melyik lista lenne könnyebb? A különbség sokat elárul arról, hol vezeted a mérleget szigorúbban, és hová érdemes vinni a figyelmed.",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 43
+   },
+   {
+    "h": "Szakirodalom és korlátok",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A fejezet a perfekcionizmus és a pszichés zavarok összefüggéséről szóló metaanalízisre (284 vizsgálat), a szégyen és a depresszió kapcsolatát vizsgáló áttekintésre (108 vizsgálat) és az önegyüttérzés szerepét összegző elemzésre épül. Egyik sem a sémát méri, mindegyik csoportszintű adat.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Az önegyüttérzés és a pszichés tünetek közti kapcsolat 14 vizsgálat összesítésében erős negatív összefüggést mutatott (r = −0,54). Ez azt jelzi, hogy kevesebb önostorozás és több önelfogadás együtt jár a kisebb tünetterheléssel, de nem bizonyítja, hogy a gyakorlat okozza a javulást.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Korlátok. A fordítás saját, szakmai lektor nem nézte át, a sávok szerkesztői megállapodások, az idézett kutatások főként keresztmetszetiek. A fejezet nem diagnózis, és nem pótol segítséget. Ha a kudarcérzés mellé tartós kimerültség, reménytelenség, önsértő gondolat vagy tanulási nehézség társul, fordulj háziorvoshoz vagy pszichológushoz. A 116-123-as Lelki Elsősegély vonal éjjel-nappal hívható, közvetlen veszélyben a 112."
+     }
+    ],
+    "words": 132
+   }
+  ]
+ },
  "ysq.ma": {
   "id": "ysq.ma",
   "title": "Bizalmatlanság / abúzus",
@@ -1717,7 +3671,6 @@ export const chapters={
    "schema",
    "origins81",
    "may2022",
-   "saggino2018",
    "spithoven2017",
    "xu2024",
    "vaillancourt2023",
@@ -1772,11 +3725,6 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Olasz nyelvű adatok (148 klinikai, 918 nem klinikai személy) alapján az egyes skálák következetesek voltak, a modell szerkezeti illeszkedése azonban csak részleges. Magyar mintán végzett ellenőrzésről nem tudunk.",
-      "layer": "kutatás"
-     },
-     {
-      "k": "p",
       "t": "Három félreértést érdemes elkerülni. A magas szám nem jelent paranoiát vagy személyiségzavart. A szám nem emlékezet: a mai ítéleted, nem a régi események jegyzőkönyve. És a skála nem mondja meg, hogy a gyanakvásod jogos-e. Ha valóban kihasználtak vagy bántottak, a körültekintésed érthető és értékes, még akkor is, ha a kérdőívben magas értéket hoz."
      },
      {
@@ -1784,7 +3732,7 @@ export const chapters={
       "t": "Fontos különbség: ha jelenleg is bántalmaznak, fenyegetnek vagy kényszerítenek valamire, akkor nem a séma a kérdés. Ebben az esetben a biztonságod a fontos. Kérj segítséget egy megbízható embertől, háziorvostól vagy szakembertől, közvetlen veszély esetén hívd a 112-t."
      }
     ],
-    "words": 169
+    "words": 141
    },
    {
     "h": "Hogyan működik",
@@ -1821,7 +3769,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Az eredetről óvatosan érdemes beszélni, mert a kérdőív nem mutatja meg, mi történt veled, és többféle út vezethet idáig."
+      "t": "Hogy honnan ered a gyanakvás, azt a kérdőív nem tudja megmondani; a következők lehetséges magyarázatok."
      },
      {
       "k": "p",
@@ -1844,7 +3792,7 @@ export const chapters={
       "layer": "kutatás"
      }
     ],
-    "words": 199
+    "words": 195
    },
    {
     "h": "Kielégítetlen szükségletek és belső konfliktus",
@@ -2024,7 +3972,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Az eredmény a válaszaid átlaga egy hatfokú skálán. A sávokat a tartomány két szélső harmadánál húztuk meg: kb. 2,7 alatt alacsony, kb. 4,3 fölött magas. Ezeket a számokat mi választottuk, szakirodalmi határérték nincs mögöttük."
+      "t": "Az átlagot hatfokú válaszokból számoljuk; a 2,7 alatti alacsony, a 4,3 feletti magas sáv a mi választásunk, nem publikált küszöb."
      },
      {
       "k": "p",
@@ -2039,7 +3987,7 @@ export const chapters={
       "t": "**Magas.** A bizalmatlanság gyakran jelen van. Ez nem jelent hibát vagy betegséget. Azt jelzi, hogy ez a téma érdemes figyelmedre, és ha megterhelő, érdemes beszélni róla egy bizalmas emberrel vagy szakemberrel. A kérdőív pillanatnyi állapotot rögzít: egy friss csalódás vagy átverés is megemelheti az értéket."
      }
     ],
-    "words": 134
+    "words": 120
    },
    {
     "h": "Esetek",
@@ -2047,7 +3995,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "A következő történetek szerkesztett, fiktív helyzetek. Nem diagnózisok, és nem kell hasonlítaniuk az életedre."
+      "t": "Három kitalált ember története következik; hasonlíthat rád, de nem kell."
      },
      {
       "k": "h3",
@@ -2162,7 +4110,7 @@ export const chapters={
       "t": "**Mit mutat a három történet együtt?** A három ember három különböző módon védekezik: Réka kontrollal, Tamás távolsággal, Ildikó beletörődéssel. Mindegyikben van valós elem (egy korábbi tapasztalat, egy sérülékeny kapcsolat, egy valóban kihasználó család) és van olyan rész is, amelyet a séma felerősít. A változás nem azt jelentette, hogy hirtelen mindenkiben megbíznak. Egy kis lépés volt, amelynek az eredményét meg lehetett figyelni. Réka esetében a kontroll helyét átvette egy közös szabály, Tamásnál a távolságot egy apró őszinte mondat törte meg, Ildikónál a hallgatást egy kimondott határ. Egyiküknél sem tűnt el a félelem, de mindhárman tapasztaltak valamit, ami nem illett a régi jóslathoz. A séma éppen az ilyen apró eltérésekből veszít erejéből, mert a gyanakvás mellé végre ellenkező adat is kerül."
      }
     ],
-    "words": 655
+    "words": 651
    },
    {
     "h": "Kommunikációs példák",
@@ -2170,7 +4118,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Ezek nem kötelező szövegek. Azt mutatják, hogyan lehet kimondani a gyanút vagy a határt anélkül, hogy vádaskodás lenne belőle."
+      "t": "Ezek csupán ötletek arra, hogyan hangozhat a gyanú vagy a határ úgy, hogy ne váljon támadássá."
      },
      {
       "k": "ul",
@@ -2183,7 +4131,7 @@ export const chapters={
       ]
      }
     ],
-    "words": 107
+    "words": 104
    },
    {
     "h": "Gyakorlatok",
@@ -2191,7 +4139,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Mindegyik apró lépés. Ha bármelyik túl erős érzést vált ki, hagyd abba, és beszélj bizalmas emberrel vagy szakemberrel."
+      "t": "A gyakorlatok kicsik, és megszakíthatók. Ha bármelyik túlságosan feszít, hagyd abba, és beszélj valakivel, akit biztonságosnak érzel."
      },
      {
       "k": "h3",
@@ -2258,7 +4206,18 @@ export const chapters={
       "t": "*Biztonsági megjegyzés:* ha a másik fél fenyeget vagy bántóan reagál, az nem a te felelősséged. Kérj segítséget, veszélyben hívd a 112-t."
      }
     ],
-    "words": 270
+    "words": 269
+   },
+   {
+    "h": "A bizalom lassú építése",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A bizalom nem kapcsoló, hanem fokozatos folyamat. Sokan, akiknek a séma erős, két végletben gondolkodnak: vagy teljesen megbíznak valakiben, vagy semmit sem hagynak a másikra. A köztes lépések gyakorlása segít: apró dolgot bízni a másikra, megfigyelni, hogyan reagál, és ehhez igazítani a következő lépést. A bizalom így nem hit, hanem tapasztalatból épülő döntés, amelyben a saját megfigyelésedre is számíthatsz."
+     }
+    ],
+    "words": 59
    },
    {
     "h": "Szakirodalom és korlátok",
@@ -2294,7 +4253,6 @@ export const chapters={
    "schema",
    "origins81",
    "may2022",
-   "saggino2018",
    "eisenberger2012",
    "hawkley2010",
    "masi2011",
@@ -2352,13 +4310,9 @@ export const chapters={
      {
       "k": "p",
       "t": "Három határt érdemes ismerni. A skála nem számlálja, hányan vannak körülötted: a kutatók megkülönböztetik a társas elszigeteltséget, vagyis a kapcsolatok objektív hiányát, és a magányt, amely a hiányérzet. A skála az utóbbihoz áll közelebb, de azt sem a kapcsolatok számával méri. Nem a bátorságodat vagy a társas ügyességedet méri. Azt sem mondja meg, hogy a kívülállóság érzése jogos-e: egy új városban, egy kisebbségben vagy egy zárt közösségben a „más vagyok” sokszor egyszerűen igaz."
-     },
-     {
-      "k": "p",
-      "t": "Ha a magányérzés mellé tartós reménytelenség, értelmetlenség vagy önsértő gondolat társul, ne maradj vele egyedül. A 116-123-as Lelki Elsősegély vonal éjjel-nappal elérhető, közvetlen veszély esetén a 112."
      }
     ],
-    "words": 167
+    "words": 140
    },
    {
     "h": "Hogyan működik",
@@ -2396,7 +4350,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "A kérdőívből nem derül ki, mi történt veled, ezért az alábbiak csak lehetőségek. A „kívül vagyok” érzése többféle úton is megszülethet."
+      "t": "Hogy mi állhat a kívülállás érzése mögött, arról a kérdőív nem szól; az alábbi lehetőségek keveredhetnek."
      },
      {
       "k": "p",
@@ -2419,7 +4373,7 @@ export const chapters={
       "layer": "kutatás"
      }
     ],
-    "words": 220
+    "words": 215
    },
    {
     "h": "Kielégítetlen szükségletek és belső konfliktus",
@@ -2474,7 +4428,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Ezek a távolságtartás mondatai: nem tények, csak a séma szövege."
+      "t": "A távolságtartás belső mondatai következnek. Gondolatok, nem adatok."
      },
      {
       "k": "ul",
@@ -2493,7 +4447,7 @@ export const chapters={
       "t": "Az ötödik mondat külön figyelmet érdemel: a visszahúzódás néha valóban pihentető, és a séma szeret ebbe a józan igénybe bújni. A különbség az, hogy a vágyott egyedüllét választás, a séma által diktált pedig elkerülés."
      }
     ],
-    "words": 85
+    "words": 83
    },
    {
     "h": "Aktiváló helyzetek és fenntartó körök",
@@ -2615,7 +4569,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Az eredmény a hat fokozatú válaszok átlaga. A 2,7 alatti értéket alacsonynak, a 4,3 fölöttit magasnak jelöljük; a határokat mi szabtuk meg, szakirodalmi küszöb nincs mögöttük."
+      "t": "Hat fokozatú tételekből átlag készül. Ennek 2,7 alatti szakaszát hívjuk alacsonynak, 4,3 fölöttit magasnak; ezek a határok az alkalmazás saját beosztásai."
      },
      {
       "k": "p",
@@ -2630,7 +4584,7 @@ export const chapters={
       "t": "**Magas.** A kívülállás érzése gyakran jelen van, és befolyásolja, hová mész el, kit hívsz, mennyire nyílsz meg. Ez nem hiba és nem betegség, hanem azt jelzi, hogy megér egy beszélgetést, bizalmas emberrel vagy szakemberrel. A kérdőív a pillanatnyi állapotot rögzíti: egy költözés, szakítás, betegség vagy munkahelyváltás átmenetileg emelheti."
      }
     ],
-    "words": 118
+    "words": 113
    },
    {
     "h": "Esetek",
@@ -2638,7 +4592,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "A következő történetek szerkesztett, fiktív helyzetek. Nem diagnózisok, és nem kell hasonlítaniuk az életedre."
+      "t": "A történetek fiktívek: szerkesztett helyzetek, amelyekből nem lehet egyéni következtetést levonni."
      },
      {
       "k": "h3",
@@ -2759,7 +4713,7 @@ export const chapters={
       "t": "**Mit mutat a három történet együtt?** Dávid elkerül, Panna alkalmazkodik, Gyula visszahúzódik a veszteség után. Mindhármuknál volt valós oka a kívülállásnak: költözés, háttérbeli különbség, gyász. Egyikük sem a „nagy társaságnál” kezdte, hanem egy emberrel, egy mondattal vagy egy kis közösséggel. A séma az ilyen kis, jól sikerült kapcsolódásokból veszít az erejéből."
      }
     ],
-    "words": 568
+    "words": 565
    },
    {
     "h": "Kommunikációs példák",
@@ -2767,7 +4721,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Ezek nem kötelező szövegek. Azt mutatják, hogyan lehet kimondani a kapcsolódási vágyat anélkül, hogy teher vagy kényszer lenne belőle."
+      "t": "Mondatötletek a kapcsolódáshoz: hasznosítsd, ami hozzád illik, a többit hagyd."
      },
      {
       "k": "ul",
@@ -2780,7 +4734,7 @@ export const chapters={
       ]
      }
     ],
-    "words": 79
+    "words": 70
    },
    {
     "h": "Gyakorlatok",
@@ -2788,7 +4742,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Mindegyik apró lépés. Ha bármelyik túl erős érzést vált ki, hagyd abba, és beszélj bizalmas emberrel vagy szakemberrel."
+      "t": "Apró kísérletek következnek. Ha egy gyakorlat túl nehéz, tedd félre, és beszélgess valakivel, akiben bízol."
      },
      {
       "k": "h3",
@@ -2855,7 +4809,23 @@ export const chapters={
       "t": "*Biztonsági megjegyzés:* ha a másságod kisebbségi vagy sérülékeny helyzetből ered, a támogató közösségek keresése lehet a legfontosabb lépés."
      }
     ],
-    "words": 255
+    "words": 252
+   },
+   {
+    "h": "Kicsi, rendszeres érintkezések",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A társas izoláció mérséklésében ritkán a nagy gesztusok segítenek. Hatásosabb a rendszeres, kis kapcsolódás: egy heti időpont, egy visszatérő közös tevékenység, egy üzenet, amelyre nem kell hosszan válaszolni. Ezek csökkentik a kezdés küszöbét, és a közelség érzését apránként építik vissza."
+     },
+     {
+      "k": "p",
+      "t": "Kivel váltottál utoljára néhány mondatot csak azért, mert jólesett, nem azért, mert intézni kellett valamit, és mi kellene ahhoz, hogy ez a héten újra megtörténjen?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 65
    },
    {
     "h": "Szakirodalom és korlátok",
@@ -2877,6 +4847,1302 @@ export const chapters={
      }
     ],
     "words": 200
+   }
+  ]
+ },
+ "ysq.su": {
+  "id": "ysq.su",
+  "title": "Társas nemkívánatosság",
+  "instrument": "ysq",
+  "tier": "A",
+  "status": "mintafejezet",
+  "review": "nincs",
+  "updated": "2026-12-14",
+  "sources": [
+   "schema",
+   "origins81",
+   "kim2011",
+   "hofmann2007",
+   "swee2021",
+   "peng2026",
+   "spithoven2017"
+  ],
+  "related": [
+   "ysq.ds",
+   "ysq.si",
+   "ysq.ma",
+   "ysq.fa"
+  ],
+  "sections": [
+   {
+    "h": "Röviden",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Beléptél egy terembe, ahol mindenki ismeri egymást. Valaki felnéz, aztán visszafordul a beszélgetéséhez. Te már a kabátodat igazgatod, és azt számolod, mennyi idő múlva mehetsz haza anélkül, hogy feltűnne. Nem történt semmi, mégis biztos vagy benne, hogy valaki megjegyezte a hajad, a hangod vagy azt, hogy nem tudsz könnyedén csevegni.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A társas nemkívánatosság sémája azt a tartós meggyőződést jelenti, hogy mások szemében nem vagyok vonzó, nem vagyok érdekes, ügyetlen vagyok a társaságban, és ez látszik is rajtam. A fókusz a külsőn, a viselkedésen és a társas hatáson van, kevésbé azon, hogy mi lakozik belül. Ez a szégyen rokona lehet, amely a „milyennek látnak” kérdésre válaszol.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "A szám csupán a saját megítélésedet rögzíti. Azt nem döntheti el, hogy valóban kevésbé kedvelnek-e: az önkép és a mások véleménye gyakran távol esik egymástól."
+     },
+     {
+      "k": "p",
+      "t": "A mérce ritkán kimondott: valójában nem is tudod, milyennek kellene lenned ahhoz, hogy „elfogadhatónak” érezd magad, csak azt érzed, hogy ez még nem az.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Melyik helyzetben figyeled legjobban a saját hatásodat, és kit képzelsz a megfigyelő helyébe?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 167
+   },
+   {
+    "h": "Mit mér a skála, és mit nem",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A kérdőív állításai arra kérdeznek rá, mennyire tartod magad szerethetetlennek, ügyetlennek, unalmasnak vagy kellemetlen megjelenésűnek a társasági helyzetekben. A hatfokú válaszokból átlag lesz. A skála Young sématerápiás elméletéhez kapcsolódik; a magyar szöveg helyi fordítás, tételenként még nem vetették össze az eredetivel."
+     },
+     {
+      "k": "p",
+      "t": "Három dolgot érdemes szem előtt tartani. A skála a saját megítélésedet méri, nem a tényleges társas sikeredet. Aki szerint „senki sem kedvel”, gyakran több ismerőssel és barátsággal rendelkezik, mint gondolná. Másodszor, a skála nem a külsődről szól: a szépségeszmény és a testkép külön kérdés, bár átfedhet vele. Harmadszor, nem dönti el, hogy egy adott kellemetlen élményed (kiközösítés, gúnyolódás) valós volt-e. Ha valóban bántottak a külsőd vagy a viselkedésed miatt, a bizalmatlanságod és a visszahúzódásod érthető."
+     }
+    ],
+    "words": 116
+   },
+   {
+    "h": "Hogyan működik",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Ez a séma különösen a társas helyzetekben aktív: a figyelem befelé fordul, a saját hatásodat ellenőrzi. Mire körülnéznél, hogy a többiek mit csinálnak, már azt figyeled, hogyan nézel ki a szemükben."
+     },
+     {
+      "k": "p",
+      "t": "A társas szorongás egyik nagy hatású kognitív modellje szerint a társas helyzetekben a figyelem a saját szorongásra irányul, az érintett magát negatívan látja mint társas tárgyat, felülbecsüli a társas helyzet negatív következményeit, úgy érzi, hogy kevés kontrollja van az érzelmei fölött, és a társas készségeit elégtelennek tartja. A biztonsági viselkedések és a helyzet utáni rágódás fenntartják a szorongást. A modell a társas szorongásról szól, nem a sémáról, de a mechanizmus rokon lehet.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Egy ismerősöd mesél valamit, te pedig közben azon gondolkodsz, hogy ne látszódjon a piruló arcod. Kevésbé hallod, amit mond, ezért későn nevetsz fel, vagy rosszul válaszolsz. Hazafelé minden mondatodat újra lejátszod, és a gyenge pillanatokat jelölöd meg bizonyítéknak. Másnap a barátod azt írja: „Jó volt veled beszélgetni.” Te azt gondolod: biztos csak udvarias.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Egy 143 vizsgálatot (146 minta, 80 285 fő) összegző elemzés szerint a negatív megítéléstől való félelem és a társas szorongás között közepes erősségű összefüggés van (r = 0,53; 95%-os CI: 0,50–0,55). A nyugati mintákban erősebb volt az összefüggés (r = 0,59), mint a keletiekben (r = 0,52). A vizsgálatok többsége keresztmetszeti, ezért az irány nem dönthető el, és a minták között nagy volt az eltérés.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "A kör megszakítható akkor, amikor a figyelmet a belső ellenőrzésről a külső világra tereled: mit mond a másik, mit látsz a szobában."
+     }
+    ],
+    "words": 240
+   },
+   {
+    "h": "Honnan alakulhat ki",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A kérdőív a mai önképedet rögzíti, a múltról nem tud. Ami következik, az feltételezés."
+     },
+     {
+      "k": "p",
+      "t": "A séma gyakran olyan környezetben erősödik, ahol a gyerek külsejét, hangját, testét, viselkedését gúnyolták vagy bírálták, vagy ahol a családban kiemelt szerepe volt a külső megjelenésnek, a „mit szólnak mások” szempontnak. Szerepe lehet a kortársak általi csúfolásnak, egy feltűnő testi jegynek (arcbőr, testsúly, magasság, dadogás), vagy annak, hogy a gyerek hamar megtanulta: a társas elfogadás teljesítmény kérdése.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "A gyerekkori ártalmas élmények és a sémák kapcsolatáról szóló metaanalízis összefüggést talált. Az adatok emlékezeten alapulnak, ezért a külsőhöz és a társas hatáshoz fűződő bizonytalanság eredetéről egyénre szabott állítás nem tehető.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "A lehetséges utak keveredhetnek. Egy félénk, érzékeny gyerek kisebb megjegyzéseket is mélyen megélhet. Egy kamasz, akinek a testi változásait kigúnyolták, a társas helyzeteket veszélyesnek tanulhatja meg. Felnőttként egy kellemetlen élmény (kinevetés, visszautasítás) is újra felélesztheti a mintát. És az is lehet, hogy a kritikus kép egy olyan környezetből ered, amelyben a külsőt és a „társas sikert” túlértékelik, és ezért mindenki bizonytalan.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "A szégyen és a depresszió összefüggéséről szóló metaanalízis (108 vizsgálat) szerint az a szégyen, amely abból táplálkozik, hogy mások szemében látod magad rossznak, erősebben kötődik a depressziós tünetekhez (r = 0,56), mint amikor csak a saját szemedben látod hibásnak magad (r = 0,42). A társas szorongás és a szégyen kapcsolatát tárgyaló, 60 cikket áttekintő összefoglaló szerint a két jelenség több ponton kölcsönhat.",
+      "layer": "kutatás"
+     }
+    ],
+    "words": 223
+   },
+   {
+    "h": "Kielégítetlen szükségletek és belső konfliktus",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A séma mögött az elfogadottság és a vonzó, értékes társ szerepének szükséglete áll: az a tapasztalat, hogy kedvelnek, kíváncsiak rád, és ez nem kér tökéletes külsőt vagy folyamatos teljesítményt."
+     },
+     {
+      "k": "p",
+      "t": "**Elfogadó tekintet.** A gyerek számára a felnőtt tekintete mutatja meg, milyen. Ha ebben csodálat vagy legalább természetes jóindulat látszik, a gyerek később nem vizsgálja folyton magát."
+     },
+     {
+      "k": "p",
+      "t": "**Játékos együttlét.** Az a lehetőség, hogy ügyetlenkedhetsz, hibázhatsz egy csoportban, és nem lesz belőle ítélet."
+     },
+     {
+      "k": "p",
+      "t": "**A különbözés elviselése.** Az a tapasztalat, hogy nem kell mindenkinek kedvelnie téged, és attól még számítasz."
+     },
+     {
+      "k": "p",
+      "t": "A belső konfliktus gyakran így jelenik meg: vágysz a közelségre és a megbecsülésre, ugyanakkor biztos vagy abban, hogy a közelség leleplezi a hiányosságaidat. Ha elbújsz, megvéded magad a szégyentől, de magányos maradsz. Ha megmutatod magad, a szorongás megnő, és a feszültség valóban rontja a benyomást, így a félelem látszólag igazolódik.",
+      "layer": "modell"
+     }
+    ],
+    "words": 136
+   },
+   {
+    "h": "Hogyan néz ki a kellemetlen hatás érzése a testben",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A társas nemkívánatosság a test és az arc feszültségében nagyon kézzelfogható. Sokan arcpírulást, izzadást, remegő hangot, merev mosolyt vagy lesütött tekintetet írnak le. Mások „leblokkolnak”: a fejük üres lesz, nem találnak szavakat. Egyes emberek ilyenkor a kezükkel takarják az arcukat, a hajukat igazgatják, vagy egy tárgyba kapaszkodnak. A testi jelek gyorsak, és maguk is újabb bizonyítéknak tűnnek: „látják, hogy izgulok.” Érdemes ellenőrizni, hogy a környezet valóban látja-e mindazt, amit te érzel: erre szolgál a második gyakorlat."
+     },
+     {
+      "k": "p",
+      "t": "A társas helyzetek előtt és után is érdemes különbséget tenni két dolog között: amit érzel, és amit a külső nézőpontról feltételezel. Az érzés (feszengés, forróság) valódi. Az, hogy „mindenki látja”, következtetés. Ha leírod mindkettőt, gyakran kiderül, hogy a következtetés egyetlen bizonyítékra épül: a saját belső feszültségedre. Ez a feszültség pedig nem látható kívülről olyan élesen, ahogy belül hangzik, és ezt egy bizalmas ember visszajelzése ellenőrizheti."
+     }
+    ],
+    "words": 141
+   },
+   {
+    "h": "Tipikus automatikus gondolatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A társas hatásról szóló félelem gyakori mondatai, amelyek nem biztos, hogy igazak."
+     },
+     {
+      "k": "ul",
+      "items": [
+       "„Tudom, hogy unalmasnak találnak.”",
+       "„Mindenki látja, hogy zavarban vagyok.”",
+       "„Nem tudok természetesen viselkedni.”",
+       "„Csúnyának/kínosnak látszom.”",
+       "„Csak azért beszélnek velem, mert udvariasak.”",
+       "„Ha megszólalok, elrontom.”",
+       "„A többiek szívesebben lennének egy másik emberrel.”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "A második gondolat különösen jellemző: a séma azt feltételezi, hogy a belső feszültség kívülről is látható. Ezt nem tudhatod csak magadból, ezért érdemes megkérdezni egy bizalmas embert, mit látott a legutóbbi helyzetben."
+     }
+    ],
+    "words": 75
+   },
+   {
+    "h": "Aktiváló helyzetek és fenntartó körök",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Leginkább ott aktiválódik, ahol megfigyelik a hatásodat: új társaság, randevú, bemutatkozás, fotó, videóhívás, nyilvános szereplés. Gyakran a testi változások időszakában (kamaszkor, betegség, súlyváltozás, öregedés) erősödik, és olyan kapcsolatokban, ahol a külső fontos szerepet játszik. Az online tér külön terhet jelent: a fényképek és a profilok folytonos összehasonlításra adnak okot."
+     },
+     {
+      "k": "p",
+      "t": "A társas nemkívánatosságnál a védekezés három jellegzetes módon jelenhet meg.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "**Behódolás.** Elfogadod, hogy kevésbé vagy vonzó, és ehhez igazodsz: háttérbe húzódsz, a kedvezőtlen elbánást eltűröd, a bókokat elhárítod. Gyakran vállalod, hogy az leszel, akit „elfogadnak”, nem az, akit szeretnének."
+     },
+     {
+      "k": "p",
+      "t": "**Elkerülés.** Kerülöd a társas helyzeteket, vagy csak biztonságos formában veszel részt: sötétben, kamera nélkül, csak írásban, alkohol mellett. A kellemetlen érzés rövid távon csökken, de az új tapasztalat elmarad."
+     },
+     {
+      "k": "p",
+      "t": "**Túlkompenzálás.** Gondosan kezeled a hatásodat: tökéletesre törekszel a külsőben, a stílusban, a beszélgetésben, vagy hangosan, viccesen, domináns módon viselkedsz. Ez kimerítő, és a másik fél a felszínt látja, nem téged."
+     },
+     {
+      "k": "p",
+      "t": "A magányos emberek információfeldolgozásáról szóló áttekintés szerint nagyobb figyelmet fordítanak a társas fenyegetésre, és gyakrabban várnak elutasítást; a torzítás a szerzők szerint a társas helyzetekre jellemző. Ez más jelenség, de a fenntartó kör hasonlít.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "A kör közös hajtóereje a biztonsági viselkedés: ami a félelmet csökkenti, az megakadályozza, hogy kiderüljön, a helyzet enélkül is elviselhető."
+     }
+    ],
+    "words": 201
+   },
+   {
+    "h": "Életterületek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Párkapcsolat.** Az ismerkedés, a testiség és a közelség mind kitettség. Sokan kerülik a randevúkat, vagy amikor kapcsolatba kerülnek, folyamatos megerősítést igényelnek. Mások az elutasítástól való félelem miatt gyorsan szakítanak."
+     },
+     {
+      "k": "p",
+      "t": "**Barátság.** A séma abban nyilvánul meg, hogy az ember nem kezdeményez, nem szervez, és nehezen hiszi el, hogy valaki szívesen töltene vele időt."
+     },
+     {
+      "k": "p",
+      "t": "**Család.** A családi megjegyzések (testről, viselkedésről, „mit szólnak az emberek”) mély nyomot hagyhatnak. Felnőttként a családi találkozókon is előbújhat a régi szerep."
+     },
+     {
+      "k": "p",
+      "t": "**Munka és tanulás.** A bemutatók, megbeszélések, hálózatépítés mind társas teljesítményhelyzetek. Sokan a képességeiknél alacsonyabb pozícióban maradnak, mert a láthatóság nehéz."
+     },
+     {
+      "k": "p",
+      "t": "**Test és megjelenés.** A séma sokszor a testképpel fonódik össze. Ilyenkor a tükörbe nézés, a fotózás vagy az öltözködés napi terhet jelenthet. Ha a testkép vagy az evés uralja a mindennapokat, szakember segíthet."
+     },
+     {
+      "k": "p",
+      "t": "A mindennapokban a legtöbbet az segít, ha a helyzeteket apró egységekre bontod. Nem az a kérdés, hogy „elmegyek-e a rendezvényre”, hanem hogy „bemegyek-e, és szólok-e egy mondatot valakihez”. Az első lépés lehet az is, hogy egy ismert emberrel érkezel, vagy hogy előre eldöntöd, mikor mész el. A cél nem a tökéletes benyomás, hanem hogy a helyzet után legyen egy új adatod: mi történt valójában, és mennyi belőle felelt meg a félelmednek. Ha ezt többször megismétled, a séma jóslata lassan veszít a meggyőző erejéből."
+     }
+    ],
+    "words": 210
+   },
+   {
+    "h": "A bizonyíték és az érzés közötti szakadék",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A társas nemkívánatosság egyik legnehezebb vonása, hogy az érzésnek ritkán van közvetlen bizonyítéka. Nem tudod pontosan megmondani, kitől és mikor hallottad, hogy „nem vagy kívánatos”, mégis biztosnak érzed. Ez nem hazugság és nem képzelgés: a séma a korábbi tapasztalatokból tanult mintát vetíti rá az új helyzetekre."
+     },
+     {
+      "k": "p",
+      "t": "Érdemes három szintet megkülönböztetni. Az első a tény: „a csoport tagjai nem szóltak hozzám a beszélgetés első tíz percében.” A második az értelmezés: „azért, mert nem akarnak velem lenni.” A harmadik az érzés: szégyen, csalódás, visszahúzódás. A séma a három szintet összeolvasztja, és a tényből közvetlenül az ítéletre ugrik. Ha külön írod le mindhármat, látható lesz, hogy a ténynek több magyarázata is lehetett: mindenki új volt, a téma nem kapcsolódott hozzád, vagy a többiek is feszengtek.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Egy új munkatárs ebédeléskor egyedül ül, mert a többiek már leültek egy asztalhoz. Úgy éli meg, hogy kihagyták. A következő napokban ő is késve érkezik az ebédhez, hogy ne kelljen odamenni, és egy hét alatt a „kihagytak” valóban az lesz, amit mások látnak: valaki, aki egyedül ül.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Melyik helyzetben tudnál egy kis lépést tenni úgy, hogy közben nem a visszautasítást vizsgálod, hanem a beszélgetés tartalmát?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 187
+   },
+   {
+    "h": "Erősségek és vakfoltok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "*Erősségek.* Aki így él, gyakran figyelmes másokra, jól érzékeli a társas finomságokat, kedves és védekező agresszió nélküli ember. Sokan nagyon jól hallgatnak, és szeretik a kisebb, mélyebb beszélgetéseket."
+     },
+     {
+      "k": "p",
+      "t": "*Vakfoltok.* A leggyakoribb, hogy a saját feszültségedet a mások véleményének hiszed. Egy másik, hogy a biztonsági viselkedés (kerülés, ellenőrzés) megakadályozza, hogy a helyzetek javuljanak. A harmadik, hogy a pozitív visszajelzést „udvariasságnak” könyveled el."
+     },
+     {
+      "k": "p",
+      "t": "A séma mellett a ténylegesen nehéz társas helyzetek is léteznek: kiközösítés, bántalmazás, váltás új közösségbe. Ilyenkor a belső hang „nem kívánnak” nem biztos, hogy téves; az a kérdés, hogy a bántó közeg tipikus-e az életedben, vagy egy konkrét helyzet. Ha a környezeted tényleg elutasító, az nem a séma műve, és a megoldás részben a közeg változtatása, nem csak a belső hang.",
+      "layer": "magyarázat"
+     }
+    ],
+    "words": 122
+   },
+   {
+    "h": "Megkülönböztetés",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Fogyatékosság / szégyen.** A szégyen az egész személyről szóló belső ítélet („hibás vagyok”), a társas nemkívánatosság a társas hatásról és a külsőről szól („kellemetlenül hatok”). Gyakran együtt járnak."
+     },
+     {
+      "k": "p",
+      "t": "**Társas izoláció.** Az izoláció a hovatartozás hiánya („más vagyok”), a nemkívánatosság azt jelenti, hogy „nem vagyok vonzó társ”."
+     },
+     {
+      "k": "p",
+      "t": "**Társas szorongás.** A társas szorongás a megítéléstől való félelem, kerüléssel és testi tünetekkel; ha a mindennapjaidat korlátozza, szakember segíthet. A séma táplálhatja, de nem azonos vele."
+     },
+     {
+      "k": "p",
+      "t": "**Testképzavar.** Ha a testről alkotott kép torzult, és az étkezést, az öltözködést vagy a társas élet egészét uralja, szakemberhez érdemes fordulni."
+     },
+     {
+      "k": "p",
+      "t": "**Bizalmatlanság / abúzus.** Ott a másik rosszindulata a félelem tárgya, itt a saját kellemetlen hatásod."
+     }
+    ],
+    "words": 106
+   },
+   {
+    "h": "Alacsony, közepes és magas pontszám",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A tételek átlagát vesszük. Alacsony a 2,7 alatti, magas a 4,3 feletti érték; ezt a harmadolást mi választottuk, nem kutatásból származik."
+     },
+     {
+      "k": "p",
+      "t": "**Alacsony.** Többnyire úgy érzed, hogy elfogadható vagy másoknak, és nem foglalkozol sokat a hatásoddal. Egyes helyzetekben persze természetes a feszengés."
+     },
+     {
+      "k": "p",
+      "t": "**Közepes.** Bizonyos helyzetekben (új társaság, szerepléshez kötött helyzet, randevú) erősebb, máshol alig érezhető. Érdemes megnézni, mi köti össze a nehéz helyzeteket."
+     },
+     {
+      "k": "p",
+      "t": "**Magas.** A nemkívánatosság érzése gyakran elkísér, és befolyásolja, hová mész és mit vállalsz. Nem diagnózis, hanem jelzés arra, hogy érdemes foglalkozni vele. A kérdőív az aktuális állapotot rögzíti: egy friss megaláztatás vagy testi változás átmenetileg megemelheti."
+     }
+    ],
+    "words": 98
+   },
+   {
+    "h": "Esetek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az alábbi szereplők nem léteznek. A helyzeteket azért írtuk meg, hogy lásd a séma működését, nem azért, hogy bárkire ráhúzd."
+     },
+     {
+      "k": "h3",
+      "t": "Réka, 22 éves, egyetemista"
+     },
+     {
+      "k": "p",
+      "t": "Réka arcbőre kamaszkora óta problémás. Ma már alig látszik, de ha társaságban van, folyton az arcát figyeli. Az egyetemi bulikat kerüli, fényképen sosem szerepel. Egy csoporttársa meghívja egy születésnapra. Réka azt mondja, beteg lesz."
+     },
+     {
+      "k": "p",
+      "t": "Réka az elkerülés útján jár: a külsejét érintő félelem miatt kimarad a társas helyzetekből. A bőrproblémák valósak voltak, de a mostani kép már elavult, a séma „még mindig látszik” üzenete viszont aktív maradt.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A csoporttársa később megkérdezi:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Direkt nem jössz? Már többször hívtalak.”",
+       "„Nem szeretek tömegben lenni.”",
+       "„Nekem úgy tűnik, inkább az arcod miatt félsz. Közben tudod, hogy én ezt soha nem vettem észre?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Réka először zavarba jön, aztán elmegy egy rövid időre. Észreveszi, hogy senki sem néz rá különösebben. Hazafelé először nem azt számolja, mit csinált rosszul."
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? Egy valós tapasztalat, hogy senki sem figyeli, nem szünteti meg a sémát, de megrendíti azt a „mindenki látja” jóslatot, amelyet addig sosem tesztelt."
+     },
+     {
+      "k": "p",
+      "t": "Mit gondolsz, ténylegesen hányan figyelik a külsődet egy társaságban, és ez mennyire tér el attól, amit képzelsz?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Gergő, 38 éves, projektvezető"
+     },
+     {
+      "k": "p",
+      "t": "Gergő jól végzi a munkáját, de a megbeszéléseken kevesebbet szól, mert úgy érzi, a hangja „unalmas”. A csapatépítőn a kollégái viccelődnek, Gergő pedig igyekszik minden vicc után valami még viccesebbet mondani. Hazafelé kimerült, és azt érzi, hogy végig szerepet játszott."
+     },
+     {
+      "k": "p",
+      "t": "Gergő a túlkompenzálás útját járja: a társas hatását igyekszik tökéletesíteni. A kollégái szerint kedves és vicces, de ő a szereppel tölti az energiáját, ami miatt a valódi kapcsolódás elmarad.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Egy kolléga az autóban megkérdezi:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Mindig te vagy a hangulatfelelős, de úgy látom, fáraszt.”",
+       "„Hát… ha nem vagyok vicces, nem tudom, mit kezdjek magammal.”",
+       "„Nekem már az is elég, ha csak itt vagy.”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Gergő a következő alkalommal kipróbálja, hogy nem mond viccet, csak figyel. Észreveszi, hogy a beszélgetés nem hal el, és senki sem tűnik csalódottnak."
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? A társas teljesítmény nélkül is lehet kapcsolódni. A megkönnyebbülés mellett a félelem is megjelenhet, hogy „akkor mi marad belőlem?”, ez a séma szokásos reakciója."
+     },
+     {
+      "k": "p",
+      "t": "Ha egy estére elhagyhatnád a szerepedet, mit tennél másképp?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Ilona, 55 éves, könyvtáros"
+     },
+     {
+      "k": "p",
+      "t": "Ilona az utóbbi években sokat hízott, és a változás óta kerüli a társas eseményeket. Régen szívesen járt kórusba, ma a próbákra sem megy el. A férje biztatja, de Ilona azt mondja: „Nem akarok teher lenni, mindenki megnézne.” Egy ismerőse hívja meg egy kisebb baráti vacsorára."
+     },
+     {
+      "k": "p",
+      "t": "Ilona helyzetében a testi változás valós, a séma pedig ezt erősíti: a visszahúzódás elveszi tőle azt a közösséget (kórus), amely korábban erőforrás volt. A behódolás itt abban jelenik meg, hogy lemond a saját vágyairól.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Ilona barátnője telefonon beszél vele:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„A kórusnak hiányzik a hangod, nemcsak a külsőd.”",
+       "„Nem tudom, hogy nézne rám a társaság.”",
+       "„Szerintem úgy, mint régen: örülnének, hogy ott vagy.”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Ilona elmegy a következő próbára, és az első negyedórában feszeng. A második órára azt veszi észre, hogy az éneklésre figyel, és nem a testére."
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? A figyelem iránya változott: a „hogyan látszom” helyett az „éneklek” felé tolódott. Ez a figyelemáthelyezés nem teszi semmissé a nehézséget, de kapcsolódási teret nyit."
+     },
+     {
+      "k": "p",
+      "t": "Melyik tevékenységed az, amely közben elfelejted, hogyan nézel ki?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "p",
+      "t": "**Mit mutat a három történet együtt?** Réka kerül, Gergő szerepet játszik, Ilona lemond. Mindhármuknál volt valós alapja a bizonytalanságnak (bőr, társas ügyesség, testi változás), és mindhármuknál a séma felerősítette a következtetést. A változást nem a magabiztosság hirtelen megérkezése hozta, hanem egy kis lépés és egy olyan tapasztalat, amelyben a figyelem a külső helyzetre ment át."
+     },
+     {
+      "k": "p",
+      "t": "**Mit írj fel a nehéz nap után?** Három tényt a helyzetből (nem értelmezést), egy mondatot, amelyet jól csináltál, és egy dolgot, amit legközelebb ugyanígy tennél. Ez a rövid jegyzet a „rossz benyomást tettem” általános ítéletet konkrét, kezelhető tapasztalattá szűkíti, és hetek alatt gyűjtemény lesz belőle arról, mi történik valójában."
+     }
+    ],
+    "words": 629
+   },
+   {
+    "h": "Kommunikációs példák",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Ezek példamondatok, hogyan lehet a bizonytalanságot felvállalni védekezés vagy önleértékelés nélkül."
+     },
+     {
+      "k": "ul",
+      "items": [
+       "Ehelyett: „Nem szeretnék a képre kerülni.” Próbáld így: „Most nem érzem jól magam fotón, de szívesen beszélgetek.”",
+       "Ehelyett: bókok elhárítása. Próbáld így: „Köszönöm, jólesik.”",
+       "Ehelyett: túlzott humor, hogy elterelj. Próbáld így: „Most kicsit zavarban vagyok, de örülök, hogy itt vagyok.”",
+       "Ehelyett: az utolsó pillanatban lemondod. Próbáld így: „Megyek, de rövid időre, kipróbálom.”",
+       "Ehelyett: elhallgatás, hogy ne mondj hülyeséget. Próbáld így: „Nem vagyok biztos benne, de az én olvasatom ez.”"
+      ]
+     }
+    ],
+    "words": 80
+   },
+   {
+    "h": "Gyakorlatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A gyakorlatok kísérletek. Ha a feszültség túl nagy, állj meg, és fordulj valakihez, akiben megbízol."
+     },
+     {
+      "k": "h3",
+      "t": "1. A figyelem iránya"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* észrevenni, mennyi figyelmed megy a saját hatásodra. *Időtartam:* 5 perc egy társas helyzetben."
+     },
+     {
+      "k": "p",
+      "t": "Egy beszélgetés közben becsüld meg, hány százalékban figyelsz önmagadra, és hány százalékban a másikra. Utána tudatosan tereld a figyelmet a másik szavaira, a szoba hangjaira, a környezetre."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* nem kell erőltetni. Ha feszültté tesz, térj vissza a légzésedre, és hagyd abba."
+     },
+     {
+      "k": "h3",
+      "t": "2. Mit látnak valójában?"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a belső kép és a külső tapasztalat összevetése. *Időtartam:* egy hét."
+     },
+     {
+      "k": "p",
+      "t": "Egy fontos társas helyzet előtt írd le, mit gondolsz, mit fognak látni rajtad. A helyzet után kérdezz meg egy bizalmas embert, mit látott. Hasonlítsd össze a kettőt."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* válassz olyan embert, aki őszinte, de nem bántó. Ha a válasz fáj, ne vond le belőle az egész énedre vonatkozó következtetést."
+     },
+     {
+      "k": "h3",
+      "t": "3. Biztonsági viselkedések listája"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* felismerni, mit teszel a félelem csökkentésére. *Időtartam:* 15 perc."
+     },
+     {
+      "k": "p",
+      "t": "Írd le, mit szoktál csinálni társaságban, hogy kevésbé légy kitéve (a hajad igazgatása, telefon, ital, korai távozás). Válassz egyet, és egyszer hagyd el. Figyeld meg, mi történik."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* ne a legnehezebbel kezdd. A cél a tapasztalat, nem a teljesítmény."
+     },
+     {
+      "k": "h3",
+      "t": "4. A rágódás megszakítása"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a helyzet utáni „lejátszás” rövidítése. *Időtartam:* 10 perc."
+     },
+     {
+      "k": "p",
+      "t": "Egy társas helyzet után szabj magadnak 10 percet az átgondolásra. Írd le, mi ment jól, mi nem, és mi a következő apró lépés. Utána tudatosan fordulj más tevékenység felé."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* ha a rágódás nem áll meg, vagy tartós szorongás kíséri, érdemes szakembert keresni."
+     }
+    ],
+    "words": 252
+   },
+   {
+    "h": "Mikor segít a csoport, és mikor árt",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A csoportos helyzetek a séma természetes terepei: itt látszik a legjobban, ki vonul ki, ki figyel kínosan, és ki kér szót. A kisebb, strukturált közeg (közös feladat, hobbiegylet, tanfolyam) általában jobban kezelhető, mint a szabad, kötetlen társaság, mert a téma külső fókuszt ad. Ha a séma erős, nem a legnagyobb társasággal érdemes kezdeni, hanem egy olyan alkalommal, ahol van tennivaló és vége is van."
+     },
+     {
+      "k": "p",
+      "t": "Fontos az is, hogy ne a legnehezebb helyzetekhez mérd a haladásodat. Egy üdvözlés, egy rövid kérdés vagy egy visszaigazoló mondat is érdemi lépés. A siker mércéje nem az, hogy mindenki kedvelni fog, hanem hogy a helyzetben maradtál, és a figyelmed részben a másikra került."
+     }
+    ],
+    "words": 108
+   },
+   {
+    "h": "Szakirodalom és korlátok",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A fejezet a társas szorongás kognitív fenntartó modelljére (Hofmann), a negatív megítéléstől való félelemről szóló metaanalízisre (143 vizsgálat), a szégyen és társas szorongás kapcsolatát áttekintő összefoglalóra (60 cikk) és a szégyen–depresszió metaanalízisre (108 vizsgálat) támaszkodik. A kutatások csoportszintűek, többségük keresztmetszeti.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Korlátok. A magyar szöveg helyi fordítás, szakmai lektorálás nélkül; a sávok saját megállapodások. Ez a fejezet nem diagnosztizál és nem pótolja a segítséget. Ha a társas helyzetektől való félelem jelentősen korlátozza az életed, vagy önsértő gondolat jelenik meg, fordulj orvoshoz vagy pszichológushoz. Éjjel-nappal hívható a 116-123-as Lelki Elsősegély vonal, közvetlen veszélyben a 112."
+     }
+    ],
+    "words": 93
+   }
+  ]
+ },
+ "ysq.vh": {
+  "id": "ysq.vh",
+  "title": "Sérülékenység",
+  "instrument": "ysq",
+  "tier": "A",
+  "status": "mintafejezet",
+  "review": "nincs",
+  "updated": "2026-12-14",
+  "sources": [
+   "schema",
+   "origins81",
+   "naragon2010",
+   "shihata2016",
+   "yap2015"
+  ],
+  "related": [
+   "ysq.di",
+   "ysq.em",
+   "ysq.ab",
+   "ysq.pu"
+  ],
+  "sections": [
+   {
+    "h": "Röviden",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A párod késik a hazaúttal, nem veszi fel a telefont. Az első percben még legyintesz, a tizedikben már a baleseti híreket görgeted. Mire megérkezik, a szíved a torkodban dobog, és közben szégyelled is, hogy ennyire megijedtél. Ő csak annyit mond: „Lemerült a telefonom.”",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A sérülékenység sémája (a sématerápia „vulnerability to harm” sémája) azt a tartós várakozást jelenti, hogy bármelyik pillanatban katasztrófa törhet rám: betegség, baleset, pénzügyi összeomlás, veszteség. A veszély nagynak és közelinek tűnik, én pedig kevéssé érzem magam felkészültnek rá. A séma a figyelmet a lehetséges rosszra hangolja.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "A pontszám az állandó készenlét ismerősségét mutatja. Azt nem mondja meg, mekkora a veszély valójában, és azt sem, hogy a környezeted biztonságos-e."
+     },
+     {
+      "k": "p",
+      "t": "Sokan úgy írják le, hogy mindig „egy lépéssel előbbre” járnak a bajban: a gondolatuk már a következményeknél tart, miközben a jelenben még semmi nem történt.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Melyik katasztrófa jár a legtöbbször a fejedben, és mikor történt utoljára, hogy valóban bekövetkezett?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 150
+   },
+   {
+    "h": "Mit mér a skála, és mit nem",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A tételek azt firtatják, mennyire tartasz váratlan szerencsétlenségtől, betegségtől, balesettől vagy összeomlástól, és mennyire alakítod ehhez az életedet. Hatfokú válaszokból átlagot számolunk. A háttér Young sématerápiás elmélete; a magyar szöveg saját fordítás, tételenként nem ellenőrzött."
+     },
+     {
+      "k": "p",
+      "t": "Néhány dolgot érdemes pontosan látni. A skála nem diagnosztizál szorongásos zavart, pánikot vagy egészségszorongást: ezeket szakember állapítja meg. Nem mond ítéletet arról, hogy a félelmeid megalapozottak-e: ha valódi betegséggel élsz, vagy olyan környezetben, ahol veszélyek vannak, az óvatosság érthető. És nem helyettesíti az orvosi vizsgálatot: ha testi tünetet észlelsz, attól még, hogy a séma ismerős, érdemes orvoshoz fordulni."
+     },
+     {
+      "k": "p",
+      "t": "A sérülékenység-érzés a testi és a mentális biztonságra egyaránt vonatkozhat: egyesek a váratlan betegségtől, balesettől vagy anyagi összeomlástól tartanak, mások a „valami rossz fog történni” homályos várakozásától. A tartalom változó, a közös elem az, hogy a veszélyt közeli és kivédhetetlen eseménynek érzik.",
+      "layer": "magyarázat"
+     }
+    ],
+    "words": 135
+   },
+   {
+    "h": "Hogyan működik",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A séma egyfajta belső riasztóként működik, amely érzékenyen reagál mindenre, ami veszélyre emlékeztethet, és nehezen kapcsol ki, ha a veszély elmúlt."
+     },
+     {
+      "k": "p",
+      "t": "Reggel a mellkasodban egy szúrást érzel. Azonnal megállsz, figyeled. A fejedben egyből a szívinfarktus gondolata. Rákeresel a tünetekre, mérőt veszel elő, pulzust számolsz. A szúrás már elmúlt, de a figyelmed a testeden marad, és minden apró rezdülést észreveszel. Nyugtalanul telik a délelőtt, és este megkönnyebbülsz: „Szerencsém volt.” A következő hónapban ugyanez ismétlődik.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Egy metaanalízis (117 vizsgálat, 792 hatásméret) szerint a szorongásérzékenység, vagyis a szorongással járó testi érzetektől való félelem széles körben összefügg a hangulati és szorongásos zavarokkal, különösen a pánikkal, az általános szorongással és a poszttraumás stresszzel. A vizsgálatok egyidejű méréseken alapulnak, ezért a szerzők szerint nem következtethető oksági irány.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Egy áttekintés szerint a bizonytalanságtűrés hiánya transzdiagnosztikus kockázati és fenntartó tényező az érzelmi zavarokban. A szerzők hangsúlyozzák, hogy a fejlődésről, a mérésről és a más kognitív sérülékenységekkel való kapcsolatról még sok minden ismeretlen.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Elképzelhető, hogy a séma a bizonytalanság és a testi jelzések értelmezéséből táplálkozik, nem a veszély tényleges nagyságából: a nyitott kérdés elviselhetetlenebb, mint egy rossz hír. A séma és a szorongásérzékenység nem azonos, de a mechanizmus rokon lehet.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Két helyen lehet beavatkozni: az első riasztó gondolatnál, és az ellenőrzés vagy megnyugtatás keresése helyett a kivárásnál."
+     },
+     {
+      "k": "p",
+      "t": "A séma működése egy ismétlődő körként írható le. Valamilyen hír, jel vagy bizonytalanság felkelti a figyelmet, a figyelem pedig a veszélyre szűkül. A gondolat „mi lesz, ha…” formát ölt, a test készenléti állapotba kerül, és ez az állapot maga is veszély jelzésének tűnik. A megnyugvás ezután óvintézkedésektől vagy kerüléstől függ, ami átmenetileg csökkenti a feszültséget, hosszabb távon viszont megerősíti azt a meggyőződést, hogy a világ veszélyes.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Valaki nem ül be a metróba, mert olvasott egy balesetről. Az egyik napon ezzel elkerül egy kellemetlen érzést, a következőn viszont már a villamosra is feszülten száll fel, mert a tapasztalatából nem azt tanulta meg, hogy „biztonságos”, hanem azt, hogy „csak a kerülés védett meg”.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A séma különbözik az észszerű óvatosságtól. Az óvatosság a konkrét kockázatra reagál, és megfelelő intézkedéssel lezárható; a sérülékenység-séma viszont akkor sem nyugszik, ha az intézkedés megtörtént, mert a kérdés nem „elég jó-e a védelem?”, hanem „mi van, ha mégis?”.",
+      "layer": "magyarázat"
+     }
+    ],
+    "words": 358
+   },
+   {
+    "h": "Honnan alakulhat ki",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Hogy a félelem mikor és miből indult, azt innen nem lehet eldönteni. A következők csupán lehetőségek."
+     },
+     {
+      "k": "p",
+      "t": "A sématerápia szerint a séma gyakran olyan közegben nő, ahol a gyerek aggódó szülő mellett élt, gyakran hallotta, hogy a világ veszélyes, vagy maga élt át betegséget, hirtelen veszteséget, amelyet nem dolgozhatott fel. A túlzott védelem is azt üzenheti, hogy a világ túl veszélyes a gyerek számára.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Az 5–11 éves gyerekek szüleinek tényezőit vizsgáló áttekintés (141 cikk) szerint a kisebb melegség, a bántalmazó szülői viselkedés és a túlzott bevonódás megbízhatóan együtt járt a belső problémákkal, a szorongásra azonban külön nem találtak biztos összefüggést. A szerzők szerint az eredmények kultúrák között korlátozottan általánosíthatók.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Több út is vezethet ide egyszerre: egy érzékeny, óvatos gyerek hamar megtanulhatja, hogy a világ veszélyes; egy komoly betegség, baleset vagy veszteség bizonytalanná tehet; felnőttként egy trauma, kimerítő stresszes időszak vagy a szülővé válás felerősítheti a mintát. És az is lehet, hogy a környezeted valóban kiszámíthatatlan.",
+      "layer": "magyarázat"
+     }
+    ],
+    "words": 154
+   },
+   {
+    "h": "Kielégítetlen szükségletek és belső konfliktus",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A biztonság és a kompetencia igénye áll a háttérben: az a tapasztalat, hogy a világ nagyjából kezelhető, és ha baj van, megbirkózol vele."
+     },
+     {
+      "k": "p",
+      "t": "**Megnyugtató felnőtt.** A gyerek attól tanul meg bízni a világban, hogy a felnőtt nyugodt marad, ha valami nem megy jól."
+     },
+     {
+      "k": "p",
+      "t": "**Kockázat és felfedezés.** Az a lehetőség, hogy kipróbálhatsz dolgokat, megsérülhetsz egy kicsit, és megtapasztalhatod, hogy túléled."
+     },
+     {
+      "k": "p",
+      "t": "**A bizonytalanság elviselése.** Az a tudat, hogy nem minden kiszámítható, és ez még nem fenyegetés."
+     },
+     {
+      "k": "p",
+      "t": "A belső konfliktus gyakran ez: szeretnél biztonságban lenni, ezért folyamatosan készülsz, ellenőrzöl, kerülsz. Ez rövid távon enyhülést ad, hosszú távon viszont a világ egyre veszélyesebbnek, te magad pedig egyre sérülékenyebbnek tűnsz.",
+      "layer": "modell"
+     }
+    ],
+    "words": 105
+   },
+   {
+    "h": "Hogyan néz ki a készenlét a testben",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A sérülékenység érzése nagyon testi: szapora szívverés, szorító mellkas, gyors légzés, remegés, szédülés, gyomorgörcs. Ezek a jelzések maguk is megijeszthetnek, és ez erősítheti a félelmet. Egyes emberek folyamatosan figyelik a testüket: pulzust mérnek, vérnyomást ellenőriznek, tüneteket keresnek az interneten. Mások kerülik a helyzeteket, amelyekben a testi izgalom megjelenhet (edzés, kávé, forró hely). A szorongás testi tünetei valóságosak, és sokszor ártalmatlan okuk van, de ezt egyedül nem dönthetjük el: új, súlyos vagy tartós tünetnél az orvosi kivizsgálás a biztonság része."
+     },
+     {
+      "k": "p",
+      "t": "Az óvatosság és a sémaszintű készenlét közti különbség a rugalmasságban van. Az óvatos ember a jelekhez igazítja a készenlétét: ha a helyzet biztonságos, lazít. A séma készenléte nem engedi el magát, még akkor sem, ha a veszély elmúlt, és a megkönnyebbülést is gyanúsnak tartja. Érdemes megfigyelned, hogy a riasztás a helyzetre adott válasz-e, vagy inkább a hangulatodtól és a fáradtságodtól függ. Ha utóbbi, az már a séma működése."
+     }
+    ],
+    "words": 147
+   },
+   {
+    "h": "A bizonytalanság elviselése",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A séma legmélyebb pontja többnyire nem egy konkrét veszély, hanem az, hogy nem lehet előre tudni, mi történik. A bizonytalanság elviselése olyan készség, amely gyakorolható, és nem azt jelenti, hogy közömbössé válsz a kockázat iránt."
+     },
+     {
+      "k": "p",
+      "t": "**Az első lépés a kockázat és az érzés szétválasztása.** Az, hogy valami ijesztőnek érződik, nem azonos azzal, hogy valószínű. Érdemes leírni mindkettőt külön: mennyire érzed fenyegetőnek, és mit tudsz valóban a bekövetkezési esélyéről."
+     },
+     {
+      "k": "p",
+      "t": "**A második lépés a „mi van, ha” kérdés befejezése.** A séma ott áll meg, ahol a legrosszabb elképzelés kezdődik. Ha a gondolatot végigviszed („és akkor mit tennék?”), gyakran kiderül, hogy van terved, vannak embereid és van mozgásterük is. Ez nem optimista jóslat, hanem a megküzdési képességed felmérése."
+     },
+     {
+      "k": "p",
+      "t": "**A harmadik lépés a biztosítékok kezelése.** Az olyan szokások, mint az ismételt ellenőrzés, a megnyugtatás kérése vagy a hírek állandó követése, rövid távon enyhülést hoznak. Ha ezeket fokozatosan és előre eldöntött módon csökkented, megtapasztalhatod, hogy a feszültség akkor is elmúlik, ha nem „biztosítod be” magad."
+     },
+     {
+      "k": "p",
+      "t": "**A negyedik lépés a testi jelzések értelmezése.** A gyorsabb szívverés vagy a feszes has a készenlét természetes kísérője, és nem jelenti, hogy veszély van. Ha tudod ezt, a test jelzéseire kevésbé reagálsz újabb félelemmel."
+     },
+     {
+      "k": "p",
+      "t": "Ha ez a feszültség tartósan akadályozza a mindennapjaidat, érdemes szakemberhez fordulni: a szorongásos állapotok kezelhetők, és ez nem a „gyengeség” jele."
+     }
+    ],
+    "words": 215
+   },
+   {
+    "h": "Tipikus automatikus gondolatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A készenlét hangja így szól. Felismerhető, de nem azonos a valósággal."
+     },
+     {
+      "k": "ul",
+      "items": [
+       "„Bármikor megtörténhet valami rossz.”",
+       "„Ha nem figyelek, baj lesz.”",
+       "„Ez a tünet biztos valami komoly.”",
+       "„Nem tudnám kezelni, ha baj történne.”",
+       "„Jobb félni, mint rácsodálkozni.”",
+       "„Ha nyugodt vagyok, elkerülhetetlenül megbüntet a sors.”",
+       "„Nem lehet előre tudni, mi fog történni.”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "A hatodik mondat azért érdekes, mert a nyugalmat veszélyesnek tekinti, ezért a megkönnyebbülés pillanatában is feszült maradsz."
+     }
+    ],
+    "words": 67
+   },
+   {
+    "h": "Aktiváló helyzetek és fenntartó körök",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Leggyakrabban bizonytalan, váratlan vagy a kontrollon kívül eső helyzetekben jelenik meg: utazás, orvosi vizsgálat, hírek, késés, vészhelyzet, gyerekvállalás, pénzügyi döntések. Fáradtságban, stresszben, alvásmegvonás után is erősebb lehet."
+     },
+     {
+      "k": "p",
+      "t": "A sérülékenységgel háromféleképp lehet megküzdeni.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "**Behódolás.** Elfogadod a félelmeid irányítását: lemondasz a kockázatos tevékenységekről, nem utazol, nem vállalsz, a mindennapjaidat a lehetséges veszélyek köré szervezed."
+     },
+     {
+      "k": "p",
+      "t": "**Elkerülés.** Kerülöd a veszélyesnek érzett helyzeteket, vagy az információt: nem mész el az orvoshoz, nem nézed a számlákat, nem olvasod a híreket, mert félsz a rossz hírtől."
+     },
+     {
+      "k": "p",
+      "t": "**Túlkompenzálás.** Folyamatosan ellenőrzöl, biztosítasz, megelőzöl: többszörös biztosítás, tartalékok, ellenőrzőlisták, folyamatos tájékozódás. Ez gyakran kimerítő, és a nyugalom mégsem érkezik meg."
+     },
+     {
+      "k": "p",
+      "t": "A három út ugyanabban egyezik: a biztonsági viselkedés elveszi a lehetőséget, hogy megtapasztald, a katasztrófa nem következett be, vagy kezelhető lett volna."
+     }
+    ],
+    "words": 121
+   },
+   {
+    "h": "Életterületek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Párkapcsolat.** A séma a kapcsolatban sokszor a másik biztonsága miatti aggódásként jelenik meg: gyakori hívások, ellenőrzés, megnyugtatás kérése. A másik fél ezt gondoskodásnak és terhelésnek is élheti."
+     },
+     {
+      "k": "p",
+      "t": "**Szülőség.** A gyerekvállalás és a gyereknevelés különösen aktiválhatja a sémát. A túlzott védelem a gyerek önállóságának kárára is lehet, ezért érdemes figyelni a határt."
+     },
+     {
+      "k": "p",
+      "t": "**Egészség.** Sokan állandó testi éberségben élnek. A valódi orvosi ellenőrzés fontos, a folyamatos ellenőrzés és a keresés viszont fenntarthatja a félelmet."
+     },
+     {
+      "k": "p",
+      "t": "**Munka és pénz.** A pénzügyi aggodalom, a tartalék képzése, a munkahelyi biztonság körüli félelem gyakori terület. Itt a reális tervezés és a rettegés közötti különbség a lényeg."
+     },
+     {
+      "k": "p",
+      "t": "**Utazás és szabadidő.** Sokan kerülik az utazást, a repülést, a tömegközlekedést vagy a szokatlan helyeket. Az elkerülés rövid távon enyhíti, hosszú távon szűkíti az életteret."
+     },
+     {
+      "k": "p",
+      "t": "Hasznos a rossz forgatókönyvet is végigvinni, de nem a végtelen rágódás módjára, hanem tervként: mi a legvalószínűbb kimenetel, mi a legrosszabb elképzelhető, és mit tennél, ha megtörténne. Sok ember rájön, hogy a legrosszabb eset kezelhetőbb, mint a félelem sugallja, és hogy van rá válasza. A készülés innentől nem a félelem kényszere, hanem rövid, lezárható feladat. Egy másik hasznos kérdés: kit hívnál, ha baj lenne? Ha van válaszod, a tapasztalt veszélyérzet már kisebb."
+     }
+    ],
+    "words": 196
+   },
+   {
+    "h": "Hogyan segíthetnek mások, és hogyan nem",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A sérülékenység-séma mellett élők környezete gyakran jó szándékkal erősíti a mintát. A megnyugtatás („nem lesz semmi baj”) pillanatnyi enyhülést ad, de azt is üzeni, hogy egyedül nem kezelhető a helyzet. Az átvállalás („majd én elintézem”) védelemnek tűnik, valójában csökkenti a lehetőséget, hogy tapasztald a saját megküzdésedet."
+     },
+     {
+      "k": "p",
+      "t": "Hasznosabb támasz az, amely elismeri az érzést, és nem fokozza, nem is bagatellizálja. „Látom, hogy ez most nagyon nyomaszt. Mit szeretnél tenni ezzel?” Ez a kérdés a döntést visszaadja neked, miközben nem hagy egyedül."
+     },
+     {
+      "k": "p",
+      "t": "Ha te vagy a közeli hozzátartozó, tisztázd a saját határaidat is: a megnyugtatás újra és újra, ugyanarra a kérdésre kimerítő lehet. Közösen megbeszélhetitek, hogy egy kérdésre egyszer válaszolsz, utána pedig a másik próbálkozik a saját stratégiáival."
+     },
+     {
+      "k": "p",
+      "t": "Mit szeretnél, hogyan reagáljon rád a környezeted, amikor szorongsz, és ezt ki tudod-e mondani nekik?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 131
+   },
+   {
+    "h": "Erősségek és vakfoltok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "*Erősségek.* Aki így él, gyakran felelősségteljes, előrelátó, gondos, és jól felkészül a nehézségekre. A figyelmesség mások védelmében is megjelenhet, és sok krízishelyzetben valóban hasznos."
+     },
+     {
+      "k": "p",
+      "t": "*Vakfoltok.* Az egyik, hogy a megelőzés soha nem elég: ahogy az egyik veszélyt elhárítod, jön a következő. A másik, hogy az ellenőrzés és a megnyugtatás keresése fenntartja a bizonytalanság elviselhetetlenségét. A harmadik, hogy a környezeted kimerülhet a folyamatos aggodalomtól."
+     }
+    ],
+    "words": 63
+   },
+   {
+    "h": "Mikor érdemes szakemberhez fordulni",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A skála magas pontszáma nem jelent diagnózist, de a mögötte álló tapasztalat érdemes lehet szakmai beszélgetésre, ha a félelem tartósan szűkíti az életedet: kerülsz helyzeteket, nem tudsz aludni, a testi jelzések (szívdobogás, légszomj, szédülés) gyakoriak, vagy a rossz előérzet napokig nem enged. Háziorvos, pszichológus vagy pszichiáter segíthet eldönteni, mi áll a háttérben, és mi a megfelelő támogatás. A testi tünetek mögött orvosi ok is lehet, ezért érdemes azokat orvossal is megvizsgáltatni, nem csak a lelki magyarázatot keresni."
+     },
+     {
+      "k": "p",
+      "t": "A séma gyakran az életszakaszokhoz kötődve erősödik: gyermekvállalás, szülők betegsége, költözés vagy állásvesztés után a korábban kezelhető aggodalom kiszélesedhet. Ez nem azt jelenti, hogy a veszély nőtt; azt, hogy a tét emelkedett, és a séma a magas tétre még erősebben reagál.",
+      "layer": "magyarázat"
+     }
+    ],
+    "words": 118
+   },
+   {
+    "h": "Megkülönböztetés",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Összeolvadás.** Az összeolvadásnál a másik emberhez való érzelmi kötődés és az önálló én hiánya áll a középpontban, a sérülékenységnél a külső veszélytől való félelem."
+     },
+     {
+      "k": "p",
+      "t": "**Funkcionális függőség.** Ott a mindennapi önállóság hiánya a félelem, itt a katasztrófa bekövetkezése."
+     },
+     {
+      "k": "p",
+      "t": "**Elhagyatottság.** Ott a másik elvesztésétől félsz, itt bármilyen szerencsétlenségtől."
+     },
+     {
+      "k": "p",
+      "t": "**Büntető készenlét.** Ott a hiba büntetése áll a középpontban, itt a külső veszély."
+     },
+     {
+      "k": "p",
+      "t": "**Szorongásos zavarok.** A pánik, az általános szorongás, az egészségszorongás és a kényszerbetegség szakember által megállapítható állapot; a séma ezeket nem helyettesíti. Ha a félelem korlátozza az életed, érdemes szakemberhez fordulni."
+     },
+     {
+      "k": "p",
+      "t": "**Valódi egészségügyi probléma.** Ha a tünetek újak, súlyosak vagy tartósak, először orvosi vizsgálatra van szükség."
+     },
+     {
+      "k": "p",
+      "t": "**Megfigyelési feladat egy hétre.** Jegyezd fel, hányszor jelenik meg a „mi van, ha” gondolat, mi váltotta ki, mit tettél utána, és mennyi idő múlva csökkent a feszültség. Sokaknak az az első meglepetés, hogy a feszültség akkor is lecseng, ha nem történt semmi a megnyugtatására."
+     }
+    ],
+    "words": 148
+   },
+   {
+    "h": "Alacsony, közepes és magas pontszám",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az eredmény a tételek számtani átlaga. A 2,7-es és 4,3-as határ helyi konvenció: a skála alsó és felső harmadát jelöli."
+     },
+     {
+      "k": "p",
+      "t": "**Alacsony.** Nagyjából biztonságosnak látod a világot, és úgy érzed, a nehézségeket meg tudod oldani. Óvatosság egyes helyzetekben természetes."
+     },
+     {
+      "k": "p",
+      "t": "**Közepes.** Egyes területeken (egészség, utazás, pénz, szeretteid biztonsága) erősebb a készenlét. Érdemes megnézni, hol a legnagyobb."
+     },
+     {
+      "k": "p",
+      "t": "**Magas.** A katasztrófától való félelem gyakran befolyásolja a napjaidat. Nem azt jelenti, hogy beteg vagy gyenge, hanem hogy sok energiádat viszi el, és érdemes szakemberrel átbeszélni. A kérdőív a mostani állapotot rögzíti: egy friss veszteség, betegség vagy baleset átmenetileg megemelheti."
+     }
+    ],
+    "words": 94
+   },
+   {
+    "h": "Esetek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A három történet kitalált, a nevek és részletek szerkesztettek. Nem orvosi vagy pszichológiai esetleírások."
+     },
+     {
+      "k": "h3",
+      "t": "Zoltán, 44 éves, könyvelő"
+     },
+     {
+      "k": "p",
+      "t": "Zoltán fél a szívbetegségtől, mert az apja korán meghalt. Ha a mellkasában furcsa érzést vesz észre, azonnal megáll, pulzust mér, vérnyomást ellenőriz. Tavaly háromszor volt kivizsgáláson, minden eredménye rendben volt. Egy hét nyugalom után újra jön a gondolat."
+     },
+     {
+      "k": "p",
+      "t": "Zoltán túlkompenzál: az ellenőrzés és a megnyugtatás keresése a feszültség forrása, nem a megoldása. A félelem mögött valós családi tapasztalat áll, ami érthetővé teszi, hogy az ő szívére különösen figyel.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Az orvosa a rendelőben így fogalmaz:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Az eredményei jók. Az ellenőrzések gyakorisága viszont már kapcsolatban lehet a szorongással.”",
+       "„Tehát nem kell félnem?”",
+       "„A szív ellenőrzése megtörtént. A félelem kezelése egy másik feladat, és ebben segíthet egy pszichológus.”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Zoltán két hétig kipróbálja, hogy naponta egyszer, kijelölt időpontban mér, és a többi időben nem. Az első napokon nehéz, de a második hét végére észreveszi, hogy az ellenőrzés közti szünetek hosszabbak lettek."
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? A valódi orvosi kivizsgálás és a félelem kezelése két különálló feladat. Az ellenőrzések csökkentése szabályozott módon biztonságosabb, mint a hirtelen abbahagyás."
+     },
+     {
+      "k": "p",
+      "t": "Hányszor ellenőrizted ma a testedet, és mi változott utána?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Nóra, 32 éves, frissen szült anya"
+     },
+     {
+      "k": "p",
+      "t": "Nóra az első gyerek születése óta alig alszik: éjszaka többször megnézi, lélegzik-e a baba. Nappal minden apró tünetnél orvoshoz akar menni. Úgy érzi, ha egy pillanatra elengedi, valami elromlik. A férje szerint túlféltő, Nóra pedig szégyelli, hogy ennyire fél."
+     },
+     {
+      "k": "p",
+      "t": "Nóra a szülővé válás nehéz időszakában a sérülékenység sémáját tapasztalja: a gyerek felelőssége fokozta a készenlétet. A gondoskodás valós, de a kimerültség és az ellenőrzés fenntartja a feszültséget.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A védőnő egy látogatáson megkérdezi:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Mikor aludtál utoljára négy órát egyhuzamban?”",
+       "„Hetekkel ezelőtt.”",
+       "„A fáradtság önmagában is felerősíti az aggodalmat. Mit szólnál, ha a férjed egy éjszakát átvállalna?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Nóra két éjszakán át alszik, amíg a férje vigyáz a babára. A második reggel azt mondja: „Nem történt semmi.” Aztán hozzáteszi: „De féltem.”"
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? A pihenés és a támogatás nem a gondoskodás feladása, hanem a feltétele. A szülés utáni szorongás vagy tartós félelem szakember segítségére is szorulhat, és ez nem a gyengeség jele."
+     },
+     {
+      "k": "p",
+      "t": "Kitől fogadnál el segítséget egy éjszakára?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Péter, 51 éves, műszaki vezető"
+     },
+     {
+      "k": "p",
+      "t": "Péter az utóbbi években egyre kevesebbet utazik. Repülni már nem hajlandó, autóval is csak ismert útvonalon megy. A munkájában kiváló, de minden változástól tart. Két évvel ezelőtt egy közeli kollégája váratlanul meghalt, azóta Péter szinte mindent biztosít, és rendszeresen számol rossz forgatókönyveket."
+     },
+     {
+      "k": "p",
+      "t": "Péter az elkerülés útján halad: az életterét a félelem szabja meg. A veszteség valós, és a félelem érthető, ugyanakkor a szűkülő élet újabb veszteségeket hoz.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A felesége egy este azt mondja:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Nem kérem, hogy szeress repülni. Csak azt, hogy gondold végig, mit veszítesz el az elkerüléssel.”",
+       "„A biztonságot.”",
+       "„És a közös nyaralásokat, a fiad esküvőjét külföldön…”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Péter megegyezik egy pszichológussal, és lépésenként kezdi: először egy rövid autóút ismeretlen úton, majd egy rövidebb vonatút. A repülés még messze van, de az első két lépés után azt mondja: „Nem volt olyan rossz, mint amire számítottam.”"
+     },
+     {
+      "k": "p",
+      "t": "Mit érdemes megfigyelni? A lépésenkénti kitétel és a szakember támogatása. A gyász és a séma összefonódik, ezért a feldolgozás is része a munkának."
+     },
+     {
+      "k": "p",
+      "t": "Mit veszítettél el a félelem miatt, amit vissza szeretnél kapni?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "p",
+      "t": "**Mit mutat a három történet együtt?** Zoltán ellenőriz, Nóra túlvéd, Péter kerül. Mindhármuknál volt valós alap: családi betegség, egy újszülött felelőssége, egy váratlan veszteség. A séma ezekből általános veszélyérzetet épített. A változás mindhármuknál a biztonságos, lépésenkénti kipróbálás és a támogatás útján indult el."
+     }
+    ],
+    "words": 566
+   },
+   {
+    "h": "Kommunikációs példák",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Mondatötletek, amelyekkel a félelmet ki lehet mondani, anélkül hogy a másikra hárítanád a megnyugtatás terhét."
+     },
+     {
+      "k": "ul",
+      "items": [
+       "Ehelyett: „Biztos baja esett!” Próbáld így: „Aggódom, de lehet, hogy csak késik. Várok tíz percet, aztán újra hívom.”",
+       "Ehelyett: ismételt megnyugtatás kérése. Próbáld így: „Már megkérdeztem. Most megpróbálom kivárni.”",
+       "Ehelyett: elkerülés. Próbáld így: „Fázom ettől a helyzettől, de egy rövid időre kipróbálom.”",
+       "Ehelyett: rossz forgatókönyv hangosan. Próbáld így: „A félelem azt mondja X, a tények alapján viszont Y valószínűbb.”",
+       "Ehelyett: önmarcangolás. Próbáld így: „Most megijedtem, ez érthető. Mi segítene?”"
+      ]
+     }
+    ],
+    "words": 84
+   },
+   {
+    "h": "Gyakorlatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A gyakorlatok fokozatosak. Ha a szorongás nagyon megemelkedik, lassíts, és kérj szakmai vagy bizalmi segítséget."
+     },
+     {
+      "k": "h3",
+      "t": "1. Félelem és valószínűség"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a veszély észlelt és valós nagyságának összevetése. *Időtartam:* 10 perc."
+     },
+     {
+      "k": "p",
+      "t": "Írd le a legnagyobb félelmedet. Becsüld meg, mennyire tartod valószínűnek (százalékban), és mit tennél, ha bekövetkezne. Utána gondold végig, mi a legvalószínűbb kimenetel."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* a valódi veszélyt (betegség, tünet) ne becsüld alá. Új vagy súlyos tünetnél kérj orvosi vizsgálatot."
+     },
+     {
+      "k": "h3",
+      "t": "2. Aggódási idő"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a rágódás keretezése. *Időtartam:* napi 15 perc."
+     },
+     {
+      "k": "p",
+      "t": "Jelölj ki naponta egy időpontot az aggodalmakra. Ha máskor jön a gondolat, jegyezd fel, és halaszd a kijelölt időre. Az időpontban nézd át a jegyzeteket."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* ha az aggódás tartós, nem kezelhető, vagy testi tünetekkel jár, érdemes szakembert keresni."
+     },
+     {
+      "k": "h3",
+      "t": "3. Az ellenőrzés kivárása"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* annak megtapasztalása, hogy a feszültség ellenőrzés nélkül is csökken. *Időtartam:* egy hét."
+     },
+     {
+      "k": "p",
+      "t": "Válassz egy ismétlődő ellenőrzést (például pulzus, telefon, zárak). Halaszd el öt perccel. Figyeld meg, hogyan változik a feszültség. Fokozatosan növeld az időt."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* ne hagyd abba hirtelen azt, amit orvos javasolt (például gyógyszeres mérések)."
+     },
+     {
+      "k": "h3",
+      "t": "4. Kis kockázat"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a szűkülő tér visszahódítása. *Időtartam:* egy hét."
+     },
+     {
+      "k": "p",
+      "t": "Válassz egy kerülő tevékenységet, amelynek valós kockázata kicsi. Tervezd meg, mikor, hol és kivel próbálod. Figyeld meg előtte, közben és utána a félelmedet."
+     },
+     {
+      "k": "p",
+      "t": "*Biztonsági megjegyzés:* ne olyan helyzettel kezdj, amely valóban veszélyes. Lépésenként haladj."
+     }
+    ],
+    "words": 218
+   },
+   {
+    "h": "Szakirodalom és korlátok",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A fejezet a szorongásérzékenység és az érzelmi zavarok kapcsolatát vizsgáló metaanalízisre (117 vizsgálat), a bizonytalanságtűrésről szóló áttekintésre és a gyerekkori belső problémákról szóló összefoglalóra (141 cikk) épül. Csoportszintű, nagyrészt keresztmetszeti adatok, egyéni életútra nem alkalmazhatók.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Korlátok. A magyar szöveg helyi fordítás, szakmai lektorálás nélkül; a sávok saját megállapodások. A fejezet nem orvosi vagy pszichológiai diagnózis. Ha a félelem pánikhoz, a működés akadályozásához vagy önsértő gondolatokhoz vezet, fordulj háziorvoshoz vagy pszichológushoz; új vagy súlyos testi tünetnél orvoshoz. A 116-123-as Lelki Elsősegély vonal éjjel-nappal hívható, közvetlen veszélyben a 112."
+     }
+    ],
+    "words": 87
    }
   ]
  }

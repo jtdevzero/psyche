@@ -257,5 +257,77 @@ export const sources8={
   "Szisztematikus áttekintés",
   "28915435",
   2017
+ ],
+ "limburg2017": [
+  "Limburg és mtsai · The Relationship Between Perfectionism and Psychopathology: A Meta-Analysis",
+  "Metaanalízis",
+  "28026869",
+  2017
+ ],
+ "naragon2010": [
+  "Naragon-Gainey · Meta-analysis of the relations of anxiety sensitivity to the depressive and anxiety disorders",
+  "Metaanalízis",
+  "20063929",
+  2010
+ ],
+ "yap2015": [
+  "Yap és Jorm · Parental factors associated with childhood anxiety, depression, and internalizing problems: a systematic review and meta-analysis",
+  "Szisztematikus áttekintés és metaanalízis",
+  "25679197",
+  2015
+ ],
+ "kidd2022": [
+  "Kidd és mtsai · The relationship between parental bonding and mood, anxiety and related disorders in adulthood: A systematic review and meta-analysis",
+  "Szisztematikus áttekintés és metaanalízis",
+  "35378151",
+  2022
+ ],
+ "hofmann2007": [
+  "Hofmann · Cognitive factors that maintain social anxiety disorder: a comprehensive model and its treatment implications",
+  "Elméleti áttekintés",
+  "18049945",
+  2007
+ ],
+ "swee2021": [
+  "Swee és mtsai · Examining the relationship between shame and social anxiety disorder: A systematic review",
+  "Szisztematikus áttekintés",
+  "34598054",
+  2021
+ ],
+ "bornstein2012": [
+  "Bornstein · Illuminating a neglected clinical issue: societal costs of interpersonal dependency and dependent personality disorder",
+  "Áttekintő tanulmány",
+  "22623345",
+  2012
+ ],
+ "peng2026": [
+  "Peng és mtsai · The relationship between fear of negative evaluation and social anxiety: a systematic review and meta-analysis",
+  "Szisztematikus áttekintés és metaanalízis",
+  "42850663",
+  2026
+ ],
+ "shihata2016": [
+  "Shihata és mtsai · Intolerance of uncertainty in emotional disorders: What uncertainties remain?",
+  "Elméleti áttekintés",
+  "27212227",
+  2016
+ ],
+ "cohen2015": [
+  "Cohen és mtsai · Enmeshment Schema and Quality of Life Deficits: The Mediating Role of Social Anxiety",
+  "Empirikus vizsgálat",
+  "32759149",
+  2015
+ ],
+ "kivisto2015": [
+  "Kivisto és mtsai · Family enmeshment, adolescent emotional dysregulation, and the moderating role of gender",
+  "Empirikus vizsgálat",
+  "26374939",
+  2015
+ ],
+ "jin2022": [
+  "Jin és Roopnarine · The beneficial role of family enmeshment among South Korean immigrants in the United States",
+  "Empirikus vizsgálat",
+  "35323999",
+  2022
  ]
 }

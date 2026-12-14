@@ -5,7 +5,7 @@ instrument: ysq
 tier: A
 status: mintafejezet
 review: nincs
-sources: [schema, origins81, may2022, saggino2018, kim2011, macbeth2012, kelly2013, wijk2018, kirby2017, zhang2023]
+sources: [schema, origins81, may2022, kim2011, macbeth2012, kelly2013, wijk2018, kirby2017, zhang2023]
 related: [ysq.ed, ysq.ma, ysq.si, ysq.fa]
 updated: 2026-12-14
 ---
@@ -28,8 +28,6 @@ A skála állításai azt kérdezik, mennyire érzed magad hibásnak, szeretetre
 
 Hasznos tudni, mit nem mér. Nem méri a tényleges teljesítményedet vagy értékedet: a szégyen és a valós képességek között sokkal lazább a kapcsolat, mint hinnéd. Nem méri a múltadat sem, csak azt, hogyan ítéled meg ma magad. És nem dönti el, hogy egy adott szégyenérzet jogos bűntudatból vagy tévedésből ered-e: aki valóban kárt okozott, annak a bűntudata lehet helyénvaló, a szégyen viszont az egész személyre vonatkozik, és ritkán segít jóvátenni valamit.
 
-Ha a szégyen mellett tartós reménytelenséget vagy önértékelési összeomlást érzel, vagy az önsértés gondolata felmerül, ne maradj egyedül vele. Az elsődleges lépés ilyenkor nem a séma feltárása, hanem a biztonságod és egy szakember elérése: hívhatod a Lelki Elsősegély Telefonszolgálatot (116-123), közvetlen veszélyben pedig a 112-t.
-
 ## Hogyan működik {d}
 
 A szégyen sémája belső figyelőrendszerként működik. Folyamatosan azt méri, hogyan látnak mások, és hol lehet hiba. Mivel a hibát előre keresi, hamar talál is.
@@ -44,7 +42,7 @@ A kör két ponton törhető meg: a belső mondatnál (amikor észreveszed az í
 
 ## Honnan alakulhat ki {d}
 
-Az eredet kérdésében nem tudhatsz meg többet, mint amit a saját emlékeid és a kérdőív adnak, és ez kevés ahhoz, hogy bármit biztosra mondjunk. A szégyen sémájának többféle útja lehet.
+Hogy a szégyen honnan jött, arról a kérdőív nem árulkodik. Az alábbi utak mind elképzelhetők, egyik sem biztos.
 
 [modell] Az elmélet szerint a szégyen sémája gyakran olyan környezetben szilárdul meg, ahol a gyerek értékét teljesítményhez, megfelelő viselkedéshez vagy külső szabályokhoz kötötték, ahol sokat bírálták, megszégyenítették vagy elutasították, vagy ahol egy családi titok, függőség, betegség, anyagi gond miatt szégyen vette körül a családot. Hatása lehet egy kortárscsoport kiközösítésének, bántalmazásának vagy gúnyolódásnak is, amelyet a gyerek magáról szóló ítéletként él meg.
 
@@ -74,7 +72,7 @@ A szégyen az egyik legtestibb érzelem. Sokan arcpírulásként, lesütött tek
 
 ## Tipikus automatikus gondolatok
 
-Így szokott szólni a belső ítélő. Nem tények, csak hangok.
+Így szól a belső ítélő, ha szégyen van jelen. Hangok, nem megállapítások.
 
 - „Ha igazán megismernének, nem szeretnének.”
 - „Mindenki látja, hogy nem vagyok elég jó.”
@@ -136,7 +134,7 @@ A fenntartó kör közös vonása, hogy a védekezés elejét veszi annak, hogy 
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A pontszám a hatfokú válaszok számtani közepe. Alacsonynak a 2,7 alatti, magasnak a 4,3 feletti átlagot neveztük, vagyis a tartomány két szélső harmadát. Ez a beosztás saját döntésünk, publikált határérték nem áll mögötte.
+A számítás egyszerű átlag. A 2,7 és a 4,3 körüli határt a skála harmadolásával kaptuk, tehát helyi megállapodás, nem szakirodalmi érték.
 
 **Alacsony.** A tételek többsége nem illik rád. Alapvetően elfogadhatónak érzed magad, és a hibáidat is el tudod viselni. Ettől még előfordulhat szégyen konkrét helyzetekben, ez egészséges.
 
@@ -146,7 +144,7 @@ A pontszám a hatfokú válaszok számtani közepe. Alacsonynak a 2,7 alatti, ma
 
 ## Esetek
 
-A következő történetek szerkesztett, fiktív helyzetek. Nem diagnózisok, és nem kell hasonlítaniuk az életedre.
+A szereplők kitaláltak, a helyzetek szerkesztettek. Nem diagnosztikai minták, csak szemléltetés.
 
 ### Bence, 34 éves, informatikus
 
@@ -207,7 +205,7 @@ Mit érdemes megfigyelni? A szégyen néha úgy szól, hogy nem „érdemled”,
 
 ## Kommunikációs példák
 
-Ezek nem kötelező szövegek. Azt mutatják, hogyan lehet kimondani a sebezhetőséget anélkül, hogy védekezés vagy önmarcangolás lenne belőle.
+A következő mondatok kipróbálható változatok, amelyekkel a sebezhetőséget lehet kimondani önmarcangolás nélkül.
 
 - Ehelyett: „Ugyan, semmiség.” Próbáld így: „Köszönöm, jólesik.”
 - Ehelyett: „Ne haragudj, hogy zavarlak.” Próbáld így: „Kérhetnék tőled egy kis segítséget?”
@@ -217,7 +215,7 @@ Ezek nem kötelező szövegek. Azt mutatják, hogyan lehet kimondani a sebezhet�
 
 ## Gyakorlatok
 
-Mindegyik apró lépés. Ha bármelyik túl erős érzést vált ki, hagyd abba, és beszélj bizalmas emberrel vagy szakemberrel.
+Mindegyik lépés kicsi, és bármikor abbahagyható. Ha nagyon fáj, ne erőltesd, hanem keress bizalmas embert vagy szakembert.
 
 ### 1. A belső ítélő hangjának lejegyzése
 
@@ -250,6 +248,12 @@ Válassz egy embert, akivel biztonságos a kapcsolatod, és egy kis, nem túl k�
 Írj magadnak levelet úgy, mintha egy jó barátodnak írnál, aki ugyanazt a hibát követte el. Mit mondanál neki? Olvasd el magadnak hangosan, vagy tedd el, és egy hét múlva nézd meg újra.
 
 *Biztonsági megjegyzés:* ha a levél írása erős fájdalmat hoz elő, szüneteltesd, és beszélj róla valakivel.
+
+## Szégyen és láthatóság
+
+A szégyen természete, hogy elrejtésre késztet, a rejtőzködés viszont fenntartja a hiedelmet, hogy a rejtett rész elfogadhatatlan. A változás ritkán a teljes feltárással indul. Egy megbízható embernek kimondott kisebb nehézség már megmutatja, hogy a kapcsolat kibírja a valóságot, és ez a tapasztalat lassan átrajzolja a „ha látnának, elfordulnának” meggyőződést.
+
+[kérdés] Mi az a dolog, amelyet régóta rejtegetsz, és kinek a reakcióját képzeled el, amikor a rejtegetés ismerősségére gondolsz? Érdemes azt is megnézni, mennyire tükrözi a képzelt reakció valódi tapasztalatodat, és mennyire a séma régi hangját.
 
 ## Szakirodalom és korlátok {d}
 

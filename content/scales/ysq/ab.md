@@ -42,7 +42,7 @@ Ebben a körben két pont van, ahol a változtatás lehetséges: a gondolat és 
 
 ## Honnan alakulhat ki {d}
 
-Az elhagyatottság sémájának többféle útja lehet, és a kérdőív egyiket sem tudja megmutatni.
+Az eredetről csak feltételesen beszélhetünk: a skála a mai tapasztalatodat méri.
 
 [modell] A sématerápia szerint a séma azokból a korai tapasztalatokból táplálkozhat, amelyekben a fontos emberek kiszámíthatatlanul, szakaszosan vagy tartósan nem voltak elérhetők: költözés, betegség, válás, haláleset, a szülők gyakori távolléte vagy hangulati ingadozása. Az is előfordulhat, hogy semmi dramatikus nem történt, egyszerűen nem lehetett biztosan tudni, mikor ki lesz jelen.
 
@@ -136,7 +136,7 @@ A pontszám a hatfokú válaszok átlaga. Sávhatárként a tartomány alsó és
 
 ## Esetek
 
-A következő történetek szerkesztett, fiktív helyzetek. Nem diagnózisok, és nem kell hasonlítaniuk az életedre.
+Az alábbi három történet kitalált szereplőkről szól. Nem klinikai esetek, és nem is neked szólnak.
 
 ### Márk, 29 éves, távkapcsolatban él
 
@@ -195,7 +195,7 @@ Az elhagyatottság három különböző arcot mutatott: a kapaszkodást, a megel
 
 ## Kommunikációs példák
 
-Ezek nem kötelező szövegek. Azt mutatják, hogyan lehet kimondani a bizonytalanságot anélkül, hogy követelés vagy védekezés lenne belőle.
+Mondatminták, nem szabályok: arra valók, hogy lásd, hogyan lehet a félelmet kimondani vádaskodás nélkül.
 
 - Ehelyett: „Miért nem írtál egész nap?” Próbáld így: „Ma sokat gondoltam rád, és hiányoztál. Mikor tudunk beszélni?”
 - Ehelyett: „Úgyis elmész, mint a többiek.” Próbáld így: „Néha félek, hogy elveszítelek. Ez az én félelmem, nem a te hibád, de jólesik, ha beszélünk róla.”
@@ -205,7 +205,7 @@ Ezek nem kötelező szövegek. Azt mutatják, hogyan lehet kimondani a bizonytal
 
 ## Gyakorlatok
 
-Mindegyik apró lépés. Ha bármelyik túl erős érzést vált ki, hagyd abba, és beszélj bizalmas emberrel vagy szakemberrel.
+Minden gyakorlat kicsi, és bármikor megszakítható. Ha a kellemetlenség túl nagy, állj meg, és fordulj valakihez, akiben megbízol.
 
 ### 1. A késés három magyarázata
 

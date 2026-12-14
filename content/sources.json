@@ -258,6 +258,78 @@
    "type": "Szisztematikus áttekintés",
    "ref": "28915435",
    "year": 2017
+  },
+  "limburg2017": {
+   "label": "Limburg és mtsai · The Relationship Between Perfectionism and Psychopathology: A Meta-Analysis",
+   "type": "Metaanalízis",
+   "ref": "28026869",
+   "year": 2017
+  },
+  "naragon2010": {
+   "label": "Naragon-Gainey · Meta-analysis of the relations of anxiety sensitivity to the depressive and anxiety disorders",
+   "type": "Metaanalízis",
+   "ref": "20063929",
+   "year": 2010
+  },
+  "yap2015": {
+   "label": "Yap és Jorm · Parental factors associated with childhood anxiety, depression, and internalizing problems: a systematic review and meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "25679197",
+   "year": 2015
+  },
+  "kidd2022": {
+   "label": "Kidd és mtsai · The relationship between parental bonding and mood, anxiety and related disorders in adulthood: A systematic review and meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "35378151",
+   "year": 2022
+  },
+  "hofmann2007": {
+   "label": "Hofmann · Cognitive factors that maintain social anxiety disorder: a comprehensive model and its treatment implications",
+   "type": "Elméleti áttekintés",
+   "ref": "18049945",
+   "year": 2007
+  },
+  "swee2021": {
+   "label": "Swee és mtsai · Examining the relationship between shame and social anxiety disorder: A systematic review",
+   "type": "Szisztematikus áttekintés",
+   "ref": "34598054",
+   "year": 2021
+  },
+  "bornstein2012": {
+   "label": "Bornstein · Illuminating a neglected clinical issue: societal costs of interpersonal dependency and dependent personality disorder",
+   "type": "Áttekintő tanulmány",
+   "ref": "22623345",
+   "year": 2012
+  },
+  "peng2026": {
+   "label": "Peng és mtsai · The relationship between fear of negative evaluation and social anxiety: a systematic review and meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "42850663",
+   "year": 2026
+  },
+  "shihata2016": {
+   "label": "Shihata és mtsai · Intolerance of uncertainty in emotional disorders: What uncertainties remain?",
+   "type": "Elméleti áttekintés",
+   "ref": "27212227",
+   "year": 2016
+  },
+  "cohen2015": {
+   "label": "Cohen és mtsai · Enmeshment Schema and Quality of Life Deficits: The Mediating Role of Social Anxiety",
+   "type": "Empirikus vizsgálat",
+   "ref": "32759149",
+   "year": 2015
+  },
+  "kivisto2015": {
+   "label": "Kivisto és mtsai · Family enmeshment, adolescent emotional dysregulation, and the moderating role of gender",
+   "type": "Empirikus vizsgálat",
+   "ref": "26374939",
+   "year": 2015
+  },
+  "jin2022": {
+   "label": "Jin és Roopnarine · The beneficial role of family enmeshment among South Korean immigrants in the United States",
+   "type": "Empirikus vizsgálat",
+   "ref": "35323999",
+   "year": 2022
   }
  }
 }

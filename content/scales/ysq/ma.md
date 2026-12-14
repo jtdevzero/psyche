@@ -5,7 +5,7 @@ instrument: ysq
 tier: A
 status: mintafejezet
 review: nincs
-sources: [schema, origins81, may2022, saggino2018, spithoven2017, xu2024, vaillancourt2023, gazzellini2024, zhang2023]
+sources: [schema, origins81, may2022, spithoven2017, xu2024, vaillancourt2023, gazzellini2024, zhang2023]
 related: [ysq.ab, ysq.ed, ysq.su, ysq.si]
 updated: 2026-12-14
 ---
@@ -26,8 +26,6 @@ Ebben az alkalmazásban a skála a hosszú YSQ-kérdőív egyik egysége, hat fo
 
 [modell] A mérőeszköz Jeffrey Young sématerápiás modelljére épül. A hazai változat helyi fordítás, ezért az itteni számok csak tájékozódásra valók.
 
-[kutatás] Olasz nyelvű adatok (148 klinikai, 918 nem klinikai személy) alapján az egyes skálák következetesek voltak, a modell szerkezeti illeszkedése azonban csak részleges. Magyar mintán végzett ellenőrzésről nem tudunk.
-
 Három félreértést érdemes elkerülni. A magas szám nem jelent paranoiát vagy személyiségzavart. A szám nem emlékezet: a mai ítéleted, nem a régi események jegyzőkönyve. És a skála nem mondja meg, hogy a gyanakvásod jogos-e. Ha valóban kihasználtak vagy bántottak, a körültekintésed érthető és értékes, még akkor is, ha a kérdőívben magas értéket hoz.
 
 Fontos különbség: ha jelenleg is bántalmaznak, fenyegetnek vagy kényszerítenek valamire, akkor nem a séma a kérdés. Ebben az esetben a biztonságod a fontos. Kérj segítséget egy megbízható embertől, háziorvostól vagy szakembertől, közvetlen veszély esetén hívd a 112-t.
@@ -46,7 +44,7 @@ A kör két pontján lehet változtatni. A gondolatnál a másik magyarázat ker
 
 ## Honnan alakulhat ki {d}
 
-Az eredetről óvatosan érdemes beszélni, mert a kérdőív nem mutatja meg, mi történt veled, és többféle út vezethet idáig.
+Hogy honnan ered a gyanakvás, azt a kérdőív nem tudja megmondani; a következők lehetséges magyarázatok.
 
 [modell] Az elmélet szerint ide olyan tapasztalatok vezethetnek, amelyekben fontos emberek bántottak, megaláztak, kihasználtak vagy kiszámíthatatlanul fenyegettek. Hatása lehet annak is, ha a gyerek mások bántását látta, vagy ha a környezet egészében nem volt biztonságos.
 
@@ -134,7 +132,7 @@ A kört az tartja fenn, hogy a védekezés csökkenti a rövid távú kockázato
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az eredmény a válaszaid átlaga egy hatfokú skálán. A sávokat a tartomány két szélső harmadánál húztuk meg: kb. 2,7 alatt alacsony, kb. 4,3 fölött magas. Ezeket a számokat mi választottuk, szakirodalmi határérték nincs mögöttük.
+Az átlagot hatfokú válaszokból számoljuk; a 2,7 alatti alacsony, a 4,3 feletti magas sáv a mi választásunk, nem publikált küszöb.
 
 **Alacsony.** A tételek többsége nem jellemző rád. Általában feltételezed, hogy a másik jóindulatú, és nem számítasz arra, hogy kihasznál. Ettől még lehetsz körültekintő, ha a helyzet indokolja.
 
@@ -144,7 +142,7 @@ Az eredmény a válaszaid átlaga egy hatfokú skálán. A sávokat a tartomány
 
 ## Esetek
 
-A következő történetek szerkesztett, fiktív helyzetek. Nem diagnózisok, és nem kell hasonlítaniuk az életedre.
+Három kitalált ember története következik; hasonlíthat rád, de nem kell.
 
 ### Réka, 45 éves, osztályvezető
 
@@ -200,7 +198,7 @@ Ildikó végül egy mondatot ír: „Most nem tudok kölcsönt adni. Szívesen t
 
 ## Kommunikációs példák
 
-Ezek nem kötelező szövegek. Azt mutatják, hogyan lehet kimondani a gyanút vagy a határt anélkül, hogy vádaskodás lenne belőle.
+Ezek csupán ötletek arra, hogyan hangozhat a gyanú vagy a határ úgy, hogy ne váljon támadássá.
 
 - Ehelyett: „Mit akarsz ezzel?” Próbáld így: „Örülök az ajánlatnak, de szoktam gyanakodni. Elmondanád, hogyan képzeled?”
 - Ehelyett: hallgatás, de belül gyanakvás. Próbáld így: „Valami zavar ebben a megállapodásban. Beszélhetünk róla?”
@@ -210,7 +208,7 @@ Ezek nem kötelező szövegek. Azt mutatják, hogyan lehet kimondani a gyanút v
 
 ## Gyakorlatok
 
-Mindegyik apró lépés. Ha bármelyik túl erős érzést vált ki, hagyd abba, és beszélj bizalmas emberrel vagy szakemberrel.
+A gyakorlatok kicsik, és megszakíthatók. Ha bármelyik túlságosan feszít, hagyd abba, és beszélj valakivel, akit biztonságosnak érzel.
 
 ### 1. Gyanú és bizonyíték
 
@@ -243,6 +241,10 @@ Jegyezz fel kétféle dolgot: amikor valaki betartott egy ígéretet, és amikor
 Válassz egy kis helyzetet, ahol nemet szeretnél mondani. Fogalmazd meg egyszerűen („most nem tudom megtenni”). Mondd ki, ha biztonságos. Figyeld meg a saját reakciódat és a másikét.
 
 *Biztonsági megjegyzés:* ha a másik fél fenyeget vagy bántóan reagál, az nem a te felelősséged. Kérj segítséget, veszélyben hívd a 112-t.
+
+## A bizalom lassú építése
+
+A bizalom nem kapcsoló, hanem fokozatos folyamat. Sokan, akiknek a séma erős, két végletben gondolkodnak: vagy teljesen megbíznak valakiben, vagy semmit sem hagynak a másikra. A köztes lépések gyakorlása segít: apró dolgot bízni a másikra, megfigyelni, hogyan reagál, és ehhez igazítani a következő lépést. A bizalom így nem hit, hanem tapasztalatból épülő döntés, amelyben a saját megfigyelésedre is számíthatsz.
 
 ## Szakirodalom és korlátok {d}
 

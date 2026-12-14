@@ -2,6 +2,13 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.4 – Öt újabb A-szintű fejezet (2026-12-14)
+
+- **Tartalom:** Társas nemkívánatosság, Teljesítmény kudarc, Funkcionális függőség, Sérülékenység és Behálózottság fejezet (`ysq.su/fa/di/vh/em`), A-szint, 15/15 szakasz, 3–3 fiktív eset, 4–4 gyakorlat. Szószám, közös szöveg: `AUDIT-CONTENT.md`. Lektorálás nem történt.
+- **Források:** 12 új, PubMed-ellenőrzött bejegyzés; összesen 55, a `verify-sources` 55/55-öt ellenőrzött.
+- **Szerkesztés:** a korábbi öt fejezetben a közös szöveg csökkent (ismétlődő bekezdések és mondatkeretek átírva).
+- **Tesztek:** a kapu- és a régi felépítést ellenőrző teszt az `ysq.is` skálára került, mert az `ysq.su` már Markdown-fejezet.
+
 ## 10.3 – Markdown-fejezetek és három mintafejezet (2026-12-14)
 
 - **Új:** `content/scales/<kérdőív>/<skála>.md` frontmatterrel; `tools/build-index.mjs` ellenőrzi és generálja a `src/generated/` modulokat (`--check` a CI-ban).

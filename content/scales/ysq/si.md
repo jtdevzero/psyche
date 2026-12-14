@@ -5,7 +5,7 @@ instrument: ysq
 tier: A
 status: mintafejezet
 review: nincs
-sources: [schema, origins81, may2022, saggino2018, eisenberger2012, hawkley2010, masi2011, leighhunt2017, spithoven2017, wijk2018, zhang2023]
+sources: [schema, origins81, may2022, eisenberger2012, hawkley2010, masi2011, leighhunt2017, spithoven2017, wijk2018, zhang2023]
 related: [ysq.ds, ysq.ma, ysq.ed, ysq.ab]
 updated: 2026-12-14
 ---
@@ -28,8 +28,6 @@ A tételek arra kérdeznek rá, mennyire érzed magad különbözőnek, csoporto
 
 Három határt érdemes ismerni. A skála nem számlálja, hányan vannak körülötted: a kutatók megkülönböztetik a társas elszigeteltséget, vagyis a kapcsolatok objektív hiányát, és a magányt, amely a hiányérzet. A skála az utóbbihoz áll közelebb, de azt sem a kapcsolatok számával méri. Nem a bátorságodat vagy a társas ügyességedet méri. Azt sem mondja meg, hogy a kívülállóság érzése jogos-e: egy új városban, egy kisebbségben vagy egy zárt közösségben a „más vagyok” sokszor egyszerűen igaz.
 
-Ha a magányérzés mellé tartós reménytelenség, értelmetlenség vagy önsértő gondolat társul, ne maradj vele egyedül. A 116-123-as Lelki Elsősegély vonal éjjel-nappal elérhető, közvetlen veszély esetén a 112.
-
 ## Hogyan működik {d}
 
 Társas helyzetben a séma egyfajta radarként viselkedik: azt keresi, mi különböztet meg a többiektől. Amit megtalál, azt tartós bizonyítéknak veszi.
@@ -44,7 +42,7 @@ Két helyen lehet beavatkozni: amikor meghallod a belső mondatot („nem illek 
 
 ## Honnan alakulhat ki {d}
 
-A kérdőívből nem derül ki, mi történt veled, ezért az alábbiak csak lehetőségek. A „kívül vagyok” érzése többféle úton is megszülethet.
+Hogy mi állhat a kívülállás érzése mögött, arról a kérdőív nem szól; az alábbi lehetőségek keveredhetnek.
 
 [modell] Az elmélet szerint ez a minta gyakran olyan korai helyzetekből nő ki, amelyekben a gyerek eltért a környezetétől: más volt a család, a nyelv, a vallás, az anyagi helyzet, a testalkat vagy a kedély, esetleg gyakran költöztek, vagy a család maga is elszigetelten élt. Szerepe lehet a kortársak kiközösítésének is, és annak, hogy a családban nem volt tere az ismerkedésnek.
 
@@ -76,7 +74,7 @@ A kívülállás testi élményei finomabbak, mint a szégyené vagy a félelem�
 
 ## Tipikus automatikus gondolatok
 
-Ezek a távolságtartás mondatai: nem tények, csak a séma szövege.
+A távolságtartás belső mondatai következnek. Gondolatok, nem adatok.
 
 - „Ide nem tartozom.”
 - „Mindenki mással van valami közös, velem nincs.”
@@ -140,7 +138,7 @@ Ha a kapcsolódási lehetőségek valóban szűkösek, a kis, ismétlődő helyz
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az eredmény a hat fokozatú válaszok átlaga. A 2,7 alatti értéket alacsonynak, a 4,3 fölöttit magasnak jelöljük; a határokat mi szabtuk meg, szakirodalmi küszöb nincs mögöttük.
+Hat fokozatú tételekből átlag készül. Ennek 2,7 alatti szakaszát hívjuk alacsonynak, 4,3 fölöttit magasnak; ezek a határok az alkalmazás saját beosztásai.
 
 **Alacsony.** Többnyire úgy érzed, hogy van hely, ahova tartozol, és hasonlítasz másokhoz. Egyes csoportokban természetesen lehetsz kívülálló, ez nem jelent problémát.
 
@@ -150,7 +148,7 @@ Az eredmény a hat fokozatú válaszok átlaga. A 2,7 alatti értéket alacsonyn
 
 ## Esetek
 
-A következő történetek szerkesztett, fiktív helyzetek. Nem diagnózisok, és nem kell hasonlítaniuk az életedre.
+A történetek fiktívek: szerkesztett helyzetek, amelyekből nem lehet egyéni következtetést levonni.
 
 ### Dávid, 31 éves, otthonról dolgozó fejlesztő
 
@@ -210,7 +208,7 @@ Mit érdemes megfigyelni? A „hasonló” emberek közössége néha könnyebb 
 
 ## Kommunikációs példák
 
-Ezek nem kötelező szövegek. Azt mutatják, hogyan lehet kimondani a kapcsolódási vágyat anélkül, hogy teher vagy kényszer lenne belőle.
+Mondatötletek a kapcsolódáshoz: hasznosítsd, ami hozzád illik, a többit hagyd.
 
 - Ehelyett: elhallgatás egy csoportban. Próbáld így: „Én ezt a témát nem ismerem, mesélnétek róla?”
 - Ehelyett: „Úgysem jönnének.” Próbáld így: „Szombaton főzök, van kedvetek benézni?”
@@ -220,7 +218,7 @@ Ezek nem kötelező szövegek. Azt mutatják, hogyan lehet kimondani a kapcsoló
 
 ## Gyakorlatok
 
-Mindegyik apró lépés. Ha bármelyik túl erős érzést vált ki, hagyd abba, és beszélj bizalmas emberrel vagy szakemberrel.
+Apró kísérletek következnek. Ha egy gyakorlat túl nehéz, tedd félre, és beszélgess valakivel, akiben bízol.
 
 ### 1. Hova tartozom, hova nem?
 
@@ -253,6 +251,12 @@ Válassz egy embert, akivel kicsit már kapcsolatban vagy. Küldj neki egy rövi
 Írj le három dolgot, amiben más vagy, mint a környezeted. Mindegyik mellé írd le, mi lehet ennek az előnye, és mi a nehézsége. Gondold végig, kinek lehetne ez érdekes vagy hasznos.
 
 *Biztonsági megjegyzés:* ha a másságod kisebbségi vagy sérülékeny helyzetből ered, a támogató közösségek keresése lehet a legfontosabb lépés.
+
+## Kicsi, rendszeres érintkezések
+
+A társas izoláció mérséklésében ritkán a nagy gesztusok segítenek. Hatásosabb a rendszeres, kis kapcsolódás: egy heti időpont, egy visszatérő közös tevékenység, egy üzenet, amelyre nem kell hosszan válaszolni. Ezek csökkentik a kezdés küszöbét, és a közelség érzését apránként építik vissza.
+
+[kérdés] Kivel váltottál utoljára néhány mondatot csak azért, mert jólesett, nem azért, mert intézni kellett valamit, és mi kellene ahhoz, hogy ez a héten újra megtörténjen?
 
 ## Szakirodalom és korlátok {d}
 
