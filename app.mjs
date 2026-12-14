@@ -313,7 +313,7 @@ function previewTest(id){
  if(full)$('#finish').onclick=e=>{
   e.currentTarget.disabled=true
   const time=Date.now()
-  undo4=null;state.history.unshift({...(id==='kotodes'&&$('#saveAttachment')?.checked?{detail:full.detail}:{}),...(id==='imago'&&$('#keepPortrait')?.checked?{x:full.x}:{}),time,id,h:full.h,d:full.d,safety:risk,revision:1})
+  undo4=null;state.history.unshift({...(id==='kotodes'&&$('#saveAttachment')?.checked?{detail:full.detail}:{}),...(id==='imago'&&$('#keepPortrait')?.checked?{x:full.x}:{}),...(id==='ysq'&&full.ext?{ext:full.ext}:{}),time,id,h:full.h,d:full.d,safety:risk,revision:1})
   delete state.drafts[id];save();location.replace('#result/'+time)
  }
 }
@@ -476,6 +476,11 @@ function insight(r){
  ${second?`<a class="card" href="#result/${second.time}"><small>${stamp(second.time)}</small><h3>${esc(C[to].title)}</h3>${clean(second.h||C[to].what)} →</a><p>Melyik helyzet jutott eszedbe mindkét kitöltésnél? A két skála pontszámai közvetlenül nem hasonlíthatók össze.</p>`:card(to)}
  <div class="tools"><a class="tag" href="#map/${idx}">Témakör megnyitása →</a></div>`
 }
+function ysqHigh(r){
+ if(r.id!=='ysq'||!r.ext?.high)return ''
+ const rows=Object.entries(r.ext.high).filter(([k,[n]])=>r.d[k]&&n>0).sort((a,b)=>b[1][0]/b[1][1]-a[1][0]/a[1][1])
+ return `<h3>Kiegészítő mutató: az 5–6-os válaszok</h3><p>Az átlag mellett az is számít, hány tételre válaszoltál 5-tel vagy 6-tal. Ez kiegészítő mutató, nem határérték és nem diagnózis. Csak azokat a sémákat soroljuk fel, ahol volt ilyen válasz.</p>${rows.length?`<table><thead><tr><th>Séma</th><th>5–6-os válasz</th><th>Arány</th></tr></thead><tbody>${rows.map(([k,[n,m]])=>`<tr><td>${clean(r.d[k][0])}</td><td>${n} / ${m}</td><td>${Math.round(n/m*100)}%</td></tr>`).join('')}</tbody></table>`:'<p>Egyetlen tételre sem válaszoltál 5-tel vagy 6-tal.</p>'}`
+}
 function result(r){
  const m=C[r.id],old=state.history.find(x=>x.id===r.id&&x.time<r.time)
  const num=n=>n.toLocaleString('hu-HU',{maximumFractionDigits:2})
@@ -483,7 +488,7 @@ function result(r){
  ${old?`<a class="tag" href="#compare/${r.id}"> · Összehasonlítás →</a>`:''}${crisisBlock(crisisKindsOfRow(r))}<h3>${clean(r.h||'Skálaértékek')}</h3>
  ${r.id==='ysq'?'<a class="readChip" href="#read/ysq/ed">A 19 séma kézikönyve →</a>':bookFold(r.id)}
  ${Object.keys(r.d).length?`<label class="tag">Méréstörténet <select id="metric">${Object.entries(r.d).map(([k,[name]])=>'<option value="'+esc(k)+'">'+clean(name)+'</option>').join('')}</select></label><label> Időszak <select id="windowDays"><option value="0">Összes mérés</option><option value="30">30 nap</option><option value="90">90 nap</option><option value="365">365 nap</option></select></label><div id="trend"></div>`:'<p>Ehhez a kitöltéshez nincs kiemelt skálaérték.</p>'}
- ${scaleMap6(r,old)}<h3>Mit jelentenek az eredményeid?</h3>
+ ${scaleMap6(r,old)}${ysqHigh(r)}<h3>Mit jelentenek az eredményeid?</h3>
  ${Object.entries(r.d).map(([key,final])=>scoreFold(r.id,{key,name:final[0],value:final[1]},{final,old})).join('')}
  <a class="tag" href="#profile/${r.id}">Kapcsolódási térkép és saját célok →</a>${r.id==='gq6'&&r.d.total?`<p>Hat tétel átlaga · ${fmt(r.d.total[1]/6)} / 7</p>`:''}${sourceNote(r.id)}${explorer(r)}${personalReading(r)}${relatedMap(r.id)}${journalGuide(r.id)}${insight(r)}
  <div class="tools"><button id="print">Nyomtatás / PDF</button><a href="#info/${r.id}">Új mérés</a></div>`)

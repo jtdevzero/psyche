@@ -80,9 +80,9 @@ export function thAssign(vault,cid,test){
 }
 export function thUnassign(vault,cid,test){const c=thClient(vault,cid);c.assigned=c.assigned.filter(x=>x!==test)}
 // Kitöltött kérdőív eredménye: csak a pontszámok és a sávok, a tételes válaszok nem maradnak meg.
-export function thRecordResult(vault,cid,test,{d,h,crisis=[]}){
+export function thRecordResult(vault,cid,test,{d,h,crisis=[],ext}){
  const c=thClient(vault,cid)
- const r={id:'r'+Date.now().toString(36)+c.results.length,time:Date.now(),test,d:JSON.parse(JSON.stringify(d||{})),h:h||'',crisis:[...new Set(crisis)]}
+ const r={id:'r'+Date.now().toString(36)+c.results.length,time:Date.now(),test,d:JSON.parse(JSON.stringify(d||{})),h:h||'',crisis:[...new Set(crisis)],...(ext?{ext:JSON.parse(JSON.stringify(ext))}:{})}
  c.results.unshift(r)
  return r.id
 }
