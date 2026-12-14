@@ -184,7 +184,8 @@ import {chapter9,lessons9,day9} from './studio9.mjs'
 for(const [kind,,,path] of index8()){
  if(kind!=='Skála')continue
  const html=chapter9(...path.split('/').slice(1))
- assert.equal(html.match(/<summary>/g)?.length,15,path)
+ if(html.includes('id="md10"'))assert.ok((html.match(/<h2/g)||[]).length>=15,path)
+ else assert.equal(html.match(/<summary>/g)?.length,15,path)
  assert.ok(!/undefined|\[object Object\]/.test(html),path)
 }
 assert.equal(lessons9.length,6)

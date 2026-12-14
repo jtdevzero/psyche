@@ -1,11 +1,12 @@
 import http from 'node:http'
 import {readFile} from 'node:fs/promises'
+const mime={mjs:'text/javascript',js:'text/javascript',css:'text/css',html:'text/html',png:'image/png',svg:'image/svg+xml',ttf:'font/ttf',webmanifest:'application/manifest+json'}
 http.createServer(async(req,res)=>{
- const path=req.url==='/'?'/index.html':req.url
- if(!/^\/(content\/)?[a-z0-9-]+\.(mjs|html|css|js|png|webmanifest)$/.test(path))return res.writeHead(404).end()
+ const path=new URL(req.url,'http://localhost').pathname==='/'?'/index.html':new URL(req.url,'http://localhost').pathname
+ if(!/^\/((content|src\/(core|features|ui|generated))\/)?[a-z0-9-]+\.(mjs|html|css|js|png|svg|ttf|webmanifest)$/.test(path))return res.writeHead(404).end()
  try{
   const file=await readFile(new URL('.'+path,import.meta.url))
-  res.writeHead(200,{'Content-Type':(path.endsWith('.png')?'image/png':path.endsWith('.webmanifest')?'application/manifest+json':path.endsWith('js')?'text/javascript':path.endsWith('.css')?'text/css':'text/html')+'; charset=utf-8'})
+  res.writeHead(200,{'Content-Type':mime[path.split('.').at(-1)]+(/^(mjs|js|css|html)$/.test(path.split('.').at(-1))?'; charset=utf-8':'')})
   res.end(file)
  }catch{res.writeHead(404).end()}
 }).listen(4173,'127.0.0.1')

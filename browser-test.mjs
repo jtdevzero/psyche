@@ -6,7 +6,7 @@ import {readFile} from 'node:fs/promises'
 import {catalog} from './catalog.mjs'
 const server=http.createServer(async(req,res)=>{
  const path=new URL(req.url,'http://localhost').pathname
- if(!/^\/(?:content\/)?[a-z0-9.-]*$/.test(path)||path.includes('..'))return res.writeHead(404).end()
+ if(!/^\/(?:(?:content|src\/(?:core|features|ui|generated))\/)?[a-z0-9.-]*$/.test(path)||path.includes('..'))return res.writeHead(404).end()
  const file=path==='/'?'index.html':path.slice(1)
  const mime={mjs:'text/javascript',js:'text/javascript',css:'text/css',html:'text/html',png:'image/png',svg:'image/svg+xml',ttf:'font/ttf',webmanifest:'application/manifest+json'}
  try{const b=await readFile(file);res.writeHead(200,{'Content-Type':mime[file.split('.').at(-1)]||'application/octet-stream'});res.end(b)}
@@ -205,7 +205,7 @@ try{
   }
   assert.equal(replies.size,3)
  }
- await view('chapter9/ysq/ed','.reader9')
+ await view('chapter9/ysq/is','.reader9')
  assert.equal(await page.locator('.reader9 summary').count(),15)
  await page.waitForSelector('.reader9 details:first-child small:nth-of-type(2)')
  await page.click('[data-depth10="0"]')
@@ -213,16 +213,8 @@ try{
  assert.ok(!await page.isVisible('.reader9'))
  await page.click('[data-depth10="2"]')
  assert.equal(await page.locator('.reader9 details[open]').count(),15)
- assert.ok((await page.locator('.deep10').innerText()).includes('Dóra'))
- await view('chapter9/ysq/ab/deep','.deep10')
- const ab10=await page.locator('.deep10').innerText()
- assert.ok(ab10.includes('Luca')&&ab10.includes('Márk')&&ab10.includes('Eszter')&&!ab10.includes('Dóra'))
- await view('chapter9/ysq/ma/deep','.deep10 details summary')
- await page.click('.deep10 details summary')
- await page.locator('.deep10 details button').filter({hasText:'Judit'}).click()
- assert.match(await page.locator(':focus').innerText(),/Judit/)
- await page.locator('.deep10 section').nth(2).locator('button').click()
- assert.match(await page.locator(':focus').innerText(),/Tartalomjegyzék/)
+ // a három Markdown-mintafejezet (ysq.ed/ab/ma) részletes tesztje: tests/browser-chapter-test.mjs
+ await view('chapter9/ysq/ma/deep','#md10')
  await view('library10','#filter10')
  assert.equal(await page.locator('#list10 a').count(),248)
  await page.fill('#filter10','erzelmi deprivacio')

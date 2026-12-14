@@ -1,30 +1,6 @@
 // Sources describe the framework. Examples and reflective questions are original.
-export const sources8={
- origins81:['Pilkington és mtsai · Adverse childhood experiences and early maladaptive schemas in adulthood','Szisztematikus áttekintés és metaanalízis','33270299'],
- schema:['Schema Therapy Institute · 18 Early Schemas Defined','Elméleti modell','https://www.schematherapy.com/id73.htm'],
- mode:['Schema Therapy Institute · Schema Mode Listing','Elméleti modell','https://www.schematherapy.com/id72.htm'],
- smi:['Lobbestael és mtsai · Short Schema Mode Inventory','Mérőeszköz-vizsgálat','20487590'],
- attach:['Simpson és Rholes · Adult Attachment, Stress, and Romantic Relationships','Áttekintés','https://pmc.ncbi.nlm.nih.gov/articles/PMC4845754/'],
- mind:['Making visible the clinical practice of mentalization-based therapy','Klinikai szemléltetés','https://pmc.ncbi.nlm.nih.gov/articles/PMC13022091/'],
- cbt:['NHS · Thought record','Gyakorlati útmutató','https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/thought-record/'],
- act:['Psychological flexibility in acceptance and commitment therapy','Szisztematikus áttekintés és metaanalízis','38615492'],
- stress:['WHO · Doing What Matters in Times of Stress','Gyakorlati útmutató','https://tdr.who.int/home/our-work/global-engagement/9789240003927'],
- emotion:['Gross · Emotion regulation','Áttekintés','12212647'],
- regulation:['Aldao és mtsai · Emotion-regulation strategies','Metaanalízis','20015584'],
- needs:['Interpersonal supports for basic psychological needs','Metaanalízis','38635183'],
- body:['Mehling és mtsai · MAIA-2','Mérőeszköz-vizsgálat','30513087'],
- traits:['Trajectories of Big Five Personality Traits','16 követéses minta elemzése','https://pmc.ncbi.nlm.nih.gov/articles/PMC7869960/'],
- sexuality:['WHO · Sexual health','Fogalmi keret','https://www.who.int/en/health-topics/sexual-health'],
- sleep:['NHLBI · How Sleep Affects Your Health','Tájékoztató','https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects'],
- work:['WHO · Burn-out an occupational phenomenon','Fogalmi keret','https://www.who.int/standards/classifications/frequently-asked-questions/burn-out-an-occupational-phenomenon'],
- social:['WHO · Social connection','Tájékoztató','https://www.who.int/news-room/questions-and-answers/item/social-connection'],
- compassion:['Neff · Self-Compassion','Áttekintés','35961039'],
- positive:['Interventions fostering strengths and virtues','21 áttekintés összegzése','40825671'],
- plan:['Psychology of Planning','Szakirodalmi háttér','39823206'],
- dynamic:['Psychoanalytic Therapy · StatPearls','Elméleti áttekintés','37276295'],
- audit:['WHO · AUDIT guidelines for use in primary care','Módszertani útmutató','https://www.who.int/publications/i/item/WHO-MSD-MSB-01.6a'],
- phq:['Levis és mtsai · PHQ-9 screening accuracy','Egyéni adatok metaanalízise','30967483']
-}
+import {sources8} from './src/generated/sources.mjs'
+export {sources8} // a forrásjegyzék egyetlen helye: content/sources.json
 export const concepts8=`schema|Korai séma|Tartós elképzelés önmagunkról és másokról, amely ismerős értelmet adhat egy új helyzetnek. Ugyanaz a késés lehet apró fennakadás vagy az elutasítás jelének tűnő esemény.|Milyen más magyarázat fér még össze a történtekkel?
 schema|Sémaaktiváció|Egy régi témához illő mozzanat különös súlyt kap. A jelenbeli helyzet és a hozzá társított jelentés ilyenkor könnyen összemosódik.|Melyik pontos mondatnál változott meg a hangulatod?
 schema|Érzelmi alapszükséglet|A sématerápia a biztonság, az önállóság, az érzelemkifejezés, a játék és a keretek szerepét is vizsgálja. Egyetlen viselkedés mögött többféle igény lehet.|Meghallgatás, gyakorlati segítség vagy nagyobb mozgástér esett volna jól?

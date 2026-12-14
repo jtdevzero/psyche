@@ -1,0 +1,117 @@
+// A tartalom egyetlen forrásból generált, commitolt modulokká alakítása (a böngészőben nincs futásidejű build).
+//   content/sources.json        → src/generated/sources.mjs   (sources8 alakú: [címke, típus, azonosító, év])
+//   content/scales/<kérdőív>/<skála>.md → src/generated/chapters.mjs (szerkezetre bontott fejezetek, tartalom-hash)
+// Futtatás: node tools/build-index.mjs [--check]     --check: hibával kilép, ha a commitolt kimenet elavult.
+//
+// Markdown-szabályok (docs/MASTER-PROMPT.md, 5. és 7. pont):
+//   frontmatter: id, title, instrument, tier, status, review, sources:[kulcsok], related:[skálaazonosítók], updated
+//   ## Cím {r}   Röviden-szint · ## Cím {d} Részletesen-szint (a Röviden-t is tartalmazza) · jelölés nélkül: csak Mélyebben
+//   ### Alcím    alfejezet (pl. egy eset vagy gyakorlat)
+//   [kutatás] [modell] [magyarázat] [példa] [kérdés]   bekezdés elején: a szöveg rétege
+//   > idézet vagy párbeszédsor · - lista · 1. számozott lista · **félkövér** · *dőlt*
+import {readFileSync,writeFileSync,readdirSync,existsSync,mkdirSync} from 'node:fs'
+import {createHash} from 'node:crypto'
+import {fileURLToPath,pathToFileURL} from 'node:url'
+import {dirname,join} from 'node:path'
+import {words,LAYERS} from '../src/core/text.mjs'
+export {LAYERS}
+const root=join(dirname(fileURLToPath(import.meta.url)),'..')
+const LEVELS={r:'r',d:'d'}
+const REQUIRED=['id','title','instrument','tier','status','review','sources','updated']
+export function parseFrontmatter(text){
+ const m=/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/.exec(text.replace(/\r\n/g,'\n'))
+ if(!m)throw new Error('hiányzó frontmatter')
+ const fm={}
+ for(const line of m[1].split('\n')){
+  const kv=/^([A-Za-z_]+):\s*(.*)$/.exec(line)
+  if(!kv)continue
+  let v=kv[2].trim()
+  if(/^\[.*\]$/.test(v))v=v.slice(1,-1).split(',').map(x=>x.trim().replace(/^["']|["']$/g,'')).filter(Boolean)
+  else v=v.replace(/^["']|["']$/g,'')
+  fm[kv[1]]=v
+ }
+ return {fm,body:m[2]}
+}
+function sectionBlocks(lines,errors,where){
+ const blocks=[];let para=[],list=null,quote=null
+ const flush=()=>{
+  if(para.length){
+   let t=para.join(' ').trim(),layer
+   const tag=/^\[([a-zA-Zá-űÁ-Ű]+)\]\s*/.exec(t)
+   if(tag){layer=tag[1];if(!LAYERS[layer])errors.push(where+': ismeretlen réteg-jelölés ['+layer+']');t=t.slice(tag[0].length)}
+   blocks.push(layer?{k:'p',t,layer}:{k:'p',t});para=[]
+  }
+  if(list){blocks.push(list);list=null}
+  if(quote){blocks.push({k:'q',lines:quote});quote=null}
+ }
+ for(const raw of lines){
+  const line=raw.replace(/\s+$/,'')
+  let m
+  if(!line.trim()){flush();continue}
+  if((m=/^###\s+(.+)$/.exec(line))){flush();blocks.push({k:'h3',t:m[1].trim()});continue}
+  if((m=/^>\s?(.*)$/.exec(line))){if(para.length||list){flush()};(quote??=[]).push(m[1]);continue}
+  if((m=/^-\s+(.+)$/.exec(line))){if(para.length||quote||(list&&list.k!=='ul'))flush();(list??={k:'ul',items:[]}).items.push(m[1]);continue}
+  if((m=/^\d+[.)]\s+(.+)$/.exec(line))){if(para.length||quote||(list&&list.k!=='ol'))flush();(list??={k:'ol',items:[]}).items.push(m[1]);continue}
+  if(list||quote)flush()
+  para.push(line.trim())
+ }
+ flush()
+ return blocks
+}
+const blockText=b=>b.k==='ul'||b.k==='ol'?b.items:b.k==='q'?b.lines:[b.t]
+export function parseScale(text,where='fejezet'){
+ const errors=[]
+ const {fm,body}=parseFrontmatter(text)
+ for(const k of REQUIRED)if(fm[k]==null||fm[k]==='')errors.push(where+': hiányzó frontmatter-mező: '+k)
+ fm.sources=[].concat(fm.sources||[]);fm.related=[].concat(fm.related||[])
+ const sections=[];let cur=null,buf=[]
+ const close=()=>{if(cur){cur.blocks=sectionBlocks(buf,errors,where+' › '+cur.h);sections.push(cur)}buf=[]}
+ for(const line of body.replace(/\r\n/g,'\n').split('\n')){
+  const m=/^##\s+(.+?)(?:\s+\{([a-z])\})?\s*$/.exec(line)
+  if(m){close();if(m[2]&&!LEVELS[m[2]])errors.push(where+': ismeretlen szint-jelölés {'+m[2]+'}');cur={h:m[1].trim(),level:m[2]||'x'};continue}
+  if(/^#\s/.test(line)){continue}
+  if(cur)buf.push(line);else if(line.trim()&&!/^<!--/.test(line))errors.push(where+': szöveg az első ## fejléc előtt')
+ }
+ close()
+ for(const s of sections){
+  s.words=s.blocks.reduce((n,b)=>n+blockText(b).reduce((a,t)=>a+words(t),0),0)
+  if(!s.words)errors.push(where+': üres szakasz: '+s.h)
+ }
+ return {fm,sections,errors}
+}
+const sortKeys=o=>Array.isArray(o)?o.map(sortKeys):o&&typeof o==='object'?Object.fromEntries(Object.keys(o).sort().map(k=>[k,sortKeys(o[k])])):o
+export function build(){
+ const errors=[]
+ const src=JSON.parse(readFileSync(join(root,'content/sources.json'),'utf8')).sources
+ const tiers=JSON.parse(readFileSync(join(root,'content/tiers.json'),'utf8')).scales
+ const sourcesMod=`// GENERÁLT FÁJL – ne szerkeszd. Forrás: content/sources.json. Generálja: node tools/build-index.mjs\nexport const sources8=${JSON.stringify(Object.fromEntries(Object.entries(src).map(([k,v])=>[k,[v.label,v.type,v.ref,v.year??null]])),null,1)}\n`
+ const chapters={}
+ const dir=join(root,'content/scales')
+ if(existsSync(dir))for(const inst of readdirSync(dir).sort())for(const f of readdirSync(join(dir,inst)).filter(f=>f.endsWith('.md')).sort()){
+  const slug=inst+'.'+f.slice(0,-3),where='content/scales/'+inst+'/'+f
+  const {fm,sections,errors:e}=parseScale(readFileSync(join(dir,inst,f),'utf8'),where)
+  errors.push(...e)
+  if(fm.id!==slug)errors.push(where+': az id ('+fm.id+') nem egyezik az útvonallal ('+slug+')')
+  const t=tiers[slug]
+  if(!t)errors.push(where+': a skála nincs a content/tiers.json-ban')
+  else for(const k of ['tier','status','review'])if(fm[k]!==t[k])errors.push(where+': '+k+' eltér a tiers.json-tól ('+fm[k]+' ≠ '+t[k]+')')
+  for(const k of fm.sources)if(!src[k])errors.push(where+': ismeretlen forráskulcs: '+k)
+  for(const r of fm.related)if(!tiers[r])errors.push(where+': ismeretlen kapcsolódó skála: '+r)
+  chapters[slug]={id:slug,title:fm.title,instrument:fm.instrument,tier:fm.tier,status:fm.status,review:fm.review,updated:fm.updated,sources:fm.sources,related:fm.related,sections}
+ }
+ const version=createHash('sha256').update(JSON.stringify(sortKeys(chapters))).digest('hex').slice(0,12)
+ const chaptersMod=`// GENERÁLT FÁJL – ne szerkeszd. Forrás: content/scales/**/*.md. Generálja: node tools/build-index.mjs\nexport const chapterVersion=${JSON.stringify(version)}\nexport const chapters=${JSON.stringify(chapters,null,1)}\n`
+ return {errors,files:{'src/generated/sources.mjs':sourcesMod,'src/generated/chapters.mjs':chaptersMod},version,count:Object.keys(chapters).length}
+}
+function main(){
+ const {errors,files,version,count}=build()
+ if(process.argv.includes('--check')){
+  for(const [p,t] of Object.entries(files))if(!existsSync(join(root,p))||readFileSync(join(root,p),'utf8')!==t)errors.push(p+' elavult: futtasd a node tools/build-index.mjs parancsot, és commitold')
+ }else if(!errors.length){
+  mkdirSync(join(root,'src/generated'),{recursive:true})
+  for(const [p,t] of Object.entries(files))writeFileSync(join(root,p),t)
+ }
+ if(errors.length){console.error('HIBA:\n - '+errors.join('\n - '));process.exit(1)}
+ console.log(`build-index: ${count} Markdown-fejezet, tartalom-hash ${version}`)
+}
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href)main()

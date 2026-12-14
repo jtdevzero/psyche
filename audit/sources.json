@@ -1,0 +1,1000 @@
+{
+ "generatedOn": "2026-12-14",
+ "networkRan": true,
+ "total": 58,
+ "verified": 58,
+ "mismatched": 0,
+ "notRun": 0,
+ "sources": {
+  "origins81": {
+   "label": "Pilkington és mtsai · Adverse childhood experiences and early maladaptive schemas in adulthood",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "33270299",
+   "kind": "pubmed",
+   "storedYear": 2021,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Adverse childhood experiences and early maladaptive schemas in adulthood: A systematic review and meta-analysis.",
+    "firstAuthor": "Pilkington PD",
+    "year": "2021",
+    "journal": "Clin Psychol Psychother"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2021)."
+  },
+  "schema": {
+   "label": "Schema Therapy Institute · 18 Early Schemas Defined",
+   "type": "Elméleti modell",
+   "ref": "https://www.schematherapy.com/id73.htm",
+   "kind": "url",
+   "storedYear": null,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "18 Early Schemas Defined"
+   },
+   "titleOverlap": 1,
+   "detail": "Az oldal elérhető, a cím egyezik. Webes forrás: tartalmi egyezését szerkesztő nézze át."
+  },
+  "mode": {
+   "label": "Schema Therapy Institute · Schema Mode Listing",
+   "type": "Elméleti modell",
+   "ref": "https://www.schematherapy.com/id72.htm",
+   "kind": "url",
+   "storedYear": null,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Schema Mode Listing"
+   },
+   "titleOverlap": 1,
+   "detail": "Az oldal elérhető, a cím egyezik. Webes forrás: tartalmi egyezését szerkesztő nézze át."
+  },
+  "smi": {
+   "label": "Lobbestael és mtsai · Short Schema Mode Inventory",
+   "type": "Mérőeszköz-vizsgálat",
+   "ref": "20487590",
+   "kind": "pubmed",
+   "storedYear": 2010,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Reliability and validity of the short Schema Mode Inventory (SMI).",
+    "firstAuthor": "Lobbestael J",
+    "year": "2010",
+    "journal": "Behav Cogn Psychother"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2010)."
+  },
+  "attach": {
+   "label": "Simpson és Rholes · Adult Attachment, Stress, and Romantic Relationships",
+   "type": "Áttekintés",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4845754/",
+   "kind": "pmc",
+   "storedYear": null,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Adult Attachment, Stress, and Romantic Relationships.",
+    "firstAuthor": "Simpson JA",
+    "year": "2017"
+   },
+   "titleOverlap": 1,
+   "detail": "A PMC-rekord címe egyezik."
+  },
+  "mind": {
+   "label": "Making visible the clinical practice of mentalization-based therapy",
+   "type": "Klinikai szemléltetés",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13022091/",
+   "kind": "pmc",
+   "storedYear": null,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Making visible the clinical practice of mentalization-based therapy as illustrated by the therapy session material.",
+    "firstAuthor": "Keinänen M",
+    "year": "2026"
+   },
+   "titleOverlap": 1,
+   "detail": "A PMC-rekord címe egyezik."
+  },
+  "cbt": {
+   "label": "NHS · Thought record",
+   "type": "Gyakorlati útmutató",
+   "ref": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/thought-record/",
+   "kind": "url",
+   "storedYear": null,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Thought record CBT exercise - Every Mind Matters - NHS"
+   },
+   "titleOverlap": 1,
+   "detail": "Az oldal elérhető, a cím egyezik. Webes forrás: tartalmi egyezését szerkesztő nézze át."
+  },
+  "act": {
+   "label": "Psychological flexibility in acceptance and commitment therapy",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "38615492",
+   "kind": "pubmed",
+   "storedYear": 2024,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Examining domains of psychological flexibility and inflexibility as treatment mechanisms in acceptance and commitment therapy: A comprehensive systematic and meta-analytic review.",
+    "firstAuthor": "Macri JA",
+    "year": "2024",
+    "journal": "Clin Psychol Rev"
+   },
+   "authorMatch": null,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2024)."
+  },
+  "stress": {
+   "label": "WHO · Doing What Matters in Times of Stress",
+   "type": "Gyakorlati útmutató",
+   "ref": "https://tdr.who.int/home/our-work/global-engagement/9789240003927",
+   "kind": "url",
+   "storedYear": null,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Doing What Matters in Times of Stress"
+   },
+   "titleOverlap": 1,
+   "detail": "Az oldal elérhető, a cím egyezik. Webes forrás: tartalmi egyezését szerkesztő nézze át."
+  },
+  "emotion": {
+   "label": "Gross · Emotion regulation",
+   "type": "Áttekintés",
+   "ref": "12212647",
+   "kind": "pubmed",
+   "storedYear": 2002,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Emotion regulation: affective, cognitive, and social consequences.",
+    "firstAuthor": "Gross JJ",
+    "year": "2002",
+    "journal": "Psychophysiology"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2002)."
+  },
+  "regulation": {
+   "label": "Aldao és mtsai · Emotion-regulation strategies",
+   "type": "Metaanalízis",
+   "ref": "20015584",
+   "kind": "pubmed",
+   "storedYear": 2010,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Emotion-regulation strategies across psychopathology: A meta-analytic review.",
+    "firstAuthor": "Aldao A",
+    "year": "2010",
+    "journal": "Clin Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2010)."
+  },
+  "needs": {
+   "label": "Interpersonal supports for basic psychological needs",
+   "type": "Metaanalízis",
+   "ref": "38635183",
+   "kind": "pubmed",
+   "storedYear": 2024,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Interpersonal supports for basic psychological needs and their relations with motivation, well-being, and performance: A meta-analysis.",
+    "firstAuthor": "Slemp GR",
+    "year": "2024",
+    "journal": "J Pers Soc Psychol"
+   },
+   "authorMatch": null,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2024)."
+  },
+  "body": {
+   "label": "Mehling és mtsai · MAIA-2",
+   "type": "Mérőeszköz-vizsgálat",
+   "ref": "30513087",
+   "kind": "pubmed",
+   "storedYear": 2018,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Multidimensional Assessment of Interoceptive Awareness, Version 2 (MAIA-2).",
+    "firstAuthor": "Mehling WE",
+    "year": "2018",
+    "journal": "PLoS One"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2018)."
+  },
+  "traits": {
+   "label": "Trajectories of Big Five Personality Traits",
+   "type": "16 követéses minta elemzése",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7869960/",
+   "kind": "pmc",
+   "storedYear": null,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Trajectories of Big Five Personality Traits: A Coordinated Analysis of 16 Longitudinal Samples.",
+    "firstAuthor": "Graham EK",
+    "year": "2020"
+   },
+   "titleOverlap": 1,
+   "detail": "A PMC-rekord címe egyezik."
+  },
+  "sexuality": {
+   "label": "WHO · Sexual health",
+   "type": "Fogalmi keret",
+   "ref": "https://www.who.int/en/health-topics/sexual-health",
+   "kind": "url",
+   "storedYear": null,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Sexual health"
+   },
+   "titleOverlap": 1,
+   "detail": "Az oldal elérhető, a cím egyezik. Webes forrás: tartalmi egyezését szerkesztő nézze át."
+  },
+  "sleep": {
+   "label": "NHLBI · How Sleep Affects Your Health",
+   "type": "Tájékoztató",
+   "ref": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
+   "kind": "url",
+   "storedYear": null,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Sleep Deprivation and Deficiency - How Sleep Affects Your Health | NHLBI, NIH"
+   },
+   "titleOverlap": 1,
+   "detail": "Az oldal elérhető, a cím egyezik. Webes forrás: tartalmi egyezését szerkesztő nézze át."
+  },
+  "work": {
+   "label": "WHO · Burn-out an occupational phenomenon",
+   "type": "Fogalmi keret",
+   "ref": "https://www.who.int/standards/classifications/frequently-asked-questions/burn-out-an-occupational-phenomenon",
+   "kind": "url",
+   "storedYear": null,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Burn-out an occupational phenomenon"
+   },
+   "titleOverlap": 1,
+   "detail": "Az oldal elérhető, a cím egyezik. Webes forrás: tartalmi egyezését szerkesztő nézze át."
+  },
+  "social": {
+   "label": "WHO · Social connection",
+   "type": "Tájékoztató",
+   "ref": "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+   "kind": "url",
+   "storedYear": null,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Social connection"
+   },
+   "titleOverlap": 1,
+   "detail": "Az oldal elérhető, a cím egyezik. Webes forrás: tartalmi egyezését szerkesztő nézze át."
+  },
+  "compassion": {
+   "label": "Neff · Self-Compassion",
+   "type": "Áttekintés",
+   "ref": "35961039",
+   "kind": "pubmed",
+   "storedYear": 2023,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Self-Compassion: Theory, Method, Research, and Intervention.",
+    "firstAuthor": "Neff KD",
+    "year": "2023",
+    "journal": "Annu Rev Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2023)."
+  },
+  "positive": {
+   "label": "Interventions fostering strengths and virtues",
+   "type": "21 áttekintés összegzése",
+   "ref": "40825671",
+   "kind": "pubmed",
+   "storedYear": 2025,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "A synthesis of RCTs on psychological interventions fostering strengths and virtues: Evidence from 21 systematic reviews.",
+    "firstAuthor": "Cebolla A",
+    "year": "2025",
+    "journal": "Appl Psychol Health Well Being"
+   },
+   "authorMatch": null,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2025)."
+  },
+  "plan": {
+   "label": "Psychology of Planning",
+   "type": "Szakirodalmi háttér",
+   "ref": "39823206",
+   "kind": "pubmed",
+   "storedYear": 2025,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Psychology of Planning.",
+    "firstAuthor": "Gollwitzer PM",
+    "year": "2025",
+    "journal": "Annu Rev Psychol"
+   },
+   "authorMatch": null,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2025)."
+  },
+  "dynamic": {
+   "label": "Psychoanalytic Therapy · StatPearls",
+   "type": "Elméleti áttekintés",
+   "ref": "37276295",
+   "kind": "pubmed",
+   "storedYear": 2023,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Psychoanalytic Therapy.",
+    "firstAuthor": "Sharma NP",
+    "year": "2023",
+    "journal": ""
+   },
+   "authorMatch": null,
+   "yearMatch": true,
+   "titleOverlap": 0.67,
+   "detail": "Szerző és cím egyezik, az év egyezik (2023)."
+  },
+  "audit": {
+   "label": "WHO · AUDIT guidelines for use in primary care",
+   "type": "Módszertani útmutató",
+   "ref": "https://www.who.int/publications/i/item/WHO-MSD-MSB-01.6a",
+   "kind": "url",
+   "storedYear": null,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "AUDIT : the Alcohol Use Disorders Identification Test : guidelines for use in primary health care"
+   },
+   "titleOverlap": 1,
+   "detail": "Az oldal elérhető, a cím egyezik. Webes forrás: tartalmi egyezését szerkesztő nézze át."
+  },
+  "phq": {
+   "label": "Levis és mtsai · PHQ-9 screening accuracy",
+   "type": "Egyéni adatok metaanalízise",
+   "ref": "30967483",
+   "kind": "pubmed",
+   "storedYear": 2019,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Accuracy of Patient Health Questionnaire-9 (PHQ-9) for screening to detect major depression: individual participant data meta-analysis.",
+    "firstAuthor": "Levis B",
+    "year": "2019",
+    "journal": "BMJ"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2019)."
+  },
+  "may2022": {
+   "label": "May és mtsai · Adolescent maladaptive schemas and childhood abuse and neglect: A systematic review and meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "35060262",
+   "kind": "pubmed",
+   "storedYear": 2022,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Adolescent maladaptive schemas and childhood abuse and neglect: A systematic review and meta-analysis.",
+    "firstAuthor": "May T",
+    "year": "2022",
+    "journal": "Clin Psychol Psychother"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2022)."
+  },
+  "vaillancourt2023": {
+   "label": "Vaillancourt-Morel és mtsai · Maltreatment in Childhood and Perceived Partner Responsiveness in Adult Romantic Relationships: A Dyadic Daily Diary and Longitudinal Study",
+   "type": "Párokon végzett napló- és követéses vizsgálat",
+   "ref": "34866414",
+   "kind": "pubmed",
+   "storedYear": 2023,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Maltreatment in Childhood and Perceived Partner Responsiveness in Adult Romantic Relationships: A Dyadic Daily Diary and Longitudinal Study.",
+    "firstAuthor": "Vaillancourt-Morel MP",
+    "year": "2023",
+    "journal": "Child Maltreat"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2023)."
+  },
+  "arican2023": {
+   "label": "Arican-Dinc és Gable · Responsiveness in romantic partners' interactions",
+   "type": "Áttekintő tanulmány",
+   "ref": "37515977",
+   "kind": "pubmed",
+   "storedYear": 2023,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Responsiveness in romantic partners' interactions.",
+    "firstAuthor": "Arican-Dinc B",
+    "year": "2023",
+    "journal": "Curr Opin Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2023)."
+  },
+  "gable2006": {
+   "label": "Gable és mtsai · Will you be there for me when things go right? Supportive responses to positive event disclosures",
+   "type": "Párokon végzett megfigyeléses vizsgálat",
+   "ref": "17059309",
+   "kind": "pubmed",
+   "storedYear": 2006,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Will you be there for me when things go right? Supportive responses to positive event disclosures.",
+    "firstAuthor": "Gable SL",
+    "year": "2006",
+    "journal": "J Pers Soc Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2006)."
+  },
+  "saggino2018": {
+   "label": "Saggino és mtsai · Psychometric Properties of the Italian Version of the Young Schema Questionnaire L-3: Preliminary Results",
+   "type": "Mérőeszköz-vizsgálat (olasz változat)",
+   "ref": "29636710",
+   "kind": "pubmed",
+   "storedYear": 2018,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Psychometric Properties of the Italian Version of the Young Schema Questionnaire L-3: Preliminary Results.",
+    "firstAuthor": "Saggino A",
+    "year": "2018",
+    "journal": "Front Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2018)."
+  },
+  "zhang2023": {
+   "label": "Zhang és mtsai · The efficacy of schema therapy for personality disorders: a systematic review and meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "37402124",
+   "kind": "pubmed",
+   "storedYear": 2023,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The efficacy of schema therapy for personality disorders: a systematic review and meta-analysis.",
+    "firstAuthor": "Zhang K",
+    "year": "2023",
+    "journal": "Nord J Psychiatry"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2023)."
+  },
+  "gong2018": {
+   "label": "Gong és Chan · Early maladaptive schemas as mediators between childhood maltreatment and later psychological distress among Chinese college students",
+   "type": "Keresztmetszeti vizsgálat (1102 egyetemista)",
+   "ref": "29154171",
+   "kind": "pubmed",
+   "storedYear": 2018,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Early maladaptive schemas as mediators between childhood maltreatment and later psychological distress among Chinese college students.",
+    "firstAuthor": "Gong J",
+    "year": "2018",
+    "journal": "Psychiatry Res"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2018)."
+  },
+  "eisenberger2012": {
+   "label": "Eisenberger · The neural bases of social pain: evidence for shared representations with physical pain",
+   "type": "Áttekintő tanulmány (idegtudomány)",
+   "ref": "22286852",
+   "kind": "pubmed",
+   "storedYear": 2012,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The neural bases of social pain: evidence for shared representations with physical pain.",
+    "firstAuthor": "Eisenberger NI",
+    "year": "2012",
+    "journal": "Psychosom Med"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2012)."
+  },
+  "spithoven2017": {
+   "label": "Spithoven és mtsai · It is all in their mind: A review on information processing bias in lonely individuals",
+   "type": "Szisztematikus áttekintés",
+   "ref": "29102150",
+   "kind": "pubmed",
+   "storedYear": 2017,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "It is all in their mind: A review on information processing bias in lonely individuals.",
+    "firstAuthor": "Spithoven AWM",
+    "year": "2017",
+    "journal": "Clin Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2017)."
+  },
+  "xu2024": {
+   "label": "Xu és mtsai · The Role of Parent-Child Attachment, Hostile Attribution Bias in Aggression: A Meta-Analytic Review",
+   "type": "Metaanalízis",
+   "ref": "37970850",
+   "kind": "pubmed",
+   "storedYear": 2024,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Role of Parent-Child Attachment, Hostile Attribution Bias in Aggression: A Meta-Analytic Review.",
+    "firstAuthor": "Xu X",
+    "year": "2024",
+    "journal": "Trauma Violence Abuse"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2024)."
+  },
+  "gazzellini2024": {
+   "label": "Gazzellini és mtsai · Validation of the schema coping inventory for dysfunctional coping strategies",
+   "type": "Mérőeszköz-vizsgálat (olasz változat)",
+   "ref": "39664641",
+   "kind": "pubmed",
+   "storedYear": 2024,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Validation of the schema coping inventory for dysfunctional coping strategies.",
+    "firstAuthor": "Gazzellini S",
+    "year": "2024",
+    "journal": "Front Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2024)."
+  },
+  "kim2011": {
+   "label": "Kim és mtsai · Shame, guilt, and depressive symptoms: a meta-analytic review",
+   "type": "Metaanalízis",
+   "ref": "21219057",
+   "kind": "pubmed",
+   "storedYear": 2011,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Shame, guilt, and depressive symptoms: a meta-analytic review.",
+    "firstAuthor": "Kim S",
+    "year": "2011",
+    "journal": "Psychol Bull"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2011)."
+  },
+  "macbeth2012": {
+   "label": "MacBeth és Gumley · Exploring compassion: a meta-analysis of the association between self-compassion and psychopathology",
+   "type": "Metaanalízis",
+   "ref": "22796446",
+   "kind": "pubmed",
+   "storedYear": 2012,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Exploring compassion: a meta-analysis of the association between self-compassion and psychopathology.",
+    "firstAuthor": "MacBeth A",
+    "year": "2012",
+    "journal": "Clin Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2012)."
+  },
+  "kelly2013": {
+   "label": "Kelly és Carter · Why self-critical patients present with more severe eating disorder pathology: the mediating role of shame",
+   "type": "Empirikus vizsgálat",
+   "ref": "24215145",
+   "kind": "pubmed",
+   "storedYear": 2013,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Why self-critical patients present with more severe eating disorder pathology: the mediating role of shame.",
+    "firstAuthor": "Kelly AC",
+    "year": "2013",
+    "journal": "Br J Clin Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2013)."
+  },
+  "wijk2018": {
+   "label": "van Wijk-Herbrink és mtsai · Internalizing and Externalizing Behaviors Share a Common Predictor: the Effects of Early Maladaptive Schemas Are Mediated by Coping Responses and Schema Modes",
+   "type": "Empirikus vizsgálat",
+   "ref": "29330671",
+   "kind": "pubmed",
+   "storedYear": 2018,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Internalizing and Externalizing Behaviors Share a Common Predictor: the Effects of Early Maladaptive Schemas Are Mediated by Coping Responses and Schema Modes.",
+    "firstAuthor": "van Wijk-Herbrink MF",
+    "year": "2018",
+    "journal": "J Abnorm Child Psychol"
+   },
+   "authorMatch": null,
+   "yearMatch": true,
+   "titleOverlap": 0.8,
+   "detail": "Szerző és cím egyezik, az év egyezik (2018)."
+  },
+  "kirby2017": {
+   "label": "Kirby és mtsai · A Meta-Analysis of Compassion-Based Interventions: Current State of Knowledge and Future Directions",
+   "type": "Metaanalízis",
+   "ref": "29029675",
+   "kind": "pubmed",
+   "storedYear": 2017,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "A Meta-Analysis of Compassion-Based Interventions: Current State of Knowledge and Future Directions.",
+    "firstAuthor": "Kirby JN",
+    "year": "2017",
+    "journal": "Behav Ther"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2017)."
+  },
+  "hawkley2010": {
+   "label": "Hawkley és Cacioppo · Loneliness matters: a theoretical and empirical review of consequences and mechanisms",
+   "type": "Elméleti és empirikus áttekintés",
+   "ref": "20652462",
+   "kind": "pubmed",
+   "storedYear": 2010,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Loneliness matters: a theoretical and empirical review of consequences and mechanisms.",
+    "firstAuthor": "Hawkley LC",
+    "year": "2010",
+    "journal": "Ann Behav Med"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2010)."
+  },
+  "masi2011": {
+   "label": "Masi és mtsai · A meta-analysis of interventions to reduce loneliness",
+   "type": "Metaanalízis",
+   "ref": "20716644",
+   "kind": "pubmed",
+   "storedYear": 2011,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "A meta-analysis of interventions to reduce loneliness.",
+    "firstAuthor": "Masi CM",
+    "year": "2011",
+    "journal": "Pers Soc Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2011)."
+  },
+  "leighhunt2017": {
+   "label": "Leigh-Hunt és mtsai · An overview of systematic reviews on the public health consequences of social isolation and loneliness",
+   "type": "Szisztematikus áttekintés",
+   "ref": "28915435",
+   "kind": "pubmed",
+   "storedYear": 2017,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "An overview of systematic reviews on the public health consequences of social isolation and loneliness.",
+    "firstAuthor": "Leigh-Hunt N",
+    "year": "2017",
+    "journal": "Public Health"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2017)."
+  },
+  "limburg2017": {
+   "label": "Limburg és mtsai · The Relationship Between Perfectionism and Psychopathology: A Meta-Analysis",
+   "type": "Metaanalízis",
+   "ref": "28026869",
+   "kind": "pubmed",
+   "storedYear": 2017,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Relationship Between Perfectionism and Psychopathology: A Meta-Analysis.",
+    "firstAuthor": "Limburg K",
+    "year": "2017",
+    "journal": "J Clin Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2017)."
+  },
+  "naragon2010": {
+   "label": "Naragon-Gainey · Meta-analysis of the relations of anxiety sensitivity to the depressive and anxiety disorders",
+   "type": "Metaanalízis",
+   "ref": "20063929",
+   "kind": "pubmed",
+   "storedYear": 2010,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Meta-analysis of the relations of anxiety sensitivity to the depressive and anxiety disorders.",
+    "firstAuthor": "Naragon-Gainey K",
+    "year": "2010",
+    "journal": "Psychol Bull"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2010)."
+  },
+  "yap2015": {
+   "label": "Yap és Jorm · Parental factors associated with childhood anxiety, depression, and internalizing problems: a systematic review and meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "25679197",
+   "kind": "pubmed",
+   "storedYear": 2015,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Parental factors associated with childhood anxiety, depression, and internalizing problems: a systematic review and meta-analysis.",
+    "firstAuthor": "Yap MB",
+    "year": "2015",
+    "journal": "J Affect Disord"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2015)."
+  },
+  "kidd2022": {
+   "label": "Kidd és mtsai · The relationship between parental bonding and mood, anxiety and related disorders in adulthood: A systematic review and meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "35378151",
+   "kind": "pubmed",
+   "storedYear": 2022,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The relationship between parental bonding and mood, anxiety and related disorders in adulthood: A systematic review and meta-analysis.",
+    "firstAuthor": "Kidd KN",
+    "year": "2022",
+    "journal": "J Affect Disord"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2022)."
+  },
+  "hofmann2007": {
+   "label": "Hofmann · Cognitive factors that maintain social anxiety disorder: a comprehensive model and its treatment implications",
+   "type": "Elméleti áttekintés",
+   "ref": "18049945",
+   "kind": "pubmed",
+   "storedYear": 2007,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Cognitive factors that maintain social anxiety disorder: a comprehensive model and its treatment implications.",
+    "firstAuthor": "Hofmann SG",
+    "year": "2007",
+    "journal": "Cogn Behav Ther"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2007)."
+  },
+  "swee2021": {
+   "label": "Swee és mtsai · Examining the relationship between shame and social anxiety disorder: A systematic review",
+   "type": "Szisztematikus áttekintés",
+   "ref": "34598054",
+   "kind": "pubmed",
+   "storedYear": 2021,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Examining the relationship between shame and social anxiety disorder: A systematic review.",
+    "firstAuthor": "Swee MB",
+    "year": "2021",
+    "journal": "Clin Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2021)."
+  },
+  "bornstein2012": {
+   "label": "Bornstein · Illuminating a neglected clinical issue: societal costs of interpersonal dependency and dependent personality disorder",
+   "type": "Áttekintő tanulmány",
+   "ref": "22623345",
+   "kind": "pubmed",
+   "storedYear": 2012,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Illuminating a neglected clinical issue: societal costs of interpersonal dependency and dependent personality disorder.",
+    "firstAuthor": "Bornstein RF",
+    "year": "2012",
+    "journal": "J Clin Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2012)."
+  },
+  "peng2026": {
+   "label": "Peng és mtsai · The relationship between fear of negative evaluation and social anxiety: a systematic review and meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "42850663",
+   "kind": "pubmed",
+   "storedYear": 2026,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The relationship between fear of negative evaluation and social anxiety: a systematic review and meta-analysis.",
+    "firstAuthor": "Peng S",
+    "year": "2026",
+    "journal": "BMC Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2026)."
+  },
+  "shihata2016": {
+   "label": "Shihata és mtsai · Intolerance of uncertainty in emotional disorders: What uncertainties remain?",
+   "type": "Elméleti áttekintés",
+   "ref": "27212227",
+   "kind": "pubmed",
+   "storedYear": 2016,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Intolerance of uncertainty in emotional disorders: What uncertainties remain?",
+    "firstAuthor": "Shihata S",
+    "year": "2016",
+    "journal": "J Anxiety Disord"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2016)."
+  },
+  "cohen2015": {
+   "label": "Cohen és mtsai · Enmeshment Schema and Quality of Life Deficits: The Mediating Role of Social Anxiety",
+   "type": "Empirikus vizsgálat",
+   "ref": "32759149",
+   "kind": "pubmed",
+   "storedYear": 2015,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Enmeshment Schema and Quality of Life Deficits: The Mediating Role of Social Anxiety.",
+    "firstAuthor": "Cohen JN",
+    "year": "2015",
+    "journal": "J Cogn Psychother"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2015)."
+  },
+  "kivisto2015": {
+   "label": "Kivisto és mtsai · Family enmeshment, adolescent emotional dysregulation, and the moderating role of gender",
+   "type": "Empirikus vizsgálat",
+   "ref": "26374939",
+   "kind": "pubmed",
+   "storedYear": 2015,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Family enmeshment, adolescent emotional dysregulation, and the moderating role of gender.",
+    "firstAuthor": "Kivisto KL",
+    "year": "2015",
+    "journal": "J Fam Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2015)."
+  },
+  "jin2022": {
+   "label": "Jin és Roopnarine · The beneficial role of family enmeshment among South Korean immigrants in the United States",
+   "type": "Empirikus vizsgálat",
+   "ref": "35323999",
+   "kind": "pubmed",
+   "storedYear": 2022,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The beneficial role of family enmeshment among South Korean immigrants in the United States.",
+    "firstAuthor": "Jin B",
+    "year": "2022",
+    "journal": "Int J Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2022)."
+  },
+  "eilert2026": {
+   "label": "Eilert és mtsai · Emotional Expressive Flexibility and Mental Health: A Systematic Review and Meta-Analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "42939294",
+   "kind": "pubmed",
+   "storedYear": 2026,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Emotional Expressive Flexibility and Mental Health: A Systematic Review and Meta-Analysis.",
+    "firstAuthor": "Eilert DW",
+    "year": "2026",
+    "journal": "Brain Sci"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2026)."
+  },
+  "amini2026": {
+   "label": "Amini-Tehrani és mtsai · Meta-analysis of associations between childhood emotional abuse and adulthood emotion regulation",
+   "type": "Metaanalízis",
+   "ref": "42314507",
+   "kind": "pubmed",
+   "storedYear": 2026,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Meta-analysis of associations between childhood emotional abuse and adulthood emotion regulation.",
+    "firstAuthor": "Amini-Tehrani M",
+    "year": "2026",
+    "journal": "Clin Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2026)."
+  },
+  "sloan2026": {
+   "label": "Sloan és mtsai · Emotion regulation impairment across psychiatric disorders: a systematic review and meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "42215453",
+   "kind": "pubmed",
+   "storedYear": 2026,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Emotion regulation impairment across psychiatric disorders: a systematic review and meta-analysis.",
+    "firstAuthor": "Sloan ME",
+    "year": "2026",
+    "journal": "Transl Psychiatry"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2026)."
+  }
+ }
+}
