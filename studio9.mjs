@@ -1,4 +1,4 @@
-import {essays10,story10,abandonment10} from './essays10.mjs'
+import {essays10,story10,abandonment10,trust10} from './essays10.mjs'
 import {loadReading} from './reading-index.mjs'
 import {catalog} from './catalog.mjs'
 import {scaleLabels,fieldScenes} from './examples8.mjs'
@@ -27,7 +27,7 @@ function art9(n){
  return '<svg class="art9" viewBox="0 0 300 230" aria-hidden="true"><circle cx="150" cy="115" r="95" fill="#69dcc5" opacity=".09"/>'+Array.from({length:24},(_,i)=>'<ellipse cx="150" cy="115" rx="'+(46+i*1.6)+'" ry="104" fill="none" stroke="'+(i%3?'#8ce7d7':'#ffc697')+'" stroke-width=".95" opacity=".72" transform="rotate('+(i*(5+n%5))+' 150 115)"/>').join('')+'<circle cx="150" cy="115" r="12" fill="#ffce91"/><circle cx="235" cy="56" r="6" fill="#fff"/></svg>'
 }
 export function gateway9(){
- return '<a class="gate9" href="#studio9"><span><small>PSYCHE 10.1 · ÖNISMERETI MŰHELY</small><b>Mi történik bennem?</b>Hat témakör, döntési helyzetek és saját gyakorlási terv</span>'+art9(3)+'<strong>↗</strong></a>'
+ return '<a class="gate9" href="#studio9"><span><small>PSYCHE 10.2 · ÖNISMERETI MŰHELY</small><b>Mi történik bennem?</b>Hat témakör, döntési helyzetek és saját gyakorlási terv</span>'+art9(3)+'<strong>↗</strong></a>'
 }
 const nav9=()=>'<div class="rail9">'+link9('library10','Olvasó')+link9('studio9','Műhely')+link9('insight9','Összkép')+link9('plan9','Gyakorlási terv')+link9('lexicon','Enciklopédia')+'</div>'
 export function chapter9(id,key){
@@ -174,7 +174,7 @@ export function intro10(id,key){
 function bind10(main,id,key,target){
  const slug=id+'.'+key,deep=document.createElement('article')
  deep.className='deep10';deep.hidden=true
- const parts=!['ysq.ed','ysq.ab'].includes(slug)?[]:(slug==='ysq.ed'?story10:abandonment10).split('\n#')
+ const parts=({'ysq.ed':story10,'ysq.ab':abandonment10,'ysq.ma':trust10})[slug]?.split('\n#')||[]
  const ctx=Object.entries(essays10).filter(([k])=>k!==slug&&k.startsWith(id+'.'))
  const pairs={ecr:'kotodes',kotodes:'ecr',smi:'ysq',ysq:'smi',scs:'rses',rses:'scs',phq9:'who5',gad7:'pss',pss:'gad7',iief:'sdi',sdi:'nsss',tki:'gott',gott:'tki',uwes:'cbi',cbi:'uwes',sci:'ess',ess:'sci',tas:'ders',ders:'tas',maia2:'maas',maas:'maia2',saps:'grit',grit:'saps',ucla:'bpns',bpns:'ucla'}
  const near=pairs[id]
@@ -183,6 +183,24 @@ function bind10(main,id,key,target){
  if(other)choices.push(other)
 
  deep.innerHTML=parts.map(part=>{const [h,...ps]=part.split('\n');return '<section><h2>'+e9(h)+'</h2>'+ps.map(p=>'<p>'+e9(p)+'</p>').join('')+'</section>'}).join('')+'<section><small>ÖNREFLEXIÓ · FIKTÍV HELYZET</small><h2>Mit látnál kívülről?</h2><p>'+e9(fieldScenes[slug][0])+'</p><p>'+e9(probes8[slug]||schemaProbes8[slug])+'</p><p>Írd le, mit látna egy jelenlévő, majd azt, ami csak belülről érzékelhető. Melyik részletet lenne érdemes megkérdezni a másiktól, mielőtt következtetést vonsz le?</p>'+link9('work8/'+id+'/'+key,'Feldolgozás a naplóban')+'</section>'+(choices.length?'<section><h2>Másik nézőpont ugyanarra a helyzetre</h2><p>Olvasd el a kapcsolódó szempontokat. Melyik segít pontosabban megfogalmazni, amit átéltél? A párosítás szerkesztői javaslat, nem mért összefüggés.</p>'+choices.map(k=>{const [a,b]=k.split('.');return '<h3>'+e9(scaleLabels[a][b])+'</h3><p>'+e9(essays10[k])+'</p>'+link9('chapter9/'+a+'/'+b,catalog[a].n)}).join('')+'</section>':'')
+ if(parts.length){
+ const toc=document.createElement('details')
+ toc.className='sheet9'
+ toc.innerHTML='<summary>Tartalomjegyzék · '+parts.length+' rész</summary>'
+ const back=document.createElement('button')
+ back.className='pill9';back.textContent='Vissza a tartalomjegyzékhez ↑'
+ back.onclick=()=>{toc.open=true;toc.querySelector('summary').focus();toc.scrollIntoView({block:'center'})}
+ parts.forEach((part,i)=>{
+ const heading=deep.children[i].querySelector('h2')
+ heading.tabIndex=-1
+ const b=document.createElement('button')
+ b.className='choice9';b.textContent=(i+1)+'. '+part.split('\n')[0]
+ b.onclick=()=>{heading.focus({preventScroll:true});heading.scrollIntoView({block:'start'});window.scrollBy(0,-95)}
+ toc.append(b);deep.children[i].append(back.cloneNode(true))
+ deep.children[i].lastChild.onclick=back.onclick
+ })
+ deep.prepend(toc)
+ }
  target.before(deep)
  const buttons=main.querySelectorAll('[data-depth10]'),short=main.querySelector('#short10')
  let level=1

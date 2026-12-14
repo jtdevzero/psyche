@@ -1,4 +1,6 @@
-# PSYCHE · 10.1
+# PSYCHE · 10.2
+
+#chapter9/ysq/ma/deep · Bizalmatlanság és abúzus. Három szerkesztett eset és írás nélkül is használható gyakorlat. A hosszú esszék saját tartalomjegyzékkel érhetők el.
 
 #chapter9/ysq/ab/deep · Elhagyatottság és instabilitás. Három fiktív történet, párbeszédek és a visszatérés megfigyelése. A lehetséges előzményeket és reakciókat a rész- és végeredmény is feltételesen tárgyalja.
 

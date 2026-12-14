@@ -10,7 +10,7 @@ const DOMAINS = [
 const CONNECTIONS = {
   ed:{kapcsolatok:["ab","ma","si","ds","ss"],leiras:"Az Érzelmi Depriváció gyakran együtt jár az Elhagyatottsággal (mindkettő a gondoskodás hiányából ered), a Bizalmatlansággal (ha soha nem kaptál érzelmi támaszt, nehéz megbízni másokban), a Társas Izolációval, a Fogyatékossággal (ha nem szeretnek, talán azért van, mert hibás vagyok), és az Önfeláldozással (ha én adok, talán kapok is).",triggerek:"Egyedüllét, intim kapcsolatok, amikor valaki nem érhető el érzelmileg, ünnepnapok, mélységes személyes megnyilvánulások."},
   ab:{kapcsolatok:["ed","ma","ds","em","sb"],leiras:"A folytonosság miatti aggodalom mellett megjelenhet a megértés hiánya vagy a bizalom kérdése is. Az egyes sémák leírásai segíthetnek különválasztani ezeket a tapasztalatokat.",triggerek:"Elmaradt jelzés, váratlan változás, hosszabb távollét vagy egy vita utáni csend."},
-  ma:{kapcsolatok:["ab","ds","et","ei","sb"],leiras:"A Bizalmatlanság összefonódik az Elhagyatottsággal, a Fogyatékossággal (azért bántanak, mert megérdemlem), a Feljogosítottsággal (én üssek először, védekezésből), az Érzelmi Gátoltsággal (nem mutatom ki érzéseim, mert felhasználnák) és a Leigázottsággal.",triggerek:"Mások kedvessége, ismeretlen szándékok, közeledési kísérletek, sebezhető helyzetek."},
+  ma:{kapcsolatok:["ab","ds","et","ei","sb"],leiras:"A bizalom témája mellett felmerülhet a kapcsolat elvesztésétől vagy a megszégyenüléstől való félelem is. Más kérdés, hogy a másik marad-e, és hogy hogyan bánik azzal, amit rábíztál.",triggerek:"Kétértelmű ajánlat, magánügy megosztása, korábbi megállapodás megszegése."},
   si:{kapcsolatok:["ed","ds","su","fa","as"],leiras:"A Társas Izoláció kapcsolódik az Érzelmi Deprivációhoz (senki sem ért meg), a Fogyatékossággal (azért vagyok kívülálló, mert hibás vagyok), a Társas Nemkívánatossággal, a Teljesítmény Kudarcával és az Elismerés Keresésével.",triggerek:"Csoportos helyzetek, bemutatások, társasági összejövetelek, valahová nem meghívás."},
   ds:{kapcsolatok:["ed","ab","ma","si","pu"],leiras:"A Fogyatékosság/Szégyen az egyik legtöbb sémával összekapcsolódó séma. Táplálja az Érzelmi Deprivációt, az Elhagyatottságot, a Bizalmatlanságot, a Társas Izolációt és a Büntető Készenlétet (megérdemlem a büntetést).",triggerek:"Kritika, kudarc, intimitás, siker (nem érdemlem), mások dicsérete."},
   su:{kapcsolatok:["si","ds","fa","as","sb"],leiras:"A Társas Nemkívánatosság szorosan kötődik a Társas Izolációhoz, a Fogyatékosság sémával, a Teljesítmény Kudarcával, az Elismerés Keresésével (mások elismerése bizonyítja az értékem) és a Leigázottsággal.",triggerek:"Tükör, fotók, társasági helyzetek, vonzalom, visszautasítás."},
@@ -111,32 +111,35 @@ ab:{
   ]
 },
 ma:{
-mag:"„Ha leengedem a védelmemet, bántani fognak vagy kihasználnak.”",
-mitJelent:[
-"A Bizalmatlanság/Abúzus séma az a várakozás, hogy mások <strong>szándékosan</strong> ártani fognak: becsapnak, kihasználnak, megaláznak, manipulálnak, bántanak, vagy a gyengeségedet a saját javukra fordítják. A hangsúly a szándékon van: nem egyszerűen azt hiszed, hogy rossz dolgok történhetnek, hanem azt, hogy az emberek <strong>akarják</strong> a rosszat, és a kedvesség mögött hátsó szándék lapul.",
-"Belülről ez folyamatos <strong>fenyegetésfigyelés</strong>: a testben gyakran feszültség, éberség, nehéz elengedni magad. A kedvesség gyanút kelt, a közelség veszélyt jelent. Sokan erről úgy beszélnek, mint „egészséges óvatosságról” vagy „emberismeretről” – a különbség az, hogy a séma nem tesz különbséget a valóban veszélyes és a biztonságos emberek között, és mindenkit előre gyanúsnak kezel.",
-"A séma gyakran együtt jár <strong>régi, ki nem mondott haraggal</strong>, szégyennel és a bántás emlékeinek bejáratott elkerülésével. Előfordul, hogy valaki egyszerre fél a bántástól és vonzódik olyan helyzetekhez, ahol ismét kiszolgáltatottá válik – mert az ismerős, és mert a séma azt is megtanította, hogy „ez jár”."
-],
-szukseglet:"Biztonság és integritás: hogy a közeledben lévők nem ártanak szándékosan, a határaidat tiszteletben tartják, és a sebezhetőség nem büntetéssel jár.",
-gyoker:[
-"A leggyakoribb háttér valamilyen formájú <strong>bántalmazás</strong> (fizikai, érzelmi, szexuális), megalázás, csúfolás, kihasználás vagy manipuláció – a családban, testvérek között vagy kortársak által (iskolai zaklatás). Ide tartozik az is, ha a szülő a gyereket a saját céljaira használta (bizalmasának, szövetségesének a másik szülő ellen), hazudott neki, vagy a bizalmát a gyerek ellen fordította. Gyakran elég, ha a gyerek tanúja volt annak, ahogy a családban valakit rendszeresen bántanak.",
-"A gyerek számára a gyanakvás <strong>túlélési eszköz</strong> volt: aki figyelt, előre jelezte a veszélyt, időben elbújt vagy alkalmazkodott, kevesebb sérülést szenvedett. Felnőttként ez a riasztórendszer olyan helyzetekben is bekapcsol, ahol nincs valós veszély, és elzárja a biztonságos kapcsolatok lehetőségét."
-],
-megkuzdes:{
-megadas:"Olyan emberek közelében maradsz, akik valóban kihasználnak vagy bántanak, mert ez ismerős; tűröd, „mert ilyenek az emberek”.",
-elkerules:"Nem engeded közel az embereket, nem osztasz meg személyes dolgokat, kerülöd a függést és a sebezhetőséget; inkább egyedül.",
-tulkomp:"Te bántasz vagy használsz ki elsőként, próbára teszed, ellenőrzöd az embereket, megelőző támadással vagy cinizmussal védekezel."
-},
-kapcsolat:"Az intimitás itt különösen nehéz, mert a közelség = kiszolgáltatottság. A párkapcsolatban gyakori a próbára tétel, a titkok keresése, a nehezen eloszló gyanakvás, vagy épp az ismétlődő bántalmazó kapcsolatba kerülés. Szexuális bántalmazás után az intimitás és a test biztonsága is érintett lehet, és ez külön, szakszerű figyelmet érdemel. Munkában: nehéz delegálni, megbízni a csapatban, sok energia megy el a „ki akar átverni” figyelésére.",
-fennmarad:"A gyanakvó, védekező vagy támadó viselkedés feszültséget kelt másokban, ami valóban ellenséges reakciókat hozhat; a bántalmazó kapcsolatokban maradás pedig újabb bizonyítékokat szolgáltat. A biztonságos emberek kerülése miatt soha nem jön ellenpélda.",
-lepesek:[
-"<strong>Biztonság először.</strong> Ha jelenleg is bántalmazó helyzetben vagy, a legfontosabb a fizikai és érzelmi biztonság megteremtése, ebben szakember és segélyvonal tud segíteni.",
-"<strong>A múlt és a jelen szétválasztása.</strong> Amikor gyanakvás aktiválódik, kérdezd meg: „Kire emlékeztet ez az ember? Mit tett ténylegesen, és mit tételezek fel?”",
-"<strong>Fokozatos, mérhető bizalom.</strong> Ne mindent vagy semmit: kis kockázatú dolgokban adj bizalmat, és figyeld, hogyan bánik vele a másik. A bizalom tapasztalatból épül.",
-"<strong>Határok kimondása.</strong> A bántás elleni legjobb védelem nem a gyanakvás, hanem az, hogy ki tudod mondani: „ezt nem fogadom el” – és tudsz távozni.",
-"<strong>Traumafókuszú terápia.</strong> Ennél a sémánál a régi bántások feldolgozása (EMDR, sématerápiás képzeleti átírás, traumafókuszú terápia) gyakran előfeltétele a változásnak; ezt nem érdemes egyedül csinálni."
-],
-kerdesek:["Ki volt az, aki gyerekként nem tartotta tiszteletben a határaidat?","Kiben bízol most – és mi kellett ahhoz, hogy ez kialakuljon?","Milyen jeleit mutatja egy ember a biztonságnak, amit hajlamos vagy figyelmen kívül hagyni?"]
+  "mag": "„Ha ezt elmondom, később felhasználhatják ellenem.”",
+  "mitJelent": [
+    "A bizalmatlanság és abúzus sémája a sématerápia nyelvén azt a várakozást jelöli, hogy mások árthatnak, megtéveszthetnek, megalázhatnak vagy kihasználhatnak. Az elnevezésben szereplő abúzus szó önmagában nem jelenti azt, hogy veled visszaélés történt. A pontszám egy konkrét ember szándékáról sem dönt.",
+    "A bizalom területenként eltérhet. Lehet valaki pontos a közös munkában, de tapintatlan egy személyes beszélgetésben. A saját tapasztalatod alapján dönthetsz arról, mit szeretnél rá bízni. Érdemes megnézni, hogy az óvatosságod ugyanúgy megjelenik-e egy apró kérésnél, mint egy számodra nagy veszteséggel járó helyzetben.",
+    "Két különböző állítás, hogy „még nem tudom, hogyan fog viselkedni” és „biztosan vissza fog élni vele”. Mindkét esetben dönthetsz úgy, hogy vársz vagy nemet mondasz. A különbség abban lehet, hogy milyen új információ alapján vizsgálnád felül a döntést, ha egyáltalán szeretnéd."
+  ],
+  "szukseglet": "Fontos lehet, hogy magad dönthess arról, mit osztasz meg, és hogy egy visszautasítás után is tisztelettel bánjanak veled. Másfajta biztonságot jelent, ha előre tudod, kihez jut el egy információ, és mást, ha egy tévedés után a másik képes vállalni a következményeket.",
+  "gyoker": [
+    "Az óvatosság megértéséhez kiindulhatsz abból, amit most tapasztalsz. Megtörtént-e már hasonló eset ezzel az emberrel? Mi volt más akkor, amikor könnyebb volt együttműködni? Mennyire egyenlő a helyzetetek, és mi forog kockán számodra?",
+    "Ha magától eszedbe jut egy korábbi tapasztalat, megfigyelheted, mi benne az ismerős. Egy régebben továbbadott titok például érthetővé teheti, hogy ma miért különösen fontos a diszkréció. A hasonlóság mellett a különbségeket is számba veheted. Nem szükséges gyermekkori magyarázatot keresni, és az emlékezet bizonytalan részeit nyugodtan hagyd nyitva."
+  ],
+  "megkuzdes": {
+    "megadas": "Előfordulhat, hogy valaki annyira természetesnek veszi a mások részéről tapasztalt tiszteletlenséget, hogy már fel sem merül benne a segítség lehetősége. A határsértésért az felel, aki elköveti.",
+    "elkerules": "Ha egy korábbi bizalmas közlés rosszul sült el, később akár semleges témákban is nehéz lehet megnyílni. A magánszféra megőrzése önmagában rendben van. Melyik helyzetben érezted úgy, hogy szívesen beszélnél, de nem találsz hozzá elég biztonságos közeget?",
+    "tulkomp": "A bizonytalanságot megpróbálhatod azzal csökkenteni, hogy minden részletre bizonyítékot kérsz. Ilyenkor érdemes különválasztani, milyen adat kell ténylegesen egy közös döntéshez, és mi tartozik a másik magánéletéhez."
+  },
+  "kapcsolat": "Egy kapcsolatban érzékeny kérdés lehet, ki miről beszélhet a barátaival. Munkahelyen hasonló dilemmát hozhat, ha egy informális beszélgetés részletei bekerülnek egy vezetői megbeszélésbe. A téma, a címzett és a felhasználás célja külön-külön is számít. Attól, hogy valamit egy embernek elmondtál, még nem adtál automatikusan engedélyt a továbbadására.",
+  "fennmarad": "Egy kevéssé ismert ember felajánlását visszautasítva időnként nyitva marad, vajon milyen feltételekkel segített volna. Más esetben már rendelkezel elég tapasztalattal ahhoz, hogy meghúzd a határt. A bizonytalanság elviselése nem kötelez arra, hogy egy kockázatos helyzetet újra kipróbálj.",
+  "lepesek": [
+    "Nevezd meg az ügyet. Pontosan miről kell most döntened, és mi az, ami ráér később?",
+    "Válaszd szét a közvetlen tapasztalatot, a másoktól hallott információt és a feltételezett szándékot.",
+    "Ha biztonságos és szeretnéd, kérdezz rá egy részletre még azelőtt, hogy igent mondanál. „Kik látnák az anyagot, és mire használnátok?”",
+    "Vedd figyelembe, hogyan reagál a másik a kérdésre vagy a visszautasításra. Nem kell érzékeny információt átadnod azért, hogy próbára tedd."
+  ],
+  "kerdesek": [
+    "Milyen ügyben könnyű valakire támaszkodnod, és mihez szeretnél több időt?",
+    "Milyen konkrét viselkedés alapján változott már kedvezően vagy kedvezőtlenül a véleményed?",
+    "Mi az, amit akkor is megtartanál magadnak, ha teljesen biztos lennél a másik jó szándékában?"
+  ]
 },
 si:{
 mag:"„Más vagyok, mint a többiek. Nem tartozom sehova.”",

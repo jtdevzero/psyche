@@ -220,7 +220,7 @@ export const probes8={
 export const schemaProbes8={
  'ysq.ed':'Melyik hiányzott legutóbb leginkább, a figyelem, a megértés vagy a gyakorlati támasz?',
  'ysq.ab':'Miből tudod, hogy egy szünet után folytatódni fog a kapcsolat?',
- 'ysq.ma':'Melyik határodat tartotta tiszteletben a másik, és melyiket lépte át?',
+ 'ysq.ma':'Mit szeretnél megtartani magadnak, és mi segít eldönteni, hogy kivel mit osztasz meg?',
  'ysq.si':'Melyik társaságban érezheted magad közéjük tartozónak akkor is, ha más a véleményed?',
  'ysq.ds':'Mitől tartasz, ha valaki megismeri a hibádat, és mit tapasztaltál, amikor ez megtörtént?',
  'ysq.su':'Kinek az ízlését veszed alapul, amikor a saját vonzerődet vagy társas ügyességedet mérlegeled?',
