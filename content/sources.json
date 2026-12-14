@@ -348,6 +348,24 @@
    "type": "Szisztematikus áttekintés és metaanalízis",
    "ref": "42215453",
    "year": 2026
+  },
+  "casale2024": {
+   "label": "Casale és mtsai · Perfectionistic Self-Presentation and Psychopathology: A Systematic Review and Meta-Analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "38600830",
+   "year": 2024
+  },
+  "curran2026": {
+   "label": "Curran és mtsai · Perfectionism is accelerating over time: A cross-temporal meta-analytic review of 35 years of college student data",
+   "type": "Idő szerinti metaanalízis",
+   "ref": "42207657",
+   "year": 2026
+  },
+  "khossousi2024": {
+   "label": "Khossousi és mtsai · The relationship between perfectionism and self-esteem in adults: a systematic review and meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "39279628",
+   "year": 2024
   }
  }
 }

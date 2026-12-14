@@ -2,6 +2,11 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.7 – Könyörtelen mércék (2026-12-14)
+
+- **Tartalom:** `ysq.us` fejezet, A-szint, 15/15 szakasz, 3 fiktív eset, 4 gyakorlat. Szószám és közös szöveg: `AUDIT-CONTENT.md`. Lektorálás nem történt.
+- **Források:** 3 új, PubMed-ellenőrzött bejegyzés (Casale 2024, Curran 2026, Khossousi 2024); összesen 61, a `verify-sources` 61/61-et ellenőrzött.
+
 ## 10.6 – Terapeutamód (2026-12-14)
 
 - **Új:** `src/core/therapist.mjs` (adatmodell, AES-GCM + PBKDF2 titkosítás, inaktivitási zárolás, külön IndexedDB: `psyche-therapist-v1`) és `src/features/therapist.mjs` (nézetek). Belépés: Beállítások → Terapeutamód.

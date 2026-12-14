@@ -347,5 +347,23 @@ export const sources8={
   "Szisztematikus áttekintés és metaanalízis",
   "42215453",
   2026
+ ],
+ "casale2024": [
+  "Casale és mtsai · Perfectionistic Self-Presentation and Psychopathology: A Systematic Review and Meta-Analysis",
+  "Szisztematikus áttekintés és metaanalízis",
+  "38600830",
+  2024
+ ],
+ "curran2026": [
+  "Curran és mtsai · Perfectionism is accelerating over time: A cross-temporal meta-analytic review of 35 years of college student data",
+  "Idő szerinti metaanalízis",
+  "42207657",
+  2026
+ ],
+ "khossousi2024": [
+  "Khossousi és mtsai · The relationship between perfectionism and self-esteem in adults: a systematic review and meta-analysis",
+  "Szisztematikus áttekintés és metaanalízis",
+  "39279628",
+  2024
  ]
 }

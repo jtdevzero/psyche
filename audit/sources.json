@@ -1,8 +1,8 @@
 {
  "generatedOn": "2026-12-14",
  "networkRan": true,
- "total": 58,
- "verified": 58,
+ "total": 61,
+ "verified": 61,
  "mismatched": 0,
  "notRun": 0,
  "sources": {
@@ -995,6 +995,60 @@
    "yearMatch": true,
    "titleOverlap": 1,
    "detail": "Szerző és cím egyezik, az év egyezik (2026)."
+  },
+  "casale2024": {
+   "label": "Casale és mtsai · Perfectionistic Self-Presentation and Psychopathology: A Systematic Review and Meta-Analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "38600830",
+   "kind": "pubmed",
+   "storedYear": 2024,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Perfectionistic Self-Presentation and Psychopathology: A Systematic Review and Meta-Analysis.",
+    "firstAuthor": "Casale S",
+    "year": "2024",
+    "journal": "Clin Psychol Psychother"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2024)."
+  },
+  "curran2026": {
+   "label": "Curran és mtsai · Perfectionism is accelerating over time: A cross-temporal meta-analytic review of 35 years of college student data",
+   "type": "Idő szerinti metaanalízis",
+   "ref": "42207657",
+   "kind": "pubmed",
+   "storedYear": 2026,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Perfectionism is accelerating over time: A cross-temporal meta-analytic review of 35 years of college student data.",
+    "firstAuthor": "Curran T",
+    "year": "2026",
+    "journal": "Psychol Bull"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2026)."
+  },
+  "khossousi2024": {
+   "label": "Khossousi és mtsai · The relationship between perfectionism and self-esteem in adults: a systematic review and meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "39279628",
+   "kind": "pubmed",
+   "storedYear": 2024,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The relationship between perfectionism and self-esteem in adults: a systematic review and meta-analysis.",
+    "firstAuthor": "Khossousi V",
+    "year": "2024",
+    "journal": "Behav Cogn Psychother"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2024)."
   }
  }
 }
