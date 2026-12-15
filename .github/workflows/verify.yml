@@ -24,6 +24,7 @@ jobs:
           node tests/verify-sources-test.mjs
           node tests/therapist-test.mjs
           node tests/ysq-extra-test.mjs
+          node tests/result-board-test.mjs
           node tools/build-index.mjs --check
           node tools/content-audit.mjs --check
       # A hálózati forrásellenőrzés tájékoztató: a webes források botokat tilthatnak. A kapu a "kész" fejezetekre a content-audit.
@@ -37,3 +38,4 @@ jobs:
           node tests/browser-bundle-test.mjs
           node tests/browser-therapist-test.mjs
           node tests/browser-ysq-extra-test.mjs
+          node tests/browser-result-test.mjs

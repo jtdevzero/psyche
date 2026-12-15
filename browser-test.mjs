@@ -108,7 +108,7 @@ try{
  await page.selectOption('#theme6','2')
  await page.waitForSelector('.compass6 a[href="#portrait/2"][aria-current=true]')
  await view('summary6','#print6')
- await view('demo6','.quadrant6')
+ await view('demo6','.attach10 svg')
  await page.click('[data-open6="anx"]')
  await page.waitForSelector('[data-scale="anx"] .bandGuide .chapter[open]')
  await view('plan6/2/90','#step6')
