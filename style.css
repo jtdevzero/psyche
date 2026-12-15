@@ -629,7 +629,6 @@ body main button.lolli10:hover,body main button.lolli10:focus-visible{border-col
 .board10{--dom:#38ae94}
 .board10 [data-dom="I"]{--dom:#7e6fd6}.board10 [data-dom="II"]{--dom:#2f9fb4}.board10 [data-dom="III"]{--dom:#d1a23f}.board10 [data-dom="IV"]{--dom:#3fa88b}.board10 [data-dom="V"]{--dom:#5b86d6}
 .board10 [data-dom] .lolli10-rail i{background:var(--dom)}
-.board10 [data-dom] .lolli10 b,.board10 .dom-row10 b{color:var(--dom)}
 .board10 .domain10 h4{border-bottom:2px solid var(--dom)}
 .board10 .domain10 .lolli10-rail u{background:var(--dom)}
 .dom-overview10{margin:6px 0 20px;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
@@ -638,8 +637,9 @@ body main button.lolli10:hover,body main button.lolli10:focus-visible{border-col
 .dom-row10 .lolli10-rail{grid-column:1/-1;height:16px}
 .dom-row10 b{font-size:1.15rem;font-variant-numeric:tabular-nums}
 @media(min-width:900px){.dom-row10{grid-template-columns:minmax(240px,1fr) 3fr auto;align-items:center}.dom-row10 .lolli10-rail{grid-column:auto;order:2}.dom-row10 b{order:3}}
-.board10 [data-dom] .lolli10 b,.board10 .dom-row10 b{color:color-mix(in srgb,var(--dom) 62%,#04141a)}
-body.dark .board10 [data-dom] .lolli10 b,body.dark .board10 .dom-row10 b,body[data-theme=obsidian] .board10 [data-dom] .lolli10 b,body[data-theme=obsidian] .board10 .dom-row10 b{color:color-mix(in srgb,var(--dom) 80%,#fff)}
+.board10{--domt:#1b6f5d}.board10 [data-dom="I"]{--domt:#5446b5}.board10 [data-dom="II"]{--domt:#1f6f80}.board10 [data-dom="III"]{--domt:#7d5a0c}.board10 [data-dom="IV"]{--domt:#1f6e59}.board10 [data-dom="V"]{--domt:#2f5aa8}
+body.dark .board10{--domt:#74e4d3}body.dark .board10 [data-dom="I"]{--domt:#b8aef5}body.dark .board10 [data-dom="II"]{--domt:#7fd3e3}body.dark .board10 [data-dom="III"]{--domt:#ecc56e}body.dark .board10 [data-dom="IV"]{--domt:#7fd8bf}body.dark .board10 [data-dom="V"]{--domt:#9dbcf2}
+.board10 .lolli10 b,.board10 .dom-row10 b{color:var(--domt)}
 /* 10.16 · kiemelések és kis idősor-panelek */
 .hl10{margin:4px 0 18px}
 .hl10 p{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
