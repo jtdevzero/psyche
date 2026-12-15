@@ -103,7 +103,7 @@ Fenntartó kör: a dicséretet elhárítod, a környezet kevesebbet dicsér, te 
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az alábbi sávok ennek a felületnek a saját beosztásai a 3 és 15 közötti összegen; publikált norma nem áll mögöttük.
+Az alábbi három sáv a felület saját felosztása az összegen; mások eredményeihez nem lehet vele viszonyítani.
 
 **Alacsony (3–7).** Az alázat ritkán vagy nehezen jelenik meg a válaszaidban. Jelezhet erős teljesítményigényt, vagy azt, hogy hibaelismerés nálad védekezést vált ki.
 
@@ -113,7 +113,7 @@ Az alábbi sávok ennek a felületnek a saját beosztásai a 3 és 15 közötti 
 
 ## Esetek
 
-Dorka, Péter és Margit kitalált alakok; a történeteik csak lehetséges példák, a tiéd egészen más is lehet.
+Dorka, Péter és Margit nem valódi emberek. Amit róluk olvasol, egy-egy elképzelhető út, nem előrejelzés.
 
 ### Dorka, 29 éves, fejlesztő
 
@@ -169,7 +169,7 @@ Margit a következő vasárnapon egy könyvajánlót mond az asztalnál, és meg
 
 ## Gyakorlatok
 
-Kis kísérletek, nem kötelezők. Ha elnyomó érzést keltenek, vagy önbántó gondolatot ébresztenek, hagyd abba, és beszélj egy megbízható emberrel.
+Néhány kipróbálható gyakorlat, kedv szerint. Ha rosszul esnek vagy önmarcangoláshoz vezetnek, tedd le őket, és keress meg valakit, aki közel áll hozzád.
 
 ### 1. Két mondat a dicséretre
 

@@ -24,9 +24,9 @@ updated: 2026-12-15
 
 A „Hibák, kudarc” az obgy öt területe közül a negyedik, helyileg fejlesztett skála négy tétellel. Kettő egyenes: „Egy hiba után viszonylag hamar újra tudok próbálkozni”, és „Egy hibát a teljesítményemről szóló információnak tekintek, nem az értékemről szóló ítéletnek”. Kettő fordított: „Egy kudarc napokig foglalkoztat, és újra meg újra lejátszom magamban”, valamint „Ha elrontok valamit, úgy érzem, ez megmutatja, hogy valójában nem vagyok elég jó”. Az 1 (egyáltalán nem igaz rám) és 5 (teljesen igaz rám) közötti válaszokból a megfordítás után átlag készül.
 
-A négy kérdés két dolgot kever egy átlagba: az újrapróbálás gyorsaságát és a hiba jelentését. Magas számot adhat az is, aki jól épül fel, és az is, aki ritkán kockáztat, így ritkán is hibázik. A kérdőív nem validált, nincs normaadat és a magyar változat validációját nem találtam; négy tételnél egy válasz 0,25 ponttal mozdít az átlagon, ezért ne olvass jelentést a kis különbségekbe.
+Egyetlen átlagba két különböző dolog kerül: az, hogy mennyi idő után állsz fel, és az, hogy minek látod a botlást. Jó számot kaphat, aki valóban rugalmas, de az is, aki ritkán vág bele bizonytalanba, és ezért alig fut bele hibába. A kérdőív nem validált, nincs normaadat és a magyar változat validációját nem találtam; négy tételnél egy válasz 0,25 ponttal mozdít az átlagon, ezért ne olvass jelentést a kis különbségekbe.
 
-A perfekcionizmust, a hangulatot, a szégyenre való hajlamot és a tényleges teljesítményt nem látja. Azt sem tudja, hogy valóban hibáztál-e, vagy hogy a hiba mekkora volt. A 2,8 és 3,8 körüli sávhatárok helyi megállapodások, nem publikált klinikai értékek.
+Kívül esik rajta a perfekcionizmus, a hangulat, a szégyenre való hajlam és a tényleges teljesítmény. Az sem derül ki, hogy a szóban forgó hiba valódi volt-e, és mekkora. A 2,8 és 3,8 körüli sávhatárok helyi megállapodások, nem publikált klinikai értékek.
 
 ## Hogyan működik {d}
 
@@ -54,7 +54,7 @@ A hibák körül gyakran a biztonságos elfogadás szükséglete működik: szer
 
 ## Tipikus automatikus gondolatok
 
-- „Ezt nem lett volna szabad így elrontanom.”
+- „Pont ezt nem szabadott volna elrontanom.”
 - „Mindenki látta, hogy nem tudom.”
 - „Ha ez ennyire nem megy, mi értelme folytatni?”
 - „Ez már mindent elrontott.”
@@ -93,7 +93,7 @@ Tipikus helyzetek: nyilvános szereplés után, visszajelzés kritikus hangon, p
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A sávok az oldal belső megegyezései (vágás 2,8 és 3,8 körül), másokkal való összevetésre nem alkalmasak.
+A sávok az oldal belső megegyezései (vágás 2,8 és 3,8 körül), mások eredményével való összevetésre nem valók.
 
 **Alacsony (2,8 alatt).** A hibák ma sokáig elkísérnek, és az értékedet is érinthetik. Ez nem gyengeség; lehetséges, hogy a hiba körüli szigor régi szokás, amely lassan módosítható.
 
@@ -171,7 +171,7 @@ Mondatok, amelyeket szabadon átírhatsz.
 
 ## Gyakorlatok
 
-Négy gyakorlat következik. Ha mély szégyen, kétségbeesés vagy önsértő gondolat jönne elő, hagyd abba, és szólj valakinek, akiben megbízol, vagy szakembernek.
+Négy gyakorlatot találsz alább. Ha ezek közben elviselhetetlen szégyen, kétségbeesés vagy önbántó gondolat támadna, tedd félre őket, és beszélj bizalmas emberrel vagy szakemberrel.
 
 ### 1. Három sor
 
@@ -197,10 +197,10 @@ Vállalj egy kisebb, tét nélküli kísérletet, amelynek kudarcra is van helye
 
 ## Mikor érdemes segítséget kérni?
 
-Ha egy hiba után hetekig nem tudsz szabadulni a gondolataitól, ha romlik az alvásod, az étvágyod vagy a kedved, vagy a kudarc miatt kerülöd a munkát és az embereket, keress háziorvost vagy pszichológust. Ha eljutsz addig, hogy nem látod értelmét az életnek, ne maradj egyedül: a 116-123 hívható, közvetlen veszélyben pedig a 112.
+Ha egy kudarc gondolatai hetek óta nem eresztenek, ha ettől megromlik az éjszakai alvásod vagy elmegy a kedved az evéstől, vagy emiatt kerülöd a munkahelyet és a barátokat, érdemes háziorvoshoz vagy pszichológushoz fordulnod. Ha eljutsz addig, hogy nem látod értelmét az életnek, ne maradj egyedül: a 116-123 hívható, közvetlen veszélyben pedig a 112.
 
 ## Szakirodalom és korlátok {d}
 
 [kutatás] A fejezet forrásai: Burnette és munkatársai (2023) a növekedési szemlélet beavatkozásairól, Breines és Chen (2012) az önegyüttérzés és az önfejlesztési motiváció kapcsolatáról (négy kísérletben a kudarc után az önegyüttérzéses csoport több időt töltött tanulással), Flynn és Yoon (2025) az esemény utáni feldolgozásról, Limburg és munkatársai (2017) a perfekcionizmusról. Mind csoportszintű adat, nem az egyéni utakról szól.
 
-Ami bizonytalan: ez a négy tételes helyi eszköz validáláson nem esett át, magyar adatot hozzá nem találtam, és a fejezetet szakember nem nézte át. A szám nem diagnózis.
+Bizonytalanság: a négy kérdéses helyi eszközt nem validálták, magyar adatot nem találtam, és a fejezetet szakember nem nézte át. A szám nem diagnózis.

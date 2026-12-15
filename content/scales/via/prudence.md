@@ -103,7 +103,7 @@ Fenntartó kör: a halasztás átmeneti megkönnyebbülést ad, a lehetőség k�
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A sávok helyi beosztások a 3–15-ös összegen, nem népességi normák.
+A sávokat ez az oldal húzta meg, hozzájuk nem tartozik összehasonlító népességi adat.
 
 **Alacsony (3–7).** Gyakran döntesz gyorsan, az érzés dönt a mérlegelés előtt. Ez lehet rugalmasság, de jelezhet utólagos megbánást is.
 
@@ -113,7 +113,7 @@ A sávok helyi beosztások a 3–15-ös összegen, nem népességi normák.
 
 ## Esetek
 
-Bence, Ildikó és Gábor kitalált szereplők; a történeteik lehetséges példák, a te helyzeted másképp alakulhat.
+Bence, Ildikó és Gábor kitalált szereplők, az ő történetük egy lehetséges lefolyás a sok közül.
 
 ### Bence, 26 éves, kezdő mérnök
 

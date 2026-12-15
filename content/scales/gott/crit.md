@@ -24,7 +24,7 @@ updated: 2026-12-15
 
 Három tételből áll, 1–5 skálán, fordított tétel nincs. Az első azt kérdezi, vitában inkább a párod személyiségét hibáztatod-e („mindig”, „soha”), vagy egy konkrét viselkedését. A második arról szól, érzed-e gyakran, hogy a párodban alapvetően valami nem stimmel. A harmadik azt, hogy a panaszaid vádként szólalnak-e meg. A pontszám a három válasz átlaga.
 
-Fontos, hogy ez a saját önbevallásod. A kritika és a jogos panasz határa nehezen húzható meg, és egy panaszra adott másik reakció is rajtad múlik. A skála nem méri, mennyi a jogos oka a panaszodnak, és azt sem, hogy a párod hogyan éli meg a hangodat. Nem az eredeti, szerzői jogvédett Gottman-kérdőív, hanem helyi, rövid, a modell elemeit követő változat; a magyar validációját nem találtam.
+A válaszokat te adod magadról, és a jogos panasz meg a kritika közti határ nehezen kijelölhető. A skála nem méri, mennyi a jogos oka a panaszodnak, és azt sem, hogy a párod hogyan éli meg a hangodat. Nem az eredeti, szerzői jogvédett Gottman-kérdőív, hanem helyi, rövid, a modell elemeit követő változat; a magyar validációját nem találtam.
 
 ## Hogyan működik {d}
 
@@ -86,7 +86,7 @@ Kritikát válthat ki a fáradtság, az éhség, a pénzügyi stressz, egy vissz
 
 ## Megkülönböztetés
 
-**Panasz és kritika.** A panasz konkrét viselkedésről szól, a kritika a személyről; a határ néha elmosódik.
+**Panasz és kritika.** Az egyik egy cselekvésre mutat, a másik a személyre; a határ olykor elmosódik.
 
 **Megvetés (gott.cont).** A kritika a viselkedést vagy személyt támadja, a megvetés lenézésből fakad.
 
@@ -192,6 +192,6 @@ Ha a kapcsolatban a bírálat megaláztatásba, fenyegetésbe, állandó ellenő
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Öt munkára épül: Carrère és Gottman 1999 (a beszélgetés indulása), Gottman és Levenson 1992 (házassági folyamatok), Hashemi és mtsai 2025 (négy lovas hálózata), Gottman és Tabares 2018 (rövid beavatkozások) és Sommer és mtsai 2019 (megvetés, bántalmazás).
+[kutatás] Az állítások mögött Carrère és Gottman 1999, Gottman és Levenson 1992, Hashemi és mtsai 2025, Gottman és Tabares 2018 áll; Sommer és mtsai 2019 a megvetés–bántalmazás kapcsolat miatt szerepel a listán.
 
-A munkák többnyire házaspárokat vizsgáltak megfigyeléssel vagy kérdőívvel. Párok mintázatáról szólnak, rólad mint egyénről nem, és összefüggéseket írnak le, nem bizonyított okokat. A kérdőív helyi, rövid, validálatlan; lektor nem látta; nem diagnózis, és nem dönt a kapcsolat sorsáról.
+A tanulmányok házaspárokat néztek, megfigyeléssel vagy kérdőívvel; kapcsolati mintákról szólnak, nem rólad, és csak összefüggéseket állítanak. A kérdőív helyi, rövid, validálatlan; lektor nem látta; nem diagnózis, és nem dönt a kapcsolat sorsáról.

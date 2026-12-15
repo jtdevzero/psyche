@@ -40,7 +40,7 @@ Az index jellemzően abban mozdul, hogy melyik oldal felé billen a mérleg konf
 
 [magyarázat] Ez a 45 főre szóló, hivatalos eszközzel készült felmérés azt mutatja, hogy az alacsony önérvényesítés kétféle módon is megjelenhet. Az index viszont nem tudja megkülönböztetni a kettőt.
 
-[kutatás] Egy slovéniai alapellátási vizsgálatban az ápolók körében a legjellemzőbb mód az elkerülés volt, az orvosoknál a kompromisszum (Delak és Širok, 2022).
+[kutatás] Egy szlovén alapellátási vizsgálatban az ápolók körében a legjellemzőbb mód az elkerülés volt, az orvosoknál a kompromisszum (Delak és Širok, 2022).
 
 [magyarázat] A minta szakmák szerint is eltért, a szerzők szerint a helyzet és a szervezeti környezet is számít. Az önérvényesítés tehát nem csupán személyiségkérdés.
 
@@ -88,7 +88,7 @@ A −1 és +1 vágópont helyi megállapodás, publikált küszöb nincs mögöt
 
 **Alacsony (−1 alatt).** Az elkerülő és az alkalmazkodó módot jelölted meg gyakrabban. Ez lehet óvatosság, bölcs válogatás is; érdemes megnézni, hogy van-e olyan helyzet, ahol hiányzik a hangod.
 
-**Közepes (−1 és +1 között).** A módok nagyjából kiegyenlítik egymást, vagy mindegyiket hasonlóan használod. A pontos kép az öt mód külön értékében látszik.
+**Közepes (−1 és +1 között).** A módok nagyjából kiegyenlítik egymást, vagy mindegyiket hasonlóan használod. A pontos kép a módok külön értékében látszik.
 
 **Magas (+1 felett).** A határozottabb módok dominálnak. Ez erő, ha mellette marad a másik meghallgatása, és kérdés, ha mások már hallgatnak.
 

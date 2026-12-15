@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] Hétfő reggel ötkor megszólal az ébresztő, mert elhatároztad, hogy a futás belefér a napba. Délután viszont a vitában, amelyet egy kollégával folytatsz, hirtelen megemeled a hangod, és már a folyosón bánod. Ugyanaz az ember tud fegyelmezett is lenni, és egy ponton mégis elsodródni.
 
-[modell] Az önszabályozás a VIA-rendszerben a mértékletesség erénycsoport tagja: azt jelenti, hogy az érzelmeidet, késztetéseidet és szokásaidat a saját értékeid felé tudod terelni. A rövid helyi változat három állítást tartalmaz, mindegyikre egytől ötig felelsz. Az összeg három és tizenöt között lesz, megfordított tétel nincs.
+[modell] Ebben a karaktererő-felosztásban az önszabályozás a mértékletesség köréhez tartozik, és arról szól, hogy az indulataidat, vágyaidat és szokásaidat képes vagy a saját irányod felé fordítani. Három mondathoz rendelsz egytől ötig számot, ezeket összeadva három és tizenöt közötti értéket kapsz. Itt minden mondat ugyanabba az irányba mutat.
 
 [magyarázat] A szám nem jellemhiba vagy akaraterő-mérés. Egy mérőszám arról, hogyan látod magad ebben a három helyzetben, és ez hangulat és fáradtság szerint ingadozik.
 
@@ -24,9 +24,9 @@ updated: 2026-12-15
 
 A skála három állítást tartalmaz: úrrá tudsz lenni az érzelmeiden, fegyelmezett vagy, és hosszú távú célodért le tudsz mondani a rövid távú örömről. Az „érzelem uralása” a legkevésbé egyértelmű: a szó elfojtást is jelenthet, de a tudatos kezelést is.
 
-Ennek a különbségnek jelentősége van. Gross és John (2003) öt vizsgálatban azt találta, hogy az újraértékelést gyakrabban használók több pozitív és kevesebb negatív érzelmet éltek át, és jobb volt a kapcsolati működésük és jólétük, az elfojtást használóké viszont rosszabb. Egy „uralom” felirat alatt így nagyon különböző stratégiák lehetnek.
+A különbség nem csak szóhasználati kérdés. Gross és John (2003) öt kutatásban úgy találta, hogy aki szokásosan újraértékeli a helyzeteket, az több örömöt és kevesebb kellemetlen érzést él át, kapcsolatai és jóléte is jobb; aki elfojt, annál ez fordítva alakult. Ugyanaz a magas válasz tehát igen eltérő módszert takarhat.
 
-A kérdőív nem hivatalos VIA-eszköz, a magyar változat érvényességét nem találtam megerősítve. A sávok a felület saját beosztásai. A pontszám nem tárja fel, melyik stratégiát használod, mennyibe kerül neked az uralkodás, és azt sem, hogy a fegyelem rugalmas-e vagy merev. A tünetek, függőségek vagy kényszeres szokások vizsgálatára nem alkalmas.
+Hivatalos VIA-felmérésről itt nincs szó, a magyar mondatok pontosságát senki nem vizsgálta, a sávok pedig a felület saját ötletei. A szám azt sem árulja el, milyen módszerrel tartod kordában magad, mennyibe kerül ez neked, és hogy a fegyelmed hajlékony-e vagy merev. Szenvedélybetegség, kényszer vagy kontrollvesztés felderítésére nem való.
 
 ## Hogyan működik {d}
 
@@ -34,7 +34,7 @@ A kérdőív nem hivatalos VIA-eszköz, a magyar változat érvényességét nem
 
 A legtöbb ember számára az előre megtervezett környezet többet ér, mint az akarat a helyszínen. Ha a kísértés nincs kéznél, kevesebbszer kell nemet mondani.
 
-[kutatás] Tangney és munkatársai (2004) két vizsgálatban azt találták, hogy a magasabb önkontroll jobb tanulmányi átlaggal, kevesebb pszichés tünettel, kevesebb túlevéssel és alkoholproblémával, jobb kapcsolatokkal és biztonságosabb kötődéssel járt együtt. A túlkontroll hátrányára nem találtak bizonyítékot.
+[kutatás] Tangney és mtsai (2004) önkontroll-kérdőívével végzett két vizsgálatban az erősebb önkontroll jobb jegyekkel, kevesebb lelki tünettel, ritkább falási rohammal és alkoholproblémával, valamint jobb emberi kapcsolatokkal ment együtt. Az úgynevezett túlkontroll kárát a szerzők nem tudták kimutatni.
 
 [kutatás] Egy 102 vizsgálatot (összesen 32 648 fő) összegző metaanalízis (de Ridder és mtsai, 2012) kicsi–közepes pozitív összefüggést talált a kérdőíves önkontroll és a viselkedés között. Az összefüggés az élet területe szerint nagyon eltért, és az automatikus viselkedésnél erősebb volt, mint a tudatosan irányítottnál.
 
@@ -44,7 +44,7 @@ A legtöbb ember számára az előre megtervezett környezet többet ér, mint a
 
 Az eredet nem olvasható ki a pontszámból, és több útvonal élhet egymás mellett.
 
-[kutatás] Moffitt és munkatársai (2011) egy ezres születési kohorszot követtek harminckét éves korig, és a gyerekkori önkontroll fokozatosan megjósolta a felnőttkori egészséget, anyagi helyzetet és bűnelkövetést, az intelligenciától és a társadalmi osztálytól függetlenül.
+[kutatás] Moffitt és mtsai (2011) kohorszában, amely ezer gyereket követett harminckét éves korig, a kisgyerekkori önkontroll sorrendben jósolta a későbbi egészséget, a pénzügyi stabilitást és a törvénytiszteletet, az értelmi képességektől és a család helyzetétől függetlenül.
 
 [magyarázat] Ez csoportszintű eredmény; nem mond semmit arról, hogy te most mennyire tudod változtatni a szokásaidat, és a felnőttkori fejlődés lehetőségét sem zárja ki.
 
@@ -69,7 +69,7 @@ A belső konfliktus gyakran a „fegyelmezett akarok lenni” és az „elég vo
 
 ## Aktiváló helyzetek és fenntartó körök
 
-A szabályozást a fáradtság, az éhség, az alváshiány, a magány, a stressz, a vita, a kísértés és az olyan helyzetek próbálják ki, ahol a rövid távú örömnek azonnali jutalma van.
+Leginkább akkor gyengül, amikor fáradt, éhes vagy kialvatlan vagy, magányos vagy túlterhelt, és olyankor, ha a kísértés azonnal jutalmaz, a cél pedig csak hetek múlva.
 
 [modell] Megküzdési minták. *Elkerülés:* kikerülöd a helyzetet, amely próbára tenne (jó eszköz, de nem mindig lehetséges). *Behódolás:* engedsz a késztetésnek, majd bűntudat követi. *Túlkompenzálás:* kemény, merev szabályokat állítasz, amelyek aztán összetörnek.
 
@@ -103,7 +103,7 @@ Fenntartó kör: az elfojtás időleges nyugalmat ad, a visszatartott feszülts�
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A három sáv a 3–15-ös összegre vonatkozó helyi beosztás; közölt norma nincs mögötte.
+A három tartomány a felület sajátja, a 3–15-ös összegre rajzolták; kutatási norma nem áll mögötte.
 
 **Alacsony (3–7).** Úgy érzed, nehezen irányítod az indulataidat, szokásaidat vagy lemondásaidat. Lehet fáradtság, túlterheltség vagy az, hogy másra összpontosítasz.
 
@@ -113,7 +113,7 @@ A három sáv a 3–15-ös összegre vonatkozó helyi beosztás; közölt norma 
 
 ## Esetek
 
-Réka, Laci és Judit kitalált alakok; a történeteik csak lehetséges példák, a te helyzeted más is lehet.
+A következő három szereplő kitalált; Réka, Laci és Judit helyzete csupán egy-egy lehetőség, a tiéd más is lehet.
 
 ### Réka, 22 éves, egyetemista
 
@@ -169,7 +169,7 @@ Judit hetente egy órát beír a naptárba „nem kell semmit” címmel.
 
 ## Gyakorlatok
 
-Kis kísérletek, nem előírások. Ha elnyomó érzést keltenek, vagy önbántó gondolatot hoznak elő, hagyd abba, és beszélj olyannal, akiben megbízol.
+Négy próba következik. Bármelyiket félbehagyhatod; ha lehangol, vagy kellemetlen gondolatokat indít, állj le, és szólj valakinek, akiben bízol.
 
 ### 1. Ha-akkor terv
 
@@ -209,4 +209,4 @@ Figyeld meg, milyen testi jelet észlelsz, mielőtt egy erős érzés eluralkodi
 
 [magyarázat] A kérdőíves önkontroll és a három állításos rövid skála egyaránt önjellemzés, nem megfigyelt viselkedés.
 
-A fordítás nem ellenőrzött, a sávok belső megállapodások, a karaktererők nem sorrendet vagy diagnózist jelölnek. Ha az indulataid, evésed, szerhasználatod vagy szokásaid fölötti kontroll tartósan elvész, pszichológus, pszichiáter vagy függőséggel foglalkozó szakember segíthet. Ha elviselhetetlen nyomást érzel, hívhatod a 116-123-at, a Lelki Elsősegély Telefonszolgálatot, közvetlen veszély esetén pedig a 112-t.
+Kérdőívünk a szöveg szerint is csak tájékozódásra jó: a fordítás ellenőrizetlen, a sávok kitalált határok, és az erősségek között nincs rangsor. Ha az indulataid, az evésed, az ivásod vagy más szokásod fölött tartósan elveszíted az irányítást, pszichológus, pszichiáter vagy addiktológus tud segíteni. Elviselhetetlen pillanatban a 116-123-as Lelki Elsősegély vonalat hívhatod, közvetlen életveszélynél pedig a 112-t.
