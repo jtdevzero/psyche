@@ -32,4 +32,15 @@ for(const l of ['en','de']){
     assert.deepEqual(Object.keys(tr).sort(),Object.keys(src).sort(),`${l}/${f}: eltérő kulcsok`)
   }
 }
-console.log('OK: i18n – 59 kérdőív forrása, átfedés, nyelvválasztás')
+// a pontozás nyelvfüggetlen: az átfedés után ugyanazokra a válaszokra azonos számszerű eredmény jön
+const strip=x=>JSON.stringify(x,(k,v)=>typeof v==='string'?'':v)
+const answers=(t,k)=>Object.fromEntries(t.items.map(i=>{const o=t.options(i);return [i.n,o[(i.n*7+k)%o.length].v]}))
+const base={}
+for(const [id,t] of Object.entries(tests))base[id]=[0,3].map(k=>strip(t.evaluate(answers(t,k))))
+let parity=0
+for(const l of ['en','de'])for(const [id,t] of Object.entries(tests)){
+  const tr=JSON.parse(readFileSync(new URL(`../content/i18n/${l}/tests/${id}.json`,import.meta.url),'utf8'))
+  const r=applyOverlay(t,tr);assert.ok(r.applied>5,`${l}/${id}`)
+  assert.deepEqual([0,3].map(k=>strip(t.evaluate(answers(t,k)))),base[id],`${l}/${id}: a fordítás megváltoztatta a pontozást`);parity++
+}
+console.log('OK: i18n – 59 kérdőív forrása, átfedés, nyelvválasztás, pontozási egyezés',parity)

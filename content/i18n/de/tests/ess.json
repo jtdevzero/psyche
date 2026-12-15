@@ -1,0 +1,23 @@
+{
+ "name": "Tagesschläfrigkeit (Epworth)",
+ "tab": "Schläfrigkeit",
+ "tabSub": "Epworth · 8 Situationen",
+ "scale.0.l": "würde nie einnicken",
+ "scale.1.l": "geringe Wahrscheinlichkeit",
+ "scale.2.l": "mittlere Wahrscheinlichkeit",
+ "scale.3.l": "hohe Wahrscheinlichkeit",
+ "header.statusText": "Die Originalskala ist validiert · Johns (1991) · die lokale Übersetzung ist nicht validiert",
+ "header.eyebrow": "Epworth Sleepiness Scale · Murray W. Johns",
+ "header.title": "Wie <em style=\"color:#a78bfa\">schläfrig</em> bist du tagsüber",
+ "header.lead": "Die Epworth-Skala misst, wie wahrscheinlich du in alltäglichen Situationen einnicken würdest. Nicht Müdigkeit (Erschöpfung, Energiemangel), sondern die tatsächliche <strong>Neigung einzuschlafen</strong>. Ein hoher Wert ist oft ein Hinweis auf Schlafapnoe, zu wenig Schlaf oder eine andere Schlafstörung.",
+ "header.intro": "<p><strong>So füllst du aus:</strong> Wie wahrscheinlich würdest du in den folgenden Situationen einnicken oder einschlafen (nicht nur dich müde fühlen)? Denk an dein übliches Leben in der letzten Zeit. Wenn du in einer der Situationen in letzter Zeit nicht warst, stell dir vor, wie sie auf dich wirken würde.</p><p>Gesamtwert: 0–24. 10 oder weniger ist normal; 11–12 leichte, 13–15 mittlere, 16 oder mehr schwere Tagesschläfrigkeit.</p>",
+ "sections.0.title": "8 alltägliche <em>Situationen</em>",
+ "sections.0.items.0.t": "Ich sitze und lese.",
+ "sections.0.items.1.t": "Ich sehe fern.",
+ "sections.0.items.2.t": "Ich sitze untätig an einem öffentlichen Ort (z. B. im Theater oder in einer Besprechung).",
+ "sections.0.items.3.t": "Ich sitze eine Stunde lang ohne Pause als Beifahrer im Auto.",
+ "sections.0.items.4.t": "Ich lege mich nachmittags zum Ausruhen hin, wenn die Umstände es erlauben.",
+ "sections.0.items.5.t": "Ich sitze und unterhalte mich mit jemandem.",
+ "sections.0.items.6.t": "Ich sitze nach einem Mittagessen ohne Alkohol ruhig da.",
+ "sections.0.items.7.t": "Ich sitze im Auto und halte einige Minuten im Verkehr an."
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Einsamkeit (UCLA-3)",
+ "tab": "Verbundenheit",
+ "tabSub": "UCLA-3 · 3 Fragen",
+ "scale.0.l": "fast nie",
+ "scale.1.l": "manchmal",
+ "scale.2.l": "oft",
+ "header.statusText": "Die Original-Skala ist validiert · Hughes et al. (2004) · die lokale Übersetzung ist nicht validiert",
+ "header.eyebrow": "Three-Item Loneliness Scale · eine Kurzfassung der UCLA Loneliness Scale",
+ "header.title": "Wie <em style=\"color:#a78bfa\">verbunden</em> du dich fühlst",
+ "header.lead": "Einsamkeit ist nicht dasselbe wie Alleinsein: Sie bedeutet, dass deine Beziehungen dir nicht die Nähe geben, die du brauchst. Man kann unter vielen Menschen einsam sein und allein verbunden. Diese drei Fragen sind das Standardmaß für Einsamkeit in großen internationalen Studien (z. B. Untersuchungen zu Alter und Gesundheit).",
+ "header.intro": "<p><strong>So füllst du es aus:</strong> Wenn du an die letzte Zeit denkst: Wie oft empfindest du Folgendes?</p><p>Gesamtpunktzahl: 3–9. Ein in der Forschung häufig verwendeter Grenzwert: 6 oder mehr bedeutet häufige Einsamkeit.</p>",
+ "sections.0.title": "Wie oft <em>fühlst du …</em>",
+ "sections.0.items.0.t": "… dass dir Gesellschaft fehlt?",
+ "sections.0.items.1.t": "… dass du ausgeschlossen bist?",
+ "sections.0.items.2.t": "… dass du von anderen isoliert bist?"
+}

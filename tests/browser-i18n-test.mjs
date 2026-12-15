@@ -1,0 +1,41 @@
+// Nyelvváltás a böngészőben: az angol és német kérdőívszöveg megjelenik, a pontozás nem változik, hiányzó fordításnál magyar marad.
+import {chromium} from 'playwright'
+import assert from 'node:assert/strict'
+import http from 'node:http'
+import {readFile} from 'node:fs/promises'
+import {fileURLToPath} from 'node:url'
+const root=fileURLToPath(new URL('..',import.meta.url))
+const mime={mjs:'text/javascript',js:'text/javascript',css:'text/css',html:'text/html',png:'image/png',svg:'image/svg+xml',ttf:'font/ttf',webmanifest:'application/manifest+json',json:'application/json'}
+const server=http.createServer(async(req,res)=>{
+ const path=new URL(req.url,'http://localhost').pathname
+ const ok=/^\/(?:(?:content|src\/(?:core|features|ui|generated))\/)?[a-z0-9.-]*$/.test(path)||/^\/content\/i18n\/(hu|en|de)\/tests\/[a-z0-9]+\.json$/.test(path)
+ if(!ok||path.includes('..'))return res.writeHead(404).end()
+ const file=path==='/'?'index.html':path.slice(1)
+ try{const b=await readFile(root+file);res.writeHead(200,{'Content-Type':mime[file.split('.').at(-1)]||'application/octet-stream'});res.end(b)}catch{res.writeHead(404).end()}
+})
+await new Promise(r=>server.listen(0,'127.0.0.1',r))
+const url='http://127.0.0.1:'+server.address().port+'/'
+const browser=await chromium.launch()
+try{
+ const exp={en:/How long does it take|fall asleep/i,de:/einschlafen|Wie lange/i}
+ for(const l of ['en','de','hu']){
+  const ctx=await browser.newContext();const page=await ctx.newPage()
+  const errors=[];page.on('pageerror',e=>errors.push(String(e)))
+  await page.addInitScript(l=>localStorage.setItem('psyche-lang',l),l)
+  await page.goto(url+'#test/sci');await page.waitForSelector('main',{timeout:10000})
+  await page.waitForFunction(()=>document.querySelector('main').innerText.length>200,null,{timeout:10000})
+  const text=await page.innerText('main')
+  assert.equal(await page.evaluate(()=>document.documentElement.lang),l)
+  if(l==='hu')assert.ok(/Mennyi idő alatt alszol el/.test(text),'hu')
+  else{assert.ok(exp[l].test(text),l+' fordítás nem látszik: '+text.slice(0,200));assert.ok(!/Mennyi idő alatt alszol el/.test(text),l+' magyar maradt')}
+  assert.deepEqual(errors,[],l)
+  await ctx.close()
+ }
+ // nyelvválasztó a beállításokban
+ const ctx=await browser.newContext();const page=await ctx.newPage()
+ await page.goto(url+'#settings');await page.waitForSelector('[data-lang="de"]')
+ await page.click('[data-lang="de"]');await page.waitForFunction(()=>document.documentElement.lang==='de')
+ assert.equal(await page.evaluate(()=>localStorage.getItem('psyche-lang')),'de')
+ await ctx.close()
+ console.log('OK: böngészős nyelvváltás – hu, en, de')
+}finally{await browser.close();server.close()}

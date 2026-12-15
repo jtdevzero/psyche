@@ -1,13 +1,15 @@
 // Többnyelvűség: a magyar a forrásnyelv, az en és de fordítások átfedésként (overlay) érkeznek.
 // Hiányzó fordításnál a magyar szöveg jelenik meg, és a felület jelzi, hogy nincs lefordítva.
 export const LANGS=['hu','en','de']
+// a kód által logikai kulcsként használt mezők: soha nem fordíthatók
+const CODE=new Set(['tag','optional','domain','status'])
 const SKIP=new Set(['id','key','c1','c2','v','n','s','r','sec','items'])
 // A kérdőív-objektum lefordítható szöveges levelei: kulcs = pont-elválasztott útvonal.
 export function textLeaves(o,p='',out={}){
   if(typeof o==='string'){if(/\p{L}/u.test(o)&&!/^(valid|screen|research)$/.test(o))out[p]=o;return out}
   if(Array.isArray(o)){o.forEach((x,i)=>textLeaves(x,p+'.'+i,out));return out}
   if(o&&typeof o==='object')for(const [k,v] of Object.entries(o)){
-    if(typeof v==='function'||(!p&&SKIP.has(k))||(p&&k==='sec')||k==='c1'||k==='c2'||k==='id'||k==='key'||k==='v'||k==='s'||k==='r'||k==='n')continue
+    if(typeof v==='function'||(!p&&SKIP.has(k))||(p&&k==='sec')||k==='c1'||k==='c2'||k==='id'||k==='key'||k==='v'||k==='s'||k==='r'||k==='n'||CODE.has(k))continue
     textLeaves(v,p?p+'.'+k:k,out)}
   return out
 }

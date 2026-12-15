@@ -1,0 +1,20 @@
+{
+ "name": "PEDT",
+ "tab": "Timing",
+ "tabSub": "PEDT · 5 Items",
+ "scale.0.l": "überhaupt nicht",
+ "scale.1.l": "leicht",
+ "scale.2.l": "mäßig",
+ "scale.3.l": "sehr",
+ "scale.4.l": "äußerst",
+ "header.statusText": "Auf Grundlage eines validierten Instruments · die lokale Übersetzung ist nicht validiert und noch nicht Item für Item geprüft",
+ "header.eyebrow": "Premature Ejaculation Diagnostic Tool · Symonds et al. (2007)",
+ "header.title": "<em>Timing</em> der Ejakulation",
+ "header.lead": "Der PEDT ist ein schnelles Screening-Instrument mit 5 Items für vorzeitigen Samenerguss. Die Frage ist nicht „wie viele Minuten“, sondern <em>Kontrolle</em>, <em>Frustration</em>, <em>Reizschwelle</em> und <em>Belastung</em>. Eine kurze Zeit allein ist kein Problem, wenn Kontrolle da ist; und auch eine lange Zeit kann ein Problem sein, wenn die Kontrolle fehlt.",
+ "header.intro": "<p><strong>So füllst du aus:</strong> Denk an deine sexuellen Erfahrungen der letzten Monate. Im Mittelpunkt steht Sex mit einer Partnerin oder einem Partner, nicht Selbstbefriedigung.</p>",
+ "sections.0.items.0.t": "Fällt es dir schwer, die Ejakulation hinauszuzögern?",
+ "sections.0.items.1.t": "Ejakulierst du früher, als du möchtest?",
+ "sections.0.items.2.t": "Ejakulierst du bei sehr geringer Stimulation?",
+ "sections.0.items.3.t": "Fühlst du dich wegen des Zeitpunkts deiner Ejakulation frustriert?",
+ "sections.0.items.4.t": "Wie sehr sorgst du dich, deine Partnerin oder deinen Partner nicht sexuell zufriedenzustellen, weil du zu schnell ejakulierst?"
+}

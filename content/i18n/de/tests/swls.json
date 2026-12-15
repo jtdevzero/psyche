@@ -1,0 +1,23 @@
+{
+ "name": "Lebenszufriedenheit (SWLS)",
+ "tab": "Zufriedenheit",
+ "tabSub": "SWLS · 5 Items",
+ "scale.0.l": "stimme überhaupt nicht zu",
+ "scale.1.l": "stimme nicht zu",
+ "scale.2.l": "stimme eher nicht zu",
+ "scale.3.l": "neutral",
+ "scale.4.l": "stimme eher zu",
+ "scale.5.l": "stimme zu",
+ "scale.6.l": "stimme völlig zu",
+ "header.statusText": "Die originale Skala ist validiert · Diener u. a. (1985) · die lokale Übersetzung ist nicht validiert",
+ "header.eyebrow": "Satisfaction With Life Scale · Ed Diener",
+ "header.title": "Wie <em style=\"color:#10b981\">zufrieden</em> bist du mit deinem Leben",
+ "header.lead": "Die SWLS misst die kognitive Seite des subjektiven Wohlbefindens: Wenn du dein Leben als Ganzes betrachtest, wie gut findest du es nach deinem eigenen Maßstab? Nicht die heutige Stimmung, sondern das Gesamtbild.",
+ "header.intro": "<p><strong>So füllst du aus:</strong> Wie sehr stimmst du den folgenden Aussagen zu?</p><p>Gesamtpunktzahl: 5–35. Die Bereiche des Autors: 20 neutral, 21–25 leicht zufrieden, 26–30 zufrieden, über 31 äußerst zufrieden.</p>",
+ "sections.0.title": "5 Aussagen",
+ "sections.0.items.0.t": "In den meisten Bereichen entspricht mein Leben meinem Ideal.",
+ "sections.0.items.1.t": "Meine Lebensbedingungen sind ausgezeichnet.",
+ "sections.0.items.2.t": "Ich bin mit meinem Leben zufrieden.",
+ "sections.0.items.3.t": "Bisher habe ich die wichtigen Dinge bekommen, die ich mir vom Leben wünsche.",
+ "sections.0.items.4.t": "Wenn ich mein Leben noch einmal leben könnte, würde ich fast nichts ändern."
+}

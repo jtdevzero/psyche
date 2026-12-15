@@ -1,0 +1,20 @@
+{
+ "name": "PEDT",
+ "tab": "Timing",
+ "tabSub": "PEDT · 5 items",
+ "scale.0.l": "not at all",
+ "scale.1.l": "slightly",
+ "scale.2.l": "moderately",
+ "scale.3.l": "very much",
+ "scale.4.l": "extremely",
+ "header.statusText": "Based on a validated instrument · this local translation is not validated and has not yet been checked item by item",
+ "header.eyebrow": "Premature Ejaculation Diagnostic Tool · Symonds et al. (2007)",
+ "header.title": "Ejaculation <em>timing</em>",
+ "header.lead": "The PEDT is a 5-item quick screening tool for premature ejaculation. The question is not \"how many minutes\" but <em>control</em>, <em>frustration</em>, <em>stimulation threshold</em> and <em>distress</em>. A short time alone is not a problem if there is control; and a long time can be a problem too if control is missing.",
+ "header.intro": "<p><strong>How to fill it in:</strong> Think of your sexual experiences of the past few months. The focus is sex with a partner, not masturbation.</p>",
+ "sections.0.items.0.t": "Is it difficult for you to delay ejaculation?",
+ "sections.0.items.1.t": "Do you ejaculate before you would like to?",
+ "sections.0.items.2.t": "Do you ejaculate with very little stimulation?",
+ "sections.0.items.3.t": "Do you feel frustrated because of the timing of your ejaculation?",
+ "sections.0.items.4.t": "How concerned are you that you do not satisfy your partner sexually because you ejaculate too quickly?"
+}
