@@ -36,13 +36,13 @@ A felület három kérdéssel nem tudja megmondani, mi a tréfás évődés és 
 
 ## Honnan alakulhat ki {d}
 
-A lenézés forrása nem olvasható le a válaszaidból. Négy lehetséges útvonalat vázolok, akár együtt is jelen lehetnek.
+Hogy honnan a lenéző hang, azt a válaszaid nem árulják el. Négy lehetséges irányt írok le, ezek keveredhetnek is.
 
 [modell] Az első a felhalmozott sérelem: sok el nem mondott csalódás végül gúnnyá keményedik. A második a megszokott hang: ha a családodban a gúny vagy a lekezelés a vitatkozás módja volt, természetesnek hat. A harmadik a védelem: aki nagyon sebezhetőnek érzi magát, a felsőbbrendűség érzésével próbálja megóvni az önbecsülését (erről az smi.grandiose és smi.punitive szólhat). A negyedik a kapcsolati távolság: a megbecsülés és csodálat (gott.fond) fogyásával a másik hibái lesznek feltűnőek.
 
-[kutatás] Gottman és Levenson (1992) 73 pár követéséből azt közölték, hogy a szabályozatlan párokban több volt a negatív érzelemkifejezés és a védekezés, kevesebb a pozitív; a megvetés külön szerepét ebből az absztraktból nem lehet kiolvasni.
+[kutatás] Gottman és Levenson (1992) 73 pár követéséből azt közölték, hogy a nehezen szabályozó párokban gyakoribb volt a negatív érzelemkifejezés és a védekezés, ritkább a pozitív; a megvetés önálló hatása az absztraktból nem derül ki.
 
-[magyarázat] Ezek csupán feltételezések; hogy nálad melyik áll fenn, abból nem derül ki.
+[magyarázat] Mindez találgatás: a tételek alapján nem dönthető el, nálad melyik működik.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -106,7 +106,7 @@ Felületi, helyi sávok következnek; kutatásban vagy klinikán nem használt h
 
 ## Esetek
 
-Balázs, Eszter és Viktor nem létező emberek, a te történeted ettől eltérhet.
+Balázs, Eszter és Viktor kitalált figurák; a saját helyzeted másképp is alakulhat.
 
 ### Balázs, 40 éves, értékesítő
 
@@ -151,11 +151,11 @@ Ha a kapcsolatban fenyegetés, megalázás vagy erőszak van, nem gyakorlat kell
 
 ## Gyakorlatok
 
-A megbecsülés erősítésére szolgáló kísérletek, nem arra, hogy elfojtsd a dühöt. Ha a megaláztatás, fenyegetés vagy erőszak a kapcsolat része, ezek nem pótolják a segítséget.
+Ezek a megbecsülés erősítésének apró próbái, a düh elnyomása nem a cél. Ha a kapcsolatban megaláztatás, fenyegetés vagy erőszak van, a gyakorlatok nem helyettesítik a külső segítséget.
 
 ### 1. Naplózd a lenéző gondolatot
 
-*Cél:* a belső kommentár észrevétele. *Idő:* egy hét.
+*Mire jó:* a belső megjegyzések észrevételére. *Mennyi idő:* egy hét.
 
 Jegyezd fel, mikor jelenik meg egy lenéző mondat a fejedben, és mi előzte meg.
 
@@ -175,7 +175,7 @@ Mondj ki egy konkrét, valós elismerést a párodnak (nem „jó vagy”, hanem
 
 Amikor szemet forgatnál, mondd ki, mit érzel: fáradt, bosszús, tehetetlen vagyok.
 
-*Vigyázz:* ha az érzés túl erős, kérj szünetet.
+*Vigyázz:* ha elönt az érzés, tarts szünetet.
 
 ### 4. Hiányzik-e a tisztelet?
 
@@ -187,10 +187,10 @@ Amikor szemet forgatnál, mondd ki, mit érzel: fáradt, bosszús, tehetetlen va
 
 ## Mikor érdemes segítséget kérni?
 
-Megaláztatás, fenyegetés, kontroll vagy bántalmazás mellett nem hangnemet kell csiszolni: az egy biztonsági helyzet, és nem rajtad múlik. Mondd el valakinek, akiben megbízol, fordulj szakemberhez, a 116-123-as Lelki Elsősegély is hívható, a 112 pedig azonnali veszélyben. Ha te vagy, aki bánt vagy fenyeget, szintén szakember kell, nem házi gyakorlat.
+Ha a kapcsolatban megalázás, fenyegetés, kontroll vagy bántalmazás zajlik, az nem stílusprobléma, hanem biztonsági kérdés, és nem a te hibád. Szólj egy megbízható embernek, keress szakembert; a 116-123 a Lelki Elsősegély Telefonszolgálat, közvetlen veszélyben pedig a 112. Ha te vagy az, aki bánt vagy fenyeget, akkor is szakmai segítség kell, otthoni gyakorlás nem elég.
 
 ## Szakirodalom és korlátok {d}
 
 [kutatás] Forrásai: Sommer és mtsai 2019 (megvetés, düh, partnerbántalmazás), Hashemi és mtsai 2025 (a négy lovas hálózata), Gottman és Levenson 1992, Carrère és Gottman 1999, Driver és Gottman 2004. Az utolsó három absztraktja a megvetésről külön nem szól, csak általában a negatív és pozitív érzelmi mintákról.
 
-Páros vizsgálatok ezek, laborban vagy kérdőívvel; összefüggést mutatnak, egyéni előrejelzést nem, és a megvetés–bántalmazás kapcsolat sem ok-okozati bizonyíték. A kérdőív helyi, rövid, validálatlan; lektor nem látta; nem diagnózis.
+A felsorolt munkák párokat vizsgáltak laborban vagy kérdőívvel. Összefüggést jeleznek, egy konkrét emberre nem jósolnak, és a megvetés–bántalmazás kapcsolatból sem következik ok-okozat. Az itteni kérdőív rövid, helyben készült, nem validált, szakmai lektor még nem látta, és nem diagnosztikai eszköz.

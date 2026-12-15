@@ -14,39 +14,39 @@ updated: 2026-12-15
 
 [példa] Január másodikán már kész a heti edzésterved, és ugyanúgy betartod, mint a határidőt, amelyet egy ügyfél szabott. Senki sem ellenőrzi, mégis zavar, ha kihagysz egy alkalmat. Közben néha azt veszed észre, hogy egy értelmetlen szabály is nehezen enged el, és másokon bosszankodsz, akik könnyebben vesznek.
 
-[modell] Gretchen Rubin modellje szerint az ember másképp válaszol arra, amit más vár tőle (határidő, kérés), és másképp arra, amit magának ígér. A Megfelelő mindkettőt könnyedén teljesíti. Ez önmegfigyelési keret: nem személyiségtípus, nem diagnózis. A repóban a pontszám azt számolja, a tizenkét helyzetből hányszor választottál ilyen reakciót. Nem előrejelzés arról, hogyan fogsz viselkedni; azt mutatja, hogyan szoktad megélni az elvárást, akár valaki más szabja, akár te magad.
+[modell] Gretchen Rubin modellje szerint az ember másképp válaszol arra, amit más vár tőle (határidő, kérés), és másképp arra, amit magának ígér. A Megfelelő mindkettőt könnyedén teljesíti. Ez önmegfigyelési keret, személyiségtípusnak és diagnózisnak nem szánjuk. Itt a pontszám egyszerűen megszámolja, hogy a tizenkét helyzet közül hányban választottál ilyen reakciót. Viselkedést nem jósol; azt jelzi, hogyan élsz meg egy elvárást, akár más állítja eléd, akár te magad.
 
 [kérdés] Melyik szabályt vagy ígéretet tartod meg akkor is, ha már nem látod az értelmét?
 
 ## Mit mér a skála, és mit nem {d}
 
-A kérdőív tizenkét hétköznapi helyzetet ír le: újévi fogadalom, határidő, magadnak kitűzött cél, egy „így szokás” mondat, egy új szoftver bevezetése, teendőlista, életmódváltási javaslat. Mindegyiknél négy választ látsz, és azt jelölöd, amelyik leginkább rád jellemző. A négy válasz a négy tendenciának felel meg, a helyzetek közt forog a sorrendjük. A Megfelelő pontszám azt mutatja, hányszor választottad a Megfelelőhöz tartozó mondatot (0 és 12 között).
+A kérdőív tizenkét hétköznapi helyzetet ír le: újévi fogadalom, határidő, magadnak kitűzött cél, egy „így szokás” mondat, egy új szoftver bevezetése, teendőlista, életmódváltási javaslat. Mindegyiknél négy választ látsz, és azt jelölöd, amelyik leginkább rád jellemző. A négy válasz a négy tendenciának felel meg, a helyzetek közt forog a sorrendjük. A Megfelelő pontszám a Megfelelőhöz tartozó mondat kiválasztásainak száma, 0 és 12 között.
 
-Ez helyi, házi kérdőív, nem Rubin saját kvíze. Hazai validációt nem találtam, a modellről sem ismerek pszichometriai vizsgálatot. Ellenőrizhető említésként csak Kirk és munkatársainak 2017-es, Rubin társszerzőségével írt cikkét ismerem; az kutatásra hív, nem mért eredményt közöl.
+A kérdőív házi készítésű, nem Rubin saját kvíze. Magyar validációt nem találtam, és a modellről sem tudok pszichometriai vizsgálatról. Egyetlen ellenőrizhető hivatkozásom Kirk és munkatársai 2017-es, Rubin társszerzőségével született cikke, amely kutatásra szólít fel, mért eredményt nem közöl.
 
-Az eredmény kényszerválasztás, tehát a négy tendencia pontszáma összefügg: ha az egyik magas, a többi szükségszerűen kisebb. Nem derül ki belőle, hogy valóban fegyelmezett vagy-e, hogy a mások elvárása vagy a saját mércéd húz-e jobban, és hogy melyik területen. A sávhatárok helyi megegyezések.
+Kényszerválasztásról van szó, ezért a négy tendencia pontszáma összefügg: ahol az egyik magas, ott a többi alacsonyabb. Abból sem látszik, hogy valóban fegyelmezett vagy-e, hogy a mások elvárása vagy a saját mércéd húz-e jobban, és hogy melyik területen. A sávhatárokat helyben állapítottuk meg.
 
 ## Hogyan működik {d}
 
-[modell] A modell szerint a Megfelelő nem választja szét a külső és a belső elvárást: ha valamit megígér, az kötelezővé válik, akár magának, akár másnak ígérte. A szabály és a terv nála motor, ezért a világos, leírt rend segít, a bizonytalan keret viszont feszélyez.
+[modell] Rubin leírásában a Megfelelő nem választja szét a külső és a belső elvárást: ha valamit megígér, az kötelezővé válik, akár magának, akár másnak ígérte. A szabály és a terv nála motor, ezért a világos, leírt rend segít, a bizonytalan keret viszont feszélyez.
 
 [modell] A kényszerválasztásos felépítés miatt a Megfelelő pontszám nem azt méri, mennyire vagy ügyes vagy sikeres, hanem hogy a helyzetek többségében a kötelességet és a saját ígéretet egyformán súlyosnak éled meg. Ez egy reakcióstílus. Egy adott napon a kimerültséged, a hangulatod vagy a szerep is módosíthatja.
 
-[kutatás] Kirk és munkatársai 2017-ben azt írták, hogy a modell a kezelési tervhez való ragaszkodást az elvárásokra adott válasz felől közelíti, és ebből egyénre szabott támogatás is következhetne. Kutatást sürgetnek; a hatásosságot nem igazolták.
+[kutatás] Kirk és munkatársai 2017-ben úgy fogalmaztak, hogy a modell a kezelési tervhez való ragaszkodást az elvárásokra adott válaszok felől közelíti meg, és ebből személyre szabott támogatás is kidolgozható volna. További kutatást sürgetnek; hatásosságot nem igazoltak.
 
 [magyarázat] Hétköznapi szinten ez azt jelenti: aki Megfelelő módon reagál, annak egy leírt terv gyakran többet segít, mint a külső nyomás, de a terv rugalmatlansága árat követelhet.
 
 ## Honnan alakulhat ki {d}
 
-Egy pontszám nem tárja fel az okot. Az alábbi lehetőségek keveredhetnek, de az is előfordul, hogy egyik sem a tiéd. A modell eredetéről nincs ellenőrzött vizsgálat, ezért ezek [modell] és [magyarázat] rétegbe tartoznak.
+A pontszámból az ok nem olvasható ki. Az alábbi lehetőségek kombinálódhatnak, és az is lehet, hogy egyik sem a tiéd. Mivel a modell eredetéről nincs ellenőrzött vizsgálat, ezek [modell] és [magyarázat] szintűek.
 
-[modell] Az egyik útvonal a kiszámítható környezet: ha gyerekként azt tapasztaltad, hogy a szabály és a megbízhatóság biztonságot adott, a betartás természetes kapaszkodóvá válhatott. A másik a jutalmazott teljesítmény: ha a jó munkát elismerték, az ígéret betartása önbecsülést adott. A harmadik a bizonytalanság elleni védelem: ahol sok volt a kiszámíthatatlan, ott a magad által megszabott rend irányítást teremthetett.
+[modell] Az első a kiszámítható környezet: ha kisgyerekként azt láttad, hogy a szabály és a megbízhatóság védelmet nyújt, a betartás természetes kapaszkodóvá válhatott. A másik a jutalmazott teljesítmény: ha a jó munkát elismerték, az ígéret betartása önbecsülést adott. A harmadik a bizonytalanság elleni védelem: ahol sok volt a kiszámíthatatlan, ott a magad által megszabott rend irányítást teremthetett.
 
 [modell] A negyedik: erősen fegyelmezett szülő vagy tanár mintája, amelyet átvettél. Mindez csak feltevés.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A Megfelelő mögött sokszor a megbízhatóság, a kontroll és az elismerés szükséglete áll: tudni, hogy a dolgok rendben vannak, és hogy te rendben vagy. Ha ezek kielégítetlenek maradtak, a szabály nem egyszerű eszköz, hanem védelem.
+A Megfelelő hátterében gyakran a megbízhatóság, az uralás és az elismerés igénye húzódik: hogy tudd, a dolgok rendben vannak, és te is rendben vagy. Ha ezek kielégítetlenek maradtak, a szabály nem egyszerű eszköz, hanem védelem.
 
 A feszültség két helyen lép fel: „be kell tartanom”, miközben elfáradtál; és ott, ahol a kiállás a szabály mellett szembekerül azzal, hogy a szabály néha értelmetlen.
 
@@ -69,13 +69,13 @@ Ebben van valami igaz; ott fordul át, ahol a szabály a következmények mérle
 
 ## Aktiváló helyzetek és fenntartó körök
 
-[modell] A Megfelelő minta erősödik, ha világos a feladat és az elvárás: projekt, határidő, vizsga, gyógyszeres terv, költségvetés. Erősödik akkor is, ha valaki bizonytalanságot él át, és a rend nyugtat.
+[modell] A Megfelelő minta erősödik, ha világos a feladat és az elvárás: projekt, határidő, vizsga, gyógyszeres terv, költségvetés. Akkor is felerősödik, ha bizonytalanság nehezedik rád, és a rend megnyugtat.
 
-A fenntartó kör egyik formája: a fegyelem eredményt ad, az eredmény megerősíti a fegyelmet, ezért pihenni egyre nehezebb. A másik forma: aki mindig megtartja, amit ígér, másoktól is ezt várja, és a csalódottság tartós haraggá válhat.
+Az egyik körforgás: a fegyelem eredményt ad, az eredmény megerősíti a fegyelmet, ezért pihenni egyre nehezebb. A másik forma: aki mindig megtartja, amit ígér, másoktól is ezt várja, és a csalódottság tartós haraggá válhat.
 
 ## Életterületek
 
-**Párkapcsolat.** A megbízhatóság erény, de súrlódást kelt, ha a másik lazábban kezeli a megegyezéseket. Nem az számít, ki a becsületesebb, hanem hogy mi fér el a kettőtök tempójában. Ha a „rend” nevében kontrollt, fenyegetést vagy erőszakot tapasztalsz, az nem típuskülönbség: kérj segítséget.
+**Párkapcsolat.** A megbízhatóság erény, de súrlódást kelt, ha a másik lazábban kezeli a megegyezéseket. Nem az számít, ki a becsületesebb, hanem hogy mi fér el a kettőtök tempójában. Ha a „rend” nevében kontrollt, fenyegetést vagy erőszakot tapasztalsz, az már nem típuskülönbség: kérj segítséget.
 
 **Család.** Szülőként a következetesség segít, de a gyerek rugalmatlansága, kíváncsisága zavarhat. Idős szülőnél a „mindig így csináltuk” erős.
 
@@ -87,27 +87,27 @@ A fenntartó kör egyik formája: a fegyelem eredményt ad, az eredmény megerő
 
 *Erősségek.* A Megfelelő mód gyakran megbízhatóságot, kiszámíthatóságot és kitartást jelent. A beosztás, a terv és a vállalás nála valóban működik.
 
-*Vakfoltok.* A merevség, az önbüntetés, a türelmetlenség és az, hogy a saját pihenés és öröm eltolódik. A kényszerválasztásos kérdőív pedig eleve nem mutatja, mennyire árt neked ez az ár.
+*Vakfoltok.* A merevség, az önbüntetés, a türelmetlenség, és hogy a saját pihenésed és örömöd háttérbe kerül. A kényszerválasztásos kérdőív pedig eleve nem mutatja, mennyire árt neked ez az ár.
 
-[kutatás] Kirk és munkatársai (2017) a modellt a betartás megértéséhez ajánlják, de eredményt nem közölnek arról, hogy a tendenciához igazított tanácsadás használ-e. A vakfoltok leírása ezért [modell] szintű.
+[kutatás] Kirk és munkatársai (2017) a betartás megértéséhez javasolják a modellt, azt viszont nem közlik, hogy a tendenciához igazított tanácsadás használ-e. A vakfoltok leírása ezért [modell] szintű.
 
 ## Megkülönböztetés
 
 **Megfelelő és lelkiismeretesség.** A lelkiismeretesség kutatott Big Five-vonás, a Megfelelő Rubin modelljének kategóriája; a kettő kapcsolatát ellenőrzött forrásban nem találtam.
 
-**Megfelelő és perfekcionizmus.** A perfekcionizmus a tökéletességre törekvés és a hibától való félelem. A Megfelelő a vállalások teljesítésére irányul. Átfedés lehet, de nem azonos.
+**Megfelelő és perfekcionizmus.** A perfekcionizmus a tökéletességre törekvés és a hibától való félelem. A Megfelelő a vállalások teljesítésére irányul. Fedhetik egymást, de nem ugyanazok.
 
-**Megfelelő és Kérdező.** A Kérdező csak azt teljesíti, amit értelmesnek tart, a Megfelelő pedig a szabályt akkor is, ha nem magyarázzák meg.
+**Megfelelő és Kérdező.** A Kérdező azt teljesíti, aminek értelmét látja; a Megfelelő a szabályt magyarázat nélkül is betartja.
 
 **Reakcióstílus és tett.** Egy magas szám még nem garancia a fegyelmezett napokra, egy alacsony pedig nem jelenti, hogy sosem tartod a szavad.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Ez a Megfelelő-válaszok összege a tizenkét helyzetben. Három helyi sáv: 0–2, 3–5, 6–12. Kényszerválasztásról lévén szó, a másik három tendenciával együtt kapsz teljes képet.
+A pontszám a Megfelelő-válaszok összege a tizenkét helyzetből. A három sáv helyi beosztás: 0–2, 3–5 és 6–12. A választás kényszerített jellege miatt a teljes képhez a másik három tendencia is kell.
 
-**Alacsony (0–2).** Ritkán jellemez. Valószínűleg a kérdezés, a másoknak tartozás vagy a szabadság vezet inkább. Figyeld, melyik terv hal el, ha senki sem ellenőrzi.
+**Alacsony (0–2).** Ritkán válaszolsz így. Valószínűleg a kérdezés, a másoknak tartozás vagy a szabadság vezet inkább. Figyeld, melyik terv hal el, ha senki sem ellenőrzi.
 
-**Közepes (3–5).** A minta egyes területeken megjelenik, másokon nem; gyakran az dönt, kinek tartozol az ígérettel: másnak vagy magadnak.
+**Közepes (3–5).** A minta egy-egy területen megjelenik, máshol nem; sokszor az a döntő, hogy kinek ígérted: másnak vagy magadnak.
 
 **Magas (6–12).** Ez a reakció a legtöbb helyzetben jellemez. Erő, de ellenőrizd, jut-e pihenés, és hol szorít a szabály.
 
@@ -127,7 +127,7 @@ A párja halkan megkérdezi:
 
 > „Mi történik, ha vasárnap nem nyitod meg a levelezőt?”
 > „Nyugtalan leszek.”
-> „És mi lenne a legrosszabb?”
+> „És mi lenne ebből a legrosszabb?”
 > „Hogy hétfőn valami váratlan van, és nincs kész.”
 
 Kata egy vasárnapot kipróbál úgy, hogy a levelezőt zárva hagyja, és hétfőn feljegyzi, mi történt.
@@ -151,7 +151,7 @@ Egy fiatal kolléga kérdez:
 
 Béla leírja három ponton, miért nem működik az útvonal, és továbbítja.
 
-Mit mutat ez? A szabály betartása és a szabály javítása nem zárják ki egymást.
+Mit mutat ez? Betartani egy szabályt és javítani rajta egyszerre lehet.
 
 [kérdés] Melyik előírást tartod be, pedig tudod, hogy javítani kellene?
 
@@ -174,23 +174,23 @@ Mi derül ki? A rugalmas terv is terv.
 
 [kérdés] Mi az a minimum, amellyel a terv akkor is él, ha elfáradsz?
 
-**Összegzés.** Kata megállt, Béla jelzett, Ágnes minimumot határozott meg. A rendet egyikük sem dobta el, csak a merev formáját.
+**Összegzés.** Kata megállt, Béla jelzett, Ágnes minimumot húzott. A rendet egyikük sem dobta el, csupán a merev formáját.
 
 ## Kommunikációs példák
 
-Kipróbálható mondatok, saját hangodra szabva.
+Mondatok kipróbálásra, a magad hangjára igazítva.
 
-- Új előírásnál: eddig ezt mondtad: „Így van előírva.” Mondhatnád inkább: „Betartom, de szeretném érteni, mi az oka.”
+- Új előírásnál: a „Így van előírva.” helyett ezt is mondhatod: „Betartom, de szeretném érteni, mi az oka.”
 - Késésnél: ha eddig így szóltál: „Már megint nem tartod magad.” Mondhatnád inkább: „Nekem fontos a határidő. Mit tudsz vállalni?”
 - Közeli embernek: „Szeretem, ha a dolgok kész vannak, de nem kell, hogy te is úgy gondold. Mondd el, hol szorít.”
 
 ## Gyakorlatok
 
-Négy próba. Ha tartós szorongás vagy önváddal teli gondolatok jönnek, hagyd abba, és beszélj valakivel.
+Négy próbálkozás. Ha tartós szorongás vagy önvádló gondolatok erősödnek fel, szakítsd meg, és szólj valakinek.
 
 ### 1. Szabályleltár
 
-*Célja:* látni, melyik szabály szolgál téged. *Mennyi ideig:* egy hét, napi két perc.
+*Célja:* látni, melyik szabály szolgál téged. *Mennyi ideig:* egy hét, naponta pár perc.
 
 Naponta írj fel egy szabályt vagy ígéretet, amelyet betartottál, és hogy mit adott. Hét végén jelöld, melyiket tartanád meg újra.
 
@@ -222,10 +222,10 @@ Válassz egy szabályt, és írd le: mit véd, kit véd, mit veszíthetek vele. 
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a szabályok betartása miatt tartósan szorongsz; ha a hibázástól tartva nem tudsz aludni vagy pihenni; ha a türelmetlenség rontja a kapcsolataidat; vagy ha kényszeres rituálék töltik ki a napot, keress fel háziorvost, pszichológust vagy pszichoterapeutát. Válságban a 116-123 hívható, közvetlen veszélynél a 112.
+Ha a szabályok betartása miatt tartósan szorongsz; ha a hibázástól tartva nem tudsz aludni vagy pihenni; ha a türelmetlenség rontja a kapcsolataidat; vagy ha kényszeres rituálék töltik ki a napot, keress fel háziorvost, pszichológust vagy pszichoterapeutát. Ha válságba kerülsz, hívhatod a 116-123-as Lelki Elsősegélyt; közvetlen veszélyben a 112-t.
 
 ## Szakirodalom és korlátok {d}
 
 [kutatás] Egyetlen ellenőrzött szakmai hivatkozásom van: Kirk és mtsai 2017-es, Rubin modelljét a kezeléshez való ragaszkodás oldaláról tárgyaló közleménye. Ez javaslat és kutatási felhívás, nem eredmény. Rubin könyve a modell forrása, de az nem lektorált kutatás.
 
-Ehhez tartozik: a kérdőívet mi írtuk, tizenkét helyzettel és kényszerválasztással, ezért a magyar nyelvű hitelesítése hiányzik, a sávokat házilag húztuk, és szakember nem nézte át. A leírás egy módot mutat arra, hogyan válaszolsz az elvárásokra; nem sorsot, nem betegséget.
+A kérdőívet mi állítottuk össze tizenkét helyzettel és kényszerválasztással, így magyar hitelesítése nincs, a sávokat házilag húztuk, és szakmai átnézés nem történt. A leírás egy módot mutat arra, hogyan válaszolsz az elvárásokra; nem sorsot, nem betegséget.

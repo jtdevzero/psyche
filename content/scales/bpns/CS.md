@@ -16,7 +16,7 @@ updated: 2026-12-15
 
 [modell] Az önmeghatározás-elméletben a kompetencia az az igény, hogy hatékonynak érezd magad abban, amit csinálsz, és hogy a dolgok a te erőfeszítésedre alakuljanak. A kompetencia-kielégülés alskála négy állításon keresztül azt kérdezi, mennyire éled ezt át mostanában. Nem a tényleges tudásodat méri, hanem az érzést, hogy képes vagy.
 
-Ez a rész azt vizsgálja, hogy a mindennapokban mennyire tapasztalod: a tetteidnek van súlya, és a nehezebb dolgokkal is meg tudsz birkózni. Magas érték nem azt jelenti, hogy mindent tudsz, hanem azt, hogy a tanulás és a hibázás nem fenyeget.
+Ez a rész azt vizsgálja, hogy a mindennapokban mennyire tapasztalod: a tetteidnek van súlya, és a nehezebb dolgokkal is meg tudsz birkózni. A magas szám nem mindentudást jelez, inkább azt, hogy a tanulás és a tévedés nem érződik fenyegetőnek.
 
 [kérdés] Melyik utóbbi helyzetben éreztél olyan elégedettséget, amelyhez senki tapsa nem kellett?
 
@@ -144,7 +144,7 @@ Mit érdemes megfigyelni? Az erőforrások új terepet találhatnak.
 
 [kérdés] Hol tudnád ma használni azt, amit jól tudsz?
 
-**Mit mutat a három történet együtt?** Erikánál a kompetencia gyakorlásból és bizalomból épült, Máténál az eredményhez kötött, Gyulánál pedig újra használható lett, amikor kapott rá terepet.
+**A három történet közös tanulsága.** Erikánál a kompetencia gyakorlásból és bizalomból épült, Máténál az eredményhez kötött, Gyulánál pedig újra használható lett, amikor kapott rá terepet.
 
 ## Kommunikációs példák
 
@@ -154,7 +154,7 @@ Mit érdemes megfigyelni? Az erőforrások új terepet találhatnak.
 
 ## Gyakorlatok
 
-Négy apró kísérlet. Ha bármelyik szégyent vagy túl erős feszültséget hoz felszínre, tedd félre, és beszélj róla egy megbízható emberrel.
+Négy kis próba. Ha valamelyik szégyent vagy erős feszültséget kelt benned, hagyd félre, és beszélj róla valakivel, akiben megbízol.
 
 ### 1. Nyom a hátad mögött
 
@@ -176,16 +176,16 @@ Mondj másnak olyan visszajelzést, amely az erőfeszítésről szól.
 
 ### 4. Segítségkérés
 
-*Cél:* a segítségkérés gyakorlása. *Idő:* két hét.
+*Mire jó:* a segítségkérés begyakorlására. *Mennyi:* két hét.
 
 Kérj apró támogatást egy kollégádtól vagy ismerősödtől, és jegyezd fel, mit éreztél közben.
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a tehetetlenség érzése már hosszú ideje megmarad, elakadt a munkád vagy a tanulásod, esetleg alvászavar, lehangoltság vagy reménytelenség is jelen van, kérj időpontot háziorvoshoz vagy pszichológushoz. Ha úgy érzed, bajba kerülhetsz, a 112 hívható azonnal; ha lelki támaszra volna szükséged, a Lelki Elsősegély vonala a 116-123.
+Ha a tehetetlenség érzése régóta tart, megakadt a munkád vagy a tanulásod, vagy mellé alvásprobléma, lehangoltság, reménytelenség társul, jelentkezz háziorvosnál vagy pszichológusnál. Ha úgy érzed, azonnali veszélyben vagy, a 112 hívható; ha csak beszélnél valakivel, a 116-123-as Lelki Elsősegély-vonal fogad.
 
 ## Szakirodalom és korlátok {d}
 
 [kutatás] Az itt hivatkozott vizsgálatok a BPNSFS más nyelvű változatait (Liga 2020; Cordeiro 2016; Holden 2025) és a be nem teljesülés fogalmát (Huyghebaert-Zouaghi 2024) vizsgálták. Mind csoportszintű, kérdőíves adat.
 
-Szűk kereteket is érdemes rögzíteni: ez négy tételből álló, saját fordítású alskála, magyar normák és validációs adat nélkül, a szöveget szakember nem olvasta át, és az eredmény nem diagnózis.
+A keretek szűkek: négy tétel, saját fordítás, magyar norma vagy validálás nélkül. A szöveget szakember még nem nézte át, és az eredmény nem minősít betegségként.

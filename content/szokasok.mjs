@@ -19,7 +19,7 @@ const zone=t=>t>=20?{l:'Lehetséges alkoholfüggőség',c:'#e11d48',z:4}:t>=16?{
 makeTest({
   id:'audit',key:'audit-responses-v1',name:'Alkoholfogyasztás (AUDIT)',c1:'#d4a017',c2:'#e11d48',
   tab:'Alkohol',tabSub:'AUDIT · 10 item',scale:[],
-  header:{status:'valid',statusText:'Validált szűrő · WHO, Babor és mtsai (2001)',
+  header:{status:'valid',statusText:'Az eredeti szűrő validált · WHO, Babor és mtsai (2001) · a helyi fordítás nem validált',
     eyebrow:'Alcohol Use Disorders Identification Test · World Health Organization',
     title:'Milyen az <em style="color:#d4a017">alkoholhoz</em> való viszonyod',
     lead:'Az AUDIT a WHO tíz kérdéses szűrője: a fogyasztás mennyisége és gyakorisága, a kontroll elvesztésének jelei, és az alkohol okozta következmények. Nem azt mondja meg, „alkoholista”-e valaki, hanem hogy a jelenlegi mintád milyen kockázati zónába esik.',
@@ -51,7 +51,7 @@ const band=t=>t>=33?{l:'Problémás telefonhasználat',c:'#e11d48'}:t>=31?{l:'Ha
 makeTest({
   id:'sas',key:'sassv-responses-v1',name:'Telefonhasználat (SAS-SV)',c1:'#2563eb',c2:'#7c3aed',
   tab:'Telefon',tabSub:'SAS-SV · 10 item',scale:SAS_SCALE,
-  header:{status:'valid',statusText:'Validált skála · Kwon és mtsai (2013)',
+  header:{status:'valid',statusText:'Az eredeti skála validált · Kwon és mtsai (2013) · a helyi fordítás nem validált',
     eyebrow:'Smartphone Addiction Scale – Short Version · Min Kwon és mtsai',
     title:'Te irányítod a <em style="color:#60a5fa">telefonod</em>, vagy fordítva',
     lead:'A SAS-SV nem a képernyőidőt méri, hanem azt, hogy a telefonhasználat <strong>mennyire zavarja</strong> a munkát, a figyelmet, a testet és a kapcsolatokat, és mennyire nehéz nélküle lenni. Sok telefonhasználat még nem probléma; a kontroll elvesztése az.',
@@ -78,7 +78,7 @@ const band=m=>m>=3.67?{l:'Erős önkontroll',c:'#10b981'}:m>=2.67?{l:'Közepes �
 makeTest({
   id:'bscs',key:'bscs-responses-v1',name:'Önkontroll (BSCS)',c1:'#10b981',c2:'#2563eb',
   tab:'Önkontroll',tabSub:'BSCS · 13 item',scale:BSCS_SCALE,
-  header:{status:'valid',statusText:'Validált skála · Tangney, Baumeister & Boone (2004)',
+  header:{status:'valid',statusText:'Az eredeti skála validált · Tangney, Baumeister & Boone (2004) · a helyi fordítás nem validált',
     eyebrow:'Brief Self-Control Scale · June P. Tangney, Roy F. Baumeister & Angie Luzio Boone',
     title:'Mennyire tudsz <em style="color:#10b981">ellenállni</em> a pillanatnak',
     lead:'Az önkontroll az a képesség, hogy a pillanatnyi késztetést felülírd egy fontosabb, hosszabb távú cél kedvéért. A kutatások szerint ez jobban előrejelzi a tanulmányi és munkahelyi eredményeket, a kapcsolatok minőségét és az egészségmagatartást, mint az intelligencia.',

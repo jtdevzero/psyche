@@ -38,7 +38,7 @@ A modellben a konzisztencia nem akaraterő, hanem az, hogy a cél mennyire marad
 
 ## Honnan alakulhat ki {d}
 
-Az eredetet a kérdőív nem tudja megmutatni, és több útvonal lehet egyszerre.
+Hogy honnan ered, azt a kérdőív nem mutatja, és több út is lehet párhuzamosan.
 
 [kutatás] Egy brit ikervizsgálat (4642 tizenhat éves; Rimfeld és mtsai, 2016) az érdeklődés konzisztenciájának 20%-os, az erőfeszítés kitartásának 37%-os örökölhetőségét találta, és a közös családi környezetre nem talált bizonyítékot.
 
@@ -46,7 +46,7 @@ Az eredetet a kérdőív nem tudja megmutatni, és több útvonal lehet egyszerr
 
 [modell] Lehetséges útvonal a temperamentum, amelyben az újdonság erősebben vonz. Egy másik az élethelyzet: ha gyerekként sok költözés, iskolaváltás vagy váltakozó elvárás kísérte az éveidet, a hosszú távú elköteleződés kevésbé lehetett gyakorolt minta. Egy harmadik a próbálgató korszak, amikor a váltás természetes, mert még keresed, mi illik hozzád.
 
-[kutatás] A személyiségvonások átlagos változását vizsgáló metaanalízis (Roberts és mtsai, 2006; 92 minta) szerint a lelkiismeretesség elsősorban húsz és negyven éves kor között nő, ezért az érdeklődés állandósága is változhat.
+[kutatás] Roberts és mtsai (2006) metaanalízise 92 mintán követte a személyiségvonások átlagos változását, és azt találta, hogy a lelkiismeretesség főleg húsz és negyven éves kor között emelkedik; így az érdeklődés állandósága is elmozdulhat.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -93,13 +93,13 @@ Fenntartó kör: a váltás megkönnyebbülést ad, a megkönnyebbülés megerő
 
 **Kitartás (grit.PE).** Az erőfeszítés kitartása azt kérdezi, mennyire dolgozol hosszan és fegyelmezetten. Valaki kitartóan dolgozhat sok különböző dolgon is.
 
-**Figyelemzavar.** A fókuszvesztés más eredetű is lehet. Ha gyerekkor óta fennáll, és sok területen akadályoz, ezt szakember tudja vizsgálni.
+**Figyelemzavar.** Az elkalandozás más okból is jöhet. Ha gyerekkorod óta megvan, és több életterületen is gátol, szakember vizsgálhatja meg.
 
 **Lehangoltság.** Ha az érdeklődés tartósan eltűnik mindentől, az más kérdés, mint a célok közötti váltogatás.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A három tartomány a felület saját beosztása az 1–5-ös átlagon, közölt norma nem áll mögötte.
+A három sáv az 1–5-ös átlagra az oldal által húzott beosztás; közzétett norma nem áll mögötte.
 
 **Alacsony (3 alatt).** Gyakran váltasz célt, az új ötlet könnyen elvonja a figyelmed. Ez lehet a keresés korszaka, de jelezheti a félbemaradó munkák terhét is.
 
@@ -109,7 +109,7 @@ A három tartomány a felület saját beosztása az 1–5-ös átlagon, közölt
 
 ## Esetek
 
-Gergő, Zsófi és Ilona kitalált alakok; a három történet csak lehetséges példa, a tiéd egészen más is lehet.
+Gergő, Zsófi és Ilona költött szereplők, történetük puszta példa. Nálad egészen más is lehet a helyzet.
 
 ### Gergő, 24 éves, egyetemista
 
@@ -143,7 +143,7 @@ Zsófi két félkész ötletet kimondottan lezár, és ez megkönnyebbülést ho
 
 ### Ilona, 59 éves, tanítónő
 
-Ilona harminc éve ugyanazt a munkát végzi, és a pontszáma magas. Nyugdíj előtt azt érzi, hogy talán bezáródott, és nem tudja, mi érdekelné.
+Ilona három évtizede ugyanazt a munkát végzi, a pontszáma magas. A nyugdíj előtt úgy érzi, talán bezárkózott, és már nem tudja, mi keltené fel az érdeklődését.
 
 [példa] Itt a magas konzisztencia az ellenkező csapdát mutatja: állandó érdeklődés mellett a másik felé nehéz a nyitás.
 
@@ -171,7 +171,7 @@ Apró próbák, nem kötelezők. Ha kimerítenek, rontanak a kedveden, vagy öns
 
 ### 1. A három hónapos próba
 
-*Cél:* a döntés elkülönítése a pillanatnyi kedvtől. *Idő:* három hónap.
+*Amiért csinálod:* a döntés elkülönítése a pillanatnyi kedvtől. *Időkeret:* három hónap.
 
 Mielőtt új célt kezdesz, vállalj egy meghatározott időt. Csak a határidő után dönts a folytatásról vagy a lezárásról.
 
@@ -179,7 +179,7 @@ Mielőtt új célt kezdesz, vállalj egy meghatározott időt. Csak a határidő
 
 ### 2. Lezárás-lista
 
-*Cél:* a félbemaradt dolgok kezelése. *Idő:* egy óra.
+*Amiért csinálod:* a félbemaradt dolgok kezelése. *Időkeret:* egy óra.
 
 Írd fel őket, és mindegyik mellé: folytatom, elengedem, vagy átalakítom. Az elengedésnek is nevet kell adni.
 
@@ -187,7 +187,7 @@ Mielőtt új célt kezdesz, vállalj egy meghatározott időt. Csak a határidő
 
 ### 3. Mi miatt untam meg?
 
-*Cél:* a váltás indokának felismerése. *Idő:* két hét.
+*Amiért csinálod:* a váltás indokának felismerése. *Időkeret:* két hét.
 
 Amikor kedvet veszítesz valamitől, írd le, mi történt: nehézség, unalom, kudarc vagy valami új vonzott.
 
@@ -195,7 +195,7 @@ Amikor kedvet veszítesz valamitől, írd le, mi történt: nehézség, unalom, 
 
 ### 4. Egy szintet még
 
-*Cél:* a mélyebb élmény megtapasztalása. *Idő:* egy hónap.
+*Amiért csinálod:* a mélyebb élmény megtapasztalása. *Időkeret:* egy hónap.
 
 Amikor unalmas rész jön, tűzz ki egy kicsi, elérhető szintet, és csak azt csináld meg.
 
@@ -205,6 +205,6 @@ Amikor unalmas rész jön, tűzz ki egy kicsi, elérhető szintet, és csak azt 
 
 [kutatás] A fejezet hat fő forrásra támaszkodik: a grit eredeti leírására (Duckworth és mtsai, 2007), a rövid skálára (Duckworth és Quinn, 2009), a metaanalízisre (Credé és mtsai, 2017), egy kínai munkavállalói szerkezeti vizsgálatra (Zhong és mtsai, 2018; alfa = 0,70), az ikervizsgálatra (Rimfeld és mtsai, 2016) és az örökölhetőség áttekintésére (Vukasović és mtsai, 2015). Credé és mtsai szerint az érdeklődés konzisztenciájának kritériumérvényessége gyengébb, mint az erőfeszítés kitartásáé.
 
-[magyarázat] Jachimowicz és mtsai (2018) szerint a Grit-S inkább a kitartást méri, a szenvedélyt kevésbé, ezért az érdeklődés-alskála sem azonos az elköteleződéssel.
+[magyarázat] Jachimowicz és mtsai (2018) szerint a Grit-S a kitartást jobban megragadja, mint a szenvedélyt, így az érdeklődés-alskála sem egyezik meg az elköteleződéssel.
 
 Összefoglalva a korlátokat: négy állításból nem lehet finom képet rajzolni, a magyar szöveg nincs ellenőrizve, a tartományok házi beosztások, a fejezetet pedig nem látta szakember. Diagnózist nem ad, és azt sem dönti el, hogy a váltogatás neked gond-e. Ha a figyelmed szétesése vagy a kedvetlenség már a mindennapjaidat zavarja, keresd a háziorvost vagy egy pszichológust. Ha nagyon rossz napod van, a 116-123-as lelki segélyvonal várja a hívásodat; azonnali veszélynél hívd a 112-t.

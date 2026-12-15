@@ -15,7 +15,7 @@ const band=t=>t>=26?{l:'Magas önértékelés',c:'#34d399'}:t>=15?{l:'Átlagos t
 makeTest({
   id:'rses',key:'rses-responses-v1',name:'Önértékelés (RSES)',c1:'#10b981',c2:'#2563eb',
   tab:'Önértékelés',tabSub:'RSES · 10 item',scale:AGREE4,
-  header:{status:'valid',statusText:'Validált skála · Rosenberg (1965)',
+  header:{status:'valid',statusText:'Az eredeti skála validált · Rosenberg (1965) · a helyi fordítás nem validált',
     eyebrow:'Rosenberg Self-Esteem Scale · Morris Rosenberg (1965)',
     title:'Mennyire tartod <em style="color:#10b981">értékesnek</em> magad',
     lead:'A világ leggyakrabban használt önértékelési skálája. Nem azt méri, miben vagy jó, hanem azt az alapérzést, hogy <strong>rendben vagy-e úgy, ahogy vagy</strong>: elfogadod-e magad, és egyenrangúnak érzed-e magad másokkal.',
@@ -42,7 +42,7 @@ const band=t=>t>=35?{l:'Magas énhatékonyság',c:'#34d399'}:t>=25?{l:'Átlagos 
 makeTest({
   id:'gse',key:'gse-responses-v1',name:'Énhatékonyság (GSE)',c1:'#2563eb',c2:'#d4a017',
   tab:'Énhatékonyság',tabSub:'GSE · 10 item',scale:TRUE4,
-  header:{status:'valid',statusText:'Validált skála · Schwarzer & Jerusalem (1995)',
+  header:{status:'valid',statusText:'Az eredeti skála validált · Schwarzer & Jerusalem (1995) · a helyi fordítás nem validált',
     eyebrow:'General Self-Efficacy Scale · Schwarzer & Jerusalem (1995)',
     title:'Mennyire bízol abban, hogy <em style="color:#60a5fa">megoldod</em>',
     lead:'Az énhatékonyság (Bandura) az a meggyőződés, hogy nehéz helyzetben is képes vagy cselekedni és megbirkózni. Az önértékeléstől eltér: lehet valaki elfogadó magával, és mégis bizonytalan abban, hogy megoldja-e, ami jön, és fordítva.',
@@ -69,7 +69,7 @@ const band=t=>t>=33?{l:'Erős félelem mások ítéletétől',c:'#be123c'}:t>=17
 makeTest({
   id:'bfne',key:'bfne2-responses-v1',name:'Mások ítéletétől való félelem (BFNE-II)',c1:'#be123c',c2:'#d4a017',
   tab:'Ítélettől való félelem',tabSub:'BFNE-II · 12 item',scale:CHAR5,
-  header:{status:'valid',statusText:'Validált skála · Carleton és mtsai (2006)',
+  header:{status:'valid',statusText:'Az eredeti skála validált · Carleton és mtsai (2006) · a helyi fordítás nem validált',
     eyebrow:'Brief Fear of Negative Evaluation – II · Leary (1983), Carleton et al. (2006)',
     title:'Mennyire tart vissza, <em style="color:#e11d48">mit gondolnak</em> rólad',
     lead:'A negatív értékeléstől való félelem a szociális szorongás magja, és az önbizalom egyik leggyakoribb fékje: nem az a kérdés, mit tudsz, hanem hogy mennyire foglalkoztat, mások hogyan látnak közben. A BFNE-II Leary rövid skálájának javított változata, minden tétele egyirányú.',

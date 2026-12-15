@@ -16,7 +16,7 @@ updated: 2026-12-14
 
 [modell] A könyörtelen mércék sémája azt a meggyőződést jelenti, hogy csak akkor vagyok rendben, ha nagyon magas, belsővé tett követelményeknek felelek meg. A mérce nem kívülről érkezik, hanem benned él, és a pihenés, az öröm vagy a „elég jó” gyorsan bűntudatot kelt. A séma gyakran kritikussá tesz másokkal is, nemcsak magaddal.
 
-A pontszám azt jelzi, hogy a belső „többet kell” hang mennyire ismerős neked. A teljesítőképességedről nem szól, és arról sem, hogy a mércéid indokoltak-e: sok ember jó okkal igényes.
+A szám azt mutatja, mennyire ismered a belső „többet kell” hangot. Nem mond semmit a teljesítőképességedről, és arról sem, jogosak-e a mércéid: sokan jó okkal igényesek.
 
 [magyarázat] A séma ára ritkán látszik azonnal: a kimerülés, a kapcsolatok elhanyagolása és az öröm hiánya lassan gyűlik.
 
@@ -42,7 +42,7 @@ A mérce emellett kétféleképpen is tartósan megmaradhat: vagy a hajtás jár
 
 ## Honnan alakulhat ki {d}
 
-Az eredetet a kérdőív nem tárja fel. A következők lehetséges utak, összeadódhatnak, de egyik sem biztos.
+A kérdőív az eredetről nem tud beszélni. A következő utak csak lehetségesek, akár egymásra rakódhatnak, de egyik sem biztos.
 
 [modell] Az elmélet szerint a séma olyan környezetből táplálkozhat, ahol a szeretet, az elismerés vagy a biztonság a teljesítményhez kötődött: a jó jegy, a rendes viselkedés, a példás gyerek volt a jutalom. Máshol a minta a felnőtt mércéje volt: egy szigorú, maga is hajtott szülő vagy tanár, aki nem tudott pihenni, és ezt várta másoktól is. Egy harmadik út a kiszolgáltatottság elleni védekezés: aki úgy tanulta meg, hogy a hiba veszélyes, a tökéletességgel próbálhatja kivédeni a kritikát.
 
@@ -58,15 +58,15 @@ A mércék útjai ugyancsak keveredhetnek. Aki úgy tapasztalta, hogy az elismer
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A mögöttes szükséglet a spontaneitás, az öröm és az elfogadás: az a tapasztalat, hogy értékes vagy akkor is, amikor nem teljesítesz.
+A háttérben a spontaneitás, az öröm és az elfogadás igénye áll: annak megélése, hogy akkor is értékes vagy, ha éppen nem teljesítesz.
 
-**Feltétel nélküli érték.** Az a tapasztalat, hogy a másik érted szeret, nem a teljesítményedért.
+**Feltétel nélküli érték.** Megtapasztalod, hogy a másik téged szeret, nem a teljesítményedet.
 
 **Pihenés és játék.** Az idő, amelyet hasznosság nélkül, csak azért töltesz el, mert jólesik.
 
-**Reális mérce.** Az a képesség, hogy a követelményt a helyzethez igazítod, nem pedig a legszigorúbb elképzeléshez.
+**Reális mérce.** Képes vagy a követelményt a helyzethez szabni, nem a legszigorúbb elképzeléshez.
 
-A konfliktus abban áll, hogy a belső kritikus az ismeretlentől való félelem miatt hajt, a test és a lélek viszont pihenést kér. A kettő közötti feszültség sokszor kimerültségként jelentkezik.
+A belső ellentét az, hogy a kritikus hang az ismeretlentől való félelmében hajszol, miközben a tested és a lelked pihenést kér. A húzóerő sokszor végül kimerültségben csúcsosodik ki.
 
 ## Hogyan néz ki a hajszoltság a testben
 
@@ -128,7 +128,7 @@ A „még nem elég jó” különösen rugalmas: bármilyen eredményre ráhúz
 
 Leggyakrabban értékelési helyzetben jelentkezik: vizsga, munkahelyi átadás, teljesítményértékelés, szülői szerep, vendéglátás, de a pihenés és a szabad idő is kiválthatja, mert ott nincs mérhető cél. Erősebb lehet, ha összehasonlítod magad másokkal, vagy ha fáradt vagy.
 
-[modell] A sémára háromféle válasz adható.
+[modell] A mércékre háromféle válasz születhet.
 
 **Behódolás.** Elfogadod a mércét, és hajtod magad. Hosszú munkaórák, ellenőrzés, újraírás, a pihenés kerülése jellemző.
 
@@ -150,13 +150,13 @@ A fenntartó kör: a hajtás átmenetileg jó eredményt hoz, az eredmény viszo
 
 **Barátság és közösség.** A szabad idő kötetlen együttléte nehéz lehet, mert nincs feladat. Sokan inkább szerveznek, mint pihennek.
 
-**Egészség.** Az alvás, az étkezés és a mozgás is teljesítménycélmá válhat. A pihenés, amely nem „hasznos”, bűntudatot kelt.
+**Egészség.** Az alvásból, az evésből és a mozgásból is teljesítménycél lehet. A „nem hasznos” pihenés bűntudatot ébreszt.
 
 **Szabadidő.** A hobbi is mércévé válhat: sokan csak azt csinálják, amiben jók, vagy mindent fejlesztési célként kezelnek.
 
 ## Erősségek és vakfoltok
 
-*Erősségek.* Aki így működik, általában megbízható, alapos, kitartó és céltudatos. Magas minőségben dolgozik, jól tervez, és sokat tesz másokért is.
+*Erősségek.* Aki így él, többnyire megbízható, alapos, kitartó és céltudatos. Igényesen dolgozik, jól tervez, és másokért is sokat tesz.
 
 *Vakfoltok.* A leggyakoribb, hogy a siker nem hoz megelégedést, mert a mérce mindig feljebb csúszik. Egy másik, hogy a kimerültség későn derül ki, mert a pihenés nem „tartozik” a tervbe. A harmadik, hogy a környezet kritikát hall ki a javaslatból, ezért nem mer önállóan dönteni vagy hibázni.
 
@@ -164,27 +164,27 @@ Sokan úgy érzik, hogy az erősségeikhez tartozik a mérce, és ezért félnek
 
 ## Megkülönböztetés
 
-**Kudarcséma.** A kudarcnál az a fő meggyőződés, hogy nem vagy elég jó; itt az, hogy többet kellene nyújtanod. A kettő gyakran együtt jár.
+**Kudarcséma.** Ott a fő hit az, hogy nem vagy elég jó; itt az, hogy többet kéne nyújtanod. Gyakran együtt vannak jelen.
 
 **Tiszta perfekcionizmus.** A perfekcionizmus kutatása különbséget tesz a törekvések és az aggodalmak között. A séma főként az aggodalmakkal és a belső nyomással függ össze.
 
-**Büntető készenlét.** Ott a hiba büntetést érdemel, és ez hangsúlyosan moralizáló; itt a hajtás és a pihenés lehetetlensége a fő.
+**Büntető készenlét.** Ott a hibát büntetni kell, és ez erkölcsi hangot kap; itt a hajtás és a megpihenni nem tudás a lényeg.
 
 **Kényszeres vonások.** Az ismétlődő ellenőrzés, a tisztasági vagy rendkényszer kényszerbetegség jele is lehet, ami szakmai vizsgálatot igényel.
 
 **Kiégés, depresszió.** Ha a fáradtság hetekig nem múlik, elvesz az érdeklődés vagy reménytelenség jelenik meg, kezelhető állapot is állhat a háttérben, ezért érdemes szakemberrel egyeztetni.
 
-**Szakma és kultúra.** Vannak hivatások (sebész, pilóta, korrektor), amelyekben a pontosság kötelesség. A séma ott kezdődik, ahol ez a szigor a magánéletbe is átszivárog, és már nem választás.
+**Szakma és kultúra.** Egyes hivatásokban (sebész, pilóta, korrektor) a pontosság kötelesség. Séma abból lesz, ha ez a szigor átszivárog a magánéletbe, és már nem döntés kérdése.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az átlag 1–6 közé esik; a 2,7 és a 4,3 helyi megállapodás a skála szélső harmadai alapján, nem klinikai küszöb.
+Az átlag 1 és 6 között alakul; a 2,7 és a 4,3 az oldal saját beosztása, a skála szélső harmadait követi, klinikai küszöb nincs mögötte.
 
 **Alacsony.** Többnyire reális követelményeid vannak, és elég jónak érzed az eredményt. Nem jelent közömbösséget: képes vagy célokat kitűzni, de nem hajszolod magad.
 
 **Közepes.** Egyes területeken (munka, szülőség) szigorú vagy magaddal, máshol engedékenyebb. Érdemes kideríteni, hol a legnagyobb a nyomás.
 
-**Magas.** A mérce gyakran uralja a napjaidat, és nehéz megállnod. Ez nem erény és nem hiba, hanem jelzés, hogy érdemes a követelményeket felülvizsgálni.
+**Magas.** A mérce sokszor átveszi az irányítást a napjaid fölött, és nehéz megállni. Nem erény és nem hiba, inkább jelzés: érdemes újra átgondolni a követelményeket.
 
 [kérdés] Ha egy hétre eltörölhetnéd a „kell” szót a saját mondataidból, melyik helyzetben változna meg a legtöbb? Érdemes végiggondolni azt is, hogy a változás mit adna, és mit kellene hozzá elengedned, mert a mérce sokszor valódi félelmet takar, amely nem tűnik el magától.
 
@@ -194,7 +194,7 @@ Mindhárom történet kitalált, valós emberre nem utal. A minta felismerését
 
 ### Dóra, 36 éves, projektvezető
 
-Dóra a cégnél a legmegbízhatóbb emberként ismert. A hétvégéit gyakran az e-mailek között tölti, mert „csak gyorsan átnézi”. A férje azt mondja, hogy a közös programokon is a telefonját nézi. Amikor a csapata jól teljesít, Dóra ritkán dicsér, mert „ez az alap”.
+Dóra a cégnél a legmegbízhatóbb kolléga. A hétvégéit gyakran a postafiókjában tölti, mert „csak gyorsan átnézi”. A férje szerint a közös programokon is a telefonját nézegeti. Ha a csapata jól teljesít, Dóra alig dicsér, mert „ez az alap”.
 
 [példa] Dóra a mércéjét másokra is vetíti, ezért a csapat feszülten dolgozik. Ő maga is kimerült, de a pihenést „kényelmeskedésnek” tartja.
 
@@ -205,7 +205,7 @@ A férje egy este azt mondja:
 
 Dóra kipróbálja, hogy szombat délelőtt nem nyitja meg az e-mailt. Az első órában feszült, a másodikban elkezd főzni, és este azt mondja: „Nem dőlt össze semmi.”
 
-Mit érdemes megfigyelni? A pihenés kísérletként, időkerettel indult, nem lemondásként. Az a tapasztalat, hogy semmi nem dőlt össze, lassan módosítja a belső jóslatot.
+Mit érdemes megfigyelni? A pihenés kísérletként, időkorláttal indult, nem feladásként. Az, hogy semmi sem omlott össze, apránként átírja a belső jóslatot.
 
 [kérdés] Melyik rövid időszakot vennéd ki a „hasznos” idődből, hogy kipróbáld, mi történik?
 
@@ -223,7 +223,7 @@ Az évfolyamtársa megkérdezi:
 
 Bence kitűz egy határidőt: két nap és leadás. Két éjszaka után elküldi. A konzulense hosszú levelet ír, amelyben három javítandó pontot jelöl meg, és gratulál.
 
-Mit érdemes megfigyelni? A külső határidő és a másik ember jelenléte segített, hogy a mérce ne határozza meg a befejezést. A hibák száma kicsi volt, a következményük nem katasztrófa.
+Mit érdemes megfigyelni? A külső határidő és a másik ember jelenléte megakadályozta, hogy a mérce szabja meg a befejezés idejét. Kevés hiba maradt, és egyik sem járt katasztrófával.
 
 [kérdés] Mit halogatsz azért, mert még nem tökéletes, és mi lenne a „elég jó” változat?
 
@@ -244,7 +244,7 @@ Mit érdemes megfigyelni? A felismerés (hányszor javítok) és a közvetlen k�
 
 [kérdés] Kinek a teljesítményét javítod a leggyakrabban, és mi lenne az, amit helyette elmondhatnál?
 
-**Mit mutat a három történet együtt?** Dóra hajt, Bence halogat, Ilona javít. Mindhármuknál a mérce eredetileg erény volt, és a séma ezt kényszerré változtatta. A változást nem a mércék eltörlése hozta, hanem egy kontrollált kísérlet: egy szabad délelőtt, egy határidő, egy dicsérő mondat.
+**Mit mutat a három történet együtt?** Dóra hajszol, Bence halogat, Ilona javítgat. Náluk a mérce egykor erény volt, amelyből a séma kényszert formált. Nem a követelmények eltörlése változtatott a helyzeten, hanem egy szabályozott kísérlet: egy szabad délelőtt, egy határidő, egy dicsérő mondat.
 
 ## Kommunikációs példák
 
@@ -258,11 +258,11 @@ Példák arra, hogyan szólhatsz kevésbé ítélkezően, magaddal és másokkal
 
 ## Gyakorlatok
 
-Egy-egy gyakorlat apró kísérlet. Ha feszültséget kelt, lassíts, és ha a nyomás elviselhetetlenné válik, kérj szakmai segítséget.
+Mindegyik gyakorlat kis kísérlet. Ha feszültséget kelt, lassíts, és ha a nyomás kibírhatatlanná válik, kérj szakmai segítséget.
 
 ### 1. Mérce-napló
 
-*Cél:* a belső „kell” mondatok felszínre hozása. *Időtartam:* egy héten át, naponta 3 perc.
+*Cél:* a belső „kell” mondatok napvilágra hozása. *Ráfordítás:* egy héten át napi három perc.
 
 Írd fel naponta a három legerősebb „kell” mondatot, amelyet magadnak mondtál. Mellé írd, ki mondta először, és mi történne, ha nem teljesítenéd.
 
@@ -270,7 +270,7 @@ Egy-egy gyakorlat apró kísérlet. Ha feszültséget kelt, lassíts, és ha a n
 
 ### 2. Elég jó határ
 
-*Cél:* a „kész” kimondásának gyakorlása. *Időtartam:* egy feladat.
+*Cél:* a „kész” szó kimondásának gyakorlása. *Ráfordítás:* egy feladat.
 
 Vegyél egy kisebb feladatot, és előre írd le, mi számít elfogadható eredménynek. Amikor eléred, állj meg, még ha többet is lehetne tenni. Jegyezd fel, mit éreztél.
 
@@ -278,17 +278,17 @@ Vegyél egy kisebb feladatot, és előre írd le, mi számít elfogadható eredm
 
 ### 3. Tervezett pihenés
 
-*Cél:* a hasznosság nélküli idő elviselése. *Időtartam:* 30–60 perc, hetente egyszer.
+*Cél:* a haszon nélküli idő elviselése. *Ráfordítás:* hetente egyszer 30–60 perc.
 
-Szánj egy időablakot olyan tevékenységre, amelynek nincs célja: séta, zene, rajzolás. Figyeld meg a bűntudatot, és ne harcolj vele. Utána jegyezd fel, mi történt.
+Jelölj ki egy időszakot valamire, aminek nincs célja: séta, zene, rajzolás. Vedd észre a bűntudatot, de ne küzdj ellene. Utána írd fel, mi történt.
 
 *Biztonsági megjegyzés:* ha a pihenés alatt erős szorongás vagy pánik jön, szakíts félbe, és kérj segítséget.
 
 ### 4. A hang barátja
 
-*Cél:* a belső kritikus hang árnyalása. *Időtartam:* 10 perc.
+*Cél:* a belső kritikus hang árnyalása. *Ráfordítás:* tíz perc.
 
-Írj le egy mondatot, amelyet a belső kritikusod mond. Mellé írj egy másikat, amelyet egy jó barátodnak mondanál ugyanebben a helyzetben. Olvasd fel mindkettőt, és figyeld, melyik hat rád jobban.
+Jegyezz fel egy mondatot, amit a belső kritikusod mond, mellé egy másikat, amit egy jó barátodnak mondanál ugyanabban a helyzetben. Olvasd fel mindkettőt, és nézd meg, melyik hat rád jobban.
 
 *Biztonsági megjegyzés:* ha a barát hangját nehéz elképzelni, az jelzés lehet, hogy érdemes szakemberrel beszélni.
 
@@ -298,4 +298,4 @@ Szánj egy időablakot olyan tevékenységre, amelynek nincs célja: séta, zene
 
 [kutatás] A fejezet három 2024–2026-os áttekintésre épül: a perfekcionista énbemutatás és a pszichés tünetek kapcsolatáról (30 vizsgálat), a perfekcionizmus idő szerinti változásáról (307 minta) és a perfekcionizmus és az önértékelés összefüggéséről (83 cikk). Mindhárom csoportszintű adat, nagyrészt főiskolás vagy egyetemista mintával, és az okok irányát nem döntik el. A magyar populációra való érvényességük nem ismert.
 
-Ami még fontos: saját fordítás, lektor nélkül, a sávok a felület beosztásai, diagnózis nincs. Ha a hajtás mellett hosszan tartó kimerültség, kilátástalanság vagy önsértő gondolat is van, beszélj háziorvossal, pszichológussal vagy megbízható emberrel. Éjjel-nappal hívható a Lelki Elsősegély (116-123); azonnali veszélyben 112.
+Még egy figyelmeztetés: a fordítás saját munka, lektor nem látta, a sávok az oldal beosztásai, diagnózis nincs. Ha a hajtás mellett hosszan tartó kimerültség, kilátástalanság vagy önsértő gondolat is jelen van, fordulj háziorvoshoz, pszichológushoz vagy megbízható emberhez. A Lelki Elsősegély Telefonszolgálat (116-123) éjjel-nappal hívható; azonnali veszélyben a 112.

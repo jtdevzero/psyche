@@ -16,7 +16,7 @@ updated: 2026-12-14
 
 [modell] Az elhagyatottság sémája a sématerápiában azt a mély várakozást jelenti, hogy a közeli emberek előbb-utóbb nem lesznek elérhetők: elmennek, megbetegszenek, meghalnak, vagy megbízhatatlanul vannak jelen. Nem arról van szó, hogy valaki gyáva vagy túlérzékeny. A séma egy olyan értelmezési keret, amely a bizonytalanságot gyorsan veszteségként olvassa.
 
-A skála magas értéke azt jelzi, hogy ez a várakozás mennyire jellemző rád. Nem mutatja meg, hogy a kapcsolataid valóban instabilak-e, és azt sem, hogy mi okozta a mintát. Az alábbiakban három különböző életkorú és helyzetű ember története, a lehetséges előzmények, és néhány kipróbálható lépés segít pontosabban látni.
+A magas érték csak annyit árul el, mennyire számítasz arra, hogy elveszítesz valakit. Azt nem, hogy a kapcsolataid ténylegesen ingatagok-e, és azt sem, mi alakította ki ezt a várakozást. Három különböző korú és helyzetű ember története, néhány lehetséges előzmény és pár kipróbálható lépés segít élesebben látni.
 
 [kérdés] Gondolj arra, mi történik veled, amikor valaki szokatlanul sokáig nem válaszol. Mi a legelső gondolatod, és mennyi idő múlva változik meg?
 
@@ -54,11 +54,11 @@ Az eredetről csak feltételesen beszélhetünk: a skála a mai tapasztalatodat 
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A séma mögött a biztonságos kötődés szükséglete áll: az a tapasztalat, hogy a fontos emberek megbízhatóan elérhetők, és a kapcsolat kibírja a nehézségeket. Ez három dolgot jelenthet.
+Ami hiányzik: a biztonságos kötődés, vagyis annak megélése, hogy a fontos emberek megbízhatóan elérhetők, és a kapcsolat a nehézségeket is túléli. Ez három dolgot jelent.
 
 **Kiszámíthatóság.** Tudni, hogy ha holnap kell valaki, ott lesz. Nem feltétlenül mindig, de elég gyakran ahhoz, hogy a bizonytalanság elviselhető legyen.
 
-**Visszatérés.** Az a tapasztalat, hogy egy távolság vagy vita után a másik visszajön, és a kapcsolat helyreáll. Aki ezt nem tapasztalta, a szünetet könnyen véglegesnek olvassa.
+**Visszatérés.** Átéled, hogy egy távolság vagy veszekedés után a másik visszajön, és minden helyreáll. Aki ezt nem élte át, a szünetet könnyen végleges szakításnak hiszi.
 
 **Elfogadott jelzés.** A biztonság akkor erősödik, ha kimondhatod a félelmedet, és a másik nem megijed vagy elhárít, hanem válaszol.
 
@@ -86,7 +86,7 @@ A hatodik gondolat különös: a megelőző kilépés ötlete látszólag védi 
 
 A séma jellemzően akkor kapcsol be, amikor a kapcsolatban kis változás látszik: elmarad egy válasz, megváltozik egy szokás, a másik hosszabb időre elutazik, új emberek jelennek meg a környezetében. A hétvégék, utazások és ünnepek előtt sokaknál erősödik, és a kapcsolat évfordulói vagy egy korábbi szakítás időpontja is előhozhatja. Az is gyakori, hogy a legnagyobb nyugtalanság éppen akkor jön, amikor a kapcsolat jól alakul: ilyenkor a megnyugvás után feltűnik a kérdés, mi lesz, ha ez elmúlik. Új kapcsolat elején a bizonytalanság természetes, de ilyenkor a séma kitágítja és tartóssá teszi.
 
-[modell] A sématerápia három megküzdési stílusát az elhagyatottságra így alkalmazhatjuk.
+[modell] Az elhagyatottságnál a sématerápia három megküzdési stílusa így jelenik meg.
 
 **Behódolás.** Elfogadod a bizonytalan viselkedést, és hozzászoksz a kiszámíthatatlan kapcsolatokhoz. Megtörténhet, hogy olyan partnert választasz, aki hol közel van, hol eltűnik, mert az ismerős. Nem kéred számon a megbízhatatlanságot, és közben belül állandó készenlétben vagy.
 
@@ -94,7 +94,7 @@ A séma jellemzően akkor kapcsol be, amikor a kapcsolatban kis változás láts
 
 **Túlkompenzálás.** Ragaszkodó, ellenőrző vagy követelő viselkedés: sok üzenet, folyamatos megerősítéskérés, féltékenység, indulatos számonkérés a távolság miatt. Egy másik változat a túlzott odaadás, amellyel biztosítani akarod, hogy a másik ne menjen el.
 
-A három stílus közös csapdája, hogy a megküzdés rövid távon csökkenti a feszültséget, hosszú távon viszont megakadályozza, hogy új tapasztalat jöjjön: aki mindig ellenőriz, soha nem tudja meg, hogy a másik ellenőrzés nélkül is maradt volna.
+Mindhárom stílus ugyanabba a csapdába visz: rövid távon enyhíti a feszültséget, hosszú távon viszont kizárja az új tapasztalatot. Aki folyton ellenőriz, sosem tudja meg, hogy a másik ellenőrzés nélkül is maradt volna.
 
 ## Életterületek
 
@@ -104,7 +104,7 @@ A három stílus közös csapdája, hogy a megküzdés rövid távon csökkenti 
 
 **Család.** Szüleiddel és testvéreiddel a gyerekkorból hozott reflexek könnyen előjönnek. A kérdés itt az, mi tartozik a mostani kapcsolatra, és mi a régi elvárásra. Felnőttként más lehetőségeid vannak, mint gyerekként.
 
-**Munka.** A munkahelyi bizonytalanság (szervezeti átalakítás, a vezető távozása, a szerződés lejárta) a sémát felerősítheti. Itt gyakori a túlzott alkalmazkodás vagy a kiváló teljesítménnyel való biztosítás: „ha nélkülözhetetlen vagyok, nem küldenek el”.
+**Munka.** A munkahelyi bizonytalanság (átszervezés, a főnök távozása, lejáró szerződés) felerősítheti a sémát. Gyakori a túlzott alkalmazkodás vagy a kiváló teljesítménnyel való védekezés: „ha nélkülözhetetlen vagyok, nem küldenek el”.
 
 ## Erősségek és vakfoltok
 
@@ -114,7 +114,7 @@ A három stílus közös csapdája, hogy a megküzdés rövid távon csökkenti 
 
 ## Megkülönböztetés
 
-**Érzelmi depriváció.** Az Érzelmi depriváció arról szól, hogy az emberek jelen vannak, de nem adják meg, amire szükséged van. Az elhagyatottság a jelenlét *stabilitásáról* szól: a félelem az, hogy a másik elmegy. Ha mindkettő magas, érdemes megnézni, melyik jelenik meg előbb a konkrét helyzetekben.
+**Érzelmi depriváció.** Ott az a tapasztalat, hogy az emberek jelen vannak, de nem adják, amire szükséged van. Az elhagyatottságnál a jelenlét *tartósságán* van a hangsúly: attól félsz, hogy a másik elmegy. Ha mindkettő magas, nézd meg, melyik szólal meg előbb egy-egy helyzetben.
 
 **Bizalmatlanság / abúzus.** Itt a másik szándékára vonatkozik a félelem: bántani, kihasználni fog. Az elhagyatottság esetén nem a rosszindulatot várod, hanem a távozást vagy megbízhatatlanságot. A kettő eltérő megküzdést kíván.
 
@@ -126,17 +126,17 @@ A három stílus közös csapdája, hogy a megküzdés rövid távon csökkenti 
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A pontszám a hatfokú válaszok átlaga. Sávhatárként a tartomány alsó és felső harmadát használjuk (2,7 és 4,3 körül); ez az alkalmazás saját megállapodása, nem forrásból átvett érték.
+Az eredmény a hatfokú válaszok átlaga. Sávhatárnak a tartomány alsó és felső harmadát vettük (kb. 2,7 és 4,3); ezt mi határoztuk meg, forrásból nem átvett érték.
 
 **Alacsony.** Az állítások többsége idegen tőled. Általában bízol abban, hogy a fontos emberek maradnak, és a nehézségeket is ki tudjátok bírni. Ettől még előfordulhatnak bizonytalan időszakok, de nem ez az alapérzésed.
 
-**Közepes.** Bizonyos kapcsolatokban vagy helyzetekben erős a bizonytalanság, máshol nem. Érdemes megnézni, melyik kapcsolatnál vagy élethelyzetben jelenik meg, és mi a közös bennük: új kapcsolat, távolság, korábbi veszteség?
+**Közepes.** Egyes kapcsolatokban vagy helyzetekben erős a bizonytalanság, máshol nincs. Figyeld meg, hol jelentkezik, és mi a közös ezekben: új kapcsolat, távolság, korábbi veszteség?
 
-**Magas.** A bizonytalanság és a veszteségtől való félelem sokszor megjelenik az életedben. Ettől nem vagy rossz társ és nem vagy beteg; inkább arról van szó, hogy érdemes foglalkoznod a témával, és szükség esetén beszélni róla egy bizalmas emberrel vagy szakemberrel. A kérdőív pillanatnyi állapotot rögzít: egy friss szakítás, egy nehéz időszak vagy a fáradtság is emelheti.
+**Magas.** A bizonytalanság és az elvesztéstől való félelem gyakran előkerül az életedben. Ettől nem leszel rossz társ és nem vagy beteg; csak annyit jelent, hogy a téma megér némi figyelmet, és ha szeretnéd, beszélj róla bizalmas emberrel vagy szakemberrel. A kérdőív pillanatképet ad: egy friss szakítás, egy nehéz időszak vagy a fáradtság is felviheti.
 
 ## Esetek
 
-Az alábbi három történet kitalált szereplőkről szól. Nem klinikai esetek, és nem is neked szólnak.
+A következő három történet kitalált alakokról szól. Nem klinikai esetek, és nem rólad szólnak.
 
 ### Márk, 29 éves, távkapcsolatban él
 
@@ -191,7 +191,7 @@ Zsófi másnap megfogalmaz egyetlen kérést: „Szeretném, ha szólnál, ha h�
 
 **Mit mutat a három történet együtt?**
 
-Az elhagyatottság három különböző arcot mutatott: a kapaszkodást, a megelőző kilépést és a beletörődést. Márknál a feszültség kifelé irányult, Kingánál a kapcsolattól elfelé, Zsófinál befelé, a saját igény elnyomása felé. Mindhárom megküzdés védeni akar valamit, és mindhárom ára az, hogy a másik nem tudhatja meg, mire van szükséged. A változás első lépése egyiküknél sem a séma legyőzése volt. Egyetlen kimondott mondat volt, amelyre a másik válaszolhatott.
+Az elhagyatottság itt három arcot mutat: a kapaszkodást, az előre menekülést és a beletörődést. Márknál a feszültség kifelé irányult, Kingánál a kapcsolattól elfelé, Zsófinál befelé, a saját igény elnyomása felé. Mindhárom megküzdés védeni akar valamit, és mindhárom ára az, hogy a másik nem tudhatja meg, mire van szükséged. A változás első lépése egyiküknél sem a séma legyőzése volt. Egyetlen kimondott mondat volt, amelyre a másik válaszolhatott.
 
 ## Kommunikációs példák
 
@@ -205,19 +205,19 @@ Mondatminták, nem szabályok: arra valók, hogy lásd, hogyan lehet a félelmet
 
 ## Gyakorlatok
 
-Minden gyakorlat kicsi, és bármikor megszakítható. Ha a kellemetlenség túl nagy, állj meg, és fordulj valakihez, akiben megbízol.
+A feladatok kicsik, és bármikor félbehagyhatók. Ha a kellemetlen érzés túl erős, állj le, és keress valakit, akiben megbízol.
 
 ### 1. A késés három magyarázata
 
-*Cél:* a gondolat és a tény elkülönítése. *Időtartam:* 5 perc.
+*Cél:* a gondolat és a tény szétválasztása. *Ráfordítás:* öt perc.
 
 Válassz egy közelmúltbeli helyzetet, amikor valaki késett, vagy nem válaszolt. Írd le a legelső magyarázatodat. Mellé írj két másikat: egy semlegeset (fáradt volt) és egy kedvezőt (meglepetést tervezett). Pontozd 0–100 között, mennyire hiszel mindegyikben.
 
-*Biztonsági megjegyzés:* nem az a cél, hogy az első gondolatot tévesnek nyilvánítsd. Csak az, hogy többféle lehetőség is létezik.
+*Vigyázz:* nem azt akarjuk, hogy az első gondolatodat hamisnak bélyegezd, csak azt, hogy lásd: több magyarázat is létezik.
 
 ### 2. Szünet az ellenőrzés előtt
 
-*Cél:* megtapasztalni, hogy a feszültség lecsökken. *Időtartam:* 10–20 perc.
+*Cél:* megélni, hogy a feszültség lecsillapodik. *Ráfordítás:* 10–20 perc.
 
 Amikor erős a késztetés (üzenet, ellenőrzés, számonkérés), állíts be egy időzítőt tíz percre. Ez alatt tegyél valami mást, például sétálj vagy mosogass. Utána írd fel a feszültséget 0–10 skálán a szünet előtt és után.
 
@@ -225,19 +225,19 @@ Amikor erős a késztetés (üzenet, ellenőrzés, számonkérés), állíts be 
 
 ### 3. Visszatérési napló
 
-*Cél:* ellenpéldák gyűjtése. *Időtartam:* naponta 2 perc, két héten át.
+*Cél:* ellenpéldák gyűjtése. *Ráfordítás:* két héten át naponta két perc.
 
-Jegyezz fel minden olyan alkalmat, amikor valaki visszatért egy szünet után: visszaírt, visszahívott, megjelent. Ha nincs ilyen, hagyd üresen. A két hét végén olvasd át. Mit látsz?
+Írd fel azokat az alkalmakat, amikor valaki szünet után visszatért: visszaírt, visszahívott, megjelent. Ha nem volt ilyen, hagyd üresen. Két hét múlva olvasd át. Mit látsz?
 
 *Biztonsági megjegyzés:* ha a lista rövid, az is információ. Nem kell mindenáron kivételeket találnod.
 
 ### 4. Kérés a megbízhatóságról
 
-*Cél:* kimondani egy konkrét szükségletet. *Időtartam:* előkészület 10 perc.
+*Cél:* egy konkrét szükséglet kimondása. *Ráfordítás:* tíz perc előkészület.
 
-Fogalmazz meg egyetlen konkrét, teljesíthető kérést egy közeli embernek („szólj, ha később jössz haza”, „mondd meg, mikor hívhatlak”). Mondd ki, ha biztonságosnak érzed. Jegyezd fel, hogyan reagált, és mit éreztél.
+Találj ki egy konkrét, teljesíthető kérést egy közeli embernek („szólj, ha később érsz haza”, „mondd meg, mikor hívhatlak”). Ha biztonságosnak érzed, mondd ki, majd írd fel, mit felelt, és te mit éreztél.
 
-*Biztonsági megjegyzés:* ha a másik bántóan vagy gúnyolódva reagál, az fontos jel a kapcsolatról. Nem kell újra próbálnod, és segítséget kérhetsz.
+*Vigyázz:* ha a másik bántóan vagy gúnyosan válaszol, az a kapcsolatról mond el sokat. Nem kell újra próbálkoznod, kérhetsz segítséget.
 
 ## Szakirodalom és korlátok {d}
 
@@ -245,4 +245,4 @@ Fogalmazz meg egyetlen konkrét, teljesíthető kérést egy közeli embernek (�
 
 A sématerápia hatékonyságára vonatkozó metaanalízis személyiségzavarral élő emberek klinikai vizsgálatait összegzi, és nem az önismereti kérdőívek hatásáról szól. A megküzdési stílusok három dimenziója (behódolás, elkerülés, túlkompenzálás) olasz felnőtt mintán megerősítette háromfaktoros szerkezetét, ez azonban nem a PSYCHE kérdőívének validálása.
 
-A használat határai: a fordítás saját, tételenként nem ellenőrzött, szakember nem lektorálta, a sávokat a felület alakítja ki. Az elhagyatottságot vizsgáló tanulmányok többnyire önbeszámolóra és egyszeri felvételre épülnek. A szöveg nem pótolja a szakembert. Ha a veszteségtől való rettegés tartós szorongássá vagy kilátástalansággá válik, vagy önsértő gondolat jelenik meg, keress háziorvost vagy pszichológust. Éjjel-nappal hívható a Lelki Elsősegély (116-123); közvetlen veszélyben a 112.
+Mire nem használható: a tételfordítást senki sem hasonlította össze soronként az eredetivel, szakember nem olvasta, a sávokat az oldal állítja be. Az elhagyatottságról szóló tanulmányok többnyire önbeszámolón és egyszeri felmérésen alapulnak. A szöveg szakembert nem helyettesít. Ha az elvesztéstől való rettegés tartós szorongássá vagy kilátástalansággá válik, vagy önsértő gondolat jelenik meg, szólj háziorvosnak vagy pszichológusnak. A Lelki Elsősegély Telefonszolgálat (116-123) éjjel-nappal hívható; közvetlen veszélyben a 112.

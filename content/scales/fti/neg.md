@@ -16,7 +16,7 @@ updated: 2026-12-15
 
 [modell] Fisher szerint a „Közvetítő” vonáscsoport az empátiát, az intuíciót, a verbális készséget, a mélyebb kapcsolatok iránti igényt, az idealizmust és a hálózatos, több szempontú gondolkodást foglalja magában. A modell az ösztrogén- és oxitocinrendszerhez kötötte; a szakcikk „Proszociális/Empatikus” néven írja le. Ez a neurokémiai megfeleltetés hipotézis, kutatásilag vitatott és nem bizonyított.
 
-A pontszám a tíz állításra adott válaszaid összege, és csak az önképedről szól: „jó ember” voltodról nem.
+A pontszám a tíz válaszod összege, és kizárólag az önképedről árulkodik, azt nem mondja meg, „jó ember” vagy-e.
 
 [kérdés] Mennyi energiádba kerül, hogy folyamatosan olvasol másokat, és mikor töltődsz fel inkább egyedül?
 
@@ -26,7 +26,7 @@ A tíz állítás mások érzelmeinek és gesztusainak olvasásáról, beleérz�
 
 A jogvédett, ötvenhat tételes FTI-től ez a lista független, saját fogalmazású; azonos mérést nem állítok, a magyar változat validációját nem találtam. Vegyes tartalmú tételcsoport is: az empátia (érzelmi és kognitív), az intuíció és a nyelvi jártasság három különböző dolog.
 
-[magyarázat] Az empátia viselkedését nem méri. Aki sokat pontoz, empatikusnak látja magát; hogy a környezete is így látja-e, vagy hogy a másik érzéseit pontosan olvassa-e, az más kérdés. Azt sem mutatja meg, mennyire vagy jó vitás helyzetben közvetítőnek.
+[magyarázat] Az empátia tényleges megnyilvánulását nem méri. Magas pontszámnál valaki empatikusnak tartja magát, de hogy a környezete is így látja-e, vagy hogy pontosan olvassa-e mások érzéseit, az külön kérdés. Arról sem szól, hogy egy vitában mennyire tudsz közvetíteni.
 
 ## Hogyan működik {d}
 
@@ -34,7 +34,7 @@ A jogvédett, ötvenhat tételes FTI-től ez a lista független, saját fogalmaz
 
 Egy tipikus lánc: társas helyzet adódik (kiváltó helyzet), a gondolat „mit érezhet a másik, mi van a háttérben?”, a testben fokozott éberség, finom ráhangolódás, a viselkedésben kérdezés, árnyalás, a konfliktus tompítása. A következmény: meleg kapcsolatok, de elfáradás és halogatott döntések, ha túl sok szempontot hordasz.
 
-[kutatás] Fisher és munkatársai (2015) a Proszociális/Empatikus dimenziót negyedikként írták le egy nagy online mintán, és egyetemistákon a NEO-FFI-vel is összevetették. Az, hogy ez a csoport pontosan melyik Big Five-dimenzióhoz kapcsolódott, az absztraktból nem derül ki.
+[kutatás] Fisher és munkatársai (2015) egy nagy online mintán negyedik dimenzióként azonosították a Proszociális/Empatikus csoportot, egyetemistáknál pedig a NEO-FFI-vel is összehasonlították. Hogy pontosan melyik Big Five-dimenzióhoz állt közel, az absztraktból nem látszik.
 
 [kutatás] Brown és munkatársai (2013) két fMRI-vizsgálatban azt találták, hogy a Proszociális/Empatikus pontszám az inferior frontális tekervény, az elülső insula és a fusiform gyrus aktivitásával járt együtt; ezeket a területeket a szerzők a tükörneuronokkal és az empátiával hozzák összefüggésbe, és az ösztrogén–oxitocin-hipotézis mellett szólónak értelmezik. Nem mértek oxitocint vagy ösztrogént. A tükörneuron-értelmezés ráadásul önmagában is vitatott terület.
 
@@ -44,7 +44,7 @@ Egy tipikus lánc: társas helyzet adódik (kiváltó helyzet), a gondolat „mi
 
 ## Honnan alakulhat ki {d}
 
-Hogy honnan a finom ráhangolódás, azt tíz mondatból nem lehet megmondani; több út is lehet.
+A finom ráhangolódás eredetére tíz tételből nem lehet következtetni, és több út is elképzelhető.
 
 [modell] Temperamentum: sok gyerek már kicsiként érzékenyebben reagál mások hangulatára. Tanulás: ha a családban az érzések beszédtéma voltak, vagy ha neked kellett a felnőttek hangulatát figyelned (például egy feszült otthonban), a figyelem hamar hangolódott. Szerep: ápoló, tanító, mediátor foglalkozásban a vonás tovább erősödik.
 
@@ -70,7 +70,7 @@ Közvetítő hangvétel: kérdések, hasonlatok, „ha jól értem, te úgy érz
 - „Érzem, hogy valami nincs rendben.”
 - „Inkább hagyom, minthogy összevesszünk.”
 
-Az első három a nyitottság. Az utolsó kettő a túlzott alkalmazkodás vagy a konfliktuskerülés jele is lehet.
+Az első három a nyitottságról szól, az utolsó kettő viszont a túlzott alkalmazkodásra vagy a konfliktuskerülésre is utalhat.
 
 ## Aktiváló helyzetek és fenntartó körök
 
@@ -112,15 +112,15 @@ A tartományok az oldal helyi megállapodásai, norma és klinikai küszöb nél
 
 **25 alatt.** Kevésbé jellemzőek rád a leírt jegyek: a mások belső állapotára való kiterjedt ráhangolódás és a nagy kép keresése nem a legerősebb oldalad.
 
-**25 és 35 között.** Van, amikor ráérzel és árnyalsz, van, amikor tárgyszerűen döntesz.
+**25 és 35 között.** Néha ráérzel a másikra és árnyalsz, máskor tárgyilagosan döntesz.
 
-**35 fölött.** Az empatikus, kapcsolatközpontú, több szempontú gondolkodás erősen jelen van. Érdemes figyelni a saját határaidra és a döntésképességedre.
+**35 fölött.** Erősen jelen van a ráhangolódó, kapcsolatközpontú, többféle nézőpontot mérlegelő gondolkodás. Ügyelj a saját határaidra és arra, hogy tudj dönteni.
 
 Egyik sávból sem következik, mennyire vagy jó ember vagy mennyire pontosan olvasol másokat.
 
 ## Esetek
 
-A következő három szereplő kitalált: Nóra, Gábor és Teréz.
+Nóra, Gábor és Teréz nem létező emberek, csak példák.
 
 ### Nóra, 32 éves, iskolapszichológus
 
@@ -168,24 +168,24 @@ Teréz elfogadja az unokája első segítségét.
 
 Mire érdemes figyelni? A kapcsolat kölcsönös, ha te is megkaphatod, amit adsz.
 
-[kérdés] Kitől fogadnál el ma segítséget?
+[kérdés] Kitől tudnál ma elfogadni egy kis segítséget?
 
 **Mit mutat a három történet együtt?** Nóra visszahúzódott, hogy feltöltődjön, Gábor a nemet is kedvesen kimondta, Teréz megtanulta a kapott segítséget. A figyelmesség megmaradt, de már nem csak kifelé irányul.
 
 ## Kommunikációs példák
 
-- „Szeretnék segíteni, de most magamra is figyelnem kell.”
+- „Örömmel segítenék, csak most magamra is oda kell figyelnem.”
 - „Értem, hogy ez neked fontos, és nekem is van egy álláspontom: …”
 - „Úgy érzem, valami nyomaszt téged, de nem akarok találgatni. Elmondod?”
 - „Ezt a döntést ma hozom meg, bármennyire is sok szempont van.”
 
 ## Gyakorlatok
 
-Négy apróság a ráhangolódás és a saját határ összehangolására. Ha szorongást hoz, hagyd, és mondd el egy megbízható embernek.
+Négy kis gyakorlat a ráhangolódás és a saját határ összeegyeztetéséhez. Ha bármelyik szorongást kelt, hagyd abba, és beszélj róla valakivel, akiben megbízol.
 
 ### 1. Saját szükségletem
 
-*Cél:* a saját igény észrevétele. *Idő:* három hét.
+*Irány:* a saját igény észrevétele. *Futamidő:* három hét.
 
 Naponta kétszer írd le, mire van most szükséged, mielőtt másokéra figyelsz.
 
@@ -193,7 +193,7 @@ Naponta kétszer írd le, mire van most szükséged, mielőtt másokéra figyels
 
 ### 2. Kimondott határ
 
-*Cél:* a nemet mondás gyakorlása. *Idő:* három hét.
+*Irány:* a nemet mondás gyakorlása. *Futamidő:* három hét.
 
 Hetente egyszer mondj nemet egy kisebb kérésre, rövid indoklással.
 
@@ -201,7 +201,7 @@ Hetente egyszer mondj nemet egy kisebb kérésre, rövid indoklással.
 
 ### 3. Döntési határidő
 
-*Cél:* a döntésképtelenség csökkentése. *Idő:* két hét.
+*Irány:* a döntésképtelenség csökkentése. *Futamidő:* két hét.
 
 Egy kisebb döntésre tűzz ki határidőt (például fél óra), és tartsd be.
 
@@ -209,7 +209,7 @@ Egy kisebb döntésre tűzz ki határidőt (például fél óra), és tartsd be.
 
 ### 4. Ellenőrzött tipp
 
-*Cél:* az intuíció és a tények szétválasztása. *Idő:* alkalmanként.
+*Irány:* az intuíció és a tények szétválasztása. *Futamidő:* alkalmanként.
 
 Amikor megérzel valamit a másikról, kérdezd meg tőle, hogy jól sejtetted-e.
 

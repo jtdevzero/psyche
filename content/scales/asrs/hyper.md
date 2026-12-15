@@ -38,11 +38,11 @@ Felnőttkorban a hiperaktivitás ritkán rohangálás. Gyakoribb a belső motor:
 
 ## Honnan alakulhat ki {d}
 
-Hogy nálad mi áll a háttérben, azt ez az oldal nem tudja megmondani; több útvonal is számíthat egyszerre.
+Hogy nálad mi mozgatja a pörgést, azt innen nem lehet látni, és több magyarázat is összeadódhat.
 
 [kutatás] Az európai szakértői konszenzus az ADHD-t olyan állapotnak írja le, amely gyakran gyerekkorban indul, és felnőttkorra is átnyúlhat (Kooij és mtsai, 2019).
 
-[magyarázat] Egy másik útvonal a jelenlegi állapotod: a tartós szorongás, a túl sok kávé, a kevés alvás vagy egyes gyógyszerek mellékhatása is felerősítheti a belső izgalmat. Egy ASRS-sel mért egyetemista mintán a hiperaktivitás-impulzivitás a dohányzás és az alkoholfogyasztás erősebb kockázatával járt, részben a szorongás és a lehangoltság közvetítésével (Tong és mtsai, 2016). Ez keresztmetszeti adat, és nem mondja meg, nálad mi történik. A harmadik útvonal a temperamentum: aki erősen ingerkereső, az ADHD nélkül is türelmetlenebb lehet.
+[magyarázat] Másik lehetőség a pillanatnyi állapot. Tartós szorongás, túl sok kávé, kevés alvás vagy bizonyos gyógyszerek mellékhatásai ugyanúgy felkorbácsolhatják a belső izgalmat. Tong és mtsai (2016) egyetemistákon, ASRS-sel azt találták, hogy a magasabb hiperaktivitás-impulzivitás nagyobb dohányzási és alkoholfogyasztási kockázattal társult, részben a szorongás és a lehangoltság közvetítésével. Egyetlen méréspontról van szó, így nálad mi történik, azt nem tudhatjuk. Harmadik lehetőség a temperamentum: aki erősen keresi az ingereket, ADHD nélkül is türelmetlenebb lehet.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -75,13 +75,13 @@ A magas érték mellett gyakori erősség az energia, a lelkesedés, a gyors rea
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A kilenc tétel összege 0–36. A sávok csak a tételenkénti átlag (kb. 1,5 és 2,5) szerinti durva rendezés, nem kutatásból átvett küszöbök.
+Kilenc tétel, összesen 0–36 pont. A sávok a tételátlag nagyjából 1,5-ös és 2,5-ös értéke mentén végzett kerek felosztás, kutatásból nem vettük át őket.
 
 **Alacsony (0–13).** Az elmúlt hat hónapban a nyugtalanság és a hirtelen reakciók ritkán nehezítették meg a napjaidat. **Közepes (14–22).** Néhány helyzetben (hosszú ülés, sorban állás) rendre előjön; érdemes megfigyelni, pontosan mikor. **Magas (23–36).** Gyakran vagy majdnem mindig hajt belülről valami, vagy közbeszólsz. Ez egy leíró szám, nem diagnózis; ha a hétköznapokat érezhetően megnehezíti, szakemberrel érdemes átbeszélni.
 
 ## Esetek
 
-A három szereplő kitalált, a jelenetek szemléltetnek; mindhárman másképp élik meg a belső pörgést.
+A három szereplőt kitaláltuk, a jelenetek példák. A belső pörgést mindhárman másképp élik meg.
 
 ### Zoltán, 31 éves, értékesítő
 
@@ -125,19 +125,19 @@ Röviden végezhetők a feladatok. Ha egyikük a feszültséget növeli, tedd f�
 
 ### 1. Mozgásszünet
 
-*Cél:* a mozgásigény levezetése. *Idő:* 3 perc, óránként. Állj fel, nyújtózz, sétálj egyet. *Vigyázz:* nem teljesítmény, nem kell számolni.
+*Ennek célja:* a mozgásigény levezetése. *Időigény:* 3 perc, óránként. Állj fel, nyújtózz, sétálj egyet. *Vigyázz:* nem teljesítmény, nem kell számolni.
 
 ### 2. Kivárás-jegyzet
 
-*Cél:* a félbeszakítás kiváltása. *Idő:* egy beszélgetés. Írd le a kulcsszót, amit mondani szeretnél, és várj a sorodra. *Vigyázz:* ha mégis közbeszólsz, mondd ki: „folytasd”.
+*Ennek célja:* a félbeszakítás kiváltása. *Időigény:* egy beszélgetés. Írd le a kulcsszót, amit mondani szeretnél, és várj a sorodra. *Vigyázz:* ha mégis közbeszólsz, mondd ki: „folytasd”.
 
 ### 3. Lassú kilégzés
 
-*Cél:* a belső feszültség csillapítása. *Idő:* 2 perc. Lélegezz be négyig, ki hatig, tízszer. *Vigyázz:* ha szédülsz, hagyd abba.
+*Ennek célja:* a belső feszültség csillapítása. *Időigény:* 2 perc. Lélegezz be négyig, ki hatig, tízszer. *Vigyázz:* ha szédülsz, hagyd abba.
 
 ### 4. Esti lecsengés
 
-*Cél:* a pihenés megtanulása. *Idő:* 10 perc, esténként. Válassz egy halk tevékenységet (zene, olvasás), és ne tervezz mást. *Vigyázz:* ha nem megy, ne erőltesd.
+*Ennek célja:* a pihenés megtanulása. *Időigény:* 10 perc, esténként. Válassz egy halk tevékenységet (zene, olvasás), és ne tervezz mást. *Vigyázz:* ha nem megy, ne erőltesd.
 
 ## Mikor érdemes segítséget kérni?
 
@@ -147,4 +147,4 @@ Ha a nyugtalanság vagy az indulatos reakciók már hónapok óta árthatnak a m
 
 [kutatás] Az ASRS-t Kessler és mtsai (2005) írták le, a hatos szűrőt Kessler és mtsai (2007) vizsgálták tovább. A tételek szerkezetét lakossági mintán Lundin és mtsai (2019) elemezték. A felnőttkori ADHD klinikai kérdéseihez az európai konszenzust (Kooij és mtsai, 2019) használtuk; az elméleti keretet Barkley (1997) adja. A késleltetés kerülésének kutatása Marx és mtsai (2021), az érzelemszabályozásé Beheshti és mtsai (2020), a kockázatos viselkedéssel való kapcsolaté Tong és mtsai (2016) nevéhez fűződik. Az érzelem-alapú rohamos cselekvést Cyders és Smith (2008) írta le.
 
-Nincs még validált magyar változat, hazai normaadat, önálló küszöb erre a kilenc tételre, sem szakmai lektorálás. A szám nem diagnózis, és nem árulja el, honnan ered a nyugtalanságod.
+Ehhez a kilenc tételhez nincs validált magyar változat, hazai normaadat vagy önálló küszöb, és szakmai lektorálás sem készült. A szám nem diagnózis, és azt sem mondja meg, mi tartja fenn a nyugtalanságodat.

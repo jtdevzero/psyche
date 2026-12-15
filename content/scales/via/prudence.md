@@ -38,11 +38,11 @@ A harmadik lépés hiányában az óvatosság könnyen halogatássá válik. Az 
 
 [kutatás] Tangney és munkatársai (2004) két vizsgálatban a jó önkontrollt jobb tanulmányi eredménnyel, kevesebb pszichés tünettel, jobb kapcsolatokkal és kevesebb evési vagy alkoholproblémával hozták összefüggésbe; a túlkontroll hátrányára nem találtak bizonyítékot. Ez nem az óvatosság skálája, de közeli fogalmakat vizsgált.
 
-[magyarázat] Éppen ezért a két fogalom nem azonos: az önkontroll a késztetések kezelése, az óvatosság a döntés előtti szünet. A kettő sokszor együtt jár, de külön is megjelenhet.
+[magyarázat] Ezért nem esik egybe a kettő: az önkontroll a késztetésekkel bánik, az óvatosság a döntés előtti megállásról szól. Gyakran járnak együtt, de el is válhatnak.
 
 ## Honnan alakulhat ki {d}
 
-Az eredet nem olvasható le a pontszámból, és több útvonal lehet egyszerre.
+A pontszám az eredetről nem árul el semmit, és egyszerre több út is közrejátszhatott.
 
 [kutatás] Egy új-zélandi kohorszvizsgálat (Moffitt és mtsai, 2011) mintegy ezer gyermeket követett születésüktől harminckét éves korukig. Minél jobb volt valaki önkontrollja gyerekként, annál kedvezőbb képet mutatott felnőttként az egészsége, a pénzügyei és a jogkövetése; ez az intelligencia és a család társadalmi helyzete mellett is megmaradt. Egy külön, testvérpárokból álló mintában is rosszabbul járt az alacsonyabb önkontrollú testvér.
 
@@ -113,7 +113,7 @@ A sávokat ez az oldal húzta meg, hozzájuk nem tartozik összehasonlító nép
 
 ## Esetek
 
-Bence, Ildikó és Gábor kitalált szereplők, az ő történetük egy lehetséges lefolyás a sok közül.
+Bence, Ildikó és Gábor nem valódi emberek; mindegyikük története csak egy lehetséges menet.
 
 ### Bence, 26 éves, kezdő mérnök
 
@@ -169,7 +169,7 @@ Gábor kipróbálja egy rövid, egyéjszakás látogatással.
 
 ## Gyakorlatok
 
-Ezek próbálkozások, nem előírások. Ha egy gyakorlat inkább feszültséget szül, vagy rossz gondolatokat hoz elő, tedd félre, és mondd el valakinek, akire számíthatsz.
+Kipróbálható ötletek, nem kötelezők. Ha valamelyik inkább feszültséget kelt, vagy kellemetlen gondolatokat hoz, hagyd abba, és beszélj róla valakivel, akiben megbízol.
 
 ### 1. A huszonnégy órás szabály
 
@@ -189,7 +189,7 @@ Egy döntésnek adj előre határt: például három nap, öt forrás, két tan�
 
 ### 3. Megbánás-napló
 
-*Cél:* a mintázat felismerése. *Idő:* három hét.
+*Mire jó:* a minta észrevételére. *Mennyi:* három hétig.
 
 Jegyezd fel a megbánt mondataidat és lépéseidet, és hogy mi volt előtte: fáradtság, harag, siker, éhség.
 
@@ -209,4 +209,4 @@ Hetente egyszer csinálj valami apró, visszafordítható dolgot, amit eddig hal
 
 [magyarázat] A három állításból álló kérdőív a döntési stílust csak durván jelzi, és a pontszám függ attól, milyen döntésre gondolsz válaszolás közben.
 
-Mindez korlátozott: a magyar szöveg ellenőrizetlen, a beosztás házi megegyezés, és egy erősség magas vagy alacsony értéke nem ítélet rólad. Ha a döntésképtelenség vagy a megbánástól való rettegés mindennapjaidat nehezíti, pszichológus vagy pszichoterapeuta segíthet. Ha a helyzet elviselhetetlenné válik, hívd a 116-123-at, a Lelki Elsősegély Telefonszolgálatot; közvetlen veszélyben pedig a 112 a megfelelő szám.
+Az eredmények korlátai: a magyar szöveget nem ellenőrizte senki, a sávok házi beosztások, és az óvatosság értéke, legyen magas vagy alacsony, rólad mint emberről nem mond ítéletet. Ha a döntésképtelenség vagy a megbánástól való félelem megkeseríti a napjaidat, pszichológus vagy pszichoterapeuta tud segíteni. Ha már nem bírod, a Lelki Elsősegély Telefonszolgálat a 116-123-on hívható, közvetlen veszély esetén pedig a 112.

@@ -17,7 +17,7 @@ const band=t=>t<=16?{l:'Valószínű álmatlanság',c:'#e11d48'}:t<=24?{l:'Köze
 makeTest({
   id:'sci',key:'sci-responses-v1',name:'Alvásminőség (SCI)',c1:'#2563eb',c2:'#7c3aed',
   tab:'Alvás',tabSub:'SCI · 8 item',scale:[],
-  header:{status:'valid',statusText:'Validált skála · Espie és mtsai (2014)',
+  header:{status:'valid',statusText:'Az eredeti skála validált · Espie és mtsai (2014) · a helyi fordítás nem validált',
     eyebrow:'Sleep Condition Indicator · Colin A. Espie',
     title:'Mennyire jól <em style="color:#60a5fa">alszol</em>',
     lead:'Az SCI az álmatlanság (inszomnia) nemzetközi diagnosztikai szempontjaira épülő rövid kérdőív: elalvás, éjszakai ébrenlét, gyakoriság, minőség, nappali hatás és időtartam. Arra is jó, hogy a változást kövesd, ha valamit módosítasz az alvásodon.',
@@ -44,7 +44,7 @@ const band=t=>t>=16?{l:'Súlyos nappali álmosság',c:'#e11d48'}:t>=13?{l:'Köze
 makeTest({
   id:'ess',key:'ess-responses-v1',name:'Nappali álmosság (Epworth)',c1:'#7c3aed',c2:'#2563eb',
   tab:'Álmosság',tabSub:'Epworth · 8 helyzet',scale:ESS_SCALE,
-  header:{status:'valid',statusText:'Validált skála · Johns (1991)',
+  header:{status:'valid',statusText:'Az eredeti skála validált · Johns (1991) · a helyi fordítás nem validált',
     eyebrow:'Epworth Sleepiness Scale · Murray W. Johns',
     title:'Mennyire vagy <em style="color:#a78bfa">álmos</em> napközben',
     lead:'Az Epworth-skála azt méri, mekkora eséllyel bóbiskolnál el hétköznapi helyzetekben. Nem a fáradtságot (kimerültség, energiahiány), hanem a tényleges <strong>elalvási hajlamot</strong>. Magas értéke gyakran alvási apnoe, kevés alvás vagy más alvászavar jele.',
@@ -69,7 +69,7 @@ const band=m=>m>=4?{l:'Elfogadó, értékelő testkép',c:'#34d399'}:m>=3?{l:'Ve
 makeTest({
   id:'bas',key:'bas2-responses-v1',name:'Testkép (BAS-2)',c1:'#10b981',c2:'#d4a017',
   tab:'Testkép',tabSub:'BAS-2 · 10 item',scale:BAS_SCALE,
-  header:{status:'valid',statusText:'Validált skála · Tylka & Wood-Barcalow (2015)',
+  header:{status:'valid',statusText:'Az eredeti skála validált · Tylka & Wood-Barcalow (2015) · a helyi fordítás nem validált',
     eyebrow:'Body Appreciation Scale-2 · Tracy L. Tylka & Nichole L. Wood-Barcalow',
     title:'Hogyan viszonyulsz a <em style="color:#10b981">testedhez</em>',
     lead:'A BAS-2 nem azt kérdezi, mennyire vagy elégedett a kinézeteddel, hanem a <strong>pozitív testképet</strong>: mennyire tiszteled, fogadod el és figyeled a tested szükségleteit, függetlenül attól, hogy megfelel-e az elvárt ideálnak. Nőknek és férfiaknak egyaránt.',

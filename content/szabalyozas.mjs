@@ -12,7 +12,7 @@ const bandIPS=t=>t>=37?{l:'Nagyon erős halogatás',c:'#fb7185'}:t>=28?{l:'Erős
 makeTest({
   id:'ips',key:'ips-responses-v1',name:'Halogatás (IPS)',c1:'#fbbf24',c2:'#f97316',
   tab:'Halogatás',tabSub:'IPS · 9 item',scale:SCALE5,
-  header:{status:'valid',statusText:'Validált skála · Steel (2010)',
+  header:{status:'valid',statusText:'Az eredeti skála validált · Steel (2010) · a helyi fordítás nem validált',
     eyebrow:'Irrational Procrastination Scale · Piers Steel (2010)',
     title:'Mennyit <em style="color:#fbbf24">halogatsz</em>',
     lead:'Steel definíciója szerint a halogatás <strong>önkéntes késleltetés annak ellenére, hogy tudod: rosszabbul jársz vele</strong>. Nem a tervezett várakozás vagy a stratégiai prioritizálás, hanem az irracionális halasztás. Az IPS ennek a legrövidebb, jól validált mérőeszköze.',
@@ -46,7 +46,7 @@ const bandM=m=>m>=3.5?'jelentős nehézség':m>=2.5?'mérsékelt nehézség':'ke
 makeTest({
   id:'ders',key:'ders-sf-responses-v1',name:'Érzelemszabályozás (DERS-SF)',c1:'#fb7185',c2:'#a78bfa',
   tab:'Érzelemszabályozás',tabSub:'DERS-SF · 18 item',scale:FREQ5,
-  header:{status:'valid',statusText:'Validált skála · Kaufman és mtsai (2016)',
+  header:{status:'valid',statusText:'Az eredeti skála validált · Kaufman és mtsai (2016) · a helyi fordítás nem validált',
     eyebrow:'Difficulties in Emotion Regulation Scale – Short Form · Gratz & Roemer (2004), Kaufman et al. (2016)',
     title:'Hol akad el az <em style="color:#fb7185">érzelemszabályozás</em>',
     lead:'A DERS a legszélesebb körben használt mérőeszköz arra, <strong>milyen ponton</strong> nehéz szabályozni az érzelmeket: észrevenni őket, elfogadni, megérteni, vagy felzaklatott állapotban is célirányosan működni. A rövid forma 6 területet mér, területenként 3 tétellel.',
@@ -91,7 +91,7 @@ const band=m=>m>=3.51?{l:'Magas önegyüttérzés',c:'#34d399'}:m>=2.5?{l:'Köze
 makeTest({
   id:'scs',key:'scs-sf-responses-v1',name:'Önegyüttérzés (SCS-SF)',c1:'#34d399',c2:'#2dd4bf',
   tab:'Önegyüttérzés',tabSub:'SCS-SF · 12 item',scale:FREQ5,
-  header:{status:'valid',statusText:'Validált skála · Raes és mtsai (2011)',
+  header:{status:'valid',statusText:'Az eredeti skála validált · Raes és mtsai (2011) · a helyi fordítás nem validált',
     eyebrow:'Self-Compassion Scale – Short Form · Neff (2003), Raes et al. (2011)',
     title:'Hogyan bánsz magaddal, <em style="color:#34d399">amikor elbuksz</em>',
     lead:'Kristin Neff modellje szerint az önegyüttérzés három pár ellentétből áll: <strong>önkedvesség vagy önítélkezés</strong>, <strong>közös emberi tapasztalat vagy elszigeteltség</strong>, <strong>tudatos jelenlét vagy túlazonosulás</strong>. A kutatások szerint nem a gyengeség jele: a magas önegyüttérzés több kitartással és kevesebb halogatással jár, mint a kemény önkritika.',
@@ -126,7 +126,7 @@ const S={
 makeTest({
   id:'tfeq',key:'tfeq-r18-responses-v1',name:'Evési viselkedés (TFEQ-R18)',c1:'#2dd4bf',c2:'#60a5fa',
   tab:'Evési viselkedés',tabSub:'TFEQ-R18 · 18 item',
-  header:{status:'valid',statusText:'Validált skála · Karlsson és mtsai (2000)',
+  header:{status:'valid',statusText:'Az eredeti skála validált · Karlsson és mtsai (2000) · a helyi fordítás nem validált',
     eyebrow:'Three-Factor Eating Questionnaire – R18 · Stunkard & Messick (1985), Karlsson et al. (2000)',
     title:'Mit csinál az evés, <em style="color:#2dd4bf">amikor feszült vagy</em>',
     lead:'A TFEQ-R18 három evési mintát mér: <strong>érzelmi evés</strong> (evés érzelmekre válaszul), <strong>kontrollálatlan evés</strong> (a kontroll elvesztésének érzése) és <strong>kognitív visszafogás</strong> (tudatos korlátozás). Itt nem a diéta a kérdés, hanem az, hogy az evés milyen szerepet kap a feszültségszabályozásban.',

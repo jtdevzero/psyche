@@ -19,7 +19,7 @@ const ST={
 makeTest({
   id:'las',key:'las-responses-v1',name:'Szeretetstílus (LAS-SF)',c1:'#fb7185',c2:'#f472b6',
   tab:'Szeretetstílus',tabSub:'LAS-SF · 24 item',scale:SCALE5,
-  header:{status:'valid',statusText:'Validált kutatási skála · magyar adaptáció',
+  header:{status:'valid',statusText:'Kutatási skála eredetije · a helyi fordítás nem validált',
     eyebrow:'Love Attitudes Scale – Short Form · Hendrick, Hendrick & Dicke (1998)',
     title:'Hat <em style="color:#fb7185">szeretetstílus</em>',
     lead:'John Alan Lee (1973) színelmélete szerint a szerelemnek nem egy fajtája van, hanem hat alapstílusa, amelyek keverednek. Hendrick és Hendrick ezekből építette meg a <strong>Love Attitudes Scale</strong>-t, a szeretetstílus-kutatás standard mérőeszközét. A rövid forma stílusonként 4 tételt tartalmaz.',

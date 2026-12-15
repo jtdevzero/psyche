@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] A hat kérdés között olyan is van, hogy mennyire nehéz egy munka utolsó simításait befejezni, és olyan is, hogy mennyire érzed magad hajtva egy belső motortól. Elsőre szokásos hétköznapi dolgoknak tűnnek, mégis erre a hatra épül az egész kérdőív szűrő része.
 
-[modell] Az ASRS v1.1 kérdőív első hat kérdése alkotja az A részt. Itt nem pontokat adunk össze: tételenként dől el, hogy a válaszod átlépte-e a hozzá tartozó szintet, és a jelzett tételek száma lehet 0-tól 6-ig. Szűrő, nem diagnózis; a magyar fordítás validációját nem találtam.
+[modell] Az ASRS v1.1 elejéről a hat kérdés adja az A részt. Pontösszeg helyett itt minden tételnél azt nézzük, eléri-e a válaszod a tételhez rendelt szintet; a jelzett tételek száma így 0 és 6 között lehet. Szűrésre való, diagnózisra nem, és a magyar fordítás validálását nem találtam.
 
 [kérdés] Melyik a hat közül az, amelyiknél a válaszodat a legnehezebb volt megadni, és miért?
 
@@ -24,13 +24,13 @@ A platformon az A rész az 1–6. kérdés: négy figyelmi (az utolsó részlete
 
 [kutatás] A szerzők azt a hat kérdést választották ki, amely a legközelebb állt a klinikusok vak megítéléséhez; 154 fős mintán ez 68,7% érzékenységet és 99,5% fajlagosságot adott, felülmúlva az egész tizennyolc tételt (Kessler és mtsai, 2005). Egy 668 fős egészségbiztosítói mintán az AUC 0,90 lett (Kessler és mtsai, 2007).
 
-A tételenkénti szintek és a „négy jelzett tétel” szabály a platform alkalmazása; a közzétett WHO-útmutatóval való egyezést itt PubMed-forrással nem tudtam ellenőrizni, ezért [modell] rétegű. A magyar változat nem validált. A szám azt adja meg, hány tételnél jelzel gyakori nehézséget; hogy mi áll mögötte, abból nem derül ki.
+A tételenkénti szintek és a „négy jelzett tétel” szabály a platform alkalmazása; a közzétett WHO-útmutatóval való egyezést itt PubMed-forrással nem tudtam ellenőrizni, ezért [modell] rétegű. A magyar nyelvű változatot nem validálták. A szám csak azt rögzíti, hány tételnél jeleztél gyakori nehézséget; az okáról semmit sem mond.
 
 ## Hogyan működik {d}
 
 A szűrő logikája az, hogy a nehézségek bármely csoportja közül a legjobban elválasztó hat tétel elég a „érdemes-e tovább nézni” kérdéshez. Ezért az A rész gyors, de szűk: a tizenkét további tétel részleteit nem tartalmazza.
 
-[kutatás] A hat tétel az eredeti tizennyolcból stepwise logisztikus regresszióval került ki, nem elmélet, hanem a klinikai besorolással való egyezés alapján (Kessler és mtsai, 2005). Ennek következménye, hogy a kiválasztott tételek között mozgásos és figyelmi is van, de a kérdőív nem mutatja meg külön, melyik tünetcsoportról van szó; ezt az asrs.inatt és az asrs.hyper fejezet bontja.
+[kutatás] A hat tétel az eredeti tizennyolcból stepwise logisztikus regresszióval került ki, nem elmélet, hanem a klinikai besorolással való egyezés alapján (Kessler és mtsai, 2005). Ennek következménye, hogy a kiválasztott tételek között mozgásos és figyelmi is van, de külön nem látszik, melyik tünetcsoportból származik a jelzés; ezt az asrs.inatt és az asrs.hyper fejezet bontja szét.
 
 [magyarázat] A „jelzett tételek” szám ezért inkább kapu, mint mérőszalag: a négy és az öt között nincs kimutatott éles törés, csak a küszöb egyik és másik oldala.
 
@@ -64,11 +64,11 @@ Inkább a hosszú, szabályozott ülős helyzetekben (megbeszélés, előadás, 
 
 ## Erősségek és vakfoltok
 
-A tételek mögött gyakran ott van az energia, a gyors ötletek és a sok irányú érdeklődés. A vakfolt, hogy a hat kérdés egyetlen számba sűríti az életed, és ebből a szám kicsinyítheti, de el is nagyíthatja a valóságot. Az alacsony jelzett szám nem jelenti, hogy nincs nehézséged: lehet, hogy a tünetek eloszlása éppen a hat tételen kívül esik.
+A tételek mögött sokszor lendület, gyorsan pörgő ötletek és sokfelé húzó érdeklődés áll. A vakfolt, hogy a hat kérdés egyetlen számba sűríti az életed, és ebből a szám kicsinyítheti, de el is nagyíthatja a valóságot. Alacsony jelzett számból nem következik, hogy nincs nehézséged: lehet, hogy a tünetek eloszlása éppen a hat tételen kívül esik.
 
 ## Megkülönböztetés
 
-**A rész és B rész.** A hatos szűrő önmagában a gyors kérdés, a B rész részletez; a kettő együtt sem diagnózis (asrs.partB). **Tünetek és kialvatlanság.** Pihent állapotban újra kitöltve más szám jöhet ki. **Tünetek és szorongás.** A „hajt egy motor” érzés szorongásból is származhat. **ADHD és más állapotok.** Ezt részletes interjúban, a gyerekkori működéssel együtt tudja szakember megkülönböztetni (Kooij és mtsai, 2019).
+**A rész és B rész.** A hatos szűrő önmagában a gyors kérdés, a B rész részletez; a kettő együtt sem diagnózis (asrs.partB). **Tünetek és kialvatlanság.** Pihent állapotban újra kitöltve más szám jöhet ki. **Tünetek és szorongás.** A „hajt egy motor” érzés szorongásból is származhat. **ADHD és más állapotok.** A szétválasztáshoz szakember kell, hosszabb interjúval és a gyerekkori működés áttekintésével (Kooij és mtsai, 2019).
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -105,7 +105,7 @@ Dániel három tételt jelzett. A vizsgaidőszakban alig alszik, és a „motor 
 Gizella két tételt jelzett, mindkettőt a felejtésnél. Aggódik, hogy ez más jel.
 
 > „Az időpontokat felejtem el. Ez ADHD, vagy az öregedés?”
-> „Ezt egy kérdőív nem tudja megmondani. Az orvos a testi okokat is átnézi.”
+> „Ennyiből még semmi sem dől el. Az orvos a testi lehetőségeket is végignézi.”
 
 [példa] Gizella a háziorvossal megbeszéli a felejtést, és közben naptárba írja az időpontokat. A szűrő nem válasz, csak ok a kérdésre.
 
@@ -122,23 +122,23 @@ Mind rövid; ha szégyent kelt a segítség helyett, hagyd abba.
 
 ### 1. A hat tétel újraolvasása
 
-*Cél:* a számból tartalom. *Idő:* 5 perc. Mindegyik jelzett tételhez írj egy konkrét helyzetet. *Vigyázz:* ne magyarázd, csak írd le.
+*Mire szolgál:* a számból tartalom. *Időtartam:* 5 perc. Mindegyik jelzett tételhez írj egy konkrét helyzetet. *Vigyázz:* ne magyarázd, csak írd le.
 
 ### 2. Mozgás-szünet
 
-*Cél:* a nyugtalanság levezetése. *Idő:* 3 perc. Ülős helyzet előtt vagy közben állj fel, mozdulj meg. *Vigyázz:* ne tekintsd teljesítménynek.
+*Mire szolgál:* a nyugtalanság levezetése. *Időtartam:* 3 perc. Ülős helyzet előtt vagy közben állj fel, mozdulj meg. *Vigyázz:* ne tekintsd teljesítménynek.
 
 ### 3. Befejezési lista
 
-*Cél:* az utolsó lépés láthatóvá tétele. *Idő:* 10 perc. Három félbemaradt dolog mellé jegyezd fel, mi lenne még hátra.
+*Mire szolgál:* az utolsó lépés láthatóvá tétele. *Időtartam:* 10 perc. Három félbemaradt dolog mellé jegyezd fel, mi lenne még hátra.
 
 ### 4. Eredmény megosztása
 
-*Cél:* külső nézőpont. *Idő:* 10 perc. Mondd el valakinek, mit mért a szűrő és mit nem.
+*Mire szolgál:* külső nézőpont. *Időtartam:* 10 perc. Mondd el valakinek, mit mért a szűrő és mit nem.
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a hat kérdés által érintett nehézség régóta fennáll, és tartósan akadályoz, pszichiátertől vagy klinikai szakpszichológustól kérj alapos kivizsgálást. Ha közben elnehezül a hangulatod, vagy önsértés jut eszedbe, hívd a Lelki Elsősegélyt a 116-123-on; ha azonnali veszély van, a 112 a megfelelő szám.
+Ha a hat kérdés által érintett nehézség már régóta jelen van, és tartósan akadályoz, kérj alapos kivizsgálást pszichiátertől vagy klinikai szakpszichológustól. Ha közben lehangolódsz, vagy önsértés jut eszedbe, beszélhetsz a 116-123-as Lelki Elsősegély Telefonszolgálat munkatársával; közvetlen veszélynél a 112 a helyes szám.
 
 ## Szakirodalom és korlátok {d}
 

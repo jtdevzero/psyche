@@ -12,21 +12,21 @@ updated: 2026-12-15
 
 ## Röviden {r}
 
-[példa] Egy hónapja ismerkedtek, és Bence már a második estén azon kapja magát, hogy a lány minden mondatát újrajátssza a fejében. A közös vacsora alatt úgy érezte, mintha régóta ismernék egymást. A testi vonzalom is erős, és a lány pont olyan, amilyennek valaha elképzelte a társát.
+[példa] Egy hónapja ismerkedtek, és Bence már a második estén azon veszi észre magát, hogy a lány minden mondatát újrajátssza a fejében. A közös vacsora alatt úgy érezte, mintha régóta ismernék egymást. A testi vonzalom is erős, és a lány pont olyan, amilyennek valaha elképzelte a társát.
 
-[modell] A szerelemstílusok elmélete szerint az Eros a szerelem erős vonzalomra és gyors érzelmi egymásra találásra épülő változata. A mi változatunkban négy állítás mér belőle: a testi „kémia”, az „egymásnak teremtettség” érzése, a kölcsönös megértés és az, hogy a társ megfelel a külső ideálodnak. A magas szám azt jelzi, hogy a jelenlegi kapcsolatodat sokat áthatja ez a lángolás, nem azt, hogy a kapcsolatod jó vagy rossz.
+[modell] A szerelemstílusok elmélete szerint az Eros a szerelem erős vonzalomra és gyors érzelmi egymásra találásra épülő változata. A mi változatunkban négy állítás mér belőle: a testi „kémia”, az „egymásnak teremtettség” érzése, a kölcsönös megértés és az, hogy a társ megfelel a külső ideálodnak. Ha magas az eredményed, a mostani kapcsolatodban sok a lángolás; azt viszont nem mondja meg, hogy jó vagy rossz-e ez a kapcsolat.
 
 [kérdés] Melyik pillanatban éreztél utoljára olyan erős összhangot egy másik emberrel, hogy az szinte magától értetődőnek tűnt?
 
 ## Mit mér a skála, és mit nem {d}
 
-Az Eros-skála a felületen négy tétel átlaga, 1 (egyáltalán nem) és 5 (teljesen) között. Nincs közte fordított tétel, ezért a magasabb válasz mindig a szenvedélyesebb, testi-érzelmi összhangot hangsúlyozó élményt jelenti. A tételek a jelenlegi (vagy legutóbbi, illetve elképzelt) kapcsolatodra vonatkoznak, nem a „szerelemre általában”.
+Az Eros-pontszám az oldalon négy tétel átlaga, az 1-es (egyáltalán nem) és az 5-ös (teljesen) válasz között mozog. Nincs közte fordított tétel, ezért a magasabb válasz mindig a szenvedélyesebb, testi-érzelmi összhangot hangsúlyozó élményt jelenti. A tételek a jelenlegi (vagy legutóbbi, illetve elképzelt) kapcsolatodra vonatkoznak, nem a „szerelemre általában”.
 
-[kutatás] A mérőeszköz hátterét a Love Attitudes Scale adja, amelynek rövid változatairól egy tajvani közlemény úgy számol be, hogy Hendrick, Hendrick és Dicke egy 24 tételes (altípusonként 4) és egy 18 tételes (altípusonként 3) formát mutatott be, és a tajvani 460 fős mintán a szerző az eredeti vizsgálathoz hasonló szerkezetet talált (Huang, 1999).
+[kutatás] A mérőeszköz hátterét a Love Attitudes Scale adja, amelynek rövid változatairól egy tajvani közlemény úgy számol be, hogy Hendrick, Hendrick és Dicke egy 24 tételes (altípusonként 4) és egy 18 tételes (altípusonként 3) formát mutatott be, és 460 tajvani válaszolónál a szerző az eredeti vizsgálathoz hasonló szerkezetet talált (Huang, 1999).
 
-[magyarázat] Vagyis a rövid forma más kultúrában is működött. A magyar változat validációját viszont nem találtam, a mi szövegünk saját fordítás: tételenként senki nem vetette össze az angollal, és referenciaadat sincs mögötte.
+[magyarázat] Vagyis a rövid forma más kultúrában is működött. A magyar változat validációját viszont nem találtam, a szöveget mi fordítottuk, tételről tételre senki nem vetette össze az angol eredetivel, referenciaadat pedig nincs hozzá.
 
-Ennyire kevés kérdésnél egy-egy válasz akár egy egész ponttal elviszi az átlagot, ezért a tizedeken ne rágódj. Az eredmény nem árulja el, mennyire vagy szerelmes, meddig fog tartani a kapcsolat, és mit érez a másik. Nem diagnózis, és nem is a kapcsolatod értékelése. A sávhatárokat mi állapítottuk meg, nincs mögöttük publikált érték.
+Ennyire kevés kérdésnél egy-egy válasz akár egy egész ponttal elviszi az átlagot, ezért a tizedeken ne rágódj. Az eredményből nem derül ki, mennyire vagy szerelmes, tart-e majd a kapcsolat, és mit érez a másik. Diagnózisnak sem jó, a kapcsolatod értékelésének sem. A sávhatárokat mi húztuk meg, publikált érték nincs mögöttük.
 
 ## Hogyan működik {d}
 
@@ -36,23 +36,23 @@ A kör gyakran így épül: a vonzalom erős érzelmi jelzést ad, a jelzésre k
 
 [kutatás] Egy amerikai vizsgálatra hivatkozó brit replikáció szerint azok az egyetemisták, akik azt mondták, hogy jelenleg szerelmesek, magasabb Eros- és Agape-pontszámot, alacsonyabb Ludus-pontszámot mutattak (Erwin, 1999).
 
-[kutatás] Hammock és Richardson vizsgálatában az Eros, az Agape és a Mania a kapcsolat felbomlásakor jelentkező negatív érzelmekkel járt együtt (Hammock és Richardson, 2011).
+[kutatás] Hammock és Richardson szakításokat vizsgáló munkájában az Eros, az Agape és a Mania egyaránt negatív érzelmekkel járt együtt a kapcsolat végén (Hammock és Richardson, 2011).
 
-[magyarázat] A kettő együtt azt a hétköznapi tapasztalatot erősíti, hogy az erős érzelmi bevonódás öröm is, kiszolgáltatottság is. Egy keresztmetszeti vizsgálat azonban nem mondja meg, hogy az Eros okozza-e a későbbi fájdalmat.
+[magyarázat] A kettő együtt azt a hétköznapi tapasztalatot erősíti, hogy az erős érzelmi bevonódás öröm is, kiszolgáltatottság is. Egy keresztmetszeti vizsgálat azonban azt nem dönti el, hogy az Eros okozza-e a későbbi fájdalmat.
 
 Fontos: az Eros nem azonos az idealizálással. A kérdőív a saját percepciódat méri, a társ tényleges tulajdonságait nem.
 
 ## Honnan alakulhat ki {d}
 
-Több útvonal lehetséges, és egyik sem biztos. [modell] Egyik a tapasztalat: aki korábban megélte, hogy a közelség biztonságos és jó, könnyebben enged a vonzalomnak. Másik a kötődési mintázat: Hazan és Shaver 1987-es munkája szerint a felnőtt szerelem egy kötődési folyamat, és az, ahogy átéled, összefügghet a kapcsolati mintáiddal. Harmadik a kulturális forgatókönyv: az „egymásnak teremtve” kép mozikból, dalokból, családi történetekből is épülhet. Negyedik az aktuális helyzet: egy új kapcsolat eleje természetesen intenzívebb.
+Többféle út vezethet ide, egyik sem biztos. [modell] Egyik a tapasztalat: aki korábban megélte, hogy a közelség biztonságos és jó, könnyebben enged a vonzalomnak. Másik a kötődési mintázat: Hazan és Shaver 1987-es tanulmánya szerint a felnőtt szerelem egy kötődési folyamat, és az, ahogy átéled, összefügghet a kapcsolati mintáiddal. Harmadik a kulturális forgatókönyv: az „egymásnak teremtve” kép mozikból, dalokból, családi történetekből is épülhet. Negyedik az aktuális helyzet: egy új kapcsolat eleje természetesen intenzívebb.
 
-[kutatás] Egy 439 fős, 15 és 89 év közötti mintán a szerelemtípusokat a kor és az életelégedettség is magyarázta, az elégedettség azonban erősebb előrejelző volt, mint a kor (Clemente és mtsai, 2020).
+[kutatás] A 15 és 89 év közötti, 439 fős mintán a szerelemtípusok különbségeit a kor és az életelégedettség egyaránt magyarázta; az életelégedettség előrejelző ereje nagyobb volt a koré (Clemente és mtsai, 2020).
 
-[magyarázat] Ebből nem következik, hogy az Eros az évekkel halványul, vagy hogy az elégedettek szenvedélyesebbek: a stílus és az életminőség egyszerűen együtt mozoghat.
+[magyarázat] Ez nem jelenti azt, hogy az Eros az évekkel halványul, vagy hogy az elégedettek szenvedélyesebbek: a stílus és az életminőség egyszerűen együtt mozoghat.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-Az Eros mögött a felismerés és az érintettség szükséglete állhat: hogy valaki lásson, és te is lásd őt. A belső feszültség ott keletkezik, ahol a szenvedély igazolást kellene adjon valamire, amire más kellene. Például: „ha ennyire erős, biztosan jó nekünk”, vagy ellenkezőleg: „ha elhalványul, vége”. A stílus magában nem hordoz konfliktust, a jelentés az, amit ráteszel.
+Az Eros mögött a felismerés és az érintettség szükséglete állhat: hogy valaki lásson, és te is lásd őt. A feszültség akkor jön, ha a szenvedélytől olyasmit várunk, amihez más is kellene. Például: „ha ennyire erős, biztosan jó nekünk”, vagy ellenkezőleg: „ha elhalványul, vége”. A stílus magában nem hordoz konfliktust, a jelentés az, amit ráteszel.
 
 ## Tipikus automatikus gondolatok
 
@@ -64,7 +64,7 @@ Az Eros mögött a felismerés és az érintettség szükséglete állhat: hogy 
 
 ## Aktiváló helyzetek és fenntartó körök
 
-[modell] Az Eros erősebben jelenik meg új ismeretségben, hosszú távollét utáni újratalálkozáskor, közös élmény (utazás, buli, nehézség) után, és olyankor, amikor a hétköznapok szürkék. Fenntartó körré akkor válhat, ha a kapcsolat értékét kizárólag az intenzitás méri: az intenzitás ingadozik, és minden lecsendesedés vészjelzésnek látszik. Ilyenkor vagy új ingert keresel, vagy kételkedni kezdesz, miközben a szerelem csendesebb formára váltott.
+[modell] Az Eros erősebben jelenik meg új ismeretségben, hosszú távollét utáni újratalálkozáskor, közös élmény (utazás, buli, nehézség) után, és olyankor, amikor a hétköznapok szürkék. Körforgássá az válik, ha a kapcsolat értékét kizárólag az intenzitás méri: az intenzitás ingadozik, és minden lecsendesedés vészjelzésnek látszik. Ilyenkor vagy új ingert keresel, vagy kételkedni kezdesz, miközben a szerelem csendesebb formára váltott.
 
 ## Életterületek
 
@@ -86,11 +86,11 @@ Az Eros mögött a felismerés és az érintettség szükséglete állhat: hogy 
 
 ## Megkülönböztetés
 
-**Eros és Mania.** Az Erosban a vonzalom többnyire örömteli, a Maniában szorongó és birtokló. A kettő együtt is megjelenhet.
+**Eros és Mania.** Az Erosban a vonzalom többnyire örömteli, a Maniában szorongó és birtokló. Előfordul, hogy egyszerre vannak jelen.
 
 **Eros és Agape.** Az Eros a közös izgalmat hangsúlyozza, az Agape azt, hogy adni akarsz.
 
-**Eros és kötődési szorongás.** Az ECR szorongás-alskálája (ecr.anx) az elhagyástól való félelmet tapogatja, az Eros a vonzalom erejét; egyik sem helyettesíti a másikat.
+**Eros és kötődési szorongás.** Az ECR elhagyástól való félelmet mérő alskálája (ecr.anx) és az Eros más kérdést tesz fel: az egyik a félelemre, a másik a vonzalom erejére kérdez.
 
 **Eros és szerelmi rajongás (limerencia).** Ez utóbbi egyoldalú lehet, az Eros-tételek viszont a meglévő kapcsolatról szólnak.
 
@@ -102,7 +102,7 @@ Az alábbi sávok csak az oldal saját beosztásai, nem normák. Amit látsz, n�
 
 **Közepes (3–4).** A vonzalom és az összhang hol erősebben, hol halkabban van jelen. Ez a legtöbb hosszabb kapcsolat jellemző tartománya, de ebből nem következik semmi.
 
-**Magas és nagyon magas (4 fölött).** A kapcsolatodat erősen átjárja a testi-érzelmi vonzalom és az összhang élménye. Ez nem jobb és nem rosszabb, csak azt jelzi, hol van most a hangsúly. Érdemes időnként megkérdezni magadtól, mi az, ami az intenzitás mellett tartja a kapcsolatot.
+**Magas vagy nagyon magas (4 fölött).** Kapcsolatodat erősen átjárja a testi-érzelmi vonzalom és az összhang élménye. Ez nem jobb és nem rosszabb, csak azt jelzi, hol van most a hangsúly. Érdemes időnként megkérdezni magadtól, mi az, ami az intenzitás mellett tartja a kapcsolatot.
 
 Egyik sáv sem minősít sem téged, sem a kapcsolatodat.
 
@@ -152,24 +152,24 @@ Ferenc megkéri a gyerekeit, hogy ismerkedjenek meg a társával, és ne csak m�
 
 [kérdés] Kinek a véleményét hallgatnád meg, ha a vonzalom erősebb lenne a kételynél?
 
-**Mit mutat a három történet együtt?** Bencénél a lángolás mellé a barátságot, Ritánál a hétköznapokba szorult vonzalmat, Ferencnél a család aggodalmát kellett összehangolni az örömmel. Az Eros önmagában nem fogalmaz meg útmutatást, csak azt jelzi, mi mozgat.
+**Mit lehet leolvasni a három esetből?** Bencénél a barátságokat, Ritánál a hétköznapok alá szorult vonzalmat, Ferencnél a család aggodalmát kellett az örömmel összeegyeztetni. Az Eros nem mond meg semmit arról, mit tegyél; annyit mutat, hogy mi visz előre.
 
 ## Kommunikációs példák
 
-Megfogalmazási ötletek, amelyeket a saját hangodra szabhatsz.
+Néhány mondat kiindulásnak; csiszold a magad szájára.
 
-- Párodnak, ehelyett: „Már nem vagy olyan, mint régen.” Próbáld így: „Hiányzik az a hangulat, amikor...”
+- Párodnak, a „Már nem vagy olyan, mint régen.” helyett: „Hiányzik az a hangulat, amikor...”
 - Magadnak, ehelyett: „Ha nincs szikra, vége.” Próbáld így: „Mi változott, és mire van most szükségem?”
 - Barátnak: „Új kapcsolatban vagyok, és elbűvöl. Ha túl kevésszer jelentkezem, szólj.”
 - Családnak: „Értem az aggodalmatokat. Mutatom, ki ő nekem.”
 
 ## Gyakorlatok
 
-Négy kipróbálható gyakorlat. Ha valamelyik túl sok feszültséget hoz, hagyd abba, és mondd el egy megbízható embernek.
+Négy gyakorlat következik. Ha bármelyiknél felfeszülsz, állj le, és beszéld meg valakivel, akiben megbízol.
 
 ### 1. Mi az, amit látok?
 
-*Cél:* észrevenni, mi megfigyelés és mi képzelet. *Idő:* egy hét, napi két perc.
+*Cél:* észrevenni, mi megfigyelés és mi képzelet. *Időkeret:* egy hét, naponta két perc.
 
 Írj fel három dolgot, amit a társadban valóban megfigyeltél (viselkedés, nem benyomás), és egyet, amit csak elképzelsz róla.
 
@@ -181,11 +181,11 @@ Négy kipróbálható gyakorlat. Ha valamelyik túl sok feszültséget hoz, hagy
 
 Meséld el egymásnak, mi tetszett meg az elején. Figyeld meg, melyik mondat ma is igaz.
 
-*Vigyázz:* ha a történet fájdalmat hoz, hagyd abba, és ne erőltesd.
+*Vigyázz:* ha az emlék fájni kezd, tedd félre, nem kell végigmenni rajta.
 
 ### 3. A csendes esték
 
-*Cél:* meglátni az összhangot a hétköznapokban. *Idő:* két hét, heti egy este.
+*Cél:* meglátni az összhangot a hétköznapokban. *Időkeret:* két hét, hetente egy este.
 
 Szervezz egy estét kevés programmal, csak együttléttel. Utána egy mondatban írd le, mit éreztél.
 
@@ -201,10 +201,10 @@ Tarts meg egy rendszeres időpontot saját programra vagy baráti találkozóra.
 
 ## Mikor érdemes segítséget kérni?
 
-Az erős vonzalom nem baj. Akkor fordulj szakemberhez, ha a lángolás hetek-hónapok óta felborítja az alvásodat vagy a munkádat, ha egy szakítás elviselhetetlen fájdalmat hagy, vagy ha a kapcsolatban megalázás, fenyegetés, erőszak történik. Pszichológus, párterapeuta, háziorvos egyaránt jó első lépés. Ha elveszettnek érzed magad, vagy bántani akarnád magad, a 116-123-as Lelki Elsősegély vonalon bármikor beszélhetsz valakivel, ez ingyenes; közvetlen veszélynél tárcsázd a 112-t.
+Az erős vonzalom önmagában nem baj. Szakemberhez akkor érdemes fordulnod, ha a lángolás hetek-hónapok óta felborítja az alvásodat vagy a munkádat, ha egy szakítás elviselhetetlen fájdalmat hagy, vagy ha a kapcsolatban megalázás, fenyegetés, erőszak történik. Első lépésnek jó a pszichológus, a párterapeuta és a háziorvos is. Ha reménytelennek érzed a helyzetet, vagy önsértésre gondolsz, a Lelki Elsősegély Telefonszolgálaton (116-123) bármikor, ingyen beszélhetsz valakivel; közvetlen veszélyben hívd a 112-t.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Felhasznált munkák: a rövidített skála (Huang, 1999), a szerelmes és nem szerelmes csoportok különbsége (Erwin, 1999), a felbomlás érzelmei (Hammock és Richardson, 2011), a házasok és egyedülállók összehasonlítása (Benfante és mtsai, 2024), kor és elégedettség (Clemente és mtsai, 2020), a kötődéselmélet kiindulópontja (Hazan és Shaver, 1987), Bingöl és munkatársai (2023) nyugvó depressziójú betegeken talált alacsonyabb szenvedélyes-szerelem értéke, valamint Neto (2002) vizsgálata, amelyben a stílusokhoz rendelt színek nem igazolták Lee eredeti színanalógiáját.
+[kutatás] Ezekre építettem: a rövidített skála (Huang, 1999), a szerelmes és nem szerelmes csoportok különbsége (Erwin, 1999), a szakítás érzelmei (Hammock és Richardson, 2011), házasok és egyedülállók (Benfante és mtsai, 2024), az életkor és az elégedettség szerepe (Clemente és mtsai, 2020), a kötődéselméleti kiindulópont (Hazan és Shaver, 1987), Bingöl és munkatársai (2023) nyugvó depressziójú betegeken talált alacsonyabb szenvedélyes-szerelem értéke, valamint Neto (2002) vizsgálata, amelyben a stílusokhoz rendelt színek nem igazolták Lee eredeti színanalógiáját.
 
-Az említett adatok egyetemisták és önkéntes online válaszolók átlagairól szólnak, ezért az okokat nem döntik el, és rád sem vonatkoznak automatikusan. Magyar validációt nem találtam, a szöveg saját fordítás, a sávok önkényesek, szakmai szemle nem volt. A szerelemstílus nem személyiségtípus és nem ítélet; más partnerrel mások lehetnek a válaszaid. Ha ez a téma hosszan bánt, vagy önsértésre gondolsz, szólj orvosnak vagy pszichológusnak, hívd a 116-123-at, azonnali veszélynél a 112-t.
+A hivatkozott számok egyetemisták és önkéntes online válaszolók átlagai, így az ok-okozati kérdést nem döntik el, és rád sem érvényesek automatikusan. Magyar validációt nem találtam; a szöveg saját fordításunk, a sávok önkényesek, szakmai szemlén nem esett át. A szerelemstílus nem személyiségtípus és nem ítélet: más partnerrel másként válaszolhatnál. Ha a téma hosszan nyomaszt, vagy önsértésre gondolsz, keress orvost vagy pszichológust, hívd a 116-123-at, közvetlen veszélyben a 112-t.

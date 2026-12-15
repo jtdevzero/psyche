@@ -16,7 +16,7 @@ updated: 2026-12-15
 
 [modell] A barátságosság az Öt Faktor modell azon dimenziója, amely az emberekhez való viszonyulásodat írja le: mennyire bízol másokban, mennyire vagy együttműködő, segítőkész, őszinte és együttérző, és mennyire kerülöd a versengést vagy a konfrontációt. Magas pontszámnál a harmónia, a bizalom és a törődés hangsúlyos. Alacsony pontszámnál a nyíltság, a kritikus szemlélet, a versengés és a saját érdek képviselete.
 
-A pontszám nem az erkölcsi értéked: a barátságos is kihasználható, a „kemény” is lehet igazságos. Az összeg 12 és 60 közé esik, a sávokat a felület állapította meg.
+A szám nem az erkölcsi értékedet méri: a barátságos ember is válhat kihasználhatóvá, a „kemény” is lehet igazságos. Az összeg 12 és 60 között alakul, a sávokat a felület húzta meg.
 
 [magyarázat] A barátságosság nem azonos a függőséggel és a konfliktuskerüléssel, bár ezekkel összefonódhat, és nem azonos a naivitással sem: a bizalom tudatos is lehet.
 
@@ -38,11 +38,11 @@ A két stratégia más-más helyzetekben jár előnnyel. A bizalom és az együt
 
 [példa] Egy új szomszéd átkopog, és elmondja, hogy elromlott a kocsija. Az egyik ember rögtön felajánlja a segítséget. A másik megkérdezi, mire van szükség pontosan, és csak utána dönt. A második nem rosszabb: ő előbb mérlegel.
 
-[kutatás] Thielmann és munkatársai 2020-as metaanalízise 770 vizsgálat és 3523 hatásméret alapján vizsgálta, hogyan jósolják be a személyiségjegyek a proszociális viselkedést kísérleti gazdasági játékokban. A korrelációk −0,18 és 0,26 közé estek. A legtöbb jelentős összefüggés olyan helyzeti lehetőségekhez kapcsolódott, mint a kihasználás lehetősége. A szerzők szerint széles és szűk vonások egyaránt magyarázhatják a viselkedést.
+[kutatás] Thielmann és munkatársai (2020) 770 vizsgálat és 3523 hatásméret alapján elemezték, mennyire jósolják a személyiségjegyek a proszociális viselkedést kísérleti gazdasági játékokban. A korrelációk −0,18 és 0,26 között mozogtak, a legtöbb jelentős összefüggés pedig helyzeti lehetőségekhez, például a kihasználás lehetőségéhez kötődött. A szerzők szerint széles és szűk vonások is magyarázhatják a viselkedést.
 
-[magyarázat] Ez azt jelzi, hogy a személyiségjegyek hatása helyzetfüggő: ugyanaz az ember máshogy viselkedik, ha a kihasználás lehetősége nagyobb. A korrelációk mérsékeltek, vagyis a vonás nem jósolja meg előre, hogy egy konkrét helyzetben mit fogsz tenni.
+[magyarázat] Eszerint a vonások hatása a helyzettől függ: ugyanaz az ember másként viselkedik, ha könnyebb kihasználni a másikat. A korrelációk mérsékeltek, így a vonás nem mondja meg előre, mit teszel egy adott helyzetben.
 
-A barátságosság a helyzettől is függ: ugyanaz az ember a családban lehet nagyon engedékeny, a munkában viszont határozott. Az átlagpontszám mellett érdemes megfigyelni, melyik kapcsolattípusban viselkedsz másképp.
+A barátságosság kontextusfüggő is: valaki a családban nagyon engedékeny, a munkában viszont határozott. Az átlag mellett nézd meg, melyik kapcsolatban viselkedsz másként.
 
 Végül fontos, hogy az önbeszámoló torzulhat: a társas elvárás miatt sokan barátságosabbnak jelölik magukat, mint ahogy viselkednek. Ha lehetséges, kérdezd meg egy közeli embert, szerinte hogyan látod magad, és hasonlítsd össze a két képet.
 
@@ -50,15 +50,15 @@ Az eredmény értelmezésénél érdemes külön nézni a bizalmat és az együt
 
 ## Honnan alakulhat ki {d}
 
-Hogy nálad miért pont ilyen a barátságosság, a kérdőívből nem derül ki. A lehetséges utak összeadódhatnak, de egyik sem biztos.
+A kérdőív nem árulja el, miért éppen ilyen nálad a barátságosság. Az alábbi utak összeadódhatnak, de egyikről sem lehet biztosat állítani.
 
 [kutatás] A személyiségre vonatkozó, több mint százezer résztvevős metaanalízis szerint a személyiségi különbségek 40%-a magyarázható genetikai tényezőkkel, a többit a környezet teszi ki (Vukasović és Bratko, 2015). Az ikervizsgálatok magasabb (0,47), a család- és örökbefogadási vizsgálatok alacsonyabb (0,22) becslést adtak.
 
-[magyarázat] Az átlag nem a te arányod. A barátságosság részben alkati, de a környezet és az élmények is alakítják.
+[magyarázat] Az átlag nem a te személyes arányodat adja meg. A barátságosság részben alkati, de a környezet és az élmények is formálják.
 
-[modell] Az elmélet szerint a barátságosságot erősítheti, ha gyerekként megbízható, törődő felnőttekkel, kölcsönös kapcsolatokkal és az együttműködés példájával találkoztál. Gyengítheti, ha a környezet versengő, kritikus, kiszámíthatatlan vagy kihasználó volt, és a bizalom árat fizetett. Egy másik útvonal a későbbi tapasztalat: a sérülés vagy kihasználás után a gyanakvás védelemmé válhat.
+[modell] Az elmélet szerint erősítheti a barátságosságot, ha gyerekként megbízható, gondoskodó felnőttekkel, kölcsönös kapcsolatokkal és az együttműködés példájával találkoztál. Gyengítheti, ha a környezeted versengő, bíráló, kiszámíthatatlan vagy kihasználó volt, és a bizalomért fizetni kellett. Másik út a későbbi élet: sérülés vagy kihasználás után a gyanakvás védelemmé alakulhat.
 
-[kutatás] Az életpályát vizsgáló, 92 mintás elemzés (Roberts és mtsai, 2006) a hat személyiségkategória közül a barátságosságnál mutatott kimutatható változást csak időskorban, tehát az élet nagy részében viszonylag állandónak tűnt.
+[kutatás] Roberts és munkatársai (2006) 92 mintás életpálya-elemzésében a hat személyiségkategória közül a barátságosság kimutathatóan csak időskorban változott, vagyis az élet nagy részén át viszonylag állandónak látszott.
 
 [magyarázat] Ez csoportátlag. Egyéni élettörténetben, például nehéz kapcsolat után vagy új szerepben, a viselkedés mégis módosulhat, bár a vonás számszerű értéke lassabban mozdul.
 
@@ -68,9 +68,9 @@ A barátságossághoz a kapcsolódás és a biztonság szükséglete tartozik, d
 
 **Magas pontszámnál:** kell a harmónia, a viszonosság és a biztonság, hogy a kedvesség nem vész kárba. Ha ez hiányzik, kihasználtság, bosszúság és kimerültség jelenhet meg.
 
-**Alacsony pontszámnál:** kell az önállóság, az őszinteség és az, hogy a másik is kiálljon magáért. Ha ez hiányzik, elszigetelődés, gyanakvás és magányosság.
+**Alacsony pontszámnál:** fontos az önállóság, az őszinteség, és hogy a másik is kiálljon magáért. Ha ezek hiányoznak, elszigetelődés, gyanakvás és magány következhet.
 
-A belső konfliktus magas pontszámnál a „kedvesnek kell lennem” és a „nekem is vannak igényeim” között feszül. Alacsonynál a „védem magam” és a „közel szeretnék kerülni” között.
+Magas pontszámnál a „kedvesnek kell lennem” és a „nekem is vannak igényeim” ütközik. Alacsonynál a „védem magam” áll szemben a „közel szeretnék kerülni” vággyal.
 
 ## Tipikus automatikus gondolatok
 
@@ -130,7 +130,7 @@ A barátságosság a társas helyzetekben, különösen a konfliktusban, a segí
 
 **Függőség és kötődési szorongás.** A kötődési szorongás a elhagyástól való félelmet írja le, a barátságosság az emberekhez való általános viszonyulást.
 
-**Naivitás és bizalom.** A bizalom lehet tudatos és kontrollált, a naivitás a jelek figyelmen kívül hagyása. A kérdőív nem különbözteti meg a kettőt.
+**Naivitás és bizalom.** A bizalom lehet tudatos, mérlegelt döntés, a naivitás viszont a jelek átnézése. A kérdőív ezt a kettőt nem választja szét.
 
 **Antiszociális működés.** A nagyon alacsony pontszám nem azonos antiszociális viselkedéssel. Egy 175 vizsgálatos, 2010-es metaanalízisben (Kotov és mtsai) a barátságosság és a nyitottság az elemzett diagnózisokkal nagyrészt nem függött össze, a szerhasználati zavar viszont alacsony barátságossággal és fokozott dezinhibícióval járt együtt. Csoportszintű adat, nem diagnosztikai eszköz.
 
@@ -142,7 +142,7 @@ A pontszámot a helyzeted is befolyásolja: tartós konfliktus a munkahelyen vag
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A határok (30 alatt, 31–42, 43 fölött) a felület saját megállapodásai, nincs mögöttük norma.
+A 30 alatti, a 31–42 közötti és a 43 feletti sáv a felület saját beosztása, normán nem alapul.
 
 **Alacsony (30 alatt).** Kritikusabb, versengőbb, nyíltabb stílus. Nem vagy naiv, és nem igazodsz mindenáron mások elvárásaihoz.
 
@@ -150,11 +150,11 @@ A határok (30 alatt, 31–42, 43 fölött) a felület saját megállapodásai, 
 
 **Magas (43 fölött).** Együttműködő, bizalomra hajló, empatikus stílus. A harmónia és a törődés fontos számodra.
 
-Egyik sáv sem jobb a másiknál: azt érdemes eldönteni, hogy a stílusod illik-e a kapcsolataidhoz, és tudsz-e rugalmasan váltani.
+Egyik sáv sem jobb a másiknál. Az a kérdés, hogy a stílusod passzol-e a kapcsolataidhoz, és tudsz-e szükség szerint váltani.
 
 ## A barátságosság hat aspektusa
 
-Ez a lista illusztráció: két tételből nem számítható megbízható aspektuspont.
+A lista csak szemléltet; két tételből megbízható aspektuspont nem számítható.
 
 **Bizalom.** Mennyire feltételezed a jó szándékot. Magasan könnyű az új kapcsolat, de a kihasználás kockázata nő.
 
@@ -170,7 +170,7 @@ Ez a lista illusztráció: két tételből nem számítható megbízható aspekt
 
 ## Határhúzás magas barátságosságnál
 
-A magas pontszámú ember gyakran nehezen mond nemet, mert a kapcsolat megőrzése erősebb, mint a saját igény. A határhúzás készség, nem rideg viselkedés.
+Magas pontszámnál gyakori, hogy nehéz nemet mondani, mert a kapcsolat megtartása erősebb a saját igénynél. A határhúzás készség, nem hidegség.
 
 **Kezdd kicsiben.** Mondj nemet egy alacsony tétű kérésre, például egy meghívásra, amelyre nem vágysz. Figyeld meg a saját érzéseidet és a másik reakcióját.
 
@@ -184,7 +184,7 @@ A magas pontszámú ember gyakran nehezen mond nemet, mert a kapcsolat megőrzé
 
 ## Közelség alacsony barátságosságnál
 
-Az alacsony pontszámú ember gyakran jól megvédi magát, de a közelség nehéz lehet. A kapcsolatépítés ugyanúgy gyakorolható.
+Alacsony pontszámnál sokszor jól megvéded magad, de a közelség nehezebb. A kapcsolódás ugyanúgy gyakorolható.
 
 **A kíváncsiság helyett gyanakvás.** Amikor azt kérdezed, „mit akar ezzel?”, tegyél mellé egy másik kérdést is: „Mi lehet az ártalmatlan magyarázat?” Ez nem naivitás, hanem több nézőpont mérlegelése.
 
@@ -262,7 +262,7 @@ A barátnője megkérdezi:
 > „Hogy tanuljon meg nemet mondani.”
 > „És neked mi tiltja?”
 
-Anna gondolkodik, aztán azt mondja: „Félek, hogy nem szeretnek.” A következő hónapban egyetlen kérésre mond nemet egy rövid, meleg mondattal. A kollégája azt feleli: „Semmi gond, megoldom.” Anna megdöbben a könnyedségen.
+Anna elgondolkodik, aztán kimondja: „Félek, hogy nem szeretnek.” Következő hónapban egyetlen kérésnek mond nemet, rövid, meleg mondattal. A kollégája annyit felel: „Semmi gond, megoldom.” Anna meglepődik, milyen könnyen ment.
 
 Mit érdemes megfigyelni? Anna félelme előbb jött, mint a tapasztalat: a kis nem megmutatta, hogy a következmény enyhébb a jóslatnál.
 
@@ -270,7 +270,7 @@ Mit érdemes megfigyelni? Anna félelme előbb jött, mint a tapasztalat: a kis 
 
 ### Péter, 44 éves, tárgyalási vezető
 
-Péter kiváló tárgyaló: őszinte, határozott, nem hagyja magát. A munkatársai tisztelik, de félnek is tőle. Otthon a felesége azt mondja, hogy „veled nehéz közel kerülni”, és a gyerekei kevesebbet mesélnek neki. Péter azt gondolja, hogy ő csak őszinte.
+Péter kiváló tárgyaló: őszinte, határozott, nem engedi magát. A munkatársai tisztelik, de tartanak tőle. Otthon a felesége szerint „veled nehéz közel kerülni”, a gyerekei pedig kevesebbet mesélnek neki. Péter úgy látja, ő csak őszinte.
 
 [példa] Péternél az alacsony barátságosság a munkában erősség, a családban viszont távolságot teremt. Az őszinteség és a melegség nem zárják ki egymást, de az átállás gyakorlást kíván.
 
@@ -318,15 +318,15 @@ Mondatok, amelyekkel kifejezheted a stílusodat vagy kiegészítheted. Nem elő�
 
 ## Gyakorlatok
 
-Apró kísérletek következnek. Ha közben tartós kimerültség, levertség vagy önsértő gondolat jelentkezik, beszélj meg valakit, és kérj szakmai segítséget.
+Kis próbák jönnek. Ha közben tartós kimerültséget, levertséget vagy önsértő gondolatot tapasztalsz, szólj valakinek, és keress szakmai támogatást.
 
 ### 1. Egy kis nem
 
 *Cél:* a határhúzás gyakorlása magas barátságosságnál. *Idő:* két hét.
 
-Hetente mondj nemet egy alacsony tétű kérésre egy rövid, meleg mondattal. Jegyezd fel, mit éreztél és mi lett belőle.
+Hetente egyszer utasíts vissza egy kis tétű kérést rövid, meleg mondattal. Írd fel, mit éreztél, és mi történt utána.
 
-*Vigyázz:* ha a másik fenyeget vagy megfélemlít, ne magyarázkodj, és kérj külső segítséget.
+*Vigyázz:* ha a másik fenyeget vagy megfélemlít, ne magyarázkodj, hanem kívülről kérj segítséget.
 
 ### 2. A másik jó szándéka
 
@@ -334,7 +334,7 @@ Hetente mondj nemet egy alacsony tétű kérésre egy rövid, meleg mondattal. J
 
 Amikor valaki viselkedése bosszant, írd le három lehetséges ártatlan magyarázatát. Utána dönts, hogy melyiket ellenőrzöd.
 
-*Vigyázz:* a cél nem a naivitás: ha bizonyítékod van a rossz szándékra, bízz benne.
+*Vigyázz:* nem naivitásra törekszel: ha van bizonyítékod a rossz szándékra, higgy neki.
 
 ### 3. A melegség apró jelzése
 
@@ -346,14 +346,14 @@ Naponta mondj vagy írj egy rövid, őszinte köszönetet vagy elismerést valak
 
 ### 4. Kérés gyakorlása
 
-*Cél:* a segítség kérése és elfogadása. *Idő:* két hét.
+*Cél:* gyakorolni a segítségkérést és -elfogadást. *Idő:* két hét.
 
-Kérj meg valakit egy kis szívességre, és fogadd el viszonzás nélkül. Figyeld meg, mit érzel.
+Kérj egy apró szívességet valakitől, és fogadd el úgy, hogy nem kell viszonoznod. Figyeld, mit érzel közben.
 
 *Vigyázz:* ha a kérés bűntudatot kelt, vagy ha kihasznált vagy, beszélj meg valakivel.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Hat áttekintésre támaszkodtam: proszociális viselkedés (Thielmann 2020), tanulmányi teljesítmény (Poropat 2009), klinikai állapotok (Kotov 2010), életpálya (Roberts 2006), öröklődés (Vukasović 2015) és jóllét (Anglim 2020). Mind csoportszintű, az okok irányát nem döntik el.
+[kutatás] Hat áttekintést használtam: proszociális viselkedés (Thielmann 2020), tanulmányi teljesítmény (Poropat 2009), klinikai állapotok (Kotov 2010), életpálya (Roberts 2006), öröklődés (Vukasović 2015), jóllét (Anglim 2020). Csoportszintű adatok, az okok irányáról nem döntenek.
 
-Három korlát: a kérdőív rövid és modell-alapú, a fordítás nem validált, a sávok nem normák; a szöveget szakember nem nézte át. Nem diagnózis. A barátságosság sem erény, sem hiba. Ha tartós kimerültség, levertség vagy ismétlődő kihasználás nehezíti a napjaidat, keress háziorvost vagy pszichológust. Segélyvonal: Lelki Elsősegély 116-123, a nap bármely szakában; közvetlen veszélyben 112.
+A korlátok: rövid, elméleti alapú kérdőív, nem validált fordítás, normának nem tekinthető sávok, és a szöveget szakember még nem olvasta át. Nem diagnózis. A barátságosság se érdem, se hiba. Ha tartós kimerültség, levertség vagy a kihasználás ismétlődése nehezíti az életedet, fordulj háziorvoshoz vagy pszichológushoz. Segélyvonal: Lelki Elsősegély, 116-123, a nap bármely szakában; közvetlen veszélyben 112.

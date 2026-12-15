@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] Márta és Pál évekig ugyanabban a kórusban énekeltek, mielőtt egyszer hazafelé menet rájöttek, hogy mindketten a másikkal akarják megbeszélni a dolgokat. Nem volt villámcsapás, nem volt hirtelen fellángolás. Egyszer csak az történt, hogy a barát lett a társ.
 
-[modell] A szerelemstílusok elméletében a Storge a lassan, barátságból növekvő, nyugodt kötődés. Négy állításunk ezt a gondolatot méri: hogy a szerelmetek hosszú barátságból nőtt ki, fokozatosan fordult át, inkább mély barátságnak érzed, mint titokzatos érzelemnek, és hogy a barátság adja a kielégítő jellegét. Magas szám azt mutatja, hogy a jelenlegi kapcsolatod története és hangulata barátságközpontú. Alacsony szám nem jelent hidegséget, csak azt, hogy ez nem a te kapcsolatod nyelve.
+[modell] A szerelemstílusok elméletében a Storge a lassan, barátságból növekvő, nyugodt kötődés. Négy állításunk ezt a gondolatot méri: hogy a szerelmetek hosszú barátságból nőtt ki, fokozatosan fordult át, inkább mély barátságnak érzed, mint titokzatos érzelemnek, és hogy a barátság adja a kielégítő jellegét. Ha magas az eredmény, a mostani kapcsolatod története és hangulata a barátságra épül. Az alacsony eredmény hidegséget nem jelent; legfeljebb ezen a nyelven nem beszél a kapcsolatod.
 
 [kérdés] Kivel beszélnél meg először egy fontos hírt, és lehet-e ez ugyanaz, akivel egy életet is el tudnál képzelni?
 
@@ -26,17 +26,17 @@ A Storge-skála négy tételből áll, 1-től 5-ig értékelt válaszok átlagá
 
 [magyarázat] A rövid forma tehát nemzetközileg használt, a magyar változat validálására azonban nem találtam közleményt. Itt egy saját fordítás fut, referenciaértékek nélkül.
 
-A skála nem mondja meg, hogy a kapcsolat „érett”, „biztonságos” vagy „szenvedélytelen”. Nem méri a szexuális élet minőségét, és nem azt kérdezi, mennyire szereted a társadat, hanem azt, hogyan nőtt ki a szerelem. Négy tétel mellett az egyetlen válasz miatti eltérés nagy, ezért a tizedek jelentése gyenge. A sávhatárokat mi állapítottuk meg, nem szakirodalomból származnak.
+Hogy a kapcsolatod „érett”, „biztonságos” vagy „szenvedélytelen”-e, azt ez a szám nem dönti el. Nem méri a szexuális élet minőségét, és nem azt kérdezi, mennyire szereted a társadat, hanem azt, hogyan nőtt ki a szerelem. Négy tétel mellett az egyetlen válasz miatti eltérés nagy, ezért a tizedek jelentése gyenge. A sávhatárok a saját beosztásunk, irodalmi értékre nem épülnek.
 
 ## Hogyan működik {d}
 
-A baráti hangsúlyú kapcsolatban az öröm gyakran a közös hétköznapokban, a beszélgetésekben, az egymás megismerésében van. Az intimitás lassan épül: előbb megbízhatóság, humor, közös ügyek, később a testi közelség is. Mivel a barátság kevésbé feszült, mint a lángolás, a kapcsolat nyugodtabbnak, kiszámíthatóbbnak élhető meg.
+Ahol a barátság viszi a kapcsolatot, ott az öröm sokszor a közös hétköznapokban, a beszélgetésekben, az egymás megismerésében van. Az intimitás lassan épül: előbb megbízhatóság, humor, közös ügyek, később a testi közelség is. Mivel a barátság kevésbé feszült, mint a lángolás, a kapcsolat nyugodtabbnak, kiszámíthatóbbnak élhető meg.
 
 Egy lehetséges kör: a közös idő növeli az ismerősséget, az ismerősség biztonságot ad, a biztonság még több nyíltságot enged. Ez a kör kényelmes. A kockázata viszont az, hogy a barátság csendje elfedi, ha valami kimondatlan marad, vagy ha az egyik fél többet szeretne az érzelmi vagy testi közelségből.
 
-[kutatás] Hazan és Shaver 1987-es kérdőíves vizsgálatai szerint a felnőtt szerelem a kötődési folyamat egyik formája, és a kötődési stílusok eltérően élik meg a szerelmet (Hazan és Shaver, 1987).
+[kutatás] Hazan és Shaver kérdőíves vizsgálatai alapján a felnőtt szerelem a kötődési folyamat egyik formája, és a kötődési stílusok mást-mást élnek meg szerelemként (Hazan és Shaver, 1987).
 
-[magyarázat] A Storge és a kötődés kapcsolata nem egyenes. A barátsági jelleg lehet biztonságos kötődés jele, lehet olyan embernél is, aki a szenvedélytől tart. A kérdőív nem dönti el, melyik.
+[magyarázat] A Storge és a kötődés kapcsolata nem egyenes. A barátsági jelleg lehet biztonságos kötődés jele, lehet olyan embernél is, aki a szenvedélytől tart. Hogy nálad melyik áll fenn, a kérdőívből nem derül ki.
 
 [kutatás] Egy 1101 fős vizsgálatban a házas vagy együtt élő résztvevők kevesebb Storge-ot jelentettek, mint az egyedülállók, miközben több Erost és Agapét (Benfante és mtsai, 2024).
 
@@ -44,7 +44,7 @@ Egy lehetséges kör: a közös idő növeli az ismerősséget, az ismerősség 
 
 ## Honnan alakulhat ki {d}
 
-Több útvonal is lehetséges, és egyik sem biztos. [modell] Az első a helyzet: ha közös közegben (munka, iskola, kör) ismerkedtél meg valakivel, a barátság hamarabb jön, mint a vonzalom. A második a személyes ritmus: van, aki nehezen bízik meg hirtelen érzelmekben, és a lassúságot biztonságosabbnak éli meg. A harmadik a tapasztalat: egy korábbi, fájdalmas, heves kapcsolat után sokan tudatosan keresik a nyugalmat. A negyedik a kulturális minta, amely a szerelemnél többre becsüli a barátságot és a megbízhatóságot.
+Többféle út is elvezethet idáig, egyik sem biztos. [modell] Az első a helyzet: ha közös közegben (munka, iskola, kör) ismerkedtél meg valakivel, a barátság hamarabb jön, mint a vonzalom. A második a személyes ritmus: van, aki nehezen bízik meg hirtelen érzelmekben, és a lassúságot biztonságosabbnak éli meg. A harmadik a tapasztalat: egy korábbi, fájdalmas, heves kapcsolat után sokan tudatosan keresik a nyugalmat. A negyedik a kulturális minta, amely a szerelemnél többre becsüli a barátságot és a megbízhatóságot.
 
 [kutatás] Egy kínai (tajvani) hallgatói mintán hat faktor jött ki a Love Attitudes Scale tételeiből, amelyek sok mindenben hasonlítottak az amerikai stílusokra, de tükrözték a kínai hiedelmeket és szokásokat (Cho és Cross, 1995).
 
@@ -54,7 +54,7 @@ Több útvonal is lehetséges, és egyik sem biztos. [modell] Az első a helyzet
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A Storge hátterében gyakran a biztonság, a megbízhatóság és a „nem kell küzdeni érte” szükséglete áll. A belső feszültség akkor jelenik meg, ha eközben hiányzik valami: több szenvedély, több kimondott szeretet, több játékosság. Máskor épp az ellenkező a gond: mindez megvan, mégis félsz, hogy a barátság „csak barátság”, és nem „igazi” szerelem.
+A Storge mögött gyakran a biztonság, a megbízhatóság és a „nem kell megküzdeni érte” igénye húzódik. Feszültség ott támad, ahol eközben hiányzik valami: több szenvedély, több kimondott szeretet, több játékosság. Máskor épp az ellenkező a gond: mindez megvan, mégis félsz, hogy a barátság „csak barátság”, és nem „igazi” szerelem.
 
 ## Tipikus automatikus gondolatok
 
@@ -66,7 +66,7 @@ A Storge hátterében gyakran a biztonság, a megbízhatóság és a „nem kell
 
 ## Aktiváló helyzetek és fenntartó körök
 
-[modell] A baráti hangsúly előtérbe kerül hosszabb együttélésben, szülővé válás után, betegségkor, költözéskor: amikor a gyakorlati támasz fontosabb, mint a lángolás. Fenntartó körré válhat, ha a „jó barátok vagyunk” megnyugtat, és ezért nem hozod fel a szexuális, érzelmi igényeidet. Ilyenkor a nyugalom csendes elhallgatássá válik.
+[modell] A baráti hangsúly előtérbe kerül hosszabb együttélésben, szülővé válás után, betegségkor, költözéskor: amikor a gyakorlati támasz fontosabb, mint a lángolás. Fenn is tarthatja önmagát: ha a „jó barátok vagyunk” megnyugtat, és ezért szóba sem hozod a szexuális, érzelmi igényeidet. Ilyenkor a nyugalom csendes elhallgatássá válik.
 
 ## Életterületek
 
@@ -88,23 +88,23 @@ A Storge hátterében gyakran a biztonság, a megbízhatóság és a „nem kell
 
 ## Megkülönböztetés
 
-**Storge és Eros.** Az Eros a lángolás, a Storge a lassan érkező barátság; ugyanabban a kapcsolatban mindkettő lehet magas.
+**Storge és Eros.** Az Eros a lángolás, a Storge a lassan beérő barátság; egy kapcsolatban akár mindkettő magas lehet.
 
 **Storge és Pragma.** A Pragma a megfelelést mérlegeli, a Storge a közös történetet és barátságot. Aki mindkettőben magas, hosszú, józan kapcsolatot írhat le.
 
-**Storge és biztonságos kötődés.** A biztonságos kötődés a közelség és az autonómia viszonya. A Storge a kapcsolat története és hangulata. A kettő összefügghet, de nem azonos (ecr.anx, kotodes.anx).
+**Storge és biztonságos kötődés.** A biztonságos kötődés a közelség és az autonómia viszonya. A Storge a kapcsolat története és hangulata. Összefügghetnek, de egymás helyett nem használhatók (ecr.anx, kotodes.anx).
 
 **Storge és elkerülés.** A baráti jelleg mögött néha a közelség elkerülése húzódik meg; a kérdőív ezt nem látja.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az alábbi sávok az oldal beosztásai, nem norma és nem klinikai küszöb. A szám négy válasz 1–5 közötti átlaga.
+A sávokat az oldal állapította meg; sem normának, sem klinikai határnak nem szánjuk. A szám négy, 1 és 5 közötti válasz átlaga.
 
-**Nagyon alacsony és alacsony (3 alatt).** A kapcsolatodat nem a lassú, barátságból épülő történet jellemzi. Lehet, hogy gyors tűzzel indult, vagy gyakorlati megfontolással.
+**Nagyon alacsony vagy alacsony (3 alatt).** Kapcsolatodat nem a lassú, barátságból épülő történet jellemzi. Lehet, hogy gyors tűzzel indult, vagy gyakorlati megfontolással.
 
 **Közepes (3–4).** A barátság és más elemek keverednek, és a kapcsolat története nem egyszerűen barátsági.
 
-**Magas és nagyon magas (4 fölött).** A közös történetetek és a hangulat erősen barátság-színezetű. Ez nem szerelemhiány, csak másfajta szerelem. Megérheti rákérdezni, jut-e hely a vágyaknak is.
+**Magas vagy nagyon magas (4 fölött).** Közös történetetek és hangulatuk erősen barátság-színezetű. Ez nem szerelemhiány, csak másfajta szerelem. Megérheti rákérdezni, jut-e hely a vágyaknak is.
 
 Egyik sáv sem jelent jó vagy rossz kapcsolatot.
 
@@ -154,11 +154,11 @@ Edit a gyerekeit meghívja ebédre, hogy megismerjék Józsefet.
 
 [kérdés] Milyen gyorsan szeretsz belevágni, és mi segít, hogy másoknak is érthető legyen?
 
-**Mit mutat a három történet együtt?** Mártánál a barátságból hiányzó újdonság, Tibornál a feladatokon túli újrafelfedezés, Editnél a lassú kapcsolat külső megítélése volt a téma. A Storge nem hiány, de kell hozzá figyelem.
+**Mit tanít Márta, Tibor és Edit története?** Márta a barátságból hiányzó újdonságot kereste, Tibor a feladatokon túli újrafelfedezést, Edit a lassan épült kapcsolat megítélésével birkózott. A Storge nem hiány, de gondozni kell.
 
 ## Kommunikációs példák
 
-Lehetséges mondatok, nem előírások.
+Mondatok, amelyeket szabadon átfogalmazhatsz.
 
 - Párodnak, ehelyett: „Hiányzik valami.” Próbáld így: „Szeretnék veled valami újat kipróbálni.”
 - Magadnak, ehelyett: „Ez csak barátság.” Próbáld így: „Ez az én kapcsolatom, és milyen részét becsülöm benne?”
@@ -167,11 +167,11 @@ Lehetséges mondatok, nem előírások.
 
 ## Gyakorlatok
 
-Négy lehetőség a kipróbálásra. Ha túl sok feszültséget keltenek, tedd félre őket, és beszélj meg valakivel.
+Négy próbálkozás következik. Ha sok feszültséget hoznak, hagyd őket, és beszélgess valakivel.
 
 ### 1. Közös történet
 
-*Cél:* a barátság és a szerelem kapcsolatának felidézése. *Idő:* egy beszélgetés.
+*Cél:* felidézni, hogyan fonódott össze nálatok a barátság és a szerelem. *Időigény:* egy beszélgetés.
 
 Meséljétek el egymásnak, melyik pillanatban vette át a hangot a szerelem. Hallgassátok meg egymás verzióját.
 
@@ -179,7 +179,7 @@ Meséljétek el egymásnak, melyik pillanatban vette át a hangot a szerelem. Ha
 
 ### 2. Egy kimondatlan vágy
 
-*Cél:* a barátság biztonságában kimondani valami újat. *Idő:* egy hét.
+*Cél:* a barátság biztonságában kimondani valami újat. *Időigény:* egy hét.
 
 Gondolj egy vágyra, amit eddig magadban tartottál, és mondd el a társadnak egy mondatban.
 
@@ -187,7 +187,7 @@ Gondolj egy vágyra, amit eddig magadban tartottál, és mondd el a társadnak e
 
 ### 3. Új közös dolog
 
-*Cél:* kitörni a megszokott körből. *Idő:* három hét, hetente egyszer.
+*Cél:* kilépni a megszokott körből. *Időigény:* három hét, heti egy alkalom.
 
 Próbáljatok ki hetente valami olyat, amit még nem csináltatok együtt.
 
@@ -195,7 +195,7 @@ Próbáljatok ki hetente valami olyat, amit még nem csináltatok együtt.
 
 ### 4. A testi közelség
 
-*Cél:* az érintés tudatosítása. *Idő:* egy hónap, rövid napi gyakorlat.
+*Cél:* tudatosabban érinteni egymást. *Időigény:* egy hónap, napi pár perc.
 
 Naponta tegyetek egy hosszabb ölelést vagy érintést, szavak nélkül.
 
@@ -203,10 +203,10 @@ Naponta tegyetek egy hosszabb ölelést vagy érintést, szavak nélkül.
 
 ## Mikor érdemes segítséget kérni?
 
-A barátsággal induló kapcsolat jó talaj lehet, de ha a nyugalom mögött hónapok óta csendes magány, elfojtott harag vagy hiányérzet húzódik, vagy a viszony lakótársivá kopott, érdemes külső szemet bevonni. Egyéni vagy páros terápia, esetleg a háziorvosod is első lépés lehet. Ha önbántás gondolata jár a fejedben, telefonálj a 116-123-ra, ahol ingyen, bármikor vár valaki; közvetlen veszélyben a 112 a megfelelő szám.
+A barátságból induló kapcsolat jó talaj, de ha a nyugalom alatt hónapok óta magány, elfojtott harag vagy hiányérzet lappang, vagy a kapcsolat lakótársi viszonnyá kopott, hasznos lehet kívülről is ránézni. Kezdhetsz egyéni vagy páros terápiával, vagy a háziorvosoddal. Ha önbántalmazás gondolata jár a fejedben, hívd a Lelki Elsősegély Telefonszolgálatot a 116-123-on: ingyenes, és bármikor felveszik; ha azonnali a veszély, a 112 a megfelelő szám.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A rövid forma (Huang, 1999), a kötődési szemlélet (Hazan és Shaver, 1987), a párkapcsolati státusz és a stílusok (Benfante és mtsai, 2024), az életkor és elégedettség (Clemente és mtsai, 2020), a kultúrák közti eltérések (Cho és Cross, 1995), egy kis mexikói hallgatói mintán a nyugodt, megfontolt, együttérző szerelem erős támogatottsága (Leon és mtsai, 1994; ennek a mintának a mérőeszköze eltér a mienktől), a félénkség és a stílusok kapcsolata (Erwin és Pressler, 2011), valamint remisszióban lévő depressziós betegek alacsonyabb barátság-típusú pontszáma az egészséges kontrollhoz képest (Sinan Bingöl és mtsai, 2023: a barátság-szerelem pontszám alacsonyabb volt a betegcsoportban).
+[kutatás] A rövid forma leírása (Huang, 1999), a kötődési szemlélet (Hazan és Shaver, 1987), kapcsolati státusz és stílusok (Benfante és mtsai, 2024), életkor és életelégedettség (Clemente és mtsai, 2020), a kultúrák közti eltérések (Cho és Cross, 1995), egy kis mexikói hallgatói mintán a nyugodt, megfontolt, együttérző szerelem erős támogatottsága (Leon és mtsai, 1994; ennek a mintának a mérőeszköze eltér a mienktől), a félénkség és a stílusok kapcsolata (Erwin és Pressler, 2011), valamint remisszióban lévő depressziós betegek alacsonyabb barátság-típusú pontszáma az egészséges kontrollhoz képest (Sinan Bingöl és mtsai, 2023: a barátság-szerelem pontszám alacsonyabb volt a betegcsoportban).
 
-Ezek a források többnyire hallgatói csoportokról szólnak, és átlagokat írnak le. Magyar validációs közleményt nem találtam; az itt használt szöveg saját fordítás, a sávokat mi húztuk, szakmai szemle nem volt. A Storge nem unalmasabb és nem érettebb a többi stílusnál, csupán egy hangsúly, és egy későbbi életszakaszban másként alakulhat. Ha a téma hónapok óta nyomaszt, beszélj szakemberrel. Bármikor felhívhatod a 116-123-as Lelki Elsősegély számot, azonnali veszélynél pedig a 112-t.
+A forrásokban többnyire hallgatók szerepelnek, és átlagokról van szó. Magyar validációról nem tudok; a szöveg saját fordításunk, a sávokat házon belül jelöltük ki, külső szakmai szemle nem volt. A Storge nem unalmasabb és nem érettebb a többi stílusnál: hangsúly, amely később az életben máshogy alakulhat. Ha a téma hónapok óta nyomaszt, beszélj szakemberrel. A Lelki Elsősegély vonalát (116-123) bármikor hívhatod, közvetlen veszélyben pedig a 112-t.

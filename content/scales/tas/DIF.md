@@ -18,15 +18,15 @@ updated: 2026-12-15
 
 Ez nem betegségcímke, és nem azt mutatja, hogy kevesebbet éreznél másoknál. Inkább azt, hogy a belső jelzések nálad sokszor összemosódva érkeznek, és még nincs rájuk elég pontos fogódzó. A pontszám változhat: fáradtabb, terhesebb időszakban magasabb, nyugodtabb hetekben alacsonyabb lehet, és a gyakorlással is finomodhat.
 
-[kérdés] Mi volt az a legutóbbi helyzet, amikor csak órákkal később értetted meg, hogy mi történt benned?
+[kérdés] Mikor fordult elő veled utoljára, hogy csak órák múlva jöttél rá, mi zajlott le benned?
 
 ## Mit mér a skála, és mit nem {d}
 
 A DIF hét tételből áll (1., 3., 6., 7., 9., 13., 14.), ötfokú skálán: 1 az „egyáltalán nem”, 5 a „teljesen”. Fordított tétel nincs ebben az alskálában, az összeg 7 és 35 között alakul. A tételek kétféle dologról szólnak: arról, hogy nem tudod, mit érzel („Nem tudom, mi zajlik bennem”, „Gyakran nem tudom, miért vagyok dühös”), és arról, hogy a testi érzések zavarba hoznak vagy megmagyarázhatatlanok.
 
-A TAS-20 kidolgozását és huszonöt évnyi kutatását Bagby, Parker és Taylor tekintette át. Szerintük a kérdőív az eredeti, Nemiah-féle fogalmat mérte pontosan, az irodalom azonban nem egyöntetű. Preece és munkatársai 508 amerikai felnőttnél azt találták, hogy a DIF pontszámai erősen átfedtek az általános distresszel (depresszió, szorongás, stressz).
+Bagby, Parker és Taylor a TAS-20 huszonöt évének kutatását összegezte. Értékelésük szerint a kérdőív az eredeti, Nemiah-féle fogalmat találta el, bár az irodalom ellentmondásos. Preece és munkatársai 508 amerikai felnőttet vizsgálva azt látták, hogy a DIF-pontok jócskán átfedtek az általános distresszel (depresszió, szorongás, stressz).
 
-[magyarázat] Vagyis a magas DIF-érték részben azt is jelezheti, hogy mostanában sok a teher. A magyar változat ez a helyi fordítás: a magyar validációját nem találtam, a három sávhatár pedig csak az oldal saját segédvonala. A kérdőív azt méri, mit gondolsz a saját érzékelésedről, azt nem, hogy valójában mennyire jól olvasod magad.
+[magyarázat] Egy magas DIF-érték tehát részben azt is tükrözheti, hogy mostanában nagy a nyomás rajtad. Az itt használt magyar szöveg saját fordítás, magyar validálását nem találtam, a három sáv pedig az oldal saját olvasási segítsége. Amit a skála megfog, az a saját érzékelésedről alkotott kép; hogy ténylegesen mennyire olvasod jól magad, azt nem mutatja meg.
 
 ## Hogyan működik {d}
 
@@ -48,9 +48,9 @@ Hét állításból nem derül ki, nálad mi áll az azonosítási nehézség m�
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-Az azonosítási nehézség mögött gyakran a megértett lét szükséglete áll: hogy valaki, akár te magad, ráismerjen arra, ami benned zajlik. Mellette ott lehet a biztonság: ha nem nevezed meg, nem kell vele szembenézni.
+Ha nehéz azonosítani az érzést, a háttérben sokszor az a szükséglet áll, hogy megértsenek, és hogy te is megérts valamit abból, ami benned történik. Emellett a biztonság vágya is szerepet kaphat: amit nem nevezel meg, azzal nem kell szembenézned.
 
-A belső konfliktus két hang között feszül. Az egyik azt mondja: „Tudnom kellene, mit érzek.” A másik: „Inkább ne is tudjam.” Az első szégyent, a második távolságot hoz. A homályos állapot a kettő közti kompromisszum, de ára van: ha nem tudod, mire van szükséged, nehéz kérni is.
+A belső feszültség két ellentétes hangból áll. Az egyik így szól: „Tudnom kellene, mit érzek.” A másik: „Jobb, ha nem tudom.” Az előbbi szégyent szül, az utóbbi eltávolít. A homályos állapot a kettő között egyfajta megegyezés, csakhogy ha nem látod, mire volna szükséged, kérni sem tudsz.
 
 ## Tipikus automatikus gondolatok
 
@@ -93,17 +93,17 @@ A DIF-nehézség főleg sűrű, gyors helyzetekben jön elő: konfliktus közben
 
 **DIF és DDF.** A DIF-nél már az érzés felismerése is akad; a DDF-nél a felismerés megvan, de a szavakba öntés vagy a megosztás nehéz. Gyakran együtt járnak, mégis két külön lépést érintenek.
 
-**DIF és általános distressz.** Preece és mtsai szerint a DIF jelentős része a pillanatnyi distresszt is tükrözi. Ezért ha mostanában nehéz időszakod van, érdemes pár hét múlva újra kitölteni.
+**DIF és általános distressz.** Preece és mtsai eredményei szerint a DIF nagy része a pillanatnyi distressz lenyomata is. Ha éppen nehéz hetek vannak mögötted, hasznos lehet egy-két hét múlva még egyszer kitölteni.
 
 **DIF és az érzelmi tudatosság (DERS).** A DERS tudatossági és érthetőségi alskálái rokon dolgot kérdeznek, de nem ugyanazt a készséget mérik, mint a TAS.
 
-**Testi betegség.** A hasfájás vagy a szívdobogás valódi testi baj is lehet; ezt az orvos tudja eldönteni, a kérdőív nem.
+**Testi betegség.** A hasfájás vagy a szívdobogás testi eredetű is lehet, és ezt orvosi vizsgálat dönti el, nem a kérdőív.
 
 ## Alacsony, közepes és magas pontszám {d}
 
 A hétfokozatú sávolvasás itt csak házi tájékozódás, publikált határérték nincs mögötte: 7–12 összegig alacsonyabb, 13–18 közepes, 19 fölött magasabb tartomány.
 
-**Alacsonyabb összeg.** Általában tudod, mit érzel, és nem zavar a testi jelek értelmezése. Ez nem jelenti, hogy mindig helyesen olvasod magad, csak azt, hogy ritkán érzed elveszettnek magad.
+**Alacsonyabb összeg.** Többnyire tudod, mi megy végbe benned, és a testi jelek sem okoznak zavart. Ebből még nem következik, hogy mindig pontosan látod magad, csak az, hogy ritkán érzed magad tanácstalannak.
 
 **Közepes összeg.** Bizonyos helyzetekben (haragnál, fáradtságnál, testi jelzéseknél) elmosódik a kép. Ez gyakori és természetes.
 
@@ -111,7 +111,7 @@ A hétfokozatú sávolvasás itt csak házi tájékozódás, publikált határé
 
 ## Esetek
 
-A három szereplő a szerző képzeletéből származik, élő személyre nem hasonlít. Más-más életkor és munkahely, de a te helyzeted ezektől eltérhet.
+Dóra, Márk és Ilona kitalált alakok, nem valós emberek. Más korúak, más munkát végeznek, és a te helyzeted tőlük bármiben különbözhet.
 
 ### Dóra, 33 éves, könyvelő
 
@@ -142,7 +142,7 @@ Márk gyakran kiabál a brigáddal, aztán napokig nem érti, miért. „Nem vag
 
 Márk megegyezik magával: ha a nyaka megfeszül, kimegy öt percre. A kiabálás ritkább lesz.
 
-Mi látszik ebből? Nem a harag nevével, hanem a testi előjellel kezdett dolgozni, és ez elég volt a megálláshoz.
+Márk nem a harag megnevezésével kezdte, hanem azzal a testi jellel, amely előtte jön, és ennyi elég volt, hogy megálljon.
 
 [kérdés] Mi a te legkorábbi testi előjeled?
 
@@ -166,18 +166,18 @@ Mi látszik ebből? A „nem tudom” mellett az „üres” és „nehéz” sz
 
 ## Kommunikációs példák
 
-- Ehelyett: „Semmi bajom.” Próbáld így: „Van bennem valami, de még nem tudom, micsoda.”
-- Ehelyett: „Hagyj békén.” Próbáld így: „Egy óra múlva visszajövök, addig magamban rendezem.”
-- Ehelyett: (hallgatás) Próbáld így: „Szorít a mellkasom, és nem tudom, miért.”
-- Ehelyett: „Biztos baj van velem.” Próbáld így: „Lehet, hogy csak a fáradtság, de nézzük meg, mi más van még.”
+- „Semmi bajom” helyett: „Van bennem valami, de még nem tudom, micsoda.”
+- „Hagyj békén” helyett: „Egy óra múlva visszajövök, addig magamban rendezem.”
+- Hallgatás helyett: „Szorít a mellkasom, és nem tudom, miért.”
+- „Biztos baj van velem” helyett: „Lehet, hogy csak fáradt vagyok, de nézzük meg, mi más is van mögötte.”
 
 ## Gyakorlatok
 
-Az alábbi négy próba önmegfigyelés, nem kezelés. Ha egyik közben túl nagy feszültséget, elárasztó emléket vagy önsértési késztetést ébresztene, szakítsd meg, és beszélj meg valakivel, akire számíthatsz, vagy keress szakembert.
+A négy gyakorlat megfigyelésre való, kezelésnek nem tekinthető. Ha bármelyik közben túlságosan felfokozódsz, rád tör egy nehéz emlék, vagy önsértési késztetést érzel, hagyd abba, és beszélj egy megbízható emberrel vagy szakemberrel.
 
 ### 1. Naponta egy testi pillanat
 
-*Cél:* a testi jelek és az érzelmek összekapcsolása. *Idő:* két hét.
+*Mire való:* a testi jelek összekötése az érzelmekkel. *Hossza:* két hét.
 
 Naponta egyszer, bármikor, állj meg fél percre, és nevezd meg, hol érzel feszültséget vagy könnyedséget. Írd fel egy mondatban.
 
@@ -185,7 +185,7 @@ Naponta egyszer, bármikor, állj meg fél percre, és nevezd meg, hol érzel fe
 
 ### 2. Szólistából választás
 
-*Cél:* pontosabb szókincs. *Idő:* három hét.
+*Mire való:* gazdagabb érzelemszókincs. *Hossza:* három hét.
 
 Keress egy érzelemlistát, és este válassz ki hármat, amelyik talán illett a napodra. Ne az „ideges” legyen az egyetlen.
 
@@ -193,7 +193,7 @@ Keress egy érzelemlistát, és este válassz ki hármat, amelyik talán illett 
 
 ### 3. Helyzet–jel napló
 
-*Cél:* a minta észrevétele. *Idő:* két hét.
+*Mire való:* a visszatérő minta kiszúrása. *Hossza:* két hét.
 
 Írd fel, milyen eseményt követett a szorítás, fejfájás vagy remegés. A hét végén vesd össze a bejegyzéseket: kirajzolódik-e valami, ami ismétlődik?
 
@@ -201,7 +201,7 @@ Keress egy érzelemlistát, és este válassz ki hármat, amelyik talán illett 
 
 ### 4. Egy mondat valakinek
 
-*Cél:* a félkész érzés kimondása. *Idő:* egy beszélgetés.
+*Mire való:* a félig kész érzés kimondása. *Hossza:* egy beszélgetés.
 
 Mondd valakinek, akiben bízol: „Valami zajlik bennem, de még nincs rá szavam.” Kérd meg, hogy ne adjon tanácsot, csak legyen ott.
 
@@ -209,10 +209,10 @@ Mondd valakinek, akiben bízol: „Valami zajlik bennem, de még nincs rá szava
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a testi panaszok hetek óta tartanak, és az orvosi vizsgálat nem talál rá magyarázatot, ha az érzelmi homály már a munkádba vagy a kapcsolataidba is belerondít, vagy ha egyre inkább lehúz a kedvetlenség, kérj időpontot háziorvoshoz vagy pszichológushoz. Ha úgy érzed, nincs kiút, vagy önmagadban tennél kárt, hívd a 116-123-as Lelki Elsősegély telefonszámot; azonnali veszélyben a 112 a helyes szám.
+Foglalj időpontot háziorvoshoz vagy pszichológushoz, ha a testi panaszok hetek óta fennállnak és a vizsgálat nem ad rájuk magyarázatot, ha az érzelmi köd a munkádat vagy a kapcsolataidat is akadályozza, vagy ha egyre tartósabb a kedvetlenséged. Ha reménytelennek érzed a helyzetet, vagy eszedbe jut, hogy kárt tegyél magadban, hívd a 116-123-as Lelki Elsősegély Telefonszolgálatot, közvetlen veszély esetén pedig a 112-t.
 
 ## Szakirodalom és korlátok {d}
 
 [kutatás] Forrásaim: a TAS-20 negyedszázados áttekintése (Bagby és mtsai), a DIF és a distressz átfedését vizsgáló amerikai elemzés (Preece és mtsai), két tanulmány az alexitímiáról és a testérzékelésről (Brewer és mtsai; Gaggero és mtsai), a szerhasználati metaanalízis, amelyben a DIF volt a legerősebb dimenzió (Honkalampi és mtsai, d = 0,64), a gyerekkori bántalmazás metaanalízise (Ditzer és mtsai) és a megnevezés kísérletei (Lieberman és mtsai).
 
-A hivatkozott eredmények nagy csoportok átlagai, zömmel egyetlen időpontban mért adatok, így az ok–okozat irányát nem döntik el. A tételek házi fordítások, magyar vizsgálatot nem találtam hozzájuk, a sávhatárok pedig csak olvasási segédletek. A DIF-összeg nem ítélet rólad, és orvosi vagy pszichológiai vizsgálatot nem pótol.
+Az idézett eredmények nagy csoportok átlagára vonatkoznak, és többnyire egyetlen mérési időpontból származnak, ezért az ok–okozati irányt nem mutatják meg. A tételek saját fordítások, magyar vizsgálatot nem találtam róluk, a sávok pedig csupán olvasási támpontok. A DIF-összeg rólad nem mond ítéletet, orvosi vagy pszichológiai kivizsgálást pedig nem helyettesít.

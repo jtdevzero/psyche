@@ -26,7 +26,7 @@ A „Láthatóság, elismerés” az obgy ötödik, utolsó területe, saját fe
 
 A négy tétel három különböző dolgot ér: a dicséret elfogadását, a nyilvános figyelem elviselését, és a siker tulajdonítását. Ezek összefügghetnek, de nem azonosak: valaki szívesen áll színpadra, mégis a szerencsének tulajdonítja a sikert. Ez az átlag elfedheti az ilyen eltéréseket. A kérdőív nem validált, normaadata nincs, és a magyar változat validációját nem találtam; egy tétel 0,25 ponttal mozdítja az átlagot.
 
-Az „impostor jelenséget” nem méri; arra külön, vizsgált kérdőívek valók. Nem árulja el, hogy valóban erős vagy-e abban, amiért dicsérnek, és azt sem, hogy a háttér a te választásod-e vagy kényszered. A 2,8 és 3,8 körüli sávhatárok helyi megállapodások.
+Az „impostor jelenséget” nem méri, arra külön, vizsgált kérdőívek léteznek. Nem mutatja meg, hogy valóban jó vagy-e abban, amiért elismernek, és azt sem, hogy a háttérbe húzódás a te döntésed vagy kényszer. A sávhatárok (kb. 2,8 és 3,8) helyi megállapodások.
 
 ## Hogyan működik {d}
 
@@ -48,7 +48,7 @@ Az sem látszik a számból, hogy nálad miért lett kínos a figyelem. Négy ta
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A láthatóság mögött egyszerre áll a megbecsülés és a biztonság szükséglete. Szeretnéd, hogy lássák, amit teszel, de félsz attól, hogy ha észrevesznek, többet várnak, vagy kiderül a hiányosságod. A belső konfliktus két hang között feszül: „megérdemlem, hogy lássanak” és „ne hívd fel magadra a figyelmet”.
+A láthatóság mögött a megbecsülés és a biztonság szükséglete húzódik. Szeretnéd, ha észrevennék, amit csinálsz, ugyanakkor tartasz tőle, hogy akkor többet várnak majd tőled, vagy kiderül, mi hiányzik. Két belső hang feszül egymásnak: „megérdemlem, hogy lássanak” és „ne hívd fel magadra a figyelmet”.
 
 ## Tipikus automatikus gondolatok
 
@@ -83,7 +83,7 @@ Tipikus kiváltók: nyilvános dicséret, értékelési beszélgetés, szereplé
 
 **Szerénység és önleértékelés.** A szerénység pontosan látja a saját részed; az önleértékelés rendszeresen kisebbnek mutatja.
 
-**Introverzió és láthatóság-kerülés.** Aki szereti a csendet, nem biztos, hogy fél a figyelemtől.
+**Introverzió és láthatóság-kerülés.** A csendet kedvelő ember még nem feltétlenül tart a figyelemtől.
 
 **Impostor-élmény.** Ha a lelepleződéstől való félelem erős és tartós, érdemes az ezzel foglalkozó, külön vizsgált eszközökkel és szakemberrel foglalkozni.
 
@@ -91,11 +91,11 @@ Tipikus kiváltók: nyilvános dicséret, értékelési beszélgetés, szereplé
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A sávok (vágás 2,8 és 3,8 körül) csak ezen az oldalon érvényes beosztások, tapasztalati háttér nélkül.
+A 2,8 és 3,8 körüli vágópontok csak az appon belül érvényes beosztások, kutatási háttér nélkül.
 
 **Alacsony (2,8 alatt).** A láthatóság és az elismerés ma kényelmetlen, és a sikereidet gyakran másnak tulajdonítod. Ez nem tévedés vagy hiba, hanem egy védekező szokás, amely lazítható.
 
-**Közepes (2,8–3,8).** Van, akitől és van, amikor elfogadod az elismerést, máskor nem. Figyeld meg, kinél és hol megy nehezebben.
+**Közepes (2,8–3,8).** Bizonyos embereknél és helyzetekben elfogadod az elismerést, máskor nem. Nézd meg, kinél és hol nehezebb.
 
 **Magas (3,8 fölött).** Többnyire el tudod fogadni a dicséretet, és ki tudod mondani, miben vagy jó. Ilyenkor is előfordulhat, hogy bizonyos közegben mégis visszahúzódsz.
 
@@ -107,7 +107,7 @@ Noémi, Gábor és Vera képzeletbeli emberek. Három jelenet a látszódás neh
 
 Noémit konferencia-előadásra hívják. Elfogadja, de előtte hetekig azon gondolkodik, hogyan mondjon le.
 
-[példa] A figyelem itt nem a téma, hanem a megítélés kockázatát hozza.
+[példa] Itt a figyelem nem a témára irányul, hanem a megítélés kockázatát hozza magával.
 
 A témavezetője kérdezi:
 
@@ -135,7 +135,7 @@ A felesége este rákérdez:
 
 Gábor legközelebb két mondatban megnevezi a csapat és a saját részét.
 
-Megfigyelés: A „mi” és az „én” együtt is kimondható.
+Amit érdemes észrevenni: a „mi” és az „én” egymás mellett is kimondható.
 
 [kérdés] Milyen részed szokott kimaradni, amikor a sikert elmeséled?
 
@@ -170,7 +170,7 @@ Ide néhány próbamondat; nem kötelező semmi.
 
 ## Gyakorlatok
 
-Négy próba következik. Ha heves szorongás, szégyen vagy pánik jelentkezik, lassíts, és mondd el valakinek.
+Négy próba jön. Ha erős szorongás, szégyen vagy pánik tör rád, lassíts, és beszélj róla valakivel.
 
 ### 1. Köszönöm, és kész
 
@@ -202,4 +202,4 @@ Ha a leleplezéstől való rettegés vagy a figyelem kerülése hónapok óta ko
 
 [kutatás] A fejezet forrásai: Mak és munkatársai (2019) az impostor-jelenség mérőeszközeiről (a jelenség nem diagnosztizálható állapot, és négy gyakori kérdőívet vizsgáltak); Fredrick és Luebbe (2020) a pozitív megítéléstől való félelemről; Patzak és munkatársai (2017) az impostor-élmény és az önegyüttérzés összefüggéséről. Mind csoportszintű, többnyire kérdőíves adat.
 
-Korlát: négy tételes, helyben írt eszközről van szó, ellenőrzés és magyar adat nélkül, a szöveget szakember nem látta. A pontszám nem diagnózis, és az impostor-élményt sem jelzi.
+Korlát: a skála négy tételből áll, helyben készült, ellenőrzés és magyar adat nélkül, szakember nem látta a szöveget. A pontszám nem diagnózis, és az impostor-élmény jelzésére sem alkalmas.

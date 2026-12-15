@@ -21,6 +21,7 @@ node bundle.mjs                # önálló PSYCHE.html
 node browser-test.mjs          # Playwright (CI-ban telepítve)
 node tools/content-audit.mjs   # tartalmi kimutatás (10.2.1-től)
 node tools/verify-sources.mjs  # forrásellenőrzés (10.2.1-től)
+node tools/stamp-sw.mjs        # service worker gyorsítótár-név a fájlok hash-éből (--check a CI-ben)
 ```
 Commit előtt minden fenti teszt fusson le zölden.
 

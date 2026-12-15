@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] Harmadszor buksz meg a vezetői vizsgán, ugyanazon a körforgalmon. Az oktató udvariasan kerüli a tekintetedet, te pedig hazafelé már a saját fejedben fogalmazod a mondatot: „Mindenki más elsőre átmegy, én meg ide jutottam." Másnap a munkahelyen kiderül, hogy a szomszéd asztalnál ülő kolléga négyszer próbálkozott, és a legjobb barátod is kétszer. Nem lett kisebb a bosszúság. A „csak velem történik ez" érzés viszont eltűnt belőle.
 
-[modell] Kristin Neff modelljében a közös emberi tapasztalat az önegyüttérzés egyik összetevője: annak a felismerése, hogy a hiba, a kudarc és a fájdalom az emberi élet velejárója, nem pedig rád szabott kivétel. A tételek azt kérdezik, mennyire szoktad a saját nehézségedet nagyobb összefüggésbe helyezni. A skála két állításból áll, átlaguk 1 és 5 közé esik. Minél magasabb, annál gyakrabban emlékeztetsz erre magadat.
+[modell] Neff modelljében az önegyüttérzés egyik pillére a közös emberi tapasztalat: az a belátás, hogy a hiba, a kudarc és a fájdalom az élethez tartozik, és nem téged ért el kivételként. Két állítás kérdezi, mennyire szoktad a saját bajodat tágabb összefüggésben látni; az átlaguk 1 és 5 között mozog. Minél nagyobb, annál gyakrabban idézed ezt fel magadban.
 
 [magyarázat] Ez a gondolat nem kisebbíti a te fájdalmadat. Mellé teszi azt, amit mások is ismernek, és ettől a szégyen gyakran enyhül.
 
@@ -46,25 +46,25 @@ A másik kör fordított előjelű: a „csak velem történik ez" gondolat szé
 
 [kutatás] Wollast és munkatársai 2024-ben 2106 belgiumi résztvevőt követtek tizenkét hónapig a COVID-19 járvány alatt, és öt magányossági pályát azonosítottak. Azok, akik az önkedvesség és a közös emberi tapasztalat területén magas pontszámot értek el, kisebb valószínűséggel kerültek a legmagasabb magányossági csoportokba. A harmadik összetevőnél, a tudatos jelenlétnél az absztrakt nem említ ilyen összefüggést.
 
-[magyarázat] A minta érdekes, mert azt sugallja, hogy a közös emberi tapasztalat a magány elleni védelemmel járhat együtt. Az irány nem bizonyított: lehet, hogy az, aki kevésbé magányos, könnyebben emlékezteti magát arra, hogy nincs egyedül, és az is, hogy a gondolat enyhíti a magányt. Az eredmény egy különleges, járvány alatti időszakra vonatkozik.
+[magyarázat] A mintázat annyit sejtet, hogy a közös emberi tapasztalat a magánytól való védettséggel járhat együtt. Hogy melyik hat melyikre, nem tudjuk: lehet, hogy a kevésbé magányos ember könnyebben emlékezteti magát, hogy nincs egyedül, és az is, hogy maga a gondolat oldja a magányt. Az adat egy kivételes, járvány alatti időszakból származik.
 
 A figyelmi mozdulatnak ára is lehet. Aki folyton azzal nyugtatja magát, hogy „másoknak ennél rosszabb", annak a közös emberi tapasztalat érvvé válik arra, hogy ne vegye komolyan a saját fájdalmát. Ez a kör a vigasz látszatát adja, de ugyanúgy elszigetel, mint az ellentéte.
 
 ## Honnan alakulhat ki {d}
 
-Hogy a te közös emberi tapasztalatod miért ilyen, azt két tételből nem lehet kiolvasni. Az alábbi lehetőségek összefonódhatnak; egyikről sem tudható, hogy tényleg rád illik, és az is megeshet, hogy egyik sem.
+Két tételből nem derül ki, hogy a te közös emberi tapasztalatod miért pont ilyen. A négy szál össze is fonódhat; arról, hogy melyik illik rád, nincs tudomásunk, és az is lehet, hogy egyik sem.
 
 [modell] Az első útvonal a szóbeli normalizálás. Ha egy gyerek hibázik, és a felnőtt azt mondja: „Ezt mindenki elrontja egyszer, gyere, nézzük meg együtt", akkor a hibát nem ítélet kíséri, hanem tapasztalat. Aki sokat hallott ilyet, később maga is mondhatja magának. Az ellentéte a hallgatás vagy a megszégyenítés: a gyerek azt tanulja, hogy a hiba a személyes alkalmatlanság jele, és hogy nem mondható ki.
 
 [modell] A második útvonal a közösség. Egy közeg, ahol a nehézségeket szóba hozzák (egy baráti kör, egy szakmai műhely, egy hit- vagy sportközösség), újra meg újra megmutatja, hogy az átlagos életben is sok a hiba. Egy tökéletességet sugárzó közeg viszont nehezíti ezt a felismerést, mert ott mindenki a kirakatot mutatja.
 
-[magyarázat] A harmadik útvonal a kötődés. Hill és munkatársai 2025-ös metaanalízise 37 vizsgálat alapján azt találta, hogy az önegyüttérzés a biztonságos kötődéssel közepes erősségű pozitív kapcsolatban áll (r ≈ 0,40), a szorongó és az elkerülő kötődéssel pedig gyengébb negatívban (kb. −0,28 mindkettőnél). A vizsgálat az önegyüttérzés egészére vonatkozik, nem a közös emberi tapasztalatra külön. Az irányt sem dönti el: lehet, hogy a biztonságos kapcsolatok táplálják az önegyüttérzést, és az is, hogy az önegyüttérzés segít biztonságos kapcsolatokat fenntartani.
+[magyarázat] A harmadik szál a kötődés. Hill és munkatársai 2025-ös metaanalízisében, amely 37 vizsgálatot fogott át, az önegyüttérzés közepes erősséggel, pozitívan függött össze a biztonságos kötődéssel (r ≈ 0,40), a szorongó és az elkerülő kötődéssel pedig gyengébben, negatívan (mindkettőnél kb. −0,28). Az eredmény az önegyüttérzés egészére szól, a közös emberi tapasztalatra külön nem. Az irány itt sem dönthető el: a biztonságos kapcsolatok táplálhatják az önegyüttérzést, de az önegyüttérzés is segíthet a biztonságos kapcsolatok fenntartásában.
 
-[magyarázat] A negyedik útvonal az alkat. Aki társasabb természetű, valószínűleg gyakrabban hallja, hogy másoknak is nehéz. A visszahúzódóbb ember kevesebb ilyen történetet gyűjt, és tovább élhet abban a képben, hogy a többiek könnyebben boldogulnak. Abdellaoui és munkatársai 2019-es vizsgálatában, amely közel harmincezer felnőtt adatát elemezte, a magányosság az extraverzióval negatívan (r = −0,33), a neuroticizmussal pozitívan (r = 0,55) függött össze. Ez a magányról szól, nem a közös emberi tapasztalatról, de jelzi, hogy az alkat és a tapasztalat együtt formálja ezeket az érzéseket. A kapcsolódó dimenzió a [bf.E](bf.E).
+[magyarázat] A negyedik szál az alkat. A társasabb ember valószínűleg gyakrabban hallja, hogy másnak is nehéz. A visszahúzódóbb kevesebb ilyen történetet gyűjt, és tovább élhet abban a képben, hogy a többiek könnyebben boldogulnak. Abdellaoui és munkatársai (2019) közel harmincezer felnőtt adatát elemezve azt találták, hogy a magányosság az extraverzióval negatívan (r = −0,33), a neuroticizmussal pozitívan (r = 0,55) járt együtt. Ez a magányról szól, nem a közös emberi tapasztalatról, de jelzi, hogy ezeket az érzéseket az alkat és a tapasztalat közösen alakítja. A kapcsolódó dimenzió a [bf.E](bf.E).
 
 [kutatás] Az ötödik lehetőség a tanulás, és ez a legbiztatóbb. Kirby és munkatársai 2017-ben 21 randomizált vizsgálatot (1285 fő) elemeztek az együttérzésre épülő beavatkozásokról. Azokban a vizsgálatokban, ahol az önegyüttérzést is mérték (13), a kezelt csoportok a kontrollhoz képest közepes-nagy mértékben javultak (d = 0,70). Neff és Germer 2013-ban nyolchetes Mindful Self-Compassion programot próbált ki: a kezelt csoport nagyobbat nőtt, mint a várólistás kontroll, és az előny fél, illetve egy év múlva is megvolt. A minta kicsi volt (52 fő), többségében középkorú nőkkel.
 
-[magyarázat] Ez azt jelzi, hogy az önegyüttérzés tanulható. A vizsgálatok nem a közös emberi tapasztalatra külön, hanem az egész konstruktumra mértek, és nem biztos, hogy minden gyakorlat ugyanúgy működik nálad.
+[magyarázat] Eszerint az önegyüttérzés tanulható. A vizsgálatok azonban a teljes konstruktumot mérték, nem külön a közös emberi tapasztalatot, és nem garantált, hogy minden gyakorlat nálad is úgy hat.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -98,11 +98,11 @@ A közös emberi tapasztalat leginkább a következő pillanatokban dől el: egy
 
 **Behódolás.** Elfogadod a „csak velem történik ez" mondatot, és ennek megfelelően cselekszel: nem szólsz senkinek, nem kérsz segítséget, és közben a hallgatásod bizonyítékot ad a gondolatnak. A többiek nem látják, hogy küzdesz, így nem is mesélnek a saját nehézségeikről.
 
-**Elkerülés.** Kerülöd azokat a helyzeteket, ahol kiderülhetne, hogy másnak is nehéz: nem mész el a találkozóra, a szakmai beszélgetésre, a beszélgetésre a szülőkkel. Rövid távon a szégyen kisebb, hosszú távon a kép egyoldalú marad.
+**Elkerülés.** Kihagyod azokat a helyzeteket, ahol kiderülhetne, hogy másnak is nehéz: a találkozót, a szakmai eszmecserét, a szülőkkel való beszélgetést. Egy ideig kisebb a szégyen, de a kép végül egyoldalú marad.
 
 **Túlkompenzálás.** Erősnek és hibátlannak mutatod magad, vagy a nehézségeket elintézed egy mondattal („mindenkinek van baja, ez nem téma"). A kemény külső mögött a megoldatlan szégyen megmarad, és a kapcsolatok felszínesek maradnak.
 
-Közös vonás, hogy mindhárom stílus akadályozza azt a tapasztalatot, ami a közös emberi tapasztalat érzését táplálná: hogy a megosztott nehézségre többnyire megértő válasz érkezik.
+Mindhárom stílus útját állja annak a tapasztalatnak, amely a közös emberi tapasztalat érzését erősítené: annak, hogy a kimondott nehézségre többnyire megértés a válasz.
 
 ## Életterületek
 
@@ -130,7 +130,7 @@ Közös vonás, hogy mindhárom stílus akadályozza azt a tapasztalatot, ami a 
 
 ## Megkülönböztetés
 
-**Közös emberi tapasztalat és elszigeteltség.** A kettő egymás ellentéte, de két tétel nem tükörképe a másik kettőnek. Muris és Petrocchi 2017-es metaanalízise 18 vizsgálat alapján azt mutatta, hogy a pozitív összetevők (köztük a közös emberi tapasztalat) negatív, a negatívak (köztük az elszigeteltség) pozitív kapcsolatot mutattak a pszichopatológiával, és az utóbbi kapcsolat volt erősebb. Neff és munkatársai 2019-ben 20 minta (összesen 11 685 fő) alapján amellett érveltek, hogy a hat alskála és az összpontszám egyaránt használható. A kutatók vitája nyitott: Muris és Otgaar 2022-ben amellett érvelt, hogy az összpontszám további használata elmossa a védő és a sebezhetővé tevő oldal különbségét. Ezért érdemes megnézni a [scs.IS](scs.IS) eredményt is, és nem csak annak fordítottját.
+**Közös emberi tapasztalat és elszigeteltség.** A kettő egymás ellentéte, de két tétel nem egyszerű tükörképe a másik kettőnek. Muris és Petrocchi 2017-es, 18 vizsgálatra épülő metaanalízisében a pozitív összetevők (köztük a közös emberi tapasztalat) negatívan, a negatívak (köztük az elszigeteltség) pozitívan kapcsolódtak a pszichopatológiához, és az utóbbi kapcsolat bizonyult erősebbnek. Neff és munkatársai 2019-ben 20 mintán, összesen 11 685 fő adatai alapján amellett érveltek, hogy a hat alskála és az összpontszám is használható. A vita nyitott: Muris és Otgaar 2022-ben úgy látta, hogy az összpontszám további használata elmossa a védő és a sebezhetővé tevő oldal közti különbséget. Ezért érdemes a [scs.IS](scs.IS) eredményét is megnézni, nem csupán a fordítottját.
 
 **Közös emberi tapasztalat és empátia.** Az empátia mások érzéseire irányul. Itt arról van szó, hogy a saját fájdalmad elhelyeződik az emberi tapasztalatok között.
 
@@ -146,13 +146,13 @@ Közös vonás, hogy mindhárom stílus akadályozza azt a tapasztalatot, ami a 
 
 A határvonalakat mi húztuk meg. Két válasz átlagára épülnek, így egyetlen megváltozott válasz is átvihet a szomszédos sávba.
 
-**Alacsony (átlag 1–2).** Nehéz helyzetben ritkán jut eszedbe, hogy mások is átmennek hasonlón. A hiba inkább rád szabott tulajdonságnak tűnik, mint emberi tapasztalatnak. Ez nem jelent hibát: lehet, hogy az elmúlt időszak nehézségei vagy a környezeted szabályai tanították erre. Egy kis lépés itt a megosztás egyetlen megbízható emberrel.
+**Alacsony (átlag 1–2).** Nehéz pillanatban ritkán gondolsz arra, hogy mások is átmennek hasonlón. A hibát inkább a saját, egyedi fogyatékosságodnak látod, mint közös emberi tapasztalatnak. Ez nem hiba: az utóbbi idők megpróbáltatásai vagy a környezeted szabályai taníthattak rá. Egy kis lépés lehet, ha egyetlen megbízható embernek elmondod.
 
 **Közepes (átlag 2,5–3,5).** Előfordul, hogy eszedbe jut a közös emberi vonás, de nem mindig, és főleg a kisebb bosszúságoknál működik. Nagyobb csapásnál gyakran visszacsúszol a „csak velem" gondolatba. Érdemes megfigyelni, mikor segít a tágabb kép, és mikor nem.
 
 **Magas (átlag 4–5).** Sokszor emlékeztetsz magadat arra, hogy a nehézség emberi dolog. Ez erősségként segíti a szégyen kezelését. A vakfolt a lekicsinylés: hallgasd meg a saját szükségleteidet is, mielőtt „másoknak rosszabb" mondattal elintéznéd.
 
-Egyik sáv sem jobb vagy rosszabb ember jele. A kérdés az, hogy a gondolat enyhíti-e a terhedet, vagy elnémítja a saját szükségleteidet.
+Egyik sáv sem jobb vagy rosszabb embert jelöl. Az a lényeg, hogy a gondolat könnyít-e a terheden, vagy elnémítja a saját szükségleteidet.
 
 ## Esetek
 
@@ -214,7 +214,7 @@ Mit érdemes megfigyelni? A megkönnyebbülést nem egy gondolat hozta el, hanem
 
 [kérdés] Hol találkozhatnál olyan emberekkel, akik hasonló helyzetben vannak, vagy már átmentek rajta?
 
-**Mit mutat a három történet együtt?** Dóra kimondott egy mondatot, Gergő másképp mondta ki ugyanazt a sajátjának, Ilona pedig emberek közé ment. Különböző utak voltak ezek a közös emberi tapasztalat felé, és nem mindegyik járt hozzá fejben végzett átkeretezéssel.
+**Mit mutat a három történet együtt?** Dóra kimondott egy mondatot, Gergő a saját szavaival fogalmazta át ugyanazt, Ilona emberek közé ment. Három út vezetett a közös emberi tapasztalat felé, és közülük nem mindegyikhez kellett fejben átkeretezni bármit.
 
 ## Kommunikációs példák
 
@@ -228,11 +228,11 @@ Mondatok, amelyeket kipróbálhatsz. Nem előírások, a saját hangodra szabhat
 
 ## Gyakorlatok
 
-Négy apró próba. Ha valamelyik túl nagy szégyent vagy szorongást kelt, esetleg önsértő gondolatot ébreszt, tedd le, mondd el egy bizalmas embernek, vagy fordulj szakemberhez.
+Négy apró kísérlet következik. Ha bármelyik túlzott szégyent vagy szorongást okoz, vagy önsértő gondolatot szül, tedd félre, beszélj egy bizalmas emberrel, vagy kérj szakember segítséget.
 
 ### 1. A „kinek ismerős még?" jegyzet
 
-*Cél:* a beszűkült látómező kitágítása. *Ráfordítás:* két hét, napi öt perc.
+*Cél:* szélesebbre nyitni a beszűkült látószöget. *Ráfordítás:* két hét, naponta öt perc.
 
 Ha valami elromlott, írd le egy mondatban, mi történt. Alá írd: „Kinek lehetne ez még ismerős?" Három embert vagy embertípust sorolj fel (egy kollégát, egy barátot, egy ismeretlen szülőt). Figyeld meg, változik-e valami a hangulatodban.
 
@@ -240,7 +240,7 @@ Ha valami elromlott, írd le egy mondatban, mi történt. Alá írd: „Kinek le
 
 ### 2. Egy megbízható embernek
 
-*Cél:* a hallgatás megtörése. *Idő:* egy beszélgetés, egy héten belül.
+*Cél:* megszakítani a hallgatást. *Időtartam:* egy beszélgetés, egy héten belül.
 
 Válassz valakit, aki eddig nem ítélkezett, és mondj el neki egy kisebb nehézséget. Ne a legfájdalmasabbal kezdd. Utána jegyezd fel, mit mondott, és mit érzel.
 
@@ -264,10 +264,10 @@ Olvass el egy olyan önéletrajzi történetet, interjút vagy blogbejegyzést, 
 
 ## Mikor érdemes segítséget kérni?
 
-Sokan érzik időnként, hogy a baj csak őket találta meg, és ez önmagában nem kóros. Akkor érdemes szakember felé fordulni, ha ez az érzés heteken át nem enged, ha a szégyen miatt már embereket kerülsz, vagy ha egy kudarc után alvás- és étvágyzavar, szerhez nyúlás, esetleg önbántó gondolat kerül elő. A háziorvos és a pszichológus is jó első cím. Ha úgy érzed, nem bírod tovább, vagy önmagad bántásán jár az eszed, a Lelki Elsősegély Telefonszolgálat (116-123) fogadja a hívásodat; azonnali veszélynél a 112 a megfelelő szám.
+Sokan éreznek úgy olykor, hogy a baj épp őket sújtja, és ez önmagában nem kóros. Szakemberhez akkor érdemes fordulnod, ha ez az érzés hetekig nem enged, ha a szégyen miatt már kerülöd az embereket, vagy ha egy kudarc után alvás- és étvágyzavar, szerhasználat vagy önbántó gondolat jelentkezik. Első címnek jó a háziorvos és a pszichológus. Ha úgy érzed, nem bírod tovább, vagy az önbántáson jár az eszed, hívd a Lelki Elsősegély Telefonszolgálatot a 116-123-as számon; közvetlen veszélyben a 112 hívható.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet állításai olyan közleményeken nyugszanak, amelyek absztraktját ténylegesen elolvastuk. A rövid forma születéséhez és szerkezetéhez: Raes és mtsai (2011), Neff és mtsai (2019). Az alskálák és az összpontszám vitájához: Muris és Petrocchi (2017), Muris és Otgaar (2022). Az önegyüttérzés működéséhez: Leary és mtsai (2007). A magányhoz, a kötődéshez és a személyiséghez: Wollast és mtsai (2024), Hill és mtsai (2025), Abdellaoui és mtsai (2019). Az önegyüttérzés tanulhatóságához: Kirby és mtsai (2017), Neff és Germer (2013). A jóllét és a pszichopatológia kapcsolatához: Zessin és mtsai (2015), MacBeth és Gumley (2012). Mind csoportszintű eredmény, többségük keresztmetszeti vagy önbevallásos mérésen alapul. Egyik sem mondja meg, hogy nálad mi okozza az eredményt.
+[kutatás] Csak olyan közleményre hivatkozunk, amelynek az absztraktját valóban elolvastuk. Rövid forma és szerkezet: Raes (2011), Neff (2019). Az alskálák és az összpontszám vitája: Muris és Petrocchi (2017), Muris és Otgaar (2022). Az önegyüttérzés működése: Leary (2007). Magány, kötődés, személyiség: Wollast (2024), Hill (2025), Abdellaoui (2019). Tanulhatóság: Kirby (2017), Neff és Germer (2013). Jóllét és pszichopatológia: Zessin (2015), MacBeth és Gumley (2012). Csoportszintű eredmények, többnyire keresztmetszeti vagy önbevallásos mérések; nálad az okot egyik sem mondja meg.
 
 Korlátok. Két tételről van szó, a magyar megfogalmazás helyi fordítás, norma nincs hozzá, a sávhatárokat mi állapítottuk meg. A szakirodalomban vita folyik arról, hogy az alskálákat és az összpontszámot hogyan szabad olvasni (Neff és mtsai 2019; Muris és Petrocchi 2017). Szakpszichológus a szöveget nem lektorálta. Az eredmény nem diagnózis, és a „mások is így járnak" gondolat nem tölti be egy szakember helyét. Tartós nehézségnél háziorvos vagy pszichológus a következő állomás.

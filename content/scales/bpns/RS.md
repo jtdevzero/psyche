@@ -26,7 +26,7 @@ A négy állítás a meglévő kapcsolatok érzett minőségét kérdezi. Az egy
 
 Nem az a kérdés, hány emberrel tartod a kapcsolatot, és az sem, hogy mennyi időt töltesz velük. Valaki egyetlen közeli ember mellett is magas átlagot adhat, más tucatnyi baráttal is közepeset. A skála az érzett és nem a megfigyelhető közelséget méri, ezért a másik ember nézőpontját nem ismeri.
 
-A négy mondat nem nevezi meg, ki áll a másik oldalon: lehet a társad, a családod, egy baráti kör vagy a munkahelyi közeg. A három sáv a mi választásunk, publikált határérték nincs mögötte. A magyar változat validációját nem találtam. Az olasz változaton végzett vizsgálat (Liga és mtsai, 2020) a hat skála szerkezetét elemezte, a te eredményedről semmit nem mond.
+A négy mondatból nem derül ki, kikre gondolsz: a társadra, a családodra, a barátaidra vagy a munkatársaidra. A három sáv az app saját beosztása, publikált határérték nem áll mögötte, a magyar változat validálását pedig nem találtam. Liga és munkatársai (2020) az olasz változaton a hat skála szerkezetét elemezték; a te eredményedről ez semmit sem állít.
 
 ## Hogyan működik {d}
 
@@ -112,7 +112,7 @@ Az átlagot három tartományra osztottuk; a vágópontok szokás szerintiek, ne
 
 **Alacsony (az átlag 2,5 alatt).** Kevéssé érzed, hogy valaki közel áll hozzád. Lehet átmeneti állapot (költözés, veszteség), de régebbi mintázat is. Nézd meg mellé a frusztráció-skálát.
 
-**Közepes (2,5 és 3,4 között).** Valakivel közel vagy, másokkal kevésbé, vagy csak időnként. Érdemes felsorolni, kikre igaz.
+**Közepes (2,5 és 3,4 között).** Egyeknél közel érzed magad, másoknál kevésbé, vagy csak néha. Írd össze, kiknél igaz.
 
 **Magas (3,5-től).** Többnyire úgy érzed, hogy fontos vagy, és kapcsolatban vagy mások számára is fontos embereiddel. Ez védő tényező lehet, de nem garancia.
 
@@ -120,7 +120,7 @@ A szám kiindulópont. Az számít, hogy mit kezdesz vele.
 
 ## Esetek
 
-A következő három szereplő kitalált; mást-mást mutatnak abból, hogyan épülhet vagy fogyhat a kapcsolódás.
+A három szereplő nem valós személy; mindegyikük más oldalát mutatja annak, hogyan épül vagy kopik a kapcsolódás.
 
 ### Tamás, 26 éves, logisztikai ügyintéző
 
@@ -133,7 +133,7 @@ Futás után a kolléga megjegyzi:
 > „Jó, hogy eljöttél. A múlt héten már azt hittem, nem vagy kíváncsi ránk.”
 > „Dehogynem. Csak nem tudtam, hogyan kezdjem.”
 
-Mire érdemes figyelni: a kapcsolódás sokszor egy kis kezdeményezésen múlik, és nem kell hozzá nagy gesztus.
+A kapcsolódás gyakran egyetlen kis lépésen áll, nagy gesztus nem kell hozzá.
 
 [kérdés] Kinek tartozol egy üzenettel, amelyet halogatsz?
 
@@ -181,7 +181,7 @@ Négy, egymástól független kis próba. Ha bármelyik erős szomorúságot vag
 
 ### 1. Meleg pontok
 
-*Fókusz:* a meglévő kapcsolódás észrevétele. *Időkeret:* két hét, esténként egy perc.
+*Irány:* a már meglévő kapcsolódás észrevétele. *Hossz:* két hét, esténként egy perc.
 
 Írd le, melyik találkozástól, üzenettől vagy mondattól érezted magad aznap kicsit közelebb valakihez.
 
@@ -189,7 +189,7 @@ Négy, egymástól független kis próba. Ha bármelyik erős szomorúságot vag
 
 ### 2. Egy kezdeményezés
 
-*Fókusz:* a kapcsolat aktív ápolása. *Időkeret:* három hét, hetente egyszer.
+*Irány:* a kapcsolat tudatos ápolása. *Hossz:* három hét, hetente egyszer.
 
 Írj vagy hívj valakit, akivel régen beszéltél, kérés nélkül.
 
@@ -213,7 +213,7 @@ Egy beszélgetésben mondj el valamit, ami nem a szereped része (nem munka, nem
 
 ## Mikor érdemes segítséget kérni?
 
-A kapcsolatok minősége változik, ez az élet része. Ha viszont hónapok óta úgy érzed, hogy senkinek nem számítasz, ha emiatt elhagyod az alapfeladataid, vagy ha a magány súlyos lehangoltsággal jár, beszélj háziorvossal, pszichológussal. Ha az élet értelmetlennek tűnik, vagy önsértésre gondolsz, azonnal keress embert: a 116-123-as Lelki Elsősegély Telefonszolgálat éjjel-nappal elérhető, közvetlen veszélynél 112.
+A kapcsolataink minősége hullámzik, ez természetes. Ha viszont hónapok óta azt érzed, hogy senki sem számít rád, emiatt az alapfeladataid is elmaradnak, vagy a magányt súlyos lehangoltság kíséri, keress fel háziorvost vagy pszichológust. Ha értelmetlennek látod az életet, vagy önsértés jár a fejedben, azonnal fordulj valakihez: a 116-123-as Lelki Elsősegély Telefonszolgálat éjjel-nappal hívható, közvetlen veszélyben pedig a 112.
 
 ## Szakirodalom és korlátok {d}
 

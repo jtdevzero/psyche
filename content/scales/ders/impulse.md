@@ -126,13 +126,13 @@ A nehézség jellemzően akkor mutatkozik, amikor három dolog egyszerre áll fe
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az összeg 3 és 15 között mozog. A három tartományt az átlagos válasz 2,5-es és 3,5-es értékénél vágtuk el, saját döntésből: szakirodalmi határ nincs mögötte, magyar mintán sem próbálta ki senki, és egyetlen válasz is átvihet a szomszédos sávba.
+Az összeg 3 és 15 közé esik. A három tartomány határa az átlagos válasz 2,5-es és 3,5-es értékénél húzódik; ezt mi választottuk, szakirodalmi támasza nincs, magyar mintán nem tesztelték, és egyetlen válasz is átcsúsztathat a szomszéd sávba.
 
 **Alacsony (3–7).** Feldúlt állapotban többnyire megvan a távolság az érzés és a tett között. Ez nem azt jelenti, hogy sosem csúszik ki valami a kezedből. Ha az érték nagyon alacsony, érdemes megkérdezned magadtól, hogy a nyugalom valódi-e, vagy az érzések eleve nem jutnak el a cselekvésig, mert a háttérben elnyomás vagy tompaság működik.
 
 **Közepes (8–10).** Bizonyos helyzetekben (fáradtan, vita közben, éhesen, sok teher alatt) valószínűleg gyakran előfordul, hogy gyorsabban cselekszel, mint ahogy szeretnél. A leghasznosabb kérdés: melyik helyzet, melyik napszak, melyik kiváltó áll mögötte, és mi változik, ha enyhül.
 
-**Magas (11–15).** Feldúlt állapotban gyakran vagy majdnem mindig úgy érzed, hogy a viselkedésed kicsúszik az irányításod alól. Ez nem azt jelzi, hogy veszélyes vagy, vagy hogy állandóan így lesz, de jó ok arra, hogy komolyan vedd, és ne egyedül próbálj változtatni, különösen ha a viselkedés kárt okoz neked vagy másoknak. Egy pszichológus vagy pszichoterapeuta tud olyan készségeket tanítani, amelyek ilyenkor célzottan segítenek.
+**Magas (11–15).** Ha feldúlt vagy, gyakran vagy majdnem mindig úgy érzed, hogy kicsúszik a kezedből, amit teszel. Ettől még nem vagy veszélyes, és nem biztos, hogy mindig így lesz, de érdemes komolyan venni, és nem egyedül nekiállni a változtatásnak, főleg ha a viselkedés neked vagy másoknak árt. Pszichológus vagy pszichoterapeuta olyan készségeket taníthat, amelyek épp erre a helyzetre szólnak.
 
 Ha a magas érték a hat terület többségén is magas, az általános szabályozási nehézségre utal; ha csak ezen az egyen, akkor érdemes a konkrét helyzeteket és kiváltókat megnézni.
 
@@ -207,7 +207,7 @@ Néhány mondat, amelyet kölcsönvehetsz, ha megtetszik; a saját hangodra szab
 
 ## Gyakorlatok
 
-Négy kis próba, bármelyiket kezdheted a többitől függetlenül. Ha közben emlék, szorongás vagy elöntő indulat bukkan fel, tedd le, és keress meg valakit, akiben bízol. Ha a késztetés súlyos kárral jár, vagy szer, evészavar, esetleg bántalmazó kapcsolat áll mögötte, a gyakorlatokat szakember mellett érdemes végezni.
+Négy rövid gyakorlat jön, bármelyikkel indulhatsz. Ha közben emlék, szorongás vagy elborító indulat tör fel, tedd félre, és keress valakit, akiben megbízol. Ha a késztetés súlyos kárt okoz, vagy szerhasználat, evészavar, bántalmazó kapcsolat áll mögötte, a gyakorlatokat inkább szakember kíséretében végezd.
 
 ### 1. Kiváltó-napló
 
@@ -219,7 +219,7 @@ Ha este visszanézel a napra, jegyezd fel a legerősebb késztetésedet: mi volt
 
 ### 2. Tíz perc szabály
 
-*Cél:* rést nyitni a vágy és a lépés között. *Idő:* három hét, amikor a késztetés jelentkezik.
+*Cél:* időt nyerni a vágy és a cselekvés között. *Időtartam:* három hét, mindig, amikor a késztetés feltűnik.
 
 Amikor erős késztetésed van (üzenet, rendelés, evés), mondd magadnak: „Tíz perc múlva döntök.” Állíts időzítőt, és közben csinálj valami mást: mozogj, igyál vizet, lépj ki a levegőre. Utána kérdezd meg magadtól: még mindig ezt akarom?
 
@@ -235,7 +235,7 @@ Amikor erős késztetésed van (üzenet, rendelés, evés), mondd magadnak: „T
 
 ### 4. Szavakba önteni
 
-*Cél:* szavakat találni arra, ami hajt, mielőtt lépsz. *Idő:* három hét, naponta egyszer.
+*Cél:* megnevezni, mi hajt, még a lépés előtt. *Időtartam:* három hét, naponta egy alkalom.
 
 Mondd ki magadban vagy írd le: „Most düh van bennem, és az a késztetés, hogy odaszóljak.” Lieberman és munkatársai képalkotó vizsgálata szerint az érzés megnevezése csökkentette az amygdala válaszát negatív képekre. Guo metaanalízise szerint a távolságtartó, kívülről nézős visszatekintés kis hatást mutat az érzelmek enyhítésében (g = −0,26), és az írásban vagy beszédben kimondott változat hatásosabb. Ez kis hatás, nem csodaszer.
 
@@ -243,10 +243,10 @@ Mondd ki magadban vagy írd le: „Most düh van bennem, és az a késztetés, h
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a kontrollvesztés rendszeresen kárt tesz benned vagy másokban, a munkádat, a kapcsolataidat vagy a pénzedet fenyegeti, esetleg szerhasználat, evészavar vagy bántalmazó helyzet bújik mögötte, ne vállald egyedül. Indulhatsz a háziorvosnál, klinikai szakpszichológusnál vagy pszichoterapeutánál. Ha ártani készülsz magadnak vagy másnak, azonnal keress valakit, aki fizikailag melletted tud lenni, és a 112 hívható; ha csak beszélnél valakivel, a 116-123-as Lelki Elsősegély Telefonszolgálat bármely órában, ingyen elérhető.
+Ha a kontrollvesztés rendszeresen kárt okoz, benned vagy másokban, a munkádat, a kapcsolataidat vagy a pénzedet veszélyezteti, esetleg szerhasználat, evészavar vagy bántalmazó helyzet áll mögötte, ne cipeld egyedül. Kezdheted a háziorvossal, klinikai szakpszichológussal vagy pszichoterapeutával. Ha magadnak vagy másnak készülsz ártani, azonnal keress olyat, aki testben is melletted lehet, és hívd a 112-t; ha csak beszélgetnél, a 116-123-as Lelki Elsősegély Telefonszolgálat éjjel-nappal, ingyenesen hívható.
 
 ## Szakirodalom és korlátok {d}
 
 [kutatás] Ebben a fejezetben csak olyan közleményre támaszkodtam, amelynek az absztraktját végigolvastam. A kérdőív felépítéséről Kaufman és mtsai (2016), Hallion és mtsai (2018), valamint Gouveia és mtsai (2022) írnak. Az érzelem hajtotta cselekvést Cyders és Smith (2008), Berg és mtsai (2015) és Tice és mtsai (2001) tárgyalják; az agresszió, a falásroham és az ivás összefüggéseit Smith és mtsai (2026), Borm és mtsai (2025), illetve Bresin és Mekawi (2021). Az önkontroll „kimerüléséről” Schmeichel (2007) és Hagger és mtsai (2016) szól, a nevelés és a korai önkontroll kapcsolatáról Li és mtsai (2019) és Moffitt és mtsai (2011), az ADHD és az evészavari tünetek szerepéről Christian és mtsai (2020). A pillanatnyi jutalom felé hajlásról Amlung és mtsai (2019), a rágódásról Nolen-Hoeksema és mtsai (2008) számol be. A gyakorlatok hátteréhez Kjærvik és Bushman (2024), Lieberman és mtsai (2007), Guo (2022) tartozik; a különböző zavarcsoportok összevetéséhez Sloan és mtsai (2026). Valamennyi csoportátlagot ír le, egyiket sem lehet rád vetíteni, és sok közülük keresztmetszeti vagy laboratóriumi.
 
-Amit nem tudunk. A fordítás helyi és magyar mintán vizsgálatlan, három tétel pedig egy területhez szűkös. A tartományhatárokat az oldal szerkesztői húzták, szakember nem ellenőrizte őket. A szám nem betegségcímke, és nem mond ítéletet a jellemedről. Az érzelem-hajtotta impulzivitás fogalma körül szakmai viták vannak, a kimerülési hatás ismétlése pedig nem sikerült. Ha a viselkedésed tartósan árt, a következő lépés egy szakemberrel folytatott beszélgetés.
+Nyitott kérdések: a fordítás helyi, magyar mintán nem vizsgálták, és három tétel kevés egy területhez. A sávhatárokat az oldal szerkesztői jelölték ki, szakember nem ellenőrizte őket. A szám nem diagnózis, és a jellemedről sem mond ítéletet. Az érzelem-hajtotta impulzivitás fogalmáról szakmai viták folynak, a kimerülési hatás megismétlése pedig nem sikerült. Ha a viselkedésed tartósan árt, a következő lépés egy szakemberrel folytatott beszélgetés.

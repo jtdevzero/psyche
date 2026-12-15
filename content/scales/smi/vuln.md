@@ -22,7 +22,7 @@ Ez az állapot nem személyiségtípus és nem diagnózis. Mindenki átél ilyet
 
 ## Mit mér a skála, és mit nem {d}
 
-A kérdőív ezen a ponton ötször kérdez rá a kiszolgáltatottság érzésére: mennyire érzed magad magányosnak, mennyire hiszed, hogy senki nem szeret igazán, mennyire vagy letört, védtelen, és mennyire tartasz a fontos emberek elvesztésétől. A válaszskála a „soha”-tól a „mindig”-ig fut hat fokon, az időkeret az elmúlt fél év. Az eredmény az öt válasz számtani közepe, tehát 1 és 6 között mozog.
+Öt tétel kérdez a kiszolgáltatottság érzéséről: mennyire érzed magad magányosnak, mennyire hiszed, hogy senki sem szeret igazán, mennyire érzed magad letörtnek és védtelennek, és mennyire félsz, hogy elveszíted a fontos embereket. Hat fokon felelsz („soha” és „mindig” között), az időkeret az utolsó fél év. A pontszám a válaszok számtani közepe, így 1 és 6 közé esik.
 
 A sémamód-kérdőívek közül a legismertebb Lobbestael és mtsai 2010-es rövidített Schema Mode Inventoryja: 118 tétel, 863 fős minta, 14 alskála, elfogadható belső megbízhatóság (Cronbach-alfa 0,79–0,96), mérsékelt konstruktumvaliditás. A tiéd jóval rövidebb, módonként öt tétel, helyi fordítással, tételenként ellenőrizetlenül. Az említett eredmények ezért a közleményre vonatkoznak, nem erre a változatra; az öttételes átlag megbízhatóságát senki nem közölte.
 
@@ -36,7 +36,7 @@ Az öt tétel közül az utolsó (a félelem az elhagyástól) átfed az Elhagya
 
 A kör lépései általában ezek. Egy kiváltó helyzet (elmaradt találkozó, kritika, csend a telefonban) jelez valamit az elutasításról vagy a távolságról. Utána jön a testi hullám: szorítás a mellkasban, gombóc, üresség a gyomorban, fáradtság. Megjelenik egy gondolat („úgysem számítok”). Majd a viselkedés: bezárkózás, ragaszkodás, ismételt üzenetírás, vagy éppen a nyugodtnak látszó visszavonulás. A következmény gyakran megerősíti az eredeti jóslatot: aki visszahúzódik, azt kevésbé keresik, aki sokat ír, azt a másik néha túlzottnak érzi.
 
-[kutatás] Hawkley és Cacioppo áttekintése szerint a magány növeli a társas fenyegetésre való éberséget és a sérülékenység érzését, miközben vágyat is ébreszt az újrakapcsolódásra. Spithoven és munkatársai áttekintése azt írja le, hogy a magányos emberek nagyobb figyelmet fordítanak a társas fenyegető jelekre, ellenségesebb szándékot tulajdonítanak, és elutasítást várnak. Eisenberger összefoglalója szerint a társas fájdalom és a testi fájdalom részben ugyanazokra az idegi területekre támaszkodik.
+[kutatás] Hawkley és Cacioppo áttekintése szerint a magány fokozza az éberséget a társas veszélyjelekre és a sérülékenység érzését, ugyanakkor az újrakapcsolódás vágyát is felkelti. Spithoven és munkatársai áttekintése leírja, hogy a magányosak a társas fenyegető jelekre jobban figyelnek, ellenségesebb szándékot olvasnak ki, és elutasításra számítanak. Eisenberger összefoglalója szerint a társas és a testi fájdalom részben ugyanazokra az idegi területekre épül.
 
 [magyarázat] Mindez magyarázhatja, miért olyan valóságos testi élmény egy elutasító üzenet, és miért olvasod tovább a csendet rosszabbul, mint amilyen. A kutatások csoportszintűek és magányra vonatkoznak: a Sebezhető gyermek mód nem azonos a magánnyal, de a kettő érintkezik.
 
@@ -46,7 +46,7 @@ A mód attól válik tartóssá, hogy közben mellette más módok is megszólal
 
 A kérdőívből nem következik, nálad honnan ered. Több út is elképzelhető, és ezek egyszerre is működhetnek.
 
-[modell] A sématerápiás elmélet szerint a Sebezhető gyermek mód azokban az időkben formálódhat, amikor a gyermeki alapszükségletek (biztonság, gondoskodás, elfogadás, érzelmi válaszkészség) nem teljesültek kellő mértékben. Ez nem feltétlenül nagy, látványos esemény: lehet tartós, csendes hiány is, például ha a felnőttek elfoglaltak, betegek vagy érzelmileg távoliak voltak. Egy másik útvonal a későbbi kor: kiközösítés az iskolában, egy hosszú kapcsolat vége, költözés, veszteség felnőttként. A harmadik a temperamentum: aki érzékenyebben reagál, az ugyanabban a környezetben nagyobb belső hullámokat élhet át.
+[modell] Az elmélet szerint a Sebezhető gyermek mód olyan időszakokban alakulhat ki, amikor a gyermeki alapszükségletek (biztonság, gondoskodás, elfogadás, érzelmi válasz) nem teljesültek elég jól. Ez nem feltétlenül látványos esemény: tartós, csendes hiány is lehet, például ha a felnőttek elfoglaltak, betegek vagy érzelmileg távoliak voltak. Másik út a későbbi életkor: iskolai kiközösítés, egy hosszú kapcsolat vége, költözés vagy felnőttkori veszteség. Harmadik a temperamentum: az érzékenyebben reagáló ember ugyanabban a környezetben nagyobb belső hullámokat élhet meg.
 
 [kutatás] Pilkington és munkatársai (33 vizsgálat) metaanalízisében a korai maladaptív sémák kis és nagy közötti korrelációt mutattak a gyermekkori elhanyagolással, érzelmi bántalmazással és más káros élményekkel; az egyes sémák és élmények között a korreláció a kicsitől a nagyig terjedt, és az érzelmi depriváció szerepelt a legerősebb kapcsolatok között. A szerzők szerint a 33-ból csupán egy vizsgálat volt longitudinális. May és munkatársai serdülőkre vonatkozóan hasonló irányú, kis és közepes összefüggéseket találtak. Mertens és munkatársai 120 fős vegyes mintán azt találták, hogy a gyermekkori érzelmi bántalmazás hatása a borderline személyiségzavar mutatóira részben a gyermek- és megküzdési módokon keresztül érvényesült.
 
@@ -80,7 +80,7 @@ Az utolsó két mondat ellentétes, mégis gyakran együtt él ugyanabban az emb
 
 Tipikus kiváltók az elmaradó válasz, a késő visszahívás, egy kimaradt meghívás, a hangsúlyváltozás egy mondatban, a vita utáni hallgatás, a költözés, az egyedül töltött ünnep, egy kritikus megjegyzés a főnöktől. Testi állapot is hozzájárul: a kialvatlanság, a betegség, a hormonális ingadozás és az éhség mind lehúzza az érzelmi tartalékokat.
 
-[modell] A sématerápia három alap megküzdési stílust ír le, és mindegyik másképp tartja fenn a módot.
+[modell] A sématerápia háromféle alapvető megküzdési stílust különít el, és mindegyik más módon konzerválja a módot.
 
 **Behódolás.** Elfogadod a sebezhető állapotot mint tényt: „így van, ez van”, és ennek megfelelően alkalmazkodsz. Kérés helyett tűrsz, a másiknak hagyod, hogy döntsön, és közben egyre kisebbnek érzed magad. A kör: minél kevesebbet kérsz, annál kevesebbet kapsz, és ez igazolja a belső gyermek meggyőződését.
 
@@ -108,11 +108,11 @@ A három stílus közül a legtöbb ember többet használ, és helyzetenként i
 
 ## Megkülönböztetés
 
-**Magány és Sebezhető gyermek.** A magány a kapcsolataid tényleges vagy észlelt hiányát írja le. A mód ennél tágabb: a magány lehet benne, de ott a védtelenség, a szomorúság és a félelem is. Reinhard és munkatársai (2022) tartós depressziós betegek és egészséges kontrollok körében azt találták, hogy a magány érzése együtt járt a Sebezhető gyermek, az Elszakadó védő, a Támadó és a Büntető szülő mód magasabb értékével, az Elégedett gyermek és az Egészséges felnőtt módéval pedig fordítva. A társas hálózat mérete csak az Elégedett gyermekkel mutatott kapcsolatot. Keresztmetszeti vizsgálat volt, a módokat a kérdőív felülvizsgált változatával mérték.
+**Magány és Sebezhető gyermek.** A magány a kapcsolatok tényleges vagy érzékelt hiányára utal, a mód tágabb: lehet benne magány, de védtelenség, szomorúság és félelem is. Reinhard és munkatársai (2022) tartós depressziós betegeknél és egészséges kontrolloknál azt találták, hogy a magányérzet a Sebezhető gyermek, az Elszakadó védő, a Támadó és a Büntető szülő mód magasabb, az Elégedett gyermek és az Egészséges felnőtt mód alacsonyabb értékével járt együtt. A társas háló mérete csak az Elégedett gyermekkel függött össze. A vizsgálat keresztmetszeti volt, a módokat a kérdőív felülvizsgált változata mérte.
 
 **Elhagyatottság séma.** A séma egy tartós hiedelem („elmennek tőlem”); a mód az az állapot, amelyben ez épp elöntött. Ugyanaz az ember lehet nyugodt, miközben a séma megvan, és elöntött is, amikor aktiválódik.
 
-**Szomorúság és depresszió.** A szomorúság az élet normális része. A tartós lehangoltság, az örömtelenség és a motiváció elvesztése, ha hetekig fennáll, orvosi kivizsgálást érdemel. A kérdőív erre nem alkalmas.
+**Szomorúság és depresszió.** A szomorúság az élet természetes velejárója. Ha viszont a lehangoltság, az örömtelenség és a motiváció hiánya hetekig megmarad, orvosi kivizsgálás indokolt, amire ez a kérdőív nem alkalmas.
 
 **Kötődési szorongás.** Az ECR-R szorongás a párkapcsolati bizonytalanságot méri. A Sebezhető gyermek tágabb, nem csak a párkapcsolatban jelenik meg, és nemcsak a félelem, hanem a szomorúság és a védtelenség is színezi.
 
@@ -126,11 +126,11 @@ Az alábbi öt tartományt ez a felület állapította meg az átlag olvasásáh
 
 **Alacsony (3 alatt).** A 2 alatti átlag a „ritkán”-nál is ritkábbat jelent, a 2 és 3 közötti a „ritkán” és a „néha” közé esik. Ilyenkor az elmúlt hat hónapban ritkán találtad magad kiszolgáltatott, magányos állapotban. Elképzelhető, hogy ez valóban így van, de az is, hogy nehezebb elismerni a sebezhetőséget, vagy az Elszakadó védő tompítja. Ha az Elszakadó védő is magas, érdemes ezt együtt nézni.
 
-**Közepes (3 és 4 között).** Időnként, jellemzően érzékeny helyzetekben (veszteség, elutasítás, nagy változás) megjelenik. Ez az, amit sok ember hétköznapi állapotnak él meg. A figyelem arra irányulhat, milyen helyzetekben erősödik és mi segít.
+**Közepes (3 és 4 között).** Néha, főleg érzékeny helyzetekben (veszteség, elutasítás, nagy változás) feltűnik. Sokan hétköznapi állapotként élik meg. Érdemes azt követni, mikor erősödik, és mi enyhít rajta.
 
-**Magas (4 és 5 között).** Az utóbbi hat hónapban gyakran éltél át magányt, szomorúságot, védtelenséget vagy félelmet az elhagyástól. Érdemes megnézni, mennyi ideje tart, mennyire zavarja az életed, és van-e valaki, akivel beszélhetsz.
+**Magas (4 és 5 között).** Fél éven belül gyakran megtapasztaltál magányt, szomorúságot, védtelenséget vagy elhagyástól való félelmet. Nézd meg, mióta tart, mennyire akadályoz, és van-e, akivel meg tudod beszélni.
 
-**Nagyon magas (5 fölött).** A „többnyire” és a „mindig” közötti átlag. Ilyenkor a szenvedés valószínűleg nem egy-egy helyzethez kötött. Nem diagnózis, de jó ok arra, hogy beszélj valakivel, aki képzett: háziorvossal, pszichológussal, pszichoterapeutával.
+**Nagyon magas (5 fölött).** Az átlag a „többnyire” és a „mindig” közé esik, ilyenkor a nehézség valószínűleg nem egy-két helyzethez kötődik. Ez nem diagnózis, de ok arra, hogy képzett emberrel, háziorvossal, pszichológussal vagy pszichoterapeutával beszélj.
 
 Egy kérdőív átlaga egyetlen szám, de az öt tételből az eltérés is információ: ha az elhagyástól való félelem magas, a többi alacsony, az inkább a kapcsolati bizonytalanságra, ha a szomorúság és a letörtség emelkedik, inkább a hangulati állapotra utal.
 
@@ -210,7 +210,7 @@ Ezek lehetséges megfogalmazások, nem kötelező szövegek.
 
 ## Gyakorlatok
 
-Az itt következő négy feladat kipróbálásra való, kezelést nem pótol. Ha a gyakorlás alatt hullámszerű szorongás, napokig tartó szomorúság vagy önsértő gondolat tör rád, hagyd abba, és szólj valakinek, aki közel áll hozzád, vagy fordulj szakemberhez.
+A négy feladat kipróbálásra szól, kezelést nem helyettesít. Ha közben hullámokban érkező szorongás, napokig tartó szomorúság vagy önsértő gondolat jelenik meg, állj le, és szólj egy közeli embernek, vagy keress szakembert.
 
 ### 1. Nevet adok neki
 
@@ -218,7 +218,7 @@ Az itt következő négy feladat kipróbálásra való, kezelést nem pótol. Ha
 
 Amikor hirtelen összeszorul a mellkasod vagy kicsinek érzed magad, mondd ki (vagy írd le): „Most a sebezhető részem van jelen.” Jegyezd fel, mi történt közvetlenül előtte, és hány éves kor érzése jut eszedbe (ha eszedbe jut). Nem kell emléket keresni.
 
-*Vigyázz:* ha az érzés nagyon erős, vagy emlékképek zúdulnak rád, hagyd abba, nézz körül a szobában, nevezz meg öt tárgyat, és kérj segítséget.
+*Vigyázz:* ha az érzés túl heves, vagy emlékképek árasztanak el, szakítsd meg, nézz körül a szobában, sorolj fel öt tárgyat, és kérj támaszt.
 
 ### 2. Egy mondat a belső gyermeknek
 
@@ -250,8 +250,8 @@ A Sebezhető gyermek mód a legtöbb ember életében megjelenik, és önmagába
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Alapok: a rövid SMI vizsgálata (Lobbestael 2010), módok borderline és antiszociális személyiségzavarban (Lobbestael 2005), módok mint közvetítők az érzelmi bántalmazás és a személyiségzavar között (Mertens 2020), magány és módok (Reinhard 2022), a magány következményei (Hawkley és Cacioppo 2010; Spithoven 2017), társas fájdalom (Eisenberger 2012), gyermekkori károk és sémák (Pilkington 2021; May 2022; van Wijk-Herbrink 2018), önegyüttérzés (MacBeth és Gumley 2012), sématerápia személyiségzavarokban (Bamelis 2014).
+[kutatás] A fejezet forrásai témák szerint: a rövid SMI vizsgálata (Lobbestael 2010); módok borderline és antiszociális személyiségzavarban (Lobbestael 2005); a módok közvetítő szerepe az érzelmi bántalmazás és a személyiségzavar között (Mertens 2020); magány és módok (Reinhard 2022); a magány következményei (Hawkley és Cacioppo 2010; Spithoven 2017); társas fájdalom (Eisenberger 2012); gyermekkori károk és sémák (Pilkington 2021; May 2022; van Wijk-Herbrink 2018); önegyüttérzés (MacBeth és Gumley 2012); sématerápia személyiségzavarokban (Bamelis 2014).
 
 Ezek többsége keresztmetszeti vagy korrelációs, klinikai vagy speciális mintákon készült, tehát nem mondják meg, nálad mi okoz mit. A Bamelis-vizsgálat klinikai kezelést értékelt, nem önsegítő gyakorlatot, ezért nem igazolja az itt leírt gyakorlatok hatását.
 
-Öt, helyben fordított tételből áll a felületi forma, az eredetivel nem vetették össze, és szakpszichológus sem nézte át. Nem diagnózis és nem jóslat; a „gyermek” az érzelmi állapot színe, nem emlék. Ha hetek óta nyomaszt a magány vagy a szomorúság, vagy bántanád magad, kérj időpontot háziorvoshoz vagy pszichológushoz. Hívható a 116-123 (Lelki Elsősegély), életveszélyben a 112.
+A felületi forma öt, helyben fordított tétel; az eredetivel nem hasonlították össze, és pszichológus sem olvasta át. Nem diagnózis, nem jóslat, a „gyermek” egy érzelmi állapot színe, nem emlék. Ha a magány vagy a szomorúság hetek óta nyom, vagy bántanád magad, kérj időpontot a háziorvosodhoz vagy egy pszichológushoz. A 116-123 (Lelki Elsősegély) hívható, életveszélyben a 112.

@@ -22,13 +22,13 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-Az SMI kérdőív a sématerápia módmodelljére épül: tizenhárom lehetséges belső állapotot ír le, köztük a gyermeki, a megküzdő, a szülői és az egészséges felnőtt állapotokat. A „Büntető szülő” ezek közül az egyik belső szülői mód. A skála öt állítást tartalmaz, amelyeket 1-től (soha) 6-ig (mindig) értékelsz, és a mód pontszáma az öt válasz átlaga. Az állítások egy szigorú belső hangról, a „valami alapvetően rossz van bennem” érzéséről, a kis hibák miatti bűntudatról, a büntetés megérdemlésének gondolatáról és az önmagaddal szembeni szigorúságról szólnak.
+Az SMI a sématerápia módmodelljét követi, és tizenhárom belső állapotot különít el: gyermeki, megküzdő, szülői és egészséges felnőtt állapotokat. A „Büntető szülő” a szülői módok közé tartozik. Öt állításra felelsz 1-től (soha) 6-ig (mindig), a pontszám pedig a válaszok átlaga. Az állítások egy szigorú belső hangról, a „valami alapvetően rossz van bennem” érzéséről, a kis hibák miatti bűntudatról, a büntetés megérdemlésének gondolatáról és az önmagaddal szembeni szigorúságról szólnak.
 
-A felületen futó változat saját fordítás, a Young, Arntz és Atkinson (2007) nevéhez kötött kérdőív alapján készült, tizenhárom móddal és módonként öt tétellel. Ez nem azonos a kutatásokban gyakran vizsgált, 118 tételes Short Schema Mode Inventoryval, amelynek pszichometriai tulajdonságait Lobbestael és munkatársai 2010-ben egy 863 fős mintán vizsgálták, és amely tizennégy tényezőt talált. Az ottani megbízhatósági és érvényességi adatok erre az öttételes, helyi változatra nem terjeszthetők ki. A fordítás tételenként nem ellenőrzött, normaadat nincs hozzá.
+Az itteni változat saját fordítás, Young, Arntz és Atkinson (2007) kérdőívére építve, módonként öt tétellel. A kutatásokban sokat vizsgált 118 tételes Short Schema Mode Inventory más eszköz: Lobbestael és munkatársai 2010-ben egy 863 fős mintán elemezték, és tizennégy tényezőt találtak. Ezek az adatok az öttételes helyi változatról nem mondanak semmit. A tételeket külön nem ellenőriztük, normaadat nincs.
 
-A skála nem árulja el, hogy a szüleid tényleg büntetők voltak-e, és azt sem, jogos-e a belső hang. Nem diagnosztizál depressziót vagy személyiségzavart, és nem jósolja meg, mit teszel egy nehéz helyzetben. Öt tételnél egy válasz egész pontot mozdít az átlagon, ezért ne olvass jelentést a kis eltérésekbe (például 3,4 és 3,8 közé).
+Arra nem ad választ, hogy a szüleid valóban büntetők voltak-e, vagy hogy a hang jogos-e. Depressziót vagy személyiségzavart sem jelez, és azt sem, hogyan viselkednél egy nehéz helyzetben. Mivel öt tételről van szó, egyetlen válasz egész pontot ront vagy javít az átlagon, így a 3,4 és a 3,8 közti különbségből ne következtess semmire.
 
-A sávok, vagyis a 2, 3, 4 és 5 körüli határok a felület saját megállapodásai, nem publikált klinikai értékek.
+A 2, 3, 4 és 5 körüli sávhatárokat a felület állapította meg magának, klinikai forrásból nem származnak.
 
 ## Hogyan működik {d}
 
@@ -46,15 +46,15 @@ A kör, ahogy a modell leírja, egy jól felismerhető sorból áll. Először j
 
 ## Honnan alakulhat ki {d}
 
-A kérdőívből nem derül ki, hogy a te hangod hogyan formálódott. Az alábbi útvonalak keveredhetnek, és egyikről sem állítható, hogy rád vonatkozik. Lehet, hogy egyik sem illik.
+Az, hogy a te büntető hangod miből állt össze, a kérdőívből nem olvasható ki. Négy lehetséges út következik; keveredhetnek, rád pedig nem biztos, hogy bármelyik is illik.
 
-[modell] Az első útvonal a hangok átvétele. Egy gyerek ritkán hallja a szigorú mondatot „szülői hangnak”: egyszerűen a világ szabályának éli meg. Ha otthon a hiba következménye gúny, hideg elfordulás, kiabálás vagy szeretetmegvonás volt, a gyerek megtanulhatta, hogy a biztonság ára a tökéletes viselkedés. Ez azonban nem kötelező forgatókönyv, és nem csak a szülőktől jöhet: tanár, testvér, edző, vallási közösség, kortársak is szólhattak olyan hangon, amely később belülről folytatódott.
+[modell] Az első út a hangok átvétele. A gyerek a szigorú mondatot ritkán érzékeli „szülői hangként”, inkább úgy éli meg, hogy így működik a világ. Ha otthon a hiba következménye gúny, hideg elfordulás, kiabálás vagy szeretetmegvonás volt, a gyerek megtanulhatta, hogy a biztonság ára a tökéletes viselkedés. Ez azonban nem kötelező forgatókönyv, és nem csak a szülőktől jöhet: tanár, testvér, edző, vallási közösség, kortársak is szólhattak olyan hangon, amely később belülről folytatódott.
 
 [modell] A második útvonal a magyarázatkeresés. A gyerek számára gyakran elviselhetőbb azt hinni, hogy ő rossz, mint azt, hogy a környezete kiszámíthatatlan vagy fáradt: az előbbiből ugyanis következik, hogy lehet tenni valamit (jobbnak kell lenni). Ebből a nézőpontból a belső büntető hang a kényszerű magyarázat maradványa lehet, bár ezt vizsgálatok nem igazolták ilyen pontossággal.
 
-[magyarázat] A harmadik útvonal a temperamentum. Aki érzékenyebb a kritikára, mélyebben érzi a szégyent vagy kevésbé tudja lehűteni magát, ugyanabból a környezetből erősebb belső bírót hozhat magával, mint egy testvére. Ez nem hiba, csak különbség.
+[magyarázat] A harmadik út a temperamentum. Ha kritikára érzékenyebb vagy, a szégyent mélyebben éled meg, vagy nehezebben nyugszol meg, ugyanabból a házból erősebb belső bírót vihetsz tovább, mint a testvéred. Ez nem hiba, csak különbség.
 
-[magyarázat] A negyedik a későbbi tapasztalat: egy bántó munkahely, egy megalázó kapcsolat, egy közösség, ahol a hiba nyilvános megszégyenítést hozott. Felnőttkorban is formálódhat hang, vagy erősödhet fel egy régi.
+[magyarázat] A negyedik út a későbbi tapasztalat: egy bántó munkahely, egy megalázó kapcsolat, egy közösség, ahol a hiba nyilvános megszégyenítést hozott. Felnőttkorban is formálódhat hang, vagy erősödhet fel egy régi.
 
 [kutatás] A módmodell empirikus próbái közül Lobbestael és munkatársai 2008-ban 489 résztvevővel vizsgálták a módokat és a személyiségzavar-vonásokat, és a hipotetizált kapcsolatok többségét igazolták, ugyanakkor jelezték, hogy egyes zavaroknál sok mód mutatott összefüggést, ezért a modell specifikussága kérdéses. A tanulmány a módok és a vonások együttjárásáról szól, nem arról, hogyan jönnek létre.
 
@@ -62,7 +62,7 @@ A kérdőívből nem derül ki, hogy a te hangod hogyan formálódott. Az alább
 
 A büntető hang mögött gyakran megbújik egy szükséglet, amely szégyenbe csomagolódott: a biztonságos elfogadás, a hiba megengedése, a pihenés joga, az, hogy a szeretet ne legyen feltételhez kötve. Aki sokáig büntetésként kapta meg a figyelmet, annak a hibázás és a szeretetre méltóság összekapcsolódhatott.
 
-A belső konfliktus két oldal között feszül. Az egyik oldalon a hang áll: „ha nem szigorodom magamhoz, szétesem, elhatalmasodik rajtam a lustaság és az önzés”. A másik oldalon az az érzés, hogy a szigor kimerít, és nem lett tőle jobb semmi. Sokan attól félnek, hogy ha elengedik a hangot, nem marad semmi, ami megfékezné őket. Ez a félelem érthető, és valós kérdést vet fel: mi tartja a mércéidet, ha a szigor nem?
+A konfliktus két pólus között zajlik. Az egyik a hang érve: „ha nem vagyok kemény magamhoz, szétesem, a lustaság és az önzés átveszi az irányítást”. A másik a tapasztalat, hogy a keménység kimerít, és mégsem lettél tőle jobb. Aki elengedné a hangot, gyakran attól tart, hogy nem marad semmi, ami fékezné. A félelem érthető, és komoly kérdés áll mögötte: ki őrzi a mércéidet, ha a szigor nem?
 
 A sématerápiás gondolkodás szerint erre a válasz az egészséges felnőtt módban keresendő, aki képes világosan, de nem megsemmisítően mondani, hogy valami nem volt jó, és mit lehet most tenni.
 
@@ -114,7 +114,7 @@ A fenntartó kör három változatban jelenik meg. A behódolásnál a hang győ
 
 ## Megkülönböztetés
 
-**Büntető szülő mód és Büntető készenlét séma.** A sémák (a YSQ-ban) tartósabb meggyőződések arról, hogyan működik a világ és te; a mód az éppen aktív állapot. A „Büntető készenlét” séma a hibázókkal (köztük magaddal) szembeni szigort írja le, a büntető szülő mód azt az élményt, amikor a hang éppen szól. A kettő gyakran együtt jár, de nem azonos, és a két kérdőív eredménye eltérhet.
+**Büntető szülő mód és Büntető készenlét séma.** A YSQ sémái hosszabb ideje fennálló meggyőződések, a mód az éppen aktív állapot. A „Büntető készenlét” séma a hibázókkal szembeni szigorról szól, magadat is beleértve, a mód pedig arról, amikor a hang ténylegesen megszólal. Gyakran járnak együtt, de nem ugyanazt jelentik, és a két kérdőív eredménye különbözhet.
 
 **Büntető és Követelő szülő.** A büntető hang a hibára reagál visszamenőleg és megtorol („ezt megérdemled”), a követelő hang előre hajt, és a mérce kielégíthetetlenségével nyomaszt („még többet kell”). A kettő egy személyben is megszólalhat: előbb követel, utána büntet, ha nem sikerült.
 
@@ -122,21 +122,21 @@ A fenntartó kör három változatban jelenik meg. A behódolásnál a hang győ
 
 **Egészséges felelősségvállalás.** A „hibáztam, és ezt rendbe hozom” nem büntető. Itt a hang pontos, arányos, jövőbe néző és megengedi a tanulást. Ha az érzésed ez, valószínűleg az egészséges felnőtt mód szólal meg.
 
-**Depressziós rágódás.** A rágódás és a lehangoltság hasonló mondatokat hozhat, de a büntető mód nem azonos a depresszióval, és a pontszám nem diagnózis. Ha tartósan rossz a hangulatod, az alvásod vagy az étvágyad változik, fordulj szakemberhez.
+**Depressziós rágódás.** Lehangoltság idején a gondolatok hasonlóan szólhatnak, de a büntető mód nem depresszió, és a pontszám nem diagnózis. Ha a hangulatod hosszan rossz, vagy az alvásod és az étvágyad megváltozott, szakember segíthet.
 
 **A valódi szülők.** A mód neve szülői, de a hang nem a szüleid leírása. Lehetett szeretetteljes környezetből is ilyen hang, és szigorú környezetből egészen más is. A pontszámból soha nem következik, hogy a szüleid vagy bárki más „hibás” volna.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A határok (2 alatt, 2–3, 3–4, 4–5, 5 fölött) a felület saját konvenciói, nem normák és nem publikált klinikai értékek. A pontszám az öt tétel átlaga, 1 és 6 között.
+Az átlag 1 és 6 közé esik. Az öt sáv (2 alatt, 2–3, 3–4, 4–5, 5 fölött) házi beosztás: se norma, se publikált klinikai érték.
 
 **Nagyon alacsony és alacsony (3 alatt).** A büntető hang az utóbbi időszakban ritkán szólt hozzád, vagy gyorsan elhallgatott. Ez gyakran valódi belső nyugalmat jelent. Ritkábban előfordulhat, hogy a hang létezik, de nehéz felismerni vagy beismerni, mert hozzászoktál, vagy az elkerülés elnémítja. Ha ez a gyanú felmerül, a kérdőív helyett a saját megfigyelésed a pontosabb.
 
-**Közepes (3–4).** A hang időnként, többnyire kiváltó helyzetben jelentkezik. Valószínűleg ismered azt az érzést, hogy egy hiba után túlzottan szigorú vagy magadhoz, de ezt tudod mérsékelni. Ebben a sávban az a legérdekesebb, hogy mik a kiváltó helyzetek.
+**Közepes (3–4).** A hang itt-ott szólal meg, jellemzően egy konkrét helyzet nyomán. Ismerős lehet, hogy egy hiba után túl kemény vagy magadhoz, de le tudod csillapítani. Ebben a sávban az a kérdés, melyek a kiváltó helyzetek.
 
-**Magas és nagyon magas (4 fölött).** A büntető állapot gyakran vagy szinte folyamatosan jelen van az életedben. Ez nem ítélet. Megkönnyítheti a dolgot, ha a hangot úgy kezeled, mint egy régi belső szokást, amelynek története van, és amely tanulható másképp is. Ha a hang nagyon fájdalmas, mélyen elkeseredett vagy olyan gondolatokat hoz, hogy nem érdemled az életet, ne maradj vele egyedül: keress szakembert vagy hívd a 116-123-at.
+**Magas és nagyon magas (4 fölött).** A büntető állapot gyakran, olykor szinte állandóan jelen van. Ez nem ítélet. Segíthet, ha a hangra régi belső szokásként nézel, amelynek története van, és amely másképp is megtanulható. Ha a hang nagyon fájdalmas, mélyen elkeseredett vagy olyan gondolatokat hoz, hogy nem érdemled az életet, ne maradj vele egyedül: keress szakembert vagy hívd a 116-123-at.
 
-Egyik sáv sem „jó” vagy „rossz”. A hang gyakorisága mellett az számít, mennyire korlátoz, és tudsz-e vele másként viszonyulni.
+Egyik sáv sem jó vagy rossz. A gyakoriság mellett azt nézd, mennyire szűkít, és tudsz-e már másként viszonyulni a hanghoz.
 
 ## Esetek
 
@@ -212,15 +212,15 @@ Ezek lehetséges mondatok, nem előírások.
 
 ## Gyakorlatok
 
-Négy lehetséges próba következik. Ha a hang megsemmisítő, ha a gyakorlat erős szorongást vagy indulatot kelt, vagy önsértő gondolatok jelennek meg, állj meg, és beszélj meg valakit, akiben bízol, vagy keress szakembert.
+Négy próba, amelyet kipróbálhatsz. Ha a hang megsemmisítővé válik, a feladat erős szorongást vagy haragot hoz, vagy önbántó gondolat bukkan fel, hagyd abba, beszélj egy megbízható emberrel, vagy fordulj szakemberhez.
 
 ### 1. A hang jegyzőkönyve
 
-*Cél:* a hang pontos megismerése, lehetőleg távolságtartással. *Idő:* egy hét, naponta három perc.
+*Cél:* megismerni a hangot, kicsit kívülről nézve. *Idő:* egy héten át, naponta három perc.
 
-Ha a hang megszólal, írd le szó szerint, mit mondott, milyen helyzetben, és hol érezted a testedben. Ne vitatkozz vele, csak rögzítsd. A hét végén olvasd át: melyik mondat ismétlődik, és mire reagál?
+Amikor a hang szól, jegyezd le szó szerint a mondatot, a helyzetet és azt, hol éreztél valamit a testedben. Vitába ne szállj vele. A hét végén nézd át: melyik mondat tér vissza, és mi váltja ki?
 
-*Vigyázz:* ha az írás felkavar, rövidítsd egy mondatra naponta, vagy hagyd abba, és beszéld meg valakivel.
+*Vigyázz:* ha a jegyzetelés felkavar, elég naponta egy mondat, vagy állj le, és mondd el valakinek.
 
 ### 2. Jóvátétel vagy büntetés?
 
@@ -240,7 +240,7 @@ Gondolj egy hibádra, és írj róla levelet egy képzeletbeli barátnak, aki po
 
 ### 4. Három nyugodt mondat
 
-*Cél:* az egészséges felnőtt hang megerősítése. *Idő:* két hét, napi egy alkalom.
+*Cél:* erősíteni az egészséges felnőtt hangot. *Idő:* két hétig naponta egyszer.
 
 Írj három rövid mondatot, amelyek szilárdak és nem kegyetlenek, például: „Hibáztam, ez emberi.” „Megoldom, ami megoldható.” „Nem kell többet fizetnem érte.” Mondd ki őket hangosan, amikor a hang érkezik.
 
@@ -248,10 +248,10 @@ Gondolj egy hibádra, és írj róla levelet egy képzeletbeli barátnak, aki po
 
 ## Mikor érdemes segítséget kérni?
 
-A büntető hang szinte mindenkinek ismerős, és önmagában nem betegség. Segítséget érdemes kérni, ha a hang hónapok óta szinte folyamatos, ha emiatt kerülöd az étkezést, az alvást vagy az embereket, ha a szégyen megbénítja a munkádat vagy kapcsolataidat, vagy ha a gondolataid önbántásra, vagy arra irányulnak, hogy nem érdemled az életet. Ilyenkor háziorvos, pszichológus vagy pszichoterapeuta keresendő. Sématerápiás szemlélettel dolgozó szakember kifejezetten a módokkal dolgozik, de más terápiás irányok is segíthetnek.
+A büntető hang szinte mindenkinek ismerős, és önmagában nem betegség. Szakemberre akkor gondolj, ha a hang hónapok óta alig hallgat el, ha miatta kihagyod az étkezést, az alvást vagy a társaságot, ha a szégyen lebénítja a munkádat vagy a kapcsolataidat, illetve ha önbántó gondolatok jönnek, vagy az, hogy nem érdemled az életet. Fordulhatsz háziorvoshoz, pszichológushoz vagy pszichoterapeutához. A sématerápiás szemléletű szakember kifejezetten a módokkal dolgozik, de más irányzatokból is kaphatsz segítséget.
 
 ## Szakirodalom és korlátok {d}
 
 [kutatás] Hivatkozások témánként: a módok mérése és kapcsolata személyiségzavar-vonásokkal (Lobbestael 2008; Lobbestael 2010, a 118 tételes rövid SMI), az önkritika formái és funkciói (Gilbert 2004), a terápiás kimenetel (Löw 2020), a szégyen (Kelly és Carter 2013), az önkritika és az önegyüttérzés (Wakelin 2022; MacBeth és Gumley 2012; Neff 2023), a perfekcionizmus (Limburg 2017). Mind csoportszintű, többnyire kérdőíves adat; az okokról nem dönt.
 
-Végül a korlátok: öttételes, helyi fordítású kérdőívről van szó, normaadat nélkül, a sávok házi megállapodások, a szöveget szakember nem lektorálta. A módok a sématerápia modellkonstrukciói, nem biológiai tények és nem diagnózisok; a „szülői” mód neve nem állítja, hogy a szüleid ilyenek voltak. Ha a hang tartós szenvedést okoz, vagy önsértő gondolataid vannak, szólj háziorvosnak vagy pszichológusnak. Ingyenes, éjjel-nappal elérhető segítség: 116-123 (Lelki Elsősegély); közvetlen veszélyben 112.
+A korlátok: a kérdőív öt tételes, helyi fordítás, normaadat nélkül; a sávokat mi húztuk meg, és szakember a szöveget nem lektorálta. A módok modellkonstrukciók, nem biológiai tények és nem diagnózisok, a „szülői” elnevezés pedig nem állítja, hogy a szüleid ilyenek voltak. Ha a hang tartósan kínoz, vagy önbántó gondolataid támadnak, keresd a háziorvosodat vagy egy pszichológust. Éjjel-nappal, ingyen hívható a 116-123 (Lelki Elsősegély), közvetlen veszélyben a 112.

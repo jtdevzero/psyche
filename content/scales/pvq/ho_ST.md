@@ -14,23 +14,23 @@ updated: 2026-12-15
 
 [példa] A buszon valaki leejti a táskáját, és a tartalma szétgurul. Pár ember félrenéz, te már lehajolsz. Máskor viszont azon kapod magad, hogy a mások gondjai miatt a sajátodra nem jut idő, és félig sértődötten, félig fáradtan azt kérdezed: ki figyel rám?
 
-[modell] Schwartz értékelmélete az önmeghaladást két értékből építi fel: a jóindulatból (a közeli emberek jóléte) és az univerzalizmusból (minden ember és a természet jóléte, egyenlőség, megértés). Ez a dimenzió az önérvényesítéssel áll szemben, amely a saját státuszra és sikerre figyel. A pontszám nem azt mutatja, mennyire vagy jó ember, hanem azt, hogy a saját rangsorodban a másokról és a világról való gondoskodás milyen magasan áll az átlaghoz képest. Ez a szám egyetlen pillanatképet ad, nem fejezi ki, hogyan viselkedsz a valóságban, és azt sem, mennyi energiád van a gondoskodásra.
+[modell] Schwartz értékelmélete az önmeghaladást két értékből építi fel: a jóindulatból (a közeli emberek jóléte) és az univerzalizmusból (minden ember és a természet jóléte, egyenlőség, megértés). Ez a dimenzió az önérvényesítéssel áll szemben, amely a saját státuszra és sikerre figyel. Az eredmény nem azt árulja el, mennyire vagy jó ember: csak azt, hogy a saját értékrangsorodban hol áll a másokról és a világról való gondoskodás az átlaghoz mérve. Pillanatfelvétel; a tényleges viselkedésedet nem mutatja, és azt sem, hány órányi energiád marad törődésre.
 
 [kérdés] Kiknek a jóléte az, amelyről nehéz lemondanod?
 
 ## Mit mér a skála, és mit nem {d}
 
-A dimenzió öt PVQ-21 tételből számolódik. Kettő a jóindulat tartalma: segíteni a körülötted élőknek, és hűségesnek lenni a barátokhoz. Három az univerzalizmusé: mindenki egyenlő bánásmódot kapjon, a tőled különbözőket is érdemes meghallgatni, és vigyázni kell a természetre. A hat fokú skálán azt jelölöd, mennyire hasonlít rád a leírt ember. Az eredmény az öt tétel átlaga, kivonva belőle a saját teljes átlagodat.
+A dimenzió öt PVQ-21 tételből számolódik. Kettő a jóindulat tartalma: segíteni a körülötted élőknek, és hűségesnek lenni a barátokhoz. Három az univerzalizmusé: mindenki egyenlő bánásmódot kapjon, a tőled különbözőket is érdemes meghallgatni, és vigyázni kell a természetre. Minden állításnál hatfokú skálán jelzed, mennyire hasonlít rád a leírt ember. A végeredmény az öt tétel átlagából a saját teljes átlagod levonása.
 
-A tételek házi fordítások az European Social Survey rövid formájából; hazai validációt vagy normát nem találtam. A két értéket nem egyformán fedi le: az univerzalizmust három tétel, a jóindulatot két tétel képviseli.
+A tételeket mi fordítottuk le az European Social Survey rövid formájából; magyar validációt vagy normát nem találtam. A két értéket nem egyformán fedi le: az univerzalizmust három tétel, a jóindulatot két tétel képviseli.
 
-Nem látszik belőle, hogy ténylegesen segítesz-e, mennyire merítenek ki a mások gondjai, és az sem, hogy szeretnél-e valakit megváltoztatni. A sávokat (−0,5 és +0,5) a felület húzza, publikált mérce nincs mögöttük.
+Nem látszik belőle, hogy ténylegesen segítesz-e, mennyire merítenek ki a mások gondjai, és az sem, hogy szeretnél-e valakit megváltoztatni. A −0,5 és +0,5 körüli sávhatárokat az oldal jelöli ki; publikált mérce nem áll mögöttük.
 
 ## Hogyan működik {d}
 
-[modell] Az értékkör egyik oldalán az önmeghaladás áll: a jóindulat a szűk körhöz, az univerzalizmus a nagyobb közösséghez köti a motivációt. Szemben vele az önérvényesítés van: a hatalom és a teljesítmény a saját helyzet erősítésére irányul. Ezek feszülhetnek (ha a saját érdekem és a méltányos elosztás ütközik), de nem kizárják egymást. Akinek magas az önmeghaladása, annak sem kell lemondania a saját igényéről.
+[modell] Az értékkör egyik felén az önmeghaladás van: a jóindulat a szűk környezethez, az univerzalizmus a tágabb közösséghez kapcsolja a motivációt. A másik felén az önérvényesítés áll, ahol hatalom és teljesítmény a saját pozíciót erősíti. Ezek feszülhetnek (ha a saját érdekem és a méltányos elosztás ütközik), de nem kizárják egymást. Akinek magas az önmeghaladása, annak sem kell lemondania a saját igényéről.
 
-[kutatás] Schwartz és munkatársai 2012-ben 15 mintán, tíz országban, 6059 emberrel megerősítették, hogy az értékek körhöz hasonlóan rendeződnek, és a 19 finomított érték elkülönül egymástól. Ez a szerkezet adja az elméleti alapot, a helyi kérdőívről viszont nem mond semmit.
+[kutatás] 2012-ben Schwartz és munkatársai 15 mintán, tíz országban, 6059 emberrel megerősítették, hogy az értékek körhöz hasonlóan rendeződnek, és a 19 finomított érték elkülönül egymástól. Ez a szerkezet adja az elméleti alapot, a helyi kérdőívről viszont nem mond semmit.
 
 [kutatás] Schwartz és mtsai 2000-ben hét mintán (N = 1441) azt találták, hogy az önmeghaladást előtérbe helyezők kevesebb személyes (a saját életre vonatkozó), több társadalmi aggodalmat jeleztek, míg az önérvényesítés a fordított mintát mutatta. A szerzők szerint az értékek abban is hatnak, mire figyelünk: a fontos célt fenyegető dolgokat jobban észrevesszük.
 
@@ -38,11 +38,11 @@ Nem látszik belőle, hogy ténylegesen segítesz-e, mennyire merítenek ki a m�
 
 ## Honnan alakulhat ki {d}
 
-Egy szám nem tudja megmondani, honnan ered az érzékenységed. Néhány lehetséges útvonal következik; keveredhetnek, és az is lehet, hogy egyik sem a tiéd.
+Egy számból nem derül ki, honnan ered az érzékenységed. Néhány elképzelhető út következik, amelyek összefonódhatnak, vagy egyik sem a tiéd.
 
-[modell] Egyik lehetőség, hogy olyan környezetben nőttél fel, ahol a segítség természetes volt: szomszédok, nagyszülők, közösség. Egy másik lehetőség az, hogy kiszolgáltatottságot éltél meg, és azóta érzékeny vagy másokéra. Harmadik a kapcsolatok által adott minta: akitől szeretetet kaptál, annak a példáját követheted. Negyedik a szakma vagy a hit, amely naponta felteszi a kérdést, mit adok másoknak. Mindez [modell] szintű feltevés.
+[modell] Lehet, hogy olyan közegben cseperedtél, ahol a segítség magától értetődő volt: szomszédok, nagyszülők, közösség. Egy másik lehetőség az, hogy kiszolgáltatottságot éltél meg, és azóta érzékeny vagy másokéra. Harmadik a kapcsolatok által adott minta: akitől szeretetet kaptál, annak a példáját követheted. Negyedik a szakma vagy a hit, amely naponta felteszi a kérdést, mit adok másoknak. Mindez [modell] szintű feltevés.
 
-[kutatás] Fischer és Boer 2015-ben 9935 fő adatait összesítette 14 országból. A kellemesség vonása és a transzcendencia értékdimenziója között találták a legerősebb kapcsolatot, de a nagyobb anyagi, ökológiai és társadalmi fenyegetettségű környezetben ezek gyengébbek voltak. A vonás és az érték tehát összefügg, de nem ugyanaz.
+[kutatás] Fischer és Boer 14 országból összesen 9935 fő adatát elemezte (2015). A kellemesség vonása és a transzcendencia értékdimenziója között találták a legerősebb kapcsolatot, de a nagyobb anyagi, ökológiai és társadalmi fenyegetettségű környezetben ezek gyengébbek voltak. Vagyis a vonás és az érték kapcsolódik egymáshoz, de nem azonos.
 
 [kutatás] Russo és mtsai 2022-ben 140 olasz serdülőn kvázikísérleti vizsgálatot végeztek. A pandémia idején az önmeghaladó értékeket aktiváló internetes beavatkozás után az érték és a prosociális viselkedés kapcsolata erősebb lett az intervenciós csoportban, de csak azoknál, akik erős pozitív orientációt jeleztek. Ez azt mutatja, hogy az érték alakítható lehet, de a hatás feltételekhez kötött, és egy kis, fiatal minta eredménye.
 
@@ -54,9 +54,9 @@ A belső konfliktus két helyen tör fel. Az egyik: „segítenem kell”, mikö
 
 ## Hogyan hangzik a hang a testben és a nyelvben
 
-Az önmeghaladás hangja gyakran „mi”-ben szól: „mi lesz velük”, „ezt nem hagyhatjuk”, „tartozunk ennyivel”. A testben nyitott tartás, melegebb hang, a másik felé forduló figyelem kísérheti. Ha a gondoskodás túl sokra nyúlik, a hang fáradt: „megint mindenki rám számít”.
+Az önmeghaladás hangja gyakran „mi”-ben szól: „mi lesz velük”, „ezt nem hagyhatjuk”, „tartozunk ennyivel”. A testben nyitottabb tartás, melegebb hang és a másik irányába forduló figyelem jelenhet meg. Ha a gondoskodás túl sokra nyúlik, a hang fáradt: „megint mindenki rám számít”.
 
-Alacsony súlynál a nyelv a saját ügyre szűkül: „ez az én dolgom”, „nem rám tartozik”. Ez lehet józan határ, de elszigeteltség is.
+Alacsony súlynál a nyelv a saját ügyre szűkül: „az én ügyem”, „ehhez nincs közöm”. Ez lehet józan határ, de elszigeteltség is.
 
 ## Tipikus automatikus gondolatok
 
@@ -73,11 +73,11 @@ Van ezekben igazság; a probléma ott kezdődik, ahol a törődés a saját éle
 
 [modell] Az önmeghaladás erősödik, ha valaki bajban van a közelben, ha egy hír igazságtalanságot mutat, vagy ha te magad kaptál segítséget. Erősödhet a szülővé válással, betegséggel, gyásszal.
 
-A fenntartó kör egyik formája: aki sokat ad, az hamar a „mindig segítő” szerepébe kerül, ezért mások egyre többet kérnek, ő pedig nem mer nemet mondani. Egy másik forma a távolság: az, aki az egész világgal törődik, a közeli kapcsolataira kevesebb figyelmet fordít, ami magányt hozhat.
+Az egyik ismétlődő minta: aki sokat ad, az hamar a „mindig segítő” szerepébe kerül, ezért mások egyre többet kérnek, ő pedig nem mer nemet mondani. Egy másik forma a távolság: az, aki az egész világgal törődik, a közeli kapcsolataira kevesebb figyelmet fordít, ami magányt hozhat.
 
 ## Életterületek
 
-**Párkapcsolat.** A gondoskodás, a hűség és a megértés az együttélés alapjai. Feszültség jöhet, ha az egyik fél mindig a másik igényeit teszi előre, vagy ha a saját igényét nem meri kimondani. Ha a gondoskodás nevében lemondatnak, vagy ha fenyegetést, bántalmazást élsz át, az nem szeretet: keress segítséget.
+**Párkapcsolat.** A gondoskodás, a hűség és a megértés az együttélés alapjai. Feszültség támadhat, ha az egyik fél következetesen a másik igényét helyezi előre, vagy ha a saját igényét nem meri kimondani. Ha a gondoskodás nevében lemondatnak, vagy ha fenyegetést, bántalmazást élsz át, az nem szeretet: keress segítséget.
 
 **Család.** A szülői és gyermeki szerepben a figyelem és a méltányosság dolgozik. Idős szülő ápolásánál különösen fontos, hogy a te erőd is számít.
 
@@ -91,33 +91,33 @@ A fenntartó kör egyik formája: aki sokat ad, az hamar a „mindig segítő”
 
 *Vakfoltok.* A túlzott gondoskodás elfedheti a saját igényt. A mindenki megértésére törekvés késleltetheti a döntést, és ha a gondoskodás elvárássá válik, neheztelés keletkezhet.
 
-[kutatás] Chmiel és Kroplewski 2025-ben 200 fiatal felnőtt (átlag 21,9 év) körében azt találta, hogy az önmeghaladás és a változásra való nyitottság egyaránt pozitívan függött össze a pszichológiai jólléttel, és az összefüggést részben az élet értelmének átélése magyarázta. Bojanowska és Urbańska 2021-es, 1161 fős lengyel vizsgálata hasonló irányt mutatott. Mindkettő keresztmetszeti: okot nem bizonyít.
+[kutatás] Chmiel és Kroplewski 2025-ben 200 fiatal felnőtt (átlag 21,9 év) körében azt találta, hogy mind az önmeghaladás, mind a változásra való nyitottság pozitívan függött össze a pszichológiai jólléttel, és az összefüggést részben az élet értelmének átélése magyarázta. Bojanowska és Urbańska 2021-es, 1161 fős lengyel vizsgálata hasonló irányt mutatott. Mindkettő keresztmetszeti: okot nem bizonyít.
 
 ## Megkülönböztetés
 
-**Önmeghaladás és empátia.** Az empátia érzelmi és kognitív képesség, az önmeghaladás érték. Lehet valaki empatikus, de nem tartja fontosnak a segítést, és fordítva.
+**Önmeghaladás és empátia.** Az empátia érzelmi és gondolati képesség, az önmeghaladás érték. Lehet valaki empatikus, de nem tartja fontosnak a segítést, és fordítva.
 
 **Önmeghaladás és kellemesség (Big Five).** A kellemesség vonás, a hajlam az együttműködésre, az önmeghaladás pedig motiváció. A kapcsolat létezik, de nem egyenlőség.
 
 **Jóindulat és univerzalizmus.** Az egyik a közeli embereknek szól, a másik távoli embereknek és a természetnek; külön is lehet magas vagy alacsony.
 
-**Érték és viselkedés.** A magas szám nem jelent önfeláldozást, az alacsony nem jelent önzést.
+**Érték és viselkedés.** Magas szám mellett sem biztos az önfeláldozás, az alacsony nem jelent önzést.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az öt tétel átlagából veszi ki a rendszer a teljes 21 tételes átlagodat.
+Az öt tétel átlagából a rendszer levonja a mind a 21 tételre számolt átlagodat.
 
-**Alacsony (−0,5 alatt).** A másokról való gondoskodás a rangsorod hátsó felében van. Lehet ez egészséges határ, de elszigetelődés is; nézd meg, hol maradsz ki olyasmiből, amihez tartozni szeretnél.
+**Alacsony (−0,5 alatt).** A másokról való gondoskodás az értékrangsorod hátsó felében áll. Lehet ez egészséges határ, de elszigetelődés is; nézd meg, hol maradsz ki olyasmiből, amihez tartozni szeretnél.
 
-**Közepes (−0,5 és +0,5 között).** A törődés az átlagos szinten áll nálad; a körülmények erősíthetik vagy halványíthatják.
+**Közepes (−0,5 és +0,5 között).** A törődés átlagos hangsúlyú nálad; a körülmények erősíthetik vagy halványíthatják.
 
-**Magas (+0,5 fölött).** A törődés a rangsorod elejére került. Ez nem azt jelenti, hogy mindenkinek mindig segítesz, csak azt, hogy érdemes figyelni a saját szükségleteidre is.
+**Magas (+0,5 fölött).** A törődés az értékeid élére került. Ebből nem következik, hogy mindig és mindenkinek segítesz; inkább arra hívja fel a figyelmet, hogy a saját szükségleteid is számítanak.
 
 Egyik sáv sem előnyösebb; az számít, hogy az érték összefér-e a hétköznapjaiddal.
 
 ## Esetek
 
-Dóra, Péter és Erzsébet nem létező személyek; a gondoskodás értékének három eltérő hangját mutatják.
+Dóra, Péter és Erzsébet kitalált szereplők; a gondoskodás három különböző hangját szólaltatják meg.
 
 ### Dóra, 31 éves, gyógypedagógus
 
@@ -174,27 +174,27 @@ Erzsébet időpontot kér, és a programot átadja egy másik önkéntesnek.
 
 Mit érdemes látni? A saját testedre figyelni is a közösségre való gondolás.
 
-[kérdés] Mit halogatsz azért, mert mások fontosabbnak tűnnek?
+[kérdés] Mit tolsz el, mert a többiek ügye sürgetőbbnek látszik?
 
-**Összegzés.** Dóra határt húzott, Péter kérdezett, Erzsébet időpontot kért. A gondoskodást egyikük sem adta fel.
+**Összegzés.** Dóra határt húzott, Péter megkérdezett valakit, Erzsébet időpontot kért az orvoshoz. A törődést egyikük sem adta fel.
 
 ## Kommunikációs példák
 
-Próbamondatok; alakítsd át a saját szavaidra.
+Néhány mondat kipróbálásra; szabadon átfogalmazhatod.
 
 - Határhúzáskor: ha eddig így szóltál: „Hát jó, majd én.” Mondhatnád inkább: „Ma nem tudom, de csütörtökön igen.”
-- Kérésnél: ha eddig így szóltál: „Nem akarok teher lenni.” Mondhatnád inkább: „Szükségem lenne egy kis segítségre. Tudsz ebben mellettem lenni?”
+- Kérésnél: a „Nem akarok teher lenni.” helyett mondhatod: „Szükségem lenne egy kis segítségre. Tudsz ebben mellettem lenni?”
 - Közeli embernek: „Szeretlek, és most én is fontos vagyok magamnak. Szólj, ha ezt hanyagolásnak érzed.”
 
 ## Gyakorlatok
 
-Négy próba. Ha erős indulat vagy bűntudat tör fel, vagy a kapcsolatodban fenyegetést érzékelsz, hagyd abba, és kérj támogatást.
+Négy próba jön. Ha erős indulat vagy bűntudat tör rád, vagy a kapcsolatodban fenyegetettnek érzed magad, szakítsd meg, és kérj segítséget.
 
 ### 1. Gondoskodás-napló
 
-*Mit adhat:* látni, mennyi jut másoknak és mennyi neked. *Időigény:* egy hét, napi két perc.
+*Mit adhat:* látni, mennyi jut másoknak és mennyi neked. *Időigény:* egy hét, naponta két perc.
 
-Naponta írd fel, kinek segítettél, és mit tettél önmagadért. Hét végén nézd meg az arányt.
+Naponta írd fel, kinek segítettél, és mit tettél önmagadért. A hét végén vesd össze a két oszlopot.
 
 *Ne feledd:* nem pontozás, csak megfigyelés.
 
@@ -212,22 +212,22 @@ Válassz egy kis, kockázatmentes kérést, amelyre nemet mondasz. Jegyezd fel, 
 
 Válassz egy ügyet (természetvédelem, helyi közösség), amelyhez havonta egyszer hozzájárulsz, és az időt előre korlátozd.
 
-*Ne feledd:* ne vállalj többet, mint amit tartani tudsz.
+*Ne feledd:* csak annyit vállalj, amennyit végig is tudsz vinni.
 
 ### 4. Két kör, egy lap
 
 *Mit adhat:* a közeli és a távoli gondoskodás egyensúlya. *Időigény:* tíz perc.
 
-Rajzolj két kört: a közeliek és a távoliak. Írd mindegyikbe, mit adsz, és mit kapsz. Hol van hiány?
+Rajzolj két kört: a közeliek és a távoliak. Mindegyikbe írd be, mi megy ki tőled, és mi jön vissza. Hol hiányzik valami?
 
 *Ne feledd:* ne ítéld meg magad.
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a segítés kimerít, és nem tudsz nemet mondani; ha ennek az egészséged vagy a kapcsolataid látják kárát; ha a mások bajai hosszan nyomasztanak; vagy ha bántanak, beszélj szakemberrel: háziorvossal, pszichológussal, pszichoterapeutával. Lelki válságban hívd a 116-123-at, közvetlen veszély esetén a 112-t.
+Ha a segítés kimerít, és nem tudsz nemet mondani; ha emiatt az egészséged vagy a kapcsolataid szenvednek; ha mások bajai hosszan nyomasztanak; vagy ha bántalmaznak, szólj szakembernek: háziorvosnak, pszichológusnak, pszichoterapeutának. Lelki válságban a 116-123-as Lelki Elsősegély segít, azonnali veszélyben a 112.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet ezekre támaszkodik: a finomított értékelmélet (Schwartz és mtsai 2012), az aggodalmak és értékek vizsgálata (Schwartz és mtsai 2000), a vonás–érték kapcsolat (Fischer és Boer 2015), a serdülőkori beavatkozás (Russo és mtsai 2022), a jóllétvizsgálatok (Bojanowska és Urbańska 2021; Chmiel és Kroplewski 2025) és az áttekintés (Sagiv és Schwartz 2022).
+[kutatás] Alapjaik: a finomított értékelmélet (Schwartz és mtsai 2012), az aggodalmak és az értékek összefüggése (Schwartz és mtsai 2000), vonás és érték (Fischer és Boer 2015), a serdülők körében végzett beavatkozás (Russo és mtsai 2022), két jóllétvizsgálat (Bojanowska és Urbańska 2021; Chmiel és Kroplewski 2025), valamint egy áttekintés (Sagiv és Schwartz 2022).
 
 Mindezek mellett: öt, házilag fordított tételre épül a szám, hazai hitelesítés nélkül, mi húztuk a sávokat, és szakmai szemle nem volt. Értékirányt jelez; a jellemedről és a jövőbeli tetteidről nem szól.

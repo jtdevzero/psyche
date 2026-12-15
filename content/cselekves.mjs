@@ -29,7 +29,7 @@ const PVQ_SCALE=[{v:1,l:'egyáltalán nem hasonlít'},{v:2,l:'nem hasonlít'},{v
 makeTest({
   id:'pvq',key:'pvq21-responses-v1',name:'Schwartz-értékek (PVQ-21)',c1:'#fbbf24',c2:'#f59e0b',
   tab:'Értékek',tabSub:'Schwartz PVQ-21 · 21 item',scale:PVQ_SCALE,
-  header:{status:'valid',statusText:'Validált skála · European Social Survey-változat',
+  header:{status:'valid',statusText:'Az eredeti skála validált · European Social Survey-változat · a helyi fordítás nem validált',
     eyebrow:'Portrait Values Questionnaire · Schwartz (1992, 2003) · ESS',
     title:'Mit tartasz <em style="color:#fbbf24">valóban fontosnak</em>',
     lead:'Shalom Schwartz értékelmélete a legszélesebb körben tesztelt értékmodell: 80+ országban igazolták, hogy <strong>10 alapérték</strong> kör alakban rendeződik. A szomszédos értékek összeférnek, a szemközti értékek feszülnek egymásnak. Nem azt méri, mit <em>mondasz</em> fontosnak, hanem hogy mennyire hasonlítasz olyan emberekre, akiknek ezek fontosak.',
@@ -215,7 +215,7 @@ const CAT=[
 makeTest({
   id:'meq',key:'meq-responses-v1',name:'Kronotípus (MEQ)',c1:'#818cf8',c2:'#a78bfa',
   tab:'Kronotípus',tabSub:'MEQ · 19 item',
-  header:{status:'valid',statusText:'Validált skála · Horne & Östberg (1976)',
+  header:{status:'valid',statusText:'Az eredeti skála validált · Horne & Östberg (1976) · a helyi fordítás nem validált',
     eyebrow:'Morningness–Eveningness Questionnaire · Horne & Östberg (1976)',
     title:'Mikor vagy a <em style="color:#818cf8">csúcson</em>',
     lead:'A MEQ a kronobiológia legtöbbet használt önkitöltős eszköze. Megmutatja, hová esik a <strong>belső órád</strong> a reggeli–esti skálán. A kronotípus erősen genetikai: nem akarat kérdése, hanem biológiai adottság, amihez a munkarendet érdemes igazítani, nem fordítva.',

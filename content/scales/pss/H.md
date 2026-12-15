@@ -26,7 +26,7 @@ Az eredeti Perceived Stress Scale (Cohen és mtsai, 1983) nem az események szá
 
 A helyi magyar változatot nem validáltuk. Hamvai és mtsai (2021) magyar mintán vizsgálták a járványspecifikus PSS-PAN-t, de az más eszköz, és ott egyetlen faktor jött ki; ez nem igazolja a mi fordításunkat. Az alskála hat tételből áll, ezért egy válasz is sokat mozdít az összegen.
 
-Ami kimarad belőle: a tényleges terhelés mértéke, és az is, hogy a tehetetlenséged megalapozott-e (hosszú betegápolás, anyagi szorítás), vagy a rossz hangulat színezi. Depressziót vagy szorongást nem mér, címkét nem ad.
+Nem látszik belőle a valódi teher nagysága, és az sem, hogy a tehetetlenséged helyzetből fakad (például hosszas betegápolásból, anyagi szorításból), vagy inkább a rossz hangulat festi sötétre. Depressziót és szorongást nem mér, megnevezést nem ad.
 
 ## Hogyan működik {d}
 
@@ -38,15 +38,15 @@ A kör ritkán kezdődik nagy eseménnyel. Gyakran apró dolgok összeadódnak, 
 
 ## Honnan alakulhat ki {d}
 
-Egy kérdőívből nem derül ki, nálad melyik útvonal számít. Lehet, hogy több is.
+Melyik tényező dolgozik nálad, azt négy-öt kérdésből nem lehet kitalálni, és simán lehet több is.
 
 [modell] Az egyik a helyzet maga: ha valóban sok a teher és kevés a beleszólás (műszakrendben, bizonytalan munkahelyen, hozzátartozó ápolása mellett), a tehetetlenség-érzés pontos észlelés. A másik a korábbi tapasztalat: aki többször járt úgy, hogy az erőfeszítése nem számított, könnyebben általánosítja ezt (a tanult tehetetlenség emberi változatát az 1978-as átdolgozás tárgyalja: Abramson és mtsai).
 
-[magyarázat] A harmadik a temperamentum: a nagyobb érzelmi reaktivitás miatt a váratlan esemény erősebb hullámot indít. A negyedik az aktuális állapot: kialvatlanság, lehangoltság vagy tartós aggódás mellett a nehézségek nagyobbnak látszanak.
+[magyarázat] Harmadikként a temperamentum jöhet szóba: akinek erősebb az érzelmi reaktivitása, azt egy váratlan fordulat nagyobb hullámmal éri. Negyedik az éppen aktuális állapot: kialvatlanul, lehangoltan vagy folyamatos aggódás közepette a gondok nagyobbnak tűnnek.
 
 [kutatás] Egy 1099 fős idősebb mintán a tehetetlenség-alskála és a gyengébb gondolkodási teljesítmény kapcsolata eltűnt, amint a depressziós tüneteket vagy a kontrollérzetet beleszámították (Korten és mtsai, 2017).
 
-[magyarázat] Ez keresztmetszeti adat, ok-okozatot nem bizonyít. Arra utal, hogy a tehetetlenség pontszám mögött gyakran más tényezők is dolgoznak.
+[magyarázat] Egy időpontban készült mérésről van szó, amely az ok-okozatot nem dönti el. Annyit sugall, hogy a tehetetlenség-pontszámot gyakran más tényezők is alakítják.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -67,7 +67,7 @@ Leginkább hirtelen változások, többfelől jövő követelések és mások k�
 
 ## Életterületek
 
-**Párkapcsolat.** A tehetetlenség ingerlékenységben vagy elhallgatásban jelenhet meg, és a partner ezt személyesnek érezheti. **Munka.** A prioritások gyakori változása és a beleszólás hiánya a legerősebb táptalaj. **Család.** Kisgyerekes időszakban a kiszámíthatatlanság a normális része, ilyenkor a pontszám a helyzetet is tükrözi.
+**Párkapcsolat.** Ingerlékenységként vagy csendként bukkanhat fel, és a társad könnyen magára veszi. **Munka.** Ott nő a leginkább, ahol sűrűn cserélődnek a prioritások, és te nem szólhatsz bele. **Család.** Kisgyerekes években a kiszámíthatatlanság természetes velejáró, így a pontszám a körülményeket is mutatja.
 
 ## Erősségek és vakfoltok
 
@@ -79,13 +79,13 @@ A magas érték jelzi, hogy észleled a túlterhelést, és hogy fontos lenne v�
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az összeg 0–24. A határok helyi megállapodások a tételek átlagára (1,5 és 2,5) építve, nem publikált klinikai értékek.
+A teljes tartomány 0–24. A sávokat az oldal húzta meg a tételátlag 1,5-es és 2,5-es értékénél, publikált klinikai határról nincs szó.
 
 **Alacsony (0–8).** Az elmúlt hónapban többnyire úgy érezted, hogy a dolgok kézben vannak. **Közepes (9–14).** Voltak helyzetek, amikor kicsúszott az irányítás, és voltak, amikor nem; érdemes megnézni, melyek voltak azok. **Magas (15–24).** Gyakran vagy majdnem mindig úgy éltél meg dolgokat, mintha nem tudnál rajtuk fogni. Ez nem ítélet; ha hetek óta tart, érdemes beszélni valakivel.
 
 ## Esetek
 
-Az alábbi három ember a szerkesztő képzeletéből való; mindegyikük más okból érez tehetetlenséget, és más úton próbál kijutni belőle.
+Három költött figura következik. Mindegyikük érzése más gyökerű, és más módon próbálnak megkönnyebbülni.
 
 ### Dóra, 29 éves, projektkoordinátor
 
@@ -98,7 +98,7 @@ Dóra egy hónapja minden reggel új prioritáslistát kap. „Nincs értelme te
 
 Dóra a naptárába beleírja a napi első egy órát saját feladatra, és ezt elmondja a főnökének.
 
-[kérdés] Mi az, amit a legrosszabb napokon is te döntesz?
+[kérdés] Melyik az a dolog, amelyet a legrosszabb napokon is te döntesz el?
 
 ### Gergő, 44 éves, két gyerek apja
 
@@ -113,14 +113,14 @@ Itt a helyzet valós, és a pontszám is az lehet; a lépés a teher megosztása
 
 ### Ilona, 61 éves, nyugdíjas
 
-Ilona a férje betegsége óta nem néz levelet, mert „úgysem tudok vele mit kezdeni”. A lánya vele ül, és átnézik a borítékokat. Három közül kettő nem sürgős.
+Ilona a férje betegsége óta bontatlanul hagyja a leveleket, mert „úgysem tudok vele mit kezdeni”. A lánya mellé ül, és együtt átnézik a borítékokat: háromból kettő ráér.
 
-> „Úgysem tudok vele mit kezdeni.”
-> „Együtt elég csak az elsőt felbontani.”
+> „Minek nyissam ki, ha nem tudok vele semmit tenni?”
+> „Együtt elég az elsőt felbontani.”
 
 [példa] Az elkerülés az érzést rövid időre elviselhetővé teszi, de a bizonytalanságot növeli.
 
-[kérdés] Mit halogatsz azért, mert a gondolata nehezebb, mint maga a teendő?
+[kérdés] Mi az, amit azért tolsz magad előtt, mert a gondolata súlyosabb, mint maga a feladat?
 
 ## Kommunikációs példák
 
@@ -131,30 +131,30 @@ Ilona a férje betegsége óta nem néz levelet, mert „úgysem tudok vele mit 
 
 ## Gyakorlatok
 
-A feladatok kicsik, de ha valamelyik inkább elmélyíti a nyomást, mint enyhíti, tedd le, és kérj meg valakit, hogy üljön melléd.
+A gyakorlatok aprók. Ha valamelyik inkább fokozza a nyomást, semmint oldaná, hagyd abba, és kérj meg valakit, hogy legyen melletted.
 
 ### 1. Kéz és nem kéz
 
-*Cél:* szétválasztani, mi irányítható. *Idő:* 10 perc, hetente. Két oszlopba írd, mi múlik rajtad és mi nem. *Vigyázz:* ne magadat hibáztasd a második oszlopért.
+*Mire jó:* látod, mi tartozik rád és mi nem. *Mennyi:* hetente tíz perc. Egy lapon két oszlop: az egyikbe az kerül, amin tudsz változtatni, a másikba az, amin nem. *Vigyázz:* a második oszlop miatt ne magadat hibáztasd.
 
 ### 2. Egy lépés
 
-*Cél:* a felhalmozódás megtörése. *Idő:* 5 perc naponta. Válassz egy halogatott apróságot, és csináld meg. *Vigyázz:* nem kell sorozat.
+*Mire jó:* a felhalmozódás megállítása. *Mennyi:* naponta öt perc. Válassz egy halogatott apróságot, és csináld meg. *Vigyázz:* nem kell sorozat.
 
 ### 3. Hétfői felmérés
 
-*Cél:* a „mindig” helyett a tények. *Idő:* 15 perc. Írd le a hét nehézségeit, és mellé azt, melyik érkezett váratlanul.
+*Mire jó:* a „mindig” helyett tények. *Mennyi:* negyedóra. Írd le a hét nehézségeit, és mellé azt, melyik érkezett váratlanul.
 
 ### 4. Segítségkérés
 
-*Cél:* a teher megosztása. *Idő:* hetente egy kérés. Kérj meg valakit egy konkrét dologra. *Vigyázz:* ha elutasít, próbálj másikat.
+*Mire jó:* megosztod a terhet. *Mennyi:* hetente egy kérés. Kérj meg valakit egy konkrét dologra. *Vigyázz:* ha elutasít, próbálj másikat.
 
 ## Mikor érdemes segítséget kérni?
 
-Néhány hétig tartó nehéz időszak belefér. Ha viszont már az alvásod, az étkezésed vagy a kapcsolataid látják kárát, vagy a „semmi értelme” gondolat is felbukkan, a háziorvos vagy egy pszichológus a következő lépés. Ha a helyzet elviselhetetlennek tűnik, és beszélni szeretnél valakivel, tárcsázd a 116-123-at (Lelki Elsősegély, díjmentes); közvetlen életveszélynél a 112-t.
+Egy-két hétnyi hajtás még elfér az életben. Ha azonban romlik az alvásod és az étkezésed, megsínylik a kapcsolataid, vagy megjelenik a „semmi értelme” érzése, keress fel háziorvost vagy pszichológust. Ha tarthatatlannak érzed a helyzetet, és beszélni szeretnél valakivel, hívd a díjmentes 116-123-as Lelki Elsősegély számot; közvetlen életveszély esetén tárcsázd a 112-t.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A skálát Cohen és mtsai (1983) vezették be. A tízes változat tehetetlenség-oldalának szerkezetét Koğar és Koğar (2024), Schneider és mtsai (2020), valamint Bastianon és mtsai (2020) vizsgálták. Áttekintésekből tudjuk, hogy a PSS-10 a tizennégy tételes változatnál jobb mutatókat adott, de a vizsgálatok főként egyetemistákon és dolgozókon készültek (Lee, 2012), és a fordítások megbízhatósága nyelvenként és mintánként eltér (Milo és mtsai, 2025). A tanult tehetetlenség elméletéhez Abramson és mtsai (1978) és Maier és Seligman (2016) kapcsolódik, a gondolkodási teljesítménnyel való összefüggéshez Korten és mtsai (2017).
+[kutatás] Az eredeti skála Cohen és mtsai (1983) munkája. A PSS-10 tehetetlenség-felének felépítését Koğar és Koğar (2024), Schneider és mtsai (2020) és Bastianon és mtsai (2020) elemezte. Az áttekintések szerint a PSS-10 mutatói jobbak a tizennégy tételes változaténál, ám a vizsgálatok többsége egyetemistákat és dolgozókat vont be (Lee, 2012), a fordítások megbízhatósága pedig nyelvtől és mintától függően ingadozik (Milo és mtsai, 2025). A tanult tehetetlenség elméleti hátterét Abramson és mtsai (1978) és Maier és Seligman (2016) adja, a gondolkodási teljesítménnyel való kapcsolatot Korten és mtsai (2017) vizsgálták.
 
-Ami hiányzik: magyar normaadat és validálás a mi fordításunkra, szakmai lektorálás. A sávhatárokat mi húztuk. Az eredmény nem diagnózis, és nem jelzi előre, mit fogsz tenni.
+Még nincs magyar normaadat, nincs validálva a fordításunk, és szakember sem olvasta át. A sávokat az oldal jelölte ki. A pontszám nem diagnózis, és a jövőbeli viselkedésedre sem jósol.

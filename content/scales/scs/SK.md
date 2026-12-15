@@ -16,7 +16,7 @@ updated: 2026-12-15
 
 [modell] Az önkedvesség az SCS-SF két állításából kirajzolódó mutató. Az egyik arra kérdez, mennyire vagy türelmes a személyiséged nem kedvelt részeivel, a másik arra, hogy nehéz időszakban megadod-e magadnak a törődést és a gyengédséget. Az átlag 1 és 5 között mozog.
 
-[magyarázat] A magas érték azt jelzi, hogy a melegség gyakran eljut hozzád is, az alacsony azt, hogy ritkán. Egyik sem jellemrajz: két pillanatfelvétel arról, hogyan szólsz magadhoz, amikor nehéz.
+[magyarázat] Magas értéknél a melegség gyakran téged is elér, alacsonynál ritkán. Jellemrajznak egyik sem jó: két pillanatkép arról, milyen hangon beszélsz magadhoz, ha nehéz.
 
 [kérdés] Milyen hangon mondanád ugyanezt a legjobb barátodnak, és mi történik benned, ha ugyanazt a mondatot magadnak mondod?
 
@@ -24,7 +24,7 @@ updated: 2026-12-15
 A kedvesség itt a nehéz pillanatok közötti hangnemről szól: arról, hogy a hibád vagy a fájdalmad után inkább megértéssel fordulsz-e magad felé, vagy ridegen. A két tétel csak durva képet ad, ezért beszélgetésindítónak használd.
 ## Mit mér a skála, és mit nem {d}
 
-Az SCS-SF tizenkét állítása hat alskálára oszlik, alskálánként kettővel. Az önkedvesség két állítását a repóban használt magyar fordítás szerint így foglalhatjuk össze: türelmesen és megértően viszonyulsz a személyiséged azon részeihez, amelyeket nem szeretsz; és ha nagyon nehéz időszakban vagy, megadod magadnak azt a törődést, amire szükséged van. Mindkettőre azt válaszolod 1-től (szinte soha) 5-ig (szinte mindig), hogy ez milyen gyakran igaz rád. A két szám átlaga adja az eredményt, az összeg 2 és 10 között van, az átlag fél pontos lépésekben halad.
+Az SCS-SF tizenkét állítása hat alskálára bomlik, mindegyikhez két tétel tartozik. Az önkedvesség két tételét az itt használt magyar fordítás nyomán így adhatjuk vissza: türelmes és megértő vagy a személyiséged nem kedvelt részeivel; nagyon nehéz időszakban pedig megadod magadnak a szükséges törődést. A kettőt 1-től („szinte soha”) 5-ig („szinte mindig”) értékeled aszerint, mennyire igaz rád. Az eredmény a két szám átlaga: az összeg 2 és 10 közé esik, az átlag fél pontonként lép.
 
 A két állítás nem ugyanazt kérdezi. Az első a vonásaidról szól, a nyugodt, nem javítgató elfogadásról. A második egy tettről, amikor nehéz van: törődést adsz magadnak. Ezért az ugyanarra az átlagra kerülő emberek eltérőek lehetnek: a 3,0 jöhet két hármasból, de egy ötösből és egy egyesből is.
 
@@ -38,7 +38,7 @@ A kör a hiba pillanatában indul. Valami nem sikerül, vagy fáj, és a figyelm
 
 A testi oldal gyorsan érzékelhető. A kemény hangra a váll felhúzódik, a mellkas összeszorul, a gyomor rándul. A gyengéd hangra gyakran lassul a légzés, és kinyílik az a rés, amelyben mérlegelni lehet. Ebben a résben dől el, mit csinálsz: felhívod a megbízót és bocsánatot kérsz, vagy lehúzod a rolót, és három napig nem nézel a postaládára.
 
-A következmények is eltérnek. Leary és munkatársai (2007) öt vizsgálatban azt találták, hogy az önegyüttérzők a kellemetlen események után kevésbé borultak ki, és egy kísérletben, ahol önegyüttérző nézőpontot hívtak elő, a résztvevők elismerték a saját szerepüket, miközben nem árasztotta el őket a negatív érzelem. Egy másik vizsgálatban az alacsony önegyüttérzésű emberek alulértékelték a saját felvett teljesítményüket a külső megfigyelőkhöz képest.
+A következmények is különböznek. Leary és munkatársai (2007) öt vizsgálatából kiderült, hogy az önegyüttérzők a kellemetlen események után kevésbé estek szét; egy kísérletben, amely önegyüttérző szemléletet váltott ki, a résztvevők elismerték a saját részüket a történtekben, anélkül hogy elöntötte volna őket a negatív érzelem. Egy másik vizsgálatban az alacsony önegyüttérzésűek alábecsülték a saját, felvételen látott teljesítményüket a külső megfigyelőkhöz képest.
 
 [kutatás] Breines és Chen (2012) négy kísérletben vizsgálta, mi történik, ha egy hiba után önegyüttérző nézőpontot kap valaki. Az önegyüttérzés csoportjában a résztvevők nagyobb hajlandóságot jeleztek a gyengeségük javítására, egy nehéz teszt előtt hosszabb ideig tanultak az első kudarc után, és erősebb volt a szándékuk a jóvátételre egy erkölcsi vétség után. A kontroll az önbecsülést erősítő feltétel volt, és volt olyan is, amelyben semmi nem történt.
 
@@ -48,21 +48,21 @@ A következmények is eltérnek. Leary és munkatársai (2007) öt vizsgálatban
 
 A tizenkét állítás egyike sem kérdez a múltról, így az, hogy a belső hangod miért ilyen, ebből nem olvasható ki. Négy elképzelhető irányt írok le. Lehet, hogy kettő érvényes rád, lehet, hogy egy sem; mindegyik magyarázat, nem életrajz.
 
-[modell] Az első útvonal a hallott hang. A gyerek gyakran átveszi, ahogyan vele beszéltek a hibázás pillanatában: „semmi baj, próbáld újra”, vagy „hát ez nem sikerült”. A belső mondatok egy része felnőttként is ugyanilyen ritmusban érkezik. Fontos, hogy ez nem csak a szülőktől jöhet, hanem tanároktól, edzőktől, osztálytársaktól is.
+[modell] Az egyik szál a hallott hang. A gyerek gyakran magáévá teszi, hogyan beszéltek vele, amikor hibázott: „semmi baj, próbáld újra” vagy „hát ez nem sikerült”. A belső mondatok egy része felnőttként is ugyanebben a ritmusban szólal meg. Nemcsak a szülők hangja tapadhat meg így, hanem tanároké, edzőké, osztálytársaké is.
 
 [magyarázat] A második útvonal a teljesítményen alapuló elismerés. Ha a figyelem és a dicséret főleg akkor jött, ha jól sikerült valami, könnyen kialakulhat az a benyomás, hogy a törődés teljesítményért jár. Ebben a helyzetben a gyengédség megkapása egy fájó pillanatban idegenül hathat.
 
-[magyarázat] A harmadik tényező a temperamentum: aki érzékenyebb a kritikára, annak a kemény belső hang nagyobbat üt, és megtanulhat ellene vagy mögé bújni. Ez hajlam, és nem sors: védő környezetben ugyanez az érzékenység gyakran melegségre és finom önismeretre is nyitottabbá tesz.
+[magyarázat] Harmadik tényező a temperamentum: a kritikára érzékenyebbnek keményebben csapódik le a belső szigor, és megtanulhat elbújni előle vagy mögé. Hajlamról van szó, nem sorsról; védő közegben ugyanez az érzékenység a melegségre és a finom önismeretre is fogékonyabbá tehet.
 
-[magyarázat] A negyedik útvonal a későbbi tapasztalat. Egy támogató barátság, egy türelmes mentor, egy jó terápiás kapcsolat vagy egy gyerek születése mind megtaníthatja, hogyan néz ki a törődés. Fordítva is igaz: egy könyörtelen munkahely vagy kapcsolat átállíthatja a belső hangot a keményebb irányba.
+[magyarázat] A negyedik szál a későbbi tapasztalat. Támogató barátság, türelmes mentor, jó terápiás kapcsolat vagy egy gyerek születése megmutathatja, milyen a törődés. Fordítva is működik: egy könyörtelen munkahely vagy kapcsolat a belső hangot keményebbre állíthatja.
 
-[kutatás] Az önkedvesség tanulható is. Neff és Germer (2013) egy nyolchetes Mindful Self-Compassion programot vizsgált pilot- és randomizált, várólistás vizsgálatban (összesen 52 résztvevő a második vizsgálatban): a program résztvevői nagyobb önegyüttérzés-növekedést jeleztek, mint a várólistán lévők, és az eredmény hat hónap, illetve egy év múlva is megmaradt. Kirby és munkatársai (2017) 21 RCT összegzésében a kompassziós beavatkozások közepes hatást mutattak az önegyüttérzésre (d = 0,70, 13 vizsgálat). Wakelin és mtsai (2022) 19 RCT-ből, 1350 résztvevő adatából közepes, g = 0,51-es csökkenést számolt az önkritikában, és hosszabb programoknál nagyobbat.
+[kutatás] Az önkedvesség tanulható is. Neff és Germer (2013) nyolchetes Mindful Self-Compassion programját egy pilot- és egy randomizált, várólistás vizsgálatban tesztelte (a másodikban 52 résztvevővel): a programban részt vevők nagyobb önegyüttérzés-növekedésről számoltak be, mint a várólistán lévők, és ez hat hónap, majd egy év múlva is megmaradt. Kirby és munkatársai (2017) 21 RCT összegzésében a kompassziós beavatkozások közepes hatást mutattak az önegyüttérzésre (d = 0,70, 13 vizsgálat). Wakelin és mtsai (2022) 19 RCT és 1350 résztvevő alapján közepes, g = 0,51-es csökkenést találtak az önkritikában, hosszabb programoknál nagyobbat.
 
 [magyarázat] A minták kicsik, többségük jelentkező önkéntes volt, és az SCS-SF-hez hasonló önbeszámoló mérte az eredményt.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-Az önkedvesség hiánya mögött gyakran a biztonság és az elfogadás szükséglete áll. Aki hibázás után csak keménységet kap magától, az nem biztos benne, hogy a hibái mellett is megérdemli a helyét. A másik szükséglet a kontroll. A kemény hang sokszor úgy érzi magát, mintha irányt tartana: ha eleget ostoroz, nem csúszol el. A kedvesség kimondása ilyenkor a gyeplő elengedésének tűnik.
+Az önkedvesség hiányában sokszor a biztonság és az elfogadottság vágya húzódik meg. Aki hiba után csak szigort kap magától, abban kétely marad, hogy a hibáival együtt is megérdemli a helyét. Másik szükséglet az uralom: a kemény hang gyakran azt érzi, ő tartja az irányt, mert ha eleget ostoroz, nem csúszol el. A kedvesség kimondása így a gyeplő eleresztésének hat.
 
 A konfliktus két félelem között feszül. Az egyik: „ha nem szólok magamra, elengedem magam.” A másik: „ha mindig szólok magamra, belefáradok.” Mindkettő valós, és mindkettő védeni akar. A kérdőív eredménye nem dönti el, melyiknek van igaza, csak azt mutatja, hogy a két oldal közül melyik szól hangosabban.
 
@@ -94,7 +94,7 @@ Mindháromban ugyanaz a mintázat ismétlődik: a nehéz pillanat kemény hangot
 
 ## Életterületek
 
-**Párkapcsolat.** Aki magával szigorú, gyakran a partnerétől is vigaszt vár, ugyanakkor nem hiszi el, ha megkapja. A jó szó ilyenkor csúszik el az eltérő belső mércével: „csak azért mondja, mert szeret.” Aki magához melegebb, könnyebben kér támaszt, és kevésbé olvassa támadásként a partnere kritikáját.
+**Párkapcsolat.** Aki magával szigorú, gyakran a párjától remél vigaszt, de nem hiszi el, amikor megkapja. A jó szó elcsúszik a belső mércén: „csak azért mondja, mert szeret.” Aki magához melegebb, könnyebben kér támaszt, és a párja bírálatát kevésbé éli meg támadásként.
 
 **Család.** Szülőként a türelmetlenség utáni önostorozás gyakori. A gyerek nemcsak a szavainkat látja, hanem azt is, hogyan bánunk magunkkal a saját hibánk után. Az önkedvesség itt nem engedékenység, hanem példa a javításra.
 
@@ -106,11 +106,11 @@ Mindháromban ugyanaz a mintázat ismétlődik: a nehéz pillanat kemény hangot
 
 ## Erősségek és vakfoltok
 
-[kutatás] Zessin és mtsai (2015) 79 minta összegzésében az önegyüttérzés és a jóllét kapcsolata r = 0,47 volt, MacBeth és Gumley (2012) 20 mintában r = −0,54-et talált a lelki tünetekkel; mindkettő a teljes önegyüttérzést nézte, nem az önkedvességet külön.
+[kutatás] Zessin és mtsai (2015) 79 mintát összegezve r = 0,47-et kaptak az önegyüttérzés és a jóllét között, MacBeth és Gumley (2012) 20 mintán r = −0,54-et a lelki tünetekkel; mindketten a teljes önegyüttérzést vizsgálták, nem az önkedvességet külön.
 
 *Magas pontszám erősségei.* Hibák után hamarabb talpra állsz, könnyebben kérsz és fogadsz el segítséget, és a változtatásokhoz nem kell félned a saját ítéletedtől. Az a tapasztalat, hogy egy nehéz napon jól el tudod magad látni, a kapcsolatokban is hozhat nyugalmat.
 
-*Magas pontszám vakfoltjai.* A két állítás önbeszámoló, tehát a magas pontszám mögött lehet kívánatos önkép is. A kedvesség időnként arra szolgálhat, hogy elkerüld a kellemetlen igazságot: ha a felelősségről mégsem tudsz beszélni, a gyengédség megkerüli a javítást. Leary és mtsai (2007) kísérlete szerint az önegyüttérző nézőpontban a résztvevők elismerték a szerepüket, tehát a két dolog nem zárja ki egymást, de külön figyelmet kíván.
+*Magas pontszám vakfoltjai.* A két állítás önbeszámoló, így a magas pont mögött kívánatos önkép is állhat. A kedvesség néha a kellemetlen igazság kikerülésére szolgál: ha a felelősségről mégsem tudsz beszélni, a gyengédség megkerüli a javítást. Leary és mtsai (2007) kísérletében az önegyüttérző szemlélet mellett a résztvevők elismerték a szerepüket, vagyis a kettő nem zárja ki egymást, csak külön figyelmet kér.
 
 *Alacsony pontszám erősségei.* Magas mércéd van, érzékeny vagy a minőségre és a következményekre. Sok esetben a keménység a lelkiismeretesség árnyéka, és ezt érdemes megtartani.
 
@@ -132,19 +132,19 @@ Mindháromban ugyanaz a mintázat ismétlődik: a nehéz pillanat kemény hangot
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az értelmezés alapja a két válasz átlaga. Mivel csak két szám kerül bele, az átlag a 1; 1,5; 2; … 5 értékek egyikét veheti fel. A három sáv határát (2,5 alatt, 2,5 és 3,5 között, fölötte) a teljes kérdőív megszokott felosztásából vettük át helyi megegyezésként. Magyar adat nem támasztja alá, és két tételnél különösen hozzávetőleges.
+Az értelmezéshez a két válasz átlagát használjuk. Két szám átlaga csak az 1; 1,5; 2; … 5 értékeket veheti fel. A három sáv határait (2,5 alatt, 2,5 és 3,5 között, felette) a teljes kérdőív szokásos beosztásából vettük át, helyi megállapodásként. Magyar adat nem támasztja alá, és két tételnél különösen durva.
 
 **Alacsony (összeg 2–4, átlag legfeljebb 2).** Nehéz percekben ritkán szólal meg benned a türelem vagy a törődés. Ez a mostani szokásod leírása, nem jellemhiány. Ha eszedbe jut akár egyetlen helyzet, ahol mégis működött, onnan érdemes elindulni.
 
-**Közepes (5–7, átlag 2,5–3,5).** Néha igen, néha nem. Gyakran az dönt, kinek a szemében hibázol, vagy mekkora a tét: a barátok körében lágyabb vagy, a munkában keményebb. A közepes pont éppen ezért a legtöbb tanulsággal járhat: érdemes feltérképezni, melyik helyzetben megy.
+**Közepes (5–7, átlag 2,5–3,5).** Hol igen, hol nem. Gyakran az dönt, ki előtt hibázol, vagy mekkora a tét: barátok közt lágyabb vagy, munkában keményebb. Épp ezért a közepes érték tanít a legtöbbet: nézd végig, melyik helyzetben sikerül a kedvesség.
 
-**Magas (8–10, átlag 4–5).** A gyengéd, türelmes hang nagyrészt elérhető számodra. Nézd meg, a mindennapokban is ez történik-e, vagy inkább ez a szándékod. A magas érték nem véd a nehéz időszaktól, és nem zárja ki, hogy van még min dolgozni.
+**Magas (8–10, átlag 4–5).** A gyengéd, türelmes hang többnyire a rendelkezésedre áll. Ellenőrizd, hogy a hétköznapokban is ez szólal-e meg, vagy csak ez a szándékod. A magas érték a nehéz időszaktól nem óv meg, és azt sem zárja ki, hogy van még min dolgozni.
 
 Egyik tartományt sem érdemes jónak vagy rossznak címkézni: a kérdés mindig az, mibe kerül neked a hangnemed, és mit hoz.
 
 ## Esetek
 
-Gergő, Margit és Dani kitalált szereplők. A három eset azt mutatja, hogy az önkedvesség hiánya vagy jelenléte háromféle élethelyzetben, háromféle megküzdéssel nézhet ki. A te helyzeted ezektől eltérhet.
+Gergő, Margit és Dani nem létező emberek. Háromféle élethelyzetben és háromféle megküzdéssel látjuk, milyen lehet az önkedvesség hiánya vagy jelenléte; nálad ez másképp is kinézhet.
 
 ### Gergő, 29 éves, szoftverfejlesztő
 
@@ -201,7 +201,7 @@ Dani számára a kedvesség akkor lett működőképes, amikor a felelősségvá
 
 [kérdés] Van-e olyan helyzet, amikor a „nem kell túlgondolni” inkább elkerülés, mint megnyugvás?
 
-**Mit mutat a három történet együtt?** Gergőnél a hang volt a kemény, Margitnál a gondoskodás hiányzott, Danit a gyengéd hang félrevezette. Három különböző elakadás, és mindhármat az segítette, hogy a kedvesség társult a valósággal.
+**Mit mutat a három történet együtt?** Gergő belső hangja volt kemény, Margitnál a gondoskodás maradt el, Danit a gyengéd hang vitte tévútra. Három különböző elakadás, és mindháromnál az hozott előrelépést, hogy a kedvesség a tényekkel együtt járt.
 
 ## Kommunikációs példák
 
@@ -244,7 +244,7 @@ Egy hiba után mondj két mondatot: az elsőben elismered, hogy mi történt, a 
 
 ### 4. Szigorú hang, finom szöveg
 
-*Időigény:* négy héten át hetente egyszer negyedóra. *Mire jó:* a mérce megtartása, megvetés nélkül.
+*Időigény:* négy héten át heti egy negyedóra. *Mire jó:* megtartani a mércét anélkül, hogy megvetnéd magad.
 
 Gyűjts három mondatot, amit magadnak szoktál mondani, amikor hibázol. Mindegyikhez írj egy olyan változatot, amelyben a mérce megmarad, de a szavakból eltűnik a megvetés. „Ennyire ügyetlen vagyok” helyett: „Itt nem sikerült, és ezt még szeretném jobban csinálni.”
 
@@ -252,10 +252,10 @@ Gyűjts három mondatot, amit magadnak szoktál mondani, amikor hibázol. Mindeg
 
 ## Mikor érdemes segítséget kérni?
 
-Az önkedvesség nehézsége a legtöbb embernél nem betegség, hanem tanult szokás. Érdemes viszont szakember felé fordulnod, ha a kemény belső hang már hetek óta akadályozza a munkádat, az alvásodat vagy a kapcsolataidat, ha a gyengéd szavak gondolatától félsz vagy rosszul leszel, vagy ha a hangulatod tartósan nyomott. Pszichológus, pszichoterapeuta és háziorvos egyaránt jó első lépés. Ha olyan gondolat jelenik meg, hogy ártanál magadnak, vagy már nem akarsz élni, ne várd meg, míg elmúlik: hívd a 116-123-as Lelki Elsősegély Telefonszolgálatot, amely bármikor elérhető, és közvetlen veszély esetén tárcsázd a 112-t.
+Az önkedvesség hiánya a legtöbb embernél nem betegség, hanem megtanult szokás. Szakemberhez azonban akkor fordulj, ha a kemény belső hang hetek óta gátolja a munkádat, az alvásodat vagy a kapcsolataidat; ha a gyengéd szavak gondolatától megrémülsz vagy rosszul leszel; vagy ha a hangulatod tartósan nyomott. Első lépésnek pszichológus, pszichoterapeuta és háziorvos is megfelel. Ha az a gondolat támad, hogy ártanál magadnak, vagy már nem akarsz élni, ne várj, amíg elmúlik: a 116-123-as Lelki Elsősegély Telefonszolgálat bármikor hívható, közvetlen veszélyben pedig a 112.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Tizenhárom közlemény absztraktját olvastam el, mielőtt hivatkoztam rájuk. A kérdőív rövid változatáról Raes és mtsai (2011) és Neff és mtsai (2019) szól. Az önegyüttérzés és a lelki egészség viszonyát MacBeth és Gumley (2012), Zessin és mtsai (2015), Muris és Petrocchi (2017), valamint Muris és Otgaar (2023) elemezte. A gyengéd hozzáállás következményeit Leary és mtsai (2007), Breines és Chen (2012) és Gilbert és mtsai (2004) vizsgálták. Hogy gyakorlással fejleszthető, azt Neff és Germer (2013), Kirby és mtsai (2017) és Wakelin és mtsai (2022) támasztja alá; a modell áttekintése Neff (2023). Csoportátlagokról van szó, nagyrészt egyetemisták és önkéntesek keresztmetszeti vagy laboratóriumi adataiból.
+[kutatás] Tizenhárom közlemény absztraktját végigolvastam, mielőtt hivatkoztam rájuk. A rövid kérdőív: Raes (2011), Neff (2019). Önegyüttérzés és lelki egészség: MacBeth és Gumley (2012), Zessin (2015), Muris és Petrocchi (2017), Muris és Otgaar (2023). A gyengéd hozzáállás következményei: Leary (2007), Breines és Chen (2012), Gilbert (2004). Gyakorlással való fejleszthetőség: Neff és Germer (2013), Kirby (2017), Wakelin (2022); a modell áttekintése: Neff (2023). Csoportátlagok, jórészt egyetemisták és önkéntesek keresztmetszeti vagy laboratóriumi adataiból.
 
-Korlátok. A tételek magyar szövege helyi fordítás: nincs hozzá hivatalos magyar norma vagy validálás. Az önkedvesség két állításból áll, ezért egyetlen válasz is fél pontot billent az átlagon, és egy rossz napon más számot kaphatsz. A sávokat az összpontszám megszokott felosztásából kölcsönöztük, szakirodalmi küszöb nem áll mögöttük. Szakpszichológus nem lektorálta a szöveget. A szám nem diagnózis, és nem mondja meg, milyen ember vagy. Ha a belső hang kimerítővé vált, szakember segíthet; ha szűkül a kör, a 116-123-as segélyvonal bármikor hívható, közvetlen veszély esetén pedig a 112.
+Mit nem tud ez a fejezet? A tételek magyar szövege helyi fordítás, hivatalos magyar norma vagy validálás nincs hozzá. Az önkedvesség két állításból áll, ezért egyetlen válasz fél ponttal mozdítja az átlagot, és egy rossz napon más számot kaphatsz. A sávokat az összpontszám szokásos felosztásából kölcsönöztük, szakirodalmi küszöb nincs mögöttük. Szakpszichológus nem lektorálta a szöveget. A szám nem diagnózis, és nem mondja meg, milyen ember vagy. Ha a belső hang kimerítővé vált, szakember segíthet; ha beszűkül a világod, a 116-123-as segélyvonal bármikor hívható, közvetlen veszélyben a 112.

@@ -14,43 +14,43 @@ updated: 2026-12-15
 
 [példa] Üres utca, éjjel fél tizenkettő, a gyalogos lámpa pirosat mutat, és egy autó sincs a láthatáron. Valaki átsétál, valaki megáll. Aki megáll, nem biztos, hogy fél a bírságtól: sokszor egyszerűen kényelmetlen neki a gondolat, hogy a szabályt csak akkor tartja be, ha néznek.
 
-[modell] A konformitás Schwartz szerint azt a motivációt írja le, hogy az ember visszafogja azokat a cselekedeteit és késztetéseit, amelyek felzaklathatnak másokat, vagy sérthetik a társas elvárásokat. A megőrzés értékcsoportjába tartozik, az önirányítás és a stimuláció átellenes oldalán. Nem engedelmességi hajlam, hanem egy irány: a harmónia és a kiszámítható együttélés mellett.
+[modell] A konformitás Schwartz szerint azt a motivációt írja le, hogy az ember visszafogja azokat a cselekedeteit és késztetéseit, amelyek felzaklathatnak másokat, vagy sérthetik a társas elvárásokat. A megőrzés értékcsoportjába tartozik; a körön szemben vele az önirányítás és a stimuláció helyezkedik el. Nem engedelmességi hajlam, hanem egy irány: a harmónia és a kiszámítható együttélés mellett.
 
 [magyarázat] Két állítás szól róla a kérdőívben: a szabály betartásáról és a helyes viselkedésről. Az eredmény ezért az ilyen emberhez való hasonlóságot jelzi, nem a tényleges alkalmazkodást.
 
-[kérdés] Melyik szabályt tartanád be akkor is, ha soha senki nem tudna róla, és mi miatt?
+[kérdés] Melyik szabályhoz ragaszkodnál úgy is, hogy sosem derülne ki, ha megszeged, és miért?
 
 ## Mit mér a skála, és mit nem {d}
 
-A PVQ-21 konformitási tételei két portrét rajzolnak. Az első szerint az embereknek azt kell tenniük, amit mondanak nekik, és a szabályokat akkor is be kell tartani, ha senki sem figyel. A második arról az emberről szól, akinek fontos, hogy mindig helyesen viselkedjen, és kerüli, amit mások helytelennek tartanának. Hatfokú skálán jelzed, mennyire hasonlít rád a leírt személy; a program a válaszaidból levonja a saját 21 tételes átlagodat.
+A PVQ-21 konformitási tételei két portrét rajzolnak. Az első szerint az embereknek azt kell tenniük, amit mondanak nekik, és a szabályokat akkor is be kell tartani, ha senki sem figyel. A második olyan emberről szól, akinek az számít, hogy mindig helyesen viselkedjen, és elkerüli, amit mások helytelenítenének. Mindkettőnél hat fokon jelölöd, mennyire áll közel hozzád a személy; a program a két válaszból a mind a 21 tételre számolt átlagodat kivonja.
 
 Magyar validációt a helyi fordításhoz nem találtam, és a tételek száma kevés: egy válasz eltolása is jól látszik a végeredményben. A két tétel eltérő hangsúlyú: az első a külső szabályokra és a tekintélyre, a második a mások reakciójától való tartózkodásra utal, ezért a kettő nem feltétlenül mozog együtt.
 
-Ami kimarad: a valóságos alkalmazkodásod, a bátorságod, a gondolkodásod önállósága, és az is, hogyan látnak mások. A lejjebb szereplő három tartomány (−0,5 és +0,5 körül húzódó vonalakkal) házi megegyezés, nem közölt klinikai vagy népességi érték.
+Ami kimarad: a valóságos alkalmazkodásod, a bátorságod, a gondolkodásod önállósága, és az is, hogyan látnak mások. A lentebbi három tartomány határai (−0,5 és +0,5 körül) házi megállapodások, nem klinikai vagy népességi értékek.
 
 ## Hogyan működik {d}
 
-[modell] A kör két oldalán két ellentétes irány áll. Az egyik a megőrzés: biztonság, hagyomány és konformitás. A másik a változásra nyitottság, amelyhez az önirányítás és a stimuláció tartozik. A konformitás és a hagyomány szomszédos, de a konformitás az azonnali, személyes környezethez, a hagyomány a hosszabb időtávú kulturális örökséghez igazít.
+[modell] A kör két oldalán két ellentétes irány áll. Az egyik a megőrzés: biztonság, hagyomány és konformitás. A másik a változásra nyitottság; ide sorolódik az önirányítás és a stimuláció is. A konformitás és a hagyomány egymás mellett áll, de a konformitás az azonnali, személyes környezethez, a hagyomány a hosszabb időtávú kulturális örökséghez igazít.
 
-[kutatás] Egy tizenöt mintás, tíz országból származó vizsgálat (Schwartz és mtsai, 2012; N = 6059) szerint az értékek nem tíz külön dobozt, hanem egy folytonos kört adnak, és tizenkilenc érték különíthető el. A konformitás is két részre válhat: a szabályokra és a személyes kapcsolatok épségére.
+[kutatás] Egy tizenöt mintás, tíz országból származó vizsgálat (Schwartz és mtsai, 2012; N = 6059) szerint az értékek nem tíz külön dobozt, hanem egy folytonos kört adnak, és tizenkilenc értéket sikerült elkülöníteni. A konformitás is két részre válhat: a szabályokra és a személyes kapcsolatok épségére.
 
 [magyarázat] Ez magyarázat arra, miért nem mindegy, melyik tételnél jelöltél magasat: az „akkor is, ha senki sem figyel” a szabályokról, a „mások helytelennek tartanák” a társas kényelemről szól.
 
-[kutatás] Bardi és Schwartz (2003) szerint a konformitás értéke a hozzá illő viselkedéssel csak gyengén függ össze. Magyarázatuk szerint ilyen esetekben maga a norma írja felül az egyéni preferenciát: a konformitás paradox módon nem mindig jelenik meg viselkedésben, mert a viselkedést a környezet amúgy is irányítja.
+[kutatás] Bardi és Schwartz (2003) vizsgálata szerint a konformitás értéke a hozzá illő viselkedéssel csak gyengén függ össze. Magyarázatuk szerint ilyen esetekben maga a norma írja felül az egyéni preferenciát: a konformitás paradox módon nem mindig jelenik meg viselkedésben, mert a viselkedést a környezet amúgy is irányítja.
 
 ## Honnan alakulhat ki {d}
 
-A pontszám nem mondja meg, mi hozta létre nálad ezt az igényt. Négy ösvényt vázolunk, kombinálhatók; lehet, hogy egyik sem a tiéd.
+Az eredményből nem derül ki, mi alakította ki benned ezt az igényt. Négy lehetséges utat vázolunk, ezek keveredhetnek, és az is előfordulhat, hogy egyik sem a tiéd.
 
 [modell] Az első a nevelés légköre: ha otthon a szabály következetes és érthető volt, az alkalmazkodás biztonságot adhatott; ha a szabály önkényes volt, a kényszerű alkalmazkodás később feszültséget okozhat. A második a közösség, amelyben felnőttél: iskola, egyház, sportklub, szakma, ahol a „hogyan szokás” erősen jelen volt.
 
-[modell] A harmadik a temperamentum: van, aki nehezen viseli mások rosszallását. A negyedik egy későbbi tapasztalat: egy szégyen, kiközösítés vagy éppen egy jól működő, tiszta szabályrendszerű munkahely.
+[modell] Harmadik a temperamentum: van, aki nehezebben viseli mások rosszallását. Negyedik egy későbbi élmény: egy szégyen, kiközösítés vagy éppen egy jól működő, tiszta szabályrendszerű munkahely.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
 A konformitás mögött gyakran a hová tartozás és a megbecsültség igénye áll: ha a szabályokat tartom, biztos lehetek a helyemben. Ha ez az igény régebben veszélyben volt, az alkalmazkodás védekezéssé válhatott.
 
-A belső vita rendszerint ez: „mennyire vagyok én, és mennyit adok fel az együttélésért?” Az egyik hang azt mondja, hogy a szabály a közösség védelme; a másik azt, hogy a saját véleményem elveszik. Aki mindkettőt hallja, nem hiányos, hanem két értéke szól.
+A belső vita rendszerint ez: „mennyire vagyok én, és mennyit adok fel az együttélésért?” Az egyik oldal úgy szól, hogy a szabály a közösség védelme; a másik azt, hogy a saját véleményem elveszik. Aki mindkettőt hallja, nem hiányos, hanem két értéke szól.
 
 ## Hogyan hangzik a hang a testben és a nyelvben
 
@@ -70,7 +70,7 @@ Ezekben van valóság: a szabályok sokszor tényleg megkönnyítik az együtté
 
 [modell] Erősödik új közösségbe lépésekor, hivatalos helyzetekben, ünnepeken, és amikor kritika éri az embert. Gyengébb a baráti körben vagy ismeretlen városban, ahol senki nem ismer.
 
-A fenntartó kör: az alkalmazkodás kedvezően fogadott, ezért folytatódik, a saját igények háttérbe szorulnak, és ez észrevétlenül neheztelést szül. A másik pólus: aki nem tartja be a szabályokat, könnyen kívül marad, ami megerősítheti a szabálykövetők tábora iránti ellenérzést.
+Az ismétlődő kör: az alkalmazkodást jó szemmel fogadják, ezért folytatódik, a saját igények háttérbe szorulnak, és ez észrevétlenül neheztelést szül. A másik pólus: aki nem tartja be a szabályokat, könnyen kívül marad, ami megerősítheti a szabálykövetők tábora iránti ellenérzést.
 
 ## Életterületek
 
@@ -92,7 +92,7 @@ A fenntartó kör: az alkalmazkodás kedvezően fogadott, ezért folytatódik, a
 
 ## Megkülönböztetés
 
-**Konformitás és hagyomány.** A hagyomány a kultúra és a család tartós szokásait tiszteli; a konformitás a jelenlegi környezet elvárásaihoz igazodik.
+**Konformitás és hagyomány.** A hagyomány a kultúra és a család régi szokásait őrzi; a konformitás a jelenlegi környezet elvárásaihoz igazodik.
 
 **Konformitás és biztonság.** A biztonság védelmet keres, a konformitás elfogadást. Egy szabálykövető nem feltétlenül kockázatkerülő.
 
@@ -100,15 +100,15 @@ A fenntartó kör: az alkalmazkodás kedvezően fogadott, ezért folytatódik, a
 
 **Konformitás és hajlékonyság.** Aki szabályt követ, nem biztos, hogy gyáva; aki szabályt szeg, nem biztos, hogy bátor.
 
-[kutatás] Hatvan vizsgálat együttes elemzése (Parks-Leduc és mtsai, 2015) mérsékelt kapcsolatot talált értékek és vonások között, ezért a konformitás-pontszám nem pótolja a személyiségmérést.
+[kutatás] Egy hatvan vizsgálatot összegző elemzés (Parks-Leduc és mtsai, 2015) csak mérsékelt kapcsolatot talált az értékek és a vonások között, ezért a konformitás-pontszám nem pótolja a személyiségmérést.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A tartományok a saját átlagodhoz mért eltérésből adódnak; a vonalakat mi húztuk.
+A tartományok a saját átlagodtól való eltérésből adódnak; a határokat mi jelöltük ki.
 
-**Alacsony (−0,5 alatt).** A szabályok követése nálad hátrébb sorol. Jelentheti, hogy önálló vagy, de azt is, hogy a közösségi hangulat kevésbé érint.
+**Alacsony (−0,5 alatt).** A szabálykövetés nálad hátrébb áll. Utalhat önállóságra, de arra is, hogy a közösség hangulata kevésbé érint.
 
-**Közepes (−0,5 és +0,5).** Valahol szinte magától megy az alkalmazkodás, valahol nem: helyfüggő.
+**Közepes (−0,5 és +0,5).** Egyes helyeken magától megy az alkalmazkodás, máshol nem: a közegtől függ.
 
 **Magas (+0,5 fölött).** Fontosak neked a szabályok és a helyes viselkedés. Érdemes szétválogatni, melyik szabály a tied, és melyiket vetted át.
 
@@ -181,14 +181,14 @@ Mit érdemes megfigyelni? A szabálykövetés és az együttérzés nem ellenté
 
 Kipróbálható mondatok, ne tekintsd előírásnak.
 
-- Elutasításhoz, ehelyett: „Persze, megoldom.” Próbáld így: „Ma nem fér bele; jövő héten tudok rá időt szánni.”
+- Elutasításhoz, ehelyett: „Persze, megoldom.” Próbáld így: „Ma nem jut rá időm; a jövő hét már jó lenne.”
 - Kritikánál, ehelyett: „Ez így nem szabályos.” Próbáld így: „Mi volt a szabály célja, és ez a helyzet megfelel-e neki?”
 - Magadnak, ehelyett: „Mit szólnak majd?” Próbáld így: „Mi az, amit én helyesnek tartok?”
 - Közeli embernek: „Hajlamos vagyok mindenkihez igazodni. Ha látod, hogy elhallgatok, kérdezz rá.”
 
 ## Gyakorlatok
 
-Ezek a feladatok csak kísérletek. Ha erős bűntudatot, szorongást hoznak, tedd le őket, és beszélj meg valakivel.
+Ezek puszta kísérletek. Ha erős bűntudat vagy szorongás kíséri őket, tedd félre, és beszélj róla valakivel.
 
 ### 1. Szabály vagy szokás?
 
@@ -212,7 +212,7 @@ Mondj egyszer egy kis dologban nemet, például egy meghívásra, amit nem szere
 
 Írd fel három szabályt, amit akkor is betartanál, ha senki nem látná. Mellé: miért fontos?
 
-*Vigyázz:* ha egyik sem jut eszedbe, az is eredmény.
+*Vigyázz:* ha nem jut eszedbe egy sem, az is megfigyelés.
 
 ### 4. A csend ára
 
@@ -224,10 +224,10 @@ Ha elhallgatsz, jegyezd le, mi lett a következménye egy nappal később.
 
 ## Mikor érdemes segítséget kérni?
 
-A szabályok tisztelete nem bajt jelent. Szólj viszont szakembernek, ha az alkalmazkodás hónapok óta elvesz belőled, ha egy közösségben vagy kapcsolatban fenyegetnek vagy megaláznak, illetve ha bűntudat és szégyen tartja fogva a napjaidat. A 112 a közvetlen veszély száma; a 116-123 a Lelki Elsősegély vonala, akkor is, ha csak beszélni szeretnél valakivel.
+A szabálytisztelet önmagában nem probléma. Szakember segítségét viszont akkor kérd, ha az alkalmazkodás hónapok óta elvesz belőled, ha egy közösségben vagy kapcsolatban fenyegetnek vagy megaláznak, illetve ha bűntudat és szégyen tartja fogva a napjaidat. Közvetlen veszélyben a 112-t hívd; a Lelki Elsősegély vonala, a 116-123 akkor is felveszi, ha egyszerűen csak beszélgetnél.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fenti állítások a megnevezett kutatásokból erednek; az áttekintő keretet a kultúrák közötti értékkutatás összefoglalója (Sagiv és Schwartz, 2022) adja.
+[kutatás] A fenti állítások az említett kutatásokból erednek; az áttekintő keretet a kultúrák közötti értékkutatás összefoglalója adja (Sagiv és Schwartz, 2022).
 
-A skála két helyi fordítású tétel, hazai validációt nem találtam, szakember nem lektorálta. Az érték nem kór és nem jóslat.
+A skála két, általunk fordított tételből áll; magyar validációt nem találtam, és szakmai lektor sem olvasta. Az érték nem kór, és nem is jóslat.

@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] Kedd este van, te a konyhában vágod a hagymát, a párod a szomszéd szobából odaszól: „Képzeld, ma láttam egy fehér rigót.” Két lehetőséged van: kijössz a hang felé, vagy egy félmondattal visszabököd, hogy aha. Egyik sem dráma, de egy kapcsolat hétköznapjainak nagy része ilyen apró, könnyen elsiklható pillanatokból áll össze.
 
-[modell] Öt kijelentés tapogatja körül, hogy kiszúrod-e és viszonzod-e a párod apró szólongatásait, érzed-e, hogy ő is odafordul hozzád, és marad-e közös idő ünnep nélkül is. Az eredmény 1–5 átlag, és ennél a skálánál a nagyobb szám a jobb irány.
+[modell] Öt kijelentés tapogatja körül, hogy kiszúrod-e és viszonzod-e a párod apró szólongatásait, érzed-e, hogy ő is odafordul hozzád, és marad-e közös idő ünnep nélkül is. Az eredmény 1–5 közötti átlag; itt a magasabb szám a kedvezőbb irány.
 
 [magyarázat] Ami itt megjelenik, a te benyomásod a saját hétköznapi jelenlétedről; a kettőtök tényleges viselkedését nem méri, és a kapcsolatotokról sem mond ítéletet.
 
@@ -22,23 +22,23 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-Öt tételből áll, mindegyik 1-től 5-ig értékelhető, és egyik sem fordított. Az első kettő a te figyelmedről szól: reagálsz-e a párod kis jelzéseire (megjegyzés, kérdés, érintés), és észreveszed-e a hétköznapi kapcsolatteremtési kísérleteit. A harmadik azt kérdezi, érzed-e, hogy ő feléd fordul, amikor megszólítod. A negyedik a különleges alkalom nélküli közös időről szól, az ötödik arról, hogy félreteszed-e a telefonodat, amikor beszél hozzád. A pontszám az öt válasz átlaga.
+Öt tételt kapsz, mindegyikre 1-től 5-ig felelsz, fordított közöttük nincs. Az első kettő a te figyelmedről szól: reagálsz-e a párod kis jelzéseire (megjegyzés, kérdés, érintés), és észreveszed-e a hétköznapi kapcsolatteremtési kísérleteit. A harmadik azt kérdezi, érzed-e, hogy ő feléd fordul, amikor megszólítod. A negyedik a különleges alkalom nélküli közös időről szól, az ötödik arról, hogy félreteszed-e a telefonodat, amikor beszél hozzád. Az öt válasz átlaga adja a pontszámot.
 
-Nem látszik belőle, mit él át ugyanebből a párod, mennyit nyom a latban a helyzetetek (gyerek, műszak, távolság), és mit jelent nálatok a „fordulás”. Van, akinek a kérdés, másnak az érintés vagy a közös hallgatás az. A skála a Gottman-féle kapcsolati ház elemeit követő helyi, saját szerkesztésű tételcsoport, nem az eredeti, jogvédett kérdőív; a magyar változat validációját nem találtam. Egyetlen kitöltésből nem derül ki, hogy a kapcsolatod jó vagy rossz.
+Abból nem látszik, mit él át ugyanebből a párod, mennyit nyom a latban a helyzetetek (gyerek, műszak, távolság), és mit jelent nálatok a „fordulás”. Van, akinek a kérdés, másnak az érintés vagy a közös hallgatás az. A tételek Gottman kapcsolati házának elemeit követik, de helyben, saját szerkesztésben készültek, nem az eredeti, jogvédett kérdőívről van szó; magyar validációról nem tudok. Egy kitöltésből azt sem lehet megmondani, jó vagy rossz-e a kapcsolatotok.
 
 ## Hogyan működik {d}
 
 [modell] A gondolat egyszerű: a kapcsolat hétköznapi pillanatokban kap vagy veszít bizalmat. Egy megszólításra lehet felé fordulni (figyelek, válaszolok), elfordulni (nem veszem észre) vagy ellene fordulni (leintem). A felé fordulás kis tétje miatt könnyű, a hiánya pedig lassan, szinte észrevétlenül gyűlik.
 
-[kutatás] Driver és Gottman 49 friss házaspárt figyelt meg tíz perces vacsoraidőben, majd tizenöt perces konfliktusbeszélgetésben. Úgy találták, hogy ahol a hétköznapi percekben több volt a játékosság és a lelkesedés, ott a vitában is több humor és szeretet jelent meg; a modell a hétköznapoktól a vita felé mutató iránnyal volt erősebb. Megfigyeléses munkáról van szó, az ok-okozati irányt a szerzők sem tekintik bizonyítottnak.
+[kutatás] Driver és Gottman 49 friss házaspárt figyelt meg tíz perces vacsoraidőben, majd tizenöt perces konfliktusbeszélgetésben. Úgy találták, hogy ahol a hétköznapi percekben több volt a játékosság és a lelkesedés, ott a vita közben is több volt a humor és a szeretet; a modell a hétköznapoktól a vita felé mutató iránnyal volt erősebb. Megfigyeléses munkáról van szó, az ok-okozati irányt a szerzők sem tekintik bizonyítottnak.
 
 [magyarázat] Vagyis a vitában használható kedvesség nem a vita pillanatában születik, hanem a megelőző hétköznapokban épül. A találat korreláció, nem recept, és friss házasokra vonatkozik.
 
 ## Honnan alakulhat ki {d}
 
-Hogy miért fordulsz inkább oda vagy el, azt a lapon lévő számokból nem lehet kiolvasni. Az alábbi úttípusok mind elképzelhetők, akár egyszerre is.
+Hogy miért fordulsz inkább oda vagy el, azt a kitöltött számokból nem tudhatod meg. Az alábbi útvonalak közül bármelyik előfordulhat, akár több is egyszerre.
 
-[modell] Az első a megszokott minta: ha a családodban a figyelem egymásra természetes volt, könnyebb észrevenni a jelzéseket; ha mindenki a saját dolgát végezte, a megszólítás gyakran válasz nélkül maradt. A második a terhelés: kimerültség, szorongás vagy túlórák mellett kevés kapacitás marad a másikra. A harmadik a kötődési stílus: aki sérülésektől tart, óvatosan fordul közel, aki elkerülő mintához szokott, könnyen „elfoglalt” marad (erről ecr.avd és kotodes.avo szól). A negyedik a kapcsolat története: sok elutasított kísérlet után az ember már nem is kezdeményez.
+[modell] Az egyik a megszokott minta: ha a családodban a figyelem egymásra természetes volt, könnyebb észrevenni a jelzéseket; ha mindenki a saját dolgát végezte, a megszólítás gyakran válasz nélkül maradt. A második a terhelés: kimerültség, szorongás vagy túlórák mellett kevés kapacitás marad a másikra. A harmadik a kötődési stílus: aki sérülésektől tart, óvatosan fordul közel, aki elkerülő mintához szokott, könnyen „elfoglalt” marad (erről ecr.avd és kotodes.avo szól). Végül a kapcsolat története: sok elutasított kísérlet után az ember már nem is kezdeményez.
 
 [kutatás] Gable és munkatársai a pozitív események megosztására adott támogató reakciókat vizsgálták párokban, ez a téma a felé fordulással rokon; eredményeiket itt nem idézem, mert az absztraktjukat nem néztem át.
 
@@ -46,9 +46,9 @@ Hogy miért fordulsz inkább oda vagy el, azt a lapon lévő számokból nem leh
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A fordulás mögött a láthatóság és a hovatartozás szükséglete áll: lássanak, és számítson, hogy itt vagyok. Aki ezt keveset kapta, vagy túl sokat kért és elutasították, két oldalról is megszorulhat: egyrészt vágyik a közelségre, másrészt tart a visszautasítástól.
+A fordulás hátterében a láthatóság és az összetartozás igénye állhat: hogy lássanak, és számítson, hogy itt vagyok. Aki ezt keveset kapta, vagy túl sokat kért és elutasították, két oldalról is megszorulhat: egyrészt vágyik a közelségre, másrészt tart a visszautasítástól.
 
-Gyakori belső konfliktus a „most ráérek-e rá” és a „nem akarom, hogy azt higgye, nem érdekel” között feszül. Máskor a függetlenség megőrzése áll szemben azzal a vággyal, hogy valaki mindig kéznél legyen.
+Gyakran a „most ráérek-e rá” és a „nem szeretném, ha azt hinné, nem érdekel” áll szemben egymással. Máskor a függetlenség megőrzése áll szemben azzal a vággyal, hogy valaki mindig kéznél legyen.
 
 ## Tipikus automatikus gondolatok
 
@@ -96,19 +96,19 @@ Elfordulást válthat ki a munkahelyi hajsza, az esti képernyő, a gyerekek lef
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az alábbi három tartomány a felület saját beosztása; kutatási vágópont nem áll mögötte, és kapcsolati döntést sem érdemes ráépíteni.
+A három tartományt az oldal jelölte ki; kutatási vágópontra nem támaszkodik, és kapcsolati döntést sem érdemes rá építeni.
 
-**Alacsonyabb (1,0–2,4).** Most kevés kis jelzésre reagálsz, vagy kevésnek érzed a viszonzást. Ennek oka lehet kimerültség, távolság vagy ismétlődő elutasítás.
+**Alacsonyabb pontszám (1,0–2,4).** Most kevés kis jelzésre reagálsz, vagy kevésnek érzed a viszonzást. Ennek oka lehet kimerültség, távolság vagy ismétlődő elutasítás.
 
-**Közepes (2,5–3,9).** Vegyes a kép: bizonyos napokon jelen vagy, máskor nem. A legtöbb kapcsolat többnyire itt jár.
+**Középső sáv (2,5–3,9).** Vegyes a kép: bizonyos napokon jelen vagy, máskor nem. A legtöbb kapcsolat többnyire itt jár.
 
-**Magasabb (4,0–5,0).** Odafigyelőnek tartod magad, és úgy érzed, jön válasz is. A párod képe ettől még eltérhet, ezért kérdezd meg.
+**Magasabb pontszám (4,0–5,0).** Odafigyelőnek tartod magad, és úgy érzed, jön válasz is. A párod képe ettől még eltérhet, ezért kérdezd meg.
 
 Az érték kitöltés előtti napok hangulatától is függ, ezért érdemes néhány hét múlva újra megnézni.
 
 ## Esetek
 
-A három szereplő kitalált, a szöveg kedvéért összeállított figura; nálad más is történhet.
+Mindhárom szereplő kitalált, a szemléltetésért kerültek ide; nálad másként is alakulhat.
 
 ### Réka, 34 éves, ápoló
 
@@ -135,7 +135,7 @@ Réka kijelöl magának tíz percet vacsora után. Nem lesz hosszabb a beszélge
 
 ### Szilvia, 29 éves, grafikus
 
-Szilvia hónapok óta egyedül érzi magát a kapcsolatában, de nem tudja, mit mondjon. Úgy érzi, a párja dühös lesz, ha szóvá teszi. Ha félelem is van a beszélgetés mögött, külön figyelmet érdemel.
+Szilvia hónapok óta magányos a kapcsolatában, és nem találja a szavakat. Úgy érzi, a párja dühös lesz, ha szóvá teszi. Ha félelem is van a beszélgetés mögött, külön figyelmet érdemel.
 
 > „Félek, hogy ha szólok, megsértődsz.”
 > „Mit szeretnél, mit tegyek másképp?”
@@ -153,11 +153,11 @@ Ha a félelem nem csak kínos hangulatot jelent, hanem megfélemlítést vagy fe
 
 ## Gyakorlatok
 
-Kísérletek a hétköznapi figyelem erősítésére, nem teljesítménytesztek. Ha közben fenyegetést, kényszert vagy erőszakot élsz meg, ne gyakorlással próbáld rendezni.
+Kis kísérletek a hétköznapi figyelem erősítésére; nem kell megfelelni nekik. Ha közben fenyegetést, kényszert vagy erőszakot élsz meg, ne gyakorlással próbáld rendezni.
 
 ### 1. Egy jelzés naponta
 
-*Cél:* a párod kis megszólításainak észrevétele. *Idő:* egy hét.
+*Cél:* észrevenni a párod kis megszólításait. *Időkeret:* egy hét.
 
 Este jegyezd fel, melyik jelzésre reagáltál, és melyiket hagytad figyelmen kívül.
 
@@ -165,7 +165,7 @@ Este jegyezd fel, melyik jelzésre reagáltál, és melyiket hagytad figyelmen k
 
 ### 2. Telefon nélküli tíz perc
 
-*Cél:* teljes figyelem. *Idő:* tíz perc, hetente háromszor.
+*Cél:* osztatlan figyelem. *Időkeret:* tíz perc, hetente háromszor.
 
 Tedd félre a telefont, kérdezz egy nyitott kérdést, és csak hallgasd a választ.
 
@@ -173,7 +173,7 @@ Tedd félre a telefont, kérdezz egy nyitott kérdést, és csak hallgasd a vál
 
 ### 3. Kezdeményezés
 
-*Cél:* a saját jelzéseid kimondása. *Idő:* két hét.
+*Cél:* kimondani a saját jelzéseidet. *Időkeret:* két hét.
 
 Naponta egyszer te is küldj egy apró jelzést: kérdést, érintést, megjegyzést.
 
@@ -181,7 +181,7 @@ Naponta egyszer te is küldj egy apró jelzést: kérdést, érintést, megjegyz
 
 ### 4. Közös megbeszélés
 
-*Cél:* a fordulás jelentésének egyeztetése. *Idő:* egy beszélgetés.
+*Cél:* egyeztetni, kinek mit jelent a fordulás. *Időkeret:* egy beszélgetés.
 
 Mondjátok el egymásnak, melyik gesztus számít nektek a legtöbbet.
 
@@ -189,10 +189,10 @@ Mondjátok el egymásnak, melyik gesztus számít nektek a legtöbbet.
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a kapcsolatban félned kell, ha fenyegetnek, megaláznak, ellenőriznek vagy bántanak, az nem a fordulás vagy a figyelem hiányából fakad, és nem tanulható ki gyakorlatokkal. Szólj egy bizalmas embernek vagy szakembernek, hívhatod a 116-123-as Lelki Elsősegély számot is, azonnali veszélyben pedig a 112-t. A tartós magány, a lehangoltság vagy a kapcsolatban kialakult kilátástalanság is jó ok pszichológus vagy párterapeuta felkeresésére.
+Ha a kapcsolatban tartanod kell valakitől, ha megfenyegetnek, megaláznak, ellenőriznek vagy bántanak, az nem a fordulás hiányából ered, és gyakorlatokkal sem javítható. Beszélj meg valakivel, akiben megbízol, vagy keress szakembert; a Lelki Elsősegély (116-123) is hívható, közvetlen veszélyben pedig a 112. A tartós magány, a lehangoltság vagy a kapcsolatban kialakult kilátástalanság is jó ok pszichológus vagy párterapeuta felkeresésére.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Forrásai: Driver és Gottman 2004 (hétköznapok és vita), Gottman és Levenson 1992, Carrère és Gottman 1999, Gottman és Levenson 1999, valamint Gable és mtsai 2006 (a jó hírekre adott támogató reakciók). Gable és mtsai közleményét csak a téma közelsége miatt említem; az absztraktot nem néztem át.
+[kutatás] Hivatkozott munkák: Driver és Gottman 2004 (a hétköznapok és a vita viszonya), Gottman és Levenson 1992, Carrère és Gottman 1999, Gottman és Levenson 1999, továbbá Gable és mtsai 2006 (támogató reakció a jó hírekre). Utóbbit pusztán a téma közelsége miatt említem; az absztraktot nem néztem át.
 
-A kutatások nagyrészt laborban megfigyelt friss házaspárokról szólnak, vagyis párokra, nem egyénekre, és statisztikai összefüggéseket közölnek. Egyetlen pontszámból nem jósolható meg, mi lesz a kapcsolatoddal. A kérdőív helyi, rövid, validálatlan; lektor nem látta; nem pár- vagy lélektani diagnózis.
+A vizsgálatok többnyire laborban megfigyelt friss házaspárokról szólnak, tehát párokról és nem egyénekről, és statisztikai összefüggéseket írnak le. Egy pontszám alapján nem látható előre, mi lesz a kapcsolatoddal. A kérdőívet helyben szerkesztettük, rövid és nem validált, külső lektor nem olvasta, és nem alkalmas sem pár-, sem lélektani diagnózisra.

@@ -24,7 +24,7 @@ Az eredmény arról szól, mennyire lett egyoldalú és kényszerű a gondoskod�
 
 ## Mit mér a skála, és mit nem {d}
 
-A tételek azt firtatják, mennyire érzed magad felelősnek mások jóllétéért, mennyire nehéz a saját szükségletedet számon tartani, és mennyire jár ezzel bűntudat. Az eredmény az átlag.
+A kérdések azt térképezik, mennyire hordozod mások jólétét a vállaidon, mennyire elsikkad a saját igényed, és mennyi bűntudat kíséri ezt. A végeredmény a válaszok átlaga.
 
 Nem azt méri, hogy segítő szakmában dolgozol-e, és nem a kiégés mértékét. Az empátia és a gondoskodás egészséges tulajdonságok; a skála nem azt a kérdést teszi fel, hogy ad-e az ember, hanem hogy tud-e kapni, és megtartja-e önmagát a gondoskodás közben. Aki kisgyereket vagy beteg hozzátartozót ápol, reális okból is magasabb értéket jelölhet: ilyenkor a helyzet kíván áldozatot, és nem feltétlenül a séma működik.
 
@@ -38,7 +38,7 @@ A séma lényege egy belső tilalom, amely úgy hangzik: „az én szükséglete
 
 [magyarázat] Ez nem azonos a sémával, de rokon fogalom: mindkettő a gondoskodás egészséges és egyoldalú formája közti különbséget írja le. A kutatás szerint a lényeg nem az, hogy sokat adsz, hanem hogy az önértékelésed ettől függ, és közben a saját igényeid kiesnek.
 
-A skála nem választja szét a szerepből fakadó és a belső kényszerből adódó gondoskodást. Ezért érdemes az eredmény mellé azt is megnézni, hogy az áldozat mögött helyzet áll (például beteg hozzátartozó ápolása), vagy akkor is megmarad, ha a helyzet könnyebb lenne.
+A kérdőív nem különíti el a szerepből adódó gondoskodást a belső kényszerűtől. Ezért mellé tedd a kérdést: mögötte tényleges helyzet áll-e (például egy beteg hozzátartozó ápolása), vagy a mintád akkor is megmaradna, ha a terhek csökkennének.
 
 Ha a pontszámod magas, az nem jelenti, hogy abba kell hagynod a segítést. A cél a választás visszaszerzése: hogy mikor, kinek és mennyit adsz, azt te döntsd el, ne a bűntudat.
 
@@ -46,7 +46,7 @@ Ha a pontszámod magas, az nem jelenti, hogy abba kell hagynod a segítést. A c
 
 A kérdőív az önfeláldozás eredetét nem mutatja meg. Az útvonalak közül több is összeadódhat, és egyikről sem tudhatod, hogy a te történeted.
 
-[modell] Az elmélet szerint a séma gyakran olyan családban erősödhet, ahol egy szülő vagy családtag beteg, gyenge, depressziós, függő vagy boldogtalan volt, és a gyerek korán gondoskodni kezdett róla. Ezt szokás szerepcserének vagy parentifikációnak nevezni: a gyerek felnőttként viselkedik, és megtanulja, hogy a saját igénye teher. Más útvonalon a „jó gyerek” szerepe segített: az volt a megbecsült, aki nem okozott gondot és mindig segített. Egy harmadik lehetőség a kultúra vagy a vallás: ahol az önfeláldozás erény, és a saját szükséglet hangoztatása önzés.
+[modell] Az elmélet szerint olyan családban erősödhet ez a séma, ahol valaki (szülő, testvér, nagyszülő) beteg, gyenge, depressziós, függő vagy boldogtalan volt, és a gyerek korán átvette a gondozását. Ezt szokás szerepcserének vagy parentifikációnak nevezni: a gyerek felnőttként viselkedik, és megtanulja, hogy a saját igénye teher. Más útvonalon a „jó gyerek” szerepe segített: az volt a megbecsült, aki nem okozott gondot és mindig segített. Egy harmadik lehetőség a kultúra vagy a vallás: ahol az önfeláldozás erény, és a saját szükséglet hangoztatása önzés.
 
 [kutatás] Helgeson és Fritz elméleti munkája a korlátlan kommunió lehetséges eredetét is felveti, de az eredet ott spekulatív. A szerzők kiemelik, hogy a jelenség a női nemhez kötött depressziós gyakoriságot is segíthet értelmezni, mert a női szerep hangsúlyozhatja a gondoskodást; ennek tárgyalása azonban elméleti, és nem jelenti azt, hogy a séma nőkre korlátozódik.
 
@@ -56,15 +56,15 @@ Az önfeláldozás útjai nem zárják ki egymást, és ugyanaz a viselkedés t�
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A séma mögött a kölcsönösség és a saját szükségletek legitimációja áll: az a tapasztalat, hogy kapni is szabad, és az igényed nem kevésbé fontos, mint másoké.
+A hiányzó alap a kölcsönösség és a saját igények létjogosultsága: annak megélése, hogy kapni is szabad, és a te szükségleted ugyanannyit számít, mint másé.
 
 **Kapni tudni.** Megéled, hogy a segítség elfogadása nem gyengeség és nem tartozás.
 
-**A saját szükséglet jogossága.** Tudod, hogy a pihenés, az öröm és a határ nem önzés.
+**Saját szükséglet.** Érzed, hogy a pihenés, az öröm és a határ megtartása nem önzés.
 
 **Értékesség hasznosság nélkül.** Átéled, hogy akkor is fontos vagy, ha éppen nem segítesz senkinek.
 
-A belső konfliktus abban áll, hogy a gondoskodás értéket és kapcsolódást ad, közben viszont kimerít, és a neheztelés is felgyülemlik. A szeretett szerep fogoly szerep is lehet.
+Belül az feszül, hogy a gondoskodás értelmet és közelséget ad, ugyanakkor kimerít, és a neheztelés is gyűlik. A szeretett szerep egyúttal börtön is lehet.
 
 ## Hogyan néz ki az örökös készenlét a testben
 
@@ -90,11 +90,11 @@ A „majd ha mindenki jól van, akkor én” különösen jellemző: a saját sz
 
 Leginkább akkor lép működésbe, ha valaki bajban van, sír, beteg, kér, vagy ha csak elégedetlennek látszik. Erősödik, ha a másik nem kér közvetlenül, de te észreveszed a szükségét, és ha a segítség elmulasztása után bűntudat várható.
 
-[modell] A sémára három tipikus válaszmód adható.
+[modell] A gondoskodó sémára három jellemző válasz létezik.
 
 **Behódolás.** Mindig te segítesz, te maradsz tovább, te mondasz igent. Gyakran olyan partnert vagy barátot választasz, akinek szüksége van rád.
 
-**Elkerülés.** Kerülöd azokat a helyzeteket, ahol neked kellene kapni vagy kérni; a saját örömeidtől, a pihenéstől is elzárkózol, mert bűntudatot okoznak.
+**Elkerülés.** Kihátrálsz azokból a helyzetekből, ahol te kaphatnál vagy kérhetnél; a pihenéstől és a saját örömeidtől is elzárkózol, mert bűntudatot ébresztenek.
 
 **Túlkompenzálás.** Ritkán: váratlan elutasítás, „mostantól magamra gondolok” fordulat, majd bűntudat, vagy kimerülés utáni teljes visszavonulás.
 
@@ -108,7 +108,7 @@ A fenntartó kör: mások hozzászoknak a gondoskodáshoz, és nem kérdeznek r�
 
 **Munka.** Átvállalod a kollégák feladatát, nem kéred a szabadságodat, és a túlórát „megszokottnak” tartod. A segítő foglalkozásokban (ápolás, tanítás, pszichológia, szociális munka) különösen fokozott a kiégés kockázata.
 
-**Barátság.** Te vagy az, aki meghallgat, de ritkán beszélsz a saját gondjaidról. Ha mégis, azonnal elnézést kérsz.
+**Barátság.** Te hallgatsz meg másokat, a saját bajodról ritkán szólsz, és ha mégis, rögtön bocsánatot kérsz érte.
 
 **Egészség.** Elhalasztod az orvost, a pihenést és a mozgást, mert „most nincs rá idő”. A saját tünetek jelentéktelennek tűnnek.
 
@@ -124,7 +124,7 @@ A fenntartó kör: mások hozzászoknak a gondoskodáshoz, és nem kérdeznek r�
 
 **Leigázottság.** A leigázottságnál a másik haragjától vagy elhagyásától való félelem hajt; az önfeláldozásnál az együttérzés és a bűntudat. A két minta együtt is előfordulhat.
 
-**Funkcionális függőség.** A függőségnél a bizonytalanság és a támaszkeresés áll a középpontban; az önfeláldozásnál te vagy a támasz.
+**Funkcionális függőség.** Ott te kapaszkodsz bizonytalanságodban másba; az önfeláldozásnál te vagy az, akibe kapaszkodnak.
 
 **Elismerés keresése.** Itt a gondoskodás a másik szükségletéből fakad; ott a külső elismerés fenntartásából. Az önfeláldozás mögött is lehet elismerésvágy, de ez nem szükségszerű.
 
@@ -132,13 +132,13 @@ A fenntartó kör: mások hozzászoknak a gondoskodáshoz, és nem kérdeznek r�
 
 **Valós gondozói helyzet.** Beteg családtag ápolása, kisgyerek nevelése vagy hivatásszerű segítés reális áldozatot kíván. Ilyenkor a helyzet nehéz, nem feltétlenül a séma.
 
-**Kiégés és depresszió.** A tartós kimerültség, érdektelenség és lehangoltság kezelhető állapot jele lehet, ezért érdemes szakemberrel egyeztetni.
+**Kiégés és depresszió.** Ha a kimerültség, az érdektelenség és a lehangoltság tartósan megmarad, az kezelhető állapotra utalhat, ezt szakemberrel érdemes átbeszélni.
 
 A sémát gyakran csak kívülről, a környezet jelzéséből lehet észrevenni: ha többen mondják, hogy „pihenj már”, „te mindig mindent vállalsz”, érdemes elgondolkodni rajta. Ezek a megjegyzések nem kritikák, hanem megfigyelések.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Hat fokú skálán átlagolunk, a sávok (2,7 és 4,3) házi beosztások, nem klinikai határok.
+A hatfokú válaszokat átlagoljuk; a 2,7 és 4,3 az oldal saját sávhatára, nem klinikai küszöb.
 
 **Alacsony.** Tudsz segíteni, és tudod a saját szükségleteidet is képviselni. Ez nem jelenti, hogy sosem áldozol: a választás a tiéd.
 
@@ -194,7 +194,7 @@ A séma egyik legnehezebb része a kérés. Aki mindig ad, annak a kérés idege
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a gondoskodás miatt tartósan kimerült vagy, testi tüneteid vannak, a kapcsolataid egyoldalúak, vagy ha a saját szükségleteid kimondása szorongást okoz, érdemes pszichológussal vagy sématerápiában jártas szakemberrel beszélni. A beszélgetés nem azt jelenti, hogy el kell hagynod a szeretteidet: a cél az, hogy gondoskodni tudj úgy is, hogy közben te is megmaradsz.
+Ha a mások körüli sürgölődés miatt állandóan kifáradsz, testi panaszaid vannak, a kapcsolataid egyoldalúvá váltak, vagy már az igényeid kimondásától is szorongsz, fordulj pszichológushoz vagy sématerápiában jártas szakemberhez. Ettől még nem kell magára hagynod a szeretteidet: arról szól, hogy gondoskodni tudj úgy, hogy te sem tűnsz el közben.
 
 ## Mi változhat a kapcsolataidban?
 
@@ -278,7 +278,7 @@ Példák arra, hogyan lehet nyugodtan kifejezni a saját szükségletet a kapcso
 
 ## Gyakorlatok
 
-A négy lépés kicsi. Ha közben elnyom a bűntudat vagy a kimerültség, vagy önsértő gondolat támad, szólj valakinek, és kérj szakmai segítséget.
+Mind a négy gyakorlat kis lépés. Ha közben maga alá temet a bűntudat vagy a kimerültség, vagy önsértő gondolat jelenik meg, mondd el valakinek, és kérj szakmai segítséget.
 
 ### 1. Mérleg-napló
 
@@ -316,4 +316,4 @@ Amikor bűntudatot érzel, kérdezd meg: valóban ártottam valakinek? Mi a legr
 
 [kutatás] A fejezet két alapműre épül: a korlátlan kommunióról szóló elméleti áttekintésre (1998) és a korlátlan kommunió és a kommunió megkülönböztetését vizsgáló négy kísérleti tanulmányra (1998). Mindkettő a sémától független fogalmat ír le, a kapcsolat értelmezés. Az eredmények nem mutatnak ok-okozati irányt.
 
-Nem szakember írta át a szöveget, nem diagnosztizál, a sávok nem klinikai határok, az eredetre vonatkozó rész feltevés. Ha a másokról való gondoskodás hosszú kimerüléssel, testi panasszal vagy önsértő gondolattal jár, fordulj háziorvoshoz, pszichológushoz vagy olyan emberhez, akit megbízhatónak érzel. A Lelki Elsősegély Telefonszolgálat a 116-123 számon éjjel-nappal vehető igénybe; közvetlen veszély esetén hívd a 112-t.
+A szöveget szakember nem lektorálta, diagnózist nem állít fel, a sávok nem klinikai határok, az eredetről szóló rész csupán feltevés. Ha a gondoskodás tartós kimerüléssel, testi panasszal vagy önsértő gondolattal jár együtt, keress háziorvost, pszichológust vagy bizalmi személyt. A Lelki Elsősegély Telefonszolgálat éjjel-nappal hívható a 116-123-on; közvetlen veszélyben a 112 a megfelelő szám.
