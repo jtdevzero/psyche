@@ -26,7 +26,7 @@ A „Hibák, kudarc” az obgy öt területe közül a negyedik, helyileg fejles
 
 Egyetlen átlagba két különböző dolog kerül: az, hogy mennyi idő után állsz fel, és az, hogy minek látod a botlást. Jó számot kaphat, aki valóban rugalmas, de az is, aki ritkán vág bele bizonytalanba, és ezért alig fut bele hibába. A kérdőív nem validált, nincs normaadat és a magyar változat validációját nem találtam; négy tételnél egy válasz 0,25 ponttal mozdít az átlagon, ezért ne olvass jelentést a kis különbségekbe.
 
-Kívül esik rajta a perfekcionizmus, a hangulat, a szégyenre való hajlam és a tényleges teljesítmény. Az sem derül ki, hogy a szóban forgó hiba valódi volt-e, és mekkora. A 2,8 és 3,8 körüli sávhatárok helyi megállapodások, nem publikált klinikai értékek.
+Ez nem perfekcionizmus-teszt, nem hangulatmérő, és nem ad képet a valódi teljesítményedről. Arra sem alkalmas, hogy eldöntse: tényleg hibáztál-e, és ha igen, mennyire súlyosan. A 2,8 és 3,8 körüli sávhatárok helyi megállapodások, nem publikált klinikai értékek.
 
 ## Hogyan működik {d}
 
@@ -93,7 +93,7 @@ Tipikus helyzetek: nyilvános szereplés után, visszajelzés kritikus hangon, p
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A sávok az oldal belső megegyezései (vágás 2,8 és 3,8 körül), mások eredményével való összevetésre nem valók.
+A határok (kb. 2,8 és 3,8) csak az oldalon belüli tájékozódást szolgálják.
 
 **Alacsony (2,8 alatt).** A hibák ma sokáig elkísérnek, és az értékedet is érinthetik. Ez nem gyengeség; lehetséges, hogy a hiba körüli szigor régi szokás, amely lassan módosítható.
 
@@ -154,7 +154,7 @@ A felesége megkérdezi:
 
 Krisztián hívást kezdeményez, és egy volt üzlettársával leül beszélni.
 
-Ami feltűnő: A kapcsolatfelvétel volt az első lépés a kudarc feldolgozása felé.
+Ami feltűnő: az első lépés a feldolgozás felé egy telefonhívás volt, nem egy gondolat.
 
 [kérdés] Kinek a segítségét kerülöd éppen azért, mert nem akarsz „hibázni” előtte?
 
@@ -171,7 +171,7 @@ Mondatok, amelyeket szabadon átírhatsz.
 
 ## Gyakorlatok
 
-Négy gyakorlatot találsz alább. Ha ezek közben elviselhetetlen szégyen, kétségbeesés vagy önbántó gondolat támadna, tedd félre őket, és beszélj bizalmas emberrel vagy szakemberrel.
+A következő négy gyakorlat közül bármelyiket elhagyhatod, ha nem fér hozzád. Ha közben tűrhetetlen szégyen, reménytelenség vagy önbántó gondolat törne rád, hagyd abba, és keress meg valakit, akiben bízol.
 
 ### 1. Három sor
 
@@ -197,10 +197,10 @@ Vállalj egy kisebb, tét nélküli kísérletet, amelynek kudarcra is van helye
 
 ## Mikor érdemes segítséget kérni?
 
-Ha egy kudarc gondolatai hetek óta nem eresztenek, ha ettől megromlik az éjszakai alvásod vagy elmegy a kedved az evéstől, vagy emiatt kerülöd a munkahelyet és a barátokat, érdemes háziorvoshoz vagy pszichológushoz fordulnod. Ha eljutsz addig, hogy nem látod értelmét az életnek, ne maradj egyedül: a 116-123 hívható, közvetlen veszélyben pedig a 112.
+Ha egy kudarc képei hetek óta nem hagynak aludni vagy enni, vagy ha a szégyen miatt már a munkahelyedtől és a barátaidtól is távol tartod magad, beszélj a háziorvosoddal vagy egy pszichológussal. Ha eljutsz addig, hogy nem látod értelmét az életnek, ne maradj egyedül: a 116-123 hívható, közvetlen veszélyben pedig a 112.
 
 ## Szakirodalom és korlátok {d}
 
 [kutatás] A fejezet forrásai: Burnette és munkatársai (2023) a növekedési szemlélet beavatkozásairól, Breines és Chen (2012) az önegyüttérzés és az önfejlesztési motiváció kapcsolatáról (négy kísérletben a kudarc után az önegyüttérzéses csoport több időt töltött tanulással), Flynn és Yoon (2025) az esemény utáni feldolgozásról, Limburg és munkatársai (2017) a perfekcionizmusról. Mind csoportszintű adat, nem az egyéni utakról szól.
 
-Bizonytalanság: a négy kérdéses helyi eszközt nem validálták, magyar adatot nem találtam, és a fejezetet szakember nem nézte át. A szám nem diagnózis.
+Bizonytalanságok: négy kérdésből álló helyi eszközről beszélünk, amelyhez validálást nem találtam, és amelyet szakember nem ellenőrzött. A szám nem diagnózis.
