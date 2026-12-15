@@ -21,7 +21,7 @@ Ez a dokumentum javaslat; ami emberi lépést igényel, külön jelölöm (👤)
 2. **Programok**: 7/14/30 napos mini-kúrák egy skála köré (például „Elhagyatottság: 14 nap”), napi egy gyakorlat, napló-kérdéssel.
 3. **Napi 10 másodperces check-in** (hangulat, alvás, energia), és ennek vetítése az idősorokra.
 4. **Eredmény → ajánlás**: a legerősebb jelzéshez egy gyakorlat, egy fejezet, egy napló-kérdés.
-5. **Olvasó**: fülek, haladásjelző, felolvasás (böngésző beépített hangja, helyben), nyomtatás.
+5. **Olvasó**: fülek, haladásjelző, nyomtatás.
 6. **Kereső és szószedet** mindenhol.
 7. **Éves visszatekintés**: egy oldalas, nyomtatható „évkönyv” a saját adataidból.
 
@@ -56,7 +56,7 @@ Ez a dokumentum javaslat; ami emberi lépést igényel, külön jelölöm (👤)
 | 10.17 | Minőségkapu: közös szöveg 10% alatt, validációs fejlécek, `stamp-sw`, forrás-dátum, Velten-javítás |
 | 10.18 | Olvasó: fülek, haladásjelző, gyakorlatkártyák, rétegcímkék, szószedet, kereső, útvonalak |
 | 10.19 | Eredmény és idősor: összkép, két mérés összevetése, gyakorlatajánló, profilkártya, check-in, emlékeztetők |
-| 10.20 | Terapeutamód, PDF, próbavisszaállítás, páros mód alapjai |
+| 10.20 | Terapeutamód, PDF, próbavisszaállítás |
 | 10.21 | Technika: lusta betöltés, `app.mjs` bontás, axe/Lighthouse, éles ellenőrzés |
 | 10.22+ | Programok (7/14/30 nap), megmagyarázó szabályok, térkép, évkönyv |
 | folyamatos | 👤 szakmai átnézés, A-szintű mélyítés, magyar validációs keresés |
@@ -66,3 +66,10 @@ Ez a dokumentum javaslat; ami emberi lépést igényel, külön jelölöm (👤)
 2. Valódi mobil- és képernyőolvasós kipróbálás.
 3. A 116-123 és 112 számok hivatalos forrásból való ellenőrzése: a két hivatalos oldal ebből a környezetből nem érhető el (a proxy 502-t és időtúllépést adott), ezért ezt te vagy egy hozzáférő környezet tudja megtenni.
 4. Jogi és adatvédelmi vélemény, ha a használat kiterjed.
+
+
+## Döntések (felhasználói válasz)
+
+- Egyszemélyes platform marad: a páros mód elvetve.
+- Felolvasó mód: nem kell.
+- A 116-123 és 112 számokat a tulajdonos ellenőrzi hivatalos oldalon; amíg ezt nem jelzi, a kiadási jelentésekben „nem ellenőrzött”.

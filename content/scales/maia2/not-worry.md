@@ -22,9 +22,9 @@ updated: 2026-12-15
 
 Az öt tétel a testi jelekre adott érzelmi választ fogja meg: felzaklatódás fájdalomnál, azonnali aggodalom a „baj van” gondolatától, nehéz elengedni a kellemetlen érzetet, ugyanakkor a nyugodt észlelés képessége is. A skála a jelekhez való viszonyt méri, nem a jelek számát vagy erősségét.
 
-[kutatás] Ez a skála a kérdőív második változatában három új tétellel egészült ki (Mehling és mtsai, 2018); a magyar fordítás validációját nem találtam. Clemente és munkatársai 71 vizsgálatot egyesítő metaanalízisében a szorongás együtt járt a testi jelek negatív értékelésével, gyakoribb észlelésével és fokozott érzékenységével, de nem járt együtt azzal, hogy valaki az érzelmeit a testi jelekből olvassa ki (Clemente és mtsai, 2024).
+[kutatás] A kérdőív második változata három új tétellel bővítette ezt a skálát (Mehling és mtsai, 2018); a magyar fordítás validálását nem találtam. Clemente és munkatársai 71 vizsgálatot egyesítő metaanalízisében a szorongás együtt járt a testi jelek negatív értékelésével, gyakoribb észlelésével és fokozott érzékenységével, de nem járt együtt azzal, hogy valaki az érzelmeit a testi jelekből olvassa ki (Clemente és mtsai, 2024).
 
-A magas érték nem azt jelenti, hogy „nem kell figyelni a testre”: azt jelzi, hogy a figyelem mellé kevés aggodalom társul. Az alacsony érték nem szorongásos zavar és nem hipochondria. Ha egy tünet ténylegesen fennáll, az aggodalom jogos lehet, és orvosi értékelést kíván.
+Magas értéknél nem arról van szó, hogy ne figyelnél a testedre; inkább arról, hogy a figyelmed mellett alig jár aggodalom. Alacsony érték sem szorongásos zavart, sem betegségfélelmet nem jelent. Ha valódi tünet van, jogos lehet az aggódás, és orvosnak kell megnéznie.
 
 ## Hogyan működik {d}
 
@@ -74,7 +74,7 @@ Az aggódás mögött általában a biztonság és a bizonyosság iránti vágy 
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az átfordítás után a magas szám kevesebb aggódást mutat. A három sáv ennek az oldalnak a saját felosztása, klinikai értékként nem hivatkozható.
+A három tétel megfordítása után a magasabb szám kisebb aggodalmat jelöl. A sávhatárokat ehhez a felülethez húztuk, klinikai értékként nem idézhetők.
 
 **Alacsony (2,0 alatt).** A testi jelek gyakran felzaklatnak, nehezen engeded el őket. **Közepes (2,0–3,5).** Egyes jeleknél nyugodt vagy, másoknál nem; érdemes megfigyelni, melyek a kivételek. **Magas (3,5 fölött).** Többnyire nyugodtan viseled a kellemetlen érzeteket. Ha emellett orvosi tünetet kerülsz, az aggodalom hiánya nem feltétlenül nyugalom.
 
@@ -116,7 +116,7 @@ Nóra fejfájás esetén azonnal az agydaganatra gondol, és órákig keres rá 
 
 [magyarázat] Nóránál a keresgélés és a megnyugtatás-keresés fenntartja a kört. Egy rövid, szabályozott időkeret (például tíz perc) és a háziorvos tájékoztatása segíthet.
 
-**A három eset közös pontja.** Lilla megnyugtat, Béla kerül, Nóra keres; az aggodalom három külön szokáson keresztül működik, és mást igényel mindhárom.
+**Együtt nézve.** Lilla megnyugtatja magát, Béla elkerüli a gondolatot, Nóra utánanéz: ugyanaz az aggodalom három szokásban él, és mindegyikhez más kell.
 
 ## Kommunikációs példák
 
@@ -135,7 +135,7 @@ Négy próbálkozás, nem kezelés. Ha közben a félelem nő, állj meg, és ka
 
 ### 2. Aggodalom-ablak
 
-*Cél:* az aggódás keretbe zárása. *Idő:* egy hét, napi tíz perc. Egy előre kitűzött órában engeded meg magadnak a testi gondok végiggondolását, máskor a kérdést későbbre halasztod. *Vigyázz:* éles tünetnél nem várunk, orvosi segítség kell.
+*Mire jó:* az aggódás időbe zárására. *Mennyi:* egy hét, naponta tíz perc. Egy előre kitűzött órában engeded meg magadnak a testi gondok végiggondolását, máskor a kérdést későbbre halasztod. *Vigyázz:* éles tünetnél nem várunk, orvosi segítség kell.
 
 ### 3. Hosszú kilégzés
 
@@ -143,14 +143,14 @@ Négy próbálkozás, nem kezelés. Ha közben a félelem nő, állj meg, és ka
 
 ### 4. Három magyarázat
 
-*Cél:* a legrosszabb forgatókönyv kiegyensúlyozása. *Idő:* egy hét. Írj le három lehetséges okot: ártalmatlan, közepes, aggasztó. *Vigyázz:* a lista nem helyettesíti az orvost.
+*Mire jó:* a legrosszabb forgatókönyv ellensúlyozására. *Mennyi:* egy hét. Írj le három lehetséges okot: ártalmatlan, közepes, aggasztó. *Vigyázz:* a lista nem helyettesíti az orvost.
 
 ## Mikor érdemes segítséget kérni?
 
-Új, tartósan fennálló vagy erősödő testi tünet esetén fordulj háziorvoshoz. Ha az aggodalom hetek óta uralja a napjaidat, az alvásodat vagy a kapcsolataidat, vagy a testi jelek miatt kerülöd az életet, pszichológus segíthet. Ha már nem bírod tovább, vagy bántanád magad, hívd a 116-123-at (Lelki Elsősegély); azonnali életveszélyben a 112 hívható.
+Ha új, hosszan tartó vagy erősödő testi tünetet észlelsz, a háziorvosod az első címed. Ha hetek óta az aggodalom irányítja a napjaidat, rontja az alvásodat vagy a kapcsolataidat, esetleg a testi jelek miatt már kerülsz dolgokat, pszichológushoz is fordulhatsz. Ha elfogyott az erőd, vagy önsértés jár a fejedben, a 116-123 (Lelki Elsősegély Telefonszolgálat) hívható; életveszélynél a 112.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A skálát a Mehling-féle MAIA-2 cikk (2018) és a korábbi változat (2012) alapján értelmeztük. A szorongás és az önbeszámolós interocepció együttjárását Clemente és mtsai (2024) metaanalízise, a fájdalomintenzitás és az alskálák kapcsolatát Colgan és mtsai (2022) vizsgálata mutatja; a keretet Khalsa és mtsai (2018) adják.
+[kutatás] Az értelmezés alapja Mehling és munkatársai MAIA-2 cikke (2018) és az első változat (2012). Clemente és mtsai (2024) metaanalízise a szorongás és az önbeszámolós interocepció együttjárását, Colgan és mtsai (2022) vizsgálata a fájdalomintenzitás és az alskálák kapcsolatát mutatja; a tágabb keretet Khalsa és mtsai (2018) adják.
 
-Mindkét vizsgálat korrelációs, és egyik sem állítja, hogy nálad mi okoz mit. A fordítás helyi, ellenőrzetlen; az öt tétel átlaga nem diagnózis, a testi aggodalmat pedig orvosi vizsgálat tudja valóban tisztázni.
+Korrelációs eredmények ezek, nem mondják meg, nálad mi mit okoz. Helyi, ellenőrizetlen fordításról van szó, az öt tétel átlaga nem diagnózis, a testi aggodalmat pedig csak orvosi vizsgálat tisztázhatja.

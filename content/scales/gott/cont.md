@@ -30,17 +30,17 @@ A felület három kérdéssel nem tudja megmondani, mi a tréfás évődés és 
 
 [modell] A Gottman-modell szerint a megvetés a kapcsolati bizalom lassú mérgezése: a másikat lent, értéktelennek tünteti fel, és ez a minősítés egyszerre bántó és megalázó. Aki megvetést kap, nem a hibájáról hall, hanem arról, hogy kisebbrendű, és az ilyen sebre nehéz javítással válaszolni.
 
-[kutatás] Hashemi és munkatársai 780 iráni pár kérdőíves adatát elemezték hálózatelemzéssel, és azt találták, hogy a megvetés mutatta a legnagyobb erősséget és közvetítő szerepet a négy lovas között, mindkét nemnél. Sommer és munkatársai nagy, sokszínű páros mintán vizsgálták a laborban megfigyelt megvetést és a bántalmazásra vonatkozó beszámolókat: a megvetés az illető saját és a másik fél fizikai bántalmazásával is összefüggött, a düh viszont csak a sajátjával.
+[kutatás] Egy 780 iráni párt felmérő kérdőíves vizsgálatban (Hashemi és mtsai) hálózatelemzéssel kiderült, hogy a megvetés mutatta a legnagyobb erősséget és közvetítő szerepet a négy lovas között, mindkét nemnél. Sommer és munkatársai nagy, sokszínű páros mintán vizsgálták a laborban megfigyelt megvetést és a bántalmazásra vonatkozó beszámolókat: a megvetés az illető saját és a másik fél fizikai bántalmazásával is összefüggött, a düh viszont csak a sajátjával.
 
-[magyarázat] Mindkettő összefüggés, nem bizonyított ok, és egyénre nem jósol. A bántalmazási adat azt sem mondja ki, hogy a megvetés erőszakot teremt; annyit jelez, hogy sok lenézés mellett a biztonságra külön figyelni kell.
+[magyarázat] Egyik eredmény sem ok-okozatot igazol, és egyénre nem jósol. A bántalmazási adat azt sem mondja ki, hogy a megvetés erőszakot teremt; annyit jelez, hogy sok lenézés mellett a biztonságra külön figyelni kell.
 
 ## Honnan alakulhat ki {d}
 
-Hogy honnan a lenéző hang, azt a válaszaid nem árulják el. Négy lehetséges irányt írok le, ezek keveredhetnek is.
+A lenéző hang eredetéről a tételek nem mondanak semmit, négy elképzelhető forrást sorolok, akár együtt is hathatnak.
 
 [modell] Az első a felhalmozott sérelem: sok el nem mondott csalódás végül gúnnyá keményedik. A második a megszokott hang: ha a családodban a gúny vagy a lekezelés a vitatkozás módja volt, természetesnek hat. A harmadik a védelem: aki nagyon sebezhetőnek érzi magát, a felsőbbrendűség érzésével próbálja megóvni az önbecsülését (erről az smi.grandiose és smi.punitive szólhat). A negyedik a kapcsolati távolság: a megbecsülés és csodálat (gott.fond) fogyásával a másik hibái lesznek feltűnőek.
 
-[kutatás] Gottman és Levenson (1992) 73 pár követéséből azt közölték, hogy a nehezen szabályozó párokban gyakoribb volt a negatív érzelemkifejezés és a védekezés, ritkább a pozitív; a megvetés önálló hatása az absztraktból nem derül ki.
+[kutatás] 73 pár követése alapján (Gottman–Levenson, 1992) azt közölték, hogy a nehezen szabályozó párokban gyakoribb volt a negatív érzelemkifejezés és a védekezés, ritkább a pozitív; a megvetés külön súlyát az absztrakt nem részletezi.
 
 [magyarázat] Mindez találgatás: a tételek alapján nem dönthető el, nálad melyik működik.
 
@@ -139,7 +139,7 @@ Viktor otthon rendszeresen megalázó megjegyzéseket tesz a párjára, és ha a
 > „Ne merj még egyszer ilyet mondani.”
 > „Félek tőled.”
 
-Ha a kapcsolatban fenyegetés, megalázás vagy erőszak van, nem gyakorlat kell, hanem külső segítség és biztonság.
+Fenyegetés, megalázás vagy erőszak mellett nem házi gyakorlatra van szükség, hanem külső segítségre és biztonságra.
 
 [kérdés] Kihez fordulnál, ha félelem lenne a hétköznapjaid része?
 
@@ -187,7 +187,7 @@ Amikor szemet forgatnál, mondd ki, mit érzel: fáradt, bosszús, tehetetlen va
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a kapcsolatban megalázás, fenyegetés, kontroll vagy bántalmazás zajlik, az nem stílusprobléma, hanem biztonsági kérdés, és nem a te hibád. Szólj egy megbízható embernek, keress szakembert; a 116-123 a Lelki Elsősegély Telefonszolgálat, közvetlen veszélyben pedig a 112. Ha te vagy az, aki bánt vagy fenyeget, akkor is szakmai segítség kell, otthoni gyakorlás nem elég.
+Megalázás, fenyegetés, kontroll vagy bántalmazás esetén nem a hangnem a kérdés, hanem a testi-lelki biztonságod, és ez nem rajtad múlik. Beszélj egy megbízható emberrel, és fordulj szakemberhez. Hívhatod a 116-123-at (Lelki Elsősegély Telefonszolgálat); ha azonnali a veszély, a 112-t. Ha te vagy az, aki bánt vagy fenyeget, akkor is szakmai segítség kell, otthoni gyakorlás nem elég.
 
 ## Szakirodalom és korlátok {d}
 
