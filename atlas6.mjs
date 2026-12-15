@@ -1,3 +1,4 @@
+import {resultBoard} from './src/ui/result-board.mjs'
 // The ring represents coverage only. No cross-test aggregate score.
 export function responseStyle6(test,answers){
  const options=test.options(test.items[0]),n=options.length
@@ -51,29 +52,8 @@ export function portrait6(groups,latest,C,index,hits){
  <div class="tabs50"><a href="#summary6">Személyes összegzés</a><a href="#plan6/${i}">Fejlődési útvonal</a><a href="#journal6">Közös idővonal</a><a href="#demo6">Mintaprofil</a></div>`
 }
 export function scaleMap6(r,old){
- const entries=Object.entries(r.d)
- if(!entries.length)return ''
- const bars=entries.map(([key,[label,v,min,max]])=>{
-  const prior=old?.d[key],same=prior&&prior[0]===label&&prior[2]===min&&prior[3]===max
-  const pos=x=>Math.max(0,Math.min(100,(x-min)/(max-min)*100))
-  return `<button class="metric6" data-open6="${safe6(key)}"><span>${safe6(label)}</span><b>${num6(v)}</b><span class="rail6"><i style="width:${pos(v)}%"></i>${same?'<em style="left:'+pos(prior[1])+'%"></em>':''}</span><small>${num6(min)} – ${num6(max)}${same?' · korábban '+num6(prior[1]):''}</small></button>`
- }).join('')
- let figure=''
- if(entries.length>=3&&entries.length<=8){
-  const xy=(i,r)=>polar6(i*2*Math.PI/entries.length,r)
-  const polygon=radius=>entries.map((_,i)=>xy(i,radius)).join(' ')
-  const values=d=>entries.map(([key,[,v,min,max]],i)=>xy(i,110*((d?.[key]?.[1]??v)-min)/(max-min))).join(' ')
-  const match=entries.every(([key,x])=>[0,2,3].every(j=>old?.d[key]?.[j]===x[j]))
-  figure='<svg class="quadrant6" viewBox="35 35 290 290" aria-label="Skálaprofil, a tengelyek a lenti sorok sorrendjében" role="img">'+[27.5,55,82.5,110].map(r=>'<polygon points="'+polygon(r)+'" fill="none" stroke="currentColor" opacity=".23"/>').join('')+
-   entries.map(([key,[title]],i)=>{const [x,y]=xy(i,128).split(' ');return '<path d="M180 180 L'+xy(i,110)+'" stroke="currentColor" opacity=".25"/><text x="'+x+'" y="'+(+y+4)+'" text-anchor="middle" fill="currentColor">'+(i+1)+'<title>'+safe6(title)+'</title></text>'}).join('')+
-   (match?'<polygon points="'+values(old.d)+'" stroke="currentColor" stroke-dasharray="4 4" fill="none"/>':'')+'<polygon points="'+values(r.d)+'" stroke="#209782" fill="#36c8a448" stroke-width="2.5"/></svg>'
- }
- if(r.id==='kotodes'&&r.d.anx&&r.d.avo){
-  const point=x=>'<circle cx="'+(20+2*x.d.avo[1])+'" cy="'+(220-2*x.d.anx[1])+'" r="7" stroke="currentColor" fill="'+(x===r?'#20b39b':'none')+'"/>'
-  figure='<svg class="quadrant6" viewBox="0 0 260 250" role="img" aria-label="Kötődési térkép, a két tengely határa 40 pont"><path d="M20 20H220V220H20Z" fill="#58b79a21" stroke="currentColor"/><path d="M100 20V220M20 140H220" stroke="currentColor" stroke-dasharray="4 4"/><g fill="currentColor" font-size="10"><text x="20" y="13">Szorongás ↑</text><text x="145" y="239">Elkerülés →</text><text x="26" y="38">Szorongó</text><text x="105" y="38">Szorongó–elkerülő</text><text x="26" y="210">Biztonságos</text><text x="108" y="210">Elkerülő</text></g>'+(old?.d.avo&&old.d.anx?point(old):'')+point(r)+'</svg>'
- }
- const heat=r.id==='ysq'?'<div class="heat6">'+entries.map(([key,[label,v,min,max]],i)=>'<button data-open6="'+safe6(key)+'" title="'+safe6(label)+'" aria-label="'+safe6(label)+' · '+num6(v)+'" style="--level6:'+Math.round(10+75*(v-min)/(max-min))+'%">'+(i+1)+'<br><b>'+num6(v)+'</b></button>').join('')+'</div><p>A számozás a lenti sorokat követi. A telítettebb szín magasabb skálaátlagot jelez.</p>':''
- return '<section class="map6"><h3>Skálatérkép</h3><p>A sáv az adott skálán belüli helyet mutatja. '+(old?'A vékony jelölés a korábbi érték. ':'')+'Válassz egy sort a magyarázathoz.</p>'+figure+heat+'<div class="bars6">'+bars+'</div></section>'
+ if(!Object.keys(r.d).length)return ''
+ return '<section class="map6 map10"><h3>Skálatérkép</h3><p>Az ábra az adott skálán belüli helyet mutatja. '+(old?'A korábbi mérés jelölése azonos skálán jelenik meg. ':'')+'Válassz egy sort a magyarázathoz.</p>'+resultBoard(r,old)+'</section>'
 }
 export function bindMap6(main){
  main.querySelectorAll('[data-open6]').forEach(button=>button.onclick=()=>{
@@ -103,3 +83,4 @@ export const clusters=[
  ['Életminőség','Mi ad most örömet a hétköznapokban?',['pulse','swls','lotr','gq6'],'Melyik apró eseményre emlékszel szívesen ebből a hónapból? Mit ismételnél meg belőle?'],
  ['Szokások','Mi alakítja a mindennapi szokásaimat?',['sas','audit','bscs'],'Mikor választottál tudatosan mást a megszokott reakciód helyett? Mi könnyítette meg a döntést?']
 ]
+

@@ -1,0 +1,198 @@
+---
+id: saps.D
+title: Diszkrepancia, a „soha nem elég” érzése (SAPS)
+instrument: saps
+tier: B
+status: mintafejezet
+review: nincs
+sources: [rice2014, rice2024, callaghan2024, limburg2017, hill2016, nakano2009, stoeber2006]
+related: [saps.S, bpns.CF, bpns.CS, scs.SJ, scs.total, smi.punitive, smi.demanding, ysq.us, ysq.fa]
+updated: 2026-12-15
+---
+
+## Röviden {r}
+
+[példa] Sikerült az előadásod, a hallgatóság tapsol, valaki odajön és megköszöni. Te a hazaúton már csak azt hallod magadban, hogy a harmadik dián hadartál, és a zárás is lehetett volna erősebb. A dicséret valahogy nem ér el, a hibák viszont ragyognak.
+
+[modell] A diszkrepancia a perfekcionizmus azon oldala, amely nem a mérce magasságát, hanem a távolságot méri a mérce és az elért között. A rövid Almost Perfect Scale négy állítása azt kérdezi, mennyire érzed úgy, hogy a legjobb teljesítményed sem elég, mennyire vagy elégedetlen vagy csalódott. A kutatásokban ez a „perfekcionista aggodalom” oldala, és ez áll szorosabb kapcsolatban a lelki megterheléssel.
+
+A magas szám nem gyenge teljesítményre utal, sokszor éppen a jól teljesítők mondják magukra. A skála az érzésed hangját rögzíti, nem a tényeket.
+
+[kérdés] Mit szoktál mondani magadnak egy jó teljesítmény után, mielőtt a hibákra terelődik a figyelmed?
+
+## Mit mér a skála, és mit nem {d}
+
+A Diszkrepancia alskála négy állításból áll: a legjobb teljesítmény sem elég; szinte soha nem vagy elégedett; gyakran frusztrál, hogy nem éred el a céljaidat; egy feladat után sokszor csalódott vagy, mert tudod, hogy jobban is meg tudtad volna csinálni. Mindegyiket hétfokú skálán értékeled, az eredmény az összeg, 4 és 28 között. Fordított tétel nincs, és a magasabb érték itt a terhesebb irány.
+
+Az APS-R (Slaney és mtsai) tételeiből Rice, Richardson és Tueller (2014) választotta ki azt a nyolcat, amely két mintán, 749 és 335 résztvevőn is állta a próbát. Később Rice és munkatársai (2024) egy ötös változatot javasoltak, ahol a diszkrepanciát három tétel képviseli; ezek a tételek egymással felcserélhetőnek bizonyultak amerikai és új-zélandi mintán. A te felületeden a saját fordítás szerepel, és a magyar validációját nem találtam.
+
+A szám nem dönti el, hogy ésszerű-e a mércéd, vagy hogy valóban elmarad-e a teljesítményed, és hangulati vagy szorongásos nehézségről sem szól. Eszköz a szembenézéshez, nem kórjelző.
+
+A profilokban a 16 pontos vonal csak a felület saját eligazodási pontja, nem szerepel kutatásban küszöbként.
+
+## Hogyan működik {d}
+
+A diszkrepancia egy összehasonlítás eredménye: az elvárásod és a megvalósult közti különbség. Ha a mérce magas és a haladás nem ér fel hozzá, a frusztráció természetes. A probléma ott kezdődik, ha a mérce olyan szinten van, ahol a haladás sem „számít”, vagy ha az összehasonlítás kizárólag a hiányokra figyel.
+
+[kutatás] Callaghan és munkatársai (2024) 416 vizsgálatot összegző metaanalízisében, 113 118 felnőtt adatával, a perfekcionista aggodalom közepes erősségű összefüggést mutatott a szorongással, az OCD-vel és a depressziós tünetekkel (pooled r = 0,38–0,43), a törekvés pedig kisebbet (r = 0,10–0,21). Limburg és munkatársai (2017) 284 vizsgálatot elemezve a perfekcionizmust transzdiagnosztikus tényezőnek nevezték, mert mindkét dimenzió összefügg többféle pszichopatológiával.
+
+[magyarázat] Átlagos, többnyire egy mérési időpontra szóló kapcsolatokról van szó. Az irányt nem mutatják: lehet, hogy a diszkrepancia emeli a lehangoltságot, lehet, hogy fordítva, és a te helyzetedről sem szólnak.
+
+A kiégés kutatásában is hasonló mintázat látszik: Hill és Curran (2016) 43 vizsgálatot összegezve azt találta, hogy az aggodalom oldal közepes-nagy, a törekvés viszont kicsi negatív vagy nem szignifikáns kapcsolatban állt a kiégéssel.
+
+## Honnan alakulhat ki {d}
+
+Hogy honnan ered benned a „soha nem elég” érzés, azt a négy állítás nem fedi fel. A felsorolt útvonalak keveredhetnek, de lehet, hogy egyik sem a tiéd.
+
+[modell] Az egyik útvonal a feltételes elfogadás: ha a figyelem és a szeretet a teljesítményhez kötődött, a „még jobb” a biztonság ígéretévé válhatott.
+
+[modell] A másik az összehasonlítás: tanulási vagy munkakörnyezet, ahol a rangsor és az átlag folyamatosan látható volt.
+
+[magyarázat] A harmadik az érzelmi temperamentum: aki érzékenyebb a hibákra és nehezebben szabadul a rágódástól, ugyanabban a helyzetben nagyobb távolságot érez.
+
+[magyarázat] A negyedik a mostani környezet: kiégést okozó munkahely, versengő közösség, közösségi média, amely mindig mutat valakit, aki „tovább jutott”.
+
+## Kielégítetlen szükségletek és belső konfliktus
+
+A diszkrepancia mögött gyakran az elfogadás és a nyugalom szükséglete húzódik: mikor lehetek végre elég? A belső konfliktus: az egyik fél azt mondja, hogy a nyugtalanság motivál, a másik, hogy kimerít. Sokan félnek, hogy ha elégedettek lennének, elveszítenék a lendületüket.
+
+## Tipikus automatikus gondolatok
+
+- „Ez jó volt, de nem elég jó.”
+- „Ha csak egy kicsit jobban csinálom, akkor majd elégedett leszek.”
+- „Mások szerint remek, de ők nem látják a hibákat.”
+- „Nem is fáradtam eleget.”
+- „Ha elismerem, hogy jó volt, elbízom magam.”
+
+A „majd elégedett leszek” gondolat jellegzetesen csúszó: a cél elérésekor a mérce odébb költözik.
+
+## Aktiváló helyzetek és fenntartó körök {d}
+
+[modell] Kiváltók: elkészült munka átnézése, visszajelzés, összehasonlítás, értékelés, mérföldkő elérése. A fenntartó kör: magas mérce, hiányok észrevétele, csalódás, még nagyobb erőfeszítés vagy halogatás, majd újra a hiányok észrevétele. Az örömöt és a megkönnyebbülést a kör kihagyja.
+
+A kör csak a szigor oldalán nem működik: a halogatás is fenntartja, mert ha nem vagyok kész, akkor nem is kell megítélni. A rágódás, a titkolózás és a tökéletességre törekvő túltervezés is része lehet.
+
+## Életterületek
+
+**Munka és tanulás.** Teljesítményszorongás, halogatás, kiégés veszélye.
+
+**Párkapcsolat és család.** Az „elég jó partner/szülő vagyok-e” kérdés visszatérő lehet; a kritika magad felé vagy mások felé fordulhat.
+
+**Barátság és szabadidő.** Egy hobbi is munkává válhat, ha közben a hiányokat számolod, nem az élményt.
+
+**Egészség és test.** Az étkezés, a külső vagy a mozgás körüli „soha nem elég” állandó elégedetlenséghez vezethet.
+
+## Erősségek és vakfoltok
+
+*Erősségek.* A diszkrepancia mögött a minőség iránti érzékenység állhat, és az, hogy fontos neked a munkád. *Vakfoltok.* A megkönnyebbülés és az öröm kimarad; a hibák rágódást, a siker haszontalan hangulatot hozhat; az energia a kritikára megy el, nem a következő lépésre.
+
+## Megkülönböztetés
+
+**Diszkrepancia és a kompetencia-frusztráció (bpns.CF).** A diszkrepancia az elvárás és az eredmény közti hiányról szól, a kompetencia-frusztráció arról, hogy egyáltalán képesnek érzed-e magad. A kettő gyakran társul, de nem azonos.
+
+**Diszkrepancia és önítélkezés.** Az önítélkezés (scs.SJ) a hangnem: szigorúan beszélsz magadhoz. A diszkrepancia az elégedetlenség mértéke.
+
+**Diszkrepancia és depresszió.** A hasonló gondolatok mellett itt nincs diagnózis, és a hangulatzavar önmagában külön kivizsgálást kíván.
+
+## Alacsony, közepes és magas pontszám {d}
+
+A határok helyi megegyezések, a pontszám összeg (4–28).
+
+**Alacsony (12 alatt).** Ritkán érzed, hogy nem vagy elég jó a teljesítményed. Nakano (2009) vizsgálatában a magas mérce és alacsony diszkrepancia a kedvezőbb önhatékonysággal és kisebb depresszióval járt együtt. Ritkábban az alacsony érték a hibák elkerülésére vagy tagadására is utalhat.
+
+**Közepes (12–15).** Néha érzed a „nem elég” nyomását, de ez nem tartós.
+
+**Magas (16 fölött).** A csalódás és a „nem elég” érzése gyakori. Ez önmagában nem jelent betegséget, de a kutatások szerint ez az oldal áll közelebb a lelki megterheléshez. Ha tartósan elnyom, beszélj valakivel.
+
+## Esetek
+
+A három szereplő, Dorka, Sándor és Margit, a képzelet szülötte; csupán lehetséges megjelenéseket illusztrálnak.
+
+### Dorka, 25 éves, doktori hallgató
+
+Dorka cikkét elfogadták, de ő csak a hibákat látja benne. Késleltet minden beadást, mert „még nem tökéletes”.
+
+> „Elfogadták. Mit érzel?”
+> „Hogy a harmadik fejezet gyenge.”
+> „De elfogadták.”
+> „Mert nem vették észre.”
+
+[példa] Dorkánál a halogatás és a hiányokra figyelés tartja fenn a kört.
+
+Mit érdemes megfigyelni? Az öröm helyén a hiba áll.
+
+[kérdés] Mi történne, ha egy percig egyszerűen örülnél a jó hírnek?
+
+### Sándor, 38 éves, szoftverfejlesztő
+
+Sándor kódját a csapat dicséri, de ő minden áttekintés után napokig javítgat. Alig alszik, és ingerült a családjával.
+
+> „Nem akarsz egy kicsit pihenni?”
+> „Majd ha elkészül.”
+> „Mikor készül el?”
+> „Nem tudom. Soha.”
+
+[példa] A nyugalom mindig a következő mérföldkő után van.
+
+Mit érdemes megfigyelni? A „majd” kitolódik.
+
+[kérdés] Mikorra ígérsz magadnak nyugalmat, és mi az a pont, ahol azt mondhatnád: kész?
+
+### Margit, 59 éves, óvónő
+
+Margit egész pályáján tökéletes foglalkozásokat tartott. Most a nyugdíj előtt hirtelen bizonytalan, hogy jól csinálta-e.
+
+> „A szülők mindig hálásak voltak.”
+> „Igen, de sokszor láttam, hogy jobban is lehetett volna.”
+
+[példa] A visszatekintés hiányokat keres.
+
+Mit érdemes megfigyelni? A megelégedés lehetősége a visszatekintésben is megvan.
+
+[kérdés] Melyik munkád miatt érzel a legtöbb büszkeséget, és ezt hogyan látná más?
+
+**Mit mutat a három történet együtt?** Dorka halogat, Sándor kimerül, Margit visszatekint: a „soha nem elég” mindháromnál más formában él, és a haladást az elégedetlenség elhomályosítja.
+
+## Kommunikációs példák
+
+- „Ez jó lett, és van egy dolog, amit legközelebb másképp csinálnék.”
+- „Köszönöm az elismerést, ezt most el is tudom fogadni.”
+- „Azt hiszem, itt a határ: ennyit tudtam adni, és ez elég volt.”
+
+## Gyakorlatok
+
+Négy rövid kipróbálás következik. Ha valamelyik nyomasztóbbá teszi az elégedetlenséget, vagy önbántó gondolatot hoz, fejezd be, és fordulj valakihez.
+
+### 1. Három jó dolog
+
+*Cél:* a figyelem egyensúlya. *Idő:* két hétig, minden befejezett munka után.
+
+Elkészült munka után írj három dolgot, ami sikerült, mielőtt a hibákra térnél.
+
+### 2. Mikor van kész?
+
+*Cél:* a befejezési kritérium előre rögzítése. *Idő:* egy hét.
+
+Kezdés előtt írd le, mi a „kész” szintje.
+
+### 3. A barát mércéje
+
+*Cél:* a mérce összehasonlítása. *Idő:* két hét.
+
+Gondold el, ugyanezt a teljesítményt mások hogyan értékelnék, ha egy barátod mutatná.
+
+### 4. Az elégedettség percei
+
+*Cél:* az öröm gyakorlása. *Idő:* három hét.
+
+Tarts meg két percet egy befejezett feladat után, és csak annyit tégy, hogy észreveszed, mit értél el.
+
+## Mikor érdemes segítséget kérni?
+
+Ha az elégedetlenség hónapok óta tart, az alvásodat, étkezésedet vagy kapcsolataidat rontja, a hangulatod lehangolt, vagy önbántó gondolatok jelennek meg, érdemes szakemberhez fordulnod. Közvetlen veszélyben a 112, lelki támogatásért a 116-123.
+
+## Szakirodalom és korlátok {d}
+
+[kutatás] A diszkrepancia és a megterhelés összefüggésére elsősorban Callaghan (2024) és Limburg (2017) metaanalízise támaszkodik, a kiégésre Hill és Curran (2016), a skálaépítésre Rice (2014; 2024). Mindegyik csoportszintű, jórészt egyszeri méréseken alapul.
+
+A szűk keretekről: négy állítás, saját fordítás, magyar norma nélkül; a sávok a felület saját megegyezései, szakmai lektorálás nem történt, diagnózisról pedig szó sincs.

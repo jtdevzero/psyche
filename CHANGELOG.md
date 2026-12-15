@@ -2,6 +2,14 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.16 – Eredményvizualizáció és mind a 248 skála fejezete (2026-12-15)
+
+- **Dizájn:** új `src/ui/result-board.mjs`: YSQ 5 tartományos áttekintő, csoportosított lollipop sorok, radar (rejtett táblázattal), kötődési négyzet, legerősebb/leggyengébb jelzések, kisméretű idősor-panelek (csak azonos skálán), a részeredmény-nézet kártyarácsa; a fejezetek „kapcsolódó” hálója. Az `style.css` új 10.16 blokkjai mindkét témára AA-kontraszttal.
+- **Tartalom:** 174 új fejezet, ezzel mind a 248 skálához van fejezet (A 55, B 160, C 33), mindegyik eléri a szint-minimumot. Az újak B- és C-szintűek, 15 szakasszal, 3 fiktív esettel, 4 gyakorlattal.
+- **Források:** 340 új bejegyzés, összesen 674; a `verify-sources` 674/674-et ellenőrzött, 0 eltéréssel.
+- **Tesztek:** új `tests/result-board-test.mjs` és `tests/browser-result-test.mjs`; a „kész”-kapu tesztje valódi fejezeteken fut, mert már nincs régi szerkezetű skála; a böngészős fejezetteszt mind a 248 fejezetet bejárja.
+- **Ismert hiányok:** 63 fejezetnél a közös szöveg ≥ 10%, szakmai átnézés egyik fejezeten sincs, a „Validált skála” fejlécek felülvizsgálata hátravan.
+
 ## 10.15 – Önegyüttérzés összpontszám és húsz B-szintű fejezet (2026-12-15)
 
 - **Tartalom:** `scs.total` (A-szint), valamint B-szinten `brs.total`, `maas.total`, `mlq.P`, `mlq.S`, `grit.CI`, `grit.PE`, `cbi.P`, `pss.H`, `pss.E`, `uwes.VI`, `uwes.DE`, `uwes.AB`, `tfeq.EE`, `tfeq.UE`, `tfeq.CR`, `asrs.inatt`, `asrs.hyper`, `sisses.ses`, `sisses.sis1`; 15/15 szakasz, három fiktív eset párbeszéddel, négy gyakorlat. A sávhatárok helyi megállapodások, a magyar változatok validálása nem ellenőrzött.

@@ -1,0 +1,168 @@
+---
+id: tki.acc
+title: Alkalmazkodó mód (konfliktusmódok)
+instrument: tki
+tier: B
+status: mintafejezet
+review: nincs
+sources: [kulesa2023, delak2022, kuang2025, emran2020, brown2013]
+related: [tki.comp, tki.coll, tki.compr, tki.avoid, tki.assert, tki.coop, obgy.KI, obgy.HA, ysq.ss, smi.compliant]
+updated: 2026-12-15
+---
+
+## Röviden {r}
+
+[példa] A szomszédod harmadszor kéri, hogy a hétvégi családi ebéd helyett segíts neki a költözésben. Pontosan tudod, hogy fáradt vagy, és hogy a szüleid már hetek óta várnak rád. Mégis azt mondod: „Persze, megoldjuk.” A mondat kicsúszik, a megkönnyebbülést pedig gyorsan felváltja a kis szúrás: már megint.
+
+[modell] Thomas és Kilmann konfliktusmodelljében az alkalmazkodás a lépés hátra: a másik kedvéért félreteszed a saját igényedet, és a kapcsolat békéjét választod. Öt állítás tartozik hozzá, a pontszám az öt válasz átlaga (1–5), és egyik tétel sem fordított. Minél magasabb, annál gyakrabban engedsz.
+
+[magyarázat] Az engedés önmagában nem baj, sokszor ez a legokosabb lépés: egy apróságon nem érdemes elvérezni. A kérdés az, hogy választod-e, vagy csak megtörténik veled, és hogy marad-e hely a saját igényednek is. Ez a mérőszám a gyakoriságot adja meg, az okot nem.
+
+[kérdés] Mikor engedtél utoljára úgy, hogy közben pontosan tudtad, miért teszed?
+
+## Mit mér a skála, és mit nem {d}
+
+Az öt tétel ugyanazt a mozdulatot kérdezi különböző oldalról: átengeded-e a döntést, ha a másiknak fontosabb; a béke többet ér-e, mint az igazad; könnyen feladod-e a saját igényedet; megnyugtatod-e a másikat a saját károdra is; inkább engedsz-e, mint hogy megbántsál valakit. Mindegyikre egytől ötig felelsz, az eredmény az átlag két tizedesre kerekítve.
+
+A TKI hivatalos változata kereskedelmi, szerzői jogvédett eszköz, harminc kényszerválasztós tételpárral. Ez a skála nem az, hanem a modellre épülő, helyben írt, huszonöt tételes Likert-változat. Hogy ennek magyar nyelvű validációját nem találtam, azt kimondom: a számnak nincs normaadata, és a hivatalos pontszámmal sem vethető össze. Mivel a hivatalos forma kényszerválasztós, ott a módok összege rögzített, és ez torzítja a profilt (Brown és Maydeu-Olivares, 2013); itt Likert-skálán felelsz, így akár minden mód magas vagy alacsony lehet.
+
+Azt nem tudja megmondani, helyesen engedtél-e: ehhez a helyzetet és a tétet kellene ismerni. Az indítékot sem látja, vagyis hogy félelem, szeretet vagy megszokás vitt-e rá. Öt tételnél egy válasz egy ötödnyit mozdítja az átlagot, ezért a 3,0 és 3,2 közti különbséget ne tekintsd jelnek.
+
+## Hogyan működik {d}
+
+A modell két tengelyen helyezi el a módokat: mennyire viszed a saját ügyedet, és mennyire figyelsz a másikéra. Az alkalmazkodás a „kevés saját, sok másik” sarok. Aki ide lép, annak a pillanatnyi célja többnyire a kapcsolat védelme, nem az ügy megnyerése.
+
+Hétköznapi lefutása: feszültség támad, a figyelmed a másik arcára és hangjára ugrik, megbecsülöd, mennyire lenne dühös vagy csalódott, és az engedés a legközelebbi kiút. Rövid távon ez megnyugvást hoz. A félretett igény viszont nem szűnik meg, apró neheztelésként gyűlhet.
+
+[kutatás] Egy szlovén alapellátási vizsgálatban 173 ápoló és 125 orvos töltötte ki a hivatalos TKI-t, és a legtöbbször a kompromisszum és az elkerülés bukkant fel, utánuk az alkalmazkodás következett (Delak és Širok, 2022).
+
+[magyarázat] Ez egy konkrét munkahelyi, egészségügyi minta, a szerzők maguk is hangsúlyozzák, hogy az eredmények helyzetfüggők. Annyit mutat, hogy az engedő mód mindennapi, nem ritka, nem furcsa.
+
+[kutatás] Egy amerikai követéses felmérésben a rezidensek fele fél év alatt más módra váltott a leggyakoribb helyett, és a váltások többnyire az elkerülés és az alkalmazkodás között zajlottak, azaz a két mód között, amelyek közös vonása a kevés saját érdekérvényesítés (Kulesa és mtsai, 2023).
+
+[magyarázat] Ez összhangban van a modell logikájával, ahol a két mód közös vonása az alacsony saját érdekérvényesítés, de a minta kicsi (45 fő a második mérésnél), és a hivatalos eszközzel készült.
+
+## Honnan alakulhat ki {d}
+
+Egyetlen eredettörténet nincs, és a kérdőív nem dönti el, melyik illik hozzád. [modell] Az egyik útvonal a tanult biztonság: ahol a vita haraggal, hidegséggel vagy elhallgatással járt, ott az engedés védelmet adhatott. A másik a szerep: aki korán a „megértő”, a „könnyű gyerek” vagy a „békítő” szerepet kapta, annak az alkalmazkodás identitásszerűvé válhatott.
+
+[magyarázat] Harmadik lehetőség a helyzet maga: új munkahely, hierarchia, anyagi függés, nyelvi vagy kulturális környezet, ahol az ellentmondás ára ténylegesen magas. Ilyenkor az alkalmazkodás nem a személyiséged jele, hanem józan kockázatkezelés. Negyedik a temperamentum: az érzékenyebb ember hamarabb érzi meg mások feszültségét, és hamarabb akarja csillapítani.
+
+[kutatás] A „silencing the self” elmélet a kapcsolat megóvásáért visszatartott véleményeket és igényeket tárgyalja; Emran és mtsai (2020) áttekintése szerint a keretet többek közt depresszió és evészavar kapcsán vizsgálták.
+
+[magyarázat] Az áttekintés elméleti keretet ad, ok-okozati állítást nem tesz, és a szerzők szerint a téma kevés figyelmet kapott.
+
+[kutatás] A Kuang-féle tizenhárom tételes kínai kérdőív (2203 egyetemista) a mások kedvében járást enyhétől súlyosig terjedő négy profilba rendezte, és a magasabb szintek gyengébb jóllétet mutattak (Kuang és mtsai, 2025).
+
+[magyarázat] Ez egy másik kérdőív, más kultúra, keresztmetszeti adat: azt jelzi, hogy a kényszeres igazodás érdemes figyelemre, az alkalmazkodó mód pontszámáról viszont nem mond semmit.
+
+## Kielégítetlen szükségletek és belső konfliktus
+
+Az alkalmazkodó mód mögött gyakran a kötődés és az elfogadás szükséglete áll, és vele szemben a saját akarat, a határ és a tisztelet. A belső vita ez: „ha kiállok magamért, elveszíthetem őt” és „ha mindig engedek, eltűnök”. Mindkét mondat félelmet hordoz, és mindkettőben van igazság.
+
+## Tipikus automatikus gondolatok
+
+- „Nem akarok konfliktust, úgyis mindegy.”
+- „Ő jobban szenvedne, mint én.”
+- „Majd legközelebb én kérek valamit.”
+- „Nem érdemes ezen vitatkozni.”
+- „Ha nemet mondok, rossz embernek fog látni.”
+- „Én bírom, ő nem.”
+
+## Aktiváló helyzetek és fenntartó körök
+
+Leginkább ott lép be, ahol a másik érzelmi hangja felcsúszik, ahol hierarchia van, ahol régi szerepek élnek (szülő-gyerek, főnök-beosztott), vagy ahol a kapcsolat törékenynek tűnik. A kör ez: engedsz, a feszültség oldódik, ezt a megkönnyebbülést az agyad jutalomként tárolja, a saját igény háttérbe kerül, a neheztelés nő, és a következő helyzetben még gyorsabban engedsz. Néha a hirtelen kitörés töri meg a kört, ami a másiknak váratlan, neked pedig kínos.
+
+## Életterületek
+
+**Párkapcsolat.** A kicsi engedések összeadódnak: ki dönt a programról, a pénzről, a költözésről. **Család.** A felnőtt gyerek és a szülő között gyakori, hogy a békéért mindig az engedékenyebb enged. **Munka.** A határidő-átvállalás, a „majd én” mondat és a mások hibáinak kijavítása a láthatatlan terhek. **Barátság.** Itt az engedés néha éppen a kapcsolat szeretetét fejezi ki, máskor kopást okoz.
+
+## Erősségek és vakfoltok
+
+*Erősség:* a figyelmesség, a rugalmasság, a közösségépítés, és hogy a másik érzéseire ráhangolódsz. *Vakfolt:* ha mindig te engedsz, a másik nem ismeri meg, mit kívánsz, és a kapcsolat egyoldalúvá válik. Az engedés hasznosságát az mutatja, hogy utána elégedett vagy-e, vagy fáradt és elkeseredett.
+
+## Megkülönböztetés
+
+**Alkalmazkodás és elkerülés.** Az elkerülő kiszáll a helyzetből, az alkalmazkodó benne marad, és ő maga lép hátrébb. A [tki.avoid](tki.avoid) fejezet az előbbit írja le. **Alkalmazkodás és kompromisszum.** A kompromisszumnál mindkét fél enged, itt csak egy. **Alkalmazkodás és önzetlenség.** Az önzetlenségből fakadó adás szabad döntés, az alkalmazkodás néha kényszer. **Alkalmazkodás és behódolás.** A [ysq.ss](ysq.ss) séma tartós meggyőződés, ez a mód egy adott helyzet reakciója.
+
+## Alacsony, közepes és magas pontszám {d}
+
+A 2,5-ös és a 3,5-ös vágópont az oldal saját megegyezése, szakirodalmi küszöbre nem támaszkodik.
+
+**Alacsony (2,5 alatt).** Ritkán adod át a döntést, és nehezen mondod azt, hogy „legyen úgy, ahogy te szeretnéd”. Ez lehet határozottság, de lehet merevség is: érdemes megnézni, kérnek-e tőled többet engedést, mint amit adsz.
+
+**Közepes (2,5–3,5).** Hol engedsz, hol kitartasz, és a döntést többnyire a tét súlya adja. A hangsúly itt a rugalmasságon van.
+
+**Magas (3,5 felett).** Gyakran te vagy, aki enged. Ha ez szabad választás, erősség. Ha közben fogy az erőd, érdemes a [tki.assert](tki.assert) és a [tki.coop](tki.coop) mutatót is megnézni.
+
+## Esetek
+
+Három kitalált ember, három lehetséges mintázat. A tiéd attól eltérhet.
+
+### Réka, 34 éves, óvónő
+
+Réka a szülői értekezleteken sosem mond ellent, hiába tartja rossznak az új étkezési szabályt.
+
+> „Szerinted a szülők tényleg ezt akarják?”
+> „Nem tudom, ők nem szóltak, én meg nem akarok vitát.”
+> „Te mit szeretnél?”
+
+[példa] Réka egy hónap múlva előre leírja két mondatban a saját javaslatát, és csak ennyit kér: hallgassák meg. Nem nyer mindent, de először vállalja a kérdést.
+
+### Tamás, 52 éves, családi autószerelő
+
+Tamás a fia minden ötletét jóváhagyja, mert fél, hogy a fiú elhagyja a műhelyt. Az egyik szeptemberben a beruházás megugrik.
+
+> „Apa, miért nem szóltál, hogy ez sok?”
+> „Nem akartam elvenni a kedved.”
+> „Inkább lett volna egy nem, mint ez a lyuk a pénzben.”
+
+[példa] A következő döntésnél Tamás előre megmondja a határát: „Eddig bírom. Utána beszéljük meg újra.” A fiú meglepetésére megkönnyebbül.
+
+### Márta, 68 éves, nagymama
+
+Márta minden vasárnap vigyáz az unokákra, pedig a térde egyre jobban fáj. A lánya természetesnek veszi.
+
+> „Anya, ugye jössz vasárnap?”
+> „Persze, kicsim.”
+> „Jó, akkor hozom a gyerekeket délelőtt.”
+
+[példa] Márta két hét után azt mondja: „Minden második vasárnapon tudok jönni.” Az első beszélgetés feszült, a második már könnyebb.
+
+[kérdés] Mi az, amit már régen szívesen kérnél, de eddig mindig lenyelted?
+
+## Kommunikációs példák
+
+- Magadnak: „Most engedek, mert így döntök, nem azért, mert félek.”
+- Partnernek: „Ebben tudok engedni, de ebben a másikban nekem fontos a saját megoldásom.”
+- Munkatársnak: „Ezt most átvállalom, de legközelebb kérlek, előbb jelezd.”
+
+## Gyakorlatok
+
+Négy kipróbálható lépés következik. Ha egyik túl sokat kavar fel benned (félelmet, dühöt, szégyent), állj meg, és vedd elő egy közeli embert.
+
+### 1. Egyetlen kérés
+
+*Cél:* kimondani valamit, amit eddig elhalgattál. *Idő:* heti egy alkalom. Válassz egy kis kérést (a hely, a menü, az időpont), és mondd ki. *Vigyázz:* nem kell vitát nyerned.
+
+### 2. Engedési napló
+
+*Cél:* különbséget tenni a választott és a kényszerű engedés között. *Idő:* egy hét, napi két perc. Írd fel, mikor engedtél, és melyik oka volt: szeretet, kényelem vagy félelem.
+
+### 3. Egy mondat haladék
+
+*Cél:* levegőhöz jutni. *Mikor:* amikor kérést kapsz. Mondd ki: „Holnap válaszolok, előbb átgondolom.” *Vigyázz:* ha sürgetnek, már maga a haladék kérése is határ.
+
+### 4. Kis nem
+
+*Cél:* megtapasztalni, hogy a kapcsolat kibírja. *Idő:* heti egy alkalom. Mondj nemet egy olyan kérésre, amely nem életbevágó.
+
+## Mikor érdemes segítséget kérni?
+
+Ha az engedés mögött főleg félelem áll, ha a kapcsolatban megfélemlítést, bántalmazást vagy kényszert tapasztalsz, ha hetek óta üresnek és kimerültnek érzed magad, vagy ha önbántó gondolatok kerülnek elő, keress szakembert: háziorvost, pszichológust. Egy beszélgetéshez a Lelki Elsősegély vonala, a 116-123 bármikor elérhető, azonnali veszélynél pedig a 112 segít.
+
+## Szakirodalom és korlátok {d}
+
+[kutatás] Hivatkozásaim mind olyan közleményeken alapulnak, amelyeknek az absztraktját végigolvastam. Az engedő mód gyakoriságáról Delak és Širok (2022), a módok közti átlépésről Kulesa és mtsai (2023), az elhallgatás elméletéről Emran és mtsai (2020), a mások kedvében járás és a jóllét kapcsolatáról Kuang és mtsai (2025) írt; a kényszerválasztós pontozás buktatóit Brown és Maydeu-Olivares (2013) tárgyalja.
+
+Öt tételes helyi alskáláról van szó, nem a védett TKI-ről, ezért a TKI-normák nem alkalmazhatók rá, és magyar validálást nem találtam hozzá. A vágópontok saját megállapodások, a fejezetet nem olvasta szakember, diagnózis nem származik belőle.

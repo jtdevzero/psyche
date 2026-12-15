@@ -1,0 +1,240 @@
+---
+id: nsss.total
+title: Szexuális elégedettség (NSSS összpontszám)
+instrument: nsss
+tier: C
+status: mintafejezet
+review: nincs
+sources: [stulhofer2010, mark2014, beaulieu2023, vasconcelos2024, sexuality]
+related: [nsss.EGO, nsss.PA, pedt.total, ecr.anx, ecr.avd, gott.cont]
+updated: 2026-12-15
+---
+
+## Röviden {r}
+
+[példa] Két ember ugyanazt a hetet töltötte együtt, mégis más a mérleg. Az egyik azt mondja: „Jó volt, közel éreztem magam.” A másik: „Rendben volt, de valahogy nem voltam ott.” Mindkettő igaz, és mindkettő a szexuális elégedettségről szól.
+
+[modell] Az NSSS húsz területet sorol fel, például az izgalom intenzitását, a figyelmet, a partner kezdeményezését, az egyensúlyt az adás és kapás között, és mindegyiknél azt kérdezi, mennyire vagy velük elégedett az elmúlt fél évben. Az összpontszám 20 és 100 között alakul, a magasabb érték nagyobb elégedettséget jelent.
+
+[magyarázat] Az összeg egy pillanatfelvétel arról, hogyan értékeled a szexuális életedet, és nem arról, hogy mi „normális”. Nincs helyes érték: ami az egyik kapcsolatban jó, a másikban kevés lehet, és az elégedettség életszakaszonként változik.
+
+[kérdés] Melyik területen változtatnál először, ha csak egyet választhatnál?
+
+## Mit mér a skála, és mit nem {d}
+
+A kérdőív húsz tételből áll, öt fokozatú válasszal: az 1 a „nagyon elégedetlen”, az 5 a „nagyon elégedett”. A tételek tíz-tíz részre oszlanak: az egyik fele a saját, belső élményről szól (például az izgalmam intenzitása, az orgazmusaim minősége, a testem működése, az érzelmi megnyílásom), a másik fele a partnerre és a közös tevékenységre vonatkozik (például a partnerem kezdeményezése, a változatosság, a gyakoriság, az adás és kapás egyensúlya). Ha nincs jelenleg partnered, csak az első tíz tételt tudod kitölteni, és ilyenkor az összpontszám nem számítható, csak a saját élményre vonatkozó alskála. Az alskálákat külön fejezetek tárgyalják, itt az összeg a téma.
+
+Štulhofer és munkatársai hét független mintán, kétezernél több (18–55 éves) horvát és amerikai résztvevővel dolgozták ki. Öt elméleti területből indultak (érzések, figyelem, csere, érzelmi közelség, aktivitás), az elemzés végül két tényezőt mutatott: egy énközpontú és egy partner- és aktivitásközpontú részt. A megbízhatóság minden mintában kielégítő volt, az egy hónapos stabilitás elfogadható. A szerzők szerint nemtől, irányultságtól és kapcsolati helyzettől függetlenül hasznos lehet. Mark és munkatársai 425 fős összehasonlításában a rövid változat (NSSS-S) kétdimenziós mérőként kapta a legerősebb támogatást.
+
+Vágyat és testi működést nem mér, ezekre más kérdőívek valók (IIEF, PEDT). Azt sem árulja el, mi okozza az elégedettséget vagy az elégedetlenséget. Az összeg a saját értékelésed, nem számlálás. Magyar szövegünk helyi fordítás, validációja ismeretlen; a hivatalos változattal való egyezést nem állítjuk.
+
+## Hogyan működik {d}
+
+[modell] A szexuális elégedettség két dologból tevődik össze: abból, amit belül átélsz (öröm, izgalom, jelenlét, testi és érzelmi nyitottság), és abból, amit a közös helyzetben tapasztalsz (a másik figyelme, a változatosság, az egyensúly, a kezdeményezés). A kettő egymást erősíti vagy gyengíti, de nem azonos. Előfordulhat, hogy az egyik magas, a másik alacsony.
+
+Egy tipikus lánc ilyen. A mindennapi fáradtság és a rutin miatt ritkább az együttlét. A ritkább együttlét miatt nehezebb az önfeledtség. Ha az önfeledtség hiányzik, a másik tevékenysége is kevésbé tűnik jónak, és a beszélgetés a témáról elmarad. Az elmaradt beszélgetés pedig megerősíti a „már nem olyan, mint régen” érzést.
+
+[kutatás] Beaulieu és munkatársai 145 hosszú távú pár három időpontban, 13 hónapon át gyűjtött adatai szerint a közelséget kifejező viselkedések és a szexuális, valamint a kapcsolati elégedettség kétirányú kapcsolatban álltak: a nagyobb közelség később nagyobb elégedettséggel járt együtt, és a nagyobb elégedettség későbbi közelséggel is. Vasconcelos és munkatársai 63 vizsgálatot áttekintő szisztematikus összefoglalója szerint a szexuális egészség mutatói következetesen együtt jártak az alacsonyabb depresszióval és szorongással, valamint a nagyobb életminőséggel és életelégedettséggel.
+
+[magyarázat] Ezek az eredmények összefüggést mutatnak, nem bizonyítják, hogy az egyik okozza a másikat, és párokon, nem egyedül élőkön készültek. Az elégedettség tehát a kapcsolat és a jóllét része, de nem az egyetlen mérce, és nem is kötelező cél.
+
+## Honnan alakulhat ki {d}
+
+Az elégedettség hátterét egyetlen kérdőív nem tárja fel. Több magyarázat is igaz lehet egyszerre.
+
+[modell] Az első a kapcsolati közeg: mennyire kimondható, mit szeretnél és mit nem, mennyire van biztonság a közelségben, hogyan kezelitek a konfliktusokat. A második a testi tényező: egészség, hormonok, gyógyszerek, fájdalom, alvás, kor. A harmadik a lelki állapot: stressz, lehangoltság, szorongás, testkép, a múltban tanult hiedelmek a szexről és a szégyenről. A negyedik az életszakasz: kisgyermekes évek, betegség, költözés, munkahelyi terhelés, gyász. Az ötödik a megfelelés és a hiedelmek: az, hogy mit tartasz „normálisnak”, honnan vetted, és mennyire egyezik a saját igényeddel.
+
+[magyarázat] Ezek közül kérdőívből egyet sem lehet rád olvasni. A magas szám nem jelenti, hogy nincs mit tenned, az alacsony pedig nem hiba benned vagy a kapcsolatban. A te történeted ennél színesebb.
+
+## Kielégítetlen szükségletek és belső konfliktus
+
+A háttérben többnyire a biztonság, az elfogadás, a kapcsolódás és az örömre való jog szükséglete áll: megmutathasd magad, és visszajelzést kapj.
+
+Az egyik belső szólam azt mondja: „szeretném, ha ez jó lenne mindkettőnknek”. A másik: „félek, hogy ha kérek valamit, azzal csalódást okozok”. Aki az utóbbit követi, az hamar a másik kedvében jár, és saját örömét elhalasztja.
+
+Egy másik konfliktus a közelség és az önállóság között van: közelebb szeretnél kerülni, de félsz, hogy elveszíted a mozgásteredet, vagy fordítva. Ez az, ami mögött gyakran a kötődési minta áll.
+
+## Tipikus automatikus gondolatok
+
+Gyakori mondatok az elégedetlenség körül:
+
+- „Már nem olyan, mint régen.”
+- „Biztos velem van a baj.”
+- „Nem merem megkérdezni, mit szeretne.”
+- „Jobb, ha nem kezdeményezek, ha úgysem lesz jó.”
+- „Más párok biztosan többet élnek át.”
+- „A másiknak ennyi elég, nem akarok többet.”
+- „Erről nem illik beszélni.”
+
+Az utolsó mondat, az „erről nem illik beszélni”, az, ami a leginkább megakadályozza a javulást. A skála a saját és a partneri oldal eltérésére hívja fel a figyelmet, de hogy ez mit jelent nálatok, azt csak beszélgetés derítheti ki.
+
+## Aktiváló helyzetek és fenntartó körök
+
+Az elégedettség akkor esik vissza, ha fokozódik a terhelés (munka, gyerek, betegség), ha konfliktus marad kimondatlan, ha az együttlét kötelességgé válik, vagy ha egy korábbi rossz élmény árnyékot vet a következőre.
+
+[modell] A sématerápia három válaszmintáját itt is megfigyelheted.
+
+**Behódolás.** Elfogadod, hogy „ez van”, és nem keresed a változtatás módját. A kör: az elfogadás miatt nincs kérés, nincs kérés miatt nincs változás.
+
+**Elkerülés.** Ritkul a kezdeményezés, korábban fekszel le, máshol keresel elfoglaltságot. A feszültség rövid időre lanyhul, a távolság viszont nő.
+
+**Túlkompenzálás.** Mindent szeretnél tökéletessé tenni: tervezel, teljesítesz, számon tartod, ki mit ad. A kapcsolat így vizsgává válik.
+
+A fenntartó körök a hallgatás, a találgatás és a másik viselkedésének magyarázata. Aki nem kérdez, az a saját feltevését veszi igaznak.
+
+## Életterületek
+
+**Párkapcsolat.** Itt a legtöbb a tét. A két alskála közti eltérés (saját élmény és partneri oldal) sokszor egy ki nem mondott témára mutat.
+
+**Egyedül élőként.** Ha nincs jelenleg partnered, a saját élményed felől is lehet gondolkodni: mit tartasz fontosnak, mire vágysz, mi hiányzik. Friss szakítás után a partneri oldal átmenetileg mást mutat, ez nem tartós érték.
+
+**Egészség.** A testi egészség, a fájdalom, a gyógyszerek és a hormonális változások hatnak az élményre. Ha új keletű a változás, orvossal érdemes átbeszélni.
+
+**Munka és család.** A kimerültség és az idő hiánya talán a leggyakoribb, kevésbé látványos tényező.
+
+## Erősségek és vakfoltok
+
+*Erősségek.* Aki el tudja képzelni, mi tenné jobbá az együttlétet, az már tisztában van a saját igényeivel. A magas érték mögött gyakran kölcsönös figyelem, bizalom és beszélgetés áll.
+
+*Vakfoltok.* A skála önbeszámoló, a partner élménye nincs benne. Lehet, hogy ketten ugyanazt másképp ítélik meg. A magas pontszám sem jelenti, hogy nincs mit beszélni, mert a megszokás is elégedettnek tűnhet. Az alacsony pedig nem mutatja meg, hogy mi hiányzik: testi, kapcsolati vagy lelki tényező.
+
+## Megkülönböztetés
+
+**Működés és elégedettség.** Valaki szexuálisan jól működhet, és mégis elégedetlen lehet; és fordítva is. Az IIEF és a PEDT a működést, az NSSS az értékelést méri.
+
+**Vágy és elégedettség.** A vágy intenzitása nem azonos azzal, hogy mennyire vagy elégedett. Lehet vágyad, és közben elégedetlen, vagy kevés a vágyad, és mégis elégedett.
+
+**Kapcsolati elégedettség.** Összefügg a szexuálissal, de külön fogalom: egy kapcsolat lehet meleg kevés szex mellett, és fordítva.
+
+**Testtudatosság és jelenlét.** A MAIA-2 és a SAQ a testi érzékelést és a szexuális tudatosságot kérdezi. Az NSSS ezek eredményét.
+
+**Lehangoltság.** Ha a szexuális élet iránti érdeklődés elvesztésével tartós levertség, kimerültség jár együtt, az külön odafigyelést érdemel.
+
+## Alacsony, közepes és magas pontszám {d}
+
+A 35, 50, 65 és 80 csak az oldal beosztása, nem szakmai küszöb. Magyar mintán nem tesztelték, és az elégedettségnek nincs elvárt szintje.
+
+**Nagyon elégedetlen (35 alatt).** A tételek többségét alacsonyra értékeled. Ennek sokféle oka lehet, és nem jelent hibát sem benned, sem a kapcsolatban. Ha tartósan terhel, érdemes beszélni a partnereddel, vagy szexuálterapeutával, pszichológussal.
+
+**Elégedetlen (35–49).** Egyes területekkel elégedetlen vagy. Nézd meg, melyik alskála a gyengébb, és melyik tétel viszi lefelé.
+
+**Közepes (50–64).** Vegyes kép: vannak területek, amelyekkel elégedett vagy, és vannak, amelyekkel nem. Ez a leggyakoribb tartomány, és gyakran jó kiindulópont a beszélgetéshez.
+
+**Elégedett (65–79) és nagyon elégedett (80 fölött).** A többséggel elégedett vagy. Ez nem jelenti, hogy nincs min változtatni, és az sem baj, ha valamire még vágysz.
+
+Az összpontszám egy szám, a két alskála különbsége ennél többet mond: ha a saját élmény vagy a partneri oldal jóval alacsonyabb, ott érdemes keresni.
+
+## Esetek
+
+Réka, Gábor és Ilona kitalált alakok, más-más helyzetben.
+
+### Réka, 31 éves, fogorvos
+
+Réka két éve él együtt a párjával. A pontszáma közepes, a saját oldala alacsonyabb, mint a partneri. Azt mondja: „Nincs bajom a kapcsolattal, csak esténként már nem vagyok ott fejben.”
+
+[példa] Rékánál a fáradtság és a figyelem elterelődése látszik, nem a kapcsolat hiánya.
+
+A párja a vacsoránál megkérdezi:
+
+> „Mi az, ami mostanában hiányzik neked?”
+> „Nem is tudom. Talán az, hogy ne a naptáram járjon a fejemben.”
+> „Akkor csináljunk egy estét, ahol nincs tennivaló. Csak mi vagyunk.”
+
+Egy hét múlva Réka azt mondja, először érezte, hogy nem kell teljesítenie.
+
+Mi látszik ebből? A beszélgetés nem a gyakoriságról szólt, hanem a jelenlétről.
+
+[kérdés] Mi az, ami az együttlét közben leginkább elvonja a figyelmedet?
+
+### Gábor, 52 éves, könyvelő
+
+Gábor húsz éve házas. A pontszáma alacsony mindkét oldalon. Azt mondja: „Valahogy elfogyott ez az egész. Nem is haragszom, csak hallgatunk róla.”
+
+[példa] Gábornál a megszokás és a csend hosszabbítja a távolságot. Testi tényező is lehet (alvás, gyógyszer, hormonok), de ezt kérdőívből nem lehet eldönteni.
+
+A felesége egy séta közben szól:
+
+> „Hiányzik a közelséged. Nem a szex miatt, hanem általában.”
+> „Én is érzem. Nem tudtam, hogyan kezdjem.”
+> „Szeretnék beszélni egy szakemberrel is, ha te is benne vagy.”
+
+Gábor beleegyezik. Az első alkalom után azt mondja, hogy könnyebb volt, mint gondolta.
+
+Mi látszik ebből? A téma kimondása maga is közelséget teremtett.
+
+[kérdés] Mikor beszéltetek utoljára arról, hogy mi jó nektek?
+
+### Ilona, 24 éves, grafikus
+
+Ilona nemrég szakított, és egyedül tölti ki a kérdőívet. Csak a saját oldal értékelhető. Azt mondja: „Nem tudom, mit szeretnék, mert eddig mindig a másikhoz igazodtam.”
+
+[példa] Ilonánál a saját igények feltérképezése a téma, nem a kapcsolati helyzet.
+
+Egy barátnője megkérdezi:
+
+> „Mi volt az, ami mégis jó volt?”
+> „Amikor nyugodt voltam. Amikor nem sietett senki.”
+> „Akkor ezt érdemes megjegyezned a következőhöz.”
+
+Ilona egy jegyzetfüzetbe leírja, mit tart fontosnak.
+
+Mi látszik ebből? Az elégedettség nem csak a partnerről szól, hanem arról, mit szeretnél.
+
+[kérdés] Milyen három dolgot írnál le, ami számodra fontos a közelségben?
+
+**Összegzés.** Réka a jelenlétről, Gábor a közelségről, Ilona a saját vágyairól mert beszélni. Mindhárman kimondtak valamit, ami addig nem hangzott el.
+
+## Kommunikációs példák
+
+Megfogalmazási ötletek: elöl a könnyen kicsúszó mondat, mögötte egy másik változat. Alakítsd át a saját szavaidra.
+
+- Ehelyett: „Mindegy, nekem jó így.” Próbáld így: „Szeretnék kipróbálni valami mást, megbeszéljük?”
+- Ehelyett: „Már nem vagy olyan, mint régen.” Próbáld így: „Hiányzol, és szeretnék több időt tölteni veled.”
+- Ehelyett: (hallgatás) Próbáld így: „Nem vagyok biztos benne, mit szeretnék, de szeretnék ezt veled kideríteni.”
+- Partnerként: „Mit szeretnél, ami eddig kimaradt?”
+
+## Gyakorlatok
+
+Négy kis kísérlet. Szakmai segítséget nem pótolnak. Csak kölcsönös beleegyezéssel és kényelemmel végezzétek; ha bármelyik közben nyomást vagy fájdalmat érzel, hagyd abba.
+
+### 1. Három mondat
+
+*Cél:* a saját igények megfogalmazása. *Idő:* egy este.
+
+Írd le három mondatban: mi jó most, mi hiányzik, mit szeretnél.
+
+*Vigyázz:* nem kell megosztanod senkivel. Ez a te vázlatod.
+
+### 2. Heti tíz perc
+
+*Cél:* a beszélgetés kialakítása. *Idő:* négy hét.
+
+Kérj a partnereddel hetente tíz percet, amikor semmi nem sürgős, és mindketten mondjátok el, mi volt jó a héten.
+
+*Vigyázz:* ne bírálatot, hanem megfigyelést mondj.
+
+### 3. Cél nélküli közelség
+
+*Cél:* a teljesítménykényszer oldása. *Idő:* két-három alkalom.
+
+Töltsetek egy estét érintéssel, beszélgetéssel, anélkül hogy bármi „lenne”.
+
+*Vigyázz:* ha bármelyikőtöknek kényelmetlen, álljatok meg.
+
+### 4. A hiányzó tétel
+
+*Cél:* a terület kiválasztása. *Idő:* egy este.
+
+Nézd át a húsz tételt, és válaszd ki azt az egyet, amelyen a legtöbbet változtatnál. Gondold végig, mi lenne az első apró lépés.
+
+*Vigyázz:* egyszerre egy tételen dolgozz.
+
+## Mikor érdemes segítséget kérni?
+
+Fordulj orvoshoz, szexuálterapeutához vagy pszichológushoz, ha az elégedetlenség hónapok óta tart, ha az együttlét fájdalmat vagy félelmet okoz, ha új testi változást látsz magadon, vagy ha a kapcsolatban kényszer, nyomás, fenyegetés van. Bántalmazás vagy önbántó gondolat esetén még aznap szólj valakinek: a Lelki Elsősegély száma 116-123, azonnali veszélyben 112.
+
+## Szakirodalom és korlátok {d}
+
+[kutatás] Források: az eszköz fejlesztése (Štulhofer 2010), a rövid változat összehasonlítása (Mark 2014), az elégedettség és a közelség kapcsolata párokban (Beaulieu 2023), a szexuális egészség és a jóllét összefüggése (Vasconcelos 2024), a WHO szexuális egészség fogalma. Mind csoportszintű.
+
+A hivatkozott kutatások főként egyetemistákkal, párokkal és önkéntesekkel készültek (horvát, amerikai minták), rövid távon, így egyedi okokra belőlük nem lehet következtetni. A magyar húsz tételes szöveg helyi fordítás, validációját nem ismerem, a sávok saját beosztásunk, szakmai lektor nem nézte át.

@@ -1,0 +1,228 @@
+---
+id: fti.neg
+title: Közvetítő vonások (Fisher-temperamentum)
+instrument: fti
+tier: B
+status: mintafejezet
+review: nincs
+sources: [fisher2015, brown2013fmri, walum2016, chapman2006, gerlach2018]
+related: [fti.exp, fti.bld, fti.dir, bf.A, bf.O, bf.N, tas.total, scs.total, tki.acc]
+updated: 2026-12-15
+---
+
+## Röviden {r}
+
+[példa] A beszélgetés közepén észreveszed, hogy a barátod hangja egy fokkal halkabb lett, és a mosolya nem ér fel a szeméig. Nem kérdezed meg azonnal, mi baj; kivárod, és közben már többféle magyarázat is megfordul a fejedben. Egy óra múlva ő maga mondja el, mi van, és te egyszerre örülsz, hogy jól tippeltél, és fáradt vagy a sok érzékeléstől.
+
+[modell] Fisher szerint a „Közvetítő” vonáscsoport az empátiát, az intuíciót, a verbális készséget, a mélyebb kapcsolatok iránti igényt, az idealizmust és a hálózatos, több szempontú gondolkodást foglalja magában. A modell az ösztrogén- és oxitocinrendszerhez kötötte; a szakcikk „Proszociális/Empatikus” néven írja le. Ez a neurokémiai megfeleltetés hipotézis, kutatásilag vitatott és nem bizonyított.
+
+A pontszám a tíz állításra adott válaszaid összege, és csak az önképedről szól: „jó ember” voltodról nem.
+
+[kérdés] Mennyi energiádba kerül, hogy folyamatosan olvasol másokat, és mikor töltődsz fel inkább egyedül?
+
+## Mit mér a skála, és mit nem {d}
+
+A tíz állítás mások érzelmeinek és gesztusainak olvasásáról, beleérzésről, több szempontú látásról, intuícióról, a kapcsolatok mélységének fontosságáról, jó nyelvi képességről, idealizmusról, könnyű elérzékenyülésről, a sok tényező egyidejű mérlegeléséről és a bizalomépítés elsőbbségéről szól. Egytől ötig értékeled őket, az összeg tíz és ötven között van. Fordított tétel itt sincs.
+
+A jogvédett, ötvenhat tételes FTI-től ez a lista független, saját fogalmazású; azonos mérést nem állítok, a magyar változat validációját nem találtam. Vegyes tartalmú tételcsoport is: az empátia (érzelmi és kognitív), az intuíció és a nyelvi jártasság három különböző dolog.
+
+[magyarázat] Az empátia viselkedését nem méri. Aki sokat pontoz, empatikusnak látja magát; hogy a környezete is így látja-e, vagy hogy a másik érzéseit pontosan olvassa-e, az más kérdés. Azt sem mutatja meg, mennyire vagy jó vitás helyzetben közvetítőnek.
+
+## Hogyan működik {d}
+
+[modell] Fisher az ösztrogén- és oxitocinrendszert a társas érzékenységgel, a verbális és hálózatos gondolkodással, valamint az empátiával kötötte össze. A modell szerint ez a rendszer segít abban, hogy a sok szál között lásd az összefüggéseket, és kapcsolatban gondolkodj.
+
+Egy tipikus lánc: társas helyzet adódik (kiváltó helyzet), a gondolat „mit érezhet a másik, mi van a háttérben?”, a testben fokozott éberség, finom ráhangolódás, a viselkedésben kérdezés, árnyalás, a konfliktus tompítása. A következmény: meleg kapcsolatok, de elfáradás és halogatott döntések, ha túl sok szempontot hordasz.
+
+[kutatás] Fisher és munkatársai (2015) a Proszociális/Empatikus dimenziót negyedikként írták le egy nagy online mintán, és egyetemistákon a NEO-FFI-vel is összevetették. Az, hogy ez a csoport pontosan melyik Big Five-dimenzióhoz kapcsolódott, az absztraktból nem derül ki.
+
+[kutatás] Brown és munkatársai (2013) két fMRI-vizsgálatban azt találták, hogy a Proszociális/Empatikus pontszám az inferior frontális tekervény, az elülső insula és a fusiform gyrus aktivitásával járt együtt; ezeket a területeket a szerzők a tükörneuronokkal és az empátiával hozzák összefüggésbe, és az ösztrogén–oxitocin-hipotézis mellett szólónak értelmezik. Nem mértek oxitocint vagy ösztrogént. A tükörneuron-értelmezés ráadásul önmagában is vitatott terület.
+
+[kutatás] A közvetlen oxitocin-kutatás nehéz terep: Walum, Waldman és Young (2016) szerint az orrspray-s oxitocin-vizsgálatok többnyire alacsony statisztikai erejűek, és nagy a valószínűsége, hogy a publikált eredmények nagy része nem valódi hatás. A szerzők ezért javasolják az eredmények óvatos kezelését.
+
+[magyarázat] Mindez azt jelenti: az „oxitocin-típus” címke ma nem támasztható alá megbízható adattal, és a „szeretethormon” népszerű képe sem ad alapot egy személyiségvonás magyarázatára.
+
+## Honnan alakulhat ki {d}
+
+Hogy honnan a finom ráhangolódás, azt tíz mondatból nem lehet megmondani; több út is lehet.
+
+[modell] Temperamentum: sok gyerek már kicsiként érzékenyebben reagál mások hangulatára. Tanulás: ha a családban az érzések beszédtéma voltak, vagy ha neked kellett a felnőttek hangulatát figyelned (például egy feszült otthonban), a figyelem hamar hangolódott. Szerep: ápoló, tanító, mediátor foglalkozásban a vonás tovább erősödik.
+
+[kutatás] A hormonokkal való kapcsolatról a kutatás nagyrészt magzati tesztoszteronnal dolgozott: Chapman és munkatársai (2006) 193 gyerek körében az magzati tesztoszteronszint és az empátiamérők (EQ-C, Reading the Mind in the Eyes) között negatív összefüggést találtak. Ez nem az ösztrogénről vagy az oxitocinról szól, felnőttekre nem vonatkozik, és csoportszintű.
+
+[magyarázat] Az empátia előfordulása és erőssége tehát valószínűleg sokféle hatás eredménye. Ha magad nagyon ráhangolódónak érzed magad, ez lehet kora gyermekkori alkalmazkodás, különleges érzékenység, tanult szokás, vagy ezek keveréke; egyik sem „bizonyított”.
+
+## Kielégítetlen szükségletek és belső konfliktus
+
+A Közvetítő vonások mögött gyakori a kapcsolódás, a megértés és a harmónia szükséglete. A belső feszültség: „értsem meg a másikat” kontra „mi az, amit én szeretnék?”. Aki sokat alkalmazkodik, a saját igényét későn veszi észre.
+
+Másik konfliktus: a mélység és az üzleti, tárgyszerű döntés között. Ha minden szempontot látsz, nehéz kiválasztani egyet; a döntésképtelenség sokszor nem a bizonytalanság, hanem a másik megsértésétől való félelem jele.
+
+## Hogyan hangzik a hang a testben és a nyelvben
+
+Közvetítő hangvétel: kérdések, hasonlatok, „ha jól értem, te úgy érzed…”, „egyrészt… másrészt…”. A testben nyitott arc, rugalmas szemkontaktus, gyakori bólintás; fáradtságban a mellkas és a torok szorulása, a fej nehézsége.
+
+## Tipikus automatikus gondolatok
+
+- „Biztosan van valami mögötte, amit nem tudok.”
+- „Nem akarom, hogy rosszul essen neki.”
+- „Mindkettőnek igaza lehet.”
+- „Érzem, hogy valami nincs rendben.”
+- „Inkább hagyom, minthogy összevesszünk.”
+
+Az első három a nyitottság. Az utolsó kettő a túlzott alkalmazkodás vagy a konfliktuskerülés jele is lehet.
+
+## Aktiváló helyzetek és fenntartó körök
+
+A Közvetítő vonások akkor erősödnek, ha feszült emberek vannak körülötted, ha valaki bajban van, vagy ha sok különböző érdeket kell összehangolni. Hideg, személytelen környezet, gyors döntéskényszer és nyílt harc inkább fáradtságot hoznak.
+
+[modell] A kör: a ráhangolódás megnyugtatja a másikat, ezért tőled várják; te még többet figyelsz, még többet vállalsz, és egyre kevesebb marad a saját szükségletedre. A kapcsolatok melegek, de egyre drágábbak.
+
+## Életterületek
+
+**Párkapcsolat.** Érzékeny, figyelmes partner lehetsz; kihívás a saját igény kimondása és a vita vállalása.
+
+**Barátság.** Mély, beszélgetős barátságok, sok bizalommal. Veszélye, hogy te vagy a „mindenki lelki szemetese”.
+
+**Család.** Gyakran te kötöd össze a családot; a közvetítő szerep fáradtságot is hoz.
+
+**Munka.** Oktatás, egészségügy, szociális munka, HR, kommunikáció, mediáció: itt értékes a vonás. Nehéz lehet a kemény, gyors döntés és a nyílt konfliktus.
+
+**Egészség és test.** A mások gondja a sajátodat háttérbe szoríthatja; a pihenés, a határhúzás és a testi jelek is fontos információk.
+
+## Erősségek és vakfoltok
+
+*Erősségek.* Meleg kapcsolatok, finom ráérzés, nyelvi készség, árnyalt látás, a konfliktusok enyhítése.
+
+*Vakfoltok.* Túlzott alkalmazkodás, döntésképtelenség, mások érzelmeinek átvétele, és az a hit, hogy a sejtéseid biztosan helytállóak. Az „érzem” nem mindig azonos azzal, hogy „tudom”.
+
+## Megkülönböztetés
+
+**Közvetítő vonás és együttérzés/segítőkészség.** A skála az önleírást méri; a tényleges segítség lehet más.
+
+**Közvetítő vonás és neuroticizmus.** Az érzékenység nem azonos az érzelmi labilitással, bár mindkettő a könnyű elérzékenyülés mögött állhat (lásd bf.N).
+
+**Közvetítő vonás és konfliktuskerülés.** A közvetítés nyílt, a kerülés elhallgat. A különbség az, hogy kimondod-e a saját álláspontodat is.
+
+**Empátia és érzelmi fertőzés.** Aki átveszi a másik szorongását, nem feltétlenül érti jobban, és saját határai is elmosódnak.
+
+## Alacsony, közepes és magas pontszám {d}
+
+A tartományok az oldal helyi megállapodásai, norma és klinikai küszöb nélkül.
+
+**25 alatt.** Kevésbé jellemzőek rád a leírt jegyek: a mások belső állapotára való kiterjedt ráhangolódás és a nagy kép keresése nem a legerősebb oldalad.
+
+**25 és 35 között.** Van, amikor ráérzel és árnyalsz, van, amikor tárgyszerűen döntesz.
+
+**35 fölött.** Az empatikus, kapcsolatközpontú, több szempontú gondolkodás erősen jelen van. Érdemes figyelni a saját határaidra és a döntésképességedre.
+
+Egyik sávból sem következik, mennyire vagy jó ember vagy mennyire pontosan olvasol másokat.
+
+## Esetek
+
+A következő három szereplő kitalált: Nóra, Gábor és Teréz.
+
+### Nóra, 32 éves, iskolapszichológus
+
+Nóra délután már alig bír beszélni: egész nap mások problémáit hallgatta. Otthon a párja kérdez, ő pedig azt mondja, hogy „semmi”.
+
+[példa] A mások érzelmeire való ráhangolódás kimerítheti.
+
+> „Mi van veled?”
+> „Nem tudom, tele vagyok. Mások dolgaival.”
+> „Szeretnéd, ha tíz percig csak ülnénk?”
+
+Nóra bevezet egy napi húszperces csendet hazaérkezés után, és utána újra beszél.
+
+Mire érdemes figyelni? A töltődés nem önzés.
+
+[kérdés] Mikor kapcsolsz ki a mások érzéseiről?
+
+### Gábor, 45 éves, vállalkozó
+
+Gábor nem tud nemet mondani a partnereinek. Mindenki azt mondja, hogy kedves, közben a szerződések egy része veszteséges.
+
+[példa] A harmónia keresése a saját érdek rovására megy.
+
+> „Nem akartam rosszat mondani neki.”
+> „A nemet is lehet kedvesen mondani.”
+> „Hát… ‘Nem tudom vállalni ezt az árat, de szívesen keresek mást.’”
+
+Gábor megtanulja, hogy a pontos határ is kapcsolatot erősít.
+
+Mire érdemes figyelni? A nemet nem az elutasítás, hanem a tisztaság hordozza.
+
+[kérdés] Hol mondanál ki ma egy kedves, de egyértelmű nemet?
+
+### Teréz, 70 éves, nyugdíjas ápolónő
+
+Teréz minden unokát megért, és mindenki hozzá fordul. Amikor betegsége miatt ő szorul támaszra, nehezen fogadja el.
+
+[példa] A gondoskodás szerepe és a segítség kérésének nehézsége.
+
+> „Anyó, hadd segítsek én is!”
+> „Nem szeretnék terhelni titeket.”
+> „Te sosem terhelsz. Hadd csináljam.”
+
+Teréz elfogadja az unokája első segítségét.
+
+Mire érdemes figyelni? A kapcsolat kölcsönös, ha te is megkaphatod, amit adsz.
+
+[kérdés] Kitől fogadnál el ma segítséget?
+
+**Mit mutat a három történet együtt?** Nóra visszahúzódott, hogy feltöltődjön, Gábor a nemet is kedvesen kimondta, Teréz megtanulta a kapott segítséget. A figyelmesség megmaradt, de már nem csak kifelé irányul.
+
+## Kommunikációs példák
+
+- „Szeretnék segíteni, de most magamra is figyelnem kell.”
+- „Értem, hogy ez neked fontos, és nekem is van egy álláspontom: …”
+- „Úgy érzem, valami nyomaszt téged, de nem akarok találgatni. Elmondod?”
+- „Ezt a döntést ma hozom meg, bármennyire is sok szempont van.”
+
+## Gyakorlatok
+
+Négy apróság a ráhangolódás és a saját határ összehangolására. Ha szorongást hoz, hagyd, és mondd el egy megbízható embernek.
+
+### 1. Saját szükségletem
+
+*Cél:* a saját igény észrevétele. *Idő:* három hét.
+
+Naponta kétszer írd le, mire van most szükséged, mielőtt másokéra figyelsz.
+
+*Vigyázz:* ne ítéld el az igényeidet.
+
+### 2. Kimondott határ
+
+*Cél:* a nemet mondás gyakorlása. *Idő:* három hét.
+
+Hetente egyszer mondj nemet egy kisebb kérésre, rövid indoklással.
+
+*Vigyázz:* kezdd alacsony tétnél.
+
+### 3. Döntési határidő
+
+*Cél:* a döntésképtelenség csökkentése. *Idő:* két hét.
+
+Egy kisebb döntésre tűzz ki határidőt (például fél óra), és tartsd be.
+
+*Vigyázz:* nagy döntéseket ne sürgess.
+
+### 4. Ellenőrzött tipp
+
+*Cél:* az intuíció és a tények szétválasztása. *Idő:* alkalmanként.
+
+Amikor megérzel valamit a másikról, kérdezd meg tőle, hogy jól sejtetted-e.
+
+*Vigyázz:* ne kérdezz számon.
+
+## Mikor érdemes segítséget kérni?
+
+Ha mások érzelmeit annyira átveszed, hogy kimerülsz, ha nem tudsz nemet mondani, és ebből adósság, kapcsolati függés vagy kiégés lesz, vagy ha az „érzem, hogy valami baj van” mögött tartós szorongás áll, pszichológus segíthet. Ha önbántó gondolat jelenik meg, hívhatod a Lelki Elsősegélyt (116-123), közvetlen életveszélyben pedig a 112-t.
+
+## Szakirodalom és korlátok {d}
+
+[kutatás] Források: Fisher és mtsai (2015) a modellről és a négy vonáscsoportról; Brown és mtsai (2013) az agyi aktivitásról; Walum és mtsai (2016) az oxitocin-vizsgálatok megbízhatóságáról; Chapman és mtsai (2006) a magzati tesztoszteron és az empátia kapcsolatáról. A Fisher-közlemények a modell szerzőitől származnak, és az ösztrogén/oxitocin-megfeleltetésre független megerősítést nem találtam.
+
+Gerlach és mtsai (2018) ugyan négy személyiségtípust találtak nagy adatokon, de ezek a Big Fiveból adódtak, nem Fisher vonásaiból; ezért „Közvetítő típus” helyett vonásokat írok.
+
+A kérdőív tíz, helyben írt állítás, szakember nem nézte át, magyar validáció nincs. A pontszám nem diagnózis, nem a segítőszakmai alkalmasság mutatója, és nem mondja meg, ki illik hozzád.
