@@ -540,6 +540,252 @@
    "type": "Szisztematikus áttekintés és metaanalízis",
    "ref": "41558150",
    "year": 2026
+  },
+  "fraley2000": {
+   "label": "Fraley és mtsai · An item response theory analysis of self-report measures of adult attachment",
+   "type": "Mérőeszköz-vizsgálat",
+   "ref": "10707340",
+   "year": 2000
+  },
+  "fraley2003": {
+   "label": "Fraley és Spieker · Are infant attachment patterns continuously or categorically distributed? A taxometric analysis of strange situation behavior",
+   "type": "Empirikus vizsgálat",
+   "ref": "12760508",
+   "year": 2003
+  },
+  "fraley2011": {
+   "label": "Fraley és mtsai · Patterns of stability in adult attachment: an empirical test of two models of continuity and change",
+   "type": "Követéses vizsgálat",
+   "ref": "21707199",
+   "year": 2011
+  },
+  "fraley2019": {
+   "label": "Fraley és Roisman · The development of adult attachment styles: four lessons",
+   "type": "Áttekintés",
+   "ref": "29510301",
+   "year": 2019
+  },
+  "mikulincer2012": {
+   "label": "Mikulincer és Shaver · An attachment perspective on psychopathology",
+   "type": "Áttekintés",
+   "ref": "22294997",
+   "year": 2012
+  },
+  "zhang2022": {
+   "label": "Zhang és mtsai · The relationship between adult attachment and mental health: A meta-analysis",
+   "type": "Metaanalízis",
+   "ref": "36201836",
+   "year": 2022
+  },
+  "hadden2014": {
+   "label": "Hadden és mtsai · Relationship duration moderates associations between attachment and relationship quality: meta-analytic support for the temporal adult romantic attachment model",
+   "type": "Metaanalízis",
+   "ref": "24026179",
+   "year": 2014
+  },
+  "dozier1992": {
+   "label": "Dozier és Kobak · Psychophysiology in attachment interviews: converging evidence for deactivating strategies",
+   "type": "Empirikus vizsgálat (50 egyetemista)",
+   "ref": "1446563",
+   "year": 1992
+  },
+  "berant2005": {
+   "label": "Berant és mtsai · Rorschach correlates of self-reported attachment dimensions: dynamic manifestations of hyperactivating and deactivating strategies",
+   "type": "Empirikus vizsgálat (72 felnőtt)",
+   "ref": "15639770",
+   "year": 2005
+  },
+  "ran2018": {
+   "label": "Ran és Zhang · The neural correlates of attachment style during emotional processing: an activation likelihood estimation meta-analysis",
+   "type": "Metaanalízis (12 képalkotó vizsgálat)",
+   "ref": "29733250",
+   "year": 2018
+  },
+  "koelen2015": {
+   "label": "Koelen és mtsai · Insecure attachment strategies are associated with cognitive alexithymia in patients with severe somatoform disorder",
+   "type": "Keresztmetszeti vizsgálat (128 beteg)",
+   "ref": "26060261",
+   "year": 2015
+  },
+  "roisman2002": {
+   "label": "Roisman és mtsai · Earned-secure attachment status in retrospect and prospect",
+   "type": "23 éves követéses vizsgálat",
+   "ref": "12146743",
+   "year": 2002
+  },
+  "roisman2007": {
+   "label": "Roisman, Fraley és Belsky · A taxometric study of the Adult Attachment Interview",
+   "type": "Taxometriai elemzés (504 interjú)",
+   "ref": "17484579",
+   "year": 2007
+  },
+  "luyten2015": {
+   "label": "Luyten és Fonagy · The neurobiology of mentalizing",
+   "type": "Elméleti áttekintés",
+   "ref": "26436580",
+   "year": 2015
+  },
+  "fonagy2009": {
+   "label": "Fonagy és Luyten · A developmental, mentalization-based approach to the understanding and treatment of borderline personality disorder",
+   "type": "Elméleti áttekintés",
+   "ref": "19825272",
+   "year": 2009
+  },
+  "eubanks2018": {
+   "label": "Eubanks, Muran és Safran · Alliance rupture repair: A meta-analysis",
+   "type": "Metaanalízis",
+   "ref": "30335462",
+   "year": 2018
+  },
+  "luyten2024": {
+   "label": "Luyten és mtsai · The role of mentalizing in psychological interventions in adults: Systematic review and recommendations for future research",
+   "type": "Szisztematikus áttekintés",
+   "ref": "38262188",
+   "year": 2024
+  },
+  "lobbestael2005": {
+   "label": "Lobbestael és mtsai · Schema modes and childhood abuse in borderline and antisocial personality disorders",
+   "type": "Empirikus vizsgálat (klinikai minta)",
+   "ref": "15953584",
+   "year": 2005
+  },
+  "mertens2020": {
+   "label": "Mertens és mtsai · Schema modes mediate the effect of emotional abuse in childhood on the differential expression of personality disorders",
+   "type": "Empirikus vizsgálat (útelemzés)",
+   "ref": "32278927",
+   "year": 2020
+  },
+  "reinhard2022": {
+   "label": "Reinhard és mtsai · Loneliness is associated with maladaptive schema modes in patients with persistent depressive disorder",
+   "type": "Keresztmetszeti vizsgálat",
+   "ref": "35930869",
+   "year": 2022
+  },
+  "bamelis2014": {
+   "label": "Bamelis és mtsai · Results of a multicenter randomized controlled trial of the clinical effectiveness of schema therapy for personality disorders",
+   "type": "Randomizált kontrollált vizsgálat",
+   "ref": "24322378",
+   "year": 2014
+  },
+  "dunne2018": {
+   "label": "Dunne és mtsai · The role of aggression-related early maladaptive schemas and schema modes in aggression in a prisoner sample",
+   "type": "Empirikus vizsgálat (fogvatartott minta)",
+   "ref": "29368395",
+   "year": 2018
+  },
+  "lewis2021": {
+   "label": "Lewis és mtsai · Assessing Schema Modes Using Self- and Observer-Rated Instruments: Associations With Aggression",
+   "type": "Empirikus vizsgálat (forenzikus minta)",
+   "ref": "31303102",
+   "year": 2021
+  },
+  "lobbestael2009": {
+   "label": "Lobbestael és mtsai · Effects of induced anger in patients with antisocial personality disorder",
+   "type": "Kísérleti vizsgálat",
+   "ref": "19171078",
+   "year": 2009
+  },
+  "kjaervik2024": {
+   "label": "Kjærvik és Bushman · A meta-analytic review of anger management activities that increase or decrease arousal: What fuels or douses rage?",
+   "type": "Metaanalízis",
+   "ref": "38518585",
+   "year": 2024
+  },
+  "odean2025": {
+   "label": "O'Dean és mtsai · The associations and effects of mindfulness on anger and aggression: A meta-analytic review",
+   "type": "Metaanalízis",
+   "ref": "40222147",
+   "year": 2025
+  },
+  "oliva2023": {
+   "label": "Oliva és mtsai · The association between anger rumination and emotional dysregulation in borderline personality disorder: A review",
+   "type": "Áttekintés",
+   "ref": "37348655",
+   "year": 2023
+  },
+  "bushman2001": {
+   "label": "Bushman és mtsai · Do people aggress to improve their mood? Catharsis beliefs, affect regulation opportunity, and aggressive responding",
+   "type": "Kísérleti vizsgálatok",
+   "ref": "11474722",
+   "year": 2001
+  },
+  "moffitt2011": {
+   "label": "Moffitt és mtsai · A gradient of childhood self-control predicts health, wealth, and public safety",
+   "type": "Követéses kohorszvizsgálat",
+   "ref": "21262822",
+   "year": 2011
+  },
+  "amlung2019": {
+   "label": "Amlung és mtsai · Delay Discounting as a Transdiagnostic Process in Psychiatric Disorders: A Meta-analysis",
+   "type": "Metaanalízis",
+   "ref": "31461131",
+   "year": 2019
+  },
+  "cyders2008": {
+   "label": "Cyders és Smith · Emotion-based dispositions to rash action: positive and negative urgency",
+   "type": "Elméleti áttekintés",
+   "ref": "18954158",
+   "year": 2008
+  },
+  "arntz2005": {
+   "label": "Arntz és mtsai · An experimental test of the schema mode model of borderline personality disorder",
+   "type": "Kísérleti vizsgálat",
+   "ref": "16004961",
+   "year": 2005
+  },
+  "yakin2026": {
+   "label": "Yakın és mtsai · Schema modes as mechanisms of change in treating borderline personality disorder: A model replication study",
+   "type": "Másodelemzés kezelési vizsgálat adatain",
+   "ref": "41265075",
+   "year": 2026
+  },
+  "hunter2004": {
+   "label": "Hunter és mtsai · The epidemiology of depersonalisation and derealisation. A systematic review",
+   "type": "Szisztematikus áttekintés",
+   "ref": "15022041",
+   "year": 2004
+  },
+  "yang2022": {
+   "label": "Yang és mtsai · The Prevalence of Depersonalization-Derealization Disorder: A Systematic Review",
+   "type": "Szisztematikus áttekintés",
+   "ref": "35699456",
+   "year": 2022
+  },
+  "chawla2007": {
+   "label": "Chawla és Ostafin · Experiential avoidance as a functional dimensional approach to psychopathology: an empirical review",
+   "type": "Empirikus áttekintés",
+   "ref": "17674402",
+   "year": 2007
+  },
+  "gross2003": {
+   "label": "Gross és John · Individual differences in two emotion regulation processes: implications for affect, relationships, and well-being",
+   "type": "Empirikus vizsgálat (5 tanulmány)",
+   "ref": "12916575",
+   "year": 2003
+  },
+  "lobbestael2008": {
+   "label": "Lobbestael és mtsai · An empirical test of schema mode conceptualizations in personality disorders",
+   "type": "Empirikus vizsgálat (489 fő)",
+   "ref": "18460405",
+   "year": 2008
+  },
+  "gilbert2004": {
+   "label": "Gilbert és mtsai · Criticizing and reassuring oneself: An exploration of forms, styles and reasons in female students",
+   "type": "Empirikus vizsgálat (246 egyetemista nő)",
+   "ref": "15005905",
+   "year": 2004
+  },
+  "hill2016": {
+   "label": "Hill és Curran · Multidimensional Perfectionism and Burnout: A Meta-Analysis",
+   "type": "Metaanalízis",
+   "ref": "26231736",
+   "year": 2016
+  },
+  "stoeber2006": {
+   "label": "Stoeber és Otto · Positive conceptions of perfectionism: approaches, evidence, challenges",
+   "type": "Áttekintő tanulmány",
+   "ref": "17201590",
+   "year": 2006
   }
  }
 }

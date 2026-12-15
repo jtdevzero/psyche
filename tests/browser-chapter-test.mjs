@@ -42,7 +42,7 @@ try{
   await open('read/'+id+'/'+key);assert.ok(await page.locator('main').innerText().then(t=>t.length>300),slug+': a régi #read útvonal él')
  }
  // egy még nem átköltöztetett fejezet a régi olvasót kapja
- await open('chapter9/ecr/anx');await page.waitForSelector('.reader9');assert.equal(await page.locator('#md10').count(),0)
+ await open('chapter9/scs/total');await page.waitForSelector('.reader9');assert.equal(await page.locator('#md10').count(),0)
  assert.deepEqual(errors,[],errors.join('; '))
  console.log('OK: '+Object.keys(chapters).length+' Markdown-fejezet három szinten, tartalomjegyzékkel, régi útvonalakkal; JS-alapú fejezetek érintetlenek')
 }finally{await browser?.close();server.close()}

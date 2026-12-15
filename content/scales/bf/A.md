@@ -222,7 +222,7 @@ A magas barátságosságú embernek hasznos lehet a lépcsők betartása (ne ugo
 
 ## Mikor érdemes segítséget kérni?
 
-A barátságosság mindkét pólusa a normál működés része. Segítséget érdemes kérni, ha a konfliktuskerülés miatt tartósan elnyomod az igényeidet és kimerülsz, ha a gyanakvás vagy a távolságtartás miatt nincs közeli kapcsolatod és ez szenvedést okoz, ha bántalmazó kapcsolatban élsz, vagy ha önsértő gondolatok jelennek meg. Az első lépés lehet a háziorvos, a pszichológus vagy a segélyvonal. A kérdőív kiindulópont, nem vizsgálat.
+Mindkét pólus a normál működés része. Érdemes segítséget kérni, ha a konfliktuskerülés miatt rendszeresen kihasználnak, ha a kemény stílus miatt szétesnek a kapcsolataid, ha tartós lehangoltság, kimerültség vagy önsértő gondolat jelentkezik. Első lépés lehet a háziorvos vagy a pszichológus.
 
 ## Barátságosság és igazságosság
 
@@ -248,7 +248,7 @@ A barátságosság a kapcsolatokban dől el, ezért a környezet reakciója is s
 
 ## Esetek
 
-Anna, Péter és Klára nem létező emberek. Három lehetséges alakulást mutatnak, a te utad más is lehet.
+Anna, Péter és Klára kitalált emberek, három elképzelhető utat mutatnak; a tiéd eltérhet.
 
 ### Anna, 36 éves, óvónő
 
@@ -318,7 +318,7 @@ Mondatok, amelyekkel kifejezheted a stílusodat vagy kiegészítheted. Nem elő�
 
 ## Gyakorlatok
 
-Négy próba következik. Ha tartós kimerültség, lehangoltság vagy önsértő gondolat lép fel, beszélj meg valakit, akiben bízol, vagy keress szakembert.
+A négy gyakorlat kis kísérlet. Ha közben tartós kimerültség, lehangoltság vagy önsértő gondolat jelentkezik, beszélj valakivel, és keress szakembert.
 
 ### 1. Egy kis nem
 
@@ -356,4 +356,4 @@ Kérj meg valakit egy kis szívességre, és fogadd el viszonzás nélkül. Figy
 
 [kutatás] Hat áttekintésre támaszkodtam: proszociális viselkedés (Thielmann 2020), tanulmányi teljesítmény (Poropat 2009), klinikai állapotok (Kotov 2010), életpálya (Roberts 2006), öröklődés (Vukasović 2015) és jóllét (Anglim 2020). Mind csoportszintű, az okok irányát nem döntik el.
 
-Mire figyelj? A kérdőív rövid, modell-alapú, a fordítás nem validált, a sávok nem normák, szakember pedig nem lektorálta a szöveget; diagnózist nem ad. A barátságosság nem erény és nem hiba. Ha a konfliktuskerülés vagy a gyanakvás miatt tartósan szenvedsz, bántanak vagy kihasználnak, esetleg önsértő gondolataid vannak, fordulj háziorvoshoz vagy pszichológushoz. A Lelki Elsősegély Telefonszolgálat (116-123) bármikor hívható, közvetlen veszélyben a 112.
+Mit érdemes tudni? A kérdőív rövid és modell-alapú, a fordítás nem validált, a sávok nem normák, szakember nem ellenőrizte a szöveget. Diagnózist nem tartalmaz. A barátságosság nem erény és nem gyengeség. Ha tartós kimerültség, lehangoltság vagy ismétlődő kihasználás nehezíti a napokat, keress háziorvost vagy pszichológust. A 116-123 (Lelki Elsősegély) éjjel-nappal hívható, közvetlen veszélyben a 112.

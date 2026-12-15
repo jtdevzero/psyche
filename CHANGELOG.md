@@ -2,6 +2,12 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.12 – Kötődés és sémamódok: tíz fejezet (2026-12-15)
+
+- **Tartalom:** `ecr.anx`, `ecr.avd`, `kotodes.anx`, `kotodes.avo`, `smi.vuln`, `smi.angry`, `smi.impulsive`, `smi.detached`, `smi.punitive`, `smi.demanding`; A-szint, 15/15 szakasz, 3 fiktív eset, 4 gyakorlat. Szószám és közös szöveg: `AUDIT-CONTENT.md`. Lektorálás nem történt. Az SMI és a kötődési kérdőív helyi, rövid változat; a szöveg jelzi, hogy a publikált pszichometria nem vihető át rá.
+- **Források:** 41 új, PubMed-ellenőrzött bejegyzés; a `verify-sources` 131/131-et ellenőrzött.
+- **Szöveg:** kilenc korábbi fejezet (`ysq.ab/ma/ds/ei/sb/ss/us/np`, `bf.A`) zárószakasza és keretmondatai átfogalmazva, mert az új testvérfejezetek miatt a közös szöveg 10% fölé ment.
+
 ## 10.11 – Big Five: öt fejezet (2026-12-15)
 
 - **Tartalom:** `bf.O`, `bf.C`, `bf.E`, `bf.A`, `bf.N` fejezetek, A-szint, 15/15 szakasz, 3 fiktív eset, 4 gyakorlat. Szószám és közös szöveg: `AUDIT-CONTENT.md`. A fejezetek jelzik, hogy az alkalmazás kérdőíve modell-alapú rövid változat, nem hivatalos tételkészlet. Lektorálás nem történt.
