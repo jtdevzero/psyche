@@ -16,7 +16,7 @@ updated: 2026-12-15
 
 [modell] A barátságosság az Öt Faktor modell azon dimenziója, amely az emberekhez való viszonyulásodat írja le: mennyire bízol másokban, mennyire vagy együttműködő, segítőkész, őszinte és együttérző, és mennyire kerülöd a versengést vagy a konfrontációt. Magas pontszámnál a harmónia, a bizalom és a törődés hangsúlyos. Alacsony pontszámnál a nyíltság, a kritikus szemlélet, a versengés és a saját érdek képviselete.
 
-Az eredmény nem a jóságodat méri. Aki barátságos, az is kihasználható; aki „kemény”, az is lehet méltányos. A tartomány 12 és 60 közötti, a sávok a felület saját megállapodásai.
+A pontszám nem az erkölcsi értéked: a barátságos is kihasználható, a „kemény” is lehet igazságos. Az összeg 12 és 60 közé esik, a sávokat a felület állapította meg.
 
 [magyarázat] A barátságosság nem azonos a függőséggel és a konfliktuskerüléssel, bár ezekkel összefonódhat, és nem azonos a naivitással sem: a bizalom tudatos is lehet.
 
@@ -26,7 +26,7 @@ Az eredmény nem a jóságodat méri. Aki barátságos, az is kihasználható; a
 
 Ennek a tartománynak a tételei hat területet érintenek, területenként kettőt: a bizalmat, az őszinteséget, az önzetlenséget, az együttműködést, a szerénységet és az együttérzést. Az 1–5-ös válaszok összege 12 és 60 között alakul.
 
-A kérdőív a Big Five IPIP-féle szerkezetét követi, de nem a hivatalos NEO-sor; a magyar mondatok fordítását nem vizsgálták, ezért a 22–30–42–50-es határok csak a skála terjedelméből adódó megállapodások, és nem mutatják, hol állsz másokhoz képest.
+Ez az IPIP szerkezetét követő rövid változat, nem a hivatalos NEO-sor. A magyar fordítást nem vizsgálták, így a 22–30–42–50-es határok csupán a skála méretéből adódnak, és nem mondják meg, hol állsz másokhoz képest.
 
 A skála nem azt méri, hogy valóban jól bánsz-e másokkal. Az önbeszámoló azt tükrözi, milyennek látod magad: ez kényes terület, mert a legtöbben barátságosabbnak szeretnék látni magukat. A pontszám nem jelzi a segítő szakmákhoz való alkalmasságot, és nem mond ítéletet erkölcsi értékedről. Egy konfliktusos időszak is átmenetileg lehúzhatja az értéket.
 
@@ -50,7 +50,7 @@ Az eredmény értelmezésénél érdemes külön nézni a bizalmat és az együt
 
 ## Honnan alakulhat ki {d}
 
-A kérdőívből nem derül ki, nálad miért épp ilyen a barátságosság. Az alábbi lehetséges utak keveredhetnek, de egyikről sem állítható, hogy rád igaz.
+Hogy nálad miért pont ilyen a barátságosság, a kérdőívből nem derül ki. A lehetséges utak összeadódhatnak, de egyik sem biztos.
 
 [kutatás] A személyiségre vonatkozó, több mint százezer résztvevős metaanalízis szerint a személyiségi különbségek 40%-a magyarázható genetikai tényezőkkel, a többit a környezet teszi ki (Vukasović és Bratko, 2015). Az ikervizsgálatok magasabb (0,47), a család- és örökbefogadási vizsgálatok alacsonyabb (0,22) becslést adtak.
 
@@ -318,7 +318,7 @@ Mondatok, amelyekkel kifejezheted a stílusodat vagy kiegészítheted. Nem elő�
 
 ## Gyakorlatok
 
-A négy gyakorlat kis kísérlet. Ha közben tartós kimerültség, lehangoltság vagy önsértő gondolat jelentkezik, beszélj valakivel, és keress szakembert.
+Apró kísérletek következnek. Ha közben tartós kimerültség, levertség vagy önsértő gondolat jelentkezik, beszélj meg valakit, és kérj szakmai segítséget.
 
 ### 1. Egy kis nem
 
@@ -356,4 +356,4 @@ Kérj meg valakit egy kis szívességre, és fogadd el viszonzás nélkül. Figy
 
 [kutatás] Hat áttekintésre támaszkodtam: proszociális viselkedés (Thielmann 2020), tanulmányi teljesítmény (Poropat 2009), klinikai állapotok (Kotov 2010), életpálya (Roberts 2006), öröklődés (Vukasović 2015) és jóllét (Anglim 2020). Mind csoportszintű, az okok irányát nem döntik el.
 
-Mit érdemes tudni? A kérdőív rövid és modell-alapú, a fordítás nem validált, a sávok nem normák, szakember nem ellenőrizte a szöveget. Diagnózist nem tartalmaz. A barátságosság nem erény és nem gyengeség. Ha tartós kimerültség, lehangoltság vagy ismétlődő kihasználás nehezíti a napokat, keress háziorvost vagy pszichológust. A 116-123 (Lelki Elsősegély) éjjel-nappal hívható, közvetlen veszélyben a 112.
+Végszó a korlátokról: rövid, modell-alapú kérdőív, nem validált fordítás, nem norma a sáv, a szöveget szakember nem nézte át, diagnózist nem ad. A barátságosság sem erény, sem gyengeség. Ha tartós kimerültség, lehangoltság vagy ismétlődő kihasználás nehezíti a napokat, fordulj háziorvoshoz vagy pszichológushoz. A Lelki Elsősegély (116-123) éjjel-nappal hívható; közvetlen veszélyben 112.

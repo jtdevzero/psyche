@@ -276,7 +276,7 @@ Példák arra, hogyan lehet másképp megfogalmazni a gondolataidat. Nem előír
 
 ## Gyakorlatok
 
-Kis kísérletek következnek. Ha a negatív gondolatok mellé tartós reménytelenség, értéktelenség vagy önsértő késztetés társul, ne várj: keress orvost, pszichológust vagy bizalmas embert, hívd a 116-123-at, közvetlen veszélyben a 112-t.
+A kísérletek kicsik és kipróbálhatók. Ha közben a borúlátás mély reménytelenségbe fordul, vagy önbántó gondolat bukkan fel, ne maradj egyedül vele: kérj emberi segítséget.
 
 ### 1. Három jó dolog
 
@@ -314,4 +314,4 @@ Naponta egyszer, amikor valami jó történik, állj meg egy percre, és figyeld
 
 [kutatás] Két metaanalízisre támaszkodtam: az egyik a rágódást hasonlította össze depressziós és bipoláris zavarban (12 vizsgálat, 2071 fő), a másik a sémák és a depresszió kapcsolatát vizsgálta fiataloknál (24 vizsgálat). Csoportszintű adatok, az ok-okozati irányt nem döntik el. A rágódás nem egyenlő a negativizmus sémával, és a pontszám betegséget nem jelez.
 
-Mit érdemes még tudni? A szöveg saját szerkesztésű, szakember nem lektorálta, diagnózist nem mond, a sávok nem klinikai küszöbök. Ha heteken át lehangolt, reménytelen vagy, romlik az alvásod, az étvágyad vagy a munkád, vagy önsértő gondolat jön, szólj háziorvosnak, pszichológusnak vagy bizalmas embernek. A 116-123 (Lelki Elsősegély) éjjel-nappal hívható, közvetlen veszélyben a 112.
+Ami a szövegen kívül marad: nincs mögötte szakmai lektorálás, nem mond diagnózist, a sávok a felület saját beosztásai. Ha hetek óta lehangolt vagy reménytelen vagy, az alvásod, az étvágyad vagy a munkád megsínyli, esetleg önsértő gondolatok is megjelennek, beszélj háziorvosoddal, pszichológussal vagy egy közeli emberrel. Éjjel-nappal hívható: 116-123 (Lelki Elsősegély). Közvetlen veszélyben: 112.

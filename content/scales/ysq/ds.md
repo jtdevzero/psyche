@@ -128,7 +128,7 @@ A fenntartó kör közös vonása, hogy a védekezés elejét veszi annak, hogy 
 
 **Kudarc.** A kudarc sémája a teljesítményről szól, a szégyené az értékről. A kettő gyakran együtt jár, de más: aki sikeres, még szégyellheti magát.
 
-**Tartósan alacsony hangulat.** Ha a szégyenhez tartós levertség, érdeklődésvesztés, reménytelenség vagy önsértő gondolatok társulnak, ez már nem csak séma-kérdés. Fordulj háziorvoshoz vagy pszichológushoz, és szükség esetén hívd a 116-123-at.
+**Hosszan tartó levertség.** Ha a szégyen mellé heteken át tartó üresség, érdeklődésvesztés, kilátástalanság vagy önsértő gondolat jön, a kérdés már túlmutat a sémán. Szólj háziorvosnak vagy pszichológusnak; sürgős esetben a 116-123 hívható.
 
 **Testképzavar vagy evészavar.** Ha a szégyen elsősorban a testtel, evéssel vagy súlylyal kapcsolatos, és ez uralja a mindennapokat, érdemes szakemberhez fordulni.
 
@@ -140,7 +140,7 @@ A számítás egyszerű átlag. A 2,7 és a 4,3 körüli határt a skála harmad
 
 **Közepes.** Bizonyos helyzetekben (munka, külső, kapcsolatok) erősebb a belső ítélő, máshol nem. Érdemes megfigyelni, melyik területen jelentkezik leginkább, és kitől félsz a legjobban a megítéléstől.
 
-**Magas.** A szégyen gyakran jelen van, és befolyásolja a döntéseidet vagy a kapcsolataidat. Ez nem azt jelenti, hogy valóban hibás vagy, és nem is betegség. Azt jelzi, hogy ez a téma sokat vesz el az energiádból, és megérheti, hogy bizalmas emberrel vagy szakemberrel beszélj róla. A kérdőív a pillanatnyi állapotodat rögzíti: egy közelmúltbeli megaláztatás, kudarc vagy szakítás is magasabbra tolhatja.
+**Magas.** A szégyen sok döntésedre és kapcsolatodra rányomja a bélyegét. Ez nem bizonyíték arra, hogy tényleg hibás vagy, és nem betegségjel; inkább azt mutatja, hogy a téma sok erődet lefoglalja, és érdemes lehet megbeszélni egy bizalmas emberrel vagy szakemberrel. A kérdőív pillanatnyi állapotot ír le: egy friss megszégyenülés, kudarc vagy szakítás átmenetileg feljebb viheti az eredményt.
 
 ## Esetek
 
@@ -257,8 +257,8 @@ A szégyen természete, hogy elrejtésre késztet, a rejtőzködés viszont fenn
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet kutatási állításai a hivatkozott vizsgálatokra támaszkodnak: a szégyen és a depressziós tünetek összefüggésére (108 vizsgálat összegzése), az önegyüttérzés és a pszichés tünetek kapcsolatára (14 vizsgálat, 20 minta, r = −0,54), az önkritika és a szégyen szerepére evészavarban, a kapcsolat megszakadásához és elutasításhoz kötődő sémák és a serdülőkori problémák kapcsolatára, valamint az együttérzésen alapuló beavatkozások hatására.
+[kutatás] Az itt hivatkozott vizsgálatok sorra: a szégyen és a depresszió kapcsolata (108 vizsgálatot összegző elemzés), az önegyüttérzés és a lelki tünetek kapcsolata (14 vizsgálat, 20 minta, r = −0,54), az önkritika és a szégyen az evészavarokban, az elutasításhoz és kapcsolatvesztéshez köthető sémák és a serdülőkori nehézségek összefüggése, végül az együttérzés-alapú beavatkozások hatása.
 
 [kutatás] Az együttérzésalapú beavatkozásokat 21 randomizált vizsgálat (1285 résztvevő) összegzése szerint az önegyüttérzés (d = 0,70) és a depresszió (d = 0,64) mutatói a kontrollcsoporthoz képest kedvezően változtak. A szerzők szerint a bizonyítékok jórészt kis mintákra épülnek. A sématerápia személyiségzavarokban mért hatásáról szóló metaanalízis kis-közepes átlagos hatást talált (g = 0,359). Egyik sem önismereti kérdőívről szól, és nem bizonyítja, hogy egy gyakorlat vagy egy fejezet ugyanilyen hatást hoz.
 
-Határok. A fordítás saját, a tételeket külön nem vizsgálta senki, szakember nem olvasta át, a sávok a felület megállapodásai. A szégyenkutatások jórészt egyszeri, önbeszámolós felmérések, ezért az okokról keveset mondanak. Az írás nem diagnózis és nem terápia. Ha a szégyen mellé tartós reménytelenség, önsértő gondolat vagy a napokat megbénító levertség kerül, szólj háziorvosnak vagy pszichológusnak. Éjjel-nappal hívható a 116-123 (Lelki Elsősegély), közvetlen veszélyben a 112.
+Mielőtt továbbmész: ez nem klinikai eszköz. A magyar tételeket senki nem ellenőrizte egyenként, a sávokat a felület állította be. A szégyenről szóló kutatások jórészt kérdőíves pillanatfelvételek, ezért nem döntik el, mi miből következik. Ha a szégyen mellett heteken át tartó reménytelenséget, önsértő gondolatot vagy cselekvésképtelen levertséget érzékelsz, mondd el háziorvosodnak vagy pszichológusnak. A Lelki Elsősegély Telefonszolgálat éjjel-nappal a 116-123-on érhető el; közvetlen életveszélynél 112.

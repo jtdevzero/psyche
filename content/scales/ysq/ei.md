@@ -24,7 +24,7 @@ A pontszám azt mutatja, mennyire ismerős számodra ez a belső szabály. Nem m
 
 ## Mit mér a skála, és mit nem {d}
 
-A tételek azt kérdezik, mennyire tartod nehéznek vagy kockázatosnak az érzelmeid kimutatását, és mennyire tartod értéknek a visszafogottságot, az önuralmat, a józanságot. Hatfokú válaszokból átlag készül. Az alap Young sématerápiás elmélete; a magyar szöveg helyi fordítás, tételenként még nem vetették össze az angol eredetivel.
+A kérdések azt tapogatják, mennyire érzed kockázatosnak vagy nehéznek az érzések megmutatását, és mennyire becsülöd a józanságot, az önuralmat, a visszafogottságot. Hat fokú válaszokból átlag lesz. Elméleti alapja Young sématerápiája; a magyar mondatok helyi fordítások, az angol eredetivel tételenként nem vetették össze őket.
 
 A pontszám nem állítja, hogy nincsenek érzéseid, és nem azonos az érzelmi tompasággal vagy az alexitímiával, amelyek más jelenségek. Nem klinikai kategória, és nem mond ítéletet a kapcsolataid minőségéről. A kérdőív a pillanatnyi hozzáállást méri: egy nehéz időszak vagy egy új közeg megváltoztathatja.
 
@@ -42,7 +42,7 @@ A séma két lépésben dolgozik. Először egy érzés vagy késztetés jelentk
 
 ## Honnan alakulhat ki {d}
 
-Az eredet felől a kérdőív nem ad választ. Az alábbiak lehetséges útvonalak, amelyek kombinálódhatnak, és egyikük sem biztos magyarázat.
+Az eredetről a kérdőív nem mond semmit. Ami következik, csak lehetséges útvonal; több is összeadódhat, és egyik sem biztos.
 
 [modell] Az elmélet szerint a séma olyan környezetben erősödhet, ahol az érzelemkifejezést csendes vagy hangos elutasítás követte: kinevették, megszégyenítették, „hisztinek” nevezték, vagy a családban a fegyelem és a józan viselkedés volt az érték. Máskor nem a büntetés, hanem a minta tanít: ha a felnőttek maguk sem mutattak érzelmet, a gyerek azt a következtetést vonhatja le, hogy ez így természetes. Egy harmadik út a védekezés: aki egyszer azt tapasztalta, hogy az érzelem kiszolgáltatottá teszi, megtanulhatta elrejteni.
 
@@ -168,17 +168,17 @@ Ha az érzelmek visszatartása mellett tartós lehangoltság, feszültségtől v
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Egy 1–6 közötti átlag az eredmény. A sávhatárokat a tartomány szélső harmadai adják (2,7 és 4,3); ezek helyi megállapodások, nem publikált határértékek.
+Az eredmény az 1–6 közötti átlag. A határokat (2,7 és 4,3) a felület rajzolta meg a skála szélső harmadai szerint; nem publikált értékek.
 
 **Alacsony.** Többnyire szabadon kifejezed az érzéseidet, és nem félsz tőlük. Az érzelmi nyitottság helyzetfüggő, ezért ez sem jelenti, hogy mindig mindent meg kell osztani.
 
 **Közepes.** Egyes helyzetekben (munka, idegenek) visszafogod magad, máshol (otthon, barátoknál) nyitottabb vagy. Érdemes kideríteni, hol és kivel érzed a legnagyobb gátat.
 
-**Magas.** A visszafogás sokszor szabálynak érződik, és befolyásolja a kapcsolataidat. Ez nem hiba és nem diagnózis; azt jelzi, hogy érdemes lépésenként gyakorolni a kifejezést.
+**Magas.** A visszafogás szinte szabálynak érződik, és formálja a kapcsolataidat. Nem hiba, nem diagnózis; azt mutatja, hogy a kifejezést érdemes apró lépésekben gyakorolni.
 
 ## Esetek
 
-A három történet fiktív, nem valós emberekről szól. A példák célja az, hogy a mintát meg lehessen ismerni, nem pedig az, hogy a saját helyzetedet beleolvasd.
+Az alábbi három történet kitalált, valós személyre nem utal; arra szolgál, hogy felismerj egy mintát, nem arra, hogy ráhúzd a saját helyzetedre.
 
 ### Gergely, 41 éves, mérnök
 
@@ -287,4 +287,4 @@ Válassz egy biztonságos embert, és mondj neki naponta egyetlen érzést vagy 
 
 [kutatás] A fejezet három 2026-os áttekintésre épül: az érzelemkifejezési rugalmasság és a mentális egészség kapcsolatáról (29 vizsgálat), a gyermekkori érzelmi bántalmazás és a felnőttkori érzelemszabályozás összefüggéséről (124 minta) és az érzelemszabályozási nehézségekről a pszichiátriai állapotokban (188 vizsgálat). Mindhárom csoportszintű, nagyrészt keresztmetszeti adat; egyéni életútra nem vonatkoztatható, és az okok irányát nem döntik el.
 
-Végül a korlátok: a fordítás saját, lektor nem látta, a sávokat mi húztuk meg, nem norma. Diagnózist nem mond. Ha az elfojtott érzések mellett tartós reménytelenség, önsértő gondolat vagy elviselhetetlen feszültség van, kérj segítséget háziorvostól, pszichológustól vagy valakitől, akiben bízol. Hívható a 116-123 (Lelki Elsősegély, éjjel-nappal), közvetlen veszélyben a 112.
+Mit nem tud ez a fejezet? Nem diagnosztizál, lektor nem olvasta, és a sávok a felület saját húzásai. Ha a visszatartott érzések mellé elviselhetetlen feszültség, kilátástalanság vagy önsértés gondolata társul, szólj háziorvosnak, pszichológusnak vagy olyannak, akiben bízol. Segélyvonal: Lelki Elsősegély, 116-123, a nap bármely órájában. Azonnali veszélyben a 112 a megfelelő szám.

@@ -24,7 +24,7 @@ A pontszám azt jelzi, hogy a belső „többet kell” hang mennyire ismerős n
 
 ## Mit mér a skála, és mit nem {d}
 
-Amit a tételek firtatnak: mennyire érzed úgy, hogy mindig többet kellene nyújtanod, mennyire nehezen állsz meg, és mennyire szigorúan ítéled meg a saját vagy mások hibáit. A hatfokú válaszokból átlag készül. Az elméleti háttér Young sématerápiás modellje; a magyar szöveg helyi fordítás, az angol eredetivel tételenként még nem vetették össze.
+A kérdések arra irányulnak, mennyire érzed, hogy mindig többet kellene nyújtanod, mennyire nehéz megállnod és pihenned, és mennyire kíméletlen vagy a hibáiddal szemben. Az átlag adja az eredményt.
 
 A pontszám nem azonos a perfekcionizmus klinikai fogalmával, és nem a teljesítményed minőségét méri. Nem jelent kényszerbetegséget vagy evészavart, és nem diagnózis. A kérdőív a jelenlegi belső nyomást rögzíti, amelyet a munkahelyi vagy tanulmányi időszak jelentősen megváltoztathat.
 
@@ -42,7 +42,7 @@ A mérce emellett kétféleképpen is tartósan megmaradhat: vagy a hajtás jár
 
 ## Honnan alakulhat ki {d}
 
-A kérdőív az eredetről nem mond semmit. Ami következik, csak lehetséges út, ezek keveredhetnek, és egyik sem biztos magyarázat.
+Az eredetet a kérdőív nem tárja fel. A következők lehetséges utak, összeadódhatnak, de egyik sem biztos.
 
 [modell] Az elmélet szerint a séma olyan környezetből táplálkozhat, ahol a szeretet, az elismerés vagy a biztonság a teljesítményhez kötődött: a jó jegy, a rendes viselkedés, a példás gyerek volt a jutalom. Máshol a minta a felnőtt mércéje volt: egy szigorú, maga is hajtott szülő vagy tanár, aki nem tudott pihenni, és ezt várta másoktól is. Egy harmadik út a kiszolgáltatottság elleni védekezés: aki úgy tanulta meg, hogy a hiba veszélyes, a tökéletességgel próbálhatja kivédeni a kritikát.
 
@@ -53,6 +53,8 @@ A kérdőív az eredetről nem mond semmit. Ami következik, csak lehetséges ú
 A séma gyakran észrevétlenül nő hozzá a személyiséghez. Aki gyerekkora óta így működik, a magas mércét nem szabálynak, hanem a „normális” állapotnak éli meg, és a pihenést vagy az engedékenységet gyengeségnek látja. Ezért sokan nem a szigort, hanem a következményeit veszik észre először: a kimerültséget, a feszültséget vagy azt, hogy a környezetük óvatosan viselkedik velük.
 
 [magyarázat] Fontos különbség, hogy a séma nem a teljesítményt kritizálja, hanem a mércéhez kötött értéket. Teljesen jól lehet valaki céltudatos, pontos és eredményes úgy is, hogy nem a belső kényszer hajtja.
+
+A mércék útjai ugyancsak keveredhetnek. Aki úgy tapasztalta, hogy az elismerés a teljesítményhez kötött, később belsővé teheti a szigort. Aki versengő vagy kritikus közegben nőtt fel, a hibát veszélyesnek érezheti. Az is lehet, hogy a felelősségteljes példakép tökéletességnek látszó mércét mutatott. Ezek lehetséges magyarázatok, nem bizonyítékok arra, hogy veled ez történt, és a hajtás sokszor valódi eredményeket is hozott.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -176,7 +178,7 @@ Sokan úgy érzik, hogy az erősségeikhez tartozik a mérce, és ezért félnek
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az eredmény 1 és 6 közötti átlag. A sávokat a skála szélső harmadai jelölik (2,7 és 4,3): ez helyi megállapodás, nem publikált határérték.
+Az átlag 1–6 közé esik; a 2,7 és a 4,3 helyi megállapodás a skála szélső harmadai alapján, nem klinikai küszöb.
 
 **Alacsony.** Többnyire reális követelményeid vannak, és elég jónak érzed az eredményt. Nem jelent közömbösséget: képes vagy célokat kitűzni, de nem hajszolod magad.
 
@@ -296,4 +298,4 @@ Szánj egy időablakot olyan tevékenységre, amelynek nincs célja: séta, zene
 
 [kutatás] A fejezet három 2024–2026-os áttekintésre épül: a perfekcionista énbemutatás és a pszichés tünetek kapcsolatáról (30 vizsgálat), a perfekcionizmus idő szerinti változásáról (307 minta) és a perfekcionizmus és az önértékelés összefüggéséről (83 cikk). Mindhárom csoportszintű adat, nagyrészt főiskolás vagy egyetemista mintával, és az okok irányát nem döntik el. A magyar populációra való érvényességük nem ismert.
 
-A határok: a szöveg saját fordítású, lektor nem látta, a sávok a mi döntéseink. Nem diagnosztizál. Ha a hajtás mellett tartós kimerültség, reménytelenség vagy önsértő gondolat is van, beszélj háziorvossal, pszichológussal vagy olyannal, akiben megbízol. A 116-123 éjjel-nappal hívható (Lelki Elsősegély), közvetlen veszélyben a 112.
+Ami még fontos: saját fordítás, lektor nélkül, a sávok a felület beosztásai, diagnózis nincs. Ha a hajtás mellett hosszan tartó kimerültség, kilátástalanság vagy önsértő gondolat is van, beszélj háziorvossal, pszichológussal vagy megbízható emberrel. Éjjel-nappal hívható a Lelki Elsősegély (116-123); azonnali veszélyben 112.

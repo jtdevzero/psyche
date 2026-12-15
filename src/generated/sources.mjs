@@ -785,5 +785,383 @@ export const sources8={
   "Áttekintő tanulmány",
   "17201590",
   2006
+ ],
+ "hallion2018": [
+  "Hallion és mtsai · Psychometric Properties of the Difficulties in Emotion Regulation Scale (DERS) and Its Short Forms in Adults With Emotional Disorders",
+  "Mérőeszköz-vizsgálat (427 kezelést kereső felnőtt)",
+  "29725312",
+  2018
+ ],
+ "raimondi2024": [
+  "Raimondi és mtsai · Meta-analysis of the Difficulties in Emotion Regulation Scale and its short forms: A two-part study",
+  "Metaanalízis és megerősítő vizsgálat",
+  "38630901",
+  2024
+ ],
+ "gouveia2022": [
+  "Gouveia és mtsai · The Difficulties in Emotion Regulation Scale - Short Form (DERS-SF): psychometric properties and invariance between genders",
+  "Mérőeszköz-vizsgálat (portugál változat, 646 fő)",
+  "35522349",
+  2022
+ ],
+ "hofmann2012": [
+  "Hofmann és mtsai · Emotion dysregulation model of mood and anxiety disorders",
+  "Elméleti áttekintés",
+  "22430982",
+  2012
+ ],
+ "campbellsills2006": [
+  "Campbell-Sills és mtsai · Acceptability and suppression of negative emotion in anxiety and mood disorders",
+  "Kísérleti vizsgálat (60 klinikai és 30 kontrollszemély)",
+  "17144750",
+  2006
+ ],
+ "ford2018": [
+  "Ford és mtsai · The psychological health benefits of accepting negative emotions and thoughts: Laboratory, diary, and longitudinal evidence",
+  "Három vizsgálat (kérdőíves, laboratóriumi, követéses)",
+  "28703602",
+  2018
+ ],
+ "shallcross2010": [
+  "Shallcross és mtsai · Let it be: Accepting negative emotional experiences predicts decreased negative affect and depressive symptoms",
+  "Két vizsgálat (női minták)",
+  "20566191",
+  2010
+ ],
+ "aldao2010": [
+  "Aldao és Nolen-Hoeksema · Specificity of cognitive emotion regulation strategies: a transdiagnostic examination",
+  "Empirikus vizsgálat (252 egyetemista)",
+  "20591413",
+  2010
+ ],
+ "aldao2013": [
+  "Aldao és Nolen-Hoeksema · One versus many: capturing the use of multiple emotion regulation strategies in response to an emotion-eliciting stimulus",
+  "Rövid kísérleti beszámoló",
+  "23130665",
+  2013
+ ],
+ "nolenhoeksema2008": [
+  "Nolen-Hoeksema és mtsai · Rethinking Rumination",
+  "Elméleti áttekintés",
+  "26158958",
+  2008
+ ],
+ "wahl2019": [
+  "Wahl és mtsai · Is repetitive negative thinking a transdiagnostic process? A comparison of key processes of RNT in depression, generalized anxiety disorder, obsessive-compulsive disorder, and community controls",
+  "Összehasonlító vizsgálat (153 fő)",
+  "30851652",
+  2019
+ ],
+ "gilbert1998": [
+  "Gilbert és mtsai · Immune neglect: a source of durability bias in affective forecasting",
+  "Hat kísérleti vizsgálat",
+  "9781405",
+  1998
+ ],
+ "bonanno2013": [
+  "Bonanno és Burton · Regulatory Flexibility: An Individual Differences Perspective on Coping and Emotion Regulation",
+  "Elméleti áttekintés",
+  "26173226",
+  2013
+ ],
+ "sheppes2011": [
+  "Sheppes és mtsai · Emotion-regulation choice",
+  "Három kísérleti vizsgálat",
+  "21960251",
+  2011
+ ],
+ "matthews2021": [
+  "Matthews és mtsai · Identifying the determinants of emotion regulation choice: a systematic review with meta-analysis",
+  "Szisztematikus áttekintés és metaanalízis",
+  "34165040",
+  2021
+ ],
+ "abramowitz2001": [
+  "Abramowitz és mtsai · Paradoxical effects of thought suppression: a meta-analysis of controlled studies",
+  "Metaanalízis",
+  "11434226",
+  2001
+ ],
+ "yakin2023": [
+  "Yakın és Arntz · Understanding the reparative effects of schema modes: an in-depth analysis of the healthy adult mode",
+  "Kvalitatív interjúvizsgálat (10 fő)",
+  "37941965",
+  2023
+ ],
+ "vandonzel2026": [
+  "van Donzel és mtsai · Positive Constructs in Schema Therapy: A Scoping Review",
+  "Feltáró áttekintés (scoping review)",
+  "41734134",
+  2026
+ ],
+ "videler2020": [
+  "Videler és mtsai · Positive schemas in schema therapy with older adults: clinical implications and research suggestions",
+  "Szakirodalmi áttekintés esetbemutatóval",
+  "32153260",
+  2020
+ ],
+ "farley2021": [
+  "Farley és mtsai · An Investigation Into the Relationship Between Playfulness and Well-being in Australian Adults: An Exploratory Study",
+  "Keresztmetszeti kérdőíves vizsgálat (175 fő)",
+  "32723209",
+  2021
+ ],
+ "carey2026": [
+  "Carey és mtsai · The Association Between Playful Physical Activity and Psychological Well-Being in Adults",
+  "Keresztmetszeti kérdőíves vizsgálat (345 fő)",
+  "43057684",
+  2026
+ ],
+ "fredrickson2001": [
+  "Fredrickson · The role of positive emotions in positive psychology. The broaden-and-build theory of positive emotions",
+  "Elméleti áttekintés",
+  "11315248",
+  2001
+ ],
+ "garland2010": [
+  "Garland és mtsai · Upward spirals of positive emotions counter downward spirals of negativity: insights from the broaden-and-build theory and affective neuroscience on the treatment of emotion dysfunctions and deficits in psychopathology",
+  "Elméleti áttekintés",
+  "20363063",
+  2010
+ ],
+ "chen2026": [
+  "Chen és mtsai · Effectiveness of savoring interventions: A systematic review and meta-analysis of randomized controlled trials",
+  "Metaanalízis (20 RCT)",
+  "41797412",
+  2026
+ ],
+ "bolier2013": [
+  "Bolier és mtsai · Positive psychology interventions: a meta-analysis of randomized controlled studies",
+  "Metaanalízis (39 vizsgálat)",
+  "23390882",
+  2013
+ ],
+ "kashdan2009": [
+  "Kashdan és mtsai · The Curiosity and Exploration Inventory-II: Development, Factor Structure, and Psychometrics",
+  "Pszichometriai vizsgálat",
+  "20160913",
+  2009
+ ],
+ "lydonstaley2020": [
+  "Lydon-Staley és mtsai · Within-person variability in curiosity during daily life and associations with well-being",
+  "Naplóvizsgálat (167 fő, 21 nap)",
+  "31519052",
+  2020
+ ],
+ "zessin2015": [
+  "Zessin és mtsai · The Relationship Between Self-Compassion and Well-Being: A Meta-Analysis",
+  "Metaanalízis (79 minta)",
+  "26311196",
+  2015
+ ],
+ "neff2013": [
+  "Neff és Germer · A pilot study and randomized controlled trial of the mindful self-compassion program",
+  "Pilot és randomizált kontrollált vizsgálat",
+  "23070875",
+  2013
+ ],
+ "lieberman2007": [
+  "Lieberman és mtsai · Putting feelings into words: affect labeling disrupts amygdala activity in response to affective stimuli",
+  "Képalkotó (fMRI) vizsgálat",
+  "17576282",
+  2007
+ ],
+ "grossmann2014": [
+  "Grossmann és Kross · Exploring Solomon's paradox: self-distancing eliminates the self-other asymmetry in wise reasoning about close relationships in younger and older adults",
+  "Kísérletek (3 vizsgálat, 693 fő)",
+  "24916084",
+  2014
+ ],
+ "grossmann2017": [
+  "Grossmann · Wisdom in Context",
+  "Elméleti áttekintés",
+  "28346113",
+  2017
+ ],
+ "grossmann2019": [
+  "Grossmann és mtsai · Wise reasoning benefits from emodiversity, irrespective of emotional intensity",
+  "Megfigyeléses, napló- és kísérleti vizsgálatok (3678 fő)",
+  "30688474",
+  2019
+ ],
+ "grossmann2021": [
+  "Grossmann és mtsai · Training for Wisdom: The Distanced-Self-Reflection Diary Method",
+  "Előre regisztrált követéses kísérletek (555 fő)",
+  "33539229",
+  2021
+ ],
+ "guo2022": [
+  "Guo · Reflect on emotional events from an observer's perspective: a meta-analysis of experimental studies",
+  "Metaanalízis (48 vizsgálat)",
+  "36256910",
+  2022
+ ],
+ "butler2003": [
+  "Butler és mtsai · The social consequences of expressive suppression",
+  "Kísérletek (2 vizsgálat)",
+  "12899316",
+  2003
+ ],
+ "dryman2018": [
+  "Dryman és Heimberg · Emotion regulation in social anxiety and depression: a systematic review of expressive suppression and cognitive reappraisal",
+  "Szisztematikus áttekintés",
+  "30064053",
+  2018
+ ],
+ "kuang2025": [
+  "Kuang és mtsai · The Mental Health Implications of People-Pleasing: Psychometric Properties and Latent Profiles of the Chinese People-Pleasing Questionnaire",
+  "Mérőeszköz-vizsgálat (2203 egyetemista)",
+  "40312075",
+  2025
+ ],
+ "prefit2019": [
+  "Prefit és mtsai · Emotion regulation across eating pathology: A meta-analysis",
+  "Metaanalízis",
+  "31479694",
+  2019
+ ],
+ "borm2025": [
+  "Borm és mtsai · Binge eating as emotion regulation? A meta-analysis of ecological momentary assessment studies",
+  "Metaanalízis",
+  "40768884",
+  2025
+ ],
+ "shahidin2022": [
+  "Shahidin és mtsai · The Relationship between Emotion Regulation (ER) and Problematic Smartphone Use (PSU): A Systematic Review and Meta-Analyses",
+  "Szisztematikus áttekintés és metaanalízis",
+  "36497921",
+  2022
+ ],
+ "khantzian1997": [
+  "Khantzian · The self-medication hypothesis of substance use disorders: a reconsideration and recent applications",
+  "Elméleti áttekintés",
+  "9385000",
+  1997
+ ],
+ "bresin2021": [
+  "Bresin és Mekawi · The \"Why\" of Drinking Matters: A Meta-Analysis of the Association Between Drinking Motives and Drinking Outcomes",
+  "Metaanalízis",
+  "33206387",
+  2021
+ ],
+ "andersen2023": [
+  "Andersen és mtsai · The prevalence of workaholism: a systematic review and meta-analysis",
+  "Szisztematikus áttekintés és metaanalízis",
+  "38023019",
+  2023
+ ],
+ "bowen2014": [
+  "Bowen és mtsai · Relative efficacy of mindfulness-based relapse prevention, standard relapse prevention, and treatment as usual for substance use disorders: a randomized clinical trial",
+  "Randomizált klinikai vizsgálat",
+  "24647726",
+  2014
+ ],
+ "smith2026": [
+  "Smith és mtsai · Emotion Regulation and Aggression: A Systematic Review and Meta-Analysis",
+  "Szisztematikus áttekintés és metaanalízis",
+  "41424362",
+  2026
+ ],
+ "cheng2013": [
+  "Cheng és mtsai · Two ways to the top: evidence that dominance and prestige are distinct yet viable avenues to social rank and influence",
+  "Empirikus vizsgálat",
+  "23163747",
+  2013
+ ],
+ "baumeister1996": [
+  "Baumeister és mtsai · Relation of threatened egotism to violence and aggression: the dark side of high self-esteem",
+  "Elméleti áttekintés",
+  "8650299",
+  1996
+ ],
+ "tangney1996": [
+  "Tangney és mtsai · Relation of shame and guilt to constructive versus destructive responses to anger across the lifespan",
+  "Empirikus vizsgálat",
+  "8636899",
+  1996
+ ],
+ "polman2007": [
+  "Polman és mtsai · A meta-analysis of the distinction between reactive and proactive aggression in children and adolescents",
+  "Metaanalízis",
+  "17340178",
+  2007
+ ],
+ "pincus2010": [
+  "Pincus és Lukowitsky · Pathological narcissism and narcissistic personality disorder",
+  "Áttekintő tanulmány",
+  "20001728",
+  2010
+ ],
+ "miller2011": [
+  "Miller és mtsai · Grandiose and vulnerable narcissism: a nomological network analysis",
+  "Empirikus vizsgálat (faktorelemzés, 858 fő; 238 egyetemista)",
+  "21204843",
+  2011
+ ],
+ "krizan2018": [
+  "Krizan és Herlache · The Narcissism Spectrum Model: A Synthetic View of Narcissistic Personality",
+  "Elméleti áttekintés",
+  "28132598",
+  2018
+ ],
+ "cain2008": [
+  "Cain és mtsai · Narcissism at the crossroads: phenotypic description of pathological narcissism across clinical theory, social/personality psychology, and psychiatric diagnosis",
+  "Áttekintő tanulmány",
+  "18029072",
+  2008
+ ],
+ "brummelman2015": [
+  "Brummelman és mtsai · Origins of narcissism in children",
+  "Longitudinális vizsgálat (565 gyerek)",
+  "25775577",
+  2015
+ ],
+ "rogoza2018": [
+  "Rogoza és mtsai · The Bright, the Dark, and the Blue Face of Narcissism: The Spectrum of Narcissism in Its Relations to the Metatraits of Personality, Self-Esteem, and the Nomological Network of Shyness, Loneliness, and Empathy",
+  "Keresztmetszeti vizsgálat (314 fő)",
+  "29593627",
+  2018
+ ],
+ "kaufman2016": [
+  "Kaufman és mtsai · The Difficulties in Emotion Regulation Scale Short Form (DERS-SF): Validation and Replication in Adolescent and Adult Samples",
+  "Mérőeszköz-vizsgálat (5 minta)",
+  "41522882",
+  2016
+ ],
+ "dieckmann2015": [
+  "Dieckmann és Behary · Schema Therapy: An Approach for Treating Narcissistic Personality Disorder",
+  "Elméleti áttekintés (német nyelvű)",
+  "26327479",
+  2015
+ ],
+ "bjureberg2016": [
+  "Bjureberg és mtsai · Development and Validation of a Brief Version of the Difficulties in Emotion Regulation Scale: The DERS-16",
+  "Mérőeszköz-vizsgálat",
+  "27239096",
+  2016
+ ],
+ "back2013": [
+  "Back és mtsai · Narcissistic admiration and rivalry: disentangling the bright and dark sides of narcissism",
+  "Empirikus vizsgálat (7 tanulmány)",
+  "24128186",
+  2013
+ ],
+ "grijalva2015": [
+  "Grijalva és mtsai · Gender differences in narcissism: a meta-analytic review",
+  "Metaanalízis",
+  "25546498",
+  2015
+ ],
+ "grijalva2016": [
+  "Grijalva és Zhang · Narcissism and Self-Insight: A Review and Meta-Analysis of Narcissists' Self-Enhancement Tendencies",
+  "Metaanalízis (36 vizsgálat)",
+  "26542339",
+  2016
+ ],
+ "sedikides2026": [
+  "Sedikides és mtsai · Narcissism and Wellbeing: A Cross-Cultural Meta-Analysis",
+  "Metaanalízis",
+  "39921533",
+  2026
  ]
 }
