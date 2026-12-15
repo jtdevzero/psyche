@@ -26,7 +26,7 @@ A négy állítás mind fájdalmas társas tapasztalatot ír le. Az első a kire
 
 A skála az érzett kapcsolati fájdalmat méri, nem azt, hogy valóban kirekesztenek-e. Az érzés lehet pontos, de lehet torzított is: aki sokat kapott bántást, könnyebben olvas hidegséget a semleges viselkedésbe. Ezt a skála nem tudja szétválasztani, és mi sem.
 
-Négy állítás kevés. Egy rossz hét vagy egy friss konfliktus is elég az átlag megemeléséhez. A három sáv (2,5 alatt, 2,5–3,4, 3,5-től) helyi megegyezés, nem klinikai határ. A magyar változat validációját nem találtam. Az eredeti skála lengyel munkahelyi változatának vizsgálata (Szulawski és mtsai, 2021) hat dimenziót talált, de ez nem a magyar kérdőívről szól.
+Ennyi tételből nem lehet finom képet kapni: egy friss vita vagy egy nehéz hét is feltolhatja az értéket. Az alacsony–közepes–magas felosztás saját megállapodásunk. A magyar változat validációját nem találtam. Az eredeti skála lengyel munkahelyi változatának vizsgálata (Szulawski és mtsai, 2021) hat dimenziót talált, de ez nem a magyar kérdőívről szól.
 
 ## Hogyan működik {d}
 
@@ -34,21 +34,21 @@ A kirekesztettség élménye gyorsan megy végig a rendszeren. A fájdalom jelzi
 
 A válaszok három irányba mehetnek. Visszahúzódás: kevesebbet kezdeményezel, hogy ne kaphass elutasítást. Alkalmazkodás: többet teszel, hogy megtartsanak. Támadás vagy sértődés: kemény leszel, vagy leszámolsz a másikkal. Mindhárom érthető, de a visszahúzódás és az alkalmazkodás gyakran épp a mélység hiányát tartja fenn.
 
-[kutatás] Pietrek és munkatársai 2022-ben 115 major depresszióval élő és 201 nem depressziós felnőttet hasonlítottak össze. A depressziós csoport minden alapszükségletnél több frusztrációt és kevesebb kielégülést jelentett, és a különbség a kapcsolódás és a kompetencia esetén a frusztrációnál nagyobb volt, mint a kielégülésnél.
+[kutatás] Egy 2022-es összehasonlításban (Pietrek és mtsai) a major depresszióval diagnosztizált 115 felnőtt mindhárom szükséglet frusztrációját magasabbnak, a kielégülését alacsonyabbnak mondta, mint a 201 fős, nem depressziós csoport. A kapcsolódásnál és a kompetenciánál a két csoport közti rés a frusztrációs oldalon bizonyult nagyobbnak.
 
-[magyarázat] Ez azt jelzi, hogy a kapcsolati frusztráció külön figyelmet érdemel, nem csak a „kevés jó kapcsolat” miatt. A vizsgálat keresztmetszeti volt, ezért nem tudjuk, hogy a frusztráció előzte-e meg a rossz hangulatot, vagy fordítva.
+[magyarázat] A kapcsolati frusztrációt tehát nem érdemes a „kevés jó kapcsolat” egyszerű változatának tekinteni. Egyetlen időpontban mért adatról van szó, az sem derül ki belőle, melyik jelent meg előbb.
 
 [kutatás] Ferrand és Martinent 2021-ben 410, 60 és 98 év közötti francia felnőttnél azt találta, hogy a kompetencia és a kapcsolódás frusztrációja előre jelezte a depressziós tüneteket. A kapcsolódás-frusztráció a saját otthonukban élőknél, különösen az egyedül élőknél (β = ,27) járt együtt a tünetekkel.
 
 [magyarázat] Francia idős mintán mérték, ezért nem állítható, hogy a te életkorodra vagy helyzetedre érvényes. Annyit mutat, hogy a magányos élethelyzet és a kapcsolati frusztráció együtt jelenhet meg.
 
-[kutatás] Heissel és mtsai 2023-ban azt találták, hogy az alapszükségletek frusztrációja és a depressziós tünetek közötti kapcsolatot 221 felnőttnél részben a rágódás („brooding”) magyarázta.
+[kutatás] Heissel és munkatársai (2023) 221 felnőttnél azt látták, hogy a szükségletfrusztráció és a lehangoltság közti összefüggés egy része a rágódáson („brooding”) keresztül ment.
 
 [magyarázat] A rágódás itt úgy illeszkedhet: a kirekesztettség élménye újra és újra lejátszódik a fejedben, és közben nem közelebb, hanem távolabb visz.
 
 ## Honnan alakulhat ki {d}
 
-A kérdőívből nem derül ki, nálad mi áll a háttérben. Az alábbiak lehetőségek.
+Hogy nálad mi áll a háttérben, a négy válaszból nem látszik. Ami következik, csak elképzelhető út.
 
 [modell] Az egyik útvonal a korábbi elutasítás vagy kiközösítés (iskolai csoport, család, munkahely). Ha többször előfordult, a figyelem érzékenyebbé válhat a kirekesztés jeleire, és kevesebb kezdeményezést kockáztat az ember.
 
@@ -108,17 +108,17 @@ Az utolsó típusú gondolatot érdemes komolyan venni: ha gyakran visszatér, s
 
 **Frusztráció és kielégületlenség.** Az alacsony kielégülés és a magas frusztráció nem ugyanaz. Ugyanezen vizsgálatban külön mintázat volt az, amelyben a kapcsolódás-frusztráció emelkedett, miközben a kompetencia és az autonómia kielégülése közepes maradt.
 
-**Frusztráció és társas szorongás.** A társas szorongás a megítéléstől való félelem, a frusztráció a már átélt kirekesztettség. Összefügghetnek.
+**Frusztráció és társas szorongás.** Az egyik előre fél a megítéléstől, a másik már átélt kirekesztettséget jelez; a kettő együtt is járhat.
 
 **Frusztráció és kötődési szorongás.** Az ECR szorongás-skálája az elhagyástól való félelmet méri, nem a jelenlegi kirekesztettség érzését.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az átlagot három tartományra bontjuk; a határok szokás szerintiek, orvosi érték nem áll mögöttük.
+A tartományok az átlagból adódnak, a határokat nem kutatás igazolja.
 
 **Alacsony (2,5 alatt).** Ritkán érzed magad kirekesztve vagy távolságtartó emberek között. Ez vonatkozhat arra is, hogy ritkán tartózkodsz olyan közegben, ahol ez előfordulhatna.
 
-**Közepes (2,5–3,4).** Időnként fáj a kimaradás, de nem mindenütt. Hasznos kijelölni, melyik közegben.
+**Közepes (2,5–3,4).** A kimaradás néha fáj, de nem minden közegben. Jegyezd meg, hol.
 
 **Magas (3,5-től).** Gyakran érzed magad kirekesztettnek, hidegséget vagy felszínességet észlelsz. Ez nem diagnózis. Ha hetek óta tart, és kedvetlenséggel, alvászavarral vagy a mindennapokból való kivonulással jár, érdemes szakemberrel beszélni.
 
@@ -183,11 +183,11 @@ Mire érdemes figyelni: a szerep nem rekeszti ki az embert, de elfedheti a mély
 
 ## Gyakorlatok
 
-Négy önálló próba. Ha bármelyik erős szomorúságot, pánikot vagy bántó emlékeket idéz fel, hagyd abba, és fordulj valakihez.
+Egymástól függetlenül kipróbálható négy gyakorlat. Ha valamelyik elnyomó szomorúságot vagy fájó emléket hoz elő, szakítsd meg, és keress valakit, aki mellett biztonságban vagy.
 
 ### 1. Jel vagy olvasat
 
-*Mit gyakorolsz:* a megfigyelés és az értelmezés szétválasztását. *Mikor, mennyi:* két hét, esténként öt perc.
+*Mit gyakorolsz:* a megfigyelés és az értelmezés szétválasztását. *Mikor, mennyi:* tizennégy nap, öt perc este.
 
 Írd fel, mi történt (pl. nem válaszolt), és külön mit gondoltál róla (pl. nem kedvel). Keress egy másik lehetséges magyarázatot.
 
@@ -205,7 +205,7 @@ Hívj meg valakit kávéra, vagy csatlakozz egy beszélgetéshez.
 
 *Mit gyakorolsz:* a felszínesség áttörését. *Mikor, mennyi:* két alkalom.
 
-Egy beszélgetésben mondj el valamit, ami valóban számít neked.
+Egy beszélgetés közben említs meg valamit, ami tényleg fontos.
 
 *Vigyázz:* válassz biztonságos embert.
 
@@ -219,10 +219,10 @@ Keress egy visszatérő közösségi alkalmat (klub, kurzus, önkéntes csoport)
 
 ## Mikor érdemes segítséget kérni?
 
-A kirekesztettség élménye fájdalmas, de változtatható. Ha hetek óta egyedül érzed magad, kerülöd az embereket, vagy a kedvetlenség és az alvászavar is jelen van, érdemes háziorvossal, pszichológussal beszélned. Ha az a gondolatod támad, hogy jobb lenne eltűnni, vagy önsértésre gondolsz, kérj azonnal segítséget: Lelki Elsősegély, 116-123, közvetlen veszélyben 112.
+A kirekesztettség fájó, de nem megváltoztathatatlan. Ha hetek óta egyedül érzed magad, kerülöd az embereket, vagy mellé jön a rossz alvás és a kedvetlenség, keress fel háziorvost vagy pszichológust. Ha olyan gondolat merül fel benned, hogy jobb volna eltűnnöd, vagy önsértésre gondolsz, azonnal kérj támaszt: a 116-123-as Lelki Elsősegély vonal fogadja a hívásod, közvetlen veszélyben pedig a 112.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Támaszkodtunk: a frusztráció és a depresszió összefüggéseire (Pietrek és mtsai, 2022; Ferrand és Martinent, 2021; Heissel és mtsai, 2023), a profilok és a magány kapcsolatára (Józefacka és mtsai, 2026) és a skála munkahelyi változatának lengyel vizsgálatára (Szulawski és mtsai, 2021). Az eredeti skálát bemutató Chen és mtsai (2015) közleményt PubMedben nem találtam.
+[kutatás] Források: három vizsgálat a szükségletfrusztráció és a lehangoltság viszonyáról (Pietrek és mtsai, 2022; Ferrand és Martinent, 2021; Heissel és mtsai, 2023), egy a profilokról és a magányról (Józefacka és mtsai, 2026), egy a munkahelyi változat lengyel adaptációjáról (Szulawski és mtsai, 2021). A skálát közreadó Chen és mtsai (2015) cikkét a PubMedben nem találtam meg.
 
-Korlátok. Helyi fordítás, magyar validáció és hazai norma nélkül; négy tétel, saját sávok. A hivatkozott vizsgálatok csoportra vonatkoznak, többnyire keresztmetszetiek, így az ok-okozati irány nyitott. A skála nem diagnózis. Ha az elszigeteltség tartós, kérj segítséget.
+Mi hiányzik még. Magyar validálás és hazai norma nincs, a fordítás helyi. A sávokat mi húztuk meg négy tétel fölé. A felhasznált adatok csoportátlagok, jórészt egy időpontból, tehát az ok és az okozat sorrendje nyitott. Diagnózist nem jelent. Ha az elszigeteltség elhúzódik, beszélj szakemberrel.

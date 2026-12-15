@@ -34,7 +34,7 @@ A kör ismerős lehet. Valami kötelesség lesz belőle, mert külső szabály, 
 
 A válasz többféle lehet: engedelmesség (megcsinálod, de belül elégedetlen vagy), lázadás (szándékosan ellenállsz), vagy elmosódás (elhalasztod, elveszíted a fonalat). Mindháromnak megvan a maga költsége, és mindháromból kialakulhat olyan körforgás, ahol az ellenállás is kényszernek hat.
 
-[kutatás] Pietrek és munkatársai 2022-ben 115 major depresszióval élő és 201 nem depressziós felnőtt alapszükséglet-profilját hasonlították össze. A depressziós csoport minden szükségletnél több frusztrációt és kevesebb kielégülést jelentett. A különbség a frusztrációnál nagyobb volt, mint a kielégülésnél, a kapcsolódás és a kompetencia esetében; az autonómiánál az absztrakt ezt külön nem emeli ki.
+[kutatás] Pietrek és munkatársai (2022) 115 depressziós és 201 nem depressziós felnőttet vetettek össze az alapszükségletek szerint. A depressziós résztvevők mindhárom területen több frusztrációt és kevesebb kielégülést írtak le. A kapcsolódásnál és a kompetenciánál a frusztráció oldalán volt nagyobb az eltérés; az autonómiáról az összefoglaló külön nem szól.
 
 [magyarázat] Vagyis a frusztráció önálló jelenség, nem pusztán a kielégülés hiánya. Egy időpontban, viszonylag kis csoporton mértek, ezért a vizsgálat nem mondja meg, melyik előzi meg a másikat.
 
