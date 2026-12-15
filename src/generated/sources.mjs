@@ -1163,5 +1163,329 @@ export const sources8={
   "Metaanalízis",
   "39921533",
   2026
+ ],
+ "berg2015": [
+  "Berg és mtsai · Parsing the heterogeneity of impulsivity: A meta-analytic review of the behavioral implications of the UPPS for psychopathology",
+  "Szisztematikus áttekintés és metaanalízis",
+  "25822833",
+  2015
+ ],
+ "tice2001": [
+  "Tice és mtsai · Emotional distress regulation takes precedence over impulse control: if you feel bad, do it!",
+  "Kísérleti vizsgálat",
+  "11195891",
+  2001
+ ],
+ "eysenck2007": [
+  "Eysenck és mtsai · Anxiety and cognitive performance: attentional control theory",
+  "Elméleti modell",
+  "17516812",
+  2007
+ ],
+ "schmeichel2007": [
+  "Schmeichel · Attention control, memory updating, and emotion regulation temporarily reduce the capacity for executive control",
+  "Kísérleti vizsgálat",
+  "17500649",
+  2007
+ ],
+ "angelidis2019": [
+  "Angelidis és mtsai · I'm going to fail! Acute cognitive performance anxiety increases threat-interference and impairs WM performance",
+  "Kísérleti vizsgálat",
+  "30730896",
+  2019
+ ],
+ "christian2020": [
+  "Christian és mtsai · Emotion regulation difficulties, but not negative urgency, are associated with attention-deficit/hyperactivity disorder and eating disorder symptoms in undergraduate students",
+  "Keresztmetszeti vizsgálat",
+  "31743854",
+  2020
+ ],
+ "brewer2016": [
+  "Brewer és mtsai · Alexithymia: a general deficit of interoception",
+  "Keresztmetszeti vizsgálat (208 fő)",
+  "27853532",
+  2016
+ ],
+ "garfinkel2015": [
+  "Garfinkel és mtsai · Knowing your own heart: distinguishing interoceptive accuracy from interoceptive awareness",
+  "Empirikus vizsgálat (80 fő)",
+  "25451381",
+  2015
+ ],
+ "bagby2020": [
+  "Bagby és mtsai · Twenty-five years with the 20-item Toronto Alexithymia Scale",
+  "Áttekintés",
+  "32007790",
+  2020
+ ],
+ "seah2022": [
+  "Seah és Coifman · Emotion differentiation and behavioral dysregulation in clinical and nonclinical samples: A meta-analysis",
+  "Metaanalízis (17 vizsgálat)",
+  "34264705",
+  2022
+ ],
+ "ditzer2023": [
+  "Ditzer és mtsai · Child maltreatment and alexithymia: A meta-analytic review",
+  "Metaanalízis (99 minta)",
+  "37261746",
+  2023
+ ],
+ "lieberman2011": [
+  "Lieberman és mtsai · Subjective responses to emotional stimuli during labeling, reappraisal, and distraction",
+  "Kísérleti vizsgálatok (4 vizsgálat)",
+  "21534661",
+  2011
+ ],
+ "kircanski2012": [
+  "Kircanski és mtsai · Feelings into words: contributions of language to exposure therapy",
+  "Kísérleti vizsgálat",
+  "22902568",
+  2012
+ ],
+ "niles2015": [
+  "Niles és mtsai · Affect labeling enhances exposure effectiveness for public speaking anxiety",
+  "Randomizált kísérleti vizsgálat",
+  "25795524",
+  2015
+ ],
+ "khalsa2018": [
+  "Khalsa és mtsai · Interoception and Mental Health: A Roadmap",
+  "Konszenzusos áttekintés",
+  "29884281",
+  2018
+ ],
+ "tugade2004": [
+  "Tugade és mtsai · Psychological resilience and positive emotional granularity: examining the benefits of positive emotions on coping and health",
+  "Empirikus vizsgálat (2 vizsgálat)",
+  "15509280",
+  2004
+ ],
+ "hill2012": [
+  "Hill és Updegraff · Mindfulness and its relationship to emotional regulation",
+  "Tapasztalatmintavételes vizsgálat",
+  "22148996",
+  2012
+ ],
+ "pond2012": [
+  "Pond és mtsai · Emotion differentiation moderates aggressive tendencies in angry people: A daily diary analysis",
+  "Naplóvizsgálatok (3 vizsgálat, 628 fő)",
+  "22023359",
+  2012
+ ],
+ "kashdan2010": [
+  "Kashdan és mtsai · Emotion differentiation as resilience against excessive alcohol use: an ecological momentary assessment in underage social drinkers",
+  "Tapasztalatmintavételes vizsgálat (106 fő)",
+  "20696854",
+  2010
+ ],
+ "preece2024": [
+  "Preece és mtsai · Alexithymia or general psychological distress? Discriminant validity of the Toronto Alexithymia Scale and the Perth Alexithymia Questionnaire",
+  "Mérőeszköz-vizsgálat (508 felnőtt)",
+  "38320659",
+  2024
+ ],
+ "honkalampi2022": [
+  "Honkalampi és mtsai · Association between alexithymia and substance use: A systematic review and meta-analysis",
+  "Szisztematikus áttekintés és metaanalízis",
+  "35436351",
+  2022
+ ],
+ "gaggero2021": [
+  "Gaggero és mtsai · Clarifying the relationship between alexithymia and subjective interoception",
+  "Keresztmetszeti vizsgálat (814 fő)",
+  "34898643",
+  2021
+ ],
+ "hoemann2023": [
+  "Hoemann és mtsai · Emotional Granularity is Associated with Daily Experiential Diversity",
+  "Empirikus vizsgálat (3 vizsgálat)",
+  "37304562",
+  2023
+ ],
+ "hogeveen2021": [
+  "Hogeveen és Grafman · Alexithymia",
+  "Szemelvényes áttekintés",
+  "34389125",
+  2021
+ ],
+ "nook2017": [
+  "Nook és mtsai · Increasing verbal knowledge mediates development of multidimensional emotion representations",
+  "Fejlődéslélektani vizsgálat",
+  "29399639",
+  2017
+ ],
+ "nook2021": [
+  "Nook · Emotion Differentiation and Youth Mental Health: Current Understanding and Open Questions",
+  "Áttekintés",
+  "34421752",
+  2021
+ ],
+ "mehling2012": [
+  "Mehling és mtsai · The Multidimensional Assessment of Interoceptive Awareness (MAIA)",
+  "Mérőeszköz-fejlesztés",
+  "23133619",
+  2012
+ ],
+ "raes2011": [
+  "Raes és mtsai · Construction and factorial validation of a short form of the Self-Compassion Scale",
+  "Mérőeszköz-vizsgálat (3 minta)",
+  "21584907",
+  2011
+ ],
+ "neff2019": [
+  "Neff és mtsai · Examining the factor structure of the Self-Compassion Scale in 20 diverse samples: Support for use of a total score and six subscale scores",
+  "Mérőeszköz-vizsgálat (20 minta, 11 685 fő)",
+  "30124303",
+  2019
+ ],
+ "muris2017": [
+  "Muris és Petrocchi · Protection or Vulnerability? A Meta-Analysis of the Relations Between the Positive and Negative Components of Self-Compassion and Psychopathology",
+  "Metaanalízis (18 vizsgálat)",
+  "26891943",
+  2017
+ ],
+ "muris2023": [
+  "Muris és Otgaar · Self-Esteem and Self-Compassion: A Narrative Review and Meta-Analysis on Their Links to Psychological Problems and Well-Being",
+  "Áttekintés és metaanalízis (76 minta)",
+  "37554304",
+  2023
+ ],
+ "leary2007": [
+  "Leary és mtsai · Self-compassion and reactions to unpleasant self-relevant events: the implications of treating oneself kindly",
+  "Öt vizsgálat",
+  "17484611",
+  2007
+ ],
+ "breines2012": [
+  "Breines és Chen · Self-compassion increases self-improvement motivation",
+  "Kísérleti vizsgálatok (4 kísérlet)",
+  "22645164",
+  2012
+ ],
+ "muris2022": [
+  "Muris és Otgaar · Deconstructing Self-Compassion: How the Continued Use of the Total Score of the Self-Compassion Scale Hinders Studying a Protective Construct Within the Context of Psychopathology and Stress",
+  "Módszertani vita (kommentár)",
+  "35578653",
+  2022
+ ],
+ "muris2024": [
+  "Muris és mtsai · On the Edge of Psychopathology: Strong Relations Between Reversed Self-compassion and Symptoms of Anxiety and Depression in Young People",
+  "Metaanalízis (16 vizsgálat) és hálózatelemzés",
+  "38472504",
+  2024
+ ],
+ "wollast2024": [
+  "Wollast és mtsai · The role of self-compassion in loneliness during the COVID-19 pandemic: a group-based trajectory modelling approach",
+  "Követéses vizsgálat (2106 fő, 12 hónap)",
+  "37882199",
+  2024
+ ],
+ "hill2025": [
+  "Hill és mtsai · A meta-analysis of self-compassion and attachment in adults",
+  "Metaanalízis (37 vizsgálat)",
+  "40183405",
+  2025
+ ],
+ "holtlunstad2015": [
+  "Holt-Lunstad és mtsai · Loneliness and social isolation as risk factors for mortality: a meta-analytic review",
+  "Metaanalízis",
+  "25910392",
+  2015
+ ],
+ "cacioppo2010": [
+  "Cacioppo és mtsai · Perceived social isolation makes me sad: 5-year cross-lagged analyses of loneliness and depressive symptomatology in the Chicago Health, Aging, and Social Relations Study",
+  "Követéses vizsgálat (229 fő, 5 év)",
+  "20545429",
+  2010
+ ],
+ "cacioppo2009": [
+  "Cacioppo és Hawkley · Perceived social isolation and cognition",
+  "Elméleti áttekintés",
+  "19726219",
+  2009
+ ],
+ "curtis2025": [
+  "Curtis és mtsai · Adverse childhood experiences and loneliness: A systematic review and meta-analysis",
+  "Szisztematikus áttekintés és metaanalízis",
+  "40015144",
+  2025
+ ],
+ "boomsma2007": [
+  "Boomsma és mtsai · Longitudinal genetic analysis for loneliness in Dutch twins",
+  "Ikervizsgálat (8389 fő)",
+  "17564516",
+  2007
+ ],
+ "abdellaoui2019": [
+  "Abdellaoui és mtsai · Associations between loneliness and personality are mostly driven by a genetic association with Neuroticism",
+  "Ikercsalád- és molekuláris genetikai vizsgálat (29 625 felnőtt)",
+  "29752830",
+  2019
+ ],
+ "brown2003": [
+  "Brown és Ryan · The benefits of being present: mindfulness and its role in psychological well-being",
+  "Mérőeszköz-vizsgálat és empirikus vizsgálatok",
+  "12703651",
+  2003
+ ],
+ "baer2006": [
+  "Baer és mtsai · Using self-report assessment methods to explore facets of mindfulness",
+  "Mérőeszköz-vizsgálat (két egyetemista minta)",
+  "16443717",
+  2006
+ ],
+ "fresco2007": [
+  "Fresco és mtsai · Initial psychometric properties of the experiences questionnaire: validation of a self-report measure of decentering",
+  "Mérőeszköz-vizsgálat",
+  "17697849",
+  2007
+ ],
+ "teasdale2002": [
+  "Teasdale és mtsai · Metacognitive awareness and prevention of relapse in depression: empirical evidence",
+  "Empirikus vizsgálat (klinikai minta)",
+  "11952186",
+  2002
+ ],
+ "bernstein2015": [
+  "Bernstein és mtsai · Decentering and Related Constructs: A Critical Review and Metacognitive Processes Model",
+  "Elméleti áttekintés",
+  "26385999",
+  2015
+ ],
+ "khoury2013": [
+  "Khoury és mtsai · Mindfulness-based therapy: a comprehensive meta-analysis",
+  "Metaanalízis (209 vizsgálat)",
+  "23796855",
+  2013
+ ],
+ "watkins2008": [
+  "Watkins · Constructive and unconstructive repetitive thought",
+  "Elméleti áttekintés",
+  "18298268",
+  2008
+ ],
+ "gu2015": [
+  "Gu és mtsai · How do mindfulness-based cognitive therapy and mindfulness-based stress reduction improve mental health and wellbeing? A systematic review and meta-analysis of mediation studies",
+  "Szisztematikus áttekintés és metaanalízis",
+  "25689576",
+  2015
+ ],
+ "kuyken2016": [
+  "Kuyken és mtsai · Efficacy of Mindfulness-Based Cognitive Therapy in Prevention of Depressive Relapse: An Individual Patient Data Meta-analysis From Randomized Trials",
+  "Egyéni adatok metaanalízise",
+  "27119968",
+  2016
+ ],
+ "yamasaki2024": [
+  "Yamasaki és mtsai · Relationship between rumination, self-compassion, and psychological health among Japanese university students: A cross-sectional study",
+  "Keresztmetszeti vizsgálat",
+  "38295067",
+  2024
+ ],
+ "hodgetts2021": [
+  "Hodgetts és mtsai · The relationships between self-compassion, rumination, and depressive symptoms among older adults: the moderating role of gender",
+  "Keresztmetszeti vizsgálat (241 idős felnőtt)",
+  "32969298",
+  2021
  ]
 }

@@ -1,8 +1,8 @@
 {
  "generatedOn": "2026-12-15",
  "networkRan": true,
- "total": 194,
- "verified": 194,
+ "total": 248,
+ "verified": 248,
  "mismatched": 0,
  "notRun": 0,
  "sources": {
@@ -3443,6 +3443,978 @@
    "yearMatch": true,
    "titleOverlap": 1,
    "detail": "Szerző és cím egyezik, az év egyezik (2026)."
+  },
+  "berg2015": {
+   "label": "Berg és mtsai · Parsing the heterogeneity of impulsivity: A meta-analytic review of the behavioral implications of the UPPS for psychopathology",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "25822833",
+   "kind": "pubmed",
+   "storedYear": 2015,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Parsing the heterogeneity of impulsivity: A meta-analytic review of the behavioral implications of the UPPS for psychopathology.",
+    "firstAuthor": "Berg JM",
+    "year": "2015",
+    "journal": "Psychol Assess"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2015)."
+  },
+  "tice2001": {
+   "label": "Tice és mtsai · Emotional distress regulation takes precedence over impulse control: if you feel bad, do it!",
+   "type": "Kísérleti vizsgálat",
+   "ref": "11195891",
+   "kind": "pubmed",
+   "storedYear": 2001,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Emotional distress regulation takes precedence over impulse control: if you feel bad, do it!",
+    "firstAuthor": "Tice DM",
+    "year": "2001",
+    "journal": "J Pers Soc Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2001)."
+  },
+  "eysenck2007": {
+   "label": "Eysenck és mtsai · Anxiety and cognitive performance: attentional control theory",
+   "type": "Elméleti modell",
+   "ref": "17516812",
+   "kind": "pubmed",
+   "storedYear": 2007,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Anxiety and cognitive performance: attentional control theory.",
+    "firstAuthor": "Eysenck MW",
+    "year": "2007",
+    "journal": "Emotion"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2007)."
+  },
+  "schmeichel2007": {
+   "label": "Schmeichel · Attention control, memory updating, and emotion regulation temporarily reduce the capacity for executive control",
+   "type": "Kísérleti vizsgálat",
+   "ref": "17500649",
+   "kind": "pubmed",
+   "storedYear": 2007,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Attention control, memory updating, and emotion regulation temporarily reduce the capacity for executive control.",
+    "firstAuthor": "Schmeichel BJ",
+    "year": "2007",
+    "journal": "J Exp Psychol Gen"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2007)."
+  },
+  "angelidis2019": {
+   "label": "Angelidis és mtsai · I'm going to fail! Acute cognitive performance anxiety increases threat-interference and impairs WM performance",
+   "type": "Kísérleti vizsgálat",
+   "ref": "30730896",
+   "kind": "pubmed",
+   "storedYear": 2019,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "I'm going to fail! Acute cognitive performance anxiety increases threat-interference and impairs WM performance.",
+    "firstAuthor": "Angelidis A",
+    "year": "2019",
+    "journal": "PLoS One"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2019)."
+  },
+  "christian2020": {
+   "label": "Christian és mtsai · Emotion regulation difficulties, but not negative urgency, are associated with attention-deficit/hyperactivity disorder and eating disorder symptoms in undergraduate students",
+   "type": "Keresztmetszeti vizsgálat",
+   "ref": "31743854",
+   "kind": "pubmed",
+   "storedYear": 2020,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Emotion regulation difficulties, but not negative urgency, are associated with attention-deficit/hyperactivity disorder and eating disorder symptoms in undergraduate students.",
+    "firstAuthor": "Christian C",
+    "year": "2020",
+    "journal": "Eat Behav"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2020)."
+  },
+  "brewer2016": {
+   "label": "Brewer és mtsai · Alexithymia: a general deficit of interoception",
+   "type": "Keresztmetszeti vizsgálat (208 fő)",
+   "ref": "27853532",
+   "kind": "pubmed",
+   "storedYear": 2016,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Alexithymia: a general deficit of interoception.",
+    "firstAuthor": "Brewer R",
+    "year": "2016",
+    "journal": "R Soc Open Sci"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2016)."
+  },
+  "garfinkel2015": {
+   "label": "Garfinkel és mtsai · Knowing your own heart: distinguishing interoceptive accuracy from interoceptive awareness",
+   "type": "Empirikus vizsgálat (80 fő)",
+   "ref": "25451381",
+   "kind": "pubmed",
+   "storedYear": 2015,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Knowing your own heart: distinguishing interoceptive accuracy from interoceptive awareness.",
+    "firstAuthor": "Garfinkel SN",
+    "year": "2015",
+    "journal": "Biol Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2015)."
+  },
+  "bagby2020": {
+   "label": "Bagby és mtsai · Twenty-five years with the 20-item Toronto Alexithymia Scale",
+   "type": "Áttekintés",
+   "ref": "32007790",
+   "kind": "pubmed",
+   "storedYear": 2020,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Twenty-five years with the 20-item Toronto Alexithymia Scale.",
+    "firstAuthor": "Bagby RM",
+    "year": "2020",
+    "journal": "J Psychosom Res"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2020)."
+  },
+  "seah2022": {
+   "label": "Seah és Coifman · Emotion differentiation and behavioral dysregulation in clinical and nonclinical samples: A meta-analysis",
+   "type": "Metaanalízis (17 vizsgálat)",
+   "ref": "34264705",
+   "kind": "pubmed",
+   "storedYear": 2022,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Emotion differentiation and behavioral dysregulation in clinical and nonclinical samples: A meta-analysis.",
+    "firstAuthor": "Seah THS",
+    "year": "2022",
+    "journal": "Emotion"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2022)."
+  },
+  "ditzer2023": {
+   "label": "Ditzer és mtsai · Child maltreatment and alexithymia: A meta-analytic review",
+   "type": "Metaanalízis (99 minta)",
+   "ref": "37261746",
+   "kind": "pubmed",
+   "storedYear": 2023,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Child maltreatment and alexithymia: A meta-analytic review.",
+    "firstAuthor": "Ditzer J",
+    "year": "2023",
+    "journal": "Psychol Bull"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2023)."
+  },
+  "lieberman2011": {
+   "label": "Lieberman és mtsai · Subjective responses to emotional stimuli during labeling, reappraisal, and distraction",
+   "type": "Kísérleti vizsgálatok (4 vizsgálat)",
+   "ref": "21534661",
+   "kind": "pubmed",
+   "storedYear": 2011,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Subjective responses to emotional stimuli during labeling, reappraisal, and distraction.",
+    "firstAuthor": "Lieberman MD",
+    "year": "2011",
+    "journal": "Emotion"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2011)."
+  },
+  "kircanski2012": {
+   "label": "Kircanski és mtsai · Feelings into words: contributions of language to exposure therapy",
+   "type": "Kísérleti vizsgálat",
+   "ref": "22902568",
+   "kind": "pubmed",
+   "storedYear": 2012,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Feelings into words: contributions of language to exposure therapy.",
+    "firstAuthor": "Kircanski K",
+    "year": "2012",
+    "journal": "Psychol Sci"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2012)."
+  },
+  "niles2015": {
+   "label": "Niles és mtsai · Affect labeling enhances exposure effectiveness for public speaking anxiety",
+   "type": "Randomizált kísérleti vizsgálat",
+   "ref": "25795524",
+   "kind": "pubmed",
+   "storedYear": 2015,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Affect labeling enhances exposure effectiveness for public speaking anxiety.",
+    "firstAuthor": "Niles AN",
+    "year": "2015",
+    "journal": "Behav Res Ther"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2015)."
+  },
+  "khalsa2018": {
+   "label": "Khalsa és mtsai · Interoception and Mental Health: A Roadmap",
+   "type": "Konszenzusos áttekintés",
+   "ref": "29884281",
+   "kind": "pubmed",
+   "storedYear": 2018,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Interoception and Mental Health: A Roadmap.",
+    "firstAuthor": "Khalsa SS",
+    "year": "2018",
+    "journal": "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2018)."
+  },
+  "tugade2004": {
+   "label": "Tugade és mtsai · Psychological resilience and positive emotional granularity: examining the benefits of positive emotions on coping and health",
+   "type": "Empirikus vizsgálat (2 vizsgálat)",
+   "ref": "15509280",
+   "kind": "pubmed",
+   "storedYear": 2004,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Psychological resilience and positive emotional granularity: examining the benefits of positive emotions on coping and health.",
+    "firstAuthor": "Tugade MM",
+    "year": "2004",
+    "journal": "J Pers"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2004)."
+  },
+  "hill2012": {
+   "label": "Hill és Updegraff · Mindfulness and its relationship to emotional regulation",
+   "type": "Tapasztalatmintavételes vizsgálat",
+   "ref": "22148996",
+   "kind": "pubmed",
+   "storedYear": 2012,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Mindfulness and its relationship to emotional regulation.",
+    "firstAuthor": "Hill CL",
+    "year": "2012",
+    "journal": "Emotion"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2012)."
+  },
+  "pond2012": {
+   "label": "Pond és mtsai · Emotion differentiation moderates aggressive tendencies in angry people: A daily diary analysis",
+   "type": "Naplóvizsgálatok (3 vizsgálat, 628 fő)",
+   "ref": "22023359",
+   "kind": "pubmed",
+   "storedYear": 2012,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Emotion differentiation moderates aggressive tendencies in angry people: A daily diary analysis.",
+    "firstAuthor": "Pond RS Jr",
+    "year": "2012",
+    "journal": "Emotion"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2012)."
+  },
+  "kashdan2010": {
+   "label": "Kashdan és mtsai · Emotion differentiation as resilience against excessive alcohol use: an ecological momentary assessment in underage social drinkers",
+   "type": "Tapasztalatmintavételes vizsgálat (106 fő)",
+   "ref": "20696854",
+   "kind": "pubmed",
+   "storedYear": 2010,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Emotion differentiation as resilience against excessive alcohol use: an ecological momentary assessment in underage social drinkers.",
+    "firstAuthor": "Kashdan TB",
+    "year": "2010",
+    "journal": "Psychol Sci"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2010)."
+  },
+  "preece2024": {
+   "label": "Preece és mtsai · Alexithymia or general psychological distress? Discriminant validity of the Toronto Alexithymia Scale and the Perth Alexithymia Questionnaire",
+   "type": "Mérőeszköz-vizsgálat (508 felnőtt)",
+   "ref": "38320659",
+   "kind": "pubmed",
+   "storedYear": 2024,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Alexithymia or general psychological distress? Discriminant validity of the Toronto Alexithymia Scale and the Perth Alexithymia Questionnaire.",
+    "firstAuthor": "Preece DA",
+    "year": "2024",
+    "journal": "J Affect Disord"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2024)."
+  },
+  "honkalampi2022": {
+   "label": "Honkalampi és mtsai · Association between alexithymia and substance use: A systematic review and meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "35436351",
+   "kind": "pubmed",
+   "storedYear": 2022,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Association between alexithymia and substance use: A systematic review and meta-analysis.",
+    "firstAuthor": "Honkalampi K",
+    "year": "2022",
+    "journal": "Scand J Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2022)."
+  },
+  "gaggero2021": {
+   "label": "Gaggero és mtsai · Clarifying the relationship between alexithymia and subjective interoception",
+   "type": "Keresztmetszeti vizsgálat (814 fő)",
+   "ref": "34898643",
+   "kind": "pubmed",
+   "storedYear": 2021,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Clarifying the relationship between alexithymia and subjective interoception.",
+    "firstAuthor": "Gaggero G",
+    "year": "2021",
+    "journal": "PLoS One"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2021)."
+  },
+  "hoemann2023": {
+   "label": "Hoemann és mtsai · Emotional Granularity is Associated with Daily Experiential Diversity",
+   "type": "Empirikus vizsgálat (3 vizsgálat)",
+   "ref": "37304562",
+   "kind": "pubmed",
+   "storedYear": 2023,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Emotional Granularity is Associated with Daily Experiential Diversity.",
+    "firstAuthor": "Hoemann K",
+    "year": "2023",
+    "journal": "Affect Sci"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2023)."
+  },
+  "hogeveen2021": {
+   "label": "Hogeveen és Grafman · Alexithymia",
+   "type": "Szemelvényes áttekintés",
+   "ref": "34389125",
+   "kind": "pubmed",
+   "storedYear": 2021,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Alexithymia.",
+    "firstAuthor": "Hogeveen J",
+    "year": "2021",
+    "journal": "Handb Clin Neurol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2021)."
+  },
+  "nook2017": {
+   "label": "Nook és mtsai · Increasing verbal knowledge mediates development of multidimensional emotion representations",
+   "type": "Fejlődéslélektani vizsgálat",
+   "ref": "29399639",
+   "kind": "pubmed",
+   "storedYear": 2017,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Increasing verbal knowledge mediates development of multidimensional emotion representations.",
+    "firstAuthor": "Nook EC",
+    "year": "2017",
+    "journal": "Nat Hum Behav"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2017)."
+  },
+  "nook2021": {
+   "label": "Nook · Emotion Differentiation and Youth Mental Health: Current Understanding and Open Questions",
+   "type": "Áttekintés",
+   "ref": "34421752",
+   "kind": "pubmed",
+   "storedYear": 2021,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Emotion Differentiation and Youth Mental Health: Current Understanding and Open Questions.",
+    "firstAuthor": "Nook EC",
+    "year": "2021",
+    "journal": "Front Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2021)."
+  },
+  "mehling2012": {
+   "label": "Mehling és mtsai · The Multidimensional Assessment of Interoceptive Awareness (MAIA)",
+   "type": "Mérőeszköz-fejlesztés",
+   "ref": "23133619",
+   "kind": "pubmed",
+   "storedYear": 2012,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Multidimensional Assessment of Interoceptive Awareness (MAIA).",
+    "firstAuthor": "Mehling WE",
+    "year": "2012",
+    "journal": "PLoS One"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2012)."
+  },
+  "raes2011": {
+   "label": "Raes és mtsai · Construction and factorial validation of a short form of the Self-Compassion Scale",
+   "type": "Mérőeszköz-vizsgálat (3 minta)",
+   "ref": "21584907",
+   "kind": "pubmed",
+   "storedYear": 2011,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Construction and factorial validation of a short form of the Self-Compassion Scale.",
+    "firstAuthor": "Raes F",
+    "year": "2011",
+    "journal": "Clin Psychol Psychother"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2011)."
+  },
+  "neff2019": {
+   "label": "Neff és mtsai · Examining the factor structure of the Self-Compassion Scale in 20 diverse samples: Support for use of a total score and six subscale scores",
+   "type": "Mérőeszköz-vizsgálat (20 minta, 11 685 fő)",
+   "ref": "30124303",
+   "kind": "pubmed",
+   "storedYear": 2019,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Examining the factor structure of the Self-Compassion Scale in 20 diverse samples: Support for use of a total score and six subscale scores.",
+    "firstAuthor": "Neff KD",
+    "year": "2019",
+    "journal": "Psychol Assess"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2019)."
+  },
+  "muris2017": {
+   "label": "Muris és Petrocchi · Protection or Vulnerability? A Meta-Analysis of the Relations Between the Positive and Negative Components of Self-Compassion and Psychopathology",
+   "type": "Metaanalízis (18 vizsgálat)",
+   "ref": "26891943",
+   "kind": "pubmed",
+   "storedYear": 2017,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Protection or Vulnerability? A Meta-Analysis of the Relations Between the Positive and Negative Components of Self-Compassion and Psychopathology.",
+    "firstAuthor": "Muris P",
+    "year": "2017",
+    "journal": "Clin Psychol Psychother"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2017)."
+  },
+  "muris2023": {
+   "label": "Muris és Otgaar · Self-Esteem and Self-Compassion: A Narrative Review and Meta-Analysis on Their Links to Psychological Problems and Well-Being",
+   "type": "Áttekintés és metaanalízis (76 minta)",
+   "ref": "37554304",
+   "kind": "pubmed",
+   "storedYear": 2023,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Self-Esteem and Self-Compassion: A Narrative Review and Meta-Analysis on Their Links to Psychological Problems and Well-Being.",
+    "firstAuthor": "Muris P",
+    "year": "2023",
+    "journal": "Psychol Res Behav Manag"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2023)."
+  },
+  "leary2007": {
+   "label": "Leary és mtsai · Self-compassion and reactions to unpleasant self-relevant events: the implications of treating oneself kindly",
+   "type": "Öt vizsgálat",
+   "ref": "17484611",
+   "kind": "pubmed",
+   "storedYear": 2007,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Self-compassion and reactions to unpleasant self-relevant events: the implications of treating oneself kindly.",
+    "firstAuthor": "Leary MR",
+    "year": "2007",
+    "journal": "J Pers Soc Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2007)."
+  },
+  "breines2012": {
+   "label": "Breines és Chen · Self-compassion increases self-improvement motivation",
+   "type": "Kísérleti vizsgálatok (4 kísérlet)",
+   "ref": "22645164",
+   "kind": "pubmed",
+   "storedYear": 2012,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Self-compassion increases self-improvement motivation.",
+    "firstAuthor": "Breines JG",
+    "year": "2012",
+    "journal": "Pers Soc Psychol Bull"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2012)."
+  },
+  "muris2022": {
+   "label": "Muris és Otgaar · Deconstructing Self-Compassion: How the Continued Use of the Total Score of the Self-Compassion Scale Hinders Studying a Protective Construct Within the Context of Psychopathology and Stress",
+   "type": "Módszertani vita (kommentár)",
+   "ref": "35578653",
+   "kind": "pubmed",
+   "storedYear": 2022,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Deconstructing Self-Compassion: How the Continued Use of the Total Score of the Self-Compassion Scale Hinders Studying a Protective Construct Within the Context of Psychopathology and Stress.",
+    "firstAuthor": "Muris P",
+    "year": "2022",
+    "journal": "Mindfulness (N Y)"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2022)."
+  },
+  "muris2024": {
+   "label": "Muris és mtsai · On the Edge of Psychopathology: Strong Relations Between Reversed Self-compassion and Symptoms of Anxiety and Depression in Young People",
+   "type": "Metaanalízis (16 vizsgálat) és hálózatelemzés",
+   "ref": "38472504",
+   "kind": "pubmed",
+   "storedYear": 2024,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "On the Edge of Psychopathology: Strong Relations Between Reversed Self-compassion and Symptoms of Anxiety and Depression in Young People.",
+    "firstAuthor": "Muris P",
+    "year": "2024",
+    "journal": "Clin Child Fam Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2024)."
+  },
+  "wollast2024": {
+   "label": "Wollast és mtsai · The role of self-compassion in loneliness during the COVID-19 pandemic: a group-based trajectory modelling approach",
+   "type": "Követéses vizsgálat (2106 fő, 12 hónap)",
+   "ref": "37882199",
+   "kind": "pubmed",
+   "storedYear": 2024,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The role of self-compassion in loneliness during the COVID-19 pandemic: a group-based trajectory modelling approach.",
+    "firstAuthor": "Wollast R",
+    "year": "2024",
+    "journal": "Cogn Emot"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2024)."
+  },
+  "hill2025": {
+   "label": "Hill és mtsai · A meta-analysis of self-compassion and attachment in adults",
+   "type": "Metaanalízis (37 vizsgálat)",
+   "ref": "40183405",
+   "kind": "pubmed",
+   "storedYear": 2025,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "A meta-analysis of self-compassion and attachment in adults.",
+    "firstAuthor": "Hill C",
+    "year": "2025",
+    "journal": "Psychol Psychother"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2025)."
+  },
+  "holtlunstad2015": {
+   "label": "Holt-Lunstad és mtsai · Loneliness and social isolation as risk factors for mortality: a meta-analytic review",
+   "type": "Metaanalízis",
+   "ref": "25910392",
+   "kind": "pubmed",
+   "storedYear": 2015,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Loneliness and social isolation as risk factors for mortality: a meta-analytic review.",
+    "firstAuthor": "Holt-Lunstad J",
+    "year": "2015",
+    "journal": "Perspect Psychol Sci"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2015)."
+  },
+  "cacioppo2010": {
+   "label": "Cacioppo és mtsai · Perceived social isolation makes me sad: 5-year cross-lagged analyses of loneliness and depressive symptomatology in the Chicago Health, Aging, and Social Relations Study",
+   "type": "Követéses vizsgálat (229 fő, 5 év)",
+   "ref": "20545429",
+   "kind": "pubmed",
+   "storedYear": 2010,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Perceived social isolation makes me sad: 5-year cross-lagged analyses of loneliness and depressive symptomatology in the Chicago Health, Aging, and Social Relations Study.",
+    "firstAuthor": "Cacioppo JT",
+    "year": "2010",
+    "journal": "Psychol Aging"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2010)."
+  },
+  "cacioppo2009": {
+   "label": "Cacioppo és Hawkley · Perceived social isolation and cognition",
+   "type": "Elméleti áttekintés",
+   "ref": "19726219",
+   "kind": "pubmed",
+   "storedYear": 2009,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Perceived social isolation and cognition.",
+    "firstAuthor": "Cacioppo JT",
+    "year": "2009",
+    "journal": "Trends Cogn Sci"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2009)."
+  },
+  "curtis2025": {
+   "label": "Curtis és mtsai · Adverse childhood experiences and loneliness: A systematic review and meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "40015144",
+   "kind": "pubmed",
+   "storedYear": 2025,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Adverse childhood experiences and loneliness: A systematic review and meta-analysis.",
+    "firstAuthor": "Curtis A",
+    "year": "2025",
+    "journal": "Soc Sci Med"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2025)."
+  },
+  "boomsma2007": {
+   "label": "Boomsma és mtsai · Longitudinal genetic analysis for loneliness in Dutch twins",
+   "type": "Ikervizsgálat (8389 fő)",
+   "ref": "17564516",
+   "kind": "pubmed",
+   "storedYear": 2007,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Longitudinal genetic analysis for loneliness in Dutch twins.",
+    "firstAuthor": "Boomsma DI",
+    "year": "2007",
+    "journal": "Twin Res Hum Genet"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2007)."
+  },
+  "abdellaoui2019": {
+   "label": "Abdellaoui és mtsai · Associations between loneliness and personality are mostly driven by a genetic association with Neuroticism",
+   "type": "Ikercsalád- és molekuláris genetikai vizsgálat (29 625 felnőtt)",
+   "ref": "29752830",
+   "kind": "pubmed",
+   "storedYear": 2019,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Associations between loneliness and personality are mostly driven by a genetic association with Neuroticism.",
+    "firstAuthor": "Abdellaoui A",
+    "year": "2019",
+    "journal": "J Pers"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2019)."
+  },
+  "brown2003": {
+   "label": "Brown és Ryan · The benefits of being present: mindfulness and its role in psychological well-being",
+   "type": "Mérőeszköz-vizsgálat és empirikus vizsgálatok",
+   "ref": "12703651",
+   "kind": "pubmed",
+   "storedYear": 2003,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The benefits of being present: mindfulness and its role in psychological well-being.",
+    "firstAuthor": "Brown KW",
+    "year": "2003",
+    "journal": "J Pers Soc Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2003)."
+  },
+  "baer2006": {
+   "label": "Baer és mtsai · Using self-report assessment methods to explore facets of mindfulness",
+   "type": "Mérőeszköz-vizsgálat (két egyetemista minta)",
+   "ref": "16443717",
+   "kind": "pubmed",
+   "storedYear": 2006,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Using self-report assessment methods to explore facets of mindfulness.",
+    "firstAuthor": "Baer RA",
+    "year": "2006",
+    "journal": "Assessment"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2006)."
+  },
+  "fresco2007": {
+   "label": "Fresco és mtsai · Initial psychometric properties of the experiences questionnaire: validation of a self-report measure of decentering",
+   "type": "Mérőeszköz-vizsgálat",
+   "ref": "17697849",
+   "kind": "pubmed",
+   "storedYear": 2007,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Initial psychometric properties of the experiences questionnaire: validation of a self-report measure of decentering.",
+    "firstAuthor": "Fresco DM",
+    "year": "2007",
+    "journal": "Behav Ther"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2007)."
+  },
+  "teasdale2002": {
+   "label": "Teasdale és mtsai · Metacognitive awareness and prevention of relapse in depression: empirical evidence",
+   "type": "Empirikus vizsgálat (klinikai minta)",
+   "ref": "11952186",
+   "kind": "pubmed",
+   "storedYear": 2002,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Metacognitive awareness and prevention of relapse in depression: empirical evidence.",
+    "firstAuthor": "Teasdale JD",
+    "year": "2002",
+    "journal": "J Consult Clin Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2002)."
+  },
+  "bernstein2015": {
+   "label": "Bernstein és mtsai · Decentering and Related Constructs: A Critical Review and Metacognitive Processes Model",
+   "type": "Elméleti áttekintés",
+   "ref": "26385999",
+   "kind": "pubmed",
+   "storedYear": 2015,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Decentering and Related Constructs: A Critical Review and Metacognitive Processes Model.",
+    "firstAuthor": "Bernstein A",
+    "year": "2015",
+    "journal": "Perspect Psychol Sci"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2015)."
+  },
+  "khoury2013": {
+   "label": "Khoury és mtsai · Mindfulness-based therapy: a comprehensive meta-analysis",
+   "type": "Metaanalízis (209 vizsgálat)",
+   "ref": "23796855",
+   "kind": "pubmed",
+   "storedYear": 2013,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Mindfulness-based therapy: a comprehensive meta-analysis.",
+    "firstAuthor": "Khoury B",
+    "year": "2013",
+    "journal": "Clin Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2013)."
+  },
+  "watkins2008": {
+   "label": "Watkins · Constructive and unconstructive repetitive thought",
+   "type": "Elméleti áttekintés",
+   "ref": "18298268",
+   "kind": "pubmed",
+   "storedYear": 2008,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Constructive and unconstructive repetitive thought.",
+    "firstAuthor": "Watkins ER",
+    "year": "2008",
+    "journal": "Psychol Bull"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2008)."
+  },
+  "gu2015": {
+   "label": "Gu és mtsai · How do mindfulness-based cognitive therapy and mindfulness-based stress reduction improve mental health and wellbeing? A systematic review and meta-analysis of mediation studies",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "25689576",
+   "kind": "pubmed",
+   "storedYear": 2015,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "How do mindfulness-based cognitive therapy and mindfulness-based stress reduction improve mental health and wellbeing? A systematic review and meta-analysis of mediation studies.",
+    "firstAuthor": "Gu J",
+    "year": "2015",
+    "journal": "Clin Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2015)."
+  },
+  "kuyken2016": {
+   "label": "Kuyken és mtsai · Efficacy of Mindfulness-Based Cognitive Therapy in Prevention of Depressive Relapse: An Individual Patient Data Meta-analysis From Randomized Trials",
+   "type": "Egyéni adatok metaanalízise",
+   "ref": "27119968",
+   "kind": "pubmed",
+   "storedYear": 2016,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Efficacy of Mindfulness-Based Cognitive Therapy in Prevention of Depressive Relapse: An Individual Patient Data Meta-analysis From Randomized Trials.",
+    "firstAuthor": "Kuyken W",
+    "year": "2016",
+    "journal": "JAMA Psychiatry"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2016)."
+  },
+  "yamasaki2024": {
+   "label": "Yamasaki és mtsai · Relationship between rumination, self-compassion, and psychological health among Japanese university students: A cross-sectional study",
+   "type": "Keresztmetszeti vizsgálat",
+   "ref": "38295067",
+   "kind": "pubmed",
+   "storedYear": 2024,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Relationship between rumination, self-compassion, and psychological health among Japanese university students: A cross-sectional study.",
+    "firstAuthor": "Yamasaki K",
+    "year": "2024",
+    "journal": "PLoS One"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2024)."
+  },
+  "hodgetts2021": {
+   "label": "Hodgetts és mtsai · The relationships between self-compassion, rumination, and depressive symptoms among older adults: the moderating role of gender",
+   "type": "Keresztmetszeti vizsgálat (241 idős felnőtt)",
+   "ref": "32969298",
+   "kind": "pubmed",
+   "storedYear": 2021,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The relationships between self-compassion, rumination, and depressive symptoms among older adults: the moderating role of gender.",
+    "firstAuthor": "Hodgetts J",
+    "year": "2021",
+    "journal": "Aging Ment Health"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2021)."
   }
  }
 }

@@ -134,7 +134,7 @@ Az átlag mellett érdemes megnézni, mely tételeknél jelöltél magas érték
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az átlag 1 és 6 közé esik, a sávok (2,7 és 4,3) a felület saját döntései, nem közölt küszöbök.
+Az eredmény hatfokú skála átlaga; a 2,7-es és 4,3-as határ a felület saját beosztása, klinikai küszöbről nincs szó.
 
 **Alacsony.** A jót és a rosszat általában egyensúlyban látod. Ez nem jelenti, hogy sosem aggódsz, csak azt, hogy a negatívum nem uralja a figyelmedet.
 
@@ -314,4 +314,4 @@ Naponta egyszer, amikor valami jó történik, állj meg egy percre, és figyeld
 
 [kutatás] Két metaanalízisre támaszkodtam: az egyik a rágódást hasonlította össze depressziós és bipoláris zavarban (12 vizsgálat, 2071 fő), a másik a sémák és a depresszió kapcsolatát vizsgálta fiataloknál (24 vizsgálat). Csoportszintű adatok, az ok-okozati irányt nem döntik el. A rágódás nem egyenlő a negativizmus sémával, és a pontszám betegséget nem jelez.
 
-Ami a szövegen kívül marad: nincs mögötte szakmai lektorálás, nem mond diagnózist, a sávok a felület saját beosztásai. Ha hetek óta lehangolt vagy reménytelen vagy, az alvásod, az étvágyad vagy a munkád megsínyli, esetleg önsértő gondolatok is megjelennek, beszélj háziorvosoddal, pszichológussal vagy egy közeli emberrel. Éjjel-nappal hívható: 116-123 (Lelki Elsősegély). Közvetlen veszélyben: 112.
+Mire nem elég ez a szöveg? Lektor nem látta, nem diagnosztizál, és a sávokat nem mérés húzta. Ha a borúlátás hetekig nyomaszt, az alvásod, az étvágyad vagy a munkád megsínyli, esetleg önsértő gondolat is megjelenik, fordulj háziorvoshoz, pszichológushoz, vagy mondd el valakinek, akiben bízol. Lelki Elsősegély: 116-123, folyamatosan; azonnali veszélynél 112.
