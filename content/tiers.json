@@ -891,7 +891,7 @@
   },
   "scs.total": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: SCS-SF"
   },
@@ -933,19 +933,19 @@
   },
   "tfeq.EE": {
    "tier": "B",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "tfeq.UE": {
    "tier": "B",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "tfeq.CR": {
    "tier": "B",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "kutatott, konstruktumot mérő skála"
   },
@@ -957,13 +957,13 @@
   },
   "asrs.inatt": {
    "tier": "B",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "asrs.hyper": {
    "tier": "B",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "kutatott, konstruktumot mérő skála"
   },
@@ -1083,19 +1083,19 @@
   },
   "pss.H": {
    "tier": "B",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "pss.E": {
    "tier": "B",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "cbi.P": {
    "tier": "B",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "kutatott, konstruktumot mérő skála"
   },
@@ -1107,7 +1107,7 @@
   },
   "brs.total": {
    "tier": "B",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "kutatott, konstruktumot mérő skála"
   },
@@ -1119,19 +1119,19 @@
   },
   "mlq.P": {
    "tier": "B",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "mlq.S": {
    "tier": "B",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "maas.total": {
    "tier": "B",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "kutatott, konstruktumot mérő skála"
   },
@@ -1161,19 +1161,19 @@
   },
   "uwes.VI": {
    "tier": "B",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "uwes.DE": {
    "tier": "B",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "uwes.AB": {
    "tier": "B",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "kutatott, konstruktumot mérő skála"
   },
@@ -1185,13 +1185,13 @@
   },
   "grit.CI": {
    "tier": "B",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "grit.PE": {
    "tier": "B",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "kutatott, konstruktumot mérő skála"
   },
@@ -1347,13 +1347,13 @@
   },
   "sisses.ses": {
    "tier": "B",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "kutatott, konstruktumot mérő skála"
   },
   "sisses.sis1": {
    "tier": "B",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "kutatott, konstruktumot mérő skála"
   },

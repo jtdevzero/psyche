@@ -1,0 +1,225 @@
+---
+id: sisses.sis1
+title: Teljesítményszorongásos gátlás (SIS1)
+instrument: sisses
+tier: B
+status: mintafejezet
+review: nincs
+sources: [janssen2002a, janssen2002b, bancroft2000, bancroft2009, janssen2023, nowosielski2021, louizos2014, barlow1986]
+related: [sisses.ses, sisses.sis2, ysq.ds, ysq.fa, smi.vuln, smi.demanding, scs.SJ, scs.SK, bf.N, ders.total]
+updated: 2026-12-15
+---
+
+## Röviden {r}
+
+[példa] Egy este minden rendben indul, aztán eszedbe jut a legutóbbi alkalom, amikor „nem ment”. Onnantól egy belső hang figyel és értékel: most jó vagyok? Elég vagyok? Közben a test, amelyet figyelnél, egyre kevésbé követ.
+
+[modell] A SIS1 alskála azt a fékezést méri, amely a „nem fog sikerülni” félelemből ered: a teljesítménnyel és a kudarc lehetőségével kapcsolatos aggodalmat. A magasabb érték azt jelenti, hogy ez a gondolat könnyebben visszafogja az izgalmat. Ez a kérdőív férfi változatán alapul, ezért több tétele az erekcióra vonatkozik.
+
+Az eredmény nem diagnózis, nem a férfiasságod mércéje, és nem jósolja meg, hogy lesz-e bármilyen nehézséged. Egy hajlamot mutat, amely a hangulattal, a kapcsolattal és a fáradtsággal erősödik vagy gyengül.
+
+[kérdés] Mikor vagy hajlamos „kívülről” nézni magad egy intim helyzetben?
+
+## Mit mér a skála, és mit nem {d}
+
+A SIS1 tizenöt állításból áll, négyfokú skálán (1 „nagyon nem”, 4 „nagyon igen”), fordított tétel nélkül. A tételek egy része a kudarctól való félelmet fogalmazza meg („ha attól tartok, hogy nem leszek elég jó”), más része a figyelmet és a megítéltetést érinti („ha észreveszem, hogy figyelnek”), és olyan tényezőket is, mint a fáradtság, a stressz vagy a partner elégedetlensége. Az átlag 1 és 4 közé esik.
+
+Ez az alskála egy 2002-es fejlesztésből ered: a kutatócsoport három férfimintát elemzett (összesen mintegy 1180 főt), és a válaszokból három egységet kapott, köztük a kudarcfélelemből fakadó gátlást, amelyet SIS1 néven ismerünk. Amit itt olvasol, az házilag fordított szöveg: egyetlen tételét sem vetették össze az angollal, és magyar vizsgálat sincs róla. Az eredmény a kudarctól való félelmet méri, a tényleges testi működést nem.
+
+[kutatás] A lengyel adaptáció során az eredeti 45 tételből 32 maradt a legjobban illeszkedő változatban. A SIS1 az életkorral csak gyengén nőtt együtt, az általános viselkedéses gátlással viszont mérsékelten (Nowosielski és mtsai, 498 férfi).
+
+[magyarázat] Vagyis a pontszám beszélgetésindító, nem mérőműszer.
+
+## Hogyan működik {d}
+
+[modell] Bancroft és Janssen kettős kontroll modellje szerint a szexuális válasz izgalmi és gátló rendszerek egyensúlyából alakul ki. A SIS1 a gátlás első fajtáját írja le: a „belső fék”-et, amely a teljesítményfélelemhez kötődik. A szerzők feltételezése szerint ez az alskála összefügg az egyén gátló alaptónusával.
+
+Barlow klasszikus tanulmánya a szorongás és a figyelemzavar (kognitív interferencia) szerepét emeli ki a szexuális nehézségek hátterében. A kör egyszerű: a kudarctól való félelem a figyelmet az ingerekről a „vizsgázó” énre, a saját testi reakció ellenőrzésére tereli, ez rontja a testi választ, és ez a következő alkalommal igazolja a félelmet.
+
+[kutatás] A laboratóriumi kísérletben, ahol 40 férfi nézett erotikus filmeket különféle feladatterhelés mellett, a magas és az alacsony SIS1 csoport között nem látszott különbség a válaszban (Janssen és mtsai 2002b). Louizos és munkatársai pszichogén erekciós zavar miatt kezelt férfiaknál a súlyosabban érintett csoportban magasabb SIS1-et és alacsonyabb SES-t találtak, de a skálák az egyéni kimenetelt alig jósolták.
+
+[magyarázat] Ezek a mintázatok jelzik, hogy a teljesítményszorongás gyakran jelen van a nehézségek mellett, de a skálapontszámból nem következik, mi fog történni, és a laboratóriumi helyzet sem azonos a valódi együttléttel.
+
+## Honnan alakulhat ki {d}
+
+Hogy ez a hajlam nálad hogyan alakult ki, tizenöt tételből nem olvasható ki. Több útvonal is létezik, akár egyszerre.
+
+[modell] Az egyik a vérmérséklet: aki általában erősebben reagál a bizonytalanságra, az intim helyzetben is könnyebben ijed meg. A második a tapasztalat: egyetlen kínos élmény, megjegyzés, gúny vagy a „kudarc” korai emléke az elvárások tartósan emelkedését hozhatja. A harmadik a környezet: ahol a testi működésről nem lehetett nyíltan beszélni, ott a teljesítmény-gondolat könnyebben telepszik meg. A negyedik a mostani teher: stressz, alváshiány, alkohol, gyógyszer, kapcsolati feszültség.
+
+[kutatás] Bancroft és mtsai szerint a gátlási hajlam közel normális eloszlást mutat, és a „normális” szint adaptív. A lengyel vizsgálat az életkorral gyenge összefüggést talált (a magyarázott variancia 5%).
+
+[magyarázat] Ezek a minták nem egyéni életutak. Egy magas érték mögött lehet kínos élmény, de lehet sok apró, ismétlődő is, és az is előfordul, hogy nincs is hozzá emlék. Gyerekkori sérülésre ebből nem lehet következtetni.
+
+## Kielégítetlen szükségletek és belső konfliktus
+
+A teljesítményfélelem alatt gyakran az elfogadás szükséglete húzódik: hogy úgy fogadjanak el, ahogy vagy, akkor is, ha az együttlét nem „tökéletes”. Másik rétege a biztonság: hogy ne kelljen vizsgáztatni magad.
+
+A belső konfliktus két hang között feszül. Az egyik azt mondja: „Meg kell felelnem.” A másik: „Félek, hogy nem fogok.” Egyik sem a vágyról szól. Ha a „meg kell felelnem” hang kerül előtérbe, az együttlét teljesítménnyé válik. Ha a „félek” dominál, az elkerülés lesz a megoldás.
+
+## Tipikus automatikus gondolatok
+
+- „Most nem szabad elrontanom.”
+- „Mi van, ha megint nem működik?”
+- „Figyelnie kell rá, különben elveszítem.”
+- „Ha most nem sikerül, a partnerem csalódik.”
+- „Egy igazi férfi nem aggódik ilyesmin.”
+- „Jobb, ha inkább kerülöm a helyzetet.”
+
+Az utolsó gondolat azonnal könnyít, és épp ezért tartja magát. Közben megfosztja a félelmet attól, hogy egyszer ellenkezőleg is kiderüljön: a helyzetet túl lehetett élni.
+
+## Aktiváló helyzetek és fenntartó körök
+
+A SIS1 jellemzően új partnernél, hosszabb szünet után, korábbi kudarc emléke mellett, fáradtságnál, alkoholnál, vagy ha a partner elégedetlenségét érzékeled, lép előtérbe.
+
+[modell] A fenntartó kör három lépcsős. Először jön az előzetes aggodalom („és ha nem megy?”). Aztán a megfigyelő állás: a figyelem a saját testi reakcióra szűkül. Végül a következmény: ha a test valóban lassabban reagál, az „igazolja” a félelmet, és a következő alkalom még feszesebb lesz. Ez a kör a legtöbb helyzetben megszakítható, ha a figyelem a saját teljesítményről visszatér az érzetekre és a partnerre.
+
+Bancroft és Janssen elméleti jóslata szerint a magas SIS1-es egyének inkább gyógyszeres, a magas SIS2-esek pszichológiai kezelésre válaszolnak. Ez elmélet, nem bizonyított iránymutatás; az egyéni terv az orvosé és a terapeutáé.
+
+## Életterületek
+
+**Párkapcsolat.** A partner reakciója kulcsfontosságú. Egy megértő válasz csökkenti, egy sértett vagy kritikus növeli a feszültséget. Gyakran a kimondatlanság fenntartja a kört.
+
+**Új kapcsolat.** Az ismeretlen partner és az „első alkalom” nyomása kiélezi a teljesítményfélelmet.
+
+**Munka és stressz.** A kimerültség és a hajsza csökkenti a tartalékot, és a gátlás könnyebben lép be.
+
+**Testi egészség és szokások.** Alkohol, alvás, dohányzás, gyógyszerek és betegségek is hatnak. Ha a nehézség tartósan jelen van, orvosi kivizsgálás kell, mert nem biztos, hogy pusztán lelki oka van.
+
+## Erősségek és vakfoltok
+
+*Erősségek.* A teljesítmény iránti érzékenység mögött gyakran figyelem van a másik örömére, felelősségérzet és igény a minőségre. Aki odafigyel a partnerére, jól tud kapcsolódni, ha a feszültség oldódik.
+
+*Vakfoltok.* A megfigyelő állás miatt az élvezet elveszhet. A másik vakfolt az önbeszámoló: aki szégyelli a témát, alacsonyabbra válaszolhat. A harmadik: a „kontrollálnom kell” törekvés pont a fékező kört táplálja.
+
+## Megkülönböztetés
+
+**SIS1 és SIS2.** A SIS1 a kudarctól való belső félelem, a SIS2 a külső következmények (lebukás, terhesség, megítélés, partner érzelmi állapota). Két külön fék, nem azonos.
+
+**Általános szorongás.** A magas SIS1 sokszor társul a szorongósabb alkattal, de a kérdőív csak az intim helyzetre vonatkozó aggodalmat kérdezi, az alkatot nem.
+
+**Önkritika és szégyen.** A „nem vagyok elég jó” gondolat rokon a hiányosság-szégyen sémával és az önítélettel, de itt kifejezetten az intim helyzetre vonatkozik.
+
+**Szexuális működési zavar.** A skála nem diagnosztizál; a magas érték nem jelenti, hogy zavarod van, az alacsony pedig nem zárja ki.
+
+## Alacsony, közepes és magas pontszám {d}
+
+A három tartomány csak a felület olvasási segítsége, az átlagból számolódik. Szakirodalomból átvett vagy magyar mintán kipróbált határ nincs mögötte.
+
+**Alacsonyabb átlag.** A teljesítményaggodalom ritkán fékez. Más tényezők (kapcsolat, kontextus, fáradtság) fontosabbak. Ez nem rossz, bár ha a „nem érdekel” hozzáállás a másik igényeinek figyelmen kívül hagyásához vezet, érdemes ezt is megnézni.
+
+**Közepes átlag.** Bizonyos helyzetekben (új partner, fáradtság, stressz) megjelenik, de nem rendszerszintű korlát. Ez a leggyakoribb tartomány, és természetes.
+
+**Magasabb átlag.** A „mi lesz, ha nem megy” gondolat gyakran fékez. Ez nem akarat kérdése és nem a férfiasság hiánya, hanem egy érzékeny hajlam, amely gyakorlással, nyíltabb beszélgetéssel és szükség esetén szakember segítségével jól kezelhető. Ha az aggodalom hosszan tart és elkerülésbe vezet, érdemes szakemberhez fordulni.
+
+Nézd meg együtt a SES és a SIS2 értékével is: a magasabb SIS1 mellé alacsonyabb SES is társulhat, ami más kiindulást jelent, mint a magas SIS1 erős izgalmi hajlammal.
+
+## A három skála együtt (SES, SIS1, SIS2)
+
+A kérdőív három külön értéket ad. A SES a beindulás könnyűségét, a SIS1 a kudarcfélelemből jövő fékezést, a SIS2 a külső kockázatoktól való visszahúzódást írja le. Nem lehet őket egy számmá összegezni: a SIS1 jelentése attól is függ, mekkora a beindulási hajlamod, és mennyire érzékenyen reagálsz a külső körülményekre.
+
+## Esetek
+
+Bence, Gábor és Zoltán kitalált figurák, valódi emberre nem utalnak. Három életkor, három elakadás; a tiéd másképp is alakulhat.
+
+### Bence, 24 éves, egyetemista
+
+Bence egy kudarcos első alkalom óta fél, hogy megismétlődik. Új lánynál már az együttlét előtt szorong, és inkább kitalál egy kifogást.
+
+[példa] Bencénél a teljesítményfélelem és a kerülés tartja fenn a kört. Az elsőre emlékezés az elvárást emelte.
+
+> „Mit mondanál, ha nem kellene semmit bizonyítanod?”
+> „Hogy jól éreznénk magunkat.”
+> „Mondd el neki, hogy izgulsz.”
+
+Bence a következő alkalommal őszintén mondja meg, hogy ideges. A lány megnyugtatja, és lassabban haladnak.
+
+Mi látszik ebből? Az őszinteség levett a vállairól egy terhet, a lassabb tempó pedig teret adott.
+
+[kérdés] Mit mondanál a partnerednek, ha a nyomás megszűnne?
+
+### Gábor, 39 éves, értékesítési vezető
+
+Gábor stresszes időszakban egyre ritkábban kezdeményez. Úgy érzi, a felesége csalódik. A férfi csendben marad, a feszültség nő.
+
+[példa] Gábornál a munkahelyi kimerültség és a teljesítménygondolat összekapcsolódik. Az elkerülés a kapcsolati távolságot is növeli.
+
+> „Nem a te hibád, nekem van nehéz időszakom.”
+> „Szeretném, ha nem kellene bizonyítanod, csak együtt lennénk.”
+
+Gábor és a felesége megegyeznek, hogy egy hétig nincs „cél”, csak közelség. Gábor közben háziorvoshoz is elmegy egy általános kivizsgálásra.
+
+Mi látszik ebből? A teljesítménynyomás oldódása és a testi ellenőrzés együtt segített.
+
+[kérdés] Mi változna, ha egy időre kikapcsolnád az „elvárást”?
+
+### Zoltán, 61 éves, nyugdíjas
+
+Zoltán az utóbbi években lassabban reagál. Szégyelli, nem beszél róla, és egyre többet fél attól, hogy nem lesz „elég jó”. Az orvosnál sosem említette.
+
+[példa] Zoltánnál az életkori változás és a félelem összeadódik. A hallgatás megerősíti a szégyent.
+
+> „Régóta zavar, de nem mertem szóba hozni.”
+> „Sokan érkeznek ezzel, és van mit tenni.”
+
+Az orvos kivizsgálja, és szexuálterapeutát is javasol. Zoltán a feleségével együtt elmegy az első alkalomra.
+
+Mi látszik ebből? Már az első beszélgetés csökkentette a magányt.
+
+[kérdés] Kinek lenne a legkönnyebb elmondanod, ami zavar?
+
+**Közös szál.** Mindhárom férfinál a kontroll szorítása helyett a nyomás oldása hozott változást: kimondás, lassítás, megfelelő szakember.
+
+## Kommunikációs példák
+
+- Ehelyett: „Minden oké.” Próbáld így: „Kicsit izgulok, hagyjunk időt magunknak.”
+- Ehelyett: (elhúzódás) Próbáld így: „Ma inkább ölelkeznék, jó?”
+- Ehelyett: „Mindent elrontottam.” Próbáld így: „Ez most nem úgy alakult, ahogy akartam, de jó, hogy itt vagy.”
+- Ehelyett: „Mit gondolsz rólam?” Próbáld így: „Mi esik jól most neked?”
+
+## Gyakorlatok
+
+Négy kis kísérlet következik, terápia helyett nem szolgálnak. Ha közben pánik, tolakodó emlék vagy önbántó késztetés jönne, hagyd abba, és fordulj egy bizalmasodhoz vagy szakemberhez.
+
+### 1. Figyelem az érzetekre
+
+*Cél:* a megfigyelő állás oldása. *Idő:* három hét.
+
+Érintés közben figyeld a bőr melegét, a légzést, a másik jelenlétét, és ne a saját reakciódat. Ha a figyelem elkalandozik, finoman térj vissza.
+
+*Vigyázz:* nem cél, hogy bármi „történjen”.
+
+### 2. Cél nélküli közelség
+
+*Cél:* a teljesítménynyomás csökkentése. *Idő:* két hét.
+
+Egyeztessetek, hogy bizonyos alkalmakkor az együttlétnek nem kell a szokásos kifutása lennie, csak érintés és közelség.
+
+*Vigyázz:* mindkét félnek igent kell mondania, és bármikor leállhattok.
+
+### 3. A félelem kimondása
+
+*Cél:* a titok oldása. *Idő:* egy beszélgetés.
+
+Mondd el a partnerednek egyszerűen, mitől félsz. Kérd, hogy ne oldja meg, csak hallgassa meg.
+
+*Vigyázz:* ha a partner reakciója bántó, érdemes párterapeutához fordulni.
+
+### 4. Gondolatnapló
+
+*Cél:* az automatikus gondolatok észlelése. *Idő:* két hét.
+
+Jegyezd le a „mi lesz, ha nem megy” mondatot, és írj mellé egy mérlegelőbbet („Voltak jó alkalmak is, és az idő sokat számít”).
+
+*Vigyázz:* ha a gondolatok elsöprőek, szakember segít.
+
+## Mikor érdemes segítséget kérni?
+
+Háziorvost, urológust, andrológust vagy szexuálterapeutát érdemes felkeresni, ha a nehézség hónapok óta tart, ha hirtelen jelent meg, ha elkerülésbe vagy kapcsolati feszültségbe torkollik, vagy ha betegség vagy gyógyszer mellett lépett fel. Ha a szégyen miatt kilátástalannak érzed a helyzetet, vagy eszedbe jut, hogy ártanál magadnak, nyugodtan hívd a 116-123-as Lelki Elsősegély számot; közvetlen veszélyben a 112-t tárcsázd.
+
+## Szakirodalom és korlátok {d}
+
+[kutatás] Amire a szöveg támaszkodik: a skálák kidolgozása (Janssen és mtsai 2002a, 2002b), a kettős kontroll elmélet (Bancroft és Janssen 2000; Bancroft és mtsai 2009; Janssen és Bancroft 2023), a lengyel kipróbálás (Nowosielski és mtsai 2021), a kezelés közbeni változások (Louizos és mtsai 2014), valamint Barlow 1986-os cikke a szorongásról és a figyelemelterelődésről; ez utóbbinak csak a címét ellenőriztem, ezért kizárólag a témára utalok vele.
+
+Az eredmények csoportátlagok, többnyire fiatal, önként jelentkező férfiaktól. Azt nem mondják meg, nálad mi áll a háttérben. A laboratóriumi kísérlet SIS1-csoportjai nem tértek el egymástól, ezért a skála előrejelző erejét sem érdemes túlbecsülni.
+
+Az itt használt szöveg házi fordítás, magyar viszonyítási adat nincs hozzá, az olvasási tartományok helyi megállapodások. Orvosi vagy szexuálterápiás vizsgálatot nem helyettesít, működési zavart nem mutat ki és nem zár ki.

@@ -1,8 +1,8 @@
 {
  "generatedOn": "2026-12-15",
  "networkRan": true,
- "total": 248,
- "verified": 248,
+ "total": 334,
+ "verified": 334,
  "mismatched": 0,
  "notRun": 0,
  "sources": {
@@ -4415,6 +4415,1554 @@
    "yearMatch": true,
    "titleOverlap": 1,
    "detail": "Szerző és cím egyezik, az év egyezik (2021)."
+  },
+  "smith2008": {
+   "label": "Smith és mtsai · The brief resilience scale: assessing the ability to bounce back",
+   "type": "Mérőeszköz-vizsgálat (4 minta)",
+   "ref": "18696313",
+   "kind": "pubmed",
+   "storedYear": 2008,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The brief resilience scale: assessing the ability to bounce back.",
+    "firstAuthor": "Smith BW",
+    "year": "2008",
+    "journal": "Int J Behav Med"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2008)."
+  },
+  "chmitorz2018": {
+   "label": "Chmitorz és mtsai · Population-based validation of a German version of the Brief Resilience Scale",
+   "type": "Mérőeszköz-vizsgálat (2 népességi minta)",
+   "ref": "29438435",
+   "kind": "pubmed",
+   "storedYear": 2018,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Population-based validation of a German version of the Brief Resilience Scale.",
+    "firstAuthor": "Chmitorz A",
+    "year": "2018",
+    "journal": "PLoS One"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2018)."
+  },
+  "kunzler2018": {
+   "label": "Kunzler és mtsai · Construct Validity and Population-Based Norms of the German Brief Resilience Scale (BRS)",
+   "type": "Mérőeszköz-vizsgálat (1128 fő)",
+   "ref": "32671321",
+   "kind": "pubmed",
+   "storedYear": 2018,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Construct Validity and Population-Based Norms of the German Brief Resilience Scale (BRS).",
+    "firstAuthor": "Kunzler AM",
+    "year": "2018",
+    "journal": "Eur J Health Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2018)."
+  },
+  "broll2024": {
+   "label": "Broll és mtsai · Psychometric properties of the German version of the brief resilience scale in persons with mental disorders",
+   "type": "Mérőeszköz-vizsgálat (5986 fő)",
+   "ref": "39334126",
+   "kind": "pubmed",
+   "storedYear": 2024,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Psychometric properties of the German version of the brief resilience scale in persons with mental disorders.",
+    "firstAuthor": "Broll J",
+    "year": "2024",
+    "journal": "BMC Psychiatry"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2024)."
+  },
+  "bonanno2004": {
+   "label": "Bonanno · Loss, trauma, and human resilience: have we underestimated the human capacity to thrive after extremely aversive events?",
+   "type": "Elméleti áttekintés",
+   "ref": "14736317",
+   "kind": "pubmed",
+   "storedYear": 2004,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Loss, trauma, and human resilience: have we underestimated the human capacity to thrive after extremely aversive events?",
+    "firstAuthor": "Bonanno GA",
+    "year": "2004",
+    "journal": "Am Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2004)."
+  },
+  "aburn2016": {
+   "label": "Aburn és mtsai · What is resilience? An Integrative Review of the empirical literature",
+   "type": "Integratív áttekintés (100 cikk)",
+   "ref": "26748456",
+   "kind": "pubmed",
+   "storedYear": 2016,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "What is resilience? An Integrative Review of the empirical literature.",
+    "firstAuthor": "Aburn G",
+    "year": "2016",
+    "journal": "J Adv Nurs"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2016)."
+  },
+  "amstadter2014": {
+   "label": "Amstadter és mtsai · Psychiatric resilience: longitudinal twin study",
+   "type": "Ikervizsgálat (7500 felnőtt iker)",
+   "ref": "24723629",
+   "kind": "pubmed",
+   "storedYear": 2014,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Psychiatric resilience: longitudinal twin study.",
+    "firstAuthor": "Amstadter AB",
+    "year": "2014",
+    "journal": "Br J Psychiatry"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2014)."
+  },
+  "ang2022": {
+   "label": "Ang és mtsai · Digital training for building resilience: Systematic review, meta-analysis, and meta-regression",
+   "type": "Szisztematikus áttekintés és metaanalízis (22 RCT)",
+   "ref": "35460533",
+   "kind": "pubmed",
+   "storedYear": 2022,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Digital training for building resilience: Systematic review, meta-analysis, and meta-regression.",
+    "firstAuthor": "Ang WHD",
+    "year": "2022",
+    "journal": "Stress Health"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2022)."
+  },
+  "czekierda2017": {
+   "label": "Czekierda és mtsai · Meaning in life and physical health: systematic review and meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis (66 vizsgálat)",
+   "ref": "28488471",
+   "kind": "pubmed",
+   "storedYear": 2017,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Meaning in life and physical health: systematic review and meta-analysis.",
+    "firstAuthor": "Czekierda K",
+    "year": "2017",
+    "journal": "Health Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2017)."
+  },
+  "heintzelman2014": {
+   "label": "Heintzelman és King · Life is pretty meaningful",
+   "type": "Elméleti és empirikus áttekintés",
+   "ref": "24490907",
+   "kind": "pubmed",
+   "storedYear": 2014,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Life is pretty meaningful.",
+    "firstAuthor": "Heintzelman SJ",
+    "year": "2014",
+    "journal": "Am Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2014)."
+  },
+  "winger2016": {
+   "label": "Winger és mtsai · Relations of meaning in life and sense of coherence to distress in cancer patients: a meta-analysis",
+   "type": "Metaanalízis (62 közlemény)",
+   "ref": "25787699",
+   "kind": "pubmed",
+   "storedYear": 2016,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Relations of meaning in life and sense of coherence to distress in cancer patients: a meta-analysis.",
+    "firstAuthor": "Winger JG",
+    "year": "2016",
+    "journal": "Psychooncology"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2016)."
+  },
+  "boreham2023": {
+   "label": "Boreham és Schutte · The relationship between purpose in life and depression and anxiety: A meta-analysis",
+   "type": "Metaanalízis (99 minta)",
+   "ref": "37572371",
+   "kind": "pubmed",
+   "storedYear": 2023,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The relationship between purpose in life and depression and anxiety: A meta-analysis.",
+    "firstAuthor": "Boreham ID",
+    "year": "2023",
+    "journal": "J Clin Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2023)."
+  },
+  "park2010": {
+   "label": "Park · Making sense of the meaning literature: an integrative review of meaning making and its effects on adjustment to stressful life events",
+   "type": "Elméleti áttekintés",
+   "ref": "20192563",
+   "kind": "pubmed",
+   "storedYear": 2010,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Making sense of the meaning literature: an integrative review of meaning making and its effects on adjustment to stressful life events.",
+    "firstAuthor": "Park CL",
+    "year": "2010",
+    "journal": "Psychol Bull"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2010)."
+  },
+  "naghiyaee2020": {
+   "label": "Naghiyaee és mtsai · The Psychometric Properties of the Meaning in Life Questionnaire (MLQ) in Patients with Life-Threatening Illnesses",
+   "type": "Mérőeszköz-vizsgálat (301 beteg)",
+   "ref": "32963500",
+   "kind": "pubmed",
+   "storedYear": 2020,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Psychometric Properties of the Meaning in Life Questionnaire (MLQ) in Patients with Life-Threatening Illnesses.",
+    "firstAuthor": "Naghiyaee M",
+    "year": "2020",
+    "journal": "ScientificWorldJournal"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2020)."
+  },
+  "lijb2019": {
+   "label": "Li és mtsai · Meaning in life, self-control and psychological distress among adolescents: A cross-national study",
+   "type": "Keresztmetszeti vizsgálat (549 serdülő)",
+   "ref": "30580135",
+   "kind": "pubmed",
+   "storedYear": 2019,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Meaning in life, self-control and psychological distress among adolescents: A cross-national study.",
+    "firstAuthor": "Li JB",
+    "year": "2019",
+    "journal": "Psychiatry Res"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2019)."
+  },
+  "negrusubtirica2016": {
+   "label": "Negru-Subtirica és mtsai · The meaningful identity: A longitudinal look at the interplay between identity and meaning in life in adolescence",
+   "type": "Követéses vizsgálat (1062 serdülő)",
+   "ref": "27598255",
+   "kind": "pubmed",
+   "storedYear": 2016,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The meaningful identity: A longitudinal look at the interplay between identity and meaning in life in adolescence.",
+    "firstAuthor": "Negru-Subtirica O",
+    "year": "2016",
+    "journal": "Dev Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2016)."
+  },
+  "qiu2022": {
+   "label": "Qiu és mtsai · The influence of meaning in life on children and adolescents' problematic smartphone use: A three-wave multiple mediation model",
+   "type": "Követéses vizsgálat (478 gyermek)",
+   "ref": "34920329",
+   "kind": "pubmed",
+   "storedYear": 2022,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The influence of meaning in life on children and adolescents' problematic smartphone use: A three-wave multiple mediation model.",
+    "firstAuthor": "Qiu C",
+    "year": "2022",
+    "journal": "Addict Behav"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2022)."
+  },
+  "killingsworth2010": {
+   "label": "Killingsworth és Gilbert · A wandering mind is an unhappy mind",
+   "type": "Tapasztalatmintavételes vizsgálat",
+   "ref": "21071660",
+   "kind": "pubmed",
+   "storedYear": 2010,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "A wandering mind is an unhappy mind.",
+    "firstAuthor": "Killingsworth MA",
+    "year": "2010",
+    "journal": "Science"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2010)."
+  },
+  "grossman2011": {
+   "label": "Grossman · Defining mindfulness by how poorly I think I pay attention during everyday awareness and other intractable problems for psychology's (re)invention of mindfulness: comment on Brown et al. (2011)",
+   "type": "Módszertani vita (kommentár)",
+   "ref": "22122674",
+   "kind": "pubmed",
+   "storedYear": 2011,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Defining mindfulness by how poorly I think I pay attention during everyday awareness and other intractable problems for psychology's (re)invention of mindfulness: comment on Brown et al. (2011).",
+    "firstAuthor": "Grossman P",
+    "year": "2011",
+    "journal": "Psychol Assess"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2011)."
+  },
+  "mrazek2013": {
+   "label": "Mrazek és mtsai · Mindfulness training improves working memory capacity and GRE performance while reducing mind wandering",
+   "type": "Randomizált kísérleti vizsgálat",
+   "ref": "23538911",
+   "kind": "pubmed",
+   "storedYear": 2013,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Mindfulness training improves working memory capacity and GRE performance while reducing mind wandering.",
+    "firstAuthor": "Mrazek MD",
+    "year": "2013",
+    "journal": "Psychol Sci"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2013)."
+  },
+  "taleb2024": {
+   "label": "Taleb és mtsai · Translation and validation of the Arabic version of Mindful Attention Awareness Scale (MAAS) among the Lebanese population",
+   "type": "Mérőeszköz-vizsgálat (arab változat, 483 fő)",
+   "ref": "39661627",
+   "kind": "pubmed",
+   "storedYear": 2024,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Translation and validation of the Arabic version of Mindful Attention Awareness Scale (MAAS) among the Lebanese population.",
+    "firstAuthor": "Taleb A",
+    "year": "2024",
+    "journal": "PLoS One"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2024)."
+  },
+  "duckworth2007": {
+   "label": "Duckworth és mtsai · Grit: perseverance and passion for long-term goals",
+   "type": "Empirikus vizsgálat (6 minta)",
+   "ref": "17547490",
+   "kind": "pubmed",
+   "storedYear": 2007,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Grit: perseverance and passion for long-term goals.",
+    "firstAuthor": "Duckworth AL",
+    "year": "2007",
+    "journal": "J Pers Soc Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2007)."
+  },
+  "duckworth2009": {
+   "label": "Duckworth és Quinn · Development and validation of the short grit scale (grit-s)",
+   "type": "Mérőeszköz-vizsgálat",
+   "ref": "19205937",
+   "kind": "pubmed",
+   "storedYear": 2009,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Development and validation of the short grit scale (grit-s).",
+    "firstAuthor": "Duckworth AL",
+    "year": "2009",
+    "journal": "J Pers Assess"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2009)."
+  },
+  "crede2017": {
+   "label": "Credé és mtsai · Much ado about grit: A meta-analytic synthesis of the grit literature",
+   "type": "Metaanalízis (88 minta)",
+   "ref": "27845531",
+   "kind": "pubmed",
+   "storedYear": 2017,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Much ado about grit: A meta-analytic synthesis of the grit literature.",
+    "firstAuthor": "Credé M",
+    "year": "2017",
+    "journal": "J Pers Soc Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2017)."
+  },
+  "jachimowicz2018": {
+   "label": "Jachimowicz és mtsai · Why grit requires perseverance and passion to positively predict performance",
+   "type": "Metaanalízis és két empirikus vizsgálat",
+   "ref": "30224491",
+   "kind": "pubmed",
+   "storedYear": 2018,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Why grit requires perseverance and passion to positively predict performance.",
+    "firstAuthor": "Jachimowicz JM",
+    "year": "2018",
+    "journal": "Proc Natl Acad Sci U S A"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2018)."
+  },
+  "rimfeld2016": {
+   "label": "Rimfeld és mtsai · True grit and genetics: Predicting academic achievement from personality",
+   "type": "Ikervizsgálat (4642 fő)",
+   "ref": "26867111",
+   "kind": "pubmed",
+   "storedYear": 2016,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "True grit and genetics: Predicting academic achievement from personality.",
+    "firstAuthor": "Rimfeld K",
+    "year": "2016",
+    "journal": "J Pers Soc Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2016)."
+  },
+  "zhong2018": {
+   "label": "Zhong és mtsai · Assessing construct validity of the Grit-S in Chinese employees",
+   "type": "Mérőeszköz-vizsgálat (2363 fő)",
+   "ref": "30576360",
+   "kind": "pubmed",
+   "storedYear": 2018,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Assessing construct validity of the Grit-S in Chinese employees.",
+    "firstAuthor": "Zhong C",
+    "year": "2018",
+    "journal": "PLoS One"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2018)."
+  },
+  "borritz2006": {
+   "label": "Borritz és mtsai · Burnout among employees in human service work: design and baseline findings of the PUMA study",
+   "type": "Követéses vizsgálat alapfelmérése (2391 fő)",
+   "ref": "16449044",
+   "kind": "pubmed",
+   "storedYear": 2006,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Burnout among employees in human service work: design and baseline findings of the PUMA study.",
+    "firstAuthor": "Borritz M",
+    "year": "2006",
+    "journal": "Scand J Public Health"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2006)."
+  },
+  "montgomery2021": {
+   "label": "Montgomery és mtsai · Psychometric properties of Copenhagen Burnout Inventory among nurses",
+   "type": "Mérőeszköz-vizsgálat (928 ápoló)",
+   "ref": "33598963",
+   "kind": "pubmed",
+   "storedYear": 2021,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Psychometric properties of Copenhagen Burnout Inventory among nurses.",
+    "firstAuthor": "Montgomery AP",
+    "year": "2021",
+    "journal": "Res Nurs Health"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2021)."
+  },
+  "li2024": {
+   "label": "Li és mtsai · Agreement between the Maslach Burnout Inventory and the Copenhagen Burnout Inventory among emergency physicians and trainees",
+   "type": "Keresztmetszeti vizsgálat (147 fő)",
+   "ref": "39082466",
+   "kind": "pubmed",
+   "storedYear": 2024,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Agreement between the Maslach Burnout Inventory and the Copenhagen Burnout Inventory among emergency physicians and trainees.",
+    "firstAuthor": "Li H",
+    "year": "2024",
+    "journal": "Acad Emerg Med"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2024)."
+  },
+  "maslach2001": {
+   "label": "Maslach és mtsai · Job burnout",
+   "type": "Áttekintő tanulmány",
+   "ref": "11148311",
+   "kind": "pubmed",
+   "storedYear": 2001,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Job burnout.",
+    "firstAuthor": "Maslach C",
+    "year": "2001",
+    "journal": "Annu Rev Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2001)."
+  },
+  "maslach2016": {
+   "label": "Maslach és Leiter · Understanding the burnout experience: recent research and its implications for psychiatry",
+   "type": "Áttekintő tanulmány",
+   "ref": "27265691",
+   "kind": "pubmed",
+   "storedYear": 2016,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Understanding the burnout experience: recent research and its implications for psychiatry.",
+    "firstAuthor": "Maslach C",
+    "year": "2016",
+    "journal": "World Psychiatry"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2016)."
+  },
+  "salvagioni2017": {
+   "label": "Salvagioni és mtsai · Physical, psychological and occupational consequences of job burnout: A systematic review of prospective studies",
+   "type": "Szisztematikus áttekintés",
+   "ref": "28977041",
+   "kind": "pubmed",
+   "storedYear": 2017,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Physical, psychological and occupational consequences of job burnout: A systematic review of prospective studies.",
+    "firstAuthor": "Salvagioni DAJ",
+    "year": "2017",
+    "journal": "PLoS One"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2017)."
+  },
+  "koutsimani2019": {
+   "label": "Koutsimani és mtsai · The Relationship Between Burnout, Depression, and Anxiety: A Systematic Review and Meta-Analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "30918490",
+   "kind": "pubmed",
+   "storedYear": 2019,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Relationship Between Burnout, Depression, and Anxiety: A Systematic Review and Meta-Analysis.",
+    "firstAuthor": "Koutsimani P",
+    "year": "2019",
+    "journal": "Front Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2019)."
+  },
+  "bianchi2015": {
+   "label": "Bianchi és mtsai · Burnout-depression overlap: a review",
+   "type": "Szisztematikus áttekintés",
+   "ref": "25638755",
+   "kind": "pubmed",
+   "storedYear": 2015,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Burnout-depression overlap: a review.",
+    "firstAuthor": "Bianchi R",
+    "year": "2015",
+    "journal": "Clin Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2015)."
+  },
+  "demerouti2001": {
+   "label": "Demerouti és mtsai · The job demands-resources model of burnout",
+   "type": "Empirikus vizsgálat (374 fő)",
+   "ref": "11419809",
+   "kind": "pubmed",
+   "storedYear": 2001,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The job demands-resources model of burnout.",
+    "firstAuthor": "Demerouti E",
+    "year": "2001",
+    "journal": "J Appl Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2001)."
+  },
+  "cohen1983": {
+   "label": "Cohen és mtsai · A global measure of perceived stress",
+   "type": "Mérőeszköz-fejlesztés (eredeti PSS-közlemény)",
+   "ref": "6668417",
+   "kind": "pubmed",
+   "storedYear": 1983,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "A global measure of perceived stress.",
+    "firstAuthor": "Cohen S",
+    "year": "1983",
+    "journal": "J Health Soc Behav"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (1983)."
+  },
+  "yilmazkogar2024": {
+   "label": "Koğar és Koğar · A systematic review and meta-analytic confirmatory factor analysis of the perceived stress scale (PSS-10 and PSS-14)",
+   "type": "Szisztematikus áttekintés és meta-analitikus faktorelemzés (57 vizsgálat)",
+   "ref": "37341705",
+   "kind": "pubmed",
+   "storedYear": 2024,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "A systematic review and meta-analytic confirmatory factor analysis of the perceived stress scale (PSS-10 and PSS-14).",
+    "firstAuthor": "Yılmaz Koğar E",
+    "year": "2024",
+    "journal": "Stress Health"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2024)."
+  },
+  "schneider2020": {
+   "label": "Schneider és mtsai · Measuring stress in clinical and nonclinical subjects using a German adaptation of the Perceived Stress Scale",
+   "type": "Mérőeszköz-vizsgálat (1248 egészséges és 575 járóbeteg)",
+   "ref": "32550857",
+   "kind": "pubmed",
+   "storedYear": 2020,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Measuring stress in clinical and nonclinical subjects using a German adaptation of the Perceived Stress Scale.",
+    "firstAuthor": "Schneider EE",
+    "year": "2020",
+    "journal": "Int J Clin Health Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2020)."
+  },
+  "bastianon2020": {
+   "label": "Bastianon és mtsai · Perceived Stress Scale (PSS-10) psychometric properties in migrants and native Germans",
+   "type": "Mérőeszköz-vizsgálat (reprezentatív minta, N = 2527)",
+   "ref": "32917170",
+   "kind": "pubmed",
+   "storedYear": 2020,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Perceived Stress Scale (PSS-10) psychometric properties in migrants and native Germans.",
+    "firstAuthor": "Bastianon CD",
+    "year": "2020",
+    "journal": "BMC Psychiatry"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2020)."
+  },
+  "lee2012": {
+   "label": "Lee · Review of the psychometric evidence of the perceived stress scale",
+   "type": "Szisztematikus áttekintés (19 közlemény)",
+   "ref": "25031113",
+   "kind": "pubmed",
+   "storedYear": 2012,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Review of the psychometric evidence of the perceived stress scale.",
+    "firstAuthor": "Lee EH",
+    "year": "2012",
+    "journal": "Asian Nurs Res (Korean Soc Nurs Sci)"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2012)."
+  },
+  "milo2025": {
+   "label": "Milo és mtsai · A Systematic Review of the Non-English Versions of the Perceived Stress Scale (PSS)-10 Psychometric Analysis",
+   "type": "Szisztematikus áttekintés (20 közlemény)",
+   "ref": "40978212",
+   "kind": "pubmed",
+   "storedYear": 2025,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "A Systematic Review of the Non-English Versions of the Perceived Stress Scale (PSS)-10 Psychometric Analysis.",
+    "firstAuthor": "Milo RB",
+    "year": "2025",
+    "journal": "SAGE Open Nurs"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2025)."
+  },
+  "hamvai2021": {
+   "label": "Hamvai és mtsai · Validation of pandemic-specific version of the Perceived Stress Scale",
+   "type": "Mérőeszköz-vizsgálat (magyar online minta, N = 1164)",
+   "ref": "34460433",
+   "kind": "pubmed",
+   "storedYear": 2021,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "[Validation of pandemic-specific version of the Perceived Stress Scale].",
+    "firstAuthor": "Hamvai C",
+    "year": "2021",
+    "journal": "Orv Hetil"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2021)."
+  },
+  "korten2017": {
+   "label": "Korten és mtsai · Perceived stress and cognitive function in older adults: which aspect of perceived stress is important?",
+   "type": "Keresztmetszeti vizsgálat (1099 idősebb felnőtt)",
+   "ref": "27059116",
+   "kind": "pubmed",
+   "storedYear": 2017,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Perceived stress and cognitive function in older adults: which aspect of perceived stress is important?",
+    "firstAuthor": "Korten NC",
+    "year": "2017",
+    "journal": "Int J Geriatr Psychiatry"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2017)."
+  },
+  "schonfeld2019": {
+   "label": "Schönfeld és mtsai · Self-Efficacy as a Mechanism Linking Daily Stress to Mental Health in Students: A Three-Wave Cross-Lagged Study",
+   "type": "Követéses vizsgálat (2160 egyetemista, 3 hullám)",
+   "ref": "30235979",
+   "kind": "pubmed",
+   "storedYear": 2019,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Self-Efficacy as a Mechanism Linking Daily Stress to Mental Health in Students: A Three-Wave Cross-Lagged Study.",
+    "firstAuthor": "Schönfeld P",
+    "year": "2019",
+    "journal": "Psychol Rep"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2019)."
+  },
+  "maier2016": {
+   "label": "Maier és Seligman · Learned helplessness at fifty: Insights from neuroscience",
+   "type": "Elméleti áttekintés (állatkísérletes idegtudomány)",
+   "ref": "27337390",
+   "kind": "pubmed",
+   "storedYear": 2016,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Learned helplessness at fifty: Insights from neuroscience.",
+    "firstAuthor": "Maier SF",
+    "year": "2016",
+    "journal": "Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2016)."
+  },
+  "abramson1978": {
+   "label": "Abramson és mtsai · Learned helplessness in humans: critique and reformulation",
+   "type": "Elméleti közlemény",
+   "ref": "649856",
+   "kind": "pubmed",
+   "storedYear": 1978,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Learned helplessness in humans: critique and reformulation.",
+    "firstAuthor": "Abramson LY",
+    "year": "1978",
+    "journal": "J Abnorm Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (1978)."
+  },
+  "bandura1977": {
+   "label": "Bandura · Self-efficacy: toward a unifying theory of behavioral change",
+   "type": "Elméleti közlemény",
+   "ref": "847061",
+   "kind": "pubmed",
+   "storedYear": 1977,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Self-efficacy: toward a unifying theory of behavioral change.",
+    "firstAuthor": "Bandura A",
+    "year": "1977",
+    "journal": "Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (1977)."
+  },
+  "jamieson2012": {
+   "label": "Jamieson és mtsai · Mind over matter: reappraising arousal improves cardiovascular and cognitive responses to stress",
+   "type": "Laboratóriumi kísérlet",
+   "ref": "21942377",
+   "kind": "pubmed",
+   "storedYear": 2012,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Mind over matter: reappraising arousal improves cardiovascular and cognitive responses to stress.",
+    "firstAuthor": "Jamieson JP",
+    "year": "2012",
+    "journal": "J Exp Psychol Gen"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2012)."
+  },
+  "mazzetti2023": {
+   "label": "Mazzetti és mtsai · Work Engagement: A meta-Analysis Using the Job Demands-Resources Model",
+   "type": "Metaanalízis (113 független minta, n = 119 420)",
+   "ref": "34886729",
+   "kind": "pubmed",
+   "storedYear": 2023,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Work Engagement: A meta-Analysis Using the Job Demands-Resources Model.",
+    "firstAuthor": "Mazzetti G",
+    "year": "2023",
+    "journal": "Psychol Rep"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2023)."
+  },
+  "kulikowski2017": {
+   "label": "Kulikowski · Do we all agree on how to measure work engagement? Factorial validity of Utrecht Work Engagement Scale as a standard measurement tool - A literature review",
+   "type": "Szakirodalmi áttekintés (21 vizsgálat)",
+   "ref": "28366949",
+   "kind": "pubmed",
+   "storedYear": 2017,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Do we all agree on how to measure work engagement? Factorial validity of Utrecht Work Engagement Scale as a standard measurement tool - A literature review.",
+    "firstAuthor": "Kulikowski K",
+    "year": "2017",
+    "journal": "Int J Occup Med Environ Health"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2017)."
+  },
+  "knight2017": {
+   "label": "Knight és mtsai · Building work engagement: A systematic review and meta-analysis investigating the effectiveness of work engagement interventions",
+   "type": "Szisztematikus áttekintés és metaanalízis (20 vizsgálat)",
+   "ref": "28781428",
+   "kind": "pubmed",
+   "storedYear": 2017,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Building work engagement: A systematic review and meta-analysis investigating the effectiveness of work engagement interventions.",
+    "firstAuthor": "Knight C",
+    "year": "2017",
+    "journal": "J Organ Behav"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2017)."
+  },
+  "sonnentag2003": {
+   "label": "Sonnentag · Recovery, work engagement, and proactive behavior: a new look at the interface between nonwork and work",
+   "type": "Naplóvizsgálat (147 munkavállaló, 5 munkanap)",
+   "ref": "12814299",
+   "kind": "pubmed",
+   "storedYear": 2003,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Recovery, work engagement, and proactive behavior: a new look at the interface between nonwork and work.",
+    "firstAuthor": "Sonnentag S",
+    "year": "2003",
+    "journal": "J Appl Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2003)."
+  },
+  "sonnentag2012": {
+   "label": "Sonnentag és mtsai · Reciprocal relations between recovery and work engagement: the moderating role of job stressors",
+   "type": "Naplóvizsgálat (111 fő, 1 munkahét)",
+   "ref": "22545619",
+   "kind": "pubmed",
+   "storedYear": 2012,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Reciprocal relations between recovery and work engagement: the moderating role of job stressors.",
+    "firstAuthor": "Sonnentag S",
+    "year": "2012",
+    "journal": "J Appl Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2012)."
+  },
+  "bakker2009": {
+   "label": "Bakker és Xanthopoulou · The crossover of daily work engagement: test of an actor-partner interdependence model",
+   "type": "Naplóvizsgálat (62 kollégapár)",
+   "ref": "19916663",
+   "kind": "pubmed",
+   "storedYear": 2009,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The crossover of daily work engagement: test of an actor-partner interdependence model.",
+    "firstAuthor": "Bakker AB",
+    "year": "2009",
+    "journal": "J Appl Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2009)."
+  },
+  "shimazu2012": {
+   "label": "Shimazu és mtsai · Do workaholism and work engagement predict employee well-being and performance in opposite directions?",
+   "type": "Követéses vizsgálat (1967 fő, 7 hónap)",
+   "ref": "22673364",
+   "kind": "pubmed",
+   "storedYear": 2012,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Do workaholism and work engagement predict employee well-being and performance in opposite directions?",
+    "firstAuthor": "Shimazu A",
+    "year": "2012",
+    "journal": "Ind Health"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2012)."
+  },
+  "kessler2005": {
+   "label": "Kessler és mtsai · The World Health Organization Adult ADHD Self-Report Scale (ASRS): a short screening scale for use in the general population",
+   "type": "Mérőeszköz-vizsgálat (154 fő)",
+   "ref": "15841682",
+   "kind": "pubmed",
+   "storedYear": 2005,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The World Health Organization Adult ADHD Self-Report Scale (ASRS): a short screening scale for use in the general population.",
+    "firstAuthor": "Kessler RC",
+    "year": "2005",
+    "journal": "Psychol Med"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2005)."
+  },
+  "kessler2007": {
+   "label": "Kessler és mtsai · Validity of the World Health Organization Adult ADHD Self-Report Scale (ASRS) Screener in a representative sample of health plan members",
+   "type": "Mérőeszköz-vizsgálat (668 fő)",
+   "ref": "17623385",
+   "kind": "pubmed",
+   "storedYear": 2007,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Validity of the World Health Organization Adult ADHD Self-Report Scale (ASRS) Screener in a representative sample of health plan members.",
+    "firstAuthor": "Kessler RC",
+    "year": "2007",
+    "journal": "Int J Methods Psychiatr Res"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2007)."
+  },
+  "kooij2019": {
+   "label": "Kooij és mtsai · Updated European Consensus Statement on diagnosis and treatment of adult ADHD",
+   "type": "Konszenzusos áttekintés",
+   "ref": "30453134",
+   "kind": "pubmed",
+   "storedYear": 2019,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Updated European Consensus Statement on diagnosis and treatment of adult ADHD.",
+    "firstAuthor": "Kooij JJS",
+    "year": "2019",
+    "journal": "Eur Psychiatry"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2019)."
+  },
+  "faraone2021": {
+   "label": "Faraone és mtsai · The World Federation of ADHD International Consensus Statement: 208 Evidence-based conclusions about the disorder",
+   "type": "Konszenzusos áttekintés",
+   "ref": "33549739",
+   "kind": "pubmed",
+   "storedYear": 2021,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The World Federation of ADHD International Consensus Statement: 208 Evidence-based conclusions about the disorder.",
+    "firstAuthor": "Faraone SV",
+    "year": "2021",
+    "journal": "Neurosci Biobehav Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2021)."
+  },
+  "lundin2019": {
+   "label": "Lundin és mtsai · Testing the Discriminant and Convergent Validity of the World Health Organization Six-Item Adult ADHD Self-Report Scale Screener Using the Stockholm Public Health Cohort",
+   "type": "Mérőeszköz-vizsgálat (lakossági minta)",
+   "ref": "29073818",
+   "kind": "pubmed",
+   "storedYear": 2019,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Testing the Discriminant and Convergent Validity of the World Health Organization Six-Item Adult ADHD Self-Report Scale Screener Using the Stockholm Public Health Cohort.",
+    "firstAuthor": "Lundin A",
+    "year": "2019",
+    "journal": "J Atten Disord"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2019)."
+  },
+  "beheshti2020": {
+   "label": "Beheshti és mtsai · Emotion dysregulation in adults with attention deficit hyperactivity disorder: a meta-analysis",
+   "type": "Metaanalízis (13 vizsgálat)",
+   "ref": "32164655",
+   "kind": "pubmed",
+   "storedYear": 2020,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Emotion dysregulation in adults with attention deficit hyperactivity disorder: a meta-analysis.",
+    "firstAuthor": "Beheshti A",
+    "year": "2020",
+    "journal": "BMC Psychiatry"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2020)."
+  },
+  "marx2021": {
+   "label": "Marx és mtsai · ADHD and the Choice of Small Immediate Over Larger Delayed Rewards: A Comparative Meta-Analysis of Performance on Simple Choice-Delay and Temporal Discounting Paradigms",
+   "type": "Metaanalízis (37 összehasonlítás)",
+   "ref": "29806533",
+   "kind": "pubmed",
+   "storedYear": 2021,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "ADHD and the Choice of Small Immediate Over Larger Delayed Rewards: A Comparative Meta-Analysis of Performance on Simple Choice-Delay and Temporal Discounting Paradigms.",
+    "firstAuthor": "Marx I",
+    "year": "2021",
+    "journal": "J Atten Disord"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2021)."
+  },
+  "tong2016": {
+   "label": "Tong és mtsai · Mediating effect of anxiety and depression on the relationship between Attention-deficit/hyperactivity disorder symptoms and smoking/drinking",
+   "type": "Keresztmetszeti vizsgálat (1870 egyetemista)",
+   "ref": "26923609",
+   "kind": "pubmed",
+   "storedYear": 2016,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Mediating effect of anxiety and depression on the relationship between Attention-deficit/hyperactivity disorder symptoms and smoking/drinking.",
+    "firstAuthor": "Tong L",
+    "year": "2016",
+    "journal": "Sci Rep"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2016)."
+  },
+  "barkley1997": {
+   "label": "Barkley · Behavioral inhibition, sustained attention, and executive functions: constructing a unifying theory of ADHD",
+   "type": "Elméleti áttekintés",
+   "ref": "9000892",
+   "kind": "pubmed",
+   "storedYear": 1997,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Behavioral inhibition, sustained attention, and executive functions: constructing a unifying theory of ADHD.",
+    "firstAuthor": "Barkley RA",
+    "year": "1997",
+    "journal": "Psychol Bull"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (1997)."
+  },
+  "janssen2002a": {
+   "label": "Janssen és mtsai · The Sexual Inhibition (SIS) and Sexual Excitation (SES) Scales: I. Measuring sexual inhibition and excitation proneness in men",
+   "type": "Mérőeszköz-fejlesztés (408 férfi, két további minta: 459 és 313 fő)",
+   "ref": "12476243",
+   "kind": "pubmed",
+   "storedYear": 2002,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Sexual Inhibition (SIS) and Sexual Excitation (SES) Scales: I. Measuring sexual inhibition and excitation proneness in men.",
+    "firstAuthor": "Janssen E",
+    "year": "2002",
+    "journal": "J Sex Res"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2002)."
+  },
+  "janssen2002b": {
+   "label": "Janssen és mtsai · The Sexual Inhibition (SIS) and Sexual Excitation (SES) Scales: II. Predicting psychophysiological response pattens",
+   "type": "Laboratóriumi vizsgálat (40 férfi)",
+   "ref": "12476244",
+   "kind": "pubmed",
+   "storedYear": 2002,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Sexual Inhibition (SIS) and Sexual Excitation (SES) Scales: II. Predicting psychophysiological response pattens.",
+    "firstAuthor": "Janssen E",
+    "year": "2002",
+    "journal": "J Sex Res"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2002)."
+  },
+  "bancroft2000": {
+   "label": "Bancroft és Janssen · The dual control model of male sexual response: a theoretical approach to centrally mediated erectile dysfunction",
+   "type": "Elméleti modell",
+   "ref": "10880822",
+   "kind": "pubmed",
+   "storedYear": 2000,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The dual control model of male sexual response: a theoretical approach to centrally mediated erectile dysfunction.",
+    "firstAuthor": "Bancroft J",
+    "year": "2000",
+    "journal": "Neurosci Biobehav Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2000)."
+  },
+  "bancroft2009": {
+   "label": "Bancroft és mtsai · The dual control model: current status and future directions",
+   "type": "Elméleti áttekintés",
+   "ref": "19308839",
+   "kind": "pubmed",
+   "storedYear": 2009,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The dual control model: current status and future directions.",
+    "firstAuthor": "Bancroft J",
+    "year": "2009",
+    "journal": "J Sex Res"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2009)."
+  },
+  "janssen2023": {
+   "label": "Janssen és Bancroft · The Dual Control Model of Sexual Response: A Scoping Review, 2009-2022",
+   "type": "Feltáró áttekintés (152 közlemény)",
+   "ref": "37267113",
+   "kind": "pubmed",
+   "storedYear": 2023,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Dual Control Model of Sexual Response: A Scoping Review, 2009-2022.",
+    "firstAuthor": "Janssen E",
+    "year": "2023",
+    "journal": "J Sex Res"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2023)."
+  },
+  "carpenter2008": {
+   "label": "Carpenter és mtsai · Women's scores on the sexual inhibition/sexual excitation scales (SIS/SES): gender similarities and differences",
+   "type": "Mérőeszköz-vizsgálat (2045 egyetemista)",
+   "ref": "18321029",
+   "kind": "pubmed",
+   "storedYear": 2008,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Women's scores on the sexual inhibition/sexual excitation scales (SIS/SES): gender similarities and differences.",
+    "firstAuthor": "Carpenter D",
+    "year": "2008",
+    "journal": "J Sex Res"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2008)."
+  },
+  "nowosielski2021": {
+   "label": "Nowosielski és mtsai · Sexual Inhibition and Sexual Excitation Scales in Men: Psychometric Properties of a Polish Adaptation",
+   "type": "Mérőeszköz-vizsgálat (lengyel változat, 498 férfi)",
+   "ref": "32964350",
+   "kind": "pubmed",
+   "storedYear": 2021,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Sexual Inhibition and Sexual Excitation Scales in Men: Psychometric Properties of a Polish Adaptation.",
+    "firstAuthor": "Nowosielski K",
+    "year": "2021",
+    "journal": "Arch Sex Behav"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2021)."
+  },
+  "louizos2014": {
+   "label": "Louizos és mtsai · Changes in sexual inhibition and excitation during PDE5I therapy",
+   "type": "Követéses vizsgálat (PDE5-gátlóval kezelt férfiak)",
+   "ref": "24451167",
+   "kind": "pubmed",
+   "storedYear": 2014,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Changes in sexual inhibition and excitation during PDE5I therapy.",
+    "firstAuthor": "Louizos CC",
+    "year": "2014",
+    "journal": "Int J Impot Res"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2014)."
+  },
+  "barlow1986": {
+   "label": "Barlow · Causes of sexual dysfunction: the role of anxiety and cognitive interference",
+   "type": "Elméleti áttekintés",
+   "ref": "3700800",
+   "kind": "pubmed",
+   "storedYear": 1986,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Causes of sexual dysfunction: the role of anxiety and cognitive interference.",
+    "firstAuthor": "Barlow DH",
+    "year": "1986",
+    "journal": "J Consult Clin Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (1986)."
+  },
+  "karlsson2000": {
+   "label": "Karlsson és mtsai · Psychometric properties and factor structure of the Three-Factor Eating Questionnaire (TFEQ) in obese men and women. Results from the Swedish Obese Subjects (SOS) study",
+   "type": "Mérőeszköz-vizsgálat (4377 fő)",
+   "ref": "11126230",
+   "kind": "pubmed",
+   "storedYear": 2000,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Psychometric properties and factor structure of the Three-Factor Eating Questionnaire (TFEQ) in obese men and women. Results from the Swedish Obese Subjects (SOS) study.",
+    "firstAuthor": "Karlsson J",
+    "year": "2000",
+    "journal": "Int J Obes Relat Metab Disord"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2000)."
+  },
+  "delauzon2004": {
+   "label": "de Lauzon és mtsai · The Three-Factor Eating Questionnaire-R18 is able to distinguish among different eating patterns in a general population",
+   "type": "Keresztmetszeti vizsgálat (529 felnőtt, 358 fiatal)",
+   "ref": "15333731",
+   "kind": "pubmed",
+   "storedYear": 2004,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Three-Factor Eating Questionnaire-R18 is able to distinguish among different eating patterns in a general population.",
+    "firstAuthor": "de Lauzon B",
+    "year": "2004",
+    "journal": "J Nutr"
+   },
+   "authorMatch": null,
+   "yearMatch": true,
+   "titleOverlap": 0.86,
+   "detail": "Szerző és cím egyezik, az év egyezik (2004)."
+  },
+  "malkkikeinanen2024": {
+   "label": "Malkki-Keinänen és mtsai · Psychometric evaluation of three-factor eating questionnaire -R18 in aging Finnish men with increased risk for type 2 diabetes",
+   "type": "Mérőeszköz-vizsgálat (420 férfi)",
+   "ref": "35816365",
+   "kind": "pubmed",
+   "storedYear": 2024,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Psychometric evaluation of three-factor eating questionnaire -R18 in aging Finnish men with increased risk for type 2 diabetes.",
+    "firstAuthor": "Malkki-Keinänen K",
+    "year": "2024",
+    "journal": "Nutr Health"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2024)."
+  },
+  "evers2018": {
+   "label": "Evers és mtsai · Feeling bad or feeling good, does emotion affect your consumption of food? A meta-analysis of the experimental evidence",
+   "type": "Metaanalízis (56 kísérlet)",
+   "ref": "29860103",
+   "kind": "pubmed",
+   "storedYear": 2018,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Feeling bad or feeling good, does emotion affect your consumption of food? A meta-analysis of the experimental evidence.",
+    "firstAuthor": "Evers C",
+    "year": "2018",
+    "journal": "Neurosci Biobehav Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2018)."
+  },
+  "sze2025": {
+   "label": "Sze és mtsai · Prevalence of negative emotional eating in middle-aged adults: a systematic review and meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis (38 vizsgálat)",
+   "ref": "41351136",
+   "kind": "pubmed",
+   "storedYear": 2025,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Prevalence of negative emotional eating in middle-aged adults: a systematic review and meta-analysis.",
+    "firstAuthor": "Sze KYP",
+    "year": "2025",
+    "journal": "J Eat Disord"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2025)."
+  },
+  "giddens2023": {
+   "label": "Giddens és mtsai · The influence of stress on the neural underpinnings of disinhibited eating: a systematic review and future directions for research",
+   "type": "Szisztematikus áttekintés (7 képalkotó vizsgálat)",
+   "ref": "37310550",
+   "kind": "pubmed",
+   "storedYear": 2023,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The influence of stress on the neural underpinnings of disinhibited eating: a systematic review and future directions for research.",
+    "firstAuthor": "Giddens E",
+    "year": "2023",
+    "journal": "Rev Endocr Metab Disord"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2023)."
+  },
+  "timko2006": {
+   "label": "Timko és Perone · Rigid and flexible control of eating behavior and their relationship to dieting status",
+   "type": "Keresztmetszeti vizsgálat (433 nő)",
+   "ref": "17075235",
+   "kind": "pubmed",
+   "storedYear": 2006,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Rigid and flexible control of eating behavior and their relationship to dieting status.",
+    "firstAuthor": "Timko CA",
+    "year": "2006",
+    "journal": "Eat Weight Disord"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2006)."
+  },
+  "westenhoefer1994": {
+   "label": "Westenhoefer és mtsai · Cognitive control of eating behaviour and the disinhibition effect",
+   "type": "Laboratóriumi vizsgálat (133 nő)",
+   "ref": "7826055",
+   "kind": "pubmed",
+   "storedYear": 1994,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Cognitive control of eating behaviour and the disinhibition effect.",
+    "firstAuthor": "Westenhoefer J",
+    "year": "1994",
+    "journal": "Appetite"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (1994)."
+  },
+  "arnow1995": {
+   "label": "Arnow és mtsai · The Emotional Eating Scale: the development of a measure to assess coping with negative affect by eating",
+   "type": "Mérőeszköz-fejlesztés",
+   "ref": "7670446",
+   "kind": "pubmed",
+   "storedYear": 1995,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Emotional Eating Scale: the development of a measure to assess coping with negative affect by eating.",
+    "firstAuthor": "Arnow B",
+    "year": "1995",
+    "journal": "Int J Eat Disord"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (1995)."
+  },
+  "stewart2022": {
+   "label": "Stewart és mtsai · The Complicated Relationship between Dieting, Dietary Restraint, Caloric Restriction, and Eating Disorders: Is a Shift in Public Health Messaging Warranted?",
+   "type": "Elméleti áttekintés",
+   "ref": "35010751",
+   "kind": "pubmed",
+   "storedYear": 2022,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Complicated Relationship between Dieting, Dietary Restraint, Caloric Restriction, and Eating Disorders: Is a Shift in Public Health Messaging Warranted?",
+    "firstAuthor": "Stewart TM",
+    "year": "2022",
+    "journal": "Int J Environ Res Public Health"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2022)."
+  },
+  "jansen2025": {
+   "label": "Jansen · Dietary Restraint Fallacy",
+   "type": "Kommentár",
+   "ref": "39670685",
+   "kind": "pubmed",
+   "storedYear": 2025,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Dietary Restraint Fallacy.",
+    "firstAuthor": "Jansen A",
+    "year": "2025",
+    "journal": "Int J Eat Disord"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2025)."
+  },
+  "chang2026": {
+   "label": "Chang és mtsai · Help-seeking and accessing treatment for eating disorders: a systematic review of qualitative studies with a focus on ethnic differences",
+   "type": "Szisztematikus áttekintés (14 kvalitatív vizsgálat)",
+   "ref": "43053096",
+   "kind": "pubmed",
+   "storedYear": 2026,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Help-seeking and accessing treatment for eating disorders: a systematic review of qualitative studies with a focus on ethnic differences.",
+    "firstAuthor": "Chang M",
+    "year": "2026",
+    "journal": "J Eat Disord"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2026)."
   }
  }
 }
