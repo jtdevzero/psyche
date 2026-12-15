@@ -1,8 +1,13 @@
 {
  "generatedOn": "2026-12-15",
  "networkRan": true,
+<<<<<<< HEAD
  "total": 90,
  "verified": 90,
+=======
+ "total": 78,
+ "verified": 78,
+>>>>>>> origin/main
  "mismatched": 0,
  "notRun": 0,
  "sources": {
@@ -1355,6 +1360,7 @@
    "yearMatch": true,
    "titleOverlap": 1,
    "detail": "Szerző és cím egyezik, az év egyezik (1998)."
+<<<<<<< HEAD
   },
   "feist1998": {
    "label": "Feist és mtsai · A meta-analysis of personality in scientific and artistic creativity",
@@ -1571,6 +1577,8 @@
    "yearMatch": true,
    "titleOverlap": 1,
    "detail": "Szerző és cím egyezik, az év egyezik (2026)."
+=======
+>>>>>>> origin/main
   }
  }
 }
