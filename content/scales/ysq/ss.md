@@ -24,7 +24,7 @@ Az eredmény arról szól, mennyire lett egyoldalú és kényszerű a gondoskod�
 
 ## Mit mér a skála, és mit nem {d}
 
-Az állítások arról szólnak, mennyire érzed magadat felelősnek mások jóllétéért, mennyire nehéz a saját szükségletedet fontosnak tartanod, és mennyire kísér bűntudat a segítség elmaradását. A hatfokú értékek átlaga adja az eredményt. Mögötte Young sématerápiás elmélete áll; a magyar tételek helyi fordítások, és hazai érvényességi adatot nem találtam.
+A tételek azt firtatják, mennyire érzed magad felelősnek mások jóllétéért, mennyire nehéz a saját szükségletedet számon tartani, és mennyire jár ezzel bűntudat. Az eredmény az átlag.
 
 Nem azt méri, hogy segítő szakmában dolgozol-e, és nem a kiégés mértékét. Az empátia és a gondoskodás egészséges tulajdonságok; a skála nem azt a kérdést teszi fel, hogy ad-e az ember, hanem hogy tud-e kapni, és megtartja-e önmagát a gondoskodás közben. Aki kisgyereket vagy beteg hozzátartozót ápol, reális okból is magasabb értéket jelölhet: ilyenkor a helyzet kíván áldozatot, és nem feltétlenül a séma működik.
 
@@ -44,13 +44,15 @@ Ha a pontszámod magas, az nem jelenti, hogy abba kell hagynod a segítést. A c
 
 ## Honnan alakulhat ki {d}
 
-Az önfeláldozás gyökerét a kérdőív nem mutatja meg. A következő utak közül több is összeadódhat, és egyikről sem tudható biztosan, hogy a te életedben ez történt.
+A kérdőív az önfeláldozás eredetét nem mutatja meg. Az útvonalak közül több is összeadódhat, és egyikről sem tudhatod, hogy a te történeted.
 
 [modell] Az elmélet szerint a séma gyakran olyan családban erősödhet, ahol egy szülő vagy családtag beteg, gyenge, depressziós, függő vagy boldogtalan volt, és a gyerek korán gondoskodni kezdett róla. Ezt szokás szerepcserének vagy parentifikációnak nevezni: a gyerek felnőttként viselkedik, és megtanulja, hogy a saját igénye teher. Más útvonalon a „jó gyerek” szerepe segített: az volt a megbecsült, aki nem okozott gondot és mindig segített. Egy harmadik lehetőség a kultúra vagy a vallás: ahol az önfeláldozás erény, és a saját szükséglet hangoztatása önzés.
 
 [kutatás] Helgeson és Fritz elméleti munkája a korlátlan kommunió lehetséges eredetét is felveti, de az eredet ott spekulatív. A szerzők kiemelik, hogy a jelenség a női nemhez kötött depressziós gyakoriságot is segíthet értelmezni, mert a női szerep hangsúlyozhatja a gondoskodást; ennek tárgyalása azonban elméleti, és nem jelenti azt, hogy a séma nőkre korlátozódik.
 
 [magyarázat] Fontos, hogy az érzékeny, empatikus temperamentum is szerepet játszhat: aki erősebben érez együtt, könnyebben ragad bele a gondoskodásba. Ez nem hiba, de a környezet és a tapasztalatok formálják, hogyan válik mintává.
+
+Az önfeláldozás útjai nem zárják ki egymást, és ugyanaz a viselkedés több helyről is táplálkozhat. Aki kiskorában megtapasztalta, hogy a szeretet a hasznosságon múlik, később a segítőkészségben keresheti a helyét. Aki egy rászoruló családtag mellett nőtt fel, a gondoskodást természetes feladatnak érezheti. A kultúra és a környezet is ad mintát: sok közösségben a visszafogott, másokra figyelő ember számít jónak. Ezek mind lehetséges magyarázatok, és egyik sem bizonyítja, hogy nálad ez történt. Ha érdekel, érdemes a saját emlékeidet és a mostani kapcsolataidat egymás mellé tenni, de nem muszáj magyarázatot találnod ahhoz, hogy a mintán finomíts.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -276,7 +278,7 @@ Példák arra, hogyan lehet nyugodtan kifejezni a saját szükségletet a kapcso
 
 ## Gyakorlatok
 
-Négy kis lépés következik. Ha közben elborít a bűntudat vagy a kimerültség, esetleg önsértő gondolat jelenik meg, állj le, és keress meg egy bizalmas embert vagy szakembert.
+A négy lépés kicsi. Ha közben elnyom a bűntudat vagy a kimerültség, vagy önsértő gondolat támad, szólj valakinek, és kérj szakmai segítséget.
 
 ### 1. Mérleg-napló
 
@@ -314,4 +316,4 @@ Amikor bűntudatot érzel, kérdezd meg: valóban ártottam valakinek? Mi a legr
 
 [kutatás] A fejezet két alapműre épül: a korlátlan kommunióról szóló elméleti áttekintésre (1998) és a korlátlan kommunió és a kommunió megkülönböztetését vizsgáló négy kísérleti tanulmányra (1998). Mindkettő a sémától független fogalmat ír le, a kapcsolat értelmezés. Az eredmények nem mutatnak ok-okozati irányt.
 
-Ez a szöveg nem helyettesíti a szakembert: nem lektorálták, diagnózist nem ad, a sávok nem klinikai küszöbök, az eredetről írtak feltevések. Ha a gondoskodás miatt hosszan kimerült vagy lehangolt vagy, testi tüneteid vannak, vagy önsértő gondolat jön, fordulj háziorvoshoz, pszichológushoz vagy bizalmas emberhez. A 116-123 (Lelki Elsősegély) éjjel-nappal hívható, közvetlen veszélyben a 112.
+Nem szakember írta át a szöveget, nem diagnosztizál, a sávok nem klinikai határok, az eredetre vonatkozó rész feltevés. Ha a másokról való gondoskodás hosszú kimerüléssel, testi panasszal vagy önsértő gondolattal jár, fordulj háziorvoshoz, pszichológushoz vagy olyan emberhez, akit megbízhatónak érzel. A Lelki Elsősegély Telefonszolgálat a 116-123 számon éjjel-nappal vehető igénybe; közvetlen veszély esetén hívd a 112-t.

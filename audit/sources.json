@@ -1,8 +1,8 @@
 {
  "generatedOn": "2026-12-15",
  "networkRan": true,
- "total": 131,
- "verified": 131,
+ "total": 194,
+ "verified": 194,
  "mismatched": 0,
  "notRun": 0,
  "sources": {
@@ -2309,6 +2309,1140 @@
    "yearMatch": true,
    "titleOverlap": 1,
    "detail": "Szerző és cím egyezik, az év egyezik (2006)."
+  },
+  "hallion2018": {
+   "label": "Hallion és mtsai · Psychometric Properties of the Difficulties in Emotion Regulation Scale (DERS) and Its Short Forms in Adults With Emotional Disorders",
+   "type": "Mérőeszköz-vizsgálat (427 kezelést kereső felnőtt)",
+   "ref": "29725312",
+   "kind": "pubmed",
+   "storedYear": 2018,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Psychometric Properties of the Difficulties in Emotion Regulation Scale (DERS) and Its Short Forms in Adults With Emotional Disorders.",
+    "firstAuthor": "Hallion LS",
+    "year": "2018",
+    "journal": "Front Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2018)."
+  },
+  "raimondi2024": {
+   "label": "Raimondi és mtsai · Meta-analysis of the Difficulties in Emotion Regulation Scale and its short forms: A two-part study",
+   "type": "Metaanalízis és megerősítő vizsgálat",
+   "ref": "38630901",
+   "kind": "pubmed",
+   "storedYear": 2024,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Meta-analysis of the Difficulties in Emotion Regulation Scale and its short forms: A two-part study.",
+    "firstAuthor": "Raimondi G",
+    "year": "2024",
+    "journal": "J Clin Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2024)."
+  },
+  "gouveia2022": {
+   "label": "Gouveia és mtsai · The Difficulties in Emotion Regulation Scale - Short Form (DERS-SF): psychometric properties and invariance between genders",
+   "type": "Mérőeszköz-vizsgálat (portugál változat, 646 fő)",
+   "ref": "35522349",
+   "kind": "pubmed",
+   "storedYear": 2022,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Difficulties in Emotion Regulation Scale - Short Form (DERS-SF): psychometric properties and invariance between genders.",
+    "firstAuthor": "Gouveia P",
+    "year": "2022",
+    "journal": "Psicol Reflex Crit"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2022)."
+  },
+  "hofmann2012": {
+   "label": "Hofmann és mtsai · Emotion dysregulation model of mood and anxiety disorders",
+   "type": "Elméleti áttekintés",
+   "ref": "22430982",
+   "kind": "pubmed",
+   "storedYear": 2012,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Emotion dysregulation model of mood and anxiety disorders.",
+    "firstAuthor": "Hofmann SG",
+    "year": "2012",
+    "journal": "Depress Anxiety"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2012)."
+  },
+  "campbellsills2006": {
+   "label": "Campbell-Sills és mtsai · Acceptability and suppression of negative emotion in anxiety and mood disorders",
+   "type": "Kísérleti vizsgálat (60 klinikai és 30 kontrollszemély)",
+   "ref": "17144750",
+   "kind": "pubmed",
+   "storedYear": 2006,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Acceptability and suppression of negative emotion in anxiety and mood disorders.",
+    "firstAuthor": "Campbell-Sills L",
+    "year": "2006",
+    "journal": "Emotion"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2006)."
+  },
+  "ford2018": {
+   "label": "Ford és mtsai · The psychological health benefits of accepting negative emotions and thoughts: Laboratory, diary, and longitudinal evidence",
+   "type": "Három vizsgálat (kérdőíves, laboratóriumi, követéses)",
+   "ref": "28703602",
+   "kind": "pubmed",
+   "storedYear": 2018,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The psychological health benefits of accepting negative emotions and thoughts: Laboratory, diary, and longitudinal evidence.",
+    "firstAuthor": "Ford BQ",
+    "year": "2018",
+    "journal": "J Pers Soc Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2018)."
+  },
+  "shallcross2010": {
+   "label": "Shallcross és mtsai · Let it be: Accepting negative emotional experiences predicts decreased negative affect and depressive symptoms",
+   "type": "Két vizsgálat (női minták)",
+   "ref": "20566191",
+   "kind": "pubmed",
+   "storedYear": 2010,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Let it be: Accepting negative emotional experiences predicts decreased negative affect and depressive symptoms.",
+    "firstAuthor": "Shallcross AJ",
+    "year": "2010",
+    "journal": "Behav Res Ther"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2010)."
+  },
+  "aldao2010": {
+   "label": "Aldao és Nolen-Hoeksema · Specificity of cognitive emotion regulation strategies: a transdiagnostic examination",
+   "type": "Empirikus vizsgálat (252 egyetemista)",
+   "ref": "20591413",
+   "kind": "pubmed",
+   "storedYear": 2010,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Specificity of cognitive emotion regulation strategies: a transdiagnostic examination.",
+    "firstAuthor": "Aldao A",
+    "year": "2010",
+    "journal": "Behav Res Ther"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2010)."
+  },
+  "aldao2013": {
+   "label": "Aldao és Nolen-Hoeksema · One versus many: capturing the use of multiple emotion regulation strategies in response to an emotion-eliciting stimulus",
+   "type": "Rövid kísérleti beszámoló",
+   "ref": "23130665",
+   "kind": "pubmed",
+   "storedYear": 2013,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "One versus many: capturing the use of multiple emotion regulation strategies in response to an emotion-eliciting stimulus.",
+    "firstAuthor": "Aldao A",
+    "year": "2013",
+    "journal": "Cogn Emot"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2013)."
+  },
+  "nolenhoeksema2008": {
+   "label": "Nolen-Hoeksema és mtsai · Rethinking Rumination",
+   "type": "Elméleti áttekintés",
+   "ref": "26158958",
+   "kind": "pubmed",
+   "storedYear": 2008,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Rethinking Rumination.",
+    "firstAuthor": "Nolen-Hoeksema S",
+    "year": "2008",
+    "journal": "Perspect Psychol Sci"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2008)."
+  },
+  "wahl2019": {
+   "label": "Wahl és mtsai · Is repetitive negative thinking a transdiagnostic process? A comparison of key processes of RNT in depression, generalized anxiety disorder, obsessive-compulsive disorder, and community controls",
+   "type": "Összehasonlító vizsgálat (153 fő)",
+   "ref": "30851652",
+   "kind": "pubmed",
+   "storedYear": 2019,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Is repetitive negative thinking a transdiagnostic process? A comparison of key processes of RNT in depression, generalized anxiety disorder, obsessive-compulsive disorder, and community controls.",
+    "firstAuthor": "Wahl K",
+    "year": "2019",
+    "journal": "J Behav Ther Exp Psychiatry"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2019)."
+  },
+  "gilbert1998": {
+   "label": "Gilbert és mtsai · Immune neglect: a source of durability bias in affective forecasting",
+   "type": "Hat kísérleti vizsgálat",
+   "ref": "9781405",
+   "kind": "pubmed",
+   "storedYear": 1998,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Immune neglect: a source of durability bias in affective forecasting.",
+    "firstAuthor": "Gilbert DT",
+    "year": "1998",
+    "journal": "J Pers Soc Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (1998)."
+  },
+  "bonanno2013": {
+   "label": "Bonanno és Burton · Regulatory Flexibility: An Individual Differences Perspective on Coping and Emotion Regulation",
+   "type": "Elméleti áttekintés",
+   "ref": "26173226",
+   "kind": "pubmed",
+   "storedYear": 2013,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Regulatory Flexibility: An Individual Differences Perspective on Coping and Emotion Regulation.",
+    "firstAuthor": "Bonanno GA",
+    "year": "2013",
+    "journal": "Perspect Psychol Sci"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2013)."
+  },
+  "sheppes2011": {
+   "label": "Sheppes és mtsai · Emotion-regulation choice",
+   "type": "Három kísérleti vizsgálat",
+   "ref": "21960251",
+   "kind": "pubmed",
+   "storedYear": 2011,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Emotion-regulation choice.",
+    "firstAuthor": "Sheppes G",
+    "year": "2011",
+    "journal": "Psychol Sci"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2011)."
+  },
+  "matthews2021": {
+   "label": "Matthews és mtsai · Identifying the determinants of emotion regulation choice: a systematic review with meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "34165040",
+   "kind": "pubmed",
+   "storedYear": 2021,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Identifying the determinants of emotion regulation choice: a systematic review with meta-analysis.",
+    "firstAuthor": "Matthews M",
+    "year": "2021",
+    "journal": "Cogn Emot"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2021)."
+  },
+  "abramowitz2001": {
+   "label": "Abramowitz és mtsai · Paradoxical effects of thought suppression: a meta-analysis of controlled studies",
+   "type": "Metaanalízis",
+   "ref": "11434226",
+   "kind": "pubmed",
+   "storedYear": 2001,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Paradoxical effects of thought suppression: a meta-analysis of controlled studies.",
+    "firstAuthor": "Abramowitz JS",
+    "year": "2001",
+    "journal": "Clin Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2001)."
+  },
+  "yakin2023": {
+   "label": "Yakın és Arntz · Understanding the reparative effects of schema modes: an in-depth analysis of the healthy adult mode",
+   "type": "Kvalitatív interjúvizsgálat (10 fő)",
+   "ref": "37941965",
+   "kind": "pubmed",
+   "storedYear": 2023,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Understanding the reparative effects of schema modes: an in-depth analysis of the healthy adult mode.",
+    "firstAuthor": "Yakın D",
+    "year": "2023",
+    "journal": "Front Psychiatry"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2023)."
+  },
+  "vandonzel2026": {
+   "label": "van Donzel és mtsai · Positive Constructs in Schema Therapy: A Scoping Review",
+   "type": "Feltáró áttekintés (scoping review)",
+   "ref": "41734134",
+   "kind": "pubmed",
+   "storedYear": 2026,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Positive Constructs in Schema Therapy: A Scoping Review.",
+    "firstAuthor": "van Donzel L",
+    "year": "2026",
+    "journal": "J Clin Psychol"
+   },
+   "authorMatch": null,
+   "yearMatch": true,
+   "titleOverlap": 0.67,
+   "detail": "Szerző és cím egyezik, az év egyezik (2026)."
+  },
+  "videler2020": {
+   "label": "Videler és mtsai · Positive schemas in schema therapy with older adults: clinical implications and research suggestions",
+   "type": "Szakirodalmi áttekintés esetbemutatóval",
+   "ref": "32153260",
+   "kind": "pubmed",
+   "storedYear": 2020,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Positive schemas in schema therapy with older adults: clinical implications and research suggestions.",
+    "firstAuthor": "Videler AC",
+    "year": "2020",
+    "journal": "Behav Cogn Psychother"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2020)."
+  },
+  "farley2021": {
+   "label": "Farley és mtsai · An Investigation Into the Relationship Between Playfulness and Well-being in Australian Adults: An Exploratory Study",
+   "type": "Keresztmetszeti kérdőíves vizsgálat (175 fő)",
+   "ref": "32723209",
+   "kind": "pubmed",
+   "storedYear": 2021,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "An Investigation Into the Relationship Between Playfulness and Well-being in Australian Adults: An Exploratory Study.",
+    "firstAuthor": "Farley A",
+    "year": "2021",
+    "journal": "OTJR (Thorofare N J)"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2021)."
+  },
+  "carey2026": {
+   "label": "Carey és mtsai · The Association Between Playful Physical Activity and Psychological Well-Being in Adults",
+   "type": "Keresztmetszeti kérdőíves vizsgálat (345 fő)",
+   "ref": "43057684",
+   "kind": "pubmed",
+   "storedYear": 2026,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Association Between Playful Physical Activity and Psychological Well-Being in Adults.",
+    "firstAuthor": "Carey I",
+    "year": "2026",
+    "journal": "Res Q Exerc Sport"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2026)."
+  },
+  "fredrickson2001": {
+   "label": "Fredrickson · The role of positive emotions in positive psychology. The broaden-and-build theory of positive emotions",
+   "type": "Elméleti áttekintés",
+   "ref": "11315248",
+   "kind": "pubmed",
+   "storedYear": 2001,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The role of positive emotions in positive psychology. The broaden-and-build theory of positive emotions.",
+    "firstAuthor": "Fredrickson BL",
+    "year": "2001",
+    "journal": "Am Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2001)."
+  },
+  "garland2010": {
+   "label": "Garland és mtsai · Upward spirals of positive emotions counter downward spirals of negativity: insights from the broaden-and-build theory and affective neuroscience on the treatment of emotion dysfunctions and deficits in psychopathology",
+   "type": "Elméleti áttekintés",
+   "ref": "20363063",
+   "kind": "pubmed",
+   "storedYear": 2010,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Upward spirals of positive emotions counter downward spirals of negativity: insights from the broaden-and-build theory and affective neuroscience on the treatment of emotion dysfunctions and deficits in psychopathology.",
+    "firstAuthor": "Garland EL",
+    "year": "2010",
+    "journal": "Clin Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2010)."
+  },
+  "chen2026": {
+   "label": "Chen és mtsai · Effectiveness of savoring interventions: A systematic review and meta-analysis of randomized controlled trials",
+   "type": "Metaanalízis (20 RCT)",
+   "ref": "41797412",
+   "kind": "pubmed",
+   "storedYear": 2026,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Effectiveness of savoring interventions: A systematic review and meta-analysis of randomized controlled trials.",
+    "firstAuthor": "Chen PH",
+    "year": "2026",
+    "journal": "Appl Psychol Health Well Being"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2026)."
+  },
+  "bolier2013": {
+   "label": "Bolier és mtsai · Positive psychology interventions: a meta-analysis of randomized controlled studies",
+   "type": "Metaanalízis (39 vizsgálat)",
+   "ref": "23390882",
+   "kind": "pubmed",
+   "storedYear": 2013,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Positive psychology interventions: a meta-analysis of randomized controlled studies.",
+    "firstAuthor": "Bolier L",
+    "year": "2013",
+    "journal": "BMC Public Health"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2013)."
+  },
+  "kashdan2009": {
+   "label": "Kashdan és mtsai · The Curiosity and Exploration Inventory-II: Development, Factor Structure, and Psychometrics",
+   "type": "Pszichometriai vizsgálat",
+   "ref": "20160913",
+   "kind": "pubmed",
+   "storedYear": 2009,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Curiosity and Exploration Inventory-II: Development, Factor Structure, and Psychometrics.",
+    "firstAuthor": "Kashdan TB",
+    "year": "2009",
+    "journal": "J Res Pers"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2009)."
+  },
+  "lydonstaley2020": {
+   "label": "Lydon-Staley és mtsai · Within-person variability in curiosity during daily life and associations with well-being",
+   "type": "Naplóvizsgálat (167 fő, 21 nap)",
+   "ref": "31519052",
+   "kind": "pubmed",
+   "storedYear": 2020,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Within-person variability in curiosity during daily life and associations with well-being.",
+    "firstAuthor": "Lydon-Staley DM",
+    "year": "2020",
+    "journal": "J Pers"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2020)."
+  },
+  "zessin2015": {
+   "label": "Zessin és mtsai · The Relationship Between Self-Compassion and Well-Being: A Meta-Analysis",
+   "type": "Metaanalízis (79 minta)",
+   "ref": "26311196",
+   "kind": "pubmed",
+   "storedYear": 2015,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Relationship Between Self-Compassion and Well-Being: A Meta-Analysis.",
+    "firstAuthor": "Zessin U",
+    "year": "2015",
+    "journal": "Appl Psychol Health Well Being"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2015)."
+  },
+  "neff2013": {
+   "label": "Neff és Germer · A pilot study and randomized controlled trial of the mindful self-compassion program",
+   "type": "Pilot és randomizált kontrollált vizsgálat",
+   "ref": "23070875",
+   "kind": "pubmed",
+   "storedYear": 2013,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "A pilot study and randomized controlled trial of the mindful self-compassion program.",
+    "firstAuthor": "Neff KD",
+    "year": "2013",
+    "journal": "J Clin Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2013)."
+  },
+  "lieberman2007": {
+   "label": "Lieberman és mtsai · Putting feelings into words: affect labeling disrupts amygdala activity in response to affective stimuli",
+   "type": "Képalkotó (fMRI) vizsgálat",
+   "ref": "17576282",
+   "kind": "pubmed",
+   "storedYear": 2007,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Putting feelings into words: affect labeling disrupts amygdala activity in response to affective stimuli.",
+    "firstAuthor": "Lieberman MD",
+    "year": "2007",
+    "journal": "Psychol Sci"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2007)."
+  },
+  "grossmann2014": {
+   "label": "Grossmann és Kross · Exploring Solomon's paradox: self-distancing eliminates the self-other asymmetry in wise reasoning about close relationships in younger and older adults",
+   "type": "Kísérletek (3 vizsgálat, 693 fő)",
+   "ref": "24916084",
+   "kind": "pubmed",
+   "storedYear": 2014,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Exploring Solomon's paradox: self-distancing eliminates the self-other asymmetry in wise reasoning about close relationships in younger and older adults.",
+    "firstAuthor": "Grossmann I",
+    "year": "2014",
+    "journal": "Psychol Sci"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2014)."
+  },
+  "grossmann2017": {
+   "label": "Grossmann · Wisdom in Context",
+   "type": "Elméleti áttekintés",
+   "ref": "28346113",
+   "kind": "pubmed",
+   "storedYear": 2017,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Wisdom in Context.",
+    "firstAuthor": "Grossmann I",
+    "year": "2017",
+    "journal": "Perspect Psychol Sci"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2017)."
+  },
+  "grossmann2019": {
+   "label": "Grossmann és mtsai · Wise reasoning benefits from emodiversity, irrespective of emotional intensity",
+   "type": "Megfigyeléses, napló- és kísérleti vizsgálatok (3678 fő)",
+   "ref": "30688474",
+   "kind": "pubmed",
+   "storedYear": 2019,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Wise reasoning benefits from emodiversity, irrespective of emotional intensity.",
+    "firstAuthor": "Grossmann I",
+    "year": "2019",
+    "journal": "J Exp Psychol Gen"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2019)."
+  },
+  "grossmann2021": {
+   "label": "Grossmann és mtsai · Training for Wisdom: The Distanced-Self-Reflection Diary Method",
+   "type": "Előre regisztrált követéses kísérletek (555 fő)",
+   "ref": "33539229",
+   "kind": "pubmed",
+   "storedYear": 2021,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Training for Wisdom: The Distanced-Self-Reflection Diary Method.",
+    "firstAuthor": "Grossmann I",
+    "year": "2021",
+    "journal": "Psychol Sci"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2021)."
+  },
+  "guo2022": {
+   "label": "Guo · Reflect on emotional events from an observer's perspective: a meta-analysis of experimental studies",
+   "type": "Metaanalízis (48 vizsgálat)",
+   "ref": "36256910",
+   "kind": "pubmed",
+   "storedYear": 2022,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Reflect on emotional events from an observer's perspective: a meta-analysis of experimental studies.",
+    "firstAuthor": "Guo L",
+    "year": "2022",
+    "journal": "Cogn Emot"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2022)."
+  },
+  "butler2003": {
+   "label": "Butler és mtsai · The social consequences of expressive suppression",
+   "type": "Kísérletek (2 vizsgálat)",
+   "ref": "12899316",
+   "kind": "pubmed",
+   "storedYear": 2003,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The social consequences of expressive suppression.",
+    "firstAuthor": "Butler EA",
+    "year": "2003",
+    "journal": "Emotion"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2003)."
+  },
+  "dryman2018": {
+   "label": "Dryman és Heimberg · Emotion regulation in social anxiety and depression: a systematic review of expressive suppression and cognitive reappraisal",
+   "type": "Szisztematikus áttekintés",
+   "ref": "30064053",
+   "kind": "pubmed",
+   "storedYear": 2018,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Emotion regulation in social anxiety and depression: a systematic review of expressive suppression and cognitive reappraisal.",
+    "firstAuthor": "Dryman MT",
+    "year": "2018",
+    "journal": "Clin Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2018)."
+  },
+  "kuang2025": {
+   "label": "Kuang és mtsai · The Mental Health Implications of People-Pleasing: Psychometric Properties and Latent Profiles of the Chinese People-Pleasing Questionnaire",
+   "type": "Mérőeszköz-vizsgálat (2203 egyetemista)",
+   "ref": "40312075",
+   "kind": "pubmed",
+   "storedYear": 2025,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Mental Health Implications of People-Pleasing: Psychometric Properties and Latent Profiles of the Chinese People-Pleasing Questionnaire.",
+    "firstAuthor": "Kuang X",
+    "year": "2025",
+    "journal": "Psych J"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2025)."
+  },
+  "prefit2019": {
+   "label": "Prefit és mtsai · Emotion regulation across eating pathology: A meta-analysis",
+   "type": "Metaanalízis",
+   "ref": "31479694",
+   "kind": "pubmed",
+   "storedYear": 2019,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Emotion regulation across eating pathology: A meta-analysis.",
+    "firstAuthor": "Prefit AB",
+    "year": "2019",
+    "journal": "Appetite"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2019)."
+  },
+  "borm2025": {
+   "label": "Borm és mtsai · Binge eating as emotion regulation? A meta-analysis of ecological momentary assessment studies",
+   "type": "Metaanalízis",
+   "ref": "40768884",
+   "kind": "pubmed",
+   "storedYear": 2025,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Binge eating as emotion regulation? A meta-analysis of ecological momentary assessment studies.",
+    "firstAuthor": "Borm IM",
+    "year": "2025",
+    "journal": "Clin Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2025)."
+  },
+  "shahidin2022": {
+   "label": "Shahidin és mtsai · The Relationship between Emotion Regulation (ER) and Problematic Smartphone Use (PSU): A Systematic Review and Meta-Analyses",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "36497921",
+   "kind": "pubmed",
+   "storedYear": 2022,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Relationship between Emotion Regulation (ER) and Problematic Smartphone Use (PSU): A Systematic Review and Meta-Analyses.",
+    "firstAuthor": "Shahidin SH",
+    "year": "2022",
+    "journal": "Int J Environ Res Public Health"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2022)."
+  },
+  "khantzian1997": {
+   "label": "Khantzian · The self-medication hypothesis of substance use disorders: a reconsideration and recent applications",
+   "type": "Elméleti áttekintés",
+   "ref": "9385000",
+   "kind": "pubmed",
+   "storedYear": 1997,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The self-medication hypothesis of substance use disorders: a reconsideration and recent applications.",
+    "firstAuthor": "Khantzian EJ",
+    "year": "1997",
+    "journal": "Harv Rev Psychiatry"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (1997)."
+  },
+  "bresin2021": {
+   "label": "Bresin és Mekawi · The \"Why\" of Drinking Matters: A Meta-Analysis of the Association Between Drinking Motives and Drinking Outcomes",
+   "type": "Metaanalízis",
+   "ref": "33206387",
+   "kind": "pubmed",
+   "storedYear": 2021,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The \"Why\" of Drinking Matters: A Meta-Analysis of the Association Between Drinking Motives and Drinking Outcomes.",
+    "firstAuthor": "Bresin K",
+    "year": "2021",
+    "journal": "Alcohol Clin Exp Res"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2021)."
+  },
+  "andersen2023": {
+   "label": "Andersen és mtsai · The prevalence of workaholism: a systematic review and meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "38023019",
+   "kind": "pubmed",
+   "storedYear": 2023,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The prevalence of workaholism: a systematic review and meta-analysis.",
+    "firstAuthor": "Andersen FB",
+    "year": "2023",
+    "journal": "Front Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2023)."
+  },
+  "bowen2014": {
+   "label": "Bowen és mtsai · Relative efficacy of mindfulness-based relapse prevention, standard relapse prevention, and treatment as usual for substance use disorders: a randomized clinical trial",
+   "type": "Randomizált klinikai vizsgálat",
+   "ref": "24647726",
+   "kind": "pubmed",
+   "storedYear": 2014,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Relative efficacy of mindfulness-based relapse prevention, standard relapse prevention, and treatment as usual for substance use disorders: a randomized clinical trial.",
+    "firstAuthor": "Bowen S",
+    "year": "2014",
+    "journal": "JAMA Psychiatry"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2014)."
+  },
+  "smith2026": {
+   "label": "Smith és mtsai · Emotion Regulation and Aggression: A Systematic Review and Meta-Analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "41424362",
+   "kind": "pubmed",
+   "storedYear": 2026,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Emotion Regulation and Aggression: A Systematic Review and Meta-Analysis.",
+    "firstAuthor": "Smith K",
+    "year": "2026",
+    "journal": "Aggress Behav"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2026)."
+  },
+  "cheng2013": {
+   "label": "Cheng és mtsai · Two ways to the top: evidence that dominance and prestige are distinct yet viable avenues to social rank and influence",
+   "type": "Empirikus vizsgálat",
+   "ref": "23163747",
+   "kind": "pubmed",
+   "storedYear": 2013,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Two ways to the top: evidence that dominance and prestige are distinct yet viable avenues to social rank and influence.",
+    "firstAuthor": "Cheng JT",
+    "year": "2013",
+    "journal": "J Pers Soc Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2013)."
+  },
+  "baumeister1996": {
+   "label": "Baumeister és mtsai · Relation of threatened egotism to violence and aggression: the dark side of high self-esteem",
+   "type": "Elméleti áttekintés",
+   "ref": "8650299",
+   "kind": "pubmed",
+   "storedYear": 1996,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Relation of threatened egotism to violence and aggression: the dark side of high self-esteem.",
+    "firstAuthor": "Baumeister RF",
+    "year": "1996",
+    "journal": "Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (1996)."
+  },
+  "tangney1996": {
+   "label": "Tangney és mtsai · Relation of shame and guilt to constructive versus destructive responses to anger across the lifespan",
+   "type": "Empirikus vizsgálat",
+   "ref": "8636899",
+   "kind": "pubmed",
+   "storedYear": 1996,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Relation of shame and guilt to constructive versus destructive responses to anger across the lifespan.",
+    "firstAuthor": "Tangney JP",
+    "year": "1996",
+    "journal": "J Pers Soc Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (1996)."
+  },
+  "polman2007": {
+   "label": "Polman és mtsai · A meta-analysis of the distinction between reactive and proactive aggression in children and adolescents",
+   "type": "Metaanalízis",
+   "ref": "17340178",
+   "kind": "pubmed",
+   "storedYear": 2007,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "A meta-analysis of the distinction between reactive and proactive aggression in children and adolescents.",
+    "firstAuthor": "Polman H",
+    "year": "2007",
+    "journal": "J Abnorm Child Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2007)."
+  },
+  "pincus2010": {
+   "label": "Pincus és Lukowitsky · Pathological narcissism and narcissistic personality disorder",
+   "type": "Áttekintő tanulmány",
+   "ref": "20001728",
+   "kind": "pubmed",
+   "storedYear": 2010,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Pathological narcissism and narcissistic personality disorder.",
+    "firstAuthor": "Pincus AL",
+    "year": "2010",
+    "journal": "Annu Rev Clin Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2010)."
+  },
+  "miller2011": {
+   "label": "Miller és mtsai · Grandiose and vulnerable narcissism: a nomological network analysis",
+   "type": "Empirikus vizsgálat (faktorelemzés, 858 fő; 238 egyetemista)",
+   "ref": "21204843",
+   "kind": "pubmed",
+   "storedYear": 2011,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Grandiose and vulnerable narcissism: a nomological network analysis.",
+    "firstAuthor": "Miller JD",
+    "year": "2011",
+    "journal": "J Pers"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2011)."
+  },
+  "krizan2018": {
+   "label": "Krizan és Herlache · The Narcissism Spectrum Model: A Synthetic View of Narcissistic Personality",
+   "type": "Elméleti áttekintés",
+   "ref": "28132598",
+   "kind": "pubmed",
+   "storedYear": 2018,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Narcissism Spectrum Model: A Synthetic View of Narcissistic Personality.",
+    "firstAuthor": "Krizan Z",
+    "year": "2018",
+    "journal": "Pers Soc Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2018)."
+  },
+  "cain2008": {
+   "label": "Cain és mtsai · Narcissism at the crossroads: phenotypic description of pathological narcissism across clinical theory, social/personality psychology, and psychiatric diagnosis",
+   "type": "Áttekintő tanulmány",
+   "ref": "18029072",
+   "kind": "pubmed",
+   "storedYear": 2008,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Narcissism at the crossroads: phenotypic description of pathological narcissism across clinical theory, social/personality psychology, and psychiatric diagnosis.",
+    "firstAuthor": "Cain NM",
+    "year": "2008",
+    "journal": "Clin Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2008)."
+  },
+  "brummelman2015": {
+   "label": "Brummelman és mtsai · Origins of narcissism in children",
+   "type": "Longitudinális vizsgálat (565 gyerek)",
+   "ref": "25775577",
+   "kind": "pubmed",
+   "storedYear": 2015,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Origins of narcissism in children.",
+    "firstAuthor": "Brummelman E",
+    "year": "2015",
+    "journal": "Proc Natl Acad Sci U S A"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2015)."
+  },
+  "rogoza2018": {
+   "label": "Rogoza és mtsai · The Bright, the Dark, and the Blue Face of Narcissism: The Spectrum of Narcissism in Its Relations to the Metatraits of Personality, Self-Esteem, and the Nomological Network of Shyness, Loneliness, and Empathy",
+   "type": "Keresztmetszeti vizsgálat (314 fő)",
+   "ref": "29593627",
+   "kind": "pubmed",
+   "storedYear": 2018,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Bright, the Dark, and the Blue Face of Narcissism: The Spectrum of Narcissism in Its Relations to the Metatraits of Personality, Self-Esteem, and the Nomological Network of Shyness, Loneliness, and Empathy.",
+    "firstAuthor": "Rogoza R",
+    "year": "2018",
+    "journal": "Front Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2018)."
+  },
+  "kaufman2016": {
+   "label": "Kaufman és mtsai · The Difficulties in Emotion Regulation Scale Short Form (DERS-SF): Validation and Replication in Adolescent and Adult Samples",
+   "type": "Mérőeszköz-vizsgálat (5 minta)",
+   "ref": "41522882",
+   "kind": "pubmed",
+   "storedYear": 2016,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Difficulties in Emotion Regulation Scale Short Form (DERS-SF): Validation and Replication in Adolescent and Adult Samples.",
+    "firstAuthor": "Kaufman EA",
+    "year": "2016",
+    "journal": "J Psychopathol Behav Assess"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2016)."
+  },
+  "dieckmann2015": {
+   "label": "Dieckmann és Behary · Schema Therapy: An Approach for Treating Narcissistic Personality Disorder",
+   "type": "Elméleti áttekintés (német nyelvű)",
+   "ref": "26327479",
+   "kind": "pubmed",
+   "storedYear": 2015,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "[Schema Therapy: An Approach for Treating Narcissistic Personality Disorder].",
+    "firstAuthor": "Dieckmann E",
+    "year": "2015",
+    "journal": "Fortschr Neurol Psychiatr"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2015)."
+  },
+  "bjureberg2016": {
+   "label": "Bjureberg és mtsai · Development and Validation of a Brief Version of the Difficulties in Emotion Regulation Scale: The DERS-16",
+   "type": "Mérőeszköz-vizsgálat",
+   "ref": "27239096",
+   "kind": "pubmed",
+   "storedYear": 2016,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Development and Validation of a Brief Version of the Difficulties in Emotion Regulation Scale: The DERS-16.",
+    "firstAuthor": "Bjureberg J",
+    "year": "2016",
+    "journal": "J Psychopathol Behav Assess"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2016)."
+  },
+  "back2013": {
+   "label": "Back és mtsai · Narcissistic admiration and rivalry: disentangling the bright and dark sides of narcissism",
+   "type": "Empirikus vizsgálat (7 tanulmány)",
+   "ref": "24128186",
+   "kind": "pubmed",
+   "storedYear": 2013,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Narcissistic admiration and rivalry: disentangling the bright and dark sides of narcissism.",
+    "firstAuthor": "Back MD",
+    "year": "2013",
+    "journal": "J Pers Soc Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2013)."
+  },
+  "grijalva2015": {
+   "label": "Grijalva és mtsai · Gender differences in narcissism: a meta-analytic review",
+   "type": "Metaanalízis",
+   "ref": "25546498",
+   "kind": "pubmed",
+   "storedYear": 2015,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Gender differences in narcissism: a meta-analytic review.",
+    "firstAuthor": "Grijalva E",
+    "year": "2015",
+    "journal": "Psychol Bull"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2015)."
+  },
+  "grijalva2016": {
+   "label": "Grijalva és Zhang · Narcissism and Self-Insight: A Review and Meta-Analysis of Narcissists' Self-Enhancement Tendencies",
+   "type": "Metaanalízis (36 vizsgálat)",
+   "ref": "26542339",
+   "kind": "pubmed",
+   "storedYear": 2016,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Narcissism and Self-Insight: A Review and Meta-Analysis of Narcissists' Self-Enhancement Tendencies.",
+    "firstAuthor": "Grijalva E",
+    "year": "2016",
+    "journal": "Pers Soc Psychol Bull"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2016)."
+  },
+  "sedikides2026": {
+   "label": "Sedikides és mtsai · Narcissism and Wellbeing: A Cross-Cultural Meta-Analysis",
+   "type": "Metaanalízis",
+   "ref": "39921533",
+   "kind": "pubmed",
+   "storedYear": 2026,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Narcissism and Wellbeing: A Cross-Cultural Meta-Analysis.",
+    "firstAuthor": "Sedikides C",
+    "year": "2026",
+    "journal": "Pers Soc Psychol Bull"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2026)."
   }
  }
 }

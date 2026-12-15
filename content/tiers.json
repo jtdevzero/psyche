@@ -33,13 +33,13 @@
   },
   "smi.happy": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: SMI"
   },
   "smi.compliant": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: SMI"
   },
@@ -51,19 +51,19 @@
   },
   "smi.soother": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: SMI"
   },
   "smi.grandiose": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: SMI"
   },
   "smi.bully": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: SMI"
   },
@@ -81,13 +81,13 @@
   },
   "smi.healthy": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: SMI"
   },
   "smi.wise": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: SMI"
   },
@@ -849,19 +849,19 @@
   },
   "ders.total": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: DERS-SF"
   },
   "ders.strat": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: DERS-SF"
   },
   "ders.nonacc": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: DERS-SF"
   },

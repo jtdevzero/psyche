@@ -54,6 +54,8 @@ Hogy honnan ered a gyanakvás, azt a kérdőív nem tudja megmondani; a követke
 
 [kutatás] Egy 118 vizsgálatot összegző elemzés szerint a szülő–gyerek kapcsolat bizonytalansága és a későbbi agresszió között részben az ellenséges szándék feltételezése közvetít. A bizalmatlansági sémáról nem szól közvetlenül, de jól mutatja, hogy a másik szándékáról alkotott kép és a korai kapcsolati tapasztalat összefügghet.
 
+A bizalmatlanság útjai itt is összeadódhatnak. Aki megtapasztalta, hogy a közelsége árát kellett fizetnie, később óvatosabban közelít. Aki olyan környezetben nőtt fel, ahol kiszámíthatatlan volt a hangulat, korán megtanulhatta figyelni a jeleket. Az is előfordul, hogy egy felnőttkori árulás vagy kihasználás erősíti meg a gyanakvást, akkor is, ha korábban nem volt jellemző. Egyik út sem igazolható a kérdőívből, és a gyanakvás sokszor ésszerű választ ad valódi tapasztalatra.
+
 ## Kielégítetlen szükségletek és belső konfliktus
 
 A séma mögött a biztonság és a megbízható kapcsolatok szükséglete áll: az a tapasztalat, hogy a másik ember jóindulatú, és a sebezhetőséged nem kerül ellened felhasználásra.
@@ -138,7 +140,7 @@ Az átlagot hatfokú válaszokból számoljuk; a 2,7 alatti alacsony, a 4,3 fele
 
 **Közepes.** Vannak helyzetek vagy kapcsolatok, ahol erős az óvatosság, máshol nem. Érdemes megnézni, mi a közös a gyanakvást kiváltó helyzetekben: pénz, hierarchia, közelség, vagy egy bizonyos típusú ember?
 
-**Magas.** A bizalmatlanság gyakran jelen van. Ez nem jelent hibát vagy betegséget. Azt jelzi, hogy ez a téma érdemes figyelmedre, és ha megterhelő, érdemes beszélni róla egy bizalmas emberrel vagy szakemberrel. A kérdőív pillanatnyi állapotot rögzít: egy friss csalódás vagy átverés is megemelheti az értéket.
+**Magas.** A gyanakvás sokszor ott van a háttérben. Nem jellemhiba és nem betegség; azt mutatja, hogy a téma nagy teret foglal el, és sokat segíthet, ha egy megbízható emberrel vagy szakemberrel átbeszéled. Fontos, hogy a gyanakvás néha valódi tapasztalatból ered, és védelmet is adott.
 
 ## Esetek
 
@@ -222,7 +224,7 @@ A gyakorlatok kicsik, és megszakíthatók. Ha bármelyik túlságosan feszít, 
 
 *Cél:* megtapasztalni, mi történik, ha valamit kis mértékben megmutatsz. *Időtartam:* egy hét.
 
-Válassz egy embert, akivel eddig biztonságos volt a kapcsolat, és egy kis, nem túl személyes dolgot. Oszd meg vele. Figyeld meg, mi történik: mit tett a másik, és mit éreztél utána?
+Kérd meg magad, hogy válassz ki valakit, akivel eddig nem csalódtál, és mondj el neki egy kisebb, nem túl személyes dolgot. Figyeld meg, mi történik: hogyan reagál, és hogyan reagálsz te. A cél a tapasztalat, nem az, hogy megbízz benne.
 
 *Biztonsági megjegyzés:* ne oszd meg, ami nagyon kényes. Ha a másik reakciója bántó, az fontos adat a kapcsolatról.
 
@@ -248,8 +250,8 @@ A bizalom nem kapcsoló, hanem fokozatos folyamat. Sokan, akiknek a séma erős,
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet kutatási állításai a hivatkozott áttekintésekre és vizsgálatokra támaszkodnak: a gyerekkori elhanyagolás emlékei és a Bizalmatlanság / abúzus skála együttjárására serdülőknél, a gyerekkori rossz bánásmód és a későbbi pszichés terhelés közötti sémaközvetítésre, a magányos emberek társas információfeldolgozására, valamint a kötődési bizonytalanság és az ellenséges szándéktulajdonítás kapcsolatára. Ezek csoportszintű összefüggések, és nem vonatkoztathatók egyéni életútra.
+[kutatás] A hivatkozott munkák: gyermekkori nehézségek és a bizalmatlansághoz köthető sémák összefüggése, az áttekintések a bizalom és a lelki tünetek kapcsolatáról, valamint a sématerápia hatásvizsgálatai. Mind csoportszintű, az irányt nem döntik el.
 
 A sématerápia hatékonyságáról szóló metaanalízis személyiségzavarral élő emberek klinikai vizsgálatait összegzi, nem önismereti kérdőívek hatását. A megküzdési stílusok három dimenziója olasz felnőtt mintán erősítette meg a háromfaktoros szerkezetet, ez azonban nem a PSYCHE kérdőívének validálása.
 
-Mire figyelj? A szöveget nem szakember írta át, a tételek fordítása nincs egyenként ellenőrizve, a sávok pedig a felület saját beosztásai. A bizalmatlanságról szóló kutatások főleg önbevalláson és keresztmetszeti adatokon alapulnak. Az oldal nem dönti el, hogy bántalmazás ért-e, és nem pótolja a szakembert. Közvetlen veszélyben a 112 hívható. Ha a gyanakvásból tartós félelem vagy reménytelenség lesz, vagy önsértő gondolat jelenik meg, keress háziorvost vagy pszichológust. A 116-123-as Lelki Elsősegély Telefonszolgálat éjjel-nappal ér el.
+Mit nem lehet ettől a fejezettől várni? Nem szakember írta át, a tételek fordítását nem ellenőrizte senki egyenként, a sávokat a felület állítja be. A bizalmatlanságot vizsgáló kutatások nagyrészt önbevalláson és egyszeri felmérésen alapulnak. Az oldal nem állapítja meg, hogy bántalmazás ért-e, és nem pótolja a szakembert. Közvetlen veszélyben hívd a 112-t. Ha a gyanakvás tartós rettegéssé vagy reménytelenséggé nő, vagy önsértő gondolat jelenik meg, szólj háziorvosnak vagy pszichológusnak. Lelki Elsősegély: 116-123, éjjel-nappal.

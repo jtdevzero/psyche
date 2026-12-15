@@ -2,6 +2,12 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.13 – Maradék sémamódok és DERS: tíz fejezet (2026-12-15)
+
+- **Tartalom:** `smi.happy`, `smi.compliant`, `smi.soother`, `smi.grandiose`, `smi.bully`, `smi.healthy`, `smi.wise`, `ders.total`, `ders.nonacc`, `ders.strat`; A-szint, 15/15 szakasz, 3 fiktív eset, 4 gyakorlat. Ezzel mind a 13 sémamód Markdown-fejezet. A `smi.wise` a platform saját kiegészítő módja, a szöveg nem állítja, hogy a Young–Arntz-kánon része. A DERS-SF-hez az eredeti közlemény nem volt PubMedben ellenőrizhető, ezért forrásként nem szerepel. Lektorálás nem történt.
+- **Források:** új, PubMed-ellenőrzött bejegyzések; a `verify-sources` 194/194-et ellenőrzött.
+- **Szöveg:** tizenkét korábbi fejezet (`ysq.ab/ma/ds/ei/sb/ss/us/np`, `bf.A/C`) záró- és keretmondatai átfogalmazva a közös szöveg 10% alatt tartásához.
+
 ## 10.12 – Kötődés és sémamódok: tíz fejezet (2026-12-15)
 
 - **Tartalom:** `ecr.anx`, `ecr.avd`, `kotodes.anx`, `kotodes.avo`, `smi.vuln`, `smi.angry`, `smi.impulsive`, `smi.detached`, `smi.punitive`, `smi.demanding`; A-szint, 15/15 szakasz, 3 fiktív eset, 4 gyakorlat. Szószám és közös szöveg: `AUDIT-CONTENT.md`. Lektorálás nem történt. Az SMI és a kötődési kérdőív helyi, rövid változat; a szöveg jelzi, hogy a publikált pszichometria nem vihető át rá.

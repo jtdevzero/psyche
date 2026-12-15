@@ -148,6 +148,8 @@ A sávokat a 12–60-as összpontszámra a felület saját megállapodása szabj
 
 Egyik sáv sem minősít: azt érdemes megnézni, hogy a stílusod illik-e a feladataidhoz és a kapcsolataidhoz.
 
+
+Érdemes a pontszámot a saját életszakaszodhoz is mérni. Egy új munkahely, egy kisgyerek vagy egy költözés átmenetileg felforgatja a rendszerességet, és ettől a pontszám is ingadozhat. Ezért nem az az érdekes, hogy egyetlen kitöltéskor hova esel, hanem hogy a stílusod mennyire illik a jelenlegi feladataidhoz, és mi az, amit kevés energiával is meg tudsz tartani.
 ## A lelkiismeretesség hat aspektusa
 
 A hat aspektus bemutatása illusztrál; két tételből nem lehet megbízható részpontot számolni.
@@ -292,7 +294,7 @@ Mondatok, amelyekkel megnevezheted a saját stílusodat. Nem előírások.
 
 ## Gyakorlatok
 
-Négy kis kísérlet. Ha közben tartós szorongás, kimerültség vagy önsértő gondolat jelentkezik, szólj egy bizalmas embernek vagy szakembernek.
+A négy gyakorlat apró kísérlet. Ha közben hosszan tartó szorongás, kimerültség vagy önsértő gondolat jelentkezik, beszélj meg valakit, és keress szakembert.
 
 ### 1. Egy „elég jó” határ
 
@@ -330,4 +332,4 @@ Hetente egyszer nézd át, mi készült el, mi marad, és mit adhatsz át vagy t
 
 [kutatás] A szöveg hét áttekintésre épül, tárgykör szerint: egészségmagatartás (Bogg és Roberts, 2004), tanulmányi teljesítmény (Poropat, 2009), életkori változás (Roberts, 2006), beavatkozások (Roberts, 2017), genetika (Vukasović, 2015), pszichiátriai diagnózisok (Kotov, 2010), jóllét (Anglim, 2020). Csoportszintű összegzések, amelyek az ok-okozati irányt nem döntik el.
 
-Amit érdemes tudni: modell-alapú, rövid kérdőívről van szó, a fordítást nem validálták, a sávok nem normák, és a szöveget szakember nem nézte át. Diagnózist nem tartalmaz. A lelkiismeretesség nem erény és nem hiba. Ha a rendszeresség kényszerré vált, vagy tartós kimerültség, szorongás, lehangoltság nehezíti a napokat, keress háziorvost vagy pszichológust. A Lelki Elsősegély Telefonszolgálat (116-123) bármikor hívható, közvetlen veszélyben a 112.
+Végül három korlát: a kérdőív rövid és modell-alapú, a fordítást nem validálták, a sávok nem normák, a szöveget szakember nem ellenőrizte. Diagnózist nem ad. A lelkiismeretesség se erény, se hiba. Ha a rendszeresség kényszerré vált, vagy tartós kimerültség, szorongás, lehangoltság nehezíti a napokat, keress háziorvost vagy pszichológust. Éjjel-nappal hívható: 116-123 (Lelki Elsősegély); közvetlen veszélyben 112.
