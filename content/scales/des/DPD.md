@@ -5,7 +5,7 @@ instrument: des
 tier: B
 status: mintafejezet
 review: nincs
-sources: [yang2023, sofferdudek2017, lyssenko2018, peronagarcelan2014, kate2020]
+sources: [yang2022, sofferdudek2017, lyssenko2018, peronagarcelan2014, kate2020]
 related: [des.ABS, des.AMN, bf.N, ders.aware, cbi.P]
 updated: 2026-12-15
 ---

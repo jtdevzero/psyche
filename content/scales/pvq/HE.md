@@ -12,7 +12,7 @@ updated: 2026-12-15
 
 ## Röviden {r}
 
-[példa] Hosszú hét után a péntek esti vacsora nálad nem jutalom, amit meg kell érdemelni, hanem természetes igény. Ha gyakran kérded magadtól, mi esne most jól, a hedonizmus érték nálad erős lehet.
+[példa] Hosszú hét után a péntek esti vacsora nálad nem jutalom, amit meg kell érdemelni, hanem természetes igény. Ha gyakran kérded magadtól, mi esne most jól, a hedonizmus érték nálad erős lehet. Ha viszont az élvezetet inkább halogatod, amíg minden más el nem készül, ez az érték valószínűleg hátrébb áll.
 
 [modell] Schwartz hedonizmusa az örömre és az érzéki jólétre irányuló törekvés. Kérdőívünkben egy portré a jó közérzetet és a kényeztetést emeli ki, egy másik a szórakozási alkalmak megragadását. Az érték a két tétel átlagából és a teljes átlagodból adódó eltérés: a plusz azt jelzi, hogy az élvezet az átlagnál előrébb tart nálad, a mínusz azt, hogy hátrébb.
 
@@ -24,9 +24,9 @@ updated: 2026-12-15
 
 A skála kettő állítást tartalmaz. Az egyik szerint fontos az illetőnek, hogy jól érezze magát, szereti kényeztetni magát. A másik szerint minden alkalmat megragad, hogy jól szórakozzon, és olyat csinál, ami örömet okoz. Hatfokú skálán jelölöd, mennyire hasonlít rád a portré; fordított tétel nincs.
 
-Pontozáskor a két hedonizmus-tétel átlagából kivonódik a teljes 21 tételes átlag, az eredmény −3 és +3 közé esik, a nyers érték külön is megvan. Ez a lépés a válaszolási szokásokat tompítja; a metaanalízis (Parks-Leduc és mtsai, 2015) is a személyes skálahasználat kezelését javasolja.
+A hedonizmus-páros átlagából levonódik a teljes átlagod; így −3 és +3 közti szám lesz, a nyers átlag mellett. Aki mindenre magas pontot ad, annak a különbség visszaadja a valódi sorrendet; erre a metaanalízis is figyelmeztet (Parks-Leduc és mtsai, 2015).
 
-Nem mutatja meg: mennyire vagy boldog, milyen módon keresed az örömöt, és azt sem, hogy ez egészséges-e. Két tételből nem derül ki, hogy ételre, pihenésre, társaságra vagy más élvezetre gondolsz. A magyar változat validációját nem találtam, norma nincs.
+Boldogságodat a szám nem méri, és azt sem, milyen úton jutsz örömhöz, vagy hogy ez jó-e neked. Két állításból nem látszik, ételre, pihenésre vagy társaságra gondolsz-e. A magyar változat validációját nem találtam, norma nincs.
 
 ## Hogyan működik {d}
 
@@ -40,9 +40,9 @@ Nem mutatja meg: mennyire vagy boldog, milyen módon keresed az örömöt, és a
 
 ## Honnan alakulhat ki {d}
 
-Hogy mi állhat az élvezetkeresés mögött, azt nem lehet kiolvasni a számból; több magyarázat is létezhet.
+Miért fontos neked az öröm? Erre egyetlen szám nem felel; több válasz is lehet.
 
-[kutatás] Egy áttekintés (Sagiv és Schwartz, 2022) a kultúrát, az életkörülményeket és a személyiséget is formálónak tartja, és mérsékelt felnőttkori ingadozást ír. A vonások és értékek közti összefüggés a metaanalízisben (Parks-Leduc és mtsai, 2015) nem nagy, tehát a hedonizmus nem csupán temperamentum.
+[kutatás] Az értékek eredetét Sagiv és Schwartz (2022) összefoglalója szerint a kultúra, az élethelyzet és a személyiség együtt alakítja. Parks-Leduc és mtsai (2015) metaanalízisében a vonások csak mérsékelten magyarázták az értékeket, így a hedonizmus nem puszta alkat.
 
 [modell] Egy útvonal a környezet: ahol az öröm természetes része volt az életnek, könnyebb bűntudat nélkül élvezni. Egy másik a hiány: aki sokáig lemondásban élt, később erősebben keresheti az élvezetet. Harmadik a stressz: a megterhelő időszakban a jutalom iránti vágy felerősödhet.
 
@@ -97,13 +97,13 @@ Fenntartó kör: a stressz vágyat kelt, az élvezet átmenetileg enyhít, a kel
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Ezek a sávok a felület saját beosztásai, tudományos határérték nem áll mögöttük.
+A sávok magunk készítette keretek, kutatási határérték nincs mögöttük.
 
-**Alacsony (−0,5 alatt).** Az élvezet nem vezet a listádon; a kötelesség, a teljesítmény vagy mások jóléte megelőzheti.
+**Negatív, −0,5 alatt:** az élvezet nem vezet a listádon; a kötelesség, a teljesítmény vagy mások jóléte megelőzheti.
 
-**Közepes (−0,5 és +0,5 között).** Az öröm helyet kap az életedben, de nem ez irányítja a döntéseidet.
+**Nulla körül:** az öröm helyet kap az életedben, de a döntéseidet nem ez vezérli.
 
-**Magas (+0,5 fölött).** Az élvezet fontos hajtóerő. Érdemes megfigyelni, hogy a töltődést szolgálja-e, vagy feszültség elől menekülsz benne.
+**Pozitív, +0,5 fölött:** az élvezet fontos hajtóerő. Érdemes megfigyelni, hogy a töltődést szolgálja-e, vagy feszültség elől menekülsz benne.
 
 ## Esetek
 
@@ -163,7 +163,7 @@ Edit hetente egyszer foglal egy masszázst, és megtanulja a bűntudatot udvaria
 
 ## Gyakorlatok
 
-Ami nem illik hozzád, hagyd ki. Ha egy gyakorlat kényszeres vágyat, erős bűntudatot vagy önsértő gondolatot hoz elő, függeszd fel, és beszélj valakivel, akiben megbízol.
+Amit nem érzel magadénak, hagyd. Ha kényszeres vágy, mély bűntudat vagy önsértő gondolat tör rád, hagyd abba, és szólj egy emberhez, akiben megbízol.
 
 ### 1. Öröm-napló
 
@@ -199,8 +199,8 @@ Hívj valakit egy közös élvezetre, és kérdezd meg, mit szeret.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Az értékkör leírása Schwartz és mtsai (2012) munkáján nyugszik. A kényszerválasztásos mérés (Lee és mtsai, 2019; három vizsgálat) a finomított elmélet szerkezetét más módszerrel is alátámasztotta. Olasz középiskolásoknál Vecchione és Schwartz (2022) a hedonizmust az osztályzatokkal negatívan összefüggőnek találta.
+[kutatás] Az értékkör leírása Schwartz és mtsai (2012) munkáján nyugszik. Más mérési módszerrel (kényszerválasztás, három vizsgálat) Lee és mtsai (2019) is megerősítették a szerkezetet. Olasz középiskolásoknál Vecchione és Schwartz (2022) a hedonizmust az osztályzatokkal negatívan összefüggőnek találta.
 
 [magyarázat] Ez csoportátlag, nem ítélet az élvezetről.
 
-Két állításból csak vázlat készülhet, a magyar változat hitelesítését nem találtam, a határokat mi húztuk, és szakmai lektor nem látta a szöveget. Az életmódodról nem mond véleményt, és azt sem, mennyi öröm a helyes. Ha az élvezet kényszerré vált, vagy evéssel, szerhasználattal van gondod, orvos vagy pszichológus segíthet. Rossz órákban hívhatod a 116-123-at; életveszélynél a 112 a megfelelő szám.
+Ez csak vázlat: két tétel, ellenőrzött magyar hitelesítés nélkül, szakmai lektor nélkül. Az életmódodról nem mond véleményt, és azt sem, hogy mennyi örömre van szükséged. Ha az élvezet kényszerré vált, vagy evéssel, szerhasználattal van gondod, orvos vagy pszichológus segíthet. Rossz órákban hívhatod a 116-123-at; életveszélynél a 112 a megfelelő szám.

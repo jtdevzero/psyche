@@ -5,7 +5,7 @@ instrument: maia2
 tier: B
 status: mintafejezet
 review: nincs
-sources: [mehling2018, mehling2012, dunne2021, schumanolivier2024, price2018, khalsa2018]
+sources: [body, mehling2012, dunne2021, schumanolivier2024, price2018, khalsa2018]
 related: [maia2.body-listen, maia2.not-worry, maia2.self-reg, smi.detached, smi.vuln, ysq.ei]
 updated: 2026-12-15
 ---

@@ -2003,5 +2003,2045 @@ export const sources8={
   "Szisztematikus áttekintés (14 kvalitatív vizsgálat)",
   "43053096",
   2026
+ ],
+ "bancroft2003": [
+  "Bancroft és mtsai · Sexual risk-taking in gay men: the relevance of sexual arousability, mood, and sensation seeking",
+  "Empirikus vizsgálat (keresztmetszeti, kérdőíves)",
+  "14574099",
+  2003
+ ],
+ "bancroft2004": [
+  "Bancroft és mtsai · Sexual activity and risk taking in young heterosexual men: the relevance of sexual arousability, mood, and sensation seeking",
+  "Empirikus vizsgálat (keresztmetszeti, kérdőíves)",
+  "15326543",
+  2004
+ ],
+ "berenguer2019": [
+  "Berenguer és mtsai · Interoceptive Awareness, Alexithymia, and Sexual Function",
+  "Empirikus vizsgálat (340 portugál felnőtt)",
+  "31018783",
+  2019
+ ],
+ "lyssenko2018": [
+  "Lyssenko és mtsai · Dissociation in Psychiatric Disorders: A Meta-Analysis of Studies Using the Dissociative Experiences Scale",
+  "Metaanalízis (216 vizsgálat, 15 219 fő)",
+  "28946763",
+  2018
+ ],
+ "giesbrecht2007": [
+  "Giesbrecht és mtsai · The dissociative experiences taxon is related to fantasy proneness",
+  "Empirikus vizsgálat (több csoport)",
+  "17984778",
+  2007
+ ],
+ "kate2020": [
+  "Kate és mtsai · The prevalence of Dissociative Disorders and dissociative experiences in college populations: a meta-analysis of 98 studies",
+  "Metaanalízis (98 vizsgálat, 31 905 egyetemista)",
+  "31461395",
+  2020
+ ],
+ "sofferdudek2017": [
+  "Soffer-Dudek · Daily Elevations in Dissociative Absorption and Depersonalization in a Nonclinical Sample Are Related to Daily Stress and Psychopathological Symptoms",
+  "Naplóvizsgálat (184 egyetemista, 14 nap)",
+  "29087250",
+  2017
+ ],
+ "thomasanterion2017": [
+  "Thomas-Antérion · Dissociative amnesia: Disproportionate retrograde amnesia, stressful experiences and neurological circumstances",
+  "Klinikai áttekintés",
+  "28860028",
+  2017
+ ],
+ "peronagarcelan2014": [
+  "Perona-Garcelán és mtsai · Relationship between childhood trauma, mindfulness, and dissociation in subjects with and without hallucination proneness",
+  "Keresztmetszeti vizsgálat (318 fő)",
+  "24377971",
+  2014
+ ],
+ "rotenstein2018": [
+  "Rotenstein és mtsai · Prevalence of Burnout Among Physicians: A Systematic Review",
+  "Szisztematikus áttekintés (182 vizsgálat, 109 628 fő)",
+  "30326495",
+  2018
+ ],
+ "aiello2022": [
+  "Aiello és mtsai · Psychometric properties of the Copenhagen Burnout Inventory (CBI) in Italian Physicians",
+  "Mérőeszköz-vizsgálat (915 orvos)",
+  "36006095",
+  2022
+ ],
+ "beker2024": [
+  "Beker és mtsai · Inter-identity amnesia and memory transfer in dissociative identity disorder: A systematic review with a meta-analysis",
+  "Szisztematikus áttekintés metaanalízissel",
+  "39541721",
+  2024
+ ],
+ "liga2020": [
+  "Liga és mtsai · The Basic Psychological Need Satisfaction and Frustration Scale: Construct and Predictive Validity in the Italian Context",
+  "Mérőeszköz-vizsgálat",
+  "30277410",
+  2020
+ ],
+ "jozefacka2026": [
+  "Józefacka és mtsai · Basic psychological needs satisfaction and frustration forming five profiles with associations to loneliness and relationship status",
+  "Empirikus vizsgálat",
+  "42215697",
+  2026
+ ],
+ "pietrek2022": [
+  "Pietrek és mtsai · Basic psychological need satisfaction and frustration in major depressive disorder",
+  "Empirikus vizsgálat",
+  "36203824",
+  2022
+ ],
+ "ferrand2021": [
+  "Ferrand és Martinent · Need frustration and depressive symptoms in French older people: using a self-determination approach",
+  "Empirikus vizsgálat",
+  "32347115",
+  2021
+ ],
+ "heissel2023": [
+  "Heissel és mtsai · The Mediating Role of Rumination in the Relation between Basic Psychological Need Frustration and Depressive Symptoms",
+  "Empirikus vizsgálat",
+  "36675329",
+  2023
+ ],
+ "szulawski2021": [
+  "Szulawski és mtsai · The basic psychological needs satisfaction and frustration scale at work: A validation in the Polish language",
+  "Mérőeszköz-vizsgálat",
+  "34735468",
+  2021
+ ],
+ "cordeiro2016": [
+  "Cordeiro és mtsai · The Portuguese Validation of the Basic Psychological Need Satisfaction and Frustration Scale: Concurrent and Longitudinal Relations to Well-being and Ill-being",
+  "Mérőeszköz-vizsgálat (portugál változat)",
+  "30479436",
+  2016
+ ],
+ "holden2025": [
+  "Holden és mtsai · The Basic Psychological Need Satisfaction and Frustration Scale: Some Satisfying and Frustrating Findings",
+  "Mérőeszköz-vizsgálat (807 katonai személy)",
+  "39760556",
+  2025
+ ],
+ "huyghebaert2024": [
+  "Huyghebaert-Zouaghi és mtsai · Rethinking students' psychological need states: The unique role of need unfulfilment to understanding ill-being in academic settings",
+  "Kérdőíves vizsgálat (két diákminta)",
+  "38319884",
+  2024
+ ],
+ "rice2014": [
+  "Rice és mtsai · The short form of the revised almost perfect scale",
+  "Mérőeszköz-vizsgálat (SAPS, 749 és 335 fő)",
+  "24090303",
+  2014
+ ],
+ "rice2024": [
+  "Rice és mtsai · The Even Shorter Almost Perfect Scale: Psychometric Evaluation and Cross-National Implications for Psychological Outcomes",
+  "Mérőeszköz-vizsgálat (1103 és 803 fő)",
+  "38394446",
+  2024
+ ],
+ "callaghan2024": [
+  "Callaghan és mtsai · The relationships between perfectionism and symptoms of depression, anxiety and obsessive-compulsive disorder in adults: a systematic review and meta-analysis",
+  "Metaanalízis (416 vizsgálat)",
+  "37955236",
+  2024
+ ],
+ "nakano2009": [
+  "Nakano · Perfectionism, self-efficacy, and depression: preliminary analysis of the Japanese version of the Almost Perfect Scale-Revised",
+  "Mérőeszköz-vizsgálat (japán egyetemisták)",
+  "19708416",
+  2009
+ ],
+ "clemente2024": [
+  "Clemente és mtsai · The relationship between self-reported interoception and anxiety: A systematic review and meta-analysis",
+  "Szisztematikus áttekintés és metaanalízis",
+  "39427810",
+  2024
+ ],
+ "haase2016": [
+  "Haase és mtsai · Mindfulness-based training attenuates insula response to an aversive interoceptive challenge",
+  "Kontrollált neuroimaging-vizsgálat",
+  "24714209",
+  2016
+ ],
+ "colgan2022": [
+  "Colgan és mtsai · Adaptive body awareness predicts fewer central sensitization-related symptoms and explains relationship between central sensitization-related symptoms and pain intensity: A cross-sectional study among individuals with chronic pain",
+  "Keresztmetszeti vizsgálat (280 fő)",
+  "34651401",
+  2022
+ ],
+ "mehling2009": [
+  "Mehling és mtsai · Body awareness: construct and self-report measures",
+  "Szisztematikus áttekintés",
+  "19440300",
+  2009
+ ],
+ "dunn2010": [
+  "Dunn és mtsai · Listening to your heart. How interoception shapes emotion experience and intuitive decision making",
+  "Kísérleti vizsgálatok (2 vizsgálat)",
+  "21106893",
+  2010
+ ],
+ "dunne2021": [
+  "Dunne és mtsai · Losing trust in body sensations: Interoceptive awareness and depression symptom severity among primary care patients",
+  "Keresztmetszeti vizsgálat (281 beteg)",
+  "33601698",
+  2021
+ ],
+ "shah2016": [
+  "Shah és mtsai · Alexithymia, not autism, is associated with impaired interoception",
+  "Kísérleti vizsgálatok (2 kísérlet)",
+  "27253723",
+  2016
+ ],
+ "price2018": [
+  "Price és Hooven · Interoceptive Awareness Skills for Emotion Regulation: Theory and Approach of Mindful Awareness in Body-Oriented Therapy (MABT)",
+  "Elméleti áttekintés",
+  "29892247",
+  2018
+ ],
+ "schumanolivier2024": [
+  "Schuman-Olivier és mtsai · Change starts with the body: Interoceptive appreciation mediates the effect of mindfulness training on behavior change - an effect moderated by depression severity",
+  "Randomizált vizsgálat másodelemzése (274 fő)",
+  "39489994",
+  2024
+ ],
+ "ogunyemi2010": [
+  "Ogunyemi és mtsai · The Associations Between Residents' Behavior and the Thomas-Kilmann Conflict MODE Instrument",
+  "Összehasonlító vizsgálat (19 rezidens)",
+  "21975897",
+  2010
+ ],
+ "labrague2018": [
+  "Labrague és mtsai · An integrative review on conflict management styles among nursing professionals: implications for nursing management",
+  "Integratív áttekintés (25 vizsgálat)",
+  "30155953",
+  2018
+ ],
+ "zhang2024": [
+  "Zhang és mtsai · The influence of different conflict management styles on depressive symptoms in employees: the mediating role of emotional exhaustion",
+  "Keresztmetszeti vizsgálat (1312 munkavállaló)",
+  "39440177",
+  2024
+ ],
+ "sportsman2007": [
+  "Sportsman és Hamilton · Conflict management styles in the health professions",
+  "Keresztmetszeti vizsgálat (126 egészségügyi hallgató)",
+  "17540319",
+  2007
+ ],
+ "bruce2024": [
+  "Bruce és mtsai · Relationship of Conflict, Conflict Avoidance, and Conflict Resolution to Psychological Adjustment",
+  "Keresztmetszeti vizsgálat (1471 felnőtt)",
+  "36520593",
+  2024
+ ],
+ "kulesa2023": [
+  "Kulesa és mtsai · Evolution of conflict management style during first year of paediatric residency",
+  "Követéses vizsgálat (57, majd 45 rezidens)",
+  "37491144",
+  2023
+ ],
+ "gelfand2002": [
+  "Gelfand és mtsai · Culture and egocentric perceptions of fairness in conflict and negotiation",
+  "Négy vizsgálat (felidézés, forgatókönyv, laboratóriumi kísérlet)",
+  "12395808",
+  2002
+ ],
+ "delak2022": [
+  "Delak és Širok · Physician-nurse conflict resolution styles in primary health care",
+  "Keresztmetszeti felmérés (173 ápoló, 125 orvos)",
+  "34907657",
+  2022
+ ],
+ "brown2013": [
+  "Brown és Maydeu-Olivares · How IRT can solve problems of ipsative data in forced-choice questionnaires",
+  "Módszertani közlemény",
+  "23148475",
+  2013
+ ],
+ "chenhw2023": [
+  "Chen és mtsai · Assertive communication training for nurses to speak up in cases of medical errors: A systematic review and meta-analysis",
+  "Szisztematikus áttekintés és metaanalízis (11 vizsgálat)",
+  "37121073",
+  2023
+ ],
+ "bencherifa2022": [
+  "Ben Cherifa és mtsai · Predictors of assertive behaviors among a sample of first-year Tunisian medical students",
+  "Keresztmetszeti felmérés (125 hallgató)",
+  "35775812",
+  2022
+ ],
+ "emran2020": [
+  "Emran és mtsai · 'Silencing the self' and women's mental health problems: A narrative review",
+  "Narratív áttekintés",
+  "32540753",
+  2020
+ ],
+ "elbarazi2024": [
+  "ElBarazi és mtsai · Efficiency of assertiveness training on the stress, anxiety, and depression levels of college students (Randomized control trial)",
+  "Randomizált kontrollált vizsgálat (100 egyetemista)",
+  "39268439",
+  2024
+ ],
+ "rutten2016": [
+  "Rutten és mtsai · Anxiety, depression and autonomy-connectedness: The mediating role of alexithymia and assertiveness",
+  "Keresztmetszeti vizsgálat (100 beteg)",
+  "26499179",
+  2016
+ ],
+ "sheeran2016": [
+  "Sheeran és mtsai · The impact of changing attitudes, norms, and self-efficacy on health-related intentions and behavior: A meta-analysis",
+  "Metaanalízis (204 kísérlet)",
+  "27280365",
+  2016
+ ],
+ "gustafsson2017": [
+  "Gustafsson és mtsai · Fear of failure, psychological stress, and burnout among adolescent athletes competing in high level sport",
+  "Keresztmetszeti vizsgálat (258 fiatal sportoló)",
+  "27882607",
+  2017
+ ],
+ "burnette2023": [
+  "Burnette és mtsai · A systematic review and meta-analysis of growth mindset interventions: For whom, how, and why might such interventions work?",
+  "Szisztematikus áttekintés és metaanalízis (53 minta)",
+  "36227318",
+  2023
+ ],
+ "flynn2025": [
+  "Flynn és Yoon · Post-event processing in social anxiety: A scoping review",
+  "Feltáró áttekintés (scoping review)",
+  "39622110",
+  2025
+ ],
+ "mak2019": [
+  "Mak és mtsai · Impostor Phenomenon Measurement Scales: A Systematic Review",
+  "Szisztematikus áttekintés (18 vizsgálat)",
+  "31024375",
+  2019
+ ],
+ "fredrick2020": [
+  "Fredrick és Luebbe · Fear of positive evaluation and social anxiety: A systematic review of trait-based findings",
+  "Szisztematikus áttekintés (33 vizsgálat)",
+  "32090737",
+  2020
+ ],
+ "patzak2017": [
+  "Patzak és mtsai · Buffering Impostor Feelings with Kindness: The Mediating Role of Self-compassion between Gender-Role Orientation and the Impostor Phenomenon",
+  "Keresztmetszeti vizsgálat (459 egyetemista)",
+  "28798714",
+  2017
+ ],
+ "huang1999": [
+  "Huang · Cross-cultural similarity in the love attitudes scale: short form",
+  "Skálafejlesztés (460 hallgató, Tajvan)",
+  "10335075",
+  1999
+ ],
+ "hammock2011": [
+  "Hammock és Richardson · Love attitudes and relationship experience",
+  "Kérdőíves vizsgálat",
+  "22017076",
+  2011
+ ],
+ "erwin1999": [
+  "Erwin · Love attitudes and romantic involvement: a replication and extension",
+  "Kérdőíves replikáció",
+  "10214659",
+  1999
+ ],
+ "erwin2011": [
+  "Erwin és Pressler · Love styles, shyness, and patterns of emotional self-disclosure",
+  "Kérdőíves vizsgálat (143 hallgató)",
+  "21879619",
+  2011
+ ],
+ "neto2002": [
+  "Neto · Colors associated with styles of love",
+  "Kérdőíves vizsgálat (143 hallgató)",
+  "12186253",
+  2002
+ ],
+ "cho1995": [
+  "Cho és Cross · Taiwanese love styles and their association with self-esteem and relationship quality",
+  "Kérdőíves vizsgálat",
+  "7557353",
+  1995
+ ],
+ "lacey2004": [
+  "Lacey és mtsai · Sexual-moral attitudes, love styles, and mate selection",
+  "Kérdőíves vizsgálat (klaszterelemzés)",
+  "15326537",
+  2004
+ ],
+ "benfante2024": [
+  "Benfante és mtsai · Love actually: Is relationship status associated with dark triad personality traits and attitudes towards love?",
+  "Keresztmetszeti vizsgálat (1101 fő)",
+  "39748964",
+  2024
+ ],
+ "clemente2020": [
+  "Clemente és mtsai · Types of love as a function of satisfaction and age",
+  "Keresztmetszeti vizsgálat (439 fő, 15–89 év)",
+  "31960588",
+  2020
+ ],
+ "bingol2023": [
+  "Sinan Bingöl és mtsai · Childhood traumas, love attitudes, relationship satisfaction, and sexual functions in euthymic depressive disorder patients",
+  "Összehasonlító vizsgálat (100+100 fő)",
+  "37992095",
+  2023
+ ],
+ "hazan1987": [
+  "Hazan és Shaver · Romantic love conceptualized as an attachment process",
+  "Kérdőíves vizsgálatok",
+  "3572722",
+  1987
+ ],
+ "mikulincer1991": [
+  "Mikulincer és Erev · Attachment style and the structure of romantic love",
+  "Három vizsgálat (337 fő)",
+  "1799859",
+  1991
+ ],
+ "williams1994": [
+  "Williams és Schill · Adult attachment, love styles, and self-defeating personality characteristics",
+  "Kérdőíves vizsgálat (79 férfi, 79 nő)",
+  "7984743",
+  1994
+ ],
+ "parra1998": [
+  "Parra és mtsai · Love styles among Guatemalans in a local village",
+  "Kérdőíves vizsgálat (81 fő)",
+  "10079716",
+  1998
+ ],
+ "leon1994": [
+  "Leon és mtsai · Love-styles among university students in Mexico",
+  "Kérdőíves vizsgálat (146 hallgató)",
+  "8153226",
+  1994
+ ],
+ "gruber2014": [
+  "Gruber és mtsai · States of curiosity modulate hippocampus-dependent learning via the dopaminergic circuit",
+  "fMRI-s kísérlet",
+  "25284006",
+  2014
+ ],
+ "kidd2015": [
+  "Kidd és Hayden · The Psychology and Neuroscience of Curiosity",
+  "Elméleti áttekintés",
+  "26539887",
+  2015
+ ],
+ "mcgrath2014": [
+  "McGrath · Scale- and item-level factor analyses of the VIA inventory of strengths",
+  "Pszichometriai vizsgálat (N = 458 998)",
+  "22855509",
+  2014
+ ],
+ "mcgrath2023": [
+  "McGrath · A Summary of Construct Validity Evidence for Two Measures of Character Strengths",
+  "Áttekintés, mérőeszköz-vizsgálatok összegzése",
+  "36121305",
+  2023
+ ],
+ "toplak2011": [
+  "Toplak és mtsai · The Cognitive Reflection Test as a predictor of performance on heuristics-and-biases tasks",
+  "Egyéni különbségek vizsgálata",
+  "21541821",
+  2011
+ ],
+ "mellers2015": [
+  "Mellers és mtsai · Identifying and cultivating superforecasters as a method of improving probabilistic predictions",
+  "Előrejelzési versenyek elemzése",
+  "25987508",
+  2015
+ ],
+ "roediger2006": [
+  "Roediger és Karpicke · Test-enhanced learning: taking memory tests improves long-term retention",
+  "Kísérletes vizsgálat",
+  "16507066",
+  2006
+ ],
+ "park2014": [
+  "Park és mtsai · The impact of sustained engagement on cognitive function in older adults: the Synapse Project",
+  "Randomizált kísérlet idősebb felnőttekkel",
+  "24214244",
+  2014
+ ],
+ "baas2008": [
+  "Baas és mtsai · A meta-analysis of 25 years of mood-creativity research: hedonic tone, activation, or regulatory focus?",
+  "Metaanalízis (102 hatásméret)",
+  "18954157",
+  2008
+ ],
+ "kaufmansb2016": [
+  "Kaufman és mtsai · Openness to Experience and Intellect Differentially Predict Creative Achievement in the Arts and Sciences",
+  "Egyéni különbségek vizsgálata (4 minta, 1035 fő)",
+  "25487993",
+  2016
+ ],
+ "beaty2016": [
+  "Beaty és mtsai · Creative Cognition and Brain Network Dynamics",
+  "Elméleti áttekintés",
+  "26553223",
+  2016
+ ],
+ "ng2017": [
+  "Ng és mtsai · The factor structure of the Values in Action Inventory of Strengths (VIA-IS): An item-level exploratory structural equation modeling (ESEM) bifactor analysis",
+  "Mérőeszköz-vizsgálat (447 573 fő)",
+  "27736126",
+  2017
+ ],
+ "glueck2018": [
+  "Glück · Measuring Wisdom: Existing Approaches, Continuing Challenges, and New Developments",
+  "Elméleti áttekintés",
+  "29281060",
+  2018
+ ],
+ "thomas2017": [
+  "Thomas és mtsai · Development of a 12-Item Abbreviated Three-Dimensional Wisdom Scale (3D-WS-12): Item Selection and Psychometric Properties",
+  "Mérőeszköz-vizsgálat (1546 fő)",
+  "26209513",
+  2017
+ ],
+ "sasse2022": [
+  "Sasse és mtsai · How prosocial is moral courage?",
+  "Elméleti áttekintés",
+  "34634716",
+  2022
+ ],
+ "depaulo1996": [
+  "DePaulo és mtsai · Lying in everyday life",
+  "Naplóvizsgálat (77 egyetemista, 70 felnőtt)",
+  "8656340",
+  1996
+ ],
+ "zettler2020": [
+  "Zettler és mtsai · The Nomological Net of the HEXACO Model of Personality: A Large-Scale Meta-Analytic Investigation",
+  "Metaanalízis (426 elemzés)",
+  "32324493",
+  2020
+ ],
+ "wrosch2003": [
+  "Wrosch és mtsai · Adaptive self-regulation of unattainable goals: goal disengagement, goal reengagement, and subjective well-being",
+  "Empirikus vizsgálat (3 vizsgálat)",
+  "15018681",
+  2003
+ ],
+ "ockerman2024": [
+  "Ockerman és mtsai · Protective Effects of Authenticity Against Depression, Suicide, and Burnout among Surgeons",
+  "Keresztmetszeti vizsgálat (94 sebész)",
+  "38895945",
+  2024
+ ],
+ "weziak2021": [
+  "Weziak-Bialowolska és mtsai · Character Strengths Involving an Orientation to Promote Good Can Help Your Health and Well-Being. Evidence From two Longitudinal Studies",
+  "Követéses vizsgálatok (1209 és 495 fő)",
+  "33047616",
+  2021
+ ],
+ "byrne2023": [
+  "Byrne és mtsai · Prosocial Interventions and Health Outcomes: A Systematic Review and Meta-Analysis",
+  "Szisztematikus áttekintés és metaanalízis (30 vizsgálat)",
+  "38064214",
+  2023
+ ],
+ "mcgrath2021": [
+  "McGrath és Wallace · Cross-Validation of the VIA Inventory of Strengths-Revised and its Short Forms",
+  "Mérőeszköz-vizsgálat (743 és 631 fő)",
+  "31868546",
+  2021
+ ],
+ "soria2023": [
+  "Soria-Reyes és mtsai · Life Satisfaction and Character Strengths in Women With Breast Cancer: Zest and Hope as Predictors",
+  "Keresztmetszeti vizsgálat (117 nő)",
+  "37799020",
+  2023
+ ],
+ "aknin2013": [
+  "Aknin és mtsai · Prosocial spending and well-being: cross-cultural evidence for a psychological universal",
+  "Kérdőíves és kísérleti vizsgálatok (136 ország adatai)",
+  "23421360",
+  2013
+ ],
+ "seligman2005": [
+  "Seligman és mtsai · Positive psychology progress: empirical validation of interventions",
+  "Áttekintés és randomizált internetes vizsgálat",
+  "16045394",
+  2005
+ ],
+ "sened2017": [
+  "Sened és mtsai · Empathic accuracy and relationship satisfaction: A meta-analytic review",
+  "Metaanalízis (21 vizsgálat, 2739 fő)",
+  "28394141",
+  2017
+ ],
+ "joseph2010": [
+  "Joseph és Newman · Emotional intelligence: an integrative meta-analysis and cascading model",
+  "Metaanalízis",
+  "20085406",
+  2010
+ ],
+ "mayer2008": [
+  "Mayer és mtsai · Human abilities: emotional intelligence",
+  "Elméleti áttekintés",
+  "17937602",
+  2008
+ ],
+ "fredrickson2004": [
+  "Fredrickson · The broaden-and-build theory of positive emotions",
+  "Elméleti áttekintés",
+  "15347528",
+  2004
+ ],
+ "yan2020": [
+  "Yan és Chan · A systematic review of the effects of character strengths-based intervention on the psychological well-being of patients suffering from chronic illnesses",
+  "Szisztematikus áttekintés (8 vizsgálat, 692 fő)",
+  "32187708",
+  2020
+ ],
+ "beal2003": [
+  "Beal és mtsai · Cohesion and performance in groups: a meta-analytic clarification of construct relations",
+  "Metaanalízis",
+  "14640811",
+  2003
+ ],
+ "mesmermagnus2009": [
+  "Mesmer-Magnus és DeChurch · Information sharing and team performance: a meta-analysis",
+  "Metaanalízis",
+  "19271807",
+  2009
+ ],
+ "sanfey2003": [
+  "Sanfey és mtsai · The neural basis of economic decision-making in the Ultimatum Game",
+  "Empirikus vizsgálat (fMRI)",
+  "12805551",
+  2003
+ ],
+ "paulus2015": [
+  "Paulus · Children's inequity aversion depends on culture: a cross-cultural comparison",
+  "Empirikus vizsgálat",
+  "25626404",
+  2015
+ ],
+ "judge2002": [
+  "Judge és mtsai · Personality and leadership: a qualitative and quantitative review",
+  "Metaanalízis",
+  "12184579",
+  2002
+ ],
+ "fehr2010": [
+  "Fehr és mtsai · The road to forgiveness: a meta-analytic synthesis of its situational and dispositional correlates",
+  "Metaanalízis",
+  "20804242",
+  2010
+ ],
+ "wade2014": [
+  "Wade és mtsai · Efficacy of psychotherapeutic interventions to promote forgiveness: a meta-analysis",
+  "Metaanalízis",
+  "24364794",
+  2014
+ ],
+ "rasmussen2019": [
+  "Rasmussen és mtsai · Meta-analytic connections between forgiveness and health: the moderating effects of forgiveness-related distinctions",
+  "Metaanalízis",
+  "30632797",
+  2019
+ ],
+ "davidson2015": [
+  "Davidson és mtsai · Relations Between Intimate Partner Violence and Forgiveness Among College Women",
+  "Empirikus vizsgálat (502 egyetemista nő)",
+  "25392378",
+  2015
+ ],
+ "gilbert2017": [
+  "Gilbert és Gordon · Predicting Forgiveness in Women Experiencing Intimate Partner Violence",
+  "Empirikus vizsgálat",
+  "27106508",
+  2017
+ ],
+ "davis2011": [
+  "Davis és mtsai · Relational humility: conceptualizing and measuring humility as a personality judgment",
+  "Mérőeszköz-fejlesztés (5 vizsgálat)",
+  "21516581",
+  2011
+ ],
+ "leary2017": [
+  "Leary és mtsai · Cognitive and interpersonal features of intellectual humility",
+  "Empirikus vizsgálat (4 vizsgálat)",
+  "28903672",
+  2017
+ ],
+ "tangney2004": [
+  "Tangney és mtsai · High self-control predicts good adjustment, less pathology, better grades, and interpersonal success",
+  "Empirikus vizsgálat (2 vizsgálat)",
+  "15016066",
+  2004
+ ],
+ "watts2018": [
+  "Watts és mtsai · Revisiting the Marshmallow Test: A Conceptual Replication Investigating Links Between Early Delay of Gratification and Later Outcomes",
+  "Fogalmi ismétlés (követéses vizsgálat)",
+  "29799765",
+  2018
+ ],
+ "bratman2015": [
+  "Bratman és mtsai · Nature experience reduces rumination and subgenual prefrontal cortex activation",
+  "Kísérleti vizsgálat",
+  "26124129",
+  2015
+ ],
+ "diessner2008": [
+  "Diessner és mtsai · Engagement with beauty: appreciating natural, artistic, and moral beauty",
+  "Mérőeszköz-fejlesztés (3 vizsgálat)",
+  "18589939",
+  2008
+ ],
+ "bai2017": [
+  "Bai és mtsai · Awe, the diminished self, and collective engagement: Universals and cultural variations in the small self",
+  "Empirikus vizsgálat (6 vizsgálat, 2137 fő)",
+  "28481617",
+  2017
+ ],
+ "piff2015": [
+  "Piff és mtsai · Awe, the small self, and prosocial behavior",
+  "Empirikus vizsgálat (5 vizsgálat, 2078 fő)",
+  "25984788",
+  2015
+ ],
+ "emmons2003": [
+  "Emmons és McCullough · Counting blessings versus burdens: an experimental investigation of gratitude and subjective well-being in daily life",
+  "Kísérleti vizsgálat (3 vizsgálat)",
+  "12585811",
+  2003
+ ],
+ "mccullough2002": [
+  "McCullough és mtsai · The grateful disposition: a conceptual and empirical topography",
+  "Mérőeszköz-vizsgálat (4 vizsgálat)",
+  "11811629",
+  2002
+ ],
+ "wood2010": [
+  "Wood és mtsai · Gratitude and well-being: a review and theoretical integration",
+  "Elméleti áttekintés",
+  "20451313",
+  2010
+ ],
+ "diniz2023": [
+  "Diniz és mtsai · The effects of gratitude interventions: a systematic review and meta-analysis",
+  "Szisztematikus áttekintés és metaanalízis (64 RCT)",
+  "37585888",
+  2023
+ ],
+ "rasmussen2009": [
+  "Rasmussen és mtsai · Optimism and physical health: a meta-analytic review",
+  "Metaanalízis (83 vizsgálat)",
+  "19711142",
+  2009
+ ],
+ "katsimigos2021": [
+  "Katsimigos és mtsai · Hope and chronic pain-a systematic review",
+  "Szisztematikus áttekintés (3 cikk)",
+  "32451764",
+  2021
+ ],
+ "ruch2010": [
+  "Ruch és mtsai · Humor as a character strength among the elderly: empirical findings on age-related changes and its contribution to satisfaction with life",
+  "Keresztmetszeti vizsgálat (42 964 fő)",
+  "20012063",
+  2010
+ ],
+ "jiang2020": [
+  "Jiang és mtsai · Does the Relation Between Humor Styles and Subjective Well-Being Vary Across Culture and Age? A Meta-Analysis",
+  "Metaanalízis (85 vizsgálat)",
+  "33071846",
+  2020
+ ],
+ "berthold2014": [
+  "Berthold és Ruch · Satisfaction with life and character strengths of non-religious and religious people: it's practicing one's religion that makes the difference",
+  "Keresztmetszeti vizsgálat (20 538 fő)",
+  "25177303",
+  2014
+ ],
+ "coelhojunior2022": [
+  "Coelho-Júnior és mtsai · Religiosity/Spirituality and Mental Health in Older Adults: A Systematic Review and Meta-Analysis of Observational Studies",
+  "Szisztematikus áttekintés és metaanalízis (102 vizsgálat)",
+  "35646998",
+  2022
+ ],
+ "captari2018": [
+  "Captari és mtsai · Integrating clients' religion and spirituality within psychotherapy: A comprehensive meta-analysis",
+  "Metaanalízis (97 vizsgálat)",
+  "30221353",
+  2018
+ ],
+ "balboni2022": [
+  "Balboni és mtsai · Spirituality in Serious Illness and Health",
+  "Szisztematikus áttekintés",
+  "35819420",
+  2022
+ ],
+ "gottman1992": [
+  "Gottman és Levenson · Marital processes predictive of later dissolution: behavior, physiology, and health",
+  "Követéses vizsgálat (73 házaspár)",
+  "1403613",
+  1992
+ ],
+ "levenson1983": [
+  "Levenson és Gottman · Marital interaction: physiological linkage and affective exchange",
+  "Párokon végzett megfigyeléses vizsgálat (30 házaspár)",
+  "6620126",
+  1983
+ ],
+ "levenson1985": [
+  "Levenson és Gottman · Physiological and affective predictors of change in relationship satisfaction",
+  "Követéses vizsgálat (19 házaspár, 3 év)",
+  "4020618",
+  1985
+ ],
+ "levenson1993": [
+  "Levenson és mtsai · Long-term marriage: age, gender, and satisfaction",
+  "Párokon végzett megfigyeléses vizsgálat (156 házasság)",
+  "8323733",
+  1993
+ ],
+ "gottman1999": [
+  "Gottman és Levenson · Rebound from marital conflict and divorce prediction",
+  "Követéses vizsgálat (4 év)",
+  "10526766",
+  1999
+ ],
+ "carrere1999": [
+  "Carrère és Gottman · Predicting divorce among newlyweds from the first three minutes of a marital conflict discussion",
+  "Követéses vizsgálat (124 újházas pár, 6 év)",
+  "10526767",
+  1999
+ ],
+ "carrere2000": [
+  "Carrère és mtsai · Predicting marital stability and divorce in newlywed couples",
+  "Követéses vizsgálat (95 újházas pár)",
+  "10740681",
+  2000
+ ],
+ "gottman2002": [
+  "Gottman és Levenson · A two-factor model for predicting when a couple will divorce: exploratory analyses using 14-year longitudinal data",
+  "Feltáró követéses elemzés (14 év)",
+  "11924092",
+  2002
+ ],
+ "dekay2002": [
+  "DeKay és mtsai · Searching for a two-factor model of marriage duration: commentary on Gottman and Levenson",
+  "Módszertani vita (kommentár)",
+  "11924094",
+  2002
+ ],
+ "driver2004": [
+  "Driver és Gottman · Daily marital interactions and positive affect during marital conflict among newlywed couples",
+  "Párokon végzett megfigyeléses vizsgálat (49 újházas pár)",
+  "15386956",
+  2004
+ ],
+ "sommer2019": [
+  "Sommer és mtsai · The Relation Between Contempt, Anger, and Intimate Partner Violence: A Dyadic Approach",
+  "Páros (dyadikus) vizsgálat",
+  "27543300",
+  2019
+ ],
+ "hashemi2025": [
+  "Hashemi és mtsai · Understanding Marital Conflict: A Network Analysis of Gottman's Four Horsemen and Attitude Toward the past and Demographic Variables in Iranian Couples",
+  "Hálózatelemzés (780 iráni pár)",
+  "41255247",
+  2025
+ ],
+ "gottman2018": [
+  "Gottman és Tabares · The Effects of Briefly Interrupting Marital Conflict",
+  "Randomizált vizsgálat (94 pár)",
+  "28656613",
+  2018
+ ],
+ "schwartz2012": [
+  "Schwartz és mtsai · Refining the theory of basic individual values",
+  "Elméleti és mérőeszköz-vizsgálat (15 minta, 10 ország, 6059 fő)",
+  "22823292",
+  2012
+ ],
+ "bardi2003": [
+  "Bardi és Schwartz · Values and behavior: strength and structure of relations",
+  "Három empirikus vizsgálat",
+  "15189583",
+  2003
+ ],
+ "parksleduc2015": [
+  "Parks-Leduc és mtsai · Personality traits and personal values: a meta-analysis",
+  "Metaanalízis (60 vizsgálat)",
+  "24963077",
+  2015
+ ],
+ "sagiv2022": [
+  "Sagiv és Schwartz · Personal Values Across Cultures",
+  "Áttekintő tanulmány",
+  "34665670",
+  2022
+ ],
+ "lee2019": [
+  "Lee és mtsai · Testing and Extending Schwartz Refined Value Theory Using a Best-Worst Scaling Approach",
+  "Mérőeszköz-vizsgálat (3 vizsgálat)",
+  "30740999",
+  2019
+ ],
+ "vecchione2022": [
+  "Vecchione és Schwartz · Personal values and academic achievement",
+  "Két vizsgálat (olasz középiskolások)",
+  "35037246",
+  2022
+ ],
+ "bardi2009": [
+  "Bardi és mtsai · The structure of intraindividual value change",
+  "Négy longitudinális vizsgálat",
+  "19857010",
+  2009
+ ],
+ "bardi2014": [
+  "Bardi és mtsai · Value stability and change during self-chosen life transitions: self-selection versus socialization effects",
+  "Három longitudinális vizsgálat",
+  "24219783",
+  2014
+ ],
+ "zercher2015": [
+  "Zercher és mtsai · The comparability of the universalism value over time and across countries in the European Social Survey: exact vs. approximate measurement invariance",
+  "Mérési invariancia-vizsgálat (173 071 fő)",
+  "26089811",
+  2015
+ ],
+ "fischer2015": [
+  "Fischer és Boer · Motivational Basis of Personality Traits: A Meta-Analysis of Value-Personality Correlations",
+  "Metaanalízis (14 ország, 9935 fő)",
+  "25142346",
+  2015
+ ],
+ "schwartz2000": [
+  "Schwartz és mtsai · Worries and values",
+  "Empirikus vizsgálat (7 minta, N = 1441)",
+  "10820689",
+  2000
+ ],
+ "bojanowska2021": [
+  "Bojanowska és Urbańska · Individual values and well-being: The moderating role of personality traits",
+  "Keresztmetszeti vizsgálat (1161 fő)",
+  "33751580",
+  2021
+ ],
+ "watanabe2020": [
+  "Watanabe és mtsai · Association between personal values in adolescence and mental health and well-being in adulthood: a cross-cultural study of working populations in Japan and the United States",
+  "Keresztmetszeti vizsgálat (2 x 516 fő)",
+  "32071611",
+  2020
+ ],
+ "rosen1997": [
+  "Rosen és mtsai · The international index of erectile function (IIEF): a multidimensional scale for assessment of erectile dysfunction",
+  "Mérőeszköz-fejlesztés",
+  "9187685",
+  1997
+ ],
+ "cappelleri1999": [
+  "Cappelleri és mtsai · Diagnostic evaluation of the erectile function domain of the International Index of Erectile Function",
+  "Mérőeszköz-vizsgálat (1151 férfi, 4 klinikai vizsgálat és 2 kontrollminta)",
+  "10443736",
+  1999
+ ],
+ "cappelleri2016": [
+  "Cappelleri és mtsai · Simplified Interpretation of the Erectile Function Domain of the International Index of Erectile Function",
+  "Másodelemzés kezelési vizsgálat adatain",
+  "26936074",
+  2016
+ ],
+ "pyke2020": [
+  "Pyke · Sexual Performance Anxiety",
+  "Áttekintés",
+  "31447414",
+  2020
+ ],
+ "nimbi2020": [
+  "Nimbi és mtsai · Male Sexual Desire: An Overview of Biological, Psychological, Sexual, Relational, and Cultural Factors Influencing Desire",
+  "Szisztematikus áttekintés",
+  "30803921",
+  2020
+ ],
+ "shindel2022": [
+  "Shindel és mtsai · Disorders of Ejaculation: An AUA/SMSNA Guideline",
+  "Klinikai irányelv (szisztematikus áttekintésre építve)",
+  "34961344",
+  2022
+ ],
+ "rosen2002": [
+  "Rosen és mtsai · The International Index of Erectile Function (IIEF): a state-of-the-science review",
+  "Áttekintés",
+  "12152111",
+  2002
+ ],
+ "byers2005": [
+  "Byers · Relationship satisfaction and sexual satisfaction: a longitudinal study of individuals in long-term relationships",
+  "Követéses vizsgálat (87 fő, 18 hónap)",
+  "16123841",
+  2005
+ ],
+ "beaulieu2023": [
+  "Beaulieu és mtsai · Toward an Integrative Model of Intimacy, Sexual Satisfaction, and Relationship Satisfaction: A Prospective Study in Long-Term Couples",
+  "Követéses páros vizsgálat (145 pár, 13 hónap)",
+  "36205506",
+  2023
+ ],
+ "spector1996": [
+  "Spector és mtsai · The sexual desire inventory: development, factor structure, and evidence of reliability",
+  "Mérőeszköz-fejlesztés (több minta, egyetemisták)",
+  "8880651",
+  1996
+ ],
+ "moyano2017": [
+  "Moyano és mtsai · Sexual Desire Inventory: Two or Three Dimensions?",
+  "Faktoranalitikus vizsgálat (3417 és 677 fő, spanyol minták)",
+  "26756821",
+  2017
+ ],
+ "callea2021": [
+  "Callea és Rossi · Italian Validation of the Sexual Desire Inventory (SDI-2): Psychometric Properties and Factorial Structure",
+  "Mérőeszköz-vizsgálat (olasz változat, 389 fő)",
+  "34909037",
+  2021
+ ],
+ "davies1999": [
+  "Davies és mtsai · Sexual desire discrepancies: effects on sexual and relationship satisfaction in heterosexual dating couples",
+  "Páros vizsgálat (72 pár)",
+  "10650441",
+  1999
+ ],
+ "andersen1999": [
+  "Andersen és mtsai · Men's sexual self-schema",
+  "Mérőeszköz-fejlesztés és validálás (férfi minták)",
+  "10234850",
+  1999
+ ],
+ "cyranowski1998": [
+  "Cyranowski és Andersen · Schemas, sexuality, and romantic attachment",
+  "Keresztmetszeti vizsgálat (318 női egyetemista)",
+  "9599449",
+  1998
+ ],
+ "cyranowski1999": [
+  "Cyranowski és mtsai · The role of sexual self-schema in a diathesis-stress model of sexual dysfunction",
+  "Elméleti áttekintés",
+  "19587834",
+  1999
+ ],
+ "hill2007": [
+  "Hill · Differences and similarities in men's and women's sexual self-schemas",
+  "Mérőeszköz-vizsgálat (közös férfi-női skála)",
+  "17599271",
+  2007
+ ],
+ "hoyt2015": [
+  "Hoyt és Carpenter · Sexual self-schema and depressive symptoms after prostate cancer",
+  "Követéses vizsgálat (66 férfi, prosztatarák után)",
+  "24920457",
+  2015
+ ],
+ "astle2025": [
+  "Astle és mtsai · The Conceptualization and Measurement of Sexual Self-Concept and Sexual Self-Schema: A Systematic Literature Review",
+  "Szisztematikus áttekintés (236 közlemény)",
+  "37594457",
+  2025
+ ],
+ "mallory2022": [
+  "Mallory · Dimensions of couples' sexual communication, relationship satisfaction, and sexual satisfaction: A meta-analysis",
+  "Metaanalízis (93 vizsgálat, 38 499 fő)",
+  "34968095",
+  2022
+ ],
+ "stulhofer2010": [
+  "Štulhofer és mtsai · Development and bicultural validation of the new sexual satisfaction scale",
+  "Mérőeszköz-fejlesztés (hét minta, 2000 fölötti résztvevő)",
+  "19629836",
+  2010
+ ],
+ "mcnulty2016": [
+  "McNulty és mtsai · Longitudinal Associations Among Relationship Satisfaction, Sexual Satisfaction, and Frequency of Sex in Early Marriage",
+  "Longitudinális vizsgálat (két vizsgálat, 207 házasság)",
+  "25518817",
+  2016
+ ],
+ "mcelroy2024": [
+  "McElroy és Perry · The Gender Gap in Partnered Orgasm: A Scoping Review of Evidence with Graphical Comparisons",
+  "Feltáró áttekintés",
+  "39207435",
+  2024
+ ],
+ "strizzi2016": [
+  "Strizzi és mtsai · Adaptation of the New Sexual Satisfaction Scale-Short Form Into Spanish",
+  "Mérőeszköz-adaptáció (spanyol, 1200 fő)",
+  "26643768",
+  2016
+ ],
+ "dove2000": [
+  "Dove és Wiederman · Cognitive distraction and women's sexual functioning",
+  "Keresztmetszeti kérdőíves vizsgálat (74 fiatal felnőtt nő)",
+  "10693117",
+  2000
+ ],
+ "silva2016": [
+  "Silva és mtsai · Beliefs About Appearance, Cognitive Distraction and Sexual Functioning in Men and Women: A Mediation Model Based on Cognitive Theory",
+  "Keresztmetszeti vizsgálat (426 fő)",
+  "27444158",
+  2016
+ ],
+ "tavares2020": [
+  "Tavares és mtsai · The Role of Cognitive Processing Factors in Sexual Function and Dysfunction in Women and Men: A Systematic Review",
+  "Szisztematikus áttekintés (67 vizsgálat)",
+  "32402763",
+  2020
+ ],
+ "stephenson2017": [
+  "Stephenson és Kerth · Effects of Mindfulness-Based Therapies for Female Sexual Dysfunction: A Meta-Analytic Review",
+  "Metaanalízis (11 vizsgálat, 449 résztvevő)",
+  "28617103",
+  2017
+ ],
+ "selice2022": [
+  "Selice és Morris · Mindfulness and Sexual Dysfunction: A Systematic Research Synthesis",
+  "Szisztematikus áttekintés (18 közlemény)",
+  "34693896",
+  2022
+ ],
+ "woertman2012": [
+  "Woertman és van den Brink · Body image and female sexual functioning and behavior: a review",
+  "Áttekintés (57 vizsgálat)",
+  "22380588",
+  2012
+ ],
+ "morokoff1997": [
+  "Morokoff és mtsai · Sexual Assertiveness Scale (SAS) for women: development and validation",
+  "Mérőeszköz-fejlesztés (4 vizsgálat, 1613 nő)",
+  "9325594",
+  1997
+ ],
+ "lopezdejuanabad2022": [
+  "López de Juan Abad és Arcos-Romero · Substance Use in Sexual Relationships: Association with Sexual Assertiveness and Sexual Satisfaction",
+  "Keresztmetszeti vizsgálat (274 felnőtt)",
+  "36294225",
+  2022
+ ],
+ "mostova2022": [
+  "Mostova és mtsai · I love the way you love me: Responding to partner's love language preferences boosts satisfaction in romantic heterosexual couples",
+  "Párokon végzett keresztmetszeti vizsgálat (100 pár)",
+  "35731784",
+  2022
+ ],
+ "flicker2025": [
+  "Flicker és Sancier-Barbosa · Testing the predictions of Chapman's five love languages theory: Does speaking a partner's primary love language predict relationship quality",
+  "Empirikus vizsgálat (696 fő)",
+  "39420529",
+  2025
+ ],
+ "coy2023": [
+  "Coy és Rodriguez · Affection preference, enactment, and relationship satisfaction: A dyadic analysis of love languages",
+  "Párokon végzett kétszemélyes elemzés (84 pár)",
+  "37431256",
+  2023
+ ],
+ "chen2025": [
+  "Chen és mtsai · The impact of a love language game intervention on relationship satisfaction among Chinese couples in China and Malaysia: examining the role of individualism-collectivism",
+  "Randomizált kontrollált vizsgálat (vegyes módszer)",
+  "40635016",
+  2025
+ ],
+ "han2025": [
+  "Han és mtsai · Young adult partner phubbing and relationship satisfaction: the mediating role of attachment anxiety and the moderating role of constructive conflict coping style",
+  "Keresztmetszeti vizsgálat (837 egyetemista)",
+  "40070905",
+  2025
+ ],
+ "yam2023": [
+  "Yam · The Relationship Between Partner Phubbing and Life Satisfaction: The Mediating Role of Relationship Satisfaction and Perceived Romantic Relationship Quality",
+  "Keresztmetszeti vizsgálat (308 fő)",
+  "36461943",
+  2023
+ ],
+ "gillespie2019": [
+  "Gillespie és mtsai · Gendered perceptions of fairness in housework and shared expenses: Implications for relationship satisfaction and sex frequency",
+  "Online keresztmetszeti felmérés (10 236 válasz)",
+  "30893363",
+  2019
+ ],
+ "hornsey2020": [
+  "Hornsey és mtsai · Embodied remorse: Physical displays of remorse increase positive responses to public apologies, but have negligible effects on forgiveness",
+  "Hat kísérlet (N = 3818)",
+  "31512916",
+  2020
+ ],
+ "russell2025": [
+  "Russell és mtsai · Examining the dynamic impact of emotional apologies on forgiveness",
+  "Metaanalízis (22 vizsgálat)",
+  "39964537",
+  2025
+ ],
+ "beyens2015": [
+  "Beyens és mtsai · The strength of a remorseful heart: psychological and neural basis of how apology emolliates reactive aggression and promotes forgiveness",
+  "Laboratóriumi kísérlet",
+  "26579005",
+  2015
+ ],
+ "beltranmorillas2019": [
+  "Beltrán-Morillas és mtsai · Partner-Specific Dependency and Guilt as Predictors of Forgiveness in Spanish University Women",
+  "Kísérleti vizsgálat (173 egyetemista nő)",
+  "31023389",
+  2019
+ ],
+ "marazziti2010": [
+  "Marazziti és mtsai · Romantic attachment and subtypes/dimensions of jealousy",
+  "Kérdőíves vizsgálat (100 egészséges fő)",
+  "20835357",
+  2010
+ ],
+ "richter2022": [
+  "Richter és mtsai · Adult Attachment and Personality as Predictors of Jealousy in Romantic Relationships",
+  "Kérdőíves vizsgálat (847 fő)",
+  "35496148",
+  2022
+ ],
+ "pichon2020": [
+  "Pichon és mtsai · A Mixed-Methods Systematic Review: Infidelity, Romantic Jealousy and Intimate Partner Violence against Women",
+  "Szisztematikus áttekintés (51 tanulmány)",
+  "32781565",
+  2020
+ ],
+ "perezdiaz2026": [
+  "Pérez-Díaz és mtsai · Psychological Violence and Attitudes Towards Love in Intimate Partner Relationships Among University Students",
+  "Keresztmetszeti vizsgálat (1118 egyetemista)",
+  "42193643",
+  2026
+ ],
+ "ozeren2025": [
+  "Ozeren · The Relationship Between Attachment Styles and Love Attitudes of Undergraduate Nursing Students",
+  "Keresztmetszeti vizsgálat (335 fő)",
+  "41016051",
+  2025
+ ],
+ "righetti2020": [
+  "Righetti és mtsai · The link between sacrifice and relational and personal well-being: A meta-analysis",
+  "Metaanalízis (82 adathalmaz, N = 32 053)",
+  "32673005",
+  2020
+ ],
+ "horne2020": [
+  "Horne és mtsai · Exclude me, enjoy us? Unmitigated communion and relationship satisfaction across 7 years",
+  "Követéses vizsgálat (1340 pár)",
+  "31829670",
+  2020
+ ],
+ "murray2023": [
+  "Murray · Regulating relationship risk: Partner responsiveness as a safety signal",
+  "Áttekintő tanulmány",
+  "37209625",
+  2023
+ ],
+ "lamotte2017": [
+  "LaMotte és mtsai · Newlyweds' perceptions of partner conflict behaviors and change in intimate safety over time",
+  "Követéses vizsgálat (91 újházas pár)",
+  "27584933",
+  2017
+ ],
+ "rice2020": [
+  "Rice és mtsai · Mind the Gap: Perceived Partner Responsiveness as a Bridge between General and Partner-Specific Attachment Security",
+  "Párokon végzett vizsgálat (472 személy, 236 pár)",
+  "33008093",
+  2020
+ ],
+ "assor2004": [
+  "Assor és mtsai · The emotional costs of parents' conditional regard: a self-determination theory analysis",
+  "Empirikus vizsgálat (két vizsgálat)",
+  "14686884",
+  2004
+ ],
+ "kanatmaymon2016": [
+  "Kanat-Maymon és mtsai · Controlled by Love: The Harmful Relational Consequences of Perceived Conditional Positive Regard",
+  "Három vizsgálat (köztük párokon)",
+  "25773317",
+  2016
+ ],
+ "kappen2018": [
+  "Kappen és mtsai · On the Association Between Mindfulness and Romantic Relationship Satisfaction: the Role of Partner Acceptance",
+  "Három vizsgálat (köztük párokon)",
+  "30294389",
+  2018
+ ],
+ "maisel2009": [
+  "Maisel és Gable · The paradox of received social support: the importance of responsiveness",
+  "Napi élményvizsgálat (67 együtt élő pár)",
+  "19549083",
+  2009
+ ],
+ "stanton2019": [
+  "Stanton és mtsai · Perceived Partner Responsiveness, Daily Negative Affect Reactivity, and All-Cause Mortality: A 20-Year Longitudinal Study",
+  "Követéses vizsgálat (1208 felnőtt, 20 év)",
+  "29916964",
+  2019
+ ],
+ "ryan2000": [
+  "Ryan és Deci · Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being",
+  "Elméleti áttekintés",
+  "11392867",
+  2000
+ ],
+ "aron2000": [
+  "Aron és mtsai · Couples' shared participation in novel and arousing activities and experienced relationship quality",
+  "Kérdőíves vizsgálatok és kísérletek (3 laboratóriumi kísérlet)",
+  "10707334",
+  2000
+ ],
+ "debrot2013": [
+  "Debrot és mtsai · Touch as an interpersonal emotion regulation process in couples' daily lives: the mediating role of psychological intimacy",
+  "Naplóvizsgálat (102 pár)",
+  "23885034",
+  2013
+ ],
+ "holtlunstad2008": [
+  "Holt-Lunstad és mtsai · Influence of a \"warm touch\" support enhancement intervention among married couples on ambulatory blood pressure, oxytocin, alpha amylase, and cortisol",
+  "Véletlen besorolású beavatkozás (34 házaspár)",
+  "18842740",
+  2008
+ ],
+ "laurenceau2005": [
+  "Laurenceau és mtsai · The interpersonal process model of intimacy in marriage: a daily-diary and multilevel modeling approach",
+  "Naplóvizsgálat (96 házaspár, 42 nap)",
+  "15982109",
+  2005
+ ],
+ "gottman1993": [
+  "Gottman · The roles of conflict engagement, escalation, and avoidance in marital interaction: a longitudinal view of five types of couples",
+  "Követéses vizsgálat (73 pár, 4 év)",
+  "8450108",
+  1993
+ ],
+ "walker2011": [
+  "Walker és mtsai · Contempt and defensiveness in couple relationships related to childhood sexual abuse histories for self and partner",
+  "Keresztmetszeti kérdőíves vizsgálat (10 061 pár)",
+  "21198687",
+  2011
+ ],
+ "robbins2005": [
+  "Robbins · ADHD couple and family relationships: enhancing communication and understanding through Imago Relationship Therapy",
+  "Áttekintő cikk esetleírásokkal",
+  "15723423",
+  2005
+ ],
+ "gordon2012": [
+  "Gordon és mtsai · To have and to hold: gratitude promotes relationship maintenance in intimate bonds",
+  "Többmódszeres vizsgálatsorozat (keresztmetszeti, napi, megfigyeléses, követéses)",
+  "22642482",
+  2012
+ ],
+ "brummelman2022": [
+  "Brummelman és mtsai · Parental praise and children's exploration: a virtual reality experiment",
+  "Kísérlet (202 gyerek, 8–12 év)",
+  "35322062",
+  2022
+ ],
+ "hayek2022": [
+  "Hayek és mtsai · Authoritative parenting stimulates academic achievement, also partly via self-efficacy and intention towards getting good grades",
+  "Követéses vizsgálat (345 serdülő, 6 hónap)",
+  "35353817",
+  2022
+ ],
+ "fisher2015": [
+  "Fisher és mtsai · Four broad temperament dimensions: description, convergent validation correlations, and comparison with the Big Five",
+  "Empirikus vizsgálat",
+  "26284018",
+  2015
+ ],
+ "munafo2008": [
+  "Munafò és mtsai · Association of the dopamine D4 receptor (DRD4) gene and approach-related personality traits: meta-analysis and new data",
+  "Metaanalízis",
+  "17574217",
+  2008
+ ],
+ "he2018": [
+  "He és mtsai · Candidate genes for novelty-seeking: a meta-analysis of association studies of DRD4 exon III and COMT Val158Met",
+  "Metaanalízis",
+  "30260901",
+  2018
+ ],
+ "walum2016": [
+  "Walum és mtsai · Statistical and Methodological Considerations for the Interpretation of Intranasal Oxytocin Studies",
+  "Elméleti áttekintés",
+  "26210057",
+  2016
+ ],
+ "gerlach2018": [
+  "Gerlach és mtsai · A robust data-driven approach identifies four personality types across four large data sets",
+  "Empirikus vizsgálat",
+  "31406291",
+  2018
+ ],
+ "chapman2006": [
+  "Chapman és mtsai · Fetal testosterone and empathy: evidence from the empathy quotient (EQ) and the \"reading the mind in the eyes\" test",
+  "Empirikus vizsgálat",
+  "18633782",
+  2006
+ ],
+ "schinka2004": [
+  "Schinka és mtsai · A meta-analysis of the association between the serotonin transporter gene polymorphism (5-HTTLPR) and trait anxiety",
+  "Metaanalízis",
+  "14966478",
+  2004
+ ],
+ "sen2004": [
+  "Sen és mtsai · Meta-analysis of the association between a serotonin transporter promoter polymorphism (5-HTTLPR) and anxiety-related personality traits",
+  "Metaanalízis",
+  "15108187",
+  2004
+ ],
+ "boer2013": [
+  "Boer és Fischer · How and when do personal values guide our attitudes and sociality? Explaining cross-cultural variability in attitude-value linkages",
+  "Metaanalízis (k = 91, N = 30 357, 31 ország)",
+  "23339521",
+  2013
+ ],
+ "nezlek2023": [
+  "Nezlek · The costs of ideological prosociality: Analyses of the European Social Survey from 2002 to 2018 find negative relationships between endorsing universalistic values and well-being and social capital",
+  "Keresztmetszeti elemzés (kilenc ESS-hullám)",
+  "35860853",
+  2023
+ ],
+ "cieciuch2012": [
+  "Cieciuch és Schwartz · The number of distinct basic values and their structure assessed by PVQ-40",
+  "Mérőeszköz-vizsgálat (lengyel minta, N = 10 439)",
+  "22329443",
+  2012
+ ],
+ "bojanowska2021covid": [
+  "Bojanowska és mtsai · Changes in values and well-being amidst the COVID-19 pandemic in Poland",
+  "Követéses vizsgálat (N = 215)",
+  "34525095",
+  2021
+ ],
+ "bauer2012": [
+  "Bauer és mtsai · Cuing consumerism: situational materialism undermines personal and social well-being",
+  "Négy kísérlet",
+  "22427388",
+  2012
+ ],
+ "petrov2026": [
+  "Petrov és mtsai · Values and the Dark Side: Meta-Analysis of Links Between Dark Triad Traits and Personal Values",
+  "Többszintű metaanalízis (34 vizsgálat)",
+  "41973465",
+  2026
+ ],
+ "kirk2017": [
+  "Kirk és mtsai · Can Treatment Adherence Be Improved by Using Rubin's Four Tendencies Framework to Understand a Patient's Response to Expectations",
+  "Áttekintő cikk",
+  "31988954",
+  2017
+ ],
+ "russo2022": [
+  "Russo és mtsai · Activating Self-Transcendence Values to Promote Prosocial Behaviors among Adolescents during the COVID-19 Pandemic: The Moderating Role of Positive Orientation",
+  "Kvázikísérleti vizsgálat",
+  "35383545",
+  2022
+ ],
+ "chmiel2025": [
+  "Chmiel és Kroplewski · Personal Values and Psychological Well-Being Among Emerging Adults: The Mediating Role of Meaning in Life",
+  "Keresztmetszeti vizsgálat",
+  "41008290",
+  2025
+ ],
+ "steindl2015": [
+  "Steindl és mtsai · Understanding Psychological Reactance: New Developments and Findings",
+  "Áttekintő tanulmány",
+  "27453805",
+  2015
+ ],
+ "stok2015": [
+  "Stok és mtsai · Communicating eating-related rules. Suggestions are more effective than restrictions",
+  "Kísérletek (2 vizsgálat)",
+  "25246032",
+  2015
+ ],
+ "ng2012": [
+  "Ng és mtsai · Self-Determination Theory Applied to Health Contexts: A Meta-Analysis",
+  "Metaanalízis (184 adathalmaz)",
+  "26168470",
+  2012
+ ],
+ "toli2016": [
+  "Toli és mtsai · Does forming implementation intentions help people with mental health problems to achieve goals? A meta-analysis of experimental studies with clinical and analogue samples",
+  "Metaanalízis (29 kísérlet)",
+  "25965276",
+  2016
+ ],
+ "burton2018": [
+  "Burton és mtsai · Effectiveness of peers in delivering programs or motivating older people to increase their participation in physical activity: Systematic review and meta-analysis",
+  "Szisztematikus áttekintés és metaanalízis (18 közlemény)",
+  "28535358",
+  2018
+ ],
+ "ophir2009": [
+  "Ophir és mtsai · Cognitive control in media multitaskers",
+  "Kísérleti vizsgálatok",
+  "19706386",
+  2009
+ ],
+ "wiradhany2017": [
+  "Wiradhany és Nieuwenstein · Cognitive control in media multitaskers: Two replication studies and a meta-Analysis",
+  "Két ismétlés és metaanalízis",
+  "28840547",
+  2017
+ ],
+ "saunders1993": [
+  "Saunders és mtsai · Development of the Alcohol Use Disorders Identification Test (AUDIT): WHO Collaborative Project on Early Detection of Persons with Harmful Alcohol Consumption--II",
+  "Kérdőív-fejlesztés",
+  "8329970",
+  1993
+ ],
+ "bush1998": [
+  "Bush és mtsai · The AUDIT alcohol consumption questions (AUDIT-C): an effective brief screening test for problem drinking. Ambulatory Care Quality Improvement Project (ACQUIP). Alcohol Use Disorders Identification Test",
+  "Validációs vizsgálat",
+  "9738608",
+  1998
+ ],
+ "reinert2007": [
+  "Reinert és Allen · The alcohol use disorders identification test: an update of research findings",
+  "Áttekintés",
+  "17250609",
+  2007
+ ],
+ "nadkarni2019": [
+  "Nadkarni és mtsai · Auditing the AUDIT: A systematic review of cut-off scores for the Alcohol Use Disorders Identification Test (AUDIT) in low- and middle-income countries",
+  "Szisztematikus áttekintés",
+  "31349205",
+  2019
+ ],
+ "keyes2010": [
+  "Keyes és mtsai · Stigma and treatment for alcohol disorders in the United States",
+  "Keresztmetszeti vizsgálat",
+  "21044992",
+  2010
+ ],
+ "leeman2014": [
+  "Leeman és mtsai · A brief, critical review of research on impaired control over alcohol use and suggestions for future studies",
+  "Áttekintés",
+  "24117468",
+  2014
+ ],
+ "wetherill2016": [
+  "Wetherill és Fromme · Alcohol-Induced Blackouts: A Review of Recent Clinical Research with Practical Implications and Recommendations for Future Studies",
+  "Szisztematikus áttekintés",
+  "27060868",
+  2016
+ ],
+ "lee2009": [
+  "Lee és mtsai · Alcohol-induced blackout",
+  "Áttekintés",
+  "20049223",
+  2009
+ ],
+ "kaner2018": [
+  "Kaner és mtsai · Effectiveness of brief alcohol interventions in primary care populations",
+  "Cochrane-áttekintés (69 vizsgálat)",
+  "29476653",
+  2018
+ ],
+ "williams2011": [
+  "Williams és mtsai · Alcohol consumption and injury risk: a case-crossover study in Sydney, Australia",
+  "Eset-kereszteződéses vizsgálat (1599 fő)",
+  "21355919",
+  2011
+ ],
+ "hellum2022": [
+  "Hellum és mtsai · \"He is lovely and awful\": The challenges of being close to an individual with alcohol problems",
+  "Kvalitatív interjúvizsgálat (12 fő)",
+  "35308468",
+  2022
+ ],
+ "horne1976": [
+  "Horne és Ostberg · A self-assessment questionnaire to determine morningness-eveningness in human circadian rhythms",
+  "Mérőeszköz-fejlesztés (48 fő)",
+  "1027738",
+  1976
+ ],
+ "zavecz2015": [
+  "Zavecz és mtsai · The psychometric properties of the Hungarian version of the Morningness-Eveningness Questionnaire (MEQ-H): the separate factors of Morning Freshness and Circadian Rhythmicity",
+  "Mérőeszköz-vizsgálat (840 fő)",
+  "26471034",
+  2015
+ ],
+ "wittmann2006": [
+  "Wittmann és mtsai · Social jetlag: misalignment of biological and social time",
+  "Keresztmetszeti vizsgálat (501 fő)",
+  "16687322",
+  2006
+ ],
+ "henderson2019": [
+  "Henderson és mtsai · Associations between social jetlag and mental health in young people: A systematic review",
+  "Szisztematikus áttekintés (7 vizsgálat)",
+  "31387413",
+  2019
+ ],
+ "jones2016": [
+  "Jones és mtsai · Genome-Wide Association Analyses in 128,266 Individuals Identifies New Morningness and Sleep Duration Loci",
+  "Genomszintű asszociációs vizsgálat (128 266 fő)",
+  "27494321",
+  2016
+ ],
+ "adan2012": [
+  "Adan és mtsai · Circadian typology: a comprehensive review",
+  "Áttekintés",
+  "23004349",
+  2012
+ ],
+ "luminet2001": [
+  "Luminet és mtsai · An evaluation of the absolute and relative stability of alexithymia in patients with major depression",
+  "Longitudinális vizsgálat (46 beteg)",
+  "11509895",
+  2001
+ ],
+ "shaw2020": [
+  "Shaw és Zhang · A Rasch Analysis of the Irrational Procrastination Scale (IPS)",
+  "Mérőeszköz-vizsgálat",
+  "33510693",
+  2020
+ ],
+ "guilera2018": [
+  "Guilera és mtsai · Validation of the Spanish version of the Irrational Procrastination Scale (IPS)",
+  "Mérőeszköz-vizsgálat (365 fő)",
+  "29304119",
+  2018
+ ],
+ "svartdal2017": [
+  "Svartdal és Steel · Irrational Delay Revisited: Examining Five Procrastination Scales in a Global Sample",
+  "Mérőeszköz-vizsgálat (4169 fő)",
+  "29163302",
+  2017
+ ],
+ "steel2007": [
+  "Steel · The nature of procrastination: a meta-analytic and theoretical review of quintessential self-regulatory failure",
+  "Metaanalízis és elméleti áttekintés",
+  "17201571",
+  2007
+ ],
+ "rozental2018": [
+  "Rozental és mtsai · Treating Procrastination Using Cognitive Behavior Therapy: A Pragmatic Randomized Controlled Trial Comparing Treatment Delivered via the Internet or in Groups",
+  "Randomizált kontrollált vizsgálat (92 fő)",
+  "29530258",
+  2018
+ ],
+ "sirois2026": [
+  "Sirois és Monaghan · Procrastination, stress, and self-rated health: A multi-sample meta-analysis",
+  "Metaanalízis (36 minta)",
+  "42569817",
+  2026
+ ],
+ "rodebaugh2004": [
+  "Rodebaugh és mtsai · More information from fewer questions: the factor structure and item properties of the original and brief fear of negative evaluation scale",
+  "Mérőeszköz-vizsgálat",
+  "15222813",
+  2004
+ ],
+ "sinclair2010": [
+  "Sinclair és mtsai · Psychometric properties of the Rosenberg Self-Esteem Scale: overall and across demographic groups living within the United States",
+  "Mérőeszköz-vizsgálat (503 amerikai felnőtt)",
+  "20164106",
+  2010
+ ],
+ "orth2012": [
+  "Orth és mtsai · Life-span development of self-esteem and its effects on important life outcomes",
+  "Követéses vizsgálat (1824 fő, 12 év)",
+  "21942279",
+  2012
+ ],
+ "sowislo2013": [
+  "Sowislo és Orth · Does low self-esteem predict depression and anxiety? A meta-analysis of longitudinal studies",
+  "Metaanalízis (77 + 18 vizsgálat)",
+  "22730921",
+  2013
+ ],
+ "baumeister2003": [
+  "Baumeister és mtsai · Does High Self-Esteem Cause Better Performance, Interpersonal Success, Happiness, or Healthier Lifestyles?",
+  "Szisztematikus áttekintés",
+  "26151640",
+  2003
+ ],
+ "luszczynska2005": [
+  "Luszczynska és mtsai · The general self-efficacy scale: multicultural validation studies",
+  "Mérőeszköz-vizsgálat (3 ország, 1933 fő)",
+  "16285214",
+  2005
+ ],
+ "weeks2005": [
+  "Weeks és mtsai · Empirical validation and psychometric evaluation of the Brief Fear of Negative Evaluation Scale in patients with social anxiety disorder",
+  "Mérőeszköz-vizsgálat (klinikai minta)",
+  "16029105",
+  2005
+ ],
+ "carleton2007": [
+  "Carleton és mtsai · Social anxiety and fear of negative evaluation: construct validity of the BFNE-II",
+  "Mérőeszköz-vizsgálat",
+  "16675196",
+  2007
+ ],
+ "carleton2006": [
+  "Carleton és mtsai · Brief fear of negative evaluation scale-revised",
+  "Mérőeszköz-vizsgálat (385 egyetemista)",
+  "16688736",
+  2006
+ ],
+ "topp2015": [
+  "Topp és mtsai · The WHO-5 Well-Being Index: a systematic review of the literature",
+  "Szisztematikus áttekintés (213 közlemény)",
+  "25831962",
+  2015
+ ],
+ "nguyen2024": [
+  "Nguyen és mtsai · Subjective Well-Being Population Norms and Inequalities in Hungary: A Large Cross-Sectional, Internet-Based Survey",
+  "Keresztmetszeti vizsgálat (2001 magyar felnőtt)",
+  "38641059",
+  2024
+ ],
+ "hughes2004": [
+  "Hughes és mtsai · A Short Scale for Measuring Loneliness in Large Surveys: Results From Two Population-Based Studies",
+  "Mérőeszköz-fejlesztés (UCLA-3)",
+  "18504506",
+  2004
+ ],
+ "espie2014": [
+  "Espie és mtsai · The Sleep Condition Indicator: a clinical screening tool to evaluate insomnia disorder",
+  "Mérőeszköz-fejlesztés (30 941 fő)",
+  "24643168",
+  2014
+ ],
+ "johns1991": [
+  "Johns · A new method for measuring daytime sleepiness: the Epworth sleepiness scale",
+  "Mérőeszköz-fejlesztés (180 fő)",
+  "1798888",
+  1991
+ ],
+ "johns1992": [
+  "Johns · Reliability and factor analysis of the Epworth Sleepiness Scale",
+  "Megbízhatósági vizsgálat",
+  "1519015",
+  1992
+ ],
+ "rosenthal2008": [
+  "Rosenthal és Dolan · The Epworth sleepiness scale in the identification of obstructive sleep apnea",
+  "Retrospektív esetvizsgálat (268 fő)",
+  "18477888",
+  2008
+ ],
+ "qaseem2016": [
+  "Qaseem és mtsai · Management of Chronic Insomnia Disorder in Adults: A Clinical Practice Guideline From the American College of Physicians",
+  "Klinikai irányelv",
+  "27136449",
+  2016
+ ],
+ "riemann2017": [
+  "Riemann és mtsai · European guideline for the diagnosis and treatment of insomnia",
+  "Klinikai irányelv",
+  "28875581",
+  2017
+ ],
+ "tylka2015": [
+  "Tylka és Wood-Barcalow · The Body Appreciation Scale-2: item refinement and psychometric evaluation",
+  "Mérőeszköz-vizsgálat (820 nő, 767 férfi, 3 vizsgálat)",
+  "25462882",
+  2015
+ ],
+ "tylka2022": [
+  "Tylka és mtsai · Short forms of the Body Appreciation Scale-2 (BAS-2SF): Item selection and psychometric evaluation",
+  "Mérőeszköz-vizsgálat (5 vizsgálat, 3114 fő)",
+  "35427857",
+  2022
+ ],
+ "swami2023": [
+  "Swami és mtsai · Body appreciation around the world: Measurement invariance of the Body Appreciation Scale-2 (BAS-2) across 65 nations, 40 languages, gender identities, and age",
+  "Keresztkulturális mérésinvariancia-vizsgálat",
+  "37582318",
+  2023
+ ],
+ "linardon2022": [
+  "Linardon és mtsai · Body appreciation and its psychological correlates: A systematic review and meta-analysis",
+  "Szisztematikus áttekintés és metaanalízis (240 közlemény)",
+  "35878528",
+  2022
+ ],
+ "diener1985": [
+  "Diener és mtsai · The Satisfaction With Life Scale",
+  "Mérőeszköz-vizsgálat",
+  "16367493",
+  1985
+ ],
+ "pavot1991": [
+  "Pavot és mtsai · Further validation of the Satisfaction with Life Scale: evidence for the cross-method convergence of well-being measures",
+  "Mérőeszköz-vizsgálat (2 vizsgálat)",
+  "1920028",
+  1991
+ ],
+ "esnaola2017": [
+  "Esnaola és mtsai · Measurement invariance of the Satisfaction With Life Scale (SWLS)by country, gender and age",
+  "Mérésinvariancia-vizsgálat (701 serdülő)",
+  "29048324",
+  2017
+ ],
+ "scheier1994": [
+  "Scheier és mtsai · Distinguishing optimism from neuroticism (and trait anxiety, self-mastery, and self-esteem): a reevaluation of the Life Orientation Test",
+  "Mérőeszköz-vizsgálat",
+  "7815302",
+  1994
+ ],
+ "scheier2021": [
+  "Scheier és mtsai · Optimism versus pessimism as predictors of physical health: A comprehensive reanalysis of dispositional optimism research",
+  "Metaanalízis",
+  "32969677",
+  2021
+ ],
+ "kim2017": [
+  "Kim és mtsai · Optimism and Cause-Specific Mortality: A Prospective Cohort Study",
+  "Követéses kohorszvizsgálat",
+  "27927621",
+  2017
+ ],
+ "kwon2013": [
+  "Kwon és mtsai · The smartphone addiction scale: development and validation of a short version for adolescents",
+  "Mérőeszköz-vizsgálat",
+  "24391787",
+  2013
+ ],
+ "augner2023": [
+  "Augner és mtsai · The association between problematic smartphone use and symptoms of anxiety and depression-a meta-analysis",
+  "Metaanalízis",
+  "34585243",
+  2023
+ ],
+ "yang2020": [
+  "Yang és mtsai · Association of problematic smartphone use with poor sleep quality, depression, and anxiety: A systematic review and meta-analysis",
+  "Szisztematikus áttekintés és metaanalízis",
+  "31757638",
+  2020
+ ],
+ "symonds2007": [
+  "Symonds és mtsai · Development and validation of a premature ejaculation diagnostic tool",
+  "Eszközfejlesztési és validációs vizsgálat (292+309+701 fő)",
+  "17275165",
+  2007
+ ],
+ "symonds2007b": [
+  "Symonds és mtsai · Further evidence of the reliability and validity of the premature ejaculation diagnostic tool",
+  "Validációs vizsgálat (102 fő)",
+  "17568761",
+  2007
+ ],
+ "serefoglu2009": [
+  "Serefoglu és mtsai · Turkish validation of the premature ejaculation diagnostic tool and its association with intravaginal ejaculatory latency time",
+  "Validációs vizsgálat (94+88 fő)",
+  "19020523",
+  2009
+ ],
+ "serefoglu2014": [
+  "Serefoglu és mtsai · An evidence-based unified definition of lifelong and acquired premature ejaculation: report of the second International Society for Sexual Medicine Ad Hoc Committee for the Definition of Premature Ejaculation",
+  "Szakmai konszenzusjelentés",
+  "24848805",
+  2014
+ ],
+ "rosen2008": [
+  "Rosen és Althof · Impact of premature ejaculation: the psychological, quality of life, and sexual relationship consequences",
+  "Áttekintés (11 megfigyeléses vizsgálat)",
+  "18422496",
+  2008
+ ],
+ "cooper2015": [
+  "Cooper és mtsai · Behavioral Therapies for Management of Premature Ejaculation: A Systematic Review",
+  "Szisztematikus áttekintés (10 RCT, 521 fő)",
+  "26468381",
+  2015
+ ],
+ "mark2014": [
+  "Mark és mtsai · A psychometric comparison of three scales and a single-item measure to assess sexual satisfaction",
+  "Pszichometriai összehasonlítás (425 fő)",
+  "24112135",
+  2014
+ ],
+ "vasconcelos2024": [
+  "Vasconcelos és mtsai · Associations between sexual health and well-being: a systematic review",
+  "Szisztematikus áttekintés (63 vizsgálat)",
+  "39611198",
+  2024
+ ],
+ "bernstein1986": [
+  "Bernstein és Putnam · Development, reliability, and validity of a dissociation scale",
+  "Eszközfejlesztési vizsgálat",
+  "3783140",
+  1986
+ ],
+ "saggino2020": [
+  "Saggino és mtsai · Improving the psychometric properties of the dissociative experiences scale (DES-II): a Rasch validation study",
+  "Rasch-vizsgálat (320 fő)",
+  "31910829",
+  2020
+ ],
+ "davis2016": [
+  "Davis és mtsai · Thankful for the little things: A meta-analysis of gratitude interventions",
+  "Metaanalízis",
+  "26575348",
+  2016
+ ],
+ "cousin2020": [
+  "Cousin és mtsai · Psychometrics of the Gratitude Questionnaire-6 in African-Americans at Risk for Cardiovascular Disease",
+  "Pszichometriai vizsgálat (298 fő)",
+  "32441224",
+  2020
+ ],
+ "laracabrera2020": [
+  "Lara-Cabrera és mtsai · Psychometric properties of the Five-item World Health Organization Well-being Index used in mental health services: Protocol for a systematic review",
+  "Szisztematikus áttekintési protokoll",
+  "32510656",
+  2020
+ ],
+ "pedersen2026": [
+  "Pedersen és mtsai · Construct Validity of the Perceived Stress Scale 4 in a Norwegian Adult ADHD Community Population",
+  "Mérőeszköz-vizsgálat (423 fő)",
+  "40958202",
+  2026
+ ],
+ "spitzer2006": [
+  "Spitzer és mtsai · A brief measure for assessing generalized anxiety disorder: the GAD-7",
+  "Mérőeszköz-fejlesztés (2740 felnőtt, 15 alapellátó rendelő)",
+  "16717171",
+  2006
+ ],
+ "kroenke2007": [
+  "Kroenke és mtsai · Anxiety disorders in primary care: prevalence, impairment, comorbidity, and detection",
+  "Kritériumstandard vizsgálat (965 beteg)",
+  "17339617",
+  2007
+ ],
+ "akturk2025": [
+  "Aktürk és mtsai · Generalized Anxiety Disorder 7-item (GAD-7) and 2-item (GAD-2) scales for detecting anxiety disorders in adults",
+  "Cochrane-áttekintés (48 vizsgálat, 19 228 résztvevő)",
+  "40130828",
+  2025
+ ],
+ "hertenstein2019": [
+  "Hertenstein és mtsai · Insomnia as a predictor of mental disorders: A systematic review and meta-analysis",
+  "Szisztematikus áttekintés és metaanalízis (13 vizsgálat)",
+  "30537570",
+  2019
+ ],
+ "trauer2015": [
+  "Trauer és mtsai · Cognitive Behavioral Therapy for Chronic Insomnia: A Systematic Review and Meta-analysis",
+  "Szisztematikus áttekintés és metaanalízis (20 vizsgálat, 1162 fő)",
+  "26054060",
+  2015
+ ],
+ "deng2023": [
+  "Deng és mtsai · The association between loneliness and sleep quality among older adults: A systematic review and meta-analysis",
+  "Szisztematikus áttekintés és metaanalízis (16 vizsgálat)",
+  "36470104",
+  2023
+ ],
+ "baglioni2011": [
+  "Baglioni és mtsai · Insomnia as a predictor of depression: a meta-analytic evaluation of longitudinal epidemiological studies",
+  "Metaanalízis (21 vizsgálat)",
+  "21300408",
+  2011
+ ],
+ "kroenke2001": [
+  "Kroenke és mtsai · The PHQ-9: validity of a brief depression severity measure",
+  "Mérőeszköz-vizsgálat (6000 fő)",
+  "11556941",
+  2001
+ ],
+ "simon2013": [
+  "Simon és mtsai · Does response on the PHQ-9 Depression Questionnaire predict subsequent suicide attempt or suicide death?",
+  "Követéses vizsgálat (84 418 járóbeteg)",
+  "24036589",
+  2013
+ ],
+ "rossom2017": [
+  "Rossom és mtsai · Suicidal ideation reported on the PHQ9 and risk of suicidal behavior across age groups",
+  "Követéses vizsgálat (297 290 járóbeteg)",
+  "28319695",
+  2017
+ ],
+ "manea2012": [
+  "Manea és mtsai · Optimal cut-off score for diagnosing depression with the Patient Health Questionnaire (PHQ-9): a meta-analysis",
+  "Metaanalízis (18 vizsgálat)",
+  "22184363",
+  2012
+ ],
+ "brown2013fmri": [
+  "Brown és mtsai · Neural correlates of four broad temperament dimensions: testing predictions for a novel construct of personality",
+  "Empirikus vizsgálat",
+  "24236043",
+  2013
+ ],
+ "zhang2022sex": [
+  "Zhang és mtsai · Female Sexual Assertiveness and Sexual Satisfaction Among Chinese Couples in Hong Kong: A Dyadic Approach",
+  "Párokon végzett vizsgálat (reprezentatív hongkongi minta)",
+  "33528275",
+  2022
+ ],
+ "baer2006tp": [
+  "Baer és Oldham · The curvilinear relation between experienced creative time pressure and creativity: moderating effects of openness to experience and support for creativity",
+  "Munkahelyi vizsgálat",
+  "16834519",
+  2006
+ ],
+ "forster2021": [
+  "Forster és mtsai · Experimental evidence that apologies promote forgiveness by communicating relationship value",
+  "Kísérleti vizsgálat",
+  "34162912",
+  2021
+ ],
+ "komiya2018": [
+  "Komiya és mtsai · Providing compensation promotes forgiveness for replaceable, but not irreplaceable, losses",
+  "Empirikus vizsgálat",
+  "29083269",
+  2018
+ ],
+ "schumann2014": [
+  "Schumann és Dweck · Who accepts responsibility for their transgressions?",
+  "Empirikus vizsgálat",
+  "25252938",
+  2014
+ ],
+ "schumann2010": [
+  "Schumann és Ross · Why women apologize more than men: gender differences in thresholds for perceiving offensive behavior",
+  "Empirikus vizsgálat",
+  "20855900",
+  2010
+ ],
+ "jakubiak2017": [
+  "Jakubiak és Feeney · Affectionate Touch to Promote Relational, Psychological, and Physical Well-Being in Adulthood: A Theoretical Model and Review of the Research",
+  "Elméleti áttekintés",
+  "27225036",
+  2017
+ ],
+ "jakubiak2019": [
+  "Jakubiak és Feeney · Hand-in-Hand Combat: Affectionate Touch Promotes Relational Well-Being and Buffers Stress During Conflict",
+  "Kísérleti vizsgálat",
+  "35078290",
+  2019
+ ],
+ "witvliet2020": [
+  "Witvliet és mtsai · Apology and Restitution: The Psychophysiology of Forgiveness After Accountable Relational Repair Responses",
+  "Kísérleti vizsgálat",
+  "32231606",
+  2020
+ ],
+ "cohen2015hug": [
+  "Cohen és mtsai · Does hugging provide stress-buffering social support? A study of susceptibility to upper respiratory infection and illness",
+  "Empirikus vizsgálat",
+  "25526910",
+  2015
  ]
 }

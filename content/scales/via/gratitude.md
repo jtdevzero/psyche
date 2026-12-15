@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] Szerda reggel a lépcsőházban valaki tartja neked az ajtót, a pékségben pontosan azt a kiflit kapod, amit szeretsz, a telefonodon pedig ott egy üzenet egy régi barátodtól. Ebből a három apróságból az ember vagy semmit nem lát, vagy kerek, jó reggelt. A hála ennek az észrevételnek és a viszonzásnak a készsége.
 
-[modell] A VIA-osztályozás a hálát a transzcendencia erénycsoportjába sorolja: a jó dolgok felismerése, megbecsülése és megköszönése. A helyi rövid változat három állítást kérdez: mennyi mindenre érzel hálát, mennyire mondasz köszönetet a segítőidnek, és megállsz-e tudatosan észrevenni a jót. A pontszám 3 és 15 között van.
+[modell] A VIA a hálát a transzcendencia erényei közé teszi: a jó észrevétele, értékelése és megköszönése tartozik ide. A helyi, rövid változat azt kérdezi, hány dologra érzel hálát, mondasz-e köszönetet a segítőidnek, és megállsz-e szándékosan észrevenni a jót. A pontszám 3 és 15 között van.
 
 [magyarázat] Magas érték nem azt jelenti, hogy könnyű az életed, alacsony pedig nem azt, hogy hálátlan vagy. Lehet, hogy most éppen nincs kapacitásod a körülnézésre.
 
@@ -22,11 +22,11 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-A „Hála” a repó VIA-72 rövidített, modell-alapú változatának egyik alskálája: huszonnégy erősség, mindegyikhez három állítás, 1-től (egyáltalán nem jellemző) 5-ig (nagyon jellemző) értékelve. A hálánál az összeg három állításból adódik: a sokféle dolog iránti hálából, a köszönetmondás szokásából és a jó dolgok tudatos észrevételéből. Fordított tétel nincs. Ez nem a hivatalos VIA-IS tételkészlete, ezért az egyezést vele nem állítjuk, a magyar változat validációját nem találtam.
+Az oldalon futó VIA-72 huszonnégy erősséget kérdez, mindegyiket három mondattal, ötfokú jellemzőségi skálán. A hála összege a három válaszból jön: a sokféle dolog iránt érzett hálából, a köszönet kimondásából és a jó tudatos észrevételéből. Egyik mondat sem fordított. A tételkészlet rövidített, saját összeállítású, ezért a hivatalos VIA-IS-sel való azonosságot nem állítom, és a magyar változat validációját nem találtam.
 
-A skála nem méri, mennyire vagy valóban hálás ember másoknak, csak azt, mennyire írod le így magad. Nem derül ki belőle, hogy a hálád őszinte-e, vagy udvariassági szokás, és az sem, mennyi nehézséget hordasz közben. Három tételnél egy pont különbség már komoly elmozdulás az összegben, a kis eltéréseknek (például 10 és 11) nincs jelentése. A pontszám erősségek közötti sorrendet ad az adott időpillanatban, nem erkölcsi minősítést.
+A skála nem méri, mennyire vagy valóban hálás ember másoknak, csak azt, mennyire írod le így magad. Nem derül ki belőle, hogy a hálád őszinte-e, vagy udvariassági szokás, és az sem, mennyi nehézséget hordasz közben. Mivel csak három válaszból áll össze az érték, a 10 és 11 közti különbség zaj. A pontszám erősségek közötti sorrendet ad az adott időpillanatban, nem erkölcsi minősítést.
 
-A sávhatárok a felület saját megállapodásai, nem publikált normák.
+A sávokat itt a felület húzza meg, nem szakirodalmi norma.
 
 ## Hogyan működik {d}
 
@@ -40,7 +40,7 @@ A sávhatárok a felület saját megállapodásai, nem publikált normák.
 
 ## Honnan alakulhat ki {d}
 
-A kérdőívből nem derül ki, hogy a te hálád hogyan formálódott. Az alábbi utak keveredhetnek, és lehet, hogy egyik sem illik rád.
+A kérdőív nem tudja megmondani, mi alakította a te hálád. Négy lehetséges ösvényt vázolok, ezek keveredhetnek.
 
 [magyarázat] Az egyik út a minta: aki gyerekként azt látta, hogy felnőttek köszönetet mondanak, megemlítik, mi sikerült, az könnyebben beépíti a gesztust. A másik a tapasztalt segítség: ha tudod, hogy valaki odafigyelt rád, és ez neked fontos volt, a hála természetesen előjön. A harmadik a figyelem edzése: aki gyakorolja, hogy észreveszi a jót, az idővel gyakrabban talál rá. A negyedik a nehézségből tanult megbecsülés: egy betegség, egy veszteség után sokan újra látják, mi az, ami van.
 
@@ -101,7 +101,7 @@ A fenntartó kör kétféle lehet. Az építő változatban a kimondott köszön
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A pontszám 3 és 15 között van (három tétel, egyenként 1–5). A sávok helyi konvenció, nem publikált normák.
+A pontszám három válasz összege, így 3 és 15 közt fut; a határokat a felület állapította meg.
 
 **3–6.** Az utóbbi időszakban kevésbé jelent meg nálad a hála mint gyakori élmény vagy szokás. Ez lehet az aktuális terhelés, fáradtság, vagy egyszerűen más erősségeid vannak előtérben.
 
@@ -113,7 +113,7 @@ A VIA logikája szerint érdekesebb az, hogy a hála a te 24 erősséged közöt
 
 ## Esetek
 
-Márk, Ágota és Tibor kitalált szereplők. Három lehetséges kép, a tied más is lehet.
+Márk, Ágota és Tibor nem létező emberek; három lehetséges élethelyzet, amelyhez a tiéd nem kell hasonlítson.
 
 ### Márk, 33 éves, ápoló
 
@@ -164,7 +164,7 @@ Mit érdemes megfigyelni? A kínos érzés nem jelent hiányt, csak szokatlansá
 
 [kérdés] Mikor volt kínos megköszönni valamit, és miért?
 
-**Mit mutat a három történet együtt?** Három különböző okból váltak el a skála számától a mindennapi élmények: fáradtság, elhallgatás, kínosság.
+**Közös szál.** A fáradtság, az elhallgatás és a kínosság három külön oka lehet annak, hogy a szám és a mindennapi élmény elválik.
 
 ## Kommunikációs példák
 
@@ -177,7 +177,7 @@ Lehetséges mondatok, nem előírások.
 
 ## Gyakorlatok
 
-Négy lehetséges próba. Ha a gyakorlat feszültséget, bűntudatot vagy lehangoltságot erősít, rövidítsd vagy hagyd abba.
+Négy kísérlet következik. Ha bármelyik nyomást, bűntudatot vagy lehangoltságot szül, vedd rövidebbre, vagy fejezd be.
 
 ### 1. Esti három
 
@@ -213,7 +213,7 @@ Séta közben nevezz meg magadban öt apróságot, amit jónak találsz.
 
 ## Mikor érdemes segítséget kérni?
 
-A hála-pontszámból semmi nem következik a segítségkérésre. Ha viszont tartósan nem érzel örömet, a jó dolgok nem érnek el hozzád, kimerült vagy, vagy az életed értelmetlennek tűnik, beszélj háziorvossal vagy pszichológussal. Ha önsértő vagy öngyilkossági gondolatok jelennek meg, azonnal fordulj valakihez: a 116-123-as Lelki Elsősegély-szám bármikor hívható, közvetlen veszélyben a 112.
+Maga a hálaszám nem ok a szakemberhez fordulásra. Ha viszont hetek óta semmi nem esik jól, a jó dolgok elsiklanak melletted, vagy kilátástalannak látod az életed, keress meg egy háziorvost vagy pszichológust. Ha eszedbe jut, hogy ártasz magadnak, ne várj: a Lelki Elsősegély vonala, a 116-123 hívható, és közvetlen életveszélyben a 112 a megfelelő szám.
 
 ## Szakirodalom és korlátok {d}
 
@@ -221,4 +221,4 @@ A hála-pontszámból semmi nem következik a segítségkérésre. Ha viszont ta
 
 [magyarázat] Az eredmények csoportszintűek és sokszor önbeszámolóra épülnek; a hatásméret mérsékelt, és a kutatások többségében az intervenciók módja eltér.
 
-A VIA-osztályozás eredete Peterson és Seligman (2004) könyve, ezt nem PubMed-forrásként kezeljük. A helyi skála három tételből áll, a hivatalos VIA-IS-sel való egyezés nem állítható, a magyar validációját nem találtam, a sávok házi megállapodások, a szöveget szakember nem lektorálta. Nem diagnózis.
+Korlát: három tétel, saját összeállítás, normák nélkül; a hála nem diagnózis, és a szöveget szakember még nem nézte át. A hivatalos VIA-IS-sel való egyezés nem állítható.

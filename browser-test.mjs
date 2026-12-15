@@ -205,14 +205,12 @@ try{
   }
   assert.equal(replies.size,3)
  }
- await view('chapter9/tas/DIF','.reader9')
- assert.equal(await page.locator('.reader9 summary').count(),15)
- await page.waitForSelector('.reader9 details:first-child small:nth-of-type(2)')
+ await view('chapter9/tas/DIF','#md10')
+ // a három szint és a tartalomjegyzék: részletes teszt a tests/browser-chapter-test.mjs-ben
  await page.click('[data-depth10="0"]')
- assert.ok(await page.isVisible('#short10'))
- assert.ok(!await page.isVisible('.reader9'))
+ assert.ok(await page.locator('#md10 > section:not([hidden])').count()>=1)
  await page.click('[data-depth10="2"]')
- assert.equal(await page.locator('.reader9 details[open]').count(),15)
+ assert.ok(await page.locator('#md10 > section:not([hidden])').count()>=15)
  // a három Markdown-mintafejezet (ysq.ed/ab/ma) részletes tesztje: tests/browser-chapter-test.mjs
  await view('chapter9/ysq/ma/deep','#md10')
  await view('library10','#filter10')

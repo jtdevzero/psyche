@@ -14,19 +14,19 @@ updated: 2026-12-15
 
 [példa] A családi ebéd közepén leég a rántott hús, a füstjelző felsír, apád pedig komoly arccal közli, hogy ez a ház hivatalos tűzgyakorlata. Az asztal nevet, a feszültség elpárolog. Valaki a helyzetet nem megúszta, hanem átlátta.
 
-[modell] A VIA a humort a transzcendencia erénycsoportjába sorolja: a nevettetés, a játékosság és a könnyed nézőpont erőssége. A helyi változat három állítást tartalmaz: szereted megnevettetni az embereket, a humor fontos része az életednek, és játékos vagy. Az összeg 3 és 15 között van.
+[modell] A VIA a humort a transzcendencia erénycsoportjába sorolja, és a nevettetés, a játékosság és a könnyed nézőpont erőségeként írja le. Az itteni változat három mondatot ad: szeretsz másokat megnevettetni, a humor fontos része az életednek, és játékos vagy. Ezek összege 3 és 15 közé esik, és egyik tétel sem szól arról, hogy milyen típusú a humorod.
 
-[magyarázat] A pontszám a humor szerepét mutatja az önképedben, nem azt, hogy tényleg vicces vagy-e. Alacsony érték mellett is lehet finom a humorérzéked.
+[magyarázat] A szám azt mutatja, mekkora szerepet kap a humor az önképedben, nem azt, hogy valóban vicces vagy-e. Alacsony érték mellett is lehet finom, száraz humorérzéked, amely nem keres közönséget.
 
-[kérdés] Kit tudsz a legkönnyebben megnevettetni, és mit tesz ez veled?
+[kérdés] Kit tudsz a legkönnyebben megnevettetni, és mit érzel közben te magad, mielőtt a nevetés megszületik?
 
 ## Mit mér a skála, és mit nem {d}
 
-A „Humor” a VIA-72 helyi, rövidített változatának alskálája: három állítás, egyenként 1–5, fordított tétel nélkül. Nem a hivatalos VIA-IS tételkészlete, az egyezését vele nem állítjuk; a magyar változat validációját nem találtam.
+A humor három önjellemző mondatból áll, ötfokú skálán, fordított tétel nélkül. A készlet a VIA-72 rövidített, helyi összeállítása, tehát a hivatalos VIA-IS-sel nem azonosítható, és magyar validációját nem találtam.
 
 A tételek a nevettetésre, a humor fontosságára és a játékosságra kérdeznek. Nem különböztetik meg a humor stílusait: a barátságos, az önerősítő, a gúnyoló és az önlekicsinylő humor ugyanazt a pontot adhatja. Ez fontos, mert a kutatás szerint a stílus számít. A skála nem mér humorképességet, szellemességet vagy mások nevetését.
 
-Három tételnél egy pont is nagyot mozdít az összegen. A sávok helyi megállapodások, nem publikált normák.
+Három válasznál egyetlen pont is látványos elmozdulás. A sávok csupán itteni felosztások, nem norma.
 
 ## Hogyan működik {d}
 
@@ -40,7 +40,7 @@ Három tételnél egy pont is nagyot mozdít az összegen. A sávok helyi megál
 
 ## Honnan alakulhat ki {d}
 
-A kérdőív nem mutatja meg, nálad hogyan alakult a humor. Az alábbiak feltételezések, keveredhetnek.
+Hogy nálad miből lett a humor, azt a kérdőív nem mutatja. Az alábbi négy lehetőség csak feltevés, és keveredhetnek.
 
 [magyarázat] Egyik út a minta: ha otthon nevettek, könnyebb a játékosság. Másik a szerep: sok gyerek a nevetésen át kapott figyelmet vagy oldotta a családi feszültséget. Harmadik a temperamentum és a szóbeli ügyesség. Negyedik a közeg: baráti kör, munkahely, ahol a vicc a közös nyelv.
 
@@ -101,7 +101,7 @@ A fenntartó kör építő változata: a nevetés közelséget hoz, a közelség
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A pontszám 3–15 (három tétel, egyenként 1–5). A sávok helyi konvenciók.
+Az érték 3 és 15 között mozog; a három sáv helyi megegyezés.
 
 **3–6.** A humor jelenleg ritkán áll az előtérben. Ez lehet temperamentum, nehéz időszak vagy az, hogy a komolyabb hangot érzed sajátodnak.
 
@@ -164,7 +164,7 @@ Mit érdemes megfigyelni? A humor visszatérhet, ha tér kap.
 
 [kérdés] Melyik régi történetedet mesélnéd el szívesen?
 
-**Mit mutat a három történet együtt?** A humor lehet terhes szerep, bántó stílus vagy csendes erő.
+**Mi a közös?** Ugyanaz a nevetés lehet teher (Réka), bántás (Gábor) vagy halk erő (Margit).
 
 ## Kommunikációs példák
 
@@ -175,7 +175,7 @@ Mit érdemes megfigyelni? A humor visszatérhet, ha tér kap.
 
 ## Gyakorlatok
 
-Négy lehetséges próba. Ha a gyakorlat kínos vagy fájdalmas, rövidítsd.
+Négy kísérlet. Ha valamelyik kínos vagy fájdalmas, rövidítsd, vagy hagyd ki.
 
 ### 1. Nevetés-napló
 
@@ -211,7 +211,7 @@ Csinálj valami értelmetlenül játékosat: rajzolj, énekelj, játssz.
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a humor mögött tartós szomorúság, üresség vagy szégyen áll, ha a viccelődés a fájdalom elől menekülés, vagy ha az öröm teljesen eltűnt, beszélj háziorvossal vagy pszichológussal. Önsértő vagy öngyilkossági gondolatnál hívd a Lelki Elsősegély 116-123-as számát, közvetlen veszélyben a 112-t.
+Ha a nevetés mögött hetek óta szomorúság, üresség vagy szégyen van, a viccelődés már csak a fájdalom elől való menekülés, vagy az öröm teljesen kiveszett, érdemes szólni háziorvosnak vagy pszichológusnak. Ha az életed vagy a biztonságod forog kockán: 112; ha magad bántására gondolsz, a 116-123 Lelki Elsősegély segít.
 
 ## Szakirodalom és korlátok {d}
 
@@ -219,4 +219,4 @@ Ha a humor mögött tartós szomorúság, üresség vagy szégyen áll, ha a vic
 
 [magyarázat] Az eredmények csoportszintűek, keresztmetszetiek, önbeszámolóra épülnek, és nem a háromtételes helyi skálára vonatkoznak.
 
-A helyi skála rövid, modell-alapú, nem a hivatalos VIA-IS; a magyar validációját nem találtam. A sávok házi megállapodások, a szöveget szakember nem lektorálta. Nem diagnózis.
+Végső korlát: három önjellemző mondat, norma nélkül, humorstílust nem különít el; szakmai lektorálás hiányzik, és a pontszám nem diagnózis.

@@ -145,6 +145,11 @@ Zsófi a költözés után nem ismer senkit. A játszótéren elköszön, de nem
 
 [példa] Itt a kezdeményezés társas kockázat: az első mondat tétje a közösségi tartozás.
 
+A játszótéren egy másik anya odaszól:
+
+> „Ti is a Kert utcában laktok? Mi a tizenkettesben.”
+> „Igen, a hatosban. Zsófi vagyok.”
+
 Egy másik anya megszólítja őt, majd egy hét múlva Zsófi visszaír egy üzenetet. A következő héten egy rövid kávéra hívja.
 
 Érdemes észrevenni: Az első lépés nem mindig Zsófié; de a válasz a sajátja.

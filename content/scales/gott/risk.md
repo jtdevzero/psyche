@@ -26,7 +26,7 @@ A tizenkét állítás négy hármasra oszlik, mindegyik egy lovasnak felel meg.
 
 A skála a saját szerepedre kérdez, nem a párodéra. Ez fontos, mert a legtöbb ember a másik hibáit látja élesebben, és a sajátját nehezebben. A magas önjellemzett érték ugyanakkor nem mutatja meg, hogy a vitákban valóban így viselkedsz-e, csak azt, hogyan látod magad. Az állítások a modell elemeire íródtak; ez nem a Gottman Intézet vizsgálata vagy kérdőíve, és a magyar vagy bármely más mintán mért pszichometriai adatot nem találtam hozzá.
 
-Nem mér bántalmazást. Ha a kapcsolatban fenyegetés, megfélemlítés, kontroll vagy fizikai erőszak van, az nem „kommunikációs minta”, és nem oldható meg azzal, hogy a bántalmazott fél jobban kommunikál. Ilyenkor szakmai és biztonsági segítség kell, nem a kérdőív pontszáma. A kockázati sávokat mi húztuk meg, klinikai érték nincs mögöttük.
+Nem mér bántalmazást. Ha a kapcsolatban fenyegetés, megfélemlítés, kontroll vagy fizikai erőszak van, az nem „kommunikációs minta”, és nem oldható meg azzal, hogy a bántalmazott fél jobban kommunikál. Ilyenkor szakmai és biztonsági segítség kell, nem a kérdőív pontszáma. A kockázati tartományokat kényelmi okból vettük fel; nem hivatalos határértékek.
 
 ## Hogyan működik {d}
 
@@ -118,7 +118,7 @@ Leggyakrabban az ismétlődő témák (házimunka, pénz, a rokonok, a gyerekek)
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A kockázati átlagot három sávra osztottuk: 2,5 alatt, 2,5–3,4, 3,5-től. Helyi megegyezés, nem klinikai érték.
+Az átlagot három tartományra bontottuk: 2,5 alatt, 2,5 és 3,4 között, 3,5-től fölfelé. Ez csak egy gyakorlati beosztás.
 
 **Alacsony (2,5 alatt).** A négy minta ritkán jelenik meg a vitáidban. Ez jó alap a javításhoz, de ne vedd magától értetődőnek.
 
@@ -176,7 +176,7 @@ Mit érdemes megfigyelni? Az alacsony önjellemzés mellett is lehet vakfolt. A 
 
 [kérdés] Kit kérdeznél meg arról, hogyan hatsz vitában, és mit kérnél tőle?
 
-**Mit mutat a három történet együtt?** A védekezés gyorsaság, a falazás védelem, a megvetés pedig sokszor nem tudatos. Mindhárom változtatható, ha valaki észreveszi.
+**Közös szál.** Dávidnál a védekezés, Ildikónál a kivonulás, Péternél a gúny volt a fő minta, és mindhárom változtatható, ha valaki észreveszi.
 
 ## Kommunikációs példák
 
@@ -191,7 +191,7 @@ Ezek lehetséges megfogalmazások.
 
 ## Gyakorlatok
 
-Négy próba. Ha erős szorongást, haragot vagy félelmet idéznek elő, hagyd abba. Ha a kapcsolatban bántalmazás van, ne a vitamintákkal kezdd.
+Négy gyakorlat, bármelyik önmagában is kipróbálható. Ha szorongást, haragot vagy félelmet váltanak ki, állj meg. Bántalmazó kapcsolatban nem a vitamintákkal kell kezdeni.
 
 ### 1. Indítás újraírása
 
@@ -227,10 +227,10 @@ Jegyezz le, mikor volt gúnyos, szemforgató vagy fölényes mondatod, és mi vo
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a vitáitok rendszeresen megalázással, fenyegetéssel vagy kiabálással zárulnak, ha félsz a másiktól, vagy a hallgatás napokig tart, kérj segítséget párterapeutától vagy családsegítőtől. Ha erőszak vagy közvetlen veszély van, hívd a 112-t; érzelmi krízisben a 116-123-as Lelki Elsősegély Telefonszolgálat éjjel-nappal elérhető.
+Ha a vitáitok újra meg újra megalázásba, fenyegetésbe vagy kiabálásba fordulnak, félsz a párodtól, vagy napokig tartó néma időszakok jönnek, párterapeuta vagy családsegítő segíthet. Erőszaknál és közvetlen veszélynél a 112-t hívd; ha összeomlóban vagy érzelmileg, a 116-123 Lelki Elsősegély fogad.
 
 ## Szakirodalom és korlátok {d}
 
 [kutatás] Alapok: a szabályozott és nem szabályozott házasságok (Gottman és Levenson 1992), élettani felélénkülés és elégedettség (Levenson és Gottman 1983, 1985), a vita hangulata és a válás (Carrère és Gottman 1999; Gottman és Levenson 1999), a hosszú távú modell (Gottman és Levenson 2002) és annak módszertani kritikája (DeKay és mtsai 2002). Ezek párok csoportjairól szólnak, főleg amerikai mintákból, nem egyéni előrejelzések.
 
-Korlátok. Saját tételek, pszichometriai adat nélkül; az önjellemzés nem helyettesíti a megfigyelést. Nem ad diagnózist, és nem mér bántalmazást. A sávhatárokat mi határoztuk meg. Segítség: Lelki Elsősegély 116-123, veszélyben 112.
+Korlátok: a tételek saját fogalmazásúak, mérési adat nélkül, és az önjellemzés nem pótolja a megfigyelést. Nem diagnózis, és bántalmazást nem mér.

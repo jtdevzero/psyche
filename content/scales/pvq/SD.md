@@ -6,7 +6,7 @@ tier: B
 status: mintafejezet
 review: nincs
 sources: [schwartz2012, bardi2003, sagiv2022, parksleduc2015, vecchione2022, bardi2009, zercher2015]
-related: [pvq.ST, pvq.HE, pvq.AC, bf.O, grit.CI, smi.compliant, ysq.subjug]
+related: [pvq.ST, pvq.HE, pvq.AC, bf.O, grit.CI, smi.compliant]
 updated: 2026-12-15
 ---
 
@@ -16,7 +16,7 @@ updated: 2026-12-15
 
 [modell] Schwartz értékelmélete szerint az önirányítás az az érték, amely a saját gondolkodás, a saját döntés és az alkotás szabadságát jelenti. A PVQ-21-ben két portré tartozik hozzá: az egyik az új ötletekről és az eredeti módszerről, a másik a döntés önállóságáról szól. A felület mindegyik válaszodból levonja a saját 21 tételes átlagodat, így az eredmény nem az abszolút szám, hanem az, hogy az önirányítás hol áll a többi érték között. Pozitív szám: nálad fontosabb az átlagnál, negatív: kevésbé.
 
-[magyarázat] Egy alacsony szám nem jelenti, hogy nem vagy önálló. Azt mutatja, hogy a többi érték nálad előrébb áll.
+[magyarázat] Ha a szám alacsony, abból nem következik, hogy kevéssé vagy önálló; csak annyi, hogy nálad más értékek előzik meg.
 
 [kérdés] Mi volt az utolsó olyan döntésed, amelyet teljesen magadnak hoztál meg?
 
@@ -26,13 +26,13 @@ A PVQ-21 két állítása képviseli ezt az értéket. Az első egy olyan embert
 
 A pontozás három lépés: kiszámolja a 21 válaszod átlagát, a két önirányítás-tétel átlagából kivonja, majd az eredményt a felület −3 és +3 közötti skálán mutatja. A nyers átlagot is eltárolja. A centrálás azért kell, mert vannak, akik mindenre magas számot adnak, mások mindenre alacsonyat, és ez a válaszstílus elfedné a valódi sorrendet. Parks-Leduc és mtsai (2015) metaanalízise is azt javasolja, hogy az értékeknél érdemes figyelembe venni a személyes skálahasználatot.
 
-Az eredményből nem derül ki, hogy a mindennapokban mennyire élsz önállóan, és az érték nem azonos a képességgel sem. Két állításból Schwartz és mtsai (2012) finomított elméletének gondolati és cselekvési önirányítását nem lehet szétválasztani. A magyar változat validációját nem találtam, és nincs népességi norma.
+Azt, hogy a mindennapokban mennyire élsz önállóan, a szám nem tükrözi, és a képességeddel sem azonos. A finomított elméletben (Schwartz és mtsai, 2012) a gondolati és a cselekvési önirányítás külön érték, de két tételből ez nem bontható szét. A magyar változat validációját nem találtam, és nincs népességi norma.
 
 ## Hogyan működik {d}
 
 [modell] Schwartz modelljében a tíz alapérték egy körben helyezkedik el. Az önirányítás a kör nyitottság oldalán áll, a stimuláció és a hedonizmus közelében, a konformitással, a hagyománnyal és a biztonsággal szemben. A szomszédok többnyire összeférnek, a szemközti értékek húzása ellentétes.
 
-[kutatás] Bardi és Schwartz (2003) három vizsgálatban azt találta, hogy az önirányítás mérsékelten kapcsolódik az általa kifejezett viselkedésekhez. A szerzők szerint a különbségek részben a normatív nyomásból adódnak: ha egy viselkedést a környezet erősen vár vagy tilt, az érték kevésbé látszik rajta.
+[kutatás] Három vizsgálatban az önirányítás mérsékelten függött össze a hozzá illő viselkedéssel (Bardi és Schwartz, 2003). A magyarázat szerint, ahol a környezet erősen előír vagy tilt valamit, ott az érték kevésbé látszik a tettekből.
 
 [magyarázat] Ezért előfordulhat, hogy erős önirányítás mellett is szabálykövetően élsz, például mert a munkahelyed ezt kéri. Az érték a motivációt jelzi, nem a külső viselkedést.
 
@@ -40,7 +40,7 @@ Az eredményből nem derül ki, hogy a mindennapokban mennyire élsz önállóan
 
 ## Honnan alakulhat ki {d}
 
-Hogy honnan jön ez a szabadságvágy, azt egy kérdőív nem tudja kideríteni; több út is elképzelhető.
+A szabadságvágy gyökerére a pontszám nem világít rá; többféle út vezethetett idáig.
 
 [kutatás] Sagiv és Schwartz (2022) áttekintése szerint az értékpreferenciák kialakulásában a kultúra, az életkörülmények és a személyiség egyaránt szerepet játszik, a felnőttkori stabilitás viszonylagos. Bardi és mtsai (2009) négy követéses vizsgálatban azt látták, hogy ha valakinél egy érték fontosabbá válik, a vele összeférő értékek is kissé erősödnek, az ellentétesek gyengülnek.
 
@@ -65,7 +65,7 @@ A háttérben sokszor az autonómia és a hozzáértés élménye áll. Ha a kö
 
 Az érték akkor kerül előtérbe, amikor valaki irányít, szűk a mozgástér, vagy választási lehetőség nyílik.
 
-[modell] Megküzdési minták. *Elkerülés:* kerülöd azokat a helyzeteket, ahol alkalmazkodni kell. *Behódolás:* belül dacosan, kívül engedelmesen teljesítesz, és ez felgyűlik. *Túlkompenzálás:* mindent egyedül akarsz megoldani, még a segítséget is visszautasítod.
+[modell] Három lehetséges reakció. *Elkerülés:* kihátrálsz abból, ahol engedelmeskedni kell. *Behódolás:* kívül követsz, belül dacolsz, és ez felhalmozódik. *Túlkompenzálás:* mindent egyedül viszel, a felkínált segítséget is elhárítod.
 
 Fenntartó kör: a szabadság vágya távolságot teremt, a távolság kevesebb támogatást hoz, a támogatás hiánya még több önállóságra ösztönöz.
 
@@ -91,7 +91,7 @@ Fenntartó kör: a szabadság vágya távolságot teremt, a távolság kevesebb 
 
 **Stimuláció (pvq.ST).** Az újdonság és az izgalom iránti vágy nem azonos a saját út választásával; stabil, kiszámítható életben is lehet erős önirányítás.
 
-**Nyitottság (bf.O).** Parks-Leduc és mtsai (2015) szerint a vonások és az értékek kapcsolata érezhető, de nem nagy: különböző dolgokat mérnek.
+**Nyitottság (bf.O).** A személyiségvonás és az érték rokon fogalom, mégis eltérő; az összefüggés mérsékelt.
 
 **Lázadás.** Ha a cél a szabály megszegése, nem a saját érték követése, a hajtóerő más.
 
@@ -99,15 +99,15 @@ Fenntartó kör: a szabadság vágya távolságot teremt, a távolság kevesebb 
 
 Az alábbi három sáv házi beosztás, kutatási küszöb nem áll mögötte; a szám a saját átlagod körüli sorrendet írja le.
 
-**Alacsony (−0,5 alatt).** Az önállóság nálad kevésbé előkelő érték. Lehet, hogy a biztonság, a tartozás vagy a közös döntés előbbre való.
+**−0,5 alatt.** A saját út nem a legfontosabb szempontod; a biztonság, a tartozás vagy a közös döntés előbbre állhat.
 
-**Közepes (−0,5 és +0,5 között).** Az önirányítás körülbelül az átlagos fontosságú értékeid között van.
+**Középen.** Az önállóság a többi értékeddel nagyjából egy szinten áll.
 
-**Magas (+0,5 fölött).** A saját döntés és az eredetiség előkelő helyen áll. Odafigyelést igényelhet, hogy a függetlenség ne szorítsa ki a kapcsolódást.
+**+0,5 fölött.** A saját döntés és az eredetiség kiemelkedik. Ilyenkor érdemes vigyázni, hogy a függetlenség ne szorítsa ki a kapcsolódást.
 
 ## Esetek
 
-Az alábbi három szereplő kitalált; helyzetük csak illusztráció, a tiéd eltérhet tőlük.
+A szereplők kitalációk, és nem jósolják meg a te történetedet.
 
 ### Lilla, 27 éves, szoftverfejlesztő
 
@@ -179,7 +179,7 @@ Este írd le a nap három döntését, és mellé: ezt én akartam, vagy másnak
 
 Kérj segítséget valamiben, amit egyébként egyedül csinálnál.
 
-*Vigyázz:* ha a kérés nagyon kellemetlen, kezdj kisebbel.
+*Vigyázz:* ha túl nehéz, kérj kisebb dolgot.
 
 ### 3. A szabadság és az ár
 
@@ -201,4 +201,4 @@ Válassz egy ésszerű szabályt, és kövesd úgy, hogy közben tudod: te vála
 
 [kutatás] A fejezet Schwartz és mtsai (2012) finomított értékelméletére, Bardi és Schwartz (2003) érték–viselkedés vizsgálatára, Sagiv és Schwartz (2022) áttekintésére és Parks-Leduc és mtsai (2015) 60 vizsgálatot összegző metaanalízisére épül. Vecchione és Schwartz (2022) két olasz mintában azt találta, hogy a gondolati önirányítás az osztályzatokkal pozitívan függött össze, a cselekvési önirányítás nem. Zercher és mtsai (2015) az ESS PVQ-tételeinek összehasonlíthatóságát vizsgálták, és az eredmény óvatosságra int a kultúrák közötti összevetésben.
 
-A pontosságot két tétel korlátozza, a magyar változat validációját nem találtam, a sávokat mi húztuk, és a szöveget szakember nem olvasta át. Nem minősít, és nem dönti el, minek kellene fontosnak lennie számodra. Ha a függetlenségvágy rendre kapcsolataid vagy napjaid rovására megy, pszichológussal érdemes átbeszélni. Ha szétesni érzed magad, a 116-123-as számon lelki elsősegélyt kapsz; ha életveszély áll fenn, a 112 a megfelelő hívószám.
+Két tétel durva eszköz, a magyar szöveg hitelesítéséről nincs adatom, szakmai átnézés pedig nem történt. A számból nem következik, mit kellene fontosnak tartanod. Ha a szabadságvágy ismétlődően szétfeszíti a kapcsolataidat vagy a munkádat, érdemes pszichológussal átbeszélni. Szétesés közeli állapotban a 116-123 lelki elsősegély-szám hívható, életveszélynél a 112.

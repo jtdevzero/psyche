@@ -5,7 +5,7 @@ instrument: maia2
 tier: B
 status: mintafejezet
 review: nincs
-sources: [mehling2018, mehling2012, dunn2010, schumanolivier2024, dunne2021, garfinkel2015]
+sources: [body, mehling2012, dunn2010, schumanolivier2024, dunne2021, garfinkel2015]
 related: [maia2.trusting, maia2.emotional-aware, maia2.noticing, maia2.self-reg, ders.clarity]
 updated: 2026-12-15
 ---

@@ -26,7 +26,7 @@ Az öt tétel három dologra kérdez: mennyire ismered a párod pillanatnyi stre
 
 A pontszám a te meggyőződésedet tükrözi. Nem ellenőrzi, hogy a válaszaid tényleg igazak-e a párodra. Valaki magabiztosan hiheti, hogy ismeri a másikat, miközben a tudása elavult; más pedig szerényebben pontoz, mint amennyit valójában tud. A tételeket a modell elemeire írtuk, ez nem a Gottman Intézet eszköze, és a mi készletünk pszichometriai vizsgálatáról nem tudok. Öt tétel sovány alap, egyetlen válasz is egész ponttal mozdítja az átlagot.
 
-Nem mér szeretetet, vonzalmat vagy hűséget, és nem jelzi, mennyire jó a kapcsolat. Aki keveset tud a másikról, az is lehet tele érzéssel; aki sokat tud, az is lehet hűvös. A sávokat mi húztuk meg, klinikai értékek nincsenek mögöttük.
+Ebből nem derül ki, mennyire szeretitek egymást: aki keveset tud a másikról, lehet tele érzéssel, aki sokat tud, lehet hűvös. Az átlag a térkép részletességéről szól, a kapcsolat minőségéről nem.
 
 ## Hogyan működik {d}
 
@@ -34,7 +34,7 @@ A modell logikája egyszerű: aki ismeri a másik belső világát, jobban megé
 
 A térképet kétféleképpen lehet bővíteni. Az egyik a rákérdezés („mi a legnehezebb most?”), a másik a figyelem a hétköznapokban: mit mondott a telefonban, mit mesélt a hazaúton. Mindkettő időt kér, és mindkettő a másik iránti kíváncsiságot jelzi.
 
-[kutatás] Carrère és munkatársai 2000-ben 95 újházas párral készítettek „szóbeli történet” interjút, és az elemzésből kialakult egy „észlelt házassági kötelék” tényező. Ez 87,4%-os pontossággal jelezte előre, hogy a párok az első időszak végére együtt maradnak-e vagy elválnak. A szerzők szerint az eredmény a kapcsolatról alkotott érzékelés és figyelem szerepére utal.
+[kutatás] Egy 2000-es longitudinális vizsgálatban 95 újházas pár mesélt a közös történetéről egy interjúban (Carrère és mtsai). Az elemzésben egy „észlelt házassági kötelék” nevű látens tényező rajzolódott ki, és a diszkriminanciaelemzés a közlemény szerint 87,4%-os pontossággal különítette el a megmaradó és a felbomló kapcsolatokat az első követési ponton.
 
 [magyarázat] Az interjú nem a szeretet-térképet mérte, hanem azt, hogyan beszélnek a párok a közös történetükről, így az összefüggés közvetett. A mintát újházas, amerikai párok adták, az eredmény nem alkalmazható egy az egyben a te helyzetedre.
 
@@ -111,7 +111,7 @@ A térkép elavulása gyakran nagy váltások után látszik: új munka, gyereks
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A három sávot (2,5 alatt, 2,5–3,4, 3,5-től) mi határoztuk meg; helyi megegyezés, nincs mögötte norma.
+Az átlag három tartományát (2,5 alatti, 2,5 és 3,4 közötti, illetve 3,5 vagy magasabb) a fejlesztők vették fel kényelmi okból; hivatalos értéknek ne tekintsd.
 
 **Alacsony (2,5 alatt).** A párod belső világáról kevés friss tudásod van, vagy ritkán kérdezel rá. Ez hosszabb távon eltávolodáshoz vezethet, de rövid úton javítható.
 
@@ -168,7 +168,7 @@ Mit érdemes megfigyelni? Az életszakasz váltása a térképet is átrajzolja.
 
 [kérdés] Melyik életszakaszváltás óta nem kérdeztél rá a párod belső világára?
 
-**Mit mutat a három történet együtt?** A térkép elavulhat (Bea), a tudás lehet felszínes (Kornél), és az életszakasz váltása újrarajzolhatja (Mariann).
+**A három történet közös tanulsága.** Bea térképe megkopott, Kornélé tényszerű maradt, Mariannét pedig a nyugdíj írta át.
 
 ## Kommunikációs példák
 
@@ -180,7 +180,7 @@ Mit érdemes megfigyelni? Az életszakasz váltása a térképet is átrajzolja.
 
 ## Gyakorlatok
 
-Négy próba, külön-külön is használhatók. Ha egy kérdés fájdalmas témát nyit, ne erőltesd. Ha a kapcsolatban bántalmazás van, ezt ne használd a másik megfigyelésére.
+A négy gyakorlat külön-külön is kipróbálható. Ha egy kérdés fájó témát érint, engedd el. Ha a kapcsolat bántalmazó, a kérdezés ne váljon a másik feletti kontrollá.
 
 ### 1. A heti atlasz
 
@@ -216,10 +216,10 @@ Képzeld el a párod napját, majd kérdezd meg, így volt-e.
 
 ## Mikor érdemes segítséget kérni?
 
-Ha hosszabb ideje idegennek érzitek egymást, vagy a kérdezés mindig vitába torkollik, pár- vagy családterapeuta segíthet. Ha a kérdezés helyett megfigyelés, kontroll vagy fenyegetés jelenik meg, az már nem a szeretet-térkép: ilyenkor szakmai segítség kell. Krízisben a Lelki Elsősegély Telefonszolgálat (116-123) hívható, közvetlen veszélyben pedig a 112.
+Ha már hónapok óta idegenekként éltek egymás mellett, vagy minden kérdésből veszekedés lesz, pár- vagy családterapeuta segíthet újra beszélgetni. Ha a „kérdezés” átcsúszik ellenőrzésbe, követésbe vagy fenyegetésbe, az már nem érdeklődés, hanem szakmai és biztonsági segítséget igénylő helyzet. Érzelmi válságban hívhatod a 116-123-at (Lelki Elsősegély), életveszélynél a 112-t.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Alapok: az újházasok szóbeli története és a kapcsolati kötelék (Carrère és mtsai 2000), hétköznapi pillanatok (Driver és Gottman 2004), a jó hírekre adott válaszok (Gable és mtsai 2006), hosszú házasságok (Levenson és mtsai 1993), a modell kritikája (DeKay és mtsai 2002). A szeretet-térkép fogalmát közvetlenül vizsgáló, általam ellenőrzött vizsgálatot nem találtam; a fogalom Gottman klinikai modelljéből származik.
+[kutatás] Amire a fejezet épít: az interjú-alapú kapcsolati kötelék (Carrère 2000), a vacsoraidő és a vita kapcsolata (Driver 2004), a jó hír melletti jelenlét (Gable 2006), idősebb házasságok (Levenson 1993), valamint a Gottman-modell módszertani vitája (DeKay 2002). A szeretet-térkép fogalmát közvetlenül tesztelő, ellenőrzött közleményt nem találtam: ez a fogalom Gottman klinikai modelljéből jön.
 
-Korlátok. Öt tétel, pszichometriai adat nélkül, az önjellemzés nem ellenőrzi a tudás pontosságát. Nem diagnózis. A sávokat mi vettük fel. Segítség: 116-123, veszélyben 112.
+Hol ér véget a fejezet tudása: öt tételről van szó, mérési vizsgálat nélkül, és az önbevallás nem azt mutatja, mennyire pontos a térképed. Diagnózist nem ad. Ha sürgős: 112, ha lelki támasz kell: 116-123.

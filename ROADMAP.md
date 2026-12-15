@@ -41,7 +41,7 @@ Elkészült és tesztelt: AGENTS.md/CLAUDE.md/MASTER-PROMPT, tartalmi audit és 
 | Verzió | Tartalom | Állapot |
 |---|---|---|
 | 10.2.1 | Alapozás | **kész** (a fenti kivételekkel) |
-| 10.3 | `content/scales/*.md` + `tools/build-index.mjs`, 74 mintafejezet (A-szint: 19 YSQ-skála, 5 Big Five fő dimenzió, 2 ECR, 2 kötődési térkép, 13 sémamód, 7 DERS, 7 SCS; B-szint: BRS, MAAS, 2 MLQ, 2 Grit, CBI, 2 PSS, 3 UWES, 3 TFEQ, 2 ASRS, 2 SISSES) ; `content/sources.json` (334 forrás, évvel); régi útvonalak működnek | **részben kész**: a fenti kész; pontozási verzió a mentésben, tartalom-hash alapú gyorsítótár és az `app.mjs` szétbontása még hátravan |
+| 10.3 | `content/scales/*.md` + `tools/build-index.mjs`, 248 fejezet minden skálához (A-szint 55, B-szint 160, C-szint 33; mind eléri a szint-minimumot); `content/sources.json` (674 forrás, évvel, mind PubMed-egyezéssel ellenőrzött a legutóbbi futásig); régi útvonalak működnek | **részben kész**: a fenti kész; szakmai átnézés (`review`) még egy fejezeten sincs; 63 fejezetnél a közös szöveg 10% fölött van, ezért „kész” státuszú még nincs; pontozási verzió a mentésben, tartalom-hash alapú gyorsítótár és az `app.mjs` szétbontása még hátravan |
 | 10.4 | Társas izoláció, Fogyatékosság/szégyen, Társas nemkívánatosság, Kudarc | – |
 | 10.5 | Autonómia-domén: Dependencia, Sérülékenység, Összeolvadás | – |
 | 10.6 | Határok-domén és Másokra irányultság (5 séma) | – |

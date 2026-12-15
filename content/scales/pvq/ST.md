@@ -16,7 +16,7 @@ updated: 2026-12-15
 
 [modell] Az izgalom, az újdonság és a kihívás vonzása Schwartz értékrendszerében a stimuláció. Két portré méri: az egyik a meglepetések és a sokféle próba híve, a másik a kalandot és a kockázatot keresi. Az eredmény egy különbség: a két tétel átlaga mínusz a saját 21 tételes átlagod. Ha pozitív, az új és az izgalmas az átlagosnál előrébb áll nálad, ha negatív, hátrébb.
 
-[magyarázat] A kérdőív szándékot mér, nem merészséget. Aki a kalandról álmodik, de keveset kockáztat, ugyanúgy magas számot kaphat.
+[magyarázat] A kérdőív szándékot mér, nem merészséget. Aki a kalandról álmodik, de keveset kockáztat, ugyanúgy magas számot kaphat, és aki rendszeresen kockáztat kényszerből, alacsonyat. Ezért a szám csak egy kiindulópont az önmegfigyeléshez.
 
 [kérdés] Mikor éreztél utoljára jóleső izgalmat valami teljesen újtól?
 

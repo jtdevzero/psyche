@@ -6,7 +6,7 @@ tier: B
 status: mintafejezet
 review: nincs
 sources: [berthold2014, coelhojunior2022, captari2018, balboni2022, park2010]
-related: [via.gratitude, via.hope, via.love, mlq.presence, mlq.search]
+related: [via.gratitude, via.hope, via.love]
 updated: 2026-12-15
 ---
 
@@ -22,11 +22,11 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-A „Spiritualitás” a VIA-72 helyi, rövidített változatának alskálája: három állítás, egyenként 1–5, fordított tétel nélkül. Nem a hivatalos VIA-IS tételkészlete, az egyezést nem állítjuk; a magyar változat validációját nem találtam.
+A spiritualitás három állításból áll, mindegyiket 1-től 5-ig jellemzed magadra, fordított tétel nélkül. A készlet a VIA-72 saját, rövidített változata; a hivatalossal azonosnak nem tekintem, a magyar validációját nem találtam.
 
 A három tétel inkább célról, értelemről és kapcsolódásról kérdez, mint vallási gyakorlatról vagy hitről. A harmadik („valami nálam nagyobb”) lehet isten, természet, közösség, emberiség, művészet vagy valami megnevezhetetlen. Ezért a skála nem hitértékelés: nem azt mutatja, mit hiszel, hová tartozol, vagy gyakorolsz-e valamit.
 
-Nem mér vallásosságot, és nem dönt arról, hogy valaki „spirituálisabb”, mint más. Három tételnél egy pont is sokat mozdít az összegen, a kis különbségnek nincs jelentése. A sávok helyi megállapodások, nem publikált normák.
+Vallásosságot nem mér, és azt sem dönti el, ki mennyire „spirituális”. Három válasznál egy pont sokat számít, a hajszálnyi eltérés semmit nem jelent. A sávokat itt csak mi húztuk meg, nem norma.
 
 ## Hogyan működik {d}
 
@@ -42,7 +42,7 @@ Nem mér vallásosságot, és nem dönt arról, hogy valaki „spirituálisabb�
 
 ## Honnan alakulhat ki {d}
 
-A kérdőívből nem derül ki, nálad honnan ered. Az alábbi utak keveredhetnek, és egyik sem biztosan igaz rád.
+Hogy nálad mi alakította, azt a kérdőív nem mutatja. Négy lehetséges forrást sorolok, nem jóslatként.
 
 [magyarázat] Egyik út a családi vagy közösségi hagyomány: ünnepek, szertartások, történetek. Másik a személyes élmény: természetben, zenében, gyászban, szülésnél, betegségben megélt „nagyobb” pillanat. Harmadik a kérdező alkat: aki az értelem kérdéseit vizsgálja, szellemi úton talál rá. Negyedik a kapcsolódás: tanítók, barátok, közösségek.
 
@@ -105,7 +105,7 @@ Az építő kör: gyakorlat – nyugalom – értelemélmény – több gyakorla
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A pontszám 3–15 (három tétel, egyenként 1–5). A sávok helyi konvenciók.
+Az összeg 3 és 15 között van; a sávok csak helyi megegyezések.
 
 **3–6.** A nagyobb összefüggés érzése kevéssé jellemző rád, vagy más szavakkal írnád le. Ez nem hiány.
 
@@ -117,7 +117,7 @@ A VIA-ban a sorrend mértékadó, nem az abszolút szám.
 
 ## Esetek
 
-Zsolt, Hajnalka és Pál kitalált szereplők.
+Zsolt, Hajnalka és Pál nem valódi személyek, csak három lehetséges kép.
 
 ### Zsolt, 36 éves, mérnök
 
@@ -167,7 +167,7 @@ Mit érdemes megfigyelni? A hit és a gyász együtt élhet.
 
 [kérdés] Mit enged a hited érezned, és mit nem?
 
-**Mit mutat a három történet együtt?** A spiritualitás lehet világi (Zsolt), hiányérzettel teli (Hajnalka) vagy támasz és elfedés egyszerre (Pál).
+**Összegzés.** A nagyobb összefüggés érzése lehet világi (Zsolt), megkopott (Hajnalka), vagy egyszerre támasz és elfedés (Pál).
 
 ## Kommunikációs példák
 
@@ -178,7 +178,7 @@ Mit érdemes megfigyelni? A hit és a gyász együtt élhet.
 
 ## Gyakorlatok
 
-Négy lehetséges próba. Ha a témák erős szorongást, bűntudatot vagy gyászt hoznak, állj meg, és beszélj valakivel.
+Négy lehetőség. Ha a téma erős szorongást, bűntudatot vagy gyászt hoz elő, tarts szünetet, és beszélj meg valakivel.
 
 ### 1. Értelem-lista
 
@@ -214,7 +214,7 @@ Kérdezz meg valakit, mi ad neki erőt.
 
 ## Mikor érdemes segítséget kérni?
 
-Ha az értelem elvesztése tartós ürességet, reménytelenséget vagy bűntudatot hoz, ha a vallási vagy spirituális közösség nyomasztóan hat, vagy ha szokatlan, ijesztő élményeid vannak, beszélj háziorvossal vagy pszichológussal. Ha öngyilkosság gondolata merül fel, hívd a 116-123-as Lelki Elsősegély-számot; közvetlen veszélyben 112.
+Ha az értelem elvesztése tartós ürességgel jár, ha a hitközösségi vagy világnézeti környezet nyomaszt, vagy szokatlan, ijesztő élményeid vannak, hívj háziorvost vagy keress pszichológust. Ha az öngyilkosság gondolata felbukkan, a Lelki Elsősegély (116-123) áll rendelkezésre; azonnali veszélyben pedig 112.
 
 ## Szakirodalom és korlátok {d}
 
@@ -222,4 +222,4 @@ Ha az értelem elvesztése tartós ürességet, reménytelenséget vagy bűntuda
 
 [magyarázat] Az eredmények csoportszintűek, többnyire korrelációsak, és vallási szempontból nem semlegesek: sok vizsgálat vallási gyakorlatra vonatkozik, nem a helyi skálára.
 
-A helyi skála rövid, modell-alapú, nem a hivatalos VIA-IS; a magyar validációját nem találtam. A sávok házi megállapodások, a szöveget szakember nem lektorálta. Nem diagnózis, és nem hitértékelés.
+Zárásul: három tételes, helyi, vallásilag semleges kérdőív, norma és lektorálás nélkül; sem diagnózis, sem a hited értékelése.

@@ -1,4 +1,4 @@
-// Markdown-fejezetek az olvasóban: három szint, tartalomjegyzék, régi útvonalak, régi (JS-alapú) fejezetek érintetlenek.
+// Markdown-fejezetek az olvasóban: három szint, tartalomjegyzék, régi útvonalak.
 import {chromium} from 'playwright'
 import assert from 'node:assert/strict'
 import http from 'node:http'
@@ -18,11 +18,15 @@ const url='http://127.0.0.1:'+server.address().port+'/'
 let browser
 try{
  try{browser=await chromium.launch({channel:'chrome'})}catch{browser=await chromium.launch()}
- const page=await (await browser.newContext({viewport:{width:390,height:800}})).newPage()
- const errors=[];page.on('pageerror',e=>errors.push(String(e)));page.on('console',m=>{if(m.type()==='error'&&!/MIME|manifest|favicon/i.test(m.text()))errors.push(m.text())})
+ const ctx=await browser.newContext({viewport:{width:390,height:800}})
+ const errors=[]
+ const slugs=Object.keys(chapters)
+ const worker=async k=>{
+ const page=await ctx.newPage()
+ page.on('pageerror',e=>errors.push(String(e)));page.on('console',m=>{if(m.type()==='error'&&!/MIME|manifest|favicon/i.test(m.text()))errors.push(m.text())})
  const open=async h=>{await page.goto(url+'#'+h);await page.reload();await page.waitForSelector('main h1',{timeout:8000});await page.waitForTimeout(150)}
  const visible=()=>page.locator('#md10 > section:not([hidden])').count()
- for(const slug of Object.keys(chapters)){
+ for(const slug of slugs.filter((_,n)=>n%4===k)){
   const [id,key]=slug.split('.'),ch=chapters[slug]
   await open('chapter9/'+id+'/'+key)
   await page.waitForSelector('#md10')
@@ -41,8 +45,8 @@ try{
   await open('chapter9/'+id+'/'+key+'/quick');assert.equal(await visible(),nR,slug+': /quick útvonal')
   await open('read/'+id+'/'+key);assert.ok(await page.locator('main').innerText().then(t=>t.length>300),slug+': a régi #read útvonal él')
  }
- // egy még nem átköltöztetett fejezet a régi olvasót kapja
- await open('chapter9/tas/DIF');await page.waitForSelector('.reader9');assert.equal(await page.locator('#md10').count(),0)
+ }
+ await Promise.all([0,1,2,3].map(worker))
  assert.deepEqual(errors,[],errors.join('; '))
- console.log('OK: '+Object.keys(chapters).length+' Markdown-fejezet három szinten, tartalomjegyzékkel, régi útvonalakkal; JS-alapú fejezetek érintetlenek')
+ console.log('OK: '+Object.keys(chapters).length+' Markdown-fejezet három szinten, tartalomjegyzékkel, régi útvonalakkal')
 }finally{await browser?.close();server.close()}

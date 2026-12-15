@@ -5,7 +5,7 @@ instrument: pvq
 tier: B
 status: mintafejezet
 review: nincs
-sources: [schwartz2012, bardi2003, fischer2015, sagiv2022, bojanowska2021, parksleduc2015, bardi2014]
+sources: [schwartz2012, fischer2015, sagiv2022, parksleduc2015, bardi2014]
 related: [pvq.CO, pvq.TR, pvq.PO, pvq.ST, pvq.SD, bf.N, bf.C, ecr.anx]
 updated: 2026-12-15
 ---
@@ -22,21 +22,19 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-A PVQ-21 két portrét használ. Az egyik olyan embert mutat, akinek fontos a biztonságos környezet, és kerül mindent, ami ezt veszélyeztetheti. A másik olyat, aki azt várja az államtól, hogy minden fenyegetéssel szemben védje a polgárait. Hatfokú skálán jelzed a hasonlóságot, a program pedig a saját 21 tételes átlagodhoz képest adja meg a pontszámot: a nulla az átlagos jelentőségű érték, a pozitív szám a nálad fontosabbat jelzi.
+A hozzá tartozó két mondat egy-egy embert ír le. Az egyiknek fontos, hogy biztonságos környezetben éljen, és kerüli, ami veszélyeztetné. A másik azt várja az államtól, hogy minden fenyegetéssel szemben garantálja a polgárok biztonságát. Hatfokú skálán adod meg a hasonlóságot; a pontszámot a saját 21 tételes átlagodhoz viszonyítja a program (nulla az átlagos jelentőség, pozitív szám a nálad fontosabb).
 
-A helyi változat fordítása nem hivatalos, a magyar validációját nem találtam. Fontos, hogy a második tétel társadalmi-politikai jellegű: lehet, hogy valaki a saját otthonát védené szigorúan, de az állam szerepéről másképp gondolkodik. Ilyenkor a két válasz eltér, és az átlag elfedi ezt.
+A helyi változat fordítása nem hivatalos, a magyar validációját nem találtam. Fontos, hogy a második tétel társadalmi-politikai jellegű: valaki a saját otthonát védené szigorúan, az állam szerepéről mégis másképp gondolkodhat. Ilyenkor a két válasz eltér, és az átlag elfedi ezt.
 
 Szorongásról, tényleges óvatosságról vagy politikai hovatartozásról a pontszám semmit sem állít. Két válaszból áll össze, ezért inkább hangulatkép, mint mérés. A sáv elválasztói (±0,5) saját megegyezés.
 
 ## Hogyan működik {d}
 
-[modell] Az elmélet szerint a biztonság motivációja a valódi vagy képzelt fenyegetés elkerülésére és az alapszükségletek (élelem, otthon, védettség) fenntartására épül. A kör szerint mellette áll a konformitás és a hagyomány: mindhárom a rend és a megőrzés felé húz. Szemben a stimuláció és az önirányítás áll, amely az újdonságot és a függetlenséget keresi.
+[modell] Az elmélet szerint a biztonság a valódi vagy vélt fenyegetés elkerülése, az alapszükségletek (étel, otthon, védettség) fenntartása felől tekint az életre. A kör szerint a konformitás és a hagyomány szomszédja: mindhárom rendet és megőrzést kínál. Szemben a stimuláció és az önirányítás áll, az újat és a függetlenséget keresve.
 
 [kutatás] Schwartz és munkatársai 2012-es tanulmánya, amely tíz országban 6059 emberre épült, azt találta, hogy az értékek köralakú motivációs rendet alkotnak, és a finomított modellben a biztonság további alértékekre válik szét. Ez magyarázhatja, hogy a két tételed ellentétes irányba is mutathat.
 
 [kutatás] Fischer és Boer 2015-ös metaanalízise (14 ország, 9935 fő) szerint a személyiségvonások és az értékek kapcsolata gyengébb azokban a környezetekben, ahol nagyobb a pénzügyi, ökológiai és társadalmi fenyegetés. A fenyegetettség tehát nemcsak az egyént, hanem az értékek és a vonások összefüggését is alakítja.
-
-[kutatás] Egy háromvizsgálatos munka (Bardi és Schwartz, 2003) a biztonságot azon értékek közé sorolta, amelyek csak gyengén hajtják a megfelelő hétköznapi viselkedést; a stimuláció és a hagyomány ennél jóval erősebben. A szerzők szerint a viselkedést elnyomhatják a társas normák.
 
 ## Honnan alakulhat ki {d}
 
@@ -92,8 +90,6 @@ A fenntartó kör egyik formája az ellenőrzés: rövid távon megnyugtat, hoss
 
 *Vakfoltok.* A túlzott megőrzés megakaszthatja a fejlődést, és a kockázat elkerülése néha nagyobb kárt okoz, mint maga a kockázat. A másik végletben az alacsony biztonságérték mellett könnyebb belesodródni olyan helyzetekbe, amelyekre nem vagy felkészülve.
 
-[kutatás] Bojanowska és Urbańska 2021-es, 1161 fős lengyel vizsgálata szerint a megőrzés értékcsoportja pozitívan függött össze a jóléttel, ez azonban keresztmetszeti adat, és az ok irányát nem mutatja.
-
 ## Megkülönböztetés
 
 **Biztonság és szorongás.** Az érték arról szól, mi fontos; a szorongás arról, hogyan érzed magad. Lehet valaki biztonságra törekvő nyugodtan, és lehet szorongó anélkül, hogy a biztonság értékét magasra tenné.
@@ -102,25 +98,25 @@ A fenntartó kör egyik formája az ellenőrzés: rövid távon megnyugtat, hoss
 
 **Biztonság és hagyomány.** A hagyomány a szokások tisztelete, a biztonság a stabilitás. Gyakran együtt járnak, de egy új, de rendezett helyzet is lehet biztonságos.
 
-**Biztonság és hatalom.** A hatalom irányítani akar, a biztonság védekezni. Mindkettő kontroll felé húzhat.
+**Biztonság és hatalom.** A hatalom befolyásolni akar, a biztonság óvni. Mindkettő a kontroll felé húzhat, de más hajtóerőből.
 
 [kutatás] A 60 vizsgálatot összegző metaanalízis (Parks-Leduc és mtsai, 2015) szerint értékek és vonások között a kapcsolat jellemzően mérsékelt, tehát a magas biztonságérték nem egyenlő az érzelmi labilitással. Egy nagyobb áttekintés pedig arra is figyelmeztet, hogy a pontszámokat érdemes a saját átlaghoz igazítani.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Itt a két tételed átlaga és a teljes 21 tételes átlagod különbsége számít; a −0,5 és +0,5 helyi megegyezés.
+A tartományokat az átlagodhoz mért különbség adja; a határokat mi húztuk.
 
-**Alacsony (−0,5 alatt).** A biztonság rangsorod hátsó felében áll. Ez gyakran nyitottságot, rugalmasságot jelent; néha azt is, hogy a saját védelmedre kevés figyelem jut.
+**Alacsony (−0,5 alatt).** Nálad a stabilitás hátrébb áll a vágyaid sorában. Ez gyakran rugalmasság, olykor viszont a saját védelem elhanyagolása.
 
-**Közepes (−0,5 és +0,5).** Nyugodt időszakban háttérbe húzódik, bizonytalanságban előbújik: a súlya a helyzettől függ.
+**Közepes (−0,5 és +0,5).** Nálad a biztonság igénye hullámzik: békés időben hallgat, bizonytalanságban megszólal.
 
-**Magas (+0,5 fölött).** A stabilitás a rangsorod élén áll. Erősség, de érdemes megnézni, hol szűkíti a mozgásterünket.
+**Magas (+0,5 fölött).** Számodra a kiszámíthatóság az egyik legfontosabb talaj. Értékes, de nézd meg, hol szorítja be a mozgásteredet.
 
-Egyik tartomány sem helyes vagy helytelen.
+A három tartomány egyike sem ítélet.
 
 ## Esetek
 
-Nóra, Péter és Ágnes költött alakok, akiken a biztonság három különböző élethelyzetben látszik.
+Nóra, Péter és Ágnes kitaláltak. Ugyanazt az értéket három eltérő élethelyzetben követjük velük.
 
 ### Nóra, 27 éves, szoftvertesztelő
 
@@ -183,7 +179,7 @@ Mit érdemes megfigyelni? A biztonság értéke és a szorongás elkülönült k
 
 ## Kommunikációs példák
 
-Kipróbálható fordulatok, nem kötelező szövegek.
+Fordulatok, amelyeket kipróbálhatsz; ne tekintsd kötelező szövegnek.
 
 - Párodnak, ehelyett: „Ez túl kockázatos.” Próbáld így: „Ez aggaszt; mit tudunk tenni, hogy biztonságosabb legyen?”
 - Magadnak, ehelyett: „Mi lesz, ha elromlik?” Próbáld így: „Ha elromlik, mit tudok tenni?”
@@ -192,7 +188,7 @@ Kipróbálható fordulatok, nem kötelező szövegek.
 
 ## Gyakorlatok
 
-Négy kísérlet következik. Ha erős szorongás, szapora szívverés vagy pánik jön, tedd le, és beszélj szakemberrel.
+A következő négy gyakorlat kísérlet. Ha erős szorongás, szapora szívverés vagy pánik jön, tedd le, és beszélj szakemberrel.
 
 ### 1. Kockázat és tartalék
 
@@ -228,10 +224,10 @@ Határozz meg napi két időpontot a hírekre, és este ne nézz.
 
 ## Mikor érdemes segítséget kérni?
 
-Az, hogy fontos a biztonságod, önmagában nem baj. Kérj szakmai támogatást, ha az óvatosság miatt már a munkát, az utazást vagy a társaságot kerülöd, ha napi órákat visz el az ellenőrzés, ha hetek óta az aggodalom ébren tart, vagy ha a világ szinte mindig fenyegetőnek tűnik. Első lépésként a háziorvos, a pszichológus vagy a pszichoterapeuta segíthet. Ha elviselhetetlen a belső feszültség, a 116-123-as Lelki Elsősegély számot bármikor felhívhatod; ha azonnali veszélyben vagy, hívd a 112-t.
+Az, hogy fontos a biztonságod, önmagában nem baj. Kérj szakmai támogatást, ha az óvatosság miatt a munkát, az utazást vagy a társaságot már kerülöd, ha naponta órákat visz az ellenőrzés, ha hetek óta ébren tart az aggodalom, vagy ha a világ szinte mindig fenyegetőnek tűnik. Először a háziorvos, a pszichológus vagy a pszichoterapeuta segíthet. Ha a belső feszültség elviselhetetlen, hívhatod a 116-123-at (Lelki Elsősegély); ha azonnali veszélyben vagy, a 112-t.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Amire a fejezet támaszkodik: Schwartz és mtsai (2012) a tizenkilenc értékről, Fischer és Boer (2015) a fenyegetettség szerepéről, Bojanowska és Urbańska (2021) a jólléttel való kapcsolatról, valamint Sagiv és Schwartz (2022) átfogó áttekintése. Mindez csoportszintű, kérdőíves adat.
+[kutatás] Az állítások a fenti, névvel jelölt kutatásokra épülnek; az áttekintő keretet Sagiv és Schwartz (2022) adja a kultúrák közötti értékkutatásról.
 
-Ami még hátravan: a két tétel helyi fordítás, hazai validációt nem találtam, a szöveget nem olvasta át szakember. A biztonság értéke nem betegségjel, és nem jósolja meg, mit fogsz tenni.
+A pontszám két helyi fordítású tételből áll össze, hazai validációt nem találtam, szakember nem olvasta át, és a biztonság értéke nem betegségjel.

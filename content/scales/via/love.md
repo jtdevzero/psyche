@@ -40,7 +40,7 @@ Fontos pontatlanság: a három állítás a kapcsolatok fontosságát és az ép
 
 ## Honnan alakulhat ki {d}
 
-Hogy hogyan jutottál idáig, azt a három mondat nem árulja el. Több szál is összefonódhat.
+Az út, amely idáig vezetett, a három mondatból nem olvasható ki, és több szál is összeszövődhet.
 
 [modell] Az egyik a korai tapasztalatok sora: ha gyerekként kiszámítható gondoskodást kaptál, könnyebben lehetett természetes a közelség. A másik a későbbi kapcsolatok: egy jó barátság, egy támogató tanár, egy szerető társ korrigálhat. A harmadik az alkat: van, aki gyorsabban kötődik, van, aki lassabban, és ez nem érték, csak különbség. A negyedik a mostani élethelyzet: költözés, gyász, új gyerek vagy váltás átrendezi, kire jut energia.
 
@@ -110,7 +110,7 @@ Azonos összegnél a lista korábbi tagja kerül előre, így a szeretet a lelke
 
 ## Esetek
 
-Anna, Márk és Klára kitaláltak, a sorsuk csak illusztráció; a te helyzeted tőlük eltérhet.
+Anna, Márk és Klára kitalált szereplők, a történetük csak illusztráció, a te helyzeted tőlük eltérhet.
 
 ### Anna, 34 éves, grafikus
 
@@ -140,7 +140,7 @@ Márk pontszáma alacsony. Kevés barátja van, ezt nem bánja, de a testvére s
 
 Márk két hónap alatt elhívja a nagybátyját egy újabb kirándulásra.
 
-[kérdés] Milyen közelség esik jól úgy, hogy nem kell hozzá sok szó?
+[kérdés] Milyen együttlét esik jól, ha nem kell közben beszélni?
 
 ### Klára, 72 éves, özvegy
 
@@ -204,8 +204,8 @@ Hagyd, hogy valaki segítsen neked valamiben, vagy fogadj el egy dicséretet an�
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Az elméleti alapot Fredrickson (2004) adja, a magány és a társas elszigeteltség következményeit Holt-Lunstad és mtsai (2015) metaanalízise és Cacioppo és mtsai (2010) követéses vizsgálata. A felnőtt kötődés változásáról Fraley és mtsai (2011) és Fraley és Roisman (2019) tanulmányai szólnak. Weziak-Bialowolska és mtsai (2021) két követéses vizsgálatban (1209 és 495 fő) azt találták, hogy a mások javát szolgáló beállítottság az idővel jobb életelégedettséggel, kevesebb szorongással és kisebb magánnyal járt együtt; ez megfigyeléses adat, nem bizonyítja az ok-okozatot.
+[kutatás] Fredrickson (2004) a szeretetet a pozitív érzelmek elméletébe illeszti. A kapcsolatok hiányának árát Holt-Lunstad és mtsai (2015) metaanalízise, illetve Cacioppo és mtsai (2010) öt éves követése mutatja, a kötődés alakulását pedig Fraley és mtsai (2011), valamint Fraley és Roisman (2019) elemzi. Weziak-Bialowolska és mtsai (2021) két követéses vizsgálatban (1209 és 495 fő) azt találták, hogy a mások javát szolgáló beállítottság az idővel jobb életelégedettséggel, kevesebb szorongással és kisebb magánnyal járt együtt; ez megfigyeléses adat, nem bizonyítja az ok-okozatot.
 
 [magyarázat] A felsorolt tanulmányok egyike sem a három tételes repó-változatot vizsgálta, ezért a pontszámodra csak óvatos következtetések vonhatók le.
 
-A határokról röviden: a kérdőív a kapcsolatokhoz való viszonyt méri, nem azok minőségét; a fordítás validálatlan, a tartományok saját beosztások, szakértői átnézés nem volt. A szeretet-erősség nem helyettesít terápiát, és nem diagnózis. Ha a kapcsolataid fájnak, ha magányodban elnehezülsz, vagy bántalmazást, kontrollt, fenyegetést élsz át, fordulj szakemberhez. Ha nagyon elmerülsz a sötét gondolatokban, a 116-123-as Lelki Elsősegély vonal fogadja a hívásod; közvetlen veszélynél a 112 az út.
+Végül a határok. A skála a kapcsolatokhoz fűződő viszonyodat érinti, a kapcsolataid minőségét nem; a fordításnak nincs validációja, a tartományok magamtól jöttek, szakértő nem nézte át. A szeretet-erősség nem helyettesít terápiát, és nem diagnózis. Ha a kapcsolataid fájnak, ha magányodban elnehezülsz, vagy bántalmazást, kontrollt, fenyegetést élsz át, fordulj szakemberhez. Ha nagyon elmerülsz a sötét gondolatokban, a 116-123-as Lelki Elsősegély vonal fogadja a hívásod; közvetlen veszélynél a 112 az út.

@@ -26,7 +26,7 @@ Az öt tétel egy része gondolat (könnyen fel tudom idézni, mit csodálok; b�
 
 A válaszok önjellemzések, ezért a hangulatod erősen befolyásolja őket. Egy vita utáni este a csodálat nehezebben idézhető fel, mint egy jó hétvége után. Az is lehet, hogy valaki valóban becsül, de nem szokta kimondani, és így alacsonyra pontoz a „kifejezem” tételnél.
 
-A tételeket a modell elemeire írtuk; nem a Gottman Intézet saját eszköze, és pszichometriai vizsgálatáról nem tudok. Nem mér szerelmet, szexuális vonzalmat vagy hűséget, és nem mutatja meg, hogy a párod hogyan érzékel téged, csak azt, hogy te hogyan látod. Az alacsony pontszám nem jelenti, hogy nincs szeretet. A sávhatárok helyi konvenciók.
+Az öt mondat saját fogalmazás a modell alapján, így a Gottman Intézet hivatalos kérdőívével nem azonos, mérési adatot pedig nem találtam róla. A szerelmet, a vonzalmat és a hűséget nem érinti, és a párod valódi érzéseit sem: kizárólag a te szemszögedet mutatja. Alacsony szám mellett is lehet szeretet.
 
 ## Hogyan működik {d}
 
@@ -34,11 +34,11 @@ A megbecsülés egyfajta szűrő. Ha van benne bizalom és jóindulat, a másik 
 
 Megtartása aktív feladat. A csodálat nem magától marad fenn: a figyelem azt látja, amit keres. Aki naponta egyszer kimondja, mit értékel, az közben a saját figyelmét is a jóra állítja.
 
-[kutatás] Carrère és munkatársai 2000-ben 95 újházas pár szóbeli történetét elemezték, és az észlelt házassági kötelék tényező jól jelezte előre, hogy a párok együtt maradnak-e a vizsgált időszakban. A közlemény szerint az eredmény a kapcsolatról szóló, szelektív figyelmen alapuló észleleteket is érinti.
+[kutatás] Amikor újházas párokat arra kértek, meséljenek a közös múltjukról, az interjú alapján kirajzolódó észlelt kötelék a közlemény szerint a későbbi házassági sorssal függött össze (Carrère és mtsai 2000; 95 pár). A szerzők szerint a kapcsolatról alkotott kép szelektív figyelemhez is köthető.
 
-[kutatás] Gottman és Levenson 1999-ben azt is megnézte, hogyan „pattan vissza” egy pár a vita után egy kellemes beszélgetésben. A közlemény szerint a pozitív beszélgetés érzelmi adataiból 92,7%-os pontossággal lehetett jelezni a válást a vizsgált mintában.
+[kutatás] Egy másik munkában a vita utáni kellemes beszélgetést is lekódolták: az érzelmi adatokból a közlemény szerint 92,7%-os pontossággal lehetett jelezni a négy év alatti válást, a vita adataiból 82,6%-ossal (Gottman és Levenson 1999).
 
-[magyarázat] A két eredmény arra utal, hogy az, hogyan beszélnek a párok a kapcsolatról és a közös pozitív pillanatokról, összefügg a további alakulással. A minták kicsik és házasságban élő amerikai párokból valók, az eredmény nem mond semmit arról, hogy a te kapcsolatodban mi lesz.
+[magyarázat] Mindkét eredmény azt sugallja, hogy a jó pillanatok és a kapcsolatról szóló mondatok összefüggnek a kapcsolat további sorsával. A minták amerikai, házas párokra vonatkoznak, magadra nem alkalmazhatod őket jóslatként.
 
 ## Honnan alakulhat ki {d}
 
@@ -75,7 +75,7 @@ Leggyakrabban a kimerült, rutinszerű időszakokban kopik: kisgyerekes évek, k
 
 [kutatás] Fredrickson 2001-es elmélete szerint a pozitív érzelmek tágítják a figyelmet és hosszú távú erőforrásokat építenek. Ez általános modell, nem kifejezetten párokra szól, de illeszkedik a megbecsülés körforgásához.
 
-[kutatás] Gable és mtsai (2006) szerint a jó hírekre adott támogató válasz szorosabban függött össze a kapcsolat jólétével és a szakítással, mint a rossz hírekre adott válasz.
+[kutatás] Gable és mtsai (2006) 79 randevúzó pár videózott beszélgetéseiben a jó hírre adott válasz két hónap múlva erősebben jelezte a kapcsolat jólétét és a szakítást, mint a rossz hírre adott.
 
 ## Életterületek
 
@@ -115,7 +115,7 @@ Leggyakrabban a kimerült, rutinszerű időszakokban kopik: kisgyerekes évek, k
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A három sáv (2,5 alatt, 2,5–3,4, 3,5-től) helyi megegyezés, norma nincs mögötte.
+Három kényelmi tartományt jelöltünk (2,5 alatt, 2,5-től 3,4-ig, 3,5-től), amelyek nem hivatalos határértékek.
 
 **Alacsony (2,5 alatt).** A csodálatot nehezen idézed fel, vagy ritkán mondod ki. Gyakori fáradt vagy sérelmes időszakban; érdemes újra felfedezni, mit becsülsz.
 
@@ -172,7 +172,7 @@ Mit érdemes megfigyelni? A múltbeli megbecsülés erőforrás a jelenhez.
 
 [kérdés] Mi tetszett meg a másikban elsőként, és megvan-e még?
 
-**Mit mutat a három történet együtt?** A megbecsülés lehet elfelejtett (Judit), kimondatlan (Szabolcs), vagy a múltban eleven (Réka). Mindhárom más lépést kér.
+**Összegzés a három történetből.** Juditnál az elismerés feledésbe merült, Szabolcsnál nem hangzott el, Rékánál pedig csak az emlékekben él; mindháromhoz más lépés illik.
 
 ## Kommunikációs példák
 
@@ -184,7 +184,7 @@ Mit érdemes megfigyelni? A múltbeli megbecsülés erőforrás a jelenhez.
 
 ## Gyakorlatok
 
-Négy próba. Ha valamelyik erőltetettnek érződik, kezdj kisebb lépéssel. Ha a kapcsolatban bántalmazás van, az elismerés ne kényszer legyen.
+Négy kis kísérlet következik. Ha valamelyik erőltetett, válassz kisebb lépést. Ha a kapcsolatban bántalmazás van, az elismerés soha ne legyen kényszer.
 
 ### 1. Esti elismerés
 
@@ -220,10 +220,10 @@ Mondj egy konkrét dolgot, amit aznap értékeltél.
 
 ## Mikor érdemes segítséget kérni?
 
-Ha hónapok óta nem tudsz semmit találni, amit becsülsz a másikban, ha a csodálat helyett lenézés van, vagy ha a kapcsolatban megaláztatás, kontroll és félelem uralkodik, érdemes párterapeutához fordulni. Sürgős vagy önsértő gondolatnál a 116-123-as Lelki Elsősegély segít, közvetlen veszélynél a 112.
+Ha már hónapok óta semmi jót nem látsz a másikban, a csodálat helyét lenézés vette át, vagy a kapcsolatban megalázás, kontroll és félelem van, kérj párterapeutától segítséget. Ha magadban önsértő gondolatot találsz, a 116-123 (Lelki Elsősegély) mellett érdemes valakit személyesen is megkeresned; közvetlen veszélynél 112.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Alapok: az újházasok szóbeli története és a kapcsolati kötelék (Carrère és mtsai 2000), a pozitív beszélgetés és a válás előrejelzése (Gottman és Levenson 1999; Carrère és Gottman 1999), a jó hírekre adott válaszok (Gable és mtsai 2006), a pozitív érzelmek tágító szerepe (Fredrickson 2001), a hétköznapi pillanatok (Driver és Gottman 2004). Ezek csoportszintű, főleg amerikai, házasságban élő mintákból származnak.
+[kutatás] Források: Carrère 2000 (interjú és kötelék), Gottman és Levenson 1999 és Carrère és Gottman 1999 (a pozitív érzelmek és a kimenetel), Gable 2006 (jó hírek), Fredrickson 2001 (tágító pozitív érzelmek), Driver 2004 (hétköznapi pillanatok), Levenson 1993 (idősebb házasságok). Csoportátlagok, főleg amerikai házaspárok.
 
-Korlátok. Saját, öt tételes részskála, pszichometriai adat nélkül; az önjellemzés ingadozik a hangulattal. Nem diagnózis és nem előrejelzés. A sávokat mi vettük fel. Segítség: 116-123, veszélyben 112.
+Határok: öt tétel, mérési adat nélkül, a válaszok a pillanatnyi hangulattal ingadoznak. Nem diagnózis, nem jóslat.

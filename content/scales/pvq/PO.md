@@ -5,7 +5,7 @@ instrument: pvq
 tier: B
 status: mintafejezet
 review: nincs
-sources: [schwartz2012, bardi2003, schwartz2000, sagiv2022, parksleduc2015, bojanowska2021, watanabe2020, bardi2014]
+sources: [schwartz2012, bardi2003, schwartz2000, sagiv2022, bardi2014]
 related: [pvq.AC, pvq.SE, pvq.CO, pvq.TR, pvq.BE, pvq.UN, pvq.SD, bf.A, bf.E]
 updated: 2026-12-15
 ---
@@ -20,17 +20,17 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-A PVQ-21 két portréállítással méri a hatalmat. Az egyik olyan embert ír le, akinek fontos, hogy gazdag legyen, sok pénzt és drága dolgokat szeretne. A másik olyat, akinek fontos, hogy mások tiszteljék, és az emberek azt tegyék, amit ő mond. Hatfokú skálán jelölöd, mennyire hasonlít rád az illető. A rendszer a válaszaidat a saját 21 tételes átlagodhoz viszonyítja, így a hatalom pontszáma azt jelzi, hogy a te belső rangsorodban fölötte vagy alatta áll az átlagnak.
+Két rövid portré szól erről az értékről. Az egyikben valaki vagyonra vágyik, sok pénzt és drága tárgyakat szeretne. A másikban valakinek az a fontos, hogy tiszteljék, és hogy a többiek tegyék, amit mond. Mindkettőre 1-től 6-ig jelzed, mennyire ismersz magadra; az eredmény a saját átlagodhoz mért különbség.
 
-A repóban lévő változat helyi fordítás, a European Social Survey 21 tételes formájára épül. A magyar változat validációját nem találtam, normaadat nincs hozzá. Két tétel egy értékre nagyon kevés: az egyik válasz megváltoztatása látványosan mozdít az eredményen. Ezért a skála irányt mutat, nem mér pontosan.
+Ez a változat nem a hivatalos hazai kiadás: a European Social Survey 21 tételes formájának helyi fordítása. Hogy létezik-e hozzá hazai validáció, azt nem találtam meg, normatáblát pedig nem ismerek. Két tétel egy értékre keveset ad; egyetlen válasz átírása is érezhetően elmozdítja a számot, ezért iránynak tekintsd.
 
-Amit a két tétel nem fed le: hogy hétköznapi tetteidben mennyire hajszolod a státuszt, hogyan látnak mások, vezetőnek való vagy-e, és hogy a befolyás mellett mennyire foglalkoztat a többiek sorsa. A lenti három sáv (−0,5, illetve +0,5 a határ) a felület saját megegyezése, nem publikált érték.
+Ami kívül esik a skálán: hogy hétköznapi tetteidben mennyire hajszolod a rangot, hogyan látnak mások, alkalmas vagy-e vezetőnek, és hogy a befolyás mellett mennyire foglalkoztat a többiek sorsa. A lenti három tartomány határa (−0,5, illetve +0,5) házi megegyezés, nem közölt érték.
 
 ## Hogyan működik {d}
 
 [modell] Schwartz elmélete szerint az értékek kör mentén rendeződnek: a szomszédos értékek motivációja összefér, a szemközti értékeké feszül. A hatalom a teljesítménnyel együtt az önérvényesítés csoportját alkotja, vagyis a saját státusz és siker irányába húz. Szemben vele az önmeghaladás áll: a jóindulat és az univerzalizmus, amelyek mások és a világ jólléte felé fordulnak. Aki a hatalomnak sok súlyt ad, annak gyakran valamivel nehezebb a másikat is nagyra tartani, de a kettő nem kizárja egymást.
 
-[kutatás] Schwartz és munkatársai 2012-ben 15 mintán, tíz országban, 6059 fővel vizsgálták a finomított elméletet. Eredményük szerint az értékek valóban körhöz hasonló motivációs folytonosságot alkotnak, és az eredeti tíz érték helyett 19 jól megkülönböztethető érték írható le. A hatalom itt további részekre bontható, amelyek külön kapcsolódnak a külső változókhoz.
+[kutatás] Tíz országból, tizenöt mintából, összesen 6059 emberről gyűjtöttek adatot Schwartz és munkatársai (2012), és azt kapták, hogy az értékek folytonos kört rajzolnak, amelyen az eredeti tíz helyett tizenkilenc érték különíthető el. A hatalom itt részekre bomlik, és a részek külön-külön más külső változókhoz kötődnek.
 
 [magyarázat] A két tétel eltérő irányba mutat: az egyik a vagyon, a másik a tisztelet és a befolyás felé. Ha az egyiknél magasat, a másiknál alacsonyat jelölsz, az árnyaltabb kép, mint az átlag.
 
@@ -38,7 +38,7 @@ Amit a két tétel nem fed le: hogy hétköznapi tetteidben mennyire hajszolod a
 
 ## Honnan alakulhat ki {d}
 
-Az eredmény magából nem derül ki, honnan ered a viszonyod a hatalomhoz. Négy lehetséges útvonal következik; keveredhetnek, és lehet, hogy egyik sem a tiéd.
+Honnan ered nálad a rang, a befolyás vagy a pénz súlya? Négy gondolatmenet segíthet; keveredhetnek, és lehet, hogy egyik sem te vagy.
 
 [modell] Az első a tapasztalat arról, mit hoz a státusz. Ha a környezetedben a tekintély védett, a hangtalanság pedig kiszolgáltatottság volt, a befolyás biztonságot jelenthetett. Ha viszont a hatalom fájdalmat okozott, a mérséklése vagy kerülése válhatott fontossá.
 
@@ -67,7 +67,7 @@ Alacsony súlynál halkabb a hang: „mindegy, mit döntenek”. Ez lehet közö
 - „A pénz védelem.”
 - „Ha irányítok, mindenki jól jár.”
 
-Ezekben van igazság; a torzítás ott kezdődik, ahol a befolyás lesz az egyetlen biztonsági forrás.
+Kis igazságmag mindegyikben van; a gond ott kezdődik, ahol a befolyás lesz az egyetlen biztonsági forrás.
 
 ## Aktiváló helyzetek és fenntartó körök
 
@@ -93,35 +93,31 @@ A fenntartó kör egyik formája: a kontrollra való törekvés rövid távon re
 
 *Vakfoltok.* A kontrollra törekvés túlterhelhet, és mások kezdeményezését elfojthatja. A hatalom túlzott szerepe mellett kevésbé látszik a másik szükséglete, a visszahúzódó hozzáállás mellett pedig a saját igény vész el.
 
-[kutatás] Bojanowska és Urbańska 2021-ben egy 1161 fős lengyel mintán azt találta, hogy az önérvényesítés szerepe a jóllétben nem egyértelmű, miközben a nyitottság, az önmeghaladás és a megőrzés pozitívan függött össze vele. Ez keresztmetszeti vizsgálat, így okot nem bizonyít.
-
 ## Megkülönböztetés
 
 **Hatalom és teljesítmény.** A teljesítmény a rátermettség bizonyítása a társas mérce szerint, a hatalom a rang és az erőforrások feletti rendelkezés; szomszédos értékek, mégsem azonosak.
 
 **Hatalom és biztonság.** A biztonság védekezés, a hatalom irányítás: mindkettő kontroll felé húz, de más okból.
 
-**Hatalom és önirányítás.** Az önirányítás a saját élet feletti szabadság, a hatalom mások felett. Aki szabad akar lenni, nem biztos, hogy uralni akar.
+**Hatalom és önirányítás.** Más a két vágy iránya: az önirányítás a saját életed fölötti szabadságot keresi, a hatalom mások fölötti súlyt. Aki független akar lenni, még nem akar uralkodni.
 
-**Érték és viselkedés.** A magas pontszám nem jelenti, hogy zsarnok vagy. Az értékekből a tetteket a normák, a helyzet és a tapasztalat is formálják.
-
-[kutatás] Parks-Leduc és munkatársai 2015-ös metaanalízise, amely 60 vizsgálatot fogott át, a vonások és a Schwartz-értékek közti kapcsolatot következetesnek, de nem nagynak találta, így a kettő különböző konstruktum.
+**Pontszám és tett.** A magas érték nem teszi zsarnokká az embert: a tetteket a normák, a helyzet és a tapasztalat is formálja, nem csak az érték.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A pontszám a két hatalom-tétel átlaga a teljes 21 tételes átlagodhoz viszonyítva. A határok helyi konvenciók.
+Hogyan olvasd: vedd a két hatalom-tételed átlagát, vond ki belőle a mind a 21 tételre vett átlagodat. A három tartomány határa házi megegyezés.
 
-**Alacsony (−0,5 alatt).** A hatalom a rangsorod alsóbb szintjén áll. Ez gyakran jelenti, hogy a státuszt és a pénzt kevésbé hajszolod, de jelezhet visszahúzódást is. Érdemes megnézni, hol maradsz csendben, bár szeretnél beleszólni.
+**Alacsony (−0,5 alatt).** Nálad a rang és a vagyon szerényebb szerepet kap. Gyakran jelent nyugalmat a státusszal szemben, néha viszont azt, hogy a saját szavad nem kerül elő.
 
-**Közepes (−0,5 és +0,5 között).** A hatalom nagyjából annyira fontos, mint a többi érték átlaga. Helyzettől függően erősödhet vagy halványulhat.
+**Közepes (−0,5 és +0,5 között).** Se nem hajt, se nem riaszt: a hatalom nagyjából annyi helyet foglal, mint a többi érték átlagosan.
 
-**Magas (+0,5 fölött).** A hatalom a rangsorod előkelő helyén van. Ez nem negatív. Érdemes tudni, hogy a környezet mennyire terhelhető, és hogy mellette hol van a másik ember hangja.
+**Magas (+0,5 fölött).** Te a rangot és a ráhatást a fontosak közé sorolod. Ez nem baj; azt érdemes végiggondolni, kinek mennyit bírnak el a kapcsolataid abból, amit te vállalsz.
 
-Egyik tartomány sem erény vagy hiba; az dönt, hogy az érték illik-e ahhoz az élethez, amit építeni szeretnél.
+Nem valamelyik tartomány a jó: az ér valamit, ha az érték illik az életedhez.
 
 ## Esetek
 
-Réka, Tamás és Margit kitalált figurák; három különböző arcát mutatják ugyanannak az értéknek.
+Réka, Tamás és Margit nem létező emberek; három helyzet arra, milyen sokféle lehet a hatalom iránti érték.
 
 ### Réka, 34 éves, startup-alapító
 
@@ -179,11 +175,11 @@ Mit érdemes megfigyelni? A hatalom értéke átalakulhat befolyássá, mentorá
 
 [kérdés] Milyen új formában élhetnéd meg azt, amit a hatalom kapcsán igazán szeretsz?
 
-**Közös szál.** Réka megosztotta a döntést, Tamás kimondta a határát, Margit új formát adott a befolyásának. Egyikük sem az értéket dobta el.
+**A szál, ami összeköt.** Réka megosztotta a döntést, Tamás kimondta, ahol határa van, Margit új formát talált a befolyásának.
 
 ## Kommunikációs példák
 
-Mondatkísérletek; igazítsd a saját hangodhoz.
+Hangpróbák; változtass rajtuk, amíg a saját hangodon szólnak.
 
 - Átadáskor, ehelyett: „Majd én megcsinálom.” Próbáld így: „Ezt te viszed, az eredményt pénteken megnézzük.”
 - Határhúzásnál, ehelyett: „Hagyjanak békén.” Próbáld így: „Ebben a kérdésben nekem is szavam van.”
@@ -191,7 +187,7 @@ Mondatkísérletek; igazítsd a saját hangodhoz.
 
 ## Gyakorlatok
 
-Négy kísérlet. Ha bármelyik erős indulatot hoz, vagy a kapcsolatodban fenyegetést élsz át, hagyd abba, és szólj valakinek.
+Négy próbálkozás jön. Ha indulatot szítanak, vagy megfélemlítést élsz át a kapcsolatodban, szólj valakinek, és tedd le őket.
 
 ### 1. Döntési térkép
 
@@ -227,10 +223,10 @@ Válassz egy kis, kockázatmentes döntést, amelyet átadsz. Ne szólj bele, cs
 
 ## Mikor érdemes segítséget kérni?
 
-A hatalomhoz való viszony önmagában nem probléma. Szakember segítsége akkor hasznos, ha a kontrollvágy vagy a kiszolgáltatottság miatt tartósan romlanak a kapcsolataid, ha kényszert vagy megfélemlítést alkalmazol vagy tapasztalsz, ha az elismerés hiánya hónapok óta nyomaszt, vagy ha elviselhetetlen a helyzeted. Veszélyben a 112-t hívhatod, lelki krízisben a 116-123-as Lelki Elsősegély vonal éjjel-nappal hívható. Háziorvos, pszichológus vagy pszichoterapeuta segíthet.
+Az, hogy fontos a rang vagy a pénz, nem baj. Érdemes szakmai segítséget kérni, ha a kontrollvágy vagy a kiszolgáltatottság érzése miatt tartósan romlanak a kapcsolataid, ha te vagy más kényszert, megfélemlítést él át, ha az elismerés hiánya hónapok óta nyomaszt. A lelki krízisekre is gondolva: a 116-123 a Lelki Elsősegély vonala, a 112 pedig a közvetlen veszélyé. Háziorvos, pszichológus, pszichoterapeuta is fordulási pont lehet.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet forrásai: a finomított értékelmélet (Schwartz és mtsai 2012), az értékek és a viselkedés kapcsolata (Bardi és Schwartz 2003), az értékek és a vonások (Parks-Leduc és mtsai 2015), az értékek és az aggodalmak (Schwartz és mtsai 2000), az értékek stabilitása (Bardi és mtsai 2014), a jóllét (Bojanowska és Urbańska 2021; Watanabe és mtsai 2020), valamint az áttekintés (Sagiv és Schwartz 2022).
+[kutatás] Forrásmegjegyzés: a 19 értékes finomított modell Schwartz és mtsai 2012-es közleményéből, az érték és hétköznapi viselkedés viszonya Bardi és Schwartz 2003-as munkájából, az aggodalmakkal való összefüggés a 2000-es Worries and values tanulmányból, az életszakaszos stabilitás Bardi és mtsai 2014-es követéséből, az áttekintő keret Sagiv és Schwartz 2022-es cikkéből származik.
 
-Végül: az eredmény két helyi fordítású tételből jön, magyar validációt nem találtam, a sávhatárok házi megegyezések, és a szöveget szakember még nem nézte át. Értéket mér, nem tulajdonságot vagy betegséget, és a jövőbeli tetteidről sem dönt.
+Kérlek, olvasd úgy ezt a szöveget, mint egy gondolatindítót: két tétel, helyi fordítás, házi sávok, szakmai lektorálás nélkül. Nem diagnózis, nem jóslat.

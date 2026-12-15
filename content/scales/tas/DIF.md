@@ -6,7 +6,7 @@ tier: B
 status: mintafejezet
 review: nincs
 sources: [bagby2020, preece2024, brewer2016, gaggero2021, honkalampi2022, ditzer2023, lieberman2011, berenguer2019, seah2022]
-related: [tas.DDF, tas.EOT, tas.total, ders.clarity, ders.aware, ders.total, scs.total, bf.N, ysq.ee, smi.detached]
+related: [tas.DDF, tas.EOT, tas.total, ders.clarity, ders.aware, ders.total, scs.total, bf.N, smi.detached]
 updated: 2026-12-15
 ---
 

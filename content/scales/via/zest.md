@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] Hétfő reggel van, a többiek még a kávégép körül topognak, te pedig már azon izgulsz, milyen lesz a mai megbeszélés. Este fáradtan érsz haza, mégis van kedved elmenni egy sétára vagy felhívni valakit. Máskor viszont napokig semmihez nincs kedved, és azt sem tudod, miért.
 
-[modell] A VIA-72-ben a lelkesedés három állításból áll: energikusan lépsz-e az életbe, lelkesedéssel csinálod-e, amit csinálsz, és élvezed-e az életet. Mindegyikre 1–5 között válaszolsz, a három szám összege 3 és 15 közé esik. A felület a 24 erősséget az összeg szerint sorba állítja, és az első ötöt mutatja szignatúra-erősségként.
+[modell] A lelkesedést itt három mondat vizsgálja: mennyire lépsz energikusan az életbe, mennyire csinálod lelkesen, amit csinálsz, és mennyire élvezed az életet. Mindegyikhez 1–5 pontot adsz, így az összeg 3 és 15 közé esik. A felület a 24 erősséget az összeg szerint sorba állítja, és az első ötöt mutatja szignatúra-erősségként.
 
 [magyarázat] Ez a sorrend nem rangsorol embert, csak azt mutatja, mely erősséged tűnik most a leginkább jellemzőnek. Alacsony pontszám nem hiba, és a hangulatod, az alvásod vagy a betegséged is belerajzolhat.
 
@@ -44,7 +44,7 @@ A pontszámból nem látszik, miért ilyen a lendületed. Többféle út is lehe
 
 [modell] Az egyik az alkat: van, akit eleve gyorsabb tempó és erősebb izgalom jellemez, ez a bf.E fejezetben is megjelenik. A második a test: alvás, mozgás, étkezés, hormonok, gyulladásos vagy pajzsmirigy-betegségek mind rajta hagyják a nyomukat az energiaszinten, és ezeket orvos tudja vizsgálni. A harmadik a környezet: ha otthon vagy az iskolában a lelkesedést megmosolyogták, csendesítették („ne ugrálj”, „ne légy ennyire hangos”), az ember megtanulhat visszafogott maradni. Ha viszont örültek az ötleteidnek, könnyebb volt megtartani a lendületet.
 
-[magyarázat] Ezek lehetséges magyarázatok, nem ítéletek. Lehet, hogy alacsony pontszámnál egyszerűen kimerültél, és az nem is tartozik a jellemedhez.
+[magyarázat] Mindez feltételezés. Alacsony pontszám mögött egyszerűen kimerültség is állhat, ami nem a jellemed része.
 
 [kutatás] Cebolla és munkatársai (2025) huszonegy áttekintést összegezve a kedvesség, humor, remény, perspektíva és hála fejlesztésére találtak a legerősebb kísérleti bizonyítékot. A lelkesedés ebben az öt között nincs, és a szerzők szerint a 24 erősségből a legtöbbre még kevés a megbízható RCT. Ez nem azt jelenti, hogy a lelkesedés nem fejleszthető, csak azt, hogy egyelőre nem ismert, melyik gyakorlat célozza a legjobban.
 
@@ -204,8 +204,8 @@ Szánj egy meghatározott időt arra, hogy semmit se kelljen teljesítened.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet Seligman és mtsai (2005) áttekintésére támaszkodik a karaktererősségek osztályozásáról és a pozitív gyakorlatokról, McGrath és Wallace (2021) VIA-vizsgálatára, Soria-Reyes és mtsai (2023) lelkesedést és reményt vizsgáló tanulmányára, Fredrickson (2004) elméletére, Cebolla és mtsai (2025) áttekintésére, valamint Yan és Chan (2020) áttekintésére, amely szerint a krónikus betegséggel élők körében az erősségalapú beavatkozások vizsgálata még kevés és heterogén.
+[kutatás] Az erősségek osztályozásáról és a pozitív gyakorlatokról Seligman és mtsai (2005) áttekintése, a VIA-eszköz átdolgozott változatáról McGrath és Wallace (2021) ad képet; emellett Soria-Reyes és mtsai (2023) lelkesedést és reményt vizsgáló tanulmányára, Fredrickson (2004) elméletére, Cebolla és mtsai (2025) áttekintésére, valamint Yan és Chan (2020) áttekintésére, amely szerint a krónikus betegséggel élők körében az erősségalapú beavatkozások vizsgálata még kevés és heterogén.
 
 [magyarázat] A fenti kutatások más eszközökkel, hosszabb kérdéssorokkal dolgoztak, így a te három számodról legfeljebb sejtéseket engednek.
 
-A korlátok: három mondatból nem lehet árnyalt képet rajzolni, a magyar szöveg validálatlan, a tartományok saját beosztások, szakember pedig nem olvasta át a fejezetet. A lelkesedés se nem erény-bizonyítvány, se nem diagnózis. Ha az energiád hetek óta tartósan elfogyott, vagy a lendület kontrollálhatatlanul túlszalad, keress fel háziorvost vagy pszichológust. Ha az estéid elviselhetetlenül nehezek, a 116-123-as Lelki Elsősegély vonal beszél veled; ha azonnali veszélyben vagy, tárcsázd a 112-t.
+Mit nem tud ez a fejezet? Három mondatból nem lesz árnyalt portré, ráadásul egyetlen válaszadási alkalom rossz napot is rögzíthet. Szakértő nem olvasta át, a magyar szöveg ellenőrizetlen, a tartományok kitaláltak. A lelkesedés sem érdem, sem diagnózis. Ha az energiád hetek óta tartósan elfogyott, vagy a lendület kontrollálhatatlanul túlszalad, keress fel háziorvost vagy pszichológust. Ha az estéid elviselhetetlenül nehezek, a 116-123-as Lelki Elsősegély vonal beszél veled; ha azonnali veszélyben vagy, tárcsázd a 112-t.
