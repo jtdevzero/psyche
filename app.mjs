@@ -14,7 +14,7 @@ import {seal,unpack,mergeProfile,migrate7} from './backup.mjs'
 import {crisisKinds,crisisKindsOfRow,crisisBlock} from './src/features/crisis.mjs'
 import {tests} from './engine.mjs'
 import {therapistView} from './src/features/therapist.mjs'
-import {ensureTest} from './loader.mjs'
+import {ensureTest,i18nLang} from './loader.mjs'
 import {catalog as C} from './catalog.mjs'
 const $=s=>document.querySelector(s), main=$('main'),statusLine=$('#status')
 const esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
@@ -212,6 +212,7 @@ import {guide} from './guide.mjs'
 let start7=matchMedia('(prefers-color-scheme: dark)').matches?'obsidian':'porcelain'
 try{start7=localStorage.getItem('psyche-theme7')||({true:'obsidian',false:'porcelain'})[localStorage.getItem('psyche-mode')]||start7}catch{}
 applyTheme7(start7)
+document.documentElement.lang=i18nLang
 $('#mode').onclick=()=>{
  const order=['porcelain','obsidian','aurora']
  theme7(order[(order.indexOf(document.body.dataset.theme)+1)%3])
@@ -643,11 +644,12 @@ function backupControls(){
  }
 }
 function settings(){
- panel(`<h2>Saját adatok</h2>${privacy()}<p>A PSYCHE ezen a böngészőn tárolja a félbehagyott válaszokat, a kész mérések pontszámait, a célokat és a naplót. A kitöltés végén a tételes válaszokat eldobja. A régi oldal mentéseihez nem nyúl.</p>
+ panel(`<h2>Saját adatok</h2><h3>Nyelv · Language · Sprache</h3><div class="tools" role="group" aria-label="Nyelv">${[['hu','Magyar'],['en','English'],['de','Deutsch']].map(([c,n])=>`<button class="btn" data-lang="${c}" aria-pressed="${c===i18nLang}">${n}</button>`).join('')}</div><p>Az angol és a német változat fokozatosan készül: a kérdőívek szövegei fordítottak, a többi rész egyelőre magyarul jelenik meg. A fordítások helyiek és nem validáltak.</p>${privacy()}<p>A PSYCHE ezen a böngészőn tárolja a félbehagyott válaszokat, a kész mérések pontszámait, a célokat és a naplót. A kitöltés végén a tételes válaszokat eldobja. A régi oldal mentéseihez nem nyúl.</p>
  <p>A sima JSON-fájl titkosítatlan. A fájl jelszava és a helyi védelem külön állítható be. Az ugyanazon webhelyen futó alkalmazások hozzáférhetnek a helyi tárhoz. Kerüld a megosztott eszközöket és az egyidejű szerkesztést több lapon.</p>
  <h3>Terapeutamód</h3><p>Külön, kötelezően titkosított tároló más emberek adataihoz. Nem keveredik a saját profilod adataival.</p><a class="tag" href="#therapist">Terapeutamód →</a><h3>Visszaállítási pont</h3><p>A titkosított másolat jelszóval védett helyreállítási pont. Az ellenőrzés után külön választható a teljes profil visszaállítása vagy az új elemek hozzáadása.</p><p>Jelszó nélkül a védett fájlt nem lehet visszaállítani. A jelszót külön őrizd meg.</p><div class="vault"><label>Jelszó a mentéshez vagy megnyitáshoz<input id="pass" type="password" autocomplete="off" placeholder="Legalább 12 karakter"></label><label>Jelszó újra · csak új mentéshez<input id="repeat" type="password" autocomplete="off"></label><button class="btn" id="lock">Ellenőrzött, titkosított másolat letöltése</button></div><h3>Visszatöltés</h3><p>PSYCHE teljes mentést válassz. Azonos időpontú méréseknél és jegyzeteknél, illetve azonos teszt piszkozatánál a helyi változat marad meg. A többi PSYCHE-lapot előbb zárd be.</p><div class="vault"><input id="backupFile" type="file" accept=".json" aria-label="PSYCHE-mentés"><button id="inspect">Fájl ellenőrzése</button><strong id="preview"></strong><button hidden class="btn" id="apply">Új adatok hozzáadása</button></div><div class="tools"><button id="export" class="btn">Sima JSON letöltése</button><button id="erase">PSYCHE-adatok törlése</button></div><p id="msg" role="status"></p>`)
  backupControls()
  privacyEvents()
+ document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{try{localStorage.setItem('psyche-lang',b.dataset.lang)}catch{};location.reload()})
  $('#export').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({version:1,...state},null,2)],{type:'application/json'}));a.download='psyche.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
  $('#erase').onclick=()=>{if(confirm('Végleg törlöd az összes PSYCHE-mérést, félbehagyott választ és jegyzetet?')){state=empty();if(!temporary)rememberHub(null);save().then(ok=>{settings();$('#msg').textContent=ok||temporary?'A munkamenetet kiürítettük.':'A törlés nem menthető.'})}}
 }

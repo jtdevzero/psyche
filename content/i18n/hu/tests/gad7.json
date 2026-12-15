@@ -1,0 +1,22 @@
+{
+ "name": "Szorongás (GAD-7)",
+ "tab": "Szorongás",
+ "tabSub": "GAD-7 · 7 item",
+ "scale.0.l": "egyáltalán nem",
+ "scale.1.l": "néhány napon",
+ "scale.2.l": "a napok több mint felében",
+ "scale.3.l": "majdnem minden nap",
+ "header.statusText": "Az eredeti szűrő validált · Spitzer és mtsai (2006) · a helyi fordítás nem validált",
+ "header.eyebrow": "Generalized Anxiety Disorder-7 · Spitzer, Kroenke, Williams & Löwe (2006)",
+ "header.title": "Mennyire <em style=\"color:#2dd4bf\">feszült</em> a rendszered",
+ "header.lead": "A GAD-7 rövid szorongás-szűrő: hét kérdés az elmúlt két hét aggódásáról, feszültségéről és nyugtalanságáról. A generalizált szorongás mellett a pánik- és szociális szorongás szűrésére is használják.",
+ "header.intro": "<p><strong>Kitöltés:</strong> az elmúlt <strong>2 hétben</strong> milyen gyakran zavartak az alábbi problémák?</p>",
+ "sections.0.title": "Az elmúlt <em>két hét</em>",
+ "sections.0.items.0.t": "Idegesség, szorongás vagy feszültség érzése.",
+ "sections.0.items.1.t": "Nem tudod abbahagyni vagy kontrollálni az aggódást.",
+ "sections.0.items.2.t": "Túl sokat aggódsz különböző dolgok miatt.",
+ "sections.0.items.3.t": "Nehezen tudsz ellazulni.",
+ "sections.0.items.4.t": "Olyan nyugtalanság, hogy nehéz egy helyben maradni.",
+ "sections.0.items.5.t": "Könnyen bosszús vagy ingerlékeny leszel.",
+ "sections.0.items.6.t": "Félelem, mintha valami szörnyű történhetne."
+}

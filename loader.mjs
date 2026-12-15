@@ -1,4 +1,8 @@
 import {tests} from './engine.mjs'
+import {pickLang,applyOverlay} from './src/core/i18n.mjs'
+export const i18nLang=pickLang()
+export const overlayStats={}
+const i18nDone=new Set()
 const sources={
  "asrs": "allapot.mjs",
  "phq9": "allapot.mjs",
@@ -63,5 +67,12 @@ const sources={
 export async function ensureTest(id){
  if(!Object.hasOwn(sources,id))throw Error('Ismeretlen kérdőív')
  if(!Object.hasOwn(tests,id))await import('./content/'+sources[id])
+ if(i18nLang!=='hu'&&!i18nDone.has(id)){
+  i18nDone.add(id)
+  try{
+   const r=await fetch(`./content/i18n/${i18nLang}/tests/${id}.json`)
+   if(r.ok)overlayStats[id]=applyOverlay(tests[id],await r.json())
+  }catch{}
+ }
  return tests[id]
 }

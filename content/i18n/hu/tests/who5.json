@@ -1,0 +1,22 @@
+{
+ "name": "Jóllét (WHO-5)",
+ "tab": "Közérzet",
+ "tabSub": "WHO-5 · 5 item",
+ "scale.0.l": "egyszer sem",
+ "scale.1.l": "néha",
+ "scale.2.l": "az idő kevesebb mint felében",
+ "scale.3.l": "az idő több mint felében",
+ "scale.4.l": "az idő nagy részében",
+ "scale.5.l": "mindig",
+ "header.statusText": "Az eredeti skála validált · WHO (1998), Topp és mtsai (2015) · a helyi fordítás nem validált",
+ "header.eyebrow": "WHO-5 Well-Being Index · World Health Organization",
+ "header.title": "Milyen most a <em style=\"color:#10b981\">közérzeted</em>",
+ "header.lead": "Öt kérdés az elmúlt két hétről: mennyire voltál jókedvű, nyugodt, energikus, kipihent, és mennyire voltak a napjaid érdekesek. A világ egyik legtöbbet használt jóllét-mérője; a kutatások szerint érzékenyen jelzi a lehangoltságot is.",
+ "header.intro": "<p><strong>Kitöltés:</strong> az elmúlt <strong>két hétre</strong> gondolva, mennyire igazak rád az alábbi állítások?</p><p>Eredmény: 0–100 (a nyers pontszám négyszerese). 50 alatt gyenge jóllétről, 28 vagy alatta erősen csökkent jóllétről beszélünk, ilyenkor érdemes a PHQ-9 kérdőívet is kitölteni.</p>",
+ "sections.0.title": "Az elmúlt <em>két hét</em>",
+ "sections.0.items.0.t": "Jókedvű és vidám voltam.",
+ "sections.0.items.1.t": "Nyugodt és ellazult voltam.",
+ "sections.0.items.2.t": "Aktívnak és energikusnak éreztem magam.",
+ "sections.0.items.3.t": "Frissen és kipihenten ébredtem.",
+ "sections.0.items.4.t": "A mindennapjaim tele voltak olyan dolgokkal, amelyek érdekeltek."
+}

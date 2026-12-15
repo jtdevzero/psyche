@@ -1,0 +1,23 @@
+{
+ "name": "Élettel való elégedettség (SWLS)",
+ "tab": "Elégedettség",
+ "tabSub": "SWLS · 5 item",
+ "scale.0.l": "egyáltalán nem értek egyet",
+ "scale.1.l": "nem értek egyet",
+ "scale.2.l": "inkább nem értek egyet",
+ "scale.3.l": "semleges",
+ "scale.4.l": "inkább egyetértek",
+ "scale.5.l": "egyetértek",
+ "scale.6.l": "teljesen egyetértek",
+ "header.statusText": "Az eredeti skála validált · Diener és mtsai (1985) · a helyi fordítás nem validált",
+ "header.eyebrow": "Satisfaction With Life Scale · Ed Diener",
+ "header.title": "Mennyire vagy <em style=\"color:#10b981\">elégedett</em> az életeddel",
+ "header.lead": "Az SWLS a szubjektív jóllét kognitív oldalát méri: amikor egészében ránézel az életedre, mennyire tartod jónak a saját mércéd szerint. Nem a mai hangulatot, hanem az összképet.",
+ "header.intro": "<p><strong>Kitöltés:</strong> mennyire értesz egyet az alábbi állításokkal?</p><p>Összpontszám: 5–35. A szerző sávjai: 20 semleges, 21–25 kissé elégedett, 26–30 elégedett, 31 felett rendkívül elégedett.</p>",
+ "sections.0.title": "5 állítás",
+ "sections.0.items.0.t": "Az életem a legtöbb szempontból közel áll az ideálishoz.",
+ "sections.0.items.1.t": "Az életkörülményeim kiválóak.",
+ "sections.0.items.2.t": "Elégedett vagyok az életemmel.",
+ "sections.0.items.3.t": "Eddig megkaptam azokat a fontos dolgokat, amelyeket az élettől akartam.",
+ "sections.0.items.4.t": "Ha újraélhetném az életemet, szinte semmin nem változtatnék."
+}

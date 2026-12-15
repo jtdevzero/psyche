@@ -1,0 +1,23 @@
+{
+ "name": "Nappali álmosság (Epworth)",
+ "tab": "Álmosság",
+ "tabSub": "Epworth · 8 helyzet",
+ "scale.0.l": "soha nem alszom el",
+ "scale.1.l": "kis eséllyel",
+ "scale.2.l": "közepes eséllyel",
+ "scale.3.l": "nagy eséllyel",
+ "header.statusText": "Az eredeti skála validált · Johns (1991) · a helyi fordítás nem validált",
+ "header.eyebrow": "Epworth Sleepiness Scale · Murray W. Johns",
+ "header.title": "Mennyire vagy <em style=\"color:#a78bfa\">álmos</em> napközben",
+ "header.lead": "Az Epworth-skála azt méri, mekkora eséllyel bóbiskolnál el hétköznapi helyzetekben. Nem a fáradtságot (kimerültség, energiahiány), hanem a tényleges <strong>elalvási hajlamot</strong>. Magas értéke gyakran alvási apnoe, kevés alvás vagy más alvászavar jele.",
+ "header.intro": "<p><strong>Kitöltés:</strong> mekkora eséllyel bóbiskolnál el, vagy aludnál el az alábbi helyzetekben (nem csak fáradtnak éreznéd magad)? Az utóbbi időbeli szokásos életedre gondolj. Ha valamelyik helyzetben mostanában nem voltál, képzeld el, hogyan hatna rád.</p><p>Összpontszám: 0–24. 10 vagy alatta normál; 11–12 enyhe, 13–15 közepes, 16 vagy afölött súlyos nappali álmosság.</p>",
+ "sections.0.title": "8 hétköznapi <em>helyzet</em>",
+ "sections.0.items.0.t": "Ülve olvasok.",
+ "sections.0.items.1.t": "Tévét nézek.",
+ "sections.0.items.2.t": "Tétlenül ülök nyilvános helyen (pl. színházban, értekezleten).",
+ "sections.0.items.3.t": "Utasként ülök egy autóban egy órán át, szünet nélkül.",
+ "sections.0.items.4.t": "Délután lefekszem pihenni, ha a körülmények engedik.",
+ "sections.0.items.5.t": "Ülök és beszélgetek valakivel.",
+ "sections.0.items.6.t": "Csendben ülök egy alkohol nélküli ebéd után.",
+ "sections.0.items.7.t": "Autóban ülök, és néhány percre megállok a forgalomban."
+}

@@ -1,0 +1,20 @@
+{
+ "name": "PEDT",
+ "tab": "Időzítés",
+ "tabSub": "PEDT · 5 item",
+ "scale.0.l": "egyáltalán nem",
+ "scale.1.l": "kissé",
+ "scale.2.l": "közepesen",
+ "scale.3.l": "nagyon",
+ "scale.4.l": "rendkívül",
+ "header.statusText": "Validált eszköz alapján · helyi fordítás nem validált, tételenként még nem ellenőrzött",
+ "header.eyebrow": "Premature Ejaculation Diagnostic Tool · Symonds et al. (2007)",
+ "header.title": "Ejakuláció <em>időzítése</em>",
+ "header.lead": "A PEDT egy 5 tételes gyors szűrőeszköz a korai magömlésre. Nem a \"hány perc\" a kérdés — hanem a <em>kontroll</em>, a <em>frusztráció</em>, az <em>ingerküszöb</em> és a <em>distressz</em>. A gyors idő magában nem probléma, ha kontroll van; és a hosszú idő is lehet probléma, ha a kontroll hiányzik.",
+ "header.intro": "<p><strong>Kitöltés:</strong> Az utóbbi hónapok szexuális tapasztalataira gondolj. A partneri szex, nem az önkielégítés a fókusz.</p>",
+ "sections.0.items.0.t": "Nehéznek találod-e késleltetni az ejakulációt?",
+ "sections.0.items.1.t": "Előbb ejakulálsz, mint szeretnéd?",
+ "sections.0.items.2.t": "Nagyon kis stimulációra ejakulálsz?",
+ "sections.0.items.3.t": "Frusztráltnak érzed magad az ejakuláció időzítése miatt?",
+ "sections.0.items.4.t": "Mennyire aggódsz amiatt, hogy a partneredet nem elégíted ki szexuálisan, mert túl gyorsan ejakulálsz?"
+}
