@@ -1,8 +1,8 @@
 {
- "generatedOn": "2026-12-14",
+ "generatedOn": "2026-12-15",
  "networkRan": true,
- "total": 78,
- "verified": 78,
+ "total": 90,
+ "verified": 90,
  "mismatched": 0,
  "notRun": 0,
  "sources": {
@@ -1355,6 +1355,222 @@
    "yearMatch": true,
    "titleOverlap": 1,
    "detail": "Szerző és cím egyezik, az év egyezik (1998)."
+  },
+  "feist1998": {
+   "label": "Feist és mtsai · A meta-analysis of personality in scientific and artistic creativity",
+   "type": "Metaanalízis",
+   "ref": "15647135",
+   "kind": "pubmed",
+   "storedYear": 1998,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "A meta-analysis of personality in scientific and artistic creativity.",
+    "firstAuthor": "Feist GJ",
+    "year": "1998",
+    "journal": "Pers Soc Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (1998)."
+  },
+  "roberts2006": {
+   "label": "Roberts és mtsai · Patterns of mean-level change in personality traits across the life course: a meta-analysis of longitudinal studies",
+   "type": "Metaanalízis",
+   "ref": "16435954",
+   "kind": "pubmed",
+   "storedYear": 2006,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Patterns of mean-level change in personality traits across the life course: a meta-analysis of longitudinal studies.",
+    "firstAuthor": "Roberts BW",
+    "year": "2006",
+    "journal": "Psychol Bull"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2006)."
+  },
+  "roberts2017": {
+   "label": "Roberts és mtsai · A systematic review of personality trait change through intervention",
+   "type": "Metaanalízis",
+   "ref": "28054797",
+   "kind": "pubmed",
+   "storedYear": 2017,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "A systematic review of personality trait change through intervention.",
+    "firstAuthor": "Roberts BW",
+    "year": "2017",
+    "journal": "Psychol Bull"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2017)."
+  },
+  "vukasovic2015": {
+   "label": "Vukasović és mtsai · Heritability of personality: A meta-analysis of behavior genetic studies",
+   "type": "Metaanalízis",
+   "ref": "25961374",
+   "kind": "pubmed",
+   "storedYear": 2015,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Heritability of personality: A meta-analysis of behavior genetic studies.",
+    "firstAuthor": "Vukasović T",
+    "year": "2015",
+    "journal": "Psychol Bull"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2015)."
+  },
+  "kotov2010": {
+   "label": "Kotov és mtsai · Linking \"big\" personality traits to anxiety, depressive, and substance use disorders: a meta-analysis",
+   "type": "Metaanalízis",
+   "ref": "20804236",
+   "kind": "pubmed",
+   "storedYear": 2010,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Linking \"big\" personality traits to anxiety, depressive, and substance use disorders: a meta-analysis.",
+    "firstAuthor": "Kotov R",
+    "year": "2010",
+    "journal": "Psychol Bull"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2010)."
+  },
+  "bogg2004": {
+   "label": "Bogg és mtsai · Conscientiousness and health-related behaviors: a meta-analysis of the leading behavioral contributors to mortality",
+   "type": "Metaanalízis",
+   "ref": "15535742",
+   "kind": "pubmed",
+   "storedYear": 2004,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Conscientiousness and health-related behaviors: a meta-analysis of the leading behavioral contributors to mortality.",
+    "firstAuthor": "Bogg T",
+    "year": "2004",
+    "journal": "Psychol Bull"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2004)."
+  },
+  "poropat2009": {
+   "label": "Poropat és mtsai · A meta-analysis of the five-factor model of personality and academic performance",
+   "type": "Metaanalízis",
+   "ref": "19254083",
+   "kind": "pubmed",
+   "storedYear": 2009,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "A meta-analysis of the five-factor model of personality and academic performance.",
+    "firstAuthor": "Poropat AE",
+    "year": "2009",
+    "journal": "Psychol Bull"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2009)."
+  },
+  "anglim2020": {
+   "label": "Anglim és mtsai · Predicting psychological and subjective well-being from personality: A meta-analysis",
+   "type": "Metaanalízis",
+   "ref": "31944795",
+   "kind": "pubmed",
+   "storedYear": 2020,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Predicting psychological and subjective well-being from personality: A meta-analysis.",
+    "firstAuthor": "Anglim J",
+    "year": "2020",
+    "journal": "Psychol Bull"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2020)."
+  },
+  "thielmann2020": {
+   "label": "Thielmann és mtsai · Personality and prosocial behavior: A theoretical framework and meta-analysis",
+   "type": "Metaanalízis",
+   "ref": "31841013",
+   "kind": "pubmed",
+   "storedYear": 2020,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Personality and prosocial behavior: A theoretical framework and meta-analysis.",
+    "firstAuthor": "Thielmann I",
+    "year": "2020",
+    "journal": "Psychol Bull"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2020)."
+  },
+  "lahey2009": {
+   "label": "Lahey és mtsai · Public health significance of neuroticism",
+   "type": "Áttekintés",
+   "ref": "19449983",
+   "kind": "pubmed",
+   "storedYear": 2009,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Public health significance of neuroticism.",
+    "firstAuthor": "Lahey BB",
+    "year": "2009",
+    "journal": "Am Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2009)."
+  },
+  "jeronimus2016": {
+   "label": "Jeronimus és mtsai · Neuroticism's prospective association with mental disorders halves after adjustment for baseline symptoms and psychiatric history, but the adjusted association hardly decays with time: a meta-analysis on 59 longitudinal/prospective studies with 443 313 participants",
+   "type": "Metaanalízis",
+   "ref": "27523506",
+   "kind": "pubmed",
+   "storedYear": 2016,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Neuroticism's prospective association with mental disorders halves after adjustment for baseline symptoms and psychiatric history, but the adjusted association hardly decays with time: a meta-analysis on 59 longitudinal/prospective studies with 443 313 participants.",
+    "firstAuthor": "Jeronimus BF",
+    "year": "2016",
+    "journal": "Psychol Med"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2016)."
+  },
+  "rosenek2026": {
+   "label": "Rosenek és mtsai · The relationship between childhood trauma and adult neuroticism: A systematic review and meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "41558150",
+   "kind": "pubmed",
+   "storedYear": 2026,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The relationship between childhood trauma and adult neuroticism: A systematic review and meta-analysis.",
+    "firstAuthor": "Rosenek N",
+    "year": "2026",
+    "journal": "Clin Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2026)."
   }
  }
 }

@@ -468,6 +468,78 @@
    "type": "Empirikus vizsgálat (4 tanulmány)",
    "ref": "9686454",
    "year": 1998
+  },
+  "feist1998": {
+   "label": "Feist és mtsai · A meta-analysis of personality in scientific and artistic creativity",
+   "type": "Metaanalízis",
+   "ref": "15647135",
+   "year": 1998
+  },
+  "roberts2006": {
+   "label": "Roberts és mtsai · Patterns of mean-level change in personality traits across the life course: a meta-analysis of longitudinal studies",
+   "type": "Metaanalízis",
+   "ref": "16435954",
+   "year": 2006
+  },
+  "roberts2017": {
+   "label": "Roberts és mtsai · A systematic review of personality trait change through intervention",
+   "type": "Metaanalízis",
+   "ref": "28054797",
+   "year": 2017
+  },
+  "vukasovic2015": {
+   "label": "Vukasović és mtsai · Heritability of personality: A meta-analysis of behavior genetic studies",
+   "type": "Metaanalízis",
+   "ref": "25961374",
+   "year": 2015
+  },
+  "kotov2010": {
+   "label": "Kotov és mtsai · Linking \"big\" personality traits to anxiety, depressive, and substance use disorders: a meta-analysis",
+   "type": "Metaanalízis",
+   "ref": "20804236",
+   "year": 2010
+  },
+  "bogg2004": {
+   "label": "Bogg és mtsai · Conscientiousness and health-related behaviors: a meta-analysis of the leading behavioral contributors to mortality",
+   "type": "Metaanalízis",
+   "ref": "15535742",
+   "year": 2004
+  },
+  "poropat2009": {
+   "label": "Poropat és mtsai · A meta-analysis of the five-factor model of personality and academic performance",
+   "type": "Metaanalízis",
+   "ref": "19254083",
+   "year": 2009
+  },
+  "anglim2020": {
+   "label": "Anglim és mtsai · Predicting psychological and subjective well-being from personality: A meta-analysis",
+   "type": "Metaanalízis",
+   "ref": "31944795",
+   "year": 2020
+  },
+  "thielmann2020": {
+   "label": "Thielmann és mtsai · Personality and prosocial behavior: A theoretical framework and meta-analysis",
+   "type": "Metaanalízis",
+   "ref": "31841013",
+   "year": 2020
+  },
+  "lahey2009": {
+   "label": "Lahey és mtsai · Public health significance of neuroticism",
+   "type": "Áttekintés",
+   "ref": "19449983",
+   "year": 2009
+  },
+  "jeronimus2016": {
+   "label": "Jeronimus és mtsai · Neuroticism's prospective association with mental disorders halves after adjustment for baseline symptoms and psychiatric history, but the adjusted association hardly decays with time: a meta-analysis on 59 longitudinal/prospective studies with 443 313 participants",
+   "type": "Metaanalízis",
+   "ref": "27523506",
+   "year": 2016
+  },
+  "rosenek2026": {
+   "label": "Rosenek és mtsai · The relationship between childhood trauma and adult neuroticism: A systematic review and meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "41558150",
+   "year": 2026
   }
  }
 }

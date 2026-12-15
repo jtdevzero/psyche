@@ -2,6 +2,12 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.11 – Big Five: öt fejezet (2026-12-15)
+
+- **Tartalom:** `bf.O`, `bf.C`, `bf.E`, `bf.A`, `bf.N` fejezetek, A-szint, 15/15 szakasz, 3 fiktív eset, 4 gyakorlat. Szószám és közös szöveg: `AUDIT-CONTENT.md`. A fejezetek jelzik, hogy az alkalmazás kérdőíve modell-alapú rövid változat, nem hivatalos tételkészlet. Lektorálás nem történt.
+- **Források:** 12 új, PubMed-ellenőrzött metaanalízis (Feist, Roberts 2006 és 2017, Vukasović, Kotov, Bogg, Poropat, Anglim, Thielmann, Lahey, Jeronimus, Rosenek); a `verify-sources` 90/90-et ellenőrzött. Csoportszintű, korrelációs eredmények, a szöveg így fogalmaz.
+- **Szöveg:** az `ysq.ss` két keretmondata átfogalmazva a közös szöveg aránya miatt.
+
 ## 10.10 – Feljogosítottság és Önfeláldozás (2026-12-14)
 
 - **Tartalom:** `ysq.et` és `ysq.ss` fejezetek, A-szint, 15/15 szakasz, 3 fiktív eset, 4 gyakorlat. Szószám és közös szöveg: `AUDIT-CONTENT.md`. Ezzel mind a 19 YSQ-skála Markdown-fejezet. Lektorálás nem történt.

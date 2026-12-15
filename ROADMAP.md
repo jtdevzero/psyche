@@ -41,7 +41,7 @@ Elkészült és tesztelt: AGENTS.md/CLAUDE.md/MASTER-PROMPT, tartalmi audit és 
 | Verzió | Tartalom | Állapot |
 |---|---|---|
 | 10.2.1 | Alapozás | **kész** (a fenti kivételekkel) |
-| 10.3 | `content/scales/*.md` + `tools/build-index.mjs`, 19 mintafejezet (mind a 19 YSQ-skála) A-szintre; `content/sources.json` (78 forrás, évvel); régi útvonalak működnek | **részben kész**: a fenti kész; pontozási verzió a mentésben, tartalom-hash alapú gyorsítótár és az `app.mjs` szétbontása még hátravan |
+| 10.3 | `content/scales/*.md` + `tools/build-index.mjs`, 24 mintafejezet (mind a 19 YSQ-skála és az 5 Big Five fő dimenzió) A-szintre; `content/sources.json` (90 forrás, évvel); régi útvonalak működnek | **részben kész**: a fenti kész; pontozási verzió a mentésben, tartalom-hash alapú gyorsítótár és az `app.mjs` szétbontása még hátravan |
 | 10.4 | Társas izoláció, Fogyatékosság/szégyen, Társas nemkívánatosság, Kudarc | – |
 | 10.5 | Autonómia-domén: Dependencia, Sérülékenység, Összeolvadás | – |
 | 10.6 | Határok-domén és Másokra irányultság (5 séma) | – |
