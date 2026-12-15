@@ -867,25 +867,25 @@
   },
   "ders.impulse": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: DERS-SF"
   },
   "ders.goals": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: DERS-SF"
   },
   "ders.aware": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: DERS-SF"
   },
   "ders.clarity": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: DERS-SF"
   },
@@ -897,37 +897,37 @@
   },
   "scs.SK": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: SCS-SF"
   },
   "scs.SJ": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: SCS-SF"
   },
   "scs.CH": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: SCS-SF"
   },
   "scs.IS": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: SCS-SF"
   },
   "scs.MI": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: SCS-SF"
   },
   "scs.OI": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: SCS-SF"
   },

@@ -26,7 +26,7 @@ A pontszám nem az erkölcsi értéked: a barátságos is kihasználható, a „
 
 Ennek a tartománynak a tételei hat területet érintenek, területenként kettőt: a bizalmat, az őszinteséget, az önzetlenséget, az együttműködést, a szerénységet és az együttérzést. Az 1–5-ös válaszok összege 12 és 60 között alakul.
 
-Ez az IPIP szerkezetét követő rövid változat, nem a hivatalos NEO-sor. A magyar fordítást nem vizsgálták, így a 22–30–42–50-es határok csupán a skála méretéből adódnak, és nem mondják meg, hol állsz másokhoz képest.
+Az IPIP felépítését követi, de rövid, és nem azonos a hivatalos NEO-sorral. A magyar mondatokat nem vizsgálták, ezért a 22–30–42–50-es sávhatárok csak a skála méretéből adódó megállapodások: azt nem árulják el, hol helyezkedsz el másokhoz képest.
 
 A skála nem azt méri, hogy valóban jól bánsz-e másokkal. Az önbeszámoló azt tükrözi, milyennek látod magad: ez kényes terület, mert a legtöbben barátságosabbnak szeretnék látni magukat. A pontszám nem jelzi a segítő szakmákhoz való alkalmasságot, és nem mond ítéletet erkölcsi értékedről. Egy konfliktusos időszak is átmenetileg lehúzhatja az értéket.
 
@@ -222,7 +222,7 @@ A magas barátságosságú embernek hasznos lehet a lépcsők betartása (ne ugo
 
 ## Mikor érdemes segítséget kérni?
 
-Mindkét pólus a normál működés része. Érdemes segítséget kérni, ha a konfliktuskerülés miatt rendszeresen kihasználnak, ha a kemény stílus miatt szétesnek a kapcsolataid, ha tartós lehangoltság, kimerültség vagy önsértő gondolat jelentkezik. Első lépés lehet a háziorvos vagy a pszichológus.
+Egyik pólus sem rendellenesség. Fordulj szakemberhez, ha a konfliktuskerülés miatt rendre kihasználnak, ha a keménység miatt szétesnek a kapcsolataid, vagy ha tartós lehangoltság, kimerültség, önsértő gondolat jelentkezik. Jó kezdet a háziorvos vagy a pszichológus.
 
 ## Barátságosság és igazságosság
 
@@ -356,4 +356,4 @@ Kérj meg valakit egy kis szívességre, és fogadd el viszonzás nélkül. Figy
 
 [kutatás] Hat áttekintésre támaszkodtam: proszociális viselkedés (Thielmann 2020), tanulmányi teljesítmény (Poropat 2009), klinikai állapotok (Kotov 2010), életpálya (Roberts 2006), öröklődés (Vukasović 2015) és jóllét (Anglim 2020). Mind csoportszintű, az okok irányát nem döntik el.
 
-Végszó a korlátokról: rövid, modell-alapú kérdőív, nem validált fordítás, nem norma a sáv, a szöveget szakember nem nézte át, diagnózist nem ad. A barátságosság sem erény, sem gyengeség. Ha tartós kimerültség, lehangoltság vagy ismétlődő kihasználás nehezíti a napokat, fordulj háziorvoshoz vagy pszichológushoz. A Lelki Elsősegély (116-123) éjjel-nappal hívható; közvetlen veszélyben 112.
+Három korlát: a kérdőív rövid és modell-alapú, a fordítás nem validált, a sávok nem normák; a szöveget szakember nem nézte át. Nem diagnózis. A barátságosság sem erény, sem hiba. Ha tartós kimerültség, levertség vagy ismétlődő kihasználás nehezíti a napjaidat, keress háziorvost vagy pszichológust. Segélyvonal: Lelki Elsősegély 116-123, a nap bármely szakában; közvetlen veszélyben 112.

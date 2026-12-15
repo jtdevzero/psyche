@@ -2,6 +2,12 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.14 – DERS és önegyüttérzés: tíz fejezet (2026-12-15)
+
+- **Tartalom:** `ders.impulse`, `ders.goals`, `ders.aware`, `ders.clarity`, `scs.SK`, `scs.SJ`, `scs.CH`, `scs.IS`, `scs.MI`, `scs.OI`; A-szint, 15/15 szakasz, 3 fiktív eset, 4 gyakorlat. Ezzel mind a 7 DERS-skála és 6 SCS-skála fejezet; az `scs.total` szándékosan marad régi szerkezetű, mert a régi szerkezetet ellenőrző tesztek ezt használják mintának. Az SCS-SF alskálái két tételesek, a fejezetek jelzik, hogy ezekre nincs publikált validálás. Lektorálás nem történt.
+- **Források:** új, PubMed-ellenőrzött bejegyzések; a `verify-sources` 248/248-at ellenőrzött.
+- **Szöveg:** a közös szöveg 10% alatt tartásához a `ders.total/strat/nonacc`, `smi.vuln/punitive/detached`, `bf.A/C`, `ysq.np` keret- és záró bekezdései átfogalmazva.
+
 ## 10.13 – Maradék sémamódok és DERS: tíz fejezet (2026-12-15)
 
 - **Tartalom:** `smi.happy`, `smi.compliant`, `smi.soother`, `smi.grandiose`, `smi.bully`, `smi.healthy`, `smi.wise`, `ders.total`, `ders.nonacc`, `ders.strat`; A-szint, 15/15 szakasz, 3 fiktív eset, 4 gyakorlat. Ezzel mind a 13 sémamód Markdown-fejezet. A `smi.wise` a platform saját kiegészítő módja, a szöveg nem állítja, hogy a Young–Arntz-kánon része. A DERS-SF-hez az eredeti közlemény nem volt PubMedben ellenőrizhető, ezért forrásként nem szerepel. Lektorálás nem történt.
