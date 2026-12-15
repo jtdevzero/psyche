@@ -26,7 +26,7 @@ A tíz állítás egyaránt arra kérdez, megtalálod-e a megoldást, ha akadál
 
 Luszczynska, Scholz és Schwarzer 1933 fős, három országból (Németország, Lengyelország, Dél-Korea) származó mintán vizsgálta a skálát, és következetes összefüggéseket talált a megküzdéssel, a jóléttel és az egészségmagatartással. A szerzők szerint az általános énhatékonyság ebben az értelemben általánosan elterjedt konstruktum.
 
-Egy konkrét helyzetről, például egy vizsgáról vagy tárgyalásról nem mond semmit: az általános és a feladatspecifikus énhatékonyság két külön dolog. Nem mutatja a tényleges képességedet sem. A magyar változat validálását nem találtam, a szöveget helyben fordították.
+Egy konkrét helyzetről, például egy vizsgáról vagy tárgyalásról nem mond semmit: az általános és a feladatspecifikus énhatékonyság két külön dolog. Nem mutatja a tényleges képességedet sem. Magyar validálását nem találtam; a szöveg helyi fordítás.
 
 ## Hogyan működik {d}
 
@@ -34,7 +34,7 @@ Egy konkrét helyzetről, például egy vizsgáról vagy tárgyalásról nem mon
 
 Egy kör így nézhet ki: nehéz feladat, a „megoldom” érzés, több kísérlet, siker, még erősebb bizalom. A lefelé tartó kör: nehéz feladat, „nem bírom”, kerülés vagy gyors feladás, a feladat nem sikerül, a hit megerősödik.
 
-[kutatás] Schönfeld és munkatársai tanulmánya az énhatékonyságot a napi stressz és a lelki egészség közötti kapcsolat mechanizmusaként vizsgálja egyetemistáknál; ebből csak a kapcsolat lehetőségét veszem át, mértékét nem.
+[kutatás] Schönfeld és munkatársai tanulmánya az énhatékonyságot a napi stressz és a lelki egészség közötti kapcsolat mechanizmusaként vizsgálja egyetemistáknál; innen csupán azt veszem át, hogy a kapcsolat elképzelhető, a mértékét nem.
 
 ## Honnan alakulhat ki {d}
 
@@ -46,7 +46,7 @@ Te ennek a hatásnak mást láthatsz a saját történetedben. Nem biztos, hogy 
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-Itt a hozzáértés és a biztonság igénye dolgozik: hogy a világ kezelhető legyen, és ne maradj egyedül vele. Aki úgy nőtt fel, hogy a nehézségeket más oldotta meg helyette, annak a „megoldom” érzés gyakran hiányzik.
+Mögötte a hozzáértés és a biztonság vágya áll: legyen a világ kezelhető, és ne egyedül kelljen vele szembenézni. Aki úgy nőtt fel, hogy a nehézségeket más oldotta meg helyette, annak a „megoldom” érzés gyakran hiányzik.
 
 A belső konfliktus: „meg akarom csinálni” és „nem tudom, sikerül-e”. Aki túl magas énhatékonyságot él meg, annak gyakran az a feszültség, hogy „nem kérhetek segítséget”.
 
@@ -98,7 +98,7 @@ Az énhatékonyság új, nem rutinfeladatnál, váratlan fordulatnál, kudarc ut
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A három sáv (25 alatt, 25–34, 35 fölött) az oldal tájékozódó olvasási kerete. A felület szerint nemzetközi minták átlagán alapul; ezt az állítást nem ellenőriztem, magyar norma nincs.
+A három sáv (25 alatt, 25–34, 35 fölött) csak tájékozódásra szolgál. A felület állítása szerint nemzetközi átlagokon nyugszik, de ezt nem ellenőriztem, és magyar norma sincs.
 
 **Alacsonyabb (25 alatt).** Az állítások jelentős része nem igaz rád, vagy csak ritkán. Ez a mostani bizalmadat írja le, és gyakran kimerültséghez, bizonytalan időszakhoz kötődik. Ha ez mellett lehangoltság vagy reménytelenség is van, érdemes beszélni valakivel.
 
@@ -130,9 +130,9 @@ Mit érdemes észrevenni? Egy konkrét lépés visszahozta a „meg tudom érten
 
 ### Ilona, 47 éves, gyógyszertári vezető
 
-Ilona mindig mindent megold. Ha elmegy egy kolléga, ő vállalja a műszakját. A jelzés mégis egyre gyakoribb: fejfájás, alvászavar. Azt mondja: „Ha nem én csinálom, nem lesz jól.”
+Ilona mindent megold, és ha egy kolléga kiesik, átveszi a műszakját. A teste közben jelez: egyre többször fáj a feje, rosszul alszik. Szerinte „ha nem én csinálom, nem lesz jól”.
 
-[példa] Ilonánál a magas énhatékonyság a túlvállalással keveredik, és nem hagy teret a kérésnek.
+[példa] Ilonánál a magas énhatékonyság összecsúszik a túlvállalással, így a segítségkérésnek nem marad hely.
 
 A férje mondja a vacsoránál:
 
@@ -174,7 +174,7 @@ Mi látszik ebből? A felügyelt kis lépés visszaadta a bizalmat anélkül, ho
 
 ## Gyakorlatok
 
-Négy rövid próba a bizalom építéséhez. Szakember helyett nem állnak: ha közben nő a szorongás vagy ránehezedik a reménytelenség, beszélj róla valakivel.
+Négy kis kísérlet a magabiztosság erősítésére; szakmai segítséget nem pótolnak. Ha közben erősödik a szorongás, vagy elnyom a reménytelenség, mondd el valakinek.
 
 ### 1. Siker-gyűjtemény
 
@@ -196,7 +196,7 @@ Válassz egy halogatott feladatot, és bontsd húsz perces részekre. Csak az el
 
 *Cél:* a túlvállalás oldása. *Idő:* két hét.
 
-Hetente egyszer kérj meg valakit egy apróságra, és jegyezd fel, mi lett belőle.
+Heti egy alkalommal kérj valakitől egy aprósághoz segítséget, és írd fel, mi történt.
 
 *Vigyázz:* ha ez nagy szorongást vált ki, kezdj nagyon kicsiben.
 
@@ -210,12 +210,12 @@ Hiba után kérdezd: „Mit tanít ez a következő alkalomra?”
 
 ## Mikor érdemes segítséget kérni?
 
-Ha nem bízol a megoldóképességedben, az még nem baj a pszichéddel. Orvoshoz vagy pszichológushoz fordulj, ha a tehetetlenségérzés hetek óta nem enged, tanulást, munkát vagy kapcsolatot hagysz ki miatta, vagy megjelenik a reménytelenség, az élni nem akarás, esetleg az önsértés gondolata. Krízishelyzetben tárcsázhatod a 116-123-at (Lelki Elsősegély); azonnali veszélynél a 112 a megfelelő szám.
+Az, hogy kevéssé bízol a megoldóképességedben, még nem lelki baj. Keress orvost vagy pszichológust, ha a tehetetlenség hetek óta tart, emiatt kihagysz tanulást, munkát vagy kapcsolatot, vagy feltűnik a reménytelenség, az élni nem akarás, az önsértés gondolata. Válság esetén a 116-123 hívható (Lelki Elsősegély Telefonszolgálat); közvetlen veszélyben a 112.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A PubMedben ellenőrzött absztrakt alapján hivatkozom: Luszczynska és mtsai (2005) a skála többkultúrás vizsgálatára, Bandura (1977) az énhatékonyság elméletére, Baumeister és mtsai (2003) és Orth és mtsai (2012) az önbecsüléssel kapcsolatos összefüggésekre; Schönfeld és mtsai (2019) munkáját csak a cím alapján idézem.
+[kutatás] A hivatkozások PubMedben ellenőrzött absztraktokra épülnek. Luszczynska és mtsai (2005) a skála több kultúrában végzett vizsgálata, Bandura (1977) az énhatékonyság elmélete, Baumeister és mtsai (2003), valamint Orth és mtsai (2012) az önbecsüléssel való összefüggést tárgyalják; Schönfeld és mtsai (2019) csak a címe alapján szerepel.
 
 [magyarázat] Csoportátlagok ezek, nem a te életed leírásai, és a megfigyeléses vizsgálatok az okot nem döntik el.
 
-Itt tíz állítás fut, magyarra helyben fordítva, magyar vizsgálatot nem találtam. A 25-ös és a 35-ös vágás ennek az oldalnak saját megállapodása. Szakember nem lektorálta; a szám nem diagnózis és nem jóslat.
+A skála tíz, helyben lefordított állításból áll; magyar vizsgálatot nem találtam. A 25-ös és 35-ös határ az oldal saját megegyezése. Szakmai lektor nem látta, az eredmény nem diagnózis, és jövőbeli teljesítményre sem következtet.

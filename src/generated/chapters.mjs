@@ -1,5 +1,5 @@
 // GENERÁLT FÁJL – ne szerkeszd. Forrás: content/scales/**/*.md. Generálja: node tools/build-index.mjs
-export const chapterVersion="efe942cda055"
+export const chapterVersion="ea41d8e62b65"
 export const chapters={
  "apo.A": {
   "id": "apo.A",
@@ -28646,16 +28646,16 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Hashemi és munkatársai 780 iráni pár kérdőíves adatát elemezték hálózatelemzéssel, és azt találták, hogy a megvetés mutatta a legnagyobb erősséget és közvetítő szerepet a négy lovas között, mindkét nemnél. Sommer és munkatársai nagy, sokszínű páros mintán vizsgálták a laborban megfigyelt megvetést és a bántalmazásra vonatkozó beszámolókat: a megvetés az illető saját és a másik fél fizikai bántalmazásával is összefüggött, a düh viszont csak a sajátjával.",
+      "t": "Egy 780 iráni párt felmérő kérdőíves vizsgálatban (Hashemi és mtsai) hálózatelemzéssel kiderült, hogy a megvetés mutatta a legnagyobb erősséget és közvetítő szerepet a négy lovas között, mindkét nemnél. Sommer és munkatársai nagy, sokszínű páros mintán vizsgálták a laborban megfigyelt megvetést és a bántalmazásra vonatkozó beszámolókat: a megvetés az illető saját és a másik fél fizikai bántalmazásával is összefüggött, a düh viszont csak a sajátjával.",
       "layer": "kutatás"
      },
      {
       "k": "p",
-      "t": "Mindkettő összefüggés, nem bizonyított ok, és egyénre nem jósol. A bántalmazási adat azt sem mondja ki, hogy a megvetés erőszakot teremt; annyit jelez, hogy sok lenézés mellett a biztonságra külön figyelni kell.",
+      "t": "Egyik eredmény sem ok-okozatot igazol, és egyénre nem jósol. A bántalmazási adat azt sem mondja ki, hogy a megvetés erőszakot teremt; annyit jelez, hogy sok lenézés mellett a biztonságra külön figyelni kell.",
       "layer": "magyarázat"
      }
     ],
-    "words": 139
+    "words": 138
    },
    {
     "h": "Honnan alakulhat ki",
@@ -28663,7 +28663,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Hogy honnan a lenéző hang, azt a válaszaid nem árulják el. Négy lehetséges irányt írok le, ezek keveredhetnek is."
+      "t": "A lenéző hang eredetéről a tételek nem mondanak semmit, négy elképzelhető forrást sorolok, akár együtt is hathatnak."
      },
      {
       "k": "p",
@@ -28672,7 +28672,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Gottman és Levenson (1992) 73 pár követéséből azt közölték, hogy a nehezen szabályozó párokban gyakoribb volt a negatív érzelemkifejezés és a védekezés, ritkább a pozitív; a megvetés önálló hatása az absztraktból nem derül ki.",
+      "t": "73 pár követése alapján (Gottman–Levenson, 1992) azt közölték, hogy a nehezen szabályozó párokban gyakoribb volt a negatív érzelemkifejezés és a védekezés, ritkább a pozitív; a megvetés külön súlyát az absztrakt nem részletezi.",
       "layer": "kutatás"
      },
      {
@@ -28681,7 +28681,7 @@ export const chapters={
       "layer": "magyarázat"
      }
     ],
-    "words": 134
+    "words": 130
    },
    {
     "h": "Kielégítetlen szükségletek és belső konfliktus",
@@ -28897,7 +28897,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Ha a kapcsolatban fenyegetés, megalázás vagy erőszak van, nem gyakorlat kell, hanem külső segítség és biztonság."
+      "t": "Fenyegetés, megalázás vagy erőszak mellett nem házi gyakorlatra van szükség, hanem külső segítségre és biztonságra."
      },
      {
       "k": "p",
@@ -28905,7 +28905,7 @@ export const chapters={
       "layer": "kérdés"
      }
     ],
-    "words": 208
+    "words": 207
    },
    {
     "h": "Kommunikációs példák",
@@ -29003,10 +29003,10 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Ha a kapcsolatban megalázás, fenyegetés, kontroll vagy bántalmazás zajlik, az nem stílusprobléma, hanem biztonsági kérdés, és nem a te hibád. Szólj egy megbízható embernek, keress szakembert; a 116-123 a Lelki Elsősegély Telefonszolgálat, közvetlen veszélyben pedig a 112. Ha te vagy az, aki bánt vagy fenyeget, akkor is szakmai segítség kell, otthoni gyakorlás nem elég."
+      "t": "Megalázás, fenyegetés, kontroll vagy bántalmazás esetén nem a hangnem a kérdés, hanem a testi-lelki biztonságod, és ez nem rajtad múlik. Beszélj egy megbízható emberrel, és fordulj szakemberhez. Hívhatod a 116-123-at (Lelki Elsősegély Telefonszolgálat); ha azonnali a veszély, a 112-t. Ha te vagy az, aki bánt vagy fenyeget, akkor is szakmai segítség kell, otthoni gyakorlás nem elég."
      }
     ],
-    "words": 54
+    "words": 56
    },
    {
     "h": "Szakirodalom és korlátok",
@@ -35608,10 +35608,10 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Egy konkrét helyzetről, például egy vizsgáról vagy tárgyalásról nem mond semmit: az általános és a feladatspecifikus énhatékonyság két külön dolog. Nem mutatja a tényleges képességedet sem. A magyar változat validálását nem találtam, a szöveget helyben fordították."
+      "t": "Egy konkrét helyzetről, például egy vizsgáról vagy tárgyalásról nem mond semmit: az általános és a feladatspecifikus énhatékonyság két külön dolog. Nem mutatja a tényleges képességedet sem. Magyar validálását nem találtam; a szöveg helyi fordítás."
      }
     ],
-    "words": 116
+    "words": 114
    },
    {
     "h": "Hogyan működik",
@@ -35628,11 +35628,11 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Schönfeld és munkatársai tanulmánya az énhatékonyságot a napi stressz és a lelki egészség közötti kapcsolat mechanizmusaként vizsgálja egyetemistáknál; ebből csak a kapcsolat lehetőségét veszem át, mértékét nem.",
+      "t": "Schönfeld és munkatársai tanulmánya az énhatékonyságot a napi stressz és a lelki egészség közötti kapcsolat mechanizmusaként vizsgálja egyetemistáknál; innen csupán azt veszem át, hogy a kapcsolat elképzelhető, a mértékét nem.",
       "layer": "kutatás"
      }
     ],
-    "words": 111
+    "words": 114
    },
    {
     "h": "Honnan alakulhat ki",
@@ -35661,7 +35661,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Itt a hozzáértés és a biztonság igénye dolgozik: hogy a világ kezelhető legyen, és ne maradj egyedül vele. Aki úgy nőtt fel, hogy a nehézségeket más oldotta meg helyette, annak a „megoldom” érzés gyakran hiányzik."
+      "t": "Mögötte a hozzáértés és a biztonság vágya áll: legyen a világ kezelhető, és ne egyedül kelljen vele szembenézni. Aki úgy nőtt fel, hogy a nehézségeket más oldotta meg helyette, annak a „megoldom” érzés gyakran hiányzik."
      },
      {
       "k": "p",
@@ -35782,7 +35782,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "A három sáv (25 alatt, 25–34, 35 fölött) az oldal tájékozódó olvasási kerete. A felület szerint nemzetközi minták átlagán alapul; ezt az állítást nem ellenőriztem, magyar norma nincs."
+      "t": "A három sáv (25 alatt, 25–34, 35 fölött) csak tájékozódásra szolgál. A felület állítása szerint nemzetközi átlagokon nyugszik, de ezt nem ellenőriztem, és magyar norma sincs."
      },
      {
       "k": "p",
@@ -35797,7 +35797,7 @@ export const chapters={
       "t": "**Magasabb (35 fölött).** Jellemzően bízol a megoldóképességedben. Figyelj a segítségkérésre és a túlvállalásra."
      }
     ],
-    "words": 92
+    "words": 90
    },
    {
     "h": "Esetek",
@@ -35851,11 +35851,11 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Ilona mindig mindent megold. Ha elmegy egy kolléga, ő vállalja a műszakját. A jelzés mégis egyre gyakoribb: fejfájás, alvászavar. Azt mondja: „Ha nem én csinálom, nem lesz jól.”"
+      "t": "Ilona mindent megold, és ha egy kolléga kiesik, átveszi a műszakját. A teste közben jelez: egyre többször fáj a feje, rosszul alszik. Szerinte „ha nem én csinálom, nem lesz jól”."
      },
      {
       "k": "p",
-      "t": "Ilonánál a magas énhatékonyság a túlvállalással keveredik, és nem hagy teret a kérésnek.",
+      "t": "Ilonánál a magas énhatékonyság összecsúszik a túlvállalással, így a segítségkérésnek nem marad hely.",
       "layer": "példa"
      },
      {
@@ -35923,7 +35923,7 @@ export const chapters={
       "layer": "kérdés"
      }
     ],
-    "words": 302
+    "words": 304
    },
    {
     "h": "Kommunikációs példák",
@@ -35947,7 +35947,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Négy rövid próba a bizalom építéséhez. Szakember helyett nem állnak: ha közben nő a szorongás vagy ránehezedik a reménytelenség, beszélj róla valakivel."
+      "t": "Négy kis kísérlet a magabiztosság erősítésére; szakmai segítséget nem pótolnak. Ha közben erősödik a szorongás, vagy elnyom a reménytelenség, mondd el valakinek."
      },
      {
       "k": "h3",
@@ -35991,7 +35991,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Hetente egyszer kérj meg valakit egy apróságra, és jegyezd fel, mi lett belőle."
+      "t": "Heti egy alkalommal kérj valakitől egy aprósághoz segítséget, és írd fel, mi történt."
      },
      {
       "k": "p",
@@ -36022,10 +36022,10 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Ha nem bízol a megoldóképességedben, az még nem baj a pszichéddel. Orvoshoz vagy pszichológushoz fordulj, ha a tehetetlenségérzés hetek óta nem enged, tanulást, munkát vagy kapcsolatot hagysz ki miatta, vagy megjelenik a reménytelenség, az élni nem akarás, esetleg az önsértés gondolata. Krízishelyzetben tárcsázhatod a 116-123-at (Lelki Elsősegély); azonnali veszélynél a 112 a megfelelő szám."
+      "t": "Az, hogy kevéssé bízol a megoldóképességedben, még nem lelki baj. Keress orvost vagy pszichológust, ha a tehetetlenség hetek óta tart, emiatt kihagysz tanulást, munkát vagy kapcsolatot, vagy feltűnik a reménytelenség, az élni nem akarás, az önsértés gondolata. Válság esetén a 116-123 hívható (Lelki Elsősegély Telefonszolgálat); közvetlen veszélyben a 112."
      }
     ],
-    "words": 54
+    "words": 49
    },
    {
     "h": "Szakirodalom és korlátok",
@@ -36033,7 +36033,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "A PubMedben ellenőrzött absztrakt alapján hivatkozom: Luszczynska és mtsai (2005) a skála többkultúrás vizsgálatára, Bandura (1977) az énhatékonyság elméletére, Baumeister és mtsai (2003) és Orth és mtsai (2012) az önbecsüléssel kapcsolatos összefüggésekre; Schönfeld és mtsai (2019) munkáját csak a cím alapján idézem.",
+      "t": "A hivatkozások PubMedben ellenőrzött absztraktokra épülnek. Luszczynska és mtsai (2005) a skála több kultúrában végzett vizsgálata, Bandura (1977) az énhatékonyság elmélete, Baumeister és mtsai (2003), valamint Orth és mtsai (2012) az önbecsüléssel való összefüggést tárgyalják; Schönfeld és mtsai (2019) csak a címe alapján szerepel.",
       "layer": "kutatás"
      },
      {
@@ -36043,10 +36043,10 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Itt tíz állítás fut, magyarra helyben fordítva, magyar vizsgálatot nem találtam. A 25-ös és a 35-ös vágás ennek az oldalnak saját megállapodása. Szakember nem lektorálta; a szám nem diagnózis és nem jóslat."
+      "t": "A skála tíz, helyben lefordított állításból áll; magyar vizsgálatot nem találtam. A 25-ös és 35-ös határ az oldal saját megegyezése. Szakmai lektor nem látta, az eredmény nem diagnózis, és jövőbeli teljesítményre sem következtet."
      }
     ],
-    "words": 90
+    "words": 93
    }
   ]
  },
@@ -55957,15 +55957,15 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Ez a skála a kérdőív második változatában három új tétellel egészült ki (Mehling és mtsai, 2018); a magyar fordítás validációját nem találtam. Clemente és munkatársai 71 vizsgálatot egyesítő metaanalízisében a szorongás együtt járt a testi jelek negatív értékelésével, gyakoribb észlelésével és fokozott érzékenységével, de nem járt együtt azzal, hogy valaki az érzelmeit a testi jelekből olvassa ki (Clemente és mtsai, 2024).",
+      "t": "A kérdőív második változata három új tétellel bővítette ezt a skálát (Mehling és mtsai, 2018); a magyar fordítás validálását nem találtam. Clemente és munkatársai 71 vizsgálatot egyesítő metaanalízisében a szorongás együtt járt a testi jelek negatív értékelésével, gyakoribb észlelésével és fokozott érzékenységével, de nem járt együtt azzal, hogy valaki az érzelmeit a testi jelekből olvassa ki (Clemente és mtsai, 2024).",
       "layer": "kutatás"
      },
      {
       "k": "p",
-      "t": "A magas érték nem azt jelenti, hogy „nem kell figyelni a testre”: azt jelzi, hogy a figyelem mellé kevés aggodalom társul. Az alacsony érték nem szorongásos zavar és nem hipochondria. Ha egy tünet ténylegesen fennáll, az aggodalom jogos lehet, és orvosi értékelést kíván."
+      "t": "Magas értéknél nem arról van szó, hogy ne figyelnél a testedre; inkább arról, hogy a figyelmed mellett alig jár aggodalom. Alacsony érték sem szorongásos zavart, sem betegségfélelmet nem jelent. Ha valódi tünet van, jogos lehet az aggódás, és orvosnak kell megnéznie."
      }
     ],
-    "words": 147
+    "words": 144
    },
    {
     "h": "Hogyan működik",
@@ -56092,7 +56092,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Az átfordítás után a magas szám kevesebb aggódást mutat. A három sáv ennek az oldalnak a saját felosztása, klinikai értékként nem hivatkozható."
+      "t": "A három tétel megfordítása után a magasabb szám kisebb aggodalmat jelöl. A sávhatárokat ehhez a felülethez húztuk, klinikai értékként nem idézhetők."
      },
      {
       "k": "p",
@@ -56103,7 +56103,7 @@ export const chapters={
       "t": "Az alacsony szám nem betegség. Ha a jel tartósan fennáll, a háziorvos az első állomás."
      }
     ],
-    "words": 82
+    "words": 81
    },
    {
     "h": "Esetek",
@@ -56183,10 +56183,10 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "**A három eset közös pontja.** Lilla megnyugtat, Béla kerül, Nóra keres; az aggodalom három külön szokáson keresztül működik, és mást igényel mindhárom."
+      "t": "**Együtt nézve.** Lilla megnyugtatja magát, Béla elkerüli a gondolatot, Nóra utánanéz: ugyanaz az aggodalom három szokásban él, és mindegyikhez más kell."
      }
     ],
-    "words": 213
+    "words": 212
    },
    {
     "h": "Kommunikációs példák",
@@ -56226,7 +56226,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "*Cél:* az aggódás keretbe zárása. *Idő:* egy hét, napi tíz perc. Egy előre kitűzött órában engeded meg magadnak a testi gondok végiggondolását, máskor a kérdést későbbre halasztod. *Vigyázz:* éles tünetnél nem várunk, orvosi segítség kell."
+      "t": "*Mire jó:* az aggódás időbe zárására. *Mennyi:* egy hét, naponta tíz perc. Egy előre kitűzött órában engeded meg magadnak a testi gondok végiggondolását, máskor a kérdést későbbre halasztod. *Vigyázz:* éles tünetnél nem várunk, orvosi segítség kell."
      },
      {
       "k": "h3",
@@ -56242,10 +56242,10 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "*Cél:* a legrosszabb forgatókönyv kiegyensúlyozása. *Idő:* egy hét. Írj le három lehetséges okot: ártalmatlan, közepes, aggasztó. *Vigyázz:* a lista nem helyettesíti az orvost."
+      "t": "*Mire jó:* a legrosszabb forgatókönyv ellensúlyozására. *Mennyi:* egy hét. Írj le három lehetséges okot: ártalmatlan, közepes, aggasztó. *Vigyázz:* a lista nem helyettesíti az orvost."
      }
     ],
-    "words": 129
+    "words": 131
    },
    {
     "h": "Mikor érdemes segítséget kérni?",
@@ -56253,10 +56253,10 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Új, tartósan fennálló vagy erősödő testi tünet esetén fordulj háziorvoshoz. Ha az aggodalom hetek óta uralja a napjaidat, az alvásodat vagy a kapcsolataidat, vagy a testi jelek miatt kerülöd az életet, pszichológus segíthet. Ha már nem bírod tovább, vagy bántanád magad, hívd a 116-123-at (Lelki Elsősegély); azonnali életveszélyben a 112 hívható."
+      "t": "Ha új, hosszan tartó vagy erősödő testi tünetet észlelsz, a háziorvosod az első címed. Ha hetek óta az aggodalom irányítja a napjaidat, rontja az alvásodat vagy a kapcsolataidat, esetleg a testi jelek miatt már kerülsz dolgokat, pszichológushoz is fordulhatsz. Ha elfogyott az erőd, vagy önsértés jár a fejedben, a 116-123 (Lelki Elsősegély Telefonszolgálat) hívható; életveszélynél a 112."
      }
     ],
-    "words": 51
+    "words": 57
    },
    {
     "h": "Szakirodalom és korlátok",
@@ -56264,15 +56264,15 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "A skálát a Mehling-féle MAIA-2 cikk (2018) és a korábbi változat (2012) alapján értelmeztük. A szorongás és az önbeszámolós interocepció együttjárását Clemente és mtsai (2024) metaanalízise, a fájdalomintenzitás és az alskálák kapcsolatát Colgan és mtsai (2022) vizsgálata mutatja; a keretet Khalsa és mtsai (2018) adják.",
+      "t": "Az értelmezés alapja Mehling és munkatársai MAIA-2 cikke (2018) és az első változat (2012). Clemente és mtsai (2024) metaanalízise a szorongás és az önbeszámolós interocepció együttjárását, Colgan és mtsai (2022) vizsgálata a fájdalomintenzitás és az alskálák kapcsolatát mutatja; a tágabb keretet Khalsa és mtsai (2018) adják.",
       "layer": "kutatás"
      },
      {
       "k": "p",
-      "t": "Mindkét vizsgálat korrelációs, és egyik sem állítja, hogy nálad mi okoz mit. A fordítás helyi, ellenőrzetlen; az öt tétel átlaga nem diagnózis, a testi aggodalmat pedig orvosi vizsgálat tudja valóban tisztázni."
+      "t": "Korrelációs eredmények ezek, nem mondják meg, nálad mi mit okoz. Helyi, ellenőrizetlen fordításról van szó, az öt tétel átlaga nem diagnózis, a testi aggodalmat pedig csak orvosi vizsgálat tisztázhatja."
      }
     ],
-    "words": 76
+    "words": 75
    }
   ]
  },
@@ -67360,7 +67360,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "A havi állapotfelmérésben a WHO-5 az első blokk: öt állítás, hat válaszfok, az összeget néggyel szorozva 0–100 pontot kapsz. Magasabb szám jobb jóllétet jelent. Itt a rövid, ismételhető használatról van szó; a részletes értelmezést a who5.total fejezet adja. Szűrő jellegű pillanatkép, nem diagnózis; a magyar változat validációját nem találtam.",
+      "t": "A havi felmérés első blokkja a WHO-5: öt állítás hat válaszfokkal, a nyers összeget néggyel megszorozva 0 és 100 közötti számot kapsz, és a nagyobb szám jobb jóllétet jelöl. Ez a fejezet a gyors, havonta ismételhető használatot tárgyalja; a mélyebb olvasatot a who5.total adja. Szűrésre való pillanatkép, diagnózist nem ad, és a magyar változatát nem találtam validáltnak.",
       "layer": "modell"
      },
      {
@@ -67369,7 +67369,7 @@ export const chapters={
       "layer": "kérdés"
      }
     ],
-    "words": 101
+    "words": 109
    },
    {
     "h": "Mit mér a skála, és mit nem",
@@ -67386,10 +67386,10 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Itt a havi ritmusban ismétlődő mérőpont, nem döntés alapja: egy szám az okot nem mutatja, és azt sem, hogy a háttérben lehangoltság van-e. A magyar fordítás validációját nem találtam."
+      "t": "Havonta visszatérő mérőpontról van szó, nem döntési alapról: a szám nem árulja el az okot, és azt sem, hogy lehangoltság áll-e mögötte. A fordítás validálásáról nem találtam adatot."
      }
     ],
-    "words": 101
+    "words": 100
    },
    {
     "h": "Hogyan működik",
@@ -67439,10 +67439,10 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "A jóllét alatt rendszerint a pihenés, az öröm és az értelmes elfoglaltság vágya húzódik. A feszültség ott van, hogy jól szeretnél lenni, de a teendők mellé az öröm nem fér be."
+      "t": "A jóllét hátterében többnyire pihenni, örülni és értelmes dolgokkal foglalkozni szeretnél. A feszültség abból jön, hogy jól akarsz lenni, de a feladatok mellett az örömre nem marad hely."
      }
     ],
-    "words": 31
+    "words": 28
    },
    {
     "h": "Tipikus automatikus gondolatok",
@@ -67511,14 +67511,14 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "A tartomány 0–100, négyes lépésekben. A három sáv a platform beosztása; klinikai határértéknek ne tekintsd, és a magyar változat ellenőrzetlen."
+      "t": "A skála 0-tól 100-ig fut, négyesével lépked. A három sávot a platform húzta meg, klinikai határértéknek nem szabad venni; a magyar változat nincs ellenőrizve."
      },
      {
       "k": "p",
       "t": "**Alacsony (0–35).** Az elmúlt két hétben ritkán érezted magad jól; érdemes figyelni, és ha tartós, szakemberrel egyeztetni. **Közepes (36–67).** Változó időszak, a jóllét egy része megvan. **Magas (68–100).** Az elmúlt két hét többnyire jól telt."
      }
     ],
-    "words": 55
+    "words": 59
    },
    {
     "h": "Esetek",
@@ -67606,7 +67606,7 @@ export const chapters={
        "Magadnak: „a szám egy hónap pillanatképe, nem ítélet rólam.”",
        "Partnernek: „az utolsó két hétben fáradtabb voltam; szeretném, ha ezt együtt megnéznénk.”",
        "Orvosnak: „három hónapja alacsony a jóllétem, a havi felmérés számait hoztam.”",
-       "Barátnak: „nem akarok panaszkodni, csak szeretném, ha tudnád, hogy nehezebb időszakom van.”"
+       "Barátnak: „Nem panaszkodni hívlak, de jó, ha tudod: most kevésbé vagyok jól.”"
       ]
      }
     ],
@@ -67650,10 +67650,10 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "*Cél:* a változás láthatóvá tétele. *Idő:* 5 perc. Írd fel az utolsó három számot, és vidd el az orvosi vagy pszichológusi beszélgetésre."
+      "t": "*Mire jó:* a változás szemmel követésére. *Mennyi:* 5 perc. Jegyezd fel az utolsó három értéket, és vidd magaddal, ha orvossal vagy pszichológussal beszélsz."
      }
     ],
-    "words": 95
+    "words": 96
    },
    {
     "h": "Mikor érdemes segítséget kérni?",
@@ -67661,10 +67661,10 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Ha két-három hónapig tartósan alacsony a szám, vagy mellette kilátástalanság, alvásvesztés, önsértő gondolat is megjelenik, háziorvosnál vagy pszichológusnál kérj időpontot. Nem várhat a helyzet? A 116-123 a Lelki Elsősegély száma, veszély esetén pedig a 112."
+      "t": "Ha a szám két-három hónapon át alacsony marad, vagy mellé kilátástalanság, alvászavar, önsértő gondolat társul, jelentkezz háziorvoshoz vagy pszichológushoz. Ha nem bír várni a dolog, a 116-123 a Lelki Elsősegély Telefonszolgálat száma; közvetlen veszélyben a 112 a hívandó."
      }
     ],
-    "words": 35
+    "words": 38
    },
    {
     "h": "Szakirodalom és korlátok",
@@ -70810,11 +70810,11 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Fischer és Boer 2015-ös metaanalízise (14 ország, 9935 fő) szerint a személyiségvonások és az értékek kapcsolata gyengébb azokban a környezetekben, ahol nagyobb a pénzügyi, ökológiai és társadalmi fenyegetés. A fenyegetettség tehát nemcsak az egyént, hanem az értékek és a vonások összefüggését is alakítja.",
+      "t": "Fischer és Boer 2015-ös, 14 országra és 9935 főre épülő metaanalízisében a személyiségvonások és az értékek összefüggése lazább volt ott, ahol erősebb a pénzügyi, ökológiai vagy társadalmi fenyegetés. A veszélyérzet így nemcsak az embert formálja, hanem azt is, hogyan függ össze nála érték és személyiség.",
       "layer": "kutatás"
      }
     ],
-    "words": 131
+    "words": 133
    },
    {
     "h": "Honnan alakulhat ki",
@@ -70822,7 +70822,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Hogy nálad miért lett éppen ekkora a biztonság súlya, azt a pontszám nem tudja. Négy lehetőséget érdemes végiggondolni: akár mind igaz, akár egyik sem."
+      "t": "A pontszámból nem látszik, miért épp ekkora lett nálad a biztonság súlya. Négy elképzelhető okot végigvehetsz; lehet, hogy mind igaz, lehet, hogy egyik sem."
      },
      {
       "k": "p",
@@ -70884,7 +70884,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Mindegyikben van valóságmag: a mindennapi óvatosság sokszor védelmet ad. A torzítás akkor jelenik meg, ha a lehetséges veszély minden döntést felülír."
+      "t": "Mindegyik gondolatban van igazság, hiszen a hétköznapi óvatosság gyakran véd. Ott csúszik el, ahol a feltételezett veszély már minden döntést felülbírál."
      }
     ],
     "words": 45
@@ -70969,11 +70969,11 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "A 60 vizsgálatot összegző metaanalízis (Parks-Leduc és mtsai, 2015) szerint értékek és vonások között a kapcsolat jellemzően mérsékelt, tehát a magas biztonságérték nem egyenlő az érzelmi labilitással. Egy nagyobb áttekintés pedig arra is figyelmeztet, hogy a pontszámokat érdemes a saját átlaghoz igazítani.",
+      "t": "Hatvan vizsgálat összegzéséből (Parks-Leduc és mtsai, 2015) az látszik, hogy érték és vonás kapcsolata többnyire csak közepes erejű, ezért a magas biztonságérték nem azonos az érzelmi ingadozással. Egy nagyobb áttekintés azt is jelzi, hogy a pontszámokat érdemes a saját átlaghoz igazítani.",
       "layer": "kutatás"
      }
     ],
-    "words": 133
+    "words": 132
    },
    {
     "h": "Alacsony, közepes és magas pontszám",
@@ -70981,15 +70981,15 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "A tartományokat az átlagodhoz mért különbség adja; a határokat mi húztuk."
+      "t": "A sávokat az átlagodtól való eltérés adja, a határvonalakat mi jelöltük ki."
      },
      {
       "k": "p",
-      "t": "**Alacsony (−0,5 alatt).** Nálad a stabilitás hátrébb áll a vágyaid sorában. Ez gyakran rugalmasság, olykor viszont a saját védelem elhanyagolása."
+      "t": "**Alacsony (−0,5 alatt).** Nálad a stabilitás a vágyak sorában hátrébb kerül. Gyakran rugalmasságot jelent, néha viszont azt, hogy kevés figyelmet kap a saját védelmed."
      },
      {
       "k": "p",
-      "t": "**Közepes (−0,5 és +0,5).** Nálad a biztonság igénye hullámzik: békés időben hallgat, bizonytalanságban megszólal."
+      "t": "**Közepes (−0,5 és +0,5).** Biztonságigényed ingadozik: nyugodt időszakban csendes, bizonytalanságban viszont felerősödik."
      },
      {
       "k": "p",
@@ -71000,7 +71000,7 @@ export const chapters={
       "t": "A három tartomány egyike sem ítélet."
      }
     ],
-    "words": 70
+    "words": 73
    },
    {
     "h": "Esetek",
@@ -71160,7 +71160,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "A következő négy gyakorlat kísérlet. Ha erős szorongás, szapora szívverés vagy pánik jön, tedd le, és beszélj szakemberrel."
+      "t": "Mind a négy gyakorlat csak próba. Ha erős szorongás, szapora szívverés vagy pánik tör rád, hagyd abba, és kérj szakmai segítséget."
      },
      {
       "k": "h3",
@@ -71227,7 +71227,7 @@ export const chapters={
       "t": "*Vigyázz:* ez nem tiltás, kísérlet."
      }
     ],
-    "words": 148
+    "words": 151
    },
    {
     "h": "Mikor érdemes segítséget kérni?",
@@ -71235,10 +71235,10 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Az, hogy fontos a biztonságod, önmagában nem baj. Kérj szakmai támogatást, ha az óvatosság miatt a munkát, az utazást vagy a társaságot már kerülöd, ha naponta órákat visz az ellenőrzés, ha hetek óta ébren tart az aggodalom, vagy ha a világ szinte mindig fenyegetőnek tűnik. Először a háziorvos, a pszichológus vagy a pszichoterapeuta segíthet. Ha a belső feszültség elviselhetetlen, hívhatod a 116-123-at (Lelki Elsősegély); ha azonnali veszélyben vagy, a 112-t."
+      "t": "Önmagában az, hogy sokat számít neked a biztonság, nem baj. Fordulj szakemberhez, ha emiatt már kerülöd a munkát, az utazást vagy az embereket, ha naponta órákat visz el az ellenőrzés, ha hetek óta az aggodalom miatt nem alszol, vagy ha a világot szinte mindig fenyegetőnek látod. Elsőként a háziorvosod, egy pszichológus vagy pszichoterapeuta segíthet. Ha a feszültséget már nem bírod, a 116-123 a Lelki Elsősegély Telefonszolgálat száma; közvetlen veszélyben a 112 hívható."
      }
     ],
-    "words": 70
+    "words": 72
    },
    {
     "h": "Szakirodalom és korlátok",
@@ -71246,15 +71246,15 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Az állítások a fenti, névvel jelölt kutatásokra épülnek; az áttekintő keretet Sagiv és Schwartz (2022) adja a kultúrák közötti értékkutatásról.",
+      "t": "Amit itt leírtam, a fentebb megnevezett vizsgálatokra támaszkodik. A kultúrák közötti értékkutatás tágabb képét Sagiv és Schwartz (2022) összegzése mutatja.",
       "layer": "kutatás"
      },
      {
       "k": "p",
-      "t": "A pontszám két helyi fordítású tételből áll össze, hazai validációt nem találtam, szakember nem olvasta át, és a biztonság értéke nem betegségjel."
+      "t": "Két, helyben fordított tétel adja a pontszámot. Hazai validálásról nem tudok, szakmai átnézés még nem történt, és a magas biztonságérték nem utal betegségre."
      }
     ],
-    "words": 42
+    "words": 43
    }
   ]
  },
@@ -103036,7 +103036,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "A UCLA-3 három kérdéssel tapogatja ki ezt az érzést: hiányzik-e a társaság, kimaradsz-e, és elszigeteltnek érzed-e magad. Mindegyikre „szinte soha” (1), „néha” (2) vagy „gyakran” (3) a válasz, így az összeg 3 és 9 között van. Magasabb érték gyakoribb magányérzést jelent. Nem az egyedüllétet méri, hanem azt, hogy a kapcsolataid mennyire elég közeliek számodra.",
+      "t": "A UCLA-3 három kérdést tesz fel a magányról: vágysz-e társaságra, úgy érzed-e, hogy kihagynak, és távol vagy-e másoktól. Mindegyikre „szinte soha” (1), „néha” (2) vagy „gyakran” (3) a válasz, vagyis 3 és 9 közötti összeget kapsz; minél nagyobb, annál gyakoribb a magány. Az egyedüllétet nem számolja, csak azt, mennyire érzed elég közelinek a kapcsolataidat.",
       "layer": "modell"
      },
      {
@@ -103057,14 +103057,14 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "A kérdőív három tétele egyetlen számot ad, alskálák nincsenek. A kevés tétel miatt egy válasz is látványosan mozdítja az összeget, ezért a pontszám tájékozódásra való, nem pontos mérésre. A helyi magyar fordítás validációját nem találtam."
+      "t": "Három tételből egyetlen szám lesz, alskálák nincsenek. Mivel kevés a tétel, egyetlen válasz is sokat tolhat az összegen, így az eredmény irányt mutat, nem pontos mérést ad. A helyi magyar fordítás validálását nem találtam."
      },
      {
       "k": "p",
       "t": "Ami kimarad: a kapcsolataid száma és minősége, a konkrét hiányérzet oka (veszteség, költözés, váltás), valamint az, hogy a magány átmeneti vagy régi."
      }
     ],
-    "words": 103
+    "words": 102
    },
    {
     "h": "Hogyan működik",
@@ -103072,7 +103072,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Hawkley és Cacioppo (2010) szerint a magányosság növeli a társas veszély iránti éberséget és a sebezhetőség érzését, ugyanakkor a kapcsolódás vágyát is; a szerzők az alvás romlását is említik. Egy ötéves követéses vizsgálatban a magányérzet megelőzte a depressziós tünetek változását, fordítva nem (Cacioppo és mtsai, 2010).",
+      "t": "A 2010-es Hawkley–Cacioppo-áttekintés szerint magányban nő a társas fenyegetésekre való ráhangolódás, a kiszolgáltatottság érzése és a kapcsolódás iránti vágy; szó esik az alvás romlásáról is. Ötéves követéses vizsgálatban a magányérzet előzte meg a depressziós tünetek változását, fordítva nem (Cacioppo és mtsai, 2010).",
       "layer": "kutatás"
      },
      {
@@ -103086,7 +103086,7 @@ export const chapters={
       "layer": "magyarázat"
      }
     ],
-    "words": 100
+    "words": 96
    },
    {
     "h": "Honnan alakulhat ki",
@@ -103099,7 +103099,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Egy szisztematikus áttekintés és meta-analízis a gyermekkori nehéz élmények és a felnőttkori magányosság között mérsékelt összefüggést talált (r = 0,30; Curtis és mtsai, 2025).",
+      "t": "Curtis és mtsai (2025) szisztematikus áttekintése és meta-analízise mérsékelt összefüggést talált a nehéz gyerekkori élmények és a felnőttkori magány között (r = 0,30).",
       "layer": "kutatás"
      },
      {
@@ -103108,7 +103108,7 @@ export const chapters={
       "layer": "magyarázat"
      }
     ],
-    "words": 72
+    "words": 71
    },
    {
     "h": "Kielégítetlen szükségletek és belső konfliktus",
@@ -103202,7 +103202,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Sára, István és Nóra elképzelt szereplők, három eltérő élethelyzetet mutatnak."
+      "t": "Sára, István és Nóra nem létező személyek, mindegyikük más élethelyzetben van."
      },
      {
       "k": "h3",
@@ -103265,7 +103265,7 @@ export const chapters={
       "layer": "kérdés"
      }
     ],
-    "words": 140
+    "words": 141
    },
    {
     "h": "Kommunikációs példák",
@@ -103320,10 +103320,10 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "*Cél:* a „senki” gondolat finomítása. *Idő:* 10 perc. Írd le a gondolatot, mellé egy ellenpéldát."
+      "t": "*Mire jó:* a „senkim sincs” gondolat árnyalására. *Mennyi:* tíz perc. Jegyezd le a gondolatot, alá pedig egy példát, ami cáfolja."
      }
     ],
-    "words": 74
+    "words": 79
    },
    {
     "h": "Mikor érdemes segítséget kérni?",
@@ -103331,7 +103331,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Ha a kapcsolódás hiánya már a mindennapjaidat is elnehezíti, kevesebbet eszel vagy alszol, vagy azt kezded érezni, hogy nincs miért folytatni, szólj a háziorvosnak, vagy keress pszichológust. Beszélgetni bármikor tudsz a 116-123-as Lelki Elsősegély-számon; ha az életed van közvetlen veszélyben, a 112-t hívd."
+      "t": "Ha a magány már a hétköznapjaidat is nehezíti, kevesebbet eszel vagy alszol, esetleg úgy érzed, nincs értelme folytatni, beszélj a háziorvosoddal, vagy keress pszichológust. Beszélgetni bármikor tudsz: a 116-123 a Lelki Elsősegély Telefonszolgálat száma. Ha az életed közvetlen veszélyben van, hívd a 112-t."
      }
     ],
     "words": 43
@@ -103342,7 +103342,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "A három tételes skála Hughes és mtsai (2004) munkája. A magányosság következményeit és mechanizmusait Hawkley és Cacioppo (2010), a halálozási kockázattal való összefüggést Holt-Lunstad és mtsai (2015) tekintették át. A depressziós tünetekkel való időbeli kapcsolatot Cacioppo és mtsai (2010), a magányt csökkentő beavatkozásokat Masi és mtsai (2011) vizsgálták; közülük a rossz társas gondolkodásmódot célzók bizonyultak a legsikeresebbnek a randomizált vizsgálatokban.",
+      "t": "A háromtételes skála Hughes és mtsai (2004) munkája. A magány következményeit és mechanizmusait Hawkley és Cacioppo (2010) vette sorra; a halálozással való kapcsolatot Holt-Lunstad és mtsai (2015) összegezték. A depressziós tünetekkel való időbeli viszonyt Cacioppo és mtsai (2010), a magányt mérséklő beavatkozásokat pedig Masi és mtsai (2011) vizsgálták; közülük a rossz társas gondolkodásmódot célzók bizonyultak a legsikeresebbnek a randomizált vizsgálatokban.",
       "layer": "kutatás"
      },
      {
