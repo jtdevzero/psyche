@@ -21,6 +21,7 @@ jobs:
           node tests/crisis-test.mjs
           node tests/backup-large-test.mjs
           node tests/content-audit-test.mjs
+          node tests/content-lint-test.mjs
           node tests/verify-sources-test.mjs
           node tests/therapist-test.mjs
           node tests/ysq-extra-test.mjs
