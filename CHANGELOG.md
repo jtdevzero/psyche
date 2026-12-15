@@ -2,6 +2,12 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.10 – Feljogosítottság és Önfeláldozás (2026-12-14)
+
+- **Tartalom:** `ysq.et` és `ysq.ss` fejezetek, A-szint, 15/15 szakasz, 3 fiktív eset, 4 gyakorlat. Szószám és közös szöveg: `AUDIT-CONTENT.md`. Ezzel mind a 19 YSQ-skála Markdown-fejezet. Lektorálás nem történt.
+- **Források:** 4 új, PubMed-ellenőrzött bejegyzés (Grubbs 2016, Rasmussen 2016, Helgeson 1998, Fritz 1998). A két elméleti fejezet a sémától független, rokon fogalmakra (feljogosítottság mint személyiségvonás, korlátlan kommunió) támaszkodik, ezt a szöveg jelzi. A többi állítás `[modell]` vagy `[magyarázat]` réteg, forrás nélkül.
+- **Tesztek:** a régi szerkezetű fejezetet ellenőrző tesztek már nem használhatják az `ysq.et` skálát, lásd a módosított fájlokat.
+
 ## 10.9 – Öt új YSQ-fejezet (2026-12-14)
 
 - **Tartalom:** `ysq.is`, `ysq.pu`, `ysq.sb`, `ysq.as`, `ysq.np` fejezetek, A-szint, 15/15 szakasz, 3 fiktív eset, 4 gyakorlat. Szószám és közös szöveg: `AUDIT-CONTENT.md`. Lektorálás nem történt. (Az `ysq.et` és `ysq.ss` fejezethez nem találtam ellenőrzött forrást, ezek bevezető szinten maradnak.)

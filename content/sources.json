@@ -444,6 +444,30 @@
    "type": "Metaanalízis",
    "ref": "32777651",
    "year": 2020
+  },
+  "grubbs2016": {
+   "label": "Grubbs és mtsai · Trait entitlement: A cognitive-personality source of vulnerability to psychological distress",
+   "type": "Elméleti áttekintés",
+   "ref": "27504935",
+   "year": 2016
+  },
+  "rasmussen2016": {
+   "label": "Rasmussen és mtsai · Entitled vengeance: A meta-analysis relating narcissism to provoked aggression",
+   "type": "Metaanalízis",
+   "ref": "26522921",
+   "year": 2016
+  },
+  "helgeson1998": {
+   "label": "Helgeson és mtsai · A theory of unmitigated communion",
+   "type": "Elméleti áttekintés",
+   "ref": "15647153",
+   "year": 1998
+  },
+  "fritz1998": {
+   "label": "Fritz és mtsai · Distinctions of unmitigated communion from communion: self-neglect and overinvolvement with others",
+   "type": "Empirikus vizsgálat (4 tanulmány)",
+   "ref": "9686454",
+   "year": 1998
   }
  }
 }
