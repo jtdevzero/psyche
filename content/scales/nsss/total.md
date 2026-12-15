@@ -40,7 +40,7 @@ Egy tipikus lánc ilyen. A mindennapi fáradtság és a rutin miatt ritkább az 
 
 ## Honnan alakulhat ki {d}
 
-Az elégedettség hátterét egyetlen kérdőív nem tárja fel. Több magyarázat is igaz lehet egyszerre.
+Hogy mi húzódik az elégedettséged mögött, azt egy kérdőív nem fedi fel, és több magyarázat is egyszerre állhat.
 
 [modell] Az első a kapcsolati közeg: mennyire kimondható, mit szeretnél és mit nem, mennyire van biztonság a közelségben, hogyan kezelitek a konfliktusokat. A második a testi tényező: egészség, hormonok, gyógyszerek, fájdalom, alvás, kor. A harmadik a lelki állapot: stressz, lehangoltság, szorongás, testkép, a múltban tanult hiedelmek a szexről és a szégyenről. A negyedik az életszakasz: kisgyermekes évek, betegség, költözés, munkahelyi terhelés, gyász. Az ötödik a megfelelés és a hiedelmek: az, hogy mit tartasz „normálisnak”, honnan vetted, és mennyire egyezik a saját igényeddel.
 
@@ -58,8 +58,8 @@ Egy másik konfliktus a közelség és az önállóság között van: közelebb 
 
 Gyakori mondatok az elégedetlenség körül:
 
-- „Már nem olyan, mint régen.”
-- „Biztos velem van a baj.”
+- „Valahogy más lett, mint korábban.”
+- „Velem lehet valami gond.”
 - „Nem merem megkérdezni, mit szeretne.”
 - „Jobb, ha nem kezdeményezek, ha úgysem lesz jó.”
 - „Más párok biztosan többet élnek át.”
@@ -126,7 +126,7 @@ Az összpontszám egy szám, a két alskála különbsége ennél többet mond: 
 
 ## Esetek
 
-Réka, Gábor és Ilona kitalált alakok, más-más helyzetben.
+Réka, Gábor és Ilona költött személyek, mindegyikük másféle helyzetben van.
 
 ### Réka, 31 éves, fogorvos
 
@@ -137,14 +137,14 @@ Réka két éve él együtt a párjával. A pontszáma közepes, a saját oldala
 A párja a vacsoránál megkérdezi:
 
 > „Mi az, ami mostanában hiányzik neked?”
-> „Nem is tudom. Talán az, hogy ne a naptáram járjon a fejemben.”
+> „Nem tudom pontosan. Talán, hogy ne a teendőim forogjanak közben a fejemben.”
 > „Akkor csináljunk egy estét, ahol nincs tennivaló. Csak mi vagyunk.”
 
 Egy hét múlva Réka azt mondja, először érezte, hogy nem kell teljesítenie.
 
-Mi látszik ebből? A beszélgetés nem a gyakoriságról szólt, hanem a jelenlétről.
+A beszélgetésben nem az számított, milyen gyakran, hanem hogy mennyire voltak jelen.
 
-[kérdés] Mi az, ami az együttlét közben leginkább elvonja a figyelmedet?
+[kérdés] Mi tereli el leginkább a figyelmedet, amikor együtt vagytok?
 
 ### Gábor, 52 éves, könyvelő
 
@@ -158,7 +158,7 @@ A felesége egy séta közben szól:
 > „Én is érzem. Nem tudtam, hogyan kezdjem.”
 > „Szeretnék beszélni egy szakemberrel is, ha te is benne vagy.”
 
-Gábor beleegyezik. Az első alkalom után azt mondja, hogy könnyebb volt, mint gondolta.
+Gábor igent mond. Az első beszélgetés után úgy értékeli, hogy könnyebb volt, mint várta.
 
 Mi látszik ebből? A téma kimondása maga is közelséget teremtett.
 
@@ -188,9 +188,9 @@ Mi látszik ebből? Az elégedettség nem csak a partnerről szól, hanem arról
 
 Megfogalmazási ötletek: elöl a könnyen kicsúszó mondat, mögötte egy másik változat. Alakítsd át a saját szavaidra.
 
-- Ehelyett: „Mindegy, nekem jó így.” Próbáld így: „Szeretnék kipróbálni valami mást, megbeszéljük?”
-- Ehelyett: „Már nem vagy olyan, mint régen.” Próbáld így: „Hiányzol, és szeretnék több időt tölteni veled.”
-- Ehelyett: (hallgatás) Próbáld így: „Nem vagyok biztos benne, mit szeretnék, de szeretnék ezt veled kideríteni.”
+- „Mindegy, nekem jó így” helyett: „Szeretnék kipróbálni valami mást, megbeszéljük?”
+- „Nem vagy már olyan, mint régen” helyett: „Hiányzol, és szeretnék több időt tölteni veled.”
+- Hallgatás helyett: „Nem tudom pontosan, mit szeretnék, de veled együtt ki akarom deríteni.”
 - Partnerként: „Mit szeretnél, ami eddig kimaradt?”
 
 ## Gyakorlatok
@@ -199,15 +199,15 @@ Négy kis kísérlet. Szakmai segítséget nem pótolnak. Csak kölcsönös bele
 
 ### 1. Három mondat
 
-*Cél:* a saját igények megfogalmazása. *Idő:* egy este.
+*Fókusz:* a saját igények megfogalmazása. *Időszükséglet:* egy este.
 
-Írd le három mondatban: mi jó most, mi hiányzik, mit szeretnél.
+Foglald három mondatba: most mi jó, mi hiányzik, és mit szeretnél.
 
 *Vigyázz:* nem kell megosztanod senkivel. Ez a te vázlatod.
 
 ### 2. Heti tíz perc
 
-*Cél:* a beszélgetés kialakítása. *Idő:* négy hét.
+*Fókusz:* a beszélgetés kialakítása. *Időszükséglet:* négy hét.
 
 Kérj a partnereddel hetente tíz percet, amikor semmi nem sürgős, és mindketten mondjátok el, mi volt jó a héten.
 
@@ -215,7 +215,7 @@ Kérj a partnereddel hetente tíz percet, amikor semmi nem sürgős, és mindket
 
 ### 3. Cél nélküli közelség
 
-*Cél:* a teljesítménykényszer oldása. *Idő:* két-három alkalom.
+*Fókusz:* a teljesítménykényszer oldása. *Időszükséglet:* két-három alkalom.
 
 Töltsetek egy estét érintéssel, beszélgetéssel, anélkül hogy bármi „lenne”.
 
@@ -223,7 +223,7 @@ Töltsetek egy estét érintéssel, beszélgetéssel, anélkül hogy bármi „l
 
 ### 4. A hiányzó tétel
 
-*Cél:* a terület kiválasztása. *Idő:* egy este.
+*Fókusz:* a terület kiválasztása. *Időszükséglet:* egy este.
 
 Nézd át a húsz tételt, és válaszd ki azt az egyet, amelyen a legtöbbet változtatnál. Gondold végig, mi lenne az első apró lépés.
 
@@ -231,10 +231,10 @@ Nézd át a húsz tételt, és válaszd ki azt az egyet, amelyen a legtöbbet v�
 
 ## Mikor érdemes segítséget kérni?
 
-Fordulj orvoshoz, szexuálterapeutához vagy pszichológushoz, ha az elégedetlenség hónapok óta tart, ha az együttlét fájdalmat vagy félelmet okoz, ha új testi változást látsz magadon, vagy ha a kapcsolatban kényszer, nyomás, fenyegetés van. Bántalmazás vagy önbántó gondolat esetén még aznap szólj valakinek: a Lelki Elsősegély száma 116-123, azonnali veszélyben 112.
+Keress orvost, szexuálterapeutát vagy pszichológust, ha az elégedetlenség hónapok óta fennáll, ha az együttlét fájdalmat vagy félelmet vált ki, ha új testi elváltozást veszel észre, vagy ha a kapcsolatban kényszer, nyomásgyakorlás vagy fenyegetés jelenik meg. Bántalmazásnál vagy önbántó gondolatnál még aznap beszélj valakivel: a Lelki Elsősegély Telefonszolgálat száma 116-123, közvetlen veszélyben a 112-t hívd.
 
 ## Szakirodalom és korlátok {d}
 
 [kutatás] Források: az eszköz fejlesztése (Štulhofer 2010), a rövid változat összehasonlítása (Mark 2014), az elégedettség és a közelség kapcsolata párokban (Beaulieu 2023), a szexuális egészség és a jóllét összefüggése (Vasconcelos 2024), a WHO szexuális egészség fogalma. Mind csoportszintű.
 
-A hivatkozott kutatások főként egyetemistákkal, párokkal és önkéntesekkel készültek (horvát, amerikai minták), rövid távon, így egyedi okokra belőlük nem lehet következtetni. A magyar húsz tételes szöveg helyi fordítás, validációját nem ismerem, a sávok saját beosztásunk, szakmai lektor nem nézte át.
+Az idézett vizsgálatok többnyire egyetemistákat, párokat és önkénteseket vontak be (horvát és amerikai mintákon), rövid időtávon, ezért egyéni okokra nem lehet belőlük következtetni. A húszállításos magyar szöveg saját fordítás, a validálásáról nem tudok, a sávokat mi osztottuk be, szakmai lektor nem olvasta át.

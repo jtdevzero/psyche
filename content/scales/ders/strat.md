@@ -22,13 +22,13 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-A terület három állítása a „feldúlt vagyok” helyzetre vonatkozik, és mindhárom előrejelzés: „sokáig így leszek”, „a végén nagyon levert leszek”, „csak dagonyázni tudok benne”. Nem azt kérdezi, hogy milyen technikákat ismersz, hanem azt, hogy ilyenkor mennyire tartod reménytelennek a helyzetet, és mennyire érzed úgy, hogy a saját válaszaid nem segítenek.
+Mindhárom állítás jóslat arról, mi lesz, ha feldúlt vagy: „sokáig így leszek”, „a végén nagyon levert leszek”, „csak dagonyázni tudok benne”. Technikákról nem érdeklődik. Azt méri, mennyire látod reménytelennek az ilyen pillanatot, és mennyire hiszed úgy, hogy amit te teszel, az úgysem segít.
 
 Ez a fejezet a rövid forma hat területe közül kettő. A tizennyolc tétel területenként hármat tartalmaz. A felületen futó magyar változat helyi fordítás, nyelvi ellenőrzés és normaadat nélkül. A rövid formák pszichometriai vizsgálata (például Hallion és mtsai, 2018 treatment-seeking felnőtteken; Gouveia és mtsai, 2022 portugál mintán) nem ennek a változatnak szól. A DERS szerkezetét sem tekinti mindenki lezártnak: Raimondi és mtsai (2024) metaanalízise a hatfaktoros, 32 tételes változatot találta a legjobban illeszkedőnek. A három tételből kapott összeg tehát nem megbízható mérés, inkább beszélgetésindító.
 
-Amit a terület nem mér: nem mutatja meg, hogy a hited igaz-e, vagyis hogy valóban nincs-e eszközöd. Nem különbözteti meg a bölcs tartózkodást (például hogy egy gyász nem „oldható meg”) a reménytelenségtől. Nem ad pontos képet a depressziós vagy szorongásos tünetekről, és diagnózist sem. Három tétel mellett egyetlen válasz egy egész ponttal vált, ezért a kis eltérésekből ne vonj le következtetést.
+A terület arra sem ad választ, hogy a hited megáll-e: valóban nincs-e eszközöd, vagy csak annak látszik. A józan belátást (például hogy a gyász nem „megoldandó feladat”) nem választja el a reménytelenségtől. Depressziós vagy szorongásos tünetekről sem rajzol pontos képet, diagnózist pedig nem ad. Mivel három tételből áll, egyetlen válasz egy teljes ponttal mozdít az összegen; apró különbségekből ne olvass ki sokat.
 
-A sávok szélét (7 és 8, illetve 10 és 11 között) nem kutatás jelölte ki: a teljes kérdőív átlagának 2,5-ös és 3,5-ös küszöbét használtuk fel, a három tétel átlagára alkalmazva. Klinikai jelentést nem hordoznak.
+A sávok közti vonalat (7 és 8, illetve 10 és 11 között) nem vizsgálat húzta: a teljes kérdőív 2,5-es és 3,5-es átlaghatárát vettük át, és a három tétel átlagára tettük rá. Klinikai tartalmuk nincs.
 
 ## Hogyan működik {d}
 
@@ -50,13 +50,13 @@ A kör harmadik eleme a visszacsatolás. Ha a feszültség ennek ellenére lecse
 
 Hogy nálad honnan erednek ezek a hitek, a kérdőívből nem látszik. Az alábbi lehetséges forrásokból több is hozzád tartozhat, vagy egyik sem; életrajzi állításnak semmi sem tekinthető.
 
-[modell] Az első lehetséges útvonal a tanult tehetetlenség logikája: ha többször tapasztaltad, hogy a feszültség ellen tett erőfeszítésed nem hozott enyhülést, a következtetés általánosul: „semmi sem segít”. Ez különösen akkor lehet erős, ha a környezeted kiszámíthatatlan volt, vagy ha egy tartós helyzet (betegség, bántó kapcsolat, munkahelyi nyomás) valóban nem volt megoldható.
+[modell] Az egyik lehetséges szál a tanult tehetetlenség. Ha újra és újra azt tapasztaltad, hogy a feszültség ellen tett próbálkozásaid nem hoztak megkönnyebbülést, a tanulság kiterjedhet mindenre: „semmi sem segít”. Erősebb lehet, ha kiszámíthatatlan volt a környezeted, vagy ha tartós helyzet (betegség, bántó kapcsolat, munkahelyi nyomás) tényleg nem oldódott meg.
 
 [modell] A második útvonal a modellkövetés. A gyerek azt látja, mit csinálnak a körülötte lévők, amikor kiborulnak: elmennek sétálni, beszélnek róla, eltűnnek, kiabálnak, napokig magukba fordulnak. Ha a környezeted nagyrészt kivárt vagy elnyomott, a szabályozás tárházából kevesebb kapott megerősítést.
 
-[magyarázat] A harmadik útvonal a temperamentum: aki az érzelmeit intenzíven és hosszan éli át, annak tapasztalata valóban az, hogy a feszültség sokáig marad. A saját élményen alapuló jóslat ilyenkor nem tévedés, csak nem teljes.
+[magyarázat] A harmadik szál a temperamentum. Aki az érzelmeit erősen és hosszan éli meg, annak a saját tapasztalata szerint a feszültség tényleg sokáig marad. A jóslat ilyenkor valós élményre épül, csak nem látja az egész képet.
 
-[magyarázat] A negyedik a jelenlegi terhelés. Kimerültség, alváshiány, krónikus stressz vagy tartós aggódás mellett a tartalék kisebb, és a hit, hogy nincs kiút, nőhet. Ilyenkor a pontszám a helyzetet is tükrözi, nem csak a hajlamot.
+[magyarázat] Végül ott a mostani terhelés. Kimerültség, kevés alvás, tartós stressz vagy folyamatos aggódás idején kisebb a tartalék, és könnyebben megerősödik az a hit, hogy nincs kiút. A pontszám ilyenkor a jelenlegi helyzetedet is mutatja, nem kizárólag a hajlamodat.
 
 [kutatás] A hit, hogy a rossz érzés sokáig marad, pontatlan is lehet. Gilbert és munkatársai 1998-ban hat vizsgálatban azt találták, hogy az emberek túlbecsülik negatív események (párkapcsolat vége, elutasítás, választási vereség) érzelmi hatásának időtartamát, mert nem számolnak a „lelki immunrendszerük” működésével.
 
@@ -68,7 +68,7 @@ Hogy nálad honnan erednek ezek a hitek, a kérdőívből nem látszik. Az aláb
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A „nincs mit tenni” érzés mögött gyakran a kompetencia és az irányítás szükséglete áll: szeretnénk hatással lenni arra, ami velünk történik. Ha ez hiányzik, a tehetetlenség fáj, és a lemondás a fájdalom elől való menekülés is lehet: ha nem is remélek, nem csalódhatok.
+A „nincs mit tenni” érzés gyakran a hatékonyság és az irányítás hiányából fakad: szeretnénk befolyásolni, ami velünk történik. Ha ez nincs meg, a tehetetlenség fáj, és a lemondás menekülés is lehet előle: ha nem remélek, nem érhet csalódás.
 
 A másik szükséglet a kapcsolódás. Aki nem hiszi, hogy a feszültség kezelhető, sokszor nem is mondja el senkinek: minek, ha úgysem oldódik meg? Pedig éppen ez venné el a legtöbbet az egyedüllét terhéből.
 
@@ -98,7 +98,7 @@ A hit leginkább akkor lép működésbe, amikor a feszültség hirtelen jön va
 
 [magyarázat] A rágódás tehát tipikusan nem „dolgozik” a problémán, hanem fenntartja a hangulatot. Az elterelés kísérletekben hasznos lehetett, de ezt nem érdemes szabállyá emelni: a megfelelő stratégia mindig függ a helyzettől.
 
-[kutatás] Wahl és munkatársai 2019-ben 42 depressziós, 35 generalizált szorongásos, 41 kényszerbeteg és 35 kontrollszemély beszámolóját hasonlították össze az ismétlődő negatív gondolkodás folyamatairól. A klinikai csoportokban mind magasabbra értékelték a folyamatok kulcselemeit és az elkerülő funkciót, mint a kontrollok, a három diagnosztikai csoport között viszont nem volt különbség. Kovács és munkatársai 2020-as metaanalízise 12 vizsgálat 2071 betegének adataiból azt találta, hogy a rumináció a major depresszióban és a bipoláris zavarban is jelentős folyamat, és a két csoport rágódási hajlama összességében nem tért el.
+[kutatás] Wahl és munkatársai (2019) az ismétlődő negatív gondolkodás működését vizsgálták 42 depressziós, 35 generalizált szorongásos, 41 kényszerbeteg és 35 kontrollszemély önbeszámolójában. A három klinikai csoport a folyamat fő elemeit és az elkerülő szerepét egyaránt magasabbra értékelte, mint a kontrollok, de egymástól nem különböztek. Kovács és munkatársai (2020) 12 vizsgálat, 2071 beteg adatait összegezve azt kapták, hogy a rágódás major depresszióban és bipoláris zavarban egyaránt számottevő, és a két csoport hajlama összességében hasonló volt.
 
 [magyarázat] A rágódás tehát több helyen is felbukkan, nem egy zavarra jellemző. Ezek retrospektív önbeszámolók vagy kis minták, és nem azt jelzik, hogy ha rágódsz, az feltétlenül zavar.
 
@@ -106,7 +106,7 @@ A hit leginkább akkor lép működésbe, amikor a feszültség hirtelen jön va
 
 **Párkapcsolat.** A „nem tudok mit kezdeni vele” hit a veszekedés után gyakran visszahúzódáshoz vezet. A partner ezt elutasításnak élheti meg. Amikor kimondod: „most nem tudom, mit csináljak, adj egy kis időt, aztán visszajövök”, az már lépés.
 
-**Család.** A szülői szerepben a hit, hogy a türelem elfogyott, ismétlődő kiabálásként vagy teljes visszavonulásként jelenhet meg. Előzetesen kitalált „B terv” (egy rövid szünet, egy mondat, egy tennivaló) segíthet.
+**Család.** Szülőként a „már nincs több türelmem” hit gyakran kiabálásban vagy teljes visszahúzódásban csapódik le. Előre kitalált „B terv” (rövid szünet, egy mondat, egy kis tennivaló) enyhítheti.
 
 **Munka.** Határidő előtt a „csak dagonyázok” érzés halogatássá vagy túlórázássá válhat. Az elterelés ilyenkor csalóka: könnyebbséget ad, de a feladat marad. A munka közbeni mikroszünetek és az apró lépések gyakran hatásosabbak a nagy elhatározásnál.
 
@@ -120,7 +120,7 @@ A hit leginkább akkor lép működésbe, amikor a feszültség hirtelen jön va
 
 *Magas pontszám erősségei.* Realisztikus, olykor jól kalibrált óvatosság: nem ígérsz magadnak gyors megoldást. Aki ismeri a saját sérülékenységét, gyakran korán észreveszi, hogy feszültség épül.
 
-*Magas pontszám vakfoltjai.* A jóslat kioltja a próbálkozást, ezért kevés lehetőséged van arra, hogy megcáfold. Nehéz segítséget kérni, könnyebb a rágódás és az elkerülés. A kimerültség csendes, a környezet sokáig nem lát semmit.
+*Magas pontszám vakfoltjai.* A jóslat elveszi a kedvet a próbálkozástól, így ritkán adsz esélyt arra, hogy megcáfolják. Segítséget kérni nehéz, rágódni és kerülni egyszerűbb. A kimerültség csendes, a környezet sokáig semmit sem vesz észre.
 
 *Alacsony pontszám erősségei.* Úgy hiszed, hogy a feszültség kezelhető, ezért hamarabb próbálkozol, kérsz segítséget, és kisebb a kockázata, hogy a rágódás elhatalmasodik.
 
@@ -132,7 +132,7 @@ A hit leginkább akkor lép működésbe, amikor a feszültség hirtelen jön va
 
 **Stratégia hiánya és stratégia nem használata.** Lehet, hogy ismered a légzőgyakorlatot, a sétát vagy a beszélgetést, de feldúltan nem hiszed, hogy bevethető. Ez a hit akadálya, nem az ismeret hiánya.
 
-**Rágódás és gondolkodás.** A rágódás nem azonos a problémamegoldással. Nolen-Hoeksema és mtsai (2008) is megkülönböztetik a rumináció és az alkalmazkodóbb önreflexió között. A kérdés az, hogy a gondolkodás tervvé alakul-e.
+**Rágódás és gondolkodás.** A rágódás és a problémamegoldás nem ugyanaz. Nolen-Hoeksema és mtsai (2008) is szétválasztják a ruminációt és az alkalmazkodóbb önreflexiót. A mérce az, hogy a töprengésből lesz-e terv.
 
 **Átértékelés és elfojtás.** Gross 2002-es áttekintése szerint a két stratégia hatása különbözik: az átértékelés korábban hat, az elfojtás a külső jelekre. Ez nem jelenti, hogy az egyik mindig jobb, mint a másik.
 
@@ -142,7 +142,7 @@ A hit leginkább akkor lép működésbe, amikor a feszültség hirtelen jön va
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A pontszám a három válasz átlaga, 1 és 5 közt. A határok (2,5 alatt, 2,5–3,4, 3,5 fölött) helyi megállapodás; klinikai érték vagy magyar normaminta nincs mögöttük.
+A három válasz átlagát nézzük, ami 1 és 5 közötti szám. A sávhatárok (2,5 alatt, 2,5–3,4, 3,5 fölött) az oldal belső megegyezései, klinikai érték és magyar normaminta nem támasztja alá őket.
 
 **Alacsony (az összeg 3–7).** Általában hiszed, hogy a feszültség múlik, és tudsz vele tenni valamit. Ez jó alap, de nem garancia: a fáradtság és a váratlan helyzetek ezt is megingathatják.
 
@@ -150,11 +150,11 @@ A pontszám a három válasz átlaga, 1 és 5 közt. A határok (2,5 alatt, 2,5�
 
 **Magas (11–15).** Feldúltan gyakran vagy majdnem mindig azt hiszed, hogy tartós lesz, és nincs sok mód a kezelésére. Ez nem ítélet, és nem feltétlenül tükrözi a tényleges lehetőségeidet. Ha a reménytelenség hónapok óta tart, vagy a mindennapi életedet korlátozza, érdemes szakemberrel beszélned.
 
-Egyik sáv sem „jó” vagy „rossz”. A hit és a tapasztalatod viszonya számít: tudsz-e kisebb kísérleteket tenni, és megnézni, mi történik.
+Egyik sáv sem ítélet. A hited és a tapasztalatod viszonyán múlik minden: tudsz-e apró kísérleteket végezni, és megfigyelni, mi lesz belőlük.
 
 ## Esetek
 
-Réka, Márton és Anita nem valós személyek. Három különböző jelenetet vázolnak arról, hogyan válik a hit akadállyá; a te helyzeted másképp is alakulhat.
+Réka, Márton és Anita kitalált alakok. Három különböző jelenet mutatja, hogyan állhat útjába a hit a cselekvésnek; nálad ez másképp is mehet.
 
 ### Réka, 31 éves, könyvelő
 
@@ -209,7 +209,7 @@ Anita számára a fordulatot a kérdés megváltoztatása hozta: a „segítene-
 
 [kérdés] Van olyan ismétlődő gondolatod, amelyből egy apró teendő is lehetne?
 
-**Mit mutat a három történet együtt?** Réka megmérte a jóslatot, Márton elfogadta, ami nem változtatható, és mellette tett valamit, Anita a rágódás helyett kisebb feladatot adott magának. A három út eltérő, de mindhárom a hit és a cselekvés közötti rés kitöltéséről szól.
+**Mit mutat a három történet együtt?** Réka lemérte a saját jóslatát, Márton belenyugodott abba, ami nem változik, és közben tett valamit, Anita a rágódás helyett egy kis feladatot választott. Más-más módon, de mindhárman a hit és a cselekvés közti távolságot szűkítették.
 
 ## Kommunikációs példák
 
@@ -224,11 +224,11 @@ Ezek lehetséges megfogalmazások, nem előírások.
 
 ## Gyakorlatok
 
-A négy próba külön-külön is kipróbálható. Ha bármelyik reménytelenséget, erős szorongást vagy önsértő gondolatokat hoz felszínre, állj meg, mondd el valakinek, akiben bízol, vagy fordulj szakemberhez.
+Mind a négy gyakorlatot egymás nélkül is megpróbálhatod. Ha bármelyik reménytelenséget, nagy szorongást vagy önsértő gondolatot szabadít fel, állj le vele, beszélj egy bizalmas emberrel, vagy kérj szakember segítségét.
 
 ### 1. Jóslat és kimenetel
 
-*Cél:* a „sokáig így maradok” hit összevetése a tapasztalattal. *Idő:* három hét, alkalmanként öt perc.
+*Cél:* szembesíteni a „sokáig így maradok” hitet azzal, ami ténylegesen történt. *Időtartam:* három hét, alkalmanként öt perc.
 
 Ha feldúlt vagy, jegyezd fel: mit gondolsz, mennyi ideig fog tartani (órában vagy napban). Később írd mellé, mennyi ideig tartott valójában. Három hét múlva nézd át a lapot.
 
@@ -236,7 +236,7 @@ Ha feldúlt vagy, jegyezd fel: mit gondolsz, mennyi ideig fog tartani (órában 
 
 ### 2. Három apró lépés
 
-*Cél:* a stratégiaválaszték kibővítése, ítélet nélkül. *Idő:* két hét, naponta egyszer.
+*Cél:* több eszközt gyűjteni, minősítés nélkül. *Időtartam:* két hét, naponta egy alkalom.
 
 Írj össze tíz dolgot, amit feldúltan megtehetsz, 5 percen belül: séta, hideg víz az arcra, egy üzenet egy barátnak, három lassú lélegzet, zene. A lista legyen a hűtőn vagy a telefonon. Feldúltan válassz egyet, ne a legjobbat.
 
@@ -252,7 +252,7 @@ Amikor észreveszed, hogy ugyanazt a gondolatot hetedszer is végigpörgeted, te
 
 ### 4. Ki tud segíteni?
 
-*Cél:* a társas támogatás mint stratégia megtapasztalása. *Idő:* négy hét, hetente egyszer.
+*Cél:* kipróbálni, milyen a társas támogatás mint eszköz. *Időtartam:* négy hét, heti egy alkalom.
 
 Válassz egy embert, akivel egy kisebb kellemetlenséget megoszthatsz, és mondd el neki röviden. Figyeld meg, mi változik utána a feszültségedben (nem a megoldásban, csak az érzésben).
 
@@ -266,4 +266,4 @@ Az időnkénti tehetetlenségérzés közös emberi tapasztalat, nem betegség. 
 
 [kutatás] Felhasznált közlemények témánként: a rövid forma vizsgálata (Hallion 2018; Gouveia 2022; Raimondi 2024), stratégiák és tünetek (Aldao 2010; Aldao és Nolen-Hoeksema 2010; Hofmann 2012; Sloan 2026), rágódás (Nolen-Hoeksema 2008; Wahl 2019; Kovács 2020), a jóslatok torzulása (Gilbert 1998), a stratégiaválasztás rugalmassága (Aldao és Nolen-Hoeksema 2013; Bonanno és Burton 2013; Sheppes 2011; Matthews 2021), átértékelés és elfojtás (Gross 2002). Főként keresztmetszeti vagy laboratóriumi csoportadatok.
 
-Két korlát: helyi fordításról van szó, magyar normaadat nélkül, és az eredeti rövid formát leíró közleményt (Kaufman és mtsai, 2016) PubMedben nem találtam, ezért rá nem építek; ellenőrizendő. A sávokat mi húztuk meg, szakember nem lektorálta a szöveget. Nem diagnózis, és a viselkedésedet sem jósolja. Tartós reménytelenségnél háziorvos vagy pszichológus a következő lépés; a 116-123 Lelki Elsősegély éjjel-nappal hívható, veszélyben a 112.
+Két dolgot tarts észben. A szöveg helyi fordítás, magyar normaadat nélkül, és az eredeti rövid formát bemutató közleményt (Kaufman és mtsai, 2016) PubMedben nem találtam, ezért nem hivatkozom rá; ellenőrizendő. A sávokat az oldal szerkesztői húzták, szakember nem lektorálta őket. Az eredmény nem diagnózis, és a viselkedésedre sem jósol. Tartós reménytelenség esetén a háziorvos vagy a pszichológus a következő lépés; a 116-123 (Lelki Elsősegély) éjjel-nappal hívható, közvetlen veszélyben a 112.

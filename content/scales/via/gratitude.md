@@ -16,7 +16,7 @@ updated: 2026-12-15
 
 [modell] A VIA a hálát a transzcendencia erényei közé teszi: a jó észrevétele, értékelése és megköszönése tartozik ide. A helyi, rövid változat azt kérdezi, hány dologra érzel hálát, mondasz-e köszönetet a segítőidnek, és megállsz-e szándékosan észrevenni a jót. A pontszám 3 és 15 között van.
 
-[magyarázat] Magas érték nem azt jelenti, hogy könnyű az életed, alacsony pedig nem azt, hogy hálátlan vagy. Lehet, hogy most éppen nincs kapacitásod a körülnézésre.
+[magyarázat] A magas szám nem könnyű életet jelent, az alacsony pedig nem hálátlanságot: előfordul, hogy épp most nincs erőd körülnézni.
 
 [kérdés] Mi az a három apróság az elmúlt két napból, amit eddig nem vettél számba?
 
@@ -40,7 +40,7 @@ A sávokat itt a felület húzza meg, nem szakirodalmi norma.
 
 ## Honnan alakulhat ki {d}
 
-A kérdőív nem tudja megmondani, mi alakította a te hálád. Négy lehetséges ösvényt vázolok, ezek keveredhetnek.
+Három tétel nem mondja meg, mitől lett éppen ilyen a te hálád. Négy lehetséges útról írok, és ezek össze is kapcsolódhatnak.
 
 [magyarázat] Az egyik út a minta: aki gyerekként azt látta, hogy felnőttek köszönetet mondanak, megemlítik, mi sikerült, az könnyebben beépíti a gesztust. A másik a tapasztalt segítség: ha tudod, hogy valaki odafigyelt rád, és ez neked fontos volt, a hála természetesen előjön. A harmadik a figyelem edzése: aki gyakorolja, hogy észreveszi a jót, az idővel gyakrabban talál rá. A negyedik a nehézségből tanult megbecsülés: egy betegség, egy veszteség után sokan újra látják, mi az, ami van.
 
@@ -97,11 +97,11 @@ A fenntartó kör kétféle lehet. Az építő változatban a kimondott köszön
 
 **Hála és adósságérzet.** A hála könnyű, adósságérzetnél nyomaszt a viszonzás kötelezettsége.
 
-**Hála és depresszió.** Alacsony hálapontszám mögött lehet lehangoltság is, de a pontszám nem diagnózis.
+**Hála és depresszió.** Az alacsony szám mögött néha lehangoltság áll, de a szám ezt nem dönti el.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A pontszám három válasz összege, így 3 és 15 közt fut; a határokat a felület állapította meg.
+Három válasz összege adja a számot, ezért 3 és 15 között mozog; a sávhatárokat az app húzta meg.
 
 **3–6.** Az utóbbi időszakban kevésbé jelent meg nálad a hála mint gyakori élmény vagy szokás. Ez lehet az aktuális terhelés, fáradtság, vagy egyszerűen más erősségeid vannak előtérben.
 
@@ -113,7 +113,7 @@ A VIA logikája szerint érdekesebb az, hogy a hála a te 24 erősséged közöt
 
 ## Esetek
 
-Márk, Ágota és Tibor nem létező emberek; három lehetséges élethelyzet, amelyhez a tiéd nem kell hasonlítson.
+A három szereplő kitalált. Olyan helyzeteket mutatnak, amelyekhez a tiéd nem szükségszerűen hasonló.
 
 ### Márk, 33 éves, ápoló
 
@@ -127,7 +127,7 @@ Márk éjszakai műszakban dolgozik. A hálapontszáma alacsony, mert „nincs m
 
 Márk egy hétig egy mondatot jegyez fel esténként arról, ki segített neki aznap. A második héten már nem kell erőltetnie.
 
-Mit érdemes megfigyelni? Márknál a hála nem érzelem volt, hanem figyelem.
+Márknál a hála nem érzés volt, hanem odafordulás.
 
 [kérdés] Kinek tartozol ma egy kimondott köszönettel?
 
@@ -144,7 +144,7 @@ Mit érdemes megfigyelni? Márknál a hála nem érzelem volt, hanem figyelem.
 
 Ágota elmegy a háziorvosához, és kimondja, hogy fáj. Egyre inkább megengedi magának, hogy a hála és a panasz egymás mellett éljen.
 
-Mit érdemes megfigyelni? A magas pontszám nem zárja ki a segítségkérést.
+Észrevehető, hogy a maximális érték mellett is van helye a segítségkérésnek.
 
 [kérdés] Mit hallgatsz el a hála nevében?
 
@@ -160,7 +160,7 @@ Tibor azt mondja, hogy a hála neki „lelki giccs”. A pontszáma közepes, é
 
 Tibor kipróbál egy rövid mondatot a kollégáinak, és észreveszi, hogy a kollégák többet segítenek neki.
 
-Mit érdemes megfigyelni? A kínos érzés nem jelent hiányt, csak szokatlanságot.
+A zavar itt nem hiányt jelzett, hanem gyakorlatlanságot.
 
 [kérdés] Mikor volt kínos megköszönni valamit, és miért?
 
@@ -181,17 +181,17 @@ Négy kísérlet következik. Ha bármelyik nyomást, bűntudatot vagy lehangolt
 
 ### 1. Esti három
 
-*Cél:* a figyelem a jóra. *Idő:* egy hét, öt perc.
+*Mire jó:* a jóra irányuló figyelemre. *Mennyi:* egy héten át, esténként öt perc.
 
-Írj le három dolgot, ami ma jó volt, és mellé egy mondatot arról, miért.
+Jegyezz fel három mai jó dolgot, és mindegyik mellé egy mondatot arról, hogy miért esett jól.
 
 *Vigyázz:* ha mesterkéltnek tűnik, elég egy dolog.
 
 ### 2. Köszönő üzenet
 
-*Cél:* a hála kimondása. *Idő:* egyszeri, tíz perc.
+*Mire jó:* a hála kimondására. *Mennyi:* egyszer, kb. tíz perc.
 
-Írj egy rövid üzenetet valakinek, aki segített, és küldd el.
+Fogalmazz meg pár sort annak, aki segített neked, és add át.
 
 *Vigyázz:* ne várj válaszra.
 
@@ -205,15 +205,15 @@ Két oszlop: mi nehéz, mi jó. Mindkettőt írd le teljes súllyal.
 
 ### 4. Észrevétel séta
 
-*Cél:* a jelen figyelem. *Idő:* tíz perc, hetente.
+*Mire jó:* a jelenlétre. *Mennyi:* hetente egy tízperces séta.
 
-Séta közben nevezz meg magadban öt apróságot, amit jónak találsz.
+Menet közben nevezz meg magadban öt apróságot, ami tetszik.
 
 *Vigyázz:* ha a séta gondolatokkal telik, az is rendben van.
 
 ## Mikor érdemes segítséget kérni?
 
-Maga a hálaszám nem ok a szakemberhez fordulásra. Ha viszont hetek óta semmi nem esik jól, a jó dolgok elsiklanak melletted, vagy kilátástalannak látod az életed, keress meg egy háziorvost vagy pszichológust. Ha eszedbe jut, hogy ártasz magadnak, ne várj: a Lelki Elsősegély vonala, a 116-123 hívható, és közvetlen életveszélyben a 112 a megfelelő szám.
+Egy hálaszám önmagában nem indok a szakember felkeresésére. Más a helyzet, ha heteken át semmi sem esik jól, a jó mellett elmész, vagy az életed kilátástalannak tűnik: ilyenkor fordulj háziorvoshoz vagy pszichológushoz. Ha megfordul a fejedben, hogy bántod magad, ne várj, hívd a Lelki Elsősegély Telefonszolgálatot a 116-123-on, közvetlen veszélyben pedig a 112-t.
 
 ## Szakirodalom és korlátok {d}
 
@@ -221,4 +221,4 @@ Maga a hálaszám nem ok a szakemberhez fordulásra. Ha viszont hetek óta semmi
 
 [magyarázat] Az eredmények csoportszintűek és sokszor önbeszámolóra épülnek; a hatásméret mérsékelt, és a kutatások többségében az intervenciók módja eltér.
 
-Korlát: három tétel, saját összeállítás, normák nélkül; a hála nem diagnózis, és a szöveget szakember még nem nézte át. A hivatalos VIA-IS-sel való egyezés nem állítható.
+Korlát: a három tétel saját összeállítású, normák nélkül, a szöveget szakember még nem olvasta át, és a hivatalos VIA-IS-sel való egyezés nem állítható. A hálaszám nem diagnózis.

@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] Dani harmincöt évesen azt mondja magáról, hogy a szerelem neki játék. Kedveli a flörtöt, nem szeret „bekeríttetni”, és van olyan része az életének, amelyet a párja nem ismer. Nem hazudós, mondja, csak nem gondolja, hogy mindent meg kellene osztani.
 
-[modell] Lee szerelemstílus-elmélete a Ludust a szerelem játékszerű, elköteleződést kerülő változataként írja le: a lényeg az élvezet és a mozgástér megtartása, nem a mély összeolvadás. A skálánk négy állítása a titkolózásról, a mindent-megosztás hiányáról és a „szerelmi játék” élvezetéről kérdez. A pontszám azt jelzi, mennyire illik rád ez a hangsúly a jelenlegi kapcsolatodban; nem mondja meg, hogy tisztességes vagy-e, és nem jósolja meg a hűséget.
+[modell] Lee szerelemstílus-elmélete a Ludust a szerelem játékszerű, elköteleződést kerülő változataként írja le: a lényeg az élvezet és a mozgástér megtartása, nem a mély összeolvadás. A skálánk négy állítása a titkolózásról, a mindent-megosztás hiányáról és a „szerelmi játék” élvezetéről kérdez. A pontszám arra felel, mennyire jellemző rád ez a hangsúly a mostani kapcsolatodban. A tisztességedről nem árul el semmit, és a hűséget sem jelzi előre.
 
 A skálán elért szám egy hangsúlyt mutat, nem jellemet, és ugyanaz az ember másik partnerrel egészen másképp válaszolhat.
 
@@ -22,13 +22,13 @@ A skálán elért szám egy hangsúlyt mutat, nem jellemet, és ugyanaz az ember
 
 ## Mit mér a skála, és mit nem {d}
 
-A Ludus-skála a felületen négy tétel átlaga 1 és 5 között, fordított tétel nélkül. Az állítások szó szerint ezekről szólnak: amit a párom nem tud rólam, az nem fáj neki; titkolnom kellett más kapcsolataimat; a párom kiborulna néhány dolgon, amit másokkal tettem; élvezem a „szerelmi játékot” a párommal és másokkal is.
+A Ludus-pontszám az oldalon négy tétel átlaga, az 1-től 5-ig terjedő skálán, fordított tétel nélkül. Az állítások szó szerint ezekről szólnak: amit a párom nem tud rólam, az nem fáj neki; titkolnom kellett más kapcsolataimat; a párom kiborulna néhány dolgon, amit másokkal tettem; élvezem a „szerelmi játékot” a párommal és másokkal is.
 
-[kutatás] A skála a Love Attitudes Scale rövid formájából való; egy tajvani közlemény leírása szerint Hendrick, Hendrick és Dicke 24 tételes (altípusonként négy tétel) és 18 tételes változatot mutatott be, a tajvani 460 fős mintán pedig hasonló szerkezet jött ki (Huang, 1999).
+[kutatás] A tételek a Love Attitudes Scale rövidített változatából származnak; egy tajvani közlemény leírása szerint Hendrick, Hendrick és Dicke 24 tételes (altípusonként négy tétel) és 18 tételes változatot mutatott be, a tajvani 460 fős mintán pedig hasonló szerkezet jött ki (Huang, 1999).
 
 [magyarázat] Ismert keretről van szó, de a magyar nyelvű validációt nem sikerült megtalálnom, a felületen futó szöveg pedig saját fordítás referenciaértékek nélkül.
 
-Négy tétel mellett a kis különbségek nem jelentenek semmit. Fontos az is, hogy a tételek egy része viselkedést (titkolás), más része hozzáállást (játék élvezete) érint, ezért két azonos pontszám mögött egészen más lehet. A skála nem derít fel hűtlenséget, nem ítél erkölcsileg, és nem helyettesít párbeszédet. A sávhatárok nálunk házi megállapodások.
+Négy tétel mellett a kis különbségek nem jelentenek semmit. Fontos az is, hogy a tételek egy része viselkedést (titkolás), más része hozzáállást (játék élvezete) érint, ezért két ugyanakkora szám egészen eltérő helyzetet takarhat. Hűtlenséget nem tár fel, erkölcsi ítéletet nem mond, és beszélgetést sem pótol. A sávhatárokat házon belül egyeztettük.
 
 ## Hogyan működik {d}
 
@@ -38,15 +38,15 @@ Egy lehetséges kör: a közelség fenyegetőnek vagy szűknek tűnik, ezért t�
 
 [kutatás] Hammock és Richardson vizsgálatában a Ludus a kapcsolatok minden szakaszához kötődött: a ludikus hozzáállás együtt járt azzal, hogy kevésbé foglalkoztatta a partner hűsége, rövidebb, kevésbé elkötelezett kapcsolatokkal, és pozitív érzésekkel a kapcsolat megszűnésekor (Hammock és Richardson, 2011).
 
-[magyarázat] Ez nem azt jelenti, hogy a ludikus ember nem szeret: a szerzők azt írják le, hogyan kapcsolódik a stílus a kapcsolati tapasztalatokhoz. Ok-okozatról a keresztmetszeti adat nem dönt.
+[magyarázat] Ebből nem az következik, hogy a ludikus ember nem szeret: a szerzők azt írják le, hogyan függ össze a stílus a kapcsolati tapasztalatokhoz. Ok-okozatról a keresztmetszeti adat nem dönt.
 
 [kutatás] Brit hallgatók körében azok, akik épp szerelmesnek mondták magukat, kevésbé voltak ludikusak (Erwin, 1999).
 
 ## Honnan alakulhat ki {d}
 
-Több útvonal lehetséges, és lehet, hogy egyik sem igaz rád. [modell] Az egyik a tanult óvatosság: aki korábban megégette magát, vagy olyan családban nőtt fel, ahol a kötődés fájdalommal járt, védekezésként tarthatja távol a másikat. A másik a mintaadás: ha a környezetben a kapcsolatokat könnyen cserélték, ez normának tűnhet. A harmadik a kulturális és értékrendi háttér.
+Többféle magyarázat jöhet szóba, és az is lehet, hogy egyik sem illik rád. [modell] Az egyik a tanult óvatosság: ha korábban megégetted magad, vagy a családodban a ragaszkodás fájdalommal járt, a távolságtartás védelem lehet. A másik a látott minta: ahol a kapcsolatokat könnyen cserélték, ott ez természetesnek tűnhet. A harmadik a kulturális és értékrendi háttér.
 
-[kutatás] Lacey és munkatársai szerint a szexuális-erkölcsi attitűdök szerint képzett csoportok elsősorban a Ludus és a Pragma pontszámában különböztek (Lacey és mtsai, 2004).
+[kutatás] Lacey és munkatársai szerint a szexuális-erkölcsi attitűdök szerint képzett csoportok elsősorban a Ludus- és a Pragma-pontszámban tértek el (Lacey és mtsai, 2004).
 
 [kutatás] Egy guatemalai falusi mintán (81 fő) a férfiak szignifikánsan magasabb Ludus-pontszámot értek el, mint a nők (Parra és mtsai, 1998). Egy olasz minta (1101 fő) szerint a férfiak ludikusabbak és agapikusabbak voltak (Benfante és mtsai, 2024).
 
@@ -56,7 +56,7 @@ Több útvonal lehetséges, és lehet, hogy egyik sem igaz rád. [modell] Az egy
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A Ludus mögött gyakran az autonómia és a sérülés elkerülése áll. A feszültség ott jelenik meg, ahol egyszerre vágysz közelségre és védeni akarod magad. Előfordul, hogy a játékos viselkedés mellett egy halk vágy is él a megbízható kapcsolatra. Máskor a stílus tiszta, ismert preferencia, és a konfliktus kizárólag a partner elvárásaival van.
+A Ludus hátterében sokszor az önállóság megtartása és a sebezhetőség kerülése áll. Ott súrlódik, ahol közelségre vágysz, de közben védeni is akarod magad. Előfordul, hogy a játékos viselkedés mellett egy halk vágy is él a megbízható kapcsolatra. Máskor a stílus tiszta, ismert preferencia, és a konfliktus kizárólag a partner elvárásaival van.
 
 ## Tipikus automatikus gondolatok
 
@@ -90,7 +90,7 @@ A Ludus mögött gyakran az autonómia és a sérülés elkerülése áll. A fes
 
 ## Megkülönböztetés
 
-**Ludus és elkerülő kötődés.** Az elkerülő kötődés (ecr.avd, kotodes.avo) a közelség kényelmetlenségét méri; a Ludus a kapcsolat játékszerű felfogását. Gyakran találkoznak, de nem azonosak.
+**Ludus és elkerülő kötődés.** Az elkerülő kötődés (ecr.avd, kotodes.avo) azt méri, mennyire esik rosszul a közelség; a Ludus a kapcsolat játékszerű felfogását. Gyakran találkoznak, de nem azonosak.
 
 **Ludus és Pragma.** Mindkettő józan, de a Ludus az élvezetet, a Pragma a gyakorlati megfelelést keresi.
 
@@ -100,13 +100,13 @@ A Ludus mögött gyakran az autonómia és a sérülés elkerülése áll. A fes
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A sávokat az oldal húzta meg, kutatási vagy klinikai küszöb nincs mögöttük. A szám négy válasz átlaga.
+A sávhatárok az oldal saját döntései; kutatási vagy klinikai küszöbre nem támaszkodnak. Amit látsz, négy válasz átlaga.
 
-**Nagyon alacsony és alacsony (3 alatt).** A játékosság, a titkos terület és a szabad mozgás most alig jellemzi a kapcsolatodat. Ennek oka lehet az átláthatóság iránti igény, de a titkoktól való félelem is.
+**Nagyon alacsony vagy alacsony (3 alatt).** A játékosság, a titkos terület és a szabad mozgás most alig jellemzi a kapcsolatodat. Ennek oka lehet az átláthatóság iránti igény, de a titkoktól való félelem is.
 
 **Közepes (3–4).** Néhány tétel igaz rád, néhány nem. Sokaknak van valami, amit magukban tartanak, és ez nem baj.
 
-**Magas és nagyon magas (4 fölött).** A kapcsolat kevéssé köt le, vagy sok olyan terület van, amelyet nem osztasz meg. Ez nem erkölcsi ítélet. Érdemes végiggondolni, mit gondol erről a társad, és mennyire közös ez az elképzelés.
+**Magas vagy nagyon magas (4 fölött).** Lehet, hogy a kapcsolat kevéssé köt le, vagy sok olyan terület van, amelyet nem osztasz meg. Ez nem erkölcsi ítélet. Érdemes végiggondolni, mit gondol erről a társad, és mennyire közös ez az elképzelés.
 
 Egyik sáv sem „rossz”, és egyik sem „jó”.
 
@@ -118,7 +118,7 @@ Dani, Zsuzsa és Gábor képzeletbeli figurák, három lehetséges helyzet szeml
 
 Dani szeret utazni, a barátnője viszont több közös időt szeretne. Dani azt mondja, hogy kényelmetlen számára, ha számon kérik.
 
-[példa] Danit a szabadságigénye vezeti, és nem tudja, hogyan mondja ki a tervét anélkül, hogy a másik elutasításnak érezze.
+[példa] Danit a szabadságigénye vezeti, és nem tudja, hogyan mondja ki a tervét úgy, hogy a másik ne vegye elutasításnak.
 
 > „Mennyi időt szeretnél velem tölteni?”
 > „Nem tudom, nem szeretem a kötelezőt.”
@@ -156,11 +156,11 @@ Gábor három dolgot felír, amiről korábban hallgatott, és az egyiket elmes�
 
 [kérdés] Melyik titok tart közelebb, és melyik vág el?
 
-**Mit mutat a három történet együtt?** Danival a mozgástér közös megállapodása, Zsuzsával a védekező játék mögötti vágy, Gáborral a titkok bizalomra gyakorolt hatása került elő. A Ludus nem jelent rosszindulatot, de van ára.
+**Mi köti össze Danit, Zsuzsát és Gábort?** Daninál a mozgástér közös kialkudása, Zsuzsánál a védekező játék mögött megbújó vágy, Gábornál a titkok és a bizalom viszonya jött elő. A Ludus nem rosszindulat, de ára van.
 
 ## Kommunikációs példák
 
-Ötletek, amelyeket a saját stílusodhoz alakíthatsz.
+Mondatkezdemények; igazítsd őket a saját hangodhoz.
 
 - Párodnak, ehelyett: „Ne faggass!” Próbáld így: „Erről most nem szeretnék beszélni, de ez nem ellened szól.”
 - Magadnak, ehelyett: „Ez csak játék.” Próbáld így: „Kinek lehet ez nem játék?”
@@ -169,19 +169,19 @@ Gábor három dolgot felír, amiről korábban hallgatott, és az egyiket elmes�
 
 ## Gyakorlatok
 
-Négy gyakorlat következik. Ha bármelyik felkavar, tartsd meg a tempót lassúnak, és beszélj róla valakivel.
+Négy gyakorlatot találsz alább. Ha bármelyik felkavar, lassíts, és mondd el valakinek, mit éltél át.
 
 ### 1. Mi a titok funkciója?
 
-*Cél:* megérteni, mit véd a titkolás. *Idő:* egy hét, két perc/nap.
+*Cél:* megérteni, mit véd a titkolás. *Időkeret:* egy hét, naponta két perc.
 
 Ha észreveszed, hogy valamit nem mondasz el, írd fel: mit véd? (A másik reakciójától való félelmet, a függetlenséget, a kényelmet?)
 
-*Vigyázz:* nem kell mindent elmondanod; az a cél, hogy tudd, miért.
+*Vigyázz:* nem kell mindent kimondanod, elég, ha magad előtt világos, miért hallgatsz.
 
 ### 2. Nyíltsági skála
 
-*Cél:* a közös elvárások összevetése. *Idő:* egy beszélgetés.
+*Cél:* a közös elvárások összevetése. *Időkeret:* egyetlen beszélgetés.
 
 Mindketten húzzatok egy vonalat 0 (semmit nem osztunk meg) és 10 (mindent) között: hol szeretnétek lenni? Hasonlítsátok össze.
 
@@ -189,7 +189,7 @@ Mindketten húzzatok egy vonalat 0 (semmit nem osztunk meg) és 10 (mindent) kö
 
 ### 3. A „meddig játék?” kérdés
 
-*Cél:* a mások érzéseire való figyelem. *Idő:* két hét.
+*Cél:* a másik érzéseire figyelni. *Időkeret:* két hét.
 
 Mielőtt flörtölsz vagy titkolsz, kérdezd meg magadtól: tudja a másik, hogy játék ez?
 
@@ -197,7 +197,7 @@ Mielőtt flörtölsz vagy titkolsz, kérdezd meg magadtól: tudja a másik, hogy
 
 ### 4. Egy apró nyitás
 
-*Cél:* a közelség apró kísérlete. *Idő:* három hét, hetente egy alkalom.
+*Cél:* kipróbálni egy kis nyitást. *Időkeret:* három hét, hetente egyszer.
 
 Mondj el a párodnak egy olyan apróságot, amit eddig megtartottál (például egy régi kudarcot).
 
@@ -205,10 +205,10 @@ Mondj el a párodnak egy olyan apróságot, amit eddig megtartottál (például 
 
 ## Mikor érdemes segítséget kérni?
 
-A játékosság önmagában nem betegség. Érdemes szakemberhez fordulni, ha a titkok miatt rendre összeomlanak a kapcsolataid, ha kockázatos helyzetekbe keveredsz, ha a közelségtől való félelem miatt magányos vagy, vagy ha a titkolózás bűntudatot és szorongást okoz. Pszichológus, pár- vagy családterapeuta segíthet. Ha önsértés gondolata merül fel, a 116-123-on (Lelki Elsősegély) ingyen beszélhetsz valakivel; azonnali veszély esetén hívd a 112-t.
+A játékosság nem betegség. Szakember segítségét akkor érdemes kérni, ha a titkok miatt újra és újra szétesnek a kapcsolataid, ha kockázatos helyzetekbe keveredsz, ha a közelségtől való félelem miatt magányos vagy, vagy ha a titkolózás bűntudatot és szorongást okoz. Pszichológus, pár- vagy családterapeuta tud ebben támaszt adni. Ha önsértés gondolata bukkan fel, a Lelki Elsősegély Telefonszolgálat 116-123-as száma ingyenes és hívható; ha azonnali a veszély, tárcsázd a 112-t.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Rövid formák (Huang, 1999); a kapcsolati szakaszok (Hammock és Richardson, 2011); szerelmesek és nem szerelmesek (Erwin, 1999); a szexuális-erkölcsi attitűdök (Lacey és mtsai, 2004); nemi különbségek (Parra és mtsai, 1998; Benfante és mtsai, 2024); a kötődés és az önsorsrontó vonások (Williams és Schill, 1994); a félénkséggel és az érzelmi önfeltárással való kapcsolat (Erwin és Pressler, 2011: 143 hallgatónál a szignifikáns összefüggések r = 0,18–0,30 között voltak).
+[kutatás] A rövid formák leírása (Huang, 1999); kapcsolati szakaszok és a Ludus (Hammock és Richardson, 2011); szerelmes és nem szerelmes válaszolók (Erwin, 1999); a szexuális-erkölcsi attitűdök (Lacey és mtsai, 2004); nemi különbségek (Parra és mtsai, 1998; Benfante és mtsai, 2024); a kötődés és az önsorsrontó vonások (Williams és Schill, 1994); a félénkséggel és az érzelmi önfeltárással való kapcsolat (Erwin és Pressler, 2011: 143 hallgatónál a szignifikáns összefüggések r = 0,18–0,30 között voltak).
 
-Az idézett eredmények egyetemi és online mintákból származnak, és csoportok közötti eltéréseket írnak le, egyénre nem vonatkoztathatók. A magyar validációt nem találtam, a fordítás saját, a sávok házi beosztások, szakember nem nézte át. A Ludus nem karakterhiba és nem erény: egy hangsúly, amely partnertől és élethelyzettől függően változik. Ha a téma hosszan nyomaszt, vagy önbántó gondolatok jelennek meg, fordulj orvoshoz vagy pszichológushoz; a 116-123 Lelki Elsősegély vonal és közvetlen veszélynél a 112 mindig elérhető.
+A felsorolt eredmények egyetemi és online mintákból jönnek, csoportok közti különbségekről szólnak, és egyetlen emberre nem vonhatók le. Magyar validációt nem találtam, a fordítás a miénk, a sávok házi beosztások, szakember nem olvasta át. A Ludus nincs a jellemhibák vagy az erények között: hangsúly, amely partnerenként és élethelyzetenként más lehet. Ha a téma hosszabb ideje terhel, vagy önbántó gondolatok kerülnek elő, keress orvost vagy pszichológust; a 116-123-as Lelki Elsősegély-vonal és veszély esetén a 112 bármikor hívható.

@@ -30,7 +30,7 @@ Fontos megjegyezni, hogy a „félelemvezérelt" ágon mindössze két tétel á
 
 A skála nem mér érzelmi tompaságot, autizmust, személyiségzavart vagy depressziót, és nem mutatja meg, hogy mennyire szeretsz másokat. Nem azt méri, mit érzel, hanem hogy a közelséget milyen kényelemmel és milyen stratégiával kezeled. A kérdőív saját fejlesztésű és rövid, nincs hazai normamintán validálva; a 40-es határ nem klinikai érték.
 
-Fraley, Waller és Brennan (2000) négy felnőtt kötődési önbeszámolót elemzett tételválasz-elmélettel, 1085 ember adatán, és megállapították, hogy az átlagolt vagy összegzett pontszámok hibás következtetésekhez vezethetnek. Ez különösen megfontolandó egy tíz tételes változatnál: a pontszám egy irány jelzője, nem pontos mérőszám.
+Fraley, Waller és Brennan (2000) négy kötődési önbeszámolót vizsgált tételválasz-elmélettel, 1085 ember adatain, és arra jutottak, hogy az átlagolt vagy összegzett pontszámok téves következtetésekhez vezethetnek. Egy tíz tételes változatnál ez külön szempont: a pontszám az irányt jelzi, pontos mérőszámnak nem tekinthető.
 
 Az elkerülésnél van egy további nehézség: aki erősen magára támaszkodik, hajlamos lehet a saját működését egyszerű „függetlenségnek" látni, és a kérdőív „elvből is fontosnak tartom" mondatára másképp felelni, mint ahogy a viselkedése alapján felelne egy közeli ember. Ha megteheted, hasonlítsd össze, hogyan látja ezt valaki, aki ismer.
 
@@ -177,13 +177,13 @@ Szemléltetés: két-hat tételes részből nem lehet megbízható alpontszámot
 
 **Hogyan nézd?** Ha a mondataid főleg a „nem akarom" és „nem kell" felé hajlanak, valószínűleg távolságtartásról van szó. Ha inkább „szeretném, de...", akkor a félelem is jelen van.
 
-[kutatás] Berant és munkatársai (2005) 72 nem klinikai izraeli felnőttnél az önbeszámolt elkerülést a Rorschach-próba olyan jeleivel találták összefüggésben, amelyeket a szerzők a szükségletek el nem ismerésére és nagyzoló énképre vonatkoztattak.
+[kutatás] Berant és munkatársai (2005) 72 nem klinikai izraeli felnőttnél azt találták, hogy az önbeszámolt elkerülés olyan Rorschach-jelekkel járt együtt, amelyeket a szerzők a szükségletek el nem ismerésével és nagyzoló énképpel hoztak kapcsolatba.
 
 [magyarázat] Vitatott módszerről és kis mintáról van szó, ezért ez legfeljebb hipotézis: lehet, hogy a „nincs szükségem rá" állítás néha védő jellegű. Nem jelenti, hogy általában így van.
 
 ## A deaktiváció a térképen
 
-A térkép aktivációs szakasza három tételt kapcsol a deaktivációhoz: a másik belső kritizálását, a munkába vagy edzésbe menekülést, és a visszahúzódás ésszerű magyarázatát. Három tételből álló szám, ezért az eredmény óvatosan értelmezendő, viszont jó kiindulási pont egy beszélgetéshez.
+Az aktivációs szakaszból három tétel kötődik a deaktivációhoz: a másik fejben történő kritizálása, a munkába vagy az edzésbe menekülés, és a visszahúzódás ésszerűnek tűnő magyarázata. Három tételből áll az eredmény, így óvatosan olvasandó, de beszélgetés kiindulópontjának jó.
 
 **Belső kritika.** „Túl sok", „követelőző", „nem stabil". Ha ez gyakori, érdemes megfigyelni, a másik viselkedése valóban ilyen-e, vagy a te feszültséged színezi.
 
@@ -191,7 +191,7 @@ A térkép aktivációs szakasza három tételt kapcsol a deaktivációhoz: a m�
 
 **Racionális magyarázat.** „Csak sok a dolgom." Néha igaz, néha eltakarja a valódi okot. A hasznos kérdés: „Ha nem lenne ennyi dolgom, mit éreznék most?"
 
-A deaktiváció nem ellenség. Egyes helyzetekben védi a teljesítményt és a nyugalmat. A kérdés az, hogy van-e mellette lehetőség a közelségre.
+A deaktiváció nem ellenfél: egyes helyzetekben a teljesítményt és a nyugalmat óvja. Az a kérdés, hogy marad-e mellette hely a közelségnek.
 
 ## Test, mentalizáció és szerzett biztonság
 
@@ -205,7 +205,7 @@ A deaktiváció nem ellenség. Egyes helyzetekben védi a teljesítményt és a 
 
 [magyarázat] Az eredmény óvatos: a mentalizáció fejlesztése ígéretes irány, de nem bizonyított garancia arra, hogy az elkerülő mintázat enyhül.
 
-**Javítás.** A térkép a javítást (repair) is külön méri: konfliktus után vissza tudsz-e találni a másikhoz, és nem maradnak-e napokig emésztő érzések. Eubanks, Muran és Safran (2018) metaanalízise szerint a terápiás kapcsolati repedések megoldása mérsékelt összefüggésben állt a jobb kimenettel (r = 0,29, 11 vizsgálat, 1314 beteg). Terápiás kapcsolatról szól, nem párkapcsolatról, de a mögötte álló elv hasznos: a biztonságot nem a konfliktus hiánya, hanem a helyreállítás adja.
+**Javítás.** A térkép külön tételben kérdezi a javítást (repair) is: konfliktus után vissza tudsz-e találni a másikhoz, vagy napokig emészt az érzés. Eubanks, Muran és Safran (2018) metaanalízisében a terápiás kapcsolati repedések megoldása mérsékelten függött össze a jobb kimenettel (r = 0,29, 11 vizsgálat, 1314 beteg). Terápiás kapcsolatról van szó, párkapcsolatról nem, a mögöttes elv mégis használható: a biztonságot nem a vita hiánya adja, hanem a helyreállítás.
 
 **Szerzett biztonság.** A térkép ezt a szakasz tételeivel közelíti: tudsz-e reflektálni a múltra, kimondani a szükségleteidet menekülés és támadás nélkül, közel maradni egy konfliktusban, van-e legalább egy emberrel visszatalálási tapasztalatod. Ez önbeszámoló, nem kötődési interjú, ezért nem állítja, hogy valaki „szerzett biztonságú".
 
@@ -219,7 +219,7 @@ A deaktiváció nem ellenség. Egyes helyzetekben védi a teljesítményt és a 
 
 ## Esetek
 
-Bence, Réka és Lajos nem létező emberek. Három lehetséges megjelenését mutatják az elkerülő tengelynek, a te utad más lehet.
+Bence, Réka és Lajos kitalált szereplők. Az elkerülő tengely három lehetséges arcát mutatják; a te utad eltérhet.
 
 ### Bence, 34 éves, szoftverfejlesztő
 
@@ -294,7 +294,7 @@ Mondatok, amelyek segíthetnek. Nem előírások.
 
 ## Gyakorlatok
 
-Négy próba következik. Ha tartós üresség, lehangoltság, kilátástalanság vagy önsértő gondolat jelenik meg, fordulj valakihez, akiben bízol, vagy szakemberhez.
+A négy kísérlet előtt egy figyelmeztetés: ha tartós üresség, lehangoltság, kilátástalanság vagy önsértő gondolat lép fel, kérj segítséget egy bizalmas embertől vagy szakembertől.
 
 ### 1. A megérkező mondat
 
@@ -318,22 +318,22 @@ Ha elfog a késztetés, hogy kimenj vagy témát válts, mondd: „Kell egy kis 
 
 Hetente egyszer kérj valamit kis tétben: hogy valaki hozzon valamit, vagy meghallgasson tíz percet. Figyeld meg a testedben, mi történik, és a másik reakcióját.
 
-*Vigyázz:* ha a kérésedet valaki bántón visszautasítja vagy kihasználja, az információ a kapcsolatról, nem rólad.
+*Vigyázz:* ha a kérésedet valaki bántóan elutasítja vagy kihasználja, az a kapcsolatról árul el valamit, nem rólad.
 
 ### 4. Test a szavak előtt
 
 *Cél:* a belső jelzések korai észlelése. *Idő:* két hét.
 
-Naponta kétszer állj meg, és írd le: mit érzel a testedben (mellkas, gyomor, váll, légzés), és milyen szóval nevezhetnéd meg. Ne magyarázd, csak figyeld.
+Naponta kétszer állj meg egy percre, és jegyezd fel, mit érzel a testedben (mellkas, gyomor, váll, légzés), és milyen szóval illetnéd. Magyarázat nélkül, csak megfigyelve.
 
 *Vigyázz:* ha a testi jelzés túl erős, vagy rossz emlékeket hoz elő, hagyd abba, és keress támogatást.
 
 ## Mikor érdemes segítséget kérni?
 
-Az elkerülő minta a normál működés része, és nem betegség. Érdemes segítséget kérni, ha a magány tartósan fáj, ha a kapcsolataid a távolságtartás miatt sérülnek vagy szétesnek, ha az érzelmek helyett üresség, érzéketlenség vagy testi panaszok dominálnak, ha a segítségkérés lehetetlennek tűnik akkor is, amikor nagy szükséged volna rá, vagy ha lehangoltság, kilátástalanság, esetleg önsértő gondolatok jelennek meg. Az első lépés lehet a háziorvos, pszichológus vagy terapeuta. A Lelki Elsősegély Telefonszolgálat a 116-123-as számon hívható, közvetlen veszély esetén a 112.
+Az elkerülő minta a hétköznapi működés része, nem betegség. Segítséget akkor érdemes kérned, ha a magány tartósan fáj; ha a távolságtartás miatt megsérülnek vagy felbomlanak a kapcsolataid; ha az érzelmek helyett üresség, érzéketlenség vagy testi panaszok kerülnek előtérbe; ha a segítségkérés lehetetlennek tűnik akkor is, amikor égetően szükséged volna rá; vagy ha lehangoltság, kilátástalanság, önsértő gondolatok jelentkeznek. Kezdőlépés lehet a háziorvos, a pszichológus vagy a terapeuta. A 116-123-as számon a Lelki Elsősegély Telefonszolgálat hívható, közvetlen veszélyben a 112.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Tíz forrás áll a fejezet mögött: a deaktiváló stratégiák (Dozier és Kobak 1992), az önbeszámoló és a Rorschach kapcsolata (Berant és mtsai 2005), az idegi hátterek (Ran és Zhang 2018), az alexitímia (Koelen és mtsai 2015), a szerzett biztonság és a dimenzionális szerkezet (Roisman és mtsai 2002, 2007), a mérési korlátok (Fraley és mtsai 2000), a mentalizáció (Luyten és Fonagy 2015; Luyten és mtsai 2024) és a kapcsolati javítás (Eubanks és mtsai 2018). Mind csoportszintű vagy elméleti, és nem dönti el az okok irányát.
+[kutatás] A fejezet tíz forrásra támaszkodik. Deaktiváló stratégiák: Dozier és Kobak (1992). Az önbeszámoló és a Rorschach: Berant és mtsai (2005). Idegi háttér: Ran és Zhang (2018). Alexitímia: Koelen és mtsai (2015). Szerzett biztonság és dimenzionális szerkezet: Roisman és mtsai (2002, 2007). Mérési korlátok: Fraley és mtsai (2000). Mentalizáció: Luyten és Fonagy (2015), Luyten és mtsai (2024). Kapcsolati javítás: Eubanks és mtsai (2018). Csoportszintű vagy elméleti munkák, az okok irányát nem döntik el.
 
-A kérdőív rövid, saját fejlesztésű, a magyar fordítás nem validált, a határok megállapodások, nem normák. A félelemvezérelt alpontszám két tételre, a deaktiváció három tételre épül, ezért inkább beszélgetésindító, mint mérés. Szakember nem lektorálta a szöveget, diagnózist nem ad. Az elkerülés nem hideg szív és nem hiba: egy működési mód, amelynek ára és haszna is van.
+Rövid, saját fejlesztésű kérdőívről van szó; a magyar fordítás nem validált, a határok megegyezések, nem normák. A félelemvezérelt alpontszám két, a deaktiváció három tételre épül, így inkább beszélgetést indít, mint mér. A szöveget szakember nem lektorálta, diagnózist nem ad. Az elkerülés sem hideg szívet, sem hibát nem jelent: működési mód, ára és haszna is van.

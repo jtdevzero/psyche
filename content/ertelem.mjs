@@ -15,7 +15,7 @@ const band=t=>t>=6?{l:'Gyakori magányosság',c:'#e11d48'}:t>=4?{l:'Alkalmi mag�
 makeTest({
   id:'ucla',key:'ucla3-responses-v1',name:'Magányosság (UCLA-3)',c1:'#7c3aed',c2:'#2563eb',
   tab:'Kapcsolódás',tabSub:'UCLA-3 · 3 item',scale:UCLA_SCALE,
-  header:{status:'valid',statusText:'Validált skála · Hughes és mtsai (2004)',
+  header:{status:'valid',statusText:'Az eredeti skála validált · Hughes és mtsai (2004) · a helyi fordítás nem validált',
     eyebrow:'Three-Item Loneliness Scale · a UCLA Loneliness Scale rövid változata',
     title:'Mennyire érzed magad <em style="color:#a78bfa">kapcsolódva</em>',
     lead:'A magányosság nem azonos az egyedülléttel: azt jelenti, hogy a kapcsolataid nem adják meg azt a közelséget, amire szükséged van. Lehet valaki sok ember között magányos, és egyedül is kapcsolódott. Ez a három kérdés a nagy nemzetközi kutatások (pl. idősödés- és egészségvizsgálatok) standard magányosság-mérője.',
@@ -41,7 +41,7 @@ const QUAD={
 makeTest({
   id:'mlq',key:'mlq-responses-v1',name:'Az élet értelme (MLQ)',c1:'#d4a017',c2:'#7c3aed',
   tab:'Értelem',tabSub:'MLQ · 10 item',scale:MLQ_SCALE,
-  header:{status:'valid',statusText:'Validált skála · Steger és mtsai (2006)',
+  header:{status:'valid',statusText:'Az eredeti skála validált · Steger és mtsai (2006) · a helyi fordítás nem validált',
     eyebrow:'Meaning in Life Questionnaire · Michael F. Steger',
     title:'Mennyire érzed <em style="color:#d4a017">értelmesnek</em> az életed',
     lead:'Az MLQ két dolgot külön mér: mennyire <strong>érzed jelen</strong> az értelmet az életedben, és mennyire <strong>keresed</strong> azt. A kettő független: lehet valaki egyszerre megtalálta és tovább kereső, és lehet, hogy egyik sem jellemző rá.',
@@ -68,7 +68,7 @@ const band=m=>m>=4.5?{l:'Erős jelenlét',c:'#34d399'}:m>3?{l:'Közepes jelenlé
 makeTest({
   id:'maas',key:'maas-responses-v1',name:'Tudatos jelenlét (MAAS)',c1:'#10b981',c2:'#2563eb',
   tab:'Jelenlét',tabSub:'MAAS · 15 item',scale:MAAS_SCALE,
-  header:{status:'valid',statusText:'Validált skála · Brown & Ryan (2003)',
+  header:{status:'valid',statusText:'Az eredeti skála validált · Brown & Ryan (2003) · a helyi fordítás nem validált',
     eyebrow:'Mindful Attention Awareness Scale · Kirk Warren Brown & Richard M. Ryan',
     title:'Mennyire vagy <em style="color:#10b981">jelen</em>',
     lead:'A MAAS a tudatos jelenlétet a hétköznapi figyelemként méri: mennyire veszed észre, mit csinálsz, mit érzel, kivel beszélsz, vagy mennyire mész „robotpilótán”. Nem meditációs tudást mér, hanem a mindennapi figyelmet.',

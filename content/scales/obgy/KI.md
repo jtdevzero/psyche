@@ -32,7 +32,7 @@ A kiállás egy rövid belső döntési sorban dől el. Először észreveszed, 
 
 [modell] Az önhatékonyság elmélete (Bandura, 1977) szerint a „meg tudom csinálni” érzése nagyrészt a saját, sikeres próbálkozásokból épül. Ebből az következik, hogy a kiállás gyakorlással erősödhet, és a kis lépések is számítanak. Ez elméleti gondolat, nem a kérdőíven mért eredmény.
 
-[kutatás] Ben Cherifa és mtsai (2022) tunéziai elsőéves orvostanhallgatókat (125 fő) vizsgáltak a Rathus-skálával, és azt találták, hogy a hallgatók asszertivitásának szóródásában az önértékelés, a világos üzenetküldés, a szorongás-depresszió és a nem együtt kb. egyharmadnyi szerepet játszott.
+[kutatás] Tunéziai elsőéves orvostanhallgatókat (125 fő) vizsgált a Rathus-skálával Ben Cherifa és munkatársai (2022). Szerintük az asszertivitás szóródásának nagyjából egyharmadát az önértékelés, a világos üzenetküldés, a szorongás-depresszió és a nem együtt magyarázta.
 
 [magyarázat] A felmérés egyszeri keresztmetszet, az okokat nem bontja ki, és hallgatói mintáról szól. Annyit sugall, hogy a kiállás körül ott az önértékelés, a közlés módja és a hangulat is.
 
@@ -46,13 +46,13 @@ Többféle útvonal lehetséges, és a kérdőív nem tudja eldönteni, nálad m
 
 [magyarázat] Hatnak a kulturális szabályok is (ki mondhat ellent kinek), a hierarchia, az anyagi függés, és az, hogy a környezet mit tekint „rendes viselkedésnek”. A fáradtság, a lehangoltság és az aktuális szorongás szintén megváltoztatja, mit mersz.
 
-[kutatás] Emran és mtsai (2020) áttekintése szerint a „silencing the self” elmélet a nők mentális egészségét kapcsolati nézőpontból közelíti meg: a közeli kapcsolatok elsőbbsége miatti hallgatás jelenik meg benne.
+[kutatás] Az Emran és munkatársai (2020) által áttekintett „silencing the self” elmélet a nők mentális egészségét a kapcsolatok felől nézi: középpontjában az áll, hogy a közeli kapcsolatok elsőbbsége miatt valaki elhallgat.
 
 [magyarázat] Ez az elmélet női mintákra épül, ezért ne vedd magadra automatikusan; azt viszont jól mutatja, hogy a kiállás nem pusztán bátorság, hanem kapcsolati ár kérdése is.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A kiállás mögött a tisztelet, az autonómia és az igazságosság szükséglete áll, a visszatartás mögött az elfogadás és a biztonság. Belső vita: „ha kimondom, elveszíthetem a békét” és „ha nem mondom ki, elveszítem önmagam”.
+Ha kiállsz magadért, mögötte a tisztelet, az önrendelkezés és az igazságosság igénye van; ha visszatartod magad, az elfogadásé és a biztonságé. A belső vita így hangzik: „ha kimondom, elveszíthetem a békét” és „ha nem mondom ki, elveszítem önmagam”.
 
 ## Tipikus automatikus gondolatok
 
@@ -137,7 +137,7 @@ Négy rövid kísérlet. Ha bármelyik túl nagy félelmet vagy önvádat vált 
 
 ### 1. Egy mondat naponta
 
-*Cél:* a kimondás megszokása. *Idő:* két hét, naponta egy mondat. Mondj ki egy véleményt vagy kérést, amit eddig lenyeltél, és jegyezd fel, mi történt.
+*Mire jó:* hogy a kimondás hétköznapivá váljon. *Mennyi:* két hétig naponta egy mondat. Mondj ki egy véleményt vagy kérést, amit eddig magadban tartottál, és írd le, mi lett belőle.
 
 ### 2. Előpróba
 
@@ -153,7 +153,7 @@ Négy rövid kísérlet. Ha bármelyik túl nagy félelmet vagy önvádat vált 
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a kiállás hiánya miatt kihasználnak vagy megfélemlítenek, ha a kimondástól való félelem hosszan tartó szorongásba, kimerültségbe vagy lehangoltságba csap át, vagy önbántó gondolat jelenik meg, beszélj szakemberrel. Egy első beszélgetéshez a háziorvos vagy a pszichológus is jó cím. Ha éppen most van szükséged valakire, tárcsázhatod a Lelki Elsősegély-vonalat (116-123), életveszélyben pedig a 112-t.
+Ha azért használnak ki vagy félemlítenek meg, mert nem állsz ki magadért, ha a kimondástól való félelem tartós szorongásba, kimerültségbe vagy lehangoltságba fordul, vagy önbántó gondolat jelenik meg, beszélj szakemberrel. Első beszélgetésre a háziorvos és a pszichológus is megfelel. Ha épp most kell valaki, a Lelki Elsősegély-vonal (116-123) hívható, életveszélyben a 112.
 
 ## Szakirodalom és korlátok {d}
 

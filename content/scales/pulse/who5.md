@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] A hónap végén a naptárra nézel, és nem tudod megmondani, jobb volt-e, mint a múlt hónap. A havi pillanatkép egyik sora erre ad egy egyszerű támpontot: öt rövid állítás arról, mennyire éreztél jókedvet, nyugalmat, energiát és érdeklődést az elmúlt két hétben.
 
-[modell] A havi állapotfelmérésben a WHO-5 az első blokk: öt állítás, hat válaszfok, az összeget néggyel szorozva 0–100 pontot kapsz. Magasabb szám jobb jóllétet jelent. Itt a rövid, ismételhető használatról van szó; a részletes értelmezést a who5.total fejezet adja. Szűrő jellegű pillanatkép, nem diagnózis; a magyar változat validációját nem találtam.
+[modell] A havi felmérés első blokkja a WHO-5: öt állítás hat válaszfokkal, a nyers összeget néggyel megszorozva 0 és 100 közötti számot kapsz, és a nagyobb szám jobb jóllétet jelöl. Ez a fejezet a gyors, havonta ismételhető használatot tárgyalja; a mélyebb olvasatot a who5.total adja. Szűrésre való pillanatkép, diagnózist nem ad, és a magyar változatát nem találtam validáltnak.
 
 [kérdés] Melyik öt tétel közül melyik változott a legtöbbet az utolsó hónapokban?
 
@@ -24,7 +24,7 @@ A havi blokkban öt állítás szerepel: jókedvű és vidám voltál, nyugodt �
 
 [kutatás] A WHO-5 a leggyakrabban használt jólléti kérdőívek egyike; egy 213 közleményt áttekintő szisztematikus összegzés szerint magas klinimetriai validitású, érzékeny kimeneti mérőeszköz, és depresszió szűrésére is alkalmas (Topp és mtsai, 2015).
 
-Itt a havi ritmusban ismétlődő mérőpont, nem döntés alapja: egy szám az okot nem mutatja, és azt sem, hogy a háttérben lehangoltság van-e. A magyar fordítás validációját nem találtam.
+Havonta visszatérő mérőpontról van szó, nem döntési alapról: a szám nem árulja el az okot, és azt sem, hogy lehangoltság áll-e mögötte. A fordítás validálásáról nem találtam adatot.
 
 ## Hogyan működik {d}
 
@@ -44,7 +44,7 @@ Ha a jóllét száma alacsonyabb a szokásosnál, több magyarázat jöhet szób
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A jóllét alatt rendszerint a pihenés, az öröm és az értelmes elfoglaltság vágya húzódik. A feszültség ott van, hogy jól szeretnél lenni, de a teendők mellé az öröm nem fér be.
+A jóllét hátterében többnyire pihenni, örülni és értelmes dolgokkal foglalkozni szeretnél. A feszültség abból jön, hogy jól akarsz lenni, de a feladatok mellett az örömre nem marad hely.
 
 ## Tipikus automatikus gondolatok
 
@@ -72,7 +72,7 @@ A magas szám mögött gyakran a rendszeres rutin, a támogató kapcsolat vagy a
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A tartomány 0–100, négyes lépésekben. A három sáv a platform beosztása; klinikai határértéknek ne tekintsd, és a magyar változat ellenőrzetlen.
+A skála 0-tól 100-ig fut, négyesével lépked. A három sávot a platform húzta meg, klinikai határértéknek nem szabad venni; a magyar változat nincs ellenőrizve.
 
 **Alacsony (0–35).** Az elmúlt két hétben ritkán érezted magad jól; érdemes figyelni, és ha tartós, szakemberrel egyeztetni. **Közepes (36–67).** Változó időszak, a jóllét egy része megvan. **Magas (68–100).** Az elmúlt két hét többnyire jól telt.
 
@@ -114,7 +114,7 @@ Margit számai stabilan 80 felett vannak, de a magányosság mutatója magas. A 
 - Magadnak: „a szám egy hónap pillanatképe, nem ítélet rólam.”
 - Partnernek: „az utolsó két hétben fáradtabb voltam; szeretném, ha ezt együtt megnéznénk.”
 - Orvosnak: „három hónapja alacsony a jóllétem, a havi felmérés számait hoztam.”
-- Barátnak: „nem akarok panaszkodni, csak szeretném, ha tudnád, hogy nehezebb időszakom van.”
+- Barátnak: „Nem panaszkodni hívlak, de jó, ha tudod: most kevésbé vagyok jól.”
 
 ## Gyakorlatok
 
@@ -134,11 +134,11 @@ Kis lépések; ha teherként érződnek, állj le velük.
 
 ### 4. Számsor a beszélgetéshez
 
-*Cél:* a változás láthatóvá tétele. *Idő:* 5 perc. Írd fel az utolsó három számot, és vidd el az orvosi vagy pszichológusi beszélgetésre.
+*Mire jó:* a változás szemmel követésére. *Mennyi:* 5 perc. Jegyezd fel az utolsó három értéket, és vidd magaddal, ha orvossal vagy pszichológussal beszélsz.
 
 ## Mikor érdemes segítséget kérni?
 
-Ha két-három hónapig tartósan alacsony a szám, vagy mellette kilátástalanság, alvásvesztés, önsértő gondolat is megjelenik, háziorvosnál vagy pszichológusnál kérj időpontot. Nem várhat a helyzet? A 116-123 a Lelki Elsősegély száma, veszély esetén pedig a 112.
+Ha a szám két-három hónapon át alacsony marad, vagy mellé kilátástalanság, alvászavar, önsértő gondolat társul, jelentkezz háziorvoshoz vagy pszichológushoz. Ha nem bír várni a dolog, a 116-123 a Lelki Elsősegély Telefonszolgálat száma; közvetlen veszélyben a 112 a hívandó.
 
 ## Szakirodalom és korlátok {d}
 

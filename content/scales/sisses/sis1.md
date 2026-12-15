@@ -16,7 +16,7 @@ updated: 2026-12-15
 
 [modell] A SIS1 alskála azt a fékezést méri, amely a „nem fog sikerülni” félelemből ered: a teljesítménnyel és a kudarc lehetőségével kapcsolatos aggodalmat. A magasabb érték azt jelenti, hogy ez a gondolat könnyebben visszafogja az izgalmat. Ez a kérdőív férfi változatán alapul, ezért több tétele az erekcióra vonatkozik.
 
-Az eredmény nem diagnózis, nem a férfiasságod mércéje, és nem jósolja meg, hogy lesz-e bármilyen nehézséged. Egy hajlamot mutat, amely a hangulattal, a kapcsolattal és a fáradtsággal erősödik vagy gyengül.
+A szám nem diagnózis, a férfiasságodról sem állít semmit, és azt sem jelzi előre, lesznek-e gondjaid. Egy hajlamra mutat rá, amely hangulattól, kapcsolattól és kimerültségtől függően erősebb vagy gyengébb lehet.
 
 [kérdés] Mikor vagy hajlamos „kívülről” nézni magad egy intim helyzetben?
 
@@ -26,7 +26,7 @@ A SIS1 tizenöt állításból áll, négyfokú skálán (1 „nagyon nem”, 4 
 
 Ez az alskála egy 2002-es fejlesztésből ered: a kutatócsoport három férfimintát elemzett (összesen mintegy 1180 főt), és a válaszokból három egységet kapott, köztük a kudarcfélelemből fakadó gátlást, amelyet SIS1 néven ismerünk. Amit itt olvasol, az házilag fordított szöveg: egyetlen tételét sem vetették össze az angollal, és magyar vizsgálat sincs róla. Az eredmény a kudarctól való félelmet méri, a tényleges testi működést nem.
 
-[kutatás] A lengyel adaptáció során az eredeti 45 tételből 32 maradt a legjobban illeszkedő változatban. A SIS1 az életkorral csak gyengén nőtt együtt, az általános viselkedéses gátlással viszont mérsékelten (Nowosielski és mtsai, 498 férfi).
+[kutatás] A lengyel adaptációban az eredeti 45 tételből 32 alkotta a legjobb illeszkedésű változatot. Nowosielski és mtsai 498 férfinál azt találták, hogy a SIS1 az életkorral csak kis mértékben járt együtt, az általános viselkedéses gátlással viszont mérsékelten.
 
 [magyarázat] Vagyis a pontszám beszélgetésindító, nem mérőműszer.
 
@@ -46,7 +46,7 @@ Hogy ez a hajlam nálad hogyan alakult ki, tizenöt tételből nem olvasható ki
 
 [modell] Az egyik a vérmérséklet: aki általában erősebben reagál a bizonytalanságra, az intim helyzetben is könnyebben ijed meg. A második a tapasztalat: egyetlen kínos élmény, megjegyzés, gúny vagy a „kudarc” korai emléke az elvárások tartósan emelkedését hozhatja. A harmadik a környezet: ahol a testi működésről nem lehetett nyíltan beszélni, ott a teljesítmény-gondolat könnyebben telepszik meg. A negyedik a mostani teher: stressz, alváshiány, alkohol, gyógyszer, kapcsolati feszültség.
 
-[kutatás] Bancroft és mtsai szerint a gátlási hajlam közel normális eloszlást mutat, és a „normális” szint adaptív. A lengyel vizsgálat az életkorral gyenge összefüggést talált (a magyarázott variancia 5%).
+[kutatás] Bancroft és mtsai leírása szerint a gátlási hajlam a népességben közel normális eloszlású, és a közepes szint alkalmazkodó jellegű. A lengyel vizsgálatban az életkorral gyenge kapcsolat mutatkozott: a szórásnak mindössze 5%-át magyarázta.
 
 [magyarázat] Ezek a minták nem egyéni életutak. Egy magas érték mögött lehet kínos élmény, de lehet sok apró, ismétlődő is, és az is előfordul, hogy nincs is hozzá emlék. Gyerekkori sérülésre ebből nem lehet következtetni.
 
@@ -61,7 +61,7 @@ A belső konfliktus két hang között feszül. Az egyik azt mondja: „Meg kell
 - „Most nem szabad elrontanom.”
 - „Mi van, ha megint nem működik?”
 - „Figyelnie kell rá, különben elveszítem.”
-- „Ha most nem sikerül, a partnerem csalódik.”
+- „Ha most nem megy, a párom csalódni fog.”
 - „Egy igazi férfi nem aggódik ilyesmin.”
 - „Jobb, ha inkább kerülöm a helyzetet.”
 
@@ -99,7 +99,7 @@ Bancroft és Janssen elméleti jóslata szerint a magas SIS1-es egyének inkább
 
 **Önkritika és szégyen.** A „nem vagyok elég jó” gondolat rokon a hiányosság-szégyen sémával és az önítélettel, de itt kifejezetten az intim helyzetre vonatkozik.
 
-**Szexuális működési zavar.** A skála nem diagnosztizál; a magas érték nem jelenti, hogy zavarod van, az alacsony pedig nem zárja ki.
+**Szexuális működési zavar.** A skála nem diagnosztikai eszköz: magas értékből nem következik zavar, alacsonyból pedig nem az, hogy biztosan nincs.
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -107,7 +107,7 @@ A három tartomány csak a felület olvasási segítsége, az átlagból számol
 
 **Alacsonyabb átlag.** A teljesítményaggodalom ritkán fékez. Más tényezők (kapcsolat, kontextus, fáradtság) fontosabbak. Ez nem rossz, bár ha a „nem érdekel” hozzáállás a másik igényeinek figyelmen kívül hagyásához vezet, érdemes ezt is megnézni.
 
-**Közepes átlag.** Bizonyos helyzetekben (új partner, fáradtság, stressz) megjelenik, de nem rendszerszintű korlát. Ez a leggyakoribb tartomány, és természetes.
+**Közepes átlag.** Egy-egy helyzetben, például új partnerrel, fáradtan vagy feszültség alatt előbukkan, de nem határoz meg mindent. A leggyakoribb sáv, és teljesen természetes.
 
 **Magasabb átlag.** A „mi lesz, ha nem megy” gondolat gyakran fékez. Ez nem akarat kérdése és nem a férfiasság hiánya, hanem egy érzékeny hajlam, amely gyakorlással, nyíltabb beszélgetéssel és szükség esetén szakember segítségével jól kezelhető. Ha az aggodalom hosszan tart és elkerülésbe vezet, érdemes szakemberhez fordulni.
 
@@ -119,7 +119,7 @@ A kérdőív három külön értéket ad. A SES a beindulás könnyűségét, a 
 
 ## Esetek
 
-Bence, Gábor és Zoltán kitalált figurák, valódi emberre nem utalnak. Három életkor, három elakadás; a tiéd másképp is alakulhat.
+Bence, Gábor és Zoltán költött szereplők, valós személyekről nem szólnak. Három életszakasz, három különböző elakadás, a tiéd egészen más lehet.
 
 ### Bence, 24 éves, egyetemista
 
@@ -173,16 +173,16 @@ Mi látszik ebből? Már az első beszélgetés csökkentette a magányt.
 
 - Ehelyett: „Minden oké.” Próbáld így: „Kicsit izgulok, hagyjunk időt magunknak.”
 - Ehelyett: (elhúzódás) Próbáld így: „Ma inkább ölelkeznék, jó?”
-- Ehelyett: „Mindent elrontottam.” Próbáld így: „Ez most nem úgy alakult, ahogy akartam, de jó, hogy itt vagy.”
+- „Mindent elrontottam” helyett: „Ez most nem úgy sült el, ahogy szerettem volna, de örülök, hogy itt vagy.”
 - Ehelyett: „Mit gondolsz rólam?” Próbáld így: „Mi esik jól most neked?”
 
 ## Gyakorlatok
 
-Négy kis kísérlet következik, terápia helyett nem szolgálnak. Ha közben pánik, tolakodó emlék vagy önbántó késztetés jönne, hagyd abba, és fordulj egy bizalmasodhoz vagy szakemberhez.
+A négy kísérlet nem helyettesít terápiát. Ha közben pánikot, tolakodó emléket vagy önbántó késztetést éreznél, állj le vele, és beszélj egy közeli emberrel vagy szakemberrel.
 
 ### 1. Figyelem az érzetekre
 
-*Cél:* a megfigyelő állás oldása. *Idő:* három hét.
+*Miért:* a megfigyelő állás oldása. *Meddig:* három hét.
 
 Érintés közben figyeld a bőr melegét, a légzést, a másik jelenlétét, és ne a saját reakciódat. Ha a figyelem elkalandozik, finoman térj vissza.
 
@@ -190,7 +190,7 @@ Négy kis kísérlet következik, terápia helyett nem szolgálnak. Ha közben p
 
 ### 2. Cél nélküli közelség
 
-*Cél:* a teljesítménynyomás csökkentése. *Idő:* két hét.
+*Miért:* a teljesítménynyomás csökkentése. *Meddig:* két hét.
 
 Egyeztessetek, hogy bizonyos alkalmakkor az együttlétnek nem kell a szokásos kifutása lennie, csak érintés és közelség.
 
@@ -198,7 +198,7 @@ Egyeztessetek, hogy bizonyos alkalmakkor az együttlétnek nem kell a szokásos 
 
 ### 3. A félelem kimondása
 
-*Cél:* a titok oldása. *Idő:* egy beszélgetés.
+*Miért:* a titok oldása. *Meddig:* egy beszélgetés.
 
 Mondd el a partnerednek egyszerűen, mitől félsz. Kérd, hogy ne oldja meg, csak hallgassa meg.
 
@@ -206,7 +206,7 @@ Mondd el a partnerednek egyszerűen, mitől félsz. Kérd, hogy ne oldja meg, cs
 
 ### 4. Gondolatnapló
 
-*Cél:* az automatikus gondolatok észlelése. *Idő:* két hét.
+*Miért:* az automatikus gondolatok észlelése. *Meddig:* két hét.
 
 Jegyezd le a „mi lesz, ha nem megy” mondatot, és írj mellé egy mérlegelőbbet („Voltak jó alkalmak is, és az idő sokat számít”).
 
@@ -214,12 +214,12 @@ Jegyezd le a „mi lesz, ha nem megy” mondatot, és írj mellé egy mérlegel�
 
 ## Mikor érdemes segítséget kérni?
 
-Háziorvost, urológust, andrológust vagy szexuálterapeutát érdemes felkeresni, ha a nehézség hónapok óta tart, ha hirtelen jelent meg, ha elkerülésbe vagy kapcsolati feszültségbe torkollik, vagy ha betegség vagy gyógyszer mellett lépett fel. Ha a szégyen miatt kilátástalannak érzed a helyzetet, vagy eszedbe jut, hogy ártanál magadnak, nyugodtan hívd a 116-123-as Lelki Elsősegély számot; közvetlen veszélyben a 112-t tárcsázd.
+Háziorvos, urológus, andrológ vagy szexuálterapeuta segíthet, ha a nehézség hónapok óta fennáll, váratlanul jelentkezett, kerülésbe vagy párkapcsolati feszültségbe vezet, esetleg betegség vagy gyógyszerszedés mellett kezdődött. Ha a szégyen miatt reménytelennek látod a dolgot, vagy felmerül benned, hogy bántod magad, bátran hívd a 116-123-as Lelki Elsősegély Telefonszolgálatot; közvetlen veszélynél a 112 a megfelelő szám.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Amire a szöveg támaszkodik: a skálák kidolgozása (Janssen és mtsai 2002a, 2002b), a kettős kontroll elmélet (Bancroft és Janssen 2000; Bancroft és mtsai 2009; Janssen és Bancroft 2023), a lengyel kipróbálás (Nowosielski és mtsai 2021), a kezelés közbeni változások (Louizos és mtsai 2014), valamint Barlow 1986-os cikke a szorongásról és a figyelemelterelődésről; ez utóbbinak csak a címét ellenőriztem, ezért kizárólag a témára utalok vele.
+[kutatás] A szöveg forrásai: a skálák létrehozása (Janssen és mtsai 2002a, 2002b), a kettős kontroll modell (Bancroft és Janssen 2000; Bancroft és mtsai 2009; Janssen és Bancroft 2023), a lengyel adaptáció (Nowosielski és mtsai 2021), a kezelés alatti változások (Louizos és mtsai 2014), továbbá Barlow 1986-os cikke a szorongásról és a figyelemelterelésről; ennek csak a címét ellenőriztem, ezért kizárólag a témára hivatkozom vele.
 
-Az eredmények csoportátlagok, többnyire fiatal, önként jelentkező férfiaktól. Azt nem mondják meg, nálad mi áll a háttérben. A laboratóriumi kísérlet SIS1-csoportjai nem tértek el egymástól, ezért a skála előrejelző erejét sem érdemes túlbecsülni.
+Az eredmények csoportátlagok, jellemzően fiatal, önként jelentkező férfiak adataiból. Arról nem szólnak, hogy nálad mi a háttér. A laboratóriumi kísérletben a SIS1-csoportok nem különböztek egymástól, ezért a skála előrejelző erejét sem szabad túlbecsülni.
 
 Az itt használt szöveg házi fordítás, magyar viszonyítási adat nincs hozzá, az olvasási tartományok helyi megállapodások. Orvosi vagy szexuálterápiás vizsgálatot nem helyettesít, működési zavart nem mutat ki és nem zár ki.

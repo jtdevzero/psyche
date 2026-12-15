@@ -16,7 +16,7 @@ updated: 2026-12-15
 
 [modell] A sématerápiás módmodellben az Elszakadó védő olyan belső állapot, amely akkor lép be, amikor a fájdalom, a közelség vagy az elárasztottság túl soknak tűnik. Olyan, mint egy biztonsági kapcsoló: lekapcsolja az érzéseket, a vágyakat és a közelséget, hogy ne fájjon. Az állapot a megküzdési módok csoportjába tartozik, nem a személyiséged lényege, és nem típus. Van, aki csak egy-egy nehéz héten él így, van, aki évek óta alapbeállításként.
 
-Öt kijelentésre válaszolsz, és a hat válaszlehetőség átlaga adja az eredményt. Minél magasabb, annál sűrűbben dolgozik benned ez a védelem. A szám viszont nem árulja el, mi húzódik a fal mögött, és azt sem, hogy a fal ma még oltalmat ad, vagy már inkább kizár.
+Öt kijelentést értékelsz hat fokozaton, és az eredmény a válaszok átlaga. Minél magasabb, annál gyakrabban lép működésbe benned ez a védelem. A szám viszont nem árulja el, mi húzódik a fal mögött, és azt sem, hogy a fal ma még oltalmat ad, vagy már inkább kizár.
 
 [magyarázat] A védő kezdetben nem ellenség. Sokszor azért alakul ki, mert egy időben tényleg ez volt a legbiztonságosabb megoldás. A kérdés az, hogy ma is szükséged van-e rá, és mit veszítesz vele.
 
@@ -24,11 +24,11 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-Az öt tétel három területet fog meg: a távolság érzését másoktól és magadtól („Érzelmileg távol érzem magam másoktól és magamtól”), az üresség vagy az érzéstelenség pillanatait („Néha semmit sem érzek, mintha üres lennék”), és az aktív elzárkózást a túl sok érzés elől. Hozzá tartozik a függetlenség elve („Inkább egyedül vagyok, mint hogy másokra szoruljak”) és a fájdalom tagadása („Tagadom, hogy fáj, akkor is, ha fáj”). A válaszok hatfokozatúak, a „soha” és a „mindig” között. Az öt válasz összege 5 és 30 között alakulhat, a felület átlagot mutat.
+Az öt tétel három témát érint: a távolságot másoktól és magadtól („Érzelmileg távol érzem magam másoktól és magamtól”), az üresség vagy érzéstelenség pillanatait („Néha semmit sem érzek, mintha üres lennék”), és az aktív elzárkózást a túl sok érzés elől. Ide tartozik a függetlenség elve („Inkább egyedül vagyok, mint hogy másokra szoruljak”) és a fájdalom tagadása („Tagadom, hogy fáj, akkor is, ha fáj”). A skála „soha”-tól „mindig”-ig fut; az összeg 5 és 30 között lehetne, de a felület átlagot közöl.
 
-A mondatok Young módlistájából indulnak ki. Az eredeti, publikált Sémamód-kérdőív alapján készült helyi változat, de ez a magyar szöveg tételenként nem esett át ellenőrzésen, és csak öt mondatot ad módonként. Lobbestael és munkatársai 2010-es közleménye egy jóval nagyobb, 118 tételes, 14 módot lefedő változatot írt le 863 vizsgálati személlyel. Az ott kapott megbízhatósági és érvényességi számok erre a kis helyi változatra nem érvényesek.
+A mondatok Young módlistájából származnak, a publikált Sémamód-kérdőív nyomán készült helyi változatban. A magyar megfogalmazást tételenként nem vizsgálták, és módonként mindössze öt állítás van. Lobbestael és munkatársai 2010-ben ennél jóval hosszabb, 118 tételes, 14 módot lefedő változatról számoltak be 863 vizsgálati személy alapján. Az ottani megbízhatósági és érvényességi értékek erre a rövid helyi változatra nem terjeszthetők ki.
 
-Amit a pontszám nem mutat meg: nem mér disszociációt, depressziót vagy személyiségzavart, és nem jelzi, hogy szenvedsz-e. Egy tétel, mint az „üresnek érzem magam”, sokféle élményt takarhat: unalmat, kimerültséget, gyászt, lehangoltságot, és tartós, ijesztő valótlanságérzést is. A kérdőív ezeket nem tudja szétválasztani. Ha a távolságérzés tartós, ijesztő, vagy időkiesésekkel jár, ne a pontszámra hagyatkozz, hanem beszélj szakemberrel.
+A pontszám sem disszociációt, sem depressziót, sem személyiségzavart nem mér, és azt sem mondja meg, szenvedsz-e. Egy olyan tétel mögött, mint az „üresnek érzem magam”, sokféle élmény állhat: unalmat, kimerültséget, gyászt, lehangoltságot, és tartós, ijesztő valótlanságérzést is. A kérdőív ezeket nem tudja szétválasztani. Ha a távolságérzés tartós, ijesztő, vagy időkiesésekkel jár, ne a pontszámra hagyatkozz, hanem beszélj szakemberrel.
 
 ## Hogyan működik {d}
 
@@ -40,13 +40,13 @@ Az Elszakadó védő működése többnyire négy lépésben írható le. Elősz
 
 [magyarázat] Ez azt mutatja, hogy a módok nemcsak „vonások”, hanem helyzethez kötött állapotok: az érzelmileg terhelő ingerre egyes embereknél a visszahúzódás lép be. A minta kicsi, kizárólag nők, és klinikai csoportot vizsgált, ezért nem lehet átvinni rád.
 
-[kutatás] Gross és John 2003-as, öt vizsgálatból álló munkája szerint azok, akik gyakran elnyomják az érzelmeik kifejezését (szuppresszió), kevesebb pozitív érzelmet éltek meg és fejeztek ki, több negatívat éltek meg, a kapcsolataikban pedig gyengébb működést és alacsonyabb jóllétet jeleztek, mint az újraértékelők. Aldao és munkatársai 2010-es metaanalízise (114 vizsgálat) az elkerülést és a szuppressziót is közepes–nagy összefüggésben találta a szorongásos, depressziós, evés- és szerhasználati tünetekkel.
+[kutatás] Gross és John (2003) öt vizsgálatában a gyakran elnyomók (szuppresszió) az újraértékelőkhöz képest kevesebb pozitív érzelmet éltek át és fejeztek ki, több negatívat éltek át, és gyengébb kapcsolati működésről, alacsonyabb jóllétről számoltak be. Aldao és munkatársai 2010-es, 114 vizsgálatot összegző metaanalízisében az elkerülés és a szuppresszió egyaránt közepes–nagy összefüggést mutatott a szorongásos, depressziós, evési és szerhasználati tünetekkel.
 
 [magyarázat] Mindkét eredmény önbeszámolós és csoportszintű. Nem azt jelentik, hogy az elnyomás vagy az elkerülés mindig káros. Rövid távon gyakran segít kijutni egy nehéz helyzetből. A nehézséget az okozza, ha ez lesz az egyetlen megoldás.
 
 ## Honnan alakulhat ki {d}
 
-Hogy nálad miért éppen a lekapcsolás vált kedvenc védekezéssé, azt egy rövid kérdőív nem mondja meg. Az alábbi utak együtt is létezhetnek, és egyikről sem tudható előre, hogy a tiéd.
+Egy rövid kérdőív nem árulja el, miért pont a lekapcsolás lett nálad a legkedveltebb védekezés. A következő utak együtt is előfordulhatnak, és nem tudhatod előre, melyik a tiéd, ha egyáltalán.
 
 [modell] A módmodell szerint az Elszakadó védő olyan környezetben válhat erőssé, ahol az érzelmek kimutatása nem volt biztonságos: kinevették, megbüntették, elnémították, vagy egyszerűen senki nem volt, aki foglalkozott volna velük. Ilyenkor a gyerek megtanulhatja, hogy az érzés „kikapcsolása” a legjobb módja a boldogulásnak. Másik útvonal a túl nagy érzelmi terhelés: ha egy gyerek nem tudta feldolgozni, ami történt vele, a lekapcsolás menekülés volt. Harmadik útvonal: az érzelmi önállóságot dicsérő családi vagy kulturális minta („ne finnyáskodj”, „nem sírunk”, „megoldod magad”), amelyben a visszafogottság erény volt. Negyedik: temperamentum. Van, aki eleve hevesebben él át dolgokat, és hamarabb talál rá a lekapcsolásra.
 
@@ -92,9 +92,9 @@ Az állapotot leggyakrabban a közelség (egy szerelmes mondat, egy ölelés), a
 
 **Túlkompenzálás.** Egyesek a távolságot erővel vagy fölénnyel őrzik meg: hűvös, ironikus, megközelíthetetlen hang. Ez az Önfelfújó vagy a Támadó mód felé nyúlik, bár a mozgatórugó ugyanaz.
 
-[modell] A fenntartó kör: a lekapcsolás rövid távon enyhülést hoz, ami megerősíti a lekapcsolást. A kapcsolatok közben kevesebb melegséget kapnak, ami megerősíti a „senki nem ért meg” érzést, és tovább nő a távolság.
+[modell] A kör így zárul: a lekapcsolás pillanatnyi megkönnyebbülést ad, és ettől gyakoribb lesz. A kapcsolatokba közben kevesebb melegség jut, a „senki nem ért meg” érzés megszilárdul, a távolság nő.
 
-[kutatás] Chawla és Ostafin 2007-es áttekintése szerint a tapasztalati elkerülés, vagyis a nehéz belső élményekkel való érintkezés elutasítása a pszichopatológia több formájában szerepet játszhat, ugyanakkor a fogalom meghatározása és mérése nem egységes.
+[kutatás] Chawla és Ostafin (2007) áttekintése szerint a tapasztalati elkerülés, vagyis a nehéz belső élményekkel való kapcsolat elutasítása többféle pszichopatológiában szerepet játszhat; a fogalom meghatározása és mérése azonban nem egységes.
 
 [magyarázat] Vagyis az elkerülés fontos szempont, de nem egyetlen, biztos magyarázat. Egy kutatási terület, amely még formálódik.
 
@@ -120,7 +120,7 @@ Az állapotot leggyakrabban a közelség (egy szerelmes mondat, egy ölelés), a
 
 ## Megkülönböztetés
 
-**Sebezhető gyermek.** Az Elszakadó védő gyakran éppen ennek az állapotnak a védőpajzsa. Ha a védő enged, sokszor a Sebezhető gyermek hangja szólal meg: magány, szomorúság, félelem. A kettő nem ellentét, hanem egymás előtt és után lép elő.
+**Sebezhető gyermek.** Az Elszakadó védő sokszor ennek az állapotnak a pajzsa. Amikor a pajzs enged, gyakran a magány, a szomorúság és a félelem hangja jön elő. Nem ellenfelek: az egyik a másik előtt és után áll.
 
 **Elterelő öncsillapító.** Az öncsillapító mód aktívan keres valamit (étel, képernyő, munka), amivel csillapít. Az Elszakadó védő inkább eltávolodik: ürességet, érzéstelenséget hoz. Egy este lehet mindkettő, de a mozgatórugó különbözik.
 
@@ -128,25 +128,25 @@ Az állapotot leggyakrabban a közelség (egy szerelmes mondat, egy ölelés), a
 
 **Érzelmi gátoltság séma (YSQ).** A séma a hosszú távú, megrögzült viszony az érzelemkifejezéshez, a mód egy pillanatnyi állapot. A séma magas lehet akkor is, ha épp nem vagy elszakadva, és fordítva.
 
-**Alexitímia (TAS-20).** Az alexitímia az érzések azonosításának és megnevezésének nehézsége, nem feltétlenül védekezés. A védő tudja, mi fáj, csak nem engedi. Az alexitímiában sokszor maga az érzés sem válik felismerhetővé. A két terület átfedhet, és a felületen a TAS-20 külön mérhető.
+**Alexitímia (TAS-20).** Az alexitímia az érzések azonosításának és megnevezésének nehézsége, és nem feltétlenül védekezés. A védő tudja, mi fáj, csak nem engedi közel; alexitímiánál az érzés maga sem válik felismerhetővé. Átfedhetnek, a TAS-20-at pedig külön is kitöltheted a felületen.
 
 **Elkerülő kötődés (ECR-R).** A kötődési elkerülés a párkapcsolati közelségről szól, a mód szélesebb, bármilyen érzelmi teherre vonatkozik. A kettő egymást erősítheti.
 
 **Depresszió.** Az érzéstelenség és az üresség depresszió esetén is jelen lehet, de ilyenkor jellemzően a lehangoltság, az érdeklődés elvesztése és a reménytelenség is társul hozzá. A kérdőív nem tud különbséget tenni, és diagnózist nem ad.
 
-**Disszociáció.** A rövid, átmeneti elszakadás gyakori, és a védő része lehet. A tartós, ijesztő valótlanságérzés, az időkiesés vagy az a tapasztalat, hogy kívülről nézed magad, nem ennek a kérdőívnek a tárgya, és szakmai értékelést érdemel.
+**Disszociáció.** Rövid, múló elszakadás sokaknál előfordul, és a védő része lehet. A tartós, ijesztő valótlanságérzés, az időkiesés vagy a kívülről nézés élménye nem e kérdőív dolga, és szakmai kivizsgálást érdemel.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az ötféle sáv (2, 3, 4 és 5 alatt, illetve fölött) ebben az alkalmazásban használt megegyezés, amelyet nem klinikai vizsgálatból vettek át. Mivel csak öt válasz számít, egyetlen válasz is 0,2-del változtatja az átlagot.
+A sávok (2, 3, 4 és 5 alatt, illetve fölött) az alkalmazás saját beosztása, nem klinikai vizsgálatból származnak. Öt válasznál egyetlen tétel 0,2-del hat az átlagra.
 
-**Nagyon alacsony és alacsony (3 alatt).** Ritkán vagy csak néha kapcsolsz le. Ez általában azt jelenti, hogy az érzéseid elérnek hozzád, de azt is, hogy a nehéz helyzetek gyakrabban érintenek közvetlenül. Ez nem „jobb” vagy „rosszabb”, hanem más teherbírás.
+**Nagyon alacsony és alacsony (3 alatt).** Ritkán, vagy csak néha kapcsolsz le. Valószínűleg eljutnak hozzád az érzéseid, és a nehéz helyzetek is közvetlenebbül érnek. Ez nem jobb vagy rosszabb, hanem más teherbírás.
 
 **Közepes (3–3,99).** Időnként lekapcsolsz, különösen bizonyos helyzetekben (stressz, közelség, konfliktus). Érdemes megfigyelni, melyek ezek, mert ilyenkor a védő még rugalmasan használható.
 
-**Magas és nagyon magas (4 fölött).** A védő gyakran vagy szinte mindig működik. Ez nem jelenti azt, hogy beteg vagy, vagy hogy sérült vagy. Azt jelzi, hogy az érzelmek elérése nehéz, és érdemes végiggondolni, mit nyersz és mit veszítesz vele. Ha az érzéstelenség vagy az üresség tartós és szenvedést okoz, vagy ha rosszabb lesz, beszélj szakemberrel.
+**Magas és nagyon magas (4 fölött).** A védő sűrűn, olykor szinte mindig bekapcsol. Ez nem betegség és nem sérültség, hanem annak jele, hogy az érzelmekhez nehéz hozzáférni; érdemes mérlegelni, mit nyersz ezzel, és mit veszítesz. Ha az üresség vagy érzéstelenség hosszan tart és fáj, vagy romlik, beszélj szakemberrel.
 
-Az eredmény pillanatkép az elmúlt hat hónapról. Gyász vagy kiégés időszakában a pontszám jellemzően magasabb, egy támogató időszak után alacsonyabb lehet.
+Az eredmény az elmúlt hat hónap lenyomata. Gyász vagy kiégés idején magasabb lehet, egy támogató időszak után pedig alacsonyabb.
 
 ## Esetek
 
@@ -223,7 +223,7 @@ Néhány megfogalmazás arra az esetre, ha a védő éppen működik. Ötletek, 
 
 ## Gyakorlatok
 
-Négy gyakorlat következik, amelyek kicsik és lassúak. Ha az érzéstelenség ijesztővé válik, időkiesést vagy kívülről nézés érzését hozza, vagy önsértő gondolatok jelennek meg, ne maradj egyedül ezzel: fordulj egy bizalmas emberhez vagy szakemberhez. A cél nem az, hogy erővel érezz.
+A négy gyakorlat kicsi és lassú. Ha az érzéstelenség megijeszt, időkiesés vagy kívülről nézés érzése jön, esetleg önsértő gondolat támad, ezzel ne maradj egyedül: keress egy bizalmas személyt vagy szakembert. Nem az a cél, hogy erőszakkal érezz.
 
 ### 1. Az „elment a hang” jegyzet
 
@@ -237,7 +237,7 @@ Ha észreveszed, hogy elhúzódtál vagy elzsibbadtál, írd fel: mi történt e
 
 *Cél:* a jelenlét visszaszerzése, ha elszakadsz. *Idő:* egy-két perc, szükség szerint.
 
-Nevezz meg ötféle dolgot, amit látsz, négyet, amit megérinthetsz, hármat, amit hallasz. Nyomd a talpad a padlóhoz, és érezd a hőmérsékletet. A cél nem a megszüntetés, hanem hogy visszataláld a szobát.
+Sorolj fel öt dolgot, amit látsz, négyet, amihez hozzáérhetsz, hármat, amit hallasz. Told a talpad a padlóhoz, és figyeld a hőmérsékletét. Nem megszüntetni akarod az érzést, hanem visszatalálni a szobába.
 
 *Vigyázz:* ha a gyakorlat erős érzéseket szabadít fel, lassíts. Ez nem arra való, hogy kényszerítsen valamit, és nem kell tovább csinálni, ha rosszul vagy tőle.
 
@@ -245,7 +245,7 @@ Nevezz meg ötféle dolgot, amit látsz, négyet, amit megérinthetsz, hármat, 
 
 *Cél:* kapcsolódás apró adagokban. *Idő:* egy hónapig hetente egyszer.
 
-Válassz egy embert, akiben legalább kicsit megbízol, és mondj neki egyetlen mondatot arról, hogy mi van veled („Ma fáradt voltam, és szomorú is.”). Ne várd, hogy megoldja. Figyeld meg, mi történik benned és közte.
+Találj egy embert, akiben legalább egy kicsit megbízol, és mondj neki egyetlen mondatot arról, mi zajlik benned („Ma fáradt voltam, és szomorú is.”). Ne azt várd, hogy megoldja, hanem azt nézd meg, mi történik benned és kettőtök között.
 
 *Vigyázz:* ha a másik elutasítóan reagál, ne vond le az általános következtetést: ez egy ember, nem mindenki.
 
@@ -255,10 +255,10 @@ Válassz egy embert, akiben legalább kicsit megbízol, és mondj neki egyetlen 
 
 Írj egy rövid levelet a védőnek: „Köszönöm, hogy ennyi éven át vigyáztál rám. Azt hiszem, tudtad, hogy akkor erre volt szükség. Most ki szeretném próbálni, hogy néha mi lenne, ha megengednélek magamnak kicsit érezni, és te mellettem maradsz.” Nem kell elfogadnod, csak elolvasni.
 
-*Vigyázz:* ha a levél erős fájdalmat vagy önvádat hoz elő, tedd le, és beszéld meg valakivel.
+*Vigyázz:* ha a levél heves fájdalmat vagy önvádat ébreszt, tedd félre, és mondd el valakinek.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet kilenc ellenőrzött közleményre épül: a mód-kérdőív (Lobbestael 2010), két klinikai módvizsgálat (Arntz 2005; Lobbestael 2005), egy kezelési vizsgálat (Yakın 2026), két áttekintés az átmeneti elszakadás-élmények gyakoriságáról (Hunter 2004; Yang 2022), az elkerülésről és az elnyomásról szóló munkák (Chawla és Ostafin 2007; Gross és John 2003) és az érzelemszabályozási metaanalízis (Aldao 2010). Yakın és munkatársai 2026-os vizsgálata 494 borderline személyiségzavarral élő betegen megerősítette, hogy a Healthy Adult és a Vulnerable Child módok központi szerepet töltenek be, és hogy az elkerülő megküzdési módként vizsgált Detached Self-Soother (ennek az alkalmazásnak az Elterelő öncsillapító módja, nem az Elszakadó védő) hatással van a személyiségzavar súlyosságára. A szerzők szerint ez a két mód lehet az elsődleges kezelési cél, kivéve, ha az elkerülő módok akadályozzák a hozzáférést a sebezhetőbb részekhez. Mind csoportszintű, klinikai mintákra épülő adat, nem a te eredményed.
+[kutatás] Kilenc ellenőrzött közlemény áll a fejezet mögött: a mód-kérdőív leírása (Lobbestael 2010), két klinikai módvizsgálat (Arntz 2005; Lobbestael 2005), egy kezelési vizsgálat (Yakın 2026), két áttekintés az átmeneti elszakadás-élmények gyakoriságáról (Hunter 2004; Yang 2022), az elkerülésről és elnyomásról szóló írások (Chawla és Ostafin 2007; Gross és John 2003), valamint az érzelemszabályozási metaanalízis (Aldao 2010). Yakın és munkatársai 2026-os vizsgálata 494 borderline személyiségzavarral élő betegen megerősítette, hogy a Healthy Adult és a Vulnerable Child módok központi szerepet töltenek be, és hogy az elkerülő megküzdési módként vizsgált Detached Self-Soother (ennek az alkalmazásnak az Elterelő öncsillapító módja, nem az Elszakadó védő) hatással van a személyiségzavar súlyosságára. A szerzők szerint ez a két mód lehet az elsődleges kezelési cél, kivéve, ha az elkerülő módok akadályozzák a hozzáférést a sebezhetőbb részekhez. Mind csoportszintű, klinikai mintákra épülő adat, nem a te eredményed.
 
-Korlátként: öt mondatos helyi változat, normák nélkül, átvizsgálatlan fordítással, házi sávokkal; szakember nem olvasta át. Az érzéstelenség vagy az időkiesés, a kívülről nézés érzése nem azonos a skálával, és ha ijesztő vagy gyakori, orvosi-pszichológiai vizsgálatot érdemel. Önsértő gondolat esetén ne maradj egyedül: háziorvos, pszichológus, vagy a 116-123 (Lelki Elsősegély); közvetlen veszélyben 112.
+A korlátok: a változat öt állításos és helyi, norma nélküli, a fordítást nem ellenőrizték, a sávok házi beosztások, szakember nem olvasta át. Az érzéstelenség, az időkiesés és a kívülről nézés élménye nem azonos a skálával, és ha ijesztő vagy gyakori, orvosi-pszichológiai kivizsgálás indokolt. Önsértő gondolatnál ne maradj egyedül: háziorvos, pszichológus vagy a 116-123 (Lelki Elsősegély) segíthet; közvetlen veszélyben a 112.

@@ -26,9 +26,9 @@ Ebben az alkalmazásban a skála a hosszú YSQ-kérdőív egyik egysége, hat fo
 
 [modell] A mérőeszköz Jeffrey Young sématerápiás modelljére épül. A hazai változat helyi fordítás, ezért az itteni számok csak tájékozódásra valók.
 
-Három félreértést érdemes elkerülni. A magas szám nem jelent paranoiát vagy személyiségzavart. A szám nem emlékezet: a mai ítéleted, nem a régi események jegyzőkönyve. És a skála nem mondja meg, hogy a gyanakvásod jogos-e. Ha valóban kihasználtak vagy bántottak, a körültekintésed érthető és értékes, még akkor is, ha a kérdőívben magas értéket hoz.
+Három dolgot ne olvass bele az eredménybe. A magas szám nem paranoia és nem személyiségzavar. Nem is emlékezet: a mai ítéleted tükre, nem a régi események jegyzőkönyve. És azt sem dönti el, hogy a gyanakvásod jogos-e: ha tényleg kihasználtak vagy bántottak, az óvatosságod érthető és értékes, akkor is, ha a kérdőívben magas pontot ad.
 
-Fontos különbség: ha jelenleg is bántalmaznak, fenyegetnek vagy kényszerítenek valamire, akkor nem a séma a kérdés. Ebben az esetben a biztonságod a fontos. Kérj segítséget egy megbízható embertől, háziorvostól vagy szakembertől, közvetlen veszély esetén hívd a 112-t.
+Más a helyzet, ha most is bántalmaznak, fenyegetnek vagy kényszerítenek: ott nem a séma a téma, hanem a biztonságod. Szólj egy bizalmi személynek, a háziorvosodnak vagy szakembernek; közvetlen veszélyben hívd a 112-t.
 
 ## Hogyan működik {d}
 
@@ -44,7 +44,7 @@ A kör két pontján lehet változtatni. A gondolatnál a másik magyarázat ker
 
 ## Honnan alakulhat ki {d}
 
-Hogy honnan ered a gyanakvás, azt a kérdőív nem tudja megmondani; a következők lehetséges magyarázatok.
+A gyanakvás eredetét a kérdőív nem tudja feltárni; az alábbiak csak lehetséges magyarázatok.
 
 [modell] Az elmélet szerint ide olyan tapasztalatok vezethetnek, amelyekben fontos emberek bántottak, megaláztak, kihasználtak vagy kiszámíthatatlanul fenyegettek. Hatása lehet annak is, ha a gyerek mások bántását látta, vagy ha a környezet egészében nem volt biztonságos.
 
@@ -58,11 +58,11 @@ A bizalmatlanság útjai itt is összeadódhatnak. Aki megtapasztalta, hogy a k�
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A séma mögött a biztonság és a megbízható kapcsolatok szükséglete áll: az a tapasztalat, hogy a másik ember jóindulatú, és a sebezhetőséged nem kerül ellened felhasználásra.
+Itt a biztonság és a megbízható kötődés hiányzik: annak megélése, hogy a másik jót akar, és ha megmutatod magad, abból nem lesz fegyver ellened.
 
-**Biztonság.** Az a tudat, hogy a közeli ember nem bánt, nem aláz meg, és nem használja ki, amit megmutatsz neki.
+**Biztonság.** Tudod, hogy aki közel áll hozzád, nem bánt, nem aláz meg, és nem él vissza azzal, amit rábízol.
 
-**Igazságosság.** Az a tapasztalat, hogy a kapcsolatban a kölcsönösség érvényes: amit adsz, nem vész el, amit kérsz, nem fordul ellened.
+**Méltányosság.** Megéled a kölcsönösséget: ami a tiéd, nem vész el, és a kérésed nem lesz ellened felhasználva.
 
 **Javítás.** Az a tapasztalat, hogy ha hiba történt, a másik felelősséget vállal, és a kapcsolat helyreállítható. Aki ezt nem látta, a hibát gyakran szándékosnak és véglegesnek olvassa.
 
@@ -92,7 +92,7 @@ A negyedik gondolat különösen figyelemre méltó: a megelőző támadás véd
 
 Leginkább ott lép működésbe, ahol rá vagy szorulva valaki jóindulatára, vagy személyes dolgot kellene megmutatnod: egy új kapcsolat, pénzügyi megállapodás, hierarchikus viszony, orvosi vagy hivatalos ügy. Sokan akkor érzik erősebbnek, amikor valaki szokatlanul kedves vagy segítőkész, mert a kedvesség gyanút ébreszt. Az is előfordul, hogy egy apró ellentmondás (egy pontatlan ígéret, egy elmaradt visszahívás) a teljes bizalom visszavonásához vezet.
 
-[modell] A sématerápia három megküzdési stílusa a bizalmatlanságra így alkalmazható.
+[modell] A sématerápia három megküzdési stílusa a bizalmatlanságnál így néz ki.
 
 **Behódolás.** Elfogadod, hogy kihasználnak, és nem állsz ellen. Olyan kapcsolatokba is bekerülhetsz, amelyekben bántanak vagy visszaélnek veled, mert az ismerősnek tűnik. Közben belül feszültség van, de kifelé nem mutatod.
 
@@ -136,11 +136,11 @@ A kört az tartja fenn, hogy a védekezés csökkenti a rövid távú kockázato
 
 Az átlagot hatfokú válaszokból számoljuk; a 2,7 alatti alacsony, a 4,3 feletti magas sáv a mi választásunk, nem publikált küszöb.
 
-**Alacsony.** A tételek többsége nem jellemző rád. Általában feltételezed, hogy a másik jóindulatú, és nem számítasz arra, hogy kihasznál. Ettől még lehetsz körültekintő, ha a helyzet indokolja.
+**Alacsony.** A legtöbb állítás nem illik rád. Alapesetben jóhiszemű vagy, nem várod, hogy kihasználnak, de ha a helyzet indokolja, éber tudsz maradni.
 
 **Közepes.** Vannak helyzetek vagy kapcsolatok, ahol erős az óvatosság, máshol nem. Érdemes megnézni, mi a közös a gyanakvást kiváltó helyzetekben: pénz, hierarchia, közelség, vagy egy bizonyos típusú ember?
 
-**Magas.** A gyanakvás sokszor ott van a háttérben. Nem jellemhiba és nem betegség; azt mutatja, hogy a téma nagy teret foglal el, és sokat segíthet, ha egy megbízható emberrel vagy szakemberrel átbeszéled. Fontos, hogy a gyanakvás néha valódi tapasztalatból ered, és védelmet is adott.
+**Magas.** A gyanakvás gyakran ott húzódik a háttérben. Nem jellemhiba, nem betegség, csak azt jelzi, hogy a téma sok helyet foglal el nálad; segíthet, ha bizalmas emberrel vagy szakemberrel megbeszéled. A gyanakvás néha valódi tapasztalatból nőtt ki, és védelmet is adott.
 
 ## Esetek
 
@@ -177,7 +177,7 @@ Egy este a lakótársa megkérdezi:
 
 Tamás másnap, kis tétben megoszt valamit: „Ez a félév nagyon nyomaszt, nem tudom, hogyan fogom megoldani.” A lakótárs nem kezd tanácsot osztogatni, hanem azt mondja, hogy ő is küzd. Tamás meglepődik, hogy a beszélgetés után könnyebb.
 
-Mit érdemes megfigyelni? A kis mértékű megnyílás nem járt következménnyel. Ez nem bizonyít semmit az összes kapcsolatról, de egy ellenpélda a mintával szemben.
+Mit érdemes megfigyelni? A kicsi megnyílásnak nem lett böjtje. Ez nem bizonyít semmit az összes kapcsolatodról, de ellenpélda a megszokott várakozással szemben.
 
 [kérdés] Mi az a legkisebb személyes dolog, amit meg tudnál osztani valakivel, akiben egyébként is megbízol?
 
@@ -210,7 +210,7 @@ Ezek csupán ötletek arra, hogyan hangozhat a gyanú vagy a határ úgy, hogy n
 
 ## Gyakorlatok
 
-A gyakorlatok kicsik, és megszakíthatók. Ha bármelyik túlságosan feszít, hagyd abba, és beszélj valakivel, akit biztonságosnak érzel.
+A feladatok aprók, bármikor abbahagyhatod őket. Ha valamelyik túl sokat kér tőled, állj le, és beszélj valakivel, akinél biztonságban érzed magad.
 
 ### 1. Gyanú és bizonyíték
 
@@ -218,19 +218,19 @@ A gyakorlatok kicsik, és megszakíthatók. Ha bármelyik túlságosan feszít, 
 
 Írj le egy helyzetet, amelyben gyanakodtál. Két oszlopba gyűjtsd, mi a megfigyelt tény (mit mondott, mit tett), és mi az, amit hozzágondoltál (mit akar vele). Utána keress egy másik lehetséges magyarázatot is.
 
-*Biztonsági megjegyzés:* nem az a cél, hogy a gyanút elvesd. Egy valódi veszélyjelzést érdemes komolyan venni.
+*Vigyázz:* nem a gyanakvás eltüntetése a cél. Egy valódi veszélyjelzést továbbra is vedd komolyan.
 
 ### 2. Kis tétű megosztás
 
-*Cél:* megtapasztalni, mi történik, ha valamit kis mértékben megmutatsz. *Időtartam:* egy hét.
+*Cél:* kipróbálni, mi lesz, ha egy kicsit megmutatsz magadból. *Ráfordítás:* egy hét.
 
-Kérd meg magad, hogy válassz ki valakit, akivel eddig nem csalódtál, és mondj el neki egy kisebb, nem túl személyes dolgot. Figyeld meg, mi történik: hogyan reagál, és hogyan reagálsz te. A cél a tapasztalat, nem az, hogy megbízz benne.
+Válassz ki valakit, akitől eddig nem értek csalódások, és mondj el neki valami kisebbet, nem túl személyeset. Nézd meg, mit csinál, és te mit érzel közben. A tapasztalat a lényeg, nem az, hogy megbízz benne.
 
-*Biztonsági megjegyzés:* ne oszd meg, ami nagyon kényes. Ha a másik reakciója bántó, az fontos adat a kapcsolatról.
+*Vigyázz:* a nagyon kényes dolgokat ne told ide. Ha a másik bántóan reagál, az is fontos adat a kapcsolatról.
 
 ### 3. Megbízhatósági napló
 
-*Cél:* pontosabb kép a környezetedről. *Időtartam:* naponta 2 perc, két hétig.
+*Cél:* élesebb kép arról, kire számíthatsz. *Ráfordítás:* két hétig napi két perc.
 
 Jegyezz fel kétféle dolgot: amikor valaki betartott egy ígéretet, és amikor nem. Ne értelmezd, csak számold. A két hét végén nézd meg az arányt: kikre lehet számítani, és kikre nem?
 
@@ -242,7 +242,7 @@ Jegyezz fel kétféle dolgot: amikor valaki betartott egy ígéretet, és amikor
 
 Válassz egy kis helyzetet, ahol nemet szeretnél mondani. Fogalmazd meg egyszerűen („most nem tudom megtenni”). Mondd ki, ha biztonságos. Figyeld meg a saját reakciódat és a másikét.
 
-*Biztonsági megjegyzés:* ha a másik fél fenyeget vagy bántóan reagál, az nem a te felelősséged. Kérj segítséget, veszélyben hívd a 112-t.
+*Vigyázz:* ha a másik fenyeget vagy bánt, az nem a te felelősséged. Kérj segítséget; veszélyben hívd a 112-t.
 
 ## A bizalom lassú építése
 
@@ -252,6 +252,6 @@ A bizalom nem kapcsoló, hanem fokozatos folyamat. Sokan, akiknek a séma erős,
 
 [kutatás] A hivatkozott munkák: gyermekkori nehézségek és a bizalmatlansághoz köthető sémák összefüggése, az áttekintések a bizalom és a lelki tünetek kapcsolatáról, valamint a sématerápia hatásvizsgálatai. Mind csoportszintű, az irányt nem döntik el.
 
-A sématerápia hatékonyságáról szóló metaanalízis személyiségzavarral élő emberek klinikai vizsgálatait összegzi, nem önismereti kérdőívek hatását. A megküzdési stílusok három dimenziója olasz felnőtt mintán erősítette meg a háromfaktoros szerkezetet, ez azonban nem a PSYCHE kérdőívének validálása.
+A sématerápia hatékonyságát összegző metaanalízis személyiségzavarral élők klinikai vizsgálataira épül, nem önismereti kérdőívekre. A megküzdési stílusok háromfaktoros szerkezetét olasz felnőtt minta támasztotta alá, de ez nem a PSYCHE kérdőívének validálása.
 
-Mit nem lehet ettől a fejezettől várni? Nem szakember írta át, a tételek fordítását nem ellenőrizte senki egyenként, a sávokat a felület állítja be. A bizalmatlanságot vizsgáló kutatások nagyrészt önbevalláson és egyszeri felmérésen alapulnak. Az oldal nem állapítja meg, hogy bántalmazás ért-e, és nem pótolja a szakembert. Közvetlen veszélyben hívd a 112-t. Ha a gyanakvás tartós rettegéssé vagy reménytelenséggé nő, vagy önsértő gondolat jelenik meg, szólj háziorvosnak vagy pszichológusnak. Lelki Elsősegély: 116-123, éjjel-nappal.
+A fejezet korlátai: szakember nem lektorálta, a tételek fordítását senki nem vetette össze egyenként az eredetivel, a sávhatárokat az oldal húzza meg. A bizalmatlanságról szóló kutatások többnyire önbeszámolóra és egyszeri felmérésre épülnek. Az oldal nem dönti el, ért-e bántalmazás, és szakembert nem helyettesít. Ha a gyanakvás tartós rettegéssé vagy reménytelenséggé fajul, vagy önsértő gondolat jelenik meg, beszélj háziorvossal vagy pszichológussal. A Lelki Elsősegély Telefonszolgálat 116-123 éjjel-nappal hívható; közvetlen veszélyben 112.

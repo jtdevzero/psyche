@@ -24,15 +24,15 @@ updated: 2026-12-15
 
 Az alskála mindhárom állítása az eligazodásról szól: „Fogalmam sincs, hogyan érzem magam”, „Nehezen tudok eligazodni az érzéseimen”, „Össze vagyok zavarodva azzal kapcsolatban, mit érzek”. Ötfokú válaszok jelzik, mennyire igaz ez rád (1 = szinte soha, 5 = szinte mindig), és ezek egyszerűen összeadódnak. A kérdőív sorrendjében ezek a mondatok az I. blokkban keverednek a figyelmet érintő tételekkel, ezért érdemes külön kezelni a kettőt.
 
-A tizennyolc tételes változatot Kaufman és munkatársai vezették le a hosszabb DERS-ből: a tételek felét tartották meg, és a hat alskála is megmaradt. Portugál nyelvű mintán (646 fő) Gouveia és munkatársai ellenőrizték, hogy a szerkezet nőknél és férfiaknál egyaránt hasonlóan áll.
+A tizennyolc tételes változat a hosszabb DERS-ből készült Kaufman és munkatársai munkája nyomán: a tételek fele maradt, a hat alskála megmaradt. Gouveia és munkatársai portugál nyelvű, 646 fős mintán azt nézték meg, hogy a szerkezet nőknél és férfiaknál hasonlóan áll-e.
 
-[kutatás] Hallion és munkatársai 427 kezelést kereső felnőttnél vetették össze a teljes DERS-t és a rövid változatait. A rövid formák belső megbízhatósága jó volt, de három tétel mindig kevésbé stabil, mint egy hosszabb skála.
+[kutatás] A teljes DERS-t és rövid változatait Hallion és munkatársai 427, kezelést kereső felnőtt adatain mérték össze. A belső megbízhatóság a rövid formákon jó volt, ám három tétel eleve ingatagabb, mint egy hosszabb skála.
 
 [magyarázat] Három állításból egy fél hétvége is lehet különbség: egy rossz hét után a „fogalmam sincs” könnyen magasabb, nyugodtabb hetekben alacsonyabb. Az alskála tehát inkább pillanatnyi állapotot tükröz, mint állandó jellemvonást.
 
 Nagyon fontos korlát, hogy a tételek önbeszámolók, és ugyanazt kérik tőled, ami a nehézség lényege: pontosan ítéld meg, mennyire pontosan érzékeled magad. Aki biztosan tudja, hogy dühös, de valójában szomorú, alacsony értéket adhat. Aki óvatosabb, és gyakran kételkedik, magasabbat.
 
-Nem mér szókincset, nem ellenőrzi, hogy helyes-e a megnevezés, és nem sorolja fel, milyen érzések vannak jelen. Diagnózist nem ad. A magyar mondatok helyi fordítások: angol eredetivel nem vetették össze, hazai mintán nem mérték le őket. A három szint az oldal saját megegyezése, nem kutatásból átvett érték.
+Szókincset nem mér, azt sem vizsgálja, hogy a megnevezésed helyes-e, és nem sorolja fel, milyen érzések vannak jelen. Diagnózist nem ad. A magyar mondatok helyi fordítások, az angol eredetivel nem vetették össze őket, hazai mintán sem mérték le. A három szintet az oldal állapította meg, kutatásból átvett érték nincs közöttük.
 
 ## Hogyan működik {d}
 
@@ -42,11 +42,11 @@ A lánc rendszerint így megy. A test jelzést ad, a figyelem odanéz, és ott m
 
 [kutatás] Kashdan és munkatársai 106, az alkoholfogyasztás törvényes korhatára alatti társasági ivót kísértek három héten át kézi számítógépes naplóval. Aki intenzív negatív érzelmek mellett is jól tudta pontosan megnevezni az érzéseit, kevesebb alkoholt fogyasztott, mint aki csak általánosan jónak vagy rossznak jellemezte őket. Pond és munkatársai három naplóvizsgálatban (628 fő) találták, hogy a haragos emberek közül azoknál volt kisebb az agresszió, akik jobban megkülönböztették az érzéseiket.
 
-[kutatás] Seah és Coifman 17 vizsgálatot összegző metaanalízise szerint a negatív érzelmek jobb differenciálása gyengén, de következetesen együtt járt a káros viselkedések (például mértéktelen ivás, önsértés, a kezelés elutasítása) kisebb gyakoriságával (r = −0,15), klinikai és nem klinikai mintában egyaránt, és a negatív hangulat szintjétől függetlenül is.
+[kutatás] Seah és Coifman 17 vizsgálatot egybevető metaanalízisében a negatív érzelmek finomabb megkülönböztetése gyengén, de egyöntetűen kisebb arányú káros viselkedéssel (mértéktelen ivás, önsértés, a kezelés elutasítása) járt együtt (r = −0,15). Ez klinikai és nem klinikai mintában is igaz volt, és a negatív hangulat szintjétől sem függött.
 
 [magyarázat] Fontos pontosítás: a kapcsolat nem erős, és sok vizsgálat egy időpontban vagy rövid ideig mér. Nem jelenti, hogy aki több érzelemszót használ, az automatikusan jobban kezeli magát. Azt viszont jelezheti, hogy ahol a feszültségnek van „neve”, ott kisebb az esély, hogy a legközelebbi kéznél lévő megoldás vigye el.
 
-Egy másik kapcsolódó terület az érzelmek megnevezése. Lieberman és munkatársai agyi képalkotó vizsgálatukban azt találták, hogy az érzelmi ingerek megnevezése csökkentette az amygdala aktivitását. Egy későbbi, négy vizsgálatból álló sorozatban az érzelem szavakba öntése a negatív képekre adott önbeszámolt szorongást is csökkentette, hasonlóan az újraértékeléshez és az elterelődéshez, ugyanakkor a résztvevők nem hitték, hogy a megnevezés segítene, és a pozitív képeknél a kellemes érzés is gyengült. Ez azt jelzi, hogy a megnevezés általános tompító hatású lehet, nem csak a kellemetlent csillapítja.
+Rokon terület az érzelmek megnevezése. Lieberman és munkatársai képalkotó vizsgálatában az érzelmi ingerek megnevezése mérsékelte az amygdala aktivitását. Egy négy vizsgálatból álló későbbi sorozatban az érzelem szavakba foglalása a negatív képekre adott, önbeszámolt szorongást is csökkentette, hasonlóan az újraértékeléshez és az elterelődéshez; a résztvevők mégsem hitték, hogy a megnevezés segítene, a pozitív képeknél pedig a kellemes érzés is gyengült. Úgy tűnik, a megnevezés általában tompít, nem csupán a kellemetlent.
 
 Kircanski és munkatársai pókfóbiás résztvevőknél azt látták, hogy a szembenézés közben végzett érzelemmegnevezés egy héttel később kisebb bőrvezetési választ adott, bár az önbeszámolt félelem nem változott. Niles és munkatársai nyilvános beszédtől félő résztvevőknél hasonlót figyeltek meg: akik több szót használtak, azoknál nagyobb volt a fiziológiai aktiváció csökkenése, a saját beszámolókban viszont nem találtak különbséget.
 
@@ -54,7 +54,7 @@ Kircanski és munkatársai pókfóbiás résztvevőknél azt látták, hogy a sz
 
 ## Honnan alakulhat ki {d}
 
-Hogy nálad mi áll a háttérben, azt innen nem lehet tudni; az alábbi útvonalak mind csak lehetőségek, akár együtt, akár egyik sem.
+Hogy nálad mi áll a háttérben, azt ebből nem tudhatjuk. A következő szálak puszta lehetőségek; igaz lehet több is, vagy egy sem.
 
 [modell] Az első útvonal a szókincs és a fogalmak. Az érzelemfogalmak nem kész állapotban jönnek: tanulni kell őket, főleg abból, hogy mások megnevezik, mit látnak rajtad. „Látom, hogy csalódott vagy.” Ha ilyen mondatokat keveset hallottál, az érzéseid könnyebben maradhattak egy közös „rossz” alatt.
 
@@ -62,9 +62,9 @@ Hogy nálad mi áll a háttérben, azt innen nem lehet tudni; az alábbi útvona
 
 [magyarázat] Ennek alapján a tisztánlátás részben tanulható és gyakorolható, és a változatos élet is táplálhatja. Ez nem azt jelenti, hogy akinek kevés volt a lehetősége, az „hiányos”: más úton, később is bővülhet.
 
-[modell] A második útvonal a testi jelek értelmezése. Ahhoz, hogy az érzésnek nevet adjunk, a testi jeleket (szívdobogás, gyomorszorítás) valamilyen érzelemhez kell kapcsolnunk, és ez szintén tanulás eredménye. Brewer és munkatársai szerint az alexitímia (az érzelmek azonosításának és leírásának nehézsége) összefügghet a testi jelek általánosabb félreértésével, vagyis nem csak az érzelmi szavak hiánya a gond. Gaggero és munkatársai 814 fős, három országból származó mintáján az alexitímia az érzések azonosításának és leírásának nehézségével kapcsolódott legszorosabban össze a testi jelek önbeszámolt észlelésével.
+[modell] A másik szál a testi jelek értelmezése. Mielőtt nevet adnánk egy érzésnek, a testi jeleket (szívdobogás, gyomorszorítás) hozzá kell kötnünk valamilyen érzelemhez, és ez is tanult. Brewer és munkatársai szerint az alexitímia (az érzelmek azonosításának és leírásának nehézsége) a testi jelek tágabb félreértésével is összefügghet, tehát nemcsak az érzelmi szavak hiányzanak. Gaggero és munkatársai 814 fős, háromországos mintáján az alexitímia az azonosítás és a leírás nehézségén át kapcsolódott a legerősebben a testi jelek önbeszámolt észleléséhez.
 
-[magyarázat] A harmadik útvonal a környezet reakciója. Ha az érzések megnevezése gúnyt, elhárítást vagy bagatellizálást váltott ki („nem kell ebből ügyet csinálni”), a gyerek megtanulhatta, hogy érdemesebb nem is tudni róla. Ditzer és munkatársai 99 minta metaanalízise szerint a gyermekkori bántalmazás és elhanyagolás összefügg a felnőttkori alexitímiával (r = 0,23), különösen az érzelmi bántalmazás és elhanyagolás, ugyanakkor nem mindenkinél alakul így. Koelen és munkatársai súlyos szomatoform zavarban szenvedő betegeknél kötődési mintákat és érzelmi azonosítási nehézséget kötöttek össze.
+[magyarázat] A harmadik szál a környezet válasza. Ha az érzés kimondása gúnyt, elhárítást vagy lekicsinylést hozott („nem kell ebből ügyet csinálni”), a gyerek arra juthatott, hogy jobb, ha nem is tud róla. Ditzer és munkatársai 99 mintát átfogó metaanalízisében a gyermekkori bántalmazás és elhanyagolás összefüggött a felnőttkori alexitímiával (r = 0,23), leginkább az érzelmi bántalmazás és elhanyagolás, de nem mindenkinél alakul így. Koelen és munkatársai súlyos szomatoform zavarban szenvedő betegeknél a kötődési mintákat és az érzelmi azonosítás nehézségét hozták kapcsolatba.
 
 [magyarázat] Mindez csoportátlag, nem életrajz. Lehet, hogy semmi közük nincs az eseményeidhez. A negyedik út a pillanatnyi állapot: kimerültség, tartós szorongás, lehangoltság vagy nagy változás idején az érzések hajlamosak összemosódni, és ez egy nehezebb időszak után magától is rendeződhet.
 
@@ -130,23 +130,23 @@ Az egyik legmakacsabb kör az, hogy a tisztázatlan érzés miatt kudarcnak érz
 
 **Megnevezés és észrevétel.** A tudatosság-terület azt kérdezi, jut-e figyelem a belső jelre; ez a terület azt, hogy a jelnek van-e neve, és érted-e. A kettő külön mozog: lehet, hogy sokat figyelsz és mégsem érted, és az is, hogy gyorsan címkézel, miközben alig néztél oda.
 
-**Alexitímia.** A Torontói Alexitímia Skála az érzések azonosításának és leírásának nehézségét méri, és ez a DERS tisztánlátásával rokon. Bagby és munkatársai áttekintése szerint a TAS-20 huszonöt év alatt összességében megbízhatónak és érvényesnek bizonyult, viszont Preece és munkatársai 508 felnőttnél azt találták, hogy a TAS-20 „érzések azonosításának nehézsége” része erősen összefonódik az aktuális lelki distresszel, nem csak az alexitímiával. Ugyanez a figyelmeztetés a DERS három tételére is érvényes lehet: a kérdőív nem választja szét a tartós jellemzőt és az éppen aktuális feszültséget.
+**Alexitímia.** A Torontói Alexitímia Skála az érzések azonosításának és leírásának nehézségét kérdezi, ami a DERS tisztánlátásával rokon. Bagby és munkatársai áttekintése szerint a TAS-20 huszonöt év távlatában összességében megbízhatónak és érvényesnek bizonyult; Preece és munkatársai 508 felnőttnél viszont azt találták, hogy a TAS-20 „érzések azonosításának nehézsége” része szorosan összefonódik az éppen fennálló lelki distresszel, nem kizárólag az alexitímiával. Ez a figyelmeztetés a DERS három tételére is vonatkozhat: a kérdőív nem választja el a tartós vonást az aktuális feszültségtől.
 
 **Érzelmi differenciáltság (granularitás).** Ez a kutatásokban az, hogy valaki mennyire különbözteti meg a hasonló érzéseket (ideges, dühös, szomorú). Az érzések finom megkülönböztetése és a tisztánlátás kapcsolódó, de eltérő módon mérik őket: az egyik az időben ismételt naplókból, a másik egyszeri önbeszámolóból származik. Tugade és munkatársai a pozitív érzelmek pontos megkülönböztetését (pozitív granularitás) a lelki ellenálló képességgel együtt vizsgálták. Hill és Updegraff szerint a tudatos jelenlét magasabb érzelemmegkülönböztetéssel járt együtt.
 
-**Disszociáció és érzelmi tompaság.** Ha a belső világ nem bizonytalan, hanem megszűnt: nem érzel semmit, kívülről nézed magad, ködös vagy idegen minden, az más kérdés, és szakember segítségére szorulhat.
+**Disszociáció és érzelmi tompaság.** Amikor a belső világ nem zavaros, hanem eltűnt: semmit nem érzel, kívülről szemlélsz, minden ködös vagy idegen, az más jelenség, és szakemberre lehet szükség.
 
 **Depresszió és szorongás.** A tisztázatlanság együtt járhat velük, de nem azonos. Ha tartósan lehangolt vagy, vagy napok óta nem tudsz megnyugodni, az orvosi, pszichológiai kivizsgálás dolga, nem egy kérdőívé.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A sávok három tétel átlagából adódnak (2,5 és 3,5 a törés). Ezek helyi megegyezések: tudományos küszöb nincs mögöttük, hazai mintán sem tesztelték őket.
+A sávokat a három tétel átlaga határozza meg, a törésvonal 2,5 és 3,5. Helyi megegyezésről van szó: tudományos küszöb nem áll mögötte, és hazai mintán sem próbálták ki.
 
 **Kevés zavar (3–7).** A három állítás nagyrészt nem jellemző rád: többnyire tudod, mit érzel, és el tudsz igazodni benne. Érdemes tudni, hogy ez önértékelés, és a pontosság nem biztos. Ha olykor mégis hibázol (például a haragot szomorúságnak hiszed), az is természetes.
 
 **Mérsékelt zavar (8–10).** Egyes helyzetekben tudod, másokban nem. Valószínűleg bizonyos érzések (harag, szégyen, vágyakozás) könnyebben maradnak megnevezetlenek. A kérdés: melyik helyzetben vagy a leginkább elveszett?
 
-**Jelentős zavar (11–15).** Gyakran nem tudod, mit érzel, vagy összezavar. Ez nem betegség és nem hiba. Lehet, hogy mostanában különösen megterhelő időszakot élsz, vagy hosszú szokás áll a háttérben. Egyedül nehéz lehet kimozdítani, de a megnevezés tanulható, és érdemes kipróbálni a gyakorlatokat, vagy szakemberrel átbeszélni.
+**Jelentős zavar (11–15).** Sokszor nem tudod, mit érzel, vagy összezavarodsz. Ez nem betegség, nem is hiba: állhat mögötte egy különösen nehéz időszak vagy régi szokás. Egyedül nehéz megmozdítani, de a megnevezés tanulható; érdemes kipróbálni a gyakorlatokat, vagy szakemberrel átbeszélni.
 
 Az alskála értékét érdemes a tudatossággal együtt nézni: ha az egyik magas, a másik alacsony, a figyelem és az értelmezés külön dolgozik, és másra van szükség.
 
@@ -209,7 +209,7 @@ Mi látszik ebből? A második szó nem szüntette meg a feszültséget, de seg�
 
 [kérdés] Melyik érzést szoktad „idegességnek” nevezni, amikor valami más lehet mögötte?
 
-**Mit mutat a három történet együtt?** Zalán szavakat gyűjtött, Rozália kérdést kapott, Kornél egy második szót keresett. Egyikük sem „oldotta meg” az érzéseit, de mindannyian pontosabban tudták, mire reagálnak.
+**Mit mutat a három történet együtt?** Zalán szólistát épített, Rozália kérdésekkel szembesült, Kornél a második szót kereste az elsőhöz. Az érzéseiket egyikük sem „oldotta meg”, de pontosabban látták, mire reagálnak.
 
 ## Kommunikációs példák
 
@@ -223,7 +223,7 @@ Balra az, ami homály esetén kicsúszik a szádon, jobbra egy pontosabb változ
 
 ## Gyakorlatok
 
-Négy kis próba, kezelést nem pótolnak. Ha valamelyik közben elönt az érzés, eltompulsz vagy szorongani kezdesz, állj le, nézz körül, és beszélj valakivel, akiben bízol, vagy keress szakembert.
+Négy rövid kísérlet következik, kezelést nem helyettesítenek. Ha egyik közben elönt az érzés, eltompulsz vagy szorongani kezdesz, hagyd abba, nézz körül a szobában, és beszélj egy bizalmas emberrel vagy keress szakembert.
 
 ### 1. Szógyűjtemény
 
@@ -259,7 +259,7 @@ Egy megbízható emberrel mondd ki egyszer egy héten: „Szerintem ez inkább .
 
 ## Mikor érdemes segítséget kérni?
 
-Egy-egy napon természetes, hogy nem találod a szavakat. Szakemberhez akkor érdemes fordulni, ha hetek óta nem érted, mi zajlik benned, és ettől romlik az alvásod, a munkád vagy a kapcsolatod, ha az érzéseid többnyire indulatként törnek ki, vagy ha üresség, tompaság vesz körül. Ha felmerül, hogy nem akarsz élni, vagy kárt tennél magadban, még ma beszélj valakivel; a 116-123-as Lelki Elsősegély-vonal hívható, azonnali veszélyben a 112.
+Hogy néha nem találod a szavakat, teljesen természetes. Szakemberhez akkor fordulj, ha hetek óta nem érted, mi zajlik benned, és ez az alvásodat, a munkádat vagy a kapcsolatodat is rontja; ha az érzéseid főleg indulatként robbannak ki; vagy ha üresség, tompaság vesz körül. Ha az a gondolat jön, hogy nem akarsz élni, vagy kárt tennél magadban, még ma beszélj valakivel: hívhatod a 116-123-as Lelki Elsősegély-vonalat, azonnali veszélyben a 112-t.
 
 ## Szakirodalom és korlátok {d}
 
@@ -267,4 +267,4 @@ Egy-egy napon természetes, hogy nem találod a szavakat. Szakemberhez akkor ér
 
 A vizsgálatok jelentős része rövid, egyetemista vagy klinikai mintán készült, sokszor egy időpontban mért, és csoportátlagot ad. A megnevezés hatásáról szóló kísérletek főként testi választ vizsgáltak, az önbeszámolt eredmények sokszor elmaradtak. A gyakorlatok hatását a kutatások nem igazolják.
 
-A három állítás magyar szövege helyben készült, visszafordítás és hazai adat nélkül. A vágópontok megegyezések. Szakpszichológus nem olvasta át. Az érték nem diagnózis, és nem jelzi, mi vezetett idáig. Ha a bizonytalanság hetek óta húz le, vagy bántani akarnád magad, kérj időpontot háziorvoshoz vagy pszichológushoz; krízisben a 116-123-at hívd, azonnali életveszélyben a 112-t.
+A három állítás magyar szövege itt készült, visszafordítás és hazai adat nélkül. A vágópontok megegyezések, szakpszichológus nem nézte át őket. Az érték nem diagnózis, és azt sem mutatja, mi vezetett idáig. Ha a bizonytalanság hetek óta lehúz, vagy bántani akarnád magad, kérj időpontot háziorvoshoz vagy pszichológushoz; krízisben a 116-123 hívható, azonnali életveszélyben a 112.

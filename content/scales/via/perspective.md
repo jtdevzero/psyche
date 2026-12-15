@@ -22,7 +22,7 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-A skála három tételből áll, és az „Bölcsesség / perspektíva” erősséget a saját beszámolódon keresztül közelíti meg: az emberek gyakran kérnek tőled tanácsot fontos kérdésekben, képes vagy a nagy összefüggéseket látni, és a tapasztalataidból értékes tanulságokat vonsz le. Fordított tétel nincs, ötfokú skálán válaszolsz (nem, inkább nem, néha, gyakran, nagyon), a három válasz összege adja a pontszámot.
+Három tételen át a „Bölcsesség / perspektíva” erősséget a saját leírásodon keresztül nézi: kérnek-e tőled tanácsot nagy kérdésekben, látod-e az összefüggéseket, és szoktál-e a tapasztalataidból tanulságot kihozni. Fordított tétel nincs. Ötfokú skálán válaszolsz (nem, inkább nem, néha, gyakran, nagyon), és a három válasz összege adja a számot.
 
 A repóban futó változat rövidített, helyi, modell-alapú tételkészlet: a VIA-IS hivatalos eszközzel való egyezést nem állítom, a magyar szöveg validációját nem találtam. A nagy mintákon végzett faktorelemzések a hivatalos, hosszabb kérdőívre vonatkoznak. McGrath (2014) 458 998 amerikai felnőtt válaszain az eredeti hat erényt nem erősítette meg egyértelműen, öt tényezős második szintű megoldást talált, Ng és mtsai (2017) pedig 447 573 fős mintán hat erényt és egy általános pozitivitás-tényezőt írtak le. Három tétel mellett ezek az eredmények csak távoli háttérként használhatók.
 
@@ -40,7 +40,7 @@ Az eredmény nem mutatja meg, hogy a tanácsaid jók-e, hogy mások valóban bö
 
 ## Honnan alakulhat ki {d}
 
-Hogy nálad miből lett a rálátás, azt három tétel nem árulja el; az alábbi utak együtt is működhettek, vagy egyik sem a tiéd.
+Három kérdésből nem derül ki, nálad hogyan alakult ki a rálátás. A következő utak összeadódhattak, de az is lehet, hogy egyik sem illik rád.
 
 [modell] Egy útvonal a nehézségeken keresztül vezet: aki sok változást, veszteséget vagy váltást élt meg, korán megtanulhatta, hogy a dolgok nem egy síkban léteznek. Egy másik a figyelő szerep: a családban vagy a baráti körben te voltál az, aki közvetített, hallgatott, és később ez tanácsadói szerepre váltott. Egy harmadik a szándékos tanulás, olvasás, beszélgetés mentorral vagy terápiás út.
 
@@ -64,7 +64,7 @@ Ha a bölcs szerep hozta a megbecsülést, ott lappanghat az a szükséglet, hog
 
 A perspektíva akkor jön elő, ha valaki tanácsot kér, ha vitát kell közvetíteni, nagy döntés előtt, vagy egy váratlan fordulat után. Akkor szorul háttérbe, ha te vagy az érintett, ha fáradt vagy, vagy ha nincs időd gondolkodni.
 
-[modell] Megküzdési minták. *Elkerülés:* kerülöd a saját nehéz döntéseidet, mert másokéval úgyis sokat foglalkozol. *Behódolás:* mindenkinek igazat adsz, mert látod mindkét oldalt, és végül nem döntesz. *Túlkompenzálás:* tanácsot osztogatsz ott is, ahol senki nem kérte.
+[modell] Megküzdési minták. *Elkerülés:* a saját nehéz döntéseid helyett inkább másokéval foglalkozol. *Behódolás:* mindenkinek igazat adsz, mivel mindkét oldalt látod, így végül nem döntesz. *Túlkompenzálás:* ott is tanácsot adsz, ahol nem kérték.
 
 Fenntartó kör: a segítő szerep elismerést hoz, az elismerés megerősíti a szerepet, a saját kérdéseid háttérbe szorulnak, és a hiányérzet csendben nő.
 
@@ -98,9 +98,9 @@ Fenntartó kör: a segítő szerep elismerést hoz, az elismerés megerősíti a
 
 Az alábbi három tartomány csak olvasási segítség: a 3–15 közötti összegre házilag húztam őket, népességi adat nem áll mögöttük, a felület pedig a huszonnégy erősség egymáshoz mért sorrendjét mutatja.
 
-**Alacsony (3–7).** Ritkán érzed, hogy tanácsot kérnek tőled, vagy a nagy képet nehezen látod. Ez nem hiány, lehet, hogy a gyakorlati, közvetlen gondolkodás áll közelebb hozzád.
+**Alacsony (3–7).** Ritkán fordulnak hozzád tanácsért, vagy nehezen állsz át a nagy képre. Nem feltétlenül hiány: lehet, hogy a gyakorlatias, közvetlen gondolkodás áll közelebb hozzád.
 
-**Közepes (8–11).** Egyes területeken magabiztos a rálátásod, máshol bizonytalan. Ez a leggyakoribb, legrugalmasabb tartomány.
+**Közepes (8–11).** Van, ahol biztosan látsz rá a dolgokra, van, ahol bizonytalanabbul. Ez a legnagyobb, legrugalmasabb sáv.
 
 **Magas (12–15).** Úgy érzed, jó rálátásod van, és mások is hozzád fordulnak. Érdemes megnézni, a saját élethelyzetedben is működik-e ez, és van-e, aki neked ad tanácsot.
 
@@ -136,7 +136,7 @@ Rita az idősebb kollégák kedvence, mert nyugodt marad. Közben otthon éjjel 
 
 Rita elmegy egy szupervíziós csoportba.
 
-[kérdés] Mi akadályoz abban, hogy te is kérj?
+[kérdés] Mi tart vissza attól, hogy te is tanácsot kérj?
 
 ### Tódor, 67 éves, nyugdíjas tanár
 
@@ -162,7 +162,7 @@ Tódor hetente egyszer csak kérdez, tanácsot nem ad.
 
 ## Gyakorlatok
 
-Kis kísérletek, egyik sem kötelező. Ha bármelyik felkavar, tedd le, és mondd el valakinek, akiben bízol.
+Apró próbák, egyik sem kötelező. Ha valamelyik felkavar, hagyd félre, és meséld el egy bizalmas embernek.
 
 ### 1. A harmadik személy
 
@@ -202,4 +202,4 @@ Válassz egy döntést, amin töprengsz, és írd meg a tanácsot, amit mástól
 
 [magyarázat] A bölcs érvelésről szóló kísérletek hosszabb, más eszközzel mért helyzetekre vonatkoznak, nem a három tételes önértékelésre, ezért a kettő között csak óvatos kapcsolat húzható. A túlzott távolságtartásról és a segítő szerep árnyoldalairól szóló részek [modell] jellegűek, kutatási forrás nélkül.
 
-Három tételből jellem nem olvasható ki. A magyar változat validációját nem találtam, a tartományhatárok házi megállapodások, és a fejezetet szakember nem nézte át. Ha a magányos döntések, a hosszan tartó lehangoltság vagy az érzéketlen kívülállás nyomaszt, pszichológus segíthet. Elviselhetetlen éjszakán hívhatod a 116-123-at (Lelki Elsősegély), közvetlen veszélyben pedig a 112-t.
+Három kérdésből egy ember jelleme nem olvasható ki. A magyar változat validálását nem találtam, a sávhatárok az app saját döntései, és szakember a fejezetet nem látta. Ha egyedül hozott döntések, hosszan tartó lehangoltság vagy a mások ügyeitől való érzéketlen távolság terhel, pszichológus tud segíteni. Ha egy éjszaka elviselhetetlenné válik, a Lelki Elsősegély 116-123-as száma hívható, közvetlen veszélyben a 112.

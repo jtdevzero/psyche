@@ -21,12 +21,14 @@ jobs:
           node tests/crisis-test.mjs
           node tests/backup-large-test.mjs
           node tests/content-audit-test.mjs
+          node tests/content-lint-test.mjs
           node tests/verify-sources-test.mjs
           node tests/therapist-test.mjs
           node tests/ysq-extra-test.mjs
           node tests/result-board-test.mjs
           node tools/build-index.mjs --check
           node tools/content-audit.mjs --check
+          node tools/stamp-sw.mjs --check
       # A hálózati forrásellenőrzés tájékoztató: a webes források botokat tilthatnak. A kapu a "kész" fejezetekre a content-audit.
       - run: node tools/verify-sources.mjs
         continue-on-error: true

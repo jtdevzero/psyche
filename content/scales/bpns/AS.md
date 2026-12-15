@@ -18,7 +18,7 @@ updated: 2026-12-15
 
 [magyarázat] Fontos, hogy ez a kielégülés oldala. A frusztrációt külön skála méri, és a kettő nem egymás tükörképe: lehetsz sokszor szabad és közben nyomás alatt is.
 
-[kérdés] Mikor volt utoljára olyan órád, amelyet senki kedvéért nem töltöttél úgy, ahogy?
+[kérdés] Mikor töltöttél utoljára egy órát úgy, hogy semmi sem kényszerített, és senkinek sem akartál megfelelni?
 
 ## Mit mér a skála, és mit nem {d}
 
@@ -26,7 +26,7 @@ A négy állítás egyetlen élményt fog körül: a tetteim az enyémek. Az egy
 
 Négy tételből nem lehet részletes képet rajzolni. Ez a skála egy általános, életre vonatkozó benyomást rögzít, nem azt, hogy a munkádban, a párkapcsolatodban vagy a tanulmányaidban külön-külön mekkora a szabadságod. Egyetlen válasz is látványosan elmozdítja az átlagot, és más napon máshogy jelölnéd.
 
-Ami kimarad: az, hogy jól döntöttél-e, hogy valóban volt-e más út, és hogy mekkora kényszer fogja körül az életedet. A függetlenséggel sem azonos, hiszen aki egyetért egy közösség szabályaival, azokat is a magáénak élheti meg. A sávhatárokat (2,5 alatt, 2,5–3,4, 3,5-től) mi választottuk, nincs mögöttük publikált érték. A magyar változat validációját nem találtam. Az olasz változaton végzett vizsgálat (Liga és mtsai, 2020) szerint a hat skála külön is kezelhető, ez azonban nem a te pontszámodról szól.
+Kimarad belőle, hogy jól döntöttél-e, volt-e valódi alternatíva, és mekkora külső kényszer vesz körül. Nem azonos a függetlenséggel sem: aki egyetért egy közösség szabályaival, azokat is sajátjaként élheti meg. A sávhatárokat (2,5 alatt, 2,5–3,4, 3,5-től) mi húztuk meg, publikált érték nincs mögöttük, és a magyar változat validálását sem találtam. Az olasz változaton Liga és munkatársai (2020) azt vizsgálták, hogy a hat skála külön is kezelhető, de ez a te számodra nem következtethető ki.
 
 ## Hogyan működik {d}
 
@@ -110,9 +110,9 @@ A fenntartó kör pozitív irányban így épül: egy választás, amely beváli
 
 A négy válasz átlagát nézzük. A határokat mi vettük fel, nem klinikai értékek.
 
-**Alacsony (2,5 alatt).** Ritkán érzed úgy, hogy a tetteid a tieid. Mögötte állhat nagy külső teher, de az is, hogy szigorúan jelöltél.
+**Alacsony (2,5 alatt).** Gyakran úgy érzed, hogy a tetteid nem egészen a tieid. Állhat mögötte nagy külső teher, de az is, hogy magadnál szigorúan ítéltél.
 
-**Közepes (2,5–3,4).** Egyes területeken szabad vagy, másokon kevésbé. Érdemes szétszedni.
+**Közepes (2,5–3,4).** Van, ahol szabadnak érzed magad, van, ahol kevésbé; ezt érdemes területenként szétbontani.
 
 **Magas (3,5-től).** Többnyire a saját utadat követed. Ez erősség, de ha a frusztráció skála is magas, a kép árnyaltabb.
 
@@ -120,7 +120,7 @@ Egyik sáv sem minősít; az a fontos, mi mozdítható benned és körülötted.
 
 ## Esetek
 
-A három szereplő kitalált, a helyzeteik azt szemléltetik, hogy a szabadság élménye hányféleképp épülhet fel. A tiéd más lehet.
+Nem létező emberek következnek: azt mutatják, hányféle úton épülhet fel a szabadság élménye. A te utad eltérhet tőlük.
 
 ### Réka, 38 éves, könyvelő
 
@@ -150,7 +150,7 @@ Egy évfolyamtársa megjegyzi:
 
 Mit érdemes megfigyelni? A kielégülés egy kicsi, de valódi területről indul, és nem kell hozzá az egész élet átrendezése.
 
-[kérdés] Mi az az egy dolog az elmúlt héten, amiért nem kaptál jutalmat, mégis megtetted?
+[kérdés] Mit tettél a múlt héten pusztán azért, mert számodra fontos volt, és senki nem jutalmazta?
 
 ### Ottó, 61 éves, vezető mérnök
 
@@ -161,7 +161,7 @@ Ottó évtizedekig vezetett egy csapatot, és nyugdíj előtt azon kapja magát,
 > „Nem tudom, mit akarok csinálni, ha senki nem mondja meg.”
 > „Majd kiderül, ha van rá időd.”
 
-Mit érdemes megfigyelni? Az autonómia nem csak kapott szabadság, hanem gyakorlat is: tanulni kell, hogyan válassz.
+Az autonómia nemcsak engedély, hanem gyakorlás is: a választást tanulni kell.
 
 [kérdés] Mit választanál, ha holnap senki nem várna el tőled semmit?
 
@@ -176,7 +176,7 @@ Mit érdemes megfigyelni? Az autonómia nem csak kapott szabadság, hanem gyakor
 
 ## Gyakorlatok
 
-Egymás nélkül is működő, kis próbák. Ha bármelyik nyugtalanságot hoz, tedd le, és mondd el valakinek, akiben bízol.
+Kicsi, egymástól független próbák. Ha egyik nyugtalanít, ne erőltesd, hanem beszélj róla azzal, akiben megbízol.
 
 ### 1. Saját igen
 
@@ -188,7 +188,7 @@ Este írd le egy dolgot, amit aznap szívesen tettél. Mellé: miért vállaltad
 
 ### 2. Szabad szerda
 
-*Mire jó:* az érdeklődés követésére. *Ráfordítás:* egy hónap, hetente egy óra.
+*Mire jó:* az érdeklődésed követésére. *Mennyi időt kér:* egy hónapig heti egy órát.
 
 Foglalj le heti egy órát egy olyan tevékenységre, amelyet semmilyen elvárás nem indokol.
 
@@ -212,10 +212,10 @@ Egy aktuális helyzetnél írj fel két lehetséges utat, még ha az egyik való
 
 ## Mikor érdemes segítséget kérni?
 
-Kevés szabadságélmény még nem kór. Beszélj szakemberrel, ha hetek óta üres a hétköznapod, ha minden döntés megbénít, vagy ha a kedvtelenség már az alvásodat, az étkezésedet vagy a kapcsolataidat is megváltoztatta. Ha elviselhetetlen a helyzet, vagy önsértésre gondolsz, ne maradj egyedül: a 116-123-as Lelki Elsősegély számán segítenek, közvetlen veszélynél pedig a 112-t hívd.
+A kevés szabadságérzet önmagában nem betegség. Beszélj szakemberrel, ha hetek óta üresnek érzed a napjaidat, ha minden döntés megbénít, vagy ha a kedvtelenség az alvásodat, az étkezésedet vagy a kapcsolataidat is érinti. Ha tarthatatlan a helyzet, vagy önsértés jár a fejedben, ne egyedül viseld: a Lelki Elsősegély 116-123-as száma segít, közvetlen veszélyben a 112 hívható.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Alapok: az interperszonális támogatás és az alapszükségletek metaanalitikus összefüggései (Slemp és mtsai, 2024), a hat skála szerkezete és a kielégülés–frusztráció elkülönülése (Liga és mtsai, 2020; Józefacka és mtsai, 2026). Az eredeti skála Chen és munkatársai 2015-ös közleménye; ezt PubMedben nem találtam meg, ezért forrásként nem listázom.
+[kutatás] A fejezet alapja a támogató környezet és az alapszükségletek összefüggéseit összegző metaanalízis (Slemp és mtsai, 2024), valamint a hat skála szerkezetét és a kielégülés–frusztráció szétválását vizsgáló munkák (Liga és mtsai, 2020; Józefacka és mtsai, 2026). Az eredeti skálát Chen és munkatársai 2015-ben közölték; ezt PubMedben nem találtam meg, ezért nem szerepel a forráslistán.
 
-Korlátok. A szöveg helyi fordítás, hazai normaadat nincs, a magyar validációt nem találtam. Négy állításból durva kép születik, a sávokat nem szakember jelölte ki. Nem diagnózis, és nem azt mondja meg, hogyan élj. A hivatkozott vizsgálatok csoportra vonatkoznak, többnyire egyetlen időpontban mértek. Ha tartósan elnyomottnak érzed magad, fordulj háziorvoshoz vagy pszichológushoz.
+Korlátok. Helyi fordításról van szó, hazai normák nincsenek, magyar validálást nem találtam. Négy állításból csak durva kép rajzolódik ki, és a sávokat nem szakember jelölte ki. Ez nem diagnózis, és nem útmutató az életvitelhez. A felhasznált vizsgálatok csoportokról szólnak, és többnyire egyszeri méréseken alapulnak. Ha hosszabb ideje nyomottnak érzed magad, háziorvos vagy pszichológus tud segíteni.

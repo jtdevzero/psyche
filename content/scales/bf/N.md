@@ -12,11 +12,11 @@ updated: 2026-12-15
 
 ## Röviden {r}
 
-[példa] Egy rövid üzenetet kapsz a főnöködtől: „Holnap beszéljünk.” A válasz előtt a gyomrod összeszorul, és a következő órákban végigpörgeted, mi lehet a baj. Este kiderül, hogy a jövő heti prezentációról akart egyeztetni. A feszültség elmúlik, de a testedben még sokáig ott marad.
+[példa] A főnököd három szót küld: „Holnap beszéljünk.” Összerándul a gyomrod, és órákig pörgeted, mi lehet a baj. Estére kiderül, hogy a jövő heti prezentációról van szó. A feszültség oldódik, a testedben viszont még sokáig nyoma marad.
 
 [modell] A neuroticizmus az Öt Faktor modell azon dimenziója, amely az érzelmi reaktivitást írja le: mennyire hajlamos a rendszered erősen és tartósan válaszolni fenyegetésre, veszteségre vagy frusztrációra szorongással, szomorúsággal, dühvel vagy szégyennel. Magas pontszámnál az érzelmek gyorsabban és erősebben jelentkeznek, és lassabban csillapodnak. Alacsony pontszámnál (érzelmi stabilitás) a stressz kisebb hullámokat vet, és hamarabb nyugszik.
 
-Az eredmény nem betegséget és nem gyengeséget jelez: az érzékeny riasztórendszer előny is, ha valódi veszélynél szól. A tartomány összpontszáma 12 és 60 között van, és itt a magasabb szám nagyobb érzelmi reaktivitást jelent; a sávokat a felület saját megállapodásai adják.
+Az eredmény nem betegséget és nem gyengeséget mutat: az érzékeny riasztórendszer előnyt is jelent, ha valódi veszélynél szól. Az összeg 12 és 60 között mozog, a magasabb érték nagyobb érzelmi reaktivitást takar, a sávhatárokat pedig a felület saját döntései adják.
 
 [magyarázat] A neuroticizmus nem azonos a pszichiátriai diagnózisokkal, de statisztikai kapcsolat áll fenn közöttük, ezért érdemes komolyan venni, ha tartósan megterhel.
 
@@ -26,7 +26,7 @@ Az eredmény nem betegséget és nem gyengeséget jelez: az érzékeny riasztór
 
 Ennek a tartománynak hat területe van, mindegyikhez két tétel: szorongás, harag, lehangoltság, társas zavarba jövés, mértéktelenség és sebezhetőség stresszben. Az 1–5-ös válaszokból 12–60 pont adódik; a fordított pólus az érzelmi stabilitás.
 
-A kérdőív az IPIP szerkezetén alapuló rövid változat, nem a hivatalos NEO-sor; a magyar mondatokat nem validálták. A 22–30–42–50-es határok belső konvenciók, nem mutatják, hol állsz a lakosságban.
+Rövid kérdőívről van szó, amely az IPIP felépítését követi, és nem a hivatalos NEO-sor; a magyar mondatok validálása nem történt meg. A 22–30–42–50-es határok belső megegyezések, és nem árulják el, hol helyezkedsz el a lakosságban.
 
 Nem diagnosztikus eszköz: nem állapítja meg, hogy szorongásos zavarod vagy depressziód van-e. Hangulat, élethelyzet és fáradtság is módosíthatja: egy nehéz héten kitöltve magasabb pontszám adódhat. Ha a kérdések olvasása közben tartós lehangoltságot, reménytelenséget vagy önsértő gondolatot érzel, azt komolyan kell venni, és külső segítséget érdemes kérni. Ennek módjáról a fejezet végén írok.
 
@@ -40,7 +40,7 @@ A reaktivitás nem csak az érzés: a figyelem is a lehetséges veszély felé f
 
 [kutatás] Lahey 2009-es áttekintése szerint a neuroticizmus a negatív érzelmekkel való reagálás viszonylag állandó hajlama fenyegetésre, frusztrációra vagy veszteségre. A szerző szerint számos testi és lelki zavar megbízható korrelátuma és előrejelzője, a komorbiditásé és az egészségügyi szolgáltatások igénybevételéé is, és valószínűleg az életminőséggel és a hosszú élettel is összefügg.
 
-[magyarázat] Ez nem azt jelenti, hogy a magas pontszám betegséget jelent. A kapcsolatok statisztikai összefüggések, és sokan magas pontszámmal is jól élnek. Azt jelzi, hogy a neuroticizmus az egészség szempontjából fontos vonás, ezért kiemelt figyelmet érdemel.
+[magyarázat] A magas pontszám ettől még nem betegség. Statisztikai összefüggésekről van szó, és sokan magas értékkel is jól élnek. Annyit mond, hogy az egészség szempontjából a neuroticizmus fontos vonás, ezért megérdemel külön figyelmet.
 
 ## Honnan alakulhat ki {d}
 
@@ -54,11 +54,11 @@ A profilod kialakulásáról a kérdőív nem szól. Az alábbi lehetőségek ke
 
 [modell] Az elméletek szerint a neuroticizmust erősítheti a nagy érzelmi terhelés, a kiszámíthatatlan vagy kritikus környezet, a tartós stressz, a biztonság hiánya vagy a példa, ahol a környezet maga is szorongó volt. Csökkentheti a stabil, támogató kapcsolat, a megbízható kötődés és a kezelhető kihívások sorozata. Több út is lehetséges, és nem mindegyik alakul ki gyerekkorban.
 
-[kutatás] A személyiség életpályáját vizsgáló metaanalízis (92 minta, Roberts és mtsai, 2006) az érzelmi stabilitás emelkedését főleg a 20–40 éves korra tette; az átlagos neuroticizmus tehát csökken, de az egyéni utak eltérhetnek.
+[kutatás] Roberts és munkatársai (2006) 92 mintára épülő, életpályát követő metaanalízise az érzelmi stabilitás növekedését elsősorban a 20–40 éves korra helyezte. Az átlagos neuroticizmus tehát csökken, az egyéni pályák azonban eltérhetnek.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A neuroticizmushoz a biztonság és a nyugalom szükséglete kapcsolódik: az a tapasztalat, hogy a feszültség elmúlik, és van, aki segít kibírni.
+A neuroticizmus mögött a biztonság és a nyugalom szükséglete áll: az a tapasztalat, hogy a feszültség múlik, és van, aki mellett ki lehet bírni.
 
 **Megnyugtatás.** Kell, hogy legyen eszközöd és kapcsolatod, amely csökkenti a belső feszültséget.
 
@@ -98,7 +98,7 @@ A reakciót bizonytalanság, bírálat, veszteség, időnyomás, konfliktus és 
 
 [kutatás] Jeronimus és munkatársai 2016-os metaanalízise 59 hosszmetszeti vizsgálat (443 313 résztvevő) alapján azt találta, hogy a neuroticizmus nagy korrelációt mutat a későbbi szorongásos, depressziós és általános lelki distressz tünetekkel (d = 0,50–0,70). Az alapszintű tünetekre és a korábbi pszichiátriai előzményekre igazítva a kapcsolat felére csökkent (d = 0,10–0,40), de a korrigált hatás az időben alig csökkent. A szerzők szerint a magas neuroticizmus olyan kockázati konstellációt jelez, amely a kezdetet megelőzően is fennáll.
 
-[magyarázat] Ez statisztikai összefüggés, és nem jelenti, hogy a magas neuroticizmusból biztosan lelki zavar lesz. Azt viszont mutatja, hogy az érzelemszabályozás és a stresszkezelés fejlesztése megérheti a ráfordítást.
+[magyarázat] Az összefüggés statisztikai: a magas neuroticizmusból nem következik biztosan lelki zavar. Azt viszont jelzi, hogy az érzelemszabályozás és a stresszkezelés fejlesztése megtérülhet.
 
 ## Életterületek
 
@@ -126,9 +126,9 @@ A reakciót bizonytalanság, bírálat, veszteség, időnyomás, konfliktus és 
 
 ## Megkülönböztetés
 
-**Szorongásos zavarok.** A zavar tartós, kontrollálhatatlan szorongás, amely a mindennapi életet akadályozza. A neuroticizmus hajlam, a zavar állapot. A kettő összefügg, de nem azonos.
+**Szorongásos zavarok.** A zavarban a szorongás tartós, nem uralható, és a mindennapokat gátolja. A neuroticizmus hajlam, a zavar állapot: kapcsolódnak, de nem ugyanazok.
 
-**Depresszió.** A tartós lehangoltság, érdektelenség, energia- és alvászavar klinikai kép, amelyet szakember tud megítélni. A neuroticizmus magasabb lehet depresszió alatt, és csökkenhet a gyógyulás után. Kotov és munkatársai 2010-es metaanalízise (175 vizsgálat) szerint minden elemzett diagnosztikai csoportban magas volt a neuroticizmus (átlagos d = 1,65), és a legerősebb kapcsolat az összes vonás közül ezzel adódott.
+**Depresszió.** A tartós lehangoltság, az érdektelenség, az energia- és alvászavar klinikai kép, amelyet szakember tud megítélni. Depresszió idején a neuroticizmus magasabb lehet, gyógyulás után csökkenhet. Kotov és munkatársai (2010, 175 vizsgálat) metaanalízisében minden elemzett diagnosztikai csoportban magas volt a neuroticizmus (átlagos d = 1,65), és az összes vonás közül ezzel mutatkozott a legerősebb kapcsolat.
 
 **Érzelemszabályozási nehézség.** A neuroticizmus a reaktivitás mértéke; az érzelemszabályozás azt írja le, mit teszel vele. Két azonos pontszámú ember szabályozása különbözhet.
 
@@ -146,13 +146,13 @@ A magasabb összpontszám (12–60) nagyobb reaktivitást jelent. A 30 alatti, 3
 
 **Közepes (31–42).** A tipikus tartomány. Vannak hullámok, amelyek a helyzettől és a fáradtságtól függenek.
 
-**Magas (43 fölött).** Emelkedett érzelmi reaktivitás. Az aggodalom, a düh vagy a szomorúság erősebben és tovább tart. Ez nem hiba és nem diagnózis, de érdemes tudatosan foglalkozni vele.
+**Magas (43 fölött).** Fokozott érzelmi reaktivitás: az aggodalom, a düh vagy a szomorúság erősebb, és tovább marad. Nem hiba, nem diagnózis, mégis megéri tudatosan foglalkozni vele.
 
 Ha a magas pontszám mellett tartós lehangoltság, kimerültség, alvászavar vagy reménytelenség is jelen van, érdemes szakemberrel beszélni.
 
 ## A neuroticizmus hat aspektusa
 
-A hat terület csak szemléltetés: két tételből nem lehet megbízható részpontot számolni.
+A hat terület kizárólag illusztráció, mert két tétel nem ad megbízható részpontot.
 
 **Szorongás.** Az aggódás és a feszültség gyakorisága.
 
@@ -172,7 +172,7 @@ A kutatások szerint a neuroticizmus nem állandó, és kezelhető.
 
 [kutatás] Egy 2017-es, 207 vizsgálatot összegző áttekintés (Roberts és mtsai) szerint a beavatkozások 24 hét alatt átlagosan d = 0,37 változást hoztak a személyiségmérőkben; a legtöbbet az érzelmi stabilitás mozdult, és a szorongásos zavarral kezeltek változtak a legtöbbet, a szerhasználati kezelésben a legkevesebbet. A terápia típusa nem magyarázta erősen az eltérést.
 
-[magyarázat] Ez azt sugallja, hogy a terápiás és más beavatkozások csökkenthetik a reaktivitást. Csoportszintű átlag, és kezelt mintákra vonatkozik, nem biztosít egyéni garanciát.
+[magyarázat] Mindez arra utal, hogy a terápiás és egyéb beavatkozások mérsékelhetik a reaktivitást. Kezelt minták csoportátlaga ez, egyéni garancia nincs benne.
 
 **Az alapok.** Rendszeres alvás, mozgás, étkezés és kevesebb alkohol vagy koffein a stresszválasz alapját képezik. Ezek nem „kiegészítők”, hanem az érzelmi szabályozás fizikai feltételei.
 
@@ -202,7 +202,7 @@ A két folyamat rokon, de nem azonos, és másképp kezelhető.
 
 A magas érzelmi reaktivitás sokszor magányt hoz, mert az érintett nem akar tehernek tűnni. A megosztásnak azonban van módja.
 
-**Mondd el előre, mire van szükséged.** „Nem megoldást keresek, csak szeretném elmondani” vagy „Szeretném, ha megnyugtatnál.” A kettő más választ kíván.
+**Mondd ki előre, mit várnál.** „Nem megoldást keresek, csak elmondanám” vagy „Jólesne, ha megnyugtatnál.” A két helyzet más választ kér.
 
 **Válassz alkalmas időt.** A felfokozott pillanatban nehéz érthetően beszélni. Egy rövid szünet után a mondatok tisztábbak lesznek.
 
@@ -228,11 +228,11 @@ Ezek nem helyettesítik a szakmai kezelést, de az alapot teremtik meg, amelyre 
 
 ## Mikor érdemes segítséget kérni?
 
-Egy magas pontszám önmagában nem ok aggodalomra. Segítséget akkor érdemes kérni, ha a feszültség vagy a lehangoltság hetek óta nem enyhül, a munkád, a kapcsolataid vagy az alvásod romlik, gyakoriak a testi tünetek (szívdobogás, mellkasi szorítás, gyomorpanasz), a szerekhez vagy az elkerüléshez nyúlsz az érzések tompítására, vagy ha önsértő gondolat jelenik meg. Kiindulópont lehet a háziorvos, a pszichológus vagy a segélyvonal; a kérdőív nem vizsgálat.
+A magas pontszám önmagában nem aggodalomra ad okot. Segítséget akkor érdemes keresni, ha a feszültség vagy a lehangoltság hetek óta tart, a munkád, a kapcsolataid vagy az alvásod megsínyli, gyakoriak a testi tünetek (szívdobogás, mellkasi szorítás, gyomorpanasz), az érzések tompítására szerhez vagy kerüléshez nyúlsz, esetleg önsértő gondolat jelenik meg. Szóba jöhet a háziorvos, a pszichológus vagy a segélyvonal; a kérdőív nem vizsgálat.
 
 ## Esetek
 
-Dalma, Zoltán és Mária kitalált alakok, valós emberekre nem utalnak. A te utad másképp is alakulhat.
+Dalma, Zoltán és Mária képzelt szereplők, valódi emberre nem utalnak. A te utad másként is alakulhat.
 
 ### Dalma, 29 éves, jogász
 
@@ -254,7 +254,7 @@ Mit érdemes megfigyelni? A terv csökkentette a kontrollvesztés érzését, é
 
 ### Zoltán, 47 éves, vezető
 
-Zoltán gyorsan mérges lesz, ha valami nem a terve szerint megy. Utána bűntudata van, és napokig magyarázkodik. A csapata óvatosan bánik vele. Otthon a felesége azt mondja: „Úgy érzem, tojáshéjon járok.” Zoltán nem érti: úgy érzi, csak a magas mércéket követeli.
+Zoltán hamar dühbe gurul, ha valami nem a terve szerint alakul. Utána bűntudata van, és napokig magyarázkodik. A csapata óvatosan közelít hozzá. Otthon a felesége így fogalmaz: „Úgy érzem, tojáshéjon járok.” Zoltán értetlenül áll: szerinte ő csak a magas mércét követeli.
 
 [példa] Zoltánál a reaktivitás a düh felé fordul. A külső kontroll (követelés) a belső feszültség levezetése is.
 
@@ -302,11 +302,11 @@ Mondatok, amelyekkel megnevezheted az érzelmi állapotodat. Nem előírások.
 
 ## Gyakorlatok
 
-Négy kis kísérlet. Ha közben tartós reménytelenség, pánik vagy önsértő gondolat jelentkezik, ne maradj egyedül: beszélj orvossal vagy pszichológussal, hívhatod a 116-123-at, közvetlen veszélyben a 112-t.
+Négy kis próba következik. Ha közben tartós reménytelenség, pánik vagy önsértő gondolat lép fel, ne maradj egyedül: beszélj orvossal vagy pszichológussal, felhívhatod a 116-123-at, közvetlen veszélyben a 112-t.
 
 ### 1. Érzelemnapló
 
-*Cél:* az érzelmek és kiváltóik feltérképezése. *Idő:* két hét, napi öt perc.
+*Cél:* megismerni az érzelmeket és a kiváltóikat. *Idő:* két héten át napi öt perc.
 
 Naponta jegyezz fel egy erős érzést: mi történt, mit éreztél a testedben, mit gondoltál, mekkora volt az intenzitás (1–10), és mi segített.
 
@@ -314,11 +314,11 @@ Naponta jegyezz fel egy erős érzést: mi történt, mit éreztél a testedben,
 
 ### 2. Lassú kilégzés
 
-*Cél:* a testi izgalom csökkentése. *Idő:* naponta két alkalom, 3 perc.
+*Cél:* lecsillapítani a testi izgalmat. *Idő:* naponta kétszer három perc.
 
 Lélegezz be négy másodperc alatt, és lélegezz ki hat-nyolc másodperc alatt, három percen át.
 
-*Vigyázz:* ha szédülsz vagy a légzésre figyelés szorongást okoz, hagyd abba, és figyelj inkább egy külső tárgyra.
+*Vigyázz:* ha szédülsz, vagy a légzésfigyelés szorongást hoz, állj le, és inkább egy külső tárgyon tartsd a tekintetedet.
 
 ### 3. Jóslat-ellenőrzés
 
@@ -332,12 +332,12 @@ Lélegezz be négy másodperc alatt, és lélegezz ki hat-nyolc másodperc alatt
 
 *Cél:* a folyamatos rágódás korlátozása. *Idő:* két hét.
 
-Naponta jelölj ki tíz percet az aggodalmaknak. Ha máskor jelentkeznek, jegyezd fel, és halaszd a kijelölt időre.
+Szánj minden nap tíz percet az aggodalmaknak. Ha más időben törnek rád, írd fel őket, és tedd át a kijelölt idősávra.
 
-*Vigyázz:* a cél nem az aggodalom tiltása, hanem az, hogy ne uralja a napot.
+*Vigyázz:* az aggodalmat nem megtiltani akarod, csak megakadályozni, hogy uralja a napodat.
 
 ## Szakirodalom és korlátok {d}
 
 [kutatás] A szöveg nyolc forrásra támaszkodik: népegészségügyi áttekintés (Lahey, 2009), lelki zavarok (Jeronimus, 2016), gyermekkori trauma (Rosenek, 2026), klinikai diagnózisok (Kotov, 2010), életpálya és beavatkozások (Roberts, 2006 és 2017), genetika (Vukasović, 2015), jóllét (Anglim, 2020). Csoportszintű adatok, az okokat nem döntik el.
 
-Mik a határok? Rövid, modell-alapú kérdőív áll a háttérben, a fordítás nem validált, a sávok nem normák, és szakember nem olvasta át a szöveget; diagnózist nem ad. Ha a feszültség tartós, a mindennapi életedet akadályozza, vagy lehangoltság, reménytelenség vagy önsértő gondolat kíséri, fordulj háziorvoshoz, pszichológushoz vagy pszichiáterhez. A Lelki Elsősegély Telefonszolgálat (116-123) bármikor hívható, közvetlen veszélyben a 112.
+Hol vannak a határok? A mérés rövid és modellalapú, a magyar fordítást nem validálták, a sávok nem normák, a szöveget szakember nem olvasta, diagnózist pedig nem ad. Ha a feszültség tartós és akadályozza a hétköznapjaidat, vagy lehangoltság, reménytelenség, önsértő gondolat is társul hozzá, kérj időpontot háziorvosnál, pszichológusnál vagy pszichiáternél. A 116-123-as Lelki Elsősegély Telefonszolgálat bármikor hívható, közvetlen veszélyben a 112.

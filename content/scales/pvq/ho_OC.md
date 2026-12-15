@@ -22,9 +22,9 @@ updated: 2026-12-15
 
 Ez a skála három értéket von össze. Az önirányítás két tétele: új ötletekkel előállni, saját módon dolgozni, illetve maga dönteni és szabadnak lenni. Az ingerkeresés két tétele: a meglepetések és az újdonságok keresése, illetve a kalandvágy és a kockázatvállalás. A hedonizmus két tétele: jól érezni magad, kényeztetni magad, illetve megragadni a szórakozás alkalmait. Hat válaszod átlagából vonjuk ki a mind a 21 tételes átlagodat.
 
-A kérdések magyar fordítása helyi, az European Social Survey rövid formájára épül; a magyar változat hitelesítését nem találtam. Fontos, hogy a hedonizmus elméletileg a nyitottság és az önérvényesítés határán áll, így a magasabb rendű dimenzióba sorolása konvenció, amelyet más szerzők eltérően is kezelhetnek. A hat tételben két különböző témát kevered: a függetlenséget és az izgalmat. Ha az egyikben erős vagy, a másikban gyenge, az átlag eltünteti a különbséget.
+A kérdéseket magunk fordítottuk az European Social Survey rövid formája alapján, magyar hitelesítést nem találtam hozzá. A hedonizmus elméletileg a nyitottság és az önérvényesítés határán áll, így a magasabb rendű dimenzióba sorolása konvenció, amelyet más szerzők eltérően is kezelhetnek. A hat tétel két különböző témát vegyít, a függetlenséget és az izgalmat; ha az egyikben erős vagy, a másikban gyenge, az átlag elmossa a különbséget.
 
-Az viszont kimarad, hogy ténylegesen vállalsz-e kockázatot, mennyire vagy alkotó, és hogy a változást te indítod-e, vagy csak ér. A sávok szélei (−0,5 és +0,5) a felület saját döntései.
+Az viszont kimarad, hogy ténylegesen vállalsz-e kockázatot, mennyire vagy alkotó, és hogy a változást te indítod-e, vagy csak ér. A −0,5 és +0,5 körüli sávhatárokat az oldal húzta meg.
 
 ## Hogyan működik {d}
 
@@ -32,7 +32,7 @@ Az viszont kimarad, hogy ténylegesen vállalsz-e kockázatot, mennyire vagy alk
 
 [kutatás] Egy 31 országból származó összegzés (k = 91) szerint a megőrző értékek a vallási és a tekintélyt tisztelő nézetekkel álltak szorosabb kapcsolatban, mint a nyitottság értékei; kollektivista kultúrában ez erősebb volt (Boer és Fischer). Az érték tehát a nézeteket is a közeg szerint színezi.
 
-[kutatás] Hatvan vizsgálat áttekintése a személyiségvonások és az értékek összefüggését gyengének-közepesnek ítélte (Parks-Leduc és mtsai). Ezért a Big Five nyitottsága (bf.O) és ez az értékdimenzió külön fogalom.
+[kutatás] Egy hatvan vizsgálatot átfogó áttekintés szerint a személyiségvonások és az értékek kapcsolata gyenge vagy közepes erősségű (Parks-Leduc és mtsai). Ezért a Big Five nyitottsága (bf.O) és ez az értékdimenzió két külön fogalom.
 
 [magyarázat] Ha az önirányításnál magas, a hedonizmusnál alacsony pontot adsz, az árnyaltabb kép: a függetlenség nem jelent szükségképpen élvezetvágyat.
 
@@ -42,15 +42,15 @@ Három elképzelhető háttér következik, bizonyítottság nélkül; egymásba
 
 [modell] Az egyik a biztonságos háttér. Ha otthon a próbálkozást nem büntették, a kudarc kezelhető volt, a kíváncsiság szabadabban fejlődhetett. A másik a szabály utáni vágy: aki merev, szigorú környezetben nőtt fel, a változásban szabadságot láthat.
 
-[modell] A harmadik a kor és az életszakasz: a fiatalabb évek többnyire a próbálkozásról, a későbbiek a megtartásról szólnak, de ez egyénenként nagyon eltérő.
+[modell] Végül a kor és az életszakasz: a fiatalabb évek többnyire a próbálkozásról, a későbbiek a megtartásról szólnak, de ez egyénenként nagyon eltérő.
 
-[kutatás] Bardi és munkatársai három követéses vizsgálata szerint az értékek nem teljesen állandók: nagy életváltozásoknál, például költözésnél elmozdulhatnak, de a kezdeti hasonlóság az életszakaszhoz már előtte kimutatható volt.
+[kutatás] Bardi és munkatársai három követéses vizsgálatban azt látták, hogy az értékek nem teljesen állandók: nagy életváltozásoknál, például költözésnél elmozdulhatnak, de a kezdeti hasonlóság az életszakaszhoz már előtte kimutatható volt.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
 A nyitottság mögött a szabadság, az autonómia és a jelentés szükséglete húzódhat meg. Akinek sokáig kevés beleszólása volt a saját életébe, az új lehetőségeket mentőövként élheti meg.
 
-A belső feszültség jellemzően a következő: „szeretnék valami újat” és „nem merem elengedni a biztosat”; „szabad akarok lenni” és „felelősséggel tartozom”; vagy „élvezni akarom az életet” és „ez nem komoly”.
+A feszültség jellemzően így hangzik: „szeretnék valami újat” és „nem merem elengedni a biztosat”; „szabad akarok lenni” és „felelősséggel tartozom”; vagy „élvezni akarom az életet” és „ez nem komoly”.
 
 ## Hogyan hangzik a hang a testben és a nyelvben
 
@@ -73,7 +73,7 @@ Van bennük igazság, és csak ott billennek el, ahol az újdonság már menekü
 
 [modell] A nyitottság felerősödik rutin vagy kontroll alatt, például kötött munkahelyen, szűk rendszerben. Aktiválhatja egy új ismeretség, utazás, felmerülő lehetőség.
 
-A fenntartó kör egyik formája: az újdonság izgalma elmúlik, akkor valami újat keresel, így a mélyülés elmarad, és hiányérzet marad. A másik: a megőrző környezettel való ütközés, ahol a javaslataid ellenállásba ütköznek, ezért vagy visszavonulsz, vagy eltávolodsz.
+Az egyik kör: az újdonság izgalma elmúlik, akkor valami újat keresel, így a mélyülés elmarad, és hiányérzet marad. A másik: a megőrző környezettel való ütközés, ahol a javaslataid ellenállásba ütköznek, ezért vagy visszavonulsz, vagy eltávolodsz.
 
 [kutatás] Bojanowska és munkatársai (N = 215) szerint a járvány előtt nyitottabb emberek a zárlat első heteiben nagyobb eudaimonikus jóllétről számoltak be, mint kevésbé nyitott társaik. A kis minta miatt ez jelzés, nem szabály.
 
@@ -107,13 +107,13 @@ A fenntartó kör egyik formája: az újdonság izgalma elmúlik, akkor valami �
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A pontszám a hat tétel átlaga mínusz a saját összátlagod; a sávok szélét nem szakirodalom, hanem a felület jelöli ki.
+Az eredmény a hat tétel átlaga, csökkentve a saját összátlagoddal; a sávhatárok nem irodalmi értékek, az oldal húzta meg őket.
 
-**Alacsony (−0,5 alatt).** A változás iránti nyitottság hátrébb áll a rangsorodban, ezért valószínűleg a megszokott, kiszámítható dolgok adnak biztonságot. Ez lehet tudatos, de jelezhet félelmet is.
+**Alacsony (−0,5 alatt).** A változásra való nyitottság az értékeid hátsó felében áll, ezért valószínűleg a megszokott, kiszámítható dolgok adnak biztonságot. Ez lehet tudatos, de jelezhet félelmet is.
 
-**Közepes (−0,5 és +0,5 között).** Se az újdonság, se a megszokás nem húz erősebben: az éppen adott helyzet dönt.
+**Közepes (−0,5 és +0,5 között).** Sem az újdonság, sem a megszokás nem nyomul erősebben: az éppen adott helyzet dönt.
 
-**Magas (+0,5 fölött).** A nyitottság előkelő helyen áll. Érdemes megnézni, mit tartasz meg bármi mellett, hogy a kíváncsiság ne váljon meneküléssé.
+**Magas (+0,5 fölött).** A nyitottság az értékeid elején áll. Érdemes megnézni, mit tartasz meg bármi mellett, hogy a kíváncsiság ne váljon meneküléssé.
 
 Egyik besorolás sem értékítélet; a terveidhez mért illeszkedés számít.
 
@@ -123,7 +123,7 @@ Panna, Kálmán és Éva kitalált figurák; a nyitottság három különböző 
 
 ### Panna, 26 éves, grafikus
 
-Panna háromévente munkahelyet vált, és most megint unatkozik. A barátai szerint soha nem tud letelepedni. Ő viszont úgy érzi, hogy csak az új feladatnál érzi magát élőnek.
+Panna háromévente munkahelyet vált, és most megint unatkozik. A barátai szerint soha nem tud letelepedni. Szerinte viszont csak egy új feladatnál érzi magát igazán élőnek.
 
 [példa] Panna nyitottsága magas, a költsége az elmélyülés hiánya. A váltás már nem kaland, hanem szokás.
 
@@ -143,7 +143,7 @@ Mit érdemes megfigyelni? A nyitottság mélységben is él.
 
 Kálmán harminc éve ugyanott dolgozik. Az új vezető digitális rendszert vezet be, és ő idegenkedik. A kollégák szerint „mindenre nemet mond”.
 
-[példa] Kálmán nyitottsága alacsony, de a kérdés nem az, hogy új vagy régi jó-e. A változás számára a kontroll elvesztésével jár.
+[példa] Kálmán nyitottsága alacsony, de nála nem az új és a régi versenyéről van szó: a változás számára a kontroll elvesztésével jár.
 
 A fia megkérdezi:
 
@@ -161,7 +161,7 @@ Mit érdemes megfigyelni? Az ellenállás mögött gyakran szükséglet áll.
 
 Éva szeretne valami újat, például kurzust, de a család rutinja mindent lefoglal. Mérges, hogy mások napirendje irányít, ő pedig csak alkalmazkodik.
 
-[példa] Éva nyitottsága és a családi szerepek ütköznek. A kérdés nem az, hogy szabad-e, hanem hogy hol fér el.
+[példa] Éva nyitottsága és a családi szerepek ütköznek. Nem az a kérdés, szabad-e; az, hogy hol fér el.
 
 A barátnője megkérdezi:
 
@@ -223,10 +223,10 @@ Kérdezz meg valakit, aki a hagyományt vagy a biztonságot tartja a legfontosab
 
 ## Mikor érdemes segítséget kérni?
 
-A változás vágya önmagában rendben van. Ha viszont hónapok óta háborog benned az újdonság hajszolása, rendre elszököl a nehéz helyzetekből, a kockázataid már fenyegetnek, vagy elviselhetetlen a lelki terhed, fordulj szakemberhez. Ha a helyzet elhatalmasodik, a 116-123-as Lelki Elsősegély vonalon beszélhetsz valakivel, életveszélynél pedig a 112 az első hívás. A háziorvosod vagy egy pszichoterapeuta a következő lépésben szintén támogathat.
+A változás vágya önmagában rendben van. Ha viszont hónapok óta háborog benned az újdonság hajszolása, rendre elszököl a nehéz helyzetekből, a kockázataid már fenyegetnek, vagy elviselhetetlen a lelki terhed, fordulj szakemberhez. Ha úgy érzed, kicsúszik a kezedből a helyzet, a Lelki Elsősegély Telefonszolgálat (116-123) fogadja a hívásodat; életveszélyben a 112-t hívd először. A háziorvosod vagy egy pszichoterapeuta a következő lépésben szintén támogathat.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A szöveg a következőkre épül: Boer és Fischer 2013; Parks-Leduc és mtsai 2015; Bardi és mtsai 2014; Bojanowska és mtsai 2021; Petrov és mtsai 2026; háttérként Schwartz és mtsai 2012.
+[kutatás] Források: Boer és Fischer 2013; Parks-Leduc és mtsai 2015; Bardi és mtsai 2014; Bojanowska és mtsai 2021; Petrov és mtsai 2026; háttérként Schwartz és mtsai 2012.
 
-Összefoglalva: hat átültetett tétel átlaga áll mögötte, magyar hitelesítést nem találtam, a szöveget szakember nem ellenőrizte. Hajlást jelez, nem jellemet, és a következő lépéseidet nem írja elő.
+Összefoglalva: hat átültetett tétel átlagára épül, magyar hitelesítést nem találtam, szakember a szöveget nem nézte át. Hajlamot mutat, nem jellemet, és a következő lépéseidet nem írja elő.

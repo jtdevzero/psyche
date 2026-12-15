@@ -17,7 +17,7 @@ const C={VI:{name:'Lendület',color:'#d4a017',d:'energia és kitartás munka kö
 makeTest({
   id:'uwes',key:'uwes9-responses-v1',name:'Munkahelyi bevonódás (UWES-9)',c1:'#10b981',c2:'#d4a017',
   tab:'Bevonódás',tabSub:'UWES-9 · 9 item',scale:UWES_SCALE,
-  header:{status:'valid',statusText:'Validált skála · Schaufeli, Bakker & Salanova (2006)',
+  header:{status:'valid',statusText:'Az eredeti skála validált · Schaufeli, Bakker & Salanova (2006) · a helyi fordítás nem validált',
     eyebrow:'Utrecht Work Engagement Scale · rövid, 9 tételes változat',
     title:'Mennyire <em style="color:#10b981">töltődsz</em> a munkádban',
     lead:'A munkahelyi bevonódás a kiégés pozitív ellentéte: energikus, elkötelezett, elmélyült viszony a munkához. Három összetevője a <strong>lendület</strong>, az <strong>elkötelezettség</strong> és az <strong>elmélyülés</strong>. A vállalkozói munka, a tanulás vagy a fő elfoglaltságod is munkának számít.',
@@ -44,7 +44,7 @@ const C={CI:{name:'Az érdeklődés állandósága',color:'#7c3aed'},PE:{name:'E
 makeTest({
   id:'grit',key:'grit-responses-v1',name:'Kitartás (Grit-S)',c1:'#d4a017',c2:'#7c3aed',
   tab:'Kitartás',tabSub:'Grit-S · 8 item',scale:GRIT_SCALE,
-  header:{status:'valid',statusText:'Validált skála · Duckworth & Quinn (2009)',
+  header:{status:'valid',statusText:'Az eredeti skála validált · Duckworth & Quinn (2009) · a helyi fordítás nem validált',
     eyebrow:'Short Grit Scale · Angela L. Duckworth & Patrick D. Quinn',
     title:'Mennyire <em style="color:#d4a017">tartasz ki</em> a céljaid mellett',
     lead:'A grit (állhatatosság) a hosszú távú célok iránti <strong>kitartás</strong> és <strong>szenvedély</strong> keveréke. Két összetevője: mennyire marad ugyanaz az érdeklődésed hónapokon, éveken át, és mennyire viszed végig az erőfeszítést akadályok ellenére.',
@@ -74,7 +74,7 @@ const P={
 makeTest({
   id:'saps',key:'saps-responses-v1',name:'Perfekcionizmus (SAPS)',c1:'#e11d48',c2:'#d4a017',
   tab:'Perfekcionizmus',tabSub:'SAPS · 8 item',scale:SAPS_SCALE,
-  header:{status:'valid',statusText:'Validált skála · Rice, Richardson & Tueller (2014)',
+  header:{status:'valid',statusText:'Az eredeti skála validált · Rice, Richardson & Tueller (2014) · a helyi fordítás nem validált',
     eyebrow:'Short Almost Perfect Scale · Kenneth G. Rice és mtsai',
     title:'Milyen a <em style="color:#e11d48">mérced</em> önmagaddal szemben',
     lead:'A perfekcionizmusnak két, egymástól független oldala van: a <strong>magas mérce</strong> (mit vársz el magadtól) és a <strong>diszkrepancia</strong> (mennyire érzed, hogy nem éred el). A magas mérce önmagában hajtóerő lehet; a gond a soha-nem-elég érzéssel kezdődik.',

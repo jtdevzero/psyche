@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] Vasárnap este a lakásban csend van, a telefonon a csoportchatben fut a beszélgetés, és mégis úgy érzed, kívül maradtál rajta. Máskor egy zsúfolt irodában is hiányzik valaki, akinek igazán elmondhatnád a napot.
 
-[modell] A UCLA-3 három kérdéssel tapogatja ki ezt az érzést: hiányzik-e a társaság, kimaradsz-e, és elszigeteltnek érzed-e magad. Mindegyikre „szinte soha” (1), „néha” (2) vagy „gyakran” (3) a válasz, így az összeg 3 és 9 között van. Magasabb érték gyakoribb magányérzést jelent. Nem az egyedüllétet méri, hanem azt, hogy a kapcsolataid mennyire elég közeliek számodra.
+[modell] A UCLA-3 három kérdést tesz fel a magányról: vágysz-e társaságra, úgy érzed-e, hogy kihagynak, és távol vagy-e másoktól. Mindegyikre „szinte soha” (1), „néha” (2) vagy „gyakran” (3) a válasz, vagyis 3 és 9 közötti összeget kapsz; minél nagyobb, annál gyakoribb a magány. Az egyedüllétet nem számolja, csak azt, mennyire érzed elég közelinek a kapcsolataidat.
 
 [kérdés] Kivel beszélnél szívesen még ma, akivel utoljára régen váltál szót?
 
@@ -22,13 +22,13 @@ updated: 2026-12-15
 
 A UCLA-3-at Hughes és mtsai (2004) telefonos nagy felmérésekhez dolgozták ki: három tételből áll, egyszerűsített válaszkategóriákkal, és a szerzők szerint az általános magányosságot jól megragadja. Ugyanebben a közleményben a magányosság és a tárgyilagos elszigeteltség (például a találkozások száma) összefüggése mérsékelt volt, vagyis a kettő nem ugyanaz.
 
-A kérdőív három tétele egyetlen számot ad, alskálák nincsenek. A kevés tétel miatt egy válasz is látványosan mozdítja az összeget, ezért a pontszám tájékozódásra való, nem pontos mérésre. A helyi magyar fordítás validációját nem találtam.
+Három tételből egyetlen szám lesz, alskálák nincsenek. Mivel kevés a tétel, egyetlen válasz is sokat tolhat az összegen, így az eredmény irányt mutat, nem pontos mérést ad. A helyi magyar fordítás validálását nem találtam.
 
 Ami kimarad: a kapcsolataid száma és minősége, a konkrét hiányérzet oka (veszteség, költözés, váltás), valamint az, hogy a magány átmeneti vagy régi.
 
 ## Hogyan működik {d}
 
-[kutatás] Hawkley és Cacioppo (2010) szerint a magányosság növeli a társas veszély iránti éberséget és a sebezhetőség érzését, ugyanakkor a kapcsolódás vágyát is; a szerzők az alvás romlását is említik. Egy ötéves követéses vizsgálatban a magányérzet megelőzte a depressziós tünetek változását, fordítva nem (Cacioppo és mtsai, 2010).
+[kutatás] A 2010-es Hawkley–Cacioppo-áttekintés szerint magányban nő a társas fenyegetésekre való ráhangolódás, a kiszolgáltatottság érzése és a kapcsolódás iránti vágy; szó esik az alvás romlásáról is. Ötéves követéses vizsgálatban a magányérzet előzte meg a depressziós tünetek változását, fordítva nem (Cacioppo és mtsai, 2010).
 
 [modell] A mechanizmus kör lehet: a magány miatt éberebb és óvatosabb leszel, ezt mások távolságtartásnak olvashatják, ettől kevesebb a kapcsolódás, és a magány tartósabbá válik. A kör bármelyik pontján meg lehet törni: a figyelem, a viselkedés vagy a kapcsolatok szintjén.
 
@@ -38,7 +38,7 @@ Ami kimarad: a kapcsolataid száma és minősége, a konkrét hiányérzet oka (
 
 [modell] Az egyik útvonal helyzeti: költözés, válás, gyász, új munkahely, nyugdíj vagy a mozgás korlátozottsága. A másik a kapcsolatok minőségéből jön: sok ismerős mellett sincs, aki mélyen ismerne. A harmadik a megtanult óvatosság, amikor korábbi elutasítás után az ember inkább nem kezdeményez.
 
-[kutatás] Egy szisztematikus áttekintés és meta-analízis a gyermekkori nehéz élmények és a felnőttkori magányosság között mérsékelt összefüggést talált (r = 0,30; Curtis és mtsai, 2025).
+[kutatás] Curtis és mtsai (2025) szisztematikus áttekintése és meta-analízise mérsékelt összefüggést talált a nehéz gyerekkori élmények és a felnőttkori magány között (r = 0,30).
 
 [magyarázat] Ez csoportszintű összefüggés; rád vonatkozó ok-okozatot nem bizonyít.
 
@@ -77,7 +77,7 @@ Az alábbi sávok helyi tájékozódó beosztások, nem publikált klinikai hat�
 
 ## Esetek
 
-Sára, István és Nóra elképzelt szereplők, három eltérő élethelyzetet mutatnak.
+Sára, István és Nóra nem létező személyek, mindegyikük más élethelyzetben van.
 
 ### Sára, 22 éves, elsőéves egyetemista
 
@@ -130,14 +130,14 @@ Ha egy feladat inkább elszomorít, hagyd félbe, és keress valakit, akivel bes
 
 ### 4. Gondolatnapló
 
-*Cél:* a „senki” gondolat finomítása. *Idő:* 10 perc. Írd le a gondolatot, mellé egy ellenpéldát.
+*Mire jó:* a „senkim sincs” gondolat árnyalására. *Mennyi:* tíz perc. Jegyezd le a gondolatot, alá pedig egy példát, ami cáfolja.
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a kapcsolódás hiánya már a mindennapjaidat is elnehezíti, kevesebbet eszel vagy alszol, vagy azt kezded érezni, hogy nincs miért folytatni, szólj a háziorvosnak, vagy keress pszichológust. Beszélgetni bármikor tudsz a 116-123-as Lelki Elsősegély-számon; ha az életed van közvetlen veszélyben, a 112-t hívd.
+Ha a magány már a hétköznapjaidat is nehezíti, kevesebbet eszel vagy alszol, esetleg úgy érzed, nincs értelme folytatni, beszélj a háziorvosoddal, vagy keress pszichológust. Beszélgetni bármikor tudsz: a 116-123 a Lelki Elsősegély Telefonszolgálat száma. Ha az életed közvetlen veszélyben van, hívd a 112-t.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A három tételes skála Hughes és mtsai (2004) munkája. A magányosság következményeit és mechanizmusait Hawkley és Cacioppo (2010), a halálozási kockázattal való összefüggést Holt-Lunstad és mtsai (2015) tekintették át. A depressziós tünetekkel való időbeli kapcsolatot Cacioppo és mtsai (2010), a magányt csökkentő beavatkozásokat Masi és mtsai (2011) vizsgálták; közülük a rossz társas gondolkodásmódot célzók bizonyultak a legsikeresebbnek a randomizált vizsgálatokban.
+[kutatás] A háromtételes skála Hughes és mtsai (2004) munkája. A magány következményeit és mechanizmusait Hawkley és Cacioppo (2010) vette sorra; a halálozással való kapcsolatot Holt-Lunstad és mtsai (2015) összegezték. A depressziós tünetekkel való időbeli viszonyt Cacioppo és mtsai (2010), a magányt mérséklő beavatkozásokat pedig Masi és mtsai (2011) vizsgálták; közülük a rossz társas gondolkodásmódot célzók bizonyultak a legsikeresebbnek a randomizált vizsgálatokban.
 
 Nem ellenőrzött: a magyar változat validációja, normaadatok, a sávok. A kérdőív rövid, az eredmény nem diagnózis.

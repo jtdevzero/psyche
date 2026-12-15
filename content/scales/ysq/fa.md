@@ -16,7 +16,7 @@ updated: 2026-12-14
 
 [modell] A teljesítmény kudarc sémája azt a tartós meggyőződést írja le, hogy a képességeim elmaradnak másokétól, ezért előbb-utóbb kudarcot vallok, vagy már most kudarcot vallok, akár a tanulásban, a munkában, a sportban vagy a hétköznapi feladatokban. Nem arról van szó, hogy valaki valóban gyengébben teljesít: a séma a hozzáértés megítélését színezi át.
 
-A pontszám a vélekedésedet rögzíti, a tényleges eredményességedről nem mond semmit, és azt sem, hogy a környezeted elvárásai ésszerűek-e.
+A szám a saját megítélésedet mutatja: a valódi eredményességedről nem árul el semmit, és arról sem, hogy a környezeted elvárásai észszerűek-e.
 
 [kérdés] Mikor éreztél utoljára valódi elégedettséget egy eredményed után, és mi történt utána?
 
@@ -24,7 +24,7 @@ A séma sokszor éppen a legjobban teljesítőket is utoléri: a kimagasló ered
 
 ## Mit mér a skála, és mit nem {d}
 
-A tételek azt firtatják, mennyire érzed magad elmaradottnak tudásban, ügyességben vagy eredményben másokhoz képest, és mennyire számítasz arra, hogy a következő próba is rosszul sül el. Az átlag hatfokú válaszokból áll össze. A háttere Young sématerápiás elmélete; a magyar szöveg saját fordítás, tételenként senki nem vetette össze az angol eredetivel.
+Azt kérdezzük, hogy tudásban, ügyességben és eredményben mennyivel látod magad mások mögött, és mennyire számítasz arra, hogy a következő próbálkozás is félresikerül. A válaszokat egytől hatig pontozod, és az átlag lesz az eredmény. A keretet Young sématerápiája adja. A magyar mondatok saját fordítások, az angol eredetivel egyenként nem vetettük össze őket.
 
 A skála három félreértéssel szemben érdemel óvatosságot. Nem a tényleges teljesítményedet méri, hanem a róla alkotott meggyőződésedet, és a kettő közötti eltérés gyakran nagy: kiváló eredményekkel rendelkező emberek is magas pontszámot kaphatnak. Nem méri a motivációdat vagy az akaraterődet. És nem dönti el, hogy egy adott kudarcod mögött képességhiány, rossz körülmény vagy pusztán szerencsétlenség áll-e.
 
@@ -46,21 +46,21 @@ A kudarcsémát a figyelem szelektivitása is táplálja. Aki az eredményeit �
 
 A múltadról a kérdőív semmit sem tud, ezért ami következik, csak hipotézis.
 
-[modell] Az elmélet szerint a séma olyan helyzetekből táplálkozhat, amelyekben a gyereket sokat hasonlították másokhoz, szigorúan értékelték, a hibáit kiemelték, a sikert természetesnek vették, vagy ahol a szeretet a teljesítménytől függött. Hatása lehet annak is, ha a gyerek tanulási nehézséggel, figyelemzavarral vagy lassabb tempóval küzdött, de ezt senki nem ismerte fel, és ő magát tartotta „butának”. Szerepe lehet egy korábbi, nyilvános kudarcnak (felelés, vizsga, kiesés) is.
+[modell] Az elmélet szerint olyan környezetből nőhet ki, ahol a gyereket gyakran mérték másokhoz, szigorúan pontozták, a hibáit kiemelték, a sikerét magától értetődőnek vették, vagy a szeretet a jegyeken múlt. Számíthat az is, ha a gyerek tanulási nehézséggel, figyelemzavarral vagy lassabb ütemmel birkózott, és ezt senki sem ismerte fel, így ő magát „butának” hitte. Egy korábbi, mások előtt átélt kudarc (felelés, vizsga, kiesés) szintén nyomot hagyhat.
 
 [kutatás] Az ártalmas gyerekkori élményekről és a sémákról szóló metaanalízis kapcsolatot talált kettejük között. Mivel az adatok többnyire emlékekre épülnek és keresztmetszetiek, a teljesítményérzés eredetéről egyénre szabottan nem mondanak semmit.
 
-[magyarázat] Az utak keveredhetnek. Egy tehetséges gyerek, akit folyton a testvéréhez mértek, úgy is megtanulhatta, hogy sosem elég jó. Egy másik, akinek a tanulás valóban nehezebben ment, a felnőttek bírálatából vonhatta le a következtetést. Felnőttként egy elbocsátás, egy megbukott vizsga vagy egy kiégés is felélesztheti a mintát. És az is lehet, hogy a mostani környezet valóban túl magas vagy változó elvárásokat támaszt.
+[magyarázat] Ezek az utak össze is érhetnek. Egy tehetséges gyerek, akit mindig a testvéréhez hasonlítottak, megtanulhatta, hogy sosem elég jó. Egy másiknak, akinek a tanulás tényleg nehezebben ment, a felnőttek kritikája adhatta a végkövetkeztetést. Felnőttként egy elbocsátás, egy megbukott vizsga vagy egy kiégés is felélesztheti a mintát. És az is lehet, hogy a mostani környezet valóban túl magas vagy változó elvárásokat támaszt.
 
 [kutatás] Egy nagy metaanalízis szerint a szégyen szorosabban kötődik a depressziós tünetekhez, mint a bűntudat. Ez nem a kudarcsémáról szól, mégis jelzi: a kudarc akkor fáj igazán, ha a tett helyett az egész személyről szóló ítéletté lesz.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A séma mögött a kompetencia és a biztonságos próbálkozás szükséglete áll: az a tapasztalat, hogy megpróbálhatsz valamit, elronthatod, és ettől még értékes maradsz.
+Hiányzik a hozzáértés élménye és a védett próbálkozás lehetősége: az, hogy kipróbálhatsz valamit, elronthatod, és az értéked nem csorbul.
 
 **Támogatott próbálkozás.** A gyerek akkor tanul meg bízni a képességeiben, ha hibázhat, és a felnőtt segít kijavítani, nem pedig megszégyeníti.
 
-**Pontos visszajelzés.** Az a tapasztalat, hogy a dicséret és a bírálat a konkrét teljesítményről szól, nem az egész emberről.
+**Pontos visszajelzés.** Megéled, hogy a dicséret és a bírálat a konkrét munkára vonatkozik, nem rád mint emberre.
 
 **A lassabb tempó helye.** Az a lehetőség, hogy valamit nem azonnal értesz meg, és ez nem tesz kevesebbé.
 
@@ -68,7 +68,7 @@ A séma mögött a kompetencia és a biztonságos próbálkozás szükséglete �
 
 ## Hogyan néz ki a kudarcfélelem a testben
 
-A teljesítménnyel kapcsolatos félelem gyakran feszültségként, gyomorszorításként, alvásproblémaként jelentkezik. Sokan vizsga vagy beadás előtt rosszul vannak, mások halogatnak, és az utolsó pillanatban kapkodnak. Van, aki elkészülés után sem tud megnyugodni, és újra meg újra ellenőrzi a munkáját. A testi jelzés abban segít, hogy korán észrevedd: a félelem nem azt jelenti, hogy rosszul csinálod, hanem hogy fontos neked. A különbség sokat számít, mert az első leállít, a második mozgásba hozhat.
+A teljesítménytől való félelem sokszor feszültségként, gyomorszorulásként, rossz alvásként üt át a testen. Vizsga vagy leadás előtt egyesek szó szerint rosszul lesznek, mások halogatnak, és az utolsó percekben kapkodnak. Van, aki elkészülés után sem tud megnyugodni, és újra meg újra ellenőrzi a munkáját. A testi jelzés abban segít, hogy korán észrevedd: a félelem nem azt jelenti, hogy rosszul csinálod, hanem hogy fontos neked. A különbség sokat számít, mert az első leállít, a második mozgásba hozhat.
 
 ## Siker és kudarc másképp mérve
 
@@ -100,7 +100,7 @@ Az utolsó gondolat azért veszélyes, mert a halogatást indokolja, és a halog
 
 ## Aktiváló helyzetek és fenntartó körök
 
-Leginkább ott lép működésbe, ahol értékelnek: vizsga, állásinterjú, határidő, nyilvános szereplés, új feladat, összehasonlítás a kollégákkal. A közösségi média is táplálhatja, mert mások eredményei folyamatosan láthatók, a kudarcai pedig nem.
+Főleg ott kapcsol be, ahol megmérnek: vizsgán, állásinterjún, határidő előtt, nyilvános szereplésnél, új feladatnál, a kollégákkal való összevetésben. A közösségi média is táplálhatja, mert mások eredményei folyamatosan láthatók, a kudarcai pedig nem.
 
 [modell] A séma a megküzdési stílusoktól függően háromféleképp jelenhet meg.
 
@@ -108,7 +108,7 @@ Leginkább ott lép működésbe, ahol értékelnek: vizsga, állásinterjú, ha
 
 **Elkerülés.** Halogatsz, kerülöd a kihívásokat, nem mész el a vizsgára, vagy csak olyan helyzetet vállalsz, ahol nincs mit veszíteni. Rövid távú megkönnyebbülést ad, hosszú távon a képességeid kihasználatlanok maradnak.
 
-**Túlkompenzálás.** Mindent megteszel, hogy ne legyen hiba: túldolgozod magad, túlkészülsz, minden részletet ellenőrzöl. Gyakran kiváló eredmény születik, de a feszültség nem csökken, mert a siker egyetlen bizonyíték sem.
+**Túlkompenzálás.** Mindent megteszel a hibák ellen: túldolgozol, túlkészülsz, minden apróságot ellenőrzöl. Az eredmény gyakran kiváló, a feszültség viszont marad, mert egy-egy siker nem győz meg.
 
 A három stílus közös vonása, hogy elveszi a lehetőséget az új tapasztalatra: aki sosem próbálkozik, nem tudja meg, mire képes. Aki mindig túlkészül, nem tudja meg, elég lett volna-e kevesebb.
 
@@ -120,7 +120,7 @@ A három stílus közös vonása, hogy elveszi a lehetőséget az új tapasztala
 
 **Család.** A családi összehasonlítások, a testvérek, unokatestvérek mércéje sokszor ma is hallható. Érdemes külön tartani, amit akkor mondtak, és amit ma te hiszel.
 
-**Munka és tanulás.** Itt a legközvetlenebb a hatása: alulértékelt vállalások, elmaradt előléptetés, halogatás, túlórázás, kiégés. Sokan a képességeiknél alacsonyabb szinten maradnak, mert a következő lépés kitettséggel jár.
+**Munka és tanulás.** Itt látszik leginkább: alulárazott vállalások, elmaradó előléptetés, halogatás, túlórázás, kiégés. Sokan a képességeik alatt maradnak, mert a következő lépéssel kitennék magukat.
 
 **Önbecsülés és egészség.** A tartós teljesítménykényszer vagy kudarcfélelem az alvást, az étkezést, a hangulatot is érintheti. Ha a mindennapokat akadályozza, érdemes szakembert keresni.
 
@@ -148,23 +148,23 @@ A kudarcséma torzítja a visszajelzések fogadását. Egy dicséret mellett a f
 
 **Könyörtelen mércék.** A mércéknél a szigor a lényeg: „mindig többet kell nyújtanom”. A kudarcsémánál az a meggyőződés áll a középpontban, hogy már most is elmaradok.
 
-**Fogyatékosság / szégyen.** A szégyen az embert egészében érinti, a kudarc a teljesítményt. Lehet valaki sikeres, mégis szégyenkező, és lehet szégyenkező nélkül is bukni.
+**Szégyen.** A szégyen az egész embert érinti, a kudarc csak a teljesítményt. Lehet valaki sikeres és mégis szégyenkező, és lehet szégyen nélkül is elbukni.
 
 **Társas nemkívánatosság.** Ott a társas hatás és a külső a tét, itt a képesség és az eredmény.
 
-**Tanulási nehézség vagy figyelemzavar.** Ha a nehézség tartós és tanulási helyzetekben jelentkezik (olvasás, számolás, figyelem), érdemes szakemberrel kivizsgáltatni. Ezeknél a séma másodlagos lehet, és a segítség nem pusztán lelki.
+**Tanulási nehézség vagy figyelemzavar.** Ha a nehézség tartós, és főleg tanuláskor jelentkezik (olvasás, számolás, figyelem), szakember vizsgálja ki. Ilyenkor a séma lehet másodlagos, és a támogatás nem kizárólag lelki.
 
-**Kiégés vagy depresszió.** Ha a teljesítménykudarc-érzés mellé tartós kimerültség, érdeklődésvesztés, alvás- vagy étvágyzavar társul, érdemes háziorvost vagy pszichológust keresni.
+**Kiégés vagy depresszió.** Ha a kudarcérzés mellett tartós fáradtság, érdeklődés elvesztése, alvás- vagy étvágyzavar is jelentkezik, keress háziorvost vagy pszichológust.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az átlag a hatfokú tételekből jön ki. A két sávhatár (2,7 és 4,3) a tartomány harmadolása, vagyis szerkesztői konvenció.
+A pontszám a hatfokú tételek átlaga. A 2,7 és a 4,3 a skála harmadolásából ered, vagyis szerkesztői megállapodás, nem klinikai határ.
 
 **Alacsony.** Nagyjából bízol a képességeidben, és a kudarcot is el tudod viselni. Bizonytalanság egy-egy új helyzetben természetes.
 
 **Közepes.** Bizonyos területeken (tanulás, munka, sport) erősebb a kudarcérzés, másokon kevésbé. Érdemes megnézni, melyik terület és melyik összehasonlítás okozza a legtöbb nehézséget.
 
-**Magas.** A kudarc érzése gyakori társad, és formálja a választásaidat. Ez nem azt jelenti, hogy gyenge vagy, inkább azt, hogy a téma sok erődet viszi el. Érdemes bizalmas emberrel vagy szakemberrel átbeszélni. A kérdőív a mostani állapotot méri: egy friss kudarc vagy elbocsátás ideiglenesen feljebb viheti.
+**Magas.** A kudarctól való félelem gyakori útitársad, és alakítja a döntéseidet. Ez nem gyengeséget jelent, inkább azt, hogy a téma sok energiádat leköti. Jó, ha bizalmas emberrel vagy szakemberrel megbeszéled. A kérdőív a mostani állapotot méri, egy friss kudarc vagy elbocsátás átmenetileg feljebb vihet.
 
 ## Esetek
 
@@ -174,7 +174,7 @@ Három kitalált történet jön. Nem diagnosztikus példák, és a te életedhe
 
 Flóra kiváló eredménnyel végezte az egyetemet, de minden ügy előtt sokszor átnézi az anyagot. A tárgyalások után hónapokig rágódik a kisebb hibákon. Kollégái szerint az egyik legmegbízhatóbb ügyvéd, ő viszont azt hiszi, csak azért marad el a leleplezés, mert túlórázik.
 
-[példa] Flóra a túlkompenzálás útját járja: a magas teljesítmény mögött kimerítő készenlét áll. A munkája valóban jó, a séma azonban azt mondja: ennek ára van, és ha abbahagyja, minden kiderül.
+[példa] Flóra a túlkompenzálás útját választotta: kiemelkedő teljesítménye mögött kimerítő állandó készenlét van. A munkája tényleg jó, de a séma azt súgja, hogy ez csak addig tart, amíg ő is hajtja, és ha megáll, kiderül minden.
 
 Egy mentora megkérdezi:
 
@@ -238,7 +238,7 @@ Kipróbálható mondatok, amelyekkel a bizonytalanság kimondható anélkül, ho
 
 ## Gyakorlatok
 
-A lépések szándékosan kicsik. Ha a feszültség túl nagy, hagyd félbe, és fordulj egy megbízható emberhez vagy szakemberhez.
+A gyakorlatok szándékosan szerények. Ha a feszültség túl nagyra nő, szakítsd meg, és kérj segítséget egy megbízható embertől vagy szakembertől.
 
 ### 1. Siker- és hibanapló
 
@@ -252,7 +252,7 @@ A lépések szándékosan kicsik. Ha a feszültség túl nagy, hagyd félbe, és
 
 *Cél:* a túlkészülés tesztelése. *Időtartam:* egy feladat.
 
-Válassz egy kisebb tétű feladatot. Előre döntsd el, mennyi időt szánsz rá (például a szokásos időd 70%-át). Tartsd magad hozzá, és figyeld meg az eredményt és a szorongásodat.
+Vegyél elő egy kis tétű feladatot. Előre határozd meg a ráfordítandó időt (például a szokásos 70%-át), tartsd be, és utána vesd össze az eredményt a szorongásoddal.
 
 *Biztonsági megjegyzés:* ne olyan feladattal kezdj, amelynek komoly következménye lehet.
 
@@ -262,13 +262,13 @@ Válassz egy kisebb tétű feladatot. Előre döntsd el, mennyi időt szánsz r�
 
 Írd le egy kudarcélményedet két oszlopba: mi történt (tények), és mit mond ez rólad (ítélet). Keress egy másik magyarázatot is.
 
-*Biztonsági megjegyzés:* ha az ítéletek oszlopa túl nehéz, tedd félre, és beszélj valakivel.
+*Vigyázz:* ha az ítéletek oszlopát túl nehéz kitölteni, tedd félre, és beszélj valakivel.
 
 ### 4. Levél a kudarc után
 
 *Cél:* együttérző hang hozzáadása. *Időtartam:* 15 perc.
 
-Fogalmazz meg egy levelet egy barátodnak, aki ugyanazt a kudarcot élte át, mint te. Mi lenne benne? Aztán olvasd el úgy, mintha neked szólna.
+Írj levelet egy barátodnak, aki ugyanazt a kudarcot élte át, mint te. Mit mondanál neki? Azután olvasd el úgy, mintha neked címeznéd.
 
 *Biztonsági megjegyzés:* ha fájdalmas a levélírás, szüneteltesd, és keress támaszt.
 
@@ -280,6 +280,6 @@ Fogalmazz meg egy levelet egy barátodnak, aki ugyanazt a kudarcot élte át, mi
 
 [kutatás] A fejezet a perfekcionizmus és a pszichés zavarok összefüggéséről szóló metaanalízisre (284 vizsgálat), a szégyen és a depresszió kapcsolatát vizsgáló áttekintésre (108 vizsgálat) és az önegyüttérzés szerepét összegző elemzésre épül. Egyik sem a sémát méri, mindegyik csoportszintű adat.
 
-[kutatás] Az önegyüttérzés és a pszichés tünetek közti kapcsolat 14 vizsgálat összesítésében erős negatív összefüggést mutatott (r = −0,54). Ez azt jelzi, hogy kevesebb önostorozás és több önelfogadás együtt jár a kisebb tünetterheléssel, de nem bizonyítja, hogy a gyakorlat okozza a javulást.
+[kutatás] 14 vizsgálat összesítése szerint az önegyüttérzés és a lelki tünetek között erős negatív kapcsolat van (r = −0,54). Vagyis a kevesebb önostorozás és a több önelfogadás kisebb tünetteherrel jár együtt, de az adat nem bizonyítja, hogy a gyakorlat okozza a javulást.
 
-Korlátok. A fordítás saját, szakmai lektor nem nézte át, a sávok szerkesztői megállapodások, az idézett kutatások főként keresztmetszetiek. A fejezet nem diagnózis, és nem pótol segítséget. Ha a kudarcérzés mellé tartós kimerültség, reménytelenség, önsértő gondolat vagy tanulási nehézség társul, fordulj háziorvoshoz vagy pszichológushoz. A 116-123-as Lelki Elsősegély vonal éjjel-nappal hívható, közvetlen veszélyben a 112.
+A fejezet határai: a tételfordítás saját munka, szakmai lektor nem látta, a sávhatárok szerkesztői döntések, az idézett kutatások jórészt keresztmetszetiek. Nem diagnózis, és segítséget sem helyettesít. Ha a kudarcérzéshez tartós kimerültség, reménytelenség, önsértő gondolat vagy tanulási nehézség csatlakozik, keress háziorvost vagy pszichológust. A Lelki Elsősegély Telefonszolgálat 116-123 éjjel-nappal hívható; közvetlen veszélyben a 112 a szám.

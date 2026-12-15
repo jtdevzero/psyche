@@ -14,41 +14,41 @@ updated: 2026-12-15
 
 [példa] Réka a harmadik randi után már azt is végiggondolta, hogy az új ismerős hol szeretne élni, hogyan viszonyul a pénzhez, és milyen apa lenne. Nem érzéketlen, csak úgy tartja: a hosszú távú közös életet nem a pillanatnyi hangulatra érdemes építeni.
 
-[modell] A szerelemstílusok elmélete a Pragmát olyan szeretetmódként írja le, amelyben a párválasztás tudatos mérlegelésre épül: illik-e a család, a háttér, a jövőképek, a közös gyereknevelés és a karrier. Nálunk négy állítás kérdez erre. A magas szám azt mutatja, hogy a jelenlegi kapcsolatod kiválasztásánál sokat számítottak ezek a szempontok; a szám nem azt jelzi, hogy szeretsz-e, hanem hogy a gyakorlati megfontolás mennyire volt jelen a döntésben.
+[modell] A szerelemstílusok elmélete a Pragmát olyan szeretetmódként írja le, amelyben a párválasztás tudatos mérlegelésre épül: illik-e a család, a háttér, a jövőképek, a közös gyereknevelés és a karrier. Nálunk négy állítás kérdez erre. Magas pontszámnál a mostani kapcsolatod kiválasztásakor sokat nyomtak a latba ezek a szempontok. Arról viszont nem szól, hogy szeretsz-e: csak azt mutatja, mekkora szerepet kapott a döntésben a gyakorlati megfontolás. A pontszám tehát a kezdetek hátteréről mond valamit, a kapcsolatod mai állapotáról semmit.
 
 [kérdés] Ha egy kapcsolat kezdetére gondolsz, mely szempontok számítottak előre, még mielőtt a szív szólt volna?
 
 ## Mit mér a skála, és mit nem {d}
 
-A Pragma-skála négy tételt tartalmaz, mindegyiket 1–5 között értékeled, és az átlag adja a pontszámot. Fordított tétel nincs. A tételek a párválasztásra kérdeznek rá, múlt időben: szempont volt-e, hogyan illik majd a családodhoz, jó szülő lesz-e, hogyan hat a karrieredre, és mennyire fér össze a hátterünk egy esetleges közös gyerek szempontjából.
+A Pragma négy tételből áll; mindegyikre 1-től 5-ig felelsz, a pontszám a négy válasz átlaga, fordított tétel nincs benne. A tételek a párválasztásról szólnak, múlt időben: szempont volt-e, hogyan illik majd a családodhoz, jó szülő lesz-e, hogyan hat a karrieredre, és mennyire fér össze a hátterünk egy esetleges közös gyerek szempontjából.
 
-[kutatás] Négy-négy tétel jut egy stílusra, ez a Love Attitudes Scale rövidített változatának felépítése. Egy tajvani csoport külön, 460 hallgató adatából maga is eljutott egy 18 tételes rövid formáig, és a szerző szerint az eredmény meglepően hasonló volt az eredetihez (Huang, 1999).
+[kutatás] Négy-négy tétel jut egy stílusra, így épül fel a Love Attitudes Scale rövidített változata. Egy tajvani csoport külön, 460 hallgató adatából maga is eljutott egy 18 tételes rövid formáig, és a szerző szerint az eredmény meglepően hasonló volt az eredetihez (Huang, 1999).
 
-[magyarázat] Egy másik országbeli megismétlés bátorító, de a hazai használathoz kevés. Magyar validációt nem találtam, a felületen saját fordítás szerepel.
+[magyarázat] Egy másik országbeli megismétlés bátorító, de a hazai használathoz kevés. Magyar validációt nem találtam; amit az oldalon látsz, saját fordítás.
 
-Négy kérdésnél egyetlen válasz is nagyot mozdít az eredményen, ezért ne vizsgálj apró különbségeket. A skála nem értékeli, hogy jól választottál-e, nem mondja meg, hogy a szívedre vagy az eszedre hallgattál inkább, és nem jelez előre kapcsolati elégedettséget. A tételek jellegéből adódóan akkor is kitölthető, ha a kapcsolat nem kezdődött tudatos „kiválasztással”, csak ilyenkor a válaszok nehezebben illeszkednek. A sávok házi megállapodások.
+Négy kérdésnél egy válasz is sokat billent az eredményen, ezért az apró különbségekre ne adj. Nem ítéli meg, jól választottál-e, azt sem árulja el, a szívedre vagy az eszedre hallgattál inkább, és a kapcsolati elégedettséget sem jelzi előre. A tételek jellegéből adódóan akkor is kitölthető, ha a kapcsolat nem kezdődött tudatos „kiválasztással”, csak ilyenkor a válaszok nehezebben illeszkednek. A sávok házi megállapodások.
 
 ## Hogyan működik {d}
 
 A gyakorlatias hozzáállás lényege, hogy a kapcsolat az élet egyéb területeivel összefüggésben értelmeződik: lakhely, munka, család, pénz, gyereknevelés, értékek. Ez nem hűvösség, sokszor felelősségérzet vagy tapasztalat: aki látta, mi történik, ha a vonzalom mellett eltérő a jövőkép, jobban odafigyel.
 
-Egy lehetséges kör: a gyakorlati szempontok szűrnek, a szűrés kevesebb meglepetést hoz, a kevesebb meglepetés bizalmat ad, és erősíti a szűrő használatát. A kockázat az, hogy a lista „kipipálása” elnyomja a beszélgetést arról, mit éreztek egymás mellett.
+Egy lehetséges kör: a gyakorlati szempontok szűrnek, a szűrés kevesebb meglepetést hoz, a kevesebb meglepetés bizalmat ad, és erősíti a szűrő használatát. Csapda, ha a lista „kipipálása” elnyomja a beszélgetést arról, mit éreztek egymás mellett.
 
 [kutatás] Hammock és Richardson szerint a Pragma elsősorban a kapcsolat kezdetén, a megfelelő partner kiválasztásánál volt jelen (Hammock és Richardson, 2011).
 
 [magyarázat] Ez illik a skála tételeihez: a Pragma a „kezdetről” szól, kevésbé a kapcsolat fenntartásáról. A kérdőív viszont nem tudja megmondani, mennyire marad meg ez a szemlélet évek múlva.
 
-[kutatás] Olaszországban 1101 fős, online kérdőíves mintán az egyedülállók magasabb Pragma-értéket mutattak, mint a házasok és az együtt élők (Benfante és mtsai, 2024).
+[kutatás] Olaszországban 1101 fős, online kérdőíves mintán az egyedülállók magasabb Pragma-értéket mutattak, mint a házasságban vagy együttélésben élők (Benfante és mtsai, 2024).
 
 [magyarázat] Lehetséges, hogy a már párkapcsolatban élők kevésbé „mérlegelnek”, mert már döntöttek; ez azonban csak ötlet, a keresztmetszeti adatból nem következik.
 
 ## Honnan alakulhat ki {d}
 
-Több útvonal lehetséges, és egyik sem rád szabott állítás. [modell] Az egyik a tapasztalat: egy korábbi, érzelmileg intenzív, de gyakorlati okokból félresikerült kapcsolat tudatosabbá tehet. A másik a család mintája: ahol a házasság együttműködésnek, „vállalkozásnak” számított, ott természetesnek tűnhet a mérlegelés. A harmadik a kor és az élethelyzet: gyerekvállalás, ingatlanvásárlás, karrierváltás előtt természetesen előtérbe kerülnek a gyakorlati szempontok. A negyedik a temperamentum: van, aki hajlamosabb tervezni.
+Többféle út lehetséges; egyik sem rólad szóló megállapítás. [modell] Az egyik a tapasztalat: egy korábbi, érzelmileg intenzív, de gyakorlati okokból félresikerült kapcsolat tudatosabbá tehet. A másik a család mintája: ahol a házasság együttműködésnek, „vállalkozásnak” számított, ott természetesnek tűnhet a mérlegelés. Harmadik a kor és az élethelyzet: gyerekvállalás, ingatlanvásárlás, karrierváltás előtt természetesen előtérbe kerülnek a gyakorlati szempontok. A negyedik a temperamentum: van, aki hajlamosabb tervezni.
 
 [kutatás] Egy texasi egyetemi vizsgálatban a szexuális erkölcsről vallott nézetek szerint képzett négy csoport főleg a Ludus és a Pragma tekintetében különbözött (Lacey és mtsai, 2004).
 
-[magyarázat] Hogy a „mit szól a család” szempont mekkora súlyú, kultúránként eltérhet; erre Cho és Cross (1995) tajvani hallgatói adata utal, amelyben a hat faktor hasonlított az amerikaihoz, de a kínai szokásokat is tükrözte.
+[magyarázat] Hogy a „mit szól a család” mekkora súlyú, az kultúránként eltérhet; erre Cho és Cross (1995) tajvani hallgatói adata utal, amelyben a hat faktor hasonlított az amerikaihoz, de a kínai szokásokat is tükrözte.
 
 [kutatás] Egy 439 fős, 15–89 éves mintán a szerelemtípusok előfordulását az életelégedettség és az életkor együtt magyarázta, az elégedettség erősebben (Clemente és mtsai, 2020).
 
@@ -66,7 +66,7 @@ A Pragma mögött a kiszámíthatóság, a biztonság és a felelősség szüks�
 
 ## Aktiváló helyzetek és fenntartó körök
 
-[modell] Erősebben szólal meg ez a hang, ha nagy lépés előtt állsz (házasság, gyerek, költözés), egy korábbi kapcsolat tanulságaként, vagy ha a környezet nyomást gyakorol („ideje lenne”). Fenntartó körré akkor válhat, ha a megfelelés pipálgatása helyettesíti a valódi beszélgetést, vagy ha a másik fél úgy érzi, hogy őt is „kiértékelik”.
+[modell] Erősebben szólal meg ez a hang, ha nagy lépés előtt állsz (házasság, gyerek, költözés), egy korábbi kapcsolat tanulságaként, vagy ha a környezet nyomást gyakorol („ideje lenne”). Fenntartó körré akkor válhat, ha a megfelelés pipálgatása helyettesíti a valódi beszélgetést, vagy ha a társad azt érzi, hogy őt is „kiértékelik”.
 
 ## Életterületek
 
@@ -92,19 +92,19 @@ A Pragma mögött a kiszámíthatóság, a biztonság és a felelősség szüks�
 
 **Pragma és Ludus.** A Ludus játékos és kötetlen, a Pragma tervező. A kettő ritkán áll közel egymáshoz.
 
-**Pragma és lelkiismeretesség.** A Big Five lelkiismeretessége (bf.C) általános tervezőkészség, a Pragma a párválasztás szempontjairól szól. Az egyik nem helyettesíti a másikat.
+**Pragma és lelkiismeretesség.** A Big Five lelkiismeretessége (bf.C) az általános tervezőkészséget írja le, a Pragma pedig csak a párválasztás szempontjait.
 
 **Pragma és érdekházasság.** A megfontolt választás nem egyenlő az érdekből kötött kapcsolattal; a négy tétel erre nem kérdez rá.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A sávhatárokat mi vontuk meg, nem normák és nem klinikai küszöbök. A szám a négy válasz átlaga, 1 és 5 között.
+A határokat az oldal jelölte ki, normaként vagy klinikai küszöbként ne olvasd. A pontszám a négy válasz 1–5-ös átlaga.
 
-**Nagyon alacsony és alacsony (3 alatt).** Úgy emlékszel, hogy a hátteret, a családot és a karriert nem vetetted össze előre. Az érzés vagy a véletlen vezetett.
+**Nagyon alacsony vagy alacsony (3 alatt).** Úgy emlékszel, hogy a hátteret, a családot és a karriert nem vetetted össze előre. Az érzés vagy a véletlen vezetett.
 
 **Közepes (3–4).** Szempont volt a háttér és a jövő, de nem egyedüliként. Sok hosszabb kapcsolatban ez a jellemző.
 
-**Magas és nagyon magas (4 fölött).** A kapcsolat kiválasztásában a gyakorlati illeszkedés fontos szerepet játszott. Ez nem hidegség és nem számítás; érdemes csak megnézni, hogy az érzelmi oldal is megkapja a helyét.
+**Magas vagy nagyon magas (4 fölött).** A párod kiválasztásában sokat számított a gyakorlati illeszkedés. Ez még nem hidegség vagy számítás; elég megnézni, hogy az érzelmi oldal is kap-e helyet.
 
 Egyik sáv sem minősít.
 
@@ -154,11 +154,11 @@ Judit felír három dolgot, amit az érzéséről tud, és hármat a józan olda
 
 [kérdés] Melyik szempontot vennéd át a korábbi kapcsolatodból, és melyiket hagynád ott?
 
-**Mit mutat a három történet együtt?** Rékánál a tervezés és az őszinte közeledés, Attilánál a lista és az érzés ütközése, Juditnál a múlt tapasztalatából fakadó óvatosság kapott helyet. A Pragma nem jelent érzelemhiányt.
+**Mit hoz ki Réka, Attila és Judit esete?** Rékánál a tervezés és az őszinte közeledés viszonya, Attilánál a lista és az érzés ütközése, Juditnál a korábbi házasságból hozott óvatosság. A Pragma nem érzelemhiány.
 
 ## Kommunikációs példák
 
-Ötletek, amelyeket a saját stílusodra szabhatsz.
+Kiinduló mondatok, a saját stílusodra igazítva használhatók.
 
 - Párodnak, ehelyett: „Meg kell beszélnünk a jövőt.” Próbáld így: „Szeretném tudni, hogyan képzeled el a következő pár évet, és én is elmondom, hogyan látom.”
 - Magadnak, ehelyett: „Nem felel meg a feltételeimnek.” Próbáld így: „Melyik szempont fontos igazán, és melyik megszokás?”
@@ -167,11 +167,11 @@ Judit felír három dolgot, amit az érzéséről tud, és hármat a józan olda
 
 ## Gyakorlatok
 
-Négy próba következik. Ha egyik nehéznek tűnik, vágd kisebbre, vagy kérj hozzá támogatást valakitől.
+Négy próba jön. Ha valamelyik nehéznek tűnik, szeleteld kisebbre, vagy kérd valaki segítségét.
 
 ### 1. Lista és érzés
 
-*Cél:* a szempontok és érzések szétválasztása. *Idő:* egy alkalom, tizenöt perc.
+*Cél:* a szempontok és érzések szétválasztása. *Időtartam:* egyszeri alkalom, negyedóra.
 
 Írj két oszlopot: mit tudok (tények), mit érzek (érzések). Nézd meg, melyik hiányzik.
 
@@ -179,7 +179,7 @@ Négy próba következik. Ha egyik nehéznek tűnik, vágd kisebbre, vagy kérj 
 
 ### 2. Alku nélküli kritériumok
 
-*Cél:* a lényeges és a megszokott szempontok elkülönítése. *Idő:* egy hét.
+*Cél:* elkülöníteni a lényeges és a csak megszokott szempontokat. *Időtartam:* egy hét.
 
 Válassz ki legfeljebb három feltételt, amely nem alku tárgya. A többit nevezd „kívánalomnak”.
 
@@ -187,7 +187,7 @@ Válassz ki legfeljebb három feltételt, amely nem alku tárgya. A többit neve
 
 ### 3. A jövőkép-beszélgetés
 
-*Cél:* a közös tervek feltárása kíváncsisággal. *Idő:* egy beszélgetés.
+*Cél:* kíváncsisággal feltárni a közös terveket. *Időtartam:* egy beszélgetés.
 
 Kérdezzétek meg egymást: hol láttok magatokat öt év múlva? Ne ítélkezz, csak hallgasd.
 
@@ -195,7 +195,7 @@ Kérdezzétek meg egymást: hol láttok magatokat öt év múlva? Ne ítélkezz,
 
 ### 4. Egy érzelmi lépés
 
-*Cél:* érzelmi közelség a tervezés mellé. *Idő:* három hét, heti egy alkalom.
+*Cél:* a tervezés mellé érzelmi közelséget tenni. *Időtartam:* három hét, heti egy este.
 
 Mondj el a társadnak olyat, amit érzel iránta, nem tervezésről, hanem érzésről.
 
@@ -203,10 +203,10 @@ Mondj el a társadnak olyat, amit érzel iránta, nem tervezésről, hanem érz�
 
 ## Mikor érdemes segítséget kérni?
 
-A megfontolt párválasztás nem baj. Kérj segítséget, ha a mérlegelés miatt hónapok óta nem tudsz dönteni, ha a lista alapján minden lehetőséget elutasítasz, és ez egyedül hagy, ha tartós belső háború folyik a család elvárásai és a saját vágyaid között, vagy ha a tervezés kényszeres szorongássá vált. Pszichológus vagy párterapeuta jó első lépés. Ha önbántás gondolata megjelenik, hívd a 116-123-at (Lelki Elsősegély, díjtalan); közvetlen életveszélynél a 112 a megfelelő szám.
+A megfontolt párválasztás önmagában nem baj. Szakemberhez akkor fordulj, ha a mérlegelés miatt hónapok óta nem tudsz dönteni, ha a lista alapján minden lehetőséget elutasítasz, és ez egyedül hagy, ha tartós belső háború folyik a család elvárásai és a saját vágyaid között, vagy ha a tervezés kényszeres szorongássá vált. Elsőként pszichológushoz vagy párterapeutához fordulhatsz. Ha önbántalmazás gondolata tűnik fel, a Lelki Elsősegély díjmentes száma a 116-123; közvetlen életveszélyben a 112-t tárcsázd.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet hat vizsgálatra épít: Huang (1999) a rövid formáról, Hammock és Richardson (2011) a kapcsolati szakaszokról, Lacey és munkatársai (2004) a szexuális erkölcsről, Benfante és munkatársai (2024) a kapcsolati státuszról, Cho és Cross (1995) a kulturális eltérésekről, Clemente és munkatársai (2020) az életkorról és az elégedettségről.
+[kutatás] Hat vizsgálat adja az alapját: Huang (1999) a rövid forma szerkezetéről, Hammock és Richardson (2011) a kapcsolat szakaszairól, Lacey és munkatársai (2004) a szexuális erkölcsről, Benfante és munkatársai (2024) a kapcsolati státuszról, Cho és Cross (1995) a kulturális eltérésekről, Clemente és munkatársai (2020) az életkorról és az elégedettségről.
 
-Mindegyik forrás csoportszintű, jellemzően diák- vagy online mintán készült, és egyik sem magyar. Itt a magyar validáció hiányzik, a szöveg fordítása nem ellenőrzött, a sávok mesterséges beosztások, a fejezetet szakember nem nézte át. A stílus nem típus és nem ítélet: egy tizenkilenc évesnél mást jelent, mint egy újrakezdő felnőttnél. Ha a téma tartósan terhel, vagy önsértésre gondolsz, keress szakembert; a 116-123 vonalon és azonnali veszélynél a 112-n segítséget kapsz.
+A források csoportszintűek, többnyire diák- vagy online mintán készültek, és egyik sem magyar. Nálunk hiányzik a magyar validáció, a fordítást senki nem ellenőrizte, a sávok mesterséges beosztások, a fejezetet külső szakember nem olvasta. A stílus nem típus és nem ítélet: egy tizenkilenc évesnél mást jelent, mint egy újrakezdő felnőttnél. Ha a téma tartósan terhel, vagy önsértésre gondolsz, keress szakembert; a 116-123-as vonalon és közvetlen veszély esetén a 112-n segítséget kapsz.

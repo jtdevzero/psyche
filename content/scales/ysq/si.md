@@ -22,7 +22,7 @@ A pontszám csupán azt jelzi, mennyire ismerős neked ez az élmény. Azt nem m
 
 ## Mit mér a skála, és mit nem {d}
 
-A tételek arra kérdeznek rá, mennyire érzed magad különbözőnek, csoportokon kívül állónak, a közösségtől elzártnak. Hatfokú válaszokból átlag lesz. Mögötte Young sématerápiás elmélete áll, a magyar szöveg saját fordításunk, tételenként még senki nem vetette össze az eredetivel.
+A kérdések azt vizsgálják, mennyire érzed magad más fajtának, kívülállónak, elszigeteltnek a közösségekben. A hatfokú válaszok átlaga adja az eredményt. Az elmélet Young sématerápiájából jön; a magyar tételek a mi fordításunk, soronkénti egyeztetés az eredetivel nem történt.
 
 [kutatás] Olasz mintán végzett vizsgálatban összesen több mint ezer ember töltötte ki a hosszú kérdőívet. Skálánként következetes eredmény született, az egész elméleti felépítés azonban nem igazolódott maradéktalanul. Itthoni vizsgálatról nem tudunk.
 
@@ -42,7 +42,7 @@ Két helyen lehet beavatkozni: amikor meghallod a belső mondatot („nem illek 
 
 ## Honnan alakulhat ki {d}
 
-Hogy mi állhat a kívülállás érzése mögött, arról a kérdőív nem szól; az alábbi lehetőségek keveredhetnek.
+A kívülállás mögötti okokról a kérdőív nem árul el semmit; a lenti lehetőségek akár együtt is jelen lehetnek.
 
 [modell] Az elmélet szerint ez a minta gyakran olyan korai helyzetekből nő ki, amelyekben a gyerek eltért a környezetétől: más volt a család, a nyelv, a vallás, az anyagi helyzet, a testalkat vagy a kedély, esetleg gyakran költöztek, vagy a család maga is elszigetelten élt. Szerepe lehet a kortársak kiközösítésének is, és annak, hogy a családban nem volt tere az ismerkedésnek.
 
@@ -54,9 +54,9 @@ Hogy mi állhat a kívülállás érzése mögött, arról a kérdőív nem szó
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A hovatartozás igénye áll a háttérben: az érzés, hogy van hely, ahol számítasz, és ahol nem kell mást játszanod.
+A hiányzó elem a hovatartozás: annak érzése, hogy van olyan hely, ahol számítasz, és nem kell szerepet játszanod.
 
-**Közösség.** Az a tapasztalat, hogy egy csoport része vagy, és hiányoznál, ha nem lennél ott.
+**Közösség.** Átéled, hogy egy csoport tagja vagy, és hiányolnának, ha nem jelennél meg.
 
 **Hasonlóság.** Az a tudat, hogy van valaki, aki érti, miről beszélsz, és nem kell mindent elmagyaráznod.
 
@@ -128,9 +128,9 @@ Ha a kapcsolódási lehetőségek valóban szűkösek, a kis, ismétlődő helyz
 
 **Magány.** A magány a kapcsolatok hiányának fájdalma. A séma ennél stabilabb meggyőződés, amely társas helyzetben is megmarad.
 
-**Társas szorongás.** A társas szorongás a megítélés félelme, a társas izoláció pedig a másság és a kívülállás érzése. A kettő gyakran együtt jár.
+**Társas szorongás.** Ott a megítélés rettegése a fő, itt a másság és a kívülállás érzése. Gyakran együtt fordulnak elő.
 
-**Fogyatékosság / szégyen.** A szégyen azt súgja, hogy hibás vagy, az izoláció azt, hogy más vagy. Aki szégyelli magát, el is bújhat, de a két érzés nem ugyanaz.
+**Szégyen.** A szégyen azt suttogja, hogy hibás vagy; az izoláció azt, hogy más vagy. A szégyenkező ember el is rejtőzhet, de a két érzés nem ugyanaz.
 
 **Bizalmatlanság / abúzus.** Ott attól tartasz, hogy a másik árt neked, itt attól, hogy nem vagy közülük való.
 
@@ -140,11 +140,11 @@ Ha a kapcsolódási lehetőségek valóban szűkösek, a kis, ismétlődő helyz
 
 Hat fokozatú tételekből átlag készül. Ennek 2,7 alatti szakaszát hívjuk alacsonynak, 4,3 fölöttit magasnak; ezek a határok az alkalmazás saját beosztásai.
 
-**Alacsony.** Többnyire úgy érzed, hogy van hely, ahova tartozol, és hasonlítasz másokhoz. Egyes csoportokban természetesen lehetsz kívülálló, ez nem jelent problémát.
+**Alacsony.** Általában érzed, hogy van helyed, és hasonlítasz másokra. Egy-egy társaságban persze kívülállónak érezheted magad, ez nem gond.
 
 **Közepes.** Bizonyos közösségekben otthon érzed magad, másokban idegennek. Érdemes megnézni, mi a különbség: a csoport mérete, a téma, a hierarchia vagy valaki személye.
 
-**Magas.** A kívülállás érzése gyakran jelen van, és befolyásolja, hová mész el, kit hívsz, mennyire nyílsz meg. Ez nem hiba és nem betegség, hanem azt jelzi, hogy megér egy beszélgetést, bizalmas emberrel vagy szakemberrel. A kérdőív a pillanatnyi állapotot rögzíti: egy költözés, szakítás, betegség vagy munkahelyváltás átmenetileg emelheti.
+**Magas.** A kívülállás érzése gyakran kísér, és hat arra, hová mész, kit hívsz fel, mennyire nyílsz meg. Nem hiba és nem betegség, inkább olyasmi, amiről érdemes bizalmas emberrel vagy szakemberrel beszélni. A kérdőív a pillanatnyi állapotot rögzíti, egy költözés, szakítás, betegség vagy munkahelyváltás ideiglenesen feljebb viheti.
 
 ## Esetek
 
@@ -204,7 +204,7 @@ Mit érdemes megfigyelni? A „hasonló” emberek közössége néha könnyebb 
 
 [kérdés] Kik azok, akik valószínűleg értenék, min mész keresztül?
 
-**Mit mutat a három történet együtt?** Dávid elkerül, Panna alkalmazkodik, Gyula visszahúzódik a veszteség után. Mindhármuknál volt valós oka a kívülállásnak: költözés, háttérbeli különbség, gyász. Egyikük sem a „nagy társaságnál” kezdte, hanem egy emberrel, egy mondattal vagy egy kis közösséggel. A séma az ilyen kis, jól sikerült kapcsolódásokból veszít az erejéből.
+**Mit mutat a három történet együtt?** Dávid kerüli a társaságot, Panna túlalkalmazkodik, Gyula a veszteség után húzódott be. Mindegyiküknél volt valós alapja a kívülállásnak: költözés, más háttér, gyász. Egyikük sem tömegben kezdett újra, hanem egyetlen emberrel, egyetlen mondattal vagy egy kis körben. A séma az ilyen apró, sikeres kapcsolódásokon gyengül.
 
 ## Kommunikációs példák
 
@@ -218,7 +218,7 @@ Mondatötletek a kapcsolódáshoz: hasznosítsd, ami hozzád illik, a többit ha
 
 ## Gyakorlatok
 
-Apró kísérletek következnek. Ha egy gyakorlat túl nehéz, tedd félre, és beszélgess valakivel, akiben bízol.
+Kis kísérletek jönnek. Ha egyik túl nehéznek bizonyul, tedd le egy időre, és beszélgess valakivel, akiben megbízol.
 
 ### 1. Hova tartozom, hova nem?
 
@@ -226,7 +226,7 @@ Apró kísérletek következnek. Ha egy gyakorlat túl nehéz, tedd félre, és 
 
 Rajzolj egy térképet a közösségeidről: család, munka, barátok, hobbi, online közösségek. Jelöld mindegyiknél egy 1–5-ös skálán, mennyire érzed magad otthon. Nézd meg, hol magasabb a szám, és mi a közös ezekben.
 
-*Biztonsági megjegyzés:* nem az a cél, hogy mindenhova beilleszkedj. Ha valahol valóban kirekesztenek, az fontos információ.
+*Vigyázz:* nem az a cél, hogy bárhová beilleszkedj. Ha valahol tényleg kirekesztenek, az is hasznos tudnivaló.
 
 ### 2. A kivétel-lista
 
@@ -234,7 +234,7 @@ Rajzolj egy térképet a közösségeidről: család, munka, barátok, hobbi, on
 
 Írd fel azokat a pillanatokat, amikor mégis kapcsolódtál valakivel: egy mosoly, egy közös nevetés, egy hosszabb beszélgetés. Ne értelmezd, csak jegyezd fel. A két hét végén olvasd át.
 
-*Biztonsági megjegyzés:* ha a lista üres, az nem bizonyít semmit, csak azt, hogy kevés a lehetőség. Ilyenkor a következő gyakorlat segíthet.
+*Vigyázz:* az üres lista nem bizonyíték, legfeljebb azt jelzi, hogy kevés volt az alkalom. Ilyenkor a következő gyakorlat jöhet.
 
 ### 3. Egy ember, egy lépés
 
@@ -264,4 +264,4 @@ A társas izoláció mérséklésében ritkán a nagy gesztusok segítenek. Hat�
 
 [kutatás] Leigh-Hunt és munkatársai szerint a társas elszigeteltség és a magány összefügg a korai halálozással és a szív- és érrendszeri betegségekkel, a mentális egészségi következmények kapcsolata is következetes, de az ok-okozati irányra az adatok korlátozottan alkalmasak. A sématerápia személyiségzavarokban mért átlagos hatása kis-közepes volt (g = 0,359). Ezek az eredmények nem a társas izoláció sémájáról, hanem tágabb kérdésekről szólnak, és nem bizonyítják, hogy egy gyakorlat vagy fejezet ugyanezt a hatást hozza.
 
-Korlátok. A magyar változat saját fordítás, tételenként nem ellenőrzött, szakmai lektorálása nem történt meg. A sávhatárok helyi szerkesztői konvenciók. A kutatások nagy része keresztmetszeti és önbeszámolós. A fejezet nem diagnosztizál, és nem helyettesíti a szakmai segítséget. Ha a kívülállás mellé tartós reménytelenséget, önsértő gondolatokat vagy a mindennapokat akadályozó levertséget tapasztalsz, fordulj háziorvoshoz vagy pszichológushoz. A Lelki Elsősegély Telefonszolgálat (116-123) bármikor hívható, közvetlen veszélyben hívd a 112-t.
+Mit nem tud ez a fejezet? A magyar tételek saját fordítások, soronként nem egyeztettük őket, szakmai lektor nem nézte át. A sávhatárok szerkesztői megállapodások. A hivatkozott kutatások többnyire keresztmetszetiek és önbeszámolóra épülnek. Diagnózist nem ad, segítséget nem pótol. Ha a kívülállás mellé tartós reménytelenség, önsértő gondolat vagy a mindennapokat akadályozó levertség társul, szólj háziorvosnak vagy pszichológusnak. A Lelki Elsősegély Telefonszolgálat a 116-123-as számon éjjel-nappal elérhető; közvetlen veszélyben hívd a 112-t.

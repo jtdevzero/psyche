@@ -76,3 +76,16 @@ Ez javaslat, nem kész ígéret. A számok a 10.16-os ágon mért állapotból j
 3. Fontos-e a terapeutamód a következő hónapokban, vagy a tartalom és az olvasó élmény az első?
 4. Készülhet-e külső, hálózatot használó funkció (például online szinkron)? Jelenleg nem, mert nincs adattovábbítás.
 5. Mekkora legyen az olvasási tempó: kevés, nagyon mély fejezet, vagy tovább szélesítsünk?
+
+## Nagy ütemterv a 10.22 után (dizájn, UX, kód, adatréteg, minőség, tartalom)
+
+| Terület | Tartalom |
+|---|---|
+| Dizájn / UI | Egységes tokenrendszer (tér, mozgás, árnyék, sarok); három téma finomítása; eredménytábla-sablonok minden skálatípusra; ábrakönyvtár (radar, idősor, kapcsolati térkép); üres és hibaállapotok; mikroanimáció `prefers-reduced-motion` mellett |
+| UX | Első indulás 3 lépésben; „mai ajánlott” kártya; folyamatos olvasás szakaszok között; kevesebb kattintás az eredményig; egykezes mobilhasználat |
+| Frontend / kód | Lusta betöltés kérdőívenként és fejezetenként (a `chapters.mjs` 5,5 MB); az `app.mjs` szétbontása `src/features` modulokra; közös komponensek a `src/ui`-ban; kisebb bundle |
+| Adatréteg (nincs szerver) | Verziózott séma és migráció régi mentéssel futó teszttel; nagy adat mentés-tesztje; titkosítás és kulcsszármaztatás felülvizsgálata; IndexedDB-re áttérés csak előzetes kérdés után (visszafelé nem kompatibilis) |
+| Minőség | axe és Lighthouse a CI-ben; valódi eszközös tesztpad; kiadásonkénti tartalmi trend |
+| Tartalom | Szakmai átnézés után a „kész” kapu fokozatos megnyitása, az érzékeny fejezetekkel kezdve; tudástár bővítése |
+
+Sorrend: 10.18 Olvasó, 10.19 Eredmény és idősor, 10.20 Terapeutamód és mentés, 10.21 Technika, majd a fenti blokkok.

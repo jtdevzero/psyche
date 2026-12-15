@@ -14,7 +14,7 @@ const A_CUT={1:2,2:2,3:2,4:3,5:3,6:3};
 makeTest({
   id:'asrs',key:'asrs-responses-v1',name:'Felnőttkori ADHD-tünetek (ASRS v1.1)',c1:'#fbbf24',c2:'#f97316',
   tab:'Figyelem',tabSub:'ASRS v1.1 · 18 item',scale:FREQ_ASRS,
-  header:{status:'valid',statusText:'Validált szűrő · Kessler és mtsai (2005), WHO',
+  header:{status:'valid',statusText:'Az eredeti szűrő validált · Kessler és mtsai (2005), WHO · a helyi fordítás nem validált',
     eyebrow:'Adult ADHD Self-Report Scale v1.1 · World Health Organization',
     title:'Hogyan működik a <em style="color:#fbbf24">figyelmed</em>',
     lead:'Az ASRS v1.1 a WHO felnőttkori ADHD-szűrője, a DSM 18 tünetéhez igazodva. Az első hat kérdés (A rész) maga a szűrő: ez jelzi a legjobban, érdemes-e szakemberrel alaposabban megnézni. A további tizenkettő (B rész) árnyalja a képet.',
@@ -57,7 +57,7 @@ const band=t=>t>=20?{l:'Súlyos tünetek',c:'#fb7185'}:t>=15?{l:'Közepesen súl
 makeTest({
   id:'phq9',key:'phq9-responses-v1',name:'Lehangoltság (PHQ-9)',c1:'#60a5fa',c2:'#818cf8',
   tab:'Hangulat',tabSub:'PHQ-9 · 9 item',scale:FREQ_2W,
-  header:{status:'valid',statusText:'Validált szűrő · Kroenke, Spitzer & Williams (2001)',
+  header:{status:'valid',statusText:'Az eredeti szűrő validált · Kroenke, Spitzer & Williams (2001) · a helyi fordítás nem validált',
     eyebrow:'Patient Health Questionnaire-9 · Kroenke, Spitzer & Williams (2001)',
     title:'Hogy <em style="color:#60a5fa">vagy</em> mostanában',
     lead:'A PHQ-9 a világon az egyik leggyakrabban használt depresszió-szűrő. Kilenc kérdése a depressziós epizód kilenc tünetét követi, az elmúlt két hétre vonatkozóan.',
@@ -84,7 +84,7 @@ const band=t=>t>=15?{l:'Súlyos szorongás',c:'#fb7185'}:t>=10?{l:'Közepes szor
 makeTest({
   id:'gad7',key:'gad7-responses-v1',name:'Szorongás (GAD-7)',c1:'#2dd4bf',c2:'#34d399',
   tab:'Szorongás',tabSub:'GAD-7 · 7 item',scale:FREQ_2W,
-  header:{status:'valid',statusText:'Validált szűrő · Spitzer és mtsai (2006)',
+  header:{status:'valid',statusText:'Az eredeti szűrő validált · Spitzer és mtsai (2006) · a helyi fordítás nem validált',
     eyebrow:'Generalized Anxiety Disorder-7 · Spitzer, Kroenke, Williams & Löwe (2006)',
     title:'Mennyire <em style="color:#2dd4bf">feszült</em> a rendszered',
     lead:'A GAD-7 rövid szorongás-szűrő: hét kérdés az elmúlt két hét aggódásáról, feszültségéről és nyugtalanságáról. A generalizált szorongás mellett a pánik- és szociális szorongás szűrésére is használják.',

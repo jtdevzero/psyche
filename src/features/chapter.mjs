@@ -1,6 +1,6 @@
 // Markdown-fejezetek megjelenítése (a src/generated/chapters.mjs adataiból). Tiszta függvények, mind escape-elve.
 import {chapters} from '../generated/chapters.mjs'
-import {sources8} from '../generated/sources.mjs'
+import {sources8,sourcesCheckedOn} from '../generated/sources.mjs'
 import {LAYERS,words,readMinutes} from '../core/text.mjs'
 export const hasChapter=slug=>Object.hasOwn(chapters,slug)
 export const getChapter=slug=>hasChapter(slug)?chapters[slug]:null
@@ -26,7 +26,7 @@ export function renderSections(ch){
 const hrefMd=ref=>/^https:/.test(ref)?ref:'https://pubmed.ncbi.nlm.nih.gov/'+ref+'/'
 export function renderSources(ch,labels={}){
  const items=ch.sources.filter(k=>sources8[k]).map(k=>{const [label,type,ref,year]=sources8[k];return '<li><a class="ref9" target="_blank" rel="noopener noreferrer" href="'+escMd(hrefMd(ref))+'">'+escMd(label)+(year?' ('+year+')':'')+' ↗</a><br><small>'+escMd(type)+'</small></li>'})
- return items.length?'<section class="md10 md10-src" data-level="d"><h2 tabindex="-1">Hivatkozott források</h2><ol>'+items.join('')+'</ol><p><small>A források automatikusan egyeztetett adatai (szerző, cím, év): audit/sources.json. A hivatkozás nem igazolja a helyi tesztváltozat validáltságát.</small></p></section>':''
+ return items.length?'<section class="md10 md10-src" data-level="d"><h2 tabindex="-1">Hivatkozott források</h2><ol>'+items.join('')+'</ol><p><small>A források adatait (szerző, cím, év) automatikusan egyeztettük a PubMeddel'+(sourcesCheckedOn?' ('+escMd(sourcesCheckedOn)+')':'')+': audit/sources.json. A hivatkozás nem igazolja a helyi tesztváltozat validáltságát.</small></p></section>':''
 }
 // 3. Kapcsolati háló: a fejezet középen, a frontmatter `related` mezőjének fejezetei körülötte; minden csomópont link.
 const netLines=t=>{const out=[''];for(const w of String(t).split(/\s+/)){if((out.at(-1)+' '+w).trim().length>18&&out.at(-1))out.push(w);else out[out.length-1]=(out.at(-1)+' '+w).trim()}return out.slice(0,3).map(l=>l.length>22?l.slice(0,21)+'…':l)}

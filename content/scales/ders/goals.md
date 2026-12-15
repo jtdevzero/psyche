@@ -22,13 +22,13 @@ Ez a szám nem kórkép és nem munkahelyi minősítés; lehet, hogy csupán egy
 
 ## Mit mér a skála, és mit nem {d}
 
-Az alskála három tételből áll, mindhárom a „Amikor feldúlt vagyok…” bevezetővel indul: „nehezen tudom elvégezni a munkámat”, „nehezen tudok másra összpontosítani”, „nehezen tudok koncentrálni”. Az 1 a „szinte soha”, az 5 a „szinte mindig”. Fordított tétel nincs, a három válasz összeadódik. Az átlag olvasási kerete a rendszer saját megállapítása, nem külső mérce.
+Három tétel tartozik ide, és mind az „Amikor feldúlt vagyok…” kezdetű mondat folytatása: „nehezen tudom elvégezni a munkámat”, „nehezen tudok másra összpontosítani”, „nehezen tudok koncentrálni”. A válaszok 1-től („szinte soha”) 5-ig („szinte mindig”) mennek, fordított tétel nincs, a három szám egyszerűen összeadódik. Az átlagok értelmezési keretét az oldal maga állította fel, külső mérce nincs mögötte.
 
-A hat alskálás rövid változatot 2016-ban Kaufman és munkatársai mutatták be, a hosszú DERS tételeinek feléből. Portugál nyelven 646 fős mintán Gouveia és munkatársai elfogadható illeszkedést kaptak. A magyar megfogalmazás helyben született, hazai mintán nem próbálták ki, és normaadat sincs hozzá.
+A hat alskálás rövid változatot Kaufman és munkatársai közölték 2016-ban, a hosszú DERS tételeinek felével. Gouveia és munkatársai portugál nyelvű, 646 fős mintán elfogadható illeszkedést találtak. A magyar megfogalmazás itt készült, hazai mintán még nem vizsgálták, normaadat sincs.
 
-[kutatás] Hallion és munkatársai 427 kezelést kereső felnőttnél vizsgálták a DERS-t és rövid változatait. A rövid formák erős általános tényezőt mutattak, mellette az egyes alskálák kisebb, külön részt adtak. A Célirányos működés alskála (a szerzők „Goals” néven említik) az egyetlen, amely a kognitív-viselkedésterápia kimenetelét előre jelezte: aki a feldúltság közben nehezebben tudott célra törni, annál gyengébb volt a kezelésre adott válasz, miközben az általános zavartság súlyosabb foka jobb választ jósolt.
+[kutatás] Hallion és munkatársai 427, kezelést kereső felnőtt adatain vetették össze a DERS-t és rövid formáit. A rövid változatokban erős általános tényező mellett az alskálák kisebb, önálló részt is hordoztak. Az egyetlen alskála, amely a kognitív-viselkedésterápia kimenetelét előre jelezte, a Célirányos működés („Goals”) volt: akinek feldúltan nehezebben ment a célra törés, annál gyengébben reagált a kezelésre, miközben az általános zavartság súlyosabb foka jobb eredményt jósolt.
 
-[magyarázat] A kutatás nem bizonyítja, hogy a te pontszámod a te későbbi terápiás sikeredet jósolná. Annyit jelez, hogy ezen az egy területen érdemes külön figyelmet fordítani, és hogy a magas érték nem reménytelenséget jelent. A skála azt sem mondja meg, mekkora a tényleges teljesítményromlás, csak azt, hogy te milyennek éled meg.
+[magyarázat] Ebből nem az következik, hogy a te pontszámod megmondja, hogyan fog menni a terápiád. Legfeljebb annyi, hogy ezen az egy területen érdemes figyelni, és a magas érték nem jelent reménytelenséget. A tényleges teljesítményromlás mértékét a skála nem tudja, csak azt, hogy te hogyan éled meg.
 
 ## Hogyan működik {d}
 
@@ -46,7 +46,7 @@ A hat alskálás rövid változatot 2016-ban Kaufman és munkatársai mutatták 
 
 A nehézség eredetét három tételből nem lehet megmondani. Több útvonal is szóba jön, és együtt is hathatnak.
 
-[modell] Az egyik a figyelem alapadottsága: van, akinek a figyelme lazább, könnyebben elterelődik, és ez érzelmi nyomás alatt kifejezettebb. Christian és munkatársai 306 egyetemistánál azt találták, hogy az érzelemszabályozási nehézségek önállóan összefüggtek az ADHD-tünetekkel (a figyelmetlenséggel is), de ez keresztmetszeti adat, és diagnózis nem következik belőle. A második az érzelmi hullám nagysága: aki érzékenyebb, annál nagyobb a figyelmet elvonó háttérzaj. A harmadik a tanult munkamód: ha gyerekkorban a teljesítményt feszültség mellett kellett produkálni (vizsga, szigorú elvárás, bírálat), akkor a stressz és a munka összekapcsolódhat. A negyedik a jelenlegi terhelés: alváshiány, betegség, túlterheltség, gyász, kiégés.
+[modell] Az első lehetőség a figyelem alapadottsága: van, akinek lazábban tapad a figyelme, és érzelmi nyomás alatt ez még inkább látszik. Christian és munkatársai 306 egyetemistánál azt találták, hogy az érzelemszabályozási nehézségek külön is együtt jártak az ADHD-tünetekkel (a figyelmetlenséggel is); ez keresztmetszeti adat, diagnózis nem következik belőle. A második az érzelmi hullám nagysága: minél érzékenyebb valaki, annál több a figyelmet elvonó háttérzaj. A harmadik a megtanult munkamód: ha korán azt szoktad meg, hogy feszültség mellett kell teljesíteni (vizsga, szigorú elvárás, bírálat), a stressz és a munka összefonódhat. A negyedik a mostani terhelés: kevés alvás, betegség, túlterheltség, gyász, kiégés.
 
 [kutatás] Schmeichel laboratóriumi kísérleteiben egy érzelmi kifejezést eltúlzó feladat után gyengült a következő végrehajtó feladat teljesítménye. A kimerülési modell ellenőrzésére szervezett, több mint kétezer fős, előre regisztrált ismétlés (Hagger és munkatársai) viszont közel nulla hatást mért (d = 0,04). Így nem lehet biztosan állítani, hogy az érzelmi küzdelem a napi „erőkészletet” fogyasztaná.
 
@@ -76,13 +76,13 @@ A „majd éjjel behozom” és a „mások tudnak dolgozni” mondatok külön�
 
 ## Aktiváló helyzetek és fenntartó körök
 
-A nehézség akkor kerül előtérbe, amikor a munka vagy a tanulás összeér egy feldúlt időszakkal: nehéz beszélgetés, kapcsolati feszültség, rossz hír, bírálat, betegség vagy gyász. Ha emellé alváshiány, éhség vagy túl sok feladat is társul, a hatás összeadódik. A kérdés ilyenkor nem a szorgalmad, hanem a rendelkezésre álló belső kapacitás.
+Akkor válik érezhetővé, ha a munka vagy a tanulás egybeesik egy feldúlt szakasszal: nehéz beszélgetés, feszült kapcsolat, rossz hír, kritika, betegség vagy gyász idején. Alváshiány, éhség vagy túl sok teendő mellett a hatások összeadódnak. Ilyenkor nem a szorgalmad a kérdés, hanem az, mennyi belső kapacitás maradt.
 
 [modell] A sématerápiás nézőpont szerint a feszültség alatti munka három jellegzetes irányt vehet.
 
 **Megadás.** „Ma már nem megy.” A feladat kiesik, a nap elveszik, és a másnap terhe nő.
 
-**Elkerülés.** A feladat helyett mást csinálsz: rendrakás, böngészés, kávé, valaki más feladata. Rövid távon enyhül a nyomás, hosszabb távon nő a határidő-szorongás.
+**Elkerülés.** A feladat helyett máshoz nyúlsz: rendet raksz, böngészel, kávét főzöl, más teendőjét intézed. Egy ideig csökken a nyomás, később viszont nő a határidő okozta szorongás.
 
 **Túlkompenzálás.** Mindenáron végigmész rajta: hajtasz, éjszakázol, tökéletesre törekszel. Kívülről megbízható vagy, belül a feszültség nő, és a hiba esélye is.
 
@@ -124,7 +124,7 @@ A leggyakoribb fenntartó kör: feldúltság, a figyelem szűkül, a munka nem h
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Három válasz összege 3 és 15 között lehet. Az alábbi három tartomány az oldal saját beosztása (az átlagos válasz 2,5 és 3,5 körül vágva), klinikai határnak ne tekintsd, hazai mintán nem ellenőrizték. Három tételnél egy válasz is átviheti a szomszéd sávba, ezért inkább irányt mutat.
+A három válasz összege 3 és 15 közé esik. A három tartományt az oldal jelölte ki (az átlag 2,5-nél és 3,5-nél vág), klinikai határként ne kezeld őket, hazai mintán nem tesztelték. Három tételnél egyetlen válasz is átcsúsztathat a szomszéd sávba, így az eredmény inkább irányt jelez.
 
 **Alacsony (3–7).** Úgy tűnik, feldúltan is többnyire meg tudsz maradni a feladatnál. Ez jó ritmus lehet, de előfordulhat az is, hogy a munkába menekülés a megküzdés módja: aki mindig dolgozik, az nem biztos, hogy meg is nyugszik. Érdemes megnézni, hogy a feladat az érzés elől véd-e.
 
@@ -209,7 +209,7 @@ Néhány mondat kölcsönbe; vedd át, ha jól esik, vagy írd át magadra.
 
 ## Gyakorlatok
 
-Négy próba következik, tetszőleges sorrendben, egymás nélkül is. Ha bármelyik pánikot, nagy szorongást vagy elöntő emléket hoz elő, állj le, és fordulj egy bizalmas emberhez vagy szakemberhez. Gyászban vagy súlyos megterheltségben a gyakorlat nem helyettesíti a támogatást.
+Négy gyakorlat vár, bármilyen sorrendben és egymástól függetlenül. Ha egyik pánikot, erős szorongást vagy rátörő emléket idéz, szakítsd meg, és kérj támaszt egy bizalmas embertől vagy szakembertől. Gyász vagy súlyos megterheltség idején a gyakorlat a támogatást nem pótolja.
 
 ### 1. Előbb szabályozz, aztán dolgozz
 
@@ -237,18 +237,18 @@ Ha felkavart az állapotod, szánj rá tíz percet: séta, lassú légzés, egy 
 
 ### 4. Az aggodalom elhelyezése
 
-*Cél:* a zavaró gondolatoknak külön hely adása. *Idő:* két hét, naponta tíz perc.
+*Cél:* a zavaró gondolatoknak külön időpontot adni. *Időtartam:* két hét, naponta tíz perc.
 
-Jelölj ki napi tíz percet, amikor tudatosan foglalkozol az aggodalmaiddal: írd le őket, és mellé egy lehetséges következő lépést. Amikor máskor ismét jönnek, mondd: „Ennek megvan a helye.” Lieberman és munkatársai szerint az érzés megnevezése csökkentette az amygdala választ; Guo metaanalízise szerint az írásban vagy beszédben kifejezett, kívülről szemlélő visszatekintés kis mértékben (g = −0,26) enyhítette az érzelmi választ. Ezek kis laboratóriumi hatások.
+Válassz naponta tíz percet, amikor szándékosan az aggodalmaiddal foglalkozol: írd le őket, mellé pedig egy lehetséges következő lépést. Ha máskor is előbukkannak, mondd magadnak: „Ennek megvan a helye.” Lieberman és munkatársai szerint az érzés megnevezése csökkentette az amygdala válaszát; Guo metaanalízise szerint az írásban vagy beszédben megfogalmazott, kívülről szemlélő visszatekintés kis mértékben (g = −0,26) mérsékelte az érzelmi választ. Mindkettő kis, laboratóriumi hatás.
 
 *Vigyázz:* ha az írás elmélyíti a rágódást, rövidítsd, vagy válts olvasásra.
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a munkád vagy a tanulásod hetek óta érdemben romlik, a figyelmi gondok mellett alvászavar, tartós lehangoltság vagy örömtelenség is jelentkezik, a feszültséget italhoz vagy más szerhez fordulva csillapítod, esetleg már az egyszerű feladat sem megy, fordulj szakemberhez; a háziorvos vagy a klinikai szakpszichológus jó kezdet. Ha reménytelenség, önsértő gondolat vagy a menekülés vágya merül fel, ne maradj magadban: közvetlen veszélyben a 112 hívható, egyébként a 116-123-as Lelki Elsősegély Telefonszolgálat díjmentesen, bármely napszakban.
+Szakember segítségét akkor érdemes kérned, ha a teljesítményed hetek óta jelentősen romlik, a figyelmi nehézségek mellé alvászavar, tartós lehangoltság vagy örömtelenség társul, a feszültséget alkohollal vagy más szerrel oldod, vagy már az egyszerű feladatok sem mennek. Első lépésnek a háziorvos vagy a klinikai szakpszichológus megfelel. Ha reménytelenség, önsértő gondolat vagy a menekülés vágya jelentkezik, ne maradj egyedül: közvetlen veszélyben hívd a 112-t, egyébként a 116-123-as Lelki Elsősegély Telefonszolgálatot, amely ingyenes és éjjel-nappal elérhető.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet csak olyan közleményekre épül, amelyek absztraktját elolvastam. A kérdőív szerkezetét és a kezelési kimenetellel való kapcsolatot Kaufman és mtsai (2016), Hallion és mtsai (2018), Gouveia és mtsai (2022) írják le. A figyelem és a szorongás viszonyáról Eysenck és mtsai (2007) elmélete és Angelidis és mtsai (2019) kísérlete szól; a rágódásról és az ismétlődő negatív gondolkodásról Nolen-Hoeksema és mtsai (2008), Wahl és mtsai (2019), Kovács és mtsai (2020). A halasztás és a hangulat kapcsolatát Tice és mtsai (2001) vizsgálták, az ADHD-tünetek és az érzelemszabályozás összefüggését Christian és mtsai (2020). A végrehajtó kontroll „kimerüléséhez” Schmeichel (2007) és Hagger és mtsai (2016) tartozik. A gyakorlatok hátteréhez Kjærvik és Bushman (2024), Lieberman és mtsai (2007) és Guo (2022) munkáját használtam, a különböző zavarcsoportok összevetéséhez Sloan és mtsai (2026) áttekintését. Mindegyik csoportszintű, többségük keresztmetszeti vagy laboratóriumi mérés, egyik sem szól rólad személyesen.
+[kutatás] Csak olyan közleményt használtam, amelynek az absztraktját végigolvastam. Témák szerint: a skála szerkezete és a terápiás kimenet (Kaufman 2016; Hallion 2018; Gouveia 2022); figyelem és szorongás (Eysenck 2007 elmélete, Angelidis 2019 kísérlete); rágódás és ismétlődő negatív gondolkodás (Nolen-Hoeksema 2008; Wahl 2019; Kovács 2020); halasztás és hangulat (Tice 2001); ADHD-tünetek és érzelemszabályozás (Christian 2020); a végrehajtó kontroll „kimerülése” (Schmeichel 2007; Hagger 2016). A gyakorlatok hátterét Kjærvik és Bushman (2024), Lieberman (2007) és Guo (2022) adja, a zavarcsoportok összevetését Sloan (2026) áttekintése. Mind csoportszintű, jórészt keresztmetszeti vagy laboratóriumi mérés, rólad személyesen egyik sem állít semmit.
 
-Amit nem tudunk. A fordítás helyi és magyar mintán nem próbálták ki; három tétel egy területhez kevés. A három tartomány határát mi jelöltük ki, hozzáértő nem hagyta jóvá. A pontszám nem betegségcímke és nem munkahelyi minősítés, és nem árulja el, honnan ered a nehézség. A kimerülési elmélet bizonytalan, a feldúltság és a figyelem kapcsolata pedig összetett. Ha a nehézség tartósan útban van, a következő lépés egy szakemberrel folytatott beszélgetés.
+Ismeretlenek maradnak a következők. A helyi fordítást magyar mintán nem tesztelték, és három tétel egy területhez kevés. A tartományok határait mi húztuk, szakértő nem hagyta jóvá őket. A szám nem diagnózis és nem munkahelyi értékelés, az okot sem árulja el. A kimerülési elmélet vitatott, a feldúltság és a figyelem kapcsolata összetett. Ha a nehézség tartósan akadályoz, szakemberrel érdemes beszélned.

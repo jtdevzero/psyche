@@ -19,7 +19,7 @@ const band=p=>p<=28?{l:'Nagyon alacsony jóllét',c:'#e11d48'}:p<=48?{l:'Alacson
 makeTest({
   id:'who5',key:'who5-responses-v1',name:'Jóllét (WHO-5)',c1:'#10b981',c2:'#d4a017',
   tab:'Közérzet',tabSub:'WHO-5 · 5 item',scale:WHO5_SCALE,
-  header:{status:'valid',statusText:'Validált skála · WHO (1998), Topp és mtsai (2015)',
+  header:{status:'valid',statusText:'Az eredeti skála validált · WHO (1998), Topp és mtsai (2015) · a helyi fordítás nem validált',
     eyebrow:'WHO-5 Well-Being Index · World Health Organization',
     title:'Milyen most a <em style="color:#10b981">közérzeted</em>',
     lead:'Öt kérdés az elmúlt két hétről: mennyire voltál jókedvű, nyugodt, energikus, kipihent, és mennyire voltak a napjaid érdekesek. A világ egyik legtöbbet használt jóllét-mérője; a kutatások szerint érzékenyen jelzi a lehangoltságot is.',
@@ -41,7 +41,7 @@ const band=t=>t>=27?{l:'Magas észlelt stressz',c:'#e11d48'}:t>=14?{l:'Közepes 
 makeTest({
   id:'pss',key:'pss10-responses-v1',name:'Észlelt stressz (PSS-10)',c1:'#f59e0b',c2:'#e11d48',
   tab:'Stressz',tabSub:'PSS-10 · 10 item',scale:PSS_SCALE,
-  header:{status:'valid',statusText:'Validált skála · Cohen, Kamarck & Mermelstein (1983)',
+  header:{status:'valid',statusText:'Az eredeti skála validált · Cohen, Kamarck & Mermelstein (1983) · a helyi fordítás nem validált',
     eyebrow:'Perceived Stress Scale · Sheldon Cohen',
     title:'Mennyire érzed <em style="color:#f59e0b">túlterheltnek</em> magad',
     lead:'A PSS nem azt méri, mennyi stresszes esemény ért, hanem azt, hogy <strong>mennyire élted meg kiszámíthatatlannak, kontrollálhatatlannak és túl soknak</strong> az életedet az elmúlt hónapban. Ugyanaz a helyzet az egyiknek kihívás, a másiknak túlterhelés.',
@@ -68,7 +68,7 @@ const band=m=>m>=75?{l:'Magas',c:'#e11d48'}:m>=50?{l:'Közepes',c:'#f59e0b'}:{l:
 makeTest({
   id:'cbi',key:'cbi-responses-v1',name:'Kiégés (CBI)',c1:'#e11d48',c2:'#7c3aed',
   tab:'Kiégés',tabSub:'CBI · 13 item',scale:CBI_FREQ,
-  header:{status:'valid',statusText:'Validált skála · Kristensen és mtsai (2005)',
+  header:{status:'valid',statusText:'Az eredeti skála validált · Kristensen és mtsai (2005) · a helyi fordítás nem validált',
     eyebrow:'Copenhagen Burnout Inventory · személyes és munkához kötött kiégés',
     title:'Mennyire <em style="color:#e11d48">merültél ki</em>',
     lead:'A Koppenhágai kiégés-kérdőív a kiégést a tartós testi és lelki kimerültségként határozza meg, és külön méri, mennyire vagy kimerült <strong>általában</strong>, és mennyire <strong>a munkád miatt</strong>. A különbség sokat elárul: máshol van a teendő, ha a munka merít le, és máshol, ha minden.',
@@ -100,7 +100,7 @@ const band=m=>m>4.3?{l:'Magas reziliencia',c:'#34d399'}:m>=3?{l:'Átlagos rezili
 makeTest({
   id:'brs',key:'brs-responses-v1',name:'Reziliencia (BRS)',c1:'#2563eb',c2:'#10b981',
   tab:'Reziliencia',tabSub:'BRS · 6 item',scale:BRS_SCALE,
-  header:{status:'valid',statusText:'Validált skála · Smith és mtsai (2008)',
+  header:{status:'valid',statusText:'Az eredeti skála validált · Smith és mtsai (2008) · a helyi fordítás nem validált',
     eyebrow:'Brief Resilience Scale · Smith, Dalen, Wiggins, Tooley, Christopher & Bernard (2008)',
     title:'Milyen gyorsan <em style="color:#60a5fa">állsz talpra</em>',
     lead:'A BRS a reziliencia legszűkebb, legmérhetőbb jelentését vizsgálja: <strong>mennyire gyorsan jössz helyre</strong> egy stresszes esemény vagy kudarc után. Nem azt, hogy mennyire vagy erős, hanem hogy mennyire rugalmas.',

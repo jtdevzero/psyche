@@ -84,7 +84,8 @@ export function build(){
  const errors=[]
  const src=JSON.parse(readFileSync(join(root,'content/sources.json'),'utf8')).sources
  const tiers=JSON.parse(readFileSync(join(root,'content/tiers.json'),'utf8')).scales
- const sourcesMod=`// GENERÁLT FÁJL – ne szerkeszd. Forrás: content/sources.json. Generálja: node tools/build-index.mjs\nexport const sources8=${JSON.stringify(Object.fromEntries(Object.entries(src).map(([k,v])=>[k,[v.label,v.type,v.ref,v.year??null]])),null,1)}\n`
+ const checkedOn=(()=>{try{return JSON.parse(readFileSync(new URL('../audit/sources.json',import.meta.url),'utf8')).generatedOn||null}catch{return null}})()
+ const sourcesMod=`// GENERÁLT FÁJL – ne szerkeszd. Forrás: content/sources.json. Generálja: node tools/build-index.mjs\nexport const sourcesCheckedOn=${JSON.stringify(checkedOn)}\nexport const sources8=${JSON.stringify(Object.fromEntries(Object.entries(src).map(([k,v])=>[k,[v.label,v.type,v.ref,v.year??null]])),null,1)}\n`
  const chapters={}
  const dir=join(root,'content/scales')
  if(existsSync(dir))for(const inst of readdirSync(dir).sort())for(const f of readdirSync(join(dir,inst)).filter(f=>f.endsWith('.md')).sort()){

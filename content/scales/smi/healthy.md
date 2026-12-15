@@ -22,11 +22,11 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-Az Egészséges felnőtt mód öt tételét az SMI hatvanöt állításából te is megválaszoltad, hat fokozatú skálán, „soha” és „mindig” között. Az öt tétel mindegyike a gondoskodás egy-egy oldalát érinti: tudod, mire van szükséged érzelmileg és testileg; egészségesen vigyázol magadra; ha kell, határt szabsz; reális elvárásokat támasztasz magaddal szemben; és segítséget kérsz, ha szükséged van rá. Az átlag 1 és 6 között mozog, és minden egyes fok eltérés a tételben 0,2-del tolja el.
+Az SMI hatvanöt állításából öt tartozik az Egészséges felnőtt módhoz, és mindegyiket hat fokozaton, „soha” és „mindig” között jelölted. Az öt tétel a gondoskodás öt arcát érinti: felismered, mire van szükséged lelkileg és testileg; jól bánsz magaddal; szükség esetén határt húzol; észszerű mércét állítasz magadnak; és kérsz, ha kell. A pontszám az átlag, ezért egy tétel egy fokos eltérése 0,2-del mozdítja.
 
-A mód mérésének kutatási háttere még formálódik. A rövid SMI szerzői (Lobbestael és mtsai) 863 résztvevő adatai alapján tizennégy tényezős szerkezetet, 0,79–0,96 közötti belső megbízhatóságot és mérsékelt konstruktumvalidítást írtak le a 118 tételes változatra. A te öttételes, helyi fordítású változatodra ezek az értékek nem érvényesek, és sem normaadat, sem tesztismétlési adat nincs hozzá. A sématerápia pozitív fogalmairól szóló 2026-os feltáró áttekintés (van Donzel és mtsai, 47 közlemény) szerint az Egészséges felnőtt a leggyakrabban tárgyalt pozitív konstruktum, a jólléttel erős, a pszichopatológiával negatív összefüggést találtak, a szerzők viszont azt is írják, hogy a konstruktum pontosításra szorul.
+Ennek a módnak a mérése kutatási szempontból még alakul. A 118 tételes rövid SMI-ről Lobbestael és munkatársai 863 fős mintán tizennégy tényezős szerkezetet, 0,79–0,96 közötti belső megbízhatóságot és mérsékelt konstruktumvalidítást közöltek. Az öttételes, helyi fordítású változatra ezek nem vonatkoznak; normaadat és tesztismétlési adat sincs. Van Donzel és munkatársai 2026-os feltáró áttekintése (47 közlemény, a sématerápia pozitív fogalmairól) az Egészséges felnőttet találta a legtöbbet tárgyalt pozitív konstruktumnak, erős kapcsolattal a jólléthez és negatívval a pszichopatológiához, ugyanakkor a szerzők szerint a fogalom még pontosítandó.
 
-Amit a skála nem tud megmondani: azt, hogy valójában mit teszel, és hogy mások hogyan látnak. Ez önbeszámoló: aki szeretné magát jó gondoskodónak látni, magasabbra tehet jelölést, aki szigorú magához, alacsonyabbra. A pontszám nem érettség, nem szakmai alkalmasság és nem erkölcsi érték. Nem azonos a Bölcs felnőttel sem, amely a reflektív, lassító, tudatos oldalt méri külön. A skála nem jelez depressziót, szorongást vagy kimerülést, és nem helyettesít semmilyen vizsgálatot. Ha például sokat dolgozol, és mégis magasat jelölsz a „vigyázok magamra” tételnél, a kérdőív ezt nem fogja megkérdőjelezni.
+Hiányzik belőle az, hogy valójában mit teszel, és hogy mások mit látnak rajtad. Önbeszámolóról van szó: aki szeretné magát jó gondoskodónak látni, magasabbra tehet jelölést, aki szigorú magához, alacsonyabbra. A pontszám nem érettség, nem szakmai alkalmasság és nem erkölcsi érték. Nem azonos a Bölcs felnőttel sem, amely a reflektív, lassító, tudatos oldalt méri külön. A skála nem jelez depressziót, szorongást vagy kimerülést, és nem helyettesít semmilyen vizsgálatot. Ha például sokat dolgozol, és mégis magasat jelölsz a „vigyázok magamra” tételnél, a kérdőív ezt nem fogja megkérdőjelezni.
 
 ## Hogyan működik {d}
 
@@ -36,15 +36,15 @@ Amit a skála nem tud megmondani: azt, hogy valójában mit teszel, és hogy má
 
 [magyarázat] Ez egy kicsi, célzottan válogatott kvalitatív minta, ezért nem általánosítható. Annyit mutat, hogy az Egészséges felnőtt működése leírható konkrét mozdulatokkal: közel megy a sebezhető részhez, mérlegel a kimondás és a visszatartás között, és nem hagyja, hogy a szigorú hang diktáljon.
 
-Hogy az érzelmek hogyan válnak kezelhetővé, arra több kutatási irány is utal. Lieberman és munkatársai agyi képalkotó vizsgálatában az érzelem megnevezése csökkentette az amygdala válaszát a negatív képekre, és a jobb oldali ventrolaterális prefrontális kéreg aktivitását növelte. Aldao és munkatársai 114 vizsgálatot összegző metaanalízise szerint a rumináció állt a legerősebb kapcsolatban a tünetekkel, az elkerülés, a problémamegoldás és az elfojtás közepesen erős, az újraértékelés és az elfogadás kisebb kapcsolatban. Gross és John öt vizsgálata azt találta, hogy az újraértékelést gyakrabban használók több pozitív és kevesebb negatív érzelmet éltek át, az elfojtók ennek az ellenkezőjét, és az újraértékelés jobb társas működéssel és jólléttel járt együtt.
+Az érzelmek kezelhetővé válására több kutatási irány is rávilágít. Lieberman és munkatársai képalkotó vizsgálatában a negatív képekre adott amygdalaválasz gyengült, amikor a résztvevők megnevezték az érzelmet, a jobb oldali ventrolaterális prefrontális kéreg aktivitása pedig nőtt. Aldao és munkatársai 114 vizsgálatot összegző metaanalízisében a tünetekkel a rumináció függött össze a legerősebben; az elkerülés, a problémamegoldás és az elfojtás közepesen, az újraértékelés és az elfogadás kisebb mértékben. Gross és John öt vizsgálata szerint az újraértékelést gyakrabban alkalmazók több pozitív és kevesebb negatív érzelmet éltek meg, az elfojtók fordítva, az újraértékelés pedig jobb társas működéssel és jólléttel társult.
 
 [magyarázat] Ezek általános érzelemszabályozási eredmények, nem az Egészséges felnőtt mód közvetlen vizsgálatai. Együtt azt sugallják, hogy az egészséges működés rugalmas eszköztár: megnevezés, újraértékelés, elfogadás, megoldás, és nem egyetlen „helyes” technika.
 
-Az önegyüttérzés hasonló szerepet tölt be. Zessin és munkatársai 79 minta (összesen 16 416 fő) elemzése szerint az önegyüttérzés és a jóllét összefüggése átlagosan r = 0,47. MacBeth és Gumley metaanalízise 20 mintán az önegyüttérzés és a pszichopatológia közt r = −0,54-et talált. Kirby és munkatársai 21 randomizált vizsgálatot összesítve közepes hatást találtak az együttérzés-alapú beavatkozásokra az önegyüttérzés (d = 0,70), a depresszió (d = 0,64) és a jóllét (d = 0,51) mutatóin. Az önegyüttérzés fogalma külön konstruktum, nem azonos a skálával, de a gondoskodó belső hang itt találkozik.
+Hasonló szerepe lehet az önegyüttérzésnek. Zessin és munkatársai elemzése 79 mintára épült (összesen 16 416 fő), és az önegyüttérzés–jóllét összefüggés átlaga r = 0,47 volt. MacBeth és Gumley 20 mintán r = −0,54-et kapott az önegyüttérzés és a pszichopatológia között. Kirby és munkatársai 21 randomizált vizsgálat összesítésében az együttérzés-alapú beavatkozások közepes hatását mérték az önegyüttérzésre (d = 0,70), a depresszióra (d = 0,64) és a jóllétre (d = 0,51). Az önegyüttérzés külön konstruktum, nem ugyanaz, mint ez a skála, de a gondoskodó belső hang ott érintkezik vele.
 
 ## Honnan alakulhat ki, és hogyan erősödhet {d}
 
-Azt, hogy nálad miből áll össze ez a mód, a kérdőív nem dönti el. Elképzelhető több útvonal, és akár egyszerre is érvényesülhetnek.
+Hogy nálad mi építette ezt a módot, a kérdőívből nem derül ki. Több út is lehetséges, akár egyszerre.
 
 [modell] A sématerápiás elmélet szerint az Egészséges felnőtt azokból a tapasztalatokból táplálkozik, amelyekben valaki gondoskodóan, kiszámíthatóan és határokat is tartva bánt veled, és ezt idővel magadra is alkalmazod. Videler és munkatársai idősekkel végzett sématerápiáról szóló, esetbemutatóval kísért áttekintése szerint segíthet az egészséges felnőtt mód megerősítésében, ha a terápia a korai adaptív sémákra, vagyis a jól sikerült szükségletkielégítés nyomaira is rákérdez. Ez szakirodalmi összefoglaló, nem kontrollált vizsgálat.
 
@@ -52,15 +52,15 @@ Azt, hogy nálad miből áll össze ez a mód, a kérdőív nem dönti el. Elké
 
 Yakın és Arntz szóhasználatában ez a „self-reparenting”, vagyis az önmagad újragondozása: az a gyógyító kapcsolat, amelyben az Egészséges felnőtt gondoskodik a gyermekmódokról. A fogalom elméleti, de egyértelmű belőle, hogy a felnőtt mód nem szülők másolata, és nem kell hozzá hibátlan gyerekkor. Szintén nem szükséges ismerned az emlékeidet ahhoz, hogy erősödjön: a jelenlegi kapcsolataid, napi szokásaid és döntéseid is formálják.
 
-A temperamentum is szerepet játszik. Van, aki alapból jobban érzékeli a testi jelzéseit, van, aki lassabban. A környezet is hat: ahol a pihenés kiváltság, ott nehezebb vigyázni magadra, mint ahol a rendszer ezt támogatja. A mód ezért nem egyszerűen akaratkérdés.
+Szerepe lehet az alkatnak is: egyik ember gyorsabban, másik lassabban veszi észre a testi jelzéseit. A környezet is számít, hiszen ahol a pihenés kiváltság, ott nehezebb vigyázni magadra, mint ahol a körülmények ezt segítik. Ezért a mód nem pusztán akaratkérdés.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
 [modell] Az Egészséges felnőtt mód akkor tud működni, ha több alapszükségleted kap helyet: a biztonságos kötődésé, az önállóságé és a kompetenciáé, az érzelmek és igények szabad kimondásáé, a játéké, valamint az észszerű korlátoké és az önszabályozásé. A mód mintegy ezeknek a felelőse lesz.
 
-Ha nincs, aki őrködik, a szükségletek egymás ellen fordulnak: a kötődés vágya nemet mondani nem enged, a teljesítményé nem hagy pihenni. A belső konfliktus ilyenkor tipikusan a „kell” és a „szeretnék” között zajlik, vagy a „számítok” és a „nem lehetek önző” között. Aki nem hiszi, hogy a kérése jogos, a segítségkérést is gyengeségnek tekinti.
+Őrző nélkül a szükségletek egymásnak feszülnek: a kötődés vágya megtiltja a nemet, a teljesítményé a pihenést. A konfliktus ilyenkor gyakran a „kell” és a „szeretnék”, vagy a „számítok” és a „nem lehetek önző” között húzódik. Ha nem hiszed, hogy a kérésed jogos, a segítségkérés is gyengeségnek tűnik.
 
-Egy másik feszültség a kontroll és a bizalom között feszül: aki mindent maga old meg, mert így érzi magát biztonságban, nehezen engedi, hogy más is gondoskodjon róla. A helyes egyensúly nem általánosítható. Az Egészséges felnőtt nem azt dönti el, hogy segítséget kérjen-e mindig, hanem hogy most szükséged van-e rá.
+Másik törésvonal a kontroll és a bizalom: aki mindent maga old meg, mert így érzi biztonságban magát, nehezen hagyja, hogy mások is gondoskodjanak róla. Általános helyes arány nincs. Az Egészséges felnőtt nem azt kérdezi, kérjen-e valaha segítséget, hanem azt, hogy ebben a helyzetben szüksége van-e rá.
 
 ## Tipikus automatikus gondolatok
 
@@ -110,7 +110,7 @@ A megküzdési stílusok így jelennek meg. A behódolás: nem szólsz, nem kér
 
 ## Megkülönböztetés
 
-**Bölcs felnőtt.** A kettő rokon, de nem azonos: a Bölcs felnőtt inkább a reflektív, lassító, megnevező oldal, az Egészséges felnőtt a gondoskodó és határtartó. A gyakorlatban egymásra épülnek.
+**Bölcs felnőtt.** Rokon mód, mégsem ugyanaz: a Bölcs felnőtt a reflektív, lassító, megnevező oldal, az Egészséges felnőtt pedig a gondoskodó, határtartó. A hétköznapokban egymásra épülnek.
 
 **Követelő szülő.** A „reális elvárások” tétele a követelő belső hanggal ellentétes irányba mutat. Ha valaki a követelő hangot is „egészségesnek” hívja, az gyakran megtévesztő: a „rendet tartok magamban” mögött szigor is lehet.
 
@@ -126,11 +126,11 @@ A megküzdési stílusok így jelennek meg. A behódolás: nem szólsz, nem kér
 
 A felület a 2-es, 3-as, 4-es és 5-ös átlagnál húzta meg a sávokat. Ez saját döntés: népességi összehasonlítás és klinikai küszöb nincs mögötte.
 
-**Nagyon alacsony és alacsony (3 alatt).** A gondoskodó, határtartó belső hang az elmúlt fél évben ritkán volt jelen. Ez nem jelent hiányt belőled: az időszak lehet nagyon megterhelő, a szerepeid sokat kérnek, vagy a minták nem engedték, hogy megtanuld. A tételenkénti mintázat itt hasznosabb az átlagnál: lehet, hogy a szükségleteidet ismered, de a nemet nem tudod kimondani.
+**Nagyon alacsony és alacsony (3 alatt).** A gondoskodó, határtartó belső hang fél éve alig szólt. Ez nem hiányosságod jele: lehet, hogy túl nehéz volt az időszak, a szerepeid sokat követelnek, vagy a megszokott minták útját állták a tanulásnak. A tételenkénti mintázat itt hasznosabb az átlagnál: lehet, hogy a szükségleteidet ismered, de a nemet nem tudod kimondani.
 
 **Közepes (3–4).** Működik, de nem minden helyzetben. Ha például a munkában jól tartod a határt, a családban pedig nem, az átlag ezt eltünteti.
 
-**Magas és nagyon magas (4 fölött).** Az elmúlt időszakban gyakran tudtál figyelni magadra, kérni és határt tartani. Hasznos megnézni, hogy ez valóban a viselkedésedben is látszik-e, nem csak a kérdőívben. Egy nagyon magas érték mellett is lehet kimerülés, ezért ne tekintsd ellenőrzésnek.
+**Magas és nagyon magas (4 fölött).** Az utóbbi időben többnyire sikerült magadra figyelned, kérned és határt tartanod. Nézd meg, a mindennapjaidban is így van-e, nem csak a jelöléseidben. Nagyon magas átlag mellett is előfordulhat kimerülés, ezért ne vedd igazolásnak.
 
 Az öt tétel viszonya is mond valamit. Aki a „szükségleteimet ismerem” tételnél magas, a „segítséget kérek” tételnél viszont alacsony, az tudja, mi kell neki, de nem meri kérni. Aki fordítva, az talán kér, de nem tudja pontosan, mit. Mindkettő más gyakorlatot kíván.
 
@@ -208,7 +208,7 @@ A mondatok kiindulópontok, nem előírások.
 
 ## Gyakorlatok
 
-Ezek a gyakorlatok kísérletek, nem kötelezők. Ha bármelyik közben szorongást kelt, vagy régi, fájó emlék bukkan elő, hagyd abba, és kérj támaszt egy közeli embertől vagy szakembertől.
+A gyakorlatok kísérletek, egyik sem kötelező. Ha valamelyik szorongást hoz, vagy régi, fájdalmas emlék tör fel, állj le, és támaszkodj egy közeli emberre vagy szakemberre.
 
 ### 1. Kétperces szükségletvizsgálat
 
@@ -220,7 +220,7 @@ A nap közepén tedd fel magadnak három kérdést: mit érez most a testem, mit
 
 ### 2. Érzés szavakba öntése
 
-*Cél:* a feszültség elviselhetőbbé tétele. *Hossza:* két hét, napi egy alkalom.
+*Cél:* a feszültség tompítása szavakkal. *Hossza:* két héten át naponta egyszer.
 
 Ha erős érzés jön, nevezd meg egy mondatban: „Most szomorúságot érzek, és kimerült vagyok.” Figyeld meg, változik-e valami.
 
@@ -246,12 +246,12 @@ Az első héten kérj meg valakit egy apró szívességre. A másodikon mondj ne
 
 ## Mikor érdemes segítséget kérni?
 
-Ha nehezen tudsz magadra figyelni, az még nem kóros. Külső segítség akkor kell, ha a kimerültség heteken át tart, ha a szükségleteid kimondása szinte kivitelezhetetlen, ha a környezeted rendszeresen átlépi a határaidat, vagy ha tartós az örömtelenség, a reménytelenség, esetleg önsértő gondolat jelenik meg. Első lépésként háziorvos vagy pszichológus is megfelelő. A sématerápia kifejezetten módokkal dolgozik, de más terápiás irányokból is kaphatsz hasznos támogatást.
+Az, hogy nehezen figyelsz magadra, még nem kóros. Külső támaszra akkor lehet szükség, ha a kimerültség hetekig nem múlik, ha a szükségleteid kimondása szinte lehetetlen, ha a környezeted rendre áthág a határaidon, vagy ha tartós az örömtelenség, a reménytelenség, esetleg önsértő gondolat is megjelenik. Elsőként a háziorvos vagy a pszichológus is jó cím. A sématerápia kifejezetten a módokra épít, de más irányzatok is segíthetnek.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Tizenegy forrást idéztem, mindegyiknek az absztraktját elolvastam. Magát a mérőeszközt Lobbestael és munkatársai (2010) írták le. Az Egészséges felnőtt módról három munka szól: Yakın és Arntz (2023) interjúvizsgálata, van Donzel és munkatársai (2026) feltáró áttekintése és Videler és munkatársai (2020) összefoglalója. A gondoskodó belső hanghoz Zessin (2015), MacBeth és Gumley (2012), Kirby (2017) és Neff–Germer (2013) tartozik. Az érzelmek kezeléséhez Lieberman (2007), Aldao (2010) és Gross–John (2003) vizsgálatai kapcsolódnak. Ezek többnyire kérdőíves vagy laboratóriumi adatok csoportokról, és az okok irányát nem döntik el.
+[kutatás] Tizenegy forrást idéztem, mindegyiknek az absztraktját elolvastam. A mérőeszköz leírása Lobbestael és munkatársaitól (2010) való. Az Egészséges felnőtt módot három munka tárgyalja közvetlenül: Yakın és Arntz (2023) interjúvizsgálata, van Donzel és munkatársai (2026) áttekintése, valamint Videler és munkatársai (2020) összefoglalója. A gondoskodó belső hanghoz Zessin (2015), MacBeth és Gumley (2012), Kirby (2017) és Neff–Germer (2013) kapcsolódik, az érzelmek kezeléséhez Lieberman (2007), Aldao (2010) és Gross–John (2003). Többségük csoportokról szóló kérdőíves vagy laboratóriumi adat, amely az ok–okozati irányt nem dönti el.
 
-[magyarázat] Neff és Germer 2013-as vizsgálatában a nyolchetes önegyüttérzés-program 25 résztvevőjénél a várólistás kontrollhoz (27 fő) képest nagyobb növekedést találtak az önegyüttérzésben, a tudatosságban és a jóllétben, és az eredmény hat hónap, illetve egy év múlva is megmaradt. A minta kicsi, és főként középkorú nőkből állt, ezért az eredmény óvatosan értelmezendő.
+[magyarázat] Neff és Germer (2013) nyolchetes önegyüttérzés-programjában 25 résztvevő az önegyüttérzés, a tudatosság és a jóllét területén többet fejlődött, mint a 27 fős várólistás kontrollcsoport, és a változás hat hónap, majd egy év elteltével is látszott. A minta kicsi és túlnyomórészt középkorú nőkből állt, ezért az eredményt csak óvatosan érdemes olvasni.
 
-Mit nem szabad elfelejteni? Az öttételes, magyarított változat mögött nincs összehasonlító adat, és egyetlen szakember sem nézte át ezt a fejezetet. Az Egészséges felnőtt sématerápiás szemléleti fogalom, nem diagnózis, és az érettség fokát sem jelzi. Az idézett vizsgálatok többségét nyugati országokban végezték. Ha a kimerültséged nem enged, vagy önsértésre gondolsz, keresd fel háziorvosodat vagy egy pszichológust. A Lelki Elsősegély Telefonszolgálat éjjel-nappal, ingyen hívható a 116-123-as számon; ha a veszély közvetlen, a 112-t tárcsázd.
+A korlátokról: az öttételes magyar változathoz nincs összehasonlító adat, és szakember még nem olvasta át ezt a fejezetet. Az Egészséges felnőtt a sématerápia szemléleti fogalma, nem diagnózis, érettséget sem mér. A hivatkozott vizsgálatok többsége nyugati mintákon készült. Ha a kimerültség nem enged, vagy önsértésre gondolsz, fordulj a háziorvosodhoz vagy egy pszichológushoz. A Lelki Elsősegély Telefonszolgálat a 116-123-as számon éjjel-nappal, ingyen hívható; közvetlen veszély esetén hívd a 112-t.

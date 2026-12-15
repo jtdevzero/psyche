@@ -34,7 +34,7 @@ A modell két tengelyen helyezi el a módokat: mennyire viszed a saját ügyedet
 
 Hétköznapi lefutása: feszültség támad, a figyelmed a másik arcára és hangjára ugrik, megbecsülöd, mennyire lenne dühös vagy csalódott, és az engedés a legközelebbi kiút. Rövid távon ez megnyugvást hoz. A félretett igény viszont nem szűnik meg, apró neheztelésként gyűlhet.
 
-[kutatás] Egy szlovén alapellátási vizsgálatban 173 ápoló és 125 orvos töltötte ki a hivatalos TKI-t, és a legtöbbször a kompromisszum és az elkerülés bukkant fel, utánuk az alkalmazkodás következett (Delak és Širok, 2022).
+[kutatás] Delak és Širok (2022) szlovén alapellátási vizsgálatában 173 ápoló és 125 orvos töltötte ki a hivatalos TKI-t; leggyakrabban a kompromisszum és az elkerülés jelent meg, ezután az alkalmazkodás.
 
 [magyarázat] Ez egy konkrét munkahelyi, egészségügyi minta, a szerzők maguk is hangsúlyozzák, hogy az eredmények helyzetfüggők. Annyit mutat, hogy az engedő mód mindennapi, nem ritka, nem furcsa.
 
@@ -44,11 +44,11 @@ Hétköznapi lefutása: feszültség támad, a figyelmed a másik arcára és ha
 
 ## Honnan alakulhat ki {d}
 
-Egyetlen eredettörténet nincs, és a kérdőív nem dönti el, melyik illik hozzád. [modell] Az egyik útvonal a tanult biztonság: ahol a vita haraggal, hidegséggel vagy elhallgatással járt, ott az engedés védelmet adhatott. A másik a szerep: aki korán a „megértő”, a „könnyű gyerek” vagy a „békítő” szerepet kapta, annak az alkalmazkodás identitásszerűvé válhatott.
+Nincs egyetlen eredettörténet, és a kérdőív nem mondja meg, melyik áll közel hozzád. [modell] Az egyik lehetséges út a tanult biztonság: ha a vita otthon haraggal, fagyos csenddel vagy elhallgatással végződött, az engedés védelmet nyújthatott. A másik a szerep: ha korán a „megértő”, a „könnyű gyerek” vagy a „békítő” címkét kaptad, az alkalmazkodás az identitásod részévé válhatott.
 
 [magyarázat] Harmadik lehetőség a helyzet maga: új munkahely, hierarchia, anyagi függés, nyelvi vagy kulturális környezet, ahol az ellentmondás ára ténylegesen magas. Ilyenkor az alkalmazkodás nem a személyiséged jele, hanem józan kockázatkezelés. Negyedik a temperamentum: az érzékenyebb ember hamarabb érzi meg mások feszültségét, és hamarabb akarja csillapítani.
 
-[kutatás] A „silencing the self” elmélet a kapcsolat megóvásáért visszatartott véleményeket és igényeket tárgyalja; Emran és mtsai (2020) áttekintése szerint a keretet többek közt depresszió és evészavar kapcsán vizsgálták.
+[kutatás] A „silencing the self” elmélet azokról a véleményekről és igényekről szól, amelyeket valaki a kapcsolat megőrzéséért tart vissza. Emran és munkatársai (2020) áttekintése alapján többek között depresszió és evészavar összefüggésében kutatták.
 
 [magyarázat] Az áttekintés elméleti keretet ad, ok-okozati állítást nem tesz, és a szerzők szerint a téma kevés figyelmet kapott.
 
@@ -147,7 +147,7 @@ Négy kipróbálható lépés következik. Ha egyik túl sokat kavar fel benned 
 
 ### 2. Engedési napló
 
-*Cél:* különbséget tenni a választott és a kényszerű engedés között. *Idő:* egy hét, napi két perc. Írd fel, mikor engedtél, és melyik oka volt: szeretet, kényelem vagy félelem.
+*Mire jó:* a választott és a kényszerű engedés megkülönböztetésére. *Mennyi:* egy hétig napi két perc. Jegyezd fel, mikor engedtél, és mi állt mögötte: szeretet, kényelem vagy félelem.
 
 ### 3. Egy mondat haladék
 

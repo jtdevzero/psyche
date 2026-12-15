@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] Évek óta nem beszéltél a nővéreddel, mert egy családi ünnepen olyat mondott, ami máig fáj. Most hív, hogy megszületett a gyereke. A kezedben a telefon, és nem tudod, azt éled-e meg, hogy a harag lassan alább hagyott, vagy azt, hogy nem akarod újra kinyitni a sebet.
 
-[modell] A VIA-keretben a megbocsátás a mértékletesség erénycsoportjába tartozó erősség: a bántás után le tudod tenni a bosszúvágyat és a haragot, és nem kell tovább azzal a teherrel élned. Három állítás kérdez rá, mindegyikre egytől ötig felelsz; az összeg 3 és 15 között van.
+[modell] A VIA-keretben a megbocsátás a mértékletesség erénycsoportjába tartozó erősség: a bántás után le tudod tenni a bosszúvágyat és a haragot, és nem kell tovább azzal a teherrel élned. Három állításra felelsz egytől ötig, és a válaszok összege 3 és 15 közé esik.
 
 [magyarázat] A megbocsátás nem kötelesség, és nem is jutalom a másiknak. Nem azonos azzal, hogy elfelejted, mentegeted, vagy visszaengeded a másikat az életedbe. Ha valaki bántalmazott, a megbocsátás nem része a biztonságodnak.
 
@@ -22,11 +22,11 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-A helyi VIA-változat három állítása: meg tudsz bocsátani másoknak, nem tartasz haragot sokáig, és elengeded a régi sérelmeket. Ötfokú válaszokat adsz, az összeg a pontszám, fordított tétel nincs.
+A három helyi állítás: másoknak meg tudsz bocsátani, a haragot nem tartod sokáig, a régi sérelmeket elengeded. Ötfokú skálán felelsz, az összeg adja a számot, fordított tétel nincs.
 
-A tételek általános hajlamot kérdeznek, nem egy bizonyos sérelmet. A forrás itt is egy házi rövidítés: a hivatalos VIA-IS egyezése nem állítható, magyar validációt nem találtam.
+A tételek nem egy konkrét sérelemre kérdeznek, hanem az általános hajlamra. A készlet házi rövidítés: nem állítjuk, hogy azonos a hivatalos VIA-IS-sel, magyar validálásról pedig nincs tudomásom.
 
-A skála nem mutatja meg, hogy egy adott sérelmet megbocsátottál-e, és azt sem, hogy ez neked jót tett-e. Nem különíti el a valódi elengedést a gyors elfojtástól vagy a békülékeny látszattól. Nem szól arról, hogy ki és mit követett el, és hogy veszélyben vagy-e. Alacsony pontszám nem hiba: a bántalmazás után a megbocsátás nem elvárás.
+Azt nem látja, hogy egy konkrét sérelmet megbocsátottál-e, és azt sem, használt-e ez neked. Nem különíti el a valódi elengedést a gyors elfojtástól vagy a békülékeny látszattól. Nem szól arról, hogy ki és mit követett el, és hogy veszélyben vagy-e. Alacsony pontszám nem hiba: a bántalmazás után a megbocsátás nem elvárás.
 
 ## Hogyan működik {d}
 
@@ -40,7 +40,7 @@ A skála nem mutatja meg, hogy egy adott sérelmet megbocsátottál-e, és azt s
 
 ## Honnan alakulhat ki {d}
 
-Az eredet nem olvasható le a számból; többféle magyarázat is egyszerre állhat.
+A szám nem mutatja meg, miből lett nálad ez a hajlam; több ok is dolgozhatott egyszerre.
 
 [modell] Az egyik útvonal a temperamentum: vannak, akik lassabban haragszanak, és könnyebben engednek. Egy másik a tanult minta: ha otthon a konfliktusokat kibeszélték és lezárták, a megbocsátás természetes lehet; ha egy sérelem évtizedekig élt a családban, a harag is hagyománnyá válhatott. A harmadik az élmények súlya: kisebb bántást könnyebb elengedni, mint súlyosat.
 
@@ -101,7 +101,7 @@ Fenntartó kör: a bántás emléke feléled, a harag felerősödik, a kapcsolat
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Itt az app saját sávjai szerepelnek a 3–15-ös összeghez, nem szakirodalmi határok.
+A 3–15-ös összeghez tartozó sávokat az app maga állította be, nem szakirodalomból vettük.
 
 **Alacsony (3–7).** A sérelmeket nehezebben engeded el, és hosszabban őrzöd. Ez lehet alkat, de lehet ésszerű védekezés is.
 
@@ -154,7 +154,7 @@ Katalin férje többször megütötte, és mindig bocsánatot kért. Katalin ily
 > „Mit tennél, ha nem bocsátanál meg?”
 > „Akkor… talán elmennék.”
 
-A barátnő nem sürget, csak mellette marad, és elmondja neki: a 116-123-on lelki segélyt kaphat, közvetlen veszélynél pedig a 112 hívandó.
+A barátnő nem sürgeti, egyszerűen ott marad mellette, és megemlíti, hogy támaszt kaphat a 116-123-as számon is; közvetlen életveszélynél a 112 segít.
 
 [kérdés] Ha biztonságban lennél, mit tennél másképp a megbocsátással?
 
@@ -167,7 +167,7 @@ A barátnő nem sürget, csak mellette marad, és elmondja neki: a 116-123-on le
 
 ## Gyakorlatok
 
-Négy lehetőség, kötelező nincs. Ha bármelyik fájdalmasan felkavar, állj meg, és beszélj egy bizalmasoddal. Súlyos bántást ne egyedül dolgozz fel.
+Négy ötlet, kötelező egy sincs. Ha valamelyik nagyon fáj, tedd le, és beszélj egy megbízható emberrel. Nagy sérelmet ne egyedül dolgozz fel.
 
 ### 1. Mi a harag üzenete?
 
@@ -199,7 +199,7 @@ Készíts két listát: mi az, amit elengednél, és mi az, amit nem engednél m
 
 Figyeld meg, mikor és milyen helyzetben tör fel a haragod, és mit kapsz, mit veszítesz vele.
 
-*Vigyázz:* ne ítélkezz magad felett.
+*Vigyázz:* magadat se ítéld el közben.
 
 ## Szakirodalom és korlátok {d}
 
@@ -209,4 +209,4 @@ Figyeld meg, mikor és milyen helyzetben tör fel a haragod, és mit kapsz, mit 
 
 [magyarázat] Ezek összefüggések, kis mintákon, és nem azt mondják, hogy az áldozatnak meg kellene bocsátania. Óvatosan annyit jeleznek, hogy bántalmazó kapcsolatban a megbocsátás összefügghet a bántalmazás kicsinylésével, ezért ott a biztonságot kell előre venni.
 
-Mindezek mellett: háromtételes, általános hajlamot mérő eszközről van szó, magyar validációt nem találtam, a sávok házi beosztások, szakember nem olvasta át. Diagnózist nem mond, és azt sem, hogy meg kell bocsátanod. Ha a harag hosszan nyomaszt, szakember segíthet. Ha a kapcsolatodban fenyegetés, kontroll vagy erőszak van, ne maradj egyedül: a 116-123 lelki segélyvonalon beszélhetsz valakivel, közvetlen veszélyben pedig hívd a 112-t.
+Három tétel, általános megbocsátási hajlam: ennyit lát a skála. Magyar validálást nem találtam, a sávokat mi osztottuk be, és szakember nem látta a fejezetet. A szám sem diagnózis, sem kötelezettség a megbocsátásra. Ha a harag régóta nyomaszt, szakemberrel érdemes beszélned. Ha fenyegetés, kontroll vagy erőszak árnyékolja a kapcsolatod, keress támaszt: a Lelki Elsősegély Telefonszolgálat a 116-123-on hívható, azonnali veszélyben pedig a 112.

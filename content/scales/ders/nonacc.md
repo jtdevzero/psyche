@@ -24,7 +24,7 @@ updated: 2026-12-15
 
 A terület három állítása mind a „feldúlt vagyok” helyzetre vonatkozik, és mindegyik egy szemrehányó belső reakciót ír le: a zavart, a szégyent és a bűntudatot az érzés miatt. Az érzésre adott ítéletet pontozza, nem az érzés erősségét. Ezért kerülhet két ember egyformán magas pontszámra úgy, hogy az egyik ritkán feldúlt, a másik gyakran, csak mindkettejüknek bántó a saját feldúltsága.
 
-Három állítás a tizennyolcból: ennyiből árnyalt képet nem lehet festeni. A magyar szöveg itteni fordítás, és senki nem vizsgálta meg, hogy ugyanazt jelenti-e, mint az angol eredeti, ezért a rövid forma külföldi tesztelései (Hallion és mtsai, 2018; Gouveia és mtsai, 2022) csak háttérül szolgálnak, a te eredményedre nem vonatkoznak. Egyetlen válasz egy egész ponttal mozdítja az összeget, és fél év múlva ugyanazt a mondatot könnyen másképp jelölnéd.
+Tizennyolc tételből mindössze hármat látsz itt, és ez kevés ahhoz, hogy finom kép rajzolódjon ki. A magyar szöveg helyi fordítás, azt senki nem mérte le, hogy az angol eredetivel azonos dolgot jelent-e, így a rövid forma külföldi vizsgálatai (Hallion és mtsai, 2018; Gouveia és mtsai, 2022) csak háttérként szolgálnak, rád nem érvényesek. Egy válasz egyetlen ponttal viszi arrébb az összeget, és fél évvel később ugyanazt a mondatot talán máshogy jelölnéd.
 
 Amit nem mér: nem mondja meg, hogy az érzéseid „helyesek-e”, nem különbözteti meg a józan szégyent attól, amelyik káros, és nem jelzi, hogy miért van meg a szégyen. Nem mér hangulatzavart, szorongást vagy személyiségzavart, és semmilyen diagnózisra nem utal. Nem mutatja meg azt sem, hogy kifelé mennyire mutatod az érzéseidet. Aki sokat visszafog, de belül nyugodtan viseli, ugyanúgy alacsonyra kerülhet, mint az, aki nyíltan sír és nem szégyelli.
 
@@ -48,7 +48,7 @@ A kör másik oldala a test. Zavar közben gyakran melegszik az arc, ellaposodik
 
 ## Honnan alakulhat ki {d}
 
-A kérdőívből nem látszik, hogy nálad miért lett épp ilyen az érzéseidhez való viszony. Az alábbi kiindulópontok közül több is érvényes lehet, de lehet, hogy egyik sem. Ezek lehetőségek, nem életrajzi állítások.
+Hogy nálad miért lett épp ilyen szigorú vagy épp megengedő a viszonyod a saját érzéseidhez, azt három kérdés nem tudja eldönteni. Alább négy lehetséges szál következik; egyszerre több is igaz lehet, és az is, hogy egyik sem illik rád.
 
 [modell] Az első lehetséges útvonal a környezet szabályai. Egy gyerek az érzelmek elfogadhatóságát abból tanulja meg, hogyan reagál a környezete rájuk: odafordultak hozzá, amikor sírt, vagy elhallgattatták; kimondhatta, hogy dühös, vagy ezért büntetést kapott. Ha az érzés kimutatása következményekkel járt (gúny, hideg elfordulás, „ne csináld már ezt”), a gyerek megtanulhatta, hogy a biztonságos viselkedés az érzés elrejtése. A tanulás nem kötelező és nem csak otthon történhet: iskolai, baráti, vallási vagy munkahelyi közeg is átadhat ilyen szabályt.
 
@@ -60,7 +60,7 @@ A kérdőívből nem látszik, hogy nálad miért lett épp ilyen az érzéseidh
 
 [kutatás] A tágabb képhez tartozik, hogy a DERS-szel mért szabályozási nehézségek sok lelki zavarban kiemelkedőbbek. Sloan és mtsai (2026) áttekintése 188 vizsgálat 563 összehasonlítását foglalta össze, és a DERS-nél minden elemzett zavarcsoportban nagy különbséget látott az érintettek és a kontrollok között (0,94 és 2,55 közötti hatásméret). Ez az egész kérdőívre vonatkozó csoportátlag, az el nem fogadás területet külön nem emeli ki.
 
-[magyarázat] Az adat azt mutatja, hogy az érzelemszabályozási nehézségek gyakran együtt járnak a lelki bajjal. Azt nem mondja meg, hogy a te el nem fogadásod honnan jön, és hogy fontos-e a te helyzetedben. Önmagában az egyetlen terület pontszáma nem jelzi, hogy van-e mögötte zavar.
+[magyarázat] A számok csak az együttjárást mutatják: ahol a szabályozás nehéz, ott gyakrabban van jelen lelki baj is. A te el nem fogadásod eredetéről semmit sem árulnak el, és arról sem, hogy nálad mekkora súlya van. Egyetlen terület pontszámából zavarra következtetni nem lehet.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -75,7 +75,7 @@ Ritkábban a konfliktus a másik irányba is megjelenik: valaki egyszerre szégy
 Az el nem fogadás nyelve általában rövid, ítélkező mondatokat használ. Sok ilyen gondolatot már nem is veszel észre külön, mert annyira rutinszerűek.
 
 - „Ezen nem kéne így kiakadnom.”
-- „Mások ennél sokkal nehezebb helyzetben is nyugodtak.”
+- „Más ennél nehezebb helyzetben is higgadt marad.”
 - „Jaj, ne, már megint sírok.”
 - „Ez csak túlérzékenység.”
 - „Nem vagyok normális, hogy ilyesmi megvisel.”
@@ -118,11 +118,11 @@ Az el nem fogadás leggyakrabban azokban a helyzetekben lép működésbe, ahol 
 
 *Alacsony pontszám erősségei.* Az érzéseidet általában természetesen kezeled, viszonylag gyorsan helyreállsz, és könnyebben osztod meg másokkal, ami támogató kapcsolatokat is épít.
 
-*Alacsony pontszám vakfoltjai.* Ha az érzéseid elfogadása nem kapcsolódik a megértésükhöz, az elfogadás pusztán sodródássá válhat. Az is előfordul, hogy valaki nem veszi észre, mennyire elnyomta a szégyent, és ezért pontoz alacsonyra: ilyenkor a mérés alábecsül.
+*Alacsony pontszám vakfoltjai.* Elfogadás mellett is előfordulhat, hogy az érzést nem értjük meg, és ilyenkor az elfogadás inkább csak sodródás. Az is lehet, hogy a szégyen olyan mélyre szorult, hogy észre sem veszed, és ezért jelölsz kevés pontot: a skála ilyenkor kevesebbet mutat a valóságosnál.
 
 ## Megkülönböztetés
 
-**Szégyen és bűntudat.** A bűntudat egy cselekedetre mutat („ezt rosszul tettem”), a szégyen az egész emberre („velem van a baj”). Kim és mtsai (2011) 108 vizsgálatból, 22 411 emberről készült összegzésében a szégyen és a depressziós tünetek közt r = 0,43, a bűntudat és a tünetek közt r = 0,28 adódott. A helyzetektől elszakadó, általános bűntudat (r = 0,42) majdnem olyan erős volt, mint a szégyen. Korrelációs adatok, az irány nem dönthető el.
+**Szégyen és bűntudat.** A bűntudat egy cselekedetre mutat („ezt rosszul tettem”), a szégyen az egész emberre („velem van a baj”). Kim és mtsai (2011) 108 vizsgálatot, összesen 22 411 embert összesítő munkájában a szégyen és a depressziós tünetek r = 0,43-mal függtek össze, a bűntudat és a tünetek r = 0,28-cal. A konkrét helyzettől független, általános bűntudat (r = 0,42) alig maradt le a szégyen mögött. Mindez együttjárás; az irányt nem mutatja.
 
 **Elfogadás és beletörődés.** Az elfogadás az érzésekre vonatkozik, a beletörődés a helyzetekre. Ford és munkatársai (2018) eredménye is az érzelmi élmények elfogadásához kapcsolódott.
 
@@ -136,15 +136,15 @@ Az el nem fogadás leggyakrabban azokban a helyzetekben lép működésbe, ahol 
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az értelmezéshez a három válasz átlagát nézzük (1 és 5 között). A határokat (2,5 alatt, 2,5–3,4, 3,5-től) a felület rögzítette helyi megegyezéssel, klinikai érték vagy magyar norma nincs mögöttük.
+A sávokhoz a három tétel átlagát vesszük, ez 1 és 5 közé esik. Az elválasztó értékek (2,5 alatt, 2,5–3,4, 3,5-től) az oldal saját megállapodásai: sem klinikai küszöb, sem magyar norma nem áll mögöttük.
 
-**Alacsony (az összeg 3–7, átlag 2,5 alatt).** A feldúltságod mellett ritkán jelenik meg szégyen vagy bűntudat. Ez gyakran azt jelenti, hogy meg tudod engedni magadnak az érzést. Ritkábban az is lehet, hogy a szégyen annyira elnyomódott, hogy nem veszed észre.
+**Alacsony (az összeg 3–7, átlag 2,5 alatt).** Ha feldúlt vagy, ritkán tódul mellé szégyen vagy bűntudat. Gyakran ez azt jelzi, hogy helyet tudsz adni az érzésnek. Néha viszont a szégyen annyira háttérbe szorult, hogy nem érzékeled.
 
 **Közepes (8–10, átlag 2,5–3,4).** Időnként elítéled az érzéseidet, főként bizonyos helyzetekben, például nyilvánosság előtt vagy olyan témáknál, ahol kényes a szereped. Itt az a legtanulságosabb, melyik helyzet vált ki szégyent, és melyik nem.
 
-**Magas (11–15, átlag 3,5 fölött).** Gyakran vagy szinte mindig megjelenik az érzéseidre adott ítélet. Ez nem azt jelenti, hogy „rossz” vagy „beteg” vagy, hanem hogy érdemes kiemelt figyelmet fordítanod erre a rétegre. Ha a szégyen és a bűntudat hónapok óta elhatalmasodik, és ez akadályozza a munkádat, a kapcsolataidat vagy az alvásodat, érdemes szakemberrel is megbeszélni.
+**Magas (11–15, átlag 3,5 fölött).** Az érzéseidre szinte mindig ráhúzol egy ítéletet. Ettől még nem vagy „rossz” vagy „beteg”; azt jelenti, hogy ennek a rétegnek érdemes külön figyelmet szánnod. Ha a szégyen és a bűntudat hónapok óta eluralkodik, és a munkádat, a kapcsolataidat vagy az alvásodat is rontja, beszélj róla szakemberrel.
 
-Egyik sáv sem jó vagy rossz. Az számít, hogy a szégyen mennyire akadályoz, és hogy mennyire tudsz visszatérni az eredeti érzéshez.
+A sávok nem minősítenek. Annyi a tét, hogy a szégyen mennyire állja utadat, és vissza tudsz-e találni a kiinduló érzéshez.
 
 ## Esetek
 
@@ -205,22 +205,22 @@ Mit érdemes megfigyelni? Lilla szenvedése nem csökkent azonnal. A változás 
 
 [kérdés] Van-e olyan veszteséged vagy változásod, amelyről azt hiszed, hogy „nem jogos” gyászolnod?
 
-**Mit mutat a három történet együtt?** Zsuzsa szétválasztotta az érzést és az ítéletet, Bence elkezdte szavakba önteni, amit érez, Lilla megkapta az engedélyt. A három út eltérő, mindhárom a vád és az érzés szétválasztásáról szól.
+**Mit mutat a három történet együtt?** Zsuzsa két oszlopba írta a kettőt, Bence szavakat keresett arra, amit érez, Lilla engedélyt kapott magától. Más-más úton jutottak el ugyanoda: a vád és az érzés kezdett különválni.
 
 ## Kommunikációs példák
 
-Ezek lehetséges megfogalmazások, nem kötelező szövegek.
+Mondatötletek az érzések kimondásához; alakítsd a saját hangodra.
 
 - Magadnak, ehelyett: „Ezen sírni nevetséges.” Próbáld így: „Most ez fáj. Nem muszáj érteni, hogy miért.”
 - Magadnak, ehelyett: „Nincs jogom így érezni.” Próbáld így: „Így érzem. Utána eldöntöm, mit kezdek vele.”
 - Partnernek, ehelyett: „Semmi baj, nem fontos.” Próbáld így: „Bántott, amit mondtál. Nem akarok vitatkozni, csak azt szeretném, hogy tudd.”
 - Kollégának, ehelyett: „Nem, minden rendben.” Próbáld így: „Kicsit feszült vagyok, adj öt percet, utána folytatjuk.”
-- Gyereknek, ehelyett: „Ne sírj!” Próbáld így: „Látom, hogy szomorú vagy. Itt vagyok.”
+- Gyereknek, ehelyett: „Ne sírj!” Próbáld így: „Látom, szomorú vagy. Itt vagyok melletted.”
 - Barátnak: „Szégyellem, hogy ennyire megviselt. Szeretném, ha tudnád, mert nem akarom egyedül cipelni.”
 
 ## Gyakorlatok
 
-Az alábbi négy próbát egymástól függetlenül is kipróbálhatod. Ha valamelyik pánikot, elárasztó emlékeket vagy erős szorongást idéz, hagyd abba, és szólj valakinek, akiben megbízol, vagy kérj szakmai segítséget. Súlyos veszteség vagy bántalmazás után a gyakorlatokat érdemes kísérővel végezni.
+A négy próba külön-külön is működik, sorrendet nem kell tartanod. Ha bármelyiknél pánik, hirtelen emlékáradat vagy erős szorongás jön, fejezd be, és beszélj egy megbízható emberrel vagy szakemberrel. Gyász vagy bántalmazás után kísérővel próbáld ki őket.
 
 ### 1. Két oszlop
 
@@ -228,19 +228,19 @@ Az alábbi négy próbát egymástól függetlenül is kipróbálhatod. Ha valam
 
 Ha este visszanézel a napra, jegyezz fel egy helyzetet, amikor feldúlt voltál. Az egyik oszlopba írd az érzést (szomorú, ideges, csalódott), a másikba azt, amit magadnak mondtál róla („nevetséges”, „gyenge vagyok”). Ne javítsd a második oszlopot, csak írd le.
 
-*Vigyázz:* ha a második oszlop túl fájó, elég egy szó helyette. Nem az a cél, hogy hibátlanul jegyezz.
+*Vigyázz:* ha a második oszlop túl fáj, egyetlen szó is elég. A pontos jegyzetelés nem cél.
 
 ### 2. Engedélymondat
 
-*Cél:* az érzés létezésének elismerése ítélet nélkül. *Idő:* három hét, naponta egyszer.
+*Cél:* elismerni az érzést anélkül, hogy minősítenéd. *Időtartam:* három hét, naponta egy alkalom.
 
 Válassz egy mondatot, amely számodra hihető: „Most ez van bennem.” „Nem kell kedvelnem, de itt van.” Amikor az ítélet feltűnik, mondd magadban ezt, és vegyél egy lassú lélegzetet.
 
-*Vigyázz:* ha a mondat hamisnak hat, válts kisebb állításra: „Ma még nehéz ezt mondanom.”
+*Vigyázz:* ha a mondat hazugságnak tűnik, szűkítsd: „Ma még nehezen mondom ki.”
 
 ### 3. Tett vagy személy?
 
-*Cél:* a bűntudat és a szégyen szétválasztása. *Idő:* két hét, alkalmanként tíz perc.
+*Cél:* különválasztani, mi a bűntudat és mi a szégyen. *Időtartam:* két hét, alkalmanként tíz perc.
 
 Ha bűntudatod van, kérdezd meg: mit tettem vagy nem tettem, amit szeretnék jóvátenni? Ha van ilyen, tervezz egy lépést. Ha csak az érzés miatt érzed magad rosszul, jegyezd fel: ez az érzés nem tett, hanem állapot.
 
@@ -248,7 +248,7 @@ Ha bűntudatod van, kérdezd meg: mit tettem vagy nem tettem, amit szeretnék j�
 
 ### 4. Tíz perc hely
 
-*Cél:* az érzés kisebb dózisban való megtapasztalása. *Idő:* négy hét, hetente kétszer.
+*Cél:* az érzéssel kis adagban, biztonságosan együtt lenni. *Időtartam:* négy hét, heti két alkalom.
 
 Válassz egy mérsékelt, nem túl fájó érzést (legfeljebb 3–4 a tízes skálán). Ülj le tíz percre, nevezd meg, hol érzed a testedben, és figyeld, mit csinál az idő múlásával. Ha az érzés túl erőssé válik, hagyd abba, és fordítsd a figyelmedet a környezetedre.
 
@@ -256,10 +256,10 @@ Válassz egy mérsékelt, nem túl fájó érzést (legfeljebb 3–4 a tízes sk
 
 ## Mikor érdemes segítséget kérni?
 
-Az érzések miatti szégyen sokaknak ismerős, és nem betegség. Akkor érdemes külső támaszt keresni, ha hetek óta nem engeded meg magadnak a feldúltságot, és ez a munkádat vagy a kapcsolataidat sínyli, ha valamilyen fontos dolgot a szégyen miatt senkinek sem mersz elmondani, vagy ha a feszültséget ivással, falással, önbántással oldod. A háziorvos, a pszichológus és a pszichoterapeuta egyaránt jó kiindulópont. Ha a helyzet elviselhetetlennek tűnik, vagy önsértő gondolat jár a fejedben, ne maradj egyedül: a 116-123-as Lelki Elsősegély Telefonszolgálat éjjel-nappal, ingyen hívható, közvetlen veszélynél a 112.
+Sokan szégyellik az érzéseiket, és ez nem betegség. Külső segítséget akkor érdemes kérned, ha hetek óta nem engedsz teret a feldúltságnak, és ez a munkádon vagy a kapcsolataidon is meglátszik; ha valami fontosat a szégyen miatt senkinek nem mersz elmondani; vagy ha a feszültséget ivással, falással, önbántással vezeted le. Kiindulásnak a háziorvos, a pszichológus és a pszichoterapeuta egyaránt jó. Ha elviselhetetlennek érzed a helyzetet, vagy önsértő gondolat jár a fejedben, ne maradj egyedül: hívd a 116-123-as Lelki Elsősegély Telefonszolgálatot (éjjel-nappal, ingyenes), közvetlen veszélyben pedig a 112-t.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Alapok: a DERS-SF szerkezete (Hallion 2018; Gouveia 2022; hosszú változat: Raimondi 2024), az érzések elfogadása és elnyomása (Campbell-Sills 2006; Ford 2018; Shallcross 2010; Abramowitz 2001; Gross 2002), stratégiák és tünetek (Aldao 2010; Aldao és Nolen-Hoeksema 2010; Hofmann 2012), szégyen (Kim 2011), önegyüttérzés (MacBeth és Gumley 2012), tapasztalati elkerülés (Chawla és Ostafin 2007), zavarok közti eltérések (Sloan 2026). Csoportátlagok, jórészt keresztmetszeti vagy laboratóriumi mérések, nem egyéni előrejelzések.
+[kutatás] A fejezet három pilléren áll. Az elfogadásról és az elnyomásról Campbell-Sills (2006), Ford (2018), Shallcross (2010), Abramowitz (2001) és Gross (2002) adatai szólnak; a szégyenről Kim (2011), az önegyüttérzésről MacBeth és Gumley (2012) munkája, a tapasztalati elkerülésről Chawla és Ostafin (2007) áttekintése. A skála szerkezetét Hallion (2018), Gouveia (2022) és a hosszú változatnál Raimondi (2024) írja le; a stratégiák és a tünetek kapcsolatát Aldao (2010), Aldao és Nolen-Hoeksema (2010) és Hofmann (2012), a zavarcsoportok különbségét Sloan (2026). Mindez csoportátlag, többnyire keresztmetszeti vagy laboratóriumi mérés, egyéni előrejelzésre nem alkalmas.
 
-Korlátok. Helyi fordítás, normaadat nélkül, hat terület három-három tétellel. Az eredeti rövid formát bemutató közleményt (Kaufman és mtsai, 2016) PubMedben nem találtam, ezért nem hivatkozom rá; ellenőrizendő. A sávokat mi vettük fel, szakpszichológus nem olvasta át. Az eredmény nem diagnózis, és nem mondja meg, hogyan „kellene” érezned. Ha a szégyen vagy a bűntudat tartós, kérj segítséget háziorvostól vagy pszichológustól; segélyvonal: 116-123 Lelki Elsősegély, veszélyben 112.
+Hol ér véget a megbízhatóság? A magyar szöveg helyi fordítás, normaadat nincs hozzá, az itt szereplő terület pedig három tételre épül. Az eredeti rövid formát bemutató közleményt (Kaufman és mtsai, 2016) PubMedben nem találtam meg, ezért nem hivatkozom rá; ellenőrizendő. A sávhatárokat mi állapítottuk meg, és szakpszichológus még nem nézte át őket. Az eredmény nem diagnózis, és nem azt mondja meg, mit „kellene” érezned. Ha a szégyen vagy a bűntudat tartósan megmarad, fordulj háziorvoshoz vagy pszichológushoz; segélyvonal: 116-123 (Lelki Elsősegély), veszélyben 112.

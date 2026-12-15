@@ -26,13 +26,13 @@ Ez a skála az SMI tizenhárom módja közül az egyiket követi: azt a belső s
 
 Figyelem: a platformon használt kérdőív rövidített, magyarra átültetett változat. A hosszabb, 118 tételes SMI-t Lobbestael és munkatársai próbálták ki 863 emberen (2010), és tizennégy tényezőt találtak benne; ennek a számait ide nem szabad átemelni, mert a mi öt tételünk más eszköz. Az átültetés tételenkénti ellenőrzése nem történt meg, összehasonlító adat nincs.
 
-Hogy mi marad kívül? A teljesítményed szintje, a tehetséged, a munkabírásod. Az sem derül ki, hogy túl sokat dolgozol-e: ezt az élethelyzeted dönti el. A pontszám nem diagnózis, és a szüleidről sem állít semmit. Egy magas érték egyszerűen tükrözhet egy valóban sűrű korszakot, például vizsgaidőszakot, vállalkozásindítást vagy kisgyerek melletti munkát. Mivel kevés tételből áll, egyetlen válasz is egész pontot mozdít az átlagon, így a tizedes különbségek jelentéktelenek.
+Kívül marad a teljesítményed szintje, a tehetséged és a munkabírásod. Az sem látszik, hogy túl sokat dolgozol-e, mert azt az élethelyzeted dönti el. A pontszám nem diagnózis, a szüleidről pedig semmit nem állít. Egy magas érték tükrözhet valóban sűrű korszakot, például vizsgaidőszakot, vállalkozásindítást vagy kisgyerek melletti munkát. Kevés tételnél egy válasz egész pontot visz az átlagban, ezért a tizedes különbségeknek nincs jelentésük.
 
-Az átlagot öt sávba soroljuk (határaik 2, 3, 4 és 5), de ezek kényelmi beosztások, nem tudományos küszöbök.
+Az átlagot öt sávra osztottuk (a határok 2, 3, 4 és 5); ezek praktikus beosztások, nem tudományos küszöbök.
 
 ## Hogyan működik {d}
 
-A modell szerint a követelő szülő mód akkor kapcsol be, amikor egy helyzet teljesítményként, megfelelésként értelmeződik, és valami azt súgja, hogy a jelenlegi eredmény nem elég. A módok állapotok, nem személyiségtípusok: ugyanaz az ember egy kirándulás közben nyugodt lehet, hétfő reggel viszont a mérce hirtelen megemelkedik.
+A modell szerint a követelő szülő mód akkor lép be, ha a helyzetet teljesítménynek vagy megfelelésnek értelmezed, és a belső hang szerint a mostani eredmény kevés. A módok állapotok, nem típusok: ugyanaz az ember kiránduláson nyugodt lehet, hétfő reggel viszont egyszerre feljebb szalad a mérce.
 
 A kör a következő sorban jelenik meg. A kiváltó helyzet lehet egy feladat, egy értékelés, egy összehasonlítás, de akár egy üres délután is. Jön a hang: „még nem végeztél”, „ez hogy fog kinézni”, „a többiek már rég ott tartanak”. Az érzés feszültség, nyomás, nyugtalanság, a siker előtt remegés, utána üresség. A testben a vállak és a nyak megfeszülnek, a légzés felszínes lesz, a pihenés pedig fura, szinte tiltott élményként jelenik meg. A viselkedés három irányba mehet. Behódolsz: hajtasz, és közben nem engedsz teret magadnak. Elkerülsz: halogatsz, mert a mérce olyan magas, hogy el sem kezded, vagy elterelő tevékenységbe menekülsz. Túlkompenzálsz: minden részletet kontrollálsz, mástól is elvárod a teljes odaadást, és a hibát kritikusan fogadod. A következmény mindháromnál hasonló: a teljesítmény nem hoz biztonságot, a kimerültség nő, és a hang végül még kevésbé elégedett.
 
@@ -46,7 +46,7 @@ A kör a következő sorban jelenik meg. A kiváltó helyzet lehet egy feladat, 
 
 ## Honnan alakulhat ki {d}
 
-Hogy a te hangod miből lett, azt a pontszám nem árulja el. Négy elképzelhető út következik, amelyek akár összekeveredhetnek; lehet, hogy egyik sem a tiéd.
+A pontszámból nem derül ki, mi formálta a te hangodat. Négy lehetséges utat írok le, ezek keveredhetnek is; elképzelhető, hogy egyik sem illik rád.
 
 [modell] Az egyik lehetséges út az értékhez kötött figyelem. Ha gyerekként a legtöbb elismerést a jegyeidért, eredményeidért, jó viselkedésedért kaptad, és a figyelem kevésbé szólt arra, hogy ki vagy, megtanulhattad, hogy a teljesítmény a belépő. Ehhez nem kellett szigorú szülő: egy lelkes, büszke család is elültethette a „csak akkor vagyok fontos, ha jó vagyok” érzést.
 
@@ -56,17 +56,17 @@ Hogy a te hangod miből lett, azt a pontszám nem árulja el. Négy elképzelhet
 
 [magyarázat] Végül az alkat: a lelkiismeretesebb, érzékenyebb, a hibára jobban figyelő gyerek ugyanabból a környezetből erősebb belső követelőt hozhat magával, mint egy testvére.
 
-[kutatás] Gilbert és munkatársai 2004-ben a kritikus önértékelés funkcióit is vizsgálták: az egyik az önjavító, korrekciós szándék volt, a másik a büntető, megtorló. A mintát 246 egyetemista nő adta, ezért az eredmény nem általánosítható.
+[kutatás] Gilbert és munkatársai (2004) a kritikus önértékelés funkcióit is megvizsgálták, és kétféle szándékot találtak: önjavítót, korrigálót, illetve büntetőt, megtorlót. A 246 egyetemista nőből álló minta miatt az eredmény nem általánosítható.
 
-[magyarázat] Ez a kettősség segíthet a követelő hang megértésében: gyakran a javítani akarás hangján szól, és ha mögötte az elégtelenség érzése áll, a hang könnyen átcsúszhat büntetőbe. Ez a mi értelmezésünk, a szerzők nem a módok nyelvén fogalmaztak.
+[magyarázat] A kettősség a követelő hang megértéséhez is kapaszkodó lehet: sokszor a jobbítás szándékával szól, de ha az elégtelenség érzése áll mögötte, könnyen büntetővé fordul. Ez a mi olvasatunk, a szerzők nem a módok fogalmaival dolgoztak.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A hajtás alatt gyakran a feltétel nélküli elfogadás, a pihenés joga, a spontán öröm és a biztonság szükséglete húzódik. Aki úgy tanulta, hogy az értéke a teljesítménytől függ, annak a megnyugvás is teljesítmény: „ha elég jó leszek, végre megpihenhetek”. Csakhogy a „végre” folyamatosan odébb tolódik.
+A hajtás mélyén gyakran a feltétel nélküli elfogadás, a pihenéshez való jog, a spontán öröm és a biztonság szükséglete áll. Ha azt tanultad, hogy az értéked a teljesítményeden múlik, a nyugalom is jutalom lesz: „ha elég jó leszek, végre megpihenhetek”. A „végre” viszont egyre távolabb kerül.
 
 A belső konfliktus két hang között zajlik. Az egyik azt mondja: „ha engedek, lemaradok, és kiderül, hogy nem vagyok elég”. A másik, halkabban: „kimerültem, és nem tudom, mire jó ez az egész”. A félelem, hogy a hang nélkül elmaradna a teljesítmény, valós, de nem feltétlenül igaz. Sok embernél az elégedettebb állapot nem csökkenti a motivációt, csak a nyomást.
 
-A sématerápiás gondolkodás szerint a kiút az, hogy az egészséges felnőtt mód vegye át a mércék kezelését: olyan célokat tűz ki, amelyek valóban a tieid, és olyan tempót, amelyet hosszú távon is bírsz.
+A sématerápiás felfogás szerint az egészséges felnőtt mód kezébe kerülhet a mércék kezelése: olyan célokat jelöl ki, amelyek tényleg a tieid, és olyan ütemet, amelyet hosszú távon is bírsz.
 
 ## Mit tesz a hang a testeddel és a naptáraddal
 
@@ -94,9 +94,9 @@ A fenntartó kör kulcsa a megkönnyebbülés hiánya. Teljesítesz, de mivel a 
 
 A három megküzdési forma így fest. A behódolás a maximális odaadás: hosszú órák, alvás- és társasélet-áldozat. Az elkerülés a halogatás, mert ha nem kezded el, nem is bukhatsz, vagy a menekülés kisebb dolgokba, amelyeket tökéletesen el lehet végezni. A túlkompenzálás a kontroll: minden részlet hibátlan, minden más ember szerény teljesítménye idegesít, és delegálni szinte lehetetlen.
 
-[kutatás] Stoeber és Otto 2006-os áttekintése szerint az önmagunkra vonatkozó, törekvésalapú perfekcionizmus kedvező jellemzőkkel járhat együtt, ha az ember nem aggódik túlzottan a hibák és mások értékelése miatt. Ez a kutatás a perfekcionizmus két arcát emeli ki.
+[kutatás] Stoeber és Otto (2006) áttekintése szerint az önmagára irányuló, törekvésalapú perfekcionizmus kedvező jellemzőkkel társulhat, ha a hibák és mások megítélése miatti aggódás nem túlzott. A vizsgálat a perfekcionizmus két arcát mutatja.
 
-[magyarázat] Ebből az következhet, hogy a követelő módnál nem a törekvést érdemes elvetni, hanem az aggódó, ítélkező hangot csendesíteni. Ez lehetséges értelmezés, nem bizonyított terápiás cél.
+[magyarázat] Ebből az következhet, hogy a követelő módnál nem a törekvést kell eldobni, hanem az aggódó, ítélkező hangot halkítani. Ez csak lehetséges olvasat, nem bizonyított terápiás cél.
 
 ## Életterületek
 
@@ -108,7 +108,7 @@ A három megküzdési forma így fest. A behódolás a maximális odaadás: hoss
 
 **Barátság.** A barátságok háttérbe szorulhatnak, ha az időd feladatra fordítódik. Az ismertségi körben könnyen kialakul a „te vagy, aki mindig elfoglalt” szerep.
 
-**Egészség és pihenés.** Az alvás, a mozgás és az étkezés is teljesítménnyé válhat: nem azért edzel, mert jólesik, hanem mert „kell”. Közben a tényleges regeneráció (játék, semmittevés, kedvtelés) háttérbe szorul.
+**Egészség és pihenés.** Az alvás, a mozgás és az evés is teljesítménnyé alakulhat: nem azért mozogsz, mert jólesik, hanem mert „kell”. A valódi feltöltődés (játék, semmittevés, kedvtelés) közben kiszorul.
 
 ## Erősségek és vakfoltok
 
@@ -120,31 +120,31 @@ A három megküzdési forma így fest. A behódolás a maximális odaadás: hoss
 
 **Követelő szülő mód és Könyörtelen mércék séma.** A séma a YSQ-ban tartósabb meggyőződés a mércékről és az értékről, a mód az éppen aktív belső állapot. A kettő szorosan összefügg, de az eredmények eltérhetnek: valakinek lehet magas a sémapontszáma, és az utóbbi hónapokban mégis ritkán szólal meg a hang, vagy fordítva.
 
-**Követelő és Büntető szülő.** Az előbbi előre néz, és sürget („még ennyit meg ennyit kell”), a büntető hang visszanéz, és megtorol („ezt megérdemled”). A követelő hang nem mindig szidalmaz, néha hideg, praktikus és kimért. Egyszerre mindkettő is megszólalhat.
+**Követelő és Büntető szülő.** A követelő hang előre mutat és sürget („még ennyit meg ennyit kell”), a büntető hátrafelé néz, és megtorol („ezt megérdemled”). A követelő nem mindig szidalmaz: néha hideg, gyakorlatias, kimért. Előfordul, hogy egyszerre szólnak.
 
 **Lelkiismeretesség (személyiségvonás).** A lelkiismeretes ember is szervezett és céltudatos, de ez önmagában nem feszültséggel jár. A követelő mód nyomással, elégedetlenséggel és a pihenés tilalmával jár együtt.
 
 **Egészséges ambíció.** Az ambiciózus célhoz öröm, kíváncsiság és választás kapcsolódik. A követelő hangnál a „kell” és a „muszáj” a főszereplő, és a cél eléréséből sem következik megkönnyebbülés.
 
-**Kiégés és depresszió.** A tartós hajtás kiégéshez vezethet, a lehangoltság és a kimerültség pedig egyéb okokból is megjelenhet. A pontszám nem diagnózis. Ha az energiád, alvásod vagy kedved tartósan romlik, kérj szakmai segítséget.
+**Kiégés és depresszió.** A tartós hajtás kiégéshez vezethet, a lehangoltságnak és a kimerültségnek viszont más oka is lehet. A pontszám nem diagnózis. Ha az energiád, az alvásod vagy a kedved hosszan romlik, fordulj szakemberhez.
 
-**A valódi szülők.** A módnév szülői, de a hang nem a te szüleid leírása. Ugyanazt a belső mércét hozhatta egy támogató, de sikeres családi közeg, egy iskola vagy a saját temperamentumod.
+**A valódi szülők.** A mód neve szülői, de a hang nem a szüleid leírása. Ugyanezt a belső mércét hozhatta egy támogató, de sikeres családi közeg, egy iskola vagy a temperamentumod is.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az átlag 1 és 6 közé esik. Az alábbi öt tartomány helyi beosztás, norma vagy kutatási küszöb nem áll mögötte.
+Az átlag 1 és 6 között mozog; az öt tartományt itt húztuk meg, mögötte sem norma, sem kutatási küszöb nincs.
 
 **Nagyon alacsony és alacsony (3 alatt).** A követelő hang az utóbbi hónapokban ritkán szólt. Lehet, hogy olyan életszakaszban vagy, ahol a nyugalom könnyebb, vagy a mércéid már megengedők. Előfordulhat, hogy a tételek a te tapasztalatodat nem fedik le, mert a nyomás nem a „kell” formáját ölti, hanem például szorongássá válik.
 
-**Közepes (3–4).** A hang bizonyos időszakokban, helyzetekben (határidő, értékelés, új szerep) szól, máskor nem. Jó kiinduló kérdés, hogy mi kapcsolja be, és mi kapcsolja ki.
+**Közepes (3–4).** A hang egyes helyzetekben (határidő, értékelés, új szerep) megszólal, máskor hallgat. Jó első kérdés: mi kapcsolja be, és mi kapcsolja ki?
 
-**Magas és nagyon magas (4 fölött).** A követelő állapot gyakori vagy folyamatos. Ez nem azt jelenti, hogy beteg vagy, hanem azt, hogy a hajtás valószínűleg része a mindennapjaidnak, és sokba kerülhet. Ha a kimerültség, az alvászavar, a testi tünetek vagy a lehangoltság tartós, érdemes háziorvost vagy pszichológust keresni, és tisztázni, mi az, ami már nem csak a teljesítményről szól.
+**Magas és nagyon magas (4 fölött).** A követelő állapot gyakran, olykor állandóan jelen van. Ez nem betegséget jelent, inkább azt, hogy a hajtás a mindennapjaid része, és ára lehet. Ha a kimerültség, az alvászavar, a testi tünetek vagy a lehangoltság hosszan tart, fordulj háziorvoshoz vagy pszichológushoz, hogy kiderüljön, mi nem csupán a teljesítményről szól.
 
-Egyik sáv sem erény vagy hiba. A kérdés az, hogy a hangnak van-e kapcsolója, vagy folyamatosan szól.
+Egyik sáv sem érdem vagy hiba. Az számít, hogy a hangnak van-e kapcsolója, vagy szüntelenül megy.
 
 ## Esetek
 
-Bence, Márta és Tamás kitalált szereplők. Három lehetséges alakulást mutatnak, a te történeted más is lehet.
+Bence, Márta és Tamás fiktív figurák. Három lehetséges utat járnak be, a tiéd különbözhet.
 
 ### Bence, 22 éves, egyetemista
 
@@ -217,13 +217,13 @@ Lehetséges mondatok, nem előírások.
 
 ## Gyakorlatok
 
-Négy próba következik. Ha tartós kimerültség, szorongás vagy önsértő gondolat jelentkezik, vagy ha a gyakorlat erős nyugtalanságot vált ki, állj meg, és beszélj valakivel, vagy fordulj szakemberhez.
+Négy próbát javaslok. Ha tartós kimerültség, szorongás vagy önsértő gondolat tör fel, illetve ha a gyakorlat erős nyugtalanságot kelt, szakítsd meg, és beszélj valakivel vagy keress szakembert.
 
 ### 1. A „kész” mondat
 
 *Cél:* a befejezés felismerése és a megkönnyebbülés engedélyezése. *Idő:* két hét, naponta kettő-három perc.
 
-A nap végén írj le egy mondatot arról, mit végeztél el ma, majd mondd ki: „Mára ennyi elég volt.” Mielőtt bármi újba kezdenél, maradj öt percig a kész állapotban: vegyél néhány lassú lélegzetet, igyál egy pohár vizet.
+Esténként jegyezz fel egy mondatot arról, mit fejeztél be aznap, és mondd hozzá: „Mára ennyi elég volt.” Mielőtt újba fognál, maradj öt percig a befejezettségben: lélegezz lassan párat, igyál egy pohár vizet.
 
 *Vigyázz:* ha a megállás nyugtalanságot hoz, ez a gyakorlat része. Ne töltsd ki azonnal a rést, maradj meg a nyugtalansággal.
 
@@ -245,7 +245,7 @@ Tedd a naptáradba a pihenést ugyanúgy, mint egy találkozót: sétálj, hallg
 
 ### 4. Mérce és érték
 
-*Cél:* a teljesítmény és az önérték szétválasztása. *Idő:* két hét, esténként öt perc.
+*Cél:* elválasztani a teljesítményt az önértéktől. *Idő:* két héten át esténként öt perc.
 
 Írj fel három dolgot, ami nem a teljesítményed, de mégis fontos belőled, például a kedvességed, a humorod, az, hogyan állsz a barátaid mellett. Majd kérdezd meg: ha holnap semmit sem érnék el, ezek akkor is megmaradnának?
 
@@ -253,10 +253,10 @@ Tedd a naptáradba a pihenést ugyanúgy, mint egy találkozót: sétálj, hallg
 
 ## Mikor érdemes segítséget kérni?
 
-A követelő hang önmagában nem betegség, sokan hasznosnak is érzik. Segítséget érdemes kérni, ha a hajtás miatt tartósan kimerültél, a kapcsolataid sérülnek, az alvásod romlik, a testi tüneteid megszaporodtak, a megállás szorongást kelt, vagy ha a teljesítmény elmaradása mélységes értéktelenségérzést hoz. A kiindulópont lehet a háziorvos vagy egy pszichológus. A sématerápiás szemléletű szakember a módokkal is dolgozhat, de más irányzatok is segíthetnek.
+A követelő hang önmagában nem betegség, és sokan hasznosnak érzik. Akkor jó segítséget keresni, ha a hajtástól tartósan kimerülsz, a kapcsolataid megsínylik, romlik az alvásod, szaporodnak a testi tüneteid, a megállás szorongást vált ki, vagy a teljesítmény elmaradása mély értéktelenségérzést hoz. Elsőként a háziorvos vagy egy pszichológus jöhet szóba. A sématerápiás szakember a módokkal is tud dolgozni, de más irányzatok is használhatnak.
 
 ## Szakirodalom és korlátok {d}
 
 [kutatás] Hat témakörben támaszkodtam PubMedben ellenőrzött absztraktokra: a módok mérésére (Lobbestael és mtsai 2008 és 2010), a perfekcionizmus két arcára (Limburg 2017, Hill és Curran 2016, Stoeber és Otto 2006), az önkritika funkcióira (Gilbert 2004), a terápiás kimenetre (Löw 2020), és az önegyüttérzésre (Neff 2023, Wakelin 2022). Valamennyi csoportátlag, és egyik sem a mi öttételes skálánkról szól.
 
-A korlátok: öt tételből áll a skála, magyarítása nem ellenőrzött, normatáblázat nincs mögötte, a határokat mi húztuk, és pszichológus nem nézte át a szöveget. A „mód” elméleti fogalom, nem kórkép, és a „szülői” jelző senkit nem vádol. Ha a hajtás tartós szenvedéssel jár, vagy önsértésen jár az eszed, kérj segítséget háziorvostól vagy pszichológustól. A Lelki Elsősegély Telefonszolgálat a 116-123-as számon ingyen és éjjel-nappal hívható; ha azonnali veszélyben vagy, hívd a 112-t.
+Korlát, hogy a skála öt tételes, a magyar változatot nem ellenőrizték, normatáblázat nincs hozzá, a határokat mi húztuk meg, és pszichológus a szöveget nem olvasta át. A „mód” elméleti fogalom, nem kórkép, a „szülői” szó pedig senkit nem vádol. Ha a hajtás tartósan fáj, vagy önsértés jár a fejedben, kérj segítséget a háziorvosodtól vagy egy pszichológustól. A Lelki Elsősegély Telefonszolgálat a 116-123-as számon éjjel-nappal, ingyen hívható; közvetlen veszélyben hívd a 112-t.

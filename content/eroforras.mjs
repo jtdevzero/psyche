@@ -16,7 +16,7 @@ const band=t=>t>=31?{l:'Rendkívül elégedett',c:'#10b981'}:t>=26?{l:'Elégedet
 makeTest({
   id:'swls',key:'swls-responses-v1',name:'Élettel való elégedettség (SWLS)',c1:'#10b981',c2:'#d4a017',
   tab:'Elégedettség',tabSub:'SWLS · 5 item',scale:AGREE7,
-  header:{status:'valid',statusText:'Validált skála · Diener és mtsai (1985)',
+  header:{status:'valid',statusText:'Az eredeti skála validált · Diener és mtsai (1985) · a helyi fordítás nem validált',
     eyebrow:'Satisfaction With Life Scale · Ed Diener',
     title:'Mennyire vagy <em style="color:#10b981">elégedett</em> az életeddel',
     lead:'Az SWLS a szubjektív jóllét kognitív oldalát méri: amikor egészében ránézel az életedre, mennyire tartod jónak a saját mércéd szerint. Nem a mai hangulatot, hanem az összképet.',
@@ -38,7 +38,7 @@ const band=t=>t>=19?{l:'Optimista',c:'#10b981'}:t>=14?{l:'Mérsékelten optimist
 makeTest({
   id:'lotr',key:'lotr-responses-v1',name:'Optimizmus (LOT-R)',c1:'#d4a017',c2:'#10b981',
   tab:'Optimizmus',tabSub:'LOT-R · 10 item',scale:LOT_SCALE,
-  header:{status:'valid',statusText:'Validált skála · Scheier, Carver & Bridges (1994)',
+  header:{status:'valid',statusText:'Az eredeti skála validált · Scheier, Carver & Bridges (1994) · a helyi fordítás nem validált',
     eyebrow:'Life Orientation Test – Revised · Michael F. Scheier & Charles S. Carver',
     title:'Mennyire <em style="color:#d4a017">várod a jót</em>',
     lead:'A LOT-R a diszpozicionális optimizmust méri: azt az általános várakozást, hogy a jövőben inkább jó dolgok történnek veled, mint rosszak. A kutatások szerint az optimizmus nem naivitás: aktívabb megküzdéssel és jobb egészséggel jár.',
@@ -66,7 +66,7 @@ const band=t=>t>=39?{l:'Erős hála-beállítódás',c:'#10b981'}:t>=36?{l:'Köz
 makeTest({
   id:'gq6',key:'gq6-responses-v1',name:'Hála (GQ-6)',c1:'#d4a017',c2:'#e11d48',
   tab:'Hála',tabSub:'GQ-6 · 6 item',scale:AGREE7,
-  header:{status:'valid',statusText:'Validált skála · McCullough, Emmons & Tsang (2002)',
+  header:{status:'valid',statusText:'Az eredeti skála validált · McCullough, Emmons & Tsang (2002) · a helyi fordítás nem validált',
     eyebrow:'Gratitude Questionnaire-6 · Michael E. McCullough & Robert A. Emmons',
     title:'Mennyire van jelen a <em style="color:#d4a017">hála</em>',
     lead:'A GQ-6 a hálát mint beállítódást méri: milyen gyakran, milyen erősen és hány dolog iránt érzel hálát. A kutatások szerint a hála az egyik legerősebb, gyakorlással is fejleszthető jóllét-forrás.',
@@ -90,7 +90,7 @@ const K=['A','R','C'];
 makeTest({
   id:'bpns',key:'bpnsfs-responses-v1',name:'Alapszükségletek (BPNSFS)',c1:'#2563eb',c2:'#d4a017',
   tab:'Alapszükségletek',tabSub:'BPNSFS · 24 item',scale:BPN_SCALE,
-  header:{status:'valid',statusText:'Validált skála · Chen és mtsai (2015)',
+  header:{status:'valid',statusText:'Az eredeti skála validált · Chen és mtsai (2015) · a helyi fordítás nem validált',
     eyebrow:'Basic Psychological Need Satisfaction and Frustration Scale · önmeghatározás-elmélet',
     title:'Megkapják-e a <em style="color:#60a5fa">lelki alapszükségleteid</em>, amire szükségük van',
     lead:'Az önmeghatározás-elmélet (Deci & Ryan) szerint három lelki alapszükséglet van: <strong>autonómia</strong> (a saját döntéseid szerint élsz), <strong>kapcsolódás</strong> (fontos vagy valakinek, és ő neked) és <strong>kompetencia</strong> (ügyesnek, hatékonynak érzed magad). Mindhármat külön méri a kielégülés és a frusztráció oldaláról: a kettő nem ugyanaz.',

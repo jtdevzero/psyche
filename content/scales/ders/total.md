@@ -16,19 +16,19 @@ updated: 2026-12-15
 
 [modell] A DERS (Gratz és Roemer modellje) azt méri, hol akad el az érzelmekkel való bánásmód. Nem azt kérdezi, mennyi érzelmed van, hanem azt, hogy észreveszed-e őket, meg tudod-e nevezni, elfogadod-e őket, és hogy feldúlt állapotban is tudsz-e dolgozni, uralod-e a tetteidet, és hiszed-e, hogy van, amit tehetsz. Az összpontszám ezt a hat területet adja össze. Magasabb érték nagyobb nehézséget jelent.
 
-Az eredmény nem diagnózis és nem a „jó” vagy „rossz” érzelmek mércéje. Aki sokat érez, nem szabályozza rosszabbul; aki keveset, nem szabályozza jobban. A skála a nehézséget mutatja, nem az érzések mennyiségét.
+Az eredmény sem diagnózis, sem annak mércéje, hogy mely érzések a „jók” és melyek a „rosszak”. Ha sokat érzel, attól még nem szabályozol rosszabbul, ha keveset, attól még nem jobban. A skála a nehézség mértékét adja meg, az érzések mennyiségét nem.
 
 [kérdés] Mit csinálsz általában az első öt percben, amikor valami váratlanul felzaklat?
 
 ## Mit mér a skála, és mit nem {d}
 
-A kérdőív tizennyolc állításból áll, és hat, egyenként háromtételes részre bomlik. Az egyik rész a figyelmet és az érzések megértését érinti („Odafigyelek arra, hogyan érzem magam”, „Fogalmam sincs, hogyan érzem magam”), egy másik az elakadást a feldúltság idején. Öt fokon válaszolsz: az 1 a „szinte soha”, az 5 a „szinte mindig”. Az érzések észrevételét firtató három tétel értéke megfordul, hogy minden terület ugyanazt az irányt mutassa. Egy terület 3–15, az összeg 18–90 között alakul.
+A kérdőívben tizennyolc állítás szerepel, hat terület, területenként három. Egyik terület a figyelmet és az érzések megértését érinti („Odafigyelek arra, hogyan érzem magam”, „Fogalmam sincs, hogyan érzem magam”), egy másik azt, hogyan akadsz el, ha feldúlt vagy. Öt fokozaton felelsz: 1 = „szinte soha”, 5 = „szinte mindig”. Az érzések észrevételét firtató három tételt megfordítva számoljuk, így minden terület azonos irányba mutat. Egy terület pontszáma 3–15, az összesé 18–90 lehet.
 
 A rövid forma Kaufman és munkatársai 2016-os közleményéből származik: az eredeti, harminchat tételes DERS felét tartalmazza, és a hat alskálát is megtartja. A szerzők három serdülő- (257 fő) és két felnőtt mintán (797 fő) építették, a rövid és a hosszú változat pontszáma 0,90 és 0,98 között korrelált. A portugál változatot Gouveia és munkatársai 646 fős mintán vizsgálták, és elfogadható illeszkedést, jó megbízhatóságot találtak, a nemek között is.
 
-A magyar szöveg ebből még nem örökli a jó mutatókat. Ez a változat helyben készült fordítás, egyetlen tételét sem hasonlították össze az angol eredetivel, magyar összehasonlító adat nincs hozzá, a 45 és a 63 pedig csak az oldal saját vágópontja, nem szakmai küszöb. A rövid forma összpontszáma megbízhatóbb, mint az egyes alskálák értéke: három tétel egy területen kevés.
+A jó külföldi mutatók a magyar szövegre automatikusan nem érvényesek. Helyben fordítottuk, tételeit senki nem vetette egybe az angol eredetivel, magyar összehasonlító adat sincs, a 45 és a 63 pedig az oldal saját vágópontja, szakmai küszöb nem. Az összpontszám többet mond, mint egy-egy alskála: három tételből területenként nem lehet pontos képet kapni.
 
-[kutatás] Hallion és munkatársai 427 kezelést kereső felnőttnél vizsgálták a DERS-t és három rövid változatát (DERS-16, DERS-18, DERS-SF). A rövid formák jó belső megbízhatóságot és erős általános tényezőt mutattak; a hosszabb változatban az Érzelmi tudatosság alskála megbízhatósága volt a leggyengébb. Bjureberg és munkatársai a DERS-16-ot csak az általános nehézség mérésére javasolják.
+[kutatás] Egy 427 kezelést kereső felnőttből álló mintán Hallion és munkatársai a DERS-t három rövidítésével (DERS-16, DERS-18, DERS-SF) vetették össze. A rövid változatok belső megbízhatósága jó volt, és egy erős általános tényező rajzolódott ki; a hosszú változatban az Érzelmi tudatosság alskála bizonyult a leggyengébbnek. Bjureberg és munkatársai a DERS-16-ot kizárólag az általános nehézség mérésére ajánlják.
 
 [magyarázat] Ezért érdemes az összpontszámot fontosabbnak venni a hat alskálánál, és az „érzelmi tudatosság” értékét óvatosabban olvasni. A skála nem mér érzelemintenzitást, nem mér hangulatzavart, és nem mutat meg semmit arról, mit csináltál a nehéz helyzetekben, csak arról, hogy milyennek látod ezt magad.
 
@@ -38,7 +38,7 @@ A magyar szöveg ebből még nem örökli a jó mutatókat. Ez a változat helyb
 
 Egy tipikus lánc a következő. Valami felzaklat, és a testi hullám gyorsan megjelenik: szorítás, hőhullám, remegés. Az első rétegben vagy nem tudod pontosan, mi ez („ideges vagyok, vagy dühös?”), vagy tudod, de szégyelled. A második rétegben a „nem kéne ennyire” gondolat ráfekszik a kiindulási érzésre, és megsokszorozza. A harmadikban a figyelem leszűkül, a munka nem megy, vagy a tett előbb jön, mint a gondolat. Végül egy meggyőződés: ez úgyis így marad, nem tudok vele mit kezdeni. Az utolsó lépés a legtovább tartó, mert megerősíti a következő kört.
 
-[kutatás] Az érzelemszabályozási stratégiák és a tünetek kapcsolatát egy 114 vizsgálatot egybevető elemzés mérte (Aldao és mtsai, 2010): a rágódás állt a legszorosabb összefüggésben a lelki tünetekkel, az elfogadás és az átértékelés kisebbel. Gross és John kísérleti és kérdőíves eredményei szerint a szokásos átértékelés több örömmel, az elfojtás kevesebb örömmel és nehezebb kapcsolatokkal járt együtt.
+[kutatás] Aldao és mtsai (2010) 114 vizsgálatot összegző elemzésében a rágódás kötődött legerősebben a lelki tünetekhez, az elfogadás és az átértékelés ennél gyengébben. Gross és John kísérleti és kérdőíves adatai szerint az, aki szokásosan átértékel, több örömről számolt be, aki elfojt, kevesebbről, és kapcsolataiban is több nehézséget jelzett.
 
 [magyarázat] Ez a minta azt jelzi, hogy nem az a kulcs, mennyire szorítod le az érzést, hanem hogy tudsz-e vele maradni, és van-e más lépésed is, mint a rágódás vagy az elfojtás. A kutatások többsége keresztmetszeti, vagyis oksági irányt nem bizonyít.
 
@@ -54,7 +54,7 @@ A te hátterednek az okát ennyi tételből nem lehet megtudni. Többféle magya
 
 [magyarázat] Ezek összefüggések, nem egyéni történetek. Aki szabályozási nehézséggel küzd, annak nem feltétlenül volt bántalmazó gyerekkora, és aki bántalmazást élt át, annak nem szükségszerű a magas pontszám. Lehet, hogy az emlékeid sokat őriznek, lehet, hogy alig valamit; az eredmény egyik esetben sem dönt. Az is lehet, hogy a nehézség egy közelmúltbeli időszakból jön, amely kiürítette a tartalékaidat.
 
-Sloan és munkatársai 2026-os metaanalízise 188 vizsgálat, 563 eset-kontroll összehasonlítás alapján azt mutatja, hogy a DERS értéke a vizsgált tizenkét betegségcsoportban nagy mértékben magasabb volt az egészséges kontrolloknál (0,94-től 2,55-ig terjedő hatásméretekkel). Ez azt jelzi, hogy az érzelemszabályozási nehézség sok pszichés zavarban közös, de ebből nem következik, hogy magas értékből egyik zavarra következtetni lehetne, és fordítva sem.
+Sloan és munkatársai 2026-os metaanalíziséhez 188 vizsgálat és 563 eset-kontroll összevetés tartozik. Mind a tizenkét vizsgált betegségcsoportban nagy mértékben magasabb volt a DERS, mint az egészséges kontrolloké (hatásméret 0,94 és 2,55 között). Eszerint az érzelemszabályozási nehézség sok zavarban közös, ezért magas értékből egyetlen zavarra visszakövetkeztetni nem lehet, és a fordított irány sem működik.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -90,11 +90,11 @@ A nehézség általában akkor kerül előtérbe, amikor több dolog találkozik
 
 **Túlkompenzálás.** Fölé kerülsz az érzésnek: erővel, haraggal, fegyelemmel vagy tökéletes teljesítménnyel. Kívülről szilárd, belül feszes, és a nyomás előbb-utóbb máshol tör ki.
 
-Oliva és munkatársai áttekintése (8 vizsgálat) szerint borderline személyiségzavarban a dühre való rágódás közvetítette az érzelmi szabályozási zavar és az agresszióra való hajlam kapcsolatát. Kovács és munkatársai metaanalízise szerint a rágódás mind a major depresszióban, mind a bipoláris zavarban jelentős folyamat. Ezek klinikai mintákon készültek, de jól mutatják: a nehézség sokszor a rágódás és az elkerülés körén keresztül tartósodik.
+Oliva és munkatársai nyolc vizsgálatot áttekintő munkája szerint borderline személyiségzavarban a dühön való rágódás közvetítette az érzelemszabályozási zavar és az agresszióra való hajlam kapcsolatát. Kovács és munkatársai metaanalízisében a rágódás a major depressziónál és a bipoláris zavarnál is jelentős folyamatnak bizonyult. Klinikai mintákról van szó, de a kép így is egyértelmű: a nehézség gyakran a rágódás és az elkerülés körén át marad fenn.
 
 ## Életterületek
 
-**Párkapcsolat.** A kapcsolatban gyorsan feltör az érzelmi hullám, a másik pedig könnyen a hangnemre válaszol, a mögötte lévő érzésre kevésbé. Aki nehezen nevezi meg, mit érez, gyakran vitatkozik valami másról, mint ami bántja.
+**Párkapcsolat.** Itt hamar feltör az érzelmi hullám, és a másik inkább a hangnemre reagál, nem a mögötte lévő érzésre. Ha nehezen nevezed meg, mit érzel, gyakran másról vitatkozol, mint ami igazán bánt.
 
 **Barátság.** A baráti kapcsolat kevésbé kötelező, ezért itt gyakrabban a visszahúzódás a jellemző: nem szólsz, ha rossz kedved van, és a barát nem tudja, mi van veled.
 
@@ -108,7 +108,7 @@ Oliva és munkatársai áttekintése (8 vizsgálat) szerint borderline személyi
 
 *Erősségek.* Aki nehezen szabályoz, az gyakran érzékeny, és az érzékenység jelzés: sokat észlel a másikból, a helyzetből, a hangulatokból. Ha ehhez készségek társulnak, ez empátiává és kapcsolatépítéssé válhat. Aki már átdolgozta a saját nehézségeit, gyakran jobban érti másokét.
 
-*Vakfoltok.* A nehézség ritkán látszik kívülről. Lehet, hogy mások nyugodtnak látnak, miközben belül nagy a nyomás. A másik vakfolt, hogy a skála önbeszámoló: aki nem veszi észre az érzéseit, az alacsonyabbra pontozhatja a tudatosság hiányát. A harmadik: a szabályozás nem azonos a kontrollal. A magas fegyelem és az alacsony DERS-érték nem jelenti azt, hogy az érzéseket valóban megérted.
+*Vakfoltok.* Kívülről a nehézség alig látszik: a környezeted nyugodtnak láthat, miközben benned nagy a nyomás. Önbeszámolós skáláról van szó, így aki az érzéseit sem veszi észre, a tudatosság hiányát is alacsonyabbra pontozhatja. Végül a szabályozás nem egyenlő az uralkodással: erős fegyelem és alacsony DERS-érték mellett sem biztos, hogy tényleg érted, mit érzel.
 
 ## Megkülönböztetés
 
@@ -116,23 +116,23 @@ Oliva és munkatársai áttekintése (8 vizsgálat) szerint borderline személyi
 
 **Alexitímia.** A TAS-20 azt kérdezi, hogy nehéz-e azonosítani és leírni az érzéseket. A DERS tisztánlátás- és tudatosság-alskálái ezzel rokonok, de a DERS a szabályozás további oldalait is méri (elfogadás, impulzus, célirányos működés).
 
-**Önegyüttérzés.** Az önegyüttérzés az érzelmekhez való viszonyulás (kedvesség, közös emberi tapasztalat, tudatos jelenlét). A DERS elfogadás-alskálája ennek egy szeletével rokon, de a kettő nem azonos: valaki lehet önkritikus és mégis jó szabályozó, és fordítva.
+**Önegyüttérzés.** Az önegyüttérzés három összetevője a kedvesség, a közös emberi tapasztalat és a tudatos jelenlét. A DERS elfogadás-alskálája ennek egy részével rokon, de nem azonos vele: lehet valaki önkritikus és mégis jól szabályozó, és fordítva.
 
-**Depresszió és szorongás.** A DERS-érték gyakran együtt emelkedik a lehangoltsággal vagy a szorongással (lásd Sloan és mtsai fent). A kérdőív azonban nem különíti el, hogy a nehézség oka vagy következménye-e. Ha hetek óta tartó lehangoltság, örömtelenség vagy szorongás áll mögötte, a kivizsgálás szakember dolga.
+**Depresszió és szorongás.** A DERS-érték sokszor a lehangoltsággal vagy a szorongással együtt nő (lásd feljebb Sloan és mtsai adatait). Hogy a nehézség oka-e ezeknek, vagy következménye, azt a kérdőív nem dönti el. Ha hetek óta lehangolt, örömtelen vagy szorongó vagy, a kivizsgálás szakember dolga.
 
-**Szégyen.** Kim és munkatársai 108 vizsgálatot összegző metaanalízisében a szégyen szorosabban kapcsolódott a depressziós tünetekhez (r = 0,43), mint a bűntudat (r = 0,28). Az elfogadás-rész annyit kérdez, hogy bűnösnek vagy szégyenkezőnek érzed-e magad az érzéseid miatt; ez szűkebb, mint a szégyen egésze.
+**Szégyen.** Kim és munkatársai 108 vizsgálatot összesítő metaanalízise szerint a szégyen a depressziós tünetekkel erősebben függött össze (r = 0,43), mint a bűntudat (r = 0,28). A DERS elfogadás-területe csak azt kérdezi, zavarba jössz-e, szégyellsz-e vagy bűntudatod van-e az érzéseid miatt, tehát a szégyennek csak egy szeletét fedi le.
 
-**Személyiségvonás (neuroticizmus).** A Big Five érzelmi labilitás dimenziója hosszabb távú hajlamot ír le. A DERS inkább azt mutatja, hogyan kezeled, amit érzel.
+**Személyiségvonás (neuroticizmus).** A Big Five érzelmi labilitása tartós hajlam. A DERS ezzel szemben azt nézi, mit kezdesz azzal, amit éppen érzel.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A három sáv az oldal olvasási kerete (az átlag 2,5-nél és 3,5-nél vált). Folyóiratból vett küszöb nincs mögötte, és magyar mintán sem próbálta ki senki.
+A három sáv csak az oldal olvasási kerete: 2,5-nél és 3,5-nél vált az átlag. Folyóiratból átvett küszöb nem áll mögötte, magyar mintán nem tesztelték.
 
 **Kevés nehézség (45 alatt).** Az állítások többségét ritkán vagy csak néha érzed igaznak. Valószínűleg általában észreveszed az érzéseidet, nevet adsz nekik, és feldúltan is tudsz dolgozni. Ennek ellenére lehetséges, hogy a nehézséget nem veszed észre, vagy nem vallod be, különösen ha az érzelmi tudatosság alskálán is alacsony az érték.
 
 **Mérsékelt nehézség (45–62).** Az állítások egy része időnként igaz. Ez a szokásos tartomány, ahol a kérdés az, hol akad el a legtöbbször a szabályozásod: az észlelésnél, az elfogadásnál vagy a tettnél. Itt az alskálák összehasonlítása a leghasznosabb.
 
-**Jelentős nehézség (63 fölött).** Az állítások többsége gyakran, sokszor szinte mindig igaz rád. Ebből nem következik betegség, de érdemes sorra venni, melyik terület viszi a legtöbb erődet, és kire számíthatsz. Ha az érzések rendszeresen megbénítják a munkádat vagy a kapcsolataidat, vagy ha megjelenik az önsértés gondolata, ülj le valakivel, aki ért hozzá. Hallion és munkatársai kezelésre jelentkező mintájában az intake-nál súlyosabb érzelemszabályozási zavar jobb CBT-eredményt jósolt, ami óvatosan azt jelzi, hogy a magas érték nem reménytelenséget jelent.
+**Jelentős nehézség (63 fölött).** A legtöbb állítás gyakran, néha szinte mindig érvényes rád. Betegségre ez még nem utal, viszont érdemes sorra venni, melyik terület emészti fel a legtöbb energiádat, és ki állhat melletted. Ha az érzések rendszeresen megbénítják a munkádat vagy a kapcsolataidat, esetleg önsértés gondolata is megjelenik, keress olyan embert, aki ehhez ért. Hallion és munkatársai kezelésre jelentkezőinél a felvételkor súlyosabb érzelemszabályozási zavar jobb CBT-eredményt jósolt; ebből óvatosan annyi látszik, hogy a magas érték nem jelent reménytelenséget.
 
 Az összpontszám egyetlen szám. Érdemes megnézni, melyik terület viszi felfelé, és hogy a hat terület közül kettő-három magasabb-e, vagy egyenletes az emelkedés.
 
@@ -156,7 +156,7 @@ A felület összegzése a legmagasabb alskálát emeli ki „fő elakadásként�
 
 ## Esetek
 
-A három szereplő (Panna, Gergő, Margit) kitalált, nincs valódi párjuk. Más-más életkorban és más-más módon akadnak el, a te utad ettől eltérhet.
+Panna, Gergő és Margit kitalált szereplők, valós személyre nem utalnak. Különböző életkorban, különböző módon akadnak el; a te utad más lehet.
 
 ### Panna, 29 éves, grafikus
 
@@ -216,7 +216,7 @@ Mi látszik ebből? Az orvos az alvásra és a tünetekre figyelt, és a gyászh
 
 [kérdés] Kinek tudnád elmondani, hogy mi van a rendezgetés mögött?
 
-**Mit mutat a három történet együtt?** Panna megnevezte az érzést, Gergő időt tett a tett elé, Margit társat keresett a gyászhoz. Egyikük sem szüntette meg az érzelmeit; mindhárman egy lépést építettek a hullám és a válasz közé.
+**Mit mutat a három történet együtt?** Panna megtalálta az érzése nevét, Gergő szünetet épített a késztetés és a lépés közé, Margit társat keresett a gyászhoz. Az érzések egyiküknél sem tűntek el; mindhárman hézagot teremtettek az első hullám és a válasz között.
 
 ## Kommunikációs példák
 
@@ -230,7 +230,7 @@ Mondatpárok: elöl az, ami a nehézség hatására könnyen kicsúszik, utána 
 
 ## Gyakorlatok
 
-Négy rövid próba következik. Terápiát nem helyettesítenek, és ha bármelyik közben elönt a pánik, napokra lehangol, vagy önbántó gondolat jön, állj le vele, és mondd el valakinek, akiben bízol, vagy keress szakembert.
+Négy kísérletet javaslok, de terápia helyett nem működnek. Ha közben pánik jön, napokra lehangol, vagy önbántó gondolat bukkan fel, szakítsd meg, és beszélj egy megbízható emberrel vagy szakemberrel.
 
 ### 1. Érzelem-jegyzet naponta háromszor
 
@@ -238,7 +238,7 @@ Négy rövid próba következik. Terápiát nem helyettesítenek, és ha bármel
 
 Reggel, délben és este írd le egy mondatban: mit érzek, hol a testemben, mekkora (1–10). Ha nem tudod, írd le a testi jelet, és tippelj egy szót.
 
-*Vigyázz:* ha az érzés megnevezése elönt, tartsd rövidre, és nézz körül a szobában. Nem kell elemezni.
+*Vigyázz:* ha a megnevezéstől elönt az érzés, maradj rövid, és nézd meg a szoba tárgyait. Elemezned nem kell.
 
 ### 2. A második réteg leállítása
 
@@ -254,7 +254,7 @@ Amikor észreveszed a „nem kéne így éreznem” gondolatot, tedd mellé: „
 
 Ha erős késztetést érzel (éles üzenet, vásárlás, ivás, ajtócsapás), állítsd be a telefonodon tíz percet, és közben mozogj vagy lélegezz lassan. Utána döntsd el, megteszed-e.
 
-*Vigyázz:* ha a késztetés önsértésre vagy veszélyes tettre irányul, ne maradj egyedül: hívd a 116-123-at, vagy 112-t, ha közvetlen veszélyben vagy.
+*Vigyázz:* ha a késztetés önsértő vagy veszélyes, keress társaságot; a 116-123-as Lelki Elsősegély számon bármikor beszélhetsz valakivel, és ha közvetlen a veszély, hívd a 112-t.
 
 ### 4. Három lehetséges lépés
 
@@ -266,12 +266,12 @@ Ha erős késztetést érzel (éles üzenet, vásárlás, ivás, ajtócsapás), 
 
 ## Mikor érdemes segítséget kérni?
 
-Egy rossz hét vagy egy heves vita még nem jelent betegséget. Fordulj szakemberhez, ha a nehézség hetek óta fennáll és a munkád vagy a kapcsolataid sínylik meg, ha az indulat vagy a kitérés (ivás, falás, önsértés) egyre gyakrabban győz, vagy ha az alvásod és az étvágyad hosszan romlik. Ha az a gondolat jön, hogy nem akarsz élni vagy bántanád magad, még aznap szólj valakinek; hívhatod a 116-123-as Lelki Elsősegély számot is, közvetlen életveszélynél pedig a 112-t.
+Attól, hogy egy hét nehéz volt, vagy hevesen összevesztél valakivel, még nem vagy beteg. Szakemberhez akkor fordulj, ha a nehézség hetek óta tart, és a munkád vagy a kapcsolataid megsínylik; ha az indulat vagy a menekülés (ivás, falás, önsértés) egyre többször kerül ki győztesen; vagy ha az alvásod és az étvágyad hosszan romlik. Ha felmerül benned, hogy nem akarsz élni, vagy bántanád magad, ne maradj vele: még aznap mondd el valakinek, és hívhatod a 116-123-as Lelki Elsősegély számot; közvetlen életveszélynél a 112 a megfelelő.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Források: a skála eredete és rövid formái (Kaufman 2016; Bjureberg 2016; Hallion 2018; Gouveia 2022), a nehézség gyakorisága (Sloan 2026), a stratégiák (Aldao 2010; Gross és John 2003; Chawla és Ostafin 2007), a kialakulás (Amini-Tehrani 2026; Koelen 2015), a rágódás és a szégyen (Oliva 2023; Kovács 2020; Kim 2011). Mind csoportszintű.
+[kutatás] Amire a fejezet épül: Kaufman (2016), Bjureberg (2016), Hallion (2018) és Gouveia (2022) a rövid formák kialakításáról; Sloan (2026) a nehézség gyakoriságáról; Aldao (2010), Gross és John (2003) és Chawla és Ostafin (2007) a szabályozási stratégiákról; Amini-Tehrani (2026) és Koelen (2015) a kialakulásról; Oliva (2023), Kovács (2020) és Kim (2011) a rágódásról és a szégyenről. Csoportszintű adatok.
 
 A felsorolt munkák zöme egy időpontban mér összefüggést, sokat klinikai vagy különleges csoporton végeztek, így az okokat nálad nem tudják megmondani. A Hallion-féle minta terápiát kereső felnőttekből állt; az itt leírt apró gyakorlatok hatását nem igazolja.
 
-Itt a skála tizennyolc tételes, magyarított rövid változata fut; az angol eredetihez nem mérték hozzá, és magyar összehasonlító adatot sem találtam. A 45-ös és a 63-as határ házi megállapodás. Szakpszichológus nem nézte át, és az összpontszám sem ítélet, sem jóslat, sem magyarázat a múltadra. Ha az érzéseid kezelhetetlensége hetek óta húz le, vagy eszedbe jut, hogy kárt tegyél magadban, szólj háziorvosnak vagy pszichológusnak; a 116-123 (Lelki Elsősegély) bármikor hívható, életveszélyben a 112.
+Amit az oldalon kitöltesz, a tizennyolc tételes rövid forma magyar változata. Az angol eredetivel nem hasonlították össze, magyar viszonyítási adat nincs. A 45-ös és a 63-as határt házilag húztuk, szakpszichológus nem nézte át. Az összpontszám nem ítélet és nem jóslat, és a múltadról sem mesél. Ha hetek óta nyomaszt az érzéseid kezelhetetlensége, vagy kárt tennél magadban, fordulj háziorvoshoz vagy pszichológushoz; a 116-123 (Lelki Elsősegély) mindig hívható, életveszélyben a 112.

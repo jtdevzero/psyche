@@ -26,7 +26,7 @@ const PULSE_M=[
 makeTest({
   id:'pulse',key:'pulse-responses-v1',renewAfterDays:20,name:'Havi állapotfelmérés',c1:'#10b981',c2:'#2563eb',
   tab:'Havi állapot',tabSub:'20 kérdés',scale:P_WHO,
-  header:{status:'valid',statusText:'Validált rövid skálák összeállítása',
+  header:{status:'valid',statusText:'Validált rövid skálák alapján · helyi összeállítás, nem validált',
     eyebrow:'WHO-5 · PSS-4 · CBI személyes · UCLA-3 · SCI-02',
     title:'Havi <em style="color:#10b981">állapotkép</em>',
     lead:'Húsz kérdés öt területről. Nem diagnózis, hanem havi pillanatkép: az a hasznos benne, hogyan változik hónapról hónapra.',

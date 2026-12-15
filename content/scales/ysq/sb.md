@@ -24,7 +24,7 @@ Az eredmény azt jelzi, mennyire van jelen benned az a belső tiltás, hogy a �
 
 ## Mit mér a skála, és mit nem {d}
 
-A kérdések azt firtatják, hogy mások akarata mennyire szabja meg a napjaidat, mersz-e ellentmondani, és a békéért mennyit nyelsz le a vágyaidból vagy a haragodból. A tételekre adott hatfokú válaszok átlaga adja az eredményt. A háttér Young sématerápiás elmélete; a magyar tételek helyi fordítások, az eredetivel való tételenkénti egyeztetés nem történt meg.
+A tételek arra rákérdeznek, mennyire mások akarata dönt a napjaidról, ellent mersz-e mondani, és a békéért mennyit adsz fel az óhajaidból vagy a dühödből. Az eredmény a hatfokú válaszok átlaga. Elméleti kerete Young sématerápiája; a magyar szöveg helyi fordítás, az eredeti tételekkel nem vetettük össze soronként.
 
 Ez nem függő személyiségzavar-szűrő, és nem is annak mérése, hogy bántalmaznak-e. Nem derül ki belőle, hogy a környezeted tényleg nyomasztó-e, és nem minősíti az alkalmazkodó természetedet. A belső tapasztalatot rögzíti, amely egy valóban kemény kapcsolatban átmenetileg meg is emelkedhet, anélkül hogy ez állandó vonásod lenne.
 
@@ -40,7 +40,7 @@ A séma lényege egy gyors belső számolás: „ha ellentmondok, baj lesz.” A
 
 ## Honnan alakulhat ki {d}
 
-A kérdőívből nem derül ki, honnan ered a minta. Az alábbi útvonalak közül több is érvényes lehet egyszerre, de egyikről sem állítható, hogy nálad biztosan így történt.
+Hogy ez a minta honnan jött, a pontszám nem mondja meg. Alább több lehetséges út áll, ezek keveredhetnek is, de egyiket sem lehet a te életedre ráhúzni biztos tényként.
 
 [modell] Az elmélet szerint a séma olyan légkörben erősödhet, ahol a gyerek akaratát letörték vagy figyelmen kívül hagyták: a szülő vagy más felnőtt szigorúan irányított, a dacot büntették, a gyerek haragja a szeretet elvesztésével járt. Máshol a másik érzelmi állapota volt a tét: a szülő beteg, szomorú, ingerlékeny vagy kiszámíthatatlan volt, és a gyerek megtanulta, hogy a saját igénye „teher”. Egy harmadik út a felnőttkori kapcsolat: egy domináns társ, főnök vagy közösség, ahol az ellentmondás ára magas.
 
@@ -64,7 +64,7 @@ A belső konfliktus abban áll, hogy az alkalmazkodás békét hoz, az elfojtott
 
 Az állandó alkalmazkodás testi nyomot hagyhat: fáradtság, fej- és hátfájás, gyomorfeszülés, összeszorított állkapocs, alvászavar. Sokan úgy érzik, hogy a testük „nemet mond” helyettük: kimerülnek, megbetegszenek, vagy nem tudnak elmenni egy eseményre.
 
-Tartós vagy erős panasznál mindenképp orvosi kivizsgálás kell: a tünet testi oka sem zárható ki a lelki magyarázattal.
+Ha a panasz hosszan tart vagy erős, először orvos nézze meg: a lelki magyarázat mellett a testi ok még nincs kizárva.
 
 ## Tipikus automatikus gondolatok
 
@@ -98,7 +98,7 @@ A fenntartó kör: az alkalmazkodás békét ad, de felgyűlik az elfojtott igé
 
 ## Életterületek
 
-**Párkapcsolat.** Kényelmes lehet a béke, de ha az egyik fél mindig enged, a kapcsolat egyoldalúvá válik. A másik gyakran nem is sejti, mennyi mindenről lemondasz.
+**Párkapcsolat.** A csend kényelmes, de ha mindig te hátrálsz meg, a viszony elbillen. A társad sokszor azt sem tudja, mi mindenről mondasz le.
 
 **Család.** A szülőkkel vagy a testvérekkel szemben felnőttként is gyerekként viselkedsz: nem mondasz nemet a vasárnapi látogatásra, a pénzkérésre, a „segítségre”.
 
@@ -118,11 +118,11 @@ A fenntartó kör: az alkalmazkodás békét ad, de felgyűlik az elfojtott igé
 
 ## Megkülönböztetés
 
-**Funkcionális függőség.** Ott a bizonytalanság és a támaszkeresés a lényeg („egyedül nem megy”); a leigázottságnál az engedést a másik haragjától való félelem hajtja.
+**Funkcionális függőség.** Ennek magja a bizonytalanság és a támasz keresése („egyedül nem megy”); a leigázottságot a másik haragjától való félelem hajtja.
 
 **Önfeláldozás.** Az önfeláldozásnál a másik szükséglete és a segítés iránti belső késztetés hajt; a leigázottságnál a kényszer és a félelem.
 
-**Érzelmi gátoltság.** Az érzelmi gátoltságnál a spontán megnyilvánulás visszatartása a fő; itt az akarat és a döntés átadása, bár a kettő gyakran együtt jár.
+**Érzelmi gátoltság.** Ott a spontaneitás fogja vissza magát; itt az akaratot és a döntést adod át másnak. A kettő gyakran társul.
 
 **Udvariasság és kultúra.** Sok közösségben az alkalmazkodás elvárás és érték. A séma nem ott kezdődik, ahol engedsz, hanem ahol már nem is érzed, hogy választhatnál.
 
@@ -188,7 +188,7 @@ A változás ritkán csak belső munka: a környezet is hozzászokott a régi mi
 
 ## Esetek
 
-Nóra, Gábor és Ilka képzelt szereplők; nem élő emberek. Három lehetséges kimenetel, a tiéd más is lehet.
+Nóra, Gábor és Ilka kitalált emberek, nincs mögöttük valódi személy. Három elképzelhető ív a sok közül; a tiéd egészen másképp is alakulhat.
 
 ### Nóra, 33 éves, adminisztrátor
 
@@ -232,7 +232,7 @@ Ilka a férjével élt negyven évig. A férje elhunyt, és Ilka most a lányai 
 
 [példa] Ilkánál a séma az egész életét átszőtte, ezért a saját akarat megtalálása nehéz. A gyász tovább bonyolítja: a támasz elveszett, és az új irányt senki nem adja meg.
 
-A helyi gyászcsoport vezetője megkérdezi:
+A gyászcsoport vezetője egy alkalommal megkérdezi:
 
 > „Ha ma bármit csinálhatna, mit választana?”
 > „Nem tudom. Régen nem kérdeztek.”
@@ -244,11 +244,11 @@ Figyeld meg: Ilkánál a saját akarat nem nagy elhatározással, hanem apró j�
 
 [kérdés] Mi az, ami az elmúlt héten kifejezetten jólesett, és ezt kinek mondtad el?
 
-**Mit mutat a három történet együtt?** Nóra a félelem miatt enged, Gábor a békéért, Ilka megszokásból. Mindhármuknál a változás nem a nagy szembeszegülésből, hanem egy kicsi, kimondott preferenciából indult, és mindhármuknál volt valaki, aki nyitott maradt a válaszra.
+**Mit mutat a három történet együtt?** Nóra félelemből, Gábor békevágyból, Ilka beidegződésből hagyta magát. Egyiküknél sem hősies kiállás hozta a változást, hanem egy apró, hangosan kimondott "ezt szeretném", és mindegyikük mellett akadt valaki, aki végighallgatta.
 
 ## Kommunikációs példák
 
-Példák arra, hogyan fejezheted ki az igényeidet nyugodtan, a kapcsolat megőrzésével. Nem előírások.
+Így is kimondhatod, amit szeretnél, anélkül, hogy a kapcsolat látná kárát. Csak javaslatok.
 
 - Ehelyett: „Nekem mindegy.” Próbáld így: „Én inkább ezt választanám, de nyitott vagyok.”
 - Igen helyett, amit nem gondolsz komolyan: „Most nem fér bele, a jövő héten szívesen.”
@@ -262,7 +262,7 @@ Az alábbi gyakorlatok apró lépések. Ha veszélyben érzed magad, vagy a más
 
 ### 1. Igény-napló
 
-*Cél:* észrevenni azokat a pillanatokat, amikor igent mondasz, de nemet gondolsz. *Idő:* egy hét, naponta három perc.
+*Cél:* meglátni, mikor mondasz igent, miközben nemet gondolsz. *Ráfordítás:* egy héten át napi három perc.
 
 Esténként jegyezd fel az eseteket, amikor úgy engedtél, hogy nem akartál. Írd mellé, kinek engedtél, miben, és mit éreztél utána. A hét végén keresd meg, melyik kapcsolatban sűrűsödtek.
 
@@ -270,15 +270,15 @@ Esténként jegyezd fel az eseteket, amikor úgy engedtél, hogy nem akartál. �
 
 ### 2. Kis preferencia
 
-*Cél:* a saját vélemény kimondásának gyakorlása. *Időtartam:* egy hét.
+*Cél:* a saját vélemény hangos kimondása kis tétben. *Ráfordítás:* egy hét.
 
-Naponta egyszer mondj ki egy saját preferenciát egy kis ügyben (étel, program, zene). Figyeld meg a másik reakcióját és a saját testi érzeteidet.
+Naponta egyszer mondd ki, melyiket választanád egy jelentéktelen ügyben (étel, program, zene). Nézd meg, hogyan reagál a másik, és mit érzel közben a testedben.
 
-*Biztonsági megjegyzés:* olyan emberrel próbáld, akivel biztonságban érzed magad, és ne olyan helyzetben, ahol a következmény súlyos lenne.
+*Óvatosság:* olyasvalakivel gyakorold, akivel biztonságban vagy, és ne olyan szituációban, ahol a tét nagy.
 
 ### 3. Időhúzás
 
-*Cél:* a reflexszerű igen megszakítása. *Időtartam:* két hét.
+*Cél:* a gépies igen megállítása. *Ráfordítás:* két hét.
 
 Amikor kérnek tőled valamit, mondd: „Átgondolom, és holnap válaszolok.” A másnapi válaszban döntsd el, mit vállalsz.
 
@@ -286,14 +286,14 @@ Amikor kérnek tőled valamit, mondd: „Átgondolom, és holnap válaszolok.”
 
 ### 4. A harag üzenete
 
-*Cél:* az elfojtott harag mögötti igény felismerése. *Időtartam:* 10 perc.
+*Cél:* a lenyelt harag mögött rejlő igény megtalálása. *Ráfordítás:* tíz perc.
 
 Idézz fel egy helyzetet, amelyben csendben dühös voltál. Írd le, mi volt fontos számodra, mi sérült, és mit kértél volna, ha lett volna bátorságod. Utána fogalmazz meg egy mondatot, amelyet legközelebb kimondhatsz.
 
-*Biztonsági megjegyzés:* ha az emlék erős felindulást vagy fájdalmat kelt, szakíts félbe, és beszélj egy megbízható emberrel vagy szakemberrel.
+*Óvatosság:* ha az emlék túl erős indulatot vagy fájdalmat hoz, állj le, és keress valakit, akiben megbízol, vagy szakembert.
 
 ## Szakirodalom és korlátok {d}
 
 [kutatás] A fejezet négy áttekintésre épül: a túlvédő nevelés és a korai sémák kapcsolatáról (16 cikk), az intruzív nevelés és a fiatalok tüneteinek összefüggéséről (231 vizsgálat), a szülői pszichológiai kontroll és a szociális szorongás kapcsolatáról (36 vizsgálat) és a korai sémák és a depresszió összefüggéséről (24 vizsgálat). Mindegyik csoportszintű, nagyrészt keresztmetszeti vagy visszaemlékezésen alapuló adat, és az okok irányát nem döntik el.
 
-Szakember nem nézte át, és nem diagnosztikai eszköz: ez a fejezet határa. Ha a félelem visszatart, ha valaki bánt vagy megfenyeget, vagy a lenyelt érzések mellett reménytelenség és önsértő gondolat jelenik meg, keress háziorvost, pszichológust vagy olyan embert, akiben megbízol. Lelki Elsősegély: 116-123, bármikor. Közvetlen veszélyben: 112.
+A fejezetet szakember még nem olvasta át, és nem eszköz diagnózishoz. Ha a félelem megbénít, ha valaki bánt vagy fenyeget, vagy a visszafojtott érzések mellé reménytelenség és önsértő gondolat társul, fordulj háziorvoshoz, pszichológushoz vagy egy bizalmas emberhez. A Lelki Elsősegély Telefonszolgálat 116-123 éjjel-nappal elérhető; azonnali veszélyben hívd a 112-t.
