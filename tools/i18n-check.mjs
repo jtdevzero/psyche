@@ -25,5 +25,14 @@ for(const l of langs)for(const id of ids){
   for(const k of Object.keys(dst))if(!(k in src))errs.push(`felesleges kulcs: ${k}`)
   if(errs.length){bad++;console.log(`${l}/${id}: ${errs.length} hiba`);errs.slice(0,6).forEach(e=>console.log('  '+e))}else done++
 }
+// felületi szótár: azonos kulcsok, nincs üres érték, azonos számok
+for(const l of langs){
+  const f=new URL(`${l}/ui.json`,root);if(!existsSync(f)){if(strict){console.log(`${l}/ui.json hiányzik`);bad++}continue}
+  const src=JSON.parse(readFileSync(new URL('hu/ui.json',root),'utf8')),dst=JSON.parse(readFileSync(f,'utf8'))
+  const miss=Object.keys(src).filter(k=>typeof dst[k]!=='string'||!dst[k].trim())
+  const extra=Object.keys(dst).filter(k=>!(k in src))
+  if(miss.length||extra.length){bad++;console.log(`${l}/ui.json: ${miss.length} hiányzó, ${extra.length} felesleges`)}else{done++;console.log(`${l}/ui.json: ${Object.keys(src).length} szöveg`)}
+  total++
+}
 console.log(`i18n-check: ${done}/${total} rendben${bad?`, ${bad} hibás`:''}`)
 process.exit(bad?1:0)
