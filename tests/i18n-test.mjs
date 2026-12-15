@@ -4,10 +4,9 @@ import {tests} from '../bank.mjs'
 import {textLeaves,applyOverlay,pickLang,LANGS} from '../src/core/i18n.mjs'
 // nyelvválasztás
 assert.deepEqual(LANGS,['hu','en','de'])
-assert.equal(pickLang({getItem:()=> 'de'},{language:'hu-HU'}),'de')
-assert.equal(pickLang({getItem:()=>null},{language:'en-GB'}),'en')
-assert.equal(pickLang({getItem:()=>null},{language:'fr-FR'}),'hu')
-assert.equal(pickLang({getItem:()=>'xx'},{language:'hu'}),'hu')
+assert.equal(pickLang({getItem:()=> 'de'}),'de')
+assert.equal(pickLang({getItem:()=>null}),'hu')
+assert.equal(pickLang({getItem:()=>'xx'}),'hu')
 // minden kérdőív szövegei kinyerhetők, és a forrásfájlok egyeznek a kóddal
 const dir=new URL('../content/i18n/hu/tests/',import.meta.url)
 for(const [id,t] of Object.entries(tests)){

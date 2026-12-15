@@ -67,7 +67,7 @@ const sources={
 export async function ensureTest(id){
  if(!Object.hasOwn(sources,id))throw Error('Ismeretlen kérdőív')
  if(!Object.hasOwn(tests,id))await import('./content/'+sources[id])
- if(i18nLang!=='hu'&&!i18nDone.has(id)){
+ if(i18nLang!=='hu'&&location.protocol!=='file:'&&!i18nDone.has(id)){
   i18nDone.add(id)
   try{
    const r=await fetch(`./content/i18n/${i18nLang}/tests/${id}.json`)

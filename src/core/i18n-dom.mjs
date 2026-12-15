@@ -1,0 +1,31 @@
+// Felületi szövegek fordítása futásidőben: pontos egyezés a magyar szövegre (szóköz-normalizálva).
+// A felhasználó saját szövegei (textarea, input érték) érintetlenek; hiányzó szótárbejegyzésnél a magyar marad.
+const DOM_ATTRS=['placeholder','aria-label','title','alt']
+const DOM_SKIP=new Set(['SCRIPT','STYLE','TEXTAREA','NOSCRIPT','INPUT'])
+const domNorm=s=>s.replace(/\s+/g,' ').trim()
+export function makeTranslator(dict){
+  const map=new Map(Object.entries(dict).map(([k,v])=>[domNorm(k),v]))
+  const stats={hit:0,miss:0}
+  const tr=s=>{const v=map.get(domNorm(s));return v&&typeof v==='string'?v:null}
+  function node(n){
+    if(n.nodeType===3){
+      const p=n.parentElement;if(!p||DOM_SKIP.has(p.tagName)||p.closest('[data-no-i18n]'))return
+      const t=domNorm(n.nodeValue);if(!t)return
+      const v=tr(t);if(v){n.nodeValue=n.nodeValue.replace(t,()=>v);stats.hit++}else stats.miss++
+    }else if(n.nodeType===1&&!DOM_SKIP.has(n.tagName)&&!n.closest('[data-no-i18n]')){
+      for(const a of DOM_ATTRS){const v=n.getAttribute(a);if(v){const t=tr(v);if(t)n.setAttribute(a,t)}}
+      for(const c of n.childNodes)node(c)
+    }
+  }
+  return {node,stats,tr}
+}
+export async function startDomTranslation(lang,root=document.body,fetcher=fetch){
+  if(lang==='hu'||globalThis.location?.protocol==='file:')return null
+  let dict={};try{const r=await fetcher(`./content/i18n/${lang}/ui.json`);if(r.ok)dict=await r.json()}catch{}
+  if(!Object.keys(dict).length)return null
+  const T=makeTranslator(dict);let busy=false
+  const run=()=>{busy=true;T.node(root);const t=T.tr(document.title);if(t)document.title=t;busy=false}
+  run()
+  new MutationObserver(ms=>{if(busy)return;busy=true;for(const m of ms){if(m.type==='characterData')T.node(m.target);else for(const n of m.addedNodes)T.node(n)};busy=false}).observe(root,{childList:true,subtree:true,characterData:true})
+  return T
+}
