@@ -44,7 +44,7 @@ Ha a pontszámod magas, az nem jelenti, hogy abba kell hagynod a segítést. A c
 
 ## Honnan alakulhat ki {d}
 
-Hogy nálad mi vezetett ide, azt ez a kérdőív nem fedi fel. Az alábbi lehetséges utak keveredhetnek, de egyikről sem lehet biztosan állítani, hogy rád igaz.
+Az önfeláldozás gyökerét a kérdőív nem mutatja meg. A következő utak közül több is összeadódhat, és egyikről sem tudható biztosan, hogy a te életedben ez történt.
 
 [modell] Az elmélet szerint a séma gyakran olyan családban erősödhet, ahol egy szülő vagy családtag beteg, gyenge, depressziós, függő vagy boldogtalan volt, és a gyerek korán gondoskodni kezdett róla. Ezt szokás szerepcserének vagy parentifikációnak nevezni: a gyerek felnőttként viselkedik, és megtanulja, hogy a saját igénye teher. Más útvonalon a „jó gyerek” szerepe segített: az volt a megbecsült, aki nem okozott gondot és mindig segített. Egy harmadik lehetőség a kultúra vagy a vallás: ahol az önfeláldozás erény, és a saját szükséglet hangoztatása önzés.
 
@@ -206,7 +206,7 @@ Amikor elkezded képviselni a saját igényeidet, a környezet reakciója eltér
 
 ## Esetek
 
-Mária, Bálint és Ágnes kitalált szereplők, valódi személyre nem utalnak. Elképzelhető alakulásokat mutatnak, a tiéd más is lehet.
+Mária, Bálint és Ágnes kitalált alakok; egyik sem létező személy. Lehetséges kimenetelek, a te utad eltérhet tőlük.
 
 ### Mária, 42 éves, ápolónő
 

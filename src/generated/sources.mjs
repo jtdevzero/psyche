@@ -467,5 +467,77 @@ export const sources8={
   "Empirikus vizsgálat (4 tanulmány)",
   "9686454",
   1998
+ ],
+ "feist1998": [
+  "Feist és mtsai · A meta-analysis of personality in scientific and artistic creativity",
+  "Metaanalízis",
+  "15647135",
+  1998
+ ],
+ "roberts2006": [
+  "Roberts és mtsai · Patterns of mean-level change in personality traits across the life course: a meta-analysis of longitudinal studies",
+  "Metaanalízis",
+  "16435954",
+  2006
+ ],
+ "roberts2017": [
+  "Roberts és mtsai · A systematic review of personality trait change through intervention",
+  "Metaanalízis",
+  "28054797",
+  2017
+ ],
+ "vukasovic2015": [
+  "Vukasović és mtsai · Heritability of personality: A meta-analysis of behavior genetic studies",
+  "Metaanalízis",
+  "25961374",
+  2015
+ ],
+ "kotov2010": [
+  "Kotov és mtsai · Linking \"big\" personality traits to anxiety, depressive, and substance use disorders: a meta-analysis",
+  "Metaanalízis",
+  "20804236",
+  2010
+ ],
+ "bogg2004": [
+  "Bogg és mtsai · Conscientiousness and health-related behaviors: a meta-analysis of the leading behavioral contributors to mortality",
+  "Metaanalízis",
+  "15535742",
+  2004
+ ],
+ "poropat2009": [
+  "Poropat és mtsai · A meta-analysis of the five-factor model of personality and academic performance",
+  "Metaanalízis",
+  "19254083",
+  2009
+ ],
+ "anglim2020": [
+  "Anglim és mtsai · Predicting psychological and subjective well-being from personality: A meta-analysis",
+  "Metaanalízis",
+  "31944795",
+  2020
+ ],
+ "thielmann2020": [
+  "Thielmann és mtsai · Personality and prosocial behavior: A theoretical framework and meta-analysis",
+  "Metaanalízis",
+  "31841013",
+  2020
+ ],
+ "lahey2009": [
+  "Lahey és mtsai · Public health significance of neuroticism",
+  "Áttekintés",
+  "19449983",
+  2009
+ ],
+ "jeronimus2016": [
+  "Jeronimus és mtsai · Neuroticism's prospective association with mental disorders halves after adjustment for baseline symptoms and psychiatric history, but the adjusted association hardly decays with time: a meta-analysis on 59 longitudinal/prospective studies with 443 313 participants",
+  "Metaanalízis",
+  "27523506",
+  2016
+ ],
+ "rosenek2026": [
+  "Rosenek és mtsai · The relationship between childhood trauma and adult neuroticism: A systematic review and meta-analysis",
+  "Szisztematikus áttekintés és metaanalízis",
+  "41558150",
+  2026
  ]
 }
