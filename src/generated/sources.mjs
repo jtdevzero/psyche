@@ -1487,5 +1487,521 @@ export const sources8={
   "Keresztmetszeti vizsgálat (241 idős felnőtt)",
   "32969298",
   2021
+ ],
+ "smith2008": [
+  "Smith és mtsai · The brief resilience scale: assessing the ability to bounce back",
+  "Mérőeszköz-vizsgálat (4 minta)",
+  "18696313",
+  2008
+ ],
+ "chmitorz2018": [
+  "Chmitorz és mtsai · Population-based validation of a German version of the Brief Resilience Scale",
+  "Mérőeszköz-vizsgálat (2 népességi minta)",
+  "29438435",
+  2018
+ ],
+ "kunzler2018": [
+  "Kunzler és mtsai · Construct Validity and Population-Based Norms of the German Brief Resilience Scale (BRS)",
+  "Mérőeszköz-vizsgálat (1128 fő)",
+  "32671321",
+  2018
+ ],
+ "broll2024": [
+  "Broll és mtsai · Psychometric properties of the German version of the brief resilience scale in persons with mental disorders",
+  "Mérőeszköz-vizsgálat (5986 fő)",
+  "39334126",
+  2024
+ ],
+ "bonanno2004": [
+  "Bonanno · Loss, trauma, and human resilience: have we underestimated the human capacity to thrive after extremely aversive events?",
+  "Elméleti áttekintés",
+  "14736317",
+  2004
+ ],
+ "aburn2016": [
+  "Aburn és mtsai · What is resilience? An Integrative Review of the empirical literature",
+  "Integratív áttekintés (100 cikk)",
+  "26748456",
+  2016
+ ],
+ "amstadter2014": [
+  "Amstadter és mtsai · Psychiatric resilience: longitudinal twin study",
+  "Ikervizsgálat (7500 felnőtt iker)",
+  "24723629",
+  2014
+ ],
+ "ang2022": [
+  "Ang és mtsai · Digital training for building resilience: Systematic review, meta-analysis, and meta-regression",
+  "Szisztematikus áttekintés és metaanalízis (22 RCT)",
+  "35460533",
+  2022
+ ],
+ "czekierda2017": [
+  "Czekierda és mtsai · Meaning in life and physical health: systematic review and meta-analysis",
+  "Szisztematikus áttekintés és metaanalízis (66 vizsgálat)",
+  "28488471",
+  2017
+ ],
+ "heintzelman2014": [
+  "Heintzelman és King · Life is pretty meaningful",
+  "Elméleti és empirikus áttekintés",
+  "24490907",
+  2014
+ ],
+ "winger2016": [
+  "Winger és mtsai · Relations of meaning in life and sense of coherence to distress in cancer patients: a meta-analysis",
+  "Metaanalízis (62 közlemény)",
+  "25787699",
+  2016
+ ],
+ "boreham2023": [
+  "Boreham és Schutte · The relationship between purpose in life and depression and anxiety: A meta-analysis",
+  "Metaanalízis (99 minta)",
+  "37572371",
+  2023
+ ],
+ "park2010": [
+  "Park · Making sense of the meaning literature: an integrative review of meaning making and its effects on adjustment to stressful life events",
+  "Elméleti áttekintés",
+  "20192563",
+  2010
+ ],
+ "naghiyaee2020": [
+  "Naghiyaee és mtsai · The Psychometric Properties of the Meaning in Life Questionnaire (MLQ) in Patients with Life-Threatening Illnesses",
+  "Mérőeszköz-vizsgálat (301 beteg)",
+  "32963500",
+  2020
+ ],
+ "lijb2019": [
+  "Li és mtsai · Meaning in life, self-control and psychological distress among adolescents: A cross-national study",
+  "Keresztmetszeti vizsgálat (549 serdülő)",
+  "30580135",
+  2019
+ ],
+ "negrusubtirica2016": [
+  "Negru-Subtirica és mtsai · The meaningful identity: A longitudinal look at the interplay between identity and meaning in life in adolescence",
+  "Követéses vizsgálat (1062 serdülő)",
+  "27598255",
+  2016
+ ],
+ "qiu2022": [
+  "Qiu és mtsai · The influence of meaning in life on children and adolescents' problematic smartphone use: A three-wave multiple mediation model",
+  "Követéses vizsgálat (478 gyermek)",
+  "34920329",
+  2022
+ ],
+ "killingsworth2010": [
+  "Killingsworth és Gilbert · A wandering mind is an unhappy mind",
+  "Tapasztalatmintavételes vizsgálat",
+  "21071660",
+  2010
+ ],
+ "grossman2011": [
+  "Grossman · Defining mindfulness by how poorly I think I pay attention during everyday awareness and other intractable problems for psychology's (re)invention of mindfulness: comment on Brown et al. (2011)",
+  "Módszertani vita (kommentár)",
+  "22122674",
+  2011
+ ],
+ "mrazek2013": [
+  "Mrazek és mtsai · Mindfulness training improves working memory capacity and GRE performance while reducing mind wandering",
+  "Randomizált kísérleti vizsgálat",
+  "23538911",
+  2013
+ ],
+ "taleb2024": [
+  "Taleb és mtsai · Translation and validation of the Arabic version of Mindful Attention Awareness Scale (MAAS) among the Lebanese population",
+  "Mérőeszköz-vizsgálat (arab változat, 483 fő)",
+  "39661627",
+  2024
+ ],
+ "duckworth2007": [
+  "Duckworth és mtsai · Grit: perseverance and passion for long-term goals",
+  "Empirikus vizsgálat (6 minta)",
+  "17547490",
+  2007
+ ],
+ "duckworth2009": [
+  "Duckworth és Quinn · Development and validation of the short grit scale (grit-s)",
+  "Mérőeszköz-vizsgálat",
+  "19205937",
+  2009
+ ],
+ "crede2017": [
+  "Credé és mtsai · Much ado about grit: A meta-analytic synthesis of the grit literature",
+  "Metaanalízis (88 minta)",
+  "27845531",
+  2017
+ ],
+ "jachimowicz2018": [
+  "Jachimowicz és mtsai · Why grit requires perseverance and passion to positively predict performance",
+  "Metaanalízis és két empirikus vizsgálat",
+  "30224491",
+  2018
+ ],
+ "rimfeld2016": [
+  "Rimfeld és mtsai · True grit and genetics: Predicting academic achievement from personality",
+  "Ikervizsgálat (4642 fő)",
+  "26867111",
+  2016
+ ],
+ "zhong2018": [
+  "Zhong és mtsai · Assessing construct validity of the Grit-S in Chinese employees",
+  "Mérőeszköz-vizsgálat (2363 fő)",
+  "30576360",
+  2018
+ ],
+ "borritz2006": [
+  "Borritz és mtsai · Burnout among employees in human service work: design and baseline findings of the PUMA study",
+  "Követéses vizsgálat alapfelmérése (2391 fő)",
+  "16449044",
+  2006
+ ],
+ "montgomery2021": [
+  "Montgomery és mtsai · Psychometric properties of Copenhagen Burnout Inventory among nurses",
+  "Mérőeszköz-vizsgálat (928 ápoló)",
+  "33598963",
+  2021
+ ],
+ "li2024": [
+  "Li és mtsai · Agreement between the Maslach Burnout Inventory and the Copenhagen Burnout Inventory among emergency physicians and trainees",
+  "Keresztmetszeti vizsgálat (147 fő)",
+  "39082466",
+  2024
+ ],
+ "maslach2001": [
+  "Maslach és mtsai · Job burnout",
+  "Áttekintő tanulmány",
+  "11148311",
+  2001
+ ],
+ "maslach2016": [
+  "Maslach és Leiter · Understanding the burnout experience: recent research and its implications for psychiatry",
+  "Áttekintő tanulmány",
+  "27265691",
+  2016
+ ],
+ "salvagioni2017": [
+  "Salvagioni és mtsai · Physical, psychological and occupational consequences of job burnout: A systematic review of prospective studies",
+  "Szisztematikus áttekintés",
+  "28977041",
+  2017
+ ],
+ "koutsimani2019": [
+  "Koutsimani és mtsai · The Relationship Between Burnout, Depression, and Anxiety: A Systematic Review and Meta-Analysis",
+  "Szisztematikus áttekintés és metaanalízis",
+  "30918490",
+  2019
+ ],
+ "bianchi2015": [
+  "Bianchi és mtsai · Burnout-depression overlap: a review",
+  "Szisztematikus áttekintés",
+  "25638755",
+  2015
+ ],
+ "demerouti2001": [
+  "Demerouti és mtsai · The job demands-resources model of burnout",
+  "Empirikus vizsgálat (374 fő)",
+  "11419809",
+  2001
+ ],
+ "cohen1983": [
+  "Cohen és mtsai · A global measure of perceived stress",
+  "Mérőeszköz-fejlesztés (eredeti PSS-közlemény)",
+  "6668417",
+  1983
+ ],
+ "yilmazkogar2024": [
+  "Koğar és Koğar · A systematic review and meta-analytic confirmatory factor analysis of the perceived stress scale (PSS-10 and PSS-14)",
+  "Szisztematikus áttekintés és meta-analitikus faktorelemzés (57 vizsgálat)",
+  "37341705",
+  2024
+ ],
+ "schneider2020": [
+  "Schneider és mtsai · Measuring stress in clinical and nonclinical subjects using a German adaptation of the Perceived Stress Scale",
+  "Mérőeszköz-vizsgálat (1248 egészséges és 575 járóbeteg)",
+  "32550857",
+  2020
+ ],
+ "bastianon2020": [
+  "Bastianon és mtsai · Perceived Stress Scale (PSS-10) psychometric properties in migrants and native Germans",
+  "Mérőeszköz-vizsgálat (reprezentatív minta, N = 2527)",
+  "32917170",
+  2020
+ ],
+ "lee2012": [
+  "Lee · Review of the psychometric evidence of the perceived stress scale",
+  "Szisztematikus áttekintés (19 közlemény)",
+  "25031113",
+  2012
+ ],
+ "milo2025": [
+  "Milo és mtsai · A Systematic Review of the Non-English Versions of the Perceived Stress Scale (PSS)-10 Psychometric Analysis",
+  "Szisztematikus áttekintés (20 közlemény)",
+  "40978212",
+  2025
+ ],
+ "hamvai2021": [
+  "Hamvai és mtsai · Validation of pandemic-specific version of the Perceived Stress Scale",
+  "Mérőeszköz-vizsgálat (magyar online minta, N = 1164)",
+  "34460433",
+  2021
+ ],
+ "korten2017": [
+  "Korten és mtsai · Perceived stress and cognitive function in older adults: which aspect of perceived stress is important?",
+  "Keresztmetszeti vizsgálat (1099 idősebb felnőtt)",
+  "27059116",
+  2017
+ ],
+ "schonfeld2019": [
+  "Schönfeld és mtsai · Self-Efficacy as a Mechanism Linking Daily Stress to Mental Health in Students: A Three-Wave Cross-Lagged Study",
+  "Követéses vizsgálat (2160 egyetemista, 3 hullám)",
+  "30235979",
+  2019
+ ],
+ "maier2016": [
+  "Maier és Seligman · Learned helplessness at fifty: Insights from neuroscience",
+  "Elméleti áttekintés (állatkísérletes idegtudomány)",
+  "27337390",
+  2016
+ ],
+ "abramson1978": [
+  "Abramson és mtsai · Learned helplessness in humans: critique and reformulation",
+  "Elméleti közlemény",
+  "649856",
+  1978
+ ],
+ "bandura1977": [
+  "Bandura · Self-efficacy: toward a unifying theory of behavioral change",
+  "Elméleti közlemény",
+  "847061",
+  1977
+ ],
+ "jamieson2012": [
+  "Jamieson és mtsai · Mind over matter: reappraising arousal improves cardiovascular and cognitive responses to stress",
+  "Laboratóriumi kísérlet",
+  "21942377",
+  2012
+ ],
+ "mazzetti2023": [
+  "Mazzetti és mtsai · Work Engagement: A meta-Analysis Using the Job Demands-Resources Model",
+  "Metaanalízis (113 független minta, n = 119 420)",
+  "34886729",
+  2023
+ ],
+ "kulikowski2017": [
+  "Kulikowski · Do we all agree on how to measure work engagement? Factorial validity of Utrecht Work Engagement Scale as a standard measurement tool - A literature review",
+  "Szakirodalmi áttekintés (21 vizsgálat)",
+  "28366949",
+  2017
+ ],
+ "knight2017": [
+  "Knight és mtsai · Building work engagement: A systematic review and meta-analysis investigating the effectiveness of work engagement interventions",
+  "Szisztematikus áttekintés és metaanalízis (20 vizsgálat)",
+  "28781428",
+  2017
+ ],
+ "sonnentag2003": [
+  "Sonnentag · Recovery, work engagement, and proactive behavior: a new look at the interface between nonwork and work",
+  "Naplóvizsgálat (147 munkavállaló, 5 munkanap)",
+  "12814299",
+  2003
+ ],
+ "sonnentag2012": [
+  "Sonnentag és mtsai · Reciprocal relations between recovery and work engagement: the moderating role of job stressors",
+  "Naplóvizsgálat (111 fő, 1 munkahét)",
+  "22545619",
+  2012
+ ],
+ "bakker2009": [
+  "Bakker és Xanthopoulou · The crossover of daily work engagement: test of an actor-partner interdependence model",
+  "Naplóvizsgálat (62 kollégapár)",
+  "19916663",
+  2009
+ ],
+ "shimazu2012": [
+  "Shimazu és mtsai · Do workaholism and work engagement predict employee well-being and performance in opposite directions?",
+  "Követéses vizsgálat (1967 fő, 7 hónap)",
+  "22673364",
+  2012
+ ],
+ "kessler2005": [
+  "Kessler és mtsai · The World Health Organization Adult ADHD Self-Report Scale (ASRS): a short screening scale for use in the general population",
+  "Mérőeszköz-vizsgálat (154 fő)",
+  "15841682",
+  2005
+ ],
+ "kessler2007": [
+  "Kessler és mtsai · Validity of the World Health Organization Adult ADHD Self-Report Scale (ASRS) Screener in a representative sample of health plan members",
+  "Mérőeszköz-vizsgálat (668 fő)",
+  "17623385",
+  2007
+ ],
+ "kooij2019": [
+  "Kooij és mtsai · Updated European Consensus Statement on diagnosis and treatment of adult ADHD",
+  "Konszenzusos áttekintés",
+  "30453134",
+  2019
+ ],
+ "faraone2021": [
+  "Faraone és mtsai · The World Federation of ADHD International Consensus Statement: 208 Evidence-based conclusions about the disorder",
+  "Konszenzusos áttekintés",
+  "33549739",
+  2021
+ ],
+ "lundin2019": [
+  "Lundin és mtsai · Testing the Discriminant and Convergent Validity of the World Health Organization Six-Item Adult ADHD Self-Report Scale Screener Using the Stockholm Public Health Cohort",
+  "Mérőeszköz-vizsgálat (lakossági minta)",
+  "29073818",
+  2019
+ ],
+ "beheshti2020": [
+  "Beheshti és mtsai · Emotion dysregulation in adults with attention deficit hyperactivity disorder: a meta-analysis",
+  "Metaanalízis (13 vizsgálat)",
+  "32164655",
+  2020
+ ],
+ "marx2021": [
+  "Marx és mtsai · ADHD and the Choice of Small Immediate Over Larger Delayed Rewards: A Comparative Meta-Analysis of Performance on Simple Choice-Delay and Temporal Discounting Paradigms",
+  "Metaanalízis (37 összehasonlítás)",
+  "29806533",
+  2021
+ ],
+ "tong2016": [
+  "Tong és mtsai · Mediating effect of anxiety and depression on the relationship between Attention-deficit/hyperactivity disorder symptoms and smoking/drinking",
+  "Keresztmetszeti vizsgálat (1870 egyetemista)",
+  "26923609",
+  2016
+ ],
+ "barkley1997": [
+  "Barkley · Behavioral inhibition, sustained attention, and executive functions: constructing a unifying theory of ADHD",
+  "Elméleti áttekintés",
+  "9000892",
+  1997
+ ],
+ "janssen2002a": [
+  "Janssen és mtsai · The Sexual Inhibition (SIS) and Sexual Excitation (SES) Scales: I. Measuring sexual inhibition and excitation proneness in men",
+  "Mérőeszköz-fejlesztés (408 férfi, két további minta: 459 és 313 fő)",
+  "12476243",
+  2002
+ ],
+ "janssen2002b": [
+  "Janssen és mtsai · The Sexual Inhibition (SIS) and Sexual Excitation (SES) Scales: II. Predicting psychophysiological response pattens",
+  "Laboratóriumi vizsgálat (40 férfi)",
+  "12476244",
+  2002
+ ],
+ "bancroft2000": [
+  "Bancroft és Janssen · The dual control model of male sexual response: a theoretical approach to centrally mediated erectile dysfunction",
+  "Elméleti modell",
+  "10880822",
+  2000
+ ],
+ "bancroft2009": [
+  "Bancroft és mtsai · The dual control model: current status and future directions",
+  "Elméleti áttekintés",
+  "19308839",
+  2009
+ ],
+ "janssen2023": [
+  "Janssen és Bancroft · The Dual Control Model of Sexual Response: A Scoping Review, 2009-2022",
+  "Feltáró áttekintés (152 közlemény)",
+  "37267113",
+  2023
+ ],
+ "carpenter2008": [
+  "Carpenter és mtsai · Women's scores on the sexual inhibition/sexual excitation scales (SIS/SES): gender similarities and differences",
+  "Mérőeszköz-vizsgálat (2045 egyetemista)",
+  "18321029",
+  2008
+ ],
+ "nowosielski2021": [
+  "Nowosielski és mtsai · Sexual Inhibition and Sexual Excitation Scales in Men: Psychometric Properties of a Polish Adaptation",
+  "Mérőeszköz-vizsgálat (lengyel változat, 498 férfi)",
+  "32964350",
+  2021
+ ],
+ "louizos2014": [
+  "Louizos és mtsai · Changes in sexual inhibition and excitation during PDE5I therapy",
+  "Követéses vizsgálat (PDE5-gátlóval kezelt férfiak)",
+  "24451167",
+  2014
+ ],
+ "barlow1986": [
+  "Barlow · Causes of sexual dysfunction: the role of anxiety and cognitive interference",
+  "Elméleti áttekintés",
+  "3700800",
+  1986
+ ],
+ "karlsson2000": [
+  "Karlsson és mtsai · Psychometric properties and factor structure of the Three-Factor Eating Questionnaire (TFEQ) in obese men and women. Results from the Swedish Obese Subjects (SOS) study",
+  "Mérőeszköz-vizsgálat (4377 fő)",
+  "11126230",
+  2000
+ ],
+ "delauzon2004": [
+  "de Lauzon és mtsai · The Three-Factor Eating Questionnaire-R18 is able to distinguish among different eating patterns in a general population",
+  "Keresztmetszeti vizsgálat (529 felnőtt, 358 fiatal)",
+  "15333731",
+  2004
+ ],
+ "malkkikeinanen2024": [
+  "Malkki-Keinänen és mtsai · Psychometric evaluation of three-factor eating questionnaire -R18 in aging Finnish men with increased risk for type 2 diabetes",
+  "Mérőeszköz-vizsgálat (420 férfi)",
+  "35816365",
+  2024
+ ],
+ "evers2018": [
+  "Evers és mtsai · Feeling bad or feeling good, does emotion affect your consumption of food? A meta-analysis of the experimental evidence",
+  "Metaanalízis (56 kísérlet)",
+  "29860103",
+  2018
+ ],
+ "sze2025": [
+  "Sze és mtsai · Prevalence of negative emotional eating in middle-aged adults: a systematic review and meta-analysis",
+  "Szisztematikus áttekintés és metaanalízis (38 vizsgálat)",
+  "41351136",
+  2025
+ ],
+ "giddens2023": [
+  "Giddens és mtsai · The influence of stress on the neural underpinnings of disinhibited eating: a systematic review and future directions for research",
+  "Szisztematikus áttekintés (7 képalkotó vizsgálat)",
+  "37310550",
+  2023
+ ],
+ "timko2006": [
+  "Timko és Perone · Rigid and flexible control of eating behavior and their relationship to dieting status",
+  "Keresztmetszeti vizsgálat (433 nő)",
+  "17075235",
+  2006
+ ],
+ "westenhoefer1994": [
+  "Westenhoefer és mtsai · Cognitive control of eating behaviour and the disinhibition effect",
+  "Laboratóriumi vizsgálat (133 nő)",
+  "7826055",
+  1994
+ ],
+ "arnow1995": [
+  "Arnow és mtsai · The Emotional Eating Scale: the development of a measure to assess coping with negative affect by eating",
+  "Mérőeszköz-fejlesztés",
+  "7670446",
+  1995
+ ],
+ "stewart2022": [
+  "Stewart és mtsai · The Complicated Relationship between Dieting, Dietary Restraint, Caloric Restriction, and Eating Disorders: Is a Shift in Public Health Messaging Warranted?",
+  "Elméleti áttekintés",
+  "35010751",
+  2022
+ ],
+ "jansen2025": [
+  "Jansen · Dietary Restraint Fallacy",
+  "Kommentár",
+  "39670685",
+  2025
+ ],
+ "chang2026": [
+  "Chang és mtsai · Help-seeking and accessing treatment for eating disorders: a systematic review of qualitative studies with a focus on ethnic differences",
+  "Szisztematikus áttekintés (14 kvalitatív vizsgálat)",
+  "43053096",
+  2026
  ]
 }

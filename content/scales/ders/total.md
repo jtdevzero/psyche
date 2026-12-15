@@ -22,7 +22,7 @@ Az eredmény nem diagnózis és nem a „jó” vagy „rossz” érzelmek mérc
 
 ## Mit mér a skála, és mit nem {d}
 
-Tizennyolc állítás szerepel benne, hat területen három-három. Az egyik terület a figyelmet és az érzések megértését érinti („Odafigyelek arra, hogyan érzem magam”, „Fogalmam sincs, hogyan érzem magam”), egy másik az elakadást a feldúltság idején. Öt fokon válaszolsz: az 1 a „szinte soha”, az 5 a „szinte mindig”. Az érzések észrevételét firtató három tétel értéke megfordul, hogy minden terület ugyanazt az irányt mutassa. Egy terület 3–15, az összeg 18–90 között alakul.
+A kérdőív tizennyolc állításból áll, és hat, egyenként háromtételes részre bomlik. Az egyik rész a figyelmet és az érzések megértését érinti („Odafigyelek arra, hogyan érzem magam”, „Fogalmam sincs, hogyan érzem magam”), egy másik az elakadást a feldúltság idején. Öt fokon válaszolsz: az 1 a „szinte soha”, az 5 a „szinte mindig”. Az érzések észrevételét firtató három tétel értéke megfordul, hogy minden terület ugyanazt az irányt mutassa. Egy terület 3–15, az összeg 18–90 között alakul.
 
 A rövid forma Kaufman és munkatársai 2016-os közleményéből származik: az eredeti, harminchat tételes DERS felét tartalmazza, és a hat alskálát is megtartja. A szerzők három serdülő- (257 fő) és két felnőtt mintán (797 fő) építették, a rövid és a hosszú változat pontszáma 0,90 és 0,98 között korrelált. A portugál változatot Gouveia és munkatársai 646 fős mintán vizsgálták, és elfogadható illeszkedést, jó megbízhatóságot találtak, a nemek között is.
 
@@ -46,7 +46,7 @@ A DERS-nek nincs „jó” egyetlen stratégiája. Egy hozzáértő szabályozó
 
 ## Honnan alakulhat ki {d}
 
-Hogy nálad mi áll a háttérben, azt tizennyolc állításból nem lehet kiolvasni. Többféle magyarázat is szóba jöhet, és akár egyszerre.
+A te hátterednek az okát ennyi tételből nem lehet megtudni. Többféle magyarázat is szóba jöhet, és akár egyszerre.
 
 [modell] Az egyik útvonal a temperamentum: aki érzékenyebben és gyorsabban reagál, ugyanabban a helyzetben nagyobb hullámot él át, és több szabályozási munkára van szüksége. A másik útvonal a tanulás: gyerekként azt is megtanulhatod, hogy az érzések megnevezhetők, elviselhetők, és hogy valaki segít velük. Ha ez hiányzott, vagy az érzésekre büntetés, gúny vagy kitérés jött, a készség lassabban fejlődhet. A harmadik út a későbbi terhelés: tartós stressz, betegség, kialvatlanság, veszteség, bármely nagy változás átmenetileg csökkenti a szabályozó kapacitást.
 
@@ -94,7 +94,7 @@ Oliva és munkatársai áttekintése (8 vizsgálat) szerint borderline személyi
 
 ## Életterületek
 
-**Párkapcsolat.** Itt a leggyakoribb a gyors, nagy érzelmi hullám, és az, hogy a másik a hangnemre reagál, nem arra, ami mögötte van. Aki nehezen nevezi meg, mit érez, gyakran vitatkozik valami másról, mint ami bántja.
+**Párkapcsolat.** A kapcsolatban gyorsan feltör az érzelmi hullám, a másik pedig könnyen a hangnemre válaszol, a mögötte lévő érzésre kevésbé. Aki nehezen nevezi meg, mit érez, gyakran vitatkozik valami másról, mint ami bántja.
 
 **Barátság.** A baráti kapcsolat kevésbé kötelező, ezért itt gyakrabban a visszahúzódás a jellemző: nem szólsz, ha rossz kedved van, és a barát nem tudja, mi van veled.
 
@@ -120,7 +120,7 @@ Oliva és munkatársai áttekintése (8 vizsgálat) szerint borderline személyi
 
 **Depresszió és szorongás.** A DERS-érték gyakran együtt emelkedik a lehangoltsággal vagy a szorongással (lásd Sloan és mtsai fent). A kérdőív azonban nem különíti el, hogy a nehézség oka vagy következménye-e. Ha hetek óta tartó lehangoltság, örömtelenség vagy szorongás áll mögötte, a kivizsgálás szakember dolga.
 
-**Szégyen.** Kim és munkatársai 108 vizsgálatot összegző metaanalízisében a szégyen szorosabban kapcsolódott a depressziós tünetekhez (r = 0,43), mint a bűntudat (r = 0,28). A DERS elfogadás-területe azt kérdezi, szégyelled-e vagy bűnösnek érzed-e magad az érzéseid miatt; ez szűkebb kérdés, mint a szégyen általában.
+**Szégyen.** Kim és munkatársai 108 vizsgálatot összegző metaanalízisében a szégyen szorosabban kapcsolódott a depressziós tünetekhez (r = 0,43), mint a bűntudat (r = 0,28). Az elfogadás-rész annyit kérdez, hogy bűnösnek vagy szégyenkezőnek érzed-e magad az érzéseid miatt; ez szűkebb, mint a szégyen egésze.
 
 **Személyiségvonás (neuroticizmus).** A Big Five érzelmi labilitás dimenziója hosszabb távú hajlamot ír le. A DERS inkább azt mutatja, hogyan kezeled, amit érzel.
 
@@ -222,10 +222,10 @@ Mi látszik ebből? Az orvos az alvásra és a tünetekre figyelt, és a gyászh
 
 Mondatpárok: elöl az, ami a nehézség hatására könnyen kicsúszik, utána egy változat, amelyet érdemes kipróbálni. Átírhatod a saját hangodra.
 
-- Ehelyett: „Semmi baj, jól vagyok.” Próbáld így: „Most nem tudom pontosan, mi van velem, adj egy kis időt.”
+- Ehelyett: „Semmi baj, jól vagyok.” Mondhatod azt is: „Most még nem látom tisztán, mit érzek, adj egy kis időt.”
 - Ehelyett: (azonnali, éles válasz) Próbáld így: „Ezt most nem tudom jól megválaszolni, visszatérek rá egy óra múlva.”
 - Ehelyett: „Megint túlreagáltam, hülye vagyok.” Próbáld így: „Ez most erős volt. Értelmes, hogy érzek valamit, még ha nagyobbra sikerült is.”
-- Ehelyett: „Hagyjál, nincs mit mondani.” Próbáld így: „Rossz napom van, nem biztos, hogy tudom elmondani, de jó, hogy itt vagy.”
+- Ehelyett: „Hagyjál, nincs mit mondani.” Mondhatod azt is: „Nehéz napom volt, még nem megy a beszéd, de maradj mellettem.”
 - Párkapcsolatban: „Dühös vagyok, de nem rád. Szükségem lenne tíz percre, utána visszajövök.”
 
 ## Gyakorlatok
@@ -266,7 +266,7 @@ Ha erős késztetést érzel (éles üzenet, vásárlás, ivás, ajtócsapás), 
 
 ## Mikor érdemes segítséget kérni?
 
-Egy nehéz hét vagy vita nem tesz beteggé. Szakember akkor kell, ha a nehézség hetek óta tart és a munkád vagy a kapcsolataid látják kárát, ha az indulat vagy a menekülés (ivás, falás, önsértés) egyre gyakrabban kerekedik felül, vagy ha az alvásod és az étvágyad tartósan romlik. Ha az a gondolat jön, hogy nem akarsz élni vagy bántanád magad, még aznap szólj valakinek; hívhatod a 116-123-as Lelki Elsősegély számot is, közvetlen életveszélynél pedig a 112-t.
+Egy rossz hét vagy egy heves vita még nem jelent betegséget. Fordulj szakemberhez, ha a nehézség hetek óta fennáll és a munkád vagy a kapcsolataid sínylik meg, ha az indulat vagy a kitérés (ivás, falás, önsértés) egyre gyakrabban győz, vagy ha az alvásod és az étvágyad hosszan romlik. Ha az a gondolat jön, hogy nem akarsz élni vagy bántanád magad, még aznap szólj valakinek; hívhatod a 116-123-as Lelki Elsősegély számot is, közvetlen életveszélynél pedig a 112-t.
 
 ## Szakirodalom és korlátok {d}
 
@@ -274,4 +274,4 @@ Egy nehéz hét vagy vita nem tesz beteggé. Szakember akkor kell, ha a nehézs�
 
 A felsorolt munkák zöme egy időpontban mér összefüggést, sokat klinikai vagy különleges csoporton végeztek, így az okokat nálad nem tudják megmondani. A Hallion-féle minta terápiát kereső felnőttekből állt; az itt leírt apró gyakorlatok hatását nem igazolja.
 
-A felület rövid formája tizennyolc magyarított mondat, az angol eredetivel nem vetették össze, magyar összehasonlító adat nincs. A 45-ös és a 63-as határ házi megállapodás. Szakpszichológus nem nézte át, és az összpontszám sem ítélet, sem jóslat, sem magyarázat a múltadra. Ha az érzéseid kezelhetetlensége hetek óta húz le, vagy eszedbe jut, hogy kárt tegyél magadban, szólj háziorvosnak vagy pszichológusnak; a 116-123 (Lelki Elsősegély) bármikor hívható, életveszélyben a 112.
+Itt a skála tizennyolc tételes, magyarított rövid változata fut; az angol eredetihez nem mérték hozzá, és magyar összehasonlító adatot sem találtam. A 45-ös és a 63-as határ házi megállapodás. Szakpszichológus nem nézte át, és az összpontszám sem ítélet, sem jóslat, sem magyarázat a múltadra. Ha az érzéseid kezelhetetlensége hetek óta húz le, vagy eszedbe jut, hogy kárt tegyél magadban, szólj háziorvosnak vagy pszichológusnak; a 116-123 (Lelki Elsősegély) bármikor hívható, életveszélyben a 112.
