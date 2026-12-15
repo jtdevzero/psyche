@@ -26,8 +26,10 @@ const file={version:1,drafts:{ysq:draft},history,notes:[],goals:[],favorites:[],
 let browser
 try{
  browser=await chromium.launch({channel:'chrome'})
- for(const [width,scheme] of [[320,'dark'],[1280,'light']]){
-  const page=await (await browser.newContext({viewport:{width,height:800},colorScheme:scheme})).newPage()
+ for(const [width,scheme,theme] of [[320,'dark'],[1280,'light'],[390,'dark','aurora']]){
+  const ctx=await browser.newContext({viewport:{width,height:800},colorScheme:scheme})
+  if(theme)await ctx.addInitScript(t=>{try{localStorage.setItem('psyche-theme7',t)}catch{}},theme)
+  const page=await ctx.newPage()
   const errors=[];page.on('pageerror',e=>errors.push(String(e)))
   await page.goto(url+'#settings');await page.waitForSelector('#inspect')
   await page.setInputFiles('#backupFile',{name:'t.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(file))})
