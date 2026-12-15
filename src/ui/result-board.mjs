@@ -22,10 +22,10 @@ function rbRow(key,[label,v,min,max],prior,index){
 export function ysqBoard(r,old){
  const have=YSQ_DOMAINS.map(([k,name,keys])=>[k,name,keys.filter(x=>r.d[x])]).filter(x=>x[2].length)
  if(have.length<3)return ''
- const all=have.flatMap(x=>x[2]),top=[...all].sort((a,b)=>r.d[b][1]-r.d[a][1]).slice(0,3)
+ const all=have.flatMap(x=>x[2])
  const means=have.map(([k,name,keys])=>[k,name,keys.reduce((a,x)=>a+r.d[x][1],0)/keys.length])
  const overview=`<figure class="dom-overview10" aria-label="A tartományok skálaátlaga"><figcaption>Tartományok átlaga · egy pillantásra</figcaption>${means.map(([k,name,m])=>`<div class="dom-row10" data-dom="${k}"><span>${k}. ${rbEsc(name)}</span><b>${rbNum(m)}</b><span class="lolli10-rail" aria-hidden="true"><i style="width:${(rbShare(m,1,6)*100).toFixed(1)}%"></i></span></div>`).join('')}</figure>`
- return `<div class="board10 ysqboard10">${overview}<p class="lead10">A három legmagasabb átlagú skála: ${top.map(k=>`<b>${rbEsc(r.d[k][0])} · ${rbNum(r.d[k][1])}</b>`).join(', ')}. Ez az átlag sorrendje, nem diagnózis és nem biztos eredet.</p>
+ return `<div class="board10 ysqboard10">${overview}<p class="lead10">A YSQ-ban az átlag mellett az 5–6-os válaszok aránya is kiegészítő mutató; egyik sem határérték, és nem mutat biztos eredetet.</p>
  ${have.map(([k,name,keys])=>{
   const mean=keys.reduce((s,x)=>s+r.d[x][1],0)/keys.length
   return `<section class="domain10" data-dom="${k}"><h4><span>${k}. ${rbEsc(name)}</span><small>skálák átlaga ${rbNum(mean)}</small></h4><ul>${keys.map(x=>rbRow(x,r.d[x],old?.d[x],all.indexOf(x)+1)).join('')}</ul></section>`
@@ -66,9 +66,33 @@ export function attachmentBoard(r,old){
  <text x="270" y="440" text-anchor="middle" class="rl10">Elkerülés →</text><text transform="translate(20 220) rotate(-90)" text-anchor="middle" class="rl10">Szorongás →</text>
  ${old&&old.d.anx&&old.d.avo?pointFor(old,false,false):''}${pointFor(r,true,true)}</svg><p class="note10">Szorongás ${rbNum(a[1])} · elkerülés ${rbNum(v[1])}${old?.d.anx&&old?.d.avo?` · korábban ${rbNum(old.d.anx[1])} / ${rbNum(old.d.avo[1])} (üres kör)`:''}. A 40 pontos határ helyi megállapodás, nem klinikai érték.</p></div>`
 }
+// 1. Kiemelések: a skálán belüli helyzet szerinti legmagasabb és legalacsonyabb három skála (nem diagnózis, nem értékítélet).
+export function highlights(r){
+ const list=Object.entries(r.d).map(([k,[label,v,min,max]])=>({k,label,v,p:rbShare(v,min,max)})).sort((a,b)=>b.p-a.p||a.k.localeCompare(b.k))
+ if(list.length<4)return ''
+ const chip=(x,cls)=>`<button type="button" class="chip10 ${cls}" data-open6="${rbEsc(x.k)}">${rbEsc(x.label)} <b>${rbNum(x.v)}</b></button>`
+ return `<div class="hl10"><p><span>A saját skáláján belül a legmagasabb</span>${list.slice(0,3).map(x=>chip(x,'hi10')).join('')}</p><p><span>A legalacsonyabb</span>${list.slice(-3).reverse().map(x=>chip(x,'lo10')).join('')}</p><small>Ez a sorrend a skálán belüli helyet mutatja, nem diagnózis és nem értékítélet.</small></div>`
+}
+// 2. Idősor kis panelekben: csak azonos nevű, azonos tartományú és azonos pontozású (revision) mérések kerülnek egy panelre.
+export function trendPanels(rows,stamp=t=>new Date(t).toLocaleDateString('hu-HU')){
+ const sorted=[...rows].sort((a,b)=>a.time-b.time)
+ if(sorted.length<2)return ''
+ const last=sorted.at(-1)
+ const panels=Object.entries(last.d).map(([k,[label,,min,max]])=>{
+  const pts=sorted.filter(x=>x.d[k]&&x.d[k][0]===label&&x.d[k][2]===min&&x.d[k][3]===max&&(x.revision??1)===(last.revision??1)).map(x=>({t:x.time,v:x.d[k][1]}))
+  if(pts.length<2)return ''
+  const W=200,H=70,X=i=>10+i*(W-20)/(pts.length-1),Y=v=>H-10-rbShare(v,min,max)*(H-20)
+  const d=pts.map((p,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(p.v).toFixed(1)).join('')
+  const diff=pts.at(-1).v-pts[0].v
+  return `<figure class="tp10"><figcaption>${rbEsc(label)}</figcaption><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${rbEsc(label)}: ${pts.length} mérés, ${rbNum(pts[0].v)} → ${rbNum(pts.at(-1).v)}, a skála ${rbNum(min)}–${rbNum(max)}"><path d="M10 ${H-10}H${W-10}" stroke="currentColor" opacity=".25"/><path d="${d}" fill="none" class="tl10"/>${pts.map((p,i)=>`<circle cx="${X(i).toFixed(1)}" cy="${Y(p.v).toFixed(1)}" r="${i===pts.length-1?5:3.5}" class="${i===pts.length-1?'td10 now':'td10'}"><title>${rbEsc(stamp(p.t))} · ${rbNum(p.v)}</title></circle>`).join('')}</svg><small>${rbNum(pts[0].v)} → <b>${rbNum(pts.at(-1).v)}</b> · ${diff>0?'+':''}${rbNum(diff)} · ${pts.length} mérés</small></figure>`
+ }).filter(Boolean)
+ if(!panels.length)return ''
+ return `<section class="board10 trends10"><h3>Változás időben</h3><p>Azonos skálán és azonos pontozással mért értékek. Az eltérés mérési ingadozás is lehet, nem biztos változás.</p><div class="tpgrid10">${panels.join('')}</div></section>`
+}
 export function resultBoard(r,old){
- if(r.id==='ysq'){const b=ysqBoard(r,old);if(b)return b}
+ const hl=highlights(r)
+ if(r.id==='ysq'){const b=ysqBoard(r,old);if(b)return hl+b}
  if(r.id==='kotodes'){const b=attachmentBoard(r,old);if(b)return b+listBoard(r,old)}
- return radarBoard(r,old)+listBoard(r,old)
+ return hl+radarBoard(r,old)+listBoard(r,old)
 }
 

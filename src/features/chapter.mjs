@@ -28,9 +28,23 @@ export function renderSources(ch,labels={}){
  const items=ch.sources.filter(k=>sources8[k]).map(k=>{const [label,type,ref,year]=sources8[k];return '<li><a class="ref9" target="_blank" rel="noopener noreferrer" href="'+escMd(hrefMd(ref))+'">'+escMd(label)+(year?' ('+year+')':'')+' ↗</a><br><small>'+escMd(type)+'</small></li>'})
  return items.length?'<section class="md10 md10-src" data-level="d"><h2 tabindex="-1">Hivatkozott források</h2><ol>'+items.join('')+'</ol><p><small>A források automatikusan egyeztetett adatai (szerző, cím, év): audit/sources.json. A hivatkozás nem igazolja a helyi tesztváltozat validáltságát.</small></p></section>':''
 }
+// 3. Kapcsolati háló: a fejezet középen, a frontmatter `related` mezőjének fejezetei körülötte; minden csomópont link.
+const netLines=t=>{const out=[''];for(const w of String(t).split(/\s+/)){if((out.at(-1)+' '+w).trim().length>18&&out.at(-1))out.push(w);else out[out.length-1]=(out.at(-1)+' '+w).trim()}return out.slice(0,3).map(l=>l.length>22?l.slice(0,21)+'…':l)}
+export function relatedNet(ch,labelOf){
+ const list=ch.related.slice(0,8),n=list.length
+ if(n<2)return ''
+ const cx=300,cy=210,rx=215,ry=150
+ const node=(x,y,lines,href,cls)=>{const w=Math.max(...lines.map(l=>l.length))*9.4+26,h=lines.length*22+16
+  const body='<rect x="'+(x-w/2).toFixed(1)+'" y="'+(y-h/2).toFixed(1)+'" width="'+w.toFixed(1)+'" height="'+h+'" rx="14" class="'+cls+'"/>'+lines.map((l,i)=>'<text x="'+x.toFixed(1)+'" y="'+(y-h/2+24+i*22).toFixed(1)+'" text-anchor="middle">'+escMd(l)+'</text>').join('')
+  return href?'<a href="'+escMd(href)+'" class="nn10" aria-label="'+escMd(lines.join(' '))+'">'+body+'</a>':'<g class="nc10">'+body+'</g>'}
+ const pts=list.map((r,i)=>{const a=-Math.PI/2+i*2*Math.PI/n;return [r,cx+Math.cos(a)*rx,cy+Math.sin(a)*ry]})
+ const edges=pts.map(([,x,y])=>'<path d="M'+cx+' '+cy+'L'+x.toFixed(1)+' '+y.toFixed(1)+'" class="ne10"/>').join('')
+ const nodes=pts.map(([r,x,y])=>{const [a,b]=r.split('.');return node(x,y,netLines(labelOf(r)),'#chapter9/'+a+'/'+b,'nb10')}).join('')
+ return '<svg class="net10" viewBox="0 0 600 420" role="group" aria-label="Kapcsolati háló: a fejezet és '+n+' kapcsolódó fejezete; a lenti lista ugyanezeket tartalmazza">'+edges+nodes+node(cx,cy,netLines(ch.title),'','nc-box10')+'</svg>'
+}
 export function renderRelated(ch,labelOf){
  const items=ch.related.map(r=>{const [a,b]=r.split('.');return '<a class="pill9" href="#chapter9/'+escMd(a)+'/'+escMd(b)+'">'+escMd(labelOf(r))+' ↗</a>'}).join('')
- return items?'<section class="md10" data-level="x"><h2 tabindex="-1">Kapcsolódó fejezetek</h2><div class="rail9">'+items+'</div></section>':''
+ return items?'<section class="md10" data-level="x"><h2 tabindex="-1">Kapcsolódó fejezetek</h2>'+relatedNet(ch,labelOf)+'<div class="rail9">'+items+'</div></section>':''
 }
 export const chapterStatusNote=ch=>({
  'mintafejezet':'Mintafejezet: tartalmi áttekintés alatt. ',vázlat:'Vázlat. ',kész:''

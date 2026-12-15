@@ -640,3 +640,28 @@ body main button.lolli10:hover,body main button.lolli10:focus-visible{border-col
 @media(min-width:900px){.dom-row10{grid-template-columns:minmax(240px,1fr) 3fr auto;align-items:center}.dom-row10 .lolli10-rail{grid-column:auto;order:2}.dom-row10 b{order:3}}
 .board10 [data-dom] .lolli10 b,.board10 .dom-row10 b{color:color-mix(in srgb,var(--dom) 62%,#04141a)}
 body.dark .board10 [data-dom] .lolli10 b,body.dark .board10 .dom-row10 b,body[data-theme=obsidian] .board10 [data-dom] .lolli10 b,body[data-theme=obsidian] .board10 .dom-row10 b{color:color-mix(in srgb,var(--dom) 80%,#fff)}
+/* 10.16 · kiemelések és kis idősor-panelek */
+.hl10{margin:4px 0 18px}
+.hl10 p{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+.hl10 p>span{flex:0 0 100%;font-weight:700}
+.hl10 small{color:var(--muted)}
+button.chip10{min-height:44px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:inherit;font:inherit;display:inline-flex;gap:8px;align-items:center}
+button.chip10 b{font-variant-numeric:tabular-nums}
+button.chip10.hi10{border-color:#7e6fd6}button.chip10.lo10{border-color:#2f9fb4}
+.trends10{margin-block:22px}
+.tpgrid10{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr))}
+.tp10{margin:0;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+.tp10 figcaption{font-weight:600;margin-bottom:4px}
+.tp10 svg{width:100%;height:auto;display:block}
+.tp10 .tl10{stroke:var(--jade6,#38ae94);stroke-width:2.5;stroke-linejoin:round}
+.tp10 .td10{fill:var(--surface,#fff);stroke:var(--jade6,#38ae94);stroke-width:2.5}.tp10 .td10.now{fill:var(--jade6,#38ae94)}
+.tp10 small{color:var(--muted)}
+/* 10.16 · kapcsolati háló */
+.net10{display:block;width:100%;max-width:760px;height:auto;margin:10px auto 16px;font:600 15px var(--type,system-ui,sans-serif)}
+.net10 .ne10{stroke:currentColor;opacity:.3;stroke-width:1.5}
+.net10 .nb10{fill:var(--surface,#fff);stroke:var(--line,#999);stroke-width:1.5}
+.net10 .nc-box10{fill:#1d6a5b;stroke:none}
+.net10 .nc-box10~text,.net10 .nc10 text{fill:#fff}
+.net10 text{fill:currentColor}
+.net10 a.nn10:hover .nb10,.net10 a.nn10:focus-visible .nb10{stroke:var(--jade6,#38ae94);stroke-width:3}
+.net10 a.nn10{cursor:pointer;outline:none}

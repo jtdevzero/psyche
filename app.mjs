@@ -9,6 +9,7 @@ import {scenarioPrompt,scaleTerms,scoreFold,bookFold,readingHooks,readPage} from
 import {connectStore} from './storage.mjs'
 import {lifeViews,localDay,surveyRows} from './life.mjs'
 import {art,navIcon} from './visual.mjs'
+import {trendPanels} from './src/ui/result-board.mjs'
 import {seal,unpack,mergeProfile,migrate7} from './backup.mjs'
 import {crisisKinds,crisisKindsOfRow,crisisBlock} from './src/features/crisis.mjs'
 import {tests} from './engine.mjs'
@@ -486,7 +487,7 @@ function result(r){
  const num=n=>n.toLocaleString('hu-HU',{maximumFractionDigits:2})
  panel(`<a href="#history" class="tag">← Eredményeim</a><h2>${esc(m.title)}</h2><small>${stamp(r.time)}</small>
  ${old?`<a class="tag" href="#compare/${r.id}"> · Összehasonlítás →</a>`:''}${crisisBlock(crisisKindsOfRow(r))}<h3>${clean(r.h||'Skálaértékek')}</h3>
- ${scaleMap6(r,old)}${r.id==='ysq'?'<a class="readChip" href="#read/ysq/ed">A 19 séma kézikönyve →</a>':bookFold(r.id)}
+ ${scaleMap6(r,old)}${trendPanels(state.history.filter(x=>x.id===r.id&&x.time<=r.time),stamp)}${r.id==='ysq'?'<a class="readChip" href="#read/ysq/ed">A 19 séma kézikönyve →</a>':bookFold(r.id)}
  ${Object.keys(r.d).length?`<label class="tag">Méréstörténet <select id="metric">${Object.entries(r.d).map(([k,[name]])=>'<option value="'+esc(k)+'">'+clean(name)+'</option>').join('')}</select></label><label> Időszak <select id="windowDays"><option value="0">Összes mérés</option><option value="30">30 nap</option><option value="90">90 nap</option><option value="365">365 nap</option></select></label><div id="trend"></div>`:'<p>Ehhez a kitöltéshez nincs kiemelt skálaérték.</p>'}
  ${ysqHigh(r)}<h3>Mit jelentenek az eredményeid?</h3>
  ${Object.entries(r.d).map(([key,final])=>scoreFold(r.id,{key,name:final[0],value:final[1]},{final,old})).join('')}

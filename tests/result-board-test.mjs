@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict'
-import {YSQ_DOMAINS,ysqBoard,radarBoard,attachmentBoard,resultBoard} from '../src/ui/result-board.mjs'
+import {YSQ_DOMAINS,ysqBoard,radarBoard,attachmentBoard,resultBoard,highlights,trendPanels} from '../src/ui/result-board.mjs'
 // A tartománytérkép megegyezik a YSQ-fejezetek metaadatával.
 const src=(await import('node:fs/promises')).readFile
 const text=await src(new URL('../readings-ysq.mjs',import.meta.url),'utf8')
@@ -22,4 +22,13 @@ assert.ok(!radarBoard({id:'bf',d:five},other).includes('stroke-dasharray'),'elt�
 assert.ok(radarBoard({id:'bf',d:five},{d:five}).includes('stroke-dasharray'))
 assert.ok(attachmentBoard({id:'kotodes',d:{anx:['Szorongás',56,0,100],avo:['Elkerülés',24,0,100]}},null).includes('helyi megállapodás'))
 assert.equal(resultBoard({id:'x',d:{}},null),'')
+// Kiemelések: legalább négy skála kell, a sorrend a skálán belüli helyet követi, az escape érvényes.
+const hl=highlights({id:'bf',d:five});assert.ok(hl.includes('hi10')&&hl.includes('lo10')&&!hl.includes('<img'))
+assert.equal(highlights({id:'x',d:{a:['A',1,0,10],b:['B',2,0,10]}}),'')
+// Idősor: eltérő tartományú vagy pontozású mérés nem kerül ugyanarra a panelre.
+const row=(time,v,min=0,max=10,rev=1)=>({time,revision:rev,d:{a:['<b>A</b>',v,min,max]}})
+assert.equal(trendPanels([row(1,3)]),'')
+assert.ok(trendPanels([row(1,3),row(2,5)]).includes('&lt;b&gt;A'))
+assert.equal(trendPanels([row(1,3,0,10),row(2,5,0,100)]),'','eltérő tartomány')
+assert.equal(trendPanels([row(1,3,0,10,1),row(2,5,0,10,2)]),'','eltérő pontozási verzió')
 console.log('OK: eredménytábla')
