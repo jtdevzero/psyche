@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] Szombat reggel két terved van: a megszokott kávézó vagy egy ismeretlen városrész, ahol még sosem jártál. Ha az utóbbi vonz, és a bizonytalanság inkább élénkít, mint feszít, a stimuláció érték valószínűleg hangsúlyos nálad.
 
-[modell] Schwartz elméletében a stimuláció az izgalom, az újdonság és a kihívás iránti motiváció. A PVQ-21-ben két portré tartozik hozzá: az egyik a meglepetéseket és a sokféle kipróbált dolgot dicséri, a másik a kalandot és a kockázatvállalást. A felület a válaszaidból kivonja a saját 21 tételes átlagodat, így az eredmény azt mutatja, hol áll az izgalomkeresés a többi érték között. Pozitív szám: fontosabb az átlagnál, negatív: kevésbé.
+[modell] Az izgalom, az újdonság és a kihívás vonzása Schwartz értékrendszerében a stimuláció. Két portré méri: az egyik a meglepetések és a sokféle próba híve, a másik a kalandot és a kockázatot keresi. Az eredmény egy különbség: a két tétel átlaga mínusz a saját 21 tételes átlagod. Ha pozitív, az új és az izgalmas az átlagosnál előrébb áll nálad, ha negatív, hátrébb.
 
 [magyarázat] A kérdőív szándékot mér, nem merészséget. Aki a kalandról álmodik, de keveset kockáztat, ugyanúgy magas számot kaphat.
 
@@ -24,7 +24,7 @@ updated: 2026-12-15
 
 Az érték két állítással szerepel. Az egyik olyan embert mutat be, aki szereti a meglepetéseket, és mindig új tennivalót keres, mert fontosnak tartja, hogy sokfélét kipróbáljon. A másik kalandot és kockázatot keres, izgalmas életet szeretne. Mindkettőt hatfokú skálán értékeled aszerint, mennyire hasonlít rád a leírt ember. Fordított tétel nincs.
 
-A pontozás: a felület kiszámolja mind a 21 válaszod átlagát, ebből levonja a két stimulációs tétel átlagát, és az eredményt −3 és +3 között mutatja; a nyers átlag is megmarad. A centrálásra azért van szükség, mert a válaszstílus (mindenre igen, mindenre kevésbé) különben elmosná a sorrendet. Parks-Leduc és mtsai (2015) metaanalízise szerint is érdemes a személyes skálahasználatot kezelni.
+A számolás menete: előbb a teljes átlag, utána a stimulációs páré, végül a különbségük, amely −3 és +3 közé esik; a nyers érték külön is elérhető. Aki mindenre bátran felel magasat, annak a nyers szám felfelé csúszna; a különbség ezt kiszűri.
 
 Mit nem mutat: a tényleges kockázatvállalásodat, az érzékenységedet az ingerekre, vagy azt, hogy érdemes-e kockáztatni. Két tételből nem rajzolódik ki, hogy kalandra, újításra vagy társas izgalomra gondolsz. A magyar változat validációját nem találtam, és a felületen nincs népességi norma.
 
@@ -40,9 +40,9 @@ Mit nem mutat: a tényleges kockázatvállalásodat, az érzékenységedet az in
 
 ## Honnan alakulhat ki {d}
 
-A kérdőív nem képes az eredetet megmutatni, és sok tényező együttműködhet.
+Az eredetről a kérdőív nem árul el semmit, és több tényező is közrejátszhat.
 
-[kutatás] Sagiv és Schwartz (2022) áttekintése szerint az értékpreferenciákat a kultúra, az életkörülmények és a személyiség egyaránt formálják, és felnőttkorban viszonylag állandók. Parks-Leduc és mtsai (2015) szerint az értékek és az öt faktor közötti kapcsolat érezhető, de nem nagy.
+[kutatás] Az értékek forrásairól szóló áttekintés (Sagiv és Schwartz, 2022) kultúrát, életviszonyokat és személyiséget említ, felnőttkorra pedig viszonylagos állandóságot. A metaanalízis (Parks-Leduc és mtsai, 2015; 60 vizsgálat) az értékek és az öt vonás között nem nagy összefüggést talált.
 
 [kutatás] Bardi és mtsai (2014) három követéses vizsgálatban azt látták, hogy az emberek értékei már az életszakasz-váltás elején illeszkednek az új közeghez, és a változásra csak nagy átalakulásnál mutatkozik erősebb hatás.
 
@@ -99,17 +99,17 @@ Fenntartó kör: az unalom nyugtalanságot kelt, az új dolog feloldja, a megszo
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A három tartomány házi beosztás, publikált határ nem áll mögötte; az érték a saját átlagodhoz viszonyít.
+A határokat magunk húztuk meg ehhez a felülethez, kutatási alapjuk nincs.
 
-**Alacsony (−0,5 alatt).** Az izgalom kevésbé fontos számodra, mint más értékek; valószínűleg a stabilitás vagy a közösség előrébb áll.
+**Alacsony (−0,5 alatt).** Más értékeid, például a stabilitás vagy a közösség, nálad előrébb sorakoznak.
 
-**Közepes (−0,5 és +0,5 között).** Az újdonság átlagos súllyal bír: élvezed, de nem keresed szüntelenül.
+**Közepes (−0,5 és +0,5 között).** Szereted az újat, de nem hajszolod; a kiszámíthatóság is elfér mellette.
 
-**Magas (+0,5 fölött).** Az izgalom és a kihívás előkelő helyen van. Figyelj arra, hogy a kapcsolataid és a tartós célok ne szenvedjenek.
+**Magas (+0,5 fölött).** Az izgalom az egyik vezérlőelved. Érdemes őrizni, hogy mellette a tartós célok és kapcsolatok is kapjanak helyet.
 
 ## Esetek
 
-Dóra, Bence és Jolán kitalált szereplők; a helyzetük puszta példa, a tiéd más lehet.
+Dóra, Bence és Jolán nem valós emberek, sorsuk csak szemléltetés.
 
 ### Dóra, 22 éves, egyetemista
 
@@ -145,7 +145,7 @@ Bence heti egy közös, váratlan programot vállal a párjával, cserébe a ren
 
 Jolán életében kevés változás volt, de a kérdőívben a stimuláció magas. Nyugdíj előtt hirtelen szeretne kimozdulni.
 
-[példa] Az érték régóta jelen lehet, csak a körülmények nem engedték megélni.
+[példa] Jolánnál az újdonságvágy évtizedekig rejtve maradhatott.
 
 > „Mi lenne az első dolog, amit kipróbálnál?”
 > „Egyedül elutaznék valahová.”
@@ -165,7 +165,7 @@ Jolán egy rövid, közeli utat tervez, és megosztja a lányával.
 
 ## Gyakorlatok
 
-Ezek próbák, semmi sem kötelező. Ha nyugtalanságot, kényszert vagy önsértő gondolatot keltenek, állj le, és szólj valakinek, akiben megbízol.
+Válogass kedved szerint. Ha valamitől feszültebb leszel, vagy rossz gondolatok jönnek, hagyd ott, és keress meg egy hozzád közel álló embert.
 
 ### 1. Kis újdonság
 
@@ -201,8 +201,8 @@ Hívj meg valakit egy számodra új tevékenységre.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet Schwartz és mtsai (2012) finomított értékelméletére, Bardi és Schwartz (2003) érték–viselkedés vizsgálatára, Sagiv és Schwartz (2022) áttekintésére, Parks-Leduc és mtsai (2015) metaanalízisére és Bardi és mtsai két követéses vizsgálatára (2009, 2014) támaszkodik. Vecchione és Schwartz (2022) olasz középiskolásoknál a stimulációt az osztályzatokkal negatív kapcsolatban találta.
+[kutatás] Az elméleti keretet Schwartz és mtsai (2012) adják, a viselkedéssel való kapcsolatot Bardi és Schwartz (2003) írták le. Bardi és mtsai 2009-es követéses vizsgálata szerint az értékváltozás nem összevissza, hanem a kör szerkezetét követi. Olasz diákoknál Vecchione és Schwartz (2022) a stimuláció és az osztályzatok közt negatív összefüggést mért.
 
 [magyarázat] Ez átlagos, csoportszintű összefüggés, az egyes emberről nem mond semmit.
 
-Két tétel durva képet ad, a magyar változat validációját nem találtam, a sávokat belső megállapodás adja, a szöveget szakember nem nézte át. Értékítéletet nem fogalmaz meg: sem a kockázatkeresés, sem a biztonságkeresés nem jobb. Ha az ingerkeresés már veszélyes helyzetekbe visz, vagy nem tudsz tőle megállni, szakember segíthet. Nehéz pillanatban a 116-123-as lelki elsősegély-vonal hívható; azonnali veszélynél 112.
+Kétféle bizonytalanság marad: a mérés (két tétel) és az átvétel (a magyar változat hitelesítését nem találtam). Szakember sem olvasta át a szöveget. Nem állítja, hogy a bátorság vagy az óvatosság volna a jobb. Ha az izgalomhajszolás veszélybe sodor, és nem tudod abbahagyni, szakemberrel érdemes beszélni. A 116-123-as segélyvonalon bármikor kapsz támogatást; ha a testi biztonságod forog kockán, hívd a 112-t.

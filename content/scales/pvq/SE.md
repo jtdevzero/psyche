@@ -16,7 +16,9 @@ updated: 2026-12-15
 
 [modell] Schwartz elmélete a biztonságot a stabilitás, a harmónia és a védettség iránti motivációként írja le, az egyén, a közvetlen környezet és a tágabb közösség szintjén. A tíz érték közül a megőrzés csoportjába tartozik, szemben a változás és a kockázat felé húzó értékekkel. Nem félelmet mér, hanem azt, mekkora súlyt kap életedben a kiszámíthatóság.
 
-[kérdés] Mit tennél másként, ha biztosan tudnád, hogy a következő fél évben semmi sem borul fel?
+[példa] A biztonság értéke ilyenkor nem gyávaságot jelent: a nyugodt háttérből lehet mozdulni.
+
+[kérdés] Melyik terved bukott el azon, hogy a háttér nem volt elég szilárd, és melyik azon, hogy túl sokáig vártál rá?
 
 ## Mit mér a skála, és mit nem {d}
 
@@ -24,7 +26,7 @@ A PVQ-21 két portrét használ. Az egyik olyan embert mutat, akinek fontos a bi
 
 A helyi változat fordítása nem hivatalos, a magyar validációját nem találtam. Fontos, hogy a második tétel társadalmi-politikai jellegű: lehet, hogy valaki a saját otthonát védené szigorúan, de az állam szerepéről másképp gondolkodik. Ilyenkor a két válasz eltér, és az átlag elfedi ezt.
 
-Az eredmény nem jelzi, szorongásos zavarod van-e, mennyire vagy óvatos a valóságban, és nem mond ítéletet a politikai nézeteidről. A pontszám iránymutatás két tételből. A −0,5 és +0,5 körüli határok helyi megállapodások.
+Szorongásról, tényleges óvatosságról vagy politikai hovatartozásról a pontszám semmit sem állít. Két válaszból áll össze, ezért inkább hangulatkép, mint mérés. A sáv elválasztói (±0,5) saját megegyezés.
 
 ## Hogyan működik {d}
 
@@ -34,17 +36,17 @@ Az eredmény nem jelzi, szorongásos zavarod van-e, mennyire vagy óvatos a val�
 
 [kutatás] Fischer és Boer 2015-ös metaanalízise (14 ország, 9935 fő) szerint a személyiségvonások és az értékek kapcsolata gyengébb azokban a környezetekben, ahol nagyobb a pénzügyi, ökológiai és társadalmi fenyegetés. A fenyegetettség tehát nemcsak az egyént, hanem az értékek és a vonások összefüggését is alakítja.
 
-[kutatás] Bardi és Schwartz 2003-ban azt találta, hogy a biztonság értéke csak kevéssé jelzi előre a hozzá illő viselkedést. A szerzők szerint ennek oka részben a normák nyomása lehet.
+[kutatás] Egy háromvizsgálatos munka (Bardi és Schwartz, 2003) a biztonságot azon értékek közé sorolta, amelyek csak gyengén hajtják a megfelelő hétköznapi viselkedést; a stimuláció és a hagyomány ennél jóval erősebben. A szerzők szerint a viselkedést elnyomhatják a társas normák.
 
 ## Honnan alakulhat ki {d}
 
-A kérdőív nem árulja el, hogy a te biztonságigényed hogyan formálódott. Négy útvonal, amelyek keveredhetnek, és egyik sem biztos.
+Hogy nálad miért lett éppen ekkora a biztonság súlya, azt a pontszám nem tudja. Négy lehetőséget érdemes végiggondolni: akár mind igaz, akár egyik sem.
 
 [modell] Az első a tapasztalt bizonytalanság: ha a környezeted kiszámíthatatlan volt (költözések, anyagi nehézség, betegség), a stabilitás különösen értékessé válhatott. Ugyanígy hathat az ellentéte: a nagyon védett, rendezett otthon is megerősítheti, hogy a rend jó.
 
 [modell] A második a történelmi és gazdasági helyzet, amelyben felnőttél. A harmadik a temperamentum: van, aki érzékenyebb a változásra és a kockázatra. A negyedik a felnőttkori felelősség: gyerek, lakáshitel, idős szülő mellett a biztonság természetesen előtérbe kerülhet.
 
-[kutatás] Bardi és munkatársai 2014-ben három követéses vizsgálatban azt találták, hogy az értékek már az új életszakasz elején illeszkedtek hozzá, és nagyobb változásnál, például külföldre költözésnél módosultak jobban. A biztonság súlya tehát életszakaszonként változhat.
+[kutatás] Rendőrjelöltekkel, egyetemistákkal és Lengyelországból Nagy-Britanniába költözőkkel végzett követéses munkák szerint (Bardi és mtsai, 2014) az értékek már a kezdetkor illettek az új helyzethez, és csak a nagy változásnál, a költözésnél alakultak át érdemben. Életszakaszonként tehát a biztonság súlya is elmozdulhat.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -102,25 +104,23 @@ A fenntartó kör egyik formája az ellenőrzés: rövid távon megnyugtat, hoss
 
 **Biztonság és hatalom.** A hatalom irányítani akar, a biztonság védekezni. Mindkettő kontroll felé húzhat.
 
-**Érték és viselkedés.** A magas pontszám nem jelenti, hogy félős vagy.
-
-[kutatás] Parks-Leduc és mtsai (2015, 60 vizsgálat) metaanalízise szerint az értékek és a vonások kapcsolata nem nagy, így a biztonság értéke nem azonos a neuroticizmussal.
+[kutatás] A 60 vizsgálatot összegző metaanalízis (Parks-Leduc és mtsai, 2015) szerint értékek és vonások között a kapcsolat jellemzően mérsékelt, tehát a magas biztonságérték nem egyenlő az érzelmi labilitással. Egy nagyobb áttekintés pedig arra is figyelmeztet, hogy a pontszámokat érdemes a saját átlaghoz igazítani.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A pontszám a két tétel átlaga a saját 21 tételes átlagodhoz képest, a határok helyi megegyezések.
+Itt a két tételed átlaga és a teljes 21 tételes átlagod különbsége számít; a −0,5 és +0,5 helyi megegyezés.
 
 **Alacsony (−0,5 alatt).** A biztonság rangsorod hátsó felében áll. Ez gyakran nyitottságot, rugalmasságot jelent; néha azt is, hogy a saját védelmedre kevés figyelem jut.
 
-**Közepes (−0,5 és +0,5).** A biztonság átlagos súlyú. Helyzetfüggő: nyugodt időben háttérbe kerül, bizonytalanságban előtérbe.
+**Közepes (−0,5 és +0,5).** Nyugodt időszakban háttérbe húzódik, bizonytalanságban előbújik: a súlya a helyzettől függ.
 
-**Magas (+0,5 fölött).** A stabilitás a rangsorod elején áll. Ez erősség, de érdemes megnézni, hol szűkíti a mozgásterünket.
+**Magas (+0,5 fölött).** A stabilitás a rangsorod élén áll. Erősség, de érdemes megnézni, hol szűkíti a mozgásterünket.
 
 Egyik tartomány sem helyes vagy helytelen.
 
 ## Esetek
 
-Nóra, Péter és Ágnes kitalált szereplők; ugyanazt az értéket három különböző élethelyzetben mutatják.
+Nóra, Péter és Ágnes költött alakok, akiken a biztonság három különböző élethelyzetben látszik.
 
 ### Nóra, 27 éves, szoftvertesztelő
 
@@ -149,9 +149,9 @@ Péter hivatásánál fogva mások biztonságáért dolgozik. Otthon is mindent 
 
 A felesége egy este kérdezi:
 
-> „Mikor volt utoljára olyan nap, amikor nem terveztél előre?”
+> „Mikor haladtál úgy, hogy nem volt kész a terv?”
 > „Nem emlékszem.”
-> „Szeretnél egyet?”
+> „Hiányzik?”
 > „Talán félig.”
 
 Egy szombaton Péter csak a célt jelöli ki, az útvonalat a gyerekekre bízza.
@@ -166,9 +166,9 @@ Mit érdemes megfigyelni? A felelősség mellett helyet kapott a rugalmasság.
 
 [példa] Ágnesnél a biztonságigény mellett aggodalom is megjelenhet. Ez nem diagnózis; ha az ellenőrzés vagy félelem tartósan beszűkíti az életét, érdemes orvossal beszélni.
 
-A lánya egy hétvégén megkérdezi:
+Vasárnapi ebéd után a lánya szólal meg:
 
-> „Mikor volt utoljára, hogy valami miatt kimaradtál a kedvenc programodból?”
+> „Mi maradt ki a héten, amit szerettél volna?”
 > „A múlt héten az olvasókör.”
 > „Mi tartott vissza?”
 > „A hír, amit előtte láttam.”
@@ -179,11 +179,11 @@ Mit érdemes megfigyelni? A biztonság értéke és a szorongás elkülönült k
 
 [kérdés] Mennyi hírt, információt bírsz el úgy, hogy az biztonságot ad, és nem elvesz?
 
-**Közös szál.** Nóra méretezte a kockázatot, Péter beengedte a rugalmasságot, Ágnes segítséget kért az éjszakai nyugtalanságra.
+**Összekötő gondolat.** Nóra arányokat rajzolt a kockázatnak, Péter helyet adott a rugalmasságnak, Ágnes orvosnál keresett választ az éjszakai nyugtalanságra.
 
 ## Kommunikációs példák
 
-Lehetséges mondatok, nem szabályok.
+Kipróbálható fordulatok, nem kötelező szövegek.
 
 - Párodnak, ehelyett: „Ez túl kockázatos.” Próbáld így: „Ez aggaszt; mit tudunk tenni, hogy biztonságosabb legyen?”
 - Magadnak, ehelyett: „Mi lesz, ha elromlik?” Próbáld így: „Ha elromlik, mit tudok tenni?”
@@ -192,19 +192,19 @@ Lehetséges mondatok, nem szabályok.
 
 ## Gyakorlatok
 
-Négy lehetséges kísérlet. Ha erős szorongás, szívdobogás vagy pánik jelentkezik, állj meg, és beszélj szakemberrel.
+Négy kísérlet következik. Ha erős szorongás, szapora szívverés vagy pánik jön, tedd le, és beszélj szakemberrel.
 
 ### 1. Kockázat és tartalék
 
-*Cél:* a félelem méretezése. *Idő:* egy alkalom, tíz perc.
+*Cél:* a félelem arányainak megrajzolása. *Idő:* egyszeri, kb. tíz perc.
 
 Írj le egy aggasztó helyzetet, majd három oszlopba: mi történhet, mennyire valószínű, mi van a kezedben, ha bekövetkezik.
 
-*Vigyázz:* ha az írás felkavar, rövidítsd egy helyzetre.
+*Vigyázz:* ha az írástól felkavarodsz, elég egyetlen helyzet.
 
 ### 2. Egy kis lépés a bizonytalanba
 
-*Cél:* a bizonytalanság elviselésének gyakorlása. *Idő:* két hét.
+*Cél:* edzeni a bizonytalanság tűrését. *Idő:* két hét.
 
 Hetente egyszer csinálj valamit tervezés nélkül (új útvonal, új étel). Figyeld meg, mi történik.
 
@@ -228,10 +228,10 @@ Határozz meg napi két időpontot a hírekre, és este ne nézz.
 
 ## Mikor érdemes segítséget kérni?
 
-A biztonságigény önmagában nem probléma. Szakember segítsége akkor hasznos, ha az óvatosság miatt kerülöd a munkát, az embereket vagy az utazást, ha az ellenőrzés órákat vesz el, ha hetek óta nem alszol az aggodalom miatt, vagy ha a világ tartósan fenyegetőnek tűnik. Háziorvos, pszichológus vagy pszichoterapeuta segíthet. Lelki krízisben a 116-123-as Lelki Elsősegély vonal hívható, közvetlen veszélyben pedig a 112.
+Az, hogy fontos a biztonságod, önmagában nem baj. Kérj szakmai támogatást, ha az óvatosság miatt már a munkát, az utazást vagy a társaságot kerülöd, ha napi órákat visz el az ellenőrzés, ha hetek óta az aggodalom ébren tart, vagy ha a világ szinte mindig fenyegetőnek tűnik. Első lépésként a háziorvos, a pszichológus vagy a pszichoterapeuta segíthet. Ha elviselhetetlen a belső feszültség, a 116-123-as Lelki Elsősegély számot bármikor felhívhatod; ha azonnali veszélyben vagy, hívd a 112-t.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet forrásai: a finomított értékelmélet (Schwartz és mtsai 2012), az értékek és a viselkedés (Bardi és Schwartz 2003), az értékek és a fenyegetettség (Fischer és Boer 2015), az értékek és vonások (Parks-Leduc és mtsai 2015), az életszakaszok (Bardi és mtsai 2014), a jóllét (Bojanowska és Urbańska 2021) és az áttekintés (Sagiv és Schwartz 2022).
+[kutatás] Amire a fejezet támaszkodik: Schwartz és mtsai (2012) a tizenkilenc értékről, Fischer és Boer (2015) a fenyegetettség szerepéről, Bojanowska és Urbańska (2021) a jólléttel való kapcsolatról, valamint Sagiv és Schwartz (2022) átfogó áttekintése. Mindez csoportszintű, kérdőíves adat.
 
-Korlátok: két tételes helyi fordítás, magyar validációt nem találtam, a sávok házi megegyezések, a szöveget szakember nem lektorálta. Az érték nem diagnózis.
+Ami még hátravan: a két tétel helyi fordítás, hazai validációt nem találtam, a szöveget nem olvasta át szakember. A biztonság értéke nem betegségjel, és nem jósolja meg, mit fogsz tenni.

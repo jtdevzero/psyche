@@ -14,19 +14,19 @@ updated: 2026-12-15
 
 [példa] A csoportos megbeszélésen mindenki bólint egy tervre, amelyről te tudod, hogy hibás. A tenyered nedves, a torkod száraz, mégis megszólalsz: „Szerintem itt valamit elnézünk.” Utána egy percig csend van, és eszedbe jut, hogy megérte, vagy talán mégsem. Még nem tudod.
 
-[modell] A VIA-rendszerben a bátorság az a karaktererősség, amely a félelem, a kockázat vagy a népszerűtlenség ellenére is cselekvésre visz. A helyi változat három állítást tartalmaz: kiállsz-e azért, amiben hiszel, akkor is, ha nem népszerű; megrettensz-e a nehézségektől; és megszólalsz-e, amikor kell. Mindegyiket 1-től 5-ig értékeled, az összeg 3 és 15 közé esik.
+[modell] Peterson és Seligman karakterlistáján a bátorság az erények közül a cselekvésé: akkor is lépsz, ha a lépésnek ára lehet. Itt három mondatot ítélsz meg: kiállsz-e a hitedért népszerűtlenül is, kitartasz-e a nehézség közepén, és szólsz-e, ha szólni kell. Az ötfokú válaszokból 3–15 pont lesz.
 
-[magyarázat] A bátorság nem a félelem hiánya. A skála azt kérdezi, mennyire jellemző rád a cselekvés, és nem azt, hogy mennyit remegsz közben.
+[magyarázat] A bátorság nem a félelem hiánya. A skála azt kérdezi, mennyire jellemző rád a cselekvés, és nem azt, hogy mennyit remegsz közben. Aki sokat fél, és mégis megszólal, ugyanannyi pontot kaphat, mint akit kevésbé feszít a helyzet.
 
 [kérdés] Mikor szóltál utoljára, amikor jobb lett volna hallgatni?
 
 ## Mit mér a skála, és mit nem {d}
 
-Három tételt kapsz: „Kiállok azért, amiben hiszek, akkor is, ha népszerűtlen”, „Nem hátrálok meg a nehézségektől” és „Fel merek szólalni, amikor kell”. Fordított tétel nincs. Az 1 azt jelenti, hogy egyáltalán nem jellemző, az 5 azt, hogy nagyon, az összeg 3 és 15 között alakul. A felület a huszonnégy erősséget sorba rendezi, a bátorság helye ebben a sorban látszik.
+Három állítást olvasol: „Kiállok azért, amiben hiszek, akkor is, ha népszerűtlen”, „Nem hátrálok meg a nehézségektől” és „Fel merek szólalni, amikor kell”. Fordított tétel nincs. Az 1 azt jelenti, hogy egyáltalán nem jellemző, az 5 azt, hogy nagyon, az összeg 3 és 15 között alakul. A felület a huszonnégy erősséget sorba rendezi, a bátorság helye ebben a sorban látszik.
 
-A helyi változat rövidített, nem hivatalos tételkészlet, a VIA-IS eredeti, hosszabb kérdőívével való egyezést nem állítom. A hivatalos eszköz szerkezetét nagy mintákon vizsgálták: Ng és mtsai (2017) 447 573 résztvevő adataiban hat erény mellett egy általános pozitivitás-tényezőt találtak, amelyben a bátorság külön dimenzióként jelent meg. McGrath (2014) ugyanakkor jelezte, hogy az erények hat csoportja nem tisztán igazolható. A magyar szöveg validációját nem találtam, három tételre pedig finom következtetés nem építhető.
+Ez a rövid, házi tételsor a VIA-IS eredeti, hosszú kérdőívével való egyezést nem vállalja. A hivatalos eszköz szerkezetét nagy mintákon vizsgálták: Ng és mtsai (2017) 447 573 résztvevő adataiban hat erény mellett egy általános pozitivitás-tényezőt találtak, amelyben a bátorság külön dimenzióként jelent meg. McGrath (2014) ugyanakkor jelezte, hogy az erények hat csoportja nem tisztán igazolható. A magyar szöveg validációját nem találtam, három tételre pedig finom következtetés nem építhető.
 
-Az eredmény nem mutatja meg, hogy veszélyben mit tennél, hogy a kiállásod helyénvaló volt-e, és nem különbözteti meg a bátorságot a meggondolatlanságtól. Nem diagnózis, és nem ítélet.
+Arról a számból semmi nem olvasható le, hogy tényleges veszélyben mit tennél, helyes volt-e a kiállásod, vagy hol ér véget a bátorság és hol kezdődik a vakmerőség. Se diagnózis, se minősítés.
 
 ## Hogyan működik {d}
 
@@ -42,7 +42,7 @@ A kérdőív nem derít fényt arra, nálad honnan ered, és több út létezhet
 
 [modell] Az egyik: gyakorlás. Aki kisebb kockázatokat vállalt és túlélte, megtanulhatta, hogy a félelem elviselhető. A másik: szerep, például az a gyerek, aki testvére vagy barátja mellé állt. A harmadik: mintakövetés, ha otthon vagy az iskolában láttál valakit, aki szembeszállt egy igazságtalansággal. A negyedik: az, hogy az őszinte szó nem járt következménnyel. Az ellenkezője is lehet: ahol a megszólalás büntetéssel járt, ott a bátorság másként, például csendes kitartásként jelenik meg.
 
-[kutatás] Roberts és mtsai (2006) metaanalízise szerint a személyiségvonások átlagosan az élet során változnak, a társas dominancia és a lelkiismeretesség főleg fiatal felnőttkorban nő. Az erősségek tehát nem rögzítettek, de a te pályádra ez csak általános háttér.
+[kutatás] Egy 92 mintát átfogó metaanalízis (Roberts és mtsai, 2006) szerint a társas dominancia átlagosan leginkább húsz és negyven éves kor között erősödik. Ez csoportátlag, a te útvonaladról nem szól, csak arra emlékeztet, hogy a vonások mozdulhatnak.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -82,7 +82,7 @@ Fenntartó kör: ha a kiállás kedvező fogadtatást kap, erősödik; ha bünte
 
 ## Megkülönböztetés
 
-**Őszinteség (via.honesty).** Az igazmondás és a hitelesség erénye; a bátorság a kockázat vállalása.
+**Őszinteség (via.honesty).** Ott az igazságtartalom és a hitelesség a tét; itt a kockázat vállalása, akár igazmondás nélkül is.
 
 **Kitartás.** A kitartó időben tart ki, a bátor egy kockázatos pillanatban lép.
 
@@ -96,7 +96,7 @@ Az alábbi tartományok házi segédletek a 3–15-ös összegre, nem népesség
 
 **Alacsony (3–7).** A kiállás és a megszólalás ritka vagy nehéz. Ez lehet óvatosság, tapasztalat vagy biztonságot adó stratégia, nem hiba.
 
-**Közepes (8–11).** Bizonyos helyzetekben megszólalsz, máshol visszafogott vagy. A helyzetektől függ.
+**Közepes (8–11).** Van, ahol kiállsz, van, ahol meghúzod magad; a tét és a közeg dönt.
 
 **Magas (12–15).** A nyílt kiállás és a megszólalás természetes. Érdemes figyelni, hogy a másik fél sérülékenységét és a saját fáradságodat is mérlegeled-e.
 
@@ -194,8 +194,8 @@ Válaszolj: mi az az érték, amiért kiállnál, és mi az az ár, amit hajland
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet a VIA szerkezetét vizsgáló nagy mintás elemzésekre (McGrath, 2014; Ng és mtsai, 2017), az erkölcsi bátorság áttekintésére (Sasse és mtsai, 2022) és a személyiségváltozás metaanalízisére (Roberts és mtsai, 2006) támaszkodik.
+[kutatás] Négy forrásra építettem: a VIA-szerkezet két nagymintás elemzésére (McGrath, 2014; Ng és mtsai, 2017), az erkölcsi bátorság áttekintésére (Sasse és mtsai, 2022) és a vonásváltozás metaanalízisére (Roberts és mtsai, 2006).
 
 [magyarázat] A bátorság mérésére külön, kiterjedt irodalom van, ezt itt nem dolgoztam fel; a helyi három tétel csak közelítés. A félelem és a kiállás kapcsolatáról szóló részek nagyrészt [modell] szintűek, közvetlen kutatási igazolás nélkül. Az erkölcsi kiállásnak mások számára is lehetnek következményei, nem biztos, hogy mindenki jónak ítéli.
 
-Ez a fejezet nem diagnosztizál, a magyar változatot nem találtam validáltnak, és szakember nem ellenőrizte. Ha a félelem megbénítja a mindennapokat, vagy a kiállásnak árát fizeted (bántalmazás, fenyegetés), fordulj szakemberhez. Lelki Elsősegély: 116-123; azonnali veszélyben a 112.
+Semmi ebből nem diagnózis; magyar validációt nem találtam, és szakmai lektor sem olvasta. Ha a félelem már a hétköznapokat bénítja, vagy a kiállásodért fenyegetést, bántalmazást viselsz, szakembert érdemes keresned. Fojtogató órákban a 116-123 (Lelki Elsősegély) felvesz, közvetlen veszélyben a 112 a teendő.

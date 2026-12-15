@@ -24,7 +24,7 @@ updated: 2026-12-15
 
 A helyi VIA-változat három állítása: meg tudsz bocsátani másoknak, nem tartasz haragot sokáig, és elengeded a régi sérelmeket. Ötfokú válaszokat adsz, az összeg a pontszám, fordított tétel nincs.
 
-A tételek általános hajlamról szólnak, nem egy konkrét bántásról. Rövidített, helyi változatról van szó: a hivatalos VIA-IS-szel való azonosságot nem állítom, a magyar változat validációját nem találtam.
+A tételek általános hajlamot kérdeznek, nem egy bizonyos sérelmet. A forrás itt is egy házi rövidítés: a hivatalos VIA-IS egyezése nem állítható, magyar validációt nem találtam.
 
 A skála nem mutatja meg, hogy egy adott sérelmet megbocsátottál-e, és azt sem, hogy ez neked jót tett-e. Nem különíti el a valódi elengedést a gyors elfojtástól vagy a békülékeny látszattól. Nem szól arról, hogy ki és mit követett el, és hogy veszélyben vagy-e. Alacsony pontszám nem hiba: a bántalmazás után a megbocsátás nem elvárás.
 
@@ -40,19 +40,19 @@ A skála nem mutatja meg, hogy egy adott sérelmet megbocsátottál-e, és azt s
 
 ## Honnan alakulhat ki {d}
 
-A kérdőív az eredetet nem tudja megmutatni, és több magyarázat is egyszerre lehet igaz.
+Az eredet nem olvasható le a számból; többféle magyarázat is egyszerre állhat.
 
 [modell] Az egyik útvonal a temperamentum: vannak, akik lassabban haragszanak, és könnyebben engednek. Egy másik a tanult minta: ha otthon a konfliktusokat kibeszélték és lezárták, a megbocsátás természetes lehet; ha egy sérelem évtizedekig élt a családban, a harag is hagyománnyá válhatott. A harmadik az élmények súlya: kisebb bántást könnyebb elengedni, mint súlyosat.
 
 [kutatás] Wade és mtsai (2014) metaanalízise (54 jelentés) szerint a kifejezetten megbocsátásra épülő terápiás beavatkozások a kezeletlen csoporthoz képest nagyobb megbocsátást eredményeztek (Δ+ = 0,56), és a depresszió, a szorongás és a remény mutatóiban is kedvezőbb változást. A hosszabb kezelés és az egyéni forma hatékonyabbnak bizonyult, a bántás súlyossága viszont módosító tényező volt.
 
-[magyarázat] A megbocsátás tanulható, de ez nem azt jelenti, hogy sürgetni kell. A beavatkozások szakemberrel és önkéntes részvétellel zajlottak.
+[magyarázat] A megbocsátás tanulható, de ebből nem következik, hogy sürgetni lehet. A vizsgált beavatkozásokat szakember vezette, és a résztvevők önként jöttek.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
 A megbocsátás vagy annak hiánya mögött gyakran a biztonság, a méltóság, az igazság és a kapcsolat szükséglete áll. Aki nem bocsát meg, annak éppen az lehet fontos, hogy a bántás súlyát elismerjék, vagy hogy ne ismétlődhessen meg. Aki gyorsan megbocsát, az néha a kapcsolat megőrzését védi, olykor saját fájdalma árán.
 
-A leggyakoribb belső feszültség: „el akarom engedni” és „nem akarom, hogy azt higgye, nem történt semmi”. Vagy: „békét szeretnék” és „még dühös vagyok”.
+Tipikus ellentét: „el akarom engedni”, de „ne higgye, hogy nem számított”. Vagy: békére vágysz, miközben még dühös vagy.
 
 ## Tipikus automatikus gondolatok
 
@@ -101,7 +101,7 @@ Fenntartó kör: a bántás emléke feléled, a harag felerősödik, a kapcsolat
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A három sáv helyi beosztás a 3–15-ös összegen, nem publikált norma.
+Itt az app saját sávjai szerepelnek a 3–15-ös összeghez, nem szakirodalmi határok.
 
 **Alacsony (3–7).** A sérelmeket nehezebben engeded el, és hosszabban őrzöd. Ez lehet alkat, de lehet ésszerű védekezés is.
 
@@ -154,7 +154,7 @@ Katalin férje többször megütötte, és mindig bocsánatot kért. Katalin ily
 > „Mit tennél, ha nem bocsátanál meg?”
 > „Akkor… talán elmennék.”
 
-A barátnő nem sürget, hanem vele marad, és megadja neki a 116-123-as lelki segélyvonal számát; azonnali veszélyben a 112-t kell hívni.
+A barátnő nem sürget, csak mellette marad, és elmondja neki: a 116-123-on lelki segélyt kaphat, közvetlen veszélynél pedig a 112 hívandó.
 
 [kérdés] Ha biztonságban lennél, mit tennél másképp a megbocsátással?
 
@@ -167,7 +167,7 @@ A barátnő nem sürget, hanem vele marad, és megadja neki a 116-123-as lelki s
 
 ## Gyakorlatok
 
-Négy kis próba, egyiket sem kell megcsinálni. Ha felkavarnak, vagy önsértő gondolatot hoznak, hagyd abba, és beszélj valakivel, akiben megbízol. Súlyos bántás esetén ne egyedül dolgozz rajta.
+Négy lehetőség, kötelező nincs. Ha bármelyik fájdalmasan felkavar, állj meg, és beszélj egy bizalmasoddal. Súlyos bántást ne egyedül dolgozz fel.
 
 ### 1. Mi a harag üzenete?
 
@@ -175,7 +175,7 @@ Négy kis próba, egyiket sem kell megcsinálni. Ha felkavarnak, vagy önsértő
 
 Írd le, mire figyelmeztet a haragod: mit nem akarsz többé, és mire lenne szükséged.
 
-*Vigyázz:* a cél nem a harag elnyomása, hanem a megértése.
+*Vigyázz:* nem elfojtani akarod, hanem érteni.
 
 ### 2. Két lista
 
@@ -207,6 +207,6 @@ Figyeld meg, mikor és milyen helyzetben tör fel a haragod, és mit kapsz, mit 
 
 [kutatás] A bántalmazással összefüggő két vizsgálat óvatosságot kér. Egyetemista nők mintájában (N = 502; Davidson és mtsai, 2015) a párkapcsolati erőszak élménye több elkerüléssel és bosszúvággyal, valamint kevesebb jóindulattal és megbocsátással járt együtt. Egy másik vizsgálat (Gilbert és Gordon, 2017) szerint a bántalmazott nőknél az elköteleződés a megbocsátás előrejelzője volt, a bántalmazás kicsinyítése közvetítő szerepével.
 
-[magyarázat] Ezek összefüggések, kis mintákon, és nem azt mondják, hogy az áldozatnak meg kellene bocsátania. Azt mutatják, hogy a megbocsátás bántalmazó kapcsolatban sokszor együtt jár a veszély kicsinylésével, ezért ott a biztonságot kell előre venni.
+[magyarázat] Ezek összefüggések, kis mintákon, és nem azt mondják, hogy az áldozatnak meg kellene bocsátania. Óvatosan annyit jeleznek, hogy bántalmazó kapcsolatban a megbocsátás összefügghet a bántalmazás kicsinylésével, ezért ott a biztonságot kell előre venni.
 
-Összefoglalva a korlátokat: a három állítás általános hajlamot mér, nem egy konkrét sérelmet, a magyar változat validációját nem találtam, a sávok helyiek, szakember nem látta a fejezetet. Diagnózist nem ad, és nem mondja meg, hogy meg kell-e bocsátanod. Ha a harag vagy a sérelem hosszan nyomaszt, szakember segíthet. Ha fenyegetés, kontroll vagy erőszak van a kapcsolatodban, ne maradj egyedül: a 116-123 lelki segélyvonal hívható, azonnali veszélyben pedig a 112.
+Mindezek mellett: háromtételes, általános hajlamot mérő eszközről van szó, magyar validációt nem találtam, a sávok házi beosztások, szakember nem olvasta át. Diagnózist nem mond, és azt sem, hogy meg kell bocsátanod. Ha a harag hosszan nyomaszt, szakember segíthet. Ha a kapcsolatodban fenyegetés, kontroll vagy erőszak van, ne maradj egyedül: a 116-123 lelki segélyvonalon beszélhetsz valakivel, közvetlen veszélyben pedig hívd a 112-t.

@@ -96,11 +96,11 @@ Fenntartó kör: a sok nyitott lap szétszórja a figyelmed, ez bűntudatot kelt
 
 Az oldal a huszonnégy erősséget sorba állítja, értelmező küszöböt nem ad. Az itt következő három tartomány az én ötletem arra, hogyan olvasd a 3–15-ös összeget; nem norma, és nem a hivatalos eszközből ered.
 
-**Alacsonyabb (3–7).** Ezek az állítások kevésbé jellemzőek rád. Ez lehet nyugodt, elmélyülő alkat, de átmeneti fáradtság vagy elfoglaltság is.
+**Kisebb összeg (3–7).** Ezek az állítások kevésbé jellemzők rád. Ez lehet nyugodt, elmélyülő alkat, de átmeneti fáradtság vagy elfoglaltság is.
 
-**Közepes (8–11).** Bizonyos témákban és helyzetekben érdeklődsz, máshol a megszokott is elég.
+**Köztes összeg (8–11).** Bizonyos témákban és helyzetekben érdeklődsz, máshol a megszokott is elég.
 
-**Magasabb (12–15).** Sok irányba nyitsz, és élvezed az új felfedezését. Érdemes figyelni a határokra: mire van idő, és mi marad meg belőle.
+**Nagyobb összeg (12–15).** Sok irányba nyitsz, és élvezed az új felfedezését. Érdemes figyelni a határokra: mire van idő, és mi marad meg belőle.
 
 A rangsorbeli hely többet mond, mint a nyers szám: ha a Kíváncsiság az első ötben van, az erősség valószínűleg hangsúlyos számodra, de ez nem „jobb”, csak jellemzőbb.
 

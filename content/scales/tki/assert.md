@@ -50,9 +50,9 @@ Az index jellemzően abban mozdul, hogy melyik oldal felé billen a mérleg konf
 
 [magyarázat] A temperamentum, a kulturális minta, a nemhez vagy korhoz kötött elvárások és az aktuális fáradtság szintén hozzájárulhatnak. A kérdőív nem tudja megmondani, nálad melyik útvonal számít.
 
-[kutatás] Tunéziai orvostanhallgatók körében a Rathus-féle asszertivitás-skálán mért viselkedés varianciájának mintegy 31 százalékát az önértékelés, a világos üzenetküldés, a szorongás/depresszió és a férfi nem együtt magyarázta (Ben Cherifa és mtsai, 2022).
+[kutatás] Egy tunéziai felmérésben (125 elsőéves orvostanhallgató) az asszertivitás-pontszámok eltérésének nagyjából egyharmadát négy tényező összessége fedte le: az önértékelés, az egyértelmű üzenetküldés, a szorongás-depresszió és a nem (Ben Cherifa és mtsai, 2022).
 
-[magyarázat] Ez egyetlen, 125 fős keresztmetszeti felmérés, így az irányra nem következtethetünk, és egy másik kultúrában mást találnának.
+[magyarázat] Egy időpontban, egy csoportban mért adat: irányt nem mutat, és más környezetben eltérhet.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 

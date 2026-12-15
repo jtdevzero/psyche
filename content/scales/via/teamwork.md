@@ -22,9 +22,9 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-A repóbeli helyi VIA-változat erősségenként három állítást tartalmaz, a csapatmunkánál ezeket: élvezed a csapatban végzett munkát, fontos számodra a csoport eredménye, és lojális vagy a csoportokhoz, amelyekhez tartozol. Az ötfokú válaszok (nem, inkább nem, néha, gyakran, nagyon) összege adja a pontszámot, fordított tétel nincs.
+Az appban futó VIA-változat tételei a csapatmunkáról így szólnak: élvezed a csapatban végzett munkát, fontos számodra a csoport eredménye, és lojális vagy a csoportokhoz, amelyekhez tartozol. Az ötfokú válaszok (nem, inkább nem, néha, gyakran, nagyon) összege adja a pontszámot, fordított tétel nincs.
 
-Ez egy rövidített, helyi változat. A hivatalos VIA-IS eszközzel való egyezését nem állítom, a magyar változat validációját nem találtam, és három állításból csak durva kép rajzolható.
+Ne tévesszen meg a név: nem a hivatalos VIA-IS-t látod, hanem egy lerövidített házi változatot, magyar validációt pedig nem találtam hozzá. Három tételből legfeljebb halvány körvonal lesz.
 
 Arról nincs adat, hogyan teljesítesz valójában egy közös munkában, és arról sem, hogy a csoportod megérdemli-e a hűséged. Aki rossz légkörű munkahelyen is kitart, ugyanúgy magas összeget kaphat. A túlvállalás és a beolvadás kockázata szintén kimarad.
 
@@ -50,9 +50,9 @@ Hogy honnan ered ez a vonás, azt három állításból nem lehet kiolvasni; tö
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A csapatmunka mögött gyakran a hovatartozás és az elismerés szükséglete áll. Ha ezt a csoport adja, az erősség természetesen működik. Ha viszont a csoportnak kell bizonyítanod az értékedet, a lojalitás könnyen kényszerré válik.
+Sokszor a tartozás utáni vágy és a megbecsülés igénye hajtja ezt az erősséget. Amíg a csoport valóban ad ebből, könnyedén működik; ha viszont a helyedet bizonyítással kell megvásárolnod, a hűség teherré lesz.
 
-A leggyakoribb belső feszültség a „másoknak jó leszek” és a „nekem is kellene valami” között húzódik. Egy másik: a közös cél és a saját gondolatod ütközése, amikor úgy érzed, ha ellentmondasz, kilógsz.
+Gyakori vonóerő: „legyek hasznos másoknak” kontra „nekem is járna valami”. Másik: a közös irány és a saját meglátásod ütközik, és az ellenvélemény kilógásnak tűnik.
 
 ## Tipikus automatikus gondolatok
 
@@ -98,7 +98,7 @@ Fenntartó kör: vállalsz többet, a csapat hálás, a hála megerősít, a tú
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A három sáv helyi beosztás a 3–15-ös összegen, publikált norma nincs mögötte.
+Az alábbi sávokat az app használja a 3–15-ös összegre; nem tudományos határértékek.
 
 **Alacsony (3–7).** Egyedül dolgozni természetesebb számodra, a csoport célja kevésbé mozgat. Ez lehet munkastílus, de lehet a rossz csoporttapasztalatok hatása is.
 
@@ -123,7 +123,7 @@ Dénes csapata a piaci nyomás miatt gyakran dolgozik túl. Ő az, aki mindig ma
 
 Dénes felismeri, hogy a hűség egy része bűntudat. Heti egy estét megtart magának, és ezt előre jelzi a csapatnak.
 
-[kérdés] Mi az, amit a csapatodért teszel, és valójában nem is kérték tőled?
+[kérdés] Melyik tevékenységedet végzed a csoportodért úgy, hogy senki sem kérte?
 
 ### Réka, 19 éves, kézilabdázó
 
@@ -164,7 +164,7 @@ Kornélia a kollégákkal közösen ír egy rövid javaslatot a vezetőnek, így
 
 ## Gyakorlatok
 
-Négy rövid kísérlet, egyiket sem kell megcsinálni. Ha egy gyakorlat rossz érzést hoz, hagyd félbe, és mondd el valakinek, akiben bízol.
+Az alábbiak ötletek, nem házi feladat. Ha valamelyik nyomaszt, abbahagyhatod, és érdemes szólnod egy bizalmasodnak.
 
 ### 1. Ki kinek számít?
 
@@ -178,7 +178,7 @@ Rajzolj körökbe három-négy csoportot (család, munka, barátok, hobbi), és 
 
 *Cél:* a határok gyakorlása. *Idő:* egy hét.
 
-Válassz ki egy apró kérést, amit egyébként automatikusan elvállalnál, és mondj rá nemet vagy halasztást.
+Vedd észre azt az apró kérést, amelyre reflexből igent mondanál, és helyette kérj gondolkodási időt vagy utasítsd vissza.
 
 *Vigyázz:* nem büntetés, ne magyarázkodj túl.
 
@@ -204,4 +204,4 @@ Mondd el egy csapattársadnak, mit hozott a munkájába, ami nélkül nem ment v
 
 [magyarázat] Mindhárom kutatás csoportok vagy munkahelyi minták szintjén ad képet, a te személyes pontszámodról nem mond semmit.
 
-Tartsd észben: csak három tétel áll mögötte, a magyar szöveg ellenőrzetlen, a sávhatárokat mi vettük fel, szakember pedig nem olvasta át a fejezetet. Diagnózis nincs benne, és azt sem állapítja meg, jó helyen vagy-e a csapatodban. Ha a kiközösítés vagy egy bántó közeg hosszan nyomaszt, beszélj megbízható emberrel vagy szakemberrel. Összeomlás közelében a 116-123 lelki segélyvonalat hívhatod, veszélyhelyzetben pedig a 112-t.
+Hogy mit nem tud ez a fejezet: három tételből indul ki, ellenőrizetlen magyar megfogalmazásban, saját sávokkal, és szakember nem lektorálta. Nem minősít, és nem dönti el, hogy jó helyen vagy-e a csapatodban. Ha kiközösítés vagy bántó közeg nyomaszt hosszabb ideje, szólj egy bizalmasodnak vagy szakembernek. Ha belül minden kezd összecsuklani, a 116-123-on lelki segélyt kapsz; ha közvetlen baj fenyeget, 112.

@@ -18,13 +18,13 @@ updated: 2026-12-15
 
 [magyarázat] Ez a sorrend nem rangsorol embert, csak azt mutatja, mely erősséged tűnik most a leginkább jellemzőnek. Alacsony pontszám nem hiba, és a hangulatod, az alvásod vagy a betegséged is belerajzolhat.
 
-[kérdés] Mikor érezted utoljára, hogy valami magától hajt előre, és mi kellett ahhoz, hogy ez megtörténjen?
+[kérdés] Mikor vitt utoljára előre valami magától, és mi volt akkor körülötted?
 
 ## Mit mér a skála, és mit nem {d}
 
 A lelkesedés tételei egyszerű, hétköznapi mondatok: „Energikusan lépek az életbe”, „Lelkesedéssel csinálom, amit csinálok”, „Élvezem az életet”. A válaszlépcső: nem, inkább nem, néha, gyakran, nagyon. Fordított tétel nincs, vagyis a három állítás egyirányú, és a magas összeg mindig a lelkesebb önképet jelenti. A VIA besorolásában ez az erősség a bátorság erénycsoportba tartozik, a felület is így csoportosítja.
 
-A repó változata rövidített, erősségenként három tétellel, nem a hivatalos VIA-kérdőív. Hogy mennyire egyezik vele, azt nem állítom. McGrath és Wallace (2021) a hivatalos, átdolgozott inventory és rövid változatai megbízhatóságát és érvényességét vizsgálta két felnőtt mintán (743 és 631 fő), és az eszközt összességében elfogadhatónak találta. Ez a mi három tételünkre közvetlenül nem vonatkozik. A magyar változat validációját nem találtam.
+A repó változata rövidített, erősségenként három tétellel, nem a hivatalos VIA-kérdőív. Hogy mennyire egyezik vele, azt nem állítom. A hivatalos, átdolgozott VIA-inventory rövid formáit McGrath és Wallace (2021) 743 és 631 felnőttön tesztelte; szerintük az eszköz többnyire eleget tesz a pszichometriai elvárásoknak. Ez nem terjed ki a mi három tételünkre. Magyar validációról nincs tudomásom.
 
 A skála nem mutatja meg, honnan jön az energiád, és azt sem, hogy mennyibe kerül neked. A harmadik állítás („élvezem az életet”) szorosan hangulatfüggő: egy lehangolt időszakban mindhárom pontszám lecsúszhat anélkül, hogy a jellemed változna. Az sem látszik belőle, hogy a lelkesedésed mások számára is jól esik-e.
 
@@ -110,7 +110,7 @@ A rangsorban az azonos összegű erősségek közül az előbb szereplő kerül 
 
 ## Esetek
 
-Dani, Edit és Pista nem létező emberek. Három lehetséges kép, a tiéd bármilyen másmilyen lehet.
+Dani, Edit és Pista kitalált figurák, három lehetséges kép; a te történeted más is lehet.
 
 ### Dani, 27 éves, értékesítő
 
@@ -176,7 +176,7 @@ Ezek kísérletek, nem házi feladat. Ha bármelyik után kimerültebb vagy ross
 
 Írd fel naponta, mi adott energiát és mi vett el belőle, 1–5-ös skálán.
 
-*Vigyázz:* ha a pontszámok tartósan nagyon alacsonyak, a napló nem helyettesíti a szakmai segítséget.
+*Vigyázz:* ha hetekig csak egyesek és kettesek jönnek ki, ne a napló próbálja megoldani, hanem keress fel valakit.
 
 ### 2. A kis kezdés
 
@@ -184,7 +184,7 @@ Ezek kísérletek, nem házi feladat. Ha bármelyik után kimerültebb vagy ross
 
 Válassz egy tevékenységet, amit szoktál szeretni, és csak az első öt percet vállald. Ha utána sem megy, hagyd abba.
 
-*Vigyázz:* nem kell erőltetni; a cél a kísérlet, nem a teljesítmény.
+*Vigyázz:* ha megállsz az öt perc után, az is rendben van.
 
 ### 3. Hol vagyok a legélőbb?
 
@@ -200,12 +200,12 @@ Jegyezd fel, mikor érezted magad hirtelen élénknek: hol voltál, kivel, mit c
 
 Szánj egy meghatározott időt arra, hogy semmit se kelljen teljesítened.
 
-*Vigyázz:* ha a pihenés bűntudatot kelt, azt is érdemes megbeszélned valakivel.
+*Vigyázz:* a bűntudat a pihenés mellé szegődhet; ilyenkor mondd el valakinek.
 
 ## Szakirodalom és korlátok {d}
 
 [kutatás] A fejezet Seligman és mtsai (2005) áttekintésére támaszkodik a karaktererősségek osztályozásáról és a pozitív gyakorlatokról, McGrath és Wallace (2021) VIA-vizsgálatára, Soria-Reyes és mtsai (2023) lelkesedést és reményt vizsgáló tanulmányára, Fredrickson (2004) elméletére, Cebolla és mtsai (2025) áttekintésére, valamint Yan és Chan (2020) áttekintésére, amely szerint a krónikus betegséggel élők körében az erősségalapú beavatkozások vizsgálata még kevés és heterogén.
 
-[magyarázat] Ezek közül egyik sem a repó három tételes változatát vizsgálta, ezért a pontszámodról szóló kijelentés csak óvatos lehet.
+[magyarázat] A fenti kutatások más eszközökkel, hosszabb kérdéssorokkal dolgoztak, így a te három számodról legfeljebb sejtéseket engednek.
 
 A korlátok: három mondatból nem lehet árnyalt képet rajzolni, a magyar szöveg validálatlan, a tartományok saját beosztások, szakember pedig nem olvasta át a fejezetet. A lelkesedés se nem erény-bizonyítvány, se nem diagnózis. Ha az energiád hetek óta tartósan elfogyott, vagy a lendület kontrollálhatatlanul túlszalad, keress fel háziorvost vagy pszichológust. Ha az estéid elviselhetetlenül nehezek, a 116-123-as Lelki Elsősegély vonal beszél veled; ha azonnali veszélyben vagy, tárcsázd a 112-t.

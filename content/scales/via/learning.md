@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] A hétvégi ebéd közben szóba kerül a fotózás, és te hétfőre már ki is kölcsönöztél két könyvet a fényképezésről. Estére három videót megnéztél a rekeszértékről. Nem azért, mert szükséged van rá, hanem mert jó érzés, ahogy valami összeáll.
 
-[modell] A Tanulás szeretete a VIA-erősségek közt azt írja le, hogy kedveled az új készségek és ismeretek rendszeres elsajátítását, akár iskolában, akár önállóan. Három állításra válaszolsz egytől ötig; az összeg 3 és 15 közötti, fordított tétel nincs, és a nagyobb szám azt jelenti, hogy a mondatok jobban illenek rád.
+[modell] A VIA-rendszerben ez az erősség a tanulás örömét jelenti: szívesen szerzel új készséget vagy tudást, iskolai keretben és anélkül is. Három mondatot értékelsz egytől ötig, a pontjaik összege 3 és 15 közé esik, egyik sincs megfordítva, és minél több, annál ismerősebbek számodra.
 
 [magyarázat] Nem iskolai eredményt mér, és nem a műveltségedről árul el semmit. Valaki élete végéig szeret tanulni, még ha az iskolát utálta is, és aki sok diplomát gyűjtött, nem biztos, hogy élvezi.
 
@@ -22,9 +22,9 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-A három állítás: élvezed az új dolgok tanulását, bármikor kihasználod a lehetőséget, hogy tanulj valami újat, és az olvasás, kurzusok, könyvek fontos részei az életednek. A „nem”-től a „nagyon”-ig terjedő ötfokú skálán válaszolsz, az összeg három és tizenöt közötti.
+Ide három mondat tartozik: élvezed az új dolgok tanulását, bármikor kihasználod a lehetőséget, hogy tanulj valami újat, és az olvasás, kurzusok, könyvek fontos részei az életednek. A „nem”-től a „nagyon”-ig terjedő ötfokú skálán válaszolsz, az összeg három és tizenöt közötti.
 
-A helyi VIA-72 saját rövid tételkészlet, nem a hivatalos VIA-kérdőív másolata. Magyar validációját nem találtam, a pontszámot ezért ne egyeztesd más, hivatalos eredménnyel.
+A VIA-72 az oldal saját, rövidített összeállítása, a hivatalos kérdőívhez nem hasonlítható. Magyarországi érvényességi vizsgálatáról nem tudok, ezért az eredményt más, hivatalos VIA-pontszámokkal ne vesd össze.
 
 A mondatok a tanulás iránti szeretetet tapintják, nem a tanulás hatékonyságát. Nem mutatják, hogy hogyan tanulsz, mennyire jegyzed meg, amit tanulsz, vagy hogy jó irányba haladsz-e. Az erőssége formális és informális tanulásra is vonatkozik, a kérdőív viszont nem választja szét a kettőt. A harmadik állítás könyvekre és kurzusokra utal, ezért az olyan tanulás, amely gyakorlatban, mesterek mellett vagy beszélgetésben zajlik, könnyen alulmaradhat benne.
 
@@ -38,7 +38,7 @@ A mondatok a tanulás iránti szeretetet tapintják, nem a tanulás hatékonysá
 
 ## Honnan alakulhat ki {d}
 
-Az eredet kérdőívből nem olvasható ki, és több út is igaz lehet.
+Hogy honnan jön a tanulás szeretete, azt három állításból nem lehet megmondani, és többféle út is járható.
 
 [modell] Lehetséges útvonal az érdeklődés: a téma önmagában vonz. Másik az iskolai és otthoni élmény: ahol a tanulás sikerélménnyel, felfedezéssel járt, ott pozitív színezetet kaphatott; ahol szégyennel vagy összehasonlítással, ott az újabb tanulás elkerülendőnek tűnhetett, de felnőttként önként választott témában újra felfedezhető. A harmadik a hasznosság: sokan akkor szeretnek tanulni, ha érzik, mire jó.
 
@@ -94,19 +94,19 @@ Fenntartó kör: a tanulás megnyugtat, a nyugalomtól a cselekvést halogatod, 
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Erre a mérésre sem készült hivatalos sávhatár. Az alábbi tartományok, amelyeket a 3–15 közötti összeghez rendelek, az én saját olvasási rendszerem, és nem publikált értékek.
+Hivatalos határértéket ehhez sem találtam. A 3–15 közötti összeg három szeletét az olvasás kedvéért én jelöltem ki; közölt érték nincs mögötte.
 
-**Alacsonyabb (3–7).** A három állítás kevésbé jellemző rád. Lehet, hogy a gyakorlatból, beszélgetésből, tapasztalatból tanulsz, nem könyvből vagy kurzusról.
+**Szerény összeg (3–7).** Kevésbé ismerősek a mondatok. Lehet, hogy a gyakorlatból, beszélgetésből, tapasztalatból tanulsz, nem könyvből vagy kurzusról.
 
-**Közepes (8–11).** Bizonyos témákban kedvvel tanulsz, máshol csak szükségből.
+**Középtáv (8–11).** Egyes témákban kedvvel tanulsz, másokban csak szükségből.
 
-**Magasabb (12–15).** A tanulás az életed része. Érdemes időnként ellenőrizni, hogy mit csinálsz a megszerzett tudással.
+**Magas összeg (12–15).** A tanulás az életed természetes része. Érdemes időnként ellenőrizni, hogy mit csinálsz a megszerzett tudással.
 
 Az erősségek között elfoglalt helyed sokat elárul. A nyers szám önmagában kevés, az összehasonlítás saját magaddal (huszonnégy erősségeddel) a megbízhatóbb.
 
 ## Esetek
 
-Anna, Marci és Józsi képzeletbeli alakok. Helyzetük puszta példa, a te életed biztosan más is lehet.
+Annát, Marcit és Józsit én találtam ki, nincs mögöttük valódi személy. Életed részletei másképp alakulhatnak.
 
 ### Anna, 52 éves, újrakezdő
 
@@ -162,7 +162,7 @@ Józsi felismeri, hogy ez is tanulás, nem csak az, amit az iskola annak nevez.
 
 ## Gyakorlatok
 
-Négy lehetséges lépés, nem előírás. Ha rosszkedvet vagy túlterheltséget okoznak, vagy önsértő gondolat jelenik meg, hagyd abba, és szólj valakinek, aki közel áll hozzád.
+Négy ötlet a kipróbáláshoz, nem teendőlista. Ha lehangolnak, túlterhelnek, vagy önbántó gondolatot hoznak, állj le, és beszélj valakivel, aki közel áll hozzád.
 
 ### 1. Felidézés olvasás előtt
 
@@ -198,12 +198,12 @@ Figyeld meg, miből tanulsz a hétköznapokban: beszélgetésből, hibából, m�
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a tanulás kudarcai tartós szégyent, kedvetlenséget vagy félelmet keltenek, vagy ha az érdeklődésed minden iránt megszűnt, érdemes háziorvossal, pszichológussal beszélned. Önsértő gondolatok esetén hívhatod a 116-123-at, a Lelki Elsősegély Telefonszolgálatot; közvetlen életveszély esetén a 112-t.
+Keress fel háziorvost vagy pszichológust, ha a tanulási kudarcok állandó szégyent, félelmet vagy kedvetlenséget okoznak, vagy ha semmi iránt nem érdeklődsz már. Önbántó gondolatnál a 116-123-as Lelki Elsősegély Telefonszolgálat tud fogadni, közvetlen életveszélyben pedig a 112.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Négy forrásra építettem: a VIA-eszköz szerkezeti és érvényességi áttekintéseire (McGrath 2014, N = 458 998; McGrath 2023), a felidézésen alapuló tanulás kísérletére (Roediger és Karpicke, 2006), az idősebb felnőtteknél végzett Synapse-kísérletre (Park és mtsai, 2014), és a kíváncsiság-skála kidolgozására (Kashdan és mtsai, 2009). Kashdan és mtsai szerint a vonásszintű kíváncsiság pozitívan függ össze a személyes fejlődéssel és az élet céljával, de ez egyetemista minták korrelációja.
+[kutatás] Négy forráscsoportot használtam: a VIA-eszköz szerkezeti és érvényességi áttekintéseire (McGrath 2014, N = 458 998; McGrath 2023), a felidézésen alapuló tanulás kísérletére (Roediger és Karpicke, 2006), az idősebb felnőtteknél végzett Synapse-kísérletre (Park és mtsai, 2014), és a kíváncsiság-skála kidolgozására (Kashdan és mtsai, 2009). Kashdan és mtsai szerint a vonásszintű kíváncsiság pozitívan függ össze a személyes fejlődéssel és az élet céljával, de ez részben egyetemista minták korrelációja.
 
 [magyarázat] A két kísérlet (Roediger és Karpicke; Park és mtsai) konkrét helyzetekre vonatkozik: szövegtanulásra, illetve háromhónapos, intenzív programra. Nem a tanulás szeretetének három helyi tételére.
 
-Korlátok: három mondat kevés a részletekhez, a magyar szöveg nem ellenőrzött fordítás, a sávok saját beosztásom, és szakmai lektor nem látta. Az erősségek nem értékrendet jelentenek, a pontszám pedig nem diagnózis.
+Ami hiányzik: három mondatból nem lesz részletes kép, a magyar megfogalmazást senki sem ellenőrizte, a szeletek önkényesek, szakmai olvasója nincs. Az erősségeid nem értékrend szerint következnek, és a szám nem diagnózis.

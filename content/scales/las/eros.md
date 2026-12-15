@@ -48,7 +48,7 @@ Több útvonal lehetséges, és egyik sem biztos. [modell] Egyik a tapasztalat: 
 
 [kutatás] Egy 439 fős, 15 és 89 év közötti mintán a szerelemtípusokat a kor és az életelégedettség is magyarázta, az elégedettség azonban erősebb előrejelző volt, mint a kor (Clemente és mtsai, 2020).
 
-[magyarázat] Ez nem azt jelenti, hogy az Eros korral „kopik”, vagy hogy az elégedettebbek szenvedélyesebbek. Csak azt, hogy a szerelmi stílus és az életminőség együtt mozoghat.
+[magyarázat] Ebből nem következik, hogy az Eros az évekkel halványul, vagy hogy az elégedettek szenvedélyesebbek: a stílus és az életminőség egyszerűen együtt mozoghat.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -90,7 +90,7 @@ Az Eros mögött a felismerés és az érintettség szükséglete állhat: hogy 
 
 **Eros és Agape.** Az Eros a közös izgalmat hangsúlyozza, az Agape azt, hogy adni akarsz.
 
-**Eros és kötődési szorongás.** A kötődési szorongás a visszautasítástól való félelemről szól, az Eros a vonzalom intenzitásáról. Az ECR kérdőív (ecr.anx) más dolgot mér.
+**Eros és kötődési szorongás.** Az ECR szorongás-alskálája (ecr.anx) az elhagyástól való félelmet tapogatja, az Eros a vonzalom erejét; egyik sem helyettesíti a másikat.
 
 **Eros és szerelmi rajongás (limerencia).** Ez utóbbi egyoldalú lehet, az Eros-tételek viszont a meglévő kapcsolatról szólnak.
 
@@ -108,7 +108,7 @@ Egyik sáv sem minősít sem téged, sem a kapcsolatodat.
 
 ## Esetek
 
-Bence, Rita és Ferenc nem létező emberek; három lehetséges élethelyzetet vázolnak, a tiéd lehet egészen más.
+Bence, Rita és Ferenc fiktív szereplők, a tiéd ettől teljesen eltérhet.
 
 ### Bence, 26 éves, programozó
 
@@ -136,7 +136,7 @@ Rita tizenkét éve él a férjével. Nemrég egy közös kirándulás után azt
 
 Rita férje meglepődik, majd megkéri, hogy szombaton menjenek el újra kirándulni. Nem szerelmi nyilatkozat, csak egy kicsi, közös tervezés.
 
-[kérdés] Mikor volt utoljára olyan helyzet, amelyben újra „megláttad” a társadat?
+[kérdés] Mikor láttad utoljára új fényben a társadat?
 
 ### Ferenc, 63 éves, nyugdíjas műszerész
 
@@ -169,7 +169,7 @@ Négy kipróbálható gyakorlat. Ha valamelyik túl sok feszültséget hoz, hagy
 
 ### 1. Mi az, amit látok?
 
-*Cél:* a vonzalom és a tények szétválasztása. *Idő:* egy hét, naponta két perc.
+*Cél:* észrevenni, mi megfigyelés és mi képzelet. *Idő:* egy hét, napi két perc.
 
 Írj fel három dolgot, amit a társadban valóban megfigyeltél (viselkedés, nem benyomás), és egyet, amit csak elképzelsz róla.
 
@@ -177,7 +177,7 @@ Négy kipróbálható gyakorlat. Ha valamelyik túl sok feszültséget hoz, hagy
 
 ### 2. Az első találkozás története
 
-*Cél:* a közös történet felidézése. *Idő:* egy alkalom, tíz perc.
+*Cél:* felidézni a kezdetet. *Idő:* egyszeri tíz perc.
 
 Meséld el egymásnak, mi tetszett meg az elején. Figyeld meg, melyik mondat ma is igaz.
 
@@ -185,7 +185,7 @@ Meséld el egymásnak, mi tetszett meg az elején. Figyeld meg, melyik mondat ma
 
 ### 3. A csendes esték
 
-*Cél:* a hétköznapi összhang észrevétele. *Idő:* két hét, hetente egyszer.
+*Cél:* meglátni az összhangot a hétköznapokban. *Idő:* két hét, heti egy este.
 
 Szervezz egy estét kevés programmal, csak együttléttel. Utána egy mondatban írd le, mit éreztél.
 
@@ -193,7 +193,7 @@ Szervezz egy estét kevés programmal, csak együttléttel. Utána egy mondatban
 
 ### 4. A régi életed
 
-*Cél:* a barátságok és saját érdeklődés megőrzése. *Idő:* egy hónap, hetente egy alkalom.
+*Cél:* megőrizni a saját köreidet. *Idő:* egy hónap, heti egy program.
 
 Tarts meg egy rendszeres időpontot saját programra vagy baráti találkozóra.
 
@@ -205,6 +205,6 @@ Az erős vonzalom nem baj. Akkor fordulj szakemberhez, ha a lángolás hetek-hó
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Témánként: a Love Attitudes Scale rövid formái (Huang, 1999), a stílusok és a kapcsolati szakaszok (Hammock és Richardson, 2011), a szerelmes állapot és a stílusok (Erwin, 1999), a párkapcsolati státusz (Benfante és mtsai, 2024), az életkor és elégedettség szerepe (Clemente és mtsai, 2020), depresszió remissziójában lévők eredményei (Bingöl és mtsai, 2023), a kötődési szemlélet (Hazan és Shaver, 1987), a stílusok szimbolikus kapcsolódása (Neto, 2002: a hat stílushoz tartozó színek vizsgálata nem támasztotta alá Lee eredeti szín-analógiáját).
+[kutatás] Felhasznált munkák: a rövidített skála (Huang, 1999), a szerelmes és nem szerelmes csoportok különbsége (Erwin, 1999), a felbomlás érzelmei (Hammock és Richardson, 2011), a házasok és egyedülállók összehasonlítása (Benfante és mtsai, 2024), kor és elégedettség (Clemente és mtsai, 2020), a kötődéselmélet kiindulópontja (Hazan és Shaver, 1987), Bingöl és munkatársai (2023) nyugvó depressziójú betegeken talált alacsonyabb szenvedélyes-szerelem értéke, valamint Neto (2002) vizsgálata, amelyben a stílusokhoz rendelt színek nem igazolták Lee eredeti színanalógiáját.
 
-A fenti vizsgálatok többnyire egyetemisták vagy önkéntes online válaszolók kérdőíves adatai, csoportra vonatkoznak, és nem döntik el az okokat. A magyar változat validációját nem találtam; a fordítás helyi, a sávok megállapodások, szakmai lektorálás nem történt. A szerelemstílus nem személyiségtípus és nem értékítélet: ugyanaz az ember más kapcsolatban másként válaszolhat. Ha a téma tartós szenvedést okoz vagy önsértő gondolatod van, szólj orvosnak, pszichológusnak, vagy hívd a 116-123-at (112 közvetlen veszélynél).
+Az említett adatok egyetemisták és önkéntes online válaszolók átlagairól szólnak, ezért az okokat nem döntik el, és rád sem vonatkoznak automatikusan. Magyar validációt nem találtam, a szöveg saját fordítás, a sávok önkényesek, szakmai szemle nem volt. A szerelemstílus nem személyiségtípus és nem ítélet; más partnerrel mások lehetnek a válaszaid. Ha ez a téma hosszan bánt, vagy önsértésre gondolsz, szólj orvosnak vagy pszichológusnak, hívd a 116-123-at, azonnali veszélynél a 112-t.

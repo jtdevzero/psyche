@@ -28,7 +28,7 @@ Fontos, hogy ez a saját önbevallásod. A kritika és a jogos panasz határa ne
 
 ## Hogyan működik {d}
 
-[modell] A Gottman-modellben a kritika az első a „négy lovas” közül: a panasz átfordul a másik jellemének minősítésébe. Ilyenkor a hallgató nem a kérést hallja, hanem a támadást, ezért védekezik, ellentámad, vagy kivonul, és a kért változás elmarad.
+[modell] A Gottman-féle sorban a kritika a „négy lovas” első tagja: a panasz átfordul a másik jellemének minősítésébe. Ilyenkor a hallgató nem a kérést hallja, hanem a támadást, ezért védekezik, ellentámad, vagy kivonul, és a kért változás elmarad.
 
 [kutatás] Carrère és Gottman 124 friss házaspár tizenöt perces konfliktusbeszélgetését kódolták, és a beszélgetés első három perce hat éven belül jelezte a válást: az indulás hangulata sokat számít. Gottman és Levenson egy 73 pár követéséből álló korábbi vizsgálata szerint a szabályozatlan párok több negatív érzelmet és védekezést mutattak. Hashemi és munkatársai 780 iráni pár kérdőíves adatából hálózatelemzést készítettek a négy lovasról; ebben a megvetés volt a leginkább központi szereplő.
 
@@ -102,7 +102,7 @@ Ezek a sávok a felület saját beosztása, forrásból nem származnak. A magas
 
 **Közepes (2,5–3,4).** Kimerülten vagy feszült időszakban néha elcsúszik a kérésed a minősítés felé.
 
-**Magasabb (3,5–5,0).** Gyakran a személyt éred panaszoddal. Ez nem ítélet rólad, inkább figyelmeztetés, hogy érdemes a kérést és a hangnemet külön kezelni.
+**Magasabb (3,5–5,0).** Gyakran a személyt éred panaszoddal. Ez nem ítélet rólad, inkább jelzés, hogy érdemes a kérést és a hangnemet szétválasztani.
 
 ## Esetek
 

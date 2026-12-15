@@ -24,7 +24,7 @@ updated: 2026-12-15
 
 A helyi VIA-72 változat huszonnégy erősséget három-három állítással mér. A Kreativitás állításai: új ötleteid gyakran meglepik a többieket, élvezed az új és szokatlan gondolatokba való elmerülést, és mások kreatívnak tartanak. Ötfokú skálán jelölsz, a szélső értékek „nem” és „nagyon”, az összeg három és tizenöt között mozog. A felület az erősségeket sorba rendezi, és az első ötöt kiemeli.
 
-A tételkészlet nem a hivatalos VIA-kérdőív. Ahogy a felület is jelzi, modell-alapú rövid változatról van szó. A magyar változat validációját nem találtam, ezért nem állítom, hogy a pontszámod bármely hivatalos eredménnyel egyezne.
+Hivatalos VIA-kérdőívről itt nincs szó: az oldal maga is modell-alapú rövidítésnek nevezi. Magyar validálásról nem találtam adatot, ezért egyezést sem állítok a hivatalos eredménnyel.
 
 A három mondat egyszerre kérdez a gondolkodásmódodról és a környezeted visszajelzéséről. Nem mutatja meg, hogy tényleg alkotsz-e, hogy az ötleteid használhatók-e, és azt sem, mi mindent csinálsz másképp, mint a környezeted. Egy hangulatos héten magasabb, kimerült időszakban alacsonyabb lehet.
 
@@ -98,17 +98,17 @@ Fenntartó kör: a kritikától tartva visszatartod az ötleteid, ezért nem kap
 
 Ehhez az erősséghez nincs közölt határérték. Ha mégis szavakba öntenéd a három és tizenöt közötti összeget, három tágas sáv segíthet; ezeket én húztam meg, a kézikönyvekben nem szerepelnek.
 
-**Alacsonyabb (3–7).** A három állítás kevésbé illik rád. Ez nem hiány: lehet, hogy az ötletelés a hétköznapokban nem a te terepeted, vagy te másnak nevezed.
+**Visszafogott összeg (3–7).** Kevésbé illik rád a leírás. Ez nem hiány: lehet, hogy az ötletelés a hétköznapokban nem a te terepeted, vagy te másnak nevezed.
 
-**Közepes (8–11).** Bizonyos helyzetekben alkotsz újat, máshol a bevált út vezet.
+**Mérsékelt összeg (8–11).** Néhol újat alkotsz, máshol a bevált út vezet.
 
-**Magasabb (12–15).** Az ötletelés a mindennapjaid része, és a környezeted is észreveszi. A kérdés inkább az, mi lesz belőle: kész dolog, elmaradó vázlat vagy konfliktus.
+**Kiemelkedő összeg (12–15).** Az ötletelés a mindennapjaid része, és a környezeted is észreveszi. A kérdés inkább az, mi lesz belőle: kész dolog, elmaradó vázlat vagy konfliktus.
 
 Fontosabb, hogy hányadik helyen áll ez az erősség a saját huszonnégyes listádon, mint a nyers szám.
 
 ## Esetek
 
-Az alábbi három ember nem létezik, Bencét, Mártát és Gábort a példa kedvéért találtam ki. A te utad bármelyiktől eltérhet.
+Bence, Márta és Gábor nem valós emberek, a példa kedvéért alkottam őket. Más úton is járhatsz.
 
 ### Bence, 17 éves, gimnazista
 
@@ -164,7 +164,7 @@ Gábor mintát készít, amit az unokája szétszedhet. Közben érdemes számol
 
 ## Gyakorlatok
 
-Kísérletek, nem házi feladat. Ha bármelyik rosszkedvet hoz, vagy sötét gondolatokat indít el, tedd le, és mondd el valakinek, akire számíthatsz.
+Játékos próbák, nem házi feladat. Ha valamelyik elvesz a kedvedből vagy sötét gondolatot hív elő, hagyd, és mondd el valakinek, akire számíthatsz.
 
 ### 1. Tíz rossz ötlet
 

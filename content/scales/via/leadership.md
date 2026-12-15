@@ -40,7 +40,7 @@ A skála nem mutatja meg, jó vezető vagy-e. Nem különíti el az irányítás
 
 ## Honnan alakulhat ki {d}
 
-A kérdőív az eredetet nem mutatja meg; több útvonal is összekapcsolódhat.
+Honnan jön? Ezt a pontszám nem árulja el, és több szál egyszerre is szerepet játszhat.
 
 [modell] Az egyik útvonal a korai szerep: ha gyerekként a testvérek vagy az osztály szervezője voltál, a vezetés rutinná válhatott. A másik a kényszer: ha valakinek a családodban hirtelen át kellett vennie a gondoskodás irányítását, korán megtanulhattad a felelősséget, és ez később a vezetésben is látszhatott. A harmadik az elismerés: ha a vezetés jutalmat hozott, megerősödött.
 
@@ -90,7 +90,7 @@ Fenntartó kör: átveszed az irányítást, a többiek hagyják, te egyre több
 
 **Csapatmunka (via.teamwork).** A csapatmunka a csoporthoz tartozás öröme, a vezetés a csoport irányítása; sok jó csapattag nem vezet, és sok vezető nem jó csapattárs.
 
-**Dominancia.** Aki félelemmel tartja össze a csoportot, nem biztos, hogy ugyanezt az erősséget gyakorolja; a három tétel viszont nem választja szét a kettőt.
+**Dominancia.** A félelemre épülő irányítás más, mint amit ez az erősség jelent, de a három tételből nem derül ki, melyik van jelen.
 
 **Alázat (via.humility).** A vezetés és az alázat nem ellentétes: aki képes visszalépni, gyakran jobb vezető.
 
@@ -98,7 +98,7 @@ Fenntartó kör: átveszed az irányítást, a többiek hagyják, te egyre több
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A három sáv a 3–15-ös összeg helyi felosztása, publikált norma nincs mögötte.
+Háromféle tartomány, az app saját felosztása szerint (3–15); publikált határértékek nincsenek mögötte.
 
 **Alacsony (3–7).** Nem vágysz vezető szerepre, vagy nem hiszed, hogy követnének. Lehet, hogy inkább szakértő, támogató vagy kivitelező vagy.
 
@@ -138,7 +138,7 @@ Nóra mindig ő szervezi a programokat, de amikor jelölték az elnökségre, vi
 
 Nóra felkér egy mentort, aki visszajelzést ad, és újra jelentkezik a következő körben.
 
-[kérdés] Mit tennél, ha a cím nélkül is vezetnél?
+[kérdés] Mit vállalnál el, ha nem kellene hozzá elnöki cím?
 
 ### Judit, 55 éves, kisvállalkozó
 
@@ -153,7 +153,7 @@ Judit húsz éve vezeti a pékségét. Most át kell adnia a lányának, de nehe
 
 Judit rögzít egy átadási tervet, és vállalja, hogy az első fél évben csak kérésre szól bele.
 
-[kérdés] Mi az, amit a vezetésről el kell engedned ahhoz, hogy a következő szakaszba lépj?
+[kérdés] Melyik vezetői szerepedből lépnél ki, hogy valami új kezdődhessen?
 
 ## Kommunikációs példák
 
@@ -184,7 +184,7 @@ Válassz egy kis döntést, amit általában te hozol, és add át valakinek. Ut
 
 ### 3. Kérdés mondat előtt
 
-*Cél:* a meghallgatás gyakorlása. *Idő:* két nap.
+*Cél:* a figyelem gyakorlása. *Idő:* két nap.
 
 Mielőtt irányt mondasz, kérdezz meg egy embert, mit gondol erről, és csak aztán szólj.
 
@@ -204,4 +204,4 @@ Kérd meg egy bizalmas munkatársadat, hogy két dolgot mondjon: miben segít, m
 
 [magyarázat] Ezek a tanulmányok csoportok és minták szintjén beszélnek, a te vezetői mintádról nem. Judge és munkatársai például azt is megmutatták, hogy a barátságosság és a vezetés kapcsolata gyenge volt (r = 0,08), ezért nem érdemes minden kedves embert vezetőnek, vagy minden vezetőt kedvesnek feltételezni.
 
-A határokról még ennyit. Három tételre épül az egész, a szöveg nem szakmai fordítás, a sávokat mi húztuk meg, és pszichológus nem nézte át a fejezetet. Ítéletet nem mond ki rólad. Ha a vezetés súlya felőröl, vagy a hatalom körüli viták szétfeszítik a mindennapjaidat, ülj le valakivel, akiben megbízol, vagy keress fel egy szakembert. Ha úgy érzed, kicsúszik a lábad alól a talaj, a 116-123 lelki segélyvonalat hívhatod; azonnali veszélyben pedig a 112-t.
+Végül a határok: az egész három tételre épül, a magyar szöveg nem hivatalos fordítás, a sávok házi beosztások, pszichológus pedig nem nézte át. Minősítést nem ad. Ha a vezetés súlya felőröl, vagy a hatalmi viták a hétköznapjaidat is szétfeszítik, beszélj egy bizalmas emberrel vagy szakemberrel. Ha elfogy az erőd, a 116-123 lelki segélyvonal hívható; közvetlen veszély esetén 112.

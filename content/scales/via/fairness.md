@@ -14,11 +14,11 @@ updated: 2026-12-15
 
 [példa] A szülői értekezlet után két anya vitatkozik a folyosón, mert az egyik gyerek megint nem kapta meg ugyanazt a lehetőséget, mint a többi. Te nem vagy szülő a vitában, mégis te vagy az, aki félrehívja a tanárt, és szelíden megkérdezi: „Hogyan döntöttétek el, ki jön sorra?”
 
-[modell] A VIA-keretben az igazságosság egyszerre erény és erősség: a döntéseidnél ugyanazzal a mércével mérsz mindenkit, és nem engeded, hogy a rokonszenv vagy a haszon eltérítsen. A helyi változatban három állítás ezt méri, mindegyikre egytől ötig válaszolsz, az összeg 3 és 15 között van, és a nagyobb szám azt jelenti, hogy a mérlegelés tudatosabban vezeti a döntéseidet.
+[modell] Az igazságosság a VIA-ban erénycsoport és erősség is: olyan döntéseket hozol, ahol mindenkire ugyanaz a mérce vonatkozik, akkor is, ha az egyik fél közelebb áll hozzád. A helyi változatban három állítás ezt méri, mindegyikre egytől ötig válaszolsz, az összeg 3 és 15 között van, és a nagyobb szám azt jelenti, hogy a mérlegelés tudatosabban vezeti a döntéseidet.
 
 [magyarázat] Az összeg nem bizonyítja, hogy igazságos ember vagy, és nem is cáfolja. Csak azt tükrözi, hogyan látod magad ebben a három állításban, egy adott időszakban, a saját mércéiddel.
 
-[kérdés] Mikor éreztél utoljára megkönnyebbülést attól, hogy végre egyetlen mérce szerint döntöttek egy ügyedben? És mikor éreztél ellenkezőleg: hogy a mérce nem lát engem?
+[kérdés] Mikor könnyebbültél meg utoljára attól, hogy egy ügyedben mindenkit ugyanazzal a mércével mértek? És mikor érezted azt, hogy a mérce rád nem igaz?
 
 ## Mit mér a skála, és mit nem {d}
 
@@ -86,9 +86,9 @@ Fenntartó kör: észreveszed az egyenlőtlenséget, szólsz, mások sértődnek
 
 ## Megkülönböztetés
 
-**Csapatmunka (via.teamwork).** A csapatmunka a saját csoportodhoz fűz, az igazságosság a csoporton kívülre is kiterjed.
+**Csapatmunka (via.teamwork).** A csapatmunka a saját társaságodhoz köt, az igazságosság viszont az idegenekre is vonatkozik.
 
-**Őszinteség (via.honesty).** Az igazmondás és a méltányos elbánás külön dolog: egy őszinte ember is lehet elfogult.
+**Őszinteség (via.honesty).** Aki mindig igazat mond, még bánhat ki nem mondott kivételekkel; a két erősség nem azonos.
 
 **Sérelmi hajlam.** Ha az igazságtalanság-élmény tartósan keserűséget és bosszúvágyat szül, az nem erősség, hanem fájdalom, amelyen érdemes dolgozni.
 
@@ -162,7 +162,7 @@ Aranka megírja, miért úgy dönt, ahogy dönt, és erről előre beszél a gye
 
 ## Gyakorlatok
 
-Négy apró kísérlet, kötelező egyik sem. Ha felkavarnak vagy rossz irányba visznek, állj meg, és fordulj valakihez, akiben megbízol.
+Négy ötlet a kipróbáláshoz. Ha bármelyik felkavar, hagyd, és keress egy embert, akire számíthatsz.
 
 ### 1. Egy hét igazságtalansága
 
@@ -190,11 +190,11 @@ Válassz egy helyzetet, ahol elosztasz valamit (idő, pénz, figyelem), és írd
 
 ### 4. Kimondott kérdés
 
-*Cél:* a hallgatás megtörése. *Idő:* egy beszélgetés.
+*Cél:* a hallgatás oldása. *Idő:* egyetlen beszélgetés.
 
 Mondd ki egy kérdés formájában azt, amit igazságtalannak érzel: „Hogyan jutottunk erre a felosztásra?”
 
-*Vigyázz:* ha a másik fél fenyegetően reagál, hagyd abba, és kérj segítséget.
+*Vigyázz:* ha a válasz fenyegető, lépj vissza, és keress támaszt.
 
 ## Szakirodalom és korlátok {d}
 

@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] A szomszéd kocsit akar eladni neked, a hirdetés remek, az ár is jó. Te nem mondasz igent és nemet sem: felírsz három kérdést, utánanézel a típus ismert hibáinak, és megkérdezel egy szerelőt. Hétvégén már úgy döntesz, hogy nem veszed meg, és nem is bánod.
 
-[modell] Az Ítélőképesség a VIA-felosztásban a kritikus, minden oldalt mérlegelő gondolkodás. A helyi kérdőívben három állításra felelsz egytől ötig, mindegyik a döntés előtti alaposságról, a több oldalú vizsgálatról és az elhamarkodott ítélet kerüléséről szól. Összegük 3 és 15, megfordított tétel nincs, és a magasabb szám azt jelzi, hogy ezek a mondatok többnyire igazak rád.
+[modell] A VIA-ban az Ítélőképesség a kritikus, több oldalról mérlegelő gondolkodás neve. Itt három mondatot pontozol egytől ötig: a döntés előtti alaposságról, a kérdések több oldaláról és az elhamarkodott ítéletek kerüléséről. Az összeg 3–15, egyiket sem kell fordítva számolni, és a nagyobb érték az ismerősebb működést jelenti.
 
 [magyarázat] A szám a saját képedről szól, nem arról, hogy ténylegesen jól döntesz-e. Bárki hiheti magát alaposnak, és mindenkit megtévesztenek a rövidítő gondolati utak.
 
@@ -22,9 +22,9 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-A VIA-72 helyi változatában ez az erősség három állításból áll: alaposan végiggondolod a dolgokat a döntés előtt, meg tudod vizsgálni egy kérdés több oldalát, és nem hozol elhamarkodott ítéleteket. A válaszok skálája a „nem”-től a „nagyon”-ig tart, az összeg három és tizenöt között lehet.
+A VIA-72 helyi változatában ide három állítás tartozik: alaposan végiggondolod a dolgokat a döntés előtt, meg tudod vizsgálni egy kérdés több oldalát, és nem hozol elhamarkodott ítéleteket. A válaszok skálája a „nem”-től a „nagyon”-ig tart, az összeg három és tizenöt között lehet.
 
-Ez a tételkészlet nem a hivatalos VIA-Inventory, a felület is modell-alapú rövid változatnak nevezi. Magyar validációjára nem találtam adatot, így az eredményt a hivatalos eszközével nem érdemes összevetni.
+A tételek nem a hivatalos VIA-Inventory sorai; a felület maga is modell-alapú, rövid változatként jelöli őket. Magyar érvényességi vizsgálatot nem találtam, így a számot ne mérd a hivatalos eredményekhez.
 
 Három önbevalláson alapuló mondat más, mint egy gondolkodási teszt. Toplak és mtsai (2011) a Kognitív Reflexió Tesztről (CRT) azt találták, hogy teljesítménymérés lévén a heurisztikák és torzítások feladataiban jobban jelezte előre az eredményt, mint a gondolkodási szokásokra vonatkozó önbeszámolók, és mint a végrehajtó funkciók mérései. A skála ezért azt mutatja, minek tartod magad, nem azt, hogyan teljesítesz egy konkrét döntési helyzetben.
 
@@ -38,7 +38,7 @@ Három önbevalláson alapuló mondat más, mint egy gondolkodási teszt. Toplak
 
 ## Honnan alakulhat ki {d}
 
-Az eredet kérdőívből nem olvasható ki, és egyszerre több útvonal is igaz lehet.
+Az eredetet a kérdőív nem fedi fel; néhány együtt élő útvonalat érdemes végiggondolni.
 
 [modell] Egyik lehetséges útvonal az alkat: aki természetesen óvatosabb, kevésbé sodródik az első benyomással. Másik az otthoni és iskolai minta: ahol a „miért gondolod ezt?” kérdés természetes volt, ott a mérlegelés megszokottá válhatott; ahol az azonnali engedelmesség, ott a felnőtt kora is megtanulhatta, hogy a kétkedés kockázatos. A harmadik az élmény: egy rosszul sikerült döntés után sokan tanulnak meg lassabban dönteni.
 
@@ -96,19 +96,19 @@ Fenntartó kör: a túlelemzés időt emészt, az idő nyomást teremt, a nyomá
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az oldal erre az erősségre nem közöl értelmezési küszöböt. Az alábbi felosztás az én javaslatom a 3–15-ös összeg olvasásához, nem hivatalos érték.
+Az erősséghez az oldal nem ad értelmezési küszöböt. Az alábbi három szakasz az én javaslatom, hogy hogyan olvasd a 3–15-ös összeget; hivatalos érték nem áll mögötte.
 
-**Alacsonyabb (3–7).** A három állítás kevésbé fedi a működésedet. Lehet, hogy gyorsan, ösztönből döntesz, ami bizonyos helyzetben előny.
+**Szerényebb összeg (3–7).** Kevésbé hasonlít rád ez a leírás. Lehet, hogy gyorsan, ösztönből döntesz, ami bizonyos helyzetben előny.
 
-**Közepes (8–11).** A fontos kérdésekben mérlegelsz, a kisebbekben a gyors döntés is megteszi.
+**Középső tartomány (8–11).** A fontos kérdésekben mérlegelsz, a kisebbekben a gyors döntés is megteszi.
 
-**Magasabb (12–15).** A legtöbb döntés előtt végiggondolod a lehetőségeket. Érdemes figyelni arra, hogy mikor válik ez túl hosszúvá.
+**Magasabb összeg (12–15).** A legtöbb döntés előtt végiggondolod a lehetőségeket. Érdemes figyelni arra, hogy mikor válik ez túl hosszúvá.
 
 Fontos különbség: az, hogy jónak ítéled az ítélőképességed, nem garancia a jó döntésre. A felület rangsora a saját huszonnégy erősséged viszonyát mutatja, nem mások fölé vagy alá sorol.
 
 ## Esetek
 
-Levente, Nóra és Pál kitalált alakok; semelyikük sem valódi személy. A helyzetek illusztrációk, a tiéd lehet egészen más.
+Levente, Nóra és Pál kitalált szereplők, a helyzetük csak szemléltetés. Lehet, hogy a tiéd egészen másról szól.
 
 ### Levente, 35 éves, projektvezető
 
@@ -164,7 +164,7 @@ Pál elfogadja, hogy az új módszert kisebb parcellán kipróbálja, mielőtt n
 
 ## Gyakorlatok
 
-Kipróbálható ötletek, egyik sem kötelező. Ha szorongást fokoznak vagy önsértő gondolatot hoznak elő, félretehetők, és érdemes valakivel beszélned, akiben megbízol.
+Ezek ötletek, nem előírások. Ha valamelyik növeli a szorongásod vagy önsértő gondolatot ébreszt, tedd félre, és beszélj valakivel, akiben megbízol.
 
 ### 1. A másik oldal három érve
 
@@ -200,12 +200,12 @@ Egy várható eseményre mondj százalékot, mennyire tartod valószínűnek, ma
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a döntések előtti tépelődés egyre több időt visz, rontja az alvásod, vagy hetek óta kényszeres aggodalom tölti ki a napjaidat, beszélj pszichológussal vagy háziorvossal. Ha úgy érzed, nem akarsz tovább élni, vagy bántanád magad, hívd a 116-123-as számot, a Lelki Elsősegély Telefonszolgálatot. Közvetlen veszélyben a 112 hívható.
+Ha a döntések előtti tépelődés egyre több időt visz el, az alvásod is megsínyli, vagy hetek óta aggodalom tölti ki a napjaidat, érdemes pszichológushoz vagy háziorvoshoz fordulnod. Ha nem akarsz tovább élni, vagy fáj, hogy bántanád magad, a 116-123-as Lelki Elsősegély Telefonszolgálat hívható. Azonnali veszélyben a 112 a szám.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet két forráspárra épül: a VIA-eszköz szerkezetét és érvényességét áttekintő McGrath-munkákra (2014, N = 458 998; 2023), valamint a döntések és ítéletek kutatására, Toplak és mtsai (2011) reflexiós tesztjére és Mellers és mtsai (2015) előrejelzési tornáira. McGrath (2014) szerint a VIA-skálák szerkezete többdimenziós lehet, és az eredeti hat erényes beosztás nem minden elemzésben igazolódott.
+[kutatás] A fejezet két forráscsoportot használ: a VIA-eszköz szerkezetét és érvényességét áttekintő McGrath-munkákra (2014, N = 458 998; 2023), valamint a döntések és ítéletek kutatására, Toplak és mtsai (2011) reflexiós tesztjére és Mellers és mtsai (2015) előrejelzési tornáira. McGrath (2014) szerint a VIA-skálák szerkezete többdimenziós lehet, és az eredeti hat erényes beosztás nem minden elemzésben igazolódott.
 
 [magyarázat] Mellers és mtsai (2015) kutatása egyes szakértői feladatokról szól, Toplak és mtsai (2011) vizsgálata pedig laboratóriumi, jól körülírt feladatokról. Egyik sem a három helyi tétel érvényességét méri.
 
-A fejezet szűk korlátai: három tétel egyszerűsített kép, a magyar megfogalmazás nem ellenőrzött, a három tartomány saját beosztás, és szakmai lektor nem olvasta. Az erősségek nem versenyeznek egymással, a pontszám pedig nem diagnózis.
+Mire ne használd: három tétel durva kép, a magyar szöveg ellenőrizetlen, a szeletek tőlem származnak, szakember nem nézte át. Az erősségek nem versenyeznek, a szám nem diagnózis.

@@ -22,7 +22,7 @@ Ez a gátlás gyakran védő szerepű, ezért nem hiba és nem „elfojtás”. 
 
 ## Mit mér a skála, és mit nem {d}
 
-A SIS2 tizenöt állításból áll (29–39., majd 42–45.), négyfokú válaszokkal: 1 „nagyon nem”, 4 „nagyon igen”. Fordított tétel nincs, az átlag 1 és 4 között mozog. A tételek három csoportba rendezhetők: külső zavar (meghallanak, bárki beléphet, nyomot hagyunk), következmény (terhesség, fertőzés, védekezés hiánya) és kapcsolati, erkölcsi biztonság (a partner érzelmi készenléte, bizonytalan reakciója, kényszer érzése, erkölcsileg kétes helyzet, a heves konfliktus).
+Tizenöt tétel tartozik ide (a kérdőívben a 29–39. és a 42–45. sorszámúak). Négy válasz közül választasz, az „1” a „nagyon nem”, a „4” a „nagyon igen”; visszafordított tétel nincs, az átlag 1 és 4 közé esik. A tételek három csoportba rendezhetők: külső zavar (meghallanak, bárki beléphet, nyomot hagyunk), következmény (terhesség, fertőzés, védekezés hiánya) és kapcsolati, erkölcsi biztonság (a partner érzelmi készenléte, bizonytalan reakciója, kényszer érzése, erkölcsileg kétes helyzet, a heves konfliktus).
 
 [kutatás] A skálát Janssen és munkatársai 2002-ben 408 férfi adatain dolgozták ki, két további mintán (459 és 313 férfi) ellenőrizték. A lengyel változat vizsgálatában (Nowosielski és mtsai, 498 férfi) a SIS2 az életkorral nem mutatott összefüggést, csak gyenge kapcsolatot a kockázatos szexuális viselkedéssel.
 
@@ -36,11 +36,11 @@ A működés egyszerű: figyelem és értékelés. Az agy átnézi a helyzetet (
 
 [kutatás] Janssen és mtsai laboratóriumi kísérletében (40 férfi) az alacsony SIS2-csoport a fenyegető filmekre erősebb nemi választ adott, mint a magas, a veszélytelen anyagra viszont nem volt különbség. Bancroft és munkatársai kérdőíves vizsgálataiban az alacsony SIS2 több védekezés nélküli, kockázatos szexszel járt együtt, mind meleg, mind heteroszexuális férfiaknál.
 
-[magyarázat] Ezek alapján a SIS2 védőfunkciója valószínű, de csoportátlagról van szó, és egy laboratóriumi helyzet sem azonos a valódi együttléttel.
+[magyarázat] Így a SIS2 védő szerepe elfogadható feltevés, de átlagokból következik, és egy laboratóriumi helyiség nem a hálószoba.
 
 ## Honnan alakulhat ki {d}
 
-A tizenöt tételből nem olvasható ki, hogy nálad mi alakította ki ezt a fékezést. Több magyarázat is lehetséges, és egymást erősíthetik.
+Hogy nálad mi hozta létre ezt a fékezést, a válaszokból nem látszik. Sok magyarázat elképzelhető, és ezek összeadódhatnak.
 
 [modell] Az egyik az alkat és a vérmérséklet: aki általában óvatosabb, a kockázatokat érzékenyebben veszi észre. A második a tanulás: egy kellemetlen helyzet (rajtakapás, nem kívánt terhesség miatti rémület, megszégyenítés) mélyen megjegyződhet. A harmadik az értékrend és a nevelés: ahol a szexről szigorú szabályokat tanultál, az erkölcsi jelzések erősebben működhetnek. A negyedik a mostani élethelyzet: kisgyerek a szomszéd szobában, vékony fal, bizonytalan kapcsolat.
 
@@ -95,11 +95,11 @@ A SIS2 jellemzően idegen helyen, vékony falak közt, kisgyerek mellett, védek
 
 **SIS2 és SIS1.** A SIS1 azt kérdezi, mi lesz, ha nem tudok jól „teljesíteni”; a SIS2 azt, mi lehet a helyzet következménye. Az előbbi belső, az utóbbi külső fék.
 
-**SIS2 és szexuális erkölcsi szorongás.** A skála nem a „bűntudatot” méri, hanem azt, hogy a helyzet erkölcsi vagy gyakorlati kockázata hűti-e az izgalmat. A kettő összefügghet, de nem azonos.
+**SIS2 és bűntudat.** A skála nem a megbánást vagy a szégyent kérdezi, hanem azt, hogy egy helyzet gyakorlati vagy erkölcsi kockázata visszaveszi-e az izgalmat. Lehet közük egymáshoz, de nem ugyanazt jelentik.
 
 **SIS2 és kötődési szorongás.** Ha a partner érzelmi állapota körüli bizonytalanság a legerősebb tétel, érdemes a kötődési skálákat is megnézni.
 
-**Szexuális működési zavar.** A magas SIS2 nem jelent zavart, az alacsony nem zárja ki. A skála nem diagnosztizál.
+**Működési probléma.** Magas SIS2-érték nem bizonyít semmit, alacsony sem zár ki semmit: ez nem diagnosztikai eszköz.
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -107,7 +107,7 @@ A három tartomány helyi segédlet, nem szakirodalmi küszöb: 1,0–2,0 átlag
 
 **Alacsonyabb átlag.** A külső körülmények ritkán hűtik le az izgalmadat. Ez lehet felszabadultság, de érdemes ellenőrizni, hogy a védekezésről és a másik érzéseiről azért gondoskodsz-e.
 
-**Közepes átlag.** Bizonyos helyzetek (idegen hely, bizonytalan partner) megfognak, mások nem. A legtöbb ember ebben a tartományban van.
+**Közepes átlag.** Néhány szituáció (idegen hely, bizonytalan partner) leállít, másokban nem érzed a fékhatást. Itt a körülmények és a hangulat együtt dönt.
 
 **Magasabb átlag.** A körülmények és a következmények jelentős mértékben befolyásolják az izgalmadat. Ez többnyire gondosság, amely támogatandó, és csak akkor teher, ha a feltételek már rendben vannak, a fék mégis marad. Ilyenkor a beszélgetés, a körülmények átalakítása vagy szakember bevonása segíthet.
 
@@ -194,7 +194,7 @@ Válassz egyet a listáról, amit meg tudsz változtatni (zárható ajtó, zene,
 
 *Cél:* kölcsönös biztonság. *Idő:* egy beszélgetés.
 
-Mondd el a partnerednek, mi kell neked a biztonságérzethez, és kérdezd meg, mi kell neki.
+Mondd el a partnerednek, mitől érzed magad biztonságban, és kérdezd meg tőle ugyanezt.
 
 *Vigyázz:* ha nemet mond, az is érvényes válasz.
 
@@ -208,10 +208,10 @@ Amikor érzed, hogy visszahúzódik a vágyad, állj meg, és kérdezd meg magad
 
 ## Mikor érdemes segítséget kérni?
 
-Szexuálterapeutával, pszichológussal vagy orvossal érdemes beszélni, ha a következményektől való félelem hónapok óta uralja az együttléteket, ha egy korábbi bántó élmény hat vissza, ha a fertőzéstől való aggodalom már nyugtalanítóvá vált, vagy ha a kapcsolatodban kényszert vagy nyomást élsz át. Ha kilátástalannak érzed a helyzetet, vagy eszedbe jut, hogy ártanál magadnak, hívd a 116-123-as Lelki Elsősegély számot, közvetlen veszélyben pedig a 112-t.
+Ha a baj lehetőségétől való félelem hónapok óta átszövi az intim helyzeteket, ha egy régi rossz tapasztalat még mindig visszahat, ha a fertőzéstől való aggodalom nem enged el, vagy ha a kapcsolatodban nyomás vagy kényszer van, szexuálterapeuta, pszichológus vagy orvos tud segíteni. Ha reménytelenséget érzel, vagy önsértés gondolata merül fel, a 116-123 Lelki Elsősegély vonalon beszélhetsz valakivel; azonnali veszélyben a 112 a megoldás.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Az írás Janssen és mtsai skálafejlesztésére és laboratóriumi vizsgálatára (2002a, 2002b), a kettős kontroll modellre (Bancroft és Janssen 2000; Bancroft és mtsai 2009; Janssen és Bancroft 2023), Bancroft és mtsai kockázatvállalási vizsgálataira (2003 meleg, 2004 heteroszexuális férfiak), a lengyel adaptációra (Nowosielski és mtsai 2021) és Carpenter és mtsai női mintájára épül. A 2009-es áttekintésnek csak a címét ellenőriztem.
+[kutatás] Támaszkodtam a skála két 2002-es közleményére (fejlesztés, illetve laboratóriumi próba), a kettős kontroll modell áttekintéseire (2000, 2009, 2023), a kockázatvállalásról szóló két vizsgálatra (meleg férfiak 2003, heteroszexuális férfiak 2004), a lengyel kipróbálásra és egy női mintán végzett elemzésre. A 2000-es és a 2009-es cikknek csak a címét néztem meg, ezért csak az elmélet megnevezésére használom.
 
-Ezek csoportátlagok, többségük fiatal, önként jelentkező férfiaktól származik. A SIS2 nem jósolja meg, hogy lesz-e bármilyen nehézséged, és nem is diagnózis. A magyar szöveg házi fordítás, magyar viszonyítási adat nincs hozzá, a sávok helyi megállapodások. Orvosi vagy szexuálterápiás vizsgálatot nem helyettesít.
+Az eredmények átlagok, főként fiatal, önként jelentkező férfiakról. A SIS2-pontszámból nem következik, hogy bármilyen problémád lesz vagy nem lesz, és nem diagnózis. A fordítás házi, magyar összehasonlító adatot nem találtam, a tartományok az oldal saját megállapodásai, és szakorvosi vagy terapeutai vizsgálat helyett nem használható.

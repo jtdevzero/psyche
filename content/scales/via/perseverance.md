@@ -14,17 +14,17 @@ updated: 2026-12-15
 
 [példa] A szakdolgozatod harmadik fejezeténél jársz, a témavezető már másodszor kéri vissza átírásra. A laptopot becsuknád, de másnap reggel mégis előveszed, és kijavítasz két bekezdést. Nem lelkesedésből, hanem mert elkezdted, és szeretnéd befejezni.
 
-[modell] A VIA-ban a kitartás az a karaktererősség, amely a megkezdett dolgok végigviteléhez kell, akadályok és lassú haladás mellett is. A helyi változat három állítással méri: befejezed-e, amit elkezdtél, feladod-e könnyen akadályoknál, és kitartó vagy-e akkor is, ha lassan megy. Mindegyiket 1-től 5-ig értékeled, az összeg 3 és 15 között van.
+[modell] A karaktererősségek között a kitartás a lezárásé: ami elindult, az érjen is célba, még ha út közben akadály jön, vagy lassú a menet. A helyi kérdések: befejezed-e, amibe belekezdtél; feladod-e könnyen az akadálynál; és bírod-e akkor is, ha vontatottan halad. Öt fok, három tétel, 3–15 pont.
 
-[magyarázat] A magas szám arról szól, hogy hajlamos vagy kitartani, nem arról, hogy érdemes is. Néha a bölcs lépés a feladás, és erre a három tétel nem kérdez rá.
+[magyarázat] A magas szám arról szól, hogy hajlamos vagy kitartani, nem arról, hogy érdemes is. Néha a bölcs lépés a feladás, és erre a három tétel nem kérdez rá. Aki jól választ célt, és időben engedi el a kilátástalant, alacsonyabb számot is kaphat, mégis nagyon is kitartó lehet.
 
 [kérdés] Mit fejeztél be nemrég, ami valójában már nem is érdekelt?
 
 ## Mit mér a skála, és mit nem {d}
 
-A skála három állításból áll: „Amit elkezdek, azt befejezem”, „Nem adom fel könnyen, még akadályok esetén sem”, és „Kitartó vagyok, akkor is, ha lassan halad”. Fordított tétel nincs, ötfokú a skála, az összeg 3 és 15 közötti. A felületen a kitartás a huszonnégy erősség rangsorában jelenik meg.
+A skála három állításból áll: „Amit elkezdek, azt befejezem”, „Nem adom fel könnyen, még akadályok esetén sem”, és „Kitartó vagyok, akkor is, ha lassan halad”. Egyiket sem kell megfordítani; az ötfokú válaszok összege 3 és 15 között van, és a felület a huszonnégy erősség közé rendezve mutatja.
 
-A repó VIA-változata rövidített, helyi, nem hivatalos tételkészlet; a VIA-IS hivatalos kérdőívével való egyezést nem állítom, a magyar fordítás validációját nem találtam. A nagy mintás vizsgálatok (McGrath, 2014; 458 998 felnőtt) a hosszabb eredeti eszköz szerkezetéről szólnak, és jelzik, hogy az egyes skálák nem teljesen egydimenziósak.
+Az itteni VIA-sor házi rövidítés, nem a hivatalos eszköz; azzal való azonosságot nem állítok, a magyar fordítás validálását pedig nem találtam. McGrath (2014) 458 998 felnőtt válaszain a hosszú eredetit elemezte, és az egyes skálák tartalmi egységességét is megkérdőjelezte.
 
 Ami a skálából nem derül ki: miért tartasz ki, vagy mikor lenne jobb elengedni. Nem különbözteti meg a kitartást a makacsságtól, a belső szenvedélyt a kötelességtől, és nem mér szenvedélyt. Duckworth és Quinn (2009) grit-skálája hasonló, de nyolc tételes, és két faktorból áll; a kitartás ettől külön erősség a VIA-ban, ezért a két pontszámot ne tekintsd azonosnak.
 
@@ -32,7 +32,7 @@ Ami a skálából nem derül ki: miért tartasz ki, vagy mikor lenne jobb elenge
 
 [modell] A kitartás körforgásában van egy induló lendület, egy unalmas vagy nehéz középső szakasz, majd egy döntés: tovább, átalakítva tovább, vagy lezárás. A kitartó ember a középső szakaszban a tényleges haladásra figyel, nem az érzésre. Ha a cél személyesen fontos, a fáradtság elviselhetőbb.
 
-[kutatás] Duckworth és mtsai (2007) a gritet a hosszú távú célok iránti kitartásként és szenvedélyként írták le, és több vizsgálatban a teljesítmény előrejelzőjének találták. Credé és mtsai (2017) 88 független mintát (66 807 fő) összegző metaanalízise szerint a grit csak mérsékelten korrelál a teljesítménnyel, nagyon erősen a lelkiismeretességgel, és főleg az erőfeszítés kitartása tűnik hasznosnak.
+[kutatás] Duckworth és mtsai (2007) a gritet a hosszú távú célok iránti kitartásként és szenvedélyként írták le, és több mintán a sikerkimenetek varianciájának átlagosan 4%-át magyarázta. Credé és mtsai (2017) 88 független mintát (66 807 fő) összegző metaanalízise szerint a grit csak mérsékelten korrelál a teljesítménnyel, nagyon erősen a lelkiismeretességgel, és főleg az erőfeszítés kitartása tűnik hasznosnak.
 
 [kutatás] Jachimowicz és mtsai (2018) szerint a grit-skála valójában inkább a kitartást fogja meg, a szenvedély hozzáadása pedig előrejelzi a teljesítményt: 127 vizsgálat metaanalízisében az effektusok nagyobbak voltak ott, ahol a résztvevők szenvedélyesebbek voltak a területen.
 
@@ -40,7 +40,7 @@ Ami a skálából nem derül ki: miért tartasz ki, vagy mikor lenne jobb elenge
 
 ## Honnan alakulhat ki {d}
 
-A kérdőív nem mutatja meg, nálad honnan ered, és az útvonalak keveredhetnek.
+Hogy nálad honnan jön a kitartás, azt a számból nem lehet kiolvasni; a lehetséges forrásai összefonódhatnak.
 
 [kutatás] Vukasović és Bratko (2015) metaanalízise szerint a személyiségvonások örökölhetősége átlagosan körülbelül 40%, ami azt jelenti, hogy a vonásoknak van alkati része. Rimfeld és mtsai (2016) kiterjedt ikervizsgálata az erőfeszítés kitartására 37%-os örökölhetőséget talált. Az átlag azonban nem mondja meg, a tied mekkora részben alkati.
 
@@ -88,7 +88,7 @@ Fenntartó kör: a kitartás elismerést ad, az elismerés megerősíti, és egy
 
 **Grit (grit.PE).** Hasonló tartalom, de más skála és más tételkészlet; ne vedd azonosnak.
 
-**Önszabályozás.** A viselkedés irányítása a kitartás alapja lehet, de nem azonos vele.
+**Önszabályozás.** Az impulzusok fékezése segítheti a kitartást, de más erősség.
 
 **Makacsság.** A makacsság a változtatás nélküli ragaszkodás, a kitartás az értékes cél melletti állhatatosság.
 
@@ -158,11 +158,11 @@ Pál elkezd betanítani egy fiatalabb kollégát.
 - Főnöknek: „Ezt még végigviszem, de szeretném, ha megbeszélnénk, mi a reális határidő.”
 - Párodnak: „Kitartok, de ma szükségem van egy pihenőre.”
 - Barátnak: „Kérlek, kérdezz rá, hogy haladok, de ne nyomj.”
-- Önmagadnak: „Nem kell most eldöntenem. Egy lépést még megteszek.”
+- Önmagadnak: „A végső döntés ráér, ma csak egy szakaszt csinálok meg.”
 
 ## Gyakorlatok
 
-Néhány lehetséges kísérlet, egyik sem kötelező. Ha elnyom vagy kimerít, hagyd abba, és kérj segítséget.
+Kipróbálható apróságok, kötelező egyik sem. Ha nyomnak, vagy kimerítenek, tedd félre őket, és szólj valakinek.
 
 ### 1. Napi legkisebb lépés
 
@@ -204,4 +204,4 @@ Gondolj egy elengedett dologra, és írd le, mit adott, mit vett el.
 
 [magyarázat] Ezért a kitartás önmagában nem kívánatos: a rugalmas elengedés is erősség. A kitartás és a grit kapcsolatát a VIA-skálára csak óvatosan lehet átvinni.
 
-A skála három tétel, a magyar változat validációját nem találtam, a tartományok helyi megállapodások, a fejezet nem szakmai átnézésű. Tartós kimerültség, érdektelenség vagy az önhajszolás elviselhetetlen terhe esetén pszichológus segíthet. Ha nagyon rossz éjszakád van, a 116-123 (Lelki Elsősegély) fogad; közvetlen veszélynél 112.
+Három tétel kevés a mélységhez; magyar validációt nem találtam, a tartományok házi határok, szakember nem lektorálta. Ha az állandó hajtás kimerít, vagy semmi nem érdekel már, pszichológus segíthet. Elviselhetetlen pillanatban tárcsázhatod a 116-123-at (Lelki Elsősegély), közvetlen veszélyben a 112-t.
