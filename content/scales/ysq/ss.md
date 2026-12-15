@@ -136,7 +136,7 @@ A sémát gyakran csak kívülről, a környezet jelzéséből lehet észrevenni
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az átlag 1 és 6 közé esik; a 2,7-es és 4,3-as sávhatár a felület helyi konvenciója, nem közölt klinikai érték.
+Hat fokú skálán átlagolunk, a sávok (2,7 és 4,3) házi beosztások, nem klinikai határok.
 
 **Alacsony.** Tudsz segíteni, és tudod a saját szükségleteidet is képviselni. Ez nem jelenti, hogy sosem áldozol: a választás a tiéd.
 
@@ -314,4 +314,4 @@ Amikor bűntudatot érzel, kérdezd meg: valóban ártottam valakinek? Mi a legr
 
 [kutatás] A fejezet két alapműre épül: a korlátlan kommunióról szóló elméleti áttekintésre (1998) és a korlátlan kommunió és a kommunió megkülönböztetését vizsgáló négy kísérleti tanulmányra (1998). Mindkettő a sémától független fogalmat ír le, a kapcsolat értelmezés. Az eredmények nem mutatnak ok-okozati irányt.
 
-Mit nem tud ez a fejezet? Szakember nem olvasta át, diagnózist nem ad, a sávok nem klinikai határértékek, az eredetről írt rész pedig feltevés. Ha a gondoskodás miatt hosszan kimerült vagy lehangolt vagy, testi tüneteid vannak, esetleg önsértő gondolatok kerülnek elő, kérj segítséget háziorvostól, pszichológustól vagy valakitől, akiben bízol. A 116-123-as Lelki Elsősegély Telefonszolgálat éjjel-nappal hívható, közvetlen veszélyben a 112.
+Ez a szöveg nem helyettesíti a szakembert: nem lektorálták, diagnózist nem ad, a sávok nem klinikai küszöbök, az eredetről írtak feltevések. Ha a gondoskodás miatt hosszan kimerült vagy lehangolt vagy, testi tüneteid vannak, vagy önsértő gondolat jön, fordulj háziorvoshoz, pszichológushoz vagy bizalmas emberhez. A 116-123 (Lelki Elsősegély) éjjel-nappal hívható, közvetlen veszélyben a 112.

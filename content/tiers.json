@@ -3,31 +3,31 @@
  "scales": {
   "ecr.anx": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: ECR-R"
   },
   "ecr.avd": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: ECR-R"
   },
   "smi.vuln": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: SMI"
   },
   "smi.angry": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: SMI"
   },
   "smi.impulsive": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: SMI"
   },
@@ -45,7 +45,7 @@
   },
   "smi.detached": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: SMI"
   },
@@ -69,13 +69,13 @@
   },
   "smi.punitive": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: SMI"
   },
   "smi.demanding": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: SMI"
   },
@@ -1479,13 +1479,13 @@
   },
   "kotodes.anx": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: Kötődési mélytérkép"
   },
   "kotodes.avo": {
    "tier": "A",
-   "status": "bevezető",
+   "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: Kötődési mélytérkép"
   }

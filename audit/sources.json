@@ -1,8 +1,8 @@
 {
  "generatedOn": "2026-12-15",
  "networkRan": true,
- "total": 90,
- "verified": 90,
+ "total": 131,
+ "verified": 131,
  "mismatched": 0,
  "notRun": 0,
  "sources": {
@@ -1571,6 +1571,744 @@
    "yearMatch": true,
    "titleOverlap": 1,
    "detail": "Szerző és cím egyezik, az év egyezik (2026)."
+  },
+  "fraley2000": {
+   "label": "Fraley és mtsai · An item response theory analysis of self-report measures of adult attachment",
+   "type": "Mérőeszköz-vizsgálat",
+   "ref": "10707340",
+   "kind": "pubmed",
+   "storedYear": 2000,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "An item response theory analysis of self-report measures of adult attachment.",
+    "firstAuthor": "Fraley RC",
+    "year": "2000",
+    "journal": "J Pers Soc Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2000)."
+  },
+  "fraley2003": {
+   "label": "Fraley és Spieker · Are infant attachment patterns continuously or categorically distributed? A taxometric analysis of strange situation behavior",
+   "type": "Empirikus vizsgálat",
+   "ref": "12760508",
+   "kind": "pubmed",
+   "storedYear": 2003,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Are infant attachment patterns continuously or categorically distributed? A taxometric analysis of strange situation behavior.",
+    "firstAuthor": "Fraley RC",
+    "year": "2003",
+    "journal": "Dev Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2003)."
+  },
+  "fraley2011": {
+   "label": "Fraley és mtsai · Patterns of stability in adult attachment: an empirical test of two models of continuity and change",
+   "type": "Követéses vizsgálat",
+   "ref": "21707199",
+   "kind": "pubmed",
+   "storedYear": 2011,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Patterns of stability in adult attachment: an empirical test of two models of continuity and change.",
+    "firstAuthor": "Fraley RC",
+    "year": "2011",
+    "journal": "J Pers Soc Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2011)."
+  },
+  "fraley2019": {
+   "label": "Fraley és Roisman · The development of adult attachment styles: four lessons",
+   "type": "Áttekintés",
+   "ref": "29510301",
+   "kind": "pubmed",
+   "storedYear": 2019,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The development of adult attachment styles: four lessons.",
+    "firstAuthor": "Fraley RC",
+    "year": "2019",
+    "journal": "Curr Opin Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2019)."
+  },
+  "mikulincer2012": {
+   "label": "Mikulincer és Shaver · An attachment perspective on psychopathology",
+   "type": "Áttekintés",
+   "ref": "22294997",
+   "kind": "pubmed",
+   "storedYear": 2012,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "An attachment perspective on psychopathology.",
+    "firstAuthor": "Mikulincer M",
+    "year": "2012",
+    "journal": "World Psychiatry"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2012)."
+  },
+  "zhang2022": {
+   "label": "Zhang és mtsai · The relationship between adult attachment and mental health: A meta-analysis",
+   "type": "Metaanalízis",
+   "ref": "36201836",
+   "kind": "pubmed",
+   "storedYear": 2022,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The relationship between adult attachment and mental health: A meta-analysis.",
+    "firstAuthor": "Zhang X",
+    "year": "2022",
+    "journal": "J Pers Soc Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2022)."
+  },
+  "hadden2014": {
+   "label": "Hadden és mtsai · Relationship duration moderates associations between attachment and relationship quality: meta-analytic support for the temporal adult romantic attachment model",
+   "type": "Metaanalízis",
+   "ref": "24026179",
+   "kind": "pubmed",
+   "storedYear": 2014,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Relationship duration moderates associations between attachment and relationship quality: meta-analytic support for the temporal adult romantic attachment model.",
+    "firstAuthor": "Hadden BW",
+    "year": "2014",
+    "journal": "Pers Soc Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2014)."
+  },
+  "dozier1992": {
+   "label": "Dozier és Kobak · Psychophysiology in attachment interviews: converging evidence for deactivating strategies",
+   "type": "Empirikus vizsgálat (50 egyetemista)",
+   "ref": "1446563",
+   "kind": "pubmed",
+   "storedYear": 1992,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Psychophysiology in attachment interviews: converging evidence for deactivating strategies.",
+    "firstAuthor": "Dozier M",
+    "year": "1992",
+    "journal": "Child Dev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (1992)."
+  },
+  "berant2005": {
+   "label": "Berant és mtsai · Rorschach correlates of self-reported attachment dimensions: dynamic manifestations of hyperactivating and deactivating strategies",
+   "type": "Empirikus vizsgálat (72 felnőtt)",
+   "ref": "15639770",
+   "kind": "pubmed",
+   "storedYear": 2005,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Rorschach correlates of self-reported attachment dimensions: dynamic manifestations of hyperactivating and deactivating strategies.",
+    "firstAuthor": "Berant E",
+    "year": "2005",
+    "journal": "J Pers Assess"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2005)."
+  },
+  "ran2018": {
+   "label": "Ran és Zhang · The neural correlates of attachment style during emotional processing: an activation likelihood estimation meta-analysis",
+   "type": "Metaanalízis (12 képalkotó vizsgálat)",
+   "ref": "29733250",
+   "kind": "pubmed",
+   "storedYear": 2018,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The neural correlates of attachment style during emotional processing: an activation likelihood estimation meta-analysis.",
+    "firstAuthor": "Ran G",
+    "year": "2018",
+    "journal": "Attach Hum Dev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2018)."
+  },
+  "koelen2015": {
+   "label": "Koelen és mtsai · Insecure attachment strategies are associated with cognitive alexithymia in patients with severe somatoform disorder",
+   "type": "Keresztmetszeti vizsgálat (128 beteg)",
+   "ref": "26060261",
+   "kind": "pubmed",
+   "storedYear": 2015,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Insecure attachment strategies are associated with cognitive alexithymia in patients with severe somatoform disorder.",
+    "firstAuthor": "Koelen JA",
+    "year": "2015",
+    "journal": "Int J Psychiatry Med"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2015)."
+  },
+  "roisman2002": {
+   "label": "Roisman és mtsai · Earned-secure attachment status in retrospect and prospect",
+   "type": "23 éves követéses vizsgálat",
+   "ref": "12146743",
+   "kind": "pubmed",
+   "storedYear": 2002,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Earned-secure attachment status in retrospect and prospect.",
+    "firstAuthor": "Roisman GL",
+    "year": "2002",
+    "journal": "Child Dev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2002)."
+  },
+  "roisman2007": {
+   "label": "Roisman, Fraley és Belsky · A taxometric study of the Adult Attachment Interview",
+   "type": "Taxometriai elemzés (504 interjú)",
+   "ref": "17484579",
+   "kind": "pubmed",
+   "storedYear": 2007,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "A taxometric study of the Adult Attachment Interview.",
+    "firstAuthor": "Roisman GI",
+    "year": "2007",
+    "journal": "Dev Psychol"
+   },
+   "authorMatch": null,
+   "yearMatch": true,
+   "titleOverlap": 0.63,
+   "detail": "Szerző és cím egyezik, az év egyezik (2007)."
+  },
+  "luyten2015": {
+   "label": "Luyten és Fonagy · The neurobiology of mentalizing",
+   "type": "Elméleti áttekintés",
+   "ref": "26436580",
+   "kind": "pubmed",
+   "storedYear": 2015,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The neurobiology of mentalizing.",
+    "firstAuthor": "Luyten P",
+    "year": "2015",
+    "journal": "Personal Disord"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2015)."
+  },
+  "fonagy2009": {
+   "label": "Fonagy és Luyten · A developmental, mentalization-based approach to the understanding and treatment of borderline personality disorder",
+   "type": "Elméleti áttekintés",
+   "ref": "19825272",
+   "kind": "pubmed",
+   "storedYear": 2009,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "A developmental, mentalization-based approach to the understanding and treatment of borderline personality disorder.",
+    "firstAuthor": "Fonagy P",
+    "year": "2009",
+    "journal": "Dev Psychopathol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2009)."
+  },
+  "eubanks2018": {
+   "label": "Eubanks, Muran és Safran · Alliance rupture repair: A meta-analysis",
+   "type": "Metaanalízis",
+   "ref": "30335462",
+   "kind": "pubmed",
+   "storedYear": 2018,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Alliance rupture repair: A meta-analysis.",
+    "firstAuthor": "Eubanks CF",
+    "year": "2018",
+    "journal": "Psychotherapy (Chic)"
+   },
+   "authorMatch": null,
+   "yearMatch": true,
+   "titleOverlap": 0.63,
+   "detail": "Szerző és cím egyezik, az év egyezik (2018)."
+  },
+  "luyten2024": {
+   "label": "Luyten és mtsai · The role of mentalizing in psychological interventions in adults: Systematic review and recommendations for future research",
+   "type": "Szisztematikus áttekintés",
+   "ref": "38262188",
+   "kind": "pubmed",
+   "storedYear": 2024,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The role of mentalizing in psychological interventions in adults: Systematic review and recommendations for future research.",
+    "firstAuthor": "Luyten P",
+    "year": "2024",
+    "journal": "Clin Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2024)."
+  },
+  "lobbestael2005": {
+   "label": "Lobbestael és mtsai · Schema modes and childhood abuse in borderline and antisocial personality disorders",
+   "type": "Empirikus vizsgálat (klinikai minta)",
+   "ref": "15953584",
+   "kind": "pubmed",
+   "storedYear": 2005,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Schema modes and childhood abuse in borderline and antisocial personality disorders.",
+    "firstAuthor": "Lobbestael J",
+    "year": "2005",
+    "journal": "J Behav Ther Exp Psychiatry"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2005)."
+  },
+  "mertens2020": {
+   "label": "Mertens és mtsai · Schema modes mediate the effect of emotional abuse in childhood on the differential expression of personality disorders",
+   "type": "Empirikus vizsgálat (útelemzés)",
+   "ref": "32278927",
+   "kind": "pubmed",
+   "storedYear": 2020,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Schema modes mediate the effect of emotional abuse in childhood on the differential expression of personality disorders.",
+    "firstAuthor": "Mertens Y",
+    "year": "2020",
+    "journal": "Child Abuse Negl"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2020)."
+  },
+  "reinhard2022": {
+   "label": "Reinhard és mtsai · Loneliness is associated with maladaptive schema modes in patients with persistent depressive disorder",
+   "type": "Keresztmetszeti vizsgálat",
+   "ref": "35930869",
+   "kind": "pubmed",
+   "storedYear": 2022,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Loneliness is associated with maladaptive schema modes in patients with persistent depressive disorder.",
+    "firstAuthor": "Reinhard MA",
+    "year": "2022",
+    "journal": "J Psychiatr Res"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2022)."
+  },
+  "bamelis2014": {
+   "label": "Bamelis és mtsai · Results of a multicenter randomized controlled trial of the clinical effectiveness of schema therapy for personality disorders",
+   "type": "Randomizált kontrollált vizsgálat",
+   "ref": "24322378",
+   "kind": "pubmed",
+   "storedYear": 2014,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Results of a multicenter randomized controlled trial of the clinical effectiveness of schema therapy for personality disorders.",
+    "firstAuthor": "Bamelis LL",
+    "year": "2014",
+    "journal": "Am J Psychiatry"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2014)."
+  },
+  "dunne2018": {
+   "label": "Dunne és mtsai · The role of aggression-related early maladaptive schemas and schema modes in aggression in a prisoner sample",
+   "type": "Empirikus vizsgálat (fogvatartott minta)",
+   "ref": "29368395",
+   "kind": "pubmed",
+   "storedYear": 2018,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The role of aggression-related early maladaptive schemas and schema modes in aggression in a prisoner sample.",
+    "firstAuthor": "Dunne AL",
+    "year": "2018",
+    "journal": "Aggress Behav"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2018)."
+  },
+  "lewis2021": {
+   "label": "Lewis és mtsai · Assessing Schema Modes Using Self- and Observer-Rated Instruments: Associations With Aggression",
+   "type": "Empirikus vizsgálat (forenzikus minta)",
+   "ref": "31303102",
+   "kind": "pubmed",
+   "storedYear": 2021,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Assessing Schema Modes Using Self- and Observer-Rated Instruments: Associations With Aggression.",
+    "firstAuthor": "Lewis D",
+    "year": "2021",
+    "journal": "J Interpers Violence"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2021)."
+  },
+  "lobbestael2009": {
+   "label": "Lobbestael és mtsai · Effects of induced anger in patients with antisocial personality disorder",
+   "type": "Kísérleti vizsgálat",
+   "ref": "19171078",
+   "kind": "pubmed",
+   "storedYear": 2009,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Effects of induced anger in patients with antisocial personality disorder.",
+    "firstAuthor": "Lobbestael J",
+    "year": "2009",
+    "journal": "Psychol Med"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2009)."
+  },
+  "kjaervik2024": {
+   "label": "Kjærvik és Bushman · A meta-analytic review of anger management activities that increase or decrease arousal: What fuels or douses rage?",
+   "type": "Metaanalízis",
+   "ref": "38518585",
+   "kind": "pubmed",
+   "storedYear": 2024,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "A meta-analytic review of anger management activities that increase or decrease arousal: What fuels or douses rage?",
+    "firstAuthor": "Kjærvik SL",
+    "year": "2024",
+    "journal": "Clin Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2024)."
+  },
+  "odean2025": {
+   "label": "O'Dean és mtsai · The associations and effects of mindfulness on anger and aggression: A meta-analytic review",
+   "type": "Metaanalízis",
+   "ref": "40222147",
+   "kind": "pubmed",
+   "storedYear": 2025,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The associations and effects of mindfulness on anger and aggression: A meta-analytic review.",
+    "firstAuthor": "O'Dean SM",
+    "year": "2025",
+    "journal": "Clin Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2025)."
+  },
+  "oliva2023": {
+   "label": "Oliva és mtsai · The association between anger rumination and emotional dysregulation in borderline personality disorder: A review",
+   "type": "Áttekintés",
+   "ref": "37348655",
+   "kind": "pubmed",
+   "storedYear": 2023,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The association between anger rumination and emotional dysregulation in borderline personality disorder: A review.",
+    "firstAuthor": "Oliva A",
+    "year": "2023",
+    "journal": "J Affect Disord"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2023)."
+  },
+  "bushman2001": {
+   "label": "Bushman és mtsai · Do people aggress to improve their mood? Catharsis beliefs, affect regulation opportunity, and aggressive responding",
+   "type": "Kísérleti vizsgálatok",
+   "ref": "11474722",
+   "kind": "pubmed",
+   "storedYear": 2001,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Do people aggress to improve their mood? Catharsis beliefs, affect regulation opportunity, and aggressive responding.",
+    "firstAuthor": "Bushman BJ",
+    "year": "2001",
+    "journal": "J Pers Soc Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2001)."
+  },
+  "moffitt2011": {
+   "label": "Moffitt és mtsai · A gradient of childhood self-control predicts health, wealth, and public safety",
+   "type": "Követéses kohorszvizsgálat",
+   "ref": "21262822",
+   "kind": "pubmed",
+   "storedYear": 2011,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "A gradient of childhood self-control predicts health, wealth, and public safety.",
+    "firstAuthor": "Moffitt TE",
+    "year": "2011",
+    "journal": "Proc Natl Acad Sci U S A"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2011)."
+  },
+  "amlung2019": {
+   "label": "Amlung és mtsai · Delay Discounting as a Transdiagnostic Process in Psychiatric Disorders: A Meta-analysis",
+   "type": "Metaanalízis",
+   "ref": "31461131",
+   "kind": "pubmed",
+   "storedYear": 2019,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Delay Discounting as a Transdiagnostic Process in Psychiatric Disorders: A Meta-analysis.",
+    "firstAuthor": "Amlung M",
+    "year": "2019",
+    "journal": "JAMA Psychiatry"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2019)."
+  },
+  "cyders2008": {
+   "label": "Cyders és Smith · Emotion-based dispositions to rash action: positive and negative urgency",
+   "type": "Elméleti áttekintés",
+   "ref": "18954158",
+   "kind": "pubmed",
+   "storedYear": 2008,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Emotion-based dispositions to rash action: positive and negative urgency.",
+    "firstAuthor": "Cyders MA",
+    "year": "2008",
+    "journal": "Psychol Bull"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2008)."
+  },
+  "arntz2005": {
+   "label": "Arntz és mtsai · An experimental test of the schema mode model of borderline personality disorder",
+   "type": "Kísérleti vizsgálat",
+   "ref": "16004961",
+   "kind": "pubmed",
+   "storedYear": 2005,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "An experimental test of the schema mode model of borderline personality disorder.",
+    "firstAuthor": "Arntz A",
+    "year": "2005",
+    "journal": "J Behav Ther Exp Psychiatry"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2005)."
+  },
+  "yakin2026": {
+   "label": "Yakın és mtsai · Schema modes as mechanisms of change in treating borderline personality disorder: A model replication study",
+   "type": "Másodelemzés kezelési vizsgálat adatain",
+   "ref": "41265075",
+   "kind": "pubmed",
+   "storedYear": 2026,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Schema modes as mechanisms of change in treating borderline personality disorder: A model replication study.",
+    "firstAuthor": "Yakın D",
+    "year": "2026",
+    "journal": "J Behav Ther Exp Psychiatry"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2026)."
+  },
+  "hunter2004": {
+   "label": "Hunter és mtsai · The epidemiology of depersonalisation and derealisation. A systematic review",
+   "type": "Szisztematikus áttekintés",
+   "ref": "15022041",
+   "kind": "pubmed",
+   "storedYear": 2004,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The epidemiology of depersonalisation and derealisation. A systematic review.",
+    "firstAuthor": "Hunter EC",
+    "year": "2004",
+    "journal": "Soc Psychiatry Psychiatr Epidemiol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2004)."
+  },
+  "yang2022": {
+   "label": "Yang és mtsai · The Prevalence of Depersonalization-Derealization Disorder: A Systematic Review",
+   "type": "Szisztematikus áttekintés",
+   "ref": "35699456",
+   "kind": "pubmed",
+   "storedYear": 2022,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Prevalence of Depersonalization-Derealization Disorder: A Systematic Review.",
+    "firstAuthor": "Yang J",
+    "year": "2023",
+    "journal": "J Trauma Dissociation"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2023)."
+  },
+  "chawla2007": {
+   "label": "Chawla és Ostafin · Experiential avoidance as a functional dimensional approach to psychopathology: an empirical review",
+   "type": "Empirikus áttekintés",
+   "ref": "17674402",
+   "kind": "pubmed",
+   "storedYear": 2007,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Experiential avoidance as a functional dimensional approach to psychopathology: an empirical review.",
+    "firstAuthor": "Chawla N",
+    "year": "2007",
+    "journal": "J Clin Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2007)."
+  },
+  "gross2003": {
+   "label": "Gross és John · Individual differences in two emotion regulation processes: implications for affect, relationships, and well-being",
+   "type": "Empirikus vizsgálat (5 tanulmány)",
+   "ref": "12916575",
+   "kind": "pubmed",
+   "storedYear": 2003,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Individual differences in two emotion regulation processes: implications for affect, relationships, and well-being.",
+    "firstAuthor": "Gross JJ",
+    "year": "2003",
+    "journal": "J Pers Soc Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2003)."
+  },
+  "lobbestael2008": {
+   "label": "Lobbestael és mtsai · An empirical test of schema mode conceptualizations in personality disorders",
+   "type": "Empirikus vizsgálat (489 fő)",
+   "ref": "18460405",
+   "kind": "pubmed",
+   "storedYear": 2008,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "An empirical test of schema mode conceptualizations in personality disorders.",
+    "firstAuthor": "Lobbestael J",
+    "year": "2008",
+    "journal": "Behav Res Ther"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2008)."
+  },
+  "gilbert2004": {
+   "label": "Gilbert és mtsai · Criticizing and reassuring oneself: An exploration of forms, styles and reasons in female students",
+   "type": "Empirikus vizsgálat (246 egyetemista nő)",
+   "ref": "15005905",
+   "kind": "pubmed",
+   "storedYear": 2004,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Criticizing and reassuring oneself: An exploration of forms, styles and reasons in female students.",
+    "firstAuthor": "Gilbert P",
+    "year": "2004",
+    "journal": "Br J Clin Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2004)."
+  },
+  "hill2016": {
+   "label": "Hill és Curran · Multidimensional Perfectionism and Burnout: A Meta-Analysis",
+   "type": "Metaanalízis",
+   "ref": "26231736",
+   "kind": "pubmed",
+   "storedYear": 2016,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Multidimensional Perfectionism and Burnout: A Meta-Analysis.",
+    "firstAuthor": "Hill AP",
+    "year": "2016",
+    "journal": "Pers Soc Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2016)."
+  },
+  "stoeber2006": {
+   "label": "Stoeber és Otto · Positive conceptions of perfectionism: approaches, evidence, challenges",
+   "type": "Áttekintő tanulmány",
+   "ref": "17201590",
+   "kind": "pubmed",
+   "storedYear": 2006,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Positive conceptions of perfectionism: approaches, evidence, challenges.",
+    "firstAuthor": "Stoeber J",
+    "year": "2006",
+    "journal": "Pers Soc Psychol Rev"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2006)."
   }
  }
 }

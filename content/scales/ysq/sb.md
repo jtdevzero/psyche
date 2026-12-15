@@ -132,13 +132,15 @@ A fenntartó kör: az alkalmazkodás békét ad, de felgyűlik az elfojtott igé
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az átlag 1 és 6 között mozog. A 2,7 és 4,3 közti sávhatár a platform saját megállapodása, nem közölt klinikai küszöb.
+Az eredményt a tételek átlaga adja (1–6). Hogy hol húzódnak a sávok, azt a felület döntötte el; ez nem külső mérce.
 
 **Alacsony.** Többnyire ki tudod mondani, mit szeretnél, és el tudod viselni az ellenkezést. Ez nem jelenti, hogy sosem alkalmazkodsz: a választás a tiéd.
 
 **Közepes.** Van, ahol könnyen kiállsz magadért, máshol (család, munkahely) elakadsz. Érdemes megkeresni, melyik helyzetben és kivel a legerősebb a gát.
 
 **Magas.** A mások szerinti élet és a lenyelt igény sokszor eldönti a napodat. Ez nem jellemhiba és nem diagnózis; jelzés arra, hogy kis lépésekben érdemes gyakorolni az igények kimondását.
+
+A sávok olvasásánál hasznos külön megnézni a tételek eloszlását is. Két ember kaphat azonos átlagot úgy, hogy az egyiknél minden tétel közepesen igaz, a másiknál néhány tétel nagyon, a többi alig. Az elsőnél általános alkalmazkodó stílusról lehet szó, a másodiknál egy-két konkrét kapcsolatról (például a szülőhöz vagy a főnökhöz fűződőről), ahol a nemet mondás különösen nehéz. Ezért érdemes a legmagasabbra értékelt állításokat külön is végignézni, és megkeresni, kihez vagy melyik helyzethez kötődnek. Ha a magas tételek egyetlen kapcsolathoz tartoznak, a változtatás is elkezdhető ott, kicsiben, a többi területet békén hagyva.
 
 ## A nemet mondás fokozatai
 
@@ -186,7 +188,7 @@ A változás ritkán csak belső munka: a környezet is hozzászokott a régi mi
 
 ## Esetek
 
-Mindhárom történet kitalált; valós személyre nem utal. Egy-egy lehetséges mintát mutatnak, a te életed ettől eltérhet.
+Nóra, Gábor és Ilka képzelt szereplők; nem élő emberek. Három lehetséges kimenetel, a tiéd más is lehet.
 
 ### Nóra, 33 éves, adminisztrátor
 
@@ -294,4 +296,4 @@ Idézz fel egy helyzetet, amelyben csendben dühös voltál. Írd le, mi volt fo
 
 [kutatás] A fejezet négy áttekintésre épül: a túlvédő nevelés és a korai sémák kapcsolatáról (16 cikk), az intruzív nevelés és a fiatalok tüneteinek összefüggéséről (231 vizsgálat), a szülői pszichológiai kontroll és a szociális szorongás kapcsolatáról (36 vizsgálat) és a korai sémák és a depresszió összefüggéséről (24 vizsgálat). Mindegyik csoportszintű, nagyrészt keresztmetszeti vagy visszaemlékezésen alapuló adat, és az okok irányát nem döntik el.
 
-Mire jó ez a fejezet, és mire nem? Saját szerkesztésű, szakmailag nem lektorált összefoglaló: diagnózist nem ad, a sávhatárok pedig nem klinikai értékek. Ha félelem miatt engedsz, ha bántanak vagy fenyegetnek, vagy ha az elfojtott érzések mellé reménytelenség vagy önsértő gondolat társul, keress meg egy háziorvost, pszichológust vagy bizalmas embert. A Lelki Elsősegély Telefonszolgálat (116-123) bármikor hívható, közvetlen veszélyben a 112.
+Fontos határ: a szöveget nem szakember írta át, és nem is diagnosztikai eszköz. Ha félelemből engedsz, ha bántanak vagy fenyegetnek, vagy a visszatartott érzések mellé reménytelenség vagy önsértő gondolat társul, keress háziorvost, pszichológust vagy bizalmas embert. Bármikor hívható a 116-123 (Lelki Elsősegély), közvetlen veszélyben a 112.

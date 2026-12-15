@@ -134,13 +134,15 @@ Az átlag mellett érdemes megnézni, mely tételeknél jelöltél magas érték
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az eredmény 1 és 6 közötti átlag. A 2,7-es és 4,3-as határ az oldal saját konvenciója, nem közölt klinikai érték.
+Az átlag 1 és 6 közé esik, a sávok (2,7 és 4,3) a felület saját döntései, nem közölt küszöbök.
 
 **Alacsony.** A jót és a rosszat általában egyensúlyban látod. Ez nem jelenti, hogy sosem aggódsz, csak azt, hogy a negatívum nem uralja a figyelmedet.
 
 **Közepes.** Bizonyos területeken (pénz, egészség, kapcsolatok) a borúlátás erősebb. Érdemes megnézni, hol és milyen helyzetben.
 
 **Magas.** A rossz várakozás sokszor eldönti a napod hangulatát és a döntéseidet. Nem jellemhiba, nem diagnózis: arra utal, hogy a figyelem egyensúlyát érdemes gyakorolni, szükség esetén szakember társaságában.
+
+A sávokat érdemes az idővel is összevetni: ha két-három hónap múlva újra kitöltöd a kérdőívet, a változás többet mond, mint egyetlen szám. Egy rossz hét vagy egy terhelt időszak felfelé viheti a pontszámot anélkül, hogy a tartós beállítódásod megváltozott volna. Ezért a magasabb eredményt ne ítéletként olvasd, hanem kiindulópontként: kérdezd meg magadtól, mely helyzetekben vagy napszakokban erősödik a borúlátó szűrő, és mi segít, hogy kicsit enyhüljön.
 
 ## A figyelem átállítása
 
@@ -312,4 +314,4 @@ Naponta egyszer, amikor valami jó történik, állj meg egy percre, és figyeld
 
 [kutatás] Két metaanalízisre támaszkodtam: az egyik a rágódást hasonlította össze depressziós és bipoláris zavarban (12 vizsgálat, 2071 fő), a másik a sémák és a depresszió kapcsolatát vizsgálta fiataloknál (24 vizsgálat). Csoportszintű adatok, az ok-okozati irányt nem döntik el. A rágódás nem egyenlő a negativizmus sémával, és a pontszám betegséget nem jelez.
 
-A szöveg határai: saját szerkesztés, szakmai lektorálás nélkül; nem állít diagnózist, a sávok nem klinikai küszöbök. Ha heteken át lehangolt vagy reménytelen vagy, romlik az alvásod, az étvágyad vagy a munkád, esetleg önsértő gondolatok jönnek, kérj segítséget háziorvostól, pszichológustól vagy valakitől, akiben bízol. A 116-123-as Lelki Elsősegély Telefonszolgálat éjjel-nappal hívható, közvetlen veszélyben a 112.
+Mit érdemes még tudni? A szöveg saját szerkesztésű, szakember nem lektorálta, diagnózist nem mond, a sávok nem klinikai küszöbök. Ha heteken át lehangolt, reménytelen vagy, romlik az alvásod, az étvágyad vagy a munkád, vagy önsértő gondolat jön, szólj háziorvosnak, pszichológusnak vagy bizalmas embernek. A 116-123 (Lelki Elsősegély) éjjel-nappal hívható, közvetlen veszélyben a 112.
