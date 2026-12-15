@@ -2,6 +2,16 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.17 – Minőségkapu (2026-12-15)
+
+- **Tartalom:** 60+ fejezet keret- és záró szövegei átírva; a közös szöveg minden fejezetnél 10% alatt van (legmagasabb 9,6%, oldalszinten 7,7%), a szint-minimum 248/248.
+- **Pontosítás:** a „Validált skála” fejlécek helyett „az eredeti skála validált · a helyi fordítás nem validált”; a `bands.mjs`-ből kikerült az alá nem támasztott Velten-hivatkozás.
+- **Technika:** új `tools/stamp-sw.mjs`: a service worker gyorsítótár-neve a fájlok hash-éből jön, a CI `--check`-kel ellenőriz; a hivatkozott helyi modulok mind szerepelnek az asset-listában.
+- **Forrásellenőrzés:** a fejezetek forráslábléce kiírja az automatikus PubMed-egyeztetés dátumát.
+- **Tisztítás:** a tévesen követett `node_modules` hivatkozás törölve.
+- **Tervek:** `docs/TELJESSEG-TERV.md`; döntések: egyszemélyes platform, nincs felolvasó mód.
+- **Nem ellenőrzött:** szakmai átnézés nincs, a 116-123 és 112 számok hivatalos forrásból nem ellenőrzöttek, a magyar validálás nem ellenőrzött.
+
 ## 10.16 – Eredményvizualizáció és mind a 248 skála fejezete (2026-12-15)
 
 - **Dizájn:** új `src/ui/result-board.mjs`: YSQ 5 tartományos áttekintő, csoportosított lollipop sorok, radar (rejtett táblázattal), kötődési négyzet, legerősebb/leggyengébb jelzések, kisméretű idősor-panelek (csak azonos skálán), a részeredmény-nézet kártyarácsa; a fejezetek „kapcsolódó” hálója. Az `style.css` új 10.16 blokkjai mindkét témára AA-kontraszttal.
