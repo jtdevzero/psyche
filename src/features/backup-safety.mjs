@@ -1,6 +1,7 @@
 // 10.50 · Mentés-biztonság a Beállításokban: utolsó mentés ideje, emlékeztető kapcsolója, tartós tárhely kérése (csak gombnyomásra),
 // mentés megosztása a rendszer megosztás-lapján (ha a böngésző tudja), különben letöltés. Lusta modul: csak a Beállítások nézetben töltődik.
 // Az utolsó mentés ideje eszközszintű localStorage kulcs (nem része a mentésnek), lásd reminders.mjs. Nincs hálózati küldés.
+/* global File */
 import {esc} from '../core/format.mjs'
 import {backupDevice,markBackup,BK50_DAYS} from './reminders.mjs'
 const MB50=1048576,DAY50=86400000
