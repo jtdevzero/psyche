@@ -36,10 +36,12 @@ jobs:
           node tests/result-board-test.mjs
           node tests/timeline-test.mjs
           node tests/use-test.mjs
+          node tests/states-test.mjs
           node tests/reader-test.mjs
           node tests/scoring-golden-test.mjs
           node tests/band-limit-test.mjs
           node tests/crisis-matrix-test.mjs
+          node tests/contrast-test.mjs
           node tests/lazy-chapters-test.mjs
           node tests/perf-budget-test.mjs
           node tests/check-live-test.mjs
@@ -60,6 +62,7 @@ jobs:
           node tests/browser-therapist-task-test.mjs
           node tests/browser-ysq-extra-test.mjs
           node tests/browser-result-test.mjs
+          node tests/browser-states-test.mjs
           node tests/browser-reader-test.mjs
           node tests/browser-use-test.mjs
           node tests/browser-i18n-test.mjs

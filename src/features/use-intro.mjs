@@ -33,4 +33,4 @@ useMod40i.introView=({main,done})=>{
  mountIntro(main.querySelector('#intro40'),{done})
  main.querySelector('#intro40h').focus()
 }
-useMod40i.mountIntro=mountIntro
+useMod40i.mountIntro=({el,done})=>mountIntro(el,{done})
