@@ -1,8 +1,8 @@
 # PSYCHE – kiadási ellenőrzés
 
-59 adatlap, 177 naplókérdés. 46 adatlap saját fordítást jelez.
+63 adatlap, 189 naplókérdés. 49 adatlap saját fordítást jelez.
 
-Mind az 59 kérdőívnél nyitott a felhasználási feltételek és a magyar változat független szakmai ellenőrzése. A jelzések az adatlap szövegéből származnak. A jelzés hiánya nem igazol engedélyt vagy validálást. A technikai próbákhoz futtasd a node check.mjs parancsot.
+Mind a 63 kérdőívnél nyitott a felhasználási feltételek és a magyar változat független szakmai ellenőrzése. A jelzések az adatlap szövegéből származnak. A jelzés hiánya nem igazol engedélyt vagy validálást. A technikai próbákhoz futtasd a node check.mjs parancsot.
 
 | Kérdőív | Tétel | Kérdés a naplóhoz | Változat az adatlap szerint | Ellenőrzési jelzés |
 |---|---:|---:|---|---|
@@ -14,6 +14,7 @@ Mind az 59 kérdőívnél nyitott a felhasználási feltételek és a magyar vá
 | YSQ-L · Korai sémák | 244 | 3 | Young & Brown, 244 tétel, 1–6; saját fordítás, tételenként még nem ellenőrzött. | Saját fordítás, Tételes ellenőrzés hiányzik |
 | SMI · Séma-módok | 65 | 3 | Young és mtsai (2007) alapján, 65 tétel, 1–6; saját fordítás, tételenként még nem ellenőrzött. | Saját fordítás, Tételes ellenőrzés hiányzik |
 | SSSS · Szexuális önkép | 27 | 3 | Andersen, Cyranowski & Espindle (1999), 27 melléknév; saját fordítás, tételenként még nem ellenőrzött. | Saját fordítás, Tételes ellenőrzés hiányzik |
+| SCCS · Énkép-tisztaság | 12 | 3 | Campbell és mtsai (1996), 12 tétel, 1–5, átlag; a tételek a Lodi-Smith és Roberts (2010) közléséből; saját magyar fordítás. | Nincs külön jelzés |
 | SIS/SES · Duál kontroll | 45 | 3 | Bancroft & Janssen (2002) alapján, 45 tétel, 1–4; saját fordítás, tételenként még nem ellenőrzött. | Saját fordítás, Tételes ellenőrzés hiányzik |
 | IIEF-15 · Férfi funkció | 15 | 3 | Rosen és mtsai (1997), 15 tétel; saját fordítás, tételenként még nem ellenőrzött. | Saját fordítás, Tételes ellenőrzés hiányzik |
 | PEDT · Ejakuláció | 5 | 3 | Symonds és mtsai (2007), 5 tétel; saját fordítás, tételenként még nem ellenőrzött. | Saját fordítás, Tételes ellenőrzés hiányzik |
@@ -62,6 +63,9 @@ Mind az 59 kérdőívnél nyitott a felhasználási feltételek és a magyar vá
 | LOT-R · Optimizmus | 10 | 3 | Scheier, Carver & Bridges (1994), 10 tétel (6 pontozott + 4 töltelék), 0–24; saját fordítás. | Saját fordítás |
 | GQ-6 · Hála | 6 | 3 | McCullough, Emmons & Tsang (2002), 6 tétel, 6–42; saját fordítás. | Saját fordítás |
 | BPNSFS · Alapszükségletek | 24 | 3 | Chen és mtsai (2015), 24 tétel, 6 alskála, 1–5; saját fordítás. | Saját fordítás |
+| MSPSS · Észlelt társas támogatás | 12 | 3 | Zimet és mtsai (1988), 12 tétel, 3 alskála, 1–7 átlag; saját fordítás, a tételszöveg nyílt hozzáférésű közleményekből ellenőrizve. | Saját fordítás |
+| CSI-4 · Párkapcsolati elégedettség | 4 | 3 | Funk & Rogge (2007), 4 tétel, 0–21; saját fordítás, a tételszöveg nyílt hozzáférésű közleményekből ellenőrizve. | Saját fordítás |
+| WIF/FIW · Munka–család konfliktus | 10 | 3 | Netemeyer, Boles & McMurrian (1996), 2×5 tétel, 1–7 átlag; saját fordítás, a tételszöveg nyílt hozzáférésű közleményekből ellenőrizve. | Saját fordítás |
 | AUDIT · Alkoholfogyasztás | 10 | 3 | WHO, Babor és mtsai (2001), 10 tétel, 0–40; saját fordítás. | Saját fordítás |
 | SAS-SV · Telefonhasználat | 10 | 3 | Kwon és mtsai (2013), 10 tétel, 10–60; saját fordítás (a közösségi média általánosítva). | Saját fordítás |
 | BSCS · Önkontroll | 13 | 3 | Tangney, Baumeister & Boone (2004), 13 tétel, 1–5; saját fordítás. | Saját fordítás |
