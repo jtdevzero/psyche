@@ -91,7 +91,7 @@ The value drops where sleep, load or relationships tip out of balance: deadlines
 
 ## Low, medium and high score {d}
 
-The interface uses four bands (on the 0–100 scale): 28 and below very low, 29–48 low, 49–72 medium, above 73 good well-being. Screening values suggested in the literature exist as well, but I did not check them in the PubMed abstract, and there is no Hungarian norm data behind them, so the bands are for orientation only. Not a diagnosis.
+The interface uses four bands (on the 0–100 scale): 28 and below very low, 29–48 low, 49–72 medium, above 73 good well-being. Screening values suggested in the literature exist as well, but they are not source-checked, and there is no Hungarian norm data behind them, so the bands are for orientation only. Not a diagnosis.
 
 **Very low (28 and below).** Over the past two weeks you have hardly had any good spirits, calm or energy. This doesn't mean you are ill, but it does mean it is worth asking for help: you can talk to a family doctor, a psychologist or a person you trust. Ask about the PHQ-9 as well, and don't stay alone with this.
 

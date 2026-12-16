@@ -72,7 +72,7 @@ Zajos környezet, értesítések, hosszú ülés, fáradtság, vita. Fenntartó 
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az alábbi három sáv ennek az oldalnak a saját felosztása; publikált határérték nincs mögötte, magyar normaadatot pedig nem találtam.
+Az alábbi három sáv helyi felosztás, nem validált sáv; publikált határérték nincs mögötte, magyar normaadatot pedig nem találtam.
 
 **Alacsony (2,0 alatt).** Nehezen vagy ritkán irányítod a figyelmed a testedre. Lehet gyakorlathiány, de lehet, hogy a kérdéses szituációk (zaj, fájdalom) nehezek. **Közepes (2,0–3,5).** Csendes helyzetben megy, zavaró környezetben nehezebb. **Magas (3,5 fölött).** Általában tudsz a testre irányítani és ott maradni. Ha emellett az Észrevevés alacsony, érdemes megnézni, hogy a figyelem nem túl elméleti-e.
 

@@ -67,7 +67,7 @@ In der Nacht, in einer einsamen Situation, nach einer Nachricht über eine Krank
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Nach dem Umpolen der drei Items bedeutet eine höhere Zahl weniger Sorge. Die Bereichsgrenzen wurden für diese Oberfläche gezogen und lassen sich nicht als klinische Werte zitieren.
+Nach dem Umpolen der drei Items bedeutet eine höhere Zahl weniger Sorge. Die Bereichsgrenzen sind lokale Vereinbarungen, keine validierten Bereiche, und lassen sich nicht als klinische Werte zitieren.
 
 **Niedrig (unter 2,0).** Körpersignale bringen dich oft aus der Fassung, und es fällt dir schwer, sie loszulassen. **Mittel (2,0–3,5).** Bei manchen Signalen bist du ruhig, bei anderen nicht; es lohnt sich zu beobachten, welche die Ausnahmen sind. **Hoch (über 3,5).** Du erträgst unangenehme Empfindungen meist ruhig. Wenn du daneben ein ärztliches Symptom meidest, ist das Fehlen von Sorge nicht unbedingt Ruhe.
 

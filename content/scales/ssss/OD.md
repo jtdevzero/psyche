@@ -22,7 +22,7 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-A felületen a férfi szexuális önkép-skála harmadik alskálája fut. Az eredeti cikk, Andersen és munkatársai 1999-es közleménye három szexuális önképi dimenziót írt le férfiaknál: szenvedélyes-szerető, erős-agresszív és nyitott-liberális jellemzőket. A repóban ez a dimenzió Nyitott-Direkt néven szerepel, kilenc melléknévvel: direkt, egyenes, gátlástalan, tapasztalt, nyitott gondolkodású, liberális, őszinte, laza, nyitott. Minden tételt 0 és 6 között értékelsz, az összeg 0–54, fordított tétel nincs.
+A felületen a férfi szexuális önkép-skála harmadik alskálája fut. Az eredeti cikk, Andersen és munkatársai 1999-es közleménye három szexuális önképi dimenziót írt le férfiaknál: szenvedélyes-szerető, erős-agresszív és nyitott-liberális jellemzőket. Az alkalmazásban ez a dimenzió Nyitott-Direkt néven szerepel, kilenc melléknévvel: direkt, egyenes, gátlástalan, tapasztalt, nyitott gondolkodású, liberális, őszinte, laza, nyitott. Minden tételt 0 és 6 között értékelsz, az összeg 0–54, fordított tétel nincs.
 
 A felület tételei és az eredeti közlemény tételei közti egyezést nem ellenőriztem; a magyar fordítást tételenként nem vetették össze, hazai validációs közleményt nem találtam, viszonyítási adat sincs.
 

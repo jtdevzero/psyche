@@ -24,7 +24,7 @@ updated: 2026-12-15
 
 A lelkesedés tételei egyszerű, hétköznapi mondatok: „Energikusan lépek az életbe”, „Lelkesedéssel csinálom, amit csinálok”, „Élvezem az életet”. A válaszlépcső: nem, inkább nem, néha, gyakran, nagyon. Fordított tétel nincs, vagyis a három állítás egyirányú, és a magas összeg mindig a lelkesebb önképet jelenti. A VIA besorolásában ez az erősség a bátorság erénycsoportba tartozik, a felület is így csoportosítja.
 
-A repó változata rövidített, erősségenként három tétellel, nem a hivatalos VIA-kérdőív. Hogy mennyire egyezik vele, azt nem állítom. A hivatalos, átdolgozott VIA-inventory rövid formáit McGrath és Wallace (2021) 743 és 631 felnőttön tesztelte; szerintük az eszköz többnyire eleget tesz a pszichometriai elvárásoknak. Ez nem terjed ki a mi három tételünkre. Magyar validációról nincs tudomásom.
+Az alkalmazás változata rövidített, erősségenként három tétellel, nem a hivatalos VIA-kérdőív. Hogy mennyire egyezik vele, azt nem állítom. A hivatalos, átdolgozott VIA-inventory rövid formáit McGrath és Wallace (2021) 743 és 631 felnőttön tesztelte; szerintük az eszköz többnyire eleget tesz a pszichometriai elvárásoknak. Ez nem terjed ki a mi három tételünkre. Magyar validációról nincs tudomásom.
 
 A skála nem mutatja meg, honnan jön az energiád, és azt sem, hogy mennyibe kerül neked. A harmadik állítás („élvezem az életet”) szorosan hangulatfüggő: egy lehangolt időszakban mindhárom pontszám lecsúszhat anélkül, hogy a jellemed változna. Az sem látszik belőle, hogy a lelkesedésed mások számára is jól esik-e.
 

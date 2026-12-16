@@ -24,7 +24,7 @@ Ez a mérőszám a három közül a legkülönlegesebb: a legnehezebb megfogni, 
 
 Az elmerülés alskála három állítása: boldog vagy, amikor intenzíven dolgozol; elmerülsz a munkádban; munka közben elragad a lendület. Mindháromra a nulla és a hat közötti gyakorisági skálán felelsz, a három szám átlaga adja az alskála pontját. Fordított tételt nem tartalmaz.
 
-Fontos, hogy a harmadik állítás szóhasználata („elragad a lendület”) átfedésben van a lendület fogalmával, ami már a kérdőív megfogalmazásában is nehezíti a tiszta elkülönítést. A felületen szereplő magyar szöveg helyi fordítás, validációját nem ellenőriztem. A sávok az egész skála nem magyar mintából származó tájékozódó értékeire (2,88 és 4,66) épülnek, az alskálán helyi konvenciónak számítanak.
+Fontos, hogy a harmadik állítás szóhasználata („elragad a lendület”) átfedésben van a lendület fogalmával, ami már a kérdőív megfogalmazásában is nehezíti a tiszta elkülönítést. Az alkalmazásban szereplő magyar szöveg helyi fordítás, validált magyar változatról nem tudok. A sávok az egész skála nem magyar mintából származó tájékozódó értékeire (2,88 és 4,66) épülnek, az alskálán helyi konvenciónak számítanak.
 
 A kérdőív nem méri a „flow” élményt a maga teljességében, nem mondja meg, hogy mi köt le, és azt sem, hogy a figyelmed jól vagy rosszul működik. Nem különbözteti meg a hasznos elmélyülést a kényszeres elkerüléstől (például amikor a munka azért kell, hogy más ne jusson eszedbe).
 

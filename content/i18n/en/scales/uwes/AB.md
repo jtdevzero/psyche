@@ -17,7 +17,7 @@ Of the three, this measure is the most peculiar: the hardest to grasp, and accor
 
 The three statements of the absorption subscale: you are happy when you are working intensely; you are immersed in your work; you get carried away by the momentum while you work. You answer all three on a frequency scale from zero to six, and the average of the three numbers gives the score of the subscale. It contains no reverse-scored items.
 
-It is important that the wording of the third statement ("carried away by the momentum") overlaps with the concept of vigor, which already in the formulation of the questionnaire makes clean separation harder. The Hungarian text on this site is a local translation, and I have not checked its validation. The bands rely on the indicative values for the whole scale from a non-Hungarian sample (2.88 and 4.66), and for the subscale they count as a local convention.
+It is important that the wording of the third statement ("carried away by the momentum") overlaps with the concept of vigor, which already in the formulation of the questionnaire makes clean separation harder. The Hungarian text in the app is a local translation, and I know of no validated Hungarian version. The bands rely on the indicative values for the whole scale from a non-Hungarian sample (2.88 and 4.66), and for the subscale they count as a local convention.
 
 The questionnaire does not measure the "flow" experience in its entirety, doesn't tell you what engages you, and doesn't tell you whether your attention works well or badly. It does not distinguish useful deep focus from compulsive avoidance (for example when you need the work so that nothing else comes to mind).
 
