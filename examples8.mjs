@@ -353,6 +353,22 @@ export const scaleLabels={
  "kotodes": {
   "anx": "Szorongás",
   "avo": "Elkerülés"
+ },
+ "pswq": {
+  "total": "Aggódás (PSWQ)"
+ },
+ "rrs": {
+  "brood": "Töprengés (brooding)",
+  "reflect": "Reflektálás (reflection)"
+ },
+ "ius12": {
+  "total": "Bizonytalanság-intolerancia (IUS-12)",
+  "pros": "Prospektív szorongás",
+  "inh": "Inhibitoros szorongás"
+ },
+ "ecrrs": {
+  "anx": "Kötődési szorongás (ECR-RS)",
+  "avd": "Kötődési elkerülés (ECR-RS)"
  }
 }
 
@@ -1596,5 +1612,45 @@ export const fieldScenes={
   "Egy hiba után a jóvátétel mellett is szükségesnek érzed a büntetést.",
   "Mi segítene abban, hogy ez legközelebb másképp történjen?",
   "Különítsd el a felelősségvállalást, a helyrehozást és a megszégyenítést."
+ ],
+ "pswq.total": [
+  "Este az ágyban fekve a másnapi határidő köré épül a fejedben egyre újabb „mi lenne, ha” forgatókönyv.",
+  "Észreveszem, hogy megint aggódom. Miről tudok most valóban dönteni?",
+  "Írd fel az aggodalmat, mellé a legkisebb tennivalót és azt az időpontot, amikor foglalkozol vele."
+ ],
+ "rrs.brood": [
+  "Egy félresikerült megbeszélés után egész este azon jár az eszed, miért reagálsz mindig így.",
+  "Most éppen rágódom. Mi lenne az a kérdés, amelyre választ is kaphatok?",
+  "Figyeld meg, melyik „miért” kezdetű kérdés köt le sokáig, és írj mellé egy „mit tehetek ma” kérdést."
+ ],
+ "rrs.reflect": [
+  "Egy nehéz hét után leírod, mi történt, és megpróbálod megérteni a saját reakcióidat.",
+  "Leírom, mi történt, aztán megnézem, mi az, amin változtathatok.",
+  "Írj tíz percig, majd húzd alá azt a mondatot, amelyből terv lehet. Ha csak köröz a szöveg, hagyd abba."
+ ],
+ "ius12.total": [
+  "Új munkahelyi feladatot kapsz, és addig nem mersz belekezdeni, amíg nem tudod, pontosan mit várnak tőled.",
+  "Nem tudom előre, mi lesz, és ez megterhelő. Mit tehetek mégis?",
+  "Válassz egy bizonytalan helyzetet, jegyezd fel, mit jósoltál, majd azt, ami valójában történt."
+ ],
+ "ius12.pros": [
+  "Utazás előtt órákig olvasod a menetrendeket és az időjárás-előrejelzést, hogy semmi ne érjen váratlanul.",
+  "Nem baj, ha nem tudok mindenre választ. Mire van valóban szükségem?",
+  "Döntsd el előre, mennyi információ elég egy döntéshez, és ott állj meg."
+ ],
+ "ius12.inh": [
+  "Elküldenél egy jelentkezést, de a legkisebb kétely is megállít.",
+  "Lehet, hogy nem leszek biztos benne, de egy kis lépést megtehetek.",
+  "Tegyél meg egy tízperces lépést egy halogatott ügyben úgy, hogy nem várod meg a biztos döntést."
+ ],
+ "ecrrs.anx": [
+  "A párod és a legjobb barátod is későn válaszol, de az egyiknél sokkal jobban zavar.",
+  "Észreveszem, hogy nála ez erősebben hat rám. Mi lehet a különbség?",
+  "Írd le kapcsolatonként, mennyire aggódsz amiatt, hogy törődnek-e veled, és mi támasztja alá vagy árnyalja ezt."
+ ],
+ "ecrrs.avd": [
+  "Az egyik családtagoddal könnyű megosztani a gondjaidat, másnak inkább csak a jó híreket mondod el.",
+  "Ennek a személynek nehezebb megnyílnom. Mi történik bennem ilyenkor?",
+  "Mondj el egy kis, biztonságos dolgot valakinek, akinek általában nem szoktál. Figyeld meg, mi történik."
  ]
 }

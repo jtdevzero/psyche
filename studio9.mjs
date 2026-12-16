@@ -112,7 +112,7 @@ export function render9({main,state,save,view,id,groups}){
  if(view==='library10')return library10(main)
  if(view==='plan9')return plan9(main,state,save,i,key)
  const page=view==='chapter9'?chapter9(id,key):view==='insight9'?insight9(state.history,groups):view==='lesson9'?lesson9(i):''
- main.innerHTML=nav9()+(page||heading9('MŰHELY','Mi történik bennem?','Válassz egy élethelyzetet. Próbálj ki több választ, majd figyeld meg, mi változik egy saját példádban.')+'<div class="grid9">'+lessons9.map(([title,q],n)=>'<a href="#lesson9/'+n+'" class="tile9"><small>0'+(n+1)+' · '+title+'</small>'+symbol9(n)+'<h2>'+q+'</h2><b>Eset megnyitása ↗</b></a>').join('')+'</div>'+link9('library10','A 248 skála fejezetei'))
+ main.innerHTML=nav9()+(page||heading9('MŰHELY','Mi történik bennem?','Válassz egy élethelyzetet. Próbálj ki több választ, majd figyeld meg, mi változik egy saját példádban.')+'<div class="grid9">'+lessons9.map(([title,q],n)=>'<a href="#lesson9/'+n+'" class="tile9"><small>0'+(n+1)+' · '+title+'</small>'+symbol9(n)+'<h2>'+q+'</h2><b>Eset megnyitása ↗</b></a>').join('')+'</div>'+link9('library10','A 256 skála fejezetei'))
  if(view==='chapter9')enrich9(main,id,key,state.history)
  main.querySelectorAll('[data-option9]').forEach(b=>b.onclick=()=>{
  main.querySelectorAll('[data-option9]').forEach(t=>t.setAttribute('aria-pressed',String(t===b)))
@@ -255,7 +255,7 @@ function bind10(main,id,key,target){
 }
 
 function library10(main){
- main.innerHTML=nav9()+heading9('OLVASÓ · 248 FEJEZET','Pszichológiai olvasó','Válassz témát kitöltés nélkül. Minden fejezetben külön jelölést kap a skála, a kérdőív és a tágabb témakör.')+'<section class="sheet9"><label>Keresés a címekben és a bevezetőkben<input id="filter10" type="search" placeholder="Például érzelmi depriváció"></label><p role="status" id="matches10"></p><div id="list10"></div></section>'
+ main.innerHTML=nav9()+heading9('OLVASÓ · 256 FEJEZET','Pszichológiai olvasó','Válassz témát kitöltés nélkül. Minden fejezetben külön jelölést kap a skála, a kérdőív és a tágabb témakör.')+'<section class="sheet9"><label>Keresés a címekben és a bevezetőkben<input id="filter10" type="search" placeholder="Például érzelmi depriváció"></label><p role="status" id="matches10"></p><div id="list10"></div></section>'
  const norm=v=>v.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
  function display(){
  const words=norm(main.querySelector('#filter10').value).split(/\s+/)

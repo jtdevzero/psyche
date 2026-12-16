@@ -21842,6 +21842,896 @@ export const chaptersL={
    }
   ]
  },
+ "ecrrs.anx": {
+  "title": "Attachment anxiety by relationship (ECR-RS)",
+  "sections": [
+   {
+    "h": "In brief",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Your mother has not replied to your message for two days, and you are already wondering whether you offended her. Your partner never leaves you in doubt, so you hardly think about such things there. Your friend goes silent for a week, and you tense up again. The same person, three relationships, three kinds of unease.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "The ECR-RS asks nine statements about four relationships separately: mother, father, partner and best friend. Attachment anxiety asks about three things: whether you worry that the other person does not really care about you, whether you fear being abandoned, and whether you feel the other cares less about you than you do about them. Every answer is on a 1-7 scale, and the result is the mean of the three items across the four relationships, so it falls between 1 and 7. A higher value means stronger worry in relationships.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "It matters that this questionnaire is not the same as the ECR-R, which asks from a single, romantic-partner viewpoint with 36 items. Their scores cannot be compared, and you may get different numbers.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "In which relationship do you feel the most uncertainty about whether you matter to the other person?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "What the scale measures, and what it does not",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The questionnaire is the 2011 work of Fraley, Heffernan, Vicary and Brumbaugh. Their aim was to measure attachment anxiety and avoidance in several relationships at once, because, in the researchers' view, people may form different internal models in different relationships. Based on data from more than 21,000 online respondents, the authors found the scores reliable and the structure similar to that of other instruments."
+     },
+     {
+      "k": "p",
+      "t": "In a second study (N = 388), relationship-specific measures generally predicted within-person and between-person outcomes better than general attachment measures, while the more general measures predicted personality traits better. They also reported that differences between models, taken on their own and independent of the average level of security, were not related to psychological outcomes."
+     },
+     {
+      "k": "p",
+      "t": "The anxiety scale captures the dread of losing closeness and of rejection. It does not measure the amount of love, does not rate your relationships, and does not judge the other person; there is no diagnosis behind it. The items are local translations, and I found no Hungarian validation for this instrument (the Hungarian version of the ECR-R is a different questionnaire). We give no band limits, because we used no published cutoff."
+     }
+    ]
+   },
+   {
+    "h": "How it works",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "According to attachment theory, people form internal models of whether the other is available and reliable, and whether they themselves are lovable. Since the 1987 paper by Hazan and Shaver, researchers have studied how this thinking also shows up in adult romantic relationships. The core of the anxious direction is the perception of uncertain availability: attention scans the other's signals, reassurance-seeking grows, and distance easily feels like a threat.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "According to Mikulincer and Shaver's summary, insecure attachment is a significant factor in psychological disorders, and strengthening security can support recovery. Feddern Donbaek and Elklit examined the ECR-RS among 15-18 year-old adolescents (n = 1999) in the mother-father and best-friend relationships, and found two correlated factors, anxiety and avoidance.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "The research is at group level. About you it can only be said that the questionnaire records how you experience certain relationships today, not that it was always so, or will stay so.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Where it may come from",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A questionnaire cannot reveal how the anxiety in this relationship came about."
+     },
+     {
+      "k": "p",
+      "t": "Reviewing long-term follow-up studies, Fraley and Roisman write that the link between adult attachment style and early care is weak and inconsistent, that the style is more malleable at a young age, and that early experience is not destiny. In their view many questions remain open.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Several routes are possible: the availability of caregivers, experiences in earlier relationships (friendships, romances), unpredictable life situations, losses or moves, constitutional sensitivity, or the behaviour of the current relationship. Relationship-specific attachment also means that experience with another person can offer a new pattern.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "All of this is conditional explanation. We cannot tell what happened to you, nor whether childhood lies behind today's anxiety.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Unmet needs and inner conflict",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Most often the background is the need for reliable closeness, acceptance and secure connection."
+     },
+     {
+      "k": "p",
+      "t": "One inner voice demands reassurance: \"Should I ask whether I really matter?\" The other holds back: \"Don't be a burden, or they might even leave.\""
+     },
+     {
+      "k": "p",
+      "t": "The other opposition runs between approach and fear of rejection: the closer you would go, the more vulnerable you are."
+     }
+    ]
+   },
+   {
+    "h": "Typical automatic thoughts",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "\"I probably just cling harder.\"",
+       "\"If they don't write, something is wrong between us.\"",
+       "\"I'm not important enough to them.\"",
+       "\"If they drift away, I'll lose them.\"",
+       "\"I have to ask whether they really love me.\"",
+       "\"It's easy for others, never for me.\""
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Triggering situations and maintaining loops",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Typical triggers: an unanswered message, the other's busyness, silence after an argument, a new acquaintance appearing, distance, the other travelling away, a big family event."
+     },
+     {
+      "k": "p",
+      "t": "In schema therapy language, there are three possible responses:",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "**Surrender.** You accept the uncertainty and adapt accordingly: you are accommodating so the other does not get angry, and you rarely say what hurts."
+     },
+     {
+      "k": "p",
+      "t": "**Avoidance.** You pull away so that it will not hurt: you break the connection yourself before the other does."
+     },
+     {
+      "k": "p",
+      "t": "**Overcompensation.** You often seek the person out, check, ask for reassurance, or get angry if you do not receive it."
+     },
+     {
+      "k": "p",
+      "t": "The maintaining loop: a signal, worry, reassurance-seeking, brief calm, then the next silence brings unease again. The other sometimes experiences the seeking as pressure, and really does withdraw because of it."
+     }
+    ]
+   },
+   {
+    "h": "Areas of life",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Mother, father.** Anxiety about parents is not the same as love. It can include the feeling that you did everything and still are not appreciated, or that family closeness comes with conditions."
+     },
+     {
+      "k": "p",
+      "t": "**Romantic relationship.** Here reassurance-asking, jealousy or worry about the future of the relationship appear most often."
+     },
+     {
+      "k": "p",
+      "t": "**Friendship.** A silence or a cancelled plan can hurt, and the thought that you no longer matter comes easily."
+     },
+     {
+      "k": "p",
+      "t": "**Work and everyday life.** The anxiety can spill over into the relationship with a boss or colleagues if feedback is missing."
+     }
+    ]
+   },
+   {
+    "h": "Strengths and blind spots",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "*Strengths.* Someone sensitive to relationships is often attentive, empathic and committed, and does a lot for the relationship."
+     },
+     {
+      "k": "p",
+      "t": "*Blind spots.* With high anxiety it is easy to misread the other's behaviour. Seeking reassurance soothes in the short run and increases neediness in the longer run. A low number does not always mean security either: suppressed worry can be behind it, or the relationship may be less important."
+     }
+    ]
+   },
+   {
+    "h": "Distinctions",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**ECR-RS and ECR-R.** Here four relationships appear, with nine statements per relationship; the ECR-R measures romantic attachment with 36 items. Their names are similar, but their scores are not comparable."
+     },
+     {
+      "k": "p",
+      "t": "**Anxiety and avoidance.** One is the fear of losing closeness, the other is the discomfort of closeness; the two can develop independently of each other."
+     },
+     {
+      "k": "p",
+      "t": "**Attachment anxiety and general anxiety.** Attachment anxiety concerns relationships, while general anxiety (for example the GAD-7) is a broader set of symptoms."
+     },
+     {
+      "k": "p",
+      "t": "**Attachment anxiety and the abandonment schema.** The Abandonment/Instability schema in the YSQ touches a similar theme, but it is a different instrument, and the scores cannot be compared."
+     }
+    ]
+   },
+   {
+    "h": "Low, medium and high scores",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "We give no cut values. The mean lies between 1 and 7; what follows is only illustration."
+     },
+     {
+      "k": "p",
+      "t": "**Lower mean.** Across the four relationships you worry little that the other will leave or not care about you. This generally reflects security, but it can also mean suppressed worry."
+     },
+     {
+      "k": "p",
+      "t": "**Medium mean.** In some relationships or in certain situations, uncertainty rises. It is worth looking at which relationship."
+     },
+     {
+      "k": "p",
+      "t": "**Higher mean.** Fear of abandonment or indifference often appears in your relationships. If this is a burden, it is worth talking to a professional."
+     },
+     {
+      "k": "p",
+      "t": "The breakdown by relationship can help a lot: behind the mean there may be a single relationship. You see the breakdown in the header of the result; this chapter does not evaluate it separately."
+     }
+    ]
+   },
+   {
+    "h": "Cases",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The cases are fictional; your life may take another path."
+     },
+     {
+      "k": "h3",
+      "t": "Panna, 28, primary school teacher"
+     },
+     {
+      "k": "p",
+      "t": "Panna's anxiety is high in the romantic relationship and low in the relationship with her father. If her partner answers late, she nearly feels sick."
+     },
+     {
+      "k": "p",
+      "t": "In Panna the relationship-specific attachment is visible: this is not a general trait of the person.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Her friend asks:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"Do you text your dad this much too?\"",
+       "\"No. With him I'm not afraid he'll disappear.\"",
+       "\"How is your partner different?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Panna realizes that she expects reassurance from her partner, which she does not expect from her father. They agree to send each other a short message in the evening."
+     },
+     {
+      "k": "p",
+      "t": "What does this show? The relationship-by-relationship view can help notice where the anxiety is strong."
+     },
+     {
+      "k": "p",
+      "t": "In which relationship do you feel strong worry, and in which hardly any?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Gergő, 41, engineer"
+     },
+     {
+      "k": "p",
+      "t": "Gergő's anxiety is low in all four relationships. He does not usually worry about whether people care about him."
+     },
+     {
+      "k": "p",
+      "t": "In Gergő's case, alongside the low anxiety, the avoidance score may also matter.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "His wife says:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"You never ask how things are between us.\"",
+       "\"Because I'm not worried.\"",
+       "\"I'd like it if you asked sometimes too.\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Once a week Gergő asks his wife how she feels in the relationship."
+     },
+     {
+      "k": "p",
+      "t": "What does this show? Low anxiety does not mean the other has no wish to be asked."
+     },
+     {
+      "k": "p",
+      "t": "When did you last ask someone about your relationship, not just about chores?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Communication examples",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Everyday sentences and a softer wording:"
+     },
+     {
+      "k": "ul",
+      "items": [
+       "Instead of: \"Are you angry with me?\" (for the third time). Try: \"Your voice sounded odd. Is there something I can do?\"",
+       "Instead of: \"Are you sure you still love me?\" You can say: \"I need a lot of reassurance right now. Could you tell me something?\"",
+       "Instead of: going silent or distant and hurt. Try: \"It hurt that you did not answer. Can we talk about it?\"",
+       "To a friend: \"I missed you. It would feel good to meet at the weekend.\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "A short conversation after an unanswered message:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"They haven't replied since morning, something might be wrong.\"",
+       "\"Maybe they are just in a meeting. What would you say if you meet this evening?\"",
+       "\"That I missed them, and it would be good to talk.\""
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Exercises",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Three attempts, which do not replace therapy. If your unease grows during them, or a self-harming thought appears, set them aside and turn to someone."
+     },
+     {
+      "k": "h3",
+      "t": "1. Relationship map"
+     },
+     {
+      "k": "p",
+      "t": "*Aim:* to see in which relationship the anxiety is strong. *Duration:* twenty minutes."
+     },
+     {
+      "k": "p",
+      "t": "Draw four circles (mother, father, partner, friend) and mark in each how sure you are that you matter."
+     },
+     {
+      "k": "p",
+      "t": "*Note:* you do not have to give the same number everywhere."
+     },
+     {
+      "k": "h3",
+      "t": "2. Waiting note"
+     },
+     {
+      "k": "p",
+      "t": "*Aim:* postponing reassurance-seeking. *Duration:* fourteen days."
+     },
+     {
+      "k": "p",
+      "t": "When the urge comes to ask whether they care about you, write down what you would feel without asking, and wait ten minutes."
+     },
+     {
+      "k": "p",
+      "t": "*Note:* your goal is not never to ask, but that you decide when."
+     },
+     {
+      "k": "h3",
+      "t": "3. Saying the request"
+     },
+     {
+      "k": "p",
+      "t": "*Aim:* expressing a need directly. *Duration:* once a week."
+     },
+     {
+      "k": "p",
+      "t": "Say in one sentence what you need in the relationship (for example \"a message in the evening would feel good\")."
+     },
+     {
+      "k": "p",
+      "t": "*Note:* the other may also say no; saying it is the point."
+     }
+    ]
+   },
+   {
+    "h": "When is it worth seeking help?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "If relationship fear has been draining your strength for months, comes with jealousy, a compulsion to check, or prolonged sadness, seek professional help (psychologist, therapist, psychiatrist). If after a relationship loss you think you do not want to go on living, or you would harm yourself, do not wait: the Hungarian Lelki Elsősegély Telefonszolgálat (mental first-aid helpline) is at 116-123, free, around the clock, and in immediate danger call 112. In an abusive relationship too, it is worth seeking help at once."
+     }
+    ]
+   },
+   {
+    "h": "Literature and limitations",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "We relied on the first report of the ECR-RS (Fraley et al. 2011), its check in an adolescent sample (Feddern Donbaek and Elklit 2014), the analysis of measurement instruments (Fraley et al. 2000), the review of the development of adult styles (Fraley and Roisman 2019), the psychopathology overview (Mikulincer and Shaver 2012), the classic study of romantic attachment (Hazan and Shaver 1987), and the work of Simpson and Rholes.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Limitations: mostly English-language data, relationship-specific models are still little explored, the Hungarian items are not validated, and the scale is self-report. It is not a diagnosis and does not rate your relationships; there was no professional review."
+     }
+    ]
+   }
+  ]
+ },
+ "ecrrs.avd": {
+  "title": "Attachment avoidance by relationship (ECR-RS)",
+  "sections": [
+   {
+    "h": "In brief",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "When something is wrong, your first thought is: \"I'll deal with it myself.\" Your friend asks what is the matter, and you say nothing. With your mother you gladly talk about the weather, but not about what troubles you. Your partner, meanwhile, occasionally complains that it is hard to get close to you, and you disagree, because to you everything is fine.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "The avoidance side of the ECR-RS consists of six statements, applied separately to four relationships (mother, father, partner, best friend): whether it helps to turn to them in hard times, whether you discuss your problems with them, whether you talk things over with them, whether you rely on them easily, whether it is uncomfortable to open up to them, and whether you rather hide what you feel. The first four items are scored reversed. The mean is between 1 and 7, and a higher value means more distance.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "To be clear: the avoidance scale of the ECR-R belongs to another questionnaire. The items, length and viewpoint of the two instruments differ, so do not compare their values with each other.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "To whom do you find it easiest to say when something is wrong, and to whom hardest?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "What the scale measures, and what it does not",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Avoidance describes discomfort with closeness and with relying on another person. Of the six items, four are reversed: there, higher agreement means less avoidance. I checked the scoring and the order of the items in open-access publications (Maghfira 2023, Azayem 2024), and the original questionnaire was described by Fraley and colleagues in 2011."
+     },
+     {
+      "k": "p",
+      "t": "The idea of the ECR-RS is that the attachment model may differ by relationship. Starting from the answers of more than twenty-one thousand online respondents, the authors found the scores reliable. In a smaller sample (388 people), measurement by relationship predicted most outcomes more accurately than general measurement of attachment."
+     },
+     {
+      "k": "p",
+      "t": "Avoidance does not equal coldness and is not weakness. It does not show whether the other is good or not, nor what you really feel. There is no diagnosis behind it. The Hungarian text is a local translation, and I found no validated Hungarian version of the ECR-RS. We also draw no score bands: we used no published cutoff."
+     }
+    ]
+   },
+   {
+    "h": "How it works",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The essence of the avoidant direction is that closeness and dependence are uncomfortable or risky. Accordingly, the solution is stressing independence, holding back feelings, and coping with difficulties alone. According to Hazan and Shaver's work on adult attachment, attachment styles also show up in adult relationships in differences in how love is experienced.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Among adolescents (ages 15-18, n = 1999), Feddern Donbaek and Elklit obtained two interrelated dimensions for both the parental and the best-friend relationship, and judged this an acceptable structure. According to the analysis by Fraley, Waller and Brennan, the scoring methods of widely used attachment scales (averaging, summing) can distort, because the items are not equally informative.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "The numbers are therefore reference points, not judgments.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Where it may come from",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The questionnaire gives no answer about the origin of avoidance."
+     },
+     {
+      "k": "p",
+      "t": "Based on the longitudinal review by Fraley and Roisman, the link between childhood care and adult attachment style is weak and fluctuating; the style is more malleable at a younger age; and the first years do not decide the adult outcome.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Possible routes: an environment where expressing emotions was not customary or not safe; being forced into early independence; relationships where relying on someone ended in disappointment; cultural and family norms about self-reliance; constitutional reserve; or the burdens of the current life stage.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "All of this is a possible explanation. Avoidance can differ by relationship: you may be confiding with your mother but not with your partner, or the other way round.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Unmet needs and inner conflict",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Behind it often lies the need for self-determination and protection against disappointment, alongside the wish for closeness."
+     },
+     {
+      "k": "p",
+      "t": "One voice says, \"I depend on nobody.\" The other adds quietly, \"it would be good if someone knew what is going on inside me.\""
+     },
+     {
+      "k": "p",
+      "t": "The stake is that opening up makes you vulnerable, and silence makes you lonely."
+     }
+    ]
+   },
+   {
+    "h": "Typical automatic thoughts",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "\"I'll sort it out on my own.\"",
+       "\"I shouldn't burden anyone.\"",
+       "\"They can't help, so why say anything.\"",
+       "\"It's uncomfortable to put my feelings on display.\"",
+       "\"Better to keep it to myself.\"",
+       "\"Not everything has to be talked over.\""
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Triggering situations and maintaining loops",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Triggers: a hard situation in which support would be needed; the other's emotional pressure; longer time together; conversations about the relationship; the other crying or being upset."
+     },
+     {
+      "k": "p",
+      "t": "In schema therapy language, three reactions are conceivable:",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "**Surrender.** \"That's just how I am.\" Accepting this, you never ask, and say little."
+     },
+     {
+      "k": "p",
+      "t": "**Avoidance.** You back out of deeper conversations: work, phone, workout, a joke, a sudden change of subject."
+     },
+     {
+      "k": "p",
+      "t": "**Overcompensation.** You become excessively independent, you help others, but do not accept help yourself."
+     },
+     {
+      "k": "p",
+      "t": "The maintaining loop: difficulty, withdrawal, brief relief, the other's distancing or pressure, and a strengthening \"better alone\" conviction."
+     }
+    ]
+   },
+   {
+    "h": "Areas of life",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Mother, father.** In the parental relationship, avoidance can be polite surface contact or a avoided topic. This does not mean a lack of love."
+     },
+     {
+      "k": "p",
+      "t": "**Romantic relationship.** Your partner often feels that your door is closed. At the same time, keeping distance may mean protection for you."
+     },
+     {
+      "k": "p",
+      "t": "**Friendship.** The avoidant pattern often means a \"cheerful but superficial\" friendship: you laugh a lot but talk little about deeper things."
+     },
+     {
+      "k": "p",
+      "t": "**Work and everyday life.** Independence can be a virtue, but the absence of asking for help can lead to exhaustion."
+     }
+    ]
+   },
+   {
+    "h": "Strengths and blind spots",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "*Strengths.* Someone stronger in the avoidant direction is often independent, calm in a crisis, and respects the other's space."
+     },
+     {
+      "k": "p",
+      "t": "*Blind spots.* Let us start with this: the lack of help can lead to loneliness and exhaustion. Then: the other often experiences the distance as rejection. Finally, a very low number can also be a question: if there is almost no avoidance anywhere, it is worth checking whether this comes at the expense of your own boundaries."
+     }
+    ]
+   },
+   {
+    "h": "Distinctions",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**ECR-RS and ECR-R.** One features four relationships with nine items; the other covers the romantic relationship with 36 items. The values are not on the same scale, so they cannot be compared."
+     },
+     {
+      "k": "p",
+      "t": "**Avoidance and anxiety.** One is the burden of closeness, the other is dread of abandonment. Both can be strong in one person."
+     },
+     {
+      "k": "p",
+      "t": "**Attachment avoidance and introversion.** An introverted person can also be confiding and securely attached. Avoidance concerns relational closeness, not the level of social energy."
+     },
+     {
+      "k": "p",
+      "t": "**Avoidance and the emotional inhibition schema.** The YSQ may touch a similar theme, but it is a different instrument."
+     }
+    ]
+   },
+   {
+    "h": "Low, medium and high scores",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "We fix no cutoff; the descriptive pictures below refer to the mean (1-7)."
+     },
+     {
+      "k": "p",
+      "t": "**Lower mean.** In the four relationships you turn to others easily, and closeness does not bother you. This generally reflects a secure relational stance."
+     },
+     {
+      "k": "p",
+      "t": "**Medium mean.** In certain relationships you open up more easily, in others with more difficulty. It is worth looking at which."
+     },
+     {
+      "k": "p",
+      "t": "**Higher mean.** You often rather handle difficulty alone, and opening up is uncomfortable. If this causes loneliness, it is worth talking to someone."
+     },
+     {
+      "k": "p",
+      "t": "The breakdown by relationship is visible in the header of the result; this chapter does not evaluate it separately."
+     }
+    ]
+   },
+   {
+    "h": "Cases",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Both characters are fictional; your life may turn out differently."
+     },
+     {
+      "k": "h3",
+      "t": "Dávid, 33, programmer"
+     },
+     {
+      "k": "p",
+      "t": "Dávid's avoidance is high in his romantic relationship and low with his best friend. He tells his friend everything, and his girlfriend almost nothing."
+     },
+     {
+      "k": "p",
+      "t": "In Dávid the relationship-specific pattern is clearly visible: this is not a general personality trait.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "His friend asks:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"Why do you tell me and not her?\"",
+       "\"With her it's harder. I'm afraid it would mean too much.\"",
+       "\"What does 'too much' mean?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Dávid tries to tell his girlfriend one smaller thing too. Afterwards it does not feel as bad as he expected."
+     },
+     {
+      "k": "p",
+      "t": "What does this show? Where the stakes are higher, opening up is harder."
+     },
+     {
+      "k": "p",
+      "t": "To whom would you say something you have not said so far?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Hajnalka, 55, nurse"
+     },
+     {
+      "k": "p",
+      "t": "Hajnalka's avoidance is high in every relationship. She always carries other people's troubles, and does not mention her own."
+     },
+     {
+      "k": "p",
+      "t": "In Hajnalka, independence is a virtue in the nursing role, but a burden in private life.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Her daughter says:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"Mum, you never ask me for anything.\"",
+       "\"There's nothing I need to ask.\"",
+       "\"I'd like to be able to help you with this too.\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Hajnalka accepts her daughter's help with a house move."
+     },
+     {
+      "k": "p",
+      "t": "What does this show? Accepting help is also a gift to the other person."
+     },
+     {
+      "k": "p",
+      "t": "What would you accept now, if someone offered it?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Communication examples",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Common sentences and a softer version of each:"
+     },
+     {
+      "k": "ul",
+      "items": [
+       "Instead of: \"It's nothing.\" You can say: \"I'm tired right now and would rather not go into detail, but thank you for asking.\"",
+       "Instead of: changing the subject. You can say: \"It's hard to talk about this now, but I'll come back to it later.\"",
+       "Instead of: pulling away. Try: \"I need a little time, then I'll get in touch.\"",
+       "To a close person: \"Opening up doesn't come easily, but you matter to me.\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "A short conversation in which someone does open up:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"I've had a hard week.\"",
+       "\"What happened?\"",
+       "\"I'll tell you, but only briefly. I'd like you just to listen.\""
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Exercises",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Three trials, as a supplement. If anxiety comes over you while practising, or you think of self-harm, put the pen down and find someone you trust."
+     },
+     {
+      "k": "h3",
+      "t": "1. One sentence"
+     },
+     {
+      "k": "p",
+      "t": "*Aim:* saying feelings in small pieces. *Duration:* three weeks, once a week."
+     },
+     {
+      "k": "p",
+      "t": "Tell a trusted person one single sentence about how you are. No justification is needed."
+     },
+     {
+      "k": "p",
+      "t": "*Pay attention:* the task is not full opening up, only the first step."
+     },
+     {
+      "k": "h3",
+      "t": "2. Day of asking"
+     },
+     {
+      "k": "p",
+      "t": "*Aim:* practising asking for help. *Duration:* two weeks."
+     },
+     {
+      "k": "p",
+      "t": "Ask someone for one small thing (advice, a favour) and observe what happens."
+     },
+     {
+      "k": "p",
+      "t": "*Pay attention:* choose someone you do not fear beforehand."
+     },
+     {
+      "k": "h3",
+      "t": "3. Closeness diary"
+     },
+     {
+      "k": "p",
+      "t": "*Aim:* noticing when you pull away. *Duration:* two weeks."
+     },
+     {
+      "k": "p",
+      "t": "Write down when the urge to withdraw came, what triggered it, and what you did."
+     },
+     {
+      "k": "p",
+      "t": "*Pay attention:* observe, do not judge."
+     }
+    ]
+   },
+   {
+    "h": "When is it worth seeking help?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "If avoidance brings lasting loneliness, dampens your mood, or erodes your most important relationships, it is worth asking for the help of a clinical professional (psychologist, therapist, psychiatrist). If the thought reaches you that you would die or harm yourself, call the Hungarian Lelki Elsősegély Telefonszolgálat (mental first-aid helpline) today at 116-123 (free, around the clock), and in immediate danger to life 112."
+     }
+    ]
+   },
+   {
+    "h": "Literature and limitations",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The foundations of this chapter: the original report of the questionnaire (Fraley et al. 2011), its check in adolescents (Feddern Donbaek and Elklit 2014), the critique of scoring methods (Fraley et al. 2000), the summary on how attachment styles develop (Fraley and Roisman 2019), the psychopathology perspective (Mikulincer and Shaver 2012), the classic on adult romantic attachment (Hazan and Shaver 1987), and the review by Simpson and Rholes.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Limitation: predominantly English-language samples, an unvalidated Hungarian text, self-report. The number is not a diagnosis and not a verdict on your relationships; no professional reviewed it."
+     }
+    ]
+   }
+  ]
+ },
  "ess.total": {
   "title": "Daytime sleepiness (Epworth Sleepiness Scale total score)",
   "sections": [
@@ -40625,6 +41515,1284 @@ export const chaptersL={
      {
       "k": "p",
       "t": "The results cited are averages, most of them questionnaire-based, so they say little about causes. The Hungarian text of the questionnaire is a local translation; the ranges are for information only, and no diagnosis can be made with the IPS."
+     }
+    ]
+   }
+  ]
+ },
+ "ius12.inh": {
+  "title": "Inhibitory anxiety (IUS-12 freezing side)",
+  "sections": [
+   {
+    "h": "In brief",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "For weeks you have been putting off an important decision: whether to change jobs. Not because you do not want to, but because next to every possible outcome comes a \"but what if it goes wrong\". In the end nothing happens, and that is also a decision.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "The five statements of the inhibitory side ask how much uncertainty hinders you in acting: does it paralyse you, does it stop you, and do you avoid open situations. Five items, each 1–5; the subscore thus falls between 5 and 25, and there are no reverse-scored statements.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Hesitation is often sensible caution. Here you are curious about when doubt becomes an obstacle in things that matter to you.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Which important step have you been putting off for a long time because you cannot foresee its outcome?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "What the scale measures, and what it does not",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The five items describe being unable to act because of uncertainty: the prevention of a full life, being paralysed, functioning less well, the stopping effect of the smallest doubt, and avoiding uncertain situations. The name (\"inhibitory\") refers to the second factor of the short version, which according to the papers is formed by five items (Feng 2022, Vadivel 2022)."
+     },
+     {
+      "k": "p",
+      "t": "The subscore does not indicate an anxiety disorder or depression. In the 2012 study by Carleton and colleagues, groups diagnosed with anxiety or depression scored much higher than community and student samples, but nothing can be concluded from this about an individual. The Hungarian wording of the items is our own translation; the Hungarian paper (Bakos and Koós 2024) also obtained two factors by an exploratory method, but the confirmatory analysis did not support them. There is no cut-off: we used no published limit."
+     }
+    ]
+   },
+   {
+    "h": "How it works",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The inhibitory side brakes action. The sense of uncertainty signals that it is not safe to go on, so the decision or the step does not happen. The relief lasts a short time, because the question remained unsolved.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "In the study by McEvoy and Mahoney, inhibitory anxiety (inaction because of uncertainty) partially linked neuroticism with the symptoms of social anxiety, panic, agoraphobia and depression. The data come from a sample of 328 treatment seekers, with a single measurement point.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "That is, in research the freezing side went together rather with withdrawal and low mood than with worry. For you this is only a hypothesis.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Where it may come from",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A questionnaire cannot tell why you freeze. Possible paths:"
+     },
+     {
+      "k": "p",
+      "t": "earlier experience when a mistake had an unpleasant consequence; an environment where a good decision was expected; heightened self-criticism; exhaustion, when you have less strength for taking risks.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "These are possible explanations, not a certain story.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Unmet needs and inner conflict",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "In the background there is often a desire for protection against mistakes and for confirmation."
+     },
+     {
+      "k": "p",
+      "t": "One of your voices suggests: \"do not step until it is certain\". The other reminds you: \"meanwhile time is passing\"."
+     },
+     {
+      "k": "p",
+      "t": "The pull runs between the life you want and safety."
+     }
+    ]
+   },
+   {
+    "h": "Typical automatic thoughts",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "\"If I'm not sure, it's better to do nothing.\"",
+       "\"What if I make the wrong decision?\"",
+       "\"I'd rather wait.\"",
+       "\"This is too risky.\"",
+       "\"I can't do it well if I can't see ahead.\""
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Triggering situations and maintaining cycles",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Triggers: big decisions, new relationships, introducing yourself, change at work, an initiative whose result cannot be seen."
+     },
+     {
+      "k": "p",
+      "t": "In the language of schema therapy:",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "**Surrender.** You accept that doubt stops you, and let life turn into waiting."
+     },
+     {
+      "k": "p",
+      "t": "**Avoidance.** You stay out of situations, do not apply, do not speak up, do not start."
+     },
+     {
+      "k": "p",
+      "t": "**Overcompensation.** You gather information until the possibility of deciding is lost, or others decide in your place."
+     },
+     {
+      "k": "p",
+      "t": "Maintaining cycle: doubt, freezing, relief, then tension from self-reproach or a missed opportunity."
+     }
+    ]
+   },
+   {
+    "h": "Areas of life",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Work.** Taking initiative and applying do not happen, and the career drifts toward \"later\"."
+     },
+     {
+      "k": "p",
+      "t": "**Partnership.** Commitment, saying things out loud, a hard conversation get postponed."
+     },
+     {
+      "k": "p",
+      "t": "**Friendship.** Invitations and taking initiative do not happen, because the outcome is not certain."
+     },
+     {
+      "k": "p",
+      "t": "**Health.** Going to the doctor or changing lifestyle may also be delayed."
+     }
+    ]
+   },
+   {
+    "h": "Strengths and blind spots",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "*Strengths.* You are careful, you think things through, and you do not drift along carelessly."
+     },
+     {
+      "k": "p",
+      "t": "*Blind spots.* Not deciding is also a decision, with consequences. Avoidance preserves the conviction that uncertainty is unbearable, since it never turns out that it can be handled."
+     }
+    ]
+   },
+   {
+    "h": "Distinctions",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Inhibitory and prospective sides.** The inhibitory is freezing in action, the prospective is forward worry. The two sides should be read separately."
+     },
+     {
+      "k": "p",
+      "t": "**Inhibitory freezing and procrastination.** The causes of procrastination vary (boredom, tiredness); inhibitory freezing is connected with doubt and uncertainty."
+     },
+     {
+      "k": "p",
+      "t": "**Inhibitory freezing and low mood.** Low mood can also involve a loss of energy. The PHQ-9 asks about this separately."
+     }
+    ]
+   },
+   {
+    "h": "Low, medium and high score",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "We set no cut-off. The reference points do not judge."
+     },
+     {
+      "k": "p",
+      "t": "**Lower.** Uncertainty rarely stops you. It can be courage, but sometimes also rashness."
+     },
+     {
+      "k": "p",
+      "t": "**Medium.** In certain situations you freeze, in others you do not."
+     },
+     {
+      "k": "p",
+      "t": "**Higher.** Uncertainty often stops you at important steps. If this limits your life, it is worth talking to a professional."
+     }
+    ]
+   },
+   {
+    "h": "Cases",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Fictional characters."
+     },
+     {
+      "k": "h3",
+      "t": "Kinga, 38, accountant"
+     },
+     {
+      "k": "p",
+      "t": "For years Kinga has been planning to become self-employed, but every time she finds a reason to wait. Her score is high."
+     },
+     {
+      "k": "p",
+      "t": "For Kinga the freezing relates to risk-taking, not to her work.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Her friend asks:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"What would it take for you to start?\"",
+       "\"I would have to know for sure that it works.\"",
+       "\"And if you tried three clients alongside it?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Kinga takes two commissions alongside her current job."
+     },
+     {
+      "k": "p",
+      "t": "The lesson: a small experiment can lower the stakes."
+     },
+     {
+      "k": "p",
+      "t": "What smaller step could you use to try out the big one?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Bence, 22, apprentice"
+     },
+     {
+      "k": "p",
+      "t": "Bence's score is low; he decides fast and rarely thinks about consequences."
+     },
+     {
+      "k": "p",
+      "t": "For Bence speed is momentum, but once he missed out on something.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "His teacher remarks:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"Did you read the contract?\"",
+       "\"There was no time.\"",
+       "\"How much time does reading take?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Since then Bence has set aside time for important documents."
+     },
+     {
+      "k": "p",
+      "t": "The lesson: a low score does not mean there is nothing to weigh up either."
+     },
+     {
+      "k": "p",
+      "t": "Where would it do no harm to slow down a little?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Communication examples",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "Instead of: \"When I'm sure.\" Try: \"I'll take one small step now.\"",
+       "Instead of: \"I don't know if it will work.\" You could say: \"I don't know, but I'll try it and see.\"",
+       "To someone close: \"I need a bit of encouragement, but I don't want you to decide in my place.\"",
+       "At work: \"Could I try it for three months, and then we evaluate?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "A short dialogue about the doubt that stops you:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"They invited me to give a talk, but I don't know if it will go well.\"",
+       "\"What would happen if you took on only ten minutes?\"",
+       "\"Maybe I could do that.\""
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Exercises",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Three steps to try; they do not replace the work of a professional. If your well-being worsens, or a self-harming thought arises, pause the practice and talk to someone."
+     },
+     {
+      "k": "h3",
+      "t": "1. The smallest step"
+     },
+     {
+      "k": "p",
+      "t": "*Aim:* to loosen the freezing. *Duration:* ten minutes, daily."
+     },
+     {
+      "k": "p",
+      "t": "Choose something you have been putting off, and define the smallest step you can take today. Take it."
+     },
+     {
+      "k": "p",
+      "t": "*Note:* what counts is not the big outcome but the step."
+     },
+     {
+      "k": "h3",
+      "t": "2. Decision deadline"
+     },
+     {
+      "k": "p",
+      "t": "*Aim:* to stop endless information gathering. *Duration:* one week."
+     },
+     {
+      "k": "p",
+      "t": "Say aloud how long you will collect data and when you will decide."
+     },
+     {
+      "k": "p",
+      "t": "*Note:* when the deadline has passed, make the best available decision."
+     },
+     {
+      "k": "h3",
+      "t": "3. Outcome diary"
+     },
+     {
+      "k": "p",
+      "t": "*Aim:* to observe the consequences of avoidance. *Duration:* three weeks."
+     },
+     {
+      "k": "p",
+      "t": "Write down what you put off and what happened as a result."
+     },
+     {
+      "k": "p",
+      "t": "*Note:* do not punish yourself, just observe."
+     }
+    ]
+   },
+   {
+    "h": "When is it worth seeking help?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "If inaction has been narrowing your life for months, with low mood or withdrawal, consult your family doctor or turn to a clinical psychologist. If you lose hope or want to harm yourself, talk to someone the same day: the Lelki Elsősegély Telefonszolgálat (Hungarian mental first aid line) on 116-123 answers free of charge, day and night, and in immediate danger 112 can be called."
+     }
+    ]
+   },
+   {
+    "h": "Literature and limitations",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Our sources: Carleton 2007 (the twelve-item version), Carleton 2012 (clinical and community samples), McEvoy 2012 (mediation), Carleton 2016 and Shihata 2016 (theory), Bakos 2024 (Hungarian data).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "The studies show associations, not causes; their samples are mostly not Hungarian. The Hungarian text is an unreviewed translation, and the score is not a diagnosis."
+     }
+    ]
+   }
+  ]
+ },
+ "ius12.pros": {
+  "title": "Prospective anxiety (IUS-12 forward-worrying side)",
+  "sections": [
+   {
+    "h": "In brief",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Days before a weekend hike, possible accidents, bad weather and running out of fuel are already going through your mind. The plan is in order, yet you cannot enjoy it until it is certain that everything will work out.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "The seven statements of the prospective side capture preventive unease directed at the future: it bothers you when something unexpected happens, and you would like to know everything in advance. Seven items, each five-step, so the subscore runs from 7 to 35; there are no reverse-scored statements. The higher it is, the stronger the forward worry.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Preparation is a useful skill. The scale pays attention to when preparation no longer soothes but becomes the source of unease.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "For which upcoming event are you preparing more than the situation really requires?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "What the scale measures, and what it does not",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The seven items ask how much unexpected events disturb you, how much incomplete information frustrates you, and how much you feel the need to foresee and organise everything in advance. Carleton and colleagues described the two factors of the short version as the anxious and avoidance components of intolerance of uncertainty; later papers use the names prospective and inhibitory, the former with seven items and the latter with five (Feng 2022, Vadivel 2022)."
+     },
+     {
+      "k": "p",
+      "t": "This subscore does not indicate an anxiety disorder, and it is not the strength of your momentary worry. The scale describes a stable attitude, not a momentary state. A Hungarian-language psychometric paper exists (Bakos and Koós 2024): its exploratory analysis found the two factors, but the confirmatory analysis did not support them. The text here is a local translation independent of that. We draw no bands, since we used no published cut-off."
+     }
+    ]
+   },
+   {
+    "h": "How it works",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The prospective side relies on prevention. Attention scans possible future unpleasantness, and the solution is planning ahead, gathering information and keeping to the timetable. If the plan does not cover the possibilities, tension rises.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "According to McEvoy and Mahoney (N=328, treatment seekers), anxiety about future uncertainty partially linked neuroticism with generalised anxiety and obsessive-compulsive symptoms. Since the study measured at a single point in time, the causal direction remains open.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "That is, in research the prospective side showed a relationship mainly with generalised anxiety (worry) and with obsessive-compulsive symptoms. Nothing certain follows from this about you.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Where it may come from",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Why the uncertainty of the future makes you uneasy, the score does not say. Possible paths:"
+     },
+     {
+      "k": "p",
+      "t": "a more sensitive temperament; experience gained in an environment where the unexpected mostly had unpleasant consequences; a role in which you also bear responsibility for others; big changes in your present stage of life.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "All this is a conditional explanation. Several paths may apply at once, or none.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Unmet needs and inner conflict",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Behind it there usually works a need for predictability and for being ready."
+     },
+     {
+      "k": "p",
+      "t": "One of your inner voices is cautious: \"let's check once more\". The other is tired: \"even after all this checking I won't be calm\"."
+     },
+     {
+      "k": "p",
+      "t": "The tension runs between safety and spontaneity: you would like to live more lightly, but the unexpected is unpleasant."
+     }
+    ]
+   },
+   {
+    "h": "Typical automatic thoughts",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "\"What if something comes up?\"",
+       "\"I have to know what awaits me.\"",
+       "\"Even the best plan can be spoiled by a small thing.\"",
+       "\"I don't like being surprised.\"",
+       "\"I'll go over it once more, better safe than sorry.\""
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Triggering situations and maintaining cycles",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Triggers: travel, organising holidays, upcoming presentations, a medical appointment, an unexpected phone call, days without a schedule."
+     },
+     {
+      "k": "p",
+      "t": "The three responses of schema therapy may look like this on this side:",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "**Surrender.** You do everything according to plan, and it is uncomfortable if anything departs from it."
+     },
+     {
+      "k": "p",
+      "t": "**Avoidance.** You do not take on anything whose outcome is open."
+     },
+     {
+      "k": "p",
+      "t": "**Overcompensation.** Detailed lists, backup plans, multiple checking, arriving early."
+     },
+     {
+      "k": "p",
+      "t": "Maintaining cycle: forward worry, planning, temporary calm, then the appearance of the next possible mistake."
+     }
+    ]
+   },
+   {
+    "h": "Areas of life",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Work.** Careful planning is a value, but if you think over every meeting ten times, there is no time for rest."
+     },
+     {
+      "k": "p",
+      "t": "**Partnership.** Spontaneous plans or sudden changes may cause tension, and your partner may feel that it is not possible to plan flexibly with you."
+     },
+     {
+      "k": "p",
+      "t": "**Family.** Worry about the unpredictability of children and elderly relatives is natural, but it can be exhausting."
+     },
+     {
+      "k": "p",
+      "t": "**Travel, leisure.** Part of the experience is lost if, instead of the excitement of the days before the trip, only the worry remains."
+     }
+    ]
+   },
+   {
+    "h": "Strengths and blind spots",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "*Strengths.* You are prepared, farsighted, reliable; others can count on you."
+     },
+     {
+      "k": "p",
+      "t": "*Blind spots.* Complete foresight is a fantasy, so calm always slips further to the next plan. The unexpected is often not worse than you thought, but this can be learned only by trying it."
+     }
+    ]
+   },
+   {
+    "h": "Distinctions",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Prospective and inhibitory sides.** The prospective side is about forward worry, the inhibitory about freezing because of uncertainty. The IUS-12 gives separate points for them, and in research they were associated with different symptoms."
+     },
+     {
+      "k": "p",
+      "t": "**Prospective anxiety and worry.** Worry is a concrete train of thought (PSWQ), the prospective side is the attitude behind it."
+     },
+     {
+      "k": "p",
+      "t": "**Prospective anxiety and momentary fear.** Momentary fear reacts to the present situation, the prospective one to what has not yet happened."
+     }
+    ]
+   },
+   {
+    "h": "Low, medium and high score",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "There is no band limit, because we took over no published value. What follows serves for orientation."
+     },
+     {
+      "k": "p",
+      "t": "**Lower.** The unexpected does not upset you quickly. It can be flexibility, but it can also be that you prepare less."
+     },
+     {
+      "k": "p",
+      "t": "**Medium.** It depends on the situation when a surprise bothers you."
+     },
+     {
+      "k": "p",
+      "t": "**Higher.** You often want to know everything in advance, and the unexpected can unsettle you for a long time. If this disturbs your life, it is worth discussing with a professional."
+     }
+    ]
+   },
+   {
+    "h": "Cases",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The two characters are fictional."
+     },
+     {
+      "k": "h3",
+      "t": "Lilla, 36, event organiser"
+     },
+     {
+      "k": "p",
+      "t": "Lilla's score is high. In her work planning is a virtue, but a month before their honeymoon she spends several hours a day thinking through possible problems."
+     },
+     {
+      "k": "p",
+      "t": "Lilla's forward worry becomes a burden when the workplace role switches on in private life as well.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Her husband speaks up:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"What would you do if we got lost?\"",
+       "\"I'd ask someone.\"",
+       "\"Then it would not be a catastrophe.\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Lilla leaves one day free in the programme. Looking back she says it was her favourite day of the trip."
+     },
+     {
+      "k": "p",
+      "t": "The lesson: free space left in the plan can be tried out."
+     },
+     {
+      "k": "p",
+      "t": "What if you left one of your days without a plan?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Márk, 24, university student"
+     },
+     {
+      "k": "p",
+      "t": "Márk's score is low. He often prepares late, and unexpected situations do not bother him either."
+     },
+     {
+      "k": "p",
+      "t": "For Márk low forward worry means flexibility, but according to his friend he has missed things several times.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "His friend says:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"Did you check when the train leaves?\"",
+       "\"It'll work out.\"",
+       "\"We missed the last one too.\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Since then Márk occasionally checks the timetable in advance."
+     },
+     {
+      "k": "p",
+      "t": "The lesson: a low score may also call for slightly more preparation."
+     },
+     {
+      "k": "p",
+      "t": "In which area would it be good to think ahead a little more?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Communication examples",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "Instead of: \"What if something breaks?\" Try: \"What is most likely, and what would be the next step?\"",
+       "Instead of: \"I don't like not knowing in advance.\" You could say: \"It helps if you tell me about the change in good time.\"",
+       "Instead of: \"Will everything be fine, for sure?\" Try: \"What can I do about this?\"",
+       "At work: \"Could I ask for a short overview of next week?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "A mini-dialogue about worrying in advance:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"We move tomorrow and I still don't know what will happen with the bus route.\"",
+       "\"Look it up now, and if there is no more information, accept that this is all you know.\"",
+       "\"Okay, that helps.\""
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Exercises",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Three exercises, as a supplement. If during the practice your tension rises sharply, or a self-harming idea comes up, put the sheet aside and look for someone you trust."
+     },
+     {
+      "k": "h3",
+      "t": "1. Plan and backup"
+     },
+     {
+      "k": "p",
+      "t": "*Aim:* to put planning into a time frame. *Duration:* two weeks, ten minutes a day."
+     },
+     {
+      "k": "p",
+      "t": "Set a fixed time; write down the most likely outcome and a backup step, then close the notebook."
+     },
+     {
+      "k": "p",
+      "t": "*Note:* if a new worry comes, note it for the next day."
+     },
+     {
+      "k": "h3",
+      "t": "2. An empty slot"
+     },
+     {
+      "k": "p",
+      "t": "*Aim:* to try time without a plan. *Duration:* an hour a week."
+     },
+     {
+      "k": "p",
+      "t": "Leave an hour in your calendar empty, and notice what happens inside you."
+     },
+     {
+      "k": "p",
+      "t": "*Note:* you do not have to enjoy it, trying is enough."
+     },
+     {
+      "k": "h3",
+      "t": "3. Prediction diary"
+     },
+     {
+      "k": "p",
+      "t": "*Aim:* to compare what you expected with what happened. *Duration:* a month."
+     },
+     {
+      "k": "p",
+      "t": "Write down what you fear, and later what became of it."
+     },
+     {
+      "k": "p",
+      "t": "*Note:* in the case of a bad outcome too, see how well you managed to cope."
+     }
+    ]
+   },
+   {
+    "h": "When is it worth seeking help?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "If forward worry has weighed on you for months, and your sleep, your mood or your relationships suffer, ask the opinion of a doctor or a psychologist. If hopelessness takes over, or self-harm seriously crosses your mind, connect with someone: 116-123 (the Hungarian Lelki Elsősegély Telefonszolgálat) can be called free of charge day and night, and in immediate danger 112."
+     }
+    ]
+   },
+   {
+    "h": "Literature and limitations",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Works cited: the birth of the short scale (Carleton 2007), the comparison of groups (Carleton 2012), the mediating role (McEvoy 2012), the review of models (Carleton 2016; Shihata 2016), the study of the Hungarian version (Bakos 2024).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Limitation: correlational data, foreign samples, an unreviewed local translation; the number does not mean a diagnosis."
+     }
+    ]
+   }
+  ]
+ },
+ "ius12.total": {
+  "title": "Intolerance of uncertainty (IUS-12 total score)",
+  "sections": [
+   {
+    "h": "In brief",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A medical result has been \"being processed\" for two days. You do not know what it will say, and the waiting is harder than anything the result could contain. Meanwhile you do all sorts of things so as not to think about it, but the thought comes back.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "The twelve statements of the IUS-12 examine how hard you find it when the outcome of something cannot be foreseen. You give a five-step answer to every item, so the total score runs from twelve to sixty, and as it rises, the difficulty is greater. There are no reverse-scored statements. The questionnaire has two parts: one asks about unease projected into the future, the other about freezing because of uncertainty.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Bearing uncertainty is not a matter of comfort: many important parts of life (work, relationships, health) cannot be guaranteed in the first place. The score indicates how great a test this is for your inner balance.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Which pending situation is weighing on you more than its probability would justify?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "What the scale measures, and what it does not",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Carleton and colleagues describe intolerance of uncertainty as the tendency to consider the possibility of a negative event unacceptable, regardless of the probability of its occurrence. The twelve-item short version was derived from the original 27-item scale in two student samples, and a two-factor structure was found."
+     },
+     {
+      "k": "p",
+      "t": "The total of the twelve statements describes a trait-like attitude to uncertainty. It does not measure how much worry you have at the moment, it is not a clinical anxiety level, and it says nothing about an anxiety disorder. According to the wording and scoring checked in open-access papers, each item is 1–5 and the total is 12–60 (Vadivel 2022, Feng 2022)."
+     },
+     {
+      "k": "p",
+      "t": "The Hungarian translation here is our own work. A Hungarian validation study exists (Bakos and Koós 2024, a non-clinical sample of 1,747); I did not copy the text used there, I only refer to it. That study did not confirm the two-factor structure by confirmatory factor analysis, but exploratory analysis found the same two factors, and internal reliability was excellent. We give no cut-off: no published value was taken over."
+     }
+    ]
+   },
+   {
+    "h": "How it works",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "According to the model, an uncertain situation acts as a signal: attention turns to the possible bad outcome, thinking takes a \"what if\" direction, the body becomes more tense, and action either shifts toward reassurance (checking, asking, over-planning) or fails to happen, because a decision is also a risk. After a brief relief, the uncertainty returns.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "In the early study by Dugas and colleagues, intolerance of uncertainty was the most important factor distinguishing patients with generalised anxiety from non-clinical controls (24 patients, 20 controls). The sample was small, so this is rather a starting point. In 328 people seeking treatment, McEvoy and Mahoney found that intolerance of uncertainty partially mediated the relationship between neuroticism and several anxiety symptoms as well as depression. Shihata and colleagues regard the construct as a risk and maintaining factor spanning several disorders.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "This is a research association, not a causal judgement about you. It means that one's relationship to uncertainty may play a part in many different difficulties.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Where it may come from",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "This questionnaire does not reveal what is behind your sensitivity. Several paths are conceivable."
+     },
+     {
+      "k": "p",
+      "t": "Temperament may play a part: some people are more sensitive to possible dangers (research has examined this in connection with neuroticism). Learning may play a part: if unpredictability at home was unpleasant or dangerous, predictability became safety. Your current life may also play a part: with a lot of change, a demanding period or responsibility, not knowing is harder. Shihata and colleagues mention developmental factors among the still poorly understood areas.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Possible explanations, not a proven story.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Unmet needs and inner conflict",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Often the desire for protection, controllability and preparedness lies beneath it."
+     },
+     {
+      "k": "p",
+      "t": "One of your voices says: \"if I know everything, I'll be calm\". The other: \"you can never know everything, and that is exhausting\"."
+     },
+     {
+      "k": "p",
+      "t": "A further tension lies between flexibility and predictability: you would like life to be open, but the openness makes you uneasy."
+     }
+    ]
+   },
+   {
+    "h": "Typical automatic thoughts",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "\"If I don't know what will happen, I can't be calm.\"",
+       "\"Things that are not foreseen always turn out badly.\"",
+       "\"Better not to do it than to be wrong.\"",
+       "\"I always have to know what comes next.\"",
+       "\"Uncertainty is unfair.\"",
+       "\"I won't decide until I'm sure.\""
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Triggering situations and maintaining cycles",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Typical triggers: waiting for a result, a new situation, change at work, ambiguity in a relationship, a medical examination, a financial decision."
+     },
+     {
+      "k": "p",
+      "t": "The language of schema therapy distinguishes three reactions.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "**Surrender.** You accept uncertainty as unbearable and live accordingly: you do not commit, you do not begin."
+     },
+     {
+      "k": "p",
+      "t": "**Avoidance.** You avoid open situations, postpone, and wait for someone else to decide."
+     },
+     {
+      "k": "p",
+      "t": "**Overcompensation.** You calculate everything in advance, write lists, seek reassurance. At first it works, then the checking itself starts to weigh on you."
+     },
+     {
+      "k": "p",
+      "t": "The cycle closes like this: an open situation, unease, seeking reassurance, brief calm, then an open situation again."
+     }
+    ]
+   },
+   {
+    "h": "Areas of life",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Work.** An unclear assignment, a reorganisation or a new task can easily unsettle you. The state of \"I don't know yet\" can also be held in a workable way for a while."
+     },
+     {
+      "k": "p",
+      "t": "**Partnership.** If the other person's feelings or intentions are not clear, a request for reassurance can easily arise. The other person sometimes feels this as pressure."
+     },
+     {
+      "k": "p",
+      "t": "**Health.** Waiting before a diagnosis can be especially hard. Here the specialist's information is decisive; the questionnaire can say nothing about this."
+     },
+     {
+      "k": "p",
+      "t": "**Decisions.** With a big choice (moving, a job) the wish to \"play it safe\" can drag the decision out."
+     }
+    ]
+   },
+   {
+    "h": "Strengths and blind spots",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "*Strengths.* Someone who finds uncertainty hard to bear is often farsighted, thorough and reliable."
+     },
+     {
+      "k": "p",
+      "t": "*Blind spots.* First: complete certainty does not exist, so searching for it can exhaust you. Second: seeking reassurance may strengthen the belief that uncertainty is dangerous. Third: a smaller number is not always calm, it can be carelessness."
+     }
+    ]
+   },
+   {
+    "h": "Distinctions",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Intolerance of uncertainty and worry.** Worry is a habit of thought (PSWQ); intolerance of uncertainty is an underlying attitude. According to research they are related but not identical."
+     },
+     {
+      "k": "p",
+      "t": "**Intolerance of uncertainty and exacting standards.** Exacting standards strive to eliminate mistakes; intolerance of uncertainty is about the burden of not knowing."
+     },
+     {
+      "k": "p",
+      "t": "**Intolerance of uncertainty and anxiety symptoms.** The GAD-7 asks about recent symptoms, the IUS-12 about a more lasting attitude; do not compare the two numbers."
+     }
+    ]
+   },
+   {
+    "h": "Low, medium and high score",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "We set no cut-off, since there is no published limit. The lines below are reference points only."
+     },
+     {
+      "k": "p",
+      "t": "**Lower range.** Not knowing is mostly bearable. This can also be flexibility, but it sometimes means you notice risks less."
+     },
+     {
+      "k": "p",
+      "t": "**Middle range.** It depends on the situation: some things do not bother you, and others do. It is worth seeing which topic raises it."
+     },
+     {
+      "k": "p",
+      "t": "**Higher range.** Uncertain situations often make you uneasy, and you tend either to seek reassurance or to put things off. If this impedes daily life, it is worth talking to a professional; the number means neither a cause nor a diagnosis."
+     }
+    ]
+   },
+   {
+    "h": "Cases",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The two people below are fictional; your circumstances may be different."
+     },
+     {
+      "k": "h3",
+      "t": "Réka, 29, researcher"
+     },
+     {
+      "k": "p",
+      "t": "Réka is waiting for the result of a grant application, and for three weeks the waiting has been unbearable. Her IUS-12 total is high."
+     },
+     {
+      "k": "p",
+      "t": "For Réka the unease is mainly about the waiting, not the outcome.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Her boss asks:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"When will you get the decision?\"",
+       "\"I don't know exactly, sometime at the end of the month.\"",
+       "\"What can you make progress on until then?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Réka writes a list of things she can influence. The waiting does not go away, but it rules her day less."
+     },
+     {
+      "k": "p",
+      "t": "The lesson: marking out what can be influenced can ease things, even if the uncertainty remains."
+     },
+     {
+      "k": "p",
+      "t": "What can you really influence right now?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "István, 61, retired"
+     },
+     {
+      "k": "p",
+      "t": "István always plans everything in advance, and gladly gives up trips if he cannot see all the details beforehand."
+     },
+     {
+      "k": "p",
+      "t": "For István planning gives security, but narrows his living space.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "His wife says:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"After all these years I would like to travel somewhere.\"",
+       "\"We don't know what the hotel will be like.\"",
+       "\"That's exactly why it's interesting.\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "István takes on a weekend with no detailed plan. Afterwards he says it was less bad than he expected."
+     },
+     {
+      "k": "p",
+      "t": "The lesson: a small step can bring new experience."
+     },
+     {
+      "k": "p",
+      "t": "What small uncertainty would you take on this week?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Communication examples",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Everyday sentences with a possible alternative:"
+     },
+     {
+      "k": "ul",
+      "items": [
+       "Instead of: \"Are you sure?\" (for the fifth time). Try: \"I've already had an answer, now I'll try to let it go.\"",
+       "Instead of: \"I can't decide until it's certain.\" You could say: \"This much information is enough for a first step.\"",
+       "To your partner: \"I need a bit of predictability, but I don't want you to have to solve that.\"",
+       "At work: \"Could you add what deadline I can count on?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "A short conversation about an open situation:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"I don't know yet whether I will have a place in the next project.\"",
+       "\"That is unpleasant. What can you do until then?\"",
+       "\"I'll write the report, and we'll see about the rest.\""
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Exercises",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Three small trials; they do not replace therapy. If your anxiety rises, or self-harm comes to mind, stop and talk to someone."
+     },
+     {
+      "k": "h3",
+      "t": "1. Small uncertainty"
+     },
+     {
+      "k": "p",
+      "t": "*Aim:* to get used to not knowing on a small scale. *Duration:* three weeks, twice a week."
+     },
+     {
+      "k": "p",
+      "t": "Choose an insignificant situation (a new restaurant, an unfamiliar route) and do not prepare for everything. Afterwards write down what came of it."
+     },
+     {
+      "k": "p",
+      "t": "*Note:* do not use this exercise for high stakes."
+     },
+     {
+      "k": "h3",
+      "t": "2. Influence list"
+     },
+     {
+      "k": "p",
+      "t": "*Aim:* to separate what can be influenced from what cannot. *Duration:* a quarter of an hour."
+     },
+     {
+      "k": "p",
+      "t": "List what worries you, then mark what you have some influence over. For the rest write: \"not up to me\"."
+     },
+     {
+      "k": "p",
+      "t": "*Note:* the list does not reassure at once; the aim is rearrangement."
+     },
+     {
+      "k": "h3",
+      "t": "3. Reassurance diary"
+     },
+     {
+      "k": "p",
+      "t": "*Aim:* to notice how much you ask or check. *Duration:* fourteen days."
+     },
+     {
+      "k": "p",
+      "t": "Note how many times you asked for reassurance or checked. Just observe, do not forbid yourself."
+     },
+     {
+      "k": "p",
+      "t": "*Note:* the number is not a problem in itself; the pattern is the point."
+     }
+    ]
+   },
+   {
+    "h": "When is it worth seeking help?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "If tension caused by uncertainty does not ease for months, hinders your decisions, or worsens your sleep and relationships, talk to your family doctor or ask for an appointment with a psychologist or psychiatrist. If you see the situation as hopeless, or the thought comes to harm yourself, call the Lelki Elsősegély Telefonszolgálat (Hungarian mental first aid line) on 116-123 (free of charge, round-the-clock service), and in immediate danger 112."
+     }
+    ]
+   },
+   {
+    "h": "Literature and limitations",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The short version of the scale (Carleton 2007), comparison of clinical and non-clinical samples (Carleton 2012), the review of theoretical models (Carleton 2016), the mediating role (McEvoy 2012), the worry model (Dugas 1998), the structure of the original scale (Buhr 2002), the study of the Hungarian version (Bakos 2024), the research agenda for emotional disorders (Shihata 2016).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Most of the research was done on English-language samples, is correlational, and the underlying model is disputed. We present the Hungarian items in our own translation, the score is not a diagnosis, and no professional has reviewed it."
      }
     ]
    }
@@ -60594,6 +62762,459 @@ export const chaptersL={
    }
   ]
  },
+ "pswq.total": {
+  "title": "Worry (PSWQ total score)",
+  "sections": [
+   {
+    "h": "In brief",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "You are lying in bed, and around the outcome of tomorrow's meeting one new \"what if\" scenario after another appears. By the time one ends, the next has already begun, and sleep slips further away.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "The sixteen statements of the PSWQ look for an answer to how typical worrying is of you: is it frequent, does it take over, and can you stop it. Five items are reverse-scored, the total falls between 16 and 80, and the higher the number, the more frequent and the harder-to-restrain worry it describes.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Worry is not a flaw: it is also part of planning and caution. The scale starts from how far it turns into going round in circles, and it does not decide whether your worries are justified.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Which of your worries spoke louder than the action it actually called for?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "What the scale measures, and what it does not",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The PSWQ was developed by Meyer, Miller, Metzger and Borkovec; according to the description in the 1990 paper, the sixteen items were assembled from a large initial item pool by factor analysis, with high internal reliability and good test-retest reliability. According to the authors' report, the score was independent of social desirability and distinguished students who met all, some or none of the DSM-III-R criteria for generalised anxiety."
+     },
+     {
+      "k": "p",
+      "t": "Brown, Antony and Barlow later found the questionnaire unidimensional in a sample of 436 patients with anxiety disorders and 32 healthy controls, and found that it separated the generalised anxiety group from the other anxiety disorders and from obsessive-compulsive disorder as well. These papers describe the properties of the scale, not you."
+     },
+     {
+      "k": "p",
+      "t": "The PSWQ examines a habit of thinking: how general worrying is and how hard it is to put aside. It does not measure the intensity of momentary anxiety or physical symptoms, and it is not a diagnostic tool. The items and the scoring have been checked against an open-access source: the paper by Bani Issa and colleagues gives the sixteen statements, the 1–5 scale, items 1, 3, 8, 10 and 11 as reverse-scored, and the 16–80 point range. I found no validated Hungarian version; the items here are our own translations. For this reason we give no cut-off, since no published cut-off value was adopted."
+     }
+    ]
+   },
+   {
+    "h": "How it works",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Worry is mainly a train of thought in words about possible bad outcomes. The cycle often starts with an everyday cue (an e-mail, a deadline, a bodily sensation), the mind looks for danger, the head begins asking \"what if…?\", this brings tension and unease, the body becomes more tired and more alert, and behaviour seeks reassurance, postponement or checking. This may relieve things in the short run, but in the longer run it adds a new burden.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "According to Hirsch and Mathews's model, worry arises from the interplay of involuntary processes (attentional and interpretive habits that favour threat) and voluntary processes (for example, directing attention), and takes a verbal form when we try to solve a situation perceived as a threat. The review by Behar and colleagues presents five theoretical models of generalised anxiety, among them the avoidance, intolerance-of-uncertainty, metacognitive and emotion-regulation models.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "According to Brosschot and colleagues, worry and rumination are common responses to stress that can prolong the emotional and physiological activation tied to stress. The finding is preliminary and review-based.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "No model tells you what is happening for you. What can be seen is that worry is often not a solution but a thought loop that keeps spinning.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Where it may come from",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A sixteen-item questionnaire cannot tell why you are a worrier, if you are one. Several paths are conceivable, even together."
+     },
+     {
+      "k": "p",
+      "t": "Temperament may play a part: some people are more sensitive to uncertainty and possible threats. Learned patterns may play a part: if there was a lot of fretting, caution or spoken worry at home, that can accustom you to calm feeling suspicious. Life circumstances may play a part too: under lasting pressure, unexpected events, exhaustion or responsibility, worry is more frequent.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "All of this is a possible explanation, not a certain claim. A habit can arise in several ways, and it can change.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Unmet needs and inner conflict",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Behind worry there is often a need for safety and predictability: you would like to know that everything will be all right and that you are prepared."
+     },
+     {
+      "k": "p",
+      "t": "One of your voices says: \"better to think it all through in advance\". The other: \"this is too much already, I cannot switch off\". The pull between the two is natural."
+     },
+     {
+      "k": "p",
+      "t": "Another conflict lies between responsibility and control: if you are responsible for everything, it is easy to believe that you can keep the outcome in check by thinking."
+     }
+    ]
+   },
+   {
+    "h": "Typical automatic thoughts",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "\"If I don't go through it now, I'll regret it later.\"",
+       "\"What if I left something out?\"",
+       "\"It's fine that I worry, at least I'm prepared.\"",
+       "\"As soon as this is solved, the next thing comes.\"",
+       "\"I can't stop, even though I know it makes no sense.\"",
+       "\"If I don't worry, that's irresponsible.\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "The sentence \"if I don't worry, I'm irresponsible\" can matter a great deal: if you feel worry is proof of caring, you will be less inclined to let it go."
+     }
+    ]
+   },
+   {
+    "h": "Triggering situations and maintaining cycles",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Common triggers: deadlines, unexpected news, waiting for a result, the hours before decisions, uncertainty about health, money or children."
+     },
+     {
+      "k": "p",
+      "t": "In the language of schema therapy, three kinds of response can be distinguished.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "**Surrender.** You take it as \"this is just how I am\", and the worries lead. Part of the day is spent with the worries."
+     },
+     {
+      "k": "p",
+      "t": "**Avoidance.** You postpone and avoid decisions, because even the thinking is exhausting enough. Through avoidance it never becomes clear how solvable the situation would have been."
+     },
+     {
+      "k": "p",
+      "t": "**Overcompensation.** You over-plan everything, keep asking for reassurance, and check. This lowers unease for a while, and then the checking itself becomes a burden."
+     },
+     {
+      "k": "p",
+      "t": "The cycle often closes like this: worry, a little relief from planning or checking, then the feeling of \"I may have left something out\"."
+     }
+    ]
+   },
+   {
+    "h": "Areas of life",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Work.** Worrying about tasks and deadlines can be useful, but if after every finished piece of work you immediately fear the next one, rest does not happen."
+     },
+     {
+      "k": "p",
+      "t": "**Partnership.** A partner of someone who worries a lot sometimes feels that even during shared time their attention is elsewhere. At other times the other person receives some of the worry: they start to worry too."
+     },
+     {
+      "k": "p",
+      "t": "**Family and children.** A child's safety, health or performance is a natural area for worry. The difficulty begins when the worry manages your tension instead of the child's needs."
+     },
+     {
+      "k": "p",
+      "t": "**Health.** A single bodily signal can easily set off a loop. Here it is worth keeping the medical question and the circle of thoughts apart."
+     },
+     {
+      "k": "p",
+      "t": "**Sleep.** In the evening the outer stimuli fall away, and worry can become louder."
+     }
+    ]
+   },
+   {
+    "h": "Strengths and blind spots",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "*Strengths.* Someone prone to worry is often careful, thorough and responsible. They notice possible obstacles and do not drift along carelessly."
+     },
+     {
+      "k": "p",
+      "t": "*Blind spots.* First, worry takes a lot of energy, and the present becomes less enjoyable. Second, worrying without a plan does not reduce risk, only calm. Third, a low score is not necessarily favourable either: if someone does not worry but this is rather avoidance, real tasks may be pushed into the background."
+     }
+    ]
+   },
+   {
+    "h": "Distinctions",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Worry and planning.** Planning leads to steps and times. Worry leads to repeated questions. If at the end of the train of thought there is no new information or step, it is probably worry."
+     },
+     {
+      "k": "p",
+      "t": "**PSWQ and GAD-7.** The GAD-7 looks at the symptoms of the past two weeks. The PSWQ looks at what thinking habit you have. They are different measures and cannot be compared directly."
+     },
+     {
+      "k": "p",
+      "t": "**Worry and rumination.** Worry points to the future, rumination to the past and to low mood. The two often go together but are not the same."
+     },
+     {
+      "k": "p",
+      "t": "**Worry and intolerance of uncertainty.** The IUS-12 probes one's relationship to uncertainty. The two concepts are related, but they are separate constructs, and their scores are not interchangeable."
+     }
+    ]
+   },
+   {
+    "h": "Low, medium and high score",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "We draw no bands, because no published cut-off was adopted. The description below is orientation, not a population ranking."
+     },
+     {
+      "k": "p",
+      "t": "**Lower value.** You find most of the sixteen statements less characteristic. This generally indicates that worry is rarer or easier to let go, but it can also mean avoidance if important things are left undone in the meantime."
+     },
+     {
+      "k": "p",
+      "t": "**Medium value.** You worry at times, but can mostly stop. It is worth observing what pushes it up, for example pressure, exhaustion or uncertainty."
+     },
+     {
+      "k": "p",
+      "t": "**Higher value.** Worry is frequent, takes over, and is hard to stop. If this impedes daily life or is lasting, it is worth talking to a professional. Neither a diagnosis nor a cause can be read from the score."
+     },
+     {
+      "k": "p",
+      "t": "The reverse-scored items can also be looked at separately: if your score is high there, meaning you find it hard to let go of concerns, that indicates a different pattern from being high on items similar to \"I worry all the time\"."
+     }
+    ]
+   },
+   {
+    "h": "Cases",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The people are fictional, and their circumstances may differ from yours."
+     },
+     {
+      "k": "h3",
+      "t": "Dorka, 31, project manager"
+     },
+     {
+      "k": "p",
+      "t": "Dorka's score is high. By evening a list always builds up of \"things I should still take care of\", and until it is done she cannot sleep."
+     },
+     {
+      "k": "p",
+      "t": "For Dorka, worry is organised around responsibility, and the list is no longer planning but repetition.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Her colleague asks:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"How many items are on the list?\"",
+       "\"About fifteen. But new ones keep coming.\"",
+       "\"And which two cannot wait until morning?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Dorka leaves two items on the list and writes the rest on another sheet, with a note to look at it at 9 a.m. Weeks later she says the sheet stayed empty on most evenings."
+     },
+     {
+      "k": "p",
+      "t": "What this shows is that ranking and a set time can lift some of the load."
+     },
+     {
+      "k": "p",
+      "t": "Which item on your evening list truly cannot wait until morning?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Gábor, 58, machine fitter"
+     },
+     {
+      "k": "p",
+      "t": "Gábor's score is low. He says he doesn't tend to worry, and his family says that this is why it is hard to get him to the doctor."
+     },
+     {
+      "k": "p",
+      "t": "Behind Gábor's low score there may be avoidance too: not worrying is here one form of postponement.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "His daughter says:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"Dad, your shoulder has hurt for months.\"",
+       "\"It'll pass, why worry.\"",
+       "\"You don't need to worry. You need to book an appointment.\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Gábor finally goes to his GP. Afterwards he puts it this way: it was not worry that was missing, but a step."
+     },
+     {
+      "k": "p",
+      "t": "What this shows is that a low number is not always calm: the problem may be left out."
+     },
+     {
+      "k": "p",
+      "t": "When did you put something off with \"why worry about it\"?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Communication examples",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A few sentence variants; the first is the habitual reflex, the second a possibility. Adapt them to your own voice."
+     },
+     {
+      "k": "ul",
+      "items": [
+       "Instead of: \"I always ask once more, so that nothing gets left out.\" Try: \"I'll go through it once now, and then put it down.\"",
+       "Instead of: \"Don't say anything, I'm worrying, and you wouldn't understand anyway.\" You could also say: \"My head is racing right now, it would help if you just listened.\"",
+       "Instead of reassuring the other person again and again. Try: \"I've already said what I know. We'll wait it out together.\"",
+       "At work: \"I would like to know on what criteria you will be evaluating, so that I can prepare in time.\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "A short exchange showing what it sounds like when the loop is interrupted:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"That's the third time you've recounted the deadlines.\"",
+       "\"I know. I'm afraid I missed something.\"",
+       "\"What if you put it down for twenty minutes and looked again tomorrow morning?\""
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Exercises",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Three attempts; they do not serve in place of professional help. If your tension rises, or a self-harming thought appears, stop and reach out to someone."
+     },
+     {
+      "k": "h3",
+      "t": "1. Worry time"
+     },
+     {
+      "k": "p",
+      "t": "*Aim:* to give the worry a frame. *Time:* fourteen days, fifteen minutes a day."
+     },
+     {
+      "k": "p",
+      "t": "Set a time of day. If a worry comes during the day, note it in one sentence and postpone it to the set time. There, go through it: which one points to something to do, and which does not."
+     },
+     {
+      "k": "p",
+      "t": "*Careful:* do not force yourself to suppress. The aim is postponing, not prohibiting."
+     },
+     {
+      "k": "h3",
+      "t": "2. Step or circle"
+     },
+     {
+      "k": "p",
+      "t": "*Aim:* to separate planning from circling. *Time:* a few minutes at a time."
+     },
+     {
+      "k": "p",
+      "t": "Write down the worry, and next to it: \"What can I do today?\" If there is an answer, put it in the calendar. If there is none, write: \"Nothing to do right now.\""
+     },
+     {
+      "k": "p",
+      "t": "*Careful:* do not expect complete relief. \"Nothing to do\" is also a result."
+     },
+     {
+      "k": "h3",
+      "t": "3. Forecast and reality"
+     },
+     {
+      "k": "p",
+      "t": "*Aim:* to compare worries with outcomes. *Time:* four weeks."
+     },
+     {
+      "k": "p",
+      "t": "Note what you feared, and later what happened. See in how many cases the alarm told the truth."
+     },
+     {
+      "k": "p",
+      "t": "*Careful:* if reality was harder than you expected, do not use that to judge how \"justified\" your worrying was."
+     }
+    ]
+   },
+   {
+    "h": "When is it worth seeking help?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "If worry has lasted for months, disturbs your sleep, your work or your relationships, and you cannot manage it alone, talk to your GP or ask for an appointment with a psychologist or psychiatrist. If hopelessness or a thought of harming yourself also appears, do not wait: the Hungarian Lelki Elsősegély Telefonszolgálat (mental first aid line) at 116-123 can be called free of charge, day and night, and in immediate danger call 112."
+     }
+    ]
+   },
+   {
+    "h": "Literature and limitations",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Sources: the development of the questionnaire (Meyer 1990), its psychometric study in a clinical sample (Brown 1992), the items and scoring in an open-access paper (Bani Issa 2023), the effect of worry on the stress response (Brosschot 2006), the cognitive model (Hirsch 2012), theoretical models of generalised anxiety (Behar 2009), and the measurement of content-independent repetitive negative thinking (Ehring 2011).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Most of the cited studies are in English, on student or patient samples, show group-level patterns, and some of the models are still disputed. The Hungarian items are our own translation, not validated; the number is not a diagnosis and not a forecast. No professional has reviewed it."
+     }
+    ]
+   }
+  ]
+ },
  "pulse.cbiP": {
   "title": "Exhaustion in the monthly snapshot (CBI personal, short use)",
   "sections": [
@@ -69136,6 +71757,908 @@ export const chaptersL={
      {
       "k": "p",
       "t": "With all that said: the number rests on five items we translated ourselves, without Hungarian validation, we drew the bands ourselves, and there was no professional review. It indicates a direction of values; it says nothing about your character or your future actions."
+     }
+    ]
+   }
+  ]
+ },
+ "rrs.brood": {
+  "title": "Brooding (RRS-10, brooding)",
+  "sections": [
+   {
+    "h": "In brief",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "An acquaintance has not replied to your message, and for the rest of the afternoon this goes round in your head: \"What did I do wrong? Why does this always happen to me?\" The questions circle and circle, yet no answer comes.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "The five items of the RRS-10 brooding subscale ask how often, in a low mood, you get stuck on \"why me?\" kinds of questions. Every item has four steps, the total falls between 5 and 20, and a higher number means more frequent brooding. The scale has no reverse-scored items.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "The problem is not that you think about your feelings. What matters is whether the thinking takes you forward or only repeats itself.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Research has linked brooding to low mood dragging on, so it is worth getting to know your own pattern. A high number here is not a verdict but a starting point: it shows where it may be worth handling a low mood differently.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Which \"why\" question have you not received an answer to, however many times you asked it?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "What the scale measures, and what it does not",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Brooding is the other subscale of the RRS-10. In 2003 Treynor, Gonzalez and Nolen-Hoeksema separated two subscales from the items of the ruminative response scale: brooding and reflection. The shortened ten-item version was also, in the research, a response to the problem of content overlap between the original scale and depressive symptoms (Lee 2014). I found the verified wording and numbering of the items in open-access papers (Sütterlin 2012, Whitmer 2012, Espinosa 2022)."
+     },
+     {
+      "k": "p",
+      "t": "The five brooding statements (\"What am I doing to deserve this?\", \"Why do I always react this way?\", thinking about a recent situation wishing it had gone better, \"Why do I have problems other people don't?\", \"Why can't I handle things better?\") describe questioning, self-evaluating thinking aimed at the distance between your situation and the state you would like. In a sample of 300 people aged 15 to 87, Sütterlin and colleagues confirmed that the ruminative response questionnaire splits into two components, brooding and reflective pondering; rumination decreased with age, and life satisfaction was associated with brooding."
+     },
+     {
+      "k": "p",
+      "t": "The scale measures how you tend to respond to your low mood. It does not reveal how low you are, and it does not replace the PHQ-9. It does not measure periods when you were not in a low mood, and it makes no diagnosis. The Hungarian wording of the items is a local translation; I found no validated Hungarian version. We give no cut-off, as no value was taken over from a publication."
+     }
+    ]
+   },
+   {
+    "h": "How it works",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The cycle typically starts with an unpleasant event. The thought appears (\"why me?\"), this brings sadness, helplessness or anger, the body tires, and behaviour can go two ways: less activity, or going over conversations and events again and again. In the end the mood does not lift, tasks slip, and there is even more reason for further brooding.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "According to Nolen-Hoeksema's 1991 theory, people who respond by concentrating on the symptoms, causes and consequences of their low mood may have longer depressive episodes than those who distract themselves or act, because brooding distorts thinking and hinders practical action and problem solving. According to a later review of the theory, rumination can intensify depression and negative thinking and impair problem solving and social support, but research suggests that it predicts onset more consistently than duration.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Combining 241 effect sizes from 114 studies, Aldao and colleagues found a large-effect association between rumination and psychological symptoms (anxiety, depression, eating and substance-related disorders), larger than for the other strategies examined.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "All of this is at group level. It does not follow that all brooding does harm, or that you are doing it wrong in a given situation.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Where it may come from",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The questionnaire cannot tell where your tendency to brood comes from. Several paths are possible."
+     },
+     {
+      "k": "p",
+      "t": "One path is a learned response: if in childhood a low mood was followed by questions, a search for explanations or self-blame, this may have become built in. Another path is temperament: in some people sensitivity to negative emotions is stronger. The third is the situation: under lasting stress, loneliness, lack of support or exhaustion, brooding is more frequent. The fourth is the relational response: if your troubles were not listened to, it comes more easily to work through them alone, in your head.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "These are possible explanations, not a proven past. It is conceivable that none of them applies to you, or that several do.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Unmet needs and inner conflict",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Behind brooding there is often a need for understanding and a sense of fairness: you would like to know why it happened, so that you can avoid it next time."
+     },
+     {
+      "k": "p",
+      "t": "One voice whispers: \"if I find out the cause, I'll feel relieved\". The other: \"I've thought it through a thousand times, and it did not get better\". It is easy to get stuck between the two."
+     },
+     {
+      "k": "p",
+      "t": "Another tension lies between self-criticism and compassion: the sentence \"why am I like this\" is often a judgement, not a question."
+     }
+    ]
+   },
+   {
+    "h": "Typical automatic thoughts",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "\"What is wrong with me? It's always like this.\"",
+       "\"Others wouldn't react like this.\"",
+       "\"It must have been my fault.\"",
+       "\"If I knew why, it would be easier.\"",
+       "\"Why can't I handle this better?\"",
+       "\"That's just how it is with me.\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "A sentence like \"others wouldn't react like this\" is a comparison with no actual data behind it, and it deepens the mood further."
+     }
+    ]
+   },
+   {
+    "h": "Triggering situations and maintaining cycles",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Typical triggers: social rejection or being ignored, failure, criticism, being alone in the evening, exhaustion, or recalling an old situation."
+     },
+     {
+      "k": "p",
+      "t": "The coping modes in the language of schema therapy:",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "**Surrender.** You believe the inner voice and let brooding take the evening."
+     },
+     {
+      "k": "p",
+      "t": "**Avoidance.** You hide behind a screen, eating, sleeping or being busy so that you do not have to think. This eases things temporarily, but the question returns later."
+     },
+     {
+      "k": "p",
+      "t": "**Overcompensation.** You want to \"analyse everything out\" to gain control, and in the process the need for control becomes the burden."
+     },
+     {
+      "k": "p",
+      "t": "The maintaining cycle is this: low mood, repeated questions, the mood does not improve, the new feeling of failure breeds new questions."
+     }
+    ]
+   },
+   {
+    "h": "Areas of life",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Partnership.** While brooding, it is easy to misread the other person's silence: one withdraws, the other does not know why."
+     },
+     {
+      "k": "p",
+      "t": "**Friendship.** Someone who ruminates a lot sometimes seeks others less, so the support they most need decreases."
+     },
+     {
+      "k": "p",
+      "t": "**Family.** Old grievances and family sayings come up again and again, as if they contained the explanation for the present situation."
+     },
+     {
+      "k": "p",
+      "t": "**Work.** After a critical remark you can return to it for hours, and attention is lost from the task."
+     }
+    ]
+   },
+   {
+    "h": "Strengths and blind spots",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "*Strengths.* Someone prone to brooding is often sensitive, self-reflective and demanding of themselves. The capacity for thinking is a value in itself."
+     },
+     {
+      "k": "p",
+      "t": "*Blind spots.* First, brooding can give a sense of control while not moving you forward. Second, it can hide the small thing to do that might help. Third, the items refer to low mood: if you are rarely low, a low number rather reflects few occasions, not that you never ruminate."
+     }
+    ]
+   },
+   {
+    "h": "Distinctions",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Brooding and reflection.** Brooding is passive: repeating self-tormenting questions. Reflection is more purposeful thinking it over. The RRS-10 gives separate points for the two, and in research they were not related to low mood in the same way."
+     },
+     {
+      "k": "p",
+      "t": "**Brooding and worry.** Worry is about future dangers, brooding about what has already happened and about your state. The PSWQ measures the former."
+     },
+     {
+      "k": "p",
+      "t": "**Brooding and depression.** Brooding is not the same as low mood: the items of the RRS-10 were chosen precisely so as not to overlap with the symptoms of depression. If low mood is lasting, it has to be looked at separately."
+     },
+     {
+      "k": "p",
+      "t": "**Brooding and self-compassion.** Self-compassion means what tone you take with yourself in times of trouble; it can be the counterpole of brooding."
+     }
+    ]
+   },
+   {
+    "h": "Low, medium and high score",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "We draw no bands, because no cut-off was taken over from a publication. What follows are descriptive reference points, not a ranking and not a diagnosis."
+     },
+     {
+      "k": "p",
+      "t": "**Low range (around 5–9).** In a low mood you rarely get stuck on \"why me?\" kinds of questions. This is often a good sign, but it can happen that you rather get distracted and feelings are left out."
+     },
+     {
+      "k": "p",
+      "t": "**Middle range (around 10–14).** At times brooding drags on. It is worth observing when."
+     },
+     {
+      "k": "p",
+      "t": "**High range (around 15–20).** In a low mood you often brood, and this is probably a burden. If it has been going on for weeks and disturbs everyday life, it is worth talking to someone. The questionnaire does not reveal the cause."
+     },
+     {
+      "k": "p",
+      "t": "The numbers are orientation approximations by score range, not published cut-offs."
+     }
+    ]
+   },
+   {
+    "h": "Cases",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The people are fictional; your situation may differ."
+     },
+     {
+      "k": "h3",
+      "t": "Réka, 27, graphic designer"
+     },
+     {
+      "k": "p",
+      "t": "After a rejected application, Réka runs through the same questions for three days. Her score is high."
+     },
+     {
+      "k": "p",
+      "t": "In Réka's case brooding also carries a critical voice (\"why am I not good enough?\"), and self-judgement operates around the failure.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Her friend calls:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"What is the worst thing that comes to mind?\"",
+       "\"That I'll never be good enough.\"",
+       "\"And what have you actually received feedback on?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Réka writes down the reviewer's concrete comments on the application and picks two she can work on. The brooding becomes less frequent, but does not disappear."
+     },
+     {
+      "k": "p",
+      "t": "What this shows is that making the questions concrete can help, but it does not remove the feeling."
+     },
+     {
+      "k": "p",
+      "t": "Which general judgement could you replace with a concrete fact?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Tibor, 52, teacher"
+     },
+     {
+      "k": "p",
+      "t": "Since his divorce, Tibor replays his arguments in the evenings. His score is medium, but high in the evening."
+     },
+     {
+      "k": "p",
+      "t": "In Tibor's case brooding grows alongside loneliness: there is no one he could tell.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "His son asks:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"Dad, what do you do in the evenings?\"",
+       "\"I think.\"",
+       "\"Would you rather go for a walk with me?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Tibor goes for a walk with his son twice a week. He says that at those times he does not have to think everything through."
+     },
+     {
+      "k": "p",
+      "t": "What this shows is that social connection can break the cycle, even if it does not solve the question."
+     },
+     {
+      "k": "p",
+      "t": "With whom could you break the circling train of thought of your evenings?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Communication examples",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Sentence variants: first the habitual thought, then a possible alternative."
+     },
+     {
+      "k": "ul",
+      "items": [
+       "Instead of: \"It must have been my fault.\" Try: \"What do I know for certain about what happened?\"",
+       "Instead of: \"Why didn't they call back?\" You could also say: \"I would like to ask something when you have time.\"",
+       "Instead of: \"Same thing again.\" Try: \"I am thinking about this again. What is one small thing I can do today?\"",
+       "To someone close: \"I'm not asking for a solution, I would just like you to know what is on my mind.\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "A conversation in which the brooding is put into words:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"All evening I kept wondering why I said that.\"",
+       "\"And did you find an answer?\"",
+       "\"No, I just feel worse and worse.\""
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Exercises",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Three short trials; they do not take the place of a professional. If your thoughts darken, or a self-harming thought arises, stop and turn to someone."
+     },
+     {
+      "k": "h3",
+      "t": "1. Swapping the question"
+     },
+     {
+      "k": "p",
+      "t": "*Aim:* to put a \"what\" and \"how\" question next to the \"why\" questions. *Time:* fourteen days, a few minutes each evening."
+     },
+     {
+      "k": "p",
+      "t": "Write down the brooding question, and next to it one that can also be answered with action: \"What would help a little right now?\""
+     },
+     {
+      "k": "p",
+      "t": "*Note:* you do not have to silence the first question, it is enough to write the other next to it."
+     },
+     {
+      "k": "h3",
+      "t": "2. A small step"
+     },
+     {
+      "k": "p",
+      "t": "*Aim:* a small action independent of mood. *Time:* ten minutes."
+     },
+     {
+      "k": "p",
+      "t": "In a low mood, choose a small task (a walk, a shower, a message) and do it before you think further."
+     },
+     {
+      "k": "p",
+      "t": "*Note:* do not measure by mood whether it worked. The step taken already counts."
+     },
+     {
+      "k": "h3",
+      "t": "3. Sharing"
+     },
+     {
+      "k": "p",
+      "t": "*Aim:* to bring the thought loop before an outsider. *Time:* once a week."
+     },
+     {
+      "k": "p",
+      "t": "Tell someone what is on your mind, and listen to what they see in it."
+     },
+     {
+      "k": "p",
+      "t": "*Note:* if the conversation also goes round and round, change the topic or move out together."
+     }
+    ]
+   },
+   {
+    "h": "When is it worth seeking help?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "If brooding and low mood have lasted for weeks, and your sleep, your interest or your work suffers too, turn to a family doctor, a psychologist or a psychiatrist. If the thought comes that you no longer want to live, or you want to harm yourself, do not stay alone: the Hungarian mental first aid line, Lelki Elsősegély Telefonszolgálat (116-123), is free and always available, and in immediate danger call 112."
+     }
+    ]
+   },
+   {
+    "h": "Literature and limitations",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Sources: the original paper on the RRS-10 (Treynor 2003), the response styles theory (Nolen-Hoeksema 1991), its review (Nolen-Hoeksema 2008), the meta-analysis of strategies (Aldao 2010), the constructive and unconstructive forms of repetitive thought (Watkins 2008), the structure of subscales and items in open-access papers (Sütterlin 2012, Whitmer 2012, Lee 2014, Espinosa 2022).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "A limitation is that the arrangement of items into two subscales is not the same in every paper: in a Korean study of patients with depression, the shortened scale split into two factors, and the brooding factor was more closely related to depression, anxiety and worry (Lee 2014). The cited works were mostly done on English-language or other-language samples; the Hungarian items are our own translations, without validation. The score is not a diagnosis, and no professional has reviewed it."
+     }
+    ]
+   }
+  ]
+ },
+ "rrs.reflect": {
+  "title": "Reflection (RRS-10, reflection)",
+  "sections": [
+   {
+    "h": "In brief",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "You have closed a bad week. On Sunday evening you sit down alone, write out what weighs on you, then go through which thread is connected to which. This is not the same as when the same sentence turns in your head for hours and in the end you feel even worse.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "With five statements, the reflection subscale of the RRS-10 looks at how far you deliberately turn inward in order to understand why you feel what you feel. You answer each item from 1 to 4; the score falls between 5 and 20, and there are no reverse-scored items. Alongside brooding, the scale is the second component of the ruminative response style questionnaire known from research.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "In research, reflection behaved differently from brooding, but the scientific picture here is less clear-cut. So this score is worth reading with caution: it does not show whether you think in a good or a bad way, but how much you tend to return consciously to your feelings.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "The last time you analysed yourself, did a decision or a step follow?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "What the scale measures, and what it does not",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The five items of the reflection scale describe purposeful self-observation during a low mood: analysing recent events, withdrawing alone and thinking over your feelings, writing down and analysing your thoughts, and analysing your personality. In the ten-item version, these five items stand beside the five brooding items."
+     },
+     {
+      "k": "p",
+      "t": "The subscales of the questionnaire were originally published in 2003 (Treynor and colleagues). I checked the items in open-access papers (Sütterlin 2012, Espinosa 2022). The assignment of the reflection items is partly indirect: the numbering of the five brooding items was consistent across several sources, the other five items remained for reflection, and two of them (items 7 and 20) are also confirmed by a separate paper (Lee 2014). We state this openly here."
+     },
+     {
+      "k": "p",
+      "t": "The scale measures how often you engage in deliberate self-examination, not its quality. It does not say whether the result built anything. It is not a diagnostic tool, and does not replace separately measuring low mood. I found no verified Hungarian version; the items are local translations. We draw no bands either: no cut-off was taken over from a source."
+     }
+    ]
+   },
+   {
+    "h": "How it works",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Reflection is deliberate: you decide to give a little time to understanding something. According to the theoretical description, a low mood does not go away by itself, but thinking it over can offer a new perspective and can put thoughts in order.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "According to a more recent summary by Nolen-Hoeksema and colleagues, distinguishing rumination from \"more adaptive self-reflection\" is one of the new directions in research. According to Watkins's synthesis, the effect of repetitive thought depends on its content, on the situation in which it occurs, and on how concrete or abstract the level of processing is. This means that the same \"thinking it over\" can be both helpful and harmful.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "In a sample of Korean patients with major depression, the short questionnaire split into two factors, but the reflection factor explained less variance than brooding (12.5 percent versus 56.6 percent), and was less related to clinical symptoms (Lee 2014).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "It follows that reflection is not the same as good thinking. The useful version is probably concrete, built on questions, and leads somewhere. The score you filled in does not by itself reveal which version you use.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Where it may come from",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The questionnaire does not reveal why you turn inward. Several paths are possible."
+     },
+     {
+      "k": "p",
+      "t": "It can be temperamental: some people are naturally curious about their own inner workings. It can be learned: if feelings were talked about at home, or if a teacher, parent or therapist set an example of self-observation. It can be tied to the situation: during a crisis, loss or change, it is natural to think a lot. It can also be a cooler style: someone who receives less support tends to process things alone.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "These are possible explanations. They do not allow a statement of what your own route was.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Unmet needs and inner conflict",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Reflection often springs from a desire for self-knowledge and understanding: you would like to see through what is happening to you."
+     },
+     {
+      "k": "p",
+      "t": "One part of you says: \"if I understand, it will be easier\". Another part calls out: \"I'm analysing myself again, and nothing changes\". Someone who likes self-examination may recognise this dialogue."
+     },
+     {
+      "k": "p",
+      "t": "Another pull: between being alone and connecting. Withdrawing rests you, but if it always happens alone, the outside perspective is missing."
+     }
+    ]
+   },
+   {
+    "h": "Typical automatic thoughts",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "\"I can only move on if I understand first.\"",
+       "\"I have to write this down, or it will be lost.\"",
+       "\"I can think it over best on my own.\"",
+       "\"If I analyse enough, the explanation will come.\"",
+       "\"This is already the fourth analysis, and it still isn't clear.\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "The last kind of sentence is an important signal: when the analysis no longer brings new information, it is worth switching to some action."
+     }
+    ]
+   },
+   {
+    "h": "Triggering situations and maintaining cycles",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Typical triggers: an evening after a conflict, a change in your life, an unexpected emotion, or a longer silence when you finally have time for yourself."
+     },
+     {
+      "k": "p",
+      "t": "The coping responses in the language of schema therapy:",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "**Surrender.** You give yourself over to analysis and spend hours on it without any step being taken."
+     },
+     {
+      "k": "p",
+      "t": "**Avoidance.** You escape into analysis from the conversation or the feeling. Intellectual processing then serves as a protective shield."
+     },
+     {
+      "k": "p",
+      "t": "**Overcompensation.** You want to keep everything under control by understanding it in advance. Analysis turns from a tool into a rule."
+     },
+     {
+      "k": "p",
+      "t": "The maintaining cycle: a hard feeling, analysis, partial understanding, a new question, more analysis. The cycle breaks when the analysis becomes a question or a step."
+     }
+    ]
+   },
+   {
+    "h": "Areas of life",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Partnership.** The other person sometimes feels that you are \"analysing\" them or the relationship instead of feeling with them. At other times it helps precisely that you can put into words what you felt."
+     },
+     {
+      "k": "p",
+      "t": "**Friendship.** Someone who likes to muse can be a good conversation partner, but care is needed that the conversation does not become one-sided analysis."
+     },
+     {
+      "k": "p",
+      "t": "**Work.** Reflection is useful for looking back and drawing lessons, but it does not replace the decision."
+     },
+     {
+      "k": "p",
+      "t": "**Therapy and self-knowledge.** Here reflection is a natural tool. The question is whether the thoughts lead to a step that can be tried."
+     }
+    ]
+   },
+   {
+    "h": "Strengths and blind spots",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "*Strengths.* The capacity for self-examination is valuable: it helps you learn from experience, handle situations more flexibly, and build a more honest relationship with yourself."
+     },
+     {
+      "k": "p",
+      "t": "*Blind spots.* First, reflection can easily slide into brooding when you are low. Second, intellectual understanding does not replace experiencing feelings. Finally, the questionnaire asks about your habit, not its usefulness."
+     }
+    ]
+   },
+   {
+    "h": "Distinctions",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Reflection and brooding.** Brooding is passive, repetitive, self-tormenting. Reflection is purposeful, built on questions. They do not measure the same thing, so the two scores have to be looked at separately. The two subscales can also be related to each other."
+     },
+     {
+      "k": "p",
+      "t": "**Reflection and mindfulness.** Mindfulness is accepting attention to the experience of the moment, without interpretation. Reflection is analytical and explanation-seeking."
+     },
+     {
+      "k": "p",
+      "t": "**Reflection and self-compassion.** Self-compassion is a kind attitude toward difficulties. One can reflect kindly and critically alike."
+     },
+     {
+      "k": "p",
+      "t": "**Reflection and worry.** Reflection is directed at feelings and events that have already happened. Worry is directed at the future. The PSWQ measures the latter."
+     }
+    ]
+   },
+   {
+    "h": "Low, medium and high score",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "There is no cut-off here either: no published cut-off was taken over. What follows is only an orientation, not a judgement."
+     },
+     {
+      "k": "p",
+      "t": "**Smaller score (around 5–9).** You rarely turn inward deliberately when in a bad mood. This can be a coping style (you rather act, or get distracted), but it can also be that your feelings less often come into the centre of your attention."
+     },
+     {
+      "k": "p",
+      "t": "**Middle score (around 10–14).** You sometimes give time to thinking things over. It is worth seeing what follows: a step, relief or another round."
+     },
+     {
+      "k": "p",
+      "t": "**Larger score (around 15–20).** In a bad mood you analyse yourself a lot. This can be a useful self-knowledge habit, but if your brooding score is also high, it is worth watching whether the analysis turns into going round in circles."
+     },
+     {
+      "k": "p",
+      "t": "The numbers in brackets are only orientation approximations, not published limits."
+     }
+    ]
+   },
+   {
+    "h": "Cases",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Fictional characters follow; your life may differ from theirs."
+     },
+     {
+      "k": "h3",
+      "t": "Zsófi, 34, studying psychology"
+     },
+     {
+      "k": "p",
+      "t": "Zsófi's score is high, and she keeps a diary. She regularly looks back over the entries, searching for patterns."
+     },
+     {
+      "k": "p",
+      "t": "Zsófi's reflection is rich, but for some time the Sunday-evening analyses have brought nothing new.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Her teacher asks:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"What did you do with the last analysis?\"",
+       "\"Nothing. I don't understand enough yet.\"",
+       "\"What would be a small experiment for this week?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Zsófi picks a single situation and tries out a different response. In the diary she now notes the result."
+     },
+     {
+      "k": "p",
+      "t": "What this shows is that reflection is valuable, but trying things out makes it complete."
+     },
+     {
+      "k": "p",
+      "t": "Which of your insights is still waiting for you to try it out?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "András, 45, system administrator"
+     },
+     {
+      "k": "p",
+      "t": "András's score is low. By his own account he does not \"do feelings\"; he would rather fix what is broken."
+     },
+     {
+      "k": "p",
+      "t": "For András quick action is effective, but the feelings running in the background get no attention.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "His partner says:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"You haven't talked about the thing at work for three months.\"",
+       "\"What should I say? I solved it.\"",
+       "\"How it felt.\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "András writes down three sentences about what he felt. It is hard at first, but the next day he can say more."
+     },
+     {
+      "k": "p",
+      "t": "What this shows is that a small score is not a flaw, but a little turning inward might be useful."
+     },
+     {
+      "k": "p",
+      "t": "When did you last think over your feelings after a hard situation, not just the tasks?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Communication examples",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Sentence variants: first the habitual wording, then a possibility."
+     },
+     {
+      "k": "ul",
+      "items": [
+       "Instead of: \"Let me think, I'll get back to you.\" Try: \"I would like to give it some time, I'll come back on Wednesday evening.\"",
+       "Instead of: \"I know why I'm like this.\" You could also say: \"I have an idea, but it might not be true.\"",
+       "Instead of repeating the analyses. Try: \"This is the pattern I see. What do you suggest?\"",
+       "To someone close: \"I don't want a solution, I would just like you to hear what is on my mind.\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "A conversation about when thinking helps and when it no longer does:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"I wrote three pages about why I am tense.\"",
+       "\"Did anything new come out of it?\"",
+       "\"One thing did: the deadline at the end of the week. The rest was repetition.\""
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Exercises",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Three small experiments; they do not take the place of therapy. If, while analysing, ever darker thoughts appear, or a self-harming urge, stop and tell someone close to you."
+     },
+     {
+      "k": "h3",
+      "t": "1. Question and step"
+     },
+     {
+      "k": "p",
+      "t": "*Aim:* to turn analysis into action. *Time:* fourteen days, ten minutes a day."
+     },
+     {
+      "k": "p",
+      "t": "Write down your question, then in two sentences your possible answer, and a small step for the next day."
+     },
+     {
+      "k": "p",
+      "t": "*Careful:* the step can be a single message or a short walk."
+     },
+     {
+      "k": "h3",
+      "t": "2. Time frame"
+     },
+     {
+      "k": "p",
+      "t": "*Aim:* so that the analysis does not stretch on endlessly. *Time:* fifteen minutes."
+     },
+     {
+      "k": "p",
+      "t": "Set a timer. When it runs out, write down what you found out and what you did not. Leave the rest for the next day."
+     },
+     {
+      "k": "p",
+      "t": "*Careful:* if the feeling comes that \"one more round is needed\", note the question and return to it tomorrow."
+     },
+     {
+      "k": "h3",
+      "t": "3. An outside eye"
+     },
+     {
+      "k": "p",
+      "t": "*Aim:* to compare the inner analysis with another perspective. *Time:* once a week."
+     },
+     {
+      "k": "p",
+      "t": "Tell someone about an analysis of yourself, and ask them for feedback."
+     },
+     {
+      "k": "p",
+      "t": "*Note:* you do not have to take over their opinion, it is enough if it gives a new angle."
+     }
+    ]
+   },
+   {
+    "h": "When is it worth seeking help?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "If self-analysis worsens your well-being, weighs on you for weeks, your sleep is upset or tasks are left undone, ask for an appointment with a family doctor, psychologist or psychiatrist. If the thought arises that your life is meaningless or that you would harm yourself, do not get through it alone: call 116-123 (the Hungarian mental first aid line, Lelki Elsősegély Telefonszolgálat, free of charge, at any hour of the day), and in acute danger 112."
+     }
+    ]
+   },
+   {
+    "h": "Literature and limitations",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "What stands behind the chapter: the first description of the subscales (Treynor 2003), the later revision of the theory (Nolen-Hoeksema 2008), the two faces of repetitive thought (Watkins 2008), the two-component structure in a general sample (Sütterlin 2012), the Korean study of the shorter scale (Lee 2014), rumination and worry in adolescents (Espinosa 2022) and the meta-analysis (Aldao 2010).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Limitations: in research the reflection subscale is less stable than brooding. The assignment of items rests partly on an indirect source; the Hungarian text is unvalidated, the studies ran on samples in other languages, and the number is not a diagnostic indicator. No reviewer has seen it yet."
      }
     ]
    }

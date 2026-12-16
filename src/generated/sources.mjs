@@ -1,5 +1,5 @@
 // GENERÁLT FÁJL – ne szerkeszd. Forrás: content/sources.json. Generálja: node tools/build-index.mjs
-export const sourcesCheckedOn="2026-12-15"
+export const sourcesCheckedOn="2026-12-16"
 export const sources8={
  "origins81": [
   "Pilkington és mtsai · Adverse childhood experiences and early maladaptive schemas in adulthood",
@@ -4044,5 +4044,167 @@ export const sources8={
   "Empirikus vizsgálat",
   "25526910",
   2015
+ ],
+ "meyer1990": [
+  "Meyer és mtsai · Development and validation of the Penn State Worry Questionnaire",
+  "Az eredeti közlemény (PSWQ)",
+  "2076086",
+  1990
+ ],
+ "brown1992": [
+  "Brown és mtsai · Psychometric properties of the Penn State Worry Questionnaire in a clinical anxiety disorders sample",
+  "Pszichometriai vizsgálat (436 szorongásos beteg)",
+  "1540110",
+  1992
+ ],
+ "brosschot2006": [
+  "Brosschot és mtsai · The perseverative cognition hypothesis: a review of worry, prolonged stress-related physiological activation, and health",
+  "Áttekintés",
+  "16439263",
+  2006
+ ],
+ "hirsch2012": [
+  "Hirsch és Mathews · A cognitive model of pathological worry",
+  "Elméleti modell",
+  "22863541",
+  2012
+ ],
+ "behar2009": [
+  "Behar és mtsai · Current theoretical models of generalized anxiety disorder (GAD): conceptual review and treatment implications",
+  "Áttekintés",
+  "19700258",
+  2009
+ ],
+ "bani2023": [
+  "Bani Issa és mtsai · Evaluation of the effectiveness of sleep hygiene education and FITBIT devices on quality of sleep and psychological worry: a pilot quasi-experimental study among first-year college students",
+  "Nyílt hozzáférésű közlemény (a PSWQ tételei és pontozása)",
+  "37680271",
+  2023
+ ],
+ "nolenhoeksema1991": [
+  "Nolen-Hoeksema · Responses to depression and their effects on the duration of depressive episodes",
+  "Elméleti és kísérleti áttekintés",
+  "1757671",
+  1991
+ ],
+ "ehring2011": [
+  "Ehring és mtsai · The Perseverative Thinking Questionnaire (PTQ): validation of a content-independent measure of repetitive negative thinking",
+  "Pszichometriai vizsgálat",
+  "21315886",
+  2011
+ ],
+ "sutterlin2012": [
+  "Sütterlin és mtsai · Rumination and age: some things get better",
+  "Nyílt hozzáférésű közlemény (az RRS 10 tétele)",
+  "22500227",
+  2012
+ ],
+ "whitmer2012": [
+  "Whitmer és Gotlib · Depressive rumination and the C957T polymorphism of the DRD2 gene",
+  "Nyílt hozzáférésű közlemény (a töprengés 5 tétele)",
+  "22864973",
+  2012
+ ],
+ "lee2014": [
+  "Lee és Kim · Cross-cultural adaptation, reliability, and validity of the revised korean version of ruminative response scale",
+  "Pszichometriai vizsgálat (koreai RRS)",
+  "24605125",
+  2014
+ ],
+ "espinosa2022": [
+  "Espinosa és mtsai · Repetitive Negative Thinking Processes Account for Gender Differences in Depression and Anxiety During Adolescence",
+  "Nyílt hozzáférésű közlemény (a töprengés tételeinek számozása)",
+  "35251444",
+  2022
+ ],
+ "carleton2007ius": [
+  "Carleton és mtsai · Fearing the unknown: a short version of the Intolerance of Uncertainty Scale",
+  "Az eredeti közlemény (IUS-12)",
+  "16647833",
+  2007
+ ],
+ "buhr2002": [
+  "Buhr és Dugas · The Intolerance of Uncertainty Scale: psychometric properties of the English version",
+  "Pszichometriai vizsgálat",
+  "12186356",
+  2002
+ ],
+ "dugas1998": [
+  "Dugas és mtsai · Generalized anxiety disorder: a preliminary test of a conceptual model",
+  "Esetkontroll vizsgálat",
+  "9613027",
+  1998
+ ],
+ "carleton2012": [
+  "Carleton és mtsai · Increasingly certain about uncertainty: Intolerance of uncertainty across anxiety and depression",
+  "Pszichometriai vizsgálat (klinikai és közösségi minták)",
+  "22366534",
+  2012
+ ],
+ "carleton2016": [
+  "Carleton · Into the unknown: A review and synthesis of contemporary models involving uncertainty",
+  "Áttekintés",
+  "26945765",
+  2016
+ ],
+ "mcevoy2012": [
+  "McEvoy és Mahoney · To be sure, to be sure: intolerance of uncertainty mediates symptoms of various anxiety disorders and depression",
+  "Mediációs vizsgálat (328 fő)",
+  "22697442",
+  2012
+ ],
+ "bakos2024": [
+  "Bakos és Koós · Psychometric properties of the Hungarian version of the Intolerance of Uncertainty Scale - Short Version (IUS-12)",
+  "Magyar pszichometriai vizsgálat (IUS-12)",
+  "38603549",
+  2024
+ ],
+ "feng2022": [
+  "Feng és mtsai · The relations between different components of intolerance of uncertainty and symptoms of depression during the COVID-19 pandemic: A network analysis",
+  "Nyílt hozzáférésű közlemény (az IUS-12 tételei)",
+  "36311506",
+  2022
+ ],
+ "vadivel2022": [
+  "Vadivel és mtsai · Intolerance of Uncertainty Scale-12: Psychometric Properties of This Construct Among Iranian Undergraduate Students",
+  "Nyílt hozzáférésű közlemény (az IUS-12 tételei és validitása)",
+  "35756321",
+  2022
+ ],
+ "broos2024": [
+  "Broos és mtsai · Trait and situation-specific intolerance of uncertainty predict affective symptoms during the COVID-19 pandemic",
+  "Nyílt hozzáférésű közlemény (az IUS-12 alskálái és pontozása)",
+  "38350541",
+  2024
+ ],
+ "fraley2011rs": [
+  "Fraley és mtsai · The Experiences in Close Relationships-Relationship Structures questionnaire: a method for assessing attachment orientations across relationships",
+  "Az eredeti közlemény (ECR-RS)",
+  "21443364",
+  2011
+ ],
+ "feddern2014": [
+  "Feddern Donbaek és Elklit · A validation of the Experiences in Close Relationships-Relationship Structures scale (ECR-RS) in adolescents",
+  "Pszichometriai vizsgálat (serdülők)",
+  "24215182",
+  2014
+ ],
+ "maghfira2023": [
+  "Maghfira és mtsai · The Indonesian Young-Adult Attachment (IYAA): An audio-video dataset for behavioral young-adult attachment assessment",
+  "Nyílt hozzáférésű közlemény (az ECR-RS tételei és pontozása)",
+  "37780464",
+  2023
+ ],
+ "azayem2024": [
+  "Azayem és mtsai · Beyond the filter: Impact of popularity on the mental health of social media influencers",
+  "Nyílt hozzáférésű közlemény (az ECR-RS skálája)",
+  "39465224",
+  2024
+ ],
+ "treynor2003": [
+  "Treynor és mtsai · Rumination reconsidered: a psychometric analysis",
+  "Az eredeti közlemény (RRS-10)",
+  "https://doi.org/10.1023/A:1023910315561",
+  2003
  ]
 }

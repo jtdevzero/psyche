@@ -293,5 +293,25 @@ export const guide = {
     "Melyik helyzetben jelenik meg ez a visszatérő gondolat?",
     "Mikor reagáltál már másképp egy hasonló helyzetben?",
     "Mit szeretnél legközelebb kipróbálni, amikor felismered ezt a mintát?"
+  ],
+  "pswq": [
+      "Melyik aggodalom tér vissza leggyakrabban, és mikor szokott a leghangosabb lenni?",
+      "Mit tennél, ha ahelyett, hogy tovább aggódsz, felírnád a következő konkrét lépést?",
+      "Mikor aggódtál utoljára feleslegesen, és mi történt végül?"
+  ],
+  "rrs": [
+      "Mire gondolsz legtöbbet, amikor rosszkedvű vagy?",
+      "Mi változik, ha a „miért” kérdés helyett azt kérdezed: mit tehetek ma egy kis dolgot?",
+      "Kivel tudnád megosztani azt, amin éppen rágódsz?"
+  ],
+  "ius12": [
+      "Melyik bizonytalan helyzetben érzed a legerősebb késztetést a biztosításra?",
+      "Mit halogatsz azért, mert még nem tudsz mindent?",
+      "Hogyan tudnál egy kis lépést tenni a teljes tisztázás nélkül?"
+  ],
+  "ecrrs": [
+      "Melyik kapcsolatodban érzed magad a legbiztonságosabban, és mi teszi ezt lehetővé?",
+      "Kinek mutatod meg legkevésbé, mit érzel valójában?",
+      "Melyik kapcsolatodban más a mintád, mint a többiben, és mit gondolsz, miért?"
   ]
 }

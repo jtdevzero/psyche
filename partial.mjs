@@ -9,6 +9,18 @@ const dimensionNames={
     "body-listen": "Test-hallgatás",
     "trusting": "Bizalom"
   },
+  "rrs": {
+    "brood": "Töprengés (brooding)",
+    "reflect": "Reflektálás (reflection)"
+  },
+  "ius12": {
+    "pros": "Prospektív szorongás",
+    "inh": "Inhibitoros szorongás"
+  },
+  "ecrrs": {
+    "anx": "Kötődési szorongás (ECR-RS)",
+    "avd": "Kötődési elkerülés (ECR-RS)"
+  },
   "sisses": {
     "ses": "SES — Szexuális izgalom",
     "sis1": "SIS1 — Belső gátlás",
@@ -128,9 +140,9 @@ const dimensionNames={
     "pu": "Büntető Készenlét"
   }
 }
-const simpleSum=new Set('ips gad7 rses gse bfne who5 ucla ess swls gq6 sas'.split(' '))
+const simpleSum=new Set('ips gad7 rses gse bfne who5 ucla ess swls gq6 sas pswq'.split(' '))
 const simpleMean=new Set('brs maas bas bscs'.split(' '))
-const groupedSum=new Set('bf pss fti mlq saps ders'.split(' '))
+const groupedSum=new Set('bf pss fti mlq saps ders rrs ius12'.split(' '))
 const extended={
   "ecr": {
     "anx": "Kötődési szorongás",

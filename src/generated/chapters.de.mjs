@@ -21842,6 +21842,896 @@ export const chaptersL={
    }
   ]
  },
+ "ecrrs.anx": {
+  "title": "Bindungsangst je Beziehung (ECR-RS)",
+  "sections": [
+   {
+    "h": "Kurz gesagt",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Deine Mutter hat seit zwei Tagen nicht auf deine Nachricht geantwortet, und du fragst dich schon, ob du sie gekränkt hast. Dein Partner lässt dich nie im Zweifel, dort denkst du kaum an so etwas. Deine Freundin schweigt eine Woche lang, und wieder wirst du angespannt. Derselbe Mensch, drei Beziehungen, dreierlei Unruhe.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Der ECR-RS stellt neun Aussagen zu vier Beziehungen getrennt: Mutter, Vater, Partner und beste Freundin bzw. bester Freund. Die Bindungsangst fragt nach dreierlei: ob du dir Sorgen machst, dass dem anderen eigentlich nichts an dir liegt, ob du fürchtest, verlassen zu werden, und ob du empfindest, dass du dem anderen weniger bedeutest als er dir. Jede Antwort hat sieben Stufen (1-7), das Ergebnis ist der Mittelwert der drei Items über die vier Beziehungen und liegt damit zwischen 1 und 7. Ein höherer Wert bedeutet stärkere Sorge in Beziehungen.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Wichtig: Dieser Fragebogen ist nicht identisch mit dem ECR-R, der aus einer einzigen, partnerschaftlichen Sicht mit 36 Items fragt. Die Werte beider lassen sich nicht vergleichen, und du kannst unterschiedliche Zahlen erhalten.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "In welcher Beziehung spürst du am meisten Unsicherheit darüber, ob du dem anderen etwas bedeutest?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Was die Skala misst und was nicht",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Der Fragebogen ist die Arbeit von Fraley, Heffernan, Vicary und Brumbaugh aus dem Jahr 2011. Ihr Ziel war, Bindungsangst und Vermeidung in mehreren Beziehungen gleichzeitig zu messen, weil Menschen nach Ansicht der Forschenden in verschiedenen Beziehungen unterschiedliche innere Modelle ausbilden können. Anhand der Daten von mehr als 21 000 Online-Teilnehmenden fanden die Autoren die Werte zuverlässig und die Struktur ähnlich der anderer Instrumente."
+     },
+     {
+      "k": "p",
+      "t": "In einer zweiten Studie (N = 388) sagten beziehungsspezifische Messungen Ergebnisse innerhalb und zwischen Personen im Allgemeinen besser voraus als allgemeine Bindungsmaße, während die allgemeineren Maße Persönlichkeitsmerkmale besser vorhersagten. Sie berichteten außerdem, dass Unterschiede zwischen den Modellen, für sich genommen und unabhängig vom durchschnittlichen Sicherheitsniveau, nicht mit psychischen Ergebnissen zusammenhingen."
+     },
+     {
+      "k": "p",
+      "t": "Die Angstskala erfasst die Furcht vor dem Verlust von Nähe und vor Zurückweisung. Sie misst nicht die Menge an Liebe, bewertet deine Beziehungen nicht und urteilt nicht über den anderen; eine Diagnose steht nicht dahinter. Die Items sind lokale Übersetzungen, und für dieses Instrument habe ich keine ungarische Validierung gefunden (die ungarische Fassung des ECR-R ist ein anderer Fragebogen). Wir geben keine Bandgrenzen an, weil wir keinen veröffentlichten Grenzwert verwendet haben."
+     }
+    ]
+   },
+   {
+    "h": "Wie es funktioniert",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Nach der Bindungstheorie bilden Menschen innere Modelle darüber, ob der andere verfügbar und verlässlich ist und ob sie selbst liebenswert sind. Seit der Arbeit von Hazan und Shaver von 1987 wird erforscht, wie dieses Denken auch in erwachsenen Partnerschaften auftritt. Der Kern der ängstlichen Richtung ist die Wahrnehmung unsicherer Verfügbarkeit: Die Aufmerksamkeit tastet die Signale des anderen ab, die Suche nach Bestätigung nimmt zu, und Distanz wirkt leicht bedrohlich.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Laut der Zusammenfassung von Mikulincer und Shaver ist unsichere Bindung ein bedeutsamer Faktor bei psychischen Störungen, und die Stärkung von Sicherheit kann die Genesung unterstützen. Feddern Donbaek und Elklit untersuchten den ECR-RS bei 15- bis 18-jährigen Jugendlichen (n = 1999) in der Mutter-Vater- und der Beste-Freund-Beziehung und fanden zwei miteinander korrelierende Faktoren, Angst und Vermeidung.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Die Forschung bezieht sich auf Gruppen. Über dich lässt sich nur sagen, dass der Fragebogen festhält, wie du bestimmte Beziehungen heute erlebst, nicht, dass es immer so war oder so bleibt.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Woher es kommen kann",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Aus einem Fragebogen geht nicht hervor, wie die Angst in dieser Beziehung entstanden ist."
+     },
+     {
+      "k": "p",
+      "t": "Fraley und Roisman schreiben in ihrer Übersicht über Langzeitstudien, dass der Zusammenhang zwischen dem erwachsenen Bindungsstil und früher Fürsorge schwach und inkonsistent ist, dass der Stil in jungen Jahren formbarer ist und dass frühe Erfahrung kein Schicksal ist. Ihrer Ansicht nach sind viele Fragen offen.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Mehrere Wege sind möglich: die Verfügbarkeit der Bezugspersonen, Erfahrungen in früheren Beziehungen (Freundschaften, Partnerschaften), unvorhersehbare Lebenslagen, Verluste oder Umzüge, eine konstitutionelle Empfindsamkeit oder das Verhalten der aktuellen Beziehung. Beziehungsspezifische Bindung bedeutet auch, dass die Erfahrung mit einem anderen Menschen ein neues Muster bieten kann.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "All das ist eine bedingte Erklärung. Wir können nicht sagen, was dir geschehen ist, und auch nicht, ob die Kindheit hinter der heutigen Angst steht.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Unerfüllte Bedürfnisse und innerer Konflikt",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Im Hintergrund stehen am häufigsten das Bedürfnis nach verlässlicher Nähe, nach Annahme und nach sicherer Verbindung."
+     },
+     {
+      "k": "p",
+      "t": "Eine innere Stimme fordert Bestätigung: „Soll ich fragen, ob ich wirklich wichtig bin?“ Die andere bremst: „Sei keine Last, sonst geht er oder sie am Ende noch.“"
+     },
+     {
+      "k": "p",
+      "t": "Der andere Gegensatz verläuft zwischen Annäherung und Angst vor Zurückweisung: Je näher du gehen würdest, desto verletzlicher bist du."
+     }
+    ]
+   },
+   {
+    "h": "Typische automatische Gedanken",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "„Wahrscheinlich hänge nur ich mehr daran.“",
+       "„Wenn er oder sie nicht schreibt, stimmt etwas zwischen uns nicht.“",
+       "„Ich bin ihm oder ihr nicht wichtig genug.“",
+       "„Wenn er oder sie sich entfernt, verliere ich ihn oder sie.“",
+       "„Ich muss fragen, ob er oder sie mich wirklich liebt.“",
+       "„Für andere ist es leicht, für mich nie.“"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Auslösende Situationen und aufrechterhaltende Kreisläufe",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Typische Auslöser: eine unbeantwortete Nachricht, die Beschäftigung des anderen, Schweigen nach einem Streit, das Auftauchen einer neuen Bekanntschaft, Distanz, eine Reise des anderen, ein großes Familienereignis."
+     },
+     {
+      "k": "p",
+      "t": "In der Sprache der Schematherapie sind drei Antworten möglich:",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "**Unterwerfung.** Du nimmst die Unsicherheit hin und passt dich entsprechend an: Du bist nachgiebig, damit der andere nicht böse wird, und sagst selten, was dich verletzt."
+     },
+     {
+      "k": "p",
+      "t": "**Vermeidung.** Du ziehst dich zurück, damit es nicht wehtut: Du beendest die Verbindung selbst, bevor es der andere tut."
+     },
+     {
+      "k": "p",
+      "t": "**Überkompensation.** Du suchst den anderen oft auf, kontrollierst, bittest um Bestätigung oder wirst wütend, wenn du sie nicht bekommst."
+     },
+     {
+      "k": "p",
+      "t": "Der aufrechterhaltende Kreislauf: Signal, Sorge, Suche nach Bestätigung, kurze Beruhigung, dann bringt das nächste Schweigen wieder Unruhe. Der andere erlebt das Suchen manchmal als Druck und zieht sich dadurch tatsächlich zurück."
+     }
+    ]
+   },
+   {
+    "h": "Lebensbereiche",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Mutter, Vater.** Angst vor den Eltern ist nicht dasselbe wie Liebe. Dazu kann das Gefühl gehören, alles getan zu haben und trotzdem nicht geschätzt zu werden, oder dass familiäre Nähe an Bedingungen geknüpft ist."
+     },
+     {
+      "k": "p",
+      "t": "**Partnerschaft.** Hier zeigen sich am häufigsten das Bitten um Bestätigung, Eifersucht oder Sorge um die Zukunft der Beziehung."
+     },
+     {
+      "k": "p",
+      "t": "**Freundschaft.** Ein Schweigen oder ein abgesagtes Treffen kann schmerzen, und der Gedanke, dass du nicht mehr zählst, kommt leicht."
+     },
+     {
+      "k": "p",
+      "t": "**Arbeit und Alltag.** Die Angst kann auf das Verhältnis zu Vorgesetzten oder Kollegen übergreifen, wenn Rückmeldungen ausbleiben."
+     }
+    ]
+   },
+   {
+    "h": "Stärken und blinde Flecken",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "*Stärken.* Wer empfindsam für Beziehungen ist, ist oft aufmerksam, einfühlsam und engagiert und tut viel für die Beziehung."
+     },
+     {
+      "k": "p",
+      "t": "*Blinde Flecken.* Bei hoher Angst ist es leicht, das Verhalten des anderen falsch zu lesen. Die Suche nach Bestätigung beruhigt kurzfristig und verstärkt langfristig die Bedürftigkeit. Auch ein niedriger Wert bedeutet nicht immer Sicherheit: Dahinter kann unterdrückte Sorge stehen oder dass die Beziehung weniger wichtig ist."
+     }
+    ]
+   },
+   {
+    "h": "Abgrenzungen",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**ECR-RS und ECR-R.** Hier erscheinen vier Beziehungen mit je neun Aussagen; der ECR-R misst die partnerschaftliche Bindung mit 36 Items. Die Namen sind ähnlich, die Werte jedoch nicht vergleichbar."
+     },
+     {
+      "k": "p",
+      "t": "**Angst und Vermeidung.** Das eine ist die Furcht, Nähe zu verlieren, das andere das Unbehagen an Nähe; beide können sich unabhängig voneinander entwickeln."
+     },
+     {
+      "k": "p",
+      "t": "**Bindungsangst und allgemeine Angst.** Bindungsangst betrifft Beziehungen, die allgemeine Angst (zum Beispiel der GAD-7) ist ein breiteres Symptombild."
+     },
+     {
+      "k": "p",
+      "t": "**Bindungsangst und das Verlassenheitsschema.** Das Schema Verlassenheit/Instabilität im YSQ berührt ein ähnliches Thema, ist aber ein anderes Instrument, und die Werte sind nicht vergleichbar."
+     }
+    ]
+   },
+   {
+    "h": "Niedriger, mittlerer und hoher Wert",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wir geben keine Grenzwerte an. Der Mittelwert liegt zwischen 1 und 7; das Folgende dient nur der Veranschaulichung."
+     },
+     {
+      "k": "p",
+      "t": "**Niedrigerer Mittelwert.** Über die vier Beziehungen hinweg sorgst du dich wenig, dass der andere dich verlässt oder sich nicht um dich kümmert. Das spiegelt in der Regel Sicherheit wider, kann aber auch unterdrückte Sorge bedeuten."
+     },
+     {
+      "k": "p",
+      "t": "**Mittlerer Mittelwert.** In manchen Beziehungen oder bestimmten Situationen steigt die Unsicherheit. Es lohnt sich zu schauen, in welcher Beziehung."
+     },
+     {
+      "k": "p",
+      "t": "**Höherer Mittelwert.** In deinen Beziehungen tritt oft die Furcht vor Verlassenwerden oder Gleichgültigkeit auf. Wenn das eine Last ist, lohnt sich ein Gespräch mit einer Fachperson."
+     },
+     {
+      "k": "p",
+      "t": "Die Aufschlüsselung nach Beziehung kann viel helfen: Hinter dem Mittelwert kann eine einzige Beziehung stehen. Die Aufschlüsselung siehst du im Kopf des Ergebnisses; dieses Kapitel bewertet sie nicht gesondert."
+     }
+    ]
+   },
+   {
+    "h": "Fälle",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Die Fälle sind erfunden; dein Leben kann einen anderen Weg gehen."
+     },
+     {
+      "k": "h3",
+      "t": "Panna, 28, Grundschullehrerin"
+     },
+     {
+      "k": "p",
+      "t": "Pannas Angst ist in der Partnerschaft hoch und in der Beziehung zu ihrem Vater niedrig. Wenn ihr Partner spät antwortet, wird ihr fast übel."
+     },
+     {
+      "k": "p",
+      "t": "Bei Panna zeigt sich die beziehungsspezifische Bindung: Es geht nicht um eine allgemeine Eigenschaft des Menschen.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Ihre Freundin fragt:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Schreibst du deinem Vater auch so viel?“",
+       "„Ihm nicht. Bei ihm habe ich keine Angst, dass er verschwindet.“",
+       "„Wodurch unterscheidet sich dein Partner?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Panna erkennt, dass sie von ihrem Partner Bestätigung erwartet, von ihrem Vater aber nicht. Sie vereinbaren, sich abends eine kurze Nachricht zu schicken."
+     },
+     {
+      "k": "p",
+      "t": "Was zeigt das? Die Sicht Beziehung für Beziehung kann helfen zu bemerken, wo die Angst stark ist."
+     },
+     {
+      "k": "p",
+      "t": "In welcher Beziehung spürst du starke Sorge, und in welcher fast keine?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Gergő, 41, Ingenieur"
+     },
+     {
+      "k": "p",
+      "t": "Gergős Angst ist in allen vier Beziehungen niedrig. Er macht sich normalerweise keine Sorgen darüber, ob man sich um ihn kümmert."
+     },
+     {
+      "k": "p",
+      "t": "Bei Gergő kann neben der niedrigen Angst auch der Vermeidungswert wichtig sein.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Seine Frau sagt:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Du fragst nie, wie es mit uns steht.“",
+       "„Weil ich mir keine Sorgen mache.“",
+       "„Ich fände es schön, wenn du manchmal auch fragen würdest.“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Gergő fragt seine Frau einmal pro Woche, wie sie sich in der Beziehung fühlt."
+     },
+     {
+      "k": "p",
+      "t": "Was zeigt das? Niedrige Angst bedeutet nicht, dass der andere sich nicht wünscht, gefragt zu werden."
+     },
+     {
+      "k": "p",
+      "t": "Wann hast du zuletzt jemanden nach eurer Beziehung gefragt, nicht nur nach Aufgaben?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Kommunikationsbeispiele",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Alltägliche Sätze und eine weichere Formulierung:"
+     },
+     {
+      "k": "ul",
+      "items": [
+       "Statt: „Bist du böse auf mich?“ (zum dritten Mal). Versuche: „Deine Stimme klang seltsam. Kann ich etwas tun?“",
+       "Statt: „Bist du sicher, dass du mich noch liebst?“ Du kannst sagen: „Ich brauche gerade viel Bestätigung. Könntest du mir etwas sagen?“",
+       "Statt: Verstummen oder gekränkte Distanz. Versuche: „Es hat wehgetan, dass du nicht geantwortet hast. Können wir darüber reden?“",
+       "An eine Freundin oder einen Freund: „Du hast mir gefehlt. Ich würde mich freuen, wenn wir uns am Wochenende treffen.“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Ein kurzes Gespräch nach einer unbeantworteten Nachricht:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Seit heute Morgen hat er nicht geantwortet, vielleicht stimmt etwas nicht.“",
+       "„Vielleicht ist er nur in einer Besprechung. Was würdest du sagen, wenn ihr euch heute Abend seht?“",
+       "„Dass er mir gefehlt hat und ein Gespräch gut wäre.“"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Übungen",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Drei Versuche, die keine Therapie ersetzen. Wenn die Unruhe dabei zunimmt oder ein selbstverletzender Gedanke auftaucht, leg sie beiseite und wende dich an jemanden."
+     },
+     {
+      "k": "h3",
+      "t": "1. Beziehungskarte"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* sehen, in welcher Beziehung die Angst stark ist. *Dauer:* zwanzig Minuten."
+     },
+     {
+      "k": "p",
+      "t": "Zeichne vier Kreise (Mutter, Vater, Partner, Freund) und markiere bei jedem, wie sicher du bist, dass du zählst."
+     },
+     {
+      "k": "p",
+      "t": "*Hinweis:* Du musst nicht überall dieselbe Zahl vergeben."
+     },
+     {
+      "k": "h3",
+      "t": "2. Warte-Notiz"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* das Suchen nach Bestätigung aufschieben. *Dauer:* vierzehn Tage."
+     },
+     {
+      "k": "p",
+      "t": "Wenn der Drang kommt zu fragen, ob man sich um dich sorgt, schreibe auf, was du ohne die Frage fühlen würdest, und warte zehn Minuten."
+     },
+     {
+      "k": "p",
+      "t": "*Hinweis:* Dein Ziel ist nicht, nie zu fragen, sondern selbst zu entscheiden, wann."
+     },
+     {
+      "k": "h3",
+      "t": "3. Die Bitte aussprechen"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* ein Bedürfnis direkt ausdrücken. *Dauer:* einmal pro Woche."
+     },
+     {
+      "k": "p",
+      "t": "Sag in einem Satz, was du in der Beziehung brauchst (zum Beispiel „eine Nachricht am Abend würde mir guttun“)."
+     },
+     {
+      "k": "p",
+      "t": "*Hinweis:* Der andere darf auch Nein sagen; das Aussprechen ist das Wesentliche."
+     }
+    ]
+   },
+   {
+    "h": "Wann lohnt es sich, Hilfe zu suchen?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wenn die Beziehungsangst dich seit Monaten auslaugt, mit Eifersucht, Kontrollzwang oder anhaltender Traurigkeit einhergeht, such fachliche Hilfe (Psychologin oder Psychologe, Therapeutin oder Therapeut, Psychiater). Wenn dir nach einem Beziehungsverlust der Gedanke kommt, nicht mehr leben zu wollen oder dir etwas anzutun, warte nicht: Der ungarische Lelki Elsősegély Telefonszolgálat (seelische Erste Hilfe per Telefon) ist unter 116-123 rund um die Uhr kostenlos erreichbar, bei unmittelbarer Gefahr die 112. Auch in einer gewalttätigen Beziehung lohnt es sich, sofort Hilfe zu suchen."
+     }
+    ]
+   },
+   {
+    "h": "Literatur und Grenzen",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wir stützten uns auf die Erstveröffentlichung des ECR-RS (Fraley u. a. 2011), die Überprüfung an einer Jugendstichprobe (Feddern Donbaek und Elklit 2014), die Analyse der Messinstrumente (Fraley u. a. 2000), die Übersicht zur Entwicklung erwachsener Stile (Fraley und Roisman 2019), den psychopathologischen Überblick (Mikulincer und Shaver 2012), die klassische Studie zur romantischen Bindung (Hazan und Shaver 1987) und die Arbeit von Simpson und Rholes.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Grenzen: überwiegend englischsprachige Daten, beziehungsspezifische Modelle sind noch wenig erforscht, die ungarischen Items sind nicht validiert, die Skala ist Selbstauskunft. Sie ist keine Diagnose und bewertet deine Beziehungen nicht; eine fachliche Prüfung gab es nicht."
+     }
+    ]
+   }
+  ]
+ },
+ "ecrrs.avd": {
+  "title": "Bindungsvermeidung je Beziehung (ECR-RS)",
+  "sections": [
+   {
+    "h": "Kurz gesagt",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wenn etwas nicht stimmt, ist dein erster Gedanke: „Ich löse das allein.“ Dein Freund fragt, was los ist, und du sagst: nichts. Mit deiner Mutter sprichst du gern über das Wetter, aber nicht darüber, was dich bedrückt. Dein Partner beklagt sich dagegen gelegentlich, es sei schwer, dir nahezukommen, und du widersprichst, weil für dich alles in Ordnung ist.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Die Vermeidungsseite des ECR-RS besteht aus sechs Aussagen, die getrennt auf vier Beziehungen bezogen werden (Mutter, Vater, Partner, beste Freundin bzw. bester Freund): ob es hilft, dich in schweren Zeiten an sie zu wenden, ob du deine Probleme mit ihnen besprichst, ob du Dinge mit ihnen durchsprichst, ob du dich leicht auf sie stützt, ob es unangenehm ist, dich ihnen zu öffnen, und ob du lieber verbirgst, was du fühlst. Die ersten vier Items werden umgekehrt gewertet. Der Mittelwert liegt zwischen 1 und 7, ein höherer Wert bedeutet mehr Distanz.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Zur Klarstellung: Die Vermeidungsskala des ECR-R gehört zu einem anderen Fragebogen. Items, Länge und Blickwinkel der beiden Instrumente unterscheiden sich, daher vergleiche ihre Werte nicht miteinander.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Wem sagst du am leichtesten, wenn etwas nicht stimmt, und wem am schwersten?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Was die Skala misst und was nicht",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Vermeidung beschreibt das Unbehagen bei Nähe und beim Sich-Verlassen auf einen anderen Menschen. Von den sechs Items sind vier umgekehrt: Dort bedeutet höhere Zustimmung weniger Vermeidung. Die Auswertung und die Reihenfolge der Items habe ich in frei zugänglichen Veröffentlichungen geprüft (Maghfira 2023, Azayem 2024); den ursprünglichen Fragebogen beschrieben Fraley und Kollegen 2011."
+     },
+     {
+      "k": "p",
+      "t": "Die Idee des ECR-RS ist, dass das Bindungsmodell je nach Beziehung verschieden sein kann. Ausgehend von den Antworten von mehr als einundzwanzigtausend Online-Teilnehmenden fanden die Autoren die Werte zuverlässig. In einer kleineren Stichprobe (388 Personen) sagte die Messung je Beziehung die meisten Ergebnisse genauer voraus als die allgemeine Messung der Bindung."
+     },
+     {
+      "k": "p",
+      "t": "Vermeidung ist nicht gleich Kälte und keine Schwäche. Sie zeigt nicht, ob der andere gut ist oder nicht, und auch nicht, was du wirklich fühlst. Eine Diagnose steht nicht dahinter. Der ungarische Text ist eine lokale Übersetzung, und eine validierte ungarische Fassung des ECR-RS habe ich nicht gefunden. Auch Wertebänder ziehen wir nicht: Wir haben keinen veröffentlichten Grenzwert verwendet."
+     }
+    ]
+   },
+   {
+    "h": "Wie es funktioniert",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Der Kern der vermeidenden Richtung ist, dass Nähe und Abhängigkeit unangenehm oder riskant sind. Entsprechend besteht die Lösung darin, Selbstständigkeit zu betonen, Gefühle zurückzuhalten und Schwierigkeiten allein zu bewältigen. Nach der Arbeit von Hazan und Shaver zur Bindung im Erwachsenenalter zeigen sich Bindungsstile in erwachsenen Beziehungen auch in Unterschieden darin, wie Liebe erlebt wird.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Bei Jugendlichen (15-18 Jahre, n = 1999) erhielten Feddern Donbaek und Elklit sowohl für die Eltern- als auch für die Beste-Freund-Beziehung zwei zusammenhängende Dimensionen und hielten dies für eine akzeptable Struktur. Nach der Analyse von Fraley, Waller und Brennan können die Auswertungsmethoden verbreiteter Bindungsskalen (Mitteln, Summieren) verzerren, weil die Items nicht gleich informativ sind.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Die Zahlen sind also Anhaltspunkte, keine Urteile.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Woher es kommen kann",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Zur Herkunft der Vermeidung gibt der Fragebogen keine Antwort."
+     },
+     {
+      "k": "p",
+      "t": "Nach der Längsschnittübersicht von Fraley und Roisman ist der Zusammenhang zwischen frühkindlicher Fürsorge und dem erwachsenen Bindungsstil schwach und schwankend; der Stil ist in jüngerem Alter formbarer; und die ersten Jahre entscheiden nicht über das Ergebnis im Erwachsenenalter.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Mögliche Wege: ein Umfeld, in dem der Ausdruck von Gefühlen nicht üblich oder nicht sicher war; frühe Selbstständigkeit aus Zwang; Beziehungen, in denen das Sich-Stützen in Enttäuschung endete; kulturelle und familiäre Normen zur Selbstständigkeit; konstitutionelle Zurückhaltung; oder die Belastungen der aktuellen Lebensphase.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "All das ist eine mögliche Erklärung. Vermeidung kann je nach Beziehung verschieden sein: Du kannst mit deiner Mutter vertraut sein, mit deinem Partner nicht, oder umgekehrt.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Unerfüllte Bedürfnisse und innerer Konflikt",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Dahinter steht oft das Bedürfnis nach Selbstbestimmung und nach Schutz vor Enttäuschung, neben dem Wunsch nach Nähe."
+     },
+     {
+      "k": "p",
+      "t": "Die eine Stimme sagt: „Ich hänge von niemandem ab.“ Die andere fügt leise hinzu: „Es wäre gut, wenn jemand wüsste, was in mir vorgeht.“"
+     },
+     {
+      "k": "p",
+      "t": "Der Einsatz: Sich zu öffnen macht verletzlich, und Schweigen macht einsam."
+     }
+    ]
+   },
+   {
+    "h": "Typische automatische Gedanken",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "„Ich regle das allein.“",
+       "„Ich soll niemanden belasten.“",
+       "„Sie können nicht helfen, wozu etwas sagen.“",
+       "„Es ist unangenehm, meine Gefühle auszubreiten.“",
+       "„Besser, ich behalte es für mich.“",
+       "„Nicht alles muss besprochen werden.“"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Auslösende Situationen und aufrechterhaltende Kreisläufe",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Auslöser: eine schwierige Lage, in der Unterstützung nötig wäre; der emotionale Druck des anderen; längere gemeinsame Zeit; Gespräche über die Beziehung; Weinen oder Aufgebrachtsein des anderen."
+     },
+     {
+      "k": "p",
+      "t": "In der Sprache der Schematherapie sind drei Reaktionen denkbar:",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "**Unterwerfung.** „So bin ich eben.“ Wenn du das annimmst, bittest du nie und sagst wenig."
+     },
+     {
+      "k": "p",
+      "t": "**Vermeidung.** Du ziehst dich aus tieferen Gesprächen zurück: Arbeit, Telefon, Training, ein Witz, ein plötzlicher Themenwechsel."
+     },
+     {
+      "k": "p",
+      "t": "**Überkompensation.** Du wirst übermäßig selbstständig, hilfst anderen, nimmst aber selbst keine Hilfe an."
+     },
+     {
+      "k": "p",
+      "t": "Der aufrechterhaltende Kreislauf: Schwierigkeit, Rückzug, kurze Erleichterung, Distanzierung oder Druck des anderen und eine sich verstärkende Überzeugung „allein ist besser“."
+     }
+    ]
+   },
+   {
+    "h": "Lebensbereiche",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Mutter, Vater.** In der Elternbeziehung kann Vermeidung höflicher oberflächlicher Kontakt oder ein gemiedenes Thema sein. Das bedeutet keinen Mangel an Liebe."
+     },
+     {
+      "k": "p",
+      "t": "**Partnerschaft.** Dein Partner hat oft das Gefühl, deine Tür sei verschlossen. Zugleich kann Distanz für dich Schutz bedeuten."
+     },
+     {
+      "k": "p",
+      "t": "**Freundschaft.** Das vermeidende Muster bedeutet oft eine „fröhliche, aber oberflächliche“ Freundschaft: Ihr lacht viel, sprecht aber wenig über tiefere Dinge."
+     },
+     {
+      "k": "p",
+      "t": "**Arbeit und Alltag.** Selbstständigkeit kann eine Tugend sein, aber das Fehlen von Hilfesuche kann zur Erschöpfung führen."
+     }
+    ]
+   },
+   {
+    "h": "Stärken und blinde Flecken",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "*Stärken.* Wer in der vermeidenden Richtung stärker ist, ist oft selbstständig, ruhig in der Krise und respektiert den Raum des anderen."
+     },
+     {
+      "k": "p",
+      "t": "*Blinde Flecken.* Beginnen wir damit: Fehlende Hilfe kann zu Einsamkeit und Erschöpfung führen. Dann: Der andere erlebt die Distanz oft als Zurückweisung. Schließlich kann auch eine sehr niedrige Zahl eine Frage sein: Wenn es nirgends fast keine Vermeidung gibt, lohnt der Blick, ob das auf Kosten deiner eigenen Grenzen geht."
+     }
+    ]
+   },
+   {
+    "h": "Abgrenzungen",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**ECR-RS und ECR-R.** Der eine enthält vier Beziehungen mit neun Items, der andere die Partnerschaft mit 36 Items. Die Werte stehen nicht auf derselben Skala, daher sind sie nicht vergleichbar."
+     },
+     {
+      "k": "p",
+      "t": "**Vermeidung und Angst.** Das eine ist die Last der Nähe, das andere die Furcht vor Verlassenwerden. In einem Menschen können beide stark sein."
+     },
+     {
+      "k": "p",
+      "t": "**Bindungsvermeidung und Introversion.** Auch ein introvertierter Mensch kann vertraut und sicher gebunden sein. Vermeidung bezieht sich auf Beziehungsnähe, nicht auf das Niveau sozialer Energie."
+     },
+     {
+      "k": "p",
+      "t": "**Vermeidung und das Schema der emotionalen Gehemmtheit.** Der YSQ berührt möglicherweise ein ähnliches Thema, ist aber ein anderes Messinstrument."
+     }
+    ]
+   },
+   {
+    "h": "Niedriger, mittlerer und hoher Wert",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wir legen keinen Grenzwert fest; die folgenden beschreibenden Bilder beziehen sich auf den Mittelwert (1-7)."
+     },
+     {
+      "k": "p",
+      "t": "**Niedrigerer Mittelwert.** In den vier Beziehungen wendest du dich leicht an andere, und Nähe stört dich nicht. Das spiegelt in der Regel eine sichere Beziehungshaltung wider."
+     },
+     {
+      "k": "p",
+      "t": "**Mittlerer Mittelwert.** In bestimmten Beziehungen öffnest du dich leichter, in anderen schwerer. Es lohnt sich zu schauen, in welchen."
+     },
+     {
+      "k": "p",
+      "t": "**Höherer Mittelwert.** Du bewältigst Schwierigkeiten oft lieber allein, und Öffnen ist unangenehm. Wenn das Einsamkeit verursacht, lohnt sich ein Gespräch mit jemandem."
+     },
+     {
+      "k": "p",
+      "t": "Die Aufschlüsselung nach Beziehung ist im Kopf des Ergebnisses sichtbar; dieses Kapitel bewertet sie nicht gesondert."
+     }
+    ]
+   },
+   {
+    "h": "Fälle",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Beide Figuren sind erfunden; dein Leben kann anders verlaufen."
+     },
+     {
+      "k": "h3",
+      "t": "Dávid, 33, Programmierer"
+     },
+     {
+      "k": "p",
+      "t": "Dávids Vermeidung ist in der Partnerschaft hoch und beim besten Freund niedrig. Seinem Freund erzählt er alles, seiner Freundin fast nichts."
+     },
+     {
+      "k": "p",
+      "t": "Bei Dávid ist das beziehungsspezifische Muster gut zu sehen: Es handelt sich nicht um ein allgemeines Persönlichkeitsmerkmal.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Sein Freund fragt:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Warum erzählst du es mir und ihr nicht?“",
+       "„Bei ihr ist es schwerer. Ich fürchte, es würde zu viel bedeuten.“",
+       "„Was heißt, zu viel?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Dávid versucht, auch seiner Freundin eine kleinere Sache zu erzählen. Danach fühlt es sich nicht so schlimm an, wie er erwartet hat."
+     },
+     {
+      "k": "p",
+      "t": "Was zeigt das? Wo mehr auf dem Spiel steht, fällt das Öffnen schwerer."
+     },
+     {
+      "k": "p",
+      "t": "Wem würdest du etwas sagen, das du bisher nicht gesagt hast?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Hajnalka, 55, Krankenschwester"
+     },
+     {
+      "k": "p",
+      "t": "Hajnalkas Vermeidung ist in jeder Beziehung hoch. Sie trägt immer die Sorgen anderer, ihre eigene erwähnt sie nicht."
+     },
+     {
+      "k": "p",
+      "t": "Bei Hajnalka ist Selbstständigkeit in der Pflegerolle eine Tugend, im Privatleben aber eine Last.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Ihre Tochter sagt:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Mama, du bittest mich nie um etwas.“",
+       "„Ich habe ja nichts zu bitten.“",
+       "„Ich würde dir gern auch hierbei helfen.“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Hajnalka nimmt bei einem Umzug die Hilfe ihrer Tochter an."
+     },
+     {
+      "k": "p",
+      "t": "Was zeigt das? Hilfe anzunehmen ist auch für den anderen ein Geschenk."
+     },
+     {
+      "k": "p",
+      "t": "Was würdest du jetzt annehmen, wenn es dir jemand anböte?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Kommunikationsbeispiele",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Häufige Sätze und je eine weichere Fassung:"
+     },
+     {
+      "k": "ul",
+      "items": [
+       "Statt: „Es ist nichts.“ Du kannst sagen: „Ich bin gerade müde und möchte nicht ins Detail gehen, aber danke, dass du fragst.“",
+       "Statt: das Thema wechseln. Du kannst sagen: „Darüber zu reden fällt mir jetzt schwer, aber ich komme später darauf zurück.“",
+       "Statt: sich zurückziehen. Versuche: „Ich brauche ein wenig Zeit, dann melde ich mich.“",
+       "Zu einer nahen Person: „Sich zu öffnen fällt mir nicht leicht, aber du bist mir wichtig.“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Ein kurzes Gespräch, in dem sich jemand doch öffnet:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Ich hatte eine schwere Woche.“",
+       "„Was ist passiert?“",
+       "„Ich erzähle es dir, aber nur kurz. Ich möchte, dass du einfach zuhörst.“"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Übungen",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Drei Versuche, ergänzend. Wenn dich beim Üben Angst überkommt oder du an Selbstverletzung denkst, leg den Stift weg und suche jemanden, dem du vertraust."
+     },
+     {
+      "k": "h3",
+      "t": "1. Ein Satz"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* Gefühle in kleinen Stücken aussprechen. *Dauer:* drei Wochen, einmal pro Woche."
+     },
+     {
+      "k": "p",
+      "t": "Sag einer vertrauten Person einen einzigen Satz darüber, wie es dir geht. Eine Begründung ist nicht nötig."
+     },
+     {
+      "k": "p",
+      "t": "*Achte darauf:* Die Aufgabe ist nicht das vollständige Öffnen, nur der erste Schritt."
+     },
+     {
+      "k": "h3",
+      "t": "2. Tag des Bittens"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* Hilfe erbitten üben. *Dauer:* zwei Wochen."
+     },
+     {
+      "k": "p",
+      "t": "Bitte jemanden um eine Kleinigkeit (einen Rat, einen Gefallen) und beobachte, was geschieht."
+     },
+     {
+      "k": "p",
+      "t": "*Achte darauf:* Wähle jemanden, vor dem du dich nicht im Voraus fürchtest."
+     },
+     {
+      "k": "h3",
+      "t": "3. Nähe-Tagebuch"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* bemerken, wann du dich zurückziehst. *Dauer:* zwei Wochen."
+     },
+     {
+      "k": "p",
+      "t": "Schreibe auf, wann der Drang zum Rückzug kam, was ihn auslöste und was du getan hast."
+     },
+     {
+      "k": "p",
+      "t": "*Achte darauf:* beobachten, nicht urteilen."
+     }
+    ]
+   },
+   {
+    "h": "Wann lohnt es sich, Hilfe zu suchen?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wenn die Vermeidung dauerhafte Einsamkeit bringt, deine Stimmung drückt oder deine wichtigsten Beziehungen angreift, lohnt es sich, die Hilfe einer klinischen Fachperson (Psychologe, Therapeut, Psychiater) zu suchen. Wenn dir der Gedanke kommt, du würdest sterben oder dir etwas antun, ruf noch heute den ungarischen Lelki Elsősegély Telefonszolgálat (seelische Erste Hilfe per Telefon) unter 116-123 an (kostenlos, rund um die Uhr), bei unmittelbarer Lebensgefahr die 112."
+     }
+    ]
+   },
+   {
+    "h": "Literatur und Grenzen",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Die Grundlagen dieses Kapitels: die ursprüngliche Veröffentlichung des Fragebogens (Fraley u. a. 2011), seine Überprüfung bei Jugendlichen (Feddern Donbaek und Elklit 2014), die Kritik an Auswertungsmethoden (Fraley u. a. 2000), die Zusammenfassung zur Entstehung von Bindungsstilen (Fraley und Roisman 2019), die psychopathologische Sicht (Mikulincer und Shaver 2012), der Klassiker zur romantischen Bindung Erwachsener (Hazan und Shaver 1987) sowie die Übersicht von Simpson und Rholes.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Grenzen: überwiegend englischsprachige Stichproben, ein nicht validierter ungarischer Text, Selbstauskunft. Die Zahl ist keine Diagnose und kein Urteil über deine Beziehungen; eine fachliche Prüfung gab es nicht."
+     }
+    ]
+   }
+  ]
+ },
  "ess.total": {
   "title": "Tagesschläfrigkeit (Epworth-Schläfrigkeitsskala, Gesamtwert)",
   "sections": [
@@ -40625,6 +41515,1284 @@ export const chaptersL={
      {
       "k": "p",
       "t": "Die zitierten Ergebnisse sind Durchschnittswerte, die meisten beruhen auf Fragebögen und sagen daher wenig über Ursachen. Der ungarische Text des Fragebogens ist eine lokale Übersetzung; die Bereiche dienen nur der Information, und mit dem IPS lässt sich keine Diagnose stellen."
+     }
+    ]
+   }
+  ]
+ },
+ "ius12.inh": {
+  "title": "Inhibitorische Angst (IUS-12, Erstarren-Seite)",
+  "sections": [
+   {
+    "h": "Kurz gefasst",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Seit Wochen schiebst du eine wichtige Entscheidung auf: ob du die Stelle wechseln sollst. Nicht, weil du nicht willst, sondern weil neben jedem möglichen Ausgang ein „Aber was, wenn es schiefgeht“ steht. Am Ende geschieht nichts, und auch das ist eine Entscheidung.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Die fünf Aussagen der inhibitorischen Seite fragen, wie sehr die Ungewissheit dich am Handeln hindert: Lähmt sie dich, hält sie dich an, und meidest du offene Situationen. Fünf Items, jedes 1–5; der Teilwert liegt also zwischen 5 und 25, und umgekehrt gewertete Aussagen gibt es nicht.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Zögern ist oft vernünftige Vorsicht. Hier geht es darum, wann der Zweifel bei Dingen, die dir wichtig sind, zum Hindernis wird.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Welchen wichtigen Schritt schiebst du schon lange auf, weil du seinen Ausgang nicht vorhersehen kannst?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Was die Skala misst und was nicht",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Die fünf Items beschreiben die Handlungsunfähigkeit wegen Ungewissheit: das Verhindern eines erfüllten Lebens, das Gelähmtsein, das schlechtere Funktionieren, die stoppende Wirkung des kleinsten Zweifels und das Meiden ungewisser Situationen. Die Bezeichnung („inhibitorisch“) bezieht sich auf den zweiten Faktor der Kurzfassung, den nach den Veröffentlichungen fünf Items bilden (Feng 2022, Vadivel 2022)."
+     },
+     {
+      "k": "p",
+      "t": "Der Teilwert weist nicht auf eine Angststörung oder Depression hin. In der Studie von Carleton und Kolleginnen und Kollegen von 2012 erzielten Gruppen mit Angst- oder Depressionsdiagnose weit höhere Werte als Bevölkerungs- und Studierendenstichproben, aber daraus lässt sich nichts über eine einzelne Person schließen. Der ungarische Wortlaut der Items ist unsere eigene Übersetzung; die ungarische Veröffentlichung (Bakos und Koós 2024) erhielt mit einer explorativen Methode ebenfalls zwei Faktoren, die konfirmatorische Analyse stützte sie aber nicht. Einen Grenzwert gibt es nicht: Wir haben keine veröffentlichte Grenze verwendet."
+     }
+    ]
+   },
+   {
+    "h": "Wie es funktioniert",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Die inhibitorische Seite bremst das Handeln. Das Gefühl der Ungewissheit signalisiert, dass es nicht sicher ist weiterzugehen, deshalb unterbleibt die Entscheidung oder der Schritt. Die Erleichterung hält nur kurz, weil die Frage ungelöst blieb.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "In der Studie von McEvoy und Mahoney verband die inhibitorische Angst (Untätigkeit wegen Ungewissheit) Neurotizismus teilweise mit den Symptomen sozialer Angst, Panik, Agoraphobie und Depression. Die Daten stammen aus einer Stichprobe von 328 Behandlungssuchenden mit einem einzigen Messzeitpunkt.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Das heißt: Die Erstarren-Seite ging in der Forschung eher mit Rückzug und gedrückter Stimmung einher als mit Sorgen. Für dich ist das nur eine Hypothese.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Woher es kommen kann",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Ein Fragebogen kann nicht sagen, warum du erstarrst. Mögliche Wege:"
+     },
+     {
+      "k": "p",
+      "t": "frühere Erfahrung, als ein Fehler eine unangenehme Folge hatte; ein Umfeld, in dem eine gute Entscheidung erwartet wurde; verstärkte Selbstkritik; Erschöpfung, wenn du weniger Kraft zum Risikoeingehen hast.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Das sind mögliche Erklärungen, keine sichere Geschichte.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Unerfüllte Bedürfnisse und innerer Konflikt",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Im Hintergrund steht oft der Wunsch nach Schutz vor Fehlern und nach Bestätigung."
+     },
+     {
+      "k": "p",
+      "t": "Eine deiner Stimmen schlägt vor: „Geh keinen Schritt, bis es sicher ist.“ Die andere erinnert: „Währenddessen vergeht die Zeit.“"
+     },
+     {
+      "k": "p",
+      "t": "Der Zug verläuft zwischen dem gewünschten Leben und der Sicherheit."
+     }
+    ]
+   },
+   {
+    "h": "Typische automatische Gedanken",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "„Wenn ich nicht sicher bin, ist es besser, nichts zu tun.“",
+       "„Was, wenn ich die falsche Entscheidung treffe?“",
+       "„Ich warte lieber ab.“",
+       "„Das ist zu riskant.“",
+       "„Ich kann es nicht gut machen, wenn ich nicht vorausschauen kann.“"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Auslösende Situationen und aufrechterhaltende Kreisläufe",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Auslöser: große Entscheidungen, neue Beziehungen, Sich-Vorstellen, Veränderung bei der Arbeit, eine Initiative, deren Ergebnis nicht absehbar ist."
+     },
+     {
+      "k": "p",
+      "t": "In der Sprache der Schematherapie:",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "**Unterwerfung.** Du nimmst hin, dass der Zweifel dich anhält, und lässt das Leben zum Warten werden."
+     },
+     {
+      "k": "p",
+      "t": "**Vermeidung.** Du bleibst aus Situationen heraus, bewirbst dich nicht, meldest dich nicht, fängst nicht an."
+     },
+     {
+      "k": "p",
+      "t": "**Überkompensation.** Du sammelst so lange Informationen, bis die Möglichkeit zu entscheiden verloren geht oder andere an deiner Stelle entscheiden."
+     },
+     {
+      "k": "p",
+      "t": "Aufrechterhaltender Kreislauf: Zweifel, Erstarren, Erleichterung, dann Anspannung wegen Selbstvorwurf oder verpasster Gelegenheit."
+     }
+    ]
+   },
+   {
+    "h": "Lebensbereiche",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Arbeit.** Initiative und Bewerbung bleiben aus, die Laufbahn driftet auf ein „Später“ zu."
+     },
+     {
+      "k": "p",
+      "t": "**Partnerschaft.** Festlegung, Aussprechen, ein schwieriges Gespräch werden aufgeschoben."
+     },
+     {
+      "k": "p",
+      "t": "**Freundschaft.** Einladungen und Initiative bleiben aus, weil der Ausgang nicht sicher ist."
+     },
+     {
+      "k": "p",
+      "t": "**Gesundheit.** Auch der Gang zum Arzt oder die Änderung des Lebensstils kann sich verzögern."
+     }
+    ]
+   },
+   {
+    "h": "Stärken und blinde Flecken",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "*Stärken.* Du bist vorsichtig, du denkst gründlich nach, und du lässt dich nicht leichtfertig treiben."
+     },
+     {
+      "k": "p",
+      "t": "*Blinde Flecken.* Nicht zu entscheiden ist auch eine Entscheidung, mit Folgen. Das Vermeiden konserviert die Überzeugung, dass Ungewissheit unerträglich ist, denn es stellt sich nie heraus, dass sie sich bewältigen lässt."
+     }
+    ]
+   },
+   {
+    "h": "Abgrenzungen",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Inhibitorische und prospektive Seite.** Die inhibitorische ist das Erstarren im Handeln, die prospektive das vorausschauende Sorgen. Die beiden Seiten sind getrennt zu lesen."
+     },
+     {
+      "k": "p",
+      "t": "**Inhibitorisches Erstarren und Aufschieben.** Die Ursachen des Aufschiebens sind vielfältig (Langeweile, Müdigkeit); inhibitorisches Erstarren hängt mit Zweifel und Ungewissheit zusammen."
+     },
+     {
+      "k": "p",
+      "t": "**Inhibitorisches Erstarren und gedrückte Stimmung.** Gedrückte Stimmung kann auch mit Energieverlust einhergehen. Der PHQ-9 fragt gesondert danach."
+     }
+    ]
+   },
+   {
+    "h": "Niedriger, mittlerer und hoher Wert",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wir legen keinen Grenzwert fest. Die Anhaltspunkte bewerten nicht."
+     },
+     {
+      "k": "p",
+      "t": "**Niedriger.** Ungewissheit hält dich selten an. Das kann Mut sein, manchmal aber auch Voreiligkeit."
+     },
+     {
+      "k": "p",
+      "t": "**Mittel.** In bestimmten Situationen erstarrst du, in anderen nicht."
+     },
+     {
+      "k": "p",
+      "t": "**Höher.** Ungewissheit hält dich oft bei wichtigen Schritten an. Wenn das dein Leben einschränkt, lohnt sich ein Gespräch mit einer Fachperson."
+     }
+    ]
+   },
+   {
+    "h": "Fallbeispiele",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Erfundene Figuren."
+     },
+     {
+      "k": "h3",
+      "t": "Kinga, 38, Buchhalterin"
+     },
+     {
+      "k": "p",
+      "t": "Kinga plant seit Jahren, sich selbstständig zu machen, findet aber jedes Mal einen Grund zu warten. Ihr Wert ist hoch."
+     },
+     {
+      "k": "p",
+      "t": "Bei Kinga bezieht sich das Erstarren aufs Risikoeingehen, nicht auf ihre Arbeit.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Ihre Freundin fragt:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Was bräuchtest du, um loszulegen?“",
+       "„Ich müsste sicher wissen, dass es klappt.“",
+       "„Und wenn du nebenbei drei Kunden ausprobierst?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Kinga nimmt neben ihrer jetzigen Arbeit zwei Aufträge an."
+     },
+     {
+      "k": "p",
+      "t": "Die Lehre: Ein kleines Experiment kann den Einsatz senken."
+     },
+     {
+      "k": "p",
+      "t": "Welcher kleinere Schritt könnte dir helfen, den großen auszuprobieren?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Bence, 22, Auszubildender"
+     },
+     {
+      "k": "p",
+      "t": "Bences Wert ist niedrig; er entscheidet schnell und denkt selten über Folgen nach."
+     },
+     {
+      "k": "p",
+      "t": "Bei Bence ist Schnelligkeit Schwung, aber einmal hat er etwas verpasst.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Sein Lehrer bemerkt:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Hast du den Vertrag gelesen?“",
+       "„Dafür war keine Zeit.“",
+       "„Wie viel Zeit braucht das Lesen?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Seitdem nimmt sich Bence Zeit für wichtige Dokumente."
+     },
+     {
+      "k": "p",
+      "t": "Die Lehre: Auch ein niedriger Wert bedeutet nicht, dass es nichts abzuwägen gäbe."
+     },
+     {
+      "k": "p",
+      "t": "Wo würde es nicht schaden, ein wenig langsamer zu machen?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Kommunikationsbeispiele",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "Statt: „Wenn ich sicher bin.“ Versuche: „Einen kleinen Schritt mache ich jetzt.“",
+       "Statt: „Ich weiß nicht, ob es klappt.“ Du kannst sagen: „Ich weiß es nicht, aber ich probiere es aus und sehe nach.“",
+       "Zu einer nahestehenden Person: „Ich brauche ein bisschen Ermutigung, aber ich will nicht, dass du an meiner Stelle entscheidest.“",
+       "Bei der Arbeit: „Darf ich es drei Monate ausprobieren, und danach werten wir aus?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Ein kurzer Dialog über den Zweifel, der dich stoppt:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Man hat mich zu einem Vortrag eingeladen, aber ich weiß nicht, ob es gut geht.“",
+       "„Was wäre, wenn du nur zehn Minuten übernähmst?“",
+       "„Das könnte ich vielleicht schaffen.“"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Übungen",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Drei Schritte zum Ausprobieren; sie ersetzen nicht die Arbeit einer Fachperson. Wenn sich dein Befinden verschlechtert oder ein selbstverletzender Gedanke auftaucht, unterbrich die Übung und sprich mit jemandem."
+     },
+     {
+      "k": "h3",
+      "t": "1. Der kleinste Schritt"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* das Erstarren lösen. *Dauer:* zehn Minuten, täglich."
+     },
+     {
+      "k": "p",
+      "t": "Wähle etwas, das du aufgeschoben hast, und bestimme den kleinsten Schritt, den du heute tun kannst. Tu ihn."
+     },
+     {
+      "k": "p",
+      "t": "*Hinweis:* Nicht der große Ausgang zählt, sondern der Schritt."
+     },
+     {
+      "k": "h3",
+      "t": "2. Entscheidungsfrist"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* das endlose Informationensammeln stoppen. *Dauer:* eine Woche."
+     },
+     {
+      "k": "p",
+      "t": "Sprich aus, wie lange du Daten sammelst und wann du entscheidest."
+     },
+     {
+      "k": "p",
+      "t": "*Hinweis:* Ist die Frist abgelaufen, triff die beste verfügbare Entscheidung."
+     },
+     {
+      "k": "h3",
+      "t": "3. Ausgangs-Tagebuch"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* die Folgen des Vermeidens beobachten. *Dauer:* drei Wochen."
+     },
+     {
+      "k": "p",
+      "t": "Notiere, was du aufgeschoben hast und was deshalb geschehen ist."
+     },
+     {
+      "k": "p",
+      "t": "*Hinweis:* Bestrafe dich nicht, beobachte nur."
+     }
+    ]
+   },
+   {
+    "h": "Wann ist es sinnvoll, Hilfe zu suchen?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wenn die Untätigkeit dein Leben seit Monaten einengt und mit gedrückter Stimmung oder Rückzug einhergeht, sprich mit deiner Hausärztin oder deinem Hausarzt oder wende dich an eine klinische Psychologin bzw. einen klinischen Psychologen. Wenn du die Hoffnung verlierst oder dir etwas antun willst, sprich noch am selben Tag mit jemandem: Der Lelki Elsősegély Telefonszolgálat (ungarische seelische Erste Hilfe) unter 116-123 antwortet kostenlos Tag und Nacht, bei unmittelbarer Gefahr kann die 112 gerufen werden."
+     }
+    ]
+   },
+   {
+    "h": "Literatur und Grenzen",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Unsere Quellen: Carleton 2007 (die Zwölf-Items-Fassung), Carleton 2012 (klinische und Bevölkerungsstichproben), McEvoy 2012 (Vermittlung), Carleton 2016 und Shihata 2016 (Theorie), Bakos 2024 (ungarische Daten).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Die Studien zeigen Zusammenhänge, keine Ursachen; ihre Stichproben sind überwiegend nicht ungarisch. Der ungarische Text ist eine ungeprüfte Übersetzung, und der Wert ist keine Diagnose."
+     }
+    ]
+   }
+  ]
+ },
+ "ius12.pros": {
+  "title": "Prospektive Angst (IUS-12, vorausschauende Seite)",
+  "sections": [
+   {
+    "h": "Kurz gefasst",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Tage vor einem Wochenendausflug gehen dir schon mögliche Unfälle, schlechtes Wetter und leerer Tank durch den Kopf. Der Plan steht, doch du kannst dich nicht darüber freuen, solange nicht sicher ist, dass alles so läuft.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Die sieben Aussagen der prospektiven Seite erfassen die auf die Zukunft gerichtete vorbeugende Unruhe: Es stört dich, wenn etwas Unerwartetes geschieht, und du möchtest im Voraus alles wissen. Sieben Items, jedes fünfstufig, der Teilwert reicht also von 7 bis 35; umgekehrt gewertete Aussagen gibt es nicht. Je höher er ist, desto stärker das vorausschauende Sorgen.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Vorbereitung ist eine nützliche Fähigkeit. Die Skala achtet darauf, wann Vorbereitung nicht mehr beruhigt, sondern zur Quelle der Unruhe wird.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Für welches bevorstehende Ereignis bereitest du dich mehr vor, als die Situation tatsächlich erfordert?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Was die Skala misst und was nicht",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Die sieben Items fragen, wie sehr dich unerwartete Ereignisse stören, wie sehr dich unvollständige Information frustriert und wie stark du das Bedürfnis spürst, alles im Voraus zu überblicken und zu organisieren. Carleton und Kolleginnen und Kollegen beschrieben die beiden Faktoren der Kurzfassung als ängstliche und vermeidende Komponenten der Unsicherheitsintoleranz; spätere Veröffentlichungen verwenden die Bezeichnungen prospektiv und inhibitorisch, Ersteres mit sieben, Letzteres mit fünf Items (Feng 2022, Vadivel 2022)."
+     },
+     {
+      "k": "p",
+      "t": "Dieser Teilwert weist nicht auf eine Angststörung hin und ist nicht die Stärke deiner augenblicklichen Sorge. Die Skala beschreibt eine stabile Haltung, keinen augenblicklichen Zustand. Es gibt eine ungarischsprachige psychometrische Veröffentlichung (Bakos und Koós 2024): Ihre explorative Analyse fand die zwei Faktoren, die konfirmatorische bestätigte sie aber nicht. Der Text hier ist eine davon unabhängige lokale Übersetzung. Wir ziehen keine Bänder, da wir keinen veröffentlichten Grenzwert verwendet haben."
+     }
+    ]
+   },
+   {
+    "h": "Wie es funktioniert",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Die prospektive Seite setzt auf Vorbeugung. Die Aufmerksamkeit tastet mögliche künftige Unannehmlichkeiten ab, und die Lösung ist Vorausplanen, Sich-Informieren, Einhalten des Fahrplans. Deckt der Plan die Möglichkeiten nicht ab, steigt die Anspannung.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Nach McEvoy und Mahoney (N=328, Behandlungssuchende) verband die Angst vor künftiger Ungewissheit Neurotizismus teilweise mit generalisierter Angst und Zwangssymptomen. Da die Studie zu einem einzigen Zeitpunkt maß, bleibt die Kausalrichtung offen.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Das heißt: Die prospektive Seite zeigte in der Forschung vor allem einen Zusammenhang mit generalisierter Angst (Sorgen) und mit Zwangssymptomen. Über dich folgt daraus noch nichts Sicheres.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Woher es kommen kann",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Warum dich die Ungewissheit der Zukunft beunruhigt, sagt der Wert nicht. Mögliche Wege:"
+     },
+     {
+      "k": "p",
+      "t": "ein empfindlicheres Temperament; Erfahrung in einem Umfeld, in dem das Unerwartete meist unangenehme Folgen hatte; eine Rolle, in der du auch Verantwortung für andere trägst; große Veränderungen in deiner jetzigen Lebensphase.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "All das ist eine bedingte Erklärung. Mehrere Wege können zugleich zutreffen, oder keiner.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Unerfüllte Bedürfnisse und innerer Konflikt",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Dahinter wirkt in der Regel das Bedürfnis nach Vorhersehbarkeit und Fertigsein."
+     },
+     {
+      "k": "p",
+      "t": "Eine deiner inneren Stimmen ist vorsichtig: „Sehen wir noch einmal nach.“ Die andere ist müde: „Auch nach so viel Kontrolle werde ich nicht ruhig sein.“"
+     },
+     {
+      "k": "p",
+      "t": "Die Spannung verläuft zwischen Sicherheit und Spontaneität: Du würdest gern leichter leben, aber das Unerwartete ist unangenehm."
+     }
+    ]
+   },
+   {
+    "h": "Typische automatische Gedanken",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "„Was, wenn etwas dazwischenkommt?“",
+       "„Ich muss wissen, was mich erwartet.“",
+       "„Auch den besten Plan kann eine Kleinigkeit verderben.“",
+       "„Ich mag es nicht, überrascht zu werden.“",
+       "„Ich sehe es noch einmal durch, sicher ist sicher.“"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Auslösende Situationen und aufrechterhaltende Kreisläufe",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Auslöser: Reisen, Organisation von Feiertagen, bevorstehende Präsentationen, ein Arzttermin, ein unerwarteter Anruf, Tage ohne Tagesordnung."
+     },
+     {
+      "k": "p",
+      "t": "Die drei Antworten der Schematherapie können auf dieser Seite so aussehen:",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "**Unterwerfung.** Du machst alles nach Plan, und es ist unangenehm, wenn etwas davon abweicht."
+     },
+     {
+      "k": "p",
+      "t": "**Vermeidung.** Du übernimmst nichts, dessen Ausgang offen ist."
+     },
+     {
+      "k": "p",
+      "t": "**Überkompensation.** Detaillierte Listen, Ersatzpläne, mehrfaches Kontrollieren, frühes Ankommen."
+     },
+     {
+      "k": "p",
+      "t": "Aufrechterhaltender Kreislauf: vorausschauendes Sorgen, Planen, vorübergehende Beruhigung, dann das Auftauchen des nächsten möglichen Fehlers."
+     }
+    ]
+   },
+   {
+    "h": "Lebensbereiche",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Arbeit.** Sorgfältiges Planen ist ein Wert, aber wenn du jede Besprechung zehnmal durchdenkst, bleibt keine Zeit zur Erholung."
+     },
+     {
+      "k": "p",
+      "t": "**Partnerschaft.** Spontane Programme oder plötzliche Änderungen können Spannung auslösen, und die Partnerin oder der Partner kann das Gefühl haben, dass sich mit dir nicht flexibel planen lässt."
+     },
+     {
+      "k": "p",
+      "t": "**Familie.** Die Sorge um die Unberechenbarkeit von Kindern und älteren Angehörigen ist natürlich, kann aber erschöpfen."
+     },
+     {
+      "k": "p",
+      "t": "**Reisen, Freizeit.** Ein Teil des Erlebnisses geht verloren, wenn statt der Vorfreude der Tage vor der Reise nur die Sorge bleibt."
+     }
+    ]
+   },
+   {
+    "h": "Stärken und blinde Flecken",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "*Stärken.* Du bist vorbereitet, vorausschauend, verlässlich; andere können sich auf dich verlassen."
+     },
+     {
+      "k": "p",
+      "t": "*Blinde Flecken.* Vollständige Voraussicht ist eine Illusion, deshalb rutscht die Ruhe immer bis zum nächsten Plan weiter. Das Unerwartete ist oft nicht schlimmer, als du dachtest, aber das lässt sich nur durch Ausprobieren erfahren."
+     }
+    ]
+   },
+   {
+    "h": "Abgrenzungen",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Prospektive und inhibitorische Seite.** Die prospektive Seite handelt vom vorausschauenden Sorgen, die inhibitorische vom Erstarren wegen Verunsicherung. Der IUS-12 vergibt dafür getrennte Punkte, und in der Forschung hingen sie mit unterschiedlichen Symptomen zusammen."
+     },
+     {
+      "k": "p",
+      "t": "**Prospektive Angst und Sorgen.** Sorgen sind eine konkrete Gedankenkette (PSWQ), die prospektive Seite ist die Haltung dahinter."
+     },
+     {
+      "k": "p",
+      "t": "**Prospektive Angst und augenblickliche Furcht.** Augenblickliche Furcht reagiert auf die gegenwärtige Situation, die prospektive auf das noch nicht Geschehene."
+     }
+    ]
+   },
+   {
+    "h": "Niedriger, mittlerer und hoher Wert",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Eine Bandgrenze gibt es nicht, weil wir keinen veröffentlichten Wert übernommen haben. Das Folgende dient der Orientierung."
+     },
+     {
+      "k": "p",
+      "t": "**Niedriger.** Das Unerwartete bringt dich nicht schnell aus der Fassung. Es kann Flexibilität sein, es kann aber auch sein, dass du dich weniger vorbereitest."
+     },
+     {
+      "k": "p",
+      "t": "**Mittel.** Es hängt von der Situation ab, wann dich eine Überraschung stört."
+     },
+     {
+      "k": "p",
+      "t": "**Höher.** Du willst oft im Voraus alles wissen, und das Unerwartete kann dich lange beunruhigen. Wenn das dein Leben stört, lohnt sich ein Gespräch mit einer Fachperson."
+     }
+    ]
+   },
+   {
+    "h": "Fallbeispiele",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Die beiden Figuren sind erfunden."
+     },
+     {
+      "k": "h3",
+      "t": "Lilla, 36, Veranstaltungsorganisatorin"
+     },
+     {
+      "k": "p",
+      "t": "Lillas Wert ist hoch. In ihrem Beruf ist Planen eine Tugend, aber einen Monat vor ihrer Hochzeitsreise verbringt sie täglich mehrere Stunden damit, mögliche Probleme durchzudenken."
+     },
+     {
+      "k": "p",
+      "t": "Lillas vorausschauendes Sorgen wird zur Last, wenn sich die Berufsrolle auch im Privatleben einschaltet.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Ihr Mann meldet sich zu Wort:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Was würdest du tun, wenn wir uns verirren?“",
+       "„Ich würde jemanden fragen.“",
+       "„Dann wäre es keine Katastrophe.“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Lilla lässt einen Tag im Programm frei. Rückblickend sagt sie, das sei der Lieblingstag der Reise gewesen."
+     },
+     {
+      "k": "p",
+      "t": "Die Lehre: Im Plan gelassener freier Raum lässt sich ausprobieren."
+     },
+     {
+      "k": "p",
+      "t": "Was wäre, wenn du einen deiner Tage ohne Plan ließest?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Márk, 24, Student"
+     },
+     {
+      "k": "p",
+      "t": "Márks Wert ist niedrig. Er bereitet sich oft spät vor, und unerwartete Situationen stören ihn auch nicht."
+     },
+     {
+      "k": "p",
+      "t": "Bei Márk bedeutet niedriges vorausschauendes Sorgen Flexibilität, aber nach Meinung seines Freundes hat er mehrmals etwas verpasst.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Sein Freund sagt:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Hast du nachgesehen, wann der Zug fährt?“",
+       "„Das ergibt sich schon.“",
+       "„Den letzten haben wir auch verpasst.“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Seitdem sieht Márk gelegentlich vorher im Fahrplan nach."
+     },
+     {
+      "k": "p",
+      "t": "Die Lehre: Auch ein niedriger Wert kann etwas mehr Vorbereitung verlangen."
+     },
+     {
+      "k": "p",
+      "t": "In welchem Bereich wäre es gut, ein wenig mehr vorauszudenken?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Kommunikationsbeispiele",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "Statt: „Was, wenn etwas kaputtgeht?“ Versuche: „Was ist am wahrscheinlichsten, und was wäre der nächste Schritt?“",
+       "Statt: „Ich mag es nicht, wenn ich es nicht im Voraus weiß.“ Du kannst sagen: „Es hilft, wenn du rechtzeitig über die Änderung Bescheid sagst.“",
+       "Statt: „Wird sicher alles gut gehen?“ Versuche: „Was kann ich dabei tun?“",
+       "Bei der Arbeit: „Könnte ich einen kurzen Überblick über die nächste Woche bekommen?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Ein Mini-Dialog über das Vorab-Sorgen:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Morgen ziehen wir um, und ich weiß noch nicht, was mit der Busverbindung ist.“",
+       "„Schau jetzt nach, und wenn es keine weiteren Angaben gibt, nimm hin, dass du nicht mehr weißt.“",
+       "„Gut, das hilft.“"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Übungen",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Drei Übungen, als Ergänzung. Wenn während des Übens deine Anspannung sprunghaft steigt oder ein selbstverletzender Einfall auftaucht, leg das Blatt beiseite und such jemanden, dem du vertraust."
+     },
+     {
+      "k": "h3",
+      "t": "1. Plan und Reserve"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* das Planen zeitlich einzurahmen. *Dauer:* zwei Wochen, täglich zehn Minuten."
+     },
+     {
+      "k": "p",
+      "t": "Lege eine feste Zeit fest; schreibe den wahrscheinlichsten Ausgang und einen Ersatzschritt auf, dann schließe das Heft."
+     },
+     {
+      "k": "p",
+      "t": "*Hinweis:* Kommt eine neue Sorge, notiere sie für den nächsten Tag."
+     },
+     {
+      "k": "h3",
+      "t": "2. Ein leeres Zeitfenster"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* Zeit ohne Plan ausprobieren. *Dauer:* eine Stunde pro Woche."
+     },
+     {
+      "k": "p",
+      "t": "Lass eine Stunde in deinem Kalender leer und bemerke, was in dir geschieht."
+     },
+     {
+      "k": "p",
+      "t": "*Hinweis:* Du musst es nicht genießen, ausprobieren genügt."
+     },
+     {
+      "k": "h3",
+      "t": "3. Vorhersage-Tagebuch"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* vergleichen, was du erwartet hast und was geschehen ist. *Dauer:* ein Monat."
+     },
+     {
+      "k": "p",
+      "t": "Schreibe auf, wovor du dich fürchtest, und später, was daraus geworden ist."
+     },
+     {
+      "k": "p",
+      "t": "*Hinweis:* Sieh auch bei einem schlechten Ausgang nach, wie gut du damit zurechtgekommen bist."
+     }
+    ]
+   },
+   {
+    "h": "Wann ist es sinnvoll, Hilfe zu suchen?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wenn das vorausschauende Sorgen dich seit Monaten belastet und dein Schlaf, deine Stimmung oder deine Beziehungen darunter leiden, hole die Meinung einer Ärztin, eines Arztes oder einer Psychologin ein. Wenn die Hoffnungslosigkeit überhandnimmt oder dir ernsthaft Selbstverletzung durch den Kopf geht, such Verbindung zu jemandem: Die 116-123 (der ungarische Lelki Elsősegély Telefonszolgálat) ist kostenlos Tag und Nacht erreichbar, bei unmittelbarer Gefahr die 112."
+     }
+    ]
+   },
+   {
+    "h": "Literatur und Grenzen",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Zitierte Arbeiten: die Entstehung der Kurzskala (Carleton 2007), der Vergleich der Gruppen (Carleton 2012), die vermittelnde Rolle (McEvoy 2012), der Überblick über die Modelle (Carleton 2016; Shihata 2016), die Untersuchung der ungarischen Fassung (Bakos 2024).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Grenze: korrelative Daten, ausländische Stichproben, eine ungeprüfte lokale Übersetzung; die Zahl bedeutet keine Diagnose."
+     }
+    ]
+   }
+  ]
+ },
+ "ius12.total": {
+  "title": "Unsicherheitsintoleranz (IUS-12-Gesamtwert)",
+  "sections": [
+   {
+    "h": "Kurz gefasst",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Ein medizinischer Befund ist seit zwei Tagen „in Bearbeitung“. Du weißt nicht, was drinsteht, und das Warten ist schwerer als alles, was der Befund enthalten könnte. Währenddessen tust du allerlei, um nicht daran zu denken, doch der Gedanke kommt zurück.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Die zwölf Aussagen des IUS-12 untersuchen, wie schwer es dir fällt, wenn der Ausgang einer Sache nicht vorhersehbar ist. Zu jedem Item gibst du eine fünfstufige Antwort, der Gesamtwert reicht also von zwölf bis sechzig, und je höher er steigt, desto stärker ist die Schwierigkeit. Umgekehrt gewertete Aussagen gibt es nicht. Der Fragebogen besteht aus zwei Teilen: Der eine fragt nach der auf die Zukunft gerichteten Unruhe, der andere nach dem Erstarren wegen Ungewissheit.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Ungewissheit auszuhalten ist keine Frage der Bequemlichkeit: Viele wichtige Teile des Lebens (Arbeit, Beziehung, Gesundheit) lassen sich von vornherein nicht garantieren. Der Wert zeigt, wie große Prüfung das für dein inneres Gleichgewicht ist.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Welche offene Situation belastet dich gerade mehr, als ihre Wahrscheinlichkeit rechtfertigen würde?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Was die Skala misst und was nicht",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Carleton und Kolleginnen und Kollegen beschreiben Unsicherheitsintoleranz als die Neigung, die Möglichkeit eines negativen Ereignisses für unannehmbar zu halten, unabhängig von der Wahrscheinlichkeit seines Eintretens. Die zwölf Items umfassende Kurzfassung wurde aus der ursprünglichen 27-Items-Skala an zwei Studierendenstichproben abgeleitet, und es wurde eine Zwei-Faktoren-Struktur gefunden."
+     },
+     {
+      "k": "p",
+      "t": "Die Summe der zwölf Aussagen beschreibt eine eigenschaftsartige Haltung zur Ungewissheit. Sie misst nicht, wie viel Sorge du gerade hast, ist kein klinisches Angstniveau und sagt nichts über eine Angststörung. Nach Wortlaut und Auswertung, wie sie in Open-Access-Veröffentlichungen geprüft wurden, ist jedes Item 1–5, die Summe 12–60 (Vadivel 2022, Feng 2022)."
+     },
+     {
+      "k": "p",
+      "t": "Die ungarische Übersetzung ist hier eigene Arbeit. Es gibt eine ungarische Validierungsstudie (Bakos und Koós 2024, nichtklinische Stichprobe von 1747 Personen); den dort verwendeten Text habe ich nicht übernommen, ich verweise nur darauf. Diese Studie bestätigte die Zwei-Faktoren-Struktur nicht durch konfirmatorische Faktorenanalyse, die explorative Analyse fand aber dieselben zwei Faktoren, und die interne Reliabilität war ausgezeichnet. Wir nennen keinen Grenzwert: Es wurde kein veröffentlichter Wert übernommen."
+     }
+    ]
+   },
+   {
+    "h": "Wie es funktioniert",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Nach dem Modell wirkt eine ungewisse Situation als Signal: Die Aufmerksamkeit wendet sich dem möglichen schlechten Ausgang zu, das Denken nimmt eine „Was wäre, wenn“-Richtung, der Körper wird angespannter, und das Handeln verschiebt sich entweder zur Rückversicherung (Kontrollieren, Nachfragen, Überplanen) oder bleibt aus, weil auch eine Entscheidung ein Risiko ist. Nach kurzer Erleichterung kehrt die Ungewissheit zurück.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "In der frühen Studie von Dugas und Kolleginnen und Kollegen war die Unsicherheitsintoleranz der wichtigste Faktor, der Patientinnen und Patienten mit generalisierter Angst von nichtklinischen Kontrollen unterschied (24 Patienten, 20 Kontrollen). Die Stichprobe war klein, daher ist das eher ein Ausgangspunkt. McEvoy und Mahoney fanden bei 328 behandlungssuchenden Personen, dass die Unsicherheitsintoleranz den Zusammenhang zwischen Neurotizismus und mehreren Angstsymptomen sowie Depression teilweise vermittelte. Shihata und Kolleginnen und Kollegen betrachten das Konstrukt als störungsübergreifenden Risiko- und Aufrechterhaltungsfaktor.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Das ist ein Forschungszusammenhang, kein Kausalurteil über dich. Er bedeutet, dass das Verhältnis zur Ungewissheit bei vielen verschiedenen Schwierigkeiten eine Rolle spielen kann.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Woher es kommen kann",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Aus diesem Fragebogen geht nicht hervor, was hinter deiner Empfindlichkeit steht. Mehrere Wege sind denkbar."
+     },
+     {
+      "k": "p",
+      "t": "Das Temperament kann eine Rolle spielen: Manche Menschen reagieren empfindlicher auf mögliche Gefahren (die Forschung hat das im Zusammenhang mit Neurotizismus untersucht). Lernen kann eine Rolle spielen: Wenn Unvorhersehbarkeit zu Hause unangenehm oder gefährlich war, wurde Vorhersehbarkeit zur Sicherheit. Auch dein jetziges Leben kann eine Rolle spielen: Bei vielen Veränderungen, einer belastenden Zeit oder Verantwortung ist das Nicht-Wissen schwerer. Shihata und Kolleginnen und Kollegen nennen Entwicklungsfaktoren unter den noch wenig bekannten Bereichen.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Mögliche Erklärungen, keine bewiesene Geschichte.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Unerfüllte Bedürfnisse und innerer Konflikt",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Oft liegt der Wunsch nach Geschütztsein, Beherrschbarkeit und Vorbereitetsein darunter."
+     },
+     {
+      "k": "p",
+      "t": "Eine deiner Stimmen sagt: „Wenn ich alles weiß, bin ich ruhig.“ Die andere: „Man kann nie alles wissen, und das ist erschöpfend.“"
+     },
+     {
+      "k": "p",
+      "t": "Eine weitere Spannung liegt zwischen Flexibilität und Vorhersehbarkeit: Du möchtest, dass das Leben offen ist, doch die Offenheit beunruhigt dich."
+     }
+    ]
+   },
+   {
+    "h": "Typische automatische Gedanken",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "„Wenn ich nicht weiß, was kommt, kann ich nicht ruhig sein.“",
+       "„Was man nicht vorhergesehen hat, geht immer schlecht aus.“",
+       "„Lieber nicht tun, als sich zu irren.“",
+       "„Ich muss immer wissen, was als Nächstes kommt.“",
+       "„Ungewissheit ist ungerecht.“",
+       "„Ich entscheide nicht, bis ich sicher bin.“"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Auslösende Situationen und aufrechterhaltende Kreisläufe",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Typische Auslöser: das Warten auf ein Ergebnis, eine neue Situation, Veränderung am Arbeitsplatz, Unklarheit in der Beziehung, eine medizinische Untersuchung, eine finanzielle Entscheidung."
+     },
+     {
+      "k": "p",
+      "t": "Die Sprache der Schematherapie unterscheidet drei Reaktionen.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "**Unterwerfung.** Du nimmst die Ungewissheit als unerträglich hin und lebst entsprechend: Du legst dich nicht fest, du fängst nichts an."
+     },
+     {
+      "k": "p",
+      "t": "**Vermeidung.** Du meidest offene Situationen, schiebst auf und wartest, dass jemand anderes entscheidet."
+     },
+     {
+      "k": "p",
+      "t": "**Überkompensation.** Du berechnest alles im Voraus, schreibst Listen, bittest um Bestätigung. Anfangs bewährt sich das, dann beginnt das Kontrollieren selbst zu belasten."
+     },
+     {
+      "k": "p",
+      "t": "So schließt sich der Kreis: offene Situation, Unruhe, Suche nach Rückversicherung, kurze Beruhigung, dann wieder eine offene Situation."
+     }
+    ]
+   },
+   {
+    "h": "Lebensbereiche",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Arbeit.** Ein unklarer Auftrag, eine Umstrukturierung oder eine neue Aufgabe können leicht aus dem Gleichgewicht bringen. Der Zustand „Ich weiß es noch nicht“ lässt sich auch eine Zeit lang arbeitsfähig aushalten."
+     },
+     {
+      "k": "p",
+      "t": "**Partnerschaft.** Wenn die Gefühle oder Absichten der anderen Person nicht klar sind, kann leicht der Wunsch nach Bestätigung aufkommen. Die andere Person empfindet das manchmal als Druck."
+     },
+     {
+      "k": "p",
+      "t": "**Gesundheit.** Das Warten vor einer Diagnose kann besonders schwer sein. Hier ist die fachärztliche Auskunft entscheidend; der Fragebogen kann dazu nichts sagen."
+     },
+     {
+      "k": "p",
+      "t": "**Entscheidungen.** Bei einer großen Wahl (Umzug, Stelle) kann der Wunsch, „auf Nummer sicher zu gehen“, die Entscheidung hinauszögern."
+     }
+    ]
+   },
+   {
+    "h": "Stärken und blinde Flecken",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "*Stärken.* Wer Ungewissheit schwer erträgt, ist oft vorausschauend, umsichtig und verlässlich."
+     },
+     {
+      "k": "p",
+      "t": "*Blinde Flecken.* Erstens: Vollständige Sicherheit gibt es nicht, deshalb kann ihre Suche erschöpfen. Zweitens: Die Suche nach Rückversicherung kann den Glauben verstärken, dass Ungewissheit gefährlich ist. Drittens: Eine kleinere Zahl bedeutet nicht immer Ruhe, es kann Sorglosigkeit sein."
+     }
+    ]
+   },
+   {
+    "h": "Abgrenzungen",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Unsicherheitsintoleranz und Sorgen.** Sorgen sind eine Denkgewohnheit (PSWQ), Unsicherheitsintoleranz ist eine zugrunde liegende Haltung. Nach der Forschung hängen sie zusammen, sind aber nicht identisch."
+     },
+     {
+      "k": "p",
+      "t": "**Unsicherheitsintoleranz und hoher Anspruch.** Hohe Ansprüche streben danach, Fehler auszuschließen, Unsicherheitsintoleranz handelt von der Last des Nicht-Wissens."
+     },
+     {
+      "k": "p",
+      "t": "**Unsicherheitsintoleranz und Angstsymptome.** Der GAD-7 fragt nach den jüngsten Symptomen, der IUS-12 nach einer beständigeren Haltung; vergleiche die beiden Zahlen nicht."
+     }
+    ]
+   },
+   {
+    "h": "Niedriger, mittlerer und hoher Wert",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wir legen keinen Grenzwert fest, da es keinen veröffentlichten Grenzwert gibt. Die folgenden Zeilen sind nur Anhaltspunkte."
+     },
+     {
+      "k": "p",
+      "t": "**Niedrigerer Bereich.** Nicht zu wissen ist meist erträglich. Das kann auch Flexibilität sein, bedeutet aber manchmal, dass du Risiken weniger bemerkst."
+     },
+     {
+      "k": "p",
+      "t": "**Mittlerer Bereich.** Es hängt von der Situation ab: Manches stört dich nicht, anderes schon. Es lohnt sich zu sehen, welches Thema den Wert anhebt."
+     },
+     {
+      "k": "p",
+      "t": "**Höherer Bereich.** Ungewisse Situationen beunruhigen dich oft, und du neigst dazu, entweder Rückversicherung zu suchen oder aufzuschieben. Wenn das den Alltag behindert, lohnt sich ein Gespräch mit einer Fachperson; die Zahl bedeutet weder eine Ursache noch eine Diagnose."
+     }
+    ]
+   },
+   {
+    "h": "Fallbeispiele",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Die beiden Personen unten sind erfunden; deine Umstände können andere sein."
+     },
+     {
+      "k": "h3",
+      "t": "Réka, 29, Forscherin"
+     },
+     {
+      "k": "p",
+      "t": "Réka wartet auf das Ergebnis eines Förderantrags, und das Warten ist seit drei Wochen unerträglich. Ihr IUS-12-Gesamtwert ist hoch."
+     },
+     {
+      "k": "p",
+      "t": "Bei Réka bezieht sich die Unruhe vor allem auf das Warten, nicht auf den Ausgang.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Ihr Chef fragt:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Wann bekommst du die Entscheidung?“",
+       "„Ich weiß es nicht genau, irgendwann Ende des Monats.“",
+       "„Worin kannst du bis dahin vorankommen?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Réka schreibt eine Liste mit den Dingen, die sie beeinflussen kann. Das Warten verschwindet nicht, beherrscht aber ihren Tag weniger."
+     },
+     {
+      "k": "p",
+      "t": "Die Lehre: Das Abstecken des Beeinflussbaren kann entlasten, auch wenn die Ungewissheit bleibt."
+     },
+     {
+      "k": "p",
+      "t": "Was kannst du jetzt wirklich beeinflussen?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "István, 61, Rentner"
+     },
+     {
+      "k": "p",
+      "t": "István plant immer alles im Voraus und verzichtet gern auf Reisen, wenn er nicht alle Einzelheiten vorab sieht."
+     },
+     {
+      "k": "p",
+      "t": "Bei István gibt das Planen Sicherheit, verengt aber den Lebensraum.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Seine Frau sagt:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Nach so vielen Jahren möchte ich irgendwohin verreisen.“",
+       "„Wir wissen nicht, wie das Hotel sein wird.“",
+       "„Gerade deshalb ist es interessant.“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "István lässt sich auf ein Wochenende ohne detaillierten Plan ein. Danach sagt er, es sei weniger schlimm gewesen als erwartet."
+     },
+     {
+      "k": "p",
+      "t": "Die Lehre: Ein kleiner Schritt kann neue Erfahrung bringen."
+     },
+     {
+      "k": "p",
+      "t": "Welche kleine Ungewissheit würdest du diese Woche auf dich nehmen?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Kommunikationsbeispiele",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Alltagssätze mit einer möglichen anderen Variante:"
+     },
+     {
+      "k": "ul",
+      "items": [
+       "Statt: „Bist du sicher?“ (zum fünften Mal). Versuche: „Ich habe schon eine Antwort bekommen, jetzt versuche ich loszulassen.“",
+       "Statt: „Ich kann nicht entscheiden, solange es nicht sicher ist.“ Du kannst sagen: „So viel Information genügt für einen ersten Schritt.“",
+       "Zu deinem Partner oder deiner Partnerin: „Ich brauche ein bisschen Vorhersehbarkeit, aber ich will nicht, dass du das lösen musst.“",
+       "Bei der Arbeit: „Könntest du ergänzen, mit welcher Frist ich rechnen kann?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Ein kurzes Gespräch über eine offene Situation:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Ich weiß noch nicht, ob ich im nächsten Projekt einen Platz habe.“",
+       "„Das ist unangenehm. Was kannst du bis dahin tun?“",
+       "„Ich schreibe den Bericht, den Rest sehen wir dann.“"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Übungen",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Drei kleine Versuche; sie ersetzen keine Therapie. Wenn deine Angst steigt oder dir Selbstverletzung in den Sinn kommt, höre auf und sprich mit jemandem."
+     },
+     {
+      "k": "h3",
+      "t": "1. Kleine Ungewissheit"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* sich im Kleinen ans Nicht-Wissen gewöhnen. *Dauer:* drei Wochen, zweimal pro Woche."
+     },
+     {
+      "k": "p",
+      "t": "Wähle eine unbedeutende Situation (ein neues Restaurant, eine unbekannte Strecke) und bereite dich nicht auf alles vor. Schreibe danach auf, was daraus wurde."
+     },
+     {
+      "k": "p",
+      "t": "*Hinweis:* Nutze diese Übung nicht bei hohem Einsatz."
+     },
+     {
+      "k": "h3",
+      "t": "2. Einfluss-Liste"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* das Beeinflussbare vom Nicht-Beeinflussbaren trennen. *Dauer:* eine Viertelstunde."
+     },
+     {
+      "k": "p",
+      "t": "Zähle auf, was dich beunruhigt, und markiere dann, worauf du Einfluss hast. Bei den übrigen Punkten schreibe: „Liegt nicht bei mir.“"
+     },
+     {
+      "k": "p",
+      "t": "*Hinweis:* Die Liste beruhigt nicht sofort; das Ziel ist das Umordnen."
+     },
+     {
+      "k": "h3",
+      "t": "3. Rückversicherungs-Tagebuch"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* bemerken, wie viel du nachfragst oder kontrollierst. *Dauer:* vierzehn Tage."
+     },
+     {
+      "k": "p",
+      "t": "Notiere, wie oft du um Bestätigung gebeten oder kontrolliert hast. Beobachte nur, verbiete es dir nicht."
+     },
+     {
+      "k": "p",
+      "t": "*Hinweis:* Die Zahl allein ist kein Problem; das Muster ist entscheidend."
+     }
+    ]
+   },
+   {
+    "h": "Wann ist es sinnvoll, Hilfe zu suchen?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wenn die durch Ungewissheit verursachte Anspannung monatelang nicht nachlässt, deine Entscheidungen behindert oder deinen Schlaf und deine Beziehungen verschlechtert, sprich mit deiner Hausärztin oder deinem Hausarzt oder vereinbare einen Termin bei einer Psychologin, einem Psychologen oder Psychiatrie. Wenn du die Lage als hoffnungslos siehst oder der Gedanke kommt, dir etwas anzutun, ruf den ungarischen Lelki Elsősegély Telefonszolgálat (seelische Erste Hilfe) unter 116-123 an (kostenlos, rund um die Uhr), bei unmittelbarer Gefahr die 112."
+     }
+    ]
+   },
+   {
+    "h": "Literatur und Grenzen",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Die Kurzfassung der Skala (Carleton 2007), der Vergleich klinischer und nichtklinischer Stichproben (Carleton 2012), der Überblick über die theoretischen Modelle (Carleton 2016), die vermittelnde Rolle (McEvoy 2012), das Sorgenmodell (Dugas 1998), die Struktur der Originalskala (Buhr 2002), die Untersuchung der ungarischen Fassung (Bakos 2024), die Forschungsagenda zu emotionalen Störungen (Shihata 2016).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Der Großteil der Forschung entstand an englischsprachigen Stichproben, ist korrelativ, und das zugrunde liegende Modell ist umstritten. Die ungarischen Items geben wir in eigener Übersetzung wieder, der Wert ist keine Diagnose, und eine fachliche Prüfung hat nicht stattgefunden."
      }
     ]
    }
@@ -60594,6 +62762,459 @@ export const chaptersL={
    }
   ]
  },
+ "pswq.total": {
+  "title": "Sorgen (PSWQ-Gesamtwert)",
+  "sections": [
+   {
+    "h": "Kurz gefasst",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Du liegst abends im Bett, und rund um den Ausgang der morgigen Besprechung taucht ein „Was wäre, wenn“-Szenario nach dem anderen auf. Kaum ist eines zu Ende, beginnt schon das nächste, und der Schlaf rückt weiter weg.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Die sechzehn Aussagen des PSWQ suchen eine Antwort darauf, wie typisch das Sich-Sorgen für dich ist: Kommt es häufig vor, übernimmt es das Ruder, und kannst du es anhalten. Fünf Items sind umgekehrt gewertet, die Summe liegt zwischen 16 und 80, und je höher die Zahl, desto häufiger und schwerer zu bremsen ist das Sorgen.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Sorgen sind kein Fehler: Sie gehören auch zum Planen und zur Vorsicht. Die Skala geht davon aus, wie sehr es in ein Im-Kreis-Denken übergeht, und sie entscheidet nicht darüber, ob deine Sorgen berechtigt sind.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Welche deiner Sorgen war lauter, als es dem tatsächlichen Handlungsbedarf entsprach?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Was die Skala misst und was nicht",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Der PSWQ wurde von Meyer, Miller, Metzger und Borkovec entwickelt; nach der Beschreibung in der Veröffentlichung von 1990 entstanden die sechzehn Items per Faktorenanalyse aus einer großen Anfangssammlung, mit hoher interner Reliabilität und guter Retest-Reliabilität. Laut den Autoren war der Wert unabhängig von sozialer Erwünschtheit und unterschied Studierende, die alle, einige oder keines der DSM-III-R-Kriterien der generalisierten Angst erfüllten."
+     },
+     {
+      "k": "p",
+      "t": "Brown, Antony und Barlow fanden später an 436 Patientinnen und Patienten mit Angststörungen und 32 gesunden Kontrollpersonen, dass der Fragebogen eindimensional ist und die Gruppe mit generalisierter Angst von den übrigen Angststörungen und auch von der Zwangsstörung abgrenzt. Diese Veröffentlichungen beschreiben die Eigenschaften der Skala, nicht dich."
+     },
+     {
+      "k": "p",
+      "t": "Der PSWQ untersucht eine Denkgewohnheit: wie allgemein das Sich-Sorgen ist und wie schwer es fällt, es beiseitezulegen. Er misst weder die Stärke der augenblicklichen Angst noch körperliche Symptome und ist kein diagnostisches Instrument. Items und Auswertung wurden an einer Open-Access-Quelle überprüft: Die Arbeit von Bani Issa und Kolleginnen und Kollegen nennt die sechzehn Aussagen, die Skala von 1 bis 5, die Items 1, 3, 8, 10 und 11 als umgekehrt gewertet sowie den Punktebereich 16–80. Eine validierte ungarische Fassung habe ich nicht gefunden; die Items hier sind eigene Übersetzungen. Deshalb nennen wir keinen Grenzwert, da kein veröffentlichter Grenzwert übernommen wurde."
+     }
+    ]
+   },
+   {
+    "h": "Wie es funktioniert",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Sorgen sind vor allem eine in Worten ablaufende Gedankenkette über mögliche schlechte Ausgänge. Der Kreislauf beginnt oft mit einem Alltagssignal (eine E-Mail, eine Frist, eine Körperempfindung), der Geist sucht Gefahr, der Kopf beginnt mit „Was, wenn …?“-Fragen, daraus entstehen Anspannung und Unruhe, der Körper wird müder und wachsamer, und das Verhalten sucht Rückversicherung, Aufschub oder Kontrolle. Das kann kurzfristig entlasten, auf längere Sicht kommt aber eine neue Last hinzu.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Nach dem Modell von Hirsch und Mathews entsteht Sorgen aus dem Zusammenspiel unwillkürlicher Prozesse (Aufmerksamkeits- und Deutungsgewohnheiten, die Gefahr bevorzugen) und willentlicher Prozesse (zum Beispiel die Lenkung der Aufmerksamkeit) und nimmt eine verbale Form an, wenn wir eine als Bedrohung wahrgenommene Situation lösen wollen. Der Überblick von Behar und Kolleginnen und Kollegen stellt fünf theoretische Modelle der generalisierten Angst vor, darunter das Vermeidungsmodell, das Modell der Unsicherheitsintoleranz, das metakognitive und das emotionsregulatorische Modell.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Nach Brosschot und Kolleginnen und Kollegen sind Sorgen und Rumination häufige Reaktionen auf Stress, die die stressbezogene emotionale und körperliche Aktivierung verlängern können. Der Befund ist vorläufig und überblicksartig.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Kein Modell sagt dir, was bei dir geschieht. Erkennbar ist nur, dass Sorgen oft keine Lösung sind, sondern ein sich weiterdrehender Gedankenkreis.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Woher es kommen kann",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Ein Fragebogen mit sechzehn Items kann nicht sagen, warum du ein sorgenvoller Mensch bist, falls du einer bist. Mehrere Wege sind denkbar, auch gemeinsam."
+     },
+     {
+      "k": "p",
+      "t": "Das Temperament kann eine Rolle spielen: Manche Menschen reagieren empfindlicher auf Ungewissheit und mögliche Gefahren. Gelernte Muster können eine Rolle spielen: Wenn zu Hause viel Vorbereiten, Vorsicht oder ausgesprochene Sorge herrschte, kann das daran gewöhnen, dass Ruhe verdächtig wirkt. Auch die Lebenssituation kann eine Rolle spielen: Unter anhaltendem Druck, unerwarteten Ereignissen, Erschöpfung oder Verantwortung sind Sorgen häufiger.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "All das ist eine mögliche Erklärung, keine sichere Aussage. Eine Gewohnheit kann auf mehreren Wegen entstehen, und sie kann sich ändern.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Unerfüllte Bedürfnisse und innerer Konflikt",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Hinter dem Sorgen steht oft das Bedürfnis nach Sicherheit und Vorhersehbarkeit: Du möchtest wissen, dass alles gut wird und dass du vorbereitet bist."
+     },
+     {
+      "k": "p",
+      "t": "Eine deiner inneren Stimmen sagt: „Besser, ich denke vorher alles durch.“ Die andere: „Das ist schon zu viel, ich kann nicht abschalten.“ Der Zug zwischen beiden ist natürlich."
+     },
+     {
+      "k": "p",
+      "t": "Ein weiterer Konflikt liegt zwischen Verantwortung und Kontrolle: Wenn du für alles verantwortlich bist, glaubst du leicht, den Ausgang durch Denken in Schach halten zu können."
+     }
+    ]
+   },
+   {
+    "h": "Typische automatische Gedanken",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "„Wenn ich es jetzt nicht durchgehe, bereue ich es später.“",
+       "„Und wenn ich etwas ausgelassen habe?“",
+       "„Es ist nicht schlimm, dass ich mir Sorgen mache, dann bin ich wenigstens vorbereitet.“",
+       "„Sobald das gelöst ist, kommt das Nächste.“",
+       "„Ich kann nicht aufhören, obwohl ich weiß, dass es keinen Sinn hat.“",
+       "„Wenn ich mir keine Sorgen mache, ist das verantwortungslos.“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Der Satz „Wenn ich mir keine Sorgen mache, bin ich verantwortungslos“ kann besonders viel ausmachen: Wenn du Sorgen als Beweis für Fürsorge empfindest, wirst du weniger Lust haben, sie loszulassen."
+     }
+    ]
+   },
+   {
+    "h": "Auslösende Situationen und aufrechterhaltende Kreisläufe",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Häufige Auslöser: Fristen, unerwartete Nachrichten, das Warten auf ein Ergebnis, die Stunden vor Entscheidungen, Ungewissheit bei Gesundheit, Geld oder Kindern."
+     },
+     {
+      "k": "p",
+      "t": "In der Sprache der Schematherapie lassen sich drei Arten von Reaktion unterscheiden.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "**Unterwerfung.** Du nimmst es hin mit „So bin ich eben“, und die Sorgen führen. Ein Teil des Tages vergeht mit den Sorgen."
+     },
+     {
+      "k": "p",
+      "t": "**Vermeidung.** Du schiebst auf und weichst Entscheidungen aus, weil schon das Denken erschöpfend genug ist. Durch die Vermeidung wird nie klar, wie lösbar die Situation gewesen wäre."
+     },
+     {
+      "k": "p",
+      "t": "**Überkompensation.** Du planst alles zu viel, bittest ständig um Bestätigung und kontrollierst. Das senkt die Unruhe eine Weile, dann wird das Kontrollieren selbst zur Last."
+     },
+     {
+      "k": "p",
+      "t": "Der Kreislauf schließt sich oft so: Sorge, kleine Erleichterung durch Planen oder Kontrollieren, dann das Gefühl „Vielleicht habe ich etwas ausgelassen“."
+     }
+    ]
+   },
+   {
+    "h": "Lebensbereiche",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Arbeit.** Das Sorgen um Aufgaben und Fristen kann auch nützlich sein, aber wenn du nach jeder abgeschlossenen Arbeit sofort die nächste fürchtest, bleibt die Erholung aus."
+     },
+     {
+      "k": "p",
+      "t": "**Partnerschaft.** Die Partnerin oder der Partner einer Person, die sich viel sorgt, hat manchmal das Gefühl, dass die Aufmerksamkeit auch in der gemeinsamen Zeit anderswo ist. Manchmal bekommt die andere Person einen Teil der Sorge ab: Sie beginnt sich ebenfalls zu sorgen."
+     },
+     {
+      "k": "p",
+      "t": "**Familie und Kinder.** Sicherheit, Gesundheit oder Leistung eines Kindes sind ein natürlicher Bereich für Sorgen. Schwierig wird es, wenn die Sorge statt des Kindes deine eigene Anspannung bearbeitet."
+     },
+     {
+      "k": "p",
+      "t": "**Gesundheit.** Um ein körperliches Signal herum beginnt leicht ein Kreisen. Hier lohnt es sich, die medizinische Frage und den Gedankenkreis getrennt zu halten."
+     },
+     {
+      "k": "p",
+      "t": "**Schlaf.** Abends fallen die äußeren Reize weg, und die Sorge kann lauter werden."
+     }
+    ]
+   },
+   {
+    "h": "Stärken und blinde Flecken",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "*Stärken.* Wer zum Sorgen neigt, ist oft sorgfältig, gründlich und verantwortungsbewusst. Er oder sie bemerkt mögliche Hindernisse und lässt sich nicht leichtfertig treiben."
+     },
+     {
+      "k": "p",
+      "t": "*Blinde Flecken.* Erstens kostet das Sorgen viel Energie, und die Gegenwart wird weniger genießbar. Zweitens senkt Sorgen ohne Plan nicht das Risiko, sondern nur die Ruhe. Drittens ist auch ein niedriger Wert nicht unbedingt günstig: Wenn jemand sich nicht sorgt, das aber eher Vermeidung ist, können echte Aufgaben in den Hintergrund geraten."
+     }
+    ]
+   },
+   {
+    "h": "Abgrenzungen",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Sorgen und Planen.** Planen führt zu Schritten und Terminen. Sorgen führt zu wiederholten Fragen. Gibt es am Ende der Gedankenkette keine neue Information und keinen Schritt, handelt es sich wahrscheinlich um Sorgen."
+     },
+     {
+      "k": "p",
+      "t": "**PSWQ und GAD-7.** Der GAD-7 betrachtet die Symptome der letzten zwei Wochen. Der PSWQ betrachtet, welche Denkgewohnheit du hast. Es sind verschiedene Maße, die sich nicht direkt vergleichen lassen."
+     },
+     {
+      "k": "p",
+      "t": "**Sorgen und Rumination.** Sorgen richten sich auf die Zukunft, Rumination auf die Vergangenheit und die gedrückte Stimmung. Beides tritt oft gemeinsam auf, ist aber nicht dasselbe."
+     },
+     {
+      "k": "p",
+      "t": "**Sorgen und Unsicherheitsintoleranz.** Der IUS-12 tastet das Verhältnis zur Ungewissheit ab. Die beiden Begriffe sind verwandt, aber getrennte Konstrukte, und ihre Werte sind nicht austauschbar."
+     }
+    ]
+   },
+   {
+    "h": "Niedriger, mittlerer und hoher Wert",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wir ziehen keine Bänder, weil kein veröffentlichter Grenzwert übernommen wurde. Die folgende Beschreibung dient der Orientierung und ist kein Bevölkerungsranking."
+     },
+     {
+      "k": "p",
+      "t": "**Niedrigerer Wert.** Du empfindest die meisten der sechzehn Aussagen als weniger typisch. Das zeigt im Allgemeinen, dass Sorgen seltener auftreten oder sich leichter loslassen lassen, kann aber auch Vermeidung bedeuten, wenn währenddessen wichtige Dinge liegen bleiben."
+     },
+     {
+      "k": "p",
+      "t": "**Mittlerer Wert.** Du sorgst dich zeitweise, kannst es aber meist stoppen. Es lohnt sich zu beobachten, was den Wert nach oben treibt, zum Beispiel Druck, Erschöpfung oder Ungewissheit."
+     },
+     {
+      "k": "p",
+      "t": "**Höherer Wert.** Das Sorgen ist häufig, übernimmt die Führung und lässt sich schwer beenden. Wenn das den Alltag behindert oder anhält, lohnt sich ein Gespräch mit einer Fachperson. Aus dem Wert lässt sich weder eine Diagnose noch eine Ursache ablesen."
+     },
+     {
+      "k": "p",
+      "t": "Die umgekehrt gewerteten Items lassen sich auch gesondert ansehen: Ist dein Wert dort hoch, du lässt Sorgen also nur schwer los, deutet das auf ein anderes Muster hin, als wenn er bei Items wie „Ich sorge mich ständig“ hoch ist."
+     }
+    ]
+   },
+   {
+    "h": "Fallbeispiele",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Die Personen sind erfunden, und ihre Lebensumstände können sich von deinen unterscheiden."
+     },
+     {
+      "k": "h3",
+      "t": "Dorka, 31, Projektleiterin"
+     },
+     {
+      "k": "p",
+      "t": "Dorkas Wert ist hoch. Bis zum Abend entsteht immer eine Liste mit „Dingen, die ich noch erledigen müsste“, und solange sie nicht abgearbeitet ist, kann sie nicht schlafen."
+     },
+     {
+      "k": "p",
+      "t": "Bei Dorka ist das Sorgen um die Verantwortung herum organisiert, und die Liste ist nicht mehr Planung, sondern Wiederholung.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Ihr Kollege fragt:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Wie viele Punkte stehen auf der Liste?“",
+       "„Etwa fünfzehn. Aber es kommen immer neue dazu.“",
+       "„Und welche zwei können nicht bis morgen früh warten?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Dorka lässt zwei Punkte auf der Liste und schreibt den Rest auf ein anderes Blatt, mit dem Vermerk, es um 9 Uhr morgens anzusehen. Wochen später sagt sie, das Blatt sei an den meisten Abenden leer geblieben."
+     },
+     {
+      "k": "p",
+      "t": "Daran sieht man, dass Rangfolge und ein festgelegter Zeitpunkt entlasten können."
+     },
+     {
+      "k": "p",
+      "t": "Welcher Punkt auf deiner abendlichen Liste kann wirklich nicht bis zum Morgen warten?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Gábor, 58, Maschinenschlosser"
+     },
+     {
+      "k": "p",
+      "t": "Gábors Wert ist niedrig. Er sagt, er mache sich normalerweise keine Sorgen, und seine Familie meint, deshalb sei es schwer, ihn zum Arzt zu bekommen."
+     },
+     {
+      "k": "p",
+      "t": "Hinter Gábors niedrigem Wert kann auch Vermeidung stehen: Das Nicht-Sorgen ist hier eine Form des Aufschiebens.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Seine Tochter sagt:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Papa, deine Schulter tut seit Monaten weh.“",
+       "„Das geht vorbei, wozu sich Sorgen machen.“",
+       "„Du sollst dir keine Sorgen machen. Du sollst einen Termin ausmachen.“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Gábor geht schließlich zu seinem Hausarzt. Danach formuliert er es so: Nicht das Sorgen habe gefehlt, sondern ein Schritt."
+     },
+     {
+      "k": "p",
+      "t": "Daran sieht man, dass ein niedriger Wert nicht immer Ruhe bedeutet: Das Problem kann ausgeblendet bleiben."
+     },
+     {
+      "k": "p",
+      "t": "Wann hast du etwas aufgeschoben mit „Wozu sich darüber Sorgen machen“?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Kommunikationsbeispiele",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Einige Satzvarianten; die erste ist der gewohnte Reflex, die zweite eine Möglichkeit. Passe sie an deine eigene Stimme an."
+     },
+     {
+      "k": "ul",
+      "items": [
+       "Statt: „Ich frage immer noch einmal nach, damit nichts vergessen wird.“ Versuche: „Ich gehe es jetzt einmal durch und lege es dann weg.“",
+       "Statt: „Sag nichts, ich mache mir Sorgen, und du verstehst es sowieso nicht.“ Du kannst auch sagen: „Mein Kopf rattert gerade, es würde mir guttun, wenn du einfach zuhörst.“",
+       "Statt die andere Person immer wieder zu beruhigen. Versuche: „Ich habe schon gesagt, was ich weiß. Wir warten es gemeinsam ab.“",
+       "Bei der Arbeit: „Ich möchte wissen, nach welchen Kriterien ihr bewertet, damit ich rechtzeitig vorbereitet sein kann.“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Ein kurzer Wortwechsel, wie es klingt, wenn der Kreislauf unterbrochen wird:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Du rechnest die Fristen schon zum dritten Mal nach.“",
+       "„Ich weiß. Ich fürchte, ich habe etwas übersehen.“",
+       "„Wie wäre es, wenn du es jetzt zwanzig Minuten weglegst und morgen früh noch einmal draufschaust?“"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Übungen",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Drei Versuche; sie ersetzen keine professionelle Hilfe. Wenn deine Anspannung wächst oder ein selbstverletzender Gedanke auftaucht, halte an und wende dich an jemanden."
+     },
+     {
+      "k": "h3",
+      "t": "1. Sorgenzeit"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* dem Sorgen einen Rahmen geben. *Dauer:* vierzehn Tage, täglich fünfzehn Minuten."
+     },
+     {
+      "k": "p",
+      "t": "Lege eine Tageszeit fest. Kommt tagsüber eine Sorge, notiere sie in einem Satz und verschiebe sie auf die festgelegte Zeit. Gehe sie dort durch: Welche weist auf etwas zu Tuendes hin, welche nicht."
+     },
+     {
+      "k": "p",
+      "t": "*Achtung:* Zwinge dich nicht zum Unterdrücken. Ziel ist das Verschieben, nicht das Verbieten."
+     },
+     {
+      "k": "h3",
+      "t": "2. Schritt oder Kreis"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* Planen vom Kreisen trennen. *Dauer:* jeweils ein paar Minuten."
+     },
+     {
+      "k": "p",
+      "t": "Schreibe die Sorge auf und daneben: „Was kann ich heute tun?“ Gibt es eine Antwort, trage sie in den Kalender ein. Gibt es keine, schreibe: „Jetzt gibt es nichts zu tun.“"
+     },
+     {
+      "k": "p",
+      "t": "*Achtung:* Erwarte keine vollständige Erleichterung. Auch „Nichts zu tun“ ist ein Ergebnis."
+     },
+     {
+      "k": "h3",
+      "t": "3. Vorhersage und Wirklichkeit"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* Sorgen und Ausgänge vergleichen. *Dauer:* vier Wochen."
+     },
+     {
+      "k": "p",
+      "t": "Notiere, wovor du dich gefürchtet hast, und später, was geschehen ist. Sieh nach, in wie vielen Fällen der Alarm die Wahrheit gesagt hat."
+     },
+     {
+      "k": "p",
+      "t": "*Achtung:* Wenn die Wirklichkeit schwerer war als erwartet, bewerte damit nicht, wie „berechtigt“ dein Sorgen war."
+     }
+    ]
+   },
+   {
+    "h": "Wann ist es sinnvoll, Hilfe zu suchen?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wenn das Sorgen seit Monaten besteht, deinen Schlaf, deine Arbeit oder deine Beziehungen stört und du es allein nicht in den Griff bekommst, sprich mit deiner Hausärztin oder deinem Hausarzt oder vereinbare einen Termin bei einer Psychologin, einem Psychologen oder einer Psychiaterin bzw. einem Psychiater. Wenn auch Hoffnungslosigkeit oder der Gedanke auftaucht, dir etwas anzutun, warte nicht: Der ungarische Lelki Elsősegély Telefonszolgálat (seelische Erste Hilfe per Telefon) ist unter 116-123 kostenlos, Tag und Nacht erreichbar, bei unmittelbarer Gefahr ruf die 112 an."
+     }
+    ]
+   },
+   {
+    "h": "Literatur und Grenzen",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Quellen: die Entwicklung des Fragebogens (Meyer 1990), seine psychometrische Prüfung an einer klinischen Stichprobe (Brown 1992), Items und Auswertung in einer Open-Access-Arbeit (Bani Issa 2023), die Wirkung des Sorgens auf die Stressreaktion (Brosschot 2006), das kognitive Modell (Hirsch 2012), theoretische Modelle der generalisierten Angst (Behar 2009) und die Messung inhaltsunabhängigen wiederholten negativen Denkens (Ehring 2011).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Die meisten der zitierten Studien sind englischsprachig, an Studierenden- oder Patientenstichproben entstanden, zeigen Muster auf Gruppenebene, und ein Teil der Modelle ist noch umstritten. Die ungarischen Items sind unsere eigene, nicht validierte Übersetzung; der Wert ist keine Diagnose und keine Vorhersage. Eine fachliche Prüfung hat nicht stattgefunden."
+     }
+    ]
+   }
+  ]
+ },
  "pulse.cbiP": {
   "title": "Erschöpfung im Monatsbild (CBI persönlich, Kurzform)",
   "sections": [
@@ -69136,6 +71757,908 @@ export const chaptersL={
      {
       "k": "p",
       "t": "Bei alledem: Die Zahl beruht auf fünf von uns selbst übersetzten Aussagen, ohne ungarische Validierung, wir haben die Bänder selbst gezogen, und es gab keine fachliche Durchsicht. Sie zeigt eine Wertrichtung an; über deinen Charakter und dein künftiges Handeln sagt sie nichts."
+     }
+    ]
+   }
+  ]
+ },
+ "rrs.brood": {
+  "title": "Grübeln (RRS-10, Brooding)",
+  "sections": [
+   {
+    "h": "Kurz gefasst",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Eine Bekannte oder ein Bekannter hat auf deine Nachricht nicht geantwortet, und den Rest des Nachmittags kreist dir das im Kopf: „Was habe ich falsch gemacht? Warum passiert mir das immer?“ Die Fragen drehen sich im Kreis, doch eine Antwort kommt nicht.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Die fünf Items der Grübeln-Subskala des RRS-10 fragen, wie häufig du bei gedrückter Stimmung an „Warum ich?“-Fragen hängen bleibst. Jedes Item hat vier Stufen, die Summe liegt zwischen 5 und 20, und eine höhere Zahl bedeutet häufigeres Grübeln. Die Skala hat kein umgekehrt gewertetes Item.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Das Problem ist nicht, dass du über deine Gefühle nachdenkst. Entscheidend ist, ob das Nachdenken weiterführt oder sich nur wiederholt.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Die Forschung hat Grübeln mit dem Sich-Hinziehen gedrückter Stimmung in Verbindung gebracht, deshalb lohnt es sich, dein eigenes Muster kennenzulernen. Eine hohe Zahl ist hier kein Urteil, sondern ein Ausgangspunkt: Sie zeigt, wo es sich lohnen kann, mit gedrückter Stimmung anders umzugehen.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Auf welche „Warum“-Frage hast du keine Antwort bekommen, so oft du sie auch gestellt hast?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Was die Skala misst und was nicht",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Grübeln ist die andere Subskala des RRS-10. 2003 trennten Treynor, Gonzalez und Nolen-Hoeksema aus den Items der Ruminative Responses Scale zwei Subskalen heraus: Grübeln (Brooding) und Reflexion (Reflection). Die verkürzte Zehn-Items-Fassung war in der Forschung auch eine Antwort auf das Problem der inhaltlichen Überschneidung zwischen der Originalskala und depressiven Symptomen (Lee 2014). Den überprüften Wortlaut und die Nummerierung der Items habe ich in Open-Access-Veröffentlichungen gefunden (Sütterlin 2012, Whitmer 2012, Espinosa 2022)."
+     },
+     {
+      "k": "p",
+      "t": "Die fünf Grübeln-Aussagen („Womit habe ich das verdient?“, „Warum reagiere ich immer so?“, das Nachdenken über eine jüngste Situation mit dem Wunsch, sie wäre besser gelaufen, „Warum habe ich Probleme, die andere nicht haben?“, „Warum kann ich die Dinge nicht besser bewältigen?“) beschreiben ein fragendes, selbstbewertendes Denken, das auf den Abstand zwischen deiner Lage und dem gewünschten Zustand gerichtet ist. An einer Stichprobe von 300 Personen im Alter von 15 bis 87 Jahren bestätigten Sütterlin und Kolleginnen und Kollegen, dass sich der Fragebogen zum ruminativen Reaktionsstil in zwei Komponenten zerlegen lässt, Grübeln und reflektierendes Nachsinnen; Rumination nahm mit dem Alter ab, und Lebenszufriedenheit hing mit dem Grübeln zusammen."
+     },
+     {
+      "k": "p",
+      "t": "Die Skala misst, wie du üblicherweise auf deine gedrückte Stimmung reagierst. Sie verrät nicht, wie niedergeschlagen du bist, und ersetzt den PHQ-9 nicht. Sie misst keine Zeiträume, in denen du nicht gedrückter Stimmung warst, und stellt keine Diagnose. Der ungarische Wortlaut der Items ist eine lokale Übersetzung; eine validierte ungarische Fassung habe ich nicht gefunden. Wir nennen keinen Grenzwert, da kein Wert aus einer Veröffentlichung übernommen wurde."
+     }
+    ]
+   },
+   {
+    "h": "Wie es funktioniert",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Der Kreislauf beginnt typischerweise mit einem unangenehmen Ereignis. Der Gedanke taucht auf („Warum ich?“), daraus entstehen Traurigkeit, Ohnmacht oder Wut, der Körper ermüdet, und das Verhalten kann zwei Richtungen nehmen: weniger Aktivität oder das immer wieder Durchgehen von Gesprächen und Ereignissen. Am Ende hebt sich die Stimmung nicht, die Aufgaben rutschen, und es gibt noch mehr Anlass zum weiteren Grübeln.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Nach Nolen-Hoeksemas Theorie von 1991 können depressive Phasen bei Menschen, die sich auf Symptome, Ursachen und Folgen ihrer gedrückten Stimmung konzentrieren, länger dauern als bei denen, die sich ablenken oder handeln, weil Grübeln das Denken verzerrt und praktisches Handeln und Problemlösen behindert. Nach einem späteren Überblick über die Theorie kann Rumination Depression und negatives Denken verstärken und Problemlösen und soziale Unterstützung beeinträchtigen, die Forschung deutet aber darauf hin, dass sie eher den Beginn als die Dauer vorhersagt.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Aldao und Kolleginnen und Kollegen fanden bei der Zusammenfassung von 241 Effektstärken aus 114 Studien einen Zusammenhang mit großer Effektstärke zwischen Rumination und psychischen Symptomen (Angst, Depression, Ess- und substanzbezogene Störungen), größer als bei den anderen untersuchten Strategien.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "All das gilt auf Gruppenebene. Daraus folgt nicht, dass jedes Grübeln schadet oder dass du es in einer bestimmten Situation falsch machst.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Woher es kommen kann",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Aus dem Fragebogen lässt sich nicht erkennen, woher deine Neigung zum Grübeln kommt. Mehrere Wege sind möglich."
+     },
+     {
+      "k": "p",
+      "t": "Ein Weg ist die gelernte Reaktion: Wenn in der Kindheit auf gedrückte Stimmung Fragen, Erklärungssuche oder Selbstvorwürfe folgten, kann sich das eingebaut haben. Ein anderer Weg ist das Temperament: Bei manchen ist die Empfindlichkeit für negative Gefühle stärker. Der dritte ist die Situation: Bei anhaltendem Stress, Einsamkeit, fehlender Unterstützung oder Erschöpfung ist Grübeln häufiger. Der vierte ist die Beziehungsreaktion: Wenn deine Sorgen nicht angehört wurden, fällt es leichter, sie allein im Kopf zu bearbeiten.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Das sind mögliche Erklärungen, keine bewiesene Vergangenheit. Es ist denkbar, dass keine davon auf dich zutrifft oder dass mehrere zutreffen.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Unerfüllte Bedürfnisse und innerer Konflikt",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Hinter dem Grübeln steht oft das Bedürfnis nach Verstehen und Gerechtigkeit: Du möchtest wissen, warum es geschehen ist, um es beim nächsten Mal zu vermeiden."
+     },
+     {
+      "k": "p",
+      "t": "Die eine Stimme flüstert: „Wenn ich die Ursache herausfinde, bin ich erleichtert.“ Die andere: „Ich habe es tausendmal durchdacht, und es ist nicht besser geworden.“ Zwischen den beiden bleibt man leicht stecken."
+     },
+     {
+      "k": "p",
+      "t": "Eine weitere Spannung liegt zwischen Selbstkritik und Mitgefühl: Der Satz „Warum bin ich so“ ist oft ein Urteil, keine Frage."
+     }
+    ]
+   },
+   {
+    "h": "Typische automatische Gedanken",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "„Was ist mit mir los? Es ist immer dasselbe.“",
+       "„Andere würden nicht so reagieren.“",
+       "„Es war bestimmt mein Fehler.“",
+       "„Wenn ich wüsste, warum, wäre es leichter.“",
+       "„Warum kann ich das nicht besser bewältigen?“",
+       "„So ist das bei mir eben.“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Ein Satz wie „Andere würden nicht so reagieren“ ist ein Vergleich, hinter dem keine tatsächlichen Daten stehen und der die Stimmung weiter vertieft."
+     }
+    ]
+   },
+   {
+    "h": "Auslösende Situationen und aufrechterhaltende Kreisläufe",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Typische Auslöser: soziale Ablehnung oder Übergangenwerden, Misserfolg, Kritik, Alleinsein am Abend, Erschöpfung oder das Wachrufen einer alten Situation."
+     },
+     {
+      "k": "p",
+      "t": "Die Bewältigungsmodi in der Sprache der Schematherapie:",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "**Unterwerfung.** Du glaubst der inneren Stimme und lässt zu, dass das Grübeln den Abend verschlingt."
+     },
+     {
+      "k": "p",
+      "t": "**Vermeidung.** Du versteckst dich hinter Bildschirm, Essen, Schlaf oder Geschäftigkeit, um nicht denken zu müssen. Das erleichtert vorübergehend, aber die Frage kehrt später zurück."
+     },
+     {
+      "k": "p",
+      "t": "**Überkompensation.** Du willst alles „durchanalysieren“, um Kontrolle zu gewinnen, und dabei wird der Kontrollzwang selbst zur Last."
+     },
+     {
+      "k": "p",
+      "t": "Der aufrechterhaltende Kreislauf ist dieser: gedrückte Stimmung, wiederholte Fragen, die Stimmung bessert sich nicht, das neue Gefühl des Scheiterns gebiert neue Fragen."
+     }
+    ]
+   },
+   {
+    "h": "Lebensbereiche",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Partnerschaft.** Beim Grübeln lässt sich das Schweigen der anderen Person leicht missverstehen: Die eine zieht sich zurück, der andere weiß nicht, warum."
+     },
+     {
+      "k": "p",
+      "t": "**Freundschaft.** Wer viel grübelt, sucht manchmal weniger den Kontakt zu anderen, sodass genau die Unterstützung abnimmt, die er oder sie bräuchte."
+     },
+     {
+      "k": "p",
+      "t": "**Familie.** Alte Kränkungen und Familiensätze kommen immer wieder hoch, als enthielten sie die Erklärung für die gegenwärtige Situation."
+     },
+     {
+      "k": "p",
+      "t": "**Arbeit.** Nach einer kritischen Bemerkung kann man stundenlang darauf zurückkommen, und die Aufmerksamkeit geht der Aufgabe verloren."
+     }
+    ]
+   },
+   {
+    "h": "Stärken und blinde Flecken",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "*Stärken.* Wer zum Grübeln neigt, ist oft sensibel, selbstreflektiert und anspruchsvoll gegen sich selbst. Die Fähigkeit zu denken ist an sich ein Wert."
+     },
+     {
+      "k": "p",
+      "t": "*Blinde Flecken.* Erstens kann Grübeln ein Gefühl von Kontrolle geben, ohne weiterzubringen. Zweitens kann es das kleine Tun verdecken, das helfen könnte. Drittens beziehen sich die Items auf gedrückte Stimmung: Bist du selten niedergeschlagen, spiegelt eine niedrige Zahl eher wenige Gelegenheiten wider, nicht dass du nie grübelst."
+     }
+    ]
+   },
+   {
+    "h": "Abgrenzungen",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Grübeln und Reflexion.** Grübeln ist passiv: die Wiederholung selbstquälerischer Fragen. Reflexion ist gezielteres Nachdenken. Der RRS-10 vergibt dafür getrennte Punkte, und in der Forschung hingen sie nicht in gleicher Weise mit gedrückter Stimmung zusammen."
+     },
+     {
+      "k": "p",
+      "t": "**Grübeln und Sorgen.** Sorgen betreffen künftige Gefahren, Grübeln das bereits Geschehene und den eigenen Zustand. Der PSWQ misst Ersteres."
+     },
+     {
+      "k": "p",
+      "t": "**Grübeln und Depression.** Grübeln ist nicht dasselbe wie gedrückte Stimmung: Die Items des RRS-10 wurden gerade so ausgewählt, dass sie sich nicht mit den Symptomen der Depression überschneiden. Hält die gedrückte Stimmung an, muss sie gesondert betrachtet werden."
+     },
+     {
+      "k": "p",
+      "t": "**Grübeln und Selbstmitgefühl.** Selbstmitgefühl bedeutet, in welchem Ton du in schweren Zeiten mit dir sprichst; es kann der Gegenpol des Grübelns sein."
+     }
+    ]
+   },
+   {
+    "h": "Niedriger, mittlerer und hoher Wert",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wir ziehen keine Bänder, weil kein Grenzwert aus einer Veröffentlichung übernommen wurde. Das Folgende sind beschreibende Anhaltspunkte, keine Rangfolge und keine Diagnose."
+     },
+     {
+      "k": "p",
+      "t": "**Niedriger Bereich (etwa 5–9).** Bei gedrückter Stimmung bleibst du selten an „Warum ich?“-Fragen hängen. Das ist oft ein gutes Zeichen, es kann aber vorkommen, dass du dich eher ablenkst und Gefühle zu kurz kommen."
+     },
+     {
+      "k": "p",
+      "t": "**Mittlerer Bereich (etwa 10–14).** Gelegentlich zieht sich das Grübeln hin. Es lohnt sich zu beobachten, wann."
+     },
+     {
+      "k": "p",
+      "t": "**Hoher Bereich (etwa 15–20).** Bei gedrückter Stimmung grübelst du oft, und das belastet dich wahrscheinlich. Wenn das seit Wochen besteht und den Alltag stört, lohnt sich ein Gespräch mit jemandem. Die Ursache zeigt der Fragebogen nicht."
+     },
+     {
+      "k": "p",
+      "t": "Die Zahlen sind Orientierungsnäherungen nach Punktebereich, keine veröffentlichten Grenzwerte."
+     }
+    ]
+   },
+   {
+    "h": "Fallbeispiele",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Die Personen sind erfunden; deine Situation kann anders sein."
+     },
+     {
+      "k": "h3",
+      "t": "Réka, 27, Grafikerin"
+     },
+     {
+      "k": "p",
+      "t": "Nach einer abgelehnten Bewerbung läuft Réka drei Tage lang dieselben Fragen durch. Ihr Wert ist hoch."
+     },
+     {
+      "k": "p",
+      "t": "Bei Réka trägt das Grübeln auch eine kritische Stimme in sich („Warum bin ich nicht gut genug?“), und um das Scheitern herum wirkt Selbstverurteilung.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Ihre Freundin ruft an:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Was ist das Schlimmste, das dir einfällt?“",
+       "„Dass ich nie gut genug sein werde.“",
+       "„Und wozu hast du tatsächlich eine Rückmeldung bekommen?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Réka schreibt die konkreten Anmerkungen der Gutachterin bzw. des Gutachters zur Bewerbung auf und wählt zwei aus, an denen sie arbeiten kann. Das Grübeln wird seltener, verschwindet aber nicht."
+     },
+     {
+      "k": "p",
+      "t": "Daran sieht man, dass Konkretisieren der Fragen helfen kann, das Gefühl aber nicht beseitigt."
+     },
+     {
+      "k": "p",
+      "t": "Welches allgemeine Urteil könntest du durch eine konkrete Tatsache ersetzen?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "Tibor, 52, Lehrer"
+     },
+     {
+      "k": "p",
+      "t": "Seit seiner Scheidung spielt Tibor abends seine Streitigkeiten durch. Sein Wert ist mittel, am Abend jedoch hoch."
+     },
+     {
+      "k": "p",
+      "t": "Bei Tibor verstärkt sich das Grübeln mit der Einsamkeit: Es gibt niemanden, dem er es erzählen könnte.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Sein Sohn fragt:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Papa, was machst du abends?“",
+       "„Ich denke nach.“",
+       "„Willst du nicht lieber mit mir spazieren gehen?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Tibor geht zweimal die Woche mit seinem Sohn spazieren. Er sagt, dabei müsse er nicht alles durchdenken."
+     },
+     {
+      "k": "p",
+      "t": "Daran sieht man, dass soziale Verbundenheit den Kreislauf unterbrechen kann, auch wenn sie die Frage nicht löst."
+     },
+     {
+      "k": "p",
+      "t": "Mit wem könntest du die kreisende Gedankenkette deiner Abende unterbrechen?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Kommunikationsbeispiele",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Satzvarianten: zuerst der gewohnte Gedanke, danach eine mögliche Alternative."
+     },
+     {
+      "k": "ul",
+      "items": [
+       "Statt: „Es war bestimmt mein Fehler.“ Versuche: „Was weiß ich sicher darüber, was geschehen ist?“",
+       "Statt: „Warum hat er oder sie nicht zurückgerufen?“ Du kannst auch sagen: „Ich würde dich gern etwas fragen, wenn du Zeit hast.“",
+       "Statt: „Schon wieder dasselbe.“ Versuche: „Ich denke wieder darüber nach. Was ist die eine kleine Sache, die ich heute tun kann?“",
+       "Zu einer nahestehenden Person: „Ich bitte nicht um eine Lösung, ich möchte nur, dass du weißt, was mir durch den Kopf geht.“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Ein Gespräch, in dem das Grübeln ausgesprochen wird:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Den ganzen Abend habe ich mich gefragt, warum ich das gesagt habe.“",
+       "„Und hast du eine Antwort gefunden?“",
+       "„Nein, mir geht es nur immer schlechter.“"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Übungen",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Drei kurze Versuche; sie nehmen nicht den Platz einer Fachperson ein. Wenn deine Gedanken sich verdunkeln oder ein selbstverletzender Gedanke auftaucht, höre auf und wende dich an jemanden."
+     },
+     {
+      "k": "h3",
+      "t": "1. Die Frage tauschen"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* neben die „Warum“-Fragen eine „Was“- und „Wie“-Frage stellen. *Dauer:* vierzehn Tage, abends ein paar Minuten."
+     },
+     {
+      "k": "p",
+      "t": "Schreibe die grübelnde Frage auf und daneben eine, die sich auch mit Handeln beantworten lässt: „Was würde jetzt ein wenig helfen?“"
+     },
+     {
+      "k": "p",
+      "t": "*Beachte:* Du musst die erste Frage nicht zum Schweigen bringen, es genügt, die andere daneben zu schreiben."
+     },
+     {
+      "k": "h3",
+      "t": "2. Ein kleiner Schritt"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* eine kleine, von der Stimmung unabhängige Handlung. *Dauer:* zehn Minuten."
+     },
+     {
+      "k": "p",
+      "t": "Wähle bei gedrückter Stimmung eine kleine Aufgabe (ein Spaziergang, Duschen, eine Nachricht) und erledige sie, bevor du weiterdenkst."
+     },
+     {
+      "k": "p",
+      "t": "*Beachte:* Miss nicht an der Stimmung, ob es gelungen ist. Schon der getane Schritt zählt."
+     },
+     {
+      "k": "h3",
+      "t": "3. Teilen"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* den Gedankenkreis vor eine außenstehende Person bringen. *Dauer:* einmal pro Woche."
+     },
+     {
+      "k": "p",
+      "t": "Erzähle jemandem, was dir durch den Kopf geht, und höre dir an, was er oder sie darin sieht."
+     },
+     {
+      "k": "p",
+      "t": "*Beachte:* Wenn sich auch das Gespräch im Kreis dreht, wechselt das Thema oder geht gemeinsam hinaus."
+     }
+    ]
+   },
+   {
+    "h": "Wann ist es sinnvoll, Hilfe zu suchen?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wenn Grübeln und gedrückte Stimmung seit Wochen anhalten und auch dein Schlaf, dein Interesse oder deine Arbeit darunter leiden, wende dich an eine Hausärztin oder einen Hausarzt, eine Psychologin, einen Psychologen oder an Psychiatrie. Wenn der Gedanke kommt, dass du nicht mehr leben möchtest oder dich verletzen willst, bleib nicht allein: Der ungarische Lelki Elsősegély Telefonszolgálat (seelische Erste Hilfe, 116-123) ist kostenlos und durchgehend erreichbar, bei unmittelbarer Gefahr ruf die 112 an."
+     }
+    ]
+   },
+   {
+    "h": "Literatur und Grenzen",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Quellen: die Originalveröffentlichung zum RRS-10 (Treynor 2003), die Theorie der Reaktionsstile (Nolen-Hoeksema 1991), ihr Überblick (Nolen-Hoeksema 2008), die Metaanalyse der Strategien (Aldao 2010), die konstruktiven und unkonstruktiven Formen wiederholten Denkens (Watkins 2008), die Struktur von Subskalen und Items in Open-Access-Veröffentlichungen (Sütterlin 2012, Whitmer 2012, Lee 2014, Espinosa 2022).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Eine Grenze ist, dass die Zuordnung der Items zu zwei Subskalen nicht in jeder Veröffentlichung gleich ist: In einer koreanischen Studie mit Patientinnen und Patienten mit Depression zerfiel die verkürzte Skala in zwei Faktoren, und der Grübeln-Faktor hing enger mit Depression, Angst und Sorgen zusammen (Lee 2014). Die zitierten Arbeiten entstanden meist an englisch- oder anderssprachigen Stichproben; die ungarischen Items sind eigene Übersetzungen ohne Validierung. Der Wert ist keine Diagnose, und eine fachliche Prüfung hat nicht stattgefunden."
+     }
+    ]
+   }
+  ]
+ },
+ "rrs.reflect": {
+  "title": "Reflexion (RRS-10, Reflection)",
+  "sections": [
+   {
+    "h": "Kurz gefasst",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Du hast eine schlechte Woche hinter dir. Am Sonntagabend setzt du dich allein hin, schreibst auf, was dich bedrückt, und gehst dann der Reihe nach durch, welcher Faden womit zusammenhängt. Das ist nicht dasselbe, als wenn sich stundenlang derselbe Satz im Kopf dreht und du dich am Ende noch schlechter fühlst.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Die Reflexions-Subskala des RRS-10 betrachtet mit fünf Aussagen, wie sehr du dich absichtlich nach innen wendest, um zu verstehen, warum du fühlst, was du fühlst. Jedes Item beantwortest du von 1 bis 4; der Wert liegt zwischen 5 und 20, und es gibt keine umgekehrt gewerteten Items. Neben dem Grübeln ist die Skala die zweite aus der Forschung bekannte Komponente des Fragebogens zum ruminativen Reaktionsstil.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "In der Forschung verhielt sich Reflexion anders als Grübeln, aber das wissenschaftliche Bild ist hier weniger eindeutig. Deshalb lohnt es sich, diesen Wert vorsichtig zu lesen: Er zeigt nicht, ob du gut oder schlecht denkst, sondern wie sehr du dich bewusst deinen Gefühlen zuwendest.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Als du dich zuletzt analysiert hast, folgte daraus eine Entscheidung oder ein Schritt?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Was die Skala misst und was nicht",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Die fünf Items der Reflexionsskala beschreiben gezielte Selbstbeobachtung in gedrückter Stimmung: das Durchanalysieren jüngster Ereignisse, den Rückzug allein und das Nachdenken über die Gefühle, das Aufschreiben und Analysieren der Gedanken sowie das Analysieren der Persönlichkeit. In der Zehn-Items-Fassung stehen diese fünf Items neben den fünf Grübeln-Items."
+     },
+     {
+      "k": "p",
+      "t": "Die Subskalen des Fragebogens wurden ursprünglich 2003 veröffentlicht (Treynor und Kolleginnen und Kollegen). Die Items habe ich in Open-Access-Veröffentlichungen überprüft (Sütterlin 2012, Espinosa 2022). Die Zuordnung der Reflexions-Items ist teilweise indirekt: Die Nummerierung der fünf Grübeln-Items stimmte in mehreren Quellen überein, für die Reflexion blieben die anderen fünf Items, von denen zwei (die Items 7 und 20) auch eine eigene Veröffentlichung bestätigt (Lee 2014). Das sagen wir hier offen."
+     },
+     {
+      "k": "p",
+      "t": "Die Skala misst, wie häufig du dich bewusst selbst prüfst, nicht deren Qualität. Sie sagt nicht, ob das Ergebnis etwas aufgebaut hat. Sie ist kein diagnostisches Instrument und ersetzt nicht die gesonderte Messung gedrückter Stimmung. Eine geprüfte ungarische Fassung habe ich nicht gefunden; die Items sind lokale Übersetzungen. Auch Bänder ziehen wir nicht: Es wurde kein Grenzwert aus einer Quelle übernommen."
+     }
+    ]
+   },
+   {
+    "h": "Wie es funktioniert",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Reflexion ist absichtlich: Du entscheidest, dir ein wenig Zeit zu nehmen, um etwas zu verstehen. Nach der theoretischen Beschreibung verschwindet gedrückte Stimmung nicht von allein, aber das Durchdenken kann eine neue Sichtweise bieten und die Gedanken ordnen.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Nach einer neueren Zusammenfassung von Nolen-Hoeksema und Kolleginnen und Kollegen ist die Unterscheidung zwischen Rumination und „adaptiverer Selbstreflexion“ eine der neuen Forschungsrichtungen. Nach Watkins' Synthese hängt die Wirkung wiederholten Denkens von seinem Inhalt ab, davon, in welcher Situation es stattfindet, und davon, wie konkret oder abstrakt die Verarbeitungsebene ist. Das bedeutet, dass dasselbe „Nachdenken“ sowohl hilfreich als auch schädlich sein kann.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "In einer Stichprobe koreanischer Patientinnen und Patienten mit Major Depression zerfiel der Kurzfragebogen in zwei Faktoren, doch der Reflexionsfaktor erklärte weniger Varianz als das Grübeln (12,5 Prozent gegenüber 56,6 Prozent) und hing weniger mit klinischen Symptomen zusammen (Lee 2014).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Daraus folgt, dass Reflexion nicht dasselbe ist wie gutes Denken. Die nützliche Variante ist wahrscheinlich konkret, auf Fragen aufgebaut und führt irgendwohin. Der von dir ausgefüllte Wert verrät für sich allein nicht, welche Variante du nutzt.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Woher es kommen kann",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Warum du dich nach innen wendest, deckt der Fragebogen nicht auf. Mehrere Wege sind möglich."
+     },
+     {
+      "k": "p",
+      "t": "Es kann temperamentbedingt sein: Manche Menschen sind von Natur aus neugierig auf ihr eigenes Innenleben. Es kann gelernt sein: wenn zu Hause über Gefühle gesprochen wurde oder wenn eine Lehrperson, ein Elternteil oder eine Therapeutin ein Beispiel für Selbstbeobachtung gab. Es kann situationsgebunden sein: In einer Krise, bei einem Verlust oder einer Veränderung ist es natürlich, viel nachzudenken. Es kann auch ein kühlerer Stil sein: Wer weniger Unterstützung bekommt, verarbeitet Dinge eher allein.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Das sind mögliche Erklärungen. Aus ihnen lässt sich nicht aussagen, welcher Weg dein eigener war.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Unerfüllte Bedürfnisse und innerer Konflikt",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Reflexion entspringt oft dem Wunsch nach Selbsterkenntnis und Verstehen: Du möchtest durchschauen, was mit dir geschieht."
+     },
+     {
+      "k": "p",
+      "t": "Ein Teil von dir sagt: „Wenn ich verstehe, wird es leichter.“ Ein anderer Teil ruft dazwischen: „Ich analysiere mich schon wieder, und nichts ändert sich.“ Wer Selbstprüfung mag, kennt diesen Dialog vielleicht."
+     },
+     {
+      "k": "p",
+      "t": "Ein weiterer Zug: zwischen Alleinsein und Verbundenheit. Der Rückzug erholt, aber wenn er immer allein geschieht, fehlt die Sicht von außen."
+     }
+    ]
+   },
+   {
+    "h": "Typische automatische Gedanken",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "„Ich kann nur weitergehen, wenn ich es zuerst verstehe.“",
+       "„Das muss ich aufschreiben, sonst geht es verloren.“",
+       "„Allein kann ich es am besten durchdenken.“",
+       "„Wenn ich genug analysiere, kommt die Erklärung.“",
+       "„Das ist schon die vierte Analyse, und es ist immer noch nicht klar.“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Die letzte Art von Satz ist ein wichtiges Signal: Wenn die Analyse keine neue Information mehr bringt, lohnt es sich, auf irgendein Handeln umzuschalten."
+     }
+    ]
+   },
+   {
+    "h": "Auslösende Situationen und aufrechterhaltende Kreisläufe",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Typische Auslöser: ein Abend nach einem Konflikt, eine Veränderung in deinem Leben, ein unerwartetes Gefühl oder eine längere Stille, in der du endlich Zeit für dich hast."
+     },
+     {
+      "k": "p",
+      "t": "Die Bewältigungsreaktionen in der Sprache der Schematherapie:",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "**Unterwerfung.** Du gibst dich der Analyse hin und verbringst Stunden damit, ohne dass ein Schritt entsteht."
+     },
+     {
+      "k": "p",
+      "t": "**Vermeidung.** Du flüchtest in die Analyse vor dem Gespräch oder dem Gefühl. Die gedankliche Verarbeitung dient dann als Schutzschild."
+     },
+     {
+      "k": "p",
+      "t": "**Überkompensation.** Du willst alles unter Kontrolle halten, indem du es im Voraus verstehst. Aus dem Werkzeug Analyse wird eine Regel."
+     },
+     {
+      "k": "p",
+      "t": "Der aufrechterhaltende Kreislauf: ein schweres Gefühl, Analyse, teilweises Verstehen, eine neue Frage, noch mehr Analyse. Der Kreis bricht, wenn aus der Analyse eine Frage oder ein Schritt wird."
+     }
+    ]
+   },
+   {
+    "h": "Lebensbereiche",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Partnerschaft.** Die andere Person hat manchmal das Gefühl, dass du sie oder die Beziehung „analysierst“, statt mit ihr zu fühlen. Manchmal hilft es dagegen gerade, dass du in Worte fassen kannst, was du empfunden hast."
+     },
+     {
+      "k": "p",
+      "t": "**Freundschaft.** Wer gern nachsinnt, kann ein guter Gesprächspartner sein, aber man muss darauf achten, dass das Gespräch nicht zu einer einseitigen Analyse wird."
+     },
+     {
+      "k": "p",
+      "t": "**Arbeit.** Reflexion ist nützlich beim Zurückblicken und beim Ziehen von Lehren, ersetzt aber nicht die Entscheidung."
+     },
+     {
+      "k": "p",
+      "t": "**Therapie und Selbsterkenntnis.** Hier ist Reflexion ein natürliches Werkzeug. Die Frage ist, ob aus den Gedanken ein ausprobierbarer Schritt wird."
+     }
+    ]
+   },
+   {
+    "h": "Stärken und blinde Flecken",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "*Stärken.* Die Fähigkeit zur Selbstprüfung ist wertvoll: Sie hilft, aus Erfahrung zu lernen, flexibler mit Situationen umzugehen und eine ehrlichere Beziehung zu dir selbst aufzubauen."
+     },
+     {
+      "k": "p",
+      "t": "*Blinde Flecken.* Erstens kann Reflexion leicht ins Grübeln abgleiten, wenn du niedergeschlagen bist. Zweitens ersetzt gedankliches Verstehen nicht das Erleben von Gefühlen. Schließlich fragt der Fragebogen nach deiner Gewohnheit, nicht nach deren Nutzen."
+     }
+    ]
+   },
+   {
+    "h": "Abgrenzungen",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Reflexion und Grübeln.** Grübeln ist passiv, wiederholend, selbstquälerisch. Reflexion ist gezielt, auf Fragen aufgebaut. Sie messen nicht dasselbe, deshalb müssen die beiden Werte getrennt betrachtet werden. Die beiden Subskalen können auch untereinander zusammenhängen."
+     },
+     {
+      "k": "p",
+      "t": "**Reflexion und Achtsamkeit.** Achtsamkeit ist annehmende Aufmerksamkeit für das Erleben des Augenblicks, ohne Deutung. Reflexion ist analytisch und erklärungssuchend."
+     },
+     {
+      "k": "p",
+      "t": "**Reflexion und Selbstmitgefühl.** Selbstmitgefühl ist eine freundliche Haltung gegenüber Schwierigkeiten. Man kann freundlich und kritisch reflektieren."
+     },
+     {
+      "k": "p",
+      "t": "**Reflexion und Sorgen.** Reflexion richtet sich auf bereits geschehene Gefühle und Ereignisse. Sorgen richten sich auf die Zukunft. Der PSWQ misst Letzteres."
+     }
+    ]
+   },
+   {
+    "h": "Niedriger, mittlerer und hoher Wert",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Auch hier gibt es keinen Grenzwert: Es wurde kein veröffentlichter Grenzwert übernommen. Was folgt, ist nur ein Anhaltspunkt, keine Bewertung."
+     },
+     {
+      "k": "p",
+      "t": "**Kleinerer Wert (etwa 5–9).** Du wendest dich bei schlechter Laune selten bewusst nach innen. Das kann ein Bewältigungsstil sein (du handelst eher oder lenkst dich ab), es kann aber auch sein, dass deine Gefühle weniger in den Mittelpunkt deiner Aufmerksamkeit rücken."
+     },
+     {
+      "k": "p",
+      "t": "**Mittlerer Wert (etwa 10–14).** Du nimmst dir manchmal Zeit zum Durchdenken. Es lohnt sich zu schauen, was danach folgt: ein Schritt, Erleichterung oder eine weitere Runde."
+     },
+     {
+      "k": "p",
+      "t": "**Größerer Wert (etwa 15–20).** Bei schlechter Laune analysierst du dich viel. Das kann eine nützliche Gewohnheit der Selbsterkenntnis sein, aber wenn auch dein Grübeln-Wert hoch ist, lohnt es sich zu beachten, ob die Analyse ins Im-Kreis-Drehen übergeht."
+     },
+     {
+      "k": "p",
+      "t": "Die Zahlen in Klammern sind nur Orientierungsnäherungen, keine veröffentlichten Grenzen."
+     }
+    ]
+   },
+   {
+    "h": "Fallbeispiele",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Es folgen erfundene Personen; dein Leben kann sich von ihrem unterscheiden."
+     },
+     {
+      "k": "h3",
+      "t": "Zsófi, 34, studiert Psychologie"
+     },
+     {
+      "k": "p",
+      "t": "Zsófis Wert ist hoch, und sie führt ein Tagebuch. Regelmäßig sieht sie die Einträge durch und sucht nach Mustern."
+     },
+     {
+      "k": "p",
+      "t": "Bei Zsófi ist die Reflexion reichhaltig, aber seit einiger Zeit bringen die Analysen am Sonntagabend nichts Neues.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Ihr Lehrer fragt:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Was hast du aus der letzten Analyse umgesetzt?“",
+       "„Nichts. Ich verstehe es noch nicht genug.“",
+       "„Was wäre ein kleines Experiment für diese Woche?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Zsófi wählt eine einzige Situation und probiert eine andere Reaktion aus. Ins Tagebuch notiert sie nun das Ergebnis."
+     },
+     {
+      "k": "p",
+      "t": "Daran sieht man, dass Reflexion wertvoll ist, das Ausprobieren sie aber vollständig macht."
+     },
+     {
+      "k": "p",
+      "t": "Welche deiner Einsichten wartet noch darauf, dass du sie ausprobierst?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "h3",
+      "t": "András, 45, Systemadministrator"
+     },
+     {
+      "k": "p",
+      "t": "András' Wert ist niedrig. Nach eigener Aussage „seelenforscht“ er nicht, er repariert lieber, was kaputt ist."
+     },
+     {
+      "k": "p",
+      "t": "Bei András ist schnelles Handeln wirksam, aber die Gefühle im Hintergrund bekommen keine Beachtung.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Sein Partner sagt:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Seit drei Monaten sprichst du nicht über die Sache auf der Arbeit.“",
+       "„Was soll ich sagen? Ich habe es gelöst.“",
+       "„Wie es war.“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "András schreibt drei Sätze darüber auf, was er gefühlt hat. Zuerst ist es schwer, aber am nächsten Tag kann er schon mehr sagen."
+     },
+     {
+      "k": "p",
+      "t": "Daran sieht man, dass ein kleiner Wert kein Fehler ist, aber ein wenig Hinwendung nach innen nützlich sein könnte."
+     },
+     {
+      "k": "p",
+      "t": "Wann hast du zuletzt nach einer schweren Situation deine Gefühle durchdacht, nicht nur die Aufgaben?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Kommunikationsbeispiele",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Satzvarianten: zuerst die gewohnte Formulierung, danach eine Möglichkeit."
+     },
+     {
+      "k": "ul",
+      "items": [
+       "Statt: „Lass mich nachdenken, ich melde mich.“ Versuche: „Ich möchte mir Zeit dafür nehmen, am Mittwochabend komme ich darauf zurück.“",
+       "Statt: „Ich weiß, warum ich so bin.“ Du kannst auch sagen: „Ich habe eine Vorstellung, aber sie stimmt vielleicht nicht.“",
+       "Statt die Analysen zu wiederholen. Versuche: „Dieses Muster sehe ich. Was schlägst du vor?“",
+       "Zu einer nahestehenden Person: „Ich will keine Lösung, ich möchte nur, dass du hörst, was mich beschäftigt.“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Ein Gespräch darüber, wann Nachdenken hilft und wann nicht mehr:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Ich habe drei Seiten darüber geschrieben, warum ich angespannt bin.“",
+       "„Kam dabei etwas Neues heraus?“",
+       "„Eines schon: die Frist am Ende der Woche. Der Rest war Wiederholung.“"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Übungen",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Drei kleine Experimente; sie gehören nicht an die Stelle einer Therapie. Wenn beim Analysieren immer dunklere Gedanken oder ein selbstverletzender Impuls auftauchen, höre auf und sprich mit jemandem, der dir nahesteht."
+     },
+     {
+      "k": "h3",
+      "t": "1. Frage und Schritt"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* aus der Analyse Handeln machen. *Dauer:* vierzehn Tage, täglich zehn Minuten."
+     },
+     {
+      "k": "p",
+      "t": "Schreibe deine Frage auf, dann in zwei Sätzen deine mögliche Antwort und einen kleinen Schritt für den nächsten Tag."
+     },
+     {
+      "k": "p",
+      "t": "*Beachte:* Der Schritt kann eine einzige Nachricht oder ein kurzer Spaziergang sein."
+     },
+     {
+      "k": "h3",
+      "t": "2. Zeitrahmen"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* dass sich die Analyse nicht endlos hinzieht. *Dauer:* fünfzehn Minuten."
+     },
+     {
+      "k": "p",
+      "t": "Stelle einen Timer. Wenn er abläuft, schreibe auf, was du herausgefunden hast und was nicht. Den Rest lass für den nächsten Tag."
+     },
+     {
+      "k": "p",
+      "t": "*Beachte:* Kommt das Gefühl, „eine Runde fehlt noch“, notiere die Frage und kehre morgen zu ihr zurück."
+     },
+     {
+      "k": "h3",
+      "t": "3. Ein Blick von außen"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* die innere Analyse mit einer anderen Sichtweise abgleichen. *Dauer:* einmal pro Woche."
+     },
+     {
+      "k": "p",
+      "t": "Erzähle jemandem von einer Analyse deiner selbst und bitte um Rückmeldung."
+     },
+     {
+      "k": "p",
+      "t": "*Hinweis:* Du musst seine Meinung nicht übernehmen, es genügt, wenn sie einen neuen Gesichtspunkt liefert."
+     }
+    ]
+   },
+   {
+    "h": "Wann ist es sinnvoll, Hilfe zu suchen?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wenn die Selbstanalyse dein Befinden verschlechtert, dich wochenlang belastet, dein Schlaf durcheinandergerät oder Aufgaben liegen bleiben, vereinbare einen Termin bei deiner Hausärztin oder deinem Hausarzt, bei einer Psychologin, einem Psychologen oder bei Psychiatrie. Wenn der Gedanke aufkommt, dass dein Leben sinnlos ist oder du dir etwas antun würdest, steh es nicht allein durch: Ruf die 116-123 an (ungarischer Lelki Elsősegély Telefonszolgálat, kostenlos, zu jeder Tageszeit), bei akuter Gefahr die 112."
+     }
+    ]
+   },
+   {
+    "h": "Literatur und Grenzen",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Was hinter dem Kapitel steht: die erste Beschreibung der Subskalen (Treynor 2003), die spätere Überarbeitung der Theorie (Nolen-Hoeksema 2008), die zwei Gesichter wiederholten Denkens (Watkins 2008), die Zwei-Komponenten-Struktur an einer allgemeinen Stichprobe (Sütterlin 2012), die koreanische Untersuchung der kürzeren Skala (Lee 2014), Rumination und Sorgen bei Jugendlichen (Espinosa 2022) und die Metaanalyse (Aldao 2010).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Grenzen: Die Reflexions-Subskala ist in der Forschung weniger stabil als das Grübeln. Die Zuordnung der Items beruht teilweise auf einer indirekten Quelle; der ungarische Text ist ungeprüft, die Studien liefen an Stichproben in anderen Sprachen, und die Zahl ist kein Krankheitsindikator. Eine Prüfung durch Fachleute hat noch nicht stattgefunden."
      }
     ]
    }

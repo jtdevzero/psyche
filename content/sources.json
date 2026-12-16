@@ -4044,6 +4044,168 @@
    "type": "Empirikus vizsgálat",
    "ref": "25526910",
    "year": 2015
+  },
+  "meyer1990": {
+   "label": "Meyer és mtsai · Development and validation of the Penn State Worry Questionnaire",
+   "type": "Az eredeti közlemény (PSWQ)",
+   "ref": "2076086",
+   "year": 1990
+  },
+  "brown1992": {
+   "label": "Brown és mtsai · Psychometric properties of the Penn State Worry Questionnaire in a clinical anxiety disorders sample",
+   "type": "Pszichometriai vizsgálat (436 szorongásos beteg)",
+   "ref": "1540110",
+   "year": 1992
+  },
+  "brosschot2006": {
+   "label": "Brosschot és mtsai · The perseverative cognition hypothesis: a review of worry, prolonged stress-related physiological activation, and health",
+   "type": "Áttekintés",
+   "ref": "16439263",
+   "year": 2006
+  },
+  "hirsch2012": {
+   "label": "Hirsch és Mathews · A cognitive model of pathological worry",
+   "type": "Elméleti modell",
+   "ref": "22863541",
+   "year": 2012
+  },
+  "behar2009": {
+   "label": "Behar és mtsai · Current theoretical models of generalized anxiety disorder (GAD): conceptual review and treatment implications",
+   "type": "Áttekintés",
+   "ref": "19700258",
+   "year": 2009
+  },
+  "bani2023": {
+   "label": "Bani Issa és mtsai · Evaluation of the effectiveness of sleep hygiene education and FITBIT devices on quality of sleep and psychological worry: a pilot quasi-experimental study among first-year college students",
+   "type": "Nyílt hozzáférésű közlemény (a PSWQ tételei és pontozása)",
+   "ref": "37680271",
+   "year": 2023
+  },
+  "nolenhoeksema1991": {
+   "label": "Nolen-Hoeksema · Responses to depression and their effects on the duration of depressive episodes",
+   "type": "Elméleti és kísérleti áttekintés",
+   "ref": "1757671",
+   "year": 1991
+  },
+  "ehring2011": {
+   "label": "Ehring és mtsai · The Perseverative Thinking Questionnaire (PTQ): validation of a content-independent measure of repetitive negative thinking",
+   "type": "Pszichometriai vizsgálat",
+   "ref": "21315886",
+   "year": 2011
+  },
+  "sutterlin2012": {
+   "label": "Sütterlin és mtsai · Rumination and age: some things get better",
+   "type": "Nyílt hozzáférésű közlemény (az RRS 10 tétele)",
+   "ref": "22500227",
+   "year": 2012
+  },
+  "whitmer2012": {
+   "label": "Whitmer és Gotlib · Depressive rumination and the C957T polymorphism of the DRD2 gene",
+   "type": "Nyílt hozzáférésű közlemény (a töprengés 5 tétele)",
+   "ref": "22864973",
+   "year": 2012
+  },
+  "lee2014": {
+   "label": "Lee és Kim · Cross-cultural adaptation, reliability, and validity of the revised korean version of ruminative response scale",
+   "type": "Pszichometriai vizsgálat (koreai RRS)",
+   "ref": "24605125",
+   "year": 2014
+  },
+  "espinosa2022": {
+   "label": "Espinosa és mtsai · Repetitive Negative Thinking Processes Account for Gender Differences in Depression and Anxiety During Adolescence",
+   "type": "Nyílt hozzáférésű közlemény (a töprengés tételeinek számozása)",
+   "ref": "35251444",
+   "year": 2022
+  },
+  "carleton2007ius": {
+   "label": "Carleton és mtsai · Fearing the unknown: a short version of the Intolerance of Uncertainty Scale",
+   "type": "Az eredeti közlemény (IUS-12)",
+   "ref": "16647833",
+   "year": 2007
+  },
+  "buhr2002": {
+   "label": "Buhr és Dugas · The Intolerance of Uncertainty Scale: psychometric properties of the English version",
+   "type": "Pszichometriai vizsgálat",
+   "ref": "12186356",
+   "year": 2002
+  },
+  "dugas1998": {
+   "label": "Dugas és mtsai · Generalized anxiety disorder: a preliminary test of a conceptual model",
+   "type": "Esetkontroll vizsgálat",
+   "ref": "9613027",
+   "year": 1998
+  },
+  "carleton2012": {
+   "label": "Carleton és mtsai · Increasingly certain about uncertainty: Intolerance of uncertainty across anxiety and depression",
+   "type": "Pszichometriai vizsgálat (klinikai és közösségi minták)",
+   "ref": "22366534",
+   "year": 2012
+  },
+  "carleton2016": {
+   "label": "Carleton · Into the unknown: A review and synthesis of contemporary models involving uncertainty",
+   "type": "Áttekintés",
+   "ref": "26945765",
+   "year": 2016
+  },
+  "mcevoy2012": {
+   "label": "McEvoy és Mahoney · To be sure, to be sure: intolerance of uncertainty mediates symptoms of various anxiety disorders and depression",
+   "type": "Mediációs vizsgálat (328 fő)",
+   "ref": "22697442",
+   "year": 2012
+  },
+  "bakos2024": {
+   "label": "Bakos és Koós · Psychometric properties of the Hungarian version of the Intolerance of Uncertainty Scale - Short Version (IUS-12)",
+   "type": "Magyar pszichometriai vizsgálat (IUS-12)",
+   "ref": "38603549",
+   "year": 2024
+  },
+  "feng2022": {
+   "label": "Feng és mtsai · The relations between different components of intolerance of uncertainty and symptoms of depression during the COVID-19 pandemic: A network analysis",
+   "type": "Nyílt hozzáférésű közlemény (az IUS-12 tételei)",
+   "ref": "36311506",
+   "year": 2022
+  },
+  "vadivel2022": {
+   "label": "Vadivel és mtsai · Intolerance of Uncertainty Scale-12: Psychometric Properties of This Construct Among Iranian Undergraduate Students",
+   "type": "Nyílt hozzáférésű közlemény (az IUS-12 tételei és validitása)",
+   "ref": "35756321",
+   "year": 2022
+  },
+  "broos2024": {
+   "label": "Broos és mtsai · Trait and situation-specific intolerance of uncertainty predict affective symptoms during the COVID-19 pandemic",
+   "type": "Nyílt hozzáférésű közlemény (az IUS-12 alskálái és pontozása)",
+   "ref": "38350541",
+   "year": 2024
+  },
+  "fraley2011rs": {
+   "label": "Fraley és mtsai · The Experiences in Close Relationships-Relationship Structures questionnaire: a method for assessing attachment orientations across relationships",
+   "type": "Az eredeti közlemény (ECR-RS)",
+   "ref": "21443364",
+   "year": 2011
+  },
+  "feddern2014": {
+   "label": "Feddern Donbaek és Elklit · A validation of the Experiences in Close Relationships-Relationship Structures scale (ECR-RS) in adolescents",
+   "type": "Pszichometriai vizsgálat (serdülők)",
+   "ref": "24215182",
+   "year": 2014
+  },
+  "maghfira2023": {
+   "label": "Maghfira és mtsai · The Indonesian Young-Adult Attachment (IYAA): An audio-video dataset for behavioral young-adult attachment assessment",
+   "type": "Nyílt hozzáférésű közlemény (az ECR-RS tételei és pontozása)",
+   "ref": "37780464",
+   "year": 2023
+  },
+  "azayem2024": {
+   "label": "Azayem és mtsai · Beyond the filter: Impact of popularity on the mental health of social media influencers",
+   "type": "Nyílt hozzáférésű közlemény (az ECR-RS skálája)",
+   "ref": "39465224",
+   "year": 2024
+  },
+  "treynor2003": {
+   "label": "Treynor és mtsai · Rumination reconsidered: a psychometric analysis",
+   "type": "Az eredeti közlemény (RRS-10)",
+   "ref": "https://doi.org/10.1023/A:1023910315561",
+   "year": 2003
   }
  }
 }

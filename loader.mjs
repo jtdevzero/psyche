@@ -62,7 +62,11 @@ const sources={
  "bscs": "szokasok.mjs",
  "ecr": "terkepek.mjs",
  "smi": "terkepek.mjs",
- "tas": "terkepek.mjs"
+ "tas": "terkepek.mjs",
+ "pswq": "gondolkodas.mjs",
+ "rrs": "gondolkodas.mjs",
+ "ius12": "gondolkodas.mjs",
+ "ecrrs": "kotodes-rs.mjs"
 }
 export async function ensureTest(id){
  if(!Object.hasOwn(sources,id))throw Error('Ismeretlen kérdőív')
