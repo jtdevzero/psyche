@@ -34,7 +34,7 @@ A séma olyan érzelmi „kapcsolt edényként” működik, amelyben a másik k
 
 [példa] A párod egy este rossz hangulatban érkezik. Anélkül, hogy kérdeznéd, te is lehangolt leszel, és elhalasztod a barátnőddel tervezett találkozót. Később a párod kijelenti, hogy már jobban van, és megkérdezi, miért nem mentél el. Te nem tudod megmondani, hogy valójában mit szerettél volna. A következő alkalommal már eleve nem szervezel semmit, mert „úgyis a másik kedve számít”.
 
-[kutatás] Egy vizsgálat az enmeshment sémát (érzelmi túlzott bevonódás, a családtól való különbségtétel hiánya) a magasabb szorongással, depresszióval és gyengébb kapcsolati elégedettséggel hozta összefüggésbe. A társas szorongás közvetítette az enmeshment és az életminőség kapcsolatát, különösen a személyes fejlődés, a társas működés és a teljesítmény területén. A vizsgálat keresztmetszeti, ezért az irány nem dönthető el.
+[kutatás] Egy vizsgálat bevezetője szerint az enmeshment séma (érzelmi túlzott bevonódás, a családtól való különbségtétel hiánya) magasabb szorongással, depresszióval és gyengébb kapcsolati elégedettséggel jár együtt. A vizsgálat maga azt találta, hogy a társas szorongás közvetítette az enmeshment és az életminőség kapcsolatát, különösen a személyes fejlődés, a társas működés és a teljesítmény területén. Az adat kérdőíves és korrelációs, ezért az irány nem dönthető el.
 
 [magyarázat] Elképzelhető, hogy ha minden döntés a másik reakcióján át megy, kevesebb tér marad az önálló tapasztalatra, és ez a társas helyzetektől való félelmet is növelheti.
 

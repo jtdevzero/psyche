@@ -22,7 +22,7 @@ updated: 2026-12-15
 
 Espie és mtsai (2014) az SCI-t mindennapi klinikai használatra fejlesztették, 30 941 fős mintán. A nyolc tétel az elalvás, az ébren maradás, az alvásminőség, a nappali működés, a teljesítmény, a probléma időtartama, a heti rossz éjszakák és a zavartság mértékére kérdez rá. A belső konzisztencia erős volt (α ≥ 0,86), és az eredmények összefüggtek a Pittsburgh Alvásminőségi Index és az Insomnia Severity Index pontszámaival.
 
-A szerzők szerint az eszköz a DSM-5 szerinti álmatlansági tünetek szűrésére alkalmas lehet. Ez a megfogalmazás óvatos, és nem jelent diagnózist. Hogy a közlemény pontosan melyik pontszámnál húz határt, az absztraktból nem derül ki; a repóban a 16 és az alatti érték „valószínű álmatlanság” sávja helyi konvenció, amelyet nem ellenőriztem.
+A szerzők szerint az eszköz a DSM-5 szerinti álmatlansági tünetek szűrésére alkalmas lehet. Ez a megfogalmazás óvatos, és nem jelent diagnózist. Hogy a közlemény pontosan melyik pontszámnál húz határt, az absztraktból nem derül ki; az alkalmazásban a 16 és az alatti érték „valószínű álmatlanság” sávja helyi konvenció, nem validált sáv.
 
 A helyi magyar fordítás nem validált. A kérdőív az alvás mennyiségét és a nappali álmosságot nem méri külön; erre az Epworth-skála szolgál (ess.total).
 

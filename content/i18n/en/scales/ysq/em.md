@@ -27,7 +27,7 @@ The schema works like an emotional "system of communicating vessels" in which th
 
 [példa] Your partner arrives one evening in a bad mood. Without your asking, you too become down, and you postpone the meeting you planned with your friend. Later your partner announces that they are feeling better, and asks why you did not go. You cannot say what you actually would have liked. The next time you do not arrange anything in the first place, because "the other person's mood is what counts anyway."
 
-[kutatás] One study linked the enmeshment schema (excessive emotional involvement, lack of differentiation from the family) with higher anxiety, depression and weaker relationship satisfaction. Social anxiety mediated the relationship between enmeshment and quality of life, especially in the areas of personal growth, social functioning and performance. The study is cross-sectional, so the direction cannot be decided.
+[kutatás] According to the introduction of one study, the enmeshment schema (excessive emotional involvement, lack of differentiation from the family) goes together with higher anxiety, depression and weaker relationship satisfaction. The study itself found that social anxiety mediated the relationship between enmeshment and quality of life, especially in the areas of personal growth, social functioning and performance. The data are questionnaire-based and correlational, so the direction cannot be decided.
 
 [magyarázat] It is conceivable that when every decision passes through the other person's reaction, less room remains for independent experience, and this may also increase the fear of social situations.
 

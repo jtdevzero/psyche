@@ -48,7 +48,7 @@ A gyanakvás eredetét a kérdőív nem tudja feltárni; az alábbiak csak lehet
 
 [modell] Az elmélet szerint ide olyan tapasztalatok vezethetnek, amelyekben fontos emberek bántottak, megaláztak, kihasználtak vagy kiszámíthatatlanul fenyegettek. Hatása lehet annak is, ha a gyerek mások bántását látta, vagy ha a környezet egészében nem volt biztonságos.
 
-[kutatás] Serdülők körében az elhanyagolásról szóló beszámolók és a bizalmatlansági skála közepes erősséggel függtek össze (r = 0,41). A vizsgálat keresztmetszeti és önbeszámolós volt, így az irány nem dönthető el: a kapcsolat oka lehet több tényező együtt is.
+[kutatás] Serdülők körében az elhanyagolásról szóló beszámolók és a bizalmatlansági skála közepes erősséggel függtek össze (r = 0,41). Az adat korrelációs, így az irány nem dönthető el: a kapcsolat oka lehet több tényező együtt is.
 
 [magyarázat] A minta többféleképpen is kialakulhat. Egy gyerek, akit kiszámíthatatlanul bántottak, megtanulhatja, hogy a gyanakvás véd. Egy másik, aki másokat látott kihasználva, szintén óvatos lehet. Egy kamasz kortársi bántalmazás vagy kiközösítés után is elkezdhet másképp bízni. Felnőttként egy árulás, átverés vagy bántalmazó kapcsolat megerősítheti egy korábban gyenge mintát. És előfordulhat, hogy a bizalmatlanságod nem egy korai élményből jön, hanem abból, hogy a mostani környezetedben valóban kevés a megbízható ember.
 

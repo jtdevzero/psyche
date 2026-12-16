@@ -72,7 +72,7 @@ Ein hoher Wert zeigt, dass du die Überlastung wahrnimmst und dass es wichtig w�
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Der gesamte Bereich ist 0–24. Die Bänder hat die Seite bei Itemmittelwerten von 1,5 und 2,5 gezogen, von einer veröffentlichten klinischen Grenze ist nicht die Rede.
+Der gesamte Bereich ist 0–24. Die Bänder sind lokale Vereinbarungen, keine validierten Bänder: Sie liegen bei Itemmittelwerten von 1,5 und 2,5, von einer veröffentlichten klinischen Grenze ist nicht die Rede.
 
 **Niedrig (0–8).** Im letzten Monat hattest du meist das Gefühl, dass die Dinge im Griff sind. **Mittel (9–14).** Es gab Situationen, in denen die Kontrolle entglitt, und solche, in denen nicht; es lohnt sich zu schauen, welche das waren. **Hoch (15–24).** Oft oder fast immer hast du Dinge so erlebt, als könntest du sie nicht anpacken. Das ist kein Urteil; wenn es seit Wochen anhält, lohnt es sich, mit jemandem zu sprechen.
 
@@ -150,4 +150,4 @@ Ein, zwei Wochen Hetze haben noch Platz im Leben. Wenn sich aber dein Schlaf und
 
 [kutatás] Die ursprüngliche Skala ist die Arbeit von Cohen et al. (1983). Den Aufbau der Hilflosigkeitshälfte der PSS-10 analysierten Koğar und Koğar (2024), Schneider et al. (2020) und Bastianon et al. (2020). Nach den Übersichten sind die Kennwerte der PSS-10 besser als die der Vierzehn-Item-Version, doch die meisten Untersuchungen bezogen Studierende und Berufstätige ein (Lee, 2012), und die Zuverlässigkeit der Übersetzungen schwankt je nach Sprache und Stichprobe (Milo et al., 2025). Den theoretischen Hintergrund der erlernten Hilflosigkeit liefern Abramson et al. (1978) und Maier und Seligman (2016), den Zusammenhang mit der Denkleistung untersuchten Korten et al. (2017).
 
-Es gibt noch keine ungarischen Normdaten, unsere Übersetzung ist nicht validiert, und keine Fachperson hat sie durchgesehen. Die Bänder hat die Seite festgelegt. Der Wert ist keine Diagnose, und er sagt auch dein künftiges Verhalten nicht voraus.
+Es gibt noch keine ungarischen Normdaten, unsere Übersetzung ist nicht validiert, und keine Fachperson hat sie durchgesehen. Die Bänder sind lokale Vereinbarungen, keine validierten Bänder. Der Wert ist keine Diagnose, und er sagt auch dein künftiges Verhalten nicht voraus.
