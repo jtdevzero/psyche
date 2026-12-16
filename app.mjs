@@ -10,10 +10,11 @@ import {connectStore} from './storage.mjs'
 import {lifeViews,localDay,surveyRows} from './life.mjs'
 import {art,navIcon} from './visual.mjs'
 import {trendPanels} from './src/ui/result-board.mjs'
-import {seal,unpack,mergeProfile,migrate7} from './backup.mjs'
+import {seal,unpack,mergeProfile,migrate7,dryRestore} from './backup.mjs'
 import {crisisKinds,crisisKindsOfRow,crisisBlock} from './src/features/crisis.mjs'
 import {tests} from './engine.mjs'
 import {therapistView} from './src/features/therapist.mjs'
+import {thTaskView} from './src/features/therapist-task.mjs'
 import {ensureTest,i18nLang} from './loader.mjs'
 import {startDomTranslation} from './src/core/i18n-dom.mjs'
 import {setChapterLang} from './src/features/chapter.mjs'
@@ -631,6 +632,22 @@ function backupControls(){
   }catch{message.textContent=db?'Hibás jelszó vagy érvénytelen mentés. A riport nem tölthető vissza.':'A helyi tárhely nem érhető el.'}
   finally{pass.value=$('#repeat').value='';b.disabled=pass.disabled=file.disabled=false}
  }
+ $('#dryrun').onclick=async e=>{
+  reset()
+  const f=file.files[0],b=e.currentTarget
+  if(!f){message.textContent='Előbb válassz mentési fájlt.';return}
+  if(f.size>50*1024*1024){message.textContent='A fájl meghaladja az 50 MB-os importkorlátot.';return}
+  b.disabled=pass.disabled=file.disabled=true
+  try{
+   const data=migrate7(await unpack(JSON.parse(await f.text()),pass.value))
+   if(locked||!pass.isConnected)return
+   const r=dryRestore(state,data),lab={measurements:'mérés',notes:'jegyzet',drafts:'piszkozat',favorites:'kedvenc',goals:'cél',observations:'megfigyelés'}
+   const part=o=>Object.entries(lab).map(([k,n])=>o[k]+' '+n).join(' · ')
+   preview.textContent=`Próbavisszaállítás, semmi nem íródott át. A fájl rendben van és olvasható (${r.stable?'a beolvasás ismételve is azonos':'a beolvasás ismételve eltér'}). A fájlban: ${part(r.file)}. Egyesítéskor új: ${r.added?part(r.added):'nem egyesíthető'}. Teljes visszaállításnál elveszne a jelenlegi profilból: ${part(r.lostOnFullRestore)}.`
+   message.textContent='A próba csak ellenőrzés volt: a profilod változatlan.'
+  }catch{message.textContent=db?'Hibás jelszó vagy érvénytelen mentés. A próbavisszaállítás nem futott le.':'A helyi tárhely nem érhető el.'}
+  finally{pass.value=$('#repeat').value='';b.disabled=pass.disabled=file.disabled=false}
+ }
  restore.onclick=async()=>{
   if(!point||locked||stale||!db||!confirm('A kiválasztott mentés felülírja az aktív profil összes adatát, a frissebb bejegyzéseket is. Csak akkor folytasd, ha már mentetted az aktuális profilt. Visszaállítod?'))return
   const snapshot=point
@@ -650,7 +667,7 @@ function backupControls(){
 function settings(){
  panel(`<h2>Saját adatok</h2><h3>Nyelv · Language · Sprache</h3><div class="tools" role="group" aria-label="Nyelv">${[['hu','Magyar'],['en','English'],['de','Deutsch']].map(([c,n])=>`<button class="btn" data-lang="${c}" aria-pressed="${c===i18nLang}">${n}</button>`).join('')}</div><p>Az angol és a német változat fokozatosan készül: a kérdőívek szövegei fordítottak, a többi rész egyelőre magyarul jelenik meg. A fordítások helyiek és nem validáltak.</p>${privacy()}<p>A PSYCHE ezen a böngészőn tárolja a félbehagyott válaszokat, a kész mérések pontszámait, a célokat és a naplót. A kitöltés végén a tételes válaszokat eldobja. A régi oldal mentéseihez nem nyúl.</p>
  <p>A sima JSON-fájl titkosítatlan. A fájl jelszava és a helyi védelem külön állítható be. Az ugyanazon webhelyen futó alkalmazások hozzáférhetnek a helyi tárhoz. Kerüld a megosztott eszközöket és az egyidejű szerkesztést több lapon.</p>
- <h3>Terapeutamód</h3><p>Külön, kötelezően titkosított tároló más emberek adataihoz. Nem keveredik a saját profilod adataival.</p><a class="tag" href="#therapist">Terapeutamód →</a><h3>Visszaállítási pont</h3><p>A titkosított másolat jelszóval védett helyreállítási pont. Az ellenőrzés után külön választható a teljes profil visszaállítása vagy az új elemek hozzáadása.</p><p>Jelszó nélkül a védett fájlt nem lehet visszaállítani. A jelszót külön őrizd meg.</p><div class="vault"><label>Jelszó a mentéshez vagy megnyitáshoz<input id="pass" type="password" autocomplete="off" placeholder="Legalább 12 karakter"></label><label>Jelszó újra · csak új mentéshez<input id="repeat" type="password" autocomplete="off"></label><button class="btn" id="lock">Ellenőrzött, titkosított másolat letöltése</button></div><h3>Visszatöltés</h3><p>PSYCHE teljes mentést válassz. Azonos időpontú méréseknél és jegyzeteknél, illetve azonos teszt piszkozatánál a helyi változat marad meg. A többi PSYCHE-lapot előbb zárd be.</p><div class="vault"><input id="backupFile" type="file" accept=".json" aria-label="PSYCHE-mentés"><button id="inspect">Fájl ellenőrzése</button><strong id="preview"></strong><button hidden class="btn" id="apply">Új adatok hozzáadása</button></div><div class="tools"><button id="export" class="btn">Sima JSON letöltése</button><button id="erase">PSYCHE-adatok törlése</button></div><p id="msg" role="status"></p>`)
+ <h3>Terapeutamód</h3><p>Külön, kötelezően titkosított tároló más emberek adataihoz. Nem keveredik a saját profilod adataival.</p><a class="tag" href="#therapist">Terapeutamód →</a> <a class="tag" href="#thtask">Feladat kitöltése terapeuta fájljából →</a><h3>Visszaállítási pont</h3><p>A titkosított másolat jelszóval védett helyreállítási pont. Az ellenőrzés után külön választható a teljes profil visszaállítása vagy az új elemek hozzáadása.</p><p>Jelszó nélkül a védett fájlt nem lehet visszaállítani. A jelszót külön őrizd meg.</p><div class="vault"><label>Jelszó a mentéshez vagy megnyitáshoz<input id="pass" type="password" autocomplete="off" placeholder="Legalább 12 karakter"></label><label>Jelszó újra · csak új mentéshez<input id="repeat" type="password" autocomplete="off"></label><button class="btn" id="lock">Ellenőrzött, titkosított másolat letöltése</button></div><h3>Visszatöltés</h3><p>PSYCHE teljes mentést válassz. Azonos időpontú méréseknél és jegyzeteknél, illetve azonos teszt piszkozatánál a helyi változat marad meg. A többi PSYCHE-lapot előbb zárd be.</p><div class="vault"><input id="backupFile" type="file" accept=".json" aria-label="PSYCHE-mentés"><button id="inspect">Fájl ellenőrzése</button><button id="dryrun">Próbavisszaállítás (semmit nem ír át)</button><strong id="preview"></strong><button hidden class="btn" id="apply">Új adatok hozzáadása</button></div><div class="tools"><button id="export" class="btn">Sima JSON letöltése</button><button id="erase">PSYCHE-adatok törlése</button></div><p id="msg" role="status"></p>`)
  backupControls()
  privacyEvents()
  document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{try{localStorage.setItem('psyche-lang',b.dataset.lang)}catch{};location.reload()})
@@ -1257,6 +1274,7 @@ function route(){
  else if(view==='notes')notes(valid||id==='overview'||id==='week'||id==='course'?id:null)
  else if(view==='settings')settings()
  else if(view==='therapist')therapistView({main,parts:location.hash.slice(1).split('/'),tests,ensureTest,C,crisisKinds,crisisBlock,notice}).catch(e=>panel('<p>A terapeutamód nem nyitható meg: '+esc(e.message)+'</p><a href="#settings">← Beállítások</a>'))
+ else if(view==='thtask')thTaskView({main,tests,ensureTest,C,crisisKinds,crisisBlock}).catch(e=>panel('<p>A feladat nem nyitható meg: '+esc(e.message)+'</p><a href="#settings">← Beállítások</a>'))
  else if(view==='paths')routes()
  else if(view==='history')panel('<div class="row"><h2>Eredményeim</h2><a class="tag" href="#compare">Összehasonlítás →</a><a class="tag" href="#reports">Riport készítése →</a></div>'+Object.keys(state.drafts).map(card).join('')+(state.history.map(x=>`<a href="#result/${x.time}" class="card sp"><small>${stamp(x.time)}</small><h3>${esc(C[x.id].title)}</h3>${clean(x.h)} →</a>`).join('')||'<p>Itt találod majd a befejezett méréseidet.</p><a class="btn" href="#home">Tesztet választok</a>'))
  else home()

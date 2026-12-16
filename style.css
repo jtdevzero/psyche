@@ -665,3 +665,10 @@ button.chip10.hi10{border-color:#7e6fd6}button.chip10.lo10{border-color:#2f9fb4}
 .net10 text{fill:currentColor}
 .net10 a.nn10:hover .nb10,.net10 a.nn10:focus-visible .nb10{stroke:var(--jade6,#38ae94);stroke-width:3}
 .net10 a.nn10{cursor:pointer;outline:none}
+/* 10.20 terapeutamód: feladatfájl, nyomtatható összefoglaló */
+.thTasks{list-style:none;padding:0}.thTasks li{padding:10px 0;border-bottom:1px solid rgba(128,128,128,.25);min-height:44px}
+#thPane button,#thPane .tag,#thPane .btn{min-height:44px}
+.thDocHead h1{font-size:22pt;margin:0 0 6pt}.thDocNote{font-size:10pt}.thDocSec{margin:14pt 0;break-inside:avoid}.thDocSec h2{font-size:15pt;margin:0 0 6pt}
+.thDocTable{border-collapse:collapse;width:100%;margin:8pt 0}.thDocTable th,.thDocTable td{border:1px solid #888;padding:4pt 6pt;text-align:left;vertical-align:top}.thDocTable caption{text-align:left;font-weight:700;padding:4pt 0}
+.thDocFoot{margin-top:18pt;font-size:10pt}
+@media print{body.thPrinting #thPrintArea{color:#000;background:#fff;font:11pt/1.4 system-ui,sans-serif;max-width:none}body.thPrinting #thPrintArea .crisis{break-inside:avoid;background:#fff;color:#000;border:2px solid #000}body.thPrinting .thDocTable th{background:#eee;print-color-adjust:exact}@page{margin:16mm}}

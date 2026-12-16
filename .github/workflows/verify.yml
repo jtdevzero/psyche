@@ -41,6 +41,7 @@ jobs:
           node tests/browser-chapter-test.mjs
           node tests/browser-bundle-test.mjs
           node tests/browser-therapist-test.mjs
+          node tests/browser-therapist-task-test.mjs
           node tests/browser-ysq-extra-test.mjs
           node tests/browser-result-test.mjs
           node tests/browser-i18n-test.mjs
