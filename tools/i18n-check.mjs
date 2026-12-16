@@ -34,5 +34,36 @@ for(const l of langs){
   if(miss.length||extra.length){bad++;console.log(`${l}/ui.json: ${miss.length} hiányzó, ${extra.length} felesleges`)}else{done++;console.log(`${l}/ui.json: ${Object.keys(src).length} szöveg`)}
   total++
 }
+// eredményoldalak szövegei (results.json): részhalmaz lehet (hiányzónál a magyar marad), de a meglévő bejegyzés hibátlan legyen
+// A lefedettséget az audit/i18n-results.json adja (tools/i18n-harvest-results.mjs): kérdőívenként a gyűjtött szövegek indexei.
+const hasHu=s=>/[áéíóúőűÁÉÍÓÚŐŰ]/.test(s.replace(/Lelki Elsősegély Telefonszolgálat/g,''))
+const resSrcF=new URL('hu/results.json',root),auditF=new URL('../../audit/i18n-results.json',root)
+if(existsSync(resSrcF)){
+  const rsrc=JSON.parse(readFileSync(resSrcF,'utf8')),keys=Object.keys(rsrc)
+  const audit=existsSync(auditF)?JSON.parse(readFileSync(auditF,'utf8')):null
+  for(const l of langs){
+    total++
+    const f=new URL(`${l}/results.json`,root)
+    if(!existsSync(f)){if(strict){console.log(`${l}/results.json hiányzik`);bad++}continue}
+    let dst;try{dst=JSON.parse(readFileSync(f,'utf8'))}catch{console.log(`${l}/results.json: érvénytelen JSON`);bad++;continue}
+    const errs=[]
+    for(const [k,v] of Object.entries(dst)){
+      if(!(k in rsrc)){errs.push(`felesleges kulcs: ${k.slice(0,70)}`);continue}
+      if(typeof v!=='string'||!v.trim()){errs.push(`üres: ${k.slice(0,70)}`);continue}
+      if(tags(k)!==tags(v))errs.push(`címke/helyőrző eltér: ${k.slice(0,70)}`)
+      if(hasHu(v))errs.push(`magyar maradék: ${k.slice(0,70)}`)
+    }
+    if(errs.length){bad++;console.log(`${l}/results.json: ${errs.length} hiba`);errs.slice(0,8).forEach(e=>console.log('  '+e))}else done++
+    const have=keys.filter(k=>typeof dst[k]==='string'&&dst[k].trim()).length
+    let line=`${l}/results.json: ${have}/${keys.length} szöveg fordítva`
+    if(audit){
+      const ids=Object.keys(audit.tests).filter(x=>x!=='-')
+      const full=ids.filter(id=>audit.tests[id].every(i=>typeof dst[keys[i]]==='string'&&dst[keys[i]].trim()))
+      line+=`; eredményoldal teljes: ${full.length}/${ids.length} kérdőív`+(full.length?` (${full.join(', ')})`:'')
+      const gen=audit.tests['-']||[];line+=`; általános oldalak: ${gen.filter(i=>dst[keys[i]]).length}/${gen.length}`
+    }
+    console.log(line)
+  }
+}
 console.log(`i18n-check: ${done}/${total} rendben${bad?`, ${bad} hibás`:''}`)
 process.exit(bad?1:0)

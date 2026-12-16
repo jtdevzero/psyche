@@ -215,7 +215,14 @@ export const probes8={
  "audit.D": "Mikor tért el leginkább az előzetes szándékod attól, ami végül történt?",
  "audit.H": "Milyen hatást vettél észre a mindennapi feladatokban vagy kapcsolatokban?",
  "sas.total": "Melyik értesítés vagy helyzet után nehéz abbahagyni a használatot, és mi marad emiatt későbbre?",
- "bscs.total": "Mikor tudtad egy környezeti változtatással megkönnyíteni a saját döntésedet?"
+ "bscs.total": "Mikor tudtad egy környezeti változtatással megkönnyíteni a saját döntésedet?",
+  "mspss.total": "Melyik forrásból érzed a legkevésbé elérhetőnek a segítséget, és mi tartott vissza legutóbb attól, hogy kérj?",
+ "mspss.SO": "Kire gondolsz, amikor azt olvasod, hogy „különleges ember”, és tudja-e ezt ő is?",
+ "mspss.FA": "Mit szeretnél megkapni a családodtól, amit eddig nem mertél vagy nem tudtál megkérni?",
+ "mspss.FR": "Melyik barátoddal tudnád megosztani azt is, ami nem tűnik jó hírnek?",
+ "csi.total": "Melyik kérdésnél gondolkodtál el legtovább, és mit mutat ez a kapcsolatról?",
+ "wfc.WIF": "Mi az, ami a munkából az otthoni estébe áthúzódik, és mit tennél érte, ha egyetlen szabályt módosíthatnál?",
+ "wfc.FIW": "Mi az, ami az otthoni életből a munkanapba szivárog, és kitől vagy mitől kaphatnál ebben támogatást?"
 }
 // A sémákhoz és módokhoz tartozó külön kérdések
 export const schemaProbes8={

@@ -18,7 +18,7 @@ for(const t of Object.values(tests)){
  assert.ok(pages.length&&pages.every(p=>p.scales.length<=6))
  assert.deepEqual(pages.flatMap(p=>p.scales),x.scales)
 }
-console.log('OK: 60 riport, idősorrend, időablak, medián és skálaazonosság')
+console.log('OK: 63 riport, idősorrend, időablak, medián és skálaazonosság')
 
 import {chooseStep,optionalTests} from './analysis.mjs'
 import {catalog as C} from './catalog.mjs'
@@ -37,4 +37,4 @@ for(const k of Object.keys(C)){
  assert.equal(pick.k,k)
  assert.ok(pick.time>0)
 }
-console.log('OK: ajánlási sorrend, időkeret, szűrők, 60 adatlap és '+assets.length+' offline útvonal')
+console.log('OK: ajánlási sorrend, időkeret, szűrők, 63 adatlap és '+assets.length+' offline útvonal')

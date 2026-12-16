@@ -1494,6 +1494,48 @@
    "status": "mintafejezet",
    "review": "nincs",
    "why": "a feladatleírás A-szintű sora: Kötődési mélytérkép"
+  },
+  "mspss.total": {
+   "tier": "C",
+   "status": "mintafejezet",
+   "review": "nincs",
+   "why": "egytényezős szűrő vagy rövid mérőszám"
+  },
+  "mspss.SO": {
+   "tier": "B",
+   "status": "mintafejezet",
+   "review": "nincs",
+   "why": "kutatott, konstruktumot mérő skála"
+  },
+  "mspss.FA": {
+   "tier": "B",
+   "status": "mintafejezet",
+   "review": "nincs",
+   "why": "kutatott, konstruktumot mérő skála"
+  },
+  "mspss.FR": {
+   "tier": "B",
+   "status": "mintafejezet",
+   "review": "nincs",
+   "why": "kutatott, konstruktumot mérő skála"
+  },
+  "csi.total": {
+   "tier": "C",
+   "status": "mintafejezet",
+   "review": "nincs",
+   "why": "egytényezős szűrő vagy rövid mérőszám"
+  },
+  "wfc.WIF": {
+   "tier": "B",
+   "status": "mintafejezet",
+   "review": "nincs",
+   "why": "kutatott, konstruktumot mérő skála"
+  },
+  "wfc.FIW": {
+   "tier": "B",
+   "status": "mintafejezet",
+   "review": "nincs",
+   "why": "kutatott, konstruktumot mérő skála"
   }
  }
 }

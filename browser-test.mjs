@@ -8,7 +8,7 @@ const server=http.createServer(async(req,res)=>{
  const path=new URL(req.url,'http://localhost').pathname
  if(!/^\/(?:(?:content|src\/(?:core|features|ui|generated))\/)?[a-z0-9.-]*$/.test(path)||path.includes('..'))return res.writeHead(404).end()
  const file=path==='/'?'index.html':path.slice(1)
- const mime={mjs:'text/javascript',js:'text/javascript',css:'text/css',html:'text/html',png:'image/png',svg:'image/svg+xml',ttf:'font/ttf',webmanifest:'application/manifest+json'}
+ const mime={mjs:'text/javascript',js:'text/javascript',css:'text/css',html:'text/html',png:'image/png',svg:'image/svg+xml',ttf:'font/ttf',woff2:'font/woff2',webmanifest:'application/manifest+json'}
  try{const b=await readFile(file);res.writeHead(200,{'Content-Type':mime[file.split('.').at(-1)]||'application/octet-stream'});res.end(b)}
  catch{res.writeHead(404).end()}
 })
@@ -178,7 +178,7 @@ try{
  await page.reload()
  await page.waitForSelector('#recent')
  await view('lexicon','#count8')
- assert.match(await page.locator('#count8').innerText(),/403/)
+ assert.match(await page.locator('#count8').innerText(),/413/)
  await page.selectOption('.search8 select','Skála')
  await page.fill('.search8 input','erzelmi deprivacio')
  await page.click('#hits8 a[href="#read/ysq/ed"]')
@@ -214,7 +214,7 @@ try{
  // a három Markdown-mintafejezet (ysq.ed/ab/ma) részletes tesztje: tests/browser-chapter-test.mjs
  await view('chapter9/ysq/ma/deep','#md10')
  await view('library10','#filter10')
- assert.equal(await page.locator('#list10 a').count(),249)
+ assert.equal(await page.locator('#list10 a').count(),256)
  await page.fill('#filter10','erzelmi deprivacio')
  await page.click('#list10 a[href="#chapter9/ysq/ed"]')
  await page.waitForSelector('.intro10')
@@ -238,5 +238,5 @@ try{
  await view('book7','.entry7')
  await view('test/ysq','[data-opt]')
  assert.deepEqual(errors,[])
- console.log('OK: mobile pages, 60 questionnaires, log, scoring, masked report, offline mode')
+ console.log('OK: mobile pages, 63 questionnaires, log, scoring, masked report, offline mode')
 }finally{await browser?.close();server.close()}

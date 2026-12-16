@@ -41,7 +41,7 @@ The questionnaire cannot reveal where suspicion comes from; what follows are onl
 
 [modell] According to the theory, experiences that may lead here are those in which important people hurt, humiliated, used or unpredictably threatened you. It may also matter if the child saw others being hurt, or if the surroundings as a whole were not safe.
 
-[kutatás] Among adolescents, reports of neglect and the mistrust scale were related with moderate strength (r = 0.41). The study was cross-sectional and based on self-report, so the direction cannot be determined: the link may also have several factors behind it together.
+[kutatás] Among adolescents, reports of neglect and the mistrust scale were related with moderate strength (r = 0.41). The data are correlational, so the direction cannot be determined: the link may also have several factors behind it together.
 
 [magyarázat] The pattern can develop in more than one way. A child who was hurt unpredictably may learn that suspicion protects. Another, who saw others being exploited, may also become wary. A teenager may start trusting differently after peer abuse or exclusion. In adulthood, a betrayal, a scam or an abusive relationship can strengthen a pattern that was weak before. And it can also be that your mistrust does not come from an early experience at all, but from the fact that there really are few reliable people around you now.
 

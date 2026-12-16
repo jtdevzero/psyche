@@ -5,7 +5,7 @@ instrument: ders
 tier: A
 status: mintafejezet
 review: nincs
-sources: [hallion2018, raimondi2024, gouveia2022, hofmann2012, regulation, aldao2010, aldao2013, nolenhoeksema2008, wahl2019, kovacs2020, gilbert1998, bonanno2013, sheppes2011, matthews2021, emotion, sloan2026]
+sources: [kaufman2016, hallion2018, raimondi2024, gouveia2022, hofmann2012, regulation, aldao2010, aldao2013, nolenhoeksema2008, wahl2019, kovacs2020, gilbert1998, bonanno2013, sheppes2011, matthews2021, emotion, sloan2026]
 related: [ders.total, ders.nonacc, ders.impulse, ders.goals, ders.aware, ders.clarity, bf.N, smi.vuln, ysq.vh, ysq.ei, scs.OI, scs.MI]
 updated: 2026-12-15
 ---
@@ -266,4 +266,4 @@ Az időnkénti tehetetlenségérzés közös emberi tapasztalat, nem betegség. 
 
 [kutatás] Felhasznált közlemények témánként: a rövid forma vizsgálata (Hallion 2018; Gouveia 2022; Raimondi 2024), stratégiák és tünetek (Aldao 2010; Aldao és Nolen-Hoeksema 2010; Hofmann 2012; Sloan 2026), rágódás (Nolen-Hoeksema 2008; Wahl 2019; Kovács 2020), a jóslatok torzulása (Gilbert 1998), a stratégiaválasztás rugalmassága (Aldao és Nolen-Hoeksema 2013; Bonanno és Burton 2013; Sheppes 2011; Matthews 2021), átértékelés és elfojtás (Gross 2002). Főként keresztmetszeti vagy laboratóriumi csoportadatok.
 
-Két dolgot tarts észben. A szöveg helyi fordítás, magyar normaadat nélkül, és az eredeti rövid formát bemutató közleményt (Kaufman és mtsai, 2016) PubMedben nem találtam, ezért nem hivatkozom rá. A sávokat az oldal szerkesztői húzták, szakember nem lektorálta őket. Az eredmény nem diagnózis, és a viselkedésedre sem jósol. Tartós reménytelenség esetén a háziorvos vagy a pszichológus a következő lépés; a 116-123 (Lelki Elsősegély) éjjel-nappal hívható, közvetlen veszélyben a 112.
+Két dolgot tarts észben. A szöveg helyi fordítás, magyar normaadat nélkül, és az eredeti rövid formát bemutató közlemény (Kaufman és mtsai, 2016) ugyan megtalálható a PubMedben, de nem erre a helyi fordításra vonatkozik. A sávokat az oldal szerkesztői húzták, szakember nem lektorálta őket. Az eredmény nem diagnózis, és a viselkedésedre sem jósol. Tartós reménytelenség esetén a háziorvos vagy a pszichológus a következő lépés; a 116-123 (Lelki Elsősegély) éjjel-nappal hívható, közvetlen veszélyben a 112.

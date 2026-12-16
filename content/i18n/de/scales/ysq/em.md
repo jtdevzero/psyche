@@ -27,7 +27,7 @@ Das Schema wirkt wie ein emotionales System „kommunizierender Gefäße“, in 
 
 [példa] Dein Partner kommt eines Abends schlecht gelaunt nach Hause. Ohne dass du fragst, wirst auch du niedergeschlagen und verschiebst das mit deiner Freundin geplante Treffen. Später erklärt dein Partner, dass es ihm schon besser geht, und fragt, warum du nicht hingegangen bist. Du kannst nicht sagen, was du eigentlich gewollt hättest. Beim nächsten Mal organisierst du von vornherein nichts mehr, weil „sowieso die Stimmung des anderen zählt“.
 
-[kutatás] Eine Studie brachte das Enmeshment-Schema (übermäßige emotionale Einbindung, fehlende Abgrenzung von der Familie) mit höherer Angst, Depression und geringerer Beziehungszufriedenheit in Zusammenhang. Soziale Angst vermittelte den Zusammenhang zwischen Enmeshment und Lebensqualität, besonders in den Bereichen persönliche Entwicklung, soziales Funktionieren und Leistung. Die Studie ist eine Querschnittsstudie, deshalb lässt sich die Richtung nicht entscheiden.
+[kutatás] Nach der Einleitung einer Studie geht das Enmeshment-Schema (übermäßige emotionale Einbindung, fehlende Abgrenzung von der Familie) mit höherer Angst, Depression und geringerer Beziehungszufriedenheit einher. Die Studie selbst fand, dass soziale Angst den Zusammenhang zwischen Enmeshment und Lebensqualität, besonders in den Bereichen persönliche Entwicklung, soziales Funktionieren und Leistung. Die Daten stammen aus Fragebögen und sind korrelativ, deshalb lässt sich die Richtung nicht entscheiden.
 
 [magyarázat] Es ist vorstellbar, dass, wenn jede Entscheidung über die Reaktion des anderen läuft, weniger Raum für eigenständige Erfahrung bleibt, und das kann auch die Angst vor sozialen Situationen vergrößern.
 

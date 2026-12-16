@@ -1025,6 +1025,60 @@ export const catalog = {
     "title": "BPNSFS · Alapszükségletek",
     "count": 24
   },
+  "mspss": {
+    "n": "MSPSS",
+    "what": "Az észlelt társas támogatást méri három forrásból: jelentős másik, család és barátok.",
+    "who": "Felnőttek, serdülők.",
+    "period": "Általában, a jelenlegi kapcsolataid alapján.",
+    "min": 3,
+    "ver": "Zimet és mtsai (1988), 12 tétel, 3 alskála, 1–7 átlag; saját fordítás, a tételszöveg nyílt hozzáférésű közleményekből ellenőrizve.",
+    "notFor": "Magány vagy lehangoltság megállapítására; sávhatárt nem használunk.",
+    "limit": "Azt méri, mennyire érzed elérhetőnek a támogatást, nem azt, mennyit kaptál; a kapcsolatok minőségét nem mutatja.",
+    "q": "Kire gondolnál először, ha holnap nehéz napod lenne, és mit kérnél tőle?",
+    "next": [
+      "ucla",
+      "UCLA-3: magányosság"
+    ],
+    "cat": "Kapcsolódás, értelem, jelenlét",
+    "title": "MSPSS · Észlelt társas támogatás",
+    "count": 12
+  },
+  "csi": {
+    "n": "CSI-4",
+    "what": "A párkapcsolati elégedettséget méri négy kérdésben.",
+    "who": "Párkapcsolatban élők, vagy a legutóbbi kapcsolat alapján.",
+    "period": "A jelenlegi (vagy legutóbbi) párkapcsolatod.",
+    "min": 1,
+    "ver": "Funk & Rogge (2007), 4 tétel, 0–21; saját fordítás, a tételszöveg nyílt hozzáférésű közleményekből ellenőrizve.",
+    "notFor": "A kapcsolat jövőjének előrejelzésére, párterápiás döntésre.",
+    "limit": "Egyetlen személy nézőpontját méri; a kapcsolat egyes területeit nem bontja.",
+    "q": "Mi az az egy apróság, ami mostanában jobbá tette a kapcsolatotokat?",
+    "next": [
+      "gott",
+      "Gottman-térkép: a kapcsolat alapjai"
+    ],
+    "cat": "Kapcsolati dinamika",
+    "title": "CSI-4 · Párkapcsolati elégedettség",
+    "count": 4
+  },
+  "wfc": {
+    "n": "WIF/FIW",
+    "what": "A munka és a magánélet kétirányú ütközését méri: amikor a munka akadályozza az otthoni életet, és amikor az otthoni élet a munkát.",
+    "who": "Dolgozó felnőttek.",
+    "period": "Általában, a jelenlegi munkád alapján.",
+    "min": 2,
+    "ver": "Netemeyer, Boles & McMurrian (1996), 2×5 tétel, 1–7 átlag; saját fordítás, a tételszöveg nyílt hozzáférésű közleményekből ellenőrizve.",
+    "notFor": "Kiégés vagy lehangoltság megállapítására; sávhatárt nem használunk.",
+    "limit": "Önbevallás; az okot (munkaidő, hozzáállás, családi helyzet) nem különíti el. Nem azonos a Carlson-féle skálával.",
+    "q": "Melyik esti vagy hétvégi teendő szorul ki leggyakrabban a munka miatt, és melyik munkahelyi a család miatt?",
+    "next": [
+      "uwes",
+      "UWES-9: munkahelyi bevonódás"
+    ],
+    "cat": "Munka és célok",
+    "title": "WIF/FIW · Munka–család konfliktus",
+    "count": 10
+  },
   "audit": {
     "n": "AUDIT",
     "what": "Az alkoholfogyasztás kockázati mintáját szűri: fogyasztás, kontroll elvesztése, következmények.",

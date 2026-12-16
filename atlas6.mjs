@@ -37,7 +37,7 @@ export function compass6(groups,latest,index=0){
   const a=i*step,b=step*.42,c=colors6[i%5],count=list.filter(k=>latest(k)).length
   const wedge=(r,R)=>'M'+polar6(a-b,r)+' L'+polar6(a-b,R)+' A'+R+' '+R+' 0 0 1 '+polar6(a+b,R)+' L'+polar6(a+b,r)+' A'+r+' '+r+' 0 0 0 '+polar6(a-b,r)+'Z'
   const [x,y]=polar6(a,157).split(' ')
-  return `<a href="#portrait/${i}" aria-label="${safe6(name)} · ${count}/${list.length}" aria-current="${index===i?'true':'false'}"><title>${safe6(name)}</title><path d="${wedge(55,140)}" fill="${c}" fill-opacity="${index===i?.32:.1}" stroke="${c}" stroke-opacity="${index===i?1:.35}"/>${list.map((k,j)=>'<path d="'+wedge(59+80*j/list.length,56+80*(j+1)/list.length)+'" fill="'+c+'" opacity="'+(latest(k)?1:.12)+'"/>').join('')}<circle cx="${x}" cy="${y}" r="14" fill="${index===i?c:'#234055'}"/><text x="${x}" y="${+y+4}" text-anchor="middle" fill="${index===i?'#122934':'white'}" font-size="12">${i+1}</text></a>`
+  return `<a href="#portrait/${i}" aria-label="${i+1}. ${safe6(name)} · ${count}/${list.length}" aria-current="${index===i?'true':'false'}"><title>${safe6(name)}</title><path d="${wedge(55,140)}" fill="${c}" fill-opacity="${index===i?.32:.1}" stroke="${c}" stroke-opacity="${index===i?1:.35}"/>${list.map((k,j)=>'<path d="'+wedge(59+80*j/list.length,56+80*(j+1)/list.length)+'" fill="'+c+'" opacity="'+(latest(k)?1:.12)+'"/>').join('')}<circle cx="${x}" cy="${y}" r="14" fill="${index===i?c:'#234055'}"/><text x="${x}" y="${+y+4}" text-anchor="middle" fill="${index===i?'#122934':'white'}" font-size="12">${i+1}</text></a>`
  }).join('')+'<g transform="translate(180 180)" fill="none" stroke="#87ead5" stroke-width="1.4">'+Array.from({length:8},(_,i)=>'<ellipse rx="14" ry="38" transform="rotate('+i*22.5+')"/>').join('')+'</g></svg>'
 }
 export function portrait6(groups,latest,C,index,hits){
@@ -69,13 +69,13 @@ export function wheelSummary6(history,groups,C,hits,stamp){
 }
 
 export const clusters=[
- ['Feltöltődés','Mikor marad energiám a nap végére?',['who5','pss','brs','sci','cbi'],'Gondolj egy sűrű hétre. Hogyan alakult a pihenésed és a közérzeted ugyanezeken a napokon?'],
- ['Kapcsolatok','Mi segít közel maradni másokhoz?',['ecr','kotodes','ucla','bpns','tki'],'Melyik helyzetben volt könnyű támogatást kérni, és mikor maradtál inkább egyedül a feladattal?'],
+ ['Feltöltődés','Mikor marad energiám a nap végére?',['who5','pss','brs','sci','cbi','wfc'],'Gondolj egy sűrű hétre. Hogyan alakult a pihenésed és a közérzeted ugyanezeken a napokon?'],
+ ['Kapcsolatok','Mi segít közel maradni másokhoz?',['ecr','kotodes','ucla','bpns','tki','mspss'],'Melyik helyzetben volt könnyű támogatást kérni, és mikor maradtál inkább egyedül a feladattal?'],
  ['Önbizalom','Hogyan állok magam mellett?',['rses','gse','scs','bfne','obgy','sccs'],'Egy nehéz feladatnál mit gondoltál a képességeidről, és hogyan szóltál magadhoz utána?'],
  ['Irány és cél','Mihez igazítom a döntéseimet?',['bf','pvq','grit','mlq','uwes'],'Írj le egy döntést, amelyben a személyes értékeid és a kitartásod is szerepet kapott.'],
  ['Figyelem','Mit veszek észre magamon?',['maia2','maas','ders','tas'],'Melyik testi jelzésre figyeltél fel utoljára, és mit tettél utána?'],
  ['Belső minták','Hogyan reagálok nehéz helyzetekben?',['ysq','smi','des','phq9','gad7'],'Mi történt legutóbb, amikor egy ismerős reakciódat vetted észre? Mi segített abban a pillanatban?'],
- ['Párbeszéd','Hogyan mutatom ki, hogy fontos vagy nekem?',['love','apo','imago','las','gott'],'Mikor érezted utoljára, hogy megértettétek egymást? Mit tettetek ezért mindketten?'],
+ ['Párbeszéd','Hogyan mutatom ki, hogy fontos vagy nekem?',['love','apo','imago','las','gott','csi'],'Mikor érezted utoljára, hogy megértettétek egymást? Mit tettetek ezért mindketten?'],
  ['Intimitás','Mikor érzem magam biztonságban a közelségben?',['ssss','sisses','sdi','nsss','saq'],'Milyen körülmények között tudsz szabadon beszélni a vágyaidról és a határaidról?'],
  ['Testélmény','Hogyan viszonyulok a testem jelzéseihez?',['bas','tfeq','iief','pedt'],'Mikor tudtál legutóbb elvárások nélkül figyelni arra, amit a tested jelzett?'],
  ['Erősségek','Hogyan fogok hozzá egy kihíváshoz?',['via','fti','ft','kolbe','saps'],'Melyik erősségedre támaszkodtál egy friss feladatban? Mikor érezted késznek a munkát?'],
