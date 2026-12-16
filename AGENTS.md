@@ -22,6 +22,14 @@ node browser-test.mjs          # Playwright (CI-ban telepítve)
 node tools/content-audit.mjs   # tartalmi kimutatás (10.2.1-től)
 node tools/verify-sources.mjs  # forrásellenőrzés (10.2.1-től)
 node tools/stamp-sw.mjs        # service worker gyorsítótár-név a fájlok hash-éből (--check a CI-ben)
+node tools/build-index.mjs     # fejezetindex a content/scales-ből (--check a CI-ben)
+node tools/content-trend.mjs   # kiadásonkénti tartalmi trend: audit/trend.json, docs/TREND.md (--check a CI-ben)
+node tools/i18n-extract.mjs    # content/i18n/hu forrásfájlok a kérdőívekből (generált)
+node tools/i18n-check.mjs --strict  # en/de fordítások szerkezete, kulcsai, címkéi
+node tools/i18n-harvest.mjs    # felületi szövegek gyűjtése futó oldalról (Playwright): content/i18n/hu/ui.json
+node tests/*-test.mjs          # külön-külön: crisis, backup-large, content-audit, content-lint, i18n,
+                               # translation-completeness (magyar maradék en/de-ben), verify-sources,
+                               # therapist, ysq-extra, result-board; böngészős: browser-*-test.mjs (Playwright)
 ```
 Commit előtt minden fenti teszt fusson le zölden.
 
