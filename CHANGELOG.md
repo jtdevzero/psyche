@@ -11,6 +11,13 @@ A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnapló
 - Lefedettség (`tools/i18n-check.mjs`): 38/63 kérdőív teljes en és de nyelven (volt: 16/59).
 - Tesztek: `tests/result-i18n-test.mjs`, `tests/browser-result-i18n-test.mjs`, `tools/i18n-check.mjs --strict`.
 
+## 10.45 – Fordítás: az esszék vége, en és de (2026-12-16)
+
+- `content/i18n/{en,de}/prose/essays.json`: a hiányzó 94 szöveg lefordítva (3114 szó nyelvenként); az esszék csoport 379/379 szöveg, 10 692/10 692 szó (`node tools/i18n-prose-check.mjs --strict`). Ide tartozik a három hosszú esszé (story10, abandonment10, trust10) hátralévő része is; a tudástár-fájlokban (`kb/`) ma már nincs magyar maradék (413/413 szócikk, 0 hiba).
+- Tegező hangnem: angolul „you”, németül „du”; a jelölt rétegek, nevek, források és a krízisblokk szövegei nem változtak.
+- **Gépi támogatású fordítás, anyanyelvi átnézés nincs.** Szakmai átnézés sincs.
+- Az ismert maradékok listája a `tests/translation-completeness-test.mjs`-ben változatlan (3 magyar birtokos végződésű névalak a német fejezetekben); ez a skálafejezetekben van, nem az esszékben.
+
 ## 10.40 – Használat: bevezető, haladás, globális keresés (2026-12-16)
 
 - **Bevezető:** első indításkor a kezdőlapon (`#today`) egy rövid, kihagyható, 4 lépéses kártya: mi ez, az adat nálad marad, ez nem diagnózis, segítség (116-123, 112) és hol kezdj. Csak akkor jelenik meg, ha a profil üres (nincs mérés, jegyzet, piszkozat). Újranyitható a Beállításokból és a „Továbbiak” oldalról (`#intro`).
