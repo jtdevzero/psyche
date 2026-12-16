@@ -2,6 +2,15 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.38 – Funkciók: „Hol kezdjem” útvonalak és magyarázó szabályok (2026-12-16)
+
+- Új nézet: `#start`. Négy célhoz kötött, rövid útvonal (új vagyok, párkapcsolati minta, stressz és kimerültség, önkritika és önértékelés) kérdőív-sorrenddel, becsült idővel, állomásonkénti indoklással és haladással. A katalógust (`catalog.mjs`) és a kitöltési állapotot használja újra; szűrő- és érzékeny kérdőív nem szerepelhet bennük (teszt őrzi).
+- Új nézet: `#why`. A „Miért ezt ajánljuk?” a ténylegesen futó szabályokból készül: ugyanazt a `chooseStep` függvényt futtatja, mint a `#center`, a rangot a közös `stepReasons` mondataival; a gyakorlatajánló magyarázata a közös `rankScales` sorrendjét mutatja (a fejezet meglétével). A pontszám nem befolyásolja a lépések sorrendjét, ezt a szöveg is kimondja.
+- Krízisjelzés esetén (legutóbbi mérés alapján) mindkét oldal tetején a meglévő támogatási blokk áll; a krízislogika nem változott.
+- Belső: `stepReasons` (analysis.mjs) és `rankScales` (result-extras.mjs) kiemelve, az app.mjs és a gyakorlatajánló ezeket használja; új modul: `src/features/start-why.mjs` (bundle és service worker listában). Mentésformátum és pontozás változatlan, nincs új tároló kulcs.
+- Fordítás: 54 új felületi szöveg en és de nyelven (i18n-check --strict 120/120).
+- Tesztek: `tests/start-why-test.mjs`, `tests/browser-start-why-test.mjs`, új útvonalak a `tests/lib-routes.mjs`-ben.
+
 ## 10.39 – Kinézet: egységes eredménysablon, üres és hibaállapotok (2026-12-16)
 
 - **Eredménysablon:** az eredményoldal kérdőívtípusonként választott elrendezést kap (`resultLayout`: egy skála 20 kérdőív · profil, 2–8 skála 33 · sok skála, 9+ 4 · sémarács: YSQ; az imago-nak nincs skálaértéke). Közös szerkezet: első mondat (`resultLead`, számokból és skálanevekből, escape-elve), ábra és sáv-magyarázat (a meglévő táblák és `scoreFold`), „Mit jelent / Mit nem jelent / Következő lépés” (`resultGuide`). Veszélyjelzéses eredménynél a következő lépés a krízisblokkra mutat. A pontozás, a sávhatárok és a színek nem változtak.

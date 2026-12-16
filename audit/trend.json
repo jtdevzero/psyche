@@ -1487,10 +1487,10 @@
    }
   },
   {
-   "sha": "debb83e",
+   "sha": "3f26db3",
    "date": "2026-12-16",
-   "version": "10.39",
-   "title": "10.39: egységes eredménysablon, üres és hibaállapotok",
+   "version": "10.38",
+   "title": "10.38: Hol kezdjem útvonalak (#start) és magyarázó szabályok (#why)",
    "scales": 248,
    "tiers": {
     "A": {
@@ -1532,20 +1532,20 @@
     "en": {
      "chapters": 248,
      "tests": 59,
-     "uiKeys": 2431
+     "uiKeys": 2432
     },
     "de": {
      "chapters": 248,
      "tests": 59,
-     "uiKeys": 2431
+     "uiKeys": 2432
     }
    }
   },
   {
-   "sha": "bb1dd15",
+   "sha": "78c59f9",
    "date": "2026-12-16",
-   "version": "10.39",
-   "title": "Merge origin/main a 10.39 ágba; gzip-keret vissza 520 KB-ra",
+   "version": "10.38",
+   "title": "Merge origin/main a feat/10.38-funkciok ágba",
    "scales": 248,
    "tiers": {
     "A": {
@@ -1587,12 +1587,12 @@
     "en": {
      "chapters": 248,
      "tests": 59,
-     "uiKeys": 2431
+     "uiKeys": 2432
     },
     "de": {
      "chapters": 248,
      "tests": 59,
-     "uiKeys": 2431
+     "uiKeys": 2432
     }
    }
   }
@@ -1640,12 +1640,12 @@
    "en": {
     "chapters": 248,
     "tests": 59,
-    "uiKeys": 2431
+    "uiKeys": 2484
    },
    "de": {
     "chapters": 248,
     "tests": 59,
-    "uiKeys": 2431
+    "uiKeys": 2484
    }
   }
  }

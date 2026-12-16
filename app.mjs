@@ -1,3 +1,4 @@
+/* global renderStartWhy -- az önálló PSYCHE.html közös hatókörében a bundle ezt adja; modulként dinamikus import tölti */
 import {gateway9,render9} from './studio9.mjs'
 import {content8} from './depth8.mjs'
 import {nav7} from './model7.mjs'
@@ -549,7 +550,7 @@ function library(){
  $('#topic').onchange=refresh
  refresh()
 }
-import {seriesFor,measures,reportPages,chooseStep,optionalTests} from './analysis.mjs'
+import {seriesFor,measures,reportPages,chooseStep,optionalTests,stepReasons} from './analysis.mjs'
 function validTheme(n){return /^(0|[1-9]\d*)$/.test(n)&&Number(n)<clusters.length}
 function evolution(row,key,days){
  const [name,v,lo,hi]=row.d[key],points=seriesFor(state.history,row.id,key,row,days),stats=measures(points)
@@ -794,11 +795,10 @@ function center(raw){
   const allow=$('#optionalTests')?.checked
   const {choices,pick}=chooseStep({list,C,goals,favorites:state.favorites,started,answered,latest,linked:row&&related(row.id),minutes:+budget.value,allow})
   const hidden=!allow&&list.some(k=>optionalTests.includes(k)&&(started(k)||!latest(k)))
-  const why=['Már elkezdted, a válaszaid megvannak.','Aktív célod kapcsolódik hozzá.','A kedvenceid között van.','Kapcsolódik a téma legutóbbi méréséhez.','A témán belül ez a legrövidebb elérhető új teszt.']
-  const k=pick?.k
-  $('#nextSteps').innerHTML=`<div class="taskBox">${pick?`<small>AJÁNLOTT LÉPÉS · KB. ${pick.time} PERC</small><h3>${esc(C[k].title)}</h3><p>${why[pick.rank]}</p><p>${clean(C[k].what)}</p><a class="btn" href="#${started(k)?'test':'info'}/${k}">${started(k)?'Folytatom':'Megnézem a tesztet'} →</a>`:`<h3>${choices.length?'A legrövidebb teszt is több időt kér':hidden?'A további tesztek külön választhatók':'Ezt a témát már körbejártad'}</h3><p>${choices.length?'Válassz hosszabb időkeretet, vagy írj egy rövid jegyzetet.':hidden?'A témához tartozó összes kérdőívet eléred a listából.':'Tekintsd át a méréseidet, vagy válassz másik témát.'}</p>`}</div>
+    const k=pick?.k
+  $('#nextSteps').innerHTML=`<div class="taskBox">${pick?`<small>AJÁNLOTT LÉPÉS · KB. ${pick.time} PERC</small><h3>${esc(C[k].title)}</h3><p>${stepReasons[pick.rank]}</p><p>${clean(C[k].what)}</p><a class="btn" href="#${started(k)?'test':'info'}/${k}">${started(k)?'Folytatom':'Megnézem a tesztet'} →</a>`:`<h3>${choices.length?'A legrövidebb teszt is több időt kér':hidden?'A további tesztek külön választhatók':'Ezt a témát már körbejártad'}</h3><p>${choices.length?'Válassz hosszabb időkeretet, vagy írj egy rövid jegyzetet.':hidden?'A témához tartozó összes kérdőívet eléred a listából.':'Tekintsd át a méréseidet, vagy válassz másik témát.'}</p>`}</div>
   <h3>Rövid önreflexió</h3><p>${reflection}</p><a class="tag" href="#notes/overview/${index}">Naplóbejegyzés →</a>
-  <details><summary>Mi alapján ajánlunk?</summary>A kiválasztott témában a hátralévő idő becslése után a félbehagyott tesztek, célok, kedvencek és kapcsolódó kérdőívek élveznek elsőbbséget. A pontszámaid nem befolyásolják a sorrendet.</details>`
+  <details><summary>Mi alapján ajánlunk?</summary>A kiválasztott témában a hátralévő idő becslése után a félbehagyott tesztek, célok, kedvencek és kapcsolódó kérdőívek élveznek elsőbbséget. A pontszámaid nem befolyásolják a sorrendet. <a href="#why/${index}">Részletek →</a></details>`
  }
  if($('#optionalTests'))$('#optionalTests').onchange=plan
  budget.onchange=()=>{
@@ -913,7 +913,7 @@ function today(){
  <section class="pane ci10-card" id="ciCard"><h2>Napi check-in · 10 másodperc</h2>${checkinForm(state.log?.[checkinKey(localDay())],localDay())}</section>
  ${goal?`<a class="practiceLink" href="#profile/${goal.id}">${esc(goal.text)}<b>${goal.due?goal.due<=localDay()?'Esedékes · '+goal.due:goal.due:'Célom'} →</b></a>`:''}
  ${next?practiceLink(active||next):''}
- ${links4([['center','Mi fér bele ma?','Ajánlás időkeret és téma szerint'],['home','Tesztkönyvtár','59 kérdőív, keresés és kedvencek'],['exercise','Önismereti műhely','20 gyakorlat a hétköznapokra']])}
+ ${links4([['start','Hol kezdjem?','Célhoz kötött útvonalak'],['center','Mi fér bele ma?','Ajánlás időkeret és téma szerint'],['home','Tesztkönyvtár','59 kérdőív, keresés és kedvencek'],['exercise','Önismereti műhely','20 gyakorlat a hétköznapokra']])}
  ${!temporary&&state.history.length&&(!state.log?.['custom-0']||Date.now()-state.log['custom-0'].time>30*86400000)?'<a class="hubLine" href="#settings">Ideje biztonsági mentést készíteni ↗</a>':''}`
  main.querySelectorAll('[data-dismiss]').forEach(b=>b.onclick=()=>{delete state.log[b.dataset.dismiss];save();today()})
  main.querySelectorAll('[data-snooze]').forEach(b=>b.onclick=()=>{state.log??={};snooze(state.log,+b.dataset.snooze);save();today()})
@@ -1023,7 +1023,7 @@ function route(){
  if(db?.encrypted&&!$('#fastLock')){
  const button=document.createElement('button');button.id='fastLock';button.textContent='Zárolás';button.onclick=lockNow;$('#mode').after(button)
  }
- const area=view==='insight9'?2:view==='plan9'?3:['today','center'].includes(view)?0:['home','info','test','review','preview'].includes(view)?1:['portrait','profile','overview','result','compare','history','model','network','pairs7','book7','patterns','summary6','demo6','card','series'].includes(view)?2:['growth','periods','duo','day','wheel','exercise','timeline','program','paths','practice','month','notes','plan6','reflect6','journal6','focus','training','partners','lab7','checkin','reminders'].includes(view)?3:4
+ const area=view==='insight9'?2:view==='plan9'?3:['today','center','start','why'].includes(view)?0:['home','info','test','review','preview'].includes(view)?1:['portrait','profile','overview','result','compare','history','model','network','pairs7','book7','patterns','summary6','demo6','card','series'].includes(view)?2:['growth','periods','duo','day','wheel','exercise','timeline','program','paths','practice','month','notes','plan6','reflect6','journal6','focus','training','partners','lab7','checkin','reminders'].includes(view)?3:4
  document.querySelectorAll('header nav a').forEach((a,i)=>{a.classList.toggle('active',i===area);if(i===area)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})
  if(valid&&['info','test','review','preview'].includes(view)&&!tests[id]){
   const hash=location.hash
@@ -1048,6 +1048,7 @@ function route(){
  else if(['patterns','books','paths','partners','training','focus'].includes(view))studio50({view,id,main,state,save,esc,C,notice,route})
  else if(view==='read'&&valid)readPage(main,id,location.hash.split('/')[2],C)
  else if(view==='today')today()
+ else if(view==='start'||view==='why')(typeof renderStartWhy==='function'?Promise.resolve({renderStartWhy}):import('./src/features/start-why.mjs')).then(m=>m.renderStartWhy({view,id,hash:location.hash,main,state,C,clusters,latest,started,answered,hasChapter,related}))
  else if(view==='more')more()
  else if(view==='growth')progressPage()
  else if(view==='portrait')portrait()

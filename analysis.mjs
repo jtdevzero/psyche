@@ -20,6 +20,8 @@ export function reportPages(rows,limit=6){
  return pages
 }
 
+// A chooseStep rank-értékeihez tartozó magyarázat: az ajánló és a #why nézet is ezt használja.
+export const stepReasons=['Már elkezdted, a válaszaid megvannak.','Aktív célod kapcsolódik hozzá.','A kedvenceid között van.','Kapcsolódik a téma legutóbbi méréséhez.','A témán belül ez a legrövidebb elérhető új teszt.']
 export const optionalTests=['phq9','gad7','asrs','audit','des','iief','pedt']
 export function chooseStep({list,C,goals,favorites,started,answered,latest,linked,minutes,allow}){
   const target=new Set(goals.map(g=>g.id))

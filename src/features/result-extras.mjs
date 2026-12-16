@@ -117,9 +117,11 @@ export function pickExercise(ch,seed=0){
  const body=ex.paras.find(p=>p!==meta&&p!==safety)
  return {title:ex.title,meta:meta||'',body:body||'',safety:safety||'',index:list.indexOf(ex),total:list.length}
 }
+// A skálák sorrendje a tartomány kitöltöttsége szerint; a gyakorlatajánló és a #why nézet is ezt használja.
+export const rankScales=r=>Object.entries(r.d).map(([key,[label,v,min,max]])=>({key,label,p:share19a(v,min,max)})).sort((a,b)=>b.p-a.p||a.key.localeCompare(b.key))
 export function recommendation(r,getChapter,priorCount=0){
  if(!r||r.safety)return null
- const list=Object.entries(r.d).map(([key,[label,v,min,max]])=>({key,label,p:share19a(v,min,max)})).sort((a,b)=>b.p-a.p||a.key.localeCompare(b.key))
+ const list=rankScales(r)
  for(const s of list){
   const ch=getChapter(r.id+'.'+s.key)
   const ex=ch&&pickExercise(ch,priorCount)
