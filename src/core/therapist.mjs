@@ -3,6 +3,8 @@
 // Nincs hálózat, nincs szinkron. A saját profil tárolójától (psyche-v1 / psyche-v4-N) teljesen független.
 export const TH_FORMAT='psyche-th-vault-v1'
 export const TH_CLIENT_FORMAT='psyche-th-client-v1'
+export const TH_TASK_FORMAT='psyche-th-task-v1'
+export const TH_RETURN_FORMAT='psyche-th-return-v1'
 export const TH_DB='psyche-therapist-v1'
 export const TH_MIN_PASSWORD=12
 export const TH_IDLE_DEFAULT=5
@@ -35,11 +37,20 @@ async function thOpenJson(kind,format,file,password){
 
 export const thEmpty=()=>({version:1,settings:{idleMin:TH_IDLE_DEFAULT,consent:false},clients:{}})
 export const thSealVault=(vault,password)=>thSealJson('vault',TH_FORMAT,vault,password)
-export async function thOpenVault(file,password){
- const v=await thOpenJson('vault',TH_FORMAT,file,password)
- if(!v||typeof v!=='object'||typeof v.clients!=='object')thFail('A tároló sérült.')
+// Migráció: a 10.20 előtti tárolók (kiadott feladatok nélkül) adatvesztés nélkül, a `tasks` mező pótlásával töltődnek be.
+export function thNormalizeVault(v){
+ if(!v||typeof v!=='object'||typeof v.clients!=='object'||!v.clients)thFail('A tároló sérült.')
  v.settings={idleMin:TH_IDLE_DEFAULT,consent:false,...(v.settings||{})}
+ for(const c of Object.values(v.clients)){
+  if(!Array.isArray(c.sessions))c.sessions=[]
+  if(!Array.isArray(c.assigned))c.assigned=[]
+  if(!Array.isArray(c.results))c.results=[]
+  if(!Array.isArray(c.tasks))c.tasks=[]
+ }
  return v
+}
+export async function thOpenVault(file,password){
+ return thNormalizeVault(await thOpenJson('vault',TH_FORMAT,file,password))
 }
 
 // Ügyfélazonosító: csak kód és álnév. Teljes név, e-mail, telefon, születési dátum nem tárolható.
@@ -58,7 +69,7 @@ export function thAddClient(vault,{code,alias=''}){
  const clean=thCheckAlias(alias)
  if(Object.values(vault.clients).some(c=>c.code.toLowerCase()===code.toLowerCase()))thFail('Ez a kód már létezik.')
  const id=thId()
- vault.clients[id]={id,code,alias:clean,created:Date.now(),sessions:[],assigned:[],results:[]}
+ vault.clients[id]={id,code,alias:clean,created:Date.now(),sessions:[],assigned:[],results:[],tasks:[]}
  return id
 }
 const thClient=(vault,id)=>vault.clients[id]||thFail('Ismeretlen ügyfél.')
@@ -109,8 +120,74 @@ export async function thImportClient(vault,file,password){
  thCheckAlias(c.alias)
  if(Object.values(vault.clients).some(x=>x.code.toLowerCase()===c.code.toLowerCase()))thFail('Ilyen kódú ügyfél már van a tárolóban.')
  const id=thId()
- vault.clients[id]={id,code:c.code,alias:c.alias||'',created:c.created||Date.now(),sessions:c.sessions,assigned:c.assigned,results:c.results}
+ vault.clients[id]={id,code:c.code,alias:c.alias||'',created:c.created||Date.now(),sessions:c.sessions,assigned:c.assigned,results:c.results,tasks:Array.isArray(c.tasks)?c.tasks:[]}
  return id
+}
+
+// Feladatkiadás és visszaadott fájl (F8). A feladatfájl és a visszaadott fájl is jelszóval titkosított, külön jelszóval.
+// A feladat egyszer használható: a vissza nem vonható `nonce` az ügyfélnél tárolt kiadott feladatra mutat, a második betöltés elutasított.
+// A visszaadott fájl csak pontszámokat és sávokat tartalmaz, tételes választ nem.
+const thNonceRe=/^[0-9a-f]{32}$/,thTestRe=/^[A-Za-z0-9_-]{1,40}$/
+const thCrisisKinds=['self-harm','severe-mood','substance']
+const thNonce=()=>Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>b.toString(16).padStart(2,'0')).join('')
+export async function thIssueTask(vault,cid,tests,password){
+ const c=thClient(vault,cid)
+ const list=[...new Set(tests)]
+ if(!list.length||list.length>60||!list.every(t=>thTestRe.test(t)&&c.assigned.includes(t)))thFail('Csak a kiosztott kérdőívekből adhatsz ki feladatot.')
+ const task={nonce:thNonce(),tests:list,issued:Date.now(),used:null,revoked:false}
+ const file=await thSealJson('task',TH_TASK_FORMAT,{nonce:task.nonce,code:c.code,tests:list,issued:task.issued},password)
+ c.tasks.push(task)
+ return file
+}
+export function thRevokeTask(vault,cid,nonce){
+ const t=thClient(vault,cid).tasks.find(x=>x.nonce===nonce)||thFail('Ismeretlen feladat.')
+ if(t.used)thFail('A feladatot már felhasználták.')
+ t.revoked=true
+}
+// Az ügyfél oldala: nincs tároló, a fájl megnyitása csak memóriában történik.
+export async function thOpenTask(file,password){
+ const d=await thOpenJson('task',TH_TASK_FORMAT,file,password)
+ if(!d||!thNonceRe.test(d.nonce)||!thValidCode(d.code)||!Array.isArray(d.tests)||!d.tests.length||d.tests.length>60||!d.tests.every(t=>typeof t==='string'&&thTestRe.test(t)))thFail('A feladatfájl hibás.')
+ return {nonce:d.nonce,code:d.code,tests:d.tests,issued:Number(d.issued)||0}
+}
+const thIsRec=x=>!!x&&typeof x==='object'&&!Array.isArray(x)
+export function thCleanResult(r,allowed){
+ if(!thIsRec(r)||typeof r.test!=='string'||!allowed.includes(r.test)||!thIsRec(r.d))thFail('A visszaadott eredmény hibás.')
+ const d={}
+ for(const [k,a] of Object.entries(r.d)){
+  if(!/^[A-Za-z0-9_-]{1,40}$/.test(k)||k in Object.prototype||!Array.isArray(a)||a.length!==4||typeof a[0]!=='string'||a[0].length>200||![a[1],a[2],a[3]].every(Number.isFinite)||!(a[2]<a[3])||a[1]<a[2]-.001||a[1]>a[3]+.001)thFail('A visszaadott eredmény hibás.')
+  d[k]=[a[0],a[1],a[2],a[3]]
+ }
+ if(!Object.keys(d).length||Object.keys(d).length>400)thFail('A visszaadott eredmény hibás.')
+ const crisis=Array.isArray(r.crisis)?[...new Set(r.crisis)].filter(k=>thCrisisKinds.includes(k)):[]
+ const out={test:r.test,d,h:typeof r.h==='string'?r.h.slice(0,2000):'',crisis}
+ if(r.ext!=null){
+  if(!thIsRec(r.ext)||JSON.stringify(r.ext).length>20000)thFail('A visszaadott eredmény hibás.')
+  out.ext=JSON.parse(JSON.stringify(r.ext))
+ }
+ const t=Number(r.time);out.time=Number.isFinite(t)&&t>0&&t<=Date.now()+864e5?t:Date.now()
+ return out
+}
+export async function thSealReturn(task,results,password){
+ if(!Array.isArray(results)||!results.length)thFail('Nincs visszaadható eredmény.')
+ const clean=results.map(r=>thCleanResult(r,task.tests))
+ return thSealJson('return',TH_RETURN_FORMAT,{nonce:task.nonce,code:task.code,results:clean},password)
+}
+export async function thImportReturn(vault,file,password){
+ const d=await thOpenJson('return',TH_RETURN_FORMAT,file,password)
+ if(!d||!thNonceRe.test(d.nonce)||!Array.isArray(d.results)||!d.results.length||d.results.length>60)thFail('A visszaadott fájl hibás.')
+ const c=Object.values(vault.clients).find(x=>x.tasks.some(t=>t.nonce===d.nonce))||thFail('Ehhez a fájlhoz nincs kiadott feladat ebben a tárolóban.')
+ const task=c.tasks.find(t=>t.nonce===d.nonce)
+ if(c.code.toLowerCase()!==String(d.code).toLowerCase())thFail('A fájl kódja nem egyezik a feladat ügyfelével.')
+ if(task.revoked)thFail('A feladatot visszavonták.')
+ if(task.used)thFail('Ezt a feladatot már felhasználták: egy feladat egyszer használható.')
+ const clean=d.results.map(r=>thCleanResult(r,task.tests))
+ for(const r of clean){
+  const id=thRecordResult(vault,c.id,r.test,{d:r.d,h:r.h,crisis:r.crisis,ext:r.ext})
+  const row=c.results.find(x=>x.id===id);row.time=r.time;row.via='file'
+ }
+ task.used=Date.now()
+ return {cid:c.id,count:clean.length,crisis:[...new Set(clean.flatMap(r=>r.crisis))]}
 }
 
 // Inaktivitási zárolás. A hívó köti be az eseményeket (touch), a lejáratkor onLock fut.

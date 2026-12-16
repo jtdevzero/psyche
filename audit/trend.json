@@ -827,10 +827,10 @@
    }
   },
   {
-   "sha": "e1ffbcc",
+   "sha": "1d3e360",
    "date": "2026-12-16",
-   "version": "10.21",
-   "title": "10.21 Technika: lusta fejezetbetöltés, app.mjs bontás, axe, éles ellenőrzés",
+   "version": "10.20",
+   "title": "10.20 Terapeutamód: feladatfájl, nyomtatható összefoglaló, próbavisszaállítás",
    "scales": 248,
    "tiers": {
     "A": {
@@ -872,12 +872,12 @@
     "en": {
      "chapters": 248,
      "tests": 59,
-     "uiKeys": 2174
+     "uiKeys": 2249
     },
     "de": {
      "chapters": 248,
      "tests": 59,
-     "uiKeys": 2174
+     "uiKeys": 2249
     }
    }
   }
@@ -925,12 +925,12 @@
    "en": {
     "chapters": 248,
     "tests": 59,
-    "uiKeys": 2174
+    "uiKeys": 2249
    },
    "de": {
     "chapters": 248,
     "tests": 59,
-    "uiKeys": 2174
+    "uiKeys": 2249
    }
   }
  }

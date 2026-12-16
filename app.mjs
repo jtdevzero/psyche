@@ -14,6 +14,7 @@ import {seal,unpack,mergeProfile,migrate7} from './backup.mjs'
 import {crisisKinds,crisisKindsOfRow,crisisBlock} from './src/features/crisis.mjs'
 import {tests} from './engine.mjs'
 import {therapistView} from './src/features/therapist.mjs'
+import {thTaskView} from './src/features/therapist-task.mjs'
 import {ensureTest,i18nLang} from './loader.mjs'
 import {startDomTranslation} from './src/core/i18n-dom.mjs'
 import {setChapterLang} from './src/features/chapter.mjs'
@@ -980,6 +981,7 @@ function route(){
  else if(view==='notes')notes(valid||id==='overview'||id==='week'||id==='course'?id:null)
  else if(view==='settings')settings()
  else if(view==='therapist')therapistView({main,parts:location.hash.slice(1).split('/'),tests,ensureTest,C,crisisKinds,crisisBlock,notice}).catch(e=>panel('<p>A terapeutamód nem nyitható meg: '+esc(e.message)+'</p><a href="#settings">← Beállítások</a>'))
+ else if(view==='thtask')thTaskView({main,tests,ensureTest,C,crisisKinds,crisisBlock}).catch(e=>panel('<p>A feladat nem nyitható meg: '+esc(e.message)+'</p><a href="#settings">← Beállítások</a>'))
  else if(view==='paths')routes()
  else if(view==='history')panel('<div class="row"><h2>Eredményeim</h2><a class="tag" href="#compare">Összehasonlítás →</a><a class="tag" href="#reports">Riport készítése →</a></div>'+Object.keys(state.drafts).map(card).join('')+(state.history.map(x=>`<a href="#result/${x.time}" class="card sp"><small>${stamp(x.time)}</small><h3>${esc(C[x.id].title)}</h3>${clean(x.h)} →</a>`).join('')||'<p>Itt találod majd a befejezett méréseidet.</p><a class="btn" href="#home">Tesztet választok</a>'))
  else home()
