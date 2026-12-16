@@ -215,4 +215,4 @@ Living under pressure is not yet a problem but a signal. If, however, you have b
 
 [kutatás] What we relied on: two studies on the link between frustration and depression (Pietrek et al., 2022; Heissel et al., 2023), the mixed profiles of satisfaction and frustration (Józefacka et al., 2026), and a meta-analysis of environmental support (Slemp et al., 2024). I did not find the publication by Chen et al. (2015) introducing the original scale in PubMed, so I do not cite it.
 
-What we do not know: we work with a local translation, without Hungarian validation or domestic norms. Four statements, our own bands. The studies used mostly measured at one point in time, so the direction is open. Not a diagnosis. If the pressure stays for a long time, seek professional help.
+What we do not know: we work with a local translation, without Hungarian validation or domestic norms. Four statements, our own bands. The studies we used mostly measured at a single point in time, so the direction is open. Not a diagnosis. If the pressure stays for a long time, seek professional help.
