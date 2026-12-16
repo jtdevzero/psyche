@@ -952,3 +952,13 @@ body main h1.state10-t{margin:0 0 8px;letter-spacing:normal;font-family:var(--ty
 .panel:has(.quiztools) :is(.row>a.tag,a.tag#reviewLink,.quiztools label){display:inline-flex;align-items:center;min-height:44px}
 .panel:has(.quiztools) .quiztools label{gap:8px}
 .panel:has(.quiztools) details>summary{min-height:44px;display:list-item;padding-block:10px}
+/* 10.65 · 14 napos útvonal és csoportosított menüoldalak: 44 px-es célpontok */
+.rt66-list{list-style:none;padding:0;margin:1rem 0;display:grid;gap:12px}
+.rt66-day{display:flex;gap:14px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.rt66-day p{margin:.3rem 0 .7rem}
+.rt66-next{border-color:var(--blue);border-width:2px}
+.rt66-done>div{opacity:.78}
+.rt66-go,.rt66 .tools :is(button,a){display:inline-flex;align-items:center;min-height:44px}
+.rt66-check{display:inline-flex;align-items:center;gap:8px;min-height:44px;min-width:44px;cursor:pointer}
+.rt66-check input{width:24px;height:24px}
+#main section.sp>h2,main>section.sp>h2{font-size:26px;margin:18px 0 8px}

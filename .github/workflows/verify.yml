@@ -43,6 +43,7 @@ jobs:
           node tests/timeline-test.mjs
           node tests/use-test.mjs
           node tests/csv-export-test.mjs
+          node tests/route-test.mjs
           node tests/backup-safety-test.mjs
           node tests/states-test.mjs
           node tests/reader-test.mjs
@@ -80,6 +81,7 @@ jobs:
           node tests/browser-reader-test.mjs
           node tests/browser-use-test.mjs
           node tests/browser-csv-test.mjs
+          node tests/browser-route-test.mjs
           node tests/browser-update-test.mjs
           node tests/browser-backup-safety-test.mjs
           node tests/browser-i18n-test.mjs

@@ -97,11 +97,13 @@ export function readProfile(file){
  if(file.log!=null){
   requireValid(record(file.log))
   for(const [key,x] of Object.entries(file.log)){
-   requireValid((/^(day|wheel|exercise|custom|checkin)-[0-9-]+$/.test(key)||KEY_RE.test(key)&&Object.hasOwn(catalog,key.slice(5).split('.')[0]))&&record(x)&&(moment(x.time)||key.startsWith('exercise-7-')&&Number.isSafeInteger(x.time)&&x.time>=-2209075200000&&x.time<=0)&&typeof x.text==='string'&&x.text.length<=8000&&Array.isArray(x.values)&&x.values.length<=30&&x.values.every(v=>Number.isInteger(v)&&v>=0&&v<=10))
+   requireValid((/^(day|wheel|exercise|custom|checkin|route)-[0-9-]+$/.test(key)||KEY_RE.test(key)&&Object.hasOwn(catalog,key.slice(5).split('.')[0]))&&record(x)&&(moment(x.time)||key.startsWith('exercise-7-')&&Number.isSafeInteger(x.time)&&x.time>=-2209075200000&&x.time<=0)&&typeof x.text==='string'&&x.text.length<=8000&&Array.isArray(x.values)&&x.values.length<=30&&x.values.every(v=>Number.isInteger(v)&&v>=0&&v<=10))
    requireValid(!key.startsWith('day-')||x.values.length===7)
    requireValid(!key.startsWith('wheel-')||x.values.length===8)
    requireValid(!key.startsWith('checkin-')||x.values.length===3)
-   if(key.startsWith('day-')||key.startsWith('wheel-')||key.startsWith('checkin-')){
+   // 10.65 · 14 napos útvonal: `route-ÉÉÉÉ-HH-NN` (kezdőnap), values = 14 elem (0 = nincs kész, 1 = kész), text = útvonal-azonosító
+   requireValid(!key.startsWith('route-')||x.values.length===14&&x.values.every(v=>v<=1)&&/^[a-z0-9]{1,12}$/.test(x.text))
+   if(key.startsWith('day-')||key.startsWith('wheel-')||key.startsWith('checkin-')||key.startsWith('route-')){
     const day=key.slice(key.indexOf('-')+1)
     requireValid(/^\d{4}-\d\d-\d\d$/.test(day)&&Number.isFinite(Date.parse(day))&&new Date(day).toISOString().slice(0,10)===day)
    }else if(key.startsWith('exercise-'))requireValid(/^exercise-(?:[0-9]|1\d)-\d+$/.test(key))
@@ -116,7 +118,13 @@ export function readProfile(file){
 function mergeLog(current={},incoming={}){
  const log={...incoming,...current}
  for(const k of Object.keys(log)){
-  if(!KEY_RE.test(k)||!incoming[k]||!current[k])continue
+  if(!incoming[k]||!current[k])continue
+  if(k.startsWith('route-')){
+   // a két oldal kész napjai egyesülnek
+   log[k]={time:Math.max(current[k].time,incoming[k].time),text:current[k].text,values:current[k].values.map((v,i)=>Math.max(v,incoming[k].values[i]||0))}
+   continue
+  }
+  if(!KEY_RE.test(k))continue
   const a=parseProgress(current[k].text),b=parseProgress(incoming[k].text)
   log[k]={time:Math.max(current[k].time,incoming[k].time),text:fmtProgress({s:new Set([...a.s,...b.s]),e:new Set([...a.e,...b.e])}),values:[]}
  }

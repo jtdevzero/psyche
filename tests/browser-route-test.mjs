@@ -1,0 +1,80 @@
+// 10.65 · 14 napos útvonal és a csoportosított menüoldalak (Fejlődés, Továbbiak) valódi böngészőben.
+// Lefedi: üres állapot, indítás, kipipálás, újratöltés utáni megmaradás, mentés-visszaállítás (régi, `route` nélküli mentés is),
+// 44 px-es célpontok, a menüből elérhető nézetek (2 kattintás), régi hash-ek, lusta modul, hálózat nélküliség. Csak fiktív adat.
+import assert from 'node:assert/strict'
+import {readFile} from 'node:fs/promises'
+import {startServer,launch,root} from './lib-browser.mjs'
+const old=JSON.parse(await readFile(root+'tests/fixtures/old-saves/v-10.8.json','utf8'))
+const srv=await startServer(),browser=await launch()
+const ctx=await browser.newContext({viewport:{width:390,height:800},acceptDownloads:true}),page=await ctx.newPage()
+const errors=[],net=[];page.on('pageerror',e=>errors.push(String(e)));page.on('request',r=>net.push(r.url()));page.on('dialog',d=>d.accept())
+const restore=async file=>{
+ await page.goto(srv.url+'#settings');await page.waitForSelector('#inspect')
+ await page.setInputFiles('#backupFile',{name:'t.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(file))})
+ await page.click('#inspect');await page.waitForSelector('#apply');await page.click('#apply')
+ await page.waitForFunction(()=>document.querySelector('#msg').textContent.includes('frissült'))
+}
+const exported=async()=>{
+ await page.goto(srv.url+'#settings');await page.reload();await page.waitForSelector('#export')
+ const [dl]=await Promise.all([page.waitForEvent('download'),page.click('#export')])
+ return JSON.parse(await readFile(await dl.path(),'utf8'))
+}
+const small=sel=>page.evaluate(s=>[...document.querySelectorAll(s)].map(e=>e.getBoundingClientRect()).filter(r=>r.width&&r.height&&r.height<43.5).length,sel)
+try{
+ // régi mentés (nincs `route` kulcs) betöltése, majd az útvonal üres állapota
+ await restore(old)
+ const before=await exported();assert.ok(before.log&&!Object.keys(before.log).some(k=>k.startsWith('route-')),'a régi mentésben nincs route kulcs')
+ const t0=net.length
+ await page.goto(srv.url+'#route');await page.waitForSelector('#rt66start')
+ assert.ok(net.slice(t0).some(u=>/use-route\.mjs$/.test(u)),'a modul lustán töltődik')
+ assert.equal(await small('.rt66 button,.rt66 a.btn'),0,'44 px-es célpontok az üres állapotban')
+ await page.click('#rt66start');await page.waitForSelector('.rt66-day')
+ assert.equal(await page.locator('.rt66-day').count(),14)
+ assert.ok((await page.locator('.rt66 .tag').first().innerText()).includes('0 / 14'))
+ // kipipálás: az 1. és 3. nap
+ await page.locator('.rt66-check input[data-i="0"]').check();await page.locator('.rt66-check input[data-i="2"]').check()
+ assert.ok((await page.locator('.rt66 .tag').first().innerText()).includes('2 / 14'))
+ assert.equal(await page.locator('.rt66-next').count(),1);assert.ok((await page.locator('.rt66-next').innerText()).includes('2. nap'),'a következő a kihagyott 2. nap')
+ assert.equal(await small('.rt66 .rt66-go,.rt66 .rt66-check,.rt66 button'),0,'44 px-es célpontok a listában')
+ // újratöltés után megmarad
+ await page.reload();await page.waitForSelector('.rt66-day')
+ assert.equal(await page.locator('.rt66-check input:checked').count(),2)
+ // mentésben benne van, a régi napló kulcsai sértetlenek
+ const saved=await exported();const rk=Object.keys(saved.log).filter(k=>k.startsWith('route-'));assert.equal(rk.length,1)
+ assert.deepEqual(saved.log[rk[0]].values.map((v,i)=>v?i:-1).filter(i=>i>=0),[0,2]);assert.equal(saved.log[rk[0]].values.length,14)
+ for(const k of Object.keys(old.log))assert.deepEqual(saved.log[k],old.log[k],'régi napló-kulcs változatlan: '+k)
+ assert.equal(saved.history.length,old.history.length);assert.equal(saved.notes.length,old.notes.length)
+ // visszaállítás a saját mentésből (üres tárolóra) veszteségmentes
+ const ctx2=await browser.newContext({viewport:{width:390,height:800},acceptDownloads:true});const p0=page;
+ const page2=await ctx2.newPage();page2.on('pageerror',e=>errors.push(String(e)))
+ await page2.goto(srv.url+'#settings');await page2.waitForSelector('#inspect')
+ await page2.setInputFiles('#backupFile',{name:'t.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(saved))})
+ await page2.click('#inspect');await page2.waitForSelector('#apply');await page2.click('#apply')
+ await page2.waitForFunction(()=>document.querySelector('#msg').textContent.includes('frissült'))
+ await page2.goto(srv.url+'#route');await page2.waitForSelector('.rt66-day');assert.equal(await page2.locator('.rt66-check input:checked').count(),2,'visszaállítás után megmaradt')
+ await ctx2.close()
+ // menüoldalak: csoportok, minden link érvényes nézet, a páros nézetek és az útvonal elérhető
+ const need={growth:['#route','#partners','#duo','#checkin','#day','#timeline','#journal6','#paths','#plan6/0','#program','#reflect6','#training','#progress','#series','#wheel','#periods','#exercise','#notes','#reminders','#focus','#month','#profile'],
+  more:['#partners','#duo','#settings','#reports','#history','#compare','#library','#quality','#audit','#search','#map','#center','#intro','#card','#books','#patterns']}
+ for(const [view,must] of Object.entries(need)){
+  await page.goto(srv.url+'#'+view);await page.waitForSelector('main .sp h2')
+  const links=await page.$$eval('main .grid a.card',as=>as.map(a=>a.getAttribute('href')))
+  for(const h of must)assert.ok(links.includes(h)||await page.locator('main a[href="'+h+'"]').count(),view+': hiányzik a menüpont '+h)
+  assert.ok(await page.locator('main .sp h2').count()>=5-(view==='more'?0:0),view+': legalább 5 csoport')
+  assert.equal(await small('main .grid a.card'),0,view+': 44 px-es kártyák')
+  assert.equal(new Set(links).size,links.length,view+': nincs ismétlődő menüpont')
+  // 2 kattintás: minden menüpont érvényes nézetre visz (nincs „nincs ilyen nézet”)
+  for(const h of links){
+   await page.goto(srv.url+h);await page.waitForSelector('main h1,main h2',{timeout:10000})
+   assert.equal(await page.locator('.state10[data-state="noView"]').count(),0,view+' → '+h+': nincs ilyen nézet')
+  }
+ }
+ // a régi hash-ek továbbra is működnek
+ for(const h of ['partners','duo','journal6','paths','books','patterns','focus','training'])
+  {await page.goto(srv.url+'#'+h);await page.waitForSelector('main h1');assert.equal(await page.locator('.state10[data-state="noView"]').count(),0,'régi útvonal: '+h)}
+ // a Hol kezdjem oldalról is elérhető
+ await page.goto(srv.url+'#start');await page.waitForSelector('.start10s');assert.ok(await page.locator('a[href="#route"]').count())
+ assert.ok(!net.some(u=>!u.startsWith(srv.url)&&!u.startsWith('blob:')&&!u.startsWith('data:')),'nincs külső kérés')
+ assert.deepEqual(errors,[],errors.join(' | '))
+ console.log('OK 14 napos útvonal: üres állapot, indítás, kipipálás, mentés-visszaállítás, régi mentés, menüoldalak, 44 px')
+}finally{await browser.close();srv.close()}
