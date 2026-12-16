@@ -56,6 +56,10 @@ try{
   await measure('.board10 .lolli10 b','.board10 .dom-row10 b','.board10 .lolli10-name','.board10 .lolli10 small','.board10 .domain10 h4 span','.tp10 figcaption','.hl10 small')
   await open('result/1765000100000','.radar10 svg')
   assert.ok(await page.locator('.radar10 table.sr').count()===1,'szöveges alternatíva')
+  // 10.60: a radarcímkék olvasható méretűek (>= 12 px megjelenítve) és nem lógnak ki az ábrából
+  const rl=await page.locator('.radar10 svg').evaluate(svg=>{const k=svg.getBoundingClientRect().width/svg.viewBox.baseVal.width,box=svg.getBoundingClientRect();let out=0;for(const t of svg.querySelectorAll('.rl10')){const r=t.getBoundingClientRect();if(r.left<box.left-1||r.right>box.right+1)out++}return {px:parseFloat(getComputedStyle(svg.querySelector('.rl10')).fontSize)*k,out}})
+  assert.ok(rl.px>=12,width+': radarcímke '+rl.px.toFixed(1)+' px')
+  assert.equal(rl.out,0,width+': radarcímke kilóg')
   await open('result/1765000200000','.attach10 svg')
   await open('chapter9/ysq/ed','.md10root')
   assert.ok(await page.locator('.net10 a.nn10').count()>=2,'kapcsolati háló')

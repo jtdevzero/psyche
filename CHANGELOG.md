@@ -2,6 +2,14 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.60 – Hozzáférhetőség: billentyűzetes kérdőív, radarcímkék (2026-12-16)
+
+- **Kérdőívkitöltés billentyűzetről:** a válaszlehetőségek valódi rádiócsoportot alkotnak (`role="radiogroup"`, `role="radio"`, `aria-checked`, gördülő `tabindex`): kérdésenként egy Tab-megálló, a nyilak (↑ ↓ ← →) körbe lépnek, a nyíl nem választ, az Enter/szóköz választ. A mentett válasz (index) és a pontozás változatlan; a számjegyes gyorsbillentyűk és az automatikus továbblépés megmaradt. A korábbi WHO-5 mérés (`docs/AUDIT-ESZKOZOK.md` 5. hiba): 89 Tab.
+- **Radarcímkék:** a címkeméret `--radar-label` / `--radar-value` tokenné vált a `style.css`-ben, nézetszélesség szerint; a viewBox szélesebb (`-50 5 620 440`), hogy a nagyobb címke ne lógjon ki. A mért megjelenített méret 320 px és 1280 px nézeten is legalább 12 px (a korábbi mérés: 10,8 px mobilon). A profil `spider` ábra sorszámjelölése 12-ről 16 egységre nőtt.
+- **Célpontméret:** a kérdőívnézet hivatkozásai, az automatikus továbblépés felirata és az összecsukók legalább 44 px magasak.
+- **Tesztek:** új `tests/browser-radiogroup-test.mjs`; a `tests/browser-result-test.mjs` a radarcímke méretét és kilógását is vizsgálja.
+- **Nem változott:** pontozás, mentésformátum, krízisblokk.
+
 ## 10.58 – Eredményszövegek en/de: teljes lefedettség (2026-12-16)
 
 - 10.44-A beolvasztva (22 kérdőív), és a hiányzó 411 felületi szöveg (MSPSS, RRS, WFC, IUS-12, ECR-RS, PSWQ, CSI, SCCS) lefordítva en és de nyelvre: az eredményoldal 67/67 kérdőívnél teljes.
