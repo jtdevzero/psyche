@@ -20,7 +20,7 @@ const ref8=k=>{
  const url=src.startsWith('https:')?src:'https://pubmed.ncbi.nlm.nih.gov/'+src+'/'
  return '<p class="ref8"><small>'+html8(type)+'</small><br><a href="'+url+'" target="_blank" rel="noopener noreferrer">'+html8(author)+' ↗</a></p>'
 }
-const lenses8={
+export const lenses8={
  schema:['Sématerápia','Milyen visszatérő jelentést kap a helyzet?','Ha az első gondolatod igaz lenne, milyen támogatás vagy határ hiányozna? Figyeld meg azt is, mikor nem jelenik meg ez a várakozás.','schema'],
  attach:['Kötődéselmélet','Hogyan változik a közelség iránti igényed?','Különítsd el a kapcsolatban tapasztalt tényleges viselkedést és a várakozásodat. Miből ismernéd fel az elérhető támogatást?','attach'],
  cbt:['Kognitív viselkedéses nézőpont','Mi a megfigyelés, és mit tettél hozzá gondolatban?','Keress egy részletet, amely alátámasztja az értelmezésedet, és egy másikat, amely árnyalja. Fogalmazz olyan mondatot, amely mindkettőt tartalmazza.','cbt'],
@@ -36,8 +36,8 @@ const perspectives8=src=>(frameworks8[src]||['cbt','act']).map(k=>{
  const [name,title,body,source]=lenses8[k]
  return '<details class="lens8"><summary>'+name+'</summary><h4>'+title+'</h4><p>'+body+'</p>'+ref8(source)+'</details>'
 }).join('')
-const stages8=['Mi történt?','Belső mondat','Érzés és testi élmény','Mit teszek?','Mi következhet ebből?','Hol lehet változtatni?']
-const guide8=['Mi az a részlet, amelyet két jelenlévő is ugyanúgy írna le?','Mi szól a gondolat mellett és mi árnyalja?','Milyen érzést tudsz megnevezni? Van olyan testi jel, amelyet észrevettél?','Milyen célt szolgált a reakció abban a pillanatban?','Mi lett könnyebb rögtön, és mi maradt megoldatlan később?','Mi az a legkisebb másik válasz, amely kényelmes és biztonságos lenne?']
+export const stages8=['Mi történt?','Belső mondat','Érzés és testi élmény','Mit teszek?','Mi következhet ebből?','Hol lehet változtatni?']
+export const guide8=['Mi az a részlet, amelyet két jelenlévő is ugyanúgy írna le?','Mi szól a gondolat mellett és mi árnyalja?','Milyen érzést tudsz megnevezni? Van olyan testi jel, amelyet észrevettél?','Milyen célt szolgált a reakció abban a pillanatban?','Mi lett könnyebb rögtön, és mi maradt megoldatlan később?','Mi az a legkisebb másik válasz, amely kényelmes és biztonságos lenne?']
 export const articleCount8=Object.keys(cases8).length+Object.keys(fieldScenes).length+concepts8.length
 const casesFor8=(id,key)=>schemaCases8[id+'.'+key]||cases8[id]
 const questionsFor8=(id,key)=>probes8[id+'.'+key]||schemaProbes8[id+'.'+key]

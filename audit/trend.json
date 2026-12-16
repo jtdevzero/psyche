@@ -935,6 +935,61 @@
      "uiKeys": 2208
     }
    }
+  },
+  {
+   "sha": "07fbf67",
+   "date": "2026-12-16",
+   "version": "10.34",
+   "title": "Merge origin/main in feat/10.34-kerdoivek-2",
+   "scales": 255,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 165,
+     "meetMinimum": 165,
+     "avgDeep": 1636,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 35,
+     "meetMinimum": 35,
+     "avgDeep": 1435,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 255,
+   "coveragePct": 100,
+   "totalWords": 500307,
+   "uniqueWords": 467688,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 255,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 673,
+    "mismatched": 0,
+    "notRun": 1
+   },
+   "chaptersWithAllSourcesVerified": 247,
+   "translation": {
+    "huTests": 62,
+    "en": {
+     "chapters": 255,
+     "tests": 62,
+     "uiKeys": 2585
+    },
+    "de": {
+     "chapters": 255,
+     "tests": 62,
+     "uiKeys": 2585
+    }
+   }
   }
  ],
  "current": {
