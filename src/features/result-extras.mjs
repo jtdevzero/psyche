@@ -129,7 +129,7 @@ export function recommendation(r,getChapter,priorCount=0){
 }
 export function recommendationCard(rec,id){
  if(!rec)return ''
- return `<section class="rec10" aria-label="Gyakorlat a legerősebb jelzéshez"><span class="tag">GYAKORLAT A LEGMAGASABB SKÁLÁHOZ</span><h3>${esc19a(rec.title)}</h3><p class="rec10-for">Ehhez a skálához: <b>${esc19a(rec.label)}</b> · fejezet: ${esc19a(rec.chapterTitle)} · ${rec.index+1}. a ${rec.total} gyakorlatból</p>
+ return `<section class="rec10" aria-label="Gyakorlat a legerősebb jelzéshez"><span class="tag">GYAKORLAT A LEGMAGASABB SKÁLÁHOZ</span><h3>${esc19a(rec.title)}</h3><p class="rec10-for">Ehhez a skálához: <b>${esc19a(rec.label)}</b> · fejezet: <span>${esc19a(rec.chapterTitle)}</span> · <span>${rec.index+1}. a ${rec.total} gyakorlatból</span></p>
  ${rec.meta?`<p class="rec10-meta">${inline19a(rec.meta)}</p>`:''}${rec.body?`<p>${inline19a(rec.body)}</p>`:''}${rec.safety?`<p class="rec10-safe">${inline19a(rec.safety)}</p>`:''}
  <p class="rec10-note">Ez nem terápia és nem diagnózis. Ha a gyakorlat nyugtalanító érzést kelt, hagyd abba, és beszélj egy bizalmas emberrel vagy szakemberrel.</p>
  <div class="tools"><a class="btn" href="#chapter9/${esc19a(id)}/${esc19a(rec.key)}">A teljes fejezet és a többi gyakorlat →</a><a class="tag" href="#notes/${esc19a(id)}">Feljegyzem a naplóban →</a></div></section>`

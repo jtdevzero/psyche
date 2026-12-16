@@ -1,7 +1,9 @@
 // 10.40 · Használat a valódi alkalmazásban: bevezető (első indítás, kihagyás, újranyitás), haladás (üres és teli), globális kereső (ékezet nélkül, billentyűvel, lusta fejezetszöveg).
 import assert from 'node:assert/strict'
-import {startServer,launch} from './lib-browser.mjs'
+import {chromium} from 'playwright'
+import {startServer} from './lib-server.mjs'
 import {seedFile,T0} from './lib-routes.mjs'
+const launch=async()=>{try{return await chromium.launch({channel:'chrome'})}catch{return await chromium.launch()}}
 const srv=await startServer(),browser=await launch(),url=srv.url
 const errors=[]
 const fresh=async(theme='porcelain',width=390)=>{

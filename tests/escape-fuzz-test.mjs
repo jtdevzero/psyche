@@ -9,7 +9,7 @@ import {readFile} from 'node:fs/promises'
 import {fileURLToPath} from 'node:url'
 import {thEmpty,thAddClient,thAddSession,thRecordResult,thExportClient} from '../src/core/therapist.mjs'
 const root=fileURLToPath(new URL('..',import.meta.url))
-const mime={mjs:'text/javascript',js:'text/javascript',css:'text/css',html:'text/html',png:'image/png',svg:'image/svg+xml',ttf:'font/ttf',webmanifest:'application/manifest+json'}
+const mime={mjs:'text/javascript',js:'text/javascript',css:'text/css',html:'text/html',png:'image/png',svg:'image/svg+xml',ttf:'font/ttf',woff2:'font/woff2',webmanifest:'application/manifest+json'}
 // 0. CSP és referrer minden kiszolgált HTML-ben (index.html, és ha már legenerálták, a PSYCHE.html is)
 for(const f of ['index.html','PSYCHE.html']){
  let html;try{html=await readFile(root+f,'utf8')}catch{if(f==='index.html')throw Error('nincs index.html');console.log('(nincs '+f+', kihagyva)');continue}
