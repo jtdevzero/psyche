@@ -2,6 +2,13 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.60 – Hozzáférhetőség: billentyűzetes kérdőív, radarcímkék (2026-12-16)
+
+- **Kérdőívkitöltés billentyűzetről:** a válaszlehetőségek valódi rádiócsoportot alkotnak (`role="radiogroup"`, `role="radio"`, `aria-checked`, gördülő `tabindex`): kérdésenként egy Tab-megálló, a nyilak (↑ ↓ ← →) körbe lépnek, a nyíl nem választ, az Enter/szóköz választ. A mentett válasz (index) és a pontozás változatlan; a számjegyes gyorsbillentyűk és az automatikus továbblépés megmaradt. A korábbi WHO-5 mérés (`docs/AUDIT-ESZKOZOK.md` 5. hiba): 89 Tab.
+- **Radarcímkék:** a címkeméret `--radar-label` / `--radar-value` tokenné vált a `style.css`-ben, nézetszélesség szerint; a viewBox szélesebb (`-50 5 620 440`), hogy a nagyobb címke ne lógjon ki. A mért megjelenített méret 320 px és 1280 px nézeten is legalább 12 px (a korábbi mérés: 10,8 px mobilon). A profil `spider` ábra sorszámjelölése 12-ről 16 egységre nőtt.
+- **Célpontméret:** a kérdőívnézet hivatkozásai, az automatikus továbblépés felirata és az összecsukók legalább 44 px magasak.
+- **Tesztek:** új `tests/browser-radiogroup-test.mjs`; a `tests/browser-result-test.mjs` a radarcímke méretét és kilógását is vizsgálja.
+- **Nem változott:** pontozás, mentésformátum, krízisblokk.
 ## 10.59 – Forrásjegyzék lusta betöltése (2026-12-16)
 
 - A `src/generated/sources.mjs` (148 KB) kikerült az indulási importgráfból; a forrásokat használó nézetek (Tudástár, Enciklopédia, Szakirodalom, fejezet, olvasó, Saját könyv) előbb betöltik (`src/core/sources.mjs`, `loadSources`). A megjelenés, a hivatkozások és a régi hash-útvonalak változatlanok.
