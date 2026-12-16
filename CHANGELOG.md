@@ -5,7 +5,7 @@ A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnapló
 ## 10.25 – Eredményszövegek angolul és németül (2026-12-16)
 
 - **Eredményoldalak:** új `content/i18n/<nyelv>/results.json` szótár (kulcs = magyar szöveg, `{n}` minta), a futásidejű DOM-fordító a felületi szótár mellett ezt is használja; a tizedes vesszős szám egy `{n}`, angolul ponttal; a dátum angolul és németül számokból áll. Hiányzó fordításnál magyar a tartalék, a bundle magyar marad.
-- **Gyűjtés:** `tools/i18n-harvest-results.mjs` fiktív válaszkészletekből (10 minta/kérdőív, részeredmény, profil, összehasonlítás) 2922 magyar eredményszöveget gyűjt; az `audit/i18n-results.json` kérdőívenként tárolja, mely szövegek tartoznak hozzá.
+- **Gyűjtés:** `tools/i18n-harvest-results.mjs` fiktív válaszkészletekből (10 minta/kérdőív, részeredmény, profil, összehasonlítás) 4278 magyar eredményszöveget gyűjt; az `audit/i18n-results.json` kérdőívenként tárolja, mely szövegek tartoznak hozzá.
 - **Lefedettség (`node tools/i18n-check.mjs`):** 16/59 kérdőív eredményszövege teljes mindkét nyelven (PHQ-9, GAD-7, YSQ, Big Five, AUDIT, WHO-5, PSS-10, RSES, SWLS, GSE, UCLA, SCI, Epworth, LOT-R, BRS, MAAS); az általános oldalak (előzmények, összehasonlítás, riport) 205/205; összesen en 1045, de 1047 a 2922 szövegből.
 - **Krízisblokk:** kétnyelvű, a 116-123 „(Hungary)” / „(Ungarn)” jelöléssel, a 112 és „helyi segélyhívó (az EU-ban 112)” mondattal; módszer sehol; a blokk egyik nyelven sem kapcsolható ki, a pontozás és a küszöbök nem változtak.
 - **Hiba javítva:** az azonos szövegű fordítás végtelen DOM-frissítési hurkot okozott volna; a mezők `placeholder` és `aria-label` tulajdonsága is fordítódik.
