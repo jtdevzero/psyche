@@ -2,6 +2,13 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.46 – Jelenetek (scenes) prose-csoport fordítása en/de nyelvre (2026-12-16)
+
+- **Fordítás:** `content/i18n/en/prose/scenes.json` és `content/i18n/de/prose/scenes.json`: 952/952 szöveg, 6361/6361 szó nyelvenként (`node tools/i18n-prose-check.mjs --strict`). Rövid helyzetleírások, párbeszéd-mondatminták, gyakorlatindítók és skálacímkék; a címkék ott, ahol a kérdőív-fordításban (`tests/`, `ui.json`, `results.json`) már van megfelelő, annak szövegét használják (93 szöveg), a többi új.
+- **Hangnem:** en „you”, de „du”; a jelenetek fiktív, feltételes példák, diagnózis és biztos gyermekkori esemény nélkül; a `{n}` helyőrzők és számok változatlanok.
+- **Gépi támogatású fordítás, anyanyelvi átnézés nincs.** Szakmai és nyelvi átnézés hiányzik.
+- **Technika:** a csoport már szerepelt a `PROSE_GROUPS` jegyzékben (lusta betöltés a `src/core/i18n-dom.mjs`-ben, előtöltés a `src/core/lang-cache.mjs`-ben), kódváltozás és új kérés nincs; a magyar nyelvű induló kérésszám és a főcsomag mérete nem változik. Fájlméret: ~104 KB, gzip ~38 KB nyelvenként (csak en/de nyelven, lustán töltődik).
+
 ## 10.40 – Használat: bevezető, haladás, globális keresés (2026-12-16)
 
 - **Bevezető:** első indításkor a kezdőlapon (`#today`) egy rövid, kihagyható, 4 lépéses kártya: mi ez, az adat nálad marad, ez nem diagnózis, segítség (116-123, 112) és hol kezdj. Csak akkor jelenik meg, ha a profil üres (nincs mérés, jegyzet, piszkozat). Újranyitható a Beállításokból és a „Továbbiak” oldalról (`#intro`).
