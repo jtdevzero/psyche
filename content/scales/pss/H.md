@@ -79,7 +79,7 @@ A magas érték jelzi, hogy észleled a túlterhelést, és hogy fontos lenne v�
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A teljes tartomány 0–24. A sávokat az oldal húzta meg a tételátlag 1,5-es és 2,5-es értékénél, publikált klinikai határról nincs szó.
+A teljes tartomány 0–24. A sávok helyi megállapodások, nem validált sávok: a tételátlag 1,5-es és 2,5-es értékénél húzódnak, publikált klinikai határról nincs szó.
 
 **Alacsony (0–8).** Az elmúlt hónapban többnyire úgy érezted, hogy a dolgok kézben vannak. **Közepes (9–14).** Voltak helyzetek, amikor kicsúszott az irányítás, és voltak, amikor nem; érdemes megnézni, melyek voltak azok. **Magas (15–24).** Gyakran vagy majdnem mindig úgy éltél meg dolgokat, mintha nem tudnál rajtuk fogni. Ez nem ítélet; ha hetek óta tart, érdemes beszélni valakivel.
 
@@ -157,4 +157,4 @@ Egy-két hétnyi hajtás még elfér az életben. Ha azonban romlik az alvásod 
 
 [kutatás] Az eredeti skála Cohen és mtsai (1983) munkája. A PSS-10 tehetetlenség-felének felépítését Koğar és Koğar (2024), Schneider és mtsai (2020) és Bastianon és mtsai (2020) elemezte. Az áttekintések szerint a PSS-10 mutatói jobbak a tizennégy tételes változaténál, ám a vizsgálatok többsége egyetemistákat és dolgozókat vont be (Lee, 2012), a fordítások megbízhatósága pedig nyelvtől és mintától függően ingadozik (Milo és mtsai, 2025). A tanult tehetetlenség elméleti hátterét Abramson és mtsai (1978) és Maier és Seligman (2016) adja, a gondolkodási teljesítménnyel való kapcsolatot Korten és mtsai (2017) vizsgálták.
 
-Még nincs magyar normaadat, nincs validálva a fordításunk, és szakember sem olvasta át. A sávokat az oldal jelölte ki. A pontszám nem diagnózis, és a jövőbeli viselkedésedre sem jósol.
+Még nincs magyar normaadat, nincs validálva a fordításunk, és szakember sem olvasta át. A sávok helyi megállapodások, nem validált sávok. A pontszám nem diagnózis, és a jövőbeli viselkedésedre sem jósol.

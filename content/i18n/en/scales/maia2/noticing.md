@@ -69,7 +69,7 @@ Noticing gets worse with long screen time, before a deadline, with lack of sleep
 
 ## Low, medium and high score {d}
 
-The band limits are set by this interface for reading; they are not published clinical cut-offs, and there is no norm data for the Hungarian version.
+The band limits are local agreements to ease reading; they are not published clinical cut-offs, and there is no norm data for the Hungarian version.
 
 **Low (below 2.0).** You rarely notice bodily signals, or rarely think about them. There may be few of them, or your attention may be elsewhere. **Medium (2.0–3.5).** You notice them from time to time, mainly with a stronger signal or in a quiet moment. **High (above 3.5).** You often follow bodily signals. This is an advantage if it does not go together with worry; if it does, look at the Not-Worrying result.
 

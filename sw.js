@@ -1,4 +1,4 @@
-const cacheName='psyche-static-b663c1a49afc'
+const cacheName='psyche-static-715183770bd7'
 const assets=[
   "./",
   "./index.html",
@@ -17,8 +17,75 @@ const assets=[
   "./src/core/text.mjs",
   "./src/core/i18n.mjs",
   "./src/core/i18n-dom.mjs",
+  "./src/core/lang-cache.mjs",
+  "./src/core/dom.mjs",
+  "./src/core/format.mjs",
+  "./src/features/tables.mjs",
+  "./src/ui/charts.mjs",
+  "./src/features/report-book.mjs",
+  "./src/features/settings.mjs",
+  "./src/features/fragments.mjs",
   "./src/generated/sources.mjs",
   "./src/generated/chapters.mjs",
+  "./src/generated/ch-apo.mjs",
+  "./src/generated/ch-asrs.mjs",
+  "./src/generated/ch-audit.mjs",
+  "./src/generated/ch-bas.mjs",
+  "./src/generated/ch-bf.mjs",
+  "./src/generated/ch-bfne.mjs",
+  "./src/generated/ch-bpns.mjs",
+  "./src/generated/ch-brs.mjs",
+  "./src/generated/ch-bscs.mjs",
+  "./src/generated/ch-cbi.mjs",
+  "./src/generated/ch-ders.mjs",
+  "./src/generated/ch-des.mjs",
+  "./src/generated/ch-ecr.mjs",
+  "./src/generated/ch-ess.mjs",
+  "./src/generated/ch-ft.mjs",
+  "./src/generated/ch-fti.mjs",
+  "./src/generated/ch-gad7.mjs",
+  "./src/generated/ch-gott.mjs",
+  "./src/generated/ch-gq6.mjs",
+  "./src/generated/ch-grit.mjs",
+  "./src/generated/ch-gse.mjs",
+  "./src/generated/ch-iief.mjs",
+  "./src/generated/ch-imago.mjs",
+  "./src/generated/ch-ips.mjs",
+  "./src/generated/ch-kolbe.mjs",
+  "./src/generated/ch-kotodes.mjs",
+  "./src/generated/ch-las.mjs",
+  "./src/generated/ch-lotr.mjs",
+  "./src/generated/ch-love.mjs",
+  "./src/generated/ch-maas.mjs",
+  "./src/generated/ch-maia2.mjs",
+  "./src/generated/ch-meq.mjs",
+  "./src/generated/ch-mlq.mjs",
+  "./src/generated/ch-nsss.mjs",
+  "./src/generated/ch-obgy.mjs",
+  "./src/generated/ch-pedt.mjs",
+  "./src/generated/ch-phq9.mjs",
+  "./src/generated/ch-pss.mjs",
+  "./src/generated/ch-pulse.mjs",
+  "./src/generated/ch-pvq.mjs",
+  "./src/generated/ch-rses.mjs",
+  "./src/generated/ch-saps.mjs",
+  "./src/generated/ch-saq.mjs",
+  "./src/generated/ch-sas.mjs",
+  "./src/generated/ch-sci.mjs",
+  "./src/generated/ch-scs.mjs",
+  "./src/generated/ch-sdi.mjs",
+  "./src/generated/ch-sisses.mjs",
+  "./src/generated/ch-smi.mjs",
+  "./src/generated/ch-ssss.mjs",
+  "./src/generated/ch-swls.mjs",
+  "./src/generated/ch-tas.mjs",
+  "./src/generated/ch-tfeq.mjs",
+  "./src/generated/ch-tki.mjs",
+  "./src/generated/ch-ucla.mjs",
+  "./src/generated/ch-uwes.mjs",
+  "./src/generated/ch-via.mjs",
+  "./src/generated/ch-who5.mjs",
+  "./src/generated/ch-ysq.mjs",
   "./dm-sans.ttf",
   "./resource6.mjs",
   "./src/ui/result-board.mjs",
@@ -84,10 +151,26 @@ self.addEventListener('activate',e=>e.waitUntil((async()=>{
  for(const key of await caches.keys())if(key.startsWith('psyche-static-')&&key!==cacheName)await caches.delete(key)
  await self.clients.claim()
 })()))
+// Az angol és német fordítások (fejezetcsomagok, kérdőív-fordítások, felület) nincsenek az előre töltött listában:
+// az első használatkor kerülnek a gyorsítótárba, utána offline is elérhetők. Az app a nyelvváltás után előtölti őket.
+// külön gyorsítótár: a fájlverzió-váltás (új cacheName) nem törli a letöltött nyelveket, és a hálózaton elért fájl mindig felülírja a régit
+const langCache='psyche-lang'
+const runtime=/\/(src\/generated\/ch-(en|de)-[a-z0-9]+\.mjs|content\/i18n\/(en|de)\/(ui|tests\/[a-z0-9]+)\.json)$/
 self.addEventListener('fetch',e=>{
  const url=new URL(e.request.url)
  url.hash=''
  if(e.request.mode==='navigate'&&url.origin===self.location.origin&&url.pathname===new URL(self.registration.scope).pathname)url.search=''
+ if(e.request.method==='GET'&&url.origin===self.location.origin&&runtime.test(url.pathname)){
+  e.respondWith((async()=>{
+   const cache=await caches.open(langCache)
+   try{
+    const response=await fetch(e.request)
+    if(response.ok)cache.put(url.href,response.clone())
+    return response.ok?response:(await cache.match(url.href)||response)
+   }catch{return await cache.match(url.href)||Response.error()}
+  })())
+  return
+ }
  if(e.request.method!=='GET'||!urls.has(url.href))return
  e.respondWith((async()=>{
   const cache=await caches.open(cacheName)

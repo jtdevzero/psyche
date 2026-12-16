@@ -67,7 +67,7 @@ At night, in a lonely situation, after news about an illness, while waiting befo
 
 ## Low, medium and high score {d}
 
-After reversing the three items, a higher number indicates less worry. The band limits were drawn for this interface and cannot be quoted as clinical values.
+After reversing the three items, a higher number indicates less worry. The band limits are local agreements, not validated bands, and cannot be quoted as clinical values.
 
 **Low (below 2.0).** Bodily signals often upset you, and you find it hard to let go of them. **Medium (2.0–3.5).** With some signals you are calm, with others not; it is worth observing which are the exceptions. **High (above 3.5).** You mostly bear unpleasant sensations calmly. If you also avoid a medical symptom, the absence of worry is not necessarily calm.
 

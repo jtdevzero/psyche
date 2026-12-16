@@ -14,7 +14,7 @@ const rbShare=(v,min,max)=>Math.max(0,Math.min(1,(v-min)/(max-min)))
 function rbRow(key,[label,v,min,max],prior,index){
  const same=prior&&prior[0]===label&&prior[2]===min&&prior[3]===max
  const p=rbShare(v,min,max)*100
- return `<li><button class="lolli10" data-open6="${rbEsc(key)}" aria-label="${rbEsc(label)}: ${rbNum(v)}, a skála ${rbNum(min)}–${rbNum(max)}">
+ return `<li><button class="lolli10" data-open6="${rbEsc(key)}">
   <span class="lolli10-name">${index?`<i>${index}</i>`:''}${rbEsc(label)}</span><b>${rbNum(v)}</b>
   <span class="lolli10-rail" aria-hidden="true"><i style="width:${p.toFixed(1)}%"></i><u style="left:${p.toFixed(1)}%"></u>${same?`<em style="left:${(rbShare(prior[1],min,max)*100).toFixed(1)}%"></em>`:''}</span>
   <small>${rbNum(min)} – ${rbNum(max)}${same?` · korábban ${rbNum(prior[1])}`:''}</small></button></li>`

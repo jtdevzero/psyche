@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] Az új munkahelyi szabályzat első oldalán már ott a kérdésed: miért pont így? Nem makacsságból kérdezel, egyszerűen nem megy másképp: amíg nem látod az okot, a szabály olyan, mintha üres lenne. Ha viszont meggyőztek, onnantól szinte szó nélkül, megbízhatóan csinálod. Közben előfordul, hogy egy döntés napokig nem érik meg, mert még egy adat hiányzik.
 
-[modell] Gretchen Rubin modelljében a Kérdező minden elvárást megkérdőjelez, és csak azt teljesíti, aminek értelmét látja; így a külső elvárásból belső lesz, vagy elvetődik. Önmegfigyelési keret, nem típus és nem diagnózis. A repóban a pontszám azt mutatja, a tizenkét helyzetből hányszor választottad a Kérdező reakciót. Nem azt jelenti, hogy okosabb vagy nehezebb ember vagy másoknál; csak azt, hogy az elvárásokhoz gyakran az „értem-e, miért?” kérdésen át jutsz el.
+[modell] Gretchen Rubin modelljében a Kérdező minden elvárást megkérdőjelez, és csak azt teljesíti, aminek értelmét látja; így a külső elvárásból belső lesz, vagy elvetődik. Önmegfigyelési keret, nem típus és nem diagnózis. Az alkalmazásban a pontszám azt mutatja, a tizenkét helyzetből hányszor választottad a Kérdező reakciót. Nem azt jelenti, hogy okosabb vagy nehezebb ember vagy másoknál; csak azt, hogy az elvárásokhoz gyakran az „értem-e, miért?” kérdésen át jutsz el.
 
 [kérdés] Melyik elvárást fogadtad el nemrég azért, mert végre megértetted az okát?
 

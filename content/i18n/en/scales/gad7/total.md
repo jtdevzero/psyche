@@ -77,7 +77,7 @@ Anxiety spikes at times of unexpected news, a new task, a decision, illness, fin
 
 **Anxiety and fear.** Fear responds to a danger that is present, anxiety to an imagined one.
 
-**Anxiety and stress.** The outcome of stress is strain, that of anxiety is prediction. The two also occur together (see the monthly stress indicator).
+**Anxiety and stress.** The outcome of stress is strain, that of anxiety is prediction. The two can also occur together.
 
 **Anxiety and low mood.** The symptoms partly overlap (sleep, concentration, tiredness). If joylessness or hopelessness is in the foreground, the assessment is a job for a professional.
 
