@@ -2,6 +2,11 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.58 – Eredményszövegek en/de: teljes lefedettség (2026-12-16)
+
+- 10.44-A beolvasztva (22 kérdőív), és a hiányzó 411 felületi szöveg (MSPSS, RRS, WFC, IUS-12, ECR-RS, PSWQ, CSI, SCCS) lefordítva en és de nyelvre: az eredményoldal 67/67 kérdőívnél teljes.
+- Gépi segítséggel készült fordítás, anyanyelvi átnézés nélkül; a sávhatárt és a „helyi fordítás nem validált” jelzéseket nem módosítja.
+
 ## 10.56 – Integrációs kiadás (2026-12-16)
 
 Egyetlen CI-futással bevezetett csomag; az egyes ágak saját bejegyzései alább.
@@ -39,6 +44,14 @@ Egyetlen CI-futással bevezetett csomag; az egyes ágak saját bejegyzései alá
 - **Nyomtatás sötét témából:** az atlasz és a nyitókártya nyomtatásban mindig világos alapon sötét szöveg (korábban sötét a sötéten); a navigációs hivatkozások (`a.tag`, `.pill9`, `.tabs50`) nem kerülnek a papírra. A krízisblokk nyomtatásban is látszik (fehér alapon fekete).
 - **Teszt:** új `tests/browser-therapist-contrast-test.mjs` (két terapeutanézet × 3 téma ≥ 4,5:1, űrlapsorok, skip link, nyomtatás × 3 téma, krízisblokk); a CI-ben is fut.
 - **Változatlan:** terapeutamód adatkezelése, titkosítás, pontozás, mentésformátum.
+## 10.44 – Eredményszövegek en/de, A-fél: 22 kérdőív (2026-12-16)
+
+- Az eredményoldal-szövegek (`content/i18n/{en,de}/results.json`) 22 további kérdőívre teljesek: apo, bas, bpns, cbi, des, ft, gott, grit, imago, kolbe, las, maia2, mlq, obgy, pulse, saps, sas, sdi, smi, tas, tki, via (a kérdőívek ABC-sorrendjében a hiányzók páros indexű fele). 1016 új kulcs nyelvenként; a magyar forrás (`hu/results.json`) és a pontozás nem változott, csak kulcsok kerültek a szótárba.
+- A kérdőív- és skálanevek a meglévő `tests/<id>.json` átfedés elnevezéseit követik; a krízisblokk szövegei és a 116-123 / 112 érintetlenek.
+- **A fordítás gépi támogatású, anyanyelvi átnézés nincs**; nem validált, a felületen ez látszik.
+- A magyar kulcslista újragyűjtve (`tools/i18n-harvest-results.mjs`, 4278 → 4493 kulcs): a 10.35–10.40 új kérdőívei és eredménysablonja addig nem szerepelt benne; a gyűjtő hibás szűrőjét is javítottam (a „Személyes: … · munkához kötött: …” típusú fejléc tévesen kérdőív-szövegnek számított). A négy új kérdőív (CSI, MSPSS, SCCS, WIF/FIW) eredményszövege még nincs lefordítva (csak a közös kulcsok).
+- Lefedettség (`tools/i18n-check.mjs`): 38/63 kérdőív teljes en és de nyelven (volt: 16/59).
+- Tesztek: `tests/result-i18n-test.mjs`, `tests/browser-result-i18n-test.mjs`, `tools/i18n-check.mjs --strict`.
 
 ## 10.45 – Fordítás: az esszék vége, en és de (2026-12-16)
 
