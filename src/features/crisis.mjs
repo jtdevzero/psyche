@@ -2,6 +2,7 @@
 // A küszöbök a PSYCHE feladatleírásából (docs/MASTER-PROMPT.md, 3. pont) származnak,
 // nem validált klinikai határértékek: óvatos jelzések, nem diagnózis.
 // A telefonszámok kiadás előtt hivatalos forrásból ellenőrzendők (ROADMAP).
+import {pickLang} from '../core/i18n.mjs'
 export const HELPLINE={name:'Lelki Elsősegély Telefonszolgálat',number:'116-123',hours:'ingyenes, éjjel-nappal'}
 export const EMERGENCY='112'
 // Az esetek: 'self-harm' (PHQ-9 9. tétel), 'severe-mood' (PHQ-9 ≥ 20), 'substance' (AUDIT ≥ 20)
@@ -40,11 +41,26 @@ const lead_t={
  'severe-mood':'A pontszám súlyos tüneti terhelést jelez. A klinikai értékelést a pontszám nem helyettesíti.',
  'substance':'A pontszám kockázatos alkoholhasználatra utal. A klinikai értékelést a pontszám nem helyettesíti.'
 }
+// Angol és német változat (10.25). A magyar 116-123 csak magyarországi helyzetben releváns, ezért „(Hungary)” / „(Ungarn)” jelöléssel
+// szerepel, mellette a helyi segélyhívó (112 az EU-ban). Más ország telefonszolgálata csak ellenőrzött forrásból kerülhet be.
+// A nyelv csak kifejezett választásra változik; az önálló (file:) fájl magyar marad. Nem validált fordítás, a blokk egyik nyelven sem kapcsolható ki.
+const crisisLang=()=>globalThis.location?.protocol==='file:'?'hu':pickLang()
+// A fordítások külön modulban vannak, és csak en/de nyelven töltődnek be (indulási keret). Ha a betöltés nem sikerül, a magyar blokk jelenik meg: a blokk soha nem marad el.
+const CRISIS_I18N={}
+export async function loadCrisisLang(){
+ const l=crisisLang()
+ if(l==='hu'||CRISIS_I18N[l])return
+ try{Object.assign(CRISIS_I18N,(await import('./crisis-i18n.mjs')).CRISIS_I18N)}catch{}
+}
 // audience: 'self' (saját profil) vagy 'therapist' (terapeutamód, 10/B pont)
 export function crisisBlock(kinds,audience='self'){
  const list=[...new Set(kinds)]
  if(!list.length)return ''
- const t=audience==='therapist'
+ const t=audience==='therapist',L=CRISIS_I18N[crisisLang()]
+ if(L){
+  const intro=list.map(k=>(t?L.lead_t:L.lead)[k]).join(' ')
+  return `<section class="crisis" role="region" aria-label="${escCr(L.aria)}" data-crisis="${list.join(' ')}"><h3>${escCr(L.title)}</h3><p>${escCr(intro)}</p>${(t?L.therapist:L.self)(escCr(HELPLINE.name),HELPLINE.number,EMERGENCY,L.hours)}</section>`
+ }
  const intro=list.map(k=>(t?lead_t:lead)[k]).join(' ')
  const body=t
   ?`<p>Fontold meg a közvetlen megbeszélést, a biztonsági terv áttekintését és a szükséges szakmai lépéseket. Az ügyfél számára elérhető: ${escCr(HELPLINE.name)}: <strong>${HELPLINE.number}</strong> (${HELPLINE.hours}); közvetlen veszélyben: <strong>${EMERGENCY}</strong>.</p>`

@@ -1,10 +1,10 @@
 {
  "generatedOn": "2026-12-16",
  "networkRan": true,
- "total": 701,
- "verified": 699,
+ "total": 714,
+ "verified": 714,
  "mismatched": 0,
- "notRun": 2,
+ "notRun": 0,
  "sources": {
   "origins81": {
    "label": "Pilkington és mtsai · Adverse childhood experiences and early maladaptive schemas in adulthood",
@@ -7518,8 +7518,17 @@
    "ref": "32324493",
    "kind": "pubmed",
    "storedYear": 2020,
-   "status": "nem futott",
-   "detail": "Hálózati hiba: HTTP 429"
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Nomological Net of the HEXACO Model of Personality: A Large-Scale Meta-Analytic Investigation.",
+    "firstAuthor": "Zettler I",
+    "year": "2020",
+    "journal": "Perspect Psychol Sci"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2020)."
   },
   "wrosch2003": {
    "label": "Wrosch és mtsai · Adaptive self-regulation of unattainable goals: goal disengagement, goal reengagement, and subjective well-being",
@@ -7959,8 +7968,17 @@
    "ref": "28903672",
    "kind": "pubmed",
    "storedYear": 2017,
-   "status": "nem futott",
-   "detail": "Hálózati hiba: HTTP 429"
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Cognitive and Interpersonal Features of Intellectual Humility.",
+    "firstAuthor": "Leary MR",
+    "year": "2017",
+    "journal": "Pers Soc Psychol Bull"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2017)."
   },
   "tangney2004": {
    "label": "Tangney és mtsai · High self-control predicts good adjustment, less pathology, better grades, and interpersonal success",
@@ -12066,489 +12084,692 @@
    "titleOverlap": 1,
    "detail": "Szerző és cím egyezik, az év egyezik (2015)."
   },
-  "meyer1990": {
-   "label": "Meyer és mtsai · Development and validation of the Penn State Worry Questionnaire",
-   "type": "Az eredeti közlemény (PSWQ)",
-   "ref": "2076086",
-   "kind": "pubmed",
-   "storedYear": 1990,
+  "campbell1996": {
+   "label": "Campbell és mtsai · Self-concept clarity: Measurement, personality correlates, and cultural boundaries",
+   "type": "Mérőeszköz-fejlesztés és validálás",
+   "ref": "https://doi.org/10.1037/0022-3514.70.1.141",
+   "kind": "doi",
+   "storedYear": 1996,
    "status": "ellenőrzött",
    "resolved": {
-    "title": "Development and validation of the Penn State Worry Questionnaire.",
-    "firstAuthor": "Meyer TJ",
-    "year": "1990",
-    "journal": "Behav Res Ther"
+    "title": "Self-concept clarity: Measurement, personality correlates, and cultural boundaries.",
+    "firstAuthor": "Campbell",
+    "year": 1996
+   },
+   "authorMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik."
+  },
+  "lodismith2010": {
+   "label": "Lodi-Smith és Roberts · Getting to know me: social role experiences and age differences in self-concept clarity during adulthood",
+   "type": "Keresztmetszeti vizsgálat (két felnőtt minta, 278 és 613 fő); a skála tételeit közli",
+   "ref": "20663028",
+   "kind": "pubmed",
+   "storedYear": 2010,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Getting to know me: social role experiences and age differences in self-concept clarity during adulthood.",
+    "firstAuthor": "Lodi-Smith J",
+    "year": "2010",
+    "journal": "J Pers"
    },
    "authorMatch": true,
    "yearMatch": true,
    "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik, az év egyezik (1990)."
+   "detail": "Szerző és cím egyezik, az év egyezik (2010)."
   },
-  "brown1992": {
-   "label": "Brown és mtsai · Psychometric properties of the Penn State Worry Questionnaire in a clinical anxiety disorders sample",
-   "type": "Pszichometriai vizsgálat (436 szorongásos beteg)",
-   "ref": "1540110",
-   "kind": "pubmed",
-   "storedYear": 1992,
-   "status": "ellenőrzött",
-   "resolved": {
-    "title": "Psychometric properties of the Penn State Worry Questionnaire in a clinical anxiety disorders sample.",
-    "firstAuthor": "Brown TA",
-    "year": "1992",
-    "journal": "Behav Res Ther"
-   },
-   "authorMatch": true,
-   "yearMatch": true,
-   "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik, az év egyezik (1992)."
-  },
-  "brosschot2006": {
-   "label": "Brosschot és mtsai · The perseverative cognition hypothesis: a review of worry, prolonged stress-related physiological activation, and health",
-   "type": "Áttekintés",
-   "ref": "16439263",
-   "kind": "pubmed",
-   "storedYear": 2006,
-   "status": "ellenőrzött",
-   "resolved": {
-    "title": "The perseverative cognition hypothesis: a review of worry, prolonged stress-related physiological activation, and health.",
-    "firstAuthor": "Brosschot JF",
-    "year": "2006",
-    "journal": "J Psychosom Res"
-   },
-   "authorMatch": true,
-   "yearMatch": true,
-   "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik, az év egyezik (2006)."
-  },
-  "hirsch2012": {
-   "label": "Hirsch és Mathews · A cognitive model of pathological worry",
-   "type": "Elméleti modell",
-   "ref": "22863541",
-   "kind": "pubmed",
-   "storedYear": 2012,
-   "status": "ellenőrzött",
-   "resolved": {
-    "title": "A cognitive model of pathological worry.",
-    "firstAuthor": "Hirsch CR",
-    "year": "2012",
-    "journal": "Behav Res Ther"
-   },
-   "authorMatch": true,
-   "yearMatch": true,
-   "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik, az év egyezik (2012)."
-  },
-  "behar2009": {
-   "label": "Behar és mtsai · Current theoretical models of generalized anxiety disorder (GAD): conceptual review and treatment implications",
-   "type": "Áttekintés",
-   "ref": "19700258",
+  "ayduk2009": {
+   "label": "Ayduk és mtsai · Rejection sensitivity moderates the impact of rejection on self-concept clarity",
+   "type": "Kísérlet és páros naplóvizsgálat",
+   "ref": "19713567",
    "kind": "pubmed",
    "storedYear": 2009,
    "status": "ellenőrzött",
    "resolved": {
-    "title": "Current theoretical models of generalized anxiety disorder (GAD): conceptual review and treatment implications.",
-    "firstAuthor": "Behar E",
+    "title": "Rejection sensitivity moderates the impact of rejection on self-concept clarity.",
+    "firstAuthor": "Ayduk O",
     "year": "2009",
-    "journal": "J Anxiety Disord"
+    "journal": "Pers Soc Psychol Bull"
    },
    "authorMatch": true,
    "yearMatch": true,
    "titleOverlap": 1,
    "detail": "Szerző és cím egyezik, az év egyezik (2009)."
   },
-  "bani2023": {
-   "label": "Bani Issa és mtsai · Evaluation of the effectiveness of sleep hygiene education and FITBIT devices on quality of sleep and psychological worry: a pilot quasi-experimental study among first-year college students",
-   "type": "Nyílt hozzáférésű közlemény (a PSWQ tételei és pontozása)",
-   "ref": "37680271",
+  "weber2023": {
+   "label": "Weber és mtsai · Disentangling self-concept clarity and self-esteem in young adults",
+   "type": "Hosszmetszeti vizsgálat (két kohorsz, 460 és 412 fő)",
+   "ref": "37036685",
    "kind": "pubmed",
    "storedYear": 2023,
    "status": "ellenőrzött",
    "resolved": {
-    "title": "Evaluation of the effectiveness of sleep hygiene education and FITBIT devices on quality of sleep and psychological worry: a pilot quasi-experimental study among first-year college students.",
-    "firstAuthor": "Bani Issa W",
+    "title": "Disentangling self-concept clarity and self-esteem in young adults.",
+    "firstAuthor": "Weber E",
     "year": "2023",
-    "journal": "Front Public Health"
+    "journal": "J Pers Soc Psychol"
    },
-   "authorMatch": null,
+   "authorMatch": true,
    "yearMatch": true,
-   "titleOverlap": 0.86,
+   "titleOverlap": 1,
    "detail": "Szerző és cím egyezik, az év egyezik (2023)."
   },
-  "nolenhoeksema1991": {
-   "label": "Nolen-Hoeksema · Responses to depression and their effects on the duration of depressive episodes",
-   "type": "Elméleti és kísérleti áttekintés",
-   "ref": "1757671",
-   "kind": "pubmed",
-   "storedYear": 1991,
-   "status": "ellenőrzött",
-   "resolved": {
-    "title": "Responses to depression and their effects on the duration of depressive episodes.",
-    "firstAuthor": "Nolen-Hoeksema S",
-    "year": "1991",
-    "journal": "J Abnorm Psychol"
-   },
-   "authorMatch": true,
-   "yearMatch": true,
-   "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik, az év egyezik (1991)."
-  },
-  "ehring2011": {
-   "label": "Ehring és mtsai · The Perseverative Thinking Questionnaire (PTQ): validation of a content-independent measure of repetitive negative thinking",
-   "type": "Pszichometriai vizsgálat",
-   "ref": "21315886",
-   "kind": "pubmed",
-   "storedYear": 2011,
-   "status": "ellenőrzött",
-   "resolved": {
-    "title": "The Perseverative Thinking Questionnaire (PTQ): validation of a content-independent measure of repetitive negative thinking.",
-    "firstAuthor": "Ehring T",
-    "year": "2011",
-    "journal": "J Behav Ther Exp Psychiatry"
-   },
-   "authorMatch": true,
-   "yearMatch": true,
-   "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik, az év egyezik (2011)."
-  },
-  "sutterlin2012": {
-   "label": "Sütterlin és mtsai · Rumination and age: some things get better",
-   "type": "Nyílt hozzáférésű közlemény (az RRS 10 tétele)",
-   "ref": "22500227",
-   "kind": "pubmed",
-   "storedYear": 2012,
-   "status": "ellenőrzött",
-   "resolved": {
-    "title": "Rumination and age: some things get better.",
-    "firstAuthor": "Sütterlin S",
-    "year": "2012",
-    "journal": "J Aging Res"
-   },
-   "authorMatch": true,
-   "yearMatch": true,
-   "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik, az év egyezik (2012)."
-  },
-  "whitmer2012": {
-   "label": "Whitmer és Gotlib · Depressive rumination and the C957T polymorphism of the DRD2 gene",
-   "type": "Nyílt hozzáférésű közlemény (a töprengés 5 tétele)",
-   "ref": "22864973",
-   "kind": "pubmed",
-   "storedYear": 2012,
-   "status": "ellenőrzött",
-   "resolved": {
-    "title": "Depressive rumination and the C957T polymorphism of the DRD2 gene.",
-    "firstAuthor": "Whitmer AJ",
-    "year": "2012",
-    "journal": "Cogn Affect Behav Neurosci"
-   },
-   "authorMatch": true,
-   "yearMatch": true,
-   "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik, az év egyezik (2012)."
-  },
-  "lee2014": {
-   "label": "Lee és Kim · Cross-cultural adaptation, reliability, and validity of the revised korean version of ruminative response scale",
-   "type": "Pszichometriai vizsgálat (koreai RRS)",
-   "ref": "24605125",
-   "kind": "pubmed",
-   "storedYear": 2014,
-   "status": "ellenőrzött",
-   "resolved": {
-    "title": "Cross-cultural adaptation, reliability, and validity of the revised korean version of ruminative response scale.",
-    "firstAuthor": "Lee S",
-    "year": "2014",
-    "journal": "Psychiatry Investig"
-   },
-   "authorMatch": true,
-   "yearMatch": true,
-   "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik, az év egyezik (2014)."
-  },
-  "espinosa2022": {
-   "label": "Espinosa és mtsai · Repetitive Negative Thinking Processes Account for Gender Differences in Depression and Anxiety During Adolescence",
-   "type": "Nyílt hozzáférésű közlemény (a töprengés tételeinek számozása)",
-   "ref": "35251444",
-   "kind": "pubmed",
-   "storedYear": 2022,
-   "status": "ellenőrzött",
-   "resolved": {
-    "title": "Repetitive Negative Thinking Processes Account for Gender Differences in Depression and Anxiety During Adolescence.",
-    "firstAuthor": "Espinosa F",
-    "year": "2022",
-    "journal": "Int J Cogn Ther"
-   },
-   "authorMatch": true,
-   "yearMatch": true,
-   "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik, az év egyezik (2022)."
-  },
-  "carleton2007ius": {
-   "label": "Carleton és mtsai · Fearing the unknown: a short version of the Intolerance of Uncertainty Scale",
-   "type": "Az eredeti közlemény (IUS-12)",
-   "ref": "16647833",
-   "kind": "pubmed",
-   "storedYear": 2007,
-   "status": "ellenőrzött",
-   "resolved": {
-    "title": "Fearing the unknown: a short version of the Intolerance of Uncertainty Scale.",
-    "firstAuthor": "Carleton RN",
-    "year": "2007",
-    "journal": "J Anxiety Disord"
-   },
-   "authorMatch": true,
-   "yearMatch": true,
-   "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik, az év egyezik (2007)."
-  },
-  "buhr2002": {
-   "label": "Buhr és Dugas · The Intolerance of Uncertainty Scale: psychometric properties of the English version",
-   "type": "Pszichometriai vizsgálat",
-   "ref": "12186356",
-   "kind": "pubmed",
-   "storedYear": 2002,
-   "status": "ellenőrzött",
-   "resolved": {
-    "title": "The Intolerance of Uncertainty Scale: psychometric properties of the English version.",
-    "firstAuthor": "Buhr K",
-    "year": "2002",
-    "journal": "Behav Res Ther"
-   },
-   "authorMatch": true,
-   "yearMatch": true,
-   "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik, az év egyezik (2002)."
-  },
-  "dugas1998": {
-   "label": "Dugas és mtsai · Generalized anxiety disorder: a preliminary test of a conceptual model",
-   "type": "Esetkontroll vizsgálat",
-   "ref": "9613027",
-   "kind": "pubmed",
-   "storedYear": 1998,
-   "status": "ellenőrzött",
-   "resolved": {
-    "title": "Generalized anxiety disorder: a preliminary test of a conceptual model.",
-    "firstAuthor": "Dugas MJ",
-    "year": "1998",
-    "journal": "Behav Res Ther"
-   },
-   "authorMatch": true,
-   "yearMatch": true,
-   "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik, az év egyezik (1998)."
-  },
-  "carleton2012": {
-   "label": "Carleton és mtsai · Increasingly certain about uncertainty: Intolerance of uncertainty across anxiety and depression",
-   "type": "Pszichometriai vizsgálat (klinikai és közösségi minták)",
-   "ref": "22366534",
-   "kind": "pubmed",
-   "storedYear": 2012,
-   "status": "ellenőrzött",
-   "resolved": {
-    "title": "Increasingly certain about uncertainty: Intolerance of uncertainty across anxiety and depression.",
-    "firstAuthor": "Carleton RN",
-    "year": "2012",
-    "journal": "J Anxiety Disord"
-   },
-   "authorMatch": true,
-   "yearMatch": true,
-   "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik, az év egyezik (2012)."
-  },
-  "carleton2016": {
-   "label": "Carleton · Into the unknown: A review and synthesis of contemporary models involving uncertainty",
-   "type": "Áttekintés",
-   "ref": "26945765",
+  "crocetti2016": {
+   "label": "Crocetti és mtsai · Self-Concept Clarity in Adolescents and Parents: A Six-Wave Longitudinal and Multi-Informant Study on Development and Intergenerational Transmission",
+   "type": "Hosszmetszeti vizsgálat (497 holland család)",
+   "ref": "25952274",
    "kind": "pubmed",
    "storedYear": 2016,
    "status": "ellenőrzött",
    "resolved": {
-    "title": "Into the unknown: A review and synthesis of contemporary models involving uncertainty.",
-    "firstAuthor": "Carleton RN",
+    "title": "Self-Concept Clarity in Adolescents and Parents: A Six-Wave Longitudinal and Multi-Informant Study on Development and Intergenerational Transmission.",
+    "firstAuthor": "Crocetti E",
     "year": "2016",
-    "journal": "J Anxiety Disord"
+    "journal": "J Pers"
    },
    "authorMatch": true,
    "yearMatch": true,
    "titleOverlap": 1,
    "detail": "Szerző és cím egyezik, az év egyezik (2016)."
   },
-  "mcevoy2012": {
-   "label": "McEvoy és Mahoney · To be sure, to be sure: intolerance of uncertainty mediates symptoms of various anxiety disorders and depression",
-   "type": "Mediációs vizsgálat (328 fő)",
-   "ref": "22697442",
+  "filosa2025": {
+   "label": "Filosa és mtsai · Daily associations between global self-esteem and self-concept clarity and their relationships with subjective well-being in a sample of adult workers",
+   "type": "Intenzív hosszmetszeti vizsgálat (153 felnőtt dolgozó, 31 nap)",
+   "ref": "38606894",
    "kind": "pubmed",
-   "storedYear": 2012,
+   "storedYear": 2025,
    "status": "ellenőrzött",
    "resolved": {
-    "title": "To be sure, to be sure: intolerance of uncertainty mediates symptoms of various anxiety disorders and depression.",
-    "firstAuthor": "McEvoy PM",
-    "year": "2012",
-    "journal": "Behav Ther"
+    "title": "Daily associations between global self-esteem and self-concept clarity and their relationships with subjective well-being in a sample of adult workers.",
+    "firstAuthor": "Filosa L",
+    "year": "2025",
+    "journal": "J Pers"
    },
    "authorMatch": true,
    "yearMatch": true,
    "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik, az év egyezik (2012)."
+   "detail": "Szerző és cím egyezik, az év egyezik (2025)."
   },
-  "bakos2024": {
-   "label": "Bakos és Koós · Psychometric properties of the Hungarian version of the Intolerance of Uncertainty Scale - Short Version (IUS-12)",
-   "type": "Magyar pszichometriai vizsgálat (IUS-12)",
-   "ref": "38603549",
+  "luchies2010": {
+   "label": "Luchies és mtsai · The doormat effect: when forgiving erodes self-respect and self-concept clarity",
+   "type": "Hosszmetszeti és kísérleti vizsgálatok (négy vizsgálat)",
+   "ref": "20438221",
    "kind": "pubmed",
-   "storedYear": 2024,
+   "storedYear": 2010,
    "status": "ellenőrzött",
    "resolved": {
-    "title": "[Psychometric properties of the Hungarian version of the Intolerance of Uncertainty Scale - Short Version (IUS-12)].",
-    "firstAuthor": "Bakos A",
-    "year": "2024",
-    "journal": "Neuropsychopharmacol Hung"
+    "title": "The doormat effect: when forgiving erodes self-respect and self-concept clarity.",
+    "firstAuthor": "Luchies LB",
+    "year": "2010",
+    "journal": "J Pers Soc Psychol"
    },
    "authorMatch": true,
    "yearMatch": true,
    "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik, az év egyezik (2024)."
+   "detail": "Szerző és cím egyezik, az év egyezik (2010)."
   },
-  "feng2022": {
-   "label": "Feng és mtsai · The relations between different components of intolerance of uncertainty and symptoms of depression during the COVID-19 pandemic: A network analysis",
-   "type": "Nyílt hozzáférésű közlemény (az IUS-12 tételei)",
-   "ref": "36311506",
-   "kind": "pubmed",
-   "storedYear": 2022,
+  "zimet1988": {
+   "label": "Zimet és mtsai · The Multidimensional Scale of Perceived Social Support",
+   "type": "Mérőeszköz-fejlesztés (MSPSS)",
+   "ref": "https://doi.org/10.1207/s15327752jpa5201_2",
+   "kind": "doi",
+   "storedYear": 1988,
    "status": "ellenőrzött",
    "resolved": {
-    "title": "The relations between different components of intolerance of uncertainty and symptoms of depression during the COVID-19 pandemic: A network analysis.",
-    "firstAuthor": "Feng T",
-    "year": "2022",
-    "journal": "Front Psychiatry"
+    "title": "The Multidimensional Scale of Perceived Social Support",
+    "firstAuthor": "Zimet",
+    "year": 1988
+   },
+   "authorMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik."
+  },
+  "zimet1990": {
+   "label": "Zimet és mtsai · Psychometric characteristics of the Multidimensional Scale of Perceived Social Support",
+   "type": "Mérőeszköz-vizsgálat",
+   "ref": "2280326",
+   "kind": "pubmed",
+   "storedYear": 1990,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Psychometric characteristics of the Multidimensional Scale of Perceived Social Support.",
+    "firstAuthor": "Zimet GD",
+    "year": "1990",
+    "journal": "J Pers Assess"
    },
    "authorMatch": true,
    "yearMatch": true,
    "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik, az év egyezik (2022)."
+   "detail": "Szerző és cím egyezik, az év egyezik (1990)."
   },
-  "vadivel2022": {
-   "label": "Vadivel és mtsai · Intolerance of Uncertainty Scale-12: Psychometric Properties of This Construct Among Iranian Undergraduate Students",
-   "type": "Nyílt hozzáférésű közlemény (az IUS-12 tételei és validitása)",
-   "ref": "35756321",
+  "dahlem1991": {
+   "label": "Dahlem és mtsai · The Multidimensional Scale of Perceived Social Support: a confirmation study",
+   "type": "Mérőeszköz-vizsgálat",
+   "ref": "1757578",
    "kind": "pubmed",
-   "storedYear": 2022,
+   "storedYear": 1991,
    "status": "ellenőrzött",
    "resolved": {
-    "title": "Intolerance of Uncertainty Scale-12: Psychometric Properties of This Construct Among Iranian Undergraduate Students.",
-    "firstAuthor": "Vadivel B",
-    "year": "2022",
-    "journal": "Front Psychol"
+    "title": "The Multidimensional Scale of Perceived Social Support: a confirmation study.",
+    "firstAuthor": "Dahlem NW",
+    "year": "1991",
+    "journal": "J Clin Psychol"
    },
    "authorMatch": true,
    "yearMatch": true,
    "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik, az év egyezik (2022)."
+   "detail": "Szerző és cím egyezik, az év egyezik (1991)."
   },
-  "broos2024": {
-   "label": "Broos és mtsai · Trait and situation-specific intolerance of uncertainty predict affective symptoms during the COVID-19 pandemic",
-   "type": "Nyílt hozzáférésű közlemény (az IUS-12 alskálái és pontozása)",
-   "ref": "38350541",
+  "canty2000": {
+   "label": "Canty-Mitchell és Zimet · Psychometric properties of the Multidimensional Scale of Perceived Social Support in urban adolescents",
+   "type": "Mérőeszköz-vizsgálat",
+   "ref": "10945123",
    "kind": "pubmed",
-   "storedYear": 2024,
+   "storedYear": 2000,
    "status": "ellenőrzött",
    "resolved": {
-    "title": "Trait and situation-specific intolerance of uncertainty predict affective symptoms during the COVID-19 pandemic.",
-    "firstAuthor": "Broos HC",
-    "year": "2024",
-    "journal": "J Affect Disord"
+    "title": "Psychometric properties of the Multidimensional Scale of Perceived Social Support in urban adolescents.",
+    "firstAuthor": "Canty-Mitchell J",
+    "year": "2000",
+    "journal": "Am J Community Psychol"
    },
    "authorMatch": true,
    "yearMatch": true,
    "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik, az év egyezik (2024)."
+   "detail": "Szerző és cím egyezik, az év egyezik (2000)."
   },
-  "fraley2011rs": {
-   "label": "Fraley és mtsai · The Experiences in Close Relationships-Relationship Structures questionnaire: a method for assessing attachment orientations across relationships",
-   "type": "Az eredeti közlemény (ECR-RS)",
-   "ref": "21443364",
+  "cohen1985": {
+   "label": "Cohen és Wills · Stress, social support, and the buffering hypothesis",
+   "type": "Elméleti áttekintés",
+   "ref": "3901065",
+   "kind": "pubmed",
+   "storedYear": 1985,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Stress, social support, and the buffering hypothesis.",
+    "firstAuthor": "Cohen S",
+    "year": "1985",
+    "journal": "Psychol Bull"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (1985)."
+  },
+  "holtlunstad2010": {
+   "label": "Holt-Lunstad és mtsai · Social relationships and mortality risk: a meta-analytic review",
+   "type": "Metaanalízis",
+   "ref": "20668659",
+   "kind": "pubmed",
+   "storedYear": 2010,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Social relationships and mortality risk: a meta-analytic review.",
+    "firstAuthor": "Holt-Lunstad J",
+    "year": "2010",
+    "journal": "PLoS Med"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2010)."
+  },
+  "uchino2009": {
+   "label": "Uchino · Understanding the Links Between Social Support and Physical Health: A Life-Span Perspective With Emphasis on the Separability of Perceived and Received Support",
+   "type": "Elméleti áttekintés",
+   "ref": "26158961",
+   "kind": "pubmed",
+   "storedYear": 2009,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Understanding the Links Between Social Support and Physical Health: A Life-Span Perspective With Emphasis on the Separability of Perceived and Received Support.",
+    "firstAuthor": "Uchino BN",
+    "year": "2009",
+    "journal": "Perspect Psychol Sci"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2009)."
+  },
+  "rueger2016": {
+   "label": "Rueger és mtsai · A meta-analytic review of the association between perceived social support and depression in childhood and adolescence",
+   "type": "Metaanalízis",
+   "ref": "27504934",
+   "kind": "pubmed",
+   "storedYear": 2016,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "A meta-analytic review of the association between perceived social support and depression in childhood and adolescence.",
+    "firstAuthor": "Rueger SY",
+    "year": "2016",
+    "journal": "Psychol Bull"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2016)."
+  },
+  "gariepy2016": {
+   "label": "Gariépy és mtsai · Social support and protection from depression: systematic review of current findings in Western countries",
+   "type": "Szisztematikus áttekintés",
+   "ref": "27445355",
+   "kind": "pubmed",
+   "storedYear": 2016,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Social support and protection from depression: systematic review of current findings in Western countries.",
+    "firstAuthor": "Gariépy G",
+    "year": "2016",
+    "journal": "Br J Psychiatry"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2016)."
+  },
+  "lakey2011": {
+   "label": "Lakey és Orehek · Relational regulation theory: a new approach to explain the link between perceived social support and mental health",
+   "type": "Elméleti áttekintés",
+   "ref": "21534704",
    "kind": "pubmed",
    "storedYear": 2011,
    "status": "ellenőrzött",
    "resolved": {
-    "title": "The Experiences in Close Relationships-Relationship Structures questionnaire: a method for assessing attachment orientations across relationships.",
-    "firstAuthor": "Fraley RC",
+    "title": "Relational regulation theory: a new approach to explain the link between perceived social support and mental health.",
+    "firstAuthor": "Lakey B",
     "year": "2011",
-    "journal": "Psychol Assess"
+    "journal": "Psychol Rev"
    },
    "authorMatch": true,
    "yearMatch": true,
    "titleOverlap": 1,
    "detail": "Szerző és cím egyezik, az év egyezik (2011)."
   },
-  "feddern2014": {
-   "label": "Feddern Donbaek és Elklit · A validation of the Experiences in Close Relationships-Relationship Structures scale (ECR-RS) in adolescents",
-   "type": "Pszichometriai vizsgálat (serdülők)",
-   "ref": "24215182",
+  "mspssItems": {
+   "label": "Goulart és mtsai · Validation of the multidimensional scale of perceived social support among Zambian mobile youth and young adult workers",
+   "type": "Mérőeszköz-vizsgálat (a tételek angol szövege az 1. táblázatban)",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13815278/",
+   "kind": "pmc",
+   "storedYear": 2026,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Validation of the multidimensional scale of perceived social support among Zambian mobile youth and young adult workers.",
+    "firstAuthor": "Goulart P",
+    "year": "2026"
+   },
+   "titleOverlap": 1,
+   "detail": "A PMC-rekord címe egyezik."
+  },
+  "mspssScale": {
+   "label": "Hayat és mtsai · A Buffering Role of Perceived Social Support and Resilience between Caregiver Burden and Perceived Stress among Informal Caregivers of Dementia Elderly",
+   "type": "Keresztmetszeti vizsgálat (a válaszfokozatok és az alskálák leírása)",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13177859/",
+   "kind": "pmc",
+   "storedYear": 2026,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "A Buffering Role of Perceived Social Support and Resilience between Caregiver Burden and Perceived Stress among Informal Caregivers of Dementia Elderly Patients.",
+    "firstAuthor": "Hayat SZ",
+    "year": "2026"
+   },
+   "titleOverlap": 1,
+   "detail": "A PMC-rekord címe egyezik."
+  },
+  "funk2007": {
+   "label": "Funk és Rogge · Testing the ruler with item response theory: increasing precision of measurement for relationship satisfaction with the Couples Satisfaction Index",
+   "type": "Mérőeszköz-fejlesztés (CSI)",
+   "ref": "18179329",
+   "kind": "pubmed",
+   "storedYear": 2007,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Testing the ruler with item response theory: increasing precision of measurement for relationship satisfaction with the Couples Satisfaction Index.",
+    "firstAuthor": "Funk JL",
+    "year": "2007",
+    "journal": "J Fam Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2007)."
+  },
+  "robles2014": {
+   "label": "Robles és mtsai · Marital quality and health: a meta-analytic review",
+   "type": "Metaanalízis",
+   "ref": "23527470",
    "kind": "pubmed",
    "storedYear": 2014,
    "status": "ellenőrzött",
    "resolved": {
-    "title": "A validation of the Experiences in Close Relationships-Relationship Structures scale (ECR-RS) in adolescents.",
-    "firstAuthor": "Feddern Donbaek D",
+    "title": "Marital quality and health: a meta-analytic review.",
+    "firstAuthor": "Robles TF",
     "year": "2014",
-    "journal": "Attach Hum Dev"
+    "journal": "Psychol Bull"
    },
-   "authorMatch": null,
+   "authorMatch": true,
    "yearMatch": true,
-   "titleOverlap": 0.75,
+   "titleOverlap": 1,
    "detail": "Szerző és cím egyezik, az év egyezik (2014)."
   },
-  "maghfira2023": {
-   "label": "Maghfira és mtsai · The Indonesian Young-Adult Attachment (IYAA): An audio-video dataset for behavioral young-adult attachment assessment",
-   "type": "Nyílt hozzáférésű közlemény (az ECR-RS tételei és pontozása)",
-   "ref": "37780464",
+  "karney1995": {
+   "label": "Karney és Bradbury · The longitudinal course of marital quality and stability: a review of theory, method, and research",
+   "type": "Szisztematikus áttekintés",
+   "ref": "7644604",
    "kind": "pubmed",
+   "storedYear": 1995,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The longitudinal course of marital quality and stability: a review of theory, method, and research.",
+    "firstAuthor": "Karney BR",
+    "year": "1995",
+    "journal": "Psychol Bull"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (1995)."
+  },
+  "karney2020": {
+   "label": "Karney és Bradbury · Research on Marital Satisfaction and Stability in the 2010s: Challenging Conventional Wisdom",
+   "type": "Áttekintés",
+   "ref": "34108739",
+   "kind": "pubmed",
+   "storedYear": 2020,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Research on Marital Satisfaction and Stability in the 2010s: Challenging Conventional Wisdom.",
+    "firstAuthor": "Karney BR",
+    "year": "2020",
+    "journal": "J Marriage Fam"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2020)."
+  },
+  "whisman1999": {
+   "label": "Whisman és Bruce · Marital dissatisfaction and incidence of major depressive episode in a community sample",
+   "type": "Követéses kohorszvizsgálat",
+   "ref": "10609431",
+   "kind": "pubmed",
+   "storedYear": 1999,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Marital dissatisfaction and incidence of major depressive episode in a community sample.",
+    "firstAuthor": "Whisman MA",
+    "year": "1999",
+    "journal": "J Abnorm Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (1999)."
+  },
+  "graham2011": {
+   "label": "Graham és mtsai · The reliability of relationship satisfaction: a reliability generalization meta-analysis",
+   "type": "Metaanalízis",
+   "ref": "21355645",
+   "kind": "pubmed",
+   "storedYear": 2011,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The reliability of relationship satisfaction: a reliability generalization meta-analysis.",
+    "firstAuthor": "Graham JM",
+    "year": "2011",
+    "journal": "J Fam Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2011)."
+  },
+  "rogge2017": {
+   "label": "Rogge és mtsai · Positive and negative evaluation of relationships: Development and validation of the Positive-Negative Relationship Quality (PN-RQ) scale",
+   "type": "Mérőeszköz-fejlesztés (PN-RQ)",
+   "ref": "27736125",
+   "kind": "pubmed",
+   "storedYear": 2017,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Positive and negative evaluation of relationships: Development and validation of the Positive-Negative Relationship Quality (PN-RQ) scale.",
+    "firstAuthor": "Rogge RD",
+    "year": "2017",
+    "journal": "Psychol Assess"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2017)."
+  },
+  "csiItems": {
+   "label": "Jitaru és mtsai · The Moderator Role of Interpersonal Emotion Regulation on the Associations between Commitment, Intimacy, and Couple Satisfaction",
+   "type": "Empirikus vizsgálat (a CSI-4 tételei és válaszfokozatai az A.4. függelékben)",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9518042/",
+   "kind": "pmc",
+   "storedYear": 2022,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Moderator Role of Interpersonal Emotion Regulation on the Associations between Commitment, Intimacy, and Couple Satisfaction.",
+    "firstAuthor": "Jitaru M",
+    "year": "2022"
+   },
+   "titleOverlap": 1,
+   "detail": "A PMC-rekord címe egyezik."
+  },
+  "csiScoring": {
+   "label": "Smith és mtsai · Substance Use and Relationship Functioning Among Young Male Couples",
+   "type": "Empirikus vizsgálat (a CSI-4 pontozása: 0–21)",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11250655/",
+   "kind": "pmc",
    "storedYear": 2023,
    "status": "ellenőrzött",
    "resolved": {
-    "title": "The Indonesian Young-Adult Attachment (IYAA): An audio-video dataset for behavioral young-adult attachment assessment.",
-    "firstAuthor": "Maghfira TN",
-    "year": "2023",
-    "journal": "Data Brief"
+    "title": "Substance Use and Relationship Functioning Among Young Male Couples.",
+    "firstAuthor": "Smith MS",
+    "year": "2023"
    },
-   "authorMatch": true,
-   "yearMatch": true,
    "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik, az év egyezik (2023)."
+   "detail": "A PMC-rekord címe egyezik."
   },
-  "azayem2024": {
-   "label": "Azayem és mtsai · Beyond the filter: Impact of popularity on the mental health of social media influencers",
-   "type": "Nyílt hozzáférésű közlemény (az ECR-RS skálája)",
-   "ref": "39465224",
-   "kind": "pubmed",
-   "storedYear": 2024,
-   "status": "ellenőrzött",
-   "resolved": {
-    "title": "Beyond the filter: Impact of popularity on the mental health of social media influencers.",
-    "firstAuthor": "Azayem AK",
-    "year": "2024",
-    "journal": "Digit Health"
-   },
-   "authorMatch": true,
-   "yearMatch": true,
-   "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik, az év egyezik (2024)."
-  },
-  "treynor2003": {
-   "label": "Treynor és mtsai · Rumination reconsidered: a psychometric analysis",
-   "type": "Az eredeti közlemény (RRS-10)",
-   "ref": "https://doi.org/10.1023/A:1023910315561",
+  "netemeyer1996": {
+   "label": "Netemeyer és mtsai · Development and validation of work–family conflict and family–work conflict scales",
+   "type": "Mérőeszköz-fejlesztés (WIF/FIW)",
+   "ref": "https://doi.org/10.1037/0021-9010.81.4.400",
    "kind": "doi",
-   "storedYear": 2003,
+   "storedYear": 1996,
    "status": "ellenőrzött",
    "resolved": {
-    "title": "Rumination Reconsidered: A Psychometric Analysis",
-    "firstAuthor": "Treynor",
-    "year": 2003
+    "title": "Development and validation of work–family conflict and family–work conflict scales.",
+    "firstAuthor": "Netemeyer",
+    "year": 1996
    },
    "authorMatch": true,
    "titleOverlap": 1,
    "detail": "Szerző és cím egyezik."
+  },
+  "allen2000": {
+   "label": "Allen és mtsai · Consequences associated with work-to-family conflict: a review and agenda for future research",
+   "type": "Áttekintés",
+   "ref": "10784291",
+   "kind": "pubmed",
+   "storedYear": 2000,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Consequences associated with work-to-family conflict: a review and agenda for future research.",
+    "firstAuthor": "Allen TD",
+    "year": "2000",
+    "journal": "J Occup Health Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2000)."
+  },
+  "amstad2011": {
+   "label": "Amstad és mtsai · A meta-analysis of work-family conflict and various outcomes with a special emphasis on cross-domain versus matching-domain relations",
+   "type": "Metaanalízis",
+   "ref": "21280939",
+   "kind": "pubmed",
+   "storedYear": 2011,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "A meta-analysis of work-family conflict and various outcomes with a special emphasis on cross-domain versus matching-domain relations.",
+    "firstAuthor": "Amstad FT",
+    "year": "2011",
+    "journal": "J Occup Health Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2011)."
+  },
+  "nohe2015": {
+   "label": "Nohe és mtsai · The chicken or the egg? A meta-analysis of panel studies of the relationship between work-family conflict and strain",
+   "type": "Metaanalízis (33 követéses vizsgálat)",
+   "ref": "25285385",
+   "kind": "pubmed",
+   "storedYear": 2015,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The chicken or the egg? A meta-analysis of panel studies of the relationship between work-family conflict and strain.",
+    "firstAuthor": "Nohe C",
+    "year": "2015",
+    "journal": "J Appl Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2015)."
+  },
+  "ford2007": {
+   "label": "Ford és mtsai · Work and family satisfaction and conflict: a meta-analysis of cross-domain relations",
+   "type": "Metaanalízis",
+   "ref": "17227151",
+   "kind": "pubmed",
+   "storedYear": 2007,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Work and family satisfaction and conflict: a meta-analysis of cross-domain relations.",
+    "firstAuthor": "Ford MT",
+    "year": "2007",
+    "journal": "J Appl Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2007)."
+  },
+  "frone1992": {
+   "label": "Frone és mtsai · Antecedents and outcomes of work-family conflict: Testing a model of the work-family interface",
+   "type": "Empirikus vizsgálat",
+   "ref": "https://doi.org/10.1037/0021-9010.77.1.65",
+   "kind": "doi",
+   "storedYear": 1992,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Antecedents and outcomes of work-family conflict: Testing a model of the work-family interface.",
+    "firstAuthor": "Frone",
+    "year": 1992
+   },
+   "authorMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik."
+  },
+  "michel2011": {
+   "label": "Michel és mtsai · Antecedents of work–family conflict: A meta-analytic review",
+   "type": "Metaanalízis",
+   "ref": "https://doi.org/10.1002/job.695",
+   "kind": "doi",
+   "storedYear": 2011,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Antecedents of work–family conflict: A meta‐analytic review",
+    "firstAuthor": "Michel",
+    "year": 2011
+   },
+   "authorMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik."
+  },
+  "byron2005": {
+   "label": "Byron · A meta-analytic review of work–family conflict and its antecedents",
+   "type": "Metaanalízis",
+   "ref": "https://doi.org/10.1016/j.jvb.2004.08.009",
+   "kind": "doi",
+   "storedYear": 2005,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "A meta-analytic review of work–family conflict and its antecedents",
+    "firstAuthor": "Byron",
+    "year": 2005
+   },
+   "authorMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik."
+  },
+  "adam2017": {
+   "label": "Ádám és Konkoly Thege · Validation of the Hungarian version of Carlson's Work-Family Conflict Scale",
+   "type": "Mérőeszköz-vizsgálat (magyar változat, más eszköz)",
+   "ref": "29870648",
+   "kind": "pubmed",
+   "storedYear": 2017,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Validation of the Hungarian version of Carlson's Work-Family Conflict Scale.",
+    "firstAuthor": "Ádám S ",
+    "year": "2017",
+    "journal": "Ideggyogy Sz"
+   },
+   "authorMatch": null,
+   "yearMatch": true,
+   "titleOverlap": 0.73,
+   "detail": "Szerző és cím egyezik, az év egyezik (2017)."
+  },
+  "wfcItems": {
+   "label": "Min és mtsai · Work-family interfaces and leaders' knowledge hiding: underlying mechanisms and contingencies",
+   "type": "Keresztmetszeti vizsgálat (a WIF/FIW tételek angol szövege a 2. táblázatban)",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631326/",
+   "kind": "pmc",
+   "storedYear": 2025,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Work-family interfaces and leaders' knowledge hiding: underlying mechanisms and contingencies.",
+    "firstAuthor": "Min M",
+    "year": "2025"
+   },
+   "titleOverlap": 1,
+   "detail": "A PMC-rekord címe egyezik."
+  },
+  "wfcItems2": {
+   "label": "Cataldo és mtsai · Multidimensional Poverty as a Determinant of Techno-Distress in Online Education: Evidence from the Post-Pandemic Era",
+   "type": "Empirikus vizsgálat (a WIF/FIW tételek második, egyező közlése)",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12295790/",
+   "kind": "pmc",
+   "storedYear": 2025,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Multidimensional Poverty as a Determinant of Techno-Distress in Online Education: Evidence from the Post-Pandemic Era.",
+    "firstAuthor": "Cataldo A",
+    "year": "2025"
+   },
+   "titleOverlap": 1,
+   "detail": "A PMC-rekord címe egyezik."
+  },
+  "wfcScale": {
+   "label": "Coşkuner Aktaş és mtsai · Work-family conflict in times of crisis: The moderating roles of self-efficacy and time-based spousal support during pandemic-induced remote work",
+   "type": "Empirikus vizsgálat (a hétfokozatú válaszskála és a pontozás iránya)",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13143121/",
+   "kind": "pmc",
+   "storedYear": 2026,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Work-family conflict in times of crisis: The moderating roles of self-efficacy and time-based spousal support during pandemic-induced remote work.",
+    "firstAuthor": "Coşkuner Aktaş S",
+    "year": "2026"
+   },
+   "titleOverlap": 0.85,
+   "detail": "A PMC-rekord címe egyezik."
   }
  }
 }

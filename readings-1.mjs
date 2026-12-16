@@ -579,5 +579,36 @@ D.meq = {
   ]
 };
 
-})(readings);
+D.csi = {
+  jo: "hi",
+  cim: "A párkapcsolati elégedettséged mélyebben",
+  bevezeto: [
+    "A CSI-4 négy kérdéssel azt méri, mennyire vagy összességében elégedett a párkapcsolatoddal: mennyire boldog, meleg és kényelmes, jutalmazó, és mennyire elégedett vagy vele.",
+    "Az eredmény egy személy nézőpontját tükrözi egy adott időpontban. A kapcsolat jövőjéről, a másik nézőpontjáról és az okokról nem mond semmit."
+  ],
+  skalak: {
+    total: { hi: "Összességében elégedett vagy a kapcsolatoddal.", mid: "Vegyes összkép: vannak jó és nehéz részek.", lo: "Most inkább elégedetlen vagy a kapcsolatoddal." }
+  },
+  gyoker: [
+    "Az elégedettség sok mindentől függ: a közös időtől, a konfliktusok kezelésétől, a bizalomtól, a külső terheléstől és attól is, mit vártál a kapcsolattól. A hosszú követéses kutatások szerint a házassági elégedettség sok pár esetében hosszú ideig viszonylag stabil marad.",
+    "Ugyanaz a szám mögött eltérő történet állhat: lehet fáradtság, lehet kimondatlan harag, lehet egy élethelyzet-váltás."
+  ],
+  mindennap: [
+    "A kapcsolat elégedettsége hat a hangulatra és az alvásra is, de ez a kapcsolat kétirányú: ha máshol van nehéz időszak, az a kapcsolat értékelését is lehúzhatja."
+  ],
+  fennmarad: "A feszültség gyakran abból marad fenn, hogy a nehéz témák elmaradnak, vagy mindig ugyanabban a formában kerülnek elő. A kicsi, kiszámítható közös idő és a kimondott igény gyakran többet változtat, mint egyetlen nagy beszélgetés.",
+  lepesek: [
+    "<strong>Heti félóra.</strong> Rögzíts egy időpontot, amikor nem a teendőkről, hanem a kapcsolatról beszéltek.",
+    "<strong>Konkrét kérés.</strong> Egy általános panasz helyett fogalmazz meg egy kérést, amelyre igennel vagy nemmel lehet válaszolni.",
+    "<strong>Mi működik.</strong> Írd le háromszor, mikor volt utoljára könnyű vagy jó veletek.",
+    "<strong>Párban.</strong> Ha a párod is kitölti, hasonlítsátok össze a válaszokat ítélkezés nélkül."
+  ],
+  kerdesek: [
+    "Mi az az egy apróság, ami mostanában jobbá tette a kapcsolatotokat?",
+    "Mit szeretnél, ha a párod észrevenne rólad?",
+    "Mikor érezted utoljára, hogy ugyanazon az oldalon álltok?"
+  ],
+  megjegyzes: "A CSI-4-hez nem használunk határértéket: az eredeti közleményből nem tudtam ellenőrizni. Ha a kapcsolatban bántalmazás vagy félelem van, ez a kérdőív nem elegendő; keress segítséget."
+};
 
+})(readings);

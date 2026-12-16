@@ -42,4 +42,4 @@ for(const l of ['en','de'])for(const [id,t] of Object.entries(tests)){
   const r=applyOverlay(t,tr);assert.ok(r.applied>5,`${l}/${id}`)
   assert.deepEqual([0,3].map(k=>strip(t.evaluate(answers(t,k)))),base[id],`${l}/${id}: a fordítás megváltoztatta a pontozást`);parity++
 }
-console.log('OK: i18n – 63 kérdőív forrása, átfedés, nyelvválasztás, pontozási egyezés',parity)
+console.log('OK: i18n – 67 kérdőív forrása, átfedés, nyelvválasztás, pontozási egyezés',parity)

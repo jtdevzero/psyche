@@ -1,4 +1,14 @@
 const dimensionNames={
+  "mspss": {
+    "total": "Észlelt társas támogatás (MSPSS)",
+    "SO": "Jelentős másik",
+    "FA": "Család",
+    "FR": "Barátok"
+  },
+  "wfc": {
+    "WIF": "Munka → család konfliktus",
+    "FIW": "Család → munka konfliktus"
+  },
   "maia2": {
     "noticing": "Észrevevés",
     "not-distract": "Nem-elterelődés",
@@ -140,8 +150,8 @@ const dimensionNames={
     "pu": "Büntető Készenlét"
   }
 }
-const simpleSum=new Set('ips gad7 rses gse bfne who5 ucla ess swls gq6 sas pswq'.split(' '))
-const simpleMean=new Set('brs maas bas bscs'.split(' '))
+const simpleSum=new Set('ips gad7 rses gse bfne who5 ucla ess swls gq6 sas csi pswq'.split(' '))
+const simpleMean=new Set('brs maas bas bscs sccs'.split(' '))
 const groupedSum=new Set('bf pss fti mlq saps ders rrs ius12'.split(' '))
 const extended={
   "ecr": {

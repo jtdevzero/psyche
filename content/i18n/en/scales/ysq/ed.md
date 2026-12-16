@@ -89,7 +89,7 @@ The maintaining loop is similar for every style: in the short term, coping means
 
 **Romantic relationship.** The schema’s effect is strongest here, because the expectation of closeness and support is greatest here. It happens that someone chooses a partner who is also reserved. At first the calm may be attractive, but later, when a hard period comes, one partner sees giving space as care, while the other sees it as abandonment.
 
-[kutatás] According to a 35-day diary study and one-year follow-up involving 228 couples (both partners), a person who reported more childhood mistreatment felt on average less that their partner cared for, understood, and validated them. In addition, the memory of emotional neglect was associated with that person’s own judgment dropping more over the year. This is self-report in a couple sample, and it does not imply cause or blame on either side.
+[kutatás] According to a 35-day diary study and one-year follow-up involving 228 couples (both partners), a person who reported more childhood mistreatment felt on average less that their partner cared for, understood, and validated them. In addition, the memory of emotional neglect was associated with that person’s own perception of the partner’s care, understanding and validation dropping more over the year. This is self-report in a couple sample, and it does not imply cause or blame on either side.
 
 **Friendship.** A common pattern is that the person concerned is a good listener who has given a lot and rarely asks. Their friends most likely respect and love them, but because they receive few signals, they do not know when it would be needed. The one-sided helper role is comfortable, while reciprocity seems riskier.
 

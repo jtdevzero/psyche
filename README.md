@@ -1,6 +1,6 @@
 # PSYCHE
 
-Magyar nyelvű, statikus önismereti platform. 59 kérdőív, 1443 tétel, 248 skála, tudástár, napló, gyakorlási tervek, helyi és titkosítható adatmentés. GitHub Pages-en fut, build nélkül, külső szolgáltatás, követő és hálózati adattovábbítás nélkül.
+Magyar nyelvű, statikus önismereti platform. 67 kérdőív, 1555 tétel, 264 skála, tudástár, napló, gyakorlási tervek, helyi és titkosítható adatmentés. GitHub Pages-en fut, build nélkül, külső szolgáltatás, követő és hálózati adattovábbítás nélkül.
 
 **Éles:** https://jtdevzero.github.io/psyche/ · **Verzió:** 10.3 (Markdown-fejezetek, három mintafejezet)
 
@@ -25,7 +25,8 @@ node analysis-test.mjs                 # riportok, idősor
 node backup-test.mjs                   # mentés, titkosítás, ütközés
 node v4-test.mjs                       # szabályok, könyv, fejezetek, tudástár
 node tests/crisis-test.mjs             # krízisblokk
-node tests/backup-large-test.mjs       # nagyadatos mentés–visszaállítás
+node tests/backup-large-test.mjs       # nagyadatos mentés–visszaállítás (terapeutatárolóval és próbavisszaállítással)
+node tests/browser-therapist-task-test.mjs  # terapeutamód: feladatfájl, PDF, próbavisszaállítás (Playwright)
 node tests/content-audit-test.mjs      # tartalmi audit logikája
 node tests/verify-sources-test.mjs     # forrásellenőrző logikája
 node bundle.mjs                        # önálló PSYCHE.html (generált, nem commitolt)

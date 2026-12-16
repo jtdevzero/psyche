@@ -94,4 +94,37 @@ makeTest({
 });
 })();
 
+/* ═══════════ 4. MSPSS — ÉSZLELT TÁRSAS TÁMOGATÁS ═══════════ */
+(function(){
+/* Zimet, Dahlem, Zimet & Farley (1988): 12 tétel, 7 fokozat; családi (3, 4, 8, 11), baráti (6, 7, 9, 12) és jelentős másik (1, 2, 5, 10) alskála, átlagpontozás. Fordított tétel nincs.
+   A tételszöveg ellenőrzése: nyílt hozzáférésű közleményekben közölt angol tételek (lásd content/sources.json: mspssItems, mspssScale). Publikált sávhatárt itt nem használunk. */
+const MSPSS_SCALE=[{v:1,l:'nagyon erősen nem értek egyet'},{v:2,l:'erősen nem értek egyet'},{v:3,l:'kissé nem értek egyet'},{v:4,l:'semleges'},{v:5,l:'kissé egyetértek'},{v:6,l:'erősen egyetértek'},{v:7,l:'nagyon erősen egyetértek'}];
+const C={SO:{name:'Jelentős másik',color:'#a78bfa'},FA:{name:'Család',color:'#d4a017'},FR:{name:'Barátok',color:'#34d399'}};
+makeTest({
+  id:'mspss',key:'mspss-responses-v1',name:'Észlelt társas támogatás (MSPSS)',c1:'#2563eb',c2:'#34d399',
+  tab:'Támogatás',tabSub:'MSPSS · 12 item',scale:MSPSS_SCALE,
+  header:{status:'valid',statusText:'Az eredeti skála validált · Zimet és mtsai (1988) · a helyi fordítás nem validált',
+    eyebrow:'Multidimensional Scale of Perceived Social Support · Zimet, Dahlem, Zimet & Farley',
+    title:'Mennyire érzed, hogy <em style="color:#34d399">számíthatsz</em> másokra',
+    lead:'Az MSPSS nem azt méri, hányan vannak körülötted, és azt sem, mennyi segítséget kaptál valójában, hanem azt, hogy szerinted mennyire számíthatsz a támogatásra. Három forrást különít el: egy jelentős másikat, a családot és a barátokat. Nem terápiás eszköz, és nem diagnózis.',
+    intro:'<p><strong>Kitöltés:</strong> mennyire értesz egyet az alábbi állításokkal? Ha egy forrás nincs az életedben (például nincs élő családod), a válaszod attól még azt fejezze ki, mennyire érzed igaznak az állítást.</p><p>Eredmény: alskálánként és összesen 1–7 átlag, magasabb = több észlelt támogatás. A szerzői sávhatárokat az eredeti közleményből nem tudtam ellenőrizni, ezért sávot nem mutatunk; az átlagok leíró jellegűek.</p>'},
+  sections:[{title:'12 állítás',desc:'',items:[
+    {s:'SO',t:'Van egy különleges ember, aki ott van mellettem, amikor szükségem van rá.'},
+    {s:'SO',t:'Van egy különleges ember, akivel megoszthatom az örömeimet és a bánatomat.'},
+    {s:'FA',t:'A családom igazán igyekszik segíteni nekem.'},
+    {s:'FA',t:'Megkapom a családomtól az érzelmi segítséget és támogatást, amelyre szükségem van.'},
+    {s:'SO',t:'Van egy különleges emberem, aki valódi vigaszforrás számomra.'},
+    {s:'FR',t:'A barátaim igazán igyekeznek segíteni nekem.'},
+    {s:'FR',t:'Számíthatok a barátaimra, amikor rosszra fordulnak a dolgok.'},
+    {s:'FA',t:'Beszélhetek a problémáimról a családommal.'},
+    {s:'FR',t:'Vannak barátaim, akikkel megoszthatom az örömeimet és a bánatomat.'},
+    {s:'SO',t:'Van az életemben egy különleges ember, akit érdekelnek az érzéseim.'},
+    {s:'FA',t:'A családom hajlandó segíteni, ha döntést kell hoznom.'},
+    {s:'FR',t:'Beszélhetek a problémáimról a barátaimmal.'}]}],
+  score(R){const o={total:H.r2(R.allMean())};Object.keys(C).forEach(k=>o[k]=H.r2(R.mean(k)));return o;},
+  sum(s){
+    return {h:'Észlelt támogatás: három forrás külön átlaggal',d:Object.assign({total:['Észlelt társas támogatás (MSPSS)',s.total,1,7]},Object.fromEntries(Object.keys(C).map(x=>[x,[C[x].name,s[x],1,7]])))};},
+});
+})();
+
 }

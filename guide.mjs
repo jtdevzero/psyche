@@ -24,6 +24,11 @@ export const guide = {
     "Mi volt az utolsó helyzet, ami jobban alakult, mint vártad?",
     "Kitől tanultad, hogy a rosszra kell készülni?"
   ],
+  "sccs": [
+    "Melyik helyzetben érzed a legvilágosabban, hogy ki vagy, és melyikben a legkevésbé?",
+    "Mi az, amit akkor is tennél, ha senki sem látná?",
+    "Kinek a véleményéhez igazítod leggyakrabban azt, hogy ki vagy?"
+  ],
   "gq6": [
     "Kinek vagy hálás, de még sosem mondtad el neki?",
     "Mi volt ma jó, amit könnyű lenne észre sem venni?",
@@ -293,6 +298,21 @@ export const guide = {
     "Melyik helyzetben jelenik meg ez a visszatérő gondolat?",
     "Mikor reagáltál már másképp egy hasonló helyzetben?",
     "Mit szeretnél legközelebb kipróbálni, amikor felismered ezt a mintát?"
+  ],
+  "mspss": [
+    "Kire gondolnál először, ha holnap nehéz napod lenne, és mit kérnél tőle?",
+    "Melyik forrásból hiányzik a legtöbb, és mit jelent számodra ez?",
+    "Ki az, akinek az utóbbi időben te nyújtottál támogatást?"
+  ],
+  "csi": [
+    "Mi az az egy apróság, ami mostanában jobbá tette a kapcsolatotokat?",
+    "Mit szeretnél, ha a párod észrevenne rólad?",
+    "Mikor érezted utoljára, hogy ugyanazon az oldalon álltok?"
+  ],
+  "wfc": [
+    "Melyik esti vagy hétvégi teendő szorul ki leggyakrabban a munka miatt?",
+    "Melyik irányú ütközés nehezebb számodra, és miért?",
+    "Mi lenne az a határ, amit már most be tudnál vezetni?"
   ],
   "pswq": [
       "Melyik aggodalom tér vissza leggyakrabban, és mikor szokott a leghangosabb lenni?",
