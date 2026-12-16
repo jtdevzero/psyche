@@ -15,7 +15,7 @@ title: Sleep quality (SCI total score)
 
 Espie et al. (2014) developed the SCI for everyday clinical use, on a sample of 30,941 people. The eight items ask about falling asleep, staying awake, sleep quality, daytime functioning, performance, the duration of the problem, bad nights per week, and the degree of distress. The internal consistency was strong (α ≥ 0.86), and the results correlated with the scores of the Pittsburgh Sleep Quality Index and the Insomnia Severity Index.
 
-According to the authors, the tool may be suitable for screening for insomnia symptoms according to the DSM-5. This wording is cautious, and it does not mean a diagnosis. At exactly which score the publication draws a line is not clear from the abstract; in the repo, the "probable insomnia" band at 16 and below is a local convention, which I have not verified.
+According to the authors, the tool may be suitable for screening for insomnia symptoms according to the DSM-5. This wording is cautious, and it does not mean a diagnosis. At exactly which score the publication draws a line is not clear from the abstract; in the app, the "probable insomnia" band at 16 and below is a local convention, not a validated band.
 
 The local Hungarian translation is not validated. The questionnaire does not measure the amount of sleep or daytime sleepiness separately; the Epworth scale serves that purpose (ess.total).
 

@@ -111,7 +111,7 @@ A beosztás három vágáson alapul (18, 27, 36); az érték a kilenc tétel ös
 
 **Nagyon alacsony és alacsony (27 alatt).** Alig követed, hogyan hatsz másokra. Állhat mögötte belső nyugalom, visszahúzódás vagy egyszerűen más érdeklődés.
 
-**Közepes (27–35).** A helyzet dönti el, mennyire figyelsz erre, és ritkán válik tehetté.
+**Közepes (27–35).** A helyzet dönti el, mennyire figyelsz erre, és ritkán válik teherré.
 
 **Magas (36 fölött).** Éberen követed, hogyan hatsz. A kérdés az, hogy ez játék vagy kényszer.
 

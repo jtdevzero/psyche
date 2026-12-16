@@ -91,7 +91,7 @@ A maintaining loop: fear of being hurt creates distance, the distance means less
 
 ## Low, medium and high score {d}
 
-The repository gives no bands; in the ranking, all that matters is where love stands among the other strengths. The three ranges are this chapter's own reading scheme; no published cut-off stands behind them.
+The app gives no bands; in the ranking, all that matters is where love stands among the other strengths. The three ranges are this chapter's own reading scheme; no published cut-off stands behind them.
 
 **Low (3–7).** Right now you feel close relationships to be less central, or it is hard for you to build deep relationships. The cause may be your situation, caution, a distance-keeping temperament or an earlier disappointment.
 
@@ -199,6 +199,6 @@ Write down when you felt connected, even with a stranger or an animal.
 
 [kutatás] Fredrickson (2004) places love within the theory of positive emotions. The cost of lacking relationships is shown by the meta-analysis of Holt-Lunstad and colleagues (2015) and the five-year follow-up of Cacioppo and colleagues (2010), and the development of attachment is analyzed by Fraley and colleagues (2011) and Fraley and Roisman (2019). In two follow-up studies (1209 and 495 people), Weziak-Bialowolska and colleagues (2021) found that an orientation toward the good of others went together over time with better life satisfaction, less anxiety and less loneliness; this is observational data and does not prove cause and effect.
 
-[magyarázat] None of the listed studies examined the three-item version used in the repository, so only cautious conclusions can be drawn about your score.
+[magyarázat] None of the listed studies examined the three-item version used in the app, so only cautious conclusions can be drawn about your score.
 
 Finally, the limits. The scale touches your relationship to relationships, not the quality of your relationships; the translation has no validation, the ranges came from me, and no expert has reviewed them. The strength of love is not a substitute for therapy, and it is not a diagnosis. If your relationships hurt, if loneliness weighs you down, or if you are going through abuse, control or threats, turn to a professional. If you sink deep into dark thoughts, the Lelki Elsősegély (mental health first-aid) line at 116-123 (Hungary) will take your call; in immediate danger, 112 is the way. If you are outside Hungary, call your local emergency number (112 in the EU).

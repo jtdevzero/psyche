@@ -126,7 +126,7 @@ Das Gemeinsame: Kurzfristig mildert das Urteil die Unsicherheit („wenigstens w
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Hier liest du den Mittelwert der beiden unbearbeiteten Antworten ab: von 1 bis 5, in halben Schritten. Die Grenzen der drei Bereiche (unter 2,5; zwischen 2,5 und 3,5; darüber) stammen aus der Einteilung des gesamten Fragebogens, eine lokale Vereinbarung des Repos, kein Schwellenwert aus der Literatur. Bei zwei Aussagen ist das sehr ungefähr.
+Hier liest du den Mittelwert der beiden unbearbeiteten Antworten ab: von 1 bis 5, in halben Schritten. Die Grenzen der drei Bereiche (unter 2,5; zwischen 2,5 und 3,5; darüber) stammen aus der Einteilung des gesamten Fragebogens, eine lokale Vereinbarung der App, kein validiertes Band und kein Schwellenwert aus der Literatur. Bei zwei Aussagen ist das sehr ungefähr.
 
 **Niedrig (Summe 2–4, Mittelwert höchstens 2).** Auf deine Fehler und die Eigenschaften, die du nicht magst, antwortest du selten mit Urteil und Ungeduld. Über deine Fehler lässt sich so leichter offen sprechen, weil es nichts zu verteidigen gibt. Es kann sein, dass der Fragebogen die Härte unterschätzt, wenn sie sich eher im Körper und im Schweigen zeigt.
 

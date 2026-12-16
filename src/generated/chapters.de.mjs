@@ -13217,7 +13217,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "Der Fragebogen verwendet drei Bereiche: unter 3,00 niedrig, 3,00–4,30 durchschnittlich, über 4,30 hoch. Nach Angabe der Seite sind das orientierende Bereiche der Autorinnen und Autoren der Skala. Ich habe sie im PubMed-Abstract nicht überprüft, eine ungarische Norm gibt es nicht, deshalb verwende sie nur zur Orientierung."
+      "t": "Der Fragebogen verwendet drei Bereiche: unter 3,00 niedrig, 3,00–4,30 durchschnittlich, über 4,30 hoch. Nach Angabe der Seite sind das orientierende Bereiche der Autorinnen und Autoren der Skala. Sie sind nicht quellengeprüft, eine ungarische Norm gibt es nicht, deshalb verwende sie nur zur Orientierung."
      },
      {
       "k": "p",
@@ -17679,7 +17679,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Wo endet die Zuverlässigkeit? Der ungarische Text ist eine Übersetzung vor Ort, Normdaten gibt es dazu nicht, und der hier vorgestellte Bereich beruht auf drei Items. Die Veröffentlichung, die die ursprüngliche Kurzform vorstellt (Kaufman und Kolleg:innen, 2016), habe ich in PubMed nicht gefunden, deshalb zitiere ich sie nicht; zu überprüfen. Die Bandgrenzen haben wir selbst festgelegt, und eine Fachpsychologin oder ein Fachpsychologe hat sie noch nicht durchgesehen. Das Ergebnis ist keine Diagnose und sagt nicht, was du fühlen „solltest“. Wenn Scham oder Schuld anhaltend bestehen bleiben, wende dich an die Hausärztin oder den Hausarzt oder an eine Psychologin; Hilfetelefon: 116-123 (Ungarn) (Lelki Elsősegély), bei Gefahr 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU)."
+      "t": "Wo endet die Zuverlässigkeit? Der ungarische Text ist eine Übersetzung vor Ort, Normdaten gibt es dazu nicht, und der hier vorgestellte Bereich beruht auf drei Items. Die Veröffentlichung, die die ursprüngliche Kurzform vorstellt (Kaufman und Kolleg:innen, 2016), habe ich in PubMed nicht gefunden, deshalb zitiere ich sie nicht. Die Bandgrenzen haben wir selbst festgelegt, und eine Fachpsychologin oder ein Fachpsychologe hat sie noch nicht durchgesehen. Das Ergebnis ist keine Diagnose und sagt nicht, was du fühlen „solltest“. Wenn Scham oder Schuld anhaltend bestehen bleiben, wende dich an die Hausärztin oder den Hausarzt oder an eine Psychologin; Hilfetelefon: 116-123 (Ungarn) (Lelki Elsősegély), bei Gefahr 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU)."
      }
     ]
    }
@@ -18254,7 +18254,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Zwei Dinge solltest du im Kopf behalten. Der Text ist eine Übersetzung vor Ort, ohne ungarische Normdaten, und die Veröffentlichung, die die ursprüngliche Kurzform vorstellt (Kaufman und Kolleg:innen, 2016), habe ich in PubMed nicht gefunden, deshalb zitiere ich sie nicht; zu überprüfen. Die Bänder haben die Redakteur:innen der Seite gezogen, eine Fachperson hat sie nicht gegengelesen. Das Ergebnis ist keine Diagnose und sagt auch dein Verhalten nicht voraus. Bei anhaltender Hoffnungslosigkeit ist die Hausärztin oder der Hausarzt oder die Psychologin der nächste Schritt; 116-123 (Ungarn) (Lelki Elsősegély) ist rund um die Uhr erreichbar, bei unmittelbarer Gefahr 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU)."
+      "t": "Zwei Dinge solltest du im Kopf behalten. Der Text ist eine Übersetzung vor Ort, ohne ungarische Normdaten, und die Veröffentlichung, die die ursprüngliche Kurzform vorstellt (Kaufman und Kolleg:innen, 2016), habe ich in PubMed nicht gefunden, deshalb zitiere ich sie nicht. Die Bänder haben die Redakteur:innen der Seite gezogen, eine Fachperson hat sie nicht gegengelesen. Das Ergebnis ist keine Diagnose und sagt auch dein Verhalten nicht voraus. Bei anhaltender Hoffnungslosigkeit ist die Hausärztin oder der Hausarzt oder die Psychologin der nächste Schritt; 116-123 (Ungarn) (Lelki Elsősegély) ist rund um die Uhr erreichbar, bei unmittelbarer Gefahr 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU)."
      }
     ]
    }
@@ -22613,7 +22613,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Im Modell von Gretchen Rubin stellt der Questioner jede Erwartung infrage und erfüllt nur, wovon er den Sinn sieht; so wird aus einer äußeren Erwartung eine innere, oder sie wird verworfen. Es ist ein Rahmen zur Selbstbeobachtung, kein Typ und keine Diagnose. Im Repo zeigt der Wert, wie oft du von den zwölf Situationen die Questioner-Reaktion gewählt hast. Er bedeutet nicht, dass du klüger oder ein schwierigerer Mensch bist als andere; nur dass du zu Erwartungen oft über die Frage „Verstehe ich, warum?\" gelangst.",
+      "t": "Im Modell von Gretchen Rubin stellt der Questioner jede Erwartung infrage und erfüllt nur, wovon er den Sinn sieht; so wird aus einer äußeren Erwartung eine innere, oder sie wird verworfen. Es ist ein Rahmen zur Selbstbeobachtung, kein Typ und keine Diagnose. In der App zeigt der Wert, wie oft du von den zwölf Situationen die Questioner-Reaktion gewählt hast. Er bedeutet nicht, dass du klüger oder ein schwierigerer Mensch bist als andere; nur dass du zu Erwartungen oft über die Frage „Verstehe ich, warum?\" gelangst.",
       "layer": "modell"
      },
      {
@@ -30921,7 +30921,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Die Skala misst keine konkrete Dankbarkeit, sondern eine längerfristige Bereitschaft. Sie zeigt nicht, wofür du dankbar bist, und auch nicht, ob das aufrichtig ist oder aus Pflichtgefühl kommt. Sie ersetzt nicht die Untersuchung von Wohlbefinden, gedrückter Stimmung oder Beziehungen. Sechs Aussagen sind zu wenig für ein differenziertes Bild. Der Fragebogen ist eine lokale Übersetzung; eine Validierung der ungarischen Fassung habe ich nicht gefunden. Die Beschreibung der Seite verweist auf die Verteilung einer amerikanischen Erwachsenenstichprobe (35 oder weniger ist das untere Viertel, über 39 die obere Hälfte); diese Zahl habe ich nicht überprüft, betrachte sie also als Orientierung, nicht als Maßstab."
+      "t": "Die Skala misst keine konkrete Dankbarkeit, sondern eine längerfristige Bereitschaft. Sie zeigt nicht, wofür du dankbar bist, und auch nicht, ob das aufrichtig ist oder aus Pflichtgefühl kommt. Sie ersetzt nicht die Untersuchung von Wohlbefinden, gedrückter Stimmung oder Beziehungen. Sechs Aussagen sind zu wenig für ein differenziertes Bild. Der Fragebogen ist eine lokale Übersetzung; eine Validierung der ungarischen Fassung habe ich nicht gefunden. Die Beschreibung der Seite verweist auf die Verteilung einer amerikanischen Erwachsenenstichprobe (35 oder weniger ist das untere Viertel, über 39 die obere Hälfte); diese Zahl ist quellenmäßig nicht überprüft, betrachte sie also als Orientierung, nicht als Maßstab."
      }
     ]
    },
@@ -31126,7 +31126,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "Die Bereiche (35 oder weniger, 36–38, 39 oder mehr) sind Orientierungshilfen der Seite; laut der Seite beruhen sie auf der Verteilung einer amerikanischen Erwachsenenstichprobe. Die Zahl habe ich nicht überprüft, an einer ungarischen Stichprobe wurde sie nicht erprobt, einen klinischen Grenzwert gibt es dahinter nicht."
+      "t": "Die Bereiche (35 oder weniger, 36–38, 39 oder mehr) sind Orientierungshilfen der Seite; laut der Seite beruhen sie auf der Verteilung einer amerikanischen Erwachsenenstichprobe. Die Zahl ist quellenmäßig nicht überprüft, an einer ungarischen Stichprobe wurde sie nicht erprobt, einen klinischen Grenzwert gibt es dahinter nicht."
      },
      {
       "k": "p",
@@ -31388,7 +31388,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Der größte Teil der zitierten Arbeiten wurde an studentischen, englischsprachigen, amerikanischen Stichproben durchgeführt und misst Zusammenhänge meist zu einem Zeitpunkt. Nach Davis und Kollegen ist die Wirkung von Dankbarkeitsübungen klein und unterscheidet sich gegenüber einer aktiven Kontrolle nicht immer. Der Fragebogen ist eine lokale Übersetzung: Eine ungarische Validierung habe ich nicht gefunden, die Bereiche sind Orientierungsrahmen, und die Zahl, die sich auf die amerikanische Stichprobe bezieht, habe ich nicht überprüft. Eine Fachperson hat ihn nicht geprüft. Der Wert ist keine Diagnose, kein Urteil und keine Prognose."
+      "t": "Der größte Teil der zitierten Arbeiten wurde an studentischen, englischsprachigen, amerikanischen Stichproben durchgeführt und misst Zusammenhänge meist zu einem Zeitpunkt. Nach Davis und Kollegen ist die Wirkung von Dankbarkeitsübungen klein und unterscheidet sich gegenüber einer aktiven Kontrolle nicht immer. Der Fragebogen ist eine lokale Übersetzung: Eine ungarische Validierung habe ich nicht gefunden, die Bereiche sind Orientierungsrahmen, und die Zahl, die sich auf die amerikanische Stichprobe bezieht, ist quellenmäßig nicht überprüft. Eine Fachperson hat ihn nicht geprüft. Der Wert ist keine Diagnose, kein Urteil und keine Prognose."
      }
     ]
    }
@@ -33013,7 +33013,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "Die drei Bereiche (unter 25, 25–34, über 35) dienen nur der Orientierung. Nach Angabe der Oberfläche beruhen sie auf internationalen Durchschnittswerten, das habe ich aber nicht überprüft, und eine ungarische Norm gibt es ebenfalls nicht."
+      "t": "Die drei Bereiche (unter 25, 25–34, über 35) dienen nur der Orientierung. Nach Angabe der Oberfläche beruhen sie auf internationalen Durchschnittswerten, das ist aber nicht quellengeprüft, und eine ungarische Norm gibt es ebenfalls nicht."
      },
      {
       "k": "p",
@@ -37325,7 +37325,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "Über wahrgenommene Responsivität und Zuhören schrieben Arican-Dinc und Gable (2023), über die Wirkung von Unterstützung Maisel und Gable (2009), über den Zusammenhang von wahrgenommener Reaktionsbereitschaft des Partners und langfristiger Gesundheit Stanton und Kollegen (2019), über den Zusammenhang von Kindheitsmisshandlung und späterer wahrgenommener Reaktionsbereitschaft Vaillancourt-Morel und Kollegen (2023). Stanton und Kollegen verfolgten 1208 Erwachsene zwanzig Jahre lang: Die Wirkung des absoluten Niveaus der wahrgenommenen Reaktionsbereitschaft des Partners auf die Sterblichkeit blieb mit den Kontrollvariablen nicht bestehen, aber ihre Veränderung hing über die emotionale Reaktivität mit dem späteren Risiko zusammen. Das ist ein Ergebnis auf Bevölkerungsebene, korrelativ, und nicht auf Einzelne übertragbar.",
+      "t": "Über wahrgenommene Responsivität und Zuhören schrieben Arican-Dinc und Gable (2023), über die Wirkung von Unterstützung Maisel und Gable (2009), über den Zusammenhang von wahrgenommener Reaktionsbereitschaft des Partners und langfristiger Gesundheit Stanton und Kollegen (2019), über den Zusammenhang von Kindheitsmisshandlung und späterer wahrgenommener Reaktionsbereitschaft Vaillancourt-Morel und Kollegen (2023). Stanton und Kollegen verfolgten 1208 Erwachsene zwanzig Jahre lang: Laut der Veröffentlichung sagte das Niveau der wahrgenommenen Reaktionsbereitschaft des Partners die Sterblichkeit nach Einbezug der Kontrollvariablen für sich allein nicht voraus; seine Veränderung und die emotionale Reaktivität hingen jedoch mit dem späteren Risiko zusammen. Das ist ein Ergebnis auf Bevölkerungsebene, korrelativ, und nicht auf Einzelne übertragbar.",
       "layer": "kutatás"
      },
      {
@@ -39364,7 +39364,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "Im Repository steht das Item im vierten Teil der Imago-Selbstreflexion, „Unerfüllte Bedürfnisse\", als neuntes in der Reihe der zehn Bedürfnisse: „Anerkennung – was ich getan habe, wurde gesehen und gewürdigt.\" Ein einzelnes Item, vier Antworten: 0 = du hast es bekommen, 1 = ein wenig gefehlt, 2 = mittelmäßig, 3 = völlig gefehlt. Es gibt kein umgepoltes Item und keinen Mittelwert; die Ergebnisseite listet deine am höchsten bewerteten Bedürfnisse auf."
+      "t": "In der App steht das Item im vierten Teil der Imago-Selbstreflexion, „Unerfüllte Bedürfnisse\", als neuntes in der Reihe der zehn Bedürfnisse: „Anerkennung – was ich getan habe, wurde gesehen und gewürdigt.\" Ein einzelnes Item, vier Antworten: 0 = du hast es bekommen, 1 = ein wenig gefehlt, 2 = mittelmäßig, 3 = völlig gefehlt. Es gibt kein umgepoltes Item und keinen Mittelwert; die Ergebnisseite listet deine am höchsten bewerteten Bedürfnisse auf."
      },
      {
       "k": "p",
@@ -39792,7 +39792,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Der Rahmen dahinter ist Hendrix' Imago-Theorie, die ein therapeutisches Modell ist, kein durch Forschung bestätigtes System. Im Repository versteht sich der Fragebogen nicht als Messinstrument. Eine Validierung der ungarischen Fassung habe ich nicht gefunden, Normdaten gibt es nicht. Das Wort bedeutet nicht, dass dich jemand anderes lenken muss: Es geht eher um das Bedürfnis nach Anleitung und sicherer Weitergabe von Erfahrung."
+      "t": "Der Rahmen dahinter ist Hendrix' Imago-Theorie, die ein therapeutisches Modell ist, kein durch Forschung bestätigtes System. In der App versteht sich der Fragebogen nicht als Messinstrument. Eine Validierung der ungarischen Fassung habe ich nicht gefunden, Normdaten gibt es nicht. Das Wort bedeutet nicht, dass dich jemand anderes lenken muss: Es geht eher um das Bedürfnis nach Anleitung und sicherer Weitergabe von Erfahrung."
      }
     ]
    },
@@ -40644,7 +40644,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Das konative Modell von Kolbe richtet neben Denken und Fühlen den Blick auf die instinktive Art zu handeln. Der Modus Faktensucher (Fact Finder) handelt davon, wie viele Informationen, Details und Hintergrunddaten du sammelst, bevor du dich bewegst. Die lokale Fassung im Repository berechnet das aus sechs Aussagen und gibt einen Wert zwischen 1 und 10 an. 7–10 ist der initiierende, 4–6 der flexible, 1–3 der widerstehende Bereich. Keiner ist besser oder schlechter als die anderen. Der Wert dient der Orientierung, er ersetzt das offizielle Kolbe-Ergebnis nicht und stimmt auch nicht mit ihm überein.",
+      "t": "Das konative Modell von Kolbe richtet neben Denken und Fühlen den Blick auf die instinktive Art zu handeln. Der Modus Faktensucher (Fact Finder) handelt davon, wie viele Informationen, Details und Hintergrunddaten du sammelst, bevor du dich bewegst. Die lokale Fassung in der App berechnet das aus sechs Aussagen und gibt einen Wert zwischen 1 und 10 an. 7–10 ist der initiierende, 4–6 der flexible, 1–3 der widerstehende Bereich. Keiner ist besser oder schlechter als die anderen. Der Wert dient der Orientierung, er ersetzt das offizielle Kolbe-Ergebnis nicht und stimmt auch nicht mit ihm überein.",
       "layer": "modell"
      },
      {
@@ -46990,7 +46990,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "**Optimistische Grundhaltung (über 19).** Du erwartest im Allgemeinen einen guten Ausgang. Es lohnt sich zu prüfen, ob neben der Zuversicht auch noch Platz für Vorsicht bleibt."
+      "t": "**Optimistische Grundhaltung (ab 19).** Du erwartest im Allgemeinen einen guten Ausgang. Es lohnt sich zu prüfen, ob neben der Zuversicht auch noch Platz für Vorsicht bleibt."
      },
      {
       "k": "p",
@@ -50221,7 +50221,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "Die folgenden drei Bereiche sind die eigene Einteilung dieser Seite; ein veröffentlichter Grenzwert steht nicht dahinter, und ungarische Normdaten habe ich nicht gefunden."
+      "t": "Die folgenden drei Bereiche sind eine lokale Einteilung, keine validierten Bänder; ein veröffentlichter Grenzwert steht nicht dahinter, und ungarische Normdaten habe ich nicht gefunden."
      },
      {
       "k": "p",
@@ -51078,7 +51078,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "Wir deuten den Mittelwert der fünf Items auf der Skala 0–5. Die Bereiche (bis 2,5, bis 3,5, darüber) sind die eigenen Festlegungen dieser Oberfläche; mit einem klinischen Grenzwert oder einer ungarischen Referenz lassen sie sich nicht untermauern."
+      "t": "Wir deuten den Mittelwert der fünf Items auf der Skala 0–5. Die Bereiche (bis 2,5, bis 3,5, darüber) sind lokale Vereinbarungen, keine validierten Bänder; mit einem klinischen Grenzwert oder einer ungarischen Referenz lassen sie sich nicht untermauern."
      },
      {
       "k": "p",
@@ -51785,7 +51785,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "Nach dem Umpolen der drei Items bedeutet eine höhere Zahl weniger Sorge. Die Bereichsgrenzen wurden für diese Oberfläche gezogen und lassen sich nicht als klinische Werte zitieren."
+      "t": "Nach dem Umpolen der drei Items bedeutet eine höhere Zahl weniger Sorge. Die Bereichsgrenzen sind lokale Vereinbarungen, keine validierten Bereiche, und lassen sich nicht als klinische Werte zitieren."
      },
      {
       "k": "p",
@@ -52127,7 +52127,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "Die Bereichsgrenzen legt diese Oberfläche zum Lesen fest; es sind keine veröffentlichten klinischen Grenzwerte, und für die ungarische Fassung gibt es keine Normdaten."
+      "t": "Die Bereichsgrenzen sind lokale Vereinbarungen zur Lesehilfe; es sind keine veröffentlichten klinischen Grenzwerte, und für die ungarische Fassung gibt es keine Normdaten."
      },
      {
       "k": "p",
@@ -53718,7 +53718,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Dieser ungarische Text ist eine lokale Übersetzung und wurde an keiner ungarischen Stichprobe untersucht. Das „hohe“ Band über 24 ist eine Festlegung der Oberfläche, durch keine Quelle gestützt, deshalb betrachte es nicht als Norm. Die Skala zeigt nicht, ob dein Leben objektiv Sinn hat, und sie misst weder Glück noch Religiosität noch Erfolg. Deine Antworten handeln eher davon, wie stimmig sich dein eigener Weg anfühlt, als davon, was du über die großen Fragen denkst."
+      "t": "Dieser ungarische Text ist eine lokale Übersetzung und wurde an keiner ungarischen Stichprobe untersucht. Das „hohe“ Band über 24 ist eine lokale Vereinbarung, kein validiertes Band, und durch keine Quelle gestützt, deshalb betrachte es nicht als Norm. Die Skala zeigt nicht, ob dein Leben objektiv Sinn hat, und sie misst weder Glück noch Religiosität noch Erfolg. Deine Antworten handeln eher davon, wie stimmig sich dein eigener Weg anfühlt, als davon, was du über die großen Fragen denkst."
      }
     ]
    },
@@ -54164,7 +54164,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Die Skala beschreibt, wie sehr dich die Frage beschäftigt, nicht, ob du auf dem richtigen Weg bist. Ein niedriger Wert kann Verschiedenes anzeigen: Du hast gefunden, was du gesucht hast; die Frage interessiert dich nicht; oder du hast die Suche aufgegeben. Die Oberfläche ordnet das Ergebnis auch in Viertel ein (Vorhandensein und Suche zusammen), wobei ein Wert über 24 „hoch“ ist; diese Grenze ist eine Festlegung der Seite, durch keine Quelle gestützt."
+      "t": "Die Skala beschreibt, wie sehr dich die Frage beschäftigt, nicht, ob du auf dem richtigen Weg bist. Ein niedriger Wert kann Verschiedenes anzeigen: Du hast gefunden, was du gesucht hast; die Frage interessiert dich nicht; oder du hast die Suche aufgegeben. Die App ordnet das Ergebnis auch in Viertel ein (Vorhandensein und Suche zusammen), wobei ein Wert über 24 „hoch“ ist; diese Grenze ist eine lokale Vereinbarung, kein validiertes Band, und durch keine Quelle gestützt."
      },
      {
       "k": "p",
@@ -54601,11 +54601,11 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Im Repo besteht die Ego-Subskala aus zehn Aussagen, du bewertest von 1 („sehr unzufrieden“) bis 5 („sehr zufrieden“), die Summe liegt zwischen 10 und 50. Eine umgekehrt gepolte Aussage gibt es nicht. Die Antworten beziehen sich auf die letzten sechs Monate. Wenn du keinen Partner oder keine Partnerin hast, lassen sich die Aussagen der Ego-Subskala trotzdem beantworten; dann erhält nur diese Subskala ein Ergebnis."
+      "t": "In der App besteht die Ego-Subskala aus zehn Aussagen, du bewertest von 1 („sehr unzufrieden“) bis 5 („sehr zufrieden“), die Summe liegt zwischen 10 und 50. Eine umgekehrt gepolte Aussage gibt es nicht. Die Antworten beziehen sich auf die letzten sechs Monate. Wenn du keinen Partner oder keine Partnerin hast, lassen sich die Aussagen der Ego-Subskala trotzdem beantworten; dann erhält nur diese Subskala ein Ergebnis."
      },
      {
       "k": "p",
-      "t": "Der im Repo laufende ungarische Text ist eine lokale Übersetzung: Sie wurde nicht Aussage für Aussage überprüft, eine Veröffentlichung zu einer ungarischen Validierung habe ich nicht gefunden, und ich behaupte nicht, dass sie das Originalinstrument genau wiedergibt."
+      "t": "Der in der App laufende ungarische Text ist eine lokale Übersetzung: Sie wurde nicht Aussage für Aussage überprüft, eine Veröffentlichung zu einer ungarischen Validierung habe ich nicht gefunden, und ich behaupte nicht, dass sie das Originalinstrument genau wiedergibt."
      },
      {
       "k": "p",
@@ -54624,7 +54624,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Einige der Aussagen betreffen den Körper (die Intensität der Erregung, die körperliche Funktion, der Orgasmus), einige deinen Geist (Fokus, Loslassen), einige deine Gefühle (Öffnung, Stimmung danach). Die letzte Aussage, die Freude, die du dem Partner oder der Partnerin bereitest, gehört im Repo hierher, obwohl ihr Inhalt nach außen zeigt; die Begründung für diese Einordnung habe ich nicht nachgeschlagen."
+      "t": "Einige der Aussagen betreffen den Körper (die Intensität der Erregung, die körperliche Funktion, der Orgasmus), einige deinen Geist (Fokus, Loslassen), einige deine Gefühle (Öffnung, Stimmung danach). Die letzte Aussage, die Freude, die du dem Partner oder der Partnerin bereitest, gehört in der App hierher, obwohl ihr Inhalt nach außen zeigt; für diese Einordnung gibt es keine quellengestützte Begründung."
      },
      {
       "k": "p",
@@ -55079,7 +55079,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Im Repo besteht die partner- und aktivitätsfokussierte Subskala aus zehn Aussagen (zum Beispiel Qualität des Orgasmus des Partners, sexuelle Kreativität, Verfügbarkeit, emotionale Öffnung, Initiative, Abwechslung und Häufigkeit der Tätigkeiten, das Gleichgewicht von Geben und Nehmen). Jede wird von 1 bis 5 bewertet, die Summe beträgt 10–50. Eine umgekehrt gepolte Aussage gibt es nicht. Der Zeitrahmen sind die letzten sechs Monate."
+      "t": "In der App besteht die partner- und aktivitätsfokussierte Subskala aus zehn Aussagen (zum Beispiel Qualität des Orgasmus des Partners, sexuelle Kreativität, Verfügbarkeit, emotionale Öffnung, Initiative, Abwechslung und Häufigkeit der Tätigkeiten, das Gleichgewicht von Geben und Nehmen). Jede wird von 1 bis 5 bewertet, die Summe beträgt 10–50. Eine umgekehrt gepolte Aussage gibt es nicht. Der Zeitrahmen sind die letzten sechs Monate."
      },
      {
       "k": "p",
@@ -60099,7 +60099,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "Der gesamte Bereich ist 0–24. Die Bänder hat die Seite bei Itemmittelwerten von 1,5 und 2,5 gezogen, von einer veröffentlichten klinischen Grenze ist nicht die Rede."
+      "t": "Der gesamte Bereich ist 0–24. Die Bänder sind lokale Vereinbarungen, keine validierten Bänder: Sie liegen bei Itemmittelwerten von 1,5 und 2,5, von einer veröffentlichten klinischen Grenze ist nicht die Rede."
      },
      {
       "k": "p",
@@ -60273,7 +60273,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Es gibt noch keine ungarischen Normdaten, unsere Übersetzung ist nicht validiert, und keine Fachperson hat sie durchgesehen. Die Bänder hat die Seite festgelegt. Der Wert ist keine Diagnose, und er sagt auch dein künftiges Verhalten nicht voraus."
+      "t": "Es gibt noch keine ungarischen Normdaten, unsere Übersetzung ist nicht validiert, und keine Fachperson hat sie durchgesehen. Die Bänder sind lokale Vereinbarungen, keine validierten Bänder. Der Wert ist keine Diagnose, und er sagt auch dein künftiges Verhalten nicht voraus."
      }
     ]
    }
@@ -72932,7 +72932,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Laut den Autoren kann das Instrument zum Screening auf Schlaflosigkeitssymptome nach DSM-5 geeignet sein. Diese Formulierung ist vorsichtig und bedeutet keine Diagnose. Bei welchem Wert die Veröffentlichung genau eine Grenze zieht, geht aus dem Abstract nicht hervor; im Repo ist der Bereich „wahrscheinliche Schlaflosigkeit“ bei 16 und darunter eine lokale Konvention, die ich nicht überprüft habe."
+      "t": "Laut den Autoren kann das Instrument zum Screening auf Schlaflosigkeitssymptome nach DSM-5 geeignet sein. Diese Formulierung ist vorsichtig und bedeutet keine Diagnose. Bei welchem Wert die Veröffentlichung genau eine Grenze zieht, geht aus dem Abstract nicht hervor; in der App ist der Bereich „wahrscheinliche Schlaflosigkeit“ bei 16 und darunter eine lokale Konvention, kein validiertes Band."
      },
      {
       "k": "p",
@@ -75772,7 +75772,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "Hier liest du den Mittelwert der beiden unbearbeiteten Antworten ab: von 1 bis 5, in halben Schritten. Die Grenzen der drei Bereiche (unter 2,5; zwischen 2,5 und 3,5; darüber) stammen aus der Einteilung des gesamten Fragebogens, eine lokale Vereinbarung des Repos, kein Schwellenwert aus der Literatur. Bei zwei Aussagen ist das sehr ungefähr."
+      "t": "Hier liest du den Mittelwert der beiden unbearbeiteten Antworten ab: von 1 bis 5, in halben Schritten. Die Grenzen der drei Bereiche (unter 2,5; zwischen 2,5 und 3,5; darüber) stammen aus der Einteilung des gesamten Fragebogens, eine lokale Vereinbarung der App, kein validiertes Band und kein Schwellenwert aus der Literatur. Bei zwei Aussagen ist das sehr ungefähr."
      },
      {
       "k": "p",
@@ -76094,7 +76094,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Was das Ergebnis nicht zeigt: Es misst nicht, wie freundlich du zu anderen bist, und auch nicht, ob du in der Praxis tatsächlich für dich sorgst. Die Antwort spiegelt Absicht und Selbstbild wider, nicht beobachtetes Verhalten. Sie ist nicht dasselbe wie Selbstwert, gute Laune oder Selbstzufriedenheit. Sie ist nicht diagnostisch und sagt nichts über seelischen Zustand oder Störung aus. Die Aussagen sind lokale Übersetzungen, die an einer ungarischen Stichprobe nicht geprüft wurden, nutze das Ergebnis also zur Orientierung. Die Bereiche sind Konventionen des Repos, keine veröffentlichten Werte."
+      "t": "Was das Ergebnis nicht zeigt: Es misst nicht, wie freundlich du zu anderen bist, und auch nicht, ob du in der Praxis tatsächlich für dich sorgst. Die Antwort spiegelt Absicht und Selbstbild wider, nicht beobachtetes Verhalten. Sie ist nicht dasselbe wie Selbstwert, gute Laune oder Selbstzufriedenheit. Sie ist nicht diagnostisch und sagt nichts über seelischen Zustand oder Störung aus. Die Aussagen sind lokale Übersetzungen, die an einer ungarischen Stichprobe nicht geprüft wurden, nutze das Ergebnis also zur Orientierung. Die Bereiche sind Konventionen der App, keine veröffentlichten Werte."
      }
     ]
    },
@@ -86645,7 +86645,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "Auf der Oberfläche läuft die dritte Subskala der Skala zum sexuellen Selbstschema bei Männern. Die Originalarbeit, die Veröffentlichung von Andersen und Kollegen aus dem Jahr 1999, beschrieb bei Männern drei Dimensionen des sexuellen Selbstschemas: leidenschaftlich-liebevolle, kraftvoll-aggressive und offen-liberale Merkmale. Im Repository steht diese Dimension unter dem Namen Offen-Direkt, mit neun Adjektiven: direkt, geradeheraus, hemmungslos, erfahren, aufgeschlossen, liberal, ehrlich, locker, offen. Jedes Item bewertest du von 0 bis 6, die Summe liegt bei 0–54, umgekehrt gepolte Items gibt es nicht."
+      "t": "Auf der Oberfläche läuft die dritte Subskala der Skala zum sexuellen Selbstschema bei Männern. Die Originalarbeit, die Veröffentlichung von Andersen und Kollegen aus dem Jahr 1999, beschrieb bei Männern drei Dimensionen des sexuellen Selbstschemas: leidenschaftlich-liebevolle, kraftvoll-aggressive und offen-liberale Merkmale. In der App steht diese Dimension unter dem Namen Offen-Direkt, mit neun Adjektiven: direkt, geradeheraus, hemmungslos, erfahren, aufgeschlossen, liberal, ehrlich, locker, offen. Jedes Item bewertest du von 0 bis 6, die Summe liegt bei 0–54, umgekehrt gepolte Items gibt es nicht."
      },
      {
       "k": "p",
@@ -87120,11 +87120,11 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "Auf der Oberfläche läuft eine Subskala der Männerversion der Sexual Self-Schema Scale, die Andersen und Kollegen 1999 veröffentlicht haben. Die Originalarbeit beschrieb drei Dimensionen: leidenschaftlich-liebevolle, kraftvoll-aggressive und offen-liberale Merkmale. Im Repository steht die zweite Dimension unter dem Namen Stark-Unabhängig und besteht aus sieben Adjektiven: stark (machtvoll), unabhängig, dominant, individualistisch, selbstsicher, unverblümt und aggressiv. Jedes bewertest du von 0 bis 6 danach, wie sehr es dich als sexuelles Wesen kennzeichnet. Die Gesamtpunktzahl liegt zwischen 0 und 42, umgekehrt gepolte Items gibt es nicht."
+      "t": "Auf der Oberfläche läuft eine Subskala der Männerversion der Sexual Self-Schema Scale, die Andersen und Kollegen 1999 veröffentlicht haben. Die Originalarbeit beschrieb drei Dimensionen: leidenschaftlich-liebevolle, kraftvoll-aggressive und offen-liberale Merkmale. In der App steht die zweite Dimension unter dem Namen Stark-Unabhängig und besteht aus sieben Adjektiven: stark (machtvoll), unabhängig, dominant, individualistisch, selbstsicher, unverblümt und aggressiv. Jedes bewertest du von 0 bis 6 danach, wie sehr es dich als sexuelles Wesen kennzeichnet. Die Gesamtpunktzahl liegt zwischen 0 und 42, umgekehrt gepolte Items gibt es nicht."
      },
      {
       "k": "p",
-      "t": "Ob die Items des Repositorys dem ursprünglichen Instrument genau entsprechen, konnte ich nicht entscheiden. Die Items der ungarischen Fassung sind nicht gesondert überprüft, zu einer inländischen Validierung habe ich keine Veröffentlichung gefunden, und inländische Durchschnittswerte gibt es nicht."
+      "t": "Ob die Items der App dem ursprünglichen Instrument genau entsprechen, konnte ich nicht entscheiden. Die Items der ungarischen Fassung sind nicht gesondert überprüft, zu einer inländischen Validierung habe ich keine Veröffentlichung gefunden, und inländische Durchschnittswerte gibt es nicht."
      },
      {
       "k": "p",
@@ -95242,7 +95242,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Wichtig ist, dass die Wortwahl der dritten Aussage („der Schwung reißt mich mit\") sich mit dem Begriff der Vitalität (im Ungarischen Lendület, „Schwung\") überschneidet, was schon in der Formulierung des Fragebogens eine saubere Trennung erschwert. Der ungarische Text auf dieser Oberfläche ist eine lokale Übersetzung, ihre Validierung habe ich nicht geprüft. Die Bereiche beruhen auf den Orientierungswerten (2,88 und 4,66) für die gesamte Skala aus einer nicht ungarischen Stichprobe und gelten für die Subskala als lokale Konvention."
+      "t": "Wichtig ist, dass die Wortwahl der dritten Aussage („der Schwung reißt mich mit\") sich mit dem Begriff der Vitalität (im Ungarischen Lendület, „Schwung\") überschneidet, was schon in der Formulierung des Fragebogens eine saubere Trennung erschwert. Der ungarische Text in der App ist eine lokale Übersetzung; von einer validierten ungarischen Fassung weiß ich nichts. Die Bereiche beruhen auf den Orientierungswerten (2,88 und 4,66) für die gesamte Skala aus einer nicht ungarischen Stichprobe und gelten für die Subskala als lokale Konvention."
      },
      {
       "k": "p",
@@ -100474,7 +100474,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Diese drei Sätze sind eine hier, im Repo, entstandene Verkürzung, die keine Übereinstimmung mit dem offiziellen VIA-IS beansprucht, und von einer ungarischen Validierung weiß ich nichts. Die Struktur des längeren Originals wurde an großen Stichproben analysiert: In den Antworten von 458.998 Erwachsenen sah McGrath (2014) statt des Sechs-Tugenden-Modells eine fünffaktorielle Struktur zweiter Ebene, und die Stichprobe von 447.573 Personen von Ng und Kollegen (2017) zeigte neben sechs Tugenden einen allgemeinen Positivitätsfaktor, was auch bedeutet, dass die Antworten zu wünschenswerten Stärken miteinander mitschwingen."
+      "t": "Diese drei Sätze sind eine hier, in der App, entstandene Verkürzung, die keine Übereinstimmung mit dem offiziellen VIA-IS beansprucht, und von einer ungarischen Validierung weiß ich nichts. Die Struktur des längeren Originals wurde an großen Stichproben analysiert: In den Antworten von 458.998 Erwachsenen sah McGrath (2014) statt des Sechs-Tugenden-Modells eine fünffaktorielle Struktur zweiter Ebene, und die Stichprobe von 447.573 Personen von Ng und Kollegen (2017) zeigte neben sechs Tugenden einen allgemeinen Positivitätsfaktor, was auch bedeutet, dass die Antworten zu wünschenswerten Stärken miteinander mitschwingen."
      },
      {
       "k": "p",
@@ -104264,7 +104264,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "Das Repositorium gibt keine Bereiche vor, in der Rangliste zählt nur, wo die Liebe unter den anderen Stärken steht. Die drei Bereiche sind die eigene Leseeinteilung dieses Kapitels, ein veröffentlichter Grenzwert steht nicht dahinter."
+      "t": "Die App gibt keine Bereiche vor, in der Rangliste zählt nur, wo die Liebe unter den anderen Stärken steht. Die drei Bereiche sind die eigene Leseeinteilung dieses Kapitels, ein veröffentlichter Grenzwert steht nicht dahinter."
      },
      {
       "k": "p",
@@ -104491,7 +104491,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Keine der aufgeführten Studien untersuchte die Version mit drei Items aus dem Repositorium, deshalb lassen sich über deinen Wert nur vorsichtige Schlüsse ziehen.",
+      "t": "Keine der aufgeführten Studien untersuchte die Version mit drei Items aus der App, deshalb lassen sich über deinen Wert nur vorsichtige Schlüsse ziehen.",
       "layer": "magyarázat"
      },
      {
@@ -104983,7 +104983,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Die im Repositorium laufende Version ist ein gekürzter, lokaler, modellbasierter Itemsatz: Eine Übereinstimmung mit dem offiziellen Instrument VIA-IS behaupte ich nicht, eine Validierung des ungarischen Textes habe ich nicht gefunden. Die Faktorenanalysen an großen Stichproben beziehen sich auf den offiziellen, längeren Fragebogen. McGrath (2014) bestätigte an den Antworten von 458 998 amerikanischen Erwachsenen die ursprünglichen sechs Tugenden nicht eindeutig, sondern fand eine fünffaktorielle Lösung zweiter Ordnung, Ng und Kollegen (2017) beschrieben an einer Stichprobe von 447 573 Personen sechs Tugenden und einen allgemeinen Positivitätsfaktor. Bei drei Items sind diese Ergebnisse nur als ferner Hintergrund brauchbar."
+      "t": "Die in der App laufende Version ist ein gekürzter, lokaler, modellbasierter Itemsatz: Eine Übereinstimmung mit dem offiziellen Instrument VIA-IS behaupte ich nicht, eine Validierung des ungarischen Textes habe ich nicht gefunden. Die Faktorenanalysen an großen Stichproben beziehen sich auf den offiziellen, längeren Fragebogen. McGrath (2014) bestätigte an den Antworten von 458 998 amerikanischen Erwachsenen die ursprünglichen sechs Tugenden nicht eindeutig, sondern fand eine fünffaktorielle Lösung zweiter Ordnung, Ng und Kollegen (2017) beschrieben an einer Stichprobe von 447 573 Personen sechs Tugenden und einen allgemeinen Positivitätsfaktor. Bei drei Items sind diese Ergebnisse nur als ferner Hintergrund brauchbar."
      },
      {
       "k": "p",
@@ -106325,7 +106325,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Das ist nicht das offizielle VIA-IS: Das Repositorium verwendet für diese Stärke drei Sätze. Den psychometrischen Hintergrund der überarbeiteten Fassung des offiziellen Instruments behandeln McGrath und Wallace (2021), er erstreckt sich aber nicht auf uns. Eine Veröffentlichung zur ungarischen Validierung habe ich nicht gefunden. Der Fragebogen zeigt auch nicht, wie gut du darin bist, deine eigenen Gefühle zu verstehen, und misst keine Empathie."
+      "t": "Das ist nicht das offizielle VIA-IS: Die App verwendet für diese Stärke drei Sätze. Den psychometrischen Hintergrund der überarbeiteten Fassung des offiziellen Instruments behandeln McGrath und Wallace (2021), er erstreckt sich aber nicht auf uns. Eine Veröffentlichung zur ungarischen Validierung habe ich nicht gefunden. Der Fragebogen zeigt auch nicht, wie gut du darin bist, deine eigenen Gefühle zu verstehen, und misst keine Empathie."
      }
     ]
    },
@@ -106720,7 +106720,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Keine davon untersuchte die Selbsteinschätzung mit drei Items aus dem Repositorium, deshalb sind die Schlussfolgerungen eingeschränkt. Die Daten zur empathischen Genauigkeit beziehen sich auf Paare, nicht auf dich individuell.",
+      "t": "Keine davon untersuchte die Selbsteinschätzung mit drei Items aus der App, deshalb sind die Schlussfolgerungen eingeschränkt. Die Daten zur empathischen Genauigkeit beziehen sich auf Paare, nicht auf dich individuell.",
       "layer": "magyarázat"
      },
      {
@@ -107693,7 +107693,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Die Version des Repos ist gekürzt, mit drei Items pro Stärke, und nicht der offizielle VIA-Fragebogen. Wie sehr sie ihm entspricht, behaupte ich nicht. Die Kurzformen des offiziellen, überarbeiteten VIA-Inventars haben McGrath und Wallace (2021) an 743 und 631 Erwachsenen getestet; ihrer Ansicht nach erfüllt das Instrument die psychometrischen Erwartungen größtenteils. Das erstreckt sich nicht auf unsere drei Items. Eine ungarische Validierung ist mir nicht bekannt."
+      "t": "Die Version der App ist gekürzt, mit drei Items pro Stärke, und nicht der offizielle VIA-Fragebogen. Wie sehr sie ihm entspricht, behaupte ich nicht. Die Kurzformen des offiziellen, überarbeiteten VIA-Inventars haben McGrath und Wallace (2021) an 743 und 631 Erwachsenen getestet; ihrer Ansicht nach erfüllt das Instrument die psychometrischen Erwartungen größtenteils. Das erstreckt sich nicht auf unsere drei Items. Eine ungarische Validierung ist mir nicht bekannt."
      },
      {
       "k": "p",
@@ -108312,7 +108312,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "Die Oberfläche verwendet vier Bereiche (auf der Skala von 0 bis 100): 28 und darunter sehr niedrig, 29–48 niedrig, 49–72 mittel, über 73 gutes Befinden. In der Fachliteratur gibt es auch vorgeschlagene Screening-Werte, ich habe sie aber im PubMed-Abstract nicht überprüft, und auch ungarische Normdaten stehen nicht dahinter, deshalb dienen die Bereiche nur der Orientierung. Keine Diagnose."
+      "t": "Die Oberfläche verwendet vier Bereiche (auf der Skala von 0 bis 100): 28 und darunter sehr niedrig, 29–48 niedrig, 49–72 mittel, über 73 gutes Befinden. In der Fachliteratur gibt es auch vorgeschlagene Screening-Werte, sie sind aber nicht quellengeprüft, und auch ungarische Normdaten stehen nicht dahinter, deshalb dienen die Bereiche nur der Orientierung. Keine Diagnose."
      },
      {
       "k": "p",

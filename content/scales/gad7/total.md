@@ -84,7 +84,7 @@ A szorongás megugrik váratlan hír, új feladat, döntés, betegség, anyagi b
 
 **Szorongás és félelem.** A félelem jelen lévő veszélyre válaszol, a szorongás elképzeltre.
 
-**Szorongás és stressz.** A stressz kimenete a terhelés, a szorongás az előrejelzés. Mindkettő együtt is jár (lásd a havi stresszmutatót).
+**Szorongás és stressz.** A stressz kimenete a terhelés, a szorongás az előrejelzés. Mindkettő együtt is járhat.
 
 **Szorongás és lehangoltság.** A tünetek részben átfednek (alvás, koncentráció, fáradtság). Ha az örömtelenség vagy a reménytelenség áll előtérben, a kivizsgálás szakember dolga.
 

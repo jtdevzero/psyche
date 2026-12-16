@@ -7,7 +7,7 @@ title: Fact Finder (Action Modes)
 
 [példa] Before buying a new phone, Zsolt reads three reviews, makes a spreadsheet, and even looks up the exact model number. Meanwhile his friend would have decided long ago. Zsolt is not slow, he only feels safe when he knows what he is building on.
 
-[modell] Alongside thinking and feeling, the Kolbe conative model looks at the instinctive way of taking action. The Fact Finder mode is about how much information, detail and background data you gather before you move. The local version in this repository calculates this from six statements and gives a value between 1 and 10. 7–10 is the initiating band, 4–6 the flexible, 1–3 the resistant. Neither is better or worse than the others. The value is informational, it does not replace the official Kolbe result, and it does not match it either.
+[modell] Alongside thinking and feeling, the Kolbe conative model looks at the instinctive way of taking action. The Fact Finder mode is about how much information, detail and background data you gather before you move. The local version in this app calculates this from six statements and gives a value between 1 and 10. 7–10 is the initiating band, 4–6 the flexible, 1–3 the resistant. Neither is better or worse than the others. The value is informational, it does not replace the official Kolbe result, and it does not match it either.
 
 [kérdés] In which of your last decisions was your knowledge enough, and in which did you wait unnecessarily for one more piece of data?
 

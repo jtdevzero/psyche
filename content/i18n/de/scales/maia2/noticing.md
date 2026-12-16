@@ -69,7 +69,7 @@ Das Bemerken wird schlechter bei langer Bildschirmzeit, vor einer Frist, bei Sch
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die Bereichsgrenzen legt diese Oberfläche zum Lesen fest; es sind keine veröffentlichten klinischen Grenzwerte, und für die ungarische Fassung gibt es keine Normdaten.
+Die Bereichsgrenzen sind lokale Vereinbarungen zur Lesehilfe; es sind keine veröffentlichten klinischen Grenzwerte, und für die ungarische Fassung gibt es keine Normdaten.
 
 **Niedrig (unter 2,0).** Du bemerkst Körpersignale selten oder denkst selten an sie. Es kann sein, dass es wenige gibt, oder dass deine Aufmerksamkeit woanders ist. **Mittel (2,0–3,5).** Du nimmst sie von Zeit zu Zeit wahr, vor allem bei einem stärkeren Signal oder in einem stillen Moment. **Hoch (über 3,5).** Du verfolgst Körpersignale oft. Das ist ein Vorteil, wenn es nicht mit Sorge einhergeht; wenn doch, sieh dir das Ergebnis von Nicht-Sorgen an.
 
