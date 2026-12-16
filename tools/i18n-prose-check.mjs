@@ -8,7 +8,7 @@ const root=new URL('../content/i18n/',import.meta.url)
 const args=process.argv.slice(2),strict=args.includes('--strict'),quiet=args.includes('--quiet')
 const langs=args.filter(a=>/^(en|de)$/.test(a));if(!langs.length)langs.push('en','de')
 const tags=s=>(s.match(/<\/?[a-z][^>]*>|\{[^}]+\}/gi)||[]).map(x=>x.replace(/\s+/g,' ')).sort().join('|')
-const NAMES=/Lelki Elsősegély Telefonszolgálat|Márk|Gergő|Dóra|Ádám|Nóra|Zsófi|Réka|Tímea|Péter|Zoltán|Bálint|Ágnes|Évi|Éva/g
+const NAMES=/Lelki Elsősegély Telefonszolgálat|Márk|Gergő|Dóra|Ádám|Nóra|Zsófi|Réka|Tímea|Péter|Zoltán|Bálint|Ágnes|Évi|Éva|Áron|Ábel|Ákos|Ödön|Ödön|Ildikó|Zsolt/g
 const HU_CHARS=/[áéíóőúű]/i,HU_WORDS=/\b(és|hogy|nem|vagy|egy|még|nagyon|mindig|soha)\b/i
 const OUTSIDE={en:/outside Hungary/i,de:/außerhalb Ungarns/i}
 export const words=t=>t.split(/\s+/).filter(Boolean).length
