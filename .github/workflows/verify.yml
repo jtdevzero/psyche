@@ -28,6 +28,9 @@ jobs:
           node tests/therapist-test.mjs
           node tests/ysq-extra-test.mjs
           node tests/result-board-test.mjs
+          node tests/lazy-chapters-test.mjs
+          node tests/perf-budget-test.mjs
+          node tests/check-live-test.mjs
           node tools/build-index.mjs --check
           node tools/content-audit.mjs --check
           node tools/stamp-sw.mjs --check
@@ -44,3 +47,22 @@ jobs:
           node tests/browser-ysq-extra-test.mjs
           node tests/browser-result-test.mjs
           node tests/browser-i18n-test.mjs
+          node tests/browser-routes-test.mjs
+          node tests/browser-offline-test.mjs
+          node tests/browser-perf-test.mjs
+  # Párhuzamos munkaszál: akadálymentesség (axe-core), nem definiált azonosítók (eslint) és Lighthouse. A három eszköz csak fejlesztői/CI eszköz,
+  # --no-save telepítéssel, a kiszolgált oldalba nem kerül be.
+  quality:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install --no-save --ignore-scripts playwright@1.56.1 axe-core@4.14.1 eslint@10.1.0 lighthouse@12.8.2 chrome-launcher@1.2.3
+      - run: npx eslint -c tools/eslint.config.mjs $(ls *.mjs | grep -v 'test\|serve\|bundle\|audit.mjs') src
+      - run: node tests/browser-axe-test.mjs
+        env:
+          CI: 'true'
+      - run: node tools/lighthouse-check.mjs

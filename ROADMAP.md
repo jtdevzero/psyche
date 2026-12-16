@@ -61,7 +61,7 @@ Elkészült és tesztelt: AGENTS.md/CLAUDE.md/MASTER-PROMPT, tartalmi audit és 
 3. `content/sources.json` a `glossary8.mjs` `sources8` helyett, kulccsal és évvel; a `verify-sources` erre álljon át.
 4. A régi `#chapter9/ysq/ed/deep` útvonalak átirányítással.
 5. Pontozási verzió a mentésekben (2/B pont 4.) és tartalom-hash a gyorsítótárban.
-6. `app.mjs` (117 KB) szétbontása modulonként, zöld tesztekkel (cél: 30 KB alatti összekötő réteg).
+6. `app.mjs` szétbontása modulonként, zöld tesztekkel (cél: 30 KB alatti összekötő réteg). 10.21: 117 KB → 90 KB (format, dom, tables, charts, report-book, settings, fragments); a `question`, `result`, `center`, `route` és a mérés-nézetek még az `app.mjs`-ben vannak.
 
 ## Megfigyelt, még nem javított
 

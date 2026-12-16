@@ -4,7 +4,10 @@ import assert from 'node:assert/strict'
 import http from 'node:http'
 import {readFile} from 'node:fs/promises'
 import {fileURLToPath} from 'node:url'
-import {chapters} from '../src/generated/chapters.mjs'
+import {chapterIndex} from '../src/generated/chapters.mjs'
+// a szöveg kérdőívenként külön modulban van: a teszt a várt szerkezetet a csomagokból olvassa
+const chapters={}
+for(const inst of new Set(Object.values(chapterIndex).map(c=>c.instrument)))Object.assign(chapters,(await import('../src/generated/ch-'+inst+'.mjs')).default)
 const root=fileURLToPath(new URL('..',import.meta.url))
 const mime={mjs:'text/javascript',js:'text/javascript',css:'text/css',html:'text/html',png:'image/png',svg:'image/svg+xml',ttf:'font/ttf',webmanifest:'application/manifest+json'}
 const server=http.createServer(async(req,res)=>{
@@ -24,7 +27,7 @@ try{
  const worker=async k=>{
  const page=await ctx.newPage()
  page.on('pageerror',e=>errors.push(String(e)));page.on('console',m=>{if(m.type()==='error'&&!/MIME|manifest|favicon/i.test(m.text()))errors.push(m.text())})
- const open=async h=>{await page.goto(url+'#'+h);await page.reload();await page.waitForSelector('main h1',{timeout:8000});await page.waitForTimeout(150)}
+ const open=async h=>{await page.goto(url+'#'+h);await page.reload();await page.waitForSelector(h.startsWith('chapter9/')?'#md10':'main h1',{timeout:8000});await page.waitForTimeout(150)}
  const visible=()=>page.locator('#md10 > section:not([hidden])').count()
  for(const slug of slugs.filter((_,n)=>n%4===k)){
   const [id,key]=slug.split('.'),ch=chapters[slug]
