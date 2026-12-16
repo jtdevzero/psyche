@@ -1,4 +1,4 @@
-const cacheName='psyche-static-39ae5371de85'
+const cacheName='psyche-static-d612c797d261'
 const assets=[
   "./",
   "./index.html",
@@ -18,6 +18,8 @@ const assets=[
   "./src/features/audit-page.mjs",
   "./src/features/use-intro.mjs",
   "./src/features/use-views.mjs",
+  "./src/features/update-notice.mjs",
+  "./src/features/csv-export.mjs",
   "./src/generated/audit-public.mjs",
   "./src/features/therapist.mjs",
   "./src/features/reader.mjs",
@@ -166,6 +168,8 @@ self.addEventListener('install',e=>e.waitUntil((async()=>{
  const cache=await caches.open(cacheName)
  await cache.addAll(assets.map(p=>new Request(new URL(p,self.registration.scope),{cache:'reload'})))
 })()))
+// az új változat csak a felhasználó gombnyomására lép életbe (nincs automatikus átvétel), így kitöltés közben nem frissül az oldal
+self.addEventListener('message',e=>{if(e.data&&e.data.type==='SKIP_WAITING')self.skipWaiting()})
 self.addEventListener('activate',e=>e.waitUntil((async()=>{
  for(const key of await caches.keys())if(key.startsWith('psyche-static-')&&key!==cacheName)await caches.delete(key)
  await self.clients.claim()

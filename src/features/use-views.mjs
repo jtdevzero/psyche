@@ -1,6 +1,7 @@
 // 10.40 · Használat: haladásnézet és globális kereső. Lustán töltődik (dinamikus import az app.mjs-ből), induláskor nem kerül a gráfba; a nézetek a globalThis.psycheUse jegyzékbe regisztrálnak.
 // A tiszta modellfüggvények DOM nélkül tesztelhetők; a nézetek a kapott `main` elembe írnak, minden szöveg escape-elve.
 import {esc} from '../core/format.mjs'
+import {mountCsv} from './csv-export.mjs'
 import {fold,buildIndex,searchIndex,snippet} from './reader.mjs'
 import {progressSummary} from '../core/progress.mjs'
 import {chapterSlugs,loadChapter,getChapter,hasChapter} from './chapter.mjs'
@@ -131,3 +132,4 @@ useMod40.searchView=({main,state})=>{
  }
  run();box.focus()
 }
+useMod40.csvMount=({el,rows,C})=>mountCsv(el,rows,C)

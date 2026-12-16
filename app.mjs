@@ -618,7 +618,7 @@ function reports(){
  <p>Jelöld ki a megosztani kívánt méréseket. A napló, a tételes válaszok és a félbehagyott tesztek kimaradnak. A letöltött fájl titkosítatlan.</p>
  <div class="tools"><select id="scope" aria-label="Teszt kiválasztása"><option value="">Minden kérdőív</option>${ids.filter(id=>latest(id)).map(id=>'<option value="'+id+'">'+esc(C[id].title)+'</option>').join('')}</select><button id="recent">Tesztenként a legutóbbi</button><button id="none">Kijelölés törlése</button></div>
  <label><input id="maskReport" type="checkbox"> Csak skálák · dátumok, mérési összefoglalók és idősorok nélkül (PDF és JSON)</label><p>A skálaértékek önmagukban is érzékenyek. Megosztás előtt ellenőrizd az előnézetet és kapcsold ki a böngésző nyomtatási fejléceit.</p><div id="choices"></div>
- <div class="tools"><span id="selected" role="status"></span><button class="btn" id="pdf">Nyomtatás / PDF</button><button id="json">Kijelöltek JSON-fájlba</button></div></div><div id="report"></div>`
+ <div class="tools"><span id="selected" role="status"></span><button class="btn" id="pdf">Nyomtatás / PDF</button><button id="json">Kijelöltek JSON-fájlba</button></div><div id="csvSlot"></div></div><div id="report"></div>`
  const picked=new Set()
  let payload=[]
  function preview(){
@@ -645,7 +645,7 @@ function reports(){
   a.href=URL.createObjectURL(new Blob([JSON.stringify({version:1,measurements:$('#maskReport').checked?payload.map(({id,title,scales})=>({id,title,scales})):payload},null,2)],{type:'application/json'}))
   a.download='psyche-riport.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)
  }
- choices()
+ choices();useRun('csvMount',{el:$('#csvSlot'),rows:()=>rows.filter(x=>picked.has(x.time)),C},'#reports')
 }
 function weekData(){
  const now=new Date(),today=(now.getDay()+6)%7
@@ -711,7 +711,7 @@ function offline(){
  if(location.protocol==='file:'){status.textContent='Önálló fájl';return}
  if(!('serviceWorker' in navigator)){status.textContent='Csak online';return}
  const show=()=>status.textContent=navigator.onLine?'Offline használatra kész':'Offline mód'
- navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{
+ navigator.serviceWorker.register('./sw.js').then(r=>{const u=()=>r.waiting&&navigator.serviceWorker.controller&&import('./src/features/update-notice.mjs').then(m=>m.watchUpdates(r));u();r.onupdatefound=()=>r.installing.onstatechange=u;return navigator.serviceWorker.ready}).then(()=>{
   show();window.addEventListener('online',show);window.addEventListener('offline',show)
   prefetchLanguage(i18nLang,[...new Set(Object.values(chapterIndex).map(c=>c.instrument))],ids,chapterVersion).catch(()=>{})
  }).catch(()=>status.textContent='Offline mentés nem érhető el')

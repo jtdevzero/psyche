@@ -2592,5 +2592,15 @@
  "Általában, a jelenlegi kapcsolataid alapján.": "In general, based on your current relationships.",
  "Általában, a jelenlegi munkád alapján.": "In general, based on your current job.",
  "Észlelt társas támogatás (MSPSS) ↗": "Perceived social support (MSPSS) ↗",
- "Önbevallás; az okot (munkaidő, hozzáállás, családi helyzet) nem különíti el. Nem azonos a Carlson-féle skálával.": "Self-report; it does not separate the cause (working hours, attitude, family situation). It is not the same as the Carlson scale."
+ "Önbevallás; az okot (munkaidő, hozzáállás, családi helyzet) nem különíti el. Nem azonos a Carlson-féle skálával.": "Self-report; it does not separate the cause (working hours, attitude, family situation). It is not the same as the Carlson scale.",
+ "Új verzió elérhető. Mentsd el, amin éppen dolgozol, és csak utána töltsd újra.": "A new version is available. Save what you are working on, then reload.",
+ "Újratöltés": "Reload",
+ "Később": "Later",
+ "Táblázat formátuma": "Spreadsheet format",
+ "Magyar (pontosvessző, tizedesvessző)": "Hungarian (semicolon, decimal comma)",
+ "Nemzetközi (vessző, tizedespont)": "International (comma, decimal point)",
+ "Kijelöltek táblázatba (CSV)": "Selected to spreadsheet (CSV)",
+ "Csak skálanevek, dátumok és számok kerülnek bele, napló és szabad szöveg nem. A letöltött fájl titkosítatlan.": "Only scale names, dates and numbers are included, no journal or free text. The downloaded file is not encrypted.",
+ "Előbb jelölj ki legalább egy mérést.": "First select at least one measurement.",
+ "{n} mérés letöltve.": "{n} measurements downloaded."
 }
