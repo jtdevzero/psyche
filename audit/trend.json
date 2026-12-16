@@ -827,10 +827,10 @@
    }
   },
   {
-   "sha": "ff961bb",
+   "sha": "ef00fc4",
    "date": "2026-12-16",
-   "version": "10.31",
-   "title": "10.31 Tartalmi trend és fordítási teljesség mérése",
+   "version": "10.26",
+   "title": "10.26 Forrásellenőrzés, A-szint 39–55 (ysq.di–ysq.vh): állítások egyeztetése az absztraktokkal",
    "scales": 248,
    "tiers": {
     "A": {
@@ -854,63 +854,8 @@
    },
    "meetMinimum": 248,
    "coveragePct": 100,
-   "totalWords": 492112,
-   "uniqueWords": 460110,
-   "sharedPctSite": 7.7,
-   "ready": 0,
-   "sectionsFull": 248,
-   "reviewed": 0,
-   "sources": {
-    "total": 674,
-    "verified": 674,
-    "mismatched": 0,
-    "notRun": 0
-   },
-   "chaptersWithAllSourcesVerified": 248,
-   "translation": {
-    "huTests": 59,
-    "en": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2174
-    },
-    "de": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2174
-    }
-   }
-  },
-  {
-   "sha": "c1128cc",
-   "date": "2026-12-16",
-   "version": "10.31",
-   "title": "merge main a 10.31 ágba",
-   "scales": 248,
-   "tiers": {
-    "A": {
-     "scales": 55,
-     "meetMinimum": 55,
-     "avgDeep": 3276,
-     "avgShared": 7.9
-    },
-    "B": {
-     "scales": 160,
-     "meetMinimum": 160,
-     "avgDeep": 1648,
-     "avgShared": 7.5
-    },
-    "C": {
-     "scales": 33,
-     "meetMinimum": 33,
-     "avgDeep": 1463,
-     "avgShared": 7.5
-    }
-   },
-   "meetMinimum": 248,
-   "coveragePct": 100,
-   "totalWords": 492129,
-   "uniqueWords": 460093,
+   "totalWords": 492131,
+   "uniqueWords": 460149,
    "sharedPctSite": 7.7,
    "ready": 0,
    "sectionsFull": 248,
@@ -962,19 +907,19 @@
   },
   "meetMinimum": 248,
   "coveragePct": 100,
-  "totalWords": 492129,
-  "uniqueWords": 460093,
+  "totalWords": 492148,
+  "uniqueWords": 460132,
   "sharedPctSite": 7.7,
   "ready": 0,
   "sectionsFull": 248,
   "reviewed": 0,
   "sources": {
    "total": 674,
-   "verified": 674,
+   "verified": 673,
    "mismatched": 0,
-   "notRun": 0
+   "notRun": 1
   },
-  "chaptersWithAllSourcesVerified": 248,
+  "chaptersWithAllSourcesVerified": 247,
   "translation": {
    "huTests": 59,
    "en": {

@@ -32,8 +32,8 @@
   },
   "ready": 0,
   "sharedPctSite": 7.7,
-  "totalWords": 492129,
-  "uniqueWords": 460093,
+  "totalWords": 492148,
+  "uniqueWords": 460132,
   "sectionsFull": 248,
   "reviewed": 0
  },
@@ -1495,10 +1495,10 @@
     "deep": 2353,
     "essay": 0,
     "total": 2353,
-    "unique": 2211,
+    "unique": 2216,
     "readMinutes": 12
    },
-   "sharedPct": 6.9,
+   "sharedPct": 6.7,
    "sections": {
     "found": 15,
     "of": 15
@@ -13087,10 +13087,10 @@
    "words": {
     "short": 158,
     "detailed": 1069,
-    "deep": 3179,
+    "deep": 3183,
     "essay": 0,
-    "total": 3179,
-    "unique": 3016,
+    "total": 3183,
+    "unique": 3020,
     "readMinutes": 16
    },
    "sharedPct": 5.9,
@@ -13122,7 +13122,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-14",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "schema",
     "origins81",
@@ -13204,11 +13204,11 @@
    "structure": "Markdown (content/scales)",
    "words": {
     "short": 153,
-    "detailed": 957,
-    "deep": 3025,
+    "detailed": 954,
+    "deep": 3022,
     "essay": 0,
-    "total": 3025,
-    "unique": 2795,
+    "total": 3022,
+    "unique": 2792,
     "readMinutes": 16
    },
    "sharedPct": 8.2,
@@ -13240,7 +13240,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "schema",
     "origins81",
@@ -13263,14 +13263,14 @@
    "structure": "Markdown (content/scales)",
    "words": {
     "short": 156,
-    "detailed": 1012,
-    "deep": 3011,
+    "detailed": 1018,
+    "deep": 3017,
     "essay": 0,
-    "total": 3011,
-    "unique": 2774,
+    "total": 3017,
+    "unique": 2784,
     "readMinutes": 16
    },
-   "sharedPct": 8.6,
+   "sharedPct": 8.4,
    "sections": {
     "found": 15,
     "of": 15
@@ -13299,7 +13299,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "schema",
     "origins81",
@@ -13328,7 +13328,7 @@
     "deep": 3027,
     "essay": 0,
     "total": 3027,
-    "unique": 2786,
+    "unique": 2785,
     "readMinutes": 16
    },
    "sharedPct": 8.8,
@@ -13360,7 +13360,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "schema",
     "origins81",
@@ -13388,7 +13388,7 @@
     "deep": 3156,
     "essay": 0,
     "total": 3156,
-    "unique": 2936,
+    "unique": 2937,
     "readMinutes": 16
    },
    "sharedPct": 7.6,
@@ -13609,14 +13609,14 @@
    "structure": "Markdown (content/scales)",
    "words": {
     "short": 174,
-    "detailed": 950,
-    "deep": 3043,
+    "detailed": 959,
+    "deep": 3052,
     "essay": 0,
-    "total": 3043,
-    "unique": 2845,
+    "total": 3052,
+    "unique": 2855,
     "readMinutes": 16
    },
-   "sharedPct": 7,
+   "sharedPct": 6.9,
    "sections": {
     "found": 15,
     "of": 15
@@ -13645,7 +13645,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-14",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "schema",
     "origins81",
@@ -13723,11 +13723,11 @@
    "structure": "Markdown (content/scales)",
    "words": {
     "short": 175,
-    "detailed": 971,
-    "deep": 3060,
+    "detailed": 970,
+    "deep": 3059,
     "essay": 0,
-    "total": 3060,
-    "unique": 2846,
+    "total": 3059,
+    "unique": 2845,
     "readMinutes": 16
    },
    "sharedPct": 7.4,
@@ -13759,7 +13759,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "schema",
     "origins81",
@@ -13835,13 +13835,13 @@
    "words": {
     "short": 158,
     "detailed": 994,
-    "deep": 3041,
+    "deep": 3045,
     "essay": 0,
-    "total": 3041,
-    "unique": 2849,
+    "total": 3045,
+    "unique": 2858,
     "readMinutes": 16
    },
-   "sharedPct": 6.9,
+   "sharedPct": 6.7,
    "sections": {
     "found": 15,
     "of": 15
@@ -13870,7 +13870,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "schema",
     "origins81",
@@ -13949,10 +13949,10 @@
     "deep": 3005,
     "essay": 0,
     "total": 3005,
-    "unique": 2770,
+    "unique": 2775,
     "readMinutes": 16
    },
-   "sharedPct": 8.6,
+   "sharedPct": 8.4,
    "sections": {
     "found": 15,
     "of": 15

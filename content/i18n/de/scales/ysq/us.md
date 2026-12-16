@@ -131,7 +131,7 @@ Am häufigsten tritt es in Bewertungssituationen auf: Prüfung, Übergabe bei de
 
 Der aufrechterhaltende Kreislauf: Der Antrieb bringt vorübergehend ein gutes Ergebnis, und das Ergebnis bestätigt, dass der Maßstab „funktioniert“. Der Preis sind Erschöpfung, vernachlässigte Beziehungen und weniger Freude, und das Schema antwortet darauf mit noch mehr Antrieb.
 
-[kutatás] Eine Metaanalyse von 2024 (83 Artikel, 32.304 erwachsene Teilnehmende) fand, dass perfektionistische Sorgen einen mäßigen negativen Zusammenhang mit dem Selbstwert zeigten (r = –0,42), das Streben dagegen einen vernachlässigbar kleinen positiven (r = 0,06). Das deutet darauf hin, dass ein hohes Ziel an sich nicht schadet: Es schadet, wenn dein Selbstwert davon abhängt, das Ziel zu erreichen, und jeder Fehler als Bedrohung gilt.
+[kutatás] Eine Metaanalyse von 2024 (83 Artikel, 32.304 erwachsene Teilnehmende) fand, dass perfektionistische Sorgen einen mäßigen negativen Zusammenhang mit dem Selbstwert zeigten (r = –0,42), das Streben dagegen einen vernachlässigbar kleinen positiven (r = 0,06). Das deutet darauf hin, dass Streben an sich nicht mit geringerem Selbstwert einherging; das Problem liegt eher dort, wo dein Selbstwert davon abhängt, das Ziel zu erreichen, und jeder Fehler als Bedrohung gilt.
 
 ## Lebensbereiche
 
@@ -289,6 +289,6 @@ Schreib einen Satz auf, den dein innerer Kritiker sagt, und daneben einen andere
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Dieses Kapitel stützt sich auf drei Übersichtsarbeiten von 2024 bis 2026: zum Zusammenhang zwischen perfektionistischer Selbstdarstellung und psychischen Symptomen (30 Studien), zur Veränderung des Perfektionismus über die Zeit (307 Stichproben) und zum Zusammenhang von Perfektionismus und Selbstwert (83 Artikel). Alle drei sind Daten auf Gruppenebene, größtenteils mit College- oder Universitätsstichproben, und sie entscheiden nicht über die Richtung der Ursachen. Ihre Gültigkeit für die ungarische Bevölkerung ist nicht bekannt.
+[kutatás] Dieses Kapitel stützt sich auf drei Übersichtsarbeiten von 2024 bis 2026: zum Zusammenhang zwischen perfektionistischer Selbstdarstellung und psychischen Symptomen (30 Studien), zur Veränderung des Perfektionismus über die Zeit (307 Stichproben) und zum Zusammenhang von Perfektionismus und Selbstwert (83 Artikel). Alle drei sind Daten auf Gruppenebene, teilweise mit College- oder Universitätsstichproben, und sie entscheiden nicht über die Richtung der Ursachen. Ihre Gültigkeit für die ungarische Bevölkerung ist nicht bekannt.
 
 Noch ein Hinweis: Die Übersetzung ist eine eigene Arbeit, eine Fachperson hat sie nicht geprüft, die Bereiche sind Einteilungen dieser Seite, eine Diagnose gibt es nicht. Wenn neben dem Antrieb auch langanhaltende Erschöpfung, Hoffnungslosigkeit oder selbstverletzende Gedanken vorhanden sind, wende dich an eine Hausärztin, einen Psychologen oder an einen Menschen, dem du vertraust. Das Lelki Elsősegély Telefonszolgálat (Telefonseelsorge, 116-123, Ungarn) ist rund um die Uhr erreichbar; bei unmittelbarer Gefahr die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).

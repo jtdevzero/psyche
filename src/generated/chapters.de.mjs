@@ -110923,7 +110923,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Einer Zusammenfassung von 21 randomisierten Studien (1285 Teilnehmende) zu mitgefühlsbasierten Interventionen zufolge veränderten sich die Werte für Selbstmitgefühl (d = 0,70) und Depression (d = 0,64) im Vergleich zur Kontrollgruppe günstig. Nach Angabe der Autorinnen und Autoren beruhen die Belege überwiegend auf kleinen Stichproben. Eine Metaanalyse zur Wirkung der Schematherapie bei Persönlichkeitsstörungen fand einen kleinen bis mittleren durchschnittlichen Effekt (g = 0,359). Keine von beiden betrifft einen Fragebogen zur Selbsterkenntnis, und keine beweist, dass eine Übung oder ein Kapitel dieselbe Wirkung bringt.",
+      "t": "Einer Zusammenfassung von 21 randomisierten Studien (1285 Teilnehmende) zu mitgefühlsbasierten Interventionen zufolge veränderten sich die Werte für Selbstmitgefühl (d = 0,70) und Depression (d = 0,64) im Vergleich zur Kontrollgruppe günstig. Nach Angabe der Autorinnen und Autoren beruhen die Belege überwiegend auf kleinen Stichproben. Eine Metaanalyse zur Wirkung der Schematherapie bei Persönlichkeitsstörungen fand einen mittleren durchschnittlichen Effekt (g = 0,359). Keine von beiden betrifft einen Fragebogen zur Selbsterkenntnis, und keine beweist, dass eine Übung oder ein Kapitel dieselbe Wirkung bringt.",
       "layer": "kutatás"
      },
      {
@@ -111134,7 +111134,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Einer 35-tägigen Tagebuchstudie mit einjähriger Nachbeobachtung unter Einbeziehung von 228 Paaren (beide Partner) zufolge hatte, wer von mehr Misshandlung in der Kindheit berichtete, im Durchschnitt weniger das Gefühl, dass sich der Partner um ihn kümmert, ihn versteht und ihn für berechtigt hält. Die Erinnerung an emotionale Vernachlässigung ging darüber hinaus damit einher, dass die eigene Einschätzung der Person im Lauf des Jahres stärker sank. Das ist Selbstauskunft in einer Paarstichprobe und bedeutet weder Ursache noch ein Urteil über einen der beiden Partner.",
+      "t": "Einer 35-tägigen Tagebuchstudie mit einjähriger Nachbeobachtung unter Einbeziehung von 228 Paaren (beide Partner) zufolge hatte, wer von mehr Misshandlung in der Kindheit berichtete, im Durchschnitt weniger das Gefühl, dass sich der Partner um ihn kümmert, ihn versteht und ihn für berechtigt hält. Die Erinnerung an emotionale Vernachlässigung ging darüber hinaus damit einher, dass die von der Person selbst wahrgenommene Zuwendung, das Verständnis und die Bestätigung durch den Partner im Lauf des Jahres stärker sanken. Das ist Selbstauskunft in einer Paarstichprobe und bedeutet weder Ursache noch ein Urteil über einen der beiden Partner.",
       "layer": "kutatás"
      },
      {
@@ -112131,7 +112131,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Eine Studie brachte das Enmeshment-Schema (übermäßige emotionale Einbindung, fehlende Abgrenzung von der Familie) mit höherer Angst, Depression und geringerer Beziehungszufriedenheit in Zusammenhang. Soziale Angst vermittelte den Zusammenhang zwischen Enmeshment und Lebensqualität, besonders in den Bereichen persönliche Entwicklung, soziales Funktionieren und Leistung. Die Studie ist eine Querschnittsstudie, deshalb lässt sich die Richtung nicht entscheiden.",
+      "t": "Nach der Einleitung einer Studie geht das Enmeshment-Schema (übermäßige emotionale Einbindung, fehlende Abgrenzung von der Familie) mit höherer Angst, Depression und geringerer Beziehungszufriedenheit einher. Die Studie selbst fand, dass soziale Angst den Zusammenhang zwischen Enmeshment und Lebensqualität, besonders in den Bereichen persönliche Entwicklung, soziales Funktionieren und Leistung. Die Daten stammen aus Fragebögen und sind korrelativ, deshalb lässt sich die Richtung nicht entscheiden.",
       "layer": "kutatás"
      },
      {
@@ -114663,7 +114663,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Bei Jugendlichen hingen Berichte über Vernachlässigung und die Misstrauensskala mittelstark zusammen (r = 0,41). Die Untersuchung war eine Querschnittsstudie auf Basis von Selbstauskünften, deshalb lässt sich die Richtung nicht bestimmen: Hinter dem Zusammenhang können auch mehrere Faktoren gemeinsam stehen.",
+      "t": "Bei Jugendlichen hingen Berichte über Vernachlässigung und die Misstrauensskala mittelstark zusammen (r = 0,41). Die Daten sind korrelativ, deshalb lässt sich die Richtung nicht bestimmen: Hinter dem Zusammenhang können auch mehrere Faktoren gemeinsam stehen.",
       "layer": "kutatás"
      },
      {
@@ -117632,7 +117632,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Nach Leigh-Hunt und Kolleg:innen hängen soziale Isolation und Einsamkeit mit frühem Tod und Herz-Kreislauf-Erkrankungen zusammen; auch der Zusammenhang mit Folgen für die psychische Gesundheit ist konsistent, doch die Daten eignen sich nur begrenzt für Aussagen zur Wirkrichtung. Die durchschnittliche Wirkung der Schematherapie bei Persönlichkeitsstörungen war klein bis mittel (g = 0,359). Diese Ergebnisse betreffen nicht das Schema der sozialen Isolation, sondern weitere Fragen, und sie beweisen nicht, dass eine Übung oder ein Kapitel dieselbe Wirkung hat.",
+      "t": "Nach Leigh-Hunt und Kolleg:innen hängen soziale Isolation und Einsamkeit mit höherer Gesamtsterblichkeit zusammen, soziale Isolation zudem mit Herz-Kreislauf-Erkrankungen; auch der Zusammenhang mit Folgen für die psychische Gesundheit ist konsistent, doch die Daten eignen sich nur begrenzt für Aussagen zur Wirkrichtung. Die durchschnittliche Wirkung der Schematherapie bei Persönlichkeitsstörungen war mittel (g = 0,359). Diese Ergebnisse betreffen nicht das Schema der sozialen Isolation, sondern weitere Fragen, und sie beweisen nicht, dass eine Übung oder ein Kapitel dieselbe Wirkung hat.",
       "layer": "kutatás"
      },
      {
@@ -118309,7 +118309,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "Das Kapitel beruht auf zwei Grundlagenwerken: dem theoretischen Überblick zur uneingeschränkten Gemeinschaftsorientierung (1998) und vier experimentellen Studien, die die Unterscheidung zwischen uneingeschränkter Gemeinschaftsorientierung und Communion untersuchen (1998). Beide beschreiben ein vom Schema unabhängiges Konzept, die Verbindung ist Interpretation. Die Ergebnisse zeigen keine Kausalrichtung.",
+      "t": "Das Kapitel beruht auf zwei Grundlagenwerken: dem theoretischen Überblick zur uneingeschränkten Gemeinschaftsorientierung (1998) und vier Studien, die die Unterscheidung zwischen uneingeschränkter Gemeinschaftsorientierung und Communion untersuchen (1998). Beide beschreiben ein vom Schema unabhängiges Konzept, die Verbindung ist Interpretation. Die Ergebnisse zeigen keine Kausalrichtung.",
       "layer": "kutatás"
      },
      {
@@ -119200,7 +119200,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Eine Metaanalyse von 2024 (83 Artikel, 32.304 erwachsene Teilnehmende) fand, dass perfektionistische Sorgen einen mäßigen negativen Zusammenhang mit dem Selbstwert zeigten (r = –0,42), das Streben dagegen einen vernachlässigbar kleinen positiven (r = 0,06). Das deutet darauf hin, dass ein hohes Ziel an sich nicht schadet: Es schadet, wenn dein Selbstwert davon abhängt, das Ziel zu erreichen, und jeder Fehler als Bedrohung gilt.",
+      "t": "Eine Metaanalyse von 2024 (83 Artikel, 32.304 erwachsene Teilnehmende) fand, dass perfektionistische Sorgen einen mäßigen negativen Zusammenhang mit dem Selbstwert zeigten (r = –0,42), das Streben dagegen einen vernachlässigbar kleinen positiven (r = 0,06). Das deutet darauf hin, dass Streben an sich nicht mit geringerem Selbstwert einherging; das Problem liegt eher dort, wo dein Selbstwert davon abhängt, das Ziel zu erreichen, und jeder Fehler als Bedrohung gilt.",
       "layer": "kutatás"
      }
     ]
@@ -119541,7 +119541,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "Dieses Kapitel stützt sich auf drei Übersichtsarbeiten von 2024 bis 2026: zum Zusammenhang zwischen perfektionistischer Selbstdarstellung und psychischen Symptomen (30 Studien), zur Veränderung des Perfektionismus über die Zeit (307 Stichproben) und zum Zusammenhang von Perfektionismus und Selbstwert (83 Artikel). Alle drei sind Daten auf Gruppenebene, größtenteils mit College- oder Universitätsstichproben, und sie entscheiden nicht über die Richtung der Ursachen. Ihre Gültigkeit für die ungarische Bevölkerung ist nicht bekannt.",
+      "t": "Dieses Kapitel stützt sich auf drei Übersichtsarbeiten von 2024 bis 2026: zum Zusammenhang zwischen perfektionistischer Selbstdarstellung und psychischen Symptomen (30 Studien), zur Veränderung des Perfektionismus über die Zeit (307 Stichproben) und zum Zusammenhang von Perfektionismus und Selbstwert (83 Artikel). Alle drei sind Daten auf Gruppenebene, teilweise mit College- oder Universitätsstichproben, und sie entscheiden nicht über die Richtung der Ursachen. Ihre Gültigkeit für die ungarische Bevölkerung ist nicht bekannt.",
       "layer": "kutatás"
      },
      {
