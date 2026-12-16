@@ -2626,5 +2626,20 @@
  "A megosztott fájl titkosítatlan. Jelszavas változathoz használd a titkosított mentést.": "A megosztott fájl titkosítatlan. Jelszavas változathoz használd a titkosított mentést.",
  "Egy ideje nem mentettél. A mentési fájl megvédi az adataidat böngészőtisztításnál és eszközcserénél.": "Egy ideje nem mentettél. A mentési fájl megvédi az adataidat böngészőtisztításnál és eszközcserénél.",
  "Mentés a Beállításokban →": "Mentés a Beállításokban →",
- "Ne emlékeztess": "Ne emlékeztess"
+ "Ne emlékeztess": "Ne emlékeztess",
+ "PSWQ · Aggódás": "PSWQ · Aggódás",
+ "RRS-10 · Rumináció": "RRS-10 · Rumináció",
+ "IUS-12 · Bizonytalanságtűrés": "IUS-12 · Bizonytalanságtűrés",
+ "ECR-RS · Kötődés kapcsolatonként": "ECR-RS · Kötődés kapcsolatonként",
+ "Melyik gond körül forog leggyakrabban a gondolatod, és mi történik, ha leírod a lehetséges következő lépést?": "Melyik gond körül forog leggyakrabban a gondolatod, és mi történik, ha leírod a lehetséges következő lépést?",
+ "Mire gondolsz legtöbbet, amikor rosszkedvű vagy, és segít-e, ha utána történik valami?": "Mire gondolsz legtöbbet, amikor rosszkedvű vagy, és segít-e, ha utána történik valami?",
+ "Melyik bizonytalan helyzetet halogatod, és mi lenne az első kis lépés a tisztázás nélkül is?": "Melyik bizonytalan helyzetet halogatod, és mi lenne az első kis lépés a tisztázás nélkül is?",
+ "PSWQ · Aggódás · ellenőrzésre vár": "PSWQ · Aggódás · ellenőrzésre vár",
+ "Kedvenc · PSWQ · Aggódás": "Kedvenc · PSWQ · Aggódás",
+ "RRS-10 · Rumináció · ellenőrzésre vár": "RRS-10 · Rumináció · ellenőrzésre vár",
+ "Kedvenc · RRS-10 · Rumináció": "Kedvenc · RRS-10 · Rumináció",
+ "IUS-12 · Bizonytalanságtűrés · ellenőrzésre vár": "IUS-12 · Bizonytalanságtűrés · ellenőrzésre vár",
+ "Kedvenc · IUS-12 · Bizonytalanságtűrés": "Kedvenc · IUS-12 · Bizonytalanságtűrés",
+ "ECR-RS · Kötődés kapcsolatonként · ellenőrzésre vár": "ECR-RS · Kötődés kapcsolatonként · ellenőrzésre vár",
+ "Kedvenc · ECR-RS · Kötődés kapcsolatonként": "Kedvenc · ECR-RS · Kötődés kapcsolatonként"
 }

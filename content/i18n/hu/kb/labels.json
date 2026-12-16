@@ -254,5 +254,13 @@
  "labels.mspss.FR": "Barátok",
  "labels.csi.total": "Párkapcsolati elégedettség (CSI-4)",
  "labels.wfc.WIF": "Munka → család konfliktus",
- "labels.wfc.FIW": "Család → munka konfliktus"
+ "labels.wfc.FIW": "Család → munka konfliktus",
+ "labels.pswq.total": "Aggódás (PSWQ)",
+ "labels.rrs.brood": "Töprengés (brooding)",
+ "labels.rrs.reflect": "Reflektálás (reflection)",
+ "labels.ius12.total": "Bizonytalanság-intolerancia (IUS-12)",
+ "labels.ius12.pros": "Prospektív szorongás",
+ "labels.ius12.inh": "Inhibitoros szorongás",
+ "labels.ecrrs.anx": "Kötődési szorongás (ECR-RS)",
+ "labels.ecrrs.avd": "Kötődési elkerülés (ECR-RS)"
 }

@@ -38,6 +38,7 @@ jobs:
           node tests/therapist-large-test.mjs
           node tests/old-save-migration-test.mjs
           node tests/ysq-extra-test.mjs
+          node tests/new-instruments-test.mjs
           node tests/result-board-test.mjs
           node tests/timeline-test.mjs
           node tests/use-test.mjs

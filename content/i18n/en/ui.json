@@ -2626,5 +2626,20 @@
  "A megosztott fájl titkosítatlan. Jelszavas változathoz használd a titkosított mentést.": "The shared file is not encrypted. For a password-protected version, use the encrypted backup.",
  "Egy ideje nem mentettél. A mentési fájl megvédi az adataidat böngészőtisztításnál és eszközcserénél.": "You haven't saved a backup in a while. A backup file protects your data when the browser is cleared or you change devices.",
  "Mentés a Beállításokban →": "Back up in Settings →",
- "Ne emlékeztess": "Don't remind me"
+ "Ne emlékeztess": "Don't remind me",
+ "PSWQ · Aggódás": "PSWQ · Worry",
+ "RRS-10 · Rumináció": "RRS-10 · Rumination",
+ "IUS-12 · Bizonytalanságtűrés": "IUS-12 · Intolerance of uncertainty",
+ "ECR-RS · Kötődés kapcsolatonként": "ECR-RS · Attachment by relationship",
+ "Melyik gond körül forog leggyakrabban a gondolatod, és mi történik, ha leírod a lehetséges következő lépést?": "Which worry do your thoughts circle around most often, and what happens when you write down the possible next step?",
+ "Mire gondolsz legtöbbet, amikor rosszkedvű vagy, és segít-e, ha utána történik valami?": "What do you think about most when you are in a low mood, and does it help if something happens afterwards?",
+ "Melyik bizonytalan helyzetet halogatod, és mi lenne az első kis lépés a tisztázás nélkül is?": "Which uncertain situation are you putting off, and what would be the first small step even without clarification?",
+ "PSWQ · Aggódás · ellenőrzésre vár": "PSWQ · Worry · awaiting verification",
+ "Kedvenc · PSWQ · Aggódás": "Favorite · PSWQ · Worry",
+ "RRS-10 · Rumináció · ellenőrzésre vár": "RRS-10 · Rumination · awaiting verification",
+ "Kedvenc · RRS-10 · Rumináció": "Favorite · RRS-10 · Rumination",
+ "IUS-12 · Bizonytalanságtűrés · ellenőrzésre vár": "IUS-12 · Intolerance of uncertainty · awaiting verification",
+ "Kedvenc · IUS-12 · Bizonytalanságtűrés": "Favorite · IUS-12 · Intolerance of uncertainty",
+ "ECR-RS · Kötődés kapcsolatonként · ellenőrzésre vár": "ECR-RS · Attachment by relationship · awaiting verification",
+ "Kedvenc · ECR-RS · Kötődés kapcsolatonként": "Favorite · ECR-RS · Attachment by relationship"
 }

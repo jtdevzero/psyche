@@ -15,7 +15,7 @@ const PHRASES=[/Lelki[ -]Elsősegély(?:[ -](?:Telefonszolgálat|Szolgálat))?/g
 const LINK_TARGET=/\]\([^)]*\)/g, CODE=/`[^`]*`/g
 // 4) személynevek (kitalált példaszereplők és szerzők), a birtokos „s” toldással együtt
 const NAMES=new Set(`Gariépy Réka Dóra Gábor Tamás Péter Zoltán Nóra Márk Gergő Ildikó Zsófi Zsófia Máté Dávid Béla Bálint Márton Márta Barnabás Pál Noémi Dániel Kornél Kornélia Erzsébet Ágnes Mária Ákos Rozália Sándor Ádám Kovács István Éva Zalán Miklós Károly Kristóf Dezső Anikó Sára Kálmán Balázs Mónika Dénes Ágota Teréz Klára Józsi Flóra Ági Ottó Olivér Mihály László Krisztián Jolán Irén Tódor András Rózsa
-Józefacka Garcelán Credé Pérez López Díaz Antérion Beltrán Géza Júlia Pécs József Csíkszentmihályi Maté Árpád Emőke Brené`.split(/\s+/))
+Józefacka Garcelán Credé Pérez López Díaz Antérion Beltrán Géza Júlia Pécs József Csíkszentmihályi Maté Árpád Emőke Brené Koós`.split(/\s+/))
 // 5) magyar kifejezések, amelyeket a fordítás szándékosan idéz (magyar szó nevezése, kulturális elem)
 const LOAN=new Set(['néni','bácsi','lecsó','Lecsó','café','Café','Megvalósító','Gyorsindító','Júnior'])
 // 6) ismert maradékok: „fájl: token”; új elem nem vehető fel (lásd MAX_KNOWN)
@@ -65,7 +65,7 @@ for(const l of ['en','de']){
   const ui=new URL(`${l}/ui.json`,root)
   if(existsSync(ui)){nUi++;texts.push([`${l}/ui.json`,Object.values(JSON.parse(readFileSync(ui,'utf8'))).filter(v=>typeof v==='string').join('\n')])}
 }
-assert.equal(nMd,512,'256 fejezet × 2 nyelv');assert.equal(nTests,126,'63 kérdőív × 2 nyelv');assert.equal(nUi,2)
+assert.equal(nMd,528,'264 fejezet × 2 nyelv');assert.equal(nTests,134,'67 kérdőív × 2 nyelv');assert.equal(nUi,2)
 
 const found=new Map() // "fájl: token" -> db
 const hot=[]

@@ -116,7 +116,7 @@ try{
   await open('reminders','[data-pref]')
   assert.equal(await page.locator('[data-pref]').count(),3)
   await open('audit','.audit10-table')
-  assert.equal(await page.locator('.audit10-table').nth(1).locator('tbody tr').count(),63,'63 kérdőív a kimutatásban')
+  assert.equal(await page.locator('.audit10-table').nth(1).locator('tbody tr').count(),67,'67 kérdőív a kimutatásban')
   await measure('.audit10-quick div','.audit10-facts li')
   assert.deepEqual(errors,[])
   await page.context().close()

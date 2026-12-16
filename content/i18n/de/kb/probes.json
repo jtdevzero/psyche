@@ -222,5 +222,13 @@
  "probes.mspss.FR": "Mit welchem Freund könntest du auch das teilen, was nicht nach guten Nachrichten aussieht?",
  "probes.csi.total": "Über welche Frage hast du am längsten nachgedacht, und was zeigt das über die Beziehung?",
  "probes.wfc.WIF": "Was zieht sich von der Arbeit in den Abend zu Hause, und was würdest du dafür tun, wenn du eine einzige Regel ändern könntest?",
- "probes.wfc.FIW": "Was sickert aus dem häuslichen Leben in den Arbeitstag, und von wem oder was könntest du dabei Unterstützung bekommen?"
+ "probes.wfc.FIW": "Was sickert aus dem häuslichen Leben in den Arbeitstag, und von wem oder was könntest du dabei Unterstützung bekommen?",
+ "probes.pswq.total": "Welche Sorge war laut, im Nachhinein aber weniger berechtigt, und welche zeigte eine echte Aufgabe an?",
+ "probes.rrs.brood": "Was ändert sich, wenn du die Frage „warum bin ich so“ durch die Frage „was würde jetzt helfen“ ersetzt?",
+ "probes.rrs.reflect": "Wann führte das Nachdenken zu einem konkreten Schritt, und wann wurde es zur Wiederholung?",
+ "probes.ius12.total": "In welcher Situation hast du das Nichtwissen besser ertragen, als du erwartet hattest?",
+ "probes.ius12.pros": "Wie viele Informationen genügen für eine Entscheidung, und wer entscheidet, dass es genug ist?",
+ "probes.ius12.inh": "Welches kleine Experiment könntest du machen, ohne dass die Unsicherheit verschwindet?",
+ "probes.ecrrs.anx": "In welchen deiner Beziehungen rechnest du damit, dass man sich um dich sorgt, und wo zweifelst du eher?",
+ "probes.ecrrs.avd": "Wem würdest du es zuerst sagen, wenn etwas wäre, und wem nicht, und warum?"
 }

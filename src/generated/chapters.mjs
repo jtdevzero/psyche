@@ -1,5 +1,5 @@
 // GENERÁLT FÁJL – ne szerkeszd. Forrás: content/scales/**/*.md. Generálja: node tools/build-index.mjs
-export const chapterVersion="4fbe36ec80c2"
+export const chapterVersion="e293d2566e2e"
 export const chapterIndex={
 "apo.A":{"title":"Felelősség vállalása (bocsánatkérési nyelv)","instrument":"apo","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "apo.F":{"title":"Bocsánat kérése (bocsánatkérési nyelv)","instrument":"apo","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
@@ -45,6 +45,8 @@ export const chapterIndex={
 "des.total":{"title":"Disszociatív élmények (DES-II összpontszám)","instrument":"des","tier":"C","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "ecr.anx":{"title":"Kötődési szorongás","instrument":"ecr","tier":"A","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "ecr.avd":{"title":"Kötődési elkerülés","instrument":"ecr","tier":"A","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
+"ecrrs.anx":{"title":"Kötődési szorongás kapcsolatonként (ECR-RS)","instrument":"ecrrs","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-16"},
+"ecrrs.avd":{"title":"Kötődési elkerülés kapcsolatonként (ECR-RS)","instrument":"ecrrs","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-16"},
 "ess.total":{"title":"Nappali álmosság (Epworth-skála összpontszám)","instrument":"ess","tier":"C","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "ft.O":{"title":"Kötelességtudó (Obliger)","instrument":"ft","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "ft.Q":{"title":"Kérdező (Questioner)","instrument":"ft","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
@@ -86,6 +88,9 @@ export const chapterIndex={
 "imago.n56":{"title":"Elismerés (Imágó-önreflexió)","instrument":"imago","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "imago.n57":{"title":"Vezetés (Imágó-önreflexió)","instrument":"imago","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "ips.total":{"title":"Halogatás: az irracionális késleltetés (IPS)","instrument":"ips","tier":"C","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
+"ius12.inh":{"title":"Inhibitoros szorongás (IUS-12 megtorpanás-oldal)","instrument":"ius12","tier":"C","status":"mintafejezet","review":"nincs","updated":"2026-12-16"},
+"ius12.pros":{"title":"Prospektív szorongás (IUS-12 előre aggódó oldal)","instrument":"ius12","tier":"C","status":"mintafejezet","review":"nincs","updated":"2026-12-16"},
+"ius12.total":{"title":"Bizonytalanság-intolerancia (IUS-12 összpontszám)","instrument":"ius12","tier":"C","status":"mintafejezet","review":"nincs","updated":"2026-12-16"},
 "kolbe.ff":{"title":"Tényfeltáró (Cselekvési módok)","instrument":"kolbe","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "kolbe.ft":{"title":"Rendszerező (Cselekvési módok)","instrument":"kolbe","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "kolbe.im":{"title":"Megvalósító (Cselekvési módok)","instrument":"kolbe","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
@@ -134,6 +139,7 @@ export const chapterIndex={
 "pss.E":{"title":"Megküzdési bizalom (észlelt stressz)","instrument":"pss","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "pss.H":{"title":"Tehetetlenség-érzés (észlelt stressz)","instrument":"pss","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "pss.total":{"title":"Észlelt stressz – összpontszám (PSS-10)","instrument":"pss","tier":"C","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
+"pswq.total":{"title":"Aggódás (PSWQ összpontszám)","instrument":"pswq","tier":"C","status":"mintafejezet","review":"nincs","updated":"2026-12-16"},
 "pulse.cbiP":{"title":"Kimerültség a havi állapotképben (CBI személyes, rövid használat)","instrument":"pulse","tier":"C","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "pulse.pss4":{"title":"Stressz a havi pillanatképben (PSS-4)","instrument":"pulse","tier":"C","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "pulse.sleep":{"title":"Alvás a havi állapotképben (SCI-02, két kérdés)","instrument":"pulse","tier":"C","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
@@ -153,6 +159,8 @@ export const chapterIndex={
 "pvq.ho_OC":{"title":"Nyitottság a változásra","instrument":"pvq","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "pvq.ho_SE":{"title":"Önérvényesítés","instrument":"pvq","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "pvq.ho_ST":{"title":"Önmeghaladás (magasabb rendű érték-dimenzió)","instrument":"pvq","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
+"rrs.brood":{"title":"Töprengés (RRS-10, brooding)","instrument":"rrs","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-16"},
+"rrs.reflect":{"title":"Reflektálás (RRS-10, reflection)","instrument":"rrs","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-16"},
 "rses.total":{"title":"Önértékelés (Rosenberg-skála, RSES)","instrument":"rses","tier":"C","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "saps.D":{"title":"Diszkrepancia, a „soha nem elég” érzése (SAPS)","instrument":"saps","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "saps.S":{"title":"Magas mérce (SAPS)","instrument":"saps","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},

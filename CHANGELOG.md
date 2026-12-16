@@ -43,6 +43,14 @@ A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnapló
 - **Tesztek:** új `tests/backup-safety-test.mjs` (szabály idő-mockkal, kulcsok, megosztás, tartós tár, a mentés nem tartalmaz új kulcsot) és `tests/browser-backup-safety-test.mjs` (emlékeztető, halasztás, kikapcsolás, letöltés, mockolt tartós tár és Web Share, privát mód, en/de, 390 px, 44 px célpont); a CI-be is felvéve.
 - **Nem ellenőrzött:** valódi mobil megosztás-lap (iOS Safari, Android Chrome) és valódi `persist()` viselkedés (a teszt mockol); az en/de fordítás anyanyelvi átnézése.
 
+## 10.37 – Új kérdőívek: PSWQ, RRS-10, IUS-12 és ECR-RS (2026-12-16)
+
+- **Kérdőívek (saját használatra, a licenc a tulajdonos felelőssége):** PSWQ (16 tétel, 1–5, fordított: 1., 3., 8., 10., 11.), RRS-10 (10 tétel, 1–4, töprengés és reflektálás külön összeggel), IUS-12 (12 tétel, 1–5, prospektív és gátló rész), ECR-RS (9 tétel × 4 kapcsolat, 1–7, az 1–4. tétel fordított, skálánként átlag). Mind a négynél a tételek és a pontozás nyílt hozzáférésű közleményből ellenőrzött (`content/sources.json`).
+- **Nincs sávhatár és klinikai határérték.** A magyar tételszöveg helyi fordítás: „az eredeti skála validált · a helyi fordítás nem validált”. Az IUS-12-nek van validált magyar változata (Bakos és Koós 2024), ezt csak hivatkozzuk. Az ECR-RS nem azonos az ECR-R-rel, a pontszámok nem hasonlíthatók össze.
+- **Tartalom:** 8 új skálafejezet (pswq.total, rrs.brood, rrs.reflect, ius12.total/pros/inh, ecrrs.anx/avd) hu/en/de, kérdőív-fordítások, 12 tudástár-bejegyzés en/de.
+- **Tesztek:** `tests/new-instruments-test.mjs` (kézzel számolt arany értékek), a `tests/lib/golden-scorer.mjs` receptjei és a `scoring-golden.json` fixture (a korábbi 63 kérdőív adata változatlan).
+- **Számok:** 67 kérdőív, 1555 tétel, 264 skála, 425 szócikk, 151 tesztpár.
+
 ## 10.40 – Használat: bevezető, haladás, globális keresés (2026-12-16)
 
 - **Bevezető:** első indításkor a kezdőlapon (`#today`) egy rövid, kihagyható, 4 lépéses kártya: mi ez, az adat nálad marad, ez nem diagnózis, segítség (116-123, 112) és hol kezdj. Csak akkor jelenik meg, ha a profil üres (nincs mérés, jegyzet, piszkozat). Újranyitható a Beállításokból és a „Továbbiak” oldalról (`#intro`).

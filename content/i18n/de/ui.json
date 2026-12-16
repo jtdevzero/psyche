@@ -2626,5 +2626,20 @@
  "A megosztott fájl titkosítatlan. Jelszavas változathoz használd a titkosított mentést.": "Die geteilte Datei ist unverschlüsselt. Für eine passwortgeschützte Version nutze die verschlüsselte Sicherung.",
  "Egy ideje nem mentettél. A mentési fájl megvédi az adataidat böngészőtisztításnál és eszközcserénél.": "Du hast schon länger keine Sicherung gespeichert. Eine Sicherungsdatei schützt deine Daten beim Leeren des Browsers oder beim Gerätewechsel.",
  "Mentés a Beállításokban →": "Sicherung in den Einstellungen →",
- "Ne emlékeztess": "Nicht erinnern"
+ "Ne emlékeztess": "Nicht erinnern",
+ "PSWQ · Aggódás": "PSWQ · Sorgen",
+ "RRS-10 · Rumináció": "RRS-10 · Rumination",
+ "IUS-12 · Bizonytalanságtűrés": "IUS-12 · Intoleranz gegenüber Unsicherheit",
+ "ECR-RS · Kötődés kapcsolatonként": "ECR-RS · Bindung je Beziehung",
+ "Melyik gond körül forog leggyakrabban a gondolatod, és mi történik, ha leírod a lehetséges következő lépést?": "Um welche Sorge kreisen deine Gedanken am häufigsten, und was geschieht, wenn du den möglichen nächsten Schritt aufschreibst?",
+ "Mire gondolsz legtöbbet, amikor rosszkedvű vagy, és segít-e, ha utána történik valami?": "Woran denkst du am meisten, wenn du schlecht gelaunt bist, und hilft es, wenn danach etwas geschieht?",
+ "Melyik bizonytalan helyzetet halogatod, és mi lenne az első kis lépés a tisztázás nélkül is?": "Welche unsichere Situation schiebst du auf, und was wäre der erste kleine Schritt auch ohne Klärung?",
+ "PSWQ · Aggódás · ellenőrzésre vár": "PSWQ · Sorgen · Prüfung steht aus",
+ "Kedvenc · PSWQ · Aggódás": "Favorit · PSWQ · Sorgen",
+ "RRS-10 · Rumináció · ellenőrzésre vár": "RRS-10 · Rumination · Prüfung steht aus",
+ "Kedvenc · RRS-10 · Rumináció": "Favorit · RRS-10 · Rumination",
+ "IUS-12 · Bizonytalanságtűrés · ellenőrzésre vár": "IUS-12 · Intoleranz gegenüber Unsicherheit · Prüfung steht aus",
+ "Kedvenc · IUS-12 · Bizonytalanságtűrés": "Favorit · IUS-12 · Intoleranz gegenüber Unsicherheit",
+ "ECR-RS · Kötődés kapcsolatonként · ellenőrzésre vár": "ECR-RS · Bindung je Beziehung · Prüfung steht aus",
+ "Kedvenc · ECR-RS · Kötődés kapcsolatonként": "Favorit · ECR-RS · Bindung je Beziehung"
 }

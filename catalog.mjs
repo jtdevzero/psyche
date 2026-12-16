@@ -1132,5 +1132,77 @@ export const catalog = {
     "cat": "Szokások és önkontroll",
     "title": "BSCS · Önkontroll",
     "count": 13
+  },
+  "pswq": {
+    "n": "PSWQ",
+    "what": "Az aggódás hajlamát méri: mennyire gyakori, túlzó és nehezen kontrollálható nálad az aggódás.",
+    "who": "Felnőttek.",
+    "period": "Általában, nem egy adott időszakra.",
+    "min": 3,
+    "ver": "Meyer és mtsai (1990), 16 tétel, 1–5, öt fordított tétel, 16–80; saját fordítás, magyar validációt nem találtam.",
+    "notFor": "Diagnózisra, és nem a GAD-7 helyettesítésére: a PSWQ a gondolati szokást méri, a GAD-7 az elmúlt két hét tüneteit.",
+    "limit": "Sávhatárt nem közlünk, mert nem vettünk át publikált határértéket; az eredmény leíró.",
+    "q": "Melyik gond körül forog leggyakrabban a gondolatod, és mi történik, ha leírod a lehetséges következő lépést?",
+    "next": [
+      "gad7",
+      "GAD-7: szorongásos tünetek"
+    ],
+    "cat": "Hangulat és figyelem",
+    "title": "PSWQ · Aggódás",
+    "count": 16
+  },
+  "rrs": {
+    "n": "RRS-10",
+    "what": "A lehangoltságra adott ismétlődő gondolati választ méri két részben: töprengés (brooding) és reflektálás (reflection).",
+    "who": "Felnőttek.",
+    "period": "Amikor lehangolt vagy, általában.",
+    "min": 2,
+    "ver": "Treynor, Gonzalez és Nolen-Hoeksema (2003), 10 tétel, 1–4, két 5–20 pontos alskála; saját fordítás, magyar validációt nem találtam.",
+    "notFor": "Depresszió megállapítására vagy kizárására.",
+    "limit": "A tételek lehangoltságra utalnak; a skála nem mér akkor, ha nem voltál lehangolt. Sávhatárt nem közlünk.",
+    "q": "Mire gondolsz legtöbbet, amikor rosszkedvű vagy, és segít-e, ha utána történik valami?",
+    "next": [
+      "phq9",
+      "PHQ-9: lehangoltság-szűrő"
+    ],
+    "cat": "Hangulat és figyelem",
+    "title": "RRS-10 · Rumináció",
+    "count": 10
+  },
+  "ius12": {
+    "n": "IUS-12",
+    "what": "A bizonytalanság nehéz elviselését méri: az előre aggódó és a cselekvést gátló szorongást.",
+    "who": "Felnőttek.",
+    "period": "Általában.",
+    "min": 3,
+    "ver": "Carleton, Norton és Asmundson (2007), 12 tétel, 1–5, 12–60; saját fordítás. Magyar validált változat létezik (Bakos és mtsai, 2024), ezt nem másoltuk át.",
+    "notFor": "Diagnózisra. A skála a bizonytalansághoz való viszonyt méri, nem azt, mekkora a valós kockázat.",
+    "limit": "Sávhatárt nem közlünk. A magyar mintán a kétfaktoros szerkezetet a megerősítő elemzés nem igazolta; ezért az alskálákat óvatosan olvasd.",
+    "q": "Melyik bizonytalan helyzetet halogatod, és mi lenne az első kis lépés a tisztázás nélkül is?",
+    "next": [
+      "pswq",
+      "PSWQ: aggódás"
+    ],
+    "cat": "Hangulat és figyelem",
+    "title": "IUS-12 · Bizonytalanságtűrés",
+    "count": 12
+  },
+  "ecrrs": {
+    "n": "ECR-RS",
+    "what": "A kötődési szorongást és elkerülést négy kapcsolatra külön méri: anya, apa, partner, legjobb barát.",
+    "who": "Felnőttek.",
+    "period": "Általában, az adott kapcsolatban.",
+    "min": 6,
+    "ver": "Fraley, Heffernan, Vicary és Brumbaugh (2011), 9 tétel × 4 kapcsolat, 1–7; saját fordítás. Nem azonos az ECR-R-rel, a pontszámok nem hasonlíthatók össze.",
+    "notFor": "Egy konkrét kapcsolat minőségének megítélésére, vagy típusba sorolásra.",
+    "limit": "A kapcsolatonkénti értékek eltérhetnek egymástól; ez nem hiba, hanem az eszköz célja. Sávhatárt nem közlünk.",
+    "q": "Melyik kapcsolatodban más a kötődésed, mint a többiben, és mi lehet ennek a különbségnek a háttere?",
+    "next": [
+      "ecr",
+      "ECR-R: párkapcsolati kötődés"
+    ],
+    "cat": "Kötődés, séma, önkép",
+    "title": "ECR-RS · Kötődés kapcsolatonként",
+    "count": 36
   }
 }

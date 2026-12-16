@@ -254,5 +254,13 @@
  "labels.mspss.FR": "Friends",
  "labels.csi.total": "Relationship satisfaction (CSI-4)",
  "labels.wfc.WIF": "Work → family conflict",
- "labels.wfc.FIW": "Family → work conflict"
+ "labels.wfc.FIW": "Family → work conflict",
+ "labels.pswq.total": "Worry (PSWQ)",
+ "labels.rrs.brood": "Brooding",
+ "labels.rrs.reflect": "Reflection",
+ "labels.ius12.total": "Intolerance of uncertainty (IUS-12)",
+ "labels.ius12.pros": "Prospective anxiety",
+ "labels.ius12.inh": "Inhibitory anxiety",
+ "labels.ecrrs.anx": "Attachment anxiety (ECR-RS)",
+ "labels.ecrrs.avd": "Attachment avoidance (ECR-RS)"
 }

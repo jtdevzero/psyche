@@ -222,5 +222,13 @@
  "probes.mspss.FR": "Which friend could you share even what does not seem like good news with?",
  "probes.csi.total": "Which question did you think about longest, and what does this show about the relationship?",
  "probes.wfc.WIF": "What carries over from work into the home evening, and what would you do about it if you could change a single rule?",
- "probes.wfc.FIW": "What seeps from home life into the working day, and from whom or what could you get support with it?"
+ "probes.wfc.FIW": "What seeps from home life into the working day, and from whom or what could you get support with it?",
+ "probes.pswq.total": "Which worry spoke loudly but was less justified in hindsight, and which pointed to a real task?",
+ "probes.rrs.brood": "What changes if you replace the question “why am I like this” with the question “what would help now”?",
+ "probes.rrs.reflect": "When did thinking it over lead to a concrete step, and when did it turn into repetition?",
+ "probes.ius12.total": "In which situation did you bear not knowing better than you had expected?",
+ "probes.ius12.pros": "How much information is enough for a decision, and who decides that it is enough?",
+ "probes.ius12.inh": "What small experiment could you make without the uncertainty disappearing?",
+ "probes.ecrrs.anx": "In which of your relationships do you expect to be cared about, and where do you rather doubt it?",
+ "probes.ecrrs.avd": "Whom would you tell first if there were trouble, and whom not, and why?"
 }

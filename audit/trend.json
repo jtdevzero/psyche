@@ -2475,38 +2475,93 @@
      "uiKeys": 2604
     }
    }
+  },
+  {
+   "sha": "0bc3f48",
+   "date": "2026-12-16",
+   "version": "10.50",
+   "title": "Integráció: feat/10.50-mentes-biztonsag beolvasztva",
+   "scales": 256,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 165,
+     "meetMinimum": 165,
+     "avgDeep": 1636,
+     "avgShared": 7.6
+    },
+    "C": {
+     "scales": 36,
+     "meetMinimum": 36,
+     "avgDeep": 1433,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 256,
+   "coveragePct": 100,
+   "totalWords": 501676,
+   "uniqueWords": 468935,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 256,
+   "reviewed": 0,
+   "sources": {
+    "total": 714,
+    "verified": 714,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 256,
+   "translation": {
+    "huTests": 63,
+    "en": {
+     "chapters": 256,
+     "tests": 63,
+     "uiKeys": 2628
+    },
+    "de": {
+     "chapters": 256,
+     "tests": 63,
+     "uiKeys": 2628
+    }
+   }
   }
  ],
  "current": {
   "label": "munkafa",
-  "scales": 256,
+  "scales": 264,
   "tiers": {
    "A": {
     "scales": 55,
     "meetMinimum": 55,
     "avgDeep": 3277,
-    "avgShared": 7.9
+    "avgShared": 8
    },
    "B": {
-    "scales": 165,
-    "meetMinimum": 165,
-    "avgDeep": 1636,
+    "scales": 169,
+    "meetMinimum": 169,
+    "avgDeep": 1634,
     "avgShared": 7.6
    },
    "C": {
-    "scales": 36,
-    "meetMinimum": 36,
-    "avgDeep": 1433,
-    "avgShared": 7.5
+    "scales": 40,
+    "meetMinimum": 40,
+    "avgDeep": 1426,
+    "avgShared": 7.4
    }
   },
-  "meetMinimum": 256,
+  "meetMinimum": 264,
   "coveragePct": 100,
-  "totalWords": 501676,
-  "uniqueWords": 468935,
+  "totalWords": 513393,
+  "uniqueWords": 479864,
   "sharedPctSite": 7.7,
   "ready": 0,
-  "sectionsFull": 256,
+  "sectionsFull": 264,
   "reviewed": 0,
   "sources": {
    "total": 714,
@@ -2516,16 +2571,16 @@
   },
   "chaptersWithAllSourcesVerified": 256,
   "translation": {
-   "huTests": 63,
+   "huTests": 67,
    "en": {
-    "chapters": 256,
-    "tests": 63,
-    "uiKeys": 2628
+    "chapters": 264,
+    "tests": 67,
+    "uiKeys": 2643
    },
    "de": {
-    "chapters": 256,
-    "tests": 63,
-    "uiKeys": 2628
+    "chapters": 264,
+    "tests": 67,
+    "uiKeys": 2643
    }
   }
  }

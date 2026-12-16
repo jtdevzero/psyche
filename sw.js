@@ -1,7 +1,9 @@
-const cacheName='psyche-static-2a1a456be4c5'
+const cacheName='psyche-static-c2618945631b'
 
 const cacheName='psyche-static-5902b63e904f'const assets=[
-  "./",
+
+const cacheName='psyche-static-27964e1568db'
+const assets=[  "./",
   "./index.html",
   "./style.css",
   "./psyche.svg",
@@ -59,6 +61,7 @@ const cacheName='psyche-static-5902b63e904f'const assets=[
   "./src/generated/ch-ders.mjs",
   "./src/generated/ch-des.mjs",
   "./src/generated/ch-ecr.mjs",
+  "./src/generated/ch-ecrrs.mjs",
   "./src/generated/ch-ess.mjs",
   "./src/generated/ch-ft.mjs",
   "./src/generated/ch-fti.mjs",
@@ -70,6 +73,7 @@ const cacheName='psyche-static-5902b63e904f'const assets=[
   "./src/generated/ch-iief.mjs",
   "./src/generated/ch-imago.mjs",
   "./src/generated/ch-ips.mjs",
+  "./src/generated/ch-ius12.mjs",
   "./src/generated/ch-kolbe.mjs",
   "./src/generated/ch-kotodes.mjs",
   "./src/generated/ch-las.mjs",
@@ -85,8 +89,10 @@ const cacheName='psyche-static-5902b63e904f'const assets=[
   "./src/generated/ch-pedt.mjs",
   "./src/generated/ch-phq9.mjs",
   "./src/generated/ch-pss.mjs",
+  "./src/generated/ch-pswq.mjs",
   "./src/generated/ch-pulse.mjs",
   "./src/generated/ch-pvq.mjs",
+  "./src/generated/ch-rrs.mjs",
   "./src/generated/ch-rses.mjs",
   "./src/generated/ch-saps.mjs",
   "./src/generated/ch-saq.mjs",
