@@ -110923,7 +110923,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "According to a summary of 21 randomized trials (1,285 participants) of compassion-based interventions, measures of self-compassion (d = 0.70) and depression (d = 0.64) changed favorably compared with the control group. The authors note that the evidence rests largely on small samples. A meta-analysis of the effect of schema therapy in personality disorders found a small-to-medium average effect (g = 0.359). Neither concerns a self-knowledge questionnaire, and neither proves that an exercise or a chapter would bring the same effect.",
+      "t": "According to a summary of 21 randomized trials (1,285 participants) of compassion-based interventions, measures of self-compassion (d = 0.70) and depression (d = 0.64) changed favorably compared with the control group. The authors note that the evidence rests largely on small samples. A meta-analysis of the effect of schema therapy in personality disorders found a moderate average effect (g = 0.359). Neither concerns a self-knowledge questionnaire, and neither proves that an exercise or a chapter would bring the same effect.",
       "layer": "kutatás"
      },
      {
@@ -111134,7 +111134,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "According to a 35-day diary study and one-year follow-up involving 228 couples (both partners), a person who reported more childhood mistreatment felt on average less that their partner cared for, understood, and validated them. In addition, the memory of emotional neglect was associated with that person’s own judgment dropping more over the year. This is self-report in a couple sample, and it does not imply cause or blame on either side.",
+      "t": "According to a 35-day diary study and one-year follow-up involving 228 couples (both partners), a person who reported more childhood mistreatment felt on average less that their partner cared for, understood, and validated them. In addition, the memory of emotional neglect was associated with that person’s own perception of the partner’s care, understanding and validation dropping more over the year. This is self-report in a couple sample, and it does not imply cause or blame on either side.",
       "layer": "kutatás"
      },
      {
@@ -112131,7 +112131,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "One study linked the enmeshment schema (excessive emotional involvement, lack of differentiation from the family) with higher anxiety, depression and weaker relationship satisfaction. Social anxiety mediated the relationship between enmeshment and quality of life, especially in the areas of personal growth, social functioning and performance. The study is cross-sectional, so the direction cannot be decided.",
+      "t": "According to the introduction of one study, the enmeshment schema (excessive emotional involvement, lack of differentiation from the family) goes together with higher anxiety, depression and weaker relationship satisfaction. The study itself found that social anxiety mediated the relationship between enmeshment and quality of life, especially in the areas of personal growth, social functioning and performance. The data are questionnaire-based and correlational, so the direction cannot be decided.",
       "layer": "kutatás"
      },
      {
@@ -114663,7 +114663,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Among adolescents, reports of neglect and the mistrust scale were related with moderate strength (r = 0.41). The study was cross-sectional and based on self-report, so the direction cannot be determined: the link may also have several factors behind it together.",
+      "t": "Among adolescents, reports of neglect and the mistrust scale were related with moderate strength (r = 0.41). The data are correlational, so the direction cannot be determined: the link may also have several factors behind it together.",
       "layer": "kutatás"
      },
      {
@@ -117632,7 +117632,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "According to Leigh-Hunt and colleagues, social isolation and loneliness are associated with early mortality and cardiovascular disease, and the link with mental health consequences is also consistent, but the data are of limited use for the direction of causality. The average effect of schema therapy measured in personality disorders was small-to-moderate (g = 0.359). These results are not about the social isolation schema but about broader questions, and they don't prove that an exercise or a chapter will produce the same effect.",
+      "t": "According to Leigh-Hunt and colleagues, social isolation and loneliness are associated with higher all-cause mortality, and social isolation also with cardiovascular disease; and the link with mental health consequences is also consistent, but the data are of limited use for the direction of causality. The average effect of schema therapy measured in personality disorders was moderate (g = 0.359). These results are not about the social isolation schema but about broader questions, and they don't prove that an exercise or a chapter will produce the same effect.",
       "layer": "kutatás"
      },
      {
@@ -118309,7 +118309,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "The chapter rests on two foundational works: the theoretical overview of unmitigated communion (1998) and four experimental studies examining the distinction between unmitigated communion and communion (1998). Both describe a concept independent of the schema, so the link is interpretation. The results do not show a causal direction.",
+      "t": "The chapter rests on two foundational works: the theoretical overview of unmitigated communion (1998) and four studies examining the distinction between unmitigated communion and communion (1998). Both describe a concept independent of the schema, so the link is interpretation. The results do not show a causal direction.",
       "layer": "kutatás"
      },
      {
@@ -119200,7 +119200,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "A 2024 meta-analysis (83 articles, 32,304 adult participants) found that perfectionistic concerns had a moderate negative association with self-esteem (r = –0.42), while striving showed a negligibly small positive one (r = 0.06). This suggests that a high goal in itself does no harm: what does harm is when your self-esteem depends on reaching the goal and every mistake counts as a threat.",
+      "t": "A 2024 meta-analysis (83 articles, 32,304 adult participants) found that perfectionistic concerns had a moderate negative association with self-esteem (r = –0.42), while striving showed a negligibly small positive one (r = 0.06). This suggests that striving in itself was not linked to lower self-esteem; the trouble lies rather where your self-esteem depends on reaching the goal and every mistake counts as a threat.",
       "layer": "kutatás"
      }
     ]
@@ -119541,7 +119541,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "This chapter is based on three reviews from 2024 to 2026: on the link between perfectionistic self-presentation and psychological symptoms (30 studies), on changes in perfectionism over time (307 samples), and on the relationship between perfectionism and self-esteem (83 articles). All three are group-level data, largely from college or university samples, and they do not settle the direction of causes. Their validity for the Hungarian population is not known.",
+      "t": "This chapter is based on three reviews from 2024 to 2026: on the link between perfectionistic self-presentation and psychological symptoms (30 studies), on changes in perfectionism over time (307 samples), and on the relationship between perfectionism and self-esteem (83 articles). All three are group-level data, partly from college or university samples, and they do not settle the direction of causes. Their validity for the Hungarian population is not known.",
       "layer": "kutatás"
      },
      {

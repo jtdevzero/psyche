@@ -1,5 +1,5 @@
 // GENERÁLT FÁJL – ne szerkeszd. Forrás: content/scales/**/*.md. Generálja: node tools/build-index.mjs
-export const chapterVersion="ea41d8e62b65"
+export const chapterVersion="55ede7081a2a"
 export const chapters={
  "apo.A": {
   "id": "apo.A",
@@ -120279,7 +120279,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Az együttérzésalapú beavatkozásokat 21 randomizált vizsgálat (1285 résztvevő) összegzése szerint az önegyüttérzés (d = 0,70) és a depresszió (d = 0,64) mutatói a kontrollcsoporthoz képest kedvezően változtak. A szerzők szerint a bizonyítékok jórészt kis mintákra épülnek. A sématerápia személyiségzavarokban mért hatásáról szóló metaanalízis kis-közepes átlagos hatást talált (g = 0,359). Egyik sem önismereti kérdőívről szól, és nem bizonyítja, hogy egy gyakorlat vagy egy fejezet ugyanilyen hatást hoz.",
+      "t": "Az együttérzésalapú beavatkozásokat 21 randomizált vizsgálat (1285 résztvevő) összegzése szerint az önegyüttérzés (d = 0,70) és a depresszió (d = 0,64) mutatói a kontrollcsoporthoz képest kedvezően változtak. A szerzők szerint a bizonyítékok jórészt kis mintákra épülnek. A sématerápia személyiségzavarokban mért hatásáról szóló metaanalízis közepes átlagos hatást talált (g = 0,359). Egyik sem önismereti kérdőívről szól, és nem bizonyítja, hogy egy gyakorlat vagy egy fejezet ugyanilyen hatást hoz.",
       "layer": "kutatás"
      },
      {
@@ -120520,7 +120520,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Egy 228 pár (mindkét fél) bevonásával végzett 35 napos naplóvizsgálat és egyéves követés szerint az, aki több gyerekkori rossz bánásmódról számolt be, átlagosan kevésbé érezte úgy, hogy a párja gondoskodik róla, érti és érvényesnek tartja őt. Az érzelmi elhanyagolás emléke ezen felül azzal járt együtt, hogy az illető saját megítélése az egy év alatt jobban csökkent. Ez önbevallás, páros minta, és nem jelent okot vagy ítéletet egyik fél felől sem.",
+      "t": "Egy 228 pár (mindkét fél) bevonásával végzett 35 napos naplóvizsgálat és egyéves követés szerint az, aki több gyerekkori rossz bánásmódról számolt be, átlagosan kevésbé érezte úgy, hogy a párja gondoskodik róla, érti és érvényesnek tartja őt. Az érzelmi elhanyagolás emléke ezen felül azzal járt együtt, hogy az illető által érzékelt gondoskodás, megértés és megerősítés az egy év alatt jobban csökkent. Ez önbevallás, páros minta, és nem jelent okot vagy ítéletet egyik fél felől sem.",
       "layer": "kutatás"
      },
      {
@@ -120536,7 +120536,7 @@ export const chapters={
       "t": "**Munka.** A séma itt gyakran a „kitűnően megoldom egyedül” formájában jelenik meg. Kevés visszajelzést kérsz, nem kérsz mentort, és az elismerés hiányát ritkán jelzed. A munkahelyi felnőttkapcsolatok ritkán szólnak az érzelmekről, ezért itt kisebb a szerepe. Mégis előfordulhat, hogy egy főnök kiszámítható, de személytelen válasza különösen fájni kezd."
      }
     ],
-    "words": 245
+    "words": 249
    },
    {
     "h": "Erősségek és vakfoltok",
@@ -121586,7 +121586,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Egy vizsgálat az enmeshment sémát (érzelmi túlzott bevonódás, a családtól való különbségtétel hiánya) a magasabb szorongással, depresszióval és gyengébb kapcsolati elégedettséggel hozta összefüggésbe. A társas szorongás közvetítette az enmeshment és az életminőség kapcsolatát, különösen a személyes fejlődés, a társas működés és a teljesítmény területén. A vizsgálat keresztmetszeti, ezért az irány nem dönthető el.",
+      "t": "Egy vizsgálat bevezetője szerint az enmeshment séma (érzelmi túlzott bevonódás, a családtól való különbségtétel hiánya) magasabb szorongással, depresszióval és gyengébb kapcsolati elégedettséggel jár együtt. A vizsgálat maga azt találta, hogy a társas szorongás közvetítette az enmeshment és az életminőség kapcsolatát, különösen a személyes fejlődés, a társas működés és a teljesítmény területén. Az adat kérdőíves és korrelációs, ezért az irány nem dönthető el.",
       "layer": "kutatás"
      },
      {
@@ -121599,7 +121599,7 @@ export const chapters={
       "t": "Két ponton lehet közbeavatkozni: ha észreveszed, hogy a másik érzését éled meg a sajátod helyett, és ha egy apró döntést a másik hozzájárulása nélkül hozol meg."
      }
     ],
-    "words": 185
+    "words": 194
    },
    {
     "h": "Honnan alakulhat ki",
@@ -124277,7 +124277,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Serdülők körében az elhanyagolásról szóló beszámolók és a bizalmatlansági skála közepes erősséggel függtek össze (r = 0,41). A vizsgálat keresztmetszeti és önbeszámolós volt, így az irány nem dönthető el: a kapcsolat oka lehet több tényező együtt is.",
+      "t": "Serdülők körében az elhanyagolásról szóló beszámolók és a bizalmatlansági skála közepes erősséggel függtek össze (r = 0,41). Az adat korrelációs, így az irány nem dönthető el: a kapcsolat oka lehet több tényező együtt is.",
       "layer": "kutatás"
      },
      {
@@ -124295,7 +124295,7 @@ export const chapters={
       "t": "A bizalmatlanság útjai itt is összeadódhatnak. Aki megtapasztalta, hogy a közelsége árát kellett fizetnie, később óvatosabban közelít. Aki olyan környezetben nőtt fel, ahol kiszámíthatatlan volt a hangulat, korán megtanulhatta figyelni a jeleket. Az is előfordul, hogy egy felnőttkori árulás vagy kihasználás erősíti meg a gyanakvást, akkor is, ha korábban nem volt jellemző. Egyik út sem igazolható a kérdőívből, és a gyanakvás sokszor ésszerű választ ad valódi tapasztalatra."
      }
     ],
-    "words": 260
+    "words": 257
    },
    {
     "h": "Kielégítetlen szükségletek és belső konfliktus",
@@ -127418,7 +127418,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Leigh-Hunt és munkatársai szerint a társas elszigeteltség és a magány összefügg a korai halálozással és a szív- és érrendszeri betegségekkel, a mentális egészségi következmények kapcsolata is következetes, de az ok-okozati irányra az adatok korlátozottan alkalmasak. A sématerápia személyiségzavarokban mért átlagos hatása kis-közepes volt (g = 0,359). Ezek az eredmények nem a társas izoláció sémájáról, hanem tágabb kérdésekről szólnak, és nem bizonyítják, hogy egy gyakorlat vagy fejezet ugyanezt a hatást hozza.",
+      "t": "Leigh-Hunt és munkatársai szerint a társas elszigeteltség és a magány a teljes halálozás növekedésével függ össze, a társas elszigeteltség pedig a szív- és érrendszeri betegségekkel is, a mentális egészségi következmények kapcsolata is következetes, de az ok-okozati irányra az adatok korlátozottan alkalmasak. A sématerápia személyiségzavarokban mért átlagos hatása közepes volt (g = 0,359). Ezek az eredmények nem a társas izoláció sémájáról, hanem tágabb kérdésekről szólnak, és nem bizonyítják, hogy egy gyakorlat vagy fejezet ugyanezt a hatást hozza.",
       "layer": "kutatás"
      },
      {
@@ -127426,7 +127426,7 @@ export const chapters={
       "t": "Mit nem tud ez a fejezet? A magyar tételek saját fordítások, soronként nem egyeztettük őket, szakmai lektor nem nézte át. A sávhatárok szerkesztői megállapodások. A hivatkozott kutatások többnyire keresztmetszetiek és önbeszámolóra épülnek. Diagnózist nem ad, segítséget nem pótol. Ha a kívülállás mellé tartós reménytelenség, önsértő gondolat vagy a mindennapokat akadályozó levertség társul, szólj háziorvosnak vagy pszichológusnak. A Lelki Elsősegély Telefonszolgálat a 116-123-as számon éjjel-nappal elérhető; közvetlen veszélyben hívd a 112-t."
      }
     ],
-    "words": 204
+    "words": 210
    }
   ]
  },
@@ -128135,7 +128135,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "A fejezet két alapműre épül: a korlátlan kommunióról szóló elméleti áttekintésre (1998) és a korlátlan kommunió és a kommunió megkülönböztetését vizsgáló négy kísérleti tanulmányra (1998). Mindkettő a sémától független fogalmat ír le, a kapcsolat értelmezés. Az eredmények nem mutatnak ok-okozati irányt.",
+      "t": "A fejezet két alapműre épül: a korlátlan kommunióról szóló elméleti áttekintésre (1998) és a korlátlan kommunió és a kommunió megkülönböztetését vizsgáló négy vizsgálatra (1998). Mindkettő a sémától független fogalmat ír le, a kapcsolat értelmezés. Az eredmények nem mutatnak ok-okozati irányt.",
       "layer": "kutatás"
      },
      {
@@ -128143,7 +128143,7 @@ export const chapters={
       "t": "A szöveget szakember nem lektorálta, diagnózist nem állít fel, a sávok nem klinikai határok, az eredetről szóló rész csupán feltevés. Ha a gondoskodás tartós kimerüléssel, testi panasszal vagy önsértő gondolattal jár együtt, keress háziorvost, pszichológust vagy bizalmi személyt. A Lelki Elsősegély Telefonszolgálat éjjel-nappal hívható a 116-123-on; közvetlen veszélyben a 112 a megfelelő szám."
      }
     ],
-    "words": 94
+    "words": 93
    }
   ]
  },
@@ -129096,11 +129096,11 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Egy 2024-es metaanalízis (83 cikk, 32 304 felnőtt résztvevő) szerint az önértékeléssel a perfekcionista aggodalmak mérsékelt negatív összefüggést mutattak (r = –0,42), a törekvések viszont elhanyagolhatóan kicsi pozitívat (r = 0,06). Ez azt jelzi, hogy a magas cél önmagában nem árt: az árt, ha az önbecsülésed a cél eléréséhez kötődik, és minden hiba fenyegetésnek számít.",
+      "t": "Egy 2024-es metaanalízis (83 cikk, 32 304 felnőtt résztvevő) szerint az önértékeléssel a perfekcionista aggodalmak mérsékelt negatív összefüggést mutattak (r = –0,42), a törekvések viszont elhanyagolhatóan kicsi pozitívat (r = 0,06). Ez arra utal, hogy a törekvések önmagukban nem jártak alacsonyabb önértékeléssel; a gond inkább ott van, ha az önbecsülésed a cél eléréséhez kötődik, és minden hiba fenyegetésnek számít.",
       "layer": "kutatás"
      }
     ],
-    "words": 180
+    "words": 184
    },
    {
     "h": "Életterületek",
@@ -129445,7 +129445,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "A fejezet három 2024–2026-os áttekintésre épül: a perfekcionista énbemutatás és a pszichés tünetek kapcsolatáról (30 vizsgálat), a perfekcionizmus idő szerinti változásáról (307 minta) és a perfekcionizmus és az önértékelés összefüggéséről (83 cikk). Mindhárom csoportszintű adat, nagyrészt főiskolás vagy egyetemista mintával, és az okok irányát nem döntik el. A magyar populációra való érvényességük nem ismert.",
+      "t": "A fejezet három 2024–2026-os áttekintésre épül: a perfekcionista énbemutatás és a pszichés tünetek kapcsolatáról (30 vizsgálat), a perfekcionizmus idő szerinti változásáról (307 minta) és a perfekcionizmus és az önértékelés összefüggéséről (83 cikk). Mindhárom csoportszintű adat, részben főiskolás vagy egyetemista mintával, és az okok irányát nem döntik el. A magyar populációra való érvényességük nem ismert.",
       "layer": "kutatás"
      },
      {
