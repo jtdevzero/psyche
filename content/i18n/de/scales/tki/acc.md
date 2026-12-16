@@ -86,7 +86,7 @@ Die Trennwerte 2,5 und 3,5 sind eine eigene Festlegung dieser Seite und stützen
 
 **Mittel (2,5–3,5).** Mal gibst du nach, mal hältst du durch, und die Entscheidung gibt meist das Gewicht des Einsatzes. Die Betonung liegt hier auf der Flexibilität.
 
-**Hoch (über 3,5).** Du bist oft diejenige, die nachgibt. Wenn das eine freie Wahl ist, ist es eine Stärke. Wenn dabei deine Kraft schwindet, lohnt es sich, auch die Kennzahlen [tki.assert](tki.assert) und [tki.coop](tki.coop) anzusehen.
+**Hoch (über 3,5).** Du gibst häufig nach. Wenn das eine freie Wahl ist, ist es eine Stärke. Wenn dabei deine Kraft schwindet, lohnt es sich, auch die Kennzahlen [tki.assert](tki.assert) und [tki.coop](tki.coop) anzusehen.
 
 ## Fallbeispiele
 
