@@ -1,21 +1,12 @@
 // Olvasó (10.18): fülek, haladás, gyakorlatkártyák, buborékok, rétegjelvények, útvonalak, teljes szövegű keresés, nyomtatás, kontraszt, érintési célpont.
 import {chromium} from 'playwright'
 import assert from 'node:assert/strict'
-import http from 'node:http'
-import {readFile} from 'node:fs/promises'
-import {fileURLToPath} from 'node:url'
+import {startServer} from './lib-server.mjs'
 import {chapterIndex} from '../src/generated/chapters.mjs'
 const chapters={};for(const f of [...new Set(Object.values(chapterIndex).map(c=>c.instrument))])Object.assign(chapters,(await import('../src/generated/ch-'+f+'.mjs')).default)
-const root=fileURLToPath(new URL('..',import.meta.url))
-const mime={mjs:'text/javascript',js:'text/javascript',css:'text/css',html:'text/html',png:'image/png',svg:'image/svg+xml',ttf:'font/ttf',webmanifest:'application/manifest+json',json:'application/json'}
-const server=http.createServer(async(req,res)=>{
- const path=new URL(req.url,'http://localhost').pathname
- if(!/^\/(?:(?:content|src\/(?:core|features|ui|generated))\/)?[a-z0-9.-]*$/.test(path)&&!/^\/content\/i18n\/(en|de)\/ui\.json$/.test(path)||path.includes('..'))return res.writeHead(404).end()
- const file=path==='/'?'index.html':path.slice(1)
- try{const b=await readFile(root+file);res.writeHead(200,{'Content-Type':mime[file.split('.').at(-1)]||'application/octet-stream'});res.end(b)}catch{res.writeHead(404).end()}
-})
-await new Promise(r=>server.listen(0,'127.0.0.1',r))
-const url='http://127.0.0.1:'+server.address().port+'/'
+const srv=await startServer()
+const server={close:()=>srv.close()}
+const url=srv.url
 const SLUG='ysq/ed',ch=chapters['ysq.ed'],N=ch.sections.length
 let browser
 // WCAG relatív fényesség és kontrasztarány a számított színekből; az átlátszó hátteret a szülők felé járva oldjuk fel

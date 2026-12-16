@@ -5,7 +5,7 @@ instrument: ders
 tier: A
 status: mintafejezet
 review: nincs
-sources: [hallion2018, raimondi2024, gouveia2022, hofmann2012, campbellsills2006, ford2018, shallcross2010, regulation, aldao2010, abramowitz2001, emotion, kim2011, chawla2007, sloan2026, macbeth2012]
+sources: [kaufman2016, hallion2018, raimondi2024, gouveia2022, hofmann2012, campbellsills2006, ford2018, shallcross2010, regulation, aldao2010, abramowitz2001, emotion, kim2011, chawla2007, sloan2026, macbeth2012]
 related: [ders.total, ders.strat, ders.aware, ders.clarity, ders.impulse, ders.goals, smi.punitive, smi.vuln, ysq.ei, ysq.ds, scs.SJ, scs.OI]
 updated: 2026-12-15
 ---
@@ -262,4 +262,4 @@ Sokan szégyellik az érzéseiket, és ez nem betegség. Külső segítséget ak
 
 [kutatás] A fejezet három pilléren áll. Az elfogadásról és az elnyomásról Campbell-Sills (2006), Ford (2018), Shallcross (2010), Abramowitz (2001) és Gross (2002) adatai szólnak; a szégyenről Kim (2011), az önegyüttérzésről MacBeth és Gumley (2012) munkája, a tapasztalati elkerülésről Chawla és Ostafin (2007) áttekintése. A skála szerkezetét Hallion (2018), Gouveia (2022) és a hosszú változatnál Raimondi (2024) írja le; a stratégiák és a tünetek kapcsolatát Aldao (2010), Aldao és Nolen-Hoeksema (2010) és Hofmann (2012), a zavarcsoportok különbségét Sloan (2026). Mindez csoportátlag, többnyire keresztmetszeti vagy laboratóriumi mérés, egyéni előrejelzésre nem alkalmas.
 
-Hol ér véget a megbízhatóság? A magyar szöveg helyi fordítás, normaadat nincs hozzá, az itt szereplő terület pedig három tételre épül. Az eredeti rövid formát bemutató közleményt (Kaufman és mtsai, 2016) PubMedben nem találtam meg, ezért nem hivatkozom rá. A sávhatárokat mi állapítottuk meg, és szakpszichológus még nem nézte át őket. Az eredmény nem diagnózis, és nem azt mondja meg, mit „kellene” érezned. Ha a szégyen vagy a bűntudat tartósan megmarad, fordulj háziorvoshoz vagy pszichológushoz; segélyvonal: 116-123 (Lelki Elsősegély), veszélyben 112.
+Hol ér véget a megbízhatóság? A magyar szöveg helyi fordítás, normaadat nincs hozzá, az itt szereplő terület pedig három tételre épül. Az eredeti rövid formát bemutató közlemény (Kaufman és mtsai, 2016) a PubMedben megtalálható: a szerzők szerint a hat alskálás rövid forma .90 és .98 közötti korrelációt mutatott a teljes skálával, de ez nem erre a helyi fordításra vonatkozik. A sávhatárokat mi állapítottuk meg, és szakpszichológus még nem nézte át őket. Az eredmény nem diagnózis, és nem azt mondja meg, mit „kellene” érezned. Ha a szégyen vagy a bűntudat tartósan megmarad, fordulj háziorvoshoz vagy pszichológushoz; segélyvonal: 116-123 (Lelki Elsősegély), veszélyben 112.
