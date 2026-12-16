@@ -1,3 +1,4 @@
+/* global renderStartWhy -- az önálló PSYCHE.html közös hatókörében a bundle ezt adja; modulként dinamikus import tölti */
 import {gateway9,render9} from './studio9.mjs'
 import {content8} from './depth8.mjs'
 import {nav7} from './model7.mjs'
@@ -9,7 +10,8 @@ import {scenarioPrompt,scaleTerms,scoreFold,bookFold,readingHooks,readPage} from
 import {connectStore} from './storage.mjs'
 import {lifeViews,localDay,surveyRows} from './life.mjs'
 import {art,navIcon} from './visual.mjs'
-import {trendPanels} from './src/ui/result-board.mjs'
+import {trendPanels,resultLead,resultGuide} from './src/ui/result-board.mjs'
+import {stateView} from './src/ui/states.mjs'
 import {overviewRow,changeBoard,ysqHighChange,recommendation,recommendationCard,compareRows,changeSentence,CHANGE_NOTE} from './src/features/result-extras.mjs'
 import {cardFamilies,otherRadarTests,familyFor,familyHtml,profileCard} from './src/features/profile-card.mjs'
 import {comparablePoints,seriesFigure,weeklyCheckins,checkinKey,checkinValue} from './src/features/series.mjs'
@@ -63,7 +65,7 @@ async function open(){
   db=await connectStore(msg=>{stale=true;notice(msg);main.inert=true},slot)
   if(db.encrypted){
    locked=true
-   panel('<h2>Zárolt profil · '+slot+'</h2><form id="unlock"><label>Helyi jelszó<input id="secret" type="password" autocomplete="current-password" required></label><button class="btn">Feloldás</button><p role="status" id="wrong"></p></form><a href="?private=1#center">Privát munkamenet →</a><p>Másik profil · '+[1,2,3,4,5].filter(i=>i!=slot).map(i=>'<a class="tag" href="?profile='+i+'#settings">'+i+'</a>').join(' ')+' </p>')
+   panel('<h2>Zárolt profil · '+slot+'</h2>'+stateView('locked')+'<form id="unlock"><label>Helyi jelszó<input id="secret" type="password" autocomplete="current-password" required></label><button class="btn">Feloldás</button><p role="status" id="wrong"></p></form><a href="?private=1#center">Privát munkamenet →</a><p>Másik profil · '+[1,2,3,4,5].filter(i=>i!=slot).map(i=>'<a class="tag" href="?profile='+i+'#settings">'+i+'</a>').join(' ')+' </p>')
    $('#unlock').onsubmit=async e=>{
     e.preventDefault()
     try{state=migrate7(await db.unlock($('#secret').value));locked=false;idle();route()}
@@ -159,7 +161,7 @@ function filter(limit=9){
  if(sortBy==='recent')found.sort((a,b)=>Math.max(state.drafts[b]?.updated||0,latest(b)?.time||0)-Math.max(state.drafts[a]?.updated||0,latest(a)?.time||0))
  $('#count').textContent=found.length+' / '+ids.length+' teszt'
  $('#statusBar').innerHTML=filters().map(([key,title,n])=>`<button data-status="${key}" aria-pressed="${key===tabFilter}">${title} <small>${n}</small></button>`).join('')
- $('#list').innerHTML=found.slice(0,limit).map(id=>`<div class="tile">${card(id)}${bookmark(id)}</div>`).join('')||'<p>Nincs találat. Válassz másik szűrőt vagy jelölj meg egy tesztet a csillaggal.</p>'
+ $('#list').innerHTML=found.slice(0,limit).map(id=>`<div class="tile">${card(id)}${bookmark(id)}</div>`).join('')||stateView('match')
  $('#moreCards')?.remove()
  if(found.length>limit){
   $('#list').insertAdjacentHTML('afterend','<button id="moreCards">További tesztek · '+limit+' / '+found.length+'</button>')
@@ -442,11 +444,11 @@ function result(r){
  const m=C[r.id],old=state.history.find(x=>x.id===r.id&&x.time<r.time)
  const num=n=>n.toLocaleString('hu-HU',{maximumFractionDigits:2})
  panel(`<a href="#history" class="tag">← Eredményeim</a><h2>${esc(m.title)}</h2><small>${stamp(r.time)}</small>
- ${old?`<a class="tag" href="#compare/${r.id}"> · Összehasonlítás →</a>`:''}${crisisBlock(crisisKindsOfRow(r))}<h3>${clean(r.h||'Skálaértékek')}</h3>
+ ${old?`<a class="tag" href="#compare/${r.id}"> · Összehasonlítás →</a>`:''}${crisisBlock(crisisKindsOfRow(r))}<h3>${clean(r.h||'Skálaértékek')}</h3>${resultLead(r)}
  ${overviewRow(r,old,state.history.filter(x=>x.id===r.id&&x.time<=r.time).length)}${old?changeBoard(old,r,dateOnly)+ysqHighChange(old,r):''}<div id="recSlot"></div>
  ${scaleMap6(r,old)}${trendPanels(state.history.filter(x=>x.id===r.id&&x.time<=r.time),stamp)}${r.id==='ysq'?'<a class="readChip" href="#read/ysq/ed">A 19 séma kézikönyve →</a>':bookFold(r.id)}
  ${Object.keys(r.d).length?`<label class="tag">Méréstörténet <select id="metric">${Object.entries(r.d).map(([k,[name]])=>'<option value="'+esc(k)+'">'+clean(name)+'</option>').join('')}</select></label><label> Időszak <select id="windowDays"><option value="0">Összes mérés</option><option value="30">30 nap</option><option value="90">90 nap</option><option value="365">365 nap</option></select></label><div id="trend"></div>`:'<p>Ehhez a kitöltéshez nincs kiemelt skálaérték.</p>'}
- ${ysqHigh(r)}<h3>Mit jelentenek az eredményeid?</h3>
+ ${ysqHigh(r)}${resultGuide(r)}<h3>Mit jelentenek az eredményeid?</h3>
  ${Object.entries(r.d).map(([key,final])=>scoreFold(r.id,{key,name:final[0],value:final[1]},{final,old})).join('')}
  <a class="tag" href="#profile/${r.id}">Kapcsolódási térkép és saját célok →</a>${r.id==='gq6'&&r.d.total?`<p>Hat tétel átlaga · ${fmt(r.d.total[1]/6)} / 7</p>`:''}${sourceNote(r.id)}${explorer(r)}${personalReading(r)}${relatedMap(r.id)}${journalGuide(r.id)}${insight(r)}
  <div class="tools"><button id="print">Nyomtatás / PDF</button><a href="#info/${r.id}">Új mérés</a></div>`)
@@ -523,7 +525,7 @@ function notes(id){
  panel(`<span class="tag">SAJÁT JEGYZETEK</span><h2>Napló</h2><a href="#timeline" class="tag">Keresés és címkék →</a><p>${clean(prompt||m?.q||'Mi az, amit ma észrevettél magadon?')}</p>
  ${exercise?`<a class="tag" href="#read/${id}/${encodeURIComponent(index)}">← Vissza a magyarázathoz</a>`:''}${day?`<a class="tag" href="#practice/${id}">← Saját program</a>`:''}${course?`<a href="#program/${track}" class="tag">← Program</a>${earlier.map(x=>`<details><summary>${stamp(x.time)} · Korábbi válasz</summary><p class="note">${esc(x.text)}</p></details>`).join('')}`:''}
  <textarea aria-label="Bejegyzés" maxlength="8000"></textarea><button class="btn" id="add">Mentés</button>
- ${state.notes.map((n,j)=>`<div class="sp"><small>${stamp(n.time)} · ${esc(C[n.id]?.title||'Reflexió')}</small><p class="note">${esc(n.text)}</p><button data-remove="${j}">Törlés</button></div>`).join('')}`)
+ ${state.notes.map((n,j)=>`<div class="sp"><small>${stamp(n.time)} · ${esc(C[n.id]?.title||'Reflexió')}</small><p class="note">${esc(n.text)}</p><button data-remove="${j}">Törlés</button></div>`).join('')||stateView('log')}`)
  $('#add').onclick=()=>{const text=$('textarea').value.trim();if(text){state.notes.unshift({...(day?{step:+track.at(-1)}:{}),id:m?id:null,text:prompt?prompt+"\n\n"+text:text,time:Date.now()});save();if(day)location.hash='practice/'+id;else if(course)location.hash='program/'+track;else notes(id)}}
  main.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{if(confirm('Törlöd ezt a bejegyzést?')){state.notes.splice(+b.dataset.remove,1);save();notes(id)}})
 }
@@ -543,13 +545,13 @@ function library(){
    return `<details class="entry"><summary>${esc(m.title)}<small>${esc(m.cat)}</small></summary><p>${clean(m.what)}</p>
    ${versionNote(m)}${sourceNote(id)}<dl>${[['Kinek szól?',m.who],['Időszak',m.period],['Változat és forrás',m.ver],['Értelmezési korlát',m.limit],['Mire nem alkalmas?',m.notFor],['Önreflexió',m.q]].map(([k,v])=>'<dt>'+k+'</dt><dd>'+clean(v)+'</dd>').join('')}</dl>
    <a class="readChip" href="#read/${id}">Részletes elemzés →</a><div class="tools"><a class="btn" href="#info/${id}">Kérdőív · ${m.min} perc</a><a href="#map/${topics.indexOf(m.cat)}">Tématérkép →</a></div></details>`
-  }).join('')||'<p>Nincs találat. Próbálkozz rövidebb kereséssel.</p>'
+  }).join('')||stateView('match')
  }
  $('#lookup').oninput=refresh
  $('#topic').onchange=refresh
  refresh()
 }
-import {seriesFor,measures,reportPages,chooseStep,optionalTests} from './analysis.mjs'
+import {seriesFor,measures,reportPages,chooseStep,optionalTests,stepReasons} from './analysis.mjs'
 function validTheme(n){return /^(0|[1-9]\d*)$/.test(n)&&Number(n)<clusters.length}
 function evolution(row,key,days){
  const [name,v,lo,hi]=row.d[key],points=seriesFor(state.history,row.id,key,row,days),stats=measures(points)
@@ -690,7 +692,7 @@ function profile(id){
  <section class="pane sp"><span class="tag">SAJÁT CÉLOK · ${goals.filter(g=>g.done).length} / ${goals.length} KÉSZ</span><h2>Mit próbálok ki?</h2>
  <form id="goalForm" class="tools"><input required maxlength="250" aria-label="Új cél" placeholder="Például pénteken felírok három feltöltő pillanatot."><input type="date" aria-label="Határidő"><button class="btn">Cél hozzáadása</button></form>
  <small>Az új cél ehhez a kérdőívhez kapcsolódik · ${esc(m.title)}</small>
- ${goals.map((g,j)=>`<div class="row goal"><label><input data-goal="${j}" type="checkbox" ${g.done?'checked':''}><span>${esc(g.text)}</span></label><a class="tag" href="#profile/${g.id}">${esc(C[g.id].n)} ${esc(g.due)}</a><button data-drop="${j}">Törlés</button></div>`).join('')}</section>`
+ ${goals.map((g,j)=>`<div class="row goal"><label><input data-goal="${j}" type="checkbox" ${g.done?'checked':''}><span>${esc(g.text)}</span></label><a class="tag" href="#profile/${g.id}">${esc(C[g.id].n)} ${esc(g.due)}</a><button data-drop="${j}">Törlés</button></div>`).join('')||stateView('plan')}</section>`
  if(pick==='bf')connectRadar(r,prev);else if(r)bindExplorer(r)
  $('#focusTest').onchange=e=>location.hash='profile/'+e.target.value
  const refresh=()=>{save();profile(pick);$('#goalForm').scrollIntoView({block:'center'})}
@@ -769,7 +771,7 @@ function center(raw){
  <section class="pane"><small>02 &nbsp; / &nbsp; ${title.toUpperCase()} · ${count}/${list.length}</small>
  ${row?`<h2>${esc(C[row.id].title)}</h2><small>${stamp(row.time)}</small>${crisisBlock(crisisKindsOfRow(row))}${timeline(row)}<a class="tag" href="#result/${row.time}">Eredmény és értelmezés →</a>`:`<h2>Az első mérés előtt</h2><p>${reflection}</p><a class="tag" href="#overview/${index}">Tématérkép →</a>`}
  <h3>Az útvonal kérdőívei</h3>${list.map(k=>`<a class="hubLine" href="#${started(k)?'test/'+k:latest(k)?'result/'+latest(k).time:'info/'+k}">${esc(C[k].title)}<b>${started(k)?'Folytatás':latest(k)?'Kész ✓':C[k].min+' p'}</b></a>`).join('')}</section></div>
- <section class="pane sp"><h2>Folyamatban</h2>${drafts.map(k=>`<a class="hubLine" href="#test/${k}">${esc(C[k].title)}<b>${answered(k)}/${C[k].count} →</b></a>`).join('')||'<p>Nincs félbehagyott teszted.</p>'}
+ <section class="pane sp"><h2>Folyamatban</h2>${drafts.map(k=>`<a class="hubLine" href="#test/${k}">${esc(C[k].title)}<b>${answered(k)}/${C[k].count} →</b></a>`).join('')||stateView('drafts')}
  ${goals.map(g=>`<a class="hubLine" href="#profile/${g.id}">${esc(g.text)}<b>Cél →</b></a>`).join('')}
  <div class="tools"><a class="tag" href="#profile">Célok és profil →</a><a class="tag" href="#paths">Vezetett utak →</a><a class="tag" href="#notes">Napló →</a></div></section>`
  const budget=$('#budget'),theme=$('#hubTheme')
@@ -794,11 +796,10 @@ function center(raw){
   const allow=$('#optionalTests')?.checked
   const {choices,pick}=chooseStep({list,C,goals,favorites:state.favorites,started,answered,latest,linked:row&&related(row.id),minutes:+budget.value,allow})
   const hidden=!allow&&list.some(k=>optionalTests.includes(k)&&(started(k)||!latest(k)))
-  const why=['Már elkezdted, a válaszaid megvannak.','Aktív célod kapcsolódik hozzá.','A kedvenceid között van.','Kapcsolódik a téma legutóbbi méréséhez.','A témán belül ez a legrövidebb elérhető új teszt.']
-  const k=pick?.k
-  $('#nextSteps').innerHTML=`<div class="taskBox">${pick?`<small>AJÁNLOTT LÉPÉS · KB. ${pick.time} PERC</small><h3>${esc(C[k].title)}</h3><p>${why[pick.rank]}</p><p>${clean(C[k].what)}</p><a class="btn" href="#${started(k)?'test':'info'}/${k}">${started(k)?'Folytatom':'Megnézem a tesztet'} →</a>`:`<h3>${choices.length?'A legrövidebb teszt is több időt kér':hidden?'A további tesztek külön választhatók':'Ezt a témát már körbejártad'}</h3><p>${choices.length?'Válassz hosszabb időkeretet, vagy írj egy rövid jegyzetet.':hidden?'A témához tartozó összes kérdőívet eléred a listából.':'Tekintsd át a méréseidet, vagy válassz másik témát.'}</p>`}</div>
+    const k=pick?.k
+  $('#nextSteps').innerHTML=`<div class="taskBox">${pick?`<small>AJÁNLOTT LÉPÉS · KB. ${pick.time} PERC</small><h3>${esc(C[k].title)}</h3><p>${stepReasons[pick.rank]}</p><p>${clean(C[k].what)}</p><a class="btn" href="#${started(k)?'test':'info'}/${k}">${started(k)?'Folytatom':'Megnézem a tesztet'} →</a>`:`<h3>${choices.length?'A legrövidebb teszt is több időt kér':hidden?'A további tesztek külön választhatók':'Ezt a témát már körbejártad'}</h3><p>${choices.length?'Válassz hosszabb időkeretet, vagy írj egy rövid jegyzetet.':hidden?'A témához tartozó összes kérdőívet eléred a listából.':'Tekintsd át a méréseidet, vagy válassz másik témát.'}</p>`}</div>
   <h3>Rövid önreflexió</h3><p>${reflection}</p><a class="tag" href="#notes/overview/${index}">Naplóbejegyzés →</a>
-  <details><summary>Mi alapján ajánlunk?</summary>A kiválasztott témában a hátralévő idő becslése után a félbehagyott tesztek, célok, kedvencek és kapcsolódó kérdőívek élveznek elsőbbséget. A pontszámaid nem befolyásolják a sorrendet.</details>`
+  <details><summary>Mi alapján ajánlunk?</summary>A kiválasztott témában a hátralévő idő becslése után a félbehagyott tesztek, célok, kedvencek és kapcsolódó kérdőívek élveznek elsőbbséget. A pontszámaid nem befolyásolják a sorrendet. <a href="#why/${index}">Részletek →</a></details>`
  }
  if($('#optionalTests'))$('#optionalTests').onchange=plan
  budget.onchange=()=>{
@@ -913,7 +914,7 @@ function today(){
  <section class="pane ci10-card" id="ciCard"><h2>Napi check-in · 10 másodperc</h2>${checkinForm(state.log?.[checkinKey(localDay())],localDay())}</section>
  ${goal?`<a class="practiceLink" href="#profile/${goal.id}">${esc(goal.text)}<b>${goal.due?goal.due<=localDay()?'Esedékes · '+goal.due:goal.due:'Célom'} →</b></a>`:''}
  ${next?practiceLink(active||next):''}
- ${links4([['center','Mi fér bele ma?','Ajánlás időkeret és téma szerint'],['home','Tesztkönyvtár','59 kérdőív, keresés és kedvencek'],['exercise','Önismereti műhely','20 gyakorlat a hétköznapokra']])}
+ ${links4([['start','Hol kezdjem?','Célhoz kötött útvonalak'],['center','Mi fér bele ma?','Ajánlás időkeret és téma szerint'],['home','Tesztkönyvtár','59 kérdőív, keresés és kedvencek'],['exercise','Önismereti műhely','20 gyakorlat a hétköznapokra']])}
  ${!temporary&&state.history.length&&(!state.log?.['custom-0']||Date.now()-state.log['custom-0'].time>30*86400000)?'<a class="hubLine" href="#settings">Ideje biztonsági mentést készíteni ↗</a>':''}`
  main.querySelectorAll('[data-dismiss]').forEach(b=>b.onclick=()=>{delete state.log[b.dataset.dismiss];save();today()})
  main.querySelectorAll('[data-snooze]').forEach(b=>b.onclick=()=>{state.log??={};snooze(state.log,+b.dataset.snooze);save();today()})
@@ -1023,12 +1024,12 @@ function route(){
  if(db?.encrypted&&!$('#fastLock')){
  const button=document.createElement('button');button.id='fastLock';button.textContent='Zárolás';button.onclick=lockNow;$('#mode').after(button)
  }
- const area=view==='insight9'?2:view==='plan9'?3:['today','center'].includes(view)?0:['home','info','test','review','preview'].includes(view)?1:['portrait','profile','overview','result','compare','history','model','network','pairs7','book7','patterns','summary6','demo6','card','series'].includes(view)?2:['growth','periods','duo','day','wheel','exercise','timeline','program','paths','practice','month','notes','plan6','reflect6','journal6','focus','training','partners','lab7','checkin','reminders'].includes(view)?3:4
+ const area=view==='insight9'?2:view==='plan9'?3:['today','center','start','why'].includes(view)?0:['home','info','test','review','preview'].includes(view)?1:['portrait','profile','overview','result','compare','history','model','network','pairs7','book7','patterns','summary6','demo6','card','series'].includes(view)?2:['growth','periods','duo','day','wheel','exercise','timeline','program','paths','practice','month','notes','plan6','reflect6','journal6','focus','training','partners','lab7','checkin','reminders'].includes(view)?3:4
  document.querySelectorAll('header nav a').forEach((a,i)=>{a.classList.toggle('active',i===area);if(i===area)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})
  if(valid&&['info','test','review','preview'].includes(view)&&!tests[id]){
   const hash=location.hash
   panel('<p role="status">Kérdőív betöltése…</p>')
-  ensureTest(id).then(()=>{if(location.hash===hash)route()}).catch(()=>{if(!locked&&location.hash===hash)panel('<p>A kérdőív nem érhető el. Ellenőrizd a kapcsolatot és frissítsd az oldalt.</p><a href="#home">Könyvtár</a>')})
+  ensureTest(id).then(()=>{if(location.hash===hash)route()}).catch(()=>{if(!locked&&location.hash===hash)panel(stateView('packMissing',{next:['#home','Könyvtár']}))})
   return
  }
  const life=()=>lifeViews({state,main,$,esc,fmt,save,stamp,notice,art})
@@ -1048,6 +1049,7 @@ function route(){
  else if(['patterns','books','paths','partners','training','focus'].includes(view))studio50({view,id,main,state,save,esc,C,notice,route})
  else if(view==='read'&&valid)readPage(main,id,location.hash.split('/')[2],C)
  else if(view==='today')today()
+ else if(view==='start'||view==='why')(typeof renderStartWhy==='function'?Promise.resolve({renderStartWhy}):import('./src/features/start-why.mjs')).then(m=>m.renderStartWhy({view,id,hash:location.hash,main,state,C,clusters,latest,started,answered,hasChapter,related}))
  else if(view==='more')more()
  else if(view==='growth')progressPage()
  else if(view==='portrait')portrait()
@@ -1079,10 +1081,10 @@ function route(){
  else if(view==='result'&&r)result(r)
  else if(view==='notes')notes(valid||id==='overview'||id==='week'||id==='course'?id:null)
  else if(view==='settings')settings()
- else if(view==='therapist')therapistView({main,parts:location.hash.slice(1).split('/'),tests,ensureTest,C,crisisKinds,crisisBlock,notice}).catch(e=>panel('<p>A terapeutamód nem nyitható meg: '+esc(e.message)+'</p><a href="#settings">← Beállítások</a>'))
- else if(view==='thtask')thTaskView({main,tests,ensureTest,C,crisisKinds,crisisBlock}).catch(e=>panel('<p>A feladat nem nyitható meg: '+esc(e.message)+'</p><a href="#settings">← Beállítások</a>'))
+ else if(view==='therapist')therapistView({main,parts:location.hash.slice(1).split('/'),tests,ensureTest,C,crisisKinds,crisisBlock,notice}).catch(e=>panel(stateView('view',{detail:e.message,next:['#settings','Beállítások']})))
+ else if(view==='thtask')thTaskView({main,tests,ensureTest,C,crisisKinds,crisisBlock}).catch(e=>panel(stateView('view',{detail:e.message,next:['#settings','Beállítások']})))
  else if(view==='paths')routes()
- else if(view==='history')panel('<div class="row"><h2>Eredményeim</h2><a class="tag" href="#compare">Összehasonlítás →</a><a class="tag" href="#reports">Riport készítése →</a></div>'+Object.keys(state.drafts).map(card).join('')+(state.history.map(x=>`<a href="#result/${x.time}" class="card sp"><small>${stamp(x.time)}</small><h3>${esc(C[x.id].title)}</h3>${clean(x.h)} →</a>`).join('')||'<p>Itt találod majd a befejezett méréseidet.</p><a class="btn" href="#home">Tesztet választok</a>'))
+ else if(view==='history')panel('<div class="row"><h2>Eredményeim</h2><a class="tag" href="#compare">Összehasonlítás →</a><a class="tag" href="#reports">Riport készítése →</a></div>'+Object.keys(state.drafts).map(card).join('')+(state.history.map(x=>`<a href="#result/${x.time}" class="card sp"><small>${stamp(x.time)}</small><h3>${esc(C[x.id].title)}</h3>${clean(x.h)} →</a>`).join('')||stateView('result')))
  else home()
  main.focus();scrollTo(0,0)
 }

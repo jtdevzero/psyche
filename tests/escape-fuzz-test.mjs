@@ -119,10 +119,10 @@ try{
  // rossz importok: szabályosan elutasítva, hiba és szennyezés nélkül
  for(const bad of [{...prof,history:[{...prof.history[0],d:{['__proto__']:['x',1,0,2]}}]},{...prof,notes:[{id:'phq9<img src=x>',time:1,text:'x'}]},{...prof,goals:[{...prof.goals[0],id:FUZZ[0]}]},{...prof,studio:{books:[{}],steps:[],ladder:[],focus:[]}},{version:1,drafts:{'__proto__':{a:{},pos:0}},history:[],notes:[]},{version:1,drafts:{},history:[],notes:[{id:null,time:'1',text:FUZZ[0]}]}]){
   await page.setInputFiles('#backupFile',{name:'bad.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(bad).replace('"__proto__"','"__proto__"'))})
-  await page.click('#inspect');await page.waitForFunction(()=>/Hibás|érvénytelen|Nincs új|Ellenőrizd/i.test(document.querySelector('#msg').textContent)||!document.querySelector('#apply').hidden,null,{timeout:15000})
+  await page.click('#inspect');await page.waitForFunction(()=>/Hibás|érvénytelen|Nincs új|Ellenőrizd|nem sikerült/i.test(document.querySelector('#msg').textContent+document.querySelector('#stateSlot').textContent)||!document.querySelector('#apply').hidden,null,{timeout:15000})
  }
  await page.setInputFiles('#backupFile',{name:'junk.json',mimeType:'application/json',buffer:Buffer.from(FUZZ[0])})
- await page.click('#inspect');await page.waitForFunction(()=>/Hibás|érvénytelen/i.test(document.querySelector('#msg').textContent),null,{timeout:15000})
+ await page.click('#inspect');await page.waitForFunction(()=>/Hibás|érvénytelen/i.test(document.querySelector('#msg').textContent+document.querySelector('#stateSlot').textContent),null,{timeout:15000})
  await audit('import után')
  // ---- C. bejárás: minden nézet, az importált adatokkal ----
  const ROUTES=['today','home','portrait','growth','more','quality','timeline','periods','duo','history','library','reports','settings','summary6','demo6','journal6','plan6/0','plan6/1','plan6/2','reflect6','insight9','plan9','studio9','library10','patterns','books','paths','partners','training','focus','model','network','lab7','pairs7','book7','themes','lexicon','work8','concept8','sources8','compare','map/0','map/11','notes/overview','notes/week','notes/course','notes/phq9/0','profile/phq9','profile/ysq','profile/imago','overview/phq9','program/phq9','month/x','practice/phq9','center/phq9','info/phq9','review/phq9','preview/phq9','read/phq9','test/phq9','day/2026-12-01','wheel/2026-12-01','exercise/3','exercise/7','result/'+T,'result/'+(T+1),'result/'+(T+2),'result/'+(T+3),'result/'+(T+4),'therapist']

@@ -2,6 +2,32 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.38 – Funkciók: „Hol kezdjem” útvonalak és magyarázó szabályok (2026-12-16)
+
+- Új nézet: `#start`. Négy célhoz kötött, rövid útvonal (új vagyok, párkapcsolati minta, stressz és kimerültség, önkritika és önértékelés) kérdőív-sorrenddel, becsült idővel, állomásonkénti indoklással és haladással. A katalógust (`catalog.mjs`) és a kitöltési állapotot használja újra; szűrő- és érzékeny kérdőív nem szerepelhet bennük (teszt őrzi).
+- Új nézet: `#why`. A „Miért ezt ajánljuk?” a ténylegesen futó szabályokból készül: ugyanazt a `chooseStep` függvényt futtatja, mint a `#center`, a rangot a közös `stepReasons` mondataival; a gyakorlatajánló magyarázata a közös `rankScales` sorrendjét mutatja (a fejezet meglétével). A pontszám nem befolyásolja a lépések sorrendjét, ezt a szöveg is kimondja.
+- Krízisjelzés esetén (legutóbbi mérés alapján) mindkét oldal tetején a meglévő támogatási blokk áll; a krízislogika nem változott.
+- Belső: `stepReasons` (analysis.mjs) és `rankScales` (result-extras.mjs) kiemelve, az app.mjs és a gyakorlatajánló ezeket használja; új modul: `src/features/start-why.mjs` (bundle és service worker listában). Mentésformátum és pontozás változatlan, nincs új tároló kulcs.
+- Fordítás: 54 új felületi szöveg en és de nyelven (i18n-check --strict 120/120).
+- Tesztek: `tests/start-why-test.mjs`, `tests/browser-start-why-test.mjs`, új útvonalak a `tests/lib-routes.mjs`-ben.
+
+## 10.39 – Kinézet: egységes eredménysablon, üres és hibaállapotok (2026-12-16)
+
+- **Eredménysablon:** az eredményoldal kérdőívtípusonként választott elrendezést kap (`resultLayout`: egy skála 20 kérdőív · profil, 2–8 skála 33 · sok skála, 9+ 4 · sémarács: YSQ; az imago-nak nincs skálaértéke). Közös szerkezet: első mondat (`resultLead`, számokból és skálanevekből, escape-elve), ábra és sáv-magyarázat (a meglévő táblák és `scoreFold`), „Mit jelent / Mit nem jelent / Következő lépés” (`resultGuide`). Veszélyjelzéses eredménynél a következő lépés a krízisblokkra mutat. A pontozás, a sávhatárok és a színek nem változtak.
+- **Üres és hibaállapotok:** új `src/ui/states.mjs` (13 állapot: nincs napló, idővonal, mérés, találat, cél, félbehagyott kérdőív, ismételt mérés · hibás import, sikertelen visszaállítás, hiányzó csomag/hálózat nélküli állapot, lezárt profil, helyi tár, nézet). Mindegyik: mi történt + következő lépés, semleges felület, nincs figyelmeztető szín; hibánál `role="alert"`, üresnél `role="status"`. Cserélt ad hoc szövegek: könyvtár- és tudástár-keresés, előzmények, napló, célok, idővonal, olvasó-hiba, kérdőív-, terapeutamód- és feladat-megnyitási hiba, mentés-importhibák és visszaállítási hiba (`#stateSlot`), zárolt profil.
+- **Felület:** 52 új hu+en+de szöveg (`content/i18n/*/ui.json`, 120/120).
+- **Tesztek:** új `tests/states-test.mjs` (szerkezet, escape, fordítás, elrendezés mind a 59 kérdőívre), `tests/browser-states-test.mjs` (üres profil négy nézeten, nincs találat, hiányzó fejezetcsomag, hibás import, eredménysablon, en nyelv, konzolhiba nélkül); az `escape-fuzz-test` a `#stateSlot` szövegét is olvassa.
+- **Teljesítmény:** a keret változatlan (520 KB gzip, 64 kérés); mért indulás: 501 KB gzip, 63 kérés.
+- **Nem ellenőrzött:** képernyőolvasós kipróbálás; a mondatok szakmai átnézése; az en/de fordítás anyanyelvi átnézése. A számokkal és skálanévvel összefűzött első mondat részei (skálanév, érték) magyar/eredeti maradnak.
+
+## 10.41 – Színek: támogató krízisblokk, minta a sávokon, mért kontraszt (2026-12-16)
+
+- **Krízisblokk:** a barackszínű (meleg, figyelmeztető) háttér helyett nyugodt petrol-kék támogató szín, mindhárom témában (porcelain, obsidian, aurora) saját tokenekkel (`--crisis-bg`, `--crisis-text`, `--crisis-link`, `--crisis-edge`). A jelzés nem csak szín: vastag bal sáv, szív ikon a cím előtt, aláhúzott telefonszámok, nyomtatásban fekete keretes, fehér hátterű blokk. A szöveg (116-123, 112, szakember javaslata) és a kikapcsolhatatlanság változatlan.
+- **Sávok:** a tartományszínes sávok (YSQ-tartományok, profilkártya, nyomtatás) a szín mellett tartományonként más mintát kapnak (ferde csík, pont, rács, függőleges és vízszintes csík); a sáv keretet is kap. A kiemelés chipjein ▲/▼ jel van. A sávhatárok és az értékek nem változtak, a színsorrendben nincs jó/rossz értékítélet.
+- **Kontraszt:** új `tools/contrast-check.mjs` (WCAG 2.x relatív fényesség; szöveg/háttér, sáv/háttér, fókusz, krízisblokk; mindhárom téma) és `tests/contrast-test.mjs` (Node, CI-ben). A tartományszínek (sáv) a korábbi 1,71:1 és 3,0:1 közötti értékről (üres sínhez és kártyához mérve) legalább 4,07:1-re, a fókuszgyűrű 4,54:1-re javult.
+- **Nem változott:** pontozás, mentés, krízisblokk szövege, az eredménysablonok szerkezete (`src/ui/result-board.mjs` érintetlen).
+- **Nem ellenőrzött:** valódi színvak felhasználók, a szürkeárnyalatos nyomtatás papíron (csak szimulált szürkeárnyalatos képernyőkép); a kontrasztmérő a tokenekre és az ismert párokra épül, nem járja be az összes CSS-szabályt.
+
 ## 10.42 – Teljesítménytartalék (2026-12-16)
 
 - **Betűtípus:** a DM Sans változó betűtípus (`dm-sans.ttf`, 240 KB) helyett `dm-sans.woff2` (89 KB): ugyanaz a glifkészlet és a két változó tengely (opsz, wght), veszteségmentes átalakítás (fontTools, WOFF2). Az induláskor mért gzip-bájt ~519 KB-ról ~498 KB-ra csökkent (a keret változatlan: 520 KB, 64 kérés). A kérések száma nem változott.
