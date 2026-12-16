@@ -14,6 +14,13 @@ A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnapló
 - **Felület:** 85 új en/de szöveg; a névvel vagy számmal összefűzött mondatok (pl. a „Mi változott?” mondat) magyarul maradnak.
 - **Tesztek:** új `tests/timeline-test.mjs`; bővített `tests/browser-result-test.mjs` (320, 1280 és 390 px, két téma, kontraszt, 44 px célpont).
 - **Nem ellenőrzött:** valódi mobil- és képernyőolvasós kipróbálás; a nyomtatott profilkártya papíron; a gyakorlatajánló szakmai átnézése.
+## 10.30 – Mentés- és adattesztek: régi mentések, nagy terapeutatároló, escape-fuzz (2026-12-16)
+
+- **Új tesztek:** `tests/old-save-migration-test.mjs` és `tests/fixtures/old-saves/` (8 fiktív mentés RC2-től 10.8-ig, régi titkosított és pár-fájl), `tests/browser-old-save-test.mjs` (három régi tárolóelrendezés a valódi alkalmazásban), `tests/therapist-large-test.mjs` (6 ügyfél, 600 ülés, veszteségmentes mentés–visszaállítás, törlés, kód- és álnévszabályok), `tests/escape-fuzz-test.mjs` (XSS-minták, sablonkifejezések, RTL, nullkarakter, 30 000 karakteres szöveg, `__proto__`: 71 mező, 280 útvonal, terapeutamód; CSP és no-referrer az `index.html`-en és a `PSYCHE.html`-en).
+- **Javítás (terapeutamód):** az ügyfélfájl importja (`thImportClient`) eddig az ülések és eredmények elemeit érvényesítés nélkül másolta; egy kézzel szerkesztett, helyes jelszóval zárt fájlból ismeretlen mező (pl. teljes név, e-mail) bekerülhetett a tárolóba. Most az ülések, eredmények és feladatok csak az ismert mezőket tartják meg, a hibás elemek kimaradnak.
+- Adatvesztés nem történt, a régi mentések betöltése változatlan.
+- **Ismert eltérés (nem javítva):** az álnév mezőben a „Kiss Béla” típusú teljes név szövegesen nem ismerhető fel, csak a felületi figyelmeztetés véd.
+- **Nem ellenőrzött:** valódi mobil és Safari/Firefox (csak Chromium); a fuzz hatékonyságát mutációs próba nem igazolta.
 
 ## 10.29 – Pontozási, sávhatár- és krízismátrix-tesztek; krízisblokk a nyomtatható riportban (2026-12-16)
 
