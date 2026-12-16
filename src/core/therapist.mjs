@@ -216,25 +216,106 @@ export function thIdleLock(minutes,onLock,{setTimer=setTimeout,clearTimer=clearT
  return {touch,stop,ms}
 }
 
-// Külön IndexedDB-adatbázis, amely csak a lezárt tárolót őrzi. Az `idb` paraméter tesztben cserélhető.
-export function thOpenStore(idb=globalThis.indexedDB){
+// Optimista verziókezelés (10.67). A tároló egy `rev` számlálót őriz a lezárt rekord MELLETT (külön kulcs ugyanabban az
+// objektumtárolóban), így a lezárt fájl és a titkosítás nem változik. Rev nélküli (10.67 előtti) tároló betöltésekor rev=0.
+// Mentéskor a tárolt rev-nek egyeznie kell azzal, amelyből a fül dolgozott; eltérésnél ThConflict, felülírás nincs.
+export const TH_CHANNEL='psyche-therapist-rev'
+export class ThConflict extends Error{
+ constructor(msg='Másik lapon módosult a terapeutamód tárolója. A mentés leállt, hogy ne vesszen el adat.'){super(msg);this.name='ThConflict'}
+}
+const thRevOf=x=>Number.isInteger(x)&&x>=0?x:0
+
+// Külön IndexedDB-adatbázis, amely csak a lezárt tárolót (és a rev számlálót) őrzi. Az `idb` és a `channel` paraméter tesztben cserélhető.
+// A BroadcastChannel azonos eredetű, hálózatot nem használ, és csak a rev számot küldi (adatot soha).
+export function thOpenStore(idb=globalThis.indexedDB,{channel}={}){
+ const ch=channel!==undefined?channel:(idb===globalThis.indexedDB&&typeof BroadcastChannel==='function'?new BroadcastChannel(TH_CHANNEL):null)
  const open=()=>new Promise((ok,no)=>{
   const req=idb.open(TH_DB,1)
   req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('vault'))req.result.createObjectStore('vault')}
   req.onsuccess=()=>ok(req.result);req.onerror=()=>no(req.error)
  })
- const run=async(mode,fn)=>{
+ const withDb=async fn=>{
   const db=await open()
-  try{
-   return await new Promise((ok,no)=>{
-    const tx=db.transaction('vault',mode),store=tx.objectStore('vault'),req=fn(store)
-    tx.oncomplete=()=>ok(req?.result);tx.onerror=()=>no(tx.error);tx.onabort=()=>no(tx.error)
-   })
-  }finally{db.close()}
+  try{return await new Promise((ok,no)=>{
+   const tx=db.transaction('vault','readwrite'),store=tx.objectStore('vault');let out
+   tx.oncomplete=()=>ok(out);tx.onerror=()=>no(tx.error);tx.onabort=()=>no(tx.error||new Error('A mentés megszakadt.'))
+   fn(store,tx,v=>{out=v})
+  })}finally{db.close()}
  }
+ const notify=rev=>{try{ch?.postMessage({rev})}catch{/* az értesítés nem kritikus */}}
  return {
-  load:()=>run('readonly',s=>s.get('sealed')),
-  save:sealed=>run('readwrite',s=>s.put(sealed,'sealed')),
-  wipe:()=>run('readwrite',s=>s.delete('sealed'))
+  // régi API: csak a lezárt rekord
+  load:()=>withDb((s,tx,set)=>{const g=s.get('sealed');g.onsuccess=()=>set(g.result)}),
+  // lezárt rekord és rev egy tranzakcióban
+  read:()=>withDb((s,tx,set)=>{const o={sealed:undefined,rev:0};const a=s.get('sealed'),b=s.get('rev');a.onsuccess=()=>{o.sealed=a.result};b.onsuccess=()=>{o.rev=thRevOf(b.result)};set(o)}),
+  // expected===undefined: régi hívó, nincs ellenőrzés (a rev ettől még nő)
+  async save(sealed,expected){
+   let next=0,clash=false
+   try{
+    await withDb((s,tx)=>{
+     const g=s.get('rev')
+     g.onsuccess=()=>{
+      const cur=thRevOf(g.result)
+      if(expected!==undefined&&cur!==expected){clash=true;tx.abort();return}
+      next=cur+1;s.put(sealed,'sealed');s.put(next,'rev')
+     }
+    })
+   }catch(e){if(clash)throw new ThConflict();throw e}
+   notify(next);return next
+  },
+  // a törlés is növeli a rev-et, hogy egy régi állapotú lap ne írhasson vissza
+  async wipe(){
+   let next=0
+   await withDb((s,tx)=>{const g=s.get('rev');g.onsuccess=()=>{next=thRevOf(g.result)+1;s.delete('sealed');s.put(next,'rev')}})
+   notify(next);return next
+  },
+  onChange:cb=>{if(ch)ch.onmessage=e=>{const r=e?.data?.rev;if(Number.isInteger(r))cb(r)}},
+  close:()=>{try{ch?.close()}catch{/* már zárva */}}
  }
 }
+
+// Háromutas összefésülés ütközésnél: `base` a fül utolsó ismert közös állapota, `local` a fül (nem mentett) állapota,
+// `remote` a tárolóban lévő, másik lap által mentett állapot. Szabályok: új elem mindkét oldalról megmarad; a helyben
+// törölt elem törölt marad; a másik lapon végleg törölt ügyfél nem támad fel (a törlés végleges); egyező azonosítójú,
+// de különböző új elem új azonosítót kap, és ütköző új kód -2, -3… utótagot (így semmi nem vész el, a kód nem duplázódik).
+export function thMergeVaults(base,local,remote){
+ const B=thNormalizeVault(thJson(base||thEmpty())),L=thNormalizeVault(thJson(local)),R=thNormalizeVault(thJson(remote))
+ const notes=[]
+ const out=thJson(R)
+ for(const k of Object.keys(L.settings))if(JSON.stringify(L.settings[k])!==JSON.stringify(B.settings[k]))out.settings[k]=L.settings[k]
+ const byKey=(arr,key)=>new Map(arr.map(x=>[x[key],x]))
+ const unionList=(b,l,r,key,order)=>{
+  const bm=byKey(b,key),lm=byKey(l,key),rm=byKey(r,key),res=r.map(x=>x)
+  for(const [id] of bm)if(!lm.has(id))res.splice(0,res.length,...res.filter(x=>x[key]!==id))
+  for(const [id,item] of lm){
+   if(bm.has(id)||(rm.has(id)&&JSON.stringify(rm.get(id))===JSON.stringify(item)))continue
+   if(rm.has(id)){let n=2;let nid=id+'x'+n;while(rm.has(nid)||lm.has(nid))nid=id+'x'+(++n);res.push({...item,[key]:nid})}
+   else res.push(item)
+  }
+  return order?res.sort(order):res
+ }
+ for(const id of Object.keys(L.clients)){
+  if(B.clients[id]&&!R.clients[id])continue
+  if(!B.clients[id]&&!R.clients[id]){
+   const c=thJson(L.clients[id]);let code=c.code,n=2
+   while(Object.values(out.clients).some(x=>x.code.toLowerCase()===code.toLowerCase())){const suf='-'+n++;code=c.code.slice(0,16-suf.length)+suf}
+   if(code!==c.code){notes.push(c.code+' → '+code);c.code=code}
+   out.clients[id]=c
+  }
+ }
+ for(const id of Object.keys(R.clients)){
+  const r=out.clients[id],l=L.clients[id],b=B.clients[id]
+  if(b&&!l){delete out.clients[id];continue}
+  if(!l)continue
+  const bb=b||{sessions:[],assigned:[],results:[],tasks:[]}
+  for(const f of ['code','alias','created'])if(b&&JSON.stringify(l[f])!==JSON.stringify(b[f]))r[f]=l[f]
+  r.sessions=unionList(bb.sessions,l.sessions,r.sessions,'id',(x,y)=>y.date.localeCompare(x.date)||y.time-x.time)
+  r.results=unionList(bb.results,l.results,r.results,'id',(x,y)=>y.time-x.time)
+  const lt=new Map(l.tasks.map(t=>[t.nonce,t]))
+  r.tasks=unionList(bb.tasks,l.tasks,r.tasks,'nonce').map(t=>{const o=lt.get(t.nonce);return o?{...t,used:t.used??o.used??null,revoked:!!(t.revoked||o.revoked)}:t})
+  const gone=new Set(bb.assigned.filter(t=>!l.assigned.includes(t)))
+  r.assigned=[...new Set([...r.assigned,...l.assigned.filter(t=>!bb.assigned.includes(t))])].filter(t=>!gone.has(t))
+ }
+ return {vault:out,notes}
+}
+
