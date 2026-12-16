@@ -890,5 +890,5 @@ button.chip10.lo10::before{content:"\25BC\A0";content:"\25BC\A0"/""}
 .atlas6,body main .welcome,body.dark .atlas6,body.dark main .welcome{background:#fff!important;color:#172e35!important;border:1px solid #c8d6d7;print-color-adjust:economy}
 .atlas6 :is(h1,h2,h3,p,small,span,label),body main .welcome :is(h1,h2,h3,p,small,span,label),body.dark .atlas6 :is(h1,h2,h3,p,small,span,label){color:#172e35!important}
 .atlas6 select{background:#fff;color:#172e35;border-color:#8aa}
-main a.tag:not(:is(.paper,.sheet,#thPrintArea,.crisis) *),.pill9,.tabs50{display:none!important}
+main a.tag:not(:is(.paper,.sheet,#thPrintArea,[data-crisis]) *),.pill9,.tabs50{display:none!important}
 }

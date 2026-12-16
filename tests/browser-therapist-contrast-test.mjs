@@ -65,7 +65,7 @@ try{
   await page.addInitScript(t=>localStorage.setItem('psyche-theme7',t),theme)
   await seed(page,srv.url)
   await page.goto(srv.url+'#portrait');await page.waitForSelector('.atlas6')
-  await page.evaluate(()=>{const c=document.createElement('section');c.className='crisis';c.id='testCrisis';c.innerHTML='<h3>Támogatás</h3><p>Lelki Elsősegély 116-123, vészhelyzet 112. <a href="tel:116123">116-123</a></p>';document.querySelector('main').prepend(c)})
+  await page.evaluate(()=>{const c=document.createElement('section');c.className='crisis';c.setAttribute('data-crisis','self-harm');c.id='testCrisis';c.innerHTML='<h3>Támogatás</h3><p>Lelki Elsősegély 116-123, vészhelyzet 112. <a href="tel:116123">116-123</a></p>';document.querySelector('main').prepend(c)})
   await page.emulateMedia({media:'print'})
   const r=await page.evaluate(()=>{
    const lum=c=>{const q=c.match(/[\d.]+/g).map(Number);const f=v=>{v/=255;return v<=.03928?v/12.92:((v+.055)/1.055)**2.4};return .2126*f(q[0])+.7152*f(q[1])+.0722*f(q[2])}
