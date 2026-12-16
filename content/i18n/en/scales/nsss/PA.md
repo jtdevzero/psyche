@@ -19,7 +19,7 @@ It is important that this is your own perception: whether your partner would ans
 
 The New Sexual Satisfaction Scale, published by Štulhofer, Buško and Brouillard in 2010, consists of twenty items, and according to the authors it can be split into two dimensions: one directed at your own experience (ego-focused) and one directed at the partner and at sexual activity. The five originally planned dimensions were not confirmed; both factors contained items from each of the theoretical areas. Reliability and construct validity were adequate in the Croatian and American samples; according to the authors, the instrument can be used regardless of gender, sexual orientation and relationship status.
 
-In the repo the partner- and activity-focused subscale consists of ten items (for example the quality of the partner's orgasm, sexual creativity, availability, emotional opening up, initiative, the variety and frequency of activities, the balance of giving and taking). Each is rated from 1 to 5, and the sum is 10–50. There is no reversed item. The time frame is the last six months.
+In the app the partner- and activity-focused subscale consists of ten items (for example the quality of the partner's orgasm, sexual creativity, availability, emotional opening up, initiative, the variety and frequency of activities, the balance of giving and taking). Each is rated from 1 to 5, and the sum is 10–50. There is no reversed item. The time frame is the last six months.
 
 You can answer the items about the partner only if you have or had a relationship you can think of; if not, this subscale is left out, and the total score is not calculated either.
 

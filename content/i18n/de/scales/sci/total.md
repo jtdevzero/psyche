@@ -15,7 +15,7 @@ title: Schlafqualität (SCI Gesamtwert)
 
 Espie et al. (2014) entwickelten den SCI für den klinischen Alltag, an einer Stichprobe von 30 941 Personen. Die acht Aussagen fragen nach Einschlafen, Wachbleiben, Schlafqualität, Funktionieren am Tag, Leistung, der Dauer des Problems, schlechten Nächten pro Woche und dem Maß der Beeinträchtigung. Die interne Konsistenz war stark (α ≥ 0,86), und die Ergebnisse hingen mit den Werten des Pittsburgh Sleep Quality Index und des Insomnia Severity Index zusammen.
 
-Laut den Autoren kann das Instrument zum Screening auf Schlaflosigkeitssymptome nach DSM-5 geeignet sein. Diese Formulierung ist vorsichtig und bedeutet keine Diagnose. Bei welchem Wert die Veröffentlichung genau eine Grenze zieht, geht aus dem Abstract nicht hervor; im Repo ist der Bereich „wahrscheinliche Schlaflosigkeit“ bei 16 und darunter eine lokale Konvention, die ich nicht überprüft habe.
+Laut den Autoren kann das Instrument zum Screening auf Schlaflosigkeitssymptome nach DSM-5 geeignet sein. Diese Formulierung ist vorsichtig und bedeutet keine Diagnose. Bei welchem Wert die Veröffentlichung genau eine Grenze zieht, geht aus dem Abstract nicht hervor; in der App ist der Bereich „wahrscheinliche Schlaflosigkeit“ bei 16 und darunter eine lokale Konvention, kein validiertes Band.
 
 Die lokale ungarische Übersetzung ist nicht validiert. Der Fragebogen misst die Schlafmenge und die Tagesschläfrigkeit nicht gesondert; dafür dient die Epworth-Skala (ess.total).
 

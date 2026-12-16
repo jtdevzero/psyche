@@ -72,7 +72,7 @@ A high value signals that you perceive the overload, and that it would be import
 
 ## Low, medium and high score {d}
 
-The full range is 0–24. The bands were drawn by the page at item averages of 1.5 and 2.5; there is no published clinical cutoff.
+The full range is 0–24. The bands are local agreements, not validated bands: they sit at item averages of 1.5 and 2.5, and there is no published clinical cutoff.
 
 **Low (0–8).** In the past month you mostly felt that things were in hand. **Medium (9–14).** There were situations when control slipped away, and ones when it did not; it is worth looking at which ones those were. **High (15–24).** Often or almost always you experienced things as though you could not get a grip on them. This is not a verdict; if it has lasted for weeks, it is worth talking to someone.
 
@@ -150,4 +150,4 @@ A week or two of pushing hard still fits into life. If, however, your sleep and 
 
 [kutatás] The original scale is the work of Cohen et al. (1983). The structure of the helplessness half of the PSS-10 was analyzed by Koğar and Koğar (2024), Schneider et al. (2020) and Bastianon et al. (2020). According to the reviews, the indicators of the PSS-10 are better than those of the fourteen-item version, but most studies included university students and employees (Lee, 2012), and the reliability of translations fluctuates depending on language and sample (Milo et al., 2025). The theoretical background of learned helplessness is provided by Abramson et al. (1978) and Maier and Seligman (2016); the relationship with cognitive performance was studied by Korten et al. (2017).
 
-There are no Hungarian norm data yet, our translation is not validated, and no professional has read it through. The bands were set by the page. The score is not a diagnosis, and it does not predict your future behavior either.
+There are no Hungarian norm data yet, our translation is not validated, and no professional has read it through. The bands are local agreements, not validated bands. The score is not a diagnosis, and it does not predict your future behavior either.

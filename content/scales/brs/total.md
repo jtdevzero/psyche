@@ -114,7 +114,7 @@ A skála tartalma akkor aktiválódik, ha váratlan veszteség, munkahelyi kudar
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A kérdőív három sávot használ: 3,00 alatt alacsony, 3,00–4,30 átlagos, 4,30 fölött magas. A felület szerint ezek a skála szerzőinek tájékozódó sávjai. A PubMed-absztraktban ezeket nem ellenőriztem, magyar norma nincs, ezért csak tájékozódásra használd őket.
+A kérdőív három sávot használ: 3,00 alatt alacsony, 3,00–4,30 átlagos, 4,30 fölött magas. A felület szerint ezek a skála szerzőinek tájékozódó sávjai. Ezek forrással nem ellenőrzöttek, magyar norma nincs, ezért csak tájékozódásra használd őket.
 
 **Alacsony (3,00 alatt).** A nehéz események után lassabban vagy nehezebben érzed magad újra a régi önmagad. Ez a mostani helyzetedet írja le, nem a jellemedet, és az alacsony szám mögött néha kimerültség áll.
 

@@ -26,6 +26,14 @@ node tests/perf-budget-test.mjs   # teljesítménykeret (indulási JS, app.mjs m
 node tests/browser-routes-test.mjs  # régi és jelenlegi hash-útvonalak; új nézet csak a tests/lib-routes.mjs listájával együtt
 node tests/browser-axe-test.mjs     # axe-core (CI-ben: npm install --no-save axe-core)
 node tools/check-live.mjs --browser # éles oldal ellenőrzése merge után (CI: live-check.yml)
+node tools/build-index.mjs     # fejezetindex a content/scales-ből (--check a CI-ben)
+node tools/content-trend.mjs   # kiadásonkénti tartalmi trend: audit/trend.json, docs/TREND.md (--check a CI-ben)
+node tools/i18n-extract.mjs    # content/i18n/hu forrásfájlok a kérdőívekből (generált)
+node tools/i18n-check.mjs --strict  # en/de fordítások szerkezete, kulcsai, címkéi
+node tools/i18n-harvest.mjs    # felületi szövegek gyűjtése futó oldalról (Playwright): content/i18n/hu/ui.json
+node tests/*-test.mjs          # külön-külön: crisis, backup-large, content-audit, content-lint, i18n,
+                               # translation-completeness (magyar maradék en/de-ben), verify-sources,
+                               # therapist, ysq-extra, result-board; böngészős: browser-*-test.mjs (Playwright)
 ```
 Commit előtt minden fenti teszt fusson le zölden.
 
