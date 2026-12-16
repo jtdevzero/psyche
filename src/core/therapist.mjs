@@ -120,7 +120,7 @@ export async function thImportClient(vault,file,password){
  thCheckAlias(c.alias)
  if(Object.values(vault.clients).some(x=>x.code.toLowerCase()===c.code.toLowerCase()))thFail('Ilyen kódú ügyfél már van a tárolóban.')
  const id=thId()
- vault.clients[id]={id,code:c.code,alias:c.alias||'',created:c.created||Date.now(),sessions:c.sessions,assigned:c.assigned,results:c.results,tasks:Array.isArray(c.tasks)?c.tasks:[]}
+ vault.clients[id]={id,code:c.code,alias:c.alias||'',created:Number.isFinite(c.created)?c.created:Date.now(),sessions:c.sessions.map(thImportSession).filter(Boolean),assigned:c.assigned.filter(t=>typeof t==='string'&&/^[A-Za-z0-9_-]{1,40}$/.test(t)),results:c.results.map(thImportResult).filter(Boolean),tasks:(Array.isArray(c.tasks)?c.tasks:[]).map(thImportTask).filter(Boolean)}
  return id
 }
 
@@ -129,6 +129,22 @@ export async function thImportClient(vault,file,password){
 // A visszaadott fájl csak pontszámokat és sávokat tartalmaz, tételes választ nem.
 const thNonceRe=/^[0-9a-f]{32}$/,thTestRe=/^[A-Za-z0-9_-]{1,40}$/
 const thCrisisKinds=['self-harm','severe-mood','substance']
+// Importált elemek szűrése: csak a thAddSession, thRecordResult és thIssueTask által írt mezők maradnak meg; ismeretlen mező (pl. teljes név, e-mail) nem kerül a tárolóba.
+const thJson=x=>JSON.parse(JSON.stringify(x))
+function thImportSession(s){
+ if(!s||typeof s!=='object'||!/^\d{4}-\d{2}-\d{2}$/.test(s.date||''))return null
+ const m=Number(s.minutes),i=s.intensity==null?null:Number(s.intensity)
+ if(!Number.isFinite(m)||m<1||m>600)return null
+ return {id:String(s.id||'s'+Date.now().toString(36)).slice(0,40),time:Number.isFinite(s.time)?s.time:Date.now(),date:s.date,minutes:m,tags:(Array.isArray(s.tags)?s.tags:[]).map(thTag).filter(Boolean).slice(0,8),intensity:i!==null&&Number.isInteger(i)&&i>=0&&i<=10?i:null,note:String(s.note??'').slice(0,5000),next:String(s.next??'').slice(0,1000)}
+}
+function thImportResult(r){
+ if(!r||typeof r!=='object'||!thTestRe.test(r.test||'')||typeof r.d!=='object'||!r.d)return null
+ return {id:String(r.id||'r'+Date.now().toString(36)).slice(0,40),time:Number.isFinite(r.time)?r.time:Date.now(),test:r.test,d:thJson(r.d),h:String(r.h??'').slice(0,500),crisis:[...new Set((Array.isArray(r.crisis)?r.crisis:[]).filter(k=>thCrisisKinds.includes(k)))],...(r.ext&&typeof r.ext==='object'?{ext:thJson(r.ext)}:{})}
+}
+function thImportTask(t){
+ if(!t||typeof t!=='object'||!thNonceRe.test(t.nonce||''))return null
+ return {nonce:t.nonce,tests:(Array.isArray(t.tests)?t.tests:[]).filter(x=>thTestRe.test(x||'')).slice(0,60),issued:Number.isFinite(t.issued)?t.issued:Date.now(),used:t.used??null,revoked:!!t.revoked}
+}
 const thNonce=()=>Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>b.toString(16).padStart(2,'0')).join('')
 export async function thIssueTask(vault,cid,tests,password){
  const c=thClient(vault,cid)

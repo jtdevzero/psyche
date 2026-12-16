@@ -2,6 +2,14 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.30 – Mentés- és adattesztek: régi mentések, nagy terapeutatároló, escape-fuzz (2026-12-16)
+
+- **Új tesztek:** `tests/old-save-migration-test.mjs` és `tests/fixtures/old-saves/` (8 fiktív mentés RC2-től 10.8-ig, régi titkosított és pár-fájl), `tests/browser-old-save-test.mjs` (három régi tárolóelrendezés a valódi alkalmazásban), `tests/therapist-large-test.mjs` (6 ügyfél, 600 ülés, veszteségmentes mentés–visszaállítás, törlés, kód- és álnévszabályok), `tests/escape-fuzz-test.mjs` (XSS-minták, sablonkifejezések, RTL, nullkarakter, 30 000 karakteres szöveg, `__proto__`: 71 mező, 280 útvonal, terapeutamód; CSP és no-referrer az `index.html`-en és a `PSYCHE.html`-en).
+- **Javítás (terapeutamód):** az ügyfélfájl importja (`thImportClient`) eddig az ülések és eredmények elemeit érvényesítés nélkül másolta; egy kézzel szerkesztett, helyes jelszóval zárt fájlból ismeretlen mező (pl. teljes név, e-mail) bekerülhetett a tárolóba. Most az ülések, eredmények és feladatok csak az ismert mezőket tartják meg, a hibás elemek kimaradnak.
+- Adatvesztés nem történt, a régi mentések betöltése változatlan.
+- **Ismert eltérés (nem javítva):** az álnév mezőben a „Kiss Béla” típusú teljes név szövegesen nem ismerhető fel, csak a felületi figyelmeztetés véd.
+- **Nem ellenőrzött:** valódi mobil és Safari/Firefox (csak Chromium); a fuzz hatékonyságát mutációs próba nem igazolta.
+
 ## 10.29 – Pontozási, sávhatár- és krízismátrix-tesztek; krízisblokk a nyomtatható riportban (2026-12-16)
 
 - **Új tesztek:** `tests/scoring-golden-test.mjs` (59 kérdőív × 4 válaszkészlet, független referenciapontozóval, `tests/lib/golden-scorer.mjs`), `tests/band-limit-test.mjs` (sávhézag és -átfedés, közölt határok), `tests/crisis-matrix-test.mjs` (6 feltétel × 8 felület × 3 nyelv, a blokk nem kapcsolható ki, módszerleírás nincs). A pontozás kódja nem változott; a motor mind a 4 készleten egyezik a referenciával.
