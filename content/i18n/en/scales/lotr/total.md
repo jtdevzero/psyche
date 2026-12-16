@@ -98,7 +98,7 @@ The interface uses three bands, and these are only cut points at 14 and 19; ther
 
 **Moderate optimism (14–18).** You count on both the good and the bad, depending on what is at stake. Most people fall here.
 
-**Optimistic disposition (above 19).** You generally expect a good outcome. It is worth checking whether, alongside the confidence, there is also room left for caution.
+**Optimistic disposition (19 or above).** You generally expect a good outcome. It is worth checking whether, alongside the confidence, there is also room left for caution.
 
 The result is a single number. From the six scored items you can see whether good expectations or the absence of bad expectations carries the score.
 

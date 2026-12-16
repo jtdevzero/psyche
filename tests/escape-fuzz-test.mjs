@@ -13,7 +13,7 @@ const mime={mjs:'text/javascript',js:'text/javascript',css:'text/css',html:'text
 // 0. CSP és referrer minden kiszolgált HTML-ben (index.html, és ha már legenerálták, a PSYCHE.html is)
 for(const f of ['index.html','PSYCHE.html']){
  let html;try{html=await readFile(root+f,'utf8')}catch{if(f==='index.html')throw Error('nincs index.html');console.log('(nincs '+f+', kihagyva)');continue}
- assert.match(html,/http-equiv="Content-Security-Policy"/,f);assert.match(html,/default-src 'self'/,f);assert.match(html,/object-src 'none'/,f)
+ assert.match(html,/http-equiv="Content-Security-Policy"/,f);assert.match(html,f==='PSYCHE.html'?/default-src 'none'; script-src 'sha256-/:/default-src 'self'/,f);assert.match(html,/object-src 'none'/,f)
  assert.match(html,/base-uri 'none'/,f);assert.match(html,/form-action 'none'/,f);assert.match(html,/name="referrer" content="no-referrer"/,f)
  assert.doesNotMatch(html,/script-src[^;]*unsafe-inline/,f+': inline szkript engedélyezve');assert.doesNotMatch(html,/script-src[^;]*unsafe-eval/,f+': eval engedélyezve')
 }

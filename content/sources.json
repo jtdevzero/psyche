@@ -5,31 +5,58 @@
    "label": "Pilkington és mtsai · Adverse childhood experiences and early maladaptive schemas in adulthood",
    "type": "Szisztematikus áttekintés és metaanalízis",
    "ref": "33270299",
-   "year": 2021
+   "year": 2021,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "schema": {
    "label": "Schema Therapy Institute · 18 Early Schemas Defined",
    "type": "Elméleti modell",
    "ref": "https://www.schematherapy.com/id73.htm",
-   "year": null
+   "year": null,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "webes forrás",
+    "result": "nem ellenőrzött",
+    "note": "A weboldal tartalma az engedélyezett adatbázisokból nem olvasható; a tartalmi egyezést szerkesztőnek kell átnéznie."
+   }
   },
   "mode": {
    "label": "Schema Therapy Institute · Schema Mode Listing",
    "type": "Elméleti modell",
    "ref": "https://www.schematherapy.com/id72.htm",
-   "year": null
+   "year": null,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "webes forrás",
+    "result": "nem ellenőrzött",
+    "note": "A weboldal tartalma az engedélyezett adatbázisokból nem olvasható; a tartalmi egyezést szerkesztőnek kell átnéznie."
+   }
   },
   "smi": {
    "label": "Lobbestael és mtsai · Short Schema Mode Inventory",
    "type": "Mérőeszköz-vizsgálat",
    "ref": "20487590",
-   "year": 2010
+   "year": 2010,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "attach": {
    "label": "Simpson és Rholes · Adult Attachment, Stress, and Romantic Relationships",
    "type": "Áttekintés",
    "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4845754/",
-   "year": null
+   "year": null,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt (PMID 27135049, PMC-rekordból azonosítva)",
+    "result": "alátámasztott"
+   }
   },
   "mind": {
    "label": "Making visible the clinical practice of mentalization-based therapy",
@@ -59,13 +86,37 @@
    "label": "Gross · Emotion regulation",
    "type": "Áttekintés",
    "ref": "12212647",
-   "year": 2002
+   "year": 2002,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "12212647",
+    "doi": "10.1017/s0048577201393198",
+    "journal": "Psychophysiology"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "regulation": {
    "label": "Aldao és mtsai · Emotion-regulation strategies",
    "type": "Metaanalízis",
    "ref": "20015584",
-   "year": 2010
+   "year": 2010,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "20015584",
+    "doi": "10.1016/j.cpr.2009.11.004",
+    "journal": "Clin Psychol Rev"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "needs": {
    "label": "Interpersonal supports for basic psychological needs",
@@ -113,7 +164,19 @@
    "label": "Neff · Self-Compassion",
    "type": "Áttekintés",
    "ref": "35961039",
-   "year": 2023
+   "year": 2023,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "35961039",
+    "doi": "10.1146/annurev-psych-032420-031047",
+    "journal": "Annu Rev Psychol"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "positive": {
    "label": "Interventions fostering strengths and virtues",
@@ -149,7 +212,12 @@
    "label": "May és mtsai · Adolescent maladaptive schemas and childhood abuse and neglect: A systematic review and meta-analysis",
    "type": "Szisztematikus áttekintés és metaanalízis",
    "ref": "35060262",
-   "year": 2022
+   "year": 2022,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "vaillancourt2023": {
    "label": "Vaillancourt-Morel és mtsai · Maltreatment in Childhood and Perceived Partner Responsiveness in Adult Romantic Relationships: A Dyadic Daily Diary and Longitudinal Study",
@@ -173,13 +241,23 @@
    "label": "Saggino és mtsai · Psychometric Properties of the Italian Version of the Young Schema Questionnaire L-3: Preliminary Results",
    "type": "Mérőeszköz-vizsgálat (olasz változat)",
    "ref": "29636710",
-   "year": 2018
+   "year": 2018,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "zhang2023": {
    "label": "Zhang és mtsai · The efficacy of schema therapy for personality disorders: a systematic review and meta-analysis",
    "type": "Szisztematikus áttekintés és metaanalízis",
    "ref": "37402124",
-   "year": 2023
+   "year": 2023,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "gong2018": {
    "label": "Gong és Chan · Early maladaptive schemas as mediators between childhood maltreatment and later psychological distress among Chinese college students",
@@ -191,67 +269,159 @@
    "label": "Eisenberger · The neural bases of social pain: evidence for shared representations with physical pain",
    "type": "Áttekintő tanulmány (idegtudomány)",
    "ref": "22286852",
-   "year": 2012
+   "year": 2012,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "spithoven2017": {
    "label": "Spithoven és mtsai · It is all in their mind: A review on information processing bias in lonely individuals",
    "type": "Szisztematikus áttekintés",
    "ref": "29102150",
-   "year": 2017
+   "year": 2017,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "29102150",
+    "doi": "10.1016/j.cpr.2017.10.003",
+    "journal": "Clin Psychol Rev"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "xu2024": {
    "label": "Xu és mtsai · The Role of Parent-Child Attachment, Hostile Attribution Bias in Aggression: A Meta-Analytic Review",
    "type": "Metaanalízis",
    "ref": "37970850",
-   "year": 2024
+   "year": 2024,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "gazzellini2024": {
    "label": "Gazzellini és mtsai · Validation of the schema coping inventory for dysfunctional coping strategies",
    "type": "Mérőeszköz-vizsgálat (olasz változat)",
    "ref": "39664641",
-   "year": 2024
+   "year": 2024,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "kim2011": {
    "label": "Kim és mtsai · Shame, guilt, and depressive symptoms: a meta-analytic review",
    "type": "Metaanalízis",
    "ref": "21219057",
-   "year": 2011
+   "year": 2011,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "21219057",
+    "doi": "10.1037/a0021466",
+    "journal": "Psychol Bull"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "macbeth2012": {
    "label": "MacBeth és Gumley · Exploring compassion: a meta-analysis of the association between self-compassion and psychopathology",
    "type": "Metaanalízis",
    "ref": "22796446",
-   "year": 2012
+   "year": 2012,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "22796446",
+    "doi": "10.1016/j.cpr.2012.06.003",
+    "journal": "Clin Psychol Rev"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "kelly2013": {
    "label": "Kelly és Carter · Why self-critical patients present with more severe eating disorder pathology: the mediating role of shame",
    "type": "Empirikus vizsgálat",
    "ref": "24215145",
-   "year": 2013
+   "year": 2013,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "wijk2018": {
    "label": "van Wijk-Herbrink és mtsai · Internalizing and Externalizing Behaviors Share a Common Predictor: the Effects of Early Maladaptive Schemas Are Mediated by Coping Responses and Schema Modes",
    "type": "Empirikus vizsgálat",
    "ref": "29330671",
-   "year": 2018
+   "year": 2018,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "kirby2017": {
    "label": "Kirby és mtsai · A Meta-Analysis of Compassion-Based Interventions: Current State of Knowledge and Future Directions",
    "type": "Metaanalízis",
    "ref": "29029675",
-   "year": 2017
+   "year": 2017,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "29029675",
+    "doi": "10.1016/j.beth.2017.06.003",
+    "journal": "Behav Ther"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "hawkley2010": {
    "label": "Hawkley és Cacioppo · Loneliness matters: a theoretical and empirical review of consequences and mechanisms",
    "type": "Elméleti és empirikus áttekintés",
    "ref": "20652462",
-   "year": 2010
+   "year": 2010,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "20652462",
+    "doi": "10.1007/s12160-010-9210-8",
+    "journal": "Ann Behav Med"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "masi2011": {
    "label": "Masi és mtsai · A meta-analysis of interventions to reduce loneliness",
    "type": "Metaanalízis",
    "ref": "20716644",
-   "year": 2011
+   "year": 2011,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "20716644",
+    "doi": "10.1177/1088868310377394",
+    "journal": "Pers Soc Psychol Rev"
+   }
   },
   "leighhunt2017": {
    "label": "Leigh-Hunt és mtsai · An overview of systematic reviews on the public health consequences of social isolation and loneliness",
@@ -263,7 +433,12 @@
    "label": "Limburg és mtsai · The Relationship Between Perfectionism and Psychopathology: A Meta-Analysis",
    "type": "Metaanalízis",
    "ref": "28026869",
-   "year": 2017
+   "year": 2017,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "naragon2010": {
    "label": "Naragon-Gainey · Meta-analysis of the relations of anxiety sensitivity to the depressive and anxiety disorders",
@@ -281,7 +456,12 @@
    "label": "Kidd és mtsai · The relationship between parental bonding and mood, anxiety and related disorders in adulthood: A systematic review and meta-analysis",
    "type": "Szisztematikus áttekintés és metaanalízis",
    "ref": "35378151",
-   "year": 2022
+   "year": 2022,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "hofmann2007": {
    "label": "Hofmann · Cognitive factors that maintain social anxiety disorder: a comprehensive model and its treatment implications",
@@ -299,13 +479,23 @@
    "label": "Bornstein · Illuminating a neglected clinical issue: societal costs of interpersonal dependency and dependent personality disorder",
    "type": "Áttekintő tanulmány",
    "ref": "22623345",
-   "year": 2012
+   "year": 2012,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "peng2026": {
    "label": "Peng és mtsai · The relationship between fear of negative evaluation and social anxiety: a systematic review and meta-analysis",
    "type": "Szisztematikus áttekintés és metaanalízis",
    "ref": "42850663",
-   "year": 2026
+   "year": 2026,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "shihata2016": {
    "label": "Shihata és mtsai · Intolerance of uncertainty in emotional disorders: What uncertainties remain?",
@@ -341,13 +531,27 @@
    "label": "Amini-Tehrani és mtsai · Meta-analysis of associations between childhood emotional abuse and adulthood emotion regulation",
    "type": "Metaanalízis",
    "ref": "42314507",
-   "year": 2026
+   "year": 2026,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "42314507",
+    "doi": "10.1016/j.cpr.2026.102778",
+    "journal": "Clin Psychol Rev"
+   }
   },
   "sloan2026": {
    "label": "Sloan és mtsai · Emotion regulation impairment across psychiatric disorders: a systematic review and meta-analysis",
    "type": "Szisztematikus áttekintés és metaanalízis",
    "ref": "42215453",
-   "year": 2026
+   "year": 2026,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "42215453",
+    "doi": "10.1038/s41398-026-04119-x",
+    "journal": "Transl Psychiatry"
+   }
   },
   "casale2024": {
    "label": "Casale és mtsai · Perfectionistic Self-Presentation and Psychopathology: A Systematic Review and Meta-Analysis",
@@ -371,7 +575,12 @@
    "label": "de Ridder és mtsai · Taking stock of self-control: a meta-analysis of how trait self-control relates to a wide range of behaviors",
    "type": "Metaanalízis",
    "ref": "21878607",
-   "year": 2012
+   "year": 2012,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "hagger2010": {
    "label": "Hagger és mtsai · Ego depletion and the strength model of self-control: a meta-analysis",
@@ -383,25 +592,50 @@
    "label": "Hagger és mtsai · A Multilab Preregistered Replication of the Ego-Depletion Effect",
    "type": "Előre regisztrált ismétlés",
    "ref": "27474142",
-   "year": 2016
+   "year": 2016,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "27474142",
+    "doi": "10.1177/1745691616652873",
+    "journal": "Perspect Psychol Sci"
+   }
   },
   "li2019": {
    "label": "Li és mtsai · Parenting and Self-Control Across Early to Late Adolescence: A Three-Level Meta-Analysis",
    "type": "Metaanalízis",
    "ref": "31491364",
-   "year": 2019
+   "year": 2019,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "31491364",
+    "doi": "10.1177/1745691619863046",
+    "journal": "Perspect Psychol Sci"
+   }
   },
   "low2020": {
    "label": "Löw és mtsai · Self-criticism and psychotherapy outcome: A systematic review and meta-analysis",
    "type": "Szisztematikus áttekintés és metaanalízis",
    "ref": "31864153",
-   "year": 2020
+   "year": 2020,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "wakelin2022": {
    "label": "Wakelin és mtsai · Effectiveness of self-compassion-related interventions for reducing self-criticism: A systematic review and meta-analysis",
    "type": "Szisztematikus áttekintés és metaanalízis",
    "ref": "33749936",
-   "year": 2022
+   "year": 2022,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "a scs.total fejezetben cím helyett absztrakt alapján"
+   }
   },
   "bruysters2023": {
    "label": "Bruysters és mtsai · Overprotective parenting experiences and early maladaptive schemas in adolescence and adulthood: A systematic review and meta-analysis",
@@ -431,31 +665,58 @@
    "label": "Gerber és mtsai · A social comparison theory meta-analysis 60+ years on",
    "type": "Metaanalízis",
    "ref": "29144145",
-   "year": 2018
+   "year": 2018,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "mccarthy2020": {
    "label": "McCarthy és mtsai · Exploring the association of social comparison with depression and anxiety: A systematic review and meta-analysis",
    "type": "Szisztematikus áttekintés és metaanalízis",
    "ref": "32222022",
-   "year": 2020
+   "year": 2020,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "kovacs2020": {
    "label": "Kovács és mtsai · Rumination in major depressive and bipolar disorder - a meta-analysis",
    "type": "Metaanalízis",
    "ref": "32777651",
-   "year": 2020
+   "year": 2020,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "32777651",
+    "doi": "10.1016/j.jad.2020.07.131",
+    "journal": "J Affect Disord"
+   }
   },
   "grubbs2016": {
    "label": "Grubbs és mtsai · Trait entitlement: A cognitive-personality source of vulnerability to psychological distress",
    "type": "Elméleti áttekintés",
    "ref": "27504935",
-   "year": 2016
+   "year": 2016,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "rasmussen2016": {
    "label": "Rasmussen és mtsai · Entitled vengeance: A meta-analysis relating narcissism to provoked aggression",
    "type": "Metaanalízis",
    "ref": "26522921",
-   "year": 2016
+   "year": 2016,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "helgeson1998": {
    "label": "Helgeson és mtsai · A theory of unmitigated communion",
@@ -467,1021 +728,2225 @@
    "label": "Fritz és mtsai · Distinctions of unmitigated communion from communion: self-neglect and overinvolvement with others",
    "type": "Empirikus vizsgálat (4 tanulmány)",
    "ref": "9686454",
-   "year": 1998
+   "year": 1998,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "feist1998": {
    "label": "Feist és mtsai · A meta-analysis of personality in scientific and artistic creativity",
    "type": "Metaanalízis",
    "ref": "15647135",
-   "year": 1998
+   "year": 1998,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "15647135",
+    "doi": "10.1207/s15327957pspr0204_5",
+    "journal": "Pers Soc Psychol Rev"
+   }
   },
   "roberts2006": {
    "label": "Roberts és mtsai · Patterns of mean-level change in personality traits across the life course: a meta-analysis of longitudinal studies",
    "type": "Metaanalízis",
    "ref": "16435954",
-   "year": 2006
+   "year": 2006,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "16435954",
+    "doi": "10.1037/0033-2909.132.1.1",
+    "journal": "Psychol Bull"
+   }
   },
   "roberts2017": {
    "label": "Roberts és mtsai · A systematic review of personality trait change through intervention",
    "type": "Metaanalízis",
    "ref": "28054797",
-   "year": 2017
+   "year": 2017,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "28054797",
+    "doi": "10.1037/bul0000088",
+    "journal": "Psychol Bull"
+   }
   },
   "vukasovic2015": {
    "label": "Vukasović és mtsai · Heritability of personality: A meta-analysis of behavior genetic studies",
    "type": "Metaanalízis",
    "ref": "25961374",
-   "year": 2015
+   "year": 2015,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "25961374",
+    "doi": "10.1037/bul0000017",
+    "journal": "Psychol Bull"
+   }
   },
   "kotov2010": {
    "label": "Kotov és mtsai · Linking \"big\" personality traits to anxiety, depressive, and substance use disorders: a meta-analysis",
    "type": "Metaanalízis",
    "ref": "20804236",
-   "year": 2010
+   "year": 2010,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "20804236",
+    "doi": "10.1037/a0020327",
+    "journal": "Psychol Bull"
+   }
   },
   "bogg2004": {
    "label": "Bogg és mtsai · Conscientiousness and health-related behaviors: a meta-analysis of the leading behavioral contributors to mortality",
    "type": "Metaanalízis",
    "ref": "15535742",
-   "year": 2004
+   "year": 2004,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "15535742",
+    "doi": "10.1037/0033-2909.130.6.887",
+    "journal": "Psychol Bull"
+   }
   },
   "poropat2009": {
    "label": "Poropat és mtsai · A meta-analysis of the five-factor model of personality and academic performance",
    "type": "Metaanalízis",
    "ref": "19254083",
-   "year": 2009
+   "year": 2009,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "19254083",
+    "doi": "10.1037/a0014996",
+    "journal": "Psychol Bull"
+   }
   },
   "anglim2020": {
    "label": "Anglim és mtsai · Predicting psychological and subjective well-being from personality: A meta-analysis",
    "type": "Metaanalízis",
    "ref": "31944795",
-   "year": 2020
+   "year": 2020,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "31944795",
+    "doi": "10.1037/bul0000226",
+    "journal": "Psychol Bull"
+   }
   },
   "thielmann2020": {
    "label": "Thielmann és mtsai · Personality and prosocial behavior: A theoretical framework and meta-analysis",
    "type": "Metaanalízis",
    "ref": "31841013",
-   "year": 2020
+   "year": 2020,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "31841013",
+    "doi": "10.1037/bul0000217",
+    "journal": "Psychol Bull"
+   }
   },
   "lahey2009": {
    "label": "Lahey és mtsai · Public health significance of neuroticism",
    "type": "Áttekintés",
    "ref": "19449983",
-   "year": 2009
+   "year": 2009,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "19449983",
+    "doi": "10.1037/a0015309",
+    "journal": "Am Psychol"
+   }
   },
   "jeronimus2016": {
    "label": "Jeronimus és mtsai · Neuroticism's prospective association with mental disorders halves after adjustment for baseline symptoms and psychiatric history, but the adjusted association hardly decays with time: a meta-analysis on 59 longitudinal/prospective studies with 443 313 participants",
    "type": "Metaanalízis",
    "ref": "27523506",
-   "year": 2016
+   "year": 2016,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "27523506",
+    "doi": "10.1017/S0033291716001653",
+    "journal": "Psychol Med"
+   }
   },
   "rosenek2026": {
    "label": "Rosenek és mtsai · The relationship between childhood trauma and adult neuroticism: A systematic review and meta-analysis",
    "type": "Szisztematikus áttekintés és metaanalízis",
    "ref": "41558150",
-   "year": 2026
+   "year": 2026,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "41558150",
+    "doi": "10.1016/j.cpr.2026.102700",
+    "journal": "Clin Psychol Rev"
+   }
   },
   "fraley2000": {
    "label": "Fraley és mtsai · An item response theory analysis of self-report measures of adult attachment",
    "type": "Mérőeszköz-vizsgálat",
    "ref": "10707340",
-   "year": 2000
+   "year": 2000,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "10707340",
+    "doi": "10.1037//0022-3514.78.2.350",
+    "journal": "J Pers Soc Psychol"
+   }
   },
   "fraley2003": {
    "label": "Fraley és Spieker · Are infant attachment patterns continuously or categorically distributed? A taxometric analysis of strange situation behavior",
    "type": "Empirikus vizsgálat",
    "ref": "12760508",
-   "year": 2003
+   "year": 2003,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "12760508",
+    "doi": "10.1037/0012-1649.39.3.387",
+    "journal": "Dev Psychol"
+   }
   },
   "fraley2011": {
    "label": "Fraley és mtsai · Patterns of stability in adult attachment: an empirical test of two models of continuity and change",
    "type": "Követéses vizsgálat",
    "ref": "21707199",
-   "year": 2011
+   "year": 2011,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "21707199",
+    "doi": "10.1037/a0024150",
+    "journal": "J Pers Soc Psychol"
+   }
   },
   "fraley2019": {
    "label": "Fraley és Roisman · The development of adult attachment styles: four lessons",
    "type": "Áttekintés",
    "ref": "29510301",
-   "year": 2019
+   "year": 2019,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "29510301",
+    "doi": "10.1016/j.copsyc.2018.02.008",
+    "journal": "Curr Opin Psychol"
+   }
   },
   "mikulincer2012": {
    "label": "Mikulincer és Shaver · An attachment perspective on psychopathology",
    "type": "Áttekintés",
    "ref": "22294997",
-   "year": 2012
+   "year": 2012,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "22294997",
+    "doi": "10.1016/j.wpsyc.2012.01.003",
+    "journal": "World Psychiatry"
+   }
   },
   "zhang2022": {
    "label": "Zhang és mtsai · The relationship between adult attachment and mental health: A meta-analysis",
    "type": "Metaanalízis",
    "ref": "36201836",
-   "year": 2022
+   "year": 2022,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "36201836",
+    "doi": "10.1037/pspp0000437",
+    "journal": "J Pers Soc Psychol"
+   }
   },
   "hadden2014": {
    "label": "Hadden és mtsai · Relationship duration moderates associations between attachment and relationship quality: meta-analytic support for the temporal adult romantic attachment model",
    "type": "Metaanalízis",
    "ref": "24026179",
-   "year": 2014
+   "year": 2014,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "24026179",
+    "doi": "10.1177/1088868313501885",
+    "journal": "Pers Soc Psychol Rev"
+   }
   },
   "dozier1992": {
    "label": "Dozier és Kobak · Psychophysiology in attachment interviews: converging evidence for deactivating strategies",
    "type": "Empirikus vizsgálat (50 egyetemista)",
    "ref": "1446563",
-   "year": 1992
+   "year": 1992,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "1446563",
+    "journal": "Child Dev"
+   }
   },
   "berant2005": {
    "label": "Berant és mtsai · Rorschach correlates of self-reported attachment dimensions: dynamic manifestations of hyperactivating and deactivating strategies",
    "type": "Empirikus vizsgálat (72 felnőtt)",
    "ref": "15639770",
-   "year": 2005
+   "year": 2005,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "15639770",
+    "doi": "10.1207/s15327752jpa8401_13",
+    "journal": "J Pers Assess"
+   }
   },
   "ran2018": {
    "label": "Ran és Zhang · The neural correlates of attachment style during emotional processing: an activation likelihood estimation meta-analysis",
    "type": "Metaanalízis (12 képalkotó vizsgálat)",
    "ref": "29733250",
-   "year": 2018
+   "year": 2018,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "29733250",
+    "doi": "10.1080/14616734.2018.1465105",
+    "journal": "Attach Hum Dev"
+   }
   },
   "koelen2015": {
    "label": "Koelen és mtsai · Insecure attachment strategies are associated with cognitive alexithymia in patients with severe somatoform disorder",
    "type": "Keresztmetszeti vizsgálat (128 beteg)",
    "ref": "26060261",
-   "year": 2015
+   "year": 2015,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "26060261",
+    "doi": "10.1177/0091217415589303",
+    "journal": "Int J Psychiatry Med"
+   }
   },
   "roisman2002": {
    "label": "Roisman és mtsai · Earned-secure attachment status in retrospect and prospect",
    "type": "23 éves követéses vizsgálat",
    "ref": "12146743",
-   "year": 2002
+   "year": 2002,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "12146743",
+    "doi": "10.1111/1467-8624.00467",
+    "journal": "Child Dev"
+   }
   },
   "roisman2007": {
    "label": "Roisman, Fraley és Belsky · A taxometric study of the Adult Attachment Interview",
    "type": "Taxometriai elemzés (504 interjú)",
    "ref": "17484579",
-   "year": 2007
+   "year": 2007,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "17484579",
+    "doi": "10.1037/0012-1649.43.3.675",
+    "journal": "Dev Psychol"
+   }
   },
   "luyten2015": {
    "label": "Luyten és Fonagy · The neurobiology of mentalizing",
    "type": "Elméleti áttekintés",
    "ref": "26436580",
-   "year": 2015
+   "year": 2015,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "26436580",
+    "doi": "10.1037/per0000117",
+    "journal": "Personal Disord"
+   }
   },
   "fonagy2009": {
    "label": "Fonagy és Luyten · A developmental, mentalization-based approach to the understanding and treatment of borderline personality disorder",
    "type": "Elméleti áttekintés",
    "ref": "19825272",
-   "year": 2009
+   "year": 2009,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "19825272",
+    "doi": "10.1017/S0954579409990198",
+    "journal": "Dev Psychopathol"
+   }
   },
   "eubanks2018": {
    "label": "Eubanks, Muran és Safran · Alliance rupture repair: A meta-analysis",
    "type": "Metaanalízis",
    "ref": "30335462",
-   "year": 2018
+   "year": 2018,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "30335462",
+    "doi": "10.1037/pst0000185",
+    "journal": "Psychotherapy (Chic)"
+   }
   },
   "luyten2024": {
    "label": "Luyten és mtsai · The role of mentalizing in psychological interventions in adults: Systematic review and recommendations for future research",
    "type": "Szisztematikus áttekintés",
    "ref": "38262188",
-   "year": 2024
+   "year": 2024,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "38262188",
+    "doi": "10.1016/j.cpr.2024.102380",
+    "journal": "Clin Psychol Rev"
+   }
   },
   "lobbestael2005": {
    "label": "Lobbestael és mtsai · Schema modes and childhood abuse in borderline and antisocial personality disorders",
    "type": "Empirikus vizsgálat (klinikai minta)",
    "ref": "15953584",
-   "year": 2005
+   "year": 2005,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "mertens2020": {
    "label": "Mertens és mtsai · Schema modes mediate the effect of emotional abuse in childhood on the differential expression of personality disorders",
    "type": "Empirikus vizsgálat (útelemzés)",
    "ref": "32278927",
-   "year": 2020
+   "year": 2020,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "reinhard2022": {
    "label": "Reinhard és mtsai · Loneliness is associated with maladaptive schema modes in patients with persistent depressive disorder",
    "type": "Keresztmetszeti vizsgálat",
    "ref": "35930869",
-   "year": 2022
+   "year": 2022,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "35930869",
+    "doi": "10.1016/j.jpsychires.2022.07.057",
+    "journal": "J Psychiatr Res"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "bamelis2014": {
    "label": "Bamelis és mtsai · Results of a multicenter randomized controlled trial of the clinical effectiveness of schema therapy for personality disorders",
    "type": "Randomizált kontrollált vizsgálat",
    "ref": "24322378",
-   "year": 2014
+   "year": 2014,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "dunne2018": {
    "label": "Dunne és mtsai · The role of aggression-related early maladaptive schemas and schema modes in aggression in a prisoner sample",
    "type": "Empirikus vizsgálat (fogvatartott minta)",
    "ref": "29368395",
-   "year": 2018
+   "year": 2018,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "lewis2021": {
    "label": "Lewis és mtsai · Assessing Schema Modes Using Self- and Observer-Rated Instruments: Associations With Aggression",
    "type": "Empirikus vizsgálat (forenzikus minta)",
    "ref": "31303102",
-   "year": 2021
+   "year": 2021,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "lobbestael2009": {
    "label": "Lobbestael és mtsai · Effects of induced anger in patients with antisocial personality disorder",
    "type": "Kísérleti vizsgálat",
    "ref": "19171078",
-   "year": 2009
+   "year": 2009,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "kjaervik2024": {
    "label": "Kjærvik és Bushman · A meta-analytic review of anger management activities that increase or decrease arousal: What fuels or douses rage?",
    "type": "Metaanalízis",
    "ref": "38518585",
-   "year": 2024
+   "year": 2024,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "38518585",
+    "doi": "10.1016/j.cpr.2024.102414",
+    "journal": "Clin Psychol Rev"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "odean2025": {
    "label": "O'Dean és mtsai · The associations and effects of mindfulness on anger and aggression: A meta-analytic review",
    "type": "Metaanalízis",
    "ref": "40222147",
-   "year": 2025
+   "year": 2025,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "oliva2023": {
    "label": "Oliva és mtsai · The association between anger rumination and emotional dysregulation in borderline personality disorder: A review",
    "type": "Áttekintés",
    "ref": "37348655",
-   "year": 2023
+   "year": 2023,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "37348655",
+    "doi": "10.1016/j.jad.2023.06.036",
+    "journal": "J Affect Disord"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "bushman2001": {
    "label": "Bushman és mtsai · Do people aggress to improve their mood? Catharsis beliefs, affect regulation opportunity, and aggressive responding",
    "type": "Kísérleti vizsgálatok",
    "ref": "11474722",
-   "year": 2001
+   "year": 2001,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "moffitt2011": {
    "label": "Moffitt és mtsai · A gradient of childhood self-control predicts health, wealth, and public safety",
    "type": "Követéses kohorszvizsgálat",
    "ref": "21262822",
-   "year": 2011
+   "year": 2011,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "21262822",
+    "doi": "10.1073/pnas.1010076108",
+    "journal": "Proc Natl Acad Sci U S A"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "amlung2019": {
    "label": "Amlung és mtsai · Delay Discounting as a Transdiagnostic Process in Psychiatric Disorders: A Meta-analysis",
    "type": "Metaanalízis",
    "ref": "31461131",
-   "year": 2019
+   "year": 2019,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "31461131",
+    "doi": "10.1001/jamapsychiatry.2019.2102",
+    "journal": "JAMA Psychiatry"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "a javítás és a hozzászólások említése pontosítva"
+   }
   },
   "cyders2008": {
    "label": "Cyders és Smith · Emotion-based dispositions to rash action: positive and negative urgency",
    "type": "Elméleti áttekintés",
    "ref": "18954158",
-   "year": 2008
+   "year": 2008,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "18954158",
+    "doi": "10.1037/a0013341",
+    "journal": "Psychol Bull"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "arntz2005": {
    "label": "Arntz és mtsai · An experimental test of the schema mode model of borderline personality disorder",
    "type": "Kísérleti vizsgálat",
    "ref": "16004961",
-   "year": 2005
+   "year": 2005,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "yakin2026": {
    "label": "Yakın és mtsai · Schema modes as mechanisms of change in treating borderline personality disorder: A model replication study",
    "type": "Másodelemzés kezelési vizsgálat adatain",
    "ref": "41265075",
-   "year": 2026
+   "year": 2026,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "hunter2004": {
    "label": "Hunter és mtsai · The epidemiology of depersonalisation and derealisation. A systematic review",
    "type": "Szisztematikus áttekintés",
    "ref": "15022041",
-   "year": 2004
+   "year": 2004,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "yang2022": {
    "label": "Yang és mtsai · The Prevalence of Depersonalization-Derealization Disorder: A Systematic Review",
    "type": "Szisztematikus áttekintés",
    "ref": "35699456",
-   "year": 2022
+   "year": 2022,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "chawla2007": {
    "label": "Chawla és Ostafin · Experiential avoidance as a functional dimensional approach to psychopathology: an empirical review",
    "type": "Empirikus áttekintés",
    "ref": "17674402",
-   "year": 2007
+   "year": 2007,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "17674402",
+    "doi": "10.1002/jclp.20400",
+    "journal": "J Clin Psychol"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "gross2003": {
    "label": "Gross és John · Individual differences in two emotion regulation processes: implications for affect, relationships, and well-being",
    "type": "Empirikus vizsgálat (5 tanulmány)",
    "ref": "12916575",
-   "year": 2003
+   "year": 2003,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "12916575",
+    "doi": "10.1037/0022-3514.85.2.348",
+    "journal": "J Pers Soc Psychol"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "lobbestael2008": {
    "label": "Lobbestael és mtsai · An empirical test of schema mode conceptualizations in personality disorders",
    "type": "Empirikus vizsgálat (489 fő)",
    "ref": "18460405",
-   "year": 2008
+   "year": 2008,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "a hivatkozás tárgya pontosítva"
+   }
   },
   "gilbert2004": {
    "label": "Gilbert és mtsai · Criticizing and reassuring oneself: An exploration of forms, styles and reasons in female students",
    "type": "Empirikus vizsgálat (246 egyetemista nő)",
    "ref": "15005905",
-   "year": 2004
+   "year": 2004,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "hill2016": {
    "label": "Hill és Curran · Multidimensional Perfectionism and Burnout: A Meta-Analysis",
    "type": "Metaanalízis",
    "ref": "26231736",
-   "year": 2016
+   "year": 2016,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "stoeber2006": {
    "label": "Stoeber és Otto · Positive conceptions of perfectionism: approaches, evidence, challenges",
    "type": "Áttekintő tanulmány",
    "ref": "17201590",
-   "year": 2006
+   "year": 2006,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "hallion2018": {
    "label": "Hallion és mtsai · Psychometric Properties of the Difficulties in Emotion Regulation Scale (DERS) and Its Short Forms in Adults With Emotional Disorders",
    "type": "Mérőeszköz-vizsgálat (427 kezelést kereső felnőtt)",
    "ref": "29725312",
-   "year": 2018
+   "year": 2018,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "29725312",
+    "doi": "10.3389/fpsyg.2018.00539",
+    "journal": "Front Psychol"
+   }
   },
   "raimondi2024": {
    "label": "Raimondi és mtsai · Meta-analysis of the Difficulties in Emotion Regulation Scale and its short forms: A two-part study",
    "type": "Metaanalízis és megerősítő vizsgálat",
    "ref": "38630901",
-   "year": 2024
+   "year": 2024,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "38630901",
+    "doi": "10.1002/jclp.23695",
+    "journal": "J Clin Psychol"
+   }
   },
   "gouveia2022": {
    "label": "Gouveia és mtsai · The Difficulties in Emotion Regulation Scale - Short Form (DERS-SF): psychometric properties and invariance between genders",
    "type": "Mérőeszköz-vizsgálat (portugál változat, 646 fő)",
    "ref": "35522349",
-   "year": 2022
+   "year": 2022,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "35522349",
+    "doi": "10.1186/s41155-022-00214-2",
+    "journal": "Psicol Reflex Crit"
+   }
   },
   "hofmann2012": {
    "label": "Hofmann és mtsai · Emotion dysregulation model of mood and anxiety disorders",
    "type": "Elméleti áttekintés",
    "ref": "22430982",
-   "year": 2012
+   "year": 2012,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "22430982",
+    "doi": "10.1002/da.21888",
+    "journal": "Depress Anxiety"
+   }
   },
   "campbellsills2006": {
    "label": "Campbell-Sills és mtsai · Acceptability and suppression of negative emotion in anxiety and mood disorders",
    "type": "Kísérleti vizsgálat (60 klinikai és 30 kontrollszemély)",
    "ref": "17144750",
-   "year": 2006
+   "year": 2006,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "17144750",
+    "doi": "10.1037/1528-3542.6.4.587",
+    "journal": "Emotion"
+   }
   },
   "ford2018": {
    "label": "Ford és mtsai · The psychological health benefits of accepting negative emotions and thoughts: Laboratory, diary, and longitudinal evidence",
    "type": "Három vizsgálat (kérdőíves, laboratóriumi, követéses)",
    "ref": "28703602",
-   "year": 2018
+   "year": 2018,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "28703602",
+    "doi": "10.1037/pspp0000157",
+    "journal": "J Pers Soc Psychol"
+   }
   },
   "shallcross2010": {
    "label": "Shallcross és mtsai · Let it be: Accepting negative emotional experiences predicts decreased negative affect and depressive symptoms",
    "type": "Két vizsgálat (női minták)",
    "ref": "20566191",
-   "year": 2010
+   "year": 2010,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "20566191",
+    "doi": "10.1016/j.brat.2010.05.025",
+    "journal": "Behav Res Ther"
+   }
   },
   "aldao2010": {
    "label": "Aldao és Nolen-Hoeksema · Specificity of cognitive emotion regulation strategies: a transdiagnostic examination",
    "type": "Empirikus vizsgálat (252 egyetemista)",
    "ref": "20591413",
-   "year": 2010
+   "year": 2010,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "20591413",
+    "doi": "10.1016/j.brat.2010.06.002",
+    "journal": "Behav Res Ther"
+   }
   },
   "aldao2013": {
    "label": "Aldao és Nolen-Hoeksema · One versus many: capturing the use of multiple emotion regulation strategies in response to an emotion-eliciting stimulus",
    "type": "Rövid kísérleti beszámoló",
    "ref": "23130665",
-   "year": 2013
+   "year": 2013,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "23130665",
+    "doi": "10.1080/02699931.2012.739998",
+    "journal": "Cogn Emot"
+   }
   },
   "nolenhoeksema2008": {
    "label": "Nolen-Hoeksema és mtsai · Rethinking Rumination",
    "type": "Elméleti áttekintés",
    "ref": "26158958",
-   "year": 2008
+   "year": 2008,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "26158958",
+    "doi": "10.1111/j.1745-6924.2008.00088.x",
+    "journal": "Perspect Psychol Sci"
+   }
   },
   "wahl2019": {
    "label": "Wahl és mtsai · Is repetitive negative thinking a transdiagnostic process? A comparison of key processes of RNT in depression, generalized anxiety disorder, obsessive-compulsive disorder, and community controls",
    "type": "Összehasonlító vizsgálat (153 fő)",
    "ref": "30851652",
-   "year": 2019
+   "year": 2019,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "30851652",
+    "doi": "10.1016/j.jbtep.2019.02.006",
+    "journal": "J Behav Ther Exp Psychiatry"
+   }
   },
   "gilbert1998": {
    "label": "Gilbert és mtsai · Immune neglect: a source of durability bias in affective forecasting",
    "type": "Hat kísérleti vizsgálat",
    "ref": "9781405",
-   "year": 1998
+   "year": 1998,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "9781405",
+    "doi": "10.1037//0022-3514.75.3.617",
+    "journal": "J Pers Soc Psychol"
+   }
   },
   "bonanno2013": {
    "label": "Bonanno és Burton · Regulatory Flexibility: An Individual Differences Perspective on Coping and Emotion Regulation",
    "type": "Elméleti áttekintés",
    "ref": "26173226",
-   "year": 2013
+   "year": 2013,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "26173226",
+    "doi": "10.1177/1745691613504116",
+    "journal": "Perspect Psychol Sci"
+   }
   },
   "sheppes2011": {
    "label": "Sheppes és mtsai · Emotion-regulation choice",
    "type": "Három kísérleti vizsgálat",
    "ref": "21960251",
-   "year": 2011
+   "year": 2011,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "21960251",
+    "doi": "10.1177/0956797611418350",
+    "journal": "Psychol Sci"
+   }
   },
   "matthews2021": {
    "label": "Matthews és mtsai · Identifying the determinants of emotion regulation choice: a systematic review with meta-analysis",
    "type": "Szisztematikus áttekintés és metaanalízis",
    "ref": "34165040",
-   "year": 2021
+   "year": 2021,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "34165040",
+    "doi": "10.1080/02699931.2021.1945538",
+    "journal": "Cogn Emot"
+   }
   },
   "abramowitz2001": {
    "label": "Abramowitz és mtsai · Paradoxical effects of thought suppression: a meta-analysis of controlled studies",
    "type": "Metaanalízis",
    "ref": "11434226",
-   "year": 2001
+   "year": 2001,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "11434226",
+    "doi": "10.1016/s0272-7358(00)00057-x",
+    "journal": "Clin Psychol Rev"
+   }
   },
   "yakin2023": {
    "label": "Yakın és Arntz · Understanding the reparative effects of schema modes: an in-depth analysis of the healthy adult mode",
    "type": "Kvalitatív interjúvizsgálat (10 fő)",
    "ref": "37941965",
-   "year": 2023
+   "year": 2023,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "vandonzel2026": {
    "label": "van Donzel és mtsai · Positive Constructs in Schema Therapy: A Scoping Review",
    "type": "Feltáró áttekintés (scoping review)",
    "ref": "41734134",
-   "year": 2026
+   "year": 2026,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "videler2020": {
    "label": "Videler és mtsai · Positive schemas in schema therapy with older adults: clinical implications and research suggestions",
    "type": "Szakirodalmi áttekintés esetbemutatóval",
    "ref": "32153260",
-   "year": 2020
+   "year": 2020,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "farley2021": {
    "label": "Farley és mtsai · An Investigation Into the Relationship Between Playfulness and Well-being in Australian Adults: An Exploratory Study",
    "type": "Keresztmetszeti kérdőíves vizsgálat (175 fő)",
    "ref": "32723209",
-   "year": 2021
+   "year": 2021,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "carey2026": {
    "label": "Carey és mtsai · The Association Between Playful Physical Activity and Psychological Well-Being in Adults",
    "type": "Keresztmetszeti kérdőíves vizsgálat (345 fő)",
    "ref": "43057684",
-   "year": 2026
+   "year": 2026,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "fredrickson2001": {
    "label": "Fredrickson · The role of positive emotions in positive psychology. The broaden-and-build theory of positive emotions",
    "type": "Elméleti áttekintés",
    "ref": "11315248",
-   "year": 2001
+   "year": 2001,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "garland2010": {
    "label": "Garland és mtsai · Upward spirals of positive emotions counter downward spirals of negativity: insights from the broaden-and-build theory and affective neuroscience on the treatment of emotion dysfunctions and deficits in psychopathology",
    "type": "Elméleti áttekintés",
    "ref": "20363063",
-   "year": 2010
+   "year": 2010,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "chen2026": {
    "label": "Chen és mtsai · Effectiveness of savoring interventions: A systematic review and meta-analysis of randomized controlled trials",
    "type": "Metaanalízis (20 RCT)",
    "ref": "41797412",
-   "year": 2026
+   "year": 2026,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "bolier2013": {
    "label": "Bolier és mtsai · Positive psychology interventions: a meta-analysis of randomized controlled studies",
    "type": "Metaanalízis (39 vizsgálat)",
    "ref": "23390882",
-   "year": 2013
+   "year": 2013,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "kashdan2009": {
    "label": "Kashdan és mtsai · The Curiosity and Exploration Inventory-II: Development, Factor Structure, and Psychometrics",
    "type": "Pszichometriai vizsgálat",
    "ref": "20160913",
-   "year": 2009
+   "year": 2009,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "lydonstaley2020": {
    "label": "Lydon-Staley és mtsai · Within-person variability in curiosity during daily life and associations with well-being",
    "type": "Naplóvizsgálat (167 fő, 21 nap)",
    "ref": "31519052",
-   "year": 2020
+   "year": 2020,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "zessin2015": {
    "label": "Zessin és mtsai · The Relationship Between Self-Compassion and Well-Being: A Meta-Analysis",
    "type": "Metaanalízis (79 minta)",
    "ref": "26311196",
-   "year": 2015
+   "year": 2015,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "26311196",
+    "doi": "10.1111/aphw.12051",
+    "journal": "Appl Psychol Health Well Being"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "neff2013": {
    "label": "Neff és Germer · A pilot study and randomized controlled trial of the mindful self-compassion program",
    "type": "Pilot és randomizált kontrollált vizsgálat",
    "ref": "23070875",
-   "year": 2013
+   "year": 2013,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "23070875",
+    "doi": "10.1002/jclp.21923",
+    "journal": "J Clin Psychol"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "a scs.total fejezetben cím helyett absztrakt alapján"
+   }
   },
   "lieberman2007": {
    "label": "Lieberman és mtsai · Putting feelings into words: affect labeling disrupts amygdala activity in response to affective stimuli",
    "type": "Képalkotó (fMRI) vizsgálat",
    "ref": "17576282",
-   "year": 2007
+   "year": 2007,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "17576282",
+    "doi": "10.1111/j.1467-9280.2007.01916.x",
+    "journal": "Psychol Sci"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "grossmann2014": {
    "label": "Grossmann és Kross · Exploring Solomon's paradox: self-distancing eliminates the self-other asymmetry in wise reasoning about close relationships in younger and older adults",
    "type": "Kísérletek (3 vizsgálat, 693 fő)",
    "ref": "24916084",
-   "year": 2014
+   "year": 2014,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "24916084",
+    "doi": "10.1177/0956797614535400",
+    "journal": "Psychol Sci"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "grossmann2017": {
    "label": "Grossmann · Wisdom in Context",
    "type": "Elméleti áttekintés",
    "ref": "28346113",
-   "year": 2017
+   "year": 2017,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "grossmann2019": {
    "label": "Grossmann és mtsai · Wise reasoning benefits from emodiversity, irrespective of emotional intensity",
    "type": "Megfigyeléses, napló- és kísérleti vizsgálatok (3678 fő)",
    "ref": "30688474",
-   "year": 2019
+   "year": 2019,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "grossmann2021": {
    "label": "Grossmann és mtsai · Training for Wisdom: The Distanced-Self-Reflection Diary Method",
    "type": "Előre regisztrált követéses kísérletek (555 fő)",
    "ref": "33539229",
-   "year": 2021
+   "year": 2021,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "guo2022": {
    "label": "Guo · Reflect on emotional events from an observer's perspective: a meta-analysis of experimental studies",
    "type": "Metaanalízis (48 vizsgálat)",
    "ref": "36256910",
-   "year": 2022
+   "year": 2022,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "36256910",
+    "doi": "10.1080/02699931.2022.2134094",
+    "journal": "Cogn Emot"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "butler2003": {
    "label": "Butler és mtsai · The social consequences of expressive suppression",
    "type": "Kísérletek (2 vizsgálat)",
    "ref": "12899316",
-   "year": 2003
+   "year": 2003,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "12899316",
+    "doi": "10.1037/1528-3542.3.1.48",
+    "journal": "Emotion"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "a „bizalom” helyett „összhang (rapport)”"
+   }
   },
   "dryman2018": {
    "label": "Dryman és Heimberg · Emotion regulation in social anxiety and depression: a systematic review of expressive suppression and cognitive reappraisal",
    "type": "Szisztematikus áttekintés",
    "ref": "30064053",
-   "year": 2018
+   "year": 2018,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "kuang2025": {
    "label": "Kuang és mtsai · The Mental Health Implications of People-Pleasing: Psychometric Properties and Latent Profiles of the Chinese People-Pleasing Questionnaire",
    "type": "Mérőeszköz-vizsgálat (2203 egyetemista)",
    "ref": "40312075",
-   "year": 2025
+   "year": 2025,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "prefit2019": {
    "label": "Prefit és mtsai · Emotion regulation across eating pathology: A meta-analysis",
    "type": "Metaanalízis",
    "ref": "31479694",
-   "year": 2019
+   "year": 2019,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "borm2025": {
    "label": "Borm és mtsai · Binge eating as emotion regulation? A meta-analysis of ecological momentary assessment studies",
    "type": "Metaanalízis",
    "ref": "40768884",
-   "year": 2025
+   "year": 2025,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "40768884",
+    "doi": "10.1016/j.cpr.2025.102625",
+    "journal": "Clin Psychol Rev"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "shahidin2022": {
    "label": "Shahidin és mtsai · The Relationship between Emotion Regulation (ER) and Problematic Smartphone Use (PSU): A Systematic Review and Meta-Analyses",
    "type": "Szisztematikus áttekintés és metaanalízis",
    "ref": "36497921",
-   "year": 2022
+   "year": 2022,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "khantzian1997": {
    "label": "Khantzian · The self-medication hypothesis of substance use disorders: a reconsideration and recent applications",
    "type": "Elméleti áttekintés",
    "ref": "9385000",
-   "year": 1997
+   "year": 1997,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "bresin2021": {
    "label": "Bresin és Mekawi · The \"Why\" of Drinking Matters: A Meta-Analysis of the Association Between Drinking Motives and Drinking Outcomes",
    "type": "Metaanalízis",
    "ref": "33206387",
-   "year": 2021
+   "year": 2021,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "33206387",
+    "doi": "10.1111/acer.14518",
+    "journal": "Alcohol Clin Exp Res"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "andersen2023": {
    "label": "Andersen és mtsai · The prevalence of workaholism: a systematic review and meta-analysis",
    "type": "Szisztematikus áttekintés és metaanalízis",
    "ref": "38023019",
-   "year": 2023
+   "year": 2023,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "bowen2014": {
    "label": "Bowen és mtsai · Relative efficacy of mindfulness-based relapse prevention, standard relapse prevention, and treatment as usual for substance use disorders: a randomized clinical trial",
    "type": "Randomizált klinikai vizsgálat",
    "ref": "24647726",
-   "year": 2014
+   "year": 2014,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "smith2026": {
    "label": "Smith és mtsai · Emotion Regulation and Aggression: A Systematic Review and Meta-Analysis",
    "type": "Szisztematikus áttekintés és metaanalízis",
    "ref": "41424362",
-   "year": 2026
+   "year": 2026,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "41424362",
+    "doi": "10.1002/ab.70055",
+    "journal": "Aggress Behav"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "cheng2013": {
    "label": "Cheng és mtsai · Two ways to the top: evidence that dominance and prestige are distinct yet viable avenues to social rank and influence",
    "type": "Empirikus vizsgálat",
    "ref": "23163747",
-   "year": 2013
+   "year": 2013,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "baumeister1996": {
    "label": "Baumeister és mtsai · Relation of threatened egotism to violence and aggression: the dark side of high self-esteem",
    "type": "Elméleti áttekintés",
    "ref": "8650299",
-   "year": 1996
+   "year": 1996,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "tangney1996": {
    "label": "Tangney és mtsai · Relation of shame and guilt to constructive versus destructive responses to anger across the lifespan",
    "type": "Empirikus vizsgálat",
    "ref": "8636899",
-   "year": 1996
+   "year": 1996,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "polman2007": {
    "label": "Polman és mtsai · A meta-analysis of the distinction between reactive and proactive aggression in children and adolescents",
    "type": "Metaanalízis",
    "ref": "17340178",
-   "year": 2007
+   "year": 2007,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "pincus2010": {
    "label": "Pincus és Lukowitsky · Pathological narcissism and narcissistic personality disorder",
    "type": "Áttekintő tanulmány",
    "ref": "20001728",
-   "year": 2010
+   "year": 2010,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "miller2011": {
    "label": "Miller és mtsai · Grandiose and vulnerable narcissism: a nomological network analysis",
    "type": "Empirikus vizsgálat (faktorelemzés, 858 fő; 238 egyetemista)",
    "ref": "21204843",
-   "year": 2011
+   "year": 2011,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "krizan2018": {
    "label": "Krizan és Herlache · The Narcissism Spectrum Model: A Synthetic View of Narcissistic Personality",
    "type": "Elméleti áttekintés",
    "ref": "28132598",
-   "year": 2018
+   "year": 2018,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "cain2008": {
    "label": "Cain és mtsai · Narcissism at the crossroads: phenotypic description of pathological narcissism across clinical theory, social/personality psychology, and psychiatric diagnosis",
    "type": "Áttekintő tanulmány",
    "ref": "18029072",
-   "year": 2008
+   "year": 2008,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "brummelman2015": {
    "label": "Brummelman és mtsai · Origins of narcissism in children",
    "type": "Longitudinális vizsgálat (565 gyerek)",
    "ref": "25775577",
-   "year": 2015
+   "year": 2015,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "rogoza2018": {
    "label": "Rogoza és mtsai · The Bright, the Dark, and the Blue Face of Narcissism: The Spectrum of Narcissism in Its Relations to the Metatraits of Personality, Self-Esteem, and the Nomological Network of Shyness, Loneliness, and Empathy",
    "type": "Keresztmetszeti vizsgálat (314 fő)",
    "ref": "29593627",
-   "year": 2018
+   "year": 2018,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "kaufman2016": {
    "label": "Kaufman és mtsai · The Difficulties in Emotion Regulation Scale Short Form (DERS-SF): Validation and Replication in Adolescent and Adult Samples",
    "type": "Mérőeszköz-vizsgálat (5 minta)",
    "ref": "41522882",
-   "year": 2016
+   "year": 2016,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "41522882",
+    "doi": "10.1007/s10862-015-9529-3",
+    "journal": "J Psychopathol Behav Assess"
+   }
   },
   "dieckmann2015": {
    "label": "Dieckmann és Behary · Schema Therapy: An Approach for Treating Narcissistic Personality Disorder",
    "type": "Elméleti áttekintés (német nyelvű)",
    "ref": "26327479",
-   "year": 2015
+   "year": 2015,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "bjureberg2016": {
    "label": "Bjureberg és mtsai · Development and Validation of a Brief Version of the Difficulties in Emotion Regulation Scale: The DERS-16",
    "type": "Mérőeszköz-vizsgálat",
    "ref": "27239096",
-   "year": 2016
+   "year": 2016,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "27239096",
+    "doi": "10.1007/s10862-015-9514-x",
+    "journal": "J Psychopathol Behav Assess"
+   }
   },
   "back2013": {
    "label": "Back és mtsai · Narcissistic admiration and rivalry: disentangling the bright and dark sides of narcissism",
    "type": "Empirikus vizsgálat (7 tanulmány)",
    "ref": "24128186",
-   "year": 2013
+   "year": 2013,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "részben alátámasztott",
+    "note": "A két dimenzió (csodálat, rivalizálás) az absztraktban szerepel; az alkategóriák nem, ezért a szövegből kikerültek."
+   }
   },
   "grijalva2015": {
    "label": "Grijalva és mtsai · Gender differences in narcissism: a meta-analytic review",
    "type": "Metaanalízis",
    "ref": "25546498",
-   "year": 2015
+   "year": 2015,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "grijalva2016": {
    "label": "Grijalva és Zhang · Narcissism and Self-Insight: A Review and Meta-Analysis of Narcissists' Self-Enhancement Tendencies",
    "type": "Metaanalízis (36 vizsgálat)",
    "ref": "26542339",
-   "year": 2016
+   "year": 2016,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "sedikides2026": {
    "label": "Sedikides és mtsai · Narcissism and Wellbeing: A Cross-Cultural Meta-Analysis",
    "type": "Metaanalízis",
    "ref": "39921533",
-   "year": 2026
+   "year": 2026,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "berg2015": {
    "label": "Berg és mtsai · Parsing the heterogeneity of impulsivity: A meta-analytic review of the behavioral implications of the UPPS for psychopathology",
    "type": "Szisztematikus áttekintés és metaanalízis",
    "ref": "25822833",
-   "year": 2015
+   "year": 2015,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "25822833",
+    "doi": "10.1037/pas0000111",
+    "journal": "Psychol Assess"
+   }
   },
   "tice2001": {
    "label": "Tice és mtsai · Emotional distress regulation takes precedence over impulse control: if you feel bad, do it!",
    "type": "Kísérleti vizsgálat",
    "ref": "11195891",
-   "year": 2001
+   "year": 2001,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "11195891",
+    "journal": "J Pers Soc Psychol"
+   }
   },
   "eysenck2007": {
    "label": "Eysenck és mtsai · Anxiety and cognitive performance: attentional control theory",
    "type": "Elméleti modell",
    "ref": "17516812",
-   "year": 2007
+   "year": 2007,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "17516812",
+    "doi": "10.1037/1528-3542.7.2.336",
+    "journal": "Emotion"
+   }
   },
   "schmeichel2007": {
    "label": "Schmeichel · Attention control, memory updating, and emotion regulation temporarily reduce the capacity for executive control",
    "type": "Kísérleti vizsgálat",
    "ref": "17500649",
-   "year": 2007
+   "year": 2007,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "17500649",
+    "doi": "10.1037/0096-3445.136.2.241",
+    "journal": "J Exp Psychol Gen"
+   }
   },
   "angelidis2019": {
    "label": "Angelidis és mtsai · I'm going to fail! Acute cognitive performance anxiety increases threat-interference and impairs WM performance",
    "type": "Kísérleti vizsgálat",
    "ref": "30730896",
-   "year": 2019
+   "year": 2019,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "30730896",
+    "doi": "10.1371/journal.pone.0210824",
+    "journal": "PLoS One"
+   }
   },
   "christian2020": {
    "label": "Christian és mtsai · Emotion regulation difficulties, but not negative urgency, are associated with attention-deficit/hyperactivity disorder and eating disorder symptoms in undergraduate students",
    "type": "Keresztmetszeti vizsgálat",
    "ref": "31743854",
-   "year": 2020
+   "year": 2020,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "31743854",
+    "doi": "10.1016/j.eatbeh.2019.101344",
+    "journal": "Eat Behav"
+   }
   },
   "brewer2016": {
    "label": "Brewer és mtsai · Alexithymia: a general deficit of interoception",
    "type": "Keresztmetszeti vizsgálat (208 fő)",
    "ref": "27853532",
-   "year": 2016
+   "year": 2016,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "27853532",
+    "doi": "10.1098/rsos.150664",
+    "journal": "R Soc Open Sci"
+   }
   },
   "garfinkel2015": {
    "label": "Garfinkel és mtsai · Knowing your own heart: distinguishing interoceptive accuracy from interoceptive awareness",
    "type": "Empirikus vizsgálat (80 fő)",
    "ref": "25451381",
-   "year": 2015
+   "year": 2015,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "25451381",
+    "doi": "10.1016/j.biopsycho.2014.11.004",
+    "journal": "Biol Psychol"
+   }
   },
   "bagby2020": {
    "label": "Bagby és mtsai · Twenty-five years with the 20-item Toronto Alexithymia Scale",
    "type": "Áttekintés",
    "ref": "32007790",
-   "year": 2020
+   "year": 2020,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "32007790",
+    "doi": "10.1016/j.jpsychores.2020.109940",
+    "journal": "J Psychosom Res"
+   }
   },
   "seah2022": {
    "label": "Seah és Coifman · Emotion differentiation and behavioral dysregulation in clinical and nonclinical samples: A meta-analysis",
    "type": "Metaanalízis (17 vizsgálat)",
    "ref": "34264705",
-   "year": 2022
+   "year": 2022,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "34264705",
+    "doi": "10.1037/emo0000968",
+    "journal": "Emotion"
+   }
   },
   "ditzer2023": {
    "label": "Ditzer és mtsai · Child maltreatment and alexithymia: A meta-analytic review",
    "type": "Metaanalízis (99 minta)",
    "ref": "37261746",
-   "year": 2023
+   "year": 2023,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "37261746",
+    "doi": "10.1037/bul0000391",
+    "journal": "Psychol Bull"
+   }
   },
   "lieberman2011": {
    "label": "Lieberman és mtsai · Subjective responses to emotional stimuli during labeling, reappraisal, and distraction",
    "type": "Kísérleti vizsgálatok (4 vizsgálat)",
    "ref": "21534661",
-   "year": 2011
+   "year": 2011,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "21534661",
+    "doi": "10.1037/a0023503",
+    "journal": "Emotion"
+   }
   },
   "kircanski2012": {
    "label": "Kircanski és mtsai · Feelings into words: contributions of language to exposure therapy",
    "type": "Kísérleti vizsgálat",
    "ref": "22902568",
-   "year": 2012
+   "year": 2012,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "22902568",
+    "doi": "10.1177/0956797612443830",
+    "journal": "Psychol Sci"
+   }
   },
   "niles2015": {
    "label": "Niles és mtsai · Affect labeling enhances exposure effectiveness for public speaking anxiety",
    "type": "Randomizált kísérleti vizsgálat",
    "ref": "25795524",
-   "year": 2015
+   "year": 2015,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "25795524",
+    "doi": "10.1016/j.brat.2015.03.004",
+    "journal": "Behav Res Ther"
+   }
   },
   "khalsa2018": {
    "label": "Khalsa és mtsai · Interoception and Mental Health: A Roadmap",
    "type": "Konszenzusos áttekintés",
    "ref": "29884281",
-   "year": 2018
+   "year": 2018,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "29884281",
+    "doi": "10.1016/j.bpsc.2017.12.004",
+    "journal": "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   }
   },
   "tugade2004": {
    "label": "Tugade és mtsai · Psychological resilience and positive emotional granularity: examining the benefits of positive emotions on coping and health",
    "type": "Empirikus vizsgálat (2 vizsgálat)",
    "ref": "15509280",
-   "year": 2004
+   "year": 2004,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "15509280",
+    "doi": "10.1111/j.1467-6494.2004.00294.x",
+    "journal": "J Pers"
+   }
   },
   "hill2012": {
    "label": "Hill és Updegraff · Mindfulness and its relationship to emotional regulation",
    "type": "Tapasztalatmintavételes vizsgálat",
    "ref": "22148996",
-   "year": 2012
+   "year": 2012,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "22148996",
+    "doi": "10.1037/a0026355",
+    "journal": "Emotion"
+   }
   },
   "pond2012": {
    "label": "Pond és mtsai · Emotion differentiation moderates aggressive tendencies in angry people: A daily diary analysis",
    "type": "Naplóvizsgálatok (3 vizsgálat, 628 fő)",
    "ref": "22023359",
-   "year": 2012
+   "year": 2012,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "22023359",
+    "doi": "10.1037/a0025762",
+    "journal": "Emotion"
+   }
   },
   "kashdan2010": {
    "label": "Kashdan és mtsai · Emotion differentiation as resilience against excessive alcohol use: an ecological momentary assessment in underage social drinkers",
    "type": "Tapasztalatmintavételes vizsgálat (106 fő)",
    "ref": "20696854",
-   "year": 2010
+   "year": 2010,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "20696854",
+    "doi": "10.1177/0956797610379863",
+    "journal": "Psychol Sci"
+   }
   },
   "preece2024": {
    "label": "Preece és mtsai · Alexithymia or general psychological distress? Discriminant validity of the Toronto Alexithymia Scale and the Perth Alexithymia Questionnaire",
    "type": "Mérőeszköz-vizsgálat (508 felnőtt)",
    "ref": "38320659",
-   "year": 2024
+   "year": 2024,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "38320659",
+    "doi": "10.1016/j.jad.2024.01.271",
+    "journal": "J Affect Disord"
+   }
   },
   "honkalampi2022": {
    "label": "Honkalampi és mtsai · Association between alexithymia and substance use: A systematic review and meta-analysis",
    "type": "Szisztematikus áttekintés és metaanalízis",
    "ref": "35436351",
-   "year": 2022
+   "year": 2022,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "35436351",
+    "doi": "10.1111/sjop.12821",
+    "journal": "Scand J Psychol"
+   }
   },
   "gaggero2021": {
    "label": "Gaggero és mtsai · Clarifying the relationship between alexithymia and subjective interoception",
    "type": "Keresztmetszeti vizsgálat (814 fő)",
    "ref": "34898643",
-   "year": 2021
+   "year": 2021,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "34898643",
+    "doi": "10.1371/journal.pone.0261126",
+    "journal": "PLoS One"
+   }
   },
   "hoemann2023": {
    "label": "Hoemann és mtsai · Emotional Granularity is Associated with Daily Experiential Diversity",
    "type": "Empirikus vizsgálat (3 vizsgálat)",
    "ref": "37304562",
-   "year": 2023
+   "year": 2023,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "37304562",
+    "doi": "10.1007/s42761-023-00185-2",
+    "journal": "Affect Sci"
+   }
   },
   "hogeveen2021": {
    "label": "Hogeveen és Grafman · Alexithymia",
    "type": "Szemelvényes áttekintés",
    "ref": "34389125",
-   "year": 2021
+   "year": 2021,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "34389125",
+    "doi": "10.1016/B978-0-12-822290-4.00004-9",
+    "journal": "Handb Clin Neurol"
+   }
   },
   "nook2017": {
    "label": "Nook és mtsai · Increasing verbal knowledge mediates development of multidimensional emotion representations",
    "type": "Fejlődéslélektani vizsgálat",
    "ref": "29399639",
-   "year": 2017
+   "year": 2017,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "29399639",
+    "doi": "10.1038/s41562-017-0238-7",
+    "journal": "Nat Hum Behav"
+   }
   },
   "nook2021": {
    "label": "Nook · Emotion Differentiation and Youth Mental Health: Current Understanding and Open Questions",
    "type": "Áttekintés",
    "ref": "34421752",
-   "year": 2021
+   "year": 2021,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "34421752",
+    "doi": "10.3389/fpsyg.2021.700298",
+    "journal": "Front Psychol"
+   }
   },
   "mehling2012": {
    "label": "Mehling és mtsai · The Multidimensional Assessment of Interoceptive Awareness (MAIA)",
    "type": "Mérőeszköz-fejlesztés",
    "ref": "23133619",
-   "year": 2012
+   "year": 2012,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "23133619",
+    "doi": "10.1371/journal.pone.0048230",
+    "journal": "PLoS One"
+   }
   },
   "raes2011": {
    "label": "Raes és mtsai · Construction and factorial validation of a short form of the Self-Compassion Scale",
    "type": "Mérőeszköz-vizsgálat (3 minta)",
    "ref": "21584907",
-   "year": 2011
+   "year": 2011,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "21584907",
+    "doi": "10.1002/cpp.702",
+    "journal": "Clin Psychol Psychother"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "neff2019": {
    "label": "Neff és mtsai · Examining the factor structure of the Self-Compassion Scale in 20 diverse samples: Support for use of a total score and six subscale scores",
    "type": "Mérőeszköz-vizsgálat (20 minta, 11 685 fő)",
    "ref": "30124303",
-   "year": 2019
+   "year": 2019,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "30124303",
+    "doi": "10.1037/pas0000629",
+    "journal": "Psychol Assess"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "muris2017": {
    "label": "Muris és Petrocchi · Protection or Vulnerability? A Meta-Analysis of the Relations Between the Positive and Negative Components of Self-Compassion and Psychopathology",
    "type": "Metaanalízis (18 vizsgálat)",
    "ref": "26891943",
-   "year": 2017
+   "year": 2017,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "26891943",
+    "doi": "10.1002/cpp.2005",
+    "journal": "Clin Psychol Psychother"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "muris2023": {
    "label": "Muris és Otgaar · Self-Esteem and Self-Compassion: A Narrative Review and Meta-Analysis on Their Links to Psychological Problems and Well-Being",
    "type": "Áttekintés és metaanalízis (76 minta)",
    "ref": "37554304",
-   "year": 2023
+   "year": 2023,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "leary2007": {
    "label": "Leary és mtsai · Self-compassion and reactions to unpleasant self-relevant events: the implications of treating oneself kindly",
    "type": "Öt vizsgálat",
    "ref": "17484611",
-   "year": 2007
+   "year": 2007,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "17484611",
+    "doi": "10.1037/0022-3514.92.5.887",
+    "journal": "J Pers Soc Psychol"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "breines2012": {
    "label": "Breines és Chen · Self-compassion increases self-improvement motivation",
    "type": "Kísérleti vizsgálatok (4 kísérlet)",
    "ref": "22645164",
-   "year": 2012
+   "year": 2012,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "a kontrollfeltételek leírása pontosítva"
+   }
   },
   "muris2022": {
    "label": "Muris és Otgaar · Deconstructing Self-Compassion: How the Continued Use of the Total Score of the Self-Compassion Scale Hinders Studying a Protective Construct Within the Context of Psychopathology and Stress",
    "type": "Módszertani vita (kommentár)",
    "ref": "35578653",
-   "year": 2022
+   "year": 2022,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "35578653",
+    "doi": "10.1007/s12671-022-01898-4",
+    "journal": "Mindfulness (N Y)"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "muris2024": {
    "label": "Muris és mtsai · On the Edge of Psychopathology: Strong Relations Between Reversed Self-compassion and Symptoms of Anxiety and Depression in Young People",
    "type": "Metaanalízis (16 vizsgálat) és hálózatelemzés",
    "ref": "38472504",
-   "year": 2024
+   "year": 2024,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "38472504",
+    "doi": "10.1007/s10567-024-00471-w",
+    "journal": "Clin Child Fam Psychol Rev"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "wollast2024": {
    "label": "Wollast és mtsai · The role of self-compassion in loneliness during the COVID-19 pandemic: a group-based trajectory modelling approach",
    "type": "Követéses vizsgálat (2106 fő, 12 hónap)",
    "ref": "37882199",
-   "year": 2024
+   "year": 2024,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "37882199",
+    "doi": "10.1080/02699931.2023.2270201",
+    "journal": "Cogn Emot"
+   }
   },
   "hill2025": {
    "label": "Hill és mtsai · A meta-analysis of self-compassion and attachment in adults",
    "type": "Metaanalízis (37 vizsgálat)",
    "ref": "40183405",
-   "year": 2025
+   "year": 2025,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "40183405",
+    "doi": "10.1111/papt.12590",
+    "journal": "Psychol Psychother"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "holtlunstad2015": {
    "label": "Holt-Lunstad és mtsai · Loneliness and social isolation as risk factors for mortality: a meta-analytic review",
    "type": "Metaanalízis",
    "ref": "25910392",
-   "year": 2015
+   "year": 2015,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "25910392",
+    "doi": "10.1177/1745691614568352",
+    "journal": "Perspect Psychol Sci"
+   }
   },
   "cacioppo2010": {
    "label": "Cacioppo és mtsai · Perceived social isolation makes me sad: 5-year cross-lagged analyses of loneliness and depressive symptomatology in the Chicago Health, Aging, and Social Relations Study",
    "type": "Követéses vizsgálat (229 fő, 5 év)",
    "ref": "20545429",
-   "year": 2010
+   "year": 2010,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "20545429",
+    "doi": "10.1037/a0017216",
+    "journal": "Psychol Aging"
+   }
   },
   "cacioppo2009": {
    "label": "Cacioppo és Hawkley · Perceived social isolation and cognition",
    "type": "Elméleti áttekintés",
    "ref": "19726219",
-   "year": 2009
+   "year": 2009,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "19726219",
+    "doi": "10.1016/j.tics.2009.06.005",
+    "journal": "Trends Cogn Sci"
+   }
   },
   "curtis2025": {
    "label": "Curtis és mtsai · Adverse childhood experiences and loneliness: A systematic review and meta-analysis",
    "type": "Szisztematikus áttekintés és metaanalízis",
    "ref": "40015144",
-   "year": 2025
+   "year": 2025,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "40015144",
+    "doi": "10.1016/j.socscimed.2025.117860",
+    "journal": "Soc Sci Med"
+   }
   },
   "boomsma2007": {
    "label": "Boomsma és mtsai · Longitudinal genetic analysis for loneliness in Dutch twins",
    "type": "Ikervizsgálat (8389 fő)",
    "ref": "17564516",
-   "year": 2007
+   "year": 2007,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "17564516",
+    "doi": "10.1375/twin.10.2.267",
+    "journal": "Twin Res Hum Genet"
+   }
   },
   "abdellaoui2019": {
    "label": "Abdellaoui és mtsai · Associations between loneliness and personality are mostly driven by a genetic association with Neuroticism",
    "type": "Ikercsalád- és molekuláris genetikai vizsgálat (29 625 felnőtt)",
    "ref": "29752830",
-   "year": 2019
+   "year": 2019,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "29752830",
+    "doi": "10.1111/jopy.12397",
+    "journal": "J Pers"
+   }
   },
   "brown2003": {
    "label": "Brown és Ryan · The benefits of being present: mindfulness and its role in psychological well-being",
    "type": "Mérőeszköz-vizsgálat és empirikus vizsgálatok",
    "ref": "12703651",
-   "year": 2003
+   "year": 2003,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "12703651",
+    "doi": "10.1037/0022-3514.84.4.822",
+    "journal": "J Pers Soc Psychol"
+   }
   },
   "baer2006": {
    "label": "Baer és mtsai · Using self-report assessment methods to explore facets of mindfulness",
    "type": "Mérőeszköz-vizsgálat (két egyetemista minta)",
    "ref": "16443717",
-   "year": 2006
+   "year": 2006,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "16443717",
+    "doi": "10.1177/1073191105283504",
+    "journal": "Assessment"
+   }
   },
   "fresco2007": {
    "label": "Fresco és mtsai · Initial psychometric properties of the experiences questionnaire: validation of a self-report measure of decentering",
    "type": "Mérőeszköz-vizsgálat",
    "ref": "17697849",
-   "year": 2007
+   "year": 2007,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "17697849",
+    "doi": "10.1016/j.beth.2006.08.003",
+    "journal": "Behav Ther"
+   }
   },
   "teasdale2002": {
    "label": "Teasdale és mtsai · Metacognitive awareness and prevention of relapse in depression: empirical evidence",
    "type": "Empirikus vizsgálat (klinikai minta)",
    "ref": "11952186",
-   "year": 2002
+   "year": 2002,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "11952186",
+    "doi": "10.1037//0022-006x.70.2.275",
+    "journal": "J Consult Clin Psychol"
+   }
   },
   "bernstein2015": {
    "label": "Bernstein és mtsai · Decentering and Related Constructs: A Critical Review and Metacognitive Processes Model",
    "type": "Elméleti áttekintés",
    "ref": "26385999",
-   "year": 2015
+   "year": 2015,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "26385999",
+    "doi": "10.1177/1745691615594577",
+    "journal": "Perspect Psychol Sci"
+   }
   },
   "khoury2013": {
    "label": "Khoury és mtsai · Mindfulness-based therapy: a comprehensive meta-analysis",
    "type": "Metaanalízis (209 vizsgálat)",
    "ref": "23796855",
-   "year": 2013
+   "year": 2013,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "23796855",
+    "doi": "10.1016/j.cpr.2013.05.005",
+    "journal": "Clin Psychol Rev"
+   }
   },
   "watkins2008": {
    "label": "Watkins · Constructive and unconstructive repetitive thought",
    "type": "Elméleti áttekintés",
    "ref": "18298268",
-   "year": 2008
+   "year": 2008,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "18298268",
+    "doi": "10.1037/0033-2909.134.2.163",
+    "journal": "Psychol Bull"
+   }
   },
   "gu2015": {
    "label": "Gu és mtsai · How do mindfulness-based cognitive therapy and mindfulness-based stress reduction improve mental health and wellbeing? A systematic review and meta-analysis of mediation studies",
    "type": "Szisztematikus áttekintés és metaanalízis",
    "ref": "25689576",
-   "year": 2015
+   "year": 2015,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "25689576",
+    "doi": "10.1016/j.cpr.2015.01.006",
+    "journal": "Clin Psychol Rev"
+   }
   },
   "kuyken2016": {
    "label": "Kuyken és mtsai · Efficacy of Mindfulness-Based Cognitive Therapy in Prevention of Depressive Relapse: An Individual Patient Data Meta-analysis From Randomized Trials",
    "type": "Egyéni adatok metaanalízise",
    "ref": "27119968",
-   "year": 2016
+   "year": 2016,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "27119968",
+    "doi": "10.1001/jamapsychiatry.2016.0076",
+    "journal": "JAMA Psychiatry"
+   }
   },
   "yamasaki2024": {
    "label": "Yamasaki és mtsai · Relationship between rumination, self-compassion, and psychological health among Japanese university students: A cross-sectional study",
    "type": "Keresztmetszeti vizsgálat",
    "ref": "38295067",
-   "year": 2024
+   "year": 2024,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "38295067",
+    "doi": "10.1371/journal.pone.0297691",
+    "journal": "PLoS One"
+   }
   },
   "hodgetts2021": {
    "label": "Hodgetts és mtsai · The relationships between self-compassion, rumination, and depressive symptoms among older adults: the moderating role of gender",

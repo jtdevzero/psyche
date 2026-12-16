@@ -76,7 +76,7 @@ Az észrevevés romlik hosszú képernyőzésnél, határidő előtt, alváshiá
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A sávhatárokat ez a felület állítja be az olvasáshoz; nem publikált klinikai határértékek, és a magyar változatra nincs normaadat.
+A sávhatárok helyi megállapodások az olvasás megkönnyítésére; nem publikált klinikai határértékek, és a magyar változatra nincs normaadat.
 
 **Alacsony (2,0 alatt).** A testi jeleket ritkán veszed észre, vagy ritkán gondolsz rájuk. Lehet, hogy kevés van belőlük, lehet, hogy a figyelmed máshol van. **Közepes (2,0–3,5).** Időnként észleled, főleg erősebb jelnél vagy csendes pillanatban. **Magas (3,5 fölött).** Gyakran követed a testi jeleket. Ez akkor előny, ha nem jár együtt aggodalommal; ha igen, nézd meg a Nem-aggódás eredményt.
 

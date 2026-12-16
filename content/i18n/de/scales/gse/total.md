@@ -91,7 +91,7 @@ Die Selbstwirksamkeit wird empfindlich bei einer neuen, nicht routinemäßigen A
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die drei Bereiche (unter 25, 25–34, über 35) dienen nur der Orientierung. Nach Angabe der Oberfläche beruhen sie auf internationalen Durchschnittswerten, das habe ich aber nicht überprüft, und eine ungarische Norm gibt es ebenfalls nicht.
+Die drei Bereiche (unter 25, 25–34, über 35) dienen nur der Orientierung. Nach Angabe der Oberfläche beruhen sie auf internationalen Durchschnittswerten, das ist aber nicht quellengeprüft, und eine ungarische Norm gibt es ebenfalls nicht.
 
 **Niedriger (unter 25).** Ein erheblicher Teil der Aussagen trifft auf dich nicht oder nur selten zu. Das beschreibt dein Vertrauen jetzt und hängt oft mit Erschöpfung oder einer unsicheren Zeit zusammen. Wenn daneben auch gedrückte Stimmung oder Hoffnungslosigkeit da ist, lohnt es sich, mit jemandem zu sprechen.
 

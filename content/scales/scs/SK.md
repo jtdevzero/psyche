@@ -30,7 +30,7 @@ A két állítás nem ugyanazt kérdezi. Az első a vonásaidról szól, a nyugo
 
 Neff modelljében az önkedvesség a melegség oldala, tükörpárja az önítélkezés, amelyet külön fejezet tárgyal (scs.SJ). A modell szerint az önegyüttérzés hat elemből áll, és az önkedvesség egyike azoknak (Neff, 2023). Raes és munkatársai (2011) rövid formája a hosszú változattal r ≥ 0,97-es korrelációt mutatott, és a hatfaktoros szerkezetet is megerősítette, de a szerzők az átfogó pontszámot emelték ki előnyként. A hat alskála külön használatát húsz minta (összesen 11 685 fő) szerkezeti elemzése is támogatta a hosszú kérdőívnél (Neff és mtsai, 2019), de ez nem a tizenkét tételes rövid formára vonatkozik. Két állításból álló alskálánál egyetlen válasz is fél pontot mozdít az átlagon, ezért a mérés itt a legdurvább.
 
-Amit az eredmény nem mutat meg: nem méri, mennyire vagy kedves másokkal, és nem azt, hogy valóban gondoskodsz-e magadról a gyakorlatban. A válasz szándékot és önképet tükröz, nem megfigyelt viselkedést. Nem azonos az önbecsüléssel, a jókedvvel vagy az önelégültséggel. Nem diagnosztikus, lelki állapotról és zavarról nem mond semmit. A tételek helyi fordítások, magyar mintán nem vizsgálták őket, ezért az eredményt tájékozódásra használd. A sávok a repó konvenciói, nem publikált értékek.
+Amit az eredmény nem mutat meg: nem méri, mennyire vagy kedves másokkal, és nem azt, hogy valóban gondoskodsz-e magadról a gyakorlatban. A válasz szándékot és önképet tükröz, nem megfigyelt viselkedést. Nem azonos az önbecsüléssel, a jókedvvel vagy az önelégültséggel. Nem diagnosztikus, lelki állapotról és zavarról nem mond semmit. A tételek helyi fordítások, magyar mintán nem vizsgálták őket, ezért az eredményt tájékozódásra használd. A sávok az alkalmazás konvenciói, nem publikált értékek.
 
 ## Hogyan működik {d}
 
@@ -40,7 +40,7 @@ A testi oldal gyorsan érzékelhető. A kemény hangra a váll felhúzódik, a m
 
 A következmények is különböznek. Leary és munkatársai (2007) öt vizsgálatából kiderült, hogy az önegyüttérzők a kellemetlen események után kevésbé estek szét; egy kísérletben, amely önegyüttérző szemléletet váltott ki, a résztvevők elismerték a saját részüket a történtekben, anélkül hogy elöntötte volna őket a negatív érzelem. Egy másik vizsgálatban az alacsony önegyüttérzésűek alábecsülték a saját, felvételen látott teljesítményüket a külső megfigyelőkhöz képest.
 
-[kutatás] Breines és Chen (2012) négy kísérletben vizsgálta, mi történik, ha egy hiba után önegyüttérző nézőpontot kap valaki. Az önegyüttérzés csoportjában a résztvevők nagyobb hajlandóságot jeleztek a gyengeségük javítására, egy nehéz teszt előtt hosszabb ideig tanultak az első kudarc után, és erősebb volt a szándékuk a jóvátételre egy erkölcsi vétség után. A kontroll az önbecsülést erősítő feltétel volt, és volt olyan is, amelyben semmi nem történt.
+[kutatás] Breines és Chen (2012) négy kísérletben vizsgálta, mi történik, ha egy hiba után önegyüttérző nézőpontot kap valaki. Az önegyüttérzés csoportjában a résztvevők nagyobb hajlandóságot jeleztek a gyengeségük javítására, egy nehéz teszt előtt hosszabb ideig tanultak az első kudarc után, és erősebb volt a szándékuk a jóvátételre egy erkölcsi vétség után. A kontroll az önbecsülést erősítő feltétel volt, és voltak olyanok is, amelyekben nem kaptak beavatkozást, vagy csak pozitív elterelést.
 
 [magyarázat] Ez az eredmény szembemegy azzal a naiv félelemmel, hogy a kedvesség elpuhít. A vizsgálat laboratóriumi, rövid távú és egyetemi mintán futott: nem bizonyítja, hogy a te hétköznapi viselkedésed is így alakul.
 

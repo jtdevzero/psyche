@@ -22,9 +22,9 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-A felületen a Sexual Self-Schema Scale férfiverziójának egyik alskálája fut, amelyet Andersen és munkatársai 1999-ben publikáltak. Az eredeti cikk három dimenziót írt le: szenvedélyes-szerető, erős-agresszív és nyitott-liberális jellemzőket. A repóban a második dimenzió Erős-Független néven szerepel, és hét melléknévből áll: erős (hatalommal bíró), független, domináns, individualista, magabiztos, szókimondó és agresszív. Mindegyiket 0-tól 6-ig értékeled aszerint, mennyire jellemez téged szexuális lényként. Az összpontszám 0 és 42 közötti, fordított tétel nincs.
+A felületen a Sexual Self-Schema Scale férfiverziójának egyik alskálája fut, amelyet Andersen és munkatársai 1999-ben publikáltak. Az eredeti cikk három dimenziót írt le: szenvedélyes-szerető, erős-agresszív és nyitott-liberális jellemzőket. Az alkalmazásban a második dimenzió Erős-Független néven szerepel, és hét melléknévből áll: erős (hatalommal bíró), független, domináns, individualista, magabiztos, szókimondó és agresszív. Mindegyiket 0-tól 6-ig értékeled aszerint, mennyire jellemez téged szexuális lényként. Az összpontszám 0 és 42 közötti, fordított tétel nincs.
 
-Azt, hogy a repó tételei pontosan megfelelnek-e az eredeti eszköznek, nem tudtam eldönteni. A magyar nyelvű változat tételei külön nincsenek ellenőrizve, hazai validálásról nem találtam közleményt, hazai átlagok sem léteznek.
+Azt, hogy az alkalmazás tételei pontosan megfelelnek-e az eredeti eszköznek, nem tudtam eldönteni. A magyar nyelvű változat tételei külön nincsenek ellenőrizve, hazai validálásról nem találtam közleményt, hazai átlagok sem léteznek.
 
 A skála nem mutatja meg, hogyan viselkedsz a szobában, mennyire figyelsz a másikra, és azt sem, hogy a szexualitásod egészséges-e. Nem mér beleegyezést, kapcsolati minőséget vagy működést. Az „agresszív” és a „domináns” itt önleíró melléknév: a tételből nem következik, hogy valakit erőszakosnak kellene lenned ahhoz, hogy magas pontot adj, és aki magas pontot ad, azt sem lehet ezzel jellemezni.
 

@@ -131,7 +131,7 @@ It most often appears in evaluative situations: an exam, a work handover, a perf
 
 The maintaining cycle: the drive brings a good result for a while, and the result confirms that the standard "works." The price is exhaustion, neglected relationships and less joy, and the schema answers these with more drive.
 
-[kutatás] A 2024 meta-analysis (83 articles, 32,304 adult participants) found that perfectionistic concerns had a moderate negative association with self-esteem (r = –0.42), while striving showed a negligibly small positive one (r = 0.06). This suggests that a high goal in itself does no harm: what does harm is when your self-esteem depends on reaching the goal and every mistake counts as a threat.
+[kutatás] A 2024 meta-analysis (83 articles, 32,304 adult participants) found that perfectionistic concerns had a moderate negative association with self-esteem (r = –0.42), while striving showed a negligibly small positive one (r = 0.06). This suggests that striving in itself was not linked to lower self-esteem; the trouble lies rather where your self-esteem depends on reaching the goal and every mistake counts as a threat.
 
 ## Areas of life
 
@@ -289,6 +289,6 @@ Write down one sentence your inner critic says, and next to it another that you 
 
 ## Literature and limits {d}
 
-[kutatás] This chapter is based on three reviews from 2024 to 2026: on the link between perfectionistic self-presentation and psychological symptoms (30 studies), on changes in perfectionism over time (307 samples), and on the relationship between perfectionism and self-esteem (83 articles). All three are group-level data, largely from college or university samples, and they do not settle the direction of causes. Their validity for the Hungarian population is not known.
+[kutatás] This chapter is based on three reviews from 2024 to 2026: on the link between perfectionistic self-presentation and psychological symptoms (30 studies), on changes in perfectionism over time (307 samples), and on the relationship between perfectionism and self-esteem (83 articles). All three are group-level data, partly from college or university samples, and they do not settle the direction of causes. Their validity for the Hungarian population is not known.
 
 One more caution: the translation is our own work, no expert has reviewed it, the bands are this site's cutoffs, and there is no diagnosis. If, along with the drive, long-lasting exhaustion, hopelessness or thoughts of self-harm are also present, turn to your family doctor, a psychologist or a person you trust. The Lelki Elsősegély Telefonszolgálat (Emotional First Aid Helpline, 116-123, Hungary) can be called around the clock; in immediate danger, call 112. If you are outside Hungary, call your local emergency number (112 in the EU).

@@ -116,7 +116,7 @@ function fakeIdb(){
 for(const bad of ['','a b','K_1','-K1','x'.repeat(17),'Kiss Béla','Kiss.Béla','K-1\n','K 1'])assert.ok(!thValidCode(bad),'kód: '+JSON.stringify(bad))
 for(const bad of ['kiss.bela@example.com','06 30 123 4567','1980-01-02','http://x.hu','www.x.hu','x'.repeat(31),'+36301234567'])assert.throws(()=>thCheckAlias(bad),Error,bad)
 for(const c of Object.values(v.clients)){
- assert.deepEqual(Object.keys(c).sort(),['alias','assigned','code','created','id','results','sessions'],'váratlan mező az ügyfélrekordban')
+ assert.deepEqual(Object.keys(c).sort(),['alias','assigned','code','created','id','results','sessions','tasks'],'váratlan mező az ügyfélrekordban')
  assert.ok(thValidCode(c.code));assert.ok(c.alias.length<=30)
 }
 assert.ok(!JSON.stringify(v).match(/@|https?:|www\./),'e-mail vagy hivatkozás a tárolóban')
@@ -133,7 +133,6 @@ assert.ok(!JSON.stringify(own).includes('clients'));assert.ok(!('clients' in awa
  w.clients[cid].sessions[0].teljesNev='Kiss Béla';w.clients[cid].results.push({id:'r1',time:1,test:'phq9',d:{},h:'',crisis:[],email:'x@y.hu'});w.clients[cid].teljesNev='Kiss Béla'
  const f=await thExportClient(w,cid,PW),t2=thEmpty(),nid=await thImportClient(t2,f,PW),got=t2.clients[nid]
  assert.ok(!('teljesNev' in got),'az ügyfélrekord szintjén a nem várt mező megmaradt')
- if(got.sessions[0].teljesNev||got.results.at(-1).email)KNOWN('import-ules-mezok','a thImportClient az ügyfél szintjén szűri a mezőket (kód, álnév, ...), de az ülések és eredmények elemeit érvényesítés nélkül másolja: egy kézzel szerkesztett, de helyes jelszóval zárt ügyfélfájl ülésein/eredményein extra mező (pl. teljes név, e-mail) bekerülhet a tárolóba (src/core/therapist.mjs, thImportClient).')
- else console.log('az import már szűri az ülések mezőit: frissítsd ezt a tesztet')
+ assert.ok(!got.sessions[0].teljesNev&&!got.results.at(-1)?.email&&!JSON.stringify(got).includes('Kiss Béla')&&!JSON.stringify(got).includes('x@y.hu'),'az importált ülés vagy eredmény ismeretlen mezőt tartalmaz')
 }
 console.log('terapeutamód nagy adat: OK',CLIENTS,'ügyfél,',total,'ülés,',CLIENTS*RESULTS,'eredmény,',(bytes/1048576).toFixed(2),'MB, ismert eltérés:',known.length)
