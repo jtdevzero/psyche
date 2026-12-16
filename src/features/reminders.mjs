@@ -8,6 +8,29 @@ export const REMINDER_KINDS=[
  ['Check-in','Három napja nem volt check-in. Tíz másodperc az egész.','checkin','Check-in →'],
  ['Újramérés','Egy hónapja nem töltöttél ki kérdőívet. Egy rövid felmérés új adatpontot ad.','home','Kérdőív választása →']
 ]
+// 10.50 · Mentés-emlékeztető: az utolsó mentés ideje ESZKÖZSZINTŰ localStorage kulcs (mint a `psyche-intro`), nem része a mentésnek.
+// Profilonként külön (2–5. profil: `-N` végződés). Privát munkamenetben nem íródik. Nincs új mentéskulcs, nincs formátumváltozás.
+export const BK50_DAYS=14
+export const BK50_REMINDER=['Mentés','Egy ideje nem mentettél. A mentési fájl megvédi az adataidat böngészőtisztításnál és eszközcserénél.','settings','Mentés a Beállításokban →']
+const bk50Key=(name,slot)=>name+(slot&&slot!=='1'?'-'+slot:'')
+const bk50Slot=()=>{try{const p=new URLSearchParams(location.search).get('profile');return /^[2-5]$/.test(p)?p:'1'}catch{return '1'}}
+export function backupDevice(slot=bk50Slot(),store=globalThis.localStorage){
+ try{return {last:+store.getItem(bk50Key('psyche-lastbackup',slot))||0,snooze:+store.getItem(bk50Key('psyche-bk-snooze',slot))||0,off:store.getItem('psyche-bk-off')==='1'}}catch{return {last:0,snooze:0,off:true}}
+}
+export function markBackup(temporary,slot=bk50Slot(),now=Date.now(),store=globalThis.localStorage){
+ if(temporary)return false
+ try{store.setItem(bk50Key('psyche-lastbackup',slot),String(now));store.removeItem(bk50Key('psyche-bk-snooze',slot));return true}catch{return false}
+}
+export function backupDue(hasData,device,logTime=0,now=Date.now()){
+ return !!hasData&&!device.off&&device.snooze<=now&&now-Math.max(device.last,logTime)>BK50_DAYS*DAY19d
+}
+if(typeof document!=='undefined')document.addEventListener('click',e=>{
+ const b=e.target.closest?.('[data-bk50]');if(!b)return
+ try{if(!new URLSearchParams(location.search).has('private')){
+  if(b.dataset.bk50==='off')localStorage.setItem('psyche-bk-off','1')
+  else localStorage.setItem(bk50Key('psyche-bk-snooze',bk50Slot()),String(Date.now()+7*DAY19d))}}catch{}
+ b.closest('.rem10')?.remove()
+})
 export function reminderPrefs(log={}){
  const v=log['custom-2']?.values
  return [0,1,2].map(i=>Array.isArray(v)&&v.length===3?v[i]===1:true)
@@ -18,7 +41,7 @@ export function setReminderPrefs(log,prefs,now=Date.now()){
 export function snooze(log,kind,days=7,now=Date.now()){
  log['custom-3-'+kind]={time:now+days*DAY19d,text:'',values:[]}
 }
-export function dueReminders(state,now=Date.now()){
+export function dueReminders(state,now=Date.now(),device=backupDevice()){
  const log=state.log||{},prefs=reminderPrefs(log),out=[]
  const active=(state.history?.length||0)+(state.notes?.length||0)>0
  if(!active)return out
@@ -29,10 +52,11 @@ export function dueReminders(state,now=Date.now()){
  if(prefs[1]&&!snoozed(1)&&ci&&now-ci.time>3*DAY19d)out.push(1)
  const lastTest=Math.max(0,...(state.history||[]).map(r=>r.time))
  if(prefs[2]&&!snoozed(2)&&lastTest&&now-lastTest>30*DAY19d)out.push(2)
- return out.map(kind=>({kind,text:REMINDER_KINDS[kind][1],href:REMINDER_KINDS[kind][2],label:REMINDER_KINDS[kind][3]}))
+ if(backupDue(true,device,log['custom-0']?.time||0,now))out.push(3)
+ return out.map(kind=>{const k=kind===3?BK50_REMINDER:REMINDER_KINDS[kind];return {kind,text:k[1],href:k[2],label:k[3]}})
 }
 export function remindersHtml(list){
- return list.map(r=>`<div class="hubLine rem10" data-rem="${r.kind}"><span>${esc19d(r.text)}</span><a href="#${esc19d(r.href)}">${esc19d(r.label)}</a><button type="button" data-snooze="${r.kind}">Később (7 nap)</button></div>`).join('')
+ return list.map(r=>`<div class="hubLine rem10" data-rem="${r.kind}"><span>${esc19d(r.text)}</span><a href="#${esc19d(r.href)}">${esc19d(r.label)}</a>${r.kind===3?'<button type="button" data-bk50="snooze">Később (7 nap)</button><button type="button" data-bk50="off">Ne emlékeztess</button>':`<button type="button" data-snooze="${r.kind}">Később (7 nap)</button>`}</div>`).join('')
 }
 export function remindersPage(prefs){
  return `<section class="pane"><a href="#growth" class="tag">← Fejlődés</a><h1>Emlékeztetők</h1>
