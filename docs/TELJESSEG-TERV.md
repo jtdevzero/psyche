@@ -64,7 +64,7 @@ Ez a dokumentum javaslat; ami emberi lépést igényel, külön jelölöm (👤)
 ## 7. Amit nem tudok egyedül
 1. Szakmai (pszichológus) átnézés és a „szakpszichológus” jelölés.
 2. Valódi mobil- és képernyőolvasós kipróbálás.
-3. A 116-123 és 112 számok hivatalos forrásból való ellenőrzése: a két hivatalos oldal ebből a környezetből nem érhető el (a proxy 502-t és időtúllépést adott), ezért ezt te vagy egy hozzáférő környezet tudja megtenni.
+3. A 116-123 és 112 számok ellenőrzése: a tulajdonos 2026-12-16-án jelezte, hogy a számok megfelelőek (a tulajdonos megerősítése, nem az ügynök hivatalos forrásból végzett ellenőrzése: a két hivatalos oldal ebből a környezetből nem érhető el). A számok így a kiadási jelentésekben „a tulajdonos által ellenőrzött” jelzést kapnak; a hivatalos oldallal való utolsó egyeztetés a projekt lezárásakor megismétlendő.
 4. Jogi és adatvédelmi vélemény, ha a használat kiterjed.
 
 
@@ -72,4 +72,4 @@ Ez a dokumentum javaslat; ami emberi lépést igényel, külön jelölöm (👤)
 
 - Egyszemélyes platform marad: a páros mód elvetve.
 - Felolvasó mód: nem kell.
-- A 116-123 és 112 számokat a tulajdonos ellenőrzi hivatalos oldalon; amíg ezt nem jelzi, a kiadási jelentésekben „nem ellenőrzött”.
+- A 116-123 és 112 számokat a tulajdonos ellenőrizte (2026-12-16, a tulajdonos saját közlése, nem ügynöki forrásellenőrzés); a kiadási jelentésekben „a tulajdonos által ellenőrzött” jelzéssel szerepelnek, a hivatalos oldallal való egyeztetés a projekt lezárásakor megismétlendő.
