@@ -2,6 +2,13 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.56 – Integrációs kiadás (2026-12-16)
+
+Egyetlen CI-futással bevezetett csomag; az egyes ágak saját bejegyzései alább.
+
+- Beolvasztva: 10.37 (PSWQ, RRS-10, IUS-12, ECR-RS), 10.44-B (eredményszövegek en/de, 21 kérdőív), 10.49 (számok és verzió egy forrásból), 10.50 (mentés-biztonság), 10.51 (olvashatósági beállítások), 10.52 (frissítésértesítő, CSV-export), 10.53 (krízisblokk-lefedettség), 10.54 (dizájn gyors javítások), 10.55 (terapeutamód kontraszt, ugrás a tartalomra).
+- Az `app.mjs` keretét a beolvasztott ágak együtt túllépték; a kiadás ezt külön lazítja (lásd lent).
+
 ## 10.47 – Fordítás: „cases” prose-csoport en és de nyelven (2026-12-16)
 
 - **Fordítás:** a „cases” csoport (esettanulmány-jellegű, fiktív helyzetek, kérdések és mondatok) 956/956 szövege, 8008/8008 szó angolul és németül (`content/i18n/en/prose/cases.json`, `content/i18n/de/prose/cases.json`). A kulcsok a magyar forrás szövegei, a forrás nem változott.

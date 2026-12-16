@@ -1,22 +1,8 @@
-const cacheName='psyche-static-0ce48defeeaf'
-
-const cacheName='psyche-static-5902b63e904f'const assets=[
-
-const cacheName='psyche-static-27964e1568db'
-const assets=[  "./",
-
-const cacheName='psyche-static-285a6a81c2c2'
-
-const cacheName='psyche-static-dab043abbc89'const assets=[
-  "./",  "./index.html",
-
-const cacheName='psyche-static-c805f172a024'
-
-const cacheName='psyche-static-035d91bd266a'const assets=[
-
-const cacheName='psyche-static-c91feab98481'
-const assets=[  "./",
-  "./index.html",  "./style.css",
+const cacheName='psyche-static-5221b99e8dea'
+const assets=[
+  "./",
+  "./index.html",
+  "./style.css",
   "./psyche.svg",
   "./manifest.webmanifest",
   "./icon-192.png",
@@ -30,14 +16,9 @@ const assets=[  "./",
   "./src/features/series.mjs",
   "./src/features/reminders.mjs",
   "./src/features/audit-page.mjs",
-  "./read-boot.js",
-  "./src/features/read-prefs.mjs",
   "./src/features/use-intro.mjs",
   "./src/features/use-views.mjs",
-  "./src/features/update-notice.mjs",
-  "./src/features/csv-export.mjs",
-
-  "./src/features/backup-safety.mjs",  "./src/generated/audit-public.mjs",
+  "./src/generated/audit-public.mjs",
   "./src/features/therapist.mjs",
   "./src/features/reader.mjs",
   "./src/core/progress.mjs",
@@ -182,15 +163,18 @@ const assets=[  "./",
   "./content/munka.mjs",
   "./content/eroforras.mjs",
   "./content/szokasok.mjs",
-  "./content/special.mjs"
+  "./content/special.mjs",
+  "./src/features/update-notice.mjs",
+  "./src/features/csv-export.mjs",
+  "./src/features/backup-safety.mjs",
+  "./read-boot.js",
+  "./src/features/read-prefs.mjs"
 ]
 const urls=new Set(assets.map(p=>new URL(p,self.registration.scope).href))
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const cache=await caches.open(cacheName)
  await cache.addAll(assets.map(p=>new Request(new URL(p,self.registration.scope),{cache:'reload'})))
 })()))
-// az új változat csak a felhasználó gombnyomására lép életbe (nincs automatikus átvétel), így kitöltés közben nem frissül az oldal
-self.addEventListener('message',e=>{if(e.data&&e.data.type==='SKIP_WAITING')self.skipWaiting()})
 self.addEventListener('activate',e=>e.waitUntil((async()=>{
  for(const key of await caches.keys())if(key.startsWith('psyche-static-')&&key!==cacheName)await caches.delete(key)
  await self.clients.claim()
