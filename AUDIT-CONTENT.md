@@ -41,15 +41,15 @@ Forrásjegyzék: 674 forrás, ebből ellenőrzött: 673. A forrásellenőrzés l
 | Kötődési elkerülés (`ecr.avd`) | ECR-R | A | mintafejezet | nincs | 192 | 1395 | 3182 | 16 | 2943 | 8.9 | 15/15 | 3 | 4 | 7 | igen | 2026-12-15 |
 | Sebezhető gyermek (`smi.vuln`) | SMI | A | mintafejezet | nincs | 169 | 1580 | 3150 | 16 | 2949 | 7 | 15/15 | 3 | 4 | 14 | igen | 2026-12-15 |
 | Dühös gyermek (`smi.angry`) | SMI | A | mintafejezet | nincs | 158 | 1718 | 3369 | 17 | 3098 | 8.9 | 15/15 | 3 | 4 | 15 | igen | 2026-12-15 |
-| Impulzív gyermek (`smi.impulsive`) | SMI | A | mintafejezet | nincs | 206 | 1423 | 3224 | 17 | 3043 | 6.5 | 15/15 | 3 | 4 | 10 | igen | 2026-12-15 |
+| Impulzív gyermek (`smi.impulsive`) | SMI | A | mintafejezet | nincs | 206 | 1423 | 3224 | 17 | 3043 | 6.5 | 15/15 | 3 | 4 | 10 | igen | 2026-12-16 |
 | Boldog gyermek (`smi.happy`) | SMI | A | mintafejezet | nincs | 174 | 1481 | 3327 | 17 | 3092 | 7.8 | 15/15 | 3 | 4 | 13 | igen | 2026-12-15 |
-| Alávető (`smi.compliant`) | SMI | A | mintafejezet | nincs | 163 | 1259 | 3354 | 17 | 3120 | 7.7 | 15/15 | 3 | 4 | 12 | igen | 2026-12-15 |
+| Alávető (`smi.compliant`) | SMI | A | mintafejezet | nincs | 163 | 1259 | 3354 | 17 | 3120 | 7.7 | 15/15 | 3 | 4 | 12 | igen | 2026-12-16 |
 | Elszakadó védő (`smi.detached`) | SMI | A | mintafejezet | nincs | 203 | 1336 | 3209 | 17 | 3008 | 7.4 | 15/15 | 3 | 4 | 10 | igen | 2026-12-15 |
 | Elterelő öncsillapító (`smi.soother`) | SMI | A | mintafejezet | nincs | 189 | 1834 | 3697 | 19 | 3446 | 7.7 | 15/15 | 3 | 4 | 12 | igen | 2026-12-15 |
-| Túlkompenzáló önfelfújó (`smi.grandiose`) | SMI | A | mintafejezet | nincs | 178 | 1632 | 3637 | 19 | 3432 | 6.6 | 15/15 | 3 | 4 | 17 | igen | 2026-12-15 |
+| Túlkompenzáló önfelfújó (`smi.grandiose`) | SMI | A | mintafejezet | nincs | 178 | 1632 | 3637 | 19 | 3432 | 6.6 | 15/15 | 3 | 4 | 17 | igen | 2026-12-16 |
 | Támadó (`smi.bully`) | SMI | A | mintafejezet | nincs | 183 | 1778 | 3500 | 18 | 3250 | 8.1 | 15/15 | 3 | 4 | 11 | igen | 2026-12-15 |
 | Büntető szülő (`smi.punitive`) | SMI | A | mintafejezet | nincs | 204 | 1355 | 3433 | 18 | 3157 | 8.8 | 15/15 | 3 | 4 | 10 | igen | 2026-12-15 |
-| Követelő szülő (`smi.demanding`) | SMI | A | mintafejezet | nincs | 163 | 1217 | 3143 | 16 | 2928 | 7.3 | 15/15 | 3 | 4 | 10 | igen | 2026-12-15 |
+| Követelő szülő (`smi.demanding`) | SMI | A | mintafejezet | nincs | 163 | 1217 | 3143 | 16 | 2928 | 7.3 | 15/15 | 3 | 4 | 10 | igen | 2026-12-16 |
 | Egészséges felnőtt (`smi.healthy`) | SMI | A | mintafejezet | nincs | 190 | 1475 | 3046 | 16 | 2813 | 8.9 | 15/15 | 3 | 4 | 12 | igen | 2026-12-15 |
 | Bölcs felnőtt (`smi.wise`) | SMI | A | mintafejezet | nincs | 187 | 1498 | 3528 | 18 | 3324 | 6.6 | 15/15 | 3 | 4 | 12 | igen | 2026-12-15 |
 | TAS-20 összpontszám (`tas.total`) | TAS-20 | C | mintafejezet | nincs | 138 | 670 | 1534 | 8 | 1419 | 9 | 15/15 | 3 | 4 | 6 | igen | 2026-12-15 |
@@ -185,12 +185,12 @@ Forrásjegyzék: 674 forrás, ebből ellenőrzött: 673. A forrásellenőrzés l
 | Célirányos működés (`ders.goals`) | DERS-SF | A | mintafejezet | nincs | 164 | 1281 | 3087 | 16 | 2860 | 8.4 | 15/15 | 3 | 4 | 16 | igen | 2026-12-15 |
 | Érzelmi tudatosság hiánya (`ders.aware`) | DERS-SF | A | mintafejezet | nincs | 160 | 1727 | 3530 | 18 | 3311 | 7.3 | 15/15 | 3 | 4 | 18 | igen | 2026-12-15 |
 | Érzelmi tisztánlátás hiánya (`ders.clarity`) | DERS-SF | A | mintafejezet | nincs | 171 | 1561 | 3286 | 17 | 3039 | 8.4 | 15/15 | 3 | 4 | 24 | igen | 2026-12-15 |
-| Önegyüttérzés (átlag) (`scs.total`) | SCS-SF | A | mintafejezet | nincs | 174 | 1741 | 3941 | 20 | 3622 | 9.7 | 15/15 | 3 | 4 | 16 | igen | 2026-12-15 |
+| Önegyüttérzés (átlag) (`scs.total`) | SCS-SF | A | mintafejezet | nincs | 174 | 1741 | 3941 | 20 | 3622 | 9.7 | 15/15 | 3 | 4 | 16 | igen | 2026-12-16 |
 | Önkedvesség (`scs.SK`) | SCS-SF | A | mintafejezet | nincs | 167 | 1374 | 3544 | 18 | 3308 | 7.8 | 15/15 | 3 | 4 | 13 | igen | 2026-12-16 |
 | Önítélkezés (nyers) (`scs.SJ`) | SCS-SF | A | mintafejezet | nincs | 156 | 1384 | 3493 | 18 | 3279 | 7.1 | 15/15 | 3 | 4 | 12 | igen | 2026-12-16 |
 | Közös emberi tapasztalat (`scs.CH`) | SCS-SF | A | mintafejezet | nincs | 155 | 1590 | 3690 | 19 | 3422 | 8.6 | 15/15 | 3 | 4 | 12 | igen | 2026-12-15 |
 | Elszigeteltség (nyers) (`scs.IS`) | SCS-SF | A | mintafejezet | nincs | 170 | 1503 | 3421 | 18 | 3191 | 8.1 | 15/15 | 3 | 4 | 14 | igen | 2026-12-15 |
-| Tudatos jelenlét (`scs.MI`) | SCS-SF | A | mintafejezet | nincs | 215 | 1627 | 3817 | 20 | 3553 | 7.9 | 15/15 | 3 | 4 | 19 | igen | 2026-12-15 |
+| Tudatos jelenlét (`scs.MI`) | SCS-SF | A | mintafejezet | nincs | 215 | 1627 | 3817 | 20 | 3553 | 7.9 | 15/15 | 3 | 4 | 19 | igen | 2026-12-16 |
 | Túlazonosulás (nyers) (`scs.OI`) | SCS-SF | A | mintafejezet | nincs | 173 | 1440 | 3563 | 18 | 3323 | 7.7 | 15/15 | 3 | 4 | 16 | igen | 2026-12-15 |
 | Érzelmi evés (`tfeq.EE`) | TFEQ-R18 | B | mintafejezet | nincs | 123 | 839 | 1791 | 9 | 1657 | 8.8 | 15/15 | 3 | 4 | 10 | igen | 2026-12-15 |
 | Kontrollálatlan evés (`tfeq.UE`) | TFEQ-R18 | B | mintafejezet | nincs | 125 | 832 | 1798 | 9 | 1665 | 8.2 | 15/15 | 3 | 4 | 9 | igen | 2026-12-15 |
@@ -267,7 +267,7 @@ Forrásjegyzék: 674 forrás, ebből ellenőrzött: 673. A forrásellenőrzés l
 | Szorongás (`kotodes.anx`) | Kötődési mélytérkép | A | mintafejezet | nincs | 207 | 1449 | 4305 | 22 | 4053 | 6.8 | 15/15 | 3 | 4 | 10 | igen | 2026-12-15 |
 | Elkerülés (`kotodes.avo`) | Kötődési mélytérkép | A | mintafejezet | nincs | 185 | 1236 | 3594 | 18 | 3328 | 8.2 | 15/15 | 3 | 4 | 10 | igen | 2026-12-15 |
 | Érzelmi Depriváció (`ysq.ed`) | YSQ-L | A | mintafejezet | nincs | 158 | 1069 | 3183 | 16 | 3020 | 5.9 | 15/15 | 3 | 4 | 8 | igen | 2026-12-16 |
-| Elhagyatottság / Instabilitás (`ysq.ab`) | YSQ-L | A | mintafejezet | nincs | 167 | 1040 | 3002 | 16 | 2767 | 8.5 | 15/15 | 3 | 4 | 9 | igen | 2026-12-15 |
+| Elhagyatottság / Instabilitás (`ysq.ab`) | YSQ-L | A | mintafejezet | nincs | 167 | 1040 | 3002 | 16 | 2767 | 8.5 | 15/15 | 3 | 4 | 9 | igen | 2026-12-16 |
 | Bizalmatlanság / Abúzus (`ysq.ma`) | YSQ-L | A | mintafejezet | nincs | 153 | 954 | 3022 | 16 | 2792 | 8.2 | 15/15 | 3 | 4 | 8 | igen | 2026-12-16 |
 | Társas Izoláció (`ysq.si`) | YSQ-L | A | mintafejezet | nincs | 156 | 1018 | 3017 | 16 | 2784 | 8.4 | 15/15 | 3 | 4 | 10 | igen | 2026-12-16 |
 | Fogyatékosság / Szégyen (`ysq.ds`) | YSQ-L | A | mintafejezet | nincs | 152 | 1075 | 3027 | 16 | 2785 | 8.8 | 15/15 | 3 | 4 | 9 | igen | 2026-12-16 |

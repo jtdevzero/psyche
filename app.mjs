@@ -602,7 +602,8 @@ function reports(){
   payload=rows.filter(x=>picked.has(x.time)).map(x=>({id:x.id,title:C[x.id].title,date:new Date(x.time).toISOString(),summary:x.h||'',scales:Object.entries(x.d).map(([key,[name,value,min,max]])=>({key,name,value,min,max}))}))
   $('#selected').textContent=payload.length+' mérés kijelölve'
   $('#pdf').disabled=$('#json').disabled=!payload.length
-  $('#report').innerHTML=payload.length?reportBook(payload,$('#maskReport').checked):'<p>Jelölj ki egy mérést az előnézethez.</p>'
+  const kindsByDate=new Map(rows.filter(x=>picked.has(x.time)).map(x=>[new Date(x.time).toISOString(),crisisKindsOfRow(x)]))
+  $('#report').innerHTML=payload.length?reportBook(payload,$('#maskReport').checked,x=>kindsByDate.get(x.date)||[]):'<p>Jelölj ki egy mérést az előnézethez.</p>'
  }
  function choices(){
   const id=$('#scope').value
