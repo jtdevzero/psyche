@@ -18,12 +18,11 @@ import {dueReminders,remindersHtml,remindersPage,reminderPrefs,setReminderPrefs,
 import {auditPage} from './src/features/audit-page.mjs'
 import {auditPublic} from './src/generated/audit-public.mjs'
 import {seal,unpack,mergeProfile,migrate7} from './backup.mjs'
-import {crisisKinds,crisisKindsOfRow,crisisBlock} from './src/features/crisis.mjs'
+import {crisisKinds,crisisKindsOfRow,crisisBlock,loadCrisisLang} from './src/features/crisis.mjs'
 import {tests} from './engine.mjs'
 import {therapistView} from './src/features/therapist.mjs'
 import {thTaskView} from './src/features/therapist-task.mjs'
 import {ensureTest,i18nLang} from './loader.mjs'
-import {startDomTranslation} from './src/core/i18n-dom.mjs'
 import {setChapterLang,getChapter,hasChapter,loadChapter} from './src/features/chapter.mjs'
 import {chapterIndex,chapterVersion} from './src/generated/chapters.mjs'
 import {prefetchLanguage} from './src/core/lang-cache.mjs'
@@ -193,7 +192,9 @@ try{start7=localStorage.getItem('psyche-theme7')||({true:'obsidian',false:'porce
 applyTheme7(start7)
 document.documentElement.lang=i18nLang
 await setChapterLang(i18nLang)
-startDomTranslation(i18nLang,document.body)
+await loadCrisisLang()
+// a futásidejű fordító csak en/de nyelven töltődik (indulási keret); magyarul és file: alatt nem kell
+if(i18nLang!=='hu'&&location.protocol!=='file:')import('./src/core/i18n-dom.mjs').then(m=>m.startDomTranslation(i18nLang,document.body)).catch(()=>{})
 $('#mode').onclick=()=>{
  const order=['porcelain','obsidian','aurora']
  theme7(order[(order.indexOf(document.body.dataset.theme)+1)%3])
@@ -273,7 +274,7 @@ function previewTest(id){
  `<p>${answers.length?'A megválaszolt tételek még nem adnak külön skálaértéket. Az alábbi számok a kiválasztott válaszok gyakoriságát mutatják.':'Az első válasz után itt követheted az eredményed.'}</p>`}
  ${id!=='ysq'?bookFold(id):'<a class="readChip" href="#read/ysq/ed">Mind a 19 séma →</a>'}
  ${counts.length?`<details ${!groups.length&&!full?'open':''}><summary>Válaszok eloszlása</summary>${counts.map(([label,n])=>`<div class="scoreline"><span>${clean(label)}</span><strong>${n} ×</strong></div>`).join('')}</details>
- <details><summary>Válaszok átnézése és módosítása</summary>${answers.map(x=>`<button class="reviewitem" data-edit="${x.n}">${x.n}. ${clean(x.text)}<br><span class="tag">${clean(x.label)} · Módosítás</span></button>`).join('')}</details>`:''}
+ <details><summary>Válaszok átnézése és módosítása</summary>${answers.map(x=>`<button class="reviewitem" data-edit="${x.n}">${x.n}. ${clean(x.text)}<br><span class="tag">${clean(x.label)} · <span>Módosítás</span></span></button>`).join('')}</details>`:''}
  <p>${clean(C[id].limit)}</p><a class="tag" href="#test/${id}">← Vissza a kitöltéshez</a>`)
  const back=pos=>{d.pos=pos;save();location.hash='test/'+id}
  if(left)$('#resume').onclick=()=>back(t.items.findIndex(i=>d.a[i.n]==null))

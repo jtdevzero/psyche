@@ -25,7 +25,7 @@ try{
  const cached=await page.evaluate(async()=>{const out=[];for(const k of await caches.keys())for(const r of await (await caches.open(k)).keys())out.push(new URL(r.url).pathname);return out})
  const insts=[...new Set(Object.values(chapterIndex).map(c=>c.instrument))]
  for(const i of insts)assert.ok(cached.includes('/src/generated/ch-en-'+i+'.mjs'),'gyorsítótárban: ch-en-'+i)
- assert.ok(cached.includes('/content/i18n/en/ui.json'))
+ assert.ok(cached.includes('/content/i18n/en/ui.json'));assert.ok(cached.includes('/content/i18n/en/results.json'));assert.ok(cached.includes('/src/features/crisis-i18n.mjs'))
  assert.ok(!cached.some(p=>/ch-de-/.test(p)),'a német szöveg nincs letöltve, amíg nem kell')
  // 3. angol fejezet offline
  await ctx.setOffline(true)

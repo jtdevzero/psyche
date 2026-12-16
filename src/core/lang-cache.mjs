@@ -2,6 +2,8 @@
 // a service worker (sw.js) a válaszokat a verziózott gyorsítótárba teszi. Nincs adatküldés, csak a saját fájljaink letöltése.
 export const langFiles=(lang,instruments,testIds)=>lang==='hu'?[]:[
   './content/i18n/'+lang+'/ui.json',
+  './content/i18n/'+lang+'/results.json',
+  './src/features/crisis-i18n.mjs',
   ...instruments.map(i=>'./src/generated/ch-'+lang+'-'+i+'.mjs'),
   ...testIds.map(i=>'./content/i18n/'+lang+'/tests/'+i+'.json')
 ]

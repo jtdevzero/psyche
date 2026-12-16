@@ -8,8 +8,24 @@ A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnapló
 - **Üres és hibaállapotok:** új `src/ui/states.mjs` (13 állapot: nincs napló, idővonal, mérés, találat, cél, félbehagyott kérdőív, ismételt mérés · hibás import, sikertelen visszaállítás, hiányzó csomag/hálózat nélküli állapot, lezárt profil, helyi tár, nézet). Mindegyik: mi történt + következő lépés, semleges felület, nincs figyelmeztető szín; hibánál `role="alert"`, üresnél `role="status"`. Cserélt ad hoc szövegek: könyvtár- és tudástár-keresés, előzmények, napló, célok, idővonal, olvasó-hiba, kérdőív-, terapeutamód- és feladat-megnyitási hiba, mentés-importhibák és visszaállítási hiba (`#stateSlot`), zárolt profil.
 - **Felület:** 52 új hu+en+de szöveg (`content/i18n/*/ui.json`, 120/120).
 - **Tesztek:** új `tests/states-test.mjs` (szerkezet, escape, fordítás, elrendezés mind a 59 kérdőívre), `tests/browser-states-test.mjs` (üres profil négy nézeten, nincs találat, hiányzó fejezetcsomag, hibás import, eredménysablon, en nyelv, konzolhiba nélkül); az `escape-fuzz-test` a `#stateSlot` szövegét is olvassa.
-- **Teljesítmény:** indulás 523 KB gzip, 64 kérés (keret: gzip 520 → 524 KB, kérés 64). Az emelés oka az új komponens, az eredménysablon és a CSS (+4 KB gzip). Következő lépés: a sablon és a ritka hibaállapotok lusta betöltése.
+- **Teljesítmény:** a keret változatlan (520 KB gzip, 64 kérés); mért indulás: 501 KB gzip, 63 kérés.
 - **Nem ellenőrzött:** képernyőolvasós kipróbálás; a mondatok szakmai átnézése; az en/de fordítás anyanyelvi átnézése. A számokkal és skálanévvel összefűzött első mondat részei (skálanév, érték) magyar/eredeti maradnak.
+## 10.42 – Teljesítménytartalék (2026-12-16)
+
+- **Betűtípus:** a DM Sans változó betűtípus (`dm-sans.ttf`, 240 KB) helyett `dm-sans.woff2` (89 KB): ugyanaz a glifkészlet és a két változó tengely (opsz, wght), veszteségmentes átalakítás (fontTools, WOFF2). Az induláskor mért gzip-bájt ~519 KB-ról ~498 KB-ra csökkent (a keret változatlan: 520 KB, 64 kérés). A kérések száma nem változott.
+- Követés: `style.css` @font-face, `sw.js` asset-lista, `bundle.mjs` (data:font/woff2), `serve.mjs` és a tesztkiszolgálók MIME-táblái, `tools/check-live.mjs`.
+- Funkció, mentés, pontozás nem változott.
+
+## 10.25 – Eredményszövegek angolul és németül (2026-12-16)
+
+- **Eredményoldalak:** új `content/i18n/<nyelv>/results.json` szótár (kulcs = magyar szöveg, `{n}` minta), a futásidejű DOM-fordító a felületi szótár mellett ezt is használja; a tizedes vesszős szám egy `{n}`, angolul ponttal; a dátum angolul és németül számokból áll. Hiányzó fordításnál magyar a tartalék, a bundle magyar marad.
+- **Gyűjtés:** `tools/i18n-harvest-results.mjs` fiktív válaszkészletekből (10 minta/kérdőív, részeredmény, profil, összehasonlítás) 4278 magyar eredményszöveget gyűjt; az `audit/i18n-results.json` kérdőívenként tárolja, mely szövegek tartoznak hozzá.
+- **Lefedettség (`node tools/i18n-check.mjs`):** 16/59 kérdőív eredményszövege teljes mindkét nyelven (PHQ-9, GAD-7, YSQ, Big Five, AUDIT, WHO-5, PSS-10, RSES, SWLS, GSE, UCLA, SCI, Epworth, LOT-R, BRS, MAAS); az általános oldalak (előzmények, összehasonlítás, riport) 205/205; összesen en 1045, de 1047 a 2922 szövegből.
+- **Krízisblokk:** kétnyelvű, a 116-123 „(Hungary)” / „(Ungarn)” jelöléssel, a 112 és „helyi segélyhívó (az EU-ban 112)” mondattal; módszer sehol; a blokk egyik nyelven sem kapcsolható ki, a pontozás és a küszöbök nem változtak.
+- **Hiba javítva:** az azonos szövegű fordítás végtelen DOM-frissítési hurkot okozott volna; a mezők `placeholder` és `aria-label` tulajdonsága is fordítódik.
+- **Nem fordított:** a további 43 kérdőív eredményszövege (a lista az `i18n-check` kimenetén), tudástár, esszék.
+- **Nem ellenőrzött:** anyanyelvi és szakmai átnézés; a szövegek gépi támogatással készült, nem validált fordítások.
+- **Tesztek:** `tests/result-i18n-test.mjs`, `tests/browser-result-i18n-test.mjs`, `tools/i18n-check.mjs --strict`.
 
 ## 10.19 – Eredmény és idősor (2026-12-16)
 
