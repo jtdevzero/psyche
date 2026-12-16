@@ -112,6 +112,12 @@ export function createSettings(ctx){
    main.inert=ctx.stale
   }
  }
+ // 10.51 · olvashatóság: lusta modul, eszközszintű beállítás (nem a mentésben)
+ function readPrefsMount(){
+  const host=document.createElement('div');host.id='readPrefs';main.querySelector('.panel')?.append(host)
+  const u=globalThis.psycheUse??={}
+  ;(u.readPrefs?Promise.resolve():import('./read-prefs.mjs')).then(()=>u.readPrefs(host)).catch(()=>host.remove())
+ }
  function settings(){
   panel(`<h2>Saját adatok</h2><h3>Nyelv · Language · Sprache</h3><div class="tools" role="group" aria-label="Nyelv">${[['hu','Magyar'],['en','English'],['de','Deutsch']].map(([c,n])=>`<button class="btn" data-lang="${c}" aria-pressed="${c===i18nLang}">${n}</button>`).join('')}</div><p>Az angol és a német változat fokozatosan készül: a kérdőívek szövegei fordítottak, a többi rész egyelőre magyarul jelenik meg. A fordítások helyiek és nem validáltak.</p>${privacy()}<p>A PSYCHE ezen a böngészőn tárolja a félbehagyott válaszokat, a kész mérések pontszámait, a célokat és a naplót. A kitöltés végén a tételes válaszokat eldobja. A régi oldal mentéseihez nem nyúl.</p>
   <section id="bkSafe" class="taskBox"></section>
@@ -121,6 +127,7 @@ export function createSettings(ctx){
   privacyEvents()
   const u50=globalThis.psycheUse??={}
   ;(u50.backupSafety?Promise.resolve():import('./backup-safety.mjs')).then(()=>{if($('#bkSafe'))u50.backupSafety(ctx,$('#bkSafe'))}).catch(()=>{})
+  readPrefsMount()
   document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{try{localStorage.setItem('psyche-lang',b.dataset.lang)}catch{};location.reload()})
   $('#export').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({version:1,...ctx.state},null,2)],{type:'application/json'}));a.download='psyche.json';a.click();markBackup(ctx.temporary,slot);setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
   $('#erase').onclick=()=>{if(confirm('Végleg törlöd az összes PSYCHE-mérést, félbehagyott választ és jegyzetet?')){ctx.state=empty();if(!ctx.temporary)rememberHub(null);save().then(ok=>{settings();$('#msg').textContent=ok||ctx.temporary?'A munkamenetet kiürítettük.':'A törlés nem menthető.'})}}

@@ -5,7 +5,8 @@ import {startServer,launch} from './lib-browser.mjs'
 import {measure} from '../tools/perf-measure.mjs'
 const KB=1024
 // 10.19: startRequests 62 → 64: az eredmény-extrák, profilkártya, idősor, emlékeztetők és auditoldal külön modul (+1 mért kérés, 1 tartalék). Következő lépés: az auditoldal lusta betöltése.
-const BUDGET={startRawKB:1450,startGzipKB:520,startRequests:64,chapterExtraKB:700,startMs:6000,chapterMs:8000}
+// 10.51: startRequests 64 → 65: a korai olvashatósági szkript (read-boot.js, 0,9 KB) külső fájl, mert a CSP-ben nincs inline szkript (tests/escape-fuzz-test.mjs); villanás nélküli alkalmazáshoz a megjelenítés előtt kell futnia, lusta betöltés nem jó.
+const BUDGET={startRawKB:1450,startGzipKB:520,startRequests:65,chapterExtraKB:700,startMs:6000,chapterMs:8000}
 const srv=await startServer(),browser=await launch()
 try{
  const start=await measure(srv.url,'#today',browser,{wait:'.welcome'})

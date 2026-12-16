@@ -2641,5 +2641,20 @@
  "IUS-12 · Bizonytalanságtűrés · ellenőrzésre vár": "IUS-12 · Intolerance of uncertainty · awaiting verification",
  "Kedvenc · IUS-12 · Bizonytalanságtűrés": "Favorite · IUS-12 · Intolerance of uncertainty",
  "ECR-RS · Kötődés kapcsolatonként · ellenőrzésre vár": "ECR-RS · Attachment by relationship · awaiting verification",
- "Kedvenc · ECR-RS · Kötődés kapcsolatonként": "Favorite · ECR-RS · Attachment by relationship"
+ "Kedvenc · ECR-RS · Kötődés kapcsolatonként": "Favorite · ECR-RS · Attachment by relationship",
+ "Olvashatóság": "Readability",
+ "Betűméret, sorköz és kontraszt. Csak ezen az eszközön érvényes, nem kerül a mentésbe.": "Text size, line spacing and contrast. Applies to this device only and is not part of your backup.",
+ "Betűméret": "Text size",
+ "Sorköz": "Line spacing",
+ "Nagy kontraszt": "High contrast",
+ "Normál": "Normal",
+ "Tágas": "Spacious",
+ "Nagyon tágas": "Extra spacious",
+ "Rendszer szerint": "Follow system",
+ "Be": "On",
+ "Ki": "Off",
+ "Alapértékek": "Defaults",
+ "100%": "100%",
+ "115%": "115%",
+ "130%": "130%"
 }

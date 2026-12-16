@@ -58,6 +58,17 @@ A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnapló
 - **Teszt:** új `tests/consistency-test.mjs`: elbukik, ha dokumentációban vagy felületi kódban beégetett kérdőív-, skála-, szócikk- vagy kiadásszám eltér a katalógustól, az audittól vagy a `VERSION`-től.
 - Nincs mentésformátum-, pontozás- vagy tartalomváltozás. Az `app.mjs` 102 090 bájtról 102 211 bájtra változott (keret: 102 400).
 
+## 10.51 – Olvashatóság: betűméret, sorköz, nagy kontraszt (2026-12-16)
+
+- **Beállítások:** a Beállításokban új „Olvashatóság” szakasz: betűméret 100 / 115 / 130%, sorköz (normál, tágas, nagyon tágas), nagy kontraszt (rendszer szerint, be, ki). Minden gomb legalább 44×44 px. hu/en/de felirat (`i18n-check --strict` 130/130).
+- **Tárolás:** eszközszintű `localStorage` kulcs (`psyche-read51`), nem része a mentésnek; mentési kulcs vagy formátum nem változott.
+- **Villanásmentes alkalmazás:** külső, CSP-barát `read-boot.js` a `<head>`-ben (nincs inline szkript); a `<html>` elem `data-fs`, `data-lh`, `data-hc` attribútumait a megjelenítés előtt állítja, és figyeli a `prefers-contrast: more` változását. Az önálló `PSYCHE.html`-ben a szkript hash-e a bundle CSP-jébe kerül.
+- **CSS:** a nagyítás a `main` és a lábléc `zoom` tulajdonsága (az elrendezés újraszámolódik, nincs vízszintes túlcsordulás), tartalék `@supports not (zoom:1)`; nagy kontraszt tokenek mindkét témafamíliában; `@media(forced-colors:active)` ág (rendszerszínek, a krízisblokk kerete és a sávminták megmaradnak). A fejléc- és fülgombok 42 px-ről 44 px-re nőttek.
+- **Kontrasztmérés:** a `tools/contrast-check.mjs` három új móddal bővült (porcelain, obsidian, aurora + nagy kontraszt); a `tests/contrast-test.mjs` a nagy kontraszt módban AAA-t (7:1) vár a szövegre és a krízisblokkra.
+- **Technika:** új lusta modul `src/features/read-prefs.mjs` (a Beállításokból töltődik, `globalThis.psycheUse.readPrefs`); az `app.mjs` mérete változatlan. `bundle.mjs` és `sw.js` listája frissítve.
+- **Teljesítménykeret:** a kérés-keret 64-ről 65-re nőtt (a `read-boot.js` külön fájl, 969 bájt; a megjelenítés előtt kell futnia, és a CSP nem enged inline szkriptet); a gzip-keret változatlan 520 KB (mért indulás: 513 KB gzip).
+- **Tesztek:** új `tests/read-boot-test.mjs` (Node) és `tests/browser-readprefs-test.mjs` (Playwright, `lib-server`); az axe-teszt két nagy kontraszt-futással bővült.
+
 ## 10.40 – Használat: bevezető, haladás, globális keresés (2026-12-16)
 
 - **Bevezető:** első indításkor a kezdőlapon (`#today`) egy rövid, kihagyható, 4 lépéses kártya: mi ez, az adat nálad marad, ez nem diagnózis, segítség (116-123, 112) és hol kezdj. Csak akkor jelenik meg, ha a profil üres (nincs mérés, jegyzet, piszkozat). Újranyitható a Beállításokból és a „Továbbiak” oldalról (`#intro`).

@@ -2641,5 +2641,20 @@
  "IUS-12 · Bizonytalanságtűrés · ellenőrzésre vár": "IUS-12 · Bizonytalanságtűrés · ellenőrzésre vár",
  "Kedvenc · IUS-12 · Bizonytalanságtűrés": "Kedvenc · IUS-12 · Bizonytalanságtűrés",
  "ECR-RS · Kötődés kapcsolatonként · ellenőrzésre vár": "ECR-RS · Kötődés kapcsolatonként · ellenőrzésre vár",
- "Kedvenc · ECR-RS · Kötődés kapcsolatonként": "Kedvenc · ECR-RS · Kötődés kapcsolatonként"
+ "Kedvenc · ECR-RS · Kötődés kapcsolatonként": "Kedvenc · ECR-RS · Kötődés kapcsolatonként",
+ "Olvashatóság": "Olvashatóság",
+ "Betűméret, sorköz és kontraszt. Csak ezen az eszközön érvényes, nem kerül a mentésbe.": "Betűméret, sorköz és kontraszt. Csak ezen az eszközön érvényes, nem kerül a mentésbe.",
+ "Betűméret": "Betűméret",
+ "Sorköz": "Sorköz",
+ "Nagy kontraszt": "Nagy kontraszt",
+ "Normál": "Normál",
+ "Tágas": "Tágas",
+ "Nagyon tágas": "Nagyon tágas",
+ "Rendszer szerint": "Rendszer szerint",
+ "Be": "Be",
+ "Ki": "Ki",
+ "Alapértékek": "Alapértékek",
+ "100%": "100%",
+ "115%": "115%",
+ "130%": "130%"
 }

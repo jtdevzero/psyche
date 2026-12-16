@@ -2641,5 +2641,20 @@
  "IUS-12 · Bizonytalanságtűrés · ellenőrzésre vár": "IUS-12 · Intoleranz gegenüber Unsicherheit · Prüfung steht aus",
  "Kedvenc · IUS-12 · Bizonytalanságtűrés": "Favorit · IUS-12 · Intoleranz gegenüber Unsicherheit",
  "ECR-RS · Kötődés kapcsolatonként · ellenőrzésre vár": "ECR-RS · Bindung je Beziehung · Prüfung steht aus",
- "Kedvenc · ECR-RS · Kötődés kapcsolatonként": "Favorit · ECR-RS · Bindung je Beziehung"
+ "Kedvenc · ECR-RS · Kötődés kapcsolatonként": "Favorit · ECR-RS · Bindung je Beziehung",
+ "Olvashatóság": "Lesbarkeit",
+ "Betűméret, sorköz és kontraszt. Csak ezen az eszközön érvényes, nem kerül a mentésbe.": "Schriftgröße, Zeilenabstand und Kontrast. Gilt nur auf diesem Gerät und ist nicht Teil der Sicherung.",
+ "Betűméret": "Schriftgröße",
+ "Sorköz": "Zeilenabstand",
+ "Nagy kontraszt": "Hoher Kontrast",
+ "Normál": "Normal",
+ "Tágas": "Weit",
+ "Nagyon tágas": "Sehr weit",
+ "Rendszer szerint": "Wie System",
+ "Be": "An",
+ "Ki": "Aus",
+ "Alapértékek": "Standardwerte",
+ "100%": "100%",
+ "115%": "115%",
+ "130%": "130%"
 }

@@ -158,7 +158,7 @@ main :is(.row,.tools)>*{max-width:100%;min-width:0;overflow-wrap:anywhere}
 }
 @media screen and (max-width:760px){
 header .wrap{padding:10px 0}header nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));width:100%;gap:3px;overflow:visible}
-header nav a,header nav a.active,.dark header nav a.active{display:grid;place-items:center;min-height:42px;padding:4px 1px;text-align:center;font-size:clamp(10px,2.7vw,13px);line-height:1.15;overflow-wrap:anywhere;border-radius:12px}
+header nav a,header nav a.active,.dark header nav a.active{display:grid;place-items:center;min-height:44px;padding:4px 1px;text-align:center;font-size:clamp(10px,2.7vw,13px);line-height:1.15;overflow-wrap:anywhere;border-radius:12px}
 main.wrap{width:94%}main :is(.pane,.panel,.card,.taskBox){padding:15px}
 main :is(select,textarea,input){font-size:16px}
 main :is(button,.btn){min-height:44px}
@@ -382,7 +382,7 @@ body main .atlas6 a.btn{background:#ffdfb8;color:#172939}
 .compass6 a:is(:hover,:focus) path{stroke:#fff;stroke-width:2}
 .compass6 a path{transition:stroke .18s,fill-opacity .18s}
 .tabs50{align-items:center;padding-block:.4rem}
-body main .tabs50 a{color:var(--jade6);background:var(--surface);border:var(--rim6);font-size:.93rem;line-height:1.3;min-height:42px;display:inline-flex;align-items:center}
+body main .tabs50 a{color:var(--jade6);background:var(--surface);border:var(--rim6);font-size:.93rem;line-height:1.3;min-height:44px;display:inline-flex;align-items:center}
 body main .tabs50 a:is([aria-current=page],:hover){color:white;background:#176558}
 body .portraitGrid .card{display:flex;flex-direction:column;align-items:stretch}
 .portraitGrid .card progress{height:6px}
@@ -875,3 +875,34 @@ button.chip10.lo10::before{content:"\25BC\A0";content:"\25BC\A0"/""}
 .update52 span{flex:1 1 16rem;min-width:0}
 .update52 button{min-height:44px;min-width:44px}
 @media print{.update52{display:none}}
+/* 10.51 · olvashatóság: a beállítást a read-boot.js a <html> data-fs / data-lh / data-hc attribútumaira írja (villanás nélkül) */
+html[data-fs="115"] :is(main,footer){zoom:1.15}
+html[data-fs="130"] :is(main,footer){zoom:1.3}
+@supports not (zoom:1){html[data-fs="115"] body{font-size:18.4px}html[data-fs="130"] body{font-size:20.8px}}
+html[data-lh="1"]{--rp-lh:1.85}
+html[data-lh="2"]{--rp-lh:2.1}
+html:is([data-lh="1"],[data-lh="2"]) main :is(p,li,dd,dt,blockquote,summary,td,th,label,figcaption,small){line-height:var(--rp-lh)!important}
+html:is([data-lh="1"],[data-lh="2"]) main :is(p,li,dd){max-width:75ch}
+.rp51-g{margin:10px 0}.rp51-g h4{margin:6px 0}.rp51 .tools button{min-height:44px;min-width:44px}.rp51-s{margin-top:14px}
+/* nagy kontraszt: tiszta fekete-fehér tokenek mindkét témafamíliában; a krízisblokk és a sávminták mért arányúak (tools/contrast-check.mjs) */
+html[data-hc=on] body{background:#fff;background-image:none;color:#000;--surface:#fff;--muted:#1c1c1c;--line:#767676;--blue:#0a2f9a;--jade6:#004a38;--gold6:#5e4200;--mist6:#fff;--focus:#000;--crisis-bg:#e9f3ff;--crisis-text:#000;--crisis-link:#00306b;--crisis-edge:#00306b}
+html[data-hc=on] body.dark{background:#000;background-image:none;color:#fff;--surface:#000;--muted:#ececec;--line:#8c8c8c;--blue:#a9d1ff;--jade6:#7ff0d6;--gold6:#ffd98a;--mist6:#000;--focus:#ffe14d;--crisis-bg:#00213d;--crisis-text:#fff;--crisis-link:#b7e0ff;--crisis-edge:#8fd0ff}
+html[data-hc=on] .board10,html[data-hc=on] .board10 [data-dom]{--domt:#000;--dom:#000}
+html[data-hc=on] body.dark .board10,html[data-hc=on] body.dark .board10 [data-dom]{--domt:#fff;--dom:#fff}
+html[data-hc=on] :is(.card,.pane,.panel,.paper,.taskBox,.tile9,.readCard,details,input,select,textarea,button,.btn,.tag){border:2px solid var(--line)!important}
+html[data-hc=on] main a:not(.btn,.tag){text-decoration:underline;text-underline-offset:3px}
+html[data-hc=on] body main :is(button,a).btn,html[data-hc=on] body.dark main :is(button,a).btn{background:#000;color:#fff;border-color:#000!important}
+html[data-hc=on] body.dark main :is(button,a).btn{background:#fff;color:#000;border-color:#fff!important}
+html[data-hc=on] :focus-visible,html[data-hc=on] body main :focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+html[data-hc=on] .crisis{border-width:2px;border-inline-start-width:8px}
+/* Windows nagy kontraszt / kényszerített színek: rendszerszínek, a sávminták és a krízisblokk jelei megmaradnak */
+@media(forced-colors:active){
+ .crisis{border:2px solid CanvasText;border-inline-start:8px solid CanvasText;forced-color-adjust:none;background:Canvas;color:CanvasText}
+ .crisis strong,.crisis a,.crisis h3::before{color:LinkText}
+ .lolli10-rail{forced-color-adjust:none;border:1px solid CanvasText;background:Canvas}
+ .lolli10-rail i{forced-color-adjust:none;background-color:Highlight;--c:Canvas}
+ :focus-visible{outline:3px solid Highlight}
+ button,.btn,.tag,input,select,textarea,.card,.pane{border:1px solid ButtonText}
+ button[aria-pressed=true],.rp51 .btn{outline:2px solid Highlight;outline-offset:-2px}
+}
+@media print{html[data-fs] :is(main,footer){zoom:1}}
