@@ -33,7 +33,7 @@ The bodily side can be sensed quickly. At the harsh voice the shoulders rise, th
 
 The consequences differ too. Five studies by Leary and colleagues (2007) showed that self-compassionate people fell apart less after unpleasant events; in an experiment that induced a self-compassionate outlook, participants acknowledged their own part in what happened without being flooded by negative emotion. In another study, people with low self-compassion underestimated their own performance, seen on video, compared with outside observers.
 
-[kutatás] Breines and Chen (2012) examined in four experiments what happens when someone is given a self-compassionate perspective after a mistake. In the self-compassion group, participants showed a greater willingness to improve their weakness, studied longer after the first failure before a difficult test, and had a stronger intention to make amends after a moral transgression. The control was a condition that strengthened self-esteem, and there was also one in which nothing happened.
+[kutatás] Breines and Chen (2012) examined in four experiments what happens when someone is given a self-compassionate perspective after a mistake. In the self-compassion group, participants showed a greater willingness to improve their weakness, studied longer after the first failure before a difficult test, and had a stronger intention to make amends after a moral transgression. The control was a condition that strengthened self-esteem, and there were also ones with no intervention or only a positive distraction.
 
 [magyarázat] This result goes against the naive fear that kindness softens you. The study was laboratory-based, short-term and run on a university sample: it does not prove that your everyday behaviour develops this way too.
 

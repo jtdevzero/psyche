@@ -827,10 +827,10 @@
    }
   },
   {
-   "sha": "2edf988",
+   "sha": "a9e4620",
    "date": "2026-12-16",
-   "version": "10.26",
-   "title": "10.26 A-szintű források ellenőrzése (1–19. skála): PubMed-egyezés rögzítése, elavult Kaufman-megjegyzés javítva",
+   "version": "10.29",
+   "title": "10.29 Regressziós tesztek: pontozási aranyteszt, sávhatárok, krízismátrix",
    "scales": 248,
    "tiers": {
     "A": {
@@ -854,8 +854,8 @@
    },
    "meetMinimum": 248,
    "coveragePct": 100,
-   "totalWords": 492134,
-   "uniqueWords": 460132,
+   "totalWords": 492112,
+   "uniqueWords": 460110,
    "sharedPctSite": 7.7,
    "ready": 0,
    "sectionsFull": 248,
@@ -880,6 +880,116 @@
      "uiKeys": 2174
     }
    }
+  },
+  {
+   "sha": "4c7cd6d",
+   "date": "2026-12-16",
+   "version": "10.29",
+   "title": "Merge main into feat/10.29-tesztek-pontozas; crisis block in printable report; crisis-matrix test follows report-book module",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3276,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 160,
+     "avgDeep": 1648,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 248,
+   "coveragePct": 100,
+   "totalWords": 492172,
+   "uniqueWords": 460154,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 248,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 673,
+    "mismatched": 0,
+    "notRun": 1
+   },
+   "chaptersWithAllSourcesVerified": 247,
+   "translation": {
+    "huTests": 59,
+    "en": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2249
+    },
+    "de": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2249
+    }
+   }
+  },
+  {
+   "sha": "7781dde",
+   "date": "2026-12-16",
+   "version": "7781dde",
+   "title": "stamp-sw: cache name after report-book change",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3276,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 160,
+     "avgDeep": 1648,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 248,
+   "coveragePct": 100,
+   "totalWords": 492172,
+   "uniqueWords": 460154,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 248,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 673,
+    "mismatched": 0,
+    "notRun": 1
+   },
+   "chaptersWithAllSourcesVerified": 247,
+   "translation": {
+    "huTests": 59,
+    "en": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2249
+    },
+    "de": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2249
+    }
+   }
   }
  ],
  "current": {
@@ -889,7 +999,7 @@
    "A": {
     "scales": 55,
     "meetMinimum": 55,
-    "avgDeep": 3276,
+    "avgDeep": 3277,
     "avgShared": 7.9
    },
    "B": {
@@ -907,8 +1017,8 @@
   },
   "meetMinimum": 248,
   "coveragePct": 100,
-  "totalWords": 492172,
-  "uniqueWords": 460154,
+  "totalWords": 492189,
+  "uniqueWords": 460130,
   "sharedPctSite": 7.7,
   "ready": 0,
   "sectionsFull": 248,

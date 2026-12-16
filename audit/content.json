@@ -8,7 +8,7 @@
    "A": {
     "scales": 55,
     "meetMinimum": 55,
-    "avgDeep": 3276,
+    "avgDeep": 3277,
     "avgShort": 173,
     "avgDetailed": 1256,
     "avgShared": 7.9
@@ -32,8 +32,8 @@
   },
   "ready": 0,
   "sharedPctSite": 7.7,
-  "totalWords": 492172,
-  "uniqueWords": 460154,
+  "totalWords": 492189,
+  "uniqueWords": 460130,
   "sectionsFull": 248,
   "reviewed": 0
  },
@@ -296,11 +296,11 @@
    "structure": "Markdown (content/scales)",
    "words": {
     "short": 206,
-    "detailed": 1426,
-    "deep": 3227,
+    "detailed": 1423,
+    "deep": 3224,
     "essay": 0,
-    "total": 3227,
-    "unique": 3046,
+    "total": 3224,
+    "unique": 3043,
     "readMinutes": 17
    },
    "sharedPct": 6.5,
@@ -421,11 +421,11 @@
    "structure": "Markdown (content/scales)",
    "words": {
     "short": 163,
-    "detailed": 1258,
-    "deep": 3353,
+    "detailed": 1259,
+    "deep": 3354,
     "essay": 0,
-    "total": 3353,
-    "unique": 3119,
+    "total": 3354,
+    "unique": 3120,
     "readMinutes": 17
    },
    "sharedPct": 7.7,
@@ -608,11 +608,11 @@
    "structure": "Markdown (content/scales)",
    "words": {
     "short": 178,
-    "detailed": 1636,
-    "deep": 3641,
+    "detailed": 1632,
+    "deep": 3637,
     "essay": 0,
-    "total": 3641,
-    "unique": 3436,
+    "total": 3637,
+    "unique": 3432,
     "readMinutes": 19
    },
    "sharedPct": 6.6,
@@ -799,11 +799,11 @@
    "structure": "Markdown (content/scales)",
    "words": {
     "short": 163,
-    "detailed": 1212,
-    "deep": 3138,
+    "detailed": 1217,
+    "deep": 3143,
     "essay": 0,
-    "total": 3138,
-    "unique": 2922,
+    "total": 3143,
+    "unique": 2928,
     "readMinutes": 16
    },
    "sharedPct": 7.3,
@@ -1967,7 +1967,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "andersen1999",
     "hoyt2015",
@@ -2022,7 +2022,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "andersen1999",
     "mallory2022",
@@ -2129,7 +2129,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "stulhofer2010",
     "mcelroy2024",
@@ -2184,7 +2184,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "stulhofer2010",
     "mallory2022",
@@ -2351,7 +2351,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "woertman2012",
     "silva2016",
@@ -3175,7 +3175,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "arican2023",
     "maisel2009",
@@ -3443,7 +3443,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "robbins2005",
     "gordon2012",
@@ -3497,7 +3497,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "robbins2005",
     "hayek2022"
@@ -4061,7 +4061,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "mcgrath2014",
     "ng2017",
@@ -4232,7 +4232,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "depaulo1996",
     "zettler2020",
@@ -4288,7 +4288,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "seligman2005",
     "mcgrath2021",
@@ -4345,7 +4345,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "fredrickson2004",
     "holtlunstad2015",
@@ -4461,7 +4461,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "mayer2008",
     "joseph2010",
@@ -7561,7 +7561,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "kirk2017"
    ]
@@ -7723,7 +7723,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "toli2016"
    ]
@@ -8487,14 +8487,14 @@
    "structure": "Markdown (content/scales)",
    "words": {
     "short": 174,
-    "detailed": 1727,
-    "deep": 3927,
+    "detailed": 1741,
+    "deep": 3941,
     "essay": 0,
-    "total": 3927,
-    "unique": 3633,
+    "total": 3941,
+    "unique": 3622,
     "readMinutes": 20
    },
-   "sharedPct": 9.1,
+   "sharedPct": 9.7,
    "sections": {
     "found": 15,
     "of": 15
@@ -8554,14 +8554,14 @@
    "structure": "Markdown (content/scales)",
    "words": {
     "short": 167,
-    "detailed": 1370,
-    "deep": 3540,
+    "detailed": 1374,
+    "deep": 3544,
     "essay": 0,
-    "total": 3540,
-    "unique": 3321,
+    "total": 3544,
+    "unique": 3308,
     "readMinutes": 18
    },
-   "sharedPct": 7.3,
+   "sharedPct": 7.8,
    "sections": {
     "found": 15,
     "of": 15
@@ -8590,7 +8590,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "raes2011",
     "neff2019",
@@ -8654,7 +8654,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "raes2011",
     "neff2019",
@@ -9385,7 +9385,7 @@
     "detailed": true,
     "deep": null
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "kroenke2001",
     "manea2012",
@@ -9444,7 +9444,7 @@
     "detailed": true,
     "deep": null
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "spitzer2006",
     "kroenke2007",
@@ -9555,7 +9555,7 @@
     "detailed": true,
     "deep": null
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "luszczynska2005",
     "bandura1977",
@@ -10252,7 +10252,7 @@
     "detailed": true,
     "deep": null
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "topp2015",
     "nguyen2024",
@@ -10363,7 +10363,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "cohen1983",
     "yilmazkogar2024",
@@ -10602,7 +10602,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "smith2008",
     "chmitorz2018",
@@ -10716,7 +10716,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "heintzelman2014",
     "czekierda2017",
@@ -10775,7 +10775,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "lijb2019",
     "negrusubtirica2016",
@@ -10888,7 +10888,7 @@
     "detailed": true,
     "deep": null
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "espie2014",
     "qaseem2016",
@@ -11213,7 +11213,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "mazzetti2023",
     "kulikowski2017",
@@ -11604,7 +11604,7 @@
     "detailed": true,
     "deep": null
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "scheier1994",
     "scheier2021",
@@ -11655,7 +11655,7 @@
     "detailed": true,
     "deep": null
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "mccullough2002",
     "emmons2003",
@@ -12370,7 +12370,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "body",
     "mehling2012",
@@ -12483,7 +12483,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "body",
     "mehling2012",
@@ -12539,7 +12539,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "body",
     "mehling2012",
@@ -12596,7 +12596,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "body",
     "mehling2012",
@@ -13125,7 +13125,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-14",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "schema",
     "origins81",
@@ -13162,7 +13162,7 @@
    },
    "cases": 3,
    "exercises": 4,
-   "sources": 8,
+   "sources": 9,
    "sourceStatus": "nem ellenőrzött",
    "meetsMinimum": true,
    "limits": {
@@ -13193,7 +13193,8 @@
     "eisenberger2012",
     "spithoven2017",
     "gazzellini2024",
-    "zhang2023"
+    "zhang2023",
+    "saggino2018"
    ]
   },
   {
@@ -13243,7 +13244,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "schema",
     "origins81",
@@ -13302,7 +13303,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "schema",
     "origins81",
@@ -13363,7 +13364,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "schema",
     "origins81",
@@ -13648,7 +13649,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-14",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "schema",
     "origins81",
@@ -13762,7 +13763,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "schema",
     "origins81",
@@ -13873,7 +13874,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "schema",
     "origins81",
