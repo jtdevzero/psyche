@@ -1,4 +1,5 @@
 // 10.52 · PWA-frissítésértesítő. Lusta modul: az app.mjs a service worker regisztrálása után tölti be.
+/* global sessionStorage */
 // Ha új service worker vár (waiting), egy szelíd, elhallgattatható sáv jelenik meg „Újratöltés” gombbal.
 // Magától soha nem tölt újra (kitöltés közben adat veszhetne el): a skipWaiting csak a gomb után fut le a service workerben.
 // A „később” elhallgatás csak az adott munkamenetre szól (sessionStorage), és nem része a mentésnek.
