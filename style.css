@@ -67,7 +67,7 @@ header{border-bottom:1px solid var(--line)}.hero{background:radial-gradient(circ
 .coursegrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}.coursegrid a{gap:7px;overflow-wrap:anywhere;padding:16px}.coursegrid .completed{border-color:#40816e;background:#50af9326}
 .quiztools{padding:8px 0;font-size:14px}.quiztools a{border:1px solid var(--line);padding:8px 14px;border-radius:24px;font-size:14px}.quiztools input{accent-color:var(--blue)}
 .partialrow,.reviewitem{width:100%;text-align:left;padding:16px;margin:6px 0;border:1px solid var(--line);border-radius:14px;overflow-wrap:anywhere}.partialrow strong{font:26px Georgia;color:var(--blue)}
-.option:disabled{opacity:1}.option{min-height:54px}.panel:has(.quiztools){border-top:5px solid #518b7f}
+.option:disabled{opacity:1}.option{min-height:54px}.option:focus-visible{outline:3px solid #c57d31;outline-offset:3px}.panel:has(.quiztools){border-top:5px solid #518b7f}
 @media(max-width:850px){.coursegrid{grid-template-columns:repeat(2,minmax(0,1fr))}.portals{grid-template-columns:1fr}.portals a{padding:18px}.quiztools{gap:6px}.quiztools a{padding:7px 10px}.quiztools label{font-size:13px}}
 @media print{body{background:white}#monthPick{display:block;color:black}}
 
@@ -249,7 +249,7 @@ main:focus{outline:none}.portraitGrid .card .row{margin-top:0}.portraitGrid .car
 @media print{body.dark,body.dark .pane,body.dark .panel,body.dark .card,body.dark .taskBox{background:white!important;color:#172e35!important;--blue:#174957;--muted:#415360;--line:#c8d6d7;color-scheme:light}body.dark p,body.dark small,body.dark h1,body.dark h2,body.dark h3{color:#172e35!important}.tools:has([data-period]){display:flex}}
 
 @font-face{font-family:"DM Sans";src:url("./dm-sans.woff2") format("woff2");font-style:normal;font-weight:100 1000;font-display:swap}
-:root{--type:"DM Sans","Segoe UI Variable","Segoe UI",system-ui,sans-serif}
+:root{--radar-label:32px;--radar-value:33px;--type:"DM Sans","Segoe UI Variable","Segoe UI",system-ui,sans-serif}
 body,body.dark,body :is(h1,h2,h3,h4,h5,h6,button,input,textarea,select,summary,.brand,.tag,.btn,.dial strong,.quick b,.readCard strong,.paper h2,.paper,.axis b,.partialrow strong,.summary b){font-family:var(--type);font-optical-sizing:auto}
 body{font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
 body h1,body .welcome h1,body .hubHero h1{letter-spacing:-.05em;line-height:1.08;font-weight:730;font-size:clamp(32px,4.2vw,56px)}
@@ -598,8 +598,8 @@ body[data-theme=obsidian].thDark,body[data-theme=aurora].thDark{background:#0508
 .map10{padding:clamp(14px,3vw,32px)}
 .board10{width:100%;max-width:820px;margin:14px auto 6px;color:var(--text,inherit)}
 .board10 svg{display:block;width:100%;height:auto;overflow:visible}
-.board10 .rl10{font:600 19px/1.2 var(--type,system-ui,sans-serif);fill:currentColor}
-.board10 .rv10{font:700 20px var(--type,system-ui,sans-serif);fill:var(--jade6,#38ae94)}
+.board10 .rl10{font:600 var(--radar-label,19px)/1.2 var(--type,system-ui,sans-serif);fill:currentColor}
+.board10 .rv10{font:700 var(--radar-value,20px) var(--type,system-ui,sans-serif);fill:var(--jade6,#38ae94)}
 .board10 .rp10{fill:#36c8a447;stroke:var(--jade6,#209782);stroke-width:3}
 .board10 .rd10{fill:var(--jade6,#209782);stroke:var(--surface,#fff);stroke-width:2}
 .board10 .plane10{fill:#58b79a1f;stroke:currentColor;stroke-opacity:.5}
@@ -621,7 +621,7 @@ body main button.lolli10:hover,body main button.lolli10:focus-visible{border-col
 .lolli10 small{grid-column:1/-1;color:var(--muted)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .attach10 svg{max-width:560px;margin-inline:auto}
-@media(min-width:900px){.board10{max-width:980px}.ysqboard10 ul,.listboard10 ul{grid-template-columns:repeat(2,minmax(0,1fr))}.radar10 svg{max-width:720px;margin-inline:auto}}
+@media(min-width:431px){:root{--radar-label:24px;--radar-value:25px}}@media(min-width:601px){:root{--radar-label:17px;--radar-value:18px}}@media(min-width:900px){:root{--radar-label:14px;--radar-value:15px}.board10{max-width:980px}.ysqboard10 ul,.listboard10 ul{grid-template-columns:repeat(2,minmax(0,1fr))}.radar10 svg{max-width:720px;margin-inline:auto}}
 /* 10.16 · részeredmény: kompakt rács, a kinyitott kártya nem nyújtja meg a szomszédot */
 .foldgrid10{display:grid;gap:12px;align-items:start}
 @media(min-width:900px){.foldgrid10{grid-template-columns:repeat(2,minmax(0,1fr))}.foldgrid10>details[open]{grid-column:1/-1}.foldgrid10>*{margin:0}}
@@ -948,3 +948,7 @@ body main h1.h2like{font-size:clamp(25px,3vw,36px);font-weight:690;letter-spacin
 body main h1.state10-t{margin:0 0 8px;letter-spacing:normal;font-family:var(--type)}
 /* 5) kártyaszámok: a projekt saját betűcsaládja Georgia helyett */
 .summary b,.questions strong,.partialrow strong,.dial strong,.quick b,.sig10-v,.audit10-quick b{font-family:var(--type);font-variant-numeric:tabular-nums;font-weight:700}
+/* 10.60 · kérdőívnézet: 44 px-es célpontok a hivatkozásoknak, a jelölőnégyzet feliratának és az összecsukóknak */
+.panel:has(.quiztools) :is(.row>a.tag,a.tag#reviewLink,.quiztools label){display:inline-flex;align-items:center;min-height:44px}
+.panel:has(.quiztools) .quiztools label{gap:8px}
+.panel:has(.quiztools) details>summary{min-height:44px;display:list-item;padding-block:10px}

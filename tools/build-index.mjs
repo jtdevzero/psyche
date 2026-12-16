@@ -1,5 +1,5 @@
 // A tartalom egyetlen forrásból generált, commitolt modulokká alakítása (a böngészőben nincs futásidejű build).
-//   content/sources.json        → src/generated/sources.mjs   (sources8 alakú: [címke, típus, azonosító, év])
+//   content/sources.json        → src/generated/sources.mjs   (sourcesData8 alakú: [címke, típus, azonosító, év])
 //   content/scales/<kérdőív>/<skála>.md → src/generated/chapters.mjs (könnyű jegyzék: cím, szint, státusz, tartalom-hash)
 //                                          + src/generated/ch-<kérdőív>.mjs (a fejezetek szövege kérdőívenként, lustán betöltve)
 //   content/i18n/<nyelv>/scales/...      → src/generated/ch-<nyelv>-<kérdőív>.mjs (fordítások, kérdőívenként)
@@ -87,7 +87,7 @@ export function build(){
  const src=JSON.parse(readFileSync(join(root,'content/sources.json'),'utf8')).sources
  const tiers=JSON.parse(readFileSync(join(root,'content/tiers.json'),'utf8')).scales
  const checkedOn=(()=>{try{return JSON.parse(readFileSync(new URL('../audit/sources.json',import.meta.url),'utf8')).generatedOn||null}catch{return null}})()
- const sourcesMod=`// GENERÁLT FÁJL – ne szerkeszd. Forrás: content/sources.json. Generálja: node tools/build-index.mjs\nexport const sourcesCheckedOn=${JSON.stringify(checkedOn)}\nexport const sources8=${JSON.stringify(Object.fromEntries(Object.entries(src).map(([k,v])=>[k,[v.label,v.type,v.ref,v.year??null]])),null,1)}\n`
+ const sourcesMod=`// GENERÁLT FÁJL – ne szerkeszd. Forrás: content/sources.json. Generálja: node tools/build-index.mjs\nexport const sourcesCheckedOn8=${JSON.stringify(checkedOn)}\nexport const sourcesData8=${JSON.stringify(Object.fromEntries(Object.entries(src).map(([k,v])=>[k,[v.label,v.type,v.ref,v.year??null]])),null,1)}\n// lusta betöltés: src/core/sources.mjs (a bundle-ben a modul beágyazott, ott ez a bejegyzés pótolja a dinamikus importot)\n;(globalThis.psycheUse??={}).sourcesData={checkedOn:sourcesCheckedOn8,data:sourcesData8}\n`
  const chapters={}
  const dir=join(root,'content/scales')
  if(existsSync(dir))for(const inst of readdirSync(dir).sort())for(const f of readdirSync(join(dir,inst)).filter(f=>f.endsWith('.md')).sort()){

@@ -50,7 +50,7 @@ export function radarBoard(r,old){
  }).join('')
  const dots=entries.map(([key,[,v,min,max]],i)=>{const [x,y]=pt(i,rbShare(v,min,max));return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="6" class="rd10"/>`}).join('')
  const table=`<table class="sr"><caption>Skálaértékek</caption><tbody>${entries.map(([,[l,v,min,max]])=>`<tr><th>${rbEsc(l)}</th><td>${rbNum(v)} (${rbNum(min)}–${rbNum(max)})</td></tr>`).join('')}</tbody></table>`
- return `<div class="board10 radar10"><svg viewBox="-10 5 540 440" role="img" aria-label="Skálaprofil ${n} tengellyel; az értékek a lenti sorokban és a rejtett táblázatban is szerepelnek">${rings}${comparable?`<polygon points="${poly((k)=>rbShare(old.d[k][1],old.d[k][2],old.d[k][3]))}" fill="none" stroke="currentColor" stroke-dasharray="6 5" opacity=".7"/>`:''}<polygon points="${poly((k,v,min,max)=>rbShare(v,min,max))}" class="rp10"/>${dots}${labels}</svg>${table}${comparable?'<p class="note10">A szaggatott vonal a korábbi mérés ugyanazon a skálán.</p>':''}</div>`
+ return `<div class="board10 radar10"><svg viewBox="-50 5 620 440" role="img" aria-label="Skálaprofil ${n} tengellyel; az értékek a lenti sorokban és a rejtett táblázatban is szerepelnek">${rings}${comparable?`<polygon points="${poly((k)=>rbShare(old.d[k][1],old.d[k][2],old.d[k][3]))}" fill="none" stroke="currentColor" stroke-dasharray="6 5" opacity=".7"/>`:''}<polygon points="${poly((k,v,min,max)=>rbShare(v,min,max))}" class="rp10"/>${dots}${labels}</svg>${table}${comparable?'<p class="note10">A szaggatott vonal a korábbi mérés ugyanazon a skálán.</p>':''}</div>`
 }
 // plain=true: nem interaktív sorok (nyomtatható profilkártya), gomb helyett csoport
 export function listBoard(r,old,plain=false){

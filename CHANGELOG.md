@@ -2,6 +2,32 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.62 – Integrációs kiadás (2026-12-16)
+
+- Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.
+
+## 10.61 – en/de offline első használat, önálló fájl nyelve (2026-12-16)
+
+- **Hiba (reprodukálva a mainen):** en/de nyelven a hosszabb szövegek (`content/i18n/<nyelv>/prose/*.json`) és a tudástár fordításai (`kb/*.json`) nem kerültek az offline gyorsítótárba (a service worker futásidejű mintája csak a fejezet-, felület-, eredmény- és kérdőívfájlokat fogta, a `kb` pedig nem is volt az előtöltési listán), ezért offline magyar maradt a gyakorlatok, önreflexiók és a tudástár szövege. Az új `tests/browser-offline-lang-test.mjs` a javítás előtt elbukott, utána zöld.
+- **Javítás:** a nyelvváltás utáni előtöltést a service worker végzi (`PREFETCH_LANG` üzenet, négy párhuzamos kéréssel, saját `psyche-lang` gyorsítótárba), így az oldal elnavigálása nem szakítja meg; a lista a `prose` és `kb` fájlokkal bővült. Indulási betöltés nem változott: a nyelvi csomagok továbbra sem az `assets` listában vannak, tehát a magyar telepítés mérete és a teljesítménykeret nem romlik. Ha nincs vezérlő service worker, a régi oldali előtöltés fut.
+- **Önálló `PSYCHE.html`:** a fordítás nincs beágyazva (az en 6,9 MB, a de 7,4 MB tartalom a `du` szerint), ezért `file://` alatt a nyelv mindig magyar (`lang="hu"`), a beállításokban az English/Deutsch gomb letiltott, és a szöveg jelzi, hogy az önálló fájl csak magyar. A bundle mérete 6 971 192 → 6 972 691 bájt (+1 499 B).
+- Új teszt: `tests/browser-offline-lang-test.mjs` (en és de, fejezet, kérdőív, önreflexió, gyakorlat, tudástár hálózat nélkül); a `tests/browser-bundle-test.mjs` a `file:` nyelvkezelést is ellenőrzi.
+
+## 10.60 – Hozzáférhetőség: billentyűzetes kérdőív, radarcímkék (2026-12-16)
+
+- **Kérdőívkitöltés billentyűzetről:** a válaszlehetőségek valódi rádiócsoportot alkotnak (`role="radiogroup"`, `role="radio"`, `aria-checked`, gördülő `tabindex`): kérdésenként egy Tab-megálló, a nyilak (↑ ↓ ← →) körbe lépnek, a nyíl nem választ, az Enter/szóköz választ. A mentett válasz (index) és a pontozás változatlan; a számjegyes gyorsbillentyűk és az automatikus továbblépés megmaradt. A korábbi WHO-5 mérés (`docs/AUDIT-ESZKOZOK.md` 5. hiba): 89 Tab.
+- **Radarcímkék:** a címkeméret `--radar-label` / `--radar-value` tokenné vált a `style.css`-ben, nézetszélesség szerint; a viewBox szélesebb (`-50 5 620 440`), hogy a nagyobb címke ne lógjon ki. A mért megjelenített méret 320 px és 1280 px nézeten is legalább 12 px (a korábbi mérés: 10,8 px mobilon). A profil `spider` ábra sorszámjelölése 12-ről 16 egységre nőtt.
+- **Célpontméret:** a kérdőívnézet hivatkozásai, az automatikus továbblépés felirata és az összecsukók legalább 44 px magasak.
+- **Tesztek:** új `tests/browser-radiogroup-test.mjs`; a `tests/browser-result-test.mjs` a radarcímke méretét és kilógását is vizsgálja.
+- **Nem változott:** pontozás, mentésformátum, krízisblokk.
+
+## 10.59 – Forrásjegyzék lusta betöltése (2026-12-16)
+
+- A `src/generated/sources.mjs` (148 KB) kikerült az indulási importgráfból; a forrásokat használó nézetek (Tudástár, Enciklopédia, Szakirodalom, fejezet, olvasó, Saját könyv) előbb betöltik (`src/core/sources.mjs`, `loadSources`). A megjelenés, a hivatkozások és a régi hash-útvonalak változatlanok.
+- Indulás böngészőben (tests/browser-perf-test.mjs): 1282 KB / 519 KB gzip → 1135 KB / 475 KB gzip, 65 kérés mindkét esetben; indulási JS (tests/perf-budget-test.mjs): 1079 KB → 933 KB. Fejezet megnyitásakor a többlet 510 KB → 658 KB (a forrásjegyzék ekkor töltődik), a keret 700 KB.
+- Offline: a generált modul és az új betöltő is a sw.js asset-listában van. Önálló PSYCHE.html: a generált modul beágyazott, és a `globalThis.psycheUse.sourcesData` jegyzéken át regisztrál, dinamikus import nélkül.
+- A generátor (`tools/build-index.mjs`) kimenete: `sourcesData8`, `sourcesCheckedOn8`. A forrásellenőrző és a tartalmi audit ennek megfelelően igazodott. Keretet nem emeltünk.
+
 ## 10.58 – Eredményszövegek en/de: teljes lefedettség (2026-12-16)
 
 - 10.44-A beolvasztva (22 kérdőív), és a hiányzó 411 felületi szöveg (MSPSS, RRS, WFC, IUS-12, ECR-RS, PSWQ, CSI, SCCS) lefordítva en és de nyelvre: az eredményoldal 67/67 kérdőívnél teljes.
@@ -44,6 +70,7 @@ Egyetlen CI-futással bevezetett csomag; az egyes ágak saját bejegyzései alá
 - **Nyomtatás sötét témából:** az atlasz és a nyitókártya nyomtatásban mindig világos alapon sötét szöveg (korábban sötét a sötéten); a navigációs hivatkozások (`a.tag`, `.pill9`, `.tabs50`) nem kerülnek a papírra. A krízisblokk nyomtatásban is látszik (fehér alapon fekete).
 - **Teszt:** új `tests/browser-therapist-contrast-test.mjs` (két terapeutanézet × 3 téma ≥ 4,5:1, űrlapsorok, skip link, nyomtatás × 3 téma, krízisblokk); a CI-ben is fut.
 - **Változatlan:** terapeutamód adatkezelése, titkosítás, pontozás, mentésformátum.
+
 ## 10.44 – Eredményszövegek en/de, A-fél: 22 kérdőív (2026-12-16)
 
 - Az eredményoldal-szövegek (`content/i18n/{en,de}/results.json`) 22 további kérdőívre teljesek: apo, bas, bpns, cbi, des, ft, gott, grit, imago, kolbe, las, maia2, mlq, obgy, pulse, saps, sas, sdi, smi, tas, tki, via (a kérdőívek ABC-sorrendjében a hiányzók páros indexű fele). 1016 új kulcs nyelvenként; a magyar forrás (`hu/results.json`) és a pontozás nem változott, csak kulcsok kerültek a szótárba.
@@ -124,6 +151,7 @@ Egyetlen CI-futással bevezetett csomag; az egyes ágak saját bejegyzései alá
 - **Szövegek:** 65 új felületi szöveg hu/en/de (`tools/i18n-check.mjs --strict` 120/120).
 - **Tesztek:** új `tests/use-test.mjs` (haladásmodell, sorozat, kereső) és `tests/browser-use-test.mjs` (első indítás, kihagyás, újranyitás, privát mód, üres és teli haladás, ékezet nélküli keresés, lusta fejezetcsomag, escape, en/de, 2 téma, 390 px, 44 px célpont, kontraszt); az új nézetek bekerültek a `tests/lib-routes.mjs` és a `tests/browser-axe-test.mjs` listájába, a CI-be is.
 - **Nem ellenőrzött:** valódi mobil és képernyőolvasó; a lépésszövegek szakmai és nyelvi átnézése; az en/de fordítás anyanyelvi ellenőrzése; a fejezetszöveg-keresés sebessége lassú eszközön (a 248 fejezet jegyzéke a memóriában készül).
+
 ## 10.38 – Funkciók: „Hol kezdjem” útvonalak és magyarázó szabályok (2026-12-16)
 
 - Új nézet: `#start`. Négy célhoz kötött, rövid útvonal (új vagyok, párkapcsolati minta, stressz és kimerültség, önkritika és önértékelés) kérdőív-sorrenddel, becsült idővel, állomásonkénti indoklással és haladással. A katalógust (`catalog.mjs`) és a kitöltési állapotot használja újra; szűrő- és érzékeny kérdőív nem szerepelhet bennük (teszt őrzi).
@@ -179,6 +207,7 @@ Egyetlen CI-futással bevezetett csomag; az egyes ágak saját bejegyzései alá
 - **Felület:** 85 új en/de szöveg; a névvel vagy számmal összefűzött mondatok (pl. a „Mi változott?” mondat) magyarul maradnak.
 - **Tesztek:** új `tests/timeline-test.mjs`; bővített `tests/browser-result-test.mjs` (320, 1280 és 390 px, két téma, kontraszt, 44 px célpont).
 - **Nem ellenőrzött:** valódi mobil- és képernyőolvasós kipróbálás; a nyomtatott profilkártya papíron; a gyakorlatajánló szakmai átnézése.
+
 ## 10.30 – Mentés- és adattesztek: régi mentések, nagy terapeutatároló, escape-fuzz (2026-12-16)
 
 - **Új tesztek:** `tests/old-save-migration-test.mjs` és `tests/fixtures/old-saves/` (8 fiktív mentés RC2-től 10.8-ig, régi titkosított és pár-fájl), `tests/browser-old-save-test.mjs` (három régi tárolóelrendezés a valódi alkalmazásban), `tests/therapist-large-test.mjs` (6 ügyfél, 600 ülés, veszteségmentes mentés–visszaállítás, törlés, kód- és álnévszabályok), `tests/escape-fuzz-test.mjs` (XSS-minták, sablonkifejezések, RTL, nullkarakter, 30 000 karakteres szöveg, `__proto__`: 71 mező, 280 útvonal, terapeutamód; CSP és no-referrer az `index.html`-en és a `PSYCHE.html`-en).
@@ -219,6 +248,7 @@ Egyetlen CI-futással bevezetett csomag; az egyes ágak saját bejegyzései alá
 - **Nem fordított:** a krízisblokk szövege en/de nyelven (magyar tartalék marad); a próbavisszaállítás összesítő mondata számokkal együtt magyar.
 - **Nem ellenőrzött:** valódi PDF-nyomtatás iOS Safarin és Androidon, képernyőolvasós bejárás; az en/de fordítás anyanyelvi átnézése; a jogi tájékoztató (adatkezelői szerep) jogász általi átnézése.
 - **Ismert korlát:** a terapeutatároló teljes, külön mentése/visszaállítása nincs (csak ügyfélenkénti titkosított export); a feladatfájl lejárata nincs; `tests/browser-chapter-test.mjs` ebben a környezetben nem futott le (külső forráshivatkozások hálózati tiltása miatt időtúllépés).
+
 ## 10.18 – Olvasó (2026-12-16)
 
 - **Fülek:** a fejezet 15 szakasza három fülön (Megértés / Életben / Gyakorlás), ARIA-tabpanel, nyílbillentyűs váltás. A Röviden / Részletesen / Mélyebben mélységváltó megmaradt; az Életben és a Gyakorlás fül a Mélyebben szintre vált, mert ezek a szakaszok ott vannak. Mély hivatkozások: `#chapter9/<kérdőív>/<skála>/practice`, `/life`, `/deep/s<szakaszsorszám>`; a régi `/deep` és `/quick` útvonal változatlan.
@@ -234,6 +264,7 @@ Egyetlen CI-futással bevezetett csomag; az egyes ágak saját bejegyzései alá
 - **Tesztek:** új `tests/reader-test.mjs` (mind a 248 fejezeten) és `tests/browser-reader-test.mjs`; `backup-test.mjs` bővítve.
 - **Nem készült el:** olvasási pozíció megjegyzése, fejezeten belüli keresés/kiemelés, koppintásra nagyítható ábrák, valódi PDF-export, képernyőolvasós és mobilos kipróbálás.
 - **Ismert korlát:** a tároló a betöltött `log` objektumot helyben módosítva nem menti (a hasonlítás a saját hivatkozásán fut); az olvasó ezért új objektumot állít be. A `life.mjs`/`app.mjs` meglévő `state.log[...]=` írásai ugyanezt a mintát követik, ezt külön érdemes ellenőrizni.
+
 ## 10.35 – Új kérdőív: SCCS (2026-12-16)
 
 - **Új kérdőív:** SCCS, Énkép-tisztaság (Campbell és mtsai, 1996), 12 tétel, 1–5, tíz fordított tétel, átlagpontozás, sávhatár nélkül. A tételek szövege a Lodi-Smith és Roberts (2010, PMC3018853) közlésből van, mert az eredeti cikk teljes szövege nem szabadon elérhető. Magyar fordítás helyi, nem validált.

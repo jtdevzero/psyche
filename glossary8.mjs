@@ -1,5 +1,5 @@
 // Sources describe the framework. Examples and reflective questions are original.
-import {sources8} from './src/generated/sources.mjs'
+import {sources8} from './src/core/sources.mjs'
 export {sources8} // a forrásjegyzék egyetlen helye: content/sources.json
 export const concepts8=`schema|Korai séma|Tartós elképzelés önmagunkról és másokról, amely ismerős értelmet adhat egy új helyzetnek. Ugyanaz a késés lehet apró fennakadás vagy az elutasítás jelének tűnő esemény.|Milyen más magyarázat fér még össze a történtekkel?
 schema|Sémaaktiváció|Egy régi témához illő mozzanat különös súlyt kap. A jelenbeli helyzet és a hozzá társított jelentés ilyenkor könnyen összemosódik.|Melyik pontos mondatnál változott meg a hangulatod?

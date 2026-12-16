@@ -33,7 +33,9 @@ export function applyOverlay(test,map){
   return {applied,missing}
 }
 // A nyelv csak kifejezett választásra változik; a böngésző nyelve nem írja felül a magyart.
+// Az önálló PSYCHE.html (file:) csak magyar: a fordítások nincsenek beágyazva (az en és de együtt kb. 14 MB), így a nyelv itt mindig magyar.
 export function pickLang(storage=globalThis.localStorage){
+  if(globalThis.location?.protocol==='file:')return 'hu'
   let l=null;try{l=storage?.getItem('psyche-lang')}catch{}
   return LANGS.includes(l)?l:'hu'
 }

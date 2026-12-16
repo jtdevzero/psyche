@@ -1,6 +1,7 @@
 /* global renderStartWhy -- az önálló PSYCHE.html közös hatókörében a bundle ezt adja; modulként dinamikus import tölti */
 import {gateway9,render9} from './studio9.mjs'
 import {content8,articleCount8} from './depth8.mjs'
+import {loadSources,sourcesLoaded} from './src/core/sources.mjs'
 import {nav7} from './model7.mjs'
 import {view7,applyTheme7,theme7} from './views7.mjs'
 import {clusters,portrait6,wheelSummary6,bindMap6,scaleMap6,hero6,responseStyle6} from './atlas6.mjs'
@@ -319,7 +320,7 @@ function question(id){
  <p>${clean(i.sec.title||m.period)}</p>${i.sec.desc?'<p>'+clean(i.sec.desc)+'</p>':''}
  <div class="row markbar"><button id="mark" aria-pressed="${!!d.flags?.includes(i.n)}">${flagLabel(d,i.n)}</button><a class="tag" id="reviewLink" href="#${returnToReview?overview:'review/'+id}">Áttekintés · ${d.flags?.length||0} jelölt</a></div>
  <h3 id="prompt7" tabindex="-1">${clean(i.t)}</h3>
- ${opts.map((o,j)=>`<button class="option ${selected===j?'chosen':''}" aria-pressed="${selected===j}" data-opt="${j}"><b>${j+1}</b> ${clean(o.l)}</button>`).join('')}
+ <div role="radiogroup" aria-labelledby="prompt7" id="optgroup">${opts.map((o,j)=>`<button class="option ${selected===j?'chosen':''}" role="radio" aria-checked="${selected===j}" tabindex="${(selected==null?j===0:selected===j)?0:-1}" data-opt="${j}"><b>${j+1}</b> ${clean(o.l)}</button>`).join('')}</div>
  ${crisisBlock(crisisKinds(id,{answers:d.a}))}
  <div class="row sp"><button id="prev" ${d.pos?'':'disabled'}>← Előző</button><button class="btn" id="next" ${selected==null?'disabled':''}>${returnToReview?'Vissza az áttekintéshez':missing<0?'Kiértékelés':last?'Hiányzó válasz →':'Tovább →'}</button></div>`)
  const zen=$('#zen7')
@@ -358,6 +359,15 @@ function question(id){
   $('.jumpgrid').innerHTML=t.items.map((x,j)=>`<button data-index="${j}" aria-label="${x.n}. kérdés, ${d.a[x.n]==null?'üres':'kész'}" class="${d.a[x.n]!=null?'chosen':''} ${d.flags?.includes(x.n)?'marked':''}" aria-current="${d.pos===j}">${x.n}</button>`).join('')
   $('.jumpgrid').onclick=e=>{if(e.target.dataset.index!=null)move(+e.target.dataset.index)}
   if($('#gap'))$('#gap').onclick=()=>move(missing)
+ }
+ $('#optgroup').onkeydown=e=>{
+  const k={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key]
+  if(!k||e.altKey||e.ctrlKey||e.metaKey)return
+  const bs=[...e.currentTarget.querySelectorAll('[data-opt]')],n=bs.indexOf(document.activeElement)
+  if(n<0)return
+  e.preventDefault()
+  const t=bs[(n+k+bs.length)%bs.length]
+  bs.forEach(x=>x.tabIndex=-1);t.tabIndex=0;t.focus()
  }
  main.querySelectorAll('[data-opt]').forEach(b=>b.onclick=()=>{
   if(!b.isConnected)return
@@ -785,7 +795,7 @@ function bindExplorer(r){
    ${[.25,.5,.75,1].map(f=>`<polygon points="${ring(f)}" stroke="currentColor" opacity=".22" fill="none"/>`).join('')}
    <polygon points="${axes.map(([,d],i)=>point(i,(d[1]-d[2])/(d[3]-d[2]))).join(' ')}" fill="#309f923b" stroke="currentColor" stroke-width="2"/>
    ${axes.map(([,d],i)=>{const [x,y]=point(i,1.21),[u,w]=point(i,1)
-    return `<g role="button" tabindex="0" data-spoke="${i}" aria-label="${i+1}. ${clean(d[0])}" aria-pressed="${i===idx}"><path d="M160 160L${u} ${w}" stroke="currentColor" opacity="${i===idx?1:.13}"/><circle cx="${x}" cy="${y}" r="13" fill="${i===idx?'#b45309':'#155565'}"/><text x="${x}" y="${y+4}" text-anchor="middle" fill="white" font-size="12">${i+1}</text></g>`}).join('')}</svg>`:''
+    return `<g role="button" tabindex="0" data-spoke="${i}" aria-label="${i+1}. ${clean(d[0])}" aria-pressed="${i===idx}"><path d="M160 160L${u} ${w}" stroke="currentColor" opacity="${i===idx?1:.13}"/><circle cx="${x}" cy="${y}" r="15" fill="${i===idx?'#b45309':'#155565'}"/><text x="${x}" y="${y+5}" text-anchor="middle" fill="white" font-size="16">${i+1}</text></g>`}).join('')}</svg>`:''
   $('#axisView').innerHTML=chart+`<div class="taskBox"><h3>${clean(name)} · ${fmt(v)}</h3>
   <progress max="${hi-lo}" value="${v-lo}"></progress><p>${fmt(lo)}–${fmt(hi)} · A pontod a skála minimumától a teljes tartomány ${pct}%-ánál van. Ez nem népességi percentilis.</p>
   ${prev?`<p>Az előző mérésed ${fmt(prev.value)} volt (${dateOnly(prev.time)}). ${v===prev.value?'Most is ugyanennyi.':('A különbség '+deltaText(v-prev.value)+' pont.')} ${past.length>1?'A korábbi '+past.length+' mérésed mediánja '+fmt(stats.median)+'.':''}</p>`:'<p>Ez az első összevethető értéked ezen a skálán.</p>'}
@@ -952,6 +962,13 @@ function route(){
   const hash=location.hash
   panel('<p role="status">Kérdőív betöltése…</p>')
   ensureTest(id).then(()=>{if(location.hash===hash)route()}).catch(()=>{if(!locked&&location.hash===hash)panel(stateView('packMissing',{next:['#home','Könyvtár']}))})
+  return
+ }
+ // 10.59 · a forrásjegyzék lusta modul: a forrást használó nézetek előtt betöltjük, majd újra futtatjuk az útvonalat
+ if((['library10','studio9','lesson9','chapter9','insight9','plan9','lexicon','work8','concept8','sources8','book7'].includes(view))&&!sourcesLoaded()){
+  const hash=location.hash
+  panel('<p role="status">Szakirodalom betöltése…</p>')
+  loadSources().then(()=>{if(location.hash===hash)route()}).catch(()=>{if(!locked&&location.hash===hash)panel(stateView('packMissing',{next:['#home','Könyvtár']}))})
   return
  }
  const life=()=>lifeViews({state,main,$,esc,fmt,save,stamp,notice,art})

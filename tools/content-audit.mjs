@@ -71,6 +71,7 @@ const gitDate=file=>{try{return execFileSync('git',['log','-1','--format=%cs','-
 const uniq=a=>[...new Set(a)]
 export async function collect(tiersOverride){
  const [studio,ex,es,ld,qs,dp,gl,ct,cs,sc,rs]=await Promise.all(['studio9','examples8','essays10','reading-index','questions8','depth8','glossary8','catalog','cases8','schema8','resource6'].map(m=>import(pathToFileURL(join(root,m+'.mjs')).href)))
+ await (await import(pathToFileURL(join(root,'src/core/sources.mjs')).href)).loadSources()
  const mods={studio,ex,es,loadReading:ld.loadReading,q:qs,depth:dp}
  const tiers=tiersOverride||JSON.parse(readFileSync(join(root,'content/tiers.json'),'utf8')).scales
  const slugs=Object.keys(ex.fieldScenes)
