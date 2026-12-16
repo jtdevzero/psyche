@@ -2,6 +2,15 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.39 – Kinézet: egységes eredménysablon, üres és hibaállapotok (2026-12-16)
+
+- **Eredménysablon:** az eredményoldal kérdőívtípusonként választott elrendezést kap (`resultLayout`: egy skála 20 kérdőív · profil, 2–8 skála 33 · sok skála, 9+ 4 · sémarács: YSQ; az imago-nak nincs skálaértéke). Közös szerkezet: első mondat (`resultLead`, számokból és skálanevekből, escape-elve), ábra és sáv-magyarázat (a meglévő táblák és `scoreFold`), „Mit jelent / Mit nem jelent / Következő lépés” (`resultGuide`). Veszélyjelzéses eredménynél a következő lépés a krízisblokkra mutat. A pontozás, a sávhatárok és a színek nem változtak.
+- **Üres és hibaállapotok:** új `src/ui/states.mjs` (13 állapot: nincs napló, idővonal, mérés, találat, cél, félbehagyott kérdőív, ismételt mérés · hibás import, sikertelen visszaállítás, hiányzó csomag/hálózat nélküli állapot, lezárt profil, helyi tár, nézet). Mindegyik: mi történt + következő lépés, semleges felület, nincs figyelmeztető szín; hibánál `role="alert"`, üresnél `role="status"`. Cserélt ad hoc szövegek: könyvtár- és tudástár-keresés, előzmények, napló, célok, idővonal, olvasó-hiba, kérdőív-, terapeutamód- és feladat-megnyitási hiba, mentés-importhibák és visszaállítási hiba (`#stateSlot`), zárolt profil.
+- **Felület:** 52 új hu+en+de szöveg (`content/i18n/*/ui.json`, 120/120).
+- **Tesztek:** új `tests/states-test.mjs` (szerkezet, escape, fordítás, elrendezés mind a 59 kérdőívre), `tests/browser-states-test.mjs` (üres profil négy nézeten, nincs találat, hiányzó fejezetcsomag, hibás import, eredménysablon, en nyelv, konzolhiba nélkül); az `escape-fuzz-test` a `#stateSlot` szövegét is olvassa.
+- **Teljesítmény:** indulás 523 KB gzip, 64 kérés (keret: gzip 520 → 524 KB, kérés 64). Az emelés oka az új komponens, az eredménysablon és a CSS (+4 KB gzip). Következő lépés: a sablon és a ritka hibaállapotok lusta betöltése.
+- **Nem ellenőrzött:** képernyőolvasós kipróbálás; a mondatok szakmai átnézése; az en/de fordítás anyanyelvi átnézése. A számokkal és skálanévvel összefűzött első mondat részei (skálanév, érték) magyar/eredeti maradnak.
+
 ## 10.19 – Eredmény és idősor (2026-12-16)
 
 - **Eredmény:** „Összkép” sor három jelzéssel (skálán belüli legmagasabb, legnagyobb változás, YSQ-nál a legtöbb 5–6-os válasz mint kiegészítő mutató); „Mi változott?” egy mondatos összefoglalóval és két mérés közti sorokkal; gyakorlatajánló a legmagasabb skála fejezetéből (veszélyjelzéses eredménynél nincs ajánlás).

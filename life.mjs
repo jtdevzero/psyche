@@ -1,3 +1,4 @@
+import {stateView} from './src/ui/states.mjs'
 export function rangeDays(log,first,last){
  return Object.entries(log).filter(([k])=>k.startsWith('day-')&&k.slice(4)>=first&&k.slice(4)<=last)
 }
@@ -113,7 +114,7 @@ export function lifeViews({state,main,$,esc,fmt,save,stamp,notice,art}){
    const [type,id]=k.split('-'),date=k.slice(type.length+1),isEx=type==='exercise'
    return [isEx?x.time:new Date(date+'T12:00:00').getTime(),isEx?exercises[+id]?.[0]:type==='wheel'?'Életkerék':'Napi állapot',x.text,isEx?'exercise/'+id:type+'/'+date]
   }),...state.notes.map(n=>[n.time,'Napló',n.text,'notes']),...state.history.map(r=>[r.time,'Mérés',r.h||r.id,'result/'+r.time]),...state.goals.map(g=>[g.time,'Cél',g.text,'profile/'+g.id])].sort((a,b)=>b[0]-a[0])
-  const filter=()=>$('#events').innerHTML=items.filter(x=>x.join(' ').toLowerCase().includes($('#findLog').value.toLowerCase())).map(([t,n,txt,url])=>`<a class="hubLine" href="#${esc(url)}"><span><small>${stamp(t)} · ${esc(n)}</small><br>${esc(txt.slice(0,180))}</span>↗</a>`).join('')||'<p>Nincs találat.</p>'
+  const filter=()=>$('#events').innerHTML=items.filter(x=>x.join(' ').toLowerCase().includes($('#findLog').value.toLowerCase())).map(([t,n,txt,url])=>`<a class="hubLine" href="#${esc(url)}"><span><small>${stamp(t)} · ${esc(n)}</small><br>${esc(txt.slice(0,180))}</span>↗</a>`).join('')||stateView(items.length?'match':'timeline')
   $('#findLog').oninput=filter;filter()
  }
  function exercise(raw){
