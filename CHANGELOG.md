@@ -51,6 +51,13 @@ A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnapló
 - **Tesztek:** `tests/new-instruments-test.mjs` (kézzel számolt arany értékek), a `tests/lib/golden-scorer.mjs` receptjei és a `scoring-golden.json` fixture (a korábbi 63 kérdőív adata változatlan).
 - **Számok:** 67 kérdőív, 1555 tétel, 264 skála, 425 szócikk, 151 tesztpár.
 
+## 10.49 – Számok és verziófeliratok egységesítése (2026-12-16)
+
+- **Egy forrás:** a kiadásszám a `src/core/format.mjs`-ből jön (kezdőlap, saját központ); a kérdőívszám a katalógusból (`ids.length`: profil, kezdőlap, könyvtár, Továbbiak, Tudástár), a tudástár-bejegyzések száma a `depth8.mjs` `articleCount8` értékéből. A korábbi beégetett „/ 63”, „62 kérdőív”, „411 bejegyzés” és „PSYCHE 10.2” feliratok megszűntek (a „Továbbiak” oldal 62-je és a tudástár 411-e eltért a valóditól).
+- **Dokumentáció:** a `docs/MASTER-PROMPT.md` és az `AGENTS.md` tényszámai 63 kérdőívre és 256 skálára, a README és az `index.html` lábléce a 10.49 kiadásra frissült. Szabály nem változott.
+- **Teszt:** új `tests/consistency-test.mjs`: elbukik, ha dokumentációban vagy felületi kódban beégetett kérdőív-, skála-, szócikk- vagy kiadásszám eltér a katalógustól, az audittól vagy a `VERSION`-től.
+- Nincs mentésformátum-, pontozás- vagy tartalomváltozás. Az `app.mjs` 102 090 bájtról 102 211 bájtra változott (keret: 102 400).
+
 ## 10.40 – Használat: bevezető, haladás, globális keresés (2026-12-16)
 
 - **Bevezető:** első indításkor a kezdőlapon (`#today`) egy rövid, kihagyható, 4 lépéses kártya: mi ez, az adat nálad marad, ez nem diagnózis, segítség (116-123, 112) és hol kezdj. Csak akkor jelenik meg, ha a profil üres (nincs mérés, jegyzet, piszkozat). Újranyitható a Beállításokból és a „Továbbiak” oldalról (`#intro`).

@@ -53,6 +53,7 @@ Generált fájl: `node tools/content-trend.mjs`. Kézzel ne szerkeszd. Forrás: 
 | 10.52 | 96c6ece | 2026-12-16 | 55 | 165 | 36 | 256/256 | 0 | 256 | 501676 | 7.7 |
 | 10.50 | 0bc3f48 | 2026-12-16 | 55 | 165 | 36 | 256/256 | 0 | 256 | 501676 | 7.7 |
 | 10.37 | c090841 | 2026-12-16 | 55 | 169 | 40 | 264/264 | 0 | 264 | 513393 | 7.7 |
+| e5c5253 | e5c5253 | 2026-12-16 | 55 | 169 | 40 | 264/264 | 0 | 264 | 513393 | 7.7 |
 | munkafa | – | – | 55 | 169 | 40 | 264/264 | 0 | 264 | 513393 | 7.7 |
 
 ## Szintenkénti átlagok (A / B / C)
@@ -106,6 +107,7 @@ Generált fájl: `node tools/content-trend.mjs`. Kézzel ne szerkeszd. Forrás: 
 | 10.52 | 3277 / 1636 / 1433 | 7.9 / 7.6 / 7.5 |
 | 10.50 | 3277 / 1636 / 1433 | 7.9 / 7.6 / 7.5 |
 | 10.37 | 3277 / 1634 / 1426 | 8 / 7.6 / 7.4 |
+| e5c5253 | 3277 / 1634 / 1426 | 8 / 7.6 / 7.4 |
 | munkafa | 3277 / 1634 / 1426 | 8 / 7.6 / 7.4 |
 
 ## Források
@@ -159,6 +161,7 @@ Generált fájl: `node tools/content-trend.mjs`. Kézzel ne szerkeszd. Forrás: 
 | 10.52 | 714 | 714 | 0 | 256/256 | 0 |
 | 10.50 | 714 | 714 | 0 | 256/256 | 0 |
 | 10.37 | 714 | 714 | 0 | 256/264 | 0 |
+| e5c5253 | 714 | 714 | 0 | 256/264 | 0 |
 | munkafa | 714 | 714 | 0 | 256/264 | 0 |
 
 ## Fordítási lefedettség
@@ -212,6 +215,7 @@ Generált fájl: `node tools/content-trend.mjs`. Kézzel ne szerkeszd. Forrás: 
 | 10.52 | 256/256 | 256/256 | 63/63 | 63/63 | 2604 | 2604 |
 | 10.50 | 256/256 | 256/256 | 63/63 | 63/63 | 2628 | 2628 |
 | 10.37 | 264/264 | 264/264 | 67/67 | 67/67 | 2643 | 2643 |
+| e5c5253 | 264/264 | 264/264 | 67/67 | 67/67 | 2643 | 2643 |
 | munkafa | 264/264 | 264/264 | 67/67 | 67/67 | 2643 | 2643 |
 
 Megjegyzés: a „kész” státusz és a „PubMed-egyeztetett forrású fejezet” szám a `content-audit` kapuja szerinti; a „–” azt jelenti, hogy az adott pillanatképben a mező nem állt rendelkezésre.

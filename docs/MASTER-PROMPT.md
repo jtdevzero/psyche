@@ -10,7 +10,7 @@
 ## 0. A LÉNYEG EGY BEKEZDÉSBEN
 
 A PSYCHE egy magyar nyelvű, statikus (GitHub Pages, build nélkül futó) önismereti platform:
-59 kérdőív, 248 értelmezési terület, tudástár, napló, gyakorlási tervek, helyi és titkosítható adatmentés.
+63 kérdőív, 256 értelmezési terület, tudástár, napló, gyakorlási tervek, helyi és titkosítható adatmentés.
 A mostani fejlesztés célja sorrendben:
 **(1) a pszichológiai tartalom valódi, egyedi elmélyítése, (2) ehhez illeszkedő tartalmi architektúra és mérhető auditrendszer, (3) egységes vizuális megújítás, (4) technikai optimalizálás.**
 Minden állítást (kész, tesztelt, szószám, lefedettség) szkript kimenete igazol, nem a saját becslésed.
@@ -24,7 +24,7 @@ Minden állítást (kész, tesztelt, szószám, lefedettség) szkript kimenete i
 | Repo | https://github.com/jtdevzero/psyche |
 | Éles | https://jtdevzero.github.io/psyche/ |
 | Elődök | jtdevzero/onismeret (b17f154: a kérdőívek, a `mely-*.js` és `ysq-mely.js` mélyelemzések, a közös motor és a tesztek forrása) · jtdevzero/ysq (`index.html`: önálló YSQ-L alkalmazás 18 sémával, YPI-vel, Egészséges Felnőtt móddal, életminőséggel, sémanaplóval) |
-| Aktuális verzió | 10.2 (commit c80f469, 2026-12-14) |
+| Aktuális verzió | 10.2 az audit idején (commit c80f469, 2026-12-14); a jelenlegi verzió egyetlen forrása a `src/core/format.mjs` |
 | Futtatás | Node 22+ · `node serve.mjs` → http://127.0.0.1:4173/ |
 | CI | `.github/workflows/verify.yml` (check, partial, analysis, backup, v4, bundle, Playwright browser-test) |
 | Nyelv | magyar, tegező, közérthető, szakmailag pontos |
@@ -37,7 +37,7 @@ Ezeket az értékeket ne vedd át ellenőrzés nélkül: az első munkamenetben 
 
 **Ami működik és megőrzendő**
 
-- 59 kérdőív, 1443 tétel, 248 skála; a `check.mjs` 708 kiértékelési futást ellenőriz.
+- 63 kérdőív, 1481 tétel, 256 skála; a `check.mjs` 756 kiértékelési futást ellenőriz.
 - Részeredmény-logika 58 kérdőívre (8880 ellenőrzés), riportok, időablak, medián.
 - Mentés/visszaállítás: 177 mérés, 59 piszkozat, titkosítás, ütközéskezelés, hibás fájlok kezelése.
 - 25 tesztközi szabály, 107 tesztpár, 401 tudástári szócikk, 6 interaktív eset, 30/60/90 napos tervek.
@@ -46,8 +46,8 @@ Ezeket az értékeket ne vedd át ellenőrzés nélkül: az első munkamenetben 
 **Ismert hiányok és adósságok**
 
 1. **A mintafejezetek rövidebbek a célnál.** Érzelmi depriváció: 1426 szó, Elhagyatottság: 1803, Bizalmatlanság: 1768. Minőségi mintának jók (hangnem, feltételes fogalmazás, esetek), terjedelmi mintának nem.
-2. **A 248 skálabevezető** (`essays10`) átlagosan 23 szó (15–53). Ez címke, nem tartalom.
-3. **Sablonszöveg 248-szor.** A `depth8.mjs` lenyitható blokkjai („Mindkettő ismerős lehet…”, „Ha a kérdés előfeltevése nem illik rád…”) minden skálán ugyanazok. Ez a közös szöveganyag arányát erősen rontja.
+2. **A 256 skálabevezető** (`essays10`) átlagosan 23 szó (15–53). Ez címke, nem tartalom.
+3. **Sablonszöveg 256-szor.** A `depth8.mjs` lenyitható blokkjai („Mindkettő ismerős lehet…”, „Ha a kérdés előfeltevése nem illik rád…”) minden skálán ugyanazok. Ez a közös szöveganyag arányát erősen rontja.
 4. **A régi mélyelemzések** (`readings-*.mjs`, kb. 43 ezer szó) az onismeretből jöttek. YSQ-sémánként kb. 600 szó, egyenetlen minőségben.
 5. **Az architektúra lapos és verziónevű:** minden a gyökérben, `atlas6`, `model7`, `cases8`, `studio9`, `essays10` jellegű fájlnevek, az `app.mjs` 117 KB. A tartalom JS-objektumokban él, ezért nehezen mérhető és szerkeszthető.
 6. **Ellentmondó dokumentáció.** A `DEVELOPMENT.md` szerint „a mentés nincs titkosítva”, a README szerint van jelszavas titkosított mód. A README változásnapló-folyam, nem dokumentáció.
@@ -159,7 +159,7 @@ A tartalom kerüljön ki a JS-objektumokból szerkeszthető, mérhető fájlokba
 │  ├─ ui/          (komponensek, ikonok, vizualizációk)
 │  └─ app.mjs      (csak összekötés, < 30 KB)
 ├─ content/
-│  ├─ instruments/ (59 kérdőív adatai – ahogy most)
+│  ├─ instruments/ (63 kérdőív adatai – ahogy most)
 │  ├─ scales/<kérdőív>/<skála>.md  (frontmatter + fejezettartalom)
 │  ├─ sources.json (egyetlen, ellenőrzött forrásjegyzék, kulccsal)
 │  └─ glossary/    (fogalmak)
@@ -241,7 +241,7 @@ Egy kiadás akkor kész, ha az elfogadási kritériumok az auditszkript kimenete
 | **10.8.1** | Terapeutamód (10/B pont) és a YSQ kiegészítő mutató | a 10/B pont minden tesztje zöld; titkosítás nélkül nem kapcsolható be; ügyfél-PDF jegyzet nélkül |
 | **10.9** | Kötődés és párkapcsolati dinamika (ECR-R, mélytérkép, LAS, Gottman) | A/B-szint a tiers.json szerint |
 | **11.0** | Tartalmi és minőségi audit, a sablonszövegek kivezetése | közös szöveg aránya teljes oldalon < 15%; 0 ellenőrizetlen forrás élesben |
-| **11.1–11.5** | Személyiség, stressz, érzelemszabályozás, jóllét, egyéb B/C-szintű skálák | 248/248 skála eléri a szintje minimumát |
+| **11.1–11.5** | Személyiség, stressz, érzelemszabályozás, jóllét, egyéb B/C-szintű skálák | 256/256 skála eléri a szintje minimumát |
 | **11.6–11.9** | Vizuális és funkcionális redesign (9–10. pont) | Lighthouse a11y ≥ 95, perf ≥ 90 mobilon; 0 konzolhiba; 8 képernyőméret screenshot-ellenőrzése |
 | **12.0** | Integrált tudásplatform | keresés, kapcsolati háló, személyes könyv és útvonalak a teljes tartalmon |
 
@@ -346,7 +346,7 @@ AUDIT → TERV → MEGVALÓSÍTÁS → TESZT → JAVÍTÁS → ÚJRATESZT → DO
 ## PSYCHE <verzió> – <téma>
 Elkészült: …
 Új vagy bővített fejezetek: <id> – <szószám> szó (<szint>, közös szöveg <x>%)
-Lefedettség: <n>/248 skála a szint minimuma felett (<x>%)  ← auditszkript kimenete
+Lefedettség: <n>/256 skála a szint minimuma felett (<x>%)  ← auditszkript kimenete
 Források: <ellenőrzött>/<összes>
 Módosított fájlok: …
 Tesztek: <parancs> → <eredmény>   (minden parancs külön sor)
