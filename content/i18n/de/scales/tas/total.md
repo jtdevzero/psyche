@@ -122,7 +122,7 @@ Was zeigt sich daran? Ein Satz pro Tag reichte für den Anfang.
 
 ### Erzsébet, 52 Jahre, Kindergärtnerin
 
-Erzsébet findet für andere immer etwas Beruhigendes, für sich selbst nicht. Als ihre Tochter auauszog, erwähnte sie nur ihre Bauchschmerzen.
+Erzsébet findet für andere immer etwas Beruhigendes, für sich selbst nicht. Als ihre Tochter auszog, erwähnte sie nur ihre Bauchschmerzen.
 
 [példa] Bei Erzsébet hat ein Körpersignal die Rolle des Gefühls übernommen.
 
