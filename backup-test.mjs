@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import {tests} from './bank.mjs'
-import {readProfile,mergeProfile,seal,unpack} from './backup.mjs'
+import {readProfile,mergeProfile,seal,unpack,dryRestore,profileCounts} from './backup.mjs'
 const state={favorites:['bf'],goals:[{id:"bf",time:5,done:true,due:"2026-12-30",text:"Cél"}],drafts:{},notes:[{id:null,time:1,text:'Minta'}],history:[]}
 for(const [id,t] of Object.entries(tests)){
  state.drafts[id]={a:{1:0},pos:0,updated:1,flags:[1,t.items.length]}
@@ -51,4 +51,23 @@ assert.deepEqual(readProfile({...plain,drafts:{ysq:{pos:1,a:{1:0},updated:1}}}).
  // titkosított körút
  const sealed=await seal(ok,'haladas-teszt-1234');assert.deepEqual(await unpack(sealed,'haladas-teszt-1234'),ok)
  console.log('OK olvasási haladás: mentés, érvénytelen kulcsok, összefésülés, titkosítás')
+}
+
+// Próbavisszaállítás: írás nélkül megmondja, mi van a fájlban, mi kerülne hozzá és mi veszne el teljes visszaállításnál
+{
+ const current=structuredClone(restored)
+ current.notes.push({id:null,time:777777,text:'csak a jelenlegi profilban'})
+ current.history.shift()
+ const before=JSON.stringify(current)
+ const incoming=structuredClone(restored)
+ incoming.notes.push({id:null,time:888888,text:'csak a fájlban'})
+ const r=dryRestore(current,incoming)
+ assert.equal(JSON.stringify(current),before,'a próba nem módosítja a jelenlegi profilt')
+ assert.equal(r.stable,true);assert.equal(r.mergeable,true)
+ assert.deepEqual(r.file,profileCounts(incoming))
+ assert.equal(r.added.notes,1);assert.equal(r.added.measurements,1)
+ assert.equal(r.lostOnFullRestore.notes,1);assert.equal(r.lostOnFullRestore.measurements,0)
+ assert.deepEqual(dryRestore(restored,restored).added,{measurements:0,notes:0,drafts:0,favorites:0,goals:0,observations:0})
+ assert.throws(()=>dryRestore(current,{...incoming,history:[{...incoming.history[0],d:{t:['x',99,0,1]}}]}))
+ console.log('OK próbavisszaállítás')
 }

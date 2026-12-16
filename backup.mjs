@@ -153,3 +153,33 @@ export async function unpack(file,password){
  const bytes=await crypto.subtle.decrypt({name:'AES-GCM',iv},await derive(password,salt),decode(file.payload))
  return ready(JSON.parse(new TextDecoder().decode(bytes)))
 }
+
+// Próbavisszaállítás (F9): a mentés teljes ellenőrzése és összevetése a jelenlegi profillal, írás nélkül.
+// Megmondja, mi van a fájlban, mi kerülne hozzá egyesítéskor, és mit veszítene a jelenlegi profil a teljes visszaállításkor.
+export function profileCounts(x){
+ return {measurements:x.history.length,notes:x.notes.length,drafts:Object.keys(x.drafts).length,favorites:x.favorites.length,goals:x.goals.length,observations:Object.keys(x.log||{}).length}
+}
+const canon=x=>Array.isArray(x)?x.map(canon):record(x)?Object.fromEntries(Object.keys(x).sort().map(k=>[k,canon(x[k])])):x
+export function dryRestore(current,incoming){
+ const stable=JSON.stringify(canon(readProfile(JSON.parse(JSON.stringify({version:1,...incoming})))))===JSON.stringify(canon(incoming))
+ const file=profileCounts(incoming),have=profileCounts(current)
+ let merged=null
+ try{merged=mergeProfile(current,incoming)}catch{}
+ const lost=(a,b,key)=>{const k=new Set(b.map(key));return a.filter(x=>!k.has(key(x))).length}
+ return {
+  stable,
+  file,
+  current:have,
+  mergeable:!!merged,
+  added:merged?Object.fromEntries(Object.entries(profileCounts(merged)).map(([k,n])=>[k,n-have[k]])):null,
+  // a teljes visszaállítás felülírja a profilt: ezek a jelenlegi elemek nincsenek a fájlban
+  lostOnFullRestore:{
+   measurements:lost(current.history,incoming.history,x=>x.time),
+   notes:lost(current.notes,incoming.notes,x=>x.time),
+   drafts:Object.keys(current.drafts).filter(k=>!(k in incoming.drafts)).length,
+   goals:lost(current.goals,incoming.goals,x=>x.time),
+   favorites:current.favorites.filter(k=>!incoming.favorites.includes(k)).length,
+   observations:Object.keys(current.log||{}).filter(k=>!(k in (incoming.log||{}))).length
+  }
+ }
+}

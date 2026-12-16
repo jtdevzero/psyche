@@ -4,7 +4,8 @@ import assert from 'node:assert/strict'
 import http from 'node:http'
 import {readFile} from 'node:fs/promises'
 import {fileURLToPath} from 'node:url'
-import {chapters} from '../src/generated/chapters.mjs'
+import {chapterIndex} from '../src/generated/chapters.mjs'
+const chapters={};for(const f of [...new Set(Object.values(chapterIndex).map(c=>c.instrument))])Object.assign(chapters,(await import('../src/generated/ch-'+f+'.mjs')).default)
 const root=fileURLToPath(new URL('..',import.meta.url))
 const mime={mjs:'text/javascript',js:'text/javascript',css:'text/css',html:'text/html',png:'image/png',svg:'image/svg+xml',ttf:'font/ttf',webmanifest:'application/manifest+json',json:'application/json'}
 const server=http.createServer(async(req,res)=>{

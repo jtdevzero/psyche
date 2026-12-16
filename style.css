@@ -7,7 +7,7 @@
 .entry,.sheet,#choices{background:white;border:1px solid var(--line);border-radius:16px;padding:20px;margin:12px 0;overflow-wrap:anywhere}
 .entry summary{font-weight:600}.entry summary small{display:block;margin-left:18px;font-weight:400}
 dt{font-weight:600}dd{margin:0 0 15px;color:var(--muted)}
-#choices{max-height:340px;overflow:auto;padding:6px}
+#choices{max-height:340px;overflow:auto;padding:6px;background:var(--surface)}
 #choices label,.scoreline{display:flex;align-items:center;gap:12px;padding:12px;border-bottom:1px solid var(--line);flex-wrap:wrap}
 #choices label{cursor:pointer}#choices label:has(:checked){background:#eeefff}
 #choices input{accent-color:var(--blue);width:20px;height:20px}
@@ -448,9 +448,9 @@ body[data-theme=obsidian] main a.btn{background:#ffdfaf;color:#122231}
 body[data-theme] .swatch7{display:grid;align-content:end;text-align:left;gap:4px;padding:24px;min-height:180px;border:3px solid transparent;border-radius:22px}
 .swatch7 strong{font-size:1.55rem}
 body main button.swatch7[aria-pressed=true]{border-color:#45b09d;box-shadow:0 0 0 3px var(--surface),0 0 0 5px #45b09d}
-body main button[data-palette=porcelain]{background:radial-gradient(circle at 75% 15%,#abcebd 0 15%,transparent 15.5%),#f7f3e7;color:#133732}
-body main button[data-palette=aurora]{background:radial-gradient(circle at 75% 15%,#c9bbff 0 15%,transparent 15.5%),linear-gradient(135deg,#564694,#22163e);color:white}
-body main button[data-palette=obsidian]{background:radial-gradient(circle at 75% 15%,#efc485 0 15%,transparent 15.5%),#0d2032;color:white}
+body main button.swatch7[data-palette=porcelain]{background:radial-gradient(circle at 75% 15%,#abcebd 0 15%,transparent 15.5%),#f7f3e7;color:#133732}
+body main button.swatch7[data-palette=aurora]{background:radial-gradient(circle at 75% 15%,#c9bbff 0 15%,transparent 15.5%),linear-gradient(135deg,#564694,#22163e);color:white}
+body main button.swatch7[data-palette=obsidian]{background:radial-gradient(circle at 75% 15%,#efc485 0 15%,transparent 15.5%),#0d2032;color:white}
 .split7{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,40px);margin-top:22px;overflow-wrap:anywhere}
 .stage7{border-radius:24px;background:radial-gradient(ellipse,#1c525c,#101c30);overflow:hidden;position:relative}
 .stage7:before{content:"";position:absolute;inset:0;background:radial-gradient(#93d9da33 1px,transparent 1.5px) 0 0/19px 19px;pointer-events:none}
@@ -744,3 +744,10 @@ section.done10>h2:after{content:" ✓";font-size:.6em;color:var(--blue);vertical
 }
 /* 10.18: a 65–75 karakteres sorhossz valódi tördelésből mérve (a ch-egység a „0” szélessége, ezért szűkebb a doboz) */
 .intro10>p{max-width:57ch}
+/* 10.20 terapeutamód: feladatfájl, nyomtatható összefoglaló */
+.thTasks{list-style:none;padding:0}.thTasks li{padding:10px 0;border-bottom:1px solid rgba(128,128,128,.25);min-height:44px}
+#thPane button,#thPane .tag,#thPane .btn{min-height:44px}
+.thDocHead h1{font-size:22pt;margin:0 0 6pt}.thDocNote{font-size:10pt}.thDocSec{margin:14pt 0;break-inside:avoid}.thDocSec h2{font-size:15pt;margin:0 0 6pt}
+.thDocTable{border-collapse:collapse;width:100%;margin:8pt 0}.thDocTable th,.thDocTable td{border:1px solid #888;padding:4pt 6pt;text-align:left;vertical-align:top}.thDocTable caption{text-align:left;font-weight:700;padding:4pt 0}
+.thDocFoot{margin-top:18pt;font-size:10pt}
+@media print{body.thPrinting #thPrintArea{color:#000;background:#fff;font:11pt/1.4 system-ui,sans-serif;max-width:none}body.thPrinting #thPrintArea .crisis{break-inside:avoid;background:#fff;color:#000;border:2px solid #000}body.thPrinting .thDocTable th{background:#eee;print-color-adjust:exact}@page{margin:16mm}}

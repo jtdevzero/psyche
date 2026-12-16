@@ -26,7 +26,7 @@ A kérdőív hat állításból áll, mindegyiknél hét fokon jelölöd, mennyi
 
 Az eszköz McCullough, Emmons és Tsang 2002-es, négy vizsgálatból álló munkájából származik. A szerzők szerint az önbeszámoló és a megfigyelői értékelés egyaránt kapcsolódott a pozitív érzelmekhez és a jóllét mutatóihoz, a segítő viselkedéshez és a vallásossághoz, negatívan pedig az irigységhez és az anyagiasságú beállítódáshoz. Ezek a kapcsolatok az extraverzió, a neuroticizmus és az együttműködés kiszűrése után is megmaradtak. A hat tételes változat egydimenziós; Cousin és munkatársai 298, szívbetegség kockázatának kitett afroamerikai felnőtt mintáján az elfogadható belső megbízhatóságot (alfa 0,73) és az egyfaktoros szerkezetet is megerősítették, a hála pozitív érzelemmel és szellemi jóléttel, negatívan a lehangoltsággal járt együtt.
 
-A skála nem mér konkrét hálát, hanem hosszabb távú hajlandóságot. Nem mutatja meg, hogy mi iránt vagy hálás, és azt sem, hogy ez őszinte vagy kötelességből fakadó-e. Nem helyettesíti a jóllét, a lehangoltság vagy a kapcsolatok vizsgálatát. A hat tétel kevés ahhoz, hogy árnyalt képet adjon. A kérdőív helyi fordítás, a magyar változat validációját nem találtam. Az oldal leírása egy amerikai felnőtt minta eloszlására hivatkozik (35 vagy kevesebb az alsó negyed, 39 fölött a felső fél); ezt a számot nem ellenőriztem, ezért tájékozódásnak tekintsd, nem mércének.
+A skála nem mér konkrét hálát, hanem hosszabb távú hajlandóságot. Nem mutatja meg, hogy mi iránt vagy hálás, és azt sem, hogy ez őszinte vagy kötelességből fakadó-e. Nem helyettesíti a jóllét, a lehangoltság vagy a kapcsolatok vizsgálatát. A hat tétel kevés ahhoz, hogy árnyalt képet adjon. A kérdőív helyi fordítás, a magyar változat validációját nem találtam. Az oldal leírása egy amerikai felnőtt minta eloszlására hivatkozik (35 vagy kevesebb az alsó negyed, 39 fölött a felső fél); ez a szám forrásból nem ellenőrzött, ezért tájékozódásnak tekintsd, nem mércének.
 
 ## Hogyan működik {d}
 
@@ -118,7 +118,7 @@ A fenntartó kör rendszerint a „semmi sem elég” és az „ezt mindenki meg
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A sávok (35 vagy kevesebb, 36–38, 39 vagy több) az oldal tájékozódási segédletei; az oldal szerint egy amerikai felnőtt minta eloszlásán alapulnak. A számot nem ellenőriztem, magyar mintán nem próbálták ki, klinikai határérték nincs mögötte.
+A sávok (35 vagy kevesebb, 36–38, 39 vagy több) az oldal tájékozódási segédletei; az oldal szerint egy amerikai felnőtt minta eloszlásán alapulnak. A szám forrásból nem ellenőrzött, magyar mintán nem próbálták ki, klinikai határérték nincs mögötte.
 
 **Ritkábban megélt hála (6–35).** A hat állítás többségét kevésbé érzed igaznak. Ez gyakran terhelt időszakot jelez, és nem jellemhibát. Érdemes megnézni, mi viszi a figyelmedet máshová.
 
@@ -241,4 +241,4 @@ Ha hetek óta levertség, örömtelenség, kilátástalanság vagy magány nyoma
 
 [kutatás] Források: a kérdőív eredete és kapcsolatai (McCullough 2002), a hálaműveletek kísérleti vizsgálata (Emmons 2003), az áttekintés és az elmélet (Wood 2010), a metaanalízis (Davis 2016), a GQ-6 pszichometriája egy különleges mintán (Cousin 2020). Mind csoportszintű.
 
-A hivatkozott munkák nagy része egyetemista, angol nyelvű, amerikai mintán készült, és többnyire egy időpontban mér összefüggést. Davis és munkatársai szerint a hálagyakorlatok hatása kicsi, és az aktív kontrollhoz képest nem mindig különbözik. A kérdőív helyi fordítás: magyar validációját nem találtam, a sávok tájékozódási keretek, az amerikai mintára hivatkozó számot nem ellenőriztem. Szakember nem lektorálta. A pontszám nem diagnózis, nem ítélet és nem jóslat.
+A hivatkozott munkák nagy része egyetemista, angol nyelvű, amerikai mintán készült, és többnyire egy időpontban mér összefüggést. Davis és munkatársai szerint a hálagyakorlatok hatása kicsi, és az aktív kontrollhoz képest nem mindig különbözik. A kérdőív helyi fordítás: magyar validációját nem találtam, a sávok tájékozódási keretek, az amerikai mintára hivatkozó szám forrásból nem ellenőrzött. Szakember nem lektorálta. A pontszám nem diagnózis, nem ítélet és nem jóslat.

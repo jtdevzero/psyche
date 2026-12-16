@@ -110,7 +110,7 @@ Leggyakrabban konfliktus, várakozás, értékelés vagy váratlan jó hír hozz
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az öt tétel átlagát értelmezzük a 0–5 skálán. A sávok (2,5-ig, 3,5-ig, e fölött) a felület saját megállapodásai; klinikai határértékkel vagy hazai referenciával nem támaszthatók alá.
+Az öt tétel átlagát értelmezzük a 0–5 skálán. A sávok (2,5-ig, 3,5-ig, e fölött) helyi megállapodások, nem validált sávok; klinikai határértékkel vagy hazai referenciával nem támaszthatók alá.
 
 **Alacsony.** Ritkán fordítod le érzelemre, amit a tested csinál. Gyakran csak megszokás, nem hiba.
 

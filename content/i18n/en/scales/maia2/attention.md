@@ -65,7 +65,7 @@ Noisy surroundings, notifications, long sitting, tiredness, an argument. A maint
 
 ## Low, medium and high score {d}
 
-The three bands below are this page's own division; there is no published cut-off behind them, and I did not find Hungarian norm data.
+The three bands below are a local division, not validated bands; there is no published cut-off behind them, and I did not find Hungarian norm data.
 
 **Low (below 2.0).** You find it difficult or rare to direct your attention to your body. It may be lack of practice, but the situations in question (noise, pain) may also be hard. **Medium (2.0–3.5).** It works in a quiet situation, and is harder in a distracting environment. **High (above 3.5).** You can usually direct attention to the body and stay there. If Noticing is also low, it is worth checking whether the attention is too theoretical.
 

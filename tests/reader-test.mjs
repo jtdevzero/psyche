@@ -1,11 +1,13 @@
 // Olvasó (10.18): fülek, gyakorlatkártyák, haladás, útvonalak, szószedet, keresés. DOM nélküli tiszta függvények, mind a 248 fejezeten.
 import assert from 'node:assert/strict'
-import {chapters} from '../src/generated/chapters.mjs'
+import {chapterIndex} from '../src/generated/chapters.mjs'
+const chapters={};for(const f of [...new Set(Object.values(chapterIndex).map(c=>c.instrument))])Object.assign(chapters,(await import('../src/generated/ch-'+f+'.mjs')).default)
 import {TABS,sectionGroup,splitExercises,pairs,PATHS,glossaryFor,buildIndex,searchIndex,snippet,queryWords,fold} from '../src/features/reader.mjs'
 import {readProgress,setProgress,progressSummary,parseProgress,fmtProgress,progressKey,PROGRESS_RE} from '../src/core/progress.mjs'
-import {renderSections,exerciseCount,layerLegend,inlineMd,getChapter} from '../src/features/chapter.mjs'
+import {renderSections,exerciseCount,layerLegend,inlineMd,getChapter,loadChapter} from '../src/features/chapter.mjs'
 import {LAYERS} from '../src/core/text.mjs'
 const slugs=Object.keys(chapters)
+await Promise.all(slugs.map(loadChapter))
 // 1. fülek: minden szakasz egy csoportba esik, mindhárom fül minden fejezetben nem üres, a gyakorlatok a Gyakorlás fülön vannak
 let exercises=0,withDur=0
 for(const slug of slugs){

@@ -6,7 +6,7 @@ import {cases8} from './cases8.mjs'
 import {schemaCases8,compare81} from './schema8.mjs'
 import {probes8,schemaProbes8} from './questions8.mjs'
 import {sources8,concepts8} from './glossary8.mjs'
-import {hasChapter,getChapter,huChapter,chapterSlugs,renderSections,renderSources,renderRelated,visibleAt,levelWords,levelMinutes,chapterStatusNote,layerLegend,exerciseCount} from './src/features/chapter.mjs'
+import {hasChapter,getChapter,huChapter,chapterSlugs,isChapterLoaded,loadChapter,renderSections,renderSources,renderRelated,visibleAt,levelWords,levelMinutes,chapterStatusNote,layerLegend,exerciseCount} from './src/features/chapter.mjs'
 import {TABS,PATHS,glossaryFor,buildIndex,searchIndex,queryWords,snippet} from './src/features/reader.mjs'
 import {readProgress,setProgress,progressSummary} from './src/core/progress.mjs'
 export const lessons9=[
@@ -36,7 +36,8 @@ const nav9=()=>'<div class="rail9">'+link9('library10','Olvasó')+link9('studio9
 export function chapter9(id,key){
  const slug=id+'.'+key
  if(!Object.hasOwn(fieldScenes,slug))return ''
- if(hasChapter(slug))return mdChapter9(id,key)
+ // a Markdown-fejezet szövege lustán töltődik (loadChapter); betöltés nélkül a régi, beépített olvasónézet a tartalék
+ if(hasChapter(slug)&&isChapterLoaded(slug))return mdChapter9(id,key)
  const topic=topic9(id)<0?4:topic9(id),l=lessons9[topic],c=catalog[id]
  const [src,event,thought,feeling,response,effect,other,focus]=schemaCases8[slug]||cases8[id]
  const [scene,phrase,task]=fieldScenes[slug],ys=id==='ysq'?compare81[key]:null
@@ -113,6 +114,13 @@ export function render9({main,state,save,view,id,groups}){
  const key=location.hash.split('/')[2],i=/^[0-5]$/.test(id)?+id:0
  if(view==='library10')return library10(main,state)
  if(view==='plan9')return plan9(main,state,save,i,key)
+ // a fejezet szövege kérdőívenként külön modul: első megnyitáskor betöltjük, utána újrarajzolunk
+ if(view==='chapter9'&&Object.hasOwn(fieldScenes,id+'.'+key)&&hasChapter(id+'.'+key)&&!isChapterLoaded(id+'.'+key)){
+  const hash=location.hash
+  main.innerHTML=nav9()+heading9('OLVASÓ',scaleLabels[id][key],catalog[id].n)+'<section class="sheet9" role="status" aria-live="polite"><p>A fejezet betöltése folyamatban…</p></section>'
+  loadChapter(id+'.'+key).then(()=>{if(location.hash===hash)render9({main,state,save,view,id,groups})}).catch(()=>{if(location.hash===hash)main.innerHTML=nav9()+heading9('OLVASÓ',scaleLabels[id][key],catalog[id].n)+'<section class="sheet9" role="alert"><p>A fejezet nem töltődött be. Offline módban csak a korábban megnyitott fejezetek érhetők el. Próbáld meg újra online.</p></section>'})
+  return
+ }
  const page=view==='chapter9'?chapter9(id,key):view==='insight9'?insight9(state.history,groups):view==='lesson9'?lesson9(i):''
  main.innerHTML=nav9()+(page||heading9('MŰHELY','Mi történik bennem?','Válassz egy élethelyzetet. Próbálj ki több választ, majd figyeld meg, mi változik egy saját példádban.')+'<div class="grid9">'+lessons9.map(([title,q],n)=>'<a href="#lesson9/'+n+'" class="tile9"><small>0'+(n+1)+' · '+title+'</small>'+symbol9(n)+'<h2>'+q+'</h2><b>Eset megnyitása ↗</b></a>').join('')+'</div>'+link9('library10','A 248 skála fejezetei'))
  if(view==='chapter9')enrich9(main,id,key,state.history,state,save)
@@ -246,7 +254,7 @@ export function readingAdds9(book,id,key){
  return out
 }
 function enrich9(main,id,key,history,state,save){
- if(hasChapter(id+'.'+key))return bindMd9(main,id,key,history,state,save)
+ if(hasChapter(id+'.'+key)&&isChapterLoaded(id+'.'+key))return bindMd9(main,id,key,history,state,save)
  const target=main.querySelector('.reader9')
  if(!target)return
  target.insertAdjacentHTML('beforebegin',personal10(history,id,key))
@@ -319,7 +327,7 @@ function library10(main,state){
  const sum=progressSummary(state?.log),prog=new Map(sum.rows.map(r=>[r.slug,r]))
  const label=slug=>{const [a,b]=slug.split('.');return scaleLabels[a]?.[b]||slug}
  const href=slug=>'#chapter9/'+slug.split('.').join('/')
- const mark=slug=>{const r=prog.get(slug);return r?' <small class="rdn10">'+r.s.size+'/'+getChapter(slug).sections.length+'</small>':''}
+ const mark=slug=>{const r=prog.get(slug);const ch=getChapter(slug);return r?' <small class="rdn10">'+r.s.size+(ch?'/'+ch.sections.length:' rész')+'</small>':''}
  const last=sum.last&&hasChapter(sum.last)?'<section class="sheet9 cont10"><small>FOLYTATÁS</small><p>'+'<a class="pill9" href="'+href(sum.last)+'">'+e9(label(sum.last))+' ↗</a>'+mark(sum.last)+'</p></section>':''
  const paths='<section class="sheet9 paths10"><small>HOL KEZDJEM?</small><h2>Hat útvonal</h2><p>Szerkesztői javaslat a témák közötti eligazodáshoz. A sorrend nem kötelező, és nem kezelési ajánlás.</p><div class="split9">'+PATHS.map(([pid,title,blurb,slugs])=>{
   const have=slugs.filter(hasChapter),started=have.filter(x=>prog.has(x)).length
@@ -342,10 +350,17 @@ function library10(main,state){
  // teljes szövegű keresés: az index az első kereséskor készül, az éppen beállított nyelvű fejezetekből
  let index=null,timer
  const box=main.querySelector('#fulltext10'),out=main.querySelector('#ftres10'),cnt=main.querySelector('#ftcount10')
- function run(){
-  const ws=queryWords(box.value)
+ let token=0
+ async function run(){
+  const ws=queryWords(box.value),mine=++token
   if(!ws.length){out.textContent='';cnt.textContent='';return}
-  index??=buildIndex(Object.fromEntries(chapterSlugs().map(x=>[x,getChapter(x)])))
+  if(!index){
+   // a fejezetek lusta csomagokban vannak: az első kereséskor mind betöltődik (offline a service worker előre töltött csomagjaiból)
+   cnt.textContent='Keresési jegyzék készítése…'
+   try{await Promise.all(chapterSlugs().map(loadChapter))}catch{cnt.textContent='A fejezetek nem töltődtek be. Ellenőrizd a kapcsolatot.';return}
+   index=buildIndex(Object.fromEntries(chapterSlugs().map(x=>[x,getChapter(x)])))
+  }
+  if(mine!==token)return
   const res=searchIndex(index,box.value,25)
   cnt.textContent=res.length?res.length+' fejezet':'Nincs találat.'
   out.innerHTML=res.map(r=>{

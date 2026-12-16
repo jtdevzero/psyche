@@ -1,7 +1,61 @@
 <!doctype html>
 <html lang="hu"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#143e41"><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon-192.png"><title>PSYCHE · Önismereti térkép</title>
-<link rel="stylesheet" href="style.css"></head><body>
+<link rel="stylesheet" href="style.css">
+<!-- preload:start a modulok előtöltése: a node tools/stamp-sw.mjs írja, kézzel ne szerkeszd -->
+<link rel="modulepreload" href="app.mjs">
+<link rel="modulepreload" href="./studio9.mjs">
+<link rel="modulepreload" href="./depth8.mjs">
+<link rel="modulepreload" href="./model7.mjs">
+<link rel="modulepreload" href="./views7.mjs">
+<link rel="modulepreload" href="./atlas6.mjs">
+<link rel="modulepreload" href="./practice6.mjs">
+<link rel="modulepreload" href="./studio.mjs">
+<link rel="modulepreload" href="./reading-ui.mjs">
+<link rel="modulepreload" href="./storage.mjs">
+<link rel="modulepreload" href="./life.mjs">
+<link rel="modulepreload" href="./visual.mjs">
+<link rel="modulepreload" href="./src/ui/result-board.mjs">
+<link rel="modulepreload" href="./backup.mjs">
+<link rel="modulepreload" href="./src/features/crisis.mjs">
+<link rel="modulepreload" href="./engine.mjs">
+<link rel="modulepreload" href="./src/features/therapist.mjs">
+<link rel="modulepreload" href="./src/features/therapist-task.mjs">
+<link rel="modulepreload" href="./loader.mjs">
+<link rel="modulepreload" href="./src/core/i18n-dom.mjs">
+<link rel="modulepreload" href="./src/features/chapter.mjs">
+<link rel="modulepreload" href="./src/generated/chapters.mjs">
+<link rel="modulepreload" href="./src/core/lang-cache.mjs">
+<link rel="modulepreload" href="./catalog.mjs">
+<link rel="modulepreload" href="./src/core/dom.mjs">
+<link rel="modulepreload" href="./src/core/format.mjs">
+<link rel="modulepreload" href="./src/features/tables.mjs">
+<link rel="modulepreload" href="./src/ui/charts.mjs">
+<link rel="modulepreload" href="./src/features/report-book.mjs">
+<link rel="modulepreload" href="./guide.mjs">
+<link rel="modulepreload" href="./src/features/settings.mjs">
+<link rel="modulepreload" href="./src/features/fragments.mjs">
+<link rel="modulepreload" href="./partial.mjs">
+<link rel="modulepreload" href="./analysis.mjs">
+<link rel="modulepreload" href="./essays10.mjs">
+<link rel="modulepreload" href="./reading-index.mjs">
+<link rel="modulepreload" href="./examples8.mjs">
+<link rel="modulepreload" href="./cases8.mjs">
+<link rel="modulepreload" href="./schema8.mjs">
+<link rel="modulepreload" href="./questions8.mjs">
+<link rel="modulepreload" href="./glossary8.mjs">
+<link rel="modulepreload" href="./src/features/reader.mjs">
+<link rel="modulepreload" href="./src/core/progress.mjs">
+<link rel="modulepreload" href="./topics7.mjs">
+<link rel="modulepreload" href="./book7.mjs">
+<link rel="modulepreload" href="./resource6.mjs">
+<link rel="modulepreload" href="./bands.mjs">
+<link rel="modulepreload" href="./src/core/therapist.mjs">
+<link rel="modulepreload" href="./src/features/therapist-report.mjs">
+<link rel="modulepreload" href="./src/core/i18n.mjs">
+<link rel="modulepreload" href="./src/generated/sources.mjs">
+<link rel="modulepreload" href="./src/core/text.mjs">
+<!-- preload:end --></head><body>
 <div id="notice" role="alert" hidden></div><header><div class="wrap"><a class="brand" href="#today"><img width="38" height="38" alt="" src="psyche.svg"> PSYCHE</a><nav aria-label="Főmenü"></nav><button id="mode" aria-label="Sötét mód">Téma</button></div></header>
 <main class="wrap" tabindex="-1">Betöltés…</main>
 <footer class="wrap"><span id="offline" role="status">Offline előkészítés…</span> · <span id="status" role="status"></span> · PSYCHE 10.3 · Önismereti kiadás<br>Önreflexióhoz készült. Az eredményből nem állítható fel diagnózis.</footer>
