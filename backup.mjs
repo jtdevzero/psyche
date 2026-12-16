@@ -97,15 +97,16 @@ export function readProfile(file){
  if(file.log!=null){
   requireValid(record(file.log))
   for(const [key,x] of Object.entries(file.log)){
-   requireValid((/^(day|wheel|exercise|custom)-[0-9-]+$/.test(key)||KEY_RE.test(key)&&Object.hasOwn(catalog,key.slice(5).split('.')[0]))&&record(x)&&(moment(x.time)||key.startsWith('exercise-7-')&&Number.isSafeInteger(x.time)&&x.time>=-2209075200000&&x.time<=0)&&typeof x.text==='string'&&x.text.length<=8000&&Array.isArray(x.values)&&x.values.length<=30&&x.values.every(v=>Number.isInteger(v)&&v>=0&&v<=10))
+   requireValid((/^(day|wheel|exercise|custom|checkin)-[0-9-]+$/.test(key)||KEY_RE.test(key)&&Object.hasOwn(catalog,key.slice(5).split('.')[0]))&&record(x)&&(moment(x.time)||key.startsWith('exercise-7-')&&Number.isSafeInteger(x.time)&&x.time>=-2209075200000&&x.time<=0)&&typeof x.text==='string'&&x.text.length<=8000&&Array.isArray(x.values)&&x.values.length<=30&&x.values.every(v=>Number.isInteger(v)&&v>=0&&v<=10))
    requireValid(!key.startsWith('day-')||x.values.length===7)
    requireValid(!key.startsWith('wheel-')||x.values.length===8)
-   if(key.startsWith('day-')||key.startsWith('wheel-')){
+   requireValid(!key.startsWith('checkin-')||x.values.length===3)
+   if(key.startsWith('day-')||key.startsWith('wheel-')||key.startsWith('checkin-')){
     const day=key.slice(key.indexOf('-')+1)
     requireValid(/^\d{4}-\d\d-\d\d$/.test(day)&&Number.isFinite(Date.parse(day))&&new Date(day).toISOString().slice(0,10)===day)
    }else if(key.startsWith('exercise-'))requireValid(/^exercise-(?:[0-9]|1\d)-\d+$/.test(key))
    else if(key.startsWith('read-'))requireValid(PROGRESS_RE.test(x.text)&&x.values.length===0)
-   else requireValid(key==='custom-0'||/^custom-1-\d+$/.test(key)&&Object.hasOwn(catalog,x.text))
+   else requireValid(key==='custom-0'||/^custom-1-\d+$/.test(key)&&Object.hasOwn(catalog,x.text)||key==='custom-2'&&x.values.length===3&&x.values.every(v=>v<=1)||/^custom-3-[0-2]$/.test(key)&&x.values.length===0)
    log[key]={time:x.time,text:x.text,values:x.values}
   }
  }

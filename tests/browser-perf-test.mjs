@@ -4,7 +4,8 @@ import assert from 'node:assert/strict'
 import {startServer,launch} from './lib-browser.mjs'
 import {measure} from '../tools/perf-measure.mjs'
 const KB=1024
-const BUDGET={startRawKB:1450,startGzipKB:520,startRequests:62,chapterExtraKB:700,startMs:6000,chapterMs:8000}
+// 10.19: startRequests 62 → 64: az eredmény-extrák, profilkártya, idősor, emlékeztetők és auditoldal külön modul (+1 mért kérés, 1 tartalék). Következő lépés: az auditoldal lusta betöltése.
+const BUDGET={startRawKB:1450,startGzipKB:520,startRequests:64,chapterExtraKB:700,startMs:6000,chapterMs:8000}
 const srv=await startServer(),browser=await launch()
 try{
  const start=await measure(srv.url,'#today',browser,{wait:'.welcome'})

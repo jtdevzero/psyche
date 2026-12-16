@@ -827,10 +827,10 @@
    }
   },
   {
-   "sha": "6cf74a1",
+   "sha": "824344e",
    "date": "2026-12-16",
-   "version": "10.30",
-   "title": "10.30: adatréteg-tesztek: régi mentések migrációja, terapeutamód nagy adattal, escape-fuzz",
+   "version": "10.19",
+   "title": "10.19 Eredmény és idősor: összkép, Mi változott?, gyakorlatajánló, profilkártya, idősor, check-in, emlékeztetők, tartalmi kimutatás",
    "scales": 248,
    "tiers": {
     "A": {
@@ -872,20 +872,20 @@
     "en": {
      "chapters": 248,
      "tests": 59,
-     "uiKeys": 2174
+     "uiKeys": 2258
     },
     "de": {
      "chapters": 248,
      "tests": 59,
-     "uiKeys": 2174
+     "uiKeys": 2258
     }
    }
   },
   {
-   "sha": "8bbcbcd",
+   "sha": "91d529c",
    "date": "2026-12-16",
-   "version": "10.30",
-   "title": "10.30: tests merged with main; therapist client import keeps only known fields; escape-fuzz bundle CSP check; changelog",
+   "version": "10.19",
+   "title": "Merge origin/main a 10.19 ágba (10.18, 10.20, 10.21, 10.29, 10.31)",
    "scales": 248,
    "tiers": {
     "A": {
@@ -927,12 +927,12 @@
     "en": {
      "chapters": 248,
      "tests": 59,
-     "uiKeys": 2249
+     "uiKeys": 2379
     },
     "de": {
      "chapters": 248,
      "tests": 59,
-     "uiKeys": 2249
+     "uiKeys": 2379
     }
    }
   }
@@ -980,12 +980,12 @@
    "en": {
     "chapters": 248,
     "tests": 59,
-    "uiKeys": 2296
+    "uiKeys": 2379
    },
    "de": {
     "chapters": 248,
     "tests": 59,
-    "uiKeys": 2296
+    "uiKeys": 2379
    }
   }
  }

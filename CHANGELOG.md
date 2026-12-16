@@ -2,6 +2,18 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.19 – Eredmény és idősor (2026-12-16)
+
+- **Eredmény:** „Összkép” sor három jelzéssel (skálán belüli legmagasabb, legnagyobb változás, YSQ-nál a legtöbb 5–6-os válasz mint kiegészítő mutató); „Mi változott?” egy mondatos összefoglalóval és két mérés közti sorokkal; gyakorlatajánló a legmagasabb skála fejezetéből (veszélyjelzéses eredménynél nincs ajánlás).
+- **Összevetés (F2):** csak azonos kérdőív, azonos skálanév, azonos tartomány és azonos pontozási verzió (`revision`); a nem összevethető skálák okkal együtt kiírva. A „közel azonos” 5%-os küszöb helyi megállapodás, nem klinikai érték.
+- **Profilkártya (`#card`):** Big Five, YSQ-tartományok (skálaátlagok), kötődés; radar + nem interaktív lollipop sorok, szöveges alternatíva, nyomtatható; más 3–8 skálás kérdőív a választóból.
+- **Idősor (`#series`):** témánként, azonos skálán, jegyzet- és gyakorlatjelzésekkel, „mi történt azon a héten” listával és a napi check-in heti átlagával.
+- **Check-in és emlékeztetők:** napi 3 kattintásos check-in (hangulat, energia, alvás), oldalon belüli emlékeztetők (jegyzet, check-in, újramérés) kapcsolókkal és halasztással; nincs értesítés, nincs hálózat.
+- **Tartalmi kimutatás (`#audit`):** nyilvános oldal a generált `src/generated/audit-public.mjs`-ből (a `tools/content-audit.mjs` állítja elő, `--check` őrzi).
+- **Mentés:** új `log` kulcsok: `checkin-ÉÉÉÉ-HH-NN` (3 egész, 0–10), `custom-2` (emlékeztető-kapcsolók), `custom-3-0..2` (halasztás). A régi mentés változatlanul betölthető (migráció nem kell); a régi kiadás az új kulcsokat tartalmazó fájlt elutasítja.
+- **Felület:** 85 új en/de szöveg; a névvel vagy számmal összefűzött mondatok (pl. a „Mi változott?” mondat) magyarul maradnak.
+- **Tesztek:** új `tests/timeline-test.mjs`; bővített `tests/browser-result-test.mjs` (320, 1280 és 390 px, két téma, kontraszt, 44 px célpont).
+- **Nem ellenőrzött:** valódi mobil- és képernyőolvasós kipróbálás; a nyomtatott profilkártya papíron; a gyakorlatajánló szakmai átnézése.
 ## 10.30 – Mentés- és adattesztek: régi mentések, nagy terapeutatároló, escape-fuzz (2026-12-16)
 
 - **Új tesztek:** `tests/old-save-migration-test.mjs` és `tests/fixtures/old-saves/` (8 fiktív mentés RC2-től 10.8-ig, régi titkosított és pár-fájl), `tests/browser-old-save-test.mjs` (három régi tárolóelrendezés a valódi alkalmazásban), `tests/therapist-large-test.mjs` (6 ügyfél, 600 ülés, veszteségmentes mentés–visszaállítás, törlés, kód- és álnévszabályok), `tests/escape-fuzz-test.mjs` (XSS-minták, sablonkifejezések, RTL, nullkarakter, 30 000 karakteres szöveg, `__proto__`: 71 mező, 280 útvonal, terapeutamód; CSP és no-referrer az `index.html`-en és a `PSYCHE.html`-en).

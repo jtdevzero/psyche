@@ -33,6 +33,7 @@ jobs:
           node tests/old-save-migration-test.mjs
           node tests/ysq-extra-test.mjs
           node tests/result-board-test.mjs
+          node tests/timeline-test.mjs
           node tests/reader-test.mjs
           node tests/scoring-golden-test.mjs
           node tests/band-limit-test.mjs

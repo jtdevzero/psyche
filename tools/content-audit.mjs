@@ -195,11 +195,32 @@ function markdown(out,sum,sourcesInfo){
  L.push('')
  return L.join('\n')
 }
+// Nyilvános kimutatás az alkalmazás számára (src/generated/audit-public.mjs): kérdőívenkénti összesítés, ugyanabból a mérésből, mint az audit/content.json.
+export function publicAudit(json,sj){
+ const verified=new Set(Object.entries(sj?.sources||{}).filter(([,v])=>v.status==='ellenőrzött').map(([k])=>k))
+ const by=new Map()
+ for(const o of json.scales){
+  const g=by.get(o.instrument)||{id:o.instrument,name:o.instrumentName,scales:0,A:0,B:0,C:0,words:0,sources:new Set(),verified:new Set(),ready:0,reviewed:0,meets:0,shared:0}
+  g.scales++;g[o.tier]++;g.words+=o.words.total;g.shared+=o.words.total*o.sharedPct/100;for(const k of o.sourceKeys){g.sources.add(k);if(verified.has(k))g.verified.add(k)}
+  if(o.status==='kész')g.ready++;if(o.review!=='nincs')g.reviewed++;if(o.meetsMinimum)g.meets++
+  by.set(o.instrument,g)
+ }
+ const instruments=[...by.values()].map(g=>[g.id,g.name,g.scales,g.A,g.B,g.C,g.words,g.sources.size,g.verified.size,g.meets,g.ready,g.reviewed,Math.round(g.shared*1000/Math.max(1,g.words))/10])
+ const allKeys=new Set(json.scales.flatMap(o=>o.sourceKeys))
+ const dates=json.scales.map(o=>o.updated).filter(Boolean).sort()
+ return {generated:json.generated,summary:{scales:json.summary.scales,meetMinimum:json.summary.meetMinimum,ready:json.summary.ready,reviewed:json.summary.reviewed,totalWords:json.summary.totalWords,sharedPctSite:json.summary.sharedPctSite,tiers:Object.fromEntries(Object.entries(json.summary.tiers).map(([t,v])=>[t,[v.scales,v.meetMinimum,v.avgDeep,v.avgShared]]))},
+  sources:{used:allKeys.size,total:sj?.total??0,verified:sj?.verified??0,mismatched:sj?.mismatched??0,checkedOn:sj?.generatedOn||'',networkRan:!!sj?.networkRan},
+  chaptersUpdated:{first:dates[0]||'',last:dates.at(-1)||''},
+  // oszlopok: id, név, skála, A, B, C, szószám, forrás, ellenőrzött forrás, szint-minimumot teljesít, kész, átnézett, közös szöveg %
+  columns:['id','name','scales','A','B','C','words','sources','verified','meets','ready','reviewed','sharedPct'],instruments}
+}
+export const pubModule=pub=>'// GENERÁLT FÁJL – ne szerkeszd. Forrás: audit/content.json és audit/sources.json. Generálja: node tools/content-audit.mjs\nexport const auditPublic='+JSON.stringify(pub)+'\n'
 async function main(){
+ let sj0=null
  let verified=[],sourcesInfo='A forrásokat a `node tools/verify-sources.mjs` ellenőrzi (`audit/sources.json`). Az eredmény még nem készült el.'
  const sp=join(root,'audit/sources.json')
  if(existsSync(sp)){
-  const sj=JSON.parse(readFileSync(sp,'utf8'))
+  const sj=JSON.parse(readFileSync(sp,'utf8'));sj0=sj
   verified=Object.entries(sj.sources||{}).filter(([,v])=>v.status==='ellenőrzött').map(([k])=>k)
   sourcesInfo=`Forrásjegyzék: ${sj.total} forrás, ebből ellenőrzött: ${sj.verified}. A forrásellenőrzés ${sj.networkRan?'lefutott':'**nem futott le** (nincs hálózat), ezért egyik forrás sem számít ellenőrzöttnek'}.`
  }
@@ -207,6 +228,8 @@ async function main(){
  const sum=summarize(out)
  const json={generated:new Date().toISOString().slice(0,10),summary:sum,scales:out}
  const md=markdown(out,sum,sourcesInfo)
+ const pub=publicAudit(json,sj0)
+ const pp=join(root,'src/generated/audit-public.mjs')
  const jp=join(root,'audit/content.json'),mp=join(root,'AUDIT-CONTENT.md')
  const strip=j=>JSON.stringify(j,(k,v)=>k==='generated'||k==='updated'?undefined:v)
  if(process.argv.includes('--check')){
@@ -215,9 +238,12 @@ async function main(){
   const oldMd=existsSync(mp)?readFileSync(mp,'utf8'):''
   const norm=s=>s.replace(/\| \d{4}-\d{2}-\d{2} \|\n/g,'| – |\n')
   if(norm(oldMd)!==norm(md))errors.push('AUDIT-CONTENT.md elavult: futtasd a node tools/content-audit.mjs parancsot, és commitold')
+  const oldPub=existsSync(pp)?readFileSync(pp,'utf8'):''
+  if(oldPub.replace(/"generated":"[^"]*"/,'')!==pubModule(pub).replace(/"generated":"[^"]*"/,''))errors.push('src/generated/audit-public.mjs elavult: futtasd a node tools/content-audit.mjs parancsot, és commitold')
  }else{
   mkdirSync(join(root,'audit'),{recursive:true})
   writeFileSync(jp,JSON.stringify(json,null,1)+'\n');writeFileSync(mp,md)
+  mkdirSync(dirname(pp),{recursive:true});writeFileSync(pp,pubModule(pub))
  }
  console.log(`Tartalmi audit: ${sum.scales} skála · szint-minimum: ${sum.meetMinimum}/${sum.scales} (${sum.coveragePct}%) · közös szöveg az oldalon: ${sum.sharedPctSite}% · „kész” fejezet: ${sum.ready}`)
  for(const [t,v] of Object.entries(sum.tiers))console.log(`  ${t}: ${v.scales} skála, minimumot teljesít ${v.meetMinimum}, átlag R/Rész/M: ${v.avgShort}/${v.avgDetailed}/${v.avgDeep}, közös ${v.avgShared}%`)

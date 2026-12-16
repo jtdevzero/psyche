@@ -11,13 +11,14 @@ export const YSQ_DOMAINS=[
  ['V','Túlzott éberség és gátoltság',['ei','us','np','pu']]
 ]
 const rbShare=(v,min,max)=>Math.max(0,Math.min(1,(v-min)/(max-min)))
-function rbRow(key,[label,v,min,max],prior,index){
+function rbRow(key,[label,v,min,max],prior,index,plain=false){
  const same=prior&&prior[0]===label&&prior[2]===min&&prior[3]===max
  const p=rbShare(v,min,max)*100
- return `<li><button class="lolli10" data-open6="${rbEsc(key)}">
+ const [open,close]=plain?['<div class="lolli10 plain10">','</div>']:[`<button class="lolli10" data-open6="${rbEsc(key)}">`,'</button>']
+ return `<li>${open}
   <span class="lolli10-name">${index?`<i>${index}</i>`:''}${rbEsc(label)}</span><b>${rbNum(v)}</b>
   <span class="lolli10-rail" aria-hidden="true"><i style="width:${p.toFixed(1)}%"></i><u style="left:${p.toFixed(1)}%"></u>${same?`<em style="left:${(rbShare(prior[1],min,max)*100).toFixed(1)}%"></em>`:''}</span>
-  <small>${rbNum(min)} – ${rbNum(max)}${same?` · korábban ${rbNum(prior[1])}`:''}</small></button></li>`
+  <small>${rbNum(min)} – ${rbNum(max)}${same?` · korábban ${rbNum(prior[1])}`:''}</small>${close}</li>`
 }
 export function ysqBoard(r,old){
  const have=YSQ_DOMAINS.map(([k,name,keys])=>[k,name,keys.filter(x=>r.d[x])]).filter(x=>x[2].length)
@@ -51,10 +52,11 @@ export function radarBoard(r,old){
  const table=`<table class="sr"><caption>Skálaértékek</caption><tbody>${entries.map(([,[l,v,min,max]])=>`<tr><th>${rbEsc(l)}</th><td>${rbNum(v)} (${rbNum(min)}–${rbNum(max)})</td></tr>`).join('')}</tbody></table>`
  return `<div class="board10 radar10"><svg viewBox="-10 5 540 440" role="img" aria-label="Skálaprofil ${n} tengellyel; az értékek a lenti sorokban és a rejtett táblázatban is szerepelnek">${rings}${comparable?`<polygon points="${poly((k)=>rbShare(old.d[k][1],old.d[k][2],old.d[k][3]))}" fill="none" stroke="currentColor" stroke-dasharray="6 5" opacity=".7"/>`:''}<polygon points="${poly((k,v,min,max)=>rbShare(v,min,max))}" class="rp10"/>${dots}${labels}</svg>${table}${comparable?'<p class="note10">A szaggatott vonal a korábbi mérés ugyanazon a skálán.</p>':''}</div>`
 }
-export function listBoard(r,old){
+// plain=true: nem interaktív sorok (nyomtatható profilkártya), gomb helyett csoport
+export function listBoard(r,old,plain=false){
  const entries=Object.entries(r.d)
  if(!entries.length)return ''
- return `<div class="board10 listboard10"><ul>${entries.map(([k,x],i)=>rbRow(k,x,old?.d[k],entries.length>1?i+1:0)).join('')}</ul></div>`
+ return `<div class="board10 listboard10"><ul>${entries.map(([k,x],i)=>rbRow(k,x,old?.d[k],entries.length>1?i+1:0,plain)).join('')}</ul></div>`
 }
 export function attachmentBoard(r,old){
  const a=r.d.anx,v=r.d.avo
