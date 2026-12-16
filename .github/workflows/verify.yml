@@ -63,6 +63,7 @@ jobs:
       - run: |
           node browser-test.mjs
           node tests/browser-security-test.mjs
+          node tests/browser-crisis-views-test.mjs
           node tests/browser-chapter-test.mjs
           node tests/browser-bundle-test.mjs
           node tests/browser-therapist-test.mjs

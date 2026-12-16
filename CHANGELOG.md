@@ -2,6 +2,13 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.53 – Krízisblokk-lefedettség (2026-12-16)
+
+- **Terapeutaösszefoglaló (nyomtatás/PDF):** a krízisblokk megjelenik, ha bármely szereplő eredmény krízisjelzésű, nem csak a három legutóbbiban (korábban egy régi PHQ-9 önsértés-jelzést három újabb, jelzés nélküli GAD-7 elnyelt).
+- **Nézetek:** krízisblokk az Összehasonlítás, Eredményeim, idősor és profilkártya nézeten is, ha az ott megjelenített mérések között krízisjelzésű van (`crisisRows` a `src/features/crisis.mjs`-ben, a meglévő komponens és a lusta en/de fordítás újrahasználatával). A blokk nem kapcsolható ki.
+- **Nem változott:** küszöbök (a DES-II tulajdonosi döntés, forrás kell), pontozás, mentésformátum.
+- **Tesztek:** `tests/crisis-matrix-test.mjs` (terapeuta-összefoglaló „régi jelzés + újabb ártalmatlan eredmények” eset, nézetek), új `tests/browser-crisis-views-test.mjs` (CI-ban).
+
 ## 10.40 – Használat: bevezető, haladás, globális keresés (2026-12-16)
 
 - **Bevezető:** első indításkor a kezdőlapon (`#today`) egy rövid, kihagyható, 4 lépéses kártya: mi ez, az adat nálad marad, ez nem diagnózis, segítség (116-123, 112) és hol kezdj. Csak akkor jelenik meg, ha a profil üres (nincs mérés, jegyzet, piszkozat). Újranyitható a Beállításokból és a „Továbbiak” oldalról (`#intro`).

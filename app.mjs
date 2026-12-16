@@ -19,7 +19,7 @@ import {dueReminders,remindersHtml,remindersPage,reminderPrefs,setReminderPrefs,
 import {auditPage} from './src/features/audit-page.mjs'
 import {auditPublic} from './src/generated/audit-public.mjs'
 import {seal,unpack,mergeProfile,migrate7} from './backup.mjs'
-import {crisisKinds,crisisKindsOfRow,crisisBlock,loadCrisisLang} from './src/features/crisis.mjs'
+import {crisisKinds,crisisKindsOfRow,crisisBlock,crisisRows,loadCrisisLang} from './src/features/crisis.mjs'
 import {tests} from './engine.mjs'
 import {therapistView} from './src/features/therapist.mjs'
 import {thTaskView} from './src/features/therapist-task.mjs'
@@ -56,7 +56,7 @@ function idle(){
  if(db?.encrypted)idleTimer=setTimeout(lockNow,5*60000)
 }
 for(const ev of ['pointerdown','keydown','input'])document.addEventListener(ev,idle)
-// az app állapota a beállítások modulnak: élő getterek és setterek, hogy a modul mindig a pillanatnyi értéket lássa
+// az app állapota a beállítások modulnak: élő getterek és setterek
 const settings=createSettings({get state(){return state},set state(v){state=v},get db(){return db},get temporary(){return temporary},get locked(){return locked},get stale(){return stale},slot,save,lockNow,panel,rememberHub,empty})
 window.addEventListener('beforeunload',e=>{if(pendingWrites){e.preventDefault();e.returnValue=''}})
 async function open(){
@@ -174,7 +174,7 @@ function pairView(id){
  if(!available.includes(id))id=available[0]
  const list=state.history.filter(r=>r.id===id)
  const options=list.map((r,j)=>`<option value="${j}">${list.length-j}. mérés · ${stamp(r.time)}</option>`).join('')
- panel(`<span class="tag">ÖSSZEHASONLÍTÁS</span><h2>${esc(C[id].title)}</h2>
+ panel(`<span class="tag">ÖSSZEHASONLÍTÁS</span><h2>${esc(C[id].title)}</h2>${crisisRows(list)}
  <div class="pairFields"><label>Kérdőív<select id="pairTest">${available.map(k=>`<option value="${k}" ${k===id?'selected':''}>${esc(C[k].title)}</option>`).join('')}</select></label><label>Első mérés<select id="first">${options}</select></label><label>Második mérés<select id="second">${options}</select></label></div>
  <div id="differences" aria-live="polite"></div><p>A változás az adott skála pontjaiban értendő. Önmagában nem bizonyít javulást vagy romlást. Csak azonos kérdőív, azonos skála és azonos pontozási verzió vethető össze.</p><div class="tools"><button id="pairPrint">Nyomtatás / PDF</button><a href="#history">Eredményeim</a></div>`)
  $('#pairTest').onchange=e=>location.hash='compare/'+e.target.value
@@ -195,7 +195,7 @@ document.documentElement.lang=i18nLang
 await setChapterLang(i18nLang)
 await loadCrisisLang()
 if(i18nLang!=='hu'&&location.protocol!=='file:')await import('./src/features/kb.mjs').then(m=>m.applyKb(i18nLang)).catch(()=>{})
-// a futásidejű fordító csak en/de nyelven töltődik (indulási keret); magyarul és file: alatt nem kell
+// a futásidejű fordító csak en/de nyelven töltődik
 if(i18nLang!=='hu'&&location.protocol!=='file:')import('./src/core/i18n-dom.mjs').then(m=>m.startDomTranslation(i18nLang,document.body)).catch(()=>{})
 $('#mode').onclick=()=>{
  const order=['porcelain','obsidian','aurora']
@@ -428,7 +428,7 @@ function insight(r){
  ${second?`<a class="card" href="#result/${second.time}"><small>${stamp(second.time)}</small><h3>${esc(C[to].title)}</h3>${clean(second.h||C[to].what)} →</a><p>Melyik helyzet jutott eszedbe mindkét kitöltésnél? A két skála pontszámai közvetlenül nem hasonlíthatók össze.</p>`:card(to)}
  <div class="tools"><a class="tag" href="#map/${idx}">Témakör megnyitása →</a></div>`
 }
-// A fejezetek lustán töltődnek: a legmagasabb skálák fejezetét betöltjük, és az első, gyakorlattal rendelkezőből ajánlunk.
+// A fejezetek lustán töltődnek: a legmagasabb skálák fejezetét töltjük be
 async function fillRecommendation(r,count){
  if(r.safety)return
  const slugs=Object.entries(r.d).map(([k,[,v,lo,hi]])=>[k,(v-lo)/(hi-lo)]).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).map(x=>r.id+'.'+x[0]).filter(hasChapter).slice(0,3)
@@ -896,7 +896,7 @@ function more(){
 function progressPage(){
  main.innerHTML='<h1>Fejlődés</h1>'+nav7()+'<div class="tabs50"><a href="#plan6/0">30 / 60 / 90 nap</a><a href="#reflect6">Önreflexió</a><a href="#journal6">Idővonal</a></div><div class="tabs50"><a href="#focus">Heti fókusz</a><a href="#training">Önbizalom-edzés</a><a href="#partners">Páros összevetés</a><a href="#paths">Olvasási utak</a></div>'+practiceLink(state.notes.find(n=>n.step!=null)?.id||state.history[0]?.id||'who5')+links4([['day','Napi állapot','Hét rövid skála és egy gondolat'],['periods','Időszakok','Két tetszőleges időszak és együttjárások'],['duo','Két nézőpont','Közös gyakorlat két résztvevővel'],['timeline','Idővonal','7 és 30 napos átlagok, hőtérkép, események'],['wheel','Életkerék','Nyolc életterület saját értékelése'],['exercise','Műhely','20 önreflexiós gyakorlat és saját kérdéssor'],['notes','Napló','Feljegyzések és címkék'],['paths','Vezetett utak','Összetartozó kérdőívek'],['program','30 napos programok','Egyensúly, kapcsolódás, fejlődés'],['month','Havi összegzés','Célok, jegyzetek és mérések'],['profile','Saját célok','Válassz tesztet és határidőt'],['checkin','Napi check-in','Hangulat, energia, alvás 10 másodperc alatt'],['series','Mérések idősora','Témánként, azonos skálán, jegyzetekkel és check-in heti átlaggal'],['reminders','Emlékeztetők','Jegyzet, check-in, újramérés; csak az oldalon belül'],['progress','Haladás','Kitöltött kérdőívek, olvasás és naplózott napok egy helyen']])+weekly()
 }
-// 10.40 · bevezető, haladás, keresés: lusta modulok (globalThis.psycheUse jegyzék); a „látta” jelzés eszközszintű, nem része a mentésnek
+// 10.40 · bevezető, haladás, keresés: lusta modulok (globalThis.psycheUse); a „látta” jelzés eszközszintű
 let introMem=false
 const introSeen=()=>{try{return introMem||localStorage.getItem('psyche-intro')==='1'}catch{return true}}
 const introDue=()=>!introSeen()&&!state.history.length&&!state.notes.length&&!Object.keys(state.drafts).length
@@ -981,7 +981,7 @@ function remindersView(){
 }
 function cardView(){
  const families=cardFamilies(state.history,C),others=otherRadarTests(state.history,C)
- panel(profileCard(families,{others}))
+ panel(crisisRows(state.history,[...families.map(f=>f.key),...others.map(o=>o.id)])+profileCard(families,{others}))
  $('#cardPrint')?.addEventListener('click',()=>window.print())
  $('#cardPick')?.addEventListener('change',e=>{
   const f=e.target.value&&familyFor(state.history,C,e.target.value)
@@ -1010,7 +1010,7 @@ function seriesView(parts){
   const weeks=weeklyCheckins(state.log||{},m.pts[0].t-7*86400000,m.pts.at(-1).t)
   figure=seriesFigure({label:m.label,min:m.min,max:m.max,pts:m.pts,events:seriesEvents(),weeks,stamp:dateOnly})
  }
- panel(`<a href="#portrait" class="tag">← Profilom</a><h1>Mérések idősora</h1><p>${esc(question)} Egy ábrán csak azonos kérdőív, azonos skála, azonos tartomány és azonos pontozási verzió szerepel. A ◆ jelek a jegyzeteid és gyakorlataid időpontját mutatják.</p>
+ panel(`<a href="#portrait" class="tag">← Profilom</a><h1>Mérések idősora</h1>${crisisRows(state.history,[test])}<p>${esc(question)} Egy ábrán csak azonos kérdőív, azonos skála, azonos tartomány és azonos pontozási verzió szerepel. A ◆ jelek a jegyzeteid és gyakorlataid időpontját mutatják.</p>
  <div class="tools"><label>Témakör<select id="serTheme">${clusters.map(([n,,members],i)=>`<option value="${i}" ${i===themeIx?'selected':''}>${esc(n)} · ${members.filter(k=>state.history.filter(r=>r.id===k).length>=2).length} ismételt</option>`).join('')}</select></label>
  ${withData.length?`<label>Kérdőív<select id="serTest">${withData.map(k=>`<option value="${k}" ${k===test?'selected':''}>${esc(C[k].title)}</option>`).join('')}</select></label>`:''}
  ${keys.length?`<label>Skála<select id="serKey">${keys.map(k=>`<option value="${esc(k)}" ${k===key?'selected':''}>${clean(latestRow.d[k][0])}</option>`).join('')}</select></label>`:''}</div>
@@ -1097,7 +1097,7 @@ function route(){
  else if(view==='therapist')therapistView({main,parts:location.hash.slice(1).split('/'),tests,ensureTest,C,crisisKinds,crisisBlock,notice}).catch(e=>panel(stateView('view',{detail:e.message,next:['#settings','Beállítások']})))
  else if(view==='thtask')thTaskView({main,tests,ensureTest,C,crisisKinds,crisisBlock}).catch(e=>panel(stateView('view',{detail:e.message,next:['#settings','Beállítások']})))
  else if(view==='paths')routes()
- else if(view==='history')panel('<div class="row"><h2>Eredményeim</h2><a class="tag" href="#compare">Összehasonlítás →</a><a class="tag" href="#reports">Riport készítése →</a></div>'+Object.keys(state.drafts).map(card).join('')+(state.history.map(x=>`<a href="#result/${x.time}" class="card sp"><small>${stamp(x.time)}</small><h3>${esc(C[x.id].title)}</h3>${clean(x.h)} →</a>`).join('')||stateView('result')))
+ else if(view==='history')panel('<div class="row"><h2>Eredményeim</h2><a class="tag" href="#compare">Összehasonlítás →</a><a class="tag" href="#reports">Riport készítése →</a></div>'+crisisRows(state.history)+Object.keys(state.drafts).map(card).join('')+(state.history.map(x=>`<a href="#result/${x.time}" class="card sp"><small>${stamp(x.time)}</small><h3>${esc(C[x.id].title)}</h3>${clean(x.h)} →</a>`).join('')||stateView('result')))
  else home()
  main.focus();scrollTo(0,0)
 }
