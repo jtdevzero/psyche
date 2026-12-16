@@ -6,10 +6,10 @@ A magyar marad a forrásnyelv. Az angol (en) és német (de) változat fokozatos
 
 | Réteg | Mennyiség | Megoldás | Állapot |
 |---|---|---|---|
-| 1. Kérdőívek szövege (tételek, válaszok, fejlécek) | 59 kérdőív, 3169 szöveg, 21 724 szó | `content/i18n/<nyelv>/tests/<id>.json` átfedés, `tools/i18n-extract.mjs`, `tools/i18n-check.mjs` | ügynökök fordítják |
-| 2. Felület (menü, gombok, üzenetek) | futásidőben gyűjtött szövegek | szótár `content/i18n/<nyelv>/ui.json`, pontos egyezés és minta | tervezett |
+| 1. Kérdőívek szövege (tételek, válaszok, fejlécek) | 59 kérdőív, 2993 szöveg, 21 548 szó | `content/i18n/<nyelv>/tests/<id>.json` átfedés, `tools/i18n-extract.mjs`, `tools/i18n-check.mjs` | kész: en 59/59, de 59/59 (`i18n-check --strict`) |
+| 2. Felület (menü, gombok, üzenetek) | 2174 kulcs nyelvenként | szótár `content/i18n/<nyelv>/ui.json`, pontos egyezés és minta, `tools/i18n-harvest.mjs` | kész: en 2174/2174, de 2174/2174 |
 | 3. Eredmény- és sávszövegek | függvényekbe ágyazott magyar szövegek | forrásmódosítás, kulcsos `t()` | tervezett |
-| 4. Fejezetek | 248 fejezet, ~490 000 szó | `content/i18n/<nyelv>/scales/…md`, A-szint előbb | tervezett |
+| 4. Fejezetek | 248 fejezet, 492 112 szó | `content/i18n/<nyelv>/scales/…md`, A-szint előbb | kész: en 248/248, de 248/248 (build-index) |
 | 5. Tudástár, olvasók, esszék | ~1,5 MB magyar szöveg | `content/i18n/<nyelv>/…` | tervezett |
 | 6. Krízisblokk | 116-123, 112 | országspecifikus: angol/német felhasználónak a helyi segélyvonal a megfelelő | **tulajdonosi döntés és ellenőrzés kell** |
 
@@ -21,4 +21,7 @@ A magyar marad a forrásnyelv. Az angol (en) és német (de) változat fokozatos
 - Az önálló `PSYCHE.html` egyelőre magyar, mert a fordításfájlok futásidőben töltődnek.
 
 ## Mérés
+Az állapot-táblázat számai szkriptkimenetből jönnek: `node tools/i18n-extract.mjs` (kérdőívek), `node tools/i18n-check.mjs --strict` (kérdőívek, felületi szótár), `node tools/content-trend.mjs` (fejezetek, `docs/TREND.md`).
+`node tests/translation-completeness-test.mjs` méri a magyar maradékot az en/de szövegekben (rétegjelölők, intézménynevek, személynevek kivételével); az ismert maradékok explicit listája nem nőhet (jelenleg 3 magyar birtokos végződésű névalak a német szövegben).
+
 `node tools/i18n-check.mjs --strict` hibátlan; a lefedettséget (kérdőív, felület, fejezet nyelvenként) a későbbi kiadások auditja mutatja.

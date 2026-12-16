@@ -96,7 +96,7 @@ A fenntartó kör mindegyik stílusnál hasonló: a megküzdés rövid távon ke
 
 **Párkapcsolat.** Itt a legerősebb a séma hatása, mert a közelség és a támogatás elvárása itt a legnagyobb. Előfordul, hogy valaki olyan párt választ, aki szintén tartózkodó. Eleinte a nyugalom vonzó lehet, később, ha nehéz időszak jön, az egyik fél a teret adást látja gondoskodásnak, a másik elhagyatottságnak.
 
-[kutatás] Egy 228 pár (mindkét fél) bevonásával végzett 35 napos naplóvizsgálat és egyéves követés szerint az, aki több gyerekkori rossz bánásmódról számolt be, átlagosan kevésbé érezte úgy, hogy a párja gondoskodik róla, érti és érvényesnek tartja őt. Az érzelmi elhanyagolás emléke ezen felül azzal járt együtt, hogy az illető saját megítélése az egy év alatt jobban csökkent. Ez önbevallás, páros minta, és nem jelent okot vagy ítéletet egyik fél felől sem.
+[kutatás] Egy 228 pár (mindkét fél) bevonásával végzett 35 napos naplóvizsgálat és egyéves követés szerint az, aki több gyerekkori rossz bánásmódról számolt be, átlagosan kevésbé érezte úgy, hogy a párja gondoskodik róla, érti és érvényesnek tartja őt. Az érzelmi elhanyagolás emléke ezen felül azzal járt együtt, hogy az illető által érzékelt gondoskodás, megértés és megerősítés az egy év alatt jobban csökkent. Ez önbevallás, páros minta, és nem jelent okot vagy ítéletet egyik fél felől sem.
 
 **Barátság.** Gyakori mintázat, hogy az érintett jó hallgató, aki sokat adott, ritkán kér. A barátai nagy valószínűséggel tisztelik és szeretik, de mivel kevés jelzést kapnak, nem tudják, mikor lenne rá szükség. Az egyoldalú segítő szerep kényelmes, a kölcsönösség viszont kockázatosabbnak tűnik.
 

@@ -133,7 +133,7 @@ A közös elem: az ítélet rövid távon enyhíti a bizonytalanságot („legal
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Itt a két nyers válasz átlagát olvasod le: 1-től 5-ig, fél pontos ugrásokkal. A három tartomány határai (2,5 alatt; 2,5 és 3,5 között; fölötte) az egész kérdőív felosztásából származnak, a repó helyi megállapodása, nem irodalmi küszöb. Két állításnál ez nagyon hozzávetőleges.
+Itt a két nyers válasz átlagát olvasod le: 1-től 5-ig, fél pontos ugrásokkal. A három tartomány határai (2,5 alatt; 2,5 és 3,5 között; fölötte) az egész kérdőív felosztásából származnak, az alkalmazás helyi megállapodása, nem validált sáv, nem irodalmi küszöb. Két állításnál ez nagyon hozzávetőleges.
 
 **Alacsony (2–4 az összeg, átlag legfeljebb 2).** A hibáidra és a nem kedvelt vonásaidra ritkán válaszolsz ítélettel és türelmetlenséggel. A hibáidról így könnyebb nyíltan beszélni, mert nincs mit védeni. Előfordulhat, hogy a kérdőív alulbecsli a keménységet, ha az inkább testben és hallgatásban jelenik meg.
 

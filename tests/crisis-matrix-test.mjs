@@ -133,8 +133,20 @@ for(const id of Object.keys(tests).filter(x=>x!=='phq9'&&x!=='audit')){
 
 // ---------- riport: a nyomtatható riport nem hordoz krízisblokkot ----------
 const appSrc=read('app.mjs')
-const rb=appSrc.slice(appSrc.indexOf('function reportBook('),appSrc.indexOf('function relatedMap('))
+const reportSrc=read('src/features/report-book.mjs')
+const rb=reportSrc.slice(reportSrc.indexOf('function reportBook('),reportSrc.indexOf('function relatedMap('))
 ok(rb.length>200,'a reportBook függvény nem található')
+// valódi megjelenítés: a modul DOM-ot csak importáláskor érint, ezért üres dokumentum-csonkkal tölthető be
+globalThis.document={querySelector:()=>null}
+const {reportBook}=await import('../src/features/report-book.mjs')
+delete globalThis.document
+const rp=[{id:'phq9',title:'PHQ-9',date:new Date().toISOString(),summary:'',scales:[{key:'total',name:'Összpont',value:21,min:0,max:27}]}]
+for(const mask of [false,true]){
+ const html=reportBook(rp,mask,()=>['self-harm','severe-mood'])
+ ok(html.includes('116-123')&&html.includes('112'),'a riport nem tartalmazza a 116-123 / 112 blokkot (mask='+mask+')')
+ ok(!reportBook(rp,mask,()=>[]).includes('116-123'),'krízisjelzés nélkül a riportban nincs blokk')
+}
+checks+=4
 if(/crisis/i.test(rb))checks++
 else known('riport','a riport (reportBook → nyomtatás/PDF) nem tartalmaz krízisblokkot: PHQ-9 9. tétel > 0, PHQ-9 ≥ 20 és AUDIT ≥ 20 eredménynél sem',
  {fájl:'app.mjs reportBook()',hatás:'a kijelölt méréssel kinyomtatott/mentett riportban nincs 116-123 / 112; a riport-adatsor (payload) sem hordozza a safety jelzőt'})
