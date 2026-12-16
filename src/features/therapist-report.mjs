@@ -9,7 +9,7 @@ export function thReportHtml(client,{titles={},withNotes=false,now=Date.now(),cr
  const t=id=>thRepEsc(titles[id]||id)
  const results=client.results.slice().sort((a,b)=>a.time-b.time)
  const tests=[...new Set(results.map(r=>r.test))]
- const crisisKinds=[...new Set(results.slice(-3).flatMap(r=>r.crisis||[]))]
+ const crisisKinds=[...new Set(results.flatMap(r=>r.crisis||[]))]
  const who=withNotes&&client.alias?thRepEsc(client.code)+' · '+thRepEsc(client.alias):thRepEsc(client.code)
  const head=`<header class="thDocHead"><h1>${withNotes?'Terapeutának szóló összefoglaló':'Ügyfélnek szóló összefoglaló'}</h1><p>Ügyfélkód: <strong>${who}</strong> · Készült: ${thRepDay(now)}</p><p class="thDocNote">Önismereti kérdőívek összesítője. Nem diagnózis, és nem helyettesíti a szakmai értékelést. A magyar változatok helyi fordítások, a validálásuk nem ellenőrzött.</p></header>`
  const crisis=crisisKinds.length?crisisBlock(crisisKinds,withNotes?'therapist':'self'):''

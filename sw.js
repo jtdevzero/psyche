@@ -1,4 +1,4 @@
-const cacheName='psyche-static-f4af648452e9'
+const cacheName='psyche-static-edf33330d9a1'
 
 const cacheName='psyche-static-5902b63e904f'const assets=[
 
@@ -9,7 +9,11 @@ const cacheName='psyche-static-285a6a81c2c2'
 
 const cacheName='psyche-static-dab043abbc89'const assets=[
   "./",  "./index.html",
-  "./style.css",
+
+const cacheName='psyche-static-c805f172a024'
+const assets=[
+  "./",
+  "./index.html",  "./style.css",
   "./psyche.svg",
   "./manifest.webmanifest",
   "./icon-192.png",

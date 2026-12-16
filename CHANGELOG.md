@@ -9,6 +9,13 @@ A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnapló
 - **Betöltés:** a `cases` már szerepelt a `PROSE_GROUPS` listában, ezért kódváltozás nem kellett; a fájl lustán, nyelvváltás után töltődik, az induló kérések száma nem nő.
 - **Mérések:** `node tools/i18n-prose-check.mjs --strict` en és de: összesen 1836/2893 szöveg, 20 719/30 281 szó (korábban 880/2893, 12 711/30 281).
 
+## 10.53 – Krízisblokk-lefedettség (2026-12-16)
+
+- **Terapeutaösszefoglaló (nyomtatás/PDF):** a krízisblokk megjelenik, ha bármely szereplő eredmény krízisjelzésű, nem csak a három legutóbbiban (korábban egy régi PHQ-9 önsértés-jelzést három újabb, jelzés nélküli GAD-7 elnyelt).
+- **Nézetek:** krízisblokk az Összehasonlítás, Eredményeim, idősor és profilkártya nézeten is, ha az ott megjelenített mérések között krízisjelzésű van (`crisisRows` a `src/features/crisis.mjs`-ben, a meglévő komponens és a lusta en/de fordítás újrahasználatával). A blokk nem kapcsolható ki.
+- **Nem változott:** küszöbök (a DES-II tulajdonosi döntés, forrás kell), pontozás, mentésformátum.
+- **Tesztek:** `tests/crisis-matrix-test.mjs` (terapeuta-összefoglaló „régi jelzés + újabb ártalmatlan eredmények” eset, nézetek), új `tests/browser-crisis-views-test.mjs` (CI-ban).
+
 ## 10.45 – Fordítás: az esszék vége, en és de (2026-12-16)
 
 - `content/i18n/{en,de}/prose/essays.json`: a hiányzó 94 szöveg lefordítva (3114 szó nyelvenként); az esszék csoport 379/379 szöveg, 10 692/10 692 szó (`node tools/i18n-prose-check.mjs --strict`). Ide tartozik a három hosszú esszé (story10, abandonment10, trust10) hátralévő része is; a tudástár-fájlokban (`kb/`) ma már nincs magyar maradék (413/413 szócikk, 0 hiba).

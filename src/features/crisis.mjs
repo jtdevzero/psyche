@@ -52,6 +52,8 @@ export async function loadCrisisLang(){
  if(l==='hu'||CRISIS_I18N[l])return
  try{Object.assign(CRISIS_I18N,(await import('./crisis-i18n.mjs')).CRISIS_I18N)}catch{}
 }
+// Nézetekhez (összehasonlítás, előzmények, idősor, profilkártya): a megjelenített sorok bármelyikének krízisjelzése blokkot ad (ids: csak ezek a kérdőívek).
+export const crisisRows=(rows,ids)=>crisisBlock(rows.flatMap(r=>!ids||ids.includes(r.id)?crisisKindsOfRow(r):[]))
 // audience: 'self' (saját profil) vagy 'therapist' (terapeutamód, 10/B pont)
 export function crisisBlock(kinds,audience='self'){
  const list=[...new Set(kinds)]
