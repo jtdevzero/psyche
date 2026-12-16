@@ -5,7 +5,7 @@ import {readFile} from 'node:fs/promises'
 import {checkLive} from '../tools/check-live.mjs'
 import {fileURLToPath} from 'node:url'
 const root=fileURLToPath(new URL('..',import.meta.url))
-const mime={mjs:'text/javascript',js:'text/javascript',css:'text/css',html:'text/html',png:'image/png',svg:'image/svg+xml',ttf:'font/ttf',webmanifest:'application/manifest+json',json:'application/json'}
+const mime={mjs:'text/javascript',js:'text/javascript',css:'text/css',html:'text/html',png:'image/png',svg:'image/svg+xml',ttf:'font/ttf',woff2:'font/woff2',webmanifest:'application/manifest+json',json:'application/json'}
 async function serve(mod={}){
  const server=http.createServer(async(req,res)=>{
   let path=new URL(req.url,'http://x').pathname;if(path==='/')path='/index.html'

@@ -10,7 +10,7 @@ import {join,dirname} from 'node:path'
 import {fileURLToPath,pathToFileURL} from 'node:url'
 const root=join(dirname(fileURLToPath(import.meta.url)),'..')
 const sleep=ms=>new Promise(r=>setTimeout(r,ms))
-const TYPES={mjs:/javascript/,js:/javascript/,css:/css/,html:/html/,svg:/svg/,png:/png/,ttf:/font|ttf|octet/,webmanifest:/json|manifest/,json:/json/}
+const TYPES={mjs:/javascript/,js:/javascript/,css:/css/,html:/html/,svg:/svg/,png:/png/,ttf:/font|ttf|octet/,woff2:/font|woff2|octet/,webmanifest:/json|manifest/,json:/json/}
 const localAssets=()=>{
  const sw=readFileSync(join(root,'sw.js'),'utf8')
  return {name:sw.match(/^const cacheName='([^']+)'/m)[1],assets:[...sw.match(/const assets=\[([\s\S]*?)\n\]/)[1].matchAll(/"([^"]+)"/g)].map(m=>m[1])}
