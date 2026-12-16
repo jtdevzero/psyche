@@ -25,6 +25,7 @@ jobs:
           node tests/content-audit-test.mjs
           node tests/content-lint-test.mjs
           node tests/i18n-test.mjs
+          node tests/result-i18n-test.mjs
           node tests/translation-completeness-test.mjs
           node tools/i18n-check.mjs --strict
           node tests/verify-sources-test.mjs
@@ -60,6 +61,7 @@ jobs:
           node tests/browser-result-test.mjs
           node tests/browser-reader-test.mjs
           node tests/browser-i18n-test.mjs
+          node tests/browser-result-i18n-test.mjs
           node tests/browser-old-save-test.mjs
           node tests/escape-fuzz-test.mjs
           node tests/browser-routes-test.mjs

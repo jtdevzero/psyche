@@ -1485,6 +1485,61 @@
      "uiKeys": 2379
     }
    }
+  },
+  {
+   "sha": "3f26db3",
+   "date": "2026-12-16",
+   "version": "10.38",
+   "title": "10.38: Hol kezdjem útvonalak (#start) és magyarázó szabályok (#why)",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 160,
+     "avgDeep": 1648,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 248,
+   "coveragePct": 100,
+   "totalWords": 492189,
+   "uniqueWords": 460130,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 248,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 673,
+    "mismatched": 0,
+    "notRun": 1
+   },
+   "chaptersWithAllSourcesVerified": 247,
+   "translation": {
+    "huTests": 59,
+    "en": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2432
+    },
+    "de": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2432
+    }
+   }
   }
  ],
  "current": {

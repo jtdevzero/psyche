@@ -10,6 +10,22 @@ A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnapló
 - Belső: `stepReasons` (analysis.mjs) és `rankScales` (result-extras.mjs) kiemelve, az app.mjs és a gyakorlatajánló ezeket használja; új modul: `src/features/start-why.mjs` (bundle és service worker listában). Mentésformátum és pontozás változatlan, nincs új tároló kulcs.
 - Fordítás: 54 új felületi szöveg en és de nyelven (i18n-check --strict 120/120).
 - Tesztek: `tests/start-why-test.mjs`, `tests/browser-start-why-test.mjs`, új útvonalak a `tests/lib-routes.mjs`-ben.
+## 10.42 – Teljesítménytartalék (2026-12-16)
+
+- **Betűtípus:** a DM Sans változó betűtípus (`dm-sans.ttf`, 240 KB) helyett `dm-sans.woff2` (89 KB): ugyanaz a glifkészlet és a két változó tengely (opsz, wght), veszteségmentes átalakítás (fontTools, WOFF2). Az induláskor mért gzip-bájt ~519 KB-ról ~498 KB-ra csökkent (a keret változatlan: 520 KB, 64 kérés). A kérések száma nem változott.
+- Követés: `style.css` @font-face, `sw.js` asset-lista, `bundle.mjs` (data:font/woff2), `serve.mjs` és a tesztkiszolgálók MIME-táblái, `tools/check-live.mjs`.
+- Funkció, mentés, pontozás nem változott.
+
+## 10.25 – Eredményszövegek angolul és németül (2026-12-16)
+
+- **Eredményoldalak:** új `content/i18n/<nyelv>/results.json` szótár (kulcs = magyar szöveg, `{n}` minta), a futásidejű DOM-fordító a felületi szótár mellett ezt is használja; a tizedes vesszős szám egy `{n}`, angolul ponttal; a dátum angolul és németül számokból áll. Hiányzó fordításnál magyar a tartalék, a bundle magyar marad.
+- **Gyűjtés:** `tools/i18n-harvest-results.mjs` fiktív válaszkészletekből (10 minta/kérdőív, részeredmény, profil, összehasonlítás) 4278 magyar eredményszöveget gyűjt; az `audit/i18n-results.json` kérdőívenként tárolja, mely szövegek tartoznak hozzá.
+- **Lefedettség (`node tools/i18n-check.mjs`):** 16/59 kérdőív eredményszövege teljes mindkét nyelven (PHQ-9, GAD-7, YSQ, Big Five, AUDIT, WHO-5, PSS-10, RSES, SWLS, GSE, UCLA, SCI, Epworth, LOT-R, BRS, MAAS); az általános oldalak (előzmények, összehasonlítás, riport) 205/205; összesen en 1045, de 1047 a 2922 szövegből.
+- **Krízisblokk:** kétnyelvű, a 116-123 „(Hungary)” / „(Ungarn)” jelöléssel, a 112 és „helyi segélyhívó (az EU-ban 112)” mondattal; módszer sehol; a blokk egyik nyelven sem kapcsolható ki, a pontozás és a küszöbök nem változtak.
+- **Hiba javítva:** az azonos szövegű fordítás végtelen DOM-frissítési hurkot okozott volna; a mezők `placeholder` és `aria-label` tulajdonsága is fordítódik.
+- **Nem fordított:** a további 43 kérdőív eredményszövege (a lista az `i18n-check` kimenetén), tudástár, esszék.
+- **Nem ellenőrzött:** anyanyelvi és szakmai átnézés; a szövegek gépi támogatással készült, nem validált fordítások.
+- **Tesztek:** `tests/result-i18n-test.mjs`, `tests/browser-result-i18n-test.mjs`, `tools/i18n-check.mjs --strict`.
 
 ## 10.19 – Eredmény és idősor (2026-12-16)
 

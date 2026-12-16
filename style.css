@@ -248,7 +248,7 @@ main:focus{outline:none}.portraitGrid .card .row{margin-top:0}.portraitGrid .car
 @media screen and (max-width:640px){.brand img{width:32px;height:32px}}
 @media print{body.dark,body.dark .pane,body.dark .panel,body.dark .card,body.dark .taskBox{background:white!important;color:#172e35!important;--blue:#174957;--muted:#415360;--line:#c8d6d7;color-scheme:light}body.dark p,body.dark small,body.dark h1,body.dark h2,body.dark h3{color:#172e35!important}.tools:has([data-period]){display:flex}}
 
-@font-face{font-family:"DM Sans";src:url("./dm-sans.ttf") format("truetype");font-style:normal;font-weight:100 1000;font-display:swap}
+@font-face{font-family:"DM Sans";src:url("./dm-sans.woff2") format("woff2");font-style:normal;font-weight:100 1000;font-display:swap}
 :root{--type:"DM Sans","Segoe UI Variable","Segoe UI",system-ui,sans-serif}
 body,body.dark,body :is(h1,h2,h3,h4,h5,h6,button,input,textarea,select,summary,.brand,.tag,.btn,.dial strong,.quick b,.readCard strong,.paper h2,.paper,.axis b,.partialrow strong,.summary b){font-family:var(--type);font-optical-sizing:auto}
 body{font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
