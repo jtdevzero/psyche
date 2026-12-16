@@ -42,6 +42,21 @@ A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnapló
 - **Nem fordított:** a krízisblokk szövege en/de nyelven (magyar tartalék marad); a próbavisszaállítás összesítő mondata számokkal együtt magyar.
 - **Nem ellenőrzött:** valódi PDF-nyomtatás iOS Safarin és Androidon, képernyőolvasós bejárás; az en/de fordítás anyanyelvi átnézése; a jogi tájékoztató (adatkezelői szerep) jogász általi átnézése.
 - **Ismert korlát:** a terapeutatároló teljes, külön mentése/visszaállítása nincs (csak ügyfélenkénti titkosított export); a feladatfájl lejárata nincs; `tests/browser-chapter-test.mjs` ebben a környezetben nem futott le (külső forráshivatkozások hálózati tiltása miatt időtúllépés).
+## 10.18 – Olvasó (2026-12-16)
+
+- **Fülek:** a fejezet 15 szakasza három fülön (Megértés / Életben / Gyakorlás), ARIA-tabpanel, nyílbillentyűs váltás. A Röviden / Részletesen / Mélyebben mélységváltó megmaradt; az Életben és a Gyakorlás fül a Mélyebben szintre vált, mert ezek a szakaszok ott vannak. Mély hivatkozások: `#chapter9/<kérdőív>/<skála>/practice`, `/life`, `/deep/s<szakaszsorszám>`; a régi `/deep` és `/quick` útvonal változatlan.
+- **Haladás:** szakaszonként „Elolvastam”, gyakorlatonként „Kipróbáltam”, haladásjelző sáv, fülenkénti számláló és „Folytatás az első el nem olvasott résznél”. Tárolás: a profil `log` objektumában, `read-<fejezet>` kulccsal (`s:0,3;e:1`), ezért a mentésbe, a visszaállításba és a titkosított mentésbe beleesik; új tárolóformátum nincs. A `backup.mjs` ellenőrzi a kulcsot és a szöveget, az összefésülés egyesíti az elolvasott részeket; régi, haladás nélküli mentés változatlanul olvasható (`backup-test.mjs`).
+- **Gyakorlatkártyák:** a Gyakorlatok szakasz kártyái pipálhatók, időtartam-jelvénnyel és kiemelt biztonsági megjegyzéssel.
+- **Párbeszéd-buborékok:** az esetek párbeszédblokkjai váltakozó oldalú buborékok.
+- **Rétegjelvények:** a [kutatás] [modell] [magyarázat] [példa] [kérdés] jelölők szöveggel és alakkal (◆ ▲ ● ■ ?), eltérő szegélymintával, plusz magyarázó lista („Mit jelentenek a jelölések?”).
+- **Szószedet:** a fejezet szövegében előforduló tudástár-fogalmak (tőalapú egyezés).
+- **Könyvtár:** hat „Hol kezdjem?” útvonal (szerkesztői javaslat, lektorálatlan), „Folytatás” sor, haladásszámlálók, offline teljes szövegű keresés (ékezet- és kisbetű-független, szakaszra ugró találatok).
+- **Nyomtatás:** „Nyomtatás” gomb; nyomtatáskor minden fül látszik, a vezérlők nem.
+- **Megjelenés:** 57ch-s szövegoszlop (mért teli sor kb. 65–75 karakter), 44 px-es célpontok, AA kontraszt mindhárom témában (a teszt méri), `prefers-reduced-motion`.
+- **Fordítás:** 44 új felületi szöveg magyarul, angolul és németül (kézzel felvéve, mert az `i18n-harvest` interakcióra megjelenő szöveget nem lát); a tudástár-szószedet leírásai és néhány skálacím még nincs lefordítva.
+- **Tesztek:** új `tests/reader-test.mjs` (mind a 248 fejezeten) és `tests/browser-reader-test.mjs`; `backup-test.mjs` bővítve.
+- **Nem készült el:** olvasási pozíció megjegyzése, fejezeten belüli keresés/kiemelés, koppintásra nagyítható ábrák, valódi PDF-export, képernyőolvasós és mobilos kipróbálás.
+- **Ismert korlát:** a tároló a betöltött `log` objektumot helyben módosítva nem menti (a hasonlítás a saját hivatkozásán fut); az olvasó ezért új objektumot állít be. A `life.mjs`/`app.mjs` meglévő `state.log[...]=` írásai ugyanezt a mintát követik, ezt külön érdemes ellenőrizni.
 
 ## 10.23 – Fejezetek angolul és németül (2026-12-16)
 

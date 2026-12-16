@@ -827,10 +827,10 @@
    }
   },
   {
-   "sha": "a9e4620",
+   "sha": "6cf74a1",
    "date": "2026-12-16",
-   "version": "10.29",
-   "title": "10.29 Regressziós tesztek: pontozási aranyteszt, sávhatárok, krízismátrix",
+   "version": "10.30",
+   "title": "10.30: adatréteg-tesztek: régi mentések migrációja, terapeutamód nagy adattal, escape-fuzz",
    "scales": 248,
    "tiers": {
     "A": {
@@ -882,16 +882,16 @@
    }
   },
   {
-   "sha": "4c7cd6d",
+   "sha": "8bbcbcd",
    "date": "2026-12-16",
-   "version": "10.29",
-   "title": "Merge main into feat/10.29-tesztek-pontozas; crisis block in printable report; crisis-matrix test follows report-book module",
+   "version": "10.30",
+   "title": "10.30: tests merged with main; therapist client import keeps only known fields; escape-fuzz bundle CSP check; changelog",
    "scales": 248,
    "tiers": {
     "A": {
      "scales": 55,
      "meetMinimum": 55,
-     "avgDeep": 3276,
+     "avgDeep": 3277,
      "avgShared": 7.9
     },
     "B": {
@@ -909,63 +909,8 @@
    },
    "meetMinimum": 248,
    "coveragePct": 100,
-   "totalWords": 492172,
-   "uniqueWords": 460154,
-   "sharedPctSite": 7.7,
-   "ready": 0,
-   "sectionsFull": 248,
-   "reviewed": 0,
-   "sources": {
-    "total": 674,
-    "verified": 673,
-    "mismatched": 0,
-    "notRun": 1
-   },
-   "chaptersWithAllSourcesVerified": 247,
-   "translation": {
-    "huTests": 59,
-    "en": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2249
-    },
-    "de": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2249
-    }
-   }
-  },
-  {
-   "sha": "7781dde",
-   "date": "2026-12-16",
-   "version": "7781dde",
-   "title": "stamp-sw: cache name after report-book change",
-   "scales": 248,
-   "tiers": {
-    "A": {
-     "scales": 55,
-     "meetMinimum": 55,
-     "avgDeep": 3276,
-     "avgShared": 7.9
-    },
-    "B": {
-     "scales": 160,
-     "meetMinimum": 160,
-     "avgDeep": 1648,
-     "avgShared": 7.5
-    },
-    "C": {
-     "scales": 33,
-     "meetMinimum": 33,
-     "avgDeep": 1463,
-     "avgShared": 7.5
-    }
-   },
-   "meetMinimum": 248,
-   "coveragePct": 100,
-   "totalWords": 492172,
-   "uniqueWords": 460154,
+   "totalWords": 492189,
+   "uniqueWords": 460130,
    "sharedPctSite": 7.7,
    "ready": 0,
    "sectionsFull": 248,
@@ -1035,12 +980,12 @@
    "en": {
     "chapters": 248,
     "tests": 59,
-    "uiKeys": 2249
+    "uiKeys": 2296
    },
    "de": {
     "chapters": 248,
     "tests": 59,
-    "uiKeys": 2249
+    "uiKeys": 2296
    }
   }
  }

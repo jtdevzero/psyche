@@ -2,6 +2,7 @@
 import {chapterIndex} from '../generated/chapters.mjs'
 import {sources8,sourcesCheckedOn} from '../generated/sources.mjs'
 import {LAYERS,words,readMinutes} from '../core/text.mjs'
+import {sectionGroup,splitExercises} from './reader.mjs'
 // A fejezetek szövege kérdőívenként külön modulban van (src/generated/ch-<kérdőív>.mjs), és csak megnyitáskor töltődik be.
 // A jegyzék (chapterIndex) könnyű, ebből tudjuk, hogy van-e fejezet. A szöveghez előbb `await loadChapter(slug)` kell.
 // Az önálló PSYCHE.html a magyar szövegeket előre beregisztrálja a chapterPacks-be, ott nincs dinamikus import.
@@ -9,6 +10,9 @@ export const chapterPacks=new Map()
 const chapterLoaders=new Map()
 export const hasChapter=slug=>Object.hasOwn(chapterIndex,slug)
 export const chapterMeta=slug=>hasChapter(slug)?chapterIndex[slug]:null
+export const chapterSlugs=()=>Object.keys(chapterIndex)
+// a magyar eredeti szöveg (a szószedet és a keresés ebből dolgozik); csak betöltött csomagból
+export const huChapter=slug=>hasChapter(slug)?chapterPacks.get(chapterIndex[slug].instrument)?.[slug]||null:null
 // Fordítások: az en/de fejezetek a magyar szerkezetre kerülnek (cím és szakaszok cserélődnek, forrás, szint, kapcsolatok maradnak).
 let chapterLang='hu';const chapterTr=new Map(),chapterMerged=new Map()
 export async function setChapterLang(lang){
@@ -38,7 +42,7 @@ export const getChapter=slug=>{
   if(!hu)return null
   const t=chapterTr.get(chapterIndex[slug].instrument)?.[slug]
   if(!t)return hu
-  if(!chapterMerged.has(slug))chapterMerged.set(slug,{...hu,title:t.title,sections:hu.sections.map((s,i)=>({...s,h:t.sections[i].h,blocks:t.sections[i].blocks}))})
+  if(!chapterMerged.has(slug))chapterMerged.set(slug,{...hu,title:t.title,sections:hu.sections.map((s,i)=>({...s,h:t.sections[i].h,hu:s.h,hb:s.blocks,blocks:t.sections[i].blocks}))})
   return chapterMerged.get(slug)
 }
 const escMd=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
@@ -48,17 +52,49 @@ export const inlineMd=t=>escMd(t).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>'
 export const visibleAt=(section,level)=>level>=2||(level===1&&section.level!=='x')||(level===0&&section.level==='r')
 export const levelWords=(ch,level)=>ch.sections.filter(s=>visibleAt(s,level)).reduce((n,s)=>n+s.words,0)
 export const levelMinutes=(ch,level)=>readMinutes(levelWords(ch,level))
+// Rétegjelvény: szöveg + alak (nem csak szín). Az alak a CSS-ben is eltérő szegélyt kap.
+const LAYER_ICON={kutatás:'◆',modell:'▲',magyarázat:'●',példa:'■',kérdés:'?'}
+export const LAYER_HELP={
+ kutatás:'Publikált vizsgálat vagy összefoglaló alapján. A forrás a fejezet végén szerepel. Egy vizsgálat csoportszintű eredménye nem mond el semmit biztosan rólad.',
+ modell:'Egy szakmai elmélet leírása. Hasznos gondolkodási keret, de nem mért tény.',
+ magyarázat:'Egy lehetséges értelmezés. Más magyarázat is elképzelhető, és a te élethelyzetedre nem biztos, hogy igaz.',
+ példa:'Kitalált, szerkesztett helyzet a szemléltetéshez. Nem valódi eset és nem diagnózis.',
+ kérdés:'Neked szól, nem kell leírnod. Nincs jó vagy rossz válasz.'
+}
+export function layerLegend(){
+ return '<details class="sheet9 legend10"><summary>Mit jelentenek a jelölések?</summary><dl>'+Object.keys(LAYERS).map(k=>'<dt><span class="layer10" data-layer="'+escMd(k)+'"><span class="ly10-ic" aria-hidden="true">'+LAYER_ICON[k]+'</span>'+escMd(LAYERS[k])+'</span></dt><dd>'+escMd(LAYER_HELP[k])+'</dd>').join('')+'</dl></details>'
+}
 function blockMd(b){
  if(b.k==='h3')return '<h3>'+inlineMd(b.t)+'</h3>'
  if(b.k==='ul')return '<ul>'+b.items.map(i=>'<li>'+inlineMd(i)+'</li>').join('')+'</ul>'
  if(b.k==='ol')return '<ol>'+b.items.map(i=>'<li>'+inlineMd(i)+'</li>').join('')+'</ol>'
- if(b.k==='q')return '<blockquote class="dlg10">'+b.lines.map(l=>'<p>'+inlineMd(l)+'</p>').join('')+'</blockquote>'
- const label=b.layer&&LAYERS[b.layer]?'<small class="layer10" data-layer="'+escMd(b.layer)+'">'+escMd(LAYERS[b.layer])+'</small>':''
+ // párbeszéd: váltakozó oldalú buborékok (a sorok sorrendje az elhangzás sorrendje)
+ if(b.k==='q')return '<blockquote class="dlg10">'+b.lines.map((l,i)=>'<p class="bub10 bub10-'+(i%2?'b':'a')+'">'+inlineMd(l)+'</p>').join('')+'</blockquote>'
+ const label=b.layer&&LAYERS[b.layer]?'<small class="layer10" data-layer="'+escMd(b.layer)+'"><span class="ly10-ic" aria-hidden="true">'+(LAYER_ICON[b.layer]||'')+'</span>'+escMd(LAYERS[b.layer])+'</small>':''
  return '<p'+(b.layer?' class="lay10" data-layer="'+escMd(b.layer)+'"':'')+'>'+label+inlineMd(b.t)+'</p>'
 }
+const readBtn=i=>'<div class="rd10row"><button type="button" class="rd10" data-read10="'+i+'" aria-pressed="false"><span class="ck10" aria-hidden="true"></span>Elolvastam</button></div>'
+const SAFE=/^\*(vigyázz|biztonsági megjegyzés)/i
+// A Gyakorlatok szakasz: bevezető + pipálható kártyák (cím, időtartam, cél, biztonsági megjegyzés). A sorszám a fejezeten belüli gyakorlatsorszám.
+function exercisesMd(s){
+ const {intro,cards}=splitExercises(s.blocks,s.hb||s.blocks)
+ return intro.map(blockMd).join('')+'<div class="exs10">'+cards.map((c,n)=>{
+  const body=c.blocks.map((b,j)=>{
+   const html=blockMd(b),hu=c.huBlocks[j]?.t||b.t||''
+   if(b.k==='p'&&SAFE.test(hu))return html.replace('<p','<p class="exsafe10"')
+   if(j===c.metaAt)return html.replace('<p','<p class="exmeta10"')
+   return html
+  }).join('')
+  return '<article class="ex10" data-ex10-card="'+n+'"><div class="exh10"><h3>'+inlineMd(c.title)+'</h3>'+(c.duration?'<span class="exdur10"><span aria-hidden="true">⏱</span> <span>Időtartam:</span> <b>'+escMd(c.duration)+'</b></span>':'')+'</div>'+body+'<button type="button" class="ex10-done" data-ex10="'+n+'" aria-pressed="false"><span class="ck10" aria-hidden="true"></span>Kipróbáltam</button></article>'
+ }).join('')+'</div>'
+}
 export const sectionId=(slug,i)=>'md10-'+slug.replace('.','-')+'-'+i
+export const exerciseCount=ch=>{const g=ch.sections.find(s=>sectionGroup(s.hu??s.h)==='p');return g?g.blocks.filter(b=>b.k==='h3').length:0}
 export function renderSections(ch){
- return ch.sections.map((s,i)=>'<section class="md10" id="'+sectionId(ch.id,i)+'" data-level="'+escMd(s.level)+'"><h2 tabindex="-1">'+escMd(s.h)+'</h2>'+s.blocks.map(blockMd).join('')+'</section>').join('')
+ return ch.sections.map((s,i)=>{
+  const g=sectionGroup(s.hu??s.h)
+  return '<section class="md10" id="'+sectionId(ch.id,i)+'" data-level="'+escMd(s.level)+'" data-i="'+i+'"'+(g?' data-group="'+g+'"':'')+'><h2 tabindex="-1">'+escMd(s.h)+'</h2>'+(g==='p'?exercisesMd(s):s.blocks.map(blockMd).join(''))+readBtn(i)+'</section>'
+ }).join('')
 }
 const hrefMd=ref=>/^https:/.test(ref)?ref:'https://pubmed.ncbi.nlm.nih.gov/'+ref+'/'
 export function renderSources(ch,labels={}){

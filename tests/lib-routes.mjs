@@ -9,7 +9,7 @@ export const routes=[
  ['patterns',null],['books',null],['paths',null],['partners',null],['training',null],['focus',null],
  ['summary6',null],['demo6',null],['plan6',null],['reflect6',null],['journal6',null],
  ['lexicon',null],['work8/ysq/ei',null],['concept8',null],['sources8',null],
- ['library10',null],['studio9',null],['lesson9/0',null],['chapter9/ysq/ei','#md10'],['chapter9/ysq/ei/deep','#md10'],['chapter9/ysq/ei/quick','#md10'],['insight9',null],['plan9',null],
+ ['library10',null],['studio9',null],['lesson9/0',null],['chapter9/ysq/ei','#md10'],['chapter9/ysq/ei/deep','#md10'],['chapter9/ysq/ei/quick','#md10'],['chapter9/ysq/ei/practice','#md10'],['chapter9/ysq/ei/life','#md10'],['chapter9/ysq/ei/deep/s3','#md10'],['insight9',null],['plan9',null],
  ['read/ysq',null],['read/ysq/ei',null],['more',null],['growth',null],['quality',null],['exercise/0',null],['timeline',null],['periods',null],['duo',null],['day',null],['wheel',null],
  ['practice/ysq',null],['month/who5',null],['program/who5',null],['reports',null],['notes',null],['settings','#inspect'],['therapist',null],['thtask',null],
  ['nincs-ilyen-nezet',null]

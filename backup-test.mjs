@@ -33,6 +33,26 @@ assert.throws(()=>readProfile({...plain,favorites:['unknown']}))
 assert.throws(()=>readProfile({...plain,drafts:{ysq:{pos:0,a:{},flags:[245]}}}))
 assert.deepEqual(readProfile({...plain,drafts:{ysq:{pos:1,a:{1:0},updated:1}}}).drafts.ysq.a,{1:0})
 
+// 10.18: olvasási haladás a profil napló-objektumában (read-<fejezet>); régi mentés (haladás nélkül) változatlanul olvasható
+{
+ const prog=(text,time=10)=>({time,text,values:[]})
+ const withLog=log=>({...plain,log})
+ assert.equal(readProfile(plain).log,undefined,'régi mentés napló nélkül marad')
+ const ok=readProfile(withLog({'read-ysq.ed':prog('s:0,3,5;e:1'),'read-bf.N':prog('s:;e:0')}))
+ assert.equal(ok.log['read-ysq.ed'].text,'s:0,3,5;e:1')
+ assert.deepEqual(readProfile(withLog({'day-2026-12-01':{time:3,text:'',values:[1,1,1,1,1,1,1]},'read-ysq.ed':prog('s:1;e:')})).log['read-ysq.ed'].text,'s:1;e:')
+ for(const bad of [{'read-nincs.x':prog('s:1;e:')},{'read-ysq.ed':prog('s:a;e:')},{'read-ysq.ed':{...prog('s:1;e:'),values:[1]}},{'read-ysq.ed':prog('s:1;e:'+',1'.repeat(41))},{'read-ysq.ed/x':prog('s:1;e:')},{'read-ysq.':prog('s:1;e:')}])
+  assert.throws(()=>readProfile(withLog(bad)),Error,'érvénytelen haladás: '+Object.keys(bad))
+ // összefésülés: az elolvasott részek egyesülnek, a többi napló-kulcs szabálya nem változik
+ const a=readProfile(withLog({'read-ysq.ed':prog('s:0,1;e:0',20)})),b=readProfile(withLog({'read-ysq.ed':prog('s:1,2;e:3',30),'read-bf.N':prog('s:4;e:',5)}))
+ const m=mergeProfile(a,b).log
+ assert.equal(m['read-ysq.ed'].text,'s:0,1,2;e:0,3');assert.equal(m['read-ysq.ed'].time,30);assert.equal(m['read-bf.N'].text,'s:4;e:')
+ assert.deepEqual(mergeProfile(a,a),a,'idempotens')
+ // titkosított körút
+ const sealed=await seal(ok,'haladas-teszt-1234');assert.deepEqual(await unpack(sealed,'haladas-teszt-1234'),ok)
+ console.log('OK olvasási haladás: mentés, érvénytelen kulcsok, összefésülés, titkosítás')
+}
+
 // Próbavisszaállítás: írás nélkül megmondja, mi van a fájlban, mi kerülne hozzá és mi veszne el teljes visszaállításnál
 {
  const current=structuredClone(restored)
