@@ -2,6 +2,15 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.55 – Terapeutamód kontraszt, „Ugrás a tartalomra”, nyomtatás sötét témából (2026-12-16)
+
+- **Terapeutamód (`#therapist`, `#thtask`) világos témában:** a gyökérok az volt, hogy a `body.thDark` minden témában sötét háttérre és világos szövegre (`#cfd8e3`) állított, a kártyák (`--surface`) viszont világos témában fehérek maradtak, így világos szöveg került fehér felületre (1,31:1). Most a sötét zárolt-háttér csak az obsidian és az aurora témán él, világos témán a téma saját tokenjei érvényesek. Az űrlap sorai (`#thPane form`) rácsba rendezettek, a feliratok a mező fölött állnak.
+- **Mért kontraszt (renderelt számított stílusból, 1280 px):** porcelain `#therapist` 1,31:1 → 5,64:1, `#thtask` 6,16:1; obsidian 8,83:1 és 9,47:1, aurora 9,09:1 és 9,67:1 (változatlanul jók).
+- **„Ugrás a tartalomra”:** statikus hivatkozás az `index.html`-ben, az első fókuszálható elem, csak fókuszra látszik (44 px magas), a hash-útválasztót nem érinti (a `src/core/dom.mjs` kezeli, a `main`-re viszi a fókuszt). Az első megjelenítés már nem veszi el a fókuszt a `main`-nek, így friss betöltés után az első Tab a hivatkozásra esik. hu/en/de felületi szöveg.
+- **Nyomtatás sötét témából:** az atlasz és a nyitókártya nyomtatásban mindig világos alapon sötét szöveg (korábban sötét a sötéten); a navigációs hivatkozások (`a.tag`, `.pill9`, `.tabs50`) nem kerülnek a papírra. A krízisblokk nyomtatásban is látszik (fehér alapon fekete).
+- **Teszt:** új `tests/browser-therapist-contrast-test.mjs` (két terapeutanézet × 3 téma ≥ 4,5:1, űrlapsorok, skip link, nyomtatás × 3 téma, krízisblokk); a CI-ben is fut.
+- **Változatlan:** terapeutamód adatkezelése, titkosítás, pontozás, mentésformátum.
+
 ## 10.40 – Használat: bevezető, haladás, globális keresés (2026-12-16)
 
 - **Bevezető:** első indításkor a kezdőlapon (`#today`) egy rövid, kihagyható, 4 lépéses kártya: mi ez, az adat nálad marad, ez nem diagnózis, segítség (116-123, 112) és hol kezdj. Csak akkor jelenik meg, ha a profil üres (nincs mérés, jegyzet, piszkozat). Újranyitható a Beállításokból és a „Továbbiak” oldalról (`#intro`).

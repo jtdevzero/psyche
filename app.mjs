@@ -56,6 +56,7 @@ function idle(){
  if(db?.encrypted)idleTimer=setTimeout(lockNow,5*60000)
 }
 for(const ev of ['pointerdown','keydown','input'])document.addEventListener(ev,idle)
+let skip1=1 // első megjelenítés: nincs main-fókusz, az első Tab a skip linkre esik
 // az app állapota a beállítások modulnak: élő getterek és setterek, hogy a modul mindig a pillanatnyi értéket lássa
 const settings=createSettings({get state(){return state},set state(v){state=v},get db(){return db},get temporary(){return temporary},get locked(){return locked},get stale(){return stale},slot,save,lockNow,panel,rememberHub,empty})
 window.addEventListener('beforeunload',e=>{if(pendingWrites){e.preventDefault();e.returnValue=''}})
@@ -1099,7 +1100,7 @@ function route(){
  else if(view==='paths')routes()
  else if(view==='history')panel('<div class="row"><h2>Eredményeim</h2><a class="tag" href="#compare">Összehasonlítás →</a><a class="tag" href="#reports">Riport készítése →</a></div>'+Object.keys(state.drafts).map(card).join('')+(state.history.map(x=>`<a href="#result/${x.time}" class="card sp"><small>${stamp(x.time)}</small><h3>${esc(C[x.id].title)}</h3>${clean(x.h)} →</a>`).join('')||stateView('result')))
  else home()
- main.focus();scrollTo(0,0)
+ skip1?skip1=0:main.focus();scrollTo(0,0)
 }
 readingHooks(main,()=>location.hash.startsWith('#result/')?state.history.find(x=>x.time===+location.hash.split('/')[1]):completedPreview())
 offline()
