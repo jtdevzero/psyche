@@ -32,8 +32,8 @@
   },
   "ready": 0,
   "sharedPctSite": 7.7,
-  "totalWords": 492148,
-  "uniqueWords": 460132,
+  "totalWords": 492172,
+  "uniqueWords": 460154,
   "sectionsFull": 248,
   "reviewed": 0
  },
@@ -3806,10 +3806,10 @@
     "deep": 1547,
     "essay": 0,
     "total": 1547,
-    "unique": 1440,
+    "unique": 1435,
     "readMinutes": 8
    },
-   "sharedPct": 8.5,
+   "sharedPct": 8.8,
    "sections": {
     "found": 15,
     "of": 15
@@ -8070,21 +8070,21 @@
    "structure": "Markdown (content/scales)",
    "words": {
     "short": 202,
-    "detailed": 1383,
-    "deep": 3313,
+    "detailed": 1387,
+    "deep": 3317,
     "essay": 0,
-    "total": 3313,
-    "unique": 3073,
+    "total": 3317,
+    "unique": 3078,
     "readMinutes": 17
    },
-   "sharedPct": 8.5,
+   "sharedPct": 8.4,
    "sections": {
     "found": 15,
     "of": 15
    },
    "cases": 3,
    "exercises": 4,
-   "sources": 16,
+   "sources": 17,
    "sourceStatus": "nem ellenőrzött",
    "meetsMinimum": true,
    "limits": {
@@ -8106,8 +8106,9 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
+    "kaufman2016",
     "hallion2018",
     "raimondi2024",
     "gouveia2022",
@@ -8137,11 +8138,11 @@
    "structure": "Markdown (content/scales)",
    "words": {
     "short": 196,
-    "detailed": 1531,
-    "deep": 3640,
+    "detailed": 1551,
+    "deep": 3660,
     "essay": 0,
-    "total": 3640,
-    "unique": 3351,
+    "total": 3660,
+    "unique": 3372,
     "readMinutes": 19
    },
    "sharedPct": 9.2,
@@ -8151,7 +8152,7 @@
    },
    "cases": 3,
    "exercises": 4,
-   "sources": 15,
+   "sources": 16,
    "sourceStatus": "nem ellenőrzött",
    "meetsMinimum": true,
    "limits": {
@@ -8173,8 +8174,9 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
+    "kaufman2016",
     "hallion2018",
     "raimondi2024",
     "gouveia2022",
@@ -8821,7 +8823,7 @@
    },
    "cases": 3,
    "exercises": 4,
-   "sources": 18,
+   "sources": 19,
    "sourceStatus": "nem ellenőrzött",
    "meetsMinimum": true,
    "limits": {
@@ -8843,7 +8845,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "raes2011",
     "compassion",
@@ -8862,7 +8864,8 @@
     "lieberman2007",
     "guo2022",
     "watkins2008",
-    "nolenhoeksema2008"
+    "nolenhoeksema2008",
+    "grossmann2014"
    ]
   },
   {
@@ -11676,7 +11679,7 @@
     "deep": 1957,
     "essay": 0,
     "total": 1957,
-    "unique": 1828,
+    "unique": 1829,
     "readMinutes": 10
    },
    "sharedPct": 8,

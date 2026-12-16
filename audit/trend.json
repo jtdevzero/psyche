@@ -827,10 +827,10 @@
    }
   },
   {
-   "sha": "1d3e360",
+   "sha": "2edf988",
    "date": "2026-12-16",
-   "version": "10.20",
-   "title": "10.20 Terapeutamód: feladatfájl, nyomtatható összefoglaló, próbavisszaállítás",
+   "version": "10.26",
+   "title": "10.26 A-szintű források ellenőrzése (1–19. skála): PubMed-egyezés rögzítése, elavult Kaufman-megjegyzés javítva",
    "scales": 248,
    "tiers": {
     "A": {
@@ -854,8 +854,8 @@
    },
    "meetMinimum": 248,
    "coveragePct": 100,
-   "totalWords": 492112,
-   "uniqueWords": 460110,
+   "totalWords": 492134,
+   "uniqueWords": 460132,
    "sharedPctSite": 7.7,
    "ready": 0,
    "sectionsFull": 248,
@@ -872,12 +872,12 @@
     "en": {
      "chapters": 248,
      "tests": 59,
-     "uiKeys": 2249
+     "uiKeys": 2174
     },
     "de": {
      "chapters": 248,
      "tests": 59,
-     "uiKeys": 2249
+     "uiKeys": 2174
     }
    }
   }
@@ -907,8 +907,8 @@
   },
   "meetMinimum": 248,
   "coveragePct": 100,
-  "totalWords": 492148,
-  "uniqueWords": 460132,
+  "totalWords": 492172,
+  "uniqueWords": 460154,
   "sharedPctSite": 7.7,
   "ready": 0,
   "sectionsFull": 248,
