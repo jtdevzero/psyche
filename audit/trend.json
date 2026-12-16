@@ -827,10 +827,10 @@
    }
   },
   {
-   "sha": "2edf988",
+   "sha": "7af82e3",
    "date": "2026-12-16",
    "version": "10.26",
-   "title": "10.26 A-szintű források ellenőrzése (1–19. skála): PubMed-egyezés rögzítése, elavult Kaufman-megjegyzés javítva",
+   "title": "10.26 Forrásellenőrzés A2: A szintű skálák (20–38. index) hivatkozásainak tartalmi ellenőrzése",
    "scales": 248,
    "tiers": {
     "A": {
@@ -854,8 +854,8 @@
    },
    "meetMinimum": 248,
    "coveragePct": 100,
-   "totalWords": 492134,
-   "uniqueWords": 460132,
+   "totalWords": 492129,
+   "uniqueWords": 460086,
    "sharedPctSite": 7.7,
    "ready": 0,
    "sectionsFull": 248,
@@ -889,7 +889,7 @@
    "A": {
     "scales": 55,
     "meetMinimum": 55,
-    "avgDeep": 3276,
+    "avgDeep": 3277,
     "avgShared": 7.9
    },
    "B": {
@@ -907,8 +907,8 @@
   },
   "meetMinimum": 248,
   "coveragePct": 100,
-  "totalWords": 492172,
-  "uniqueWords": 460154,
+  "totalWords": 492189,
+  "uniqueWords": 460130,
   "sharedPctSite": 7.7,
   "ready": 0,
   "sectionsFull": 248,
