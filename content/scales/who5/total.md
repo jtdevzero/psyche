@@ -98,7 +98,7 @@ Az érték ott esik, ahol az alvás, a terhelés vagy a kapcsolatok megbillennek
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A felület négy sávot használ (0–100 skálán): 28 és alatta nagyon alacsony, 29–48 alacsony, 49–72 közepes, 73 fölött jó közérzet. A szakirodalomban javasolt szűrési értékek is léteznek, de ezeket a PubMed-absztraktban nem ellenőriztem, és magyar normaadat sem áll mögöttük, ezért a sávok csak tájékozódásra valók. Nem diagnózis.
+A felület négy sávot használ (0–100 skálán): 28 és alatta nagyon alacsony, 29–48 alacsony, 49–72 közepes, 73 fölött jó közérzet. A szakirodalomban javasolt szűrési értékek is léteznek, de ezek forrással nem ellenőrzöttek, és magyar normaadat sem áll mögöttük, ezért a sávok csak tájékozódásra valók. Nem diagnózis.
 
 **Nagyon alacsony (28 és alatta).** Az elmúlt két hétben alig volt jókedved, nyugalmad vagy energiád. Ez nem azt jelenti, hogy beteg vagy, de azt igen, hogy érdemes segítséget kérni: egy háziorvossal, pszichológussal vagy egy bizalmas emberrel is beszélhetsz. Kérdezz rá a PHQ-9-re is, és ne maradj egyedül ezzel.
 

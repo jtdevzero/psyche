@@ -24,7 +24,7 @@ updated: 2026-12-15
 
 A három állítás: „Őszinte vagyok, akkor is, ha kényelmetlen”, „Nem mondok olyat, ami nem igaz” és „Vállalom, hogy ki vagyok”. Egyik sem fordított tétel. A válasz 1 (nem jellemző) és 5 (nagyon jellemző) közötti, az összeg 3–15, és a felületen az erősséged helye a huszonnégy közötti sorrendből látszik.
 
-Ez a három mondat itt, a repóban született rövidítés, a hivatalos VIA-IS-sel való egyezést nem vállalja, és magyar validálásáról nem tudok. A hosszabb eredeti szerkezetét nagy mintákon elemezték: McGrath (2014) 458 998 felnőtt válaszában a hat erényes modell helyett öt tényezős második szintű szerkezetet látott, Ng és mtsai (2017) 447 573 fős mintája pedig hat erény mellett egy általános pozitivitás-tényezőt mutatott, ami azt is jelenti, hogy a kívánatos erősségekre adott válaszok egymással is együtt mozognak.
+Ez a három mondat itt, az alkalmazásban született rövidítés, a hivatalos VIA-IS-sel való egyezést nem vállalja, és magyar validálásáról nem tudok. A hosszabb eredeti szerkezetét nagy mintákon elemezték: McGrath (2014) 458 998 felnőtt válaszában a hat erényes modell helyett öt tényezős második szintű szerkezetet látott, Ng és mtsai (2017) 447 573 fős mintája pedig hat erény mellett egy általános pozitivitás-tényezőt mutatott, ami azt is jelenti, hogy a kívánatos erősségekre adott válaszok egymással is együtt mozognak.
 
 Ezen a skálán a „mondok-e valótlant” pont nehezen mérhető önbevallással: aki szigorú mércével néz magára, alacsonyabbra pontoz, aki kevésbé veszi észre a kisebb szépítéseket, magasabbra. A szám nem mutat valós viselkedést, nem derít fel hazugságot, és nem mond ítéletet. Nem diagnózis.
 
