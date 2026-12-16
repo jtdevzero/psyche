@@ -2,6 +2,13 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.47 – Fordítás: „cases” prose-csoport en és de nyelven (2026-12-16)
+
+- **Fordítás:** a „cases” csoport (esettanulmány-jellegű, fiktív helyzetek, kérdések és mondatok) 956/956 szövege, 8008/8008 szó angolul és németül (`content/i18n/en/prose/cases.json`, `content/i18n/de/prose/cases.json`). A kulcsok a magyar forrás szövegei, a forrás nem változott.
+- **Gépi támogatású fordítás, anyanyelvi átnézés nincs.** Nem validált; a pontozás, a sávhatárok és a krízisblokk nem érintettek.
+- **Betöltés:** a `cases` már szerepelt a `PROSE_GROUPS` listában, ezért kódváltozás nem kellett; a fájl lustán, nyelvváltás után töltődik, az induló kérések száma nem nő.
+- **Mérések:** `node tools/i18n-prose-check.mjs --strict` en és de: összesen 1836/2893 szöveg, 20 719/30 281 szó (korábban 880/2893, 12 711/30 281).
+
 ## 10.40 – Használat: bevezető, haladás, globális keresés (2026-12-16)
 
 - **Bevezető:** első indításkor a kezdőlapon (`#today`) egy rövid, kihagyható, 4 lépéses kártya: mi ez, az adat nálad marad, ez nem diagnózis, segítség (116-123, 112) és hol kezdj. Csak akkor jelenik meg, ha a profil üres (nincs mérés, jegyzet, piszkozat). Újranyitható a Beállításokból és a „Továbbiak” oldalról (`#intro`).
