@@ -28,6 +28,9 @@ jobs:
           node tests/result-i18n-test.mjs
           node tests/translation-completeness-test.mjs
           node tools/i18n-check.mjs --strict
+          node tests/kb-i18n-test.mjs
+          node tools/i18n-check-kb.mjs --strict
+          node tools/i18n-extract-kb.mjs --check
           node tests/verify-sources-test.mjs
           node tests/therapist-test.mjs
           node tests/therapist-large-test.mjs
@@ -64,6 +67,7 @@ jobs:
           node tests/browser-states-test.mjs
           node tests/browser-reader-test.mjs
           node tests/browser-i18n-test.mjs
+          node tests/browser-kb-test.mjs
           node tests/browser-result-i18n-test.mjs
           node tests/browser-old-save-test.mjs
           node tests/escape-fuzz-test.mjs

@@ -194,6 +194,7 @@ applyTheme7(start7)
 document.documentElement.lang=i18nLang
 await setChapterLang(i18nLang)
 await loadCrisisLang()
+if(i18nLang!=='hu'&&location.protocol!=='file:')await import('./src/features/kb.mjs').then(m=>m.applyKb(i18nLang)).catch(()=>{})
 // a futásidejű fordító csak en/de nyelven töltődik (indulási keret); magyarul és file: alatt nem kell
 if(i18nLang!=='hu'&&location.protocol!=='file:')import('./src/core/i18n-dom.mjs').then(m=>m.startDomTranslation(i18nLang,document.body)).catch(()=>{})
 $('#mode').onclick=()=>{
