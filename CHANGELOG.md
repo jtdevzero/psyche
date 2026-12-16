@@ -2,12 +2,26 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.47 – Fordítás: „cases” prose-csoport en és de nyelven (2026-12-16)
+
+- **Fordítás:** a „cases” csoport (esettanulmány-jellegű, fiktív helyzetek, kérdések és mondatok) 956/956 szövege, 8008/8008 szó angolul és németül (`content/i18n/en/prose/cases.json`, `content/i18n/de/prose/cases.json`). A kulcsok a magyar forrás szövegei, a forrás nem változott.
+- **Gépi támogatású fordítás, anyanyelvi átnézés nincs.** Nem validált; a pontozás, a sávhatárok és a krízisblokk nem érintettek.
+- **Betöltés:** a `cases` már szerepelt a `PROSE_GROUPS` listában, ezért kódváltozás nem kellett; a fájl lustán, nyelvváltás után töltődik, az induló kérések száma nem nő.
+- **Mérések:** `node tools/i18n-prose-check.mjs --strict` en és de: összesen 1836/2893 szöveg, 20 719/30 281 szó (korábban 880/2893, 12 711/30 281).
+
 ## 10.45 – Fordítás: az esszék vége, en és de (2026-12-16)
 
 - `content/i18n/{en,de}/prose/essays.json`: a hiányzó 94 szöveg lefordítva (3114 szó nyelvenként); az esszék csoport 379/379 szöveg, 10 692/10 692 szó (`node tools/i18n-prose-check.mjs --strict`). Ide tartozik a három hosszú esszé (story10, abandonment10, trust10) hátralévő része is; a tudástár-fájlokban (`kb/`) ma már nincs magyar maradék (413/413 szócikk, 0 hiba).
 - Tegező hangnem: angolul „you”, németül „du”; a jelölt rétegek, nevek, források és a krízisblokk szövegei nem változtak.
 - **Gépi támogatású fordítás, anyanyelvi átnézés nincs.** Szakmai átnézés sincs.
 - Az ismert maradékok listája a `tests/translation-completeness-test.mjs`-ben változatlan (3 magyar birtokos végződésű névalak a német fejezetekben); ez a skálafejezetekben van, nem az esszékben.
+
+## 10.46 – Jelenetek (scenes) prose-csoport fordítása en/de nyelvre (2026-12-16)
+
+- **Fordítás:** `content/i18n/en/prose/scenes.json` és `content/i18n/de/prose/scenes.json`: 952/952 szöveg, 6361/6361 szó nyelvenként (`node tools/i18n-prose-check.mjs --strict`). Rövid helyzetleírások, párbeszéd-mondatminták, gyakorlatindítók és skálacímkék; a címkék ott, ahol a kérdőív-fordításban (`tests/`, `ui.json`, `results.json`) már van megfelelő, annak szövegét használják (93 szöveg), a többi új.
+- **Hangnem:** en „you”, de „du”; a jelenetek fiktív, feltételes példák, diagnózis és biztos gyermekkori esemény nélkül; a `{n}` helyőrzők és számok változatlanok.
+- **Gépi támogatású fordítás, anyanyelvi átnézés nincs.** Szakmai és nyelvi átnézés hiányzik.
+- **Technika:** a csoport már szerepelt a `PROSE_GROUPS` jegyzékben (lusta betöltés a `src/core/i18n-dom.mjs`-ben, előtöltés a `src/core/lang-cache.mjs`-ben), kódváltozás és új kérés nincs; a magyar nyelvű induló kérésszám és a főcsomag mérete nem változik. Fájlméret: ~104 KB, gzip ~38 KB nyelvenként (csak en/de nyelven, lustán töltődik).
 
 ## 10.40 – Használat: bevezető, haladás, globális keresés (2026-12-16)
 
