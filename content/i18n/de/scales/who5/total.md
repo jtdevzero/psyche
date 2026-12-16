@@ -91,7 +91,7 @@ Der Wert sinkt dort, wo Schlaf, Belastung oder Beziehungen ins Wanken geraten: A
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die Oberfläche verwendet vier Bereiche (auf der Skala von 0 bis 100): 28 und darunter sehr niedrig, 29–48 niedrig, 49–72 mittel, über 73 gutes Befinden. In der Fachliteratur gibt es auch vorgeschlagene Screening-Werte, ich habe sie aber im PubMed-Abstract nicht überprüft, und auch ungarische Normdaten stehen nicht dahinter, deshalb dienen die Bereiche nur der Orientierung. Keine Diagnose.
+Die Oberfläche verwendet vier Bereiche (auf der Skala von 0 bis 100): 28 und darunter sehr niedrig, 29–48 niedrig, 49–72 mittel, über 73 gutes Befinden. In der Fachliteratur gibt es auch vorgeschlagene Screening-Werte, sie sind aber nicht quellengeprüft, und auch ungarische Normdaten stehen nicht dahinter, deshalb dienen die Bereiche nur der Orientierung. Keine Diagnose.
 
 **Sehr niedrig (28 und darunter).** In den letzten zwei Wochen hattest du kaum gute Laune, Ruhe oder Energie. Das heißt nicht, dass du krank bist, aber es heißt, dass es sich lohnt, um Hilfe zu bitten: Du kannst mit einer Hausärztin oder einem Hausarzt, einer Psychologin oder einem Psychologen oder einem vertrauten Menschen sprechen. Frag auch nach dem PHQ-9, und bleib damit nicht allein.
 

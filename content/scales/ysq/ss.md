@@ -314,6 +314,6 @@ Amikor bűntudatot érzel, kérdezd meg: valóban ártottam valakinek? Mi a legr
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet két alapműre épül: a korlátlan kommunióról szóló elméleti áttekintésre (1998) és a korlátlan kommunió és a kommunió megkülönböztetését vizsgáló négy kísérleti tanulmányra (1998). Mindkettő a sémától független fogalmat ír le, a kapcsolat értelmezés. Az eredmények nem mutatnak ok-okozati irányt.
+[kutatás] A fejezet két alapműre épül: a korlátlan kommunióról szóló elméleti áttekintésre (1998) és a korlátlan kommunió és a kommunió megkülönböztetését vizsgáló négy vizsgálatra (1998). Mindkettő a sémától független fogalmat ír le, a kapcsolat értelmezés. Az eredmények nem mutatnak ok-okozati irányt.
 
 A szöveget szakember nem lektorálta, diagnózist nem állít fel, a sávok nem klinikai határok, az eredetről szóló rész csupán feltevés. Ha a gondoskodás tartós kimerüléssel, testi panasszal vagy önsértő gondolattal jár együtt, keress háziorvost, pszichológust vagy bizalmi személyt. A Lelki Elsősegély Telefonszolgálat éjjel-nappal hívható a 116-123-on; közvetlen veszélyben a 112 a megfelelő szám.

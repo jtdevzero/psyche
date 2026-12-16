@@ -2,12 +2,14 @@
 import assert from 'node:assert/strict'
 import {readFileSync,existsSync} from 'node:fs'
 import {makeTranslator} from '../src/core/i18n-dom.mjs'
-import {crisisBlock} from '../src/features/crisis.mjs'
+import {crisisBlock,loadCrisisLang} from '../src/features/crisis.mjs'
 const R=new URL('../content/i18n/',import.meta.url)
 const rd=p=>JSON.parse(readFileSync(new URL(p,R),'utf8'))
 const setLang=l=>Object.defineProperty(globalThis,'localStorage',{value:{getItem:()=>l},configurable:true,writable:true})
 const hu_re=/[áéíóúőűÁÉÍÓÚŐŰ]/
 const stripNames=s=>s.replace(/Lelki Elsősegély Telefonszolgálat/g,'')
+// az en/de szöveg lusta modulban van (csak ezen a nyelven tölti be az app); itt előre betöltjük
+for(const l of ['en','de']){setLang(l);await loadCrisisLang()}
 // 1. krízisblokk: mind a három nyelven megvan, nem kapcsolható ki, a számok és az országjelölés stimmelnek
 const kinds=['self-harm','severe-mood','substance']
 for(const aud of ['self','therapist']){

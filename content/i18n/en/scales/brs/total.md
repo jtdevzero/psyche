@@ -107,7 +107,7 @@ The content of the scale is activated when an unexpected loss, a failure at work
 
 ## Low, medium and high score {d}
 
-The questionnaire uses three bands: below 3.00 low, 3.00–4.30 average, above 4.30 high. According to the site, these are orienting bands from the authors of the scale. I did not check them in the PubMed abstract, and there is no Hungarian norm, so use them for orientation only.
+The questionnaire uses three bands: below 3.00 low, 3.00–4.30 average, above 4.30 high. According to the site, these are orienting bands from the authors of the scale. They are not source-checked, and there is no Hungarian norm, so use them for orientation only.
 
 **Low (below 3.00).** After hard events you feel like your old self again more slowly or with more difficulty. This describes your present situation, not your character, and behind a low number there is sometimes exhaustion.
 

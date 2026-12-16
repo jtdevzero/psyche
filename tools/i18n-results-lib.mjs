@@ -1,22 +1,10 @@
 // Közös segéd az eredményoldalak szövegeinek gyűjtéséhez és ellenőrzéséhez (tools/i18n-harvest-results.mjs, tests/browser-result-i18n-test.mjs).
 // Fiktív válaszkészletekből előnézeti piszkozatokat és mért eredményeket épít, megnyitja az oldalakat, és kigyűjti a látható szöveget.
 import {chromium} from 'playwright'
-import http from 'node:http'
-import {readFile} from 'node:fs/promises'
-import {fileURLToPath} from 'node:url'
-export const root=fileURLToPath(new URL('..',import.meta.url))
-const mime={mjs:'text/javascript',js:'text/javascript',css:'text/css',html:'text/html',png:'image/png',svg:'image/svg+xml',ttf:'font/ttf',webmanifest:'application/manifest+json',json:'application/json'}
-export async function startServer(){
- const server=http.createServer(async(req,res)=>{
-  const path=new URL(req.url,'http://localhost').pathname
-  const ok=/^\/(?:(?:content|src\/(?:core|features|ui|generated))\/)?[a-z0-9.-]*$/.test(path)||/^\/content\/i18n\/(hu|en|de)\/(tests\/[a-z0-9]+|ui|results)\.json$/.test(path)
-  if(!ok||path.includes('..'))return res.writeHead(404).end()
-  const file=path==='/'?'index.html':path.slice(1)
-  try{const b=await readFile(root+file);res.writeHead(200,{'Content-Type':mime[file.split('.').at(-1)]||'application/octet-stream'});res.end(b)}catch{res.writeHead(404).end()}
- })
- await new Promise(r=>server.listen(0,'127.0.0.1',r))
- return {server,url:'http://127.0.0.1:'+server.address().port+'/'}
-}
+import {startServer as baseServer,root} from '../tests/lib-server.mjs'
+export {root}
+// a közös statikus szerver (tests/lib-server.mjs); a hívók {server,url} alakot várnak, a server.close() itt a szerver lezárása
+export async function startServer(){const s=await baseServer();return {server:s,url:s.url}}
 export async function launch(){try{return await chromium.launch({channel:'chrome'})}catch{return await chromium.launch()}}
 // Válaszminták: 0 minden legalacsonyabb, 1 minden legmagasabb, 2 közép, 3 vegyes, 4 vegyes másképp
 export const PATTERNS=[0,1,2,3,4,5,6,7,8,9]

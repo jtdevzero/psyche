@@ -15,9 +15,9 @@ title: Powerful-Independent Sexual Self-Image (SSSS)
 
 ## What the scale measures, and what it doesn't {d}
 
-The interface runs one subscale of the male version of the Sexual Self-Schema Scale, published by Andersen and colleagues in 1999. The original paper described three dimensions: passionate-loving, powerful-aggressive and open-liberal characteristics. In the repository the second dimension appears under the name Powerful-Independent and consists of seven adjectives: powerful (holding power), independent, dominant, individualistic, confident, outspoken and aggressive. You rate each from 0 to 6 according to how much it describes you as a sexual being. The total score is between 0 and 42, and there are no reverse-scored items.
+The interface runs one subscale of the male version of the Sexual Self-Schema Scale, published by Andersen and colleagues in 1999. The original paper described three dimensions: passionate-loving, powerful-aggressive and open-liberal characteristics. In the app the second dimension appears under the name Powerful-Independent and consists of seven adjectives: powerful (holding power), independent, dominant, individualistic, confident, outspoken and aggressive. You rate each from 0 to 6 according to how much it describes you as a sexual being. The total score is between 0 and 42, and there are no reverse-scored items.
 
-I could not decide whether the repository's items correspond exactly to the original instrument. The items of the Hungarian version have not been checked separately, I found no publication on domestic validation, and no domestic averages exist.
+I could not decide whether the app's items correspond exactly to the original instrument. The items of the Hungarian version have not been checked separately, I found no publication on domestic validation, and no domestic averages exist.
 
 The scale does not show how you behave in the room, how much you pay attention to the other person, or whether your sexuality is healthy. It does not measure consent, relationship quality or functioning. "Aggressive" and "dominant" are self-descriptive adjectives here: nothing in the items implies that you would have to be a violent person to give a high score, and someone who gives a high score cannot be characterised that way either.
 

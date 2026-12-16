@@ -1,0 +1,94 @@
+{
+ "format": "psyche-pair-1",
+ "data": {
+  "love": {
+   "A": 5,
+   "B": 6,
+   "C": 6,
+   "D": 6,
+   "E": 7
+  },
+  "apo": {
+   "R": 4,
+   "A": 4,
+   "M": 4,
+   "P": 4,
+   "F": 4
+  },
+  "las": {
+   "eros": 1,
+   "ludus": 1,
+   "storge": 1,
+   "pragma": 1,
+   "mania": 1,
+   "agape": 1
+  },
+  "gott": {
+   "strength": 1,
+   "risk": 1,
+   "maps": 1,
+   "fond": 1,
+   "turn": 1,
+   "repair": 1,
+   "crit": 1,
+   "cont": 1,
+   "def": 1,
+   "stone": 1
+  },
+  "tki": {
+   "comp": 5,
+   "coll": 5,
+   "compr": 5,
+   "avoid": 5,
+   "acc": 5,
+   "assert": 0,
+   "coop": 0
+  },
+  "ecr": {
+   "anx": 6.333333333333333,
+   "avd": 3
+  },
+  "kotodes": {
+   "anx": 100,
+   "avo": 80
+  },
+  "fti": {
+   "exp": 50,
+   "bld": 50,
+   "dir": 50,
+   "neg": 50
+  },
+  "pvq": {
+   "SD": 0,
+   "ST": 0,
+   "HE": 0,
+   "AC": 0,
+   "PO": 0,
+   "SE": 0,
+   "CO": 0,
+   "TR": 0,
+   "BE": 0,
+   "UN": 0,
+   "ho_OC": 0,
+   "ho_SE": 0,
+   "ho_CO": 0,
+   "ho_ST": 0
+  },
+  "ft": {
+   "U": 3,
+   "Q": 3,
+   "O": 3,
+   "R": 3
+  },
+  "meq": {
+   "total": 39
+  },
+  "bf": {
+   "O": 36,
+   "C": 36,
+   "E": 36,
+   "A": 36,
+   "N": 36
+  }
+ }
+}

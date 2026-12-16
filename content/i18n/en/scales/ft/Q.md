@@ -7,7 +7,7 @@ title: Questioner
 
 [példa] Your question is already there on the first page of the new workplace policy: why exactly like this? You are not asking out of stubbornness, it simply does not work otherwise: until you see the reason, the rule is as if it were empty. But once you have been convinced, from then on you do it reliably, almost without a word. Meanwhile it happens that a decision does not ripen for days, because one more piece of data is missing.
 
-[modell] In Gretchen Rubin's model, the Questioner questions every expectation and fulfills only what they see the sense of; so an outer expectation becomes inner, or is dropped. It is a self-observation frame, not a type and not a diagnosis. In the repo the score shows how many times out of the twelve situations you chose the Questioner reaction. It does not mean that you are smarter or a harder person than others; only that you often get to expectations by way of the question "do I understand why?".
+[modell] In Gretchen Rubin's model, the Questioner questions every expectation and fulfills only what they see the sense of; so an outer expectation becomes inner, or is dropped. It is a self-observation frame, not a type and not a diagnosis. In the app the score shows how many times out of the twelve situations you chose the Questioner reaction. It does not mean that you are smarter or a harder person than others; only that you often get to expectations by way of the question "do I understand why?".
 
 [kérdés] Which expectation did you accept recently because you finally understood its reason?
 

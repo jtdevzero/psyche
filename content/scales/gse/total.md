@@ -98,7 +98,7 @@ Az énhatékonyság új, nem rutinfeladatnál, váratlan fordulatnál, kudarc ut
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A három sáv (25 alatt, 25–34, 35 fölött) csak tájékozódásra szolgál. A felület állítása szerint nemzetközi átlagokon nyugszik, de ezt nem ellenőriztem, és magyar norma sincs.
+A három sáv (25 alatt, 25–34, 35 fölött) csak tájékozódásra szolgál. Az alkalmazás leírása szerint nemzetközi átlagokon nyugszik, de ez forrással nem ellenőrzött, és magyar norma sincs.
 
 **Alacsonyabb (25 alatt).** Az állítások jelentős része nem igaz rád, vagy csak ritkán. Ez a mostani bizalmadat írja le, és gyakran kimerültséghez, bizonytalan időszakhoz kötődik. Ha ez mellett lehangoltság vagy reménytelenség is van, érdemes beszélni valakivel.
 

@@ -109,7 +109,7 @@ export function lifeViews({state,main,$,esc,fmt,save,stamp,notice,art}){
    return `<a href="#day/${date}" style="background:rgba(38,155,140,${v==null?0:.1+.055*v})"><small>${date.slice(5)}</small><b>${v??'–'}</b></a>`
   }).join('')
   $('#heatSelect').onchange=draw;draw()
-  const items=[...Object.entries(log).filter(([k])=>!k.startsWith("custom-")).map(([k,x])=>{
+  const items=[...Object.entries(log).filter(([k])=>!k.startsWith("custom-")&&!k.startsWith("checkin-")).map(([k,x])=>{
    const [type,id]=k.split('-'),date=k.slice(type.length+1),isEx=type==='exercise'
    return [isEx?x.time:new Date(date+'T12:00:00').getTime(),isEx?exercises[+id]?.[0]:type==='wheel'?'Életkerék':'Napi állapot',x.text,isEx?'exercise/'+id:type+'/'+date]
   }),...state.notes.map(n=>[n.time,'Napló',n.text,'notes']),...state.history.map(r=>[r.time,'Mérés',r.h||r.id,'result/'+r.time]),...state.goals.map(g=>[g.time,'Cél',g.text,'profile/'+g.id])].sort((a,b)=>b[0]-a[0])

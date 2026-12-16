@@ -307,6 +307,6 @@ When you feel guilt, ask: did I really harm someone? What is the worst real cons
 
 ## Literature and limits {d}
 
-[kutatás] The chapter rests on two foundational works: the theoretical overview of unmitigated communion (1998) and four experimental studies examining the distinction between unmitigated communion and communion (1998). Both describe a concept independent of the schema, so the link is interpretation. The results do not show a causal direction.
+[kutatás] The chapter rests on two foundational works: the theoretical overview of unmitigated communion (1998) and four studies examining the distinction between unmitigated communion and communion (1998). Both describe a concept independent of the schema, so the link is interpretation. The results do not show a causal direction.
 
 The text has not been reviewed by a professional, it makes no diagnosis, the bands are not clinical limits, and the section on origins is only a supposition. If caring comes together with lasting exhaustion, physical complaints or a self-harming thought, look for a family doctor, a psychologist or a person you trust. The Hungarian Lelki Elsősegély Telefonszolgálat (emotional first aid helpline) can be called around the clock on 116-123 (Hungary); in immediate danger, 112 is the right number. If you are outside Hungary, call your local emergency number (112 in the EU).

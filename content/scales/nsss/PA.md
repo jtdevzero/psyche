@@ -26,7 +26,7 @@ Fontos, hogy ez a saját észlelésed: a partnered ugyanarra ugyanígy válaszol
 
 A Štulhofer, Buško és Brouillard által 2010-ben közölt New Sexual Satisfaction Scale húsz tételből áll, és a szerzők szerint két dimenzióra bontható: a saját tapasztalatra irányuló (ego-fókuszú) és a partnerre, valamint a szexuális aktivitásra irányuló dimenzióra. Az eredeti öt tervezett dimenzió nem igazolódott, mindkét tényező mindegyik elméleti területből tartalmazott tételeket. A megbízhatóság és a konstruktumvaliditás a horvát és amerikai mintákban megfelelő volt; a szerzők szerint az eszköz nemtől, szexuális irányultságtól és kapcsolati státusztól függetlenül használható.
 
-A repóban a partner- és aktivitásfókuszú alskála tíz tételből áll (például a partner orgazmusának minősége, szexuális kreativitása, elérhetősége, érzelmi megnyílása, kezdeményezése, a tevékenységek változatossága és gyakorisága, az adás és kapás egyensúlya). Mindegyik 1-től 5-ig értékelhető, az összeg 10–50. Fordított tétel nincs. Az időkeret az elmúlt hat hónap.
+Az alkalmazásban a partner- és aktivitásfókuszú alskála tíz tételből áll (például a partner orgazmusának minősége, szexuális kreativitása, elérhetősége, érzelmi megnyílása, kezdeményezése, a tevékenységek változatossága és gyakorisága, az adás és kapás egyensúlya). Mindegyik 1-től 5-ig értékelhető, az összeg 10–50. Fordított tétel nincs. Az időkeret az elmúlt hat hónap.
 
 A partnerre vonatkozó tételeket csak akkor tudod megválaszolni, ha van vagy volt olyan kapcsolatod, amelyre gondolhatsz; ha nincs, ez az alskála kimarad, és az összpontszám sem számolódik.
 
