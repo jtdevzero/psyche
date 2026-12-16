@@ -2,6 +2,13 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.29 – Pontozási, sávhatár- és krízismátrix-tesztek; krízisblokk a nyomtatható riportban (2026-12-16)
+
+- **Új tesztek:** `tests/scoring-golden-test.mjs` (59 kérdőív × 4 válaszkészlet, független referenciapontozóval, `tests/lib/golden-scorer.mjs`), `tests/band-limit-test.mjs` (sávhézag és -átfedés, közölt határok), `tests/crisis-matrix-test.mjs` (6 feltétel × 8 felület × 3 nyelv, a blokk nem kapcsolható ki, módszerleírás nincs). A pontozás kódja nem változott; a motor mind a 4 készleten egyezik a referenciával.
+- **Biztonsági javítás:** a nyomtatható/PDF riport (`reportBook`) korábban nem tartalmazta a krízisblokkot (PHQ-9 9. tétel > 0, PHQ-9 ≥ 20, AUDIT ≥ 20). Most minden riportoldalon megjelenik, a maszkolt riportban is; a JSON-export változatlan. A teszt valódi megjelenítéssel ellenőrzi.
+- **Ismert eltérés (nem javítva):** az en/de felületen a krízisblokk szövege magyar marad (a 10.25 ág kétnyelvű blokkot hoz); részleges AUDIT-nál a blokk csak kész piszkozatnál jelenik meg.
+- **Nem ellenőrzött:** a közölt sávhatárok (PHQ-9, GAD-7, AUDIT, ESS, SWLS, TAS-20, PEDT) tartalma forrással kézzel összevetendő; az ASRS A-rész küszöbe a kódból származik.
+
 ## 10.21 – Technika: lusta fejezetbetöltés, app.mjs bontás, axe és éles ellenőrzés (2026-12-16)
 
 - **Lusta betöltés:** a fejezetek szövege kérdőívenként külön modul (`src/generated/ch-<kérdőív>.mjs`, 59 magyar csomag, a legnagyobb `ch-ysq` 513 KB), induláskor csak a 37 KB-os jegyzék (`chapters.mjs`) töltődik. A fordítások is kérdőívenként (`ch-en-*`, `ch-de-*`). Mért indulás (`tools/perf-measure.mjs`, 390 px, helyi szerver, 7 futás mediánja): betöltött bájt 6586 → 1274 KB, tömörítve 1924 → 483 KB, JS 6268 → 953 KB, kérés 45 → 53; egy fejezet megnyitása +513 KB (1 csomag).
