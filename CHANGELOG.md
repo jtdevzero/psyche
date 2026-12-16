@@ -7,7 +7,9 @@ A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnapló
 - Az eredményoldal-szövegek (`content/i18n/{en,de}/results.json`) 22 további kérdőívre teljesek: apo, bas, bpns, cbi, des, ft, gott, grit, imago, kolbe, las, maia2, mlq, obgy, pulse, saps, sas, sdi, smi, tas, tki, via (a kérdőívek ABC-sorrendjében a hiányzók páros indexű fele). 1016 új kulcs nyelvenként; a magyar forrás (`hu/results.json`) és a pontozás nem változott, csak kulcsok kerültek a szótárba.
 - A kérdőív- és skálanevek a meglévő `tests/<id>.json` átfedés elnevezéseit követik; a krízisblokk szövegei és a 116-123 / 112 érintetlenek.
 - **A fordítás gépi támogatású, anyanyelvi átnézés nincs**; nem validált, a felületen ez látszik.
-- Tesztek: `tests/result-i18n-test.mjs`, `tools/i18n-check.mjs --strict`.
+- A magyar kulcslista újragyűjtve (`tools/i18n-harvest-results.mjs`, 4278 → 4493 kulcs): a 10.35–10.40 új kérdőívei és eredménysablonja addig nem szerepelt benne; a gyűjtő hibás szűrőjét is javítottam (a „Személyes: … · munkához kötött: …” típusú fejléc tévesen kérdőív-szövegnek számított). A négy új kérdőív (CSI, MSPSS, SCCS, WIF/FIW) eredményszövege még nincs lefordítva (csak a közös kulcsok).
+- Lefedettség (`tools/i18n-check.mjs`): 38/63 kérdőív teljes en és de nyelven (volt: 16/59).
+- Tesztek: `tests/result-i18n-test.mjs`, `tests/browser-result-i18n-test.mjs`, `tools/i18n-check.mjs --strict`.
 
 ## 10.40 – Használat: bevezető, haladás, globális keresés (2026-12-16)
 
