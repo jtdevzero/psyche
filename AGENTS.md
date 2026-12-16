@@ -71,7 +71,7 @@ Commit előtt minden fenti teszt fusson le zölden.
 
 ## Krízisblokk
 Önsértésre, súlyos lehangoltságra, disszociációra vagy veszélyes szerhasználatra utaló eredménynél
-(pl. PHQ-9 9. tétel > 0, PHQ-9 ≥ 20, AUDIT ≥ 20) nyugodt hangú támogatási blokk jelenjen meg:
+(pl. PHQ-9 9. tétel > 0, PHQ-9 ≥ 20, AUDIT ≥ 20, DES-II átlag ≥ 30: Carlson és mtsai 1993, szűrési jelzés, nem diagnózis) nyugodt hangú támogatási blokk jelenjen meg:
 Lelki Elsősegély Telefonszolgálat 116-123, sürgős veszélyben 112, és a szakember felkeresésének javaslata.
 Módszert soha ne írj le. A blokk tesztelt, és nem kapcsolható ki.
 

@@ -2,6 +2,14 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.63 – DES-II krízisblokk (2026-12-16)
+
+- **Hiba (docs/AUDIT-BIZTONSAG.md, 3. tétel, D2):** a szabályzat felsorolta a disszociációt, de a DES-II eredménye nem váltott ki támogatási blokkot (`crisisKinds` csak a PHQ-9-et és az AUDIT-ot ismerte).
+- **Forrás (PubMed-rekordból ellenőrizve):** Carlson és mtsai 1993, *Validity of the Dissociative Experiences Scale in screening for multiple personality disorder: a multicenter study*, Am J Psychiatry 150(7):1030, PMID 8317572, DOI 10.1176/ajp.150.7.1030. Az absztrakt szerint 1051 fő mellett a diszkriminanciaanalízis érzékenysége 76%, specificitása 76–85%, a 30-as határérték hasonló eredményt adott; a 30 vagy afeletti pontszámúak 17%-ánál, a 30 alattiak 99%-ánál nem állt fenn a vizsgált rendellenesség. A határ tehát szűrési jelzés, nem diagnózis. A forrás a `content/sources.json`-ban `carlson1993` kulccsal van (`claimCheck`: alátámasztott).
+- **Változás:** új `dissociation` krízisfajta: DES-II tételátlag (0–100) ≥ 30 esetén ugyanaz a nem kikapcsolható blokk jelenik meg, mint a többi fajtánál, minden nézetben (eredmény, részeredmény teljes piszkozatnál, Eredményeim, Összehasonlítás, idősor, profilkártya, riport, terapeutamód). Szöveg: nyugodt hangú, 116-123 és 112, szakember felkeresése, „nem diagnózis”, „a magyar fordítás nem validált”, módszerleírás nélkül; hu/en/de. Hiányos piszkozatnál nem jelez.
+- **Nem változott:** a DES-II pontozása, a pontozási verzió, a mentésformátum.
+- **Tesztek:** `tests/crisis-test.mjs` (határ: 29,9 nem, 30 igen), `tests/crisis-matrix-test.mjs` (8 feltétel × 8 felület, 3 nyelv, 967 ellenőrzés; DES-II 30 és 100 jelez, 29,6 és 0 nem), `tests/browser-crisis-views-test.mjs` (DES-II 31 → blokk az Eredményeim és Összehasonlítás nézeten, 29 → nincs).
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

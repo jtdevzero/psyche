@@ -124,3 +124,6 @@ Lefedett felületek (hívási helyek): eredmény (`app.mjs:448`), részeredmény
 ## Futtatott parancsok
 
 `node check.mjs` · `node partial-test.mjs` · `node analysis-test.mjs` · `node backup-test.mjs` · `node v4-test.mjs` · `node bundle.mjs` · `node tests/{escape-fuzz,crisis-matrix,crisis,old-save-migration,backup-large,therapist,therapist-large,check-live,perf-budget}-test.mjs` · `node tests/browser-{routes,old-save,security,offline,therapist}-test.mjs` · `node tools/check-live.mjs [--browser]` · `curl` az éles fájlokra · eldobható Playwright- és Node-mérőszkriptek (többlapos írás, kvótahiba, NFC/NFD, terapeuta-riport). Mind zöld/OK volt; a mérőszkriptek nem kerültek a repóba.
+
+
+**D2 megoldva (10.63).** A 30-as DES-II szűrő-határ forrása Carlson és mtsai 1993 (PMID 8317572, DOI 10.1176/ajp.150.7.1030); `crisisKinds` a `des` kérdőívre `dissociation` fajtát ad (tételátlag ≥ 30), „nem diagnózis” és „helyi fordítás nem validált” jelzéssel, a tesztmátrixban lefedve.

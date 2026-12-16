@@ -3877,6 +3877,12 @@ export const sourcesData8={
   "39611198",
   2024
  ],
+ "carlson1993": [
+  "Carlson és mtsai · Validity of the Dissociative Experiences Scale in screening for multiple personality disorder: a multicenter study",
+  "Többközpontú validációs vizsgálat (1051 fő)",
+  "8317572",
+  1993
+ ],
  "bernstein1986": [
   "Bernstein és Putnam · Development, reliability, and validity of a dissociation scale",
   "Eszközfejlesztési vizsgálat",

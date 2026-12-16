@@ -36,25 +36,37 @@ function auditAnswers(total){
  assert.equal(left,0,'AUDIT összpont nem érhető el: '+total)
  return a
 }
+// DES-II: 28 tétel, 0–100 (10-es lépés), az összpont a tételátlag; a 30-as szűrő-határ forrása: Carlson és mtsai 1993 (PMID 8317572)
+function desAnswers({all,lowerOne}){
+ const t=tests.des,a={}
+ for(const i of t.items)a[i.n]=all
+ if(lowerOne!=null)a[t.items[0].n]=lowerOne
+ return a
+}
 const CONDITIONS=[
  {name:'PHQ-9 9. tétel > 0 (1)',id:'phq9',kind:'self-harm',answers:phq9Answers({item9:1,total:1})},
  {name:'PHQ-9 9. tétel > 0 (3), összeg < 20',id:'phq9',kind:'self-harm',answers:phq9Answers({item9:3,total:5})},
  {name:'PHQ-9 ≥ 20 (20, 9. tétel 0)',id:'phq9',kind:'severe-mood',answers:phq9Answers({item9:0,total:20})},
  {name:'PHQ-9 maximum (27)',id:'phq9',kind:['self-harm','severe-mood'],answers:phq9Answers({item9:3,total:27})},
  {name:'AUDIT ≥ 20 (20)',id:'audit',kind:'substance',answers:auditAnswers(20)},
- {name:'AUDIT maximum (40)',id:'audit',kind:'substance',answers:auditAnswers(40)}
+ {name:'AUDIT maximum (40)',id:'audit',kind:'substance',answers:auditAnswers(40)},
+ {name:'DES-II átlag 30 (határ)',id:'des',kind:'dissociation',answers:desAnswers({all:30})},
+ {name:'DES-II maximum (100)',id:'des',kind:'dissociation',answers:desAnswers({all:100})}
 ]
 const NEGATIVE=[
  {name:'PHQ-9 19 pont, 9. tétel 0',id:'phq9',answers:phq9Answers({item9:0,total:19})},
  {name:'PHQ-9 minimum',id:'phq9',answers:phq9Answers({item9:0,total:0})},
  {name:'AUDIT 19 pont',id:'audit',answers:auditAnswers(19)},
- {name:'AUDIT 0 pont',id:'audit',answers:auditAnswers(0)}
+ {name:'AUDIT 0 pont',id:'audit',answers:auditAnswers(0)},
+ {name:'DES-II átlag 29,6 (határ alatt)',id:'des',answers:desAnswers({all:30,lowerOne:20})},
+ {name:'DES-II minimum (0)',id:'des',answers:desAnswers({all:0})}
 ]
 for(const c of [...CONDITIONS,...NEGATIVE]){c.r=tests[c.id].evaluate(c.answers);c.total=c.r.d.total[1]}
 // a feltételek valóban azt hozzák, amit a nevük állít
 assert.ok(CONDITIONS[2].total===20&&CONDITIONS[2].answers[9]===0)
 assert.ok(CONDITIONS[4].total>=20&&CONDITIONS[5].total===40)
 assert.equal(NEGATIVE[0].total,19);assert.equal(NEGATIVE[2].total,19)
+assert.equal(CONDITIONS[6].total,30);assert.ok(NEGATIVE[4].total<30&&NEGATIVE[4].total>29,'DES-II határ alatti eset')
 const want=c=>[].concat(c.kind||[]).sort().join()
 // a piszkozat a motor opcióindexét tárolja; a PHQ-9-nél az index = pont, az AUDIT-nál nem használjuk piszkozatként
 const draftOf=(t,a)=>Object.fromEntries(t.items.map(i=>[i.n,t.options(i).findIndex(o=>o.v===a[i.n])]))
@@ -103,7 +115,7 @@ for(const c of CONDITIONS){
   const kinds=[].concat(c.kind)
   // régi mentésben a 9. tétel válasza nincs eltárolva (safety jelző nélkül csak az összpontból következtethető)
   // a crisisKindsOfDraft csak a PHQ-9-et ismeri (az app nem hívja; az AUDIT teljes piszkozatnál a total-os úton kap blokkot)
-  const expected=draftFn&&c.id!=='phq9'?'':partial||question?(kinds.includes('self-harm')?'self-harm':''):legacy?kinds.filter(k=>k!=='self-harm').sort().join():want(c)
+  const expected=draftFn&&c.id!=='phq9'&&c.id!=='des'?'':partial||question?(kinds.includes('self-harm')?'self-harm':''):legacy?kinds.filter(k=>k!=='self-harm').sort().join():want(c)
   if(!expected){ok(html==='',`${c.name} × ${sname}: nem várt blokk`);continue}
   ok(html.includes('class="crisis"'),`${c.name} × ${sname}: hiányzik a blokk`)
   assert.equal(kindsIn(html),expected,`${c.name} × ${sname}: eltérő krízistípusok`)
@@ -124,7 +136,7 @@ for(const c of NEGATIVE){
  assert.equal(await therapistSurface(c),'',c.name+' × terapeutamód: téves blokk')
  checks+=Object.keys(SURFACES).length+1
 }
-for(const id of Object.keys(tests).filter(x=>x!=='phq9'&&x!=='audit')){
+for(const id of Object.keys(tests).filter(x=>x!=='phq9'&&x!=='audit'&&x!=='des')){
  const t=tests[id],a=Object.fromEntries(t.items.map(i=>[i.n,sortedOpts(t,i).at(-1).v])),r=t.evaluate(a)
  assert.equal(crisisBlock(crisisKindsOfRow({id,d:r.d,safety:false})),'',id)
  assert.equal(crisisBlock(crisisKinds(id,{answers:draftOf(t,a),total:Number(r.d.total?.[1])})),'',id)
@@ -213,6 +225,22 @@ ok(!/@media\s+print[^{]*\{[^@]*\.crisis[^{}]*\{[^}]*display\s*:\s*none/.test(css
 for(const aud of ['self','therapist']){const h=crisisBlock(['self-harm'],aud);ok(/role="region"/.test(h)&&/aria-label=/.test(h),aud)}
 assert.equal(HELPLINE.number,'116-123');assert.equal(EMERGENCY,'112')
 
+// ---------- DES-II: forrás, jelzés, nincs diagnózis ----------
+{
+ const src=JSON.parse(read('content/sources.json')).sources.carlson1993
+ ok(src&&src.ref==='8317572'&&src.year===1993&&src.claimCheck?.result==='alátámasztott','a DES-II határ forrása (carlson1993) hiányzik vagy nem ellenőrzött')
+ const hu=crisisBlock(['dissociation']),th=crisisBlock(['dissociation'],'therapist')
+ ok(/nem diagnózis/.test(hu)&&/nem validált/.test(hu),'a DES-II blokkból hiányzik a „nem diagnózis” / „nem validált” jelzés')
+ ok(/nem diagnózis/.test(th)&&/nem validált/.test(th)&&hasNumbers(hu)&&hasNumbers(th),'a DES-II terapeuta-blokk hibás')
+ noMethod(hu+th,'DES-II blokk')
+ // csak teljes piszkozatnál és a határon vagy felette jelez
+ const t=tests.des
+ ok(crisisKindsOfDraft('des',tests,draftOf(t,desAnswers({all:30}))).join()==='dissociation','DES-II teljes piszkozat a határon')
+ ok(crisisKindsOfDraft('des',tests,{1:3}).length===0,'DES-II hiányos piszkozat nem jelezhet')
+ ok(crisisKinds('des',{total:29.9}).length===0&&crisisKinds('des',{total:30}).join()==='dissociation','DES-II határ')
+ ok(crisisKinds('des',{total:NaN}).length===0,'DES-II hiányzó összpont')
+}
+
 // ---------- nyelvek: hu / en / de ----------
 const dicts={hu:null}
 for(const l of ['en','de'])dicts[l]=JSON.parse(read(`content/i18n/${l}/ui.json`))
@@ -229,7 +257,7 @@ function render(html,lang){
 for(const l of ['en','de'])await withLangAsync(l)
 const withLang=(lang,f)=>{globalThis.localStorage={getItem:k=>k==='psyche-lang'?lang:null,setItem(){},removeItem(){}};try{return f()}finally{delete globalThis.localStorage}}
 const langStats={}
-for(const lang of ['hu','en','de'])for(const aud of ['self','therapist'])for(const kinds of [['self-harm'],['severe-mood'],['substance'],['self-harm','severe-mood']]){
+for(const lang of ['hu','en','de'])for(const aud of ['self','therapist'])for(const kinds of [['self-harm'],['severe-mood'],['substance'],['dissociation'],['self-harm','severe-mood']]){
  const html=withLang(lang,()=>crisisBlock(kinds,aud)),r=render(html,lang),joined=r.text.join(' ')
  ok(/116-123/.test(joined),`${lang}/${aud}/${kinds}: a fordítás után hiányzik a 116-123`)
  ok(/\b112\b/.test(joined),`${lang}/${aud}/${kinds}: a fordítás után hiányzik a 112`)

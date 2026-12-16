@@ -5,7 +5,10 @@
 import {pickLang} from '../core/i18n.mjs'
 export const HELPLINE={name:'Lelki Elsősegély Telefonszolgálat',number:'116-123',hours:'ingyenes, éjjel-nappal'}
 export const EMERGENCY='112'
-// Az esetek: 'self-harm' (PHQ-9 9. tétel), 'severe-mood' (PHQ-9 ≥ 20), 'substance' (AUDIT ≥ 20)
+// Az esetek: 'self-harm' (PHQ-9 9. tétel), 'severe-mood' (PHQ-9 ≥ 20), 'substance' (AUDIT ≥ 20), 'dissociation' (DES-II átlag ≥ 30)
+// A DES-II 30-as szűrő-határa publikált forrásból való (Carlson és mtsai 1993, PMID 8317572, content/sources.json: carlson1993),
+// szűrési jelzés, nem diagnózis; a magyar fordítás nem validált. A DES-II összpontja a 0–100-as tételátlag.
+export const DES_SCREEN=30
 export function crisisKinds(id,{answers,total,safety}={}){
  const kinds=[]
  if(id==='phq9'){
@@ -13,6 +16,7 @@ export function crisisKinds(id,{answers,total,safety}={}){
   if(Number.isFinite(total)&&total>=20)kinds.push('severe-mood')
  }
  if(id==='audit'&&Number.isFinite(total)&&total>=20)kinds.push('substance')
+ if(id==='des'&&Number.isFinite(total)&&total>=DES_SCREEN)kinds.push('dissociation')
  return kinds
 }
 // Mentett előzménysorból (régi mentések is: a `safety` jelző és a d.total[1] elég)
@@ -28,18 +32,24 @@ export function crisisKindsOfDraft(id,tests,a){
   const complete=tests.phq9.items.every(i=>a?.[i.n]!=null)
   return crisisKinds(id,{answers:a,total:complete?total:NaN})
  }
+ if(id==='des'){
+  const t=tests.des,vals=t.items.map(i=>{const k=a?.[i.n];return k==null?NaN:Number(t.options(i)[k]?.v)})
+  return crisisKinds(id,{total:vals.every(Number.isFinite)?vals.reduce((x,y)=>x+y,0)/vals.length:NaN})
+ }
  return []
 }
 const escCr=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const lead={
  'self-harm':'Ha önsértéssel vagy azzal kapcsolatos gondolataid vannak, hogy jobb lenne meghalni, nem kell egyedül maradnod velük.',
  'severe-mood':'Az eredmény súlyos lehangoltságra utaló tünetgyakoriságot mutat. Ez nem diagnózis, de érdemes szakemberrel beszélned róla.',
- 'substance':'Az eredmény az alkoholhasználat kockázatos mintájára utal. Ez nem diagnózis, de érdemes szakemberrel átbeszélned.'
+ 'substance':'Az eredmény az alkoholhasználat kockázatos mintájára utal. Ez nem diagnózis, de érdemes szakemberrel átbeszélned.',
+ 'dissociation':'Az átlagod eléri a disszociatív élmények szűrésére használt 30-as értéket. Ez nem diagnózis, csak jelzés: sok minden okozhatja, és a magyar fordítás nem validált. Érdemes szakemberrel átbeszélned.'
 }
 const lead_t={
  'self-harm':'Az ügyfél válasza önsértéssel vagy halálvággyal kapcsolatos gondolatra utal. A pontszám önmagában nem kockázatbecslés.',
  'severe-mood':'A pontszám súlyos tüneti terhelést jelez. A klinikai értékelést a pontszám nem helyettesíti.',
- 'substance':'A pontszám kockázatos alkoholhasználatra utal. A klinikai értékelést a pontszám nem helyettesíti.'
+ 'substance':'A pontszám kockázatos alkoholhasználatra utal. A klinikai értékelést a pontszám nem helyettesíti.',
+ 'dissociation':'Az átlag eléri a DES-II szűrésére használt 30-as értéket. Ez nem diagnózis, a magyar fordítás nem validált; a klinikai értékelést a pontszám nem helyettesíti.'
 }
 // Angol és német változat (10.25). A magyar 116-123 csak magyarországi helyzetben releváns, ezért „(Hungary)” / „(Ungarn)” jelöléssel
 // szerepel, mellette a helyi segélyhívó (112 az EU-ban). Más ország telefonszolgálata csak ellenőrzött forrásból kerülhet be.

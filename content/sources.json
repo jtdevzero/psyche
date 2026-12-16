@@ -5342,6 +5342,17 @@
    "ref": "39611198",
    "year": 2024
   },
+  "carlson1993": {
+   "label": "Carlson és mtsai · Validity of the Dissociative Experiences Scale in screening for multiple personality disorder: a multicenter study",
+   "type": "Többközpontú validációs vizsgálat (1051 fő)",
+   "ref": "8317572",
+   "year": 1993,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt (diszkriminanciaanalízis: 76% érzékenység, 76–85% specificitás, a 30-as határérték hasonló eredményt adott; a 30 pont vagy afeletti eredményt elérők 17%-ánál állt fenn a vizsgált rendellenesség, a 30 alattiak 99%-ánál nem)",
+    "result": "alátámasztott"
+   }
+  },
   "bernstein1986": {
    "label": "Bernstein és Putnam · Development, reliability, and validity of a dissociation scale",
    "type": "Eszközfejlesztési vizsgálat",
