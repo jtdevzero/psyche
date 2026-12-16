@@ -2530,6 +2530,61 @@
      "uiKeys": 2628
     }
    }
+  },
+  {
+   "sha": "c090841",
+   "date": "2026-12-16",
+   "version": "10.37",
+   "title": "Integráció: feat/10.37-kerdoivek-5 beolvasztva",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1634,
+     "avgShared": 7.6
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1426,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 513393,
+   "uniqueWords": 479864,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 714,
+    "verified": 714,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 256,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2643
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2643
+    }
+   }
   }
  ],
  "current": {
