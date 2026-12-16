@@ -1487,10 +1487,10 @@
    }
   },
   {
-   "sha": "e7e70c6",
+   "sha": "30b8a3b",
    "date": "2026-12-16",
-   "version": "10.42",
-   "title": "10.42: teljesítménytartalék: DM Sans WOFF2-ben (-21 KB gzip induláskor)",
+   "version": "10.41",
+   "title": "10.41: színek – támogató krízisblokk, minta a sávokon, mért kontraszt",
    "scales": 248,
    "tiers": {
     "A": {
