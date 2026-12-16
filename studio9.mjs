@@ -6,7 +6,7 @@ import {cases8} from './cases8.mjs'
 import {schemaCases8,compare81} from './schema8.mjs'
 import {probes8,schemaProbes8} from './questions8.mjs'
 import {sources8} from './glossary8.mjs'
-import {hasChapter,getChapter,renderSections,renderSources,renderRelated,visibleAt,levelWords,levelMinutes,chapterStatusNote} from './src/features/chapter.mjs'
+import {hasChapter,getChapter,isChapterLoaded,loadChapter,renderSections,renderSources,renderRelated,visibleAt,levelWords,levelMinutes,chapterStatusNote} from './src/features/chapter.mjs'
 export const lessons9=[
 ['Védekezés','Mit próbálok megóvni?','dynamic','Egy elutasított pályázat után könnyű azt mondani, hogy soha nem is érdekelt az állás. A magyarázat akár igaz is lehet. A racionalizálás lehetősége akkor érdekes, ha a jól hangzó indok mellett eltűnik valami, ami előtte fontos volt.','Projekciónak nevezik a saját belső tartalom másnak tulajdonítását. Az „ő irigy rám” mondat önmagában ezt nem bizonyítja. Az elfojtás elméleti fogalma tudattalan folyamatra utal. Más, amikor tudatosan későbbre hagysz egy nehéz témát. Emlékezetkiesésből egyikre sem lehet következtetni.','A csalódás tompítása időt adhat. Ha minden kritikát azonnal félresöprök, a tanuláshoz szükséges részleteket is elveszíthetem.','A párod csalódottnak lát, de te rögtön felsorolod, miért jobb így. Mi változna, ha az indokok előtt az érzést is megneveznéd?','Elutasították az ötleted. A kollégád megkérdezi, mit gondolsz a döntésről.','Úgyis rossz projekt lett volna.','Ez rövidre zárja a beszélgetést. Ha valóban volt gond a projekttel, nevezz meg egy konkrétumot.','Csalódott vagyok. Holnap rákérdezek, mi hiányzott.','Időt hagysz az érzésre és nyitva tartasz egy tanulási lehetőséget. A visszajelzést utána is mérlegelheted.','Nem szeretném most megbeszélni.','Jogos lehet a magánszféra védelme. Ha később mégis beszélnél róla, jelezd, mikor.','Írd két oszlopba, amit a döntés előtt reméltél, és ahogyan utólag magyaráztad.','Melyik mondatodban férne meg egyszerre csalódás és megkönnyebbülés?'],
 ['Kötődés','Mi történik közöttünk, amikor távolodunk?','attach','Egy elmaradt válasz kétféle bizonytalanságot is kelthet. Az egyik fél azt kérdezi, fontos-e még. A másik azt, lesz-e elég ideje megnyugodni. Ugyanaz az ember más helyzetben másik szerepbe kerülhet.','Kövesd a kölcsönhatást. Egy újabb üzenet a küldőnek kapcsolatkeresés, a fogadónak sürgetés lehet. Ha ettől még távolabb húzódik, a csend tovább növelheti a bizonytalanságot. A kölcsönhatás leírása nem teszi egyenlővé a felelősséget bántó viselkedés esetén.','A közelség keresése segíthet helyreállítani a kapcsolatot. A tér igénye segíthet lehiggadni. A közös időpont hidat adhat a kettő között.','A társad szünetet kér vita közben. Más érzés, ha tudod, hogy vacsora után visszatértek rá?','Egy közös munka után a társad azt írja, hogy most egyedül lenne. Nincs megbeszélve a folytatás.','Azonnal tisztázzuk, különben nem tudok figyelni.','Világossá teszed a sürgető igényt, de kevés mozgástér marad. Mi az, ami tényleg nem várhat?','Rendben, este hétkor rákérdezhetek, hogy vagy?','Van kapaszkodó, és a másik módosíthatja az időpontot. A visszatérés betartása külön megfigyelés.','Akkor én sem fogok keresni.','Átmenetileg védhet az újabb csalódástól. A másik viszont nem feltétlenül tudja, hogy vársz rá.','Írd le, mire lenne szükséged a szünet előtt, alatt és után.','Melyik kérés hagy mindkét félnek valódi választási lehetőséget?'],
@@ -34,7 +34,8 @@ const nav9=()=>'<div class="rail9">'+link9('library10','Olvasó')+link9('studio9
 export function chapter9(id,key){
  const slug=id+'.'+key
  if(!Object.hasOwn(fieldScenes,slug))return ''
- if(hasChapter(slug))return mdChapter9(id,key)
+ // a Markdown-fejezet szövege lustán töltődik (loadChapter); betöltés nélkül a régi, beépített olvasónézet a tartalék
+ if(hasChapter(slug)&&isChapterLoaded(slug))return mdChapter9(id,key)
  const topic=topic9(id)<0?4:topic9(id),l=lessons9[topic],c=catalog[id]
  const [src,event,thought,feeling,response,effect,other,focus]=schemaCases8[slug]||cases8[id]
  const [scene,phrase,task]=fieldScenes[slug],ys=id==='ysq'?compare81[key]:null
@@ -111,6 +112,13 @@ export function render9({main,state,save,view,id,groups}){
  const key=location.hash.split('/')[2],i=/^[0-5]$/.test(id)?+id:0
  if(view==='library10')return library10(main)
  if(view==='plan9')return plan9(main,state,save,i,key)
+ // a fejezet szövege kérdőívenként külön modul: első megnyitáskor betöltjük, utána újrarajzolunk
+ if(view==='chapter9'&&Object.hasOwn(fieldScenes,id+'.'+key)&&hasChapter(id+'.'+key)&&!isChapterLoaded(id+'.'+key)){
+  const hash=location.hash
+  main.innerHTML=nav9()+heading9('OLVASÓ',scaleLabels[id][key],catalog[id].n)+'<section class="sheet9" role="status" aria-live="polite"><p>A fejezet betöltése folyamatban…</p></section>'
+  loadChapter(id+'.'+key).then(()=>{if(location.hash===hash)render9({main,state,save,view,id,groups})}).catch(()=>{if(location.hash===hash)main.innerHTML=nav9()+heading9('OLVASÓ',scaleLabels[id][key],catalog[id].n)+'<section class="sheet9" role="alert"><p>A fejezet nem töltődött be. Offline módban csak a korábban megnyitott fejezetek érhetők el. Próbáld meg újra online.</p></section>'})
+  return
+ }
  const page=view==='chapter9'?chapter9(id,key):view==='insight9'?insight9(state.history,groups):view==='lesson9'?lesson9(i):''
  main.innerHTML=nav9()+(page||heading9('MŰHELY','Mi történik bennem?','Válassz egy élethelyzetet. Próbálj ki több választ, majd figyeld meg, mi változik egy saját példádban.')+'<div class="grid9">'+lessons9.map(([title,q],n)=>'<a href="#lesson9/'+n+'" class="tile9"><small>0'+(n+1)+' · '+title+'</small>'+symbol9(n)+'<h2>'+q+'</h2><b>Eset megnyitása ↗</b></a>').join('')+'</div>'+link9('library10','A 248 skála fejezetei'))
  if(view==='chapter9')enrich9(main,id,key,state.history)

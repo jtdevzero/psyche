@@ -24,7 +24,7 @@ updated: 2026-12-15
 
 A keresés alskála öt állítása szinte ugyanazt kérdezi más szavakkal: „Mindig keresem az életem célját”, „Keresem az életem értelmét”, „Keresek valamit, amitől az életem értelmesnek érződik”. Fordított tétel itt nincs. A fokozatok a „teljesen hamis” és a „teljesen igaz” között futnak, a középső a „nem tudom eldönteni”.
 
-A skála azt írja le, mennyire foglalkoztat a kérdés, nem azt, hogy jó úton jársz-e. Az alacsony érték többféle dolgot jelezhet: megtaláltad, amit kerestél; nem érdekel a kérdés; vagy feladtad a keresést. A felület negyedekbe is rendezi az eredményt (megléte és keresés együtt), ahol a 24 fölötti érték a „magas”; ez a határ oldalbeli megállapodás, forrással nem támasztottuk alá.
+A skála azt írja le, mennyire foglalkoztat a kérdés, nem azt, hogy jó úton jársz-e. Az alacsony érték többféle dolgot jelezhet: megtaláltad, amit kerestél; nem érdekel a kérdés; vagy feladtad a keresést. Az alkalmazás negyedekbe is rendezi az eredményt (megléte és keresés együtt), ahol a 24 fölötti érték a „magas”; ez a határ helyi megállapodás, nem validált sáv, forrás nem támasztja alá.
 
 Az MLQ eredeti szerkezetét Naghiyaee és munkatársai 301 életveszélyes betegséggel élő embernél is megerősítették. A szöveg magyar fordítása helyi, magyar mintán nem vizsgált, a pontszám nem diagnózis, és más mérőszámokkal csak óvatosan vethető össze. A kérdőív nem tér ki a vallásos hitre, a hivatásra vagy a jövőtervekre, ezért ezek sem olvashatók ki belőle.
 

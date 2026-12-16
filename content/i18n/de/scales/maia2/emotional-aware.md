@@ -103,7 +103,7 @@ Am häufigsten rufen es Konflikt, Warten, Bewertung oder eine unerwartete gute N
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Wir deuten den Mittelwert der fünf Items auf der Skala 0–5. Die Bereiche (bis 2,5, bis 3,5, darüber) sind die eigenen Festlegungen dieser Oberfläche; mit einem klinischen Grenzwert oder einer ungarischen Referenz lassen sie sich nicht untermauern.
+Wir deuten den Mittelwert der fünf Items auf der Skala 0–5. Die Bereiche (bis 2,5, bis 3,5, darüber) sind lokale Vereinbarungen, keine validierten Bänder; mit einem klinischen Grenzwert oder einer ungarischen Referenz lassen sie sich nicht untermauern.
 
 **Niedrig.** Du übersetzt selten in Gefühl, was dein Körper tut. Oft ist es nur Gewohnheit, kein Fehler.
 

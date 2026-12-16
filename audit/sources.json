@@ -2,9 +2,9 @@
  "generatedOn": "2026-12-16",
  "networkRan": true,
  "total": 674,
- "verified": 674,
+ "verified": 673,
  "mismatched": 0,
- "notRun": 0,
+ "notRun": 1,
  "sources": {
   "origins81": {
    "label": "Pilkington és mtsai · Adverse childhood experiences and early maladaptive schemas in adulthood",
@@ -948,17 +948,8 @@
    "ref": "42939294",
    "kind": "pubmed",
    "storedYear": 2026,
-   "status": "ellenőrzött",
-   "resolved": {
-    "title": "Emotional Expressive Flexibility and Mental Health: A Systematic Review and Meta-Analysis.",
-    "firstAuthor": "Eilert DW",
-    "year": "2026",
-    "journal": "Brain Sci"
-   },
-   "authorMatch": true,
-   "yearMatch": true,
-   "titleOverlap": 1,
-   "detail": "Szerző és cím egyezik, az év egyezik (2026)."
+   "status": "nem futott",
+   "detail": "Hálózati hiba: HTTP 429"
   },
   "amini2026": {
    "label": "Amini-Tehrani és mtsai · Meta-analysis of associations between childhood emotional abuse and adulthood emotion regulation",

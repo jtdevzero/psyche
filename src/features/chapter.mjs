@@ -1,20 +1,42 @@
 // Markdown-fejezetek megjelenítése (a src/generated/chapters.mjs adataiból). Tiszta függvények, mind escape-elve.
-import {chapters} from '../generated/chapters.mjs'
+import {chapterIndex} from '../generated/chapters.mjs'
 import {sources8,sourcesCheckedOn} from '../generated/sources.mjs'
 import {LAYERS,words,readMinutes} from '../core/text.mjs'
-export const hasChapter=slug=>Object.hasOwn(chapters,slug)
+// A fejezetek szövege kérdőívenként külön modulban van (src/generated/ch-<kérdőív>.mjs), és csak megnyitáskor töltődik be.
+// A jegyzék (chapterIndex) könnyű, ebből tudjuk, hogy van-e fejezet. A szöveghez előbb `await loadChapter(slug)` kell.
+// Az önálló PSYCHE.html a magyar szövegeket előre beregisztrálja a chapterPacks-be, ott nincs dinamikus import.
+export const chapterPacks=new Map()
+const chapterLoaders=new Map()
+export const hasChapter=slug=>Object.hasOwn(chapterIndex,slug)
+export const chapterMeta=slug=>hasChapter(slug)?chapterIndex[slug]:null
 // Fordítások: az en/de fejezetek a magyar szerkezetre kerülnek (cím és szakaszok cserélődnek, forrás, szint, kapcsolatok maradnak).
-let chapterTr={};const chapterMerged=new Map()
+let chapterLang='hu';const chapterTr=new Map(),chapterMerged=new Map()
 export async function setChapterLang(lang){
-  chapterTr={};chapterMerged.clear()
-  if(lang==='hu'||globalThis.location?.protocol==='file:')return 0
-  try{chapterTr=(await import(`../generated/chapters.${lang}.mjs`)).chaptersL}catch{chapterTr={}}
-  return Object.keys(chapterTr).length
+  chapterLang=lang==='en'||lang==='de'?lang:'hu';chapterTr.clear();chapterMerged.clear()
+  return 0
 }
-export const chapterTranslated=slug=>Object.hasOwn(chapterTr,slug)
+async function loadPack(key,path){
+  if(chapterPacks.has(key))return chapterPacks.get(key)
+  if(!chapterLoaders.has(key))chapterLoaders.set(key,import(path).then(m=>{chapterPacks.set(key,m.default);return m.default}).finally(()=>chapterLoaders.delete(key)))
+  return chapterLoaders.get(key)
+}
+// Betölti a fejezet magyar szövegét (és a kiválasztott nyelv fordítását, ha van). Hiányzó fordításnál a magyar szöveg marad.
+export async function loadChapter(slug){
+  if(!hasChapter(slug))return null
+  const inst=chapterIndex[slug].instrument
+  await loadPack(inst,'../generated/ch-'+inst+'.mjs')
+  if(chapterLang!=='hu'&&globalThis.location?.protocol!=='file:'&&!chapterTr.has(inst)){
+    try{const pack=await loadPack(chapterLang+'-'+inst,'../generated/ch-'+chapterLang+'-'+inst+'.mjs');chapterTr.set(inst,pack)}catch{chapterTr.set(inst,{})}
+  }
+  return getChapter(slug)
+}
+export const isChapterLoaded=slug=>hasChapter(slug)&&chapterPacks.has(chapterIndex[slug].instrument)&&(chapterLang==='hu'||globalThis.location?.protocol==='file:'||chapterTr.has(chapterIndex[slug].instrument))
+export const chapterTranslated=slug=>hasChapter(slug)&&Object.hasOwn(chapterTr.get(chapterIndex[slug].instrument)||{},slug)
 export const getChapter=slug=>{
   if(!hasChapter(slug))return null
-  const hu=chapters[slug],t=chapterTr[slug]
+  const hu=chapterPacks.get(chapterIndex[slug].instrument)?.[slug]
+  if(!hu)return null
+  const t=chapterTr.get(chapterIndex[slug].instrument)?.[slug]
   if(!t)return hu
   if(!chapterMerged.has(slug))chapterMerged.set(slug,{...hu,title:t.title,sections:hu.sections.map((s,i)=>({...s,h:t.sections[i].h,blocks:t.sections[i].blocks}))})
   return chapterMerged.get(slug)

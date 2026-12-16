@@ -1,6 +1,8 @@
 // A tartalom egyetlen forrásból generált, commitolt modulokká alakítása (a böngészőben nincs futásidejű build).
 //   content/sources.json        → src/generated/sources.mjs   (sources8 alakú: [címke, típus, azonosító, év])
-//   content/scales/<kérdőív>/<skála>.md → src/generated/chapters.mjs (szerkezetre bontott fejezetek, tartalom-hash)
+//   content/scales/<kérdőív>/<skála>.md → src/generated/chapters.mjs (könnyű jegyzék: cím, szint, státusz, tartalom-hash)
+//                                          + src/generated/ch-<kérdőív>.mjs (a fejezetek szövege kérdőívenként, lustán betöltve)
+//   content/i18n/<nyelv>/scales/...      → src/generated/ch-<nyelv>-<kérdőív>.mjs (fordítások, kérdőívenként)
 // Futtatás: node tools/build-index.mjs [--check]     --check: hibával kilép, ha a commitolt kimenet elavult.
 //
 // Markdown-szabályok (docs/MASTER-PROMPT.md, 5. és 7. pont):
@@ -9,7 +11,7 @@
 //   ### Alcím    alfejezet (pl. egy eset vagy gyakorlat)
 //   [kutatás] [modell] [magyarázat] [példa] [kérdés]   bekezdés elején: a szöveg rétege
 //   > idézet vagy párbeszédsor · - lista · 1. számozott lista · **félkövér** · *dőlt*
-import {readFileSync,writeFileSync,readdirSync,existsSync,mkdirSync} from 'node:fs'
+import {readFileSync,writeFileSync,readdirSync,existsSync,mkdirSync,unlinkSync} from 'node:fs'
 import {createHash} from 'node:crypto'
 import {fileURLToPath,pathToFileURL} from 'node:url'
 import {dirname,join} from 'node:path'
@@ -101,9 +103,15 @@ export function build(){
   chapters[slug]={id:slug,title:fm.title,instrument:fm.instrument,tier:fm.tier,status:fm.status,review:fm.review,updated:fm.updated,sources:fm.sources,related:fm.related,sections}
  }
  const version=createHash('sha256').update(JSON.stringify(sortKeys(chapters))).digest('hex').slice(0,12)
- const chaptersMod=`// GENERÁLT FÁJL – ne szerkeszd. Forrás: content/scales/**/*.md. Generálja: node tools/build-index.mjs\nexport const chapterVersion=${JSON.stringify(version)}\nexport const chapters=${JSON.stringify(chapters,null,1)}\n`
+ const pack=(o)=>'export default {\n'+Object.entries(o).map(([k,v])=>JSON.stringify(k)+':'+JSON.stringify(v)).join(',\n')+'\n}\n'
+ const byInst=(o)=>{const g={};for(const [k,v] of Object.entries(o))(g[k.split('.')[0]]??={})[k]=v;return g}
+ const index=Object.fromEntries(Object.entries(chapters).map(([k,c])=>[k,{title:c.title,instrument:c.instrument,tier:c.tier,status:c.status,review:c.review,updated:c.updated}]))
+ const chaptersMod=`// GENERÁLT FÁJL – ne szerkeszd. Forrás: content/scales/**/*.md. Generálja: node tools/build-index.mjs\nexport const chapterVersion=${JSON.stringify(version)}\nexport const chapterIndex={\n${Object.entries(index).map(([k,v])=>JSON.stringify(k)+':'+JSON.stringify(v)).join(',\n')}\n}\n`
  const files={'src/generated/sources.mjs':sourcesMod,'src/generated/chapters.mjs':chaptersMod}
- // fordítások: content/i18n/<nyelv>/scales/<kérdőív>/<skála>.md → src/generated/chapters.<nyelv>.mjs (a magyar szerkezetet követik)
+ const HDR='// GENERÁLT FÁJL – ne szerkeszd. Generálja: node tools/build-index.mjs\n'
+ // a szöveg kérdőívenként külön modul, hogy induláskor ne töltsön be minden fejezetet
+ for(const [inst,o] of Object.entries(byInst(chapters)))files[`src/generated/ch-${inst}.mjs`]=HDR+pack(o)
+ // fordítások: content/i18n/<nyelv>/scales/<kérdőív>/<skála>.md → src/generated/ch-<nyelv>-<kérdőív>.mjs (a magyar szerkezetet követik)
  const tr={}
  for(const lang of ['en','de']){
   const out={},d=join(root,'content/i18n',lang,'scales')
@@ -124,17 +132,21 @@ export function build(){
    out[slug]={title:fm.title,sections:sections.map(({h,level,blocks})=>({h,level,blocks}))}
   }
   tr[lang]=out
-  files[`src/generated/chapters.${lang}.mjs`]=`// GENERÁLT FÁJL – ne szerkeszd. Forrás: content/i18n/${lang}/scales/**/*.md. Generálja: node tools/build-index.mjs\nexport const chaptersL=${JSON.stringify(out,null,1)}\n`.replace(/\\n/g,'\n')
+  for(const [inst,o] of Object.entries(byInst(out)))files[`src/generated/ch-${lang}-${inst}.mjs`]=HDR+pack(o)
  }
  return {errors,files,version,count:Object.keys(chapters).length,translated:{en:Object.keys(tr.en).length,de:Object.keys(tr.de).length}}
 }
 function main(){
  const {errors,files,version,count,translated}=build()
+ // a korábbi generált fájlok és a már nem létező kérdőívek moduljai (a sources.mjs és a chapters.mjs marad)
+ const stale=existsSync(join(root,'src/generated'))?readdirSync(join(root,'src/generated')).map(f=>'src/generated/'+f).filter(p=>!Object.hasOwn(files,p)&&/\/(ch-[a-z0-9-]+|chapters\.[a-z]{2})\.mjs$/.test(p)):[]
  if(process.argv.includes('--check')){
   for(const [p,t] of Object.entries(files))if(!existsSync(join(root,p))||readFileSync(join(root,p),'utf8')!==t)errors.push(p+' elavult: futtasd a node tools/build-index.mjs parancsot, és commitold')
+  for(const p of stale)errors.push(p+' felesleges generált fájl: futtasd a node tools/build-index.mjs parancsot')
  }else if(!errors.length){
   mkdirSync(join(root,'src/generated'),{recursive:true})
   for(const [p,t] of Object.entries(files))writeFileSync(join(root,p),t)
+  for(const p of stale)unlinkSync(join(root,p))
  }
  if(errors.length){console.error('HIBA:\n - '+errors.join('\n - '));process.exit(1)}
  console.log(`build-index: ${count} Markdown-fejezet, tartalom-hash ${version}, fordított fejezet: en ${translated.en}, de ${translated.de}`)

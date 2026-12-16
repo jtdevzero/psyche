@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] Zsolt egy új telefon vásárlása előtt három tesztet olvas el, táblázatot készít, és a pontos típusszámot is megkeresi. Barátja közben már rég döntött volna. Zsolt nem lassú, csak akkor érzi magát biztonságban, ha tudja, mire épít.
 
-[modell] A Kolbe-féle konatív modell a gondolkodás és az érzelem mellett a cselekvés ösztönös módjára figyel. A Tényfeltáró mód arról szól, mennyi információt, részletet és háttéradatot gyűjtesz, mielőtt megmozdulsz. A repó helyi változata hat állításból számolja ezt, és 1 és 10 közötti értéket ad. A 7–10 kezdeményező, a 4–6 rugalmas, az 1–3 ellenálló sáv. Egyik sem jobb vagy rosszabb a másiknál. Az érték tájékoztató, a hivatalos Kolbe-eredményt nem helyettesíti, és nem is egyezik vele.
+[modell] A Kolbe-féle konatív modell a gondolkodás és az érzelem mellett a cselekvés ösztönös módjára figyel. A Tényfeltáró mód arról szól, mennyi információt, részletet és háttéradatot gyűjtesz, mielőtt megmozdulsz. Az alkalmazás helyi változata hat állításból számolja ezt, és 1 és 10 közötti értéket ad. A 7–10 kezdeményező, a 4–6 rugalmas, az 1–3 ellenálló sáv. Egyik sem jobb vagy rosszabb a másiknál. Az érték tájékoztató, a hivatalos Kolbe-eredményt nem helyettesíti, és nem is egyezik vele.
 
 [kérdés] Melyik utolsó döntésednél volt elég a tudás, és melyiknél vártál feleslegesen még egy adatra?
 

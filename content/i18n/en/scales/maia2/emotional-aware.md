@@ -103,7 +103,7 @@ It is most often brought out by conflict, waiting, evaluation or unexpected good
 
 ## Low, medium and high score {d}
 
-We interpret the average of the five items on the 0–5 scale. The bands (up to 2.5, up to 3.5, above that) are this interface's own conventions; they cannot be supported with a clinical cut-off or a national reference.
+We interpret the average of the five items on the 0–5 scale. The bands (up to 2.5, up to 3.5, above that) are local agreements, not validated bands; they cannot be supported with a clinical cut-off or a national reference.
 
 **Low.** You rarely translate into emotion what your body does. Often it is only habit, not a flaw.
 

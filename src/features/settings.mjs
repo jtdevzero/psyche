@@ -1,0 +1,123 @@
+// Beállítások nézet: nyelv, helyi profil és védelem, titkosított mentés és visszaállítás, export, törlés.
+// Az app állapotát a `ctx` objektumon át éri el (ctx.state, ctx.db, ctx.temporary, ctx.locked, ctx.stale élő értékek),
+// így a viselkedés megegyezik azzal, amikor a kód még az app.mjs-ben volt. A mentés, titkosítás és ütközéskezelés logikája változatlan.
+import {$,main} from '../core/dom.mjs'
+import {seal,unpack,mergeProfile,migrate7,dryRestore} from '../../backup.mjs'
+import {i18nLang} from '../../loader.mjs'
+export function createSettings(ctx){
+ const {slot,save,lockNow,panel,rememberHub,empty}=ctx
+ function privacy(){
+  if(ctx.temporary)return '<a href="./#today" class="btn">Privát mód befejezése</a>'
+  return `<section class="taskBox"><h3>Helyi profil · ${slot}</h3><div class="tools">${[1,2,3,4,5].map(i=>`<a class="${i==slot?'btn':'tag'}" href="?${i===1?'':'profile='+i}#today">${i}. profil</a>`).join('')}</div><p>Az 1. profil az eredeti adataidat tartalmazza. A többi külön helyi tárat használ. Közös eszközön minden profilt külön zárolj.</p><h3>Helyi védelem</h3>
+  ${ctx.db?.encrypted?'<p>A profil jelszóval védett. Öt perc inaktivitás után automatikusan zároljuk.</p><button id="nowLock">Zárolás</button><button id="unseal">Titkosítás kikapcsolása</button>':'<p>A helyi profil jelenleg titkosítatlan. A zároláshoz legalább 12 karakteres jelszó kell. Ha elfelejted, nincs jelszó-visszaállítás. Előtte tölts le egy ellenőrzött mentést.</p><label>Új helyi jelszó<input type="password" id="localKey" autocomplete="new-password"></label><label>Jelszó ismét<input type="password" id="localAgain" autocomplete="new-password"></label><button id="protect">Profil titkosítása</button>'}
+  <p id="protection" role="status"></p><a class="tag" href="?private=1#center">Üres privát munkamenet →</a>
+  <p>A privát munkamenet bezárásakor az új adatok elvesznek. A böngésző előzményeit és a letöltött fájlokat a funkció nem törli.</p></section>`
+ }
+ function privacyEvents(){
+  if(ctx.temporary){$('#inspect').disabled=true;$('#erase').disabled=true;return}
+  if($('#nowLock'))$('#nowLock').onclick=lockNow
+  const action=$('#protect')||$('#unseal')
+  action.onclick=async()=>{
+   const key=$('#localKey')?.value||''
+   if(ctx.db?.encrypted){if(!confirm('A helyi adatok újra titkosítatlanul lesznek tárolva. Folytatod?'))return}
+   else if(key.length<12||key!==$('#localAgain').value){$('#protection').textContent='Két azonos, legalább 12 karakteres jelszót adj meg.';return}
+   document.body.inert=true
+   if(await save(ctx.state,key)){rememberHub(null);location.reload()}
+   else{document.body.inert=false;$('#protection').textContent='A váltás sikertelen.'}
+  }
+ }
+ function backupControls(){
+  const message=$('#msg'),pass=$('#pass'),file=$('#backupFile'),apply=$('#apply'),preview=$('#preview')
+  const restore=document.createElement('button')
+  restore.hidden=true;restore.textContent='Teljes profil visszaállítása ebből a fájlból'
+  apply.after(restore)
+  let pending=null,point=null
+  const reset=()=>{pending=null;point=null;restore.hidden=true;apply.hidden=true;preview.textContent='';message.textContent=''}
+  file.onchange=pass.oninput=reset
+  $('#lock').onclick=async e=>{
+   const b=e.currentTarget
+   reset()
+   if(pass.value.length<12){message.textContent='Legalább 12 karakteres jelszót adj meg.';return}
+   if(pass.value!==$('#repeat').value){message.textContent='A két jelszó eltér.';return}
+   b.disabled=true
+   try{
+    const key7=pass.value
+    const data=await seal(structuredClone(ctx.state),key7)
+    await unpack(data,key7)
+    if(ctx.locked||!pass.isConnected)return
+    const a=document.createElement('a')
+    a.href=URL.createObjectURL(new Blob([JSON.stringify(data)],{type:'application/json'}))
+    if(!ctx.temporary){ctx.state.log??={};ctx.state.log['custom-0']={time:Date.now(),text:'',values:[]};save()}
+    a.download='psyche-'+new Date().toISOString().replace(/[:.]/g,'-')+'.locked.json';a.click()
+    setTimeout(()=>URL.revokeObjectURL(a.href),3000)
+    pass.value=$('#repeat').value='';message.textContent='Elindult a titkosított fájl letöltése.'
+   }catch{message.textContent='Nem sikerült a titkosítás. Használj HTTPS-kapcsolatot támogató böngészőt.'}
+   finally{b.disabled=false}
+  }
+  $('#inspect').onclick=async e=>{
+   reset()
+   const f=file.files[0],b=e.currentTarget
+   if(!f){message.textContent='Előbb válassz mentési fájlt.';return}
+   if(f.size>50*1024*1024){message.textContent='A fájl meghaladja az 50 MB-os importkorlátot.';return}
+   b.disabled=pass.disabled=file.disabled=true
+   try{
+    const data=migrate7(await unpack(JSON.parse(await f.text()),pass.value))
+    if(!ctx.db)throw Error()
+    if(ctx.locked||!pass.isConnected)return
+    point=data;restore.hidden=false
+    try{pending=mergeProfile(ctx.state,data)}catch{
+     message.textContent='Az ellenőrzött mentés nem egyesíthető a jelenlegi profillal. Ellenőrizd az aktív fókuszok számát. A teljes visszaállítás felülírja a profilt.'
+     return
+    }
+    const count=x=>Object.values(x.studio||{}).reduce((n,list)=>n+list.length,0)+Object.keys(x.log||{}).length+x.favorites.length+x.goals.length+x.history.length+x.notes.length+Object.keys(x.drafts).length
+    const added=count(pending)-count(ctx.state)
+    preview.textContent=`Összes új elem: ${added} · Új megfigyelés: ${Object.keys(pending.log||{}).length-Object.keys(ctx.state.log||{}).length} · Új kedvenc: ${pending.favorites.length-ctx.state.favorites.length} · Új cél: ${pending.goals.length-ctx.state.goals.length} · Új mérés: ${pending.history.length-ctx.state.history.length} · Új jegyzet: ${pending.notes.length-ctx.state.notes.length} · Új piszkozat: ${Object.keys(pending.drafts).length-Object.keys(ctx.state.drafts).length} · Kihagyva: ${count(data)-added}`
+    apply.hidden=!added
+    message.textContent=added?'Ellenőrizd az összesítést, majd kattints a hozzáadásra.':'Nincs új adat a mentésben.'
+   }catch{message.textContent=ctx.db?'Hibás jelszó vagy érvénytelen mentés. A riport nem tölthető vissza.':'A helyi tárhely nem érhető el.'}
+   finally{pass.value=$('#repeat').value='';b.disabled=pass.disabled=file.disabled=false}
+  }
+  $('#dryrun').onclick=async e=>{
+   reset()
+   const f=file.files[0],b=e.currentTarget
+   if(!f){message.textContent='Előbb válassz mentési fájlt.';return}
+   if(f.size>50*1024*1024){message.textContent='A fájl meghaladja az 50 MB-os importkorlátot.';return}
+   b.disabled=pass.disabled=file.disabled=true
+   try{
+    const data=migrate7(await unpack(JSON.parse(await f.text()),pass.value))
+    if(ctx.locked||!pass.isConnected)return
+    const r=dryRestore(ctx.state,data),lab={measurements:'mérés',notes:'jegyzet',drafts:'piszkozat',favorites:'kedvenc',goals:'cél',observations:'megfigyelés'}
+    const part=o=>Object.entries(lab).map(([k,n])=>o[k]+' '+n).join(' · ')
+    preview.textContent=`Próbavisszaállítás, semmi nem íródott át. A fájl rendben van és olvasható (${r.stable?'a beolvasás ismételve is azonos':'a beolvasás ismételve eltér'}). A fájlban: ${part(r.file)}. Egyesítéskor új: ${r.added?part(r.added):'nem egyesíthető'}. Teljes visszaállításnál elveszne a jelenlegi profilból: ${part(r.lostOnFullRestore)}.`
+    message.textContent='A próba csak ellenőrzés volt: a profilod változatlan.'
+   }catch{message.textContent=ctx.db?'Hibás jelszó vagy érvénytelen mentés. A próbavisszaállítás nem futott le.':'A helyi tárhely nem érhető el.'}
+   finally{pass.value=$('#repeat').value='';b.disabled=pass.disabled=file.disabled=false}
+  }
+  restore.onclick=async()=>{
+   if(!point||ctx.locked||ctx.stale||!ctx.db||!confirm('A kiválasztott mentés felülírja az aktív profil összes adatát, a frissebb bejegyzéseket is. Csak akkor folytasd, ha már mentetted az aktuális profilt. Visszaállítod?'))return
+   const snapshot=point
+   reset();main.inert=true
+   try{if(await save(snapshot)){ctx.state=snapshot;file.value='';location.reload()}else message.textContent='A visszaállítás nem sikerült.'}finally{main.inert=ctx.stale}
+  }
+  apply.onclick=async()=>{
+   if(!pending||!ctx.db)return
+   const next=pending
+   reset()
+   main.inert=true
+   if(await save(next)){ctx.state=next;file.value='';message.textContent='A helyi mentés frissült.'}
+   else message.textContent='Nem sikerült a mentés.'
+   main.inert=ctx.stale
+  }
+ }
+ function settings(){
+  panel(`<h2>Saját adatok</h2><h3>Nyelv · Language · Sprache</h3><div class="tools" role="group" aria-label="Nyelv">${[['hu','Magyar'],['en','English'],['de','Deutsch']].map(([c,n])=>`<button class="btn" data-lang="${c}" aria-pressed="${c===i18nLang}">${n}</button>`).join('')}</div><p>Az angol és a német változat fokozatosan készül: a kérdőívek szövegei fordítottak, a többi rész egyelőre magyarul jelenik meg. A fordítások helyiek és nem validáltak.</p>${privacy()}<p>A PSYCHE ezen a böngészőn tárolja a félbehagyott válaszokat, a kész mérések pontszámait, a célokat és a naplót. A kitöltés végén a tételes válaszokat eldobja. A régi oldal mentéseihez nem nyúl.</p>
+  <p>A sima JSON-fájl titkosítatlan. A fájl jelszava és a helyi védelem külön állítható be. Az ugyanazon webhelyen futó alkalmazások hozzáférhetnek a helyi tárhoz. Kerüld a megosztott eszközöket és az egyidejű szerkesztést több lapon.</p>
+  <h3>Terapeutamód</h3><p>Külön, kötelezően titkosított tároló más emberek adataihoz. Nem keveredik a saját profilod adataival.</p><a class="tag" href="#therapist">Terapeutamód →</a> <a class="tag" href="#thtask">Feladat kitöltése terapeuta fájljából →</a><h3>Visszaállítási pont</h3><p>A titkosított másolat jelszóval védett helyreállítási pont. Az ellenőrzés után külön választható a teljes profil visszaállítása vagy az új elemek hozzáadása.</p><p>Jelszó nélkül a védett fájlt nem lehet visszaállítani. A jelszót külön őrizd meg.</p><div class="vault"><label>Jelszó a mentéshez vagy megnyitáshoz<input id="pass" type="password" autocomplete="off" placeholder="Legalább 12 karakter"></label><label>Jelszó újra · csak új mentéshez<input id="repeat" type="password" autocomplete="off"></label><button class="btn" id="lock">Ellenőrzött, titkosított másolat letöltése</button></div><h3>Visszatöltés</h3><p>PSYCHE teljes mentést válassz. Azonos időpontú méréseknél és jegyzeteknél, illetve azonos teszt piszkozatánál a helyi változat marad meg. A többi PSYCHE-lapot előbb zárd be.</p><div class="vault"><input id="backupFile" type="file" accept=".json" aria-label="PSYCHE-mentés"><button id="inspect">Fájl ellenőrzése</button><button id="dryrun">Próbavisszaállítás (semmit nem ír át)</button><strong id="preview"></strong><button hidden class="btn" id="apply">Új adatok hozzáadása</button></div><div class="tools"><button id="export" class="btn">Sima JSON letöltése</button><button id="erase">PSYCHE-adatok törlése</button></div><p id="msg" role="status"></p>`)
+  backupControls()
+  privacyEvents()
+  document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{try{localStorage.setItem('psyche-lang',b.dataset.lang)}catch{};location.reload()})
+  $('#export').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({version:1,...ctx.state},null,2)],{type:'application/json'}));a.download='psyche.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+  $('#erase').onclick=()=>{if(confirm('Végleg törlöd az összes PSYCHE-mérést, félbehagyott választ és jegyzetet?')){ctx.state=empty();if(!ctx.temporary)rememberHub(null);save().then(ok=>{settings();$('#msg').textContent=ok||ctx.temporary?'A munkamenetet kiürítettük.':'A törlés nem menthető.'})}}
+ }
+ return settings
+}
