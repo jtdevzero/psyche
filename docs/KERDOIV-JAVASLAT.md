@@ -120,7 +120,7 @@ Hiányzik vagy vékony: társas támogatás, önkritika, aggódás és rumináci
 | Mutató | Érték |
 |---|---|
 | Jelölt | 20 (19 új eszköz + 1 meglévő eszköz magyar változatának ellenőrzése) |
-| Az eredeti publikáció PubMed- vagy Crossref-rekorddal igazolt | 19/19 új eszköznél; közülük PubMed (PMID) 13, csak Crossref 6 (ECR-RS, VQ, RRS-10, WFC, SCCS, IRI, FAS DOI-ja is Crossref) |
+| Az eredeti publikáció PubMed- vagy Crossref-rekorddal igazolt | 19/19 új eszköznél; PubMed (PMID) 11, csak Crossref (DOI) 8: MSPSS, ECR-RS, VQ, RRS-10, WFC, SCCS, IRI, FAS |
 | Licenc ellenőrizve | 0/20 (mind „nem ellenőrzött”) |
 | Magyar validált változat találat | PANAS (igen); WFC (más, Carlson-féle eszköz); ECR-R (a meglévő ECR-hez); ERQ-hoz csak a CERQ (más eszköz) |
 | Tételszám ellenőrizve az eredeti szövegből | 0/20 (szakirodalmi ismeret, „~”) |
