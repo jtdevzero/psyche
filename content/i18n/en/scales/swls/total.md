@@ -1,0 +1,226 @@
+---
+id: swls.total
+title: Satisfaction with life (SWLS total score)
+---
+
+## In brief {r}
+
+[példa] On Sunday evening you look back over the week, then over the years, and all of a sudden you ask yourself the big question: is this how I wanted to live? Some people nod at this point, some shrug, and some suddenly feel sad.
+
+[modell] With five statements, the SWLS asks for your judgment about your life as a whole: how close it comes to what you consider good. You answer on a seven-point agreement scale, and the total score is between 5 and 35.
+
+The number records the big picture, not today's mood, and it does not reveal the cause either.
+
+[kérdés] By what standard would you measure your own life?
+
+## What the scale measures, and what it does not {d}
+
+Five statements: your life is close to ideal, the conditions of your life are excellent, you are satisfied, you have gotten the important things, and you would change almost nothing. All are worded positively; there is no reversed item. You answer on a seven-point scale, and the result is the sum of the five answers.
+
+The scale was published by Diener and colleagues in 1985: it measures the cognitive, judging side of subjective well-being, not positive emotions or loneliness. According to the authors, it showed good internal reliability and stability over time, and correlated moderately to strongly with other well-being measures. In 1991 Pavot and colleagues found that respondents' own reports and the reports of others agree well, which suggests that well-being is a relatively global and lasting judgment, not a momentary one. Among Spanish and Mexican adolescents (701 people), the one-dimensional structure and equivalence across countries were present (Esnaola et al., 2017).
+
+We translated the ones here ourselves, and I did not find a Hungarian validation of them. The categories visible on the page are orienting points of foreign origin attributed to the author.
+
+[magyarázat] It says nothing about mental health, depression or the quality of lifestyle, and it does not show what you are satisfied or dissatisfied about. It may also carry the effect of one bad week.
+
+## How it works {d}
+
+[modell] Satisfaction is a comparison: you set something next to your own standard. The standard can be your past self, other people's lives, or an imagined ideal. The same life can be satisfied by one standard and dissatisfied by another.
+
+[kutatás] According to Pavot and colleagues, self-reports and reports given by others agree well, which suggests that satisfaction is relatively lasting, not merely a momentary mood.
+
+[magyarázat] Still, it can change: a loss, a big change, illness or a turning point can shift it. The scale is a judgment at one point in time, not a determination of fate.
+
+## Where it can come from {d}
+
+Several paths are possible, also at once.
+
+[modell] Circumstances play a role (safety, relationships, health, financial situation), as do the standard (what we expect) and the personal outlook (what we notice). It also matters how much you feel in harmony with your values.
+
+[magyarázat] This chapter claims nothing about the causes of its development that a five-item questionnaire could prove. Your current score can be about this year of yours just as much as about your longer story.
+
+## Unmet needs and inner conflict
+
+Behind satisfaction there can be several kinds of needs: safety, connection, meaning, freedom. Dissatisfaction often points to one of the missing or neglected needs.
+
+The conflict is stretched between "what I have is enough" and "I want more", or between your own standard and the one expected by others.
+
+## Typical automatic thoughts
+
+**With a lower value:**
+- "Everyone else is doing much better."
+- "If that one thing were in place, everything would be fine."
+- "I've missed my life."
+
+**With a higher value:**
+- "There's nothing to change."
+- "This is enough for me."
+- "I mustn't complain."
+
+A high value does not mean that everything is good either: satisfaction sometimes covers up the wish to grow.
+
+## Triggering situations and maintaining loops
+
+The question comes up more sharply at anniversaries, when moving, after a breakup, at a big decision, but also with illness or grief.
+
+[modell] One loop: comparison, feeling of lack, narrowing attention to the lack, an even bigger feeling of lack. The other: noticed good things, gratitude, more connections, greater satisfaction.
+
+## Areas of life
+
+**Partnership.** A large part of the overall picture comes from your relationships.
+
+**Family.** The difference between expectations and reality is felt here.
+
+**Work.** The meaning of work and its load influence the overall picture.
+
+**Friendship.** Community is one of the pillars of everyday satisfaction.
+
+**Health.** Pain and illness make it harder, but do not rule out satisfaction.
+
+**Money and home.** Basic security counts for the most; beyond that, comparison has the effect.
+
+## Strengths and blind spots
+
+*Strengths of a high value.* Calm, gratitude, moderate comparison.
+
+*Blind spots of a high value.* It can cover up an important but uncomfortable lack; change can be harder.
+
+*Strengths of a lower value.* A clear signal of the need for change, awareness of the standard.
+
+*Blind spots of a lower value.* The trap of comparison; a tendency to forget what is good.
+
+## Telling it apart
+
+**Mood.** The SWLS is a judgment, not a current emotion.
+
+**Happiness.** Cognitive satisfaction is not the same as positive emotions; according to Diener et al., this is exactly what the scale does not measure.
+
+**Depression.** Dissatisfaction and low mood often occur together, yet they are not the same; the questionnaire does not separate them.
+
+**Self-esteem and self-compassion.** Related but not identical concepts.
+
+**Optimism.** Expectation about the future is a different question from the present judgment.
+
+## Low, medium and high scores {d}
+
+The page shows the bands attributed to the author (20 neutral, 21-25 slightly satisfied, 26-30 satisfied, above 31 extremely satisfied, 15-19 slightly dissatisfied, 10-14 dissatisfied, 5-9 extremely dissatisfied). They have not been tried on a Hungarian sample, and I have no verified reference to the original publication for this: a local convention.
+
+**Dissatisfied (below 20).** Your life now differs at several points from what you consider good. This is not a diagnosis; it is worth looking at which item pulls it down.
+
+**Medium (20-25).** A mixed picture; some things are good, some are missing.
+
+**Satisfied (above 26).** Your life overall meets your standard. This is not a ranking either.
+
+No score passes a verdict on you.
+
+## Cases
+
+Réka, Péter and Erzsébet are fictional people, not real persons; yours may be different.
+
+### Réka, 29, graphic designer
+
+Réka's score is low. She has a good job, yet she doesn't feel her life is her own.
+
+[példa] With Réka the circumstances are good, but the standard she measures by is not her own.
+
+Her friend asks:
+
+> "Who said this is what you should want?"
+> "My parents... and a little bit me too."
+
+Réka writes down three things that she actually wants.
+
+What should you watch for? Dissatisfaction can signal the distance between the standard and what you value.
+
+[kérdés] Whose standard are you using?
+
+### Péter, 55, teacher
+
+Péter's score is high, yet for some time he has been uneasy. He feels he is missing something important.
+
+[példa] With Péter, alongside the high satisfaction there is an unspoken wish.
+
+His wife remarks:
+
+> "You're satisfied, but there's something you're not talking about."
+> "I always wanted to paint."
+
+Péter signs up for a weekend course.
+
+What should you watch for? Satisfaction and longing can live side by side.
+
+[kérdés] What would you do if you didn't have to explain yourself to anyone?
+
+### Erzsébet, 72, widow
+
+Erzsébet lost her husband two years ago. Her value is below medium, but she says that her grandchildren's presence keeps her going.
+
+[példa] With Erzsébet, the score also reflects grieving the loss and the relationships that are being built up again.
+
+Her grandchild asks:
+
+> "What was good today, Grandma?"
+> "The morning coffee in the garden."
+
+In the evening Erzsébet writes down the good thing of the day.
+
+What should you watch for? Grief and satisfaction can exist at the same time.
+
+[kérdés] Which small thing did you good today?
+
+**The three paths.** Réka found her own standard, Péter a postponed longing, Erzsébet the small, good moments; for each of them the number was only a beginning.
+
+## Communication examples
+
+- To a partner: "Lately I've been dissatisfied, it's not about you, I need to think it over."
+- To a friend: "Would you help me look through what it is that I really want?"
+- To yourself: "This is good enough for today."
+- To a manager: "I feel I'm not heading where I'd like to."
+
+## Exercises
+
+Four simple trials. If during them low mood deepens instead, or you would harm yourself, stop and ask for support.
+
+### 1. Three good things
+
+*Goal:* noticing the good. *Time:* two weeks.
+
+In the evening write down three good things that happened that day.
+
+*Be careful:* don't force enthusiasm.
+
+### 2. Your own standard
+
+*Goal:* becoming aware of the standard. *Time:* one week.
+
+Write down what a good life would mean for you; cross out what others expected.
+
+*Be careful:* don't decide suddenly.
+
+### 3. One missing need
+
+*Goal:* setting out a change. *Time:* one month.
+
+Choose one missing need, and take one small step for it.
+
+*Be careful:* don't take on too much.
+
+### 4. A comparison break
+
+*Goal:* reducing social comparison. *Time:* two weeks.
+
+Switch off the news sources that regularly create a feeling of lack.
+
+*Be careful:* if you feel lonely, rather look for connection.
+
+## When is it worth asking for help?
+
+If dissatisfaction lasts for weeks, and poor sleep, joylessness or a feeling of meaninglessness come with it, start with a conversation with a family doctor or a psychologist. If the thought comes up that you would end your life or harm yourself, tell someone today; the Lelki Elsősegély number 116-123 (Hungary) can be called, and in immediate danger 112. If you are outside Hungary, call your local emergency number (112 in the EU).
+
+## Sources and limits {d}
+
+[kutatás] Main sources: the development of the scale (Diener et al., 1985), its further validation (Pavot et al., 1991) and measurement invariance in an adolescent sample (Esnaola et al., 2017).
+
+[magyarázat] These are group-level results; the questionnaire records a judgment, not an explanation.
+
+What you should know: the sentences are our own translations, the categories are in-house reference points, and no professional has read it through. This number is not a diagnosis and not a verdict on your life.
