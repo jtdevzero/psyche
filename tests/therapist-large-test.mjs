@@ -27,7 +27,13 @@ assert.equal(Object.keys(v.clients).length,CLIENTS);assert.equal(total,CLIENTS*S
 const sealed=await thSealVault(v,PW)
 assert.equal(sealed.format,TH_FORMAT)
 const text=JSON.stringify(sealed)
-for(const s of [...codes,'Kék','Zöld','FIKTÍV','phq9','gad7','Védő mód','árvíztűrő'])assert.ok(!text.includes(s),'olvasható adat a lezárt fájlban: '+s)
+// A titkosított adatmező véletlen base64, ezért egy rövid, tisztán base64-karakterű szó (pl. gad7) véletlenül is előfordulhat benne.
+// Ezeket csak a nem titkosított (rövid) mezőkben keressük; a többi szót a teljes fájlban.
+const meta=JSON.stringify(sealed,(k,v)=>typeof v==='string'&&v.length>64?'':v)
+for(const s of [...codes,'Kék','Zöld','FIKTÍV','phq9','gad7','Védő mód','árvíztűrő']){
+ assert.ok(!meta.includes(s),'olvasható adat a lezárt fájl fejlécében: '+s)
+ if(!/^[A-Za-z0-9+/=]+$/.test(s))assert.ok(!text.includes(s),'olvasható adat a lezárt fájlban: '+s)
+}
 const bytes=Buffer.byteLength(JSON.stringify(v))
 const opened=await thOpenVault(sealed,PW)
 same(opened,v,'a visszaállított tároló eltér')
@@ -76,7 +82,12 @@ function fakeIdb(){
  await store.save(sealed)
  assert.deepEqual([...fake.stores.vault.keys()],['sealed'])
  const disk=fake.log.join('\n')
- for(const s of [...codes,'FIKTÍV','Kék','phq9','"clients"','"sessions"'])assert.ok(!disk.includes(s),'titkosítatlan adat a lemezre írt adatban: '+s)
+ // a titkosított adat véletlen base64: a rövid, tisztán base64-karakterű szavakat (phq9) csak a hosszú mezőkön kívül keressük
+ const diskMeta=disk.replace(/[A-Za-z0-9+/=]{65,}/g,'')
+ for(const s of [...codes,'FIKTÍV','Kék','phq9','"clients"','"sessions"']){
+  assert.ok(!diskMeta.includes(s),'titkosítatlan adat a lemezre írt adatban: '+s)
+  if(!/^[A-Za-z0-9+/=]+$/.test(s))assert.ok(!disk.includes(s),'titkosítatlan adat a lemezre írt adatban: '+s)
+ }
  same(await thOpenVault(await store.load(),PW),v,'a tárolóból visszaolvasott adat eltér')
  // 3. ügyfélenkénti végleges törlés
  const victim=codes[1],victimId=ids[victim],others=codes.filter(c=>c!==victim)
