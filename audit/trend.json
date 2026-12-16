@@ -1,0 +1,992 @@
+{
+ "note": "Generált fájl (node tools/content-trend.mjs); kézzel ne szerkeszd. Minden szám a kiadás-commitok audit/content.json és audit/sources.json pillanatképéből, valamint a content/i18n fájllistából származik.",
+ "releases": [
+  {
+   "sha": "e13aefe",
+   "date": "2026-12-14",
+   "version": "10.2.1",
+   "title": "PSYCHE 10.2.1–10.5: alapozás, Markdown-fejezetek, 11 A-szintű YSQ-fejezet",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 11,
+     "avgDeep": 1266,
+     "avgShared": 64.8
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 0,
+     "avgDeep": 719,
+     "avgShared": 88.7
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 0,
+     "avgDeep": 653,
+     "avgShared": 66.2
+    }
+   },
+   "meetMinimum": 11,
+   "coveragePct": 4.4,
+   "totalWords": 272460,
+   "uniqueWords": 71474,
+   "sharedPctSite": 74.2,
+   "ready": 0,
+   "sectionsFull": 11,
+   "reviewed": 0,
+   "sources": {
+    "total": 58,
+    "verified": 58,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 248,
+   "translation": {
+    "huTests": 0,
+    "en": {
+     "chapters": 0,
+     "tests": 0,
+     "uiKeys": 0
+    },
+    "de": {
+     "chapters": 0,
+     "tests": 0,
+     "uiKeys": 0
+    }
+   }
+  },
+  {
+   "sha": "201c4bb",
+   "date": "2026-12-14",
+   "version": "10.6",
+   "title": "10.6: Terapeutamód (10/B)",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 11,
+     "avgDeep": 1266,
+     "avgShared": 64.8
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 0,
+     "avgDeep": 719,
+     "avgShared": 88.7
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 0,
+     "avgDeep": 653,
+     "avgShared": 66.2
+    }
+   },
+   "meetMinimum": 11,
+   "coveragePct": 4.4,
+   "totalWords": 272460,
+   "uniqueWords": 71474,
+   "sharedPctSite": 74.2,
+   "ready": 0,
+   "sectionsFull": 11,
+   "reviewed": 0,
+   "sources": {
+    "total": 58,
+    "verified": 58,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 248,
+   "translation": {
+    "huTests": 0,
+    "en": {
+     "chapters": 0,
+     "tests": 0,
+     "uiKeys": 0
+    },
+    "de": {
+     "chapters": 0,
+     "tests": 0,
+     "uiKeys": 0
+    }
+   }
+  },
+  {
+   "sha": "a59f5f6",
+   "date": "2026-12-14",
+   "version": "10.7",
+   "title": "10.7: Könyörtelen mércék (ysq.us)",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 12,
+     "avgDeep": 1306,
+     "avgShared": 64
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 0,
+     "avgDeep": 719,
+     "avgShared": 88.7
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 0,
+     "avgDeep": 653,
+     "avgShared": 66.2
+    }
+   },
+   "meetMinimum": 12,
+   "coveragePct": 4.8,
+   "totalWords": 274160,
+   "uniqueWords": 73665,
+   "sharedPctSite": 73.6,
+   "ready": 0,
+   "sectionsFull": 12,
+   "reviewed": 0,
+   "sources": {
+    "total": 61,
+    "verified": 61,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 248,
+   "translation": {
+    "huTests": 0,
+    "en": {
+     "chapters": 0,
+     "tests": 0,
+     "uiKeys": 0
+    },
+    "de": {
+     "chapters": 0,
+     "tests": 0,
+     "uiKeys": 0
+    }
+   }
+  },
+  {
+   "sha": "6ec370e",
+   "date": "2026-12-14",
+   "version": "10.8",
+   "title": "10.8: YSQ kiegészítő mutató (5–6-os válaszok száma és aránya), visszafelé kompatibilis mentés",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 12,
+     "avgDeep": 1306,
+     "avgShared": 64
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 0,
+     "avgDeep": 719,
+     "avgShared": 88.7
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 0,
+     "avgDeep": 653,
+     "avgShared": 66.2
+    }
+   },
+   "meetMinimum": 12,
+   "coveragePct": 4.8,
+   "totalWords": 274160,
+   "uniqueWords": 73665,
+   "sharedPctSite": 73.6,
+   "ready": 0,
+   "sectionsFull": 12,
+   "reviewed": 0,
+   "sources": {
+    "total": 61,
+    "verified": 61,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 248,
+   "translation": {
+    "huTests": 0,
+    "en": {
+     "chapters": 0,
+     "tests": 0,
+     "uiKeys": 0
+    },
+    "de": {
+     "chapters": 0,
+     "tests": 0,
+     "uiKeys": 0
+    }
+   }
+  },
+  {
+   "sha": "88cf6ab",
+   "date": "2026-12-14",
+   "version": "10.9",
+   "title": "10.9: öt új YSQ-fejezet (is, pu, sb, as, np)",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 17,
+     "avgDeep": 1506,
+     "avgShared": 60.3
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 0,
+     "avgDeep": 719,
+     "avgShared": 88.8
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 0,
+     "avgDeep": 653,
+     "avgShared": 66.1
+    }
+   },
+   "meetMinimum": 17,
+   "coveragePct": 6.9,
+   "totalWords": 282718,
+   "uniqueWords": 84096,
+   "sharedPctSite": 70.7,
+   "ready": 0,
+   "sectionsFull": 17,
+   "reviewed": 0,
+   "sources": {
+    "total": 74,
+    "verified": 74,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 248,
+   "translation": {
+    "huTests": 0,
+    "en": {
+     "chapters": 0,
+     "tests": 0,
+     "uiKeys": 0
+    },
+    "de": {
+     "chapters": 0,
+     "tests": 0,
+     "uiKeys": 0
+    }
+   }
+  },
+  {
+   "sha": "7f9b123",
+   "date": "2026-12-15",
+   "version": "10.10",
+   "title": "10.10: Feljogosítottság és Önfeláldozás fejezet, mind a 19 YSQ-skála kész szinten",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 19,
+     "avgDeep": 1586,
+     "avgShared": 58.9
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 0,
+     "avgDeep": 719,
+     "avgShared": 88.7
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 0,
+     "avgDeep": 653,
+     "avgShared": 66.1
+    }
+   },
+   "meetMinimum": 19,
+   "coveragePct": 7.7,
+   "totalWords": 286077,
+   "uniqueWords": 88196,
+   "sharedPctSite": 69.6,
+   "ready": 0,
+   "sectionsFull": 19,
+   "reviewed": 0,
+   "sources": {
+    "total": 78,
+    "verified": 78,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 248,
+   "translation": {
+    "huTests": 0,
+    "en": {
+     "chapters": 0,
+     "tests": 0,
+     "uiKeys": 0
+    },
+    "de": {
+     "chapters": 0,
+     "tests": 0,
+     "uiKeys": 0
+    }
+   }
+  },
+  {
+   "sha": "84d1da3",
+   "date": "2026-12-15",
+   "version": "10.11",
+   "title": "10.11 – Big Five: öt fejezet",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 24,
+     "avgDeep": 1787,
+     "avgShared": 52.1
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 0,
+     "avgDeep": 719,
+     "avgShared": 88.7
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 0,
+     "avgDeep": 653,
+     "avgShared": 66.1
+    }
+   },
+   "meetMinimum": 24,
+   "coveragePct": 9.7,
+   "totalWords": 295873,
+   "uniqueWords": 101315,
+   "sharedPctSite": 66.2,
+   "ready": 0,
+   "sectionsFull": 24,
+   "reviewed": 0,
+   "sources": {
+    "total": 90,
+    "verified": 90,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 248,
+   "translation": {
+    "huTests": 0,
+    "en": {
+     "chapters": 0,
+     "tests": 0,
+     "uiKeys": 0
+    },
+    "de": {
+     "chapters": 0,
+     "tests": 0,
+     "uiKeys": 0
+    }
+   }
+  },
+  {
+   "sha": "f0b4fbc",
+   "date": "2026-12-15",
+   "version": "10.12",
+   "title": "10.12: kötődés és sémamódok, tíz új fejezet, 41 új ellenőrzött forrás",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 34,
+     "avgDeep": 2243,
+     "avgShared": 38.1
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 0,
+     "avgDeep": 719,
+     "avgShared": 88.7
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 0,
+     "avgDeep": 653,
+     "avgShared": 66.1
+    }
+   },
+   "meetMinimum": 34,
+   "coveragePct": 13.7,
+   "totalWords": 317781,
+   "uniqueWords": 131306,
+   "sharedPctSite": 59.2,
+   "ready": 0,
+   "sectionsFull": 34,
+   "reviewed": 0,
+   "sources": {
+    "total": 131,
+    "verified": 131,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 248,
+   "translation": {
+    "huTests": 0,
+    "en": {
+     "chapters": 0,
+     "tests": 0,
+     "uiKeys": 0
+    },
+    "de": {
+     "chapters": 0,
+     "tests": 0,
+     "uiKeys": 0
+    }
+   }
+  },
+  {
+   "sha": "c2934ed",
+   "date": "2026-12-15",
+   "version": "10.13",
+   "title": "10.13: maradék sémamódok és DERS, tíz új fejezet, új ellenőrzött források",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 44,
+     "avgDeep": 2723,
+     "avgShared": 24.2
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 0,
+     "avgDeep": 719,
+     "avgShared": 88.7
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 0,
+     "avgDeep": 653,
+     "avgShared": 66.1
+    }
+   },
+   "meetMinimum": 44,
+   "coveragePct": 17.7,
+   "totalWords": 341117,
+   "uniqueWords": 161841,
+   "sharedPctSite": 53.1,
+   "ready": 0,
+   "sectionsFull": 44,
+   "reviewed": 0,
+   "sources": {
+    "total": 194,
+    "verified": 194,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 248,
+   "translation": {
+    "huTests": 0,
+    "en": {
+     "chapters": 0,
+     "tests": 0,
+     "uiKeys": 0
+    },
+    "de": {
+     "chapters": 0,
+     "tests": 0,
+     "uiKeys": 0
+    }
+   }
+  },
+  {
+   "sha": "134c6da",
+   "date": "2026-12-15",
+   "version": "10.14",
+   "title": "10.14: DERS és önegyüttérzés alskálák, tíz új fejezet, új ellenőrzött források",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 54,
+     "avgDeep": 3228,
+     "avgShared": 8.7
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 0,
+     "avgDeep": 719,
+     "avgShared": 88.7
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 0,
+     "avgDeep": 653,
+     "avgShared": 66.1
+    }
+   },
+   "meetMinimum": 54,
+   "coveragePct": 21.8,
+   "totalWords": 366071,
+   "uniqueWords": 193499,
+   "sharedPctSite": 47.8,
+   "ready": 0,
+   "sectionsFull": 54,
+   "reviewed": 0,
+   "sources": {
+    "total": 248,
+    "verified": 248,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 248,
+   "translation": {
+    "huTests": 0,
+    "en": {
+     "chapters": 0,
+     "tests": 0,
+     "uiKeys": 0
+    },
+    "de": {
+     "chapters": 0,
+     "tests": 0,
+     "uiKeys": 0
+    }
+   }
+  },
+  {
+   "sha": "ab028df",
+   "date": "2026-12-15",
+   "version": "10.15",
+   "title": "10.15: scs.total és húsz B-szintű fejezet (BRS, MAAS, MLQ, Grit, CBI, PSS, UWES, TFEQ, ASRS, SISSES)",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3287,
+     "avgShared": 8.4
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 19,
+     "avgDeep": 842,
+     "avgShared": 78.9
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 0,
+     "avgDeep": 653,
+     "avgShared": 62.4
+    }
+   },
+   "meetMinimum": 74,
+   "coveragePct": 29.8,
+   "totalWords": 383646,
+   "uniqueWords": 225874,
+   "sharedPctSite": 41.8,
+   "ready": 0,
+   "sectionsFull": 74,
+   "reviewed": 0,
+   "sources": {
+    "total": 334,
+    "verified": 334,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 248,
+   "translation": {
+    "huTests": 0,
+    "en": {
+     "chapters": 0,
+     "tests": 0,
+     "uiKeys": 0
+    },
+    "de": {
+     "chapters": 0,
+     "tests": 0,
+     "uiKeys": 0
+    }
+   }
+  },
+  {
+   "sha": "73d57db",
+   "date": "2026-12-16",
+   "version": "10.16",
+   "title": "10.16 Eredményvizualizáció és mind a 248 skála fejezete",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3287,
+     "avgShared": 9.8
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 160,
+     "avgDeep": 1646,
+     "avgShared": 8.6
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
+     "avgShared": 8.5
+    }
+   },
+   "meetMinimum": 248,
+   "coveragePct": 100,
+   "totalWords": 492420,
+   "uniqueWords": 453662,
+   "sharedPctSite": 9,
+   "ready": 0,
+   "sectionsFull": 248,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 674,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 248,
+   "translation": {
+    "huTests": 0,
+    "en": {
+     "chapters": 0,
+     "tests": 0,
+     "uiKeys": 0
+    },
+    "de": {
+     "chapters": 0,
+     "tests": 0,
+     "uiKeys": 0
+    }
+   }
+  },
+  {
+   "sha": "63b4171",
+   "date": "2026-12-16",
+   "version": "10.17",
+   "title": "10.17 Minőségkapu",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3276,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 160,
+     "avgDeep": 1648,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 248,
+   "coveragePct": 100,
+   "totalWords": 492112,
+   "uniqueWords": 460110,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 248,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 674,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 248,
+   "translation": {
+    "huTests": 0,
+    "en": {
+     "chapters": 0,
+     "tests": 0,
+     "uiKeys": 0
+    },
+    "de": {
+     "chapters": 0,
+     "tests": 0,
+     "uiKeys": 0
+    }
+   }
+  },
+  {
+   "sha": "f8bfd9e",
+   "date": "2026-12-16",
+   "version": "10.22",
+   "title": "10.22 Többnyelvűség: angol és német",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3276,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 160,
+     "avgDeep": 1648,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 248,
+   "coveragePct": 100,
+   "totalWords": 492112,
+   "uniqueWords": 460110,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 248,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 674,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 248,
+   "translation": {
+    "huTests": 59,
+    "en": {
+     "chapters": 58,
+     "tests": 59,
+     "uiKeys": 2174
+    },
+    "de": {
+     "chapters": 59,
+     "tests": 59,
+     "uiKeys": 2174
+    }
+   }
+  },
+  {
+   "sha": "7a6cc52",
+   "date": "2026-12-16",
+   "version": "10.23",
+   "title": "10.23 Fejezetek angolul és németül",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3276,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 160,
+     "avgDeep": 1648,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 248,
+   "coveragePct": 100,
+   "totalWords": 492112,
+   "uniqueWords": 460110,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 248,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 674,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 248,
+   "translation": {
+    "huTests": 59,
+    "en": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2174
+    },
+    "de": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2174
+    }
+   }
+  },
+  {
+   "sha": "ff961bb",
+   "date": "2026-12-16",
+   "version": "10.31",
+   "title": "10.31 Tartalmi trend és fordítási teljesség mérése",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3276,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 160,
+     "avgDeep": 1648,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 248,
+   "coveragePct": 100,
+   "totalWords": 492112,
+   "uniqueWords": 460110,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 248,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 674,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 248,
+   "translation": {
+    "huTests": 59,
+    "en": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2174
+    },
+    "de": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2174
+    }
+   }
+  },
+  {
+   "sha": "c1128cc",
+   "date": "2026-12-16",
+   "version": "10.31",
+   "title": "merge main a 10.31 ágba",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3276,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 160,
+     "avgDeep": 1648,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 248,
+   "coveragePct": 100,
+   "totalWords": 492129,
+   "uniqueWords": 460093,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 248,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 674,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 248,
+   "translation": {
+    "huTests": 59,
+    "en": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2174
+    },
+    "de": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2174
+    }
+   }
+  }
+ ],
+ "current": {
+  "label": "munkafa",
+  "scales": 248,
+  "tiers": {
+   "A": {
+    "scales": 55,
+    "meetMinimum": 55,
+    "avgDeep": 3276,
+    "avgShared": 7.9
+   },
+   "B": {
+    "scales": 160,
+    "meetMinimum": 160,
+    "avgDeep": 1648,
+    "avgShared": 7.5
+   },
+   "C": {
+    "scales": 33,
+    "meetMinimum": 33,
+    "avgDeep": 1463,
+    "avgShared": 7.5
+   }
+  },
+  "meetMinimum": 248,
+  "coveragePct": 100,
+  "totalWords": 492129,
+  "uniqueWords": 460093,
+  "sharedPctSite": 7.7,
+  "ready": 0,
+  "sectionsFull": 248,
+  "reviewed": 0,
+  "sources": {
+   "total": 674,
+   "verified": 674,
+   "mismatched": 0,
+   "notRun": 0
+  },
+  "chaptersWithAllSourcesVerified": 248,
+  "translation": {
+   "huTests": 59,
+   "en": {
+    "chapters": 248,
+    "tests": 59,
+    "uiKeys": 2174
+   },
+   "de": {
+    "chapters": 248,
+    "tests": 59,
+    "uiKeys": 2174
+   }
+  }
+ }
+}
