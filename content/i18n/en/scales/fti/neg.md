@@ -1,0 +1,221 @@
+---
+id: fti.neg
+title: Negotiator traits (Fisher temperament)
+---
+
+## In brief {r}
+
+[példa] In the middle of a conversation you notice that your friend's voice has become a notch quieter, and his smile doesn't reach his eyes. You don't ask right away what's wrong; you wait, and meanwhile several explanations cross your mind. An hour later he tells you himself what's going on, and you are at once glad that you guessed well, and tired from so much sensing.
+
+[modell] According to Fisher, the "Negotiator" trait group includes empathy, intuition, verbal skill, the need for deeper relationships, idealism, and networked, multi-perspective thinking. The model tied it to the estrogen and oxytocin systems; the journal article describes it as "Prosocial/Empathetic." This neurochemical correspondence is a hypothesis, disputed in research and not proven.
+
+The score is the sum of your ten answers, and it reveals only your self-image; it doesn't say whether you are a "good person."
+
+[kérdés] How much energy does it cost you to keep reading others, and when do you recharge more on your own?
+
+## What the scale measures, and what it doesn't {d}
+
+The ten statements are about reading other people's emotions and gestures, empathy, seeing from several perspectives, intuition, the importance of depth in relationships, good language ability, idealism, being easily moved, weighing many factors at once, and the priority of building trust. You rate them from one to five, and the sum is between ten and fifty. There is no reverse-scored item here either.
+
+This list is independent of the copyrighted, fifty-six-item FTI and is phrased by us; I don't claim it measures the same thing, and I found no validation of a Hungarian version. It is also a mixed group of items: empathy (emotional and cognitive), intuition and language skill are three different things.
+
+[magyarázat] It doesn't measure the actual display of empathy. With a high score, someone considers themselves empathic, but whether those around them see it that way, or whether they read others' feelings accurately, is a separate question. Nor does it say how well you can mediate in a dispute.
+
+## How it works {d}
+
+[modell] Fisher connected the estrogen and oxytocin system with social sensitivity, verbal and networked thinking, and empathy. According to the model, this system helps you see the connections among many threads, and think in terms of relationships.
+
+A typical chain: a social situation arises (triggering situation), the thought is "what might the other person feel, what is in the background?", in the body heightened alertness, a fine attunement, in behavior asking questions, adding nuance, softening conflict. The consequence: warm relationships, but tiredness and postponed decisions if you carry too many perspectives.
+
+[kutatás] On a large online sample, Fisher and colleagues (2015) identified the Prosocial/Empathetic group as a fourth dimension, and among university students they also compared it with the NEO-FFI. Exactly which Big Five dimension it was close to can't be seen from the abstract.
+
+[kutatás] In two fMRI studies, Brown and colleagues (2013) found that the Prosocial/Empathetic score went along with the activity of the inferior frontal gyrus, the anterior insula and the fusiform gyrus; the authors link these areas with mirror neurons and empathy, and interpret them as supporting the estrogen–oxytocin hypothesis. They did not measure oxytocin or estrogen. The mirror-neuron interpretation is itself a disputed area.
+
+[kutatás] Direct oxytocin research is difficult terrain: according to Walum, Waldman and Young (2016), nasal-spray oxytocin studies mostly have low statistical power, and it is highly probable that most of the published results are not real effects. The authors therefore recommend handling the results with caution.
+
+[magyarázat] All this means: the "oxytocin type" label can't be backed with reliable data today, and the popular picture of the "love hormone" gives no basis for explaining a personality trait either.
+
+## Where it may come from {d}
+
+From ten items one can't infer the origin of a fine attunement, and several paths are conceivable.
+
+[modell] Temperament: many children react more sensitively to other people's moods even when small. Learning: if feelings were a topic of conversation in the family, or if you had to watch the adults' mood (for example in a tense home), your attention became attuned early. Role: in a nursing, teaching or mediating profession, the trait grows stronger still.
+
+[kutatás] On the relationship with hormones, research has worked largely with fetal testosterone: among 193 children, Chapman and colleagues (2006) found a negative association between fetal testosterone level and empathy measures (EQ-C, Reading the Mind in the Eyes). This is not about estrogen or oxytocin, doesn't apply to adults, and is at group level.
+
+[magyarázat] The occurrence and strength of empathy is therefore probably the result of many kinds of influences. If you feel yourself to be very attuned, this may be early-childhood adaptation, a special sensitivity, a learned habit, or a mixture of these; none of them is "proven."
+
+## Unmet needs and inner conflict
+
+Behind the Negotiator traits there is often a need for connection, understanding and harmony. The inner tension: "let me understand the other person" versus "what is it that I want?" Someone who adapts a lot notices their own need late.
+
+Another conflict: between depth and a business-like, matter-of-fact decision. If you see every perspective, it is hard to pick one; indecision is often a sign not of uncertainty but of fear of offending the other person.
+
+## What the voice sounds like in the body and in language
+
+Negotiator tone: questions, comparisons, "if I understand correctly, you feel...", "on the one hand... on the other hand...". In the body, an open face, flexible eye contact, frequent nodding; in tiredness, a tightness in the chest and throat, a heavy head.
+
+## Typical automatic thoughts
+
+- "There must be something behind it that I don't know."
+- "I don't want it to hurt him."
+- "Both of them may be right."
+- "I can feel that something isn't right."
+- "I'd rather let it go than fall out."
+
+The first three are about openness, but the last two may also point to excessive adaptation or conflict avoidance.
+
+## Triggering situations and maintaining loops
+
+The Negotiator traits strengthen when there are tense people around you, when someone is in trouble, or when many different interests have to be coordinated. A cold, impersonal environment, pressure for quick decisions and open fighting tend to bring tiredness.
+
+[modell] The loop: your attunement calms the other person, so they expect it of you; you attend to even more, take on even more, and less and less is left for your own needs. The relationships are warm, but more and more costly.
+
+## Areas of life
+
+**Partnership.** You can be a sensitive, attentive partner; the challenge is stating your own need and taking on a dispute.
+
+**Friendship.** Deep, conversational friendships, with a lot of trust. The danger is that you become "everyone's emotional dumping ground."
+
+**Family.** You are often the one who ties the family together; the mediating role brings tiredness too.
+
+**Work.** Education, health care, social work, HR, communication, mediation: the trait is valuable here. A hard, quick decision and open conflict can be difficult.
+
+**Health and body.** Other people's concerns can push your own into the background; rest, setting boundaries and bodily signals are important information too.
+
+## Strengths and blind spots
+
+*Strengths.* Warm relationships, fine intuition, language skill, nuanced vision, easing conflicts.
+
+*Blind spots.* Excessive adaptation, indecision, taking over other people's emotions, and the belief that your hunches are surely right. "I sense" is not always the same as "I know."
+
+## Telling it apart
+
+**Negotiator trait and compassion/helpfulness.** The scale measures self-description; actual help can be something else.
+
+**Negotiator trait and neuroticism.** Sensitivity is not the same as emotional instability, although both can stand behind being easily moved (see bf.N).
+
+**Negotiator trait and conflict avoidance.** Mediation is open, avoidance stays silent. The difference is whether you state your own position too.
+
+**Empathy and emotional contagion.** Someone who takes on the other person's anxiety doesn't necessarily understand better, and their own boundaries also blur.
+
+## Low, medium and high scores {d}
+
+The ranges are local agreements of this page, with no norm and no clinical threshold.
+
+**Below 25.** The described features are less characteristic of you: extensive attunement to other people's inner states and the search for the big picture are not your strongest side.
+
+**Between 25 and 35.** Sometimes you sense the other person and add nuance, at other times you decide objectively.
+
+**Above 35.** Attuning, relationship-centered thinking that weighs several perspectives is strongly present. Pay attention to your own boundaries and to being able to decide.
+
+None of the bands tells how good a person you are or how accurately you read others.
+
+## Cases
+
+Nóra, Gábor and Teréz are not real people, only examples.
+
+### Nóra, 32, school psychologist
+
+By afternoon, Nóra can barely speak: she has listened to other people's problems all day. At home her partner asks, and she says "nothing."
+
+[példa] Attuning to other people's emotions can be exhausting.
+
+> "What's wrong with you?"
+> "I don't know, I'm full. Of other people's stuff."
+> "Would you like us to just sit for ten minutes?"
+
+Nóra introduces twenty minutes of quiet each day after arriving home, and afterward she speaks again.
+
+What is worth noticing? Recharging is not selfishness.
+
+[kérdés] When do you switch off from other people's feelings?
+
+### Gábor, 45, entrepreneur
+
+Gábor can't say no to his partners. Everyone says he is kind, while some of the contracts are losing money.
+
+[példa] The search for harmony comes at the expense of his own interest.
+
+> "I didn't want to say anything bad to him."
+> "You can say no kindly too."
+> "Well... 'I can't take on this price, but I'm happy to look for something else.'"
+
+Gábor learns that a precise boundary strengthens the relationship too.
+
+What is worth noticing? A no is carried not by rejection but by clarity.
+
+[kérdés] Where would you say a kind but clear no today?
+
+### Teréz, 70, retired nurse
+
+Teréz understands every grandchild, and everyone turns to her. When she herself needs support because of her illness, she finds it hard to accept.
+
+[példa] The role of caring and the difficulty of asking for help.
+
+> "Grandma, let me help too!"
+> "I wouldn't like to burden you."
+> "You never burden us. Let me do it."
+
+Teréz accepts her grandchild's first help.
+
+What is worth noticing? A relationship is mutual if you too can receive what you give.
+
+[kérdés] From whom could you accept a little help today?
+
+**What do the three stories show together?** Nóra withdrew to recharge, Gábor said no kindly too, Teréz learned to take the help she was given. The attentiveness remained, but it is no longer directed only outward.
+
+## Communication examples
+
+- "I'd be glad to help, I just have to pay attention to myself too right now."
+- "I understand that this matters to you, and I have a position as well: ..."
+- "I feel that something is weighing on you, but I don't want to guess. Will you tell me?"
+- "I'll make this decision today, however many perspectives there are."
+
+## Exercises
+
+Four small exercises for reconciling attunement with your own boundary. If any of them creates anxiety, stop, and talk about it with someone you trust.
+
+### 1. My own need
+
+*Direction:* noticing your own need. *Duration:* three weeks.
+
+Twice a day, write down what you need right now, before you attend to others' needs.
+
+*Careful:* don't condemn your needs.
+
+### 2. A spoken boundary
+
+*Direction:* practicing saying no. *Duration:* three weeks.
+
+Once a week, say no to a smaller request, with a short explanation.
+
+*Careful:* start with low stakes.
+
+### 3. A decision deadline
+
+*Direction:* reducing indecision. *Duration:* two weeks.
+
+Set a deadline for a smaller decision (for example half an hour), and keep to it.
+
+*Careful:* don't rush big decisions.
+
+### 4. A checked guess
+
+*Direction:* separating intuition from facts. *Duration:* occasionally.
+
+When you sense something about the other person, ask them whether you guessed right.
+
+*Careful:* don't call them to account.
+
+## When is it worth asking for help?
+
+If you take on other people's emotions so much that you are exhausted, if you can't say no and it turns into debt, dependence in relationships or burnout, or if behind "I feel that something is wrong" there is lasting anxiety, a psychologist can help. If the thought of hurting yourself appears, you can call Lelki Elsősegély (116-123, Hungary), and in immediate danger to life, 112. If you are outside Hungary, call your local emergency number (112 in the EU).
+
+## Literature and limits {d}
+
+[kutatás] Sources: Fisher et al. (2015) on the model and the four trait groups; Brown et al. (2013) on brain activity; Walum et al. (2016) on the reliability of oxytocin studies; Chapman et al. (2006) on the relationship between fetal testosterone and empathy. The Fisher papers come from the model's authors, and for the estrogen/oxytocin correspondence I found no independent confirmation.
+
+Gerlach et al. (2018) did find four personality types in large data, but these arose from the Big Five, not from Fisher's traits; that is why I write traits instead of a "Negotiator type."
+
+The questionnaire is ten statements written locally, no professional has reviewed it, and there is no Hungarian validation. The score is not a diagnosis, not an indicator of aptitude for the helping professions, and doesn't tell you who suits you.

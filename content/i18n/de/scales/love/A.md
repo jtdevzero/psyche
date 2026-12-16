@@ -115,7 +115,7 @@ Marcell, Ildikó und Gyula sind drei erfundene Menschen; sie dienen der Veransch
 
 ### Marcell, 31 Jahre, Kurier
 
-Marcell arbeitet in der Nachtschicht, seine Partnerin tagsüber. Seit einem Monat sprechen sie kaum miteinander, und Marcell spürt, dass etwas fehlt, obwohl seine Partnerin nebenbei alles erledigt.
+Marcell arbeitet in der Nachtschicht, sein Partner tagsüber. Seit einem Monat sprechen sie kaum miteinander, und Marcell spürt, dass etwas fehlt, obwohl sein Partner nebenbei alles erledigt.
 
 [példa] Bei Marcell quält das Fehlen anerkennender Worte, nicht das Fehlen von Fürsorge. Die Frage ist, wie ein paar Sätze in seine Tage kommen können.
 

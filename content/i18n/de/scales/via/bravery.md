@@ -129,7 +129,7 @@ Sándor stellt beim nächsten Mal vor dem Streit eine Frage.
 
 ### Ágnes, 62, Buchhalterin
 
-Ágnes lebte jahrzehntelang in der stillen, nachgiebigen Rolle. Jetzt, vor der Rente, spürt sie, dass sie zu etwas etwas sagen müsste, weiß aber nicht, wie sie anfangen soll.
+Ágnes lebte jahrzehntelang in der stillen, nachgiebigen Rolle. Jetzt, vor der Rente, spürt sie, dass sie zu einer Sache etwas sagen müsste, weiß aber nicht, wie sie anfangen soll.
 
 [példa] Tapferkeit ist nicht immer spektakulär; manchmal ist sie ein leiser, lange aufgeschobener Satz.
 

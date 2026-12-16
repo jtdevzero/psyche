@@ -161,7 +161,7 @@ Was lohnt sich zu beobachten? Der Wechsel der Lebensphase zeichnet auch die Land
 
 [kérdés] Seit welchem Wechsel der Lebensphase hast du nicht mehr nach der inneren Welt deines Partners oder deiner Partnerin gefragt?
 
-**Die gemeinsame Lehre der drei Geschichten.** Beas Landkarte war abgenutzt, Kornéls blieb sachlich, und Mariann schrieb der Ruhestand neu.
+**Die gemeinsame Lehre der drei Geschichten.** Beas Landkarte war abgenutzt, Kornéls blieb sachlich, und Marianns hat der Ruhestand neu geschrieben.
 
 ## Beispiele für die Kommunikation
 
