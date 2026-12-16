@@ -2,6 +2,12 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.42 – Teljesítménytartalék (2026-12-16)
+
+- **Betűtípus:** a DM Sans változó betűtípus (`dm-sans.ttf`, 240 KB) helyett `dm-sans.woff2` (89 KB): ugyanaz a glifkészlet és a két változó tengely (opsz, wght), veszteségmentes átalakítás (fontTools, WOFF2). Az induláskor mért gzip-bájt ~519 KB-ról ~498 KB-ra csökkent (a keret változatlan: 520 KB, 64 kérés). A kérések száma nem változott.
+- Követés: `style.css` @font-face, `sw.js` asset-lista, `bundle.mjs` (data:font/woff2), `serve.mjs` és a tesztkiszolgálók MIME-táblái, `tools/check-live.mjs`.
+- Funkció, mentés, pontozás nem változott.
+
 ## 10.25 – Eredményszövegek angolul és németül (2026-12-16)
 
 - **Eredményoldalak:** új `content/i18n/<nyelv>/results.json` szótár (kulcs = magyar szöveg, `{n}` minta), a futásidejű DOM-fordító a felületi szótár mellett ezt is használja; a tizedes vesszős szám egy `{n}`, angolul ponttal; a dátum angolul és németül számokból áll. Hiányzó fordításnál magyar a tartalék, a bundle magyar marad.

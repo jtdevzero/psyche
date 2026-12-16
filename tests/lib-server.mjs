@@ -3,7 +3,7 @@ import http from 'node:http'
 import {readFile} from 'node:fs/promises'
 import {fileURLToPath} from 'node:url'
 export const root=fileURLToPath(new URL('..',import.meta.url))
-const mime={mjs:'text/javascript',js:'text/javascript',css:'text/css',html:'text/html',png:'image/png',svg:'image/svg+xml',ttf:'font/ttf',webmanifest:'application/manifest+json',json:'application/json'}
+const mime={mjs:'text/javascript',js:'text/javascript',css:'text/css',html:'text/html',png:'image/png',svg:'image/svg+xml',ttf:'font/ttf',woff2:'font/woff2',webmanifest:'application/manifest+json',json:'application/json'}
 // opts.onRequest(path) minden kérésnél; opts.file: útvonal → fájl felülírása (pl. PSYCHE.html kiszolgálása)
 export async function startServer(opts={}){
  const log=[]
