@@ -2477,10 +2477,120 @@
    }
   },
   {
-   "sha": "e8dce58",
+   "sha": "c6326db",
    "date": "2026-12-16",
    "version": "10.58",
-   "title": "10.58: 10.44-A beolvasztva a mainbe (en/de eredményszövegek, 22 kérdőív)",
+   "title": "10.58 – Eredményszövegek en/de: teljes lefedettség",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1634,
+     "avgShared": 7.6
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1426,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 513393,
+   "uniqueWords": 479864,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 714,
+    "verified": 714,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 256,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2663
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2663
+    }
+   }
+  },
+  {
+   "sha": "d557fa1",
+   "date": "2026-12-16",
+   "version": "10.59",
+   "title": "10.59 – Forrásjegyzék lusta betöltése",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 8
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1634,
+     "avgShared": 7.6
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1426,
+     "avgShared": 7.4
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 513393,
+   "uniqueWords": 479864,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 714,
+    "verified": 714,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 256,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2663
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2663
+    }
+   }
+  },
+  {
+   "sha": "5ee7b63",
+   "date": "2026-12-16",
+   "version": "10.62",
+   "title": "10.62: 10.60 beolvasztva",
    "scales": 264,
    "tiers": {
     "A": {

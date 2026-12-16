@@ -90,6 +90,7 @@ jobs:
           node tests/browser-routes-test.mjs
           node tests/browser-readprefs-test.mjs
           node tests/browser-offline-test.mjs
+          node tests/browser-offline-lang-test.mjs
           node tests/browser-perf-test.mjs
   # Párhuzamos munkaszál: akadálymentesség (axe-core), nem definiált azonosítók (eslint) és Lighthouse. A három eszköz csak fejlesztői/CI eszköz,
   # --no-save telepítéssel, a kiszolgált oldalba nem kerül be.

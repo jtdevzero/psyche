@@ -19,6 +19,13 @@ try{
  await page.goto(pathToFileURL(file).href+'#reports').then(()=>page.reload());await page.waitForSelector('main h1,main h2',{timeout:8000})
  await page.goto(pathToFileURL(file).href+'#therapist').then(()=>page.reload());await page.waitForSelector('#thSetup',{timeout:8000})
  assert.ok(await page.locator('#thPw').count(),'a terapeutamód az önálló fájlban is elindul, jelszó nélkül nem kapcsolható be')
+ // nyelv: a fordítások nincsenek beágyazva, ezért a fájl még en/de mentett nyelvnél is következetesen magyar, és a nyelvválasztó ezt érthetően jelzi
+ await page.evaluate(()=>localStorage.setItem('psyche-lang','en'))
+ await page.goto(pathToFileURL(file).href+'#settings').then(()=>page.reload());await page.waitForSelector('[data-lang]',{timeout:8000})
+ assert.equal(await page.evaluate(()=>document.documentElement.lang),'hu','file: alatt a lang attribútum magyar marad')
+ assert.ok(await page.locator('[data-lang="en"][disabled]').count()&&await page.locator('[data-lang="de"][disabled]').count(),'az en/de gomb letiltott az önálló fájlban')
+ assert.ok(/csak magyarul/.test(await page.innerText('main')),'az önálló fájl jelzi, hogy csak magyar')
+ await page.evaluate(()=>localStorage.removeItem('psyche-lang'))
  assert.deepEqual(errors.filter(e=>!/favicon|manifest|serviceWorker|service worker/i.test(e)),[],'hiba az önálló fájlban: '+errors.join(' | '))
  console.log('OK: önálló PSYCHE.html betölt, hash-alapú CSP mellett konzolhiba nélkül')
 }finally{await browser?.close()}

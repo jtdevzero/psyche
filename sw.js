@@ -1,4 +1,4 @@
-const cacheName='psyche-static-23c1a2f9be7e'
+const cacheName='psyche-static-10073514371b'
 const assets=[
   "./",
   "./index.html",
@@ -173,6 +173,19 @@ const assets=[
   "./src/features/read-prefs.mjs"
 ]
 const urls=new Set(assets.map(p=>new URL(p,self.registration.scope).href))
+// Nyelvváltás után az oldal a választott nyelv fájllistáját küldi: a service worker tölti le (nem indulási betöltés), így az oldal bezárása sem szakítja meg.
+// Csak saját, runtime-mintára illeszkedő, azonos eredetű fájlok kerülnek be; egyszerre néhány kérés fut.
+self.addEventListener('message',e=>{
+ const d=e.data;if(!d||d.type!=='PREFETCH_LANG'||!Array.isArray(d.files))return
+ const port=e.ports&&e.ports[0]
+ const list=d.files.slice(0,600).map(f=>new URL(String(f),self.registration.scope)).filter(u=>u.origin===self.location.origin&&runtime.test(u.pathname)).map(u=>u.href)
+ e.waitUntil((async()=>{
+  const cache=await caches.open(langCache);let done=0,ok=true,i=0
+  const worker=async()=>{while(ok&&i<list.length){const href=list[i++];try{const r=await fetch(href,{cache:'reload'});if(r.ok){await cache.put(href,r);done++}else ok=false}catch{ok=false}}}
+  await Promise.all([worker(),worker(),worker(),worker()])
+  if(port)port.postMessage({ok,done,total:list.length})
+ })())
+})
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const cache=await caches.open(cacheName)
  await cache.addAll(assets.map(p=>new Request(new URL(p,self.registration.scope),{cache:'reload'})))
@@ -183,11 +196,11 @@ self.addEventListener('activate',e=>e.waitUntil((async()=>{
  for(const key of await caches.keys())if(key.startsWith('psyche-static-')&&key!==cacheName)await caches.delete(key)
  await self.clients.claim()
 })()))
-// Az angol és német fordítások (fejezetcsomagok, kérdőív-fordítások, felület) nincsenek az előre töltött listában:
+// Az angol és német fordítások (fejezetcsomagok, kérdőív-fordítások, felület, hosszabb szövegek, tudástár) nincsenek az előre töltött listában:
 // az első használatkor kerülnek a gyorsítótárba, utána offline is elérhetők. Az app a nyelvváltás után előtölti őket.
 // külön gyorsítótár: a fájlverzió-váltás (új cacheName) nem törli a letöltött nyelveket, és a hálózaton elért fájl mindig felülírja a régit
 const langCache='psyche-lang'
-const runtime=/\/(src\/generated\/ch-(en|de)-[a-z0-9]+\.mjs|content\/i18n\/(en|de)\/(ui|results|tests\/[a-z0-9]+)\.json)$/
+const runtime=/\/(src\/generated\/ch-(en|de)-[a-z0-9]+\.mjs|content\/i18n\/(en|de)\/(ui|results|(tests|prose|kb)\/[a-z0-9]+)\.json)$/
 self.addEventListener('fetch',e=>{
  const url=new URL(e.request.url)
  url.hash=''
