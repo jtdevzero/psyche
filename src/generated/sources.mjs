@@ -1,6 +1,6 @@
 // GENERÁLT FÁJL – ne szerkeszd. Forrás: content/sources.json. Generálja: node tools/build-index.mjs
-export const sourcesCheckedOn="2026-12-16"
-export const sources8={
+export const sourcesCheckedOn8="2026-12-16"
+export const sourcesData8={
  "origins81": [
   "Pilkington és mtsai · Adverse childhood experiences and early maladaptive schemas in adulthood",
   "Szisztematikus áttekintés és metaanalízis",
@@ -4448,3 +4448,5 @@ export const sources8={
   2003
  ]
 }
+// lusta betöltés: src/core/sources.mjs (a bundle-ben a modul beágyazott, ott ez a bejegyzés pótolja a dinamikus importot)
+;(globalThis.psycheUse??={}).sourcesData={checkedOn:sourcesCheckedOn8,data:sourcesData8}

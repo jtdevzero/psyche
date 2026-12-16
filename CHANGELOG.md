@@ -2,6 +2,13 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.59 – Forrásjegyzék lusta betöltése (2026-12-16)
+
+- A `src/generated/sources.mjs` (148 KB) kikerült az indulási importgráfból; a forrásokat használó nézetek (Tudástár, Enciklopédia, Szakirodalom, fejezet, olvasó, Saját könyv) előbb betöltik (`src/core/sources.mjs`, `loadSources`). A megjelenés, a hivatkozások és a régi hash-útvonalak változatlanok.
+- Indulás böngészőben (tests/browser-perf-test.mjs): 1282 KB / 519 KB gzip → 1135 KB / 475 KB gzip, 65 kérés mindkét esetben; indulási JS (tests/perf-budget-test.mjs): 1079 KB → 933 KB. Fejezet megnyitásakor a többlet 510 KB → 658 KB (a forrásjegyzék ekkor töltődik), a keret 700 KB.
+- Offline: a generált modul és az új betöltő is a sw.js asset-listában van. Önálló PSYCHE.html: a generált modul beágyazott, és a `globalThis.psycheUse.sourcesData` jegyzéken át regisztrál, dinamikus import nélkül.
+- A generátor (`tools/build-index.mjs`) kimenete: `sourcesData8`, `sourcesCheckedOn8`. A forrásellenőrző és a tartalmi audit ennek megfelelően igazodott. Keretet nem emeltünk.
+
 ## 10.58 – Eredményszövegek en/de: teljes lefedettség (2026-12-16)
 
 - 10.44-A beolvasztva (22 kérdőív), és a hiányzó 411 felületi szöveg (MSPSS, RRS, WFC, IUS-12, ECR-RS, PSWQ, CSI, SCCS) lefordítva en és de nyelvre: az eredményoldal 67/67 kérdőívnél teljes.

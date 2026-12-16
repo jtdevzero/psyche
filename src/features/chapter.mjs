@@ -1,6 +1,6 @@
 // Markdown-fejezetek megjelenítése (a src/generated/chapters.mjs adataiból). Tiszta függvények, mind escape-elve.
 import {chapterIndex} from '../generated/chapters.mjs'
-import {sources8,sourcesCheckedOn} from '../generated/sources.mjs'
+import {sources8,sourcesCheckedOn} from '../core/sources.mjs'
 import {LAYERS,words,readMinutes} from '../core/text.mjs'
 import {sectionGroup,splitExercises} from './reader.mjs'
 // A fejezetek szövege kérdőívenként külön modulban van (src/generated/ch-<kérdőív>.mjs), és csak megnyitáskor töltődik be.

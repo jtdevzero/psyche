@@ -6,6 +6,8 @@ import {kbData,applyKb,kbStats} from '../src/features/kb.mjs'
 import {kbLeaves,kbApply,kbArticles,kbProblems,kbFileOf,KB_FILES} from '../src/core/kb-i18n.mjs'
 import {kbCoverage} from '../tools/i18n-check-kb.mjs'
 import {bookDepth8,depth8} from '../depth8.mjs'
+import {loadSources} from '../src/core/sources.mjs'
+await loadSources()
 const root=new URL('../content/i18n/',import.meta.url)
 const hu=kbLeaves(kbData),keys=Object.keys(hu)
 // 1. A magyar forrásfájl naprakész, és minden szöveg a saját fájljában van

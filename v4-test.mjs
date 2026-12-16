@@ -137,6 +137,8 @@ assert.deepEqual(mergeProfile({...profile,studio},{...profile,studio}).studio,st
 console.log('OK: 25 szabály, ebből jelzett: '+seen50.size+', 12 páros teszt, műhelymentés')
 import {topics7} from './topics7.mjs'
 import {model7,catalog7} from './model7.mjs'
+import {loadSources} from './src/core/sources.mjs'
+await loadSources()
 import {volume7} from './book7.mjs'
 assert.equal(topics7.length,21)
 for(const [,g,p] of topics7){assert.ok(g>=0&&g<13);assert.equal(p.split('|').length,4)}

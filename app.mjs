@@ -1,6 +1,7 @@
 /* global renderStartWhy -- az önálló PSYCHE.html közös hatókörében a bundle ezt adja; modulként dinamikus import tölti */
 import {gateway9,render9} from './studio9.mjs'
 import {content8,articleCount8} from './depth8.mjs'
+import {loadSources,sourcesLoaded} from './src/core/sources.mjs'
 import {nav7} from './model7.mjs'
 import {view7,applyTheme7,theme7} from './views7.mjs'
 import {clusters,portrait6,wheelSummary6,bindMap6,scaleMap6,hero6,responseStyle6} from './atlas6.mjs'
@@ -952,6 +953,13 @@ function route(){
   const hash=location.hash
   panel('<p role="status">Kérdőív betöltése…</p>')
   ensureTest(id).then(()=>{if(location.hash===hash)route()}).catch(()=>{if(!locked&&location.hash===hash)panel(stateView('packMissing',{next:['#home','Könyvtár']}))})
+  return
+ }
+ // 10.59 · a forrásjegyzék lusta modul: a forrást használó nézetek előtt betöltjük, majd újra futtatjuk az útvonalat
+ if((['library10','studio9','lesson9','chapter9','insight9','plan9','lexicon','work8','concept8','sources8','book7'].includes(view))&&!sourcesLoaded()){
+  const hash=location.hash
+  panel('<p role="status">Szakirodalom betöltése…</p>')
+  loadSources().then(()=>{if(location.hash===hash)route()}).catch(()=>{if(!locked&&location.hash===hash)panel(stateView('packMissing',{next:['#home','Könyvtár']}))})
   return
  }
  const life=()=>lifeViews({state,main,$,esc,fmt,save,stamp,notice,art})

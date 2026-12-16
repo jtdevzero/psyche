@@ -88,7 +88,7 @@ async function main(){
   const r=spawnSync(process.execPath,['--disable-warning=UNDICI-EHPA',...process.argv.slice(1)],{stdio:'inherit',env:{...process.env,NODE_USE_ENV_PROXY:'1'}})
   process.exit(r.status??1)
  }
- const {sources8}=await import(pathToFileURL(join(root,'src/generated/sources.mjs')).href)
+ const {sourcesData8:sources8}=await import(pathToFileURL(join(root,'src/generated/sources.mjs')).href)
  const res=await verifyAll(sources8,globalThis.fetch,400)
  mkdirSync(join(root,'audit'),{recursive:true})
  writeFileSync(join(root,'audit/sources.json'),JSON.stringify(res,null,1)+'\n')

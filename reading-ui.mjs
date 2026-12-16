@@ -1,5 +1,6 @@
 import {scaleLabels,fieldScenes} from './examples8.mjs'
 import {depth8} from './depth8.mjs'
+import {loadSources} from './src/core/sources.mjs'
 import {bandReadings,attachmentReport} from './bands.mjs'
 import {readings,loadReading} from './reading-index.mjs'
 const rxText=x=>String(x??'').replace(/<[^>]*>/g,'').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
@@ -140,7 +141,7 @@ export function readingHooks(main,getResult){
   body.textContent='Értelmezés betöltése…'
   try{
    const {book:id,scale:key,final}=el.dataset
-   const book=await loadReading(id)
+   const book=await loadReading(id);await loadSources()
    const record=getResult()
    if(!el.isConnected)return
    body.innerHTML=key?scaleText(book,id,key,final?['',...final.split(',').map(Number)]:null,!final):general(book,record?.id===id?record:null)
@@ -152,7 +153,7 @@ export async function readPage(main,id,key,catalog){
  const hash=location.hash
  main.innerHTML='<p>Betöltés…</p>'
  try{
-  const book=await loadReading(id)
+  const book=await loadReading(id);await loadSources()
   if(hash!==location.hash||!book)return
   let content
   if(id==='ysq'){
