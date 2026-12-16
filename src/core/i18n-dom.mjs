@@ -1,4 +1,6 @@
-import {PROSE_GROUPS,PROSE_SEP} from './i18n-prose.mjs'
+import {PROSE_GROUPS} from './lang-cache.mjs'
+// összetett címkék ('A × B · hiányzó mérés') elválasztói
+export const PROSE_SEP=/( · | × | — )/
 // Felületi szövegek fordítása futásidőben: pontos egyezés a magyar szövegre (szóköz-normalizálva).
 // A felhasználó saját szövegei (textarea, input érték) érintetlenek; hiányzó szótárbejegyzésnél a magyar marad.
 const DOM_ATTRS=['placeholder','aria-label','title','alt']

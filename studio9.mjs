@@ -1,6 +1,7 @@
 import {essays10,story10,abandonment10,trust10} from './essays10.mjs'
 import {loadReading} from './reading-index.mjs'
 import {catalog} from './catalog.mjs'
+import {stateView} from './src/ui/states.mjs'
 import {scaleLabels,fieldScenes} from './examples8.mjs'
 import {cases8} from './cases8.mjs'
 import {schemaCases8,compare81} from './schema8.mjs'
@@ -118,7 +119,7 @@ export function render9({main,state,save,view,id,groups}){
  if(view==='chapter9'&&Object.hasOwn(fieldScenes,id+'.'+key)&&hasChapter(id+'.'+key)&&!isChapterLoaded(id+'.'+key)){
   const hash=location.hash
   main.innerHTML=nav9()+heading9('OLVASÓ',scaleLabels[id][key],catalog[id].n)+'<section class="sheet9" role="status" aria-live="polite"><p>A fejezet betöltése folyamatban…</p></section>'
-  loadChapter(id+'.'+key).then(()=>{if(location.hash===hash)render9({main,state,save,view,id,groups})}).catch(()=>{if(location.hash===hash)main.innerHTML=nav9()+heading9('OLVASÓ',scaleLabels[id][key],catalog[id].n)+'<section class="sheet9" role="alert"><p>A fejezet nem töltődött be. Offline módban csak a korábban megnyitott fejezetek érhetők el. Próbáld meg újra online.</p></section>'})
+  loadChapter(id+'.'+key).then(()=>{if(location.hash===hash)render9({main,state,save,view,id,groups})}).catch(()=>{if(location.hash===hash)main.innerHTML=nav9()+heading9('OLVASÓ',scaleLabels[id][key],catalog[id].n)+'<section class="sheet9">'+stateView('packMissing')+'</section>'})
   return
  }
  const page=view==='chapter9'?chapter9(id,key):view==='insight9'?insight9(state.history,groups):view==='lesson9'?lesson9(i):''
@@ -264,7 +265,7 @@ function enrich9(main,id,key,history,state,save){
  const sections=target.querySelectorAll('details')
  for(const [i,title,lines] of readingAdds9(book,id,key))sections[i].insertAdjacentHTML('beforeend','<small>'+title+'</small>'+lines.map(x=>'<p>'+e9(x)+'</p>').join(''))
  recount()
- }).catch(()=>{target.insertAdjacentHTML('afterbegin','<p>A kiegészítő olvasmány nem töltődött be. Próbáld meg újra online.</p>')})
+ }).catch(()=>{target.insertAdjacentHTML('afterbegin',stateView('packMissing'))})
 }
 
 

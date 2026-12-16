@@ -2,6 +2,7 @@
 // Az app állapotát a `ctx` objektumon át éri el (ctx.state, ctx.db, ctx.temporary, ctx.locked, ctx.stale élő értékek),
 // így a viselkedés megegyezik azzal, amikor a kód még az app.mjs-ben volt. A mentés, titkosítás és ütközéskezelés logikája változatlan.
 import {$,main} from '../core/dom.mjs'
+import {stateView} from '../ui/states.mjs'
 import {seal,unpack,mergeProfile,migrate7,dryRestore} from '../../backup.mjs'
 import {i18nLang} from '../../loader.mjs'
 export function createSettings(ctx){
@@ -32,7 +33,8 @@ export function createSettings(ctx){
   restore.hidden=true;restore.textContent='Teljes profil visszaállítása ebből a fájlból'
   apply.after(restore)
   let pending=null,point=null
-  const reset=()=>{pending=null;point=null;restore.hidden=true;apply.hidden=true;preview.textContent='';message.textContent=''}
+  const fail=(key,detail)=>{message.textContent='';$('#stateSlot').innerHTML=stateView(key,{detail})}
+  const reset=()=>{pending=null;point=null;restore.hidden=true;apply.hidden=true;preview.textContent='';message.textContent='';$('#stateSlot').innerHTML=''}
   file.onchange=pass.oninput=reset
   $('#lock').onclick=async e=>{
    const b=e.currentTarget
@@ -74,7 +76,7 @@ export function createSettings(ctx){
     preview.textContent=`Összes új elem: ${added} · Új megfigyelés: ${Object.keys(pending.log||{}).length-Object.keys(ctx.state.log||{}).length} · Új kedvenc: ${pending.favorites.length-ctx.state.favorites.length} · Új cél: ${pending.goals.length-ctx.state.goals.length} · Új mérés: ${pending.history.length-ctx.state.history.length} · Új jegyzet: ${pending.notes.length-ctx.state.notes.length} · Új piszkozat: ${Object.keys(pending.drafts).length-Object.keys(ctx.state.drafts).length} · Kihagyva: ${count(data)-added}`
     apply.hidden=!added
     message.textContent=added?'Ellenőrizd az összesítést, majd kattints a hozzáadásra.':'Nincs új adat a mentésben.'
-   }catch{message.textContent=ctx.db?'Hibás jelszó vagy érvénytelen mentés. A riport nem tölthető vissza.':'A helyi tárhely nem érhető el.'}
+   }catch{if(ctx.db)fail('importBad','Hibás jelszó vagy érvénytelen mentés.');else fail('storage')}
    finally{pass.value=$('#repeat').value='';b.disabled=pass.disabled=file.disabled=false}
   }
   $('#dryrun').onclick=async e=>{
@@ -90,14 +92,14 @@ export function createSettings(ctx){
     const part=o=>Object.entries(lab).map(([k,n])=>o[k]+' '+n).join(' · ')
     preview.textContent=`Próbavisszaállítás, semmi nem íródott át. A fájl rendben van és olvasható (${r.stable?'a beolvasás ismételve is azonos':'a beolvasás ismételve eltér'}). A fájlban: ${part(r.file)}. Egyesítéskor új: ${r.added?part(r.added):'nem egyesíthető'}. Teljes visszaállításnál elveszne a jelenlegi profilból: ${part(r.lostOnFullRestore)}.`
     message.textContent='A próba csak ellenőrzés volt: a profilod változatlan.'
-   }catch{message.textContent=ctx.db?'Hibás jelszó vagy érvénytelen mentés. A próbavisszaállítás nem futott le.':'A helyi tárhely nem érhető el.'}
+   }catch{if(ctx.db)fail('importBad','Hibás jelszó vagy érvénytelen mentés.');else fail('storage')}
    finally{pass.value=$('#repeat').value='';b.disabled=pass.disabled=file.disabled=false}
   }
   restore.onclick=async()=>{
    if(!point||ctx.locked||ctx.stale||!ctx.db||!confirm('A kiválasztott mentés felülírja az aktív profil összes adatát, a frissebb bejegyzéseket is. Csak akkor folytasd, ha már mentetted az aktuális profilt. Visszaállítod?'))return
    const snapshot=point
    reset();main.inert=true
-   try{if(await save(snapshot)){ctx.state=snapshot;file.value='';location.reload()}else message.textContent='A visszaállítás nem sikerült.'}finally{main.inert=ctx.stale}
+   try{if(await save(snapshot)){ctx.state=snapshot;file.value='';location.reload()}else fail('restoreFail')}finally{main.inert=ctx.stale}
   }
   apply.onclick=async()=>{
    if(!pending||!ctx.db)return
@@ -112,7 +114,7 @@ export function createSettings(ctx){
  function settings(){
   panel(`<h2>Saját adatok</h2><h3>Nyelv · Language · Sprache</h3><div class="tools" role="group" aria-label="Nyelv">${[['hu','Magyar'],['en','English'],['de','Deutsch']].map(([c,n])=>`<button class="btn" data-lang="${c}" aria-pressed="${c===i18nLang}">${n}</button>`).join('')}</div><p>Az angol és a német változat fokozatosan készül: a kérdőívek szövegei fordítottak, a többi rész egyelőre magyarul jelenik meg. A fordítások helyiek és nem validáltak.</p>${privacy()}<p>A PSYCHE ezen a böngészőn tárolja a félbehagyott válaszokat, a kész mérések pontszámait, a célokat és a naplót. A kitöltés végén a tételes válaszokat eldobja. A régi oldal mentéseihez nem nyúl.</p>
   <p>A sima JSON-fájl titkosítatlan. A fájl jelszava és a helyi védelem külön állítható be. Az ugyanazon webhelyen futó alkalmazások hozzáférhetnek a helyi tárhoz. Kerüld a megosztott eszközöket és az egyidejű szerkesztést több lapon.</p>
-  <h3>Terapeutamód</h3><p>Külön, kötelezően titkosított tároló más emberek adataihoz. Nem keveredik a saját profilod adataival.</p><a class="tag" href="#therapist">Terapeutamód →</a> <a class="tag" href="#thtask">Feladat kitöltése terapeuta fájljából →</a><h3>Visszaállítási pont</h3><p>A titkosított másolat jelszóval védett helyreállítási pont. Az ellenőrzés után külön választható a teljes profil visszaállítása vagy az új elemek hozzáadása.</p><p>Jelszó nélkül a védett fájlt nem lehet visszaállítani. A jelszót külön őrizd meg.</p><div class="vault"><label>Jelszó a mentéshez vagy megnyitáshoz<input id="pass" type="password" autocomplete="off" placeholder="Legalább 12 karakter"></label><label>Jelszó újra · csak új mentéshez<input id="repeat" type="password" autocomplete="off"></label><button class="btn" id="lock">Ellenőrzött, titkosított másolat letöltése</button></div><h3>Visszatöltés</h3><p>PSYCHE teljes mentést válassz. Azonos időpontú méréseknél és jegyzeteknél, illetve azonos teszt piszkozatánál a helyi változat marad meg. A többi PSYCHE-lapot előbb zárd be.</p><div class="vault"><input id="backupFile" type="file" accept=".json" aria-label="PSYCHE-mentés"><button id="inspect">Fájl ellenőrzése</button><button id="dryrun">Próbavisszaállítás (semmit nem ír át)</button><strong id="preview"></strong><button hidden class="btn" id="apply">Új adatok hozzáadása</button></div><div class="tools"><button id="export" class="btn">Sima JSON letöltése</button><button id="erase">PSYCHE-adatok törlése</button></div><p id="msg" role="status"></p>`)
+  <h3>Terapeutamód</h3><p>Külön, kötelezően titkosított tároló más emberek adataihoz. Nem keveredik a saját profilod adataival.</p><a class="tag" href="#therapist">Terapeutamód →</a> <a class="tag" href="#thtask">Feladat kitöltése terapeuta fájljából →</a><h3>Bevezető</h3><p>A rövid első bemutató bármikor újra megnyitható.</p><a class="tag" href="#intro">Bevezető újranyitása →</a><h3>Visszaállítási pont</h3><p>A titkosított másolat jelszóval védett helyreállítási pont. Az ellenőrzés után külön választható a teljes profil visszaállítása vagy az új elemek hozzáadása.</p><p>Jelszó nélkül a védett fájlt nem lehet visszaállítani. A jelszót külön őrizd meg.</p><div class="vault"><label>Jelszó a mentéshez vagy megnyitáshoz<input id="pass" type="password" autocomplete="off" placeholder="Legalább 12 karakter"></label><label>Jelszó újra · csak új mentéshez<input id="repeat" type="password" autocomplete="off"></label><button class="btn" id="lock">Ellenőrzött, titkosított másolat letöltése</button></div><h3>Visszatöltés</h3><p>PSYCHE teljes mentést válassz. Azonos időpontú méréseknél és jegyzeteknél, illetve azonos teszt piszkozatánál a helyi változat marad meg. A többi PSYCHE-lapot előbb zárd be.</p><div class="vault"><input id="backupFile" type="file" accept=".json" aria-label="PSYCHE-mentés"><button id="inspect">Fájl ellenőrzése</button><button id="dryrun">Próbavisszaállítás (semmit nem ír át)</button><strong id="preview"></strong><button hidden class="btn" id="apply">Új adatok hozzáadása</button></div><div class="tools"><button id="export" class="btn">Sima JSON letöltése</button><button id="erase">PSYCHE-adatok törlése</button></div><p id="msg" role="status"></p><div id="stateSlot"></div>`)
   backupControls()
   privacyEvents()
   document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{try{localStorage.setItem('psyche-lang',b.dataset.lang)}catch{};location.reload()})

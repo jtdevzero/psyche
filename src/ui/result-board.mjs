@@ -91,6 +91,35 @@ export function trendPanels(rows,stamp=t=>new Date(t).toLocaleDateString('hu-HU'
  if(!panels.length)return ''
  return `<section class="board10 trends10"><h3>Változás időben</h3><p>Azonos skálán és azonos pontozással mért értékek. Az eltérés mérési ingadozás is lehet, nem biztos változás.</p><div class="tpgrid10">${panels.join('')}</div></section>`
 }
+// 10.39 · Egységes eredménysablon: kérdőívtípusonként választott elrendezés, közös szerkezettel:
+// első mondat · ábra (resultBoard) · sáv-magyarázat (scoreFold) · mit jelent / mit nem jelent · következő lépés.
+// A pontozást és a sávhatárokat nem érinti; a mondatok számokból és skálanevekből épülnek, értékítélet nélkül.
+export function resultLayout(r){
+ const n=Object.keys(r?.d||{}).length
+ return !n?'none':r.id==='ysq'?'schema':n<2?'single':n<=8?'profile':'filter'
+}
+const rtSpread=r=>Object.values(r.d).map(([label,v,min,max])=>({label,v,p:rbShare(v,min,max)})).sort((a,b)=>b.p-a.p||a.label.localeCompare(b.label,'hu'))
+const rtVal=x=>`<b>${rbEsc(x.label)}</b> (${rbNum(x.v)})`
+export function resultLead(r){
+ const lay=resultLayout(r);if(lay==='none')return ''
+ const list=rtSpread(r),hi=list[0],lo=list.at(-1)
+ const body=lay==='single'?`<span>Az értéked</span> ${rtVal(hi)} <span>a skálán</span> ${rbNum(Object.values(r.d)[0][2])}–${rbNum(Object.values(r.d)[0][3])}`
+  :lay==='schema'?`<span>A sémaskálák közül a legmagasabb átlag:</span> ${rtVal(hi)} · <span>a legalacsonyabb:</span> ${rtVal(lo)}`
+  :`<span>A skálán belül a legmagasabb:</span> ${rtVal(hi)} · <span>a legalacsonyabb:</span> ${rtVal(lo)}`
+ return `<p class="rt10-lead" data-layout="${lay}">${body}</p>`
+}
+const RT_TEXT={
+ single:['A pontszám azt mutatja, hol áll a válaszaid összege a skálán; a sávok a közölt értelmezési tartományokat jelzik.','Nem diagnózis és nem jóslat: a napi állapotod és a kitöltés hangulata is befolyásolja.','Jegyezd fel, mit vettél észre, és néhány hét múlva mérj újra.','notes','Feljegyzem a naplóban'],
+ profile:['A profil azt mutatja, melyik skálán mennyire magas vagy alacsony az értéked a saját skáláján belül.','Nem rangsor és nem típusbesorolás; csak az azonos skálán mért értékek vethetők össze.','Nézd meg a legmagasabb skála magyarázatát, és válassz egy kis gyakorlatot.','profile','Kapcsolódási térkép és saját célok'],
+ filter:['Sok skála egy képen: a kiemelések a skálán belüli legmagasabb és legalacsonyabb értékeket mutatják.','Nem mondja meg, melyik skála fontosabb; a kiemelés csak kiindulópont a részletes soroknál.','Kattints egy skálára, olvasd el a magyarázatát, és egyszerre egy-két skálával foglalkozz.','profile','Kapcsolódási térkép és saját célok'],
+ schema:['A tartományok és a skálák átlaga azt mutatja, mely témák érintenek többet; az 5–6-os válaszok aránya kiegészítő mutató.','Nem határérték, nem diagnózis, és nem bizonyít biztos gyermekkori eseményt; az eredet több útvonalon is magyarázható.','Válassz egy sémát a kézikönyvből, és olvasd el a feltételes eredettörténetét.','read','A séma-kézikönyv']
+}
+export function resultGuide(r){
+ const lay=resultLayout(r);if(lay==='none')return ''
+ const [yes,no,step,route,label]=RT_TEXT[lay]
+ const next=r.safety?'<p>A fenti támogatási blokk az első lépés; beszélj egy bizalmas emberrel vagy szakemberrel.</p>':`<p>${step}</p><a class="tag" href="#${route}/${rbEsc(r.id)}"><span>${label}</span> →</a>`
+ return `<section class="rt10-guide" data-layout="${lay}" aria-label="Hogyan olvasd ezt az eredményt"><div><h4>Mit jelent</h4><p>${yes}</p></div><div><h4>Mit nem jelent</h4><p>${no}</p></div><div><h4>Következő lépés</h4>${next}</div></section>`
+}
 export function resultBoard(r,old){
  const hl=highlights(r)
  if(r.id==='ysq'){const b=ysqBoard(r,old);if(b)return hl+b}

@@ -2,6 +2,43 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.40 – Használat: bevezető, haladás, globális keresés (2026-12-16)
+
+- **Bevezető:** első indításkor a kezdőlapon (`#today`) egy rövid, kihagyható, 4 lépéses kártya: mi ez, az adat nálad marad, ez nem diagnózis, segítség (116-123, 112) és hol kezdj. Csak akkor jelenik meg, ha a profil üres (nincs mérés, jegyzet, piszkozat). Újranyitható a Beállításokból és a „Továbbiak” oldalról (`#intro`).
+- **„Látta” jelzés:** eszközszintű `localStorage` kulcs (`psyche-intro`), nem része a mentésnek, a mentésformátum és a log-kulcsok nem változtak, új kötelező vagy opcionális mentéskulcs nincs. Privát munkamenetben nem íródik, csak az oldal életére él.
+- **Haladás (`#progress`):** kitöltött / félbehagyott / hátralévő kérdőívek (témánként is), olvasási haladás a meglévő `read-…` adatokból, naplózott napok és egymást követő napok (a mai nap hiánya nem szakít, nincs pont, szint, jutalom vagy figyelmeztetés). Üres állapotban nem jelenik meg üres folyamatjelző.
+- **Globális kereső (`#search`, `#search/<szó>`):** kérdőívek, skálák, fejezetcímek, tudástár-fogalmak és saját napló között, ékezet- és kisbetű-független, minden szónak szerepelnie kell. Billentyűvel: `/` bárhonnan (beviteli mezőn kívül), Esc törli a mezőt; a fejlécben „Keresés” gomb. A fejezetek teljes szövegében csak a „Keresés a fejezetek szövegében is” gomb után keres: ekkor töltődnek a lusta fejezetcsomagok (nyelvenként egyszer), induláskor semmi.
+- **Technika:** új modulok `src/features/use-intro.mjs` (bevezető, csak üres profilnál és a `#intro` nézetben töltődik) és `src/features/use-views.mjs` (haladás és kereső, csak megnyitáskor töltődik); mindkettő dinamikus importtal, a `globalThis.psycheUse` jegyzékbe regisztrál, az önálló `PSYCHE.html`-ben előre benne van. Az `app.mjs` csak a bekötést kapta.
+- **Teljesítménykeret:** változatlan (gzip 520 KB, 64 kérés); a mért értékek a PR-leírásban.
+- **Szövegek:** 65 új felületi szöveg hu/en/de (`tools/i18n-check.mjs --strict` 120/120).
+- **Tesztek:** új `tests/use-test.mjs` (haladásmodell, sorozat, kereső) és `tests/browser-use-test.mjs` (első indítás, kihagyás, újranyitás, privát mód, üres és teli haladás, ékezet nélküli keresés, lusta fejezetcsomag, escape, en/de, 2 téma, 390 px, 44 px célpont, kontraszt); az új nézetek bekerültek a `tests/lib-routes.mjs` és a `tests/browser-axe-test.mjs` listájába, a CI-be is.
+- **Nem ellenőrzött:** valódi mobil és képernyőolvasó; a lépésszövegek szakmai és nyelvi átnézése; az en/de fordítás anyanyelvi ellenőrzése; a fejezetszöveg-keresés sebessége lassú eszközön (a 248 fejezet jegyzéke a memóriában készül).
+## 10.38 – Funkciók: „Hol kezdjem” útvonalak és magyarázó szabályok (2026-12-16)
+
+- Új nézet: `#start`. Négy célhoz kötött, rövid útvonal (új vagyok, párkapcsolati minta, stressz és kimerültség, önkritika és önértékelés) kérdőív-sorrenddel, becsült idővel, állomásonkénti indoklással és haladással. A katalógust (`catalog.mjs`) és a kitöltési állapotot használja újra; szűrő- és érzékeny kérdőív nem szerepelhet bennük (teszt őrzi).
+- Új nézet: `#why`. A „Miért ezt ajánljuk?” a ténylegesen futó szabályokból készül: ugyanazt a `chooseStep` függvényt futtatja, mint a `#center`, a rangot a közös `stepReasons` mondataival; a gyakorlatajánló magyarázata a közös `rankScales` sorrendjét mutatja (a fejezet meglétével). A pontszám nem befolyásolja a lépések sorrendjét, ezt a szöveg is kimondja.
+- Krízisjelzés esetén (legutóbbi mérés alapján) mindkét oldal tetején a meglévő támogatási blokk áll; a krízislogika nem változott.
+- Belső: `stepReasons` (analysis.mjs) és `rankScales` (result-extras.mjs) kiemelve, az app.mjs és a gyakorlatajánló ezeket használja; új modul: `src/features/start-why.mjs` (bundle és service worker listában). Mentésformátum és pontozás változatlan, nincs új tároló kulcs.
+- Fordítás: 54 új felületi szöveg en és de nyelven (i18n-check --strict 120/120).
+- Tesztek: `tests/start-why-test.mjs`, `tests/browser-start-why-test.mjs`, új útvonalak a `tests/lib-routes.mjs`-ben.
+
+## 10.39 – Kinézet: egységes eredménysablon, üres és hibaállapotok (2026-12-16)
+
+- **Eredménysablon:** az eredményoldal kérdőívtípusonként választott elrendezést kap (`resultLayout`: egy skála 20 kérdőív · profil, 2–8 skála 33 · sok skála, 9+ 4 · sémarács: YSQ; az imago-nak nincs skálaértéke). Közös szerkezet: első mondat (`resultLead`, számokból és skálanevekből, escape-elve), ábra és sáv-magyarázat (a meglévő táblák és `scoreFold`), „Mit jelent / Mit nem jelent / Következő lépés” (`resultGuide`). Veszélyjelzéses eredménynél a következő lépés a krízisblokkra mutat. A pontozás, a sávhatárok és a színek nem változtak.
+- **Üres és hibaállapotok:** új `src/ui/states.mjs` (13 állapot: nincs napló, idővonal, mérés, találat, cél, félbehagyott kérdőív, ismételt mérés · hibás import, sikertelen visszaállítás, hiányzó csomag/hálózat nélküli állapot, lezárt profil, helyi tár, nézet). Mindegyik: mi történt + következő lépés, semleges felület, nincs figyelmeztető szín; hibánál `role="alert"`, üresnél `role="status"`. Cserélt ad hoc szövegek: könyvtár- és tudástár-keresés, előzmények, napló, célok, idővonal, olvasó-hiba, kérdőív-, terapeutamód- és feladat-megnyitási hiba, mentés-importhibák és visszaállítási hiba (`#stateSlot`), zárolt profil.
+- **Felület:** 52 új hu+en+de szöveg (`content/i18n/*/ui.json`, 120/120).
+- **Tesztek:** új `tests/states-test.mjs` (szerkezet, escape, fordítás, elrendezés mind a 59 kérdőívre), `tests/browser-states-test.mjs` (üres profil négy nézeten, nincs találat, hiányzó fejezetcsomag, hibás import, eredménysablon, en nyelv, konzolhiba nélkül); az `escape-fuzz-test` a `#stateSlot` szövegét is olvassa.
+- **Teljesítmény:** a keret változatlan (520 KB gzip, 64 kérés); mért indulás: 501 KB gzip, 63 kérés.
+- **Nem ellenőrzött:** képernyőolvasós kipróbálás; a mondatok szakmai átnézése; az en/de fordítás anyanyelvi átnézése. A számokkal és skálanévvel összefűzött első mondat részei (skálanév, érték) magyar/eredeti maradnak.
+
+## 10.41 – Színek: támogató krízisblokk, minta a sávokon, mért kontraszt (2026-12-16)
+
+- **Krízisblokk:** a barackszínű (meleg, figyelmeztető) háttér helyett nyugodt petrol-kék támogató szín, mindhárom témában (porcelain, obsidian, aurora) saját tokenekkel (`--crisis-bg`, `--crisis-text`, `--crisis-link`, `--crisis-edge`). A jelzés nem csak szín: vastag bal sáv, szív ikon a cím előtt, aláhúzott telefonszámok, nyomtatásban fekete keretes, fehér hátterű blokk. A szöveg (116-123, 112, szakember javaslata) és a kikapcsolhatatlanság változatlan.
+- **Sávok:** a tartományszínes sávok (YSQ-tartományok, profilkártya, nyomtatás) a szín mellett tartományonként más mintát kapnak (ferde csík, pont, rács, függőleges és vízszintes csík); a sáv keretet is kap. A kiemelés chipjein ▲/▼ jel van. A sávhatárok és az értékek nem változtak, a színsorrendben nincs jó/rossz értékítélet.
+- **Kontraszt:** új `tools/contrast-check.mjs` (WCAG 2.x relatív fényesség; szöveg/háttér, sáv/háttér, fókusz, krízisblokk; mindhárom téma) és `tests/contrast-test.mjs` (Node, CI-ben). A tartományszínek (sáv) a korábbi 1,71:1 és 3,0:1 közötti értékről (üres sínhez és kártyához mérve) legalább 4,07:1-re, a fókuszgyűrű 4,54:1-re javult.
+- **Nem változott:** pontozás, mentés, krízisblokk szövege, az eredménysablonok szerkezete (`src/ui/result-board.mjs` érintetlen).
+- **Nem ellenőrzött:** valódi színvak felhasználók, a szürkeárnyalatos nyomtatás papíron (csak szimulált szürkeárnyalatos képernyőkép); a kontrasztmérő a tokenekre és az ismert párokra épül, nem járja be az összes CSS-szabályt.
+
 ## 10.42 – Teljesítménytartalék (2026-12-16)
 
 - **Betűtípus:** a DM Sans változó betűtípus (`dm-sans.ttf`, 240 KB) helyett `dm-sans.woff2` (89 KB): ugyanaz a glifkészlet és a két változó tengely (opsz, wght), veszteségmentes átalakítás (fontTools, WOFF2). Az induláskor mért gzip-bájt ~519 KB-ról ~498 KB-ra csökkent (a keret változatlan: 520 KB, 64 kérés). A kérések száma nem változott.

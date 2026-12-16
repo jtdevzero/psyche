@@ -1,9 +1,10 @@
 // A hosszabb magyar szövegek (nem fejezet, nem felületi címke) fordítási csoportjai.
 // A fordítások: content/i18n/<nyelv>/prose/<csoport>.json (kulcs = magyar szöveg), a felületi szótárral együtt töltődnek.
-// A csoportok sorrendje a kinyerés és a lefedettségi kimutatás sorrendje is.
-export const PROSE_GROUPS=['rules','reflect','exercises','library','essays','scenes','cases']
+// A csoportok (PROSE_GROUPS) a lang-cache.mjs-ben, az elválasztók (PROSE_SEP) az i18n-dom.mjs-ben vannak, hogy az indulás ne kérjen külön modult.
+import {PROSE_SEP} from './i18n-dom.mjs'
+export {PROSE_GROUPS} from './lang-cache.mjs'
+export {PROSE_SEP}
 // összetett címkék ("A × B · hiányzó mérés") részeinek elválasztói: a részek külön is fordíthatók
-export const PROSE_SEP=/( · | × | — )/
 const PROSE_HU=/[áéíóöőúüűÁÉÍÓÖŐÚÜŰ]|\b(a|az|és|nem|egy|vagy|hogy|meg|ez|ki|be|le|fel)\b/i
 // ami kinyerésre érdemes: magyar, betűt tartalmaz, nem pusztán szám/jel
 export const proseKeep=t=>/\p{L}{3,}/u.test(t)&&PROSE_HU.test(t)
