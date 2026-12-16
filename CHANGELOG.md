@@ -2,6 +2,13 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.45 – Fordítás: az esszék vége, en és de (2026-12-16)
+
+- `content/i18n/{en,de}/prose/essays.json`: a hiányzó 94 szöveg lefordítva (3114 szó nyelvenként); az esszék csoport 379/379 szöveg, 10 692/10 692 szó (`node tools/i18n-prose-check.mjs --strict`). Ide tartozik a három hosszú esszé (story10, abandonment10, trust10) hátralévő része is; a tudástár-fájlokban (`kb/`) ma már nincs magyar maradék (413/413 szócikk, 0 hiba).
+- Tegező hangnem: angolul „you”, németül „du”; a jelölt rétegek, nevek, források és a krízisblokk szövegei nem változtak.
+- **Gépi támogatású fordítás, anyanyelvi átnézés nincs.** Szakmai átnézés sincs.
+- Az ismert maradékok listája a `tests/translation-completeness-test.mjs`-ben változatlan (3 magyar birtokos végződésű névalak a német fejezetekben); ez a skálafejezetekben van, nem az esszékben.
+
 ## 10.46 – Jelenetek (scenes) prose-csoport fordítása en/de nyelvre (2026-12-16)
 
 - **Fordítás:** `content/i18n/en/prose/scenes.json` és `content/i18n/de/prose/scenes.json`: 952/952 szöveg, 6361/6361 szó nyelvenként (`node tools/i18n-prose-check.mjs --strict`). Rövid helyzetleírások, párbeszéd-mondatminták, gyakorlatindítók és skálacímkék; a címkék ott, ahol a kérdőív-fordításban (`tests/`, `ui.json`, `results.json`) már van megfelelő, annak szövegét használják (93 szöveg), a többi új.
