@@ -1,3 +1,4 @@
+/* global renderStartWhy -- az önálló PSYCHE.html közös hatókörében a bundle ezt adja; modulként dinamikus import tölti */
 import {gateway9,render9} from './studio9.mjs'
 import {content8} from './depth8.mjs'
 import {nav7} from './model7.mjs'
