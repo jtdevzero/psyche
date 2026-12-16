@@ -990,6 +990,116 @@
      "uiKeys": 2183
     }
    }
+  },
+  {
+   "sha": "8eadced",
+   "date": "2026-12-16",
+   "version": "10.35",
+   "title": "Merge origin/main into feat/10.35-kerdoivek-3: SCCS a 10.34 utáni állapotra (63 kérdőív, 1481 tétel, 256 skála, 127 pár, 413 szócikk)",
+   "scales": 256,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 165,
+     "meetMinimum": 165,
+     "avgDeep": 1636,
+     "avgShared": 7.6
+    },
+    "C": {
+     "scales": 36,
+     "meetMinimum": 36,
+     "avgDeep": 1433,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 256,
+   "coveragePct": 100,
+   "totalWords": 501676,
+   "uniqueWords": 468935,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 256,
+   "reviewed": 0,
+   "sources": {
+    "total": 714,
+    "verified": 714,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 256,
+   "translation": {
+    "huTests": 63,
+    "en": {
+     "chapters": 256,
+     "tests": 63,
+     "uiKeys": 2594
+    },
+    "de": {
+     "chapters": 256,
+     "tests": 63,
+     "uiKeys": 2594
+    }
+   }
+  },
+  {
+   "sha": "2eda0d4",
+   "date": "2026-12-16",
+   "version": "10.35",
+   "title": "Merge remote-tracking branch 'origin/main' into feat/10.35-kerdoivek-3",
+   "scales": 256,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 165,
+     "meetMinimum": 165,
+     "avgDeep": 1636,
+     "avgShared": 7.6
+    },
+    "C": {
+     "scales": 36,
+     "meetMinimum": 36,
+     "avgDeep": 1433,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 256,
+   "coveragePct": 100,
+   "totalWords": 501676,
+   "uniqueWords": 468935,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 256,
+   "reviewed": 0,
+   "sources": {
+    "total": 714,
+    "verified": 714,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 256,
+   "translation": {
+    "huTests": 63,
+    "en": {
+     "chapters": 256,
+     "tests": 63,
+     "uiKeys": 2594
+    },
+    "de": {
+     "chapters": 256,
+     "tests": 63,
+     "uiKeys": 2594
+    }
+   }
   }
  ],
  "current": {
@@ -1024,12 +1134,12 @@
   "sectionsFull": 256,
   "reviewed": 0,
   "sources": {
-   "total": 674,
-   "verified": 673,
+   "total": 714,
+   "verified": 714,
    "mismatched": 0,
-   "notRun": 1
+   "notRun": 0
   },
-  "chaptersWithAllSourcesVerified": 247,
+  "chaptersWithAllSourcesVerified": 256,
   "translation": {
    "huTests": 63,
    "en": {
