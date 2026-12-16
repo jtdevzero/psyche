@@ -181,8 +181,10 @@ for(const [kind,,,path] of index8()){
  if(kind==='Skála')assert.ok(essays10[path.split('/').slice(1).join('.')],path)
 }
 import {chapter9,lessons9,day9} from './studio9.mjs'
+import {loadChapter} from './src/features/chapter.mjs'
 for(const [kind,,,path] of index8()){
  if(kind!=='Skála')continue
+ await loadChapter(path.split('/').slice(1).join('.'))   // a fejezetek szövege lustán töltődik
  const html=chapter9(...path.split('/').slice(1))
  if(html.includes('id="md10"'))assert.ok((html.match(/<h2/g)||[]).length>=15,path)
  else assert.equal(html.match(/<summary>/g)?.length,15,path)

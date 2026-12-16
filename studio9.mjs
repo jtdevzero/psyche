@@ -1,12 +1,15 @@
 import {essays10,story10,abandonment10,trust10} from './essays10.mjs'
 import {loadReading} from './reading-index.mjs'
 import {catalog} from './catalog.mjs'
+import {stateView} from './src/ui/states.mjs'
 import {scaleLabels,fieldScenes} from './examples8.mjs'
 import {cases8} from './cases8.mjs'
 import {schemaCases8,compare81} from './schema8.mjs'
 import {probes8,schemaProbes8} from './questions8.mjs'
-import {sources8} from './glossary8.mjs'
-import {hasChapter,getChapter,renderSections,renderSources,renderRelated,visibleAt,levelWords,levelMinutes,chapterStatusNote} from './src/features/chapter.mjs'
+import {sources8,concepts8} from './glossary8.mjs'
+import {hasChapter,getChapter,huChapter,chapterSlugs,isChapterLoaded,loadChapter,renderSections,renderSources,renderRelated,visibleAt,levelWords,levelMinutes,chapterStatusNote,layerLegend,exerciseCount} from './src/features/chapter.mjs'
+import {TABS,PATHS,glossaryFor,buildIndex,searchIndex,queryWords,snippet} from './src/features/reader.mjs'
+import {readProgress,setProgress,progressSummary} from './src/core/progress.mjs'
 export const lessons9=[
 ['Védekezés','Mit próbálok megóvni?','dynamic','Egy elutasított pályázat után könnyű azt mondani, hogy soha nem is érdekelt az állás. A magyarázat akár igaz is lehet. A racionalizálás lehetősége akkor érdekes, ha a jól hangzó indok mellett eltűnik valami, ami előtte fontos volt.','Projekciónak nevezik a saját belső tartalom másnak tulajdonítását. Az „ő irigy rám” mondat önmagában ezt nem bizonyítja. Az elfojtás elméleti fogalma tudattalan folyamatra utal. Más, amikor tudatosan későbbre hagysz egy nehéz témát. Emlékezetkiesésből egyikre sem lehet következtetni.','A csalódás tompítása időt adhat. Ha minden kritikát azonnal félresöprök, a tanuláshoz szükséges részleteket is elveszíthetem.','A párod csalódottnak lát, de te rögtön felsorolod, miért jobb így. Mi változna, ha az indokok előtt az érzést is megneveznéd?','Elutasították az ötleted. A kollégád megkérdezi, mit gondolsz a döntésről.','Úgyis rossz projekt lett volna.','Ez rövidre zárja a beszélgetést. Ha valóban volt gond a projekttel, nevezz meg egy konkrétumot.','Csalódott vagyok. Holnap rákérdezek, mi hiányzott.','Időt hagysz az érzésre és nyitva tartasz egy tanulási lehetőséget. A visszajelzést utána is mérlegelheted.','Nem szeretném most megbeszélni.','Jogos lehet a magánszféra védelme. Ha később mégis beszélnél róla, jelezd, mikor.','Írd két oszlopba, amit a döntés előtt reméltél, és ahogyan utólag magyaráztad.','Melyik mondatodban férne meg egyszerre csalódás és megkönnyebbülés?'],
 ['Kötődés','Mi történik közöttünk, amikor távolodunk?','attach','Egy elmaradt válasz kétféle bizonytalanságot is kelthet. Az egyik fél azt kérdezi, fontos-e még. A másik azt, lesz-e elég ideje megnyugodni. Ugyanaz az ember más helyzetben másik szerepbe kerülhet.','Kövesd a kölcsönhatást. Egy újabb üzenet a küldőnek kapcsolatkeresés, a fogadónak sürgetés lehet. Ha ettől még távolabb húzódik, a csend tovább növelheti a bizonytalanságot. A kölcsönhatás leírása nem teszi egyenlővé a felelősséget bántó viselkedés esetén.','A közelség keresése segíthet helyreállítani a kapcsolatot. A tér igénye segíthet lehiggadni. A közös időpont hidat adhat a kettő között.','A társad szünetet kér vita közben. Más érzés, ha tudod, hogy vacsora után visszatértek rá?','Egy közös munka után a társad azt írja, hogy most egyedül lenne. Nincs megbeszélve a folytatás.','Azonnal tisztázzuk, különben nem tudok figyelni.','Világossá teszed a sürgető igényt, de kevés mozgástér marad. Mi az, ami tényleg nem várhat?','Rendben, este hétkor rákérdezhetek, hogy vagy?','Van kapaszkodó, és a másik módosíthatja az időpontot. A visszatérés betartása külön megfigyelés.','Akkor én sem fogok keresni.','Átmenetileg védhet az újabb csalódástól. A másik viszont nem feltétlenül tudja, hogy vársz rá.','Írd le, mire lenne szükséged a szünet előtt, alatt és után.','Melyik kérés hagy mindkét félnek valódi választási lehetőséget?'],
@@ -34,7 +37,8 @@ const nav9=()=>'<div class="rail9">'+link9('library10','Olvasó')+link9('studio9
 export function chapter9(id,key){
  const slug=id+'.'+key
  if(!Object.hasOwn(fieldScenes,slug))return ''
- if(hasChapter(slug))return mdChapter9(id,key)
+ // a Markdown-fejezet szövege lustán töltődik (loadChapter); betöltés nélkül a régi, beépített olvasónézet a tartalék
+ if(hasChapter(slug)&&isChapterLoaded(slug))return mdChapter9(id,key)
  const topic=topic9(id)<0?4:topic9(id),l=lessons9[topic],c=catalog[id]
  const [src,event,thought,feeling,response,effect,other,focus]=schemaCases8[slug]||cases8[id]
  const [scene,phrase,task]=fieldScenes[slug],ys=id==='ysq'?compare81[key]:null
@@ -109,11 +113,18 @@ export function insight9(history,groups){
 }
 export function render9({main,state,save,view,id,groups}){
  const key=location.hash.split('/')[2],i=/^[0-5]$/.test(id)?+id:0
- if(view==='library10')return library10(main)
+ if(view==='library10')return library10(main,state)
  if(view==='plan9')return plan9(main,state,save,i,key)
+ // a fejezet szövege kérdőívenként külön modul: első megnyitáskor betöltjük, utána újrarajzolunk
+ if(view==='chapter9'&&Object.hasOwn(fieldScenes,id+'.'+key)&&hasChapter(id+'.'+key)&&!isChapterLoaded(id+'.'+key)){
+  const hash=location.hash
+  main.innerHTML=nav9()+heading9('OLVASÓ',scaleLabels[id][key],catalog[id].n)+'<section class="sheet9" role="status" aria-live="polite"><p>A fejezet betöltése folyamatban…</p></section>'
+  loadChapter(id+'.'+key).then(()=>{if(location.hash===hash)render9({main,state,save,view,id,groups})}).catch(()=>{if(location.hash===hash)main.innerHTML=nav9()+heading9('OLVASÓ',scaleLabels[id][key],catalog[id].n)+'<section class="sheet9">'+stateView('packMissing')+'</section>'})
+  return
+ }
  const page=view==='chapter9'?chapter9(id,key):view==='insight9'?insight9(state.history,groups):view==='lesson9'?lesson9(i):''
  main.innerHTML=nav9()+(page||heading9('MŰHELY','Mi történik bennem?','Válassz egy élethelyzetet. Próbálj ki több választ, majd figyeld meg, mi változik egy saját példádban.')+'<div class="grid9">'+lessons9.map(([title,q],n)=>'<a href="#lesson9/'+n+'" class="tile9"><small>0'+(n+1)+' · '+title+'</small>'+symbol9(n)+'<h2>'+q+'</h2><b>Eset megnyitása ↗</b></a>').join('')+'</div>'+link9('library10','A 248 skála fejezetei'))
- if(view==='chapter9')enrich9(main,id,key,state.history)
+ if(view==='chapter9')enrich9(main,id,key,state.history,state,save)
  main.querySelectorAll('[data-option9]').forEach(b=>b.onclick=()=>{
  main.querySelectorAll('[data-option9]').forEach(t=>t.setAttribute('aria-pressed',String(t===b)))
  main.querySelector('#feedback9').textContent=lessons9[i][Number(b.dataset.option9)+1]
@@ -138,27 +149,86 @@ function symbol9(n){
 // Markdown-alapú fejezet (content/scales): Röviden / Részletesen / Mélyebben egy oldalon, tartalomjegyzékkel
 function mdChapter9(id,key){
  const slug=id+'.'+key,ch=getChapter(slug),c=catalog[id],topic=topic9(id)<0?4:topic9(id),l=lessons9[topic]
- return heading9('OLVASÓ · '+ch.tier+'-SZINT',scaleLabels[id][key],c.n)+'<div class="rail9">'+link9('read/'+id+'/'+key,'Eredeti skálaleírás')+link9('lesson9/'+topic,l[0])+link9('work8/'+id+'/'+key,'Saját helyzet')+'</div>'+
+ const gloss=glossaryFor(huChapter(slug))
+ return heading9('OLVASÓ · '+ch.tier+'-SZINT',scaleLabels[id][key],c.n)+'<div class="rail9">'+link9('read/'+id+'/'+key,'Eredeti skálaleírás')+link9('lesson9/'+topic,l[0])+link9('work8/'+id+'/'+key,'Saját helyzet')+'<button type="button" class="pill9" id="print10">Nyomtatás</button></div>'+
  '<section class="intro10"><small>SAJÁT SZEMPONT · '+e9(scaleLabels[id][key])+'</small><p>'+e9(essays10[slug])+'</p><div class="rail9">'+['Röviden','Részletesen','Mélyebben'].map((t,n)=>'<button class="pill9" data-depth10="'+n+'" aria-pressed="false">'+t+'</button>').join('')+'<small id="count10" role="status"></small></div></section>'+
- '<details class="sheet9" id="toc10"><summary></summary><div></div></details><article class="deep10 md10root" id="md10">'+renderSections(ch)+renderSources(ch)+renderRelated(ch,r=>{const [a,b]=r.split('.');return scaleLabels[a][b]})+'</article><p class="boundary">'+e9(chapterStatusNote(ch))+' A példák szerkesztett, fiktív helyzetek. Az eredményből nem állítható fel diagnózis.</p>'
+ '<div class="prog10"><progress id="pbar10" max="1" value="0" aria-labelledby="ptxt10"></progress><p id="ptxt10" role="status"></p><button type="button" class="pill9" id="resume10">Folytatás az első el nem olvasott résznél</button><p id="tabnote10" class="tabnote10" role="status"></p></div>'+
+ '<div class="tabs10" role="tablist" aria-label="A fejezet részei">'+TABS.map(([k,t])=>'<button type="button" role="tab" class="tab10" id="tab10-'+k+'" data-tab10="'+k+'" aria-selected="false" aria-controls="md10" tabindex="-1">'+t+' <small class="tabn10" data-n10="'+k+'"></small></button>').join('')+'</div>'+
+ layerLegend()+
+ '<details class="sheet9" id="toc10"><summary></summary><div></div></details><article class="deep10 md10root" id="md10" role="tabpanel" aria-labelledby="tab10-u">'+renderSections(ch)+renderSources(ch)+renderRelated(ch,r=>{const [a,b]=r.split('.');return scaleLabels[a][b]})+'</article>'+
+ (gloss.length?'<details class="sheet9 gloss10"><summary>Szószedet ehhez a fejezethez</summary><dl>'+gloss.map(g=>{const [src,title,desc]=concepts8[g.i];return '<dt><a href="#concept8/'+g.i+'">'+e9(title)+' ↗</a></dt><dd>'+e9(desc)+'</dd>'}).join('')+'</dl><p><small>A fogalmak a tudástárból valók, a fejezet szövegében előforduló kifejezések alapján kerültek ide.</small></p></details>':'')+
+ '<p class="boundary">'+e9(chapterStatusNote(ch))+' A példák szerkesztett, fiktív helyzetek. Az eredményből nem állítható fel diagnózis.</p>'
 }
-function bindMd9(main,id,key,history){
+function bindMd9(main,id,key,history,state,save){
  const slug=id+'.'+key,ch=getChapter(slug),root=main.querySelector('#md10')
  root.insertAdjacentHTML('beforebegin',personal10(history,id,key))
- const toc=main.querySelector('#toc10'),buttons=main.querySelectorAll('[data-depth10]')
- function set(n){
- const secs=[...root.querySelectorAll(':scope > section')]
- secs.forEach(el=>{const lv=el.dataset.level;el.hidden=!(n>=2||(n===1&&lv!=='x')||(n===0&&lv==='r'))})
- buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===n)))
- const heads=secs.filter(el=>!el.hidden).map(el=>el.querySelector('h2'))
- toc.querySelector('summary').textContent='Tartalomjegyzék · '+heads.length+' rész'
- const box=toc.querySelector('div');box.textContent=''
- heads.forEach((h,i)=>{const b=document.createElement('button');b.className='choice9';b.textContent=(i+1)+'. '+h.textContent;b.onclick=()=>{h.focus({preventScroll:true});h.scrollIntoView({block:'start'});window.scrollBy(0,-95)};box.append(b)})
- const w=levelWords(ch,n)
- main.querySelector('#count10').textContent=w.toLocaleString('hu-HU')+' szó · kb. '+levelMinutes(ch,n)+' perc olvasás'
+ const toc=main.querySelector('#toc10'),buttons=main.querySelectorAll('[data-depth10]'),tabs=[...main.querySelectorAll('[data-tab10]')]
+ const secs=[...root.querySelectorAll(':scope > section')],mains=secs.filter(el=>el.dataset.i!=null),note=main.querySelector('#tabnote10')
+ const exTotal=exerciseCount(ch)
+ let depth=1,tab='u'
+ const level=n=>el=>n>=2||(n===1&&el.dataset.level!=='x')||(n===0&&el.dataset.level==='r')
+ // haladás: a profil `log` objektumában (read-<fejezet>), így a mentésbe és a visszaállításba is beleesik
+ function paint(){
+  const p=readProgress(state?.log,slug)
+  root.querySelectorAll('[data-read10]').forEach(b=>{const on=p.s.has(+b.dataset.read10);b.setAttribute('aria-pressed',String(on));b.closest('section').classList.toggle('done10',on)})
+  root.querySelectorAll('[data-ex10]').forEach(b=>{const on=p.e.has(+b.dataset.ex10);b.setAttribute('aria-pressed',String(on));b.closest('.ex10').classList.toggle('done10',on)})
+  for(const [k] of TABS){
+   const total=k==='p'?exTotal:mains.filter(el=>el.dataset.group===k).length
+   const done=k==='p'?[...p.e].filter(i=>i<exTotal).length:mains.filter(el=>el.dataset.group===k&&p.s.has(+el.dataset.i)).length
+   main.querySelector('[data-n10="'+k+'"]').textContent=done+'/'+total
+  }
+  const sec=[...p.s].filter(i=>i<mains.length).length,ex=[...p.e].filter(i=>i<exTotal).length
+  const bar=main.querySelector('#pbar10');bar.max=mains.length+exTotal;bar.value=sec+ex
+  main.querySelector('#ptxt10').textContent=sec+'/'+mains.length+' rész elolvasva · '+ex+'/'+exTotal+' gyakorlat kipróbálva'
  }
- buttons.forEach((b,j)=>b.onclick=()=>set(j))
- set(location.hash.split('/')[3]==='deep'?2:location.hash.split('/')[3]==='quick'?0:1)
+ function show(){
+  secs.forEach(el=>{el.hidden=!level(depth)(el);el.classList.toggle('tabhid10',!!el.dataset.group&&el.dataset.group!==tab)})
+  buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===depth)))
+  tabs.forEach(b=>{const on=b.dataset.tab10===tab;b.setAttribute('aria-selected',String(on));b.tabIndex=on?0:-1})
+  root.setAttribute('aria-labelledby','tab10-'+tab)
+  const heads=secs.filter(el=>!el.hidden)
+  toc.querySelector('summary').textContent='Tartalomjegyzék · '+heads.length+' rész'
+  const box=toc.querySelector('div');box.textContent=''
+  heads.forEach((el,i)=>{const h=el.querySelector('h2'),b=document.createElement('button');b.className='choice9';b.textContent=(i+1)+'. '+h.textContent;b.onclick=()=>jump(el);box.append(b)})
+  const shown=secs.filter(el=>!el.hidden&&!el.classList.contains('tabhid10')),w=shown.reduce((n,el)=>n+(el.dataset.i!=null?ch.sections[+el.dataset.i].words:0),0)
+  main.querySelector('#count10').textContent=w.toLocaleString('hu-HU')+' szó · kb. '+Math.max(1,Math.ceil(w/200))+' perc olvasás'
+ }
+ function jump(el){
+  const g=el.dataset.group
+  if(g&&g!==tab){tab=g;show()}
+  const h=el.querySelector('h2');h.focus({preventScroll:true});h.scrollIntoView({block:'start'});window.scrollBy(0,-95)
+ }
+ function setDepth(n){depth=n;note.textContent='';if(n<2&&tab!=='u')tab='u';show()}
+ function setTab(k,focus){
+  note.textContent=''
+  if(k!=='u'&&depth<2){depth=2;note.textContent='A Mélyebben szintre váltottunk, mert ez a rész ott található.'}
+  tab=k;show();if(focus)main.querySelector('#tab10-'+k).focus()
+ }
+ buttons.forEach((b,j)=>b.onclick=()=>setDepth(j))
+ tabs.forEach((b,j)=>{
+  b.onclick=()=>setTab(b.dataset.tab10)
+  b.onkeydown=e=>{
+   const to={ArrowRight:(j+1)%tabs.length,ArrowLeft:(j+tabs.length-1)%tabs.length,Home:0,End:tabs.length-1}[e.key]
+   if(to!=null){e.preventDefault();setTab(tabs[to].dataset.tab10,true)}
+  }
+ })
+ root.addEventListener('click',e=>{
+  const b=e.target.closest('[data-read10],[data-ex10]');if(!b||!root.contains(b))return
+  const kind=b.dataset.read10!=null?'s':'e',i=+(b.dataset.read10??b.dataset.ex10),on=b.getAttribute('aria-pressed')!=='true'
+  // új objektum: a tároló a betöltött napló-objektumot az előző mentéssel hasonlítja össze, helyben módosítva a változás kimaradna
+  state.log={...state.log};setProgress(state.log,slug,kind,i,on);paint();save?.()
+ })
+ main.querySelector('#resume10').onclick=()=>{
+  const p=readProgress(state?.log,slug),next=mains.find(el=>!el.hidden&&!p.s.has(+el.dataset.i))
+  if(next){note.textContent='';jump(next)}else note.textContent='A most megnyitható részek mind elolvasva. A Mélyebben szinten több rész is van.'
+ }
+ main.querySelector('#print10').onclick=()=>window.print()
+ const part=location.hash.split('/'),at=/^s(\d+)$/.exec(part[4]||'')
+ const start=part[3]==='deep'||part[3]==='life'||part[3]==='practice'?2:part[3]==='quick'?0:1
+ depth=start;tab=part[3]==='life'?'l':part[3]==='practice'?'p':'u'
+ paint();show()
+ // a router a render végén a főelemre fókuszál és a tetejére görget: az ugrás ez után fut
+ if(at&&mains[+at[1]]){depth=2;show();setTimeout(()=>{if(root.isConnected)jump(mains[+at[1]])},60)}
 }
 // Az olvasó kiegészítő szövegei a kérdőív-olvasmányból: [szakaszindex, felirat, bekezdések]. Tiszta függvény, az audit is ezt használja.
 export function readingAdds9(book,id,key){
@@ -184,8 +254,8 @@ export function readingAdds9(book,id,key){
  }
  return out
 }
-function enrich9(main,id,key,history){
- if(hasChapter(id+'.'+key))return bindMd9(main,id,key,history)
+function enrich9(main,id,key,history,state,save){
+ if(hasChapter(id+'.'+key)&&isChapterLoaded(id+'.'+key))return bindMd9(main,id,key,history,state,save)
  const target=main.querySelector('.reader9')
  if(!target)return
  target.insertAdjacentHTML('beforebegin',personal10(history,id,key))
@@ -195,7 +265,7 @@ function enrich9(main,id,key,history){
  const sections=target.querySelectorAll('details')
  for(const [i,title,lines] of readingAdds9(book,id,key))sections[i].insertAdjacentHTML('beforeend','<small>'+title+'</small>'+lines.map(x=>'<p>'+e9(x)+'</p>').join(''))
  recount()
- }).catch(()=>{target.insertAdjacentHTML('afterbegin','<p>A kiegészítő olvasmány nem töltődött be. Próbáld meg újra online.</p>')})
+ }).catch(()=>{target.insertAdjacentHTML('afterbegin',stateView('packMissing'))})
 }
 
 
@@ -254,8 +324,18 @@ function bind10(main,id,key,target){
  return count
 }
 
-function library10(main){
- main.innerHTML=nav9()+heading9('OLVASÓ · 248 FEJEZET','Pszichológiai olvasó','Válassz témát kitöltés nélkül. Minden fejezetben külön jelölést kap a skála, a kérdőív és a tágabb témakör.')+'<section class="sheet9"><label>Keresés a címekben és a bevezetőkben<input id="filter10" type="search" placeholder="Például érzelmi depriváció"></label><p role="status" id="matches10"></p><div id="list10"></div></section>'
+function library10(main,state){
+ const sum=progressSummary(state?.log),prog=new Map(sum.rows.map(r=>[r.slug,r]))
+ const label=slug=>{const [a,b]=slug.split('.');return scaleLabels[a]?.[b]||slug}
+ const href=slug=>'#chapter9/'+slug.split('.').join('/')
+ const mark=slug=>{const r=prog.get(slug);const ch=getChapter(slug);return r?' <small class="rdn10">'+r.s.size+(ch?'/'+ch.sections.length:' rész')+'</small>':''}
+ const last=sum.last&&hasChapter(sum.last)?'<section class="sheet9 cont10"><small>FOLYTATÁS</small><p>'+'<a class="pill9" href="'+href(sum.last)+'">'+e9(label(sum.last))+' ↗</a>'+mark(sum.last)+'</p></section>':''
+ const paths='<section class="sheet9 paths10"><small>HOL KEZDJEM?</small><h2>Hat útvonal</h2><p>Szerkesztői javaslat a témák közötti eligazodáshoz. A sorrend nem kötelező, és nem kezelési ajánlás.</p><div class="split9">'+PATHS.map(([pid,title,blurb,slugs])=>{
+  const have=slugs.filter(hasChapter),started=have.filter(x=>prog.has(x)).length
+  return '<details class="result9" data-path10="'+e9(pid)+'"><summary>'+e9(title)+' <small class="rdn10">'+started+'/'+have.length+'</small></summary><p>'+e9(blurb)+'</p><ol class="path10">'+have.map(x=>'<li><a class="pill9" href="'+href(x)+'">'+e9(label(x))+' ↗</a>'+mark(x)+'</li>').join('')+'</ol></details>'
+ }).join('')+'</div></section>'
+ main.innerHTML=nav9()+heading9('OLVASÓ · 255 FEJEZET','Pszichológiai olvasó','Válassz témát kitöltés nélkül. Minden fejezetben külön jelölést kap a skála, a kérdőív és a tágabb témakör.')+last+paths+'<section class="sheet9"><label>Keresés a címekben és a bevezetőkben<input id="filter10" type="search" placeholder="Például érzelmi depriváció"></label><p role="status" id="matches10"></p><div id="list10"></div></section>'+
+ '<section class="sheet9 ft10box"><label>Keresés a fejezetek teljes szövegében<input id="fulltext10" type="search" placeholder="Például rágódás"></label><p><small>Helyben keres, hálózat nélkül is. Minden szónak ugyanabban a részben kell szerepelnie.</small></p><p role="status" id="ftcount10"></p><ul id="ftres10" class="ftres10"></ul></section>'
  const norm=v=>v.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
  function display(){
  const words=norm(main.querySelector('#filter10').value).split(/\s+/)
@@ -263,11 +343,33 @@ function library10(main){
  main.querySelector('#list10').innerHTML=Object.entries(scaleLabels).map(([id,labels])=>{
  const cards=Object.entries(labels).filter(([k,label])=>words.every(w=>norm(label+' '+id+' '+catalog[id].n+' '+essays10[id+'.'+k]).includes(w)))
  total+=cards.length
- return cards.length?'<details class="result9" '+(words[0]?'open':'')+'><summary>'+e9(catalog[id].n)+' · '+cards.length+'</summary>'+cards.map(([k,label])=>link9('chapter9/'+id+'/'+k,label)).join('')+'</details>':''
+ return cards.length?'<details class="result9" '+(words[0]?'open':'')+'><summary>'+e9(catalog[id].n)+' · '+cards.length+'</summary>'+cards.map(([k,label])=>link9('chapter9/'+id+'/'+k,label)+(hasChapter(id+'.'+k)?mark(id+'.'+k):'')).join('')+'</details>':''
  }).join('')
  main.querySelector('#matches10').textContent=total+' fejezet'
  }
  main.querySelector('#filter10').oninput=display;display()
+ // teljes szövegű keresés: az index az első kereséskor készül, az éppen beállított nyelvű fejezetekből
+ let index=null,timer
+ const box=main.querySelector('#fulltext10'),out=main.querySelector('#ftres10'),cnt=main.querySelector('#ftcount10')
+ let token=0
+ async function run(){
+  const ws=queryWords(box.value),mine=++token
+  if(!ws.length){out.textContent='';cnt.textContent='';return}
+  if(!index){
+   // a fejezetek lusta csomagokban vannak: az első kereséskor mind betöltődik (offline a service worker előre töltött csomagjaiból)
+   cnt.textContent='Keresési jegyzék készítése…'
+   try{await Promise.all(chapterSlugs().map(loadChapter))}catch{cnt.textContent='A fejezetek nem töltődtek be. Ellenőrizd a kapcsolatot.';return}
+   index=buildIndex(Object.fromEntries(chapterSlugs().map(x=>[x,getChapter(x)])))
+  }
+  if(mine!==token)return
+  const res=searchIndex(index,box.value,25)
+  cnt.textContent=res.length?res.length+' fejezet':'Nincs találat.'
+  out.innerHTML=res.map(r=>{
+   const [pre,hit,post]=snippet(r.text,r.at,ws[0].length)
+   return '<li class="ft10"><a href="'+href(r.slug)+'/deep/s'+r.i+'">'+e9(label(r.slug))+' ↗</a> <small>'+e9(r.h)+'</small><p>'+e9(pre)+'<mark>'+e9(hit)+'</mark>'+e9(post)+'</p></li>'
+  }).join('')
+ }
+ box.oninput=()=>{clearTimeout(timer);timer=setTimeout(run,150)}
 }
 export function personal10(history,id,key){
  const rows=history.filter(r=>r.id===id&&Object.hasOwn(r.d||{},key)&&Array.isArray(r.d[key])).sort((a,b)=>b.time-a.time)

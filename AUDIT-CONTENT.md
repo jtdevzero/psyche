@@ -19,19 +19,19 @@
 | „Kész” státuszú fejezet | 0 |
 | Mind a 15 szakaszt tartalmazó fejezet | 255 |
 | Lektorált fejezet (belső vagy szakpszichológus) | 0 |
-| Szószám összesen (egyedi bekezdésekkel) | 500 247 |
-| Ebből nem közös szöveg | 467 651 |
+| Szószám összesen (egyedi bekezdésekkel) | 500 307 |
+| Ebből nem közös szöveg | 467 688 |
 | Közös szöveg aránya az egész oldalon | 7.7% |
 
 | Szint | Skála | Minimumot teljesít | Átl. Röviden | Átl. Részletesen | Átl. Mélyebben | Átl. közös szöveg |
 |---|---:|---:|---:|---:|---:|---:|
-| A (min. 150 / 900 / 3000) | 55 | 55 | 173 | 1256 | 3276 | 7.9% |
+| A (min. 150 / 900 / 3000) | 55 | 55 | 173 | 1256 | 3277 | 7.9% |
 | B (min. 120 / 500 / 1200) | 165 | 165 | 132 | 773 | 1636 | 7.5% |
 | C (min. 80 / 300 / –) | 35 | 35 | 109 | 641 | 1435 | 7.5% |
 
 ## Források
 
-Forrásjegyzék: 707 forrás, ebből ellenőrzött: 707. A forrásellenőrzés lefutott.
+Forrásjegyzék: 674 forrás, ebből ellenőrzött: 673. A forrásellenőrzés lefutott.
 
 ## Skálák
 
@@ -41,15 +41,15 @@ Forrásjegyzék: 707 forrás, ebből ellenőrzött: 707. A forrásellenőrzés l
 | Kötődési elkerülés (`ecr.avd`) | ECR-R | A | mintafejezet | nincs | 192 | 1395 | 3182 | 16 | 2943 | 8.9 | 15/15 | 3 | 4 | 7 | igen | 2026-12-15 |
 | Sebezhető gyermek (`smi.vuln`) | SMI | A | mintafejezet | nincs | 169 | 1580 | 3150 | 16 | 2938 | 7.3 | 15/15 | 3 | 4 | 14 | igen | 2026-12-15 |
 | Dühös gyermek (`smi.angry`) | SMI | A | mintafejezet | nincs | 158 | 1718 | 3369 | 17 | 3098 | 8.9 | 15/15 | 3 | 4 | 15 | igen | 2026-12-15 |
-| Impulzív gyermek (`smi.impulsive`) | SMI | A | mintafejezet | nincs | 206 | 1426 | 3227 | 17 | 3046 | 6.5 | 15/15 | 3 | 4 | 10 | igen | 2026-12-15 |
+| Impulzív gyermek (`smi.impulsive`) | SMI | A | mintafejezet | nincs | 206 | 1423 | 3224 | 17 | 3043 | 6.5 | 15/15 | 3 | 4 | 10 | igen | 2026-12-15 |
 | Boldog gyermek (`smi.happy`) | SMI | A | mintafejezet | nincs | 174 | 1481 | 3327 | 17 | 3092 | 7.8 | 15/15 | 3 | 4 | 13 | igen | 2026-12-15 |
-| Alávető (`smi.compliant`) | SMI | A | mintafejezet | nincs | 163 | 1258 | 3353 | 17 | 3119 | 7.7 | 15/15 | 3 | 4 | 12 | igen | 2026-12-15 |
+| Alávető (`smi.compliant`) | SMI | A | mintafejezet | nincs | 163 | 1259 | 3354 | 17 | 3120 | 7.7 | 15/15 | 3 | 4 | 12 | igen | 2026-12-15 |
 | Elszakadó védő (`smi.detached`) | SMI | A | mintafejezet | nincs | 203 | 1336 | 3209 | 17 | 3008 | 7.4 | 15/15 | 3 | 4 | 10 | igen | 2026-12-15 |
 | Elterelő öncsillapító (`smi.soother`) | SMI | A | mintafejezet | nincs | 189 | 1834 | 3697 | 19 | 3446 | 7.7 | 15/15 | 3 | 4 | 12 | igen | 2026-12-15 |
-| Túlkompenzáló önfelfújó (`smi.grandiose`) | SMI | A | mintafejezet | nincs | 178 | 1636 | 3641 | 19 | 3436 | 6.6 | 15/15 | 3 | 4 | 17 | igen | 2026-12-15 |
+| Túlkompenzáló önfelfújó (`smi.grandiose`) | SMI | A | mintafejezet | nincs | 178 | 1632 | 3637 | 19 | 3432 | 6.6 | 15/15 | 3 | 4 | 17 | igen | 2026-12-15 |
 | Támadó (`smi.bully`) | SMI | A | mintafejezet | nincs | 183 | 1778 | 3500 | 18 | 3250 | 8.1 | 15/15 | 3 | 4 | 11 | igen | 2026-12-15 |
 | Büntető szülő (`smi.punitive`) | SMI | A | mintafejezet | nincs | 204 | 1355 | 3433 | 18 | 3157 | 8.8 | 15/15 | 3 | 4 | 10 | igen | 2026-12-15 |
-| Követelő szülő (`smi.demanding`) | SMI | A | mintafejezet | nincs | 163 | 1212 | 3138 | 16 | 2922 | 7.3 | 15/15 | 3 | 4 | 10 | igen | 2026-12-15 |
+| Követelő szülő (`smi.demanding`) | SMI | A | mintafejezet | nincs | 163 | 1217 | 3143 | 16 | 2928 | 7.3 | 15/15 | 3 | 4 | 10 | igen | 2026-12-15 |
 | Egészséges felnőtt (`smi.healthy`) | SMI | A | mintafejezet | nincs | 190 | 1475 | 3046 | 16 | 2812 | 8.9 | 15/15 | 3 | 4 | 12 | igen | 2026-12-15 |
 | Bölcs felnőtt (`smi.wise`) | SMI | A | mintafejezet | nincs | 187 | 1498 | 3528 | 18 | 3324 | 6.6 | 15/15 | 3 | 4 | 12 | igen | 2026-12-15 |
 | TAS-20 összpontszám (`tas.total`) | TAS-20 | C | mintafejezet | nincs | 138 | 670 | 1534 | 8 | 1419 | 9 | 15/15 | 3 | 4 | 6 | igen | 2026-12-15 |
@@ -61,7 +61,7 @@ Forrásjegyzék: 707 forrás, ebből ellenőrzött: 707. A forrásellenőrzés l
 | Szexuális Vágy (`iief.SD`) | IIEF-15 | B | mintafejezet | nincs | 134 | 651 | 1377 | 7 | 1303 | 6.3 | 15/15 | 3 | 4 | 3 | igen | 2026-12-15 |
 | Közösülési Elégedettség (`iief.IS`) | IIEF-15 | B | mintafejezet | nincs | 129 | 643 | 1349 | 7 | 1274 | 6.8 | 15/15 | 3 | 4 | 3 | igen | 2026-12-15 |
 | Általános Elégedettség (`iief.OS`) | IIEF-15 | B | mintafejezet | nincs | 131 | 875 | 1625 | 9 | 1518 | 8.7 | 15/15 | 3 | 4 | 4 | igen | 2026-12-15 |
-| PEDT összpontszám (`pedt.total`) | PEDT | C | mintafejezet | nincs | 134 | 1027 | 2353 | 12 | 2211 | 6.9 | 15/15 | 3 | 4 | 8 | igen | 2026-12-15 |
+| PEDT összpontszám (`pedt.total`) | PEDT | C | mintafejezet | nincs | 134 | 1027 | 2353 | 12 | 2216 | 6.7 | 15/15 | 3 | 4 | 8 | igen | 2026-12-15 |
 | Partneri vágy (`sdi.D`) | SDI-2 | B | mintafejezet | nincs | 131 | 903 | 1655 | 9 | 1539 | 9 | 15/15 | 3 | 4 | 4 | igen | 2026-12-15 |
 | Szóló vágy (`sdi.S`) | SDI-2 | B | mintafejezet | nincs | 125 | 772 | 1439 | 8 | 1347 | 8.2 | 15/15 | 3 | 4 | 3 | igen | 2026-12-15 |
 | DES-II átlag (`des.total`) | DES-II | C | mintafejezet | nincs | 113 | 964 | 2190 | 11 | 2059 | 7.2 | 15/15 | 3 | 4 | 5 | igen | 2026-12-15 |
@@ -103,7 +103,7 @@ Forrásjegyzék: 707 forrás, ebből ellenőrzött: 707. A forrásellenőrzés l
 | Extraverzió (`bf.E`) | Big Five | A | mintafejezet | nincs | 163 | 946 | 3072 | 16 | 2854 | 8.2 | 15/15 | 3 | 4 | 5 | igen | 2026-12-15 |
 | Barátságosság (`bf.A`) | Big Five | A | mintafejezet | nincs | 173 | 909 | 3052 | 16 | 2854 | 7.2 | 15/15 | 3 | 4 | 6 | igen | 2026-12-15 |
 | Neuroticizmus (`bf.N`) | Big Five | A | mintafejezet | nincs | 165 | 909 | 3052 | 16 | 2894 | 6.6 | 15/15 | 3 | 4 | 8 | igen | 2026-12-15 |
-| Kreativitás (`via.creativity`) | VIA-72 | B | mintafejezet | nincs | 130 | 730 | 1547 | 8 | 1440 | 8.5 | 15/15 | 3 | 4 | 5 | igen | 2026-12-15 |
+| Kreativitás (`via.creativity`) | VIA-72 | B | mintafejezet | nincs | 130 | 730 | 1547 | 8 | 1435 | 8.8 | 15/15 | 3 | 4 | 5 | igen | 2026-12-15 |
 | Kíváncsiság (`via.curiosity`) | VIA-72 | B | mintafejezet | nincs | 127 | 697 | 1468 | 8 | 1397 | 6.4 | 15/15 | 3 | 4 | 5 | igen | 2026-12-15 |
 | Ítélőképesség (`via.judgment`) | VIA-72 | B | mintafejezet | nincs | 124 | 702 | 1524 | 8 | 1451 | 6.1 | 15/15 | 3 | 4 | 4 | igen | 2026-12-15 |
 | Tanulás szeretete (`via.learning`) | VIA-72 | B | mintafejezet | nincs | 121 | 668 | 1497 | 8 | 1414 | 6.7 | 15/15 | 3 | 4 | 5 | igen | 2026-12-15 |
@@ -179,18 +179,18 @@ Forrásjegyzék: 707 forrás, ebből ellenőrzött: 707. A forrásellenőrzés l
 | MEQ-pontszám (`meq.total`) | MEQ | C | mintafejezet | nincs | 132 | 699 | 1607 | 9 | 1499 | 7.8 | 15/15 | 3 | 4 | 6 | igen | 2026-12-15 |
 | IPS összpontszám (`ips.total`) | IPS | C | mintafejezet | nincs | 122 | 653 | 1500 | 8 | 1399 | 7.7 | 15/15 | 3 | 4 | 6 | igen | 2026-12-15 |
 | DERS-SF összpontszám (`ders.total`) | DERS-SF | A | mintafejezet | nincs | 167 | 1335 | 3310 | 17 | 3066 | 9.2 | 15/15 | 3 | 4 | 13 | igen | 2026-12-15 |
-| Korlátozott stratégiák (`ders.strat`) | DERS-SF | A | mintafejezet | nincs | 202 | 1383 | 3313 | 17 | 3073 | 8.5 | 15/15 | 3 | 4 | 16 | igen | 2026-12-16 |
-| Érzelmek el nem fogadása (`ders.nonacc`) | DERS-SF | A | mintafejezet | nincs | 196 | 1531 | 3640 | 19 | 3349 | 9.3 | 15/15 | 3 | 4 | 15 | igen | 2026-12-16 |
+| Korlátozott stratégiák (`ders.strat`) | DERS-SF | A | mintafejezet | nincs | 202 | 1387 | 3317 | 17 | 3078 | 8.4 | 15/15 | 3 | 4 | 17 | igen | 2026-12-16 |
+| Érzelmek el nem fogadása (`ders.nonacc`) | DERS-SF | A | mintafejezet | nincs | 196 | 1551 | 3660 | 19 | 3370 | 9.2 | 15/15 | 3 | 4 | 16 | igen | 2026-12-16 |
 | Impulzuskontroll (`ders.impulse`) | DERS-SF | A | mintafejezet | nincs | 170 | 1451 | 3481 | 18 | 3226 | 8.3 | 15/15 | 3 | 4 | 20 | igen | 2026-12-15 |
 | Célirányos működés (`ders.goals`) | DERS-SF | A | mintafejezet | nincs | 164 | 1281 | 3087 | 16 | 2860 | 8.4 | 15/15 | 3 | 4 | 16 | igen | 2026-12-15 |
 | Érzelmi tudatosság hiánya (`ders.aware`) | DERS-SF | A | mintafejezet | nincs | 160 | 1727 | 3530 | 18 | 3311 | 7.3 | 15/15 | 3 | 4 | 18 | igen | 2026-12-15 |
 | Érzelmi tisztánlátás hiánya (`ders.clarity`) | DERS-SF | A | mintafejezet | nincs | 171 | 1561 | 3286 | 17 | 3039 | 8.4 | 15/15 | 3 | 4 | 24 | igen | 2026-12-15 |
-| Önegyüttérzés (átlag) (`scs.total`) | SCS-SF | A | mintafejezet | nincs | 174 | 1727 | 3927 | 20 | 3633 | 9.1 | 15/15 | 3 | 4 | 16 | igen | 2026-12-15 |
-| Önkedvesség (`scs.SK`) | SCS-SF | A | mintafejezet | nincs | 167 | 1370 | 3540 | 18 | 3321 | 7.3 | 15/15 | 3 | 4 | 13 | igen | 2026-12-16 |
+| Önegyüttérzés (átlag) (`scs.total`) | SCS-SF | A | mintafejezet | nincs | 174 | 1741 | 3941 | 20 | 3622 | 9.7 | 15/15 | 3 | 4 | 16 | igen | 2026-12-15 |
+| Önkedvesség (`scs.SK`) | SCS-SF | A | mintafejezet | nincs | 167 | 1374 | 3544 | 18 | 3308 | 7.8 | 15/15 | 3 | 4 | 13 | igen | 2026-12-16 |
 | Önítélkezés (nyers) (`scs.SJ`) | SCS-SF | A | mintafejezet | nincs | 156 | 1384 | 3493 | 18 | 3279 | 7.1 | 15/15 | 3 | 4 | 12 | igen | 2026-12-16 |
 | Közös emberi tapasztalat (`scs.CH`) | SCS-SF | A | mintafejezet | nincs | 155 | 1590 | 3690 | 19 | 3422 | 8.6 | 15/15 | 3 | 4 | 12 | igen | 2026-12-15 |
 | Elszigeteltség (nyers) (`scs.IS`) | SCS-SF | A | mintafejezet | nincs | 170 | 1503 | 3421 | 18 | 3191 | 8.1 | 15/15 | 3 | 4 | 14 | igen | 2026-12-15 |
-| Tudatos jelenlét (`scs.MI`) | SCS-SF | A | mintafejezet | nincs | 215 | 1627 | 3817 | 20 | 3553 | 7.9 | 15/15 | 3 | 4 | 18 | igen | 2026-12-15 |
+| Tudatos jelenlét (`scs.MI`) | SCS-SF | A | mintafejezet | nincs | 215 | 1627 | 3817 | 20 | 3553 | 7.9 | 15/15 | 3 | 4 | 19 | igen | 2026-12-15 |
 | Túlazonosulás (nyers) (`scs.OI`) | SCS-SF | A | mintafejezet | nincs | 173 | 1440 | 3563 | 18 | 3318 | 7.8 | 15/15 | 3 | 4 | 16 | igen | 2026-12-15 |
 | Érzelmi evés (`tfeq.EE`) | TFEQ-R18 | B | mintafejezet | nincs | 123 | 839 | 1791 | 9 | 1657 | 8.8 | 15/15 | 3 | 4 | 10 | igen | 2026-12-15 |
 | Kontrollálatlan evés (`tfeq.UE`) | TFEQ-R18 | B | mintafejezet | nincs | 125 | 832 | 1798 | 9 | 1665 | 8.2 | 15/15 | 3 | 4 | 9 | igen | 2026-12-15 |
@@ -241,7 +241,7 @@ Forrásjegyzék: 707 forrás, ebből ellenőrzött: 707. A forrásellenőrzés l
 | Élettel való elégedettség (SWLS) (`swls.total`) | SWLS | C | mintafejezet | nincs | 83 | 535 | 1231 | 7 | 1130 | 9.2 | 15/15 | 3 | 4 | 3 | igen | 2026-12-15 |
 | Optimizmus (LOT-R) (`lotr.total`) | LOT-R | C | mintafejezet | nincs | 139 | 736 | 1743 | 9 | 1638 | 7.8 | 15/15 | 3 | 4 | 3 | igen | 2026-12-16 |
 | Hála (GQ-6) (`gq6.total`) | GQ-6 | C | mintafejezet | nincs | 127 | 1018 | 2170 | 11 | 1992 | 9 | 15/15 | 3 | 4 | 5 | igen | 2026-12-16 |
-| Autonómia – kielégülés (`bpns.AS`) | BPNSFS | B | mintafejezet | nincs | 146 | 932 | 1957 | 10 | 1828 | 8 | 15/15 | 3 | 4 | 3 | igen | 2026-12-15 |
+| Autonómia – kielégülés (`bpns.AS`) | BPNSFS | B | mintafejezet | nincs | 146 | 932 | 1957 | 10 | 1829 | 8 | 15/15 | 3 | 4 | 3 | igen | 2026-12-15 |
 | Autonómia – frusztráció (`bpns.AF`) | BPNSFS | B | mintafejezet | nincs | 126 | 772 | 1661 | 9 | 1543 | 8.6 | 15/15 | 3 | 4 | 4 | igen | 2026-12-15 |
 | Kapcsolódás – kielégülés (`bpns.RS`) | BPNSFS | B | mintafejezet | nincs | 122 | 766 | 1662 | 9 | 1530 | 9 | 15/15 | 3 | 4 | 3 | igen | 2026-12-15 |
 | Kapcsolódás – frusztráció (`bpns.RF`) | BPNSFS | B | mintafejezet | nincs | 132 | 818 | 1746 | 9 | 1605 | 9.4 | 15/15 | 3 | 4 | 5 | igen | 2026-12-15 |
@@ -266,29 +266,29 @@ Forrásjegyzék: 707 forrás, ebből ellenőrzött: 707. A forrásellenőrzés l
 | SIS2 — Külső gátlás (`sisses.sis2`) | SIS/SES | B | mintafejezet | nincs | 120 | 773 | 1866 | 10 | 1799 | 4.8 | 15/15 | 3 | 4 | 9 | igen | 2026-12-15 |
 | Szorongás (`kotodes.anx`) | Kötődési mélytérkép | A | mintafejezet | nincs | 207 | 1449 | 4305 | 22 | 4047 | 7 | 15/15 | 3 | 4 | 10 | igen | 2026-12-15 |
 | Elkerülés (`kotodes.avo`) | Kötődési mélytérkép | A | mintafejezet | nincs | 185 | 1236 | 3594 | 18 | 3328 | 8.2 | 15/15 | 3 | 4 | 10 | igen | 2026-12-15 |
-| Érzelmi Depriváció (`ysq.ed`) | YSQ-L | A | mintafejezet | nincs | 158 | 1069 | 3179 | 16 | 3016 | 5.9 | 15/15 | 3 | 4 | 8 | igen | 2026-12-14 |
-| Elhagyatottság / Instabilitás (`ysq.ab`) | YSQ-L | A | mintafejezet | nincs | 167 | 1040 | 3002 | 16 | 2767 | 8.5 | 15/15 | 3 | 4 | 8 | igen | 2026-12-15 |
-| Bizalmatlanság / Abúzus (`ysq.ma`) | YSQ-L | A | mintafejezet | nincs | 153 | 957 | 3025 | 16 | 2795 | 8.2 | 15/15 | 3 | 4 | 8 | igen | 2026-12-15 |
-| Társas Izoláció (`ysq.si`) | YSQ-L | A | mintafejezet | nincs | 156 | 1012 | 3011 | 16 | 2774 | 8.6 | 15/15 | 3 | 4 | 10 | igen | 2026-12-15 |
-| Fogyatékosság / Szégyen (`ysq.ds`) | YSQ-L | A | mintafejezet | nincs | 152 | 1075 | 3027 | 16 | 2786 | 8.8 | 15/15 | 3 | 4 | 9 | igen | 2026-12-15 |
-| Társas Nemkívánatosság (`ysq.su`) | YSQ-L | A | mintafejezet | nincs | 167 | 937 | 3156 | 16 | 2928 | 7.9 | 15/15 | 3 | 4 | 7 | igen | 2026-12-14 |
+| Érzelmi Depriváció (`ysq.ed`) | YSQ-L | A | mintafejezet | nincs | 158 | 1069 | 3183 | 16 | 3020 | 5.9 | 15/15 | 3 | 4 | 8 | igen | 2026-12-14 |
+| Elhagyatottság / Instabilitás (`ysq.ab`) | YSQ-L | A | mintafejezet | nincs | 167 | 1040 | 3002 | 16 | 2767 | 8.5 | 15/15 | 3 | 4 | 9 | igen | 2026-12-15 |
+| Bizalmatlanság / Abúzus (`ysq.ma`) | YSQ-L | A | mintafejezet | nincs | 153 | 954 | 3022 | 16 | 2792 | 8.2 | 15/15 | 3 | 4 | 8 | igen | 2026-12-15 |
+| Társas Izoláció (`ysq.si`) | YSQ-L | A | mintafejezet | nincs | 156 | 1018 | 3017 | 16 | 2784 | 8.4 | 15/15 | 3 | 4 | 10 | igen | 2026-12-15 |
+| Fogyatékosság / Szégyen (`ysq.ds`) | YSQ-L | A | mintafejezet | nincs | 152 | 1075 | 3027 | 16 | 2785 | 8.8 | 15/15 | 3 | 4 | 9 | igen | 2026-12-15 |
+| Társas Nemkívánatosság (`ysq.su`) | YSQ-L | A | mintafejezet | nincs | 167 | 937 | 3156 | 16 | 2929 | 7.9 | 15/15 | 3 | 4 | 7 | igen | 2026-12-14 |
 | Teljesítmény Kudarc (`ysq.fa`) | YSQ-L | A | mintafejezet | nincs | 165 | 984 | 3022 | 16 | 2796 | 7.9 | 15/15 | 3 | 4 | 5 | igen | 2026-12-15 |
 | Funkcionális Függőség (`ysq.di`) | YSQ-L | A | mintafejezet | nincs | 155 | 939 | 3016 | 16 | 2798 | 7.6 | 15/15 | 3 | 4 | 4 | igen | 2026-12-14 |
 | Sérülékenység (`ysq.vh`) | YSQ-L | A | mintafejezet | nincs | 150 | 978 | 3128 | 16 | 2905 | 7.6 | 15/15 | 3 | 4 | 5 | igen | 2026-12-14 |
-| Behálózottság (`ysq.em`) | YSQ-L | A | mintafejezet | nincs | 174 | 950 | 3043 | 16 | 2845 | 7 | 15/15 | 3 | 4 | 6 | igen | 2026-12-14 |
+| Behálózottság (`ysq.em`) | YSQ-L | A | mintafejezet | nincs | 174 | 959 | 3052 | 16 | 2855 | 6.9 | 15/15 | 3 | 4 | 6 | igen | 2026-12-14 |
 | Leigázottság (`ysq.sb`) | YSQ-L | A | mintafejezet | nincs | 156 | 976 | 3102 | 16 | 2869 | 8.2 | 15/15 | 3 | 4 | 6 | igen | 2026-12-15 |
-| Önfeláldozás (`ysq.ss`) | YSQ-L | A | mintafejezet | nincs | 175 | 971 | 3060 | 16 | 2846 | 7.4 | 15/15 | 3 | 4 | 4 | igen | 2026-12-15 |
+| Önfeláldozás (`ysq.ss`) | YSQ-L | A | mintafejezet | nincs | 175 | 970 | 3059 | 16 | 2845 | 7.4 | 15/15 | 3 | 4 | 4 | igen | 2026-12-15 |
 | Érzelmi Gátoltság (`ysq.ei`) | YSQ-L | A | mintafejezet | nincs | 155 | 916 | 3001 | 16 | 2742 | 9.4 | 15/15 | 3 | 4 | 5 | igen | 2026-12-15 |
-| Könyörtelen Mércék (`ysq.us`) | YSQ-L | A | mintafejezet | nincs | 158 | 994 | 3041 | 16 | 2849 | 6.9 | 15/15 | 3 | 4 | 5 | igen | 2026-12-15 |
+| Könyörtelen Mércék (`ysq.us`) | YSQ-L | A | mintafejezet | nincs | 158 | 994 | 3045 | 16 | 2858 | 6.7 | 15/15 | 3 | 4 | 5 | igen | 2026-12-15 |
 | Feljogosítottság (`ysq.et`) | YSQ-L | A | mintafejezet | nincs | 192 | 944 | 3000 | 15 | 2749 | 8.9 | 15/15 | 3 | 4 | 4 | igen | 2026-12-15 |
-| Elégtelen Önkontroll (`ysq.is`) | YSQ-L | A | mintafejezet | nincs | 156 | 916 | 3005 | 16 | 2770 | 8.6 | 15/15 | 3 | 4 | 6 | igen | 2026-12-14 |
+| Elégtelen Önkontroll (`ysq.is`) | YSQ-L | A | mintafejezet | nincs | 156 | 916 | 3005 | 16 | 2775 | 8.4 | 15/15 | 3 | 4 | 6 | igen | 2026-12-14 |
 | Elismerés Keresése (`ysq.as`) | YSQ-L | A | mintafejezet | nincs | 161 | 960 | 3063 | 16 | 2837 | 8.2 | 15/15 | 3 | 4 | 5 | igen | 2026-12-15 |
 | Negativizmus (`ysq.np`) | YSQ-L | A | mintafejezet | nincs | 175 | 983 | 3073 | 16 | 2858 | 7.8 | 15/15 | 3 | 4 | 4 | igen | 2026-12-15 |
 | Büntető Készenlét (`ysq.pu`) | YSQ-L | A | mintafejezet | nincs | 177 | 915 | 3099 | 16 | 2869 | 8.3 | 15/15 | 3 | 4 | 5 | igen | 2026-12-14 |
-| Észlelt társas támogatás (MSPSS) (`mspss.total`) | MSPSS | C | mintafejezet | nincs | 86 | 420 | 850 | 5 | 798 | 7.6 | 15/15 | 3 | 4 | 7 | igen | 2026-12-14 |
-| Jelentős másik (`mspss.SO`) | MSPSS | B | mintafejezet | nincs | 132 | 663 | 1269 | 7 | 1176 | 8.3 | 15/15 | 3 | 4 | 8 | igen | 2026-12-14 |
-| Család (`mspss.FA`) | MSPSS | B | mintafejezet | nincs | 143 | 597 | 1237 | 7 | 1157 | 8.1 | 15/15 | 3 | 4 | 8 | igen | 2026-12-14 |
-| Barátok (`mspss.FR`) | MSPSS | B | mintafejezet | nincs | 130 | 572 | 1213 | 7 | 1162 | 5.9 | 15/15 | 3 | 4 | 8 | igen | 2026-12-14 |
-| Párkapcsolati elégedettség (CSI-4) (`csi.total`) | CSI-4 | C | mintafejezet | nincs | 92 | 568 | 1079 | 6 | 1046 | 4.5 | 15/15 | 3 | 4 | 9 | igen | 2026-12-14 |
-| Munka → család konfliktus (`wfc.WIF`) | WIF/FIW | B | mintafejezet | nincs | 125 | 616 | 1254 | 7 | 1181 | 7.1 | 15/15 | 3 | 4 | 11 | igen | 2026-12-14 |
-| Család → munka konfliktus (`wfc.FIW`) | WIF/FIW | B | mintafejezet | nincs | 149 | 521 | 1216 | 7 | 1152 | 6.9 | 15/15 | 3 | 4 | 9 | igen | 2026-12-14 |
+| Észlelt társas támogatás (MSPSS) (`mspss.total`) | MSPSS | C | mintafejezet | nincs | 86 | 420 | 850 | 5 | 798 | 7.6 | 15/15 | 3 | 4 | 7 | igen | 2026-12-16 |
+| Jelentős másik (`mspss.SO`) | MSPSS | B | mintafejezet | nincs | 132 | 663 | 1269 | 7 | 1176 | 8.3 | 15/15 | 3 | 4 | 8 | igen | 2026-12-16 |
+| Család (`mspss.FA`) | MSPSS | B | mintafejezet | nincs | 143 | 597 | 1237 | 7 | 1157 | 8.1 | 15/15 | 3 | 4 | 8 | igen | 2026-12-16 |
+| Barátok (`mspss.FR`) | MSPSS | B | mintafejezet | nincs | 130 | 572 | 1213 | 7 | 1162 | 5.9 | 15/15 | 3 | 4 | 8 | igen | 2026-12-16 |
+| Párkapcsolati elégedettség (CSI-4) (`csi.total`) | CSI-4 | C | mintafejezet | nincs | 92 | 568 | 1079 | 6 | 1046 | 4.5 | 15/15 | 3 | 4 | 9 | igen | 2026-12-16 |
+| Munka → család konfliktus (`wfc.WIF`) | WIF/FIW | B | mintafejezet | nincs | 125 | 616 | 1254 | 7 | 1181 | 7.1 | 15/15 | 3 | 4 | 11 | igen | 2026-12-16 |
+| Család → munka konfliktus (`wfc.FIW`) | WIF/FIW | B | mintafejezet | nincs | 149 | 521 | 1216 | 7 | 1152 | 6.9 | 15/15 | 3 | 4 | 9 | igen | 2026-12-16 |

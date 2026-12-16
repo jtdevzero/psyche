@@ -93,7 +93,7 @@ export function content8({main,view,id,key,state,save}){
   };return
  }
  const list=index8()
- main.innerHTML=top+'<section class="pane"><small>PSYCHE / 08</small><h1>Pszichológiai enciklopédia</h1><p>94 fogalom, 59 kérdőív és 248 skála. Kitöltés nélkül is olvasható.</p><div class="search8"><label>Keresés<input type="search" placeholder="pl. megküzdés, bizalom, YSQ"></label><label>Típus<select><option value="">Mindegyik</option><option>Fogalom</option><option>Kérdőív</option><option>Skála</option></select></label></div><p role="status" id="count8"></p><div id="hits8" class="grid"></div><button id="more8">További találatok</button></section>'
+ main.innerHTML=top+'<section class="pane"><small>PSYCHE / 08</small><h1>Pszichológiai enciklopédia</h1><p>94 fogalom, 62 kérdőív és 255 skála. Kitöltés nélkül is olvasható.</p><div class="search8"><label>Keresés<input type="search" placeholder="pl. megküzdés, bizalom, YSQ"></label><label>Típus<select><option value="">Mindegyik</option><option value="Fogalom">Fogalom</option><option value="Kérdőív">Kérdőív</option><option value="Skála">Skála</option></select></label></div><p role="status" id="count8"></p><div id="hits8" class="grid"></div><button id="more8">További találatok</button></section>'
  let limit=24
  function render(){
   const terms=fold8(q('input').value).split(/\s+/).filter(Boolean),type=q('select').value

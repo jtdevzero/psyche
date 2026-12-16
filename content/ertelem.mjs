@@ -122,8 +122,8 @@ makeTest({
     {s:'FA',t:'A családom hajlandó segíteni, ha döntést kell hoznom.'},
     {s:'FR',t:'Beszélhetek a problémáimról a barátaimmal.'}]}],
   score(R){const o={total:H.r2(R.allMean())};Object.keys(C).forEach(k=>o[k]=H.r2(R.mean(k)));return o;},
-  sum(s){const k=Object.keys(C).sort((a,b)=>s[b]-s[a]),even=s[k[0]]-s[k[2]]<0.5;
-    return {h:even?'Kiegyenlített támogatási források':'Legerősebb észlelt forrás: '+C[k[0]].name,d:Object.assign({total:['Észlelt társas támogatás (MSPSS)',s.total,1,7]},Object.fromEntries(Object.keys(C).map(x=>[x,[C[x].name,s[x],1,7]])))};},
+  sum(s){
+    return {h:'Észlelt támogatás: három forrás külön átlaggal',d:Object.assign({total:['Észlelt társas támogatás (MSPSS)',s.total,1,7]},Object.fromEntries(Object.keys(C).map(x=>[x,[C[x].name,s[x],1,7]])))};},
 });
 })();
 

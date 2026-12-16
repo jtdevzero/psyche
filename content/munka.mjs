@@ -120,8 +120,8 @@ makeTest({
     {s:'FIW',t:'Az otthoni életem akadályozza a munkahelyi kötelességeimet, például a pontos beérkezést, a napi feladatok elvégzését vagy a túlórát.'},
     {s:'FIW',t:'A családi feszültség akadályozza, hogy jól végezzem a munkámat.'}]}],
   score(R){return {WIF:H.r2(R.mean('WIF')),FIW:H.r2(R.mean('FIW'))};},
-  sum(s){const diff=s.WIF-s.FIW,h=Math.abs(diff)<0.5?'Kiegyenlített irányok':diff>0?'A munka → család irány a hangsúlyosabb':'A család → munka irány a hangsúlyosabb';
-    return {h,d:Object.fromEntries(Object.keys(C).map(k=>[k,[C[k].name,s[k],1,7]]))};},
+  sum(s){
+    return {h:'Munka–család konfliktus: a két irány külön átlaga',d:Object.fromEntries(Object.keys(C).map(k=>[k,[C[k].name,s[k],1,7]]))};},
 });
 })();
 

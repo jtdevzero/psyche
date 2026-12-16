@@ -138,7 +138,7 @@ Leggyakrabban értékelési helyzetben jelentkezik: vizsga, munkahelyi átadás,
 
 A fenntartó kör: a hajtás átmenetileg jó eredményt hoz, az eredmény viszont megerősíti, hogy a mérce „működik”. Az ára a kimerültség, a kapcsolatok elhanyagolása és az öröm csökkenése, és ezekre a séma újabb hajtással válaszol.
 
-[kutatás] Egy 2024-es metaanalízis (83 cikk, 32 304 felnőtt résztvevő) szerint az önértékeléssel a perfekcionista aggodalmak mérsékelt negatív összefüggést mutattak (r = –0,42), a törekvések viszont elhanyagolhatóan kicsi pozitívat (r = 0,06). Ez azt jelzi, hogy a magas cél önmagában nem árt: az árt, ha az önbecsülésed a cél eléréséhez kötődik, és minden hiba fenyegetésnek számít.
+[kutatás] Egy 2024-es metaanalízis (83 cikk, 32 304 felnőtt résztvevő) szerint az önértékeléssel a perfekcionista aggodalmak mérsékelt negatív összefüggést mutattak (r = –0,42), a törekvések viszont elhanyagolhatóan kicsi pozitívat (r = 0,06). Ez arra utal, hogy a törekvések önmagukban nem jártak alacsonyabb önértékeléssel; a gond inkább ott van, ha az önbecsülésed a cél eléréséhez kötődik, és minden hiba fenyegetésnek számít.
 
 ## Életterületek
 
@@ -296,6 +296,6 @@ Jegyezz fel egy mondatot, amit a belső kritikusod mond, mellé egy másikat, am
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet három 2024–2026-os áttekintésre épül: a perfekcionista énbemutatás és a pszichés tünetek kapcsolatáról (30 vizsgálat), a perfekcionizmus idő szerinti változásáról (307 minta) és a perfekcionizmus és az önértékelés összefüggéséről (83 cikk). Mindhárom csoportszintű adat, nagyrészt főiskolás vagy egyetemista mintával, és az okok irányát nem döntik el. A magyar populációra való érvényességük nem ismert.
+[kutatás] A fejezet három 2024–2026-os áttekintésre épül: a perfekcionista énbemutatás és a pszichés tünetek kapcsolatáról (30 vizsgálat), a perfekcionizmus idő szerinti változásáról (307 minta) és a perfekcionizmus és az önértékelés összefüggéséről (83 cikk). Mindhárom csoportszintű adat, részben főiskolás vagy egyetemista mintával, és az okok irányát nem döntik el. A magyar populációra való érvényességük nem ismert.
 
 Még egy figyelmeztetés: a fordítás saját munka, lektor nem látta, a sávok az oldal beosztásai, diagnózis nincs. Ha a hajtás mellett hosszan tartó kimerültség, kilátástalanság vagy önsértő gondolat is jelen van, fordulj háziorvoshoz, pszichológushoz vagy megbízható emberhez. A Lelki Elsősegély Telefonszolgálat (116-123) éjjel-nappal hívható; azonnali veszélyben a 112.
