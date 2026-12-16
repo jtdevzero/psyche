@@ -827,10 +827,10 @@
    }
   },
   {
-   "sha": "a9e4620",
+   "sha": "033ebc5",
    "date": "2026-12-16",
-   "version": "10.29",
-   "title": "10.29 Regressziós tesztek: pontozási aranyteszt, sávhatárok, krízismátrix",
+   "version": "10.18",
+   "title": "10.18 Olvasó: fülek, haladásjelző, gyakorlatkártyák, buborékok, rétegjelvények, útvonalak, teljes szövegű keresés",
    "scales": 248,
    "tiers": {
     "A": {
@@ -872,20 +872,20 @@
     "en": {
      "chapters": 248,
      "tests": 59,
-     "uiKeys": 2174
+     "uiKeys": 2218
     },
     "de": {
      "chapters": 248,
      "tests": 59,
-     "uiKeys": 2174
+     "uiKeys": 2218
     }
    }
   },
   {
-   "sha": "4c7cd6d",
+   "sha": "ce799de",
    "date": "2026-12-16",
-   "version": "10.29",
-   "title": "Merge main into feat/10.29-tesztek-pontozas; crisis block in printable report; crisis-matrix test follows report-book module",
+   "version": "10.18",
+   "title": "Merge origin/main into feat/10.18-olvaso (10.21 lusta betöltés, 10.20, 10.31)",
    "scales": 248,
    "tiers": {
     "A": {
@@ -909,8 +909,8 @@
    },
    "meetMinimum": 248,
    "coveragePct": 100,
-   "totalWords": 492172,
-   "uniqueWords": 460154,
+   "totalWords": 492148,
+   "uniqueWords": 460132,
    "sharedPctSite": 7.7,
    "ready": 0,
    "sectionsFull": 248,
@@ -927,26 +927,26 @@
     "en": {
      "chapters": 248,
      "tests": 59,
-     "uiKeys": 2249
+     "uiKeys": 2296
     },
     "de": {
      "chapters": 248,
      "tests": 59,
-     "uiKeys": 2249
+     "uiKeys": 2296
     }
    }
   },
   {
-   "sha": "7781dde",
+   "sha": "328e4c2",
    "date": "2026-12-16",
-   "version": "7781dde",
-   "title": "stamp-sw: cache name after report-book change",
+   "version": "10.18",
+   "title": "Merge main into feat/10.18-olvaso; reader browser test uses the shared test server (language prefetch 404 flake)",
    "scales": 248,
    "tiers": {
     "A": {
      "scales": 55,
      "meetMinimum": 55,
-     "avgDeep": 3276,
+     "avgDeep": 3277,
      "avgShared": 7.9
     },
     "B": {
@@ -964,8 +964,8 @@
    },
    "meetMinimum": 248,
    "coveragePct": 100,
-   "totalWords": 492172,
-   "uniqueWords": 460154,
+   "totalWords": 492189,
+   "uniqueWords": 460130,
    "sharedPctSite": 7.7,
    "ready": 0,
    "sectionsFull": 248,
@@ -982,12 +982,12 @@
     "en": {
      "chapters": 248,
      "tests": 59,
-     "uiKeys": 2249
+     "uiKeys": 2296
     },
     "de": {
      "chapters": 248,
      "tests": 59,
-     "uiKeys": 2249
+     "uiKeys": 2296
     }
    }
   }
@@ -1035,12 +1035,12 @@
    "en": {
     "chapters": 248,
     "tests": 59,
-    "uiKeys": 2249
+    "uiKeys": 2296
    },
    "de": {
     "chapters": 248,
     "tests": 59,
-    "uiKeys": 2249
+    "uiKeys": 2296
    }
   }
  }
