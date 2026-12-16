@@ -16,6 +16,14 @@ A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnapló
 - **Nem változott:** küszöbök (a DES-II tulajdonosi döntés, forrás kell), pontozás, mentésformátum.
 - **Tesztek:** `tests/crisis-matrix-test.mjs` (terapeuta-összefoglaló „régi jelzés + újabb ártalmatlan eredmények” eset, nézetek), új `tests/browser-crisis-views-test.mjs` (CI-ban).
 
+## 10.44 – Fordítás: eredményoldal-szövegek, második félidő (2026-12-16)
+
+- **Eredményoldal-szótár (en/de):** 21 további kérdőív eredmény-, előnézet- és profiloldalának szövege lefordítva: ASRS, BFNE-II, BSCS, DERS-SF, ECR-R, Fisher-temperamentum, GQ-6, IIEF-15, IPS, Kötődési mélytérkép, Szeretetnyelvek, MEQ, NSSS, PEDT, PVQ-21, SAQ, SCS-SF, SIS/SES, SSSS, TFEQ-R18, UWES-9 (ABC-sorrendben a hiányzók páratlan indexű fele; a páros felet párhuzamosan egy másik ág fordítja). Lefedettség: eredményoldal teljes 16/59 → 37/59 kérdőív; en és de szótár 3277/4278 szöveg (806 új en, 804 új de kulcs; 2 de kulcs már megvolt).
+- **Módszer:** a kérdőív- és skálanevek, a „Gondold végig”, „Mire ne használd?”, „Az új cél…” és az idősoros mondatszerkezetek a meglévő en/de szótárból és a felületi szótárból (`ui.json`) jöttek; csak az új szövegek (kérdések, sávnevek, magyarázatok, sortört címkerészek) készültek új fordítással. A kulcsok magyar sorrendben, JSON-szótárként kerültek a `results.json` fájlokba, csak hozzáadás történt.
+- **Változatlan:** pontozás, sávhatárok, krízisblokk (116-123, 112, kétnyelvű, kódban), HTML-címkék, `{n}` helyőrzők és számformátum. Új futásidejű kód nincs; a szótár lustán töltődik, a főcsomag nem változott.
+- **Gépi támogatású fordítás, anyanyelvi átnézés nincs.** Ismert következetlenségek, amelyek a meglévő szótár nevei és a fejezetcímek közti különbségből jönnek, átnézésre várnak: az UWES alskálái (Lendület/Elkötelezettség: „Drive”/„Commitment” a szótárban, „Vigor”/„Dedication” a fejezetcímekben), a Fisher-típusok („Controlling”/„Mediator” a szótárban, „Director”/„Negotiator” a fejezetekben), a TFEQ „kognitív visszafogás” német alakja („Restriktion” és „Zurückhaltung” egyaránt szerepel).
+- **Tesztek:** `tests/result-i18n-test.mjs`, `tests/browser-result-i18n-test.mjs` (a 37 teljes kérdőív en/de oldalain nincs magyar maradék), `tools/i18n-check.mjs --strict`.
+
 ## 10.45 – Fordítás: az esszék vége, en és de (2026-12-16)
 
 - `content/i18n/{en,de}/prose/essays.json`: a hiányzó 94 szöveg lefordítva (3114 szó nyelvenként); az esszék csoport 379/379 szöveg, 10 692/10 692 szó (`node tools/i18n-prose-check.mjs --strict`). Ide tartozik a három hosszú esszé (story10, abandonment10, trust10) hátralévő része is; a tudástár-fájlokban (`kb/`) ma már nincs magyar maradék (413/413 szócikk, 0 hiba).
