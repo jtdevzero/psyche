@@ -2592,5 +2592,20 @@
  "Általában, a jelenlegi kapcsolataid alapján.": "Allgemein, auf Grundlage deiner aktuellen Beziehungen.",
  "Általában, a jelenlegi munkád alapján.": "Allgemein, auf Grundlage deiner aktuellen Arbeit.",
  "Észlelt társas támogatás (MSPSS) ↗": "Wahrgenommene soziale Unterstützung (MSPSS) ↗",
- "Önbevallás; az okot (munkaidő, hozzáállás, családi helyzet) nem különíti el. Nem azonos a Carlson-féle skálával.": "Selbstauskunft; die Ursache (Arbeitszeit, Einstellung, Familiensituation) trennt sie nicht. Sie ist nicht identisch mit der Carlson-Skala."
+ "Önbevallás; az okot (munkaidő, hozzáállás, családi helyzet) nem különíti el. Nem azonos a Carlson-féle skálával.": "Selbstauskunft; die Ursache (Arbeitszeit, Einstellung, Familiensituation) trennt sie nicht. Sie ist nicht identisch mit der Carlson-Skala.",
+ "Olvashatóság": "Lesbarkeit",
+ "Betűméret, sorköz és kontraszt. Csak ezen az eszközön érvényes, nem kerül a mentésbe.": "Schriftgröße, Zeilenabstand und Kontrast. Gilt nur auf diesem Gerät und ist nicht Teil der Sicherung.",
+ "Betűméret": "Schriftgröße",
+ "Sorköz": "Zeilenabstand",
+ "Nagy kontraszt": "Hoher Kontrast",
+ "Normál": "Normal",
+ "Tágas": "Weit",
+ "Nagyon tágas": "Sehr weit",
+ "Rendszer szerint": "Wie System",
+ "Be": "An",
+ "Ki": "Aus",
+ "Alapértékek": "Standardwerte",
+ "100%": "100%",
+ "115%": "115%",
+ "130%": "130%"
 }

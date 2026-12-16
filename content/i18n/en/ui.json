@@ -2592,5 +2592,20 @@
  "Általában, a jelenlegi kapcsolataid alapján.": "In general, based on your current relationships.",
  "Általában, a jelenlegi munkád alapján.": "In general, based on your current job.",
  "Észlelt társas támogatás (MSPSS) ↗": "Perceived social support (MSPSS) ↗",
- "Önbevallás; az okot (munkaidő, hozzáállás, családi helyzet) nem különíti el. Nem azonos a Carlson-féle skálával.": "Self-report; it does not separate the cause (working hours, attitude, family situation). It is not the same as the Carlson scale."
+ "Önbevallás; az okot (munkaidő, hozzáállás, családi helyzet) nem különíti el. Nem azonos a Carlson-féle skálával.": "Self-report; it does not separate the cause (working hours, attitude, family situation). It is not the same as the Carlson scale.",
+ "Olvashatóság": "Readability",
+ "Betűméret, sorköz és kontraszt. Csak ezen az eszközön érvényes, nem kerül a mentésbe.": "Text size, line spacing and contrast. Applies to this device only and is not part of your backup.",
+ "Betűméret": "Text size",
+ "Sorköz": "Line spacing",
+ "Nagy kontraszt": "High contrast",
+ "Normál": "Normal",
+ "Tágas": "Spacious",
+ "Nagyon tágas": "Extra spacious",
+ "Rendszer szerint": "Follow system",
+ "Be": "On",
+ "Ki": "Off",
+ "Alapértékek": "Defaults",
+ "100%": "100%",
+ "115%": "115%",
+ "130%": "130%"
 }

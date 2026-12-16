@@ -2592,5 +2592,20 @@
  "Általában, a jelenlegi kapcsolataid alapján.": "Általában, a jelenlegi kapcsolataid alapján.",
  "Általában, a jelenlegi munkád alapján.": "Általában, a jelenlegi munkád alapján.",
  "Észlelt társas támogatás (MSPSS) ↗": "Észlelt társas támogatás (MSPSS) ↗",
- "Önbevallás; az okot (munkaidő, hozzáállás, családi helyzet) nem különíti el. Nem azonos a Carlson-féle skálával.": "Önbevallás; az okot (munkaidő, hozzáállás, családi helyzet) nem különíti el. Nem azonos a Carlson-féle skálával."
+ "Önbevallás; az okot (munkaidő, hozzáállás, családi helyzet) nem különíti el. Nem azonos a Carlson-féle skálával.": "Önbevallás; az okot (munkaidő, hozzáállás, családi helyzet) nem különíti el. Nem azonos a Carlson-féle skálával.",
+ "Olvashatóság": "Olvashatóság",
+ "Betűméret, sorköz és kontraszt. Csak ezen az eszközön érvényes, nem kerül a mentésbe.": "Betűméret, sorköz és kontraszt. Csak ezen az eszközön érvényes, nem kerül a mentésbe.",
+ "Betűméret": "Betűméret",
+ "Sorköz": "Sorköz",
+ "Nagy kontraszt": "Nagy kontraszt",
+ "Normál": "Normál",
+ "Tágas": "Tágas",
+ "Nagyon tágas": "Nagyon tágas",
+ "Rendszer szerint": "Rendszer szerint",
+ "Be": "Be",
+ "Ki": "Ki",
+ "Alapértékek": "Alapértékek",
+ "100%": "100%",
+ "115%": "115%",
+ "130%": "130%"
 }
