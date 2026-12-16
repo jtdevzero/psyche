@@ -24,6 +24,8 @@ jobs:
           node tests/content-lint-test.mjs
           node tests/i18n-test.mjs
           node tools/i18n-check.mjs --strict
+          node tests/prose-i18n-test.mjs
+          node tools/i18n-prose-check.mjs --strict --quiet
           node tests/verify-sources-test.mjs
           node tests/therapist-test.mjs
           node tests/ysq-extra-test.mjs

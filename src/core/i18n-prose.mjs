@@ -1,0 +1,16 @@
+// A hosszabb magyar szövegek (nem fejezet, nem felületi címke) fordítási csoportjai.
+// A fordítások: content/i18n/<nyelv>/prose/<csoport>.json (kulcs = magyar szöveg), a felületi szótárral együtt töltődnek.
+// A csoportok sorrendje a kinyerés és a lefedettségi kimutatás sorrendje is.
+export const PROSE_GROUPS=['rules','reflect','exercises','library','essays','scenes','cases']
+// összetett címkék ("A × B · hiányzó mérés") részeinek elválasztói: a részek külön is fordíthatók
+export const PROSE_SEP=/( · | × | — )/
+const PROSE_HU=/[áéíóöőúüűÁÉÍÓÖŐÚÜŰ]|\b(a|az|és|nem|egy|vagy|hogy|meg|ez|ki|be|le|fel)\b/i
+// ami kinyerésre érdemes: magyar, betűt tartalmaz, nem pusztán szám/jel
+export const proseKeep=t=>/\p{L}{3,}/u.test(t)&&PROSE_HU.test(t)
+// Egy adatsztring szövegcsomópontjai: sortörésnél (vagy a megadott elválasztónál) vágva, szóköz-normalizálva.
+// A címkéket nem bontjuk: a felület az adatszöveget escape-elve, szövegként jeleníti meg.
+export function proseFragments(s,split=/\n/){
+  return String(s).split(split).map(x=>x.replace(/\s+/g,' ').trim()).filter(Boolean)
+}
+// rövid, számot tartalmazó szöveg mintaalakja: a számok helyére {n} kerül
+export const proseKey=t=>/\d/.test(t)&&t.length<=90&&/\p{L}{3,}/u.test(t.replace(/\d+/g,''))?t.replace(/\d+/g,'{n}'):t
