@@ -91,7 +91,7 @@ Aufrechterhaltender Kreislauf: Die Angst vor Verletzung schafft Distanz, durch d
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Das Repositorium gibt keine Bereiche vor, in der Rangliste zählt nur, wo die Liebe unter den anderen Stärken steht. Die drei Bereiche sind die eigene Leseeinteilung dieses Kapitels, ein veröffentlichter Grenzwert steht nicht dahinter.
+Die App gibt keine Bereiche vor, in der Rangliste zählt nur, wo die Liebe unter den anderen Stärken steht. Die drei Bereiche sind die eigene Leseeinteilung dieses Kapitels, ein veröffentlichter Grenzwert steht nicht dahinter.
 
 **Niedrig (3–7).** Im Moment empfindest du enge Beziehungen als weniger zentral, oder es fällt dir schwer, tiefe Beziehungen aufzubauen. Die Ursache kann die Lage sein, Vorsicht, ein distanzhaltendes Naturell oder eine frühere Enttäuschung.
 
@@ -199,6 +199,6 @@ Schreib auf, wann du dich verbunden gefühlt hast, auch mit einem Fremden oder e
 
 [kutatás] Fredrickson (2004) ordnet die Liebe in die Theorie der positiven Emotionen ein. Den Preis fehlender Beziehungen zeigen die Metaanalyse von Holt-Lunstad und Kollegen (2015) sowie die fünfjährige Verlaufsstudie von Cacioppo und Kollegen (2010), die Entwicklung der Bindung analysieren Fraley und Kollegen (2011) sowie Fraley und Roisman (2019). Weziak-Bialowolska und Kollegen (2021) fanden in zwei Verlaufsstudien (1209 und 495 Personen), dass eine auf das Wohl anderer gerichtete Haltung im Zeitverlauf mit besserer Lebenszufriedenheit, weniger Angst und weniger Einsamkeit einherging; das sind Beobachtungsdaten, die keine Ursache und Wirkung belegen.
 
-[magyarázat] Keine der aufgeführten Studien untersuchte die Version mit drei Items aus dem Repositorium, deshalb lassen sich über deinen Wert nur vorsichtige Schlüsse ziehen.
+[magyarázat] Keine der aufgeführten Studien untersuchte die Version mit drei Items aus der App, deshalb lassen sich über deinen Wert nur vorsichtige Schlüsse ziehen.
 
 Zuletzt die Grenzen. Die Skala berührt dein Verhältnis zu Beziehungen, nicht die Qualität deiner Beziehungen; die Übersetzung hat keine Validierung, die Bereiche stammen von mir, und keine Fachperson hat sie geprüft. Die Stärke Liebe ersetzt keine Therapie und ist keine Diagnose. Wenn deine Beziehungen wehtun, wenn dich Einsamkeit niederdrückt oder du Misshandlung, Kontrolle oder Drohungen erlebst, wende dich an eine Fachperson. Wenn du dich sehr in dunkle Gedanken verlierst, nimmt die Lelki Elsősegély (seelische Erste Hilfe) unter 116-123 (Ungarn) deinen Anruf entgegen; bei unmittelbarer Gefahr ist die 112 der Weg. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).

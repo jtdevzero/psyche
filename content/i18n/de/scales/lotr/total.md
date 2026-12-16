@@ -98,7 +98,7 @@ Die Oberfläche verwendet drei Bereiche, und das sind nur Schnittpunkte bei 14 u
 
 **Mäßiger Optimismus (14–18).** Du rechnest je nach Thema mit Gutem und mit Schlechtem. Hierhin fallen die meisten Menschen.
 
-**Optimistische Grundhaltung (über 19).** Du erwartest im Allgemeinen einen guten Ausgang. Es lohnt sich zu prüfen, ob neben der Zuversicht auch noch Platz für Vorsicht bleibt.
+**Optimistische Grundhaltung (ab 19).** Du erwartest im Allgemeinen einen guten Ausgang. Es lohnt sich zu prüfen, ob neben der Zuversicht auch noch Platz für Vorsicht bleibt.
 
 Das Ergebnis ist eine einzige Zahl. An den sechs gewerteten Items siehst du, ob die guten Erwartungen oder das Fehlen schlechter Erwartungen den Wert trägt.
 

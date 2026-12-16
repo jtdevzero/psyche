@@ -1,6 +1,7 @@
 import {tests} from './engine.mjs'
 import {catalog} from './catalog.mjs'
 import {ensureTest} from './loader.mjs'
+import {KEY_RE,PROGRESS_RE,parseProgress,fmtProgress} from './src/core/progress.mjs'
 function requireValid(value){if(!value)throw Error('Érvénytelen PSYCHE-mentés')}
 function record(x){return !!x&&typeof x==='object'&&!Array.isArray(x)}
 function moment(t){return Number.isSafeInteger(t)&&t>0&&t<=8640000000000000}
@@ -96,22 +97,34 @@ export function readProfile(file){
  if(file.log!=null){
   requireValid(record(file.log))
   for(const [key,x] of Object.entries(file.log)){
-   requireValid(/^(day|wheel|exercise|custom)-[0-9-]+$/.test(key)&&record(x)&&(moment(x.time)||key.startsWith('exercise-7-')&&Number.isSafeInteger(x.time)&&x.time>=-2209075200000&&x.time<=0)&&typeof x.text==='string'&&x.text.length<=8000&&Array.isArray(x.values)&&x.values.length<=30&&x.values.every(v=>Number.isInteger(v)&&v>=0&&v<=10))
+   requireValid((/^(day|wheel|exercise|custom|checkin)-[0-9-]+$/.test(key)||KEY_RE.test(key)&&Object.hasOwn(catalog,key.slice(5).split('.')[0]))&&record(x)&&(moment(x.time)||key.startsWith('exercise-7-')&&Number.isSafeInteger(x.time)&&x.time>=-2209075200000&&x.time<=0)&&typeof x.text==='string'&&x.text.length<=8000&&Array.isArray(x.values)&&x.values.length<=30&&x.values.every(v=>Number.isInteger(v)&&v>=0&&v<=10))
    requireValid(!key.startsWith('day-')||x.values.length===7)
    requireValid(!key.startsWith('wheel-')||x.values.length===8)
-   if(key.startsWith('day-')||key.startsWith('wheel-')){
+   requireValid(!key.startsWith('checkin-')||x.values.length===3)
+   if(key.startsWith('day-')||key.startsWith('wheel-')||key.startsWith('checkin-')){
     const day=key.slice(key.indexOf('-')+1)
     requireValid(/^\d{4}-\d\d-\d\d$/.test(day)&&Number.isFinite(Date.parse(day))&&new Date(day).toISOString().slice(0,10)===day)
    }else if(key.startsWith('exercise-'))requireValid(/^exercise-(?:[0-9]|1\d)-\d+$/.test(key))
-   else requireValid(key==='custom-0'||/^custom-1-\d+$/.test(key)&&Object.hasOwn(catalog,x.text))
+   else if(key.startsWith('read-'))requireValid(PROGRESS_RE.test(x.text)&&x.values.length===0)
+   else requireValid(key==='custom-0'||/^custom-1-\d+$/.test(key)&&Object.hasOwn(catalog,x.text)||key==='custom-2'&&x.values.length===3&&x.values.every(v=>v<=1)||/^custom-3-[0-2]$/.test(key)&&x.values.length===0)
    log[key]={time:x.time,text:x.text,values:x.values}
   }
  }
  return {...(file.studio?{studio:studioState50(file.studio)}:{}),...(file.log?{log}:{}),favorites:[...new Set(favorites)],drafts,history,notes,goals:goals.map(({time,id,text,due,done})=>({time,id,text,due,done}))}
 }
+// A napló összefésülésénél a meglévő érték nyer, kivéve az olvasási haladást: ott a két oldal elolvasott részei egyesülnek.
+function mergeLog(current={},incoming={}){
+ const log={...incoming,...current}
+ for(const k of Object.keys(log)){
+  if(!KEY_RE.test(k)||!incoming[k]||!current[k])continue
+  const a=parseProgress(current[k].text),b=parseProgress(incoming[k].text)
+  log[k]={time:Math.max(current[k].time,incoming[k].time),text:fmtProgress({s:new Set([...a.s,...b.s]),e:new Set([...a.e,...b.e])}),values:[]}
+ }
+ return log
+}
 export function mergeProfile(current,incoming){
  const add=(a,b)=>{const seen=new Set(a.map(x=>x.time));return [...a,...b.filter(x=>!seen.has(x.time))].sort((a,b)=>b.time-a.time)}
- return {...(current.studio||incoming.studio?{studio:mergeStudio50(current.studio,incoming.studio)}:{}),...(incoming.log||current.log?{log:{...incoming.log,...current.log}}:{}),favorites:[...new Set([...(current.favorites||[]),...(incoming.favorites||[])])],goals:add(current.goals||[],incoming.goals||[]),drafts:{...incoming.drafts,...current.drafts},history:add(current.history,incoming.history),notes:add(current.notes,incoming.notes)}
+ return {...(current.studio||incoming.studio?{studio:mergeStudio50(current.studio,incoming.studio)}:{}),...(incoming.log||current.log?{log:mergeLog(current.log,incoming.log)}:{}),favorites:[...new Set([...(current.favorites||[]),...(incoming.favorites||[])])],goals:add(current.goals||[],incoming.goals||[]),drafts:{...incoming.drafts,...current.drafts},history:add(current.history,incoming.history),notes:add(current.notes,incoming.notes)}
 }
 const utf8=new TextEncoder()
 function encode(bytes){
@@ -140,4 +153,34 @@ export async function unpack(file,password){
  requireValid(salt.length===16&&iv.length===12)
  const bytes=await crypto.subtle.decrypt({name:'AES-GCM',iv},await derive(password,salt),decode(file.payload))
  return ready(JSON.parse(new TextDecoder().decode(bytes)))
+}
+
+// Próbavisszaállítás (F9): a mentés teljes ellenőrzése és összevetése a jelenlegi profillal, írás nélkül.
+// Megmondja, mi van a fájlban, mi kerülne hozzá egyesítéskor, és mit veszítene a jelenlegi profil a teljes visszaállításkor.
+export function profileCounts(x){
+ return {measurements:x.history.length,notes:x.notes.length,drafts:Object.keys(x.drafts).length,favorites:x.favorites.length,goals:x.goals.length,observations:Object.keys(x.log||{}).length}
+}
+const canon=x=>Array.isArray(x)?x.map(canon):record(x)?Object.fromEntries(Object.keys(x).sort().map(k=>[k,canon(x[k])])):x
+export function dryRestore(current,incoming){
+ const stable=JSON.stringify(canon(readProfile(JSON.parse(JSON.stringify({version:1,...incoming})))))===JSON.stringify(canon(incoming))
+ const file=profileCounts(incoming),have=profileCounts(current)
+ let merged=null
+ try{merged=mergeProfile(current,incoming)}catch{}
+ const lost=(a,b,key)=>{const k=new Set(b.map(key));return a.filter(x=>!k.has(key(x))).length}
+ return {
+  stable,
+  file,
+  current:have,
+  mergeable:!!merged,
+  added:merged?Object.fromEntries(Object.entries(profileCounts(merged)).map(([k,n])=>[k,n-have[k]])):null,
+  // a teljes visszaállítás felülírja a profilt: ezek a jelenlegi elemek nincsenek a fájlban
+  lostOnFullRestore:{
+   measurements:lost(current.history,incoming.history,x=>x.time),
+   notes:lost(current.notes,incoming.notes,x=>x.time),
+   drafts:Object.keys(current.drafts).filter(k=>!(k in incoming.drafts)).length,
+   goals:lost(current.goals,incoming.goals,x=>x.time),
+   favorites:current.favorites.filter(k=>!incoming.favorites.includes(k)).length,
+   observations:Object.keys(current.log||{}).filter(k=>!(k in (incoming.log||{}))).length
+  }
+ }
 }

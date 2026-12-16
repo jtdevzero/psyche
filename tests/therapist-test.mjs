@@ -1,6 +1,9 @@
 // Terapeutamód (10/B): elkülönítés, titkosítás, zárolás, törlés, export/import, régi mentések. Csak fiktív adat.
 import assert from 'node:assert/strict'
 import {thEmpty,thSealVault,thOpenVault,thAddClient,thAddSession,thAssign,thRecordResult,thDeleteClient,thSeries,thExportClient,thImportClient,thIdleLock,thValidCode,thCheckAlias,TH_DB,TH_FORMAT} from '../src/core/therapist.mjs'
+import {thIssueTask,thRevokeTask,thOpenTask,thSealReturn,thImportReturn,thCleanResult,thNormalizeVault,TH_TASK_FORMAT,TH_RETURN_FORMAT} from '../src/core/therapist.mjs'
+import {thReportHtml} from '../src/features/therapist-report.mjs'
+import {readFileSync} from 'node:fs'
 import {crisisBlock} from '../src/features/crisis.mjs'
 import {readProfile,mergeProfile,seal,unpack} from '../backup.mjs'
 const PW='tesztjelszo-1234'
@@ -68,4 +71,80 @@ assert.equal((await unpack(own,'sajat-jelszo-1234')).notes.length,1)
 // 8. krízisblokk terapeutanézetben
 const block=crisisBlock(['self-harm'],'therapist')
 assert.match(block,/116-123/);assert.match(block,/112/);assert.match(block,/Az ügyfél válasza/)
+
+
+// 9. migráció: a 10.20 előtti (feladatmező nélküli) tároló és ügyfélfájl adatvesztés nélkül betölthető, majd újrazárható
+const OLDPW='regi-fiktiv-jelszo-1'
+const fx=n=>JSON.parse(readFileSync(new URL('./fixtures/'+n,import.meta.url),'utf8'))
+const oldVault=await thOpenVault(fx('th-vault-pre1020.json'),OLDPW)
+const oc=Object.values(oldVault.clients)[0]
+assert.equal(oc.code,'K-001');assert.equal(oc.sessions[0].note,'FIKTÍV-RÉGI-JEGYZET');assert.equal(oc.results[0].d.total[1],7)
+assert.deepEqual(oc.tasks,[],'a hiányzó tasks mező pótlódik')
+const oldAgain=await thOpenVault(await thSealVault(oldVault,PW),PW)
+assert.deepEqual(oldAgain,oldVault,'az újrazárt, migrált tároló azonos')
+const oldImp=thEmpty();const oid=await thImportClient(oldImp,fx('th-client-pre1020.json'),OLDPW)
+assert.deepEqual(oldImp.clients[oid].tasks,[]);assert.equal(oldImp.clients[oid].sessions.length,1)
+assert.throws(()=>thNormalizeVault({clients:null}),/sérült/)
+// 10. feladatkiadás és visszaadott fájl: egyszer használható, titkosított, tételes válasz nélkül
+const tv=thEmpty();const tc=thAddClient(tv,{code:'K-030',alias:'Piros'});const tc2=thAddClient(tv,{code:'K-031'})
+await assert.rejects(()=>thIssueTask(tv,tc,['phq9'],'tesztjelszo-1234'),/kiosztott/)
+thAssign(tv,tc,'phq9');thAssign(tv,tc,'gad7')
+await assert.rejects(()=>thIssueTask(tv,tc,['phq9'],'rovid'),/legalább 12/)
+assert.equal(tv.clients[tc].tasks.length,0,'sikertelen kiadás nem hagy nyitott feladatot')
+const TPW='feladat-jelszo-1234',RPW='visszaadott-jelszo-12'
+const taskFile=await thIssueTask(tv,tc,['phq9','gad7'],TPW)
+assert.equal(taskFile.format,TH_TASK_FORMAT)
+for(const x of ['K-030','Piros','phq9','gad7'])assert.ok(!JSON.stringify(taskFile).includes(x),'olvasható adat a feladatfájlban: '+x)
+await assert.rejects(()=>thOpenTask(taskFile,'rossz-jelszo-1234'),/Hibás jelszó/)
+const vaultFile=await thSealVault(tv,TPW)
+await assert.rejects(()=>thOpenTask(vaultFile,TPW),/nem terapeutamódos/)
+const task=await thOpenTask(taskFile,TPW)
+assert.equal(task.code,'K-030');assert.deepEqual(task.tests,['phq9','gad7'])
+const res=[{test:'phq9',d:{total:['PHQ-9',21,0,27]},h:'súlyos',crisis:['self-harm','severe-mood','ismeretlen'],time:Date.now()-1000},{test:'gad7',d:{total:['GAD-7',5,0,21]},h:'',crisis:[],ext:{high:{a:[1,2]}}}]
+const retFile=await thSealReturn(task,res,RPW)
+assert.equal(retFile.format,TH_RETURN_FORMAT)
+for(const x of ['K-030','súlyos','PHQ-9','self-harm'])assert.ok(!JSON.stringify(retFile).includes(x),'olvasható adat a visszaadott fájlban: '+x)
+await assert.rejects(()=>thSealReturn(task,[{test:'ysq',d:{t:['x',1,0,2]}}],RPW),/hibás/)
+await assert.rejects(()=>thSealReturn(task,[{test:'phq9',d:{t:['x',99,0,2]}}],RPW),/hibás/)
+await assert.rejects(()=>thSealReturn(task,[{test:'phq9',d:{'__proto__':['x',1,0,2]}}],RPW),/hibás/)
+await assert.rejects(()=>thSealReturn(task,[],RPW),/Nincs/)
+// rossz jelszó, idegen tároló és másik ügyfél nem fogadja el
+await assert.rejects(()=>thImportReturn(tv,retFile,'rossz-jelszo-1234'),/Hibás jelszó/)
+await assert.rejects(()=>thImportReturn(thEmpty(),retFile,RPW),/nincs kiadott feladat/)
+const imp=await thImportReturn(tv,retFile,RPW)
+assert.equal(imp.cid,tc);assert.equal(imp.count,2);assert.deepEqual(imp.crisis.sort(),['self-harm','severe-mood'])
+assert.equal(tv.clients[tc].results.length,2);assert.equal(tv.clients[tc2].results.length,0,'másik ügyfélhez nem kerül adat')
+assert.equal(tv.clients[tc].results.find(r=>r.test==='phq9').via,'file')
+assert.ok(tv.clients[tc].tasks[0].used)
+await assert.rejects(()=>thImportReturn(tv,retFile,RPW),/már felhasználták/)
+assert.equal(tv.clients[tc].results.length,2,'a második betöltés nem ír semmit')
+// visszavonás: a visszavont feladat visszaadott fájlja elutasított, a felhasznált nem vonható vissza
+const f2=await thIssueTask(tv,tc,['phq9'],TPW);const t2=await thOpenTask(f2,TPW)
+const r2=await thSealReturn(t2,[res[0]],RPW)
+thRevokeTask(tv,tc,t2.nonce)
+await assert.rejects(()=>thImportReturn(tv,r2,RPW),/visszavonták/)
+assert.throws(()=>thRevokeTask(tv,tc,task.nonce),/felhasználták/)
+// a tároló újrazárva is megőrzi a feladatokat
+const tv2=await thOpenVault(await thSealVault(tv,PW),PW);assert.equal(tv2.clients[tc].tasks.length,2)
+// 11. a visszaadott eredmény tisztítása: ismeretlen krízisfajta és jövőbeli időpont nem marad meg
+const cl=thCleanResult({test:'phq9',d:{total:['x',1,0,2]},crisis:['x','substance'],time:Date.now()+9e12},['phq9'])
+assert.deepEqual(cl.crisis,['substance']);assert.ok(cl.time<=Date.now()+1000)
+// 12. nyomtatható összefoglaló: escape, ügyfélváltozat jegyzet nélkül, terapeutaváltozat jegyzettel, krízisblokk mindkettőben
+const rc=thEmpty();const rid=thAddClient(rc,{code:'K-040',alias:'Ár<b>'});const rcl=rc.clients[rid]
+thAddSession(rc,rid,{date:'2026-12-05',minutes:50,tags:['ED<i>'],intensity:3,note:'TITOK-JEGYZET <script>x</script>',next:'TITOK-LÉPÉS'})
+thRecordResult(rc,rid,'phq9',{d:{total:['PHQ-9 <b>',12,0,27]},h:'közepes <img src=x>',crisis:['self-harm']})
+await new Promise(r=>setTimeout(r,3))
+thRecordResult(rc,rid,'phq9',{d:{total:['PHQ-9 <b>',9,0,27]},h:'',crisis:[]})
+const titles={phq9:'PHQ-9 <hangulat>'}
+const forClient=thReportHtml(rcl,{titles,withNotes:false,crisisBlock})
+const forTherapist=thReportHtml(rcl,{titles,withNotes:true,crisisBlock})
+for(const html of [forClient,forTherapist]){
+ assert.ok(!/<script|<img|<b>|<i>/.test(html),'escape-elés')
+ assert.match(html,/116-123/);assert.match(html,/112/);assert.match(html,/K-040/)
+ assert.match(html,/Nem diagnózis/);assert.match(html,/<caption>/)
+}
+assert.ok(!forClient.includes('TITOK')&&!forClient.includes('Ülésnapló')&&!forClient.includes('Ár&lt;b&gt;'),'az ügyfélváltozatban nincs jegyzet, címke, álnév')
+assert.ok(forTherapist.includes('TITOK-JEGYZET &lt;script&gt;')&&forTherapist.includes('TITOK-LÉPÉS')&&forTherapist.includes('Ár&lt;b&gt;'))
+assert.match(forClient,/Nem vagy egyedül/);assert.match(forTherapist,/Az ügyfél válasza/)
+assert.match(thReportHtml(rc.clients[thAddClient(rc,{code:'K-041'})],{withNotes:false,crisisBlock}),/Még nincs rögzített eredmény/)
 console.log('terapeutamód: OK')

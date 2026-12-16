@@ -24,9 +24,9 @@ updated: 2026-12-15
 
 Az NSSS-t Štulhofer, Buško és Brouillard fejlesztette ki, és 2010-ben közölték. Az eredeti húsz tételes mérőeszközt hét független minta, összesen több mint kétezer 18 és 55 év közötti horvát és amerikai résztvevő bevonásával állították össze. A tervezett öt dimenzió (érzetek, figyelem, csere, érzelmi közelség, aktivitás) nem igazolódott; helyette két tényező rajzolódott ki: az „ego-fókuszú”, a saját tapasztalatra irányuló, és a partner- és aktivitásfókuszú. A szerzők szerint a megbízhatóság minden mintában kielégítő volt, a konstruktumvaliditás mindkét kultúrában megerősödött, és az egy hónapos stabilitás elfogadható.
 
-A repóban az ego-alskála tíz tételből áll, 1-től („nagyon elégedetlen”) 5-ig („nagyon elégedett”) értékelsz, az összeg 10 és 50 között van. Fordított tétel nincs. A válaszok az elmúlt hat hónapra vonatkoznak. Ha nincs partnered, az ego-alskála tételei akkor is megválaszolhatók, ilyenkor csak ez az alskála kap eredményt.
+Az alkalmazásban az ego-alskála tíz tételből áll, 1-től („nagyon elégedetlen”) 5-ig („nagyon elégedett”) értékelsz, az összeg 10 és 50 között van. Fordított tétel nincs. A válaszok az elmúlt hat hónapra vonatkoznak. Ha nincs partnered, az ego-alskála tételei akkor is megválaszolhatók, ilyenkor csak ez az alskála kap eredményt.
 
-A repóban futó magyar szöveg helyi fordítás: tételenként nem hitelesítették, hazai validálásról nem találtam közleményt, és nem állítom, hogy pontosan az eredeti eszközt adja vissza.
+Az alkalmazásban futó magyar szöveg helyi fordítás: tételenként nem hitelesítették, hazai validálásról nem találtam közleményt, és nem állítom, hogy pontosan az eredeti eszközt adja vissza.
 
 A skála nem mutat diagnózist, nem állapítja meg, hogy működik-e a szexuális működésed, és a „miért” kérdésre sem ad választ: az alacsony elégedettségnek testi, kapcsolati és pszichés oka egyaránt lehet. A sávok (alacsony 10–29, közepes 30–39, magas 40–50) a felület saját megállapodásai, nem publikált klinikai értékek.
 
@@ -34,7 +34,7 @@ A skála nem mutat diagnózist, nem állapítja meg, hogy működik-e a szexuál
 
 [modell] A szexuális elégedettség nem egyetlen érzés, hanem a tapasztalat több rétegének összegzése: az érzékletek, a figyelem, az elengedés, az érzelmi nyitottság és az utóhatás. Az NSSS ego-fókuszú oldala azt kérdezi, hogy ebből a réteges élményből mennyi jut el hozzád.
 
-A tételek közül néhány a testről szól (az izgalom intenzitása, a testi működés, az orgazmus), néhány az elmédről (a fókusz, az elengedés), néhány az érzelmeidről (megnyílás, utólagos hangulat). Az utolsó tétel, a partnernek nyújtott öröm a repóban ide tartozik, bár a tartalma kifelé mutat; a besorolás indoklását nem néztem utána.
+A tételek közül néhány a testről szól (az izgalom intenzitása, a testi működés, az orgazmus), néhány az elmédről (a fókusz, az elengedés), néhány az érzelmeidről (megnyílás, utólagos hangulat). Az utolsó tétel, a partnernek nyújtott öröm az alkalmazásban ide tartozik, bár a tartalma kifelé mutat; a besorolásnak nincs forrással alátámasztott indoklása.
 
 [kutatás] McElroy és Perry feltáró áttekintése harminc évnyi kutatást vizsgált a heteroszexuális találkozókban jelentkező orgazmus-különbségről. A szerzők szerint a nők orgazmusrátája jelentősen nő, ha a viselkedések között a klitorális stimuláció is szerepel, ezért a különbség inkább társas dinamikából ered, mint tisztán biológiai okokból; a különbség a kevés partneri tapasztalatú, kevésbé ismerős vagy kevésbé elkötelezett helyzetekben nagyobb.
 

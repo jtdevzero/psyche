@@ -17,7 +17,7 @@ title: Zest (VIA)
 
 The zest items are simple, everyday sentences: "I approach life energetically," "I do what I do with enthusiasm," "I enjoy life." The answer steps are: no, rather not, sometimes, often, very much. There is no reverse-scored item, so the three statements point in one direction, and a high total always means a more enthusiastic self-image. In the VIA classification this strength belongs to the virtue group of courage, and the interface groups it that way too.
 
-The repo's version is shortened, with three items per strength, and is not the official VIA questionnaire. I make no claim about how closely it matches. The short forms of the official, revised VIA Inventory were tested by McGrath and Wallace (2021) on 743 and 631 adults; in their view the instrument mostly meets psychometric expectations. This does not extend to our three items. I am not aware of any Hungarian validation.
+The app's version is shortened, with three items per strength, and is not the official VIA questionnaire. I make no claim about how closely it matches. The short forms of the official, revised VIA Inventory were tested by McGrath and Wallace (2021) on 743 and 631 adults; in their view the instrument mostly meets psychometric expectations. This does not extend to our three items. I am not aware of any Hungarian validation.
 
 The scale does not show where your energy comes from, nor what it costs you. The third statement ("I enjoy life") depends closely on mood: in a low period all three scores can drop without your character changing. It also does not show whether your enthusiasm feels good to others as well.
 

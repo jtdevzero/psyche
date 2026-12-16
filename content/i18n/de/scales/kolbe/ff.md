@@ -7,7 +7,7 @@ title: Faktensucher (Handlungsmodi)
 
 [példa] Bevor Zsolt ein neues Handy kauft, liest er drei Tests, legt eine Tabelle an und sucht sogar die genaue Modellnummer heraus. Sein Freund hätte inzwischen längst entschieden. Zsolt ist nicht langsam, er fühlt sich nur sicher, wenn er weiß, worauf er baut.
 
-[modell] Das konative Modell von Kolbe richtet neben Denken und Fühlen den Blick auf die instinktive Art zu handeln. Der Modus Faktensucher (Fact Finder) handelt davon, wie viele Informationen, Details und Hintergrunddaten du sammelst, bevor du dich bewegst. Die lokale Fassung im Repository berechnet das aus sechs Aussagen und gibt einen Wert zwischen 1 und 10 an. 7–10 ist der initiierende, 4–6 der flexible, 1–3 der widerstehende Bereich. Keiner ist besser oder schlechter als die anderen. Der Wert dient der Orientierung, er ersetzt das offizielle Kolbe-Ergebnis nicht und stimmt auch nicht mit ihm überein.
+[modell] Das konative Modell von Kolbe richtet neben Denken und Fühlen den Blick auf die instinktive Art zu handeln. Der Modus Faktensucher (Fact Finder) handelt davon, wie viele Informationen, Details und Hintergrunddaten du sammelst, bevor du dich bewegst. Die lokale Fassung in der App berechnet das aus sechs Aussagen und gibt einen Wert zwischen 1 und 10 an. 7–10 ist der initiierende, 4–6 der flexible, 1–3 der widerstehende Bereich. Keiner ist besser oder schlechter als die anderen. Der Wert dient der Orientierung, er ersetzt das offizielle Kolbe-Ergebnis nicht und stimmt auch nicht mit ihm überein.
 
 [kérdés] Bei welcher deiner letzten Entscheidungen hat das Wissen gereicht, und bei welcher hast du unnötig auf noch eine Angabe gewartet?
 
