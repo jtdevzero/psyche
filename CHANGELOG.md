@@ -2,12 +2,43 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.56 – Integrációs kiadás (2026-12-16)
+
+Egyetlen CI-futással bevezetett csomag; az egyes ágak saját bejegyzései alább.
+
+- Beolvasztva: 10.37 (PSWQ, RRS-10, IUS-12, ECR-RS), 10.44-B (eredményszövegek en/de, 21 kérdőív), 10.49 (számok és verzió egy forrásból), 10.50 (mentés-biztonság), 10.51 (olvashatósági beállítások), 10.52 (frissítésértesítő, CSV-export), 10.53 (krízisblokk-lefedettség), 10.54 (dizájn gyors javítások), 10.55 (terapeutamód kontraszt, ugrás a tartalomra).
+- Az `app.mjs` keretét a beolvasztott ágak együtt túllépték; a kiadás ezt külön lazítja (lásd lent).
+
 ## 10.47 – Fordítás: „cases” prose-csoport en és de nyelven (2026-12-16)
 
 - **Fordítás:** a „cases” csoport (esettanulmány-jellegű, fiktív helyzetek, kérdések és mondatok) 956/956 szövege, 8008/8008 szó angolul és németül (`content/i18n/en/prose/cases.json`, `content/i18n/de/prose/cases.json`). A kulcsok a magyar forrás szövegei, a forrás nem változott.
 - **Gépi támogatású fordítás, anyanyelvi átnézés nincs.** Nem validált; a pontozás, a sávhatárok és a krízisblokk nem érintettek.
 - **Betöltés:** a `cases` már szerepelt a `PROSE_GROUPS` listában, ezért kódváltozás nem kellett; a fájl lustán, nyelvváltás után töltődik, az induló kérések száma nem nő.
 - **Mérések:** `node tools/i18n-prose-check.mjs --strict` en és de: összesen 1836/2893 szöveg, 20 719/30 281 szó (korábban 880/2893, 12 711/30 281).
+
+## 10.53 – Krízisblokk-lefedettség (2026-12-16)
+
+- **Terapeutaösszefoglaló (nyomtatás/PDF):** a krízisblokk megjelenik, ha bármely szereplő eredmény krízisjelzésű, nem csak a három legutóbbiban (korábban egy régi PHQ-9 önsértés-jelzést három újabb, jelzés nélküli GAD-7 elnyelt).
+- **Nézetek:** krízisblokk az Összehasonlítás, Eredményeim, idősor és profilkártya nézeten is, ha az ott megjelenített mérések között krízisjelzésű van (`crisisRows` a `src/features/crisis.mjs`-ben, a meglévő komponens és a lusta en/de fordítás újrahasználatával). A blokk nem kapcsolható ki.
+- **Nem változott:** küszöbök (a DES-II tulajdonosi döntés, forrás kell), pontozás, mentésformátum.
+- **Tesztek:** `tests/crisis-matrix-test.mjs` (terapeuta-összefoglaló „régi jelzés + újabb ártalmatlan eredmények” eset, nézetek), új `tests/browser-crisis-views-test.mjs` (CI-ban).
+
+## 10.44 – Fordítás: eredményoldal-szövegek, második félidő (2026-12-16)
+
+- **Eredményoldal-szótár (en/de):** 21 további kérdőív eredmény-, előnézet- és profiloldalának szövege lefordítva: ASRS, BFNE-II, BSCS, DERS-SF, ECR-R, Fisher-temperamentum, GQ-6, IIEF-15, IPS, Kötődési mélytérkép, Szeretetnyelvek, MEQ, NSSS, PEDT, PVQ-21, SAQ, SCS-SF, SIS/SES, SSSS, TFEQ-R18, UWES-9 (ABC-sorrendben a hiányzók páratlan indexű fele; a páros felet párhuzamosan egy másik ág fordítja). Lefedettség: eredményoldal teljes 16/59 → 37/59 kérdőív; en és de szótár 3277/4278 szöveg (806 új en, 804 új de kulcs; 2 de kulcs már megvolt).
+- **Módszer:** a kérdőív- és skálanevek, a „Gondold végig”, „Mire ne használd?”, „Az új cél…” és az idősoros mondatszerkezetek a meglévő en/de szótárból és a felületi szótárból (`ui.json`) jöttek; csak az új szövegek (kérdések, sávnevek, magyarázatok, sortört címkerészek) készültek új fordítással. A kulcsok magyar sorrendben, JSON-szótárként kerültek a `results.json` fájlokba, csak hozzáadás történt.
+- **Változatlan:** pontozás, sávhatárok, krízisblokk (116-123, 112, kétnyelvű, kódban), HTML-címkék, `{n}` helyőrzők és számformátum. Új futásidejű kód nincs; a szótár lustán töltődik, a főcsomag nem változott.
+- **Gépi támogatású fordítás, anyanyelvi átnézés nincs.** Ismert következetlenségek, amelyek a meglévő szótár nevei és a fejezetcímek közti különbségből jönnek, átnézésre várnak: az UWES alskálái (Lendület/Elkötelezettség: „Drive”/„Commitment” a szótárban, „Vigor”/„Dedication” a fejezetcímekben), a Fisher-típusok („Controlling”/„Mediator” a szótárban, „Director”/„Negotiator” a fejezetekben), a TFEQ „kognitív visszafogás” német alakja („Restriktion” és „Zurückhaltung” egyaránt szerepel).
+- **Tesztek:** `tests/result-i18n-test.mjs`, `tests/browser-result-i18n-test.mjs` (a 37 teljes kérdőív en/de oldalain nincs magyar maradék), `tools/i18n-check.mjs --strict`.
+
+## 10.55 – Terapeutamód kontraszt, „Ugrás a tartalomra”, nyomtatás sötét témából (2026-12-16)
+
+- **Terapeutamód (`#therapist`, `#thtask`) világos témában:** a gyökérok az volt, hogy a `body.thDark` minden témában sötét háttérre és világos szövegre (`#cfd8e3`) állított, a kártyák (`--surface`) viszont világos témában fehérek maradtak, így világos szöveg került fehér felületre (1,31:1). Most a sötét zárolt-háttér csak az obsidian és az aurora témán él, világos témán a téma saját tokenjei érvényesek. Az űrlap sorai (`#thPane form`) rácsba rendezettek, a feliratok a mező fölött állnak.
+- **Mért kontraszt (renderelt számított stílusból, 1280 px):** porcelain `#therapist` 1,31:1 → 5,64:1, `#thtask` 6,16:1; obsidian 8,83:1 és 9,47:1, aurora 9,09:1 és 9,67:1 (változatlanul jók).
+- **„Ugrás a tartalomra”:** statikus hivatkozás az `index.html`-ben, az első fókuszálható elem, csak fókuszra látszik (44 px magas), a hash-útválasztót nem érinti (a `src/core/dom.mjs` kezeli, a `main`-re viszi a fókuszt). Az első megjelenítés már nem veszi el a fókuszt a `main`-nek, így friss betöltés után az első Tab a hivatkozásra esik. hu/en/de felületi szöveg.
+- **Nyomtatás sötét témából:** az atlasz és a nyitókártya nyomtatásban mindig világos alapon sötét szöveg (korábban sötét a sötéten); a navigációs hivatkozások (`a.tag`, `.pill9`, `.tabs50`) nem kerülnek a papírra. A krízisblokk nyomtatásban is látszik (fehér alapon fekete).
+- **Teszt:** új `tests/browser-therapist-contrast-test.mjs` (két terapeutanézet × 3 téma ≥ 4,5:1, űrlapsorok, skip link, nyomtatás × 3 téma, krízisblokk); a CI-ben is fut.
+- **Változatlan:** terapeutamód adatkezelése, titkosítás, pontozás, mentésformátum.
 
 ## 10.45 – Fordítás: az esszék vége, en és de (2026-12-16)
 
@@ -22,6 +53,52 @@ A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnapló
 - **Hangnem:** en „you”, de „du”; a jelenetek fiktív, feltételes példák, diagnózis és biztos gyermekkori esemény nélkül; a `{n}` helyőrzők és számok változatlanok.
 - **Gépi támogatású fordítás, anyanyelvi átnézés nincs.** Szakmai és nyelvi átnézés hiányzik.
 - **Technika:** a csoport már szerepelt a `PROSE_GROUPS` jegyzékben (lusta betöltés a `src/core/i18n-dom.mjs`-ben, előtöltés a `src/core/lang-cache.mjs`-ben), kódváltozás és új kérés nincs; a magyar nyelvű induló kérésszám és a főcsomag mérete nem változik. Fájlméret: ~104 KB, gzip ~38 KB nyelvenként (csak en/de nyelven, lustán töltődik).
+
+## 10.52 – Frissítésértesítő és CSV-export (2026-12-16)
+
+- **Frissítésértesítő:** ha új service worker vár (`waiting`), egy szelíd, elhallgattatható sáv jelenik meg „Új verzió elérhető” szöveggel és „Újratöltés” gombbal. Az oldal magától soha nem tölt újra (kitöltés közben adat veszhetne el): a `sw.js` csak a gomb `SKIP_WAITING` üzenetére hív `skipWaiting()`-et, az újratöltés az irányításváltás után egyszer fut le. A „Később” a munkamenetre elhallgatja (`sessionStorage`, nem része a mentésnek); első telepítésnél nincs sáv. A gyorsítótár-név továbbra is a fájlok hash-éből készül (`tools/stamp-sw.mjs`).
+- **CSV-export (Riportközpont):** a kijelölt mérések skálánkénti sorai: kérdőív, kérdőív neve, skála, dátum (ISO), pontszám, minimum, maximum. Napló, jegyzet, tételes válasz, szabad szöveg és biztonsági jelző nem kerül bele, a krízisre utaló tétel értéke nem külön oszlop (csak a skála összesített értéke). Képletinjekció ellen a `=`, `+`, `-`, `@`, tabulátor, CR kezdetű szöveges cella elé aposztróf kerül (a tiszta szám cellák számok maradnak); UTF-8 BOM, CRLF sorvég; választható formátum: magyar (pontosvessző, tizedesvessző; hu nyelven alapértelmezett) vagy nemzetközi (vessző, tizedespont). Helyben generált letöltés, hálózat nincs; a felület jelzi, hogy a fájl titkosítatlan.
+- **Technika:** új lusta modulok `src/features/update-notice.mjs` (az `app.mjs` csak váró service worker esetén tölti, induláskor +0 kérés; az `app.mjs` 102 399 / 102 400 bájt) és `src/features/csv-export.mjs` (a `use-views` jegyzékén át, `csvMount`); mindkettő a `sw.js` listában, a CSV a `bundle.mjs`-ben is (a frissítés-sáv a `file://` változatban nem értelmezett). Új hash-nézet nincs. Mentésformátum és pontozás változatlan, új tároló kulcs nincs.
+- **Szövegek:** 9 új felületi szöveg hu/en/de (`tools/i18n-check.mjs --strict` 130/130).
+- **Tesztek:** új `tests/csv-export-test.mjs` (képletvédelem, BOM, ékezetes adat, formátumok, adatminimum, a sáv viselkedése), `tests/browser-csv-test.mjs` (letöltés hu és en nyelven) és `tests/browser-update-test.mjs` (két service worker-változat, nincs automatikus újratöltés, elhallgatás, átvétel); CI-ben is.
+- **Nem ellenőrzött:** valódi telefonon a PWA-frissítés (iOS Safari, telepített PWA) és a táblázatkezelők (Excel, LibreOffice, Sheets) tényleges képletkezelése; az en/de fordítás anyanyelvi átnézése.
+
+## 10.50 – Mentés-biztonság: utolsó mentés, emlékeztető, tartós tár, megosztás (2026-12-16)
+
+- **Utolsó mentés:** a Beállításokban új „Mentés-biztonság” kártya mutatja, mikor mentettél utoljára (dátum és „N napja”). A jelzés eszközszintű `localStorage` kulcs (`psyche-lastbackup`, a 2–5. profilnál `-N` végződéssel), mint a `psyche-intro`: **nem része a mentésnek**, a mentésformátum, a `state.log` és a `custom-2` kapcsoló-tömb nem változott, új mentéskulcs nincs. A sima és a titkosított mentés, valamint a megosztás is frissíti; privát munkamenetben nem íródik.
+- **Emlékeztető:** ha van adat, és az utolsó mentés (vagy a régi, titkosított mentés `custom-0` ideje) több mint 14 napos, vagy még nem volt, a kezdőlapon szelíd sor jelenik meg. „Később (7 nap)” halasztja, „Ne emlékeztess” kikapcsolja; a Beállításokban visszakapcsolható. Nincs értesítés, nincs hálózat.
+- **Tartós tárhely:** a `navigator.storage.persist()` csak a „Tartós tárhely kérése” gombra fut le, állapotjelzéssel (tartós / nem tartós / nem adta meg / nem támogatott) és a használt és elérhető hely kiírásával (`storage.estimate()`), ha a böngésző adja. A böngésző dönt, a szöveg nem ígér garanciát.
+- **Megosztás:** ahol a böngésző a fájlmegosztást támogatja (`navigator.canShare({files})`, jellemzően mobil), „Mentés megosztása” gomb a rendszer megosztás-lapját nyitja; megszakításkor nem jelöl mentést, hibánál fájlletöltésre vált. A megosztott fájl titkosítatlan, ezt a felület kimondja.
+- **Technika:** új lusta modul `src/features/backup-safety.mjs` (csak a Beállításokban töltődik, `globalThis.psycheUse.backupSafety`; az önálló `PSYCHE.html`-ben előre benne van, a `sw.js` listájában is). Kis bővítés a `reminders.mjs`-ben (szabály, kulcsok, kezelő) és a `settings.mjs`-ben (kártya helye, jelölés). Az `app.mjs` nem változott.
+- **Szövegek:** 25 új felületi szöveg hu/en/de (`tools/i18n-check.mjs --strict` 130/130).
+- **Tesztek:** új `tests/backup-safety-test.mjs` (szabály idő-mockkal, kulcsok, megosztás, tartós tár, a mentés nem tartalmaz új kulcsot) és `tests/browser-backup-safety-test.mjs` (emlékeztető, halasztás, kikapcsolás, letöltés, mockolt tartós tár és Web Share, privát mód, en/de, 390 px, 44 px célpont); a CI-be is felvéve.
+- **Nem ellenőrzött:** valódi mobil megosztás-lap (iOS Safari, Android Chrome) és valódi `persist()` viselkedés (a teszt mockol); az en/de fordítás anyanyelvi átnézése.
+
+## 10.37 – Új kérdőívek: PSWQ, RRS-10, IUS-12 és ECR-RS (2026-12-16)
+
+- **Kérdőívek (saját használatra, a licenc a tulajdonos felelőssége):** PSWQ (16 tétel, 1–5, fordított: 1., 3., 8., 10., 11.), RRS-10 (10 tétel, 1–4, töprengés és reflektálás külön összeggel), IUS-12 (12 tétel, 1–5, prospektív és gátló rész), ECR-RS (9 tétel × 4 kapcsolat, 1–7, az 1–4. tétel fordított, skálánként átlag). Mind a négynél a tételek és a pontozás nyílt hozzáférésű közleményből ellenőrzött (`content/sources.json`).
+- **Nincs sávhatár és klinikai határérték.** A magyar tételszöveg helyi fordítás: „az eredeti skála validált · a helyi fordítás nem validált”. Az IUS-12-nek van validált magyar változata (Bakos és Koós 2024), ezt csak hivatkozzuk. Az ECR-RS nem azonos az ECR-R-rel, a pontszámok nem hasonlíthatók össze.
+- **Tartalom:** 8 új skálafejezet (pswq.total, rrs.brood, rrs.reflect, ius12.total/pros/inh, ecrrs.anx/avd) hu/en/de, kérdőív-fordítások, 12 tudástár-bejegyzés en/de.
+- **Tesztek:** `tests/new-instruments-test.mjs` (kézzel számolt arany értékek), a `tests/lib/golden-scorer.mjs` receptjei és a `scoring-golden.json` fixture (a korábbi 63 kérdőív adata változatlan).
+- **Számok:** 67 kérdőív, 1555 tétel, 264 skála, 425 szócikk, 151 tesztpár.
+
+## 10.49 – Számok és verziófeliratok egységesítése (2026-12-16)
+
+- **Egy forrás:** a kiadásszám a `src/core/format.mjs`-ből jön (kezdőlap, saját központ); a kérdőívszám a katalógusból (`ids.length`: profil, kezdőlap, könyvtár, Továbbiak, Tudástár), a tudástár-bejegyzések száma a `depth8.mjs` `articleCount8` értékéből. A korábbi beégetett „/ 63”, „62 kérdőív”, „411 bejegyzés” és „PSYCHE 10.2” feliratok megszűntek (a „Továbbiak” oldal 62-je és a tudástár 411-e eltért a valóditól).
+- **Dokumentáció:** a `docs/MASTER-PROMPT.md` és az `AGENTS.md` tényszámai 63 kérdőívre és 256 skálára, a README és az `index.html` lábléce a 10.49 kiadásra frissült. Szabály nem változott.
+- **Teszt:** új `tests/consistency-test.mjs`: elbukik, ha dokumentációban vagy felületi kódban beégetett kérdőív-, skála-, szócikk- vagy kiadásszám eltér a katalógustól, az audittól vagy a `VERSION`-től.
+- Nincs mentésformátum-, pontozás- vagy tartalomváltozás. Az `app.mjs` 102 090 bájtról 102 211 bájtra változott (keret: 102 400).
+
+## 10.51 – Olvashatóság: betűméret, sorköz, nagy kontraszt (2026-12-16)
+
+- **Beállítások:** a Beállításokban új „Olvashatóság” szakasz: betűméret 100 / 115 / 130%, sorköz (normál, tágas, nagyon tágas), nagy kontraszt (rendszer szerint, be, ki). Minden gomb legalább 44×44 px. hu/en/de felirat (`i18n-check --strict` 130/130).
+- **Tárolás:** eszközszintű `localStorage` kulcs (`psyche-read51`), nem része a mentésnek; mentési kulcs vagy formátum nem változott.
+- **Villanásmentes alkalmazás:** külső, CSP-barát `read-boot.js` a `<head>`-ben (nincs inline szkript); a `<html>` elem `data-fs`, `data-lh`, `data-hc` attribútumait a megjelenítés előtt állítja, és figyeli a `prefers-contrast: more` változását. Az önálló `PSYCHE.html`-ben a szkript hash-e a bundle CSP-jébe kerül.
+- **CSS:** a nagyítás a `main` és a lábléc `zoom` tulajdonsága (az elrendezés újraszámolódik, nincs vízszintes túlcsordulás), tartalék `@supports not (zoom:1)`; nagy kontraszt tokenek mindkét témafamíliában; `@media(forced-colors:active)` ág (rendszerszínek, a krízisblokk kerete és a sávminták megmaradnak). A fejléc- és fülgombok 42 px-ről 44 px-re nőttek.
+- **Kontrasztmérés:** a `tools/contrast-check.mjs` három új móddal bővült (porcelain, obsidian, aurora + nagy kontraszt); a `tests/contrast-test.mjs` a nagy kontraszt módban AAA-t (7:1) vár a szövegre és a krízisblokkra.
+- **Technika:** új lusta modul `src/features/read-prefs.mjs` (a Beállításokból töltődik, `globalThis.psycheUse.readPrefs`); az `app.mjs` mérete változatlan. `bundle.mjs` és `sw.js` listája frissítve.
+- **Teljesítménykeret:** a kérés-keret 64-ről 65-re nőtt (a `read-boot.js` külön fájl, 969 bájt; a megjelenítés előtt kell futnia, és a CSP nem enged inline szkriptet); a gzip-keret változatlan 520 KB (mért indulás: 513 KB gzip).
+- **Tesztek:** új `tests/read-boot-test.mjs` (Node) és `tests/browser-readprefs-test.mjs` (Playwright, `lib-server`); az axe-teszt két nagy kontraszt-futással bővült.
 
 ## 10.40 – Használat: bevezető, haladás, globális keresés (2026-12-16)
 

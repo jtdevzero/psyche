@@ -48,6 +48,24 @@ try{
  }
  await go('history','.card')
  assert.equal(await q(page,'.state10'),0,'adatnál nincs üres állapot')
+ // 10.54: hiányzó eredmény és ismeretlen útvonal: szelíd üzenet egy h1-gyel; minden nézetnek pontosan egy h1; érintési célpontok >= 44 px
+ for(const [h,key] of [['result/123','noResult'],['nincs-ilyen-nezet','noView'],['test/nincs-ilyen','noView']]){
+  await go(h,`.state10[data-state="${key}"]`)
+  assert.equal(await q(page,'main h1'),1,h+': pontosan egy h1')
+  assert.equal(await q(page,'.state10[role="status"] h1.state10-t'),1,h)
+ }
+ await go('home','#list');assert.equal(await q(page,'.state10[data-state="noView"]'),0,'#home továbbra is a Felfedezés')
+ const small=async()=>page.evaluate(()=>[...document.querySelectorAll('main a.tag,main summary,main a.readChip,#mode,a.brand,main label:has(input[type=checkbox])')].filter(e=>e.getClientRects().length).map(e=>[e.className||e.tagName,Math.round(e.getBoundingClientRect().height)]).filter(([,h])=>h<44))
+ for(const h of ['test/who5','settings','library','result/'+T0]){
+  await go(h,'main h1');assert.equal(await q(page,'main h1'),1,h+': pontosan egy h1')
+  assert.deepEqual(await small(),[],h+': 44 px alatti célpont')
+ }
+ // nyelvválasztó: a kiválasztott gomb vizuálisan is más (háttér és jel), nem csak aria-pressed
+ await go('settings','[data-lang]')
+ const lang=await page.evaluate(()=>[...document.querySelectorAll('[data-lang]')].map(b=>({p:b.getAttribute('aria-pressed'),bg:getComputedStyle(b).backgroundColor,mark:getComputedStyle(b,'::before').content})))
+ assert.equal(lang.filter(l=>l.p==='true').length,1)
+ for(const l of lang.filter(l=>l.p==='false'))assert.notEqual(l.bg,lang.find(x=>x.p==='true').bg,'aktív és inaktív nyelvgomb háttere különbözik')
+ assert.match(lang.find(x=>x.p==='true').mark,/\u2713/)
  // en nyelv: az állapotok és a sablon fordítva jelennek meg
  const en=await browser.newContext({viewport:{width:390,height:800}})
  await en.addInitScript(()=>localStorage.setItem('psyche-lang','en'))

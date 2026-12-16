@@ -15,13 +15,13 @@ ok(Math.abs(ratio(parseHex('#767676'),parseHex('#fff'))-4.54)<0.01,'#767676/#fff
 // 2) minden token pár AA felett, mindhárom témában
 const rows=measure(css)
 const themes=new Set(rows.map(r=>r.theme))
-ok(['porcelain','obsidian','aurora'].every(t=>themes.has(t)),'mindhárom téma mérve')
+ok(['porcelain','obsidian','aurora','porcelain-hc','obsidian-hc','aurora-hc'].every(t=>themes.has(t)),'mindhárom téma és a nagy kontraszt módja is mérve')
 for(const r of rows){
  ok(!r.error,`${r.theme}: ${r.name}: ${r.error}`)
  ok(r.pass,`${r.theme}: ${r.name}: ${r.ratio?.toFixed(2)}:1 < ${r.min}`)
 }
 ok(rows.some(r=>/krízisblokk/.test(r.name)),'krízisblokk-párok mérve')
-ok(rows.filter(r=>/tartományszín \(sáv\)/.test(r.name)).length>=30,'mind az 5 tartomány × 2 pár × 3 téma mérve')
+ok(rows.filter(r=>/tartományszín \(sáv\)/.test(r.name)).length>=60,'mind az 5 tartomány × 2 pár × 6 téma/mód mérve')
 
 // 3) a hibás pár tényleg hibát ad (a mérő nem mindent enged át)
 const bad=css.replace('--crisis-text:#14303b','--crisis-text:#9ab')
@@ -43,9 +43,17 @@ ok(/\.crisis\{[^}]*border-inline-start:6px solid/.test(css)&&/\.crisis h3::befor
 ok(!/\.crisis\{[^}]*#fff1df/.test(css)&&!/\.dark \.crisis/.test(css),'a régi barackszínű krízisblokk-háttér eltűnt')
 ok(/@media print\{\s*\.crisis\{[^}]*border:2px solid #000/.test(css),'nyomtatásban a krízisblokk fekete keretes')
 
+// 5b) 10.51 nagy kontraszt: a módban a küszöb szigorúbb (szöveg/krízisblokk legalább 7:1, AAA), kényszerített színek ág van, a korai szkript a data-hc-t állítja
+for(const r of rows.filter(r=>/-hc$/.test(r.theme)&&/^(szöveg|krízisblokk szöveg|halvány szöveg)/.test(r.name)))ok(r.ratio>=7,`${r.theme}: ${r.name}: ${r.ratio.toFixed(2)}:1 < 7 (AAA)`)
+ok(/@media\(forced-colors:active\)\{[^]*\.crisis\{[^}]*border:2px solid CanvasText/.test(css),'forced-colors: a krízisblokk kerete rendszerszínű')
+ok(/@media\(forced-colors:active\)\{[^]*\.lolli10-rail i\{[^}]*forced-color-adjust:none/.test(css),'forced-colors: a sávminta megmarad')
+const boot=readFileSync(new URL('../read-boot.js',import.meta.url),'utf8')
+ok(/prefers-contrast: more/.test(boot)&&/data-hc/.test(boot)&&/psyche-read51/.test(boot),'read-boot.js: prefers-contrast és eszközszintű kulcs')
+ok(!/\.crisis[^{]*\{[^}]*display:none/.test(css),'a krízisblokk semmilyen módban nem rejthető el')
+
 // 6) a krízisblokk tartalma változatlan és kikapcsolhatatlan (a részletes tesztek: crisis-test, crisis-matrix-test)
 const h=crisisBlock(['self-harm'])
 ok(h.includes('116-123')&&h.includes('112')&&/pszichológus/.test(h)&&h.includes('class="crisis"'),'krízisblokk tartalma és osztálya megvan')
 
 if(fail){console.log(fail+' hiba');process.exit(1)}
-console.log(`contrast-test: ${rows.length} pár (3 téma) rendben, a sávok mintázottak, a krízisblokk kék–türkiz`)
+console.log(`contrast-test: ${rows.length} pár rendben (3 téma + 3 nagy kontraszt), a sávok mintázottak, a krízisblokk kék–türkiz`)

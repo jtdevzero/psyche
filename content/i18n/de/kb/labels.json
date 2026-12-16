@@ -254,5 +254,13 @@
  "labels.mspss.FR": "Freunde",
  "labels.csi.total": "Beziehungszufriedenheit (CSI-4)",
  "labels.wfc.WIF": "Konflikt Arbeit → Familie",
- "labels.wfc.FIW": "Konflikt Familie → Arbeit"
+ "labels.wfc.FIW": "Konflikt Familie → Arbeit",
+ "labels.pswq.total": "Sorgen (PSWQ)",
+ "labels.rrs.brood": "Grübeln (Brooding)",
+ "labels.rrs.reflect": "Reflektieren (Reflection)",
+ "labels.ius12.total": "Intoleranz gegenüber Unsicherheit (IUS-12)",
+ "labels.ius12.pros": "Prospektive Angst",
+ "labels.ius12.inh": "Hemmende Angst",
+ "labels.ecrrs.anx": "Bindungsangst (ECR-RS)",
+ "labels.ecrrs.avd": "Bindungsvermeidung (ECR-RS)"
 }

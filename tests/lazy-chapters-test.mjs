@@ -7,7 +7,7 @@ const root=fileURLToPath(new URL('..',import.meta.url))
 const gen=root+'src/generated/'
 const {chapterIndex,chapterVersion}=await import(gen+'chapters.mjs')
 const slugs=Object.keys(chapterIndex)
-assert.equal(slugs.length,256,'256 fejezet a jegyzékben')
+assert.equal(slugs.length,264,'264 fejezet a jegyzékben')
 assert.match(chapterVersion,/^[0-9a-f]{12}$/)
 // 1. a jegyzék könnyű és nem tartalmaz szöveget
 assert.ok(statSync(gen+'chapters.mjs').size<60*1024,'a jegyzék kisebb 60 KB-nál: '+statSync(gen+'chapters.mjs').size)
@@ -30,7 +30,7 @@ for(const lang of ['en','de']){
  for(const f of readdirSync(gen).filter(f=>new RegExp('^ch-'+lang+'-[a-z0-9]+\\.mjs$').test(f))){
   for(const [slug,t] of Object.entries((await import(gen+f)).default)){assert.ok(huSlugs.has(slug),lang+' '+slug+' magyar forrása megvan');assert.ok(t.title&&t.sections.length);n++}
  }
- assert.equal(n,256,lang+': 256 fordított fejezet')
+ assert.equal(n,264,lang+': 264 fordított fejezet')
 }
 // 3. a régi monolit fájlok nincsenek többé, és induláskor semmi nem importálja a csomagokat
 for(const old of ['chapters.en.mjs','chapters.de.mjs'])assert.ok(!readdirSync(gen).includes(old),old+' megszűnt')

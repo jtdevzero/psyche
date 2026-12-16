@@ -1,4 +1,4 @@
-const cacheName='psyche-static-39ae5371de85'
+const cacheName='psyche-static-f7a954132b1a'
 const assets=[
   "./",
   "./index.html",
@@ -18,6 +18,7 @@ const assets=[
   "./src/features/audit-page.mjs",
   "./src/features/use-intro.mjs",
   "./src/features/use-views.mjs",
+  "./src/features/use-reports.mjs",
   "./src/generated/audit-public.mjs",
   "./src/features/therapist.mjs",
   "./src/features/reader.mjs",
@@ -55,6 +56,7 @@ const assets=[
   "./src/generated/ch-ders.mjs",
   "./src/generated/ch-des.mjs",
   "./src/generated/ch-ecr.mjs",
+  "./src/generated/ch-ecrrs.mjs",
   "./src/generated/ch-ess.mjs",
   "./src/generated/ch-ft.mjs",
   "./src/generated/ch-fti.mjs",
@@ -66,6 +68,7 @@ const assets=[
   "./src/generated/ch-iief.mjs",
   "./src/generated/ch-imago.mjs",
   "./src/generated/ch-ips.mjs",
+  "./src/generated/ch-ius12.mjs",
   "./src/generated/ch-kolbe.mjs",
   "./src/generated/ch-kotodes.mjs",
   "./src/generated/ch-las.mjs",
@@ -81,8 +84,10 @@ const assets=[
   "./src/generated/ch-pedt.mjs",
   "./src/generated/ch-phq9.mjs",
   "./src/generated/ch-pss.mjs",
+  "./src/generated/ch-pswq.mjs",
   "./src/generated/ch-pulse.mjs",
   "./src/generated/ch-pvq.mjs",
+  "./src/generated/ch-rrs.mjs",
   "./src/generated/ch-rses.mjs",
   "./src/generated/ch-saps.mjs",
   "./src/generated/ch-saq.mjs",
@@ -159,13 +164,20 @@ const assets=[
   "./content/munka.mjs",
   "./content/eroforras.mjs",
   "./content/szokasok.mjs",
-  "./content/special.mjs"
+  "./content/special.mjs",
+  "./src/features/update-notice.mjs",
+  "./src/features/csv-export.mjs",
+  "./src/features/backup-safety.mjs",
+  "./read-boot.js",
+  "./src/features/read-prefs.mjs"
 ]
 const urls=new Set(assets.map(p=>new URL(p,self.registration.scope).href))
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const cache=await caches.open(cacheName)
  await cache.addAll(assets.map(p=>new Request(new URL(p,self.registration.scope),{cache:'reload'})))
 })()))
+// az új változat csak a felhasználó gombnyomására lép életbe (nincs automatikus átvétel), így kitöltés közben nem frissül az oldal
+self.addEventListener('message',e=>{if(e.data&&e.data.type==='SKIP_WAITING')self.skipWaiting()})
 self.addEventListener('activate',e=>e.waitUntil((async()=>{
  for(const key of await caches.keys())if(key.startsWith('psyche-static-')&&key!==cacheName)await caches.delete(key)
  await self.clients.claim()

@@ -46,7 +46,11 @@ export function parseRules(css){
 const THEMES={
  porcelain:{label:'porcelain (világos)',base:['body',':root','body[data-theme=porcelain]'],board:['.board10'],dom:s=>['.board10 [data-dom]',`.board10 [data-dom="${s}"]`]},
  obsidian:{label:'obsidian (sötét)',base:['body',':root','body.dark','body[data-theme=obsidian]'],board:['.board10','body.dark .board10'],dom:s=>['.board10 [data-dom]',`.board10 [data-dom="${s}"]`,`body.dark .board10 [data-dom="${s}"]`]},
- aurora:{label:'aurora (sötét)',base:['body',':root','body.dark','body[data-theme=aurora]'],board:['.board10','body.dark .board10'],dom:s=>['.board10 [data-dom]',`.board10 [data-dom="${s}"]`,`body.dark .board10 [data-dom="${s}"]`]}
+ aurora:{label:'aurora (sötét)',base:['body',':root','body.dark','body[data-theme=aurora]'],board:['.board10','body.dark .board10'],dom:s=>['.board10 [data-dom]',`.board10 [data-dom="${s}"]`,`body.dark .board10 [data-dom="${s}"]`]},
+ // 10.51 · nagy kontraszt mód (html[data-hc=on]): ugyanazok a párok, a nagy kontraszt tokenjeivel
+ 'porcelain-hc':{label:'porcelain + nagy kontraszt',base:['body',':root','body[data-theme=porcelain]','html[data-hc=on] body'],board:['.board10','html[data-hc=on] .board10'],dom:s=>['.board10 [data-dom]',`.board10 [data-dom="${s}"]`,'html[data-hc=on] .board10 [data-dom]']},
+ 'obsidian-hc':{label:'obsidian + nagy kontraszt',base:['body',':root','body.dark','body[data-theme=obsidian]','html[data-hc=on] body','html[data-hc=on] body.dark'],board:['.board10','body.dark .board10','html[data-hc=on] .board10','html[data-hc=on] body.dark .board10'],dom:s=>['.board10 [data-dom]',`.board10 [data-dom="${s}"]`,`body.dark .board10 [data-dom="${s}"]`,'html[data-hc=on] .board10 [data-dom]','html[data-hc=on] body.dark .board10 [data-dom]']},
+ 'aurora-hc':{label:'aurora + nagy kontraszt',base:['body',':root','body.dark','body[data-theme=aurora]','html[data-hc=on] body','html[data-hc=on] body.dark'],board:['.board10','body.dark .board10','html[data-hc=on] .board10','html[data-hc=on] body.dark .board10'],dom:s=>['.board10 [data-dom]',`.board10 [data-dom="${s}"]`,`body.dark .board10 [data-dom="${s}"]`,'html[data-hc=on] .board10 [data-dom]','html[data-hc=on] body.dark .board10 [data-dom]']}
 }
 function collect(rules,sels){
  const out={}
@@ -90,6 +94,7 @@ const PAIRS=[
  ['halvány szöveg / kártyafelület','--muted','--surface',4.5],
  ['kiemelő szín (hivatkozás) / oldalháttér','--blue','--page',4.5],
  ['kiemelő szín (hivatkozás) / kártyafelület','--blue','--surface',4.5],
+ ['aktív választó (nyelv): felület / kiemelő szín háttér','--surface','--blue',4.5],
  ['sávérték (jade) szám / kártyafelület','--jade6','--surface',4.5],
  ['sávjelölő (jade) / kártyafelület','--jade6','--surface',3],
  ['arany szöveg / kártyafelület','--gold6','--surface',4.5],

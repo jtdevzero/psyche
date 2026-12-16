@@ -5,6 +5,7 @@ import {$,main} from '../core/dom.mjs'
 import {stateView} from '../ui/states.mjs'
 import {seal,unpack,mergeProfile,migrate7,dryRestore} from '../../backup.mjs'
 import {i18nLang} from '../../loader.mjs'
+import {markBackup} from './reminders.mjs'
 export function createSettings(ctx){
  const {slot,save,lockNow,panel,rememberHub,empty}=ctx
  function privacy(){
@@ -50,7 +51,7 @@ export function createSettings(ctx){
     const a=document.createElement('a')
     a.href=URL.createObjectURL(new Blob([JSON.stringify(data)],{type:'application/json'}))
     if(!ctx.temporary){ctx.state.log??={};ctx.state.log['custom-0']={time:Date.now(),text:'',values:[]};save()}
-    a.download='psyche-'+new Date().toISOString().replace(/[:.]/g,'-')+'.locked.json';a.click()
+    a.download='psyche-'+new Date().toISOString().replace(/[:.]/g,'-')+'.locked.json';a.click();markBackup(ctx.temporary,slot)
     setTimeout(()=>URL.revokeObjectURL(a.href),3000)
     pass.value=$('#repeat').value='';message.textContent='Elindult a titkosított fájl letöltése.'
    }catch{message.textContent='Nem sikerült a titkosítás. Használj HTTPS-kapcsolatot támogató böngészőt.'}
@@ -111,14 +112,24 @@ export function createSettings(ctx){
    main.inert=ctx.stale
   }
  }
+ // 10.51 · olvashatóság: lusta modul, eszközszintű beállítás (nem a mentésben)
+ function readPrefsMount(){
+  const host=document.createElement('div');host.id='readPrefs';main.querySelector('.panel')?.append(host)
+  const u=globalThis.psycheUse??={}
+  ;(u.readPrefs?Promise.resolve():import('./read-prefs.mjs')).then(()=>u.readPrefs(host)).catch(()=>host.remove())
+ }
  function settings(){
-  panel(`<h2>Saját adatok</h2><h3>Nyelv · Language · Sprache</h3><div class="tools" role="group" aria-label="Nyelv">${[['hu','Magyar'],['en','English'],['de','Deutsch']].map(([c,n])=>`<button class="btn" data-lang="${c}" aria-pressed="${c===i18nLang}">${n}</button>`).join('')}</div><p>Az angol és a német változat fokozatosan készül: a kérdőívek szövegei fordítottak, a többi rész egyelőre magyarul jelenik meg. A fordítások helyiek és nem validáltak.</p>${privacy()}<p>A PSYCHE ezen a böngészőn tárolja a félbehagyott válaszokat, a kész mérések pontszámait, a célokat és a naplót. A kitöltés végén a tételes válaszokat eldobja. A régi oldal mentéseihez nem nyúl.</p>
+  panel(`<h1 class="h2like">Saját adatok</h1><h3>Nyelv · Language · Sprache</h3><div class="tools" role="group" aria-label="Nyelv">${[['hu','Magyar'],['en','English'],['de','Deutsch']].map(([c,n])=>`<button class="btn" data-lang="${c}" aria-pressed="${c===i18nLang}">${n}</button>`).join('')}</div><p>Az angol és a német változat fokozatosan készül: a kérdőívek szövegei fordítottak, a többi rész egyelőre magyarul jelenik meg. A fordítások helyiek és nem validáltak.</p>${privacy()}<p>A PSYCHE ezen a böngészőn tárolja a félbehagyott válaszokat, a kész mérések pontszámait, a célokat és a naplót. A kitöltés végén a tételes válaszokat eldobja. A régi oldal mentéseihez nem nyúl.</p>
+  <section id="bkSafe" class="taskBox"></section>
   <p>A sima JSON-fájl titkosítatlan. A fájl jelszava és a helyi védelem külön állítható be. Az ugyanazon webhelyen futó alkalmazások hozzáférhetnek a helyi tárhoz. Kerüld a megosztott eszközöket és az egyidejű szerkesztést több lapon.</p>
   <h3>Terapeutamód</h3><p>Külön, kötelezően titkosított tároló más emberek adataihoz. Nem keveredik a saját profilod adataival.</p><a class="tag" href="#therapist">Terapeutamód →</a> <a class="tag" href="#thtask">Feladat kitöltése terapeuta fájljából →</a><h3>Bevezető</h3><p>A rövid első bemutató bármikor újra megnyitható.</p><a class="tag" href="#intro">Bevezető újranyitása →</a><h3>Visszaállítási pont</h3><p>A titkosított másolat jelszóval védett helyreállítási pont. Az ellenőrzés után külön választható a teljes profil visszaállítása vagy az új elemek hozzáadása.</p><p>Jelszó nélkül a védett fájlt nem lehet visszaállítani. A jelszót külön őrizd meg.</p><div class="vault"><label>Jelszó a mentéshez vagy megnyitáshoz<input id="pass" type="password" autocomplete="off" placeholder="Legalább 12 karakter"></label><label>Jelszó újra · csak új mentéshez<input id="repeat" type="password" autocomplete="off"></label><button class="btn" id="lock">Ellenőrzött, titkosított másolat letöltése</button></div><h3>Visszatöltés</h3><p>PSYCHE teljes mentést válassz. Azonos időpontú méréseknél és jegyzeteknél, illetve azonos teszt piszkozatánál a helyi változat marad meg. A többi PSYCHE-lapot előbb zárd be.</p><div class="vault"><input id="backupFile" type="file" accept=".json" aria-label="PSYCHE-mentés"><button id="inspect">Fájl ellenőrzése</button><button id="dryrun">Próbavisszaállítás (semmit nem ír át)</button><strong id="preview"></strong><button hidden class="btn" id="apply">Új adatok hozzáadása</button></div><div class="tools"><button id="export" class="btn">Sima JSON letöltése</button><button id="erase">PSYCHE-adatok törlése</button></div><p id="msg" role="status"></p><div id="stateSlot"></div>`)
   backupControls()
   privacyEvents()
+  const u50=globalThis.psycheUse??={}
+  ;(u50.backupSafety?Promise.resolve():import('./backup-safety.mjs')).then(()=>{if($('#bkSafe'))u50.backupSafety(ctx,$('#bkSafe'))}).catch(()=>{})
+  readPrefsMount()
   document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{try{localStorage.setItem('psyche-lang',b.dataset.lang)}catch{};location.reload()})
-  $('#export').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({version:1,...ctx.state},null,2)],{type:'application/json'}));a.download='psyche.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+  $('#export').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({version:1,...ctx.state},null,2)],{type:'application/json'}));a.download='psyche.json';a.click();markBackup(ctx.temporary,slot);setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
   $('#erase').onclick=()=>{if(confirm('Végleg törlöd az összes PSYCHE-mérést, félbehagyott választ és jegyzetet?')){ctx.state=empty();if(!ctx.temporary)rememberHub(null);save().then(ok=>{settings();$('#msg').textContent=ok||ctx.temporary?'A munkamenetet kiürítettük.':'A törlés nem menthető.'})}}
  }
  return settings

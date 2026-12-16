@@ -62,6 +62,10 @@ const books={
  "sas": "readings-3.mjs",
  "bscs": "readings-3.mjs",
  "sccs": "readings-onkep.mjs",
+ "pswq": "readings-4.mjs",
+ "rrs": "readings-4.mjs",
+ "ius12": "readings-4.mjs",
+ "ecrrs": "readings-4.mjs",
  "ysq": "readings-ysq.mjs"
 }
 export async function loadReading(id){

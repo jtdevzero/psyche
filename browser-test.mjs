@@ -178,7 +178,7 @@ try{
  await page.reload()
  await page.waitForSelector('#recent')
  await view('lexicon','#count8')
- assert.match(await page.locator('#count8').innerText(),/413/)
+ assert.match(await page.locator('#count8').innerText(),/425/)
  await page.selectOption('.search8 select','Skála')
  await page.fill('.search8 input','erzelmi deprivacio')
  await page.click('#hits8 a[href="#read/ysq/ed"]')
@@ -214,7 +214,7 @@ try{
  // a három Markdown-mintafejezet (ysq.ed/ab/ma) részletes tesztje: tests/browser-chapter-test.mjs
  await view('chapter9/ysq/ma/deep','#md10')
  await view('library10','#filter10')
- assert.equal(await page.locator('#list10 a').count(),256)
+ assert.equal(await page.locator('#list10 a').count(),264)
  await page.fill('#filter10','erzelmi deprivacio')
  await page.click('#list10 a[href="#chapter9/ysq/ed"]')
  await page.waitForSelector('.intro10')

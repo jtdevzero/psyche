@@ -222,5 +222,13 @@
  "probes.mspss.FR": "Melyik barátoddal tudnád megosztani azt is, ami nem tűnik jó hírnek?",
  "probes.csi.total": "Melyik kérdésnél gondolkodtál el legtovább, és mit mutat ez a kapcsolatról?",
  "probes.wfc.WIF": "Mi az, ami a munkából az otthoni estébe áthúzódik, és mit tennél érte, ha egyetlen szabályt módosíthatnál?",
- "probes.wfc.FIW": "Mi az, ami az otthoni életből a munkanapba szivárog, és kitől vagy mitől kaphatnál ebben támogatást?"
+ "probes.wfc.FIW": "Mi az, ami az otthoni életből a munkanapba szivárog, és kitől vagy mitől kaphatnál ebben támogatást?",
+ "probes.pswq.total": "Melyik aggodalom szólt hangosan, de utólag kevésbé volt jogos, és melyik jelzett valódi teendőt?",
+ "probes.rrs.brood": "Mi változik, ha a „miért vagyok ilyen” kérdést „mi segítene most” kérdésre cseréled?",
+ "probes.rrs.reflect": "Mikor vezetett az utánagondolás konkrét lépéshez, és mikor fordult ismételgetésbe?",
+ "probes.ius12.total": "Melyik helyzetben viselted a nem tudást jobban, mint ahogy előre vártad?",
+ "probes.ius12.pros": "Mennyi információ elég egy döntéshez, és ki dönti el, hogy elég?",
+ "probes.ius12.inh": "Milyen kis kísérletet tehetnél meg anélkül, hogy a bizonytalanság megszűnne?",
+ "probes.ecrrs.anx": "Mely kapcsolataidban számítasz arra, hogy törődnek veled, és hol kételkedsz inkább?",
+ "probes.ecrrs.avd": "Kinek mondanád el először, ha baj lenne, és kinek nem, és miért?"
 }

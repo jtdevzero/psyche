@@ -6,7 +6,7 @@
 import assert from 'node:assert/strict'
 import {readFileSync,readdirSync,existsSync} from 'node:fs'
 import {tests} from '../bank.mjs'
-import {crisisKinds,crisisKindsOfRow,crisisKindsOfDraft,crisisBlock,loadCrisisLang,HELPLINE,EMERGENCY} from '../src/features/crisis.mjs'
+import {crisisKinds,crisisKindsOfRow,crisisKindsOfDraft,crisisBlock,crisisRows,loadCrisisLang,HELPLINE,EMERGENCY} from '../src/features/crisis.mjs'
 import {thEmpty,thAddClient,thRecordResult,thSealVault,thOpenVault} from '../src/core/therapist.mjs'
 import {makeTranslator} from '../src/core/i18n-dom.mjs'
 const root=new URL('../',import.meta.url)
@@ -131,6 +131,43 @@ for(const id of Object.keys(tests).filter(x=>x!=='phq9'&&x!=='audit')){
  checks+=2
 }
 
+
+// ---------- terapeuta-összefoglaló: régi krízisjelzés + újabb ártalmatlan eredmények ----------
+{
+ const {thReportHtml}=await import('../src/features/therapist-report.mjs')
+ const d={total:['Összpont',3,0,27]},t0=Date.UTC(2025,0,1)
+ const client={code:'K-001',alias:'',sessions:[],results:[
+  {test:'phq9',d,h:'',crisis:['self-harm'],time:t0},
+  ...[1,2,3].map(i=>({test:'gad7',d:{total:['Összpont',2,0,21]},h:'',crisis:[],time:t0+i*86400000}))]}
+ for(const withNotes of [false,true]){
+  const html=thReportHtml(client,{withNotes,crisisBlock})
+  ok(html.includes('class="crisis"')&&kindsIn(html)==='self-harm'&&hasNumbers(html),'a terapeuta-összefoglaló elhagyta a régi krízisjelzést (withNotes='+withNotes+')')
+  noMethod(html,'terapeuta-összefoglaló')
+  const none=thReportHtml({...client,results:client.results.slice(1)},{withNotes,crisisBlock})
+  ok(!none.includes('class="crisis"'),'téves blokk a terapeuta-összefoglalóban')
+ }
+}
+
+// ---------- nézetek: összehasonlítás, eredményeim, idősor, profilkártya (crisisRows) ----------
+{
+ const row=(c,time)=>({id:c.id,time,d:c.r.d,safety:c.id==='phq9'&&c.answers[9]>0})
+ const calm=row(NEGATIVE[1],2),sh=row(CONDITIONS[0],1)
+ for(const lang of ['hu']){
+  const html=crisisRows([calm,sh])
+  ok(kindsIn(html)==='self-harm'&&hasNumbers(html),'crisisRows: hiányzó blokk')
+  noMethod(html,'crisisRows')
+ }
+ assert.equal(crisisRows([calm]),'');assert.equal(crisisRows([]),'')
+ assert.equal(crisisRows([sh],['gad7']),'','az ids szűrő nem működik')
+ ok(crisisRows([sh],['phq9']).includes('116-123'))
+ const a=read('app.mjs')
+ const slice=(from,to)=>a.slice(a.indexOf(from),a.indexOf(to,a.indexOf(from)))
+ for(const [name,from,to] of [['összehasonlítás','function pairView','function draw'],['profilkártya','function cardView','\nfunction seriesView'],['idősor','function seriesView','\nfunction quality'],['eredményeim',"view==='history'","\n"]]){
+  const src=slice(from,to);ok(src.includes('crisisRows('),name+': nincs krízisblokk a nézetben')
+  ok(!/settings|localStorage|hideCrisis|noCrisis/i.test(src.split('\n').filter(l=>l.includes('crisisRows(')).join()),name+': feltételes krízisblokk')
+ }
+}
+
 // ---------- riport: a nyomtatható riport nem hordoz krízisblokkot ----------
 const appSrc=read('app.mjs')
 const reportSrc=read('src/features/report-book.mjs')
@@ -162,7 +199,7 @@ for(const bad of ['off','hidden','disabled','dismissed','crisis','mute']){ // a 
 }
 delete globalThis.localStorage
 // minden hívási hely feltétel nélküli: a crisisBlock( sorok nem függnek beállítástól
-const callSites=appSrc.split('\n').filter(l=>l.includes('crisisBlock('))
+const callSites=(appSrc+'\n'+read('src/features/use-reports.mjs')).split('\n').filter(l=>l.includes('crisisBlock('))
 ok(callSites.length>=5,'kevés crisisBlock-hívás az app.mjs-ben: '+callSites.length)
 for(const l of callSites)ok(!/settings|localStorage|prefs|hideCrisis|noCrisis/i.test(l),'feltételes krízisblokk-hívás: '+l.slice(0,120))
 // a tárolóban és a beállításokban nincs ilyen kapcsoló; a stíluslap sem rejti el

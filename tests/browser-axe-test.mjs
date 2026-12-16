@@ -18,9 +18,9 @@ const routes=['today','home','library10','info/ysq','chapter9/ysq/ei','settings'
 const srv=await startServer(),browser=await launch()
 const bad=[];let runs=0
 try{
- for(const [width,theme] of [[390,'porcelain'],[390,'obsidian'],[390,'aurora'],[1280,'porcelain'],[1280,'obsidian']]){
+ for(const [width,theme,hc] of [[390,'porcelain'],[390,'obsidian'],[390,'aurora'],[1280,'porcelain'],[1280,'obsidian'],[390,'porcelain','hc'],[390,'obsidian','hc']]){
   const ctx=await browser.newContext({viewport:{width,height:900},colorScheme:theme==='obsidian'?'dark':'light',reducedMotion:'reduce'})
-  await ctx.addInitScript(t=>{try{localStorage.setItem('psyche-theme7',t)}catch{}},theme)
+  await ctx.addInitScript(([t,h])=>{try{localStorage.setItem('psyche-theme7',t);if(h)localStorage.setItem('psyche-read51',JSON.stringify({fs:130,lh:1,hc:'on'}))}catch{}},[theme,hc])
   const page=await ctx.newPage()
   await seed(page,srv.url)
   for(const h of routes){
@@ -30,7 +30,7 @@ try{
    await page.evaluate(axeSrc)
    const res=await page.evaluate(tags=>axe.run(document,{runOnly:{type:'tag',values:tags}}),TAGS)
    runs++
-   for(const v of res.violations)bad.push(`${width}px ${theme} #${h}: ${v.id} (${v.impact}) × ${v.nodes.length} · ${v.nodes[0].html.slice(0,140)}`)
+   for(const v of res.violations)bad.push(`${width}px ${theme}${hc?" HC":""} #${h}: ${v.id} (${v.impact}) × ${v.nodes.length} · ${v.nodes[0].html.slice(0,140)}`)
   }
   await ctx.close()
  }

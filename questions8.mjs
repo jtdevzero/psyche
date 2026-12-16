@@ -222,8 +222,17 @@ export const probes8={
  "mspss.FR": "Melyik barátoddal tudnád megosztani azt is, ami nem tűnik jó hírnek?",
  "csi.total": "Melyik kérdésnél gondolkodtál el legtovább, és mit mutat ez a kapcsolatról?",
  "wfc.WIF": "Mi az, ami a munkából az otthoni estébe áthúzódik, és mit tennél érte, ha egyetlen szabályt módosíthatnál?",
- "wfc.FIW": "Mi az, ami az otthoni életből a munkanapba szivárog, és kitől vagy mitől kaphatnál ebben támogatást?"
+ "wfc.FIW": "Mi az, ami az otthoni életből a munkanapba szivárog, és kitől vagy mitől kaphatnál ebben támogatást?",
+ "pswq.total": "Melyik aggodalom szólt hangosan, de utólag kevésbé volt jogos, és melyik jelzett valódi teendőt?",
+ "rrs.brood": "Mi változik, ha a „miért vagyok ilyen” kérdést „mi segítene most” kérdésre cseréled?",
+ "rrs.reflect": "Mikor vezetett az utánagondolás konkrét lépéshez, és mikor fordult ismételgetésbe?",
+ "ius12.total": "Melyik helyzetben viselted a nem tudást jobban, mint ahogy előre vártad?",
+ "ius12.pros": "Mennyi információ elég egy döntéshez, és ki dönti el, hogy elég?",
+ "ius12.inh": "Milyen kis kísérletet tehetnél meg anélkül, hogy a bizonytalanság megszűnne?",
+ "ecrrs.anx": "Mely kapcsolataidban számítasz arra, hogy törődnek veled, és hol kételkedsz inkább?",
+ "ecrrs.avd": "Kinek mondanád el először, ha baj lenne, és kinek nem, és miért?"
 }
+
 // A sémákhoz és módokhoz tartozó külön kérdések
 export const schemaProbes8={
  'ysq.ed':'Melyik hiányzott legutóbb leginkább, a figyelem, a megértés vagy a gyakorlati támasz?',

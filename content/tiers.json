@@ -1536,6 +1536,54 @@
    "status": "mintafejezet",
    "review": "nincs",
    "why": "kutatott, konstruktumot mérő skála"
+  },
+  "pswq.total": {
+   "tier": "C",
+   "status": "mintafejezet",
+   "review": "nincs",
+   "why": "egytényezős szűrő vagy rövid mérőszám"
+  },
+  "rrs.brood": {
+   "tier": "B",
+   "status": "mintafejezet",
+   "review": "nincs",
+   "why": "konstruktumot mérő, kutatott alskála"
+  },
+  "rrs.reflect": {
+   "tier": "B",
+   "status": "mintafejezet",
+   "review": "nincs",
+   "why": "konstruktumot mérő, kutatott alskála"
+  },
+  "ius12.total": {
+   "tier": "C",
+   "status": "mintafejezet",
+   "review": "nincs",
+   "why": "összesített skála"
+  },
+  "ius12.pros": {
+   "tier": "C",
+   "status": "mintafejezet",
+   "review": "nincs",
+   "why": "kiegészítő alskála"
+  },
+  "ius12.inh": {
+   "tier": "C",
+   "status": "mintafejezet",
+   "review": "nincs",
+   "why": "kiegészítő alskála"
+  },
+  "ecrrs.anx": {
+   "tier": "B",
+   "status": "mintafejezet",
+   "review": "nincs",
+   "why": "konstruktumot mérő, kutatott skála"
+  },
+  "ecrrs.avd": {
+   "tier": "B",
+   "status": "mintafejezet",
+   "review": "nincs",
+   "why": "konstruktumot mérő, kutatott skála"
   }
  }
 }

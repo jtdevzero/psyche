@@ -254,5 +254,13 @@
  "essays.mspss.FR": "A barátok támogatása sokszor választott kapcsolat, ezért az idő és a kölcsönös figyelem tartja fenn. Mikor volt utoljára olyan beszélgetés, amelyben mindketten őszinték voltatok?",
  "essays.csi.total": "Négy rövid kérdés egyetlen pillanatképet ad az elégedettségről. A szám mögött lehet egy nehéz hét, egy régi sérelem vagy egy fontos hiány. Mi hiányzik most leginkább ahhoz, hogy jobbnak érezd a kapcsolatot?",
  "essays.wfc.WIF": "Amikor a munka beszivárog az otthoni időbe, az nem mindig hosszú munkaidőt jelent: lehet a gondolatok, az értesítések vagy a feszültség átvitele is. Melyik formája hat rád legerősebben?",
- "essays.wfc.FIW": "Az otthoni élet akkor ütközik a munkával, ha a feladatok vagy a gondok a munkaidőbe is átnyúlnak. Mi segítene ebben: kevesebb feladat, több segítség vagy világosabb határ?"
+ "essays.wfc.FIW": "Az otthoni élet akkor ütközik a munkával, ha a feladatok vagy a gondok a munkaidőbe is átnyúlnak. Mi segítene ebben: kevesebb feladat, több segítség vagy világosabb határ?",
+ "essays.pswq.total": "Az aggódás hasznos is lehet, ha tervezéshez vezet. A PSWQ azt kérdezi, mennyire gyakori, túlzó és nehezen kontrollálható nálad. Hol vált át a készülődés körözésbe, és mi segít kilépni belőle?",
+ "essays.rrs.brood": "A töprengés ismétlődő, önmarcangoló kérdezgetés a miértekről, amely ritkán vezet megoldáshoz. Mikor vettél észre magadon ilyen kört, és mi állította meg?",
+ "essays.rrs.reflect": "A reflektálás célzottabb utánagondolás, de önmagában nem garantál megkönnyebbülést. Mikor segített, hogy leírtad vagy átgondoltad, mi történt, és mikor nem?",
+ "essays.ius12.total": "A bizonytalanság elviselése képesség, nem jellemhiba. Az IUS-12 azt méri, mennyire nehéz számodra a nem tudás. Hol szeretnél biztosabb lenni, mint amennyire a helyzet engedi?",
+ "essays.ius12.pros": "A prospektív szorongás az előre aggódás: tudni akarod, mi jön, hogy elkerüld a meglepetést. Melyik előzetes információgyűjtés segít valóban, és melyik csak fenntartja a nyugtalanságot?",
+ "essays.ius12.inh": "Az inhibitoros szorongás a bizonytalanságban megbénulás vagy elkerülés. Melyik lépést halogatod azért, mert a kimenet nem biztos, és mi lenne egy vállalható kis lépés?",
+ "essays.ecrrs.anx": "A kötődési szorongás azt mutatja, mennyire aggódsz, hogy az adott kapcsolatban nem számítasz eléggé. Kapcsolatonként más lehet. Melyik személynél erősebb, és mi támasztja ezt alá?",
+ "essays.ecrrs.avd": "A kötődési elkerülés a közelségtől és a rászorulástól való tartózkodás az adott kapcsolatban. Kivel könnyebb megnyílni, kivel nehezebb, és mi áll a különbség mögött?"
 }

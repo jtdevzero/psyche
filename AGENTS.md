@@ -4,7 +4,7 @@ Teljes, részletes szabályzat: `docs/MASTER-PROMPT.md`. Ez a kivonat mindig ér
 
 ## A projekt
 Magyar nyelvű, statikus önismereti platform (GitHub Pages, PWA, build nélkül fut a böngészőben).
-63 kérdőív, 256 skála, tudástár, napló, tervek, helyi és titkosítható mentés, terapeutamód (kapcsolható, kötelezően titkosított).
+67 kérdőív, 264 skála, tudástár, napló, tervek, helyi és titkosítható mentés, terapeutamód (kapcsolható, kötelezően titkosított).
 Kizárólag az önismereti platform él itt. Más projekt nem kerülhet a repóba.
 
 Prioritás: 1. tartalmi mélység, 2. mérhető tartalmi architektúra, 3. vizuális egység, 4. technika.

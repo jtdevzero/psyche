@@ -158,7 +158,7 @@ main :is(.row,.tools)>*{max-width:100%;min-width:0;overflow-wrap:anywhere}
 }
 @media screen and (max-width:760px){
 header .wrap{padding:10px 0}header nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));width:100%;gap:3px;overflow:visible}
-header nav a,header nav a.active,.dark header nav a.active{display:grid;place-items:center;min-height:42px;padding:4px 1px;text-align:center;font-size:clamp(10px,2.7vw,13px);line-height:1.15;overflow-wrap:anywhere;border-radius:12px}
+header nav a,header nav a.active,.dark header nav a.active{display:grid;place-items:center;min-height:44px;padding:4px 1px;text-align:center;font-size:clamp(10px,2.7vw,13px);line-height:1.15;overflow-wrap:anywhere;border-radius:12px}
 main.wrap{width:94%}main :is(.pane,.panel,.card,.taskBox){padding:15px}
 main :is(select,textarea,input){font-size:16px}
 main :is(button,.btn){min-height:44px}
@@ -382,7 +382,7 @@ body main .atlas6 a.btn{background:#ffdfb8;color:#172939}
 .compass6 a:is(:hover,:focus) path{stroke:#fff;stroke-width:2}
 .compass6 a path{transition:stroke .18s,fill-opacity .18s}
 .tabs50{align-items:center;padding-block:.4rem}
-body main .tabs50 a{color:var(--jade6);background:var(--surface);border:var(--rim6);font-size:.93rem;line-height:1.3;min-height:42px;display:inline-flex;align-items:center}
+body main .tabs50 a{color:var(--jade6);background:var(--surface);border:var(--rim6);font-size:.93rem;line-height:1.3;min-height:44px;display:inline-flex;align-items:center}
 body main .tabs50 a:is([aria-current=page],:hover){color:white;background:#176558}
 body .portraitGrid .card{display:flex;flex-direction:column;align-items:stretch}
 .portraitGrid .card progress{height:6px}
@@ -586,7 +586,7 @@ body main .toc7 button{display:block;width:100%;padding:14px;text-align:left;whi
 .crisis h3{font-size:20px;margin:0 0 6px;letter-spacing:0}.crisis p{color:inherit;margin:8px 0}
 #md10 .md10{max-width:57ch;margin:0 auto 34px}#md10 .md10 p,#md10 .md10 li{font-size:17.5px;line-height:1.7}#md10 h2{font-size:28px;margin:30px 0 12px}#md10 h3{font-size:21px;margin:22px 0 8px}.lay10{position:relative}.layer10{display:block;font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--blue);margin:0 0 2px}.lay10[data-layer="példa"]{border-left:3px solid #9ce6cf;padding-left:14px}.lay10[data-layer="kérdés"]{border-left:3px solid #c57d31;padding-left:14px}.dlg10{border-left:3px solid var(--line);margin:12px 0;padding:2px 0 2px 14px}.dlg10 p{margin:4px 0}.dark .layer10{color:#bbbdff}@media(prefers-reduced-motion:reduce){#md10 *{scroll-behavior:auto}}
 
-body.thDark{background:#05080d}body.thDark #thPane{color:#cfd8e3}
+body[data-theme=obsidian].thDark,body[data-theme=aurora].thDark{background:#05080d}body[data-theme=obsidian].thDark #thPane,body[data-theme=aurora].thDark #thPane{color:#cfd8e3}
 #thBadge{background:#3b2a6b;color:#fff;border-color:#8a73d6}
 .thList{list-style:none;padding:0}.thList li{padding:10px 0;border-bottom:1px solid rgba(128,128,128,.25)}
 .thSessions li{margin:12px 0}#thPane fieldset{margin:10px 0;border:1px solid rgba(128,128,128,.3);border-radius:10px}
@@ -871,3 +871,80 @@ body[data-theme=aurora]{--crisis-bg:#2a2a52;--crisis-text:#f0f1fb;--crisis-link:
 button.chip10.hi10::before{content:"\25B2\A0";content:"\25B2\A0"/""}
 button.chip10.lo10::before{content:"\25BC\A0";content:"\25BC\A0"/""}
 @media print{.crisis{background:#fff;color:#000;border:2px solid #000;border-inline-start-width:8px;break-inside:avoid}.crisis strong,.crisis a,.crisis h3::before{color:#000}.lolli10-rail,.lolli10-rail i{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+.update52{position:fixed;inset:auto 12px 12px 12px;z-index:30;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;max-width:46rem;margin-inline:auto;padding:12px 16px;border:1px solid var(--line);border-radius:16px;background:var(--surface,#fff);color:inherit;box-shadow:0 8px 30px #19344a26}
+.update52 span{flex:1 1 16rem;min-width:0}
+.update52 button{min-height:44px;min-width:44px}
+@media print{.update52{display:none}}
+/* 10.51 · olvashatóság: a beállítást a read-boot.js a <html> data-fs / data-lh / data-hc attribútumaira írja (villanás nélkül) */
+html[data-fs="115"] :is(main,footer){zoom:1.15}
+html[data-fs="130"] :is(main,footer){zoom:1.3}
+@supports not (zoom:1){html[data-fs="115"] body{font-size:18.4px}html[data-fs="130"] body{font-size:20.8px}}
+html[data-lh="1"]{--rp-lh:1.85}
+html[data-lh="2"]{--rp-lh:2.1}
+html:is([data-lh="1"],[data-lh="2"]) main :is(p,li,dd,dt,blockquote,summary,td,th,label,figcaption,small){line-height:var(--rp-lh)!important}
+html:is([data-lh="1"],[data-lh="2"]) main :is(p,li,dd){max-width:75ch}
+.rp51-g{margin:10px 0}.rp51-g h4{margin:6px 0}.rp51 .tools button{min-height:44px;min-width:44px}.rp51-s{margin-top:14px}
+/* nagy kontraszt: tiszta fekete-fehér tokenek mindkét témafamíliában; a krízisblokk és a sávminták mért arányúak (tools/contrast-check.mjs) */
+html[data-hc=on] body{background:#fff;background-image:none;color:#000;--surface:#fff;--muted:#1c1c1c;--line:#767676;--blue:#0a2f9a;--jade6:#004a38;--gold6:#5e4200;--mist6:#fff;--focus:#000;--crisis-bg:#e9f3ff;--crisis-text:#000;--crisis-link:#00306b;--crisis-edge:#00306b}
+html[data-hc=on] body.dark{background:#000;background-image:none;color:#fff;--surface:#000;--muted:#ececec;--line:#8c8c8c;--blue:#a9d1ff;--jade6:#7ff0d6;--gold6:#ffd98a;--mist6:#000;--focus:#ffe14d;--crisis-bg:#00213d;--crisis-text:#fff;--crisis-link:#b7e0ff;--crisis-edge:#8fd0ff}
+html[data-hc=on] .board10,html[data-hc=on] .board10 [data-dom]{--domt:#000;--dom:#000}
+html[data-hc=on] body.dark .board10,html[data-hc=on] body.dark .board10 [data-dom]{--domt:#fff;--dom:#fff}
+html[data-hc=on] :is(.card,.pane,.panel,.paper,.taskBox,.tile9,.readCard,details,input,select,textarea,button,.btn,.tag){border:2px solid var(--line)!important}
+html[data-hc=on] main a:not(.btn,.tag){text-decoration:underline;text-underline-offset:3px}
+html[data-hc=on] body main :is(button,a).btn,html[data-hc=on] body.dark main :is(button,a).btn{background:#000;color:#fff;border-color:#000!important}
+html[data-hc=on] body.dark main :is(button,a).btn{background:#fff;color:#000;border-color:#fff!important}
+html[data-hc=on] :focus-visible,html[data-hc=on] body main :focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+html[data-hc=on] .crisis{border-width:2px;border-inline-start-width:8px}
+/* Windows nagy kontraszt / kényszerített színek: rendszerszínek, a sávminták és a krízisblokk jelei megmaradnak */
+@media(forced-colors:active){
+ .crisis{border:2px solid CanvasText;border-inline-start:8px solid CanvasText;forced-color-adjust:none;background:Canvas;color:CanvasText}
+ .crisis strong,.crisis a,.crisis h3::before{color:LinkText}
+ .lolli10-rail{forced-color-adjust:none;border:1px solid CanvasText;background:Canvas}
+ .lolli10-rail i{forced-color-adjust:none;background-color:Highlight;--c:Canvas}
+ :focus-visible{outline:3px solid Highlight}
+ button,.btn,.tag,input,select,textarea,.card,.pane{border:1px solid ButtonText}
+ button[aria-pressed=true],.rp51 .btn{outline:2px solid Highlight;outline-offset:-2px}
+}
+@media print{html[data-fs] :is(main,footer){zoom:1}}
+
+/* 10.55 – terapeutamód: tokenekre épülő szín és rendezett űrlap (világos témában a sötét szöveg nem kerülhet fehér felületre) */
+#thPane form:not(#thForm){display:grid;grid-template-columns:minmax(0,1fr);gap:14px;max-width:520px;margin:12px 0}
+#thPane form:not(#thForm) :is(input,textarea,select){max-width:100%;min-width:0}
+#thPane form:not(#thForm) label{display:grid;gap:6px;min-width:0;color:var(--ink,inherit)}
+#thPane form:not(#thForm) label:has(>input[type=checkbox]){display:flex;align-items:flex-start;gap:10px}
+#thPane form:not(#thForm) button{justify-self:start}
+#thPane :is(h1,h2,h3){color:var(--ink,inherit)}
+
+/* 10.55 – „Ugrás a tartalomra”: az első fókuszálható elem, csak fókuszra látszik */
+.skip{position:absolute;left:8px;top:-100px;z-index:100;padding:12px 18px;min-height:44px;border-radius:10px;background:var(--surface,#fff);color:var(--ink,#172e35);border:2px solid var(--blue,#175d53);font-weight:700;text-decoration:none}
+.skip:focus{top:8px}
+@media print{.skip{display:none}}
+
+/* 10.55 – nyomtatás: minden témából világos lap, sötét szöveg; navigációs hivatkozások nem kerülnek a papírra; a krízisblokk marad (feketén, fehér alapon) */
+@media print{
+.atlas6,body main .welcome,body.dark .atlas6,body.dark main .welcome{background:#fff!important;color:#172e35!important;border:1px solid #c8d6d7;print-color-adjust:economy}
+.atlas6 :is(h1,h2,h3,p,small,span,label),body main .welcome :is(h1,h2,h3,p,small,span,label),body.dark .atlas6 :is(h1,h2,h3,p,small,span,label){color:#172e35!important}
+.atlas6 select{background:#fff;color:#172e35;border-color:#8aa}
+main a.tag:not(:is(.paper,.sheet,#thPrintArea,[data-crisis]) *),.pill9,.tabs50{display:none!important}
+}
+/* ===== 10.54 · gyors dizájnjavítások (elkülönített szakasz) ===== */
+/* 1) érintési célpontok: a találati terület 44 px, a vizuális méret marad */
+body main a.tag,body main summary,body a.brand,body #mode,body main a.readChip{box-sizing:border-box;min-height:44px}
+body main a.tag,body main a.readChip,body a.brand{display:inline-flex;align-items:center}
+body main summary{display:list-item;padding-block:10px}
+body main .quiztools label:has(#auto){display:inline-flex;align-items:center;gap:8px;min-height:44px}
+body main #auto{width:22px;height:22px;margin:0}
+.tile a.tag{position:static}
+/* 2) kiválasztott nyelv és téma: szín + jel, nem csak aria-pressed */
+body.dark main button.btn[data-lang],body main button.btn[data-lang]{background:transparent;color:var(--blue);border:2px solid var(--blue);box-shadow:none}
+body.dark main button.btn[data-lang][aria-pressed=true],body main button.btn[data-lang][aria-pressed=true]{background:var(--blue);color:var(--surface);text-decoration:underline;text-underline-offset:4px}
+body main button.btn[data-lang][aria-pressed=true]::before{content:"\2713\A0"}
+body main button.swatch7[aria-pressed=true]::after{content:"\2713";position:absolute;top:12px;left:14px;font-weight:700;font-size:1.2rem}
+body main button.swatch7{position:relative}
+body #mode::before{content:"";display:inline-block;width:.8em;height:.8em;border-radius:50%;margin-right:.5em;vertical-align:-.05em;border:2px solid currentColor;background:var(--sw,transparent)}
+body[data-theme=porcelain] #mode{--sw:#f7f3e7}body[data-theme=obsidian] #mode{--sw:#0d2032}body[data-theme=aurora] #mode{--sw:#564694}
+/* 3) h1 a nézet címén, a h2 megjelenésével */
+body main h1.h2like{font-size:clamp(25px,3vw,36px);font-weight:690;letter-spacing:-.03em;line-height:1.18}
+body main h1.state10-t{margin:0 0 8px;letter-spacing:normal;font-family:var(--type)}
+/* 5) kártyaszámok: a projekt saját betűcsaládja Georgia helyett */
+.summary b,.questions strong,.partialrow strong,.dial strong,.quick b,.sig10-v,.audit10-quick b{font-family:var(--type);font-variant-numeric:tabular-nums;font-weight:700}

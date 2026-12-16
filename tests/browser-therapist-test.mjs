@@ -90,7 +90,7 @@ try{
  assert.equal(await page.locator('.thList li').count(),1)
  assert.ok(!(await page.locator('.thList').innerText()).includes('K-014'))
  // régi, terapeutamód nélküli útvonalak és a saját profil érintetlen
- await page.goto(url+'#settings');await page.reload();await page.waitForSelector('main h2')
+ await page.goto(url+'#settings');await page.reload();await page.waitForSelector('main :is(h1,h2)')
  assert.ok(await page.locator('a[href="#therapist"]').count()>=1)
  assert.deepEqual(errors,[])
  console.log('terapeutamód böngészőben: OK')
