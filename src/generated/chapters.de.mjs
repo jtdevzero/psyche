@@ -76116,7 +76116,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Breines und Chen (2012) untersuchten in vier Experimenten, was geschieht, wenn jemand nach einem Fehler eine selbstmitfühlende Perspektive erhält. In der Selbstmitgefühl-Gruppe zeigten die Teilnehmenden eine größere Bereitschaft, ihre Schwäche zu verbessern, lernten vor einem schweren Test nach dem ersten Misserfolg länger und hatten nach einem moralischen Vergehen eine stärkere Absicht zur Wiedergutmachung. Die Kontrolle war eine Bedingung, die den Selbstwert stärkte, und es gab auch eine, in der nichts geschah.",
+      "t": "Breines und Chen (2012) untersuchten in vier Experimenten, was geschieht, wenn jemand nach einem Fehler eine selbstmitfühlende Perspektive erhält. In der Selbstmitgefühl-Gruppe zeigten die Teilnehmenden eine größere Bereitschaft, ihre Schwäche zu verbessern, lernten vor einem schweren Test nach dem ersten Misserfolg länger und hatten nach einem moralischen Vergehen eine stärkere Absicht zur Wiedergutmachung. Die Kontrolle war eine Bedingung, die den Selbstwert stärkte, und es gab auch solche ohne Intervention oder nur mit positiver Ablenkung.",
       "layer": "kutatás"
      },
      {
@@ -76730,7 +76730,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "In einer Zusammenfassung von einundzwanzig randomisierten Studien (1285 Teilnehmende) fanden Kirby und Kollegen (2017) mittlere Effekte auf die Selbstmitgefühlsmaße (d = 0,70), auf die Depression (d = 0,64) und auf die Angst (d = 0,49), aber die Autoren betonen, dass der Großteil der Evidenz auf kleinen Stichproben beruht. Wakelin und Kollegen (2022) untersuchten die Wirkung selbstmitgefühlsbezogener Interventionen auf die Selbstkritik in einer eigenen Metaanalyse. Neff und Germer (2013) testeten das Selbstmitgefühlsprogramm in einer Pilotstudie und einer randomisierten Studie. Über die beiden letztgenannten Arbeiten kann ich nur auf Titelebene Aussagen treffen.",
+      "t": "In einer Zusammenfassung von einundzwanzig randomisierten Studien (1285 Teilnehmende) fanden Kirby und Kollegen (2017) mittlere Effekte auf die Selbstmitgefühlsmaße (d = 0,70), auf die Depression (d = 0,64) und auf die Angst (d = 0,49), aber die Autoren betonen, dass der Großteil der Evidenz auf kleinen Stichproben beruht. Auf der Grundlage von 19 randomisierten Studien (1350 Teilnehmende) fanden Wakelin und Kollegen (2022) eine mittlere Verringerung der Selbstkritik (g = 0,51). Das achtwöchige Programm von Neff und Germer (2013) brachte in einer Pilotstudie und einer randomisierten Studie mit Warteliste einen größeren Zuwachs an Selbstmitgefühl als die Warteliste, und dieser hielt sechs Monate und ein Jahr an; die Stichproben waren klein (21 und 52 Personen).",
       "layer": "kutatás"
      },
      {
@@ -77229,7 +77229,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "Alle Quellen dieses Kapitels sind in PubMed verzeichnet, die Aussagen habe ich auf der Grundlage der Abstracts geschrieben, mit Ausnahme der gekennzeichneten, nur vom Titel her bekannten Arbeiten. Den Aufbau der zwölf Items umfassenden Form haben Raes und Kollegen (2011) und Neff und Kollegen (2019) beschrieben; die Debatte um den Gesamtwert Muris und Petrocchi (2017), Muris und Otgaar (2022), Muris und Kollegen (2024); den Zusammenhang mit psychischen Symptomen und Wohlbefinden MacBeth und Gumley (2012), Zessin und Kollegen (2015); das Verhältnis zum Selbstwert Muris und Otgaar (2023). Mit Bindung beschäftigen sich Hill und Kollegen (2025), mit inneren Stimmen Gilbert und Kollegen (2004), mit Reaktionen auf Fehler Leary und Kollegen (2007), mit Motivation Breines und Chen (2012). Über die Trainings berichten Kirby und Kollegen (2017), Wakelin und Kollegen (2022), Neff und Germer (2013). Der theoretische Hintergrund beruht auf dem Überblick von Neff (2023).",
+      "t": "Alle Quellen dieses Kapitels sind in PubMed verzeichnet, die Aussagen habe ich auf der Grundlage der Abstracts geschrieben. Den Aufbau der zwölf Items umfassenden Form haben Raes und Kollegen (2011) und Neff und Kollegen (2019) beschrieben; die Debatte um den Gesamtwert Muris und Petrocchi (2017), Muris und Otgaar (2022), Muris und Kollegen (2024); den Zusammenhang mit psychischen Symptomen und Wohlbefinden MacBeth und Gumley (2012), Zessin und Kollegen (2015); das Verhältnis zum Selbstwert Muris und Otgaar (2023). Mit Bindung beschäftigen sich Hill und Kollegen (2025), mit inneren Stimmen Gilbert und Kollegen (2004), mit Reaktionen auf Fehler Leary und Kollegen (2007), mit Motivation Breines und Chen (2012). Über die Trainings berichten Kirby und Kollegen (2017), Wakelin und Kollegen (2022), Neff und Germer (2013). Der theoretische Hintergrund beruht auf dem Überblick von Neff (2023).",
       "layer": "kutatás"
      },
      {
@@ -80592,7 +80592,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Butler und Kollegen baten 2003 in zwei Experimenten Paare einander unbekannter Frauen, über ein aufwühlendes Thema zu sprechen. Mit derjenigen, die angewiesen worden war, den Ausdruck ihrer Gefühle zurückzuhalten (expressive Suppression), verlief das Gespräch weniger flüssig, der Blutdruck ihrer Partnerin stieg, und das Gespräch führte zu weniger Vertrauen und einer weniger engen Beziehung.",
+      "t": "Butler und Kollegen baten 2003 in zwei Experimenten Paare einander unbekannter Frauen, über ein aufwühlendes Thema zu sprechen. Mit derjenigen, die angewiesen worden war, den Ausdruck ihrer Gefühle zurückzuhalten (expressive Suppression), verlief das Gespräch weniger flüssig, der Blutdruck ihrer Partnerin stieg, und das Gespräch führte zu weniger Rapport (Einklang) und einer weniger engen Beziehung.",
       "layer": "kutatás"
      },
      {
@@ -81646,7 +81646,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "Ich habe mich zu sechs Themenkreisen auf in PubMed geprüfte Abstracts gestützt: auf die Messung der Modi (Lobbestael u. a. 2008 und 2010), auf die zwei Gesichter des Perfektionismus (Limburg 2017, Hill und Curran 2016, Stoeber und Otto 2006), auf die Funktionen der Selbstkritik (Gilbert 2004), auf das Therapieergebnis (Löw 2020) und auf Selbstmitgefühl (Neff 2023, Wakelin 2022). Alle sind Gruppendurchschnitte, und keine betrifft unsere Skala mit fünf Items.",
+      "t": "Ich habe mich zu sechs Themenkreisen auf in PubMed geprüfte Abstracts gestützt: auf die Messung der Modi und ihren Zusammenhang mit Persönlichkeitsstörungsmerkmalen (Lobbestael u. a. 2008 und 2010), auf die zwei Gesichter des Perfektionismus (Limburg 2017, Hill und Curran 2016, Stoeber und Otto 2006), auf die Funktionen der Selbstkritik (Gilbert 2004), auf das Therapieergebnis (Löw 2020) und auf Selbstmitgefühl (Neff 2023, Wakelin 2022). Alle sind Gruppendurchschnitte, und keine betrifft unsere Skala mit fünf Items.",
       "layer": "kutatás"
      },
      {
@@ -82289,7 +82289,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Back und Kollegen (2013) beschrieben zwei Wege, auf denen jemand, dem es wichtig ist, ein großes Selbstbild aufrechterhält: Der eine ist die Suche nach Bewunderung (vorteilhafte Selbstdarstellung, Charme, Großartigkeit), der andere das Herabziehen von Rivalen (Aggression, Abwertung, Konkurrenz). Beide Bestrebungen hängen positiv zusammen, haben aber unterschiedliche Folgen, besonders in Freundschaften und Partnerschaften. [magyarázat] Von den Items des Modus steht „Ich blicke auf die Schwachen herab“ der zweiten Richtung näher, „Ich bin besser als die meisten Menschen“ eher der ersten; der Fragebogen trennt die beiden jedoch nicht."
+      "t": "Back und Kollegen (2013) beschrieben zwei Wege, auf denen jemand, dem es wichtig ist, ein großes Selbstbild aufrechterhält: Der eine ist die Suche nach Bewunderung, der andere die Rivalität, das Herabziehen von Rivalen. Beide Bestrebungen hängen positiv zusammen, haben aber unterschiedliche Folgen, besonders in Freundschaften und Partnerschaften. [magyarázat] Von den Items des Modus steht „Ich blicke auf die Schwachen herab“ der zweiten Richtung näher, „Ich bin besser als die meisten Menschen“ eher der ersten; der Fragebogen trennt die beiden jedoch nicht."
      },
      {
       "k": "p",
@@ -84379,7 +84379,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "Neun überprüfte Veröffentlichungen stehen im Hintergrund: der Modusfragebogen (Lobbestael 2010), zwei klinische Modusstudien (Arntz 2005; Lobbestael 2005), eine Behandlungsstudie (Yakın 2026), das Merkmal Dringlichkeit (Cyders und Smith 2008), die Metaanalyse zur Diskontierung (Amlung 2019), die Verlaufsstudie zur Selbstkontrolle in der Kindheit (Moffitt 2011), die Metaanalyse zur Selbstkontrolle als Eigenschaft (de Ridder 2012) und die Metaanalyse zur Emotionsregulation (Aldao 2010). Nach der Metaanalyse von Amlung war die Diskontierung in 43 Studien unter anderem bei Major Depression, Borderline-Persönlichkeitsstörung und Essstörungen mit Essanfällen steiler, bei Anorexie dagegen flacher; die Daten einer Studie der Originalveröffentlichung wurden später korrigiert, und es erschien auch ein kritischer Kommentar, weshalb man das Ergebnis vorsichtig lesen sollte. Die Metaanalyse von de Ridder fasste 102 Studien zusammen und fand einen kleinen bis mittleren positiven Zusammenhang zwischen der Selbstkontrolle als Eigenschaft und dem Verhalten. Alles sind Daten auf Gruppenebene, die über die Richtung der Ursachen nicht entscheiden.",
+      "t": "Neun überprüfte Veröffentlichungen stehen im Hintergrund: der Modusfragebogen (Lobbestael 2010), zwei klinische Modusstudien (Arntz 2005; Lobbestael 2005), eine Behandlungsstudie (Yakın 2026), das Merkmal Dringlichkeit (Cyders und Smith 2008), die Metaanalyse zur Diskontierung (Amlung 2019), die Verlaufsstudie zur Selbstkontrolle in der Kindheit (Moffitt 2011), die Metaanalyse zur Selbstkontrolle als Eigenschaft (de Ridder 2012) und die Metaanalyse zur Emotionsregulation (Aldao 2010). Nach der Metaanalyse von Amlung war die Diskontierung in 43 Studien unter anderem bei Major Depression, Borderline-Persönlichkeitsstörung und Essstörungen mit Essanfällen steiler, bei Anorexie dagegen flacher; zur Originalveröffentlichung erschienen später eine Korrektur (Erratum) und kritische Kommentare, weshalb man das Ergebnis vorsichtig lesen sollte. Die Metaanalyse von de Ridder fasste 102 Studien zusammen und fand einen kleinen bis mittleren positiven Zusammenhang zwischen der Selbstkontrolle als Eigenschaft und dem Verhalten. Alles sind Daten auf Gruppenebene, die über die Richtung der Ursachen nicht entscheiden.",
       "layer": "kutatás"
      },
      {

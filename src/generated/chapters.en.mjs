@@ -76116,7 +76116,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Breines and Chen (2012) examined in four experiments what happens when someone is given a self-compassionate perspective after a mistake. In the self-compassion group, participants showed a greater willingness to improve their weakness, studied longer after the first failure before a difficult test, and had a stronger intention to make amends after a moral transgression. The control was a condition that strengthened self-esteem, and there was also one in which nothing happened.",
+      "t": "Breines and Chen (2012) examined in four experiments what happens when someone is given a self-compassionate perspective after a mistake. In the self-compassion group, participants showed a greater willingness to improve their weakness, studied longer after the first failure before a difficult test, and had a stronger intention to make amends after a moral transgression. The control was a condition that strengthened self-esteem, and there were also ones with no intervention or only a positive distraction.",
       "layer": "kutatás"
      },
      {
@@ -76730,7 +76730,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "In a synthesis of twenty-one randomized studies (1,285 participants), Kirby and colleagues (2017) found moderate effects on self-compassion measures (d = 0.70), on depression (d = 0.64) and on anxiety (d = 0.49), but the authors stress that most of the evidence rests on small samples. Wakelin and colleagues (2022) examined the effect of self-compassion interventions on self-criticism in a separate meta-analysis. Neff and Germer (2013) tested the self-compassion program in a pilot and a randomized study. I can only make claims about the latter two works at the level of their titles.",
+      "t": "In a synthesis of twenty-one randomized studies (1,285 participants), Kirby and colleagues (2017) found moderate effects on self-compassion measures (d = 0.70), on depression (d = 0.64) and on anxiety (d = 0.49), but the authors stress that most of the evidence rests on small samples. On the basis of 19 randomized studies (1,350 participants), Wakelin and colleagues (2022) found a medium reduction in self-criticism (g = 0.51). The eight-week program of Neff and Germer (2013) produced, in a pilot and a waitlist-controlled randomized study, a larger increase in self-compassion than the waitlist, and this persisted at six months and one year; the samples were small (21 and 52 people).",
       "layer": "kutatás"
      },
      {
@@ -77229,7 +77229,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "All the sources of this chapter appear in PubMed, and I wrote the claims on the basis of the abstracts, except for the works marked as known only by title. The structure of the twelve-item form was described by Raes et al. (2011) and Neff et al. (2019); the debate about the total score by Muris and Petrocchi (2017), Muris and Otgaar (2022), Muris et al. (2024); the relationship with psychological symptoms and well-being by MacBeth and Gumley (2012), Zessin et al. (2015); the relationship with self-esteem by Muris and Otgaar (2023). Hill et al. (2025) deals with attachment, Gilbert et al. (2004) with inner voices, Leary et al. (2007) with reactions to mistakes, Breines and Chen (2012) with motivation. Kirby et al. (2017), Wakelin et al. (2022) and Neff and Germer (2013) report on the trainings. The theoretical background is based on the overview by Neff (2023).",
+      "t": "All the sources of this chapter appear in PubMed, and I wrote the claims on the basis of the abstracts. The structure of the twelve-item form was described by Raes et al. (2011) and Neff et al. (2019); the debate about the total score by Muris and Petrocchi (2017), Muris and Otgaar (2022), Muris et al. (2024); the relationship with psychological symptoms and well-being by MacBeth and Gumley (2012), Zessin et al. (2015); the relationship with self-esteem by Muris and Otgaar (2023). Hill et al. (2025) deals with attachment, Gilbert et al. (2004) with inner voices, Leary et al. (2007) with reactions to mistakes, Breines and Chen (2012) with motivation. Kirby et al. (2017), Wakelin et al. (2022) and Neff and Germer (2013) report on the trainings. The theoretical background is based on the overview by Neff (2023).",
       "layer": "kutatás"
      },
      {
@@ -80592,7 +80592,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "In 2003, in two experiments, Butler and colleagues asked pairs of women who were strangers to each other to talk about an upsetting topic. With the person who had been instructed to hold back the expression of her emotions (expressive suppression), the conversation flowed less smoothly, her partner's blood pressure rose, and the conversation resulted in less trust and a less close relationship.",
+      "t": "In 2003, in two experiments, Butler and colleagues asked pairs of women who were strangers to each other to talk about an upsetting topic. With the person who had been instructed to hold back the expression of her emotions (expressive suppression), the conversation flowed less smoothly, her partner's blood pressure rose, and the conversation resulted in less rapport and a less close relationship.",
       "layer": "kutatás"
      },
      {
@@ -81646,7 +81646,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "I relied on abstracts checked in PubMed across six topics: the measurement of modes (Lobbestael et al. 2008 and 2010), the two faces of perfectionism (Limburg 2017, Hill and Curran 2016, Stoeber and Otto 2006), the functions of self-criticism (Gilbert 2004), therapy outcomes (Löw 2020), and self-compassion (Neff 2023, Wakelin 2022). All are group averages, and none is about our five-item scale.",
+      "t": "I relied on abstracts checked in PubMed across six topics: the measurement of modes and their links to personality disorder traits (Lobbestael et al. 2008 and 2010), the two faces of perfectionism (Limburg 2017, Hill and Curran 2016, Stoeber and Otto 2006), the functions of self-criticism (Gilbert 2004), therapy outcomes (Löw 2020), and self-compassion (Neff 2023, Wakelin 2022). All are group averages, and none is about our five-item scale.",
       "layer": "kutatás"
      },
      {
@@ -82289,7 +82289,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Back and colleagues (2013) described two paths by which someone who needs it maintains a grand self-image: one is seeking admiration (advantageous self-presentation, charm, grandiosity), the other is putting rivals down (aggression, devaluation, competition). The two strivings are positively related, but have different consequences, especially in friendships and romantic relationships. [magyarázat] Among the questionnaire items, \"I look down on the weak\" is closer to the second direction, \"I am better than most people\" more to the first; the questionnaire, however, doesn't separate the two."
+      "t": "Back and colleagues (2013) described two paths by which someone who needs it maintains a grand self-image: one is seeking admiration, the other is rivalry, putting rivals down. The two strivings are positively related, but have different consequences, especially in friendships and romantic relationships. [magyarázat] Among the questionnaire items, \"I look down on the weak\" is closer to the second direction, \"I am better than most people\" more to the first; the questionnaire, however, doesn't separate the two."
      },
      {
       "k": "p",
@@ -84379,7 +84379,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "Nine verified publications stand in the background: the mode questionnaire (Lobbestael 2010), two clinical mode studies (Arntz 2005; Lobbestael 2005), one treatment study (Yakın 2026), the urgency trait (Cyders and Smith 2008), the discounting meta-analysis (Amlung 2019), the follow-up study of childhood self-control (Moffitt 2011), the meta-analysis of trait self-control (de Ridder 2012) and the emotion regulation meta-analysis (Aldao 2010). According to the Amlung meta-analysis, in 43 studies discounting was steeper in, among others, major depression, borderline personality disorder and binge eating disorders, but flatter in anorexia; the data of one study in the original publication were later corrected, and a critical commentary was also published, so the result is best read with caution. The de Ridder meta-analysis summarized 102 studies, and found a small to medium positive association between trait self-control and behavior. All of it is group-level data, and it does not settle the direction of causes.",
+      "t": "Nine verified publications stand in the background: the mode questionnaire (Lobbestael 2010), two clinical mode studies (Arntz 2005; Lobbestael 2005), one treatment study (Yakın 2026), the urgency trait (Cyders and Smith 2008), the discounting meta-analysis (Amlung 2019), the follow-up study of childhood self-control (Moffitt 2011), the meta-analysis of trait self-control (de Ridder 2012) and the emotion regulation meta-analysis (Aldao 2010). According to the Amlung meta-analysis, in 43 studies discounting was steeper in, among others, major depression, borderline personality disorder and binge eating disorders, but flatter in anorexia; a correction (erratum) and critical commentaries were later published for the original article, so the result is best read with caution. The de Ridder meta-analysis summarized 102 studies, and found a small to medium positive association between trait self-control and behavior. All of it is group-level data, and it does not settle the direction of causes.",
       "layer": "kutatás"
      },
      {

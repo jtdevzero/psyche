@@ -1,5 +1,5 @@
 // GENERÁLT FÁJL – ne szerkeszd. Forrás: content/scales/**/*.md. Generálja: node tools/build-index.mjs
-export const chapterVersion="ea41d8e62b65"
+export const chapterVersion="b77f35970ba2"
 export const chapters={
  "apo.A": {
   "id": "apo.A",
@@ -82599,7 +82599,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Breines és Chen (2012) négy kísérletben vizsgálta, mi történik, ha egy hiba után önegyüttérző nézőpontot kap valaki. Az önegyüttérzés csoportjában a résztvevők nagyobb hajlandóságot jeleztek a gyengeségük javítására, egy nehéz teszt előtt hosszabb ideig tanultak az első kudarc után, és erősebb volt a szándékuk a jóvátételre egy erkölcsi vétség után. A kontroll az önbecsülést erősítő feltétel volt, és volt olyan is, amelyben semmi nem történt.",
+      "t": "Breines és Chen (2012) négy kísérletben vizsgálta, mi történik, ha egy hiba után önegyüttérző nézőpontot kap valaki. Az önegyüttérzés csoportjában a résztvevők nagyobb hajlandóságot jeleztek a gyengeségük javítására, egy nehéz teszt előtt hosszabb ideig tanultak az első kudarc után, és erősebb volt a szándékuk a jóvátételre egy erkölcsi vétség után. A kontroll az önbecsülést erősítő feltétel volt, és voltak olyanok is, amelyekben nem kaptak beavatkozást, vagy csak pozitív elterelést.",
       "layer": "kutatás"
      },
      {
@@ -82608,7 +82608,7 @@ export const chapters={
       "layer": "magyarázat"
      }
     ],
-    "words": 262
+    "words": 266
    },
    {
     "h": "Honnan alakulhat ki",
@@ -83271,7 +83271,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Kirby és munkatársai (2017) huszonegy véletlen besorolású vizsgálat (1285 résztvevő) összegzésében közepes hatást találtak az önegyüttérzés mérőszámaiban (d = 0,70), a depresszióban (d = 0,64) és a szorongásban (d = 0,49) is, de a szerzők hangsúlyozzák, hogy a bizonyítékok többsége kis mintákon alapul. Wakelin és munkatársai (2022) az önegyüttérzéssel kapcsolatos beavatkozások hatását az önbírálatra külön metaanalízisben vizsgálták. Neff és Germer (2013) az önegyüttérzés-programot pilot és véletlen besorolású vizsgálatban tesztelte. Utóbbi két munkáról a cím szintjén tudok állítást tenni.",
+      "t": "Kirby és munkatársai (2017) huszonegy véletlen besorolású vizsgálat (1285 résztvevő) összegzésében közepes hatást találtak az önegyüttérzés mérőszámaiban (d = 0,70), a depresszióban (d = 0,64) és a szorongásban (d = 0,49) is, de a szerzők hangsúlyozzák, hogy a bizonyítékok többsége kis mintákon alapul. Wakelin és munkatársai (2022) 19 véletlen besorolású vizsgálat (1350 résztvevő) alapján közepes, g = 0,51-es csökkenést találtak az önkritikában. Neff és Germer (2013) nyolchetes programja egy pilot- és egy várólistás, véletlen besorolású vizsgálatban nagyobb önegyüttérzés-növekedést hozott, mint a várólista, és ez hat hónap, majd egy év múlva is megmaradt; a minták kicsik voltak (21, illetve 52 fő).",
       "layer": "kutatás"
      },
      {
@@ -83280,7 +83280,7 @@ export const chapters={
       "layer": "magyarázat"
      }
     ],
-    "words": 452
+    "words": 473
    },
    {
     "h": "Kielégítetlen szükségletek és belső konfliktus",
@@ -83784,7 +83784,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "A fejezet forrásai mind szerepelnek a PubMedben, az állításokat az absztrakt alapján írtam, kivéve a megjelölt, csak címből ismert munkákat. A tizenkét tételes forma felépítését Raes és mtsai (2011) és Neff és mtsai (2019) írták le; az összpontszám vitájáról Muris és Petrocchi (2017), Muris és Otgaar (2022), Muris és mtsai (2024); a lelki tünetekkel és a jólléttel való kapcsolatról MacBeth és Gumley (2012), Zessin és mtsai (2015); az önbecsüléssel való viszonyról Muris és Otgaar (2023). A kötődéssel Hill és mtsai (2025), a belső hangokkal Gilbert és mtsai (2004), a hibákra adott reakciókkal Leary és mtsai (2007), a motivációval Breines és Chen (2012) foglalkozik. A tréningekről Kirby és mtsai (2017), Wakelin és mtsai (2022), Neff és Germer (2013) számol be. Az elméleti háttér Neff (2023) áttekintésén alapul.",
+      "t": "A fejezet forrásai mind szerepelnek a PubMedben, az állításokat az absztrakt alapján írtam. A tizenkét tételes forma felépítését Raes és mtsai (2011) és Neff és mtsai (2019) írták le; az összpontszám vitájáról Muris és Petrocchi (2017), Muris és Otgaar (2022), Muris és mtsai (2024); a lelki tünetekkel és a jólléttel való kapcsolatról MacBeth és Gumley (2012), Zessin és mtsai (2015); az önbecsüléssel való viszonyról Muris és Otgaar (2023). A kötődéssel Hill és mtsai (2025), a belső hangokkal Gilbert és mtsai (2004), a hibákra adott reakciókkal Leary és mtsai (2007), a motivációval Breines és Chen (2012) foglalkozik. A tréningekről Kirby és mtsai (2017), Wakelin és mtsai (2022), Neff és Germer (2013) számol be. Az elméleti háttér Neff (2023) áttekintésén alapul.",
       "layer": "kutatás"
      },
      {
@@ -83797,7 +83797,7 @@ export const chapters={
       "t": "Röviden a korlátokról: tizenkét tételből áll a mérés, a magyar mondatok fordítását senki nem vizsgálta, a sávok pedig csak jelzések; a szöveget nem olvasta át szakember. Az átlag nem diagnózis. Ha a magaddal szembeni szigor hónapok óta bánt, beszélj háziorvossal vagy pszichológussal."
      }
     ],
-    "words": 207
+    "words": 200
    }
   ]
  },
@@ -87488,7 +87488,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Butler és munkatársai 2003-ban két kísérletben ismeretlen nőpárokat kértek meg, hogy egy felkavaró témáról beszélgessenek. Akit arra utasítottak, hogy tartsa vissza az érzelmei kifejezését (expresszív szuppresszió), azzal a beszélgetés kevésbé volt gördülékeny, partnere vérnyomása megemelkedett, a beszélgetés pedig kisebb bizalmat és kevésbé szoros kapcsolatot eredményezett.",
+      "t": "Butler és munkatársai 2003-ban két kísérletben ismeretlen nőpárokat kértek meg, hogy egy felkavaró témáról beszélgessenek. Akit arra utasítottak, hogy tartsa vissza az érzelmei kifejezését (expresszív szuppresszió), azzal a beszélgetés kevésbé volt gördülékeny, partnere vérnyomása megemelkedett, a beszélgetés pedig kisebb összhangot (rapport) és kevésbé szoros kapcsolatot eredményezett.",
       "layer": "kutatás"
      },
      {
@@ -87507,7 +87507,7 @@ export const chapters={
       "layer": "magyarázat"
      }
     ],
-    "words": 310
+    "words": 311
    },
    {
     "h": "Honnan alakulhat ki",
@@ -88601,7 +88601,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Hat témakörben támaszkodtam PubMedben ellenőrzött absztraktokra: a módok mérésére (Lobbestael és mtsai 2008 és 2010), a perfekcionizmus két arcára (Limburg 2017, Hill és Curran 2016, Stoeber és Otto 2006), az önkritika funkcióira (Gilbert 2004), a terápiás kimenetre (Löw 2020), és az önegyüttérzésre (Neff 2023, Wakelin 2022). Valamennyi csoportátlag, és egyik sem a mi öttételes skálánkról szól.",
+      "t": "Hat témakörben támaszkodtam PubMedben ellenőrzött absztraktokra: a módok mérésére és a személyiségzavar-vonásokkal való kapcsolatára (Lobbestael és mtsai 2008 és 2010), a perfekcionizmus két arcára (Limburg 2017, Hill és Curran 2016, Stoeber és Otto 2006), az önkritika funkcióira (Gilbert 2004), a terápiás kimenetre (Löw 2020), és az önegyüttérzésre (Neff 2023, Wakelin 2022). Valamennyi csoportátlag, és egyik sem a mi öttételes skálánkról szól.",
       "layer": "kutatás"
      },
      {
@@ -88609,7 +88609,7 @@ export const chapters={
       "t": "Korlát, hogy a skála öt tételes, a magyar változatot nem ellenőrizték, normatáblázat nincs hozzá, a határokat mi húztuk meg, és pszichológus a szöveget nem olvasta át. A „mód” elméleti fogalom, nem kórkép, a „szülői” szó pedig senkit nem vádol. Ha a hajtás tartósan fáj, vagy önsértés jár a fejedben, kérj segítséget a háziorvosodtól vagy egy pszichológustól. A Lelki Elsősegély Telefonszolgálat a 116-123-as számon éjjel-nappal, ingyen hívható; közvetlen veszélyben hívd a 112-t."
      }
     ],
-    "words": 127
+    "words": 132
    }
   ]
  },
@@ -89329,7 +89329,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Back és munkatársai (2013) két úton írták le, hogyan tartja fenn a nagy énképet az, akinek a fontos: az egyik a csodálat keresése (előnyös önbemutatás, bájosság, nagyszerűség), a másik a vetélytársak lehúzása (agresszió, leértékelés, versengés). A két törekvés pozitívan összefügg, de eltérő következményei vannak, különösen a barátságokban és a párkapcsolatokban. [magyarázat] A mód kérdőívtételei közül a „lenézem a gyengéket” a második irányhoz áll közelebb, a „jobb vagyok, mint a legtöbb ember” inkább az elsőhöz; a kérdőív azonban nem különíti el a kettőt."
+      "t": "Back és munkatársai (2013) két úton írták le, hogyan tartja fenn a nagy énképet az, akinek a fontos: az egyik a csodálat keresése, a másik a rivalizálás, vagyis a vetélytársak lehúzása. A két törekvés pozitívan összefügg, de eltérő következményei vannak, különösen a barátságokban és a párkapcsolatokban. [magyarázat] A mód kérdőívtételei közül a „lenézem a gyengéket” a második irányhoz áll közelebb, a „jobb vagyok, mint a legtöbb ember” inkább az elsőhöz; a kérdőív azonban nem különíti el a kettőt."
      },
      {
       "k": "p",
@@ -89341,7 +89341,7 @@ export const chapters={
       "t": "A kör nem áll meg a fölénynél. Aki lenéz és irányít, azt a környezet idővel kevésbé keresi, vagy visszavág. Ez magányt vagy újabb sértést hoz, és az újabb sértés ismét a fölény felé tolja az embert."
      }
     ],
-    "words": 449
+    "words": 445
    },
    {
     "h": "Honnan alakulhat ki",
@@ -91578,7 +91578,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Kilenc ellenőrzött közlemény áll a háttérben: a módkérdőív (Lobbestael 2010), két klinikai módvizsgálat (Arntz 2005; Lobbestael 2005), egy kezeléskutatás (Yakın 2026), a sürgetés-vonás (Cyders és Smith 2008), a diszkontálási metaanalízis (Amlung 2019), a gyerekkori önkontroll követéses vizsgálata (Moffitt 2011), a vonásönkontroll metaanalízise (de Ridder 2012) és az érzelemszabályozási metaanalízis (Aldao 2010). Az Amlung-féle metaanalízis szerint 43 vizsgálatban a diszkontálás meredekebb volt többek között major depresszióban, borderline személyiségzavarban és falászavarokban, anorexiában viszont laposabb; az eredeti közlemény egyik vizsgálatának adatait utóbb javították, és kritikai hozzászólás is született, ezért az eredményt óvatosan érdemes olvasni. A de Ridder-féle metaanalízis 102 vizsgálatot összegzett, és kis-közepes pozitív összefüggést talált a vonásönkontroll és a viselkedés között. Mind csoportszintű adat, az okok irányát nem döntik el.",
+      "t": "Kilenc ellenőrzött közlemény áll a háttérben: a módkérdőív (Lobbestael 2010), két klinikai módvizsgálat (Arntz 2005; Lobbestael 2005), egy kezeléskutatás (Yakın 2026), a sürgetés-vonás (Cyders és Smith 2008), a diszkontálási metaanalízis (Amlung 2019), a gyerekkori önkontroll követéses vizsgálata (Moffitt 2011), a vonásönkontroll metaanalízise (de Ridder 2012) és az érzelemszabályozási metaanalízis (Aldao 2010). Az Amlung-féle metaanalízis szerint 43 vizsgálatban a diszkontálás meredekebb volt többek között major depresszióban, borderline személyiségzavarban és falászavarokban, anorexiában viszont laposabb; a közleményhez később javítás (erratum) és kritikai hozzászólások is megjelentek, ezért az eredményt óvatosan érdemes olvasni. A de Ridder-féle metaanalízis 102 vizsgálatot összegzett, és kis-közepes pozitív összefüggést talált a vonásönkontroll és a viselkedés között. Mind csoportszintű adat, az okok irányát nem döntik el.",
       "layer": "kutatás"
      },
      {
@@ -91590,7 +91590,7 @@ export const chapters={
       "t": "Végül a határok: ez az öt tételes helyi változat nem normált, a fordítása nem átvizsgált, a sávok helyi megállapodások, és szakpszichológus nem olvasta át. Diagnózist nem ad, és az utóbbi fél év önbeszámolóját tükrözi. Ha az impulzív lépéseid veszélyt, súlyos adósságot vagy kapcsolati kárt okoznak, vagy szerhasználathoz kötődnek, érdemes szakemberhez fordulni. Ha önsértésre gondolsz, vagy nem tartod magad biztonságban, hívd a Lelki Elsősegély Telefonszolgálatot a 116-123-on (ingyenes, éjjel-nappal), közvetlen veszély esetén a 112-t."
      }
     ],
-    "words": 225
+    "words": 222
    }
   ]
  },
@@ -117797,7 +117797,8 @@ export const chapters={
    "eisenberger2012",
    "spithoven2017",
    "gazzellini2024",
-   "zhang2023"
+   "zhang2023",
+   "saggino2018"
   ],
   "related": [
    "ysq.ed",
