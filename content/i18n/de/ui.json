@@ -2592,5 +2592,15 @@
  "Általában, a jelenlegi kapcsolataid alapján.": "Allgemein, auf Grundlage deiner aktuellen Beziehungen.",
  "Általában, a jelenlegi munkád alapján.": "Allgemein, auf Grundlage deiner aktuellen Arbeit.",
  "Észlelt társas támogatás (MSPSS) ↗": "Wahrgenommene soziale Unterstützung (MSPSS) ↗",
- "Önbevallás; az okot (munkaidő, hozzáállás, családi helyzet) nem különíti el. Nem azonos a Carlson-féle skálával.": "Selbstauskunft; die Ursache (Arbeitszeit, Einstellung, Familiensituation) trennt sie nicht. Sie ist nicht identisch mit der Carlson-Skala."
+ "Önbevallás; az okot (munkaidő, hozzáállás, családi helyzet) nem különíti el. Nem azonos a Carlson-féle skálával.": "Selbstauskunft; die Ursache (Arbeitszeit, Einstellung, Familiensituation) trennt sie nicht. Sie ist nicht identisch mit der Carlson-Skala.",
+ "Új verzió elérhető. Mentsd el, amin éppen dolgozol, és csak utána töltsd újra.": "Eine neue Version ist verfügbar. Speichere, woran du gerade arbeitest, und lade dann neu.",
+ "Újratöltés": "Neu laden",
+ "Később": "Später",
+ "Táblázat formátuma": "Tabellenformat",
+ "Magyar (pontosvessző, tizedesvessző)": "Ungarisch (Semikolon, Dezimalkomma)",
+ "Nemzetközi (vessző, tizedespont)": "International (Komma, Dezimalpunkt)",
+ "Kijelöltek táblázatba (CSV)": "Auswahl als Tabelle (CSV)",
+ "Csak skálanevek, dátumok és számok kerülnek bele, napló és szabad szöveg nem. A letöltött fájl titkosítatlan.": "Nur Skalennamen, Datumsangaben und Zahlen sind enthalten, kein Tagebuch und kein Freitext. Die heruntergeladene Datei ist nicht verschlüsselt.",
+ "Előbb jelölj ki legalább egy mérést.": "Wähle zuerst mindestens eine Messung aus.",
+ "{n} mérés letöltve.": "{n} Messungen heruntergeladen."
 }

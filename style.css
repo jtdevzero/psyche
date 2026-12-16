@@ -871,3 +871,7 @@ body[data-theme=aurora]{--crisis-bg:#2a2a52;--crisis-text:#f0f1fb;--crisis-link:
 button.chip10.hi10::before{content:"\25B2\A0";content:"\25B2\A0"/""}
 button.chip10.lo10::before{content:"\25BC\A0";content:"\25BC\A0"/""}
 @media print{.crisis{background:#fff;color:#000;border:2px solid #000;border-inline-start-width:8px;break-inside:avoid}.crisis strong,.crisis a,.crisis h3::before{color:#000}.lolli10-rail,.lolli10-rail i{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+.update52{position:fixed;inset:auto 12px 12px 12px;z-index:30;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;max-width:46rem;margin-inline:auto;padding:12px 16px;border:1px solid var(--line);border-radius:16px;background:var(--surface,#fff);color:inherit;box-shadow:0 8px 30px #19344a26}
+.update52 span{flex:1 1 16rem;min-width:0}
+.update52 button{min-height:44px;min-width:44px}
+@media print{.update52{display:none}}

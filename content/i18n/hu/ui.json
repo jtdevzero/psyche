@@ -2592,5 +2592,15 @@
  "Általában, a jelenlegi kapcsolataid alapján.": "Általában, a jelenlegi kapcsolataid alapján.",
  "Általában, a jelenlegi munkád alapján.": "Általában, a jelenlegi munkád alapján.",
  "Észlelt társas támogatás (MSPSS) ↗": "Észlelt társas támogatás (MSPSS) ↗",
- "Önbevallás; az okot (munkaidő, hozzáállás, családi helyzet) nem különíti el. Nem azonos a Carlson-féle skálával.": "Önbevallás; az okot (munkaidő, hozzáállás, családi helyzet) nem különíti el. Nem azonos a Carlson-féle skálával."
+ "Önbevallás; az okot (munkaidő, hozzáállás, családi helyzet) nem különíti el. Nem azonos a Carlson-féle skálával.": "Önbevallás; az okot (munkaidő, hozzáállás, családi helyzet) nem különíti el. Nem azonos a Carlson-féle skálával.",
+ "Új verzió elérhető. Mentsd el, amin éppen dolgozol, és csak utána töltsd újra.": "Új verzió elérhető. Mentsd el, amin éppen dolgozol, és csak utána töltsd újra.",
+ "Újratöltés": "Újratöltés",
+ "Később": "Később",
+ "Táblázat formátuma": "Táblázat formátuma",
+ "Magyar (pontosvessző, tizedesvessző)": "Magyar (pontosvessző, tizedesvessző)",
+ "Nemzetközi (vessző, tizedespont)": "Nemzetközi (vessző, tizedespont)",
+ "Kijelöltek táblázatba (CSV)": "Kijelöltek táblázatba (CSV)",
+ "Csak skálanevek, dátumok és számok kerülnek bele, napló és szabad szöveg nem. A letöltött fájl titkosítatlan.": "Csak skálanevek, dátumok és számok kerülnek bele, napló és szabad szöveg nem. A letöltött fájl titkosítatlan.",
+ "Előbb jelölj ki legalább egy mérést.": "Előbb jelölj ki legalább egy mérést.",
+ "{n} mérés letöltve.": "{n} mérés letöltve."
 }
