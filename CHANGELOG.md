@@ -2,6 +2,14 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.41 – Színek: támogató krízisblokk, minta a sávokon, mért kontraszt (2026-12-16)
+
+- **Krízisblokk:** a barackszínű (meleg, figyelmeztető) háttér helyett nyugodt petrol-kék támogató szín, mindhárom témában (porcelain, obsidian, aurora) saját tokenekkel (`--crisis-bg`, `--crisis-text`, `--crisis-link`, `--crisis-edge`). A jelzés nem csak szín: vastag bal sáv, szív ikon a cím előtt, aláhúzott telefonszámok, nyomtatásban fekete keretes, fehér hátterű blokk. A szöveg (116-123, 112, szakember javaslata) és a kikapcsolhatatlanság változatlan.
+- **Sávok:** a tartományszínes sávok (YSQ-tartományok, profilkártya, nyomtatás) a szín mellett tartományonként más mintát kapnak (ferde csík, pont, rács, függőleges és vízszintes csík); a sáv keretet is kap. A kiemelés chipjein ▲/▼ jel van. A sávhatárok és az értékek nem változtak, a színsorrendben nincs jó/rossz értékítélet.
+- **Kontraszt:** új `tools/contrast-check.mjs` (WCAG 2.x relatív fényesség; szöveg/háttér, sáv/háttér, fókusz, krízisblokk; mindhárom téma) és `tests/contrast-test.mjs` (Node, CI-ben). A tartományszínek (sáv) a korábbi 1,71:1 és 3,0:1 közötti értékről (üres sínhez és kártyához mérve) legalább 4,07:1-re, a fókuszgyűrű 4,54:1-re javult.
+- **Nem változott:** pontozás, mentés, krízisblokk szövege, az eredménysablonok szerkezete (`src/ui/result-board.mjs` érintetlen).
+- **Nem ellenőrzött:** valódi színvak felhasználók, a szürkeárnyalatos nyomtatás papíron (csak szimulált szürkeárnyalatos képernyőkép); a kontrasztmérő a tokenekre és az ismert párokra épül, nem járja be az összes CSS-szabályt.
+
 ## 10.19 – Eredmény és idősor (2026-12-16)
 
 - **Eredmény:** „Összkép” sor három jelzéssel (skálán belüli legmagasabb, legnagyobb változás, YSQ-nál a legtöbb 5–6-os válasz mint kiegészítő mutató); „Mi változott?” egy mondatos összefoglalóval és két mérés közti sorokkal; gyakorlatajánló a legmagasabb skála fejezetéből (veszélyjelzéses eredménynél nincs ajánlás).
