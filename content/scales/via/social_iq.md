@@ -26,7 +26,7 @@ A három állítás: „Jól olvasom mások érzelmeit”, „Tudom, hogyan érz
 
 Ez nem képességteszt. Mayer és mtsai (2008) áttekintése az érzelmi intelligenciát az érzelmekről szóló pontos következtetés képességeként tárgyalja, Joseph és Newman (2010) metaanalízise pedig szétválasztja a képességalapú és a „kevert” mérési megközelítést. Önbecslő mondataink inkább a kevertebb, a saját benyomásra támaszkodó fajtához hasonlítanak, ezért azt rögzítik, milyennek látod magad, és nem azt, hányat találsz el.
 
-Hivatalos VIA-IS-ről itt nincs szó: a repó három mondatot használ erre az erősségre. A hivatalos eszköz javított változatának pszichometriai hátterét McGrath és Wallace (2021) tárgyalja, de ez nem terjed ki ránk. Magyar validálásról nem találtam közleményt. A kérdőív azt sem mutatja meg, mennyire vagy jó a saját érzelmeid megértésében, és nem mér empátiát.
+Hivatalos VIA-IS-ről itt nincs szó: az alkalmazás három mondatot használ erre az erősségre. A hivatalos eszköz javított változatának pszichometriai hátterét McGrath és Wallace (2021) tárgyalja, de ez nem terjed ki ránk. Magyar validálásról nem találtam közleményt. A kérdőív azt sem mutatja meg, mennyire vagy jó a saját érzelmeid megértésében, és nem mér empátiát.
 
 ## Hogyan működik {d}
 
@@ -206,6 +206,6 @@ Kérdezd meg valakit, akiben megbízol, mennyire érzi, hogy figyelsz rá.
 
 [kutatás] Felhasznált források: az erősségek rendszere (Seligman és mtsai, 2005), az érzelmi intelligencia fogalma és mérése (Mayer és mtsai, 2008; Joseph és Newman, 2010), az empátiás pontosság és az elégedettség kapcsolata (Sened és mtsai, 2017), az elfojtás társas hatásai (Butler és mtsai, 2003) és a VIA-eszköz (McGrath és Wallace, 2021).
 
-[magyarázat] Ezek közül egyik sem a repó három tételes önbecslését vizsgálta, ezért a következtetések korlátozottak. Az empátiás pontosság adatai párokra vonatkoznak, nem rád egyénileg.
+[magyarázat] Ezek közül egyik sem az alkalmazás három tételes önbecslését vizsgálta, ezért a következtetések korlátozottak. Az empátiás pontosság adatai párokra vonatkoznak, nem rád egyénileg.
 
 Mit nem lehet innen tudni: az önbecslésből nem látszik, mennyire találod el, amit a másik érez; a fordítás ellenőrizetlen, a tartományok házi beosztások, szakértő nem olvasta. A szociális intelligencia nem diagnózis, és nem érdem. Ha a társas helyzetek tartósan szorongással vagy kimerüléssel töltenek el, érdemes pszichológushoz fordulni. Ha elviselhetetlenné válik az éjszaka, a 116-123-as Lelki Elsősegély vonalon van, aki meghallgat; azonnali veszély esetén a 112 a megoldás.

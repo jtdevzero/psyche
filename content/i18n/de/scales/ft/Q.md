@@ -7,7 +7,7 @@ title: Hinterfragend (Questioner)
 
 [példa] Auf der ersten Seite der neuen Betriebsordnung steht schon deine Frage: Warum gerade so? Du fragst nicht aus Sturheit, es geht einfach nicht anders: Solange du den Grund nicht siehst, ist die Regel wie leer. Wenn man dich aber überzeugt hat, setzt du sie ab dann fast ohne ein Wort zuverlässig um. Dabei kommt es vor, dass eine Entscheidung tagelang nicht reift, weil noch eine Angabe fehlt.
 
-[modell] Im Modell von Gretchen Rubin stellt der Questioner jede Erwartung infrage und erfüllt nur, wovon er den Sinn sieht; so wird aus einer äußeren Erwartung eine innere, oder sie wird verworfen. Es ist ein Rahmen zur Selbstbeobachtung, kein Typ und keine Diagnose. Im Repo zeigt der Wert, wie oft du von den zwölf Situationen die Questioner-Reaktion gewählt hast. Er bedeutet nicht, dass du klüger oder ein schwierigerer Mensch bist als andere; nur dass du zu Erwartungen oft über die Frage „Verstehe ich, warum?" gelangst.
+[modell] Im Modell von Gretchen Rubin stellt der Questioner jede Erwartung infrage und erfüllt nur, wovon er den Sinn sieht; so wird aus einer äußeren Erwartung eine innere, oder sie wird verworfen. Es ist ein Rahmen zur Selbstbeobachtung, kein Typ und keine Diagnose. In der App zeigt der Wert, wie oft du von den zwölf Situationen die Questioner-Reaktion gewählt hast. Er bedeutet nicht, dass du klüger oder ein schwierigerer Mensch bist als andere; nur dass du zu Erwartungen oft über die Frage „Verstehe ich, warum?" gelangst.
 
 [kérdés] Welche Erwartung hast du kürzlich angenommen, weil du endlich ihren Grund verstanden hast?
 

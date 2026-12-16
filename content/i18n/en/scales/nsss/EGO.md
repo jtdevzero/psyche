@@ -17,9 +17,9 @@ title: Ego-focused sexual satisfaction (NSSS)
 
 The NSSS was developed by Štulhofer, Buško and Brouillard and published in 2010. The original twenty-item instrument was assembled from seven independent samples, with more than two thousand Croatian and American participants aged 18 to 55 in total. The five planned dimensions (sensations, attention, exchange, emotional closeness, activity) were not confirmed; instead two factors emerged: the "ego-focused" one, directed at your own experience, and the partner- and activity-focused one. According to the authors, reliability was satisfactory in every sample, construct validity was strengthened in both cultures, and one-month stability is acceptable.
 
-In the repo the ego subscale consists of ten items, you rate from 1 ("very dissatisfied") to 5 ("very satisfied"), and the sum is between 10 and 50. There is no reversed item. The answers refer to the last six months. If you have no partner, the items of the ego subscale can still be answered; in that case only this subscale gets a result.
+In the app the ego subscale consists of ten items, you rate from 1 ("very dissatisfied") to 5 ("very satisfied"), and the sum is between 10 and 50. There is no reversed item. The answers refer to the last six months. If you have no partner, the items of the ego subscale can still be answered; in that case only this subscale gets a result.
 
-The Hungarian text running in the repo is a local translation: it has not been verified item by item, I found no publication of a Hungarian validation, and I do not claim that it reproduces the original instrument exactly.
+The Hungarian text running in the app is a local translation: it has not been verified item by item, I found no publication of a Hungarian validation, and I do not claim that it reproduces the original instrument exactly.
 
 The scale shows no diagnosis, does not establish whether your sexual functioning works, and gives no answer to the question "why" either: low satisfaction can have physical, relational and psychological causes alike. The bands (low 10–29, medium 30–39, high 40–50) are the interface's own agreements, not published clinical values.
 
@@ -27,7 +27,7 @@ The scale shows no diagnosis, does not establish whether your sexual functioning
 
 [modell] Sexual satisfaction is not a single feeling, but the sum of several layers of experience: sensations, attention, letting go, emotional openness and the aftereffect. The ego-focused side of the NSSS asks how much of this layered experience reaches you.
 
-Some of the items are about the body (the intensity of arousal, bodily functioning, orgasm), some about your mind (focus, letting go), some about your emotions (opening up, mood afterward). The last item, the pleasure given to the partner, belongs here in the repo, although its content points outward; I did not look up the reasoning for this classification.
+Some of the items are about the body (the intensity of arousal, bodily functioning, orgasm), some about your mind (focus, letting go), some about your emotions (opening up, mood afterward). The last item, the pleasure given to the partner, belongs here in the app, although its content points outward; this classification has no source-backed reasoning.
 
 [kutatás] The exploratory review by McElroy and Perry examined thirty years of research on the orgasm gap in heterosexual encounters. According to the authors, women's orgasm rate rises considerably when clitoral stimulation is among the behaviors, so the gap arises more from social dynamics than from purely biological reasons; the gap is larger in situations with little partner experience, less familiarity or less commitment.
 

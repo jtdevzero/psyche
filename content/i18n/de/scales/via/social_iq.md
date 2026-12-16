@@ -19,7 +19,7 @@ Die drei Aussagen: „Ich lese die Gefühle anderer gut“, „Ich weiß, wie es
 
 Das ist kein Fähigkeitstest. Die Übersicht von Mayer und Kollegen (2008) behandelt emotionale Intelligenz als die Fähigkeit zu zutreffenden Schlussfolgerungen über Gefühle, und die Metaanalyse von Joseph und Newman (2010) trennt fähigkeitsbasierte und „gemischte“ Messansätze. Unsere Selbsteinschätzungsaussagen ähneln eher der gemischteren Art, die sich auf den eigenen Eindruck stützt, deshalb halten sie fest, als wie du dich siehst, und nicht, wie viele du triffst.
 
-Das ist nicht das offizielle VIA-IS: Das Repositorium verwendet für diese Stärke drei Sätze. Den psychometrischen Hintergrund der überarbeiteten Fassung des offiziellen Instruments behandeln McGrath und Wallace (2021), er erstreckt sich aber nicht auf uns. Eine Veröffentlichung zur ungarischen Validierung habe ich nicht gefunden. Der Fragebogen zeigt auch nicht, wie gut du darin bist, deine eigenen Gefühle zu verstehen, und misst keine Empathie.
+Das ist nicht das offizielle VIA-IS: Die App verwendet für diese Stärke drei Sätze. Den psychometrischen Hintergrund der überarbeiteten Fassung des offiziellen Instruments behandeln McGrath und Wallace (2021), er erstreckt sich aber nicht auf uns. Eine Veröffentlichung zur ungarischen Validierung habe ich nicht gefunden. Der Fragebogen zeigt auch nicht, wie gut du darin bist, deine eigenen Gefühle zu verstehen, und misst keine Empathie.
 
 ## Wie sie wirkt {d}
 
@@ -199,6 +199,6 @@ Frag jemanden, dem du vertraust, wie sehr er oder sie spürt, dass du auf ihn od
 
 [kutatás] Verwendete Quellen: das System der Stärken (Seligman und Kollegen, 2005), Begriff und Messung emotionaler Intelligenz (Mayer und Kollegen, 2008; Joseph und Newman, 2010), der Zusammenhang zwischen empathischer Genauigkeit und Zufriedenheit (Sened und Kollegen, 2017), die sozialen Wirkungen der Unterdrückung (Butler und Kollegen, 2003) und das VIA-Instrument (McGrath und Wallace, 2021).
 
-[magyarázat] Keine davon untersuchte die Selbsteinschätzung mit drei Items aus dem Repositorium, deshalb sind die Schlussfolgerungen eingeschränkt. Die Daten zur empathischen Genauigkeit beziehen sich auf Paare, nicht auf dich individuell.
+[magyarázat] Keine davon untersuchte die Selbsteinschätzung mit drei Items aus der App, deshalb sind die Schlussfolgerungen eingeschränkt. Die Daten zur empathischen Genauigkeit beziehen sich auf Paare, nicht auf dich individuell.
 
 Was man von hier aus nicht wissen kann: Aus einer Selbsteinschätzung geht nicht hervor, wie gut du triffst, was der andere fühlt; die Übersetzung ist ungeprüft, die Bereiche sind hausinterne Einteilungen, und keine Fachperson hat es gelesen. Soziale Intelligenz ist keine Diagnose und kein Verdienst. Wenn soziale Situationen dich dauerhaft mit Angst oder Erschöpfung erfüllen, lohnt es sich, dich an eine Psychologin oder einen Psychologen zu wenden. Wenn die Nacht unerträglich wird, gibt es auf der Leitung der Lelki Elsősegély (seelische Erste Hilfe) unter 116-123 (Ungarn) jemanden, der zuhört; bei unmittelbarer Gefahr ist die 112 die Lösung. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
