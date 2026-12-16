@@ -24,6 +24,11 @@ export const guide = {
     "Mi volt az utolsó helyzet, ami jobban alakult, mint vártad?",
     "Kitől tanultad, hogy a rosszra kell készülni?"
   ],
+  "sccs": [
+    "Melyik helyzetben érzed a legvilágosabban, hogy ki vagy, és melyikben a legkevésbé?",
+    "Mi az, amit akkor is tennél, ha senki sem látná?",
+    "Kinek a véleményéhez igazítod leggyakrabban azt, hogy ki vagy?"
+  ],
   "gq6": [
     "Kinek vagy hálás, de még sosem mondtad el neki?",
     "Mi volt ma jó, amit könnyű lenne észre sem venni?",

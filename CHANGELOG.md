@@ -2,6 +2,13 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.35 – Új kérdőív: SCCS (2026-12-16)
+
+- **Új kérdőív:** SCCS, Énkép-tisztaság (Campbell és mtsai, 1996), 12 tétel, 1–5, tíz fordított tétel, átlagpontozás, sávhatár nélkül. A tételek szövege a Lodi-Smith és Roberts (2010, PMC3018853) közlésből van, mert az eredeti cikk teljes szövege nem szabadon elérhető. Magyar fordítás helyi, nem validált.
+- **Fejezet:** `sccs.total` (C-szint, mintafejezet), angolul és németül is; 7 új, a PubMed/Crossref szerint ellenőrzött forrás.
+- **Tesztek:** `tests/sccs-test.mjs` (aranyesetek, független számolás); a globális számlálók a szkriptkimenethez igazítva.
+- **Kimaradt:** FSCRS (Gilbert és mtsai, 2004): a 22 tétel és az alskála-beosztás szövege nem volt ellenőrizhető szabad forrásból.
+
 ## 10.23 – Fejezetek angolul és németül (2026-12-16)
 
 - **Fejezetek:** 248/248 fejezet angolul és németül (build-index: szakaszszám, szintjelölés, blokk- és rétegsorrend egyezik a magyarral).

@@ -1,8 +1,8 @@
 {
- "generatedOn": "2026-12-15",
+ "generatedOn": "2026-12-16",
  "networkRan": true,
- "total": 674,
- "verified": 674,
+ "total": 681,
+ "verified": 681,
  "mismatched": 0,
  "notRun": 0,
  "sources": {
@@ -12083,6 +12083,130 @@
    "yearMatch": true,
    "titleOverlap": 1,
    "detail": "Szerző és cím egyezik, az év egyezik (2015)."
+  },
+  "campbell1996": {
+   "label": "Campbell és mtsai · Self-concept clarity: Measurement, personality correlates, and cultural boundaries",
+   "type": "Mérőeszköz-fejlesztés és validálás",
+   "ref": "https://doi.org/10.1037/0022-3514.70.1.141",
+   "kind": "doi",
+   "storedYear": 1996,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Self-concept clarity: Measurement, personality correlates, and cultural boundaries.",
+    "firstAuthor": "Campbell",
+    "year": 1996
+   },
+   "authorMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik."
+  },
+  "lodismith2010": {
+   "label": "Lodi-Smith és Roberts · Getting to know me: social role experiences and age differences in self-concept clarity during adulthood",
+   "type": "Keresztmetszeti vizsgálat (két felnőtt minta, 278 és 613 fő); a skála tételeit közli",
+   "ref": "20663028",
+   "kind": "pubmed",
+   "storedYear": 2010,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Getting to know me: social role experiences and age differences in self-concept clarity during adulthood.",
+    "firstAuthor": "Lodi-Smith J",
+    "year": "2010",
+    "journal": "J Pers"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2010)."
+  },
+  "ayduk2009": {
+   "label": "Ayduk és mtsai · Rejection sensitivity moderates the impact of rejection on self-concept clarity",
+   "type": "Kísérlet és páros naplóvizsgálat",
+   "ref": "19713567",
+   "kind": "pubmed",
+   "storedYear": 2009,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Rejection sensitivity moderates the impact of rejection on self-concept clarity.",
+    "firstAuthor": "Ayduk O",
+    "year": "2009",
+    "journal": "Pers Soc Psychol Bull"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2009)."
+  },
+  "weber2023": {
+   "label": "Weber és mtsai · Disentangling self-concept clarity and self-esteem in young adults",
+   "type": "Hosszmetszeti vizsgálat (két kohorsz, 460 és 412 fő)",
+   "ref": "37036685",
+   "kind": "pubmed",
+   "storedYear": 2023,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Disentangling self-concept clarity and self-esteem in young adults.",
+    "firstAuthor": "Weber E",
+    "year": "2023",
+    "journal": "J Pers Soc Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2023)."
+  },
+  "crocetti2016": {
+   "label": "Crocetti és mtsai · Self-Concept Clarity in Adolescents and Parents: A Six-Wave Longitudinal and Multi-Informant Study on Development and Intergenerational Transmission",
+   "type": "Hosszmetszeti vizsgálat (497 holland család)",
+   "ref": "25952274",
+   "kind": "pubmed",
+   "storedYear": 2016,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Self-Concept Clarity in Adolescents and Parents: A Six-Wave Longitudinal and Multi-Informant Study on Development and Intergenerational Transmission.",
+    "firstAuthor": "Crocetti E",
+    "year": "2016",
+    "journal": "J Pers"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2016)."
+  },
+  "filosa2025": {
+   "label": "Filosa és mtsai · Daily associations between global self-esteem and self-concept clarity and their relationships with subjective well-being in a sample of adult workers",
+   "type": "Intenzív hosszmetszeti vizsgálat (153 felnőtt dolgozó, 31 nap)",
+   "ref": "38606894",
+   "kind": "pubmed",
+   "storedYear": 2025,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Daily associations between global self-esteem and self-concept clarity and their relationships with subjective well-being in a sample of adult workers.",
+    "firstAuthor": "Filosa L",
+    "year": "2025",
+    "journal": "J Pers"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2025)."
+  },
+  "luchies2010": {
+   "label": "Luchies és mtsai · The doormat effect: when forgiving erodes self-respect and self-concept clarity",
+   "type": "Hosszmetszeti és kísérleti vizsgálatok (négy vizsgálat)",
+   "ref": "20438221",
+   "kind": "pubmed",
+   "storedYear": 2010,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The doormat effect: when forgiving erodes self-respect and self-concept clarity.",
+    "firstAuthor": "Luchies LB",
+    "year": "2010",
+    "journal": "J Pers Soc Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2010)."
   }
  }
 }
