@@ -1,9 +1,12 @@
 // Az angol és német szövegek (fejezetek, kérdőív-fordítások) offline használatához: nyelvváltás után, szabad időben egyszer lekérjük őket,
 // a service worker (sw.js) a válaszokat a verziózott gyorsítótárba teszi. Nincs adatküldés, csak a saját fájljaink letöltése.
+// hosszabb szövegek (content/i18n/<nyelv>/prose/<csoport>.json): csoportok a kinyerés és a lefedettség sorrendjében
+export const PROSE_GROUPS=['rules','reflect','exercises','library','essays','scenes','cases']
 export const langFiles=(lang,instruments,testIds)=>lang==='hu'?[]:[
   './content/i18n/'+lang+'/ui.json',
   './content/i18n/'+lang+'/results.json',
   './src/features/crisis-i18n.mjs',
+  ...PROSE_GROUPS.map(g=>'./content/i18n/'+lang+'/prose/'+g+'.json'),
   ...instruments.map(i=>'./src/generated/ch-'+lang+'-'+i+'.mjs'),
   ...testIds.map(i=>'./content/i18n/'+lang+'/tests/'+i+'.json')
 ]
