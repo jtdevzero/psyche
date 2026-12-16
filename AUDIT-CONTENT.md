@@ -266,20 +266,20 @@ Forrásjegyzék: 674 forrás, ebből ellenőrzött: 673. A forrásellenőrzés l
 | SIS2 — Külső gátlás (`sisses.sis2`) | SIS/SES | B | mintafejezet | nincs | 120 | 773 | 1866 | 10 | 1799 | 4.8 | 15/15 | 3 | 4 | 9 | igen | 2026-12-15 |
 | Szorongás (`kotodes.anx`) | Kötődési mélytérkép | A | mintafejezet | nincs | 207 | 1449 | 4305 | 22 | 4053 | 6.8 | 15/15 | 3 | 4 | 10 | igen | 2026-12-15 |
 | Elkerülés (`kotodes.avo`) | Kötődési mélytérkép | A | mintafejezet | nincs | 185 | 1236 | 3594 | 18 | 3328 | 8.2 | 15/15 | 3 | 4 | 10 | igen | 2026-12-15 |
-| Érzelmi Depriváció (`ysq.ed`) | YSQ-L | A | mintafejezet | nincs | 158 | 1069 | 3183 | 16 | 3020 | 5.9 | 15/15 | 3 | 4 | 8 | igen | 2026-12-16 |
+| Érzelmi Depriváció (`ysq.ed`) | YSQ-L | A | mintafejezet | nincs | 158 | 1069 | 3183 | 16 | 3020 | 5.9 | 15/15 | 3 | 4 | 8 | igen | 2026-12-14 |
 | Elhagyatottság / Instabilitás (`ysq.ab`) | YSQ-L | A | mintafejezet | nincs | 167 | 1040 | 3002 | 16 | 2767 | 8.5 | 15/15 | 3 | 4 | 8 | igen | 2026-12-15 |
-| Bizalmatlanság / Abúzus (`ysq.ma`) | YSQ-L | A | mintafejezet | nincs | 153 | 954 | 3022 | 16 | 2792 | 8.2 | 15/15 | 3 | 4 | 8 | igen | 2026-12-16 |
-| Társas Izoláció (`ysq.si`) | YSQ-L | A | mintafejezet | nincs | 156 | 1018 | 3017 | 16 | 2784 | 8.4 | 15/15 | 3 | 4 | 10 | igen | 2026-12-16 |
-| Fogyatékosság / Szégyen (`ysq.ds`) | YSQ-L | A | mintafejezet | nincs | 152 | 1075 | 3027 | 16 | 2785 | 8.8 | 15/15 | 3 | 4 | 9 | igen | 2026-12-16 |
+| Bizalmatlanság / Abúzus (`ysq.ma`) | YSQ-L | A | mintafejezet | nincs | 153 | 954 | 3022 | 16 | 2792 | 8.2 | 15/15 | 3 | 4 | 8 | igen | 2026-12-15 |
+| Társas Izoláció (`ysq.si`) | YSQ-L | A | mintafejezet | nincs | 156 | 1018 | 3017 | 16 | 2784 | 8.4 | 15/15 | 3 | 4 | 10 | igen | 2026-12-15 |
+| Fogyatékosság / Szégyen (`ysq.ds`) | YSQ-L | A | mintafejezet | nincs | 152 | 1075 | 3027 | 16 | 2785 | 8.8 | 15/15 | 3 | 4 | 9 | igen | 2026-12-15 |
 | Társas Nemkívánatosság (`ysq.su`) | YSQ-L | A | mintafejezet | nincs | 167 | 937 | 3156 | 16 | 2937 | 7.6 | 15/15 | 3 | 4 | 7 | igen | 2026-12-14 |
 | Teljesítmény Kudarc (`ysq.fa`) | YSQ-L | A | mintafejezet | nincs | 165 | 984 | 3022 | 16 | 2796 | 7.9 | 15/15 | 3 | 4 | 5 | igen | 2026-12-15 |
 | Funkcionális Függőség (`ysq.di`) | YSQ-L | A | mintafejezet | nincs | 155 | 939 | 3016 | 16 | 2798 | 7.6 | 15/15 | 3 | 4 | 4 | igen | 2026-12-14 |
 | Sérülékenység (`ysq.vh`) | YSQ-L | A | mintafejezet | nincs | 150 | 978 | 3128 | 16 | 2905 | 7.6 | 15/15 | 3 | 4 | 5 | igen | 2026-12-14 |
-| Behálózottság (`ysq.em`) | YSQ-L | A | mintafejezet | nincs | 174 | 959 | 3052 | 16 | 2855 | 6.9 | 15/15 | 3 | 4 | 6 | igen | 2026-12-16 |
+| Behálózottság (`ysq.em`) | YSQ-L | A | mintafejezet | nincs | 174 | 959 | 3052 | 16 | 2855 | 6.9 | 15/15 | 3 | 4 | 6 | igen | 2026-12-14 |
 | Leigázottság (`ysq.sb`) | YSQ-L | A | mintafejezet | nincs | 156 | 976 | 3102 | 16 | 2869 | 8.2 | 15/15 | 3 | 4 | 6 | igen | 2026-12-15 |
-| Önfeláldozás (`ysq.ss`) | YSQ-L | A | mintafejezet | nincs | 175 | 970 | 3059 | 16 | 2845 | 7.4 | 15/15 | 3 | 4 | 4 | igen | 2026-12-16 |
+| Önfeláldozás (`ysq.ss`) | YSQ-L | A | mintafejezet | nincs | 175 | 970 | 3059 | 16 | 2845 | 7.4 | 15/15 | 3 | 4 | 4 | igen | 2026-12-15 |
 | Érzelmi Gátoltság (`ysq.ei`) | YSQ-L | A | mintafejezet | nincs | 155 | 916 | 3001 | 16 | 2742 | 9.4 | 15/15 | 3 | 4 | 5 | igen | 2026-12-15 |
-| Könyörtelen Mércék (`ysq.us`) | YSQ-L | A | mintafejezet | nincs | 158 | 994 | 3045 | 16 | 2858 | 6.7 | 15/15 | 3 | 4 | 5 | igen | 2026-12-16 |
+| Könyörtelen Mércék (`ysq.us`) | YSQ-L | A | mintafejezet | nincs | 158 | 994 | 3045 | 16 | 2858 | 6.7 | 15/15 | 3 | 4 | 5 | igen | 2026-12-15 |
 | Feljogosítottság (`ysq.et`) | YSQ-L | A | mintafejezet | nincs | 192 | 944 | 3000 | 15 | 2749 | 8.9 | 15/15 | 3 | 4 | 4 | igen | 2026-12-15 |
 | Elégtelen Önkontroll (`ysq.is`) | YSQ-L | A | mintafejezet | nincs | 156 | 916 | 3005 | 16 | 2775 | 8.4 | 15/15 | 3 | 4 | 6 | igen | 2026-12-14 |
 | Elismerés Keresése (`ysq.as`) | YSQ-L | A | mintafejezet | nincs | 161 | 960 | 3063 | 16 | 2837 | 8.2 | 15/15 | 3 | 4 | 5 | igen | 2026-12-15 |

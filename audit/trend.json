@@ -827,10 +827,10 @@
    }
   },
   {
-   "sha": "ef00fc4",
+   "sha": "e1ffbcc",
    "date": "2026-12-16",
-   "version": "10.26",
-   "title": "10.26 Forrásellenőrzés, A-szint 39–55 (ysq.di–ysq.vh): állítások egyeztetése az absztraktokkal",
+   "version": "10.21",
+   "title": "10.21 Technika: lusta fejezetbetöltés, app.mjs bontás, axe, éles ellenőrzés",
    "scales": 248,
    "tiers": {
     "A": {
@@ -854,8 +854,8 @@
    },
    "meetMinimum": 248,
    "coveragePct": 100,
-   "totalWords": 492131,
-   "uniqueWords": 460149,
+   "totalWords": 492112,
+   "uniqueWords": 460110,
    "sharedPctSite": 7.7,
    "ready": 0,
    "sectionsFull": 248,
