@@ -28,6 +28,9 @@ jobs:
           node tests/therapist-test.mjs
           node tests/ysq-extra-test.mjs
           node tests/result-board-test.mjs
+          node tests/scoring-golden-test.mjs
+          node tests/band-limit-test.mjs
+          node tests/crisis-matrix-test.mjs
           node tools/build-index.mjs --check
           node tools/content-audit.mjs --check
           node tools/stamp-sw.mjs --check
