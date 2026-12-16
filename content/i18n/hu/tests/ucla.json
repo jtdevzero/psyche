@@ -1,0 +1,17 @@
+{
+ "name": "Magányosság (UCLA-3)",
+ "tab": "Kapcsolódás",
+ "tabSub": "UCLA-3 · 3 item",
+ "scale.0.l": "szinte soha",
+ "scale.1.l": "néha",
+ "scale.2.l": "gyakran",
+ "header.statusText": "Az eredeti skála validált · Hughes és mtsai (2004) · a helyi fordítás nem validált",
+ "header.eyebrow": "Three-Item Loneliness Scale · a UCLA Loneliness Scale rövid változata",
+ "header.title": "Mennyire érzed magad <em style=\"color:#a78bfa\">kapcsolódva</em>",
+ "header.lead": "A magányosság nem azonos az egyedülléttel: azt jelenti, hogy a kapcsolataid nem adják meg azt a közelséget, amire szükséged van. Lehet valaki sok ember között magányos, és egyedül is kapcsolódott. Ez a három kérdés a nagy nemzetközi kutatások (pl. idősödés- és egészségvizsgálatok) standard magányosság-mérője.",
+ "header.intro": "<p><strong>Kitöltés:</strong> az utóbbi időre gondolva, milyen gyakran érzed az alábbiakat?</p><p>Összpontszám: 3–9. A kutatásokban gyakran használt határ: 6 vagy afölött gyakori magányosság.</p>",
+ "sections.0.title": "Milyen gyakran <em>érzed…</em>",
+ "sections.0.items.0.t": "…hogy hiányzik a társaság?",
+ "sections.0.items.1.t": "…hogy kimaradsz, nem vesznek be?",
+ "sections.0.items.2.t": "…hogy elszigetelt vagy másoktól?"
+}

@@ -1,0 +1,22 @@
+{
+ "name": "Wohlbefinden (WHO-5)",
+ "tab": "Befinden",
+ "tabSub": "WHO-5 · 5 Items",
+ "scale.0.l": "zu keinem Zeitpunkt",
+ "scale.1.l": "ab und zu",
+ "scale.2.l": "weniger als die Hälfte der Zeit",
+ "scale.3.l": "mehr als die Hälfte der Zeit",
+ "scale.4.l": "meistens",
+ "scale.5.l": "die ganze Zeit",
+ "header.statusText": "Die Originalskala ist validiert · WHO (1998), Topp et al. (2015) · die lokale Übersetzung ist nicht validiert",
+ "header.eyebrow": "WHO-5 Well-Being Index · World Health Organization",
+ "header.title": "Wie <em style=\"color:#10b981\">fühlst</em> du dich gerade",
+ "header.lead": "Fünf Fragen zu den letzten zwei Wochen: wie fröhlich, ruhig, energiegeladen und ausgeruht du warst und wie interessant deine Tage waren. Es ist eines der weltweit am häufigsten verwendeten Messinstrumente für Wohlbefinden; nach der Forschung zeigt es auch gedrückte Stimmung empfindlich an.",
+ "header.intro": "<p><strong>So füllst du aus:</strong> Denk an die letzten <strong>zwei Wochen</strong>: Wie sehr treffen die folgenden Aussagen auf dich zu?</p><p>Ergebnis: 0–100 (das Vierfache des Rohwerts). Unter 50 spricht man von geringem Wohlbefinden, bei 28 oder darunter von deutlich vermindertem Wohlbefinden; dann lohnt es sich, auch den PHQ-9-Fragebogen auszufüllen.</p>",
+ "sections.0.title": "Die letzten <em>zwei Wochen</em>",
+ "sections.0.items.0.t": "Ich war froh und guter Laune.",
+ "sections.0.items.1.t": "Ich habe mich ruhig und entspannt gefühlt.",
+ "sections.0.items.2.t": "Ich habe mich aktiv und energiegeladen gefühlt.",
+ "sections.0.items.3.t": "Ich bin frisch und ausgeruht aufgewacht.",
+ "sections.0.items.4.t": "Mein Alltag war voller Dinge, die mich interessieren."
+}

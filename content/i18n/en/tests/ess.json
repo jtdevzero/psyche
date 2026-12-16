@@ -1,0 +1,23 @@
+{
+ "name": "Daytime sleepiness (Epworth)",
+ "tab": "Sleepiness",
+ "tabSub": "Epworth · 8 situations",
+ "scale.0.l": "would never doze",
+ "scale.1.l": "slight chance",
+ "scale.2.l": "moderate chance",
+ "scale.3.l": "high chance",
+ "header.statusText": "The original scale is validated · Johns (1991) · this local translation is not validated",
+ "header.eyebrow": "Epworth Sleepiness Scale · Murray W. Johns",
+ "header.title": "How <em style=\"color:#a78bfa\">sleepy</em> are you during the day",
+ "header.lead": "The Epworth scale measures how likely you would be to doze off in everyday situations. Not tiredness (exhaustion, lack of energy), but your actual <strong>tendency to fall asleep</strong>. A high score is often a sign of sleep apnea, too little sleep or another sleep disorder.",
+ "header.intro": "<p><strong>How to answer:</strong> how likely would you be to doze off or fall asleep in the situations below (not just feel tired)? Think of your usual way of life in recent times. If you have not been in one of these situations lately, imagine how it would affect you.</p><p>Total score: 0–24. 10 or below is normal; 11–12 mild, 13–15 moderate, 16 or above severe daytime sleepiness.</p>",
+ "sections.0.title": "8 everyday <em>situations</em>",
+ "sections.0.items.0.t": "Sitting and reading.",
+ "sections.0.items.1.t": "Watching TV.",
+ "sections.0.items.2.t": "Sitting inactive in a public place (for example, a theater or a meeting).",
+ "sections.0.items.3.t": "As a passenger in a car for an hour without a break.",
+ "sections.0.items.4.t": "Lying down to rest in the afternoon when circumstances permit.",
+ "sections.0.items.5.t": "Sitting and talking to someone.",
+ "sections.0.items.6.t": "Sitting quietly after a lunch without alcohol.",
+ "sections.0.items.7.t": "In a car, while stopped for a few minutes in traffic."
+}

@@ -1,0 +1,22 @@
+{
+ "name": "Resilience (BRS)",
+ "tab": "Resilience",
+ "tabSub": "BRS · 6 items",
+ "scale.0.l": "strongly disagree",
+ "scale.1.l": "disagree",
+ "scale.2.l": "neutral",
+ "scale.3.l": "agree",
+ "scale.4.l": "strongly agree",
+ "header.statusText": "The original scale is validated · Smith et al. (2008) · this local translation is not validated",
+ "header.eyebrow": "Brief Resilience Scale · Smith, Dalen, Wiggins, Tooley, Christopher & Bernard (2008)",
+ "header.title": "How quickly do you <em style=\"color:#60a5fa\">bounce back</em>",
+ "header.lead": "The BRS looks at the narrowest, most measurable meaning of resilience: <strong>how quickly you recover</strong> after a stressful event or setback. Not how strong you are, but how flexible.",
+ "header.intro": "<p><strong>Instructions:</strong> how much do you agree with the statements below? Three statements are reverse-scored.</p><p>Result: an average from 1 to 5. The authors' rough guide: below 3.00 is low, 3.00–4.30 is average, above 4.30 is high.</p>",
+ "sections.0.title": "6 statements",
+ "sections.0.items.0.t": "I tend to bounce back quickly after hard times.",
+ "sections.0.items.1.t": "I have a hard time making it through stressful events.",
+ "sections.0.items.2.t": "It does not take me long to recover from a stressful event.",
+ "sections.0.items.3.t": "It is hard for me to snap back when something bad happens.",
+ "sections.0.items.4.t": "I usually come through difficult times with little trouble.",
+ "sections.0.items.5.t": "I tend to take a long time to get over setbacks in my life."
+}

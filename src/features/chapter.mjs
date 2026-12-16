@@ -3,7 +3,22 @@ import {chapters} from '../generated/chapters.mjs'
 import {sources8,sourcesCheckedOn} from '../generated/sources.mjs'
 import {LAYERS,words,readMinutes} from '../core/text.mjs'
 export const hasChapter=slug=>Object.hasOwn(chapters,slug)
-export const getChapter=slug=>hasChapter(slug)?chapters[slug]:null
+// Fordítások: az en/de fejezetek a magyar szerkezetre kerülnek (cím és szakaszok cserélődnek, forrás, szint, kapcsolatok maradnak).
+let chapterTr={};const chapterMerged=new Map()
+export async function setChapterLang(lang){
+  chapterTr={};chapterMerged.clear()
+  if(lang==='hu'||globalThis.location?.protocol==='file:')return 0
+  try{chapterTr=(await import(`../generated/chapters.${lang}.mjs`)).chaptersL}catch{chapterTr={}}
+  return Object.keys(chapterTr).length
+}
+export const chapterTranslated=slug=>Object.hasOwn(chapterTr,slug)
+export const getChapter=slug=>{
+  if(!hasChapter(slug))return null
+  const hu=chapters[slug],t=chapterTr[slug]
+  if(!t)return hu
+  if(!chapterMerged.has(slug))chapterMerged.set(slug,{...hu,title:t.title,sections:hu.sections.map((s,i)=>({...s,h:t.sections[i].h,blocks:t.sections[i].blocks}))})
+  return chapterMerged.get(slug)
+}
 const escMd=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 // escape után: **félkövér**, *dőlt*. Más jelölés nem értelmezett, HTML nem kerülhet be.
 export const inlineMd=t=>escMd(t).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\*(.+?)\*/g,'<em>$1</em>')

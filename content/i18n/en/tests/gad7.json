@@ -1,0 +1,22 @@
+{
+ "name": "Anxiety (GAD-7)",
+ "tab": "Anxiety",
+ "tabSub": "GAD-7 · 7 items",
+ "scale.0.l": "not at all",
+ "scale.1.l": "several days",
+ "scale.2.l": "more than half the days",
+ "scale.3.l": "nearly every day",
+ "header.statusText": "The original screener is validated · Spitzer et al. (2006) · this local translation is not validated",
+ "header.eyebrow": "Generalized Anxiety Disorder-7 · Spitzer, Kroenke, Williams & Löwe (2006)",
+ "header.title": "How <em style=\"color:#2dd4bf\">tense</em> is your system",
+ "header.lead": "The GAD-7 is a short anxiety screener: seven questions about worry, tension and restlessness over the past two weeks. Besides generalized anxiety, it is also used to screen for panic and social anxiety.",
+ "header.intro": "<p><strong>How to answer:</strong> over the <strong>last 2 weeks</strong>, how often have you been bothered by the following problems?</p>",
+ "sections.0.title": "The last <em>two weeks</em>",
+ "sections.0.items.0.t": "Feeling nervous, anxious or on edge.",
+ "sections.0.items.1.t": "Not being able to stop or control worrying.",
+ "sections.0.items.2.t": "Worrying too much about different things.",
+ "sections.0.items.3.t": "Trouble relaxing.",
+ "sections.0.items.4.t": "Being so restless that it is hard to sit still.",
+ "sections.0.items.5.t": "Becoming easily annoyed or irritable.",
+ "sections.0.items.6.t": "Feeling afraid, as if something awful might happen."
+}

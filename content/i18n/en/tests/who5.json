@@ -1,0 +1,22 @@
+{
+ "name": "Well-being (WHO-5)",
+ "tab": "Well-being",
+ "tabSub": "WHO-5 · 5 items",
+ "scale.0.l": "at no time",
+ "scale.1.l": "some of the time",
+ "scale.2.l": "less than half of the time",
+ "scale.3.l": "more than half of the time",
+ "scale.4.l": "most of the time",
+ "scale.5.l": "all of the time",
+ "header.statusText": "The original scale is validated · WHO (1998), Topp et al. (2015) · this local translation is not validated",
+ "header.eyebrow": "WHO-5 Well-Being Index · World Health Organization",
+ "header.title": "How are you <em style=\"color:#10b981\">feeling</em> right now",
+ "header.lead": "Five questions about the past two weeks: how cheerful, calm, energetic and rested you were, and how interesting your days were. It is one of the most widely used well-being measures in the world; research suggests it is also sensitive to low mood.",
+ "header.intro": "<p><strong>How to fill it in:</strong> thinking of the past <strong>two weeks</strong>, how true are the following statements for you?</p><p>Result: 0–100 (four times the raw score). Below 50 we speak of low well-being, at 28 or below of markedly reduced well-being; in that case it is worth also filling in the PHQ-9 questionnaire.</p>",
+ "sections.0.title": "The past <em>two weeks</em>",
+ "sections.0.items.0.t": "I have felt cheerful and in good spirits.",
+ "sections.0.items.1.t": "I have felt calm and relaxed.",
+ "sections.0.items.2.t": "I have felt active and energetic.",
+ "sections.0.items.3.t": "I woke up feeling fresh and rested.",
+ "sections.0.items.4.t": "My daily life has been filled with things that interest me."
+}

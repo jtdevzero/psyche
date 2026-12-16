@@ -1,0 +1,22 @@
+{
+ "name": "Angst (GAD-7)",
+ "tab": "Angst",
+ "tabSub": "GAD-7 · 7 Items",
+ "scale.0.l": "überhaupt nicht",
+ "scale.1.l": "an einzelnen Tagen",
+ "scale.2.l": "an mehr als der Hälfte der Tage",
+ "scale.3.l": "beinahe jeden Tag",
+ "header.statusText": "Das Original-Screening ist validiert · Spitzer et al. (2006) · die lokale Übersetzung ist nicht validiert",
+ "header.eyebrow": "Generalized Anxiety Disorder-7 · Spitzer, Kroenke, Williams & Löwe (2006)",
+ "header.title": "Wie <em style=\"color:#2dd4bf\">angespannt</em> ist dein System",
+ "header.lead": "Der GAD-7 ist ein kurzer Angst-Screener: sieben Fragen zu Sorgen, Anspannung und Unruhe in den letzten zwei Wochen. Neben der generalisierten Angst wird er auch zum Screening auf Panik und soziale Angst eingesetzt.",
+ "header.intro": "<p><strong>So füllst du aus:</strong> Wie oft haben dich in den <strong>letzten 2 Wochen</strong> die folgenden Probleme gestört?</p>",
+ "sections.0.title": "Die letzten <em>zwei Wochen</em>",
+ "sections.0.items.0.t": "Nervosität, Ängstlichkeit oder Anspannung.",
+ "sections.0.items.1.t": "Sorgen nicht stoppen oder kontrollieren können.",
+ "sections.0.items.2.t": "Zu viele Sorgen über verschiedene Dinge.",
+ "sections.0.items.3.t": "Schwierigkeiten, dich zu entspannen.",
+ "sections.0.items.4.t": "So unruhig, dass es schwerfällt stillzusitzen.",
+ "sections.0.items.5.t": "Leichte Verärgerung oder Gereiztheit.",
+ "sections.0.items.6.t": "Angst, als könnte etwas Schreckliches passieren."
+}

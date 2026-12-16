@@ -1,0 +1,23 @@
+{
+ "name": "Satisfaction with life (SWLS)",
+ "tab": "Satisfaction",
+ "tabSub": "SWLS · 5 items",
+ "scale.0.l": "strongly disagree",
+ "scale.1.l": "disagree",
+ "scale.2.l": "slightly disagree",
+ "scale.3.l": "neutral",
+ "scale.4.l": "slightly agree",
+ "scale.5.l": "agree",
+ "scale.6.l": "strongly agree",
+ "header.statusText": "The original scale is validated · Diener et al. (1985) · this local translation is not validated",
+ "header.eyebrow": "Satisfaction With Life Scale · Ed Diener",
+ "header.title": "How <em style=\"color:#10b981\">satisfied</em> are you with your life",
+ "header.lead": "The SWLS measures the cognitive side of subjective well-being: when you look at your life as a whole, how good do you judge it to be by your own standards. Not today's mood, but the overall picture.",
+ "header.intro": "<p><strong>How to fill it in:</strong> how much do you agree with the following statements?</p><p>Total score: 5–35. The author's bands: 20 neutral, 21–25 slightly satisfied, 26–30 satisfied, above 31 extremely satisfied.</p>",
+ "sections.0.title": "5 statements",
+ "sections.0.items.0.t": "In most ways my life is close to my ideal.",
+ "sections.0.items.1.t": "The conditions of my life are excellent.",
+ "sections.0.items.2.t": "I am satisfied with my life.",
+ "sections.0.items.3.t": "So far I have gotten the important things I want in life.",
+ "sections.0.items.4.t": "If I could live my life over, I would change almost nothing."
+}

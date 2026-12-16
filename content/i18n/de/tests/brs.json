@@ -1,0 +1,22 @@
+{
+ "name": "Resilienz (BRS)",
+ "tab": "Resilienz",
+ "tabSub": "BRS · 6 Items",
+ "scale.0.l": "stimme überhaupt nicht zu",
+ "scale.1.l": "stimme nicht zu",
+ "scale.2.l": "neutral",
+ "scale.3.l": "stimme zu",
+ "scale.4.l": "stimme voll und ganz zu",
+ "header.statusText": "Die Originalskala ist validiert · Smith et al. (2008) · die lokale Übersetzung ist nicht validiert",
+ "header.eyebrow": "Brief Resilience Scale · Smith, Dalen, Wiggins, Tooley, Christopher & Bernard (2008)",
+ "header.title": "Wie schnell <em style=\"color:#60a5fa\">stehst du wieder auf</em>",
+ "header.lead": "Die BRS erfasst die engste, am besten messbare Bedeutung von Resilienz: <strong>wie schnell du dich erholst</strong>, nachdem etwas Belastendes oder ein Rückschlag passiert ist. Es geht nicht darum, wie stark du bist, sondern wie flexibel.",
+ "header.intro": "<p><strong>Hinweis zum Ausfüllen:</strong> Wie sehr stimmst du den folgenden Aussagen zu? Drei Aussagen werden umgekehrt gewertet.</p><p>Ergebnis: ein Durchschnitt von 1 bis 5. Orientierungswerte der Autoren: unter 3,00 niedrig, 3,00–4,30 durchschnittlich, über 4,30 hoch.</p>",
+ "sections.0.title": "6 Aussagen",
+ "sections.0.items.0.t": "Nach schwierigen Zeiten komme ich in der Regel schnell wieder auf die Beine.",
+ "sections.0.items.1.t": "Stressige Ereignisse durchzustehen fällt mir schwer.",
+ "sections.0.items.2.t": "Es dauert nicht lange, bis ich mich nach einem stressigen Ereignis erholt habe.",
+ "sections.0.items.3.t": "Es fällt mir schwer, mich zu erholen, wenn etwas Schlimmes passiert.",
+ "sections.0.items.4.t": "Schwierige Zeiten überstehe ich in der Regel ohne größere Probleme.",
+ "sections.0.items.5.t": "Ich brauche lange, um über Rückschläge in meinem Leben hinwegzukommen."
+}

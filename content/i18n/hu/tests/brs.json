@@ -1,0 +1,22 @@
+{
+ "name": "Reziliencia (BRS)",
+ "tab": "Reziliencia",
+ "tabSub": "BRS · 6 item",
+ "scale.0.l": "egyáltalán nem értek egyet",
+ "scale.1.l": "nem értek egyet",
+ "scale.2.l": "semleges",
+ "scale.3.l": "egyetértek",
+ "scale.4.l": "teljesen egyetértek",
+ "header.statusText": "Az eredeti skála validált · Smith és mtsai (2008) · a helyi fordítás nem validált",
+ "header.eyebrow": "Brief Resilience Scale · Smith, Dalen, Wiggins, Tooley, Christopher & Bernard (2008)",
+ "header.title": "Milyen gyorsan <em style=\"color:#60a5fa\">állsz talpra</em>",
+ "header.lead": "A BRS a reziliencia legszűkebb, legmérhetőbb jelentését vizsgálja: <strong>mennyire gyorsan jössz helyre</strong> egy stresszes esemény vagy kudarc után. Nem azt, hogy mennyire vagy erős, hanem hogy mennyire rugalmas.",
+ "header.intro": "<p><strong>Kitöltés:</strong> mennyire értesz egyet az alábbi állításokkal? Három állítás fordított pontozású.</p><p>Eredmény: 1–5 átlag. A szerzők tájékozódó sávjai: 3,00 alatt alacsony, 3,00–4,30 átlagos, 4,30 felett magas.</p>",
+ "sections.0.title": "6 állítás",
+ "sections.0.items.0.t": "Nehéz időszakok után általában gyorsan talpra állok.",
+ "sections.0.items.1.t": "Nehezen vészelem át a stresszes eseményeket.",
+ "sections.0.items.2.t": "Nem tart sokáig, hogy helyrejöjjek egy stresszes esemény után.",
+ "sections.0.items.3.t": "Nehezen jövök helyre, ha valami rossz történik.",
+ "sections.0.items.4.t": "A nehéz időszakokon általában különösebb gond nélkül jutok át.",
+ "sections.0.items.5.t": "Hosszú időbe telik, mire túlteszem magam az életem kudarcain."
+}

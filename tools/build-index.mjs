@@ -59,10 +59,10 @@ function sectionBlocks(lines,errors,where){
  return blocks
 }
 const blockText=b=>b.k==='ul'||b.k==='ol'?b.items:b.k==='q'?b.lines:[b.t]
-export function parseScale(text,where='fejezet'){
+export function parseScale(text,where='fejezet',translation=false){
  const errors=[]
  const {fm,body}=parseFrontmatter(text)
- for(const k of REQUIRED)if(fm[k]==null||fm[k]==='')errors.push(where+': hiányzó frontmatter-mező: '+k)
+ for(const k of translation?['id','title']:REQUIRED)if(fm[k]==null||fm[k]==='')errors.push(where+': hiányzó frontmatter-mező: '+k)
  fm.sources=[].concat(fm.sources||[]);fm.related=[].concat(fm.related||[])
  const sections=[];let cur=null,buf=[]
  const close=()=>{if(cur){cur.blocks=sectionBlocks(buf,errors,where+' › '+cur.h);sections.push(cur)}buf=[]}
@@ -102,10 +102,34 @@ export function build(){
  }
  const version=createHash('sha256').update(JSON.stringify(sortKeys(chapters))).digest('hex').slice(0,12)
  const chaptersMod=`// GENERÁLT FÁJL – ne szerkeszd. Forrás: content/scales/**/*.md. Generálja: node tools/build-index.mjs\nexport const chapterVersion=${JSON.stringify(version)}\nexport const chapters=${JSON.stringify(chapters,null,1)}\n`
- return {errors,files:{'src/generated/sources.mjs':sourcesMod,'src/generated/chapters.mjs':chaptersMod},version,count:Object.keys(chapters).length}
+ const files={'src/generated/sources.mjs':sourcesMod,'src/generated/chapters.mjs':chaptersMod}
+ // fordítások: content/i18n/<nyelv>/scales/<kérdőív>/<skála>.md → src/generated/chapters.<nyelv>.mjs (a magyar szerkezetet követik)
+ const tr={}
+ for(const lang of ['en','de']){
+  const out={},d=join(root,'content/i18n',lang,'scales')
+  if(existsSync(d))for(const inst of readdirSync(d).sort())for(const f of readdirSync(join(d,inst)).filter(f=>f.endsWith('.md')).sort()){
+   const slug=inst+'.'+f.slice(0,-3),where=`content/i18n/${lang}/scales/${inst}/${f}`
+   const {fm,sections,errors:e}=parseScale(readFileSync(join(d,inst,f),'utf8'),where,true)
+   errors.push(...e)
+   const hu=chapters[slug]
+   if(!hu){errors.push(where+': nincs magyar forrásfejezet');continue}
+   if(fm.id!==slug)errors.push(where+': az id nem egyezik az útvonallal')
+   if(sections.length!==hu.sections.length)errors.push(`${where}: ${sections.length} szakasz, a magyarban ${hu.sections.length}`)
+   else sections.forEach((sec,i)=>{
+    const h=hu.sections[i]
+    if(sec.level!==h.level)errors.push(`${where}: a(z) ${i+1}. szakasz szintjelölése eltér (${sec.level} ≠ ${h.level})`)
+    const kinds=b=>b.map(x=>x.k+(x.layer?':'+x.layer:'')).join(',')
+    if(kinds(sec.blocks)!==kinds(h.blocks))errors.push(`${where}: a(z) ${i+1}. szakasz blokk-szerkezete eltér a magyartól`)
+   })
+   out[slug]={title:fm.title,sections:sections.map(({h,level,blocks})=>({h,level,blocks}))}
+  }
+  tr[lang]=out
+  files[`src/generated/chapters.${lang}.mjs`]=`// GENERÁLT FÁJL – ne szerkeszd. Forrás: content/i18n/${lang}/scales/**/*.md. Generálja: node tools/build-index.mjs\nexport const chaptersL=${JSON.stringify(out,null,1)}\n`.replace(/\\n/g,'\n')
+ }
+ return {errors,files,version,count:Object.keys(chapters).length,translated:{en:Object.keys(tr.en).length,de:Object.keys(tr.de).length}}
 }
 function main(){
- const {errors,files,version,count}=build()
+ const {errors,files,version,count,translated}=build()
  if(process.argv.includes('--check')){
   for(const [p,t] of Object.entries(files))if(!existsSync(join(root,p))||readFileSync(join(root,p),'utf8')!==t)errors.push(p+' elavult: futtasd a node tools/build-index.mjs parancsot, és commitold')
  }else if(!errors.length){
@@ -113,6 +137,6 @@ function main(){
   for(const [p,t] of Object.entries(files))writeFileSync(join(root,p),t)
  }
  if(errors.length){console.error('HIBA:\n - '+errors.join('\n - '));process.exit(1)}
- console.log(`build-index: ${count} Markdown-fejezet, tartalom-hash ${version}`)
+ console.log(`build-index: ${count} Markdown-fejezet, tartalom-hash ${version}, fordított fejezet: en ${translated.en}, de ${translated.de}`)
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href)main()

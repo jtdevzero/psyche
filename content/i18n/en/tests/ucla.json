@@ -1,0 +1,17 @@
+{
+ "name": "Loneliness (UCLA-3)",
+ "tab": "Connection",
+ "tabSub": "UCLA-3 · 3 items",
+ "scale.0.l": "hardly ever",
+ "scale.1.l": "some of the time",
+ "scale.2.l": "often",
+ "header.statusText": "The original scale is validated · Hughes et al. (2004) · this local translation is not validated",
+ "header.eyebrow": "Three-Item Loneliness Scale · a short version of the UCLA Loneliness Scale",
+ "header.title": "How <em style=\"color:#a78bfa\">connected</em> you feel",
+ "header.lead": "Loneliness is not the same as being alone: it means that your relationships don't give you the closeness you need. Someone can be lonely among many people and connected while alone. These three questions are the standard loneliness measure in large international studies (e.g. surveys on ageing and health).",
+ "header.intro": "<p><strong>How to fill it in:</strong> thinking about recent times, how often do you feel the following?</p><p>Total score: 3–9. A cut-off often used in research: 6 or above means frequent loneliness.</p>",
+ "sections.0.title": "How often do you <em>feel…</em>",
+ "sections.0.items.0.t": "…that you lack companionship?",
+ "sections.0.items.1.t": "…left out?",
+ "sections.0.items.2.t": "…isolated from others?"
+}
