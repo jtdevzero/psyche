@@ -16,12 +16,14 @@ export const STATES={
  packMissing:['error','Ez a tartalom most nem érhető el.','Hálózat nélkül csak a korábban megnyitott tartalmak látszanak. Kapcsolódj a hálózathoz, és frissítsd az oldalt.','reload'],
  locked:['error','A profil le van zárva.','Add meg a helyi jelszót a feloldáshoz. A jelszó nélkül az adat nem olvasható.',null],
  storage:['error','A helyi tár most nem érhető el.','Az új adatokat exportáld a lap bezárása előtt, utána próbáld újra.',['#settings','Beállítások']],
+ noResult:['empty','Ez az eredmény nem található.','Lehet, hogy törölted, vagy másik böngészőben készült. A mentéseid nem változtak.',['#history','Eredményeim']],
+ noView:['empty','Ezt az oldalt nem találjuk.','A cím elírt vagy régi lehet. A kezdőlapról bárhová továbbléphetsz, a keresés is segít.',['#today','Kezdőlap']],
  view:['error','Ez a nézet most nem nyitható meg.','Az adataid nem változtak. Frissítsd az oldalt, vagy lépj vissza a kezdőlapra.',['#today','Kezdőlap']]
 }
 // detail: opcionális, escape-elt technikai részlet (pl. a hibaüzenet); extra: felülírja a gombot
-export function stateView(key,{detail='',next}={}){
+export function stateView(key,{detail='',next,h1}={}){
  const [kind,what,step,btn]=STATES[key]||STATES.view,b=next===undefined?btn:next
  const act=b==='reload'?'<button type="button" class="btn" data-state-reload>Oldal frissítése</button>':b?`<a class="btn" href="${svEsc(b[0])}">${svEsc(b[1])}</a>`:''
- return `<div class="state10" data-state="${key in STATES?key:'view'}" data-kind="${kind}" role="${kind==='error'?'alert':'status'}"><p class="state10-t">${svEsc(what)}</p><p>${svEsc(step)}</p>${detail?`<small class="state10-d">${svEsc(detail)}</small>`:''}${act}</div>`
+ return `<div class="state10" data-state="${key in STATES?key:'view'}" data-kind="${kind}" role="${kind==='error'?'alert':'status'}">${h1?`<h1 class="state10-t">${svEsc(what)}</h1>`:`<p class="state10-t">${svEsc(what)}</p>`}<p>${svEsc(step)}</p>${detail?`<small class="state10-d">${svEsc(detail)}</small>`:''}${act}</div>`
 }
 if(typeof document!=='undefined')document.addEventListener('click',e=>{if(e.target.closest?.('[data-state-reload]'))location.reload()})

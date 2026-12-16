@@ -2657,5 +2657,9 @@
  "Alapértékek": "Standardwerte",
  "100%": "100%",
  "115%": "115%",
- "130%": "130%"
+ "130%": "130%",
+ "Ez az eredmény nem található.": "Dieses Ergebnis wurde nicht gefunden.",
+ "Lehet, hogy törölted, vagy másik böngészőben készült. A mentéseid nem változtak.": "Vielleicht hast du es gelöscht, oder es wurde in einem anderen Browser erstellt. Deine Daten haben sich nicht verändert.",
+ "Ezt az oldalt nem találjuk.": "Diese Seite haben wir nicht gefunden.",
+ "A cím elírt vagy régi lehet. A kezdőlapról bárhová továbbléphetsz, a keresés is segít.": "Die Adresse ist vielleicht falsch geschrieben oder veraltet. Von der Startseite aus kommst du überallhin, auch die Suche hilft."
 }

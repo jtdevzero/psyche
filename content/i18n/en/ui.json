@@ -2657,5 +2657,9 @@
  "Alapértékek": "Defaults",
  "100%": "100%",
  "115%": "115%",
- "130%": "130%"
+ "130%": "130%",
+ "Ez az eredmény nem található.": "This result could not be found.",
+ "Lehet, hogy törölted, vagy másik böngészőben készült. A mentéseid nem változtak.": "You may have deleted it, or it was made in another browser. Your saved data has not changed.",
+ "Ezt az oldalt nem találjuk.": "We could not find this page.",
+ "A cím elírt vagy régi lehet. A kezdőlapról bárhová továbbléphetsz, a keresés is segít.": "The address may be mistyped or outdated. You can go anywhere from the home page, and search helps too."
 }

@@ -2657,5 +2657,9 @@
  "Alapértékek": "Alapértékek",
  "100%": "100%",
  "115%": "115%",
- "130%": "130%"
+ "130%": "130%",
+ "Ez az eredmény nem található.": "Ez az eredmény nem található.",
+ "Lehet, hogy törölted, vagy másik böngészőben készült. A mentéseid nem változtak.": "Lehet, hogy törölted, vagy másik böngészőben készült. A mentéseid nem változtak.",
+ "Ezt az oldalt nem találjuk.": "Ezt az oldalt nem találjuk.",
+ "A cím elírt vagy régi lehet. A kezdőlapról bárhová továbbléphetsz, a keresés is segít.": "A cím elírt vagy régi lehet. A kezdőlapról bárhová továbbléphetsz, a keresés is segít."
 }

@@ -927,3 +927,24 @@ html[data-hc=on] .crisis{border-width:2px;border-inline-start-width:8px}
 .atlas6 select{background:#fff;color:#172e35;border-color:#8aa}
 main a.tag:not(:is(.paper,.sheet,#thPrintArea,[data-crisis]) *),.pill9,.tabs50{display:none!important}
 }
+/* ===== 10.54 · gyors dizájnjavítások (elkülönített szakasz) ===== */
+/* 1) érintési célpontok: a találati terület 44 px, a vizuális méret marad */
+body main a.tag,body main summary,body a.brand,body #mode,body main a.readChip{box-sizing:border-box;min-height:44px}
+body main a.tag,body main a.readChip,body a.brand{display:inline-flex;align-items:center}
+body main summary{display:list-item;padding-block:10px}
+body main .quiztools label:has(#auto){display:inline-flex;align-items:center;gap:8px;min-height:44px}
+body main #auto{width:22px;height:22px;margin:0}
+.tile a.tag{position:static}
+/* 2) kiválasztott nyelv és téma: szín + jel, nem csak aria-pressed */
+body.dark main button.btn[data-lang],body main button.btn[data-lang]{background:transparent;color:var(--blue);border:2px solid var(--blue);box-shadow:none}
+body.dark main button.btn[data-lang][aria-pressed=true],body main button.btn[data-lang][aria-pressed=true]{background:var(--blue);color:var(--surface);text-decoration:underline;text-underline-offset:4px}
+body main button.btn[data-lang][aria-pressed=true]::before{content:"\2713\A0"}
+body main button.swatch7[aria-pressed=true]::after{content:"\2713";position:absolute;top:12px;left:14px;font-weight:700;font-size:1.2rem}
+body main button.swatch7{position:relative}
+body #mode::before{content:"";display:inline-block;width:.8em;height:.8em;border-radius:50%;margin-right:.5em;vertical-align:-.05em;border:2px solid currentColor;background:var(--sw,transparent)}
+body[data-theme=porcelain] #mode{--sw:#f7f3e7}body[data-theme=obsidian] #mode{--sw:#0d2032}body[data-theme=aurora] #mode{--sw:#564694}
+/* 3) h1 a nézet címén, a h2 megjelenésével */
+body main h1.h2like{font-size:clamp(25px,3vw,36px);font-weight:690;letter-spacing:-.03em;line-height:1.18}
+body main h1.state10-t{margin:0 0 8px;letter-spacing:normal;font-family:var(--type)}
+/* 5) kártyaszámok: a projekt saját betűcsaládja Georgia helyett */
+.summary b,.questions strong,.partialrow strong,.dial strong,.quick b,.sig10-v,.audit10-quick b{font-family:var(--type);font-variant-numeric:tabular-nums;font-weight:700}

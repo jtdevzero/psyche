@@ -94,6 +94,7 @@ const PAIRS=[
  ['halvány szöveg / kártyafelület','--muted','--surface',4.5],
  ['kiemelő szín (hivatkozás) / oldalháttér','--blue','--page',4.5],
  ['kiemelő szín (hivatkozás) / kártyafelület','--blue','--surface',4.5],
+ ['aktív választó (nyelv): felület / kiemelő szín háttér','--surface','--blue',4.5],
  ['sávérték (jade) szám / kártyafelület','--jade6','--surface',4.5],
  ['sávjelölő (jade) / kártyafelület','--jade6','--surface',3],
  ['arany szöveg / kártyafelület','--gold6','--surface',4.5],

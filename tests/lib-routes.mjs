@@ -13,7 +13,7 @@ export const routes=[
  ['read/ysq',null],['read/ysq/ei',null],['more',null],['growth',null],['quality',null],['exercise/0',null],['timeline',null],['periods',null],['duo',null],['day',null],['wheel',null],
  ['practice/ysq',null],['month/who5',null],['program/who5',null],['reports',null],['notes',null],['settings','#inspect'],['therapist',null],['thtask',null],
  ['start','.start10s'],['why','.why10s'],['why/3','.why10s'],['card',null],['series',null],['checkin','#ciForm'],['reminders','[data-pref]'],['audit','.audit10-table'],['intro','#intro40'],['progress','#progress40'],['search','#q40'],['search/alvas','#q40'],
- ['nincs-ilyen-nezet',null]
+ ['nincs-ilyen-nezet','.state10[data-state="noView"]'],['result/123','.state10[data-state="noResult"]']
 ]
 // csak feltöltött profilnál értelmes nézetek
 export const dataRoutes=[['result/'+T0,'.ysqboard10'],['overview/0/ysq',null],['compare/ysq',null]]
