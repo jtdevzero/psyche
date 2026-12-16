@@ -133,11 +133,15 @@ function encode(bytes){
  return btoa(s)
 }
 function decode(s){return Uint8Array.from(atob(s),x=>x.charCodeAt(0))}
+// Jelszóalakok: új titkosítás mindig NFC-vel készül; a régi (normalizálatlan) mentések nyitásához sorban
+// NFC, nyers, NFD alakot próbálunk (ismétlődés nélkül). Hibás jelszónál mindhárom elbukik.
+export const passwordForms=password=>[...new Set([password.normalize('NFC'),password,password.normalize('NFD')])]
 async function derive(password,salt){
  const key=await crypto.subtle.importKey('raw',utf8.encode(password),'PBKDF2',false,['deriveKey'])
  return crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:600000,hash:'SHA-256'},key,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])
 }
 export async function seal(data,password){
+ password=password.normalize('NFC')
  requireValid(password.length>=12)
  const salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12))
  const bytes=await crypto.subtle.encrypt({name:'AES-GCM',iv},await derive(password,salt),utf8.encode(JSON.stringify({version:1,...data})))
@@ -151,7 +155,12 @@ export async function unpack(file,password){
  if(file?.format!=='psyche-aes-v1')return ready(file)
  const salt=decode(file.salt),iv=decode(file.iv)
  requireValid(salt.length===16&&iv.length===12)
- const bytes=await crypto.subtle.decrypt({name:'AES-GCM',iv},await derive(password,salt),decode(file.payload))
+ const payload=decode(file.payload)
+ let bytes,last
+ for(const form of passwordForms(password)){
+  try{bytes=await crypto.subtle.decrypt({name:'AES-GCM',iv},await derive(form,salt),payload);break}catch(e){last=e}
+ }
+ if(!bytes)throw last
  return ready(JSON.parse(new TextDecoder().decode(bytes)))
 }
 

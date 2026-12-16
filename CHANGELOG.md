@@ -2,6 +2,15 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.64 – Jelszó Unicode-normalizálása (NFC) (2026-12-16)
+
+**Titkosítást érint, visszafelé kompatibilis.** A `docs/AUDIT-BIZTONSAG.md` B1 pontja (K): az NFC és NFD alakú ékezetes jelszó eltérő kulcsot adott (a `árvíztűrő-tükörfúrógép` jelszó 22, illetve 31 UTF-16 egység, az NFD-vel a visszafejtés `OperationError`-ral bukott).
+
+- **Kulcsképzés:** új titkosításnál (`backup.mjs` `seal`, `src/core/therapist.mjs` `thSealJson`) a jelszó a PBKDF2 előtt `normalize('NFC')`-n megy át; a 12 karakteres minimumot a normalizált jelszóra ellenőrizzük. Az iterációszám (600 000), a hash (SHA-256), a só és a formátumazonosítók (`psyche-aes-v1`, `psyche-th-vault-v1` stb.) nem változtak.
+- **Kompatibilitás:** visszafejtésnél sorban NFC, nyers (a beírt), NFD alakkal próbálkozunk, ismétlődés nélkül; a régi, normalizálatlan jelszóval készült mentések és terapeuta-tárolók így változatlanul nyílnak. Hibás jelszónál mindhárom próba elbukik, a hibaüzenet változatlan. Nyitáskor semmi nem íródik át automatikusan; a következő, felhasználó által indított mentés már NFC-vel készül.
+- **Teszt:** új `tests/password-nfc-test.mjs` (a CI-ben is fut): a 10.63-as kulcsképzés önálló másolatával készült régi mentés és tároló nyers NFC, NFD és vegyes alakú jelszóval is megnyílik; az új mentés NFC és NFD beírással is; hibás jelszó elutasít; rövid jelszó elutasít.
+- A `sw.js` gyorsítótár-neve a fájlok hash-éből újraszámolva (`tools/stamp-sw.mjs`, 170 asset). VERSION nem változott.
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

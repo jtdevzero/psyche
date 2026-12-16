@@ -17,7 +17,10 @@ async function thDerive(password,salt){
  const key=await crypto.subtle.importKey('raw',thUtf8.encode(password),'PBKDF2',false,['deriveKey'])
  return crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:600000,hash:'SHA-256'},key,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])
 }
+// Új titkosítás NFC-vel; régi tároló nyitásához NFC, nyers, NFD sorrendben próbálunk (lásd backup.mjs passwordForms).
+const thForms=password=>[...new Set([password.normalize('NFC'),password,password.normalize('NFD')])]
 async function thSealJson(kind,format,data,password){
+ if(typeof password==='string')password=password.normalize('NFC')
  if(typeof password!=='string'||password.length<TH_MIN_PASSWORD)thFail('A terapeutamód jelszava legalább '+TH_MIN_PASSWORD+' karakter.')
  const salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12))
  const bytes=await crypto.subtle.encrypt({name:'AES-GCM',iv},await thDerive(password,salt),thUtf8.encode(JSON.stringify({kind,data})))
@@ -28,8 +31,11 @@ async function thOpenJson(kind,format,file,password){
  const salt=thUnB64(file.salt),iv=thUnB64(file.iv)
  if(salt.length!==16||iv.length!==12)thFail('A fájl sérült.')
  let bytes
- try{bytes=await crypto.subtle.decrypt({name:'AES-GCM',iv},await thDerive(password,salt),thUnB64(file.payload))}
- catch{thFail('Hibás jelszó vagy sérült fájl.')}
+ const payload=thUnB64(file.payload)
+ if(typeof password==='string')for(const form of thForms(password)){
+  try{bytes=await crypto.subtle.decrypt({name:'AES-GCM',iv},await thDerive(form,salt),payload);break}catch{}
+ }
+ if(!bytes)thFail('Hibás jelszó vagy sérült fájl.')
  const body=JSON.parse(new TextDecoder().decode(bytes))
  if(body.kind!==kind)thFail('A fájl típusa nem megfelelő.')
  return body.data
