@@ -24,6 +24,15 @@ A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnapló
 - **Gépi támogatású fordítás, anyanyelvi átnézés nincs.** Ismert következetlenségek, amelyek a meglévő szótár nevei és a fejezetcímek közti különbségből jönnek, átnézésre várnak: az UWES alskálái (Lendület/Elkötelezettség: „Drive”/„Commitment” a szótárban, „Vigor”/„Dedication” a fejezetcímekben), a Fisher-típusok („Controlling”/„Mediator” a szótárban, „Director”/„Negotiator” a fejezetekben), a TFEQ „kognitív visszafogás” német alakja („Restriktion” és „Zurückhaltung” egyaránt szerepel).
 - **Tesztek:** `tests/result-i18n-test.mjs`, `tests/browser-result-i18n-test.mjs` (a 37 teljes kérdőív en/de oldalain nincs magyar maradék), `tools/i18n-check.mjs --strict`.
 
+## 10.55 – Terapeutamód kontraszt, „Ugrás a tartalomra”, nyomtatás sötét témából (2026-12-16)
+
+- **Terapeutamód (`#therapist`, `#thtask`) világos témában:** a gyökérok az volt, hogy a `body.thDark` minden témában sötét háttérre és világos szövegre (`#cfd8e3`) állított, a kártyák (`--surface`) viszont világos témában fehérek maradtak, így világos szöveg került fehér felületre (1,31:1). Most a sötét zárolt-háttér csak az obsidian és az aurora témán él, világos témán a téma saját tokenjei érvényesek. Az űrlap sorai (`#thPane form`) rácsba rendezettek, a feliratok a mező fölött állnak.
+- **Mért kontraszt (renderelt számított stílusból, 1280 px):** porcelain `#therapist` 1,31:1 → 5,64:1, `#thtask` 6,16:1; obsidian 8,83:1 és 9,47:1, aurora 9,09:1 és 9,67:1 (változatlanul jók).
+- **„Ugrás a tartalomra”:** statikus hivatkozás az `index.html`-ben, az első fókuszálható elem, csak fókuszra látszik (44 px magas), a hash-útválasztót nem érinti (a `src/core/dom.mjs` kezeli, a `main`-re viszi a fókuszt). Az első megjelenítés már nem veszi el a fókuszt a `main`-nek, így friss betöltés után az első Tab a hivatkozásra esik. hu/en/de felületi szöveg.
+- **Nyomtatás sötét témából:** az atlasz és a nyitókártya nyomtatásban mindig világos alapon sötét szöveg (korábban sötét a sötéten); a navigációs hivatkozások (`a.tag`, `.pill9`, `.tabs50`) nem kerülnek a papírra. A krízisblokk nyomtatásban is látszik (fehér alapon fekete).
+- **Teszt:** új `tests/browser-therapist-contrast-test.mjs` (két terapeutanézet × 3 téma ≥ 4,5:1, űrlapsorok, skip link, nyomtatás × 3 téma, krízisblokk); a CI-ben is fut.
+- **Változatlan:** terapeutamód adatkezelése, titkosítás, pontozás, mentésformátum.
+
 ## 10.45 – Fordítás: az esszék vége, en és de (2026-12-16)
 
 - `content/i18n/{en,de}/prose/essays.json`: a hiányzó 94 szöveg lefordítva (3114 szó nyelvenként); az esszék csoport 379/379 szöveg, 10 692/10 692 szó (`node tools/i18n-prose-check.mjs --strict`). Ide tartozik a három hosszú esszé (story10, abandonment10, trust10) hátralévő része is; a tudástár-fájlokban (`kb/`) ma már nincs magyar maradék (413/413 szócikk, 0 hiba).

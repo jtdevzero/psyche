@@ -586,7 +586,7 @@ body main .toc7 button{display:block;width:100%;padding:14px;text-align:left;whi
 .crisis h3{font-size:20px;margin:0 0 6px;letter-spacing:0}.crisis p{color:inherit;margin:8px 0}
 #md10 .md10{max-width:57ch;margin:0 auto 34px}#md10 .md10 p,#md10 .md10 li{font-size:17.5px;line-height:1.7}#md10 h2{font-size:28px;margin:30px 0 12px}#md10 h3{font-size:21px;margin:22px 0 8px}.lay10{position:relative}.layer10{display:block;font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--blue);margin:0 0 2px}.lay10[data-layer="példa"]{border-left:3px solid #9ce6cf;padding-left:14px}.lay10[data-layer="kérdés"]{border-left:3px solid #c57d31;padding-left:14px}.dlg10{border-left:3px solid var(--line);margin:12px 0;padding:2px 0 2px 14px}.dlg10 p{margin:4px 0}.dark .layer10{color:#bbbdff}@media(prefers-reduced-motion:reduce){#md10 *{scroll-behavior:auto}}
 
-body.thDark{background:#05080d}body.thDark #thPane{color:#cfd8e3}
+body[data-theme=obsidian].thDark,body[data-theme=aurora].thDark{background:#05080d}body[data-theme=obsidian].thDark #thPane,body[data-theme=aurora].thDark #thPane{color:#cfd8e3}
 #thBadge{background:#3b2a6b;color:#fff;border-color:#8a73d6}
 .thList{list-style:none;padding:0}.thList li{padding:10px 0;border-bottom:1px solid rgba(128,128,128,.25)}
 .thSessions li{margin:12px 0}#thPane fieldset{margin:10px 0;border:1px solid rgba(128,128,128,.3);border-radius:10px}
@@ -906,3 +906,24 @@ html[data-hc=on] .crisis{border-width:2px;border-inline-start-width:8px}
  button[aria-pressed=true],.rp51 .btn{outline:2px solid Highlight;outline-offset:-2px}
 }
 @media print{html[data-fs] :is(main,footer){zoom:1}}
+
+/* 10.55 – terapeutamód: tokenekre épülő szín és rendezett űrlap (világos témában a sötét szöveg nem kerülhet fehér felületre) */
+#thPane form:not(#thForm){display:grid;grid-template-columns:minmax(0,1fr);gap:14px;max-width:520px;margin:12px 0}
+#thPane form:not(#thForm) :is(input,textarea,select){max-width:100%;min-width:0}
+#thPane form:not(#thForm) label{display:grid;gap:6px;min-width:0;color:var(--ink,inherit)}
+#thPane form:not(#thForm) label:has(>input[type=checkbox]){display:flex;align-items:flex-start;gap:10px}
+#thPane form:not(#thForm) button{justify-self:start}
+#thPane :is(h1,h2,h3){color:var(--ink,inherit)}
+
+/* 10.55 – „Ugrás a tartalomra”: az első fókuszálható elem, csak fókuszra látszik */
+.skip{position:absolute;left:8px;top:-100px;z-index:100;padding:12px 18px;min-height:44px;border-radius:10px;background:var(--surface,#fff);color:var(--ink,#172e35);border:2px solid var(--blue,#175d53);font-weight:700;text-decoration:none}
+.skip:focus{top:8px}
+@media print{.skip{display:none}}
+
+/* 10.55 – nyomtatás: minden témából világos lap, sötét szöveg; navigációs hivatkozások nem kerülnek a papírra; a krízisblokk marad (feketén, fehér alapon) */
+@media print{
+.atlas6,body main .welcome,body.dark .atlas6,body.dark main .welcome{background:#fff!important;color:#172e35!important;border:1px solid #c8d6d7;print-color-adjust:economy}
+.atlas6 :is(h1,h2,h3,p,small,span,label),body main .welcome :is(h1,h2,h3,p,small,span,label),body.dark .atlas6 :is(h1,h2,h3,p,small,span,label){color:#172e35!important}
+.atlas6 select{background:#fff;color:#172e35;border-color:#8aa}
+main a.tag:not(:is(.paper,.sheet,#thPrintArea,[data-crisis]) *),.pill9,.tabs50{display:none!important}
+}

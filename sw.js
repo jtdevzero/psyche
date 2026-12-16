@@ -1,4 +1,4 @@
-const cacheName='psyche-static-edf33330d9a1'
+const cacheName='psyche-static-19186894d796'
 
 const cacheName='psyche-static-5902b63e904f'const assets=[
 
@@ -11,7 +11,8 @@ const cacheName='psyche-static-dab043abbc89'const assets=[
   "./",  "./index.html",
 
 const cacheName='psyche-static-c805f172a024'
-const assets=[
+
+const cacheName='psyche-static-035d91bd266a'const assets=[
   "./",
   "./index.html",  "./style.css",
   "./psyche.svg",
