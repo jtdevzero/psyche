@@ -817,3 +817,9 @@ body main button.sig10:hover,body main button.sig10:focus-visible{border-color:v
 .audit10-facts{max-width:72ch;line-height:1.6}
 @media print{.card10-fam{break-inside:avoid}.card10 .radar10 svg{max-height:92mm;max-width:100%}.card10 .lolli10.plain10{break-inside:avoid;border-color:#bbb}.card10 .listboard10 ul{grid-template-columns:repeat(2,minmax(0,1fr))}.sum10,.change10,.rec10{break-inside:avoid}.se10-wk{break-inside:avoid}}
 @media(prefers-reduced-motion:reduce){.sig10,.ci10-opts span{transition:none}}
+/* 10.38 · Hol kezdjem és Miért ezt ajánljuk */
+.route10s,.why10s-steps,.why10s-scales{padding-left:1.3em;margin:12px 0}.route10s li,.why10s-steps li,.why10s-scales li{margin:0 0 14px;max-width:70ch;line-height:1.55}
+.route10s li>a{display:inline-block;min-height:44px;line-height:44px;padding:0 2px}.route10s li span,.why10s-steps li span{color:var(--muted)}
+.why10s-steps li[data-pick]{border-left:4px solid var(--blue);padding-left:12px;margin-left:-16px}
+.why10s nav a,.start10s .tag{display:inline-block;min-height:44px;line-height:44px;padding:0 10px}
+@media (prefers-reduced-motion:reduce){.route10s *,.why10s *{transition:none!important}}
