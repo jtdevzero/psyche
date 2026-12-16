@@ -2,6 +2,13 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.61 – en/de offline első használat, önálló fájl nyelve (2026-12-16)
+
+- **Hiba (reprodukálva a mainen):** en/de nyelven a hosszabb szövegek (`content/i18n/<nyelv>/prose/*.json`) és a tudástár fordításai (`kb/*.json`) nem kerültek az offline gyorsítótárba (a service worker futásidejű mintája csak a fejezet-, felület-, eredmény- és kérdőívfájlokat fogta, a `kb` pedig nem is volt az előtöltési listán), ezért offline magyar maradt a gyakorlatok, önreflexiók és a tudástár szövege. Az új `tests/browser-offline-lang-test.mjs` a javítás előtt elbukott, utána zöld.
+- **Javítás:** a nyelvváltás utáni előtöltést a service worker végzi (`PREFETCH_LANG` üzenet, négy párhuzamos kéréssel, saját `psyche-lang` gyorsítótárba), így az oldal elnavigálása nem szakítja meg; a lista a `prose` és `kb` fájlokkal bővült. Indulási betöltés nem változott: a nyelvi csomagok továbbra sem az `assets` listában vannak, tehát a magyar telepítés mérete és a teljesítménykeret nem romlik. Ha nincs vezérlő service worker, a régi oldali előtöltés fut.
+- **Önálló `PSYCHE.html`:** a fordítás nincs beágyazva (az en 6,9 MB, a de 7,4 MB tartalom a `du` szerint), ezért `file://` alatt a nyelv mindig magyar (`lang="hu"`), a beállításokban az English/Deutsch gomb letiltott, és a szöveg jelzi, hogy az önálló fájl csak magyar. A bundle mérete 6 971 192 → 6 972 691 bájt (+1 499 B).
+- Új teszt: `tests/browser-offline-lang-test.mjs` (en és de, fejezet, kérdőív, önreflexió, gyakorlat, tudástár hálózat nélkül); a `tests/browser-bundle-test.mjs` a `file:` nyelvkezelést is ellenőrzi.
+
 ## 10.58 – Eredményszövegek en/de: teljes lefedettség (2026-12-16)
 
 - 10.44-A beolvasztva (22 kérdőív), és a hiányzó 411 felületi szöveg (MSPSS, RRS, WFC, IUS-12, ECR-RS, PSWQ, CSI, SCCS) lefordítva en és de nyelvre: az eredményoldal 67/67 kérdőívnél teljes.
