@@ -27,5 +27,5 @@ for(const t of Object.values(tests)){
   }
  }
 }
-assert.equal(covered,58)
+assert.equal(covered,61)
 console.log({covered,checks})

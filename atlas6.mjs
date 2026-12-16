@@ -69,13 +69,13 @@ export function wheelSummary6(history,groups,C,hits,stamp){
 }
 
 export const clusters=[
- ['Feltöltődés','Mikor marad energiám a nap végére?',['who5','pss','brs','sci','cbi'],'Gondolj egy sűrű hétre. Hogyan alakult a pihenésed és a közérzeted ugyanezeken a napokon?'],
- ['Kapcsolatok','Mi segít közel maradni másokhoz?',['ecr','kotodes','ucla','bpns','tki'],'Melyik helyzetben volt könnyű támogatást kérni, és mikor maradtál inkább egyedül a feladattal?'],
+ ['Feltöltődés','Mikor marad energiám a nap végére?',['who5','pss','brs','sci','cbi','wfc'],'Gondolj egy sűrű hétre. Hogyan alakult a pihenésed és a közérzeted ugyanezeken a napokon?'],
+ ['Kapcsolatok','Mi segít közel maradni másokhoz?',['ecr','kotodes','ucla','bpns','tki','mspss'],'Melyik helyzetben volt könnyű támogatást kérni, és mikor maradtál inkább egyedül a feladattal?'],
  ['Önbizalom','Hogyan állok magam mellett?',['rses','gse','scs','bfne','obgy'],'Egy nehéz feladatnál mit gondoltál a képességeidről, és hogyan szóltál magadhoz utána?'],
  ['Irány és cél','Mihez igazítom a döntéseimet?',['bf','pvq','grit','mlq','uwes'],'Írj le egy döntést, amelyben a személyes értékeid és a kitartásod is szerepet kapott.'],
  ['Figyelem','Mit veszek észre magamon?',['maia2','maas','ders','tas'],'Melyik testi jelzésre figyeltél fel utoljára, és mit tettél utána?'],
  ['Belső minták','Hogyan reagálok nehéz helyzetekben?',['ysq','smi','des','phq9','gad7'],'Mi történt legutóbb, amikor egy ismerős reakciódat vetted észre? Mi segített abban a pillanatban?'],
- ['Párbeszéd','Hogyan mutatom ki, hogy fontos vagy nekem?',['love','apo','imago','las','gott'],'Mikor érezted utoljára, hogy megértettétek egymást? Mit tettetek ezért mindketten?'],
+ ['Párbeszéd','Hogyan mutatom ki, hogy fontos vagy nekem?',['love','apo','imago','las','gott','csi'],'Mikor érezted utoljára, hogy megértettétek egymást? Mit tettetek ezért mindketten?'],
  ['Intimitás','Mikor érzem magam biztonságban a közelségben?',['ssss','sisses','sdi','nsss','saq'],'Milyen körülmények között tudsz szabadon beszélni a vágyaidról és a határaidról?'],
  ['Testélmény','Hogyan viszonyulok a testem jelzéseihez?',['bas','tfeq','iief','pedt'],'Mikor tudtál legutóbb elvárások nélkül figyelni arra, amit a tested jelzett?'],
  ['Erősségek','Hogyan fogok hozzá egy kihíváshoz?',['via','fti','ft','kolbe','saps'],'Melyik erősségedre támaszkodtál egy friss feladatban? Mikor érezted késznek a munkát?'],

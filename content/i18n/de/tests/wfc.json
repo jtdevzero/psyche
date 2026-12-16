@@ -1,0 +1,23 @@
+{
+ "name": "Konflikt zwischen Arbeit und Familie (WIF/FIW)",
+ "tab": "Arbeit und Familie",
+ "tabSub": "WIF/FIW · 10 Items",
+ "scale.0.l": "1 · stimme gar nicht zu",
+ "scale.6.l": "7 · stimme voll und ganz zu",
+ "header.statusText": "Die Originalskala ist validiert · Netemeyer, Boles & McMurrian (1996) · diese lokale Übersetzung ist nicht validiert",
+ "header.eyebrow": "Work–Family-Conflict- und Family–Work-Conflict-Skalen · Konflikt in zwei Richtungen",
+ "header.title": "Wie sehr <em style=\"color:#d4a017\">kollidieren</em> Arbeit und Privatleben",
+ "header.lead": "Die Skala unterscheidet zwei Richtungen: wenn die Arbeit das Familien- oder Privatleben behindert und wenn die Familie oder das Privatleben die Arbeit behindert. Sie wurde für berufstätige Erwachsene entwickelt; „Familie“ kann Partner, Kinder oder Haushaltspflichten einschließen. Sie ist kein Burnout- oder Stimmungsmaß.",
+ "header.intro": "<p><strong>Ausfüllen:</strong> Wie sehr stimmst du den folgenden Aussagen zu? Arbeitest du gerade nicht, denk an deine letzte Arbeits- oder Studienphase.</p><p>Ergebnis: zwei Mittelwerte von 1–7, höher = mehr Konflikt. Einen Bereich zeigen wir nicht an, weil ich keinen aus der Originalpublikation überprüfen konnte.</p>",
+ "sections.0.title": "10 Aussagen",
+ "sections.0.items.0.t": "Die Anforderungen meiner Arbeit greifen in mein Zuhause und mein Familienleben ein.",
+ "sections.0.items.1.t": "Die Zeit, die meine Arbeit beansprucht, erschwert es mir, meinen familiären Pflichten nachzukommen.",
+ "sections.0.items.2.t": "Manches, was ich zu Hause tun möchte, bleibt wegen der Anforderungen meiner Arbeit liegen.",
+ "sections.0.items.3.t": "Meine Arbeit verursacht eine Anspannung, die es mir schwer macht, meine familiären Aufgaben zu erfüllen.",
+ "sections.0.items.4.t": "Wegen beruflicher Pflichten muss ich meine Pläne für Familienaktivitäten ändern.",
+ "sections.0.items.5.t": "Die Ansprüche meiner Familie oder meines Partners beziehungsweise meiner Partnerin stören meine Tätigkeiten bei der Arbeit.",
+ "sections.0.items.6.t": "Ich muss Dinge bei der Arbeit aufschieben, weil mich zu Hause Anforderungen Zeit kosten.",
+ "sections.0.items.7.t": "Manches, was ich bei der Arbeit tun möchte, bleibt liegen, weil meine Familie oder mein Partner beziehungsweise meine Partnerin viel von mir verlangt.",
+ "sections.0.items.8.t": "Mein Zuhause behindert meine beruflichen Pflichten, zum Beispiel pünktlich zur Arbeit zu kommen, die täglichen Aufgaben zu erledigen oder Überstunden zu machen.",
+ "sections.0.items.9.t": "Familiäre Anspannung beeinträchtigt, wie gut ich meine Arbeit erledigen kann."
+}

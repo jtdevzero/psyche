@@ -5,7 +5,7 @@ const root=new URL('../content/scales/',import.meta.url).pathname
 const src=JSON.parse(readFileSync(new URL('../content/sources.json',import.meta.url),'utf8')).sources
 const saved=JSON.parse(readFileSync(new URL('../audit/content.json',import.meta.url),'utf8'))
 const files=[];for(const d of readdirSync(root))for(const f of readdirSync(join(root,d)))if(f.endsWith('.md'))files.push(join(root,d,f))
-assert.equal(files.length,248)
+assert.equal(files.length,255)
 // tiltott, diagnózist vagy biztos gyermekkori eseményt állító minták
 const banned=[/diagnosztizál(unk|juk|hat)(?! )?\s+(téged|önt)/i,/biztosan (bántalmaz|traumatiz)/i,/\bte (vagy|vagy egy) (borderline|depressziós|szociopata)\b/i,/(biztos|nyilvánvaló), hogy (gyermekkorodban|gyerekként) (bántalmaz|elhanyagol)/i]
 const problems=[]

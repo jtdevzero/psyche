@@ -14897,6 +14897,318 @@ export const chaptersL={
    }
   ]
  },
+ "csi.total": {
+  "title": "Relationship satisfaction (CSI-4 total)",
+  "sections": [
+   {
+    "h": "In brief",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "On an ordinary Tuesday evening you are in the same room, both looking at your phones. There is no quarrel, no trouble, and yet you wonder whether this is calm or already just habit.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "The CSI-4 measures with four questions: how happy you are in your relationship, how warm and comfortable it is, how rewarding it is, and how satisfied you are with it overall. The questions do not have identical grading: the first runs from zero to six, the others from zero to five. The sum of the four answers falls between zero and twenty-one, and the higher it is, the more satisfied you are.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Which of the four questions did you think about longest, and what does that show about the relationship?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "What the scale measures, and what it does not",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The Couples Satisfaction Index was developed by Funk and Rogge (2007): they analysed the answers of more than five thousand online participants and compared older, longer scales (for example the Dyadic Adjustment Scale and the Marital Adjustment Test) with new scales built from an analysis of the item pool. According to the authors, the new scales measured more precisely than the old ones and captured the same construct."
+     },
+     {
+      "k": "p",
+      "t": "The CSI-4 measures global satisfaction: it gives a single number. It does not show what the satisfaction or dissatisfaction is made of (conflict, intimacy, shared goals), nor what your partner thinks. It does not explore the future of the relationship, or questions of abuse or trust. I did not find a validated Hungarian version. I could not verify the cutoff circulating in the literature from the basic paper, so we use no band either."
+     }
+    ]
+   },
+   {
+    "h": "How it works",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Measures of relationship satisfaction differ in reliability: a reliability meta-analysis comparing seven common instruments (639 coefficients, 398 articles) also examined the CSI (Graham and colleagues, 2011). Researchers often treat satisfaction as a single dimension, yet according to the developers of another scale, positive and negative quality are separate dimensions: an indifferent and an ambivalent relationship can land on the same one-dimensional score (Rogge and colleagues, 2017).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Relationship satisfaction can thus be low because there is little that is good, or because there is a lot that is difficult. The two cases call for different steps: in the first, more shared good experiences can help; in the second, managing the tension.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Since the CSI-4 gives a single number, this distinction is left to you.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Where it can come from",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "One possible route is everyday functioning: shared time, talking things over and managing tension. The second is external load: work, children, money or illness. The third is the initial expectation and its change: what you expected from the relationship and what came true.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "A review summarising 115 longitudinal studies points out that researchers explain the changes in marital quality and stability over time with several theories (Karney and Bradbury, 1995). According to a later review, the satisfaction of many couples stays relatively stable for a long time and does not necessarily decline with time (Karney and Bradbury, 2020).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "A momentary score thus does not predict where the relationship is heading.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Unmet needs and inner conflict",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Belonging, safety and recognition are needed. The inner contradiction often lies in wanting closeness but fearing that the request will turn into an argument, so you stay silent."
+     }
+    ]
+   },
+   {
+    "h": "Typical automatic thoughts",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "\"It will surely always be like this.\"",
+       "\"Other couples are doing better.\"",
+       "\"If I spoke up, it would only turn into a fight.\"",
+       "\"Maybe I expect too much.\""
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Triggering situations and maintaining cycles",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Everyday tiredness, an unfinished conversation, holidays, the birth of a child, a move or a time of crisis. Maintaining cycle: you do not talk about the difficult topic, the tension accumulates, the distance grows, and both of you conclude from this that the other does not care."
+     }
+    ]
+   },
+   {
+    "h": "Areas of life",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Intimacy:** physical and emotional closeness also affect satisfaction. **Work and family:** external load seeps into the relationship. **Friends and family:** outside support can relieve the relationship. **Health:** a persistently tense relationship can affect sleep and mood too."
+     }
+    ]
+   },
+   {
+    "h": "Strengths and blind spots",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "With a higher sum, the relationship gives support. A blind spot can be that, even with a high number, a question may remain unsaid. With a lower sum, an honest recognition that something needs changing can be a strength; the blind spot is that the good parts of the relationship recede."
+     }
+    ]
+   },
+   {
+    "h": "Distinctions",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Satisfaction and love.** Someone can be dissatisfied while loving the other, and can be satisfied without being in love. **Satisfaction and relationship style.** The love-styles scale describes the types of love, the ECR-R the patterns of attachment, the CSI-4 current satisfaction. **Satisfaction and mood.** With a low mood, the judgment of the relationship worsens too."
+     }
+    ]
+   },
+   {
+    "h": "Low, medium and high score",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The sum lies between 0 and 21. The three ranges rest on thirds of the scale; this is the app's own orientation division, not a published cutoff."
+     },
+     {
+      "k": "p",
+      "t": "**7 or less:** right now you are rather dissatisfied with the relationship. **8–13:** a mixed overall picture. **14 or more:** overall you are satisfied. The number is a snapshot, not a decision about the relationship."
+     }
+    ]
+   },
+   {
+    "h": "Cases",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Eszter, Laci and Judit are fictional characters, each in a different relationship situation."
+     },
+     {
+      "k": "h3",
+      "t": "Eszter, 29, in a three-year relationship"
+     },
+     {
+      "k": "p",
+      "t": "Eszter's sum is 17. The relationship is good, but in recent months they have talked little because of work."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"Everything is fine, we just have no time for each other.\"",
+       "\"When did you last talk without it being about to-dos?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "A high sum does not rule out that something is missing.",
+      "layer": "példa"
+     },
+     {
+      "k": "h3",
+      "t": "Laci, 41, in his second marriage"
+     },
+     {
+      "k": "p",
+      "t": "Laci's sum is 6. They argue a lot about money, and both are tired."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"I feel that whatever I say is wrong.\"",
+       "\"What could you ask of your partner that would make your day a little easier?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Behind a low number there can also be strain, not only the quality of the relationship.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "h3",
+      "t": "Judit, 58, married for 30 years"
+     },
+     {
+      "k": "p",
+      "t": "Judit's sum is 11. The children have moved out, and the relationship has become quieter."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"It's not bad, just empty.\"",
+       "\"What did you do together when it still felt new?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "What would you like to try together that you have not done before?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Communication examples",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "To a partner: \"I miss you, and I would like us, once this week, not to talk about to-dos.\"",
+       "To yourself: \"Difficulty does not mean it is over, but it does not mean it needs no attention either.\"",
+       "After a quarrel: \"I would like to come back to the conversation when we have calmed down.\""
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Exercises",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "If a task would lead to an argument or strong tension, put it aside and ask the view of a confidant or a professional."
+     },
+     {
+      "k": "h3",
+      "t": "1. Three good, three difficult"
+     },
+     {
+      "k": "p",
+      "t": "*Goal:* seeing the two sides of the relationship separately. *Time:* fifteen minutes. Note three good and three difficult things, and see which list is longer."
+     },
+     {
+      "k": "h3",
+      "t": "2. Weekly conversation"
+     },
+     {
+      "k": "p",
+      "t": "*Goal:* tending the relationship beyond the to-dos. *Time:* thirty minutes a week. Talk about what felt good and what was missing during the week."
+     },
+     {
+      "k": "h3",
+      "t": "3. One request"
+     },
+     {
+      "k": "p",
+      "t": "*Goal:* saying the unspoken need. *Time:* five minutes. Formulate one concrete, achievable request to your partner."
+     },
+     {
+      "k": "h3",
+      "t": "4. A shared experience"
+     },
+     {
+      "k": "p",
+      "t": "*What it is good for:* strengthening the positive side of the relationship. *How much:* one evening. Plan something you both look forward to."
+     }
+    ]
+   },
+   {
+    "h": "When is it worth seeking help?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "If the relationship causes lasting anxiety, low mood or sleep problems, or you can no longer talk to each other, look for a psychologist or a couples and family therapist. If you are afraid of your partner because they abuse, threaten or control you, your safety comes first: look for a confidant or a professional helper. You can talk to someone at any time: 116-123 is the number of the Lelki Elsősegély Telefonszolgálat (Mental First Aid Telephone Service) in Hungary. If your life is in immediate danger, call 112."
+     }
+    ]
+   },
+   {
+    "h": "Literature and limitations",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The basic paper of the CSI is Funk and Rogge (2007); reliability was examined by Graham and colleagues (2011), and separating positive and negative quality was proposed by Rogge and colleagues (2017). The link between relationship quality and physical health was shown by the meta-analysis of Robles and colleagues (2014; 126 articles), with a small effect size, and the link between marital dissatisfaction and a depressive episode by the follow-up study of Whisman and Bruce (1999). I checked the CSI-4 items and response points against the open-access paper of Jitaru and colleagues (2022), and the 0–21 scoring against that of Smith and colleagues (2023).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "I did not verify the validity of the Hungarian version, the text of the basic paper or the cutoff reported. The links between relationship quality and health are mostly correlations and do not prove a causal direction."
+     }
+    ]
+   }
+  ]
+ },
  "ders.aware": {
   "title": "Lack of emotional awareness",
   "sections": [
@@ -54557,6 +54869,1278 @@ export const chaptersL={
      {
       "k": "p",
       "t": "Where the chapter ends: the translation is local, the bands are not given by a source, part of the research concerns adolescents or patients, and the score doesn't show whether the search is curious or restless. No reviewer has seen it; it gives no diagnosis."
+     }
+    ]
+   }
+  ]
+ },
+ "mspss.FA": {
+  "title": "Family (MSPSS subscale)",
+  "sections": [
+   {
+    "h": "In brief",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "At Sunday lunch the family pulls together on every practical matter: who takes the car, who brings the medicine. But when someone might ask how you really are, somehow time always runs out.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "The \"family\" subscale consists of four statements: does your family try to help you, do you get emotional support from it, can you talk to it about your troubles, and can you count on it when making decisions. The scale has seven points, and the score is the arithmetic mean of the four answers. \"Family\" means whatever you consider it to be: it can be your blood family, a chosen family or a family that took you in.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "The subscale records your perception of family support; the family's actual intention or action is a different question, and the two can differ even in the same situation.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "The result thus shows your combined sense of practical and emotional help. One may be there while the other is missing, and this can be read separately from the four items.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Which family member would you tell first if you needed someone for a day?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "What the scale measures, and what it does not",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The original description of the scale (Zimet and colleagues, 1988) separates three sources, family being one of them. Later analyses on several samples supported the three-part grouping of the items (Zimet and colleagues, 1990). In a study of adolescents, the family subscale was also related to a scale of family caring, which supported its content validity (Canty-Mitchell and Zimet, 2000)."
+     },
+     {
+      "k": "p",
+      "t": "The four family items are about two kinds of support: practical and emotional help, and whether you can talk about your difficulties. They do not tell how balanced you are with your family, how much some expectation weighs on you, or whether there is a relationship from which you ask for nothing in the first place. I know of no validated Hungarian version, and a band limit could not be verified from the original text."
+     }
+    ]
+   },
+   {
+    "h": "How it works",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "In childhood and adolescence social support counts primarily from parents. According to the systematic review of Gariépy and colleagues (2016), parental support is the most important protection against depression at this life stage, while adults relied more on the spouse, then on family. According to the meta-analysis of Rueger and colleagues (2016), there is a moderately weak association (r = 0.26) between children's and adolescents' perceived support and depressive symptoms; they found different patterns depending on the source of support.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "According to the stress-buffering model, support protects mainly when the strain is great (Cohen and Wills, 1985). A study of university students partly confirmed this: support was linked to depression only among those who experienced high life stress (Dahlem and colleagues, 1991).",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Family support is special in that you cannot choose it: you have to do something with the people you were given. This explains why attachment and distance can be present at the same time.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Where it can come from",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "One route is the pattern of family communication: if difficult feelings were not talked about at home, it is harder to introduce this in adult relationships too. Another is the fixing of family roles: someone who was always seen as the strong one finds it hard to show weakness. A third is today's life situation: distance, a quarrel, illness or a change can rearrange the family relationship.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "These are possible routes, not diagnoses. Every relationship is different, and even in the same family siblings may have different experiences.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Unmet needs and inner conflict",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The basic need is the sense of acceptance and safety. Within it, the tension is often that you want the family to know you, yet fear that an honest conversation will provoke an argument, worry or judgment."
+     }
+    ]
+   },
+   {
+    "h": "Typical automatic thoughts",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "\"They wouldn't understand anyway.\"",
+       "\"I don't want them to worry about me.\"",
+       "\"They know everything better.\"",
+       "\"If I tell them, it will only get worse.\""
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Triggering situations and maintaining cycles",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Family celebrations, questions about work or your relationship, or a decision where the family's opinion matters. One possible cycle: you stay silent about what is going on with you, the family guesses, its questions cross your boundaries, and you withdraw even further."
+     }
+    ]
+   },
+   {
+    "h": "Areas of life",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Partnership:** the family's opinion can also appear in how your partner is judged. **Work:** family expectations can shape career choice or work habits. **Friendship:** alongside family, friends often provide a different form of support. **Health:** in illness, the balance between family care and independent decisions can matter."
+     }
+    ]
+   },
+   {
+    "h": "Strengths and blind spots",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "With a high mean, the family is a resource: it helps with practical and emotional difficulties alike. The blind spot is that support can sometimes also mean control, and it is hard to tell care from interference. With a lower mean, independence or a path of your own can be a strength; the blind spot is that the pain of the family's absence may go unnoticed."
+     },
+     {
+      "k": "p",
+      "t": "The four statements of the family subscale ask how available you feel the help from your family to be: practical support, emotional help, being able to count on them in decisions, and whether you can talk about your problems at home. What matters is that this is your own experience of what is available, not the family's actual performance. It is possible that relatives do a lot beside someone who still perceives little of it, and the other way round.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Who counts as \"family\" for you, and has this changed over the past years, for example because of a move, divorce or loss?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Distinctions",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Family and significant other.** If the family member is also the closest person, the two subscales may overlap. **Family and attachment avoidance.** The avoidance dimension of the ECR-R describes your distance from closeness, while family support describes how accessible you feel your family to be. **Support and an abusive family.** If abuse, intimidation or control was or is present in the family, the question of \"support\" carries a different weight; in this situation a professional can help safely."
+     }
+    ]
+   },
+   {
+    "h": "Low, medium and high score",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The three descriptions rest only on the usual division of the 1–7 range; they are not a published band limit or one taken over from research."
+     },
+     {
+      "k": "p",
+      "t": "**Lower mean:** your family does not seem to be an available support right now. The reason may be distance, a quarrel, absence or other experience. **Medium mean:** support depends on the situation; on some topics you can count on it, on others not. **Higher mean:** you gladly count on your family. This does not mean you agree on every question."
+     }
+    ]
+   },
+   {
+    "h": "Cases",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The three characters below are fictional: Zsófi, Gábor and Ilona live in different family situations."
+     },
+     {
+      "k": "h3",
+      "t": "Zsófi, 19, first-year university student"
+     },
+     {
+      "k": "p",
+      "t": "Zsófi's mean is 6.3. Her parents help with everything, but they also ask to have a say in her decisions."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"Everything is fine, it would just be good to decide for myself once.\"",
+       "\"Where would you like to be independent, and where would you still ask for help?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Even with high support there can be a need for independence.",
+      "layer": "példa"
+     },
+     {
+      "k": "h3",
+      "t": "Gábor, 38, father of two"
+     },
+     {
+      "k": "p",
+      "t": "Gábor's mean is 2.0. For years he has not talked to his family about his job, because he expects criticism."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"They always tell me what I did wrong.\"",
+       "\"What if you started with a bit of good news?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Behind a low mean there can be a lot of absence, but a habit can also develop that can be changed.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "h3",
+      "t": "Ilona, 55, daughter caring for her parent"
+     },
+     {
+      "k": "p",
+      "t": "Ilona's mean is 4.4. She takes care of her mother while her siblings rarely help."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"They don't see how much I do.\"",
+       "\"What would you specifically ask of them for next week?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Which task would you hand over if a sibling took it on?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Communication examples",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "To a family member: \"Our conversation matters to me, but today it is enough if you just hear me out.\"",
+       "To yourself: \"I can tell what is going on with me, even if they don't understand at first.\"",
+       "At a boundary: \"Thank you for worrying, but on this matter I would like to make my own decision.\""
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Exercises",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "If a family topic is too hard, you can leave the exercise unfinished and talk to a trusted person."
+     },
+     {
+      "k": "h3",
+      "t": "1. A conversation on one topic"
+     },
+     {
+      "k": "p",
+      "t": "*Goal:* moving the family conversation beyond practical matters. *Time:* twenty minutes. Choose a family member and a topic that is not about to-dos."
+     },
+     {
+      "k": "h3",
+      "t": "2. Support list"
+     },
+     {
+      "k": "p",
+      "t": "*Goal:* to see what comes from them. *Time:* fifteen minutes. Write down who gives what: practical help, listening, advice, security."
+     },
+     {
+      "k": "h3",
+      "t": "3. One boundary"
+     },
+     {
+      "k": "p",
+      "t": "*Goal:* balancing care and independence. *Time:* five minutes. Think of a sentence with which you signal which decision you would like to make yourself."
+     },
+     {
+      "k": "h3",
+      "t": "4. Small gratitude"
+     },
+     {
+      "k": "p",
+      "t": "*What it is good for:* noticing the existing relationship. *How much:* ten minutes. Note something your family did for you that you have not yet told them felt good."
+     }
+    ]
+   },
+   {
+    "h": "When is it worth seeking help?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "If the family situation causes lasting anxiety, exhaustion or withdrawal, or you do not feel safe, look for a psychologist, a family doctor or another professional. If you experience threats or abuse in the family, your safety comes first. You can talk to someone at any time: 116-123 is the number of the Lelki Elsősegély Telefonszolgálat (Mental First Aid Telephone Service) in Hungary. If your life or physical safety is in immediate danger, call 112."
+     }
+    ]
+   },
+   {
+    "h": "Literature and limitations",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The foundation of the MSPSS was laid by Zimet and colleagues (1988); the three-subscale structure was confirmed in several age groups (Zimet and colleagues, 1990; Canty-Mitchell and Zimet, 2000). Gariépy and colleagues (2016) wrote a review of the sources of support, and Rueger and colleagues (2016) of the link with childhood and adolescent depression; the stress-buffering model was introduced by Cohen and Wills (1985). The source of the English item wording and subscale assignment is Goulart and colleagues (2026), and of the response points Hayat and colleagues (2026).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Left unverified: the validity of the Hungarian version, the full text of the original paper and every band limit. The result is descriptive, not a diagnosis."
+     }
+    ]
+   }
+  ]
+ },
+ "mspss.FR": {
+  "title": "Friends (MSPSS subscale)",
+  "sections": [
+   {
+    "h": "In brief",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "You have good news and write about it to three friends at once, and everyone replies. But when something has been weighing on you for a month, you tell the same friends only that everything is fine.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "The \"friends\" subscale consists of four statements: do your friends really try to help, can you count on them when things go wrong, can you share with them what is good and what hurts, and can you talk to them about your troubles. Answers run from one to seven, and the result is the simple mean of four answers. A \"friend\" can be any close person who is not family and not a romantic partner.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "The scale records your perceived support from friendship. It does not show how many friends you have, how often you meet, or what you give them. One or two confidants and a wider circle of friends can equally produce a high or a low score.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Which friend did you last dare to tell something that you thought did not seem like a big deal?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "What the scale measures, and what it does not",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The MSPSS was developed by Zimet and colleagues (1988), who divided support into three sources, friends among them. Later samples showed that the items fall stably into three groups (Zimet and colleagues, 1990), and a study of university students found no sign that social desirability distorts the answers (Dahlem and colleagues, 1991)."
+     },
+     {
+      "k": "p",
+      "t": "The friends subscale is about dependability and shareability. It does not measure the number, depth or durability of friendships, and it does not separate online from face-to-face relationships. I do not know whether a version validated on a Hungarian sample exists; I could not verify a band limit from the original text, so we do not apply one."
+     }
+    ]
+   },
+   {
+    "h": "How it works",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A meta-analysis on the link between social relationships and health, based on data from 148 studies and more than 308 thousand participants, found that people with stronger social relationships have a 50% higher chance of survival (odds ratio 1.50). The strongest association belonged to composite measures of social embeddedness, and these are not the same as the MSPSS, which asks about perceived support (Holt-Lunstad and colleagues, 2010).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "According to the theory of Lakey and Orehek (2011), the regulating effect of friends can also appear in everyday togetherness: a shared walk, a joke or an ordinary conversation can also settle mood without being about the difficulty. By this account, the feeling of \"I can count on them\" is not built only from solved problems.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "According to Uchino (2009), it is worth treating separately what you perceive as support and what you actually receive: they may have different antecedents and mechanisms. A high friends score therefore does not automatically mean that you received a lot of help.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Where it can come from",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "One route is the way friendships were built: who found it easy to take the initiative in childhood and adolescence, and what you learned about how risky honesty is. The second is life situation: a move, having a child, a change of job or illness can rearrange the circle of friends. The third is the standard: if we expect perfect availability from a friend, we are easily disappointed.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "These are possible routes, not explanations valid for everyone. The absence of a friendship can have an external cause too, not only an inner habit.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Unmet needs and inner conflict",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The need is belonging and being understood, that is, being surrounded by people in front of whom you need not play a role. The conflict is often that you would like to get closer while fearing rejection, judgment or becoming a burden."
+     }
+    ]
+   },
+   {
+    "h": "Typical automatic thoughts",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "\"Everyone has their own life.\"",
+       "\"If I write, I'll only disturb them.\"",
+       "\"I'm always the one who reaches out.\"",
+       "\"They wouldn't understand what this is for me.\""
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Triggering situations and maintaining cycles",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "After a success or a failure, on a birthday, after a longer break, or when someone needs help. Maintaining cycle: you write less often, your friends know less about you, the relationships become more superficial, and you take this as confirmation that there is nobody to count on."
+     }
+    ]
+   },
+   {
+    "h": "Areas of life",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Partnership:** friends can give separate support alongside the relationship, especially in conflict. **Work:** a friendship at work helps, but can be hard too when the topic is work. **Family:** friends often complement family support. **Community:** groups, sport or a hobby can also bring friendship, which the MSPSS does not distinguish from the rest."
+     }
+    ]
+   },
+   {
+    "h": "Strengths and blind spots",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "With a high mean, friends are a resource, and time together can do good in itself. The blind spot is that behind satisfaction there can be superficiality: you get along with everyone but are deep with no one. With a lower mean, independence and confident solitude are strengths; the blind spot is that you may unnoticed leave out the relationships that could deepen."
+     },
+     {
+      "k": "p",
+      "t": "The four statements of the friends subscale are about support from the circle of friends: help, emotional backing, dependability in trouble and whether you can talk through your troubles with friends. This number is your own perception, not an evaluation of your friendships. Someone who keeps in touch with many people can also feel that there is nobody to count on, and someone with few can feel it is enough.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Who are the friends you find it easiest to turn to after a bad day, and when did you last reach out to someone for this purpose?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Distinctions",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Friends and the number of friends.** The MSPSS does not count the quantity of relationships. **Friends and social anxiety.** The BFNE-II measures fear of judgment; this can hinder opening up, but it is not the same as perceiving support. **Friends and loneliness.** The sense of lack is asked by the UCLA-3; someone can be lonely even with friendly support, especially if an important relationship is absent."
+     }
+    ]
+   },
+   {
+    "h": "Low, medium and high score",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The three descriptions are tied to equal thirds of the seven-point scale. This is our own orientation division, not a cutoff from the literature."
+     },
+     {
+      "k": "p",
+      "t": "**Lower mean:** you feel you can count on your friends little right now, or you have few such relationships. **Medium mean:** there are people you can count on, but not in every situation or not on everyone. **Higher mean:** you can lean on your friends and can share your difficulties with them too."
+     }
+    ]
+   },
+   {
+    "h": "Cases",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Réka, Péter and Ági are fictional characters in different stages of life."
+     },
+     {
+      "k": "h3",
+      "t": "Réka, 31, recently a mother"
+     },
+     {
+      "k": "p",
+      "t": "Réka's mean is 3.0. Since the baby was born her friends get in touch less often, and she does not dare to burden anyone either."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"I'm sure they're tired too, I don't want to nag them as well.\"",
+       "\"What would be the smallest thing one of your friends could help with?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "A change in life situation rearranges the circle of friends, and this is not about the worth of the friendship.",
+      "layer": "példa"
+     },
+     {
+      "k": "h3",
+      "t": "Péter, 47, entrepreneur"
+     },
+     {
+      "k": "p",
+      "t": "Péter's mean is 6.5. He has many friends, but he talks to no one about his difficulties at work."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"With them I usually just laugh.\"",
+       "\"Do you have a friend in front of whom serious things could be discussed too?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "A high score may signal that friends are available, but it does not show how deep these relationships are.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "h3",
+      "t": "Ági, 22, scholarship student abroad"
+     },
+     {
+      "k": "p",
+      "t": "Ági's mean is 4.0. In the new environment she has many acquaintances, but she rarely meets her old friends."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"They are kind to me, but they don't know me.\"",
+       "\"What is missing in the old friendships that the new ones do not yet have?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "What could you share with an old friend, even in a short message?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Communication examples",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "To a friend: \"I miss your voice. Could we talk a little this week?\"",
+       "To yourself: \"Honesty is a risk, but a friendship deepens when we allow it.\"",
+       "If they rarely get in touch: \"I'd be glad if we talked more often. What rhythm would suit you?\""
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Exercises",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "If a task rather saddens you, leave it unfinished and turn to someone."
+     },
+     {
+      "k": "h3",
+      "t": "1. The friend circle"
+     },
+     {
+      "k": "p",
+      "t": "*Goal:* to map who belongs to the circle of friends. *Time:* a quarter of an hour. Draw concentric circles with three levels: those with whom you share everything, a lot, and little."
+     },
+     {
+      "k": "h3",
+      "t": "2. The message left unsent"
+     },
+     {
+      "k": "p",
+      "t": "*Goal:* practising taking the initiative. *Time:* five minutes. Send a few lines to someone you have not spoken to for a long time."
+     },
+     {
+      "k": "h3",
+      "t": "3. A regular meeting"
+     },
+     {
+      "k": "p",
+      "t": "*Goal:* making the relationship permanent. *Time:* once a month. Set a recurring time with a friend."
+     },
+     {
+      "k": "h3",
+      "t": "4. The honest sentence"
+     },
+     {
+      "k": "p",
+      "t": "*What it is good for:* trying to deepen. *How much:* ten minutes. Tell a friend one real, not easy thing about your day."
+     }
+    ]
+   },
+   {
+    "h": "When is it worth seeking help?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "If the lack of friends or withdrawal has caused listlessness, sleep problems or a change in appetite for weeks, it is advisable to talk to a family doctor or a psychologist too. If you have no one to count on and feel there is no point in going on, you are not alone: 116-123 is the number of the Lelki Elsősegély Telefonszolgálat (Mental First Aid Telephone Service) in Hungary. If your life is in immediate danger, call 112."
+     }
+    ]
+   },
+   {
+    "h": "Literature and limitations",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The background of the friends subscale is given by the basic paper of the scale and two follow-up studies (Zimet and colleagues, 1988, 1990; Dahlem and colleagues, 1991). The link between social relationships and mortality is presented in the meta-analysis of Holt-Lunstad and colleagues (2010). Separating perceived from received help is proposed by Uchino (2009), and the effect of everyday togetherness is explained by the theory of Lakey and Orehek (2011). The English item wording was compared with the table of Goulart and colleagues (2026), the response points with the description of Hayat and colleagues (2026).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "I could not verify the validity of the Hungarian translation, the text of the basic paper or the band limits. The result is not a diagnosis and does not replace a conversation."
+     }
+    ]
+   }
+  ]
+ },
+ "mspss.SO": {
+  "title": "Significant other (MSPSS subscale)",
+  "sections": [
+   {
+    "h": "In brief",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "At the end of a hard day you open your phone and scroll through your contacts. There are many names, but you do not feel that any of them is the one you could tell what happened right now.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "The \"significant other\" subscale of the MSPSS consists of four statements: is there someone who is there when you need them, with whom you can share joy and sorrow, who offers comfort, and who cares about your feelings. Answers run from one to seven, and the result is the mean of the four. The statements do not say who this person is: it can be a partner, a friend, a relative or a mentor.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "The scale measures perceived help: what you believe you can count on, not how much you actually received. This difference matters because two people may read different support out of the same relationship.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Whom do you think of when you read \"special person\", and does that person know you think of them that way?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "What the scale measures, and what it does not",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The scale was developed by Zimet and colleagues (1988) to distinguish three sources of perceived social support. The items of the significant-other subscale are about closeness: availability, sharing, comfort and attention to your feelings. A later study confirmed the three-subscale structure with data from pregnant women, adolescents living in Europe and paediatric residents, and found particularly strong evidence for the validity of the family and significant-other subscales (Zimet and colleagues, 1990)."
+     },
+     {
+      "k": "p",
+      "t": "The score records perception, not the help actually received and not the quality of the relationship either. If you picture the same person for both the \"family\" and the \"significant other\" questions, the scores of the two subscales may move together. I know of no Hungarian validation, and I could not verify a band limit from the original paper, so the app does not sort results into bands."
+     }
+    ]
+   },
+   {
+    "h": "How it works",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Researchers of social support distinguish perceived from actually received support. According to Uchino (2009), the two follow from different antecedents and different mechanisms, so it is worth treating them separately. The MSPSS measures the former.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "According to the relational regulation theory of Lakey and Orehek (2011), the beneficial effect of support does not come only from someone offering a solution to the problem. Everyday conversations and shared activities that settle mood and thoughts can matter a great deal too. If this is true, the \"special person\" is above all the one beside whom ordinary minutes also have a regulating effect.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "It is possible that the perception of support also builds on past experience: if your requests were taken seriously earlier, you more easily assume the same in the next situation. This is an explanation, not a proven mechanism for you.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Where it can come from",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The first possible route is an expectation learned from earlier relationships: whom you managed to ask, and what you got for it. The second is the present life situation: after a move, a break-up, bereavement or a change of job, the former \"special person\" may drop out of your daily life. The third is the habit of sharing: someone who rarely talks about inner things has few occasions to experience that somebody pays attention to them.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "According to a systematic review, the sources of support linked to protection against depression changed by life stage: adults and older people relied more on the spouse, then on family, and finally on friends (Gariépy and colleagues, 2016). The authors also point to the variety of measurement methods and the uncertain direction of causality.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "The absence of a relationship does not mean you should function differently. The absence may be situational, and it may also be a relational habit that can be changed.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Unmet needs and inner conflict",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The basic need is that there is someone who pays attention to you and to whom you matter too. The conflict often lies in wanting to let someone close while fearing you will become a burden, or that your request will meet with refusal."
+     }
+    ]
+   },
+   {
+    "h": "Typical automatic thoughts",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "\"I don't want to burden them with it.\"",
+       "\"If I mattered to them, they would ask on their own.\"",
+       "\"There is no one you can tell everything to.\"",
+       "\"I'll sort it out on my own, as always.\""
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Triggering situations and maintaining cycles",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "In the evenings, at weekends, in illness, after a failure and at a moment of great joy, it can come up that there is nobody to tell. Maintaining cycle: you do not tell, the other person does not know and so does not ask, and from the lack of a question you conclude they are uninterested."
+     }
+    ]
+   },
+   {
+    "h": "Areas of life",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Partnership:** the significant other need not be a romantic partner, but often is. **Friendship:** a confidential friend can fill this role. **Work:** a mentor or colleague can also be a person who pays attention to your feelings. **Family:** a family member can be a significant other too, but the MSPSS asks about family separately."
+     }
+    ]
+   },
+   {
+    "h": "Strengths and blind spots",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "If your score is high, there is a person you can count on especially, and that can be a resource in hard times. The blind spot is that building all your support on one person is risky: if their life situation changes, your support may waver. With a low score, the strength can be independence and self-reliance; the blind spot is quietly accepting loneliness."
+     }
+    ]
+   },
+   {
+    "h": "Distinctions",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Significant other and family.** If the same person fills both, the subscales are not independent. **Support and attachment anxiety.** The anxiety scale of the ECR-R shows how much you fear abandonment; the MSPSS shows how available you feel support to be. **Support and loneliness.** The UCLA-3 measures the sense of lack, the MSPSS availability, so the two results can differ."
+     }
+    ]
+   },
+   {
+    "h": "Low, medium and high score",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The three descriptions below rest on thirds of the possible 1–7 range. This is the app's own orientation division, not a published cutoff."
+     },
+     {
+      "k": "p",
+      "t": "**Lower mean:** right now you do not feel that there is a truly close person you feel you can rely on. This is not a verdict, only information about your relationships. **Medium mean:** there is someone, but you do not feel sure in every situation. **Higher mean:** there is a person on whom you feel you can count even in trouble. The score alone does not tell how mutual this is."
+     }
+    ]
+   },
+   {
+    "h": "Cases",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Dóra, Márton and Katalin are fictional characters in different life situations."
+     },
+     {
+      "k": "h3",
+      "t": "Dóra, 27, developer in a new city"
+     },
+     {
+      "k": "p",
+      "t": "Dóra moved half a year ago and scored a mean of 2.3 on the subscale. People at work are kind to her, but her old friends are far away."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"Everyone has their own troubles, I don't want to dump everything on them.\"",
+       "\"Whom could you tell one small thing that doesn't seem like a big problem?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "The time between losing the old support and building a new one is uncomfortable, but not permanent.",
+      "layer": "példa"
+     },
+     {
+      "k": "h3",
+      "t": "Márton, 44, father of two"
+     },
+     {
+      "k": "p",
+      "t": "Márton's mean is 6.8, but he has all such conversations with his wife. His wife is often tired."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"I tell her everything, but lately I can see she can't take it.\"",
+       "\"What if there were one more person to whom you could sometimes say something?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Even with a high score the network can be fragile if everything rests on a single person.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "h3",
+      "t": "Katalin, 61, recently widowed"
+     },
+     {
+      "k": "p",
+      "t": "Katalin's mean is 3.5. Since her husband's death her children call her regularly, but she does not feel they would understand."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"They call, but they don't know what this is like.\"",
+       "\"Whose message have you thought of lately?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Whom could you tell that what is missing is not the amount of help but understanding?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Communication examples",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "To someone who matters: \"I'd like to tell you something, and it would be important that you are the one to listen.\"",
+       "To yourself: \"Asking is not the same as burdening.\"",
+       "If the other tries to solve it: \"This time it is enough if you hear me out.\""
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Exercises",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "If a painful memory comes up during a task, put it down and talk to someone."
+     },
+     {
+      "k": "h3",
+      "t": "1. The four sentences"
+     },
+     {
+      "k": "p",
+      "t": "*Goal:* to recognise whom you think of at each statement. *Time:* ten minutes. Write down the four statements, and next to each the person you have in mind. If a different name stands by each, that is information too."
+     },
+     {
+      "k": "h3",
+      "t": "2. A small request"
+     },
+     {
+      "k": "p",
+      "t": "*Goal:* experiencing asking. *Time:* five minutes. Pick someone and ask for something small that they would gladly help with, such as advice, a call or a walk."
+     },
+     {
+      "k": "h3",
+      "t": "3. A shared rhythm"
+     },
+     {
+      "k": "p",
+      "t": "*Goal:* strengthening everyday closeness. *Time:* once a week. Agree with someone on a regular time when nothing special is going on, you are simply together."
+     },
+     {
+      "k": "h3",
+      "t": "4. Reciprocity"
+     },
+     {
+      "k": "p",
+      "t": "*What it is good for:* noticing the two-way nature of support. *How much:* ten minutes. Write down whose support you are and what you give them."
+     }
+    ]
+   },
+   {
+    "h": "When is it worth seeking help?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "If the lack of a close person already makes your daily life harder, your interest in things disappears, you have slept badly for weeks, or you feel there is no point in going on, talk to your family doctor or look for a psychologist. You can talk to someone at any time: 116-123 is the number of the Lelki Elsősegély Telefonszolgálat (Mental First Aid Telephone Service) in Hungary. If your life is in immediate danger, call 112."
+     }
+    ]
+   },
+   {
+    "h": "Literature and limitations",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The basic paper of the MSPSS is the work of Zimet and colleagues (1988); the three-subscale structure was confirmed in several samples (Zimet and colleagues, 1990; Dahlem and colleagues, 1991). The distinction between perceived and received support is discussed by Uchino (2009), an alternative explanation of the mechanism by Lakey and Orehek (2011); the role of the sources of support across life stages is covered by the review of Gariépy and colleagues (2016). The English item wording and the subscale assignment come from Table 1 of Goulart and colleagues (2026), the response points from Hayat and colleagues (2026).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Not verified: the validity of the Hungarian translation, the full text of the original paper (I compared the items from an open-access secondary source) and the band limits. The result is not a diagnosis."
+     }
+    ]
+   }
+  ]
+ },
+ "mspss.total": {
+  "title": "Perceived social support (MSPSS total mean)",
+  "sections": [
+   {
+    "h": "In brief",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "On Tuesday evening news reaches you that you do not want to carry alone. You could call three different people, yet you wonder which of them has time, and which would understand.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "The twelve MSPSS statements probe how much help you expect from the people around you when you are in trouble. They fall into three groups: a significant other, family and friends. You answer on a seven-point scale, and the mean of the twelve answers gives the total result. A higher number means more perceived support, but the three sources deserve a separate look too.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "If you could keep only one of the three sources, which one would you miss most?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "What the scale measures, and what it does not",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The twelve-item, three-subscale instrument was introduced by Zimet and colleagues (1988). A follow-up paper checked its structure among pregnant women, adolescents and physicians as well (Zimet and colleagues, 1990)."
+     },
+     {
+      "k": "p",
+      "t": "The total mean gives the general level of perceived support. It sums up three separate sources, so it can hide that one is strong and another weak. The help you have actually received, the depth of your relationships and how much you give to others are left out. I know of no validated Hungarian version, and the original paper yielded no verifiable band, so no band is given either."
+     }
+    ]
+   },
+   {
+    "h": "How it works",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "There are two main explanations for the beneficial effect of support: the main effect (support is generally good for you) and the stress-buffering theory (it protects mainly under heavy strain, see Cohen and Wills, 1985). A meta-analysis on children and adolescents supported the main effect and found the buffering effect mainly among chronically ill young people (Rueger and colleagues, 2016).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "In a large meta-analysis, people richer in relationships had a one-and-a-half times higher chance of survival (Holt-Lunstad, 2010), but this refers to broader measures of social embeddedness, not to the MSPSS.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "The total mean shows what you expect; it does not show whether you are able to accept the help that is offered.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Where it can come from",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Perceived support is built from the quality of your relationships, earlier experiences and your current life situation. After a move, illness, bereavement or break-up your network may be rearranged. How well you can ask for help matters too.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "The score does not tell you the cause: it may be fortunate or difficult circumstances, and it may also be an established habit.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Unmet needs and inner conflict",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Belonging and safety. The tension often runs between independence and dependence: you would like to ask, but you fear looking weak."
+     }
+    ]
+   },
+   {
+    "h": "Typical automatic thoughts",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "\"I'll sort it out on my own.\"",
+       "\"I don't want to lean on anyone.\"",
+       "\"When I'm in trouble, it will become clear who can be counted on anyway.\""
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Triggering situations and maintaining cycles",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Illness, a big decision, a break-up, a change. Maintaining cycle: you do not ask, so it never becomes clear who would help, and this strengthens the belief that you are alone."
+     }
+    ]
+   },
+   {
+    "h": "Areas of life",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Partnership and family:** a primary source, but not the only one. **Friends:** more flexible, chosen support. **Work:** colleagues and managers can be supports too. **Health:** in illness, both the practical and the emotional side of support matter."
+     }
+    ]
+   },
+   {
+    "h": "Strengths and blind spots",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "With a high total mean, support is a resource. The blind spot is that a high number can rest on a single fragile source. With a lower value, independence can be a strength; the blind spot is that asking for help does not happen."
+     }
+    ]
+   },
+   {
+    "h": "Distinctions",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Support and loneliness.** The UCLA-3 asks about the lack of company; the MSPSS asks about the sense that help is available. **Perceived and received support.** The two can differ, because they have different backgrounds. **Support and need satisfaction.** The relatedness scale of the BPNSFS asks how much belonging you experience."
+     }
+    ]
+   },
+   {
+    "h": "Low, medium and high score",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The three short descriptions follow equal parts of the 1–7 scale. They are the app's own orientation tool, with no research cutoff behind them."
+     },
+     {
+      "k": "p",
+      "t": "**Lower:** you perceive little support. **Medium:** support is mixed, depending on the source and the situation. **Higher:** you generally feel your surroundings are dependable."
+     }
+    ]
+   },
+   {
+    "h": "Cases",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Anna, Tibor and Mária are fictional characters; their situations differ from each other."
+     },
+     {
+      "k": "h3",
+      "t": "Anna, 33, single graphic designer"
+     },
+     {
+      "k": "p",
+      "t": "Anna's total mean is 5.6, but on the significant-other subscale it is 2.0. She can count on her friends and family, but she has no partner."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"I have people to lean on, but never one person.\"",
+       "\"What would that one person mean to you?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "The total mean hides which source is missing.",
+      "layer": "példa"
+     },
+     {
+      "k": "h3",
+      "t": "Tibor, 52, commuting worker"
+     },
+     {
+      "k": "p",
+      "t": "Tibor's mean is 3.2. His family lives far away, his friends are few, and his colleagues keep changing."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"I deal with everything on my own.\"",
+       "\"Who knows you well enough to notice when something is wrong?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Even with a low mean, independence can be a strength, but when help is needed, a person may be missing.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "h3",
+      "t": "Mária, 70, retired"
+     },
+     {
+      "k": "p",
+      "t": "Mária's mean is 6.4. She often sees her children and her women friends."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"I'm very lucky.\"",
+       "\"Whom are you the support for?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Whom do you give support to, and what do you get in return?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Communication examples",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "\"I've been through a bad time, and it would feel good to talk to someone.\"",
+       "To yourself: \"If I ask, the other person at least knows what I need.\"",
+       "When help is offered: \"Thank you, today that would be the biggest help.\""
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Exercises",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "If an exercise dampens your mood, stop and find a person you can talk to."
+     },
+     {
+      "k": "h3",
+      "t": "1. The three lists"
+     },
+     {
+      "k": "p",
+      "t": "*Goal:* to see the three sources. *Time:* a quarter of an hour. Take three columns: significant other, family, friends, and write next to each what you can count on them for."
+     },
+     {
+      "k": "h3",
+      "t": "2. A missing source"
+     },
+     {
+      "k": "p",
+      "t": "*Goal:* to understand the weakest source. *Time:* ten minutes. Think through what lies behind the source that you do not feel is available right now."
+     },
+     {
+      "k": "h3",
+      "t": "3. A new request"
+     },
+     {
+      "k": "p",
+      "t": "*Goal:* practising asking. *Time:* five minutes. Ask someone for a small piece of help, and note the reaction."
+     },
+     {
+      "k": "h3",
+      "t": "4. Reciprocity"
+     },
+     {
+      "k": "p",
+      "t": "*What it is good for:* making reciprocity visible. *How much:* ten minutes. Note whom you have supported in recent weeks."
+     }
+    ]
+   },
+   {
+    "h": "When is it worth seeking help?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "If the lack of support brings low mood, poor sleep or hopelessness for weeks, see your family doctor or a psychologist. If you think of hurting yourself, or feel there is no point in going on, do not stay alone: 116-123 is the number of the Lelki Elsősegély Telefonszolgálat (Mental First Aid Telephone Service) in Hungary. If your life is in immediate danger, call 112."
+     }
+    ]
+   },
+   {
+    "h": "Literature and limitations",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The scale's basic paper is Zimet and colleagues (1988); studies of the following years confirmed the three-subscale structure. The mechanisms of effect are discussed by Cohen and Wills (1985) and Rueger and colleagues (2016); the link between relationships and mortality is shown in the meta-analysis of Holt-Lunstad and colleagues (2010). The source of the item wording is Goulart and colleagues (2026), and of the response points Hayat and colleagues (2026); both are open access.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "I could not verify the Hungarian version, the full text of the basic paper or any band limit. The total mean is descriptive, not diagnostic."
      }
     ]
    }
@@ -108098,6 +109682,665 @@ export const chaptersL={
      {
       "k": "p",
       "t": "What can this chapter not do? Three sentences do not make a nuanced portrait, and a single occasion of answering can also capture a bad day. No expert has read it through, the Hungarian text is unverified, the ranges are invented. Zest is neither a merit nor a diagnosis. If your energy has been persistently gone for weeks, or your momentum runs out of control, see a family doctor or a psychologist. If your evenings are unbearably hard, the 116-123 (Hungary) emotional first aid line will talk with you; if you are in immediate danger, dial 112. If you are outside Hungary, call your local emergency number (112 in the EU)."
+     }
+    ]
+   }
+  ]
+ },
+ "wfc.FIW": {
+  "title": "Family → work conflict (FIW)",
+  "sections": [
+   {
+    "h": "In brief",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "In the morning the child has a fever, the neighbour cannot look after them either, and you are writing to your boss while trying to move the morning meeting. At noon you sit in front of the laptop, but your head is still at home.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "The family → work direction of the Netemeyer scale also consists of five statements: do the demands of your family or partner interfere with work, do you have to put off work tasks because of the time needed at home, does something at work go undone because of the family, does home life hinder punctual arrival, daily tasks or overtime, and does family strain affect the quality of your work. The result is a mean from one to seven.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "The scale measures interference coming from home into work, that is, how much family life intrudes on doing your job. It does not tell whether the situation at home is hard, only whether you feel its effect at work.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "What is the home matter that seeps into your working day as well, and whom could you ask for help with it?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "What the scale measures, and what it does not",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Family → work conflict is one of the two scales developed by Netemeyer and colleagues (1996). I checked the English statements against the freely readable tables of Min and colleagues (2025) and Cataldo and colleagues (2025), and the seven response points and the direction of scoring against a more recent paper (Coşkuner Aktaş and colleagues, 2026)."
+     },
+     {
+      "k": "p",
+      "t": "The scale does not measure home load: a large family can get a low number if the workplace is flexible, a small household a high one if the workplace is rigid. What lies in the background, the number does not reveal. The Carlson conflict scale has a Hungarian validation (Ádám and Konkoly Thege, 2017); this ten-item set is a different instrument, and I found no Hungarian validation for it. I did not verify a band limit either."
+     }
+    ]
+   },
+   {
+    "h": "How it works",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A meta-analysis linked conflict in both directions with work, family and general outcomes, and found the association within the same domain stronger (Amstad and colleagues, 2011).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "In a summary of longitudinal studies, conflict arriving from the family side and strain predicted each other too, but to a modest degree (β = 0.03 and 0.05; Nohe and colleagues, 2015). So the relationship may run in both directions, and in neither is it strong.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "The summary of Ford and colleagues (2007) also draws attention to cross-relationships between the two life domains. Accordingly, what is difficult at home can leave a mark at work as well.",
+      "layer": "modell"
+     }
+    ]
+   },
+   {
+    "h": "Where it can come from",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "One possible route is the family situation itself: a small child, a sick parent, a caring task, a quarrel with your partner or an unequal distribution of housework. Another is missing support: if there is no flexible workplace, grandparent, babysitter or shared load, the home challenge slides into working hours. A third to consider is tension in the relationship: an unspoken quarrel can disturb you during working hours too.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "These are possible routes; which one applies to you may be seen from your life situation. Doing a family task is not a fault; the conflict comes from the collision in time of two expectations.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Unmet needs and inner conflict",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Two needs may collide: caring for your relatives and reliable work. Both are valuable; the tension begins where both do not fit into one time slot."
+     }
+    ]
+   },
+   {
+    "h": "Typical automatic thoughts",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "\"My colleagues surely think I'm not committed enough.\"",
+       "\"When there's trouble at home, I can't concentrate on work.\"",
+       "\"I can't say that things are hard at home.\"",
+       "\"I'm only half present everywhere.\""
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Triggering situations and maintaining cycles",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A sick child, school holidays, caring for a parent, a move, an unspoken quarrel with your partner. Maintaining cycle: the home worry seeps into work, work performance drops, you become anxious about it, and the anxiety takes up your attention even more, at home and at work too."
+     }
+    ]
+   },
+   {
+    "h": "Areas of life",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Work:** delays, unfinished tasks, reduced attention. **Partnership:** quarrels about the distribution of the home load affect work. **Children or elderly relatives:** the time that care requires can be unpredictable. **Health:** lasting strain affects sleep and energy too."
+     }
+    ]
+   },
+   {
+    "h": "Strengths and blind spots",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "With a low mean, it may be that the two domains are well separated, or that there is enough support behind you. Then the question is whether you are suppressing the home difficulty just so that it does not show. With a higher mean, caring for the family is your strength, and the risk is that nobody at work knows about your situation, so you get no help either."
+     },
+     {
+      "k": "p",
+      "t": "Interference coming from the family does not always mean trouble at home. A young child's illness, a parent's hospital examination or a move can all slide into working hours without the family functioning badly. The scale measures this sliding, so behind two identical means there can be very different life situations.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Which of the home matters could you leave outside working hours or hand to someone else, and which is the one only you can deal with?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Distinctions",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Family → work and work → family.** The directions count separately; one can be low, the other high. **Conflict and home load.** A difficult home situation does not necessarily produce a high score, and the other way round. **Conflict and stress.** The PSS-10 measures general perceived stress; the two numbers may move together, but are not the same."
+     },
+     {
+      "k": "p",
+      "t": "The scale is self-report: it records how you experience the effect of home matters on your work. This can differ from how your manager or colleagues see it. Some people try very hard to let nothing show, and then the mean can be high while everything looks fine from outside. For others it is the reverse: they report little conflict, although their surroundings notice a lot of slippage.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "If you asked your closest colleague what they see of your home burdens, would they answer the same as what you feel?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Low, medium and high score",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The three bands below are thirds of the range from one to seven, the app's own orientation division, not a published cutoff."
+     },
+     {
+      "k": "p",
+      "t": "**Lower mean:** home life rarely disturbs your work. **Medium mean:** it happens from time to time, mainly in busy periods. **Higher mean:** home tasks often interfere with your work; it is worth looking at what would ease it."
+     }
+    ]
+   },
+   {
+    "h": "Cases",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The three characters below are fictional; each is in a different home situation."
+     },
+     {
+      "k": "h3",
+      "t": "Szilvia, 34, mother of a small child"
+     },
+     {
+      "k": "p",
+      "t": "Szilvia's mean is 5.8. The child is often ill, and she did not dare to tell her workplace how hard it is."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"I wouldn't like them to think I'm not reliable.\"",
+       "\"What would happen if you told your manager that you are going through a difficult period lately?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "The unspoken home burden surfaces at work.",
+      "layer": "példa"
+     },
+     {
+      "k": "h3",
+      "t": "Gergő, 50, son caring for a sick parent"
+     },
+     {
+      "k": "p",
+      "t": "Gergő's mean is 6.4. Even at work his mind is on his parent's care."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"When the phone rings, my stomach clenches.\"",
+       "\"With whom could you share part of the caring?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "The course of caring is hard to foresee, and this is felt at work too. This is a feature of the situation, not of Gergő's personality.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "h3",
+      "t": "Mónika, 28, graphic designer living without children"
+     },
+     {
+      "k": "p",
+      "t": "Mónika's mean is 2.2. She and her partner share the housework, and her workplace is flexible."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"If there is trouble at home, we can talk it through.\"",
+       "\"What helps this work the way it does?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Which agreement or support helps most to keep home matters from disturbing your work?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Communication examples",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "To a manager: \"I am in a period when I would need flexibility in the afternoons; I will keep the deadlines.\"",
+       "To a partner: \"I would need you to take the child this week, because I have an important deadline.\"",
+       "To yourself: \"Asking for help is part of reliability, not its opposite.\""
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Exercises",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "If any exercise is too much, stop and turn to someone you trust."
+     },
+     {
+      "k": "h3",
+      "t": "1. The seepage diary"
+     },
+     {
+      "k": "p",
+      "t": "*Goal:* to recognise which home matters reach the workplace. *Time:* five minutes a day for a week. Write down when and what disturbed you."
+     },
+     {
+      "k": "h3",
+      "t": "2. Load map"
+     },
+     {
+      "k": "p",
+      "t": "*Goal:* to survey the burdens. *Time:* about twenty minutes. List the home tasks, next to them who does them, and what you could pass on."
+     },
+     {
+      "k": "h3",
+      "t": "3. An open conversation"
+     },
+     {
+      "k": "p",
+      "t": "*Goal:* to say what you have so far kept to yourself. *Time:* a quarter of an hour. Tell your manager or a colleague what would ease your situation."
+     },
+     {
+      "k": "h3",
+      "t": "4. Backup plan"
+     },
+     {
+      "k": "p",
+      "t": "*What it is good for:* preparing for unexpected situations. *How much:* ten minutes. Think through whom you could count on if something came up tomorrow."
+     }
+    ]
+   },
+   {
+    "h": "When is it worth seeking help?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "If the home and work load together have for weeks been worsening your sleep, causing anxiety, lasting low mood or complete exhaustion, it is worth turning to a family doctor or a psychologist. If your safety is at stake at home, do not wait. The Lelki Elsősegély Telefonszolgálat (Mental First Aid Telephone Service) in Hungary can be called around the clock on 116-123, and in immediate danger to life you can ask for help on 112."
+     }
+    ]
+   },
+   {
+    "h": "Literature and limitations",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The source of the scale is the paper of Netemeyer and colleagues (1996). As background, the reviews of Amstad (2011) and Allen (2000) served for outcomes, Nohe (2015) for the link with strain, and Ford (2007) for the crossover between domains.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "The Hungarian translation is not validated, I did not read the full text of the original paper, and the intermediate response labels are not known. The result is descriptive, not a diagnosis, and cannot be used for employment decisions."
+     }
+    ]
+   }
+  ]
+ },
+ "wfc.WIF": {
+  "title": "Work → family conflict (WIF)",
+  "sections": [
+   {
+    "h": "In brief",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "It is a quarter to five on Friday afternoon, you write one more email because \"this will be done quickly\". You get home at half past six, the family programme is already half over, and the work matter is still going round in your head.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "The work → family direction of the Netemeyer scale consists of five statements: does work interfere with your home life, does it make it harder to meet your family obligations, does something at home go undone because of the demands of work, does it cause strain, and do you have to reorganise family plans. The scale has seven points, the score is the arithmetic mean of the five answers, and the higher it is, the more conflict it indicates.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "The statements reflect your perception: not the number of hours worked, but how much work hinders your home life. Two people with the same working hours can get different scores.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Which evening or weekend activity got squeezed out by work most recently?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "What the scale measures, and what it does not",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Netemeyer and colleagues (1996) developed two separate scales: one measures work → family, the other family → work conflict. The five statements here belong to the first. I compared the English item wording against the tables of two open-access papers (Min and colleagues, 2025; Cataldo and colleagues, 2025)."
+     },
+     {
+      "k": "p",
+      "t": "The scale gives a number for the collision; it says nothing about the value of work or family, and it does not show the cause either: it can be long working hours, an unpredictable schedule, a difficult home situation or simply heavy load. This instrument differs from the Carlson conflict scale, which has a published Hungarian validation (Ádám and Konkoly Thege, 2017); I found no Hungarian validation for these ten items. A verifiable band limit was not available from the basic paper."
+     }
+    ]
+   },
+   {
+    "h": "How it works",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A meta-analysis summarising 427 effect sizes examined work → family and family → work conflict in both directions. Both directions were linked to work, family and general outcomes, but more strongly to the consequences in the same domain: work → family conflict went together more closely with work-related outcomes than with family ones (Amstad and colleagues, 2011).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "According to a summary of thirty-three longitudinal studies, work → family conflict and strain affect each other reciprocally: the conflict slightly predicted later strain (β = 0.08), and strain also predicted conflict (β = 0.08); the effects are small (Nohe and colleagues, 2015).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "According to a simple idea, work and home draw on the same frame of time and energy: what runs out in one is missing in the other. Someone who is tense at work may take the tension home.",
+      "layer": "modell"
+     }
+    ]
+   },
+   {
+    "h": "Where it can come from",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "According to a review, the consequences of work → family conflict can be grouped into three categories: work-related, non-work-related and stress-related outcomes (Allen and colleagues, 2000). The antecedents were summarised separately in meta-analytic reviews (Michel and colleagues, 2011; Byron, 2005).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "One route is the structure of work: long and unpredictable working hours, constant availability, tasks that are hard to interrupt. Another route is the lack of boundaries: if work is present at home too, home time is never completely free. A third is the inner standard: someone who feels they always have to deliver more at work has their home time coloured by guilt.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "These are possible explanations. Which one applies to you may become clear from your own situation.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Unmet needs and inner conflict",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Two needs compete: the sense of competence and belonging. You would like to work well and to be present at home, and whichever you choose, you feel the other is neglected."
+     }
+    ]
+   },
+   {
+    "h": "Typical automatic thoughts",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "\"Just this one email.\"",
+       "\"If I don't do it today, tomorrow will be even worse.\"",
+       "\"I'll explain it to my family anyway.\"",
+       "\"I have no other choice.\""
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Triggering situations and maintaining cycles",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Weeks before a deadline, unexpected requests at work, working from home, late-night messages, or when the manager's expectation is unclear. One possible maintaining cycle: work spills into home time, family members are dissatisfied, you become tenser, you work less efficiently, and therefore more work is left over."
+     }
+    ]
+   },
+   {
+    "h": "Areas of life",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Partnership:** the missed shared time and impatience create tension. **Children:** evening or weekend activities that regularly fall through cause a sense of lack. **Health:** less sleep and movement, more tension. **Work:** tiredness can lead to a decline in quality."
+     }
+    ]
+   },
+   {
+    "h": "Strengths and blind spots",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "With a low score, work and home are relatively well separated, which is a protective factor. The blind spot is that behind a small score there can be excessive separation, or that the conflict comes from the other direction. With a higher score, strong commitment can be a strength; the blind spot is exhaustion and neglect of relationships."
+     },
+     {
+      "k": "p",
+      "t": "The kinds of conflict coming from work include time collision, tension brought home, and having to reorganise home plans because of work obligations. The items touch on several of these, so behind the same mean two people can be in different situations: for one it is the long shift, for the other the worry taken home.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Which is more typical in your case: not having enough time for home, or having work still in your head?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Distinctions",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Work → family and family → work.** The directions count separately: one can be high, the other low. **Conflict and burnout.** The work-related subscale of the CBI measures exhaustion, the WIF the collision; they can be each other's causes and consequences. **Conflict and work engagement.** Even with high engagement there can be great conflict if work takes up much time and attention."
+     }
+    ]
+   },
+   {
+    "h": "Low, medium and high score",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The descriptions below are tied to thirds of the 1–7 range and are the application's own approximations; there is no cutoff from the literature behind them."
+     },
+     {
+      "k": "p",
+      "t": "**Lower mean:** work rarely hinders your home life. **Medium mean:** it collides from time to time, mainly in busy periods. **Higher mean:** work often spills into your home life, and it is worth looking at what sustains it."
+     }
+    ]
+   },
+   {
+    "h": "Cases",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Bálint, Edit and Kriszta are fictional characters in different work and family situations."
+     },
+     {
+      "k": "h3",
+      "t": "Bálint, 36, project manager"
+     },
+     {
+      "k": "p",
+      "t": "Bálint's mean is 6.2. He checks his messages in the evenings too, and according to his wife he is \"not present\"."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"I'll just have a quick look.\"",
+       "\"What would happen if the email were answered the next morning?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Constant availability blurs the boundary between work and home.",
+      "layer": "példa"
+     },
+     {
+      "k": "h3",
+      "t": "Edit, 29, shift nurse"
+     },
+     {
+      "k": "p",
+      "t": "Edit's mean is 5.4. Her schedule is unpredictable, and she often has to cancel family programmes."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"I'm always the one who says no to the family.\"",
+       "\"What could you arrange in advance so that at least one shared afternoon is certain?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "The cause can also be the structure of the schedule, not the attitude.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "h3",
+      "t": "Kriszta, 45, sole trader"
+     },
+     {
+      "k": "p",
+      "t": "Kriszta's mean is 3.0. She sets her own working hours, but according to her family she often \"forgets to come home\"."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "\"I love what I do.\"",
+       "\"What would you do if you reserved one evening a week for your family?\""
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Which work task could you hand over or postpone for the sake of an evening?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Communication examples",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "To a manager: \"After six in the evening I would like no urgent requests to arrive, unless it is really necessary.\"",
+       "To family: \"I worked a lot today, I still have an hour, and after that I will be completely with you.\"",
+       "To yourself: \"This email can also be answered tomorrow morning.\""
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Exercises",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "If an exercise rather strengthens your guilt, stop and talk to a trusted person."
+     },
+     {
+      "k": "h3",
+      "t": "1. The time bands of a week"
+     },
+     {
+      "k": "p",
+      "t": "*Goal:* to see when work collides with home. *Time:* twenty minutes. Draw your week divided into time bands and colour those where work seeped into home time."
+     },
+     {
+      "k": "h3",
+      "t": "2. One boundary"
+     },
+     {
+      "k": "p",
+      "t": "*Goal:* keeping one concrete rule. *Time:* one week. Choose a rule (for example, after eight in the evening you do not look at work messages) and note the change."
+     },
+     {
+      "k": "h3",
+      "t": "3. Saying it out loud"
+     },
+     {
+      "k": "p",
+      "t": "*Goal:* making the invisible expectation visible. *Time:* fifteen minutes. Tell your manager or colleagues which expectation you cannot live with at home."
+     },
+     {
+      "k": "h3",
+      "t": "4. Transition ritual"
+     },
+     {
+      "k": "p",
+      "t": "*What it is good for:* the transition between work and home. *How much:* ten minutes. Come up with a small habit after arriving home, such as a walk or a shower, that signals the workday is over."
+     }
+    ]
+   },
+   {
+    "h": "When is it worth seeking help?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "If lasting work strain causes exhaustion, sleep problems, anxiety or low mood, and rest does not help either, turn to a family doctor or a psychologist. If you feel there is no way out, or you question the meaning of life, do not stay alone. You can talk to someone at any time: 116-123 is the number of the Lelki Elsősegély Telefonszolgálat (Mental First Aid Telephone Service) in Hungary. If your life is in immediate danger, call 112."
+     }
+    ]
+   },
+   {
+    "h": "Literature and limitations",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "The basic paper of the scale is Netemeyer and colleagues (1996). The consequences were reviewed by Allen and colleagues (2000), the pattern by domain by Amstad and colleagues (2011), and the reciprocal link with strain was analysed by Nohe and colleagues (2015). On the antecedents there are the meta-analyses of Michel and colleagues (2011) and Byron (2005), and on the crossover between the two domains Ford and colleagues (2007). The Hungarian validation of the Carlson scale: Ádám and Konkoly Thege (2017). I compared the English item wording against Min and colleagues (2025) and Cataldo and colleagues (2025), and the seven-point response scale against the paper of Coşkuner Aktaş and colleagues (2026).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "I could not verify the Hungarian translation, the full text of the basic paper or the labels of the original response points. The result is descriptive, not a diagnosis."
      }
     ]
    }

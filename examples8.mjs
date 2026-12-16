@@ -353,6 +353,19 @@ export const scaleLabels={
  "kotodes": {
   "anx": "Szorongás",
   "avo": "Elkerülés"
+ },
+ "mspss": {
+  "total": "Észlelt társas támogatás (MSPSS)",
+  "SO": "Jelentős másik",
+  "FA": "Család",
+  "FR": "Barátok"
+ },
+ "csi": {
+  "total": "Párkapcsolati elégedettség (CSI-4)"
+ },
+ "wfc": {
+  "WIF": "Munka → család konfliktus",
+  "FIW": "Család → munka konfliktus"
  }
 }
 
@@ -1596,5 +1609,40 @@ export const fieldScenes={
   "Egy hiba után a jóvátétel mellett is szükségesnek érzed a büntetést.",
   "Mi segítene abban, hogy ez legközelebb másképp történjen?",
   "Különítsd el a felelősségvállalást, a helyrehozást és a megszégyenítést."
+ ],
+ "mspss.total": [
+  "Egy nehéz hét után azon gondolkodsz, kinek írhatnál, és egyetlen név sem tűnik elég biztosnak.",
+  "Szükségem lenne most valakire, aki meghallgat, és rád gondoltam.",
+  "Írd fel, ki tartozik a három forrásba, és melyikhez fordulnál egy konkrét nehéz helyzetben."
+ ],
+ "mspss.SO": [
+  "Egy fontos döntés előtt azt érzed, hogy nincs olyan ember, aki igazán az oldaladon állna.",
+  "Szeretném elmondani, mi történt velem, és fontos lenne, hogy te hallgass végig.",
+  "Gondold végig, ki az az egy ember, akinek az örömödet és a bánatodat is elmondanád, és mikor beszéltetek utoljára."
+ ],
+ "mspss.FA": [
+  "Egy családi összejövetelen minden gyakorlati kérdésről szó esik, a nehéz érzésekről viszont nem.",
+  "Nem a megoldást keresem, csak szeretném, ha megkérdeznéd, hogy vagyok.",
+  "Válassz ki egy családtagot, és kérj tőle egy kicsi, konkrét dolgot, amiben valóban számíthat rád és te is rá."
+ ],
+ "mspss.FR": [
+  "Egy bejelentésed után a barátaid gyorsan válaszolnak, de egy nehéz élményt nem mersz megosztani velük.",
+  "Rég beszéltünk őszintén, szívesen mesélnék, mi van velem.",
+  "Beszélj meg egy közös időpontot valakivel, akinek a társaságában könnyebben vagy önmagad."
+ ],
+ "csi.total": [
+  "Egy átlagos esten ugyanazon a kanapén ültök, mégsem tudod, mennyire vagytok közel egymáshoz.",
+  "Szeretném megérteni, mi esik jól neked a kapcsolatunkban, és mi hiányzik.",
+  "Írd fel külön a három legjobb és a három legnehezebb dolgot a kapcsolatban, és vedd észre, melyik lista hosszabb."
+ ],
+ "wfc.WIF": [
+  "Péntek este még egy munkahelyi levélre válaszolsz, miközben a család már vár.",
+  "Szeretném, ha megbeszélnénk, mikor van munkaidő, és mikor tartozik rám az otthoni élet.",
+  "Válassz egy hétre egy munkahelyi határt (például: este nyolc után nincs levélnézés), és jegyezd le, mi változik."
+ ],
+ "wfc.FIW": [
+  "Egy fontos határidő előtti napon az otthoni ügyek miatt későn tudsz elkezdeni dolgozni.",
+  "Ma csak úgy tudok végezni a munkámmal, ha egy órára átveszed az otthoni teendőt.",
+  "Írd fel, melyik két otthoni feladatot tudnád átadni, kiszervezni vagy máskorra tenni a legsűrűbb napokon."
  ]
 }

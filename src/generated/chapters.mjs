@@ -1,5 +1,5 @@
 // GENERÁLT FÁJL – ne szerkeszd. Forrás: content/scales/**/*.md. Generálja: node tools/build-index.mjs
-export const chapterVersion="95d9f6b3fcc9"
+export const chapterVersion="5b796c797788"
 export const chapters={
  "apo.A": {
   "id": "apo.A",
@@ -16086,6 +16086,358 @@ export const chapters={
      }
     ],
     "words": 119
+   }
+  ]
+ },
+ "csi.total": {
+  "id": "csi.total",
+  "title": "Párkapcsolati elégedettség (CSI-4 összeg)",
+  "instrument": "csi",
+  "tier": "C",
+  "status": "mintafejezet",
+  "review": "nincs",
+  "updated": "2026-12-16",
+  "sources": [
+   "funk2007",
+   "graham2011",
+   "rogge2017",
+   "robles2014",
+   "whisman1999",
+   "karney1995",
+   "karney2020",
+   "csiItems",
+   "csiScoring"
+  ],
+  "related": [
+   "gott.strength",
+   "gott.turn",
+   "las.eros",
+   "ecr.anx",
+   "tki.comp"
+  ],
+  "sections": [
+   {
+    "h": "Röviden",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Egy átlagos kedd este ugyanabban a szobában vagytok, mindketten a telefonotokat nézitek. Nincs vita, nincs baj, mégis azon gondolkodsz, vajon ez most nyugalom, vagy már csak megszokás.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A CSI-4 négy kérdéssel mér: mennyire vagy boldog a kapcsolatodban, mennyire meleg és kényelmes, mennyire jutalmazó, és összességében mennyire vagy elégedett vele. A kérdések nem azonos fokozatúak: az első nullától hatig, a többi nullától ötig terjed. A négy válasz összege nulla és huszonegy közé esik, és minél magasabb, annál elégedettebb vagy.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Melyik négy kérdés közül gondolkodtál el a legtovább, és mit mutat ez a kapcsolatról?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 92
+   },
+   {
+    "h": "Mit mér a skála, és mit nem",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A Couples Satisfaction Index-et Funk és Rogge (2007) fejlesztette ki: több mint ötezer online résztvevő válaszait elemezték, és a régebbi, hosszabb skálákat (például a Dyadic Adjustment Scale-t és a Marital Adjustment Test-et) hasonlították a tételkészlet elemzéséből kialakított új skálákhoz. A szerzők szerint az új skálák mérési pontossága nagyobb volt a régieknél, és ugyanazt a konstruktumot ragadták meg."
+     },
+     {
+      "k": "p",
+      "t": "A CSI-4 a globális elégedettséget méri: egyetlen számot ad. Nem mutatja meg, miből áll össze az elégedettség vagy elégedetlenség (konfliktus, intimitás, közös célok), és azt sem, mit gondol a partnered. A kapcsolat jövőjét, a bántalmazás vagy a bizalom kérdéseit nem tárja fel. Magyar validált változatot nem találtam. A szakirodalomban terjedő határértéket az alapcikkből nem tudtam ellenőrizni, ezért sávot sem használunk."
+     }
+    ],
+    "words": 117
+   },
+   {
+    "h": "Hogyan működik",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A kapcsolati elégedettség mérőeszközei megbízhatóságban eltérnek egymástól: egy hét gyakori mérőeszközt összehasonlító megbízhatósági metaanalízis (639 együttható, 398 cikk) a CSI-t is vizsgálta (Graham és mtsai, 2011). A kutatók az elégedettséget gyakran egyetlen dimenzióként kezelik, pedig egy másik skála fejlesztői szerint a pozitív és a negatív minőség külön dimenzió: egy közömbös és egy ambivalens kapcsolat ugyanarra az egydimenziós pontszámra kerülhet (Rogge és mtsai, 2017).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "A kapcsolati elégedettség tehát lehet alacsony azért, mert kevés a jó, vagy azért, mert sok a nehéz. A két eset más-más lépést kíván: az elsőnél több közös jó élmény, a másodiknál a feszültség kezelése segíthet.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Mivel a CSI-4 egyetlen számot ad, ez a megkülönböztetés rád marad.",
+      "layer": "magyarázat"
+     }
+    ],
+    "words": 109
+   },
+   {
+    "h": "Honnan alakulhat ki",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az egyik lehetséges útvonal a mindennapi működés: a közös idő, a megbeszélés és a feszültség kezelése. A második a külső terhelés: munka, gyerek, pénz vagy betegség. A harmadik a kezdeti elvárás és annak változása: mit vártál a kapcsolattól, és mi valósult meg.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Egy 115 hosszmetszeti vizsgálatot összegző áttekintés rámutat, hogy a házassági minőség és stabilitás időbeli alakulását a kutatók többféle elmélettel magyarázzák (Karney és Bradbury, 1995). Egy későbbi áttekintés szerint sok pár elégedettsége hosszú ideig viszonylag stabil, nem csökken feltétlenül idővel (Karney és Bradbury, 2020).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Egy pillanatnyi pontszám tehát nem jósolja meg, merre tart a kapcsolat.",
+      "layer": "magyarázat"
+     }
+    ],
+    "words": 96
+   },
+   {
+    "h": "Kielégítetlen szükségletek és belső konfliktus",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Összetartozásra, biztonságra és elismerésre van szükség. A belső ellentét gyakran ott feszül, hogy közelséget kérnél, de tartasz tőle, hogy a kérésből vita lesz, és inkább hallgatsz."
+     }
+    ],
+    "words": 26
+   },
+   {
+    "h": "Tipikus automatikus gondolatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "„Biztosan ez már mindig így lesz.”",
+       "„Más párok jobban vannak.”",
+       "„Ha szólnék, csak veszekedés lenne belőle.”",
+       "„Talán túl sokat várok.”"
+      ]
+     }
+    ],
+    "words": 20
+   },
+   {
+    "h": "Aktiváló helyzetek és fenntartó körök",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Hétköznapi fáradtság, egy félbehagyott beszélgetés, ünnepek, gyerekszületés, költözés vagy válságos időszak. A fenntartó kör: nem beszéltek a nehéz témáról, a feszültség halmozódik, a távolság növekszik, és mindkettőtök ebből arra következtet, hogy a másik nem törődik."
+     }
+    ],
+    "words": 35
+   },
+   {
+    "h": "Életterületek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Intimitás:** a testi és érzelmi közelség elégedettségre is hat. **Munka és család:** a külső terhelés átszivárog a kapcsolatba. **Barátok és család:** a külső támogatás tehermentesítheti a kapcsolatot. **Egészség:** egy tartósan feszült kapcsolat az alvásra és a hangulatra is hatással lehet."
+     }
+    ],
+    "words": 40
+   },
+   {
+    "h": "Erősségek és vakfoltok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Magasabb összegnél a kapcsolat támaszt ad. Vakfolt lehet, hogy a magas szám mellett is maradhat kimondatlan kérdés. Alacsonyabb összegnél erősség lehet az őszinte felismerés, hogy valami változtatásra szorul; a vakfolt, hogy a kapcsolat jó részei háttérbe kerülnek."
+     }
+    ],
+    "words": 37
+   },
+   {
+    "h": "Megkülönböztetés",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Elégedettség és szeretet.** Lehet valaki elégedetlen, miközben szereti a másikat, és elégedett is lehet szerelem nélkül. **Elégedettség és kapcsolati stílus.** A Szeretetstílus-skála a szerelem típusait, az ECR-R a kötődés mintáit írja le, a CSI-4 a jelenlegi elégedettséget. **Elégedettség és hangulat.** Lehangoltság mellett a kapcsolat megítélése is romlik."
+     }
+    ],
+    "words": 47
+   },
+   {
+    "h": "Alacsony, közepes és magas pontszám",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az összeg 0 és 21 közötti. A három tartomány a skála harmadaira épül; ez az app saját, tájékozódó felosztása, nem publikált határérték."
+     },
+     {
+      "k": "p",
+      "t": "**7 vagy kevesebb:** most inkább elégedetlen vagy a kapcsolattal. **8–13:** vegyes összkép. **14 vagy több:** összességében elégedett vagy. A szám pillanatkép, nem döntés a kapcsolatról."
+     }
+    ],
+    "words": 47
+   },
+   {
+    "h": "Esetek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Eszter, Laci és Judit kitalált alakok, mindegyikük más kapcsolati helyzetben él."
+     },
+     {
+      "k": "h3",
+      "t": "Eszter, 29 éves, hároméves kapcsolatban"
+     },
+     {
+      "k": "p",
+      "t": "Eszter összege 17. A kapcsolat jó, de az utóbbi hónapokban a munka miatt keveset beszélgetnek."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Minden rendben, csak nincs időnk egymásra.”",
+       "„Mikor beszéltetek utoljára úgy, hogy nem a teendőkről szólt?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "A magas összeg nem zárja ki, hogy hiányozzon valami.",
+      "layer": "példa"
+     },
+     {
+      "k": "h3",
+      "t": "Laci, 41 éves, második házasságában"
+     },
+     {
+      "k": "p",
+      "t": "Laci összege 6. Sokat vitatkoznak a pénzről, és mindketten fáradtak."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Úgy érzem, bármit mondok, rossz.”",
+       "„Mit kérhetnél a partnerednek, amitől egy kicsit könnyebb lenne a napod?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Az alacsony szám mögött terhelés is állhat, nem csak a kapcsolat minősége.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "h3",
+      "t": "Judit, 58 éves, 30 éve házas"
+     },
+     {
+      "k": "p",
+      "t": "Judit összege 11. A gyerekek kiköltöztek, a kapcsolat csendesebb lett."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Nem rossz, csak üres.”",
+       "„Mit csináltatok együtt, amikor még újnak éreztétek?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Mit szeretnél közösen kipróbálni, ami még nem volt?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 133
+   },
+   {
+    "h": "Kommunikációs példák",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "Partnernek: „Hiányzol, és szeretném, ha egyszer a héten nem a teendőkről beszélnénk.”",
+       "Magadnak: „A nehézség nem jelenti, hogy vége, de azt sem, hogy nem kell vele foglalkozni.”",
+       "Vita után: „Szeretnék visszatérni a beszélgetésre, amikor megnyugodtunk.”"
+      ]
+     }
+    ],
+    "words": 35
+   },
+   {
+    "h": "Gyakorlatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Ha egy feladat vitát vagy erős feszültséget szülne, tedd félre, és kérd ki egy bizalmasod vagy egy szakember véleményét."
+     },
+     {
+      "k": "h3",
+      "t": "1. Három jó, három nehéz"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a kapcsolat két oldalának külön látása. *Időigény:* tizenöt perc. Jegyezz le három jó és három nehéz dolgot, és nézd meg, melyik lista hosszabb."
+     },
+     {
+      "k": "h3",
+      "t": "2. Heti beszélgetés"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a kapcsolat ápolása a teendőkön túl. *Időigény:* harminc perc hetente. Beszéljétek meg, mi esett jól, és mi hiányzott a héten."
+     },
+     {
+      "k": "h3",
+      "t": "3. Egy kérés"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a kimondatlan igény kimondása. *Időigény:* öt perc. Fogalmazz meg egy konkrét, teljesíthető kérést a párodnak."
+     },
+     {
+      "k": "h3",
+      "t": "4. Közös élmény"
+     },
+     {
+      "k": "p",
+      "t": "*Mire jó:* a pozitív kapcsolat erősítésére. *Mennyi:* egy este. Tervezzetek be valamit, amit mindketten vártok."
+     }
+    ],
+    "words": 109
+   },
+   {
+    "h": "Mikor érdemes segítséget kérni?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Ha a kapcsolat tartósan szorongást, lehangoltságot vagy alvászavart okoz, vagy már nem tudtok egymással beszélni, keress pszichológust vagy pár- és családterapeutát. Ha félsz a partneredtől, mert bántalmaz, fenyeget vagy kontrollál, a biztonságod az első: keress bizalmas személyt vagy segítő szakembert. Beszélgetni bármikor tudsz: a 116-123 a Lelki Elsősegély Telefonszolgálat száma. Ha az életed közvetlen veszélyben van, hívd a 112-t."
+     }
+    ],
+    "words": 59
+   },
+   {
+    "h": "Szakirodalom és korlátok",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A CSI alapcikke Funk és Rogge (2007); a megbízhatóságot Graham és mtsai (2011) vizsgálták, a pozitív és negatív minőség szétválasztását Rogge és mtsai (2017) javasolták. A kapcsolati minőség és a testi egészség összefüggését Robles és mtsai (2014) metaanalízise (126 cikk) mutatta ki, kis hatásmérettel, a házassági elégedetlenség és a depressziós epizód közti kapcsolatot Whisman és Bruce (1999) követéses vizsgálata. A CSI-4 tételeit és válaszfokozatait Jitaru és mtsai (2022), a 0–21 pontozást Smith és mtsai (2023) nyílt hozzáférésű közleménye alapján ellenőriztem.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Nem ellenőriztem a magyar változat érvényességét, az alapcikk szövegét és a közölt határértéket. A kapcsolati minőség és az egészség közötti összefüggések többnyire korrelációk, oksági irányt nem bizonyítanak."
+     }
+    ],
+    "words": 107
    }
   ]
  },
@@ -59103,6 +59455,1433 @@ export const chapters={
      }
     ],
     "words": 97
+   }
+  ]
+ },
+ "mspss.FA": {
+  "id": "mspss.FA",
+  "title": "Család (MSPSS alskála)",
+  "instrument": "mspss",
+  "tier": "B",
+  "status": "mintafejezet",
+  "review": "nincs",
+  "updated": "2026-12-16",
+  "sources": [
+   "zimet1988",
+   "zimet1990",
+   "canty2000",
+   "gariepy2016",
+   "rueger2016",
+   "cohen1985",
+   "mspssItems",
+   "mspssScale"
+  ],
+  "related": [
+   "mspss.total",
+   "mspss.SO",
+   "mspss.FR",
+   "ecr.avd",
+   "ysq.ed"
+  ],
+  "sections": [
+   {
+    "h": "Röviden",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Vasárnapi ebédnél a család minden gyakorlati ügyben összefog: ki viszi el az autót, ki hozza a gyógyszert. Amikor viszont kérdeznének, hogy valójában hogy vagy, valahogy mindig lejár az idő.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A „család” alskála négy állításból áll: igyekszik-e a családod segíteni neked, megkapod-e tőle az érzelmi támaszt, beszélhetsz-e vele a gondjaidról, és számíthatsz-e rá döntéseknél. A skála hétfokozatú, a pontszám a négy válasz számtani közepe. A „család” azt jelenti, amit te annak tartasz: vér szerinti, választott vagy befogadó család is lehet.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Az alskála a te érzékelésedet rögzíti a családi támogatásról; a család tényleges szándéka vagy tette más kérdés, és a kettő ugyanabban a helyzetben is eltérhet.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Az eredmény így a gyakorlati és az érzelmi segítség együttes érzetét mutatja. Lehet, hogy az egyik megvan, a másik hiányzik, és ez a négy tételből külön is kiolvasható.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Melyik családtagodnak mondanád el először, ha egy napra szükséged lenne valakire?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 143
+   },
+   {
+    "h": "Mit mér a skála, és mit nem",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A skála eredeti leírása (Zimet és mtsai, 1988) három forrást különít el, a család köztük az egyik. Későbbi, több mintán végzett elemzések a tételek hármas tagolását támasztották alá (Zimet és mtsai, 1990). Egy serdülőkön végzett vizsgálatban a család alskála a családi törődést mérő skálával is összefüggött, ami a tartalmi érvényességét támogatta (Canty-Mitchell és Zimet, 2000)."
+     },
+     {
+      "k": "p",
+      "t": "A családnak szánt négy tétel kétféle támogatásról szól: gyakorlati és érzelmi segítségről, valamint arról, hogy beszélhetsz-e a nehézségeidről. Arról nem szól, mennyire vagy kiegyensúlyozott a családoddal, mennyire nyomaszt valamelyik elvárás, vagy van-e kapcsolat, amelyből eleve nem kérsz semmit. Magyar validálású változatot nem ismerek, sávhatár az eredeti szövegből nem volt ellenőrizhető."
+     }
+    ],
+    "words": 105
+   },
+   {
+    "h": "Hogyan működik",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A társas támogatás gyermek- és serdülőkorban elsősorban a szülőktől számít. Gariépy és mtsai (2016) szisztematikus áttekintése szerint a szülői támogatás a legfontosabb a depresszió elleni védelemben ebben az életszakaszban, a felnőttek viszont inkább a házastársra támaszkodtak, aztán a családra. Rueger és mtsai (2016) metaanalízise szerint a gyermekek és serdülők észlelt támogatása és depressziós tünetei között közepesen gyenge összefüggés van (r = 0,26); a támogatás forrásai szerint eltérő mintázatot találtak.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "A stresszpuffer-modell szerint a támogatás főleg akkor véd, ha nagy a terhelés (Cohen és Wills, 1985). Egy egyetemistákon végzett vizsgálat ezt részben megerősítette: a támogatás csak a nagy életstresszt átélőknél járt együtt a depresszióval (Dahlem és mtsai, 1991).",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "A családi támogatás különleges abban, hogy kiválasztani nem lehet: akit kaptál, azzal kell kezdened valamit. Ez magyarázza, miért lehet egyszerre jelen a ragaszkodás és a távolság.",
+      "layer": "magyarázat"
+     }
+    ],
+    "words": 132
+   },
+   {
+    "h": "Honnan alakulhat ki",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az egyik útvonal a családi kommunikáció mintázata: ha otthon a nehéz érzésekről nem esett szó, a felnőtt kapcsolatban is nehezebb ezt bevezetni. A másik a családi szerepek rögzülése: akit mindig az erősnek tartottak, annak nehéz gyengeséget mutatni. A harmadik a mai élethelyzet: távolság, vita, betegség vagy váltás átrendezheti a családi kapcsolatot.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Ezek lehetséges útvonalak, nem diagnózisok. Mindegyik kapcsolat más, és ugyanabban a családban a testvérek is eltérő tapasztalatot szerezhetnek.",
+      "layer": "magyarázat"
+     }
+    ],
+    "words": 69
+   },
+   {
+    "h": "Kielégítetlen szükségletek és belső konfliktus",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az alapvető szükséglet az elfogadás és a biztonság érzete. Ezen belül sokszor az feszít, hogy szeretnéd, ha a család ismerne, ugyanakkor tartasz tőle, hogy az őszinte beszélgetés vitát, aggodalmat vagy ítéletet vált ki."
+     }
+    ],
+    "words": 33
+   },
+   {
+    "h": "Tipikus automatikus gondolatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "„Úgysem értenék meg.”",
+       "„Nem akarom, hogy aggódjanak értem.”",
+       "„Ők mindent jobban tudnak.”",
+       "„Ha elmondom, még rosszabb lesz.”"
+      ]
+     }
+    ],
+    "words": 17
+   },
+   {
+    "h": "Aktiváló helyzetek és fenntartó körök",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Családi ünnepek, kérdések a munkáról vagy a párkapcsolatról, vagy egy döntés, amelyhez a család véleménye nem mindegy. Egy lehetséges kör: hallgatsz arról, mi van veled, a család találgat, a kérdései átlépik a határaidat, te pedig még inkább bezárkózol."
+     }
+    ],
+    "words": 38
+   },
+   {
+    "h": "Életterületek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Párkapcsolat:** a család véleménye a párod megítélésében is megjelenhet. **Munka:** családi elvárások formálhatják a pályaválasztást vagy a munkaszokásokat. **Barátság:** a család mellett a barátok gyakran más támogatási formát nyújtanak. **Egészség:** betegségnél a családi gondoskodás és a független döntés egyensúlya fontos lehet."
+     }
+    ],
+    "words": 41
+   },
+   {
+    "h": "Erősségek és vakfoltok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Magas átlagnál a család erőforrás: segít a gyakorlati és az érzelmi nehézségekben is. A vakfolt, hogy a támogatás néha irányítást is jelenthet, és nehéz megkülönböztetni a gondoskodást a beavatkozástól. Alacsonyabb átlagnál erősség lehet a függetlenség vagy az önálló út; a vakfolt, hogy a családi hiány miatti fájdalom észrevétlenül maradhat."
+     },
+     {
+      "k": "p",
+      "t": "A család alskála négy állítása azt kérdezi, mennyire érzed a családodtól kapott segítséget elérhetőnek: a gyakorlati támogatást, az érzelmi segítséget, a döntésekben való számíthatóságot és azt, hogy otthon beszélhetsz-e a problémáidról. Fontos, hogy ez a saját tapasztalatod arról, mi áll rendelkezésre, nem a család tényleges teljesítménye. Lehet, hogy valaki mellett a rokonok sokat tesznek, ő mégis keveset érzékel belőle, és fordítva.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Ki tartozik nálad a „család” körébe, és változott-e ez az elmúlt években, például költözés, válás vagy veszteség miatt?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 128
+   },
+   {
+    "h": "Megkülönböztetés",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Család és jelentős másik.** Ha a családtag egyben a legközelebbi ember, a két alskála átfedhet. **Család és kötődési elkerülés.** Az ECR-R elkerülési dimenziója a közelségtől való távolságtartásodat írja le, a családi támogatás pedig azt, mennyire érzed hozzáférhetőnek a családod. **Támogatás és bántalmazó család.** Ha a családban bántalmazás, megfélemlítés vagy kontroll jelen volt vagy van, a „támogatás” kérdése más súlyt kap; ebben a helyzetben biztonságos szakember segít."
+     }
+    ],
+    "words": 66
+   },
+   {
+    "h": "Alacsony, közepes és magas pontszám",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A három leírás csupán az 1–7 tartomány szokásos felosztására épül; nem közölt vagy kutatásból átvett sávhatár."
+     },
+     {
+      "k": "p",
+      "t": "**Alacsonyabb átlag:** a családod most kevéssé tűnik elérhető támasznak. Ennek oka lehet távolság, vita, hiány vagy más tapasztalat. **Közepes átlag:** a támogatás helyzetfüggő, némely témában számíthatsz rá, másokban nem. **Magasabb átlag:** a családodra szívesen számítasz. Ez nem jelenti, hogy minden kérdésben egyetértetek."
+     }
+    ],
+    "words": 58
+   },
+   {
+    "h": "Esetek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az alábbi három szereplő kitalált: Zsófi, Gábor és Ilona más-más családi helyzetben él."
+     },
+     {
+      "k": "h3",
+      "t": "Zsófi, 19 éves, első éves egyetemista"
+     },
+     {
+      "k": "p",
+      "t": "Zsófi átlaga 6,3. A szülei mindenben segítenek, de a döntéseihez is kérik a beleszólást."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Minden jó, csak egyszer jó lenne magam eldönteni.”",
+       "„Miben szeretnél önálló lenni, és miben kérnél továbbra is segítséget?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Magas támogatás mellett is lehet szükséglet az önállóságra.",
+      "layer": "példa"
+     },
+     {
+      "k": "h3",
+      "t": "Gábor, 38 éves, két gyerek apja"
+     },
+     {
+      "k": "p",
+      "t": "Gábor átlaga 2,0. A családjával évek óta nem beszél a munkájáról, mert kritikát vár."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Mindig megmondják, mit rontottam el.”",
+       "„Mi lenne, ha egy kis jó hírrel kezdenéd?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Az alacsony átlag mögött lehet sok hiány, de kialakulhat egy szokás is, amely megváltoztatható.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "h3",
+      "t": "Ilona, 55 éves, szülőjét ápoló lány"
+     },
+     {
+      "k": "p",
+      "t": "Ilona átlaga 4,4. Ő gondoskodik az édesanyjáról, miközben a testvérei ritkán segítenek."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Ők nem látják, mennyit teszek.”",
+       "„Mit kérnél tőlük konkrétan a következő hétre?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Melyik feladatot adnád át, ha egy testvéred vállalná?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 144
+   },
+   {
+    "h": "Kommunikációs példák",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "Családtagnak: „Fontos nekem a beszélgetésünk, de ma elég, ha csak végighallgatsz.”",
+       "Magadnak: „Elmondhatom, mi van velem, akkor is, ha nem érti meg elsőre.”",
+       "Határnál: „Köszönöm, hogy aggódsz, de ebben a kérdésben a saját döntésemet szeretném meghozni.”"
+      ]
+     }
+    ],
+    "words": 36
+   },
+   {
+    "h": "Gyakorlatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Ha egy családi téma túl nehéz, félbehagyhatod a gyakorlatot, és beszélhetsz egy bizalmas emberrel."
+     },
+     {
+      "k": "h3",
+      "t": "1. Egy témás beszélgetés"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a családi beszélgetés kimozdítása a gyakorlati ügyekből. *Időigény:* húsz perc. Válassz egy családtagot és egy témát, ami nem a teendőkről szól."
+     },
+     {
+      "k": "h3",
+      "t": "2. Támogatás-lista"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* látni, mi jön tőlük. *Időigény:* tizenöt perc. Írd le, ki mit ad: gyakorlati segítséget, meghallgatást, tanácsot, biztonságot."
+     },
+     {
+      "k": "h3",
+      "t": "3. Egy határ"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a gondoskodás és az önállóság egyensúlya. *Időigény:* öt perc. Találj ki egy mondatot, amellyel jelzed, melyik döntést szeretnéd te meghozni."
+     },
+     {
+      "k": "h3",
+      "t": "4. Kicsi hála"
+     },
+     {
+      "k": "p",
+      "t": "*Mire jó:* a meglévő kapcsolat észrevételére. *Mennyi:* tíz perc. Jegyezz fel valamit, amit a családod tett érted, és amiről még nem mondtad, hogy jólesett."
+     }
+    ],
+    "words": 111
+   },
+   {
+    "h": "Mikor érdemes segítséget kérni?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Ha a családi helyzet tartós szorongást, kimerültséget vagy visszahúzódást okoz, vagy nem érzed magad biztonságban, keress pszichológust, háziorvost vagy más szakembert. Ha a családban fenyegetést vagy bántalmazást élsz át, a biztonságod az első. Beszélgetni bármikor tudsz: a 116-123 a Lelki Elsősegély Telefonszolgálat száma. Ha az életed vagy a testi épséged közvetlen veszélyben van, hívd a 112-t."
+     }
+    ],
+    "words": 56
+   },
+   {
+    "h": "Szakirodalom és korlátok",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az MSPSS alapját Zimet és mtsai (1988) tették le; a háromalskálás szerkezetet több életkori csoportban is megerősítették (Zimet és mtsai, 1990; Canty-Mitchell és Zimet, 2000). A támogatás forrásairól Gariépy és mtsai (2016), a gyermek- és serdülőkori depresszióval való összefüggésről Rueger és mtsai (2016) írt összefoglalót; a stresszpuffer-modellt Cohen és Wills (1985) vezette be. A tételek angol szövege és az alskála-besorolás forrása: Goulart és mtsai (2026), a válaszfokozatoké Hayat és mtsai (2026).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Ellenőrizetlen maradt a magyar változat érvényessége, az eredeti cikk teljes szövege és minden sávhatár. Az eredmény leíró, nem diagnózis."
+     }
+    ],
+    "words": 90
+   }
+  ]
+ },
+ "mspss.FR": {
+  "id": "mspss.FR",
+  "title": "Barátok (MSPSS alskála)",
+  "instrument": "mspss",
+  "tier": "B",
+  "status": "mintafejezet",
+  "review": "nincs",
+  "updated": "2026-12-16",
+  "sources": [
+   "zimet1988",
+   "zimet1990",
+   "dahlem1991",
+   "lakey2011",
+   "holtlunstad2010",
+   "uchino2009",
+   "mspssItems",
+   "mspssScale"
+  ],
+  "related": [
+   "mspss.total",
+   "mspss.SO",
+   "mspss.FA",
+   "ucla.total",
+   "bfne.total"
+  ],
+  "sections": [
+   {
+    "h": "Röviden",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Jó híred van, és egyből három barátodnak is írsz róla, mindenki visszaír. Amikor viszont egy hónapja nyomaszt valami, ugyanezeknek a barátoknak csak annyit mondasz, hogy minden rendben.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A „barátok” alskála négy állításból áll: tényleg igyekeznek-e a barátaid segíteni, számíthatsz-e rájuk, ha rosszra fordulnak a dolgok, elmondhatod-e nekik, ami jó, és ami fáj, és beszélhetsz-e velük a gondjaidról. A válaszok egytől hétig mennek, az eredmény négy válasz egyszerű átlaga. A „barát” bármilyen nem családi, nem párkapcsolati közeli ember lehet.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "A skála a barátsággal kapcsolatos észlelt támogatásodat rögzíti. Azt nem mutatja meg, hányan vannak a barátaid, milyen gyakran találkoztok, és te mit adsz nekik. Egy-két bizalmas barát és egy tágabb baráti kör egyaránt adhat magas vagy alacsony pontszámot.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Melyik barátodnak merted utoljára elmondani valamit, amiről azt gondoltad, hogy nem tűnik nagy dolognak?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 130
+   },
+   {
+    "h": "Mit mér a skála, és mit nem",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az MSPSS-t Zimet és mtsai (1988) dolgozták ki, és három forrásra bontották a támogatást, köztük a barátokéra. A későbbi mintákon kiderült, hogy a tételek stabilan három csoportra oszlanak (Zimet és mtsai, 1990), egy egyetemistákon végzett vizsgálat ráadásul nem talált jelet arra, hogy a válaszokat a társas kívánatosság torzítaná (Dahlem és mtsai, 1991)."
+     },
+     {
+      "k": "p",
+      "t": "A barátok alskála a megbízhatóságról és a megoszthatóságról szól. Nem méri a barátságok számát, mélységét vagy tartósságát, az online és az élő kapcsolatot nem választja szét. Nem tudom, hogy létezik-e magyar mintán validált változat; sávhatárt az eredeti szövegből nem tudtam ellenőrizni, ezért ilyet nem alkalmazunk."
+     }
+    ],
+    "words": 97
+   },
+   {
+    "h": "Hogyan működik",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A társas kapcsolatok és az egészség összefüggéséről szóló metaanalízis 148 vizsgálat, több mint 308 ezer résztvevő adatai alapján szerint az erősebb társas kapcsolatokkal élők túlélési esélye 50%-kal nagyobb (esélyhányados 1,50). A legerősebb összefüggés az összetett társas beágyazottsági mérőkhöz tartozott, és ez nem azonos az MSPSS-sel, amely az észlelt támogatást kérdezi (Holt-Lunstad és mtsai, 2010).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Lakey és Orehek (2011) elmélete szerint a barátok szabályozó hatása a hétköznapi együttlétekben is megjelenhet: egy közös séta, egy vicc vagy egy mindennapi beszélgetés is rendezheti a hangulatot, anélkül hogy a nehézségről szólna. Eszerint a „számíthatok rájuk” érzés nem kizárólag a megoldott problémákból épül.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Uchino (2009) szerint külön érdemes kezelni, mit érzékelsz támogatásnak, és mit kapsz ténylegesen: eltérő előzményeik és mechanizmusaik lehetnek. Ezért a magas barátpontszám nem jelenti automatikusan, hogy sok segítséget kaptál is.",
+      "layer": "magyarázat"
+     }
+    ],
+    "words": 128
+   },
+   {
+    "h": "Honnan alakulhat ki",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az egyik útvonal a barátságok építési módja: kinek volt könnyű kezdeményezni gyerekkorban és serdülőkorban, és mit tanultál arról, mekkora a kockázata az őszinteségnek. A második az élethelyzet: költözés, gyerekvállalás, munkaváltás vagy betegség átrendezheti a baráti kört. A harmadik a mérce: ha a baráttól tökéletes elérhetőséget várunk, könnyen csalódunk.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Ezek lehetséges utak, nem mindenkire érvényes magyarázatok. Egy barátság hiányának oka lehet külső körülmény is, nem csak belső szokás.",
+      "layer": "magyarázat"
+     }
+    ],
+    "words": 67
+   },
+   {
+    "h": "Kielégítetlen szükségletek és belső konfliktus",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A szükséglet a hovatartozás és a megértés, vagyis hogy olyan emberek vegyenek körül, akik előtt nem kell szerepet játszani. A konfliktus sokszor az, hogy közelebb szeretnél kerülni, miközben félsz az elutasítástól, a megítélésétől vagy attól, hogy terhelő leszel."
+     }
+    ],
+    "words": 38
+   },
+   {
+    "h": "Tipikus automatikus gondolatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "„Mindenkinek megvan a saját élete.”",
+       "„Ha írok, csak zavarni fogom.”",
+       "„Mindig én keresem meg őket.”",
+       "„Ők nem értenék meg, mi ez nekem.”"
+      ]
+     }
+    ],
+    "words": 22
+   },
+   {
+    "h": "Aktiváló helyzetek és fenntartó körök",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Egy sikeres vagy kudarcos esemény után, születésnapon, hosszabb közös szünet után, vagy amikor valakinek segítség kellene. A fenntartó kör: ritkábban írsz, a barátok kevesebbet tudnak rólad, a kapcsolatok felszínesebbek lesznek, és ezt megerősítésnek veszed arra, hogy nincs kire számítani."
+     }
+    ],
+    "words": 39
+   },
+   {
+    "h": "Életterületek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Párkapcsolat:** a barátok külön támogatást adhatnak a párkapcsolat mellett, főleg konfliktusnál. **Munka:** a munkahelyi barátság segít, de nehéz is lehet, ha a téma a munkáról szól. **Család:** a barátok gyakran kiegészítik a családi támogatást. **Közösség:** csoportok, sport vagy hobbi barátságot is hozhat, amit az MSPSS nem különböztet meg a többitől."
+     }
+    ],
+    "words": 50
+   },
+   {
+    "h": "Erősségek és vakfoltok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Magas átlagnál a barátok erőforrást jelentenek, és a közös idő önmagában is jót tehet. A vakfolt, hogy az elégedettség mögött lehet felszínesség: mindenkivel jóban vagy, de senkivel nem mélyen. Alacsonyabb átlagnál erősség a függetlenség és a magabiztos egyedüllét; a vakfolt, hogy észrevétlenül kihagyhatod azokat a kapcsolatokat, amelyek mélyülhetnének."
+     },
+     {
+      "k": "p",
+      "t": "A barátok alskála négy állítása a baráti kör felől érkező támogatásról szól: a segítségről, az érzelmi támaszról, a bajban való számíthatóságról és arról, hogy a barátokkal meg lehet-e beszélni a gondokat. Ez a szám a saját észleleted, nem a barátságaid értékelése. Aki sok emberrel tartja a kapcsolatot, az is érezheti úgy, hogy nincs, akire számíthat, és aki kevesekkel, az is érezheti elégnek.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Kik azok a barátaid, akikhez a legkönnyebb fordulnod egy rossz nap után, és mikor kerestél meg valakit utoljára ilyen céllal?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 130
+   },
+   {
+    "h": "Megkülönböztetés",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Barátok és barátok száma.** Az MSPSS nem a kapcsolatok mennyiségét számolja. **Barátok és szociális szorongás.** A BFNE-II az ítélettől való félelmet méri; ez gátolhatja a nyílást, de nem azonos a támogatás észlelésével. **Barátok és magány.** A hiányérzetet az UCLA-3 kérdezi; baráti támogatás mellett is lehet magányos valaki, főleg ha egy fontos kapcsolat nincs jelen."
+     }
+    ],
+    "words": 54
+   },
+   {
+    "h": "Alacsony, közepes és magas pontszám",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A három leírás a hétfokozatú skála egyenlő harmadaihoz kötődik. Ez saját, tájékozódó felosztás, nem irodalmi határérték."
+     },
+     {
+      "k": "p",
+      "t": "**Alacsonyabb átlag:** a barátaidra most kevéssé érzed, hogy számíthatsz, vagy kevés ilyen kapcsolatod van. **Közepes átlag:** van, akire számíthatsz, de nem minden helyzetben vagy nem mindenkire. **Magasabb átlag:** a barátaidra támaszkodhatsz, és a nehézségeidet is meg tudod osztani velük."
+     }
+    ],
+    "words": 55
+   },
+   {
+    "h": "Esetek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Réka, Péter és Ági kitalált alakok, akik más-más életszakaszban vannak."
+     },
+     {
+      "k": "h3",
+      "t": "Réka, 31 éves, nemrég anyává lett"
+     },
+     {
+      "k": "p",
+      "t": "Réka átlaga 3,0. A gyerek születése óta a barátai ritkábban jelentkeznek, és ő sem mer terhelni senkit."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Biztosan ők is fáradtak, nem akarom még én is nyaggatni őket.”",
+       "„Mi lenne a legkisebb dolog, amiben egyik barátod segíthetne?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Az élethelyzet-váltás átrendezi a baráti kört, és ez nem a barátság értékéről szól.",
+      "layer": "példa"
+     },
+     {
+      "k": "h3",
+      "t": "Péter, 47 éves, vállalkozó"
+     },
+     {
+      "k": "p",
+      "t": "Péter átlaga 6,5. Sok barátja van, de a munkahelyi nehézségeiről senkinek nem beszél."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Velük inkább nevetni szoktam.”",
+       "„Van olyan barátod, aki előtt komoly dolgokról is lehetne beszélni?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "A magas pontszám jelezheti a barátok elérhetőségét, ugyanakkor nem mutatja meg, mennyire mélyek ezek a kapcsolatok.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "h3",
+      "t": "Ági, 22 éves, külföldi ösztöndíjas"
+     },
+     {
+      "k": "p",
+      "t": "Ági átlaga 4,0. Az új környezetben sok ismerőse van, de a régi barátaival ritkán találkozik."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Kedvesek velem, de nem ismernek.”",
+       "„Mi hiányzik a régi barátságokból, ami az újakból még nincs meg?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Mit tudnál a régi baráttal megosztani akár egy rövid üzenetben?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 159
+   },
+   {
+    "h": "Kommunikációs példák",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "Barátnak: „Hiányzik a hangod. Beszélhetnénk a héten egy kicsit?”",
+       "Magadnak: „Az őszinteség kockázat, de a barátság akkor mélyül, ha engedjük.”",
+       "Ha ritkán jelentkezik: „Örülnék, ha gyakrabban beszélnénk. Neked mi lenne jó ritmus?”"
+      ]
+     }
+    ],
+    "words": 32
+   },
+   {
+    "h": "Gyakorlatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Ha egy feladat inkább elbúsít, hagyd félbe, és fordulj valakihez."
+     },
+     {
+      "k": "h3",
+      "t": "1. A barát-kör"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* felmérni, kik tartoznak a baráti körbe. *Időigény:* negyed óra. Rajzolj koncentrikus köröket három szinttel: akikkel mindent, akikkel sok mindent, és akikkel keveset osztasz meg."
+     },
+     {
+      "k": "h3",
+      "t": "2. A korábban elmaradt üzenet"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a kezdeményezés gyakorlása. *Időigény:* öt perc. Küldj pár sort valakinek, akivel régen beszéltél."
+     },
+     {
+      "k": "h3",
+      "t": "3. Rendszeres találkozó"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a kapcsolat állandósítása. *Időigény:* havonta egyszer. Állíts be egy visszatérő időpontot egy baráttal."
+     },
+     {
+      "k": "h3",
+      "t": "4. Az őszinte mondat"
+     },
+     {
+      "k": "p",
+      "t": "*Mire jó:* a mélyülés megpróbálására. *Mennyi:* tíz perc. Mondj el egy barátnak egy valódi, nem könnyű dolgot a mai napodról."
+     }
+    ],
+    "words": 98
+   },
+   {
+    "h": "Mikor érdemes segítséget kérni?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Ha a barátok hiánya vagy a visszahúzódás hetek óta kedvetlenséget, alvászavart vagy étvágyváltozást okoz, javasolt háziorvossal vagy pszichológussal is beszélned. Ha nincs kire számítanod, és úgy érzed, nincs értelme tovább, nem vagy egyedül: a 116-123 a Lelki Elsősegély Telefonszolgálat száma. Ha az életed közvetlen veszélyben van, hívd a 112-t."
+     }
+    ],
+    "words": 49
+   },
+   {
+    "h": "Szakirodalom és korlátok",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A barátok alskála hátterét a skála alapcikke és két követő vizsgálat adja (Zimet és mtsai, 1988, 1990; Dahlem és mtsai, 1991). A társas kapcsolatok és a halálozás összefüggését Holt-Lunstad és mtsai (2010) metaanalízise mutatja be. Az észlelt és a kapott segítség szétválasztását Uchino (2009) javasolja, a mindennapi együttlétek hatását pedig Lakey és Orehek (2011) elmélete magyarázza. A tételek angol szövege Goulart és mtsai (2026) táblázatából, a válaszfokozatok Hayat és mtsai (2026) leírásából egyeztetett.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Nem tudtam ellenőrizni a magyar fordítás érvényességét, az alapcikk szövegét és a sávhatárokat. Az eredmény nem diagnózis, és nem helyettesíti a beszélgetést."
+     }
+    ],
+    "words": 95
+   }
+  ]
+ },
+ "mspss.SO": {
+  "id": "mspss.SO",
+  "title": "Jelentős másik (MSPSS alskála)",
+  "instrument": "mspss",
+  "tier": "B",
+  "status": "mintafejezet",
+  "review": "nincs",
+  "updated": "2026-12-16",
+  "sources": [
+   "zimet1988",
+   "zimet1990",
+   "dahlem1991",
+   "uchino2009",
+   "lakey2011",
+   "gariepy2016",
+   "mspssItems",
+   "mspssScale"
+  ],
+  "related": [
+   "mspss.total",
+   "mspss.FA",
+   "mspss.FR",
+   "ucla.total",
+   "ecr.anx"
+  ],
+  "sections": [
+   {
+    "h": "Röviden",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Egy nehéz nap végén kinyitod a telefonod, és végiggörgeted a névsort. Sok név van benne, de egyiket sem érzed úgy, hogy most éppen neki lehetne elmondani, mi történt.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Az MSPSS „jelentős másik” alskálája négy állításból áll: van-e valaki, aki ott van, amikor szükséged van rá, akivel megoszthatod az örömöt és a bánatot, aki vigaszt ad, és akit érdekelnek az érzéseid. A válaszok egytől hétig terjednek, az eredmény a négy átlaga. Az állítások nem mondják meg, ki ez az ember: lehet társ, barát, rokon vagy mentor.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "A skála az észlelt segítséget méri: azt, mit hiszel, mire számíthatsz, nem azt, mennyit kaptál ténylegesen. Ez a különbség azért fontos, mert két ember ugyanabból a kapcsolatból eltérő támogatást érezhet ki.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Kire gondolsz, amikor azt olvasod, hogy „különleges ember”, és tudja-e ő, hogy te így gondolsz rá?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 132
+   },
+   {
+    "h": "Mit mér a skála, és mit nem",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A skálát Zimet és mtsai (1988) fejlesztették ki az észlelt társas támogatás három forrásának megkülönböztetésére. A jelentős másik alskála tételei a közelségről szólnak: elérhetőség, megosztás, vigasz és az érzések iránti figyelem. Egy későbbi vizsgálatban terhes nők, Európában élő serdülők és gyermekorvos-rezidensek adataival is megerősítették a háromalskálás szerkezetet, és a család és a jelentős másik alskála érvényességére különösen erős bizonyítékot találtak (Zimet és mtsai, 1990)."
+     },
+     {
+      "k": "p",
+      "t": "A mérőszám az észlelést rögzíti, nem a ténylegesen kapott segítséget, és nem is a kapcsolat minőségét. Ha ugyanazt a személyt a „család” és a „jelentős másik” kérdéseknél is magad előtt látod, a két alskála pontszáma együtt mozoghat. Magyar nyelvű validálásról nem tudok, és az eredeti közleményből sávhatárt sem tudtam ellenőrizni, ezért az app nem sorol sávba."
+     }
+    ],
+    "words": 120
+   },
+   {
+    "h": "Hogyan működik",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A társas támogatás kutatói megkülönböztetik az észlelt és a ténylegesen kapott támogatást. Uchino (2009) szerint a kettő eltérő előzményekből és eltérő mechanizmusokból következik, ezért érdemes külön kezelni őket. Az MSPSS az előbbit méri.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Lakey és Orehek (2011) relációs szabályozás elmélete szerint a támogatás jótékony hatása nem csak abból ered, hogy valaki megoldást ad a gondra. Sokat számíthatnak a hétköznapi beszélgetések és közös tevékenységek is, amelyek rendezik a hangulatot és a gondolatokat. Ha ez igaz, a „különleges ember” leginkább az a személy, aki mellett a hétköznapi percek is szabályozó hatásúak.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Lehetséges, hogy a támogatás észlelése a múltbeli tapasztalatokra is épül: ha korábban komolyan vették a kéréseidet, könnyebben feltételezed ugyanezt a következő helyzetben. Ez magyarázat, nem bizonyított mechanizmus rád nézve.",
+      "layer": "magyarázat"
+     }
+    ],
+    "words": 118
+   },
+   {
+    "h": "Honnan alakulhat ki",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az első lehetséges útvonal a korábbi kapcsolatokból tanult elvárás: kinek mi sikerült kérni, és mit kaptál rá. A másik a mostani élethelyzet: költözés, szakítás, gyász vagy munkahelyváltás után az addigi „különleges ember” kikerülhet a mindennapjaidból. A harmadik a megosztás szokása: aki ritkán beszél a belső dolgairól, annak ritkán lesz alkalma megtapasztalni, hogy valaki figyel rá.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Egy szisztematikus áttekintés szerint a depresszió elleni védelemmel összefüggő támogatási források életszakaszonként változtak: a felnőttek és az idősebbek inkább a házastársra támaszkodtak, majd a családra, végül a barátokra (Gariépy és mtsai, 2016). A szerzők a mérési módszerek sokféleségét és az ok-okozati irány bizonytalanságát is jelzik.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Egy kapcsolat hiánya nem jelenti, hogy neked kellene máshogy működnöd. A hiány lehet élethelyzeti, és lehet egy olyan kapcsolati szokás is, amelyet meg lehet változtatni.",
+      "layer": "magyarázat"
+     }
+    ],
+    "words": 125
+   },
+   {
+    "h": "Kielégítetlen szükségletek és belső konfliktus",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az alapszükséglet az, hogy legyen valaki, aki rád figyel, és akinek te is fontos vagy. A konfliktus sokszor ott van, hogy közel szeretnél engedni valakit, ugyanakkor tartasz tőle, hogy teher leszel, vagy a kérésed visszautasításba ütközik."
+     }
+    ],
+    "words": 36
+   },
+   {
+    "h": "Tipikus automatikus gondolatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "„Nem akarom megterhelni vele.”",
+       "„Ha számítanék neki, magától megkérdezné.”",
+       "„Nincs olyan ember, akinek mindent el lehetne mondani.”",
+       "„Majd megoldom egyedül, mint mindig.”"
+      ]
+     }
+    ],
+    "words": 22
+   },
+   {
+    "h": "Aktiváló helyzetek és fenntartó körök",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Estéken, hétvégéken, betegség idején, kudarc után és nagy öröm pillanatában is előjöhet az, hogy nincs kinek elmondani. A fenntartó kör: nem mondod el, a másik nem tud róla, ezért nem is kérdez, te pedig a kérdés hiányából az érdektelenségére következtetsz."
+     }
+    ],
+    "words": 40
+   },
+   {
+    "h": "Életterületek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Párkapcsolat:** a jelentős másik nem kell, hogy párkapcsolati partner legyen, de gyakran az. **Barátság:** egy bizalmas barát betöltheti ezt a szerepet. **Munka:** egy mentor vagy kolléga is lehet olyan személy, aki az érzéseidre is figyel. **Család:** a családtag is jelentős másik lehet, de az MSPSS külön kérdezi a családot."
+     }
+    ],
+    "words": 49
+   },
+   {
+    "h": "Erősségek és vakfoltok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Ha a pontszámod magas, van egy ember, akire kiemelten számíthatsz, és ez erőforrás lehet nehéz időkben. A vakfolt az, hogy minden támaszt egy emberre építeni kockázatos: ha az ő élethelyzete változik, a támogatásod is megingathat. Alacsony pontszámnál az erősség lehet a függetlenség és az önállóság; a vakfolt a magány csendes vállalása."
+     }
+    ],
+    "words": 51
+   },
+   {
+    "h": "Megkülönböztetés",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Jelentős másik és család.** Ha ugyanaz az ember tölti be mindkettőt, az alskálák nem függetlenek. **Támogatás és kötődési szorongás.** Az ECR-R szorongás skálája azt mutatja, mennyire tartasz az elhagyástól; az MSPSS azt, mennyire érzed elérhetőnek a támaszt. **Támogatás és magányosság.** Az UCLA-3 a hiányérzetet méri, az MSPSS a rendelkezésre állást, így a két eredmény eltérhet egymástól."
+     }
+    ],
+    "words": 56
+   },
+   {
+    "h": "Alacsony, közepes és magas pontszám",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az alábbi három leírás a lehetséges 1–7 tartomány harmadain alapul. Ez az app saját tájékozódó beosztása, nem publikált határérték."
+     },
+     {
+      "k": "p",
+      "t": "**Alacsonyabb átlag:** most nem érzed, hogy lenne egy igazán közeli, számíthatónak érzett ember. Ez nem ítélet, csak információ a kapcsolataidról. **Közepes átlag:** van valaki, de nem minden helyzetben érzed biztosnak. **Magasabb átlag:** van egy ember, akire úgy érzed, hogy bajban is számíthatsz. A pontszám önmagában azt nem mondja meg, mennyire kölcsönös ez."
+     }
+    ],
+    "words": 71
+   },
+   {
+    "h": "Esetek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Dóra, Márton és Katalin kitalált szereplők, különböző élethelyzetekben."
+     },
+     {
+      "k": "h3",
+      "t": "Dóra, 27 éves, új városban élő fejlesztő"
+     },
+     {
+      "k": "p",
+      "t": "Dóra fél éve költözött, az alskálán 2,3-as átlagot ért el. A munkahelyén kedvesek vele, otthon a régi barátok messze vannak."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Mindenkinek megvan a maga baja, nem akarok mindent a nyakukba zúdítani.”",
+       "„Kinek tudnál egy kis dolgot mondani, ami nem tűnik nagy bajnak?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "A régi támasz hiánya és az új támasz kialakulása közti idő kényelmetlen, de nem végleges.",
+      "layer": "példa"
+     },
+     {
+      "k": "h3",
+      "t": "Márton, 44 éves, két gyerekes apa"
+     },
+     {
+      "k": "p",
+      "t": "Márton átlaga 6,8, de az összes ilyen jellegű beszélgetést a feleségével folytatja. A felesége gyakran fáradt."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Neki mondom el mindent, de mostanában már látom, hogy nem bírja.”",
+       "„Mi lenne, ha lenne még egy ember, akinek néha elmondhatnál valamit?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "A magas pontszám mellett is lehet törékeny a háló, ha minden egyetlen emberre épül.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "h3",
+      "t": "Katalin, 61 éves, nemrég özvegyült"
+     },
+     {
+      "k": "p",
+      "t": "Katalin átlaga 3,5. A férje halála után a gyerekei rendszeresen hívják, de nem érzi, hogy megértenék."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Hívnak, de nem tudják, milyen ez.”",
+       "„Ki az, akinek az üzenetére mostanában gondoltál?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Kinek tudnád elmondani, hogy nem a segítség mennyisége, hanem a megértés hiányzik?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 176
+   },
+   {
+    "h": "Kommunikációs példák",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "Valakinek, aki fontos: „Szeretnék elmondani valamit, és fontos lenne, hogy te hallgass meg.”",
+       "Magadnak: „Az, hogy kérek, nem ugyanaz, mint hogy terhelek.”",
+       "Ha a másik megoldani próbál: „Ezúttal elég, ha végighallgatsz.”"
+      ]
+     }
+    ],
+    "words": 31
+   },
+   {
+    "h": "Gyakorlatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Ha egy feladat közben fájdalmas emlék tör fel, tedd le, és beszélj valakivel."
+     },
+     {
+      "k": "h3",
+      "t": "1. A négy mondat"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* felismerni, kire gondolsz az egyes állításoknál. *Időigény:* tíz perc. Írd le a négy állítást, és mindegyik mellé azt a személyt, akire gondolsz. Ha mindegyiknél más név áll, az is információ."
+     },
+     {
+      "k": "h3",
+      "t": "2. Egy kicsi kérés"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a kérés megtapasztalása. *Időigény:* öt perc. Válassz valakit, és kérj tőle valami aprót, amiben szívesen segít, például egy tanácsot, egy hívást vagy egy sétát."
+     },
+     {
+      "k": "h3",
+      "t": "3. Közös ritmus"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a hétköznapi közelség erősítése. *Idő:* hetente egyszer. Állapodj meg valakivel egy rendszeres időpontról, amikor semmi különös dolgotok nincs, csak együtt vagytok."
+     },
+     {
+      "k": "h3",
+      "t": "4. Kölcsönösség"
+     },
+     {
+      "k": "p",
+      "t": "*Mire jó:* a támogatás kétirányú természetének észrevételére. *Mennyi:* tíz perc. Írd le, kinek vagy te a támasza, és mit adsz neki."
+     }
+    ],
+    "words": 125
+   },
+   {
+    "h": "Mikor érdemes segítséget kérni?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Ha a közeli ember hiánya már a mindennapjaidat is nehezíti, eltűnik az érdeklődésed a dolgok iránt, hetek óta rosszul alszol, vagy úgy érzed, nincs értelme folytatni, beszélj a háziorvosoddal, vagy keress pszichológust. Beszélgetni bármikor tudsz: a 116-123 a Lelki Elsősegély Telefonszolgálat száma. Ha az életed közvetlen veszélyben van, hívd a 112-t."
+     }
+    ],
+    "words": 51
+   },
+   {
+    "h": "Szakirodalom és korlátok",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az MSPSS alapközleménye Zimet és mtsai (1988) munkája; a háromalskálás szerkezetet több mintán megerősítették (Zimet és mtsai, 1990; Dahlem és mtsai, 1991). Az észlelt és a kapott támogatás megkülönböztetését Uchino (2009), a mechanizmus alternatív magyarázatát Lakey és Orehek (2011) tárgyalja; a támogatás forrásainak életszakaszok szerinti szerepéről Gariépy és mtsai (2016) áttekintése szól. A tételek angol szövegét és az alskála-besorolást Goulart és mtsai (2026) 1. táblázata adja, a válaszfokozatokat Hayat és mtsai (2026).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Nem ellenőriztem: a magyar fordítás érvényességét, az eredeti közlemény teljes szövegét (a tételeket nyílt hozzáférésű másodforrásból vetettem össze) és a sávhatárokat. Az eredmény nem diagnózis."
+     }
+    ],
+    "words": 97
+   }
+  ]
+ },
+ "mspss.total": {
+  "id": "mspss.total",
+  "title": "Észlelt társas támogatás (MSPSS összátlag)",
+  "instrument": "mspss",
+  "tier": "C",
+  "status": "mintafejezet",
+  "review": "nincs",
+  "updated": "2026-12-16",
+  "sources": [
+   "zimet1988",
+   "zimet1990",
+   "cohen1985",
+   "holtlunstad2010",
+   "rueger2016",
+   "mspssItems",
+   "mspssScale"
+  ],
+  "related": [
+   "mspss.SO",
+   "mspss.FA",
+   "mspss.FR",
+   "ucla.total",
+   "bpns.RS"
+  ],
+  "sections": [
+   {
+    "h": "Röviden",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Kedden este rád tör egy hír, amelyet nem akarsz egyedül cipelni. Három lehetséges embert is fel tudnál hívni, mégis azon gondolkodsz, melyikük ér rá, és melyikük érti meg.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Az MSPSS tizenkét állítása azt tapogatja le, hogy bajban mekkora segítségre számítasz a környezetedtől. Három csoportba rendeződnek: jelentős másik, család, barátok. Hétfokozatú skálán felelsz, és a tizenkét válasz átlaga adja az összeredményt. Magasabb szám több észlelt támogatást jelent, de a három forrás külön is megér egy pillantást.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Ha a három forrásból csak egy lenne, melyik hiányozna a legjobban?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 86
+   },
+   {
+    "h": "Mit mér a skála, és mit nem",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A tizenkét tételes, háromalskálás eszközt Zimet és mtsai (1988) mutatták be. Egy követő közlemény terhes nők, serdülők és orvosok körében is ellenőrizte a szerkezetét (Zimet és mtsai, 1990)."
+     },
+     {
+      "k": "p",
+      "t": "Az összátlag az észlelt támogatás általános szintjét adja. Három külön forrást összegez, ezért elfedheti, hogy az egyik erős, a másik gyenge. A valóban megkapott segítség, a kapcsolatok mélysége és az, hogy te mennyit adsz másoknak, kívül marad. Validált magyar változatot nem ismerek, az alapcikkből pedig nem derült ki ellenőrizhető sáv, ezért sávot sem adunk."
+     }
+    ],
+    "words": 82
+   },
+   {
+    "h": "Hogyan működik",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A támogatás jótékony hatására két fő magyarázat létezik: a főhatás (a támogatás általában jót tesz) és a stresszpuffer-elmélet (főleg erős terhelésnél véd, lásd Cohen és Wills, 1985). Egy gyermekekre és serdülőkre vonatkozó metaanalízis a főhatást támogatta, a pufferhatást főleg krónikusan beteg fiataloknál találta meg (Rueger és mtsai, 2016).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Egy nagy metaanalízisben a kapcsolatokban gazdagabbak túlélési esélye másfélszeres volt (Holt-Lunstad, 2010), de ez a társas beágyazottság tágabb mérőire vonatkozik, nem az MSPSS-re.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Az összátlag azt jelzi, mire számítasz; azt nem, hogy a felkínált segítséget el is tudod-e fogadni.",
+      "layer": "magyarázat"
+     }
+    ],
+    "words": 87
+   },
+   {
+    "h": "Honnan alakulhat ki",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az észlelt támogatás a kapcsolataid minőségéből, a korábbi tapasztalatokból és a pillanatnyi élethelyzetből épül. Költözés, betegség, gyász vagy szakítás után a hálód átrendeződhet. Az is hat, hogy mennyire tudod kérni a segítséget.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "A pontszám nem ad választ arra, mi az oka: lehet szerencsés vagy nehéz körülmény, és lehet kialakult szokás is.",
+      "layer": "magyarázat"
+     }
+    ],
+    "words": 51
+   },
+   {
+    "h": "Kielégítetlen szükségletek és belső konfliktus",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az összetartozás és a biztonság. A feszültség sokszor az önállóság és a ráutaltság között húzódik: kérnél, de attól tartasz, hogy gyengének látszol."
+     }
+    ],
+    "words": 22
+   },
+   {
+    "h": "Tipikus automatikus gondolatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "„Majd megoldom egyedül.”",
+       "„Nem akarok senkire támaszkodni.”",
+       "„Ha bajban leszek, úgyis kiderül, kire lehet számítani.”"
+      ]
+     }
+    ],
+    "words": 15
+   },
+   {
+    "h": "Aktiváló helyzetek és fenntartó körök",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Betegség, nagy döntés, szakítás, váltás. Fenntartó kör: nem kérsz, így nem derül ki, ki segítene, és ez megerősíti a hitet, hogy egyedül vagy."
+     }
+    ],
+    "words": 23
+   },
+   {
+    "h": "Életterületek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Párkapcsolat és család:** elsődleges forrás, de nem egyetlen. **Barátok:** rugalmasabb, választható támogatás. **Munka:** kollégák és vezetők is lehetnek támaszok. **Egészség:** betegségnél a támogatás gyakorlati és érzelmi oldala egyaránt fontos."
+     }
+    ],
+    "words": 29
+   },
+   {
+    "h": "Erősségek és vakfoltok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Magas összátlagnál a támogatás erőforrás. A vakfolt, hogy a magas szám mögött lehet egyetlen törékeny forrás. Alacsonyabb értéknél erősség lehet az önállóság; a vakfolt, hogy a segítségkérés elmarad."
+     }
+    ],
+    "words": 28
+   },
+   {
+    "h": "Megkülönböztetés",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Támogatás és magány.** Az UCLA-3 a társaság hiányát kérdezi; az MSPSS a segítség elérhetőségének érzetét. **Észlelt és kapott támogatás.** A kettő eltérhet, mert más a háttere. **Támogatás és szükségletek kielégülése.** A BPNSFS kapcsolódás-skálája azt kérdezi, mennyire élsz át összetartozást."
+     }
+    ],
+    "words": 39
+   },
+   {
+    "h": "Alacsony, közepes és magas pontszám",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A három rövid leírás az 1–7 skála egyenlő részeit követi. Az app önálló tájékozódó eszköze, kutatási határ nincs mögötte."
+     },
+     {
+      "k": "p",
+      "t": "**Alacsonyabb:** kevés támogatást érzékelsz. **Közepes:** a támogatás vegyes, forrástól és helyzettől függ. **Magasabb:** általában számíthatónak érzed a környezetedet."
+     }
+    ],
+    "words": 37
+   },
+   {
+    "h": "Esetek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Anna, Tibor és Mária kitalált alakok; helyzetük eltér egymástól."
+     },
+     {
+      "k": "h3",
+      "t": "Anna, 33 éves, szingli grafikus"
+     },
+     {
+      "k": "p",
+      "t": "Anna összátlaga 5,6, de a jelentős másik alskálán 2,0. Barátaira és családjára számíthat, párkapcsolata nincs."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Van kire támaszkodnom, de egy emberre sosem.”",
+       "„Mit jelentene számodra az az egy ember?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Az összátlag elfedi, melyik forrás hiányzik.",
+      "layer": "példa"
+     },
+     {
+      "k": "h3",
+      "t": "Tibor, 52 éves, ingázó dolgozó"
+     },
+     {
+      "k": "p",
+      "t": "Tibor átlaga 3,2. A család messze él, a barátok kevesen vannak, a kollégák cserélődnek."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Mindent egyedül oldok meg.”",
+       "„Ki ismerne annyira, hogy észrevegye, ha baj van?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Az alacsony átlagnál is lehet erősség az önállóság, de segítségkéréskor hiányozhat az ember.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "h3",
+      "t": "Mária, 70 éves, nyugdíjas"
+     },
+     {
+      "k": "p",
+      "t": "Mária átlaga 6,4. Gyakran látja a gyerekeit és barátnőit."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Nagyon szerencsés vagyok.”",
+       "„Ki az, akinek te vagy a támasza?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Kinek adsz te támogatást, és mit kapsz ezért cserébe?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 125
+   },
+   {
+    "h": "Kommunikációs példák",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "„Most egy rossz időszakon vagyok túl, jólesne beszélni valakivel.”",
+       "Magadnak: „Ha kérek, a másik legalább tudja, mire van szükségem.”",
+       "Ha segítséget ajánlanak: „Köszönöm, ma ez lenne a legnagyobb segítség.”"
+      ]
+     }
+    ],
+    "words": 29
+   },
+   {
+    "h": "Gyakorlatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Ha egy gyakorlat kedvedet szegi, állj meg és keress egy embert, akivel beszélhetsz."
+     },
+     {
+      "k": "h3",
+      "t": "1. A három lista"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* látni a három forrást. *Időigény:* negyedóra. Vegyél három oszlopot: jelentős másik, család, barátok, és írd mellé, miben számíthatsz rájuk."
+     },
+     {
+      "k": "h3",
+      "t": "2. Egy hiányzó forrás"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a leggyengébb forrás megértése. *Időigény:* tíz perc. Gondold át, mi van a háttérben annál a forrásnál, amelyet most nem érzel elérhetőnek."
+     },
+     {
+      "k": "h3",
+      "t": "3. Egy új kérés"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* kérés gyakorlása. *Időigény:* öt perc. Kérj valakit egy apró segítségre, és jegyezd fel a reakciót."
+     },
+     {
+      "k": "h3",
+      "t": "4. Kölcsönösség"
+     },
+     {
+      "k": "p",
+      "t": "*Mire jó:* a viszonosság megláttatására. *Mennyi:* tíz perc. Jegyezd fel, kit támogattál az elmúlt hetekben."
+     }
+    ],
+    "words": 100
+   },
+   {
+    "h": "Mikor érdemes segítséget kérni?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Ha a támogatás hiánya heteken át lehangoltságot, rossz alvást vagy kilátástalanságot hoz, keresd fel a háziorvosodat vagy egy pszichológust. Ha önmagad bántására gondolsz, vagy úgy érzed, nincs értelme folytatni, ne maradj egyedül: a 116-123 a Lelki Elsősegély Telefonszolgálat száma. Ha az életed közvetlen veszélyben van, hívd a 112-t."
+     }
+    ],
+    "words": 48
+   },
+   {
+    "h": "Szakirodalom és korlátok",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A skála alapcikke Zimet és mtsai (1988); a háromalskálás szerkezetet a következő évek vizsgálatai erősítették meg. A hatásmechanizmusokat Cohen és Wills (1985), illetve Rueger és mtsai (2016) tárgyalja; a kapcsolatok és a halálozás összefüggésére Holt-Lunstad és mtsai (2010) metaanalízise mutat rá. A tételszöveg forrása Goulart és mtsai (2026), a válaszfokozatoké Hayat és mtsai (2026), mindkettő nyílt hozzáférésű.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Nem sikerült ellenőriznem a magyar változatot, az alapcikk teljes szövegét és az esetleges sávhatárt. Az összátlag leíró jellegű, nem diagnosztikus."
+     }
+    ],
+    "words": 77
    }
   ]
  },
@@ -117263,6 +119042,747 @@ export const chapters={
      }
     ],
     "words": 150
+   }
+  ]
+ },
+ "wfc.FIW": {
+  "id": "wfc.FIW",
+  "title": "Család → munka konfliktus (FIW)",
+  "instrument": "wfc",
+  "tier": "B",
+  "status": "mintafejezet",
+  "review": "nincs",
+  "updated": "2026-12-16",
+  "sources": [
+   "netemeyer1996",
+   "amstad2011",
+   "nohe2015",
+   "ford2007",
+   "allen2000",
+   "adam2017",
+   "wfcItems",
+   "wfcItems2",
+   "wfcScale"
+  ],
+  "related": [
+   "wfc.WIF",
+   "cbi.W",
+   "pss.total",
+   "uwes.total",
+   "bpns.CS"
+  ],
+  "sections": [
+   {
+    "h": "Röviden",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Reggel a gyerek lázas, a szomszéd néni sem tud vigyázni rá, te pedig egyszerre írsz a főnöködnek, és próbálod áthelyezni a délelőtti egyeztetést. Délben a laptop előtt ülsz, de a fejed még otthon van.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A Netemeyer-féle skála család → munka iránya szintén öt állításból áll: zavarják-e a munkát a családod vagy a partnered igényei, el kell-e halasztanod munkahelyi teendőket az otthoni időigény miatt, marad-e el valami a munkádból a család miatt, akadályozza-e az otthoni élet a pontos beérkezést, a napi feladatok elvégzését vagy a túlórát, és befolyásolja-e a családi feszültség a munkád minőségét. Az eredmény egytől hétig terjedő átlag.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "A skála az otthonról a munkába átjövő zavarást méri, vagyis azt, hogy a családi élet mennyire szól bele a munkavégzésbe. Nem mondja meg, hogy az otthoni helyzet nehéz-e, csak azt, hogy a munkában érzed-e a hatását.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Mi az az otthoni ügy, amely a munkanapodba is átszivárog, és kitől kérhetnél ebben segítséget?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 149
+   },
+   {
+    "h": "Mit mér a skála, és mit nem",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A család → munka konfliktus a Netemeyer és mtsai (1996) által kidolgozott két skála egyike. Az angol állításokat Min és munkatársai (2025), illetve Cataldo és munkatársai (2025) szabadon olvasható táblázataiból ellenőriztem, a hét válaszfokozatot és a pontszám irányát pedig egy újabb közleményből (Coşkuner Aktaş és munkatársai, 2026)."
+     },
+     {
+      "k": "p",
+      "t": "Otthoni terhelést a skála nem mér: sokgyerekes család is kaphat alacsony számot, ha a munkahely rugalmas, kis háztartás is magasat, ha a munkahely merev. Hogy mi áll a háttérben, azt a szám nem árulja el. A Carlson-féle konfliktusskálának létezik magyar validálása (Ádám és Konkoly Thege, 2017), ez a tízes tételsor más eszköz, és hozzá magyar validálást nem találtam. Sávhatárt sem ellenőriztem."
+     }
+    ],
+    "words": 107
+   },
+   {
+    "h": "Hogyan működik",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Egy metaanalízis mindkét irányú konfliktust összekapcsolta munkahelyi, családi és általános kimenetekkel, és az azonos területen belüli kapcsolatot erősebbnek találta (Amstad és munkatársai, 2011).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Longitudinális vizsgálatok összesítésében a család felől érkező konfliktus és a megterhelődés egymást is jósolta, de szerény mértékben (β = 0,03 és 0,05; Nohe és munkatársai, 2015). Vagyis a kapcsolat kétirányú lehet, és egyik irányban sem erős.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Ford és munkatársai (2007) összegzése a két életterület közötti kereszt-összefüggésekre is felhívja a figyelmet. Eszerint ami otthon nehéz, a munkában is nyomot hagyhat.",
+      "layer": "modell"
+     }
+    ],
+    "words": 81
+   },
+   {
+    "h": "Honnan alakulhat ki",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az egyik lehetséges út a családi helyzet maga: kisgyerek, beteg szülő, gondozási feladat, vita a párral vagy a háztartási munka egyenlőtlen elosztása. Egy másik a hiányzó támogatás: ha nincs rugalmas munkahely, nagyszülő, bébiszitter vagy megosztott teher, az otthoni kihívás a munkaidőbe csúszik. Harmadikként a párkapcsolati feszültség jöhet szóba: egy kimondatlan vita a munkaidőben is zavarhat.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Ezek lehetséges útvonalak; az, hogy rád melyik jellemző, az élethelyzetedből látszhat. A családi feladat elvégzése nem hiba, a konfliktus a két elvárás időbeli ütközéséből ered.",
+      "layer": "magyarázat"
+     }
+    ],
+    "words": 80
+   },
+   {
+    "h": "Kielégítetlen szükségletek és belső konfliktus",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Két szükséglet ütközhet: a gondoskodás a hozzátartozókról és a megbízható munkavégzés. Mindkettő értékes, a feszültség ott kezdődik, ahol egy időpontban nem fér el mindkettő."
+     }
+    ],
+    "words": 24
+   },
+   {
+    "h": "Tipikus automatikus gondolatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "„A kollégáim biztosan azt gondolják, hogy nem vagyok elég elkötelezett.”",
+       "„Ha otthon baj van, nem tudok a munkára figyelni.”",
+       "„Nem mondhatom el, hogy otthon nehéz.”",
+       "„Mindenhol félig vagyok jelen.”"
+      ]
+     }
+    ],
+    "words": 29
+   },
+   {
+    "h": "Aktiváló helyzetek és fenntartó körök",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Beteg gyerek, iskolai szünet, szülő ápolása, költözés, kimondatlan vita a pároddal. A fenntartó kör: az otthoni gond átszivárog a munkába, a munkahelyi teljesítmény romlik, ettől szorongsz, és a szorongás még jobban lefoglalja a figyelmedet otthon és a munkában is."
+     }
+    ],
+    "words": 39
+   },
+   {
+    "h": "Életterületek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Munka:** késések, elmaradt feladatok, csökkent figyelem. **Párkapcsolat:** az otthoni teher elosztásáról szóló viták hatással vannak a munkára. **Gyerekek vagy idősek:** a gondozás időigénye kiszámíthatatlan lehet. **Egészség:** a tartós feszültség alvásra és energiára is hat."
+     }
+    ],
+    "words": 34
+   },
+   {
+    "h": "Erősségek és vakfoltok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Alacsony átlagnál lehet, hogy a két terület jól elválik, vagy van mögötted elég támogatás. Ilyenkor az a kérdés, nem nyomod-e el az otthoni nehézséget csak azért, hogy ne látszódjon. Magasabb átlagnál a családról való gondoskodás az erősséged, a kockázat pedig az, hogy a munkahelyen senki sem tud a helyzetedről, így segítséget sem kapsz."
+     },
+     {
+      "k": "p",
+      "t": "A család felől érkező zavarás nem mindig jelent bajt otthon. Egy kisgyerek betegsége, egy szülő kórházi vizsgálata vagy egy költözés mind átcsúszhat a munkaidőbe anélkül, hogy a család rosszul működne. A skála ezt a csúszást méri, ezért két azonos átlag mögött nagyon különböző élethelyzet állhat.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Az otthoni ügyek közül melyiket tudnád a munkaidőn kívülre vagy másra bízni, és melyik az, amelyet csak te tudsz elintézni?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 118
+   },
+   {
+    "h": "Megkülönböztetés",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Család → munka és munka → család.** Az irányok külön számítanak; lehet az egyik alacsony, a másik magas. **Konfliktus és otthoni teher.** Egy nehéz otthoni helyzet nem feltétlenül vált ki magas pontszámot, és fordítva. **Konfliktus és stressz.** A PSS-10 az általános észlelt stresszt méri; a két szám együtt mozoghat, de nem azonos."
+     },
+     {
+      "k": "p",
+      "t": "A skála önbevallás: azt rögzíti, ahogyan te éled meg az otthoni ügyek hatását a munkádra. Ez eltérhet attól, ahogy a vezetőd vagy a kollégáid látják. Vannak, akik nagyon igyekeznek, hogy ne látsszon rajtuk semmi, és ilyenkor az átlag magas lehet, miközben kívülről minden rendben lévőnek tűnik. Másoknál éppen fordítva: kevés konfliktust jeleznek, pedig a környezetük sok csúszást vesz észre.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Ha a legközelebbi kollégádtól megkérdeznéd, mit lát a te otthoni terheidből, vajon ugyanazt válaszolná, mint amit te érzel?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 127
+   },
+   {
+    "h": "Alacsony, közepes és magas pontszám",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A lenti három sáv az egytől hétig tartó tartomány harmada, az app saját tájékozódó beosztása, nem publikált határérték."
+     },
+     {
+      "k": "p",
+      "t": "**Alacsonyabb átlag:** az otthoni élet ritkán zavarja a munkádat. **Közepes átlag:** időnként előfordul, főleg kiemelt időszakokban. **Magasabb átlag:** az otthoni teendők gyakran beleszólnak a munkádba; érdemes megnézni, mi enyhítené."
+     }
+    ],
+    "words": 47
+   },
+   {
+    "h": "Esetek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az alábbi három szereplő kitalált; mindegyikük más otthoni helyzetben van."
+     },
+     {
+      "k": "h3",
+      "t": "Szilvia, 34 éves, kisgyerekes anya"
+     },
+     {
+      "k": "p",
+      "t": "Szilvia átlaga 5,8. A gyerek gyakran beteg, a munkahelyén nem merte elmondani, mennyire nehéz."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Nem szeretném, ha azt hinnék, nem vagyok megbízható.”",
+       "„Mi történne, ha elmondanád a vezetődnek, hogy mostanában nehéz időszakot élsz át?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "A kimondatlan otthoni teher a munkában kerül elő.",
+      "layer": "példa"
+     },
+     {
+      "k": "h3",
+      "t": "Gergő, 50 éves, beteg szülőt ápoló fiú"
+     },
+     {
+      "k": "p",
+      "t": "Gergő átlaga 6,4. Munka közben is a szülője ellátásán jár az esze."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Ha megcsörren a telefon, összeszorul a gyomrom.”",
+       "„Kivel oszthatnád meg a gondozás egy részét?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "A gondozás menetét nehéz előre látni, és ez a munkában is érződik. Ez a helyzet jellemzője, nem Gergő személyiségéé.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "h3",
+      "t": "Mónika, 28 éves, gyerek nélkül élő grafikus"
+     },
+     {
+      "k": "p",
+      "t": "Mónika átlaga 2,2. A párjával közösen osztják meg a házimunkát, és a munkahelye rugalmas."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Ha otthon baj van, azt meg tudjuk beszélni.”",
+       "„Mi segít abban, hogy ez így működjön?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Melyik megállapodás vagy támogatás segít leginkább, hogy az otthoni ügyek ne zavarják a munkát?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 159
+   },
+   {
+    "h": "Kommunikációs példák",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "Vezetőnek: „Most egy olyan időszakban vagyok, amikor délután rugalmasságra lenne szükségem, a határidőket be fogom tartani.”",
+       "Párnak: „Szükségem lenne arra, hogy a héten te vigyed el a gyereket, mert fontos határidőm van.”",
+       "Magadnak: „A segítségkérés a megbízhatóság része, nem az ellentéte.”"
+      ]
+     }
+    ],
+    "words": 41
+   },
+   {
+    "h": "Gyakorlatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Ha bármelyik gyakorlat túl sok, állj meg, és fordulj valakihez, akiben megbízol."
+     },
+     {
+      "k": "h3",
+      "t": "1. Az átszivárgás napló"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* felismerni, mely otthoni ügyek jutnak el a munkahelyig. *Időigény:* naponta öt perc egy héten át. Írd le, mikor és mi zavart."
+     },
+     {
+      "k": "h3",
+      "t": "2. Teher-térkép"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* áttekinteni a terheket. *Időigény:* kb. húsz perc. Sorold fel az otthoni feladatokat, mellé azt, ki végzi őket, és mit adhatnál tovább."
+     },
+     {
+      "k": "h3",
+      "t": "3. Egy nyitott beszélgetés"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* kimondani, amit eddig magadban tartottál. *Időigény:* negyed óra. Mondd el a vezetődnek vagy egy kollégádnak, mi könnyítene a helyzeteden."
+     },
+     {
+      "k": "h3",
+      "t": "4. Tartalék terv"
+     },
+     {
+      "k": "p",
+      "t": "*Mire jó:* a váratlan helyzetekre való felkészülésre. *Mennyi:* tíz perc. Gondold végig, kire számíthatnál, ha holnap valami közbejönne."
+     }
+    ],
+    "words": 107
+   },
+   {
+    "h": "Mikor érdemes segítséget kérni?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Ha az otthoni és a munkahelyi teher együtt hetek óta rontja az alvásodat, szorongást, tartós lehangoltságot vagy teljes kimerültséget okoz, érdemes háziorvoshoz vagy pszichológushoz fordulnod. Ha otthon a biztonságod forog kockán, ne várj. A Lelki Elsősegély Telefonszolgálat éjjel-nappal hívható a 116-123-as számon, közvetlen életveszélyben pedig a 112-n kérhetsz segítséget."
+     }
+    ],
+    "words": 49
+   },
+   {
+    "h": "Szakirodalom és korlátok",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A skála forrása Netemeyer és munkatársai (1996) cikke. Háttérként a kimenetekről Amstad (2011) és Allen (2000), a feszültséggel való kapcsolatról Nohe (2015), a területek közti átjárásról Ford (2007) áttekintése szolgált.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "A magyar fordítás validálatlan, az eredeti cikk teljes szövegét nem olvastam, a közbenső válaszcímkék nem ismertek. Az eredmény leíró jellegű, nem diagnózis, és munkaügyi döntéshez nem használható."
+     }
+    ],
+    "words": 57
+   }
+  ]
+ },
+ "wfc.WIF": {
+  "id": "wfc.WIF",
+  "title": "Munka → család konfliktus (WIF)",
+  "instrument": "wfc",
+  "tier": "B",
+  "status": "mintafejezet",
+  "review": "nincs",
+  "updated": "2026-12-16",
+  "sources": [
+   "netemeyer1996",
+   "allen2000",
+   "amstad2011",
+   "nohe2015",
+   "ford2007",
+   "michel2011",
+   "byron2005",
+   "adam2017",
+   "wfcItems",
+   "wfcItems2",
+   "wfcScale"
+  ],
+  "related": [
+   "wfc.FIW",
+   "cbi.W",
+   "cbi.P",
+   "uwes.total",
+   "pss.total"
+  ],
+  "sections": [
+   {
+    "h": "Röviden",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Péntek délután háromnegyed öt van, még egy levelet írsz, mert „ez gyorsan megvan”. Fél hétkor érsz haza, a családi program már félig lement, és a fejedben még mindig a munkahelyi ügy forog.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A Netemeyer-féle skála munka → család iránya öt állításból áll: beleszól-e a munka az otthoni életedbe, megnehezíti-e, hogy teljesítsd a családi kötelezettségeidet, elmarad-e otthoni teendő a munka követelései miatt, okoz-e feszültséget, és át kell-e szervezned a családi terveket. A skála hétfokozatú, a pontszám az öt válasz számtani közepe, és minél nagyobb, annál több konfliktust jelez.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Az állítások a te észlelésedet tükrözik: nem a ledolgozott órák számát, hanem azt, hogy a munka mennyire akadályozza az otthoni életedet. Két ember ugyanannyi munkaidővel eltérő pontszámot kaphat.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Melyik esti vagy hétvégi dolog szorult ki legutóbb a munka miatt?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 125
+   },
+   {
+    "h": "Mit mér a skála, és mit nem",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Netemeyer és mtsai (1996) két külön skálát fejlesztettek ki: az egyik a munka → család, a másik a család → munka irányú konfliktust méri. Az itt szereplő öt állítás az elsőhöz tartozik. Az angol tételszöveget két nyílt hozzáférésű közlemény táblázatából vetettem össze (Min és mtsai, 2025; Cataldo és mtsai, 2025)."
+     },
+     {
+      "k": "p",
+      "t": "A skála az ütközést mérő számot ad, a munka vagy a család értékéről nem mond semmit, és az okot sem mutatja: lehet hosszú munkaidő, kiszámíthatatlan beosztás, nehéz otthoni helyzet vagy egyszerűen nagy terhelés. Ez az eszköz más, mint a Carlson-féle konfliktusskála, amelynek publikált magyar validációja van (Ádám és Konkoly Thege, 2017); erre a tíz tételre magyar validálást nem találtam. Ellenőrizhető sávhatár az alapcikkből nem állt rendelkezésre."
+     }
+    ],
+    "words": 114
+   },
+   {
+    "h": "Hogyan működik",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Egy metaanalízis 427 hatásméretet összegezve kétirányúan vizsgálta a munka → család és a család → munka konfliktust. Mindkét irány összefüggött munkával, családdal és általános kimenetekkel is, de az azonos terület következményeivel erősebben: a munka → család konfliktus a munkához kötődő kimenetekkel szorosabban járt együtt, mint a családiakkal (Amstad és mtsai, 2011).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Harminchárom követéses vizsgálat összesítése szerint a munka → család konfliktus és a feszültség kölcsönösen hat egymásra: a konfliktus kissé előrejelezte a későbbi feszültséget (β = 0,08), és a feszültség is a konfliktust (β = 0,08), a hatások kicsik (Nohe és mtsai, 2015).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Egy egyszerű elképzelés szerint a munka és az otthon ugyanabból az idő- és energiakeretből táplálkozik: ami az egyiknél elfogy, a másiknál hiányzik. Aki munka közben feszült, a feszültséget haza is viheti.",
+      "layer": "modell"
+     }
+    ],
+    "words": 118
+   },
+   {
+    "h": "Honnan alakulhat ki",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Egy áttekintés szerint a munka → család konfliktus következményeit három csoportba lehet sorolni: munkával, nem munkával és stresszel összefüggő kimenetek (Allen és mtsai, 2000). Az előzményeket külön metaanalitikus áttekintések foglalták össze (Michel és mtsai, 2011; Byron, 2005).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Az egyik útvonal a munka szerkezete: hosszú és kiszámíthatatlan munkaidő, folyamatos elérhetőség, nehezen megszakítható feladatok. A másik útvonal a határok hiánya: ha a munka otthon is jelen van, az otthoni idő sosem teljesen szabad. A harmadik a belső mérce: aki úgy érzi, hogy a munkában mindig többet kell nyújtania, annak az otthoni idejét bűntudat színezi.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Ezek lehetséges magyarázatok. Hogy rád melyik érvényes, a saját helyzetedből derülhet ki.",
+      "layer": "magyarázat"
+     }
+    ],
+    "words": 103
+   },
+   {
+    "h": "Kielégítetlen szükségletek és belső konfliktus",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Két szükséglet versenyez: a hozzáértés érzése és az összetartozás. Jól szeretnél dolgozni, és jelen lenni otthon, és bármelyiket választod, a másikat elhanyagoltnak érzed."
+     }
+    ],
+    "words": 23
+   },
+   {
+    "h": "Tipikus automatikus gondolatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "„Még csak ezt a levelet.”",
+       "„Ha ma nem csinálom meg, holnap még rosszabb lesz.”",
+       "„A családomnak úgyis megmagyarázom.”",
+       "„Nincs más választásom.”"
+      ]
+     }
+    ],
+    "words": 21
+   },
+   {
+    "h": "Aktiváló helyzetek és fenntartó körök",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Határidő előtti hetek, váratlan munkahelyi kérések, home office, késő esti üzenetek, vagy amikor a vezető elvárása nem világos. Egy lehetséges fenntartó kör: a munka átnyúlik az otthoni időbe, a családtagok elégedetlenek, te feszültebb leszel, kevésbé hatékonyan dolgozol, és ezért még több munka marad."
+     }
+    ],
+    "words": 43
+   },
+   {
+    "h": "Életterületek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Párkapcsolat:** a kimaradt közös idő és a türelmetlenség feszültséget kelt. **Gyerekek:** a rendszeresen elmaradó esti vagy hétvégi közös programok hiányérzetet okoznak. **Egészség:** kevesebb alvás és mozgás, több feszültség. **Munka:** az elfáradás minőségromláshoz vezethet."
+     }
+    ],
+    "words": 33
+   },
+   {
+    "h": "Erősségek és vakfoltok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Alacsony pontszámnál a munka és az otthon viszonylag jól elhatárolt, ami védőfaktor. A vakfolt, hogy a kis pontszám mögött lehet túlzott elhatárolás is, vagy hogy a konfliktus a másik irányból jön. Magasabb pontszámnál erősség lehet a nagy elkötelezettség; a vakfolt a kimerülés és a kapcsolatok elhanyagolása."
+     },
+     {
+      "k": "p",
+      "t": "A munka felől érkező konfliktus fajtái közé tartozik az időbeli ütközés, a hazahozott feszültség és az, hogy a munkahelyi kötelezettségek miatt át kell szervezni az otthoni terveket. A tételek ezek közül többet is érintenek, ezért két ember azonos átlaga mögött eltérő helyzet állhat: az egyiknél a hosszú műszak, a másiknál a hazavitt gond.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Melyik a te esetedben a jellemzőbb: az, hogy nincs elég időd otthonra, vagy az, hogy a fejedben még a munka van?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 120
+   },
+   {
+    "h": "Megkülönböztetés",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Munka → család és család → munka.** Az irányok külön számítanak: az egyik lehet magas, a másik alacsony. **Konfliktus és kiégés.** A CBI munkához kötött alskálája a kimerültséget méri, a WIF az ütközést; egymás okai és következményei is lehetnek. **Konfliktus és munkahelyi bevonódás.** Magas bevonódás mellett is lehet nagy konfliktus, ha a munka sok időt és figyelmet visz el."
+     }
+    ],
+    "words": 57
+   },
+   {
+    "h": "Alacsony, közepes és magas pontszám",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Az alábbi leírások az 1–7 tartomány harmadaihoz kötődnek, és az alkalmazás saját közelítései; szakirodalmi határérték nem áll mögöttük."
+     },
+     {
+      "k": "p",
+      "t": "**Alacsonyabb átlag:** a munka ritkán akadályozza az otthoni életedet. **Közepes átlag:** időnként ütközik, főleg sűrű időszakokban. **Magasabb átlag:** a munka gyakran átnyúlik az otthoni életedbe, és érdemes megnézni, mi tartja fenn."
+     }
+    ],
+    "words": 49
+   },
+   {
+    "h": "Esetek",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Bálint, Edit és Kriszta kitalált szereplők; különböző munkahelyi és családi helyzetben vannak."
+     },
+     {
+      "k": "h3",
+      "t": "Bálint, 36 éves, projektmenedzser"
+     },
+     {
+      "k": "p",
+      "t": "Bálint átlaga 6,2. Esténként is ellenőrzi az üzeneteit, és a felesége szerint „nincs jelen”."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Csak gyorsan megnézem.”",
+       "„Mi történne, ha a levél másnap reggel lenne megválaszolva?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "A folyamatos elérhetőség elmossa a határt a munka és az otthon között.",
+      "layer": "példa"
+     },
+     {
+      "k": "h3",
+      "t": "Edit, 29 éves, műszakos ápoló"
+     },
+     {
+      "k": "p",
+      "t": "Edit átlaga 5,4. A beosztása kiszámíthatatlan, a családi programokat gyakran le kell mondania."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Mindig én vagyok, aki nemet mond a családnak.”",
+       "„Mit tudnál előre egyeztetni, hogy legalább egy közös délután biztos legyen?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Nem a hozzáállás, hanem a beosztás szerkezete is lehet az ok.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "h3",
+      "t": "Kriszta, 45 éves, egyéni vállalkozó"
+     },
+     {
+      "k": "p",
+      "t": "Kriszta átlaga 3,0. A munkaidejét maga állítja be, de a családja szerint gyakran „elfelejt hazajönni”."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Szeretem, amit csinálok.”",
+       "„Mit tennél, ha minden héten egy estét a családodnak tartanál fenn?”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Melyik munkahelyi feladatot tudnád átadni vagy elhalasztani egy este kedvéért?",
+      "layer": "kérdés"
+     }
+    ],
+    "words": 146
+   },
+   {
+    "h": "Kommunikációs példák",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "Vezetőnek: „Este hat után szeretném, hogy ne érkezzenek sürgős kérések, kivéve ha tényleg szükséges.”",
+       "Családnak: „Ma sokat dolgoztam, még van egy óra, utána teljesen veletek leszek.”",
+       "Magadnak: „Ez a levél holnap reggel is megválaszolható.”"
+      ]
+     }
+    ],
+    "words": 34
+   },
+   {
+    "h": "Gyakorlatok",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Ha egy gyakorlat inkább a bűntudatot erősíti benned, hagyd abba, és beszélj egy bizalmas emberrel."
+     },
+     {
+      "k": "h3",
+      "t": "1. Egy hét idősávjai"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* látni, mikor ütközik a munka az otthonnal. *Időigény:* húsz perc. Rajzold fel a hetedet idősávokra bontva, és színezd át azokat, ahol a munka beszivárgott az otthoni időbe."
+     },
+     {
+      "k": "h3",
+      "t": "2. Egy határ"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* egy konkrét szabály betartása. *Időigény:* egy hét. Válassz egy szabályt (például este nyolc után nem nézel munkahelyi üzenetet), és jegyezd fel a változást."
+     },
+     {
+      "k": "h3",
+      "t": "3. Kimondás"
+     },
+     {
+      "k": "p",
+      "t": "*Cél:* a láthatatlan elvárás láthatóvá tétele. *Időigény:* tizenöt perc. Mondd el a vezetődnek vagy a kollégáidnak, melyik elvárással nem tudsz otthon együtt élni."
+     },
+     {
+      "k": "h3",
+      "t": "4. Átvezető rituálé"
+     },
+     {
+      "k": "p",
+      "t": "*Mire jó:* a munka és az otthon közti átmenet. *Mennyi:* tíz perc. Találj ki egy kis szokást hazaérkezés után, például egy séta vagy egy zuhany, ami jelzi, hogy vége a munkanapnak."
+     }
+    ],
+    "words": 133
+   },
+   {
+    "h": "Mikor érdemes segítséget kérni?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Ha a munka miatti tartós feszültség kimerültséget, alvászavart, szorongást vagy lehangoltságot okoz, és a pihenés sem segít, fordulj háziorvoshoz vagy pszichológushoz. Ha úgy érzed, nincs kiút, vagy az élet értelmét kérdőjelezed meg, ne maradj egyedül. Beszélgetni bármikor tudsz: a 116-123 a Lelki Elsősegély Telefonszolgálat száma. Ha az életed közvetlen veszélyben van, hívd a 112-t."
+     }
+    ],
+    "words": 54
+   },
+   {
+    "h": "Szakirodalom és korlátok",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "A skála alapcikke Netemeyer és mtsai (1996). A következményeket Allen és mtsai (2000) tekintették át, a területek szerinti mintázatot Amstad és mtsai (2011), a feszültséggel való kölcsönös kapcsolatot Nohe és mtsai (2015) elemezték. Az előzményekről Michel és mtsai (2011) és Byron (2005) metaanalízise szól, a két terület közti átjárásról Ford és mtsai (2007). A Carlson-féle skála magyar validálása: Ádám és Konkoly Thege (2017). A tételek angol szövegét Min és mtsai (2025) és Cataldo és mtsai (2025), a hétfokozatú válaszskálát Coşkuner Aktaş és mtsai (2026) közleménye alapján egyeztettem.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Nem tudtam ellenőrizni a magyar fordítást, az alapcikk teljes szövegét és az eredeti válaszfokozat-feliratokat. Az eredmény leíró jellegű, nem diagnózis."
+     }
+    ],
+    "words": 107
    }
   ]
  },

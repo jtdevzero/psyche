@@ -93,4 +93,36 @@ makeTest({
 });
 })();
 
+/* ═══════════ 4. WIF/FIW — MUNKA–CSALÁD KONFLIKTUS ═══════════ */
+(function(){
+/* Netemeyer, Boles & McMurrian (1996): öt tétel a munka → család (WIF), öt a család → munka (FIW) irányra; 7 fokozat, nincs fordított tétel, a magasabb érték több konfliktust jelent.
+   A tételszöveg ellenőrzése: nyílt hozzáférésű közleményekben közölt angol tételek (content/sources.json: wfcItems). Publikált sávhatárt itt nem használunk.
+   Nem azonos a Carlson-féle skálával, amelynek van publikált magyar validációja (Ádám és Konkoly Thege, 2017); azt itt nem másoljuk. */
+const WFC_SCALE=Array.from({length:7},(_,i)=>({v:i+1,l:i===0?'1 · egyáltalán nem értek egyet':i===6?'7 · teljesen egyetértek':String(i+1)}));
+const C={WIF:{name:'Munka → család konfliktus',color:'#d4a017'},FIW:{name:'Család → munka konfliktus',color:'#7c3aed'}};
+makeTest({
+  id:'wfc',key:'wfc-netemeyer-responses-v1',name:'Munka–család konfliktus (WIF/FIW)',c1:'#d4a017',c2:'#7c3aed',
+  tab:'Munka és család',tabSub:'WIF/FIW · 10 item',scale:WFC_SCALE,
+  header:{status:'valid',statusText:'Az eredeti skála validált · Netemeyer, Boles & McMurrian (1996) · a helyi fordítás nem validált',
+    eyebrow:'Work–Family Conflict és Family–Work Conflict skálák · két irányú konfliktus',
+    title:'Mennyire <em style="color:#d4a017">ütközik</em> a munka és a magánélet',
+    lead:'A skála két irányt különít el: amikor a munka akadályozza a családi vagy otthoni életet, és amikor a család vagy az otthoni élet akadályozza a munkát. Dolgozó felnőtteknek készült; a „család” ide tartozhat a partner, a gyerekek vagy az otthoni feladatok is. Nem kiégés- vagy hangulatmérő.',
+    intro:'<p><strong>Kitöltés:</strong> mennyire értesz egyet az alábbi állításokkal? Ha éppen nem dolgozol, a legutóbbi munkahelyi vagy tanulmányi időszakodra gondolj.</p><p>Eredmény: két 1–7 átlag, magasabb = több konfliktus. Sávhatárt nem mutatunk, mert az eredeti közleményből nem tudtam ellenőrizni.</p>'},
+  sections:[{title:'10 állítás',desc:'',items:[
+    {s:'WIF',t:'A munkám követelményei beleszólnak az otthoni és a családi életembe.'},
+    {s:'WIF',t:'Az az idő, amit a munkám elvesz, megnehezíti a családi kötelezettségeim teljesítését.'},
+    {s:'WIF',t:'Az otthoni teendőim egy része azért marad el, mert a munkám sokat követel tőlem.'},
+    {s:'WIF',t:'A munkám olyan feszültséget okoz, amely megnehezíti a családi feladataim ellátását.'},
+    {s:'WIF',t:'A munkahelyi feladataim miatt módosítanom kell a családi programjaimon.'},
+    {s:'FIW',t:'A családom vagy a párom igényei zavarják a munkával kapcsolatos tevékenységeimet.'},
+    {s:'FIW',t:'El kell halasztanom munkahelyi teendőket, mert otthon is igénybe vesznek az időmet.'},
+    {s:'FIW',t:'A munkahelyi dolgaim egy része azért marad el, mert a családom vagy a párom sokat igényel.'},
+    {s:'FIW',t:'Az otthoni életem akadályozza a munkahelyi kötelességeimet, például a pontos beérkezést, a napi feladatok elvégzését vagy a túlórát.'},
+    {s:'FIW',t:'A családi feszültség akadályozza, hogy jól végezzem a munkámat.'}]}],
+  score(R){return {WIF:H.r2(R.mean('WIF')),FIW:H.r2(R.mean('FIW'))};},
+  sum(s){const diff=s.WIF-s.FIW,h=Math.abs(diff)<0.5?'Kiegyenlített irányok':diff>0?'A munka → család irány a hangsúlyosabb':'A család → munka irány a hangsúlyosabb';
+    return {h,d:Object.fromEntries(Object.keys(C).map(k=>[k,[C[k].name,s[k],1,7]]))};},
+});
+})();
+
 }

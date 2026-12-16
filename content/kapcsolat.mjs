@@ -235,4 +235,30 @@ makeTest({
 });
 })();
 
+/* ═══════════ 5. CSI-4 — PÁRKAPCSOLATI ELÉGEDETTSÉG ═══════════ */
+(function(){
+/* Funk & Rogge (2007), CSI-4: négy tétel; az első 0–6, a többi 0–5 fokozatú; az összeg 0–21. Publikált határértéket itt nem használunk (az eredeti közlemény szövegét nem tudtam ellenőrizni).
+   A tételszöveg és a pontozás ellenőrzése: nyílt hozzáférésű közleményekben közölt tételek (content/sources.json: csiItems, csiScoring). */
+const N=(n,lo,hi)=>Array.from({length:n},(_,v)=>({v,l:v===0?lo:v===n-1?hi:String(v)}));
+const HAPPY=N(7,'0 · rendkívül boldogtalan','6 · tökéletes').map(o=>o.v===5?{...o,l:'5 · rendkívül boldog'}:o);
+const TRUE=N(6,'0 · egyáltalán nem igaz','5 · teljesen igaz');
+const AMOUNT=N(6,'0 · egyáltalán nem','5 · teljesen');
+makeTest({
+  id:'csi',key:'csi4-responses-v1',name:'Párkapcsolati elégedettség (CSI-4)',c1:'#fb7185',c2:'#a78bfa',
+  tab:'Elégedettség',tabSub:'CSI-4 · 4 item',scale:AMOUNT,
+  header:{status:'valid',statusText:'Az eredeti skála validált · Funk & Rogge (2007) · a helyi fordítás nem validált',
+    eyebrow:'Couples Satisfaction Index · rövid, 4 tételes változat',
+    title:'Mennyire vagy <em style="color:#fb7185">elégedett</em> a párkapcsolatoddal',
+    lead:'A CSI-4 a párkapcsolattal való általános elégedettséget méri négy kérdéssel. A jelenlegi (vagy a legutóbbi) párkapcsolatodra gondolj. Egyetlen személy nézőpontját méri, a kapcsolat jövőjét nem jelzi előre, és nem helyettesíti a párbeszédet vagy a párterápiát.',
+    intro:'<p><strong>Kitöltés:</strong> négy kérdés, két különböző válaszskálával: az első 0–6, a többi 0–5 fokozatú.</p><p>Összpontszám: 0–21, magasabb = nagyobb elégedettség. Határértéket nem mutatunk, mert az eredeti közleményben szereplő értéket nem tudtam ellenőrizni.</p>'},
+  sections:[{title:'4 kérdés',desc:'',items:[
+    {s:'p',t:'Jelöld meg, mennyire vagy boldog a kapcsolatodban, mindent összevetve.',scale:HAPPY},
+    {s:'p',t:'Meleg és kényelmes kapcsolatom van a páromal.',scale:TRUE},
+    {s:'p',t:'Mennyire jutalmazó a kapcsolatod a partnereddel?',scale:AMOUNT},
+    {s:'p',t:'Összességében mennyire vagy elégedett a kapcsolatoddal?',scale:AMOUNT}]}],
+  score(R){return {total:R.sum('p')};},
+  sum(s){return {h:'Párkapcsolati elégedettség (leíró összeg)',d:{total:['Párkapcsolati elégedettség (CSI-4)',s.total,0,21]}};},
+});
+})();
+
 }

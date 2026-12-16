@@ -1,0 +1,23 @@
+{
+ "name": "Work–family conflict (WIF/FIW)",
+ "tab": "Work and family",
+ "tabSub": "WIF/FIW · 10 items",
+ "scale.0.l": "1 · strongly disagree",
+ "scale.6.l": "7 · strongly agree",
+ "header.statusText": "The original scale is validated · Netemeyer, Boles & McMurrian (1996) · this local translation is not validated",
+ "header.eyebrow": "Work–Family Conflict and Family–Work Conflict scales · two-directional conflict",
+ "header.title": "How much do work and private life <em style=\"color:#d4a017\">collide</em>",
+ "header.lead": "The scale separates two directions: when work gets in the way of family or home life, and when family or home life gets in the way of work. It was made for working adults; \"family\" can include a partner, children or household duties. It is not a burnout or mood measure.",
+ "header.intro": "<p><strong>How to fill it in:</strong> how far do you agree with the statements below? If you are not working at the moment, think of your most recent period of work or study.</p><p>Result: two 1–7 means, higher = more conflict. No band is shown, because I could not verify one from the original publication.</p>",
+ "sections.0.title": "10 statements",
+ "sections.0.items.0.t": "The demands of my work interfere with my home and family life.",
+ "sections.0.items.1.t": "The amount of time my job takes up makes it difficult to fulfill my family responsibilities.",
+ "sections.0.items.2.t": "Things I want to do at home do not get done because of the demands my job puts on me.",
+ "sections.0.items.3.t": "My job produces strain that makes it difficult to fulfill my family duties.",
+ "sections.0.items.4.t": "Due to work-related duties, I have to make changes to my plans for family activities.",
+ "sections.0.items.5.t": "The demands of my family or spouse/partner interfere with work-related activities.",
+ "sections.0.items.6.t": "I have to put off doing things at work because of demands on my time at home.",
+ "sections.0.items.7.t": "Things I want to do at work don’t get done because of the demands of my family or spouse/partner.",
+ "sections.0.items.8.t": "My home life interferes with my responsibilities at work such as getting to work on time, accomplishing daily tasks, and working overtime.",
+ "sections.0.items.9.t": "Family-related strain interferes with my ability to perform job-related duties."
+}

@@ -14897,6 +14897,318 @@ export const chaptersL={
    }
   ]
  },
+ "csi.total": {
+  "title": "Beziehungszufriedenheit (CSI-4 Gesamtwert)",
+  "sections": [
+   {
+    "h": "Kurz gesagt",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "An einem gewöhnlichen Dienstagabend seid ihr im selben Zimmer und schaut beide auf eure Handys. Es gibt keinen Streit, kein Problem, und trotzdem fragst du dich, ob das nun Ruhe ist oder schon bloß Gewohnheit.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Der CSI-4 misst mit vier Fragen: wie glücklich du in deiner Beziehung bist, wie warm und angenehm sie ist, wie erfüllend sie ist und wie zufrieden du insgesamt damit bist. Die Fragen sind nicht gleich abgestuft: Die erste reicht von null bis sechs, die anderen von null bis fünf. Die Summe der vier Antworten liegt zwischen null und einundzwanzig, und je höher sie ist, desto zufriedener bist du.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Über welche der vier Fragen hast du am längsten nachgedacht, und was sagt das über die Beziehung?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Was die Skala misst und was nicht",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Der Couples Satisfaction Index wurde von Funk und Rogge (2007) entwickelt: Sie analysierten die Antworten von mehr als fünftausend Online-Teilnehmenden und verglichen ältere, längere Skalen (zum Beispiel die Dyadic Adjustment Scale und den Marital Adjustment Test) mit neuen Skalen, die aus einer Analyse des Itempools entstanden. Nach Angaben der Autoren maßen die neuen Skalen genauer als die alten und erfassten dasselbe Konstrukt."
+     },
+     {
+      "k": "p",
+      "t": "Der CSI-4 misst die globale Zufriedenheit: Er liefert eine einzige Zahl. Er zeigt nicht, woraus sich Zufriedenheit oder Unzufriedenheit zusammensetzt (Konflikt, Intimität, gemeinsame Ziele), und auch nicht, was dein Partner denkt. Die Zukunft der Beziehung sowie Fragen von Misshandlung oder Vertrauen beleuchtet er nicht. Eine validierte ungarische Fassung habe ich nicht gefunden. Den in der Literatur kursierenden Grenzwert konnte ich anhand der Grundlagenarbeit nicht überprüfen, deshalb verwenden wir auch keinen Bereich."
+     }
+    ]
+   },
+   {
+    "h": "Wie sie funktioniert",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Instrumente zur Beziehungszufriedenheit unterscheiden sich in der Reliabilität: Eine Reliabilitäts-Metaanalyse, die sieben gängige Instrumente verglich (639 Koeffizienten, 398 Artikel), untersuchte auch den CSI (Graham und Kollegen, 2011). Forschende behandeln Zufriedenheit oft als eine einzige Dimension, doch nach den Entwicklern einer anderen Skala sind positive und negative Qualität getrennte Dimensionen: Eine gleichgültige und eine ambivalente Beziehung können auf demselben eindimensionalen Wert landen (Rogge und Kollegen, 2017).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Beziehungszufriedenheit kann also niedrig sein, weil wenig Gutes da ist oder weil viel Schwieriges da ist. Die beiden Fälle verlangen unterschiedliche Schritte: im ersten können mehr gemeinsame gute Erlebnisse helfen, im zweiten der Umgang mit der Spannung.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Da der CSI-4 eine einzige Zahl liefert, bleibt diese Unterscheidung bei dir.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Woher es kommen kann",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Ein möglicher Weg ist das alltägliche Funktionieren: gemeinsame Zeit, Besprechen und der Umgang mit Spannung. Der zweite ist die äußere Belastung: Arbeit, Kinder, Geld oder Krankheit. Der dritte ist die anfängliche Erwartung und ihre Veränderung: was du von der Beziehung erwartet hast und was davon eingetreten ist.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Eine Übersichtsarbeit, die 115 Längsschnittstudien zusammenfasst, weist darauf hin, dass Forschende die zeitliche Entwicklung von Ehequalität und -stabilität mit mehreren Theorien erklären (Karney und Bradbury, 1995). Nach einer späteren Übersicht bleibt die Zufriedenheit vieler Paare lange relativ stabil und sinkt nicht zwangsläufig mit der Zeit (Karney und Bradbury, 2020).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Ein augenblicklicher Wert sagt also nicht voraus, wohin sich die Beziehung entwickelt.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Unerfüllte Bedürfnisse und innerer Konflikt",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Gebraucht werden Zusammengehörigkeit, Sicherheit und Anerkennung. Der innere Widerspruch liegt oft darin, dass du Nähe möchtest, aber fürchtest, dass aus der Bitte ein Streit wird, und lieber schweigst."
+     }
+    ]
+   },
+   {
+    "h": "Typische automatische Gedanken",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "„Es wird bestimmt immer so bleiben.“",
+       "„Andere Paare haben es besser.“",
+       "„Wenn ich etwas sagte, würde nur ein Streit daraus.“",
+       "„Vielleicht erwarte ich zu viel.“"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Auslösende Situationen und aufrechterhaltende Kreisläufe",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Alltägliche Müdigkeit, ein abgebrochenes Gespräch, Feiertage, die Geburt eines Kindes, ein Umzug oder eine Krisenzeit. Aufrechterhaltender Kreislauf: Ihr sprecht das schwierige Thema nicht an, die Spannung staut sich, die Distanz wächst, und ihr beide schließt daraus, dass der andere sich nicht kümmert."
+     }
+    ]
+   },
+   {
+    "h": "Lebensbereiche",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Intimität:** Körperliche und emotionale Nähe wirken sich auch auf die Zufriedenheit aus. **Arbeit und Familie:** Äußere Belastung sickert in die Beziehung. **Freunde und Familie:** Äußere Unterstützung kann die Beziehung entlasten. **Gesundheit:** Eine dauerhaft angespannte Beziehung kann auch Schlaf und Stimmung beeinflussen."
+     }
+    ]
+   },
+   {
+    "h": "Stärken und blinde Flecken",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Bei höherer Summe gibt die Beziehung Halt. Ein blinder Fleck kann sein, dass trotz hoher Zahl eine Frage unausgesprochen bleibt. Bei niedrigerer Summe kann die ehrliche Erkenntnis, dass etwas geändert werden muss, eine Stärke sein; der blinde Fleck ist, dass die guten Seiten der Beziehung in den Hintergrund treten."
+     }
+    ]
+   },
+   {
+    "h": "Abgrenzung",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Zufriedenheit und Liebe.** Jemand kann unzufrieden sein und den anderen lieben, und kann auch ohne Verliebtheit zufrieden sein. **Zufriedenheit und Beziehungsstil.** Die Skala der Liebesstile beschreibt die Arten der Liebe, der ECR-R die Muster der Bindung, der CSI-4 die aktuelle Zufriedenheit. **Zufriedenheit und Stimmung.** Bei gedrückter Stimmung verschlechtert sich auch die Beurteilung der Beziehung."
+     }
+    ]
+   },
+   {
+    "h": "Niedrige, mittlere und hohe Punktzahl",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Die Summe liegt zwischen 0 und 21. Die drei Bereiche beruhen auf Dritteln der Skala; das ist die eigene Orientierungseinteilung der App, kein veröffentlichter Grenzwert."
+     },
+     {
+      "k": "p",
+      "t": "**7 oder weniger:** Im Moment bist du eher unzufrieden mit der Beziehung. **8–13:** ein gemischtes Gesamtbild. **14 oder mehr:** Insgesamt bist du zufrieden. Die Zahl ist eine Momentaufnahme, keine Entscheidung über die Beziehung."
+     }
+    ]
+   },
+   {
+    "h": "Fälle",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Eszter, Laci und Judit sind erfundene Figuren, jede in einer anderen Beziehungssituation."
+     },
+     {
+      "k": "h3",
+      "t": "Eszter, 29, in einer dreijährigen Beziehung"
+     },
+     {
+      "k": "p",
+      "t": "Eszters Summe beträgt 17. Die Beziehung ist gut, aber in den letzten Monaten sprechen sie wegen der Arbeit wenig miteinander."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Alles ist in Ordnung, wir haben nur keine Zeit füreinander.“",
+       "„Wann habt ihr zuletzt so gesprochen, dass es nicht um Erledigungen ging?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Eine hohe Summe schließt nicht aus, dass etwas fehlt.",
+      "layer": "példa"
+     },
+     {
+      "k": "h3",
+      "t": "Laci, 41, in seiner zweiten Ehe"
+     },
+     {
+      "k": "p",
+      "t": "Lacis Summe beträgt 6. Sie streiten viel über Geld, und beide sind müde."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Ich habe das Gefühl, was ich auch sage, ist falsch.“",
+       "„Worum könntest du deine Partnerin bitten, damit dein Tag ein wenig leichter würde?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Hinter einer niedrigen Zahl kann auch Belastung stehen, nicht nur die Qualität der Beziehung.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "h3",
+      "t": "Judit, 58, seit 30 Jahren verheiratet"
+     },
+     {
+      "k": "p",
+      "t": "Judits Summe beträgt 11. Die Kinder sind ausgezogen, die Beziehung ist stiller geworden."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Es ist nicht schlecht, nur leer.“",
+       "„Was habt ihr zusammen gemacht, als es sich noch neu anfühlte?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Was möchtest du gemeinsam ausprobieren, was es noch nicht gab?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Kommunikationsbeispiele",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "Zum Partner: „Du fehlst mir, und ich möchte, dass wir einmal in der Woche nicht über Erledigungen sprechen.“",
+       "Zu dir selbst: „Schwierigkeit heißt nicht, dass es vorbei ist, aber auch nicht, dass man sich nicht darum kümmern muss.“",
+       "Nach einem Streit: „Ich möchte auf das Gespräch zurückkommen, wenn wir uns beruhigt haben.“"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Übungen",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wenn eine Aufgabe zu Streit oder starker Spannung führen würde, leg sie beiseite und hol dir die Einschätzung einer vertrauten Person oder einer Fachperson."
+     },
+     {
+      "k": "h3",
+      "t": "1. Drei gute, drei schwierige"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* die beiden Seiten der Beziehung getrennt sehen. *Dauer:* fünfzehn Minuten. Halte drei gute und drei schwierige Dinge fest und sieh nach, welche Liste länger ist."
+     },
+     {
+      "k": "h3",
+      "t": "2. Wöchentliches Gespräch"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* die Beziehung über die Erledigungen hinaus pflegen. *Dauer:* dreißig Minuten pro Woche. Besprecht, was sich gut anfühlte und was in der Woche fehlte."
+     },
+     {
+      "k": "h3",
+      "t": "3. Eine Bitte"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* das Unausgesprochene aussprechen. *Dauer:* fünf Minuten. Formuliere eine konkrete, erfüllbare Bitte an deinen Partner."
+     },
+     {
+      "k": "h3",
+      "t": "4. Ein gemeinsames Erlebnis"
+     },
+     {
+      "k": "p",
+      "t": "*Wozu es gut ist:* die positive Seite der Beziehung stärken. *Wie viel:* ein Abend. Plant etwas, auf das ihr euch beide freut."
+     }
+    ]
+   },
+   {
+    "h": "Wann lohnt es sich, Hilfe zu suchen?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wenn die Beziehung anhaltende Angst, gedrückte Stimmung oder Schlafstörungen verursacht oder ihr nicht mehr miteinander sprechen könnt, such eine Psychologin oder einen Psychologen oder eine Paar- und Familientherapeutin bzw. einen -therapeuten auf. Wenn du Angst vor deinem Partner hast, weil er dich misshandelt, bedroht oder kontrolliert, geht deine Sicherheit vor: Such eine vertraute Person oder eine helfende Fachkraft. Du kannst jederzeit mit jemandem sprechen: 116-123 ist die Nummer des Lelki Elsősegély Telefonszolgálat (ungarischer telefonischer Seelsorge-Erstdienst). Wenn dein Leben in unmittelbarer Gefahr ist, ruf die 112 an."
+     }
+    ]
+   },
+   {
+    "h": "Literatur und Grenzen",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Die Grundlagenarbeit des CSI ist Funk und Rogge (2007); die Reliabilität untersuchten Graham und Kollegen (2011), die Trennung von positiver und negativer Qualität schlugen Rogge und Kollegen (2017) vor. Den Zusammenhang von Beziehungsqualität und körperlicher Gesundheit wies die Metaanalyse von Robles und Kollegen (2014; 126 Artikel) mit kleiner Effektstärke nach, den zwischen Ehe-Unzufriedenheit und depressiver Episode die Längsschnittstudie von Whisman und Bruce (1999). Die Items und Antwortstufen des CSI-4 habe ich anhand der frei zugänglichen Arbeit von Jitaru und Kollegen (2022), die 0–21-Auswertung anhand der von Smith und Kollegen (2023) überprüft.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Nicht überprüft habe ich die Gültigkeit der ungarischen Fassung, den Text der Grundlagenarbeit und den berichteten Grenzwert. Die Zusammenhänge zwischen Beziehungsqualität und Gesundheit sind meist Korrelationen und beweisen keine Kausalrichtung."
+     }
+    ]
+   }
+  ]
+ },
  "ders.aware": {
   "title": "Mangelnde emotionale Bewusstheit",
   "sections": [
@@ -54557,6 +54869,1278 @@ export const chaptersL={
      {
       "k": "p",
       "t": "Wo das Kapitel endet: Die Übersetzung ist lokal, die Bänder stammen nicht aus einer Quelle, ein Teil der Forschung betrifft Jugendliche oder Patienten, und aus dem Wert geht nicht hervor, ob die Suche neugierig oder unruhig ist. Eine Gegenlesung gab es nicht; eine Diagnose liefert es nicht."
+     }
+    ]
+   }
+  ]
+ },
+ "mspss.FA": {
+  "title": "Familie (MSPSS-Subskala)",
+  "sections": [
+   {
+    "h": "Kurz gesagt",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Beim Sonntagsessen packt die Familie bei jeder praktischen Angelegenheit mit an: wer das Auto holt, wer die Medikamente bringt. Doch wenn jemand fragen könnte, wie es dir wirklich geht, ist irgendwie immer die Zeit um.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Die Subskala „Familie“ besteht aus vier Aussagen: Bemüht sich deine Familie, dir zu helfen, bekommst du von ihr emotionalen Rückhalt, kannst du mit ihr über deine Sorgen sprechen, und kannst du bei Entscheidungen auf sie zählen. Die Skala hat sieben Stufen, die Punktzahl ist das arithmetische Mittel der vier Antworten. „Familie“ bedeutet, was du dafür hältst: Es kann die Herkunftsfamilie, eine gewählte oder eine aufnehmende Familie sein.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Die Subskala hält deine Wahrnehmung der familiären Unterstützung fest; die tatsächliche Absicht oder Tat der Familie ist eine andere Frage, und beide können selbst in derselben Situation auseinanderliegen.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Das Ergebnis zeigt so dein gemeinsames Empfinden von praktischer und emotionaler Hilfe. Es kann sein, dass das eine vorhanden ist und das andere fehlt, und das lässt sich aus den vier Items auch einzeln herauslesen.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Welchem Familienmitglied würdest du es zuerst erzählen, wenn du für einen Tag jemanden bräuchtest?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Was die Skala misst und was nicht",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Die ursprüngliche Beschreibung der Skala (Zimet und Kollegen, 1988) unterscheidet drei Quellen, von denen die Familie eine ist. Spätere Analysen an mehreren Stichproben stützten die dreiteilige Gruppierung der Items (Zimet und Kollegen, 1990). In einer Untersuchung an Jugendlichen hing die Familien-Subskala auch mit einer Skala zur familiären Fürsorge zusammen, was ihre inhaltliche Gültigkeit stützte (Canty-Mitchell und Zimet, 2000)."
+     },
+     {
+      "k": "p",
+      "t": "Die vier Familien-Items handeln von zwei Arten der Unterstützung: praktischer und emotionaler Hilfe sowie davon, ob du über deine Schwierigkeiten sprechen kannst. Sie sagen nicht, wie ausgeglichen du mit deiner Familie bist, wie sehr dich eine Erwartung belastet oder ob es eine Beziehung gibt, von der du von vornherein nichts erbittest. Eine validierte ungarische Fassung ist mir nicht bekannt, ein Bereichsgrenzwert konnte anhand des Originaltextes nicht überprüft werden."
+     }
+    ]
+   },
+   {
+    "h": "Wie sie funktioniert",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "In Kindheit und Jugend zählt soziale Unterstützung vor allem von den Eltern. Nach der systematischen Übersichtsarbeit von Gariépy und Kollegen (2016) ist die elterliche Unterstützung in dieser Lebensphase der wichtigste Schutz vor Depression, während sich Erwachsene eher auf den Ehepartner und dann auf die Familie stützten. Laut der Metaanalyse von Rueger und Kollegen (2016) besteht zwischen der wahrgenommenen Unterstützung von Kindern und Jugendlichen und depressiven Symptomen ein mäßig schwacher Zusammenhang (r = 0,26); je nach Quelle der Unterstützung fanden sie unterschiedliche Muster.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Nach dem Stresspuffer-Modell schützt Unterstützung vor allem bei großer Belastung (Cohen und Wills, 1985). Eine Studie an Studierenden bestätigte das teilweise: Unterstützung hing nur bei denen mit der Depression zusammen, die hohen Lebensstress erlebten (Dahlem und Kollegen, 1991).",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Familiäre Unterstützung ist besonders, weil man sie nicht auswählen kann: Mit den Menschen, die man bekommen hat, muss man etwas anfangen. Das erklärt, warum Verbundenheit und Distanz gleichzeitig vorhanden sein können.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Woher es kommen kann",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Ein Weg ist das Muster der familiären Kommunikation: Wurde zu Hause über schwierige Gefühle nicht gesprochen, ist es auch in erwachsenen Beziehungen schwerer, das einzuführen. Ein anderer ist die Verfestigung der Familienrollen: Wer immer als der Starke galt, tut sich schwer, Schwäche zu zeigen. Ein dritter ist die heutige Lebenssituation: Entfernung, Streit, Krankheit oder ein Wechsel können die Familienbeziehung neu ordnen.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Das sind mögliche Wege, keine Diagnosen. Jede Beziehung ist anders, und selbst in derselben Familie können Geschwister unterschiedliche Erfahrungen machen.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Unerfüllte Bedürfnisse und innerer Konflikt",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Das Grundbedürfnis ist das Gefühl von Annahme und Sicherheit. Darin spannt es sich oft so: Du möchtest, dass die Familie dich kennt, fürchtest aber, dass ein offenes Gespräch Streit, Sorge oder Urteil auslöst."
+     }
+    ]
+   },
+   {
+    "h": "Typische automatische Gedanken",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "„Sie würden es sowieso nicht verstehen.“",
+       "„Ich will nicht, dass sie sich Sorgen um mich machen.“",
+       "„Sie wissen alles besser.“",
+       "„Wenn ich es erzähle, wird es noch schlimmer.“"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Auslösende Situationen und aufrechterhaltende Kreisläufe",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Familienfeiern, Fragen zur Arbeit oder zur Partnerschaft oder eine Entscheidung, bei der die Meinung der Familie nicht egal ist. Ein möglicher Kreislauf: Du schweigst darüber, wie es dir geht, die Familie rätselt, ihre Fragen überschreiten deine Grenzen, und du ziehst dich noch mehr zurück."
+     }
+    ]
+   },
+   {
+    "h": "Lebensbereiche",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Partnerschaft:** Die Meinung der Familie kann sich auch in der Beurteilung deines Partners zeigen. **Arbeit:** Familiäre Erwartungen können Berufswahl oder Arbeitsgewohnheiten prägen. **Freundschaft:** Neben der Familie bieten Freunde oft eine andere Form der Unterstützung. **Gesundheit:** Bei Krankheit kann das Gleichgewicht zwischen familiärer Fürsorge und eigenständiger Entscheidung wichtig sein."
+     }
+    ]
+   },
+   {
+    "h": "Stärken und blinde Flecken",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Bei hohem Mittelwert ist die Familie eine Ressource: Sie hilft bei praktischen wie emotionalen Schwierigkeiten. Der blinde Fleck: Unterstützung kann manchmal auch Lenkung bedeuten, und Fürsorge ist schwer von Einmischung zu unterscheiden. Bei niedrigerem Mittelwert kann Unabhängigkeit oder ein eigener Weg eine Stärke sein; der blinde Fleck ist, dass der Schmerz über das Fehlen der Familie unbemerkt bleiben kann."
+     },
+     {
+      "k": "p",
+      "t": "Die vier Aussagen der Familien-Subskala fragen, wie erreichbar du die Hilfe deiner Familie empfindest: praktische Unterstützung, emotionale Hilfe, Verlässlichkeit bei Entscheidungen und ob du zu Hause über deine Probleme sprechen kannst. Wichtig ist, dass dies deine eigene Erfahrung dessen ist, was verfügbar ist, nicht die tatsächliche Leistung der Familie. Es kann sein, dass Verwandte viel tun und jemand davon dennoch wenig wahrnimmt, und umgekehrt.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Wer gehört bei dir zur „Familie“, und hat sich das in den letzten Jahren geändert, zum Beispiel durch Umzug, Scheidung oder Verlust?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Abgrenzung",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Familie und besondere Person.** Ist das Familienmitglied zugleich der nächste Mensch, können sich die beiden Subskalen überschneiden. **Familie und Bindungsvermeidung.** Die Vermeidungsdimension des ECR-R beschreibt deine Distanz zur Nähe, die familiäre Unterstützung dagegen, wie zugänglich du deine Familie empfindest. **Unterstützung und missbrauchende Familie.** Waren oder sind in der Familie Misshandlung, Einschüchterung oder Kontrolle vorhanden, bekommt die Frage nach „Unterstützung“ ein anderes Gewicht; in dieser Lage hilft eine Fachperson sicher weiter."
+     }
+    ]
+   },
+   {
+    "h": "Niedrige, mittlere und hohe Punktzahl",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Die drei Beschreibungen beruhen nur auf der üblichen Einteilung des Bereichs 1–7; es ist kein veröffentlichter oder aus der Forschung übernommener Bereichsgrenzwert."
+     },
+     {
+      "k": "p",
+      "t": "**Niedrigerer Mittelwert:** Deine Familie erscheint dir im Moment kaum als erreichbare Stütze. Der Grund kann Entfernung, Streit, Abwesenheit oder andere Erfahrung sein. **Mittlerer Mittelwert:** Die Unterstützung hängt von der Situation ab; bei manchen Themen kannst du mit ihr rechnen, bei anderen nicht. **Höherer Mittelwert:** Du zählst gern auf deine Familie. Das heißt nicht, dass ihr in jeder Frage einer Meinung seid."
+     }
+    ]
+   },
+   {
+    "h": "Fälle",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Die drei folgenden Figuren sind erfunden: Zsófi, Gábor und Ilona leben in unterschiedlichen familiären Situationen."
+     },
+     {
+      "k": "h3",
+      "t": "Zsófi, 19, Studentin im ersten Jahr"
+     },
+     {
+      "k": "p",
+      "t": "Zsófis Mittelwert beträgt 6,3. Ihre Eltern helfen bei allem, wollen aber auch bei ihren Entscheidungen mitreden."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Alles ist gut, nur wäre es einmal schön, selbst zu entscheiden.“",
+       "„Wo möchtest du selbstständig sein, und wobei würdest du weiterhin um Hilfe bitten?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Auch bei hoher Unterstützung kann ein Bedürfnis nach Selbstständigkeit bestehen.",
+      "layer": "példa"
+     },
+     {
+      "k": "h3",
+      "t": "Gábor, 38, Vater von zwei Kindern"
+     },
+     {
+      "k": "p",
+      "t": "Gábors Mittelwert beträgt 2,0. Seit Jahren spricht er mit seiner Familie nicht über seine Arbeit, weil er Kritik erwartet."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Sie sagen mir immer, was ich falsch gemacht habe.“",
+       "„Was wäre, wenn du mit einer kleinen guten Nachricht anfingest?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Hinter einem niedrigen Mittelwert kann viel Mangel stecken, es kann sich aber auch eine Gewohnheit entwickelt haben, die sich ändern lässt.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "h3",
+      "t": "Ilona, 55, Tochter, die ihr Elternteil pflegt"
+     },
+     {
+      "k": "p",
+      "t": "Ilonas Mittelwert beträgt 4,4. Sie sorgt für ihre Mutter, während ihre Geschwister selten helfen."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Sie sehen nicht, wie viel ich tue.“",
+       "„Was würdest du konkret für nächste Woche von ihnen erbitten?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Welche Aufgabe würdest du abgeben, wenn ein Geschwister sie übernähme?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Kommunikationsbeispiele",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "Zu einem Familienmitglied: „Unser Gespräch ist mir wichtig, aber heute reicht es, wenn du mir einfach zuhörst.“",
+       "Zu dir selbst: „Ich kann sagen, was mit mir los ist, auch wenn man es nicht gleich versteht.“",
+       "An einer Grenze: „Danke, dass du dir Sorgen machst, aber in dieser Frage möchte ich meine eigene Entscheidung treffen.“"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Übungen",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wenn ein Familienthema zu schwer ist, kannst du die Übung abbrechen und mit einer vertrauten Person sprechen."
+     },
+     {
+      "k": "h3",
+      "t": "1. Ein Gespräch zu einem Thema"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* das Familiengespräch aus den praktischen Angelegenheiten herausführen. *Dauer:* zwanzig Minuten. Wähle ein Familienmitglied und ein Thema, bei dem es nicht um Erledigungen geht."
+     },
+     {
+      "k": "h3",
+      "t": "2. Unterstützungsliste"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* sehen, was von ihnen kommt. *Dauer:* fünfzehn Minuten. Schreib auf, wer was gibt: praktische Hilfe, Zuhören, Rat, Sicherheit."
+     },
+     {
+      "k": "h3",
+      "t": "3. Eine Grenze"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* das Gleichgewicht von Fürsorge und Selbstständigkeit. *Dauer:* fünf Minuten. Überleg dir einen Satz, mit dem du signalisierst, welche Entscheidung du selbst treffen möchtest."
+     },
+     {
+      "k": "h3",
+      "t": "4. Kleine Dankbarkeit"
+     },
+     {
+      "k": "p",
+      "t": "*Wozu es gut ist:* die bestehende Beziehung wahrzunehmen. *Wie viel:* zehn Minuten. Halte etwas fest, was deine Familie für dich getan hat und wovon du noch nicht gesagt hast, dass es dir guttat."
+     }
+    ]
+   },
+   {
+    "h": "Wann lohnt es sich, Hilfe zu suchen?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wenn die familiäre Situation anhaltende Angst, Erschöpfung oder Rückzug verursacht oder du dich nicht sicher fühlst, such eine Psychologin oder einen Psychologen, eine Hausärztin oder einen Hausarzt oder eine andere Fachperson auf. Erlebst du in der Familie Drohungen oder Misshandlung, geht deine Sicherheit vor. Du kannst jederzeit mit jemandem sprechen: 116-123 ist die Nummer des Lelki Elsősegély Telefonszolgálat (ungarischer telefonischer Seelsorge-Erstdienst). Sind dein Leben oder deine körperliche Unversehrtheit in unmittelbarer Gefahr, ruf die 112 an."
+     }
+    ]
+   },
+   {
+    "h": "Literatur und Grenzen",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Den Grundstein des MSPSS legten Zimet und Kollegen (1988); die Struktur mit drei Subskalen wurde in mehreren Altersgruppen bestätigt (Zimet und Kollegen, 1990; Canty-Mitchell und Zimet, 2000). Über die Quellen der Unterstützung schrieben Gariépy und Kollegen (2016) eine Übersicht, über den Zusammenhang mit Depression in Kindheit und Jugend Rueger und Kollegen (2016); das Stresspuffer-Modell führten Cohen und Wills (1985) ein. Die Quelle des englischen Itemwortlauts und der Subskalenzuordnung ist Goulart und Kollegen (2026), die der Antwortstufen Hayat und Kollegen (2026).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Ungeprüft geblieben sind die Gültigkeit der ungarischen Fassung, der vollständige Text der Originalarbeit und jeder Bereichsgrenzwert. Das Ergebnis ist beschreibend, keine Diagnose."
+     }
+    ]
+   }
+  ]
+ },
+ "mspss.FR": {
+  "title": "Freunde (MSPSS-Subskala)",
+  "sections": [
+   {
+    "h": "Kurz gesagt",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Du hast eine gute Nachricht und schreibst sie gleich drei Freunden, alle antworten. Wenn dich aber seit einem Monat etwas bedrückt, sagst du denselben Freunden nur, dass alles in Ordnung sei.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Die Subskala „Freunde“ besteht aus vier Aussagen: Bemühen sich deine Freunde wirklich zu helfen, kannst du auf sie zählen, wenn etwas schiefgeht, kannst du ihnen sagen, was gut ist und was wehtut, und kannst du mit ihnen über deine Sorgen sprechen. Die Antworten reichen von eins bis sieben, das Ergebnis ist der einfache Mittelwert von vier Antworten. Ein „Freund“ kann jeder nahe Mensch sein, der nicht zur Familie gehört und kein Liebespartner ist.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Die Skala hält deine wahrgenommene Unterstützung durch Freundschaft fest. Sie zeigt nicht, wie viele Freunde du hast, wie oft ihr euch seht und was du ihnen gibst. Ein oder zwei Vertraute und ein weiterer Freundeskreis können gleichermaßen eine hohe oder niedrige Punktzahl ergeben.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Welchem Freund hast du dich zuletzt getraut, etwas zu erzählen, das nach keiner großen Sache aussah?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Was die Skala misst und was nicht",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Der MSPSS wurde von Zimet und Kollegen (1988) entwickelt, die die Unterstützung in drei Quellen aufteilten, darunter die der Freunde. An späteren Stichproben zeigte sich, dass die Items stabil in drei Gruppen zerfallen (Zimet und Kollegen, 1990), und eine Studie an Studierenden fand keinen Hinweis darauf, dass soziale Erwünschtheit die Antworten verzerrt (Dahlem und Kollegen, 1991)."
+     },
+     {
+      "k": "p",
+      "t": "Die Freunde-Subskala handelt von Verlässlichkeit und Mitteilbarkeit. Sie misst weder Anzahl, Tiefe noch Dauer von Freundschaften und trennt Online- nicht von persönlichen Beziehungen. Ich weiß nicht, ob es eine an einer ungarischen Stichprobe validierte Fassung gibt; einen Bereichsgrenzwert konnte ich anhand des Originaltextes nicht überprüfen, deshalb wenden wir keinen an."
+     }
+    ]
+   },
+   {
+    "h": "Wie sie funktioniert",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Eine Metaanalyse zum Zusammenhang von sozialen Beziehungen und Gesundheit auf Grundlage von 148 Studien und mehr als 308 Tausend Teilnehmenden ergab, dass Menschen mit stärkeren sozialen Beziehungen eine um 50 % höhere Überlebenschance haben (Odds Ratio 1,50). Der stärkste Zusammenhang gehörte zu zusammengesetzten Maßen der sozialen Einbettung, und diese sind nicht dasselbe wie der MSPSS, der nach wahrgenommener Unterstützung fragt (Holt-Lunstad und Kollegen, 2010).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Nach der Theorie von Lakey und Orehek (2011) kann sich die regulierende Wirkung von Freunden auch im alltäglichen Beisammensein zeigen: Ein gemeinsamer Spaziergang, ein Witz oder ein gewöhnliches Gespräch kann die Stimmung ordnen, ohne von der Schwierigkeit zu handeln. Demnach baut sich das Gefühl „Ich kann auf sie zählen“ nicht nur aus gelösten Problemen auf.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Nach Uchino (2009) lohnt es sich, getrennt zu betrachten, was du als Unterstützung wahrnimmst und was du tatsächlich erhältst: Sie können unterschiedliche Vorläufer und Mechanismen haben. Eine hohe Freunde-Punktzahl bedeutet deshalb nicht automatisch, dass du viel Hilfe bekommen hast.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Woher es kommen kann",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Ein Weg ist die Art, wie Freundschaften aufgebaut wurden: wem es in Kindheit und Jugend leichtfiel, die Initiative zu ergreifen, und was du darüber gelernt hast, wie riskant Ehrlichkeit ist. Der zweite ist die Lebenslage: Umzug, Kinder, Jobwechsel oder Krankheit können den Freundeskreis neu ordnen. Der dritte ist der Maßstab: Wenn wir von einem Freund perfekte Erreichbarkeit erwarten, werden wir leicht enttäuscht.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Das sind mögliche Wege, keine für jeden gültigen Erklärungen. Das Fehlen einer Freundschaft kann auch äußere Ursachen haben, nicht nur eine innere Gewohnheit.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Unerfüllte Bedürfnisse und innerer Konflikt",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Das Bedürfnis ist Zugehörigkeit und Verstandenwerden, also von Menschen umgeben zu sein, vor denen man keine Rolle spielen muss. Der Konflikt ist oft, dass du näherkommen möchtest und zugleich Ablehnung, Beurteilung oder das Zur-Last-Fallen fürchtest."
+     }
+    ]
+   },
+   {
+    "h": "Typische automatische Gedanken",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "„Jeder hat sein eigenes Leben.“",
+       "„Wenn ich schreibe, störe ich nur.“",
+       "„Immer bin ich es, der sich meldet.“",
+       "„Sie würden nicht verstehen, was das für mich ist.“"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Auslösende Situationen und aufrechterhaltende Kreisläufe",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Nach einem Erfolg oder Misserfolg, an einem Geburtstag, nach einer längeren Pause oder wenn jemand Hilfe braucht. Aufrechterhaltender Kreislauf: Du schreibst seltener, die Freunde wissen weniger von dir, die Beziehungen werden oberflächlicher, und das nimmst du als Bestätigung, dass es niemanden gibt, auf den du zählen kannst."
+     }
+    ]
+   },
+   {
+    "h": "Lebensbereiche",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Partnerschaft:** Freunde können neben der Beziehung eigene Unterstützung geben, besonders bei Konflikten. **Arbeit:** Eine Freundschaft bei der Arbeit hilft, kann aber auch schwierig sein, wenn das Thema die Arbeit ist. **Familie:** Freunde ergänzen oft die Unterstützung der Familie. **Gemeinschaft:** Gruppen, Sport oder ein Hobby können ebenfalls Freundschaft bringen, die der MSPSS nicht von den übrigen unterscheidet."
+     }
+    ]
+   },
+   {
+    "h": "Stärken und blinde Flecken",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Bei hohem Mittelwert sind Freunde eine Ressource, und die gemeinsame Zeit kann für sich schon guttun. Der blinde Fleck: Hinter der Zufriedenheit kann Oberflächlichkeit stecken: Du verstehst dich mit allen gut, aber mit keinem tief. Bei niedrigerem Mittelwert sind Unabhängigkeit und selbstbewusstes Alleinsein Stärken; der blinde Fleck ist, dass du unbemerkt die Beziehungen auslässt, die sich vertiefen könnten."
+     },
+     {
+      "k": "p",
+      "t": "Die vier Aussagen der Freunde-Subskala handeln von der Unterstützung aus dem Freundeskreis: Hilfe, emotionalem Rückhalt, Verlässlichkeit in der Not und davon, ob man mit Freunden die Sorgen besprechen kann. Diese Zahl ist deine eigene Wahrnehmung, keine Bewertung deiner Freundschaften. Wer mit vielen Menschen in Kontakt steht, kann ebenfalls das Gefühl haben, niemanden zu haben, auf den er zählen kann, und wer mit wenigen, kann es als genug empfinden.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Wer sind die Freunde, an die du dich nach einem schlechten Tag am leichtesten wendest, und wann hast du dich zuletzt zu diesem Zweck bei jemandem gemeldet?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Abgrenzung",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Freunde und Zahl der Freunde.** Der MSPSS zählt nicht die Menge der Beziehungen. **Freunde und soziale Angst.** Der BFNE-II misst die Furcht vor Beurteilung; sie kann das Sich-Öffnen hemmen, ist aber nicht dasselbe wie die Wahrnehmung von Unterstützung. **Freunde und Einsamkeit.** Das Gefühl des Mangels fragt der UCLA-3; jemand kann auch bei freundschaftlicher Unterstützung einsam sein, besonders wenn eine wichtige Beziehung fehlt."
+     }
+    ]
+   },
+   {
+    "h": "Niedrige, mittlere und hohe Punktzahl",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Die drei Beschreibungen sind an gleiche Drittel der siebenstufigen Skala gebunden. Das ist unsere eigene Orientierungseinteilung, kein Grenzwert aus der Literatur."
+     },
+     {
+      "k": "p",
+      "t": "**Niedrigerer Mittelwert:** Du hast im Moment wenig das Gefühl, auf deine Freunde zählen zu können, oder du hast wenige solche Beziehungen. **Mittlerer Mittelwert:** Es gibt Menschen, auf die du zählen kannst, aber nicht in jeder Situation oder nicht bei jedem. **Höherer Mittelwert:** Du kannst dich auf deine Freunde stützen und auch deine Schwierigkeiten mit ihnen teilen."
+     }
+    ]
+   },
+   {
+    "h": "Fälle",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Réka, Péter und Ági sind erfundene Figuren in unterschiedlichen Lebensphasen."
+     },
+     {
+      "k": "h3",
+      "t": "Réka, 31, frisch Mutter geworden"
+     },
+     {
+      "k": "p",
+      "t": "Rékas Mittelwert beträgt 3,0. Seit der Geburt des Kindes melden sich ihre Freunde seltener, und auch sie traut sich nicht, jemanden zu belasten."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Sie sind bestimmt auch müde, ich will sie nicht auch noch nerven.“",
+       "„Was wäre das Kleinste, wobei dir einer deiner Freunde helfen könnte?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Ein Wechsel der Lebenslage ordnet den Freundeskreis neu, und das sagt nichts über den Wert der Freundschaft.",
+      "layer": "példa"
+     },
+     {
+      "k": "h3",
+      "t": "Péter, 47, Unternehmer"
+     },
+     {
+      "k": "p",
+      "t": "Péters Mittelwert beträgt 6,5. Er hat viele Freunde, spricht aber mit niemandem über seine Schwierigkeiten bei der Arbeit."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Mit ihnen lache ich meistens eher.“",
+       "„Hast du einen Freund, vor dem man auch über ernste Dinge sprechen könnte?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Eine hohe Punktzahl kann die Erreichbarkeit der Freunde anzeigen, zeigt aber nicht, wie tief diese Beziehungen sind.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "h3",
+      "t": "Ági, 22, Stipendiatin im Ausland"
+     },
+     {
+      "k": "p",
+      "t": "Ágis Mittelwert beträgt 4,0. In der neuen Umgebung hat sie viele Bekannte, trifft aber ihre alten Freunde selten."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Sie sind nett zu mir, aber sie kennen mich nicht.“",
+       "„Was fehlt in den alten Freundschaften, das die neuen noch nicht haben?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Was könntest du mit einem alten Freund teilen, auch in einer kurzen Nachricht?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Kommunikationsbeispiele",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "Zu einem Freund: „Mir fehlt deine Stimme. Könnten wir diese Woche ein bisschen reden?“",
+       "Zu dir selbst: „Ehrlichkeit ist ein Risiko, aber eine Freundschaft vertieft sich, wenn wir es zulassen.“",
+       "Wenn er oder sie sich selten meldet: „Ich würde mich freuen, wenn wir öfter sprächen. Welcher Rhythmus würde dir passen?“"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Übungen",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wenn eine Aufgabe dich eher traurig macht, brich sie ab und wende dich an jemanden."
+     },
+     {
+      "k": "h3",
+      "t": "1. Der Freundeskreis"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* erfassen, wer zum Freundeskreis gehört. *Dauer:* eine Viertelstunde. Zeichne konzentrische Kreise mit drei Ebenen: Menschen, mit denen du alles, vieles und wenig teilst."
+     },
+     {
+      "k": "h3",
+      "t": "2. Die liegen gebliebene Nachricht"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* das Ergreifen der Initiative üben. *Dauer:* fünf Minuten. Schick ein paar Zeilen an jemanden, mit dem du lange nicht gesprochen hast."
+     },
+     {
+      "k": "h3",
+      "t": "3. Ein regelmäßiges Treffen"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* die Beziehung verstetigen. *Dauer:* einmal im Monat. Lege mit einem Freund einen wiederkehrenden Termin fest."
+     },
+     {
+      "k": "h3",
+      "t": "4. Der ehrliche Satz"
+     },
+     {
+      "k": "p",
+      "t": "*Wozu es gut ist:* das Vertiefen zu versuchen. *Wie viel:* zehn Minuten. Erzähl einem Freund eine wirkliche, nicht leichte Sache aus deinem heutigen Tag."
+     }
+    ]
+   },
+   {
+    "h": "Wann lohnt es sich, Hilfe zu suchen?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wenn das Fehlen von Freunden oder der Rückzug seit Wochen Lustlosigkeit, Schlafstörungen oder veränderten Appetit verursacht, ist es ratsam, auch mit einer Hausärztin, einem Hausarzt oder einer Psychologin bzw. einem Psychologen zu sprechen. Wenn du niemanden hast, auf den du zählen kannst, und das Gefühl hast, dass es keinen Sinn hat weiterzumachen, bist du nicht allein: 116-123 ist die Nummer des Lelki Elsősegély Telefonszolgálat (ungarischer telefonischer Seelsorge-Erstdienst). Wenn dein Leben in unmittelbarer Gefahr ist, ruf die 112 an."
+     }
+    ]
+   },
+   {
+    "h": "Literatur und Grenzen",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Den Hintergrund der Freunde-Subskala liefern die Grundlagenarbeit der Skala und zwei Folgestudien (Zimet und Kollegen, 1988, 1990; Dahlem und Kollegen, 1991). Den Zusammenhang von sozialen Beziehungen und Sterblichkeit stellt die Metaanalyse von Holt-Lunstad und Kollegen (2010) dar. Die Trennung von wahrgenommener und erhaltener Hilfe schlägt Uchino (2009) vor, die Wirkung des alltäglichen Beisammenseins erklärt die Theorie von Lakey und Orehek (2011). Der englische Itemwortlaut wurde mit der Tabelle von Goulart und Kollegen (2026) abgeglichen, die Antwortstufen mit der Beschreibung von Hayat und Kollegen (2026).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Ich konnte die Gültigkeit der ungarischen Übersetzung, den Text der Grundlagenarbeit und die Bereichsgrenzen nicht überprüfen. Das Ergebnis ist keine Diagnose und ersetzt kein Gespräch."
+     }
+    ]
+   }
+  ]
+ },
+ "mspss.SO": {
+  "title": "Besondere Person (MSPSS-Subskala)",
+  "sections": [
+   {
+    "h": "Kurz gesagt",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Am Ende eines schweren Tages öffnest du dein Telefon und scrollst durch die Kontakte. Es sind viele Namen darunter, aber bei keinem hast du das Gefühl, dass du ihm gerade jetzt erzählen könntest, was passiert ist.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Die Subskala „besondere Person“ des MSPSS besteht aus vier Aussagen: Gibt es jemanden, der da ist, wenn du ihn brauchst, mit dem du Freude und Kummer teilen kannst, der Trost spendet und dem deine Gefühle wichtig sind. Die Antworten reichen von eins bis sieben, das Ergebnis ist der Mittelwert der vier. Die Aussagen sagen nicht, wer dieser Mensch ist: Es kann ein Partner, ein Freund, ein Verwandter oder eine Mentorin sein.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Die Skala misst die wahrgenommene Hilfe: was du glaubst, worauf du zählen kannst, nicht wie viel du tatsächlich bekommen hast. Dieser Unterschied ist wichtig, weil zwei Menschen aus derselben Beziehung unterschiedliche Unterstützung herauslesen können.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "An wen denkst du, wenn du „besonderer Mensch“ liest, und weiß diese Person, dass du so an sie denkst?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Was die Skala misst und was nicht",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Die Skala wurde von Zimet und Kollegen (1988) entwickelt, um drei Quellen der wahrgenommenen sozialen Unterstützung zu unterscheiden. Die Items der Subskala „besondere Person“ handeln von Nähe: Erreichbarkeit, Teilen, Trost und Aufmerksamkeit für deine Gefühle. In einer späteren Studie wurde die Struktur mit drei Subskalen anhand von Daten von Schwangeren, in Europa lebenden Jugendlichen und Kinderarzt-Assistenten bestätigt, und für die Gültigkeit der Subskalen Familie und besondere Person fanden sich besonders starke Belege (Zimet und Kollegen, 1990)."
+     },
+     {
+      "k": "p",
+      "t": "Der Wert hält die Wahrnehmung fest, nicht die tatsächlich erhaltene Hilfe und auch nicht die Qualität der Beziehung. Wenn du bei den Fragen zu „Familie“ und „besondere Person“ dieselbe Person vor Augen hast, können sich die Werte der beiden Subskalen gemeinsam bewegen. Eine ungarische Validierung ist mir nicht bekannt, und einen Bereichsgrenzwert konnte ich anhand der Originalarbeit nicht überprüfen, deshalb ordnet die App nicht in Bereiche ein."
+     }
+    ]
+   },
+   {
+    "h": "Wie sie funktioniert",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Forschende zur sozialen Unterstützung unterscheiden wahrgenommene von tatsächlich erhaltener Unterstützung. Nach Uchino (2009) gehen beide aus unterschiedlichen Vorläufern und Mechanismen hervor, deshalb lohnt es sich, sie getrennt zu behandeln. Der MSPSS misst Ersteres.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Nach der Theorie der relationalen Regulation von Lakey und Orehek (2011) rührt die günstige Wirkung von Unterstützung nicht nur daher, dass jemand eine Lösung für das Problem anbietet. Auch alltägliche Gespräche und gemeinsame Aktivitäten, die Stimmung und Gedanken ordnen, können viel bedeuten. Wenn das stimmt, ist der „besondere Mensch“ vor allem die Person, neben der auch gewöhnliche Minuten regulierend wirken.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Möglich ist, dass sich die Wahrnehmung von Unterstützung auch auf frühere Erfahrungen stützt: Wenn deine Bitten früher ernst genommen wurden, nimmst du in der nächsten Situation leichter dasselbe an. Das ist eine Erklärung, kein bewiesener Mechanismus für dich.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Woher es kommen kann",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Der erste mögliche Weg ist eine aus früheren Beziehungen gelernte Erwartung: wen du bitten konntest und was du dafür bekommen hast. Der zweite ist die jetzige Lebenssituation: Nach einem Umzug, einer Trennung, einem Trauerfall oder einem Jobwechsel kann die frühere „besondere Person“ aus deinem Alltag verschwinden. Der dritte ist die Gewohnheit des Mitteilens: Wer selten über Inneres spricht, hat selten Gelegenheit zu erleben, dass jemand auf ihn achtet.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Einer systematischen Übersichtsarbeit zufolge änderten sich die Unterstützungsquellen, die mit dem Schutz vor Depression zusammenhingen, je nach Lebensphase: Erwachsene und ältere Menschen stützten sich eher auf den Ehepartner, dann auf die Familie und schließlich auf Freunde (Gariépy und Kollegen, 2016). Die Autoren weisen auch auf die Vielfalt der Messmethoden und die unsichere Richtung der Kausalität hin.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Das Fehlen einer Beziehung bedeutet nicht, dass du anders funktionieren müsstest. Das Fehlen kann situativ sein, und es kann auch eine Beziehungsgewohnheit sein, die sich ändern lässt.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Unerfüllte Bedürfnisse und innerer Konflikt",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Das Grundbedürfnis ist, dass es jemanden gibt, der auf dich achtet und dem auch du wichtig bist. Der Konflikt liegt oft darin, dass du jemanden nah heranlassen möchtest und zugleich fürchtest, zur Last zu werden oder dass deine Bitte abgelehnt wird."
+     }
+    ]
+   },
+   {
+    "h": "Typische automatische Gedanken",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "„Ich will ihn damit nicht belasten.“",
+       "„Wenn ich ihm wichtig wäre, würde er von selbst fragen.“",
+       "„Es gibt keinen Menschen, dem man alles erzählen kann.“",
+       "„Ich löse das allein, wie immer.“"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Auslösende Situationen und aufrechterhaltende Kreisläufe",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Abends, an Wochenenden, bei Krankheit, nach einem Misserfolg und in einem Moment großer Freude kann auftauchen, dass es niemanden gibt, dem du es erzählen kannst. Aufrechterhaltender Kreislauf: Du erzählst nichts, der andere weiß nichts davon und fragt deshalb nicht, und aus der fehlenden Frage schließt du auf sein Desinteresse."
+     }
+    ]
+   },
+   {
+    "h": "Lebensbereiche",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Partnerschaft:** Die besondere Person muss kein Liebespartner sein, ist es aber oft. **Freundschaft:** Ein vertrauter Freund kann diese Rolle ausfüllen. **Arbeit:** Auch ein Mentor oder eine Kollegin kann jemand sein, der auf deine Gefühle achtet. **Familie:** Auch ein Familienmitglied kann eine besondere Person sein, doch der MSPSS fragt die Familie getrennt."
+     }
+    ]
+   },
+   {
+    "h": "Stärken und blinde Flecken",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Ist deine Punktzahl hoch, gibt es einen Menschen, auf den du besonders zählen kannst, und das kann in schweren Zeiten eine Ressource sein. Der blinde Fleck: Alle Unterstützung auf einen Menschen zu bauen, ist riskant; ändert sich seine Lebenssituation, kann auch deine Unterstützung ins Wanken geraten. Bei niedriger Punktzahl kann die Stärke Unabhängigkeit und Selbstständigkeit sein; der blinde Fleck ist das stille Hinnehmen der Einsamkeit."
+     }
+    ]
+   },
+   {
+    "h": "Abgrenzung",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Besondere Person und Familie.** Erfüllt derselbe Mensch beides, sind die Subskalen nicht unabhängig. **Unterstützung und Bindungsangst.** Die Angstskala des ECR-R zeigt, wie sehr du das Verlassenwerden fürchtest; der MSPSS, wie erreichbar du Unterstützung empfindest. **Unterstützung und Einsamkeit.** Der UCLA-3 misst das Gefühl des Mangels, der MSPSS die Verfügbarkeit, daher können die beiden Ergebnisse voneinander abweichen."
+     }
+    ]
+   },
+   {
+    "h": "Niedrige, mittlere und hohe Punktzahl",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Die drei folgenden Beschreibungen beruhen auf Dritteln des möglichen Bereichs von 1–7. Das ist die eigene Orientierungseinteilung der App, kein veröffentlichter Grenzwert."
+     },
+     {
+      "k": "p",
+      "t": "**Niedrigerer Mittelwert:** Im Moment hast du nicht das Gefühl, dass es einen wirklich nahen Menschen gibt, auf den du dich verlassen kannst. Das ist kein Urteil, nur eine Information über deine Beziehungen. **Mittlerer Mittelwert:** Es gibt jemanden, aber nicht in jeder Situation fühlst du dich sicher. **Höherer Mittelwert:** Es gibt einen Menschen, auf den du auch in der Not zählen zu können glaubst. Die Punktzahl allein sagt nicht, wie gegenseitig das ist."
+     }
+    ]
+   },
+   {
+    "h": "Fälle",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Dóra, Márton und Katalin sind erfundene Figuren in unterschiedlichen Lebenslagen."
+     },
+     {
+      "k": "h3",
+      "t": "Dóra, 27, Entwicklerin in einer neuen Stadt"
+     },
+     {
+      "k": "p",
+      "t": "Dóra ist vor einem halben Jahr umgezogen und erreichte auf der Subskala einen Mittelwert von 2,3. Bei der Arbeit sind die Leute nett zu ihr, aber ihre alten Freunde sind weit weg."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Jeder hat seine eigenen Sorgen, ich will nicht alles auf sie abladen.“",
+       "„Wem könntest du eine Kleinigkeit erzählen, die nicht nach einem großen Problem aussieht?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Die Zeit zwischen dem Verlust der alten Stütze und dem Entstehen einer neuen ist unbequem, aber nicht endgültig.",
+      "layer": "példa"
+     },
+     {
+      "k": "h3",
+      "t": "Márton, 44, Vater von zwei Kindern"
+     },
+     {
+      "k": "p",
+      "t": "Mártons Mittelwert beträgt 6,8, aber alle derartigen Gespräche führt er mit seiner Frau. Seine Frau ist oft müde."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Ich erzähle ihr alles, aber in letzter Zeit sehe ich, dass sie es nicht schafft.“",
+       "„Was wäre, wenn es noch einen Menschen gäbe, dem du manchmal etwas sagen könntest?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Auch bei hoher Punktzahl kann das Netz brüchig sein, wenn alles auf einem einzigen Menschen ruht.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "h3",
+      "t": "Katalin, 61, frisch verwitwet"
+     },
+     {
+      "k": "p",
+      "t": "Katalins Mittelwert beträgt 3,5. Seit dem Tod ihres Mannes rufen ihre Kinder regelmäßig an, aber sie hat nicht das Gefühl, dass sie sie verstehen würden."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Sie rufen an, aber sie wissen nicht, wie das ist.“",
+       "„An wessen Nachricht hast du in letzter Zeit gedacht?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Wem könntest du sagen, dass nicht die Menge an Hilfe fehlt, sondern das Verständnis?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Kommunikationsbeispiele",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "Zu jemandem, der wichtig ist: „Ich möchte dir etwas erzählen, und es wäre wichtig, dass du mir zuhörst.“",
+       "Zu dir selbst: „Zu bitten ist nicht dasselbe wie zu belasten.“",
+       "Wenn der andere es lösen will: „Diesmal reicht es, wenn du mir zuhörst.“"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Übungen",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wenn bei einer Aufgabe eine schmerzhafte Erinnerung hochkommt, leg sie beiseite und sprich mit jemandem."
+     },
+     {
+      "k": "h3",
+      "t": "1. Die vier Sätze"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* erkennen, an wen du bei jeder Aussage denkst. *Dauer:* zehn Minuten. Schreib die vier Aussagen auf und neben jede die Person, an die du denkst. Steht bei jeder ein anderer Name, ist auch das eine Information."
+     },
+     {
+      "k": "h3",
+      "t": "2. Eine kleine Bitte"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* das Bitten erleben. *Dauer:* fünf Minuten. Wähle jemanden und bitte um etwas Kleines, wobei er gern hilft, zum Beispiel einen Rat, einen Anruf oder einen Spaziergang."
+     },
+     {
+      "k": "h3",
+      "t": "3. Ein gemeinsamer Rhythmus"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* die alltägliche Nähe stärken. *Dauer:* einmal pro Woche. Vereinbare mit jemandem einen regelmäßigen Termin, an dem nichts Besonderes ansteht und ihr einfach zusammen seid."
+     },
+     {
+      "k": "h3",
+      "t": "4. Gegenseitigkeit"
+     },
+     {
+      "k": "p",
+      "t": "*Wozu es gut ist:* den zweiseitigen Charakter von Unterstützung zu bemerken. *Wie viel:* zehn Minuten. Schreib auf, wessen Stütze du bist und was du ihm gibst."
+     }
+    ]
+   },
+   {
+    "h": "Wann lohnt es sich, Hilfe zu suchen?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wenn das Fehlen eines nahen Menschen schon deinen Alltag erschwert, dein Interesse an Dingen verschwindet, du seit Wochen schlecht schläfst oder das Gefühl hast, dass es keinen Sinn hat weiterzumachen, sprich mit deiner Hausärztin oder deinem Hausarzt oder such eine Psychologin bzw. einen Psychologen auf. Du kannst jederzeit mit jemandem sprechen: 116-123 ist die Nummer des Lelki Elsősegély Telefonszolgálat (ungarischer telefonischer Seelsorge-Erstdienst). Wenn dein Leben in unmittelbarer Gefahr ist, ruf die 112 an."
+     }
+    ]
+   },
+   {
+    "h": "Literatur und Grenzen",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Die Grundlagenarbeit des MSPSS stammt von Zimet und Kollegen (1988); die Struktur mit drei Subskalen wurde an mehreren Stichproben bestätigt (Zimet und Kollegen, 1990; Dahlem und Kollegen, 1991). Die Unterscheidung zwischen wahrgenommener und erhaltener Unterstützung behandelt Uchino (2009), eine alternative Erklärung des Mechanismus Lakey und Orehek (2011); zur Rolle der Unterstützungsquellen in den Lebensphasen äußert sich die Übersichtsarbeit von Gariépy und Kollegen (2016). Den englischen Wortlaut der Items und die Zuordnung zu den Subskalen liefert Tabelle 1 von Goulart und Kollegen (2026), die Antwortstufen Hayat und Kollegen (2026).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Nicht überprüft: die Gültigkeit der ungarischen Übersetzung, der vollständige Text der Originalarbeit (die Items habe ich aus einer frei zugänglichen Sekundärquelle abgeglichen) und die Bereichsgrenzen. Das Ergebnis ist keine Diagnose."
+     }
+    ]
+   }
+  ]
+ },
+ "mspss.total": {
+  "title": "Wahrgenommene soziale Unterstützung (MSPSS-Gesamtmittelwert)",
+  "sections": [
+   {
+    "h": "Kurz gesagt",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Am Dienstagabend erreicht dich eine Nachricht, die du nicht allein tragen willst. Du könntest drei verschiedene Menschen anrufen und überlegst trotzdem, wer Zeit hat und wer dich verstehen würde.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Die zwölf MSPSS-Aussagen tasten ab, wie viel Hilfe du in einer Notlage von deinem Umfeld erwartest. Sie ordnen sich in drei Gruppen: eine besondere Person, Familie und Freunde. Du antwortest auf einer siebenstufigen Skala, und der Mittelwert der zwölf Antworten ergibt das Gesamtergebnis. Eine höhere Zahl bedeutet mehr wahrgenommene Unterstützung, aber auch die drei Quellen verdienen einen eigenen Blick.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Wenn dir von den drei Quellen nur eine bliebe, welche würdest du am meisten vermissen?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Was die Skala misst und was nicht",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Das Instrument mit zwölf Items und drei Subskalen wurde von Zimet und Kollegen (1988) vorgestellt. Eine Folgearbeit prüfte seine Struktur auch bei Schwangeren, Jugendlichen und Ärzten (Zimet und Kollegen, 1990)."
+     },
+     {
+      "k": "p",
+      "t": "Der Gesamtmittelwert gibt das allgemeine Niveau der wahrgenommenen Unterstützung an. Er fasst drei getrennte Quellen zusammen und kann deshalb verdecken, dass eine stark und eine andere schwach ist. Die tatsächlich erhaltene Hilfe, die Tiefe der Beziehungen und das, was du anderen gibst, bleiben außen vor. Eine validierte ungarische Fassung ist mir nicht bekannt, und aus der Originalarbeit ergab sich kein überprüfbarer Bereich, daher wird auch keiner angegeben."
+     }
+    ]
+   },
+   {
+    "h": "Wie sie funktioniert",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Für die günstige Wirkung von Unterstützung gibt es zwei Haupterklärungen: den Haupteffekt (Unterstützung tut grundsätzlich gut) und die Stresspuffer-Theorie (sie schützt vor allem bei starker Belastung, siehe Cohen und Wills, 1985). Eine Metaanalyse zu Kindern und Jugendlichen stützte den Haupteffekt und fand den Puffereffekt vor allem bei chronisch kranken jungen Menschen (Rueger und Kollegen, 2016).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "In einer großen Metaanalyse hatten beziehungsreichere Menschen eine anderthalbfach höhere Überlebenschance (Holt-Lunstad, 2010), doch das bezieht sich auf breitere Maße der sozialen Einbettung, nicht auf den MSPSS.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Der Gesamtmittelwert zeigt, womit du rechnest; er zeigt nicht, ob du angebotene Hilfe auch annehmen kannst.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Woher es kommen kann",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wahrgenommene Unterstützung baut sich aus der Qualität deiner Beziehungen, früheren Erfahrungen und deiner aktuellen Lebenslage auf. Nach einem Umzug, einer Krankheit, einem Trauerfall oder einer Trennung kann sich dein Netz neu ordnen. Auch wie gut du um Hilfe bitten kannst, spielt eine Rolle.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Die Punktzahl verrät dir nicht die Ursache: Es können glückliche oder schwierige Umstände sein, aber auch eine eingeübte Gewohnheit.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Unerfüllte Bedürfnisse und innerer Konflikt",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Zugehörigkeit und Sicherheit. Die Spannung verläuft oft zwischen Selbstständigkeit und Angewiesensein: Du würdest gern fragen, fürchtest aber, schwach zu wirken."
+     }
+    ]
+   },
+   {
+    "h": "Typische automatische Gedanken",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "„Ich löse das allein.“",
+       "„Ich will mich auf niemanden stützen.“",
+       "„Wenn ich in Not bin, zeigt sich ohnehin, auf wen man zählen kann.“"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Auslösende Situationen und aufrechterhaltende Kreisläufe",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Krankheit, eine große Entscheidung, Trennung, Wechsel. Aufrechterhaltender Kreislauf: Du bittest nicht, also zeigt sich nicht, wer helfen würde, und das bestärkt den Glauben, allein zu sein."
+     }
+    ]
+   },
+   {
+    "h": "Lebensbereiche",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Partnerschaft und Familie:** eine primäre, aber nicht die einzige Quelle. **Freunde:** flexiblere, gewählte Unterstützung. **Arbeit:** Kolleginnen, Kollegen und Vorgesetzte können ebenfalls Stütze sein. **Gesundheit:** Bei Krankheit sind sowohl die praktische als auch die emotionale Seite der Unterstützung wichtig."
+     }
+    ]
+   },
+   {
+    "h": "Stärken und blinde Flecken",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Bei hohem Gesamtmittelwert ist Unterstützung eine Ressource. Der blinde Fleck: Hinter einer hohen Zahl kann eine einzige brüchige Quelle stehen. Bei einem niedrigeren Wert kann Selbstständigkeit eine Stärke sein; der blinde Fleck ist, dass die Bitte um Hilfe ausbleibt."
+     }
+    ]
+   },
+   {
+    "h": "Abgrenzung",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Unterstützung und Einsamkeit.** Der UCLA-3 fragt nach fehlender Gesellschaft; der MSPSS nach dem Gefühl, dass Hilfe erreichbar ist. **Wahrgenommene und erhaltene Unterstützung.** Beide können auseinanderliegen, weil sie unterschiedliche Hintergründe haben. **Unterstützung und Bedürfnisbefriedigung.** Die Verbundenheitsskala des BPNSFS fragt, wie viel Zugehörigkeit du erlebst."
+     }
+    ]
+   },
+   {
+    "h": "Niedrige, mittlere und hohe Punktzahl",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Die drei kurzen Beschreibungen folgen gleichen Teilen der Skala von 1–7. Sie sind ein eigenes Orientierungsmittel der App, ohne wissenschaftlichen Grenzwert dahinter."
+     },
+     {
+      "k": "p",
+      "t": "**Niedriger:** Du nimmst wenig Unterstützung wahr. **Mittel:** Die Unterstützung ist gemischt, je nach Quelle und Situation. **Höher:** Du empfindest dein Umfeld im Allgemeinen als verlässlich."
+     }
+    ]
+   },
+   {
+    "h": "Fälle",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Anna, Tibor und Mária sind erfundene Figuren; ihre Situationen unterscheiden sich voneinander."
+     },
+     {
+      "k": "h3",
+      "t": "Anna, 33, alleinstehende Grafikerin"
+     },
+     {
+      "k": "p",
+      "t": "Annas Gesamtmittelwert beträgt 5,6, bei der Subskala „besondere Person“ aber 2,0. Auf Freunde und Familie kann sie zählen, eine Partnerschaft hat sie nicht."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Ich habe Menschen, auf die ich mich stützen kann, aber nie einen einzigen.“",
+       "„Was würde dieser eine Mensch für dich bedeuten?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Der Gesamtmittelwert verdeckt, welche Quelle fehlt.",
+      "layer": "példa"
+     },
+     {
+      "k": "h3",
+      "t": "Tibor, 52, pendelnder Arbeitnehmer"
+     },
+     {
+      "k": "p",
+      "t": "Tibors Mittelwert beträgt 3,2. Seine Familie lebt weit weg, Freunde hat er wenige, und die Kollegen wechseln."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Ich regle alles allein.“",
+       "„Wer kennt dich gut genug, um zu merken, wenn etwas nicht stimmt?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Auch bei niedrigem Mittelwert kann Selbstständigkeit eine Stärke sein, aber wenn Hilfe nötig ist, kann ein Mensch fehlen.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "h3",
+      "t": "Mária, 70, Rentnerin"
+     },
+     {
+      "k": "p",
+      "t": "Márias Mittelwert beträgt 6,4. Sie sieht ihre Kinder und Freundinnen oft."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Ich habe großes Glück.“",
+       "„Wem bist du die Stütze?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Wem gibst du Unterstützung, und was bekommst du dafür zurück?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Kommunikationsbeispiele",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "„Ich habe eine schlechte Zeit hinter mir, und es würde mir guttun, mit jemandem zu reden.“",
+       "Zu dir selbst: „Wenn ich bitte, weiß der andere wenigstens, was ich brauche.“",
+       "Wenn Hilfe angeboten wird: „Danke, heute wäre das die größte Hilfe.“"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Übungen",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wenn dich eine Übung traurig stimmt, brich ab und such dir einen Menschen, mit dem du reden kannst."
+     },
+     {
+      "k": "h3",
+      "t": "1. Die drei Listen"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* die drei Quellen sehen. *Dauer:* eine Viertelstunde. Nimm drei Spalten: besondere Person, Familie, Freunde, und schreib daneben, worauf du bei ihnen zählen kannst."
+     },
+     {
+      "k": "h3",
+      "t": "2. Eine fehlende Quelle"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* die schwächste Quelle verstehen. *Dauer:* zehn Minuten. Überleg, was hinter der Quelle steht, die du gerade nicht als erreichbar empfindest."
+     },
+     {
+      "k": "h3",
+      "t": "3. Eine neue Bitte"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* das Bitten üben. *Dauer:* fünf Minuten. Bitte jemanden um eine kleine Hilfe und halte die Reaktion fest."
+     },
+     {
+      "k": "h3",
+      "t": "4. Gegenseitigkeit"
+     },
+     {
+      "k": "p",
+      "t": "*Wozu es gut ist:* Gegenseitigkeit sichtbar zu machen. *Wie viel:* zehn Minuten. Halte fest, wen du in den letzten Wochen unterstützt hast."
+     }
+    ]
+   },
+   {
+    "h": "Wann lohnt es sich, Hilfe zu suchen?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wenn der Mangel an Unterstützung wochenlang gedrückte Stimmung, schlechten Schlaf oder Hoffnungslosigkeit mit sich bringt, such deine Hausärztin oder deinen Hausarzt oder eine Psychologin bzw. einen Psychologen auf. Wenn du daran denkst, dir etwas anzutun, oder das Gefühl hast, dass es keinen Sinn hat weiterzumachen, bleib nicht allein: 116-123 ist die Nummer des Lelki Elsősegély Telefonszolgálat (ungarischer telefonischer Seelsorge-Erstdienst). Wenn dein Leben in unmittelbarer Gefahr ist, ruf die 112 an."
+     }
+    ]
+   },
+   {
+    "h": "Literatur und Grenzen",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Die Grundlagenarbeit der Skala stammt von Zimet und Kollegen (1988); Studien der folgenden Jahre bestätigten die Struktur mit drei Subskalen. Die Wirkmechanismen erörtern Cohen und Wills (1985) sowie Rueger und Kollegen (2016); auf den Zusammenhang zwischen Beziehungen und Sterblichkeit weist die Metaanalyse von Holt-Lunstad und Kollegen (2010) hin. Die Quelle des Itemwortlauts ist Goulart und Kollegen (2026), die der Antwortstufen Hayat und Kollegen (2026); beide sind frei zugänglich.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Nicht überprüfen konnte ich die ungarische Fassung, den vollständigen Text der Grundlagenarbeit und eine mögliche Bereichsgrenze. Der Gesamtmittelwert ist beschreibend, nicht diagnostisch."
      }
     ]
    }
@@ -108098,6 +109682,665 @@ export const chaptersL={
      {
       "k": "p",
       "t": "Was kann dieses Kapitel nicht? Aus drei Sätzen wird kein differenziertes Porträt, und ein einziger Antwortzeitpunkt kann auch einen schlechten Tag festhalten. Keine Fachperson hat es durchgelesen, der ungarische Text ist ungeprüft, die Bereiche sind erfunden. Begeisterung ist weder ein Verdienst noch eine Diagnose. Wenn deine Energie seit Wochen dauerhaft aufgebraucht ist oder der Schwung unkontrollierbar überschießt, such eine Hausärztin oder einen Psychologen auf. Wenn deine Abende unerträglich schwer sind, spricht die Hotline für seelische Erste Hilfe unter 116-123 (Ungarn) mit dir; wenn du in unmittelbarer Gefahr bist, wähle 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU)."
+     }
+    ]
+   }
+  ]
+ },
+ "wfc.FIW": {
+  "title": "Konflikt von der Familie in die Arbeit (FIW)",
+  "sections": [
+   {
+    "h": "Kurz gesagt",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Morgens hat das Kind Fieber, die Nachbarin kann es auch nicht betreuen, und du schreibst gleichzeitig deiner Chefin und versuchst, den Termin am Vormittag zu verschieben. Mittags sitzt du vor dem Laptop, aber dein Kopf ist noch zu Hause.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Die Richtung Familie → Arbeit der Netemeyer-Skala besteht ebenfalls aus fünf Aussagen: Stören die Ansprüche deiner Familie oder deines Partners die Arbeit, musst du Arbeitsaufgaben wegen des Zeitbedarfs zu Hause aufschieben, bleibt bei der Arbeit etwas wegen der Familie liegen, behindert das Zuhause pünktliches Erscheinen, tägliche Aufgaben oder Überstunden, und beeinflusst familiäre Anspannung die Qualität deiner Arbeit. Das Ergebnis ist ein Mittelwert von eins bis sieben.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Die Skala misst die Störung, die von zu Hause in die Arbeit hineinreicht, also wie sehr das Familienleben in die Arbeitsausübung hineinspielt. Sie sagt nicht, ob die Lage zu Hause schwer ist, nur, ob du ihre Wirkung bei der Arbeit spürst.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Welche häusliche Angelegenheit sickert auch in deinen Arbeitstag, und wen könntest du dabei um Hilfe bitten?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Was die Skala misst und was nicht",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Der Konflikt Familie → Arbeit ist eine der beiden von Netemeyer und Kollegen (1996) entwickelten Skalen. Die englischen Aussagen habe ich anhand der frei lesbaren Tabellen von Min und Kollegen (2025) beziehungsweise Cataldo und Kollegen (2025) überprüft, die sieben Antwortstufen und die Richtung der Auswertung anhand einer neueren Arbeit (Coşkuner Aktaş und Kollegen, 2026)."
+     },
+     {
+      "k": "p",
+      "t": "Häusliche Belastung misst die Skala nicht: Eine kinderreiche Familie kann eine niedrige Zahl bekommen, wenn der Arbeitsplatz flexibel ist, ein kleiner Haushalt eine hohe, wenn der Arbeitsplatz starr ist. Was dahintersteckt, verrät die Zahl nicht. Für die Carlson-Konfliktskala existiert eine ungarische Validierung (Ádám und Konkoly Thege, 2017); diese zehn Items sind ein anderes Instrument, und dafür fand ich keine ungarische Validierung. Auch einen Bereichsgrenzwert habe ich nicht überprüft."
+     }
+    ]
+   },
+   {
+    "h": "Wie sie funktioniert",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Eine Metaanalyse verband den Konflikt in beiden Richtungen mit Arbeits-, Familien- und allgemeinen Ergebnissen und fand den Zusammenhang innerhalb desselben Bereichs stärker (Amstad und Kollegen, 2011).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "In einer Zusammenfassung von Längsschnittstudien sagten der von der Familie ausgehende Konflikt und die Beanspruchung einander ebenfalls voraus, aber nur in bescheidenem Maß (β = 0,03 und 0,05; Nohe und Kollegen, 2015). Der Zusammenhang kann also in beide Richtungen verlaufen und ist in keiner stark.",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Die Zusammenfassung von Ford und Kollegen (2007) lenkt ebenfalls den Blick auf Querbeziehungen zwischen den beiden Lebensbereichen. Demnach kann das, was zu Hause schwer ist, auch bei der Arbeit Spuren hinterlassen.",
+      "layer": "modell"
+     }
+    ]
+   },
+   {
+    "h": "Woher es kommen kann",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Ein möglicher Weg ist die Familiensituation selbst: ein kleines Kind, ein kranker Elternteil, eine Pflegeaufgabe, Streit mit dem Partner oder eine ungleiche Verteilung der Hausarbeit. Ein anderer ist fehlende Unterstützung: Gibt es keinen flexiblen Arbeitsplatz, keine Großeltern, keinen Babysitter oder keine geteilte Last, rutscht die häusliche Herausforderung in die Arbeitszeit. Als dritter kommt Spannung in der Partnerschaft in Frage: Ein unausgesprochener Streit kann auch während der Arbeitszeit stören.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Das sind mögliche Wege; welcher auf dich zutrifft, kann sich aus deiner Lebenssituation zeigen. Eine Familienaufgabe zu erledigen ist kein Fehler, der Konflikt entsteht aus dem zeitlichen Zusammenstoß zweier Erwartungen.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Unerfüllte Bedürfnisse und innerer Konflikt",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Zwei Bedürfnisse können kollidieren: die Fürsorge für die Angehörigen und verlässliches Arbeiten. Beides ist wertvoll, die Spannung beginnt dort, wo beides zu einer Zeit nicht Platz hat."
+     }
+    ]
+   },
+   {
+    "h": "Typische automatische Gedanken",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "„Meine Kollegen denken sicher, dass ich nicht engagiert genug bin.“",
+       "„Wenn zu Hause etwas los ist, kann ich mich nicht auf die Arbeit konzentrieren.“",
+       "„Ich kann nicht sagen, dass es zu Hause schwer ist.“",
+       "„Ich bin überall nur halb da.“"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Auslösende Situationen und aufrechterhaltende Kreisläufe",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Ein krankes Kind, Schulferien, die Pflege eines Elternteils, ein Umzug, ein unausgesprochener Streit mit dem Partner. Aufrechterhaltender Kreislauf: Die häusliche Sorge sickert in die Arbeit, die Arbeitsleistung sinkt, du wirst deswegen ängstlich, und die Angst nimmt deine Aufmerksamkeit noch mehr in Anspruch, zu Hause und bei der Arbeit."
+     }
+    ]
+   },
+   {
+    "h": "Lebensbereiche",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Arbeit:** Verspätungen, liegen gebliebene Aufgaben, nachlassende Aufmerksamkeit. **Partnerschaft:** Streit über die Verteilung der häuslichen Last wirkt sich auf die Arbeit aus. **Kinder oder ältere Angehörige:** Der Zeitbedarf der Pflege kann unvorhersehbar sein. **Gesundheit:** Anhaltende Anspannung wirkt sich auch auf Schlaf und Energie aus."
+     }
+    ]
+   },
+   {
+    "h": "Stärken und blinde Flecken",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Bei niedrigem Mittelwert kann es sein, dass sich die beiden Bereiche gut trennen oder dass genug Unterstützung hinter dir steht. Dann stellt sich die Frage, ob du die häusliche Schwierigkeit nur unterdrückst, damit sie nicht sichtbar wird. Bei höherem Mittelwert ist die Sorge um die Familie deine Stärke, und das Risiko ist, dass am Arbeitsplatz niemand von deiner Lage weiß und du deshalb auch keine Hilfe bekommst."
+     },
+     {
+      "k": "p",
+      "t": "Störung, die von der Familie ausgeht, bedeutet nicht immer Probleme zu Hause. Die Krankheit eines kleinen Kindes, eine Krankenhausuntersuchung eines Elternteils oder ein Umzug können alle in die Arbeitszeit rutschen, ohne dass die Familie schlecht funktioniert. Die Skala misst dieses Rutschen, deshalb können hinter zwei gleichen Mittelwerten sehr unterschiedliche Lebenssituationen stehen.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Welche der häuslichen Angelegenheiten könntest du außerhalb der Arbeitszeit erledigen oder jemand anderem überlassen, und welche kannst nur du regeln?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Abgrenzung",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Familie → Arbeit und Arbeit → Familie.** Die Richtungen zählen getrennt; die eine kann niedrig, die andere hoch sein. **Konflikt und häusliche Last.** Eine schwierige häusliche Lage löst nicht unbedingt eine hohe Punktzahl aus, und umgekehrt. **Konflikt und Stress.** Der PSS-10 misst den allgemeinen wahrgenommenen Stress; die beiden Zahlen können sich gemeinsam bewegen, sind aber nicht identisch."
+     },
+     {
+      "k": "p",
+      "t": "Die Skala ist eine Selbstauskunft: Sie hält fest, wie du die Wirkung häuslicher Angelegenheiten auf deine Arbeit erlebst. Das kann davon abweichen, wie deine Führungskraft oder deine Kollegen es sehen. Manche bemühen sich sehr, dass man ihnen nichts anmerkt, und dann kann der Mittelwert hoch sein, während von außen alles in Ordnung scheint. Bei anderen ist es umgekehrt: Sie geben wenig Konflikt an, obwohl ihr Umfeld viel Verrutschen bemerkt.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Wenn du deinen nächsten Kollegen fragen würdest, was er von deinen häuslichen Lasten sieht, würde er dasselbe antworten, was du empfindest?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Niedrige, mittlere und hohe Punktzahl",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Die drei folgenden Bereiche sind Drittel des Bereichs von eins bis sieben, die eigene Orientierungseinteilung der App, kein veröffentlichter Grenzwert."
+     },
+     {
+      "k": "p",
+      "t": "**Niedrigerer Mittelwert:** Das Zuhause stört deine Arbeit selten. **Mittlerer Mittelwert:** Es kommt von Zeit zu Zeit vor, vor allem in dichten Phasen. **Höherer Mittelwert:** Häusliche Aufgaben greifen oft in deine Arbeit ein; es lohnt sich zu schauen, was Entlastung brächte."
+     }
+    ]
+   },
+   {
+    "h": "Fälle",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Die drei folgenden Figuren sind erfunden; jede befindet sich in einer anderen häuslichen Lage."
+     },
+     {
+      "k": "h3",
+      "t": "Szilvia, 34, Mutter eines kleinen Kindes"
+     },
+     {
+      "k": "p",
+      "t": "Szilvias Mittelwert beträgt 5,8. Das Kind ist oft krank, und sie hat sich nicht getraut, ihrem Arbeitgeber zu sagen, wie schwer es ist."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Ich möchte nicht, dass man denkt, ich sei nicht zuverlässig.“",
+       "„Was würde passieren, wenn du deiner Führungskraft sagtest, dass du gerade eine schwierige Zeit durchmachst?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Die unausgesprochene häusliche Last kommt bei der Arbeit zum Vorschein.",
+      "layer": "példa"
+     },
+     {
+      "k": "h3",
+      "t": "Gergő, 50, Sohn, der einen kranken Elternteil pflegt"
+     },
+     {
+      "k": "p",
+      "t": "Gergős Mittelwert beträgt 6,4. Auch bei der Arbeit ist er in Gedanken bei der Versorgung seines Elternteils."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Wenn das Telefon klingelt, zieht sich mein Magen zusammen.“",
+       "„Mit wem könntest du einen Teil der Pflege teilen?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Den Verlauf der Pflege kann man schwer vorhersehen, und das spürt man auch bei der Arbeit. Das ist ein Merkmal der Lage, nicht der Persönlichkeit von Gergő.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "h3",
+      "t": "Mónika, 28, Grafikerin ohne Kinder"
+     },
+     {
+      "k": "p",
+      "t": "Mónikas Mittelwert beträgt 2,2. Sie teilt sich die Hausarbeit mit ihrem Partner, und ihr Arbeitsplatz ist flexibel."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Wenn zu Hause etwas ist, können wir darüber reden.“",
+       "„Was hilft dabei, dass das so funktioniert?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Welche Vereinbarung oder Unterstützung hilft am meisten, dass häusliche Angelegenheiten die Arbeit nicht stören?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Kommunikationsbeispiele",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "Zur Führungskraft: „Ich bin gerade in einer Phase, in der ich nachmittags Flexibilität bräuchte; die Fristen halte ich ein.“",
+       "Zum Partner: „Ich bräuchte, dass du diese Woche das Kind abholst, weil ich eine wichtige Frist habe.“",
+       "Zu dir selbst: „Um Hilfe zu bitten gehört zur Verlässlichkeit, es ist nicht ihr Gegenteil.“"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Übungen",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wenn dir eine Übung zu viel wird, halte an und wende dich an jemanden, dem du vertraust."
+     },
+     {
+      "k": "h3",
+      "t": "1. Das Durchsickern-Tagebuch"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* erkennen, welche häuslichen Angelegenheiten den Arbeitsplatz erreichen. *Dauer:* fünf Minuten täglich eine Woche lang. Schreib auf, wann und was dich gestört hat."
+     },
+     {
+      "k": "h3",
+      "t": "2. Lastenkarte"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* die Lasten überblicken. *Dauer:* etwa zwanzig Minuten. Liste die häuslichen Aufgaben auf, daneben, wer sie erledigt und was du weitergeben könntest."
+     },
+     {
+      "k": "h3",
+      "t": "3. Ein offenes Gespräch"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* aussprechen, was du bisher für dich behalten hast. *Dauer:* eine Viertelstunde. Sag deiner Führungskraft oder einem Kollegen, was deine Lage erleichtern würde."
+     },
+     {
+      "k": "h3",
+      "t": "4. Notfallplan"
+     },
+     {
+      "k": "p",
+      "t": "*Wozu es gut ist:* sich auf unerwartete Situationen vorzubereiten. *Wie viel:* zehn Minuten. Überleg dir, auf wen du zählen könntest, wenn morgen etwas dazwischenkäme."
+     }
+    ]
+   },
+   {
+    "h": "Wann lohnt es sich, Hilfe zu suchen?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wenn die häusliche und die berufliche Last zusammen seit Wochen deinen Schlaf verschlechtern, Angst, anhaltend gedrückte Stimmung oder völlige Erschöpfung verursachen, lohnt es sich, eine Hausärztin, einen Hausarzt oder eine Psychologin bzw. einen Psychologen aufzusuchen. Steht zu Hause deine Sicherheit auf dem Spiel, warte nicht. Das Lelki Elsősegély Telefonszolgálat (ungarischer telefonischer Seelsorge-Erstdienst) ist rund um die Uhr unter 116-123 erreichbar, und bei unmittelbarer Lebensgefahr kannst du unter 112 Hilfe holen."
+     }
+    ]
+   },
+   {
+    "h": "Literatur und Grenzen",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Die Quelle der Skala ist die Arbeit von Netemeyer und Kollegen (1996). Als Hintergrund dienten zu den Ergebnissen die Übersichten von Amstad (2011) und Allen (2000), zum Zusammenhang mit der Anspannung Nohe (2015) und zum Übergreifen zwischen den Bereichen Ford (2007).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Die ungarische Übersetzung ist nicht validiert, den vollständigen Text der Originalarbeit habe ich nicht gelesen, und die Zwischenbeschriftungen der Antwortstufen sind nicht bekannt. Das Ergebnis ist beschreibend, keine Diagnose und für arbeitsrechtliche Entscheidungen nicht zu verwenden."
+     }
+    ]
+   }
+  ]
+ },
+ "wfc.WIF": {
+  "title": "Konflikt von der Arbeit in die Familie (WIF)",
+  "sections": [
+   {
+    "h": "Kurz gesagt",
+    "level": "r",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Freitagnachmittag, Viertel vor fünf, du schreibst noch eine E-Mail, weil „das schnell erledigt ist“. Um halb sieben kommst du nach Hause, das Familienprogramm ist schon halb vorbei, und im Kopf kreist noch immer die Arbeitssache.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Die Richtung Arbeit → Familie der Netemeyer-Skala besteht aus fünf Aussagen: Greift die Arbeit in dein Zuhause ein, erschwert sie es dir, deinen familiären Verpflichtungen nachzukommen, bleibt zu Hause etwas wegen der Anforderungen der Arbeit liegen, verursacht sie Anspannung, und musst du Familienpläne umorganisieren. Die Skala hat sieben Stufen, die Punktzahl ist das arithmetische Mittel der fünf Antworten, und je höher sie ist, desto mehr Konflikt zeigt sie an.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Die Aussagen spiegeln deine Wahrnehmung: nicht die Zahl der geleisteten Stunden, sondern wie sehr die Arbeit dein Zuhause behindert. Zwei Menschen mit derselben Arbeitszeit können unterschiedliche Werte erhalten.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Welche abendliche oder Wochenend-Unternehmung wurde zuletzt von der Arbeit verdrängt?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Was die Skala misst und was nicht",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Netemeyer und Kollegen (1996) entwickelten zwei getrennte Skalen: Die eine misst den Konflikt Arbeit → Familie, die andere Familie → Arbeit. Die fünf Aussagen hier gehören zur ersten. Den englischen Itemwortlaut habe ich anhand der Tabellen zweier frei zugänglicher Arbeiten abgeglichen (Min und Kollegen, 2025; Cataldo und Kollegen, 2025)."
+     },
+     {
+      "k": "p",
+      "t": "Die Skala liefert eine Zahl für die Kollision; über den Wert von Arbeit oder Familie sagt sie nichts, und die Ursache zeigt sie auch nicht: Es können lange Arbeitszeiten, ein unberechenbarer Dienstplan, eine schwierige häusliche Lage oder einfach hohe Belastung sein. Dieses Instrument unterscheidet sich von der Carlson-Konfliktskala, die eine veröffentlichte ungarische Validierung hat (Ádám und Konkoly Thege, 2017); für diese zehn Items fand ich keine ungarische Validierung. Ein überprüfbarer Bereichsgrenzwert stand aus der Grundlagenarbeit nicht zur Verfügung."
+     }
+    ]
+   },
+   {
+    "h": "Wie sie funktioniert",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Eine Metaanalyse, die 427 Effektstärken zusammenfasste, untersuchte den Konflikt Arbeit → Familie und Familie → Arbeit in beiden Richtungen. Beide Richtungen hingen mit Arbeits-, Familien- und allgemeinen Ergebnissen zusammen, aber stärker mit den Folgen im selben Bereich: Der Konflikt Arbeit → Familie ging enger mit arbeitsbezogenen Ergebnissen einher als mit familiären (Amstad und Kollegen, 2011).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Nach der Zusammenfassung von dreiunddreißig Längsschnittstudien beeinflussen sich der Konflikt Arbeit → Familie und die Anspannung gegenseitig: Der Konflikt sagte die spätere Anspannung leicht voraus (β = 0,08), und die Anspannung auch den Konflikt (β = 0,08); die Effekte sind klein (Nohe und Kollegen, 2015).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Nach einer einfachen Vorstellung speisen sich Arbeit und Zuhause aus demselben Rahmen von Zeit und Energie: Was bei dem einen aufgebraucht wird, fehlt beim anderen. Wer bei der Arbeit angespannt ist, kann die Anspannung mit nach Hause nehmen.",
+      "layer": "modell"
+     }
+    ]
+   },
+   {
+    "h": "Woher es kommen kann",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Nach einer Übersichtsarbeit lassen sich die Folgen des Konflikts Arbeit → Familie in drei Gruppen einteilen: arbeitsbezogene, nicht arbeitsbezogene und stressbezogene Ergebnisse (Allen und Kollegen, 2000). Die Vorläufer wurden gesondert in metaanalytischen Übersichten zusammengefasst (Michel und Kollegen, 2011; Byron, 2005).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Ein Weg ist die Struktur der Arbeit: lange und unberechenbare Arbeitszeiten, ständige Erreichbarkeit, schwer unterbrechbare Aufgaben. Ein anderer Weg ist das Fehlen von Grenzen: Ist die Arbeit auch zu Hause präsent, ist die Zeit daheim nie ganz frei. Ein dritter ist der innere Maßstab: Wer meint, bei der Arbeit immer mehr leisten zu müssen, dessen Zeit zu Hause ist von Schuldgefühlen gefärbt.",
+      "layer": "modell"
+     },
+     {
+      "k": "p",
+      "t": "Das sind mögliche Erklärungen. Welche auf dich zutrifft, kann sich aus deiner eigenen Situation ergeben.",
+      "layer": "magyarázat"
+     }
+    ]
+   },
+   {
+    "h": "Unerfüllte Bedürfnisse und innerer Konflikt",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Zwei Bedürfnisse konkurrieren: das Gefühl von Kompetenz und die Zugehörigkeit. Du möchtest gut arbeiten und zu Hause präsent sein, und was du auch wählst, das andere fühlt sich vernachlässigt an."
+     }
+    ]
+   },
+   {
+    "h": "Typische automatische Gedanken",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "„Nur noch diese eine Mail.“",
+       "„Wenn ich es heute nicht mache, wird es morgen noch schlimmer.“",
+       "„Meiner Familie erkläre ich es ohnehin.“",
+       "„Ich habe keine andere Wahl.“"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Auslösende Situationen und aufrechterhaltende Kreisläufe",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wochen vor einer Frist, unerwartete Anfragen bei der Arbeit, Homeoffice, späte Nachrichten oder wenn die Erwartung der Führungskraft unklar ist. Ein möglicher aufrechterhaltender Kreislauf: Die Arbeit greift in die Zeit zu Hause über, die Familienmitglieder sind unzufrieden, du wirst angespannter, arbeitest weniger effizient, und deshalb bleibt mehr Arbeit übrig."
+     }
+    ]
+   },
+   {
+    "h": "Lebensbereiche",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Partnerschaft:** Die ausgefallene gemeinsame Zeit und Ungeduld erzeugen Spannung. **Kinder:** Regelmäßig ausfallende Abend- oder Wochenendaktivitäten rufen ein Gefühl des Mangels hervor. **Gesundheit:** weniger Schlaf und Bewegung, mehr Anspannung. **Arbeit:** Müdigkeit kann zu Qualitätsverlust führen."
+     }
+    ]
+   },
+   {
+    "h": "Stärken und blinde Flecken",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Bei niedriger Punktzahl sind Arbeit und Zuhause relativ gut getrennt, was ein Schutzfaktor ist. Der blinde Fleck: Hinter einer kleinen Punktzahl kann auch übermäßige Abgrenzung stecken, oder der Konflikt kommt aus der anderen Richtung. Bei höherer Punktzahl kann starkes Engagement eine Stärke sein; der blinde Fleck sind Erschöpfung und die Vernachlässigung von Beziehungen."
+     },
+     {
+      "k": "p",
+      "t": "Zu den Arten des Konflikts, der von der Arbeit ausgeht, gehören die zeitliche Kollision, die mit nach Hause gebrachte Anspannung und die Notwendigkeit, wegen beruflicher Verpflichtungen die Pläne für zu Hause umzuorganisieren. Die Items berühren mehrere davon, daher können hinter demselben Mittelwert zwei Menschen in unterschiedlichen Lagen stecken: bei dem einen die lange Schicht, bei dem anderen die mit nach Hause genommene Sorge.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "p",
+      "t": "Was ist bei dir typischer: dass du nicht genug Zeit für zu Hause hast oder dass die Arbeit noch in deinem Kopf ist?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Abgrenzung",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "**Arbeit → Familie und Familie → Arbeit.** Die Richtungen zählen getrennt: Die eine kann hoch, die andere niedrig sein. **Konflikt und Burnout.** Die arbeitsbezogene Subskala des CBI misst Erschöpfung, der WIF die Kollision; sie können einander Ursache und Folge sein. **Konflikt und Arbeitsengagement.** Auch bei hohem Engagement kann es großen Konflikt geben, wenn die Arbeit viel Zeit und Aufmerksamkeit bindet."
+     }
+    ]
+   },
+   {
+    "h": "Niedrige, mittlere und hohe Punktzahl",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Die folgenden Beschreibungen sind an Drittel des Bereichs 1–7 gebunden und sind eigene Näherungen der Anwendung; ein Grenzwert aus der Literatur steht nicht dahinter."
+     },
+     {
+      "k": "p",
+      "t": "**Niedrigerer Mittelwert:** Die Arbeit behindert dein Zuhause selten. **Mittlerer Mittelwert:** Es kollidiert von Zeit zu Zeit, vor allem in dichten Phasen. **Höherer Mittelwert:** Die Arbeit greift oft in dein Zuhause über, und es lohnt sich zu schauen, was das aufrechterhält."
+     }
+    ]
+   },
+   {
+    "h": "Fälle",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Bálint, Edit und Kriszta sind erfundene Figuren in unterschiedlichen beruflichen und familiären Lagen."
+     },
+     {
+      "k": "h3",
+      "t": "Bálint, 36, Projektmanager"
+     },
+     {
+      "k": "p",
+      "t": "Bálints Mittelwert beträgt 6,2. Er prüft auch abends seine Nachrichten, und laut seiner Frau ist er „nicht anwesend“."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Ich schau nur kurz nach.“",
+       "„Was würde passieren, wenn die Mail erst am nächsten Morgen beantwortet würde?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Ständige Erreichbarkeit verwischt die Grenze zwischen Arbeit und Zuhause.",
+      "layer": "példa"
+     },
+     {
+      "k": "h3",
+      "t": "Edit, 29, Krankenschwester im Schichtdienst"
+     },
+     {
+      "k": "p",
+      "t": "Edits Mittelwert beträgt 5,4. Ihr Dienstplan ist unberechenbar, und sie muss Familienprogramme oft absagen."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Immer bin ich es, die der Familie Nein sagt.“",
+       "„Was könntest du im Voraus abstimmen, damit wenigstens ein gemeinsamer Nachmittag sicher ist?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Die Ursache kann auch in der Struktur des Dienstplans liegen, nicht in der Einstellung.",
+      "layer": "magyarázat"
+     },
+     {
+      "k": "h3",
+      "t": "Kriszta, 45, Einzelunternehmerin"
+     },
+     {
+      "k": "p",
+      "t": "Krisztas Mittelwert beträgt 3,0. Sie legt ihre Arbeitszeit selbst fest, aber laut ihrer Familie „vergisst sie oft, nach Hause zu kommen“."
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Ich liebe, was ich tue.“",
+       "„Was würdest du tun, wenn du jede Woche einen Abend für deine Familie reservierst?“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Welche Arbeitsaufgabe könntest du für einen Abend abgeben oder aufschieben?",
+      "layer": "kérdés"
+     }
+    ]
+   },
+   {
+    "h": "Kommunikationsbeispiele",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "ul",
+      "items": [
+       "Zur Führungskraft: „Nach sechs Uhr abends möchte ich, dass keine dringenden Anfragen mehr kommen, außer wenn es wirklich nötig ist.“",
+       "Zur Familie: „Ich habe heute viel gearbeitet, ich habe noch eine Stunde, danach bin ich ganz bei euch.“",
+       "Zu dir selbst: „Diese Mail kann auch morgen früh beantwortet werden.“"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Übungen",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wenn eine Übung eher dein Schuldgefühl verstärkt, brich ab und sprich mit einer vertrauten Person."
+     },
+     {
+      "k": "h3",
+      "t": "1. Die Zeitbänder einer Woche"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* sehen, wann die Arbeit mit dem Zuhause kollidiert. *Dauer:* zwanzig Minuten. Zeichne deine Woche in Zeitbänder eingeteilt und färbe die ein, in denen die Arbeit in die Zeit zu Hause eingesickert ist."
+     },
+     {
+      "k": "h3",
+      "t": "2. Eine Grenze"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* eine konkrete Regel einhalten. *Dauer:* eine Woche. Wähle eine Regel (zum Beispiel schaust du nach acht Uhr abends nicht mehr in Arbeitsnachrichten) und halte die Veränderung fest."
+     },
+     {
+      "k": "h3",
+      "t": "3. Aussprechen"
+     },
+     {
+      "k": "p",
+      "t": "*Ziel:* die unsichtbare Erwartung sichtbar machen. *Dauer:* fünfzehn Minuten. Sag deiner Führungskraft oder deinen Kollegen, mit welcher Erwartung du zu Hause nicht leben kannst."
+     },
+     {
+      "k": "h3",
+      "t": "4. Übergangsritual"
+     },
+     {
+      "k": "p",
+      "t": "*Wozu es gut ist:* der Übergang zwischen Arbeit und Zuhause. *Wie viel:* zehn Minuten. Überleg dir eine kleine Gewohnheit nach der Heimkehr, zum Beispiel einen Spaziergang oder eine Dusche, die signalisiert, dass der Arbeitstag vorbei ist."
+     }
+    ]
+   },
+   {
+    "h": "Wann lohnt es sich, Hilfe zu suchen?",
+    "level": "x",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Wenn anhaltende Anspannung durch die Arbeit Erschöpfung, Schlafstörungen, Angst oder gedrückte Stimmung verursacht und auch Ruhe nicht hilft, wende dich an eine Hausärztin, einen Hausarzt oder eine Psychologin bzw. einen Psychologen. Wenn du das Gefühl hast, dass es keinen Ausweg gibt, oder den Sinn des Lebens infrage stellst, bleib nicht allein. Du kannst jederzeit mit jemandem sprechen: 116-123 ist die Nummer des Lelki Elsősegély Telefonszolgálat (ungarischer telefonischer Seelsorge-Erstdienst). Wenn dein Leben in unmittelbarer Gefahr ist, ruf die 112 an."
+     }
+    ]
+   },
+   {
+    "h": "Literatur und Grenzen",
+    "level": "d",
+    "blocks": [
+     {
+      "k": "p",
+      "t": "Die Grundlagenarbeit der Skala ist Netemeyer und Kollegen (1996). Die Folgen überblickten Allen und Kollegen (2000), das Muster nach Bereichen Amstad und Kollegen (2011), und den wechselseitigen Zusammenhang mit der Anspannung analysierten Nohe und Kollegen (2015). Zu den Vorläufern gibt es die Metaanalysen von Michel und Kollegen (2011) und Byron (2005), zum Übergreifen zwischen den beiden Bereichen Ford und Kollegen (2007). Die ungarische Validierung der Carlson-Skala: Ádám und Konkoly Thege (2017). Den englischen Itemwortlaut habe ich anhand von Min und Kollegen (2025) und Cataldo und Kollegen (2025) abgeglichen, die siebenstufige Antwortskala anhand der Arbeit von Coşkuner Aktaş und Kollegen (2026).",
+      "layer": "kutatás"
+     },
+     {
+      "k": "p",
+      "t": "Ich konnte die ungarische Übersetzung, den vollständigen Text der Grundlagenarbeit und die Beschriftungen der ursprünglichen Antwortstufen nicht überprüfen. Das Ergebnis ist beschreibend, keine Diagnose."
      }
     ]
    }
