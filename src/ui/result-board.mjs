@@ -117,7 +117,7 @@ const RT_TEXT={
 export function resultGuide(r){
  const lay=resultLayout(r);if(lay==='none')return ''
  const [yes,no,step,route,label]=RT_TEXT[lay]
- const next=r.safety?'<p>A fenti támogatási blokk az első lépés; beszélj egy bizalmas emberrel vagy szakemberrel.</p>':`<p>${step}</p><a class="tag" href="#${route}/${rbEsc(r.id)}">${label} →</a>`
+ const next=r.safety?'<p>A fenti támogatási blokk az első lépés; beszélj egy bizalmas emberrel vagy szakemberrel.</p>':`<p>${step}</p><a class="tag" href="#${route}/${rbEsc(r.id)}"><span>${label}</span> →</a>`
  return `<section class="rt10-guide" data-layout="${lay}" aria-label="Hogyan olvasd ezt az eredményt"><div><h4>Mit jelent</h4><p>${yes}</p></div><div><h4>Mit nem jelent</h4><p>${no}</p></div><div><h4>Következő lépés</h4>${next}</div></section>`
 }
 export function resultBoard(r,old){
