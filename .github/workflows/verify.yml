@@ -38,6 +38,7 @@ jobs:
           node tests/ysq-extra-test.mjs
           node tests/result-board-test.mjs
           node tests/timeline-test.mjs
+          node tests/use-test.mjs
           node tests/states-test.mjs
           node tests/reader-test.mjs
           node tests/scoring-golden-test.mjs
@@ -66,6 +67,7 @@ jobs:
           node tests/browser-result-test.mjs
           node tests/browser-states-test.mjs
           node tests/browser-reader-test.mjs
+          node tests/browser-use-test.mjs
           node tests/browser-i18n-test.mjs
           node tests/browser-kb-test.mjs
           node tests/browser-result-i18n-test.mjs
