@@ -1487,10 +1487,10 @@
    }
   },
   {
-   "sha": "30b8a3b",
+   "sha": "debb83e",
    "date": "2026-12-16",
-   "version": "10.41",
-   "title": "10.41: színek – támogató krízisblokk, minta a sávokon, mért kontraszt",
+   "version": "10.39",
+   "title": "10.39: egységes eredménysablon, üres és hibaállapotok",
    "scales": 248,
    "tiers": {
     "A": {
@@ -1532,12 +1532,67 @@
     "en": {
      "chapters": 248,
      "tests": 59,
-     "uiKeys": 2379
+     "uiKeys": 2431
     },
     "de": {
      "chapters": 248,
      "tests": 59,
-     "uiKeys": 2379
+     "uiKeys": 2431
+    }
+   }
+  },
+  {
+   "sha": "bb1dd15",
+   "date": "2026-12-16",
+   "version": "10.39",
+   "title": "Merge origin/main a 10.39 ágba; gzip-keret vissza 520 KB-ra",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 160,
+     "avgDeep": 1648,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 248,
+   "coveragePct": 100,
+   "totalWords": 492189,
+   "uniqueWords": 460130,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 248,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 673,
+    "mismatched": 0,
+    "notRun": 1
+   },
+   "chaptersWithAllSourcesVerified": 247,
+   "translation": {
+    "huTests": 59,
+    "en": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2431
+    },
+    "de": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2431
     }
    }
   }
@@ -1585,12 +1640,12 @@
    "en": {
     "chapters": 248,
     "tests": 59,
-    "uiKeys": 2379
+    "uiKeys": 2431
    },
    "de": {
     "chapters": 248,
     "tests": 59,
-    "uiKeys": 2379
+    "uiKeys": 2431
    }
   }
  }

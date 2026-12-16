@@ -1,4 +1,4 @@
-const cacheName='psyche-static-5347ee4e2cf6'
+const cacheName='psyche-static-ff79bd66132d'
 const assets=[
   "./",
   "./index.html",
@@ -98,6 +98,7 @@ const assets=[
   "./dm-sans.woff2",
   "./resource6.mjs",
   "./src/ui/result-board.mjs",
+  "./src/ui/states.mjs",
   "./atlas6.mjs",
   "./model7.mjs",
   "./book7.mjs",
