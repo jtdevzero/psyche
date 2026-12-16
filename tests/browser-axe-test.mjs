@@ -14,7 +14,7 @@ if(!axePath||!existsSync(axePath)){
 }
 const axeSrc=readFileSync(axePath,'utf8')
 const TAGS=['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']
-const routes=['today','home','library10','info/ysq','chapter9/ysq/ei','settings','portrait','more','quality','notes','lexicon','read/ysq','studio9','insight9','plan9','reports','growth','themes','result/'+T0,'overview/0/ysq','compare/ysq']
+const routes=['today','home','library10','info/ysq','chapter9/ysq/ei','settings','portrait','more','quality','notes','lexicon','read/ysq','studio9','insight9','plan9','reports','growth','themes','result/'+T0,'overview/0/ysq','compare/ysq','intro','progress','search/alvas']
 const srv=await startServer(),browser=await launch()
 const bad=[];let runs=0
 try{

@@ -241,6 +241,7 @@ import {partial} from './partial.mjs'
 let automatic=true,delay4=180,undo4=null
 const timings=new Map()
 document.addEventListener('keydown',e=>{
+ if(e.key==='/'&&!e.ctrlKey&&!e.altKey&&!e.metaKey&&!/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)&&!e.target.isContentEditable&&!locked&&!document.body.classList.contains('focus4')){e.preventDefault();location.hash='search';return}
  if(e.ctrlKey||e.altKey||e.metaKey||e.repeat||!document.body.classList.contains('focus4')||/INPUT|SELECT|TEXTAREA/.test(e.target.tagName))return
  if(/^[1-9]$/.test(e.key))main.querySelectorAll('[data-opt]')[+e.key-1]?.click()
  if(e.key==='Backspace'){e.preventDefault();$('#undo4')?.click()}
@@ -887,10 +888,30 @@ function bindExplorer(r){
  select.onchange=draw;draw()
 }
 function more(){
- main.innerHTML='<h1>Továbbiak</h1>'+nav7()+'<div class="tabs50"><a href="#patterns">Mintázatok</a><a href="#books">Könyvtár</a><a href="#partners">Párban</a></div>'+links4([['settings','Adatok és védelem','Zárolás, mentés, visszaállítás, privát használat'],['reports','Riportok','Kijelölt mérések és nyomtatható lapok'],['history','Eredményeim','Korábbi mérések, ismétlések és törlés'],['compare','Összehasonlítás','Két mérés egy nézetben'],['library','Tudástár','Módszerek, források és korlátok'],['quality','Forrásjegyzék','Az 59 kérdőív ellenőrzési állapota'],['map','Térkép','Tesztek és célok témakörönként'],['center','Ajánlások','Szűrés időkeret és téma szerint'],['card','Profilkártya','Fő dimenziók radarral és lollipop sorokkal, nyomtatható'],['audit','Tartalmi kimutatás','Szószám, szint, forrásszám és ellenőrzés dátuma']])
+ main.innerHTML='<h1>Továbbiak</h1>'+nav7()+'<div class="tabs50"><a href="#patterns">Mintázatok</a><a href="#books">Könyvtár</a><a href="#partners">Párban</a></div>'+links4([['settings','Adatok és védelem','Zárolás, mentés, visszaállítás, privát használat'],['reports','Riportok','Kijelölt mérések és nyomtatható lapok'],['history','Eredményeim','Korábbi mérések, ismétlések és törlés'],['compare','Összehasonlítás','Két mérés egy nézetben'],['library','Tudástár','Módszerek, források és korlátok'],['quality','Forrásjegyzék','Az 59 kérdőív ellenőrzési állapota'],['map','Térkép','Tesztek és célok témakörönként'],['center','Ajánlások','Szűrés időkeret és téma szerint'],['card','Profilkártya','Fő dimenziók radarral és lollipop sorokkal, nyomtatható'],['audit','Tartalmi kimutatás','Szószám, szint, forrásszám és ellenőrzés dátuma'],['search','Keresés','Kérdőívek, skálák, fejezetek, tudástár és napló között'],['intro','Bevezető','A rövid első bemutató újranyitása']])
 }
 function progressPage(){
- main.innerHTML='<h1>Fejlődés</h1>'+nav7()+'<div class="tabs50"><a href="#plan6/0">30 / 60 / 90 nap</a><a href="#reflect6">Önreflexió</a><a href="#journal6">Idővonal</a></div><div class="tabs50"><a href="#focus">Heti fókusz</a><a href="#training">Önbizalom-edzés</a><a href="#partners">Páros összevetés</a><a href="#paths">Olvasási utak</a></div>'+practiceLink(state.notes.find(n=>n.step!=null)?.id||state.history[0]?.id||'who5')+links4([['day','Napi állapot','Hét rövid skála és egy gondolat'],['periods','Időszakok','Két tetszőleges időszak és együttjárások'],['duo','Két nézőpont','Közös gyakorlat két résztvevővel'],['timeline','Idővonal','7 és 30 napos átlagok, hőtérkép, események'],['wheel','Életkerék','Nyolc életterület saját értékelése'],['exercise','Műhely','20 önreflexiós gyakorlat és saját kérdéssor'],['notes','Napló','Feljegyzések és címkék'],['paths','Vezetett utak','Összetartozó kérdőívek'],['program','30 napos programok','Egyensúly, kapcsolódás, fejlődés'],['month','Havi összegzés','Célok, jegyzetek és mérések'],['profile','Saját célok','Válassz tesztet és határidőt'],['checkin','Napi check-in','Hangulat, energia, alvás 10 másodperc alatt'],['series','Mérések idősora','Témánként, azonos skálán, jegyzetekkel és check-in heti átlaggal'],['reminders','Emlékeztetők','Jegyzet, check-in, újramérés; csak az oldalon belül']])+weekly()
+ main.innerHTML='<h1>Fejlődés</h1>'+nav7()+'<div class="tabs50"><a href="#plan6/0">30 / 60 / 90 nap</a><a href="#reflect6">Önreflexió</a><a href="#journal6">Idővonal</a></div><div class="tabs50"><a href="#focus">Heti fókusz</a><a href="#training">Önbizalom-edzés</a><a href="#partners">Páros összevetés</a><a href="#paths">Olvasási utak</a></div>'+practiceLink(state.notes.find(n=>n.step!=null)?.id||state.history[0]?.id||'who5')+links4([['day','Napi állapot','Hét rövid skála és egy gondolat'],['periods','Időszakok','Két tetszőleges időszak és együttjárások'],['duo','Két nézőpont','Közös gyakorlat két résztvevővel'],['timeline','Idővonal','7 és 30 napos átlagok, hőtérkép, események'],['wheel','Életkerék','Nyolc életterület saját értékelése'],['exercise','Műhely','20 önreflexiós gyakorlat és saját kérdéssor'],['notes','Napló','Feljegyzések és címkék'],['paths','Vezetett utak','Összetartozó kérdőívek'],['program','30 napos programok','Egyensúly, kapcsolódás, fejlődés'],['month','Havi összegzés','Célok, jegyzetek és mérések'],['profile','Saját célok','Válassz tesztet és határidőt'],['checkin','Napi check-in','Hangulat, energia, alvás 10 másodperc alatt'],['series','Mérések idősora','Témánként, azonos skálán, jegyzetekkel és check-in heti átlaggal'],['reminders','Emlékeztetők','Jegyzet, check-in, újramérés; csak az oldalon belül'],['progress','Haladás','Kitöltött kérdőívek, olvasás és naplózott napok egy helyen']])+weekly()
+}
+// 10.40 · bevezető és lusta nézetek: a „látta” jelzés eszközszintű (localStorage), nem része a mentésnek; privát módban csak az oldal élete alatt él
+let introMem=false
+const introSeen=()=>{try{return introMem||localStorage.getItem('psyche-intro')==='1'}catch{return true}}
+const introDue=()=>!introSeen()&&!state.history.length&&!state.notes.length&&!Object.keys(state.drafts).length
+function introClose(){introMem=true;try{if(!temporary)localStorage.setItem('psyche-intro','1')}catch{}}
+// a lusta nézetmodulok a globalThis.psycheUse jegyzékbe regisztrálnak (az önálló fájlban már mind be van töltve)
+const USE_FILE={mountIntro:'use-intro',introView:'use-intro',progressView:'use-views',searchView:'use-views'}
+async function loadUse(name){
+ const u=globalThis.psycheUse??={}
+ if(!u[name])await import('./src/features/'+USE_FILE[name]+'.mjs')
+ return u
+}
+function useRun(name,...args){
+ loadUse(name).then(u=>{if(!locked&&!stale)u[name](...args)}).catch(()=>{if(!locked)main.innerHTML='<p role="alert">A nézet nem töltődött be. Ellenőrizd a kapcsolatot és frissítsd az oldalt.</p><a href="#today">Kezdőlap</a>'})
+}
+function useView(name,extra={}){
+ const hash=location.hash
+ main.innerHTML='<p role="status">Nézet betöltése…</p>'
+ loadUse(name).then(u=>{if(location.hash===hash&&!locked&&!stale)u[name]({main,state,...extra})}).catch(()=>{if(!locked&&location.hash===hash)main.innerHTML='<p role="alert">A nézet nem töltődött be. Ellenőrizd a kapcsolatot és frissítsd az oldalt.</p><a href="#today">Kezdőlap</a>'})
 }
 function today(){
  const done=ids.filter(k=>latest(k)),draft=ids.filter(started).sort((a,b)=>(state.drafts[b].updated||0)-(state.drafts[a].updated||0))[0]
@@ -904,7 +925,7 @@ function today(){
  main.innerHTML=`<section class="welcome"><div><small>${new Date().toLocaleDateString('hu-HU',{weekday:'long',month:'long',day:'numeric'}).toUpperCase()} &nbsp; / &nbsp; PSYCHE 10.2</small>
  <h1>${draft?'Folytasd a saját tempódban.':day?'Mire figyelsz ma?':hr<11?'Hogy indul a napod?':hr<18?'Hogy vagy most?':'Milyen volt a napod?'}</h1>
  <p>${draft?answered(draft)+' / '+C[draft].count+' válasz · '+esc(C[draft].title):day?'A mai bejegyzésed elkészült.':'Egy perc magadra. Rögzítsd, hogyan érzed magad.'}</p>
- <div class="tools"><a class="btn" href="#${draft||day?target:'day'}">${draft||day?esc(label):'Napi állapot →'}</a><a href="#${draft||day?'day':target}">${draft||day?day?'Mai bejegyzés':'Napi állapot':esc(label)} ↗</a></div></div>${hero6()}</section>${gateway9()}<div class="tabs50"><a href="#library10">Olvasó</a><a href="#lexicon">Enciklopédia</a><a href="#model">Működésem</a><a href="#network">Háló</a><a href="#book7">Saját könyv</a><a href="#portrait">Térkép</a><a href="#reflect6">Heti önreflexió</a><a href="#plan6/0">Saját útvonal</a><a href="#books">Könyvtár</a></div>
+ <div class="tools"><a class="btn" href="#${draft||day?target:'day'}">${draft||day?esc(label):'Napi állapot →'}</a><a href="#${draft||day?'day':target}">${draft||day?day?'Mai bejegyzés':'Napi állapot':esc(label)} ↗</a></div></div>${hero6()}</section>${introDue()?'<section id="introSlot"></section>':''}${gateway9()}<div class="tabs50"><a href="#library10">Olvasó</a><a href="#lexicon">Enciklopédia</a><a href="#model">Működésem</a><a href="#network">Háló</a><a href="#book7">Saját könyv</a><a href="#portrait">Térkép</a><a href="#reflect6">Heti önreflexió</a><a href="#plan6/0">Saját útvonal</a><a href="#books">Könyvtár</a></div>
  <div class="quick"><a href="#portrait"><b>${done.length}/59</b>Teszt</a><a href="#timeline"><b>${surveyRows(state.log,7).length}/7</b>Naplózott nap</a><a href="#profile"><b>${state.goals.filter(g=>!g.done).length}</b>Aktív cél</a></div>
  ${reminders.map(([key,x])=>`<div class="hubLine"><a href="#info/${x.text}">Újramérés · ${esc(C[x.text].title)} →</a><button data-dismiss="${key}">Elvetés</button></div>`).join('')}
  ${remindersHtml(dueReminders(state))}
@@ -916,6 +937,7 @@ function today(){
  main.querySelectorAll('[data-dismiss]').forEach(b=>b.onclick=()=>{delete state.log[b.dataset.dismiss];save();today()})
  main.querySelectorAll('[data-snooze]').forEach(b=>b.onclick=()=>{state.log??={};snooze(state.log,+b.dataset.snooze);save();today()})
  bindCheckin()
+ if($('#introSlot'))useRun('mountIntro',$('#introSlot'),{done:()=>{introClose();today()}})
 }
 function portrait(){
  const index=Number(location.hash.split('/')[1]||0)
@@ -1021,7 +1043,7 @@ function route(){
  if(db?.encrypted&&!$('#fastLock')){
  const button=document.createElement('button');button.id='fastLock';button.textContent='Zárolás';button.onclick=lockNow;$('#mode').after(button)
  }
- const area=view==='insight9'?2:view==='plan9'?3:['today','center'].includes(view)?0:['home','info','test','review','preview'].includes(view)?1:['portrait','profile','overview','result','compare','history','model','network','pairs7','book7','patterns','summary6','demo6','card','series'].includes(view)?2:['growth','periods','duo','day','wheel','exercise','timeline','program','paths','practice','month','notes','plan6','reflect6','journal6','focus','training','partners','lab7','checkin','reminders'].includes(view)?3:4
+ const area=view==='insight9'?2:view==='plan9'?3:['today','center'].includes(view)?0:['home','info','test','review','preview'].includes(view)?1:['portrait','profile','overview','result','compare','history','model','network','pairs7','book7','patterns','summary6','demo6','card','series'].includes(view)?2:['growth','periods','duo','day','wheel','exercise','timeline','program','paths','practice','month','notes','plan6','reflect6','journal6','focus','training','partners','lab7','checkin','reminders','progress'].includes(view)?3:4
  document.querySelectorAll('header nav a').forEach((a,i)=>{a.classList.toggle('active',i===area);if(i===area)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})
  if(valid&&['info','test','review','preview'].includes(view)&&!tests[id]){
   const hash=location.hash
@@ -1046,6 +1068,9 @@ function route(){
  else if(['patterns','books','paths','partners','training','focus'].includes(view))studio50({view,id,main,state,save,esc,C,notice,route})
  else if(view==='read'&&valid)readPage(main,id,location.hash.split('/')[2],C)
  else if(view==='today')today()
+ else if(view==='intro')useView('introView',{done:()=>{introClose();location.hash='today'}})
+ else if(view==='progress')useView('progressView')
+ else if(view==='search')useView('searchView')
  else if(view==='more')more()
  else if(view==='growth')progressPage()
  else if(view==='portrait')portrait()

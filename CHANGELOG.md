@@ -2,6 +2,17 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.40 – Használat: bevezető, haladás, globális keresés (2026-12-16)
+
+- **Bevezető:** első indításkor a kezdőlapon (`#today`) egy rövid, kihagyható, 4 lépéses kártya: mi ez, az adat nálad marad, ez nem diagnózis, segítség (116-123, 112) és hol kezdj. Csak akkor jelenik meg, ha a profil üres (nincs mérés, jegyzet, piszkozat). Újranyitható a Beállításokból és a „Továbbiak” oldalról (`#intro`).
+- **„Látta” jelzés:** eszközszintű `localStorage` kulcs (`psyche-intro`), nem része a mentésnek, a mentésformátum és a log-kulcsok nem változtak, új kötelező vagy opcionális mentéskulcs nincs. Privát munkamenetben nem íródik, csak az oldal életére él.
+- **Haladás (`#progress`):** kitöltött / félbehagyott / hátralévő kérdőívek (témánként is), olvasási haladás a meglévő `read-…` adatokból, naplózott napok és egymást követő napok (a mai nap hiánya nem szakít, nincs pont, szint, jutalom vagy figyelmeztetés). Üres állapotban nem jelenik meg üres folyamatjelző.
+- **Globális kereső (`#search`, `#search/<szó>`):** kérdőívek, skálák, fejezetcímek, tudástár-fogalmak és saját napló között, ékezet- és kisbetű-független, minden szónak szerepelnie kell. Billentyűvel: `/` bárhonnan (beviteli mezőn kívül), Esc törli a mezőt; a fejlécben „Keresés” gomb. A fejezetek teljes szövegében csak a „Keresés a fejezetek szövegében is” gomb után keres: ekkor töltődnek a lusta fejezetcsomagok (nyelvenként egyszer), induláskor semmi.
+- **Technika:** új modulok `src/features/use-intro.mjs` (bevezető, csak üres profilnál és a `#intro` nézetben töltődik) és `src/features/use-views.mjs` (haladás és kereső, csak megnyitáskor töltődik); mindkettő dinamikus importtal, a `globalThis.psycheUse` jegyzékbe regisztrál, az önálló `PSYCHE.html`-ben előre benne van. Az `app.mjs` csak a bekötést kapta.
+- **Teljesítménykeret:** a gzip-keret 520 → 523 KB (`tests/browser-perf-test.mjs`, indoklással a fájlban). Mért (3 futás, azonos eredmény, 390 px, helyi szerver): új látogató 522,0 KB gzip / 64 kérés (a bevezető modul miatt), visszatérő látogató 520,5 KB / 63 kérés, az alap (`dd375ea`) 519,4 KB / 63 kérés. A haladás és a kereső modul induláskor nem töltődik. Indulási modulszám 58, `app.mjs` 102235 bájt (keret: 102 400).
+- **Szövegek:** 65 új felületi szöveg hu/en/de (`tools/i18n-check.mjs --strict` 120/120).
+- **Tesztek:** új `tests/use-test.mjs` (haladásmodell, sorozat, kereső) és `tests/browser-use-test.mjs` (első indítás, kihagyás, újranyitás, privát mód, üres és teli haladás, ékezet nélküli keresés, lusta fejezetcsomag, escape, en/de, 2 téma, 390 px, 44 px célpont, kontraszt); az új nézetek bekerültek a `tests/lib-routes.mjs` és a `tests/browser-axe-test.mjs` listájába, a CI-be is.
+- **Nem ellenőrzött:** valódi mobil és képernyőolvasó; a lépésszövegek szakmai és nyelvi átnézése; az en/de fordítás anyanyelvi ellenőrzése; a fejezetszöveg-keresés sebessége lassú eszközön (a 248 fejezet jegyzéke a memóriában készül).
 ## 10.19 – Eredmény és idősor (2026-12-16)
 
 - **Eredmény:** „Összkép” sor három jelzéssel (skálán belüli legmagasabb, legnagyobb változás, YSQ-nál a legtöbb 5–6-os válasz mint kiegészítő mutató); „Mi változott?” egy mondatos összefoglalóval és két mérés közti sorokkal; gyakorlatajánló a legmagasabb skála fejezetéből (veszélyjelzéses eredménynél nincs ajánlás).

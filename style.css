@@ -817,3 +817,24 @@ body main button.sig10:hover,body main button.sig10:focus-visible{border-color:v
 .audit10-facts{max-width:72ch;line-height:1.6}
 @media print{.card10-fam{break-inside:avoid}.card10 .radar10 svg{max-height:92mm;max-width:100%}.card10 .lolli10.plain10{break-inside:avoid;border-color:#bbb}.card10 .listboard10 ul{grid-template-columns:repeat(2,minmax(0,1fr))}.sum10,.change10,.rec10{break-inside:avoid}.se10-wk{break-inside:avoid}}
 @media(prefers-reduced-motion:reduce){.sig10,.ci10-opts span{transition:none}}
+/* 10.40 · Használat: bevezető, haladás, keresés */
+.search40{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:30px;font-size:13px;font-weight:600;color:inherit}
+.search40:hover{background:#e8e9ff}
+.intro40{margin:16px 0;max-width:68ch}
+.intro40 h2{font-size:clamp(24px,5vw,32px);margin:8px 0}
+.intro40 .tools{margin:12px 0}
+.intro40 .tag,.list40 a,#search40 .tag,#progress40 .tag{display:inline-flex;align-items:center;min-height:44px}
+.intro40 button,#search40 button{min-height:44px}
+.list40{list-style:none;margin:8px 0;padding:0}
+.list40 li{padding:6px 0;border-top:1px solid var(--line)}
+.list40 li:first-child{border-top:0}
+.list40 a{color:var(--blue);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.list40 progress{width:min(220px,40%);vertical-align:middle}
+.list40 p{margin:4px 0;max-width:68ch}
+#search40 label{display:grid;gap:6px;font-weight:600;max-width:560px}
+#search40 input[type=search]{min-height:48px}
+#res40 .pane h2,#progress40 .pane h2{font-size:24px;margin:4px 0 8px}
+#progress40 .pane{margin:16px 0}
+#progress40 h3{font-size:18px;margin:14px 0 4px}
+#progress40 .btn{display:inline-flex;align-items:center;min-height:44px}
+.dark .search40:hover{background:#26887a21}
