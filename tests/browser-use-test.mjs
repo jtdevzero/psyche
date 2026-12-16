@@ -92,7 +92,7 @@ try{
   assert.ok(await noOverflow(page));assert.deepEqual(await small(page,'#progress40 a.btn'),[])
   await seedWith(page,fullFile);await page.goto(url+'#progress');await page.waitForSelector('#progress40 progress')
   const full=await page.innerText('main')
-  assert.ok(/\d+ \/ 59 kérdőív kitöltve/.test(full),full.slice(0,300));assert.ok(/1 fejezetben van haladásod a 248-ból/.test(full));assert.ok(/3 elolvasott szakasz · 1 kipróbált gyakorlat/.test(full))
+  assert.ok(/\d+ \/ 62 kérdőív kitöltve/.test(full),full.slice(0,300));assert.ok(/1 fejezetben van haladásod a 255-ból/.test(full));assert.ok(/3 elolvasott szakasz · 1 kipróbált gyakorlat/.test(full))
   assert.ok(/jelenleg 2/.test(full)||/jelenleg \d/.test(full));assert.ok(/nem hiba/.test(full))
   assert.ok(await noOverflow(page));assert.deepEqual(await small(page,'#progress40 a.btn, #progress40 .tag'),[])
   for(const r of await contrast(page,'#progress40 p, #progress40 small, #progress40 a'))assert.ok(r.ratio>=4.5,'haladás kontraszt: '+r.text+' '+r.ratio.toFixed(2))

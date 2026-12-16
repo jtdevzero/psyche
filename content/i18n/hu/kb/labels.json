@@ -246,5 +246,12 @@
  "labels.ysq.np": "Negativizmus",
  "labels.ysq.pu": "Büntető Készenlét",
  "labels.kotodes.anx": "Szorongás",
- "labels.kotodes.avo": "Elkerülés"
+ "labels.kotodes.avo": "Elkerülés",
+ "labels.mspss.total": "Észlelt társas támogatás (MSPSS)",
+ "labels.mspss.SO": "Jelentős másik",
+ "labels.mspss.FA": "Család",
+ "labels.mspss.FR": "Barátok",
+ "labels.csi.total": "Párkapcsolati elégedettség (CSI-4)",
+ "labels.wfc.WIF": "Munka → család konfliktus",
+ "labels.wfc.FIW": "Család → munka konfliktus"
 }

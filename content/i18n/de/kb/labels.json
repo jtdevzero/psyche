@@ -246,5 +246,12 @@
  "labels.ysq.np": "Negativität / Pessimismus",
  "labels.ysq.pu": "Strafbereitschaft",
  "labels.kotodes.anx": "Angst",
- "labels.kotodes.avo": "Vermeidung"
+ "labels.kotodes.avo": "Vermeidung",
+ "labels.mspss.total": "Wahrgenommene soziale Unterstützung (MSPSS)",
+ "labels.mspss.SO": "Besondere Person",
+ "labels.mspss.FA": "Familie",
+ "labels.mspss.FR": "Freunde",
+ "labels.csi.total": "Beziehungszufriedenheit (CSI-4)",
+ "labels.wfc.WIF": "Konflikt Arbeit → Familie",
+ "labels.wfc.FIW": "Konflikt Familie → Arbeit"
 }

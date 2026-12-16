@@ -13,7 +13,7 @@ assert.ok(/116-123/.test(intro)&&/112/.test(intro)&&/nem diagnózis/i.test(intro
 // üres profil
 const empty={drafts:{},history:[],notes:[],goals:[],favorites:[],log:{}}
 const m0=progressModel(empty,now)
-assert.equal(m0.done,0);assert.equal(m0.total,59);assert.equal(m0.untouched,59);assert.equal(m0.reading.chapters,0);assert.equal(m0.activity.total,0)
+assert.equal(m0.done,0);assert.equal(m0.total,62);assert.equal(m0.untouched,62);assert.equal(m0.reading.chapters,0);assert.equal(m0.activity.total,0)
 assert.ok(m0.topics.length>=5&&m0.topics.every(t=>t.done===0))
 const h0=progressHtml(m0)
 assert.ok(/Még üres/.test(h0)&&/Még nem töltöttél ki kérdőívet/.test(h0)&&/Még nem olvastál fejezetet/.test(h0))
@@ -24,11 +24,11 @@ for(let i=0;i<3;i++)log['checkin-'+key(now-i*DAY)]={time:now-i*DAY,text:'',value
 log['day-'+key(now-10*DAY)]={time:now-10*DAY,text:'',values:[5,5,5,5,5,5,5]}
 const full={drafts:{who5:{a:{1:3,2:2}}},history:[{id:'ysq',time:now-DAY,d:{}},{id:'sci',time:now-20*DAY,d:{}}],notes:[{id:'ysq',text:'<img src=x onerror=alert(1)>\nmásodik sor',time:now-5*DAY}],goals:[],favorites:[],log}
 const m1=progressModel(full,now)
-assert.equal(m1.done,2);assert.equal(m1.drafts.length,1);assert.equal(m1.drafts[0].answered,2);assert.equal(m1.untouched,56)
+assert.equal(m1.done,2);assert.equal(m1.drafts.length,1);assert.equal(m1.drafts[0].answered,2);assert.equal(m1.untouched,59)
 assert.equal(m1.reading.chapters,2);assert.equal(m1.reading.sections,4);assert.equal(m1.reading.exercises,1)
 assert.equal(m1.activity.current,3,'ma, tegnap, tegnapelőtt');assert.equal(m1.activity.longest,3)
 const h1=progressHtml(m1)
-assert.ok(/<progress max="59" value="2"/.test(h1)&&!/Még üres/.test(h1)&&/nem hiba/.test(h1))
+assert.ok(/<progress max="62" value="2"/.test(h1)&&!/Még üres/.test(h1)&&/nem hiba/.test(h1))
 // a sorozat nem szakad meg a mai nap hiányától; két hiányzó nap után nullázódik
 const a1=activityDays({log:{['checkin-'+key(now-DAY)]:{},['checkin-'+key(now-2*DAY)]:{}}},now);assert.equal(a1.current,2)
 const a2=activityDays({log:{['checkin-'+key(now-3*DAY)]:{}}},now);assert.equal(a2.current,0);assert.equal(a2.longest,1)

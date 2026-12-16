@@ -14,15 +14,15 @@ assert.equal(ch.sectionFlags.reduce((a,b)=>a+b,0),4);assert.equal(ch.cases,2);as
 assert.ok(chapterParts('---\nid: x\n---\n## A\n\nszöveg\n','x.md').errors.some(e=>/hiányzó frontmatter-mező/.test(e)))
 assert.ok(chapterParts(md.replace('[példa]','[valami]'),'x.md').errors.some(e=>/ismeretlen réteg/.test(e)))
 assert.throws(()=>chapterParts('nincs frontmatter','x.md'))
-// a tiers.json pontosan a 248 skálát fedi, és a commitolt kimutatás egyezik a számítással
+// a tiers.json pontosan a 255 skálát fedi, és a commitolt kimutatás egyezik a számítással
 const {out,errors}=await audit()
-assert.equal(out.length,248);assert.deepEqual(errors,[])
+assert.equal(out.length,255);assert.deepEqual(errors,[])
 for(const o of out)assert.ok(TIERS[o.tier]&&o.words.detailed>0&&o.words.total>0,o.slug)
 const saved=JSON.parse(readFileSync(new URL('../audit/content.json',import.meta.url),'utf8'))
-assert.equal(saved.scales.length,248)
+assert.equal(saved.scales.length,255)
 // a „kész” státusz kapuja: minimum alatti, közös szöveges, ellenőrizetlen forrású fejezet nem lehet kész
 const tiers=JSON.parse(readFileSync(new URL('../content/tiers.json',import.meta.url),'utf8')).scales
-// 10.16: mind a 248 skála fejezet, ezért a kaput valódi fejezeteken próbáljuk ki
+// 10.16: mind a 255 skála fejezet, ezért a kaput valódi fejezeteken próbáljuk ki
 const top=[...saved.scales].sort((x,y)=>y.sharedPct-x.sharedPct)[0]
 const cTier=saved.scales.find(o=>o.tier==='C'&&o.slug!==top.slug)
 const forced=structuredClone(tiers);forced[cTier.slug].tier='A';forced[cTier.slug].status='kész';forced[top.slug].status='kész'
@@ -34,4 +34,4 @@ if(top.sharedPct>=10)assert.ok(gate.errors.some(e=>new RegExp(esc(top.slug)+'.*k
 const broken=structuredClone(tiers);delete broken['bf.O'];broken['xx.yy']={tier:'A',status:'bevezető',review:'nincs'};broken['bf.C'].tier='Z'
 const bad=await audit({tiers:broken})
 assert.ok(bad.errors.some(e=>/hiányzó skála bf\.O/.test(e)));assert.ok(bad.errors.some(e=>/ismeretlen skála xx\.yy/.test(e)));assert.ok(bad.errors.some(e=>/érvénytelen szint bf\.C/.test(e)))
-console.log('OK: tartalmi audit – 248 skála, kész-kapu, hibás tiers.json, frontmatter és szakasz-felismerés')
+console.log('OK: tartalmi audit – 255 skála, kész-kapu, hibás tiers.json, frontmatter és szakasz-felismerés')

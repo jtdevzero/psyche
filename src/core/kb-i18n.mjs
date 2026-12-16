@@ -30,7 +30,7 @@ export function kbApply(d,map){
   }
   return {applied,missing}
 }
-// A 401 szócikk és a hozzájuk tartozó szövegek útvonalai: 94 fogalom, 59 kérdőív, 248 skála.
+// A 411 szócikk és a hozzájuk tartozó szövegek útvonalai: 94 fogalom, 62 kérdőív, 255 skála.
 export function kbArticles(d){
   const rows=[]
   d.concepts8.forEach((_,i)=>rows.push([`fogalom:${i}`,range(1,3).map(j=>`concepts.${i}.${j}`)]))

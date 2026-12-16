@@ -214,5 +214,12 @@
  "probes.audit.D": "Wann wich deine vorherige Absicht am stärksten von dem ab, was schließlich geschah?",
  "probes.audit.H": "Welche Wirkung hast du bei alltäglichen Aufgaben oder in Beziehungen bemerkt?",
  "probes.sas.total": "Nach welcher Benachrichtigung oder Situation fällt es schwer, die Nutzung zu beenden, und was bleibt dadurch auf später liegen?",
- "probes.bscs.total": "Wann konntest du dir deine Entscheidung durch eine Änderung der Umgebung erleichtern?"
+ "probes.bscs.total": "Wann konntest du dir deine Entscheidung durch eine Änderung der Umgebung erleichtern?",
+ "probes.mspss.total": "Aus welcher Quelle empfindest du Hilfe als am wenigsten erreichbar, und was hat dich zuletzt davon abgehalten zu fragen?",
+ "probes.mspss.SO": "An wen denkst du, wenn du „besonderer Mensch“ liest, und weiß er oder sie das auch?",
+ "probes.mspss.FA": "Was möchtest du von deiner Familie bekommen, worum du bisher nicht zu bitten gewagt hast oder konntest?",
+ "probes.mspss.FR": "Mit welchem Freund könntest du auch das teilen, was nicht nach guten Nachrichten aussieht?",
+ "probes.csi.total": "Über welche Frage hast du am längsten nachgedacht, und was zeigt das über die Beziehung?",
+ "probes.wfc.WIF": "Was zieht sich von der Arbeit in den Abend zu Hause, und was würdest du dafür tun, wenn du eine einzige Regel ändern könntest?",
+ "probes.wfc.FIW": "Was sickert aus dem häuslichen Leben in den Arbeitstag, und von wem oder was könntest du dabei Unterstützung bekommen?"
 }

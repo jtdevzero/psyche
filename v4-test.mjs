@@ -11,7 +11,7 @@ for(const [id,m] of Object.entries(catalog)){
  assert.equal(t.id,id)
  assert.equal(t.items.length,m.count)
 }
-assert.equal(new Set(Array.from({length:59},(_,i)=>art(i))).size,59)
+assert.equal(new Set(Array.from({length:62},(_,i)=>art(i))).size,62)
 assert.equal(exercises.length,20)
 const log={}
 for(let i=0;i<30;i++)log['day-'+pastDay(i)]={time:Date.now(),text:'teszt',values:[i%10,10-i%10,3,4,5,6,7]}
@@ -31,7 +31,7 @@ assert.deepEqual(mergeProfile(restored,restored),restored)
 assert.equal(restored.notes[0].step,0)
 await assert.rejects(unpack({...profile,log:{'day-2026-02-31':rows[0][1]}}))
 await assert.rejects(unpack({...profile,log:{'wheel-2026-01-01':rows[0][1]}}))
-console.log('OK: 59 kérdőív, 20 gyakorlat, grafika, időszak, korreláció és titkosított napló')
+console.log('OK: 62 kérdőív, 20 gyakorlat, grafika, időszak, korreláció és titkosított napló')
 
 import {loadReading} from './reading-index.mjs'
 for(const id of Object.keys(catalog)){
@@ -44,7 +44,7 @@ for(const id of Object.keys(catalog)){
   }
  }else assert.ok(m?.bevezeto?.length,id)
 }
-console.log('OK: 19 YSQ-séma, 58 további részletes értelmezés')
+console.log('OK: 19 YSQ-séma, 61 további részletes értelmezés')
 
 import {partial} from './partial.mjs'
 let covered=0
@@ -142,25 +142,25 @@ assert.equal(topics7.length,21)
 for(const [,g,p] of topics7){assert.ok(g>=0&&g<13);assert.equal(p.split('|').length,4)}
 const history7=Object.values(tests).map((t,i)=>({time:1700000000000-i*86400000,id:t.id,safety:false,revision:1,...t.evaluate(Object.fromEntries(t.items.map(it=>[it.n,t.options(it).at(-1).v])))}))
 const m7=model7(history7)
-assert.equal(catalog7.length,107)
-assert.equal(m7.pairs.length,107)
+assert.equal(catalog7.length,122)
+assert.equal(m7.pairs.length,122)
 const html7=volume7(m7,true)
 assert.ok(!html7.includes('undefined')&&!html7.includes('NaN'))
 for(const k of Object.keys(tests))assert.equal(html7.split('data-instrument="'+k+'"').length,2,k)
 assert.equal(html7.split('data-chapter7=').length,13)
 assert.equal((await unpack({...profile,history:history7})).history[0].revision,1)
 await assert.rejects(unpack({...profile,history:[{...history7[0],revision:99}]}),/Érvénytelen PSYCHE/)
-console.log('OK: 59/59 könyvbejegyzés, 12 fejezet, 107 tesztpár, 21 önreflexió')
+console.log('OK: 62/62 könyvbejegyzés, 12 fejezet, 122 tesztpár, 21 önreflexió')
 import {depth8,index8,articleCount8} from './depth8.mjs'
 import {sources8,concepts8} from './glossary8.mjs'
 import {cases8} from './cases8.mjs'
 import {schemaCases8} from './schema8.mjs'
-assert.equal(articleCount8,401)
-assert.equal(new Set(index8().map(row=>row[3])).size,401)
+assert.equal(articleCount8,411)
+assert.equal(new Set(index8().map(row=>row[3])).size,411)
 assert.equal(concepts8.length,94)
 assert.equal(Object.keys(schemaCases8).length,32)
-assert.equal(Object.keys(cases8).length,59)
-assert.equal((html7.match(/class="bookDepth8"/g)||[]).length,59)
+assert.equal(Object.keys(cases8).length,62)
+assert.equal((html7.match(/class="bookDepth8"/g)||[]).length,62)
 for(const row of Object.values({...cases8,...schemaCases8})){
  assert.equal(row.length,8)
  assert.ok(row.every(Boolean))
@@ -174,9 +174,9 @@ for(const [kind,title,desc,path,src] of index8()){
  assert.equal(body.match(/<li><details>/g)?.length,6,path)
  assert.ok(!body.includes('undefined'),path)
 }
-assert.equal(questions8.size,248)
+assert.equal(questions8.size,255)
 import {essays10} from './essays10.mjs'
-assert.equal(new Set(Object.values(essays10)).size,248)
+assert.equal(new Set(Object.values(essays10)).size,255)
 for(const [kind,,,path] of index8()){
  if(kind==='Skála')assert.ok(essays10[path.split('/').slice(1).join('.')],path)
 }
@@ -196,7 +196,7 @@ for(const [i,l] of lessons9.entries()){
  const days=Array.from({length:90},(_,j)=>day9(i,j+1).join(' '))
  assert.equal(new Set(days).size,90)
 }
-console.log('OK: 248 fejezet, 6 eset, 3 gyakorlási szakasz')
+console.log('OK: 255 fejezet, 6 eset, 3 gyakorlási szakasz')
 import {compare81} from './schema8.mjs'
 assert.equal(Object.keys(compare81).length,19)
 for(const [key,fields] of Object.entries(compare81)){
@@ -204,7 +204,7 @@ for(const [key,fields] of Object.entries(compare81)){
  assert.ok(fields.every(Boolean)&&fields[0]!==key&&compare81[fields[0]])
  assert.ok(depth8('ysq',key).includes('href="#read/ysq/'+fields[0]+'"'))
 }
-console.log('OK: 401 szócikk és útmutató, 248 kérdés és hatlépéses példa')
+console.log('OK: 411 szócikk és útmutató, 255 kérdés és hatlépéses példa')
 
 import {personal10} from './studio9.mjs'
 assert.equal(personal10([], 'ysq','ed'),'')

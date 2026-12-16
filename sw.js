@@ -1,4 +1,4 @@
-const cacheName='psyche-static-5963a0afc91c'
+const cacheName='psyche-static-073f923a1c15'
 const assets=[
   "./",
   "./index.html",
@@ -51,6 +51,7 @@ const assets=[
   "./src/generated/ch-brs.mjs",
   "./src/generated/ch-bscs.mjs",
   "./src/generated/ch-cbi.mjs",
+  "./src/generated/ch-csi.mjs",
   "./src/generated/ch-ders.mjs",
   "./src/generated/ch-des.mjs",
   "./src/generated/ch-ecr.mjs",
@@ -74,6 +75,7 @@ const assets=[
   "./src/generated/ch-maia2.mjs",
   "./src/generated/ch-meq.mjs",
   "./src/generated/ch-mlq.mjs",
+  "./src/generated/ch-mspss.mjs",
   "./src/generated/ch-nsss.mjs",
   "./src/generated/ch-obgy.mjs",
   "./src/generated/ch-pedt.mjs",
@@ -98,6 +100,7 @@ const assets=[
   "./src/generated/ch-ucla.mjs",
   "./src/generated/ch-uwes.mjs",
   "./src/generated/ch-via.mjs",
+  "./src/generated/ch-wfc.mjs",
   "./src/generated/ch-who5.mjs",
   "./src/generated/ch-ysq.mjs",
   "./dm-sans.woff2",

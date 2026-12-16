@@ -882,11 +882,11 @@
    }
   },
   {
-   "sha": "6173b65",
+   "sha": "ed96c14",
    "date": "2026-12-16",
-   "version": "10.31",
-   "title": "10.31 Tartalmi trend és fordítási teljesség mérése",
-   "scales": 248,
+   "version": "10.34",
+   "title": "feat(10.34): MSPSS, CSI-4 és WIF/FIW kérdőív saját használatra",
+   "scales": 255,
    "tiers": {
     "A": {
      "scales": 55,
@@ -895,273 +895,53 @@
      "avgShared": 7.9
     },
     "B": {
-     "scales": 160,
-     "meetMinimum": 160,
-     "avgDeep": 1648,
+     "scales": 165,
+     "meetMinimum": 165,
+     "avgDeep": 1636,
      "avgShared": 7.5
     },
     "C": {
-     "scales": 33,
-     "meetMinimum": 33,
-     "avgDeep": 1463,
+     "scales": 35,
+     "meetMinimum": 35,
+     "avgDeep": 1435,
      "avgShared": 7.5
     }
    },
-   "meetMinimum": 248,
+   "meetMinimum": 255,
    "coveragePct": 100,
-   "totalWords": 492129,
-   "uniqueWords": 460093,
+   "totalWords": 500247,
+   "uniqueWords": 467651,
    "sharedPctSite": 7.7,
    "ready": 0,
-   "sectionsFull": 248,
+   "sectionsFull": 255,
    "reviewed": 0,
    "sources": {
-    "total": 674,
-    "verified": 674,
+    "total": 707,
+    "verified": 707,
     "mismatched": 0,
     "notRun": 0
    },
-   "chaptersWithAllSourcesVerified": 248,
+   "chaptersWithAllSourcesVerified": 255,
    "translation": {
-    "huTests": 59,
+    "huTests": 62,
     "en": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2174
+     "chapters": 255,
+     "tests": 62,
+     "uiKeys": 2208
     },
     "de": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2174
+     "chapters": 255,
+     "tests": 62,
+     "uiKeys": 2208
     }
    }
   },
   {
-   "sha": "7420fc5",
+   "sha": "07fbf67",
    "date": "2026-12-16",
-   "version": "10.26",
-   "title": "10.26 Forrásellenőrzés, A-szint 39–55 (ysq.di–ysq.vh): állítások egyeztetése az absztraktokkal",
-   "scales": 248,
-   "tiers": {
-    "A": {
-     "scales": 55,
-     "meetMinimum": 55,
-     "avgDeep": 3276,
-     "avgShared": 7.9
-    },
-    "B": {
-     "scales": 160,
-     "meetMinimum": 160,
-     "avgDeep": 1648,
-     "avgShared": 7.5
-    },
-    "C": {
-     "scales": 33,
-     "meetMinimum": 33,
-     "avgDeep": 1463,
-     "avgShared": 7.5
-    }
-   },
-   "meetMinimum": 248,
-   "coveragePct": 100,
-   "totalWords": 492148,
-   "uniqueWords": 460132,
-   "sharedPctSite": 7.7,
-   "ready": 0,
-   "sectionsFull": 248,
-   "reviewed": 0,
-   "sources": {
-    "total": 674,
-    "verified": 673,
-    "mismatched": 0,
-    "notRun": 1
-   },
-   "chaptersWithAllSourcesVerified": 247,
-   "translation": {
-    "huTests": 59,
-    "en": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2174
-    },
-    "de": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2174
-    }
-   }
-  },
-  {
-   "sha": "7a091cc",
-   "date": "2026-12-16",
-   "version": "10.21",
-   "title": "10.21 Technika: lusta betöltés, app.mjs bontás, axe/Lighthouse",
-   "scales": 248,
-   "tiers": {
-    "A": {
-     "scales": 55,
-     "meetMinimum": 55,
-     "avgDeep": 3276,
-     "avgShared": 7.9
-    },
-    "B": {
-     "scales": 160,
-     "meetMinimum": 160,
-     "avgDeep": 1648,
-     "avgShared": 7.5
-    },
-    "C": {
-     "scales": 33,
-     "meetMinimum": 33,
-     "avgDeep": 1463,
-     "avgShared": 7.5
-    }
-   },
-   "meetMinimum": 248,
-   "coveragePct": 100,
-   "totalWords": 492148,
-   "uniqueWords": 460132,
-   "sharedPctSite": 7.7,
-   "ready": 0,
-   "sectionsFull": 248,
-   "reviewed": 0,
-   "sources": {
-    "total": 674,
-    "verified": 673,
-    "mismatched": 0,
-    "notRun": 1
-   },
-   "chaptersWithAllSourcesVerified": 247,
-   "translation": {
-    "huTests": 59,
-    "en": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2174
-    },
-    "de": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2174
-    }
-   }
-  },
-  {
-   "sha": "36cf8e3",
-   "date": "2026-12-16",
-   "version": "10.20",
-   "title": "10.20 Terapeutamód: feladatfájl, nyomtatható összefoglaló, próbavisszaállítás",
-   "scales": 248,
-   "tiers": {
-    "A": {
-     "scales": 55,
-     "meetMinimum": 55,
-     "avgDeep": 3276,
-     "avgShared": 7.9
-    },
-    "B": {
-     "scales": 160,
-     "meetMinimum": 160,
-     "avgDeep": 1648,
-     "avgShared": 7.5
-    },
-    "C": {
-     "scales": 33,
-     "meetMinimum": 33,
-     "avgDeep": 1463,
-     "avgShared": 7.5
-    }
-   },
-   "meetMinimum": 248,
-   "coveragePct": 100,
-   "totalWords": 492148,
-   "uniqueWords": 460132,
-   "sharedPctSite": 7.7,
-   "ready": 0,
-   "sectionsFull": 248,
-   "reviewed": 0,
-   "sources": {
-    "total": 674,
-    "verified": 673,
-    "mismatched": 0,
-    "notRun": 1
-   },
-   "chaptersWithAllSourcesVerified": 247,
-   "translation": {
-    "huTests": 59,
-    "en": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2249
-    },
-    "de": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2249
-    }
-   }
-  },
-  {
-   "sha": "8d1abbe",
-   "date": "2026-12-16",
-   "version": "10.26",
-   "title": "10.26 A-szintű források ellenőrzése (1–19. skála): PubMed-egyezés rögzítése, elavult Kaufman-megjegyzés javítva",
-   "scales": 248,
-   "tiers": {
-    "A": {
-     "scales": 55,
-     "meetMinimum": 55,
-     "avgDeep": 3276,
-     "avgShared": 7.9
-    },
-    "B": {
-     "scales": 160,
-     "meetMinimum": 160,
-     "avgDeep": 1648,
-     "avgShared": 7.5
-    },
-    "C": {
-     "scales": 33,
-     "meetMinimum": 33,
-     "avgDeep": 1463,
-     "avgShared": 7.5
-    }
-   },
-   "meetMinimum": 248,
-   "coveragePct": 100,
-   "totalWords": 492172,
-   "uniqueWords": 460154,
-   "sharedPctSite": 7.7,
-   "ready": 0,
-   "sectionsFull": 248,
-   "reviewed": 0,
-   "sources": {
-    "total": 674,
-    "verified": 673,
-    "mismatched": 0,
-    "notRun": 1
-   },
-   "chaptersWithAllSourcesVerified": 247,
-   "translation": {
-    "huTests": 59,
-    "en": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2249
-    },
-    "de": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2249
-    }
-   }
-  },
-  {
-   "sha": "7c9ab1a",
-   "date": "2026-12-16",
-   "version": "10.26",
-   "title": "10.26 Forrásellenőrzés A2: A szintű skálák (20–38. index) hivatkozásainak tartalmi ellenőrzése",
-   "scales": 248,
+   "version": "10.34",
+   "title": "Merge origin/main in feat/10.34-kerdoivek-2",
+   "scales": 255,
    "tiers": {
     "A": {
      "scales": 55,
@@ -1170,25 +950,25 @@
      "avgShared": 7.9
     },
     "B": {
-     "scales": 160,
-     "meetMinimum": 160,
-     "avgDeep": 1648,
+     "scales": 165,
+     "meetMinimum": 165,
+     "avgDeep": 1636,
      "avgShared": 7.5
     },
     "C": {
-     "scales": 33,
-     "meetMinimum": 33,
-     "avgDeep": 1463,
+     "scales": 35,
+     "meetMinimum": 35,
+     "avgDeep": 1435,
      "avgShared": 7.5
     }
    },
-   "meetMinimum": 248,
+   "meetMinimum": 255,
    "coveragePct": 100,
-   "totalWords": 492189,
-   "uniqueWords": 460130,
+   "totalWords": 500307,
+   "uniqueWords": 467688,
    "sharedPctSite": 7.7,
    "ready": 0,
-   "sectionsFull": 248,
+   "sectionsFull": 255,
    "reviewed": 0,
    "sources": {
     "total": 674,
@@ -1198,463 +978,23 @@
    },
    "chaptersWithAllSourcesVerified": 247,
    "translation": {
-    "huTests": 59,
+    "huTests": 62,
     "en": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2249
+     "chapters": 255,
+     "tests": 62,
+     "uiKeys": 2585
     },
     "de": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2249
-    }
-   }
-  },
-  {
-   "sha": "baf8b48",
-   "date": "2026-12-16",
-   "version": "10.29",
-   "title": "10.29 Pontozási, sáv- és krízismátrix-tesztek; krízisblokk a riportban",
-   "scales": 248,
-   "tiers": {
-    "A": {
-     "scales": 55,
-     "meetMinimum": 55,
-     "avgDeep": 3277,
-     "avgShared": 7.9
-    },
-    "B": {
-     "scales": 160,
-     "meetMinimum": 160,
-     "avgDeep": 1648,
-     "avgShared": 7.5
-    },
-    "C": {
-     "scales": 33,
-     "meetMinimum": 33,
-     "avgDeep": 1463,
-     "avgShared": 7.5
-    }
-   },
-   "meetMinimum": 248,
-   "coveragePct": 100,
-   "totalWords": 492189,
-   "uniqueWords": 460130,
-   "sharedPctSite": 7.7,
-   "ready": 0,
-   "sectionsFull": 248,
-   "reviewed": 0,
-   "sources": {
-    "total": 674,
-    "verified": 673,
-    "mismatched": 0,
-    "notRun": 1
-   },
-   "chaptersWithAllSourcesVerified": 247,
-   "translation": {
-    "huTests": 59,
-    "en": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2249
-    },
-    "de": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2249
-    }
-   }
-  },
-  {
-   "sha": "6e4611d",
-   "date": "2026-12-16",
-   "version": "10.18",
-   "title": "10.18 Olvasó: fülek, haladásjelző, gyakorlatkártyák, buborékok, rétegjelvények, útvonalak, teljes szövegű keresés",
-   "scales": 248,
-   "tiers": {
-    "A": {
-     "scales": 55,
-     "meetMinimum": 55,
-     "avgDeep": 3277,
-     "avgShared": 7.9
-    },
-    "B": {
-     "scales": 160,
-     "meetMinimum": 160,
-     "avgDeep": 1648,
-     "avgShared": 7.5
-    },
-    "C": {
-     "scales": 33,
-     "meetMinimum": 33,
-     "avgDeep": 1463,
-     "avgShared": 7.5
-    }
-   },
-   "meetMinimum": 248,
-   "coveragePct": 100,
-   "totalWords": 492189,
-   "uniqueWords": 460130,
-   "sharedPctSite": 7.7,
-   "ready": 0,
-   "sectionsFull": 248,
-   "reviewed": 0,
-   "sources": {
-    "total": 674,
-    "verified": 673,
-    "mismatched": 0,
-    "notRun": 1
-   },
-   "chaptersWithAllSourcesVerified": 247,
-   "translation": {
-    "huTests": 59,
-    "en": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2296
-    },
-    "de": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2296
-    }
-   }
-  },
-  {
-   "sha": "c5cc2e7",
-   "date": "2026-12-16",
-   "version": "10.30",
-   "title": "10.30: adatréteg-tesztek: régi mentések migrációja, terapeutamód nagy adattal, escape-fuzz",
-   "scales": 248,
-   "tiers": {
-    "A": {
-     "scales": 55,
-     "meetMinimum": 55,
-     "avgDeep": 3277,
-     "avgShared": 7.9
-    },
-    "B": {
-     "scales": 160,
-     "meetMinimum": 160,
-     "avgDeep": 1648,
-     "avgShared": 7.5
-    },
-    "C": {
-     "scales": 33,
-     "meetMinimum": 33,
-     "avgDeep": 1463,
-     "avgShared": 7.5
-    }
-   },
-   "meetMinimum": 248,
-   "coveragePct": 100,
-   "totalWords": 492189,
-   "uniqueWords": 460130,
-   "sharedPctSite": 7.7,
-   "ready": 0,
-   "sectionsFull": 248,
-   "reviewed": 0,
-   "sources": {
-    "total": 674,
-    "verified": 673,
-    "mismatched": 0,
-    "notRun": 1
-   },
-   "chaptersWithAllSourcesVerified": 247,
-   "translation": {
-    "huTests": 59,
-    "en": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2296
-    },
-    "de": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2296
-    }
-   }
-  },
-  {
-   "sha": "b9abc83",
-   "date": "2026-12-16",
-   "version": "10.19",
-   "title": "10.19: eredmény és idősor",
-   "scales": 248,
-   "tiers": {
-    "A": {
-     "scales": 55,
-     "meetMinimum": 55,
-     "avgDeep": 3277,
-     "avgShared": 7.9
-    },
-    "B": {
-     "scales": 160,
-     "meetMinimum": 160,
-     "avgDeep": 1648,
-     "avgShared": 7.5
-    },
-    "C": {
-     "scales": 33,
-     "meetMinimum": 33,
-     "avgDeep": 1463,
-     "avgShared": 7.5
-    }
-   },
-   "meetMinimum": 248,
-   "coveragePct": 100,
-   "totalWords": 492189,
-   "uniqueWords": 460130,
-   "sharedPctSite": 7.7,
-   "ready": 0,
-   "sectionsFull": 248,
-   "reviewed": 0,
-   "sources": {
-    "total": 674,
-    "verified": 673,
-    "mismatched": 0,
-    "notRun": 1
-   },
-   "chaptersWithAllSourcesVerified": 247,
-   "translation": {
-    "huTests": 59,
-    "en": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2379
-    },
-    "de": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2379
-    }
-   }
-  },
-  {
-   "sha": "dd375ea",
-   "date": "2026-12-16",
-   "version": "10.32",
-   "title": "10.32: kérdőív-javaslat (dokumentáció)",
-   "scales": 248,
-   "tiers": {
-    "A": {
-     "scales": 55,
-     "meetMinimum": 55,
-     "avgDeep": 3277,
-     "avgShared": 7.9
-    },
-    "B": {
-     "scales": 160,
-     "meetMinimum": 160,
-     "avgDeep": 1648,
-     "avgShared": 7.5
-    },
-    "C": {
-     "scales": 33,
-     "meetMinimum": 33,
-     "avgDeep": 1463,
-     "avgShared": 7.5
-    }
-   },
-   "meetMinimum": 248,
-   "coveragePct": 100,
-   "totalWords": 492189,
-   "uniqueWords": 460130,
-   "sharedPctSite": 7.7,
-   "ready": 0,
-   "sectionsFull": 248,
-   "reviewed": 0,
-   "sources": {
-    "total": 674,
-    "verified": 673,
-    "mismatched": 0,
-    "notRun": 1
-   },
-   "chaptersWithAllSourcesVerified": 247,
-   "translation": {
-    "huTests": 59,
-    "en": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2379
-    },
-    "de": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2379
-    }
-   }
-  },
-  {
-   "sha": "3a8329d",
-   "date": "2026-12-16",
-   "version": "10.40",
-   "title": "10.40 Használat: bevezető, haladásnézet, globális keresés",
-   "scales": 248,
-   "tiers": {
-    "A": {
-     "scales": 55,
-     "meetMinimum": 55,
-     "avgDeep": 3277,
-     "avgShared": 7.9
-    },
-    "B": {
-     "scales": 160,
-     "meetMinimum": 160,
-     "avgDeep": 1648,
-     "avgShared": 7.5
-    },
-    "C": {
-     "scales": 33,
-     "meetMinimum": 33,
-     "avgDeep": 1463,
-     "avgShared": 7.5
-    }
-   },
-   "meetMinimum": 248,
-   "coveragePct": 100,
-   "totalWords": 492189,
-   "uniqueWords": 460130,
-   "sharedPctSite": 7.7,
-   "ready": 0,
-   "sectionsFull": 248,
-   "reviewed": 0,
-   "sources": {
-    "total": 674,
-    "verified": 673,
-    "mismatched": 0,
-    "notRun": 1
-   },
-   "chaptersWithAllSourcesVerified": 247,
-   "translation": {
-    "huTests": 59,
-    "en": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2444
-    },
-    "de": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2444
-    }
-   }
-  },
-  {
-   "sha": "8016f02",
-   "date": "2026-12-16",
-   "version": "10.40",
-   "title": "Merge origin/main a feat/10.40-hasznalat ágba",
-   "scales": 248,
-   "tiers": {
-    "A": {
-     "scales": 55,
-     "meetMinimum": 55,
-     "avgDeep": 3277,
-     "avgShared": 7.9
-    },
-    "B": {
-     "scales": 160,
-     "meetMinimum": 160,
-     "avgDeep": 1648,
-     "avgShared": 7.5
-    },
-    "C": {
-     "scales": 33,
-     "meetMinimum": 33,
-     "avgDeep": 1463,
-     "avgShared": 7.5
-    }
-   },
-   "meetMinimum": 248,
-   "coveragePct": 100,
-   "totalWords": 492189,
-   "uniqueWords": 460130,
-   "sharedPctSite": 7.7,
-   "ready": 0,
-   "sectionsFull": 248,
-   "reviewed": 0,
-   "sources": {
-    "total": 674,
-    "verified": 673,
-    "mismatched": 0,
-    "notRun": 1
-   },
-   "chaptersWithAllSourcesVerified": 247,
-   "translation": {
-    "huTests": 59,
-    "en": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2444
-    },
-    "de": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2444
-    }
-   }
-  },
-  {
-   "sha": "eb81a81",
-   "date": "2026-12-16",
-   "version": "10.40",
-   "title": "Merge origin/main a feat/10.40-hasznalat ágba (10.41, 10.39, 10.38)",
-   "scales": 248,
-   "tiers": {
-    "A": {
-     "scales": 55,
-     "meetMinimum": 55,
-     "avgDeep": 3277,
-     "avgShared": 7.9
-    },
-    "B": {
-     "scales": 160,
-     "meetMinimum": 160,
-     "avgDeep": 1648,
-     "avgShared": 7.5
-    },
-    "C": {
-     "scales": 33,
-     "meetMinimum": 33,
-     "avgDeep": 1463,
-     "avgShared": 7.5
-    }
-   },
-   "meetMinimum": 248,
-   "coveragePct": 100,
-   "totalWords": 492189,
-   "uniqueWords": 460130,
-   "sharedPctSite": 7.7,
-   "ready": 0,
-   "sectionsFull": 248,
-   "reviewed": 0,
-   "sources": {
-    "total": 674,
-    "verified": 673,
-    "mismatched": 0,
-    "notRun": 1
-   },
-   "chaptersWithAllSourcesVerified": 247,
-   "translation": {
-    "huTests": 59,
-    "en": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2549
-    },
-    "de": {
-     "chapters": 248,
-     "tests": 59,
-     "uiKeys": 2549
+     "chapters": 255,
+     "tests": 62,
+     "uiKeys": 2585
     }
    }
   }
  ],
  "current": {
   "label": "munkafa",
-  "scales": 248,
+  "scales": 255,
   "tiers": {
    "A": {
     "scales": 55,
@@ -1663,25 +1003,25 @@
     "avgShared": 7.9
    },
    "B": {
-    "scales": 160,
-    "meetMinimum": 160,
-    "avgDeep": 1648,
+    "scales": 165,
+    "meetMinimum": 165,
+    "avgDeep": 1636,
     "avgShared": 7.5
    },
    "C": {
-    "scales": 33,
-    "meetMinimum": 33,
-    "avgDeep": 1463,
+    "scales": 35,
+    "meetMinimum": 35,
+    "avgDeep": 1435,
     "avgShared": 7.5
    }
   },
-  "meetMinimum": 248,
+  "meetMinimum": 255,
   "coveragePct": 100,
-  "totalWords": 492189,
-  "uniqueWords": 460130,
+  "totalWords": 500307,
+  "uniqueWords": 467688,
   "sharedPctSite": 7.7,
   "ready": 0,
-  "sectionsFull": 248,
+  "sectionsFull": 255,
   "reviewed": 0,
   "sources": {
    "total": 674,
@@ -1691,16 +1031,16 @@
   },
   "chaptersWithAllSourcesVerified": 247,
   "translation": {
-   "huTests": 59,
+   "huTests": 62,
    "en": {
-    "chapters": 248,
-    "tests": 59,
-    "uiKeys": 2549
+    "chapters": 255,
+    "tests": 62,
+    "uiKeys": 2585
    },
    "de": {
-    "chapters": 248,
-    "tests": 59,
-    "uiKeys": 2549
+    "chapters": 255,
+    "tests": 62,
+    "uiKeys": 2585
    }
   }
  }

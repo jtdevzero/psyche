@@ -334,7 +334,7 @@ function library10(main,state){
   const have=slugs.filter(hasChapter),started=have.filter(x=>prog.has(x)).length
   return '<details class="result9" data-path10="'+e9(pid)+'"><summary>'+e9(title)+' <small class="rdn10">'+started+'/'+have.length+'</small></summary><p>'+e9(blurb)+'</p><ol class="path10">'+have.map(x=>'<li><a class="pill9" href="'+href(x)+'">'+e9(label(x))+' ↗</a>'+mark(x)+'</li>').join('')+'</ol></details>'
  }).join('')+'</div></section>'
- main.innerHTML=nav9()+heading9('OLVASÓ · 248 FEJEZET','Pszichológiai olvasó','Válassz témát kitöltés nélkül. Minden fejezetben külön jelölést kap a skála, a kérdőív és a tágabb témakör.')+last+paths+'<section class="sheet9"><label>Keresés a címekben és a bevezetőkben<input id="filter10" type="search" placeholder="Például érzelmi depriváció"></label><p role="status" id="matches10"></p><div id="list10"></div></section>'+
+ main.innerHTML=nav9()+heading9('OLVASÓ · 255 FEJEZET','Pszichológiai olvasó','Válassz témát kitöltés nélkül. Minden fejezetben külön jelölést kap a skála, a kérdőív és a tágabb témakör.')+last+paths+'<section class="sheet9"><label>Keresés a címekben és a bevezetőkben<input id="filter10" type="search" placeholder="Például érzelmi depriváció"></label><p role="status" id="matches10"></p><div id="list10"></div></section>'+
  '<section class="sheet9 ft10box"><label>Keresés a fejezetek teljes szövegében<input id="fulltext10" type="search" placeholder="Például rágódás"></label><p><small>Helyben keres, hálózat nélkül is. Minden szónak ugyanabban a részben kell szerepelnie.</small></p><p role="status" id="ftcount10"></p><ul id="ftres10" class="ftres10"></ul></section>'
  const norm=v=>v.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
  function display(){

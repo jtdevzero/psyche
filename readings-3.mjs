@@ -479,5 +479,37 @@ D.bscs = {
   megjegyzes: "A BSCS sávjai a skála harmadai szerint, tájékozódásra."
 };
 
-})(readings);
+D.wfc = {
+  jo: "lo",
+  cim: "A munka és a magánélet ütközése mélyebben",
+  bevezeto: [
+    "A skála két irányt különít el: a <strong>munka → család</strong> irányt (a munka beleszól az otthoni életbe) és a <strong>család → munka</strong> irányt (az otthoni élet beleszól a munkába). Ez a két irány külön kérdés, külön okokkal.",
+    "A kutatásokban a két irány ugyanahhoz a területhez kapcsolódó következményeket jósolja jobban: a munka → család konfliktus inkább a munkához, a család → munka konfliktus inkább a családhoz kötődő kimeneteket."
+  ],
+  skalak: {
+    WIF: { hi: "A munka gyakran beleszól az otthoni életedbe.", mid: "A munka időnként beleszól az otthoni életedbe.", lo: "A munka ritkán szól bele az otthoni életedbe." },
+    FIW: { hi: "Az otthoni élet gyakran beleszól a munkádba.", mid: "Az otthoni élet időnként beleszól a munkádba.", lo: "Az otthoni élet ritkán szól bele a munkádba." }
+  },
+  gyoker: [
+    "A munka → család konfliktus gyakori forrása a hosszú munkaidő, a kiszámíthatatlan beosztás és a munka feszültsége. A család → munka konfliktus inkább az otthoni teendők (gyerek, gondozás, háztartás) és a kevés külső támogatás mellett nő.",
+    "A konfliktus nem a munka vagy a család hibája: két, egyszerre megjelenő elvárás ütközése."
+  ],
+  mindennap: [
+    "A konfliktus hónapok alatt fáradtságba, bűntudatba és a kapcsolatok elhanyagolásába fordulhat. A kutatások a feszültség és a konfliktus között kétirányú, de kicsi kapcsolatot találtak: a fáradtabb ember több ütközést is él meg."
+  ],
+  fennmarad: "Ami fenntartja: a határok elmosódása (munka otthon, otthoni ügyek a munkában), a nem kimondott elvárások és az, hogy senki nem tudja, mi fér még bele. Gyakran már egy közös szabály (például nincs üzenet este) is segít.",
+  lepesek: [
+    "<strong>Idősáv-térkép.</strong> Írd fel egy tipikus hét idősávjait, és jelöld, hol ütközik a két terület.",
+    "<strong>Egy határ.</strong> Válassz egyet (például a munkahelyi üzenetek esti ideje), és egy hétig tartsd.",
+    "<strong>Kimondás.</strong> Mondd el a munkahelyeden vagy otthon, melyik elvárással nem tudsz egyszerre megbirkózni.",
+    "<strong>Összevetés.</strong> Nézd meg az eredményt a CBI-vel és az UWES-sel együtt: a konfliktus a fáradtsághoz és a bevonódáshoz is kapcsolódhat."
+  ],
+  kerdesek: [
+    "Melyik esti vagy hétvégi teendő szorul ki leggyakrabban a munka miatt, és melyik munkahelyi a család miatt?",
+    "Melyik irányú ütközés nehezebb számodra, és miért?",
+    "Mit adnál fel szívesebben: egy munkahelyi feladatot vagy egy otthonit?"
+  ],
+  megjegyzes: "A skálához nem használunk sávhatárt: az eredeti közleményből nem tudtam ellenőrizni. A Carlson-féle skálának publikált magyar validációja van (Ádám és Konkoly Thege, 2017); ez a kérdőív más eszköz."
+};
 
+})(readings);

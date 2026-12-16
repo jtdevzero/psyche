@@ -10,14 +10,14 @@ const root=new URL('../content/i18n/',import.meta.url)
 const hu=kbLeaves(kbData),keys=Object.keys(hu)
 // 1. A magyar forrásfájl naprakész, és minden szöveg a saját fájljában van
 execFileSync('node',['tools/i18n-extract-kb.mjs','--check'],{cwd:new URL('..',import.meta.url).pathname,stdio:'pipe'})
-assert.equal(kbArticles(kbData).length,401,'401 szócikk')
+assert.equal(kbArticles(kbData).length,411,'411 szócikk')
 for(const f of KB_FILES){const d=JSON.parse(readFileSync(new URL(`hu/kb/${f}.json`,root),'utf8'));for(const k of Object.keys(d))assert.equal(kbFileOf(k),f,k)}
 // 2. Az en és de fájlok kulcsai a magyar kulcsok részhalmaza, hibátlanok, és nem hiányzik semmi
 for(const l of ['en','de']){
   const r=kbCoverage(l)
   assert.deepEqual(r.errors,[],l+' hibák: '+r.errors.slice(0,5).join(' | '))
   assert.equal(r.texts,keys.length,l+' hiányzó kulcsok')
-  assert.equal(r.done,401,l+' szócikk-lefedettség')
+  assert.equal(r.done,411,l+' szócikk-lefedettség')
   for(const k of keys)assert.ok(r.tr[k]&&r.tr[k].trim(),l+' üres: '+k)
 }
 // 3. Az alkalmazás a magyar adaton visszaállítható, és a hiányzó kulcs magyar marad
@@ -55,4 +55,4 @@ const r0=await applyKb('en',async()=>{throw new Error('hálózat')});assert.equa
 const files=async u=>({ok:true,json:async()=>JSON.parse(readFileSync(new URL(String(u).replace('./content/i18n/',''),root),'utf8'))})
 const r1=await applyKb('de',files);assert.equal(r1.applied,keys.length);assert.equal(kbStats.lang,'de')
 assert.notEqual(kbData.concepts8[0][1],hu['concepts.0.1']);restore()
-console.log(`kb-i18n-test: rendben (${keys.length} szöveg, 401 szócikk, en és de)`)
+console.log(`kb-i18n-test: rendben (${keys.length} szöveg, 411 szócikk, en és de)`)

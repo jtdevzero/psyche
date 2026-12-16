@@ -49,6 +49,7 @@ jobs:
           node tests/contrast-test.mjs
           node tests/lazy-chapters-test.mjs
           node tests/perf-budget-test.mjs
+          node tests/scoring-golden-2-test.mjs
           node tests/check-live-test.mjs
           node tools/build-index.mjs --check
           node tools/content-audit.mjs --check

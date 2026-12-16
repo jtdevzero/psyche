@@ -1,4 +1,4 @@
-// Pontozási aranyteszt: mind az 59 kérdőívre rögzített, fiktív válaszkészletek és elvárt skálapontszámok.
+// Pontozási aranyteszt: mind a 62 kérdőívre rögzített, fiktív válaszkészletek és elvárt skálapontszámok.
 // Az elvárt értékeket NEM a motor adja: a tests/lib/golden-scorer.mjs független referenciapontozó számolja a
 // kérdőív-definícióból (tételek, fordított jelölés, skálacsoport). A teszt három dolgot vet össze:
 //   1. a fixture (tests/fixtures/scoring-golden.json) és a független pontozó,
@@ -16,7 +16,7 @@ const KNOWN_DEVIATIONS={
  // id: {set:'min|max|mixed-a|mixed-b', key, mi:'leírás'}; jelenleg nincs: a motor és a független pontozó minden készletre egyezik
 }
 const ids=Object.keys(tests)
-assert.equal(ids.length,59)
+assert.equal(ids.length,62)
 assert.deepEqual([...instrumentsWithRecipe].sort(),[...ids].sort(),'minden kérdőívhez kell referenciapontozó')
 
 // A válaszkészleteket a definíció opcióiból képezzük (a motor nélkül): legkisebb / legnagyobb pontérték,

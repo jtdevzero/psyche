@@ -5509,6 +5509,204 @@
    "type": "Empirikus vizsgálat",
    "ref": "25526910",
    "year": 2015
+  },
+  "zimet1988": {
+   "label": "Zimet és mtsai · The Multidimensional Scale of Perceived Social Support",
+   "type": "Mérőeszköz-fejlesztés (MSPSS)",
+   "ref": "https://doi.org/10.1207/s15327752jpa5201_2",
+   "year": 1988
+  },
+  "zimet1990": {
+   "label": "Zimet és mtsai · Psychometric characteristics of the Multidimensional Scale of Perceived Social Support",
+   "type": "Mérőeszköz-vizsgálat",
+   "ref": "2280326",
+   "year": 1990
+  },
+  "dahlem1991": {
+   "label": "Dahlem és mtsai · The Multidimensional Scale of Perceived Social Support: a confirmation study",
+   "type": "Mérőeszköz-vizsgálat",
+   "ref": "1757578",
+   "year": 1991
+  },
+  "canty2000": {
+   "label": "Canty-Mitchell és Zimet · Psychometric properties of the Multidimensional Scale of Perceived Social Support in urban adolescents",
+   "type": "Mérőeszköz-vizsgálat",
+   "ref": "10945123",
+   "year": 2000
+  },
+  "cohen1985": {
+   "label": "Cohen és Wills · Stress, social support, and the buffering hypothesis",
+   "type": "Elméleti áttekintés",
+   "ref": "3901065",
+   "year": 1985
+  },
+  "holtlunstad2010": {
+   "label": "Holt-Lunstad és mtsai · Social relationships and mortality risk: a meta-analytic review",
+   "type": "Metaanalízis",
+   "ref": "20668659",
+   "year": 2010
+  },
+  "uchino2009": {
+   "label": "Uchino · Understanding the Links Between Social Support and Physical Health: A Life-Span Perspective With Emphasis on the Separability of Perceived and Received Support",
+   "type": "Elméleti áttekintés",
+   "ref": "26158961",
+   "year": 2009
+  },
+  "rueger2016": {
+   "label": "Rueger és mtsai · A meta-analytic review of the association between perceived social support and depression in childhood and adolescence",
+   "type": "Metaanalízis",
+   "ref": "27504934",
+   "year": 2016
+  },
+  "gariepy2016": {
+   "label": "Gariépy és mtsai · Social support and protection from depression: systematic review of current findings in Western countries",
+   "type": "Szisztematikus áttekintés",
+   "ref": "27445355",
+   "year": 2016
+  },
+  "lakey2011": {
+   "label": "Lakey és Orehek · Relational regulation theory: a new approach to explain the link between perceived social support and mental health",
+   "type": "Elméleti áttekintés",
+   "ref": "21534704",
+   "year": 2011
+  },
+  "mspssItems": {
+   "label": "Goulart és mtsai · Validation of the multidimensional scale of perceived social support among Zambian mobile youth and young adult workers",
+   "type": "Mérőeszköz-vizsgálat (a tételek angol szövege az 1. táblázatban)",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13815278/",
+   "year": 2026
+  },
+  "mspssScale": {
+   "label": "Hayat és mtsai · A Buffering Role of Perceived Social Support and Resilience between Caregiver Burden and Perceived Stress among Informal Caregivers of Dementia Elderly",
+   "type": "Keresztmetszeti vizsgálat (a válaszfokozatok és az alskálák leírása)",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13177859/",
+   "year": 2026
+  },
+  "funk2007": {
+   "label": "Funk és Rogge · Testing the ruler with item response theory: increasing precision of measurement for relationship satisfaction with the Couples Satisfaction Index",
+   "type": "Mérőeszköz-fejlesztés (CSI)",
+   "ref": "18179329",
+   "year": 2007
+  },
+  "robles2014": {
+   "label": "Robles és mtsai · Marital quality and health: a meta-analytic review",
+   "type": "Metaanalízis",
+   "ref": "23527470",
+   "year": 2014
+  },
+  "karney1995": {
+   "label": "Karney és Bradbury · The longitudinal course of marital quality and stability: a review of theory, method, and research",
+   "type": "Szisztematikus áttekintés",
+   "ref": "7644604",
+   "year": 1995
+  },
+  "karney2020": {
+   "label": "Karney és Bradbury · Research on Marital Satisfaction and Stability in the 2010s: Challenging Conventional Wisdom",
+   "type": "Áttekintés",
+   "ref": "34108739",
+   "year": 2020
+  },
+  "whisman1999": {
+   "label": "Whisman és Bruce · Marital dissatisfaction and incidence of major depressive episode in a community sample",
+   "type": "Követéses kohorszvizsgálat",
+   "ref": "10609431",
+   "year": 1999
+  },
+  "graham2011": {
+   "label": "Graham és mtsai · The reliability of relationship satisfaction: a reliability generalization meta-analysis",
+   "type": "Metaanalízis",
+   "ref": "21355645",
+   "year": 2011
+  },
+  "rogge2017": {
+   "label": "Rogge és mtsai · Positive and negative evaluation of relationships: Development and validation of the Positive-Negative Relationship Quality (PN-RQ) scale",
+   "type": "Mérőeszköz-fejlesztés (PN-RQ)",
+   "ref": "27736125",
+   "year": 2017
+  },
+  "csiItems": {
+   "label": "Jitaru és mtsai · The Moderator Role of Interpersonal Emotion Regulation on the Associations between Commitment, Intimacy, and Couple Satisfaction",
+   "type": "Empirikus vizsgálat (a CSI-4 tételei és válaszfokozatai az A.4. függelékben)",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9518042/",
+   "year": 2022
+  },
+  "csiScoring": {
+   "label": "Smith és mtsai · Substance Use and Relationship Functioning Among Young Male Couples",
+   "type": "Empirikus vizsgálat (a CSI-4 pontozása: 0–21)",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11250655/",
+   "year": 2023
+  },
+  "netemeyer1996": {
+   "label": "Netemeyer és mtsai · Development and validation of work–family conflict and family–work conflict scales",
+   "type": "Mérőeszköz-fejlesztés (WIF/FIW)",
+   "ref": "https://doi.org/10.1037/0021-9010.81.4.400",
+   "year": 1996
+  },
+  "allen2000": {
+   "label": "Allen és mtsai · Consequences associated with work-to-family conflict: a review and agenda for future research",
+   "type": "Áttekintés",
+   "ref": "10784291",
+   "year": 2000
+  },
+  "amstad2011": {
+   "label": "Amstad és mtsai · A meta-analysis of work-family conflict and various outcomes with a special emphasis on cross-domain versus matching-domain relations",
+   "type": "Metaanalízis",
+   "ref": "21280939",
+   "year": 2011
+  },
+  "nohe2015": {
+   "label": "Nohe és mtsai · The chicken or the egg? A meta-analysis of panel studies of the relationship between work-family conflict and strain",
+   "type": "Metaanalízis (33 követéses vizsgálat)",
+   "ref": "25285385",
+   "year": 2015
+  },
+  "ford2007": {
+   "label": "Ford és mtsai · Work and family satisfaction and conflict: a meta-analysis of cross-domain relations",
+   "type": "Metaanalízis",
+   "ref": "17227151",
+   "year": 2007
+  },
+  "frone1992": {
+   "label": "Frone és mtsai · Antecedents and outcomes of work-family conflict: Testing a model of the work-family interface",
+   "type": "Empirikus vizsgálat",
+   "ref": "https://doi.org/10.1037/0021-9010.77.1.65",
+   "year": 1992
+  },
+  "michel2011": {
+   "label": "Michel és mtsai · Antecedents of work–family conflict: A meta-analytic review",
+   "type": "Metaanalízis",
+   "ref": "https://doi.org/10.1002/job.695",
+   "year": 2011
+  },
+  "byron2005": {
+   "label": "Byron · A meta-analytic review of work–family conflict and its antecedents",
+   "type": "Metaanalízis",
+   "ref": "https://doi.org/10.1016/j.jvb.2004.08.009",
+   "year": 2005
+  },
+  "adam2017": {
+   "label": "Ádám és Konkoly Thege · Validation of the Hungarian version of Carlson's Work-Family Conflict Scale",
+   "type": "Mérőeszköz-vizsgálat (magyar változat, más eszköz)",
+   "ref": "29870648",
+   "year": 2017
+  },
+  "wfcItems": {
+   "label": "Min és mtsai · Work-family interfaces and leaders' knowledge hiding: underlying mechanisms and contingencies",
+   "type": "Keresztmetszeti vizsgálat (a WIF/FIW tételek angol szövege a 2. táblázatban)",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631326/",
+   "year": 2025
+  },
+  "wfcItems2": {
+   "label": "Cataldo és mtsai · Multidimensional Poverty as a Determinant of Techno-Distress in Online Education: Evidence from the Post-Pandemic Era",
+   "type": "Empirikus vizsgálat (a WIF/FIW tételek második, egyező közlése)",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12295790/",
+   "year": 2025
+  },
+  "wfcScale": {
+   "label": "Coşkuner Aktaş és mtsai · Work-family conflict in times of crisis: The moderating roles of self-efficacy and time-based spousal support during pandemic-induced remote work",
+   "type": "Empirikus vizsgálat (a hétfokozatú válaszskála és a pontozás iránya)",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13143121/",
+   "year": 2026
   }
  }
 }

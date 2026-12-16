@@ -645,5 +645,39 @@ D.maas = {
   megjegyzes: "A MAAS sávjai tájékozódó határok; normaérték helyett a skála terjedelméből számolva."
 };
 
-})(readings);
+D.mspss = {
+  jo: "hi",
+  cim: "Az észlelt társas támogatásod mélyebben",
+  bevezeto: [
+    "Az MSPSS azt kérdezi, mennyire érzed úgy, hogy bajban számíthatsz másokra. Ez az <strong>észlelt</strong> támogatás: nem azt számolja, hányan vannak körülötted, és nem azt, hányszor segítettek valójában.",
+    "A skála három forrást különít el: egy <strong>jelentős másikat</strong>, a <strong>családot</strong> és a <strong>barátokat</strong>. A három érték eltérhet, és az eltérés gyakran többet mond az átlagnál."
+  ],
+  skalak: {
+    total: { hi: "Összességében számíthatónak érzed a környezetedet.", mid: "Vegyes kép: van, akire számíthatsz, és van, akire kevésbé.", lo: "Összességében kevés támogatást érzékelsz magad körül." },
+    SO: { hi: "Van egy ember, akire különösen számíthatsz.", mid: "Részben érzed, hogy van egy közeli ember melletted.", lo: "Most nem érzed, hogy lenne egy kitüntetett közeli ember." },
+    FA: { hi: "A családodra számíthatsz.", mid: "A családi támogatás vegyes.", lo: "A családodra most kevéssé számíthatsz." },
+    FR: { hi: "A barátaidra számíthatsz.", mid: "A baráti támogatás vegyes.", lo: "A barátaidra most kevéssé számíthatsz." }
+  },
+  gyoker: [
+    "Az észlelt támogatás részben a tényleges kapcsolatokból, részben abból épül, hogyan olvasod mások jelzéseit. Egy kutatási áttekintés szerint a támogatás forrásai életszakaszonként változnak: gyerekkorban a szülők, felnőttkorban inkább a társ, utána a család és a barátok számítanak többet.",
+    "A válaszod függhet attól is, hogy kihez fordultál utoljára, és hogyan fogadták. Egy rossz tapasztalat a többi forrásra is rávetülhet."
+  ],
+  mindennap: [
+    "Ahol a támogatást elérhetőnek érzed, könnyebb nehéz napon segítséget kérni, és az is könnyebb, hogy a terhet ne egyedül vidd. Ahol nem, ott a nehézség gyakran csendben marad, és ez tovább növeli a távolságot."
+  ],
+  fennmarad: "Aki úgy érzi, nem számíthat másokra, kevesebbet kér, a környezete kevesebbet tud a helyzetéről, így ritkábban érkezik segítség, és ez megerősíti az eredeti benyomást. A kör egy kicsi, konkrét kéréssel törhető meg.",
+  lepesek: [
+    "<strong>Térkép.</strong> Írd fel, ki tartozik a három forrásba, és kinek mit tudnál elmondani: örömöt, gondot, döntési helyzetet.",
+    "<strong>Egy kicsi kérés.</strong> Kérj meg valakit egy apró dologra, amiben szívesen segít, és figyeld meg, mi történik.",
+    "<strong>Kétirányúság.</strong> Gondold végig, kinek vagy te támasza, mert a támogatás kapcsolatban él.",
+    "<strong>Összevetés.</strong> Nézd meg az eredményt az UCLA-3-mal együtt: a támogatás és a magányosság összefügghet, de nem ugyanaz."
+  ],
+  kerdesek: [
+    "Kire gondolnál először, ha holnap nehéz napod lenne, és mit kérnél tőle?",
+    "Melyik forrásból hiányzik a legtöbb, és mit jelent számodra ez a hiány?",
+    "Ki az, akinek az utóbbi időben te nyújtottál támogatást?"
+  ],
+  megjegyzes: "Az MSPSS-hez nem használunk sávhatárt: az eredeti közleményből nem tudtam ellenőrizni. A szöveg a lehetséges tartomány harmadait használja tájékozódásra."
+};
 
+})(readings);

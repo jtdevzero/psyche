@@ -246,5 +246,12 @@
  "labels.ysq.np": "Negativity / Pessimism",
  "labels.ysq.pu": "Punitiveness",
  "labels.kotodes.anx": "Anxiety",
- "labels.kotodes.avo": "Avoidance"
+ "labels.kotodes.avo": "Avoidance",
+ "labels.mspss.total": "Perceived social support (MSPSS)",
+ "labels.mspss.SO": "Significant other",
+ "labels.mspss.FA": "Family",
+ "labels.mspss.FR": "Friends",
+ "labels.csi.total": "Relationship satisfaction (CSI-4)",
+ "labels.wfc.WIF": "Work → family conflict",
+ "labels.wfc.FIW": "Family → work conflict"
 }

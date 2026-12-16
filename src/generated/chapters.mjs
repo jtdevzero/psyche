@@ -1,5 +1,5 @@
 // GENERÁLT FÁJL – ne szerkeszd. Forrás: content/scales/**/*.md. Generálja: node tools/build-index.mjs
-export const chapterVersion="179b3ff6fe83"
+export const chapterVersion="385c4fd3b2f1"
 export const chapterIndex={
 "apo.A":{"title":"Felelősség vállalása (bocsánatkérési nyelv)","instrument":"apo","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "apo.F":{"title":"Bocsánat kérése (bocsánatkérési nyelv)","instrument":"apo","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
@@ -31,6 +31,7 @@ export const chapterIndex={
 "bscs.total":{"title":"Önkontroll (BSCS összpontszám)","instrument":"bscs","tier":"C","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "cbi.P":{"title":"Személyes kiégés","instrument":"cbi","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "cbi.W":{"title":"Munkához kötött kiégés","instrument":"cbi","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
+"csi.total":{"title":"Párkapcsolati elégedettség (CSI-4 összeg)","instrument":"csi","tier":"C","status":"mintafejezet","review":"nincs","updated":"2026-12-16"},
 "ders.aware":{"title":"Érzelmi tudatosság hiánya","instrument":"ders","tier":"A","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "ders.clarity":{"title":"Érzelmi tisztánlátás hiánya","instrument":"ders","tier":"A","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "ders.goals":{"title":"Célirányos működés nehézsége feldúltan","instrument":"ders","tier":"A","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
@@ -115,6 +116,10 @@ export const chapterIndex={
 "meq.total":{"title":"Reggeli vagy esti? A kronotípus (MEQ)","instrument":"meq","tier":"C","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "mlq.P":{"title":"Az értelem megléte (MLQ)","instrument":"mlq","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "mlq.S":{"title":"Az értelem keresése (MLQ)","instrument":"mlq","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
+"mspss.FA":{"title":"Család (MSPSS alskála)","instrument":"mspss","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-16"},
+"mspss.FR":{"title":"Barátok (MSPSS alskála)","instrument":"mspss","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-16"},
+"mspss.SO":{"title":"Jelentős másik (MSPSS alskála)","instrument":"mspss","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-16"},
+"mspss.total":{"title":"Észlelt társas támogatás (MSPSS összátlag)","instrument":"mspss","tier":"C","status":"mintafejezet","review":"nincs","updated":"2026-12-16"},
 "nsss.EGO":{"title":"Ego-fókuszú szexuális elégedettség (NSSS)","instrument":"nsss","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "nsss.PA":{"title":"Partner- és aktivitásfókuszú szexuális elégedettség (NSSS)","instrument":"nsss","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "nsss.total":{"title":"Szexuális elégedettség (NSSS összpontszám)","instrument":"nsss","tier":"C","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
@@ -229,6 +234,8 @@ export const chapterIndex={
 "via.spirituality":{"title":"Spiritualitás","instrument":"via","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "via.teamwork":{"title":"Csapatmunka","instrument":"via","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "via.zest":{"title":"Lelkesedés (VIA)","instrument":"via","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
+"wfc.FIW":{"title":"Család → munka konfliktus (FIW)","instrument":"wfc","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-16"},
+"wfc.WIF":{"title":"Munka → család konfliktus (WIF)","instrument":"wfc","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-16"},
 "who5.total":{"title":"Jól-lét az elmúlt két hétben (WHO-5)","instrument":"who5","tier":"C","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "ysq.ab":{"title":"Elhagyatottság / instabilitás","instrument":"ysq","tier":"A","status":"mintafejezet","review":"nincs","updated":"2026-12-14"},
 "ysq.as":{"title":"Elismerés keresése","instrument":"ysq","tier":"A","status":"mintafejezet","review":"nincs","updated":"2026-12-14"},

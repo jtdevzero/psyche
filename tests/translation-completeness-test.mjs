@@ -14,7 +14,7 @@ const PHRASES=[/Lelki[ -]Elsősegély(?:[ -](?:Telefonszolgálat|Szolgálat))?/g
 // 3) linkcélok és kódkulcsok: a Markdown-hivatkozás zárójeles célja, kódformázott részek
 const LINK_TARGET=/\]\([^)]*\)/g, CODE=/`[^`]*`/g
 // 4) személynevek (kitalált példaszereplők és szerzők), a birtokos „s” toldással együtt
-const NAMES=new Set(`Réka Dóra Gábor Tamás Péter Zoltán Nóra Márk Gergő Ildikó Zsófi Zsófia Máté Dávid Béla Bálint Márton Márta Barnabás Pál Noémi Dániel Kornél Kornélia Erzsébet Ágnes Mária Ákos Rozália Sándor Ádám Kovács István Éva Zalán Miklós Károly Kristóf Dezső Anikó Sára Kálmán Balázs Mónika Dénes Ágota Teréz Klára Józsi Flóra Ági Ottó Olivér Mihály László Krisztián Jolán Irén Tódor András Rózsa
+const NAMES=new Set(`Gariépy Réka Dóra Gábor Tamás Péter Zoltán Nóra Márk Gergő Ildikó Zsófi Zsófia Máté Dávid Béla Bálint Márton Márta Barnabás Pál Noémi Dániel Kornél Kornélia Erzsébet Ágnes Mária Ákos Rozália Sándor Ádám Kovács István Éva Zalán Miklós Károly Kristóf Dezső Anikó Sára Kálmán Balázs Mónika Dénes Ágota Teréz Klára Józsi Flóra Ági Ottó Olivér Mihály László Krisztián Jolán Irén Tódor András Rózsa
 Józefacka Garcelán Credé Pérez López Díaz Antérion Beltrán Géza Júlia Pécs József Csíkszentmihályi Maté Árpád Emőke Brené`.split(/\s+/))
 // 5) magyar kifejezések, amelyeket a fordítás szándékosan idéz (magyar szó nevezése, kulturális elem)
 const LOAN=new Set(['néni','bácsi','lecsó','Lecsó','café','Café','Megvalósító','Gyorsindító','Júnior'])
@@ -65,7 +65,7 @@ for(const l of ['en','de']){
   const ui=new URL(`${l}/ui.json`,root)
   if(existsSync(ui)){nUi++;texts.push([`${l}/ui.json`,Object.values(JSON.parse(readFileSync(ui,'utf8'))).filter(v=>typeof v==='string').join('\n')])}
 }
-assert.equal(nMd,496,'248 fejezet × 2 nyelv');assert.equal(nTests,118,'59 kérdőív × 2 nyelv');assert.equal(nUi,2)
+assert.equal(nMd,510,'255 fejezet × 2 nyelv');assert.equal(nTests,124,'62 kérdőív × 2 nyelv');assert.equal(nUi,2)
 
 const found=new Map() // "fájl: token" -> db
 const hot=[]
