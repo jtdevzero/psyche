@@ -827,10 +827,10 @@
    }
   },
   {
-   "sha": "824344e",
+   "sha": "1726f1c",
    "date": "2026-12-16",
-   "version": "10.19",
-   "title": "10.19 Eredmény és idősor: összkép, Mi változott?, gyakorlatajánló, profilkártya, idősor, check-in, emlékeztetők, tartalmi kimutatás",
+   "version": "10.25",
+   "title": "10.25 Eredményszövegek angolul és németül",
    "scales": 248,
    "tiers": {
     "A": {
@@ -872,20 +872,130 @@
     "en": {
      "chapters": 248,
      "tests": 59,
-     "uiKeys": 2258
+     "uiKeys": 2174
     },
     "de": {
      "chapters": 248,
      "tests": 59,
-     "uiKeys": 2258
+     "uiKeys": 2174
     }
    }
   },
   {
-   "sha": "91d529c",
+   "sha": "0f5bd99",
    "date": "2026-12-16",
    "version": "10.19",
-   "title": "Merge origin/main a 10.19 ágba (10.18, 10.20, 10.21, 10.29, 10.31)",
+   "title": "Merge origin/main (10.19) a 10.25 ágba: eredményszótár újragyűjtve, krízisfordítás és fordító lusta betöltéssel",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 160,
+     "avgDeep": 1648,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 248,
+   "coveragePct": 100,
+   "totalWords": 492189,
+   "uniqueWords": 460130,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 248,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 673,
+    "mismatched": 0,
+    "notRun": 1
+   },
+   "chaptersWithAllSourcesVerified": 247,
+   "translation": {
+    "huTests": 59,
+    "en": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2379
+    },
+    "de": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2379
+    }
+   }
+  },
+  {
+   "sha": "09b3290",
+   "date": "2026-12-16",
+   "version": "10.25",
+   "title": "10.25: a szótár mérete a merge utáni gyűjtésből",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 160,
+     "avgDeep": 1648,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 248,
+   "coveragePct": 100,
+   "totalWords": 492189,
+   "uniqueWords": 460130,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 248,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 673,
+    "mismatched": 0,
+    "notRun": 1
+   },
+   "chaptersWithAllSourcesVerified": 247,
+   "translation": {
+    "huTests": 59,
+    "en": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2379
+    },
+    "de": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2379
+    }
+   }
+  },
+  {
+   "sha": "0bc27c8",
+   "date": "2026-12-16",
+   "version": "10.25",
+   "title": "Merge remote-tracking branch 'origin/main' into feat/10.25-eredmenyszovegek-i18n",
    "scales": 248,
    "tiers": {
     "A": {
