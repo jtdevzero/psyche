@@ -2,6 +2,14 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.44 – Fordítás: eredményoldal-szövegek, második félidő (2026-12-16)
+
+- **Eredményoldal-szótár (en/de):** 21 további kérdőív eredmény-, előnézet- és profiloldalának szövege lefordítva: ASRS, BFNE-II, BSCS, DERS-SF, ECR-R, Fisher-temperamentum, GQ-6, IIEF-15, IPS, Kötődési mélytérkép, Szeretetnyelvek, MEQ, NSSS, PEDT, PVQ-21, SAQ, SCS-SF, SIS/SES, SSSS, TFEQ-R18, UWES-9 (ABC-sorrendben a hiányzók páratlan indexű fele; a páros felet párhuzamosan egy másik ág fordítja). Lefedettség: eredményoldal teljes 16/59 → 37/59 kérdőív; en és de szótár 3277/4278 szöveg (806 új en, 804 új de kulcs; 2 de kulcs már megvolt).
+- **Módszer:** a kérdőív- és skálanevek, a „Gondold végig”, „Mire ne használd?”, „Az új cél…” és az idősoros mondatszerkezetek a meglévő en/de szótárból és a felületi szótárból (`ui.json`) jöttek; csak az új szövegek (kérdések, sávnevek, magyarázatok, sortört címkerészek) készültek új fordítással. A kulcsok magyar sorrendben, JSON-szótárként kerültek a `results.json` fájlokba, csak hozzáadás történt.
+- **Változatlan:** pontozás, sávhatárok, krízisblokk (116-123, 112, kétnyelvű, kódban), HTML-címkék, `{n}` helyőrzők és számformátum. Új futásidejű kód nincs; a szótár lustán töltődik, a főcsomag nem változott.
+- **Gépi támogatású fordítás, anyanyelvi átnézés nincs.** Ismert következetlenségek, amelyek a meglévő szótár nevei és a fejezetcímek közti különbségből jönnek, átnézésre várnak: az UWES alskálái (Lendület/Elkötelezettség: „Drive”/„Commitment” a szótárban, „Vigor”/„Dedication” a fejezetcímekben), a Fisher-típusok („Controlling”/„Mediator” a szótárban, „Director”/„Negotiator” a fejezetekben), a TFEQ „kognitív visszafogás” német alakja („Restriktion” és „Zurückhaltung” egyaránt szerepel).
+- **Tesztek:** `tests/result-i18n-test.mjs`, `tests/browser-result-i18n-test.mjs` (a 37 teljes kérdőív en/de oldalain nincs magyar maradék), `tools/i18n-check.mjs --strict`.
+
 ## 10.40 – Használat: bevezető, haladás, globális keresés (2026-12-16)
 
 - **Bevezető:** első indításkor a kezdőlapon (`#today`) egy rövid, kihagyható, 4 lépéses kártya: mi ez, az adat nálad marad, ez nem diagnózis, segítség (116-123, 112) és hol kezdj. Csak akkor jelenik meg, ha a profil üres (nincs mérés, jegyzet, piszkozat). Újranyitható a Beállításokból és a „Továbbiak” oldalról (`#intro`).
