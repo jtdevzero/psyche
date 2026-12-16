@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "summary": {
   "scales": 248,
   "meetMinimum": 248,
@@ -10,7 +10,7 @@
     "meetMinimum": 55,
     "avgDeep": 3276,
     "avgShort": 173,
-    "avgDetailed": 1255,
+    "avgDetailed": 1256,
     "avgShared": 7.9
    },
    "B": {
@@ -32,8 +32,8 @@
   },
   "ready": 0,
   "sharedPctSite": 7.7,
-  "totalWords": 492112,
-  "uniqueWords": 460110,
+  "totalWords": 492134,
+  "uniqueWords": 460132,
   "sectionsFull": 248,
   "reviewed": 0
  },
@@ -3806,10 +3806,10 @@
     "deep": 1547,
     "essay": 0,
     "total": 1547,
-    "unique": 1440,
+    "unique": 1435,
     "readMinutes": 8
    },
-   "sharedPct": 8.5,
+   "sharedPct": 8.8,
    "sections": {
     "found": 15,
     "of": 15
@@ -8070,14 +8070,82 @@
    "structure": "Markdown (content/scales)",
    "words": {
     "short": 202,
-    "detailed": 1384,
-    "deep": 3314,
+    "detailed": 1387,
+    "deep": 3317,
     "essay": 0,
-    "total": 3314,
-    "unique": 3073,
+    "total": 3317,
+    "unique": 3078,
     "readMinutes": 17
    },
-   "sharedPct": 8.5,
+   "sharedPct": 8.4,
+   "sections": {
+    "found": 15,
+    "of": 15
+   },
+   "cases": 3,
+   "exercises": 4,
+   "sources": 17,
+   "sourceStatus": "nem ellenőrzött",
+   "meetsMinimum": true,
+   "limits": {
+    "short": [
+     150,
+     250
+    ],
+    "detailed": [
+     900,
+     1400
+    ],
+    "deep": [
+     3000,
+     4500
+    ]
+   },
+   "checks": {
+    "short": true,
+    "detailed": true,
+    "deep": true
+   },
+   "updated": "2026-12-15",
+   "sourceKeys": [
+    "kaufman2016",
+    "hallion2018",
+    "raimondi2024",
+    "gouveia2022",
+    "hofmann2012",
+    "regulation",
+    "aldao2010",
+    "aldao2013",
+    "nolenhoeksema2008",
+    "wahl2019",
+    "kovacs2020",
+    "gilbert1998",
+    "bonanno2013",
+    "sheppes2011",
+    "matthews2021",
+    "emotion",
+    "sloan2026"
+   ]
+  },
+  {
+   "slug": "ders.nonacc",
+   "instrument": "ders",
+   "instrumentName": "DERS-SF",
+   "scale": "Érzelmek el nem fogadása",
+   "tier": "A",
+   "status": "mintafejezet",
+   "review": "nincs",
+   "structure": "Markdown (content/scales)",
+   "words": {
+    "short": 196,
+    "detailed": 1551,
+    "deep": 3660,
+    "essay": 0,
+    "total": 3660,
+    "unique": 3372,
+    "readMinutes": 19
+   },
+   "sharedPct": 9.2,
    "sections": {
     "found": 15,
     "of": 15
@@ -8108,73 +8176,7 @@
    },
    "updated": "2026-12-15",
    "sourceKeys": [
-    "hallion2018",
-    "raimondi2024",
-    "gouveia2022",
-    "hofmann2012",
-    "regulation",
-    "aldao2010",
-    "aldao2013",
-    "nolenhoeksema2008",
-    "wahl2019",
-    "kovacs2020",
-    "gilbert1998",
-    "bonanno2013",
-    "sheppes2011",
-    "matthews2021",
-    "emotion",
-    "sloan2026"
-   ]
-  },
-  {
-   "slug": "ders.nonacc",
-   "instrument": "ders",
-   "instrumentName": "DERS-SF",
-   "scale": "Érzelmek el nem fogadása",
-   "tier": "A",
-   "status": "mintafejezet",
-   "review": "nincs",
-   "structure": "Markdown (content/scales)",
-   "words": {
-    "short": 196,
-    "detailed": 1532,
-    "deep": 3641,
-    "essay": 0,
-    "total": 3641,
-    "unique": 3351,
-    "readMinutes": 19
-   },
-   "sharedPct": 9.3,
-   "sections": {
-    "found": 15,
-    "of": 15
-   },
-   "cases": 3,
-   "exercises": 4,
-   "sources": 15,
-   "sourceStatus": "nem ellenőrzött",
-   "meetsMinimum": true,
-   "limits": {
-    "short": [
-     150,
-     250
-    ],
-    "detailed": [
-     900,
-     1400
-    ],
-    "deep": [
-     3000,
-     4500
-    ]
-   },
-   "checks": {
-    "short": true,
-    "detailed": true,
-    "deep": true
-   },
-   "updated": "2026-12-15",
-   "sourceKeys": [
+    "kaufman2016",
     "hallion2018",
     "raimondi2024",
     "gouveia2022",
@@ -8821,7 +8823,7 @@
    },
    "cases": 3,
    "exercises": 4,
-   "sources": 18,
+   "sources": 19,
    "sourceStatus": "nem ellenőrzött",
    "meetsMinimum": true,
    "limits": {
@@ -8862,7 +8864,8 @@
     "lieberman2007",
     "guo2022",
     "watkins2008",
-    "nolenhoeksema2008"
+    "nolenhoeksema2008",
+    "grossmann2014"
    ]
   },
   {
@@ -11676,7 +11679,7 @@
     "deep": 1957,
     "essay": 0,
     "total": 1957,
-    "unique": 1828,
+    "unique": 1829,
     "readMinutes": 10
    },
    "sharedPct": 8,

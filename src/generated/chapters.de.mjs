@@ -17679,7 +17679,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Wo endet die Zuverlässigkeit? Der ungarische Text ist eine Übersetzung vor Ort, Normdaten gibt es dazu nicht, und der hier vorgestellte Bereich beruht auf drei Items. Die Veröffentlichung, die die ursprüngliche Kurzform vorstellt (Kaufman und Kolleg:innen, 2016), habe ich in PubMed nicht gefunden, deshalb zitiere ich sie nicht; zu überprüfen. Die Bandgrenzen haben wir selbst festgelegt, und eine Fachpsychologin oder ein Fachpsychologe hat sie noch nicht durchgesehen. Das Ergebnis ist keine Diagnose und sagt nicht, was du fühlen „solltest“. Wenn Scham oder Schuld anhaltend bestehen bleiben, wende dich an die Hausärztin oder den Hausarzt oder an eine Psychologin; Hilfetelefon: 116-123 (Ungarn) (Lelki Elsősegély), bei Gefahr 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU)."
+      "t": "Wo endet die Zuverlässigkeit? Der ungarische Text ist eine Übersetzung vor Ort, Normdaten gibt es dazu nicht, und der hier vorgestellte Bereich beruht auf drei Items. Die Veröffentlichung, die die ursprüngliche Kurzform vorstellt (Kaufman und Kolleg:innen, 2016), ist in PubMed zu finden: Laut den Autor:innen korrelierte die Kurzform mit sechs Subskalen zwischen ,90 und ,98 mit der vollständigen Skala, das gilt aber nicht für diese Übersetzung vor Ort. Die Bandgrenzen haben wir selbst festgelegt, und eine Fachpsychologin oder ein Fachpsychologe hat sie noch nicht durchgesehen. Das Ergebnis ist keine Diagnose und sagt nicht, was du fühlen „solltest“. Wenn Scham oder Schuld anhaltend bestehen bleiben, wende dich an die Hausärztin oder den Hausarzt oder an eine Psychologin; Hilfetelefon: 116-123 (Ungarn) (Lelki Elsősegély), bei Gefahr 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU)."
      }
     ]
    }
@@ -18254,7 +18254,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Zwei Dinge solltest du im Kopf behalten. Der Text ist eine Übersetzung vor Ort, ohne ungarische Normdaten, und die Veröffentlichung, die die ursprüngliche Kurzform vorstellt (Kaufman und Kolleg:innen, 2016), habe ich in PubMed nicht gefunden, deshalb zitiere ich sie nicht; zu überprüfen. Die Bänder haben die Redakteur:innen der Seite gezogen, eine Fachperson hat sie nicht gegengelesen. Das Ergebnis ist keine Diagnose und sagt auch dein Verhalten nicht voraus. Bei anhaltender Hoffnungslosigkeit ist die Hausärztin oder der Hausarzt oder die Psychologin der nächste Schritt; 116-123 (Ungarn) (Lelki Elsősegély) ist rund um die Uhr erreichbar, bei unmittelbarer Gefahr 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU)."
+      "t": "Zwei Dinge solltest du im Kopf behalten. Der Text ist eine Übersetzung vor Ort, ohne ungarische Normdaten, und die Veröffentlichung, die die ursprüngliche Kurzform vorstellt (Kaufman und Kolleg:innen, 2016), ist zwar in PubMed zu finden, gilt aber nicht für diese Übersetzung vor Ort. Die Bänder haben die Redakteur:innen der Seite gezogen, eine Fachperson hat sie nicht gegengelesen. Das Ergebnis ist keine Diagnose und sagt auch dein Verhalten nicht voraus. Bei anhaltender Hoffnungslosigkeit ist die Hausärztin oder der Hausarzt oder die Psychologin der nächste Schritt; 116-123 (Ungarn) (Lelki Elsősegély) ist rund um die Uhr erreichbar, bei unmittelbarer Gefahr 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU)."
      }
     ]
    }

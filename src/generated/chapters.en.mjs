@@ -17679,7 +17679,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Where does reliability end? The Hungarian text is a local translation, there are no norm data for it, and the area presented here rests on three items. I did not find the publication presenting the original short form (Kaufman and colleagues, 2016) in PubMed, so I do not cite it; to be checked. We set the band boundaries ourselves, and no clinical psychologist has reviewed them yet. The result is not a diagnosis, and it does not tell you what you “should” feel. If shame or guilt persists, turn to your family doctor or a psychologist; helpline: 116-123 (Hungary) (Lelki Elsősegély, Mental First Aid), in danger 112. If you are outside Hungary, call your local emergency number (112 in the EU)."
+      "t": "Where does reliability end? The Hungarian text is a local translation, there are no norm data for it, and the area presented here rests on three items. The publication presenting the original short form (Kaufman and colleagues, 2016) can be found in PubMed: according to the authors, the six-subscale short form correlated between .90 and .98 with the full scale, but this does not apply to this local translation. We set the band boundaries ourselves, and no clinical psychologist has reviewed them yet. The result is not a diagnosis, and it does not tell you what you “should” feel. If shame or guilt persists, turn to your family doctor or a psychologist; helpline: 116-123 (Hungary) (Lelki Elsősegély, Mental First Aid), in danger 112. If you are outside Hungary, call your local emergency number (112 in the EU)."
      }
     ]
    }
@@ -18254,7 +18254,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Keep two things in mind. The text is a local translation, without Hungarian norm data, and I did not find the publication presenting the original short form (Kaufman and colleagues, 2016) in PubMed, so I do not cite it; to be checked. The bands were drawn by the editors of the site, and no professional reviewed them. The result is not a diagnosis, and it doesn't predict your behavior either. In case of lasting hopelessness, the family doctor or the psychologist is the next step; 116-123 (Hungary) (Lelki Elsősegély, Mental First Aid) can be called day and night, in immediate danger 112. If you are outside Hungary, call your local emergency number (112 in the EU)."
+      "t": "Keep two things in mind. The text is a local translation, without Hungarian norm data, and although the publication presenting the original short form (Kaufman and colleagues, 2016) can be found in PubMed, it does not apply to this local translation. The bands were drawn by the editors of the site, and no professional reviewed them. The result is not a diagnosis, and it doesn't predict your behavior either. In case of lasting hopelessness, the family doctor or the psychologist is the next step; 116-123 (Hungary) (Lelki Elsősegély, Mental First Aid) can be called day and night, in immediate danger 112. If you are outside Hungary, call your local emergency number (112 in the EU)."
      }
     ]
    }

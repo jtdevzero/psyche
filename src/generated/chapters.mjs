@@ -1,5 +1,5 @@
 // GENERÁLT FÁJL – ne szerkeszd. Forrás: content/scales/**/*.md. Generálja: node tools/build-index.mjs
-export const chapterVersion="ea41d8e62b65"
+export const chapterVersion="a4b5bcc05043"
 export const chapters={
  "apo.A": {
   "id": "apo.A",
@@ -18562,6 +18562,7 @@ export const chapters={
   "review": "nincs",
   "updated": "2026-12-15",
   "sources": [
+   "kaufman2016",
    "hallion2018",
    "raimondi2024",
    "gouveia2022",
@@ -19161,10 +19162,10 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Hol ér véget a megbízhatóság? A magyar szöveg helyi fordítás, normaadat nincs hozzá, az itt szereplő terület pedig három tételre épül. Az eredeti rövid formát bemutató közleményt (Kaufman és mtsai, 2016) PubMedben nem találtam meg, ezért nem hivatkozom rá; ellenőrizendő. A sávhatárokat mi állapítottuk meg, és szakpszichológus még nem nézte át őket. Az eredmény nem diagnózis, és nem azt mondja meg, mit „kellene” érezned. Ha a szégyen vagy a bűntudat tartósan megmarad, fordulj háziorvoshoz vagy pszichológushoz; segélyvonal: 116-123 (Lelki Elsősegély), veszélyben 112."
+      "t": "Hol ér véget a megbízhatóság? A magyar szöveg helyi fordítás, normaadat nincs hozzá, az itt szereplő terület pedig három tételre épül. Az eredeti rövid formát bemutató közlemény (Kaufman és mtsai, 2016) a PubMedben megtalálható: a szerzők szerint a hat alskálás rövid forma .90 és .98 közötti korrelációt mutatott a teljes skálával, de ez nem erre a helyi fordításra vonatkozik. A sávhatárokat mi állapítottuk meg, és szakpszichológus még nem nézte át őket. Az eredmény nem diagnózis, és nem azt mondja meg, mit „kellene” érezned. Ha a szégyen vagy a bűntudat tartósan megmarad, fordulj háziorvoshoz vagy pszichológushoz; segélyvonal: 116-123 (Lelki Elsősegély), veszélyben 112."
      }
     ],
-    "words": 170
+    "words": 189
    }
   ]
  },
@@ -19177,6 +19178,7 @@ export const chapters={
   "review": "nincs",
   "updated": "2026-12-15",
   "sources": [
+   "kaufman2016",
    "hallion2018",
    "raimondi2024",
    "gouveia2022",
@@ -19790,10 +19792,10 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Két dolgot tarts észben. A szöveg helyi fordítás, magyar normaadat nélkül, és az eredeti rövid formát bemutató közleményt (Kaufman és mtsai, 2016) PubMedben nem találtam, ezért nem hivatkozom rá; ellenőrizendő. A sávokat az oldal szerkesztői húzták, szakember nem lektorálta őket. Az eredmény nem diagnózis, és a viselkedésedre sem jósol. Tartós reménytelenség esetén a háziorvos vagy a pszichológus a következő lépés; a 116-123 (Lelki Elsősegély) éjjel-nappal hívható, közvetlen veszélyben a 112."
+      "t": "Két dolgot tarts észben. A szöveg helyi fordítás, magyar normaadat nélkül, és az eredeti rövid formát bemutató közlemény (Kaufman és mtsai, 2016) ugyan megtalálható a PubMedben, de nem erre a helyi fordításra vonatkozik. A sávokat az oldal szerkesztői húzták, szakember nem lektorálta őket. Az eredmény nem diagnózis, és a viselkedésedre sem jósol. Tartós reménytelenség esetén a háziorvos vagy a pszichológus a következő lépés; a 116-123 (Lelki Elsősegély) éjjel-nappal hívható, közvetlen veszélyben a 112."
      }
     ],
-    "words": 133
+    "words": 136
    }
   ]
  },
@@ -80669,7 +80671,8 @@ export const chapters={
    "lieberman2007",
    "guo2022",
    "watkins2008",
-   "nolenhoeksema2008"
+   "nolenhoeksema2008",
+   "grossmann2014"
   ],
   "related": [
    "scs.OI",
