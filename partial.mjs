@@ -139,7 +139,7 @@ const dimensionNames={
   }
 }
 const simpleSum=new Set('ips gad7 rses gse bfne who5 ucla ess swls gq6 sas csi'.split(' '))
-const simpleMean=new Set('brs maas bas bscs'.split(' '))
+const simpleMean=new Set('brs maas bas bscs sccs'.split(' '))
 const groupedSum=new Set('bf pss fti mlq saps ders'.split(' '))
 const extended={
   "ecr": {

@@ -200,6 +200,7 @@
  "labels.grit.PE": "Erőfeszítés kitartása",
  "labels.saps.S": "Magas mérce",
  "labels.saps.D": "Diszkrepancia (soha nem elég)",
+ "labels.sccs.total": "Énkép-tisztaság (SCCS)",
  "labels.swls.total": "Élettel való elégedettség (SWLS)",
  "labels.lotr.total": "Optimizmus (LOT-R)",
  "labels.gq6.total": "Hála (GQ-6)",

@@ -200,6 +200,7 @@ export const essays10={
  "grit.PE": "Az erőfeszítésben a kihagyás utáni visszatérés is számít. Melyik kis rutin könnyíti meg, hogy egy megszakadt munkát újra felvegyél?",
  "saps.S": "A magas elvárás akkor ad irányt, ha felismerhető, mikor teljesült. Milyen előre rögzített feltétel alapján tekintenéd késznek a munkádat?",
  "saps.D": "A teljesítmény és az elvárás között érzett rés megmaradhat javulás mellett is. Írd egymás mellé, mennyit változott az eredményed és közben mennyit emeltél a mércén.",
+ "sccs.total": "Az énkép tisztasága nem egyenlő azzal, hogy jó képed van magadról: lehet biztos, mégis kedvezőtlen, és lehet bizonytalan, mégis kedvező. Melyik oldalon bizonytalanabb most a saját képed?",
  "swls.total": "Az életed egészéről adott értékelést befolyásolja, mely területeket súlyozod erősebben. Ugyanazt tartod ma fontosnak, mint egy évvel ezelőtt?",
  "lotr.total": "A kedvező jövőre vonatkozó várakozás és a saját ráhatás érzése külön kérdés. Miben reménykedsz, és melyik részhez tudsz ma konkrét lépéssel hozzájárulni?",
  "gq6.total": "A hála megélése és kifejezése eltérő szokás lehet. Mi volt az a konkrét segítség, amelyre emlékszel, és mit tett lehetővé számodra?",

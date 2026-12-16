@@ -285,6 +285,9 @@ export const scaleLabels={
   "S": "Magas mérce",
   "D": "Diszkrepancia (soha nem elég)"
  },
+ "sccs": {
+  "total": "Énkép-tisztaság (SCCS)"
+ },
  "swls": {
   "total": "Élettel való elégedettség (SWLS)"
  },
@@ -1374,6 +1377,11 @@ export const fieldScenes={
   "A sikeres lezárás után is főleg a hiányosságokat látod.",
   "Megnézhetnénk az eredeti elvárásokat is?",
   "Hasonlítsd össze az előre rögzített célt az utólagos mércéddel."
+ ],
+ "sccs.total": [
+  "Új munkahelyen három emberrel három kicsit más arcodat mutatod.",
+  "Ma nem tudom, melyik az igazi énem.",
+  "Írd le, mi maradt ugyanaz mindhárom helyzetben, és mi változott."
  ],
  "swls.total": [
   "Egy nehéz hét hatására az egész életedet kedvezőtlenebbül látod.",

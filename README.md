@@ -1,6 +1,6 @@
 # PSYCHE
 
-Magyar nyelvű, statikus önismereti platform. 62 kérdőív, 1469 tétel, 255 skála, tudástár, napló, gyakorlási tervek, helyi és titkosítható adatmentés. GitHub Pages-en fut, build nélkül, külső szolgáltatás, követő és hálózati adattovábbítás nélkül.
+Magyar nyelvű, statikus önismereti platform. 63 kérdőív, 1481 tétel, 256 skála, tudástár, napló, gyakorlási tervek, helyi és titkosítható adatmentés. GitHub Pages-en fut, build nélkül, külső szolgáltatás, követő és hálózati adattovábbítás nélkül.
 
 **Éles:** https://jtdevzero.github.io/psyche/ · **Verzió:** 10.3 (Markdown-fejezetek, három mintafejezet)
 

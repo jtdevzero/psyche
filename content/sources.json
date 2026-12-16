@@ -5510,6 +5510,48 @@
    "ref": "25526910",
    "year": 2015
   },
+  "campbell1996": {
+   "label": "Campbell és mtsai · Self-concept clarity: Measurement, personality correlates, and cultural boundaries",
+   "type": "Mérőeszköz-fejlesztés és validálás",
+   "ref": "https://doi.org/10.1037/0022-3514.70.1.141",
+   "year": 1996
+  },
+  "lodismith2010": {
+   "label": "Lodi-Smith és Roberts · Getting to know me: social role experiences and age differences in self-concept clarity during adulthood",
+   "type": "Keresztmetszeti vizsgálat (két felnőtt minta, 278 és 613 fő); a skála tételeit közli",
+   "ref": "20663028",
+   "year": 2010
+  },
+  "ayduk2009": {
+   "label": "Ayduk és mtsai · Rejection sensitivity moderates the impact of rejection on self-concept clarity",
+   "type": "Kísérlet és páros naplóvizsgálat",
+   "ref": "19713567",
+   "year": 2009
+  },
+  "weber2023": {
+   "label": "Weber és mtsai · Disentangling self-concept clarity and self-esteem in young adults",
+   "type": "Hosszmetszeti vizsgálat (két kohorsz, 460 és 412 fő)",
+   "ref": "37036685",
+   "year": 2023
+  },
+  "crocetti2016": {
+   "label": "Crocetti és mtsai · Self-Concept Clarity in Adolescents and Parents: A Six-Wave Longitudinal and Multi-Informant Study on Development and Intergenerational Transmission",
+   "type": "Hosszmetszeti vizsgálat (497 holland család)",
+   "ref": "25952274",
+   "year": 2016
+  },
+  "filosa2025": {
+   "label": "Filosa és mtsai · Daily associations between global self-esteem and self-concept clarity and their relationships with subjective well-being in a sample of adult workers",
+   "type": "Intenzív hosszmetszeti vizsgálat (153 felnőtt dolgozó, 31 nap)",
+   "ref": "38606894",
+   "year": 2025
+  },
+  "luchies2010": {
+   "label": "Luchies és mtsai · The doormat effect: when forgiving erodes self-respect and self-concept clarity",
+   "type": "Hosszmetszeti és kísérleti vizsgálatok (négy vizsgálat)",
+   "ref": "20438221",
+   "year": 2010
+  },
   "zimet1988": {
    "label": "Zimet és mtsai · The Multidimensional Scale of Perceived Social Support",
    "type": "Mérőeszköz-fejlesztés (MSPSS)",

@@ -71,7 +71,7 @@ setReminderPrefs(st.log,[true,false,true],now);assert.deepEqual(reminderPrefs(st
 snooze(st.log,0,7,now);assert.deepEqual(dueReminders(st,now).map(r=>r.kind),[2]);assert.deepEqual(dueReminders(st,now+8*DAY).map(r=>r.kind),[0,2])
 assert.ok(checkinForm(null,'2026-01-01').includes('name="ci2"'))
 // 7. Kimutatás.
-assert.ok(auditPage(auditPublic).includes('Tartalmi kimutatás')&&auditPublic.instruments.length===62)
+assert.ok(auditPage(auditPublic).includes('Tartalmi kimutatás')&&auditPublic.instruments.length===63)
 // 8. Mentés: régi (check-in nélküli) mentés változatlanul visszatölthető; az új kulcsok körbejárnak; hibás érték elutasított; titkosítva is.
 const base={version:1,drafts:{},history:[{id:'who5',time:1,d:{total:['WHO-5',10,0,25]},h:'x',safety:false}],notes:[],goals:[],favorites:[],log:{'day-2026-01-02':{time:5,text:'',values:[1,2,3,4,5,6,7]},'custom-0':{time:6,text:'',values:[]}}}
 const old=readProfile(base);assert.equal(old.history[0].revision,undefined);assert.equal(migrate7(old).history[0].revision,1)

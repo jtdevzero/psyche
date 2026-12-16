@@ -200,6 +200,7 @@ export const probes8={
  "pulse.cbiP": "Melyik teher után maradt a legkevesebb energiád?",
  "pulse.ucla": "Milyen fajta kapcsolódásból szerettél volna többet?",
  "pulse.sleep": "Milyen rendszerességet tett lehetővé a hónap napirendje?",
+ "sccs.total": "Mi marad ugyanaz benned, akármilyen helyzetben vagy, és min változtatna, ha nem számítana mások véleménye?",
  "swls.total": "Melyik életterület kap most különösen nagy súlyt az általános értékelésedben?",
  "lotr.total": "Milyen jövőbeli kimenetelt tartasz valószínűnek, és milyen lépést tehetsz az érdekében?",
  "gq6.total": "Milyen apró segítséget vettél észre, ami egy sűrűbb napon talán fel sem tűnt volna?",

@@ -1,5 +1,5 @@
 // GENERÁLT FÁJL – ne szerkeszd. Forrás: content/scales/**/*.md. Generálja: node tools/build-index.mjs
-export const chapterVersion="385c4fd3b2f1"
+export const chapterVersion="4fbe36ec80c2"
 export const chapterIndex={
 "apo.A":{"title":"Felelősség vállalása (bocsánatkérési nyelv)","instrument":"apo","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "apo.F":{"title":"Bocsánat kérése (bocsánatkérési nyelv)","instrument":"apo","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
@@ -161,6 +161,7 @@ export const chapterIndex={
 "saq.SC":{"title":"Szexuális tudatosság (SAQ – Consciousness)","instrument":"saq","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "saq.SM":{"title":"Szexuális monitorozás (SAQ – Monitoring)","instrument":"saq","tier":"B","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "sas.total":{"title":"Problémás telefonhasználat (SAS-SV összpontszám)","instrument":"sas","tier":"C","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
+"sccs.total":{"title":"Énkép-tisztaság (SCCS összpontszám)","instrument":"sccs","tier":"C","status":"mintafejezet","review":"nincs","updated":"2026-12-16"},
 "sci.total":{"title":"Alvásminőség (SCI összpontszám)","instrument":"sci","tier":"C","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "scs.CH":{"title":"Közös emberi tapasztalat","instrument":"scs","tier":"A","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},
 "scs.IS":{"title":"Elszigeteltség (nyers)","instrument":"scs","tier":"A","status":"mintafejezet","review":"nincs","updated":"2026-12-15"},

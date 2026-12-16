@@ -123,6 +123,12 @@ A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnapló
 - **Tesztek:** új `tests/reader-test.mjs` (mind a 248 fejezeten) és `tests/browser-reader-test.mjs`; `backup-test.mjs` bővítve.
 - **Nem készült el:** olvasási pozíció megjegyzése, fejezeten belüli keresés/kiemelés, koppintásra nagyítható ábrák, valódi PDF-export, képernyőolvasós és mobilos kipróbálás.
 - **Ismert korlát:** a tároló a betöltött `log` objektumot helyben módosítva nem menti (a hasonlítás a saját hivatkozásán fut); az olvasó ezért új objektumot állít be. A `life.mjs`/`app.mjs` meglévő `state.log[...]=` írásai ugyanezt a mintát követik, ezt külön érdemes ellenőrizni.
+## 10.35 – Új kérdőív: SCCS (2026-12-16)
+
+- **Új kérdőív:** SCCS, Énkép-tisztaság (Campbell és mtsai, 1996), 12 tétel, 1–5, tíz fordított tétel, átlagpontozás, sávhatár nélkül. A tételek szövege a Lodi-Smith és Roberts (2010, PMC3018853) közlésből van, mert az eredeti cikk teljes szövege nem szabadon elérhető. Magyar fordítás helyi, nem validált.
+- **Fejezet:** `sccs.total` (C-szint, mintafejezet), angolul és németül is; 7 új, a PubMed/Crossref szerint ellenőrzött forrás.
+- **Tesztek:** `tests/sccs-test.mjs` (aranyesetek, független számolás); a globális számlálók a szkriptkimenethez igazítva.
+- **Kimaradt:** FSCRS (Gilbert és mtsai, 2004): a 22 tétel és az alskála-beosztás szövege nem volt ellenőrizhető szabad forrásból.
 
 ## 10.23 – Fejezetek angolul és németül (2026-12-16)
 

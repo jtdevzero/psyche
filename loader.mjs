@@ -17,6 +17,7 @@ const sources={
  "ft": "cselekves.mjs",
  "kolbe": "cselekves.mjs",
  "meq": "cselekves.mjs",
+ "sccs": "onkep.mjs",
  "swls": "eroforras.mjs",
  "lotr": "eroforras.mjs",
  "gq6": "eroforras.mjs",

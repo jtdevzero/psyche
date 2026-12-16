@@ -124,6 +124,7 @@ const RECIPES={
  pss:c=>({total:c.S('h')+c.S('e'),H:c.S('h'),E:c.S('e')}),
  cbi:c=>({P:r1(c.M('P')),W:r1(c.M('W'))}),
  brs:c=>({total:r2(c.M('p'))}),
+ sccs:c=>({total:r2(c.M('p'))}),
  ucla:c=>({total:c.S('p')}),
  mspss:c=>({total:r2(c.M('SO','FA','FR')),SO:r2(c.M('SO')),FA:r2(c.M('FA')),FR:r2(c.M('FR'))}),
  csi:c=>({total:c.S('p')}),

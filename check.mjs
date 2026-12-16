@@ -1,8 +1,8 @@
 import {tests} from './bank.mjs'
 import {catalog} from './catalog.mjs'
 import assert from 'node:assert/strict'
-assert.equal(Object.keys(tests).length,62)
-assert.equal(Object.keys(catalog).length,62)
+assert.equal(Object.keys(tests).length,63)
+assert.equal(Object.keys(catalog).length,63)
 assert.equal(new Set(Object.values(catalog).map(m=>m.cat)).size,17)
 for(const [id,m] of Object.entries(catalog)){
  assert.ok(m.q && m.ver && m.limit,id)
@@ -29,6 +29,6 @@ for(const [id,m] of Object.entries(catalog)){
   runs++
  }
 }
-assert.equal(count,1469)
+assert.equal(count,1481)
 for(const v of [0,2,5]) assert.equal(tests.who5.evaluate({1:v,2:v,3:v,4:v,5:v}).d.total[1],20*v)
 console.log({count,runs})

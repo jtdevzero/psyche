@@ -4045,6 +4045,48 @@ export const sources8={
   "25526910",
   2015
  ],
+ "campbell1996": [
+  "Campbell és mtsai · Self-concept clarity: Measurement, personality correlates, and cultural boundaries",
+  "Mérőeszköz-fejlesztés és validálás",
+  "https://doi.org/10.1037/0022-3514.70.1.141",
+  1996
+ ],
+ "lodismith2010": [
+  "Lodi-Smith és Roberts · Getting to know me: social role experiences and age differences in self-concept clarity during adulthood",
+  "Keresztmetszeti vizsgálat (két felnőtt minta, 278 és 613 fő); a skála tételeit közli",
+  "20663028",
+  2010
+ ],
+ "ayduk2009": [
+  "Ayduk és mtsai · Rejection sensitivity moderates the impact of rejection on self-concept clarity",
+  "Kísérlet és páros naplóvizsgálat",
+  "19713567",
+  2009
+ ],
+ "weber2023": [
+  "Weber és mtsai · Disentangling self-concept clarity and self-esteem in young adults",
+  "Hosszmetszeti vizsgálat (két kohorsz, 460 és 412 fő)",
+  "37036685",
+  2023
+ ],
+ "crocetti2016": [
+  "Crocetti és mtsai · Self-Concept Clarity in Adolescents and Parents: A Six-Wave Longitudinal and Multi-Informant Study on Development and Intergenerational Transmission",
+  "Hosszmetszeti vizsgálat (497 holland család)",
+  "25952274",
+  2016
+ ],
+ "filosa2025": [
+  "Filosa és mtsai · Daily associations between global self-esteem and self-concept clarity and their relationships with subjective well-being in a sample of adult workers",
+  "Intenzív hosszmetszeti vizsgálat (153 felnőtt dolgozó, 31 nap)",
+  "38606894",
+  2025
+ ],
+ "luchies2010": [
+  "Luchies és mtsai · The doormat effect: when forgiving erodes self-respect and self-concept clarity",
+  "Hosszmetszeti és kísérleti vizsgálatok (négy vizsgálat)",
+  "20438221",
+  2010
+ ],
  "zimet1988": [
   "Zimet és mtsai · The Multidimensional Scale of Perceived Social Support",
   "Mérőeszköz-fejlesztés (MSPSS)",

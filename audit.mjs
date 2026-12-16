@@ -18,7 +18,7 @@ const rows=ids.map(id=>{
  return '| '+[m.title,m.count,guide[id].length,m.ver.replaceAll('|','/'),flags.join(', ')||'Nincs külön jelzés'].join(' | ')+' |'
 })
 const report=['# PSYCHE – kiadási ellenőrzés','',ids.length+' adatlap, '+prompts+' naplókérdés. '+own+' adatlap saját fordítást jelez.','',
-'Mind a 62 kérdőívnél nyitott a felhasználási feltételek és a magyar változat független szakmai ellenőrzése. A jelzések az adatlap szövegéből származnak. A jelzés hiánya nem igazol engedélyt vagy validálást. A technikai próbákhoz futtasd a node check.mjs parancsot.','',
+'Mind a 63 kérdőívnél nyitott a felhasználási feltételek és a magyar változat független szakmai ellenőrzése. A jelzések az adatlap szövegéből származnak. A jelzés hiánya nem igazol engedélyt vagy validálást. A technikai próbákhoz futtasd a node check.mjs parancsot.','',
 '| Kérdőív | Tétel | Kérdés a naplóhoz | Változat az adatlap szerint | Ellenőrzési jelzés |','|---|---:|---:|---|---|',...rows].join('\n')
 writeFileSync('AUDIT.md',report)
 console.log({prompts,own})

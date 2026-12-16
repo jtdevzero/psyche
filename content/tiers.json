@@ -991,6 +991,12 @@
    "review": "nincs",
    "why": "egytényezős szűrő vagy rövid mérőszám"
   },
+  "sccs.total": {
+   "tier": "C",
+   "status": "mintafejezet",
+   "review": "nincs",
+   "why": "egytényezős szűrő vagy rövid mérőszám"
+  },
   "gse.total": {
    "tier": "C",
    "status": "mintafejezet",

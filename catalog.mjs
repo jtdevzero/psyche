@@ -143,6 +143,24 @@ export const catalog = {
     "title": "SSSS · Szexuális önkép",
     "count": 27
   },
+  "sccs": {
+    "n": "SCCS",
+    "what": "Azt méri, mennyire világos, belsőleg összhangban álló és időben állandó az énképed.",
+    "who": "Felnőttek.",
+    "period": "Általában.",
+    "min": 3,
+    "ver": "Campbell és mtsai (1996), 12 tétel, 1–5, átlag; a tételek a Lodi-Smith és Roberts (2010) közléséből; saját magyar fordítás.",
+    "notFor": "Klinikai döntésre vagy személyiségzavar megítélésére.",
+    "limit": "Az énkép tisztaságát méri, nem azt, hogy jó vagy rossz képed van-e magadról; sávhatárt nem közölünk.",
+    "q": "Melyik helyzetben érzed a legvilágosabban, hogy ki vagy, és melyikben a legkevésbé?",
+    "next": [
+      "rses",
+      "RSES: önértékelés"
+    ],
+    "cat": "Kötődés, séma, önkép",
+    "title": "SCCS · Énkép-tisztaság",
+    "count": 12
+  },
   "sisses": {
     "n": "SIS/SES",
     "what": "A szexuális izgalom „gázpedálját” (SES) és kétféle „fékjét” (SIS1, SIS2) méri.",

@@ -65,7 +65,7 @@ for(const l of ['en','de']){
   const ui=new URL(`${l}/ui.json`,root)
   if(existsSync(ui)){nUi++;texts.push([`${l}/ui.json`,Object.values(JSON.parse(readFileSync(ui,'utf8'))).filter(v=>typeof v==='string').join('\n')])}
 }
-assert.equal(nMd,510,'255 fejezet × 2 nyelv');assert.equal(nTests,124,'62 kérdőív × 2 nyelv');assert.equal(nUi,2)
+assert.equal(nMd,512,'256 fejezet × 2 nyelv');assert.equal(nTests,126,'63 kérdőív × 2 nyelv');assert.equal(nUi,2)
 
 const found=new Map() // "fájl: token" -> db
 const hot=[]
