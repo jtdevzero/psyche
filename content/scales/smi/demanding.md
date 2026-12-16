@@ -257,6 +257,6 @@ A követelő hang önmagában nem betegség, és sokan hasznosnak érzik. Akkor 
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Hat témakörben támaszkodtam PubMedben ellenőrzött absztraktokra: a módok mérésére (Lobbestael és mtsai 2008 és 2010), a perfekcionizmus két arcára (Limburg 2017, Hill és Curran 2016, Stoeber és Otto 2006), az önkritika funkcióira (Gilbert 2004), a terápiás kimenetre (Löw 2020), és az önegyüttérzésre (Neff 2023, Wakelin 2022). Valamennyi csoportátlag, és egyik sem a mi öttételes skálánkról szól.
+[kutatás] Hat témakörben támaszkodtam PubMedben ellenőrzött absztraktokra: a módok mérésére és a személyiségzavar-vonásokkal való kapcsolatára (Lobbestael és mtsai 2008 és 2010), a perfekcionizmus két arcára (Limburg 2017, Hill és Curran 2016, Stoeber és Otto 2006), az önkritika funkcióira (Gilbert 2004), a terápiás kimenetre (Löw 2020), és az önegyüttérzésre (Neff 2023, Wakelin 2022). Valamennyi csoportátlag, és egyik sem a mi öttételes skálánkról szól.
 
 Korlát, hogy a skála öt tételes, a magyar változatot nem ellenőrizték, normatáblázat nincs hozzá, a határokat mi húztuk meg, és pszichológus a szöveget nem olvasta át. A „mód” elméleti fogalom, nem kórkép, a „szülői” szó pedig senkit nem vádol. Ha a hajtás tartósan fáj, vagy önsértés jár a fejedben, kérj segítséget a háziorvosodtól vagy egy pszichológustól. A Lelki Elsősegély Telefonszolgálat a 116-123-as számon éjjel-nappal, ingyen hívható; közvetlen veszélyben hívd a 112-t.

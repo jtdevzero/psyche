@@ -15,7 +15,7 @@ title: Open-Direct Sexual Self-Image (SSSS)
 
 ## What the scale measures, and what it doesn't {d}
 
-The interface runs the third subscale of the male sexual self-schema scale. The original paper, Andersen and colleagues' 1999 publication, described three dimensions of sexual self-schema in men: passionate-loving, powerful-aggressive and open-liberal characteristics. In the repository this dimension appears under the name Open-Direct, with nine adjectives: direct, straightforward, uninhibited, experienced, open-minded, liberal, honest, easygoing, open. You rate each item from 0 to 6, the total is 0–54, and there are no reverse-scored items.
+The interface runs the third subscale of the male sexual self-schema scale. The original paper, Andersen and colleagues' 1999 publication, described three dimensions of sexual self-schema in men: passionate-loving, powerful-aggressive and open-liberal characteristics. In the app this dimension appears under the name Open-Direct, with nine adjectives: direct, straightforward, uninhibited, experienced, open-minded, liberal, honest, easygoing, open. You rate each item from 0 to 6, the total is 0–54, and there are no reverse-scored items.
 
 I did not check the correspondence between the interface's items and the original publication's items; the Hungarian translation has not been compared item by item, I found no domestic validation paper, and there is no reference data either.
 

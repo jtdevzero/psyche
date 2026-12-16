@@ -1,17 +1,10 @@
 // Eredmény- és részeredmény-nézet: nagy ábrák, nincs vízszintes túlcsordulás, a sorok megnyitják a magyarázatot.
 import {chromium} from 'playwright'
 import assert from 'node:assert/strict'
-import http from 'node:http'
-import {readFile} from 'node:fs/promises'
-const server=http.createServer(async(req,res)=>{
- const path=new URL(req.url,'http://localhost').pathname
- if(!/^\/(?:(?:content|src\/(?:core|features|ui|generated))\/)?[a-z0-9.-]*$/.test(path)||path.includes('..'))return res.writeHead(404).end()
- const file=path==='/'?'index.html':path.slice(1)
- const mime={mjs:'text/javascript',js:'text/javascript',css:'text/css',html:'text/html',png:'image/png',svg:'image/svg+xml',ttf:'font/ttf',webmanifest:'application/manifest+json'}
- try{const b=await readFile(file);res.writeHead(200,{'Content-Type':mime[file.split('.').at(-1)]||'application/octet-stream'});res.end(b)}catch{res.writeHead(404).end()}
-})
-await new Promise(r=>server.listen(0,'127.0.0.1',r))
-const url='http://127.0.0.1:'+server.address().port+'/'
+import {startServer} from './lib-server.mjs'
+const srv=await startServer()
+const server={close:()=>srv.close()}
+const url=srv.url
 // Fiktív adatok.
 const ysq={};for(const [i,k] of ['ed','ab','ma','si','ds','su','fa','di','vh','em','et','is','sb','ss','as','ei','us','np','pu'].entries())ysq[k]=['Skála '+k,1.5+(i%5)*.8,1,6]
 const bf=Object.fromEntries(['O','C','E','A','N'].map((k,i)=>[k,['Vonás '+k,20+i*6,12,60]]))
@@ -82,6 +75,7 @@ try{
   assert.ok(await page.locator('.change10 li.chg10').count()>=10,'Mi változott? sorok')
   assert.ok((await page.locator('.change10 [data-role=sentence]').textContent()).includes('A második mérés'),'mondatos összefoglaló')
   assert.ok(await page.locator('.sum10 [data-role=extra]').count()===1,'YSQ 5–6-os kiegészítő jelzés')
+  await page.waitForSelector('.rec10 a.btn')
   assert.ok((await page.locator('.rec10 a.btn').getAttribute('href')).startsWith('#chapter9/ysq/'),'gyakorlatajánló a fejezetre mutat')
   assert.ok((await page.locator('.rec10 h3').textContent()).length>3)
   await page.locator('.sum10 button.sig10').first().click()
@@ -95,7 +89,7 @@ try{
   assert.equal(await page.locator('.card10 button.lolli10').count(),0,'a kártyán nincs értelmetlen gomb')
   assert.ok(await page.locator('.card10 table.sr').count()>=2,'szöveges alternatíva')
   assert.ok(await page.locator('.card10 .radar10 polygon[stroke-dasharray]').count()>=1,'korábbi mérés szaggatottan')
-  await page.locator('#cardPick option').count()
+  
   await measure('.card10-meta','.card10-lead','.card10 .lolli10 b')
   // idősor
   await open('series/3/bf','.se10 svg')

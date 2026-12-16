@@ -15,7 +15,7 @@ title: Offen-direktes sexuelles Selbstbild (SSSS)
 
 ## Was die Skala misst – und was nicht {d}
 
-Auf der Oberfläche läuft die dritte Subskala der Skala zum sexuellen Selbstschema bei Männern. Die Originalarbeit, die Veröffentlichung von Andersen und Kollegen aus dem Jahr 1999, beschrieb bei Männern drei Dimensionen des sexuellen Selbstschemas: leidenschaftlich-liebevolle, kraftvoll-aggressive und offen-liberale Merkmale. Im Repository steht diese Dimension unter dem Namen Offen-Direkt, mit neun Adjektiven: direkt, geradeheraus, hemmungslos, erfahren, aufgeschlossen, liberal, ehrlich, locker, offen. Jedes Item bewertest du von 0 bis 6, die Summe liegt bei 0–54, umgekehrt gepolte Items gibt es nicht.
+Auf der Oberfläche läuft die dritte Subskala der Skala zum sexuellen Selbstschema bei Männern. Die Originalarbeit, die Veröffentlichung von Andersen und Kollegen aus dem Jahr 1999, beschrieb bei Männern drei Dimensionen des sexuellen Selbstschemas: leidenschaftlich-liebevolle, kraftvoll-aggressive und offen-liberale Merkmale. In der App steht diese Dimension unter dem Namen Offen-Direkt, mit neun Adjektiven: direkt, geradeheraus, hemmungslos, erfahren, aufgeschlossen, liberal, ehrlich, locker, offen. Jedes Item bewertest du von 0 bis 6, die Summe liegt bei 0–54, umgekehrt gepolte Items gibt es nicht.
 
 Die Übereinstimmung zwischen den Items der Oberfläche und denen der Originalveröffentlichung habe ich nicht geprüft; die ungarische Übersetzung wurde nicht Item für Item verglichen, eine inländische Validierungsarbeit habe ich nicht gefunden, und Vergleichsdaten gibt es ebenfalls nicht.
 

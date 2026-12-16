@@ -107,7 +107,7 @@ Der Inhalt der Skala wird aktiviert, wenn ein unerwarteter Verlust, ein Misserfo
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Der Fragebogen verwendet drei Bereiche: unter 3,00 niedrig, 3,00–4,30 durchschnittlich, über 4,30 hoch. Nach Angabe der Seite sind das orientierende Bereiche der Autorinnen und Autoren der Skala. Ich habe sie im PubMed-Abstract nicht überprüft, eine ungarische Norm gibt es nicht, deshalb verwende sie nur zur Orientierung.
+Der Fragebogen verwendet drei Bereiche: unter 3,00 niedrig, 3,00–4,30 durchschnittlich, über 4,30 hoch. Nach Angabe der Seite sind das orientierende Bereiche der Autorinnen und Autoren der Skala. Sie sind nicht quellengeprüft, eine ungarische Norm gibt es nicht, deshalb verwende sie nur zur Orientierung.
 
 **Niedrig (unter 3,00).** Nach schweren Ereignissen fühlst du dich langsamer oder mühsamer wieder wie dein altes Ich. Das beschreibt deine jetzige Lage, nicht deinen Charakter, und hinter einer niedrigen Zahl steht manchmal Erschöpfung.
 

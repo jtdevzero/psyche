@@ -6,7 +6,7 @@ import {comparablePoints,seriesFigure,weeklyCheckins,checkinRows,checkinValue} f
 import {dueReminders,reminderPrefs,setReminderPrefs,snooze,checkinForm} from '../src/features/reminders.mjs'
 import {auditPage} from '../src/features/audit-page.mjs'
 import {auditPublic} from '../src/generated/audit-public.mjs'
-import {chapters} from '../src/generated/chapters.mjs'
+import chapters from '../src/generated/ch-ysq.mjs'
 import {readProfile,mergeProfile,migrate7,seal,unpack} from '../backup.mjs'
 const DAY=86400000,evil='<img src=x onerror=alert(1)>'
 const row=(time,d,extra={})=>({id:'t',time,d,h:'',safety:false,...extra})

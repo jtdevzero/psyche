@@ -98,7 +98,7 @@ Fenntartó kör: a sérüléstől való félelem távolságot teremt, a távols�
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A repó nem ad sávokat, a rangsorban csak az számít, hol áll a szeretet a többi erősség között. A három tartomány ennek a fejezetnek a saját olvasási beosztása, publikált határérték nem áll mögötte.
+Az alkalmazás nem ad sávokat, a rangsorban csak az számít, hol áll a szeretet a többi erősség között. A három tartomány ennek a fejezetnek a saját olvasási beosztása, publikált határérték nem áll mögötte.
 
 **Alacsony (3–7).** Most kevésbé érzed központinak a közeli kapcsolatokat, vagy nehéz mély kapcsolatot építened. Oka lehet helyzet, óvatosság, távolságtartó alkat vagy korábbi csalódás.
 
@@ -206,6 +206,6 @@ Hagyd, hogy valaki segítsen neked valamiben, vagy fogadj el egy dicséretet an�
 
 [kutatás] Fredrickson (2004) a szeretetet a pozitív érzelmek elméletébe illeszti. A kapcsolatok hiányának árát Holt-Lunstad és mtsai (2015) metaanalízise, illetve Cacioppo és mtsai (2010) öt éves követése mutatja, a kötődés alakulását pedig Fraley és mtsai (2011), valamint Fraley és Roisman (2019) elemzi. Weziak-Bialowolska és mtsai (2021) két követéses vizsgálatban (1209 és 495 fő) azt találták, hogy a mások javát szolgáló beállítottság az idővel jobb életelégedettséggel, kevesebb szorongással és kisebb magánnyal járt együtt; ez megfigyeléses adat, nem bizonyítja az ok-okozatot.
 
-[magyarázat] A felsorolt tanulmányok egyike sem a három tételes repó-változatot vizsgálta, ezért a pontszámodra csak óvatos következtetések vonhatók le.
+[magyarázat] A felsorolt tanulmányok egyike sem a három tételes alkalmazásbeli változatot vizsgálta, ezért a pontszámodra csak óvatos következtetések vonhatók le.
 
 Végül a határok. A skála a kapcsolatokhoz fűződő viszonyodat érinti, a kapcsolataid minőségét nem; a fordításnak nincs validációja, a tartományok magamtól jöttek, szakértő nem nézte át. A szeretet-erősség nem helyettesít terápiát, és nem diagnózis. Ha a kapcsolataid fájnak, ha magányodban elnehezülsz, vagy bántalmazást, kontrollt, fenyegetést élsz át, fordulj szakemberhez. Ha nagyon elmerülsz a sötét gondolatokban, a 116-123-as Lelki Elsősegély vonal fogadja a hívásod; közvetlen veszélynél a 112 az út.

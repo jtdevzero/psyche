@@ -105,7 +105,7 @@ A felület három sávot használ, és ezek csak vágópontok a 14-nél meg a 19
 
 **Mérsékelt optimizmus (14–18).** A jóra és a rosszra is számítasz, attól függően, miről van szó. Ide esik a legtöbb ember.
 
-**Optimista beállítódás (19 fölött).** Általában jó kimenetelre számítasz. Érdemes ellenőrizni, hogy a bizakodás mellett marad-e hely az óvatosságnak is.
+**Optimista beállítódás (19 vagy több).** Általában jó kimenetelre számítasz. Érdemes ellenőrizni, hogy a bizakodás mellett marad-e hely az óvatosságnak is.
 
 Az eredmény egyetlen szám. A hat pontozott tételből látszik, hogy a jó várakozások vagy a rossz várakozások hiánya viszi-e a pontot.
 

@@ -1,0 +1,22 @@
+name: Éles oldal ellenőrzése
+# Merge után (és naponta) ellenőrzi, hogy az éles oldal bájtra azt szolgálja ki, ami a main-ben van: CSP, no-referrer, minden offline asset, típusok,
+# és Playwrighttal egy füstpróba. A Pages-telepítés késhet, ezért a script legfeljebb 15 percig vár. Hibánál a futás piros: revert-PR kell.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '41 4 * * *'
+permissions:
+  contents: read
+jobs:
+  live:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install --no-save --ignore-scripts playwright@1.56.1
+      - run: node tools/check-live.mjs https://jtdevzero.github.io/psyche/ --wait=900 --browser
