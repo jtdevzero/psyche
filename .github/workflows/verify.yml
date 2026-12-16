@@ -24,6 +24,9 @@ jobs:
           node tests/content-lint-test.mjs
           node tests/i18n-test.mjs
           node tools/i18n-check.mjs --strict
+          node tests/kb-i18n-test.mjs
+          node tools/i18n-check-kb.mjs --strict
+          node tools/i18n-extract-kb.mjs --check
           node tests/verify-sources-test.mjs
           node tests/therapist-test.mjs
           node tests/ysq-extra-test.mjs
@@ -44,3 +47,4 @@ jobs:
           node tests/browser-ysq-extra-test.mjs
           node tests/browser-result-test.mjs
           node tests/browser-i18n-test.mjs
+          node tests/browser-kb-test.mjs

@@ -10,7 +10,7 @@ A magyar marad a forrásnyelv. Az angol (en) és német (de) változat fokozatos
 | 2. Felület (menü, gombok, üzenetek) | futásidőben gyűjtött szövegek | szótár `content/i18n/<nyelv>/ui.json`, pontos egyezés és minta | tervezett |
 | 3. Eredmény- és sávszövegek | függvényekbe ágyazott magyar szövegek | forrásmódosítás, kulcsos `t()` | tervezett |
 | 4. Fejezetek | 248 fejezet, ~490 000 szó | `content/i18n/<nyelv>/scales/…md`, A-szint előbb | tervezett |
-| 5. Tudástár, olvasók, esszék | ~1,5 MB magyar szöveg | `content/i18n/<nyelv>/…` | tervezett |
+| 5. Tudástár, olvasók, esszék | 401 szócikk, 2483 szöveg, 22 164 szó (fogalmak, kérdőívlapok, skálák mezőszövegei, példák, kérdések, címkék) | `content/i18n/<nyelv>/kb/<csoport>.json` kulcsos átfedés, `src/core/kb-i18n.mjs`, `tools/i18n-extract-kb.mjs`, `tools/i18n-check-kb.mjs` | en/de gépi első fordítás kész, szakmai és anyanyelvi átnézés hiányzik; a három hosszú esszé (story10, abandonment10, trust10) még magyar |
 | 6. Krízisblokk | 116-123, 112 | országspecifikus: angol/német felhasználónak a helyi segélyvonal a megfelelő | **tulajdonosi döntés és ellenőrzés kell** |
 
 ## Szabályok

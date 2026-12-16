@@ -17,6 +17,7 @@ import {therapistView} from './src/features/therapist.mjs'
 import {ensureTest,i18nLang} from './loader.mjs'
 import {startDomTranslation} from './src/core/i18n-dom.mjs'
 import {setChapterLang} from './src/features/chapter.mjs'
+import {applyKb} from './src/features/kb.mjs'
 import {catalog as C} from './catalog.mjs'
 const $=s=>document.querySelector(s), main=$('main'),statusLine=$('#status')
 const esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
@@ -216,6 +217,7 @@ try{start7=localStorage.getItem('psyche-theme7')||({true:'obsidian',false:'porce
 applyTheme7(start7)
 document.documentElement.lang=i18nLang
 await setChapterLang(i18nLang)
+await applyKb(i18nLang)
 startDomTranslation(i18nLang,document.body)
 $('#mode').onclick=()=>{
  const order=['porcelain','obsidian','aurora']
