@@ -882,11 +882,11 @@
    }
   },
   {
-   "sha": "75c2738",
+   "sha": "6173b65",
    "date": "2026-12-16",
-   "version": "10.35",
-   "title": "10.35 SCCS (énkép-tisztaság) kérdőív, fejezet, en/de, pontozási aranyteszt",
-   "scales": 249,
+   "version": "10.31",
+   "title": "10.31 Tartalmi trend és fordítási teljesség mérése",
+   "scales": 248,
    "tiers": {
     "A": {
      "scales": 55,
@@ -901,47 +901,47 @@
      "avgShared": 7.5
     },
     "C": {
-     "scales": 34,
-     "meetMinimum": 34,
-     "avgDeep": 1458,
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
      "avgShared": 7.5
     }
    },
-   "meetMinimum": 249,
+   "meetMinimum": 248,
    "coveragePct": 100,
-   "totalWords": 493412,
-   "uniqueWords": 461269,
+   "totalWords": 492129,
+   "uniqueWords": 460093,
    "sharedPctSite": 7.7,
    "ready": 0,
-   "sectionsFull": 249,
+   "sectionsFull": 248,
    "reviewed": 0,
    "sources": {
-    "total": 681,
-    "verified": 681,
+    "total": 674,
+    "verified": 674,
     "mismatched": 0,
     "notRun": 0
    },
-   "chaptersWithAllSourcesVerified": 249,
+   "chaptersWithAllSourcesVerified": 248,
    "translation": {
-    "huTests": 60,
+    "huTests": 59,
     "en": {
-     "chapters": 249,
-     "tests": 60,
-     "uiKeys": 2183
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2174
     },
     "de": {
-     "chapters": 249,
-     "tests": 60,
-     "uiKeys": 2183
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2174
     }
    }
   },
   {
-   "sha": "971b1bf",
+   "sha": "7420fc5",
    "date": "2026-12-16",
-   "version": "10.35",
-   "title": "10.35 SCCS: harmadik eset (a fejezet-teszt három párbeszédet vár), en/de",
-   "scales": 249,
+   "version": "10.26",
+   "title": "10.26 Forrásellenőrzés, A-szint 39–55 (ysq.di–ysq.vh): állítások egyeztetése az absztraktokkal",
+   "scales": 248,
    "tiers": {
     "A": {
      "scales": 55,
@@ -956,47 +956,982 @@
      "avgShared": 7.5
     },
     "C": {
-     "scales": 34,
-     "meetMinimum": 34,
-     "avgDeep": 1461,
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
      "avgShared": 7.5
     }
    },
-   "meetMinimum": 249,
+   "meetMinimum": 248,
    "coveragePct": 100,
-   "totalWords": 493498,
-   "uniqueWords": 461340,
+   "totalWords": 492148,
+   "uniqueWords": 460132,
    "sharedPctSite": 7.7,
    "ready": 0,
-   "sectionsFull": 249,
+   "sectionsFull": 248,
    "reviewed": 0,
    "sources": {
-    "total": 681,
-    "verified": 681,
+    "total": 674,
+    "verified": 673,
     "mismatched": 0,
-    "notRun": 0
+    "notRun": 1
    },
-   "chaptersWithAllSourcesVerified": 249,
+   "chaptersWithAllSourcesVerified": 247,
    "translation": {
-    "huTests": 60,
+    "huTests": 59,
     "en": {
-     "chapters": 249,
-     "tests": 60,
-     "uiKeys": 2183
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2174
     },
     "de": {
-     "chapters": 249,
-     "tests": 60,
-     "uiKeys": 2183
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2174
     }
    }
   },
   {
-   "sha": "8eadced",
+   "sha": "7a091cc",
    "date": "2026-12-16",
-   "version": "10.35",
-   "title": "Merge origin/main into feat/10.35-kerdoivek-3: SCCS a 10.34 utáni állapotra (63 kérdőív, 1481 tétel, 256 skála, 127 pár, 413 szócikk)",
-   "scales": 256,
+   "version": "10.21",
+   "title": "10.21 Technika: lusta betöltés, app.mjs bontás, axe/Lighthouse",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3276,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 160,
+     "avgDeep": 1648,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 248,
+   "coveragePct": 100,
+   "totalWords": 492148,
+   "uniqueWords": 460132,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 248,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 673,
+    "mismatched": 0,
+    "notRun": 1
+   },
+   "chaptersWithAllSourcesVerified": 247,
+   "translation": {
+    "huTests": 59,
+    "en": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2174
+    },
+    "de": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2174
+    }
+   }
+  },
+  {
+   "sha": "36cf8e3",
+   "date": "2026-12-16",
+   "version": "10.20",
+   "title": "10.20 Terapeutamód: feladatfájl, nyomtatható összefoglaló, próbavisszaállítás",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3276,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 160,
+     "avgDeep": 1648,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 248,
+   "coveragePct": 100,
+   "totalWords": 492148,
+   "uniqueWords": 460132,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 248,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 673,
+    "mismatched": 0,
+    "notRun": 1
+   },
+   "chaptersWithAllSourcesVerified": 247,
+   "translation": {
+    "huTests": 59,
+    "en": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2249
+    },
+    "de": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2249
+    }
+   }
+  },
+  {
+   "sha": "8d1abbe",
+   "date": "2026-12-16",
+   "version": "10.26",
+   "title": "10.26 A-szintű források ellenőrzése (1–19. skála): PubMed-egyezés rögzítése, elavult Kaufman-megjegyzés javítva",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3276,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 160,
+     "avgDeep": 1648,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 248,
+   "coveragePct": 100,
+   "totalWords": 492172,
+   "uniqueWords": 460154,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 248,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 673,
+    "mismatched": 0,
+    "notRun": 1
+   },
+   "chaptersWithAllSourcesVerified": 247,
+   "translation": {
+    "huTests": 59,
+    "en": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2249
+    },
+    "de": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2249
+    }
+   }
+  },
+  {
+   "sha": "7c9ab1a",
+   "date": "2026-12-16",
+   "version": "10.26",
+   "title": "10.26 Forrásellenőrzés A2: A szintű skálák (20–38. index) hivatkozásainak tartalmi ellenőrzése",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 160,
+     "avgDeep": 1648,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 248,
+   "coveragePct": 100,
+   "totalWords": 492189,
+   "uniqueWords": 460130,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 248,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 673,
+    "mismatched": 0,
+    "notRun": 1
+   },
+   "chaptersWithAllSourcesVerified": 247,
+   "translation": {
+    "huTests": 59,
+    "en": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2249
+    },
+    "de": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2249
+    }
+   }
+  },
+  {
+   "sha": "baf8b48",
+   "date": "2026-12-16",
+   "version": "10.29",
+   "title": "10.29 Pontozási, sáv- és krízismátrix-tesztek; krízisblokk a riportban",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 160,
+     "avgDeep": 1648,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 248,
+   "coveragePct": 100,
+   "totalWords": 492189,
+   "uniqueWords": 460130,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 248,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 673,
+    "mismatched": 0,
+    "notRun": 1
+   },
+   "chaptersWithAllSourcesVerified": 247,
+   "translation": {
+    "huTests": 59,
+    "en": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2249
+    },
+    "de": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2249
+    }
+   }
+  },
+  {
+   "sha": "6e4611d",
+   "date": "2026-12-16",
+   "version": "10.18",
+   "title": "10.18 Olvasó: fülek, haladásjelző, gyakorlatkártyák, buborékok, rétegjelvények, útvonalak, teljes szövegű keresés",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 160,
+     "avgDeep": 1648,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 248,
+   "coveragePct": 100,
+   "totalWords": 492189,
+   "uniqueWords": 460130,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 248,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 673,
+    "mismatched": 0,
+    "notRun": 1
+   },
+   "chaptersWithAllSourcesVerified": 247,
+   "translation": {
+    "huTests": 59,
+    "en": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2296
+    },
+    "de": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2296
+    }
+   }
+  },
+  {
+   "sha": "c5cc2e7",
+   "date": "2026-12-16",
+   "version": "10.30",
+   "title": "10.30: adatréteg-tesztek: régi mentések migrációja, terapeutamód nagy adattal, escape-fuzz",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 160,
+     "avgDeep": 1648,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 248,
+   "coveragePct": 100,
+   "totalWords": 492189,
+   "uniqueWords": 460130,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 248,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 673,
+    "mismatched": 0,
+    "notRun": 1
+   },
+   "chaptersWithAllSourcesVerified": 247,
+   "translation": {
+    "huTests": 59,
+    "en": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2296
+    },
+    "de": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2296
+    }
+   }
+  },
+  {
+   "sha": "b9abc83",
+   "date": "2026-12-16",
+   "version": "10.19",
+   "title": "10.19: eredmény és idősor",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 160,
+     "avgDeep": 1648,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 248,
+   "coveragePct": 100,
+   "totalWords": 492189,
+   "uniqueWords": 460130,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 248,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 673,
+    "mismatched": 0,
+    "notRun": 1
+   },
+   "chaptersWithAllSourcesVerified": 247,
+   "translation": {
+    "huTests": 59,
+    "en": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2379
+    },
+    "de": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2379
+    }
+   }
+  },
+  {
+   "sha": "dd375ea",
+   "date": "2026-12-16",
+   "version": "10.32",
+   "title": "10.32: kérdőív-javaslat (dokumentáció)",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 160,
+     "avgDeep": 1648,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 248,
+   "coveragePct": 100,
+   "totalWords": 492189,
+   "uniqueWords": 460130,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 248,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 673,
+    "mismatched": 0,
+    "notRun": 1
+   },
+   "chaptersWithAllSourcesVerified": 247,
+   "translation": {
+    "huTests": 59,
+    "en": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2379
+    },
+    "de": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2379
+    }
+   }
+  },
+  {
+   "sha": "8963c54",
+   "date": "2026-12-16",
+   "version": "10.25",
+   "title": "10.25: eredményszövegek en/de és kétnyelvű krízisblokk",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 160,
+     "avgDeep": 1648,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 248,
+   "coveragePct": 100,
+   "totalWords": 492189,
+   "uniqueWords": 460130,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 248,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 673,
+    "mismatched": 0,
+    "notRun": 1
+   },
+   "chaptersWithAllSourcesVerified": 247,
+   "translation": {
+    "huTests": 59,
+    "en": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2379
+    },
+    "de": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2379
+    }
+   }
+  },
+  {
+   "sha": "5715e34",
+   "date": "2026-12-16",
+   "version": "10.42",
+   "title": "10.42: teljesítménytartalék: DM Sans WOFF2-ben (-21 KB gzip induláskor)",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 160,
+     "avgDeep": 1648,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 248,
+   "coveragePct": 100,
+   "totalWords": 492189,
+   "uniqueWords": 460130,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 248,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 673,
+    "mismatched": 0,
+    "notRun": 1
+   },
+   "chaptersWithAllSourcesVerified": 247,
+   "translation": {
+    "huTests": 59,
+    "en": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2379
+    },
+    "de": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2379
+    }
+   }
+  },
+  {
+   "sha": "c350fda",
+   "date": "2026-12-16",
+   "version": "10.41",
+   "title": "10.41: színek – támogató krízisblokk, minta a sávokon, mért kontraszt",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 160,
+     "avgDeep": 1648,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 248,
+   "coveragePct": 100,
+   "totalWords": 492189,
+   "uniqueWords": 460130,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 248,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 673,
+    "mismatched": 0,
+    "notRun": 1
+   },
+   "chaptersWithAllSourcesVerified": 247,
+   "translation": {
+    "huTests": 59,
+    "en": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2379
+    },
+    "de": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2379
+    }
+   }
+  },
+  {
+   "sha": "bc9b2d5",
+   "date": "2026-12-16",
+   "version": "10.39",
+   "title": "10.39: kinézet – eredménysablonok, üres és hibaállapotok",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 160,
+     "avgDeep": 1648,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 248,
+   "coveragePct": 100,
+   "totalWords": 492189,
+   "uniqueWords": 460130,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 248,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 673,
+    "mismatched": 0,
+    "notRun": 1
+   },
+   "chaptersWithAllSourcesVerified": 247,
+   "translation": {
+    "huTests": 59,
+    "en": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2431
+    },
+    "de": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2431
+    }
+   }
+  },
+  {
+   "sha": "7cf5809",
+   "date": "2026-12-16",
+   "version": "10.38",
+   "title": "10.38: hol kezdjem útvonalak és magyarázó szabályok",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 160,
+     "avgDeep": 1648,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 248,
+   "coveragePct": 100,
+   "totalWords": 492189,
+   "uniqueWords": 460130,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 248,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 673,
+    "mismatched": 0,
+    "notRun": 1
+   },
+   "chaptersWithAllSourcesVerified": 247,
+   "translation": {
+    "huTests": 59,
+    "en": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2484
+    },
+    "de": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2484
+    }
+   }
+  },
+  {
+   "sha": "991886d",
+   "date": "2026-12-16",
+   "version": "10.27",
+   "title": "10.27: tudástár angol és német fordítása (401 szócikk, kulcsos átfedés)",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 160,
+     "avgDeep": 1648,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 248,
+   "coveragePct": 100,
+   "totalWords": 492189,
+   "uniqueWords": 460130,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 248,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 673,
+    "mismatched": 0,
+    "notRun": 1
+   },
+   "chaptersWithAllSourcesVerified": 247,
+   "translation": {
+    "huTests": 59,
+    "en": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2484
+    },
+    "de": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2484
+    }
+   }
+  },
+  {
+   "sha": "0950c6d",
+   "date": "2026-12-16",
+   "version": "10.40",
+   "title": "10.40 Használat: bevezető, haladásnézet, globális keresés",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 160,
+     "avgDeep": 1648,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 248,
+   "coveragePct": 100,
+   "totalWords": 492189,
+   "uniqueWords": 460130,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 248,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 673,
+    "mismatched": 0,
+    "notRun": 1
+   },
+   "chaptersWithAllSourcesVerified": 247,
+   "translation": {
+    "huTests": 59,
+    "en": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2549
+    },
+    "de": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2549
+    }
+   }
+  },
+  {
+   "sha": "8a69f25",
+   "date": "2026-12-16",
+   "version": "10.28",
+   "title": "10.28: esszék, olvasók, gyakorlatok és szabályok en/de",
+   "scales": 248,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 160,
+     "meetMinimum": 160,
+     "avgDeep": 1648,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 33,
+     "meetMinimum": 33,
+     "avgDeep": 1463,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 248,
+   "coveragePct": 100,
+   "totalWords": 492189,
+   "uniqueWords": 460130,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 248,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 673,
+    "mismatched": 0,
+    "notRun": 1
+   },
+   "chaptersWithAllSourcesVerified": 247,
+   "translation": {
+    "huTests": 59,
+    "en": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2549
+    },
+    "de": {
+     "chapters": 248,
+     "tests": 59,
+     "uiKeys": 2549
+    }
+   }
+  },
+  {
+   "sha": "ef0935d",
+   "date": "2026-12-16",
+   "version": "10.34",
+   "title": "feat(10.34): MSPSS, CSI-4 és WIF/FIW kérdőív saját használatra",
+   "scales": 255,
    "tiers": {
     "A": {
      "scales": 55,
@@ -1008,49 +1943,104 @@
      "scales": 165,
      "meetMinimum": 165,
      "avgDeep": 1636,
-     "avgShared": 7.6
+     "avgShared": 7.5
     },
     "C": {
-     "scales": 36,
-     "meetMinimum": 36,
-     "avgDeep": 1433,
+     "scales": 35,
+     "meetMinimum": 35,
+     "avgDeep": 1435,
      "avgShared": 7.5
     }
    },
-   "meetMinimum": 256,
+   "meetMinimum": 255,
    "coveragePct": 100,
-   "totalWords": 501676,
-   "uniqueWords": 468935,
+   "totalWords": 500307,
+   "uniqueWords": 467688,
    "sharedPctSite": 7.7,
    "ready": 0,
-   "sectionsFull": 256,
+   "sectionsFull": 255,
    "reviewed": 0,
    "sources": {
-    "total": 714,
-    "verified": 714,
+    "total": 674,
+    "verified": 673,
     "mismatched": 0,
-    "notRun": 0
+    "notRun": 1
    },
-   "chaptersWithAllSourcesVerified": 256,
+   "chaptersWithAllSourcesVerified": 247,
    "translation": {
-    "huTests": 63,
+    "huTests": 62,
     "en": {
-     "chapters": 256,
-     "tests": 63,
-     "uiKeys": 2594
+     "chapters": 255,
+     "tests": 62,
+     "uiKeys": 2585
     },
     "de": {
-     "chapters": 256,
-     "tests": 63,
-     "uiKeys": 2594
+     "chapters": 255,
+     "tests": 62,
+     "uiKeys": 2585
     }
    }
   },
   {
-   "sha": "2eda0d4",
+   "sha": "a280c9e",
+   "date": "2026-12-16",
+   "version": "a280c9e",
+   "title": "docs: a 116-123 és 112 számok ellenőrzése a tulajdonos közlése szerint",
+   "scales": 255,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3277,
+     "avgShared": 7.9
+    },
+    "B": {
+     "scales": 165,
+     "meetMinimum": 165,
+     "avgDeep": 1636,
+     "avgShared": 7.5
+    },
+    "C": {
+     "scales": 35,
+     "meetMinimum": 35,
+     "avgDeep": 1435,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 255,
+   "coveragePct": 100,
+   "totalWords": 500307,
+   "uniqueWords": 467688,
+   "sharedPctSite": 7.7,
+   "ready": 0,
+   "sectionsFull": 255,
+   "reviewed": 0,
+   "sources": {
+    "total": 674,
+    "verified": 673,
+    "mismatched": 0,
+    "notRun": 1
+   },
+   "chaptersWithAllSourcesVerified": 247,
+   "translation": {
+    "huTests": 62,
+    "en": {
+     "chapters": 255,
+     "tests": 62,
+     "uiKeys": 2585
+    },
+    "de": {
+     "chapters": 255,
+     "tests": 62,
+     "uiKeys": 2585
+    }
+   }
+  },
+  {
+   "sha": "4a5958b",
    "date": "2026-12-16",
    "version": "10.35",
-   "title": "Merge remote-tracking branch 'origin/main' into feat/10.35-kerdoivek-3",
+   "title": "10.35: új kérdőív – SCCS (önkép-egyértelműség)",
    "scales": 256,
    "tiers": {
     "A": {
@@ -1145,12 +2135,12 @@
    "en": {
     "chapters": 256,
     "tests": 63,
-    "uiKeys": 2594
+    "uiKeys": 2618
    },
    "de": {
     "chapters": 256,
     "tests": 63,
-    "uiKeys": 2594
+    "uiKeys": 2618
    }
   }
  }

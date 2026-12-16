@@ -2,6 +2,17 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.50 – Mentés-biztonság: utolsó mentés, emlékeztető, tartós tár, megosztás (2026-12-16)
+
+- **Utolsó mentés:** a Beállításokban új „Mentés-biztonság” kártya mutatja, mikor mentettél utoljára (dátum és „N napja”). A jelzés eszközszintű `localStorage` kulcs (`psyche-lastbackup`, a 2–5. profilnál `-N` végződéssel), mint a `psyche-intro`: **nem része a mentésnek**, a mentésformátum, a `state.log` és a `custom-2` kapcsoló-tömb nem változott, új mentéskulcs nincs. A sima és a titkosított mentés, valamint a megosztás is frissíti; privát munkamenetben nem íródik.
+- **Emlékeztető:** ha van adat, és az utolsó mentés (vagy a régi, titkosított mentés `custom-0` ideje) több mint 14 napos, vagy még nem volt, a kezdőlapon szelíd sor jelenik meg. „Később (7 nap)” halasztja, „Ne emlékeztess” kikapcsolja; a Beállításokban visszakapcsolható. Nincs értesítés, nincs hálózat.
+- **Tartós tárhely:** a `navigator.storage.persist()` csak a „Tartós tárhely kérése” gombra fut le, állapotjelzéssel (tartós / nem tartós / nem adta meg / nem támogatott) és a használt és elérhető hely kiírásával (`storage.estimate()`), ha a böngésző adja. A böngésző dönt, a szöveg nem ígér garanciát.
+- **Megosztás:** ahol a böngésző a fájlmegosztást támogatja (`navigator.canShare({files})`, jellemzően mobil), „Mentés megosztása” gomb a rendszer megosztás-lapját nyitja; megszakításkor nem jelöl mentést, hibánál fájlletöltésre vált. A megosztott fájl titkosítatlan, ezt a felület kimondja.
+- **Technika:** új lusta modul `src/features/backup-safety.mjs` (csak a Beállításokban töltődik, `globalThis.psycheUse.backupSafety`; az önálló `PSYCHE.html`-ben előre benne van, a `sw.js` listájában is). Kis bővítés a `reminders.mjs`-ben (szabály, kulcsok, kezelő) és a `settings.mjs`-ben (kártya helye, jelölés). Az `app.mjs` nem változott.
+- **Szövegek:** 25 új felületi szöveg hu/en/de (`tools/i18n-check.mjs --strict` 130/130).
+- **Tesztek:** új `tests/backup-safety-test.mjs` (szabály idő-mockkal, kulcsok, megosztás, tartós tár, a mentés nem tartalmaz új kulcsot) és `tests/browser-backup-safety-test.mjs` (emlékeztető, halasztás, kikapcsolás, letöltés, mockolt tartós tár és Web Share, privát mód, en/de, 390 px, 44 px célpont); a CI-be is felvéve.
+- **Nem ellenőrzött:** valódi mobil megosztás-lap (iOS Safari, Android Chrome) és valódi `persist()` viselkedés (a teszt mockol); az en/de fordítás anyanyelvi átnézése.
+
 ## 10.40 – Használat: bevezető, haladás, globális keresés (2026-12-16)
 
 - **Bevezető:** első indításkor a kezdőlapon (`#today`) egy rövid, kihagyható, 4 lépéses kártya: mi ez, az adat nálad marad, ez nem diagnózis, segítség (116-123, 112) és hol kezdj. Csak akkor jelenik meg, ha a profil üres (nincs mérés, jegyzet, piszkozat). Újranyitható a Beállításokból és a „Továbbiak” oldalról (`#intro`).
