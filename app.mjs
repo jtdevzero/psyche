@@ -21,7 +21,8 @@ import {catalog as C} from './catalog.mjs'
 const $=s=>document.querySelector(s), main=$('main'),statusLine=$('#status')
 const esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const clean=x=>esc(String(x||'').replace(/<[^>]+>/g,' ').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&'))
-const stamp=t=>new Date(t).toLocaleString('hu-HU',{dateStyle:'medium',timeStyle:'short'})
+// a magyar nézet rövidített hónapnevet mutat; angolul és németül számokból álló alak jelenik meg (a felületi szótár mintái számokra épülnek)
+const stamp=t=>new Date(t).toLocaleString('hu-HU',i18nLang==='hu'?{dateStyle:'medium',timeStyle:'short'}:{year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'})
 const ids=Object.keys(C),empty=()=>({drafts:{},history:[],notes:[],goals:[],favorites:[]})
 let state=empty(),db,query='',category='',short=false
 function failed(){db=null;statusLine.textContent='Átmeneti mód · Frissítés előtt exportáld az adataidat'}
@@ -311,7 +312,7 @@ function previewTest(id){
  `<p>${answers.length?'A megválaszolt tételek még nem adnak külön skálaértéket. Az alábbi számok a kiválasztott válaszok gyakoriságát mutatják.':'Az első válasz után itt követheted az eredményed.'}</p>`}
  ${id!=='ysq'?bookFold(id):'<a class="readChip" href="#read/ysq/ed">Mind a 19 séma →</a>'}
  ${counts.length?`<details ${!groups.length&&!full?'open':''}><summary>Válaszok eloszlása</summary>${counts.map(([label,n])=>`<div class="scoreline"><span>${clean(label)}</span><strong>${n} ×</strong></div>`).join('')}</details>
- <details><summary>Válaszok átnézése és módosítása</summary>${answers.map(x=>`<button class="reviewitem" data-edit="${x.n}">${x.n}. ${clean(x.text)}<br><span class="tag">${clean(x.label)} · Módosítás</span></button>`).join('')}</details>`:''}
+ <details><summary>Válaszok átnézése és módosítása</summary>${answers.map(x=>`<button class="reviewitem" data-edit="${x.n}">${x.n}. ${clean(x.text)}<br><span class="tag">${clean(x.label)} · <span>Módosítás</span></span></button>`).join('')}</details>`:''}
  <p>${clean(C[id].limit)}</p><a class="tag" href="#test/${id}">← Vissza a kitöltéshez</a>`)
  const back=pos=>{d.pos=pos;save();location.hash='test/'+id}
  if(left)$('#resume').onclick=()=>back(t.items.findIndex(i=>d.a[i.n]==null))
