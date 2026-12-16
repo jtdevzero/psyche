@@ -308,7 +308,7 @@ function question(id){
  const eta=Math.max(0,Math.ceil((m.count-answered(id))*pace/60000))
  const missing=t.items.findIndex(x=>d.a[x.n]==null)
  const selected=d.a[i.n],safety=id==='phq9'&&d.a[9]>0
- panel(`<div class="row"><a href="#info/${id}" class="tag">← Szünet</a><small>${esc(m.n)} · ${i.n} / ${m.count} · ~${eta} perc</small></div>
+ panel(`<h1 class=sr>${esc(m.title)}</h1><div class="row"><a href="#info/${id}" class="tag">← Szünet</a><small>${esc(m.n)} · ${i.n} / ${m.count} · ~${eta} perc</small></div>
  <progress value="${Object.keys(d.a).length}" max="${m.count}"></progress>
  <div class="row quiztools"><button id="zen7" aria-pressed="false">Fókusz</button><button id="fullscreen7">Teljes képernyő</button><label><input id="auto" type="checkbox" ${automatic?'checked':''}> Automatikus továbblépés</label><a class="tag" href="#preview/${id}">${missing<0?'Eredmény':'Részeredmény'} ↗</a></div>
  <div class="row"><button id="undo4" ${undo4?.d===d?'':'disabled'}>↶ Visszavonás</button><details><summary>Tempó</summary><select id="delay4" aria-label="Továbblépés ideje"><option value="0">Azonnal</option><option value="180">0,18 mp</option><option value="500">0,5 mp</option><option value="1000">1 mp</option></select><p>1–9 válaszadás · Backspace visszavonás</p></details></div>
@@ -444,7 +444,7 @@ async function fillRecommendation(r,count){
 function result(r){
  const m=C[r.id],old=state.history.find(x=>x.id===r.id&&x.time<r.time)
  const num=n=>n.toLocaleString('hu-HU',{maximumFractionDigits:2})
- panel(`<a href="#history" class="tag">← Eredményeim</a><h2>${esc(m.title)}</h2><small>${stamp(r.time)}</small>
+ panel(`<a href="#history" class="tag">← Eredményeim</a><h1 class=h2like>${esc(m.title)}</h1><small>${stamp(r.time)}</small>
  ${old?`<a class="tag" href="#compare/${r.id}"> · Összehasonlítás →</a>`:''}${crisisBlock(crisisKindsOfRow(r))}<h3>${clean(r.h||'Skálaértékek')}</h3>${resultLead(r)}
  ${overviewRow(r,old,state.history.filter(x=>x.id===r.id&&x.time<=r.time).length)}${old?changeBoard(old,r,dateOnly)+ysqHighChange(old,r):''}<div id="recSlot"></div>
  ${scaleMap6(r,old)}${trendPanels(state.history.filter(x=>x.id===r.id&&x.time<=r.time),stamp)}${r.id==='ysq'?'<a class="readChip" href="#read/ysq/ed">A 19 séma kézikönyve →</a>':bookFold(r.id)}
@@ -1098,7 +1098,8 @@ function route(){
  else if(view==='thtask')thTaskView({main,tests,ensureTest,C,crisisKinds,crisisBlock}).catch(e=>panel(stateView('view',{detail:e.message,next:['#settings','Beállítások']})))
  else if(view==='paths')routes()
  else if(view==='history')panel('<div class="row"><h2>Eredményeim</h2><a class="tag" href="#compare">Összehasonlítás →</a><a class="tag" href="#reports">Riport készítése →</a></div>'+Object.keys(state.drafts).map(card).join('')+(state.history.map(x=>`<a href="#result/${x.time}" class="card sp"><small>${stamp(x.time)}</small><h3>${esc(C[x.id].title)}</h3>${clean(x.h)} →</a>`).join('')||stateView('result')))
- else home()
+ else if(view==='home')home()
+ else panel(stateView(view==='result'?'noResult':'noView',{h1:1}))
  main.focus();scrollTo(0,0)
 }
 readingHooks(main,()=>location.hash.startsWith('#result/')?state.history.find(x=>x.time===+location.hash.split('/')[1]):completedPreview())
