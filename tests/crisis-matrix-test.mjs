@@ -199,7 +199,7 @@ for(const bad of ['off','hidden','disabled','dismissed','crisis','mute']){ // a 
 }
 delete globalThis.localStorage
 // minden hívási hely feltétel nélküli: a crisisBlock( sorok nem függnek beállítástól
-const callSites=appSrc.split('\n').filter(l=>l.includes('crisisBlock('))
+const callSites=(appSrc+'\n'+read('src/features/use-reports.mjs')).split('\n').filter(l=>l.includes('crisisBlock('))
 ok(callSites.length>=5,'kevés crisisBlock-hívás az app.mjs-ben: '+callSites.length)
 for(const l of callSites)ok(!/settings|localStorage|prefs|hideCrisis|noCrisis/i.test(l),'feltételes krízisblokk-hívás: '+l.slice(0,120))
 // a tárolóban és a beállításokban nincs ilyen kapcsoló; a stíluslap sem rejti el
