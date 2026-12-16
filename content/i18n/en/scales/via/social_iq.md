@@ -19,7 +19,7 @@ The three statements: "I read other people's emotions well", "I know how others 
 
 This is not an ability test. The review by Mayer and colleagues (2008) discusses emotional intelligence as the ability for accurate reasoning about emotions, and the meta-analysis of Joseph and Newman (2010) separates ability-based and "mixed" measurement approaches. Our self-rating statements resemble more the mixed kind, relying on your own impression, so they record what you see yourself as, and not how many you hit.
 
-This is not the official VIA-IS: the repository uses three sentences for this strength. The psychometric background of the revised version of the official instrument is discussed by McGrath and Wallace (2021), but it does not extend to us. I found no publication on Hungarian validation. The questionnaire also does not show how good you are at understanding your own emotions, and does not measure empathy.
+This is not the official VIA-IS: the app uses three sentences for this strength. The psychometric background of the revised version of the official instrument is discussed by McGrath and Wallace (2021), but it does not extend to us. I found no publication on Hungarian validation. The questionnaire also does not show how good you are at understanding your own emotions, and does not measure empathy.
 
 ## How it works {d}
 
@@ -199,6 +199,6 @@ Ask someone you trust how much they feel that you pay attention to them.
 
 [kutatás] Sources used: the system of strengths (Seligman and colleagues, 2005), the concept and measurement of emotional intelligence (Mayer and colleagues, 2008; Joseph and Newman, 2010), the link between empathic accuracy and satisfaction (Sened and colleagues, 2017), the social effects of suppression (Butler and colleagues, 2003) and the VIA instrument (McGrath and Wallace, 2021).
 
-[magyarázat] None of these examined the three-item self-rating of the repository, so the conclusions are limited. The data on empathic accuracy concern couples, not you individually.
+[magyarázat] None of these examined the three-item self-rating of the app, so the conclusions are limited. The data on empathic accuracy concern couples, not you individually.
 
 What cannot be known from here: a self-rating does not show how well you hit on what the other feels; the translation is unchecked, the ranges are in-house divisions, and no expert has read it. Social intelligence is not a diagnosis, and not a merit. If social situations fill you lastingly with anxiety or exhaustion, it is worth turning to a psychologist. If the night becomes unbearable, there is someone who will listen on the Lelki Elsősegély (mental health first-aid) line at 116-123 (Hungary); in immediate danger, 112 is the answer. If you are outside Hungary, call your local emergency number (112 in the EU).

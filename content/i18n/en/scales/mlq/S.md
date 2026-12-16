@@ -17,7 +17,7 @@ title: Search for meaning (MLQ)
 
 The five statements of the search subscale ask almost the same thing in different words: "I am always looking to find my life's purpose", "I am searching for meaning in my life", "I am seeking something that makes my life feel meaningful". There is no reversed item here. The answers run between "absolutely untrue" and "absolutely true", with the middle being "can't say true or false".
 
-The scale describes how much the question occupies you, not whether you are on the right track. A low value can signal several things: you found what you were looking for; the question doesn't interest you; or you gave up the search. The interface also sorts the result into quarters (presence and search together), where a value above 24 is "high"; this boundary is an agreement of the site, not backed up by a source.
+The scale describes how much the question occupies you, not whether you are on the right track. A low value can signal several things: you found what you were looking for; the question doesn't interest you; or you gave up the search. The app also sorts the result into quarters (presence and search together), where a value above 24 is "high"; this boundary is a local agreement, not a validated band, and no source backs it up.
 
 The original structure of the MLQ was also confirmed by Naghiyaee and colleagues in 301 people living with life-threatening illness. The Hungarian translation of the text is local and has not been studied in a Hungarian sample; the score is not a diagnosis, and it can be compared with other measures only cautiously. The questionnaire does not touch on religious faith, vocation or plans for the future, so these cannot be read from it either.
 

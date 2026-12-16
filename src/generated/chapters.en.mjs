@@ -13217,7 +13217,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "The questionnaire uses three bands: below 3.00 low, 3.00–4.30 average, above 4.30 high. According to the site, these are orienting bands from the authors of the scale. I did not check them in the PubMed abstract, and there is no Hungarian norm, so use them for orientation only."
+      "t": "The questionnaire uses three bands: below 3.00 low, 3.00–4.30 average, above 4.30 high. According to the site, these are orienting bands from the authors of the scale. They are not source-checked, and there is no Hungarian norm, so use them for orientation only."
      },
      {
       "k": "p",
@@ -17679,7 +17679,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Where does reliability end? The Hungarian text is a local translation, there are no norm data for it, and the area presented here rests on three items. I did not find the publication presenting the original short form (Kaufman and colleagues, 2016) in PubMed, so I do not cite it; to be checked. We set the band boundaries ourselves, and no clinical psychologist has reviewed them yet. The result is not a diagnosis, and it does not tell you what you “should” feel. If shame or guilt persists, turn to your family doctor or a psychologist; helpline: 116-123 (Hungary) (Lelki Elsősegély, Mental First Aid), in danger 112. If you are outside Hungary, call your local emergency number (112 in the EU)."
+      "t": "Where does reliability end? The Hungarian text is a local translation, there are no norm data for it, and the area presented here rests on three items. I did not find the publication presenting the original short form (Kaufman and colleagues, 2016) in PubMed, so I do not cite it. We set the band boundaries ourselves, and no clinical psychologist has reviewed them yet. The result is not a diagnosis, and it does not tell you what you “should” feel. If shame or guilt persists, turn to your family doctor or a psychologist; helpline: 116-123 (Hungary) (Lelki Elsősegély, Mental First Aid), in danger 112. If you are outside Hungary, call your local emergency number (112 in the EU)."
      }
     ]
    }
@@ -18254,7 +18254,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Keep two things in mind. The text is a local translation, without Hungarian norm data, and I did not find the publication presenting the original short form (Kaufman and colleagues, 2016) in PubMed, so I do not cite it; to be checked. The bands were drawn by the editors of the site, and no professional reviewed them. The result is not a diagnosis, and it doesn't predict your behavior either. In case of lasting hopelessness, the family doctor or the psychologist is the next step; 116-123 (Hungary) (Lelki Elsősegély, Mental First Aid) can be called day and night, in immediate danger 112. If you are outside Hungary, call your local emergency number (112 in the EU)."
+      "t": "Keep two things in mind. The text is a local translation, without Hungarian norm data, and I did not find the publication presenting the original short form (Kaufman and colleagues, 2016) in PubMed, so I do not cite it. The bands were drawn by the editors of the site, and no professional reviewed them. The result is not a diagnosis, and it doesn't predict your behavior either. In case of lasting hopelessness, the family doctor or the psychologist is the next step; 116-123 (Hungary) (Lelki Elsősegély, Mental First Aid) can be called day and night, in immediate danger 112. If you are outside Hungary, call your local emergency number (112 in the EU)."
      }
     ]
    }
@@ -22613,7 +22613,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "In Gretchen Rubin's model, the Questioner questions every expectation and fulfills only what they see the sense of; so an outer expectation becomes inner, or is dropped. It is a self-observation frame, not a type and not a diagnosis. In the repo the score shows how many times out of the twelve situations you chose the Questioner reaction. It does not mean that you are smarter or a harder person than others; only that you often get to expectations by way of the question \"do I understand why?\".",
+      "t": "In Gretchen Rubin's model, the Questioner questions every expectation and fulfills only what they see the sense of; so an outer expectation becomes inner, or is dropped. It is a self-observation frame, not a type and not a diagnosis. In the app the score shows how many times out of the twelve situations you chose the Questioner reaction. It does not mean that you are smarter or a harder person than others; only that you often get to expectations by way of the question \"do I understand why?\".",
       "layer": "modell"
      },
      {
@@ -26153,7 +26153,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "**Anxiety and stress.** The outcome of stress is strain, that of anxiety is prediction. The two also occur together (see the monthly stress indicator)."
+      "t": "**Anxiety and stress.** The outcome of stress is strain, that of anxiety is prediction. The two can also occur together."
      },
      {
       "k": "p",
@@ -37325,7 +37325,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "About perceived responsiveness and listening, Arican-Dinc and Gable (2023) wrote; about the effect of support, Maisel and Gable (2009); about the connection between perceived partner responsiveness and long-term health, Stanton and colleagues (2019); about the association of childhood maltreatment and later perceived responsiveness, Vaillancourt-Morel and colleagues (2023). Stanton and colleagues followed 1208 adults for twenty years: the effect of the absolute level of perceived partner responsiveness on mortality did not hold up with the control variables, but its change was associated with later risk through emotional reactivity. This is a population-level, correlational result and cannot be applied to an individual.",
+      "t": "About perceived responsiveness and listening, Arican-Dinc and Gable (2023) wrote; about the effect of support, Maisel and Gable (2009); about the connection between perceived partner responsiveness and long-term health, Stanton and colleagues (2019); about the association of childhood maltreatment and later perceived responsiveness, Vaillancourt-Morel and colleagues (2023). Stanton and colleagues followed 1208 adults for twenty years: according to the report, the level of perceived partner responsiveness did not on its own predict mortality once the control variables were included; its change, together with emotional reactivity, was however associated with later risk. This is a population-level, correlational result and cannot be applied to an individual.",
       "layer": "kutatás"
      },
      {
@@ -39364,7 +39364,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "In the repository the item sits in the fourth part of the Imago self-reflection, \"Unmet needs\", ninth in the row of the ten needs: \"Recognition – what I did was seen and valued.\" A single item, four answers: 0 = you got it, 1 = slightly missing, 2 = moderately, 3 = completely missing. There is no reversed item, and no average; the results page lists the needs you rated highest."
+      "t": "In the app the item sits in the fourth part of the Imago self-reflection, \"Unmet needs\", ninth in the row of the ten needs: \"Recognition – what I did was seen and valued.\" A single item, four answers: 0 = you got it, 1 = slightly missing, 2 = moderately, 3 = completely missing. There is no reversed item, and no average; the results page lists the needs you rated highest."
      },
      {
       "k": "p",
@@ -39792,7 +39792,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "The framework behind it is Hendrix's Imago theory, which is a therapeutic model, not a system confirmed by research. In the repository the questionnaire does not regard itself as a measurement instrument. I found no validation of the Hungarian version, and there are no norm data. The word does not mean that someone else has to steer you: it is rather the need for guidance and the safe passing on of experience."
+      "t": "The framework behind it is Hendrix's Imago theory, which is a therapeutic model, not a system confirmed by research. In the app the questionnaire does not regard itself as a measurement instrument. I found no validation of the Hungarian version, and there are no norm data. The word does not mean that someone else has to steer you: it is rather the need for guidance and the safe passing on of experience."
      }
     ]
    },
@@ -40644,7 +40644,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Alongside thinking and feeling, the Kolbe conative model looks at the instinctive way of taking action. The Fact Finder mode is about how much information, detail and background data you gather before you move. The local version in this repository calculates this from six statements and gives a value between 1 and 10. 7–10 is the initiating band, 4–6 the flexible, 1–3 the resistant. Neither is better or worse than the others. The value is informational, it does not replace the official Kolbe result, and it does not match it either.",
+      "t": "Alongside thinking and feeling, the Kolbe conative model looks at the instinctive way of taking action. The Fact Finder mode is about how much information, detail and background data you gather before you move. The local version in this app calculates this from six statements and gives a value between 1 and 10. 7–10 is the initiating band, 4–6 the flexible, 1–3 the resistant. Neither is better or worse than the others. The value is informational, it does not replace the official Kolbe result, and it does not match it either.",
       "layer": "modell"
      },
      {
@@ -46990,7 +46990,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "**Optimistic disposition (above 19).** You generally expect a good outcome. It is worth checking whether, alongside the confidence, there is also room left for caution."
+      "t": "**Optimistic disposition (19 or above).** You generally expect a good outcome. It is worth checking whether, alongside the confidence, there is also room left for caution."
      },
      {
       "k": "p",
@@ -50221,7 +50221,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "The three bands below are this page's own division; there is no published cut-off behind them, and I did not find Hungarian norm data."
+      "t": "The three bands below are a local division, not validated bands; there is no published cut-off behind them, and I did not find Hungarian norm data."
      },
      {
       "k": "p",
@@ -51078,7 +51078,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "We interpret the average of the five items on the 0–5 scale. The bands (up to 2.5, up to 3.5, above that) are this interface's own conventions; they cannot be supported with a clinical cut-off or a national reference."
+      "t": "We interpret the average of the five items on the 0–5 scale. The bands (up to 2.5, up to 3.5, above that) are local agreements, not validated bands; they cannot be supported with a clinical cut-off or a national reference."
      },
      {
       "k": "p",
@@ -51785,7 +51785,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "After reversing the three items, a higher number indicates less worry. The band limits were drawn for this interface and cannot be quoted as clinical values."
+      "t": "After reversing the three items, a higher number indicates less worry. The band limits are local agreements, not validated bands, and cannot be quoted as clinical values."
      },
      {
       "k": "p",
@@ -52127,7 +52127,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "The band limits are set by this interface for reading; they are not published clinical cut-offs, and there is no norm data for the Hungarian version."
+      "t": "The band limits are local agreements to ease reading; they are not published clinical cut-offs, and there is no norm data for the Hungarian version."
      },
      {
       "k": "p",
@@ -53718,7 +53718,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "This Hungarian text is a local translation and has not been studied in a Hungarian sample. The \"high\" band above 24 is an agreement of the interface, not backed up by a source, so don't treat it as a norm. The scale does not show whether your life objectively has meaning, and it does not measure happiness, religiosity or success. Your answers are more about how right your own path feels to you than about what you think of the big questions."
+      "t": "This Hungarian text is a local translation and has not been studied in a Hungarian sample. The \"high\" band above 24 is a local agreement, not a validated band, and no source backs it up, so don't treat it as a norm. The scale does not show whether your life objectively has meaning, and it does not measure happiness, religiosity or success. Your answers are more about how right your own path feels to you than about what you think of the big questions."
      }
     ]
    },
@@ -54164,7 +54164,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "The scale describes how much the question occupies you, not whether you are on the right track. A low value can signal several things: you found what you were looking for; the question doesn't interest you; or you gave up the search. The interface also sorts the result into quarters (presence and search together), where a value above 24 is \"high\"; this boundary is an agreement of the site, not backed up by a source."
+      "t": "The scale describes how much the question occupies you, not whether you are on the right track. A low value can signal several things: you found what you were looking for; the question doesn't interest you; or you gave up the search. The app also sorts the result into quarters (presence and search together), where a value above 24 is \"high\"; this boundary is a local agreement, not a validated band, and no source backs it up."
      },
      {
       "k": "p",
@@ -54601,11 +54601,11 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "In the repo the ego subscale consists of ten items, you rate from 1 (\"very dissatisfied\") to 5 (\"very satisfied\"), and the sum is between 10 and 50. There is no reversed item. The answers refer to the last six months. If you have no partner, the items of the ego subscale can still be answered; in that case only this subscale gets a result."
+      "t": "In the app the ego subscale consists of ten items, you rate from 1 (\"very dissatisfied\") to 5 (\"very satisfied\"), and the sum is between 10 and 50. There is no reversed item. The answers refer to the last six months. If you have no partner, the items of the ego subscale can still be answered; in that case only this subscale gets a result."
      },
      {
       "k": "p",
-      "t": "The Hungarian text running in the repo is a local translation: it has not been verified item by item, I found no publication of a Hungarian validation, and I do not claim that it reproduces the original instrument exactly."
+      "t": "The Hungarian text running in the app is a local translation: it has not been verified item by item, I found no publication of a Hungarian validation, and I do not claim that it reproduces the original instrument exactly."
      },
      {
       "k": "p",
@@ -54624,7 +54624,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "Some of the items are about the body (the intensity of arousal, bodily functioning, orgasm), some about your mind (focus, letting go), some about your emotions (opening up, mood afterward). The last item, the pleasure given to the partner, belongs here in the repo, although its content points outward; I did not look up the reasoning for this classification."
+      "t": "Some of the items are about the body (the intensity of arousal, bodily functioning, orgasm), some about your mind (focus, letting go), some about your emotions (opening up, mood afterward). The last item, the pleasure given to the partner, belongs here in the app, although its content points outward; this classification has no source-backed reasoning."
      },
      {
       "k": "p",
@@ -55079,7 +55079,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "In the repo the partner- and activity-focused subscale consists of ten items (for example the quality of the partner's orgasm, sexual creativity, availability, emotional opening up, initiative, the variety and frequency of activities, the balance of giving and taking). Each is rated from 1 to 5, and the sum is 10–50. There is no reversed item. The time frame is the last six months."
+      "t": "In the app the partner- and activity-focused subscale consists of ten items (for example the quality of the partner's orgasm, sexual creativity, availability, emotional opening up, initiative, the variety and frequency of activities, the balance of giving and taking). Each is rated from 1 to 5, and the sum is 10–50. There is no reversed item. The time frame is the last six months."
      },
      {
       "k": "p",
@@ -60099,7 +60099,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "The full range is 0–24. The bands were drawn by the page at item averages of 1.5 and 2.5; there is no published clinical cutoff."
+      "t": "The full range is 0–24. The bands are local agreements, not validated bands: they sit at item averages of 1.5 and 2.5, and there is no published clinical cutoff."
      },
      {
       "k": "p",
@@ -60273,7 +60273,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "There are no Hungarian norm data yet, our translation is not validated, and no professional has read it through. The bands were set by the page. The score is not a diagnosis, and it does not predict your future behavior either."
+      "t": "There are no Hungarian norm data yet, our translation is not validated, and no professional has read it through. The bands are local agreements, not validated bands. The score is not a diagnosis, and it does not predict your future behavior either."
      }
     ]
    }
@@ -72932,7 +72932,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "According to the authors, the tool may be suitable for screening for insomnia symptoms according to the DSM-5. This wording is cautious, and it does not mean a diagnosis. At exactly which score the publication draws a line is not clear from the abstract; in the repo, the \"probable insomnia\" band at 16 and below is a local convention, which I have not verified."
+      "t": "According to the authors, the tool may be suitable for screening for insomnia symptoms according to the DSM-5. This wording is cautious, and it does not mean a diagnosis. At exactly which score the publication draws a line is not clear from the abstract; in the app, the \"probable insomnia\" band at 16 and below is a local convention, not a validated band."
      },
      {
       "k": "p",
@@ -75772,7 +75772,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "Here you read off the average of the two raw answers: from 1 to 5, in half-point steps. The limits of the three ranges (below 2.5; between 2.5 and 3.5; above) come from the division of the whole questionnaire, a local convention of the repo, not a threshold from the literature. With two statements this is very approximate."
+      "t": "Here you read off the average of the two raw answers: from 1 to 5, in half-point steps. The limits of the three ranges (below 2.5; between 2.5 and 3.5; above) come from the division of the whole questionnaire, a local convention of the app, not a validated band or a threshold from the literature. With two statements this is very approximate."
      },
      {
       "k": "p",
@@ -76094,7 +76094,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "What the result does not show: it does not measure how kind you are to others, nor whether you actually take care of yourself in practice. The answer reflects intention and self-image, not observed behaviour. It is not the same as self-esteem, good mood or complacency. It is not diagnostic, and says nothing about mental state or disorder. The items are local translations that have not been tested on a Hungarian sample, so use the result for orientation. The bands are conventions of the repo, not published values."
+      "t": "What the result does not show: it does not measure how kind you are to others, nor whether you actually take care of yourself in practice. The answer reflects intention and self-image, not observed behaviour. It is not the same as self-esteem, good mood or complacency. It is not diagnostic, and says nothing about mental state or disorder. The items are local translations that have not been tested on a Hungarian sample, so use the result for orientation. The bands are conventions of the app, not published values."
      }
     ]
    },
@@ -86645,7 +86645,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "The interface runs the third subscale of the male sexual self-schema scale. The original paper, Andersen and colleagues' 1999 publication, described three dimensions of sexual self-schema in men: passionate-loving, powerful-aggressive and open-liberal characteristics. In the repository this dimension appears under the name Open-Direct, with nine adjectives: direct, straightforward, uninhibited, experienced, open-minded, liberal, honest, easygoing, open. You rate each item from 0 to 6, the total is 0–54, and there are no reverse-scored items."
+      "t": "The interface runs the third subscale of the male sexual self-schema scale. The original paper, Andersen and colleagues' 1999 publication, described three dimensions of sexual self-schema in men: passionate-loving, powerful-aggressive and open-liberal characteristics. In the app this dimension appears under the name Open-Direct, with nine adjectives: direct, straightforward, uninhibited, experienced, open-minded, liberal, honest, easygoing, open. You rate each item from 0 to 6, the total is 0–54, and there are no reverse-scored items."
      },
      {
       "k": "p",
@@ -87120,11 +87120,11 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "The interface runs one subscale of the male version of the Sexual Self-Schema Scale, published by Andersen and colleagues in 1999. The original paper described three dimensions: passionate-loving, powerful-aggressive and open-liberal characteristics. In the repository the second dimension appears under the name Powerful-Independent and consists of seven adjectives: powerful (holding power), independent, dominant, individualistic, confident, outspoken and aggressive. You rate each from 0 to 6 according to how much it describes you as a sexual being. The total score is between 0 and 42, and there are no reverse-scored items."
+      "t": "The interface runs one subscale of the male version of the Sexual Self-Schema Scale, published by Andersen and colleagues in 1999. The original paper described three dimensions: passionate-loving, powerful-aggressive and open-liberal characteristics. In the app the second dimension appears under the name Powerful-Independent and consists of seven adjectives: powerful (holding power), independent, dominant, individualistic, confident, outspoken and aggressive. You rate each from 0 to 6 according to how much it describes you as a sexual being. The total score is between 0 and 42, and there are no reverse-scored items."
      },
      {
       "k": "p",
-      "t": "I could not decide whether the repository's items correspond exactly to the original instrument. The items of the Hungarian version have not been checked separately, I found no publication on domestic validation, and no domestic averages exist."
+      "t": "I could not decide whether the app's items correspond exactly to the original instrument. The items of the Hungarian version have not been checked separately, I found no publication on domestic validation, and no domestic averages exist."
      },
      {
       "k": "p",
@@ -95242,7 +95242,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "It is important that the wording of the third statement (\"carried away by the momentum\") overlaps with the concept of vigor, which already in the formulation of the questionnaire makes clean separation harder. The Hungarian text on this site is a local translation, and I have not checked its validation. The bands rely on the indicative values for the whole scale from a non-Hungarian sample (2.88 and 4.66), and for the subscale they count as a local convention."
+      "t": "It is important that the wording of the third statement (\"carried away by the momentum\") overlaps with the concept of vigor, which already in the formulation of the questionnaire makes clean separation harder. The Hungarian text in the app is a local translation, and I know of no validated Hungarian version. The bands rely on the indicative values for the whole scale from a non-Hungarian sample (2.88 and 4.66), and for the subscale they count as a local convention."
      },
      {
       "k": "p",
@@ -100474,7 +100474,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "These three sentences are an abbreviation born here, in the repo, which does not claim a match with the official VIA-IS, and I know of no Hungarian validation of it. The structure of the longer original was analyzed on large samples: in the responses of 458,998 adults McGrath (2014) saw a five-factor second-level structure instead of the six-virtue model, and the sample of 447,573 people of Ng and colleagues (2017) showed a general positivity factor alongside six virtues, which also means that responses on desirable strengths move together with each other."
+      "t": "These three sentences are an abbreviation born here, in the app, which does not claim a match with the official VIA-IS, and I know of no Hungarian validation of it. The structure of the longer original was analyzed on large samples: in the responses of 458,998 adults McGrath (2014) saw a five-factor second-level structure instead of the six-virtue model, and the sample of 447,573 people of Ng and colleagues (2017) showed a general positivity factor alongside six virtues, which also means that responses on desirable strengths move together with each other."
      },
      {
       "k": "p",
@@ -104264,7 +104264,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "The repository gives no bands; in the ranking, all that matters is where love stands among the other strengths. The three ranges are this chapter's own reading scheme; no published cut-off stands behind them."
+      "t": "The app gives no bands; in the ranking, all that matters is where love stands among the other strengths. The three ranges are this chapter's own reading scheme; no published cut-off stands behind them."
      },
      {
       "k": "p",
@@ -104491,7 +104491,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "None of the listed studies examined the three-item version used in the repository, so only cautious conclusions can be drawn about your score.",
+      "t": "None of the listed studies examined the three-item version used in the app, so only cautious conclusions can be drawn about your score.",
       "layer": "magyarázat"
      },
      {
@@ -104983,7 +104983,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "The version running in the repository is a shortened, local, model-based item set: I do not claim that it matches the official VIA-IS instrument, and I found no validation of the Hungarian text. The factor analyses on large samples concern the official, longer questionnaire. On the answers of 458,998 American adults, McGrath (2014) did not clearly confirm the original six virtues, and found a five-factor second-level solution, while Ng and colleagues (2017), on a sample of 447,573, described six virtues and a general positivity factor. With three items, these results can only be used as distant background."
+      "t": "The version running in the app is a shortened, local, model-based item set: I do not claim that it matches the official VIA-IS instrument, and I found no validation of the Hungarian text. The factor analyses on large samples concern the official, longer questionnaire. On the answers of 458,998 American adults, McGrath (2014) did not clearly confirm the original six virtues, and found a five-factor second-level solution, while Ng and colleagues (2017), on a sample of 447,573, described six virtues and a general positivity factor. With three items, these results can only be used as distant background."
      },
      {
       "k": "p",
@@ -106325,7 +106325,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "This is not the official VIA-IS: the repository uses three sentences for this strength. The psychometric background of the revised version of the official instrument is discussed by McGrath and Wallace (2021), but it does not extend to us. I found no publication on Hungarian validation. The questionnaire also does not show how good you are at understanding your own emotions, and does not measure empathy."
+      "t": "This is not the official VIA-IS: the app uses three sentences for this strength. The psychometric background of the revised version of the official instrument is discussed by McGrath and Wallace (2021), but it does not extend to us. I found no publication on Hungarian validation. The questionnaire also does not show how good you are at understanding your own emotions, and does not measure empathy."
      }
     ]
    },
@@ -106720,7 +106720,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "None of these examined the three-item self-rating of the repository, so the conclusions are limited. The data on empathic accuracy concern couples, not you individually.",
+      "t": "None of these examined the three-item self-rating of the app, so the conclusions are limited. The data on empathic accuracy concern couples, not you individually.",
       "layer": "magyarázat"
      },
      {
@@ -107693,7 +107693,7 @@ export const chaptersL={
      },
      {
       "k": "p",
-      "t": "The repo's version is shortened, with three items per strength, and is not the official VIA questionnaire. I make no claim about how closely it matches. The short forms of the official, revised VIA Inventory were tested by McGrath and Wallace (2021) on 743 and 631 adults; in their view the instrument mostly meets psychometric expectations. This does not extend to our three items. I am not aware of any Hungarian validation."
+      "t": "The app's version is shortened, with three items per strength, and is not the official VIA questionnaire. I make no claim about how closely it matches. The short forms of the official, revised VIA Inventory were tested by McGrath and Wallace (2021) on 743 and 631 adults; in their view the instrument mostly meets psychometric expectations. This does not extend to our three items. I am not aware of any Hungarian validation."
      },
      {
       "k": "p",
@@ -108312,7 +108312,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "The interface uses four bands (on the 0–100 scale): 28 and below very low, 29–48 low, 49–72 medium, above 73 good well-being. Screening values suggested in the literature exist as well, but I did not check them in the PubMed abstract, and there is no Hungarian norm data behind them, so the bands are for orientation only. Not a diagnosis."
+      "t": "The interface uses four bands (on the 0–100 scale): 28 and below very low, 29–48 low, 49–72 medium, above 73 good well-being. Screening values suggested in the literature exist as well, but they are not source-checked, and there is no Hungarian norm data behind them, so the bands are for orientation only. Not a diagnosis."
      },
      {
       "k": "p",

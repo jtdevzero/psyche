@@ -26,7 +26,7 @@ A megléte alskála öt állítást tartalmaz, például „Értem, mi az élete
 
 Az MLQ-t Steger és munkatársai dolgozták ki, két külön dimenzióval: a megléttel és a kereséssel. Naghiyaee és munkatársai 301 életveszélyes betegséggel élő embernél megerősítették a kétfaktoros szerkezetet, és a szerzők szerint a kérdőív ott is jól használható. Ugyanebben a vizsgálatban a két alskála egymással pozitívan függött össze, tehát nem kell, hogy ellentétesen mozogjanak.
 
-Ez a magyar szöveg helyi fordítás, magyar mintán nem vizsgálták. A 24 fölötti „magas” sáv a felület megállapodása, forrással nem támasztottuk alá, ezért ne tekintsd normának. A skála nem azt mutatja, hogy objektíven van-e értelme az életednek, és nem mér boldogságot, vallásosságot vagy sikert. A válaszaid inkább arról szólnak, mennyire érzed helyénvalónak a saját utadat, mint arról, mit gondolsz a nagy kérdésekről.
+Ez a magyar szöveg helyi fordítás, magyar mintán nem vizsgálták. A 24 fölötti „magas” sáv helyi megállapodás, nem validált sáv, forrás nem támasztja alá, ezért ne tekintsd normának. A skála nem azt mutatja, hogy objektíven van-e értelme az életednek, és nem mér boldogságot, vallásosságot vagy sikert. A válaszaid inkább arról szólnak, mennyire érzed helyénvalónak a saját utadat, mint arról, mit gondolsz a nagy kérdésekről.
 
 ## Hogyan működik {d}
 

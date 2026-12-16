@@ -1,5 +1,5 @@
 // GENERÁLT FÁJL – ne szerkeszd. Forrás: content/scales/**/*.md. Generálja: node tools/build-index.mjs
-export const chapterVersion="55ede7081a2a"
+export const chapterVersion="d2d0654a1981"
 export const chapters={
  "apo.A": {
   "id": "apo.A",
@@ -14288,7 +14288,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "A kérdőív három sávot használ: 3,00 alatt alacsony, 3,00–4,30 átlagos, 4,30 fölött magas. A felület szerint ezek a skála szerzőinek tájékozódó sávjai. A PubMed-absztraktban ezeket nem ellenőriztem, magyar norma nincs, ezért csak tájékozódásra használd őket."
+      "t": "A kérdőív három sávot használ: 3,00 alatt alacsony, 3,00–4,30 átlagos, 4,30 fölött magas. A felület szerint ezek a skála szerzőinek tájékozódó sávjai. Ezek forrással nem ellenőrzöttek, magyar norma nincs, ezért csak tájékozódásra használd őket."
      },
      {
       "k": "p",
@@ -14303,7 +14303,7 @@ export const chapters={
       "t": "**Magas (4,30 fölött).** A nehézségek után gyorsan visszatérsz. Érdemes megnézni, hogy ez valódi helyreállás-e, vagy az érzések gyors félretolása."
      }
     ],
-    "words": 101
+    "words": 100
    },
    {
     "h": "Esetek",
@@ -19161,10 +19161,10 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Hol ér véget a megbízhatóság? A magyar szöveg helyi fordítás, normaadat nincs hozzá, az itt szereplő terület pedig három tételre épül. Az eredeti rövid formát bemutató közleményt (Kaufman és mtsai, 2016) PubMedben nem találtam meg, ezért nem hivatkozom rá; ellenőrizendő. A sávhatárokat mi állapítottuk meg, és szakpszichológus még nem nézte át őket. Az eredmény nem diagnózis, és nem azt mondja meg, mit „kellene” érezned. Ha a szégyen vagy a bűntudat tartósan megmarad, fordulj háziorvoshoz vagy pszichológushoz; segélyvonal: 116-123 (Lelki Elsősegély), veszélyben 112."
+      "t": "Hol ér véget a megbízhatóság? A magyar szöveg helyi fordítás, normaadat nincs hozzá, az itt szereplő terület pedig három tételre épül. Az eredeti rövid formát bemutató közleményt (Kaufman és mtsai, 2016) PubMedben nem találtam meg, ezért nem hivatkozom rá. A sávhatárokat mi állapítottuk meg, és szakpszichológus még nem nézte át őket. Az eredmény nem diagnózis, és nem azt mondja meg, mit „kellene” érezned. Ha a szégyen vagy a bűntudat tartósan megmarad, fordulj háziorvoshoz vagy pszichológushoz; segélyvonal: 116-123 (Lelki Elsősegély), veszélyben 112."
      }
     ],
-    "words": 170
+    "words": 169
    }
   ]
  },
@@ -19790,10 +19790,10 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Két dolgot tarts észben. A szöveg helyi fordítás, magyar normaadat nélkül, és az eredeti rövid formát bemutató közleményt (Kaufman és mtsai, 2016) PubMedben nem találtam, ezért nem hivatkozom rá; ellenőrizendő. A sávokat az oldal szerkesztői húzták, szakember nem lektorálta őket. Az eredmény nem diagnózis, és a viselkedésedre sem jósol. Tartós reménytelenség esetén a háziorvos vagy a pszichológus a következő lépés; a 116-123 (Lelki Elsősegély) éjjel-nappal hívható, közvetlen veszélyben a 112."
+      "t": "Két dolgot tarts észben. A szöveg helyi fordítás, magyar normaadat nélkül, és az eredeti rövid formát bemutató közleményt (Kaufman és mtsai, 2016) PubMedben nem találtam, ezért nem hivatkozom rá. A sávokat az oldal szerkesztői húzták, szakember nem lektorálta őket. Az eredmény nem diagnózis, és a viselkedésedre sem jósol. Tartós reménytelenség esetén a háziorvos vagy a pszichológus a következő lépés; a 116-123 (Lelki Elsősegély) éjjel-nappal hívható, közvetlen veszélyben a 112."
      }
     ],
-    "words": 133
+    "words": 132
    }
   ]
  },
@@ -24514,7 +24514,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Gretchen Rubin modelljében a Kérdező minden elvárást megkérdőjelez, és csak azt teljesíti, aminek értelmét látja; így a külső elvárásból belső lesz, vagy elvetődik. Önmegfigyelési keret, nem típus és nem diagnózis. A repóban a pontszám azt mutatja, a tizenkét helyzetből hányszor választottad a Kérdező reakciót. Nem azt jelenti, hogy okosabb vagy nehezebb ember vagy másoknál; csak azt, hogy az elvárásokhoz gyakran az „értem-e, miért?” kérdésen át jutsz el.",
+      "t": "Gretchen Rubin modelljében a Kérdező minden elvárást megkérdőjelez, és csak azt teljesíti, aminek értelmét látja; így a külső elvárásból belső lesz, vagy elvetődik. Önmegfigyelési keret, nem típus és nem diagnózis. Az alkalmazásban a pontszám azt mutatja, a tizenkét helyzetből hányszor választottad a Kérdező reakciót. Nem azt jelenti, hogy okosabb vagy nehezebb ember vagy másoknál; csak azt, hogy az elvárásokhoz gyakran az „értem-e, miért?” kérdésen át jutsz el.",
       "layer": "modell"
      },
      {
@@ -28333,7 +28333,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "**Szorongás és stressz.** A stressz kimenete a terhelés, a szorongás az előrejelzés. Mindkettő együtt is jár (lásd a havi stresszmutatót)."
+      "t": "**Szorongás és stressz.** A stressz kimenete a terhelés, a szorongás az előrejelzés. Mindkettő együtt is járhat."
      },
      {
       "k": "p",
@@ -28348,7 +28348,7 @@ export const chapters={
       "t": "**Testi okok.** Pajzsmirigy-túlműködés, szívritmuszavar, koffein és bizonyos gyógyszerek is okozhatnak hasonló tüneteket; ezt orvos tudja eldönteni."
      }
     ],
-    "words": 87
+    "words": 83
    },
    {
     "h": "Alacsony, közepes és magas pontszám",
@@ -33528,10 +33528,10 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "A skála nem mér konkrét hálát, hanem hosszabb távú hajlandóságot. Nem mutatja meg, hogy mi iránt vagy hálás, és azt sem, hogy ez őszinte vagy kötelességből fakadó-e. Nem helyettesíti a jóllét, a lehangoltság vagy a kapcsolatok vizsgálatát. A hat tétel kevés ahhoz, hogy árnyalt képet adjon. A kérdőív helyi fordítás, a magyar változat validációját nem találtam. Az oldal leírása egy amerikai felnőtt minta eloszlására hivatkozik (35 vagy kevesebb az alsó negyed, 39 fölött a felső fél); ezt a számot nem ellenőriztem, ezért tájékozódásnak tekintsd, nem mércének."
+      "t": "A skála nem mér konkrét hálát, hanem hosszabb távú hajlandóságot. Nem mutatja meg, hogy mi iránt vagy hálás, és azt sem, hogy ez őszinte vagy kötelességből fakadó-e. Nem helyettesíti a jóllét, a lehangoltság vagy a kapcsolatok vizsgálatát. A hat tétel kevés ahhoz, hogy árnyalt képet adjon. A kérdőív helyi fordítás, a magyar változat validációját nem találtam. Az oldal leírása egy amerikai felnőtt minta eloszlására hivatkozik (35 vagy kevesebb az alsó negyed, 39 fölött a felső fél); ez a szám forrásból nem ellenőrzött, ezért tájékozódásnak tekintsd, nem mércének."
      }
     ],
-    "words": 261
+    "words": 262
    },
    {
     "h": "Hogyan működik",
@@ -33742,7 +33742,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "A sávok (35 vagy kevesebb, 36–38, 39 vagy több) az oldal tájékozódási segédletei; az oldal szerint egy amerikai felnőtt minta eloszlásán alapulnak. A számot nem ellenőriztem, magyar mintán nem próbálták ki, klinikai határérték nincs mögötte."
+      "t": "A sávok (35 vagy kevesebb, 36–38, 39 vagy több) az oldal tájékozódási segédletei; az oldal szerint egy amerikai felnőtt minta eloszlásán alapulnak. A szám forrásból nem ellenőrzött, magyar mintán nem próbálták ki, klinikai határérték nincs mögötte."
      },
      {
       "k": "p",
@@ -33761,7 +33761,7 @@ export const chapters={
       "t": "A pontszám egy szám. A két fordított tétel külön nézése is hasznos lehet: ha ott magasabb a pontszámod (a hála lassan jön, kevés a látható jó), az mást jelent, mint ha a pozitív tételeken alacsony."
      }
     ],
-    "words": 138
+    "words": 139
    },
    {
     "h": "Esetek",
@@ -34009,10 +34009,10 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "A hivatkozott munkák nagy része egyetemista, angol nyelvű, amerikai mintán készült, és többnyire egy időpontban mér összefüggést. Davis és munkatársai szerint a hálagyakorlatok hatása kicsi, és az aktív kontrollhoz képest nem mindig különbözik. A kérdőív helyi fordítás: magyar validációját nem találtam, a sávok tájékozódási keretek, az amerikai mintára hivatkozó számot nem ellenőriztem. Szakember nem lektorálta. A pontszám nem diagnózis, nem ítélet és nem jóslat."
+      "t": "A hivatkozott munkák nagy része egyetemista, angol nyelvű, amerikai mintán készült, és többnyire egy időpontban mér összefüggést. Davis és munkatársai szerint a hálagyakorlatok hatása kicsi, és az aktív kontrollhoz képest nem mindig különbözik. A kérdőív helyi fordítás: magyar validációját nem találtam, a sávok tájékozódási keretek, az amerikai mintára hivatkozó szám forrásból nem ellenőrzött. Szakember nem lektorálta. A pontszám nem diagnózis, nem ítélet és nem jóslat."
      }
     ],
-    "words": 99
+    "words": 100
    }
   ]
  },
@@ -35782,7 +35782,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "A három sáv (25 alatt, 25–34, 35 fölött) csak tájékozódásra szolgál. A felület állítása szerint nemzetközi átlagokon nyugszik, de ezt nem ellenőriztem, és magyar norma sincs."
+      "t": "A három sáv (25 alatt, 25–34, 35 fölött) csak tájékozódásra szolgál. Az alkalmazás leírása szerint nemzetközi átlagokon nyugszik, de ez forrással nem ellenőrzött, és magyar norma sincs."
      },
      {
       "k": "p",
@@ -35797,7 +35797,7 @@ export const chapters={
       "t": "**Magasabb (35 fölött).** Jellemzően bízol a megoldóképességedben. Figyelj a segítségkérésre és a túlvállalásra."
      }
     ],
-    "words": 90
+    "words": 91
    },
    {
     "h": "Esetek",
@@ -40275,7 +40275,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Figyelmes: a figyelem kimerülhet, és a kijelölt időkeret segíthet."
+      "t": "Figyelemre méltó: a figyelem kimerülhet, és a kijelölt időkeret segíthet."
      },
      {
       "k": "p",
@@ -40325,7 +40325,7 @@ export const chapters={
       "t": "**Mit mutat a három történet együtt?** Eszter megkérte a barátját, hogy ne oldja meg, Gábor időt és határt jelölt ki a figyelemnek, Irén kérdést kapott. A meghallgatás itt nem szó nélküli jelenlétet, hanem kimondott tér adását jelentette."
      }
     ],
-    "words": 350
+    "words": 351
    },
    {
     "h": "Kommunikációs példák",
@@ -40439,7 +40439,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Az észlelt reagálókészségről és a hallgatásról Arican-Dinc és Gable (2023), a támogatás hatásáról Maisel és Gable (2009), az észlelt partneri reagálókészség és a hosszú távú egészség kapcsolatáról Stanton és munkatársai (2019), a gyermekkori bántalmazás és a későbbi észlelt reagálókészség összefüggéséről Vaillancourt-Morel és munkatársai (2023) írtak. Stanton és munkatársai 1208 felnőttet követtek húsz évig: az észlelt partneri reagálókészség abszolút szintjének hatása a halálozásra nem maradt meg a kontrollváltozók mellett, de a változása az érzelmi reakciókészségen át összefüggött a későbbi kockázattal. Ez népességszintű, korrelációs eredmény, egyénre nem vonatkoztatható.",
+      "t": "Az észlelt reagálókészségről és a hallgatásról Arican-Dinc és Gable (2023), a támogatás hatásáról Maisel és Gable (2009), az észlelt partneri reagálókészség és a hosszú távú egészség kapcsolatáról Stanton és munkatársai (2019), a gyermekkori bántalmazás és a későbbi észlelt reagálókészség összefüggéséről Vaillancourt-Morel és munkatársai (2023) írtak. Stanton és munkatársai 1208 felnőttet követtek húsz évig: a beszámoló szerint az észlelt partneri reagálókészség szintje a kontrollváltozók bevonása után önmagában nem jelezte előre a halálozást; a változása és az érzelmi reakciókészség kapcsolata viszont összefüggést mutatott a későbbi kockázattal. Ez népességszintű, korrelációs eredmény, egyénre nem vonatkoztatható.",
       "layer": "kutatás"
      },
      {
@@ -40447,7 +40447,7 @@ export const chapters={
       "t": "Az Imágó-elmélet (Hendrix, 1988) és a tükrözéses módszer klinikai modell, ezért a [modell] és [magyarázat] részek nem tudományos eredmények. Az Imágó-kérdőív tétele helyi, nem validált, emlékezeten alapuló, és nem diagnosztikus. A fejezet szakember általi lektorálás nélkül készült."
      }
     ],
-    "words": 123
+    "words": 128
    }
   ]
  },
@@ -42661,7 +42661,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Az elem a repóban az Imágó-önreflexió negyedik, „Kielégítetlen szükségletek” részében áll, a tíz szükséglet sorában kilencedikként: „Elismerés – látták és értékelték, amit tettem.” Egyetlen tétel, négy válasz: 0 = megkaptad, 1 = kissé hiányzott, 2 = közepesen, 3 = teljesen hiányzott. Nincs fordított tétel, és nincs átlag; az eredményoldal a legmagasabbra jelölt szükségleteidet sorolja fel."
+      "t": "Az elem az alkalmazásban az Imágó-önreflexió negyedik, „Kielégítetlen szükségletek” részében áll, a tíz szükséglet sorában kilencedikként: „Elismerés – látták és értékelték, amit tettem.” Egyetlen tétel, négy válasz: 0 = megkaptad, 1 = kissé hiányzott, 2 = közepesen, 3 = teljesen hiányzott. Nincs fordított tétel, és nincs átlag; az eredményoldal a legmagasabbra jelölt szükségleteidet sorolja fel."
      },
      {
       "k": "p",
@@ -43126,7 +43126,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "A mögöttes keret Hendrix Imágó-elmélete, amely terápiás modell, nem kutatással igazolt rendszer. A repóban a kérdőív magát nem mérőeszköznek tekinti. A magyar változat validációját nem találtam, normaadat nincs. A szó nem arra utal, hogy másnak kell irányítania téged: inkább az útmutatás és a biztonságos tapasztalatátadás szükséglete."
+      "t": "A mögöttes keret Hendrix Imágó-elmélete, amely terápiás modell, nem kutatással igazolt rendszer. Az alkalmazásban a kérdőív magát nem mérőeszköznek tekinti. A magyar változat validációját nem találtam, normaadat nincs. A szó nem arra utal, hogy másnak kell irányítania téged: inkább az útmutatás és a biztonságos tapasztalatátadás szükséglete."
      }
     ],
     "words": 137
@@ -44051,7 +44051,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "A Kolbe-féle konatív modell a gondolkodás és az érzelem mellett a cselekvés ösztönös módjára figyel. A Tényfeltáró mód arról szól, mennyi információt, részletet és háttéradatot gyűjtesz, mielőtt megmozdulsz. A repó helyi változata hat állításból számolja ezt, és 1 és 10 közötti értéket ad. A 7–10 kezdeményező, a 4–6 rugalmas, az 1–3 ellenálló sáv. Egyik sem jobb vagy rosszabb a másiknál. Az érték tájékoztató, a hivatalos Kolbe-eredményt nem helyettesíti, és nem is egyezik vele.",
+      "t": "A Kolbe-féle konatív modell a gondolkodás és az érzelem mellett a cselekvés ösztönös módjára figyel. A Tényfeltáró mód arról szól, mennyi információt, részletet és háttéradatot gyűjtesz, mielőtt megmozdulsz. Az alkalmazás helyi változata hat állításból számolja ezt, és 1 és 10 közötti értéket ad. A 7–10 kezdeményező, a 4–6 rugalmas, az 1–3 ellenálló sáv. Egyik sem jobb vagy rosszabb a másiknál. Az érték tájékoztató, a hivatalos Kolbe-eredményt nem helyettesíti, és nem is egyezik vele.",
       "layer": "modell"
      },
      {
@@ -50878,14 +50878,14 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "**Optimista beállítódás (19 fölött).** Általában jó kimenetelre számítasz. Érdemes ellenőrizni, hogy a bizakodás mellett marad-e hely az óvatosságnak is."
+      "t": "**Optimista beállítódás (19 vagy több).** Általában jó kimenetelre számítasz. Érdemes ellenőrizni, hogy a bizakodás mellett marad-e hely az óvatosságnak is."
      },
      {
       "k": "p",
       "t": "Az eredmény egyetlen szám. A hat pontozott tételből látszik, hogy a jó várakozások vagy a rossz várakozások hiánya viszi-e a pontot."
      }
     ],
-    "words": 103
+    "words": 104
    },
    {
     "h": "Esetek",
@@ -54377,7 +54377,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Az alábbi három sáv ennek az oldalnak a saját felosztása; publikált határérték nincs mögötte, magyar normaadatot pedig nem találtam."
+      "t": "Az alábbi három sáv helyi felosztás, nem validált sáv; publikált határérték nincs mögötte, magyar normaadatot pedig nem találtam."
      },
      {
       "k": "p",
@@ -54388,7 +54388,7 @@ export const chapters={
       "t": "Ez nem képességminősítés: a figyelem a nap szakaszától, kialvatlanságtól és hangulattól is függ."
      }
     ],
-    "words": 86
+    "words": 85
    },
    {
     "h": "Esetek",
@@ -55311,7 +55311,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Az öt tétel átlagát értelmezzük a 0–5 skálán. A sávok (2,5-ig, 3,5-ig, e fölött) a felület saját megállapodásai; klinikai határértékkel vagy hazai referenciával nem támaszthatók alá."
+      "t": "Az öt tétel átlagát értelmezzük a 0–5 skálán. A sávok (2,5-ig, 3,5-ig, e fölött) helyi megállapodások, nem validált sávok; klinikai határértékkel vagy hazai referenciával nem támaszthatók alá."
      },
      {
       "k": "p",
@@ -55326,7 +55326,7 @@ export const chapters={
       "t": "**Magas (3,5 fölött).** Szorosan összekapcsolod a testet és az érzelmet. Ha ez szorongást okoz, vagy minden testi jelet katasztrófaként olvasol, érdemes szakemberrel átbeszélni."
      }
     ],
-    "words": 81
+    "words": 82
    },
    {
     "h": "Esetek",
@@ -56092,7 +56092,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "A három tétel megfordítása után a magasabb szám kisebb aggodalmat jelöl. A sávhatárokat ehhez a felülethez húztuk, klinikai értékként nem idézhetők."
+      "t": "A három tétel megfordítása után a magasabb szám kisebb aggodalmat jelöl. A sávhatárok helyi megállapodások, nem validált sávok, klinikai értékként nem idézhetők."
      },
      {
       "k": "p",
@@ -56103,7 +56103,7 @@ export const chapters={
       "t": "Az alacsony szám nem betegség. Ha a jel tartósan fennáll, a háziorvos az első állomás."
      }
     ],
-    "words": 81
+    "words": 82
    },
    {
     "h": "Esetek",
@@ -56472,7 +56472,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "A sávhatárokat ez a felület állítja be az olvasáshoz; nem publikált klinikai határértékek, és a magyar változatra nincs normaadat."
+      "t": "A sávhatárok helyi megállapodások az olvasás megkönnyítésére; nem publikált klinikai határértékek, és a magyar változatra nincs normaadat."
      },
      {
       "k": "p",
@@ -56483,7 +56483,7 @@ export const chapters={
       "t": "Ha az alskála átlaga alacsony, de rendszeres testi panaszod van, nem a kérdőív, hanem az orvosi vizsgálat dönt."
      }
     ],
-    "words": 94
+    "words": 92
    },
    {
     "h": "Esetek",
@@ -58208,10 +58208,10 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Ez a magyar szöveg helyi fordítás, magyar mintán nem vizsgálták. A 24 fölötti „magas” sáv a felület megállapodása, forrással nem támasztottuk alá, ezért ne tekintsd normának. A skála nem azt mutatja, hogy objektíven van-e értelme az életednek, és nem mér boldogságot, vallásosságot vagy sikert. A válaszaid inkább arról szólnak, mennyire érzed helyénvalónak a saját utadat, mint arról, mit gondolsz a nagy kérdésekről."
+      "t": "Ez a magyar szöveg helyi fordítás, magyar mintán nem vizsgálták. A 24 fölötti „magas” sáv helyi megállapodás, nem validált sáv, forrás nem támasztja alá, ezért ne tekintsd normának. A skála nem azt mutatja, hogy objektíven van-e értelme az életednek, és nem mér boldogságot, vallásosságot vagy sikert. A válaszaid inkább arról szólnak, mennyire érzed helyénvalónak a saját utadat, mint arról, mit gondolsz a nagy kérdésekről."
      }
     ],
-    "words": 166
+    "words": 168
    },
    {
     "h": "Hogyan működik",
@@ -58693,14 +58693,14 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "A skála azt írja le, mennyire foglalkoztat a kérdés, nem azt, hogy jó úton jársz-e. Az alacsony érték többféle dolgot jelezhet: megtaláltad, amit kerestél; nem érdekel a kérdés; vagy feladtad a keresést. A felület negyedekbe is rendezi az eredményt (megléte és keresés együtt), ahol a 24 fölötti érték a „magas”; ez a határ oldalbeli megállapodás, forrással nem támasztottuk alá."
+      "t": "A skála azt írja le, mennyire foglalkoztat a kérdés, nem azt, hogy jó úton jársz-e. Az alacsony érték többféle dolgot jelezhet: megtaláltad, amit kerestél; nem érdekel a kérdés; vagy feladtad a keresést. Az alkalmazás negyedekbe is rendezi az eredményt (megléte és keresés együtt), ahol a 24 fölötti érték a „magas”; ez a határ helyi megállapodás, nem validált sáv, forrás nem támasztja alá."
      },
      {
       "k": "p",
       "t": "Az MLQ eredeti szerkezetét Naghiyaee és munkatársai 301 életveszélyes betegséggel élő embernél is megerősítették. A szöveg magyar fordítása helyi, magyar mintán nem vizsgált, a pontszám nem diagnózis, és más mérőszámokkal csak óvatosan vethető össze. A kérdőív nem tér ki a vallásos hitre, a hivatásra vagy a jövőtervekre, ezért ezek sem olvashatók ki belőle."
      }
     ],
-    "words": 159
+    "words": 162
    },
    {
     "h": "Hogyan működik",
@@ -59167,11 +59167,11 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "A repóban az ego-alskála tíz tételből áll, 1-től („nagyon elégedetlen”) 5-ig („nagyon elégedett”) értékelsz, az összeg 10 és 50 között van. Fordított tétel nincs. A válaszok az elmúlt hat hónapra vonatkoznak. Ha nincs partnered, az ego-alskála tételei akkor is megválaszolhatók, ilyenkor csak ez az alskála kap eredményt."
+      "t": "Az alkalmazásban az ego-alskála tíz tételből áll, 1-től („nagyon elégedetlen”) 5-ig („nagyon elégedett”) értékelsz, az összeg 10 és 50 között van. Fordított tétel nincs. A válaszok az elmúlt hat hónapra vonatkoznak. Ha nincs partnered, az ego-alskála tételei akkor is megválaszolhatók, ilyenkor csak ez az alskála kap eredményt."
      },
      {
       "k": "p",
-      "t": "A repóban futó magyar szöveg helyi fordítás: tételenként nem hitelesítették, hazai validálásról nem találtam közleményt, és nem állítom, hogy pontosan az eredeti eszközt adja vissza."
+      "t": "Az alkalmazásban futó magyar szöveg helyi fordítás: tételenként nem hitelesítették, hazai validálásról nem találtam közleményt, és nem állítom, hogy pontosan az eredeti eszközt adja vissza."
      },
      {
       "k": "p",
@@ -59191,7 +59191,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "A tételek közül néhány a testről szól (az izgalom intenzitása, a testi működés, az orgazmus), néhány az elmédről (a fókusz, az elengedés), néhány az érzelmeidről (megnyílás, utólagos hangulat). Az utolsó tétel, a partnernek nyújtott öröm a repóban ide tartozik, bár a tartalma kifelé mutat; a besorolás indoklását nem néztem utána."
+      "t": "A tételek közül néhány a testről szól (az izgalom intenzitása, a testi működés, az orgazmus), néhány az elmédről (a fókusz, az elengedés), néhány az érzelmeidről (megnyílás, utólagos hangulat). Az utolsó tétel, a partnernek nyújtott öröm az alkalmazásban ide tartozik, bár a tartalma kifelé mutat; a besorolásnak nincs forrással alátámasztott indoklása."
      },
      {
       "k": "p",
@@ -59681,7 +59681,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "A repóban a partner- és aktivitásfókuszú alskála tíz tételből áll (például a partner orgazmusának minősége, szexuális kreativitása, elérhetősége, érzelmi megnyílása, kezdeményezése, a tevékenységek változatossága és gyakorisága, az adás és kapás egyensúlya). Mindegyik 1-től 5-ig értékelhető, az összeg 10–50. Fordított tétel nincs. Az időkeret az elmúlt hat hónap."
+      "t": "Az alkalmazásban a partner- és aktivitásfókuszú alskála tíz tételből áll (például a partner orgazmusának minősége, szexuális kreativitása, elérhetősége, érzelmi megnyílása, kezdeményezése, a tevékenységek változatossága és gyakorisága, az adás és kapás egyensúlya). Mindegyik 1-től 5-ig értékelhető, az összeg 10–50. Fordított tétel nincs. Az időkeret az elmúlt hat hónap."
      },
      {
       "k": "p",
@@ -64298,14 +64298,14 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "**20 fölött: súlyos tünetek.** Ez a tünetszint mielőbbi szakmai megbeszélést érdemel, nyugodtan, de ne halogasd."
+      "t": "**20 vagy több: súlyos tünetek.** Ez a tünetszint mielőbbi szakmai megbeszélést érdemel, nyugodtan, de ne halogasd."
      },
      {
       "k": "p",
       "t": "Ha a 9. kérdésre bármi mást jelöltél, mint a „egyáltalán nem”, vagy ha az összpontszámod legalább 20, a kérdőív eredménye mellett támogatás jelenik meg. A 9. tételen megjelölt válasz nem azt jelenti, hogy veszélyben vagy, de komolyan kell venni: Simon és munkatársai 84 418 járóbeteg adatai alapján azt találták, hogy a 9. tételre adott válasz az egy éven belüli öngyilkossági kísérlet kockázatát jelezte; Rossom és munkatársai 297 290 beteg adatán hasonló eredményt kaptak. Ez csoportszintű összefüggés, nem jóslat rólad."
      }
     ],
-    "words": 172
+    "words": 173
    },
    {
     "h": "Esetek",
@@ -65142,14 +65142,14 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "A teljes tartomány 0–24. A sávokat az oldal húzta meg a tételátlag 1,5-es és 2,5-es értékénél, publikált klinikai határról nincs szó."
+      "t": "A teljes tartomány 0–24. A sávok helyi megállapodások, nem validált sávok: a tételátlag 1,5-es és 2,5-es értékénél húzódnak, publikált klinikai határról nincs szó."
      },
      {
       "k": "p",
       "t": "**Alacsony (0–8).** Az elmúlt hónapban többnyire úgy érezted, hogy a dolgok kézben vannak. **Közepes (9–14).** Voltak helyzetek, amikor kicsúszott az irányítás, és voltak, amikor nem; érdemes megnézni, melyek voltak azok. **Magas (15–24).** Gyakran vagy majdnem mindig úgy éltél meg dolgokat, mintha nem tudnál rajtuk fogni. Ez nem ítélet; ha hetek óta tart, érdemes beszélni valakivel."
      }
     ],
-    "words": 76
+    "words": 78
    },
    {
     "h": "Esetek",
@@ -65321,10 +65321,10 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Még nincs magyar normaadat, nincs validálva a fordításunk, és szakember sem olvasta át. A sávokat az oldal jelölte ki. A pontszám nem diagnózis, és a jövőbeli viselkedésedre sem jósol."
+      "t": "Még nincs magyar normaadat, nincs validálva a fordításunk, és szakember sem olvasta át. A sávok helyi megállapodások, nem validált sávok. A pontszám nem diagnózis, és a jövőbeli viselkedésedre sem jósol."
      }
     ],
-    "words": 115
+    "words": 116
    }
   ]
  },
@@ -77222,7 +77222,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "**Közepes (27–35).** A helyzet dönti el, mennyire figyelsz erre, és ritkán válik tehetté."
+      "t": "**Közepes (27–35).** A helyzet dönti el, mennyire figyelsz erre, és ritkán válik teherré."
      },
      {
       "k": "p",
@@ -79103,7 +79103,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "A szerzők szerint az eszköz a DSM-5 szerinti álmatlansági tünetek szűrésére alkalmas lehet. Ez a megfogalmazás óvatos, és nem jelent diagnózist. Hogy a közlemény pontosan melyik pontszámnál húz határt, az absztraktból nem derül ki; a repóban a 16 és az alatti érték „valószínű álmatlanság” sávja helyi konvenció, amelyet nem ellenőriztem."
+      "t": "A szerzők szerint az eszköz a DSM-5 szerinti álmatlansági tünetek szűrésére alkalmas lehet. Ez a megfogalmazás óvatos, és nem jelent diagnózist. Hogy a közlemény pontosan melyik pontszámnál húz határt, az absztraktból nem derül ki; az alkalmazásban a 16 és az alatti érték „valószínű álmatlanság” sávja helyi konvenció, nem validált sáv."
      },
      {
       "k": "p",
@@ -82211,7 +82211,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Itt a két nyers válasz átlagát olvasod le: 1-től 5-ig, fél pontos ugrásokkal. A három tartomány határai (2,5 alatt; 2,5 és 3,5 között; fölötte) az egész kérdőív felosztásából származnak, a repó helyi megállapodása, nem irodalmi küszöb. Két állításnál ez nagyon hozzávetőleges."
+      "t": "Itt a két nyers válasz átlagát olvasod le: 1-től 5-ig, fél pontos ugrásokkal. A három tartomány határai (2,5 alatt; 2,5 és 3,5 között; fölötte) az egész kérdőív felosztásából származnak, az alkalmazás helyi megállapodása, nem validált sáv, nem irodalmi küszöb. Két állításnál ez nagyon hozzávetőleges."
      },
      {
       "k": "p",
@@ -82230,7 +82230,7 @@ export const chapters={
       "t": "Egyik tartomány sem erény vagy hiba. Azt érdemes nézni, mit ad neked az ítéletességed, és mit vesz el."
      }
     ],
-    "words": 190
+    "words": 193
    },
    {
     "h": "Esetek",
@@ -82576,7 +82576,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Amit az eredmény nem mutat meg: nem méri, mennyire vagy kedves másokkal, és nem azt, hogy valóban gondoskodsz-e magadról a gyakorlatban. A válasz szándékot és önképet tükröz, nem megfigyelt viselkedést. Nem azonos az önbecsüléssel, a jókedvvel vagy az önelégültséggel. Nem diagnosztikus, lelki állapotról és zavarról nem mond semmit. A tételek helyi fordítások, magyar mintán nem vizsgálták őket, ezért az eredményt tájékozódásra használd. A sávok a repó konvenciói, nem publikált értékek."
+      "t": "Amit az eredmény nem mutat meg: nem méri, mennyire vagy kedves másokkal, és nem azt, hogy valóban gondoskodsz-e magadról a gyakorlatban. A válasz szándékot és önképet tükröz, nem megfigyelt viselkedést. Nem azonos az önbecsüléssel, a jókedvvel vagy az önelégültséggel. Nem diagnosztikus, lelki állapotról és zavarról nem mond semmit. A tételek helyi fordítások, magyar mintán nem vizsgálták őket, ezért az eredményt tájékozódásra használd. A sávok az alkalmazás konvenciói, nem publikált értékek."
      }
     ],
     "words": 297
@@ -94061,7 +94061,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "A felületen a férfi szexuális önkép-skála harmadik alskálája fut. Az eredeti cikk, Andersen és munkatársai 1999-es közleménye három szexuális önképi dimenziót írt le férfiaknál: szenvedélyes-szerető, erős-agresszív és nyitott-liberális jellemzőket. A repóban ez a dimenzió Nyitott-Direkt néven szerepel, kilenc melléknévvel: direkt, egyenes, gátlástalan, tapasztalt, nyitott gondolkodású, liberális, őszinte, laza, nyitott. Minden tételt 0 és 6 között értékelsz, az összeg 0–54, fordított tétel nincs."
+      "t": "A felületen a férfi szexuális önkép-skála harmadik alskálája fut. Az eredeti cikk, Andersen és munkatársai 1999-es közleménye három szexuális önképi dimenziót írt le férfiaknál: szenvedélyes-szerető, erős-agresszív és nyitott-liberális jellemzőket. Az alkalmazásban ez a dimenzió Nyitott-Direkt néven szerepel, kilenc melléknévvel: direkt, egyenes, gátlástalan, tapasztalt, nyitott gondolkodású, liberális, őszinte, laza, nyitott. Minden tételt 0 és 6 között értékelsz, az összeg 0–54, fordított tétel nincs."
      },
      {
       "k": "p",
@@ -94574,11 +94574,11 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "A felületen a Sexual Self-Schema Scale férfiverziójának egyik alskálája fut, amelyet Andersen és munkatársai 1999-ben publikáltak. Az eredeti cikk három dimenziót írt le: szenvedélyes-szerető, erős-agresszív és nyitott-liberális jellemzőket. A repóban a második dimenzió Erős-Független néven szerepel, és hét melléknévből áll: erős (hatalommal bíró), független, domináns, individualista, magabiztos, szókimondó és agresszív. Mindegyiket 0-tól 6-ig értékeled aszerint, mennyire jellemez téged szexuális lényként. Az összpontszám 0 és 42 közötti, fordított tétel nincs."
+      "t": "A felületen a Sexual Self-Schema Scale férfiverziójának egyik alskálája fut, amelyet Andersen és munkatársai 1999-ben publikáltak. Az eredeti cikk három dimenziót írt le: szenvedélyes-szerető, erős-agresszív és nyitott-liberális jellemzőket. Az alkalmazásban a második dimenzió Erős-Független néven szerepel, és hét melléknévből áll: erős (hatalommal bíró), független, domináns, individualista, magabiztos, szókimondó és agresszív. Mindegyiket 0-tól 6-ig értékeled aszerint, mennyire jellemez téged szexuális lényként. Az összpontszám 0 és 42 közötti, fordított tétel nincs."
      },
      {
       "k": "p",
-      "t": "Azt, hogy a repó tételei pontosan megfelelnek-e az eredeti eszköznek, nem tudtam eldönteni. A magyar nyelvű változat tételei külön nincsenek ellenőrizve, hazai validálásról nem találtam közleményt, hazai átlagok sem léteznek."
+      "t": "Azt, hogy az alkalmazás tételei pontosan megfelelnek-e az eredeti eszköznek, nem tudtam eldönteni. A magyar nyelvű változat tételei külön nincsenek ellenőrizve, hazai validálásról nem találtam közleményt, hazai átlagok sem léteznek."
      },
      {
       "k": "p",
@@ -103412,7 +103412,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Fontos, hogy a harmadik állítás szóhasználata („elragad a lendület”) átfedésben van a lendület fogalmával, ami már a kérdőív megfogalmazásában is nehezíti a tiszta elkülönítést. A felületen szereplő magyar szöveg helyi fordítás, validációját nem ellenőriztem. A sávok az egész skála nem magyar mintából származó tájékozódó értékeire (2,88 és 4,66) épülnek, az alskálán helyi konvenciónak számítanak."
+      "t": "Fontos, hogy a harmadik állítás szóhasználata („elragad a lendület”) átfedésben van a lendület fogalmával, ami már a kérdőív megfogalmazásában is nehezíti a tiszta elkülönítést. Az alkalmazásban szereplő magyar szöveg helyi fordítás, validált magyar változatról nem tudok. A sávok az egész skála nem magyar mintából származó tájékozódó értékeire (2,88 és 4,66) épülnek, az alskálán helyi konvenciónak számítanak."
      },
      {
       "k": "p",
@@ -103423,7 +103423,7 @@ export const chapters={
       "t": "Kulikowski (2017) 21 vizsgálatot áttekintő összefoglalója szerint a háromfaktoros szerkezet támogatása nem egyöntetű: egyes vizsgálatokban egyetlen általános faktor illett jobban. Az elmerülés pontszámát ezért érdemes a másik két alskálával együtt nézni."
      }
     ],
-    "words": 172
+    "words": 174
    },
    {
     "h": "Hogyan működik",
@@ -109043,7 +109043,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Ez a három mondat itt, a repóban született rövidítés, a hivatalos VIA-IS-sel való egyezést nem vállalja, és magyar validálásáról nem tudok. A hosszabb eredeti szerkezetét nagy mintákon elemezték: McGrath (2014) 458 998 felnőtt válaszában a hat erényes modell helyett öt tényezős második szintű szerkezetet látott, Ng és mtsai (2017) 447 573 fős mintája pedig hat erény mellett egy általános pozitivitás-tényezőt mutatott, ami azt is jelenti, hogy a kívánatos erősségekre adott válaszok egymással is együtt mozognak."
+      "t": "Ez a három mondat itt, az alkalmazásban született rövidítés, a hivatalos VIA-IS-sel való egyezést nem vállalja, és magyar validálásáról nem tudok. A hosszabb eredeti szerkezetét nagy mintákon elemezték: McGrath (2014) 458 998 felnőtt válaszában a hat erényes modell helyett öt tényezős második szintű szerkezetet látott, Ng és mtsai (2017) 447 573 fős mintája pedig hat erény mellett egy általános pozitivitás-tényezőt mutatott, ami azt is jelenti, hogy a kívánatos erősségekre adott válaszok egymással is együtt mozognak."
      },
      {
       "k": "p",
@@ -113128,7 +113128,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "A repó nem ad sávokat, a rangsorban csak az számít, hol áll a szeretet a többi erősség között. A három tartomány ennek a fejezetnek a saját olvasási beosztása, publikált határérték nem áll mögötte."
+      "t": "Az alkalmazás nem ad sávokat, a rangsorban csak az számít, hol áll a szeretet a többi erősség között. A három tartomány ennek a fejezetnek a saját olvasási beosztása, publikált határérték nem áll mögötte."
      },
      {
       "k": "p",
@@ -113359,7 +113359,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "A felsorolt tanulmányok egyike sem a három tételes repó-változatot vizsgálta, ezért a pontszámodra csak óvatos következtetések vonhatók le.",
+      "t": "A felsorolt tanulmányok egyike sem a három tételes alkalmazásbeli változatot vizsgálta, ezért a pontszámodra csak óvatos következtetések vonhatók le.",
       "layer": "magyarázat"
      },
      {
@@ -113367,7 +113367,7 @@ export const chapters={
       "t": "Végül a határok. A skála a kapcsolatokhoz fűződő viszonyodat érinti, a kapcsolataid minőségét nem; a fordításnak nincs validációja, a tartományok magamtól jöttek, szakértő nem nézte át. A szeretet-erősség nem helyettesít terápiát, és nem diagnózis. Ha a kapcsolataid fájnak, ha magányodban elnehezülsz, vagy bántalmazást, kontrollt, fenyegetést élsz át, fordulj szakemberhez. Ha nagyon elmerülsz a sötét gondolatokban, a 116-123-as Lelki Elsősegély vonal fogadja a hívásod; közvetlen veszélynél a 112 az út."
      }
     ],
-    "words": 165
+    "words": 166
    }
   ]
  },
@@ -113914,7 +113914,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "A repóban futó változat rövidített, helyi, modell-alapú tételkészlet: a VIA-IS hivatalos eszközzel való egyezést nem állítom, a magyar szöveg validációját nem találtam. A nagy mintákon végzett faktorelemzések a hivatalos, hosszabb kérdőívre vonatkoznak. McGrath (2014) 458 998 amerikai felnőtt válaszain az eredeti hat erényt nem erősítette meg egyértelműen, öt tényezős második szintű megoldást talált, Ng és mtsai (2017) pedig 447 573 fős mintán hat erényt és egy általános pozitivitás-tényezőt írtak le. Három tétel mellett ezek az eredmények csak távoli háttérként használhatók."
+      "t": "Az alkalmazásban futó változat rövidített, helyi, modell-alapú tételkészlet: a VIA-IS hivatalos eszközzel való egyezést nem állítom, a magyar szöveg validációját nem találtam. A nagy mintákon végzett faktorelemzések a hivatalos, hosszabb kérdőívre vonatkoznak. McGrath (2014) 458 998 amerikai felnőtt válaszain az eredeti hat erényt nem erősítette meg egyértelműen, öt tényezős második szintű megoldást talált, Ng és mtsai (2017) pedig 447 573 fős mintán hat erényt és egy általános pozitivitás-tényezőt írtak le. Három tétel mellett ezek az eredmények csak távoli háttérként használhatók."
      },
      {
       "k": "p",
@@ -115367,7 +115367,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Hivatalos VIA-IS-ről itt nincs szó: a repó három mondatot használ erre az erősségre. A hivatalos eszköz javított változatának pszichometriai hátterét McGrath és Wallace (2021) tárgyalja, de ez nem terjed ki ránk. Magyar validálásról nem találtam közleményt. A kérdőív azt sem mutatja meg, mennyire vagy jó a saját érzelmeid megértésében, és nem mér empátiát."
+      "t": "Hivatalos VIA-IS-ről itt nincs szó: az alkalmazás három mondatot használ erre az erősségre. A hivatalos eszköz javított változatának pszichometriai hátterét McGrath és Wallace (2021) tárgyalja, de ez nem terjed ki ránk. Magyar validálásról nem találtam közleményt. A kérdőív azt sem mutatja meg, mennyire vagy jó a saját érzelmeid megértésében, és nem mér empátiát."
      }
     ],
     "words": 179
@@ -115775,7 +115775,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "Ezek közül egyik sem a repó három tételes önbecslését vizsgálta, ezért a következtetések korlátozottak. Az empátiás pontosság adatai párokra vonatkoznak, nem rád egyénileg.",
+      "t": "Ezek közül egyik sem az alkalmazás három tételes önbecslését vizsgálta, ezért a következtetések korlátozottak. Az empátiás pontosság adatai párokra vonatkoznak, nem rád egyénileg.",
       "layer": "magyarázat"
      },
      {
@@ -116842,7 +116842,7 @@ export const chapters={
      },
      {
       "k": "p",
-      "t": "A repó változata rövidített, erősségenként három tétellel, nem a hivatalos VIA-kérdőív. Hogy mennyire egyezik vele, azt nem állítom. A hivatalos, átdolgozott VIA-inventory rövid formáit McGrath és Wallace (2021) 743 és 631 felnőttön tesztelte; szerintük az eszköz többnyire eleget tesz a pszichometriai elvárásoknak. Ez nem terjed ki a mi három tételünkre. Magyar validációról nincs tudomásom."
+      "t": "Az alkalmazás változata rövidített, erősségenként három tétellel, nem a hivatalos VIA-kérdőív. Hogy mennyire egyezik vele, azt nem állítom. A hivatalos, átdolgozott VIA-inventory rövid formáit McGrath és Wallace (2021) 743 és 631 felnőttön tesztelte; szerintük az eszköz többnyire eleget tesz a pszichometriai elvárásoknak. Ez nem terjed ki a mi három tételünkre. Magyar validációról nincs tudomásom."
      },
      {
       "k": "p",
@@ -117510,7 +117510,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "A felület négy sávot használ (0–100 skálán): 28 és alatta nagyon alacsony, 29–48 alacsony, 49–72 közepes, 73 fölött jó közérzet. A szakirodalomban javasolt szűrési értékek is léteznek, de ezeket a PubMed-absztraktban nem ellenőriztem, és magyar normaadat sem áll mögöttük, ezért a sávok csak tájékozódásra valók. Nem diagnózis."
+      "t": "A felület négy sávot használ (0–100 skálán): 28 és alatta nagyon alacsony, 29–48 alacsony, 49–72 közepes, 73 fölött jó közérzet. A szakirodalomban javasolt szűrési értékek is léteznek, de ezek forrással nem ellenőrzöttek, és magyar normaadat sem áll mögöttük, ezért a sávok csak tájékozódásra valók. Nem diagnózis."
      },
      {
       "k": "p",
@@ -117529,7 +117529,7 @@ export const chapters={
       "t": "**Magas (73 fölött).** A közérzeted kedvező. Érdemes megfigyelni, mi támogatja, hogy a nehéz időszakban is meglegyen."
      }
     ],
-    "words": 161
+    "words": 160
    },
    {
     "h": "Esetek",
