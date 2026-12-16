@@ -1,4 +1,4 @@
-const cacheName='psyche-static-09a315a18d0e'
+const cacheName='psyche-static-5347ee4e2cf6'
 const assets=[
   "./",
   "./index.html",
@@ -9,6 +9,7 @@ const assets=[
   "./icon-512.png",
   "./app.mjs",
   "./src/features/crisis.mjs",
+  "./src/features/crisis-i18n.mjs",
   "./src/features/result-extras.mjs",
   "./src/features/profile-card.mjs",
   "./src/features/series.mjs",
@@ -94,7 +95,7 @@ const assets=[
   "./src/generated/ch-via.mjs",
   "./src/generated/ch-who5.mjs",
   "./src/generated/ch-ysq.mjs",
-  "./dm-sans.ttf",
+  "./dm-sans.woff2",
   "./resource6.mjs",
   "./src/ui/result-board.mjs",
   "./atlas6.mjs",
@@ -163,7 +164,7 @@ self.addEventListener('activate',e=>e.waitUntil((async()=>{
 // az első használatkor kerülnek a gyorsítótárba, utána offline is elérhetők. Az app a nyelvváltás után előtölti őket.
 // külön gyorsítótár: a fájlverzió-váltás (új cacheName) nem törli a letöltött nyelveket, és a hálózaton elért fájl mindig felülírja a régit
 const langCache='psyche-lang'
-const runtime=/\/(src\/generated\/ch-(en|de)-[a-z0-9]+\.mjs|content\/i18n\/(en|de)\/(ui|tests\/[a-z0-9]+)\.json)$/
+const runtime=/\/(src\/generated\/ch-(en|de)-[a-z0-9]+\.mjs|content\/i18n\/(en|de)\/(ui|results|tests\/[a-z0-9]+)\.json)$/
 self.addEventListener('fetch',e=>{
  const url=new URL(e.request.url)
  url.hash=''

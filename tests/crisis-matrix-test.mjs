@@ -6,7 +6,7 @@
 import assert from 'node:assert/strict'
 import {readFileSync,readdirSync,existsSync} from 'node:fs'
 import {tests} from '../bank.mjs'
-import {crisisKinds,crisisKindsOfRow,crisisKindsOfDraft,crisisBlock,HELPLINE,EMERGENCY} from '../src/features/crisis.mjs'
+import {crisisKinds,crisisKindsOfRow,crisisKindsOfDraft,crisisBlock,loadCrisisLang,HELPLINE,EMERGENCY} from '../src/features/crisis.mjs'
 import {thEmpty,thAddClient,thRecordResult,thSealVault,thOpenVault} from '../src/core/therapist.mjs'
 import {makeTranslator} from '../src/core/i18n-dom.mjs'
 const root=new URL('../',import.meta.url)
@@ -180,19 +180,20 @@ assert.equal(HELPLINE.number,'116-123');assert.equal(EMERGENCY,'112')
 const dicts={hu:null}
 for(const l of ['en','de'])dicts[l]=JSON.parse(read(`content/i18n/${l}/ui.json`))
 // A blokk szövegét a futásidejű felületi fordító (i18n-dom) alakítja át: szövegcsomópontonként, tagek mentén vágva.
+async function withLangAsync(l){globalThis.localStorage={getItem:k=>k==='psyche-lang'?l:null,setItem(){},removeItem(){}};try{await loadCrisisLang()}finally{delete globalThis.localStorage}}
 function render(html,lang){
- if(lang==='hu')return {text:html.replace(/<[^>]+>/g,'|').split('|').map(s=>s.trim()).filter(Boolean),untranslated:[]}
- const T=makeTranslator(dicts[lang]),parts=html.replace(/<[^>]+>/g,'|').split('|').map(s=>s.trim()).filter(Boolean)
- const out=[],miss=[]
- for(const p of parts){
-  const v=T.tr(p)
-  if(v)out.push(v);else{out.push(p);if(/[a-zA-ZáéíóöőúüűÁÉÍÓÖŐÚÜŰ]{4,}/.test(p)&&!/^\d/.test(p))miss.push(p)}
- }
- return {text:out,untranslated:miss}
+ const parts=html.replace(/<[^>]+>/g,'|').split('|').map(s=>s.trim()).filter(Boolean)
+ if(lang==='hu')return {text:parts,untranslated:[]}
+ // en/de: a krízisblokk szövegét a kód maga adja a kiválasztott nyelven (src/features/crisis.mjs, CRISIS_I18N); magyar maradék nem lehet benne
+ // (a hivatalos szolgálat neve, „Lelki Elsősegély Telefonszolgálat”, tulajdonnév és kivétel)
+ const miss=parts.map(p=>p.replace(/Lelki Elsősegély Telefonszolgálat/g,'')).filter(p=>/[áéíóúőű]/i.test(p)||/\b(nem|vagy|ezzel|segítség|hívd|szakember)\b/i.test(p))
+ return {text:parts,untranslated:miss}
 }
+for(const l of ['en','de'])await withLangAsync(l)
+const withLang=(lang,f)=>{globalThis.localStorage={getItem:k=>k==='psyche-lang'?lang:null,setItem(){},removeItem(){}};try{return f()}finally{delete globalThis.localStorage}}
 const langStats={}
 for(const lang of ['hu','en','de'])for(const aud of ['self','therapist'])for(const kinds of [['self-harm'],['severe-mood'],['substance'],['self-harm','severe-mood']]){
- const html=crisisBlock(kinds,aud),r=render(html,lang),joined=r.text.join(' ')
+ const html=withLang(lang,()=>crisisBlock(kinds,aud)),r=render(html,lang),joined=r.text.join(' ')
  ok(/116-123/.test(joined),`${lang}/${aud}/${kinds}: a fordítás után hiányzik a 116-123`)
  ok(/\b112\b/.test(joined),`${lang}/${aud}/${kinds}: a fordítás után hiányzik a 112`)
  noMethod(joined,`${lang}/${aud}/${kinds}`)
@@ -200,10 +201,7 @@ for(const lang of ['hu','en','de'])for(const aud of ['self','therapist'])for(con
  ok(!/116\s*[–—]\s*123/.test(joined),`${lang}: torzult segélyvonal-szám`)
  if(lang!=='hu'){const k=lang+'/'+aud;(langStats[k]=langStats[k]||new Set());r.untranslated.forEach(x=>langStats[k].add(x))}
 }
-for(const [k,set] of Object.entries(langStats)){
- if(set.size)known('nyelv ('+k+')','a krízisblokk szövege nincs lefordítva: a felületi fordító szótára nem tartalmazza, ezért a blokk magyarul jelenik meg',
-  {nemFordítottSzövegek:set.size,első:[...set][0].slice(0,110)})
-}
+for(const [k,set] of Object.entries(langStats))ok(!set.size,'nyelv ('+k+'): a krízisblokk magyar maradékot tartalmaz: '+[...set][0])
 // a fordítási szótárak nem tartalmazhatnak módszerleírást a segítségnyújtási mondatokban
 for(const lang of ['en','de'])for(const [hu,tr] of Object.entries(dicts[lang])){
  if(typeof tr!=='string'||!/116-123|önsért|self-harm|Selbstverletz|Elsősegély/i.test(hu+tr))continue

@@ -2,22 +2,14 @@
 // nyomtatható összefoglaló (ügyfél- és terapeutaváltozat, PDF), 44 px célpont, próbavisszaállítás a Beállításokban. Csak fiktív adat.
 import {chromium} from 'playwright'
 import assert from 'node:assert/strict'
-import http from 'node:http'
+import {startServer} from './lib-server.mjs'
 import {readFile,writeFile,mkdtemp} from 'node:fs/promises'
 import {tmpdir} from 'node:os'
 import {join} from 'node:path'
 import {fileURLToPath} from 'node:url'
 const root=fileURLToPath(new URL('..',import.meta.url))
-const mime={mjs:'text/javascript',js:'text/javascript',css:'text/css',html:'text/html',png:'image/png',svg:'image/svg+xml',ttf:'font/ttf',webmanifest:'application/manifest+json',json:'application/json'}
-const server=http.createServer(async(req,res)=>{
- const path=new URL(req.url,'http://localhost').pathname
- const ok=/^\/(?:(?:content|src\/(?:core|features|ui|generated))\/)?[a-z0-9.-]*$/.test(path)||/^\/content\/i18n\/(hu|en|de)\/(tests\/[a-z0-9]+|ui)\.json$/.test(path)
- if(!ok||path.includes('..'))return res.writeHead(404).end()
- const file=path==='/'?'index.html':path.slice(1)
- try{const b=await readFile(root+file);res.writeHead(200,{'Content-Type':mime[file.split('.').at(-1)]||'application/octet-stream'});res.end(b)}catch{res.writeHead(404).end()}
-})
-await new Promise(r=>server.listen(0,'127.0.0.1',r))
-const url='http://127.0.0.1:'+server.address().port+'/'
+const srv=await startServer(),server=srv
+const url=srv.url
 const PW='teszt-jelszo-1234',TPW='feladat-jelszo-1234',RPW='visszaadott-jelszo-12'
 const dir=await mkdtemp(join(tmpdir(),'psyche-th-'))
 let browser

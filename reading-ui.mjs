@@ -93,7 +93,7 @@ function breakdown(g,t,draft){
   const sum=g.parts.reduce((n,[,v])=>n+v,0),avg=sum/g.parts.length
   const formula=g.method==='center'?rxFmt(avg)+' − '+rxFmt(g.all)+' (összes válasz átlaga)':g.method==='mean'?rxFmt(sum)+' ÷ '+g.parts.length+(Math.abs(avg-g.value)>.001?' → '+rxFmt(avg)+' · átszámítva':''):g.parts.length+' tétel pontösszege'
   const details=g.parts.map(([n,v])=>{const i=t.items[n-1],choice=t.options(i)[draft.a[n]]
-   return '<p><b>'+n+'. '+rxText(i.t)+'</b><br>'+rxText(choice.l)+' · '+rxFmt(v)+' pont</p>'
+   return '<p><b>'+n+'. '+rxText(i.t)+'</b><br>'+rxText(choice.l)+' · <span>'+rxFmt(v)+' pont</span></p>'
   }).join('')
   return '<div class="arithmetic"><b>Hogyan jött ki az érték?</b><p>'+formula+' = '+rxFmt(g.value)+'</p>'+section('Mely válaszok számítanak bele?',details+'<small>A pontok a teszt saját pontozását követik, ideértve a fordított tételeket is. A megjelenített számokat kerekítjük.</small>')+'</div>'
  }
