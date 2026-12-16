@@ -15,7 +15,7 @@ const server=http.createServer(async(req,res)=>{
 })
 await new Promise(r=>server.listen(0,'127.0.0.1',r))
 const url='http://127.0.0.1:'+server.address().port+'/'
-const browser=await chromium.launch()
+let browser;try{browser=await chromium.launch({channel:'chrome'})}catch{browser=await chromium.launch()}
 try{
  const exp={en:/How long does it take|fall asleep/i,de:/einschlafen|Wie lange/i}
  for(const l of ['en','de','hu']){

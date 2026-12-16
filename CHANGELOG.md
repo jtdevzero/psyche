@@ -2,11 +2,17 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.23 – Fejezetek angolul és németül (2026-12-16)
+
+- **Fejezetek:** 248/248 fejezet angolul és németül (build-index: szakaszszám, szintjelölés, blokk- és rétegsorrend egyezik a magyarral).
+- **Nem ellenőrzött:** anyanyelvi és szakmai átnézés; a német sématerápiás, Fisher-, Rubin-, VIA- és PVQ-terminusok saját fordítások.
+- **Ismert forráshibák (magyar):** 23 fájlban belső szöveg („a repóban", „nem ellenőriztem"); `saq.SA` „ritkán válik tehetté"; `imago.n51` Stanton-mondat; `lotr.total` és `phq9.total` sávhatár-hézag. A fordítás szó szerint követi őket, a javításuk külön lépés.
+
 ## 10.22 – Többnyelvűség: angol és német (2026-12-16)
 
 - **Kérdőívek:** 59/59 teszt szövege angolul és németül (2993 szöveg/nyelv), a pontozás azonos (118 egyezésvizsgálat).
 - **Felület:** 2174 szöveges kulcs nyelvenként, nyelvválasztó a Beállításokban; a nyelv csak kifejezett választásra vált, hiányzó szövegnél magyar a tartalék.
-- **Fejezetek:** 58/248 fejezet angolul és németül (szerkezet- és szintjelölés-egyezés a build-ben ellenőrzött); a többi magyarul jelenik meg, a fordítás folytatódik.
+- **Fejezetek:** 58 (en) és 59 (de) fejezet, a többi a 10.23-ban (szerkezet- és szintjelölés-egyezés a build-ben ellenőrzött); a többi magyarul jelenik meg, a fordítás folytatódik.
 - **Nem fordított:** eredményszövegek, tudástár, esszék, országonkénti krízisblokk; az önálló PSYCHE.html magyar marad.
 - **Nem ellenőrzött:** anyanyelvi szakmai átnézés, német sématerápiás szakszavak, nemsemleges alakok.
 - **Tesztek:** `tests/i18n-test.mjs`, `tools/i18n-check.mjs --strict`, `tests/browser-i18n-test.mjs`.
