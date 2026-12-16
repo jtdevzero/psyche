@@ -2,6 +2,11 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.58 – Eredményszövegek en/de: teljes lefedettség (2026-12-16)
+
+- 10.44-A beolvasztva (22 kérdőív), és a hiányzó 411 felületi szöveg (MSPSS, RRS, WFC, IUS-12, ECR-RS, PSWQ, CSI, SCCS) lefordítva en és de nyelvre: az eredményoldal 67/67 kérdőívnél teljes.
+- Gépi segítséggel készült fordítás, anyanyelvi átnézés nélkül; a sávhatárt és a „helyi fordítás nem validált” jelzéseket nem módosítja.
+
 ## 10.56 – Integrációs kiadás (2026-12-16)
 
 Egyetlen CI-futással bevezetett csomag; az egyes ágak saját bejegyzései alább.
