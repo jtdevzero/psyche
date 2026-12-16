@@ -111,7 +111,7 @@ Az alábbi sávok Kroenke és munkatársai 2001-es közleményéből származnak
 
 **15–19: közepesen súlyos tünetek.** Ajánlott szakemberhez fordulni.
 
-**20 fölött: súlyos tünetek.** Ez a tünetszint mielőbbi szakmai megbeszélést érdemel, nyugodtan, de ne halogasd.
+**20 vagy több: súlyos tünetek.** Ez a tünetszint mielőbbi szakmai megbeszélést érdemel, nyugodtan, de ne halogasd.
 
 Ha a 9. kérdésre bármi mást jelöltél, mint a „egyáltalán nem”, vagy ha az összpontszámod legalább 20, a kérdőív eredménye mellett támogatás jelenik meg. A 9. tételen megjelölt válasz nem azt jelenti, hogy veszélyben vagy, de komolyan kell venni: Simon és munkatársai 84 418 járóbeteg adatai alapján azt találták, hogy a 9. tételre adott válasz az egy éven belüli öngyilkossági kísérlet kockázatát jelezte; Rossom és munkatársai 297 290 beteg adatán hasonló eredményt kaptak. Ez csoportszintű összefüggés, nem jóslat rólad.
 

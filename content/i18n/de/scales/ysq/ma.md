@@ -41,7 +41,7 @@ Woher der Argwohn stammt, kann der Fragebogen nicht aufdecken; das Folgende sind
 
 [modell] Der Theorie nach können Erfahrungen dorthin führen, in denen wichtige Menschen dich verletzt, gedemütigt, ausgenutzt oder unberechenbar bedroht haben. Auch kann eine Rolle spielen, wenn das Kind miterlebt hat, wie andere verletzt wurden, oder wenn das Umfeld insgesamt nicht sicher war.
 
-[kutatás] Bei Jugendlichen hingen Berichte über Vernachlässigung und die Misstrauensskala mittelstark zusammen (r = 0,41). Die Untersuchung war eine Querschnittsstudie auf Basis von Selbstauskünften, deshalb lässt sich die Richtung nicht bestimmen: Hinter dem Zusammenhang können auch mehrere Faktoren gemeinsam stehen.
+[kutatás] Bei Jugendlichen hingen Berichte über Vernachlässigung und die Misstrauensskala mittelstark zusammen (r = 0,41). Die Daten sind korrelativ, deshalb lässt sich die Richtung nicht bestimmen: Hinter dem Zusammenhang können auch mehrere Faktoren gemeinsam stehen.
 
 [magyarázat] Das Muster kann sich auf mehrere Weisen entwickeln. Ein Kind, das unberechenbar verletzt wurde, kann lernen, dass Argwohn schützt. Ein anderes, das sah, wie andere ausgenutzt wurden, kann ebenfalls vorsichtig werden. Ein Jugendlicher kann nach Mobbing oder Ausgrenzung durch Gleichaltrige anders zu vertrauen beginnen. Im Erwachsenenalter kann ein Verrat, ein Betrug oder eine misshandelnde Beziehung ein zuvor schwaches Muster verstärken. Und es kann auch sein, dass dein Misstrauen nicht aus einem frühen Erlebnis stammt, sondern daraus, dass es in deinem jetzigen Umfeld wirklich wenige verlässliche Menschen gibt.
 

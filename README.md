@@ -25,7 +25,8 @@ node analysis-test.mjs                 # riportok, idősor
 node backup-test.mjs                   # mentés, titkosítás, ütközés
 node v4-test.mjs                       # szabályok, könyv, fejezetek, tudástár
 node tests/crisis-test.mjs             # krízisblokk
-node tests/backup-large-test.mjs       # nagyadatos mentés–visszaállítás
+node tests/backup-large-test.mjs       # nagyadatos mentés–visszaállítás (terapeutatárolóval és próbavisszaállítással)
+node tests/browser-therapist-task-test.mjs  # terapeutamód: feladatfájl, PDF, próbavisszaállítás (Playwright)
 node tests/content-audit-test.mjs      # tartalmi audit logikája
 node tests/verify-sources-test.mjs     # forrásellenőrző logikája
 node bundle.mjs                        # önálló PSYCHE.html (generált, nem commitolt)

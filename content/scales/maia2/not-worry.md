@@ -74,7 +74,7 @@ Az aggódás mögött általában a biztonság és a bizonyosság iránti vágy 
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A három tétel megfordítása után a magasabb szám kisebb aggodalmat jelöl. A sávhatárokat ehhez a felülethez húztuk, klinikai értékként nem idézhetők.
+A három tétel megfordítása után a magasabb szám kisebb aggodalmat jelöl. A sávhatárok helyi megállapodások, nem validált sávok, klinikai értékként nem idézhetők.
 
 **Alacsony (2,0 alatt).** A testi jelek gyakran felzaklatnak, nehezen engeded el őket. **Közepes (2,0–3,5).** Egyes jeleknél nyugodt vagy, másoknál nem; érdemes megfigyelni, melyek a kivételek. **Magas (3,5 fölött).** Többnyire nyugodtan viseled a kellemetlen érzeteket. Ha emellett orvosi tünetet kerülsz, az aggodalom hiánya nem feltétlenül nyugalom.
 

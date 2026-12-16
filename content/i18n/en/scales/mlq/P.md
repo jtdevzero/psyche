@@ -19,7 +19,7 @@ The presence subscale contains five statements, for example "I understand my lif
 
 The MLQ was developed by Steger and colleagues, with two separate dimensions: presence and search. Naghiyaee and colleagues confirmed the two-factor structure in 301 people living with life-threatening illness, and according to the authors the questionnaire is usable there too. In the same study the two subscales were positively related to each other, so they do not have to move in opposite directions.
 
-This Hungarian text is a local translation and has not been studied in a Hungarian sample. The "high" band above 24 is an agreement of the interface, not backed up by a source, so don't treat it as a norm. The scale does not show whether your life objectively has meaning, and it does not measure happiness, religiosity or success. Your answers are more about how right your own path feels to you than about what you think of the big questions.
+This Hungarian text is a local translation and has not been studied in a Hungarian sample. The "high" band above 24 is a local agreement, not a validated band, and no source backs it up, so don't treat it as a norm. The scale does not show whether your life objectively has meaning, and it does not measure happiness, religiosity or success. Your answers are more about how right your own path feels to you than about what you think of the big questions.
 
 ## How it works {d}
 

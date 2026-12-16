@@ -65,7 +65,7 @@ Lärmige Umgebung, Benachrichtigungen, langes Sitzen, Müdigkeit, Streit. Ein au
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die folgenden drei Bereiche sind die eigene Einteilung dieser Seite; ein veröffentlichter Grenzwert steht nicht dahinter, und ungarische Normdaten habe ich nicht gefunden.
+Die folgenden drei Bereiche sind eine lokale Einteilung, keine validierten Bänder; ein veröffentlichter Grenzwert steht nicht dahinter, und ungarische Normdaten habe ich nicht gefunden.
 
 **Niedrig (unter 2,0).** Es fällt dir schwer oder selten, deine Aufmerksamkeit auf deinen Körper zu lenken. Es kann an fehlender Übung liegen, aber auch daran, dass die fraglichen Situationen (Lärm, Schmerz) schwierig sind. **Mittel (2,0–3,5).** In ruhiger Lage geht es, in störender Umgebung ist es schwerer. **Hoch (über 3,5).** Du kannst die Aufmerksamkeit in der Regel auf den Körper lenken und dort bleiben. Wenn zugleich das Bemerken niedrig ist, lohnt es sich zu prüfen, ob die Aufmerksamkeit nicht zu theoretisch ist.
 

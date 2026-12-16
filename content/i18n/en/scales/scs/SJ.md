@@ -126,7 +126,7 @@ The common element: in the short term the verdict eases uncertainty ("at least I
 
 ## Low, medium and high score {d}
 
-Here you read off the average of the two raw answers: from 1 to 5, in half-point steps. The limits of the three ranges (below 2.5; between 2.5 and 3.5; above) come from the division of the whole questionnaire, a local convention of the repo, not a threshold from the literature. With two statements this is very approximate.
+Here you read off the average of the two raw answers: from 1 to 5, in half-point steps. The limits of the three ranges (below 2.5; between 2.5 and 3.5; above) come from the division of the whole questionnaire, a local convention of the app, not a validated band or a threshold from the literature. With two statements this is very approximate.
 
 **Low (sum 2–4, average at most 2).** You rarely answer your mistakes and the traits you do not like with judgment and impatience. It is easier to talk openly about your mistakes, because there is nothing to defend. It may happen that the questionnaire underestimates the harshness if it shows up rather in the body and in silence.
 

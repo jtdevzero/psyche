@@ -19,7 +19,7 @@ Die Subskala Vorhandensein enthält fünf Aussagen, zum Beispiel „Ich verstehe
 
 Den MLQ haben Steger und Kolleginnen und Kollegen entwickelt, mit zwei getrennten Dimensionen: Vorhandensein und Suche. Naghiyaee und Kolleginnen und Kollegen bestätigten die Zweifaktorenstruktur bei 301 Menschen mit lebensbedrohlicher Erkrankung, und nach Ansicht der Autoren ist der Fragebogen auch dort gut einsetzbar. In derselben Untersuchung hingen die beiden Subskalen positiv miteinander zusammen, sie müssen sich also nicht gegenläufig bewegen.
 
-Dieser ungarische Text ist eine lokale Übersetzung und wurde an keiner ungarischen Stichprobe untersucht. Das „hohe“ Band über 24 ist eine Festlegung der Oberfläche, durch keine Quelle gestützt, deshalb betrachte es nicht als Norm. Die Skala zeigt nicht, ob dein Leben objektiv Sinn hat, und sie misst weder Glück noch Religiosität noch Erfolg. Deine Antworten handeln eher davon, wie stimmig sich dein eigener Weg anfühlt, als davon, was du über die großen Fragen denkst.
+Dieser ungarische Text ist eine lokale Übersetzung und wurde an keiner ungarischen Stichprobe untersucht. Das „hohe“ Band über 24 ist eine lokale Vereinbarung, kein validiertes Band, und durch keine Quelle gestützt, deshalb betrachte es nicht als Norm. Die Skala zeigt nicht, ob dein Leben objektiv Sinn hat, und sie misst weder Glück noch Religiosität noch Erfolg. Deine Antworten handeln eher davon, wie stimmig sich dein eigener Weg anfühlt, als davon, was du über die großen Fragen denkst.
 
 ## Wie es funktioniert {d}
 
