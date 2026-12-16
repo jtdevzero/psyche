@@ -9,7 +9,7 @@ import http from 'node:http'
 import {readFile,writeFile,mkdir} from 'node:fs/promises'
 import {readFileSync,existsSync} from 'node:fs'
 import {fileURLToPath} from 'node:url'
-import {PROSE_GROUPS,PROSE_SEP,proseKeep,proseKey,proseFragments as fragments} from '../src/core/i18n-prose.mjs'
+import {PROSE_GROUPS,proseUnits,proseKeep,proseKey,proseFragments as fragments} from '../src/core/i18n-prose.mjs'
 import {GROUPS} from './i18n-prose-sources.mjs'
 const root=fileURLToPath(new URL('..',import.meta.url))
 const check=process.argv.includes('--check')
@@ -32,8 +32,9 @@ const grab=()=>page.evaluate(()=>{
  while(w.nextNode()){const n=w.currentNode;if(skip.has(n.parentElement?.tagName)||n.parentElement?.closest('[data-no-i18n], #md10 > section > p:not(.layer10), #md10 li, #md10 blockquote, #md10 h2, #md10 h3, #md10 h4'))continue;const t=n.nodeValue.replace(/\s+/g,' ').trim();if(t)out.push(t)}
  for(const e of document.querySelectorAll('[placeholder],[aria-label],[title],[alt]'))for(const a of ['placeholder','aria-label','title','alt']){const v=e.getAttribute(a);if(v&&v.trim())out.push(v.replace(/\s+/g,' ').trim())}
  return out})
-// a felületi szótár már lefedi (egészében vagy összetett címkeként a részeivel)
-const covered=t=>t in ui||(PROSE_SEP.test(t)&&t.split(PROSE_SEP).filter((_,i)=>i%2===0).every(p=>!proseKeep(p)||p in ui||proseKey(p) in ui))
+// a felületi szótár már lefedi (egészében vagy minta alakban)
+const has=t=>t in ui||proseKey(t) in ui
+const covered=t=>has(t)
 const claimed=new Set()
 let bad=0
 for(const g of PROSE_GROUPS){
@@ -42,7 +43,7 @@ for(const g of PROSE_GROUPS){
  for(const r of GROUPS[g].routes){
   try{await page.goto(url+'#'+r);await page.waitForTimeout(450);for(const t of await grab())seen.add(t)}catch(e){console.log('kihagyva',r,e.message.slice(0,60))}
  }
- const list=[...new Set([...seen].map(proseKey))].filter(t=>!covered(t)&&!claimed.has(t)&&proseKeep(t)).sort()
+ const list=[...new Set([...seen].flatMap(t=>proseUnits(t,has)).map(proseKey))].filter(t=>!covered(t)&&!claimed.has(t)&&proseKeep(t)).sort()
  list.forEach(t=>claimed.add(t))
  const text=JSON.stringify(Object.fromEntries(list.map(k=>[k,k])),null,1)+'\n'
  const f=new URL(`../content/i18n/hu/prose/${g}.json`,import.meta.url)

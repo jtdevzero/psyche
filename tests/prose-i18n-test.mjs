@@ -2,12 +2,13 @@
 import assert from 'node:assert/strict'
 import {readFileSync,existsSync} from 'node:fs'
 import {spawnSync} from 'node:child_process'
-import {PROSE_GROUPS,PROSE_SEP,proseKeep,proseKey} from '../src/core/i18n-prose.mjs'
+import {PROSE_GROUPS,proseUnits,proseKeep,proseKey} from '../src/core/i18n-prose.mjs'
 import {makeTranslator} from '../src/core/i18n-dom.mjs'
 import {GROUPS} from '../tools/i18n-prose-sources.mjs'
 const read=p=>JSON.parse(readFileSync(new URL('../content/i18n/'+p,import.meta.url),'utf8'))
 const ui=read('hu/ui.json')
-const covered=t=>t in ui||(PROSE_SEP.test(t)&&t.split(PROSE_SEP).filter((_,i)=>i%2===0).every(p=>!proseKeep(p)||p in ui||proseKey(p) in ui))
+const has=t=>t in ui||proseKey(t) in ui
+const covered=has
 // a magyar forrásfájlok: kulcs = érték; az adat-eredetű szövegek mind benne vannak (a futó oldalról gyűjtöttekhez: node tools/i18n-extract-prose.mjs --check)
 let strings=0
 const allHu=new Set(PROSE_GROUPS.flatMap(g=>Object.keys(read(`hu/prose/${g}.json`))))
@@ -17,7 +18,7 @@ for(const g of PROSE_GROUPS){
   for(const [k,v] of Object.entries(hu))assert.equal(k,v,g+': a magyar forrásban a kulcs és az érték egyezik')
   for(const l of ['en','de'])assert.ok(existsSync(new URL(`../content/i18n/${l}/prose/${g}.json`,import.meta.url)),`${l}/prose/${g}.json hiányzik`)
   const missing=[]
-  for(const d of GROUPS[g].data)for(const t of await d()){const k=proseKey(t);if(!covered(k)&&proseKeep(k)&&!allHu.has(k))missing.push(k.slice(0,70))}
+  for(const d of GROUPS[g].data)for(const t of await d())for(const k of proseUnits(t,has).map(proseKey)){if(!covered(k)&&proseKeep(k)&&!allHu.has(k))missing.push(k.slice(0,70))}
   assert.deepEqual(missing.slice(0,5),[],`${g}: ${missing.length} szöveg hiányzik a magyar forrásból, futtasd: node tools/i18n-extract-prose.mjs`)
   strings+=Object.keys(hu).length
 }

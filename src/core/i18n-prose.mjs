@@ -13,4 +13,6 @@ export function proseFragments(s,split=/\n/){
   return String(s).split(split).map(x=>x.replace(/\s+/g,' ').trim()).filter(Boolean)
 }
 // rövid, számot tartalmazó szöveg mintaalakja: a számok helyére {n} kerül
-export const proseKey=t=>/\d/.test(t)&&t.length<=90&&/\p{L}{3,}/u.test(t.replace(/\d+/g,''))?t.replace(/\d+/g,'{n}'):t
+export const proseKey=t=>/\d/.test(t)&&(t.length<=90||/^\d+ \/ \d+ /.test(t))&&/\p{L}{3,}/u.test(t.replace(/\d+/g,''))?t.replace(/\d+/g,'{n}'):t
+// Összetett címke ("A × B · hiányzó mérés") fordítási egységei: a fordító egészében nem találja, a részeit külön fordítja.
+export const proseUnits=(t,has)=>has(t)||!PROSE_SEP.test(t)?[t]:t.split(PROSE_SEP).filter((_,i)=>i%2===0).map(proseKey).filter(Boolean)
