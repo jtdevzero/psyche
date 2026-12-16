@@ -73148,7 +73148,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "Dóra und Gábor sind redaktionell gestaltete, erfundene Figuren; deine Lage kann sich von ihrer unterscheiden."
+      "t": "Dóra, Gábor und Lilla sind redaktionell gestaltete, erfundene Figuren; deine Lage kann sich von ihrer unterscheiden."
      },
      {
       "k": "h3",
@@ -73225,8 +73225,45 @@ export const chaptersL={
       "layer": "kérdés"
      },
      {
+      "k": "h3",
+      "t": "Lilla, 41, Mutter von zwei Kindern"
+     },
+     {
       "k": "p",
-      "t": "**Die zwei Wege.** Dóra sammelte ihre eigenen Entscheidungen, Gábor suchte eine neue Tätigkeit; beide lernten durch Handeln etwas über sich."
+      "t": "Lillas Mittelwert ist niedriger. Neben den Kindern weiß sie immer weniger, was ihr gehört."
+     },
+     {
+      "k": "p",
+      "t": "Bei Lilla füllen die Rollen den Tag, für eigene Wünsche bleibt kaum Platz.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Ihre Freundin fragt:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Was würdest du tun, wenn du einen freien Nachmittag hättest?“",
+       "„Keine Ahnung. Daran habe ich lange nicht gedacht.“"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Lilla nimmt sich einmal pro Woche eine halbe Stunde, um etwas auszuprobieren, das sie früher interessiert hat."
+     },
+     {
+      "k": "p",
+      "t": "Worauf achten? Viele Rollen können die eigenen Wünsche verdrängen; das heißt nicht, dass es sie nicht gibt."
+     },
+     {
+      "k": "p",
+      "t": "Was hat dich früher interessiert, das du dir seither nicht mehr erlaubt hast?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "p",
+      "t": "**Die drei Wege.** Dóra sammelte ihre eigenen Entscheidungen, Gábor suchte eine neue Tätigkeit, Lilla griff ein lange vergessenes Interesse wieder auf; alle drei lernten durch Handeln etwas über sich."
      }
     ]
    },

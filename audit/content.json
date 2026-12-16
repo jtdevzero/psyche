@@ -24,7 +24,7 @@
    "C": {
     "scales": 34,
     "meetMinimum": 34,
-    "avgDeep": 1458,
+    "avgDeep": 1461,
     "avgShort": 110,
     "avgDetailed": 648,
     "avgShared": 7.5
@@ -32,8 +32,8 @@
   },
   "ready": 0,
   "sharedPctSite": 7.7,
-  "totalWords": 493412,
-  "uniqueWords": 461269,
+  "totalWords": 493498,
+  "uniqueWords": 461340,
   "sectionsFull": 249,
   "reviewed": 0
  },
@@ -10220,10 +10220,10 @@
     "deep": 1674,
     "essay": 0,
     "total": 1674,
-    "unique": 1604,
+    "unique": 1599,
     "readMinutes": 9
    },
-   "sharedPct": 6.7,
+   "sharedPct": 7,
    "sections": {
     "found": 15,
     "of": 15
@@ -11518,18 +11518,18 @@
    "words": {
     "short": 90,
     "detailed": 590,
-    "deep": 1283,
+    "deep": 1369,
     "essay": 0,
-    "total": 1283,
-    "unique": 1221,
+    "total": 1369,
+    "unique": 1297,
     "readMinutes": 7
    },
-   "sharedPct": 6.3,
+   "sharedPct": 6.6,
    "sections": {
     "found": 15,
     "of": 15
    },
-   "cases": 2,
+   "cases": 3,
    "exercises": 4,
    "sources": 7,
    "sourceStatus": "nem ellenőrzött",
@@ -11550,7 +11550,7 @@
     "detailed": true,
     "deep": null
    },
-   "updated": "2026-12-14",
+   "updated": "2026-12-16",
    "sourceKeys": [
     "campbell1996",
     "lodismith2010",

@@ -106,7 +106,7 @@ Es steht kein veröffentlichter, überprüfter Grenzwert zur Verfügung, daher g
 
 ## Fälle
 
-Dóra und Gábor sind redaktionell gestaltete, erfundene Figuren; deine Lage kann sich von ihrer unterscheiden.
+Dóra, Gábor und Lilla sind redaktionell gestaltete, erfundene Figuren; deine Lage kann sich von ihrer unterscheiden.
 
 ### Dóra, 24, frisch graduiert
 
@@ -142,7 +142,24 @@ Worauf achten? In Zeiten des Rollenwechsels ordnet sich das Selbstkonzept neu; U
 
 [kérdés] Was bliebe, wenn man dir alle deine Titel nähme?
 
-**Die zwei Wege.** Dóra sammelte ihre eigenen Entscheidungen, Gábor suchte eine neue Tätigkeit; beide lernten durch Handeln etwas über sich.
+### Lilla, 41, Mutter von zwei Kindern
+
+Lillas Mittelwert ist niedriger. Neben den Kindern weiß sie immer weniger, was ihr gehört.
+
+[példa] Bei Lilla füllen die Rollen den Tag, für eigene Wünsche bleibt kaum Platz.
+
+Ihre Freundin fragt:
+
+> „Was würdest du tun, wenn du einen freien Nachmittag hättest?“
+> „Keine Ahnung. Daran habe ich lange nicht gedacht.“
+
+Lilla nimmt sich einmal pro Woche eine halbe Stunde, um etwas auszuprobieren, das sie früher interessiert hat.
+
+Worauf achten? Viele Rollen können die eigenen Wünsche verdrängen; das heißt nicht, dass es sie nicht gibt.
+
+[kérdés] Was hat dich früher interessiert, das du dir seither nicht mehr erlaubt hast?
+
+**Die drei Wege.** Dóra sammelte ihre eigenen Entscheidungen, Gábor suchte eine neue Tätigkeit, Lilla griff ein lange vergessenes Interesse wieder auf; alle drei lernten durch Handeln etwas über sich.
 
 ## Kommunikationsbeispiele
 

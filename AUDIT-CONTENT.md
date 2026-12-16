@@ -19,15 +19,15 @@
 | „Kész” státuszú fejezet | 0 |
 | Mind a 15 szakaszt tartalmazó fejezet | 249 |
 | Lektorált fejezet (belső vagy szakpszichológus) | 0 |
-| Szószám összesen (egyedi bekezdésekkel) | 493 412 |
-| Ebből nem közös szöveg | 461 269 |
+| Szószám összesen (egyedi bekezdésekkel) | 493 498 |
+| Ebből nem közös szöveg | 461 340 |
 | Közös szöveg aránya az egész oldalon | 7.7% |
 
 | Szint | Skála | Minimumot teljesít | Átl. Röviden | Átl. Részletesen | Átl. Mélyebben | Átl. közös szöveg |
 |---|---:|---:|---:|---:|---:|---:|
 | A (min. 150 / 900 / 3000) | 55 | 55 | 173 | 1256 | 3276 | 7.9% |
 | B (min. 120 / 500 / 1200) | 160 | 160 | 132 | 779 | 1648 | 7.5% |
-| C (min. 80 / 300 / –) | 34 | 34 | 110 | 648 | 1458 | 7.5% |
+| C (min. 80 / 300 / –) | 34 | 34 | 110 | 648 | 1461 | 7.5% |
 
 ## Források
 
@@ -215,7 +215,7 @@ Forrásjegyzék: 681 forrás, ebből ellenőrzött: 681. A forrásellenőrzés l
 | Kimerültség (`pulse.cbiP`) | Havi állapotfelmérés | C | mintafejezet | nincs | 129 | 579 | 1404 | 8 | 1310 | 7.7 | 15/15 | 3 | 4 | 7 | igen | 2026-12-15 |
 | Magányosság (`pulse.ucla`) | Havi állapotfelmérés | C | mintafejezet | nincs | 109 | 524 | 1179 | 6 | 1126 | 6.1 | 15/15 | 3 | 4 | 8 | igen | 2026-12-15 |
 | Alvás (`pulse.sleep`) | Havi állapotfelmérés | C | mintafejezet | nincs | 103 | 518 | 1172 | 6 | 1133 | 5.2 | 15/15 | 3 | 4 | 5 | igen | 2026-12-15 |
-| Jóllét (WHO-5) (`who5.total`) | WHO-5 | C | mintafejezet | nincs | 104 | 684 | 1674 | 9 | 1604 | 6.7 | 15/15 | 3 | 4 | 5 | igen | 2026-12-16 |
+| Jóllét (WHO-5) (`who5.total`) | WHO-5 | C | mintafejezet | nincs | 104 | 684 | 1674 | 9 | 1599 | 7 | 15/15 | 3 | 4 | 5 | igen | 2026-12-16 |
 | Észlelt stressz (PSS-10) (`pss.total`) | PSS-10 | C | mintafejezet | nincs | 80 | 528 | 954 | 5 | 890 | 8.8 | 15/15 | 3 | 4 | 7 | igen | 2026-12-15 |
 | Tehetetlenség-érzés (`pss.H`) | PSS-10 | B | mintafejezet | nincs | 136 | 817 | 1508 | 8 | 1402 | 9 | 15/15 | 3 | 4 | 10 | igen | 2026-12-16 |
 | Megküzdési bizalom hiánya (`pss.E`) | PSS-10 | B | mintafejezet | nincs | 136 | 753 | 1462 | 8 | 1370 | 7.6 | 15/15 | 3 | 4 | 10 | igen | 2026-12-15 |
@@ -238,7 +238,7 @@ Forrásjegyzék: 681 forrás, ebből ellenőrzött: 681. A forrásellenőrzés l
 | Erőfeszítés kitartása (`grit.PE`) | Grit-S | B | mintafejezet | nincs | 142 | 706 | 1437 | 8 | 1356 | 7.2 | 15/15 | 3 | 4 | 8 | igen | 2026-12-15 |
 | Magas mérce (`saps.S`) | SAPS | B | mintafejezet | nincs | 127 | 750 | 1356 | 7 | 1248 | 8.6 | 15/15 | 3 | 4 | 7 | igen | 2026-12-15 |
 | Diszkrepancia (soha nem elég) (`saps.D`) | SAPS | B | mintafejezet | nincs | 136 | 792 | 1426 | 8 | 1335 | 7.9 | 15/15 | 3 | 4 | 7 | igen | 2026-12-15 |
-| Énkép-tisztaság (SCCS) (`sccs.total`) | SCCS | C | mintafejezet | nincs | 90 | 590 | 1283 | 7 | 1221 | 6.3 | 15/15 | 2 | 4 | 7 | igen | 2026-12-14 |
+| Énkép-tisztaság (SCCS) (`sccs.total`) | SCCS | C | mintafejezet | nincs | 90 | 590 | 1369 | 7 | 1297 | 6.6 | 15/15 | 3 | 4 | 7 | igen | 2026-12-16 |
 | Élettel való elégedettség (SWLS) (`swls.total`) | SWLS | C | mintafejezet | nincs | 83 | 535 | 1231 | 7 | 1130 | 9.2 | 15/15 | 3 | 4 | 3 | igen | 2026-12-15 |
 | Optimizmus (LOT-R) (`lotr.total`) | LOT-R | C | mintafejezet | nincs | 139 | 736 | 1743 | 9 | 1638 | 7.8 | 15/15 | 3 | 4 | 3 | igen | 2026-12-16 |
 | Hála (GQ-6) (`gq6.total`) | GQ-6 | C | mintafejezet | nincs | 127 | 1018 | 2170 | 11 | 1992 | 9 | 15/15 | 3 | 4 | 5 | igen | 2026-12-16 |

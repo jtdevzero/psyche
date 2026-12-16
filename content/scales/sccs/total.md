@@ -113,7 +113,7 @@ Publikált, ellenőrzött határérték nem áll rendelkezésre, ezért itt ninc
 
 ## Esetek
 
-Dóra és Gábor szerkesztett, fiktív szereplők; a te helyzeted eltérhet tőlük.
+Dóra, Gábor és Lilla szerkesztett, fiktív szereplők; a te helyzeted eltérhet tőlük.
 
 ### Dóra, 24 éves, friss diplomás
 
@@ -149,7 +149,24 @@ Mire figyelj? A szerepváltás idején az énkép újrarendeződik; a bizonytala
 
 [kérdés] Mi maradna, ha az összes címedet elvennék?
 
-**A két út.** Dóra a saját döntéseit gyűjtötte, Gábor új tevékenységet keresett; mindketten a cselekvésből tanultak magukról.
+### Lilla, 41 éves, kétgyermekes anya
+
+Lilla átlaga alacsonyabb. A gyerekek mellett egyre kevésbé tudja, mi az, ami az övé.
+
+[példa] Lillánál a szerepek kitöltik a napot, saját vágyra alig marad hely.
+
+A barátnője kérdezi:
+
+> „Mit csinálnál, ha egy szabad délutánod lenne?”
+> „Fogalmam sincs. Rég nem gondoltam rá.”
+
+Lilla hetente egyszer fél órát szán arra, hogy kipróbáljon valamit, ami régen érdekelte.
+
+Mire figyelj? A sok szerep elnyomhatja a saját vágyakat; ez nem jelenti azt, hogy nincsenek.
+
+[kérdés] Mi érdekelt régen, amit azóta nem engedtél meg magadnak?
+
+**A három út.** Dóra a saját döntéseit gyűjtötte, Gábor új tevékenységet keresett, Lilla a rég elfeledett érdeklődést vette elő; mindhárman a cselekvésből tanultak magukról.
 
 ## Kommunikációs példák
 

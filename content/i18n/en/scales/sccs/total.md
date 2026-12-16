@@ -106,7 +106,7 @@ No published, verified cut-off is available, so there is no “low” or “high
 
 ## Cases
 
-Dóra and Gábor are edited, fictional characters; your situation may differ from theirs.
+Dóra, Gábor and Lilla are edited, fictional characters; your situation may differ from theirs.
 
 ### Dóra, 24, recent graduate
 
@@ -142,7 +142,24 @@ What to look out for? In a time of role change the self-concept rearranges itsel
 
 [kérdés] What would remain if all your titles were taken away?
 
-**The two paths.** Dóra collected her own decisions, Gábor looked for a new activity; both learned about themselves from acting.
+### Lilla, 41, mother of two
+
+Lilla's mean is lower. With the children, she knows less and less what is hers.
+
+[példa] For Lilla, the roles fill the day, and there is hardly room left for wishes of her own.
+
+Her friend asks:
+
+> “What would you do if you had a free afternoon?”
+> “I have no idea. I haven't thought about it in a long time.”
+
+Once a week Lilla sets aside half an hour to try something that used to interest her.
+
+What to look out for? Many roles can crowd out your own wishes; that does not mean they are not there.
+
+[kérdés] What used to interest you that you have not allowed yourself since?
+
+**The three paths.** Dóra collected her own decisions, Gábor looked for a new activity, Lilla took up a long-forgotten interest; all three learned about themselves from acting.
 
 ## Communication examples
 

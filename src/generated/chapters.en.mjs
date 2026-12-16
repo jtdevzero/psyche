@@ -73148,7 +73148,7 @@ export const chaptersL={
     "blocks": [
      {
       "k": "p",
-      "t": "Dóra and Gábor are edited, fictional characters; your situation may differ from theirs."
+      "t": "Dóra, Gábor and Lilla are edited, fictional characters; your situation may differ from theirs."
      },
      {
       "k": "h3",
@@ -73225,8 +73225,45 @@ export const chaptersL={
       "layer": "kérdés"
      },
      {
+      "k": "h3",
+      "t": "Lilla, 41, mother of two"
+     },
+     {
       "k": "p",
-      "t": "**The two paths.** Dóra collected her own decisions, Gábor looked for a new activity; both learned about themselves from acting."
+      "t": "Lilla's mean is lower. With the children, she knows less and less what is hers."
+     },
+     {
+      "k": "p",
+      "t": "For Lilla, the roles fill the day, and there is hardly room left for wishes of her own.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "Her friend asks:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "“What would you do if you had a free afternoon?”",
+       "“I have no idea. I haven't thought about it in a long time.”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Once a week Lilla sets aside half an hour to try something that used to interest her."
+     },
+     {
+      "k": "p",
+      "t": "What to look out for? Many roles can crowd out your own wishes; that does not mean they are not there."
+     },
+     {
+      "k": "p",
+      "t": "What used to interest you that you have not allowed yourself since?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "p",
+      "t": "**The three paths.** Dóra collected her own decisions, Gábor looked for a new activity, Lilla took up a long-forgotten interest; all three learned about themselves from acting."
      }
     ]
    },

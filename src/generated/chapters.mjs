@@ -1,5 +1,5 @@
 // GENERÁLT FÁJL – ne szerkeszd. Forrás: content/scales/**/*.md. Generálja: node tools/build-index.mjs
-export const chapterVersion="e9ee1aee253b"
+export const chapterVersion="bf776c9a9ad3"
 export const chapters={
  "apo.A": {
   "id": "apo.A",
@@ -79334,7 +79334,7 @@ export const chapters={
     "blocks": [
      {
       "k": "p",
-      "t": "Dóra és Gábor szerkesztett, fiktív szereplők; a te helyzeted eltérhet tőlük."
+      "t": "Dóra, Gábor és Lilla szerkesztett, fiktív szereplők; a te helyzeted eltérhet tőlük."
      },
      {
       "k": "h3",
@@ -79411,11 +79411,48 @@ export const chapters={
       "layer": "kérdés"
      },
      {
+      "k": "h3",
+      "t": "Lilla, 41 éves, kétgyermekes anya"
+     },
+     {
       "k": "p",
-      "t": "**A két út.** Dóra a saját döntéseit gyűjtötte, Gábor új tevékenységet keresett; mindketten a cselekvésből tanultak magukról."
+      "t": "Lilla átlaga alacsonyabb. A gyerekek mellett egyre kevésbé tudja, mi az, ami az övé."
+     },
+     {
+      "k": "p",
+      "t": "Lillánál a szerepek kitöltik a napot, saját vágyra alig marad hely.",
+      "layer": "példa"
+     },
+     {
+      "k": "p",
+      "t": "A barátnője kérdezi:"
+     },
+     {
+      "k": "q",
+      "lines": [
+       "„Mit csinálnál, ha egy szabad délutánod lenne?”",
+       "„Fogalmam sincs. Rég nem gondoltam rá.”"
+      ]
+     },
+     {
+      "k": "p",
+      "t": "Lilla hetente egyszer fél órát szán arra, hogy kipróbáljon valamit, ami régen érdekelte."
+     },
+     {
+      "k": "p",
+      "t": "Mire figyelj? A sok szerep elnyomhatja a saját vágyakat; ez nem jelenti azt, hogy nincsenek."
+     },
+     {
+      "k": "p",
+      "t": "Mi érdekelt régen, amit azóta nem engedtél meg magadnak?",
+      "layer": "kérdés"
+     },
+     {
+      "k": "p",
+      "t": "**A három út.** Dóra a saját döntéseit gyűjtötte, Gábor új tevékenységet keresett, Lilla a rég elfeledett érdeklődést vette elő; mindhárman a cselekvésből tanultak magukról."
      }
     ],
-    "words": 186
+    "words": 277
    },
    {
     "h": "Kommunikációs példák",
