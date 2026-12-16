@@ -48,7 +48,7 @@ for(const f of readdirSync(tdir))for(const [k,v] of Object.entries(JSON.parse(re
   testTexts.add(pat(norm(v)));testTexts.add(pat(norm(v.replace(/<[^>]+>/g,' ').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&'))))}
 const isTest=t=>{
   const u=t.replace(/^\{n\}\.\s*(?=.{40}|.*[.?!:]$)/,'').replace(/^\{n\} · (?=.{12})/,'').replace(/\s*·\s*(Módosítás)?$/,'')
-  return testTexts.has(t)||testTexts.has(u)||(u.includes(': ')&&testTexts.has(u.slice(u.lastIndexOf(': ')+2)))
+  return testTexts.has(t)||testTexts.has(u)||(u.includes(': ')&&!u.includes(' · ')&&testTexts.has(u.slice(u.lastIndexOf(': ')+2)))
 }
 const list=[...new Set([...seen.keys()].map(pat))].filter(t=>/\p{L}{2,}/u.test(t)&&hu.test(t.replace(/\{n\}/g,''))&&!uiKeys.has(t)&&!isTest(t)).sort()
 writeFileSync(new URL('../content/i18n/hu/results.json',import.meta.url),JSON.stringify(Object.fromEntries(list.map(k=>[k,k])),null,1)+'\n')
