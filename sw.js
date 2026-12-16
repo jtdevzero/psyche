@@ -1,4 +1,4 @@
-const cacheName='psyche-static-9c4e72f086ca'
+const cacheName='psyche-static-18d2734f6f88'
 const assets=[
   "./",
   "./index.html",

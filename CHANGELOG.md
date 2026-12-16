@@ -2,6 +2,15 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.22 – Többnyelvűség: angol és német (2026-12-16)
+
+- **Kérdőívek:** 59/59 teszt szövege angolul és németül (2993 szöveg/nyelv), a pontozás azonos (118 egyezésvizsgálat).
+- **Felület:** 2174 szöveges kulcs nyelvenként, nyelvválasztó a Beállításokban; a nyelv csak kifejezett választásra vált, hiányzó szövegnél magyar a tartalék.
+- **Fejezetek:** 58/248 fejezet angolul és németül (szerkezet- és szintjelölés-egyezés a build-ben ellenőrzött); a többi magyarul jelenik meg, a fordítás folytatódik.
+- **Nem fordított:** eredményszövegek, tudástár, esszék, országonkénti krízisblokk; az önálló PSYCHE.html magyar marad.
+- **Nem ellenőrzött:** anyanyelvi szakmai átnézés, német sématerápiás szakszavak, nemsemleges alakok.
+- **Tesztek:** `tests/i18n-test.mjs`, `tools/i18n-check.mjs --strict`, `tests/browser-i18n-test.mjs`.
+
 ## 10.17 – Minőségkapu (2026-12-15)
 
 - **Tartalom:** 60+ fejezet keret- és záró szövegei átírva; a közös szöveg minden fejezetnél 10% alatt van (legmagasabb 9,6%, oldalszinten 7,7%), a szint-minimum 248/248.

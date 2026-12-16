@@ -6,7 +6,15 @@ const domNorm=s=>s.replace(/\s+/g,' ').trim()
 export function makeTranslator(dict){
   const map=new Map(Object.entries(dict).map(([k,v])=>[domNorm(k),v]))
   const stats={hit:0,miss:0}
-  const tr=s=>{const v=map.get(domNorm(s));return v&&typeof v==='string'?v:null}
+  // minták: a szám helyére {n} kerül (pl. "{n} szó · kb. {n} perc olvasás"); a számok sorrendben visszakerülnek
+  const tr=s=>{
+    const t=domNorm(s),v=map.get(t)
+    if(v&&typeof v==='string')return v
+    if(!/\d/.test(t))return null
+    const nums=[];const key=t.replace(/\d+/g,m=>{nums.push(m);return '{n}'})
+    const pv=map.get(key);if(typeof pv!=='string')return null
+    let i=0;return pv.replace(/\{n\}/g,()=>nums[i++]??'')
+  }
   function node(n){
     if(n.nodeType===3){
       const p=n.parentElement;if(!p||DOM_SKIP.has(p.tagName)||p.closest('[data-no-i18n]'))return
