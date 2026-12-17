@@ -12,9 +12,9 @@ updated: 2026-12-15
 
 ## Röviden {r}
 
-[példa] Egy hosszú hét után a párod hazaér, és csak annyit mond: „Elintéztem a papírokat.” Te pedig, mielőtt a kabátját levenné, azt gondolod: „végre”, és inkább megkérdezed, miért nem előbb. A másik mondat viszont, amelyik azt mondaná: „ez rendes volt tőled”, valahol félúton elakad.
+[példa] Egy hosszú hét után a párod hazaér, és csak annyit mond: „Elintéztem a papírokat.” Te pedig, mielőtt a kabátját levenné, azt gondolod: „végre”, és inkább megkérdezed, miért nem előbb. Az viszont, hogy „ez rendes volt tőled”, valahol félúton elakad.
 
-[modell] A megbecsülés és csodálat Gottman szerint a kapcsolat „jóindulatú alapszíne”: ahogy a párodra gondolsz, milyen dolgokat látsz benne értéknek, mennyire emlékszel a kezdetekre, és mennyire mondod is ki ezeket. A kérdőívben öt állítás kérdez rá, 1-től 5-ig pontozva; magasabb átlag erősebb megbecsülést jelent.
+[modell] A megbecsülés és csodálat a kapcsolat jóindulatú alapszíne (ez a fejezet megfogalmazása; a párkutatásban nagyjából a pozitív érzelmi felülírás, angolul positive sentiment override fogalma áll hozzá közel): ahogy a párodra gondolsz, milyen dolgokat látsz benne értéknek, mennyire emlékszel a kezdetekre, és mennyire mondod is ki ezeket. A kérdőívben öt állítás kérdez rá, 1-től 5-ig pontozva; magasabb átlag erősebb megbecsülést jelent.
 
 [magyarázat] A megbecsülés nem a boldogság másik neve, és nem is a „rózsaszín szemüveg”. Olyan kis mondatokból áll, amelyek elmondják a másiknak, hogy észrevették. Ha ez kihagy, a kapcsolat fokozatosan hideggé válhat, még akkor is, ha semmi rossz nem történt.
 
@@ -26,7 +26,11 @@ Az öt tétel egy része gondolat (könnyen fel tudom idézni, mit csodálok; b�
 
 A válaszok önjellemzések, ezért a hangulatod erősen befolyásolja őket. Egy vita utáni este a csodálat nehezebben idézhető fel, mint egy jó hétvége után. Az is lehet, hogy valaki valóban becsül, de nem szokta kimondani, és így alacsonyra pontoz a „kifejezem” tételnél.
 
-Az öt mondat saját fogalmazás a modell alapján, így a Gottman Intézet hivatalos kérdőívével nem azonos, mérési adatot pedig nem találtam róla. A szerelmet, a vonzalmat és a hűséget nem érinti, és a párod valódi érzéseit sem: kizárólag a te szemszögedet mutatja. Alacsony szám mellett is lehet szeretet.
+Az öt mondat saját fogalmazás a modell alapján, így a Gottman Intézet hivatalos kérdőívével nem azonos, mérési adatot pedig nem találtam róla.
+
+A hivatkozott vizsgálatok amerikai kutatócsoporttól származnak, és újházas vagy házas párokon készültek. Az absztraktok nem írják le, hogy azonos nemű, nem házas vagy hosszú, évtizedes kapcsolatok szerepeltek volna bennük, ezért ezekre az eredmények érvényessége nem ismert. Ha ilyen kapcsolatban élsz, a tételeket attól még kitöltheted, de a kutatási számokat ne vedd rád.
+
+A szerelmet, a vonzalmat és a hűséget nem érinti, és a párod valódi érzéseit sem: kizárólag a te szemszögedet mutatja. Alacsony szám mellett is lehet szeretet.
 
 ## Hogyan működik {d}
 
@@ -36,15 +40,17 @@ Megtartása aktív feladat. A csodálat nem magától marad fenn: a figyelem azt
 
 [kutatás] Amikor újházas párokat arra kértek, meséljenek a közös múltjukról, az interjú alapján kirajzolódó észlelt kötelék a közlemény szerint a későbbi házassági sorssal függött össze (Carrère és mtsai 2000; 95 pár). A szerzők szerint a kapcsolatról alkotott kép szelektív figyelemhez is köthető.
 
-[kutatás] Egy másik munkában a vita utáni kellemes beszélgetést is lekódolták: az érzelmi adatokból a közlemény szerint 92,7%-os pontossággal lehetett jelezni a négy év alatti válást, a vita adataiból 82,6%-ossal (Gottman és Levenson 1999).
+[kutatás] Egy másik munkában a vitát követő, kellemes beszélgetést is lekódolták: a négyéves követés során a válást az érzelmi viselkedés alapján a vitabeszélgetésből 82,6%-os, a vita utáni kellemes beszélgetésből 92,7%-os pontossággal tudták besorolni (Gottman és Levenson 1999). Az absztrakt nem írja le, hogy ez új mintán is igazolódott-e, ezért ez a besorolás pontossága, nem a te kapcsolatodra szóló jóslat.
 
-[magyarázat] Mindkét eredmény azt sugallja, hogy a jó pillanatok és a kapcsolatról szóló mondatok összefüggnek a kapcsolat további sorsával. A minták amerikai, házas párokra vonatkoznak, magadra nem alkalmazhatod őket jóslatként.
+[kutatás] Carrère és Gottman (1999) 124 újházas párnál a vitabeszélgetés első három percének érzelmi kódolása alapján hatéves követés alatt jelezni tudták a kimenetelt, Driver és Gottman (2004) pedig 49 újházas párnál megfigyelte, hogy a hétköznapi vacsora közbeni játékosság és lelkesedés a későbbi vitában megjelenő humorral és gyengédséggel függött össze. Ez megfigyeléses, korrelációs vizsgálat, az irányt nem bizonyítja.
+
+[magyarázat] Ezek az eredmények arra utalnak, hogy a jó pillanatok és a kapcsolatról szóló mondatok összefüggnek a kapcsolat további sorsával. A minták amerikai, házas párokra vonatkoznak, magadra nem alkalmazhatod őket jóslatként.
 
 ## Honnan alakulhat ki {d}
 
 [modell] Az egyik útvonal a kapcsolat kezdete: a megismerkedés szakaszában természetes a csodálat. A kérdés, hogy az idő múlásával mi marad belőle.
 
-[magyarázat] A második a hétköznapi elismerések szokása. Aki otthon azt látta, hogy a felnőttek kimondták egymásnak, mit becsülnek, könnyebben teszi ugyanezt. Aki ritkán hallott ilyet, talán kínosnak érzi.
+[magyarázat] A második a hétköznapi elismerések szokása. Aki otthon azt látta, hogy a felnőttek kimondták egymásnak, mit becsülnek, könnyebb lehet neki ugyanezt tennie. Aki ritkán hallott ilyet, talán kínosnak érzi.
 
 [modell] A harmadik a figyelem iránya. Terhelt időszakban (gyerek, pénz, munka) a figyelem a problémákra áll rá, és a másik erényei háttérbe szorulnak.
 
@@ -125,7 +131,7 @@ Három kényelmi tartományt jelöltünk (2,5 alatt, 2,5-től 3,4-ig, 3,5-től),
 
 ## Esetek
 
-Judit, Szabolcs és Réka kitalált szereplők.
+Judit, Eszter és Réka kitalált szereplők.
 
 ### Judit, 36 éves, informatikus
 
@@ -142,16 +148,16 @@ Mit érdemes megfigyelni? A kimondás a kapcsolatot, nem az érzést építi.
 
 [kérdés] Mit tartasz természetesnek a párodban, amit valójában nem az?
 
-### Szabolcs, 48 éves, kőműves
+### Eszter, 48 éves, építésvezető
 
-Szabolcs átlaga 3,9, őszinte a csodálatában, és a „kifejezem” tételnél mégis 2-est ad. A felesége, Anikó azt mondja: „sosem mondod ki”.
+Eszter átlaga 3,9, őszinte a csodálatában, és a „kifejezem” tételnél mégis 2-est ad. A férje, Gábor azt mondja: „sosem mondod ki”.
 
-[példa] Szabolcs szerint a tettei beszélnek: megjavít, hazahoz, elintéz.
+[példa] Eszter szerint a tettei beszélnek: megjavítja, hazahozza, elintézi. Ez csak egy minta: a szerepek bárkinél felcserélődhetnek.
 
 > „Szeretném, ha egyszer kimondanád, hogy büszke vagy rám.”
 > „Hát az látszik, nem?”
 
-Szabolcs vacsora közben ki tud mondani egy mondatot: „Büszke vagyok, hogy végigcsináltad a vizsgát.” Anikó elsírja magát.
+Eszter vacsora közben ki tud mondani egy mondatot: „Büszke vagyok, hogy végigcsináltad a vizsgát.” Gábor elsírja magát.
 
 Mit érdemes megfigyelni? A csodálat jelen volt, a kimondás hiányzott.
 
@@ -172,7 +178,13 @@ Mit érdemes megfigyelni? A múltbeli megbecsülés erőforrás a jelenhez.
 
 [kérdés] Mi tetszett meg a másikban elsőként, és megvan-e még?
 
-**Összegzés a három történetből.** Juditnál az elismerés feledésbe merült, Szabolcsnál nem hangzott el, Rékánál pedig csak az emlékekben él; mindháromhoz más lépés illik.
+**Összegzés a három történetből.** Juditnál az elismerés feledésbe merült, Eszternél nem hangzott el, Rékánál pedig csak az emlékekben él; mindháromhoz más lépés illik.
+
+## Ha a megbecsülés csak az egyik oldalról hiányzik
+
+A gyakorlatok kölcsönösséget feltételeznek, de nem mindig ez a helyzet. Ha te adsz, a párod viszont nem viszonoz, az egy ideig fenntartható, aztán fáradtságot, keserűséget vagy lenézést szülhet.
+
+[magyarázat] Ilyenkor érdemes különválasztani két kérdést: nem veszi-e észre, vagy nem akarja. Az első javul kéréssel („jólesne, ha néha mondanál valamit”), a második más beszélgetést kíván. Ha hónapok óta egyoldalú a dolog, és a kérésedre sem változik semmi, az nem a te elismerésed minőségén múlik. Ne azért adj tovább, hogy kiérdemeld a viszonzást, hanem azért, mert ez neked is fontos. Ha ez a kimerültségedet növeli, lépj vissza, és beszéld meg a párod vagy egy szakember segítségével.
 
 ## Kommunikációs példák
 
@@ -192,7 +204,7 @@ Négy kis kísérlet következik. Ha valamelyik erőltetett, válassz kisebb lé
 
 Mondj egy konkrét dolgot, amit aznap értékeltél.
 
-*Vigyázz:* ne kapcsold mondatba a „de”-t.
+*Vigyázz:* ne tegyél a mondat végére „de”-t.
 
 ### 2. A kezdet emléke
 
@@ -220,10 +232,10 @@ Mondj egy konkrét dolgot, amit aznap értékeltél.
 
 ## Mikor érdemes segítséget kérni?
 
-Ha már hónapok óta semmi jót nem látsz a másikban, a csodálat helyét lenézés vette át, vagy a kapcsolatban megalázás, kontroll és félelem van, kérj párterapeutától segítséget. Ha magadban önsértő gondolatot találsz, a 116-123 (Lelki Elsősegély) mellett érdemes valakit személyesen is megkeresned; közvetlen veszélynél 112.
+Ha már hónapok óta semmi jót nem látsz a másikban, a csodálat helyét lenézés vette át, vagy a kapcsolatban nem tudod, hogyan tovább, kérj párterapeutától segítséget. Ha a kapcsolatban megalázás, kontroll vagy félelem jelen van, ne párterápiával kezdd, mert ott nem biztonságos kimondani a dolgokat: keresd az Áldozatsegítő Vonalat vagy a háziorvosodat, egyéni segítséget pszichológustól, és közvetlen veszélynél hívd a 112-t. Ha magadban önsértő gondolatot találsz, a 116-123 (Lelki Elsősegély) mellett érdemes valakit személyesen is megkeresned; közvetlen veszélynél 112.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Források: Carrère 2000 (interjú és kötelék), Gottman és Levenson 1999 és Carrère és Gottman 1999 (a pozitív érzelmek és a kimenetel), Gable 2006 (jó hírek), Fredrickson 2001 (tágító pozitív érzelmek), Driver 2004 (hétköznapi pillanatok), Levenson 1993 (idősebb házasságok). Csoportátlagok, főleg amerikai házaspárok.
+[kutatás] Források: Carrère 2000 (interjú és kötelék), Gottman és Levenson 1999 és Carrère és Gottman 1999 (a pozitív érzelmek és a kimenetel), Gable 2006 (jó hírek), Fredrickson 2001 (tágító pozitív érzelmek), Driver 2004 (hétköznapi pillanatok), Levenson 1993 (idősebb házasságok). Csoportátlagok, amerikai házas párokon.
 
 Határok: öt tétel, mérési adat nélkül, a válaszok a pillanatnyi hangulattal ingadoznak. Nem diagnózis, nem jóslat.

@@ -17,9 +17,11 @@ title: Spiritualität
 
 Spiritualität besteht aus drei Aussagen, jede beurteilst du von 1 bis 5 für dich, ohne umgepoltes Item. Der Satz ist die eigene, gekürzte Fassung des VIA-72; ich halte ihn nicht für identisch mit der offiziellen, eine ungarische Validierung habe ich nicht gefunden.
 
+[magyarázat] Bei drei Items bedeutet ein hoher oder niedriger Wert in jungen und späteren Jahren nicht dasselbe, und auch nicht in jeder Kultur: Wo Gemeinschafts- oder religiöses Leben ein natürlicher Rahmen ist, ist das Erleben von „etwas Größerem als ich" ein anderes, als wo es Privatsache ist. Diese Skala misst das Gemeinschafts- und religiöse Leben nicht: Sie weiß nicht, ob du irgendwohin gehst oder ob du eine Gemeinschaft in deiner Nähe hast. In Trauer, Krankheit oder beim Wechsel der Lebensphase kann dieselbe Zahl auch etwas anderes anzeigen.
+
 Die drei Items fragen eher nach Ziel, Sinn und Verbundenheit als nach religiöser Praxis oder Glauben. Das dritte („etwas, das größer ist als ich“) kann Gott sein, Natur, Gemeinschaft, die Menschheit, Kunst oder etwas, das sich nicht benennen lässt. Deshalb ist die Skala keine Glaubensbewertung: Sie zeigt nicht, woran du glaubst, wohin du gehörst oder ob du etwas praktizierst.
 
-Religiosität misst sie nicht, und sie entscheidet auch nicht, wer wie „spirituell“ ist. Bei drei Antworten zählt ein Punkt viel, ein Haar breit Unterschied bedeutet nichts. Die Bereiche haben hier nur wir gezogen, sie sind keine Norm.
+Sie misst keine Religiosität und entscheidet auch nicht, wer wie „spirituell" ist. Bei drei Items kann ein Punkt das Band verschieben, die genaue Zahl ist daher nicht wichtig. Die Bänder haben wir hier selbst gezogen; sie sind keine Norm.
 
 ## Wie sie wirkt {d}
 
@@ -39,9 +41,9 @@ Der Fragebogen zeigt nicht, was sie bei dir geformt hat. Ich nenne vier möglich
 
 [magyarázat] Ein Weg ist die Familien- oder Gemeinschaftstradition: Feste, Rituale, Geschichten. Ein anderer ist die persönliche Erfahrung: ein „größerer“ Moment, erlebt in der Natur, in der Musik, in der Trauer, bei einer Geburt, in einer Krankheit. Ein dritter ist ein fragendes Naturell: Wer die Fragen des Sinns erforscht, findet auf geistigem Weg dorthin. Ein vierter ist die Verbundenheit: Lehrer, Freunde, Gemeinschaften.
 
-[magyarázat] Auch bei einem niedrigen Wert gibt es mehrere Wege: eine rationale Sichtweise, eine schlechte Erfahrung mit der Tradition oder einfach, dass andere Stärken im Vordergrund stehen. Das ist kein Mangel.
+[magyarázat] Auch bei einem niedrigen Wert gibt es mehrere Wege: eine rationale Sicht, eine schlechte Erfahrung mit der Tradition oder einfach andere Stärken, die bei dir im Vordergrund stehen. Das ist kein Mangel.
 
-[kutatás] Nach der Übersicht von Park (2010) versuchen Menschen nach belastenden Lebenssituationen, im Geschehenen einen Sinn zu finden, und der Erfolg dieses Prozesses hängt mit der Anpassung zusammen.
+[kutatás] Nach Parks (2010) Übersicht versuchen Menschen nach belastenden Lebenssituationen, dem Geschehenen einen Sinn abzugewinnen, und die Qualität der Sinnfindung kann mindestens so wichtig sein wie ihre Menge; nach Angabe der Autorin hinkt die empirische Forschung den Theorien noch hinterher.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -64,7 +66,7 @@ Der vierte und der fünfte Satz können verzerren: Spiritualität ist keine mora
 
 [modell] Spirituelle Empfänglichkeit wird oft bei Verlust, Krankheit, Geburt, großen Entscheidungen, in der Natur, an Festen und in der Stille stärker. Sie kann in Hektik, Erschöpfung und dann schwächer werden, wenn die Verbindung zur Gemeinschaft beschädigt ist.
 
-Der aufbauende Kreislauf: Praxis – Ruhe – Sinnerleben – mehr Praxis. Der verschließende Kreislauf: Zweifel – Schweigen – Einsamkeit – noch mehr Zweifel. Auch „spirituelles Umgehen“ (Spiritual Bypassing) ist möglich: Unter Berufung auf einen größeren Sinn setzt du dich mit dem konkreten Schmerz nicht auseinander [modell].
+[modell] Der aufbauende Kreis: Praxis – Ruhe – Sinnerleben – mehr Praxis. Der verschließende Kreis: Zweifel – Verstummen – Einsamkeit – noch mehr Zweifel. Auch „spirituelles Umgehen" ist möglich: Du beziehst dich auf einen größeren Sinn und befasst dich nicht mit dem konkreten Schmerz.
 
 ## Lebensbereiche
 
@@ -76,13 +78,13 @@ Der aufbauende Kreislauf: Praxis – Ruhe – Sinnerleben – mehr Praxis. Der v
 
 **Freundschaft.** Tiefe Gespräche bereichern Freundschaften.
 
-**Gesundheit.** Bei schwerer Krankheit kann Spiritualität Halt geben; Balboni und Kollegen (2022) haben das Thema überblickt. Eine Behandlung ersetzt sie nicht.
+**Gesundheit.** Bei schwerer Krankheit kann Spiritualität Halt geben: Balboni und Kollegen (2022) empfahlen in ihrer JAMA-Übersicht, die auf 371 Artikeln zu schwerer Krankheit beruht, im Expertenkonsens, dass spirituelle Begleitung Teil der Patientenversorgung sein solle. Sie ersetzt keine Behandlung.
 
 ## Stärken und blinde Flecken
 
-*Stärken.* Wer das mitbringt, erträgt Unsicherheit oft ruhiger und findet in Schwierigkeiten Sinn.
+[magyarázat] *Stärken.* Wer das mitbringt, erträgt Ungewissheit womöglich ruhiger und findet in Schwierigem Sinn. Auf Gruppenebene ging Religiosität/Spiritualität mit weniger Angst und mehr Sinnerleben einher (Coelho-Júnior et al. 2022), das heißt aber nicht, dass es bei dir so ist.
 
-*Blinde Flecken.* Das Gefühl eines größeren Ziels kann manchmal auch von der Alltagsverantwortung wegführen; und Druck aus der Gemeinschaft kann Angst auslösen. Das ist [modell].
+[modell] *Blinde Flecken.* Das Gefühl eines größeren Ziels kann einen manchmal von der alltäglichen Verantwortung wegführen; und Druck aus der Gemeinschaft kann Angst auslösen.
 
 ## Abgrenzung
 
@@ -94,13 +96,15 @@ Der aufbauende Kreislauf: Praxis – Ruhe – Sinnerleben – mehr Praxis. Der v
 
 **Spiritualität und Dogmatismus.** Die Stärke bedeutet nicht, dass du über den Glauben anderer urteilen musst.
 
+**Religiöses und spirituelles Ringen.** Spiritualität ist nicht für alle eine Stütze. Bei manchen löst Glaube, Gemeinschaft oder Tradition Schuld, Scham, Angst oder das Gefühl der Ausgrenzung aus, oder der Glaube gerät nach einem Verlust ins Wanken („wo war Gott?"). Die Forschung nennt das religiöses/spirituelles Ringen (struggle). Cowden et al. (2022) fanden bei 302 amerikanischen Erwachsenen mit chronischer Erkrankung zu drei Zeitpunkten, dass sich Ringen und seelischer Distress gegenseitig verstärkten. Das heißt nicht, dass Glaube schlecht ist, auch nicht, dass du ihn abschaffen müsstest: Es zeigt, dass Zweifel, Wut oder Druck eine ernste seelische Last sein können, über die du mit einer Psychologin oder einem Psychologen sprechen kannst, und, wenn du dich dort sicher fühlst, auch mit einer geistlichen Begleitung. Wenn du in der Gemeinschaft verletzt, eingeschüchtert oder gezwungen wirst, ist das keine Glaubensfrage, sondern eine Sicherheitsfrage: Hol dir Hilfe von außen.
+
 **Spirituelle Erfahrung und Symptom.** Hinter ungewöhnlichen Erfahrungen (Stimmen, starke Gewissheiten) kann auch eine medizinische Ursache stehen; der Wert ist keine Diagnose.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Die Summe liegt zwischen 3 und 15; die Bereiche sind nur lokale Vereinbarungen.
 
-**3–6.** Das Gefühl eines größeren Zusammenhangs ist für dich wenig kennzeichnend, oder du würdest es mit anderen Worten beschreiben. Das ist kein Mangel.
+**3–6.** Das Gefühl eines größeren Zusammenhangs ist für dich wenig charakteristisch, oder du würdest es mit anderen Worten beschreiben; das bedeutet für sich genommen keinen Mangel.
 
 **7–10.** Das Erleben von Sinn und Verbundenheit tritt von Zeit zu Zeit auf, ist aber nicht zentral.
 
@@ -171,7 +175,7 @@ Was lohnt sich zu beobachten? Glaube und Trauer können zusammen bestehen.
 
 ## Übungen
 
-Vier Möglichkeiten. Wenn das Thema starke Angst, Schuldgefühle oder Trauer hervorruft, mach eine Pause und besprich es mit jemandem.
+Fünf Möglichkeiten. Wenn das Thema starke Angst, Schuld oder Trauer hervorruft, mach eine Pause und sprich mit jemandem darüber.
 
 ### 1. Liste des Sinns
 
@@ -197,7 +201,15 @@ Schreib darüber, was größer ist als du und wie du ihm begegnest.
 
 *Achte darauf:* Versuch nicht, es perfekt zu formulieren.
 
-### 4. Ein Gespräch
+### 4. Ein Ort für eine Erinnerung
+
+*Ziel:* Verlust und Verbundenheit zusammenzuhalten, auch ohne Glauben. *Zeit:* zwanzig Minuten.
+
+Denk an einen Menschen oder einen Ort, den du verloren hast. Wähle einen Gegenstand, ein Lied oder einen Ort, der dich mit ihm verbindet, und verbringe einige Minuten damit. Schreibe auf, was von ihm in mir geblieben ist.
+
+*Achtung:* Wenn dich der Schmerz überwältigen würde, hör auf und such dir einen nahestehenden Menschen oder Trauerbegleitung; Trauer muss sich nicht lösen.
+
+### 5. Ein Gespräch
 
 *Ziel:* Teilen. *Zeit:* ein Gespräch.
 
@@ -211,8 +223,8 @@ Wenn der Verlust von Sinn mit anhaltender Leere einhergeht, wenn dich das Umfeld
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Quellen: religiöse Praxis und Lebenszufriedenheit (Berthold und Ruch, 2014, 20 538 Personen), Religiosität/Spiritualität und psychische Gesundheit bei älteren Menschen (Coelho-Júnior und Kollegen, 2022, 102 Untersuchungen), spiritualitätsintegrierte Psychotherapie (Captari und Kollegen, 2018, 97 Untersuchungen), die Rolle der Spiritualität bei schwerer Krankheit (Balboni und Kollegen, 2022) und die Übersicht zur Sinnbildung (Park, 2010).
+[kutatás] Quellen: religiöse Praxis und Lebenszufriedenheit (Berthold und Ruch, 2014, 20 538 Personen), Religiosität/Spiritualität und psychische Gesundheit im Alter (Coelho-Júnior et al., 2022, 102 Studien), spiritualitätsintegrierte Psychotherapie (Captari et al., 2018, 97 Studien), die Rolle der Spiritualität bei schwerer Krankheit (Balboni et al., 2022), religiöses/spirituelles Ringen (Cowden et al., 2022) und die Übersicht zur Sinnfindung (Park, 2010).
 
 [magyarázat] Die Ergebnisse liegen auf Gruppenebene, sind meist korrelativ und in religiöser Hinsicht nicht neutral: Viele Untersuchungen beziehen sich auf religiöse Praxis, nicht auf die lokale Skala.
 
-Zum Abschluss: ein lokaler, religiös neutraler Fragebogen mit drei Items, ohne Norm und ohne Begutachtung; weder eine Diagnose noch eine Bewertung deines Glaubens.
+Ein dreiteiliger, lokaler, religiös neutraler Fragebogen, ohne Normen und ohne fachliche Durchsicht; weder eine Diagnose noch eine Bewertung deines Glaubens.

@@ -32,21 +32,22 @@ A pontszám nem azt mutatja, hogy te mennyire vagy „jó” a vitában, és nem
 
 A modellben két tengely van: önérvényesítés és együttműködés. Az együttműködő mód mindkettőn magas. Ez a mód az érdekekre figyel, nem az álláspontokra: a „mit kérek” mögött a „miért fontos” kérdést keresi.
 
-A pillanatnyi folyamat így nézhet ki. Kiváltó helyzet: nézeteltérés olyan emberrel, akivel fontos a kapcsolat. A gondolat: „ennek van mindkettőnknek megfelelő útja”. Az érzés: kíváncsiság, néha türelmetlenség. A testben: nyugodtabb légzés, nyitott testtartás. Viselkedésben: kérdezés, összefoglalás („ha jól értem…”), ötletelés. A következmény: gyakran erősebb elköteleződés, ha viszont a másik nem tart vele, fáradság.
+[modell] A pillanatnyi folyamat így nézhet ki. Kiváltó helyzet: nézeteltérés olyan emberrel, akivel fontos a kapcsolat. A gondolat: „ennek van mindkettőnknek megfelelő útja”. Az érzés: kíváncsiság, néha türelmetlenség. A testben lehet nyugodtabb légzés és nyitottabb testtartás. Viselkedésben: kérdezés, összefoglalás („ha jól értem…”), ötletelés. A következmény lehet erősebb elköteleződés, ha viszont a másik nem tart vele, fáradság. Ez egy lehetséges folyamatleírás, nem mért sorrend.
 
-[kutatás] Ogunyemi és munkatársai 2010-es, 19 rezidenst érintő vizsgálatában az együttműködő pontszámok pozitívan korreláltak a kari értékelések több területével (orvosi tudás, kommunikáció, professzionalizmus). A „problémás” csoportban az együttműködő pontszám alacsonyabb volt. A minta kicsi.
+[kutatás] Ogunyemi és munkatársai 2010-es, 19 rezidenst érintő vizsgálatában az együttműködő pontszámok pozitívan korreláltak a kari értékelések több területével (orvosi tudás, kommunikáció, problémaalapú tanulás, rendszerszemlélet, professzionalizmus). Az aggályos csoportban (akik tanulmányi vagy szakmai teljesítmény miatt javító programban voltak) az együttműködő pontszám alacsonyabb volt. A minta kicsi, és a hivatalos TKI-val dolgoztak.
 
-[kutatás] Egy 2007-es, 126 egészségügyi hallgatóra kiterjedő vizsgálatban (Sportsman és Hamilton) a résztvevők mindössze 9,8%-a ért el az együttműködésben a TKI-normák 75. percentilisét vagy többet. A stílus tehát nem magától értetődő.
+[kutatás] Egy 2007-es, 126 ápolás- és egészségügyi hallgatót vizsgáló kutatásban (Sportsman és Hamilton) a résztvevők mindössze 9,8%-a ért el az együttműködésben a hivatalos TKI-normák 75. percentilisét vagy többet. Ez csak a hivatalos, kényszerválasztásos TKI normáihoz képest mutat valamit, erre a saját, ötfokú skálára nem alkalmazható.
+
+[kutatás] Kulesa és munkatársai (2023) 45 elsőéves amerikai gyermekgyógyász rezidenst mértek meg kétszer, hat hónap különbséggel. A résztvevők felénél változott az uralkodó konfliktusmód, de a módok eloszlása nagyjából ugyanaz maradt, és ha változott, jellemzően az egyik alacsony önérvényesítésű módról a másikra (elkerülésről az alkalmazkodásra vagy fordítva). Érdemben csak a kompromisszum használata csökkent. Ez a vizsgálat nem az együttműködés eredetéről szól, hanem arról, hogy a stílusok nem változnak gyorsan.
 
 ## Honnan alakulhat ki {d}
 
 Hogy nálad mi hozta létre ezt a hajlamot, a kérdőív nem árulja el. Az alábbi magyarázatok keveredhetnek, és lehet, hogy egyik sem a tiéd.
 
-[modell] Az első a modell: ha gyerekként azt láttad, hogy a felnőttek vita után kibékülnek, és közös megoldást találnak, ez természetes mintaként rögzülhetett. A második a tapasztalat: egy-két alkalom, amikor a közös keresés valóban megoldott valamit, megerősíti a szokást.
+[magyarázat] Az első útvonal a mintakövetés: ha gyerekként azt láttad, hogy a felnőttek vita után kibékülnek, és közös megoldást találnak, ez természetes mintaként rögzülhetett. A második a tapasztalat: egy-két alkalom, amikor a közös keresés valóban megoldott valamit, megerősítheti a szokást.
 
 [magyarázat] A harmadik a biztonság: aki biztos abban, hogy a kapcsolat kibírja a vitát, nyugodtabban teszi le az igényét az asztalra. Ha ez nem volt természetes, az együttműködés tanult készség lehet. A negyedik a szerep: mediátor, szülő, csapatvezető gyakran gyakorol ilyen szerepet.
 
-[kutatás] Kulesa és munkatársai 2023-ban 45 gyermekgyógyász rezidenst követtek az első évben: az uralkodó stílus fele-felénél megváltozott, de az eloszlás nagyjából maradt. A szerzők szerint az átlagos változás hiánya célzott oktatási beavatkozás szükségességét jelezheti. Ez a vizsgálat nem az együttműködés eredetéről, hanem arról szól, hogy a stílusok nem gyorsan változnak.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -56,9 +57,9 @@ Másik gyakori feszültség az idő és a minőség között van: a közös mego
 
 ## Hogyan hangzik a hang a testben és a nyelvben
 
-Az együttműködő nyelv kérdésekre épít („mi lenne neked a legfontosabb?”), gyakran használ többes számot („mit tehetünk?”), és megnevezi, amit hall. Testben nyugodt tempó, a hang mélyebb, a szemkontaktus rugalmas.
+[modell] Az együttműködő nyelv kérdésekre épít („mi lenne neked a legfontosabb?”), gyakran használ többes számot („mit tehetünk?”), és megnevezi, amit hall. A testben lehet nyugodt tempó, lazább hang és rugalmas szemkontaktus.
 
-Érdemes észrevenni, mikor válik a kíváncsiság erőltetett nyugalommá: a szorosan összezárt állkapocs vagy a felgyorsuló beszéd jelezheti, hogy ez már nem együttműködés, hanem visszafogott feszültség.
+[modell] Érdemes észrevenni, mikor válik a kíváncsiság erőltetett nyugalommá: az összezárt állkapocs vagy a felgyorsuló beszéd lehet jele annak, hogy ez már nem együttműködés, hanem visszafogott feszültség. Ezek nem mért jelek, hanem megfigyelési támpontok.
 
 ## Tipikus automatikus gondolatok
 
@@ -80,7 +81,7 @@ A fenntartó kör: az együttműködés bevált, ezért a jövőben is ezt vála
 
 **Párkapcsolat.** A „mit szeretnénk igazán?” kérdés lehetővé teszi, hogy a „te vagy én” helyett új lehetőség kerüljön elő.
 
-**Család.** Itt időigényes lehet, de a gyerekek megtanulják, hogy a vita nem veszélyes.
+**Család.** Itt időigényes lehet, de a gyerekek megtanulhatják, hogy a vita nem veszélyes.
 
 **Munka.** Összetett problémáknál, csapatban a leghasznosabb; kis ügyeknél és sürgős helyzetben tehernek érződhet.
 
@@ -94,6 +95,10 @@ A fenntartó kör: az együttműködés bevált, ezért a jövőben is ezt vála
 
 *Vakfoltok.* Időigény, fáradtság, és az a feltevés, hogy mindig van mindkettőnek jó megoldás. Néha nincs, és ezt kimondani is segítség.
 
+## Mikor nem az együttműködés a jó mód
+
+Az együttműködés feltétele, hogy a másik is hajlandó rá, és hogy körülbelül egyenlő erővel álltok. Ha hatalmi egyenlőtlenség van köztetek (főnök–beosztott, függőség), a nyitottságodat ki lehet használni. Fenyegetés, megfélemlítés vagy bántalmazás esetén ne együttműködést keress: a közös tárgyalás ott veszélyes lehet. Sürgős helyzetben (veszély, határidő) a gyors, határozott döntés a megfelelő, és ha valaki rendre kihasznál, jogos határt húzni. Az együttműködés is eszköz, nem kötelesség.
+
 ## Megkülönböztetés
 
 **Együttműködő és kompromisszumkereső.** A kompromisszum mindkét félből enged, az együttműködés új megoldást keres. A kompromisszum gyorsabb, az együttműködés mélyebb.
@@ -102,7 +107,9 @@ A fenntartó kör: az együttműködés bevált, ezért a jövőben is ezt vála
 
 **Együttműködő és „udvarias elkerülés”.** Aki kérdezget, de közben nem mondja ki a saját kérését, nem együttműködik, hanem elkerül.
 
-**Egészséges felnőtt mód.** A módmodellben ez a belső állapot rugalmasan tud kapcsolódni másokhoz; az együttműködés viselkedéses megfelelője lehet, de nem azonos vele.
+**Egészséges felnőtt sémamód.** A sématerápia sémamód-modelljében ez a belső állapot rugalmasan tud kapcsolódni másokhoz; az együttműködés viselkedéses megfelelője lehet, de nem azonos vele. (A „mód” itt másról szól, mint a konfliktusmód.)
+
+**A másik négy konfliktusmód.** A versengő mód a saját érdeket viszi, a másikét félretolja. A kompromisszumkereső mód félúton találkozik, mindkét fél enged. Az elkerülő mód halogat vagy kimarad a vitából. Az engedékeny (alkalmazkodó) mód a másik igényét teszi előre. Az együttműködő mód csak az, amelyik a saját és a másik igényét is a közös asztalra teszi.
 
 **Konfliktuskerülő kötődés.** Aki a közelségtől tart, ugyanilyen „megértőnek” tűnhet; a különbség a motiváció.
 
@@ -179,7 +186,7 @@ Lehetséges mondatok.
 - Kérdezés: „Mi lenne neked a legfontosabb ebben?”
 - Összefoglalás: „Ha jól értem, azt szeretnéd, hogy… Én pedig azt, hogy…”
 - Határ: „Szívesen keresek közös megoldást, de ma este nem bírom végig.”
-- Egyedül maradáskor: „Én szeretnék ebben közösen gondolkodni. Te hogy állsz hozzá?”
+- Ha csak te keresed a megoldást: „Én szeretnék ebben közösen gondolkodni. Te hogy állsz hozzá?”
 
 ## Gyakorlatok
 
@@ -219,10 +226,10 @@ Ha te kérdezel és a másik nem, mondd ki: „Úgy érzem, most csak én kerese
 
 ## Mikor érdemes segítséget kérni?
 
-Ha az egyeztetések hónapok óta nem visznek sehová, kimerít a keresgélés, vagy a másik rendre visszaél a nyitottságoddal, pszichológus, mediátor vagy párterapeuta bevonása jó ötlet. Kétségbeesésnél vagy önsértő gondolatoknál a 116-123 szám várja a hívásod; ha akut veszélyben vagy, a 112 a megfelelő.
+Ha az egyeztetések hónapok óta nem visznek sehová, kimerít a keresgélés, vagy a másik rendre visszaél a nyitottságoddal, pszichológus vagy mediátor bevonása jó ötlet. Ha a másik megfélemlít, fenyeget vagy bántalmaz, ne együttműködést keress, és ne mediációval kezdd: egyéni segítséget kérj pszichológustól vagy háziorvostól, az Áldozatsegítő Vonalnál érdeklődj, veszélynél pedig hívd a 112-t. Kétségbeesésnél vagy önsértő gondolatoknál a 116-123 szám várja a hívásod; ha akut veszélyben vagy, a 112 a megfelelő.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Forrásaink: Ogunyemi 2010 (profil és rezidensi értékelés), Sportsman 2007 (egészségügyi hallgatók), Labrague 2018 (ápolói áttekintés, az integráló stílus volt a leggyakoribb), Kulesa 2023 (változás az első rezidensi évben) és Zhang 2024 (munkavállalók; a magas koordináló csoport depressziós pontszáma alacsonyabb volt, mint a magas engedő csoporté, de a vizsgálat keresztmetszeti, ezért oksági következtetés nem vonható le).
+[kutatás] Forrásaink: Ogunyemi 2010 (profil és rezidensi értékelés), Sportsman 2007 (egészségügyi hallgatók), Labrague 2018 (ápolói áttekintés, az integráló stílus volt a leggyakoribb), Kulesa 2023 (változás az első rezidensi évben) és Zhang 2024 (1312 munkavállaló online felmérése; a magas koordináló csoport depressziós pontszáma alacsonyabb volt, mint a magas engedő csoporté, de az eredmény felmérésen alapul, ezért oksági következtetés nem vonható le).
 
 Összefoglalva a korlátokat: rövid, helyi, nem validált kérdéssor, amelyet szakember nem nézett át; az eredmény pillanatnyi hajlam, nem tulajdonság. Ha a viták tartósan elviselhetetlenek, kérj szakmai segítséget.

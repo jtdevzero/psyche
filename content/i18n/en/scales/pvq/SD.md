@@ -5,9 +5,9 @@ title: Self-direction (Schwartz values)
 
 ## In brief {r}
 
-[példa] With a job offer, the question isn't how much they pay, but who gets a say in how you do it. If one of two jobs gives you more money and the other more freedom, for you the second is often worth more.
+[példa] With an offer, the question is not how much they pay, but who has a say in how you do things. If of two jobs one gives you more money and the other more freedom: if self-direction matters to you, the second often counts for more.
 
-[modell] According to Schwartz's value theory, self-direction is the value that stands for the freedom of your own thinking, your own decisions and creating. In the PVQ-21 there are two portraits for it: one is about new ideas and an original way of doing things, the other about independence in deciding. The interface subtracts your own 21-item average from each of your answers, so the result isn't an absolute number but shows where self-direction stands among your other values. A positive number: it matters more to you than average; a negative one: less.
+[modell] According to Schwartz's value theory, self-direction is the value that stands for freedom of your own thinking, your own decisions and creation. In the PVQ-21 two portraits belong to it: one is about new ideas and an original way of doing things, the other about independence of decision. The application subtracts your own 21-item average from the average of the two self-direction items, so the result is not the absolute number but where self-direction stands among your other values. A positive number: more important to you than average; negative: less so.
 
 [magyarázat] If the number is low, it doesn't follow that you are not very independent; only that other values rank ahead of it for you.
 
@@ -17,13 +17,15 @@ title: Self-direction (Schwartz values)
 
 Two statements of the PVQ-21 represent this value. The first describes a person for whom new ideas, creativity and doing things in their own original way are important. The second, a person for whom it is important to decide for themselves, to be free, and not to depend on others. On a six-step scale you indicate how much the portrait resembles you. There is no reversed item.
 
-The scoring has three steps: it calculates the average of your 21 answers, subtracts it from the average of the two self-direction items, and then the interface shows the result on a scale between −3 and +3. It also stores the raw average. The centering is needed because some people give a high number to everything and others a low one to everything, and this response style would hide the true order. The meta-analysis by Parks-Leduc et al. (2015) also recommends taking personal scale use into account with values.
+Scoring has three steps: it calculates the average of your 21 answers, subtracts it from the average of the two self-direction items, and then displays the result in a −3…+3 display range (in principle the formula could give a wider difference, up to about 4.5). The raw average is also stored. An example: if you gave the two self-direction items an average of 5.0 and your 21-item average is 4.0, the centred value is +1.0. If someone else gave the same two items 3.0 but their overall average is 2.0, theirs is also +1.0, although their raw numbers differ by two points. So the +1.0 tells you that for you self-direction stands one point above your average answer, not that 5.0 or 3.0 is the "good" number. Centring is needed because some people give a high number to everything and others a low number to everything, and this response style would hide the true order. According to the closing finding of Parks-Leduc et al. (2015), a meta-analysis of 60 studies on personality traits and values, it is also advisable to control for personal scale use in values.
 
-How independently you live in everyday life isn't reflected by the number, and it isn't the same as your ability. In the refined theory (Schwartz et al., 2012), self-direction of thought and of action are separate values, but two items can't separate them. I found no validation of the Hungarian version, and there is no population norm.
+The number does not reflect how independently you live day to day, and it is not the same as your ability. In the refined theory (Schwartz et al., 2012) self-direction of thought and of action are separate values, but two items cannot separate them. The items come from the PVQ-21 version of the European Social Survey; the ESS uses official translations country by country, but the Hungarian text shown in the application is a local translation, and I did not compare it with official ESS documentation. I found no Hungarian validation study, and there are no population norms.
 
 ## How it works {d}
 
 [modell] In Schwartz's model the ten basic values are arranged in a circle. Self-direction stands on the openness side of the circle, near stimulation and hedonism, opposite conformity, tradition and security. Neighbors mostly fit together; the pull of opposite values is contrary.
+
+[modell] The ten values are usually arranged into four higher-order groups, as the application does too: Openness to change (self-direction, stimulation, hedonism), Self-enhancement (achievement, power), Conservation (security, conformity, tradition) and Self-transcendence (benevolence, universalism). Self-direction is in the Openness to change group, with Conservation opposite it: this is why you may often feel that freedom and security, your own path and the familiar order pull against each other.
 
 [kutatás] In three studies, self-direction was moderately related to the matching behavior (Bardi and Schwartz, 2003). According to the explanation, where the environment strongly prescribes or forbids something, the value shows less in actions.
 
@@ -119,7 +121,7 @@ The following year Lilla joins a small community where the projects are independ
 
 ### Tamás, 44, department head
 
-Tamás himself feels that he steers his team, and while he asks everyone's opinion, it still irritates him when his superior makes a decision in his place. Central management is introducing new procedures.
+Tamás directs his own team, but asks everyone's opinion. If, however, his superior decides in his place, he becomes upset. Central management is introducing new procedures.
 
 [példa] Here self-direction extends to his own area too, which can create tension with the hierarchy.
 
@@ -134,7 +136,7 @@ Tamás tells his superior which decision he would like to keep, and in which he 
 
 ### Margit, 66, retiree
 
-Margit followed the needs of the family all her life. Having retired, self-direction is high in the questionnaire, and this unsettles her: she doesn't know what to do with the sudden freedom.
+For decades Margit mostly followed the schedule of her workplace and her family. Having retired, her self-direction on the questionnaire is high, and this disturbs her: she does not know what to do with the sudden freedom.
 
 [példa] The value may have been present for a long time, it just had no space.
 
@@ -192,6 +194,6 @@ Choose a sensible rule and follow it while knowing that you are the one choosing
 
 ## Literature and limitations {d}
 
-[kutatás] The chapter builds on the refined value theory of Schwartz et al. (2012), the value–behavior study by Bardi and Schwartz (2003), the overview by Sagiv and Schwartz (2022) and the meta-analysis summarizing 60 studies by Parks-Leduc et al. (2015). In two Italian samples, Vecchione and Schwartz (2022) found that self-direction of thought was positively related to grades, self-direction of action was not. Zercher et al. (2015) examined the comparability of the ESS PVQ items, and the result urges caution in comparing across cultures.
+[kutatás] The chapter rests on the refined value theory of Schwartz et al. (2012), the value–behaviour study of Bardi and Schwartz (2003), the review of Sagiv and Schwartz (2022) and the meta-analysis of Parks-Leduc et al. (2015) summarizing 60 studies. Vecchione and Schwartz (2022), in two Italian high-school samples (PVQ-40 and PVQ-RR respectively, that is, not the PVQ-21), found that self-direction of thought was positively associated with grades, while self-direction of action was not. Zercher et al. (2015) examined in the ESS only the comparability of the PVQ items measuring the universalism value, across 15 countries and six rounds (173,071 respondents): with the traditional method, means could be compared in only 37 of the 90 groups, with the approximate (Bayesian) method in 73. This does not apply directly to self-direction, but it urges caution in cross-cultural comparison.
 
-Two items are a crude instrument, I have no data on the validation of the Hungarian text, and no professional review took place. It doesn't follow from the number what you should consider important. If the longing for freedom repeatedly tears apart your relationships or your work, it is worth talking it over with a psychologist. If you feel close to falling apart, you can call the 116-123 (Hungary) emotional first aid line, and in danger to life, 112. If you are outside Hungary, call your local emergency number (112 in the EU).
+Two items are a crude instrument, I have no data on the validation of the Hungarian text, and no professional review has taken place. The number does not imply what you ought to consider important. If the longing for freedom repeatedly strains your relationships or your work, it is worth talking over with a psychologist. If feelings overwhelm you and you feel you cannot cope, you can call 116-123; in danger to life, 112.

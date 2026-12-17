@@ -25,21 +25,21 @@ The score doesn't show how "good" you are in an argument, and it doesn't tell yo
 
 The model has two axes: assertiveness and cooperativeness. The collaborating mode is high on both. This mode pays attention to interests, not positions: behind the "what I'm asking for" it looks for the "why it matters."
 
-The momentary process may look like this. Trigger: a disagreement with someone whose relationship matters. Thought: "there is a way that works for both of us." Feeling: curiosity, sometimes impatience. In the body: calmer breathing, an open posture. In behavior: asking questions, summarizing ("if I understand correctly..."), brainstorming. Consequence: often a stronger commitment, but tiredness if the other person doesn't go along with it.
+[modell] The momentary process may look like this. Trigger: a disagreement with someone with whom the relationship matters. The thought: "there is a way that works for both of us." The feeling: curiosity, sometimes impatience. In the body there may be calmer breathing and a more open posture. In behaviour: asking questions, summarizing ("if I understand correctly…"), brainstorming. The consequence may be stronger commitment; if, however, the other does not go along with it, tiredness. This is a possible description of a process, not a measured sequence.
 
-[kutatás] In the 2010 study by Ogunyemi and colleagues, involving 19 residents, collaborating scores correlated positively with several areas of the faculty evaluations (medical knowledge, communication, professionalism). In the "problematic" group, the collaborating score was lower. The sample is small.
+[kutatás] In the 2010 study by Ogunyemi and colleagues of 19 residents, collaborating scores correlated positively with faculty evaluations in several areas (medical knowledge, communication, problem-based learning, systems-based practice, professionalism). In the concerning group (those in a remediation programme for academic or professional performance) the collaborating score was lower. The sample was small, and they worked with the official TKI.
 
-[kutatás] In a 2007 study of 126 health-profession students (Sportsman and Hamilton), only 9.8% of the participants reached the 75th percentile of the TKI norms or more in collaborating. So the style is not something to take for granted.
+[kutatás] In a 2007 study of 126 nursing and allied health students (Sportsman and Hamilton), only 9.8% of participants reached the 75th percentile or higher of the official TKI norms on collaboration. This shows something only relative to the norms of the official, forced-choice TKI, and does not apply to this scale of our own, with five-point answers.
+
+[kutatás] Kulesa and colleagues (2023) measured 45 first-year American paediatric residents twice, six months apart. In half of the participants the predominant conflict mode changed, but the distribution of modes remained roughly the same, and when it changed, it typically moved from one low-assertiveness mode to the other (from avoiding to accommodating or vice versa). Only the use of compromising decreased significantly. This study is not about the origins of collaboration, but about the fact that styles do not change quickly.
 
 ## Where it may come from {d}
 
 What created this tendency in you, the questionnaire doesn't reveal. The following explanations can blend together, and it may be that none of them is yours.
 
-[modell] The first is the model: if as a child you saw adults make up after an argument and find a shared solution, this may have settled in as a natural pattern. The second is experience: one or two occasions when searching together really solved something strengthen the habit.
+[magyarázat] The first route is modelling: if as a child you saw the adults make up after an argument and find a shared solution, this may have taken root as a natural pattern. The second is experience: one or two occasions when searching together really solved something may strengthen the habit.
 
 [magyarázat] The third is safety: someone who is sure the relationship can bear an argument puts their need on the table more calmly. If this wasn't natural, collaboration can be a learned skill. The fourth is role: mediators, parents and team leaders often practice such a role.
-
-[kutatás] In 2023, Kulesa and colleagues followed 45 pediatric residents through their first year: the dominant style changed for about half of them, but the distribution stayed roughly the same. According to the authors, the lack of an average change may point to the need for targeted educational intervention. This study is not about the origin of collaboration, but about the fact that styles do not change quickly.
 
 ## Unmet needs and inner conflict
 
@@ -49,9 +49,9 @@ Another common tension lies between time and quality: the shared solution is bet
 
 ## How the voice sounds in the body and in language
 
-Collaborative language builds on questions ("what would matter most to you?"), often uses the plural ("what can we do?"), and names what it hears. In the body: a calm pace, a deeper voice, flexible eye contact.
+[modell] Collaborative language builds on questions ("what would matter most to you?"), often uses the plural ("what can we do?"), and names what it hears. In the body there may be a calm tempo, a looser voice and flexible eye contact.
 
-It is worth noticing when curiosity turns into forced calm: a tightly clenched jaw or speech that speeds up can signal that this is no longer collaboration but held-back tension.
+[modell] It is worth noticing when curiosity turns into forced calm: a clenched jaw or accelerating speech may be a sign that this is no longer collaboration but restrained tension. These are not measured signs, but points for observation.
 
 ## Typical automatic thoughts
 
@@ -73,7 +73,7 @@ The maintaining cycle: collaboration worked, so you choose it again in the futur
 
 **Romantic relationship.** The question "what do we really want?" makes it possible for a new option to emerge in place of "you or me."
 
-**Family.** It can be time-consuming here, but children learn that arguing isn't dangerous.
+**Family.** It can be time-consuming here, but children may learn that conflict is not dangerous.
 
 **Work.** Most useful with complex problems and in teams; with small matters and in urgent situations it can feel like a burden.
 
@@ -87,6 +87,10 @@ The maintaining cycle: collaboration worked, so you choose it again in the futur
 
 *Blind spots.* The time it takes, tiredness, and the assumption that there is always a solution good for both. Sometimes there isn't, and saying so out loud is also a help.
 
+## When collaboration is not the right mode
+
+Collaboration requires that the other is also willing, and that you stand with roughly equal power. If there is a power imbalance between you (boss–subordinate, dependence), your openness can be exploited. In the case of threat, intimidation or abuse, do not look for collaboration: joint negotiation can be dangerous there. In an urgent situation (danger, deadline) a quick, firm decision is the right one, and if someone regularly takes advantage of you, it is legitimate to draw a boundary. Collaboration, too, is a tool, not a duty.
+
 ## Telling it apart from similar things
 
 **Collaborating and compromising.** A compromise has both sides give something up; collaboration looks for a new solution. Compromise is faster, collaboration deeper.
@@ -95,7 +99,9 @@ The maintaining cycle: collaboration worked, so you choose it again in the futur
 
 **Collaborating and "polite avoidance."** Someone who keeps asking questions but doesn't state their own request is not collaborating but avoiding.
 
-**Healthy Adult mode.** In the mode model, this inner state can connect with others flexibly; it can be the behavioral counterpart of collaboration, but it is not identical to it.
+**Healthy Adult schema mode.** In the schema-mode model of schema therapy, this inner state can connect flexibly with others; it can be the behavioural counterpart of collaboration, but it is not the same. (The word "mode" here means something different from conflict mode.)
+
+**The other four conflict modes.** The competing mode pursues its own interest and pushes the other's aside. The compromising mode meets halfway, both sides give in. The avoiding mode postpones or stays out of the conflict. The accommodating mode puts the other's need first. The collaborating mode is the only one that puts both your own and the other's need on the shared table.
 
 **Conflict-avoidant attachment.** Someone who fears closeness can seem just as "understanding"; the difference is the motivation.
 
@@ -170,9 +176,9 @@ What is worth observing? The deliberate switching between modes.
 Possible sentences.
 
 - Asking: "What would matter most to you in this?"
-- Summarizing: "If I understand correctly, you would like... And I would like..."
-- Boundary: "I'm happy to look for a shared solution, but tonight I can't see it through."
-- When you are left alone with it: "I'd like to think about this together. How do you feel about it?"
+- Summarizing: "If I understand correctly, you would like…, and I would like…"
+- Boundary: "I am glad to look for a shared solution, but I can't see it through tonight."
+- When only you are looking for the solution: "I would like to think this through together. How do you see it?"
 
 ## Exercises
 
@@ -212,10 +218,10 @@ If you are the one asking and the other person isn't, say: "I feel like right no
 
 ## When is it worth seeking help?
 
-If the discussions have led nowhere for months, the searching wears you out, or the other person regularly takes advantage of your openness, involving a psychologist, a mediator or a couples therapist is a good idea. In despair or with thoughts of hurting yourself, the number 116-123 (Hungary) is waiting for your call; if you are in acute danger, 112 is the right one. If you are outside Hungary, call your local emergency number (112 in the EU).
+If the discussions have led nowhere for months, the searching wears you out, or the other regularly abuses your openness, involving a psychologist or a mediator is a good idea. If the other intimidates, threatens or abuses you, do not look for collaboration, and do not start with mediation: ask for individual help from a psychologist or your family doctor, enquire at the victim support helpline, and in danger call 112. In despair or with self-harming thoughts, the 116-123 number awaits your call; if you are in acute danger, 112 is the right one.
 
 ## Literature and limits {d}
 
-[kutatás] Our sources: Ogunyemi 2010 (profile and residency evaluation), Sportsman 2007 (health-profession students), Labrague 2018 (nursing review; the integrating style was the most common), Kulesa 2023 (change during the first residency year) and Zhang 2024 (employees; the depression score of the high coordinating group was lower than that of the high yielding group, but the study is cross-sectional, so no causal conclusion can be drawn).
+[kutatás] Our sources: Ogunyemi 2010 (profile and resident evaluation), Sportsman 2007 (health students), Labrague 2018 (nursing review, the integrating style was the most frequent), Kulesa 2023 (change in the first year of residency) and Zhang 2024 (an online survey of 1,312 employees; the depression score of the high coordination group was lower than that of the high concession group, but the result rests on a survey, so no causal conclusion can be drawn).
 
 To sum up the limits: a short, local, non-validated set of questions that no professional has reviewed; the result is a momentary tendency, not a trait. If the arguments stay unbearable, seek professional help.

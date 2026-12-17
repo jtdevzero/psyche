@@ -186,6 +186,8 @@ const SCALES = {
 // magyar fordítás: házi fordítás, nem validált (a tételszámok eltérhetnek a közölt alskálákétól)
 
 // magyar szöveg: helyi, nem validált; a tételek saját szövegezésűek, nem az eredeti Janssen-tételek fordításai
+
+// magyar fordítás: helyi; az eredeti angol skála validált, a magyar szöveget hivatalos validációval nem vetették össze
 const ITEMS = [
   // SES (14)
   {n:1, scale:'ses', t:'Amikor egy nagyon vonzó embert látok, már az is felizgat.'},

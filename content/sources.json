@@ -3494,31 +3494,61 @@
       "label": "Park · Making sense of the meaning literature: an integrative review of meaning making and its effects on adjustment to stressful life events",
       "type": "Elméleti áttekintés",
       "ref": "20192563",
-      "year": 2010
+      "year": 2010,
+      "claimCheck": {
+        "on": "2026-12-16",
+        "basis": "PubMed-absztrakt",
+        "result": "részben alátámasztott",
+        "note": "Az absztrakt szerint az empirikus kutatás elmarad az elméletektől; az „alkalmazkodással összefügg” állítás nem szerepel, ezért kikerült."
+      }
     },
     "naghiyaee2020": {
       "label": "Naghiyaee és mtsai · The Psychometric Properties of the Meaning in Life Questionnaire (MLQ) in Patients with Life-Threatening Illnesses",
       "type": "Mérőeszköz-vizsgálat (301 beteg)",
       "ref": "32963500",
-      "year": 2020
+      "year": 2020,
+      "claimCheck": {
+        "on": "2026-12-16",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott",
+        "note": "301 életveszélyes betegséggel élő beteg (rák, sclerosis multiplex), Irán."
+      }
     },
     "lijb2019": {
       "label": "Li és mtsai · Meaning in life, self-control and psychological distress among adolescents: A cross-national study",
       "type": "Keresztmetszeti vizsgálat (549 serdülő)",
       "ref": "30580135",
-      "year": 2019
+      "year": 2019,
+      "claimCheck": {
+        "on": "2026-12-16",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott",
+        "note": "270 kínai és 279 olasz serdülő."
+      }
     },
     "negrusubtirica2016": {
       "label": "Negru-Subtirica és mtsai · The meaningful identity: A longitudinal look at the interplay between identity and meaning in life in adolescence",
       "type": "Követéses vizsgálat (1062 serdülő)",
       "ref": "27598255",
-      "year": 2016
+      "year": 2016,
+      "claimCheck": {
+        "on": "2026-12-16",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott",
+        "note": "1062 serdülő, három mérés egy tanév alatt."
+      }
     },
     "qiu2022": {
       "label": "Qiu és mtsai · The influence of meaning in life on children and adolescents' problematic smartphone use: A three-wave multiple mediation model",
       "type": "Követéses vizsgálat (478 gyermek)",
       "ref": "34920329",
-      "year": 2022
+      "year": 2022,
+      "claimCheck": {
+        "on": "2026-12-16",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott",
+        "note": "478 kínai gyermek és serdülő, átlagéletkor 11,26 év."
+      }
     },
     "killingsworth2010": {
       "label": "Killingsworth és Gilbert · A wandering mind is an unhappy mind",
@@ -3640,13 +3670,25 @@
       "label": "Borritz és mtsai · Burnout among employees in human service work: design and baseline findings of the PUMA study",
       "type": "Követéses vizsgálat alapfelmérése (2391 fő)",
       "ref": "16449044",
-      "year": 2006
+      "year": 2006,
+      "claimCheck": {
+        "on": "2026-12-16",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott",
+        "note": "A szülésznők és otthoni ápolók magas, a vezetők és irodai asszisztensek alacsony értéke, az r-értékek és a 13,9 / 6,0 betegnap az absztraktban szerepel; a fejezet ehhez igazodott."
+      }
     },
     "montgomery2021": {
       "label": "Montgomery és mtsai · Psychometric properties of Copenhagen Burnout Inventory among nurses",
       "type": "Mérőeszköz-vizsgálat (928 ápoló)",
       "ref": "33598963",
-      "year": 2021
+      "year": 2021,
+      "claimCheck": {
+        "on": "2026-12-16",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott",
+        "note": "A minta alabamai kórházak 928 ápolója, a munkához kötött alskála α = 0,89; az „amerikai” megjelölés az absztrakt szerint pontosítva."
+      }
     },
     "li2024": {
       "label": "Li és mtsai · Agreement between the Maslach Burnout Inventory and the Copenhagen Burnout Inventory among emergency physicians and trainees",
@@ -4010,7 +4052,8 @@
       "claimCheck": {
         "on": "2026-12-16",
         "basis": "PubMed-absztrakt",
-        "result": "alátámasztott"
+        "result": "alátámasztott",
+        "note": "40 funkcionálisan ép férfi; a magas SES-csoport erősebben válaszolt, a SIS1-csoportok nem különböztek."
       }
     },
     "bancroft2000": {
@@ -4032,7 +4075,8 @@
       "claimCheck": {
         "on": "2026-12-16",
         "basis": "PubMed-absztrakt",
-        "result": "alátámasztott"
+        "result": "alátámasztott",
+        "note": "A mért értékek közel normális változékonyságot mutatnak férfiaknál és nőknél."
       }
     },
     "janssen2023": {
@@ -4065,7 +4109,8 @@
       "claimCheck": {
         "on": "2026-12-16",
         "basis": "PubMed-absztrakt",
-        "result": "alátámasztott"
+        "result": "alátámasztott",
+        "note": "498 férfi, 18–55 év, 45 tételből 32 maradt."
       }
     },
     "louizos2014": {
@@ -4076,7 +4121,8 @@
       "claimCheck": {
         "on": "2026-12-16",
         "basis": "PubMed-absztrakt",
-        "result": "alátámasztott"
+        "result": "alátámasztott",
+        "note": "PDE5-gátlóval kezelt, pszichogén erekciós zavarral diagnosztizált férfiak, három hónap, két csoport (enyhe, enyhe–közepes)."
       }
     },
     "barlow1986": {
@@ -4287,7 +4333,13 @@
       "label": "Aiello és mtsai · Psychometric properties of the Copenhagen Burnout Inventory (CBI) in Italian Physicians",
       "type": "Mérőeszköz-vizsgálat (915 orvos)",
       "ref": "36006095",
-      "year": 2022
+      "year": 2022,
+      "claimCheck": {
+        "on": "2026-12-16",
+        "basis": "PubMed-absztrakt",
+        "result": "részben alátámasztott",
+        "note": "A 69/90-es határ az absztraktban az egész CBI-re szerepel, alskála nélkül; a fejezet ezt jelzi."
+      }
     },
     "beker2024": {
       "label": "Beker és mtsai · Inter-identity amnesia and memory transfer in dissociative identity disorder: A systematic review with a meta-analysis",
@@ -4548,7 +4600,8 @@
       "claimCheck": {
         "on": "2026-12-16",
         "basis": "PubMed-absztrakt",
-        "result": "alátámasztott"
+        "result": "alátámasztott",
+        "note": "19 rezidens, hivatalos TKI."
       }
     },
     "labrague2018": {
@@ -4559,14 +4612,21 @@
       "claimCheck": {
         "on": "2026-12-16",
         "basis": "PubMed-absztrakt",
-        "result": "alátámasztott"
+        "result": "alátámasztott",
+        "note": "25 vizsgálat; az integráló stílus volt a leggyakoribb, utána az alkalmazkodó."
       }
     },
     "zhang2024": {
       "label": "Zhang és mtsai · The influence of different conflict management styles on depressive symptoms in employees: the mediating role of emotional exhaustion",
       "type": "Keresztmetszeti vizsgálat (1312 munkavállaló)",
       "ref": "39440177",
-      "year": 2024
+      "year": 2024,
+      "claimCheck": {
+        "on": "2026-12-16",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott",
+        "note": "1312 munkavállaló, online felmérés; a magas koordináló csoport depressziós pontszáma alacsonyabb, mint a magas engedő csoporté."
+      }
     },
     "sportsman2007": {
       "label": "Sportsman és Hamilton · Conflict management styles in the health professions",
@@ -4576,7 +4636,8 @@
       "claimCheck": {
         "on": "2026-12-16",
         "basis": "PubMed-absztrakt",
-        "result": "alátámasztott"
+        "result": "alátámasztott",
+        "note": "126 hallgató, hivatalos TKI-normák, az együttműködés 9,8%-nál érte el a 75. percentilist."
       }
     },
     "bruce2024": {
@@ -4594,7 +4655,7 @@
         "on": "2026-12-16",
         "basis": "PubMed-absztrakt",
         "result": "alátámasztott",
-        "note": "57, majd 45 rezidens; a domináns mód a felénél változott, két kevéssé határozott mód között; csak a kompromisszum csökkent: az absztrakt szerint."
+        "note": "57 első, 45 második felmérést kitöltő rezidens; hat hónap különbség."
       }
     },
     "gelfand2002": {
@@ -5403,25 +5464,49 @@
       "label": "Berthold és Ruch · Satisfaction with life and character strengths of non-religious and religious people: it's practicing one's religion that makes the difference",
       "type": "Keresztmetszeti vizsgálat (20 538 fő)",
       "ref": "25177303",
-      "year": 2014
+      "year": 2014,
+      "claimCheck": {
+        "on": "2026-12-16",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott",
+        "note": "N = 20 538."
+      }
     },
     "coelhojunior2022": {
       "label": "Coelho-Júnior és mtsai · Religiosity/Spirituality and Mental Health in Older Adults: A Systematic Review and Meta-Analysis of Observational Studies",
       "type": "Szisztematikus áttekintés és metaanalízis (102 vizsgálat)",
       "ref": "35646998",
-      "year": 2022
+      "year": 2022,
+      "claimCheck": {
+        "on": "2026-12-16",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott",
+        "note": "102 vizsgálat, 79 918 idős (60+)."
+      }
     },
     "captari2018": {
       "label": "Captari és mtsai · Integrating clients' religion and spirituality within psychotherapy: A comprehensive meta-analysis",
       "type": "Metaanalízis (97 vizsgálat)",
       "ref": "30221353",
-      "year": 2018
+      "year": 2018,
+      "claimCheck": {
+        "on": "2026-12-16",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott",
+        "note": "97 vizsgálat, N = 7181."
+      }
     },
     "balboni2022": {
       "label": "Balboni és mtsai · Spirituality in Serious Illness and Health",
       "type": "Szisztematikus áttekintés",
       "ref": "35819420",
-      "year": 2022
+      "year": 2022,
+      "claimCheck": {
+        "on": "2026-12-16",
+        "basis": "PubMed-absztrakt",
+        "result": "részben alátámasztott",
+        "note": "Csak az absztraktot olvastam: 371 súlyos betegséggel foglalkozó cikk, szakértői (Delphi) konszenzus."
+      }
     },
     "gottman1992": {
       "label": "Gottman és Levenson · Marital processes predictive of later dissolution: behavior, physiology, and health",
@@ -5466,14 +5551,20 @@
       "claimCheck": {
         "on": "2026-12-16",
         "basis": "PubMed-absztrakt",
-        "result": "alátámasztott"
+        "result": "alátámasztott",
+        "note": "A 82,6% és 92,7% besorolási pontosság; az absztrakt nem mondja, hogy új mintán igazolták-e, ezért a fejezet nem jóslatként írja."
       }
     },
     "carrere1999": {
       "label": "Carrère és Gottman · Predicting divorce among newlyweds from the first three minutes of a marital conflict discussion",
       "type": "Követéses vizsgálat (124 újházas pár, 6 év)",
       "ref": "10526767",
-      "year": 1999
+      "year": 1999,
+      "claimCheck": {
+        "on": "2026-12-16",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "carrere2000": {
       "label": "Carrère és mtsai · Predicting marital stability and divorce in newlywed couples",
@@ -5507,7 +5598,13 @@
       "label": "Driver és Gottman · Daily marital interactions and positive affect during marital conflict among newlywed couples",
       "type": "Párokon végzett megfigyeléses vizsgálat (49 újházas pár)",
       "ref": "15386956",
-      "year": 2004
+      "year": 2004,
+      "claimCheck": {
+        "on": "2026-12-16",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott",
+        "note": "Megfigyeléses, korrelációs vizsgálat (49 pár)."
+      }
     },
     "sommer2019": {
       "label": "Sommer és mtsai · The Relation Between Contempt, Anger, and Intimate Partner Violence: A Dyadic Approach",
@@ -5572,7 +5669,7 @@
         "on": "2026-12-16",
         "basis": "PubMed-absztrakt",
         "result": "alátámasztott",
-        "note": "60 vizsgálat; a kapcsolatok nem általában nagyok; az egyéni skálahasználat korrekciója javasolt: az absztrakt szerint."
+        "note": "A záró megállapítás: a személyes skálahasználat kontrollja tanácsos."
       }
     },
     "sagiv2022": {
@@ -5602,7 +5699,7 @@
         "on": "2026-12-16",
         "basis": "PubMed-absztrakt",
         "result": "alátámasztott",
-        "note": "Két vizsgálat (n=234 és n=215); a hedonizmus és a stimuláció negatívan függött össze az osztályzatokkal: az absztrakt szerint."
+        "note": "Az 1. vizsgálat PVQ-40, a 2. PVQ-RR; nem PVQ-21."
       }
     },
     "bardi2009": {
@@ -5631,7 +5728,13 @@
       "label": "Zercher és mtsai · The comparability of the universalism value over time and across countries in the European Social Survey: exact vs. approximate measurement invariance",
       "type": "Mérési invariancia-vizsgálat (173 071 fő)",
       "ref": "26089811",
-      "year": 2015
+      "year": 2015,
+      "claimCheck": {
+        "on": "2026-12-16",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott",
+        "note": "Csak az univerzalizmus értékének mérési invarianciáját vizsgálták az ESS-ben."
+      }
     },
     "fischer2015": {
       "label": "Fischer és Boer · Motivational Basis of Personality Traits: A Meta-Analysis of Value-Personality Correlations",
@@ -8080,7 +8183,13 @@
       "label": "Dugas és mtsai · Generalized anxiety disorder: a preliminary test of a conceptual model",
       "type": "Esetkontroll vizsgálat",
       "ref": "9613027",
-      "year": 1998
+      "year": 1998,
+      "claimCheck": {
+        "on": "2026-12-16",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott",
+        "note": "24 beteg, 20 kontroll; az absztrakt a bizonytalanság-intoleranciát „kulcsfontosságúnak” mondja az elkülönítésben."
+      }
     },
     "carleton2012": {
       "label": "Carleton és mtsai · Increasingly certain about uncertainty: Intolerance of uncertainty across anxiety and depression",
@@ -8121,7 +8230,7 @@
         "on": "2026-12-16",
         "basis": "PubMed-absztrakt",
         "result": "alátámasztott",
-        "note": "N = 1747 nem klinikai minta; az EFA két tényezőt adott, a CFA nem igazolta; további megerősítés kell: az absztrakt szerint."
+        "note": "N = 1747; a megerősítő faktorelemzés nem erősítette meg a kéttényezős szerkezetet, a feltáró igen; α = 0,897; r = 0,438 az észlelt stresszel."
       }
     },
     "feng2022": {
@@ -8138,8 +8247,8 @@
       "claimCheck": {
         "on": "2026-12-17",
         "basis": "PubMed-rekord",
-        "result": "visszavont",
-        "note": "A PubMed 'Retracted Publication' jelzéssel látja el (PMID 35756321); fejezet nem hivatkozhat rá."
+        "result": "nem alátámasztott",
+        "note": "Visszavont közlemény (PubMed: RETRACTED ARTICLE; visszavonás: Front Psychol 2023;14:1339783). Egyik fejezet sem hivatkozik rá."
       }
     },
     "broos2024": {
@@ -8623,15 +8732,32 @@
     },
     "kristensen2005": {
       "label": "Kristensen és mtsai · The Copenhagen Burnout Inventory: A new tool for the assessment of burnout",
-      "type": "Mérőeszköz-fejlesztés",
+      "type": "Mérőeszköz-fejlesztés (CBI)",
       "ref": "https://doi.org/10.1080/02678370500297720",
-      "year": 2005
+      "year": 2005,
+      "claimCheck": {
+        "on": "2026-12-16",
+        "basis": "Crossref-rekord (DOI)",
+        "result": "részben alátámasztott",
+        "note": "A DOI-rekord (Crossref) a szerzőt, a címet, a folyóiratot (Work & Stress, 19. évf.) és az évet igazolja; az absztraktot nem olvastam, ezért a fejezet csak azt állítja, hogy a CBI-t ez a közlemény írta le."
+      }
     },
     "martos2012": {
       "label": "Martos és Konkolÿ Thege · Those who search and those who find – Assessing the presence of and search for the meaning in life with the Hungarian version of the Meaning in Life Questionnaire",
       "type": "Mérőeszköz-adaptáció (magyar MLQ, négy minta, 1290 fő)",
       "ref": "https://doi.org/10.1556/mpszle.67.2012.1.8",
       "year": 2012
+    },
+    "cowden2022": {
+      "label": "Cowden és mtsai · Religious/spiritual struggles and psychological distress: A test of three models in a longitudinal study of adults with chronic health conditions",
+      "type": "Követéses vizsgálat (302 felnőtt, krónikus betegség)",
+      "ref": "34398979",
+      "year": 2022,
+      "claimCheck": {
+        "on": "2026-12-16",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     }
   }
 }

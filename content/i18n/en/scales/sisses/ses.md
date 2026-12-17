@@ -17,7 +17,9 @@ This is not a diagnosis and not a ranking. It is the imprint of a propensity, wh
 
 The SES consists of fifteen statements, each of which describes a stimulus or situation and asks whether it arouses you ("very much not" to "very much", 1–4). There is no reverse-keyed item, so the average runs between 1 and 4. Among the items are a sight ("a sexy picture"), touch, mood, fantasy, a spontaneous situation, and the familiar attraction that appears in a long relationship.
 
-The instrument was made for measuring men's sexual excitation and inhibition propensities in the early 2000s, and the factor analysis produced one excitation factor (SES) and two inhibition factors (SIS1, SIS2). The Hungarian version of this questionnaire is a translation made locally; it was not compared item by item with the English, and it has not been tried out on a Hungarian sample either. Several items are tailored to a male heterosexual situation (the fantasy, the attractive woman, the erection), so they do not fit everyone equally. A different instrument was developed for women, and the authors discuss the male and female versions separately.
+The instrument was developed in the early 2000s to measure men's propensity for sexual excitation and inhibition, and factor analysis yielded one excitation (SES) and two inhibition (SIS1, SIS2) factors. The Hungarian version of this questionnaire is a locally made translation; it was not compared item by item with the English, and it has not been tried on a Hungarian sample. Several items are tailored to a male heterosexual situation (the fantasy, the attractive woman, the erection), so it does not fit everyone equally. A different instrument was developed for women, and the authors discuss the male and the female versions separately (Bancroft et al. 2009).
+
+If you are a woman, non-binary, in a same-sex relationship or asexual, the result is less interpretable: nothing is wrong with you, the questions are simply not about you, and the score says little about your propensity for arousal. In that case a different instrument is needed, for example the female version, or a conversation with a professional. This is why the cases below are men as well.
 
 [kutatás] In a 2008 study involving 2,045 university students (1,067 women, 978 men), women reached lower excitation and higher inhibition values than men, although it was possible to apply the original scales to women as well (Carpenter et al.).
 
@@ -25,11 +27,11 @@ The SES does not measure the content of desire, orientation, the quality of the 
 
 ## How it works {d}
 
-[modell] According to the dual control model, the sexual response is the joint result of two systems: one increases arousal, the other puts the brakes on it, and people differ in how great their propensity is for each. According to Bancroft and colleagues, both propensities show a nearly normal distribution, so the "middle" is common.
+[modell] According to the dual control model, the sexual response is the joint result of two systems: one increases arousal, the other inhibits it, and people differ in how strong their propensity is for each. According to the summary by Bancroft and colleagues (2009), the values measured in men and women show close to normal variability, so the "middle" is the common one, and a "normal" level of inhibition proneness may be adaptive.
 
 The SES describes that accelerator. With a high value, a smaller stimulus is enough: attention quickly turns to the body or the situation, and the response comes surprisingly fast. With a lower value, more conditions are needed together: calm, attachment, a slower build-up, a good mood. Both are working variants.
 
-[kutatás] In an experiment with 40 men in which threatening and non-threatening erotic films were shown, the high-SES group responded more strongly overall (Janssen et al. 2002b). This speaks in favor of the subscale.
+[kutatás] In an experiment with 40 men in which threatening and non-threatening erotic films were shown, the high-SES group responded more strongly overall, whereas the high and low SIS1 groups did not differ (Janssen et al. 2002b). This speaks for the validity of the scale.
 
 The SES "pedal", however, is not independent of context either. The same person, with the same propensity, exhausted, at dawn, after an argument, responds less. The score is not the moment but the typical propensity.
 
@@ -39,7 +41,7 @@ The origin of the sensitivity cannot be told from fifteen sentences, and several
 
 [modell] One is temperament and constitution: people respond differently to stimuli from the start, and this can extend to the sexual area. Another is learning: if arousal was tied early on to safe, joyful experiences, the "pedal" can more easily be sensitive; if it was tied to shame or secrecy, it can even become dulled. The third is the current life stage: relationship, stress, mood, age, medications, sleep.
 
-[kutatás] Research summaries link the SES to desire and responsiveness, and it also played a role in the study of excessive sexuality and asexuality (Janssen and Bancroft, 2023, based on 152 publications). In a Polish study surveying 498 men, the SES was moderately associated with the frequency of sexual activity, hypersexual behavior and risk-taking.
+[kutatás] Research summaries link the SES with desire and responsiveness, and it has played a part in the study of hypersexuality and asexuality (Janssen and Bancroft, 2023, based on 152 publications). In a Polish study surveying 498 men aged 18 to 55, the SES was moderately associated with the frequency of sexual activity, hypersexual behaviour and risk-taking.
 
 [magyarázat] These are group-level associations. Whether the value is small or large, it does not reveal where it developed, and it does not prove any childhood experience. Someone who grew up in a strict, shame-based atmosphere will not necessarily score low, and someone who grew up more freely will not necessarily score high.
 
@@ -66,7 +68,7 @@ The excitation propensity comes into the center of attention when the two people
 
 [modell] A common loop: the pedal responds more slowly, so someone interprets desire as "missing", this makes them anxious, and the anxiety pushes the system toward the brake, so it gets going even less. The loop on the other side: because of shame about getting going quickly, someone suppresses or hides their arousal, and this takes them further from their partner.
 
-In the 2014 study by Louizos and colleagues, among men treated for psychogenic erectile difficulty, in the milder group the SES rose and inhibition fell over three months, while in the more severe group the SES fell further. According to the authors, however, the scales did little to predict erectile function, so an individual outcome cannot be read from the score.
+[kutatás] Louizos and colleagues (2014), studying men diagnosed with psychogenic erectile dysfunction and treated with PDE5 inhibitors, found over three months that in the more mildly affected group the SES rose and the SIS1 and SIS2 fell; in the mild-to-moderately affected group the SES fell further and the SIS1 rose. However, the scales were of little help in predicting erectile function, so an individual outcome cannot be read from the score.
 
 ## Areas of life
 
@@ -76,13 +78,13 @@ In the 2014 study by Louizos and colleagues, among men treated for psychogenic e
 
 **Work and tempo.** In long, tight periods the pedal wears down, and this does not mean the relationship is getting worse.
 
-**Health.** Sleep, alcohol, medications, hormonal and other physical factors all influence it, and the questionnaire does not see this.
+**Health.** Sleep, alcohol, medications, hormonal and other physical factors all influence it, and the questionnaire cannot see this. Alcohol can temporarily inhibit and dull, and too little sleep and lasting stress can also reduce how easily arousal starts. Some medications, such as certain antidepressants, can also change sexual functioning. If you suspect this, do not stop or change the medication on your own: discuss it with your doctor, who can review the dose or the options.
 
 ## Strengths and blind spots
 
 *Strengths.* Easily starting arousal can give a rich bodily and sensual life, and initiating and playfulness come more easily. Alongside a lower excitation propensity there is often an attentive, slowly building intimacy attuned to the relationship.
 
-*Blind spots.* With a high propensity, distraction, risk going astray, and a different pace from the partner can be hard. With a lower value, misunderstanding desire as a "lack", and having to explain yourself in the relationship. Self-report can distort: what "easily arouses" in the questionnaire can be hindered in practice.
+*Blind spots.* With a high propensity, distraction, taking riskier situations (in the Polish study the SES was moderately associated with sexual risk-taking, Nowosielski et al. 2021) and a different tempo from your partner can be difficult. With a lower value, mistaking desire for "lack" and having to explain yourself in the relationship. Self-report can distort: what "easily arouses" on the questionnaire may be inhibited in practice.
 
 ## Distinctions
 
@@ -90,7 +92,7 @@ In the 2014 study by Louizos and colleagues, among men treated for psychogenic e
 
 **SES and SIS.** The excitation and inhibition sides are independent propensities: someone can be at the same time easily aroused and very inhibited.
 
-**Mood.** A bad period or lasting tension can in itself dull arousal, and on paper this cannot be separated from the constitutional propensity.
+**Mood.** A bad period or lasting tension can in itself dampen arousal, and the questionnaire cannot separate this from the constitutional propensity.
 
 **Sexual functioning disorder.** The SES does not measure a diagnosis. If you have a lasting complaint, it is a matter for a medical and sex-therapy assessment.
 
@@ -112,7 +114,7 @@ Besides the accelerator (SES), two brakes appear in the model: one is fear of fa
 
 ## Cases
 
-Dániel, Réka and Tamás are fictional characters, standing for no real people. For you it may be different.
+Dániel, Márk and Tamás are fictional characters, they do not stand for real people. It may be different for you.
 
 ### Dániel, 27, developer
 
@@ -130,11 +132,11 @@ What does this show? The difference was one of tempo, not of attraction.
 
 [kérdés] What do you think you need in order to "get there"?
 
-### Réka, 38, teacher
+### Márk, 38, teacher
 
-According to Réka, "there is no spontaneous desire for her". She is tired with small children, and her husband says that she never initiates. Réka is ashamed of this, and she thinks something is missing in her.
+Márk says "I have no spontaneous desire." He is tired with small children, and his partner says he has not initiated for a long time. Márk is ashamed of this and believes something is missing in him.
 
-[példa] The male version is only an approximation here, but the pattern is familiar: in her, desire appears more as a response, after connecting, and exhaustion reduces it further.
+[példa] In Márk's case desire comes more slowly, after rest and connection, and exhaustion lowers it further. It may be that the gas pedal reacts more slowly, and also that the brake (SIS) works more strongly; the SES alone does not separate these.
 
 > "When I'm rested and I feel that you're paying attention to me, then yes."
 > "Then together we'll figure out how you can have more of those occasions."
@@ -203,7 +205,7 @@ When you notice a judging thought ("there's something wrong with me"), rewrite i
 
 ## When is it worth asking for help?
 
-It is worth turning to a professional (family doctor, urologist, sex therapist, psychologist) if the arousal difficulty has lasted for months and causes suffering, if it appeared suddenly, alongside medication, illness or worsening mood, or if it puts pressure on your relationship. If your thoughts are about the pointlessness of life or about harming yourself, you can call the Lelki Elsősegély (Emotional First Aid) line at 116-123 (Hungary) at any time, and in case of immediate danger 112 is the first call. If you are outside Hungary, call your local emergency number (112 in the EU).
+See a professional (family doctor, urologist, sex therapist, psychologist) if the arousal difficulty has lasted for months and causes distress, if it appeared suddenly alongside medication, illness or worsening mood, or if it puts pressure on your relationship. See a doctor also if you feel pain during intimacy. If you have experienced coercion or violence, or after an earlier hurtful experience you withdraw from intimacy, it is not your fault, and it does not depend on the questionnaire: a psychologist or sex therapist can help, and in a relationship both parties have the right to say no. In immediate danger, call 112. If your thoughts are about the meaninglessness of life or about harming yourself, you can call the 116-123 Lelki Elsősegély (emotional first aid) line at any time, and in immediate danger 112 is the first call.
 
 ## Literature and limitations {d}
 

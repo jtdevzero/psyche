@@ -17,7 +17,9 @@ Das ist keine Diagnose und keine Rangliste. Es ist der Abdruck einer Neigung, di
 
 Die SES besteht aus fünfzehn Aussagen, von denen jede einen Reiz oder eine Situation beschreibt und fragt, ob sie dich erregt („überhaupt nicht“ bis „sehr“, 1–4). Eine umgekehrte Aussage gibt es nicht, der Mittelwert liegt also zwischen 1 und 4. Unter den Aussagen sind ein Anblick („ein sexy Bild“), Berührung, Stimmung, Fantasie, eine spontane Situation und die vertraute Anziehung, die in einer langen Beziehung auftritt.
 
-Das Instrument wurde Anfang der 2000er Jahre zur Messung der sexuellen Erregungs- und Hemmungsneigung bei Männern entwickelt, und die Faktorenanalyse brachte einen Erregungsfaktor (SES) und zwei Hemmungsfaktoren (SIS1, SIS2) hervor. Die ungarische Fassung dieses Fragebogens ist eine vor Ort angefertigte Übersetzung, sie wurde nicht Aussage für Aussage mit dem Englischen verglichen und auch nicht an einer ungarischen Stichprobe erprobt. Mehrere Aussagen sind auf eine männliche heterosexuelle Situation zugeschnitten (die Fantasie, die attraktive Frau, die Erektion), deshalb passen sie nicht auf alle gleich gut. Für Frauen wurde ein anderes Instrument entwickelt, und die Autoren behandeln die männliche und die weibliche Fassung getrennt.
+Das Instrument wurde Anfang der 2000er Jahre entwickelt, um die Neigung von Männern zu sexueller Erregung und Hemmung zu messen, und die Faktorenanalyse ergab einen Erregungs- (SES) und zwei Hemmungsfaktoren (SIS1, SIS2). Die ungarische Fassung dieses Fragebogens ist eine vor Ort angefertigte Übersetzung; sie wurde nicht Item für Item mit dem Englischen verglichen und auch an keiner ungarischen Stichprobe erprobt. Mehrere Items sind auf eine männlich-heterosexuelle Situation zugeschnitten (die Fantasie, die attraktive Frau, die Erektion), daher passt es nicht für alle gleich. Für Frauen wurde ein anderes Instrument entwickelt, und die Autoren behandeln die männliche und die weibliche Fassung getrennt (Bancroft et al. 2009).
+
+Wenn du eine Frau bist, nicht-binär, gleichgeschlechtlich lebst oder asexuell bist, ist das Ergebnis weniger deutbar: Mit dir ist nichts falsch, die Fragen handeln nur nicht von dir, und der Wert sagt wenig über deine Erregungsneigung. Dann braucht es ein anderes Instrument, etwa die weibliche Fassung, oder ein Gespräch mit einer Fachperson. Deshalb sind auch die folgenden Fälle Männer.
 
 [kutatás] In einer Studie von 2008 mit 2045 Studierenden (1067 Frauen, 978 Männer) erreichten Frauen niedrigere Erregungs- und höhere Hemmungswerte als Männer, obwohl sich die ursprünglichen Skalen auch auf Frauen anwenden ließen (Carpenter et al.).
 
@@ -25,11 +27,11 @@ Die SES misst nicht den Inhalt des Verlangens, nicht die Orientierung, nicht die
 
 ## Wie es funktioniert {d}
 
-[modell] Nach dem Dual-Control-Modell ist die sexuelle Reaktion das gemeinsame Ergebnis zweier Systeme: Das eine steigert die Erregung, das andere bremst sie, und Menschen unterscheiden sich darin, wie groß ihre Neigung zu beiden ist. Nach Bancroft und Kolleginnen und Kollegen zeigen beide Neigungen eine annähernd normale Verteilung, die „Mitte“ ist also häufig.
+[modell] Nach dem Dual-Control-Modell ist die sexuelle Reaktion das gemeinsame Ergebnis zweier Systeme: Das eine steigert die Erregung, das andere hemmt sie, und Menschen unterscheiden sich darin, wie stark ihre Neigung zu beiden ist. Nach der Zusammenfassung von Bancroft und Kollegen (2009) zeigen die bei Männern und Frauen gemessenen Werte eine annähernd normale Variabilität, das „Mittlere" ist also das Häufige, und ein „normales" Maß an Hemmungsneigung kann anpassungsfähig sein.
 
 Die SES beschreibt dieses Gaspedal. Bei einem hohen Wert genügt ein kleinerer Reiz: Die Aufmerksamkeit wendet sich rasch dem Körper oder der Situation zu, und die Reaktion kommt überraschend schnell. Bei einem niedrigeren Wert braucht es mehrere Bedingungen zusammen: Ruhe, Bindung, einen langsameren Aufbau, gute Stimmung. Beides sind funktionierende Varianten.
 
-[kutatás] In einem Experiment mit 40 Männern, bei dem bedrohliche und nicht bedrohliche erotische Filme gezeigt wurden, reagierte die Gruppe mit hoher SES insgesamt stärker (Janssen et al. 2002b). Das spricht für die Subskala.
+[kutatás] In einem Experiment mit 40 Männern, denen bedrohliche und nicht bedrohliche erotische Filme gezeigt wurden, reagierte die Gruppe mit hohem SES insgesamt stärker, während sich die Gruppen mit hohem und niedrigem SIS1 nicht unterschieden (Janssen et al. 2002b). Das spricht für die Gültigkeit der Skala.
 
 Das „Pedal“ der SES ist jedoch auch nicht unabhängig vom Kontext. Derselbe Mensch mit derselben Neigung reagiert erschöpft, im Morgengrauen, nach einem Streit weniger. Der Wert ist nicht der Augenblick, sondern die typische Neigung.
 
@@ -39,7 +41,7 @@ Den Ursprung der Empfindlichkeit kann man aus fünfzehn Sätzen nicht sagen, und
 
 [modell] Einer ist Temperament und Konstitution: Menschen reagieren von vornherein unterschiedlich auf Reize, und das kann sich auch auf den sexuellen Bereich erstrecken. Ein anderer ist das Lernen: Wenn die Erregung früh an sichere, freudvolle Erlebnisse gebunden war, kann das „Pedal“ leichter empfindlich sein; wenn sie an Scham oder Geheimhaltung gebunden war, kann es sogar abstumpfen. Der dritte ist die jetzige Lebensphase: Beziehung, Stress, Stimmung, Alter, Medikamente, Schlaf.
 
-[kutatás] Forschungsübersichten bringen die SES mit Verlangen und Ansprechbarkeit in Verbindung, und sie spielte auch bei der Untersuchung übermäßiger Sexualität und Asexualität eine Rolle (Janssen und Bancroft, 2023, auf Grundlage von 152 Veröffentlichungen). In einer polnischen Studie mit 498 befragten Männern ging die SES in mittlerem Maß mit der Häufigkeit sexueller Aktivität, hypersexuellem Verhalten und Risikobereitschaft einher.
+[kutatás] Forschungsübersichten verbinden den SES mit Verlangen und Ansprechbarkeit, und er spielte auch in der Untersuchung von Hypersexualität und Asexualität eine Rolle (Janssen und Bancroft, 2023, auf Grundlage von 152 Veröffentlichungen). In einer polnischen Studie an 498 Männern zwischen 18 und 55 Jahren hing der SES mäßig mit der Häufigkeit sexueller Aktivität, hypersexuellem Verhalten und Risikobereitschaft zusammen.
 
 [magyarázat] Das sind Zusammenhänge auf Gruppenebene. Ob der Wert klein oder groß ist, verrät nicht, wo er sich entwickelt hat, und beweist kein Kindheitserlebnis. Wer in einer strengen, auf Scham gebauten Atmosphäre aufgewachsen ist, hat nicht unbedingt einen niedrigen Wert, wer freier aufgewachsen ist, nicht unbedingt einen hohen.
 
@@ -66,7 +68,7 @@ Die Erregungsneigung rückt dann in den Mittelpunkt der Aufmerksamkeit, wenn in 
 
 [modell] Ein häufiger Kreislauf: Das Pedal reagiert langsamer, deshalb deutet jemand das Verlangen als „fehlend“, wird davon ängstlich, und die Angst schiebt das System zur Bremse hin, sodass es noch weniger in Gang kommt. Der Kreislauf auf der anderen Seite: Wegen der Scham über das schnelle In-Gang-Kommen unterdrückt oder verbirgt jemand seine Erregung, und das entfernt ihn von seinem Partner.
 
-In der Studie von Louizos und Kolleginnen und Kollegen von 2014 stieg bei den wegen psychogener Erektionsstörung behandelten Männern in der leichteren Gruppe die SES an und die Hemmung sank innerhalb von drei Monaten, während bei der schwereren Gruppe die SES weiter fiel. Nach Ansicht der Autoren sagten die Skalen jedoch die Erektionsfunktion kaum voraus, aus dem Wert lässt sich also kein individueller Verlauf ablesen.
+[kutatás] Louizos und Kollegen (2014) fanden bei Männern mit diagnostizierter psychogener erektiler Dysfunktion, die mit PDE5-Hemmern behandelt wurden, innerhalb von drei Monaten, dass in der leichter betroffenen Gruppe der SES stieg und SIS1 und SIS2 sanken; in der leicht bis mäßig betroffenen Gruppe sank der SES weiter, und SIS1 stieg. Die Skalen halfen jedoch wenig bei der Vorhersage der Erektionsfunktion, daher lässt sich aus dem Wert kein individueller Verlauf ablesen.
 
 ## Lebensbereiche
 
@@ -76,13 +78,13 @@ In der Studie von Louizos und Kolleginnen und Kollegen von 2014 stieg bei den we
 
 **Arbeit und Tempo.** In langen, engen Zeiten nutzt sich das Pedal ab, und das bedeutet nicht, dass die Beziehung schlechter wird.
 
-**Gesundheit.** Schlaf, Alkohol, Medikamente, hormonelle und andere körperliche Faktoren beeinflussen es alle, das sieht der Fragebogen nicht.
+**Gesundheit.** Schlaf, Alkohol, Medikamente, hormonelle und andere körperliche Faktoren beeinflussen alles, und der Fragebogen sieht das nicht. Alkohol kann vorübergehend hemmen und dämpfen, und zu wenig Schlaf und anhaltender Stress können ebenfalls verringern, wie leicht die Erregung einsetzt. Manche Medikamente, etwa bestimmte Antidepressiva, können die sexuelle Funktion ebenfalls verändern. Wenn du das vermutest, setze das Medikament nicht eigenmächtig ab und ändere es nicht: Besprich es mit deiner Ärztin bzw. deinem Arzt, die oder der Dosis oder Alternativen prüfen kann.
 
 ## Stärken und blinde Flecken
 
 *Stärken.* Leicht beginnende Erregung kann ein reiches körperliches und sinnliches Erleben geben, Initiative und Spielfreude fallen leichter. Neben einer niedrigeren Erregungsneigung ist oft eine aufmerksame, langsam aufbauende, auf die Beziehung eingestimmte Intimität vorhanden.
 
-*Blinde Flecken.* Bei hoher Neigung können Ablenkung, entgleisendes Risiko und ein abweichendes Tempo mit dem Partner schwierig sein. Bei einem niedrigeren Wert das Missverstehen des Verlangens als „Mangel“ und das Sich-Rechtfertigen in der Beziehung. Die Selbstauskunft kann verzerren: Was im Fragebogen „leicht erregt“, kann in der Praxis gehemmt sein.
+*Blinde Flecken.* Bei hoher Neigung können Ablenkung, das Eingehen riskanterer Situationen (in der polnischen Studie hing der SES mäßig mit sexueller Risikobereitschaft zusammen, Nowosielski et al. 2021) und ein abweichendes Tempo mit dem Partner schwierig sein. Bei niedrigerem Wert: Verlangen als „Mangel" misszuverstehen und sich in der Beziehung rechtfertigen zu müssen. Selbstauskunft kann verzerren: Was im Fragebogen „leicht erregt", kann in der Praxis gehemmt sein.
 
 ## Abgrenzung
 
@@ -90,7 +92,7 @@ In der Studie von Louizos und Kolleginnen und Kollegen von 2014 stieg bei den we
 
 **SES und SIS.** Die Erregungs- und die Hemmungsseite sind voneinander unabhängige Neigungen: Jemand kann zugleich leicht erregbar und sehr gehemmt sein.
 
-**Gemütszustand.** Eine schlechte Zeit oder anhaltende Anspannung kann die Erregung schon für sich dämpfen, und das lässt sich auf dem Papier nicht von der konstitutionellen Neigung trennen.
+**Stimmungslage.** Eine schlechte Phase oder anhaltende Anspannung kann die Erregung schon für sich dämpfen, und der Fragebogen kann das nicht von der konstitutionellen Neigung trennen.
 
 **Sexuelle Funktionsstörung.** Die SES misst keine Diagnose. Wenn du anhaltende Beschwerden hast, ist das Sache einer ärztlichen und sexualtherapeutischen Abklärung.
 
@@ -112,7 +114,7 @@ Neben dem Gaspedal (SES) gibt es im Modell zwei Bremsen: Die eine ist die Angst 
 
 ## Fallbeispiele
 
-Dániel, Réka und Tamás sind erfundene Figuren und stehen für keine realen Menschen. Bei dir kann es auch anders sein.
+Dániel, Márk und Tamás sind erfundene Figuren, sie stehen nicht für wirkliche Menschen. Bei dir kann es anders sein.
 
 ### Dániel, 27, Entwickler
 
@@ -130,11 +132,11 @@ Was sieht man daran? Der Unterschied betraf das Tempo, nicht die Anziehung.
 
 [kérdés] Was brauchst du deiner Meinung nach, um „anzukommen“?
 
-### Réka, 38, Lehrerin
+### Márk, 38 Jahre, Lehrer
 
-Nach Rékas Worten gibt es „bei ihr kein spontanes Verlangen“. Mit kleinen Kindern ist sie müde, und ihr Mann sagt, dass sie nie die Initiative ergreift. Réka schämt sich dafür und glaubt, dass ihr etwas fehlt.
+Márk sagt, „bei ihm gebe es kein spontanes Verlangen". Mit kleinen Kindern ist er müde, und sein Partner sagt, dass er schon lange nichts mehr initiiert. Márk schämt sich dafür und glaubt, dass ihm etwas fehlt.
 
-[példa] Die männliche Fassung ist hier nur eine Annäherung, aber das Muster ist vertraut: Bei ihr tritt das Verlangen eher als Reaktion auf, nach dem Sich-Verbinden, und die Erschöpfung verringert es weiter.
+[példa] Bei Márk kommt das Verlangen eher langsamer, nach Erholung und Verbundenheit, und die Erschöpfung senkt es weiter. Es kann sein, dass das Gaspedal langsamer reagiert und auch, dass die Bremse (SIS) stärker wirkt; der SES allein trennt das nicht.
 
 > „Wenn ich ausgeruht bin und spüre, dass du auf mich achtest, dann schon.“
 > „Dann überlegen wir gemeinsam, wie du mehr solche Gelegenheiten haben kannst.“
@@ -203,7 +205,7 @@ Wenn du einen verurteilenden Gedanken bemerkst („mit mir stimmt etwas nicht“
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 
-Es lohnt sich, sich an eine Fachperson (Hausarztpraxis, Urologie, Sexualtherapie, Psychologie) zu wenden, wenn die Erregungsschwierigkeit seit Monaten anhält und Leiden verursacht, wenn sie plötzlich aufgetreten ist, zusammen mit Medikamenten, Krankheit oder Verschlechterung der Stimmung, oder wenn sie deine Beziehung unter Druck setzt. Wenn deine Gedanken von der Sinnlosigkeit des Lebens oder von Selbstverletzung handeln, kannst du die Lelki Elsősegély (seelische Erste Hilfe) unter 116-123 (Ungarn) jederzeit anrufen, und bei unmittelbarer Gefahr ist die 112 der erste Anruf. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+Wende dich an eine Fachperson (Hausärztin bzw. Hausarzt, Urologe, Sexualtherapeut, Psychologe), wenn die Erregungsschwierigkeit seit Monaten besteht und Leid verursacht, wenn sie plötzlich neben Medikamenten, Krankheit oder Stimmungsverschlechterung auftrat oder wenn sie deine Beziehung belastet. Geh auch dann zu einer Ärztin bzw. einem Arzt, wenn du beim Zusammensein Schmerzen empfindest. Wenn du Zwang oder Gewalt erlebt hast oder dich nach einer früheren verletzenden Erfahrung von Intimität zurückziehst, ist das nicht deine Schuld und hängt nicht vom Fragebogen ab: Eine Psychologin oder ein Sexualtherapeut kann helfen, und in einer Beziehung haben beide Seiten das Recht, nein zu sagen. Bei unmittelbarer Gefahr ruf die 112 an. Wenn deine Gedanken um die Sinnlosigkeit des Lebens oder um Selbstverletzung kreisen, kannst du jederzeit die ungarische Telefonseelsorge Lelki Elsősegély (116-123) anrufen, bei unmittelbarer Gefahr ist die 112 der erste Anruf.
 
 ## Literatur und Grenzen {d}
 

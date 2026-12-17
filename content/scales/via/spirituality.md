@@ -5,7 +5,7 @@ instrument: via
 tier: B
 status: mintafejezet
 review: nincs
-sources: [berthold2014, coelhojunior2022, captari2018, balboni2022, park2010]
+sources: [berthold2014, coelhojunior2022, captari2018, balboni2022, park2010, cowden2022]
 related: [via.gratitude, via.hope, via.love]
 updated: 2026-12-15
 ---
@@ -24,9 +24,11 @@ updated: 2026-12-15
 
 A spiritualitás három állításból áll, mindegyiket 1-től 5-ig jellemzed magadra, fordított tétel nélkül. A készlet a VIA-72 saját, rövidített változata; a hivatalossal azonosnak nem tekintem, a magyar validációját nem találtam.
 
+[magyarázat] Három tétel mellett a magas vagy alacsony pontszám nem ugyanazt jelentheti fiatalon és idősebb korban, és kultúránként sem: ahol a közösségi vagy vallási élet természetes keret, ott más a „nagyobb nálam” élménye, mint ahol ez magánügy. Ez a skála a közösségi és vallási életet nem méri: nem tudja, jársz-e valahová, vagy van-e hozzád közel álló közösséged. Gyászban, betegségben, életszakasz-váltásnál ugyanaz a szám mást is jelezhet.
+
 A három tétel inkább célról, értelemről és kapcsolódásról kérdez, mint vallási gyakorlatról vagy hitről. A harmadik („valami nálam nagyobb”) lehet isten, természet, közösség, emberiség, művészet vagy valami megnevezhetetlen. Ezért a skála nem hitértékelés: nem azt mutatja, mit hiszel, hová tartozol, vagy gyakorolsz-e valamit.
 
-Vallásosságot nem mér, és azt sem dönti el, ki mennyire „spirituális”. Három válasznál egy pont sokat számít, a hajszálnyi eltérés semmit nem jelent. A sávokat itt csak mi húztuk meg, nem norma.
+Vallásosságot nem mér, és azt sem dönti el, ki mennyire „spirituális”. Három tételnél egy pont a sávot is átbillentheti, ezért a pontos szám nem fontos. A sávokat itt csak mi húztuk meg, nem norma.
 
 ## Hogyan működik {d}
 
@@ -46,9 +48,9 @@ Hogy nálad mi alakította, azt a kérdőív nem mutatja. Négy lehetséges forr
 
 [magyarázat] Egyik út a családi vagy közösségi hagyomány: ünnepek, szertartások, történetek. Másik a személyes élmény: természetben, zenében, gyászban, szülésnél, betegségben megélt „nagyobb” pillanat. Harmadik a kérdező alkat: aki az értelem kérdéseit vizsgálja, szellemi úton talál rá. Negyedik a kapcsolódás: tanítók, barátok, közösségek.
 
-[magyarázat] Alacsony pontszámnál is több út van: racionális szemlélet, a hagyománnyal való rossz tapasztalat, vagy egyszerűen más erősségek előtérben léte. Ez nem hiány.
+[magyarázat] Alacsony pontszámnál is több út van: racionális szemlélet, a hagyománnyal való rossz tapasztalat, vagy egyszerűen más erősségeid vannak előtérben. Ez nem hiány.
 
-[kutatás] Park (2010) áttekintése szerint a stresszes élethelyzetek után az emberek igyekeznek értelmet találni a történtekben, és ennek a folyamatnak a sikere összefügg az alkalmazkodással.
+[kutatás] Park (2010) áttekintése szerint a stresszes élethelyzetek után az emberek igyekeznek értelmet találni a történtekben, és a jelentésalkotás minősége legalább annyira számíthat, mint a mennyisége; a szerző szerint az empirikus kutatás még elmarad az elméletektől.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -71,7 +73,7 @@ A negyedik és az ötödik mondat torzíthat: a spiritualitás nem erkölcsi ran
 
 [modell] A spirituális érzékenység gyakran veszteségnél, betegségnél, születésnél, nagy döntéseknél, természetben, ünnepeknél és csendben erősödik. Gyengülhet kapkodásban, kimerültségben és ha a közösséggel való kapcsolat sérül.
 
-Az építő kör: gyakorlat – nyugalom – értelemélmény – több gyakorlat. A zárkózó kör: kétely – elhallgatás – magány – még több kétely. A „spirituális elkerülés” is lehetséges: a nagyobb értelemre hivatkozva nem foglalkozol a konkrét fájdalommal [modell].
+[modell] Az építő kör: gyakorlat – nyugalom – értelemélmény – több gyakorlat. A zárkózó kör: kétely – elhallgatás – magány – még több kétely. A „spirituális elkerülés” is lehetséges: a nagyobb értelemre hivatkozva nem foglalkozol a konkrét fájdalommal.
 
 ## Életterületek
 
@@ -83,13 +85,13 @@ Az építő kör: gyakorlat – nyugalom – értelemélmény – több gyakorla
 
 **Barátság.** A mély beszélgetések a barátságokat gazdagítják.
 
-**Egészség.** Súlyos betegségben a spiritualitás támaszt adhat; Balboni és munkatársai (2022) a témát áttekintették. A kezelést nem helyettesíti.
+**Egészség.** Súlyos betegségben a spiritualitás támaszt adhat: Balboni és munkatársai (2022) JAMA-áttekintésükben, 371 súlyos betegséggel foglalkozó cikk alapján, szakértői konszenzussal azt javasolták, hogy a spirituális ellátás legyen része a betegellátásnak. A kezelést nem helyettesíti.
 
 ## Erősségek és vakfoltok
 
-*Erősségek.* Aki ezt hozza, gyakran nyugodtabban viseli a bizonytalanságot, és értelmet talál a nehézségben.
+[magyarázat] *Erősségek.* Aki ezt hozza, lehet, hogy nyugodtabban viseli a bizonytalanságot, és értelmet talál a nehézségben. Csoportszinten a vallásosság/spiritualitás kevesebb szorongással és több értelemélménnyel járt együtt (Coelho-Júnior és mtsai 2022), de ez nem jelenti, hogy nálad is így van.
 
-*Vakfoltok.* A nagyobb cél érzése néha a mindennapi felelősség elől is elvihet; a közösségi nyomás pedig szorongást kelthet. Ez [modell].
+[modell] *Vakfoltok.* A nagyobb cél érzése néha a mindennapi felelősség elől is elvihet; a közösségi nyomás pedig szorongást kelthet.
 
 ## Megkülönböztetés
 
@@ -101,13 +103,15 @@ Az építő kör: gyakorlat – nyugalom – értelemélmény – több gyakorla
 
 **Spiritualitás és dogmatizmus.** Az erősség nem azt jelenti, hogy mások hitét kell megítélni.
 
+**Vallási és spirituális küzdelem.** A spiritualitás nem mindenkinek támasz. Van, akinek a hit, a közösség vagy a hagyomány bűntudatot, szégyent, félelmet vagy kirekesztettség-érzést okoz, vagy a hit megrendül egy veszteség után („hol volt Isten?”). Ezt a kutatás vallási/spirituális küzdelemnek nevezi. Cowden és mtsai (2022) 302, krónikus betegséggel élő amerikai felnőttnél, három időpontban azt találták, hogy a küzdelem és a lelki distressz kölcsönösen erősítették egymást. Ez nem jelenti azt, hogy a hit rossz, azt sem, hogy meg kellene szüntetned: azt jelzi, hogy a kétely, a harag vagy a nyomás komoly lelki teher lehet, amiről beszélhetsz pszichológussal, és akár lelki vezetővel is, ha biztonságosnak érzed. Ha a közösségben bántanak, megfélemlítenek, vagy kényszerítenek, az nem hitkérdés, hanem biztonsági kérdés: kérj külső segítséget.
+
 **Spirituális élmény és tünet.** Szokatlan élmények (hangok, erős bizonyosságok) mögött orvosi ok is állhat; a pontszám nem diagnózis.
 
 ## Alacsony, közepes és magas pontszám {d}
 
 Az összeg 3 és 15 között van; a sávok csak helyi megegyezések.
 
-**3–6.** A nagyobb összefüggés érzése kevéssé jellemző rád, vagy más szavakkal írnád le. Ez nem hiány.
+**3–6.** A nagyobb összefüggés érzése kevéssé jellemző rád, vagy más szavakkal írnád le; ez önmagában nem jelent hiányt.
 
 **7–10.** Időnként megjelenik az értelem- és kapcsolódásélmény, de nem központi.
 
@@ -178,7 +182,7 @@ Mit érdemes megfigyelni? A hit és a gyász együtt élhet.
 
 ## Gyakorlatok
 
-Négy lehetőség. Ha a téma erős szorongást, bűntudatot vagy gyászt hoz elő, tarts szünetet, és beszélj meg valakivel.
+Öt lehetőség. Ha a téma erős szorongást, bűntudatot vagy gyászt hoz elő, tarts szünetet, és beszélj meg valakivel.
 
 ### 1. Értelem-lista
 
@@ -204,7 +208,15 @@ Négy lehetőség. Ha a téma erős szorongást, bűntudatot vagy gyászt hoz el
 
 *Vigyázz:* ne akard megfogalmazni tökéletesen.
 
-### 4. Beszélgetés
+### 4. Egy emlék helye
+
+*Cél:* a veszteség és a kapcsolódás együtt tartása hit nélkül is. *Idő:* húsz perc.
+
+Gondolj egy emberre vagy helyre, akit vagy amit elvesztettél. Válassz egy tárgyat, dalt vagy helyet, amely hozzá köt, és tölts vele néhány percet. Írd le, mi maradt meg belőle bennem.
+
+*Vigyázz:* ha a fájdalom elöntene, állj le, és keress egy közel álló embert vagy gyásztámogatót; a gyásznak nem kell megoldódnia.
+
+### 5. Beszélgetés
 
 *Cél:* megosztás. *Idő:* egy beszélgetés.
 
@@ -218,8 +230,8 @@ Ha az értelem elvesztése tartós ürességgel jár, ha a hitközösségi vagy 
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Források: vallási gyakorlat és életelégedettség (Berthold és Ruch, 2014, 20 538 fő), vallásosság/spiritualitás és mentális egészség idősekben (Coelho-Júnior és mtsai, 2022, 102 vizsgálat), spiritualitás-integrált pszichoterápia (Captari és mtsai, 2018, 97 vizsgálat), a spiritualitás szerepe súlyos betegségben (Balboni és mtsai, 2022) és az értelemalkotás áttekintése (Park, 2010).
+[kutatás] Források: vallási gyakorlat és életelégedettség (Berthold és Ruch, 2014, 20 538 fő), vallásosság/spiritualitás és mentális egészség idősekben (Coelho-Júnior és mtsai, 2022, 102 vizsgálat), spiritualitás-integrált pszichoterápia (Captari és mtsai, 2018, 97 vizsgálat), a spiritualitás szerepe súlyos betegségben (Balboni és mtsai, 2022), a vallási/spirituális küzdelem (Cowden és mtsai, 2022) és az értelemalkotás áttekintése (Park, 2010).
 
 [magyarázat] Az eredmények csoportszintűek, többnyire korrelációsak, és vallási szempontból nem semlegesek: sok vizsgálat vallási gyakorlatra vonatkozik, nem a helyi skálára.
 
-Zárásul: három tételes, helyi, vallásilag semleges kérdőív, norma és lektorálás nélkül; sem diagnózis, sem a hited értékelése.
+Három tételes, helyi, vallásilag semleges kérdőív, norma és lektorálás nélkül; sem diagnózis, sem a hited értékelése.
