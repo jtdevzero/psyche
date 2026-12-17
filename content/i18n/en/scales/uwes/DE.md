@@ -23,17 +23,25 @@ You can't learn from it what feeds your enthusiasm: the task, the company, the p
 
 It also doesn't show whether your enthusiasm is loud or quiet: some people speak passionately about their work, and others are deeply committed without saying much. According to a review summarizing 21 studies (Kulikowski, 2017), the separation of the three components is not clear in every sample, so it is worth reading dedication alongside the whole scale.
 
+[kutatás] In Kulikowski's (2017) review of 21 studies, 6 studies found the three-factor structure better, 6 the one-factor structure, 8 found the two equivalent, and one study could confirm neither.
+
+[magyarázat] So the separation of the three components is not clear in every sample, which is why dedication is worth reading alongside the whole scale.
+
 ## How it works {d}
 
 The essence of dedication is meaning: you feel that your work matters and belongs to you. From this come enthusiasm, the joy of a challenge and pride. It doesn't necessarily mean that you always enjoy what you do.
 
-[kutatás] In the meta-analysis by Mazzetti et al. (2023), summarizing 113 independent samples, engagement overall showed its strongest association, among the outcomes examined, with job satisfaction (r = .60) and organizational commitment (r = .63). The result concerns the combined score of the three components and says nothing separately about dedication.
+[modell] According to the job demands-resources (JD-R) model, the demands of work exhaust, while its resources (autonomy, feedback, support, opportunity to develop) energise. Dedication draws more from the latter side.
 
-[magyarázat] This is understandable: someone who finds meaning in their work is mostly more satisfied with it too. The direction, however, is uncertain, because satisfaction can also increase enthusiasm, and a good period can influence both.
+[kutatás] In the meta-analysis by Mazzetti and colleagues (2023), which pooled 113 independent samples, engagement showed its strongest associations among the outcomes examined with job satisfaction (r = .60) and organizational commitment (r = .63). The result applies to engagement as a whole.
+
+[magyarázat] This is understandable, but the direction is open to question: satisfaction can also increase enthusiasm, and a good period can influence both.
 
 [példa] Zsolt has been preparing the same report at the company for months. In the last quarter he learns that the client uses the data for development decisions. The task stayed the same, but suddenly it had meaning, and what he says about it at home changed.
 
-Enthusiasm is also contagious: in the diary study by Bakker and Xanthopoulou of 62 colleague pairs, engagement crossed over from one colleague to the other, but only on the days when they talked more with each other.
+[kutatás] Enthusiasm can also be contagious: in the five-working-day diary study by Bakker and Xanthopoulou (2009) of 62 colleague pairs (124 people), engagement passed from one colleague to the other, but only on days when they interacted with each other more often than usual.
+
+[magyarázat] This is a small sample; it only indicates that enthusiasm is also social.
 
 ## Where it may come from {d}
 
@@ -71,21 +79,21 @@ The thoughts of a high score are often respectable, but if work is the only sour
 
 Dedication can be strengthened by meaningful feedback, a new challenge or a shared success. It can be weakened by a pointless reorganization, a lack of appreciation or a clash of values.
 
+[kutatás] Knight and colleagues (2017) meta-analytically combined 14 of 20 studies and found a small positive average effect (g = 0.29) for interventions aimed at increasing engagement, larger for group formats; the results were varied.
+
+[magyarázat] This gives reason for optimism, but it does not mean that anyone can achieve something similar in their own environment.
+
 [modell] With low dedication the cycle is: less enthusiasm brings less effort, this brings a weaker result, and that brings even less pride. With high dedication the cycle can be an upward one, but if work consumes everything, pride and exhaustion can grow together.
 
 ## Areas of life
 
 **Romantic relationship.** If your work enthuses you, you can talk about it a lot at home, which can be connecting. If, however, every conversation is about it, your partner can be left out.
 
-**Family.** Children see how you talk about your work, and learn a lot from this about the relationship to work.
-
 **Work.** The closest area: the meaning of the task, the manager and the team shape it directly.
 
 **Learning.** As a student, dedication to the subject can be built up in the same way, and the teacher also greatly influences motivation.
 
 **Health.** A positive relationship to work can be a protective factor, but if work is your only support, losing it (illness, dismissal) affects you all the more.
-
-**Money and everyday life.** Enthusiasm doesn't replace fair pay: if financial insecurity grows, the sense of meaning wears away too.
 
 ## Strengths and blind spots
 
@@ -101,7 +109,9 @@ Dedication can be strengthened by meaningful feedback, a new challenge or a shar
 
 **Organizational loyalty.** Dedication is about your relationship to the work, not about loyalty to the company. You can stay loyal without being enthusiastic, and be enthusiastic while wanting to move to another place.
 
-**Workaholism.** In the seven-month follow-up of Japanese employees (Shimazu et al., 2012; N = 1,967) the two concepts were only weakly related to each other, but related in opposite ways to later well-being: engagement predicted fewer complaints and greater life satisfaction, workaholism more complaints and lower satisfaction. Enthusiasm is therefore not to be confused with compulsive working.
+[kutatás] **Workaholism.** In the seven-month follow-up of Japanese employees (Shimazu et al., 2012; N = 1967) the two concepts were only weakly related, but they pointed in opposite directions for later well-being: engagement predicted a decrease in health complaints and an increase in life satisfaction and job performance, while workaholism predicted an increase in complaints and a decrease in life satisfaction.
+
+[magyarázat] So enthusiasm should not be confused with compulsive work; this is a single study, on a Japanese sample, with a group-level association.
 
 **Burnout.** Cynicism and distance can be signs of burnout, not only of low dedication. The questionnaire doesn't distinguish this.
 
@@ -123,7 +133,7 @@ The bands are not value judgments; they only record your relationship during the
 
 ## Cases
 
-Zsófi, Gábor and Margit are invented characters. You see three imagined situations, not a prescription; yours may bring something else.
+Zsófi, Gábor, Margit and Dori are invented characters. You see four imagined situations, not a prescription; yours may bring something else.
 
 ### Zsófi, 28, data analyst
 
@@ -177,7 +187,23 @@ What should you watch for? The return of enthusiasm depends partly on the circum
 
 [kérdés] In your case, what can be separated: the content of the work and its circumstances?
 
-**What do the three stories show together?** For Zsófi meaning, for Gábor balance, for Margit the conditions were the turning point. In all three cases, dedication arose from the relationship between the task and the environment.
+### Dori, 20, university student and volunteer
+
+Dori volunteers at an animal shelter, and is proud of what she does there. Because of exams she would stop, but she would miss it.
+
+[példa] In Dori's case dedication is tied not to paid work but to volunteering, and it can be measured just the same.
+
+> "What I do matters here."
+> "And at university?"
+> "I'm still looking for that there."
+
+Dori cuts volunteering to one shift a week, and looks for a topic with a similar meaning at university too.
+
+What should you watch for? Dedication lives in study and in volunteering too.
+
+[kérdés] Where do you feel that your activity matters, even if you are not paid for it?
+
+**What do the four stories show together?** For Zsófi meaning, for Gábor balancing, for Margit the conditions, for Dori distributing the supports was the turning point. In all four cases dedication arose from the relationship between the task and the environment.
 
 ## Communication examples
 
@@ -230,10 +256,7 @@ Talk to a professional if indifference to work spreads to the other areas of lif
 
 ## Literature and limits {d}
 
-[kutatás] I relied on five publications: Mazzetti (2023) for the associations, Shimazu (2012) for the separation from workaholism, Bakker and Xanthopoulou (2009) for the daily crossover, Kulikowski (2017) for the structure of the instrument, and Knight et al. (2017) for interventions.
-
-[kutatás] Knight and colleagues, meta-analytically combining 14 of 20 studies, found a small positive average effect (g = 0.29) for interventions aimed at increasing engagement, a larger one for group formats.
-
-[magyarázat] This gives reason for optimism, but it doesn't mean that anyone can achieve something similar in their own environment.
+[kutatás] The chapter relies on five publications: Mazzetti (2023) for the associations, Shimazu (2012) for the separation from workaholism, Bakker and Xanthopoulou (2009) for daily spread, Kulikowski (2017) for the structure of the instrument, and Knight and colleagues (2017) for interventions.
 
 Limits: three items, a local translation, non-Hungarian norms, no expert review. Dedication is not a diagnosis, and it doesn't show whether you are in the right place. If a desperate, persistently oppressive feeling accompanies work, emotional support is available on 116-123 (Hungary), and in danger to life on 112. If you are outside Hungary, call your local emergency number (112 in the EU).
+

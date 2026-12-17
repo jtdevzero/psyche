@@ -23,7 +23,9 @@ Wichtig ist zu beachten, dass im „angstgetriebenen“ Zweig nur zwei Aussagen 
 
 Die Skala misst keine emotionale Abgestumpftheit, keinen Autismus, keine Persönlichkeitsstörung und keine Depression, und sie zeigt nicht, wie sehr du andere liebst. Sie misst nicht, was du fühlst, sondern mit welcher Bequemlichkeit und mit welcher Strategie du Nähe handhabst. Der Fragebogen ist eine Eigenentwicklung und kurz, er ist nicht an einer inländischen Normstichprobe validiert; die Grenze bei 40 ist kein klinischer Wert.
 
-Fraley, Waller und Brennan (2000) untersuchten vier Selbstauskünfte zur Bindung mit der Item-Response-Theorie, anhand der Daten von 1085 Menschen, und kamen zu dem Ergebnis, dass gemittelte oder summierte Werte zu falschen Schlussfolgerungen führen können. Bei einer Fassung mit zehn Aussagen ist das ein besonderer Gesichtspunkt: Der Wert zeigt die Richtung an, als genaue Maßzahl kann er nicht gelten.
+[kutatás] Fraley, Waller und Brennan (2000) untersuchten vier Selbstauskünfte zur Bindung mit der Item-Response-Theorie, anhand der Daten von 1085 Menschen. Ihrer Ansicht nach kann Mitteln oder Summieren auch bei theoretischen Fragen wie der zeitlichen Stabilität der Bindung zu falschen Schlussfolgerungen führen, und die Skalen lassen sich an mehreren Stellen verbessern.
+
+[magyarázat] Bei einer Fassung mit zehn Aussagen ist das ein besonderer Gesichtspunkt: Der Wert zeigt die Richtung an, als genaue Maßzahl kann er nicht gelten. Diese Karte ist nicht der ECR-R (ecr.avd): Sie arbeitet mit anderen Aussagen und einer anderen Skala, daher lassen sich die Werte beider nicht ineinander umrechnen; höchstens die Richtung ist vergleichbar.
 
 Bei der Vermeidung kommt eine weitere Schwierigkeit hinzu: Wer sich stark auf sich selbst stützt, neigt dazu, das eigene Funktionieren als einfache „Unabhängigkeit“ zu sehen und auf den Fragebogensatz „Ich halte es grundsätzlich für wichtig“ anders zu antworten, als ein naher Mensch aufgrund seines Verhaltens antworten würde. Wenn du kannst, vergleiche, wie jemand, der dich kennt, das sieht.
 
@@ -116,13 +118,15 @@ Das vermeidende Muster wird meist dann aktiviert, wenn der andere einen emotiona
 
 **Partnerschaft.** Das Vermeiden schwieriger Gespräche, der Schutz der Zeit für sich, „Ich regle das selbst“. Dein Partner erlebt das oft als Zurückweisung, du als Schutz. Wenn er auf der ängstlichen Seite steht, entsteht leicht der Kreislauf aus Verfolgen und Rückzug.
 
-**Familie.** Die Familie gibt oft ein „emotionales Regelwerk“ vor: worüber man sprechen darf und was man allein lösen muss. Der vermeidende Erwachsene ist oft liebevoll, drückt Fürsorge aber praktisch aus (hilft beim Umzug, zahlt) und weniger in Worten.
+[magyarázat] **Familie.** Die Familie gibt oft ein „emotionales Regelwerk“ vor: worüber man sprechen darf und was man allein lösen muss. Der vermeidende Erwachsene ist oft liebevoll, drückt Fürsorge aber praktisch aus (hilft beim Umzug, zahlt) und weniger in Worten.
 
 **Freundschaft.** Freundschaften sind bei vermeidendem Funktionieren oft leichter, weil die Erwartung tiefen Teilens geringer ist. Die Karte fragt gesondert, ob das Muster auch in Freundschaften vorhanden ist oder ob du dort sicherer bist.
 
 **Arbeit.** Der Arbeitsplatz belohnt oft Selbstständigkeit, emotionale Distanz und Verlässlichkeit. Dieses Umfeld kann die Vermeidung aufrechterhalten, weil die Wirksamkeit die Einsamkeit verdeckt.
 
 Der Kontextabschnitt fragt auch, wie stark das vermeidende Muster in familiären, freundschaftlichen und romantischen Beziehungen vorhanden ist. Wenn deine Antwort in den Bereichen unterschiedlich ausfällt, ist das eine Information: Irgendwo wird die Distanz weniger „gebraucht“.
+
+[magyarázat] **Kultur, Geschlecht und andere Erklärungen.** Viele Männer haben gehört, dass „ein starker Mann nicht klagt“, und viele Frauen, dass sie alle versorgen müssen; Vermeidung ist manchmal eine gelernte Rollenerwartung. Es kann auch andere Erklärungen geben: Bei Autismus oder ADHS kann das Meiden von Nähe auch von zu vielen Reizen, von der Deutung sozialer Signale oder von Umstellungsschwierigkeiten herrühren, und das ist keine Frage der Bindung. Die Skala kann das nicht trennen; wenn dir das bekannt vorkommt, lohnt sich ein Gespräch mit einer Fachperson.
 
 ## Stärken und blinde Flecken
 
@@ -209,6 +213,8 @@ Die Deaktivierung ist kein Gegner: In manchen Situationen schützt sie Leistung 
 **Für die vermeidende Seite** ist eine kurze, vorher angekündigte Pause nützlich: „Jetzt kann ich darüber nicht sprechen, aber um acht heute Abend sehr gern.“ Das ist keine Flucht, sondern eine Vereinbarung.
 
 **Gemeinsame Regel:** Das Bitten um Hilfe und das Annehmen von Hilfe lässt sich in kleinen Schritten üben. Eine winzige Bitte (bring mir …) ist weniger bedrohlich als ein großer emotionaler Ausdruck.
+
+**Was das Umfeld lassen sollte.** Es hilft, der anderen Person nicht aus dem Zimmer zu folgen, nicht zu verlangen „lass uns jetzt sofort reden“ und nicht mit „wenn du wolltest, würdest du es erzählen“ zum Öffnen zu drängen. Darauf zieht sich die vermeidende Seite weiter zurück. Besser ist die offene Tür: „Ich bin da, wenn du bereit bist.“
 
 ## Fälle
 

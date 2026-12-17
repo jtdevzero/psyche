@@ -110,7 +110,7 @@ The value is not a grade for your relationship, but a snapshot of your current p
 
 ## Cases
 
-Márk, Katalin and Dóra are fictional characters. In three different relationship situations they show how the subscale is used.
+Márk, Katalin, Dóra and Anna are fictional characters. In four different relationship situations they show how the subscale is used.
 
 ### Márk, 33, nurse
 
@@ -160,7 +160,22 @@ Notice: distance asks for a different form, but does not rule out satisfaction.
 
 [kérdés] Which small gesture keeps the relationship alive when you are not together?
 
-**Common thread.** In Márk's case the shift schedule, in Katalin's the unspoken need, in Dóra's the distance lies in the background, and in all three cases planning together or a conversation is the first step.
+### Anna, 36, teacher
+
+Anna has lived with her partner, Eszter, for eight years. She is always the one who initiates, which is becoming more and more of a burden. Eszter did not know that this bothered her.
+
+[példa] In Anna's case the low score on the partner subscale comes from an unspoken habit of initiating, not from the quality of the relationship.
+
+> "I'm waiting for you to make a move too."
+> "I thought this suited you. Tell me when you'd like it."
+
+Once a week they take turns suggesting something.
+
+What to notice: the pattern does not depend on the gender of the couple: it develops wherever one person initiates and the other waits.
+
+[kérdés] What would you gladly initiate if you were sure the other was waiting for it too?
+
+**Common thread.** In Márk's case the shift schedule, in Katalin's the unspoken need, in Dóra's the distance, in Anna's the one-sidedness of initiating lies in the background, and in every case joint planning or conversation is the first step.
 
 ## Communication examples
 

@@ -23,7 +23,9 @@ Daraus geht nicht hervor, was dein Gegenüber von alldem erlebt, wie viel eure S
 
 [modell] Der Gedanke ist einfach: Eine Beziehung gewinnt oder verliert Vertrauen in alltäglichen Momenten. Auf einen Zuruf kann man sich zuwenden (ich achte darauf, ich antworte), sich abwenden (ich bemerke es nicht) oder sich dagegenwenden (ich würge es ab). Zuwendung ist wegen des geringen Einsatzes leicht, ihr Fehlen sammelt sich langsam, fast unbemerkt an.
 
-[kutatás] Driver und Gottman beobachteten 49 frisch verheiratete Paare während zehn Minuten beim Abendessen und dann in einem fünfzehnminütigen Konfliktgespräch. Sie fanden, dass dort, wo es in den alltäglichen Minuten mehr Verspieltheit und Begeisterung gab, auch im Streit mehr Humor und Zuneigung vorkamen; das Modell war stärker mit der Richtung vom Alltag zum Streit. Es handelt sich um beobachtende Arbeit, und die Autoren halten die ursächliche Richtung selbst nicht für bewiesen.
+[példa] Auf den Satz mit dem weißen Drosselvogel sind drei Antworten möglich. Zuwendung: „Wirklich? Wo hast du ihn gesehen?“ Abwendung: „Aha“, während du weiter scrollst. Gegen-Wendung: „Kommst du jetzt ernsthaft damit?“ Eine Ansprache kann mehr sein als ein Satz: ein Seufzer, ein gezeigtes Bild, ein Blick zählt auch. Zuwendung ist kein langes Gespräch: Ein Blickkontakt und ein „erzähl“ genügen.
+
+[kutatás] Driver und Gottman beobachteten 49 frisch verheiratete Paare während zehn Minuten beim Abendessen und dann in einem fünfzehnminütigen Konfliktgespräch. Das Konfliktgespräch wurde mit dem Specific Affect Coding System kodiert, für die Abendessenszeit wurde ein neues Beobachtungssystem entwickelt. Sie fanden, dass dort, wo es in den alltäglichen Minuten mehr Verspieltheit und Begeisterung gab, auch im Streit mehr Humor und Zuneigung vorkamen; das Pfadmodell war stärker, wenn die Richtung vom Alltag zum Streit zeigte. Es handelt sich um beobachtende Arbeit, und die Autoren halten die ursächliche Richtung selbst nicht für bewiesen.
 
 [magyarázat] Das heißt: Die Freundlichkeit, die du im Streit nutzen kannst, entsteht nicht im Moment des Streits, sondern baut sich in den vorangegangenen Alltagstagen auf. Der Befund ist eine Korrelation, kein Rezept, und er gilt für frisch Verheiratete.
 
@@ -33,9 +35,9 @@ Warum du dich eher zu- oder abwendest, kannst du aus den ausgefüllten Zahlen ni
 
 [modell] Einer ist das gewohnte Muster: Wenn in deiner Familie Aufmerksamkeit füreinander selbstverständlich war, fällt es leichter, die Signale zu bemerken; wenn jeder seiner Wege ging, blieb ein Zuruf oft ohne Antwort. Der zweite ist die Belastung: Bei Erschöpfung, Angst oder Überstunden bleibt wenig Kapazität für den anderen. Der dritte ist der Bindungsstil: Wer Verletzungen fürchtet, nähert sich vorsichtig, und wer ein vermeidendes Muster gewohnt ist, bleibt leicht „beschäftigt“ (davon handeln ecr.avd und kotodes.avo). Schließlich die Geschichte der Beziehung: Nach vielen zurückgewiesenen Versuchen ergreift man gar nicht mehr die Initiative.
 
-[kutatás] Gable und Kollegen untersuchten bei Paaren unterstützende Reaktionen auf das Teilen positiver Ereignisse, ein Thema, das mit der Zuwendung verwandt ist; ihre Ergebnisse zitiere ich hier nicht, weil ich ihr Abstract nicht durchgesehen habe.
+[kutatás] Gable und Kollegen beobachteten 79 Paare in der Kennenlernphase: Die Partner erzählten abwechselnd von guten und schlechten Ereignissen, und Beobachter kodierten die Reaktionen der Zuhörenden. Zwei Monate später hingen Reaktionen auf gute Nachrichten enger mit dem Beziehungswohl und mit Trennungen zusammen als Reaktionen auf schlechte Nachrichten (Gable et al., 2006).
 
-[magyarázat] Das sind alles mögliche Wege; die Skala belegt keinen davon.
+[magyarázat] Zuwendung zählt also nicht nur in Not, sondern auch in der Freude: wie du reagierst, wenn dein Gegenüber etwas Gutes erzählt. Das ist Forschung an Paaren in der Kennenlernphase, nicht an diesem Fragebogen. Alle diese Wege sind möglich; die Skala belegt keinen davon.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -55,7 +57,9 @@ Der letzte Satz wirkt am harmlosesten: Ein einzelnes kleines Signal zählt tats�
 
 ## Auslösende Situationen und aufrechterhaltende Kreisläufe
 
-Abwendung können die Hetze bei der Arbeit, der abendliche Bildschirm, die Erschöpfung nach dem Zubettbringen der Kinder, ein kürzlicher Streit oder eine gerade bestehende Kränkung bei einem von euch auslösen. Ein aufrechterhaltender Kreislauf: Wenn du nicht antwortest, ergreift dein Gegenüber weniger die Initiative; du siehst weniger Signale und hast daher das Gefühl, es gäbe ohnehin nichts zu beantworten. Der andere Kreislauf ist das Telefon: Die schnelle, belohnende Aufmerksamkeit fesselt, das Gespräch ist langsamer und gewinnt dadurch immer weniger.
+Abwendung können die Hetze bei der Arbeit, der abendliche Bildschirm, die Erschöpfung nach dem Zubettbringen der Kinder, ein kürzlicher Streit oder eine gerade bestehende Kränkung bei einem von euch auslösen. Ein aufrechterhaltender Kreislauf: Wenn du nicht antwortest, ergreift dein Gegenüber weniger die Initiative; du siehst weniger Signale und hast daher das Gefühl, es gäbe ohnehin nichts zu beantworten.
+
+[magyarázat] Der andere Kreislauf ist das Telefon: Die schnelle, belohnende Aufmerksamkeit kann leicht fesseln, das Gespräch ist langsamer und wirkt dadurch immer weniger attraktiv.
 
 ## Lebensbereiche
 
@@ -66,6 +70,8 @@ Abwendung können die Hetze bei der Arbeit, der abendliche Bildschirm, die Ersch
 **Fernbeziehung.** Dort erscheinen die Signale in Nachrichten und Anrufen, und auch eine Verzögerung kann ein Signal sein.
 
 **Freundschaft.** Dasselbe Muster funktioniert auch bei Freundinnen und Freunden, auch wenn die Skala dort nicht danach fragt.
+
+**Andere Partnerschaftsformen und Lebenslagen.** Die Beispiele für Ansprachen können für jedes Paar gelten: gleich- oder verschiedengeschlechtlich, zusammen- oder getrennt lebend. Als Alleinerziehende, bei langer Krankheit oder in einer Trauerzeit kann die „Partnerperson“ das Kind, die Pflegeperson oder die engste Freundin bzw. der engste Freund sein; Zuwendung meint dann die kleinen verfügbaren Momente, nicht gemeinsame Abende.
 
 ## Stärken und blinde Flecken
 
@@ -182,10 +188,11 @@ Sagt einander, welche Geste euch am meisten bedeutet.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 
-Wenn du dich in der Beziehung vor jemandem fürchten musst, wenn man dich bedroht, demütigt, kontrolliert oder dir wehtut, kommt das nicht von fehlender Zuwendung und lässt sich auch mit Übungen nicht verbessern. Sprich mit jemandem, dem du vertraust, oder such eine Fachperson; auch die Nummer 116-123 (Ungarn) der Lelki Elsősegély kann angerufen werden, bei unmittelbarer Gefahr die 112. Anhaltende Einsamkeit, gedrückte Stimmung oder eine in der Beziehung entstandene Aussichtslosigkeit sind ebenfalls gute Gründe, eine Psychologin, einen Psychologen oder eine Paartherapeutin oder einen Paartherapeuten aufzusuchen. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+Wenn du dich in der Beziehung vor jemandem fürchten musst, wenn man dich bedroht, demütigt, kontrolliert oder dir wehtut, kommt das nicht von fehlender Zuwendung und lässt sich auch mit Übungen nicht verbessern. Sprich mit jemandem, dem du vertraust, oder such eine Fachperson; auch die Nummer 116-123 (Ungarn) der Lelki Elsősegély kann angerufen werden, bei unmittelbarer Gefahr die 112. Auch Hilfetelefone und Opferhilfedienste, die sich mit Gewalt in Beziehungen befassen, helfen; ihre Kontaktdaten findest du auf der Seite des offiziellen nationalen Dienstes. Anhaltende Einsamkeit, gedrückte Stimmung oder eine in der Beziehung entstandene Aussichtslosigkeit sind ebenfalls gute Gründe, eine Psychologin, einen Psychologen oder eine Paartherapeutin oder einen Paartherapeuten aufzusuchen. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Zitierte Arbeiten: Driver und Gottman 2004 (das Verhältnis von Alltag und Streit), Gottman und Levenson 1992, Carrère und Gottman 1999, Gottman und Levenson 1999 sowie Gable u. a. 2006 (unterstützende Reaktion auf gute Nachrichten). Letztere erwähne ich allein wegen der Nähe des Themas; das Abstract habe ich nicht durchgesehen.
+[kutatás] Zitierte Arbeiten: Driver und Gottman 2004 (das Verhältnis von Alltag und Streit) sowie Gable u. a. 2006 (unterstützende Reaktion auf gute Nachrichten).
 
 Die Untersuchungen handeln überwiegend von im Labor beobachteten frisch verheirateten Paaren, also von Paaren und nicht von Einzelpersonen, und sie beschreiben statistische Zusammenhänge. Aus einem Wert lässt sich nicht vorhersagen, was aus deiner Beziehung wird. Der Fragebogen wurde vor Ort zusammengestellt, er ist kurz und nicht validiert, kein externer Gutachter hat ihn gelesen, und er eignet sich weder für eine Paar- noch für eine psychologische Diagnose.
+

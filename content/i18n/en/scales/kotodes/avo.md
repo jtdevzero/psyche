@@ -23,7 +23,9 @@ It is important to note that on the "fear-driven" branch there are only two item
 
 The scale does not measure emotional numbness, autism, personality disorder or depression, and it does not show how much you love others. It does not measure what you feel, but how comfortably and with what strategy you handle closeness. The questionnaire is self-developed and short, it has not been validated on a domestic norm sample; the boundary at 40 is not a clinical value.
 
-Fraley, Waller and Brennan (2000) examined four attachment self-report measures with item response theory, on the data of 1085 people, and concluded that averaged or summed scores can lead to wrong inferences. With a ten-item version this is a special consideration: the score indicates a direction, it cannot be regarded as a precise measure.
+[kutatás] Fraley, Waller and Brennan (2000) examined four attachment self-report measures with item response theory, on the data of 1085 people. In their view, averaging or summing can lead to wrong inferences even on theoretical questions such as the stability of attachment over time, and the scales can be improved at several points.
+
+[magyarázat] With a ten-item version this is a special consideration: the score indicates a direction, it cannot be regarded as a precise measure. This map is not the ECR-R (ecr.avd): it works with other items and another scale, so the scores of the two cannot be converted into each other; at most the direction can be compared.
 
 There is a further difficulty with avoidance: someone who relies strongly on themselves may tend to see their own functioning as simple "independence", and to answer the questionnaire sentence "I consider it important on principle" differently from how a close person would answer based on their behaviour. If you can, compare how someone who knows you sees this.
 
@@ -116,13 +118,15 @@ The avoidant pattern is most often activated when the other makes an emotional d
 
 **Romantic relationship.** Avoiding difficult conversations, protecting private time, "I'll manage it myself". Your partner often experiences this as rejection, and you as defence. If they are on the anxious side, a cycle of pursuit and withdrawal easily develops.
 
-**Family.** The family often gives an "emotional rulebook": what may be talked about, and what must be handled alone. The avoidant adult is often loving, but expresses care in a practical way (helps with moving, pays), and less in words.
+[magyarázat] **Family.** The family often gives an "emotional rulebook": what may be talked about, and what must be handled alone. The avoidant adult is often loving, but expresses care in a practical way (helps with moving, pays), and less in words.
 
 **Friendship.** Friendships are often easier with avoidant functioning, because there is less expectation of deep sharing. The map asks separately whether the pattern is present in friendship too, or whether you are more secure there.
 
 **Work.** The workplace often rewards independence, emotional distance and reliability. This environment can sustain avoidance, because effectiveness covers up loneliness.
 
 The context section also asks how present the avoidant pattern is in family, friend and romantic relationships. If your answer differs across areas, that is information: somewhere the distance is less "needed".
+
+[magyarázat] **Culture, gender and other explanations.** Many men have heard that “a strong man does not complain”, and many women that they must look after everyone; avoidance is sometimes a learned role expectation. There can be other explanations too: with autism or ADHD, avoiding closeness can also arise from too much stimulation, from interpreting social cues, or from difficulty switching, and that is not a question of attachment. The scale cannot separate these; if this sounds familiar, it is worth talking about with a professional.
 
 ## Strengths and blind spots
 
@@ -209,6 +213,8 @@ Deactivation is not an enemy: in some situations it protects performance and cal
 **For the avoidant side** a short, pre-announced break is useful: "I can't talk about this now, but at eight this evening I'd be glad to." This is not escape, but an agreement.
 
 **Shared rule:** asking for and accepting help can be practised in small steps. A tiny request (bring me...) is less threatening than a big emotional expression.
+
+**What the environment should not do.** It helps not to follow the other person out of the room, not to demand “let's talk right now”, and not to push for opening up with “if you wanted, you would tell me”. The avoidant side withdraws further in response to these. An open door is better: “I'm here when you're ready.”
 
 ## Cases
 

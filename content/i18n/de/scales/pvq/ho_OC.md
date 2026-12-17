@@ -19,6 +19,8 @@ Die Fragen haben wir selbst nach der Kurzform des European Social Survey überse
 
 Was dagegen fehlt: ob du tatsächlich Risiken eingehst, wie schöpferisch du bist und ob du die Veränderung selbst anstößt oder sie dich nur trifft. Die Bandgrenzen um −0,5 und +0,5 hat diese Seite festgelegt.
 
+[magyarázat] Der Wert ist nicht absolute Offenheit, sondern ipsativ: Er bezieht sich auf deinen eigenen Durchschnitt. Wer alles als sehr wichtig ankreuzt, hat auch dann einen kleinen Abstand zum eigenen Durchschnitt, wenn Veränderung ihm wichtig ist; wer alles als mäßig ankreuzt, zeigt bei demselben Antwortmuster einen größeren Ausschlag. Auch nach der Metaanalyse von Parks-Leduc und Kollegen (2015) sollte die individuelle Neigung bei der Skalennutzung kontrolliert werden, deshalb zentrieren wir. Werte unterscheiden sich außerdem zwischen Kulturen und Altersgruppen, daher kann dieselbe Zahl in einem anderen Umfeld etwas anderes bedeuten.
+
 ## Wie es funktioniert {d}
 
 [modell] Auf dem Wertekreis steht die Offenheit der Bewahrung gegenüber: Wer Freiheit und Aufregung viel Gewicht gibt, dem fällt es meist schwerer, Tradition und Regeln mit größerem Gewicht in die Rangfolge einzupassen, und umgekehrt. Das ist kein Verbot, sondern eine Spannung, die du im Laufe deines Lebens immer wieder neu ordnest.
@@ -35,9 +37,9 @@ Es folgen drei denkbare Hintergründe, ohne Beweis; sie können auch ineinander 
 
 [modell] Der eine ist ein sicherer Hintergrund. Wenn das Ausprobieren zu Hause nicht bestraft wurde, war das Scheitern handhabbar, und die Neugier konnte sich freier entwickeln. Ein anderer ist die Sehnsucht nach Freiheit von Regeln: Wer in einem starren, strengen Umfeld aufgewachsen ist, sieht in der Veränderung vielleicht Freiheit.
 
-[modell] Schließlich Alter und Lebensabschnitt: Die jüngeren Jahre handeln meist vom Ausprobieren, die späteren vom Bewahren, doch das ist von Mensch zu Mensch sehr verschieden.
+[magyarázat] Schließlich Alter und Lebensabschnitt: Bei vielen geht es in jüngeren Jahren eher ums Ausprobieren und später ums Bewahren, doch das ist von Mensch zu Mensch sehr verschieden, und die Skala misst es nicht.
 
-[kutatás] In drei Längsschnittstudien sahen Bardi und Mitarbeiter, dass Werte nicht völlig konstant sind: Bei großen Lebensveränderungen, etwa einem Umzug, können sie sich verschieben, aber die anfängliche Ähnlichkeit mit dem Lebensabschnitt war schon vorher nachweisbar.
+[kutatás] In drei Längsschnittstudien sahen Bardi und Kollegen, dass Werte nicht völlig konstant sind: Bei einem großen Lebenseinschnitt (etwa dem Umzug von Polen nach Großbritannien) konnten sie sich stärker verschieben, bei einem kleineren weniger, und die Werte passten schon zu Beginn der Veränderung zur neuen Situation.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -86,8 +88,6 @@ Ein Kreislauf: Der Reiz des Neuen verfliegt, dann suchst du etwas Neues, so blei
 
 *Blinde Flecken.* Schwierigkeit, sich festzulegen, mangelnde Ausdauer und dass du das Sicherheitsbedürfnis der Menschen in deiner Nähe kleinredest.
 
-[kutatás] Nach der Mehrebenen-Metaanalyse von Petrov und Mitarbeitern (34 Untersuchungen) hingen Züge der Dunklen Triade positiv mit Selbststärkung und Offenheit und negativ mit Selbsttranszendenz und Bewahrung zusammen. Das heißt nicht, dass Offenheit ein dunkler Zug ist, nur dass sich die Zusammenhänge auf dem Wertekreis verorten lassen.
-
 ## Abgrenzung
 
 **Selbstbestimmung.** Sie ist ein Teil; diese Dimension ist weiter als sie: Sie schließt auch Aufregung und Genuss ein.
@@ -95,6 +95,8 @@ Ein Kreislauf: Der Reiz des Neuen verfliegt, dann suchst du etwas Neues, so blei
 **Big-Five-Offenheit.** Der Zug ist eine Art zu denken, der Wert zeigt, was dir wichtig ist.
 
 **Hedonismus.** Wer frei sein will, jagt nicht unbedingt auch dem Genuss nach, und umgekehrt.
+
+**Reizsuche und Impulsivität.** Reizsuche ist hier ein Wert: was du für wichtig hältst. Impulsivität ist Verhalten: wie du unter Druck reagierst (siehe asrs.hyper, smi.impulsive). Du kannst dem Wert nach abenteuerlustig sein und dennoch bedacht entscheiden, und umgekehrt.
 
 **Ergebnis und Charakter.** Eine hohe Zahl ist keine Verantwortungslosigkeit, eine niedrige keine Starrheit.
 
@@ -112,7 +114,7 @@ Keine der Einstufungen ist ein Werturteil; entscheidend ist, wie gut es zu deine
 
 ## Fallbeispiele
 
-Panna, Kálmán und Éva sind erfundene Figuren; sie zeigen drei verschiedene Erscheinungsformen der Offenheit.
+Panna, Kálmán, Éva und Anita sind erfundene Figuren; sie zeigen vier verschiedene Erscheinungsformen von Offenheit.
 
 ### Panna, 26 Jahre, Grafikerin
 
@@ -168,7 +170,22 @@ Was lohnt sich zu beobachten? Offenheit ist keine Rebellion, sondern Raum.
 
 [kérdés] Wie viel Raum gibst du dir selbst für das Neue?
 
-**Gemeinsamer Faden.** Panna ging in die Tiefe, Kálmán benannte seine Angst, Éva bat um Raum. Keiner von ihnen hat die Offenheit aufgegeben.
+### Anita, 21, Studentin
+
+Anita würde sich gern auf ein Auslandsstipendium bewerben, doch ihre Eltern möchten, dass sie zu Hause bleibt und im Familienbetrieb hilft. Sie hat das Gefühl, entweder ihren eigenen Weg oder ihre Familie wählen zu müssen.
+
+[példa] Bei Anita spannen sich Offenheit und Tradition zwischen zwei Welten, und beide gehören ihr.
+
+> „Ich will nicht von ihnen weg, ich will herausfinden, wer ich bin.“
+> „Kannst du ihnen das genau so sagen?“
+
+Anita schreibt ihren Eltern, warum ihr das Stipendium wichtig ist und was sie von den Familientraditionen behalten würde.
+
+Was lohnt sich zu beobachten? Die Frage ist nicht, ob das Neue oder das Alte gewinnt, sondern was von beidem Platz hat.
+
+[kérdés] Was würdest du aus dem Alten in die neue Situation mitnehmen?
+
+**Roter Faden.** Panna ging in die Tiefe, Kálmán benannte seine Angst, Éva bat um Raum, Anita wählte nicht zwischen den beiden Seiten. Keine und keiner von ihnen gab die Offenheit auf.
 
 ## Kommunikationsbeispiele
 
