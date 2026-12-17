@@ -4446,6 +4446,36 @@ export const sourcesData8={
   "Az eredeti közlemény (RRS-10)",
   "https://doi.org/10.1023/A:1023910315561",
   2003
+ ],
+ "taylor2015": [
+  "Taylor és mtsai · Changes in attachment representations during psychological therapy",
+  "Szisztematikus áttekintés",
+  "24559454",
+  2015
+ ],
+ "yafi2016": [
+  "Yafi és mtsai · Erectile dysfunction",
+  "Áttekintés",
+  "27188339",
+  2016
+ ],
+ "carrillo2019": [
+  "Carrillo és mtsai · Effects of the Best Possible Self intervention: A systematic review and meta-analysis",
+  "Szisztematikus áttekintés és metaanalízis",
+  "31545815",
+  2019
+ ],
+ "hewitt1991": [
+  "Hewitt és Flett · Perfectionism in the self and social contexts: conceptualization, assessment, and association with psychopathology",
+  "Mérőeszköz- és személyiségvizsgálat",
+  "2027080",
+  1991
+ ],
+ "colquitt2001": [
+  "Colquitt · On the dimensionality of organizational justice: a construct validation of a measure",
+  "Mérőeszköz-vizsgálat",
+  "11419799",
+  2001
  ]
 }
 // lusta betöltés: src/core/sources.mjs (a bundle-ben a modul beágyazott, ott ez a bejegyzés pótolja a dinamikus importot)

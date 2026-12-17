@@ -19,7 +19,9 @@ Die zehn Aussagen beantwortest du auf einer fünfstufigen Skala (0 = stimme übe
 
 Die ursprüngliche Skala, den Life Orientation Test, entwickelten Scheier und Carver 1985. Die revidierte Fassung beschrieben Scheier, Carver und Bridges 1994: Anhand von Daten von 4309 Personen fanden sie, dass der Zusammenhang des Optimismus mit Depression und mit einigen Formen der Bewältigung auch dann bestehen bleibt, wenn der Einfluss von Neurotizismus, Angst als Eigenschaft, Selbstwirksamkeitsgefühl (Self-Mastery) und Selbstwert statistisch herausgerechnet wird. Das heißt nicht, dass das Konstrukt von diesen unabhängig ist, nur dass es mit ihnen nicht identisch ist.
 
-[kutatás] In dieser Veröffentlichung stellten die Autoren auch eine kleine Änderung der Skala vor, das ist das heutige LOT-R.
+In der Arbeit stellten die Autoren auch eine kleine Modifikation der Skala vor, das heutige LOT-R.
+
+[magyarázat] Dispositionaler Optimismus ist nicht dasselbe wie Verleugnung oder naive Heiterkeit: Er bedeutet nicht, dass du Risiken nicht siehst, sondern dass du im Allgemeinen gute Ausgänge erwartest. Eine realistische, vorsichtige Haltung und ein niedriger Wert sind ebenfalls nicht dasselbe; der Fragebogen trennt beides nicht.
 
 Die hier verwendeten ungarischen Sätze sind eigene Übersetzungen; eine ungarische Validierungsstudie dazu habe ich nicht gefunden. Die Zahl, die du erhältst, zeigt also eine Richtung, sie ist keine Messung.
 
@@ -29,7 +31,7 @@ Die hier verwendeten ungarischen Sätze sind eigene Übersetzungen; eine ungaris
 
 [kutatás] Eine wichtige Erkenntnis der Forschung mit der Skala ist, dass Optimismus und Pessimismus vielleicht nicht die beiden Enden derselben Linie sind. Scheier und Kollegen werteten 2021 die Daten von 61 Stichproben (insgesamt 221 133 Personen) erneut aus: Das Fehlen von Pessimismus hing stärker mit Indikatoren der körperlichen Gesundheit zusammen als das Vorhandensein von Optimismus. Die Zusammenhänge waren klein (r etwa 0,01–0,03).
 
-[magyarázat] Deshalb lohnt es sich, getrennt anzuschauen, ob dein Wert von guten Erwartungen kommt oder vom Fehlen schlechter Erwartungen. Zwei niedrige Werte können dieselbe Zahl sein, aber nicht dasselbe Erleben.
+[magyarázat] Deshalb lohnt es sich, getrennt zu schauen, ob dein Wert aus guten Erwartungen oder aus dem Fehlen schlechter Erwartungen kommt. Die Plattform gibt nur die Summe an, keine Teilwerte, du kannst es also von Hand tun: Die Summe der drei Aussagen mit guten Erwartungen (Aussagen 1, 4 und 10) ergibt 0–12, die Summe der umgekehrten Punkte der drei umgekehrten Aussagen (3, 7, 9) ebenfalls 0–12. Beide zusammen ergeben deinen Gesamtwert. Dieselbe Zahl kann unterschiedliche Erfahrungen verbergen.
 
 ## Woher es kommen kann {d}
 
@@ -38,6 +40,8 @@ Aus deinem Wert lässt sich nicht auf die Herkunft schließen, und es ist auch n
 [modell] Es kann sein, dass dein Temperament von Anfang an zu einem guten Ausgang neigte. Es kann sein, dass du in einem Umfeld aufgewachsen bist, in dem auf einen Versuch meist ein Erfolg folgte oder in dem die Erwachsenen begeistert statt ängstlich über die Zukunft sprachen. Es kann auch sein, dass eine schwere Zeit, eine Krankheit, ein Wechsel im Beruf oder ein Verlust deine Erwartungen vorübergehend gesenkt hat.
 
 [magyarázat] Ein Fragebogen hält einen einzigen Moment fest. Wenn das Ergebnis heute niedriger ist, als es vor einem Jahr gewesen wäre, kann das ein Echo der jetzigen Lage sein, nicht ein „So bin ich“.
+
+[magyarázat] Zwillingsstudien zur erblichen Neigung zum Optimismus zitieren wir hier nicht, weil wir sie nicht anhand einer Quelle geprüft haben. Sichtbar ist, dass sich der Wert über Lebensphasen und Situationen hinweg ändern kann.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -78,6 +82,8 @@ Deine Erwartungen treten besonders dann in den Vordergrund, wenn der Ausgang uns
 
 *Blinde Flecken.* Der Selbstbericht zeigt nicht, wie sehr du auch nach deiner Erwartung lebst. Bei einem hohen Wert kann es trotzdem Vermeidungsverhalten geben, bei einem niedrigen trotzdem harte Arbeit. Die Skala unterscheidet außerdem nicht zwischen begründeter und unbegründeter Zuversicht.
 
+[magyarázat] Der Ausdruck von Optimismus kann sich zwischen Kulturen und Familien unterscheiden: Mancherorts ist laute Heiterkeit natürlich, anderswo eine zurückhaltende, bescheidene Formulierung. Dieselbe innere Erwartung kann also unterschiedlich ausgedrückt werden, und auch die Antworten auf die Aussagen können abweichen.
+
 ## Abgrenzung
 
 **Stimmung.** Das LOT-R misst eine allgemeine Erwartung, nicht die heutige Laune. Auch an einem schlechten Tag kannst du grundsätzlich zuversichtlich sein.
@@ -92,15 +98,15 @@ Deine Erwartungen treten besonders dann in den Vordergrund, wenn der Ausgang uns
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die Oberfläche verwendet drei Bereiche, und das sind nur Schnittpunkte bei 14 und bei 19; von einem aus der Forschung übernommenen Grenzwert kann keine Rede sein.
+Die Oberfläche verwendet drei Bereiche (14 und 19 sind die Schnittpunkte). Wir betrachten sie als lokale Konvention: Für die Grenzen 14 und 19 haben wir keine veröffentlichte, geprüfte Quelle gefunden, und die ungarische Übersetzung hat keine Normtabelle.
 
 **Pessimistische Grundhaltung (unter 14).** Die Erwartung eines schlechten Ausgangs ist bei dir häufiger. Es lohnt sich zu schauen, in welchen Bereichen du das am stärksten spürst und ob es ein Schutz oder eine Erfahrung ist.
 
-**Mäßiger Optimismus (14–18).** Du rechnest je nach Thema mit Gutem und mit Schlechtem. Hierhin fallen die meisten Menschen.
+**Mäßiger Optimismus (14–18).** Du rechnest je nach Thema mit Gutem und mit Schlechtem. Das Band ist der mittlere Abschnitt der Skala; über seine Verteilung machen wir keine Aussage.
 
 **Optimistische Grundhaltung (ab 19).** Du erwartest im Allgemeinen einen guten Ausgang. Es lohnt sich zu prüfen, ob neben der Zuversicht auch noch Platz für Vorsicht bleibt.
 
-Das Ergebnis ist eine einzige Zahl. An den sechs gewerteten Items siehst du, ob die guten Erwartungen oder das Fehlen schlechter Erwartungen den Wert trägt.
+Das Ergebnis ist eine einzige Zahl. Die sechs gewerteten Aussagen kannst du von Hand aufteilen (siehe oben), um zu sehen, ob die guten Erwartungen oder das Fehlen schlechter Erwartungen den Wert trägt.
 
 ## Fallbeispiele
 
@@ -173,7 +179,7 @@ Was sieht man daran? Ein konkretes, nahes Ziel brachte die Erwartung zurück.
 
 ## Übungen
 
-Es folgen vier kleine Experimente; sie ersetzen keine Therapie. Wenn du bei einer davon immer tiefer sinkst oder die Zukunft völlig hoffnungslos erscheint, leg sie weg und sprich mit jemandem, dem du vertraust.
+Es folgen fünf kleine Experimente; sie sind zum Ausprobieren da und ersetzen keine Therapie. Wenn du bei einer davon immer tiefer sinkst oder die Zukunft völlig hoffnungslos erscheint, leg sie weg und sprich mit jemandem, dem du vertraust.
 
 ### 1. Drei Erwartungen in einer Woche
 
@@ -206,6 +212,14 @@ Schreib abends in einem einzigen Satz auf, was an diesem Tag funktioniert hat.
 Nimm eine Sache, die du wegen der schlechten Erwartung aufschiebst, im Kleinen in Angriff.
 
 *Achtung:* Wenn die Angst stark ist, such dir Halt.
+
+### 5. Meine bestmögliche Zukunft
+
+*Ziel:* ein Zukunftsbild formulieren. *Zeit:* zehn Minuten, einmal pro Woche, drei Wochen lang.
+
+Schreibe auf, wie dein Leben in ein bis zwei Jahren aussähe, wenn es so gut wie nur möglich liefe, nachdem du hart dafür gearbeitet hast. [kutatás] Das ist die Übung „Bestmögliches Selbst“; nach einer Metaanalyse (29 Studien, 2909 Teilnehmende) verbesserte sie im Vergleich zu Kontrollgruppen im Durchschnitt Wohlbefinden und Optimismus, mit kleinem bis mittlerem Effekt (Carrillo und Mitarbeitende, 2019).
+
+*Achtung:* Das Bild soll realistisch und erreichbar sein, keine Pflichtbegeisterung. Wenn beim Schreiben stattdessen Verzweiflung aufkommt, hör auf, beginne mit einem kleineren Ziel oder sprich mit jemandem.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 

@@ -24,7 +24,7 @@ A pontszám azt mutatja, mennyire hat rád ez a belső „jár nekem” érzés.
 
 ## Mit mér a skála, és mit nem {d}
 
-Itt olyan állításokat kell megítélned, mint hogy különleges elbánás jár-e neked, mennyire viseled nehezen a szabályokat és a korlátokat, és mennyire számít, hogy a környezeted az akaratod szerint alakuljon. Az eredmény a hatfokú értékek átlaga. Young sématerápiás elmélete adja a hátteret; a tételek magyar változatát helyben fordítottuk, hazai érvényességi adatot nem találtam.
+Itt olyan állításokat kell megítélned, mint hogy különleges elbánás jár-e neked, mennyire viseled nehezen a szabályokat és a korlátokat, és mennyire számít, hogy a környezeted az akaratod szerint alakuljon. Az eredmény a tizenegy tétel hatfokú (1–6) válaszainak átlaga; fordított tétel nincs. Kiegészítő mutató a 5–6-os válaszok száma és aránya („x / 11 tétel”): ezt a felület mutatja, de nem határérték, csak azt jelzi, hány tételnél éreztél erős egyetértést. Young sématerápiás elmélete adja a hátteret; a tételek magyar változatát helyben fordítottuk, hazai érvényességi adatot nem találtam.
 
 Az eredmény nem a narcisztikus személyiségzavar jelzője, és nem is diagnózis. Egyetlen kérdőívből nem lehet megállapítani, hogy valaki hogyan bánik másokkal. A skála a belső meggyőződést rögzíti, nem a viselkedést: lehet valakinek magas az értéke, aki a környezetében kedvesnek és figyelmesnek látszik, és fordítva. A magas pontszám átmeneti is lehet, például nagy stressz, fáradtság vagy sérelem idején. Az önbeszámoló ráadásul kényes téma: sokan szeretnének „elfogadhatóbbnak” látszani, ezért alulbecsülhetnek.
 
@@ -32,21 +32,21 @@ Az eredmény nem a narcisztikus személyiségzavar jelzője, és nem is diagnóz
 
 A séma lényege egy belső mérleg, amelyben a saját igényed nehezebb, mint a másiké. A „most azonnal kell”, a „nekem ne mondjanak nemet” és a „ez nem fair velem” gondolatok automatikusan megjelennek. Ha az igény teljesül, kellemes feszültségoldódás következik. Ha nem, haragot, sértettséget vagy megalázottságot érzel, és a hangulatod gyorsan átcsap.
 
-[példa] Egy ember elvárja, hogy a párja mindig azonnal válaszoljon az üzenetére. Ha ez elmarad, először aggódik, aztán dühös lesz, és hosszú, számonkérő üzenetet ír. Később a párja zavartan azt mondja: „Dolgoztam.” Az ő fejében az válaszolt: „a dolgom fontosabb, de ezt nem lehet megmagyarázni.”
+[példa] Egy ember elvárja, hogy a párja mindig azonnal válaszoljon az üzenetére. Ha ez elmarad, először aggódik, aztán dühös lesz, és hosszú, számonkérő üzenetet ír. Később a párja zavartan azt mondja: „Dolgoztam.” Az első üzenetet író fél fejében közben az a gondolat futott: „az én ügyem fontosabb, ennek azonnal válasz jár.”
 
-[kutatás] Egy 2016-os áttekintés a pszichológiai feljogosítottságot olyan személyiségvonásként írja le, amelyet általános „jár nekem” és különlegességérzés, valamint eltúlzott elvárások jellemeznek. A szerzők háromlépéses modellt javasolnak: az eltúlzott elvárások miatt a feljogosított ember gyakran szembesül teljesületlen elvárással; ezt úgy értelmezi, hogy csalódást, az énje megfenyegetettségét és igazságtalanságérzetet él át, ami elégedetlenséghez, haraghoz és ingadozó érzelmekhez vezethet; végül a sérülés után megerősíti a feljogosított énképet, és a kör újraindul. A szerzők szerint az empirikus adatok ezt a modellt előzetesen támogatják.
+[kutatás] Grubbs és Exline (2016) áttekintése a pszichológiai feljogosítottságot olyan személyiségvonásként írja le, amelyet általános „jár nekem” és különlegességérzés, valamint eltúlzott elvárások jellemeznek. A szerzők háromlépéses modellt javasolnak: az eltúlzott elvárások miatt a feljogosított ember gyakran szembesül teljesületlen elvárással; ezt úgy értelmezi, hogy csalódást, az énje megfenyegetettségét és igazságtalanságérzetet él át, ami elégedetlenséghez, haraghoz és ingadozó érzelmekhez vezethet; végül a sérülés után megerősíti a feljogosított énképet, és a kör újraindul. A szerzők szerint az empirikus adatok ezt a modellt előzetesen támogatják.
+
+[kutatás] A feljogosítottság és a megtorló reakció kapcsolatáról Rasmussen (2016) metaanalízise szól: 84 független minta (N = 11 297) alapján a narcizmus pozitívan függött össze a provokált agresszióval (ρ = 0,25), erősebben gyermek- és serdülőmintákban (ρ = 0,36), valamint ott, ahol feljogosítottságot vagy sebezhető narcizmust mértek (ρ = 0,29). Ez nem az eredetről, hanem a sérelem utáni reakcióról szól; a metaanalízis a narcizmust vizsgálta, nem közvetlenül Young sémáját, és csoportszintű adat.
 
 [magyarázat] Ez a modell arra utal, hogy a feljogosítottság nem kényelmes kiváltság, hanem szenvedés forrása is lehet: a teljesületlen elvárások folyamatos frusztrációt hoznak. Ez nem jelenti, hogy a környezet kárát el lehet hanyagolni, csak azt, hogy az érintett is veszít.
 
 ## Honnan alakulhat ki {d}
 
-Azt, hogy a te életedben mi vezetett idáig, a kérdőív nem tudja megmondani. Az alábbi utak közül több is egyszerre állhat fenn, de egyiket sem tekintheti az olvasó bizonyítottnak.
+Azt, hogy a te életedben mi vezetett idáig, a kérdőív nem tudja megmondani. Az alábbi utak közül több is egyszerre állhat fenn, de egyiket sem érdemes bizonyítottnak venni.
 
 [modell] Az elmélet szerint a séma két ellentétes környezetben is erősödhet. Az egyikben a gyereket túl kevés korláttal nevelték: mindent megkapott, a „nem” ritka volt, és nem tanulta meg a várakozást, a kölcsönösséget és a mások szükségleteinek figyelembevételét. Ilyenkor az elvárás természetesnek tűnik. A másikban a gyerek megfosztottságot, megalázást vagy figyelemhiányt élt át, és a feljogosítottság kompenzáció: „nekem most már jár, amit nem kaptam.” Egy harmadik lehetőség, hogy a környezet kiváltságokat vagy különleges szerepet adott a gyereknek (a „csodagyerek”, a „család büszkesége”), és a teljesítmény vagy a különlegesség lett az érték.
 
-[kutatás] Egy 2016-os metaanalízis 84 független minta (N = 11 297) alapján a narcizmust a provokált agresszióval vetette össze. Az összefüggés pozitív volt (ρ = 0,25), de erősebb volt gyermek- és serdülőmintákban (ρ = 0,36), valamint ott, ahol a feljogosítottságot vagy a sebezhető narcizmust mérték (ρ = 0,29). Ez azt jelzi, hogy a feljogosítottság és az ingerlékeny, megtorló válasz sérelem esetén együtt járhat.
-
-[magyarázat] A metaanalízis a narcizmust vizsgálta, nem közvetlenül Young feljogosítottság sémáját; a kettő átfed, de nem azonos. Az adat csoportszintű, nem mondja meg, hogy egy adott embernél miért alakul ki a minta.
+[magyarázat] A Rasmussen-metaanalízis (lásd Hogyan működik) nem az eredetről szól, hanem arról, mi történik sérelem után; az eredet kérdésére a kutatásból egyetlen biztos válasz sincs.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -62,7 +62,7 @@ A belső konfliktus abban áll, hogy a követelés ideiglenes erőt ad, a kapcso
 
 ## Hogyan néz ki a türelmetlenség a testben
 
-A korlátozás vagy a késedelem testi reakciót vált ki: gyors szívverés, szorított állkapocs, forróság az arcban, a hang emelkedése. A feszültség hirtelen jön, és a lecsengés is lassú lehet. Gyakori az alvászavar és a fejfájás, ha a sérelmeket sokáig forgatod.
+[magyarázat] A korlátozás vagy a késedelem sokaknál testi reakciót vált ki: gyors szívverés, szorított állkapocs, forróság az arcban, a hang emelkedése. A feszültség hirtelen jön, és a lecsengés is lassú lehet. Előfordulhat alvászavar vagy fejfájás, ha a sérelmeket sokáig forgatod; ezek nem a séma bizonyítékai, sok más okuk is lehet, és erről nincs forrásunk.
 
 Ha az indulati kitörések tartósak, veszélyesek vagy a kapcsolataid rovására mennek, érdemes szakemberrel beszélni.
 
@@ -84,7 +84,7 @@ A „ha tényleg törődne velem, nem kellene kérnem” különösen jellemző:
 
 Leginkább akkor lép működésbe, ha valaki határt húz, nemet mond, vár, vagy ha nem kapsz kellő figyelmet vagy elismerést. Stresszben, fáradtságban, rangsorban és versenyhelyzetben erősebb.
 
-[modell] A sémára három tipikus válaszmód ismert.
+[modell] A sématerápia megküzdési nyelvén a sémára három tipikus válaszmód ismert; ez szerkesztői olvasat, nem a kérdőív része.
 
 **Behódolás.** Elhiszed, hogy neked jár, és úgy viselkedsz: követelsz, kihagysz másokat, a szabályt megkerülöd. Ez rövid távon eredményes lehet, hosszú távon a bizalom fogy.
 
@@ -124,6 +124,10 @@ A fenntartó kör: a követelés teljesül vagy sértődés követi, ami megerő
 
 **Egészséges magabiztosság.** Aki ki tud állni magáért, de meghallgatja a másikat és elfogadja a nemet, nem ebben a sémában él.
 
+**Hatalmi helyzet, kiváltság és kultúra.** Aki magas pozícióban dolgozik, vagy kiváltságos háttérből indul, annak a „jár nekem” érzése másképp is épülhet: a környezet többször igazolja, így nehezebben ütközik határba. Az is számít, hogy a kultúra mit tekint természetesnek (például hierarchikus közegben a rang adhat jogos előnyt). A különbséget az adja, hogy az előnyt megegyezett szabály támasztja-e alá, és megmarad-e a másik iránti figyelem. Ez szerkesztői magyarázat, nem mérési eredmény.
+
+**Grandiózus és sebezhető narcizmus.** A narcizmusnak kutatásokban két arca szerepel: a magabiztos, fölényes (grandiózus) és az érzékeny, sértődékeny (sebezhető). A feljogosítottság mindkettőhöz kapcsolódhat; Rasmussen (2016) metaanalízise szerint a feljogosítottságot vagy sebezhető narcizmust mérő vizsgálatokban volt erősebb a megtorló reakcióval való összefüggés. Ez nem azt jelenti, hogy a feljogosítottság és a narcizmus ugyanaz.
+
 **Valós hátrányos helyzet.** Aki hosszú ideig hátrányt szenvedett, jogosan követelheti az igazságosságot; ez nem séma, hanem jogos igény.
 
 **Narcisztikus személyiségzavar.** Ez klinikai diagnózis, amelyet csak képzett szakember tud felállítani. A feljogosítottság séma önmagában nem azonos vele.
@@ -132,15 +136,15 @@ A fenntartó kör: a követelés teljesül vagy sértődés követi, ami megerő
 
 A skála átlaga 1 és 6 közé esik. A 2,7-es és 4,3-as határérték a felület belső megállapodása, publikált klinikai küszöb nem áll mögötte.
 
-**Alacsony.** Általában tudod, hogy a szabályok mindenkire vonatkoznak, és a korlátokat el tudod viselni. Ez nem jelenti, hogy sosem sértődsz meg, csak azt, hogy gyorsan kiegyensúlyozódsz.
+**Alacsony (2,7 alatt).** Általában tudod, hogy a szabályok mindenkire vonatkoznak, és a korlátokat el tudod viselni. Ez nem jelenti, hogy sosem sértődsz meg, csak azt, hogy gyorsan kiegyensúlyozódsz.
 
-**Közepes.** Bizonyos helyzetekben (sorban állás, párkapcsolati vita, munkahelyi szabály) erősebben jelentkezik a „nekem ez jár” érzés. Érdemes megnézni, mikor és kivel.
+**Közepes (2,7 és 4,3 között).** Bizonyos helyzetekben (sorban állás, párkapcsolati vita, munkahelyi szabály) erősebben jelentkezik a „nekem ez jár” érzés. Érdemes megnézni, mikor és kivel.
 
-**Magas.** A saját igény gyakran előbbre való a határoknál és a másik szükségleténél. Ez nem diagnózis és nem ítélet; jelzés, hogy a kölcsönösség gyakorlása és a türelem erősítése sokat segíthet.
+**Magas (4,3 fölött).** A saját igény gyakran előbbre való a határoknál és a másik szükségleténél. Ez nem diagnózis és nem ítélet; jelzés, hogy a kölcsönösség gyakorlása és a türelem erősítése sokat segíthet.
 
 ## A kölcsönösség gyakorlása
 
-A feljogosítottság nem „elengedhető” egyszerű akarattal, de a gyakorlat változtat rajta. Az alábbi lépések apró kísérletek.
+A feljogosítottság nem „elengedhető” egyszerű akarattal, de a gyakorlás változtathat rajta. Az alábbi lépések apró kísérletek, a hatásukra nincs mérésünk.
 
 **A késleltetés.** Amikor azt érzed, „most azonnal kell”, számolj tízig, majd kérdezd meg: valóban sürgős? Ha nem, halaszd el a követelést.
 
@@ -148,7 +152,7 @@ A feljogosítottság nem „elengedhető” egyszerű akarattal, de a gyakorlat 
 
 **A „nem” elviselése.** Hagyd, hogy a másik nemet mondjon, és figyeld meg, mi történik benned. A frusztráció általában csillapodik, ha nem cselekszel rá azonnal.
 
-**A hála.** Naponta jegyezz fel valamit, amit másoktól kaptál. Ez ellensúlyozza a „nekem jár” gondolatot, és segít látni a kölcsönösséget.
+**A hála.** Naponta jegyezz fel valamit, amit másoktól kaptál. Ez segíthet észrevenni a kölcsönösséget; hatását nem állítjuk bizonyítottnak.
 
 **A kérés kimondása.** A „ha tényleg törődne velem” helyett fogalmazd meg az igényt: „Szeretném, ha ebben segítenél.” Így a másiknak is lehetősége van a válaszra.
 
@@ -164,7 +168,7 @@ Nem minden követelés séma. Jogos igénye van annak, akit megkárosítottak, k
 
 ## Mi van a harag mögött?
 
-A feljogosítottság haragja gyakran védekezés. A „nem jár” üzenet sérülést érint: azt a régi félelmet, hogy nem vagy fontos, nem vagy látható, vagy nem kapod meg, amire szükséged van.
+[magyarázat] A feljogosítottság haragja lehet védekezés is. A „nem jár” üzenet egyeseknél olyan félelmet érinthet, hogy nem vagy fontos, nem vagy látható, vagy nem kapod meg, amire szükséged van.
 
 **A harag mint első reakció.** A düh gyors, és elfedi a mélyebb érzést: fájdalmat, szégyent, tehetetlenséget.
 
@@ -174,7 +178,9 @@ A feljogosítottság haragja gyakran védekezés. A „nem jár” üzenet sér�
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a kapcsolataid ismétlődően ugyanott akadnak el, ha a harag kitöréseket okoz, vagy ha a mások szempontját csak nagy erőfeszítéssel látod, érdemes szakemberhez fordulni. A sématerápia és más módszerek éppen ezt a mintát dolgozzák meg, védett környezetben. A beszélgetés nem azt jelenti, hogy rossz ember vagy, hanem hogy a minta változtatható.
+Ha a kapcsolataid ismétlődően ugyanott akadnak el, ha a harag kitöréseket okoz, vagy ha a mások szempontját csak nagy erőfeszítéssel látod, érdemes szakemberhez fordulni. A sématerápia és más módszerek éppen ezt a mintát dolgozzák meg, védett környezetben; indulatkezelési segítség páros vagy csoportos formában is elérhető. A beszélgetés nem azt jelenti, hogy rossz ember vagy, hanem hogy a minta változtatható.
+
+Ha a haragod mást veszélyeztet, vagy attól félsz, hogy bántani fogsz valakit, ne maradj vele egyedül: lépj ki a helyzetből, hívd a 116-123-at, közvetlen veszélyben a 112-t, és keress szakembert még aznap vagy másnap.
 
 ## Hogyan veszi észre a környezet?
 
@@ -184,11 +190,15 @@ A feljogosítottságot sokszor nem te, hanem a környezeted érzékeli először
 
 **Mit ne várj?** Hogy a környezet hirtelen megváltozik. Ha egy ideje egyoldalú a kapcsolat, a bizalom lassan épül újra.
 
-**Hogyan segítsenek a közeliek?** Ha világosan, de szeretettel jeleznek („ezt most nem tudom megtenni, de szívesen megbeszélem”), az a legtisztább visszajelzés. Aki a határokat következetesen tartja, a legnagyobb szolgálatot teszi.
+**Hogyan segítsenek a közeliek?** Ha világosan, de szeretettel jeleznek („ezt most nem tudom megtenni, de szívesen megbeszélem”), az a legtisztább visszajelzés. Aki a határokat következetesen tartja, nagy szolgálatot tesz. Ha a környezetedben valaki kontrollál, megfélemlít vagy bánt, a határhúzást ne egyedül próbáld: kérj segítséget (116-123, veszélyben 112).
+
+## Szülőként
+
+Ha a gyerekednél látsz feljogosítottságnak tűnő mintát (követelés, nem elviselése), az fejlődési szakaszhoz is tartozhat. Segíthet a következetes, kiszámítható határ, a szeretetteljes hang és az, hogy a gyerek kis frusztrációt is megtapasztalhat, amit mellette átvészelsz. Nem hibáztatásra, hanem gyakorlásra van szükség: a hiba nem a gyereké, és a tied sem. Ez szerkesztői tanács, nem kutatási eredmény. Ha a gyerek indulata veszélyes, vagy a családi helyzet tartósan elakad, gyermekpszichológus vagy családsegítő segíthet.
 
 ## Szégyen és sérülékenység
 
-A feljogosítottság mögött gyakran húzódik szégyen. A követelés védőpajzs: ha nagynak és fontosnak látszol, nem érezheted azt a kisebbrendűséget, amely a mélyben él.
+[magyarázat] A feljogosítottság mögött egyeseknél szégyen húzódhat. A követelés védőpajzs: ha nagynak és fontosnak látszol, nem érezheted azt a kisebbrendűséget, amely a mélyben él.
 
 **Hogyan ismerheted fel?** A harag után gyakran jön egy üres, kínos érzés, vagy a sértődés mögött megjelenik a „nem vagyok elég” gondolat.
 
@@ -220,9 +230,9 @@ Mit érdemes megfigyelni? A nem személyes megítélésként hatott, és a kérd
 
 ### Lilla, 26 éves, egyetemista
 
-Lilla szülei mindig mindent megoldottak helyette. Az egyetemen azt várja, hogy a tanárok hosszabb határidőt adnak, mert „ő nehezen bírja a stresszt”. Ha elutasítják, azt írja, hogy „igazságtalan”. A barátai lassan kezdik elkerülni, mert mindig ő dönt a közös programokról.
+Lilla szülei gyakran megoldották helyette a dolgokat. Az egyetemen rendszeresen a határidő napján kér haladékot, és ha elutasítják, azt írja, hogy „igazságtalan”, pedig a tanszéken a haladékot mindenki előre, ugyanúgy kérheti. A barátai lassan kezdik elkerülni, mert mindig ő dönt a közös programokról.
 
-[példa] Lilla a határok és a kölcsönösség hiányát tanulta: nem szokott hozzá, hogy a másik szükséglete is számítson. A séma itt kevésbé a kiválóságról, inkább a megszokott kényelemről szól.
+[példa] Lillánál lehet, hogy a határok és a kölcsönösség kevés gyakorlása áll a háttérben: nem szokott hozzá, hogy a másik szükséglete is számítson. A séma itt kevésbé a kiválóságról, inkább a megszokott kényelemről szól. Fontos különbség: ha valakinek egészségügyi vagy lelki okból van szüksége alkalmazkodásra, az jogos igény, nem séma; Lilla esetében a kérés mintája és a „nem” kezelése a kérdés, nem a segítségkérés ténye.
 
 Egy barátnője őszintén azt mondja:
 
@@ -254,7 +264,7 @@ Mit érdemes megfigyelni? A büszkeség és a nélkülözés története mellett
 
 [kérdés] Kinek tartozol köszönettel, amit eddig nem mondtál ki?
 
-**Mit mutat a három történet együtt?** Dávidnál a kritika, Lillánál a kényelem, Imrénél a nélkülözés története áll a minta mögött. Mindhárom esetben a változás nem a megszégyenítésből, hanem egy konkrét kérdésből, egy őszinte mondatból és egy apró kimondott köszönetből indult.
+**Mit mutat a három történet együtt?** Dávidnál a kritika, Lillánál a kényelem, Imrénél a nélkülözés története állhat a minta mögött, de lehet, hogy más is. Mindhárom esetben a változás nem a megszégyenítésből, hanem egy konkrét kérdésből, egy őszinte mondatból és egy apró kimondott köszönetből indult.
 
 ## Kommunikációs példák
 

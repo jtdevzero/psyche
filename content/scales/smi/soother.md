@@ -24,7 +24,9 @@ updated: 2026-12-15
 
 Öt állítást kapsz, mindegyiket egytől hatig értékeled, a „soha” és a „mindig” pólus között. A felület az öt válasz átlagát adja meg. A tételek a menekülés négy megszokott útját fogják meg: az evést, a képernyőt, a túlzott munkát, valamint azt az általánosabb érzést, hogy elveszel valamiben, csak hogy ne maradj magaddal. Az ötödik állítás, amely olyan dolgokról szól, amelyeket később megbánsz, szándékosan tág: nem mondja meg, milyen cselekvésről van szó, ezért a pontszámból sem derül ki.
 
-A mondatok Young módlistájából indulnak ki, magyarra helyben fordított rövidítésben. A teljes, 118 tételes változatot Lobbestael és munkatársai 2010-ben 863 ember válaszai alapján elemezték. Az ott kapott megbízhatósági és érvényességi mutatók az öt kérdésre nem érvényesek, és a magyar megfogalmazást tételenként senki nem vetette egybe az eredetivel.
+A mondatok Young módlistájából indulnak ki, magyarra helyben fordított rövidítésben. Az eredeti Schema Mode Inventory Young, Arntz és Atkinson (2007) munkája. A rövidített, 118 tételes változatot Lobbestael és munkatársai 2010-ben elemezték, 863 fős mintán (nem klinikai személyek, valamint I. és II. tengelyes zavarral élő betegek). Az ott kapott megbízhatósági és érvényességi mutatók az öt kérdésre nem érvényesek, és a magyar megfogalmazást tételenként senki nem vetette egybe az eredetivel.
+
+Az öt tétel nem fedi le az összes csatornát. A vásárlás, a szerhasználat, a szex vagy pornó, a játék és a közösségi média más szokásminták lehetnek, és a pontszám ezeket nem biztosan találja el. Ha ilyen csatornára gondolsz, a pontszám alulbecsülhet.
 
 Ami a számból nem olvasható ki: nem tudod meg belőle, milyen mértékű a szokásod, mennyi időt vagy pénzt visz el, és hogy függőségről vagy egyszerű rossz szokásról van-e szó. Az alkoholfogyasztás, az étkezési zavarok, a szerhasználat és a játékszenvedély külön, szakmai vizsgálatot igénylő területek, és a platform ilyen szűrőkérdőíve (például az AUDIT) külön elérhető. Ez a skála ehhez képest a mögöttes mintát, a kellemetlen érzés elterelését nézi.
 
@@ -32,7 +34,7 @@ A pontszám nem ítélet. Magas átlag mellett is lehet, hogy a szokásaid még 
 
 ## Hogyan működik {d}
 
-A menekülés körét érdemes lassított felvételen nézni. Először jön a kiváltó pillanat: egy kellemetlen hívás, egy elutasítás, unalom, magány, fáradtság, egy eltolt feladat. Ezt követi a belső jelzés, amelyet a legtöbben nem is neveznek meg, csak hirtelen kényelmetlenséget érzékelnek. A gondolat gyakran ilyen rövid: „Most ne.” Majd megjelenik a testi hullám: szorongás a mellkasban, feszültség a vállban, nyugtalan kéz. A cselekvés három lépésben megy végbe: nyúlsz a telefonért, a hűtőért vagy a következő e-mailért. A következmény kettős: rövid ideig csökken a feszültség, hosszabb távon viszont megmarad az az ügy, amit elkerültél, és mellé kerül a bűntudat vagy a szégyen.
+[modell] A menekülés körét érdemes lassított felvételen nézni. Először jön a kiváltó pillanat: egy kellemetlen hívás, egy elutasítás, unalom, magány, fáradtság, egy eltolt feladat. Ezt követi a belső jelzés, amelyet a legtöbben nem is neveznek meg, csak hirtelen kényelmetlenséget érzékelnek. A gondolat gyakran ilyen rövid: „Most ne.” Majd megjelenik a testi hullám: szorongás a mellkasban, feszültség a vállban, nyugtalan kéz. A cselekvés sokféle lehet: nyúlsz a telefonért, a hűtőért vagy a következő e-mailért. A következmény kettős: rövid ideig csökken a feszültség, hosszabb távon viszont megmarad az az ügy, amit elkerültél, és mellé kerül a bűntudat vagy a szégyen.
 
 Az ördögi kör ott zár be, hogy a megkönnyebbülés tanít. Az agy megjegyzi: ez bevált. Következő alkalommal gyorsabban nyúlsz ugyanahhoz, és az elterelés lassan automatikus ingerré válik, amely előbb lép be, mint hogy észrevennéd, mi történik benned.
 
@@ -54,7 +56,7 @@ Hogy a te szokásaid honnan jönnek, azt öt kérdés nem tudja eldönteni. Töb
 
 [magyarázat] A harmadik út az alkat és a környezet együttese. Van, akinek az idegrendszere érzékenyebb, hamarabb elönti a feszültség, és kevésbé tudja lehűteni magát. Ugyanabban a családban ketten is felnőhetnek úgy, hogy az egyik elterelésre hajlik, a másik nem.
 
-[magyarázat] A negyedik út a mai közeg. A képernyők, a kiszállítás és a végtelen görgetés ma szinte erőfeszítés nélkül elérhetők, és az ipar is arra törekszik, hogy minél tovább nálad maradjon a figyelmed. Aki korábban nem volt hajlamos az elterelésre, a terhelt időszakban is belecsúszhat.
+[magyarázat] A negyedik út a mai közeg. A képernyők, a kiszállítás és a végtelen görgetés ma szinte erőfeszítés nélkül elérhetők, ami megkönnyíti az elterelést; hogy ezt mennyire tervezik így, azt itt nem állítjuk. Aki korábban nem volt hajlamos az elterelésre, a terhelt időszakban is belecsúszhat.
 
 [kutatás] Khantzian klinikai megfigyelésekre épülő, önmagyógyítási hipotézisében az a gondolat áll, hogy a szerhasználók a fájdalmas érzelmi állapotok enyhítésére fedezik fel az egyes szerek hatásait, és hogy az érzelem-, az önértékelés-, a kapcsolat- és az önellátás-szabályozás nehézségei állnak a háttérben. A szerző szerint a diagnózisokat vizsgáló kutatások részben igazolták, részben nem igazolták a hipotézist, a szenvedéssel és a fájdalmas állapotokkal kapcsolatos vizsgálatok viszont következetesebben mutatják, hogy ezek a használat, a függővé válás és a visszaesés fontos tényezői.
 
@@ -82,9 +84,9 @@ A mondatok többsége hétköznapi és érthető. A gond ott kezdődik, amikor u
 
 ## Aktiváló helyzetek és fenntartó körök {d}
 
-Tipikus kiváltók az üres este, a hétvégi egyedüllét, a megoldatlan konfliktus, egy lezáratlan vagy fenyegetőnek tűnő feladat, a kudarcélmény, a magány, a fáradtság és az, amikor végre leállsz, és feltör, amit napközben félretoltál. Különösen veszélyes az átmenet: hazaérkezés munka után, a gyerekek lefektetése utáni első csend, a hétvége vasárnap esti vége.
+Tipikus kiváltók az üres este, a hétvégi egyedüllét, a megoldatlan konfliktus, egy lezáratlan vagy fenyegetőnek tűnő feladat, a kudarcélmény, a magány, a fáradtság és az, amikor végre leállsz, és feltör, amit napközben félretoltál. Különösen sérülékeny pillanat az átmenet: hazaérkezés munka után, a gyerekek lefektetése utáni első csend, a hétvége vasárnap esti vége.
 
-A módmodell három megküzdési irányt különböztet meg, és az Elterelő öncsillapító mindhármon áthaladhat.
+A módmodell szerint az Elterelő öncsillapító az elkerülő megküzdési módokhoz tartozik. [modell] Szerkesztői analógiaként a sématerápia három megküzdési iránya (elkerülés, behódolás, túlkompenzálás) is megfigyelhető a szokás körül, de ez a rész nem a modell szövege, csak olvasati segítség.
 
 **Elkerülés.** Ez a mód lényege: nem foglalkozol a belső állapottal, hanem eltereled. A feszültség ilyenkor nem szűnik meg, hanem halmozódik, és később nagyobb hullámban jön vissza.
 
@@ -92,7 +94,7 @@ A módmodell három megküzdési irányt különböztet meg, és az Elterelő ö
 
 **Túlkompenzálás.** A másik oldalon az áll, aki szigorú szabályokkal próbálja kordában tartani a szokást: szigorú diéta, teljes képernyőtilalom, tökéletes önfegyelem. Ha a szabály megtörik, a büntető hang jelentkezik, és a lecsapódó szégyen gyakran nagyobb eltereléshez vezet.
 
-[kutatás] Chawla és Ostafin áttekintése az élmény-elkerülést, vagyis a fájdalmas gondolatokkal és érzésekkel való érintkezés vállalásának hiányát tárgyalja, és úgy látja, hogy többféle pszichés nehézségben szerepet játszhat. Hozzáteszik, hogy a fogalom mérése és elméleti tisztázása még hiányos. Aldao és munkatársai 2010-es metaanalízise 114 vizsgálat 241 hatásmérete alapján nagy összefüggést talált a rágódás és a pszichés zavarok tünetei között, közepestől nagyig terjedőt az elkerülésnél, a problémamegoldásnál és az elnyomásnál, kicsitől közepesig az újraértékelésnél és az elfogadásnál.
+[kutatás] Chawla és Ostafin áttekintése az élmény-elkerülést, vagyis a fájdalmas gondolatokkal és érzésekkel való érintkezés vállalásának hiányát tárgyalja, és úgy látja, hogy többféle pszichés nehézségben szerepet játszhat. Hozzáteszik, hogy a fogalom mérése és elméleti tisztázása még hiányos. Aldao és munkatársai 2010-es metaanalízise 114 vizsgálat 241 hatásmérete alapján nagy hatásméretet talált a rágódás és a pszichés zavarok tünetei között, közepestől nagyig terjedőt az elkerülésnél, a problémamegoldásnál és az elnyomásnál, kicsitől közepesig az újraértékelésnél és az elfogadásnál. Az absztrakt a kapcsolat irányát nem részletezi, ezért itt csak a nagyságot közöljük: azt nem állítjuk, hogy minden felsorolt stratégia ártalmas volna.
 
 [magyarázat] Az elterelés tehát rövid távú szabályozás, de hosszabb távon a kellemetlen érzés megértésétől és a valódi megoldástól tart távol. Ez nem tiltás, hanem ok arra, hogy időnként másik utat is kipróbálj.
 
@@ -122,6 +124,8 @@ A módmodell három megküzdési irányt különböztet meg, és az Elterelő ö
 
 **Impulzív gyermek.** Az Impulzív gyermek azonnali kielégülést keres, mert most akar valamit. Az öncsillapító nem vágyból, hanem fájdalom elől cselekszik. Ugyanaz a cselekvés (például evés) lehet vágyvezérelt és lehet menekülés.
 
+**Tudatos, időszakos elterelés.** Nem minden elterelés menekülés. Amikor az érzelem nagyon erős (például akut gyász, pánikszerű feszültség), egy rövid, szándékos figyelemelterelés (séta, zene, egy rövid feladat) lehet átmeneti, érvényes szabályozási stratégia, amely után visszatérsz az érzéshez. A különbség a szándék, az időtartam és az, hogy visszatérsz-e. Ez szerkesztői megfontolás, nem egy konkrét vizsgálat eredménye: forrást nem tudunk hozzá megnevezni.
+
 **Pihenés és szabadidő.** Ha utána feltöltődve, nyugodtan állsz fel, és szabadon abba tudod hagyni, ez kikapcsolódás. Ha utána kimerült vagy, bűntudatos, és nem tudtál leállni, akkor már elterelés.
 
 **Függőség és szerhasználati zavar.** A kérdőív nem különbözteti meg az ártalmatlan szokást a függőségtől. Ha elvonási tünetek jelentkeznek, ha a használat kontrollálhatatlan, vagy ha a munkádat, az egészségedet vagy a kapcsolataidat veszélyezteti, szakember kell.
@@ -132,7 +136,7 @@ A módmodell három megküzdési irányt különböztet meg, és az Elterelő ö
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A sávokat (2, 3, 4, 5) az alkalmazás szerkesztői jelölték ki, klinikai vizsgálat nem áll mögöttük. Egyetlen válasz is 0,2-del billenti az átlagot, ezért a tizedekre ne építs.
+A sávokat (2, 3, 4, 5) az alkalmazás szerkesztői jelölték ki, klinikai vizsgálat nem áll mögöttük. A felület öt sávot használ: 2 alatt Nagyon alacsony, 2 és 3 között Alacsony, 3 és 4 között Közepes, 4 és 5 között Magas, 5 vagy több Nagyon magas. Egyetlen válasz is 0,2-del billenti az átlagot, ezért a tizedekre ne építs.
 
 **2 alatt.** A kellemetlen érzés többnyire eljut hozzád, és nem szoktál eltérni előle. Ez lehet jó érzelmi kapcsolat, de lehet az is, hogy a szokásaid nem illenek az öt kérdésre: például ha nálad egyetlen, nem említett eszköz (játék, vásárlás) a menekülőút.
 
@@ -140,19 +144,19 @@ A sávokat (2, 3, 4, 5) az alkalmazás szerkesztői jelölték ki, klinikai vizs
 
 **3 és 4 között.** Nyomás alatt rendszeresen eltereled magad. Már megéri nevet adni a kiváltóknak, és előre kitalálni, mi lehet a másik választás.
 
-**4 és 5 között.** A menekülés a nehéz percek általános válasza. Ilyenkor érdemes beszélni valakivel, és átgondolni, mi az ára: idő, pénz, alvás, kapcsolatok, egészség.
+**4 és 5 között (Magas).** A menekülés a nehéz percek általános válasza. Ilyenkor érdemes beszélni valakivel, és átgondolni, mi az ára: idő, pénz, alvás, kapcsolatok, egészség.
 
-**5 fölött.** A mód szinte mindig átveszi az irányítást. Ez nem rossz jel és nem ítélet, de a szakemberrel való beszélgetés itt már komolyan érdemes. Különösen akkor, ha a szokás az egészségedet vagy a biztonságodat veszélyezteti.
+**5 vagy több.** A felület ezt „Nagyon magas / domináns” sávnak nevezi: a mód a mindennapokban gyakran jelen van. Ez nem ítélet, de a szakemberrel való beszélgetés itt már érdemes, különösen akkor, ha a szokás az egészségedet vagy a biztonságodat veszélyezteti.
 
 A számítás az elmúlt fél évre vonatkozó önbeszámoló. Egy gyászos, túlterhelt vagy betegségből gyógyuló időszak látványosan megemelheti az értéket, és egy nyugodt hónap lecsökkentheti.
 
 ## Esetek
 
-Dóra, Tamás és Margit a szerző kitalációi, három különböző elterelési utat követnek. Ha egyikük sem hasonlít rád, az sem baj.
+Fruzsina, Tamás és Irén a szerző kitalációi, három különböző elterelési utat követnek. Ha egyikük sem hasonlít rád, az sem baj.
 
-### Dóra, 27 éves, felhasználói felület tervezője
+### Fruzsina, 27 éves, felhasználói felület tervezője
 
-Dóra otthonról dolgozik. Ha egy ügyfél bírálja a munkáját, becsukja a tervezőprogramot, és „csak öt percre” felvesz egy sorozatot. A sorozat átnyúlik az éjszakába, a határidő másnapra marad, és reggel szégyellősen, kialvatlanul ül le. A lakótársa megjegyzi: „Mintha eltűnnél, amikor valami nem sikerül.”
+Fruzsina otthonról dolgozik. Ha egy ügyfél bírálja a munkáját, becsukja a tervezőprogramot, és „csak öt percre” felvesz egy sorozatot. A sorozat átnyúlik az éjszakába, a határidő másnapra marad, és reggel szégyellősen, kialvatlanul ül le. A lakótársa megjegyzi: „Mintha eltűnnél, amikor valami nem sikerül.”
 
 [példa] Dóránál az Elterelő öncsillapító a bírálatra adott belső fájdalom elfedésében látszik. A sorozat nem a hiba, hanem a mód: a fájdalmat nem engedi eljutni addig, amíg tenni lehetne valamit.
 
@@ -163,7 +167,7 @@ A lakótársa este megkérdezi:
 > „És a sorozat attól feloldódik?”
 > „Egy időre. Aztán ugyanott vagyok, csak fáradtabban.”
 
-Dóra kipróbálja, hogy a bírálat után tíz percig nem nyúl semmihez, csak leírja egy cetlire, mi a pontos kifogás. Kiderül, hogy a kritika három konkrét módosításról szól, nem az egész munkájáról.
+Fruzsina kipróbálja, hogy a bírálat után tíz percig nem nyúl semmihez, csak leírja egy cetlire, mi a pontos kifogás. Kiderül, hogy a kritika három konkrét módosításról szól, nem az egész munkájáról.
 
 Mit érdemes megfigyelni? A félelem nagyobb volt, mint a tartalom. Az elterelés ezt megőrizte, mert a lecsillapított feszültség sosem kerülhetett a helyére.
 
@@ -182,17 +186,17 @@ A háziorvosa egy rutinvizsgálat után megkérdezi:
 > „Mi történne, ha egy-két este nem tenné?”
 > „Őszintén? Nem tudom. Nem szívesen próbálnám ki.”
 
-Az orvos nem ítélkezik, hanem javasolja, hogy töltsenek ki együtt egy szűrőkérdőívet, és beszéljenek arról is, milyen támogatás létezik. Tamás először hárít, de hazamegy, és elmondja a feleségének, hogy időpontot kapott.
+Az orvos nem ítélkezik, hanem javasolja, hogy töltsenek ki együtt egy szűrőkérdőívet, és beszéljenek arról is, milyen támogatás létezik. Azt is elmondja, hogy ha naponta iszik, a hirtelen abbahagyás előtt előbb orvossal egyeztessen, mert az elvonás veszélyes lehet. Tamás először hárít, de hazamegy, és elmondja a feleségének, hogy időpontot kapott.
 
 Mit érdemes megfigyelni? A bizonytalanság („nem szívesen próbálnám ki”) fontos jel. Az orvos nem a szokás megszüntetésével kezdett, hanem a kapcsolatfelvétellel és a méréssel.
 
 [kérdés] Van valami, amit csak úgy tudsz elviselni, ha megteszed utána a megszokottat?
 
-### Margit, 61 éves, nyugdíjas tanár
+### Irén, 63 éves, nyugdíjas postai ügyintéző
 
-Margit férje két éve halt meg. A napokat gondosan megszervezi, a szombati piacra is elmegy, de az esték hosszúak. Ilyenkor főz, sütit készít, aztán egyedül eszi meg. Az idő előrehaladtával a ruhái szűkek lettek, és szégyelli magát. A lánya telefonon aggódik: „Anya, hogy vagy valójában?” Margit ilyenkor mindig azt feleli, hogy jól.
+Irén férje két éve halt meg. A napokat gondosan megszervezi, a szombati piacra is elmegy, de az esték hosszúak. Ilyenkor főz, sütit készít, aztán egyedül eszi meg. Utána gyakran üresnek és fáradtnak érzi magát. A lánya telefonon aggódik: „Anya, hogy vagy valójában?” Irén ilyenkor mindig azt feleli, hogy jól.
 
-[példa] Margitnál az evés a gyász és a magány tompítója. A szokás mögött nem fegyelmezetlenség áll, hanem egy nehezen kimondható hiány.
+[példa] Irénnél az evés a gyász és a magány tompítója. A szokás mögött nem fegyelmezetlenség áll, hanem egy nehezen kimondható hiány.
 
 A lánya egyszer nem ad időt a szokásos válaszra:
 
@@ -200,13 +204,13 @@ A lánya egyszer nem ad időt a szokásos válaszra:
 > „Főzök. Úgy érzem, mintha még két ember lenne itthon.”
 > „Nem a sütiről kérdezlek. Hanem arról, hogy hiányzik apa.”
 
-Margit sokáig hallgat, aztán sírni kezd. Hetente kétszer átjár a lányához vacsorázni, és egy gyászcsoportot is kiválaszt a plébánián.
+Irén sokáig hallgat, aztán sírni kezd. Hetente kétszer átjár a lányához vacsorázni, és egy gyászcsoportot is kiválaszt a plébánián.
 
-Mit érdemes megfigyelni? Az evés a hiányt töltötte ki. Nem elég volt rájuk szólni: az érzést ki kellett mondani, hogy ne legyen szükség a sütire.
+Mit érdemes megfigyelni? Az evés a hiányt töltötte ki. Az érzést ki kellett mondani, hogy ne legyen szükség a sütire; a testsúly vagy az étkezés szabályozása nem volt a lényeg.
 
 [kérdés] Melyik érzés az, amelyet a legtöbbször inkább megeszel, megnézel vagy elintézel, mint hogy kimondd?
 
-**A három történet együtt.** Dóra egy cetlin nevezte meg a kritikát, Tamás elfogadta az orvos kérdéseit, Margit kimondta a hiányt. Mindannyian új lehetőséget kaptak a régi helyett, de a mód nem tűnt el, csak lett mellette valami más.
+**A három történet együtt.** Fruzsina egy cetlin nevezte meg a kritikát, Tamás elfogadta az orvos kérdéseit, Irén kimondta a hiányt. Mindannyian új lehetőséget kaptak a régi helyett, de a mód nem tűnt el, csak lett mellette valami más.
 
 ## Kommunikációs példák
 
@@ -220,7 +224,7 @@ Mondatok ahhoz, hogy a környezeted tudja, mi történik, és ne kelljen elbújn
 
 ## Gyakorlatok
 
-Négy apró próba következik, amelyek célja nem a szigorú lemondás. Ha a szokás az egészségedet vagy a kapcsolataidat rontja, ha szerhasználat vagy étkezési rohamok állnak a háttérben, vagy ha önsértő gondolat jelenik meg, ne maradj egyedül vele: háziorvos, pszichológus vagy pszichiáter segíthet. A 116-123-as Lelki Elsősegély-vonal éjjel-nappal ingyenesen hívható, közvetlen veszélyben a 112.
+Öt apró próba következik, amelyek célja nem a szigorú lemondás. Ha a szokás az egészségedet vagy a kapcsolataidat rontja, ha szerhasználat vagy étkezési rohamok állnak a háttérben, vagy ha önsértő gondolat jelenik meg, ne maradj egyedül vele: háziorvos, pszichológus vagy pszichiáter segíthet. A 116-123-as Lelki Elsősegély-vonal éjjel-nappal ingyenesen hívható, közvetlen veszélyben a 112.
 
 ### 1. A hullám megfigyelése
 
@@ -246,7 +250,15 @@ Három oszlopba írj ötletet: mi nyugtat a testednek (zuhany, séta, meleg tea,
 
 *Vigyázz:* a lista nem büntetés. Ha egyszer a megszokott lett a vége, a következő estén újra kezdhetsz.
 
-### 4. A másik oldal kimondása
+### 4. Mi történjen az elterelés helyén?
+
+*Cél:* az elterelés helyére valódi szükséglet-választ találni. *Idő:* két hét.
+
+Amikor észreveszed a késztetést, kérdezd meg: mire lenne szükségem most? Ha a válasz megnyugvás, a testedet segítheti a nyújtás vagy a lassú légzés (belégzés négy, kilégzés hat másodperc, egy-két perc); ha kapcsolat, egy üzenet vagy hívás. Az Egészséges és a Bölcs felnőtt mód (smi.healthy, smi.wise) nyugodt, szelíd hangján mondd magadnak: „Ez most nehéz, és van más lehetőségem is.”
+
+*Vigyázz:* a lassú légzés egyeseknél szorongást vagy szédülést okozhat; ilyenkor hagyd abba. Pánikrohamnál, erős szorongásnál vagy szerhasználat melletti elvonási tüneteknél nem ez a gyakorlat a megoldás: keress orvost, sürgős esetben a 112-t.
+
+### 5. A másik oldal kimondása
 
 *Cél:* a titkolózás és a szégyen enyhítése. *Idő:* heti egy mondat, négy hétig.
 
@@ -256,9 +268,9 @@ Válassz egy embert, akiben bízol, és mondd el neki egy mondatban, mit szoktá
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet tizenkét forrásra támaszkodik. A módkérdőív eredetét Lobbestael és mtsai 2010-es vizsgálata adja. Az elterelés és az érzelemszabályozás kapcsolatát Prefit és mtsai (2019), Borm és mtsai (2025) és Shahidin és mtsai (2022) elemzései világítják meg, a szerhasználat és az érzelmi fájdalom viszonyát Khantzian (1997), az ivási motivációkét Bresin és Mekawi (2021). Bresin és Mekawi 229 vizsgálatot (130 705 résztvevő) összegző metaanalízise szerint a megküzdési és a fokozást kereső motívumok egyaránt a legerősebben jósolták az ivással kapcsolatos problémákat, az ivás mennyiségét viszont csak a fokozást kereső. A munkafüggőség előfordulásáról Andersen és mtsai (2023), az elkerülésről Chawla és Ostafin (2007), az érzelemszabályozási stratégiákról Aldao és mtsai (2010) metaanalízise szól. Yakın és munkatársai 2026-os vizsgálata borderline személyiségzavarral élő betegek módjait elemezte, és az elkerülő megküzdési módok között az Elterelő öncsillapítót is vizsgálta.
+[kutatás] A fejezet tizenkét forrásra támaszkodik. A rövidített, 118 tételes módkérdőív elemzését Lobbestael és mtsai 2010-es vizsgálata adja; az eredeti Schema Mode Inventory Young, Arntz és Atkinson (2007) munkája. Az elterelés és az érzelemszabályozás kapcsolatát Prefit és mtsai (2019), Borm és mtsai (2025) és Shahidin és mtsai (2022) elemzései világítják meg, a szerhasználat és az érzelmi fájdalom viszonyát Khantzian (1997), az ivási motivációkét Bresin és Mekawi (2021). Bresin és Mekawi 229 vizsgálatot (130 705 résztvevő) összegző metaanalízise szerint a megküzdési és a fokozást kereső motívumok egyaránt a legerősebben jósolták az ivással kapcsolatos problémákat, az ivás mennyiségét viszont csak a fokozást kereső. A munkafüggőség előfordulásáról Andersen és mtsai (2023), az elkerülésről Chawla és Ostafin (2007), az érzelemszabályozási stratégiákról Aldao és mtsai (2010) metaanalízise szól. Yakın és munkatársai 2026-os vizsgálata borderline személyiségzavarral élő betegek módjait elemezte, és az elkerülő megküzdési módok között az Elterelő öncsillapítót is vizsgálta.
 
-[kutatás] Bowen és munkatársai 2014-es vizsgálatában 286, szerhasználati zavar miatti kezelést már elvégzett személyt osztottak három utógondozási csoportba. A figyelemre alapozott visszaesés-megelőzés és a kognitív viselkedésterápiás visszaesés-megelőzés a szokásos gondozásnál kisebb visszaesési kockázattal járt; tizenkét hónap után a figyelmes csoport kevesebb használati és erős ivós napot jelentett. Ezt azért említjük, mert látszik belőle: a szerhasználati nehézségnek van szakmai kezelése, és a kezelés után is van támogatás.
+[kutatás] Bowen és munkatársai 2014-es vizsgálatában 286, szerhasználati zavar miatti kezelést már elvégzett személyt osztottak három utógondozási csoportba. A figyelemre alapozott visszaesés-megelőzés és a kognitív viselkedésterápiás visszaesés-megelőzés a szokásos gondozásnál kisebb visszaesési kockázattal járt; tizenkét hónap után a figyelmes csoport kevesebb használati és erős ivós napot jelentett. Ezt azért említem, mert látszik belőle: a szerhasználati nehézségnek van szakmai kezelése, és a kezelés után is van támogatás.
 
 A hivatkozott munkák csoportszintűek, többnyire megfigyeléses jellegűek, és az okokról keveset árulnak el. A kérdőív öt mondatos, helyben fordított, referenciacsoport nélküli, a sávok szerkesztői döntések, lektorálás szakpszichológus részéről nem történt. Függőséget, evészavart vagy hangulatzavart nem állapít meg.
 

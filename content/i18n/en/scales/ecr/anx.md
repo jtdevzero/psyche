@@ -25,11 +25,13 @@ The Hungarian wording of some items is awkward. Item 33 ("I worry that I don't m
 
 The scale does not measure how much you love your partner, and it does not show how stable your relationship is. It does not pass a verdict on your attachment "type" either: the platform derives the style name from a combination of two averages, using a cut-off of 3.5, and this is a local convention, not a published value. It is not a diagnostic tool, and it does not replace the kind of conversation in which someone knows your life story.
 
+The ECR-R items are about the partner ("my partner…"), so the scale measures romantic attachment. It does not show how you are attached to your parents, friends or colleagues: the same number says nothing about those. If you are curious about family or friendships, the platform's ECR-RS questionnaire (attachment by relationship) asks the same nine statements separately about mother, father, partner and friend. The ECR-RS is a different instrument, so it is better not to compare the two scores, only to place them side by side.
+
 ## How it works {d}
 
-It is worth imagining attachment anxiety as an oversensitive alarm system in the relationship. The system's job would be to signal when the other person becomes unavailable. With higher anxiety, this system sounds sooner and more strongly, and it is harder to switch back off.
+[modell] It is worth imagining attachment anxiety as an oversensitive alarm system in the relationship. The system's job would be to signal when the other person becomes unavailable. With higher anxiety, this system sounds sooner and more strongly, and it is harder to switch back off.
 
-The loop usually runs like this. A cue (a late reply, a short sentence, a booked-up weekend) → a thought ("Something is wrong with me", "I'm not important to them anymore") → a feeling (restlessness, tightness, anger) → a bodily signal (racing heart, a knotted stomach, trouble sleeping) → behavior (checking, asking, seeking contact, or a hurt silence) → a consequence (the other person reassures you or withdraws, and the loop gets stronger).
+[modell] The loop usually runs like this. A cue (a late reply, a short sentence, a booked-up weekend) → a thought ("Something is wrong with me", "I'm not important to them anymore") → a feeling (restlessness, tightness, anger) → a bodily signal (racing heart, a knotted stomach, trouble sleeping) → behavior (checking, asking, seeking contact, or a hurt silence) → a consequence (the other person reassures you or withdraws, and the loop gets stronger).
 
 [modell] Researchers of attachment theory call the anxious way of functioning a hyperactivating strategy: the seeking of closeness intensifies, attention narrows to the other person's availability, and threat appears quickly and vividly. According to Mikulincer and Shaver's review article, attachment insecurity is a significant contributor to mental disorders, and strengthening security may help improvement (Mikulincer and Shaver, 2012). The review does not prove the direction of the relationship, and it does not mean that anxious attachment would be the "cause" of any illness.
 
@@ -45,7 +47,7 @@ The questionnaire does not reveal why your level of anxiety is the way it is. Th
 
 [modell] One theoretical pathway is early caregiving: if a child experienced the parent as sometimes warm and present and at other times distracted, unpredictable or overloaded, they may have learned that closeness has to be sought more loudly and more persistently. Another pathway is later relationship experience: after a shattering breakup, infidelity or sudden loss, vigilance grows stronger in many people. On the third pathway are constitutional differences carried in personality and stress sensitivity: the same uncertain cue triggers a stronger alarm in some people.
 
-[kutatás] According to Fraley and Roisman, long-term follow-up studies show that the link between adult attachment style and early caregiving is weak, and it is not uniform across areas of measurement. Styles are more malleable in childhood and adolescence, and early experience does not determine the adult outcome (Fraley and Roisman, 2019).
+[kutatás] According to Fraley and Roisman, long-term follow-up studies show that the link between adult attachment style and early caregiving is weak and not consistent across measurement domains. According to the authors, attachment styles appear more malleable in childhood and adolescence than in adulthood, and early experience does not determine adult outcomes (Fraley and Roisman, 2019).
 
 [magyarázat] It is therefore worth being careful before tracing your present anxiety back to a single old event. The questionnaire knows nothing about the past, and research does not claim that early experience alone decides the adult pattern.
 
@@ -89,11 +91,11 @@ Anxiety most often kicks in in situations where the other person's availability 
 
 **Romantic relationship.** Here it is strongest: the waves of closeness and distance directly affect your mood. The other person's attachment style plays a big role, because the natural distance of a more avoidant partner can feel like rejection to the anxious one, and the anxious one's seeking can feel like pressure to the more avoidant one.
 
-**Friendship.** Many people are less anxious here, yet it still appears: the pain of an invitation not returned or of being left out of a plan, the feeling of "they matter more to me than I do to them".
+**Friendship.** Many people are less anxious here, yet it can still appear: the pain of an unreciprocated invitation or of being left out of a plan, the feeling that the other matters more to me than I do to them. The ECR-R items ask about the partner, so for this area the friend block of the ECR-RS tells you more.
 
-**Family.** The relationship with parents and siblings is a common place for today's anxiety: here the old roles (the caregiver, the argumentative one) easily return.
+**Family.** The relationship with parents and siblings is, for many people, a common place of anxiety: old roles (the caregiver, the argumentative one) easily return here. The ECR-R does not measure this; attachment to parents can be shown by the mother and father blocks of the ECR-RS.
 
-**Work.** If feedback is irregular, the anxious way of functioning may take even silence from a boss or colleagues as a signal. The relationship is smaller here, yet the effect is still real.
+**Work.** If feedback is irregular, the anxious way of functioning may take the silence of a boss or colleagues as a signal too. The scale does not measure workplace relationships, yet the effect may be real.
 
 **Online presence.** Read receipts, "last seen" and social media activity are a new, constant stimulus for those sensitive to uncertainty. This is not the fault of the technology, but in this area a conscious break may help.
 
@@ -121,13 +123,17 @@ The two sides feed from the same source: the importance of connection creates bo
 
 ## Low, medium and high scores {d}
 
-The boundaries are conventions of convenience, not norms: we divided the 1–7 range into five equal parts (approx. 2.2; 3.4; 4.6; 5.8). There is no benchmark measured on a Hungarian sample, so we do not know where an average stands relative to adults in Hungary.
+The boundaries are conventions of convenience, not norms. The platform divides the 1–7 range of the response scale into five equal parts (the boundaries are 2.2, 3.4, 4.6 and 5.8) and tells you where your average stands within the scale itself. There is no benchmark measured on a Hungarian sample, so we do not know where an average stands relative to adults in Hungary.
 
-**Low (below 3.4).** The uncertainty of the relationship rarely occupies you. You calm down fairly easily if the other person disappears for a few hours. It is worth thinking through whether this is real inner security, or partly pushing your needs into the background.
+**Very low (below 2.2).** The uncertainty of the relationship hardly occupies you. It is worth considering whether this is real inner security or partly the pushing aside of your own needs.
 
-**Medium (between 3.4 and 4.6).** Sometimes the other person's unavailability unsettles you, sometimes it doesn't. The stage of the relationship and your current burdens matter a great deal.
+**Low (2.2 to 3.4).** The uncertainty rarely occupies you. You calm down fairly easily when the other disappears for a few hours.
 
-**High (above 4.6).** The uncertainty of the relationship often comes to the foreground, and the need for reassurance is strong. This is not an illness but a sign that creating relationship security takes more than your present situation offers.
+**Medium (3.4 to 4.6).** Sometimes the other's unavailability worries you, sometimes it does not. The stage of the relationship and your current burdens matter a lot.
+
+**High (4.6 to 5.8).** The uncertainty of the relationship often comes to the foreground, and the need for reassurance is strong. This is not an illness. It may be a sign that you need more for relationship security than your current situation offers, but it may also be a lasting trait, the stage you are in, or the effect of a partner's behavior.
+
+**Very high (5.8 or more).** The security of the relationship takes up a lot of space in your everyday life. This is not a diagnosis either, but if it has been so for a long time and drains your strength, it is worth discussing with a professional (see the section on seeking help below).
 
 The style name switches at the 3.5 cut-off, so an average of 3.6 is "high" there and still medium here. The two conventions differ, and neither is a scientific threshold. The ratio of the two axes and the change over time say more than the label.
 
@@ -202,6 +208,14 @@ Sentences that may help if you want to say out loud what is happening inside me.
 - Instead of: a silent sulk. Try: "I'm angry right now, and I don't want to say something I'll regret. Can we talk in half an hour?"
 - Instead of: "Never mind, I don't need anything." Try: "I'd like you to be with me tonight. If that doesn't work, tell me when you can."
 - The other person's sentence: "I can see you're tense. I'm here, but I have to sleep now, I'll call you in the morning."
+
+## Where can you move from here?
+
+[kutatás] According to a systematic review, after psychological therapy attachment security appeared to increase and attachment anxiety to decrease, while for avoidance the direction was not clear. The authors themselves stress that further controlled studies are needed to confirm this (Taylor et al., 2015).
+
+[modell] It is a theoretical idea that a consistently available, responsive relationship (a partnership, a friend or a therapist) can improve the sense of security over time; this is often called "earned security". We do not state this on the basis of a single study here, but as a theoretical frame.
+
+[magyarázat] Based on the Fraley picture above, your score is not fixed: there is a relatively stable baseline, but it is not destiny. A security-giving experience does not erase fear; it rather lets fear and the relationship exist at the same time. If anxiety takes up a lot of space for a long time, help (see below) is the tried path.
 
 ## Exercises
 

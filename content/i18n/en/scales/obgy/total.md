@@ -21,15 +21,19 @@ The questionnaire is our own development, made for a self-knowledge course. It h
 
 [kutatás] I found no study on this questionnaire. The chapter therefore uses the general theoretical background of the relationship between belief and action.
 
+Example items for the areas: standing up for yourself ("If I am treated unfairly, I rather swallow it", reversed), boundaries and saying no, initiative and risk, handling mistakes and failure, and visibility and recognition (for example, whether it is uncomfortable when attention is on you). The area average shows in which situations your behavior shows least; it is worth starting with the lowest area and measuring the result against your own situations.
+
 The scale does not measure self-esteem, anxiety or your skills, and does not show why you behave this way. The same score can be obtained by someone who likes to stay in the background and by someone who is afraid to step forward.
 
 ## How it works {d}
 
 [modell] According to Bandura's theory, what you can achieve depends in part on how much you believe you can do it. Belief is built from experience: from successful trials, even small ones, from the example of others, from encouragement, and from how you interpret your bodily signals. If you do not do something, your belief gets no evidence either, so avoidance justifies itself.
 
-In this framework practical self-confidence is behavior: a sentence said, a task taken on, a boundary drawn. The areas affect one another: someone who takes a mistake as a verdict on their worth takes risks more cautiously; someone who has trouble accepting praise is less able to stand up for themselves.
+In this framework practical self-confidence is behavior: a sentence said, a task taken on, a boundary drawn.
 
-[kutatás] In a three-wave study following 2,160 Chinese university students (Schönfeld et al.), general self-efficacy mediated the association between daily stress and mental symptoms. This was measured by a separate self-efficacy scale, not by this questionnaire.
+[modell] The areas may influence one another: someone who takes a mistake as a verdict on their worth may take risks more cautiously; someone who has trouble accepting praise may be less able to stand up for themselves. This is a theoretical idea; on this self-developed, non-validated questionnaire there is no data on how the areas relate.
+
+[kutatás] In a three-wave study following 2,160 Chinese university students (Schönfeld et al., 2019), general self-efficacy showed a mediating role between daily stress and mental symptoms and well-being. This was measured by a separate self-efficacy scale, not by this questionnaire. The chapter builds Bandura's self-efficacy theory on the 1977 paper; the questionnaire's description also refers to his 1997 book.
 
 ## Where it may come from {d}
 

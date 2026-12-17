@@ -27,7 +27,9 @@ The profile limits (high standards 20 and above) are orientation limits of the i
 
 A high standard in itself gives goal, direction and effort. The question is what happens when the standard and reality diverge. In their review, Stoeber and Otto (2006) examined two possible approaches: the dimensional one (separating striving and concerns) and the group-based one (healthy and unhealthy perfectionists). According to their results, self-oriented striving can go together with positive characteristics, as long as the person does not worry excessively about mistakes and about others' evaluation.
 
-Rice and colleagues (2014) found a three-class model: non-perfectionists, adaptive and maladaptive perfectionists. In the adaptive group, high standards go together with lower discrepancy.
+In developing the SAPS, Rice and colleagues (2014) supported, besides the two factors, a three-class model: they named the classes non-perfectionists, adaptive and maladaptive perfectionists. This is in the SAPS paper; the three classes follow the tradition of the research behind it (the APS-R).
+
+[kutatás] Nakano (2009) examined the Japanese version of the scale in university students (249 and 206 people): in the group of adaptive perfectionists (high standards and order, low discrepancy), self-efficacy was higher and depression lower than in maladaptive perfectionists and even in non-perfectionists. This is the same direction of pattern as in Western samples; the author also discusses the effect of Japanese culture. It is a smaller study among university students.
 
 [magyarázat] The everyday core of this: the standard is like a compass, and discrepancy is what you do with the distance to the goal. The same high standard can be inspiring or oppressive.
 
@@ -61,17 +63,19 @@ The first two thoughts are the natural voice of a high standard; the last one al
 
 [modell] The standard tends to appear in situations where your performance is visible, you are given a new role, or something matters to you. The favorable cycle: you set a goal, you put in effort, you reach it or come close, and the progress itself gives joy. The unfavorable cycle: the standard keeps sliding higher, every goal reached becomes "natural", and the next one comes with greater tension.
 
-According to the burnout meta-analysis by Hill and Curran (2016), perfectionistic striving had a small negative or non-significant association with burnout, while the concerns side had a medium-to-large positive one. This suggests that the standard itself is not the cause of burnout, but the accompanying worry is important.
+[kutatás] According to the burnout meta-analysis by Hill and Curran (2016), perfectionistic striving had a small negative or non-significant association with burnout, while the concerns side had a medium-to-large positive one. This suggests that the standard itself is not the cause of burnout, but the accompanying worry is important.
 
 ## Areas of life
 
 **Work and study.** Often most visible here: conscientiousness, quality, tasks taken on.
 
-**Relationship and family.** If the standard is projected onto others too, tension can arise; if you would like a tidy home but your partner wants something else, you need to negotiate.
+**Relationship and family.** If you would like a tidy home but your partner prefers otherwise, you need to negotiate. The SAPS measures only the expectation toward yourself; whether you expect perfection from others, it does not.
 
 **Friendship and leisure.** Where development itself gives joy, for example on an instrument or in a sport, a high standard fits in especially well.
 
 **Health.** The goal of consistent exercise or eating can be good, but if it is rigid, it easily breeds a sense of failure.
+
+**Procrastination and fear of failure.** It can be a sign of the non-adaptive side if, because of the standard, you do not start something because it could not be good enough, or you avoid a new task because of the risk of making mistakes. Then the high standard does not drive you but obstructs you.
 
 ## Strengths and blind spots
 
@@ -82,6 +86,8 @@ According to the burnout meta-analysis by Hill and Curran (2016), perfectionisti
 **High standards and discrepancy.** The former is the expectation, the latter the dissatisfaction. They are independent dimensions; one can be high without the other.
 
 **High standards and conscientiousness.** The Big Five conscientiousness is a broader trait (orderliness, perseverance); the standard can be a narrow layer of it.
+
+**Perfectionism directed at yourself, at others and at the social environment.** Hewitt and Flett (1991) described three dimensions: self-oriented, other-oriented and socially prescribed perfectionism. The High standards subscale of the SAPS relates to the first; it does not measure perfectionism directed at others or expected by the environment.
 
 **High standards and the demanding parent mode.** The inner parental voice of schema therapy (smi.demanding) exerts pressure, whereas the standard can also be your own choice.
 
@@ -157,11 +163,15 @@ Four attempts. If your tension or self-judgment grows from them, stop and seek h
 
 List your tasks, and next to each write: excellent, good or enough.
 
+*Careful:* do not use the "enough" category to punish yourself; if the list causes anxiety, shorten it to three items.
+
 ### 2. Joy and fear
 
 *Goal:* recognizing motivation. *Time:* two weeks.
 
 Note when joy drives you, and when worry does.
+
+*Careful:* the note is observation, not judgment; if every line says "worry", that is a signal, not a fault, but information.
 
 ### 3. Rest is part of the plan
 
@@ -169,15 +179,25 @@ Note when joy drives you, and when worry does.
 
 Schedule rest in, just as you do a task.
 
+*Careful:* rest should not become one more task to complete; if it brings guilt, start with ten minutes.
+
 ### 4. A good-enough experiment
 
 *Goal:* trying out "good enough". *Time:* one week.
 
 Choose a small task, and deliberately leave it at 80 percent.
 
+*Careful:* do not choose something with safety or health stakes, nor an exam or work deadline.
+
 ## When is it worth asking for help?
 
 If because of your high standards you are persistently exhausted, avoid relationships, your mood or eating has changed, or self-harming thoughts appear, talk to a professional. In case of danger 112; for emotional support 116-123 (Hungary). If you are outside Hungary, call your local emergency number (112 in the EU).
+
+## Perfectionism and mental health difficulties {d}
+
+[kutatás] Research treats perfectionism as a broad process involved in several kinds of disorder. The meta-analysis by Limburg and colleagues (2017) analysed 2,047 effect sizes from 284 studies, and both dimensions (strivings and concerns) were associated with several kinds of mental difficulty. Callaghan and colleagues (2024) analysed 416 studies (113,118 participants): concern-type perfectionism showed a medium association with symptoms of anxiety, obsessive-compulsive symptoms and depression (pooled r = 0.38–0.43), strivings-type a small one (r = 0.10–0.21), except social anxiety, where there was no association.
+
+[magyarázat] This is a group-level, largely cross-sectional picture; it does not show the direction of causes, and it is not a diagnosis. It means that a high standard is not always "harmless", especially alongside worry and discrepancy.
 
 ## Literature and limits {d}
 

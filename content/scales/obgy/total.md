@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] Egy megbeszélésen mások hangosan vitatkoznak, te pedig ugyanazt gondolod, de nem szólsz, mert „majd úgyis kiderül”. Hazafelé végigmondod magadban, mit kellett volna. Nem a tudás hiányzik, hanem az a pillanat, amikor a gondolatból mondat lesz.
 
-[modell] Ez a húsz állítás nem azt kérdezi, milyen képet alkottál magadról, hanem azt, mit teszel öt hétköznapi helyzetben: kiállsz-e magadért, meghúzod-e a határaidat, belevágsz-e valami újba, hogyan viszonyulsz a hibáidhoz, és el tudod-e fogadni, ha észrevesznek. Az összátlag 1 és 5 között mozog, magasabb érték nagyobb gyakorlati magabiztosságot jelent.
+[modell] Ez a húsz állítás főként arra kérdez, mit teszel és mit élsz meg öt hétköznapi helyzetben (érzésekre és hiedelmekre is), nem arra, hogy milyen képet alkottál magadról: kiállsz-e magadért, meghúzod-e a határaidat, belevágsz-e valami újba, hogyan viszonyulsz a hibáidhoz, és el tudod-e fogadni, ha észrevesznek. Az összátlag 1 és 5 között mozog, magasabb érték nagyobb gyakorlati magabiztosságot jelent.
 
 Az eredmény nem ítélet a személyiségedről, és nem is képesség-mérés. Azt mutatja, mennyire válik láthatóvá az önbizalmad a viselkedésedben az elmúlt hetekben.
 
@@ -28,15 +28,19 @@ A kérdőív saját fejlesztés, egy önismereti kurzushoz készült. Nincs publ
 
 [kutatás] Erre a kérdőívre vonatkozó vizsgálatot nem találtam. A fejezet ezért a hit és a cselekvés viszonyának általános elméleti hátterét használja.
 
+Példatételek a területekre: kiállás („Ha igazságtalanság ér, inkább lenyelem”, fordított), a határok és a nemet mondás, a kezdeményezés és a kockázat, a hibák és a kudarc kezelése, valamint a láthatóság és elismerés (például az, hogy kényelmetlen-e rád irányulnia a figyelemnek). A területátlag azt mutatja, melyik helyzetben látszik legkevésbé a viselkedésed; érdemes a legalacsonyabb területtel kezdened, és az eredményt a saját helyzeteidhez mérned.
+
 A skála nem méri az önértékelést, a szorongást, a készségeidet, és nem mutatja meg, miért viselkedsz így. Ugyanazt a pontszámot kaphatja valaki, aki szeret háttérben maradni, és valaki, aki fél előre lépni.
 
 ## Hogyan működik {d}
 
 [modell] Bandura elmélete szerint az, amit el tudsz érni, részben azon múlik, mennyire hiszed, hogy meg tudod csinálni. A hit a tapasztalatból épül: a sikeres, akár kicsi próbákból, a mások példájából, a bátorításból és abból, hogyan értelmezed a testi jelzéseidet. Ha valamit nem csinálsz, a hited sem kap bizonyítékot, ezért a kerülés önmagát igazolja.
 
-A gyakorlati önbizalom ebben a keretben viselkedés: kimondott mondat, vállalt feladat, meghúzott határ. A területek egymásra hatnak: aki a hibát az értéke ítéletének veszi, óvatosabban vállal kockázatot; aki nehezen fogad dicséretet, kevésbé tud kiállni magáért.
+A gyakorlati önbizalom ebben a keretben viselkedés: kimondott mondat, vállalt feladat, meghúzott határ.
 
-[kutatás] Egy háromhullámos, 2160 kínai egyetemistát követő vizsgálatban (Schönfeld és mtsai) az általános énhatékonyság közvetítette a napi stressz és a lelki tünetek összefüggését. Ezt egy külön énhatékonyság-skála mérte, nem ez a kérdőív.
+[modell] A területek hathatnak egymásra: aki a hibát az értéke ítéletének veszi, lehet, hogy óvatosabban vállal kockázatot; aki nehezen fogad dicséretet, lehet, hogy kevésbé tud kiállni magáért. Ez elméleti elképzelés, ezen a saját fejlesztésű, nem validált kérdőíven nincs adat a területek összefüggéséről.
+
+[kutatás] Egy háromhullámos, 2160 kínai egyetemistát követő vizsgálatban (Schönfeld és mtsai, 2019) az általános énhatékonyság közvetítő szerepet mutatott a napi stressz, valamint a lelki tünetek és a jóllét közötti összefüggésben. Ezt egy külön énhatékonyság-skála mérte, nem ez a kérdőív. Bandura énhatékonysági elméletét a fejezet az 1977-es közleményre építi; a kérdőív leírása az 1997-es könyvére is hivatkozik.
 
 ## Honnan alakulhat ki {d}
 
@@ -61,7 +65,7 @@ A belső konfliktus egyik oldalán a „szeretnék szólni, kérni, kezdeni” �
 - „Ez csak szerencse volt.”
 - „Egyetlen hiba, és lelepleződöm.”
 
-Közös bennük, hogy a jövőbeli rossz kimenetelt biztosnak tekintik, még mielőtt ellenőriznéd.
+Közös bennük, hogy a rossz kimenetelt biztosnak tekintik, még mielőtt ellenőriznéd: vagy a jövőre („butaságot mondanék”), vagy a múltra („ez csak szerencse volt”) vonatkoztatva, utóbbinál a sikert magyarázzák el.
 
 ## Aktiváló helyzetek és fenntartó körök
 
@@ -71,11 +75,11 @@ Leggyakrabban az új, nyilvános vagy értékelt helyzetek viszik elő: értekez
 
 ## Életterületek
 
-**Munka.** A véleménynyilvánítás, a fizetés- és feladatkérés, a „nem” kimondása, a hibák kezelése.
+**Munka.** A véleménynyilvánítás, a fizetés- és feladatkérés, a „nem” kimondása, a hibák kezelése. Például: az értekezleten három embert hallgatsz végig, és mire megszólalnál, már témát váltottak.
 
-**Párkapcsolat.** A szükségletek megkérése, a határok jelzése, a konfliktus vállalása.
+**Párkapcsolat.** A szükségletek megkérése, a határok jelzése, a konfliktus vállalása. Például: este fáradt vagy, mégis igent mondasz egy programra, aztán napokig neheztelsz.
 
-**Barátság és család.** A nem mondás kérésre, kötelezettségre, a visszautasítás kínossága.
+**Barátság és család.** A nem mondás kérésre, kötelezettségre, a visszautasítás kínossága. Például: a rokonság hétvégi összejövetelére automatikusan jelented, hogy mész.
 
 **Tanulás és új helyzetek.** A jelentkezés, a bemutatkozás, a kezdeményezés idegenek között.
 
@@ -93,29 +97,29 @@ A fejezetek külön kifejtik az öt területet; itt csak az összkép szerepel.
 
 **Önértékelés.** Az önértékelés azt mutatja, mit gondolsz magadról; ez a skála azt, hogy mit teszel. A kettő nem mindig jár együtt.
 
-**Énhatékonyság.** A hit abban, hogy meg tudsz csinálni valamit; ez a skála viselkedésről kérdez, nem hitről.
+**Énhatékonyság.** A hit abban, hogy meg tudsz csinálni valamit; ez a skála főként viselkedésre és megélt gyakorlatra kérdez, de néhány tétele érzésekről és hiedelmekről is szól (például a bűntudatról, a szerencsének tulajdonított sikerről, a figyelem kényelmetlenségéről).
 
 **Szociális szorongás.** A visszahúzódás oka lehet szorongás is. Ha a helyzetek tartósan elborítanak, vagy kerülöd az embereket, ezt szakember tudja megítélni.
 
-**Asszertivitás.** Rokon fogalom, de ez a skála szélesebb: a hibák és az elismerés kezelését is tartalmazza.
+**Asszertivitás.** Rokon fogalom, de ez a skála szélesebb: a hibák és az elismerés kezelését is tartalmazza. Az asszertív (határozott, de tiszteletteljes) kiállás elkülönül a passzív visszahúzódástól és az agresszív, mások határait sértő fellépéstől. A „nem” kimondását a hierarchia (főnök, hivatal) és a kulturális normák is befolyásolják: ahol a vitatkozás tiszteletlenségnek számít, ugyanaz a lenyelt mondat más jelentésű. A skála ezt nem látja.
 
 **Önegyüttérzés.** Az önegyüttérzés azt kérdezi, hogyan bánsz magaddal nehéz pillanatban; a gyakorlati önbizalom azt, hogyan lépsz.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A három sávot az oldal jelöli ki 2,8-nál és 3,8-nál, kutatási alapja nincs.
+A három sávot az oldal jelöli ki 2,8-nál és 3,8-nál, kutatási alapja nincs. Pontosan 2,8 még az alsó sávba, pontosan 3,8 már az Erős sávba tartozik.
 
-**Fejleszthető gyakorlati önbizalom (2,8 vagy kevesebb).** Több területen kerülsz vagy nyelsz le olyat, amit szívesen mondanál vagy tennél. Érdemes kiválasztani egy területet, ahol a legkisebb lépés megtehető.
+**Fejleszthető gyakorlati önbizalom (legfeljebb 2,8).** Több területen kerülsz vagy nyelsz le olyat, amit szívesen mondanál vagy tennél. Érdemes kiválasztani egy területet, ahol a legkisebb lépés megtehető.
 
-**Közepes (2,8–3,8).** Van, ahol megy, van, ahol nem. A hat terület egymás melletti nézete itt adja a legtöbbet.
+**Közepes (2,8 fölött, 3,8 alatt).** Van, ahol megy, van, ahol nem. Az öt terület egymás melletti nézete itt adja a legtöbbet.
 
-**Erős (3,8 fölött).** A legtöbb területen kiállsz, kezdeményezel, kezeled a hibát. Érdemes megnézni, nem megy-e ez mások meghallgatása vagy a megfontoltság rovására.
+**Erős (3,8 vagy több).** A legtöbb területen kiállsz, kezdeményezel, kezeled a hibát. Érdemes megnézni, nem megy-e ez mások meghallgatása vagy a megfontoltság rovására.
 
 Az összátlag elfedheti az eltéréseket: egy erős és egy gyenge terület átlaga közepes, mégis más helyzetet jelent.
 
 ## Esetek
 
-Réka, Gábor és Anikó kitalált szereplők.
+Réka, Eszter és Ottó kitalált szereplők.
 
 ### Réka, 31 éves, projektvezető
 
@@ -131,15 +135,15 @@ A kollégája mondja:
 
 Réka a következő értékelésen egy mondatban leírta, mit ért el, és kért egy megbeszélést a fizetéséről.
 
-Mi látszik ebből? A siker kimondása kisebb lépés volt, mint a félelem sugallta.
+Mit érdemes megfigyelni? A siker kimondása kisebb lépés volt, mint a félelem sugallta.
 
 [kérdés] Mit tudnál magadról úgy elmondani, hogy ne tegyél mellé „de”-t?
 
-### Gábor, 47 éves, értékesítési vezető
+### Eszter, 47 éves, értékesítési vezető
 
-Gábor határozottan fellép, de a hibáit napokig emlegeti. Egy elrontott ajánlat után heteken át nem mert új ügyfelet hívni.
+Eszter határozottan fellép, de a hibáit napokig emlegeti. Egy elrontott ajánlat után heteken át nem mert új ügyfelet hívni.
 
-[példa] Gábornál a kiállás magas, a hibakezelés alacsony; a hiba számára az érték próbája.
+[példa] Eszternél a kiállás magas, a hibakezelés alacsony; a hiba számára az érték próbája.
 
 A mentora kérdezi:
 
@@ -148,31 +152,31 @@ A mentora kérdezi:
 > „És rólad mit mond?”
 > „…Semmit, azt hiszem.”
 
-Gábor hiba-naplót vezetett: három sorban a tényeket és a következő lépést.
+Eszter hiba-naplót vezetett: három sorban a tényeket és a következő lépést.
 
-Mi látszik ebből? A hiba információvá vált, és az ügyfélhívások újra elindultak.
+Mit érdemes megfigyelni? A hiba információvá vált, és az ügyfélhívások újra elindultak.
 
 [kérdés] Mit csinálsz, amikor hibázol, és mit szeretnél inkább?
 
-### Anikó, 56 éves, óvónő
+### Ottó, 56 éves, karbantartó egy óvodában
 
-Anikó mindig vállal plusz feladatot, mert „nem akar csalódást okozni”. Fáradt, és nem tudja kimondani, hogy elege van.
+Ottó mindig vállal plusz feladatot, mert „nem akar csalódást okozni”. Fáradt, és nem tudja kimondani, hogy elege van.
 
-[példa] Anikónál a határhúzás a nehéz, a bűntudat gyakori társ.
+[példa] Ottónál a határhúzás a nehéz, a bűntudat gyakori társ. Hivatali hierarchiában, ahol a kérés felülről érkezik, a „nem” kimondása különösen nehéz.
 
-A kolléganője mondja:
+A kolléga mondja:
 
 > „Nem kell mindent elvállalnod.”
 > „De ha nem én, akkor ki?”
 > „Majd megoldjuk. Neked is jár pihenő.”
 
-Anikó egy hétig minden kérésre azt válaszolta: „Átgondolom, és jelzek.” Egyet vállalt el, hármat nem.
+Ottó egy hétig minden kérésre azt válaszolta: „Átgondolom, és jelzek.” Egyet vállalt el, hármat nem.
 
-Mi látszik ebből? Az időnyerés teret adott a döntéshez.
+Mit érdemes megfigyelni? Az időnyerés teret adott a döntéshez.
 
 [kérdés] Melyik kérést utasítanád vissza, ha biztosan tudnád, hogy a kapcsolat nem sérül?
 
-**A három történet közös vonása:** Réka a sikerét mondta ki, Gábor a hibáját fogalmazta át, Anikó időt nyert a döntésre, mindegyikük egyetlen területen kezdte.
+**A három történet közös vonása:** Réka a sikerét mondta ki, Eszter a hibáját fogalmazta át, Ottó időt nyert a döntésre, mindegyikük egyetlen területen kezdte.
 
 ## Kommunikációs példák
 
@@ -199,7 +203,7 @@ Mondj ki naponta egy olyan véleményt vagy kérést, amit korábban lenyeltél 
 
 Gyakorold a „Ezt most nem vállalom” mondatot magyarázkodás nélkül.
 
-*Vigyázz:* ha a másik fél indulatos vagy fenyegető, ne vitázz vele egyedül.
+*Vigyázz:* ha a másik fél indulatos vagy fenyegető, ne vitázz vele egyedül. Bántalmazó vagy megfélemlítő környezetben a határhúzás nem gyakorlat: a biztonsági tervet szakember segítségével érdemes kidolgozni.
 
 ### 3. Felkészületlen igen
 
@@ -219,10 +223,10 @@ Egy hiba után három sort írj: mi történt, mit vittem belőle, mi a követke
 
 ## Mikor érdemes segítséget kérni?
 
-A visszafogottság önmagában nem baj. Ha viszont a félelem már hetek óta elvisz a munkától, az emberektől vagy a jókedvtől, és egyre többet mondogatod magadnak, hogy semmit sem érsz, keress pszichológust. Aki bánt, kontrollál vagy megfélemlít, annak a környezete is segíthet; erre külön szakemberek vannak. Ha felmerül, hogy ártanál magadnak, vagy hogy nem akarsz élni, ne maradj egyedül ezzel: hívhatod a Lelki Elsősegélyt (116-123), életveszélyben a 112-t.
+A visszafogottság önmagában nem baj. Ha viszont a félelem már hetek óta elvisz a munkától, az emberektől vagy a jókedvtől, és egyre többet mondogatod magadnak, hogy semmit sem érsz, keress pszichológust. Ha valaki a környezetedben bánt, kontrollál vagy megfélemlít, ne próbálj egyedül határt húzni vele: erre külön szakemberek vannak, őket kereshetik fel a bántalmazást átélők is. Ha felmerül, hogy ártanál magadnak, vagy hogy nem akarsz élni, ne maradj egyedül ezzel: hívhatod a Lelki Elsősegélyt (116-123), életveszélyben a 112-t.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Források: az énhatékonyság elmélete (Bandura 1977), az énhatékonyság közvetítő szerepe a stressz és a lelki egészség kapcsolatában (Schönfeld és mtsai 2019). Mindkettő más méréssel és csoportszinten dolgozik.
+[kutatás] Források: az énhatékonyság elmélete (Bandura 1977), az énhatékonyság közvetítő szerepe a stressz és a lelki egészség kapcsolatában (Schönfeld és mtsai 2019). Mindkettő más méréssel és csoportszinten dolgozik. A kérdőívfájl Bandura 1997-es könyvére hivatkozik, a fejezet az 1977-es cikket használja.
 
 Ezt a húsz állítást egy önismereti kurzushoz írták, validálás és összehasonlító vizsgálat nélkül. A 2,8 és a 3,8 házi vágópont. Pszichológus nem olvasta át; az átlag nem diagnózis, nem képességmérés, és a jövődről sem mond semmit.
