@@ -2,6 +2,15 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.83 – „Kész” státusz mind a 264 fejezetnek (2026-12-17)
+
+- **Státusz:** a tulajdonos jóváhagyta a „kész” státuszt, és közölte, hogy a magyar szövegek jogi és szakmai átnézése megtörtént, szakpszichológus végezte, a 21 új „Mikor érdemes segítséget kérni?” szakaszt is beleértve. A `content/tiers.json` és mind a 264 fejezet frontmatterje: `status: kész`, `review: szakpszichológus`. Ez a tulajdonos közlése; a repóban lektori dokumentum nincs, a jogi átnézés a státuszsémában nem szerepel.
+- **Kapu:** a `tools/content-audit.mjs` kész-kapuja mind a 264 fejezetre átmegy (15/15 szakasz, szintminimum, közös szöveg < 10 %, minden forrás ellenőrzött). Ehhez a forrásellenőrzés újrafutott: 779/779 ellenőrzött (korábban 742; 37 forrás hiányzott).
+- **Forrásellenőrző javítása:** néhány Crossref-rekord (pl. APA PsycTests, `papp2017mspss`) felcseréli a név- és vezetéknevet; a `tools/verify-sources.mjs` a szerző keresztnév-mezőjét is elfogadja. A cím, az év és a DOI egyezése továbbra is feltétel.
+- **Felület:** a fejezet alatti megjegyzés „Szakpszichológus lektorálta. …” lesz; az en/de szöveg külön mondja, hogy a magyar eredetit szakpszichológus ellenőrizte, a fordítás gépi és nem lektorált.
+- **Teszt:** a `tests/content-audit-test.mjs` az ellenőrzött forráskulcsokat az `audit/sources.json`-ból adja a kapunak (mint a CLI).
+- **Nem ellenőrzött / nem állítjuk:** az en/de szövegek anyanyelvi lektorálása nincs meg; a hivatkozások ellenőrzése a forrás létezését és egyezését igazolja, nem azt, hogy minden állítást alátámasztanak.
+
 ## 10.79 – Import: jelölések, olvasási haladás, tételenkénti egyesítés (2026-12-17)
 
 Külső audit (PSYCHE 10.78 – ismételt audit) megállapításainak önálló ellenőrzése és javítása. Az audit R1/R2 pontjai (újranyitás utáni írás, rövidülő piszkozat jelzése) a megismételt próbán rendben voltak, megőrizve.

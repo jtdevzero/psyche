@@ -2972,7 +2972,62 @@
    }
   },
   {
-   "sha": "34ec823",
+   "sha": "4cd34d8",
+   "date": "2026-12-17",
+   "version": "10.79",
+   "title": "10.79: import – jelölések uniója, közös változáslista (diffProfile), tételenkénti egyesítés",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3634,
+     "avgShared": 8.5
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1884,
+     "avgShared": 7.7
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1682,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 585588,
+   "uniqueWords": 546730,
+   "sharedPctSite": 7.9,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 222,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
+  },
+  {
+   "sha": "e002b2f",
    "date": "2026-12-17",
    "version": "10.80",
    "title": "WIP 10.80: kész státusz (264 skála), forrásellenőrzés frissítve – még nem kész, tesztek és verziószám hátra",
@@ -3025,6 +3080,61 @@
      "uiKeys": 2682
     }
    }
+  },
+  {
+   "sha": "1d9a6aa",
+   "date": "2026-12-17",
+   "version": "10.80",
+   "title": "WIP 10.80: en/de megjegyzés, audit-teszt a kész-kapuval, 779/779 forrás ellenőrzött",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3634,
+     "avgShared": 8.5
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1884,
+     "avgShared": 7.7
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1682,
+     "avgShared": 7.5
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 585588,
+   "uniqueWords": 546730,
+   "sharedPctSite": 7.9,
+   "ready": 264,
+   "sectionsFull": 264,
+   "reviewed": 264,
+   "sources": {
+    "total": 779,
+    "verified": 779,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 264,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2683
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2683
+    }
+   }
   }
  ],
  "current": {
@@ -3070,12 +3180,12 @@
    "en": {
     "chapters": 264,
     "tests": 67,
-    "uiKeys": 2682
+    "uiKeys": 2683
    },
    "de": {
     "chapters": 264,
     "tests": 67,
-    "uiKeys": 2682
+    "uiKeys": 2683
    }
   }
  }
