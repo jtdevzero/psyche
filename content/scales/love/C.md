@@ -112,7 +112,7 @@ A sávok önkényesek, nem normák, nem klinikai értékek.
 
 ~~~ábra bands
 cím: Az ajándékot választó párok száma
-leírás: A 0–12 tartomány három sávja (0–3, 4–8, 9–12) önkényes helyi beosztás, nem norma és nem klinikai érték.
+leírás: A 0–12 tartomány három sávja (0–3, 4–8, 9–12) önkényes helyi beosztás, nem publikált határérték, nem norma és nem klinikai érték.
 max: 12
 sáv: 3 | Ritka | 0–3
 sáv: 8 | Közepes | 4–8

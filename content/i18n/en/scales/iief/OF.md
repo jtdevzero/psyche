@@ -98,13 +98,15 @@ Attention to the other person's signals and willingness to change can be a stren
 **0–3.** Rare or absent orgasm and ejaculation. If there was no sexual occasion, the low number is not a sign of difficulty. If there was, and it bothers you, a conversation with a doctor or in therapy is justified. The band limits are local conventions, and the Hungarian version is not validated.
 
 ~~~ábra bands
-cím: The three bands of orgasmic function
-leírás: A local convention, not a published cut-off: 0–3 points rare or absent, 4–7 variable, 8–10 frequent ejaculation and orgasm. If there was no occasion, a low number does not signal a difficulty.
+cím: The five bands of orgasmic function
+leírás: A local convention, not a published cut-off: the boundaries sit at 20, 40, 60 and 80 percent of the possible 10 points, that is 0–1, 2–3, 4–5, 6–7 and 8–10 points. If there was no occasion, a low number does not signal a difficulty.
 min: 0
 max: 10
-sáv: 4 | Rare or absent | 0–3
-sáv: 8 | Variable | 4–7
-sáv: 10 | Frequent | 8–10
+sáv: 1 | Very low | 0–1
+sáv: 3 | Low | 2–3
+sáv: 5 | Medium | 4–5
+sáv: 7 | Good | 6–7
+sáv: 10 | High | 8–10
 ~~~
 
 ## Cases

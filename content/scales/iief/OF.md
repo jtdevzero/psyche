@@ -105,13 +105,15 @@ Erősség lehet a figyelem a másik jelzéseire és a hajlandóság a változtat
 **0–3.** Ritka vagy elmaradó orgazmus és ejakuláció, akár korai, akár késői végkifejlet mellett, mert a skála csak gyakoriságot kérdez. Ha nem volt szexuális alkalom, az alacsony szám nem nehézség jele. Ha volt, és zavar, orvosi vagy terápiás beszélgetés indokolt. A fejezet három sávot használ, az eredményoldal finomabban, öt szintre oszt (8+, 6–7, 4–5, 2–3, 0–1 pont); mindkettő helyi megegyezés, nem publikált határérték, és a magyar változat nem validált.
 
 ~~~ábra bands
-cím: Az orgazmusfunkció három sávja
-leírás: Helyi megegyezés, nem publikált határérték: 0–3 pont ritka vagy elmaradó, 4–7 váltakozó, 8–10 gyakori ejakuláció és orgazmus. Ha nem volt alkalom, az alacsony szám nem nehézség jele.
+cím: Az orgazmusfunkció öt sávja
+leírás: Helyi megegyezés, nem publikált határérték: a lehetséges 10 pont 20, 40, 60 és 80 százalékánál húz határt, vagyis 0–1, 2–3, 4–5, 6–7 és 8–10 pont. Ha nem volt alkalom, az alacsony szám nem nehézség jele.
 min: 0
 max: 10
-sáv: 4 | Ritka vagy elmaradó | 0–3
-sáv: 8 | Váltakozó | 4–7
-sáv: 10 | Gyakori | 8–10
+sáv: 1 | Nagyon alacsony | 0–1
+sáv: 3 | Alacsony | 2–3
+sáv: 5 | Közepes | 4–5
+sáv: 7 | Jó | 6–7
+sáv: 10 | Magas | 8–10
 ~~~
 
 ## Esetek

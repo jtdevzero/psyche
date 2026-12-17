@@ -78,7 +78,7 @@ The number of flagged items falls between 0 and 6. There are two outcomes: with 
 
 ~~~ábra bands
 cím: Number of flagged items
-leírás: The number of flagged items ranges from 0 to 6: with 0–3 items the label is "not symptom-consistent", with 4–6 "symptom-consistent". The threshold is the platform's application of the screening rule; it is a signal, not a diagnosis.
+leírás: The number of flagged items ranges from 0 to 6: with 0–3 items the label is "not symptom-consistent", with 4–6 "symptom-consistent". The threshold is the platform's application of the screening rule; agreement with the published rule was not verified (local, unverified cut-off); it is a signal, not a diagnosis.
 min: 0
 max: 6
 sáv: 3 | Not symptom-consistent | 0–3

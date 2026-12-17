@@ -137,11 +137,11 @@ cím: Die Bänder des Durchschnitts „Gesunder Erwachsener“
 leírás: Eine lokale Einteilung, keine klinische Schwelle: Auf dem Durchschnitt von 1 bis 6 verlaufen die Bänder bei 2, 3, 4 und 5.
 min: 1
 max: 6
-sáv: 2 | Sehr niedrig | bis 2
-sáv: 3 | Niedrig | 2–3
-sáv: 4 | Mittel | 3–4
-sáv: 5 | Hoch | 4–5
-sáv: 6 | Sehr hoch | über 5
+sáv: 2 | Sehr niedrig | unter 2
+sáv: 3 | Niedrig | 2–2,99
+sáv: 4 | Mittel | 3–3,99
+sáv: 5 | Hoch | 4–4,99
+sáv: 6 | Sehr hoch | ab 5
 ~~~
 
 **Sehr niedrig und niedrig (unter 3).** Die fürsorgliche, grenzhaltende innere Stimme hat sich ein halbes Jahr lang kaum gemeldet. Das ist kein Zeichen eines Mangels bei dir: Vielleicht war die Zeit zu schwer, deine Rollen fordern viel, oder gewohnte Muster standen dem Lernen im Weg. Das Muster nach Items ist hier nützlicher als der Durchschnitt: Vielleicht kennst du deine Bedürfnisse, kannst aber das Nein nicht aussprechen.

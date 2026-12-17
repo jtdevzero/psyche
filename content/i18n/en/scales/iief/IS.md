@@ -30,11 +30,11 @@ cím: The five bands of intercourse satisfaction
 leírás: A local convention, not a published cut-off: the boundaries sit at 20, 40, 60 and 80 percent of the possible 15 points. The value does not judge; if there was no sexual activity, it only shows a lack of occasions.
 min: 0
 max: 15
-sáv: 3 | Very low | 0–3
-sáv: 6 | Low | 4–6
-sáv: 9 | Medium | 7–9
-sáv: 12 | Good | 10–12
-sáv: 15 | High | 13–15
+sáv: 2 | Very low | 0–2
+sáv: 5 | Low | 3–5
+sáv: 8 | Medium | 6–8
+sáv: 11 | Good | 9–11
+sáv: 15 | High | 12–15
 ~~~
 
 ## How it works {d}

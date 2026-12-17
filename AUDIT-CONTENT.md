@@ -19,7 +19,7 @@
 | „Kész” státuszú fejezet | 0 |
 | Mind a 15 szakaszt tartalmazó fejezet | 264 |
 | Lektorált fejezet (belső vagy szakpszichológus) | 0 |
-| Szószám összesen (egyedi bekezdésekkel) | 583 940 |
+| Szószám összesen (egyedi bekezdésekkel) | 583 939 |
 | Ebből nem közös szöveg | 545 489 |
 | Közös szöveg aránya az egész oldalon | 7.9% |
 
@@ -237,7 +237,7 @@ Forrásjegyzék: 742 forrás, ebből ellenőrzött: 742. A forrásellenőrzés l
 | Az érdeklődés állandósága (`grit.CI`) | Grit-S | B | mintafejezet | nincs | 124 | 835 | 1820 | 10 | 1669 | 9.4 | 15/15 | 3 | 4 | 8 | igen | 2026-12-17 |
 | Erőfeszítés kitartása (`grit.PE`) | Grit-S | B | mintafejezet | nincs | 141 | 680 | 1603 | 9 | 1506 | 7.9 | 15/15 | 3 | 4 | 8 | igen | 2026-12-17 |
 | Magas mérce (`saps.S`) | SAPS | B | mintafejezet | nincs | 127 | 1042 | 1875 | 10 | 1760 | 7.1 | 15/15 | 3 | 4 | 8 | igen | 2026-12-17 |
-| Diszkrepancia (soha nem elég) (`saps.D`) | SAPS | B | mintafejezet | nincs | 134 | 921 | 1761 | 9 | 1653 | 7.4 | 15/15 | 3 | 4 | 7 | igen | 2026-12-17 |
+| Diszkrepancia (soha nem elég) (`saps.D`) | SAPS | B | mintafejezet | nincs | 134 | 920 | 1760 | 9 | 1653 | 7.4 | 15/15 | 3 | 4 | 7 | igen | 2026-12-17 |
 | Énkép-tisztaság (SCCS) (`sccs.total`) | SCCS | C | mintafejezet | nincs | 89 | 785 | 1628 | 9 | 1562 | 5.7 | 15/15 | 3 | 4 | 7 | igen | 2026-12-17 |
 | Élettel való elégedettség (SWLS) (`swls.total`) | SWLS | C | mintafejezet | nincs | 83 | 738 | 1540 | 8 | 1445 | 7.2 | 15/15 | 3 | 4 | 5 | igen | 2026-12-17 |
 | Optimizmus (LOT-R) (`lotr.total`) | LOT-R | C | mintafejezet | nincs | 137 | 876 | 2022 | 11 | 1899 | 7.8 | 15/15 | 3 | 5 | 4 | igen | 2026-12-17 |

@@ -95,17 +95,17 @@ Die Grenzen sind lokale Festlegungen, der Wert ist eine Summe (4–28).
 
 ~~~ábra bands
 cím: Die Bänder der Diskrepanzsumme
-leírás: Eine lokale Vereinbarung, kein veröffentlichter Grenzwert: auf der Summe von 4 bis 28 ist unter 12 niedrig, 12–15 mittel, ab 16 hoch.
+leírás: Eine lokale Vereinbarung, kein veröffentlichter Grenzwert: auf der Summe von 4 bis 28 ist bis 10 niedrig, 11–15 mittel, ab 16 hoch.
 min: 4
 max: 28
-sáv: 11 | Niedrig | 4–11
-sáv: 15 | Mittel | 12–15
+sáv: 10 | Niedrig | 4–10
+sáv: 15 | Mittel | 11–15
 sáv: 28 | Hoch | 16–28
 ~~~
 
-**Niedrig (unter 12).** Du hast selten das Gefühl, dass deine Leistung nicht gut genug ist. In der Untersuchung von Nakano (2009) gingen ein hoher Maßstab und niedrige Diskrepanz mit günstigerer Selbstwirksamkeit und weniger Depression einher. Seltener kann ein niedriger Wert auch auf das Vermeiden oder Leugnen von Fehlern hindeuten.
+**Niedrig (bis 10).** Du hast selten das Gefühl, dass deine Leistung nicht gut genug ist. In der Untersuchung von Nakano (2009) gingen ein hoher Maßstab und niedrige Diskrepanz mit günstigerer Selbstwirksamkeit und weniger Depression einher. Seltener kann ein niedriger Wert auch auf das Vermeiden oder Leugnen von Fehlern hindeuten.
 
-**Mittel (12–15).** Manchmal spürst du den Druck des „nicht genug", aber er ist nicht anhaltend.
+**Mittel (11–15).** Manchmal spürst du den Druck des „nicht genug", aber er ist nicht anhaltend.
 
 **Hoch (über 16).** Das Gefühl von Enttäuschung und „nicht genug" ist häufig. Das bedeutet für sich keine Krankheit, aber nach der Forschung steht diese Seite der seelischen Belastung näher. Wenn es dich dauerhaft niederdrückt, sprich mit jemandem.
 

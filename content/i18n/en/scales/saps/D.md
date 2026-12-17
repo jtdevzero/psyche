@@ -95,17 +95,17 @@ The limits are local conventions, and the score is a sum (4–28).
 
 ~~~ábra bands
 cím: The bands of the Discrepancy total
-leírás: A local agreement, not a published cut-off: on the 4–28 total, below 12 is low, 12–15 medium, from 16 high.
+leírás: A local agreement, not a published cut-off: on the 4–28 total, up to 10 is low, 11–15 medium, from 16 high.
 min: 4
 max: 28
-sáv: 11 | Low | 4–11
-sáv: 15 | Medium | 12–15
+sáv: 10 | Low | 4–10
+sáv: 15 | Medium | 11–15
 sáv: 28 | High | 16–28
 ~~~
 
-**Low (below 12).** You rarely feel that your performance is not good enough. In the study by Nakano (2009), high standards with low discrepancy went together with more favorable self-efficacy and less depression. More rarely, a low value can also point to avoiding or denying mistakes.
+**Low (up to 10).** You rarely feel that your performance is not good enough. In the study by Nakano (2009), high standards with low discrepancy went together with more favorable self-efficacy and less depression. More rarely, a low value can also point to avoiding or denying mistakes.
 
-**Medium (12–15).** Sometimes you feel the pressure of "not enough", but it is not lasting.
+**Medium (11–15).** Sometimes you feel the pressure of "not enough", but it is not lasting.
 
 **High (above 16).** The feeling of disappointment and of "not enough" is frequent. In itself this does not mean illness, but according to research this side is closer to psychological distress. If it weighs on you persistently, talk to someone.
 

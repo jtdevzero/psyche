@@ -135,7 +135,7 @@ Die fünf Bereiche der Gesamtsumme von 12–60 (12–22, 23–30, 31–42, 43–
 
 ~~~ábra bands
 cím: Die Gesamtpunktzahl der Extraversion
-leírás: Die fünf Bereiche der Summe 12–60 (12–22, 23–30, 31–42, 43–50, 51–60) sind eine interne Vereinbarung ohne Norm dahinter.
+leírás: Die fünf Bereiche der Summe 12–60 (12–22, 23–30, 31–42, 43–50, 51–60) sind eine lokale Vereinbarung, kein veröffentlichter Grenzwert, ohne Norm dahinter.
 min: 12
 max: 60
 sáv: 22 | Sehr niedrig | 12–22

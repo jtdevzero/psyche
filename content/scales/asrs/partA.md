@@ -85,7 +85,7 @@ A jelzett tételek száma 0 és 6 közé esik. Két kimenet létezik: 0–3 jelz
 
 ~~~ábra bands
 cím: A jelzett tételek száma
-leírás: A jelzett tételek száma 0 és 6 közé esik: 0–3 tételnél „nem tünetkonzisztens”, 4–6-nál „tünetkonzisztens” a felirat. A küszöb a szűrőszabály platformbeli alkalmazása, jelzés, nem diagnózis.
+leírás: A jelzett tételek száma 0 és 6 közé esik: 0–3 tételnél „nem tünetkonzisztens”, 4–6-nál „tünetkonzisztens” a felirat. A küszöb a szűrőszabály platformbeli alkalmazása, a közzétett szabállyal való egyezést nem ellenőriztük (helyi, nem igazolt határérték); jelzés, nem diagnózis.
 min: 0
 max: 6
 sáv: 3 | Nem tünetkonzisztens | 0–3

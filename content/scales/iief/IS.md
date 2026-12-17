@@ -37,11 +37,11 @@ cím: A közösülési elégedettség öt sávja
 leírás: Helyi megegyezés, nem publikált határérték: a lehetséges 15 pont 20, 40, 60 és 80 százalékánál húz határt. Az érték nem minősít; ha nem volt együttlét, csak alkalom hiányát jelzi.
 min: 0
 max: 15
-sáv: 3 | Nagyon alacsony | 0–3
-sáv: 6 | Alacsony | 4–6
-sáv: 9 | Közepes | 7–9
-sáv: 12 | Jó | 10–12
-sáv: 15 | Magas | 13–15
+sáv: 2 | Nagyon alacsony | 0–2
+sáv: 5 | Alacsony | 3–5
+sáv: 8 | Közepes | 6–8
+sáv: 11 | Jó | 9–11
+sáv: 15 | Magas | 12–15
 ~~~
 
 ## Hogyan működik {d}

@@ -30,11 +30,11 @@ cím: Die fünf Bänder der Befriedigung beim Geschlechtsverkehr
 leírás: Eine lokale Vereinbarung, kein veröffentlichter Grenzwert: Die Grenzen liegen bei 20, 40, 60 und 80 Prozent der möglichen 15 Punkte. Der Wert bewertet nicht; gab es keinen Geschlechtsverkehr, zeigt er nur fehlende Gelegenheiten.
 min: 0
 max: 15
-sáv: 3 | Sehr niedrig | 0–3
-sáv: 6 | Niedrig | 4–6
-sáv: 9 | Mittel | 7–9
-sáv: 12 | Gut | 10–12
-sáv: 15 | Hoch | 13–15
+sáv: 2 | Sehr niedrig | 0–2
+sáv: 5 | Niedrig | 3–5
+sáv: 8 | Mittel | 6–8
+sáv: 11 | Gut | 9–11
+sáv: 15 | Hoch | 12–15
 ~~~
 
 ## Wie es funktioniert {d}

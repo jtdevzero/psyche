@@ -106,12 +106,13 @@ The bands were set by the site; we mean them neither as a norm nor as a clinical
 
 ~~~ábra bands
 cím: The bands of the Storge average
-leírás: The site's own grouping, not a norm or a clinical limit: on the 1–5 average, below 3 is low, between 3 and 4 medium, from 4 high.
+leírás: A local grouping, not a norm or a published cut-off: on the 1–5 average, below 2 is very low, 2–3 low, 3–4 moderate, from 4 strong.
 min: 1
 max: 5
-sáv: 3 | Low | below 3
-sáv: 4 | Medium | 3–4
-sáv: 5 | High | 4 and up
+sáv: 2 | Very low | below 2
+sáv: 3 | Low | 2–3
+sáv: 4 | Moderate | 3–4
+sáv: 5 | Strong | 4 and up
 ~~~
 
 **Very low or low (below 3).** Your relationship is not characterized by a slow story built on friendship. It may have started with a quick fire, or with practical consideration.
