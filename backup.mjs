@@ -124,9 +124,66 @@ function mergeLog(current={},incoming={}){
  }
  return log
 }
-export function mergeProfile(current,incoming){
- const add=(a,b)=>{const seen=new Set(a.map(x=>x.time));return [...a,...b.filter(x=>!seen.has(x.time))].sort((a,b)=>b.time-a.time)}
- return {...(current.studio||incoming.studio?{studio:mergeStudio50(current.studio,incoming.studio)}:{}),...(incoming.log||current.log?{log:mergeLog(current.log,incoming.log)}:{}),favorites:[...new Set([...(current.favorites||[]),...(incoming.favorites||[])])],goals:add(current.goals||[],incoming.goals||[]),drafts:{...incoming.drafts,...current.drafts},history:add(current.history,incoming.history),notes:add(current.notes,incoming.notes)}
+const canon=x=>Array.isArray(x)?x.map(canon):record(x)?Object.fromEntries(Object.keys(x).sort().map(k=>[k,canon(x[k])])):x
+const same=(a,b)=>JSON.stringify(canon(a))===JSON.stringify(canon(b))
+const draftBody=d=>({a:d.a,pos:d.pos,flags:d.flags||[]})
+const answers=d=>Object.keys(d.a).length
+// Piszkozatok tartalom szerinti összevetése. Azonos válaszok (az `updated`, a pozíció és a jelölés nem számít): nincs teendő.
+// Ha nincs ellentmondó válasz (azonos tételre azonos érték), az egyesítés a két oldal válaszainak uniója, így semmi nem vész el.
+// Ha ugyanarra a tételre eltér a válasz: ütközés. Az automatikus nyertes a több válaszú, azonos számnál a (mindkét oldalon megadott, eltérő) frissebb `updated`;
+// egyébként nincs automatikus nyertes, és az import-előnézetben választani kell.
+export function draftConflicts(current,incoming){
+ const out=[]
+ for(const [id,inc] of Object.entries(incoming.drafts||{})){
+  const cur=current.drafts?.[id]
+  if(!cur||same(cur.a,inc.a))continue // azonos válaszok: a pozíció és a jelölés eltérése nem tartalmi ütközés, a helyi marad
+  const clash=Object.keys(inc.a).filter(k=>k in cur.a&&cur.a[k]!==inc.a[k]).map(Number).sort((a,b)=>a-b)
+  const info=d=>({n:answers(d),updated:d.updated||0,pos:d.pos})
+  let auto=null
+  if(clash.length){
+   if(answers(cur)!==answers(inc))auto=answers(inc)>answers(cur)?'file':'local'
+   else if(cur.updated>0&&inc.updated>0&&cur.updated!==inc.updated)auto=inc.updated>cur.updated?'file':'local'
+  }
+  out.push({id,kind:clash.length?'clash':'union',local:info(cur),file:info(inc),clash,auto,needsChoice:!!clash.length&&!auto})
+ }
+ return out
+}
+function mergeDrafts(current={},incoming={},choices={}){
+ const res={}
+ for(const [id,d] of Object.entries(incoming))res[id]=structuredClone(d)
+ for(const [id,cur] of Object.entries(current)){
+  const inc=incoming[id]
+  if(!inc){res[id]=structuredClone(cur);continue}
+  const [c]=draftConflicts({drafts:{[id]:cur}},{drafts:{[id]:inc}})
+  if(!c){res[id]=structuredClone(cur);continue}
+  if(c.kind==='union'){
+   const m={a:{...inc.a,...cur.a},pos:Math.max(cur.pos,inc.pos),updated:Math.max(cur.updated||0,inc.updated||0)}
+   if(cur.flags||inc.flags)m.flags=[...new Set([...(cur.flags||[]),...(inc.flags||[])])].sort((a,b)=>a-b)
+   res[id]=m;continue
+  }
+  const pick=choices[id]||c.auto||'local'
+  res[id]=structuredClone(pick==='file'?inc:cur)
+ }
+ return res
+}
+// Idő szerint azonosított elemek (mérés, jegyzet, cél). Azonos idő és azonos tartalom: ismétlés, kimarad.
+// Azonos idő, eltérő tartalom: a fájl eleme nem veszhet el, ezért a legközelebbi szabad ezredmásodpercre kerül (ismételt importnál nem duplázódik).
+function addByTime(a,b){
+ const byTime=new Map(a.map(x=>[x.time,x])),out=[...a]
+ for(const x of b){
+  let t=x.time
+  while(byTime.has(t)){
+   if(same({...byTime.get(t),time:0},{...x,time:0})){t=null;break}
+   t++
+  }
+  if(t===null)continue
+  const item=t===x.time?x:{...x,time:t}
+  byTime.set(t,item);out.push(item)
+ }
+ return out.sort((p,q)=>q.time-p.time)
+}
+export function mergeProfile(current,incoming,choices={}){
+ return {...(current.studio||incoming.studio?{studio:mergeStudio50(current.studio,incoming.studio)}:{}),...(incoming.log||current.log?{log:mergeLog(current.log,incoming.log)}:{}),favorites:[...new Set([...(current.favorites||[]),...(incoming.favorites||[])])],goals:addByTime(current.goals||[],incoming.goals||[]),drafts:mergeDrafts(current.drafts,incoming.drafts,choices),history:addByTime(current.history,incoming.history),notes:addByTime(current.notes,incoming.notes)}
 }
 const utf8=new TextEncoder()
 function encode(bytes){
@@ -171,25 +228,38 @@ export async function unpack(file,password){
 export function profileCounts(x){
  return {measurements:x.history.length,notes:x.notes.length,drafts:Object.keys(x.drafts).length,favorites:x.favorites.length,goals:x.goals.length,observations:Object.keys(x.log||{}).length}
 }
-const canon=x=>Array.isArray(x)?x.map(canon):record(x)?Object.fromEntries(Object.keys(x).sort().map(k=>[k,canon(x[k])])):x
 export function dryRestore(current,incoming){
  const stable=JSON.stringify(canon(readProfile(JSON.parse(JSON.stringify({version:1,...incoming})))))===JSON.stringify(canon(incoming))
  const file=profileCounts(incoming),have=profileCounts(current)
  let merged=null
  try{merged=mergeProfile(current,incoming)}catch{}
  const lost=(a,b,key)=>{const k=new Set(b.map(key));return a.filter(x=>!k.has(key(x))).length}
+ const byContent=x=>JSON.stringify(canon(x))
+ // piszkozatok tartalom szerint: nincs a fájlban · a fájlban kevesebb válasszal · egyébként eltér
+ const dr={missing:0,shorter:0,changed:0,same:0,answersLost:0}
+ for(const [id,c] of Object.entries(current.drafts)){
+  const f=incoming.drafts[id]
+  if(!f){dr.missing++;dr.answersLost+=answers(c);continue}
+  if(same(draftBody(c),draftBody(f))){dr.same++;continue}
+  dr.answersLost+=Object.keys(c.a).filter(k=>f.a[k]!==c.a[k]).length
+  if(answers(f)<answers(c))dr.shorter++;else dr.changed++
+ }
+ const conflicts=draftConflicts(current,incoming)
  return {
   stable,
   file,
   current:have,
   mergeable:!!merged,
   added:merged?Object.fromEntries(Object.entries(profileCounts(merged)).map(([k,n])=>[k,n-have[k]])):null,
+  // piszkozatok tartalom szerint (a próba nem ír a profilba)
+  draftsFull:dr,
+  draftConflicts:conflicts,
   // a teljes visszaállítás felülírja a profilt: ezek a jelenlegi elemek nincsenek a fájlban
   lostOnFullRestore:{
-   measurements:lost(current.history,incoming.history,x=>x.time),
-   notes:lost(current.notes,incoming.notes,x=>x.time),
-   drafts:Object.keys(current.drafts).filter(k=>!(k in incoming.drafts)).length,
-   goals:lost(current.goals,incoming.goals,x=>x.time),
+   measurements:lost(current.history,incoming.history,byContent),
+   notes:lost(current.notes,incoming.notes,byContent),
+   drafts:dr.missing,
+   goals:lost(current.goals,incoming.goals,byContent),
    favorites:current.favorites.filter(k=>!incoming.favorites.includes(k)).length,
    observations:Object.keys(current.log||{}).filter(k=>!(k in (incoming.log||{}))).length
   }

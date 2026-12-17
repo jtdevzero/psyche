@@ -45,6 +45,8 @@ jobs:
           node tests/use-test.mjs
           node tests/csv-export-test.mjs
           node tests/backup-safety-test.mjs
+          node tests/storage-reopen-test.mjs
+          node tests/merge-conflict-test.mjs
           node tests/states-test.mjs
           node tests/reader-test.mjs
           node tests/scoring-golden-test.mjs

@@ -28,13 +28,13 @@ export async function connectStore(onStale,slot='1'){
   return map
  }
  function read(){
-  if(records.has('profile'))return records.get('profile')
+  if(records.has('profile'))return structuredClone(records.get('profile'))
   const s={drafts:{},history:[],notes:[],goals:[],favorites:[]}
   for(const [key,value] of records){
    const [kind,id]=key.split('/')
-   if(kind==='field')s[id]=value
-   else if(kind==='draft')s.drafts[id]=value
-   else if(['history','notes','goals'].includes(kind))s[kind].push(value)
+   if(kind==='field')s[id]=structuredClone(value)
+   else if(kind==='draft')s.drafts[id]=structuredClone(value)
+   else if(['history','notes','goals'].includes(kind))s[kind].push(structuredClone(value))
   }
   for(const k of ['history','notes','goals'])s[k].sort((a,b)=>b.time-a.time)
   return s

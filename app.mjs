@@ -80,10 +80,16 @@ async function open(){
  }catch{failed();notice('A helyi tár nem érhető el. Az új adatokat exportáld a lap bezárása előtt.')}
  route()
 }
+let persistAsked=false
+// 11.0: az első sikeres mentéskor egyszer kérjük a tartós tárat (csak kérés, nincs hatása a mentésformátumra; hiba vagy hiány esetén csendben kimarad)
+async function askPersist(){
+ if(persistAsked)return;persistAsked=true
+ try{const st=globalThis.navigator?.storage;if(st?.persist&&st.persisted&&!(await st.persisted()))await st.persist()}catch{}
+}
 async function save(data=state,password){
  if(!db||stale||temporary||locked)return false
  pendingWrites++
- try{await db.write(data,password);statusLine.textContent=db.encrypted?'Titkosítva mentve':'Helyben mentve';return true}
+ try{await db.write(data,password);askPersist();statusLine.textContent=db.encrypted?'Titkosítva mentve':'Helyben mentve';return true}
  catch{if(!stale)notice('A mentés nem sikerült. Exportáld az adataidat frissítés előtt.');return false}
  finally{pendingWrites--}
 }
