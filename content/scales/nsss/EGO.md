@@ -26,15 +26,21 @@ Az NSSS-t Štulhofer, Buško és Brouillard fejlesztette ki, és 2010-ben közö
 
 Az alkalmazásban az ego-alskála tíz tételből áll, 1-től („nagyon elégedetlen”) 5-ig („nagyon elégedett”) értékelsz, az összeg 10 és 50 között van. Fordított tétel nincs. A válaszok az elmúlt hat hónapra vonatkoznak. Ha nincs partnered, az ego-alskála tételei akkor is megválaszolhatók, ilyenkor csak ez az alskála kap eredményt.
 
-Az alkalmazásban futó magyar szöveg helyi fordítás: tételenként nem hitelesítették, hazai validálásról nem találtam közleményt, és nem állítom, hogy pontosan az eredeti eszközt adja vissza.
+Az alkalmazásban futó magyar szöveg helyi fordítás: tételenként nem hitelesítették, hazai validálásról nincs ismert közlemény, és a fejezet nem állítja, hogy pontosan az eredeti eszközt adja vissza.
+
+A két orgazmus-tétel (2. és 9.) nem mindenki számára mérce: az elégedettség nem merül ki az orgazmusban, és aki más élményeket értékel (közelség, játék, érintés), az alacsonyabbra pontozhat anélkül, hogy bármi hiányozna. Ha az orgazmus nem szempont, ezeknél a tételeknél érdemes a saját mércédet figyelni.
 
 A skála nem mutat diagnózist, nem állapítja meg, hogy működik-e a szexuális működésed, és a „miért” kérdésre sem ad választ: az alacsony elégedettségnek testi, kapcsolati és pszichés oka egyaránt lehet. A sávok (alacsony 10–29, közepes 30–39, magas 40–50) a felület saját megállapodásai, nem publikált klinikai értékek.
 
+Sokféleség: a szerzők abban bíznak, hogy az eszköz nemtől, szexuális irányultságtól és kapcsolati helyzettől függetlenül használható; ezt a fejezet nem tudja megerősíteni. Partner nélkül, azonos nemű kapcsolatban vagy aszexuálisként is lehet értelmes az eredmény, de a tételek heteroszexuális, kapcsolatban élő olvasatra is épülnek, és a fejezet esetei és a McElroy-áttekintés is heteroszexuális helyzetekre vonatkoznak. Ne tekintsd normának, ami ott eredmény.
+
 ## Hogyan működik {d}
+
+A tíz tétel egyenként: az 1. az izgalmad intenzitását kérdezi (nem azt, hogy elég gyakori-e); a 2. és a 9. az orgazmusaid minőségét és gyakoriságát; a 3. az elengedést; a 4. a figyelmedet közben; az 5. azt, ahogyan a partnerednek reagálsz; a 6. a tested működését; a 7. az érzelmi megnyílást; a 8. a hangulatod utána; a 10. azt az örömöt, amit a partnerednek nyújtasz. Az 5. és a 10. tétel a partnerhez kötődik, és ha csak ezek alacsonyak, az eredmény inkább a kapcsolódásról szól, nem a saját élményedről. Egyetlen alacsony tétel nem „rossz skála”: azt mutatja, hol érdemes kezdened.
 
 [modell] A szexuális elégedettség nem egyetlen érzés, hanem a tapasztalat több rétegének összegzése: az érzékletek, a figyelem, az elengedés, az érzelmi nyitottság és az utóhatás. Az NSSS ego-fókuszú oldala azt kérdezi, hogy ebből a réteges élményből mennyi jut el hozzád.
 
-A tételek közül néhány a testről szól (az izgalom intenzitása, a testi működés, az orgazmus), néhány az elmédről (a fókusz, az elengedés), néhány az érzelmeidről (megnyílás, utólagos hangulat). Az utolsó tétel, a partnernek nyújtott öröm az alkalmazásban ide tartozik, bár a tartalma kifelé mutat; a besorolásnak nincs forrással alátámasztott indoklása.
+A tételek közül néhány a testről szól (az izgalom intenzitása, a testi működés, az orgazmus), néhány az elmédről (a fókusz, az elengedés), néhány az érzelmeidről (megnyílás, utólagos hangulat). A 10. tétel (a partnernek nyújtott öröm) az alkalmazásban ide tartozik, bár kifelé mutat.
 
 [kutatás] McElroy és Perry feltáró áttekintése harminc évnyi kutatást vizsgált a heteroszexuális találkozókban jelentkező orgazmus-különbségről. A szerzők szerint a nők orgazmusrátája jelentősen nő, ha a viselkedések között a klitorális stimuláció is szerepel, ezért a különbség inkább társas dinamikából ered, mint tisztán biológiai okokból; a különbség a kevés partneri tapasztalatú, kevésbé ismerős vagy kevésbé elkötelezett helyzetekben nagyobb.
 
@@ -48,7 +54,7 @@ Hogy nálad mi áll az elégedettség mögött, arról a tíz szám nem beszél.
 
 [kutatás] McNulty és munkatársai két nyolchullámos vizsgálatban, 207 házasságban azt találták, hogy a saját szexuális elégedettség és a szex gyakorisága kölcsönösen, pozitív irányban hat egymásra, a szexuális és a házassági elégedettség szintén. Mindhárom érték csökkent az idővel, de a csökkenés üteme lassult.
 
-[magyarázat] Ebből az következik, hogy az ego-fókuszú elégedettség nincs elszigetelve: a kapcsolat egészével együtt mozog. Ez egyben kapaszkodó is: a változtatások egy területen több területre is hathatnak.
+[magyarázat] A vizsgálat az általános szexuális elégedettséget, a gyakoriságot és a házassági elégedettséget mérte újházasokon, nem az ego-alskálát. Arra utal, hogy ezek a területek együtt mozoghatnak; az ok-okozati irányt és azt, hogy nálad mi hat mire, ez nem dönti el.
 
 ## Szükségletek és belső konfliktus
 
@@ -56,15 +62,14 @@ A saját oldali elégedettség alapja a jelenlét, az öröm és az elfogadotts�
 
 A tipikus belső feszültség: szeretnél többet kapni, de nem akarod, hogy a másik elégtelennek érezze magát. Másik változat: „Nekem elég, ha neki jó”, miközben valami hiányzik. A harmadik: tudod, mit szeretnél, de nem érzed jogosnak, hogy kérd.
 
-## Automatikus gondolatok
+## Tipikus automatikus gondolatok
 
 - „Ez csakis rajtam múlik, és nem megy.”
 - „Mások ennél többet kapnak ebből.”
 - „Nem akarom megbántani, ha elmondom.”
 - „Majd megoldódik magától.”
-- „Ma jó volt, ez elég.”
 
-Az utolsó mondat nem ítélet, csak megállapítás, ami a szexuális elégedettségnél gyakran egyszerre elég és igaz.
+Érdemes ismerni az ellenkező, egészséges mondatot is: „Ma jó volt, ez elég.” Ez nem ítélet, csak megállapítás, ami gyakran egyszerre elég és igaz.
 
 ## Aktiváló helyzetek és fenntartó körök {d}
 
@@ -72,7 +77,7 @@ Az utolsó mondat nem ítélet, csak megállapítás, ami a szexuális elégedet
 
 Egy lehetséges fenntartó kör: az elégedetlenség miatt csökken a kedv, a ritkább együttlét tovább csökkenti az elégedettséget (a gyakoriság és az elégedettség McNulty vizsgálata szerint kölcsönösen összefügg). Egy másik: a kimondatlan vágy miatt nő a távolság, és a nehezebb beszélgetés még tovább elodázódik.
 
-A kör az ellenkező irányban is működik: egy jó élmény több nyitottságot hoz, az pedig újabb jó élményt.
+Ez ellenkező irányban is működhet.
 
 ## Életterületek
 
@@ -82,19 +87,15 @@ A kör az ellenkező irányban is működik: egy jó élmény több nyitottságo
 
 **Testkép és egészség.** Betegség, műtét, szülés, kor vagy gyógyszer miatt változhat a testi működés. Ha tartósan, hirtelen vagy fájdalommal jár, orvosi kivizsgálás ajánlott.
 
-**Munka és fáradtság.** A tartós kimerültség a kedvet, a figyelmet és az elégedettséget is lehúzhatja, még jó kapcsolatban is.
-
 ## Erősségek és vakfoltok
 
-*Erősségek.* A magas ego-elégedettség a saját test, érzések és élmények jó ismeretére utalhat. Aki elégedett, az általában könnyebben kérdez és mond el dolgokat.
+[magyarázat] *Erősségek.* A magas ego-elégedettség utalhat arra, hogy jól ismered a saját tested, érzéseid és élményeid, és lehet, hogy könnyebben kérdezel és mondasz el dolgokat; ez feltevés, nem mért eredmény.
 
 *Vakfoltok.* A magas pontszám elfedheti, ha a partner élménye elmarad; az alacsony pedig összekeveredhet a magas elvárásokkal, amelyeket nem biztos, hogy te állítottál fel.
 
 ## Megkülönböztetés
 
 **Elégedettség és működés.** Az elégedettség élmény; a működés (pl. erekció, kenődés, orgazmuszavar) fiziológiai folyamat. Jól működő testtel is lehet valaki elégedetlen és fordítva (lásd iief.OS).
-
-**Elégedettség és vágy.** Valaki lehet elégedett anélkül, hogy gyakran vágyna szexre, és erős vágyú is lehet elégedetlen.
 
 **Ego és partner-alskála.** A kettő nem szükségszerűen mozog együtt (lásd nsss.PA).
 
@@ -104,13 +105,13 @@ A kör az ellenkező irányban is működik: egy jó élmény több nyitottságo
 
 A pontszám a tíz tétel összege (10–50). A határok helyi konvenciók, a skálának nincs magyar viszonyítási adata.
 
-**Alacsony (30 alatt).** A saját szexuális élményeddel számottevően elégedetlen vagy. Lehet átmeneti (betegség, stressz, kapcsolati válság) és tartós is. Érdemes megkülönböztetni, melyik tételnél esik a legalacsonyabbra az érték.
+**Alacsony (30 alatt).** A saját szexuális élményeddel inkább elégedetlen vagy, vagy legfeljebb semleges (a 29 pont tételenként átlag 2,9). Lehet átmeneti (betegség, stressz, kapcsolati válság) és tartós is. Érdemes megkülönböztetni, melyik tételnél esik a legalacsonyabbra az érték.
 
 **Közepes (30–39).** A tapasztalatod vegyes: vannak jó és kevésbé jó részek. A tételek egyenkénti áttekintése megmutatja, hol lenne érdemes kezdeni.
 
 **Magas (40 fölött).** A saját oldaladról elégedett vagy. Ez nem garantálja, hogy a partnered is az, ezért érdemes megnézni a másik alskálát is.
 
-Egyik sáv sem ítélet. A kérdés mindig az, hogy te mit tartasz elég jónak.
+Egyik sáv sem ítélet.
 
 ## Esetek
 
@@ -128,8 +129,6 @@ Anna párkapcsolata kiegyensúlyozott, de az ego-alskálán alacsony értéket �
 
 Anna a naplójába kezdi lejegyezni, mikor mi segít neki ellazulni, és erről később beszél a párjával.
 
-Figyeld meg: aki közben önmagát értékeli, kevesebbet érez a pillanatból.
-
 [kérdés] Mikor tudtad utoljára kikapcsolni a belső kommentátort?
 
 ### Péter, 45 éves, teherautó-sofőr
@@ -142,9 +141,7 @@ Péter sokat van távol, és az együttlétek ritkák. Az ego-pontszáma közepe
 > „Mikor érzed legkevésbé fáradtnak magad?”
 > „Reggel, kávé előtt. Szóval nem is a kedv a baj.”
 
-Péter ellátogat a háziorvoshoz alvás és fáradtság miatt, és a feleségével áthelyezik a közös időt.
-
-Figyeld meg: a testi állapot és az elégedettség gyakran együtt változik.
+Péter ellátogat a háziorvoshoz alvás és fáradtság miatt, és a feleségével máshogy osztják be a közös időt.
 
 [kérdés] Mikor van a napodnak az az időszaka, amikor a legtöbb energiád van?
 
@@ -160,11 +157,9 @@ Erzsébet évtizedek óta ugyanazzal a társsal él, és a menopauza után vált
 
 Erzsébet beszél a nőgyógyászával, és közösen kipróbálnak új módokat.
 
-Figyeld meg: a változás nem jelent veszteséget, csak más módot.
+Figyeld meg: a változás veszteség is lehet, és új módokat is hozhat; mindkettőnek van helye.
 
 [kérdés] Mi lett az évek alatt fontosabb számodra, mint amilyen korábban volt?
-
-**Közös szál.** Annánál a figyelem, Péternél a fáradtság, Erzsébetnél a test változása okoz eltérést, és mindháromnál a beszélgetés vagy az orvosi segítség a következő lépés.
 
 ## Kommunikációs példák
 
@@ -173,7 +168,6 @@ Lehetséges mondatok, nem előírások.
 - Partnernek: „Jó lenne, ha ma lassabban csinálnánk, és kérdeznél közben.”
 - Magadnak: „Nem kell tökéletesnek lennie. Elég, ha ma érzek valamit.”
 - Orvosnak: „Az elmúlt hónapokban kevésbé élvezem a szexet, és ezt szeretném megérteni.”
-- Barátnak: „Nekem néha nehéz megfogalmazni, mit szeretnék, hogyan szoktad te?”
 
 ## Gyakorlatok
 
@@ -213,10 +207,12 @@ Hétköznapi, nem szexuális pillanatokban is keresd meg, hol van a testedben ny
 
 ## Mikor érdemes segítséget kérni?
 
-Szakember segítségére akkor van szükség, ha az elégedetlenség hónapok óta ott van, ha az együttlét fájdalmas, ha a testi reakcióid megváltoztak, ha a párkapcsolatban nyomást vagy kényszert érzel, vagy ha egy régi bántó élmény miatt nem tudsz jelen lenni. Elsőként a háziorvos, a nőgyógyász vagy az urológus jöhet szóba, mellettük a pszichológus és a szexuálterapeuta.
+Szakember segítségére akkor van szükség, ha az elégedetlenség hónapok óta ott van, ha az együttlét fájdalmas, ha a testi reakcióid megváltoztak, ha a párkapcsolatban nyomást vagy kényszert érzel, vagy ha egy régi bántó élmény miatt nem tudsz jelen lenni. Elsőként a háziorvos, a nőgyógyász vagy az urológus jöhet szóba, mellettük a pszichológus és a szexuálterapeuta. Ha gyógyszer mellékhatására gyanakszol, ne hagyd abba magadtól: beszéld meg az orvossal.
+
+Ha nyomást, kényszert vagy erőszakot élsz át, vagy egy régi bántalmazás emléke tör fel, nem a kérdőív az első lépés. Keress egyéni, trauma- és erőszakismerő szakembert vagy áldozatsegítő szolgálatot (a háziorvos vagy a pszichológus segít eligazodni; ellenőrizetlen telefonszámot itt nem írunk). Közvetlen veszélyben a 112, beszélgetésre a 116-123-as Lelki Elsősegély Telefonszolgálat hívható éjjel-nappal.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Az eszköz forrása Štulhofer, Buško és Brouillard 2010-es közleménye. A szexuális és házassági elégedettség kapcsolatát McNulty és munkatársai (2016) követték, az orgazmus-különbséget McElroy és Perry (2024) tekintette át. A rövid változat spanyol adaptációját Strizzi és munkatársai (2016) végezték el. A magyar változat validációját nem találtam.
+[kutatás] Az eszköz forrása Štulhofer, Buško és Brouillard 2010-es közleménye. A szexuális és házassági elégedettség kapcsolatát McNulty és munkatársai (2016) követték, az orgazmus-különbséget McElroy és Perry (2024) tekintette át. A rövid változat spanyol adaptációját Strizzi és munkatársai (2016) végezték el. A magyar változat validációjáról nincs ismert közlemény.
 
 Mit nem lehet kihozni belőle: tíz tétel, helyi fordítás, hazai norma nélkül; a sávhatárokat a felület választotta; szakértői átnézés nem volt. A fejezet nem diagnózis, és nem váltja ki az orvosi vagy lélektani vizsgálatot. Ha elviselhetetlennek érzed a helyzetet, hívd a 116-123-at, a Lelki Elsősegély Telefonszolgálatot; azonnali veszélynél a 112 a megfelelő szám.

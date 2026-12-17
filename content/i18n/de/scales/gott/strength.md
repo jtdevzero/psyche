@@ -15,17 +15,19 @@ title: Das Fundament der Beziehung (Gottman-Landkarte, Durchschnitt der Grundlag
 
 ## Was die Skala misst und was nicht {d}
 
-Die zwanzig Aussagen verteilen sich auf vier Blöcke mit je fünf Sätzen: das Wissen über das Leben deiner Partnerin oder deines Partners, Wertschätzung und Bewunderung, die Zuwendung zu den kleinen Signalen sowie Reparaturversuche. Der Wert ist der Durchschnitt der vier Blockdurchschnitte, sodass jeder Block mit gleichem Gewicht zählt, auch wenn du zu einem davon wenig sagen kannst. Umgekehrt gepolte Aussagen gibt es nicht; bei jeder Aussage bedeutet die 5 „trifft voll zu“.
+Die zwanzig Aussagen gliedern sich in vier Blöcke mit je fünf Sätzen. **Liebeslandkarte:** das Wissen über das Leben deiner Partnerin oder deines Partners, zum Beispiel „Ich kenne die derzeit größte Stressquelle meines Partners.“ **Zuneigung und Bewunderung:** ob du dir ins Gedächtnis rufen und auch aussprechen kannst, was du an ihm bewunderst („Ich drücke meinem Partner häufig meine Wertschätzung aus.“). **Zuwendung:** die Antwort auf die kleinen Signale des Alltags („Ich schaue nicht auf mein Handy, wenn mein Partner mit mir spricht.“). **Reparatur:** wie ihr Spannung abbauen und nach einem Streit zueinander zurückfinden könnt („Nach einem Streit finden wir wieder zueinander.“). Wenn ein Block herausfällt, lohnt es sich, zuerst dort zu schauen, was los ist, bevor du aus dem Gesamtdurchschnitt Schlüsse ziehst. Der Wert ist der Durchschnitt der vier Blockdurchschnitte, jeder Block zählt also gleich viel, auch wenn du zu einem nur wenig sagen kannst. Umgekehrt gepolte Aussagen gibt es nicht; bei jeder Aussage bedeutet die 5 „trifft völlig zu“.
 
-Das ist eine Selbstbeschreibung aus deiner Sicht. Sie zeigt nicht, wie dein Gegenüber dasselbe sieht, und sie misst nicht das tatsächliche Verhalten in der Beziehung, das Gottmans Forschung im Labor und auf Video aufgezeichnet untersucht hat. Die Aussagen wurden für die Elemente des Modells formuliert; die eigenen Fragebögen des Gottman Institute sind urheberrechtlich geschützt, und dies ist keine Kopie davon. Ob unser Aussagensatz dasselbe misst wie die in der Forschung verwendeten Methoden, wurde nicht untersucht; veröffentlichte Daten dazu habe ich nicht gefunden.
+Diese Selbstbeschreibung spricht aus deiner Sicht. Sie zeigt nicht, wie dein Partner dasselbe sieht, und misst nicht das tatsächliche Verhalten in der Beziehung, das Gottmans Forschung im Labor mit der Kamera aufgezeichnet untersucht hat. Die Aussagen sind auf die Elemente des Modells hin geschrieben; die eigenen Fragebögen des Gottman-Instituts sind urheberrechtlich geschützt, und dies ist keine Kopie davon. Wie weit unser Aussagensatz dasselbe misst wie die in der Forschung verwendeten Methoden, wurde nicht untersucht; dazu gibt es keine veröffentlichten Daten.
+
+Beim gemeinsamen Ausfüllen ist der Unterschied die wertvollste Information: Wenn ihr beide ausfüllt, vergleicht nicht die beiden Durchschnitte wie eine Wertung, sondern sucht die Aussage, bei der eure Antworten am meisten abweichen, und fragt einander, was der andere gemeint hat. Wenn einer von euch abweisend reagiert oder nicht ausfüllen möchte, dränge nicht: Es genügt, über die eigenen Antworten zu sprechen („mir fehlt das“) und nicht darüber, was der andere falsch gemacht hat. Die hiesigen Stichproben (verheiratete, amerikanische, überwiegend heterosexuelle Paare) sind eng: Betrachte sie nicht als Norm dafür, wie eine Beziehung „sein muss“.
 
 Er misst kein Glück, keine Liebe, keine Treue und keine sexuelle Zufriedenheit und sagt nichts über die Zukunft. Ein hoher Durchschnitt ist keine Garantie, dass die Beziehung hält, ein niedriger kein Urteil. Die Bereiche haben wir selbst gezogen; es sind lokale Vereinbarungen, hinter denen keine klinischen Werte stehen. Wenn es in einer Beziehung Drohung, Zwang oder Gewalt gibt, weiß dieser Wert davon nichts und ist dafür auch nicht gedacht.
 
 ## Wie es funktioniert {d}
 
-Nach dem Modell ist eine Beziehung wie ein Haus: Die unteren Etagen sind die Freundschaft, die oberen der Umgang mit Konflikten und die gemeinsame Bedeutung. Die hier gemessenen vier Bereiche bilden das Fundament. Je besser du den anderen kennst, desto genauer triffst du, was ein Satz für ihn bedeutet. Je mehr Wertschätzung im Hintergrund steht, desto wohlwollender wird die Beziehung gelesen. Je öfter du auf die kleinen Signale reagierst, desto mehr Vertrauen sammelt sich an. Und wenn das alles vorhanden ist, fällt es auch nach Streitigkeiten leichter, zueinander zurückzufinden.
+[modell] Nach Gottmans Modell ist eine Beziehung wie ein Haus: Die unteren Stockwerke sind die Freundschaft (Liebeslandkarte, Zuneigung und Bewunderung, Zuwendung), die oberen der Umgang mit Konflikten und der gemeinsame Sinn. Reparaturversuche gehören im Modell zum Konfliktumgang; dieser Fragebogen zählt die Reparatur ebenfalls zu den „Grundlagen“, die „Grundlage“ ist hier also unsere eigene Gruppierung und keine genaue Kopie des Modells.
 
-Die vier Bereiche verstärken sich vermutlich gegenseitig. Wer den Tag des anderen kennt, findet leichter eine Kleinigkeit, der man sich zuwenden kann. Wer das tut, sieht mehr vom anderen und kann mehr an ihm schätzen. Das ist keine mechanische Kette, sondern eher ein günstiger Kreislauf; er funktioniert ebenso in die Gegenrichtung, wenn die Aufmerksamkeit nachlässt und die Beziehung in den „Automatikbetrieb“ schaltet.
+[magyarázat] Eine mögliche Deutung: Je besser du den anderen kennst, desto genauer triffst du, was ein Satz für ihn bedeutet; je mehr Wertschätzung da ist, desto wohlwollender die Lesart; je öfter du auf kleine Signale reagierst, desto mehr Vertrauen kann entstehen, und nach Streit kann das Zurückfinden leichter fallen. Die vier Bereiche verstärken sich vermutlich auch gegenseitig oder schwächen sich in die Gegenrichtung, wenn die Aufmerksamkeit nachlässt; das ist eine Annahme, keine gemessene Kausalkette.
 
 [kutatás] Driver und Gottman untersuchten 2004 49 frisch verheiratete Paare: Sie kodierten eine zehnminütige Zeitspanne beim Abendessen und einen fünfzehnminütigen Streit. Alltägliche Verspieltheit und Begeisterung hingen damit zusammen, wie viel Humor und Zuneigung im Streit auftauchten, und das Modell passte besser, wenn die Richtung vom Alltag zum Streit verlief. Die Autoren betonten selbst, dass die Untersuchung beobachtend und korrelativ ist und die ursächliche Richtung nicht entscheidet.
 
@@ -41,9 +43,7 @@ Das Wissen über das Fundament kann aus vielen Quellen stammen, und der Fragebog
 
 [magyarázat] Ein anderer ist die Bindungserfahrung. Wer Nähe früher als sicher erlebt hat, fragt und wendet sich leichter zu. Wer in Beziehungen gelernt hat, dass eine Bitte eine Last ist, wendet sich vielleicht seltener an den anderen, oder umgekehrt: Er beobachtet zu genau, ob er eine Antwort bekommen hat. Dieses Muster taucht auch bei den ECR- und Bindungsskalen auf, aber hier ist nur die Richtung eine Vermutung.
 
-[modell] Ein dritter Weg ist die Alltagsstruktur: Wenn der Tag nach zwei getrennten Rhythmen abläuft (Schichtarbeit, Pendeln, ein kleines Kind), bleiben wenige Gelegenheiten für ein kleines Innehalten, und das Fundament wird dünner, ohne dass jemand das beschlossen hätte.
-
-[magyarázat] Vierter Weg: die Geschichte der Beziehung. Eine Erschütterung, eine Untreue, eine Krankheit oder ein Umzug kann das Fundament belasten, und danach ist der Wiederaufbau die gemeinsame Aufgabe. Das Fundament ist nicht bei der Geburt entschieden, sondern formbar.
+[modell] Ein dritter Weg ist die Alltagsstruktur (Schichtdienst, Pendeln, kleine Kinder): Für kleine Pausen bleibt wenig. Ein vierter ist die Geschichte der Beziehung: Ein Schock oder eine Krankheit kann die Grundlage belasten, aber die Grundlage lässt sich gestalten.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -78,12 +78,6 @@ Das Fundament zeigt sich am deutlichsten in Situationen, in denen die Aufmerksam
 **Familie.** In der Zeit mit kleinen Kindern organisiert sich das Fundament oft um die Kinder herum, und das Paar bleibt dabei außen vor; dann lohnt es sich besonders, bewusst kurze Momente „zu zweit“ zu halten.
 
 **Arbeit.** Bei zwei Karrieren schrumpft das Fundament oft auf die Logistik des „Wer erledigt was“. Der Wert erinnert daran: Logistik ist nicht dasselbe wie einander kennen.
-
-**Freundschaft.** Auch in einer engen Freundschaft kannst du die vier Bereiche des Fundaments nutzen, aber die Aussagen waren für Paarbeziehungen gedacht, nimm es hier also nur als Anregung.
-
-**Gesundheit.** Während einer Krankheit wird das Wissen um die innere Welt des anderen ungewöhnlich wichtig: was er oder sie aushält, wovor er oder sie Angst hat, was er oder sie sich wünscht.
-
-**Selbsterkenntnis.** Wenn du den Fragebogen am Ende einer Beziehung allein ausfüllst, kann das Ergebnis auch zeigen, was gefehlt hat, nicht nur, was schlecht war.
 
 ## Stärken und blinde Flecken
 
@@ -132,9 +126,7 @@ Gabriella und ihr Mann Márk sind seit elf Jahren zusammen. Ihr Fundamentdurchsc
 > „Was ist Márks größte Sorge im Moment?“
 > „Ich weiß es eigentlich nicht. Sein Chef? Das Geld? Ich habe nicht gefragt.“
 
-Gabriella lädt Márk einmal pro Woche zu einem fünfzehnminütigen „Kaffee“ ein, ausschließlich um zu fragen, was ihn beschäftigt. Nach zwei Wochen erfährt sie, dass Márk sich wegen einer Umstrukturierung Sorgen macht.
-
-Worauf lohnt es sich zu achten? Die Veränderung war keine große Geste, sondern regelmäßig ein bisschen Zeit.
+Gabriella lädt Márk einmal pro Woche zu einem fünfzehnminütigen „Kaffee“ ein, nur um zu fragen, was ihn beschäftigt. Zunächst wehrt Márk ab („gibt nichts zu erzählen“), in der dritten Woche öffnet er sich: Er sorgt sich wegen einer Umstrukturierung. Nicht jede Woche gelingt es, aber die kleine Zeit ist regelmäßig.
 
 [kérdés] Wann hast du deine Partnerin oder deinen Partner zuletzt etwas gefragt, worauf du die Antwort nicht kennst?
 
@@ -142,20 +134,20 @@ Worauf lohnt es sich zu achten? Die Veränderung war keine große Geste, sondern
 
 Tamás füllt den Fragebogen mit einem hohen Fundamentdurchschnitt von 4,3 aus. Seine Frau, die er gebeten hat, ihn ebenfalls auszufüllen, kommt auf 3,1. Tamás ist überrascht.
 
-[példa] Tamás beschreibt das Fundament mit „Ich weiß alles über sie“, aber seit seine Frau den Beruf gewechselt hat, hat er nicht gefragt, was Erfolg für sie jetzt bedeutet.
+[példa] Tamás beschreibt die Grundlage mit „Ich weiß alles über sie“, aber seit seine Frau den Arbeitsplatz gewechselt hat, hat er nicht gefragt, was Erfolg für sie jetzt bedeutet.
 
 > „Glaubst du, ich kenne dein Ziel für dieses Jahr?“
 > „Vor drei Jahren hast du es gekannt.“
 
 Das Gespräch ist unangenehm, aber es ist seit Monaten das erste Mal, dass sie tiefer miteinander sprechen. Tamás schreibt eine Liste auf, was er fragen möchte.
 
-Worauf lohnt es sich zu achten? Eine hohe Selbstbeschreibung stimmt nicht unbedingt mit dem Erleben des anderen überein. Der Unterschied ist selbst eine Information.
+Eine hohe Selbstbeschreibung stimmt nicht unbedingt mit dem Erleben des anderen überein; der Unterschied ist selbst eine Information.
 
 [kérdés] Wie sehr, glaubst du, würde dein Gegenüber deinen letzten drei Antworten zustimmen?
 
 ### Orsolya, 29, Softwareentwicklerin
 
-Orsolya hat sich vor zwei Monaten von ihrem Partner getrennt und füllt den Fragebogen mit Blick auf die frühere Beziehung aus. Der Durchschnitt beträgt 2,8. Sie ist überrascht, dass die Wertschätzung der niedrigste Bereich ist, obwohl sie ihn nach der Trennung „noch immer liebt“.
+Orsolya hat sich vor zwei Monaten von ihrem Partner getrennt und füllt den Fragebogen mit Blick auf die frühere Beziehung aus. Der Durchschnitt beträgt 2,8. Sie ist überrascht, dass der Bereich Wertschätzung am niedrigsten ist, obwohl sie ihren Ex noch immer liebt.
 
 [példa] In dem letzten halben Jahr vor der Trennung sah Orsolya nur die Fehler, und die Wertschätzung verschwand allmählich aus ihren Sätzen.
 
@@ -164,11 +156,11 @@ Orsolya hat sich vor zwei Monaten von ihrem Partner getrennt und füllt den Frag
 
 Orsolya schreibt in ihr Notizbuch, was sie geschätzt hat. Nicht, um zurückzugehen, sondern damit sie in der nächsten Beziehung weiß, wonach sie sucht.
 
-Worauf lohnt es sich zu achten? Das Ergebnis hat nicht bewertet, ob die Trennung richtig war; es hat nur gezeigt, was abgenommen hat.
+Das Ergebnis entscheidet nicht, ob die Trennung richtig war; es zeigt nur, was nachgelassen hat.
 
 [kérdés] Was hast du in deiner letzten Beziehung darüber gelernt, was du für das Fundament brauchst?
 
-**Was zeigen die drei Geschichten zusammen?** Das Fundament kann klein und dennoch wiederherstellbar sein (Gabriella), kann für groß gehalten werden und doch einseitig sein (Tamás), und es kann die Lehre aus der Vergangenheit sein (Orsolya).
+**Was zeigen die drei Geschichten zusammen?** Die Grundlage kann klein, aber wiederherstellbar sein (Gabriella), kann für groß gehalten werden und doch einseitig sein (Tamás) und kann eine Lehre aus der Vergangenheit sein (Orsolya). Keines davon ist ein allgemeines Muster.
 
 ## Beispiele für die Kommunikation
 
@@ -218,7 +210,7 @@ Vereinbart ein Wort oder eine Geste, die in einem Streit eine Pause bedeutet. Di
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 
-Ein schwächer werdendes Fundament ist häufig und lässt sich oft von selbst wieder verbessern. Wenn du aber seit Monaten das Gefühl hast, dass ihr einander nichts mehr zu sagen habt, wenn einer von euch schon gehen würde oder wenn in der Beziehung Demütigung, Kontrolle oder Drohung auftaucht, lohnt es sich, eine Paar- oder Familientherapeutin oder einen Paar- oder Familientherapeuten aufzusuchen. Wenn du dich selbst beschimpfst oder die Lage aussichtslos erscheint, ruf die Nummer 116-123 (Ungarn) des Lelki Elsősegély Telefonszolgálat an; bei unmittelbarer Gefahr kannst du die 112 anrufen. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+Das Nachlassen der Grundlage ist häufig und bessert sich oft von selbst. Wenn du aber seit Monaten das Gefühl hast, euch nichts mehr sagen zu können, oder einer von euch schon gehen würde, lohnt es sich, eine Paar- oder Familientherapeutin aufzusuchen. Wenn in der Beziehung Demütigung, Kontrolle, Drohung oder Gewalt auftreten, beginne nicht mit einer gemeinsamen Therapie: In einer solchen Lage kann ein gemeinsames Gespräch, das offene Sich-Zeigen vor dem anderen, riskant sein. Such eine einzelne, gewaltkundige Fachperson oder einen Opferhilfedienst auf und plane zuerst deine Sicherheit; auch dabei hilft der Telefondienst für seelische Erste Hilfe unter 116-123 rund um die Uhr, bei unmittelbarer Gefahr kannst du die 112 anrufen. Wenn du daran denkst, dir etwas anzutun oder nicht mehr leben zu wollen, ruf die 116-123 an, bei unmittelbarer Gefahr die 112.
 
 ## Literatur und Grenzen {d}
 

@@ -31,6 +31,8 @@ The passive and the active subscore are built from four and six items respective
 
 The anxious attachment pattern is easiest to describe as a repeating cycle.
 
+[magyarázat] The cycle is one possible description, not a measured process.
+
 **Cue.** Something suggests that the other person is less available now: the reply is late, their sentence is shorter, they are busy, their mood has changed. The cue can be real, it can be neutral, and it can be a product of your own perception.
 
 **Thought.** "I did something wrong." "They'll leave." "This is not going to work." The thought comes fast, and seems as if it were a fact.
@@ -41,13 +43,13 @@ The anxious attachment pattern is easiest to describe as a repeating cycle.
 
 **Consequence.** If the other person replies and reassures you, the tension eases for a short time, but your system learns that uncertainty is dissolved by reassurance. If the other person withdraws from the pressure, the initial fear seems to be confirmed. In both cases the cycle can strengthen.
 
-[modell] Attachment theory calls this pattern hyperactivation: the attachment system "turns up the volume", and attention and the seeking of closeness intensify. Dozier and Kobak (1992) describe the dimensions of the Adult Attachment Interview so that one axis of the strategies is security and anxiety, the other deactivation and hyperactivation. From their skin conductance study with 50 university students we learn mainly about the deactivating side, while hyperactivation was not measured directly by that study, so here I borrow only the framework from it.
+[modell] Attachment theory calls this pattern hyperactivation: the attachment system "gets louder", and attention and proximity seeking intensify. According to the abstract of Dozier and Kobak (1992), in the adult attachment interview, regulatory strategies can be described along two dimensions: security–anxiety and deactivation–hyperactivation. In their skin-conductance study of 50 college students we learn mainly about the deactivating side; hyperactivation was not measured directly in that study, so here we only take over the framework from it.
 
 [kutatás] Ran and Zhang (2018), pooling 12 imaging studies, found that the attachment anxiety score was positively associated with activity of the left amygdala during the processing of emotional stimuli. The authors interpreted this as heightened vigilance.
 
 [magyarázat] This kind of result supports the idea that behind the anxious pattern there may be a nervous-system sensitivity to emotional cues. It does not show that your thoughts come from a "brain fault", and it does not predict what happens with you in a given situation. It is an average picture formed from twelve studies, which cannot be translated to your own level.
 
-One further subtlety: the two paths do not exclude each other. In many people passive rumination intensifies until it turns into action, or the reverse, active checking is followed by agonising afterthought. If the two subscores are close to each other, you probably practise both directions.
+[magyarázat] A further nuance: the two paths do not exclude each other. It can happen that passive rumination intensifies until it turns into action, or the other way round, that agonising afterthought follows active checking. If the two subscores are close to each other, you may practise both directions; this is only a conversation starter, not a result.
 
 ## Where it may come from {d}
 
@@ -69,13 +71,13 @@ The questionnaire does not reveal how your anxious pattern came about. The paths
 
 [magyarázat] This fits the view that this map also follows: anxiety is not "there or not there", it changes in degrees, and in you too it can be different in a given period.
 
-## Needs and inner conflict
+## Unmet needs and inner conflict
 
-Behind anxious functioning, most often there is the need for reliable presence: that there is someone you know is there even when you do not see them, and even when it is hard to be with you. Linked to it is the need to be noticed: that your mood and your signals are responded to, not just your performance.
+Behind anxious functioning there is most often the need for a reliable presence: that there is someone you know is there even when you do not see them, and even when you are hard to be with. Linked to it is being noticed: that your mood and signals are responded to, not only your performance.
 
-If this need stays unmet for a longer time, the system can respond in two ways. One is over-watching: every tiny sign has to be interpreted, because uncertainty is unbearable. The other is resignation: if I won't get it anyway, better not to ask. Many people swing between the two.
+If this need stays unmet for a longer time, the system can react in two ways. One is over-attention: every small sign must be interpreted, because uncertainty is unbearable. The other is giving up: if I won't get it anyway, it is better not to ask. Many people swing between the two.
 
-The inner conflict is usually this: "I need you very much" and "I don't want to burden you". Or: "I want to ask whether you still love me" and "If I ask, I'll scare you off". Both sides are understandable, which is why it is hard to resolve, and anxiety often appears in this stretched field.
+The inner conflict is usually this: "I need you so much" and "I don't want to burden you". Or: "I want to ask whether you still love me" and "If I ask, I'll scare you off". Both sides are understandable, which is why it is hard to resolve, and anxiety often appears in this tense field.
 
 ## Typical automatic thoughts
 
@@ -148,11 +150,9 @@ The boundaries are only reading guides for this chapter: 40 is the app's style l
 
 **Lower (below 40).** The other person's unavailability less often triggers a strong inner alarm. This can be solid security, but it can also be that your attention is more elsewhere, or that anxiety is covered by defence. The other axis, avoidance, shows which it may be.
 
-**Medium (40–59).** You feel uncertainty from time to time, but you can usually grasp it and put it into words. The situation matters a lot: in a more loaded period you land higher, in a calmer one lower.
+**Medium (40–59).** At times you feel uncertainty, but you can often grasp it and put it into words. The situation matters a lot: in a more burdened period you land higher, in a calmer one lower. Note: from the 40 line on, the app already shows "Anxious" as the primary style. This label only shows that the 40 line has been crossed, not that the anxiety is strong or hard to handle; the bands above are reading guides.
 
-**Higher (above 60).** Relational uncertainty speaks to you often and strongly, and it has a visible place in your life. This is not a flaw: it indicates that it would be worth developing other routes to calm than reassurance from the other person.
-
-None of the low, medium and high bands is better than another. What matters is what cost your style carries in your relationships, and how flexibly you can switch.
+**Higher (above 60).** Relationship uncertainty often and strongly speaks to you, and it has a visible place in your life. This is not a flaw: it may be worth developing other paths to calm besides the reassurance received from the other.
 
 ## The passive and the active path
 
@@ -196,9 +196,9 @@ In times of anxiety thinking is the hardest: the system tunes to danger, and the
 
 [modell] Mentalization is the capacity to understand the mental states (feelings, wishes, intentions) behind other people's and your own behaviour. According to Luyten and Fonagy (2015), mentalizing has several dimensions, and its neural networks are connected with the regulation of attachment and arousal.
 
-[kutatás] In their mentalization-based model developed for borderline personality disorder, Fonagy and Luyten (2009) described that in this disorder the threshold for activating the attachment system is low, and in such moments controlled mentalizing is pushed into the background.
+[modell] The theoretical review by Fonagy and Luyten (2009) describes, in the mentalization-based model developed for borderline personality disorder, that in this disorder the threshold for activating the attachment system is low, and controlled mentalizing then recedes. This is the claim of a theory, not a research result.
 
-[magyarázat] I am not claiming that the anxious pattern and borderline personality disorder are the same. The result rather illuminates a general principle: when the attachment system is strongly activated, the capacity to mentalize works less well. This is why it is worth building toward pausing and bodily awareness, because these are available sooner than cool, deliberate thinking.
+[magyarázat] The chapter does not claim that the anxious pattern and borderline personality disorder are the same. The result rather illuminates a general principle: when the attachment system is strongly activated, the capacity to mentalize works less well. That is why it is worth building toward pauses and bodily awareness, because these are available sooner than cool, deliberate thinking.
 
 The body is useful because it often signals before the head. If you notice that your breathing has quickened, your stomach is tight, or your shoulders have tensed, that can be a sign that "the old alarm has just been activated". The signal does not tell you that the other person means harm, only that your system has gone on standby.
 
@@ -211,6 +211,18 @@ The last section of the map looks at what you already have of the things that in
 [magyarázat] This applies to a psychotherapy relationship, not a romantic one, so it is not evidence that it works this way with your partner. Still, it shows well the principle the map is also built on: a secure relationship is not one without ruptures, but one in which you can find your way back after the break.
 
 [modell] According to the theory of earned security, a person can reach more secure functioning regardless of early experience, if in an understanding relationship, in therapy, or through conscious work they rework their patterns. On our map this is shown by the "earned security" indicator and the repair indicator, but neither proves that the security is already there: it is your self-report.
+
+## Anxious–avoidant cycle in a relationship
+
+[modell] Attachment theory often describes the "pursuer–distancer" cycle: the anxious side approaches, asks, checks; the other, if leaning toward the avoidant side, withdraws, and the withdrawal increases the anxiety. Neither side is "bad": these are two defences amplifying each other. If you are interested in the other side's picture, the chapter "Avoidance on the attachment depth map" shows the other half of the cycle. If in the relationship it is not closeness and distance that fluctuate, but you experience fear, humiliation or threat, that is no longer a question of an attachment pattern.
+
+## Justified worry and attachment alarm
+
+[magyarázat] Not every worry is a sign of the old pattern. If there is a concrete sign that the other is lying, is unfaithful, or that threat, control or violence appears in the relationship, your attention is not oversensitivity but information. In that case checking is not the solution but open conversation, and if the situation is dangerous, outside help: an individual professional who understands abuse, or a victim-support service; in urgent danger call 112, to talk you can call 116-123. A distinguishing question: what is the evidence according to the camera, and what is the story I am telling about it?
+
+## Digital situations
+
+[magyarázat] "Seen, no reply", the "last online" indicator or sudden silence (ghosting) burn because a lot has to be guessed from few signs, and the uncertainty here lasts a long time. It may help if you agree on a signal in advance ("I'm not free this evening, I'll write tomorrow"), you switch off read receipts and "last online" tracking, and you do not read an emotional state from the other's screen presence. Response time is not a measure of the relationship.
 
 ## How can those around you help?
 
@@ -292,10 +304,6 @@ These are possible phrasings, not scripts.
 **Instead:** "I was just checking when you were last available." **Try this:** "I'm a bit restless, and I'd like a short sign that everything is okay."
 
 **Instead:** (silence, then a biting remark) **Try this:** "It's hard right now. It's not your fault, but it would be good if you were with me for ten minutes."
-
-**Instead:** "You'll leave anyway." **Try this:** "There's a fear in me that this won't last. I'd like to talk about it, not to accuse."
-
-**Instead:** (a test, for example acting as if you did not care) **Try this:** "I'd like you to pay more attention to me. I'm asking this of you out loud."
 
 ## Exercises
 

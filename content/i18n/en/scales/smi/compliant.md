@@ -25,9 +25,9 @@ We sort the result into five bands; the cut-offs are our own conventions, not th
 
 ## How it works {d}
 
-According to the model, the Compliant Surrenderer mode is one form of the "surrender" coping response: of the three basic responses (surrender, avoidance, overcompensation), it is the one where you accept the inner or outer "command" instead of dodging it or striking back. These three responses also appeared in the factor structure of the Italian Schema Coping Inventory, as a three-dimensional structure confirmed in a sample of 602 adults (Surrender, Avoidance, Overcompensation).
+[modell] According to the model, the Compliant Surrender mode is one form of the "surrender" coping response: of the three basic responses (surrender, avoidance, overcompensation), it is the one where you accept the inner or outer "command" instead of dodging it or counterattacking. These three responses also appeared in the factor structure of the Italian Schema Coping Inventory, confirmed as a three-dimensional structure (Surrender, Avoidance, Overcompensation) in a sample of 602 adults.
 
-The cycle looks like this. Triggering situation: someone asks, expects or resents, and you feel you could say no. Thought: "if I say no, they'll get angry, leave me, hurt me." Feeling: tension, fear, guilt. Body: tight stomach, a deep but short breath, a smile that isn't real, shoulders dropping forward. Behaviour: you say yes, or stay silent, or push the decision onto someone else. Short-term consequence: relief, a grateful look, the tension eases. Long-term consequence: the unspoken need builds up, the anger leaves a mark, and the other person doesn't know where your boundaries are.
+[magyarázat] The cycle is one possible description. Trigger: someone asks, expects or resents, and you feel you could say no. Thought: "if I say no, they'll get angry, leave me, hurt me." Feeling: tension, fear, guilt. Body: a tight stomach, a deep but short breath, a smile that isn't real, shoulders dropping forward. Behaviour: you say yes, or stay silent, or shift the decision onto someone else. Short-term consequence: relief, a grateful look, the tension eases. Long-term consequence: the unspoken need piles up, resentment leaves a mark, and the other person doesn't know where your boundaries are.
 
 [kutatás] In 2003, in two experiments, Butler and colleagues asked pairs of women who were strangers to each other to talk about an upsetting topic. With the person who had been instructed to hold back the expression of her emotions (expressive suppression), the conversation flowed less smoothly, her partner's blood pressure rose, and the conversation resulted in less rapport and a less close relationship.
 
@@ -129,7 +129,9 @@ The key to maintenance is the short-term reward: the immediate easing of tension
 
 **Compliant Surrenderer and Detached Protector.** Both serve avoidance, but differently: the Detached Protector removes itself from the situation or the feeling, the Compliant Surrenderer stays close and complies.
 
-**The score and abuse.** If behind your obedience there is fear because of someone's threatening or hurtful behaviour, that is not a personality trait and not your fault. In that case, compliance is protection, and safe help is needed.
+**Culture and adaptation.** In collectivist cultures (and in many families) attending to others and adapting are the norm, not a sign of the Compliant Surrender mode. It becomes a burden when you don't choose it, when it exhausts you, or when you can never voice your own needs. The scale cannot tell these apart.
+
+**The score and abuse.** If fear of someone's threatening or hurtful behaviour lies behind your compliance, that is not a personality trait, and it is not your fault. In that case complying is protection, and safety comes first: if a "no" could be dangerous, do not practise setting boundaries alone, and do not start with that. An individual professional who understands abuse, or a victim-support service, can help make a safety plan; in immediate danger call 112, and for a conversation 116-123.
 
 ## Low, medium and high score {d}
 
@@ -145,7 +147,7 @@ The number shows how frequent this pattern is; it says nothing about your worth.
 
 ## Cases
 
-Noémi, Gábor and Edit are fictional characters. They show three different faces of compliance; yours may resemble none of them.
+Noémi, Gábor, Edit and Réka are fictional characters. They show three different faces of compliance; yours may resemble none of them.
 
 ### Noémi, 27, junior financial analyst
 
@@ -161,11 +163,11 @@ A more experienced member of the team asks:
 
 The next day Noémi tries it. The leader is silent for a moment, then replies: "Fine, then at three." Noémi's hands shake for the rest of the day, but at home, for the first time, she doesn't feel anxious.
 
-What is worth noticing? Saying no was not a rejection here: the sentence kept the request and only moved the time. The fear proved bigger than the real reaction.
+Saying no here was not a rejection: the sentence kept the need and only moved the time. The fear proved bigger than the real reaction, but this is not always so (see Réka).
 
 [kérdés] Which request could you receive by saying neither yes nor no, but naming a time or a condition?
 
-### Gábor, 45, restaurateur
+### Gábor, 56, restaurateur
 
 Gábor and his wife have been together for thirty-one years, and they have almost never argued. Gábor doesn't usually decide: the holiday, the furniture, the children's school were all his wife's ideas. In recent years, though, he has often been quiet, and irritable at work. One evening his wife says: "You never say what you want, and that is hard to bear."
 
@@ -180,7 +182,7 @@ The conversation continues:
 
 For the first time in years, Gábor puts a wish into words. His wife is surprised, and asks why it took thirty years.
 
-What is worth noticing? Compliant behaviour can be a burden for the other person too: the unspoken wish does not protect the relationship, it hides it.
+Compliant behaviour can be a burden on the other person too: the unspoken wish does not protect the relationship but hides it.
 
 [kérdés] What is the small wish that you haven't said for a long time to someone for whom you matter?
 
@@ -198,11 +200,27 @@ The neighbour, who visits her regularly, says:
 
 Edit is silent, then says: "I have to tell my daughter." At the weekend, in private, she says that she can take on two days a week, and something else will have to be found for the other days. Her daughter is taken aback, but replies: "I didn't even realise I was asking so much."
 
-What is worth noticing? Edit did not have to diminish her love, but state her limits. Her daughter's reaction was less difficult than Edit had expected.
+Edit did not have to diminish her love, only state its frame.
 
 [kérdés] For whose benefit are you giving up your own rest, without them even knowing it?
 
-**What do the three stories show together?** Noémi stated the deadline, Gábor the wish, Edit the limit. None of them became confrontational: each brought their own need into the relationship, and the other person showed more flexibility than they had expected.
+### Réka, 34, administrator
+
+For years Réka has always said yes to her sister: for moving house, babysitting, loans. When she says for the first time, "I can't help right now," her sister replies, hurt: "Is that all I'm worth to you?", and doesn't contact her for two weeks.
+
+[példa] Réka's new boundary did not bring instant relief: the other side took it badly and Réka's guilt grew. This is common when the surroundings are used to the old balance.
+
+She talks it over with her friend:
+
+> "What would you have said differently?"
+> "Maybe nothing. It just hurt."
+> "Maybe the no wasn't a mistake, but its effect is hard."
+
+After a week Réka writes a short message: "I love you, and I didn't say this against you. Call me when you feel like talking." Her sister doesn't answer right away. The situation is not resolved, but Réka did not take the no back.
+
+[kérdés] What would you do if your no were met with a hurt or cold response, and you still held to it?
+
+**What do the four stories show together?** Noémi put into words the deadline, Gábor the wish, Edit the frame, and Réka experienced that the price of a no is sometimes real. The other side is not flexible in every situation, and it is worth weighing this in advance.
 
 ## Communication examples
 
@@ -252,7 +270,7 @@ Each day write down about one thing what you yourself actually want (lunch, an a
 
 ## When is it worth asking for help?
 
-Adapting is not a problem in itself, and the Compliant Surrenderer mode is familiar to many people. A professional may come into question if the obedience exhausts you, saying no is almost impossible, and this harms your work, your health or your relationships, if anger or sadness grows lastingly, or if you fear that the other person will hurt you if you say no. In case of threat or violence, your safety comes first: turn to a trusted person or a professional. If you have thoughts of hurting yourself or of ending your life, call the Lelki Elsősegély Telefonszolgálat (116-123, Hungary), in immediate danger 112. If you are outside Hungary, call your local emergency number (112 in the EU). A psychotherapist working with schema therapy or another method can help with understanding the patterns and practising boundaries.
+Adapting is not a problem in itself, and the Compliant Surrender mode is familiar to many people. A professional may be worth considering if the compliance exhausts you, saying no is almost impossible and this harms your work, health or relationships, if anger or sadness keeps growing, or if you fear the other person will hurt you if you say no. In case of threats or violence your safety comes first: turn to a trusted person or a professional. With suicidal or self-harm thoughts, call the Emotional First Aid Telephone Service (116-123); in immediate danger, 112. A schema therapist or a psychotherapist of another method can help you understand the patterns and practise boundaries.
 
 ## References and limitations {d}
 

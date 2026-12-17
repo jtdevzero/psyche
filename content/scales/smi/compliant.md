@@ -5,7 +5,7 @@ instrument: smi
 tier: A
 status: mintafejezet
 review: nincs
-sources: [smi, mode, schema, gazzellini2024, wijk2018, butler2003, dryman2018, kuang2025, fritz1998, bornstein2012, peng2026, gross2003]
+sources: [smi, mode, schema, gazzellini2024, wijk2018, butler2003, dryman2018, kuang2025, fritz1998, bornstein2012]
 related: [ysq.sb, ysq.ss, ysq.as, ysq.ei, ysq.ab, ysq.su, smi.vuln, smi.angry, smi.detached, smi.punitive, smi.wise, smi.healthy]
 updated: 2026-12-15
 ---
@@ -26,15 +26,15 @@ updated: 2026-12-15
 
 Az Alávető (angolul Compliant Surrenderer) Young módlistájának egyik megküzdési állapota. Amit itt kitöltesz, annak magyar szövegét mi készítettük, és módonként mindössze öt mondatot tartalmaz. Lobbestael és munkatársai (2010) egészen más léptékű, 118 tételes változatot vizsgáltak 863 emberrel, így az ő mutatóik rád és erre a rövid változatra nem átvihetők. Tételenkénti fordításellenőrzés és összehasonlító adat nincs.
 
-A pontszám nem mutatja, miért engedsz. A „mások szükségletei fontosabbak” válasz mögött állhat nagylelkűség, félelem, megszokás, kulturális elvárás, anyagi függés vagy valóban veszélyes kapcsolat, és a kérdőív ezeket nem választja szét. Szorongást, depressziót vagy függő személyiségvonást sem mér, és arról sem tud, bántalmazó-e a kapcsolatod. Öt tételnél egyetlen válasz egész pontot mozdít az átlagon, így a 3,2 és 3,6 közötti különbségből ne olvass ki semmit.
+A pontszám nem mutatja, miért engedsz. A „mások szükségletei fontosabbak” válasz mögött állhat nagylelkűség, félelem, megszokás, kulturális elvárás, anyagi függés vagy valóban veszélyes kapcsolat, és a kérdőív ezeket nem választja szét. Szorongást, depressziót vagy függő személyiségvonást sem mér, és arról sem tud, bántalmazó-e a kapcsolatod. Öt tételnél egyetlen válasz egy lépése 0,2 pontot mozdít az átlagon, két-három tétel eltérése pedig már fél pontot is, így a 3,2 és 3,6 közötti különbségből ne olvass ki semmit.
 
-Az eredményt öt sávba soroljuk; a vágópontok a mi megállapodásaink, nem szakirodalmi küszöbök.
+Az eredményt öt sávba soroljuk; a vágópontok a mi megállapodásaink, nem szakirodalmi küszöbök. Az Alávető mód elméleti hátterét (Young módlistája, a séma- és módmodell) weboldalak írják le, ezeknek a tartalmát nem ellenőriztük forrásról forrásra.
 
 ## Hogyan működik {d}
 
-A modell szerint az Alávető mód a „behódolás” megküzdési válasz egyik formája: a három alapválasz (behódolás, elkerülés, túlkompenzálás) közül az, amikor elfogadod a belső vagy külső „parancsot”, ahelyett hogy kitérnél előle vagy ellentámadnál. Ez a három válasz az olasz Séma Megküzdési Kérdőív (Schema Coping Inventory) faktorszerkezetében is megjelent, 602 felnőtt mintáján megerősített háromdimenziós szerkezetként (Behódolás, Elkerülés, Túlkompenzálás).
+[modell] A modell szerint az Alávető mód a „behódolás” megküzdési válasz egyik formája: a három alapválasz (behódolás, elkerülés, túlkompenzálás) közül az, amikor elfogadod a belső vagy külső „parancsot”, ahelyett hogy kitérnél előle vagy ellentámadnál. Ez a három válasz az olasz Séma Megküzdési Kérdőív (Schema Coping Inventory) faktorszerkezetében is megjelent, 602 felnőtt mintáján megerősített háromdimenziós szerkezetként (Behódolás, Elkerülés, Túlkompenzálás).
 
-A kör így néz ki. Kiváltó helyzet: valaki kér, elvár vagy neheztel, és te érzed, hogy nemet mondhatnál. Gondolat: „ha nemet mondok, megharagszik, elhagy, megbánt.” Érzés: feszültség, félelem, bűntudat. Test: gyomorszorítás, mély, de rövid légvétel, mosoly, ami nem igazi, a váll előreesik. Viselkedés: igent mondasz, vagy hallgatsz, vagy másra hárítod a döntést. Rövid távú következmény: megkönnyebbülés, hálás tekintet, a feszültség csökken. Hosszú távú következmény: a kimondatlan igény felgyülemlik, a harag nyomot hagy, és a másik nem tudja, hol vannak a határaid.
+[magyarázat] A kör egy lehetséges leírás. Kiváltó helyzet: valaki kér, elvár vagy neheztel, és te érzed, hogy nemet mondhatnál. Gondolat: „ha nemet mondok, megharagszik, elhagy, megbánt.” Érzés: feszültség, félelem, bűntudat. Test: gyomorszorítás, mély, de rövid légvétel, mosoly, ami nem igazi, a váll előreesik. Viselkedés: igent mondasz, vagy hallgatsz, vagy másra hárítod a döntést. Rövid távú következmény: megkönnyebbülés, hálás tekintet, a feszültség csökken. Hosszú távú következmény: a kimondatlan igény felgyülemlik, a harag nyomot hagy, és a másik nem tudja, hol vannak a határaid.
 
 [kutatás] Butler és munkatársai 2003-ban két kísérletben ismeretlen nőpárokat kértek meg, hogy egy felkavaró témáról beszélgessenek. Akit arra utasítottak, hogy tartsa vissza az érzelmei kifejezését (expresszív szuppresszió), azzal a beszélgetés kevésbé volt gördülékeny, partnere vérnyomása megemelkedett, a beszélgetés pedig kisebb összhangot (rapport) és kevésbé szoros kapcsolatot eredményezett.
 
@@ -54,7 +54,7 @@ Az, hogy az engedékenységed honnan jön, öt kérdésből nem derül ki. Négy
 
 [magyarázat] A harmadik irány a hangoltság: aki fogékonyabb a másik arcára és hangulatára, korán finoman ráhangolódhat, és a kapcsolati összhangot többre tarthatja saját kényelmeténél. Ez erősség is lehet.
 
-[magyarázat] A negyedik a kultúra és a helyzet: egyes munkahelyeken, családokban vagy közösségekben az alkalmazkodás és a tisztelet az elvárt, főleg nőktől és fiatalabbaktól. Néha a szokást egy felnőttkori kapcsolat vagy munkahely alakítja ki.
+[magyarázat] A negyedik a kultúra és a helyzet: egyes munkahelyeken, családokban vagy közösségekben az alkalmazkodás és a tisztelet erősebb elvárás. Néha a szokást egy felnőttkori kapcsolat vagy munkahely alakítja ki.
 
 [kutatás] Van Wijk-Herbrink és munkatársai (2018) 699 serdülőt vizsgáltak 11 és 18 éves kor között. A kapcsolati elutasításhoz és szétválasztáshoz kötődő korai sémák és a viselkedési problémák kapcsolatát szerintük a megküzdési válaszok és a módok közvetítették. Keresztmetszeti vizsgálatról van szó, így az okokat nem dönti el.
 
@@ -70,7 +70,7 @@ Ezért az alapkérdés nem az, hogy „miért vagy ilyen engedékeny”, hanem a
 
 ## Hogyan hangzik az alkalmazkodás
 
-Az Alávető nyelve udvarias, kerüli az éles fogalmakat, és ritkán mondja ki az igényét. Tipikus fordulatai a „ahogy te szeretnéd”, „nekem mindegy”, „semmi gond”, „nem akarok sok vesződséget okozni”, és a gyakori bocsánatkérés olyan helyzetekben is, ahol nincs miért. Beszéd közben a hang gyakran felemelkedik a mondat végén, mintha kérdés volna.
+Az Alávető nyelve udvarias, kerüli az éles fogalmakat, és ritkán mondja ki az igényét. Tipikus fordulatai a „ahogy te szeretnéd”, „nekem mindegy”, „semmi gond”, „nem akarok sok vesződséget okozni”, és a gyakori bocsánatkérés olyan helyzetekben is, ahol nincs miért. Beszéd közben a hang néha felemelkedik a mondat végén, mintha kérdés volna.
 
 A testben a jelzés gyakran korábban érkezik, mint a szó: összeszoruló has, kapkodó légzés, merev arcizom, mosoly, amely nem ér fel a szemig. Érdemes megfigyelni, hogy melyik jelzés tűnik fel először. Az a pillanat az, amikor még van választásod.
 
@@ -92,7 +92,7 @@ Mindegyik mondat egy részigazságot nagyít fel. A „megsértődik” gyakran 
 
 A kör három változatban fordulhat. Behódolás: mindent megteszel, amit kérnek, és közben egyre fáradtabb vagy. Elkerülés: kitérsz a helyzetek elől, hogy ne kelljen nemet mondanod (nem veszed fel a telefont, nem mész el az összejövetelre), ami rövid távon könnyebbség, hosszabb távon bűntudat. Túlkompenzálás: a nemet mondás helyett váratlanul kemény „robbanás” következik, vagy hirtelen mindenkit lezársz, ami a környezetnek is zavaró.
 
-A fenntartás kulcsa a rövid távú jutalom: az azonnali feszültségcsökkenés megerősíti az igent. Közben a hosszú távú ár csak lassan látszik: kimerültség, szorgalmasan felhalmozott neheztelés, a saját igény elhalványulása.
+A fenntartás kulcsa a rövid távú jutalom: az azonnali feszültségcsökkenés megerősíti az igent. Közben a hosszú távú ár csak lassan látszik: kimerültség, egyre felgyűlő neheztelés, a saját igény elhalványulása.
 
 [kutatás] Kuang és munkatársai 2025-ben 2203 kínai egyetemista bevonásával validáltak egy 13 tételes „people-pleasing” (mindenkinek megfelelni akarás) kérdőívet, amely gondolati, viselkedési és érzelmi dimenziót mért. A magasabb megfelelési hajlam szignifikánsan alacsonyabb mentális jóléttel járt együtt.
 
@@ -112,7 +112,7 @@ A fenntartás kulcsa a rövid távú jutalom: az azonnali feszültségcsökkené
 
 **Barátság.** A baráti körben a békítő, mindenre kapható, soha nem panaszkodó szerep ismerős lehet. A barátság viszont a kölcsönösségből él, és a barátaid talán szívesen hallanák, mire van szükséged.
 
-**Egészség és test.** Az Alávető állapot az orvosi helyzetekben is megjelenik: nem kérdezel vissza, nem mondod el, ha valami nem világos, vagy nem jelzed, hogy fáj. Ez egészségügyi következményekkel is járhat.
+**Egészség és test.** Az Alávető állapot az orvosi helyzetekben is megjelenik: nem kérdezel vissza, nem mondod el, ha valami nem világos, vagy nem jelzed, hogy fáj. Ez az orvosi ellátásban nehézséget okozhat, mert fontos információ marad ki.
 
 ## Erősségek és vakfoltok
 
@@ -120,7 +120,7 @@ A fenntartás kulcsa a rövid távú jutalom: az azonnali feszültségcsökkené
 
 *Vakfoltok.* Aki szinte mindig enged, annak a környezet nem ismeri meg valódi énjét, és az ő igényeit nem tudja figyelembe venni. A felhalmozott harag előbb-utóbb megtalálja a kifejezési módját: fejfájásban, passzív ellenállásban, elhidegülésben, hirtelen kitörésben. A másik fél pedig megkaphatja azt az üzenetet, hogy neked nincsenek határaid, és ezt kihasználhatja.
 
-[kutatás] Bornstein 2012-es áttekintése szerint a nagyfokú függőségi vonások (interpersonális dependencia) magasabb testi betegségkockázattal, partneri és gyermekbántalmazással, valamint öngyilkossággal jártak együtt, és a működési zavar is nagyobb volt.
+[kutatás] Bornstein 2012-es áttekintése szerint a nagyfokú függőségi vonások (interpersonális dependencia) magasabb testi betegségkockázattal és öngyilkossági kockázattal jártak együtt, a működési zavar és az egészségügyi kiadások is nagyobbak voltak. Az áttekintés a másokat és a magát károsító viselkedést egyaránt vizsgálta; az absztrakt nem mondja meg, ki szenvedi el és ki követi el, ezért ezt a fejezet nem általánosítja.
 
 [magyarázat] Ez nem az Alávető mód vizsgálata, és a függőség nem azonos az alkalmazkodással. Annyit jelez, hogy a tartós önfeladás és a függőség kockázatokat hordozhat, ezért érdemes komolyan venni, ha a „kedvesség” már veszélyezteti a biztonságodat vagy az egészségedet.
 
@@ -136,7 +136,9 @@ A fenntartás kulcsa a rövid távú jutalom: az azonnali feszültségcsökkené
 
 **Alávető és Elszakadó védő.** Mindkettő elkerülést szolgál, de másképp: az Elszakadó védő eltávolítja magát a helyzettől vagy az érzéstől, az Alávető közel marad, és megfelel.
 
-**A pontszám és a bántalmazás.** Ha az engedelmességed mögött félelem áll valaki fenyegető vagy bántó viselkedése miatt, az nem személyiségi jellemző, és nem a te hibád. Ilyenkor a megfelelés védelem, és biztonságos segítség kell.
+**Kultúra és alkalmazkodás.** Közösségi kultúrákban (és sok családban) a másikra figyelés és az alkalmazkodás norma, nem az Alávető mód jele. Terhessé akkor válik, ha nem választod, ha kimerít, vagy ha a saját szükségleteidet sosem mondhatod ki. A skála ezt nem tudja szétválasztani.
+
+**A pontszám és a bántalmazás.** Ha az engedelmességed mögött félelem áll valaki fenyegető vagy bántó viselkedése miatt, az nem személyiségi jellemző, és nem a te hibád. Ilyenkor a megfelelés védelem, és a biztonság az első: ha a „nem” veszélyes lehet, ne gyakorold a határkijelölést egyedül, és ne azzal kezdd. Egyéni, bántalmazás-ismerő szakember vagy áldozatsegítő szolgálat segíthet biztonsági tervet készíteni; közvetlen veszélyben a 112, beszélgetésre a 116-123.
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -144,15 +146,15 @@ Az átlag 1 és 6 közé esik. A sávhatárokat (2, 3, 4 és 5 körül) a tájé
 
 **Nagyon alacsony és alacsony (3 alatt).** Az engedelmes alkalmazkodás nálad ritka. Jelezhet erős önrendelkezést és biztos határokat, de az is lehet, hogy a nehézség az ellenkező, merevebb oldalon van: nehezen engedsz akkor is, ha megérné. Az Alávető mód ráadásul olykor rejtve működik (a nemet mondás helyett halogatással vagy hallgatással), és ezt az öt tétel nem fogja meg.
 
-**Közepes (3–4).** Néha, bizonyos helyzetekben vagy emberekkel alkalmazkodsz többet a kelleténél. Itt érdemes azt megnézni, kinek a közelében fordul elő: főnöknél, partnernél, szülőnél?
+**Közepes (3,0–3,9).** Néha, bizonyos helyzetekben vagy emberekkel alkalmazkodsz többet a kelleténél. Itt érdemes azt megnézni, kinek a közelében fordul elő: főnöknél, partnernél, szülőnél?
 
-**Magas és nagyon magas (4 fölött).** Az engedelmes alkalmazkodás gyakran meghatározza az életedet, és a következményeit is ismerheted: fáradtságot, neheztelést, azt az érzést, hogy elvesztetted a hangodat. Ez nem hiba, hanem megtanult stratégia, amely egykor talán segített, és másképp is megtanulható. Ha az engedelmesség mögött félelem, fenyegetés vagy bántalmazás áll, ne maradj egyedül: keress szakembert, vagy hívd a 116-123-at, közvetlen veszélyben a 112-t.
+**Magas és nagyon magas (4,0-tól).** Az engedelmes alkalmazkodás gyakran meghatározza az életedet, és a következményeit is ismerheted: fáradtságot, neheztelést, azt az érzést, hogy elvesztetted a hangodat. Ez nem hiba, hanem megtanult stratégia, amely egykor talán segített, és másképp is megtanulható. Ha az engedelmesség mögött félelem, fenyegetés vagy bántalmazás áll, ne maradj egyedül: keress szakembert, vagy hívd a 116-123-at, közvetlen veszélyben a 112-t.
 
 A szám azt jelzi, milyen gyakori ez a minta, az értékedről nem mond semmit.
 
 ## Esetek
 
-Noémi, Gábor és Edit kitalált alakok. Az alávetés három eltérő arcát mutatják, a tiéd lehet, hogy egyikre sem hasonlít.
+Noémi, Gábor, Edit és Réka kitalált alakok. Az alávetés három eltérő arcát mutatják, a tiéd lehet, hogy egyikre sem hasonlít.
 
 ### Noémi, 27 éves, junior pénzügyi elemző
 
@@ -168,11 +170,11 @@ A csapat egy tapasztaltabb tagja megkérdezi:
 
 Noémi másnap kipróbálja. A vezető egy pillanatra elhallgat, aztán azt feleli: „Jó, akkor háromkor.” Noémi a nap további részében remeg a keze, de otthon először nem érez szorongást.
 
-Mit érdemes megfigyelni? A nemet mondás itt nem elutasítás volt: a mondat az igényt megtartotta, csak az időpontot tolta. A félelem nagyobbnak bizonyult, mint a valódi reakció.
+A nemet mondás itt nem elutasítás volt: a mondat az igényt megtartotta, csak az időpontot tolta. A félelem nagyobbnak bizonyult, mint a valódi reakció, de ez nem mindig így van (lásd Rékát).
 
 [kérdés] Melyik kérést tudnád úgy fogadni, hogy nem igent és nem nemet mondasz, hanem időpontot vagy feltételt?
 
-### Gábor, 45 éves, vendéglátós
+### Gábor, 56 éves, vendéglátós
 
 Gábor és a felesége harmincegy éve vannak együtt, és szinte soha nem vitatkoztak. Gábor nem szokott dönteni: nyaralás, bútor, a gyerekek iskolája mind a felesége ötlete. Az utóbbi években viszont gyakran hallgatag, és a munkahelyén ingerlékeny. Egy este a feleség szól: „Soha nem mondod meg, mit akarsz, és ezt nehéz vállalni.”
 
@@ -187,7 +189,7 @@ A beszélgetés folytatódik:
 
 Gábor először évek óta fogalmaz meg egy vágyat. A felesége meglepődik, és megkérdezi, miért kellett hozzá harminc év.
 
-Mit érdemes megfigyelni? Az alávető viselkedés a másiknak is teher lehet: a kimondatlan vágy nem megóvja, hanem eltakarja a kapcsolatot.
+Az alávető viselkedés a másiknak is teher lehet: a kimondatlan vágy nem megóvja, hanem eltakarja a kapcsolatot.
 
 [kérdés] Mi az a kis vágyad, amit régóta nem mondtál ki valakinek, akinek fontos vagy?
 
@@ -205,11 +207,27 @@ A szomszédasszony, aki rendszeresen átjön hozzá, mondja:
 
 Edit hallgat, aztán azt mondja: „Szólnom kell a lányomnak.” A hétvégén négyszemközt elmondja, hogy heti két napot tud vállalni, a többi napra mást kell keresni. A lánya megdöbben, de azt feleli: „Nem is gondoltam, hogy ennyit kérek.”
 
-Mit érdemes megfigyelni? Editnek nem a szeretetét kellett kisebbítenie, hanem a keretét kimondania. A lánya reakciója kevésbé volt nehéz, mint amire Edit számított.
+Editnek nem a szeretetét kellett kisebbítenie, hanem a keretét kimondania.
 
 [kérdés] Kinek a javára mondasz le a saját pihenésedről úgy, hogy ő ezt nem is tudja?
 
-**Mit mutat a három történet együtt?** Noémi a határidőt, Gábor a vágyat, Edit a keretet fogalmazta meg. Egyikük sem lett konfrontatív: mindenki a saját igényét hozta be a kapcsolatba, és a másik nagyobb rugalmasságot mutatott, mint amire számított.
+### Réka, 34 éves, adminisztrátor
+
+Réka a nővérének évek óta mindig igent mond: költözésnél, gyerekfelügyeletnél, pénzkölcsönnél. Amikor először azt mondja: „Most nem tudok segíteni”, a nővére sértetten válaszol: „Hát ennyit érek neked?”, és két hétig nem keresi.
+
+[példa] Réka új határa nem hozott azonnali megkönnyebbülést: a másik fél rosszul fogadta, és Réka bűntudata erősödött. Ez gyakori, amikor a környezet a régi egyensúlyhoz szokott.
+
+A barátnőjével átbeszélik:
+
+> „Mit mondtál volna másként?”
+> „Talán semmit. Csak rosszul esett.”
+> „Lehet, hogy a nem nem hiba volt, hanem a hatása nehéz.”
+
+Réka egy hét után egy rövid üzenetet ír: „Szeretlek, és ezt nem a te ellened mondtam. Hívj, ha lesz kedved beszélni.” A nővére nem válaszol azonnal. A helyzet nincs megoldva, de Réka nem vonta vissza a nemet.
+
+[kérdés] Mit tennél, ha a nemedre sértett vagy hideg válasz jönne, és mégis kitartanál mellette?
+
+**Mit mutat a négy történet együtt?** Noémi a határidőt, Gábor a vágyat, Edit a keretet fogalmazta meg, Réka pedig megtapasztalta, hogy a nem ára néha valós. Nem minden helyzetben rugalmas a másik fél, és ezt érdemes előre mérlegelni.
 
 ## Kommunikációs példák
 
@@ -259,10 +277,10 @@ Válassz egy alacsony tétű kérést (egy ismerős, egy bolti eladó, egy koll�
 
 ## Mikor érdemes segítséget kérni?
 
-Az alkalmazkodás önmagában nem probléma, és az Alávető mód sokaknak ismerős. Szakember akkor jöhet szóba, ha az engedelmesség kimerít, a nemet mondás szinte lehetetlen, és ez árt a munkádnak, az egészségednek vagy a kapcsolataidnak, ha a harag vagy a szomorúság tartósan erősödik, illetve ha attól tartasz, hogy a másik bánt, ha nemet mondasz. Fenyegetés vagy erőszak esetén a biztonságod az első: fordulj egy bizalmas emberhez vagy szakemberhez. Önsértő vagy életellenes gondolatnál hívd a Lelki Elsősegély Telefonszolgálatot (116-123), közvetlen veszélyben a 112-t. Sématerápiás vagy más módszerű pszichoterapeuta a minták megértésében és a határok gyakorlásában segíthet.
+Az alkalmazkodás önmagában nem probléma, és az Alávető mód sokaknak ismerős. Szakember akkor jöhet szóba, ha az engedelmesség kimerít, a nemet mondás szinte lehetetlen, és ez árt a munkádnak, az egészségednek vagy a kapcsolataidnak, ha a harag vagy a szomorúság tartósan erősödik, illetve ha attól tartasz, hogy a másik bánt, ha nemet mondasz. Fenyegetés vagy erőszak esetén a biztonságod az első: fordulj egy bizalmas emberhez vagy szakemberhez. Öngyilkossági vagy önsértő gondolatnál hívd a Lelki Elsősegély Telefonszolgálatot (116-123), közvetlen veszélyben a 112-t. Sématerápiás vagy más módszerű pszichoterapeuta a minták megértésében és a határok gyakorlásában segíthet.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet PubMedben ellenőrzött források absztraktjaira támaszkodik. A módok általános vizsgálata: Lobbestael és mtsai (2010). A megküzdési válaszok szerkezete: Gazzellini és mtsai (2024), van Wijk-Herbrink és mtsai (2018). Az érzelmek visszatartásának társas következményei: Butler és mtsai (2003), Dryman és Heimberg (2018). A megfelelési hajlam: Kuang és mtsai (2025). Az önfeladás és a gondoskodás különbsége: Fritz és Helgeson (1998). A függőségi vonások kockázatai: Bornstein (2012). Csoportszintű, többnyire kérdőíves vagy kísérleti eredmények, amelyek az okok irányáról nem döntenek; zömük nem magát az Alávető módot, hanem rokon jelenségeket vizsgált.
+[kutatás] A fejezet empirikus állításai PubMedben ellenőrzött források absztraktjaira támaszkodnak; a mód- és sémamodell leírása weboldalakon alapul, azokat nem ellenőriztük. A módok általános vizsgálata: Lobbestael és mtsai (2010). A megküzdési válaszok szerkezete: Gazzellini és mtsai (2024), van Wijk-Herbrink és mtsai (2018). Az érzelmek visszatartásának társas következményei: Butler és mtsai (2003), Dryman és Heimberg (2018). A megfelelési hajlam: Kuang és mtsai (2025). Az önfeladás és a gondoskodás különbsége: Fritz és Helgeson (1998). A függőségi vonások kockázatai: Bornstein (2012). Csoportszintű, többnyire kérdőíves vagy kísérleti eredmények, amelyek az okok irányáról nem döntenek; zömük nem magát az Alávető módot, hanem rokon jelenségeket vizsgált.
 
 Korlátok: az öttételes magyar változat nem validált, normaadat nincs hozzá, a sávokat a felület állapította meg. A módok elméleti leírások, nem diagnózisok, és semmit nem állítanak arról, mi történt veled gyerekkorodban. Szakmai lektorálás még nem történt. Ha az engedelmességed mögött félelem áll, vagy önsértő gondolataid vannak, keresd a háziorvosodat vagy egy pszichológust; a Lelki Elsősegély Telefonszolgálat (116-123) éjjel-nappal elérhető, közvetlen veszélyben a 112.

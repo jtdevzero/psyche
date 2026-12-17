@@ -2,6 +2,15 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.68 – Lektori javítások (04. csomag)
+
+- Kilenc fejezet átdolgozva a lektori jelentés alapján: apo.R, ders.impulse, gott.strength, kotodes.anx, nsss.EGO, pvq.ho_CO, smi.compliant, uwes.AB, who5.total.
+- Forrásokhoz kötött állítások ellenőrizve és szükség szerint szűkítve (Beyens, Fehr, Christian, Schmeichel, Dozier–Kobak, Mazzetti, Bakker–Xanthopoulou, Bornstein, Nguyen, Štulhofer, McElroy); a nem ellenőrizhető WHO-5 küszöbök kikerültek.
+- Biztonsági keretek: erőszak és kontroll mellett nem párterápia, hanem egyéni, bántalmazás-ismerő szakember (116-123, 112); ellenőrizetlen telefonszám nincs.
+- Új szakaszok és eseteket bővítő szövegek (kotodes.anx három új szakasz, smi.compliant új eset, tételenkénti magyarázatok); kötődési forrásból `luyten2024`, a smi-ből `peng2026`, `gross2003` kikerült a hivatkozások közül.
+- Pontozás nem változott. Generált fájlok újragenerálva: audit, trend, service worker, fejezetindex (264 fejezet, en 264, de 264).
+- Nyitott: a nem szerkezeti en/de szövegváltozások fordítása elmaradt a módosult fejezeteknél.
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

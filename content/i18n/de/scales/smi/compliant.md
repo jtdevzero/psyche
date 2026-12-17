@@ -25,9 +25,9 @@ Das Ergebnis ordnen wir fünf Bereichen zu; die Schnittpunkte sind unsere eigene
 
 ## Wie es funktioniert {d}
 
-Nach dem Modell ist der Modus des Unterwürfigen eine Form der Bewältigungsreaktion „Unterwerfung“: Von den drei Grundreaktionen (Unterwerfung, Vermeidung, Überkompensation) ist es die, bei der du den inneren oder äußeren „Befehl“ annimmst, statt ihm auszuweichen oder zurückzuschlagen. Diese drei Reaktionen zeigten sich auch in der Faktorenstruktur des italienischen Schema Coping Inventory, als dreidimensionale Struktur, die an einer Stichprobe von 602 Erwachsenen bestätigt wurde (Unterwerfung, Vermeidung, Überkompensation).
+[modell] Nach dem Modell ist der Modus des unterwürfigen Gehorsams eine Form der Bewältigungsreaktion „Unterwerfung“: Von den drei Grundreaktionen (Unterwerfung, Vermeidung, Überkompensation) ist es die, bei der du den inneren oder äußeren „Befehl“ annimmst, statt ihm auszuweichen oder zurückzuschlagen. Diese drei Reaktionen zeigten sich auch in der Faktorenstruktur des italienischen Schema Coping Inventory, bestätigt als dreidimensionale Struktur (Unterwerfung, Vermeidung, Überkompensation) an einer Stichprobe von 602 Erwachsenen.
 
-Der Kreislauf sieht so aus. Auslösende Situation: Jemand bittet, erwartet oder ist gekränkt, und du spürst, dass du Nein sagen könntest. Gedanke: „Wenn ich Nein sage, wird er wütend, verlässt mich, verletzt mich.“ Gefühl: Anspannung, Angst, Schuld. Körper: zusammengezogener Magen, ein tiefer, aber kurzer Atemzug, ein Lächeln, das nicht echt ist, nach vorn fallende Schultern. Verhalten: Du sagst Ja oder schweigst oder schiebst die Entscheidung auf jemand anderen. Kurzfristige Folge: Erleichterung, ein dankbarer Blick, die Anspannung lässt nach. Langfristige Folge: Das unausgesprochene Bedürfnis staut sich an, die Wut hinterlässt Spuren, und der andere weiß nicht, wo deine Grenzen liegen.
+[magyarázat] Der Kreislauf ist eine mögliche Beschreibung. Auslöser: Jemand bittet, erwartet oder ist gekränkt, und du spürst, dass du Nein sagen könntest. Gedanke: „Wenn ich Nein sage, wird er wütend, verlässt mich, verletzt mich.“ Gefühl: Anspannung, Angst, Schuld. Körper: Magendruck, ein tiefer, aber kurzer Atemzug, ein unechtes Lächeln, die Schultern sinken nach vorn. Verhalten: Du sagst Ja, schweigst oder schiebst die Entscheidung auf jemand anderen. Kurzfristige Folge: Erleichterung, ein dankbarer Blick, die Anspannung lässt nach. Langfristige Folge: Das unausgesprochene Bedürfnis staut sich an, der Ärger hinterlässt Spuren, und der andere weiß nicht, wo deine Grenzen liegen.
 
 [kutatás] Butler und Kollegen baten 2003 in zwei Experimenten Paare einander unbekannter Frauen, über ein aufwühlendes Thema zu sprechen. Mit derjenigen, die angewiesen worden war, den Ausdruck ihrer Gefühle zurückzuhalten (expressive Suppression), verlief das Gespräch weniger flüssig, der Blutdruck ihrer Partnerin stieg, und das Gespräch führte zu weniger Rapport (Einklang) und einer weniger engen Beziehung.
 
@@ -129,7 +129,9 @@ Der Schlüssel zur Aufrechterhaltung ist die kurzfristige Belohnung: Die soforti
 
 **Unterwürfiger und Distanzierter Beschützer.** Beide dienen der Vermeidung, aber auf unterschiedliche Weise: Der Distanzierte Beschützer entfernt sich aus der Situation oder dem Gefühl, der Unterwürfige bleibt nah und passt sich an.
 
-**Der Wert und Misshandlung.** Wenn hinter deinem Gehorsam Angst steht wegen des bedrohlichen oder verletzenden Verhaltens von jemandem, ist das kein Persönlichkeitsmerkmal und nicht deine Schuld. Dann ist die Anpassung ein Schutz, und es braucht sichere Hilfe.
+**Kultur und Anpassung.** In gemeinschaftsorientierten Kulturen (und in vielen Familien) sind Rücksicht und Anpassung die Norm, kein Zeichen des Modus des unterwürfigen Gehorsams. Zur Last werden sie, wenn du sie nicht wählst, wenn sie dich erschöpfen oder wenn du deine eigenen Bedürfnisse nie aussprechen darfst. Die Skala kann das nicht trennen.
+
+**Der Wert und Misshandlung.** Wenn hinter deinem Gehorsam Angst vor dem bedrohlichen oder verletzenden Verhalten eines anderen steht, ist das kein Persönlichkeitsmerkmal und nicht deine Schuld. Dann ist Anpassung Schutz, und die Sicherheit geht vor: Wenn ein „Nein“ gefährlich sein kann, übe das Grenzensetzen nicht allein und fange nicht damit an. Eine einzeln arbeitende, mit Gewalt vertraute Fachperson oder ein Opferhilfedienst kann helfen, einen Sicherheitsplan zu machen; bei unmittelbarer Gefahr die 112, für ein Gespräch die 116-123.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
@@ -145,7 +147,7 @@ Die Zahl zeigt, wie häufig dieses Muster ist; über deinen Wert sagt sie nichts
 
 ## Fälle
 
-Noémi, Gábor und Edit sind erfundene Figuren. Sie zeigen drei verschiedene Gesichter der Unterwürfigkeit; deines ähnelt vielleicht keinem davon.
+Noémi, Gábor, Edit und Réka sind erfundene Figuren. Sie zeigen drei verschiedene Gesichter der Unterwerfung; deines ähnelt vielleicht keinem davon.
 
 ### Noémi, 27, Junior-Finanzanalystin
 
@@ -161,11 +163,11 @@ Ein erfahreneres Teammitglied fragt:
 
 Am nächsten Tag probiert Noémi es aus. Der Leiter schweigt einen Moment, dann antwortet er: „Gut, dann um drei.“ Noémis Hände zittern den Rest des Tages, aber zu Hause spürt sie zum ersten Mal keine Angst.
 
-Was lohnt sich zu beobachten? Das Neinsagen war hier keine Ablehnung: Der Satz behielt die Bitte bei und verschob nur den Zeitpunkt. Die Angst erwies sich als größer als die tatsächliche Reaktion.
+Das Neinsagen war hier keine Zurückweisung: Der Satz behielt das Anliegen und verschob nur den Termin. Die Angst erwies sich als größer als die tatsächliche Reaktion, aber das ist nicht immer so (siehe Réka).
 
 [kérdés] Welche Bitte könntest du so annehmen, dass du weder Ja noch Nein sagst, sondern einen Zeitpunkt oder eine Bedingung nennst?
 
-### Gábor, 45, Gastronom
+### Gábor, 56, Gastronom
 
 Gábor und seine Frau sind seit einunddreißig Jahren zusammen und haben sich fast nie gestritten. Gábor entscheidet normalerweise nicht: Urlaub, Möbel, die Schule der Kinder waren alles Ideen seiner Frau. In den letzten Jahren ist er jedoch oft schweigsam und bei der Arbeit gereizt. Eines Abends sagt seine Frau: „Du sagst nie, was du willst, und das ist schwer zu tragen.“
 
@@ -180,7 +182,7 @@ Das Gespräch geht weiter:
 
 Zum ersten Mal seit Jahren formuliert Gábor einen Wunsch. Seine Frau ist überrascht und fragt, warum es dafür dreißig Jahre brauchte.
 
-Was lohnt sich zu beobachten? Unterwürfiges Verhalten kann auch für den anderen eine Last sein: Der unausgesprochene Wunsch schützt die Beziehung nicht, er verdeckt sie.
+Unterwürfiges Verhalten kann auch für den anderen eine Last sein: Der unausgesprochene Wunsch schützt die Beziehung nicht, sondern verdeckt sie.
 
 [kérdés] Welchen kleinen Wunsch hast du seit langem nicht ausgesprochen, gegenüber jemandem, dem du wichtig bist?
 
@@ -198,11 +200,27 @@ Die Nachbarin, die regelmäßig vorbeikommt, sagt:
 
 Edit schweigt, dann sagt sie: „Ich muss es meiner Tochter sagen.“ Am Wochenende sagt sie ihr unter vier Augen, dass sie zwei Tage in der Woche übernehmen kann und für die übrigen Tage etwas anderes gefunden werden muss. Ihre Tochter ist bestürzt, antwortet aber: „Ich habe gar nicht gedacht, dass ich so viel verlange.“
 
-Was lohnt sich zu beobachten? Edit musste nicht ihre Liebe kleiner machen, sondern ihren Rahmen aussprechen. Die Reaktion ihrer Tochter war weniger schwierig, als Edit erwartet hatte.
+Edit musste ihre Liebe nicht kleiner machen, sondern ihren Rahmen aussprechen.
 
 [kérdés] Zugunsten von wem verzichtest du auf deine eigene Ruhe, ohne dass er oder sie es überhaupt weiß?
 
-**Was zeigen die drei Geschichten zusammen?** Noémi formulierte die Frist, Gábor den Wunsch, Edit den Rahmen. Keiner von ihnen wurde konfrontativ: Alle brachten ihr eigenes Bedürfnis in die Beziehung ein, und der andere zeigte mehr Flexibilität, als sie erwartet hatten.
+### Réka, 34, Sachbearbeiterin
+
+Réka sagt ihrer Schwester seit Jahren immer Ja: beim Umzug, bei der Kinderbetreuung, bei Geldleihen. Als sie zum ersten Mal sagt: „Jetzt kann ich nicht helfen“, antwortet die Schwester gekränkt: „So viel bin ich dir wert?“ und meldet sich zwei Wochen nicht.
+
+[példa] Rékas neue Grenze brachte keine sofortige Erleichterung: Die andere Seite nahm sie schlecht auf, und Rékas Schuldgefühl wuchs. Das ist häufig, wenn das Umfeld an das alte Gleichgewicht gewöhnt ist.
+
+Mit ihrer Freundin bespricht sie es:
+
+> „Was hättest du anders gesagt?“
+> „Vielleicht nichts. Es hat nur wehgetan.“
+> „Vielleicht war das Nein kein Fehler, sondern seine Wirkung ist schwer.“
+
+Nach einer Woche schreibt Réka eine kurze Nachricht: „Ich hab dich lieb, und ich habe das nicht gegen dich gesagt. Ruf mich an, wenn du reden magst.“ Ihre Schwester antwortet nicht sofort. Die Lage ist nicht gelöst, aber Réka hat das Nein nicht zurückgenommen.
+
+[kérdés] Was würdest du tun, wenn auf dein Nein eine gekränkte oder kalte Antwort käme und du trotzdem dabei bliebst?
+
+**Was zeigen die vier Geschichten zusammen?** Noémi formulierte die Frist, Gábor den Wunsch, Edit den Rahmen, und Réka erlebte, dass der Preis eines Neins manchmal real ist. Nicht in jeder Situation ist die andere Seite flexibel, und das lohnt sich vorher abzuwägen.
 
 ## Beispiele für die Kommunikation
 
@@ -252,7 +270,7 @@ Schreibe täglich zu einer Sache auf, was du selbst tatsächlich möchtest (Mitt
 
 ## Wann ist es sinnvoll, Hilfe zu suchen?
 
-Anpassung ist an sich kein Problem, und der Modus des Unterwürfigen ist vielen vertraut. Eine Fachperson kommt in Frage, wenn der Gehorsam dich erschöpft, das Neinsagen fast unmöglich ist und das deiner Arbeit, deiner Gesundheit oder deinen Beziehungen schadet, wenn Wut oder Traurigkeit anhaltend zunehmen oder wenn du fürchtest, dass der andere dir wehtut, wenn du Nein sagst. Bei Drohung oder Gewalt geht deine Sicherheit vor: Wende dich an eine vertraute Person oder eine Fachperson. Bei Gedanken, dir selbst wehzutun oder dein Leben zu beenden, ruf den Lelki Elsősegély Telefonszolgálat (116-123, Ungarn) an, bei unmittelbarer Gefahr die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU). Eine Psychotherapeutin oder ein Psychotherapeut mit schematherapeutischer oder anderer Methode kann beim Verstehen der Muster und beim Üben von Grenzen helfen.
+Anpassung ist an sich kein Problem, und der Modus des unterwürfigen Gehorsams ist vielen vertraut. Eine Fachperson kann infrage kommen, wenn der Gehorsam erschöpft, das Neinsagen fast unmöglich ist und das deiner Arbeit, Gesundheit oder deinen Beziehungen schadet, wenn Wut oder Traurigkeit anhaltend zunehmen oder wenn du fürchtest, dass dich der andere verletzt, wenn du Nein sagst. Bei Drohung oder Gewalt geht deine Sicherheit vor: Wende dich an eine vertraute Person oder eine Fachperson. Bei Suizid- oder Selbstverletzungsgedanken ruf den Telefondienst für seelische Erste Hilfe (116-123) an, bei unmittelbarer Gefahr die 112. Eine Schematherapeutin oder ein Psychotherapeut anderer Methode kann beim Verstehen der Muster und beim Üben von Grenzen helfen.
 
 ## Literatur und Grenzen {d}
 

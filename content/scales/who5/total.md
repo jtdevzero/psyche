@@ -26,7 +26,9 @@ A kérdőív öt pozitív megfogalmazású állításból áll: „Jókedvű és
 
 Topp és munkatársai 213 közlemény áttekintése szerint a WHO-5 az egyik legszélesebb körben használt kérdőív a szubjektív pszichológiai jóllét mérésére, harmincnál több nyelvre lefordították, és a szerzők szerint a depresszió szűrőeszközeként és kezelési kimenetként is megfelelő érvényességgel használható.
 
-Betegséget nem állapít meg, az okot nem keresi, és orvosi vagy pszichológiai vizsgálatot nem pótol. Azt sem mondja meg, mennyire vagy „boldog”: két hét jókedvét, nyugalmát és energiáját összegzi. A magyar változat validálását nem találtam, helyi fordítás.
+Betegséget nem állapít meg, az okot nem keresi, és orvosi vagy pszichológiai vizsgálatot nem pótol. Azt sem mondja meg, mennyire vagy „boldog”: két hét jókedvét, nyugalmát és energiáját összegzi. A magyar változat validálásáról nincs ismert közlemény, helyi fordítás.
+
+Az öt tétel egyenként: a jókedv és vidámság; a nyugalom és ellazultság; az aktivitás és energia; a kipihenten ébredés; és az, hogy a napjaid tele voltak-e érdeklődésedet felkeltő dolgokkal. Ha csak egy tétel alacsony (például a kipihentség), az inkább egy konkrét területre (alvás, terhelés) mutat, nem általános rossz közérzetre. Ha mind az öt alacsony, a kép tágabb, és érdemes mélyebben megnézni, mi billent meg.
 
 ## Hogyan működik {d}
 
@@ -88,7 +90,7 @@ Az érték ott esik, ahol az alvás, a terhelés vagy a kapcsolatok megbillennek
 
 **Jóllét és lehangoltság.** A WHO-5 a pozitív oldalt méri, a PHQ-9 a tüneteket. Az alacsony WHO-5 mellett érdemes lehet a PHQ-9-et is kitölteni (Topp és mtsai szerint a WHO-5 szűrési célra is használatos, de nem helyettesíti a vizsgálatot).
 
-**Jóllét és stressz.** A PSS azt kérdezi, mennyire élted meg túlterheltnek az életed; a WHO-5 azt, hogy közben milyen volt a közérzeted (Cohen és mtsai, 1983; pss.H).
+**Jóllét és stressz.** A PSS azt kérdezi, mennyire élted meg túlterheltnek az életed az elmúlt egy hónapban; a WHO-5 az elmúlt két hétre vonatkozik, és azt, hogy közben milyen volt a közérzeted (Cohen és mtsai, 1983; pss.H).
 
 **Jóllét és kiégés.** A CBI a kimerültségre és a munkához kötött kimerülésre kérdez (cbi.P, cbi.W). A WHO-5 szélesebb, de kevésbé specifikus.
 
@@ -98,9 +100,9 @@ Az érték ott esik, ahol az alvás, a terhelés vagy a kapcsolatok megbillennek
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A felület négy sávot használ (0–100 skálán): 28 és alatta nagyon alacsony, 29–48 alacsony, 49–72 közepes, 73 fölött jó közérzet. A szakirodalomban javasolt szűrési értékek is léteznek, de ezek forrással nem ellenőrzöttek, és magyar normaadat sem áll mögöttük, ezért a sávok csak tájékozódásra valók. Nem diagnózis.
+A felület négy sávot használ (0–100 skálán): 28 és alatta nagyon alacsony, 29–48 alacsony, 49–72 közepes, 73 fölött jó közérzet. Topp és mtsai áttekintésének absztraktja szerint a WHO-5 érzékeny és specifikus depresszió-szűrőeszköz, de a konkrét határértékeket (az alkalmazás a 28 és az 50 pontot használja jelzésre) az absztrakt nem közli, ezért ezeket a fejezet nem tudja forrásból megerősíteni. A helyi fordítás nem validált, és magyar normaadat sem áll a sávok mögött, ezért a sávok csak tájékozódásra valók. Nem diagnózis.
 
-**Nagyon alacsony (28 és alatta).** Az elmúlt két hétben alig volt jókedved, nyugalmad vagy energiád. Ez nem azt jelenti, hogy beteg vagy, de azt igen, hogy érdemes segítséget kérni: egy háziorvossal, pszichológussal vagy egy bizalmas emberrel is beszélhetsz. Kérdezz rá a PHQ-9-re is, és ne maradj egyedül ezzel.
+**Nagyon alacsony (28 és alatta).** Az elmúlt két hétben alig volt jókedved, nyugalmad vagy energiád. Ez nem azt jelenti, hogy beteg vagy, de azt igen, hogy érdemes segítséget kérni: egy háziorvossal, pszichológussal vagy egy bizalmas emberrel is beszélhetsz. Töltsd ki a PHQ-9-et is, és ne maradj egyedül ezzel.
 
 **Alacsony (29–48).** A közérzeted tartósan elmarad attól, amit szeretnél. Ez gyakori nehéz időszakban. Nézd meg, melyik réteg billent meg (alvás, terhelés, kapcsolatok), és tarts egy kis lépést. Ha két-három hét múlva sem javul, keress szakembert.
 
@@ -114,7 +116,7 @@ A szereplők kitaláltak; a történeteik csak példák.
 
 ### Lilla, 36 éves, kétgyerekes anya, otthon dolgozik
 
-Lilla azt mondja, hogy jól van, csak fáradt. A WHO-5 értéke 32. A reggel az első tételnél látja meg, hogy már hetek óta nem ébred kipihenten, és hogy az utolsó „érdekes” napja régen volt.
+Lilla azt mondja, hogy jól van, csak fáradt. A WHO-5 értéke 32. A kipihentség tételénél látja meg, hogy már hetek óta nem ébred kipihenten, és hogy az utolsó „érdekes” napja régen volt.
 
 [példa] Lillánál az alvás és a gondozás terhe összeadódott. A „fáradt vagyok” mögött az öröm is eltűnt.
 
@@ -126,15 +128,15 @@ A férje kérdezi:
 
 Lilla szombaton két órát alszik, majd kimegy a folyópartra. Három hét múlva az energia tétel egy fokkal magasabb.
 
-Mit érdemes észrevenni? A kicsi, de tervezett pihenés elindította a fordulatot.
+A kicsi, de tervezett pihenés elindította a fordulatot.
 
 [kérdés] Mire fordítanád most azt a két órát, ami csak a tiéd?
 
 ### Ákos, 45 éves, éttermi szakács
 
-Ákos értéke 14. Úgy érzi, semmi sem érdekli, és az utóbbi hetekben reggelente alig tud felkelni. Két éve elvesztette az apját, azóta „csak megy az élet”. Úgy gondolja, hogy ha összeszedi magát, rendbe jön.
+Ákos értéke 12. Úgy érzi, semmi sem érdekli, és az utóbbi hetekben reggelente alig tud felkelni. Két éve elvesztette az apját, azóta „csak megy az élet”. Úgy gondolja, hogy ha összeszedi magát, rendbe jön.
 
-[példa] Ákosnál a nagyon alacsony érték mellett lehangoltság is gyanítható; a „összeszedem magam” gondolat itt nem elég.
+[példa] Ákosnál a nagyon alacsony érték mellett érdemes megnézni, nincs-e mögötte lehangoltság; az „összeszedem magam” gondolat itt nem elég.
 
 A háziorvosa mondja:
 
@@ -144,7 +146,7 @@ A háziorvosa mondja:
 
 Ákos időpontot kap pszichológushoz. Az első beszélgetés után azt mondja: „Jó, hogy valaki végre megkérdezte.”
 
-Mi látszik ebből? Az alacsony érték a segítségkérés jelzése volt, nem a gyengeségé.
+Az alacsony érték a segítségkérés jelzése volt, nem a gyengeségé.
 
 [kérdés] Kinek mondanád el, hogy az utóbbi időben semmi nem vonz?
 
@@ -158,11 +160,11 @@ A kórustársa kérdezi:
 
 > „Hogy vagy, igazán?”
 > „Sokat sírok este, de napközben jó.”
-> „Ez rendben van. Eljössz kedden?”
+> „Ez érthető. Eljössz kedden?”
 
-Katalin úgy dönt, hogy két hetente beszélget a gyászcsoportban is.
+Katalin úgy dönt, hogy két hetente beszélget a gyászcsoportban is. A gyász természetes ingadozása nem betegség, de ha hónapok múlva sem enyhül, a napokat tartósan elnyeli, vagy erősödik a magány, érdemes szakemberrel is beszélni.
 
-Mi látszik ebből? A kapcsolat és a beszélgetés megtartotta a jóllétét a veszteség ellenére.
+A kapcsolat és a beszélgetés segíthetett megtartani a jóllétét a veszteség ellenére.
 
 [kérdés] Kik azok, akik mellett a legkevésbé kell magyarázkodnod, hogy hogy vagy?
 
@@ -215,8 +217,8 @@ Ha az eredményed alacsony, és két-három hét után sem emelkedik, ha elvesze
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A PubMed absztrakttal ellenőrzött munkák: Topp és mtsai (2015) a WHO-5 áttekintésére, Nguyen és mtsai (2024) a magyar lakossági adatokra. A PHQ-9-hez, a PSS-hez és a reziliencia fogalmához saját, már meglévő forrásainkra hivatkozom.
+[kutatás] A PubMed absztrakttal ellenőrzött munkák: Topp és mtsai (2015) a WHO-5 áttekintésére, Nguyen és mtsai (2024) a magyar lakossági adatokra. A PHQ-9-hez, a PSS-hez és a reziliencia fogalmához a forrásjegyzék meglévő forrásaira támaszkodunk.
 
-[magyarázat] A vizsgálatok csoportszintűek, a magyar minta online, és nem mondják meg, nálad mi okozza a közérzetet. Az öt tétel nem látja a háttérben álló betegséget vagy élethelyzetet.
+[magyarázat] Ismételt méréskor a pontszám természetes módon ingadozik; egy-két tétel eltérése már jelentős pontváltozást adhat (egy tétel 4 pontot), ezért kis különbségekből ne olvass ki változást. Hogy hány pont számít valódi javulásnak, azt ez a fejezet forrásból nem tudja megmondani. A vizsgálatok csoportszintűek, a magyar minta online, és nem mondják meg, nálad mi okozza a közérzetet. Az öt tétel nem látja a háttérben álló betegséget vagy élethelyzetet.
 
-Öt állítás, helyben fordítva; magyar vizsgálatot nem találtam hozzá. A négy sáv az oldal saját segédlete, nem szakmai küszöb. Szakmai lektor még nem olvasta. Az eredmény nem diagnózis, nem jóslat, és vizsgálatot nem helyettesít.
+Öt állítás, helyben fordítva; magyar vizsgálatról nincs ismert közlemény. A négy sáv az oldal saját segédlete, nem szakmai küszöb. Szakmai lektor még nem olvasta. Az eredmény nem diagnózis, nem jóslat, és vizsgálatot nem helyettesít.
