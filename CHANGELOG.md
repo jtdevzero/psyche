@@ -2,6 +2,16 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.68 – Lektori javítások (26. csomag)
+
+- Nyolc fejezet átdolgozva a lektori jelentés alapján: `brs.total`, `gott.cont`, `ips.total`, `maia2.trusting`, `pvq.CO`, `scs.total`, `tki.acc`, `via.prudence`. Javítva: forrás nélküli ténymondatok (jelölt rétegre vagy feltételes módra cserélve), első személyű megfogalmazások, pontatlan számok és minták az absztraktok alapján (PubMed), a kérdőívfájl és a fejezet közti eltérések.
+- Bővítés: a megvetést kapó fél nézőpontja és erőszak elleni segítség (gott), irracionális késleltetés, időmotivációs elmélet, ADHD/depresszió elhatárolás (ips), interocepció, krónikus állapotok, földelés (maia2), életkor/kultúra, veszélyes alkalmazkodás (pvq), backdraft, példaprofil (scs), biztonságos határkijelölés, magas alkalmazkodás+elkerülés (tki), döntési stílusok, önálló segítségkérési szakasz (via), Bonanno-pályák és gyász (brs).
+- Források: új `steel2010`, `braun2024`, `schwartz2002`; a `positive` címke szerzővel; 28 forráshoz `claimCheck` (PubMed-absztrakt).
+- `content/special.mjs`: a MAIA-2 testbizalom leírásából kikerült a forrás nélküli traumaállítás (pontozás nem változott).
+- en/de: az új és átjelölt blokkok (szerkezet) gépi fordítással kerültek be mind a nyolc fejezetben; a módosított meglévő bekezdések fordítása a magyar szöveghez képest elavult (brs, gott, ips, maia2, pvq, scs, tki, via: en és de). Gépi fordítás, anyanyelvi átnézés nélkül.
+- Mérés: `scs.total` közös szövege 9,3% (a bővítés 10,3%-ra emelte, a szakirodalmi és példaszakaszok átfogalmazása után lett 10% alatt); az oldal közös szövege 7,7%.
+- Nem ellenőrizhető: hazai párkapcsolati erőszak elleni segélyvonal száma (nincs elérhető forrás, a szöveg nem közöl számot); a BRS-sávhatárok forrása; Steel 2010 absztrakt; Bonanno négy pályája (csak a teljes szövegben).
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

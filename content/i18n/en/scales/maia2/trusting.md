@@ -15,6 +15,8 @@ title: Body trust (MAIA-2)
 
 ## What the scale measures, and what it doesn't {d}
 
+Interoception is the sensing and interpretation of the body's internal signals (heartbeat, breathing, hunger, tension, pain); interoceptive awareness is the consciously accessible part of it that can be measured with a questionnaire (Mehling et al., 2018). The MAIA-2 measures it in 8 areas with 37 items: for example noticing signals, directing attention, emotional awareness, self-regulation, body listening and body trusting. Here only the three items of body trusting appear; the other areas are covered in separate chapters (see the related chapters).
+
 The three items cover three levels: the feeling of being at home, safety, and faith in your sensations. The structure is not reversed; a higher average means more trust. The area is short, so a single answer moves the average a lot.
 
 It doesn't show why you trust or don't trust. Someone who is distant from their body because of illness, pain, injury or body image difficulties can get just as low an average as someone for whom an old experience is the reason. The average only indicates a situation, not a cause.
@@ -73,7 +75,7 @@ It can be especially hard after illness, a doctor's visit, the mirror, a bath, a
 
 **Relationship:** closeness and intimacy also depend on body trust.
 
-**Family:** as a parent, your own sense of bodily safety also teaches your child how to relate to the body.
+[modell] **Family:** as a parent, your own sense of bodily safety also teaches your child how to relate to the body.
 
 **Work:** during desk work, exhaustion or physical strain, relying on your body's signals may reduce burnout.
 
@@ -104,6 +106,8 @@ It can be especially hard after illness, a doctor's visit, the mirror, a bath, a
 **Body trust and worry.** Someone who worries about sensations will differ in the "not-worrying" area.
 
 ## Low, medium and high score {d}
+
+[modell] With chronic illness, persistent pain or body-image difficulties, a low average is often an understandable consequence: the body really does cause difficulty or signals pain. Then do not ask why you do not trust your body, but in which situations and in which body parts you still feel safe. Do not compare the number with others' averages. If pain or body image torments you, a professional (doctor, pain clinic, clinical psychologist) can help, and so can approaching it in smaller steps, at your own pace.
 
 The interpretation is based on the average of the three answers. The band between 2.5 and 3.5 was set by our own decision, without an external yardstick.
 
@@ -158,6 +162,8 @@ Judit doesn't feel safe in her body, especially when she is being watched.
 ## Exercises
 
 If attention to the body brings fear or overwhelming memories, stop, and look for a professional companion.
+
+Order of the exercises: begin with exercises 1 and 2, and before the 3rd (touch) check whether you found at least one neutral or pleasant spot in exercise 1. If body sensations are overwhelming because of earlier difficult experiences, it is worth grounding yourself before body attention: press your soles to the floor, name three objects in the room, follow the length of your breath without changing it. If that does not help either, stop and ask for professional support.
 
 ### 1. Safe point
 

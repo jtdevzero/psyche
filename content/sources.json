@@ -128,7 +128,12 @@
    "label": "Mehling és mtsai · MAIA-2",
    "type": "Mérőeszköz-vizsgálat",
    "ref": "30513087",
-   "year": 2018
+   "year": 2018,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "traits": {
    "label": "Trajectories of Big Five Personality Traits",
@@ -179,10 +184,15 @@
    }
   },
   "positive": {
-   "label": "Interventions fostering strengths and virtues",
+   "label": "Cebolla és mtsai · A synthesis of RCTs on psychological interventions fostering strengths and virtues: Evidence from 21 systematic reviews",
    "type": "21 áttekintés összegzése",
    "ref": "40825671",
-   "year": 2025
+   "year": 2025,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "plan": {
    "label": "Psychology of Planning",
@@ -2958,49 +2968,89 @@
    "label": "Smith és mtsai · The brief resilience scale: assessing the ability to bounce back",
    "type": "Mérőeszköz-vizsgálat (4 minta)",
    "ref": "18696313",
-   "year": 2008
+   "year": 2008,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "chmitorz2018": {
    "label": "Chmitorz és mtsai · Population-based validation of a German version of the Brief Resilience Scale",
    "type": "Mérőeszköz-vizsgálat (2 népességi minta)",
    "ref": "29438435",
-   "year": 2018
+   "year": 2018,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "kunzler2018": {
    "label": "Kunzler és mtsai · Construct Validity and Population-Based Norms of the German Brief Resilience Scale (BRS)",
    "type": "Mérőeszköz-vizsgálat (1128 fő)",
    "ref": "32671321",
-   "year": 2018
+   "year": 2018,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "broll2024": {
    "label": "Broll és mtsai · Psychometric properties of the German version of the brief resilience scale in persons with mental disorders",
    "type": "Mérőeszköz-vizsgálat (5986 fő)",
    "ref": "39334126",
-   "year": 2024
+   "year": 2024,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "bonanno2004": {
    "label": "Bonanno · Loss, trauma, and human resilience: have we underestimated the human capacity to thrive after extremely aversive events?",
    "type": "Elméleti áttekintés",
    "ref": "14736317",
-   "year": 2004
+   "year": 2004,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "aburn2016": {
    "label": "Aburn és mtsai · What is resilience? An Integrative Review of the empirical literature",
    "type": "Integratív áttekintés (100 cikk)",
    "ref": "26748456",
-   "year": 2016
+   "year": 2016,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "amstadter2014": {
    "label": "Amstadter és mtsai · Psychiatric resilience: longitudinal twin study",
    "type": "Ikervizsgálat (7500 felnőtt iker)",
    "ref": "24723629",
-   "year": 2014
+   "year": 2014,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "ang2022": {
    "label": "Ang és mtsai · Digital training for building resilience: Systematic review, meta-analysis, and meta-regression",
    "type": "Szisztematikus áttekintés és metaanalízis (22 RCT)",
    "ref": "35460533",
-   "year": 2022
+   "year": 2022,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "czekierda2017": {
    "label": "Czekierda és mtsai · Meaning in life and physical health: systematic review and meta-analysis",
@@ -3654,7 +3704,12 @@
    "label": "Dunne és mtsai · Losing trust in body sensations: Interoceptive awareness and depression symptom severity among primary care patients",
    "type": "Keresztmetszeti vizsgálat (281 beteg)",
    "ref": "33601698",
-   "year": 2021
+   "year": 2021,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "shah2016": {
    "label": "Shah és mtsai · Alexithymia, not autism, is associated with impaired interoception",
@@ -3672,7 +3727,12 @@
    "label": "Schuman-Olivier és mtsai · Change starts with the body: Interoceptive appreciation mediates the effect of mindfulness training on behavior change - an effect moderated by depression severity",
    "type": "Randomizált vizsgálat másodelemzése (274 fő)",
    "ref": "39489994",
-   "year": 2024
+   "year": 2024,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "ogunyemi2010": {
    "label": "Ogunyemi és mtsai · The Associations Between Residents' Behavior and the Thomas-Kilmann Conflict MODE Instrument",
@@ -3708,7 +3768,12 @@
    "label": "Kulesa és mtsai · Evolution of conflict management style during first year of paediatric residency",
    "type": "Követéses vizsgálat (57, majd 45 rezidens)",
    "ref": "37491144",
-   "year": 2023
+   "year": 2023,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "gelfand2002": {
    "label": "Gelfand és mtsai · Culture and egocentric perceptions of fairness in conflict and negotiation",
@@ -3720,7 +3785,12 @@
    "label": "Delak és Širok · Physician-nurse conflict resolution styles in primary health care",
    "type": "Keresztmetszeti felmérés (173 ápoló, 125 orvos)",
    "ref": "34907657",
-   "year": 2022
+   "year": 2022,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "brown2013": {
    "label": "Brown és Maydeu-Olivares · How IRT can solve problems of ipsative data in forced-choice questionnaires",
@@ -3744,7 +3814,12 @@
    "label": "Emran és mtsai · 'Silencing the self' and women's mental health problems: A narrative review",
    "type": "Narratív áttekintés",
    "ref": "32540753",
-   "year": 2020
+   "year": 2020,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "elbarazi2024": {
    "label": "ElBarazi és mtsai · Efficiency of assertiveness training on the stress, anxiety, and depression levels of college students (Randomized control trial)",
@@ -4146,13 +4221,23 @@
    "label": "Tangney és mtsai · High self-control predicts good adjustment, less pathology, better grades, and interpersonal success",
    "type": "Empirikus vizsgálat (2 vizsgálat)",
    "ref": "15016066",
-   "year": 2004
+   "year": 2004,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "watts2018": {
    "label": "Watts és mtsai · Revisiting the Marshmallow Test: A Conceptual Replication Investigating Links Between Early Delay of Gratification and Later Outcomes",
    "type": "Fogalmi ismétlés (követéses vizsgálat)",
    "ref": "29799765",
-   "year": 2018
+   "year": 2018,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "bratman2015": {
    "label": "Bratman és mtsai · Nature experience reduces rumination and subgenual prefrontal cortex activation",
@@ -4254,7 +4339,12 @@
    "label": "Gottman és Levenson · Marital processes predictive of later dissolution: behavior, physiology, and health",
    "type": "Követéses vizsgálat (73 házaspár)",
    "ref": "1403613",
-   "year": 1992
+   "year": 1992,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "levenson1983": {
    "label": "Levenson és Gottman · Marital interaction: physiological linkage and affective exchange",
@@ -4314,13 +4404,23 @@
    "label": "Sommer és mtsai · The Relation Between Contempt, Anger, and Intimate Partner Violence: A Dyadic Approach",
    "type": "Páros (dyadikus) vizsgálat",
    "ref": "27543300",
-   "year": 2019
+   "year": 2019,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "hashemi2025": {
    "label": "Hashemi és mtsai · Understanding Marital Conflict: A Network Analysis of Gottman's Four Horsemen and Attitude Toward the past and Demographic Variables in Iranian Couples",
    "type": "Hálózatelemzés (780 iráni pár)",
    "ref": "41255247",
-   "year": 2025
+   "year": 2025,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "gottman2018": {
    "label": "Gottman és Tabares · The Effects of Briefly Interrupting Marital Conflict",
@@ -4338,13 +4438,23 @@
    "label": "Bardi és Schwartz · Values and behavior: strength and structure of relations",
    "type": "Három empirikus vizsgálat",
    "ref": "15189583",
-   "year": 2003
+   "year": 2003,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "parksleduc2015": {
    "label": "Parks-Leduc és mtsai · Personality traits and personal values: a meta-analysis",
    "type": "Metaanalízis (60 vizsgálat)",
    "ref": "24963077",
-   "year": 2015
+   "year": 2015,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "sagiv2022": {
    "label": "Sagiv és Schwartz · Personal Values Across Cultures",
@@ -4404,7 +4514,12 @@
    "label": "Watanabe és mtsai · Association between personal values in adolescence and mental health and well-being in adulthood: a cross-cultural study of working populations in Japan and the United States",
    "type": "Keresztmetszeti vizsgálat (2 x 516 fő)",
    "ref": "32071611",
-   "year": 2020
+   "year": 2020,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "rosen1997": {
    "label": "Rosen és mtsai · The international index of erectile function (IIEF): a multidimensional scale for assessment of erectile dysfunction",
@@ -5088,25 +5203,51 @@
    "label": "Svartdal és Steel · Irrational Delay Revisited: Examining Five Procrastination Scales in a Global Sample",
    "type": "Mérőeszköz-vizsgálat (4169 fő)",
    "ref": "29163302",
-   "year": 2017
+   "year": 2017,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "steel2007": {
    "label": "Steel · The nature of procrastination: a meta-analytic and theoretical review of quintessential self-regulatory failure",
    "type": "Metaanalízis és elméleti áttekintés",
    "ref": "17201571",
-   "year": 2007
+   "year": 2007,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
+  },
+  "steel2010": {
+   "label": "Steel · Arousal, avoidant and decisional procrastinators: Do they exist?",
+   "type": "Mérőeszköz-közlés (IPS)",
+   "ref": "https://doi.org/10.1016/j.paid.2010.02.025",
+   "year": 2010
   },
   "rozental2018": {
    "label": "Rozental és mtsai · Treating Procrastination Using Cognitive Behavior Therapy: A Pragmatic Randomized Controlled Trial Comparing Treatment Delivered via the Internet or in Groups",
    "type": "Randomizált kontrollált vizsgálat (92 fő)",
    "ref": "29530258",
-   "year": 2018
+   "year": 2018,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "sirois2026": {
    "label": "Sirois és Monaghan · Procrastination, stress, and self-rated health: A multi-sample meta-analysis",
    "type": "Metaanalízis (36 minta)",
    "ref": "42569817",
-   "year": 2026
+   "year": 2026,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "rodebaugh2004": {
    "label": "Rodebaugh és mtsai · More information from fewer questions: the factor structure and item properties of the original and brief fear of negative evaluation scale",
@@ -5911,6 +6052,28 @@
    "type": "Az eredeti közlemény (RRS-10)",
    "ref": "https://doi.org/10.1023/A:1023910315561",
    "year": 2003
+  },
+  "braun2024": {
+   "label": "Braun és mtsai · Mindful self-compassion for veteran women with a history of military sexual trauma: feasibility, acceptability, potential benefits, and considerations",
+   "type": "Programértékelés (9 fő)",
+   "ref": "38349003",
+   "year": 2024,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
+  },
+  "schwartz2002": {
+   "label": "Schwartz és mtsai · Maximizing versus satisficing: happiness is a matter of choice",
+   "type": "Kérdőíves és kísérleti vizsgálatok",
+   "ref": "12416921",
+   "year": 2002,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   }
  }
 }

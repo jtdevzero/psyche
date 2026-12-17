@@ -57,6 +57,14 @@ These sentences bring quick relief, yet at the same time they take apart the res
 
 Contempt can be triggered by a long-standing, unresolved grievance, hierarchy in the relationship (financial or in roles), tiredness and public humiliation. A maintaining loop: looking down wounds the other person, who withdraws or hits back, which looks like further proof that they are "really smaller." The other loop is the secret inner commentary: the person doesn't say it, but in their mind keeps evaluating the other.
 
+## If you are the one receiving contempt
+
+[modell] The scale asks only about your own behaviour, but the experience of the person receiving contempt belongs here too. Someone who often receives eye-rolling, mockery or condescension may develop recurring feelings: shame, anger, insecurity, or a wish to say as little as possible.
+
+[magyarázat] Contempt attacks the other person's worth, so a defensive or retaliating reaction is understandable, but it usually resolves nothing. What may help: calmly naming the effect ("when you speak like this, I feel smaller"), choosing one concrete situation, and not arguing about the other person's character. If the contempt is regular, if you are afraid of it, or if the other person threatens you at such moments, changing the tone is not your task: ask for outside help (see "When is it worth asking for help?").
+
+[kérdés] If the other person's voice makes you feel smaller, what would you like them to know about it?
+
 ## Areas of life
 
 **Partnership.** Mockery is especially hurtful where the other person can neither leave nor hit back.
@@ -81,7 +89,7 @@ Contempt can be triggered by a long-standing, unresolved grievance, hierarchy in
 
 **Criticism (gott.crit).** Criticism attacks, contempt looks down; the two often go together.
 
-**Anger.** Anger is hot and directed at a subject, contempt is cold and questions the other person's worth.
+[modell] **Anger.** Anger is hot and directed at a subject, contempt is cold and questions the other person's worth.
 
 **Esteem (gott.fond).** The opposite of contempt is regular, sincere admiration and esteem.
 

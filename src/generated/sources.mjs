@@ -116,7 +116,7 @@ export const sourcesData8={
   2023
  ],
  "positive": [
-  "Interventions fostering strengths and virtues",
+  "Cebolla és mtsai · A synthesis of RCTs on psychological interventions fostering strengths and virtues: Evidence from 21 systematic reviews",
   "21 áttekintés összegzése",
   "40825671",
   2025
@@ -3631,6 +3631,12 @@ export const sourcesData8={
   "17201571",
   2007
  ],
+ "steel2010": [
+  "Steel · Arousal, avoidant and decisional procrastinators: Do they exist?",
+  "Mérőeszköz-közlés (IPS)",
+  "https://doi.org/10.1016/j.paid.2010.02.025",
+  2010
+ ],
  "rozental2018": [
   "Rozental és mtsai · Treating Procrastination Using Cognitive Behavior Therapy: A Pragmatic Randomized Controlled Trial Comparing Treatment Delivered via the Internet or in Groups",
   "Randomizált kontrollált vizsgálat (92 fő)",
@@ -4446,6 +4452,18 @@ export const sourcesData8={
   "Az eredeti közlemény (RRS-10)",
   "https://doi.org/10.1023/A:1023910315561",
   2003
+ ],
+ "braun2024": [
+  "Braun és mtsai · Mindful self-compassion for veteran women with a history of military sexual trauma: feasibility, acceptability, potential benefits, and considerations",
+  "Programértékelés (9 fő)",
+  "38349003",
+  2024
+ ],
+ "schwartz2002": [
+  "Schwartz és mtsai · Maximizing versus satisficing: happiness is a matter of choice",
+  "Kérdőíves és kísérleti vizsgálatok",
+  "12416921",
+  2002
  ]
 }
 // lusta betöltés: src/core/sources.mjs (a bundle-ben a modul beágyazott, ott ez a bejegyzés pótolja a dinamikus importot)

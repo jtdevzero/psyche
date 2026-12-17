@@ -5,7 +5,7 @@ instrument: ips
 tier: C
 status: mintafejezet
 review: nincs
-sources: [steel2007, svartdal2017, shaw2020, guilera2018, rozental2018, sirois2026]
+sources: [steel2010, steel2007, svartdal2017, shaw2020, guilera2018, rozental2018, sirois2026]
 related: [meq.total, bf.C, bf.N, ders.impulse, ders.goals, ders.total, smi.punitive, smi.demanding, scs.total]
 updated: 2026-12-15
 ---
@@ -24,7 +24,9 @@ updated: 2026-12-15
 
 A kilenc tétel mind ugyanarról szól: halogatok, mégpedig az észszerűnél tovább, és ez kárt tesz a jóllétemben vagy a hatékonyságomban. A válaszok 1-től (egyáltalán nem igaz) 5-ig (teljesen igaz) mennek. Három tétel fordított: ha előbb a fontos dologgal foglalkozol, ha bölcsen bánsz az idővel, és ha akkor csinálsz meg mindent, amikor úgy gondolod, hogy kell, az csökkenti a pontot.
 
-Az IPS Piers Steel nevéhez köthető. Svartdal és Steel 4169 fős, globális mintán összehasonlított öt halogatási skálát, és úgy találták, hogy az IPS és a rövidebb, öt tételes változat jól mér, és a legfontosabb jegyet, az irracionális késleltetést ragadja meg. Shaw és Zhang amerikai egyetemisták adatain Rasch-elemzéssel egydimenziósnak találta; Guilera és munkatársai a spanyol változatot 365 felnőttön vizsgálták, és szintén egy dimenziót, kielégítő belső megbízhatóságot és időbeli stabilitást találtak. A magyar változatra validációt nem találtam; az oldal helyi fordítást használ.
+Az IPS-t Piers Steel (2010) közölte (a kérdőívfájl ezt a hivatkozást adja; a cikk absztraktját itt nem egyeztettük). Svartdal és Steel 4169 fős, globális mintán összehasonlított öt halogatási skálát (DPS, IPS, PPS, AIP, GPS). A 12 tételes Pure Procrastination Scale (PPS) egy még rövidebb, 5 tételes, az irracionális késleltetésre épülő változata jól megfelelt a kilenc tételes IPS-nek, és mindkettőt jó pszichometriai tulajdonságúnak találták. Shaw és Zhang amerikai egyetemisták adatain Rasch-elemzéssel egydimenziósnak találta; Guilera és munkatársai a spanyol változatot 365 felnőttön vizsgálták, és szintén egy dimenziót, kielégítő belső megbízhatóságot és időbeli stabilitást találtak. A magyar változatnak nincs ismert validációja; az oldal helyi fordítást használ.
+
+[modell] Az „irracionális” itt nem azt jelenti, hogy észszerűtlen ember vagy. A tudatos halasztás mérlegelés eredménye: tudod, mit nyersz és mit vesztesz vele, és kifizetődőnek ítéled (például a fontosabb feladatot előre veszed, a kisebbet a hét végére hagyod). Az irracionális késleltetésnél a halasztás neked is rosszabb, mint a másik út, és mégis megteszed. Egy rövid példa: ha a vizsga előtti délutánon a kézimosogatást választod, mert a fejed tele van, az még lehet tudatos döntés. Ha ugyanezt egy hete minden este csinálod, és minden este úgy fekszel le, hogy ez nem volt jó ötlet, az már az irracionális késleltetés mintája.
 
 A skála nem mutatja meg, miért halogatsz (félelem, unalom, perfekcionizmus, fáradtság), melyik feladatnál, és mennyire következményes. Nem méri az időkezelési készséget, a figyelemzavart vagy a depressziót. Nem diagnosztikai eszköz.
 
@@ -34,7 +36,7 @@ A skála nem mutatja meg, miért halogatsz (félelem, unalom, perfekcionizmus, f
 
 [kutatás] Steel metaanalízise 691 korrelációt összegezve azt találta, hogy a halogatást legerősebben a feladat kellemetlensége, a késleltetés hossza, az önhatékonyság és az impulzivitás, valamint a lelkiismeretesség és annak elemei (önkontroll, szervezettség, célorientáció) jósolták; a neurotikusság csak gyengén függött össze vele.
 
-[magyarázat] A halogatás tehát elsősorban önszabályozási kérdés, nem a nyugtalan vagy lusta alkat jele, és nem is egyszerűen akarat dolga.
+[magyarázat] A kutatások szerint a halogatás nagyrészt önszabályozási kérdés, és ezeknek az adatoknak az alapján nem a lustaság vagy a nyugtalan alkat jele, nem is egyszerűen akarat dolga.
 
 ## Honnan alakulhat ki {d}
 
@@ -43,6 +45,8 @@ Az összegből nem látszik, mi áll a halogatásod mögött; sokféle ok lehet,
 [modell] A feladat kellemetlensége (unalmas, nehéz, kudarcot hozhat) az egyik. A másik, hogy a határidő távoli, a jutalom késik. A harmadik a kisebb önbizalom a feladattal kapcsolatban. A negyedik a kapkodó, impulzív működés, amelyben a közvetlen kellemes dolog elnyomja a hosszú távú célt. Az ötödik a mostani megterhelés: kimerültség, nyomott hangulat mellett nehezebb elkezdeni.
 
 [kutatás] Steel eredményei szerint a lelkiismeretesség mellett a feladat jellemzői is erős előrejelzők; az eredményeit az időmotivációs elmélettel magyarázza, amely a várakozási és a késleltetéses elméleteket ötvözi.
+
+[modell] Az időmotivációs elmélet szavakkal: a kedved egy feladathoz annál nagyobb, minél biztosabbnak érzed, hogy sikerül (várakozás), minél fontosabbnak vagy jutalmazóbbnak tartod (érték), és minél közelebb van a jutalom. Minél távolabb a határidő (késleltetés), és minél könnyebben tereled el magad (impulzivitás), annál kisebb a mostani húzóerő. Példa: egy tanulmány beadása három hét múlva távoli és bizonytalan, míg a telefonod értesítése azonnali. Amíg a határidő messze van, az azonnali dolog „nyer”; ahogy közeledik, a feladat húzóereje meredeken nő, ezért tűnik úgy, hogy „csak nyomás alatt” megy. Ez az elmélet magyarázata, nem a te életed leírása.
 
 [magyarázat] Hogy a te halogatásod mögött mi áll, azt a pontszám nem mutatja meg. Gyerekkori mintákról vagy konkrét eseményekről ebből nem lehet következtetni.
 
@@ -85,7 +89,7 @@ A halogatás leggyakrabban unalmas, bizonytalan eredményű, nagy vagy kellemetl
 
 ## Erősségek és vakfoltok
 
-*Erősségek.* Aki halogat, az gyakran kreatív a késő utolsó pillanatban, rugalmas, és sokszor magasra teszi a mércét magával szemben.
+*Erősségek.* Alacsony halogatásnál az előrelátás és a nyugodt időbeosztás. Magasabb halogatásnál maga a halasztás nem erősség, de mögötte lehet igényes mérce vagy a feladat komolyan vétele, különösen perfekcionista halogatóknál; ezt érdemes észrevenni, és nem kell elvetni.
 
 *Vakfoltok.* A „nyomás alatt jobb vagyok” hiedelem, a kapkodás költségei és a halogatás megszégyenítő belső kommentárja, amely még nehezebbé teszi az indulást.
 
@@ -97,7 +101,11 @@ A halogatás leggyakrabban unalmas, bizonytalan eredményű, nagy vagy kellemetl
 
 **Halogatás és hangulat.** Nyomott hangulat vagy kimerültség miatt is nehéz hozzákezdeni; ez orvosi vagy pszichológiai kérdés lehet.
 
-**Halogatás és kronotípus.** A rossz napszakra tett feladat nehezebben indul, ez nem ugyanaz (lásd meq.total).
+**Halogatás, figyelemzavar (ADHD) és depresszió.** A halogatás nem diagnózis, és az IPS-pontszámból nem lehet megállapítani, hogy mi áll mögötte.
+
+[modell] A figyelem- és végrehajtó funkciók nehézsége (például a kezdés, a tervezés és az időérzék akadozása), valamint a depresszió is járhat a halogatáshoz hasonló mintával: tartós lehangoltság, érdeklődésvesztés, alvás- vagy étvágyváltozás mellett a feladatok halmozódása nem egyszerűen időbeosztási kérdés. Érdemes szakemberhez (háziorvos, pszichiáter, klinikai szakpszichológus) fordulnod, ha a nehézség gyerekkor óta jelen van és több élethelyzetre kiterjed, ha lehangoltsággal, kimerültséggel vagy érdeklődésvesztéssel jár, vagy ha a mindennapi működésedet veszélyezteti. Ha önsértő gondolatod van, hívd a 116-123-at, közvetlen veszélyben a 112-t.
+
+[modell] **Halogatás és kronotípus.** Lehet, hogy a nehéz feladatot a számodra rossz napszakra teszed, és ezért nehezebben indul. Ez nem ugyanaz, mint a halogatás (lásd meq.total), de a kettő keveredhet.
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -107,7 +115,7 @@ Az alábbi tartományok az oldal saját olvasási segédletei, nem publikált ha
 
 **Mérsékelt tartomány.** Bizonyos feladatoknál rendszeresen elhalasztod, mégis többnyire boldogulsz.
 
-**Erős és nagyon erős tartomány.** Gyakran kárt tesz a halogatás a jóllétedben vagy a hatékonyságodban. Ez nem ítélet. Egy svéd, randomizált vizsgálatban (Rozental és mtsai, 92 egyetemi hallgató) a súlyos halogatás kognitív viselkedésterápiával, internetes vagy csoportos formában, nagy átlagos javulást mutatott, de a klinikai jelentőségét még vizsgálni kell.
+**Erős és nagyon erős tartomány.** Gyakran kárt tesz a halogatás a jóllétedben vagy a hatékonyságodban. Ez nem ítélet. Rozental és munkatársai randomizált vizsgálatában 92, súlyos halogatással küzdő egyetemista nyolc hétig kognitív viselkedésterápiát kapott (önálló, internetes vagy csoportos formában). A csoporton belüli hatásméret nagy volt (d = 1,29 és 1,24), az utánkövetéskor a résztvevők 46,7%-a számított javultnak, de a szerzők szerint az eredmény klinikai jelentőségét még vizsgálni kell. Ez egyetemistákra és nem az IPS pontszámára vonatkozik, és nem ígéret.
 
 ## Esetek
 
@@ -212,6 +220,6 @@ Beszélj pszichológussal vagy a háziorvosoddal, ha a csúszások már a munká
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Forrásaim: Steel metaanalízise, az IPS-t összehasonlító globális vizsgálat (Svartdal és Steel), két mérőeszköz-vizsgálat (Shaw és Zhang; Guilera és mtsai), a halogatás és egészség metaanalízise (Sirois és Monaghan), valamint egy randomizált vizsgálat (Rozental és mtsai).
+[kutatás] Források: Steel metaanalízise, az IPS-t összehasonlító globális vizsgálat (Svartdal és Steel), két mérőeszköz-vizsgálat (Shaw és Zhang; Guilera és mtsai), a halogatás és egészség metaanalízise (Sirois és Monaghan), valamint egy randomizált vizsgálat (Rozental és mtsai). Az IPS közlésére Steel (2010) hivatkozik.
 
 Az idézett eredmények átlagok, többségük kérdőíves, ezért az okokról keveset mondanak. A kérdőív magyar szövege helyi fordítás; a tartományok csak tájékoztatnak, és az IPS-sel nem lehet kórismét felállítani.

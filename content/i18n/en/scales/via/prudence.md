@@ -21,6 +21,8 @@ The three statements mix two kinds of things: a reserved style (I am careful) an
 
 This short list is not identical to the official questionnaire of the VIA Institute. I know nothing of a check of the Hungarian translation, and the band limits were set by the interface.
 
+[modell] Practical meaning: if the total is high but you do not feel anxious, the three items can be high in different ways. Look at which item you rated highest. If "I am careful" is the highest, a reserved style may be in the background; if avoiding regret or thinking through the consequences, then it is more likely forethoughtful habits. You can check with one or two questions: can you decide even when you cannot be sure, and is the waiting unpleasant?
+
 It does not show how much decision anxiety there is, whether procrastination or deliberation stands in the background, or whether your surroundings consider you careful. Nor does it measure actual risk-taking behavior.
 
 ## How it works {d}
@@ -86,7 +88,11 @@ A maintaining loop: postponing gives temporary relief, meanwhile the opportunity
 
 ## Telling it apart from similar things
 
-**Prudence and anxiety.** Anxiety overestimates danger and is uncomfortable; prudence weighs things more calmly. If thinking does not lead to a decision but goes round and round, this may rather be an anxious pattern.
+[modell] **Prudence and anxiety.** Anxiety overestimates danger and is uncomfortable; prudence weighs things more calmly. If thinking does not lead to a decision but goes round and round, this may rather be an anxious pattern.
+
+[kutatás] **Decision styles: maximizing and satisficing.** In seven samples Schwartz and colleagues (2002) found negative relations between the drive to maximize and happiness, optimism, self-esteem and life satisfaction, and positive relations with depression, perfectionism and regret; maximizers were less satisfied with their consumer decisions.
+
+[magyarázat] A maximizer seeks the best, a satisficer chooses the "good enough". This is not the same as prudence, but it can be one path of a person who deliberates for long. A "good enough" decision is not a mistake if the stake is reversible, or if further information would hardly improve it: then a deadline and chosen criteria help to close it.
 
 **Prudence and procrastination.** The procrastinator knows what needs to be done, but does not do it. The prudent person is still weighing.
 
@@ -195,6 +201,10 @@ Note down your regretted sentences and steps, and what came before: tiredness, a
 Once a week, do something small and reversible that you have been putting off.
 
 *Be careful:* choose only a step that has no lasting price.
+
+## When is it worth asking for help?
+
+If indecision has been getting in the way of your work, relationships or health steps for weeks or months, if because of the fear of regret you keep re-checking or rethinking the same thing, or if your caution has suddenly grown stronger, talk to your family doctor, a clinical psychologist or a psychotherapist. This is not a diagnosis, and the score does not point to one; asking for help is a conversation. If low mood, hopelessness or thoughts of self-harm are also present, call the Lelki Elsősegély Telefonszolgálat (mental first aid line) on 116-123, in immediate danger 112.
 
 ## Literature and limits {d}
 

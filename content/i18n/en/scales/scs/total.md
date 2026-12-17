@@ -65,7 +65,7 @@ Why your inner tone developed exactly this way, twelve answers cannot tell. Thre
 
 Behind self-compassion lie the needs for safety, acceptance and belonging. When these are missing from the inner voice, harshness steps into their place.
 
-**With a low mean:** the experience of unconditional acceptance is often missing, that is, the experience that a mistake can be lived through in a way that leaves the relationship and your worth intact. A longing for calm may also be present, because perpetual alertness is tiring.
+[modell] **With a low mean:** the experience of unconditional acceptance is often missing, that is, the experience that a mistake can be lived through in a way that leaves the relationship and your worth intact. A longing for calm may also be present, because perpetual alertness is tiring.
 
 **With a high mean:** mostly a stable sense of safety, but a lack can exist here too: if the warmth lives mainly in the inner voice and not in your surroundings, loneliness or an unspoken need may remain. It also happens that a high value does not extend to performance: someone is kind to themselves in relationships but drives themselves hard at work.
 
@@ -103,7 +103,7 @@ The inner tone switches especially when you make a mistake, when you receive cri
 
 **Relationships.** Someone who is harsh with themselves often expects reassurance from their partner, or else fends it off. Higher self-compassion may make it easier to come back after an argument and to say your mistake out loud without falling apart. Attachment patterns play a part in this (kotodes.anx).
 
-**Family.** In the family, the parental pattern often returns: the way you speak to yourself is often the same voice you heard as a child. As a parent, your relationship to your own mistakes can be passed on to your child as well.
+[modell] **Family.** In the family, the parental pattern often returns: the way you speak to yourself is often the same voice you heard as a child. As a parent, your relationship to your own mistakes can be passed on to your child as well.
 
 **Work.** Work is one of the areas where harshness acts as lasting motivation. The question is what it costs: burnout, procrastination, hiding mistakes. Self-compassion does not mean a lower standard, but rather safer mistake-making.
 
@@ -127,7 +127,7 @@ The inner tone switches especially when you make a mistake, when you receive cri
 
 **Self-compassion and self-esteem.** The two concepts partly overlap, but they are not the same. In an analysis summarizing 76 studies, Muris and Otgaar (2023) found a mean correlation of r = 0.65 between the two, and both explained unique variance in measures of well-being and psychological problems. The authors see them as complementary concepts. Self-esteem is a judgment about your worth, self-compassion is a response to pain.
 
-**Self-pity.** Self-pity contains being alone and a feeling of "it only happens to me," whereas self-compassion builds on common human experience. The questionnaire's "isolation" items point precisely toward self-pity.
+[modell] **Self-pity.** Self-pity contains being alone and a feeling of "it only happens to me," whereas self-compassion builds on common human experience. The questionnaire's "isolation" items point precisely toward self-pity.
 
 **Complacency and comfort.** Self-compassion does not mean that nothing needs to be done. Harshness and the intention to improve are not the same.
 
@@ -148,6 +148,8 @@ The app uses three bands: below 2.5, between 2.5 and 3.5, and above 3.5. These a
 **Medium (2.5–3.5).** There are situations where it works and situations where it doesn't. The breakdown by the six subscales may give the most here: it may be that judgment is low but the sense of common humanity is weak, or the other way around.
 
 **High (above 3.51).** The kinder, more balanced inner relationship is largely available. It is worth checking whether this holds only in comfortable situations or in difficult ones too, and whether it crowds out the change that is needed. A high mean does not protect you from a crisis.
+
+[modell] An example profile, with caution: in someone self-kindness is low and self-judgment high, while common humanity and mindfulness are medium. The average may then be around 2.5, while the tone in hard moments is rather harsh. In practice it is enough to take from this that raising warmth (for example sentences addressed to a friend) and loosening harshness are two separate tasks. Each subscale has only two items, so this is not a measurement, just a conversation-starter question for yourself: which voice speaks more often?
 
 One step of the mean is a 0.083-point shift in the answer to a single item, so small differences (for example 2.4 and 2.6) may lie within the imprecision of the measurement. Don't scrutinize the mean, but rather the direction in which it moves over a longer period.
 
@@ -251,6 +253,10 @@ Sentences you can use to word things for yourself or for others. They are not pr
 ## Exercises
 
 The exercises are small experiments. If your mood gets lastingly worse along the way, or a self-harming thought appears, talk to someone right away, and ask for professional help.
+
+[kutatás] During self-compassion practice, pain can temporarily intensify; the literature calls this "backdraft". In the small programme evaluation of Braun and colleagues (2024) (9 women veterans with military sexual trauma, of whom 8 completed the eight-week programme), both groups reported backdraft. This does not mean the practice is dangerous, but it is a signal.
+
+[modell] Backdraft mainly happens after earlier difficult experiences, especially with exercises 1 and 3 (the friend's voice, the breaths and a sentence): after the kind sentence, sadness, anger, shame or bodily tension may appear. In that case slow down: put the writing down, look around the room, name three objects, or press your soles to the floor. If the feeling does not ease within a few days, or is overwhelming, stop the exercise and talk to a family doctor, clinical psychologist or psychotherapist; in a crisis you can call 116-123, in immediate danger 112.
 
 ### 1. The friend's voice
 

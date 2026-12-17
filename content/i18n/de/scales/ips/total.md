@@ -19,6 +19,8 @@ Alle neun Aussagen handeln vom Gleichen: Ich schiebe auf, und zwar länger, als 
 
 Der IPS ist mit dem Namen Piers Steel verbunden. Svartdal und Steel verglichen an einer globalen Stichprobe von 4169 Personen fünf Aufschiebeskalen und fanden, dass der IPS und die kürzere Version mit fünf Aussagen gut messen und das wichtigste Merkmal, die irrationale Verzögerung, erfassen. Shaw und Zhang fanden ihn mit Rasch-Analyse an Daten amerikanischer Studierender eindimensional; Guilera und Kollegen untersuchten die spanische Version an 365 Erwachsenen und fanden ebenfalls eine Dimension, eine zufriedenstellende interne Zuverlässigkeit und zeitliche Stabilität. Eine Validierung der ungarischen Version habe ich nicht gefunden; die Seite verwendet eine lokale Übersetzung.
 
+[modell] „Irrational“ bedeutet hier nicht, dass du ein unvernünftiger Mensch bist. Bewusstes Aufschieben ist das Ergebnis einer Abwägung: Du weißt, was du dabei gewinnst und verlierst, und hältst es für lohnend (zum Beispiel erledigst du die wichtigere Aufgabe zuerst und lässt die kleinere für das Ende der Woche). Beim irrationalen Aufschub ist das Aufschieben auch für dich schlechter als der andere Weg, und du tust es trotzdem. Ein kurzes Beispiel: Wenn du am Nachmittag vor einer Prüfung das Abspülen wählst, weil dein Kopf voll ist, kann das noch eine bewusste Entscheidung sein. Wenn du dasselbe seit einer Woche jeden Abend tust und jeden Abend mit dem Gedanken schlafen gehst, dass das keine gute Idee war, ist das das Muster des irrationalen Aufschubs.
+
 Die Skala zeigt nicht, warum du aufschiebst (Angst, Langeweile, Perfektionismus, Müdigkeit), bei welcher Aufgabe und wie folgenreich es ist. Sie misst weder Zeitmanagement-Fähigkeit noch Aufmerksamkeitsstörung oder Depression. Sie ist kein diagnostisches Instrument.
 
 ## Wie es funktioniert {d}
@@ -36,6 +38,8 @@ Aus der Summe sieht man nicht, was hinter deinem Aufschieben steht; es kann viel
 [modell] Die Unannehmlichkeit der Aufgabe (langweilig, schwer, könnte Misserfolg bringen) ist eine. Eine andere ist, dass die Frist fern und die Belohnung spät ist. Die dritte ist geringeres Selbstvertrauen in Bezug auf die Aufgabe. Die vierte ist eine hastige, impulsive Arbeitsweise, bei der das unmittelbar Angenehme das langfristige Ziel überdeckt. Die fünfte ist deine gegenwärtige Belastung: Bei Erschöpfung oder gedrückter Stimmung ist es schwerer anzufangen.
 
 [kutatás] Nach Steels Ergebnissen sind neben der Gewissenhaftigkeit auch die Merkmale der Aufgabe starke Prädiktoren; seine Ergebnisse erklärt er mit der zeitlichen Motivationstheorie, die Erwartungs- und Verzögerungstheorien verbindet.
+
+[modell] Die Theorie der zeitlichen Motivation in Worten: Dein Antrieb für eine Aufgabe ist umso größer, je sicherer du dir bist, dass sie gelingt (Erwartung), je wichtiger oder lohnender du sie findest (Wert) und je näher die Belohnung liegt. Je weiter die Frist entfernt ist (Verzögerung) und je leichter du dich ablenken lässt (Impulsivität), desto schwächer ist der gegenwärtige Sog. Beispiel: Die Abgabe einer Arbeit in drei Wochen ist fern und ungewiss, die Benachrichtigung auf deinem Handy dagegen unmittelbar. Solange die Frist weit weg ist, „gewinnt“ das Unmittelbare; je näher sie rückt, desto steiler wächst der Sog der Aufgabe, weshalb es scheint, als funktioniere es „nur unter Druck“. Das ist die Erklärung der Theorie, keine Beschreibung deines Lebens.
 
 [magyarázat] Was hinter deinem Aufschieben steht, zeigt der Wert nicht. Auf Muster aus der Kindheit oder konkrete Ereignisse lässt sich daraus nicht schließen.
 
@@ -90,7 +94,11 @@ Aufschieben zeigt sich am häufigsten bei langweiligen Aufgaben, bei Aufgaben mi
 
 **Aufschieben und Stimmung.** Auch gedrückte Stimmung oder Erschöpfung machen den Anfang schwer; das kann eine medizinische oder psychologische Frage sein.
 
-**Aufschieben und Chronotyp.** Eine Aufgabe zur falschen Tageszeit lässt sich schwerer beginnen, das ist nicht dasselbe (siehe meq.total).
+**Aufschieben, Aufmerksamkeitsstörung (ADHS) und Depression.** Aufschieben ist keine Diagnose, und aus dem IPS-Wert lässt sich nicht ablesen, was dahintersteht.
+
+[modell] Schwierigkeiten mit Aufmerksamkeit und exekutiven Funktionen (zum Beispiel Stocken beim Anfangen, Planen und beim Zeitgefühl) sowie Depression können ebenfalls mit einem dem Aufschieben ähnlichen Muster einhergehen: Bei anhaltend gedrückter Stimmung, Interessenverlust oder veränderter Schlaf- oder Esslust ist das Anhäufen von Aufgaben nicht einfach eine Frage der Zeiteinteilung. Es lohnt sich, eine Fachperson (Hausärztin oder Hausarzt, Psychiater, klinische Psychologin) aufzusuchen, wenn die Schwierigkeit seit der Kindheit besteht und mehrere Lebensbereiche betrifft, wenn sie mit gedrückter Stimmung, Erschöpfung oder Interessenverlust einhergeht oder wenn sie dein alltägliches Funktionieren gefährdet. Wenn du Gedanken hast, dir etwas anzutun, ruf 116-123 an, bei unmittelbarer Gefahr die 112.
+
+[modell] **Aufschieben und Chronotyp.** Eine Aufgabe zur falschen Tageszeit lässt sich schwerer beginnen, das ist nicht dasselbe (siehe meq.total).
 
 ## Niedriger, mittlerer und hoher Wert {d}
 

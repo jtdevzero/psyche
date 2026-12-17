@@ -115,7 +115,7 @@ const DOMAINS = [
     en:'Trusting',
     color:'#8b9a5b',
     icon:'VIII',
-    desc:'Mennyire bízol a tested és tartod barátságos, biztonságos helynek. Ez a legmagasabb szintű interoceptív dimenzió — sokszor ez sérül legkorábban traumánál.',
+    desc:'Mennyire bízol a tested és tartod barátságos, biztonságos helynek. Ez a MAIA-2 egyik területe; betegség, fájdalom vagy nehéz tapasztalat után csökkenhet.',
     items:[
       {n:35, t:'Otthon érzem magam a testemben.'},
       {n:36, t:'Úgy érzem, a testem biztonságos hely.'},

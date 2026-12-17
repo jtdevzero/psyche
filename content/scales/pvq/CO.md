@@ -24,7 +24,7 @@ updated: 2026-12-15
 
 A PVQ-21 konformitási tételei két portrét rajzolnak. Az első szerint az embereknek azt kell tenniük, amit mondanak nekik, és a szabályokat akkor is be kell tartani, ha senki sem figyel. A második olyan emberről szól, akinek az számít, hogy mindig helyesen viselkedjen, és elkerüli, amit mások helytelenítenének. Mindkettőnél hat fokon jelölöd, mennyire áll közel hozzád a személy; a program a két válaszból a mind a 21 tételre számolt átlagodat kivonja.
 
-Magyar validációt a helyi fordításhoz nem találtam, és a tételek száma kevés: egy válasz eltolása is jól látszik a végeredményben. A két tétel eltérő hangsúlyú: az első a külső szabályokra és a tekintélyre, a második a mások reakciójától való tartózkodásra utal, ezért a kettő nem feltétlenül mozog együtt.
+A tételek helyi fordítások; a magyar ESS-ben használt hivatalos PVQ-21 szövegével nem vetettük össze őket, ezért nem állítjuk, hogy azzal azonosak, és a magyar változat validációja nem ismert. A tételek száma kevés: egy válasz eltolása is jól látszik a végeredményben. A két tétel eltérő hangsúlyú: az első a külső szabályokra és a tekintélyre, a második a mások reakciójától való tartózkodásra utal, ezért a kettő nem feltétlenül mozog együtt.
 
 Ami kimarad: a valóságos alkalmazkodásod, a bátorságod, a gondolkodásod önállósága, és az is, hogyan látnak mások. A lentebbi három tartomány határai (−0,5 és +0,5 körül) házi megállapodások, nem klinikai vagy népességi értékek.
 
@@ -32,11 +32,11 @@ Ami kimarad: a valóságos alkalmazkodásod, a bátorságod, a gondolkodásod ö
 
 [modell] A kör két oldalán két ellentétes irány áll. Az egyik a megőrzés: biztonság, hagyomány és konformitás. A másik a változásra nyitottság; ide sorolódik az önirányítás és a stimuláció is. A konformitás és a hagyomány egymás mellett áll, de a konformitás az azonnali, személyes környezethez, a hagyomány a hosszabb időtávú kulturális örökséghez igazít.
 
-[kutatás] Egy tizenöt mintás, tíz országból származó vizsgálat (Schwartz és mtsai, 2012; N = 6059) szerint az értékek nem tíz külön dobozt, hanem egy folytonos kört adnak, és tizenkilenc értéket sikerült elkülöníteni. A konformitás is két részre válhat: a szabályokra és a személyes kapcsolatok épségére.
+[kutatás] Egy tizenöt mintás, tíz országból származó vizsgálat (Schwartz és mtsai, 2012; N = 6059) szerint az értékek nem tíz külön dobozt, hanem egy folytonos kört adnak, és tizenkilenc értéket sikerült elkülöníteni. A finomított elmélet értékei között a konformitás két részre válik: a szabályokra és a személyes kapcsolatok épségére (ez a részlet a cikk teljes szövegéből, nem az absztraktból való).
 
 [magyarázat] Ez magyarázat arra, miért nem mindegy, melyik tételnél jelöltél magasat: az „akkor is, ha senki sem figyel” a szabályokról, a „mások helytelennek tartanák” a társas kényelemről szól.
 
-[kutatás] Bardi és Schwartz (2003) vizsgálata szerint a konformitás értéke a hozzá illő viselkedéssel csak gyengén függ össze. Magyarázatuk szerint ilyen esetekben maga a norma írja felül az egyéni preferenciát: a konformitás paradox módon nem mindig jelenik meg viselkedésben, mert a viselkedést a környezet amúgy is irányítja.
+[kutatás] Bardi és Schwartz (2003) vizsgálata szerint a konformitás értéke a hozzá illő viselkedéssel csak gyengén függ össze. A szerzők azt jelzik, hogy ezek a különbségek részben a bizonyos viselkedéseket előíró társas normákból adódhatnak: az értékek a viselkedést motiválják, de a kapcsolatot részben elfedi a norma. A konformitás értéke ezért nem mindig látszik a viselkedésben, mert a környezet a viselkedést amúgy is irányítja.
 
 ## Honnan alakulhat ki {d}
 
@@ -46,6 +46,12 @@ Az eredményből nem derül ki, mi alakította ki benned ezt az igényt. Négy l
 
 [modell] Harmadik a temperamentum: van, aki nehezebben viseli mások rosszallását. Negyedik egy későbbi élmény: egy szégyen, kiközösítés vagy éppen egy jól működő, tiszta szabályrendszerű munkahely.
 
+## Életkor, kultúra és a konformitás
+
+[modell] Az értékek rangsora kultúránként és életszakaszonként különbözhet, ezért a saját pontszámodat érdemes a közegedhez (család, munkahely, ország, életkor) is viszonyítani. Sagiv és Schwartz (2022) áttekintése a kultúrák közötti szerkezetet, az értékprioritások eredetét és időbeli stabilitását vagy változását tárgyalja. Az absztrakt nem részletezi, mi igaz ebből külön a konformitásra, ezért konkrét életkori vagy kulturális különbséget itt nem állítunk. A pontszám a saját értékrangsorodhoz igazított (a 21 tétel átlagával centrált), ezért azt mutatja, hol áll a konformitás az értékeid között, nem azt, mennyire vagy szabálykövető másokhoz képest.
+
+[kérdés] Melyik közegben tűnik a szabálytisztelet természetesnek, és melyikben tűnik feltűnőnek?
+
 ## Kielégítetlen szükségletek és belső konfliktus
 
 A konformitás mögött gyakran a hová tartozás és a megbecsültség igénye áll: ha a szabályokat tartom, biztos lehetek a helyemben. Ha ez az igény régebben veszélyben volt, az alkalmazkodás védekezéssé válhatott.
@@ -54,7 +60,9 @@ A belső vita rendszerint ez: „mennyire vagyok én, és mennyit adok fel az eg
 
 ## Hogyan hangzik a hang a testben és a nyelvben
 
-A konformitás nyelve a kötelességé és a helyességé: „így illik”, „nem tehetem”, „mit szólnának”. A testben visszafogott tartás, mérsékelt hangerő, a hely megtalálása a teremben. Ha a hang feszültté válik, a mondatok merevek: „nem szabad”, „mindig”.
+A konformitás nyelve a kötelességé és a helyességé: „így illik”, „nem tehetem”, „mit szólnának”.
+
+[modell] Ez nem testleírás, csak lehetséges kép: aki a konformitást hangoztatja, annál lehet, hogy a mondatok mérsékelt hangerővel, óvatos fogalmazással érkeznek; a testi jelek egyénenként nagyon eltérnek, és ebből semmit nem lehet kikövetkeztetni. Ha a hang feszültté válik, a mondatok merevek: „nem szabad”, „mindig”.
 
 ## Tipikus automatikus gondolatok
 
@@ -84,23 +92,25 @@ Az ismétlődő kör: az alkalmazkodást jó szemmel fogadják, ezért folytató
 
 ## Erősségek és vakfoltok
 
-*Erősségek.* A konformitást fontosnak tartó ember megbízható, tapintatos, fegyelmezett, és érzékeny arra, mit okoz a viselkedése másoknak. A közösségek ilyen emberekből épülnek.
+*Erősségek.* A konformitást fontosnak tartó ember lehet megbízható, tapintatos, fegyelmezett, és érzékeny arra, mit okoz a viselkedése másoknak. Az ilyen tulajdonságok a közös együttélést megkönnyíthetik.
 
 *Vakfoltok.* A túlzott alkalmazkodás miatt a saját igény, vélemény vagy érzés háttérbe szorulhat, és ha a környezet igazságtalan, a követés részessé teheti.
 
-[kutatás] Watanabe és munkatársai (2020) japán és amerikai felnőttek körében a serdülőkori értékek és a mai jóllét kapcsolatát vizsgálták, és az amerikai mintában az „elkerülni, hogy bajt okozzak” jellegű érték gyengébb mentális egészséggel járt együtt. Keresztmetszeti, kérdőíves adat, a tételek nem a PVQ tételei, ezért óvatosan olvasd.
+[kutatás] Watanabe és munkatársai (2020) japán és amerikai munkavállalók (országonként 516 fő, 30–49 évesek) körében a serdülőkori értékek és a mai pszichés jóllét kapcsolatát vizsgálták, és az amerikai mintában a „bajt okozás elkerülése” és a „pozitív megítélés” gyengébb mentális egészséggel és jóléttel járt együtt. Keresztmetszeti, kérdőíves adat, a tételek nem a PVQ tételei, a japán mintában más értékek váltak jelentőssé, ezért óvatosan olvasd; nem következik belőle, hogy a konformitás ártana.
 
 ## Megkülönböztetés
+
+**Konformitás és veszélyes alkalmazkodás.** A szabálytisztelet ott kezd veszélyessé válni, ahol a csoportnyomás vagy a bántalmazó közeg vezeti: ha a „mindenki így csinálja” mögött megfélemlítés, kényszer, megalázás vagy mások bántása áll, a szabálykövetés nem erény. Ha egy kapcsolatban, csoportban vagy munkahelyen azért alkalmazkodsz, mert félsz a következménytől, az nem a PVQ által mért érték, hanem biztonsági kérdés. Fordulj megbízható emberhez vagy szakemberhez; azonnali veszélyben a 112, érzelmi krízisben a 116-123.
 
 **Konformitás és hagyomány.** A hagyomány a kultúra és a család régi szokásait őrzi; a konformitás a jelenlegi környezet elvárásaihoz igazodik.
 
 **Konformitás és biztonság.** A biztonság védelmet keres, a konformitás elfogadást. Egy szabálykövető nem feltétlenül kockázatkerülő.
 
-**Konformitás és barátságosság (Big Five).** A barátságosság a kedvesség, bizalom, együttműködés vonása; a konformitás érték, amely a szabályok tiszteletéről szól. Egy kedves ember lehet szabályszegő, és egy szabálykövető lehet kedvetlen.
+**Konformitás és barátságosság (Big Five).** A barátságosság a kedvesség, bizalom, együttműködés vonása; a konformitás érték, amely a szabályok tiszteletéről szól. Egy kedves ember lehet szabályszegő, és egy szabálykövető lehet barátságtalan.
 
-**Konformitás és hajlékonyság.** Aki szabályt követ, nem biztos, hogy gyáva; aki szabályt szeg, nem biztos, hogy bátor.
+**Konformitás és bátorság.** Aki szabályt követ, nem biztos, hogy gyáva; aki szabályt szeg, nem biztos, hogy bátor.
 
-[kutatás] Egy hatvan vizsgálatot összegző elemzés (Parks-Leduc és mtsai, 2015) csak mérsékelt kapcsolatot talált az értékek és a vonások között, ezért a konformitás-pontszám nem pótolja a személyiségmérést.
+[kutatás] Egy hatvan vizsgálatot összegző elemzés (Parks-Leduc és mtsai, 2015) következetes, de általában nem nagy kapcsolatot talált a Big Five vonások és az értékek között, ezért a konformitás-pontszám nem pótolja a személyiségmérést.
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -230,4 +240,4 @@ A szabálytisztelet önmagában nem probléma. Szakember segítségét viszont a
 
 [kutatás] A fenti állítások az említett kutatásokból erednek; az áttekintő keretet a kultúrák közötti értékkutatás összefoglalója adja (Sagiv és Schwartz, 2022).
 
-A skála két, általunk fordított tételből áll; magyar validációt nem találtam, és szakmai lektor sem olvasta. Az érték nem kór, és nem is jóslat.
+A skála két, helyben fordított tételből áll; magyar validációja nem ismert, és szakmai lektor sem olvasta. Az érték nem kór, és nem is jóslat.

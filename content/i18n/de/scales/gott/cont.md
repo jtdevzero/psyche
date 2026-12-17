@@ -57,6 +57,14 @@ Diese Sätze verschaffen schnell Erleichterung, zugleich zerlegen sie den Respek
 
 Verachtung kann durch eine lang andauernde, ungelöste Kränkung ausgelöst werden, durch Hierarchie in der Beziehung (finanziell oder in den Rollen), Müdigkeit und öffentliche Beschämung. Ein aufrechterhaltender Kreislauf: Das Herabsehen verletzt den anderen, der sich zurückzieht oder zurückschlägt, was wie ein weiterer Beweis dafür wirkt, dass er „wirklich kleiner“ ist. Der andere Kreislauf ist der heimliche innere Kommentar: Der Mensch spricht es nicht aus, bewertet den anderen aber in Gedanken fortwährend.
 
+## Wenn du die Verachtung abbekommst
+
+[modell] Die Skala fragt nur nach deinem eigenen Verhalten, aber auch das Erleben der Person, die Verachtung abbekommt, gehört hierher. Wer oft Augenrollen, Spott oder Herablassung erhält, kann wiederkehrende Gefühle entwickeln: Scham, Wut, Verunsicherung oder den Wunsch, möglichst wenig zu sagen.
+
+[magyarázat] Verachtung greift den Wert des anderen an, deshalb ist eine abwehrende oder zurückschlagende Reaktion verständlich, löst aber meist nichts. Was helfen kann: die Wirkung ruhig benennen („Wenn du so mit mir sprichst, fühle ich mich kleiner“), eine konkrete Situation auswählen und nicht über den Charakter des anderen streiten. Wenn die Verachtung regelmäßig ist, wenn du Angst davor hast oder der andere dir in solchen Momenten droht, ist es nicht deine Aufgabe, den Ton zu ändern: Hol dir Hilfe von außen (siehe „Wann lohnt es sich, Hilfe zu suchen?“).
+
+[kérdés] Wenn die Stimme des anderen dich kleiner fühlen lässt, was möchtest du, dass er darüber weiß?
+
 ## Lebensbereiche
 
 **Partnerschaft.** Spott verletzt besonders dort, wo der andere weder gehen noch zurückschlagen kann.
@@ -81,7 +89,7 @@ Verachtung kann durch eine lang andauernde, ungelöste Kränkung ausgelöst werd
 
 **Kritik (gott.crit).** Kritik greift an, Verachtung sieht herab; die beiden treten oft zusammen auf.
 
-**Wut.** Wut ist heiß und auf eine Sache gerichtet, Verachtung ist kalt und stellt den Wert des anderen infrage.
+[modell] **Wut.** Wut ist heiß und auf eine Sache gerichtet, Verachtung ist kalt und stellt den Wert des anderen infrage.
 
 **Wertschätzung (gott.fond).** Das Gegenteil von Verachtung ist regelmäßige, aufrichtige Bewunderung und Wertschätzung.
 
