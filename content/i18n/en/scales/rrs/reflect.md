@@ -166,7 +166,7 @@ A conversation about when thinking helps and when it no longer does:
 
 ## Exercises
 
-Three small experiments; they do not take the place of therapy. If, while analysing, ever darker thoughts appear, or a self-harming urge, stop and tell someone close to you.
+Four small experiments; they do not take the place of therapy. If, while analysing, ever darker thoughts appear, or a self-harming urge, stop and tell someone close to you.
 
 ### 1. Question and step
 
@@ -191,6 +191,14 @@ Set a timer. When it runs out, write down what you found out and what you did no
 Tell someone about an analysis of yourself, and ask them for feedback.
 
 *Note:* you do not have to take over their opinion, it is enough if it gives a new angle.
+
+### 4. The "How?" question
+
+*Aim:* to switch from circling "Why?" to concrete thinking. *Time:* one week, five minutes at a time.
+
+If you ask yourself "Why do I feel this?" and there is no new answer, change the question. For example: "What would be the next small step?" or "How could I handle this ten percent better today?" For one concrete situation, write one question and two or three possible answers, then choose one.
+
+*Careful:* this is not a demand for positive thinking. If the difficult feeling will not let go, it is enough to note it down and come back to it tomorrow.
 
 ## When is it worth seeking help?
 

@@ -14,9 +14,9 @@ updated: 2026-12-16
 
 [példa] Rossz hetet zártál. Vasárnap este leülsz egyedül, leírod, mi nyomaszt, majd sorra veszed, melyik szál mivel függ össze. Ez nem ugyanaz, mint amikor órákig forog a fejedben ugyanaz a mondat, és a végén még rosszabbul érzed magad.
 
-[modell] Az RRS-10 reflektálás-alskálája öt állítással azt nézi, mennyire fordulsz befelé szándékosan, hogy megértsd, miért érzed azt, amit. Minden tételre 1-től 4-ig felelsz; a pontszám 5 és 20 között alakul, megfordított tétel nincs. A skála a ruminatív válaszstílus kérdőív kutatásokból ismert második összetevője a töprengés mellett.
+[modell] Az RRS-10 reflektálás-alskálája öt állítással azt nézi, mennyire fordulsz befelé szándékosan, hogy megértsd, miért érzed azt, amit. Minden tételre 1-től 4-ig felelsz; a pontszám 5 és 20 között alakul, megfordított tétel nincs. A skála a ruminatív válaszstílus-kérdőívből ismert két összetevő egyike, a töprengés mellett.
 
-[magyarázat] A kutatásokban a reflektálás a töprengéstől eltérően viselkedett, de a tudományos kép itt kevésbé egyértelmű. Ezért ezt a pontszámot óvatosan érdemes olvasni: nem azt mutatja, hogy jó vagy rossz módon gondolkodsz, hanem azt, mennyire szoktál tudatosan visszatérni az érzéseidre.
+[magyarázat] A kutatásokban a reflektálás a töprengéstől eltérően viselkedett, de a tudományos kép itt kevésbé egyértelmű: a két összetevő és a lehangoltság kapcsolata vizsgálattól és időtávtól függően változik. Ezért ezt a pontszámot óvatosan érdemes olvasni: nem azt mutatja, hogy jó vagy rossz módon gondolkodsz, hanem azt, mennyire szoktál tudatosan visszatérni az érzéseidre.
 
 [kérdés] Amikor utoljára elemezted magad, született utána valamilyen döntés vagy lépés?
 
@@ -24,25 +24,25 @@ updated: 2026-12-16
 
 A reflektálás-skála öt tétele a rossz hangulat idején végzett célzott önmegfigyelést írja le: a közelmúlt eseményeinek átelemzését, az egyedül elvonulást és az érzések átgondolását, a gondolatok leírását és elemzését, valamint a személyiség elemzését. Az öt tétel a tízes változatban a töprengés öt tétele mellé kerül.
 
-A kérdőív alskáláit eredetileg 2003-ban publikálták (Treynor és munkatársai). A tételeket nyílt hozzáférésű közleményekben ellenőriztem (Sütterlin 2012, Espinosa 2022). A reflektálás tételeinek besorolása részben közvetett: az öt töprengés-tétel számozása több forrásból egybehangzó volt, a reflektálásra a másik öt tétel maradt, amelyből kettőt (a 7. és a 20. tételt) külön közlemény is megerősít (Lee 2014). Ezt itt őszintén jelezzük.
+A kérdőív alskáláit eredetileg 2003-ban publikálták (Treynor és munkatársai). A tételek besorolását nyílt hozzáférésű közleményekkel vetettük össze (Sütterlin 2012, Espinosa 2022, Lee 2014). A reflektálás tételeinek besorolása részben közvetett: az öt töprengés-tétel számozása több forrásban egybehangzó, a reflektálásra a másik öt tétel maradt. Ezt itt őszintén jelezzük.
 
-A skála a szándékos önvizsgálat gyakoriságát méri, nem a minőségét. Arról nem szól, hogy az eredmény épített-e valamit. Nem diagnosztikus eszköz, és nem helyettesíti a lehangoltság külön mérését. Magyarul nem találtam hitelesített változatot; a tételek helyi fordítások. Sávokat sem rajzolunk: forrásból átvett határérték nincs.
+A skála a szándékos önvizsgálat gyakoriságát méri, nem a minőségét. Arról nem szól, hogy az eredmény épített-e valamit. Nem diagnosztikus eszköz, és nem helyettesíti a lehangoltság külön mérését. Magyarul nem találtam hitelesített változatot; a tételek helyi fordítások. Publikált határérték nincs; az alábbi beosztás házi tájékozódó beosztás.
 
 ## Hogyan működik {d}
 
 [modell] A reflektálás szándékos: eldöntöd, hogy rászánsz egy kis időt arra, hogy megérts valamit. Az elméleti leírás szerint a rossz hangulat nem tűnik el magától, de az átgondolás képes új nézőpontot adni, és rendezheti a gondolatokat.
 
-[kutatás] Nolen-Hoeksema és kollégái újabb összefoglalója szerint a rumináció és az „adaptívabb önreflexió” megkülönböztetése az új kutatási irányok egyike. Watkins szintézise szerint az ismétlődő gondolkodás hatása függ attól, milyen a tartalma, milyen helyzetben zajlik, és mennyire konkrét vagy elvont a feldolgozás szintje. Ez azt jelenti, hogy ugyanaz az „utánagondolás” lehet segítő és ártó is.
+[kutatás] Nolen-Hoeksema és kollégái későbbi, 2008-as összefoglalója a rumináció és az „adaptívabb önreflexió” megkülönböztetését a friss kutatási irányok közt említi. Watkins szintézise szerint az ismétlődő gondolkodás hatása függ attól, milyen a tartalma, milyen helyzetben zajlik, és mennyire konkrét vagy elvont a feldolgozás szintje. Ez azt jelenti, hogy ugyanaz az „utánagondolás” lehet segítő és ártó is.
 
-[kutatás] Koreai major depressziós betegek mintáján a rövid kérdőív két faktorra vált szét, de a reflektálás faktor kevesebb szórást magyarázott, mint a töprengés (12,5 százalék, szemben 56,6 százalékkal), és kevésbé függött össze a klinikai tünetekkel (Lee 2014).
+[kutatás] Egy koreai vizsgálatban, 79 major depressziós beteg mintáján a rövid kérdőív két faktorra vált szét, de a reflektálás faktor kevesebb szórást magyarázott, mint a töprengés (12,5 százalék, szemben 56,6 százalékkal), és a töprengés függött össze erősen a depresszió, a szorongás és az aggódás tüneteivel (Lee 2014). Ez betegminta, nem az általános népesség.
 
-[magyarázat] Ebből az következik, hogy a reflektálás nem azonos a jó gondolkodással. A hasznos változat valószínűleg konkrét, kérdésekre épül, és vezet valahová. Az általad kitöltött pontszám önmagában nem árulja el, melyik változatot használod.
+[magyarázat] Ez azt jelzi, hogy a reflektálás-pontszám önmagában nem árulja el, hasznos-e a gondolkodásod. A hasznos változat valószínűleg konkrét, kérdésekre épül, és vezet valahová. Az általad kitöltött pontszám önmagában nem árulja el, melyik változatot használod.
 
 ## Honnan alakulhat ki {d}
 
 Hogy miért fordulsz befelé, azt a kérdőív nem fedi fel. Több út lehetséges.
 
-[modell] Lehet vérmérsékleti: van, aki természetesen kíváncsi a saját belső működésére. Lehet tanult: ha otthon beszéltek az érzésekről, vagy ha egy pedagógus, szülő, terapeuta példát mutatott az önmegfigyelésre. Lehet helyzethez kötött: egy válság, veszteség vagy változás idején természetes, hogy az ember sokat gondolkodik. Lehet egy hűvösebb stílus is: aki kevesebb támogatást kap, az inkább egyedül dolgozza fel a dolgokat.
+[modell] Lehet vérmérsékleti: van, aki természetesen kíváncsi a saját belső működésére. Lehet tanult: ha otthon beszéltek az érzésekről, vagy ha egy pedagógus, szülő, terapeuta példát mutatott az önmegfigyelésre. Lehet helyzethez kötött: egy válság, veszteség vagy változás idején természetes, hogy az ember sokat gondolkodik. Lehet a környezet is: ha kevés támogatást kapsz, könnyebben marad az egyedül feldolgozás.
 
 [magyarázat] Ezek lehetséges magyarázatok. Nem lehet kijelenteni belőlük, hogy neked mi volt az útvonalad.
 
@@ -68,15 +68,15 @@ Az utolsó fajta mondat fontos jelzés: amikor az elemzés már nem hoz új info
 
 Tipikus kiváltók: egy konfliktus utáni este, változás az életedben, egy váratlan érzelem, vagy egy hosszabb csend, amikor végre van időd magadra.
 
-[modell] A sématerápiás nyelven a megküzdési válaszok:
+[modell] Saját modell-alkalmazás, a sématerápia három megküzdési stílusának mintájára, publikált forrás nélkül, ezért csak lehetőségként olvasd:
 
-**Behódolás.** Átadod magad az elemzésnek, és órákat töltesz vele anélkül, hogy lépés születne.
+**Behódolás.** Lehet, hogy átadod magad az elemzésnek, és órákat töltesz vele anélkül, hogy lépés születne.
 
-**Elkerülés.** Az elemzésbe menekülsz a beszélgetés vagy az érzés elől. Az értelmi feldolgozás ilyenkor védőpajzs.
+**Elkerülés.** Előfordulhat, hogy az elemzésbe menekülsz a beszélgetés vagy az érzés elől, és az értelmi feldolgozás védőpajzs.
 
-**Túlkompenzálás.** Mindent kontroll alatt akarsz tartani azzal, hogy előre megérted. Az elemzés eszközből szabállyá válik.
+**Túlkompenzálás.** Az is lehet, hogy mindent kontroll alatt akarsz tartani azzal, hogy előre megérted, és az elemzés eszközből szabállyá válik.
 
-A fenntartó kör: nehéz érzés, elemzés, részleges megértés, újabb kérdés, még több elemzés. A kör akkor törik meg, ha az elemzésből kérdés vagy lépés lesz.
+A fenntartó kör: nehéz érzés, elemzés, részleges megértés, újabb kérdés, még több elemzés. A kör akkor törik meg, ha az elemzésből kérdés vagy lépés lesz. Rossz hangulatban az egyedül elvonulás (a skála 2. és 5. tétele) maga is fenntartó kör lehet: kevesebb külső nézőpont jut el hozzád. Ilyenkor érdemes legalább egy rövid beszélgetést vagy közös tevékenységet beiktatni, még ha nincs kedved hozzá.
 
 ## Életterületek
 
@@ -106,7 +106,7 @@ A fenntartó kör: nehéz érzés, elemzés, részleges megértés, újabb kérd
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Itt sincs értékhatár: nem emeltünk át publikált határt. Ami következik, csupán támpont, nem minősítés.
+Publikált értékhatár nincs, ezért az alábbi házi tájékozódó beosztás csupán támpont, nem minősítés.
 
 **Kisebb pontszám (az 5–9 tájék).** Ritkán fordulsz tudatosan befelé, ha rossz kedved van. Ez lehet megküzdési stílus (inkább cselekszel, elterelődsz), de az is, hogy az érzéseid kevésbé kerülnek a figyelmed középpontjába.
 
@@ -138,21 +138,21 @@ Mi látszik ebből? A reflektálás értékes, de a kipróbálás teszi teljess�
 
 [kérdés] Melyik megértésed vár még arra, hogy kipróbáld?
 
-### András, 45 éves, rendszergazda
+### Ilona, 45 éves, műszakvezető
 
-András pontszáma alacsony. Mondása szerint ő nem „lelkizik”, inkább megjavítja, ami elromlott.
+Ilona pontszáma alacsony. Hosszú műszakok után nincs ideje és energiája elemezni, ezért inkább cselekszik.
 
-[példa] Andrásnál a gyors cselekvés hatékony, de a háttérben húzódó érzések nem kapnak figyelmet.
+[példa] Ilonánál a kevés önelemzés inkább idő- és erőforrás-kérdés. A gyors cselekvés hatékony, de a nehéz napok után az érzések nem kapnak helyet.
 
-A párja így szól:
+Egy barátnője így szól:
 
-> „Három hónapja nem beszélsz a munkahelyi dologról.”
-> „Mit kellene mondani? Megoldottam.”
-> „Azt, hogy milyen volt.”
+> „Múlt héten sírtál a buszon, aztán szóba sem hoztad.”
+> „Nem volt rá időm. Menni kellett.”
+> „Mi lenne, ha vasárnap tíz percet adnál rá?”
 
-András felír három mondatot arról, hogy mit érzett. Elsőre nehéz, de másnap már többet tud mondani.
+Ilona vasárnap felír három mondatot arról, mit érzett. Elsőre nehéz, de a következő héten már többet tud mondani.
 
-Mit mutat ez? A kis pontszám nem hiba, de lehet, hogy egy kis befelé fordulás hasznos volna.
+Mit mutat ez? A kis pontszám nem hiba, de lehet, hogy egy kis tudatos befelé fordulás hasznos volna.
 
 [kérdés] Mikor gondoltad át legutóbb egy nehéz helyzet után az érzéseidet, nem csupán a teendőket?
 
@@ -162,10 +162,10 @@ Mondatváltozatok: elöl a megszokott megfogalmazás, utána egy lehetőség.
 
 - Ehelyett: „Hadd gondolkodjam, majd jelentkezem.” Próbáld így: „Szeretnék rá időt szánni, szerdán estére visszatérek.”
 - Ehelyett: „Tudom, miért vagyok ilyen.” Mondhatod így is: „Van egy elképzelésem, de nem biztos, hogy igaz.”
-- Ehelyett az elemzések ismételgetése. Próbáld így: „Ezt a mintát látom. Mit javasolsz te?”
+- Ehelyett: ugyanannak az elemzésnek az ismételgetése. Próbáld így: „Ezt a mintát látom. Mit javasolsz te?”
 - Közeli személynek: „Nem akarok megoldást, szeretném, ha csak hallanád, mi foglalkoztat.”
 
-Egy beszélgetés arról, mikor segít, és mikor már nem a gondolkodás:
+Egy beszélgetés arról, mikor segít a gondolkodás, és mikor már nem:
 
 > „Három oldalt írtam arról, miért vagyok feszült.”
 > „Kiderült belőle valami új?”
@@ -173,7 +173,7 @@ Egy beszélgetés arról, mikor segít, és mikor már nem a gondolkodás:
 
 ## Gyakorlatok
 
-Három kis kísérlet; nem tartoznak a terápia helyébe. Ha elemzés közben egyre sötétebb gondolat bukkan fel, vagy önbántó késztetés, állj le, és szólj valakinek, aki közel áll hozzád.
+Négy kis kísérlet; nem tartoznak a terápia helyébe. Ha elemzés közben egyre sötétebb gondolat bukkan fel, vagy önbántó késztetés, állj le, és szólj valakinek, aki közel áll hozzád.
 
 ### 1. Kérdés és lépés
 
@@ -181,7 +181,7 @@ Három kis kísérlet; nem tartoznak a terápia helyébe. Ha elemzés közben eg
 
 Írd fel a kérdésed, utána két mondatban a lehetséges válaszod, és egy apró lépést a következő napra.
 
-*Figyelj rá:* a lépés lehet egyetlen üzenet vagy egy rövid séta.
+*Vigyázz:* a lépés lehet egyetlen üzenet vagy egy rövid séta.
 
 ### 2. Időkeret
 
@@ -189,7 +189,7 @@ Három kis kísérlet; nem tartoznak a terápia helyébe. Ha elemzés közben eg
 
 Állíts be időzítőt. Amikor lejár, írd le, mit tudtál meg, és mit nem. A többit hagyd másnapra.
 
-*Figyelj rá:* ha jön az érzés, hogy „még kell egy kör”, jegyezd fel a kérdést, és térj vissza hozzá holnap.
+*Vigyázz:* ha jön az érzés, hogy „még kell egy kör”, jegyezd fel a kérdést, és térj vissza hozzá holnap.
 
 ### 3. Külső szem
 
@@ -197,7 +197,15 @@ Három kis kísérlet; nem tartoznak a terápia helyébe. Ha elemzés közben eg
 
 Mondj el valakinek egy elemzést magadról, és kérj tőle visszajelzést.
 
-*Megjegyzés:* a véleményét nem kell átvenned, elég, ha új szempontot ad.
+*Vigyázz:* a véleményét nem kell átvenned, elég, ha új szempontot ad.
+
+### 4. A „Hogyan?” kérdés
+
+*Cél:* a „Miért?” körözésből konkrét gondolkodásra váltani. *Idő:* egy hét, alkalmanként öt perc.
+
+Ha azt kérdezed magadtól: „Miért érzem ezt?”, és nincs új válasz, cseréld a kérdést. Például: „Mi lenne a következő kis lépés?” vagy „Hogyan tudnék ma tíz százalékkal jobban bánni ezzel?” Egy konkrét helyzetre fogalmazz meg egy kérdést és két-három válaszlehetőséget, majd válassz egyet.
+
+*Vigyázz:* ez nem kényszer a pozitív gondolkodásra. Ha a nehéz érzés nem enged, elég lejegyezni, és holnap visszatérni rá.
 
 ## Mikor érdemes segítséget kérni?
 
@@ -205,6 +213,6 @@ Ha az önelemzés rontja a közérzetedet, heteken át nyomaszt, az alvásod fel
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Ami a fejezet mögött áll: az alskálák első leírása (Treynor 2003), az elmélet későbbi felülvizsgálata (Nolen-Hoeksema 2008), az ismétlődő gondolkodás kétarcúsága (Watkins 2008), a kétösszetevős szerkezet általános mintán (Sütterlin 2012), a rövidebb skála koreai vizsgálata (Lee 2014), a rumináció és az aggódás serdülőknél (Espinosa 2022) és a metaanalízis (Aldao 2010).
+[kutatás] Ami a fejezet mögött áll (az Aldao 2010-es metaanalízis a rumináció és más érzelemszabályozási stratégiák kapcsolatát vizsgálta a pszichopatológiával): az alskálák első leírása (Treynor 2003), az elmélet későbbi felülvizsgálata (Nolen-Hoeksema 2008), az ismétlődő gondolkodás kétarcúsága (Watkins 2008), a kétösszetevős szerkezet általános mintán (Sütterlin 2012), a rövidebb skála koreai vizsgálata (Lee 2014), a rumináció és az aggódás serdülőknél (Espinosa 2022) és a metaanalízis (Aldao 2010).
 
 Korlátok: a reflektálás-alskála a kutatásokban kevésbé stabil, mint a töprengés. A tételek besorolása részben közvetett forrásra épül; a magyar szöveg hitelesítetlen, a vizsgálatok más nyelvű mintákon futottak, és a szám nem kórjelző. Lektor még nem látta.

@@ -43,6 +43,8 @@ In diesem Beispiel meint es niemand böse. Dein Freund war beschäftigt und konn
 
 [magyarázat] Hinter dem Zusammenhang können mehrere Prozesse gleichzeitig stehen. Es kann sein, dass das Kind durchgängig erlebte, dass auf seine schwierigen Gefühle keine Antwort kam, und deshalb lernte, weniger zu erwarten. Es kann sein, dass es in der Familie nicht üblich war, über Gefühle zu sprechen, während die praktische Fürsorge funktionierte. Auch das Temperament des Kindes kann eine Rolle spielen: Ein empfindsames Kind kann in derselben Umgebung mehr vermissen. Später kann auch ein langwieriger Verlust, eine Krankheit oder ein Burnout ein zuvor schwaches Muster wieder hervorholen. Es ist auch möglich, dass du dich an keinerlei besondere Vorgeschichte erinnerst und dein heutiges Leben die Erklärung liefert.
 
+[magyarázat] Auch kulturelle und familiäre Normen spielen eine Rolle. Wo die Botschaft lautet „bei uns spricht man nicht über Gefühle“ oder wo von Männern und Frauen unterschiedliche emotionale Offenheit erwartet wird, kann ein unausgesprochenes Bedürfnis normativ sein, also nicht unbedingt ein Schema. Das Gefühl des Mangels ist auch dann echt, es kann nur eine andere Erklärung haben.
+
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
 Hinter dem Schema stehen drei Grundbedürfnisse, und die drei sind nicht dasselbe.
@@ -115,6 +117,8 @@ Die Bewältigungsmuster rund um das Schema sind keine Fehler. Sie waren einmal v
 
 **Introversion oder Selbstständigkeit.** Wenn du gern allein bist und dir dabei keine Nähe fehlt, wirkt wahrscheinlich nicht das Schema. Der Unterschied liegt im Gefühl: Ein introvertierter Mensch verbringt die Zeit allein angenehm, bei der Emotionalen Entbehrung gibt es neben dem Alleinsein auch ein Gefühl des Mangels.
 
+**Alexithymie.** Wenn du nicht benennen kannst, was du brauchst, weil dir auch das Erkennen deiner Gefühle schwerfällt, ist das nicht dasselbe wie emotionale Deprivation. Alexithymie ist die Schwierigkeit, Emotionen zu erkennen und zu benennen; bei der Deprivation weißt du, was dir fehlt, rechnest aber nicht damit, es zu bekommen. Beides kann zusammen auftreten, und Fannis Fall im SMI-Kapitel Gesunder Erwachsener ähnelt eher dem Ersten. Wenn du unsicher bist, kann eine Fachperson helfen, beides zu unterscheiden.
+
 **Depression oder Erschöpfung.** In Zeiten lang anhaltender Lustlosigkeit, Schlafstörungen oder Energieverlusts kann jedes Bedürfnis nach Unterstützung stärker erscheinen. Dann lohnt es sich, auch eine Fachperson einzubeziehen, denn Schema und Stimmungslage lassen sich mit einem einzigen Fragebogen nicht trennen.
 
 ## Niedriger, mittlerer und hoher Wert {d}
@@ -126,6 +130,8 @@ Die Skala bewegt sich zwischen 1 und 6. Wir unterscheiden drei Bereiche: niedrig
 **Mittel.** Bei manchen Items ja, bei anderen nein. Häufig ist das Muster in einem einzelnen Bereich (zum Beispiel in der Beziehung zu den Eltern oder in der Partnerschaft) stärker. Es lohnt sich zu schauen, bei welchen Items du hohe Werte vergeben hast und an welche Beziehung du dabei gedacht hast.
 
 **Hoch.** Viele Items treffen auf dich zu. Das bedeutet noch keinen Beziehungsfehler und keine seelische Krankheit. Es zeigt, dass dieses Thema deine Aufmerksamkeit verdient, und kann auch ein Gespräch mit einer vertrauten Person oder einer Fachperson anstoßen. Der Fragebogen hält einen Augenblickszustand fest: Müdigkeit, eine schwierige Zeit oder auch die Länge des Fragebogens können das Ergebnis verzerren.
+
+[modell] Im YSQ ist neben dem Durchschnitt die Zahl und der Anteil der Antworten 5–6 ein ergänzender Indikator: Auf der Ergebnisseite siehst du, wie viele der neun Items du als „überwiegend“ oder „völlig“ zutreffend markiert hast (zum Beispiel 4 / 9). Das ist kein Grenzwert und keine Diagnose, und die lokale Übersetzung ist nicht validiert. Zwei Menschen mit gleichem Durchschnitt können unterschiedliche Profile zeigen: Bei dem einen treffen wenige Items sehr zu, beim anderen alle mäßig.
 
 ## Fallbeispiele
 
@@ -160,6 +166,8 @@ Bence sucht sich eine einzige Aufgabe aus und schreibt seinem Freund:
 > „Am Samstag habe ich keine Zeit, am Sonntag aber schon.“
 
 Bence bemerkt, dass er den ersten halben Satz viel stärker gehört hat als den angebotenen anderen Termin. Nach der gemeinsamen Arbeit schreibt er zwei Dinge in sein Tagebuch. Das Regal hätte er auch allein geschafft. Aber es hat ihm gefallen, bei der Arbeit teilen zu können, wie es sich anfühlt, an einem neuen Ort anzufangen. Es zeigte sich, dass er sich hinter der praktischen Bitte auch nach Gesellschaft sehnte.
+
+Was ist beachtenswert? Eine konkrete Bitte mit Zeitangabe machte es leichter, Ja oder Nein zu sagen und die angebotene Alternative anzunehmen. Das ist eine Erfahrung in einer Beziehung, keine Regel.
 
 [kérdés] Bei welcher Aufgabe würde es sich lohnen, jemanden zu fragen, wenn nicht die Effizienz im Vordergrund stünde?
 
@@ -227,6 +235,10 @@ Notiere jeden Abend eine Kleinigkeit, bei der jemand aufmerksam zu dir war: eine
 Schreib dir einen kurzen Brief, als würdest du einer Freundin oder einem Freund schreiben, die oder der dasselbe Mangelgefühl durchlebt. Was würdest du ihr oder ihm sagen? Worum würdest du die Person bitten, die an ihrer oder seiner Seite steht?
 
 *Sicherheitshinweis:* Wenn der Brief starke Traurigkeit auslöst, halte ihn kurz und setze ihn später mit einem unterstützenden Gespräch fort.
+
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Suche einen Hausarzt oder eine Psychologin auf, wenn Einsamkeit, Erschöpfung oder ein Gefühl des Mangels seit Wochen auf dir lasten, wenn die Erinnerung an emotionale Vernachlässigung dich stark erschüttert hat oder wenn deine Beziehungen immer wieder so verlaufen, dass dich niemand wirklich sieht. Schematherapie und andere Gesprächstherapien können dabei helfen, aber du musst nicht anhand eines einzigen Fragebogens entscheiden, ob du sie brauchst. Wenn Hoffnungslosigkeit oder Gedanken an Selbstverletzung auftauchen, bleib nicht allein: Der Dienst Lelki Elsősegély (116-123) ist kostenlos und rund um die Uhr erreichbar; bei unmittelbarer Gefahr ruf die 112.
 
 ## Literatur und Grenzen {d}
 

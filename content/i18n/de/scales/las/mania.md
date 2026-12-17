@@ -23,9 +23,9 @@ Sie gibt keine Antwort darauf, ob deine Liebe gesund ist, und auch nicht darauf,
 
 ## Wie es funktioniert {d}
 
-Im Erleben von Mania ist die Aufmerksamkeit des anderen eine schwankende Energiequelle. Wenn sie da ist und antwortet, kommt die Euphorie, das Gefühl „Ich bin genug“; wenn sie fehlt oder unsicher ist, bleibt die Aufmerksamkeit an den Zeichen hängen: an der späten Antwort, am Tonfall, an der Nachricht „gelesen, aber nicht geantwortet“. Im Körper kann sich das als Magendrücken, Schlafstörung, Kopfschmerz und nachlassende Konzentration zeigen.
+[modell] Im Erleben von Mania ist die Aufmerksamkeit des anderen eine schwankende Energiequelle. Wenn sie da ist und antwortet, kommt die Euphorie, das Gefühl „Ich bin genug“; wenn sie fehlt oder unsicher ist, bleibt die Aufmerksamkeit an den Zeichen hängen: an der späten Antwort, am Tonfall, an der Nachricht „gelesen, aber nicht geantwortet“. Im Körper kann sich das als Magendrücken, Schlafstörung, Kopfschmerz und nachlassende Konzentration zeigen.
 
-Ein möglicher Kreislauf: Unsicherheit, Angst, Suche nach Bestätigung (Nachricht, Anruf, Kontrolle), vorübergehende Erleichterung, dann die nächste Unsicherheit. Die Beruhigung hält nur kurz, weil sie nicht die Ursache der Angst, sondern ihre Symptome gelöst hat. Je öfter die Bestätigung wirkt, desto mehr braucht es die nächste Dosis.
+[modell] Ein möglicher Kreislauf: Unsicherheit, Angst, Suche nach Bestätigung (Nachricht, Anruf, Kontrolle), vorübergehende Erleichterung, dann die nächste Unsicherheit. Die Beruhigung hält nur kurz, weil sie nicht die Ursache der Angst, sondern ihre Symptome gelöst hat. Je öfter die Bestätigung wirkt, desto mehr braucht es die nächste Dosis.
 
 [kutatás] Hammock und Richardson (2011) betrachteten die einzelnen Phasen der Beziehung getrennt. Mania und Agape traten am stärksten bei der alltäglichen Aufrechterhaltung der Beziehung auf, zusammen mit Bindung und Treue. Zur Zeit der Trennung gingen dieselben beiden Stile, dazu Eros, mit schmerzhafteren Gefühlen einher.
 
@@ -160,7 +160,7 @@ Mögliche Sätze, keine Vorschriften.
 
 ## Übungen
 
-Es folgen vier Übungen. Wenn eine davon deine Unruhe eher steigert, brich sie ab und erzähl es jemandem.
+Es folgen fünf Übungen. Wenn eine davon deine Unruhe eher steigert, brich sie ab und erzähl es jemandem.
 
 ### 1. Das Wellentagebuch
 
@@ -193,6 +193,14 @@ Zähle drei Dinge auf, die von dir abhängen und dir Sicherheit geben (ein Freun
 Formuliere einen Satz, mit dem du deinem Partner dein Bedürfnis (nicht den Verdacht) sagst.
 
 *Achtung:* Wenn dein Partner verletzend oder bedrohlich ist, besprich es nicht allein.
+
+### 5. Den Körper beruhigen, während du wartest
+
+*Ziel:* beim Warten etwas Konkretes tun können. *Dauer:* zwei bis drei Minuten, danach zehn Minuten Bewegung.
+
+Wenn du beim Warten auf eine Antwort verspannst, verlangsame deine Atmung: beim Einatmen bis vier zählen, beim Ausatmen bis sechs oder acht. Steh dann auf, geh spazieren oder dehne dich. Die Zehn-Minuten-Regel gelingt damit besser.
+
+*Achtung:* Wenn dir schwindelig wird, geh lieber nur spazieren.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 

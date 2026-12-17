@@ -26,7 +26,7 @@ A PSYCHE-ben az Érzelmi depriváció a 244 tételes YSQ-L kérdőív egyik ská
 
 [modell] A kérdőív Young és Brown nevéhez kötődik, és a sématerápia korai maladaptív sémáit méri. A publikált modell 18 sémát ír le. A PSYCHE kérdőíve 19 skálát tartalmaz (a társas nemkívánatosságot külön kezeli), ezért nem azonos a 18 skálás változattal. A magyar fordítás saját fordítás, tételenként nem ellenőrzött, és tudomásunk szerint nem validált.
 
-[kutatás] A kérdőív hosszú változatának olasz adaptációját 148 klinikai és 918 nem klinikai személyen vizsgálták. Az eredmények szerint a skálák belső megbízhatósága (Cronbach-alfa) minden sémára megfelelő volt, a faktorszerkezet viszont csak korlátozottan illeszkedett, és a kérdőív különbséget tett a klinikai és a nem klinikai csoport között.
+[kutatás] A kérdőív hosszú változatának olasz adaptációját 148 klinikai és 918 nem klinikai személyen vizsgálták. Az eredmények szerint a skálák belső megbízhatósága (Cronbach-alfa) minden sémára megfelelő volt, a faktorszerkezet viszont csak korlátozottan illeszkedett, és a kérdőív különbséget tett a klinikai és a nem klinikai csoport között. Ez azonban más változatra vonatkozik (18 séma), ezért a PSYCHE 244 tételes, 19 skálás változatára nem érvényes közvetlenül.
 
 Három dolgot nem mér. Nem mér diagnózist: egy magas érték nem jelent betegséget. Nem mér múltat: az első tételek ugyan gyermekkorra emlékeztető megfogalmazásúak, a válaszod mégis a mai értékelésed arról, hogyan emlékszel és hogyan látod a helyzetet. Nem mér kapcsolatot sem: a skálán nem látszik, hogy mások most ténylegesen elérhetők-e számodra, vagy a várakozásod színezi a helyzeteket.
 
@@ -42,13 +42,15 @@ Ebben a példában senki sem rosszindulatú. A barátod elfoglalt volt, és hihe
 
 Az érzelmi depriváció eredetéről érdemes óvatosan beszélni, mert többféle út vezethet idáig, és a kérdőív egyikre sem utal biztosan.
 
-[modell] A sématerápia szerint a korai maladaptív sémák akkor jönnek létre, ha a gyerekkori alapvető érzelmi szükségletek tartósan nem teljesülnek. Az érzelmi depriváció esetén ez a hiány gyakran csendes: nem történik rossz esemény, egyszerűen elmarad valami, amit a gyerek várt volna.
+[modell] A sématerápia szerint a korai maladaptív sémák akkor alakulhatnak ki, ha a gyerekkori alapvető érzelmi szükségletek tartósan nem teljesülnek. Az érzelmi depriváció esetén ez a hiány gyakran csendes: nem történik rossz esemény, egyszerűen elmarad valami, amit a gyerek várt volna.
 
 [kutatás] Egy 33 vizsgálatot összegző metaanalízis, amely felnőtt résztvevők gyerekkori negatív élményeit és sémapontszámait vetette össze, az érzelmi elhanyagolás és az Érzelmi depriváció skála között közepesnél erősebb együttjárást talált (r = 0,51). Az érzelmi elhanyagolásnál ez volt a legerősebb a sémák közül. Az érzelmi bántalmazással is volt együttjárás (r = 0,44), ott is ez a skála állt az élen. A tanulmányok szinte mind keresztmetszetiek voltak, csak egy követte az embereket időben, ezért az eredmény együttjárást mutat, nem bizonyított ok-okozatot.
 
 [kutatás] Serdülőkori mintákon végzett metaanalízis hasonló irányt talált: az érzelmi bántalmazás és az Érzelmi depriváció között r = 0,33 (95%-os konfidenciaintervallum: 0,19–0,46). Az összefüggés tehát már tizennyolc éves kor előtt is kimutatható volt, bár ebben a mintában kevés vizsgálat készült, és az érzelmi elhanyagolásról kevés adat van.
 
 [magyarázat] Az együttjárás mögött többféle folyamat is állhat egyszerre. Lehet, hogy a gyerek következetesen azt tapasztalta, hogy a nehéz érzéseire nem érkezik válasz, ezért megtanulta kevesebbet elvárni. Lehet, hogy a családban nem volt szokás az érzésekről beszélni, miközben a gyakorlati gondoskodás működött. A gyerek temperamentuma is számíthat: az érzékeny gyerek ugyanabban a környezetben többet hiányolhat. Később egy elhúzódó veszteség, betegség vagy kiégés is újra előhozhat egy korábban halvány mintát. Az is lehet, hogy semmilyen különleges előzményre nem emlékszel, és a jelenlegi életed adja a magyarázatot.
+
+[magyarázat] A kulturális és családi normák is számítanak. Ahol az az üzenet, hogy „nálunk nem szokás az érzésekről beszélni”, vagy ahol a férfiaktól és a nőktől eltérő érzelmi nyitottságot várnak, ott a kimondatlan igény lehet normatív, vagyis nem feltétlenül séma. A hiányérzet ilyenkor is valódi, csak más magyarázata lehet.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -98,17 +100,17 @@ A fenntartó kör mindegyik stílusnál hasonló: a megküzdés rövid távon ke
 
 [kutatás] Egy 228 pár (mindkét fél) bevonásával végzett 35 napos naplóvizsgálat és egyéves követés szerint az, aki több gyerekkori rossz bánásmódról számolt be, átlagosan kevésbé érezte úgy, hogy a párja gondoskodik róla, érti és érvényesnek tartja őt. Az érzelmi elhanyagolás emléke ezen felül azzal járt együtt, hogy az illető által érzékelt gondoskodás, megértés és megerősítés az egy év alatt jobban csökkent. Ez önbevallás, páros minta, és nem jelent okot vagy ítéletet egyik fél felől sem.
 
-**Barátság.** Gyakori mintázat, hogy az érintett jó hallgató, aki sokat adott, ritkán kér. A barátai nagy valószínűséggel tisztelik és szeretik, de mivel kevés jelzést kapnak, nem tudják, mikor lenne rá szükség. Az egyoldalú segítő szerep kényelmes, a kölcsönösség viszont kockázatosabbnak tűnik.
+**Barátság.** Gyakori mintázat, hogy valaki jó hallgató, sokat ad, ritkán kér. Lehet, hogy a barátaid tisztelnek és szeretnek, de mivel kevés jelzést kapnak tőled, nem tudják, mikor lenne rá szükséged. Az egyoldalú segítő szerep kényelmes, a kölcsönösség viszont kockázatosabbnak tűnik.
 
 **Család.** A szülőkkel vagy testvérekkel való kapcsolatban a régi mintázatok különösen élénkek lehetnek. Itt érdemes elkülöníteni, mi az, ami már a felnőtt kapcsolatban történik, és mi az, ami a régi elvárás hangja. Nem szükséges mindent megbeszélned ahhoz, hogy változtass.
 
-**Munka.** A séma itt gyakran a „kitűnően megoldom egyedül” formájában jelenik meg. Kevés visszajelzést kérsz, nem kérsz mentort, és az elismerés hiányát ritkán jelzed. A munkahelyi felnőttkapcsolatok ritkán szólnak az érzelmekről, ezért itt kisebb a szerepe. Mégis előfordulhat, hogy egy főnök kiszámítható, de személytelen válasza különösen fájni kezd.
+**Munka.** A séma itt gyakran a „kitűnően megoldom egyedül” formájában jelenhet meg. Kevés visszajelzést kérsz, nem kérsz mentort, és az elismerés hiányát ritkán jelzed. A munkahelyi kapcsolatok ritkán szólnak az érzelmekről, ezért itt talán kevésbé tűnik fel. Mégis előfordulhat, hogy egy főnök kiszámítható, de személytelen válasza különösen fájni kezd.
 
 ## Erősségek és vakfoltok
 
 A séma körüli megküzdési minták nem hibák. Valamikor észszerű válaszok voltak egy környezetben, amelyben a kérésnek kevés esélye volt.
 
-*Erősségek.* Sok érintett ember megbízható, önálló, jól szervezett, és ki tudja szolgálni mások igényeit. Kiváló figyelmességgel hallgatnak, mert pontosan tudják, milyen érzés, ha valakit nem hallanak meg. Sokan a saját hiányérzetükből alakítanak ki erős együttérzést, és jó barátok vagy szülők lesznek belőle.
+*Erősségek.* Ha magadra ismersz ebben, lehet, hogy megbízható, önálló és jól szervezett vagy, és ki tudod szolgálni mások igényeit. Lehet, hogy figyelmesen hallgatsz, mert tudod, milyen érzés, ha valakit nem hallanak meg. Előfordul, hogy a saját hiányérzetedből erős együttérzés lesz, és jó barát vagy szülő válik belőle.
 
 *Vakfoltok.* A leggyakoribb, hogy a kéretlen támogatás lehetőségét már előre kizárod. Egy másik, hogy a saját fáradtságodat későn veszed észre. Megtörténhet az is, hogy a környezeted túl önállónak lát, és nem ajánl segítséget, ami megerősíti az érzésedet, hogy egyedül vagy. A harmadik vakfolt a visszatérő minta: ugyanolyan típusú kapcsolatba kerülsz újra, és közben nem veszed észre, hogy a választásod is hozzájárul.
 
@@ -118,9 +120,11 @@ A séma körüli megküzdési minták nem hibák. Valamikor észszerű válaszok
 
 **Társas izoláció.** Az izoláció azt jelenti, hogy nem érzed magad része a közösségeknek, mások világától elkülönültnek érzed magad. Az érzelmi depriváció közeli kapcsolatokban is jelentkezhet: lehetnek barátaid, családod, és közben mégis hiányzik a mélység.
 
-**Bizalmatlanság / abúzus.** Itt az a félelem áll középpontban, hogy mások bántani fognak. Az érzelmi deprivációnál nem rosszindulatot várnak, hanem közömbösséget vagy figyelmetlenséget.
+**Bizalmatlanság / abúzus.** Itt az a félelem áll középpontban, hogy mások bántani fognak. Az érzelmi deprivációnál nem rosszindulatot vársz, hanem közömbösséget vagy figyelmetlenséget.
 
 **Introverzió vagy önállóság.** Ha szívesen vagy egyedül, és közben nem hiányzik a közelség, valószínűleg nem a séma működik. A különbség az érzésben van: az introvertált ember kellemesen tölti az egyedüllétet, az érzelmi depriváció esetén az egyedüllét mellett hiányérzet is van.
+
+**Alexitímia.** Ha nem tudod megnevezni, mire van szükséged, mert az érzéseidet is nehezen ismered fel, az nem azonos az érzelmi deprivációval. Az alexitímia az érzelmek felismerésének és megnevezésének nehézsége; a deprivációnál tudod, mit hiányolsz, de nem számítasz arra, hogy megkapod. A kettő együtt is előfordulhat, és az SMI Egészséges felnőtt fejezetében Fanni esete az előbbire hasonlít. Ha bizonytalan vagy, egy szakember segíthet szétválasztani.
 
 **Depresszió vagy kimerültség.** Hosszan tartó kedvetlenség, alvászavar, energiavesztés idején minden támogatásigény erősebbnek tűnhet. Ilyenkor érdemes szakembert is bevonni, mert a séma és a hangulati állapot nem választható szét egyetlen kérdőívvel.
 
@@ -134,13 +138,15 @@ A skála 1–6 között mozog. Három sávot különböztetünk meg: alacsony (k
 
 **Magas.** Sok tétel jellemző rád. Ez még nem jelent kapcsolati hibát vagy lelki betegséget. Azt jelzi, hogy ez a téma érdemes figyelmedre, és beszélgetést is hozhat egy bizalmas ember vagy szakember segítségével. A kérdőív pillanatnyi állapotot rögzít: fáradtság, nehéz időszak vagy a kérdőív hossza is torzíthatja.
 
+[modell] A YSQ-ban az átlag mellett kiegészítő mutató az 5–6-os válaszok száma és aránya: az eredményoldalon azt látod, hány tételt jelöltél „többnyire” vagy „tökéletesen jellemzőnek” a kilencből (például 4 / 9). Ez nem határérték és nem diagnózis, és a helyi fordítás nem validált. Két ember azonos átlaggal más profilt mutathat: az egyiknek néhány tétel nagyon jellemző, a másiknak mind közepesen.
+
 ## Esetek
 
 Az alábbi történetek szerkesztett, fiktív helyzetek. Nem diagnózisok, nem jósolják meg, hogy ki mit élt át, és nem kell hasonlítaniuk a te életedre.
 
 ### Anna, 34 éves, szoftverfejlesztő
 
-Anna egy vita után felhívja a testvérét. A történet feléig már három tanácsot kap. Azt mondja: „Majd megpróbálom”, aztán gyorsan leteszi. A hívás után magányosabbnak érzi magát, mint előtte.
+Anna egy vita után felhívja a testvérét. A testvére a hívás elején már három tanácsot ad neki. Anna annyit mond: „Majd megpróbálom”, aztán gyorsan leteszi. A hívás után magányosabbnak érzi magát, mint előtte.
 
 [példa] A testvére közben örül, hogy tudott segíteni. Mindketten jó szándékkal léptek be ugyanabba a beszélgetésbe, és teljesen másképp ítélik meg a sikerét. Anna megküzdési stílusa itt inkább elkerülés: nem mondja ki, hogy nem tanácsot, hanem meghallgatást szeretett volna.
 
@@ -167,6 +173,8 @@ Bence kiválaszt egyetlen feladatot, és megírja a barátjának:
 > „Szombaton nem érek rá, vasárnap viszont igen.”
 
 Bence észreveszi, hogy az első fél mondatot sokkal erősebben hallotta meg, mint a felajánlott másik időpontot. A közös munka után két dolgot ír a naplójába. A polcot egyedül is megoldhatta volna. Azt viszont élvezte, hogy munka közben megoszthatta, milyen érzés új helyen kezdeni. Kiderült, hogy a gyakorlati kérés mögött társaságra is vágyott.
+
+Mit érdemes megfigyelni? Egy konkrét, időponttal megadott kérésre könnyebb volt igent vagy nemet mondani, és a másik felajánlott alternatívát is. Ez egy kapcsolat egy tapasztalata, nem szabály.
 
 [kérdés] Melyik feladatnál lenne érdemes megkérdezned valakit, ha nem a hatékonyság lenne a szempont?
 
@@ -235,8 +243,12 @@ Minden este jegyezz fel egy apróságot, amikor valaki figyelmes volt veled: egy
 
 *Biztonsági megjegyzés:* ha a levél erős szomorúságot vált ki, tartsd rövidre, és később folytasd egy támogató beszélgetéssel.
 
+## Mikor érdemes segítséget kérni?
+
+Keress meg háziorvost vagy pszichológust, ha a magány, a kimerültség vagy a hiányérzet hetek óta nyomaszt, ha érzelmi elhanyagolásra vonatkozó emlék felidézése erősen megrázott, vagy ha a kapcsolataid tartósan úgy alakulnak, hogy közben senki sem lát igazán. A sématerápia és más beszélgetéses terápiák is segíthetnek ebben, de egyetlen kérdőív alapján nem kell eldöntened, kell-e. Ha reménytelenség vagy önsértő gondolat jelenik meg, ne maradj egyedül: a Lelki Elsősegély Telefonszolgálat a 116-123 számon éjjel-nappal ingyen hívható, közvetlen veszélyben pedig a 112.
+
 ## Szakirodalom és korlátok {d}
 
 [kutatás] A fejezet kutatási állításai a hivatkozott áttekintésekre és vizsgálatokra támaszkodnak: a gyerekkori elhanyagolás emlékei és az Érzelmi depriváció skála közötti együttjárásra, a serdülőkori mintára, a partner észlelt válaszkészségére és a pozitív hírekre adott válaszok szerepére. A sématerápia hatékonyságáról egy 2023-as metaanalízis személyiségzavarral élő emberek körében készült vizsgálatokat összegzett. Ezek klinikai terápiás vizsgálatok: egy önismereti kérdőívre és az itteni gyakorlatokra nem vonatkoztathatók.
 
-Korlátok. A magyar változat saját fordítás, tételenként nem ellenőrzött, független szakmai lektorálása nem történt meg. A skála sávhatárai helyi szerkesztői konvenciók. A kutatások többsége keresztmetszeti és önbevalláson alapul, ezért ok-okozati állításra nem alkalmas. A fejezet nem helyettesít szakmai segítséget. Ha tartós szomorúság, reménytelenség vagy önsértő gondolatok jelennek meg, fordulj háziorvoshoz vagy pszichológushoz; a Lelki Elsősegély Telefonszolgálat a 116-123 számon éjjel-nappal hívható, közvetlen veszélyben a 112.
+Korlátok. A magyar változat saját fordítás, tételenként nem ellenőrzött, független szakmai lektorálása nem történt meg. A skála sávhatárai helyi szerkesztői konvenciók. A kutatások többsége keresztmetszeti és önbevalláson alapul, ezért ok-okozati állításra nem alkalmas. A fejezet nem helyettesít szakmai segítséget. Ha tartós szomorúság, reménytelenség vagy önsértő gondolatok jelennek meg, fordulj háziorvoshoz vagy pszichológushoz; a Lelki Elsősegély Telefonszolgálat a 116-123 számon éjjel-nappal hívható, közvetlen veszélyben a 112. A túlkompenzálásról és a három forma leírásáról szóló részek saját összefoglalások a sématerápiás irodalom alapján; a tartalmi egyezésüket független szakember még nem nézte át.

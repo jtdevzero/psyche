@@ -17,6 +17,8 @@ title: Erinnerungslücken (Amnesie)
 
 Die Plattform ordnet hier acht Aussagen zu: das Gefühl „Wie bin ich hierhergekommen?", Kleidung und Einkäufe, an die du dich nicht erinnerst, Fremde, die dich wie eine Bekannte oder einen Bekannten grüßen, eine Verwandte oder ein Freund, die du laut anderen nicht erkannt hast, Unsicherheit zwischen einer Lüge und der Wirklichkeit sowie Notizen, an die du dich nicht erinnerst. Du antwortest in Zehnerschritten zwischen 0 und 100 %, und die Subskala ist der Durchschnitt der acht.
 
+Der DES-II hat drei Subskalen und fünf Items, die keiner davon angehören. Absorption (das Versinken in einem Film oder einer Fantasie) ist die mildeste und häufigste Erfahrung; Depersonalisation und Amnesie sind seltener. Lies Gesamtwert und Subskala zusammen: Ist nur Amnesie hoch, bedeutet das noch keine Störung, und ist nur Absorption hoch, deutet das eher auf eine vertiefte, fantasievolle Art hin. Das Item zum Autofahren (Item 1) zählt zum Gesamtwert, nicht zu dieser Subskala.
+
 Das ist kein Gedächtnistest: Es ist ein Selbstbericht, der festhält, was du erlebst, nicht, was tatsächlich ausgefallen ist. Als diagnostisches Instrument ist sie nicht zu verwenden. Eine Validierung der ungarischen Übersetzung habe ich nicht gefunden, und die Bereichsgrenzen um 15 und 30 sind eine lokale Übereinkunft.
 
 Sie unterscheidet nicht zwischen absichtlichem Vergessen, Zerstreutheit, einem durch einen Wirkstoff verursachten Ausfall und einer anhaltenden, ungewöhnlichen Gedächtnisstörung. Das kann nur eine Untersuchung entscheiden.
@@ -38,6 +40,8 @@ Der Fragebogen zeigt die Ursache nicht, und mehrere Faktoren können gleichzeiti
 [modell] Mögliche Wege: anhaltender Schlafmangel und Müdigkeit; Alkohol oder ein anderer Wirkstoff, Nebenwirkung eines Medikaments; Kopfverletzung, Epilepsie oder ein anderer körperlicher Ursprung; Einengung der Aufmerksamkeit bei starkem Stress; Aufmerksamkeitsdefizit und Zerstreutheit; unverarbeitete Gedächtnislücken, die aus belastenden Zeiten der Vergangenheit geblieben sind; schlichte Messunsicherheit.
 
 [kutatás] An einer großen Stichprobe von Studierenden (Kate u. a., 2020, 98 Studien, 31 905 Personen) unterschieden sich die DES-Werte von Land zu Land erheblich, was darauf hindeutet, dass das Ergebnis auch von Umfeld und Messung geprägt wird.
+
+[kutatás] Auf Gruppenebene sind die Dissoziationswerte in Diagnosegruppen höher, die mit belastenden Erfahrungen zusammenhängen: Lyssenko u. a. (2018) fanden bei PTBS einen Mittelwert über 25. Das ist ein Durchschnitt und lässt sich nicht auf dich übertragen: Ein belastendes Leben ist keine sichere Erklärung für Lücken, und Lücken kommen auch ohne ein solches vor.
 
 [magyarázat] Auch daraus lässt sich keine individuelle Ursache ablesen. Die wichtige Frage ist, wann die Lücken auftreten, was ihnen vorausgeht und was dein Arzt oder deine Ärztin sagt.
 
@@ -71,6 +75,8 @@ Aufrechterhaltender Kreislauf: Die Lücke erschreckt, die Angst verschlechtert d
 **Freundschaft.** Irritierende Begegnungen („Kenne ich dich?") können Verwirrung und Scham auslösen.
 
 **Arbeit.** Ausfallende Termine und Besprechungen können ein Problem sein, und äußere Systeme (Kalender, Liste) helfen viel.
+
+**Sicherheit.** Wenn Lücken beim Autofahren oder Bedienen einer Maschine auftraten oder du Nachtschicht arbeitest, ist das wichtiger als die Scham: Sprich mit einem Arzt darüber, und sei bis zur Klärung beim Fahren und an gefährlichen Maschinen besonders vorsichtig.
 
 ## Stärken und blinde Flecken
 
