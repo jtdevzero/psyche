@@ -5,7 +5,7 @@ instrument: swls
 tier: C
 status: mintafejezet
 review: nincs
-sources: [diener1985, pavot1991, esnaola2017]
+sources: [diener1985, pavot1991, esnaola2017, diener2006, diener1995]
 related: [bas.total, uwes.total, grit.total, scs.total, bf.N, bf.E, ders.total]
 updated: 2026-12-15
 ---
@@ -24,9 +24,9 @@ A szám a nagy képet rögzíti, nem a mai kedvedet, és az okot sem árulja el.
 
 Öt állítás: az életed közel áll az ideálishoz, kiválóak a körülményeid, elégedett vagy, megkaptad a fontosat, és szinte semmin nem változtatnál. Mind pozitívan fogalmazott, fordított tétel nincs. Hétfokú skálán felelsz, az eredmény az öt válasz összege.
 
-A skálát Diener és munkatársai 1985-ben közölték: a szubjektív jóllét kognitív, ítélkező oldalát méri, nem a pozitív érzelmeket vagy a magányt. A szerzők szerint jó belső megbízhatóságot és időbeli stabilitást mutatott, más jóllétmérőkkel mérsékelten-erősen korrelált. Pavot és munkatársai 1991-ben azt találták, hogy a kitöltő saját és mások jelentései jól egyeznek, ami arra utal, hogy a jóllét viszonylag globális és tartós, nem pillanatnyi ítélet. Spanyol és mexikói serdülőknél (701 fő) az egydimenziós szerkezet és az országok közötti egyenértékűség megvolt (Esnaola és mtsai, 2017).
+A skálát Diener és munkatársai 1985-ben közölték: a szubjektív jóllét kognitív, ítélkező oldalát méri, nem a pozitív érzelmeket vagy a magányt. A szerzők szerint jó belső megbízhatóságot és időbeli stabilitást mutatott, más jóllétmérőkkel mérsékelten-erősen korrelált. Pavot és munkatársai 1991-ben azt találták, hogy a kitöltő saját és a mások által adott jelentések jól egyeznek, ami a mérés érvényességét erősíti. Spanyol és mexikói serdülőknél (701 fő) az egydimenziós szerkezet és az országok közötti egyenértékűség megvolt (Esnaola és mtsai, 2017).
 
-Az ittenieket magunk fordítottuk, magyar validációjukat nem leltem fel. Az oldalon látható kategóriák a szerzőnek tulajdonított, külföldi eredetű tájékozódási pontok.
+Az itteni tételek helyi fordítások, magyar validációjuk nem ismert. Az oldalon látható kategóriák a szerzőnek tulajdonított, külföldi eredetű tájékozódási pontok.
 
 [magyarázat] Nem mond semmit a lelki egészségről, a depresszióról vagy az életvitel minőségéről, és nem mutatja meg, mi miatt elégedett vagy elégedetlen. Egy rossz hét hatását is hordozhatja.
 
@@ -34,9 +34,13 @@ Az ittenieket magunk fordítottuk, magyar validációjukat nem leltem fel. Az ol
 
 [modell] Az elégedettség összehasonlítás: valamit a saját mércéd mellé teszel. A mérce lehet múltbeli önmagad, mások élete, vagy elképzelt ideál. Ugyanaz az élet lehet elégedett az egyik, elégedetlen a másik mércével.
 
-[kutatás] Pavot és munkatársai szerint az önbeszámolók és a mások által adott jelentések jól egyeznek, ami arra utal, hogy az elégedettség viszonylag tartós, nem csupán pillanatnyi hangulat.
+[kutatás] Pavot és munkatársai szerint az önbeszámolók és a mások által adott jelentések jól egyeznek, és ez szerintük erős bizonyíték arra, hogy a szubjektív jóllét viszonylag globális és stabil jelenség, nem csupán pillanatnyi ítélet.
 
-[magyarázat] Mégis változhat: veszteség, nagy változás, betegség vagy fordulat elmozdíthatja. A skála egy időpontbeli ítélet, nem sorsmeghatározás.
+[magyarázat] A saját és a külső jelentés egyezése elsősorban azt támasztja alá, hogy a skála valóban az életelégedettséget méri; azt, hogy az értéked mennyire tartós, az ismételt kitöltés mutatja meg. Mégis változhat: veszteség, nagy változás, betegség vagy fordulat elmozdíthatja. A skála egy időpontbeli ítélet, nem sorsmeghatározás.
+
+[kutatás] Diener, Lucas és Scollon áttekintése szerint az a régi feltevés, hogy az emberek jó és rossz események után gyorsan visszaállnak egy semleges „alapszintre” (hedonikus futószalag), több ponton módosításra szorul: az alapszint nem semleges, emberenként eltér (részben a temperamentumtól függ), a jóllét különböző összetevői külön irányba is mozdulhatnak, bizonyos körülmények között az alapszint meg is változhat, és az emberek különbözően alkalmazkodnak ugyanahhoz az eseményhez.
+
+[magyarázat] Ez azt jelenti, hogy a megszokás valós, de nem teljes: nem biztos, hogy egy nagy változás után szükségképpen visszatérsz oda, ahol előtte voltál. Az összehasonlítás ebben úgy kapcsolódik be, hogy amihez hozzászoktál, az idővel a mércéddé válik, és ehhez mérsz mindent. A kérdés tehát nem csak az, mennyi jó van az életedben, hanem az is, mihez viszonyítod.
 
 ## Honnan alakulhat ki {d}
 
@@ -84,7 +88,7 @@ A kérdés élesebben előjön évfordulókon, költözéskor, szakítás után,
 
 **Egészség.** A fájdalom és a betegség nehezíti, de nem kizárja az elégedettséget.
 
-**Pénz és otthon.** Az alapbiztonság a legtöbbet számít; a többletnél az összehasonlítás hat.
+[modell] **Pénz és otthon.** Lehetséges, hogy az alapbiztonság számít a legtöbbet, a többletnél pedig inkább az összehasonlítás hat; a Diener–Diener-vizsgálat annyit támaszt alá, hogy az anyagi elégedettség a szegényebb országokban erősebben függ össze az életelégedettséggel.
 
 ## Erősségek és vakfoltok
 
@@ -100,6 +104,10 @@ A kérdés élesebben előjön évfordulókon, költözéskor, szakítás után,
 
 **Hangulat.** Az SWLS ítélet, nem aktuális érzelem.
 
+[kutatás] **Kultúra.** Diener és Diener 31 ország egyetemistáin (13 118 fő) azt találta, hogy az életelégedettség és az önértékelés összefüggése társadalmanként eltért, az anyagi elégedettség pedig a szegényebb országokban erősebben függött össze az életelégedettséggel.
+
+[magyarázat] Ezért ugyanaz a szám nem feltétlenül ugyanazt jelenti minden közegben: ami az egyik országban a „jó élet” mércéje, a másikban más lehet, és a válaszadás stílusa (mennyire fogalmazol szerényen vagy lelkesen) is kultúránként eltérhet. Az SWLS-szám tehát elsősorban a saját korábbi értékeddel vethető össze, nem más országokéval.
+
 **Boldogság.** A kognitív elégedettség nem azonos a pozitív érzelmekkel; Diener és mtsai szerint a skála éppen ezt nem méri.
 
 **Depresszió.** Az elégedetlenség és a lehangoltság gyakran társul egymással, mégsem ugyanaz; a kérdőív nem választja el őket.
@@ -110,13 +118,13 @@ A kérdés élesebben előjön évfordulókon, költözéskor, szakítás után,
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A felület a szerzőnek tulajdonított sávokat mutatja (20 semleges, 21–25 kissé elégedett, 26–30 elégedett, 31 fölött rendkívül elégedett, 15–19 kissé elégedetlen, 10–14 elégedetlen, 5–9 rendkívül elégedetlen). Magyar mintán nem próbálták ki, és az eredeti publikációra erre nincs ellenőrzött hivatkozásom: helyi konvenció.
+A felület hét, a szerzőnek tulajdonított sávot mutat: 31–35 rendkívül elégedett, 26–30 elégedett, 21–25 kissé elégedett, 20 semleges, 15–19 kissé elégedetlen, 10–14 elégedetlen, 5–9 rendkívül elégedetlen. Magyar mintán nem próbálták ki, és az eredeti publikációra erre nincs ellenőrzött hivatkozás: a sávok helyi konvenciók. Az alábbi három csoport ezeket vonja össze.
 
-**Elégedetlen (20 alatt).** Az életed most több ponton eltér attól, amit jónak tartasz. Ez nem diagnózis; érdemes megnézni, melyik tétel viszi lefelé.
+**Elégedetlen (19 vagy kevesebb: a kissé elégedetlen, az elégedetlen és a rendkívül elégedetlen sáv).** Az életed most több ponton eltér attól, amit jónak tartasz. Ez nem diagnózis; érdemes megnézni, melyik tétel viszi lefelé.
 
-**Közepes (20–25).** Vegyes kép; van, ami jó, van, ami hiányzik.
+**Közepes (20–25: a semleges és a kissé elégedett sáv).** Vegyes kép; van, ami jó, van, ami hiányzik.
 
-**Elégedett (26 fölött).** Az életed összességében megfelel a mércédnek. Ez sem rangsor.
+**Elégedett (26 vagy több: az elégedett és a rendkívül elégedett sáv).** Az életed összességében megfelel a mércédnek. Ez sem rangsor.
 
 Egy pontszám sem mond ítéletet rólad.
 
@@ -160,7 +168,7 @@ Mire figyelj? Az elégedettség és a vágy egymás mellett élhet.
 
 ### Erzsébet, 72 éves, özvegy
 
-Erzsébet két éve elvesztette a férjét. Az értéke közepesnél kisebb, de szerinte az unokák jelenléte tart meg.
+Erzsébet két éve elvesztette a férjét. A pontszáma 17, vagyis a kissé elégedetlen sávba esik, de szerinte az unokák jelenléte tart meg.
 
 [példa] Erzsébetnél a pontszám a veszteség gyászát és az újra felépülő kapcsolatokat is tükrözi.
 
@@ -226,8 +234,8 @@ Ha heteken át tart az elégedetlenség, és mellé rossz alvás, örömtelensé
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Fő források: a skála kidolgozása (Diener és mtsai, 1985), további validálása (Pavot és mtsai, 1991) és a mérésinvariancia egy serdülő mintán (Esnaola és mtsai, 2017).
+[kutatás] Fő források: a skála kidolgozása (Diener és mtsai, 1985), további validálása (Pavot és mtsai, 1991), a mérésinvariancia egy serdülő mintán (Esnaola és mtsai, 2017), a hedonikus alkalmazkodás újragondolása (Diener, Lucas és Scollon, 2006) és a kultúrák közötti különbségek (Diener és Diener, 1995).
 
 [magyarázat] Ezek csoportszintű eredmények; a kérdőív egy ítéletet rögzít, nem magyarázatot.
 
-Amit tudj: a mondatok saját fordítások, a kategóriák házi hivatkozási pontok, szakember nem olvasta át. Ez a szám nem diagnózis és nem ítélet az életed fölött.
+Amit tudj: a mondatok saját fordítások, a kategóriák helyi hivatkozási pontok, szakember nem olvasta át. Ez a szám nem diagnózis és nem ítélet az életed fölött.

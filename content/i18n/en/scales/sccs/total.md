@@ -9,7 +9,7 @@ title: Self-concept clarity (SCCS total score)
 
 [modell] With twelve statements, the SCCS asks how clear, internally consistent and stable over time what you know about yourself is. A clearer self-concept does not mean a better self-image, but surer knowledge of who you are.
 
-The number is your mean between 1 and 5; a higher value indicates a clearer self-concept. Ten of the twelve answers are reverse-scored, and no band limit is published, so the result is a description, not an evaluation.
+The number is your average between 1 and 5; a higher value indicates a clearer self-concept. Ten of the twelve answers are reverse-scored. There is no published band, so the result is a description, not a rating.
 
 [kérdés] Which statement made you feel the most uncertain?
 
@@ -17,11 +17,15 @@ The number is your mean between 1 and 5; a higher value indicates a clearer self
 
 The scale is based on the 1996 publication by Campbell and colleagues, which defined self-concept clarity as the extent to which the contents of the self-concept are clearly and confidently defined, internally consistent and stable over time. You rate the twelve statements from one to five; ten of them express uncertainty (“my beliefs about myself often conflict with one another”), two express clarity (“I have a clear sense of who I am”). The former are reversed in scoring, and the result is the mean of the twelve values.
 
-A later study on two large adult samples (Lodi-Smith and Roberts, 2010) found a single main factor with good internal reliability (alpha about 0.90). One item, the rare experience of conflict between parts of the personality, fitted poorly with the rest: in the first sample the scale gave the same results with and without it, and in the second the authors left it out.
+A later study on two adult samples (278 and 613 people; Lodi-Smith and Roberts, 2010) found a single main factor with good internal reliability (alpha = 0.90 in the first sample). One item, the rare experience of conflict between parts of the personality (statement 6 on the site), fitted poorly with the rest. In the first sample the results were the same with and without the item; in the second the authors left it out because it correlated negatively with the others. On the site all twelve items count toward the average; if this item stands out among your answers, that is a known weakness of the scale, not your fault.
 
-According to Campbell and colleagues, a clearer self-concept goes together with psychological health, conscientiousness and emotional stability (as cited by Lodi-Smith and Roberts). The source of the items is the later publication, which prints the original scale in a table. The Hungarian text is our own translation, and we did not find a Hungarian validation. No band limit is shown on the page, because we did not find a published cut-off: the result is descriptive, not evaluative.
+According to Campbell and colleagues, a clearer self-concept goes together with mental health, conscientiousness and emotional stability (as cited by Lodi-Smith and Roberts). The source of the items is the later publication, which prints the original scale in a table. The Hungarian text is our own translation, and its Hungarian validation is not known. Because there is no published cut-off, the site shows no band limits either: the result is descriptive, not evaluative.
 
 [magyarázat] It does not address whether you have a good or a bad picture of yourself, and it is not diagnostic: an uncertain self-concept is not an illness.
+
+According to the title of the Campbell paper, the authors also examined cultural boundaries, so the meaning of the scale may depend on culture: how important a unified, constant "self" is considered varies by setting. The details of the paper on this are not verified here, so do not take cross-cultural comparisons literally.
+
+[modell] Identity development is naturally eventful in adolescence and young adulthood: you try out many roles, views and relationships. At such times lower self-concept clarity is often part of the search, not a sign of trouble; the average curve in the Lodi-Smith and Roberts study also rises from young adulthood to middle age.
 
 ## How it works {d}
 
@@ -35,7 +39,7 @@ According to Campbell and colleagues, a clearer self-concept goes together with 
 
 More than one path can lead here, but none is certain.
 
-[kutatás] In 497 Dutch families followed for six years, parents reported higher self-concept clarity than their adolescent children, and the value rose over the years; the direction of transmission pointed from parent to child, not the other way round (Crocetti et al., 2016).
+[kutatás] In 497 Dutch families followed for six years, fathers and mothers reported higher self-concept clarity than their adolescent child, and the value rose over the years; the direction of transmission pointed from parent to child, not the reverse (Crocetti et al., 2016). The authors interpret this as transmission from parent to child; it is observational longitudinal data, so it does not prove causality, and you cannot infer from it to any single family.
 
 [kutatás] In adulthood the relationship between age and self-concept clarity was curved: it rises from young adulthood to middle age and falls in older age, and annual income, community involvement and health-related role limitations shape it as well (Lodi-Smith and Roberts, 2010).
 
@@ -86,7 +90,7 @@ Uncertainty can be sharper at a change of role: a move, a break-up, the birth of
 
 ## Telling it apart
 
-**Self-esteem.** In young adult samples of 460 and 412 people, the two concepts are related but not identical: their structure differed, and their developmental trajectories were similar but not identical (Weber et al., 2023). Someone can be sure of themselves and still dissatisfied with themselves, and the other way round.
+**Self-esteem.** In two young adult cohorts (460 and 412 people), the authors found the two concepts to be "sibling constructs": structurally different, related cross-sectionally, developing together over time but not along the same path, and each giving separate information in predicting later life outcomes (Weber et al., 2023). Someone can be sure of themselves and still be dissatisfied with themselves, and vice versa.
 
 **Self-compassion.** How you treat yourself is a different question from how well you know yourself.
 
@@ -96,17 +100,17 @@ Uncertainty can be sharper at a change of role: a move, a break-up, the birth of
 
 ## Low, medium and high scores {d}
 
-No published, verified cut-off is available, so there is no “low” or “high” category here, only a direction: the higher the mean, the clearer you see your self-concept. The best yardstick for comparison is your own earlier result, filled in under similar conditions.
+No published, verified cut-off is available, so the site does not sort you into categories, it only shows a direction: the higher the average, the clearer you see your self-concept. For comparison, your own earlier result, completed under the same circumstances, is the best yardstick.
 
-**Lower mean.** You feel uncertainty or contradiction on several items. This is not a fault; it may also point to a period of transition.
+**Lower average.** (Not a band, only a direction: there is no numeric limit for it.) You feel uncertainty or contradiction on more items. This is not a flaw; it may also indicate a transitional period.
 
-**Medium mean.** Some things are clear and some are not; it is worth looking at which item your answer differs from the rest.
+**Middle average.** (This is not a numeric limit either; it means your answers are mixed.) Some things are clear and some are not; it is worth looking at which item your answer differs from the rest.
 
 **Higher mean.** Overall you have a secure picture of yourself. This does not mean you must stay the same either.
 
 ## Cases
 
-Dóra, Gábor and Lilla are edited, fictional characters; your situation may differ from theirs.
+Dóra, Miklós and Lilla are edited, fictional characters; your situation may differ from theirs.
 
 ### Dóra, 24, recent graduate
 
@@ -125,18 +129,18 @@ What to look out for? A period of transition can blur the self-concept; this is 
 
 [kérdés] What would you do even if nobody saw it?
 
-### Gábor, 58, engineer
+### Miklós, 58, engineer
 
-Gábor's mean is medium. As retirement approaches he feels that his role was his self.
+Miklós's mean is medium. As retirement approaches he feels that his role was his self.
 
-[példa] For Gábor, his job held the picture together, and the coming change shakes it.
+[példa] For Miklós, his job held the picture together, and the coming change shakes it.
 
 His wife says:
 
 > “You are not just your job.”
 > “Well then, who am I?”
 
-Gábor starts to spend ten minutes a day on something he has always wanted to try.
+Miklós starts to spend ten minutes a day on something he has always wanted to try.
 
 What to look out for? In a time of role change the self-concept rearranges itself; uncertainty is understandable then.
 
@@ -159,7 +163,7 @@ What to look out for? Many roles can crowd out your own wishes; that does not me
 
 [kérdés] What used to interest you that you have not allowed yourself since?
 
-**The three paths.** Dóra collected her own decisions, Gábor looked for a new activity, Lilla took up a long-forgotten interest; all three learned about themselves from acting.
+**The three paths.** Dóra collected her own decisions, Miklós looked for a new activity, Lilla took up a long-forgotten interest; all three learned about themselves from acting.
 
 ## Communication examples
 
@@ -206,10 +210,10 @@ Ask for feedback from someone who knows you well: in what way am I always the sa
 
 ## When is it worth asking for help?
 
-If the uncertainty of your self-concept lasts and comes with a feeling of emptiness, strong anxiety, a blurring of reality or low mood, turn to a family doctor or a psychologist. If thoughts of harming yourself or of ending your life come up, do not stay alone with them: tell someone today, or call 116-123 (the Lelki Elsősegély Telefonszolgálat, free, around the clock, in Hungary); in immediate danger, call 112. If you are outside Hungary, call your local emergency number (112 in the EU).
+An important difference: the uncertainty of a period of change (a new job, moving, a breakup, adolescence) is typically tied to the situation and eases as the situation clears. A more lasting sign that belongs in front of a professional is rather if the feeling of emptiness or "I am nobody" persists for months, even independently of the change, or if your everyday functioning is deteriorating at the same time. If uncertainty about your self-concept persistently goes together with a feeling of emptiness, strong anxiety, a blurring of reality or a low mood, turn to a family doctor or psychologist. If thoughts of self-harm or of ending your life come, do not stay alone with them: tell someone today, or call 116-123 (Lelki Elsősegély Telefonszolgálat, around the clock, free of charge); in immediate danger, 112.
 
 ## Literature and limitations {d}
 
-[kutatás] Main sources: the original scale (Campbell et al., 1996), the publication of the items and the study on age (Lodi-Smith and Roberts, 2010), and the related experimental, family, diary and self-esteem studies.
+[kutatás] Main sources: the original scale (Campbell et al., 1996), the publication of the items and the age study (Lodi-Smith and Roberts, 2010), rejection sensitivity (Ayduk et al., 2009), parent-to-child transmission (Crocetti et al., 2016), the distinction from self-esteem (Weber et al., 2023), daily fluctuation (Filosa et al., 2025) and the effect of forgiveness (Luchies et al., 2010).
 
-[magyarázat] These are group-level results, and most were not obtained on Hungarian samples. We translated the items ourselves, no specialist has read them through, and the Hungarian version is not validated.
+[magyarázat] These are group-level results, mostly not from Hungarian samples. The items are our own translations, no expert has read them, and the Hungarian version is not validated.

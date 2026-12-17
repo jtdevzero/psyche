@@ -17,9 +17,9 @@ The number records the big picture, not today's mood, and it does not reveal the
 
 Five statements: your life is close to ideal, the conditions of your life are excellent, you are satisfied, you have gotten the important things, and you would change almost nothing. All are worded positively; there is no reversed item. You answer on a seven-point scale, and the result is the sum of the five answers.
 
-The scale was published by Diener and colleagues in 1985: it measures the cognitive, judging side of subjective well-being, not positive emotions or loneliness. According to the authors, it showed good internal reliability and stability over time, and correlated moderately to strongly with other well-being measures. In 1991 Pavot and colleagues found that respondents' own reports and the reports of others agree well, which suggests that well-being is a relatively global and lasting judgment, not a momentary one. Among Spanish and Mexican adolescents (701 people), the one-dimensional structure and equivalence across countries were present (Esnaola et al., 2017).
+The scale was published by Diener and colleagues in 1985: it measures the cognitive, judgmental side of subjective well-being, not positive emotions or loneliness. According to the authors it showed good internal reliability and temporal stability, and correlated moderately to strongly with other well-being measures. In 1991 Pavot and colleagues found that the respondent's own reports and reports by others agree well, which strengthens the validity of the measure. In Spanish and Mexican adolescents (701 people), the one-factor structure and equivalence across countries held (Esnaola et al., 2017).
 
-We translated the ones here ourselves, and I did not find a Hungarian validation of them. The categories visible on the page are orienting points of foreign origin attributed to the author.
+The items here are local translations, and their Hungarian validation is not known. The categories shown on the site are orientation points attributed to the author, of foreign origin.
 
 [magyarázat] It says nothing about mental health, depression or the quality of lifestyle, and it does not show what you are satisfied or dissatisfied about. It may also carry the effect of one bad week.
 
@@ -27,9 +27,13 @@ We translated the ones here ourselves, and I did not find a Hungarian validation
 
 [modell] Satisfaction is a comparison: you set something next to your own standard. The standard can be your past self, other people's lives, or an imagined ideal. The same life can be satisfied by one standard and dissatisfied by another.
 
-[kutatás] According to Pavot and colleagues, self-reports and reports given by others agree well, which suggests that satisfaction is relatively lasting, not merely a momentary mood.
+[kutatás] According to Pavot and colleagues, self-reports and reports by others agree well, and in their view this is strong evidence that subjective well-being is a relatively global and stable phenomenon, not merely a momentary judgment.
 
-[magyarázat] Still, it can change: a loss, a big change, illness or a turning point can shift it. The scale is a judgment at one point in time, not a determination of fate.
+[magyarázat] The agreement between own and external reports mainly supports that the scale really measures life satisfaction; how lasting your value is shows up in repeated completion. It can still change: loss, a big change, illness or a turning point can move it. The scale is a judgment at one point in time, not a destiny.
+
+[kutatás] According to the review by Diener, Lucas and Scollon, the old assumption that people quickly return to a neutral "set point" after good and bad events (the hedonic treadmill) needs revising at several points: the set point is not neutral, differs between people (partly depending on temperament), different components of well-being can move in different directions, under some circumstances the set point can actually change, and people adapt differently to the same event.
+
+[magyarázat] This means that habituation is real but not complete: after a big change you do not necessarily return to where you were before. Comparison comes in like this: what you have got used to becomes your yardstick over time, and you measure everything against it. So the question is not only how much good there is in your life, but also what you compare it to.
 
 ## Where it can come from {d}
 
@@ -77,7 +81,7 @@ The question comes up more sharply at anniversaries, when moving, after a breaku
 
 **Health.** Pain and illness make it harder, but do not rule out satisfaction.
 
-**Money and home.** Basic security counts for the most; beyond that, comparison has the effect.
+[modell] **Money and home.** It is possible that basic security counts for the most, while beyond that comparison matters more; the Diener and Diener study supports only that financial satisfaction is more strongly related to life satisfaction in poorer countries.
 
 ## Strengths and blind spots
 
@@ -93,6 +97,10 @@ The question comes up more sharply at anniversaries, when moving, after a breaku
 
 **Mood.** The SWLS is a judgment, not a current emotion.
 
+[kutatás] **Culture.** Diener and Diener found in university students from 31 countries (13,118 people) that the relationship between life satisfaction and self-esteem differed between societies, and that financial satisfaction was more strongly related to life satisfaction in poorer countries.
+
+[magyarázat] So the same number does not necessarily mean the same thing in every setting: what counts as the yardstick of a "good life" in one country may be different in another, and the style of answering (how modestly or enthusiastically you put things) may also differ by culture. The SWLS number is therefore mainly comparable with your own earlier value, not with other countries'.
+
 **Happiness.** Cognitive satisfaction is not the same as positive emotions; according to Diener et al., this is exactly what the scale does not measure.
 
 **Depression.** Dissatisfaction and low mood often occur together, yet they are not the same; the questionnaire does not separate them.
@@ -103,13 +111,13 @@ The question comes up more sharply at anniversaries, when moving, after a breaku
 
 ## Low, medium and high scores {d}
 
-The page shows the bands attributed to the author (20 neutral, 21-25 slightly satisfied, 26-30 satisfied, above 31 extremely satisfied, 15-19 slightly dissatisfied, 10-14 dissatisfied, 5-9 extremely dissatisfied). They have not been tried on a Hungarian sample, and I have no verified reference to the original publication for this: a local convention.
+The interface shows seven bands attributed to the author: 31–35 extremely satisfied, 26–30 satisfied, 21–25 slightly satisfied, 20 neutral, 15–19 slightly dissatisfied, 10–14 dissatisfied, 5–9 extremely dissatisfied. They have not been tried on a Hungarian sample, and there is no verified reference for them to the original publication: the bands are local conventions. The three groups below combine them.
 
-**Dissatisfied (below 20).** Your life now differs at several points from what you consider good. This is not a diagnosis; it is worth looking at which item pulls it down.
+**Dissatisfied (19 or less: the slightly dissatisfied, dissatisfied and extremely dissatisfied bands).** Your life now differs at several points from what you consider good. This is not a diagnosis; it is worth looking at which item drags it down.
 
-**Medium (20-25).** A mixed picture; some things are good, some are missing.
+**Middle (20–25: the neutral and slightly satisfied bands).** A mixed picture; some things are good, some are missing.
 
-**Satisfied (above 26).** Your life overall meets your standard. This is not a ranking either.
+**Satisfied (26 or more: the satisfied and extremely satisfied bands).** Your life overall matches your yardstick. This is not a ranking either.
 
 No score passes a verdict on you.
 
@@ -153,7 +161,7 @@ What should you watch for? Satisfaction and longing can live side by side.
 
 ### Erzsébet, 72, widow
 
-Erzsébet lost her husband two years ago. Her value is below medium, but she says that her grandchildren's presence keeps her going.
+Erzsébet lost her husband two years ago. Her score is 17, that is, in the slightly dissatisfied band, but in her view the presence of her grandchildren keeps her going.
 
 [példa] With Erzsébet, the score also reflects grieving the loss and the relationships that are being built up again.
 
@@ -219,8 +227,8 @@ If dissatisfaction lasts for weeks, and poor sleep, joylessness or a feeling of 
 
 ## Sources and limits {d}
 
-[kutatás] Main sources: the development of the scale (Diener et al., 1985), its further validation (Pavot et al., 1991) and measurement invariance in an adolescent sample (Esnaola et al., 2017).
+[kutatás] Main sources: the development of the scale (Diener et al., 1985), its further validation (Pavot et al., 1991), measurement invariance in an adolescent sample (Esnaola et al., 2017), the rethinking of hedonic adaptation (Diener, Lucas and Scollon, 2006) and differences between cultures (Diener and Diener, 1995).
 
 [magyarázat] These are group-level results; the questionnaire records a judgment, not an explanation.
 
-What you should know: the sentences are our own translations, the categories are in-house reference points, and no professional has read it through. This number is not a diagnosis and not a verdict on your life.
+What to know: the sentences are our own translations, the categories are local reference points, and no expert has reviewed them. This number is not a diagnosis and not a verdict on your life.

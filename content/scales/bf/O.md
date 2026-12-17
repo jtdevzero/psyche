@@ -32,9 +32,11 @@ A nyitottság nem azt méri, hogy milyen okos vagy, mennyire vagy művész, vagy
 
 ## Hogyan működik {d}
 
-A nyitottság lényege az, hogy a figyelmed hajlamos az ismeretlen felé fordulni, és ott is marad. A magas nyitottságú ember a bizonytalanságot ingerként éli meg, az alacsony nyitottságú inkább kockázatként. Ez nem tudatos döntés: az első, automatikus érzés különbözik.
+A nyitottság lényege az, hogy a figyelmed hajlamos az ismeretlen felé fordulni, és ott is marad.
 
-Az öt tartomány közül ez a legkevésbé „érzelmi”: nem a hangulatról vagy a társas energiáról szól, hanem arról, mi kelti fel az érdeklődésedet, és mennyire tűröd a sokféleséget. Ugyanakkor az érzelmek mély átélése (az egyik aspektus) a nyitottsághoz tartozik, ezért a magas pontszám jár érzékenységgel is.
+[modell] Egy lehetséges értelmezés szerint a magas nyitottságú ember a bizonytalanságot inkább ingerként éli meg, az alacsony nyitottságú inkább kockázatként. Ez nem feltétlenül tudatos döntés: lehet, hogy már az első, automatikus érzés különbözik.
+
+[modell] Az öt tartomány közül ez áll a legtávolabb a hangulattól: nem a hangulatról vagy a társas energiáról szól, hanem arról, mi kelti fel az érdeklődésedet, és mennyire tűröd a sokféleséget. Ugyanakkor az érzelmek mély átélése (az egyik aspektus) a nyitottsághoz tartozik, ezért a magas pontszám jár érzékenységgel is.
 
 [példa] Két munkatárs ugyanazt a feladatot kapja: dolgozzanak ki új módszert egy ismétlődő folyamatra. Az egyik rögtön három változatot vázol, és a harmadik már szokatlan. A másik azt kérdezi: „Miért nem a régit javítjuk?” Mindkét kérdés hasznos, és a csapatnak mindkettőre szüksége van.
 
@@ -52,7 +54,7 @@ A személyiségvonások eredetéről a kérdőív nem tud dönteni. A kutatások
 
 [modell] Az elméletek szerint a nyitottságot erősítheti, ha gyerekként sokféle élményt, könyvet, utazást, beszélgetést kaptál, és ha a kérdezést jutalmazták. Csökkentheti, ha a környezet szigorú szabályokat, kevés változatosságot vagy a bizonytalanság elkerülését hangsúlyozta. A lehetséges útvonalak keveredhetnek, és egyik sem biztos magyarázat.
 
-[kutatás] Roberts és munkatársai 2006-os metaanalízise (92 minta) szerint a nyitottság serdülőkorban nő, majd időskorban csökken. Ez az átlagos életpálya: egyéni alakulás eltérhet.
+Az életkorral járó átlagos változást lejjebb, „A nyitottság és a változás” szakasz írja le (Roberts és mtsai 2006). Ez csoportátlag: az egyéni alakulás eltérhet.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -100,9 +102,11 @@ A nyitottság akkor lép működésbe, amikor valami új, szokatlan vagy összet
 
 **Munka.** A magas nyitottság az innovatív, kutató, alkotó, tanácsadói szerepekben előny. Az alacsony nyitottság a pontos, gyakorlati, eljárásrendi munkában. A kreatív szerepek hajlamosak a szervezetlenségre, ha a lelkiismeretesség alacsony.
 
-**Tanulás.** Poropat 2009-es metaanalízise szerint a tanulmányi teljesítmény a barátságossággal, a lelkiismeretességgel és a nyitottsággal függ össze. A nyitottság kapcsolata gyengébb, mint a lelkiismeretességé, de a mélyebb érdeklődés segíti a tanulást.
+**Tanulás.** Poropat 2009-es metaanalízise szerint a tanulmányi teljesítmény a barátságossággal, a lelkiismeretességgel és a nyitottsággal függ össze. A nyitottság kapcsolata gyengébb, mint a lelkiismeretességé.
 
-**Barátság.** A magas nyitottságúak gyakran sokféle emberrel barátkoznak, míg az alacsony nyitottságúak a jól ismert körben mélyülnek el.
+[modell] Lehetséges magyarázat, hogy a mélyebb érdeklődés segíti a tanulást, de ezt az összefüggés önmagában nem bizonyítja.
+
+[példa] **Barátság.** Előfordul, hogy a magas nyitottságú ember sokféle emberrel barátkozik, míg az alacsony nyitottságú a jól ismert körben mélyül el. Ez gyakori minta, de nem szabály.
 
 **Egészség és életmód.** Az új ételek, utazások, sportok kipróbálása előny is lehet. Az alacsony nyitottságnál a bevált szokások védhetnek, de akadályozhatják is a változást, ha egészségügyi szempontból szükséges.
 
@@ -128,17 +132,17 @@ A nyitottság akkor lép működésbe, amikor valami új, szokatlan vagy összet
 
 **Érzelmi érzékenység.** Az érzelmek mély átélése a nyitottsághoz tartozik, a neuroticizmus viszont a negatív érzelmek gyakoriságát méri. A kettő különböző.
 
-**Klinikai állapotok.** Kotov és munkatársai 2010-es metaanalízise (175 vizsgálat) szerint a nyitottság és a barátságosság többnyire nem függött össze az elemzett szorongásos, depressziós és szerhasználati diagnózisokkal. A nyitottság tehát nem jelez betegséget, és a szokatlan gondolkodás nem tünet.
+**Klinikai állapotok.** Kotov és munkatársai 2010-es metaanalízise (175 vizsgálat) szerint a nyitottság és a barátságosság többnyire nem függött össze az elemzett szorongásos, depressziós és szerhasználati diagnózisokkal. A nyitottság tehát az elemzett diagnózisok alapján nem jelez betegséget. A szokatlan gondolkodás ettől még lehet önmagában ártalmatlan stílus, de tartós, ijesztő vagy a valóságtól elszakadó formája már szakember elé tartozik (lásd „Mikor érdemes segítséget kérni?”).
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A tartomány 12 és 60 közötti összpontszám. A sávok (22 alatt, 23–30, 31–42, 43–50, 51 fölött) a platform helyi konvenciói, nem publikált normák.
+A tartomány 12 és 60 közötti összpontszám. Az öt helyi sáv: 22 vagy kevesebb (nagyon alacsony), 23–30 (alacsony), 31–42 (közepes), 43–50 (magas), 51 vagy több (nagyon magas). Ezek a platform helyi konvenciói, nem publikált normák. Az alábbi három csoport ezeket vonja össze.
 
-**Alacsony (30 alatt).** Gyakorlatiasabb, konkrét gondolkodás. A tények, az eljárások és a bevált utak fontosabbak, mint az elméletek és a szokatlan élmények.
+**Alacsony (30 vagy kevesebb).** Gyakorlatiasabb, konkrét gondolkodás. A tények, az eljárások és a bevált utak fontosabbak, mint az elméletek és a szokatlan élmények.
 
 **Közepes (31–42).** Nyitott vagy az újra, de nem élsz állandó keresésben. A helyzet határozza meg, mikor választod az újat és mikor a megszokottat.
 
-**Magas (43 fölött).** Erős kíváncsiság, képzelőerő és esztétikai érzék. Az új ötletek és élmények érdekelnek, a változatosság energiát ad.
+**Magas (43 vagy több).** Erős kíváncsiság, képzelőerő és esztétikai érzék. Az új ötletek és élmények érdekelnek, a változatosság energiát ad.
 
 Egyik sáv sem „jó” vagy „rossz”. A kérdés az, hogy a profilod illik-e az életedhez, és ha nem, hol okoz súrlódást.
 
@@ -148,15 +152,29 @@ A tartomány hat aspektusra bontható. Két tétel aspektusonként nem ad megbí
 
 **Képzelőerő.** Gazdag belső világ, a „mi lenne, ha” gondolatok. Előny az alkotásban, hátrány lehet, ha elszakít a jelentől.
 
+[példa] Magas póluson: „A buszon végigképzelem, kik laknak a ház ablakai mögött.” Alacsony póluson: „A buszon ablakot nézek, vagy a telefonomat.”
+
 **Esztétikai érdeklődés.** Érzékenység a művészetre, a természet szépségére, a zenére. Gyakran mély élményekkel jár.
+
+[példa] Magas póluson: „Egy dallam miatt megállok az utcán.” Alacsony póluson: „A zene háttér, nem keresem.”
 
 **Érzelmek átélése.** A saját és mások érzelmeinek mély észlelése. Gazdagítja az életet, de megterhelő is lehet.
 
+[példa] Magas póluson: „Egy film után napokig bennem marad a hangulata.” Alacsony póluson: „Az érzéseim egyszerűek, nem elemezgetem őket.”
+
 **Kalandvágy.** Vágy a változatosságra, új helyekre, szokatlan tevékenységekre. A rutin unalmas, a bizonytalanság vonzó.
+
+[példa] Magas póluson: „Szívesen elmegyek úgy, hogy nem tudom, hol alszom.” Alacsony póluson: „Szeretem tudni, mi vár rám.”
 
 **Intellektuális érdeklődés.** Öröm az elvont, összetett problémákon való gondolkodásban, a „miért” kérdezésében.
 
+[példa] Magas póluson: „Egy jó kérdésen napokig elgondolkodom.” Alacsony póluson: „Inkább a megoldás érdekel, mint az elmélet.”
+
 **Az értékek rugalmassága.** Nyitottság a szokatlan értékekre és nézetekre. Alacsony értékénél a hagyományos értékek stabilitása, magas értéknél a nézetek vizsgálata jellemző.
+
+[példa] Magas póluson: „Szívesen meghallgatom azt is, akivel nem értek egyet.” Alacsony póluson: „Amit a családomtól tanultam, abban megbízom.”
+
+[modell] Más személyiségmodellekben ez a tartomány némileg máshogy van felosztva: a HEXACO-modellben például szintén „nyitottságnak” hívják, de más aspektusokra bontják, és van olyan megközelítés, amely „intellektus” néven tárgyalja. Ezért a különböző kérdőívek nyitottság-pontszámát ne vesd össze pontról pontra: a név hasonló, a tartalom nem teljesen azonos.
 
 ## A nyitottság és a változás
 
@@ -182,7 +200,7 @@ A nyitottság és a jóllét kapcsolata kevésbé egyértelmű, mint a többi ta
 
 ## Mikor érdemes segítséget kérni?
 
-A nyitottság önmagában nem ok segítségkérésre. Ha viszont a magas nyitottság mellett tartós feszültséget, elszigetelődést, kényszeres ötletgyártást, alvászavart vagy a valóságtól való eltávolodás érzését tapasztalod, beszélj háziorvossal vagy pszichológussal. Ha az alacsony nyitottság miatt a változás elkerülése kapcsolatokat, munkát vagy egészséget veszélyeztet, szintén érdemes tanácsot kérni. A kérdőív ilyen helyzetben csak kiindulópont, nem vizsgálat.
+A nyitottság önmagában nem ok segítségkérésre. A határ nem az, hogy mennyire szokatlanok a gondolataid, hanem hogy mit tesznek veled. Egy szokatlan hit vagy érdeklődés, amely nem rémít meg, nem szakít el a környezetedtől, és meg tudod beszélni másokkal, általában az egyéni stílus része. Más a helyzet, ha a gondolataid ijesztővé válnak, a környezeted többször jelzi, hogy aggódik érted, vagy úgy érzed, hogy nem tudod megkülönböztetni, mi történik valójában. Ugyanígy érdemes szakemberhez fordulnod, ha napokon-heteken át alig alszol, mégis tele vagy energiával, és a gondolataid vagy ötleteid száguldanak, miközben a munkád, a kapcsolataid vagy a pénzügyeid sérülnek. Az ötleteid bősége önmagában nem ok erre: akkor jelez problémát, ha alvás nélkül, egyre fokozódva, a megszokott működésedtől eltérően jelentkezik. Ha viszont a magas nyitottság mellett tartós feszültséget, elszigetelődést, kényszeres ötletgyártást, alvászavart vagy a valóságtól való eltávolodás érzését tapasztalod, beszélj háziorvossal vagy pszichológussal. Ha az alacsony nyitottság miatt a változás elkerülése kapcsolatokat, munkát vagy egészséget veszélyeztet, szintén érdemes tanácsot kérni. A kérdőív ilyen helyzetben csak kiindulópont, nem vizsgálat. Ha rosszul vagy, és beszélnél valakivel, a Lelki Elsősegély Telefonszolgálat (116-123) bármikor hívható, közvetlen veszélyben a 112.
 
 ## Hogyan használd az eredményt?
 
@@ -218,11 +236,11 @@ Mit érdemes megfigyelni? A kiválasztás volt a döntő lépés, és a külső 
 
 [kérdés] Melyik félkész ötletedet fejeznéd be, ha csak egyet választhatnál?
 
-### Gábor, 55 éves, műszaki ellenőr
+### Dezső, 55 éves, műszaki ellenőr
 
-Gábor harminc éve ugyanazt a munkát végzi, és kiváló. Az új szoftver bevezetésekor ellenáll: „Eddig is működött.” A fia gyakran javasol neki új dolgokat, de Gábor mindig azt kérdezi, mi a gyakorlati haszna. A munkahelyén nyugdíj előtt áll, és fél, hogy a változás „kisöpri” őt.
+Dezső harminc éve ugyanazt a munkát végzi, és kiváló. Az új szoftver bevezetésekor ellenáll: „Eddig is működött.” A fia gyakran javasol neki új dolgokat, de Dezső mindig azt kérdezi, mi a gyakorlati haszna. A munkahelyén nyugdíj előtt áll, és fél, hogy a változás „kisöpri” őt.
 
-[példa] Gábornál az alacsony nyitottság stabilitást ad, de a változás kényszerében szorongást okoz. A séma nem hiba, hanem biztonságkereső stílus.
+[példa] Dezsőnél az alacsony nyitottság stabilitást ad, de a változás kényszerében szorongást okoz. A stílus nem hiba, hanem biztonságkereső működés.
 
 A fia egyszer azt mondja:
 
@@ -230,7 +248,7 @@ A fia egyszer azt mondja:
 > „És ha nem megy?”
 > „Akkor visszatérsz a régihez, de legalább tudod, miért.”
 
-Gábor egy délután kipróbálja. Estére megállapítja: „Három lépés helyett kettő, de a keresés kényelmetlen.” Másnap megkéri a kollégát, hogy mutassa meg a keresést. Később azt mondja: „Nem szeretem, de megtanultam.”
+Dezső egy délután kipróbálja. Estére megállapítja: „Három lépés helyett kettő, de a keresés kényelmetlen.” Másnap megkéri a kollégát, hogy mutassa meg a keresést. Később azt mondja: „Nem szeretem, de megtanultam.”
 
 Mit érdemes megfigyelni? A kis, időkorlátos kísérlet csökkentette a tétet. A „visszatérhetsz” mondat biztonságot adott. A gyakorlati érv (két lépés három helyett) volt a fordulópont.
 
@@ -254,7 +272,7 @@ Mit érdemes megfigyelni? A megoldás nem az volt, hogy Dóra kevésbé nyitott 
 
 [kérdés] Hol találsz olyan közeget, amelyben a legmélyebb érdeklődésed természetes?
 
-**Mit mutat a három történet együtt?** Petra a magas nyitottsághoz struktúrát, Gábor az alacsony nyitottsághoz kis kísérleteket, Dóra a magas nyitottsághoz hozzá illő közeget talált. Egyiküknél sem a vonás megváltoztatása volt a megoldás, hanem a környezet és a viselkedés hozzáigazítása.
+**Mit mutat a három történet együtt?** Petra a magas nyitottsághoz struktúrát, Dezső az alacsony nyitottsághoz kis kísérleteket, Dóra a magas nyitottsághoz hozzá illő közeget talált. Egyiküknél sem a vonás megváltoztatása volt a megoldás, hanem a környezet és a viselkedés hozzáigazítása.
 
 ## Kommunikációs példák
 

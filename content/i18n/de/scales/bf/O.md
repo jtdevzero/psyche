@@ -25,9 +25,11 @@ Offenheit misst nicht, wie klug du bist, wie künstlerisch du bist oder welche p
 
 ## Wie es funktioniert {d}
 
-Das Wesen der Offenheit besteht darin, dass sich deine Aufmerksamkeit tendenziell dem Unbekannten zuwendet und dort bleibt. Ein Mensch mit hoher Offenheit erlebt Ungewissheit als Reiz, ein Mensch mit niedriger Offenheit eher als Risiko. Das ist keine bewusste Entscheidung: Das erste, automatische Gefühl ist ein anderes.
+Das Wesen der Offenheit ist, dass sich deine Aufmerksamkeit dem Unbekannten zuwendet und dort bleibt.
 
-Von den fünf Domänen ist diese die am wenigsten „emotionale“: Es geht nicht um Stimmung oder soziale Energie, sondern darum, was dein Interesse weckt und wie viel Vielfalt du aushältst. Gleichzeitig gehört das tiefe Erleben von Gefühlen (eine der Facetten) zur Offenheit, weshalb ein hoher Wert auch mit Empfindsamkeit einhergeht.
+[modell] Eine mögliche Deutung ist, dass ein Mensch mit hoher Offenheit Ungewissheit eher als Reiz erlebt, ein Mensch mit niedriger Offenheit eher als Risiko. Das ist nicht unbedingt eine bewusste Entscheidung: Möglicherweise ist schon das erste, automatische Gefühl ein anderes.
+
+[modell] Von den fünf Bereichen steht dieser der Stimmung am fernsten: Es geht nicht um Stimmung oder soziale Energie, sondern darum, was dein Interesse weckt und wie viel Vielfalt du erträgst. Gleichzeitig gehört das tiefe Erleben von Gefühlen (einer der Aspekte) zur Offenheit, deshalb geht ein hoher Wert auch mit Empfindsamkeit einher.
 
 [példa] Zwei Kollegen bekommen dieselbe Aufgabe: Sie sollen eine neue Methode für einen sich wiederholenden Ablauf entwickeln. Der eine skizziert sofort drei Varianten, und die dritte ist bereits ungewöhnlich. Der andere fragt: „Warum verbessern wir nicht einfach die alte?“ Beide Fragen sind nützlich, und das Team braucht beide.
 
@@ -45,7 +47,7 @@ Woher Persönlichkeitsmerkmale stammen, kann der Fragebogen nicht entscheiden. N
 
 [modell] Den Theorien zufolge kann die Offenheit gestärkt werden, wenn du als Kind vielfältige Erfahrungen, Bücher, Reisen und Gespräche bekommen hast und wenn das Fragen belohnt wurde. Sie kann geschwächt werden, wenn dein Umfeld strenge Regeln, wenig Abwechslung oder das Vermeiden von Ungewissheit betont hat. Die möglichen Wege können sich mischen, und keiner von ihnen ist eine sichere Erklärung.
 
-[kutatás] Nach der Metaanalyse von Roberts und Kolleginnen und Kollegen aus dem Jahr 2006 (92 Stichproben) nimmt die Offenheit in der Jugend zu und im Alter wieder ab. Das ist der durchschnittliche Lebensverlauf: Deine eigene Entwicklung kann davon abweichen.
+Die durchschnittliche Veränderung mit dem Alter wird weiter unten im Abschnitt „Offenheit und Veränderung“ beschrieben (Roberts et al. 2006). Es ist ein Gruppendurchschnitt: Die individuelle Entwicklung kann abweichen.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -93,9 +95,11 @@ Die Offenheit wird aktiv, wenn etwas Neues, Ungewöhnliches oder Komplexes aufta
 
 **Arbeit.** Hohe Offenheit ist in innovativen, forschenden, gestaltenden und beratenden Rollen ein Vorteil. Niedrige Offenheit ist es in präziser, praktischer, verfahrensorientierter Arbeit. Kreative Rollen neigen zur Unorganisiertheit, wenn die Gewissenhaftigkeit niedrig ist.
 
-**Lernen.** Nach Poropats Metaanalyse von 2009 hängt die schulische und akademische Leistung mit Verträglichkeit, Gewissenhaftigkeit und Offenheit zusammen. Der Zusammenhang mit der Offenheit ist schwächer als der mit der Gewissenhaftigkeit, aber tieferes Interesse unterstützt das Lernen.
+**Lernen.** Laut Poropats Metaanalyse von 2009 hängt die schulische und akademische Leistung mit Verträglichkeit, Gewissenhaftigkeit und Offenheit zusammen. Der Zusammenhang mit der Offenheit ist schwächer als der mit der Gewissenhaftigkeit.
 
-**Freundschaft.** Menschen mit hoher Offenheit befreunden sich oft mit vielen verschiedenen Menschen, während Menschen mit niedriger Offenheit sich in einem gut bekannten Kreis vertiefen.
+[modell] Eine mögliche Erklärung ist, dass tieferes Interesse das Lernen unterstützt, doch der Zusammenhang allein beweist das nicht.
+
+[példa] **Freundschaft.** Es kommt vor, dass ein Mensch mit hoher Offenheit mit sehr verschiedenen Menschen befreundet ist, während ein Mensch mit niedriger Offenheit in einem vertrauten Kreis in die Tiefe geht. Das ist ein häufiges Muster, aber keine Regel.
 
 **Gesundheit und Lebensstil.** Neue Speisen, Reisen und Sportarten auszuprobieren kann ein Vorteil sein. Bei niedriger Offenheit können bewährte Gewohnheiten schützen, sie können Veränderung aber auch behindern, wenn sie aus gesundheitlichen Gründen nötig ist.
 
@@ -121,17 +125,17 @@ Die Offenheit wird aktiv, wenn etwas Neues, Ungewöhnliches oder Komplexes aufta
 
 **Emotionale Empfindsamkeit.** Das tiefe Erleben von Gefühlen gehört zur Offenheit, der Neurotizismus dagegen misst, wie häufig negative Gefühle auftreten. Die beiden sind verschieden.
 
-**Klinische Zustände.** Nach der Metaanalyse von Kotov und Kolleginnen und Kollegen aus dem Jahr 2010 (175 Studien) hingen Offenheit und Verträglichkeit mit den untersuchten Angst-, Depressions- und Substanzkonsum-Diagnosen größtenteils nicht zusammen. Offenheit weist also nicht auf eine Krankheit hin, und ungewöhnliches Denken ist kein Symptom.
+**Klinische Zustände.** Laut der Metaanalyse von Kotov und Kollegen aus dem Jahr 2010 (175 Studien) hing Offenheit, ebenso wie Verträglichkeit, überwiegend nicht mit den untersuchten Angst-, depressiven und Substanzkonsumdiagnosen zusammen. Offenheit weist also, bezogen auf die untersuchten Diagnosen, nicht auf eine Erkrankung hin. Ungewöhnliches Denken kann an sich ein harmloser Stil sein, doch eine anhaltende, beängstigende Form, die sich von der Wirklichkeit löst, gehört zu einer Fachperson (siehe „Wann lohnt es sich, Hilfe zu suchen?“).
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die Domäne ist ein Gesamtwert zwischen 12 und 60. Die Bereiche (unter 22, 23–30, 31–42, 43–50, über 51) sind lokale Konventionen der Plattform, keine veröffentlichten Normen.
+Der Bereich ist ein Gesamtwert zwischen 12 und 60. Die fünf lokalen Bänder: 22 oder weniger (sehr niedrig), 23–30 (niedrig), 31–42 (mittel), 43–50 (hoch), 51 oder mehr (sehr hoch). Das sind lokale Konventionen der Plattform, keine veröffentlichten Normen. Die drei Gruppen unten fassen sie zusammen.
 
-**Niedrig (unter 30).** Praktischeres, konkretes Denken. Fakten, Verfahren und bewährte Wege sind wichtiger als Theorien und ungewöhnliche Erfahrungen.
+**Niedrig (30 oder weniger).** Praktischeres, konkreteres Denken. Fakten, Verfahren und bewährte Wege sind wichtiger als Theorien und ungewöhnliche Erfahrungen.
 
 **Mittel (31–42).** Du bist offen für Neues, lebst aber nicht in ständiger Suche. Die Situation bestimmt, wann du das Neue wählst und wann das Gewohnte.
 
-**Hoch (über 43).** Starke Neugier, Vorstellungskraft und ästhetisches Empfinden. Neue Ideen und Erfahrungen interessieren dich, und Abwechslung gibt dir Energie.
+**Hoch (43 oder mehr).** Starke Neugier, Vorstellungskraft und ästhetisches Empfinden. Neue Ideen und Erfahrungen interessieren dich, Abwechslung gibt dir Energie.
 
 Kein Bereich ist „gut“ oder „schlecht“. Die Frage ist, ob dein Profil zu deinem Leben passt, und wenn nicht, wo es Reibung verursacht.
 
@@ -141,15 +145,29 @@ Die Domäne lässt sich in sechs Facetten unterteilen. Zwei Items pro Facette er
 
 **Vorstellungskraft.** Eine reiche Innenwelt, „Was wäre, wenn“-Gedanken. Ein Vorteil beim Gestalten, ein Nachteil, wenn sie dich von der Gegenwart entfernt.
 
+[példa] Hoher Pol: „Im Bus male ich mir aus, wer hinter den Fenstern der Häuser wohnt.“ Niedriger Pol: „Im Bus schaue ich aus dem Fenster oder auf mein Handy.“
+
 **Ästhetisches Interesse.** Empfänglichkeit für Kunst, die Schönheit der Natur, Musik. Sie geht oft mit tiefen Erlebnissen einher.
+
+[példa] Hoher Pol: „Wegen einer Melodie bleibe ich auf der Straße stehen.“ Niedriger Pol: „Musik ist Hintergrund, ich suche sie nicht.“
 
 **Gefühle erleben.** Tiefes Wahrnehmen der eigenen und fremden Gefühle. Es bereichert das Leben, kann aber auch belastend sein.
 
+[példa] Hoher Pol: „Nach einem Film bleibt seine Stimmung tagelang in mir.“ Niedriger Pol: „Meine Gefühle sind einfach, ich grüble nicht darüber.“
+
 **Abenteuerlust.** Wunsch nach Abwechslung, neuen Orten, ungewöhnlichen Tätigkeiten. Routine ist langweilig, Ungewissheit ist anziehend.
+
+[példa] Hoher Pol: „Ich breche gern auf, ohne zu wissen, wo ich schlafe.“ Niedriger Pol: „Ich weiß gern, was mich erwartet.“
 
 **Intellektuelles Interesse.** Freude am Nachdenken über abstrakte, komplexe Probleme, am Fragen nach dem „Warum“.
 
+[példa] Hoher Pol: „Über eine gute Frage kann ich tagelang nachdenken.“ Niedriger Pol: „Mich interessiert die Lösung mehr als die Theorie.“
+
 **Flexibilität der Werte.** Offenheit für ungewöhnliche Werte und Ansichten. Bei einem niedrigen Wert ist die Stabilität traditioneller Werte typisch, bei einem hohen die Prüfung von Ansichten.
+
+[példa] Hoher Pol: „Ich höre gern auch jemandem zu, dem ich nicht zustimme.“ Niedriger Pol: „Dem, was ich von meiner Familie gelernt habe, vertraue ich.“
+
+[modell] In anderen Persönlichkeitsmodellen ist dieser Bereich etwas anders aufgeteilt: Im HEXACO-Modell heißt er zum Beispiel ebenfalls „Offenheit“, wird aber in andere Aspekte gegliedert, und manche Ansätze behandeln ihn unter dem Namen „Intellekt“. Vergleiche deshalb die Offenheitswerte verschiedener Fragebögen nicht Punkt für Punkt: Der Name ist ähnlich, der Inhalt nicht ganz identisch.
 
 ## Offenheit und Veränderung
 
@@ -175,7 +193,7 @@ Der Zusammenhang zwischen Offenheit und Wohlbefinden ist weniger eindeutig als b
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 
-Offenheit an sich ist kein Grund, Hilfe zu suchen. Wenn du aber bei hoher Offenheit anhaltende Anspannung, Isolation, zwanghaftes Ideenproduzieren, Schlafstörungen oder das Gefühl erlebst, dich von der Wirklichkeit zu entfernen, sprich mit einem Hausarzt oder einer Psychologin. Wenn bei niedriger Offenheit das Vermeiden von Veränderung Beziehungen, Arbeit oder Gesundheit gefährdet, lohnt es sich ebenfalls, Rat einzuholen. In einer solchen Situation ist der Fragebogen nur ein Ausgangspunkt, keine Untersuchung.
+Offenheit allein ist kein Grund, Hilfe zu suchen. Die Grenze liegt nicht darin, wie ungewöhnlich deine Gedanken sind, sondern darin, was sie mit dir machen. Ein ungewöhnlicher Glaube oder ein ungewöhnliches Interesse, das dich nicht ängstigt, dich nicht von deinem Umfeld trennt und über das du mit anderen sprechen kannst, gehört in der Regel zum individuellen Stil. Anders ist es, wenn deine Gedanken beängstigend werden, dein Umfeld wiederholt sagt, dass es sich um dich sorgt, oder du das Gefühl hast, nicht unterscheiden zu können, was wirklich geschieht. Ebenso lohnt sich der Weg zu einer Fachperson, wenn du tage- oder wochenlang kaum schläfst und trotzdem voller Energie bist, deine Gedanken oder Ideen rasen und dabei deine Arbeit, deine Beziehungen oder deine Finanzen leiden. Eine Fülle an Ideen allein ist dafür kein Grund: Sie weist auf ein Problem hin, wenn sie ohne Schlaf, immer stärker und anders als dein gewohntes Funktionieren auftritt. Wenn du aber neben hoher Offenheit anhaltende Anspannung, Isolation, zwanghafte Ideenproduktion, Schlafstörungen oder das Gefühl bemerkst, dich von der Wirklichkeit zu entfernen, sprich mit einer Hausärztin, einem Hausarzt oder einer Psychologin bzw. einem Psychologen. Wenn bei niedriger Offenheit das Vermeiden von Veränderung Beziehungen, Arbeit oder Gesundheit gefährdet, ist es ebenfalls sinnvoll, sich beraten zu lassen. In einer solchen Lage ist der Fragebogen nur ein Ausgangspunkt, keine Untersuchung. Wenn es dir schlecht geht und du mit jemandem sprechen möchtest, ist der Lelki Elsősegély Telefonszolgálat (ungarischer seelischer Erste-Hilfe-Telefondienst, 116-123) jederzeit erreichbar; bei unmittelbarer Gefahr 112.
 
 ## Wie du das Ergebnis nutzen kannst
 
@@ -211,11 +229,11 @@ Was lohnt sich zu beobachten? Das Auswählen war der entscheidende Schritt, und 
 
 [kérdés] Welche halbfertige Idee würdest du beenden, wenn du nur eine wählen dürftest?
 
-### Gábor, 55 Jahre, technischer Prüfer
+### Dezső, 55 Jahre, technischer Prüfer
 
-Gábor macht seit dreißig Jahren dieselbe Arbeit, und er ist hervorragend darin. Bei der Einführung der neuen Software wehrt er sich: „Bisher hat es auch funktioniert.“ Sein Sohn schlägt ihm oft Neues vor, aber Gábor fragt immer, was der praktische Nutzen ist. Bei der Arbeit steht er kurz vor der Rente und fürchtet, dass die Veränderung ihn „wegfegt“.
+Dezső macht seit dreißig Jahren dieselbe Arbeit, und er ist hervorragend darin. Bei der Einführung der neuen Software wehrt er sich: „Bisher hat es auch funktioniert.“ Sein Sohn schlägt ihm oft Neues vor, aber Dezső fragt immer, was der praktische Nutzen ist. Bei der Arbeit steht er kurz vor der Rente und fürchtet, dass die Veränderung ihn „wegfegt“.
 
-[példa] Bei Gábor gibt niedrige Offenheit Stabilität, verursacht aber unter dem Zwang zur Veränderung Angst. Das Schema ist kein Fehler, sondern ein sicherheitssuchender Stil.
+[példa] Bei Dezső gibt die niedrige Offenheit Stabilität, löst aber unter dem Zwang zur Veränderung Angst aus. Der Stil ist kein Fehler, sondern eine Form, Sicherheit zu suchen.
 
 Sein Sohn sagt einmal:
 
@@ -223,7 +241,7 @@ Sein Sohn sagt einmal:
 > „Und wenn es nicht klappt?“
 > „Dann kehrst du zur alten zurück, aber du weißt wenigstens, warum.“
 
-Gábor probiert es an einem Nachmittag aus. Am Abend stellt er fest: „Zwei Schritte statt drei, aber die Suche ist unbequem.“ Am nächsten Tag bittet er einen Kollegen, ihm die Suche zu zeigen. Später sagt er: „Ich mag sie nicht, aber ich habe sie gelernt.“
+Dezső probiert es an einem Nachmittag aus. Am Abend stellt er fest: „Zwei Schritte statt drei, aber die Suche ist unbequem.“ Am nächsten Tag bittet er einen Kollegen, ihm die Suche zu zeigen. Später sagt er: „Ich mag sie nicht, aber ich habe sie gelernt.“
 
 Was lohnt sich zu beobachten? Das kleine, zeitlich begrenzte Experiment senkte den Einsatz. Der Satz „du kannst zurückkehren“ gab Sicherheit. Das praktische Argument (zwei Schritte statt drei) war der Wendepunkt.
 
@@ -247,7 +265,7 @@ Was lohnt sich zu beobachten? Die Lösung war nicht, dass Dóra weniger offen wi
 
 [kérdés] Wo findest du ein Umfeld, in dem dein tiefstes Interesse selbstverständlich ist?
 
-**Was zeigen die drei Geschichten zusammen?** Petra fand Struktur für hohe Offenheit, Gábor kleine Experimente für niedrige Offenheit, Dóra ein passendes Umfeld für hohe Offenheit. Bei keinem von ihnen war die Lösung, das Merkmal zu verändern, sondern das Umfeld und das Verhalten anzupassen.
+**Was zeigen die drei Geschichten zusammen?** Petra fand Struktur für hohe Offenheit, Dezső kleine Experimente für niedrige Offenheit, Dóra ein passendes Umfeld für hohe Offenheit. Bei keinem von ihnen war die Lösung, das Merkmal zu verändern, sondern das Umfeld und das Verhalten anzupassen.
 
 ## Beispiele für die Kommunikation
 

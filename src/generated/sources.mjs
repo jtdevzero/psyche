@@ -506,7 +506,7 @@ export const sourcesData8={
   2004
  ],
  "poropat2009": [
-  "Poropat és mtsai · A meta-analysis of the five-factor model of personality and academic performance",
+  "Poropat · A meta-analysis of the five-factor model of personality and academic performance",
   "Metaanalízis",
   "19254083",
   2009
@@ -4445,6 +4445,24 @@ export const sourcesData8={
   "Treynor és mtsai · Rumination reconsidered: a psychometric analysis",
   "Az eredeti közlemény (RRS-10)",
   "https://doi.org/10.1023/A:1023910315561",
+  2003
+ ],
+ "diener2006": [
+  "Diener és mtsai · Beyond the hedonic treadmill: revising the adaptation theory of well-being",
+  "Elméleti áttekintés",
+  "16719675",
+  2006
+ ],
+ "diener1995": [
+  "Diener és Diener · Cross-cultural correlates of life satisfaction and self-esteem",
+  "Keresztmetszeti vizsgálat (31 ország, 13 118 egyetemista)",
+  "7738768",
+  1995
+ ],
+ "martin2003": [
+  "Martin és mtsai · Individual differences in uses of humor and their relation to psychological well-being: Development of the Humor Styles Questionnaire",
+  "Mérőeszköz-fejlesztés (humorstílusok)",
+  "https://doi.org/10.1016/S0092-6566(02)00534-2",
   2003
  ]
 }

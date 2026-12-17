@@ -15,17 +15,31 @@ title: Humor
 
 ## Was die Skala misst und was nicht {d}
 
-Der Humor besteht aus drei selbstbeschreibenden Sätzen auf einer fünfstufigen Skala, ohne umgepoltes Item. Der Satz ist eine verkürzte, lokale Zusammenstellung des VIA-72, lässt sich also nicht mit dem offiziellen VIA-IS gleichsetzen, und eine Validierung der ungarischen Fassung habe ich nicht gefunden.
+Die Humor-Skala besteht aus drei selbstbeschreibenden Aussagen auf einer fünfstufigen Skala, ohne umgepolte Items. Der Satz ist eine verkürzte, lokale Zusammenstellung des VIA-72, deshalb nicht mit dem offiziellen VIA-IS gleichzusetzen, und seine ungarische Validierung ist nicht bekannt.
 
-Die Items fragen nach dem Zum-Lachen-Bringen, nach der Wichtigkeit des Humors und nach der Verspieltheit. Sie unterscheiden die Humorstile nicht: Freundlicher, selbststärkender, spöttischer und selbstabwertender Humor können denselben Punktwert ergeben. Das ist wichtig, denn nach der Forschung kommt es auf den Stil an. Die Skala misst weder Humorfähigkeit noch Witz noch das Lachen anderer.
+Die Items fragen nach dem Zum-Lachen-Bringen, der Wichtigkeit von Humor und nach Verspieltheit. Sie unterscheiden die Humorstile nicht: Freundlicher, selbststärkender, spöttischer und selbstabwertender Humor können denselben Punkt ergeben. Das ist wichtig, weil der Stil nach der Forschung zählt (siehe „Die vier Humorstile“ unten). Die Skala misst weder Humorfähigkeit noch Witz noch das Lachen anderer.
 
 Bei drei Antworten ist ein einziger Punkt eine auffällige Verschiebung. Die Bereiche sind bloß hier gezogene Einteilungen, keine Norm.
+
+## Die vier Humorstile
+
+[modell] Die Humorstil-Forschung (Martin et al. 2003) unterscheidet vier Arten. Die Bezeichnungen erscheinen in der späteren Metaanalyse (Jiang et al. 2020) ebenso.
+
+**Freundlich.** Du lachst gemeinsam mit anderen und lockerst die Stimmung. Beispiel: „Na, diese Besprechung hat länger gedauert als das Braten eines Schnitzels.“
+
+**Selbststärkend.** Du kannst deine eigenen Schwierigkeiten mit humorvollem Blick sehen und gewinnst so Abstand. Beispiel: „Ich habe schon wieder verschlafen; wenigstens hat der Morgenkaffee sich ausgeruht.“
+
+**Spöttisch.** Das Lachen geht auf Kosten anderer: Sticheln, Verspotten. Beispiel: „Klar, du weißt es ja immer am besten.“
+
+**Selbstabwertend.** Du machst deinen eigenen Wert für das Lachen klein. Beispiel: „Ich bin sowieso unfähig, lacht ruhig über mich.“
+
+[magyarázat] Laut der Metaanalyse gehen die ersten beiden mit Wohlbefinden einher, die letzten beiden mit vermindertem Wohlbefinden. Die Grenze ist nicht immer scharf: Derselbe Satz kann zu einem engen Freund gesagt freundlich sein und zu einer weniger vertrauten Kollegin gesagt verletzend. Die Drei-Item-Skala kann die Stile nicht trennen, deshalb lohnt es sich, neben dem Wert selbst zu fragen, welchen Stil du am meisten nutzt.
 
 ## Wie es funktioniert {d}
 
 [modell] Humor kann ein sozialer und auch ein innerer Regulator sein: Er bringt Menschen näher, mildert Spannung und verschafft dir einen Schritt Abstand zu einer schweren Situation. Dasselbe Lachen kann aber auch anderem dienen: Es kann einen Schmerz verdecken oder auf Kosten anderer gehen.
 
-[kutatás] Jiang und Kollegen (2020) fanden in einer Metaanalyse von 85 Studien mit 27.562 Teilnehmenden, dass der freundliche und der selbststärkende Humorstil positiv, der spöttische und der selbstabwertende negativ mit dem subjektiven Wohlbefinden einhergingen. Kultur und Alter veränderten den Zusammenhang nicht nennenswert.
+[kutatás] In einer Metaanalyse von 85 Studien mit 27 562 Teilnehmenden (Jiang et al., 2020) gingen freundlicher und selbststärkender Humorstil positiv, spöttischer und selbstabwertender negativ mit subjektivem Wohlbefinden einher. Laut den Autoren veränderten weder Kultur noch Alter den Zusammenhang.
 
 [kutatás] Ruch und Kollegen (2010) fanden in einer Online-Stichprobe von 42.964 Personen, dass der Wert des Humors als Charakterstärke bis zum Alter von 50 Jahren sank und durchgängig mit Lebenszufriedenheit sowie mit dem angenehmen und dem engagierten Leben einherging, am schwächsten mit dem sinnerfüllten Leben.
 
@@ -41,7 +55,9 @@ Woraus dein Humor geworden ist, zeigt der Fragebogen nicht. Die vier folgenden M
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
-Hinter dem Humor kann das Bedürfnis nach Verbindung, Leichtigkeit und Spannungslösung stehen. Wer dauerhaft die „fröhliche“ Rolle trägt, sehnt sich oft danach, auch ernst genommen zu werden.
+Hinter Humor kann das Bedürfnis nach Verbindung, Leichtigkeit und Spannungsabbau stehen.
+
+[modell] Es kommt vor, dass jemand, der dauerhaft die „fröhliche“ Rolle spielt, sich danach sehnt, auch ernst genommen zu werden.
 
 Ein häufiger innerer Konflikt: „Wenn ich den Witz weglasse, wer bin ich dann?“ Ein anderer: „Wenn ich Witze mache, nimmt man mich nicht ernst.“ Beide handeln von der Spannung zwischen Rolle und wahrem Ich.
 
@@ -90,7 +106,7 @@ In der aufbauenden Variante des aufrechterhaltenden Kreislaufs bringt das Lachen
 
 **Humor und Vermeidung.** Lachen kann öffnen oder verschließen.
 
-**Humor und manische Stimmung.** Hinter übermäßiger, ungesteuerter Heiterkeit kann ein eigener Zustand stehen; der Wert ist keine Diagnose.
+**Humor und anhaltend gehobene Stimmung.** Anhaltend übertriebene, ungebremste Heiterkeit, bei der du kaum schläfst und sich dein gewohntes Funktionieren verändert, ist keine Stärke des Humors, sondern ein Zeichen, das eine Fachperson ansehen sollte. Der Wert ist keine Diagnose.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
@@ -106,7 +122,7 @@ Die VIA achtet auf die Rangfolge: wo der Humor unter den anderen 23 Stärken ste
 
 ## Fallbeispiele
 
-Réka, Gábor und Margit sind erfundene Figuren.
+Réka, Ottó und Margit sind erfundene Figuren.
 
 ### Réka, 31, Kindergartenpädagogin
 
@@ -125,21 +141,21 @@ Was lohnt sich zu beobachten? Neben dem Humor hat auch der Ernst seinen Platz.
 
 [kérdés] Wann würdest du keine Witze machen und tust es trotzdem?
 
-### Gábor, 47, Bauleiter
+### Ottó, 47, Bauleiter
 
-Gábor ist sarkastisch. Sein Team lacht, sein Sohn hat sich jedoch zurückgezogen.
+Ottó ist sarkastisch. Sein Team lacht, sein Sohn hat sich jedoch zurückgezogen.
 
-[példa] Gábors Humor ist spöttisch: Das Lachen geht auf Kosten anderer, und diese Nähe von ihm spürt er nicht.
+[példa] Ottós Humor ist spöttisch: Das Lachen geht auf Kosten anderer, und diese Nähe von ihm spürt er nicht.
 
 > „Papa, warum musst du dich immer über mich lustig machen?“
 > „Das war doch nur ein Witz.“
 > „Für mich nicht.“
 
-Gábor entschuldigt sich und probiert aus, den Witz über sich selbst zu machen, nicht über seinen Sohn.
+Ottó entschuldigt sich und probiert aus, den Witz über sich selbst zu machen, nicht über seinen Sohn.
 
 Was lohnt sich zu beobachten? Über die Wirkung von Humor entscheidet die andere Seite.
 
-[kérdés] In wessen Lachen steckt etwas von deiner Verletzung?
+[kérdés] Wem hat ein Witz von dir wehgetan, und hast du es bemerkt?
 
 ### Margit, 68, pensionierte Postbotin
 
@@ -157,7 +173,11 @@ Was lohnt sich zu beobachten? Humor kann zurückkehren, wenn er Raum bekommt.
 
 [kérdés] Welche deiner alten Geschichten würdest du gern erzählen?
 
-**Was ist das Gemeinsame?** Dasselbe Lachen kann eine Last sein (Réka), eine Kränkung (Gábor) oder eine leise Kraft (Margit).
+**Was ist das Gemeinsame?** Dasselbe Lachen kann eine Last sein (Réka), eine Kränkung (Ottó) oder eine leise Kraft (Margit).
+
+## Wann hilft Humor nicht?
+
+In manchen Situationen ist Humor eher eine Last als eine Hilfe: in der Trauer, in einer Krise, nach einem Trauma oder wenn jemand gerade Scham oder tiefe Traurigkeit erlebt. Dann kann das „Ich mach einfach einen Witz daraus“ von dem ablenken, was du fühlst, und das Gegenüber kann den Eindruck haben, nicht ernst genommen zu werden. Es ist in Ordnung, wenn du nicht lachen kannst: Schweigen, Gegenwart oder ein ernster Satz können auch Verbindung sein. Wenn Lachunfähigkeit und gedrückte Stimmung seit Wochen anhalten oder du nur noch in Witze flüchtest, um dem Verlust auszuweichen, lohnt es sich, mit jemandem zu sprechen; der Lelki Elsősegély Telefonszolgálat (116-123) ist jederzeit erreichbar, bei unmittelbarer Gefahr die 112.
 
 ## Beispiele für die Kommunikation
 
@@ -212,4 +232,4 @@ Wenn hinter dem Lachen seit Wochen Traurigkeit, Leere oder Scham steht, das Witz
 
 [magyarázat] Die Ergebnisse gelten auf Gruppenebene, sind Querschnittsdaten, stützen sich auf Selbstbericht und beziehen sich nicht auf die lokale Skala mit drei Items.
 
-Letzte Grenze: drei selbstbeschreibende Sätze, ohne Normen, keine Trennung der Humorstile; eine fachliche Durchsicht fehlt, und der Wert ist keine Diagnose.
+Letzte Grenze: drei selbstbeschreibende Aussagen, keine Norm, keine Unterscheidung der Humorstile; keine Fachperson hat es begutachtet, und der Wert ist keine Diagnose.

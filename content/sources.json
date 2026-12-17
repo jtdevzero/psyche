@@ -223,7 +223,12 @@
    "label": "Vaillancourt-Morel és mtsai · Maltreatment in Childhood and Perceived Partner Responsiveness in Adult Romantic Relationships: A Dyadic Daily Diary and Longitudinal Study",
    "type": "Párokon végzett napló- és követéses vizsgálat",
    "ref": "34866414",
-   "year": 2023
+   "year": 2023,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "arican2023": {
    "label": "Arican-Dinc és Gable · Responsiveness in romantic partners' interactions",
@@ -641,25 +646,45 @@
    "label": "Bruysters és mtsai · Overprotective parenting experiences and early maladaptive schemas in adolescence and adulthood: A systematic review and meta-analysis",
    "type": "Szisztematikus áttekintés és metaanalízis",
    "ref": "35927065",
-   "year": 2023
+   "year": 2023,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "tariq2021": {
    "label": "Tariq és mtsai · A meta-analysis of the relationship between early maladaptive schemas and depression in adolescence and young adulthood",
    "type": "Szisztematikus áttekintés és metaanalízis",
    "ref": "34109934",
-   "year": 2021
+   "year": 2021,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "ryan2026": {
    "label": "Ryan és mtsai · Intrusive parenting and adolescent internalizing and externalizing symptoms: Three-level meta-analytic reviews considering parenting concepts and methodology",
    "type": "Szisztematikus áttekintés és metaanalízis",
    "ref": "41511635",
-   "year": 2026
+   "year": 2026,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "zeng2026": {
    "label": "Zeng és mtsai · The association between parental psychological control and social anxiety among children and adolescents: A three-level meta-analysis",
    "type": "Szisztematikus áttekintés és metaanalízis",
    "ref": "42538526",
-   "year": 2026
+   "year": 2026,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "gerber2018": {
    "label": "Gerber és mtsai · A social comparison theory meta-analysis 60+ years on",
@@ -746,6 +771,11 @@
     "pmid": "15647135",
     "doi": "10.1207/s15327957pspr0204_5",
     "journal": "Pers Soc Psychol Rev"
+   },
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
    }
   },
   "roberts2006": {
@@ -759,6 +789,11 @@
     "pmid": "16435954",
     "doi": "10.1037/0033-2909.132.1.1",
     "journal": "Psychol Bull"
+   },
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
    }
   },
   "roberts2017": {
@@ -772,6 +807,11 @@
     "pmid": "28054797",
     "doi": "10.1037/bul0000088",
     "journal": "Psychol Bull"
+   },
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
    }
   },
   "vukasovic2015": {
@@ -785,6 +825,11 @@
     "pmid": "25961374",
     "doi": "10.1037/bul0000017",
     "journal": "Psychol Bull"
+   },
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
    }
   },
   "kotov2010": {
@@ -798,6 +843,11 @@
     "pmid": "20804236",
     "doi": "10.1037/a0020327",
     "journal": "Psychol Bull"
+   },
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
    }
   },
   "bogg2004": {
@@ -814,7 +864,7 @@
    }
   },
   "poropat2009": {
-   "label": "Poropat és mtsai · A meta-analysis of the five-factor model of personality and academic performance",
+   "label": "Poropat · A meta-analysis of the five-factor model of personality and academic performance",
    "type": "Metaanalízis",
    "ref": "19254083",
    "year": 2009,
@@ -824,6 +874,11 @@
     "pmid": "19254083",
     "doi": "10.1037/a0014996",
     "journal": "Psychol Bull"
+   },
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
    }
   },
   "anglim2020": {
@@ -837,6 +892,11 @@
     "pmid": "31944795",
     "doi": "10.1037/bul0000226",
     "journal": "Psychol Bull"
+   },
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
    }
   },
   "thielmann2020": {
@@ -2446,6 +2506,11 @@
     "pmid": "22148996",
     "doi": "10.1037/a0026355",
     "journal": "Emotion"
+   },
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
    }
   },
   "pond2012": {
@@ -2829,6 +2894,11 @@
     "pmid": "12703651",
     "doi": "10.1037/0022-3514.84.4.822",
     "journal": "J Pers Soc Psychol"
+   },
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
    }
   },
   "baer2006": {
@@ -2842,6 +2912,11 @@
     "pmid": "16443717",
     "doi": "10.1177/1073191105283504",
     "journal": "Assessment"
+   },
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
    }
   },
   "fresco2007": {
@@ -2894,6 +2969,11 @@
     "pmid": "23796855",
     "doi": "10.1016/j.cpr.2013.05.005",
     "journal": "Clin Psychol Rev"
+   },
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
    }
   },
   "watkins2008": {
@@ -3060,25 +3140,45 @@
    "label": "Killingsworth és Gilbert · A wandering mind is an unhappy mind",
    "type": "Tapasztalatmintavételes vizsgálat",
    "ref": "21071660",
-   "year": 2010
+   "year": 2010,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "grossman2011": {
    "label": "Grossman · Defining mindfulness by how poorly I think I pay attention during everyday awareness and other intractable problems for psychology's (re)invention of mindfulness: comment on Brown et al. (2011)",
    "type": "Módszertani vita (kommentár)",
    "ref": "22122674",
-   "year": 2011
+   "year": 2011,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "mrazek2013": {
    "label": "Mrazek és mtsai · Mindfulness training improves working memory capacity and GRE performance while reducing mind wandering",
    "type": "Randomizált kísérleti vizsgálat",
    "ref": "23538911",
-   "year": 2013
+   "year": 2013,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "taleb2024": {
    "label": "Taleb és mtsai · Translation and validation of the Arabic version of Mindful Attention Awareness Scale (MAAS) among the Lebanese population",
    "type": "Mérőeszköz-vizsgálat (arab változat, 483 fő)",
    "ref": "39661627",
-   "year": 2024
+   "year": 2024,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "duckworth2007": {
    "label": "Duckworth és mtsai · Grit: perseverance and passion for long-term goals",
@@ -4218,13 +4318,23 @@
    "label": "Ruch és mtsai · Humor as a character strength among the elderly: empirical findings on age-related changes and its contribution to satisfaction with life",
    "type": "Keresztmetszeti vizsgálat (42 964 fő)",
    "ref": "20012063",
-   "year": 2010
+   "year": 2010,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "jiang2020": {
    "label": "Jiang és mtsai · Does the Relation Between Humor Styles and Subjective Well-Being Vary Across Culture and Age? A Meta-Analysis",
    "type": "Metaanalízis (85 vizsgálat)",
    "ref": "33071846",
-   "year": 2020
+   "year": 2020,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "berthold2014": {
    "label": "Berthold és Ruch · Satisfaction with life and character strengths of non-religious and religious people: it's practicing one's religion that makes the difference",
@@ -4710,7 +4820,12 @@
    "label": "Murray · Regulating relationship risk: Partner responsiveness as a safety signal",
    "type": "Áttekintő tanulmány",
    "ref": "37209625",
-   "year": 2023
+   "year": 2023,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "lamotte2017": {
    "label": "LaMotte és mtsai · Newlyweds' perceptions of partner conflict behaviors and change in intimate safety over time",
@@ -4740,7 +4855,12 @@
    "label": "Kappen és mtsai · On the Association Between Mindfulness and Romantic Relationship Satisfaction: the Role of Partner Acceptance",
    "type": "Három vizsgálat (köztük párokon)",
    "ref": "30294389",
-   "year": 2018
+   "year": 2018,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "maisel2009": {
    "label": "Maisel és Gable · The paradox of received social support: the importance of responsiveness",
@@ -4908,7 +5028,13 @@
    "label": "Kirk és mtsai · Can Treatment Adherence Be Improved by Using Rubin's Four Tendencies Framework to Understand a Patient's Response to Expectations",
    "type": "Áttekintő cikk",
    "ref": "31988954",
-   "year": 2017
+   "year": 2017,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "Biomedicine Hub, 2017; kutatási felhívás, mért eredményt nem közöl."
+   }
   },
   "russo2022": {
    "label": "Russo és mtsai · Activating Self-Transcendence Values to Promote Prosocial Behaviors among Adolescents during the COVID-19 Pandemic: The Moderating Role of Positive Orientation",
@@ -5244,19 +5370,34 @@
    "label": "Diener és mtsai · The Satisfaction With Life Scale",
    "type": "Mérőeszköz-vizsgálat",
    "ref": "16367493",
-   "year": 1985
+   "year": 1985,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "pavot1991": {
    "label": "Pavot és mtsai · Further validation of the Satisfaction with Life Scale: evidence for the cross-method convergence of well-being measures",
    "type": "Mérőeszköz-vizsgálat (2 vizsgálat)",
    "ref": "1920028",
-   "year": 1991
+   "year": 1991,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "esnaola2017": {
    "label": "Esnaola és mtsai · Measurement invariance of the Satisfaction With Life Scale (SWLS)by country, gender and age",
    "type": "Mérésinvariancia-vizsgálat (701 serdülő)",
    "ref": "29048324",
-   "year": 2017
+   "year": 2017,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "scheier1994": {
    "label": "Scheier és mtsai · Distinguishing optimism from neuroticism (and trait anxiety, self-mastery, and self-esteem): a reevaluation of the Life Orientation Test",
@@ -5514,43 +5655,80 @@
    "label": "Campbell és mtsai · Self-concept clarity: Measurement, personality correlates, and cultural boundaries",
    "type": "Mérőeszköz-fejlesztés és validálás",
    "ref": "https://doi.org/10.1037/0022-3514.70.1.141",
-   "year": 1996
+   "year": 1996,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "DOI-rekord",
+    "result": "részben alátámasztott",
+    "note": "A cím alapján a kulturális határok is vizsgáltak; a tartalmi részleteket nem ellenőriztük."
+   }
   },
   "lodismith2010": {
    "label": "Lodi-Smith és Roberts · Getting to know me: social role experiences and age differences in self-concept clarity during adulthood",
    "type": "Keresztmetszeti vizsgálat (két felnőtt minta, 278 és 613 fő); a skála tételeit közli",
    "ref": "20663028",
-   "year": 2010
+   "year": 2010,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PMC-teljes szöveg",
+    "result": "alátámasztott",
+    "note": "Alfa = 0,90 (1. minta), N = 278 és 613; a 6. tétel rossz illeszkedése mindkét mintában, a 2. mintában kihagyva."
+   }
   },
   "ayduk2009": {
    "label": "Ayduk és mtsai · Rejection sensitivity moderates the impact of rejection on self-concept clarity",
    "type": "Kísérlet és páros naplóvizsgálat",
    "ref": "19713567",
-   "year": 2009
+   "year": 2009,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "weber2023": {
    "label": "Weber és mtsai · Disentangling self-concept clarity and self-esteem in young adults",
    "type": "Hosszmetszeti vizsgálat (két kohorsz, 460 és 412 fő)",
    "ref": "37036685",
-   "year": 2023
+   "year": 2023,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "crocetti2016": {
    "label": "Crocetti és mtsai · Self-Concept Clarity in Adolescents and Parents: A Six-Wave Longitudinal and Multi-Informant Study on Development and Intergenerational Transmission",
    "type": "Hosszmetszeti vizsgálat (497 holland család)",
    "ref": "25952274",
-   "year": 2016
+   "year": 2016,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "filosa2025": {
    "label": "Filosa és mtsai · Daily associations between global self-esteem and self-concept clarity and their relationships with subjective well-being in a sample of adult workers",
    "type": "Intenzív hosszmetszeti vizsgálat (153 felnőtt dolgozó, 31 nap)",
    "ref": "38606894",
-   "year": 2025
+   "year": 2025,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "luchies2010": {
    "label": "Luchies és mtsai · The doormat effect: when forgiving erodes self-respect and self-concept clarity",
    "type": "Hosszmetszeti és kísérleti vizsgálatok (négy vizsgálat)",
    "ref": "20438221",
-   "year": 2010
+   "year": 2010,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "zimet1988": {
    "label": "Zimet és mtsai · The Multidimensional Scale of Perceived Social Support",
@@ -5754,37 +5932,67 @@
    "label": "Meyer és mtsai · Development and validation of the Penn State Worry Questionnaire",
    "type": "Az eredeti közlemény (PSWQ)",
    "ref": "2076086",
-   "year": 1990
+   "year": 1990,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "brown1992": {
    "label": "Brown és mtsai · Psychometric properties of the Penn State Worry Questionnaire in a clinical anxiety disorders sample",
    "type": "Pszichometriai vizsgálat (436 szorongásos beteg)",
    "ref": "1540110",
-   "year": 1992
+   "year": 1992,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "brosschot2006": {
    "label": "Brosschot és mtsai · The perseverative cognition hypothesis: a review of worry, prolonged stress-related physiological activation, and health",
    "type": "Áttekintés",
    "ref": "16439263",
-   "year": 2006
+   "year": 2006,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "hirsch2012": {
    "label": "Hirsch és Mathews · A cognitive model of pathological worry",
    "type": "Elméleti modell",
    "ref": "22863541",
-   "year": 2012
+   "year": 2012,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "behar2009": {
    "label": "Behar és mtsai · Current theoretical models of generalized anxiety disorder (GAD): conceptual review and treatment implications",
    "type": "Áttekintés",
    "ref": "19700258",
-   "year": 2009
+   "year": 2009,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "bani2023": {
    "label": "Bani Issa és mtsai · Evaluation of the effectiveness of sleep hygiene education and FITBIT devices on quality of sleep and psychological worry: a pilot quasi-experimental study among first-year college students",
    "type": "Nyílt hozzáférésű közlemény (a PSWQ tételei és pontozása)",
    "ref": "37680271",
-   "year": 2023
+   "year": 2023,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "nolenhoeksema1991": {
    "label": "Nolen-Hoeksema · Responses to depression and their effects on the duration of depressive episodes",
@@ -5796,7 +6004,12 @@
    "label": "Ehring és mtsai · The Perseverative Thinking Questionnaire (PTQ): validation of a content-independent measure of repetitive negative thinking",
    "type": "Pszichometriai vizsgálat",
    "ref": "21315886",
-   "year": 2011
+   "year": 2011,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "sutterlin2012": {
    "label": "Sütterlin és mtsai · Rumination and age: some things get better",
@@ -5911,6 +6124,40 @@
    "type": "Az eredeti közlemény (RRS-10)",
    "ref": "https://doi.org/10.1023/A:1023910315561",
    "year": 2003
+  },
+  "diener2006": {
+   "label": "Diener és mtsai · Beyond the hedonic treadmill: revising the adaptation theory of well-being",
+   "type": "Elméleti áttekintés",
+   "ref": "16719675",
+   "year": 2006,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
+  },
+  "diener1995": {
+   "label": "Diener és Diener · Cross-cultural correlates of life satisfaction and self-esteem",
+   "type": "Keresztmetszeti vizsgálat (31 ország, 13 118 egyetemista)",
+   "ref": "7738768",
+   "year": 1995,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
+  },
+  "martin2003": {
+   "label": "Martin és mtsai · Individual differences in uses of humor and their relation to psychological well-being: Development of the Humor Styles Questionnaire",
+   "type": "Mérőeszköz-fejlesztés (humorstílusok)",
+   "ref": "https://doi.org/10.1016/S0092-6566(02)00534-2",
+   "year": 2003,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "Crossref-rekord",
+    "result": "részben alátámasztott",
+    "note": "A szerzők, a cím és az év egyezik; absztrakt nem érhető el, a tartalmat a Jiang 2020 absztraktja támasztja alá."
+   }
   }
  }
 }

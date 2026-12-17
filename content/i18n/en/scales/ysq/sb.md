@@ -11,13 +11,13 @@ title: Subjugation
 
 The result shows how present that inner prohibition is in you, the one that says “no” cannot be said. It does not measure how nice you are; being accommodating can be a virtue in itself, and it only becomes a schema where you no longer feel your decision is free.
 
-[magyarázat] Suppressed needs and anger do not disappear: they often turn up as tiredness, physical complaints, a sudden outburst or a quiet withdrawal.
+[modell] According to the model, suppressed need and anger do not necessarily disappear: it happens that they surface as fatigue, a sudden outburst or quiet withdrawal. This is an assumption, not a rule that holds for everyone.
 
 [kérdés] In which relationship do you most often say yes when you are thinking no, and what are you afraid of if you were to say it?
 
 ## What the scale measures, and what it does not {d}
 
-The items ask how much other people's will decides your days, whether you dare to disagree, and how much of your wishes or your anger you give up for the sake of peace. The result is the average of answers on a six-point scale. Its theoretical frame is Young's schema therapy; the Hungarian text is a local translation, and we have not compared it with the original items line by line.
+The items ask how much other people's will decides your days, whether you dare to contradict, and how much of your wishes or your anger you give up for the sake of peace. The section has ten items, and the result is the average of the six-point answers. Its theoretical frame is Young's schema therapy; the Hungarian text is a local translation, not compared line by line with the original items.
 
 This is not a screening tool for dependent personality disorder, nor a measure of whether you are being abused. It does not tell whether your environment is really oppressive, and it does not pass judgment on your accommodating nature. It records an inner experience, which in a genuinely harsh relationship can also rise temporarily, without that being a lasting trait of yours.
 
@@ -39,7 +39,9 @@ The score does not tell you where this pattern came from. Below are several poss
 
 [kutatás] A 2026 three-level meta-analysis of 36 studies (192 effect sizes, 29,815 children and adolescents in total) found that parental psychological control and social anxiety are positively associated. The association was stronger for maternal control, and it was also moderated by culture, the type of control and the year of publication: love withdrawal and authority assertion went together with anxiety more strongly than guilt induction. According to the same research, the association seems to be getting stronger over time. This is correlational data and does not mean that parental control causes anxiety.
 
-[magyarázat] Another 2026 meta-analysis, summarizing 231 studies, found a positive association between intrusive parenting (psychological control, overprotection, “helicopter” parenting, lack of autonomy support) and internalizing symptoms in young people (r = 0.24). It was stronger with psychological control than with helicopter parenting. Because of the large heterogeneity, the result cannot be applied to individual cases.
+[kutatás] Another 2026 meta-analysis summarizing 231 studies found a positive association between intrusive parenting (psychological control, overprotection, "helicopter" parenting, lack of autonomy support) and young people's internalizing symptoms (r = 0.24). It was stronger with psychological control than with helicopter parenting. Because of the large heterogeneity, the result cannot be applied to individual cases.
+
+[kutatás] A 2021 review and meta-analysis (Pilkington et al., 33 studies) summarized the link between difficult childhood experiences and schemas: schemas showed small to large associations with emotional neglect, small to moderate with emotional abuse, and small ones with physical neglect, physical abuse and sexual abuse. This large review does not refer to Subjugation specifically, and of its 33 studies only one was longitudinal, so the association does not prove causality.
 
 ## Unmet needs and inner conflict
 
@@ -55,7 +57,7 @@ The inner conflict is that accommodating brings peace, while suppressed needs br
 
 ## What suppressed will looks like in the body
 
-Constant accommodation can leave a physical trace: tiredness, headaches and back pain, a tight stomach, a clenched jaw, disturbed sleep. Many people feel that their body is “saying no” in their place: they get exhausted, fall ill, or can't go to an event.
+[modell] Constant tension and adaptation can be linked with bodily symptoms: fatigue, headache and back pain, stomach tension, a clenched jaw, sleep problems. This is a possible connection, not a proven cause: the same complaints can have many physical and psychological causes. It happens that someone feels their body "says no" for them: they become exhausted, fall ill, or cannot go to an event.
 
 If the complaint lasts a long time or is strong, have a doctor look at it first: alongside the psychological explanation, a physical cause has not yet been ruled out.
 
@@ -77,7 +79,7 @@ The sentences of subjugation usually come at the border of politeness and fear.
 
 It mostly kicks in when someone asks for or demands something firmly, when an authority figure (boss, parent, doctor) is present, when the other person is angry, irritated or offended, and when the consequence of your decision could also be losing the relationship. It is stronger when you are tired and under pressure.
 
-[modell] Three ways of responding to the schema are known.
+[modell] The schema therapy model distinguishes three response modes; this is a theoretical frame, not a measurement result.
 
 **Surrender.** You hand over the decision and follow the other person's will. From the outside you seem cooperative, but inside the tension grows.
 
@@ -121,11 +123,15 @@ The maintaining loop: accommodating gives peace, but suppressed needs and anger 
 
 **An abusive relationship.** If the other person intimidates, threatens or is violent, yielding is a safety strategy, not a schema. In that case professional and safety help is needed, and before any change, your safety comes first.
 
+[modell] **Compliant Surrender mode and Angry Child mode.** In the mode model of schema therapy, the Compliant Surrender mode is the inner state in which you behave according to the subjugation schema: you give in, stay silent, adapt. The Angry Child mode is the side of swallowed anger and unacknowledged need, which sometimes breaks out unexpectedly. The two often alternate: after long giving in, an outburst, then guilt and more giving in. This is a theoretical description, not a result of the questionnaire.
+
 **Depression or anxiety.** If low mood, loss of interest or anxiety has lasted for weeks, it may also be a sign of a treatable condition; in that case a professional's opinion helps.
 
 ## Low, medium and high score {d}
 
-The result is the average of the items (1–6). Where the bands lie was decided by the interface; this is not an external standard.
+The result is the average of the items (1–6). The interface uses the band limits as a local convention; this is not an external yardstick.
+
+Besides the average, the interface also calculates a supplementary indicator: the number and share of answers of 5–6 among the section's ten items. This is not a cut-off and not a diagnosis; it shows on how many items you marked values near the "very characteristic" end. If, for example, you gave a 5 or 6 on seven out of ten items, that is a different picture from the same average produced by two very high and eight middling answers.
 
 **Low.** You can mostly say what you want and bear being contradicted. This does not mean you never accommodate: the choice is yours.
 
@@ -149,11 +155,13 @@ Saying “no” is not a single step. It can be practiced in degrees, starting w
 
 **The fifth degree: holding the no.** The other person can ask again, can apply pressure. Then the sentence “I understand, but my decision is the same” is enough.
 
-After each degree, guilt is natural and does not mean you did something wrong. It eases over time, with repetition.
+After each degree, guilt is natural and does not show that you did something wrong. For many people it eases over time, with repetition.
 
 ## Anger and need: the hidden message
 
-One of the hardest parts of subjugation is the suppressed anger. Many people hold that anger is dangerous or bad. In fact it is information: something important to you was hurt. Anger does not have to be expressed by shouting; often a calm, clear sentence is enough.
+One of the hardest parts of subjugation is the suppressed anger. Many people hold that anger is dangerous or bad.
+
+[modell] One possible interpretation is that anger is information: something important to you was hurt. Anger does not have to be expressed by shouting; often a calm, clear sentence is enough.
 
 **The need behind the anger.** What was important that you did not get? Respect, time, rest, a say, recognition? If you name this, the anger fills your body less.
 
@@ -173,21 +181,21 @@ Change is rarely only inner work: the people around you have also got used to th
 
 **Expect ups and downs.** There will be days when you automatically say yes again. This is not failure but the usual pull of the pattern; you can try again in the next situation.
 
-**Protect your safety.** If the other person reacts to your drawing a boundary with threats or violence, don't deal with the situation alone. In that case the help of a trusted person, a professional or a helpline matters more than changing the pattern.
+**Protect your safety.** If the other person responds to your boundary with threats or violence, do not deal with the situation alone. In that case the help of a trusted person, a professional or a helpline matters more than changing the pattern. For emotional support the Lelki Elsősegély Telefonszolgálat (116-123) can be called, in immediate danger 112.
 
-**When is it worth seeking a professional?** If accommodating comes with lasting anxiety, low mood, disturbed sleep or a complete loss of your own needs, it is worth talking to a psychologist or to someone experienced in schema therapy. Talking does not mean that “there is something wrong with you”: the pattern is familiar, well researched, and can be changed in small steps, in a safe framework. The therapeutic relationship is itself a practice ground: here you can try out first that you can voice a different opinion and the relationship remains.
+**When is it worth seeking a professional?** If adapting comes with persistent anxiety, low mood, sleep problems or a complete loss of your own needs, it is worth talking to a psychologist or a professional experienced in schema therapy. The conversation does not mean "there is something wrong with you": the pattern is familiar, and for many people it can be changed in small steps within a safe framework. The therapeutic relationship is itself a practice ground: here you can try for the first time voicing a different opinion and the relationship remains.
 
 **What counts as a small step?** Choosing a restaurant, a short “I'm not free right now,” a spoken “I don't like this.” Small steps matter because they give you the kind of experience that can override the prediction of fear.
 
 ## Cases
 
-Nóra, Gábor and Ilka are fictional people, with no real person behind them. They are three imaginable arcs among many; yours may turn out quite differently.
+Nóra, Károly, Ilka and Bianka are made-up people, with no real person behind them. Four conceivable arcs among many; yours may turn out quite differently.
 
 ### Nóra, 33, administrator
 
-Nóra cannot say no to her boss. She regularly works overtime because “there is nobody else to do it.” She even cancels her weekend plans if the boss sends a message. Her friends say it is as if she were always watching the boss's phone. Meanwhile Nóra gets more and more tired, and has migraines more and more often.
+Nóra cannot say no to her boss. She regularly works overtime because "there is no one else to do it". She cancels her weekend plans if the boss sends a message. According to her friends, it is as if she were always watching the boss's phone. Meanwhile Nóra is more and more tired, and has headaches more and more often.
 
-[példa] In Nóra the schema puts the other person's need first. The headaches and tiredness are a hidden signal that the system is overloaded.
+[példa] In Nóra the schema puts the other person's need first. One possible connection of the headaches and fatigue is lasting overload, but a doctor should look at this too, because there can be other causes.
 
 A female friend asks her:
 
@@ -201,11 +209,11 @@ What is worth noticing? The fear came before the experience. The small, polite n
 
 [kérdés] What do you think would actually happen if you turned down the smallest request, and how do you know?
 
-### Gábor, 40, cook
+### Károly, 40, cook
 
-Gábor lives with his partner, who is a decisive, organizing type. The interior design, the holiday and the finances are all decided by his partner, and Gábor always nods along. Sometimes he makes a sudden, sharp remark, which he then regrets. His partner says Gábor is “unpredictable,” while Gábor feels that “nobody ever asks me.”
+Károly lives with his partner, who is a decisive, organizing type. The interior design, the holiday and the finances are all decided by his partner, and Károly always nods along. Sometimes he makes a sudden, sharp remark, which he then regrets. His partner says Károly is “unpredictable,” while Károly feels that “nobody ever asks me.”
 
-[példa] Gábor avoids conflict by handing over decisions, but the accumulated anger occasionally breaks out unexpectedly. His partner sees the outburst, not the silence behind it.
+[példa] Károly avoids conflict by handing over decisions, but the accumulated anger occasionally breaks out unexpectedly. His partner sees the outburst, not the silence behind it.
 
 During a conversation his partner says:
 
@@ -213,7 +221,7 @@ During a conversation his partner says:
 > “I don't know. I'm not used to it.”
 > “Try it with something small. For example, where we go for dinner.”
 
-Gábor says: “Rather the little restaurant on the corner.” His partner smiles, and they go there. Gábor is startled at how easy it was. He practices like this for a month: every week there is one thing that he decides.
+Károly says: “Rather the little restaurant on the corner.” His partner smiles, and they go there. Károly is startled at how easy it was. He practices like this for a month: every week there is one thing that he decides.
 
 What is worth noticing? The couple's shared intention and the small stakes made practice possible. The relationship is not endangered if the other person is open.
 
@@ -223,7 +231,7 @@ What is worth noticing? The couple's shared intention and the small stakes made 
 
 Ilka lived with her husband for forty years. Her husband has died, and Ilka now follows her daughters' advice in every matter: where to move, what to buy, when to travel. She wants many things but cannot say what. Sometimes she catches herself repeating her daughter's sentences.
 
-[példa] In Ilka the schema has run through her whole life, so finding her own will is hard. Grief complicates it further: her support is gone, and nobody gives her the new direction.
+[példa] In Ilka's case it seems that the pattern was present for much of her life, so finding her own will is hard. Grief complicates it further: the support is gone, and nobody gives the new direction.
 
 On one occasion the leader of the grief group asks:
 
@@ -237,7 +245,19 @@ Notice this: in Ilka's case her own will began to emerge not through a big resol
 
 [kérdés] What was it that felt especially good last week, and who did you tell about it?
 
-**What do the three stories show together?** Nóra let herself be led by fear, Gábor by a wish for peace, Ilka by habit. For none of them did a heroic stand bring the change, but a small “this is what I'd like,” said aloud, and next to each of them there was someone who listened to the end.
+### Bianka, 36, mother and friend
+
+Bianka never says no to her friend: if the friend asks her to take her children over when Bianka has things to do, she says yes. It is the same with her own mother: she goes to Sunday lunch although she would rather rest. In her child's kindergarten group the parents' council always leaves the organizing to her.
+
+[példa] In Bianka's case the pattern shows up not at work or in a partnership but in friendship and in the parenting community. One possible reading is that for her the "good friend" and "good mother" roles mean giving in.
+
+An acquaintance once remarks: "You help everyone, but who helps you?" Bianka thinks about it, and the following week for the first time says to her friend: "I can't take it on now, but I'd be glad to on Friday." The friend is not offended, just asks when would be good.
+
+What is worth observing? The fear was of losing the friendship, but the friendship could bear the small no.
+
+[kérdés] For which friendly or family request would you most often say yes while thinking no?
+
+**What do the four stories show together?** Nóra adapted out of fear, Károly out of a wish for peace, Ilka out of habit, Bianka because of the "good friend" role. For none of them did a heroic stand bring the change, but a small, spoken-out-loud "this is what I'd like", and beside each of them there was someone who listened to the end.
 
 ## Communication examples
 
@@ -287,6 +307,6 @@ Recall a situation in which you were quietly angry. Write down what was importan
 
 ## Literature and limits {d}
 
-[kutatás] The chapter rests on four reviews: on the link between overprotective parenting and early schemas (16 articles), on the link between intrusive parenting and symptoms in young people (231 studies), on the link between parental psychological control and social anxiety (36 studies), and on the link between early schemas and depression (24 studies). All are group-level data, largely cross-sectional or based on recollection, and they do not settle the direction of causes.
+[kutatás] The chapter rests on five reviews: on the link between difficult childhood experiences and schemas (33 studies), on the link between overprotective parenting and early schemas (16 articles), on the relationship between intrusive parenting and young people's symptoms (231 studies), on the link between parental psychological control and social anxiety (36 studies), and on the relationship between early schemas and depression (24 studies). All of them are group-level data, mostly cross-sectional or based on recollection, and they do not settle the direction of causes.
 
 No professional has yet read the chapter, and it is not a tool for diagnosis. If fear paralyzes you, if someone hurts or threatens you, or if hopelessness and self-harming thoughts come along with the held-back feelings, turn to your family doctor, a psychologist or someone you trust. The Hungarian Lelki Elsősegély Telefonszolgálat (emotional first aid helpline) at 116-123 (Hungary) is available around the clock; in immediate danger, call 112. If you are outside Hungary, call your local emergency number (112 in the EU).

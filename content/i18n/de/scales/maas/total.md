@@ -19,6 +19,8 @@ Die fünfzehn Items der Skala handeln von Aufmerksamkeitsausfällen: Du zerbrich
 
 Das Instrument wurde in der Veröffentlichung von Brown und Ryan 2003 beschrieben. Ihnen zufolge misst die MAAS eine besondere Qualität des Bewusstseins, die mit mehreren Maßen des Wohlbefindens einhergeht und Praktizierende von anderen unterscheidet. Baer und Kollegen untersuchten die Skala zusammen mit den anderen Selbstbericht-Fragebögen zur Achtsamkeit und fanden, dass solche Fragebögen insgesamt fünf gut unterscheidbare Komponenten enthalten; die MAAS ist deshalb nur ein Ausschnitt des Begriffs „Achtsamkeit“: Die offene, nicht wertende Haltung erfragt sie nicht. Taleb und Kollegen fanden die arabische Fassung bei 483 libanesischen Erwachsenen eindimensional, und schwächeres Gedächtnis, Rauchen und negative Gefühle gingen mit einem niedrigeren Wert einher.
 
+Wenn dein Wert von Woche zu Woche schwankt, ist das zu erwarten: Die MAAS zeigt gleichzeitig etwas über deine Veranlagung und über deinen aktuellen Zustand (Schlaf, Belastung, Stimmung), und beide Wirkungen lassen sich aus einer einzigen Ausfüllung nicht trennen. Schau deshalb nicht auf eine einzelne Zahl, sondern auf das Band, das sich über die Zeit abzeichnet: Bleibst du bei mehreren Ausfüllungen in einem ähnlichen Bereich, ist das ein stabileres Bild; sticht eine besonders unruhige Woche heraus, spiegelt sie eher den Zustand. Bei wiederholtem Ausfüllen in kurzen Abständen können auch Erinnerung und Gewöhnung verzerren, lass deshalb zwischen den Ausfüllungen mindestens einige Wochen vergehen.
+
 Der ungarische Text ist eine lokale Übersetzung, seine Genauigkeit wurde an keiner ungarischen Stichprobe geprüft. Die 3 und die 4,5 sind nur die eigenen Schwellen dieser Seite, keine Norm. Nach Grossmans Kritik liegt die Schwachstelle solcher Fragebögen darin, dass das Gefühl „wie sehr ich aufpasse“ nicht unbedingt mit der tatsächlichen Aufmerksamkeit übereinstimmt, und dass Geübtere die Aussagen außerdem anders auslegen können.
 
 ## Wie es funktioniert {d}
@@ -27,9 +29,13 @@ Hinter dem Fragebogen steht ein einfaches Bild: Deine Aufmerksamkeit ist entwede
 
 [példa] Kata geht abends immer denselben Weg nach Hause. Seit drei Wochen ruft sie ihre Mutter an, aber während des Gesprächs spült sie ab und hört nur mit halbem Ohr zu. Ihre Mutter fragt einmal: „Bist du da?“ Kata sagt ja und merkt erst später, dass sie sich an nichts von dem erinnert, was sie ihr erzählt hat.
 
-[kutatás] Nach der Smartphone-Studie mit Erfahrungsstichproben von Killingsworth und Gilbert denken Menschen fast ebenso oft an das, was gerade nicht geschieht, wie an das, was geschieht, und sind dadurch typischerweise unglücklicher. In der randomisierten Studie von Mrazek und Kollegen verringerte ein zweiwöchiges Achtsamkeitstraining das Abschweifen der Gedanken und verbesserte das Leseverständnis und das Arbeitsgedächtnis.
+[kutatás] Laut der Smartphone-Erlebnisstichprobe von Killingsworth und Gilbert denken Menschen fast ebenso oft an das, was gerade nicht geschieht, wie an das, was geschieht, und gaben in diesen Momenten typischerweise an, weniger glücklich zu sein. Das ist eine Beobachtungsstichprobe: Sie entscheidet nicht über die Richtung (ob Abschweifen Unglück verursacht oder eine schlechte Stimmung dich aus der Gegenwart trägt). In der randomisierten Studie von Mrazek und Kollegen verringerte ein zweiwöchiges Achtsamkeitstraining das Abschweifen und verbesserte Leseverständnis und Arbeitsgedächtnis.
 
-[magyarázat] Daraus folgt nicht, dass Gegenwärtigkeit immer besser ist: Planen und Erinnern sind auch nützlich. Die Skala zeigt nur, wie sehr es so wirkt, als hättest du das Abschweifen nicht gewählt. In der Tagebuchstudie von Hill und Updegraff hing höhere Achtsamkeit mit feinerer Unterscheidung von Gefühlen und weniger emotionalen Schwierigkeiten zusammen, die Aufmerksamkeit kann also auch beim Umgang mit Gefühlen eine Rolle spielen.
+[magyarázat] Daraus folgt nicht, dass Gegenwärtigkeit immer besser ist: Auch Planen und Erinnern sind nützlich. Die Skala zeigt nur, wie sehr es so scheint, als hättest du das Abschweifen nicht gewählt.
+
+[kutatás] In der Erlebnisstichprobe von Hill und Updegraff berichteten junge erwachsene Teilnehmende eine Woche lang sechsmal täglich über ihre aktuellen Emotionen, und höhere Achtsamkeit hing mit feinerer Emotionsdifferenzierung und weniger emotionalen Schwierigkeiten zusammen.
+
+[magyarázat] Das kann darauf hindeuten, dass Aufmerksamkeit auch im Umgang mit Gefühlen eine Rolle spielt, doch die Studie zeigt einen Zusammenhang, keine Kausalität.
 
 Bei einem hohen Mittelwert fällst du seltener aus dem Augenblick, bei einem niedrigen tust du öfter Dinge „im Automatikmodus“. Keines von beiden ist für jede Situation typisch: Auf einem vertrauten Weg schaltet jeder auf Autopilot.
 
@@ -39,7 +45,7 @@ Aus dem Fragebogen geht nicht hervor, warum du so bist, wie du bist. Mehrere Weg
 
 [modell] Die Veranlagung kann dazugehören: Bei manchen schweift die Aufmerksamkeit schneller ab, bei anderen langsamer. Auch deine jetzige Lebenssituation zählt: Viele Aufgaben, Benachrichtigungen, wenig Schlaf und anhaltender Stress verengen alle, worauf deine Aufmerksamkeit noch kommt. Ein anderer Weg ist die erlernte Gewohnheit: Wer seit der Kindheit erlebt hat, dass die Aufmerksamkeit auf Leistung gerichtet ist, läuft leichter über die Erfahrungen der Gegenwart hinweg.
 
-[kutatás] Brown und Ryan fanden, dass Achtsamkeitspraktizierende höhere Werte erreichten als die anderen. Mrazeks Trainingsstudie zeigt, dass sich Aufmerksamkeit durch Übung formen lässt.
+[kutatás] Laut der randomisierten Studie von Mrazek und Kollegen verringerte ein zweiwöchiges Training das Abschweifen, die Aufmerksamkeit lässt sich also durch Übung formen. Das betrifft die Veränderbarkeit, nicht die Herkunft deines jetzigen Musters. (Der von Brown und Ryan gefundene Gruppenunterschied, der höhere Wert der Praktizierenden, betrifft die Gültigkeit der Messung und steht deshalb im Abschnitt „Was die Skala misst“.)
 
 [magyarázat] Das bedeutet nicht, dass jemand mit einem niedrigeren Wert es „vermasselt“ hat oder dass ohne Training alles gleich bleibt. Die MAAS ist eine Momentaufnahme: Nach einer ruhigen Woche und nach einem Monat voller Fristen kannst du unterschiedliche Mittelwerte bekommen.
 
@@ -70,7 +76,7 @@ Ausfälle sind häufig bei Routineaufgaben, beim Essen, beim Fahren, am Handy un
 
 **Arbeit.** Mechanisches Ausführen kann Fehler verursachen, bei Routinetätigkeiten aber auch effizient sein.
 
-**Essen, Bewegung.** Aufmerksamkeit beim Essen kann auch die Sättigungssignale unterstützen.
+[modell] **Essen, Bewegung.** Möglicherweise unterstützt Aufmerksamkeit beim Essen auch die Sättigungssignale, doch die Quellen des Kapitels untersuchen das nicht.
 
 **Straßenverkehr.** Auf einer gut bekannten Strecke lässt die Aufmerksamkeit leicht das Steuer los, deshalb steht hier auch die Sicherheit auf dem Spiel.
 
@@ -122,6 +128,8 @@ Ihre Freundin fragt:
 
 Kata lacht, dann denkt sie nach. Eine Woche lang isst sie die ersten drei Bissen ohne Handy. Sie wird kein „anderer Mensch“, aber nach zwei Tagen merkt sie schon, wann sie nach dem Gerät greift.
 
+[példa] Bei Kata entstehen die Aufmerksamkeitslücken aus Belastung und Gerät zusammen, nicht aus einem Charakterfehler.
+
 [kérdés] Bei welcher Mahlzeit wäre es am schwersten, das Handy wegzulegen?
 
 ### Zoltán, 46, Projektleiter
@@ -134,6 +142,8 @@ Während der Besprechung bereitet sich Zoltán auf die nächste Besprechung vor.
 > „Dann bin ich in Gedanken schon bei der nächsten.“
 
 Zoltán beschließt, zu Beginn der Besprechungen eine Frage in sein Notizbuch zu schreiben und am Ende wieder nachzusehen. Bald zeigt sich, dass er sich an die Antwort auf einen Teil der Frage nicht erinnert.
+
+[példa] Bei Zoltán entstehen die Lücken aus dem ständigen Vorausplanen, nicht aus Nachlässigkeit.
 
 [kérdés] Was wäre deine Frage bei der nächsten Besprechung?
 
@@ -149,6 +159,8 @@ Ihre Tochter fragt:
 
 Ildikó geht schließlich hin. Der Hausarzt fragt nach Schlaf und Stimmung, nicht nach ihrer Aufmerksamkeit.
 
+[példa] Hinter Ildikós benebelter Aufmerksamkeit können Trauer und Erschöpfung stehen; in einem solchen Fall kommen menschliche Unterstützung und fachliche Hilfe vor Achtsamkeitsübungen.
+
 [kérdés] Wann war zuletzt ein Tag, an dem du weniger benebelt warst?
 
 ## Beispiele für die Kommunikation
@@ -160,6 +172,8 @@ Ildikó geht schließlich hin. Der Hausarzt fragt nach Schlaf und Stimmung, nich
 ## Übungen
 
 Kurze Experimente, kein Leistungsdruck. Wenn du dabei anhaltende Erschöpfung oder einen selbstverletzenden Gedanken bemerkst, sprich mit jemandem.
+
+[modell] Aufmerksamkeitsübungen können manchmal unangenehme Erfahrungen mit sich bringen: Angst, verstärkte Körperempfindungen, ungewohnte Gefühle oder das Auftauchen schwieriger Erinnerungen. Das heißt nicht, dass du es falsch machst. Wenn das geschieht, kürze die Übung ab, öffne die Augen, sieh dich im Raum um, stell die Füße auf den Boden oder wechsle zu äußerer Aufmerksamkeit, und höre auf, wenn es nicht nachlässt. Wenn du eine frühere traumatische Erfahrung hast oder die Übung dich wiederholt beunruhigt, solltest du das mit einer Fachperson besprechen, bevor du weitermachst.
 
 ### 1. Drei Atemzüge vor dem Kaffee
 
@@ -201,4 +215,4 @@ Wenn neben dem Zerfall deiner Aufmerksamkeit anhaltend schlecht schläfst, ängs
 
 [kutatás] Das Kapitel stützt sich auf die Grundlagenveröffentlichung der MAAS (Brown und Ryan 2003), die mehrfaktorielle Sichtweise (Baer 2006), die Kritik (Grossman 2011), eine aktuelle psychometrische Untersuchung (Taleb 2024), das Abschweifen der Aufmerksamkeit (Killingsworth 2010, Mrazek 2013), den Zusammenhang mit Gefühlen (Hill 2012) und einen Überblick über achtsamkeitsbasierte Therapien (Khoury 2013). Auf der Grundlage von 209 Studien fanden Khoury und Kollegen einen mittleren Effekt der Therapien, der sich aber nicht auf den MAAS-Wert bezieht.
 
-Grenzen: Die ungarischen Sätze sind lokale Übersetzungen, die Bereiche wurden von dieser Seite gezogen, und was du in einem Fragebogen ankreuzt, stimmt nicht unbedingt mit dem überein, was deine Aufmerksamkeit tatsächlich tut. Ein Gutachter hat den Text nicht gelesen. Der Wert ist keine Diagnose und ersetzt keine Untersuchung.
+Grenzen: Die ungarischen Sätze sind lokale Übersetzungen, die Bänder sind eigene Konventionen der Seite, und was du in einem Fragebogen ankreuzt, entspricht nicht unbedingt dem, was deine Aufmerksamkeit tatsächlich tut. Keine Fachperson hat es begutachtet. Der Wert ist keine Diagnose und ersetzt keine Untersuchung.

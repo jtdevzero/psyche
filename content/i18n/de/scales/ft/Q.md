@@ -15,7 +15,9 @@ title: Hinterfragend (Questioner)
 
 Du bekommst zwölf Alltagssituationen (Vorsatz, Frist, eigenes Ziel, ein Satz „So macht man das", neue Software, Lebensstilempfehlung, gebrochene Vereinbarung), jeweils mit vier Antworten. Du markierst, was dir üblicherweise geschieht. Die Antworten stehen für die vier Tendenzen und sind von Situation zu Situation in anderer Reihenfolge angeordnet. Der Questioner-Wert ist die Anzahl der dazugehörigen Antworten, zwischen 0 und 12.
 
-Das ist ein hauseigener Fragebogen, nicht Rubins Quiz. Eine ungarische Validierung habe ich nicht gefunden, und von einer psychometrischen Untersuchung des Modells weiß ich auch nichts. Meine einzige überprüfbare Erwähnung ist der Beitrag von Kirk und Kolleg:innen von 2017: Er ruft zu Forschung auf und berichtet kein gemessenes Ergebnis.
+Dies ist der eigene Fragebogen der Seite, nicht Rubins Quiz. Eine ungarische Validierung ist nicht bekannt, und eine psychometrische Untersuchung des Modells gehört nicht zu den Quellen des Kapitels. Die einzige geprüfte Quelle ist der Artikel von Kirk und Kollegen aus dem Jahr 2017: Er ruft zur Forschung auf und berichtet kein gemessenes Ergebnis.
+
+Neben dem Wert für den Hinterfrager hat die Auswertung zwei weitere Ergebnisse, die die Ergebnisansicht zeigt: Der Wert für die äußere Erwartung ist die Zahl der Antworten von Erfüller und Verpflichteter zusammen, der Wert für die innere Erwartung die Zahl der Antworten von Erfüller und Hinterfrager. Das sind lokale, grobe Annäherungen an die beiden Achsen des Modells: Der Hinterfrager steht auf beiden Achsen für die Antwort „nur wenn ich den Grund verstehe“, deshalb sagen die äußere und die innere Zahl zusammen gelesen mehr als jede für sich.
 
 Da es sich um eine Zwangswahl handelt, bewegen sich die vier Tendenzen gemeinsam: Wenn der Questioner hoch ist, ist eine der anderen niedriger. Die Zahl zeigt nicht, wie kritisch du denkst, wie neugierig du bist und wann das Fragen in Aufschieberei abrutscht. Die Bereiche sind lokale Übereinkünfte.
 
@@ -45,7 +47,9 @@ Der innere Konflikt spannt sich an zwei Punkten. Der eine: „Ich muss verstehen
 
 ## Wie die Stimme im Körper und in der Sprache klingt
 
-Die Stimme des Questioners spricht oft in Fragesätzen: „Warum?", „Was ist die Grundlage?", „Gibt es dazu Daten?", „Ist das wirklich das Beste?". Im Körper kann sie von konzentrierter, leicht nach vorn geneigter Aufmerksamkeit, verengten Augen, Vertiefung und innerer Unruhe begleitet sein, wenn jemand die Antwort „Einfach weil es so sein muss" gibt.
+Die Stimme des Hinterfragers spricht oft in Fragesätzen: „Warum?“, „Was ist die Grundlage?“, „Gibt es dafür Daten?“, „Ist das wirklich das Beste?“.
+
+[példa] Im Körper kann eine konzentrierte, leicht vorgebeugte Aufmerksamkeit, ein Versunkensein und innere Unruhe auftreten, wenn jemand antwortet: „Weil es eben so sein muss.“ Das ist ein anschauliches Bild, kein messbares Zeichen, und bei dir kann es anders aussehen.
 
 Bei geringem Gewicht ist die Sprache glatt und fügsam: „In Ordnung", „Ich denke, so passt es". Das kann ruhiges Vertrauen sein, aber auch das Herunterschlucken eigener Zweifel.
 
@@ -88,9 +92,13 @@ Eine Form des aufrechterhaltenden Kreislaufs: Das Recherchieren beruhigt kurzfri
 
 **Questioner und Neugier.** Neugier ist die Anziehung des Neuen, das Questioner-Muster ist die Forderung nach Begründung von Erwartungen. Sie können sich überschneiden, sind aber nicht dasselbe.
 
-**Questioner und Skepsis.** Die skeptische Person stellt Behauptungen infrage, der Questioner Erwartungen; zu ihrem Zusammenhang habe ich keine geprüfte Quelle gefunden.
+**Hinterfrager und Skepsis.** Der Skeptiker stellt Behauptungen in Frage, der Hinterfrager Erwartungen; zu ihrem Verhältnis gibt es unter den Quellen des Kapitels keine geprüfte Untersuchung.
 
 **Questioner und Rebel.** Der Rebel widersetzt sich, weil man es ihm sagt, der Questioner, weil er den Grund nicht sieht. Ist der Grund überzeugend, tut der Questioner es gern.
+
+[modell] **Hinterfrager und Erfüller.** Der Erfüller kommt äußeren und inneren Erwartungen gleichermaßen nach, weil für ihn die Tatsache der Erwartung genügt; der Hinterfrager braucht zusätzlich den Grund. Im Alltag sehen beide oft gleich aus, der Unterschied zeigt sich dort, wo eine Regel sinnlos erscheint: Der Erfüller hält sie eher ein, der Hinterfrager fragt eher nach.
+
+[modell] **Hinterfrager und Verpflichteter.** Der Verpflichtete kommt einer äußeren Erwartung leichter nach als einem Versprechen an sich selbst, deshalb hilft ihm äußere Rechenschaft. Dem Hinterfrager hilft ein verstandener Grund: Wenn die Begründung für das eigene Ziel überzeugt, hält er auch die innere Erwartung ein.
 
 **Reaktionsstil und Handlung.** Ein hoher Wert sagt nicht, dass du bei jeder Regel eine Begründung forderst, und ein niedriger nicht, dass du es nie tust.
 
@@ -108,7 +116,7 @@ Kein Bereich ist vorteilhafter: Die Frage ist, ob das Fragen deinen Entscheidung
 
 ## Fallbeispiele
 
-Márta, Gábor und Lilla sind erfundene Figuren; sie zeigen drei verschiedene Erscheinungsformen des Questioner-Musters.
+Márta, Bálint und Lilla sind erfundene Figuren; sie zeigen drei verschiedene Erscheinungsformen des Questioner-Musters.
 
 ### Márta, 41, Apothekerin
 
@@ -129,9 +137,9 @@ Was ist zu sehen? Das Ende des Fragens kann ein Experiment sein.
 
 [kérdés] Bei welcher Entscheidung wartest du noch auf Daten, obwohl es vielleicht schon genug ist?
 
-### Gábor, 27, Softwareentwickler
+### Bálint, 27, Softwareentwickler
 
-In Gábors Team wird ein neuer Bearbeitungsprozess eingeführt. In der Einführungsbesprechung stellt Gábor drei Fragen, und die Führungskraft seufzt. Gábor hat das Gefühl, dass man ihm nicht zuhört.
+In Bálints Team wird ein neuer Bearbeitungsprozess eingeführt. In der Einführungsbesprechung stellt Bálint drei Fragen, und die Führungskraft seufzt. Bálint hat das Gefühl, dass man ihm nicht zuhört.
 
 [példa] Die Fragen sind wirklich wichtig, aber auf das Umfeld nicht abgestimmt.
 
@@ -141,7 +149,7 @@ Sein Kollege sagt später:
 > „Ich will es doch nur verstehen."
 > „Sag es lieber so: Hilf mir, das zu verstehen."
 
-Gábor probiert das aus, und die Antworten werden ausführlicher.
+Bálint probiert das aus, und die Antworten werden ausführlicher.
 
 Was lohnt sich mitzunehmen? Der Inhalt einer Frage und ihr Ton sind zwei getrennte Dinge.
 
@@ -165,7 +173,7 @@ Wozu ist das gut? Eine Begründung ist oft die billigste Unterstützung.
 
 [kérdés] Neben welcher Erwartung fehlt jetzt die Begründung?
 
-**Zusammenfassung.** Márta startete ein Experiment, Gábor änderte seinen Ton, Lilla bat um Begründung. Keiner von ihnen gab das Fragen auf, sie gingen nur mit dessen Folge um.
+**Zusammenfassung.** Márta startete ein Experiment, Bálint änderte seinen Ton, Lilla bat um Begründung. Keiner von ihnen gab das Fragen auf, sie gingen nur mit dessen Folge um.
 
 ## Kommunikationsbeispiele
 
@@ -219,4 +227,4 @@ Wenn dich Entscheidungsunfähigkeit oder kreisende Gedanken anhaltend belasten; 
 
 [kutatás] Als Referenz steht allein der Beitrag von Kirk und Kolleg:innen von 2017 zum Festhalten an der Behandlung, der Rubins Modell vorstellt. Er ist ein Forschungsaufruf, ohne Ergebnismitteilung; die Beschreibung des Questioners stützt sich von dort aus auf Rubins Modell und eigene Erklärung.
 
-Abschließend, was nicht hervorgeht: Der Fragebogen ist eigene Arbeit, mit zwölf Situationen, ohne ungarische Validierung; die Bereiche haben wir gezogen; es gab keine fachliche Durchsicht. Er beschreibt, wie du auf Erwartungen zu reagieren pflegst, nicht, wer du bist.
+Schließlich das, was sich nicht klären lässt: Der Fragebogen ist die eigene Zwölf-Situationen-Fassung der Seite, ohne ungarische Validierung; die Bänder sind lokale Konventionen; eine fachliche Begutachtung gab es nicht. Er beschreibt, wie du üblicherweise auf Erwartungen reagierst, nicht, wer du bist.
