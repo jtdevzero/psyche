@@ -34,7 +34,7 @@ Nem diagnosztikus eszköz: nem állapítja meg, hogy szorongásos zavarod vagy d
 
 A neuroticizmus lényege egy érzékeny és lassan csillapodó stresszválasz. Ugyanaz a helyzet (kritika, bizonytalanság, késés) magasabb pontszámnál erősebb belső reakciót vált ki, ami hosszabb ideig tart, és több gondolkodást, aggódást vagy önkritikát indít el.
 
-A reaktivitás nem csak az érzés: a figyelem is a lehetséges veszély felé fordul, és az emlékezet a negatív eseményeket jobban megőrzi. Ezért a magas pontszámú ember gyakran jobban előre lát, felkészül, és érzékeli a finom jeleket, de ugyanezek a képességek kimerítők is.
+[modell] A reaktivitás nem csak az érzés: az elméleti leírások szerint a figyelem is a lehetséges veszély felé fordulhat, és a negatív események jobban megmaradhatnak az emlékezetben. Ez magyarázhatja, hogy sokan, akiknek magas a pontszámuk, alaposan felkészülnek, és észreveszik a finom jeleket, de ugyanezek a hajlamok kimerítők is lehetnek. Ez a leírás modell, nem mért eredmény a te esetedről.
 
 [példa] Két ember egyszerre késik a repülőtérről. Az egyik azt mondja: „Majd lesz másik járat.” A másik már a legrosszabb forgatókönyveket pörgeti, és a vacsoratervet is lemondja. Mindketten ugyanazt a helyzetet élik át, de a belső riasztó különböző hangerőn szól.
 
@@ -46,13 +46,17 @@ A reaktivitás nem csak az érzés: a figyelem is a lehetséges veszély felé f
 
 A profilod kialakulásáról a kérdőív nem szól. Az alábbi lehetőségek keveredhetnek, de egyiket sem lehet biztosnak mondani nálad.
 
-[kutatás] A genetikai hozzájárulást becslő, 2015-ös metaanalízis (62 hatásméret) a személyiségi különbségek 40%-át örökletes tényezőknek tulajdonította; ikervizsgálatokban 0,47, család- és örökbefogadási vizsgálatokban 0,22 adódott. Ez átlag, nem a te arányod.
+[kutatás] A genetikai hozzájárulást becslő, 2015-ös metaanalízis (62 hatásméret) a személyiségi különbségek egészére 40%-os átlagos örökletességet becsült (ez nem csak a neuroticizmusra vonatkozik; a szerzők szerint a személyiségmodell nem módosította érdemben a neuroticizmus és az extraverzió becslését); ikervizsgálatokban 0,47, család- és örökbefogadási vizsgálatokban 0,22 adódott. Ez átlag, nem a te arányod.
 
 [kutatás] Egy 2026-os metaanalízis 136 vizsgálat és 526 371 személy adatából pozitív összefüggést talált a gyermekkori traumák és a felnőttkori neuroticizmus között (g = 0,46). Az érzelmi elhanyagolás (g = 0,40) és az érzelmi bántalmazás (g = 0,33) mutatta a legerősebb kapcsolatot, a testi elhanyagolással (g = 0,15), a testi bántalmazással (g = 0,18) és a szexuális bántalmazással (g = 0,22) gyengébb összefüggés adódott. A szerzők szerint a hatásban szerepet játszhatnak a kötődési zavarok, a negatív énkép és a stresszszabályozás változásai.
 
 [magyarázat] Ez csoportszintű adat. Nem jelenti, hogy aki magas pontszámú, az biztosan átélt traumát, és nem jelenti azt sem, hogy minden trauma neuroticizmushoz vezet. Egy konkrét élettörténetről nem következtethetsz belőle.
 
 [modell] Az elméletek szerint a neuroticizmust erősítheti a nagy érzelmi terhelés, a kiszámíthatatlan vagy kritikus környezet, a tartós stressz, a biztonság hiánya vagy a példa, ahol a környezet maga is szorongó volt. Csökkentheti a stabil, támogató kapcsolat, a megbízható kötődés és a kezelhető kihívások sorozata. Több út is lehetséges, és nem mindegyik alakul ki gyerekkorban.
+
+[kutatás] A felnőttkori élethelyzetek is számítanak: Jeronimus és munkatársai (2016) áttekintése szerint a neuroticizmus és a későbbi szorongásos, depressziós tünetek kapcsolata hosszú távon is megmarad, vagyis a vonás a felnőttkori terhelések és kockázatok közepette is jelen van. Hosszan tartó munkahelyi nyomás, gyász, betegség vagy egy válság tehát átmenetileg magasabbra tolhatja a pontszámot, anélkül hogy a gyerekkorban bármi rendkívüli történt volna.
+
+[magyarázat] Ez nem azt jelenti, hogy a felnőttkori stressz hozza létre a vonást. Azt jelzi, hogy a pontszámod nemcsak a múltad lenyomata, hanem a mostani időszaké is.
 
 [kutatás] Roberts és munkatársai (2006) 92 mintára épülő, életpályát követő metaanalízise az érzelmi stabilitás növekedését elsősorban a 20–40 éves korra helyezte. Az átlagos neuroticizmus tehát csökken, az egyéni pályák azonban eltérhetnek.
 
@@ -104,13 +108,13 @@ A reakciót bizonytalanság, bírálat, veszteség, időnyomás, konfliktus és 
 
 **Párkapcsolat.** A magas érzelmi reaktivitás mélyebb kapcsolódást, de gyakoribb feszültséget is hozhat. A társ megnyugtató jelenléte sokat segít. A reakciók mögött meghúzódó érzés kimondása csökkenti a félreértést.
 
-**Család.** A szülő szorongása átterjedhet a gyerekre, ha nem beszéli meg az érzéseit. A nyugodt, kiszámítható légkör és az érzelmek elfogadása védő hatású.
+[magyarázat] **Család.** Lehetséges, hogy a szülő szorongása hatással van a gyerekre, ha nem esik szó az érzésekről. A nyugodt, kiszámítható légkör és az érzelmek elfogadása sok család tapasztalata szerint segít.
 
 **Munka.** Az érzékenység előrelátást, alaposságot és empátiát adhat. A nyomás, a bírálat és a bizonytalanság különösen megterhelő lehet, és a kiégés kockázata nő.
 
-**Barátság.** A magas pontszámúak gyakran mély, támogató barátságot ápolnak, de nehéz lehet kérni segítséget, mert tehernek érzik magukat.
+[magyarázat] **Barátság.** Előfordulhat, hogy magas pontszámnál a barátságok is mélyen érintenek, ugyanakkor nehéz lehet segítséget kérni, mert tehernek érzed magad.
 
-**Egészség.** A tartós feszültség alvászavart, emésztési panaszokat, fejfájást okozhat. A mozgás, az alvás és a pihenés védőfaktor.
+[magyarázat] **Egészség.** A tartós feszültség összefügghet alvászavarral, emésztési panaszokkal vagy fejfájással; ezek mögött más okok is állhatnak, ezért tartós panasznál orvos nézze meg. A mozgás, az alvás és a pihenés sokaknál segít.
 
 **Jóllét.** A neuroticizmus a jóllét személyiségi előrejelzői között az egyik legfontosabbnak bizonyult abban a 2020-as, 462 vizsgálatot (n = 334 567) összegző metaanalízisben, amelyben az extraverzió és a lelkiismeretesség is kiemelt szerepet kapott (Anglim és mtsai). Korreláció, irányt nem mutat.
 
@@ -140,15 +144,21 @@ A reakciót bizonytalanság, bírálat, veszteség, időnyomás, konfliktus és 
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A magasabb összpontszám (12–60) nagyobb reaktivitást jelent. A 30 alatti, 31–42 közötti és 43 fölötti sávok a felület helyi megállapodásai, nem normák.
+A magasabb összpontszám (12–60) nagyobb reaktivitást jelent. A 30 pont vagy kevesebb, a 31–42 közötti és a 43 fölötti sávok a felület helyi megállapodásai, nem normák. A felület a két szélső sávot külön is megnevezi (22 pontig „nagyon alacsony”, 51-től „nagyon magas”), így összesen öt sáv jelenik meg; a leírásban három összevont sávot olvasol.
 
-**Alacsony (30 alatt).** Stabil érzelmi működés. A stressz kevésbé zökkent ki, és gyorsan visszatérsz a nyugalomhoz.
+**Alacsony (30 vagy kevesebb).** Stabil érzelmi működés. A stressz kevésbé zökkent ki, és gyorsan visszatérsz a nyugalomhoz.
 
 **Közepes (31–42).** A tipikus tartomány. Vannak hullámok, amelyek a helyzettől és a fáradtságtól függenek.
 
 **Magas (43 fölött).** Fokozott érzelmi reaktivitás: az aggodalom, a düh vagy a szomorúság erősebb, és tovább marad. Nem hiba, nem diagnózis, mégis megéri tudatosan foglalkozni vele.
 
 Ha a magas pontszám mellett tartós lehangoltság, kimerültség, alvászavar vagy reménytelenség is jelen van, érdemes szakemberrel beszélni.
+
+## Életkor és nem szerinti átlagok
+
+A pontszámod nincs életkorra vagy nemre normálva: a felület nem azt mutatja meg, hogy a hasonló korú vagy nemű emberekhez képest hol állsz.
+
+[kutatás] Roberts és munkatársai (2006) életpálya-áttekintése szerint az átlagos érzelmi stabilitás főleg 20 és 40 éves kor között nő, a nem és a mintából kimaradók aránya pedig alig befolyásolta a változás mintázatát. Ebből nem következik, hogy a pontszám szintje nemenként azonos lenne; erről ez a forrás nem szól. Azért is érdemes saját korábbi értékeidhez mérni magad, nem másokéhoz.
 
 ## A neuroticizmus hat aspektusa
 
@@ -168,7 +178,7 @@ A hat terület kizárólag illusztráció, mert két tétel nem ad megbízható 
 
 ## Mit tehetsz az érzelmi reaktivitásért?
 
-A kutatások szerint a neuroticizmus nem állandó, és kezelhető.
+A kutatások szerint a neuroticizmus nem állandó: változtatható, és mérsékelhető.
 
 [kutatás] Egy 2017-es, 207 vizsgálatot összegző áttekintés (Roberts és mtsai) szerint a beavatkozások 24 hét alatt átlagosan d = 0,37 változást hoztak a személyiségmérőkben; a legtöbbet az érzelmi stabilitás mozdult, és a szorongásos zavarral kezeltek változtak a legtöbbet, a szerhasználati kezelésben a legkevesebbet. A terápia típusa nem magyarázta erősen az eltérést.
 
@@ -232,7 +242,7 @@ A magas pontszám önmagában nem aggodalomra ad okot. Segítséget akkor érdem
 
 ## Esetek
 
-Dalma, Zoltán és Mária képzelt szereplők, valódi emberre nem utalnak. A te utad másként is alakulhat.
+Dalma, Zita és Márton képzelt szereplők, valódi emberre nem utalnak. A te utad másként is alakulhat.
 
 ### Dalma, 29 éves, jogász
 
@@ -252,43 +262,43 @@ Mit érdemes megfigyelni? A terv csökkentette a kontrollvesztés érzését, é
 
 [kérdés] Mi lenne a három lépésed, ha a legnagyobb félelmed bekövetkezne?
 
-### Zoltán, 47 éves, vezető
+### Zita, 47 éves, vezető
 
-Zoltán hamar dühbe gurul, ha valami nem a terve szerint alakul. Utána bűntudata van, és napokig magyarázkodik. A csapata óvatosan közelít hozzá. Otthon a felesége így fogalmaz: „Úgy érzem, tojáshéjon járok.” Zoltán értetlenül áll: szerinte ő csak a magas mércét követeli.
+Zita hamar dühbe gurul, ha valami nem a terve szerint alakul. Utána bűntudata van, és napokig magyarázkodik. A csapata óvatosan közelít hozzá. Otthon a férje így fogalmaz: „Úgy érzem, tojáshéjon járok.” Zita értetlenül áll: szerinte ő csak a magas mércét követeli.
 
-[példa] Zoltánál a reaktivitás a düh felé fordul. A külső kontroll (követelés) a belső feszültség levezetése is.
+[példa] Zitánál a reaktivitás a düh felé fordul. A követelés a belső feszültség levezetése is lehet.
 
-A felesége egy nyugodt pillanatban azt mondja:
+A férje egy nyugodt pillanatban azt mondja:
 
 > „Szeretném, ha tudnád: nem a hibáktól félek, hanem a hangodtól.”
 > „Nem akarok így beszélni.”
 > „Mi segítene, hogy észrevedd, mielőtt felmegy a hangod?”
 
-Zoltán megtanulja a testi jeleket: a nyakán érzi a feszülést, mielőtt kitör. Ilyenkor ötször lassan kilélegez, és azt mondja: „Egy perc szünetet kérek.” A csapata és a családja észleli a változást.
+Zita megfigyeli a testi jeleit: a nyakán érzi a feszülést, mielőtt kitör. Ilyenkor ötször lassan kilélegez, és azt mondja: „Egy perc szünetet kérek.” A csapata és a családja észleli a változást.
 
-Mit érdemes megfigyelni? Az elsődleges jel a test volt, nem a gondolat. A szünetkérés mondata nem a düh elfojtása, hanem az idő megadása a választáshoz.
+Ez a példa a harag miatti feszültségről szól, amely még kezelhető a szünettel és a beszélgetéssel. Ha a közelieid félnek tőled, ha a düh miatt valaki bántódik, vagy ha a haragod kézben tarthatatlannak tűnik, az már nem egy önsegítő gyakorlat feladata: kérj szakember segítségét. Közvetlen veszélyben hívd a 112-t, és ha magadat vagy mást féltesz, a 116-123 is hívható.
 
 [kérdés] Melyik testi jel szól először, amikor feszült leszel?
 
-### Mária, 54 éves, tanárnő
+### Márton, 54 éves, tanár
 
-Mária szorong a változásoktól, és az iskolában bevezetett új rendszer miatt hónapok óta nem alszik jól. A munkahelyén azt mondja, hogy „jól van”, de otthon sír. A férje szerint egyre visszahúzódóbb. Mária azt gondolja, hogy „gyenge”, mert mások kezelni tudják.
+Márton szorong a változásoktól, és az iskolában bevezetett új rendszer miatt hónapok óta nem alszik jól. A munkahelyén azt mondja, hogy „jól van”, de otthon elcsendesedik, és egyre többször ül egyedül a konyhában. A felesége szerint egyre visszahúzódóbb. Márton azt gondolja, hogy „gyenge”, mert mások kezelni tudják.
 
-[példa] Máriánál a magas reaktivitás a változás stresszével és a visszahúzódással keveredik. Ha a lehangoltság tartós, érdemes szakemberrel egyeztetni.
+[példa] Mártonnál a magas reaktivitás a változás stresszével és a visszahúzódással keveredik. Ha a lehangoltság tartós, érdemes szakemberrel egyeztetni.
 
-A férje másnap megkérdezi:
+A felesége másnap megkérdezi:
 
 > „Szerinted beszélnünk kellene valakivel?”
 > „Egy pszichológussal?”
 > „Vagy az orvossal. Nem azért, mert gyenge vagy, hanem mert már hónapok óta nem alszol.”
 
-Mária elmegy a háziorvoshoz, aki alvásvizsgálatot és pszichológiai konzultációt javasol. Az első beszélgetés után Mária megjegyzi: „Nem gondoltam, hogy ennyit segít, ha valaki végighallgat.”
+Márton elmegy a háziorvoshoz, aki alvásvizsgálatot és pszichológiai konzultációt javasol. Az első beszélgetés után Márton megjegyzi: „Nem gondoltam, hogy ennyit segít, ha valaki végighallgat.”
 
-Mit érdemes megfigyelni? A hónapokig tartó alvászavar és visszahúzódás jelzés, amelyre külső segítség kell. A segítségkérés nem gyengeség.
+A hónapokig tartó alvászavar és visszahúzódás jelzés lehet arra, hogy külső segítség jól jönne. A segítségkérés nem gyengeség.
 
 [kérdés] Mióta érzed a feszültséget, és kinek mondtad el?
 
-**Mit mutat a három történet együtt?** Dalma tervet készített, Zoltán a test jelét és egy szünetet használta, Mária segítséget kért. A reaktivitás egyiküknél sem szűnt meg, de kezelhetővé vált, mert valaki komolyan vette az érzéseiket.
+**Mit mutat a három történet együtt?** Dalma tervet készített, Zita a test jelét és egy szünetet használta, Márton segítséget kért. A reaktivitás egyiküknél sem szűnt meg, de könnyebben viselhetővé vált, mert valaki komolyan vette az érzéseiket.
 
 ## Kommunikációs példák
 

@@ -24,11 +24,11 @@ A szám nem címke: nem dönti el, hogy „függő” vagy-e. Egy szokásra irá
 
 A tíz állítás több körben kérdez. Van, amelyik a következményekről szól (kimarad a tervezett munka, nehéz koncentrálni, fáj a csukló vagy a tarkó), van, amelyik a nélkülözés érzéséről (türelmetlen vagyok, ha nincs nálam), és van, amelyik a kontrollvesztésről (tovább használom, mint terveztem). A válaszok egytől hatig mennek, mindegyik tétel egyenes pontozású, az összeg 10–60.
 
-Kwon és munkatársai 2013-ban 540 koreai serdülő (átlagéletkor 14,5 év) válaszaiból állították össze a tízes rövid változatot. Belső megbízhatósága jó volt (Cronbach-alfa 0,911), és a hosszabb telefonfüggőség-skálákkal együtt mozgott. Vágópontot is javasoltak: fiúknál 31, lányoknál 33.
+Kwon és munkatársai 2013-ban 540 koreai serdülő (343 fiú és 197 lány, átlagéletkor 14,5 év) válaszaiból állították össze a tízes rövid változatot. Belső megbízhatósága jó volt (Cronbach-alfa 0,911), és a hosszabb telefonfüggőség-skálákkal együtt mozgott. Vágópontot is javasoltak: fiúknál 31, lányoknál 33. Azért két érték, mert a pontszám nemenként eltért, és a vágópontot nemenként külön számolták; felnőttekre, férfiakra vagy nőkre külön vágópont nem készült. Az oldal ezt egyszerűsítve alkalmazza: egy sáv mindenkinek, ezért egy felnőtt számára a 31 vagy a 33 csak tájékozódási pont. Egy későbbi változatban érdemes lehet külön megjeleníteni a két értéket.
 
 [kutatás] Ez a vágópont serdülőkre, koreai mintán, a szerzők saját eljárásával született.
 
-Az eredetileg Facebookot és Twittert említő tétel itt általánosan a közösségi médiáról szól, és a mondatok magunk fordította szövegek; hazai vizsgálatot nem ismerek hozzájuk. A 22, 31 és 33 így csak vágópont, klinikai érték nem. A skála azt sem tudja, hogy a telefon a munkád része-e, vagy a szórakozásé.
+Az eredetileg Facebookot és Twittert említő tétel itt általánosan a közösségi médiáról szól, és a mondatok magunk fordította szövegek; hazai vizsgálatot nem ismerünk hozzájuk. A 31 és a 33 Kwon és munkatársainak serdülőkre kapott vágópontja; a 22 a felület saját megállapodása, forrás nélkül. Egyik sem klinikai érték. A skála azt sem tudja, hogy a telefon a munkád része-e, vagy a szórakozásé.
 
 ## Hogyan működik {d}
 
@@ -36,7 +36,7 @@ Az eredetileg Facebookot és Twittert említő tétel itt általánosan a közö
 
 [kutatás] Shahidin és munkatársai összegző elemzésében az érzelemszabályozási nehézség és a problémás telefonhasználat közepes erősségű, pozitív kapcsolatot mutatott (r körülbelül 0,42 a vizsgálható alcsoportokban), fiatalabbaknál erősebbet.
 
-[magyarázat] Ez arra utal, hogy a telefon sokaknál érzelmi szabályozóeszköz. Érdemes megkülönböztetni, hogy a telefon miatt szenvedsz, vagy a telefonhoz azért nyúlsz, mert valami másról nem tudsz mit kezdeni. A két helyzet másképp kezelhető.
+[magyarázat] Ez arra utal, hogy a telefon sokaknál érzelmi szabályozóeszköz. A fiatalabbaknál erősebb kapcsolat azt is jelentheti, hogy a kamaszok és fiatal felnőttek még formálják az érzelemszabályozásukat. A szülői példa szerepére ebben a fejezetben nincs mért adat: lehet, hogy a gyerek utánozza a szülő szokását, de az is, hogy mindkettejük használatát ugyanaz a környezet alakítja, ezért Lilla esetét sem általános szabálynak, hanem egy lehetséges történetnek olvasd. Érdemes megkülönböztetni, hogy a telefon miatt szenvedsz, vagy a telefonhoz azért nyúlsz, mert valami másról nem tudsz mit kezdeni. A két helyzet másképp kezelhető.
 
 ## Honnan alakulhat ki {d}
 
@@ -99,15 +99,15 @@ A leggyakoribb kiváltók az unalom, a várakozás, a lefekvés előtti idő, a 
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az oldal négy sávot használ: 22 alatt, 22–30, 31–32 és 33 fölött. A 31 és 33 Kwon és munkatársainak serdülőkre kidolgozott vágópontjára emlékeztet, az oldal azonban mindenkire ugyanazt alkalmazza. Ez egyszerűsítés, nem klinikai határ.
+Az oldal négy sávot használ: 21 vagy kevesebb, 22–30, 31–32 és 33 vagy több pont. A 31 és 33 Kwon és munkatársainak serdülőkre kidolgozott vágópontjára emlékeztet, az oldal azonban mindenkire ugyanazt alkalmazza. Ez egyszerűsítés, nem klinikai határ.
 
 **Kontrollált használat (22 alatt).** A telefon többnyire úgy szolgál, ahogy akarod. Ettől még lehetnek helyzetek, amikor mégis elcsúszol.
 
-**Mérsékelt kötődés (22–30).** Néhány tétel gyakran igaz. A legtöbb felnőtt ide esik. Érdemes megnézni, melyik tétel viszi a pontot.
+**Mérsékelt kötődés (22–30).** Néhány tétel gyakran igaz. Érdemes megnézni, melyik tétel viszi a pontot. Nincs népességi norma, ezért ez nem azt jelenti, hogy sok embernél ez a szokásos.
 
 **Határeset (31–32).** A szerzők vágópontja körül jársz. A kérdés az, hogy zavar-e ez téged.
 
-**Problémás használat (33 fölött).** A tételek többsége gyakran igaz. Ez nem betegség, de jel: érdemes lehet kis lépésekkel kísérletezni, és ha nem megy, segítséget kérni.
+**Problémás használat (33 vagy több).** Több tétel gyakran igaz. Ez nem betegség, de jel: érdemes lehet kis lépésekkel kísérletezni, és ha nem megy, segítséget kérni.
 
 ## Esetek
 
@@ -154,7 +154,7 @@ Mi látszik ebből? Nem mondott le a pihenésről, csak sorrendet váltott.
 
 Erzsébet unokáival videózik, hírportálokat olvas. Amióta egyedül él, napi három-négy órát tölt a telefonon. Nem érzi bajnak, de a lánya aggódik.
 
-[példa] Erzsébetnél a telefon a kapcsolat eszköze, a pontja közepes lehet, de a használat nem károsít.
+[példa] Erzsébetnél a telefon a kapcsolat eszköze, a pontja közepes lehet, és a használat nem látszik károsítónak.
 
 A lánya megkérdezi:
 
@@ -185,7 +185,7 @@ Négy kísérlet, nem terápia. Ha bármelyik közben szorongás, harag vagy rem
 
 *Cél:* a használat felmérése. *Idő:* egy hét.
 
-Három napig jegyezd fel, mikor nyúlsz a telefonhoz, és mit érzel előtte.
+Egy héten át jegyezd fel, mikor nyúlsz a telefonhoz, és mit érzel előtte.
 
 *Vigyázz:* nem büntetés, hanem megfigyelés.
 
@@ -221,4 +221,4 @@ A sok telefonozás önmagában nem betegség. Ha viszont a használat hetek óta
 
 [kutatás] Források: a rövid változat (Kwon és mtsai 2013), a szorongással, depresszióval és alvással való összefüggés (Augner és mtsai 2023; Yang és mtsai 2020), az érzelemszabályozás kapcsolata (Shahidin és mtsai 2022). Mind csoportszintű, és többségük keresztmetszeti.
 
-A magyar mondatok saját fordításban futnak, hazai validációjuk ismeretlen számomra. A 31 és 33 serdülők mintáján született, a többi vágópontot az oldal húzta meg. Szakember nem nézte át; a szám sem diagnózis, sem ítélet.
+A magyar mondatok saját fordításban futnak, hazai validációjuk ismeretlen. A 31 és 33 serdülők mintáján született, a 22-t az oldal húzta meg. Szakember nem nézte át; a szám sem diagnózis, sem ítélet.

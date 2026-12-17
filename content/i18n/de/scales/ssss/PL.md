@@ -19,6 +19,8 @@ Die Version der Oberfläche besteht aus 27 Adjektiven der Sexual Self-Schema Sca
 
 Ein wichtiger Übersetzungshinweis: Im Ungarischen hat das Wort „meleg“ zwei Bedeutungen, die der Temperatur und die der Gefühle (englisch „warm“), und es kann sich auch auf die sexuelle Orientierung beziehen. In der Skala ist die emotionale Wärme gemeint. Wenn dich das verunsichert hat, ist beim ersten Item eine kleine Verzerrung des Wertes möglich. Die Übersetzung ist nicht Item für Item überprüft, und eine ungarische Validierung habe ich nicht gefunden.
 
+Dieser Fragebogen ist die Skala für Männer, trotzdem kann ihn jeder ausfüllen. Wenn du eine Frau oder nicht-binär bist, lässt sich dein Wert nach Wörtern deuten, die an männlichen Stichproben erarbeitet wurden, nicht nach Normen, die für dein eigenes Geschlecht erarbeitet wurden: Deshalb lohnt es sich, dich an deinen eigenen Wörtern zu messen und nicht an einem Durchschnitt. Die für Frauen entwickelte Skala hat einen anderen Aufbau, und die gemeinsame Skala für Männer und Frauen hat Hill (2007) beschrieben.
+
 Den ursprünglichen Fragebogen haben Andersen, Cyranowski und Espindle mit Männern entwickelt, und sie haben drei Dimensionen identifiziert: leidenschaftlich-liebevolle, kraftvoll-aggressive und offen-liberale Merkmale (Andersen und Kollegen, 1999). Die Oberfläche nennt die beiden anderen Gruppen „stark-unabhängig“ und „offen-direkt“, deshalb stimmen die Bezeichnungen nicht sicher mit dem Original überein. Die Skala misst weder Begehren noch Funktion, Genuss oder Verhalten, sagt nichts über deine sexuelle Orientierung und stellt keine Diagnose. Die Bezeichnung „leidenschaftlich-liebevoll“ bedeutet nicht „leidenschaftlicher Sex“: Sie bezieht sich auf die verliebte, zärtliche Seite.
 
 ## Wie es funktioniert {d}
@@ -83,6 +85,12 @@ Die Grenzen der vier Bereiche (19, 32, 49) ergaben sich aus Anteilen der möglic
 **Mittel (33–49).** Die leidenschaftlich-liebevollen Züge sind auch vorhanden, aber sie überwiegen nicht. In diesem Band ist am spannendsten, in welchem Verhältnis die drei Dimensionen stehen.
 
 **Stark (50 oder mehr).** Zärtlichkeit, Romantik und Leidenschaft kennzeichnen dein Selbstbild stark. Das bedeutet nicht automatisch, dass deine Beziehungen gut sind, und es ersetzt auch nicht die Bedürfnisse deines Gegenübers.
+
+## Niedriger Wert und Asexualität
+
+Ein niedriger Wert ist kein Mangel und kein Symptom.
+
+[magyarázat] Bei asexuellen, grau-asexuellen Menschen oder Menschen, die wenig sexuelles Verlangen empfinden, können auch die Wörter, die ein sexuelles Selbstbild beschreiben, weiter entfernt sein, weil die Rolle des sexuellen Wesens in ihrer Identität weniger wichtig ist. Trotzdem können sie tiefe, zärtliche Beziehungen haben, sie formulieren sie nur anders. Es muss nicht „repariert“ werden, und der Fragebogen ist dafür nicht gedacht. Wenn das deine Lage ist, können sich zärtliche Wörter auch auf Freundschaften, andere Elemente der Partnerschaft oder das Verhältnis zu dir selbst beziehen.
 
 ## Fallbeispiele
 

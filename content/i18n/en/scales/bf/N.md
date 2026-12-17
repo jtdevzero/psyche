@@ -27,7 +27,7 @@ It is not a diagnostic tool: it doesn't determine whether you have an anxiety di
 
 The core of neuroticism is a sensitive and slowly settling stress response. The same situation (criticism, uncertainty, a delay) with a higher score triggers a stronger inner reaction, which lasts longer and sets off more thinking, worrying or self-criticism.
 
-The reactivity is not only the feeling: attention also turns toward possible danger, and memory retains negative events better. That is why a person with a high score often sees ahead better, prepares, and perceives subtle signals, but these same abilities are also exhausting.
+[modell] The reactivity is not only the feeling: according to theoretical accounts, attention may also turn toward possible danger, and negative events may stay better in memory. This may explain why many people with a high score prepare thoroughly and notice subtle signals, but the same tendencies can also be exhausting. This description is a model, not a measured result about you.
 
 [példa] Two people are late leaving for the airport at the same time. One says: "There will be another flight." The other is already running through the worst scenarios, and cancels even the dinner plan. Both live through the same situation, but the inner alarm sounds at a different volume.
 
@@ -46,6 +46,10 @@ The questionnaire doesn't speak about how your profile came about. The possibili
 [magyarázat] This is group-level data. It doesn't mean that someone with a high score has certainly lived through trauma, and it doesn't mean either that every trauma leads to neuroticism. You cannot infer a specific life story from it.
 
 [modell] According to the theories, neuroticism may be strengthened by heavy emotional load, an unpredictable or critical environment, lasting stress, a lack of safety, or an example where the environment itself was anxious. It may be reduced by a stable, supportive relationship, reliable attachment and a series of manageable challenges. Several paths are possible, and not all of them develop in childhood.
+
+[kutatás] The adult life situation matters too: according to the review by Jeronimus and colleagues (2016), the link between neuroticism and later anxiety and depressive symptoms persists over the long term, so the trait is present amid adult burdens and risks. Long-lasting pressure at work, grief, illness or a crisis can therefore push the score higher for a time, without anything extraordinary having happened in childhood.
+
+[magyarázat] This doesn't mean that adult stress creates the trait. It indicates that your score is not only an imprint of your past, but also of the present period.
 
 [kutatás] The life-course meta-analysis by Roberts and colleagues (2006), based on 92 samples, placed the increase in emotional stability mainly between the ages of 20 and 40. So average neuroticism decreases, but individual paths may differ.
 
@@ -97,13 +101,13 @@ The reaction is triggered by uncertainty, criticism, loss, time pressure, confli
 
 **Romantic relationship.** High emotional reactivity can bring deeper connection, but also more frequent tension. A partner's calming presence helps a great deal. Putting into words the feeling behind the reactions reduces misunderstanding.
 
-**Family.** A parent's anxiety can spread to the child if they don't talk through their feelings. A calm, predictable atmosphere and acceptance of emotions have a protective effect.
+[magyarázat] **Family.** It is possible that a parent's anxiety affects the child if feelings are not talked about. According to many families' experience, a calm, predictable atmosphere and acceptance of emotions help.
 
 **Work.** Sensitivity can give foresight, thoroughness and empathy. Pressure, criticism and uncertainty can be especially burdensome, and the risk of burnout rises.
 
-**Friendship.** People with high scores often keep deep, supportive friendships, but it can be hard to ask for help, because they feel like a burden.
+[magyarázat] **Friendship.** With a high score it may happen that friendships also touch you deeply, but it can be hard to ask for help, because you feel like a burden.
 
-**Health.** Lasting tension can cause sleep disturbance, digestive complaints and headaches. Exercise, sleep and rest are protective factors.
+[magyarázat] **Health.** Lasting tension may be associated with sleep disturbance, digestive complaints or headaches; other causes can stand behind these too, so for persistent complaints a doctor should look at them. Exercise, sleep and rest help many people.
 
 **Well-being.** Neuroticism proved to be one of the most important personality predictors of well-being in the 2020 meta-analysis summarizing 462 studies (n = 334,567), in which extraversion and conscientiousness also played a prominent role (Anglim and colleagues). It is a correlation and doesn't show direction.
 
@@ -142,6 +146,13 @@ A higher total score (12–60) means greater reactivity. The bands below 30, bet
 **High (above 43).** Increased emotional reactivity: worry, anger or sadness are stronger and stay longer. It is not a fault and not a diagnosis, yet it is worth working on it consciously.
 
 If, along with a high score, there is also lasting low mood, exhaustion, sleep disturbance or hopelessness, it is worth talking to a professional.
+
+## Age and sex averages
+
+Your score is not normed for age or sex: the platform doesn't show where you stand compared with people of similar age or sex.
+
+[kutatás] According to the life-course review by Roberts and colleagues (2006), average emotional stability increases mainly between the ages of 20 and 40, and sex and the share of drop-outs hardly influenced the pattern of change. This doesn't mean that the level of the score is the same for each sex; this source doesn't speak about that. That is one more reason to compare yourself with your own earlier values rather than with others'.
+
 
 ## The six facets of neuroticism
 
@@ -225,7 +236,7 @@ A high score in itself is no cause for concern. It is worth seeking help if the 
 
 ## Cases
 
-Dalma, Zoltán and Mária are imaginary characters and don't refer to real people. Your path may develop differently.
+Dalma, Zita and Márton are imaginary characters and don't refer to real people. Your path may develop differently.
 
 ### Dalma, 29, lawyer
 
@@ -245,43 +256,43 @@ What is worth noticing? The plan reduced the feeling of losing control, and the 
 
 [kérdés] What would your three steps be if your biggest fear came true?
 
-### Zoltán, 47, manager
+### Zita, 47, manager
 
-Zoltán flies into a rage quickly when something doesn't go according to his plan. Afterward he feels guilty and spends days explaining himself. His team approaches him cautiously. At home his wife puts it like this: "I feel like I'm walking on eggshells." Zoltán is baffled: in his view he is only demanding a high standard.
+Zita flies into a rage quickly when something doesn't go according to her plan. Afterward she feels guilty and spends days explaining herself. Her team approaches her cautiously. At home her husband puts it this way: "I feel like I'm walking on eggshells." Zita is puzzled: in her view she is only demanding high standards.
 
-[példa] In Zoltán's case, the reactivity turns toward anger. The outward control (demanding) is also a way of discharging inner tension.
+[példa] In Zita's case, the reactivity turns toward anger. Demanding can also be a way of discharging inner tension.
 
-His wife says, in a calm moment:
+Her husband says, in a calm moment:
 
 > "I'd like you to know: I'm not afraid of mistakes, I'm afraid of your voice."
 > "I don't want to talk like that."
 > "What would help you notice before your voice goes up?"
 
-Zoltán learns the bodily signs: he feels the tension in his neck before he erupts. At that point he breathes out slowly five times and says: "I need a minute's break." His team and his family notice the change.
+Zita observes her bodily signs: she feels the tension in her neck before she erupts. At that point she breathes out slowly five times and says: "I need a minute's break." Her team and her family notice the change.
 
-What is worth noticing? The first signal was the body, not the thought. The sentence asking for a break is not suppressing the anger, but giving time for a choice.
+This example is about tension caused by anger, which can still be handled with a break and a conversation. If the people close to you are afraid of you, if someone gets hurt because of the anger, or if your anger seems impossible to keep in hand, that is no longer a job for a self-help exercise: ask a professional for help. In immediate danger call 112, and if you fear for yourself or someone else, 116-123 can be called too.
 
 [kérdés] Which bodily signal speaks first when you become tense?
 
-### Mária, 54, teacher
+### Márton, 54, teacher
 
-Mária is anxious about changes, and because of the new system introduced at school she hasn't slept well for months. At work she says she is "fine," but at home she cries. According to her husband she is becoming more and more withdrawn. Mária thinks she is "weak," because others can handle it.
+Márton is anxious about changes, and because of the new system introduced at school he hasn't slept well for months. At work he says he is "fine," but at home he falls quiet, and more and more often sits alone in the kitchen. His wife says he is becoming more and more withdrawn. Márton thinks he is "weak," because others can cope.
 
-[példa] In Mária's case, high reactivity is mixed with the stress of change and with withdrawal. If the low mood is lasting, it is worth consulting a professional.
+[példa] In Márton's case, high reactivity is mixed with the stress of change and with withdrawal. If the low mood is lasting, it is worth consulting a professional.
 
-The next day her husband asks:
+The next day his wife asks:
 
 > "Do you think we should talk to someone?"
 > "A psychologist?"
 > "Or the doctor. Not because you're weak, but because you haven't slept for months."
 
-Mária goes to the family doctor, who recommends a sleep examination and a psychological consultation. After the first conversation Mária remarks: "I didn't think it would help this much when someone hears you out."
+Márton goes to the family doctor, who recommends a sleep examination and a psychological consultation. After the first conversation Márton remarks: "I didn't think it would help this much if someone just listens."
 
-What is worth noticing? Months of sleep disturbance and withdrawal are a signal that calls for outside help. Asking for help is not weakness.
+Months of sleep disturbance and withdrawal may be a sign that outside help would be useful. Asking for help is not weakness.
 
 [kérdés] How long have you felt the tension, and who have you told?
 
-**What do the three stories show together?** Dalma made a plan, Zoltán used the sign from the body and a break, Mária asked for help. The reactivity didn't disappear in any of them, but it became manageable, because someone took their feelings seriously.
+**What do the three stories show together?** Dalma made a plan, Zita used the sign from the body and a break, Márton asked for help. The reactivity didn't disappear for any of them, but it became easier to bear, because someone took their feelings seriously.
 
 ## Communication examples
 

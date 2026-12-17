@@ -179,10 +179,23 @@
    }
   },
   "positive": {
-   "label": "Interventions fostering strengths and virtues",
-   "type": "21 áttekintés összegzése",
+   "label": "Cebolla és mtsai · A synthesis of RCTs on psychological interventions fostering strengths and virtues: Evidence from 21 systematic reviews",
+   "type": "Randomizált vizsgálatok szintézise (162 RCT, 15 jellemerő)",
    "ref": "40825671",
-   "year": 2025
+   "year": 2025,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "40825671",
+    "doi": "10.1007/s12671-018-0947-7",
+    "journal": "Appl Psychol Health Well Being"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "a szerzők (Cebolla és mtsai) és a rekord címe a PubMed-rekord szerint"
+   }
   },
   "plan": {
    "label": "Psychology of Planning",
@@ -3174,13 +3187,38 @@
    "label": "Cohen és mtsai · A global measure of perceived stress",
    "type": "Mérőeszköz-fejlesztés (eredeti PSS-közlemény)",
    "ref": "6668417",
-   "year": 1983
+   "year": 1983,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "6668417",
+    "journal": "J Health Soc Behav"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-rekord",
+    "result": "nem ellenőrzött",
+    "note": "a PubMed-rekordnak nincs absztraktja; a fejezet csak a szerzőket és a skála célját idézi"
+   }
   },
   "yilmazkogar2024": {
    "label": "Koğar és Koğar · A systematic review and meta-analytic confirmatory factor analysis of the perceived stress scale (PSS-10 and PSS-14)",
    "type": "Szisztematikus áttekintés és meta-analitikus faktorelemzés (57 vizsgálat)",
    "ref": "37341705",
-   "year": 2024
+   "year": 2024,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "37341705",
+    "doi": "10.1002/smi.3285",
+    "journal": "Stress Health"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "57 vizsgálatból 76 minta"
+   }
   },
   "schneider2020": {
    "label": "Schneider és mtsai · Measuring stress in clinical and nonclinical subjects using a German adaptation of the Perceived Stress Scale",
@@ -3198,19 +3236,56 @@
    "label": "Lee · Review of the psychometric evidence of the perceived stress scale",
    "type": "Szisztematikus áttekintés (19 közlemény)",
    "ref": "25031113",
-   "year": 2012
+   "year": 2012,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "25031113",
+    "doi": "10.1016/j.anr.2012.08.004",
+    "journal": "Asian Nurs Res (Korean Soc Nurs Sci)"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "milo2025": {
    "label": "Milo és mtsai · A Systematic Review of the Non-English Versions of the Perceived Stress Scale (PSS)-10 Psychometric Analysis",
    "type": "Szisztematikus áttekintés (20 közlemény)",
    "ref": "40978212",
-   "year": 2025
+   "year": 2025,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "40978212",
+    "doi": "10.1177/23779608251377287",
+    "journal": "SAGE Open Nurs"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "hamvai2021": {
    "label": "Hamvai és mtsai · Validation of pandemic-specific version of the Perceived Stress Scale",
    "type": "Mérőeszköz-vizsgálat (magyar online minta, N = 1164)",
    "ref": "34460433",
-   "year": 2021
+   "year": 2021,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "34460433",
+    "doi": "10.1556/650.2021.32207",
+    "journal": "Orv Hetil"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "a PSS-PAN járványspecifikus változat, N = 1164"
+   }
   },
   "korten2017": {
    "label": "Korten és mtsai · Perceived stress and cognitive function in older adults: which aspect of perceived stress is important?",
@@ -3246,7 +3321,19 @@
    "label": "Jamieson és mtsai · Mind over matter: reappraising arousal improves cardiovascular and cognitive responses to stress",
    "type": "Laboratóriumi kísérlet",
    "ref": "21942377",
-   "year": 2012
+   "year": 2012,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "21942377",
+    "doi": "10.1037/a0025719",
+    "journal": "J Exp Psychol Gen"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "mazzetti2023": {
    "label": "Mazzetti és mtsai · Work Engagement: A meta-Analysis Using the Job Demands-Resources Model",
@@ -4134,13 +4221,37 @@
    "label": "Davis és mtsai · Relational humility: conceptualizing and measuring humility as a personality judgment",
    "type": "Mérőeszköz-fejlesztés (5 vizsgálat)",
    "ref": "21516581",
-   "year": 2011
+   "year": 2011,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "21516581",
+    "doi": "10.1080/00223891.2011.558871",
+    "journal": "J Pers Assess"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "leary2017": {
    "label": "Leary és mtsai · Cognitive and interpersonal features of intellectual humility",
    "type": "Empirikus vizsgálat (4 vizsgálat)",
    "ref": "28903672",
-   "year": 2017
+   "year": 2017,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "28903672",
+    "doi": "10.1177/0146167217697695",
+    "journal": "Pers Soc Psychol Bull"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "tangney2004": {
    "label": "Tangney és mtsai · High self-control predicts good adjustment, less pathology, better grades, and interpersonal success",
@@ -4170,7 +4281,19 @@
    "label": "Bai és mtsai · Awe, the diminished self, and collective engagement: Universals and cultural variations in the small self",
    "type": "Empirikus vizsgálat (6 vizsgálat, 2137 fő)",
    "ref": "28481617",
-   "year": 2017
+   "year": 2017,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "28481617",
+    "doi": "10.1037/pspa0000087",
+    "journal": "J Pers Soc Psychol"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "piff2015": {
    "label": "Piff és mtsai · Awe, the small self, and prosocial behavior",
@@ -4488,25 +4611,73 @@
    "label": "Andersen és mtsai · Men's sexual self-schema",
    "type": "Mérőeszköz-fejlesztés és validálás (férfi minták)",
    "ref": "10234850",
-   "year": 1999
+   "year": 1999,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "10234850",
+    "doi": "10.1037//0022-3514.76.4.645",
+    "journal": "J Pers Soc Psychol"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "cyranowski1998": {
    "label": "Cyranowski és Andersen · Schemas, sexuality, and romantic attachment",
    "type": "Keresztmetszeti vizsgálat (318 női egyetemista)",
    "ref": "9599449",
-   "year": 1998
+   "year": 1998,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "9599449",
+    "doi": "10.1037//0022-3514.74.5.1364",
+    "journal": "J Pers Soc Psychol"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "cyranowski1999": {
    "label": "Cyranowski és mtsai · The role of sexual self-schema in a diathesis-stress model of sexual dysfunction",
    "type": "Elméleti áttekintés",
    "ref": "19587834",
-   "year": 1999
+   "year": 1999,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "19587834",
+    "doi": "10.1016/S0962-1849(05)80078-2",
+    "journal": "Appl Prev Psychol"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "hill2007": {
    "label": "Hill · Differences and similarities in men's and women's sexual self-schemas",
    "type": "Mérőeszköz-vizsgálat (közös férfi-női skála)",
    "ref": "17599271",
-   "year": 2007
+   "year": 2007,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "17599271",
+    "doi": "10.1080/00224490701263611",
+    "journal": "J Sex Res"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "hoyt2015": {
    "label": "Hoyt és Carpenter · Sexual self-schema and depressive symptoms after prostate cancer",
@@ -4710,7 +4881,19 @@
    "label": "Murray · Regulating relationship risk: Partner responsiveness as a safety signal",
    "type": "Áttekintő tanulmány",
    "ref": "37209625",
-   "year": 2023
+   "year": 2023,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "37209625",
+    "doi": "10.1016/j.copsyc.2023.101582",
+    "journal": "Curr Opin Psychol"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "lamotte2017": {
    "label": "LaMotte és mtsai · Newlyweds' perceptions of partner conflict behaviors and change in intimate safety over time",
@@ -4728,13 +4911,37 @@
    "label": "Assor és mtsai · The emotional costs of parents' conditional regard: a self-determination theory analysis",
    "type": "Empirikus vizsgálat (két vizsgálat)",
    "ref": "14686884",
-   "year": 2004
+   "year": 2004,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "14686884",
+    "doi": "10.1111/j.0022-3506.2004.00256.x",
+    "journal": "J Pers"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "kanatmaymon2016": {
    "label": "Kanat-Maymon és mtsai · Controlled by Love: The Harmful Relational Consequences of Perceived Conditional Positive Regard",
    "type": "Három vizsgálat (köztük párokon)",
    "ref": "25773317",
-   "year": 2016
+   "year": 2016,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "25773317",
+    "doi": "10.1111/jopy.12171",
+    "journal": "J Pers"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "kappen2018": {
    "label": "Kappen és mtsai · On the Association Between Mindfulness and Romantic Relationship Satisfaction: the Role of Partner Acceptance",
@@ -4776,7 +4983,19 @@
    "label": "Holt-Lunstad és mtsai · Influence of a \"warm touch\" support enhancement intervention among married couples on ambulatory blood pressure, oxytocin, alpha amylase, and cortisol",
    "type": "Véletlen besorolású beavatkozás (34 házaspár)",
    "ref": "18842740",
-   "year": 2008
+   "year": 2008,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "18842740",
+    "doi": "10.1097/PSY.0b013e318187aef7",
+    "journal": "Psychosom Med"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "laurenceau2005": {
    "label": "Laurenceau és mtsai · The interpersonal process model of intimacy in marriage: a daily-diary and multilevel modeling approach",
@@ -4908,7 +5127,20 @@
    "label": "Kirk és mtsai · Can Treatment Adherence Be Improved by Using Rubin's Four Tendencies Framework to Understand a Patient's Response to Expectations",
    "type": "Áttekintő cikk",
    "ref": "31988954",
-   "year": 2017
+   "year": 2017,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "31988954",
+    "doi": "10.1159/000484261",
+    "journal": "Biomed Hub"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "a 31988954 rekord szerzői: Kirk, MacDonald, Lavender, Dean, Rubin; a közlemény felhívás a kutatásra, nem hatásvizsgálat"
+   }
   },
   "russo2022": {
    "label": "Russo és mtsai · Activating Self-Transcendence Values to Promote Prosocial Behaviors among Adolescents during the COVID-19 Pandemic: The Moderating Role of Positive Orientation",
@@ -4938,19 +5170,56 @@
    "label": "Ng és mtsai · Self-Determination Theory Applied to Health Contexts: A Meta-Analysis",
    "type": "Metaanalízis (184 adathalmaz)",
    "ref": "26168470",
-   "year": 2012
+   "year": 2012,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "26168470",
+    "doi": "10.1177/1745691612447309",
+    "journal": "Perspect Psychol Sci"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "toli2016": {
    "label": "Toli és mtsai · Does forming implementation intentions help people with mental health problems to achieve goals? A meta-analysis of experimental studies with clinical and analogue samples",
    "type": "Metaanalízis (29 kísérlet)",
    "ref": "25965276",
-   "year": 2016
+   "year": 2016,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "25965276",
+    "doi": "10.1111/bjc.12086",
+    "journal": "Br J Clin Psychol"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "29 kísérlet, egy kiugró hatás kihagyása után k = 28, N = 1636, d+ = 0,99"
+   }
   },
   "burton2018": {
    "label": "Burton és mtsai · Effectiveness of peers in delivering programs or motivating older people to increase their participation in physical activity: Systematic review and meta-analysis",
    "type": "Szisztematikus áttekintés és metaanalízis (18 közlemény)",
    "ref": "28535358",
-   "year": 2018
+   "year": 2018,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "28535358",
+    "doi": "10.1080/02640414.2017.1329549",
+    "journal": "J Sports Sci"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "ophir2009": {
    "label": "Ophir és mtsai · Cognitive control in media multitaskers",
@@ -5280,19 +5549,55 @@
    "label": "Kwon és mtsai · The smartphone addiction scale: development and validation of a short version for adolescents",
    "type": "Mérőeszköz-vizsgálat",
    "ref": "24391787",
-   "year": 2013
+   "year": 2013,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "24391787",
+    "doi": "10.1371/journal.pone.0083558",
+    "journal": "PLoS One"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "augner2023": {
    "label": "Augner és mtsai · The association between problematic smartphone use and symptoms of anxiety and depression-a meta-analysis",
    "type": "Metaanalízis",
    "ref": "34585243",
-   "year": 2023
+   "year": 2023,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "34585243",
+    "doi": "10.1093/pubmed/fdab350",
+    "journal": "J Public Health (Oxf)"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "yang2020": {
    "label": "Yang és mtsai · Association of problematic smartphone use with poor sleep quality, depression, and anxiety: A systematic review and meta-analysis",
    "type": "Szisztematikus áttekintés és metaanalízis",
    "ref": "31757638",
-   "year": 2020
+   "year": 2020,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "31757638",
+    "doi": "10.1016/j.psychres.2019.112686",
+    "journal": "Psychiatry Res"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "symonds2007": {
    "label": "Symonds és mtsai · Development and validation of a premature ejaculation diagnostic tool",
@@ -5490,13 +5795,37 @@
    "label": "Jakubiak és Feeney · Affectionate Touch to Promote Relational, Psychological, and Physical Well-Being in Adulthood: A Theoretical Model and Review of the Research",
    "type": "Elméleti áttekintés",
    "ref": "27225036",
-   "year": 2017
+   "year": 2017,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "27225036",
+    "doi": "10.1177/1088868316650307",
+    "journal": "Pers Soc Psychol Rev"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "jakubiak2019": {
    "label": "Jakubiak és Feeney · Hand-in-Hand Combat: Affectionate Touch Promotes Relational Well-Being and Buffers Stress During Conflict",
    "type": "Kísérleti vizsgálat",
    "ref": "35078290",
-   "year": 2019
+   "year": 2019,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "35078290",
+    "doi": "10.1177/0146167218788556",
+    "journal": "Pers Soc Psychol Bull"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "witvliet2020": {
    "label": "Witvliet és mtsai · Apology and Restitution: The Psychophysiology of Forgiveness After Accountable Relational Repair Responses",
@@ -5508,7 +5837,19 @@
    "label": "Cohen és mtsai · Does hugging provide stress-buffering social support? A study of susceptibility to upper respiratory infection and illness",
    "type": "Empirikus vizsgálat",
    "ref": "25526910",
-   "year": 2015
+   "year": 2015,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "pmid": "25526910",
+    "doi": "10.1136/bmj.307.6912.1102",
+    "journal": "Psychol Sci"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "campbell1996": {
    "label": "Campbell és mtsai · Self-concept clarity: Measurement, personality correlates, and cultural boundaries",

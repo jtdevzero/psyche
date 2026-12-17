@@ -15,7 +15,7 @@ title: Obliger
 
 The scale is not an item-by-item Likert rating. You get twelve everyday situations (a New Year's resolution, a deadline, your own goal, a medical recommendation, new software and so on), and in each you choose one of four response options. Each answer belongs to one tendency, and their order rotates from situation to situation. The Obliger score counts how many times you chose the sentence that belongs to it. So the points of the four tendencies add up to twelve together, and whatever tilts toward one "takes away" from the others.
 
-[kutatás] The only literature study on the framework that I found on PubMed is a 2017 paper: pediatric and clinical psychology authors, including the creator of the model, suggest that the response to outer and inner expectations may help in understanding adherence to a treatment plan, and they call for research (Kirk et al., 2017).
+[kutatás] In the literature I reviewed, there is only one scientific paper linked to the framework: a 2017 article whose authors are pediatric, dietetic and clinical health-psychology professionals, together with the model's creator, Gretchen Rubin (an independent author). They suggest that the response to outer and inner expectations may help to understand adherence to a treatment plan, and they call for research (Kirk and colleagues, 2017).
 
 [magyarázat] This is a call, not evidence: according to the abstract, the model still needs to be tested. The questionnaire is our own 12-situation version, not the official quiz; I found no psychometric validation of it, nor of a Hungarian version.
 
@@ -31,7 +31,7 @@ One possible cycle: they deliver for others, so they get reinforcement, so they 
 
 [magyarázat] This adds nuance to the picture: outer pressure can get you started, but in the long run it helps if the goal becomes your own. So with the Obliger pattern the task is not to be hard on yourself, but to find an outer handhold and a real reason of your own alongside your own goal.
 
-[kutatás] A meta-analysis reviewed 28 experiments in which, in clinical or symptom-defined samples, "if-then" plans (intentions tied to a specific place and time) showed a large effect on achieving goals (Toli et al., 2016).
+[kutatás] A meta-analysis reviewed 29 experiments; after leaving out one outlying very large effect, in the remaining 28 experiments (N = 1636), in clinical or symptom-defined samples, "if-then" plans (intentions tied to a specific place and time) had a large effect on goal attainment (d+ = 0.99). The authors consider further studies necessary, since the range of mental health problems has not yet been fully covered (Toli and colleagues, 2016).
 
 ## Where it may come from {d}
 
@@ -39,7 +39,7 @@ There is no single origin, and nothing is certain. [modell] One route is upbring
 
 [magyarázat] These are possible explanations, and all of them, or none, may fit you. The questionnaire does not show an origin.
 
-[kutatás] In a review of physical activity in older adults, 16 of 18 papers reported improvement or benefit when companions took part; the result for physical performance, however, was not clear-cut (Burton et al., 2018).
+[magyarázat] The research here is not about origin: there is no known, well-defined study of the origin of the Obliger pattern, so the chapter writes about the effect of an outer anchor in the Exercises section.
 
 ## Unmet needs and inner conflict
 
@@ -84,6 +84,8 @@ Behind it there is often a wish for acceptance and recognition, and the comforta
 **Obliger and Rebel.** The Rebel resists expectations in both directions; you do not resist the outer one (ft.R).
 
 **Obliger and conscientiousness.** Conscientiousness is a broad Big Five trait; the Obliger pattern describes where the driving force comes from (bf.C).
+
+**Obliger and burnout.** The pattern describes the direction of motivation, while burnout is a state of exhaustion. Someone who takes on a lot for others may approach burnout, but many people cope well for years. If your commitments come at the cost of your rest and health, the burnout questionnaire (cbi) gives a more accurate picture of how exhausted you are. If after exhaustion earlier yeses suddenly turn into a no, that is not "rebellion" but may rather be a sign of exhaustion: for a while you said yes to everything, and then you can't any more. Ilona's case shows this.
 
 ## Low, medium and high scores {d}
 
@@ -156,7 +158,9 @@ Possible sentences, not prescriptions.
 
 ## Exercises
 
-Four trials; if any of them weighs on you, stop and tell someone what happened.
+Five trials; if any of them weighs on you, stop, and tell someone what happened.
+
+[kutatás] The benefit of a partner or someone responsible is discussed in the review by Burton and colleagues (2018), which examined exercise among older adults: 16 of 18 papers reported improvement or benefit when peers took part, but the result for physical performance was not clear. It is not about the Obliger pattern, but it shows that a partner can help with perseverance.
 
 ### 1. Choosing a person responsible
 
@@ -189,6 +193,15 @@ Phrase it: "If I get home on Tuesday, then I'll set aside twenty minutes for the
 Turn down one small request, and see what actually happens.
 
 *Be careful:* begin with a situation where the stakes are small.
+
+### 5. Without an outer anchor
+
+*Aim:* to build support for your own goal even when there is no one to count on. *Time:* one week.
+
+Put your goal in your calendar with a specific time, and ask your phone for a reminder. If there is no one to report to, write one line about what you did, and keep it in a folder. Once a week, look through the lines.
+
+*Watch out:* the reminder should not sound punishing: if a day is missed, move it to the next one.
+
 
 ## When is it worth asking for help?
 

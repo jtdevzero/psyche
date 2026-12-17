@@ -23,9 +23,19 @@ I found no publication on the validation of our translation; Hamvai et al. (2021
 
 The total score is a kind of thermometer: it shows how many degrees the inner pressure is, but not where it comes from. With a high total, two pictures are possible. In one, the load is truly high and your say in things is small. In the other, the load is moderate, but your confidence in your own coping has been shaken.
 
-[modell] The two call for different answers. In the first, the situation has to change; in the second, it helps to experience again, through small, achievable steps, that you do have an effect on things. That is why it is worth looking at the two subscales alongside the total.
+[modell] Together, the two subscales can give three pictures:
 
-[kutatás] In an experiment where participants were told beforehand that the stress response can also be a resource that helps performance, their cardiac and thinking indicators turned out more favorably (Jamieson et al., 2012).
+**High helplessness, high E score (low coping confidence).** The load is large, and you don't trust your own strength either. Here the first step is relief and support.
+
+**High helplessness, low E score (confidence retained).** The situation is truly excessive, but your coping confidence is there. In this case it is worth changing the external conditions.
+
+**Medium helplessness, high E score.** The load is not extreme, yet your confidence has been shaken. Small, achievable steps fit here.
+
+The two call for different answers. In the first, the situation has to change; in the second, it helps to experience again, through small, achievable steps, that you do have an effect on things. That is why it is worth looking at the two subscales alongside the total.
+
+[kutatás] In an experiment where participants were told beforehand that the stress response can also be a resource that helps performance, their cardiovascular indicators turned out more favorably, and their attentional bias toward negative information was smaller (Jamieson et al., 2012).
+
+[kutatás] According to a review of mediation analyses of mindfulness-based programs (MBSR, MBCT), mindfulness, rumination and worry play a role in how these programs improve mental state (Gu et al., 2015). The authors stress that, because of methodological shortcomings of the studies, this is not yet a final conclusion. It is not a direct promise about the PSS score, it only indicates that managing attention and worry is a possible angle.
 
 ## Where it may come from {d}
 
@@ -111,19 +121,43 @@ If any task makes you uneasy, don't force it; talk it over with someone you trus
 
 ### 1. Daily load rating
 
-*Goal:* seeing a pattern. *Time:* 2 minutes a day. Rate your day from 0 to 10, for two weeks.
+*Goal:* seeing a pattern. *Time:* 2 minutes a day, for two weeks.
+
+Rate your day from 0 to 10, and next to it write what weighed most.
+
+*Watch out:* don't judge the numbers, just look at the pattern: on which days there is more load.
 
 ### 2. One task to hand off
 
-*Goal:* relief. *Time:* 10 minutes. Choose one task that you can hand over, postpone or drop.
+*Goal:* relief. *Time:* 10 minutes.
+
+Choose one task that you can hand over, postpone or drop.
+
+*Watch out:* if there is no one to hand it to, postponing or a smaller version is also fine; don't start a new commitment.
 
 ### 3. A fixed point
 
-*Goal:* predictability. *Time:* 15 minutes a day. One pleasant activity that is always the same, without your phone.
+*Goal:* predictability. *Time:* 15 minutes a day.
+
+Do one pleasant activity that is always the same, without your phone.
+
+*Watch out:* it shouldn't become a performance: if a day is missed, there is no need to make it up.
 
 ### 4. Weekend look back
 
-*Goal:* the lessons of the week. *Time:* 10 minutes. Note what drained you and what gave you strength.
+*Goal:* the lessons of the week. *Time:* 10 minutes.
+
+Note what drained you and what gave you strength.
+
+*Watch out:* don't collect only the mistakes, also write down the energy.
+
+### 5. Long exhale
+
+*Goal:* calming bodily tension. *Time:* three minutes, once or twice a day.
+
+Sit comfortably. Breathe in through your nose for four seconds, and slowly let the air out over six to eight seconds, as if only making a candle flicker. Meanwhile let your shoulders and jaw go.
+
+*Watch out:* if you feel dizzy, or watching your breath brings anxiety, stop and look around the room; the exercise does not replace relief from the load.
 
 ## When is it worth asking for help?
 

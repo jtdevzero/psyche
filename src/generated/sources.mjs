@@ -116,8 +116,8 @@ export const sourcesData8={
   2023
  ],
  "positive": [
-  "Interventions fostering strengths and virtues",
-  "21 áttekintés összegzése",
+  "Cebolla és mtsai · A synthesis of RCTs on psychological interventions fostering strengths and virtues: Evidence from 21 systematic reviews",
+  "Randomizált vizsgálatok szintézise (162 RCT, 15 jellemerő)",
   "40825671",
   2025
  ],

@@ -43,6 +43,8 @@ The questionnaire knows nothing about origins. What follows is only a possible p
 
 [magyarázat] A person does not need to have lived through abuse for the schema to develop: a very strict family or religious environment built on achievement or moral values can be enough. The same pattern can less often be explained by the interaction of temperament and environment.
 
+[kutatás] According to the review by Pilkington and colleagues (2021), based on 33 studies, childhood neglect and abuse show small to large correlations with adult schema scores. The abstract highlights no separate data for the punitive schema, and only one of the studies was longitudinal, so this link does not prove a cause, nor the origin of the schema.
+
 [magyarázat] It is important to tell the mistake apart from the person who made it. The schema merges the two: a judgment on the person is made out of the mistake. One of the first steps of change is separating them: a behavior can be unacceptable without you rejecting the person.
 
 The schema often works in a way that the environment sees harshness as a value: a consistent, fair person commands respect. This is why change is not giving up your values but expressing them differently: the same sense of justice, with room for understanding, and with keeping the relationship as a goal alongside consistency.
@@ -61,13 +63,13 @@ The inner conflict is that harshness promises protection against future mistakes
 
 ## What the punishing voice looks like in the body
 
-The inner accusation or the anger shows up in the body as tension: a clenched jaw, a cold, rigid posture, a flushed face, a fast heartbeat, tension in the belly. When it is directed at yourself, it may also show as tiredness, a low mood, a heavy chest, or turning away from your body.
+[magyarázat] The inner accusation or the anger shows up in the body as tension: a clenched jaw, a cold, rigid posture, a flushed face, a fast heartbeat, tension in the belly. When it is directed at yourself, it may also show as tiredness, a low mood, a heavy chest, or turning away from your body.
 
 If these feelings are frequent and unbearable, or if you are afraid of losing control because of your anger, it is worth talking to a professional.
 
 ## Shades of anger and harshness
 
-Punitiveness is not a single emotion but has several layers: anger on the surface, and often disappointment, pain or fear underneath. Someone who is harsh rarely feels calm: harshness usually comes with tension and exhaustion.
+[modell] Punitiveness is not a single emotion but has several layers: anger on the surface, and often disappointment, pain or fear underneath. Someone who is harsh rarely feels calm: harshness usually comes with tension and exhaustion.
 
 **The surface of anger.** Judging sentences, cold silence, a sharp voice, thoughts of retaliation. This is the visible layer, and it is mostly what the people around you notice.
 
@@ -77,15 +79,17 @@ Punitiveness is not a single emotion but has several layers: anger on the surfac
 
 **The layer of fear.** “If I'm not strict, it might happen again.” Harshness is a defense against future vulnerability.
 
-If you can name the deeper layers too, the harshness often eases, because the need behind it becomes sayable: “I was hurt,” “I was scared,” “I missed being cared for.” Saying this often works better than punishment.
+If you can name the deeper layers too, the harshness often eases, because the need behind it becomes sayable: “I was hurt,” “I was scared,” “I missed being cared for.”
+
+[magyarázat] This statement may help more than punishment, but it has not been measured: it can be tried, it is not proven.
 
 ## Apology and forgiveness
 
-The schema makes both apologizing and forgiving hard. Someone who is harsh with others is often harsh with themselves too, so their own mistakes are hard to admit: an apology would mean accepting their own punishment.
+[modell] The schema makes both apologizing and forgiving hard. Someone who is harsh with others is often harsh with themselves too, so their own mistakes are hard to admit: an apology would mean accepting their own punishment.
 
 **The components of an apology.** Acknowledging the facts (“this is what I did”), recognizing the impact (“this is what it caused for you”), taking responsibility (without excuses), and committing to making amends or to change. It does not need to come with self-contempt: saying “I'm a terrible person” in fact turns the attention to the person apologizing.
 
-**Forgiveness is not forgetting.** Forgiveness means giving up retaliation and deciding how you will relate to the matter in the future. It is not an obligatory feeling but a process, which can take weeks or years, and it does not mean trust or continuing the relationship.
+[magyarázat] **Forgiveness is not forgetting.** Forgiveness means giving up retaliation and deciding how you will relate to the matter in the future. It is not an obligatory feeling but a process, which can take weeks or years, and it does not mean trust or continuing the relationship.
 
 **Boundaries remain.** Someone who forgives can still draw their boundaries: they can decide not to let the other person close, or to set conditions. Harshness and a boundary are not the same thing.
 
@@ -131,8 +135,6 @@ The maintaining loop: in the short term harshness gives order and a sense of con
 
 **Health.** Denying yourself physical or mental care (“I don't deserve it”), delaying recovery, self-sabotaging habits out of guilt.
 
-**Social views.** A strong need for punishment in public debates. This is not a schema in itself, but if judgment also rules your everyday relationships, it is worth paying attention to.
-
 ## Strengths and blind spots
 
 *Strengths.* People with this pattern typically have a strong sense of justice and are consistent and responsible. They stay true to their values and stand up for them.
@@ -144,6 +146,10 @@ A useful question for telling the difference: does your harshness serve learning
 ## Distinctions
 
 **Unrelenting standards.** There, the standard is the expectation of performance; here, the punishment after a mistake is the main issue. The two often go together.
+
+**Punitive parent mode and Punitive readiness schema.** The Punitive Parent (smi.punitive) is a momentary inner state in which the inner voice judges; Punitive readiness (ysq.pu) is a more lasting conviction about the necessity of punishment, and it applies to others too. The mode can be one expression of the schema, but the two are not the same.
+
+**Punitive readiness and self-sacrifice.** Self-sacrifice (ysq.ss) is putting others' needs first; if you are strict with yourself, it can also appear in sacrifices made for others' comfort, but the two schemas ask different questions.
 
 **Defectiveness and shame.** In shame the main belief is that you yourself are flawed; here the need to punish connected to the mistake is central.
 
@@ -158,6 +164,8 @@ A useful question for telling the difference: does your harshness serve learning
 ## Low, medium and high score {d}
 
 The result is an average between 1 and 6, and the bands mark the outer thirds of the scale (2.7 and 4.3). These are editorial conventions, not published cutoffs.
+
+In addition to the average, the platform also shows, as a supplementary indicator, how many of your answers were 5 or 6 ("mostly" or "completely characteristic"), and what percentage of your answers they are. This is not a threshold and not a diagnostic sign: the average can hide it if a few statements are very true and the others hardly at all, and the share of 5–6 answers shows exactly that. It is worth measuring both against your own earlier values.
 
 **Low.** You are mostly forgiving toward yourself and others, and you see a mistake as a chance to learn. This does not mean you have no boundaries.
 
@@ -187,7 +195,7 @@ According to research, self-compassion is one promising way of easing self-criti
 
 ## Cases
 
-Tamás, Lilla and Gizella are fictional characters and do not refer to any real person. They show a pattern, and your situation may turn out differently.
+Tamás, Lilla, Gizella and Dóra are fictional characters and do not refer to any real person. They show a pattern, and your situation may turn out differently.
 
 ### Tamás, 44, shift supervisor
 
@@ -243,7 +251,25 @@ What is worth noticing? Behind the harshness there was love and fear as well. Th
 
 [kérdés] What is the message you would like to give someone behind your harshness, and how would you say it without the harshness?
 
-**What do the three stories show together?** Tamás responds to mistakes with harshness, Lilla confuses forgiveness with trust, Gizella passes harshness on. In all three, values and fear stood behind the harshness, and in all three the change came not from giving up their sense of justice but from a new form of expressing it: a closing sentence, a separated question, a letter.
+### Dóra, 19, university student
+
+Dóra is working on a joint project with her classmates in her first semester. One of them forgets to hand in her part, and Dóra doesn't speak to her for days, then in the group chat demands an account sharply. Meanwhile she ruminates for hours over her own smaller mistakes too, and then tells herself: "I mustn't get away with this."
+
+[példa] In Dóra's case, harshness is mixed with the need to prove herself and the fear of belonging. At a young age, making mistakes is still new, and feedback hits harder.
+
+Her tutor asks:
+
+> "What would you like the group to say if next time you are the one who forgets something?"
+> "That it's no big deal."
+> "Then what would you say to your classmate today?"
+
+Dóra writes a short message: "Please catch up with your part by Friday, and let me know if you need help." Her classmate thanks her the same day.
+
+The harshness did not disappear, but one sentence made room for understanding as well.
+
+[kérdés] What would you say today to yourself or someone else that you would like to hear if you made a mistake?
+
+**What do the four stories show together?** Tamás responds to mistakes with harshness, Lilla confuses forgiveness with trust, Gizella passes harshness on, Dóra learns young that understanding fits next to harshness. For each of them, values and fear stood behind the harshness, and the change came not from giving up the sense of justice but from a new form of expressing it: a closing sentence, a separated question, a letter.
 
 ## Communication examples
 

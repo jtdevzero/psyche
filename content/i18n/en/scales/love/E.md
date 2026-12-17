@@ -95,6 +95,8 @@ Each of these sentences contains some truth, and each also crosses a line. The f
 
 **Touch and coercion.** If touch happens under pressure, by force or in fear, it is not a love language but a boundary violation.
 
+[magyarázat] **Low touch score and sensitivity.** A low score need not mean a lack. For some people touch is sensorily too much: clothing, the pressure of a hug or an unexpected touch bothers them. This can be a natural variation of the nervous system; sensory sensitivity is common, for example, among people on the autism spectrum. Elsewhere pain, illness or an earlier hurtful experience makes someone avoid touch. In that case "other signs matter more" can also be protection, not a choice. If this is familiar, it is not a flaw or a lack: knowing your own boundary is a value too, and it can be talked through safely with a professional.
+
 ## Low, medium and high score {d}
 
 We added the 0–3, 4–7 and 8–12 bands for the sake of readability; there is no population or clinical data behind them. The number is the count of your twelve touch choices.

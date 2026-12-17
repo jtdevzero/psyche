@@ -15,7 +15,7 @@ title: Pflichtbewusst (Obliger)
 
 Die Skala ist keine Likert-Bewertung Item für Item. Du bekommst zwölf Alltagssituationen (Neujahrsvorsatz, Frist, eigenes Ziel, ärztliche Empfehlung, neue Software und so weiter) und wählst bei jeder eine von vier Antwortmöglichkeiten. Jede Antwort gehört zu einer Tendenz, ihre Reihenfolge wechselt von Situation zu Situation. Der Obliger-Wert zählt, wie oft du den dazugehörigen Satz gewählt hast. So ergeben die Punkte der vier Tendenzen zusammen zwölf, und was sich zu einer neigt, „nimmt" den anderen etwas weg.
 
-[kutatás] Die einzige Literaturstudie zum Rahmenwerk, die ich auf PubMed gefunden habe, ist ein Beitrag von 2017: Autor:innen aus Kinderheilkunde und klinischer Psychologie, darunter der Schöpfer des Modells, bringen ins Spiel, dass die Reaktion auf äußere und innere Erwartungen helfen könnte, die Einhaltung eines Behandlungsplans zu verstehen, und rufen zu Forschung auf (Kirk u. a., 2017).
+[kutatás] In der von mir durchgesehenen Literatur gibt es zum Rahmenwerk nur eine wissenschaftliche Veröffentlichung: einen Beitrag von 2017, dessen Autoren pädiatrische, diätetische und klinisch-gesundheitspsychologische Fachleute sind, zusammen mit der Schöpferin des Modells, Gretchen Rubin (unabhängige Autorin). Sie legen nahe, dass die Reaktion auf äußere und innere Erwartungen helfen könnte, die Einhaltung eines Behandlungsplans zu verstehen, und rufen zu Forschung auf (Kirk und Kollegen, 2017).
 
 [magyarázat] Das ist ein Aufruf, kein Beleg: Laut Abstract muss das Modell noch getestet werden. Der Fragebogen ist unsere eigene Version mit 12 Situationen, nicht das offizielle Quiz; eine psychometrische Validierung habe ich dafür nicht gefunden, auch nicht für eine ungarische Fassung.
 
@@ -31,7 +31,7 @@ Ein möglicher Kreislauf: Er oder sie leistet für andere, bekommt dadurch Best�
 
 [magyarázat] Das nuanciert das Bild: Äußerer Druck kann in Gang bringen, auf Dauer hilft aber, wenn das Ziel zu deinem eigenen wird. Beim Obliger-Muster besteht die Aufgabe deshalb nicht darin, hart zu dir zu sein, sondern neben deinem eigenen Ziel einen äußeren Halt und einen echten eigenen Grund zu finden.
 
-[kutatás] Eine Metaanalyse berücksichtigte 28 Experimente, in denen in klinischen oder durch Symptome gekennzeichneten Stichproben „Wenn-dann"-Pläne (an einen bestimmten Ort und eine bestimmte Zeit gebundene Absichten) eine große Wirkung auf das Erreichen von Zielen zeigten (Toli u. a., 2016).
+[kutatás] Eine Metaanalyse berücksichtigte 29 Experimente; nach Ausschluss eines Ausreißers mit sehr großem Effekt zeigten in den übrigen 28 Experimenten (N = 1636) in klinischen oder durch Symptome gekennzeichneten Stichproben „Wenn-dann“-Pläne (an einen bestimmten Ort und eine bestimmte Zeit gebundene Vorsätze) einen großen Effekt auf die Zielerreichung (d+ = 0,99). Die Autoren halten weitere Studien für nötig, da die Bandbreite psychischer Probleme noch nicht vollständig abgedeckt ist (Toli und Kollegen, 2016).
 
 ## Woher sie kommen kann {d}
 
@@ -39,7 +39,7 @@ Es gibt keinen einzigen Ursprung, und nichts ist sicher. [modell] Ein Weg ist di
 
 [magyarázat] Das sind mögliche Erklärungen, und alle, oder auch keine, können auf dich zutreffen. Der Fragebogen zeigt keinen Ursprung.
 
-[kutatás] In einer Übersichtsarbeit zur körperlichen Aktivität älterer Erwachsener berichteten 16 von 18 Veröffentlichungen über Verbesserung oder Nutzen, wenn Gefährt:innen teilnahmen; das Ergebnis zur körperlichen Leistungsfähigkeit war dagegen nicht eindeutig (Burton u. a., 2018).
+[magyarázat] Die Forschung hier handelt nicht vom Ursprung: Zum Ursprung des Obliger-Musters gibt es keine bekannte, klar umrissene Studie, deshalb schreibt das Kapitel über die Wirkung eines äußeren Ankers im Abschnitt Übungen.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -84,6 +84,8 @@ Dahinter steht oft der Wunsch nach Zugehörigkeit und Anerkennung und das bequem
 **Obliger und Rebel.** Der Rebel widersetzt sich Erwartungen in beide Richtungen; du widersetzt dich der äußeren nicht (ft.R).
 
 **Obliger und Gewissenhaftigkeit.** Gewissenhaftigkeit ist eine breite Big-Five-Eigenschaft; das Obliger-Muster beschreibt, woher die Antriebskraft kommt (bf.C).
+
+**Obliger und Burnout.** Das Muster beschreibt die Richtung der Motivation, Burnout dagegen einen Erschöpfungszustand. Wer viel für andere übernimmt, kann sich einem Burnout nähern, viele kommen aber jahrelang gut zurecht. Wenn deine Zusagen auf Kosten von Ruhe und Gesundheit gehen, gibt der Burnout-Fragebogen (cbi) ein genaueres Bild davon, wie erschöpft du bist. Wenn nach der Erschöpfung frühere Jas plötzlich zu einem Nein werden, ist das keine „Rebellion“, sondern kann eher ein Zeichen der Erschöpfung sein: Eine Zeit lang hast du zu allem Ja gesagt, und dann geht es nicht mehr. Ilonas Fall zeigt das.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
@@ -156,7 +158,9 @@ Mögliche Sätze, keine Vorschriften.
 
 ## Übungen
 
-Vier Versuche; wenn dich einer davon belastet, hör auf und erzähl jemandem, was passiert ist.
+Fünf Versuche; wenn dich einer davon belastet, brich ab und erzähle jemandem, was geschehen ist.
+
+[kutatás] Zum Nutzen eines Partners oder einer verantwortlichen Person äußert sich die Übersichtsarbeit von Burton und Kollegen (2018) zur Bewegung älterer Erwachsener: 16 von 18 Arbeiten berichteten von Verbesserung oder Nutzen, wenn Gleichaltrige beteiligt waren, das Ergebnis zur körperlichen Leistung war aber nicht eindeutig. Sie handelt nicht vom Obliger-Muster, zeigt aber, dass ein Partner beim Durchhalten helfen kann.
 
 ### 1. Eine verantwortliche Person wählen
 
@@ -189,6 +193,15 @@ Formuliere: „Wenn ich am Dienstag nach Hause komme, dann widme ich zwanzig Min
 Lehne eine kleine Bitte ab und sieh, was tatsächlich passiert.
 
 *Pass auf:* Beginne mit einer Situation, in der wenig auf dem Spiel steht.
+
+### 5. Ohne äußeren Anker
+
+*Ziel:* Auch dann Halt für das eigene Ziel aufbauen, wenn es niemanden gibt, auf den du dich stützen kannst. *Zeit:* eine Woche.
+
+Trage dein Ziel mit einer konkreten Uhrzeit in den Kalender ein und bitte dein Telefon um eine Erinnerung. Wenn es niemanden gibt, dem du berichtest, schreibe eine Zeile darüber, was du getan hast, und lege sie in einen Ordner. Sieh die Zeilen einmal pro Woche durch.
+
+*Achte darauf:* Die Erinnerung soll nicht strafend klingen: Wenn ein Tag ausfällt, verschiebe es auf den nächsten.
+
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 
