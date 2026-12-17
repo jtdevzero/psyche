@@ -2,6 +2,15 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 11.0 – Mentési hibák javítása (P1, P2)
+
+- **P1 (reprodukálva a mainen):** újranyitás után az első helyben módosítás nem íródott ki, mert a `connectStore().read()` az élő rekordobjektumokat adta vissza, és a `write` eltérésvizsgálata ezért azonos értéket látott. A `read()` mostantól minden ágon (`profile` rekord, összeállított profil) strukturált mélymásolatot ad. A rev-ellenőrzés, a sorba állított írás és a BroadcastChannel-védelem változatlan; a tárolóformátum nem változott.
+- **P2:** a piszkozat-egyesítés tartalom szerint történik. Azonos válaszok: nincs duplikálás, a helyi marad. Ellentmondás nélküli eltérés: a két oldal válaszai egyesülnek. Ellentmondó válasz: a több válaszú, azonos számnál a (mindkét oldalon megadott, eltérő) frissebb `updated` az automatikus nyertes, egyébként az import-előnézetben választani kell (megtartom a helyit / a fájlét); a Hozzáadás addig le van tiltva. A nem választott változat eltérő válaszai nem kerülnek a profilba (a fájlban megmaradnak).
+- Idő szerint azonosított mérések, jegyzetek és célok: azonos idő és tartalom kimarad, azonos idő és eltérő tartalom esetén a fájl eleme a legközelebbi szabad ezredmásodpercre kerül (előtte elveszett), ismételt importnál nem duplázódik. Megfigyelések (`log`): a helyi kulcs továbbra is nyer (nem módosítottuk).
+- `dryRestore`: külön számolja a teljes visszaállításnál hiányzó, rövidebb, eltérő és azonos piszkozatokat és az eldobott választ, a mérés/jegyzet/cél „elveszne” számát tartalom szerint adja; a próba nem ír a profilba.
+- Az első sikeres mentéskor egyszer kérjük a `navigator.storage.persist()`-et (ha támogatott, hibánál csendben kimarad). A Beállítások a tartós tár állapotát (igen/nem/nem támogatott) már korábban kijelezte.
+- Új tesztek: `tests/storage-reopen-test.mjs`, `tests/merge-conflict-test.mjs`, közös hamis IndexedDB: `tests/lib-fake-idb-store.mjs`.
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.
