@@ -17,9 +17,9 @@ Die Zahl hält das große Bild fest, nicht deine heutige Laune, und die Ursache 
 
 Fünf Aussagen: Dein Leben kommt dem Ideal nahe, deine Lebensumstände sind ausgezeichnet, du bist zufrieden, du hast das Wichtige bekommen, und du würdest fast nichts ändern. Alle sind positiv formuliert, eine umgepolte Aussage gibt es nicht. Du antwortest auf einer siebenstufigen Skala, das Ergebnis ist die Summe der fünf Antworten.
 
-Die Skala wurde 1985 von Diener und Kolleginnen und Kollegen veröffentlicht: Sie misst die kognitive, beurteilende Seite des subjektiven Wohlbefindens, nicht positive Gefühle oder Einsamkeit. Laut den Autoren zeigte sie gute innere Zuverlässigkeit und zeitliche Stabilität und korrelierte mäßig bis stark mit anderen Wohlbefindensmaßen. Pavot und Kolleginnen und Kollegen fanden 1991, dass die eigenen Angaben der Ausfüllenden und die Angaben anderer gut übereinstimmen, was darauf hindeutet, dass Wohlbefinden ein relativ globales und dauerhaftes, kein momentanes Urteil ist. Bei spanischen und mexikanischen Jugendlichen (701 Personen) waren die eindimensionale Struktur und die Gleichwertigkeit zwischen den Ländern gegeben (Esnaola et al., 2017).
+Die Skala wurde 1985 von Diener und Kollegen veröffentlicht: Sie misst die kognitive, urteilende Seite des subjektiven Wohlbefindens, nicht positive Gefühle oder Einsamkeit. Nach Angaben der Autoren zeigte sie gute innere Zuverlässigkeit und zeitliche Stabilität und korrelierte mäßig bis stark mit anderen Wohlbefindensmaßen. 1991 fanden Pavot und Kollegen, dass die eigenen Angaben der Ausfüllenden und die Angaben anderer gut übereinstimmen, was die Gültigkeit der Messung stärkt. Bei spanischen und mexikanischen Jugendlichen (701 Personen) bestanden die einfaktorielle Struktur und die Gleichwertigkeit zwischen den Ländern (Esnaola et al., 2017).
 
-Die hiesigen Aussagen haben wir selbst übersetzt, eine ungarische Validierung dazu habe ich nicht gefunden. Die auf der Seite sichtbaren Kategorien sind dem Autor zugeschriebene Orientierungspunkte ausländischer Herkunft.
+Die Items hier sind lokale Übersetzungen, ihre ungarische Validierung ist nicht bekannt. Die auf der Seite gezeigten Kategorien sind dem Autor zugeschriebene Orientierungspunkte ausländischer Herkunft.
 
 [magyarázat] Sie sagt nichts über seelische Gesundheit, Depression oder die Qualität der Lebensführung aus und zeigt nicht, womit du zufrieden oder unzufrieden bist. Sie kann auch die Wirkung einer schlechten Woche tragen.
 
@@ -27,9 +27,13 @@ Die hiesigen Aussagen haben wir selbst übersetzt, eine ungarische Validierung d
 
 [modell] Zufriedenheit ist ein Vergleich: Du hältst etwas an deinen eigenen Maßstab. Der Maßstab kann dein früheres Selbst sein, das Leben anderer oder ein vorgestelltes Ideal. Dasselbe Leben kann mit dem einen Maßstab zufrieden, mit dem anderen unzufrieden sein.
 
-[kutatás] Laut Pavot und Kolleginnen und Kollegen stimmen Selbstberichte und Berichte anderer gut überein, was darauf hindeutet, dass Zufriedenheit relativ dauerhaft ist und nicht bloß eine momentane Stimmung.
+[kutatás] Laut Pavot und Kollegen stimmen Selbstberichte und Berichte anderer gut überein, und das ist ihrer Ansicht nach ein starker Beleg dafür, dass subjektives Wohlbefinden ein relativ globales und stabiles Phänomen ist, nicht bloß ein momentanes Urteil.
 
-[magyarázat] Dennoch kann sie sich ändern: Verlust, große Veränderung, Krankheit oder eine Wende können sie verschieben. Die Skala ist ein Urteil zu einem Zeitpunkt, keine Schicksalsbestimmung.
+[magyarázat] Die Übereinstimmung von eigenem und äußerem Bericht stützt vor allem, dass die Skala tatsächlich die Lebenszufriedenheit misst; wie beständig dein Wert ist, zeigt erst wiederholtes Ausfüllen. Er kann sich trotzdem ändern: Verlust, eine große Veränderung, Krankheit oder eine Wende können ihn verschieben. Die Skala ist ein Urteil zu einem Zeitpunkt, kein Schicksal.
+
+[kutatás] Laut der Übersichtsarbeit von Diener, Lucas und Scollon muss die alte Annahme, Menschen kehrten nach guten und schlechten Ereignissen rasch zu einem neutralen „Ausgangswert“ zurück (hedonische Tretmühle), an mehreren Punkten korrigiert werden: Der Ausgangswert ist nicht neutral, unterscheidet sich zwischen Menschen (teils abhängig vom Temperament), verschiedene Komponenten des Wohlbefindens können sich in unterschiedliche Richtungen bewegen, unter bestimmten Umständen kann sich der Ausgangswert tatsächlich ändern, und Menschen passen sich demselben Ereignis unterschiedlich an.
+
+[magyarázat] Das heißt, Gewöhnung ist real, aber nicht vollständig: Nach einer großen Veränderung kehrst du nicht zwangsläufig dorthin zurück, wo du vorher warst. Der Vergleich kommt so ins Spiel: Woran du dich gewöhnt hast, wird mit der Zeit zu deinem Maßstab, und daran misst du alles. Die Frage ist also nicht nur, wie viel Gutes in deinem Leben ist, sondern auch, womit du es vergleichst.
 
 ## Woher sie kommen kann {d}
 
@@ -77,7 +81,7 @@ Die Frage kommt schärfer hervor an Jahrestagen, beim Umzug, nach einer Trennung
 
 **Gesundheit.** Schmerz und Krankheit erschweren Zufriedenheit, schließen sie aber nicht aus.
 
-**Geld und Zuhause.** Die Grundsicherheit zählt am meisten; beim Darüberhinausgehenden wirkt der Vergleich.
+[modell] **Geld und Zuhause.** Möglicherweise zählt die Grundsicherheit am meisten, darüber hinaus wirkt eher der Vergleich; die Studie von Diener und Diener stützt nur, dass finanzielle Zufriedenheit in ärmeren Ländern stärker mit Lebenszufriedenheit zusammenhängt.
 
 ## Stärken und blinde Flecken
 
@@ -93,6 +97,10 @@ Die Frage kommt schärfer hervor an Jahrestagen, beim Umzug, nach einer Trennung
 
 **Stimmung.** Die SWLS ist ein Urteil, kein aktuelles Gefühl.
 
+[kutatás] **Kultur.** Diener und Diener fanden bei Studierenden aus 31 Ländern (13 118 Personen), dass der Zusammenhang zwischen Lebenszufriedenheit und Selbstwert zwischen Gesellschaften verschieden war und dass die finanzielle Zufriedenheit in ärmeren Ländern stärker mit der Lebenszufriedenheit zusammenhing.
+
+[magyarázat] Dieselbe Zahl bedeutet also nicht unbedingt in jedem Umfeld dasselbe: Was in einem Land als Maßstab eines „guten Lebens“ gilt, kann im anderen anders sein, und auch der Antwortstil (wie bescheiden oder begeistert du dich ausdrückst) kann kulturell abweichen. Die SWLS-Zahl ist daher vor allem mit deinem eigenen früheren Wert vergleichbar, nicht mit denen anderer Länder.
+
 **Glück.** Kognitive Zufriedenheit ist nicht dasselbe wie positive Gefühle; laut Diener et al. misst die Skala genau das nicht.
 
 **Depression.** Unzufriedenheit und gedrückte Stimmung treten oft gemeinsam auf und sind dennoch nicht dasselbe; der Fragebogen trennt sie nicht.
@@ -103,13 +111,13 @@ Die Frage kommt schärfer hervor an Jahrestagen, beim Umzug, nach einer Trennung
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die Oberfläche zeigt die dem Autor zugeschriebenen Bereiche (20 neutral, 21–25 leicht zufrieden, 26–30 zufrieden, über 31 außerordentlich zufrieden, 15–19 leicht unzufrieden, 10–14 unzufrieden, 5–9 außerordentlich unzufrieden). An einer ungarischen Stichprobe wurden sie nicht erprobt, und ich habe dafür keinen geprüften Verweis auf die Originalveröffentlichung: lokale Konvention.
+Die Oberfläche zeigt sieben dem Autor zugeschriebene Bänder: 31–35 äußerst zufrieden, 26–30 zufrieden, 21–25 leicht zufrieden, 20 neutral, 15–19 leicht unzufrieden, 10–14 unzufrieden, 5–9 äußerst unzufrieden. An einer ungarischen Stichprobe wurden sie nicht erprobt, und es gibt dafür keinen geprüften Verweis auf die Originalveröffentlichung: Die Bänder sind lokale Konventionen. Die drei Gruppen unten fassen sie zusammen.
 
-**Unzufrieden (unter 20).** Dein Leben weicht jetzt an mehreren Punkten von dem ab, was du für gut hältst. Das ist keine Diagnose; es lohnt sich zu schauen, welche Aussage ihn nach unten zieht.
+**Unzufrieden (19 oder weniger: die Bänder leicht unzufrieden, unzufrieden und äußerst unzufrieden).** Dein Leben weicht jetzt an mehreren Punkten von dem ab, was du für gut hältst. Das ist keine Diagnose; es lohnt sich zu schauen, welches Item den Wert nach unten zieht.
 
-**Mittel (20–25).** Ein gemischtes Bild; manches ist gut, manches fehlt.
+**Mittel (20–25: die Bänder neutral und leicht zufrieden).** Ein gemischtes Bild; manches ist gut, manches fehlt.
 
-**Zufrieden (über 26).** Dein Leben entspricht insgesamt deinem Maßstab. Auch das ist keine Rangliste.
+**Zufrieden (26 oder mehr: die Bänder zufrieden und äußerst zufrieden).** Dein Leben entspricht insgesamt deinem Maßstab. Auch das ist keine Rangfolge.
 
 Kein Wert fällt ein Urteil über dich.
 
@@ -153,7 +161,7 @@ Worauf solltest du achten? Zufriedenheit und Sehnsucht können nebeneinander leb
 
 ### Erzsébet, 72, Witwe
 
-Erzsébet hat vor zwei Jahren ihren Mann verloren. Ihr Wert liegt unter dem Mittel, aber ihrer Meinung nach hält sie die Anwesenheit der Enkelkinder aufrecht.
+Erzsébet hat vor zwei Jahren ihren Mann verloren. Ihr Wert ist 17, also im Band leicht unzufrieden, aber ihrer Meinung nach hält die Gegenwart der Enkel sie aufrecht.
 
 [példa] Bei Erzsébet spiegelt der Wert auch die Trauer um den Verlust und die sich neu aufbauenden Beziehungen wider.
 
@@ -219,8 +227,8 @@ Wenn die Unzufriedenheit wochenlang anhält und dazu schlechter Schlaf, Freudlos
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Hauptquellen: die Entwicklung der Skala (Diener et al., 1985), ihre weitere Validierung (Pavot et al., 1991) und die Messinvarianz an einer Jugendstichprobe (Esnaola et al., 2017).
+[kutatás] Hauptquellen: die Entwicklung der Skala (Diener et al., 1985), ihre weitere Validierung (Pavot et al., 1991), die Messinvarianz in einer jugendlichen Stichprobe (Esnaola et al., 2017), die Neubetrachtung der hedonischen Anpassung (Diener, Lucas und Scollon, 2006) und Unterschiede zwischen Kulturen (Diener und Diener, 1995).
 
 [magyarázat] Das sind Ergebnisse auf Gruppenebene; der Fragebogen hält ein Urteil fest, keine Erklärung.
 
-Was du wissen solltest: Die Sätze sind eigene Übersetzungen, die Kategorien sind hauseigene Bezugspunkte, und keine Fachperson hat es durchgesehen. Diese Zahl ist keine Diagnose und kein Urteil über dein Leben.
+Zu wissen: Die Sätze sind eigene Übersetzungen, die Kategorien sind lokale Bezugspunkte, und keine Fachperson hat sie begutachtet. Diese Zahl ist keine Diagnose und kein Urteil über dein Leben.

@@ -9,7 +9,7 @@ title: Klarheit des Selbstkonzepts (SCCS Gesamtwert)
 
 [modell] Die SCCS fragt mit zwölf Aussagen, wie klar, in sich stimmig und zeitlich stabil das ist, was du über dich weißt. Ein klareres Selbstkonzept bedeutet kein besseres Selbstbild, sondern sichereres Wissen darüber, wer du bist.
 
-Die Zahl ist dein Mittelwert zwischen 1 und 5; ein höherer Wert zeigt ein klareres Selbstkonzept an. Zehn der zwölf Antworten werden umgekehrt gewertet, und es ist keine Bereichsgrenze veröffentlicht, daher ist das Ergebnis eine Beschreibung, keine Bewertung.
+Die Zahl ist dein Durchschnitt zwischen 1 und 5; ein höherer Wert weist auf ein klareres Selbstbild hin. Zehn der zwölf Antworten werden umgepolt gewertet. Ein veröffentlichtes Band gibt es nicht, das Ergebnis ist deshalb eine Beschreibung, keine Bewertung.
 
 [kérdés] Bei welcher Aussage hast du die größte Unsicherheit gespürt?
 
@@ -17,11 +17,15 @@ Die Zahl ist dein Mittelwert zwischen 1 und 5; ein höherer Wert zeigt ein klare
 
 Die Skala beruht auf der Veröffentlichung von Campbell und Kolleginnen und Kollegen von 1996, die die Klarheit des Selbstkonzepts als das Ausmaß bestimmte, in dem die Inhalte des Selbstkonzepts klar und sicher umrissen, in sich stimmig und zeitlich stabil sind. Du bewertest die zwölf Aussagen von eins bis fünf; zehn davon drücken Unsicherheit aus („meine Überzeugungen über mich selbst widersprechen sich oft“), zwei drücken Klarheit aus („ich habe ein klares Gefühl dafür, wer ich bin“). Die ersteren werden bei der Wertung umgekehrt, das Ergebnis ist der Mittelwert der zwölf Werte.
 
-Eine spätere Untersuchung an zwei großen Erwachsenenstichproben (Lodi-Smith und Roberts, 2010) fand einen einzigen Hauptfaktor mit guter innerer Zuverlässigkeit (Alpha etwa 0,90). Ein Item, das seltene Erleben von Widersprüchen zwischen Persönlichkeitsanteilen, passte schlecht zu den übrigen: In der ersten Stichprobe lieferte die Skala mit und ohne dieses Item dasselbe, in der zweiten ließen die Autoren es weg.
+Eine spätere Studie an zwei erwachsenen Stichproben (278 und 613 Personen; Lodi-Smith und Roberts, 2010) fand einen einzigen Hauptfaktor mit guter innerer Zuverlässigkeit (in der ersten Stichprobe Alpha = 0,90). Ein Item, das seltene Erleben von Konflikt zwischen Persönlichkeitsteilen (Aussage 6 auf der Seite), passte schlecht zu den übrigen. In der ersten Stichprobe waren die Ergebnisse mit und ohne das Item gleich; in der zweiten ließen es die Autoren weg, weil es dort negativ mit den anderen korrelierte. Auf der Seite zählen alle zwölf Items in den Durchschnitt; wenn dieses Item unter deinen Antworten herausfällt, ist das eine bekannte Schwäche der Skala, nicht dein Fehler.
 
-Nach Campbell und Kolleginnen und Kollegen geht ein klareres Selbstkonzept mit psychischer Gesundheit, Gewissenhaftigkeit und emotionaler Stabilität einher (wie Lodi-Smith und Roberts es zitieren). Die Quelle der Items ist die spätere Veröffentlichung, die die Originalskala in einer Tabelle wiedergibt. Der ungarische Text ist eine eigene Übersetzung, eine ungarische Validierung haben wir nicht gefunden. Auf der Seite wird keine Bereichsgrenze angezeigt, weil wir keinen veröffentlichten Grenzwert gefunden haben: Das Ergebnis ist beschreibend, nicht wertend.
+Laut Campbell und Kollegen geht ein klareres Selbstbild mit seelischer Gesundheit, Gewissenhaftigkeit und emotionaler Stabilität einher (wie von Lodi-Smith und Roberts zitiert). Die Quelle der Items ist die spätere Veröffentlichung, die die Originalskala in einer Tabelle wiedergibt. Der ungarische Text ist eine eigene Übersetzung, seine ungarische Validierung ist nicht bekannt. Da es keinen veröffentlichten Grenzwert gibt, zeigt die Seite auch keine Bandgrenzen: Das Ergebnis ist beschreibend, nicht bewertend.
 
 [magyarázat] Sie sagt nicht, ob du ein gutes oder ein schlechtes Bild von dir hast, und sie ist nicht diagnostisch: Ein unsicheres Selbstkonzept ist keine Krankheit.
+
+Dem Titel des Campbell-Artikels zufolge untersuchten die Autoren auch kulturelle Grenzen, deshalb kann die Bedeutung der Skala kulturabhängig sein: Wie wichtig ein einheitliches, beständiges „Ich“ genommen wird, ist je nach Umfeld verschieden. Die Einzelheiten des Artikels dazu sind hier nicht geprüft, nimm kulturelle Vergleiche also nicht wörtlich.
+
+[modell] Die Identitätsentwicklung ist in der Jugend und im frühen Erwachsenenalter natürlicherweise bewegt: Du probierst viele Rollen, Ansichten und Beziehungen aus. Dann ist niedrigere Selbstkonzeptklarheit oft Teil der Suche, kein Zeichen eines Problems; auch die durchschnittliche Kurve in der Studie von Lodi-Smith und Roberts steigt vom frühen Erwachsenenalter bis zur Lebensmitte.
 
 ## Wie es funktioniert {d}
 
@@ -35,7 +39,7 @@ Nach Campbell und Kolleginnen und Kollegen geht ein klareres Selbstkonzept mit p
 
 Mehr als ein Weg kann hierher führen, aber keiner ist sicher.
 
-[kutatás] In 497 niederländischen Familien, die sechs Jahre lang begleitet wurden, berichteten die Eltern eine höhere Klarheit des Selbstkonzepts als ihre jugendlichen Kinder, und der Wert stieg über die Jahre; die Übertragung zeigte von den Eltern zum Kind, nicht umgekehrt (Crocetti et al., 2016).
+[kutatás] In 497 sechs Jahre lang begleiteten niederländischen Familien berichteten Väter und Mütter eine höhere Selbstkonzeptklarheit als ihr jugendliches Kind, und der Wert stieg im Lauf der Jahre; die Richtung der Weitergabe zeigte vom Elternteil zum Kind, nicht umgekehrt (Crocetti et al., 2016). Die Autoren deuten das als Weitergabe vom Elternteil zum Kind; es sind beobachtende Längsschnittdaten, sie beweisen also keine Kausalität, und auf eine einzelne Familie kannst du daraus nicht schließen.
 
 [kutatás] Im Erwachsenenalter war der Zusammenhang zwischen Alter und Klarheit des Selbstkonzepts gekrümmt: Sie steigt vom jungen Erwachsenenalter bis zur Lebensmitte und sinkt im höheren Alter, und auch das Jahreseinkommen, das Engagement in der Gemeinschaft und gesundheitsbedingte Rolleneinschränkungen prägen sie mit (Lodi-Smith und Roberts, 2010).
 
@@ -86,7 +90,7 @@ Die Unsicherheit kann bei einem Rollenwechsel schärfer werden: Umzug, Trennung,
 
 ## Abgrenzung
 
-**Selbstwert.** In Stichproben junger Erwachsener mit 460 und 412 Personen sind die beiden Konzepte verwandt, aber nicht identisch: Ihre Struktur unterschied sich, ihre Entwicklungsverläufe waren ähnlich, aber nicht gleich (Weber et al., 2023). Jemand kann sich seiner selbst sicher und dennoch unzufrieden mit sich sein, und umgekehrt.
+**Selbstwert.** In zwei Kohorten junger Erwachsener (460 und 412 Personen) fanden die Autoren die beiden Konzepte als „Geschwister-Konstrukte“: strukturell verschieden, im Querschnitt zusammenhängend, über die Zeit gemeinsam sich entwickelnd, aber nicht auf demselben Pfad, und bei der Vorhersage späterer Lebensergebnisse liefert jedes eigene Information (Weber et al., 2023). Jemand kann sich seiner sicher sein und trotzdem mit sich unzufrieden sein, und umgekehrt.
 
 **Selbstmitgefühl.** Wie du mit dir umgehst, ist eine andere Frage als die, wie gut du dich kennst.
 
@@ -96,17 +100,17 @@ Die Unsicherheit kann bei einem Rollenwechsel schärfer werden: Umzug, Trennung,
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Es steht kein veröffentlichter, überprüfter Grenzwert zur Verfügung, daher gibt es hier keine Kategorie „niedrig“ oder „hoch“, nur eine Richtung: Je höher der Mittelwert, desto klarer siehst du dein Selbstkonzept. Der beste Maßstab für den Vergleich ist dein eigenes früheres Ergebnis, unter ähnlichen Bedingungen ausgefüllt.
+Es steht kein veröffentlichter, geprüfter Grenzwert zur Verfügung, deshalb ordnet die Seite dich keiner Kategorie zu, sondern zeigt nur eine Richtung: Je höher der Durchschnitt, desto klarer siehst du dein Selbstbild. Zum Vergleich ist dein eigenes früheres Ergebnis, unter gleichen Bedingungen ausgefüllt, der beste Maßstab.
 
-**Niedrigerer Mittelwert.** Bei mehreren Items spürst du Unsicherheit oder Widerspruch. Das ist kein Fehler; es kann auch auf eine Übergangszeit hinweisen.
+**Niedrigerer Durchschnitt.** (Kein Band, nur eine Richtung: Es gibt dafür keine Zahlengrenze.) Bei mehreren Items spürst du Unsicherheit oder Widerspruch. Das ist kein Fehler; es kann auch auf eine Übergangszeit hinweisen.
 
-**Mittlerer Mittelwert.** Manches ist klar, manches nicht; es lohnt sich zu schauen, bei welchem Item deine Antwort von den übrigen abweicht.
+**Mittlerer Durchschnitt.** (Auch das ist keine Zahlengrenze, sondern bedeutet, dass deine Antworten gemischt sind.) Manches ist klar, manches nicht; es lohnt sich zu schauen, bei welchem Item deine Antwort von den übrigen abweicht.
 
 **Höherer Mittelwert.** Insgesamt hast du ein sicheres Bild von dir. Das bedeutet auch nicht, dass du so bleiben musst.
 
 ## Fälle
 
-Dóra, Gábor und Lilla sind redaktionell gestaltete, erfundene Figuren; deine Lage kann sich von ihrer unterscheiden.
+Dóra, Miklós und Lilla sind redaktionell gestaltete, erfundene Figuren; deine Lage kann sich von ihrer unterscheiden.
 
 ### Dóra, 24, frisch graduiert
 
@@ -125,18 +129,18 @@ Worauf achten? Eine Übergangszeit kann das Selbstkonzept verschwimmen lassen; d
 
 [kérdés] Was würdest du tun, auch wenn es niemand sähe?
 
-### Gábor, 58, Ingenieur
+### Miklós, 58, Ingenieur
 
-Gábors Mittelwert ist mittel. Mit dem nahenden Ruhestand hat er das Gefühl, seine Rolle sei sein Ich gewesen.
+Miklóss Mittelwert ist mittel. Mit dem nahenden Ruhestand hat er das Gefühl, seine Rolle sei sein Ich gewesen.
 
-[példa] Bei Gábor hielt seine Stelle das Bild zusammen, und die bevorstehende Veränderung erschüttert es.
+[példa] Bei Miklós hielt seine Stelle das Bild zusammen, und die bevorstehende Veränderung erschüttert es.
 
 Seine Frau sagt:
 
 > „Du bist nicht nur deine Arbeit.“
 > „Wer bin ich dann?“
 
-Gábor beginnt, täglich zehn Minuten mit etwas zu verbringen, das er schon immer ausprobieren wollte.
+Miklós beginnt, täglich zehn Minuten mit etwas zu verbringen, das er schon immer ausprobieren wollte.
 
 Worauf achten? In Zeiten des Rollenwechsels ordnet sich das Selbstkonzept neu; Unsicherheit ist dann verständlich.
 
@@ -159,7 +163,7 @@ Worauf achten? Viele Rollen können die eigenen Wünsche verdrängen; das heißt
 
 [kérdés] Was hat dich früher interessiert, das du dir seither nicht mehr erlaubt hast?
 
-**Die drei Wege.** Dóra sammelte ihre eigenen Entscheidungen, Gábor suchte eine neue Tätigkeit, Lilla griff ein lange vergessenes Interesse wieder auf; alle drei lernten durch Handeln etwas über sich.
+**Die drei Wege.** Dóra sammelte ihre eigenen Entscheidungen, Miklós suchte eine neue Tätigkeit, Lilla griff ein lange vergessenes Interesse wieder auf; alle drei lernten durch Handeln etwas über sich.
 
 ## Kommunikationsbeispiele
 
@@ -206,10 +210,10 @@ Bitte jemanden, der dich gut kennt, um eine Rückmeldung: Worin bin ich immer gl
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 
-Wenn die Unsicherheit deines Selbstkonzepts anhält und mit einem Gefühl der Leere, starker Angst, einem Verschwimmen der Wirklichkeit oder gedrückter Stimmung einhergeht, wende dich an eine Hausärztin, einen Hausarzt oder eine Psychologin. Wenn Gedanken aufkommen, dir etwas anzutun oder dein Leben zu beenden, bleib nicht allein damit: Sag es noch heute jemandem oder ruf 116-123 an (Lelki Elsősegély Telefonszolgálat, kostenlos, rund um die Uhr, in Ungarn); bei unmittelbarer Gefahr die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+Ein wichtiger Unterschied: Die Unsicherheit einer Veränderungsphase (neue Arbeit, Umzug, Trennung, Jugend) ist in der Regel an die Situation gebunden und lässt nach, wenn sich die Lage klärt. Ein dauerhafteres Zeichen, das zu einer Fachperson gehört, ist eher, wenn das Gefühl der Leere oder „ich bin niemand“ monatelang bestehen bleibt, auch unabhängig von der Veränderung, oder wenn dabei dein Alltagsfunktionieren nachlässt. Wenn die Unsicherheit über dein Selbstbild dauerhaft mit einem Gefühl der Leere, starker Angst, dem Verschwimmen der Wirklichkeit oder gedrückter Stimmung einhergeht, wende dich an eine Hausärztin oder Psychologin. Wenn Gedanken an Selbstverletzung oder daran, dein Leben zu beenden, kommen, bleib nicht allein damit: Sag es heute jemandem oder ruf 116-123 an (Lelki Elsősegély Telefonszolgálat, rund um die Uhr, kostenlos); bei unmittelbarer Gefahr die 112.
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Hauptquellen: die Originalskala (Campbell et al., 1996), die Wiedergabe der Items und die Untersuchung zum Alter (Lodi-Smith und Roberts, 2010) sowie die verwandten Experiment-, Familien-, Tagebuch- und Selbstwertstudien.
+[kutatás] Hauptquellen: die Originalskala (Campbell et al., 1996), die Veröffentlichung der Items und die Altersstudie (Lodi-Smith und Roberts, 2010), Zurückweisungsempfindlichkeit (Ayduk et al., 2009), die Weitergabe von Eltern an Kinder (Crocetti et al., 2016), die Abgrenzung vom Selbstwert (Weber et al., 2023), die tägliche Schwankung (Filosa et al., 2025) und die Wirkung des Verzeihens (Luchies et al., 2010).
 
-[magyarázat] Das sind Ergebnisse auf Gruppenebene, und die meisten stammen nicht aus ungarischen Stichproben. Die Items haben wir selbst übersetzt, keine Fachperson hat sie durchgesehen, und die ungarische Fassung ist nicht validiert.
+[magyarázat] Das sind Ergebnisse auf Gruppenebene, größtenteils nicht an ungarischen Stichproben gewonnen. Die Items sind eigene Übersetzungen, keine Fachperson hat sie gelesen, die ungarische Fassung ist nicht validiert.

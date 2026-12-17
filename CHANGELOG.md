@@ -255,6 +255,16 @@ Kilenc fejezet lektori javítása és bővítése (asrs.partA, ders.total, grit.
 - en/de fordítás: a szerkezeti változások (új szakaszok, bekezdések, rétegjelölők) mindkét nyelven követve; a szövegen belüli módosítások nagy része még nincs átvezetve (lásd a PR-leírást).
 - Mért: a 9 fejezet szószáma (Részletesen/Mélyebben) bf.N 1063/3349, ft.O 878/1847, imago.n49 1170/2314, love.E 953/2353, pss.total 684/1296, sas.total 795/1768, ssss.PL 1029/1904, via.humility 957/1779, ysq.pu 1029/3513; közös szöveg 6–9,2%.
 
+## 10.68 – Lektori javítások (18. csomag)
+
+- Javított fejezetek (magyar, mindhárom nyelven szinkronban): bf.O, ft.Q, imago.n50, maas.total, pswq.total, sccs.total, swls.total, via.humor, ysq.sb. Az en/de fejezetek gépi fordítással frissültek, szakmai lektorálásuk nincs meg.
+- A jelentés tételei: 13 közepes, 31 kisebb, 19 ellenőrizendő, 19 bővítendő; 28 vizuális javaslat listázva, megvalósítás nélkül.
+- Forrásjegyzék: 3 új forrás (diener2006, diener1995, martin2003); 41 forrás kapott `claimCheck` mezőt (PubMed-absztrakt vagy teljes szöveg alapján).
+- Ismétlődő névhasználat megszüntetve a kilenc fejezetben (hat esetnév cserélve, en/de-ben is).
+- Új vagy bővített szakaszok: Mikor érdemes segítséget kérni (116-123 / 112), Mi segíthet? (pswq), A négy humorstílus, Mikor nem segít a humor? (via), ötödik tétel-eloszlási mutató és Bianka-eset (ysq.sb).
+- Ellenőrzés: build-index, content-audit, content-trend, stamp-sw (--check), check, v4-test, content-lint, content-audit-test, consistency-test, perf-budget, translation-completeness, i18n-check --strict, verify-sources-test: mind zöld. Minden fejezet teljesíti a tartalmi minimumot, a közös szöveg 10% alatt.
+- A VERSION nem változott.
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

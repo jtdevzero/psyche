@@ -15,7 +15,9 @@ title: Questioner
 
 You get twelve everyday situations (a resolution, a deadline, your own goal, a "that's how it's done" sentence, new software, a lifestyle recommendation, a broken agreement), each with four answers. You mark what usually happens to you. The answers represent the four tendencies, and they stand in a different order in each situation. The Questioner score is the number of answers belonging to it, between 0 and 12.
 
-This is a home-made questionnaire, not Rubin's quiz. I found no Hungarian validation, nor do I know of a psychometric study of the model. My only verifiable mention is the 2017 paper by Kirk and colleagues: it calls for research and reports no measured result.
+This is the site's own questionnaire, not Rubin's quiz. No Hungarian validation is known, and no psychometric study of the model appears among the chapter's sources. The only verified source is the 2017 paper by Kirk and colleagues: it calls for research and reports no measured result.
+
+Besides the Questioner score, the scoring has two further outputs, shown in the result view: the outer-expectation score is the number of Upholder and Obliger answers together, the inner-expectation score the number of Upholder and Questioner answers. These are local, rough approximations of the model's two axes: the Questioner represents the "only if I understand the reason" answer on both axes, so the outer and inner numbers read together say more than each alone.
 
 Since this is a forced choice, the four tendencies move together: if the Questioner is high, one of the others is lower. The number does not show how critically you think, how curious you are, or when questioning slips into procrastination. The bands are local conventions.
 
@@ -45,7 +47,9 @@ The inner conflict is strained at two points. One: "I need to understand before 
 
 ## How the voice sounds in the body and in language
 
-The Questioner's voice often speaks in questions: "why?", "what is the basis?", "is there data on this?", "is this really the best?". In the body it may be accompanied by concentrated, slightly forward-leaning attention, narrowing eyes, absorption, and inner restlessness when someone gives the answer "just because that's how it has to be".
+The Questioner's voice often speaks in questions: "why?", "what is the basis?", "is there data on this?", "is this really the best?".
+
+[példa] In the body there may be a concentrated, slightly forward-leaning attention, a sense of absorption, and inner unease if someone answers "just because it has to be this way". This is an illustrative picture, not a measurable sign, and it may show up differently in you.
 
 At a low weight the language is smooth and compliant: "all right", "I guess that's fine". This can be calm trust, but also swallowing your own doubts.
 
@@ -88,9 +92,13 @@ One form of the maintaining cycle: research calms you in the short run, so you g
 
 **Questioner and curiosity.** Curiosity is the attraction of novelty, the Questioner pattern is the demand for justification of expectations. They may overlap, but they are not the same.
 
-**Questioner and skepticism.** The skeptic questions claims, the Questioner questions expectations; I found no verified source on their relationship.
+**Questioner and skepticism.** The skeptic questions claims, the Questioner questions expectations; the chapter's sources contain no verified study of their relationship.
 
 **Questioner and Rebel.** The Rebel resists because they are being told, the Questioner because they do not see the reason. If the reason is convincing, the Questioner gladly does it.
+
+[modell] **Questioner and Upholder.** The Upholder meets outer and inner expectations alike, because the fact of the expectation is enough; the Questioner also needs the reason. In everyday life the two often look the same; the difference shows where a rule seems pointless: the Upholder tends to follow it, the Questioner tends to ask.
+
+[modell] **Questioner and Obliger.** The Obliger meets an outer expectation more easily than a promise made to themselves, so outer accountability helps them. For the Questioner, an understood reason helps: if the reason for their own goal is convincing, they keep the inner expectation too.
 
 **Style of reaction and act.** A high number does not say that you demand justification for every rule, and a low one does not say that you never do.
 
@@ -108,7 +116,7 @@ Neither band is more advantageous: the question is whether questioning helps you
 
 ## Cases
 
-Márta, Gábor and Lilla are invented characters; they show three different appearances of the Questioner pattern.
+Márta, Bálint and Lilla are invented characters; they show three different appearances of the Questioner pattern.
 
 ### Márta, 41, pharmacist
 
@@ -129,9 +137,9 @@ What can be seen? The end of questioning can be an experiment.
 
 [kérdés] For which decision are you still waiting for data, when it may already be enough?
 
-### Gábor, 27, software developer
+### Bálint, 27, software developer
 
-In Gábor's team a new case-handling process is being introduced. At the rollout meeting Gábor asks three questions, and the manager sighs. Gábor feels he is not being listened to.
+In Bálint's team a new case-handling process is being introduced. At the rollout meeting Bálint asks three questions, and the manager sighs. Bálint feels he is not being listened to.
 
 [példa] The questions are truly important, but they are not tuned to the setting.
 
@@ -141,7 +149,7 @@ His colleague later says:
 > "I just want to understand."
 > "Say it this way instead: help me understand."
 
-Gábor tries this, and the answers become more thorough.
+Bálint tries this, and the answers become more thorough.
 
 What is worth taking from it? The content of a question and its tone are two separate things.
 
@@ -165,7 +173,7 @@ What is this good for? Justification is often the cheapest support.
 
 [kérdés] Next to which expectation is the justification missing now?
 
-**Summary.** Márta started an experiment, Gábor changed his tone, Lilla asked for justification. None of them gave up questioning, they only dealt with its consequence.
+**Summary.** Márta started an experiment, Bálint changed his tone, Lilla asked for justification. None of them gave up questioning, they only dealt with its consequence.
 
 ## Communication examples
 
@@ -219,4 +227,4 @@ If indecision or circling thoughts weigh on you lastingly; if mistrust is damagi
 
 [kutatás] The only reference is the 2017 paper by Kirk and colleagues on adherence to treatment, which presents Rubin's model. It is a call for research with no reported results; the description of the Questioner here builds from it on Rubin's model and our own explanation.
 
-Finally, what does not emerge: the questionnaire is our own work, with twelve situations, without Hungarian validation; we drew the bands; there was no professional review. It describes how you tend to react to expectations, not who you are.
+Finally, what does not emerge: the questionnaire is the site's own twelve-situation version, without Hungarian validation; the bands are local conventions; there was no expert review. It describes how you usually react to expectations, not who you are.

@@ -16,7 +16,7 @@ updated: 2026-12-16
 
 [modell] Az SCCS tizenkét állítással azt kérdezi, mennyire világos, egymással összhangban álló és időben állandó az, amit magadról tudsz. A tisztább énkép nem jobb énképet jelent, hanem biztosabb tudást arról, ki vagy.
 
-A szám az átlagod 1 és 5 között; magasabb érték tisztább énképet jelez. A tizenkét válaszból tíz fordított pontozású, és közölt sávhatár nincs, ezért az eredmény leírás, nem minősítés.
+A szám az átlagod 1 és 5 között; magasabb érték tisztább énképet jelez. A tizenkét válaszból tíz fordított pontozású. Publikált sávhatár nincs, ezért az eredmény leírás, nem minősítés.
 
 [kérdés] Melyik állításnál éreztél a legnagyobb bizonytalanságot?
 
@@ -24,11 +24,15 @@ A szám az átlagod 1 és 5 között; magasabb érték tisztább énképet jelez
 
 A skála alapja Campbell és munkatársai 1996-os közleménye, amely az énkép tisztaságát úgy határozta meg, mint azt a mértéket, amennyire az énkép tartalma világosan és magabiztosan körvonalazott, belsőleg következetes és időben állandó. A tizenkét állítást egytől ötig értékeled; tíz közülük a bizonytalanságot fogalmazza meg („gyakran ellentmondanak egymásnak a meggyőződéseim”), kettő a világosságot („világos képem van arról, ki vagyok”). Az előbbieket a pontozás megfordítja, az eredmény a tizenkét érték átlaga.
 
-Egy későbbi, két nagy felnőtt mintán dolgozó vizsgálat (Lodi-Smith és Roberts, 2010) egyetlen fő tényezőt talált, jó belső megbízhatósággal (alfa kb. 0,90). Egy tétel, a személyiségrészek közötti ellentét ritka megélése, rosszul illeszkedett a többihez: az első mintában a skála vele és nélküle ugyanazt hozta, a másodikban a szerzők ki is hagyták.
+Egy későbbi, két felnőtt mintán (278 és 613 fő) dolgozó vizsgálat (Lodi-Smith és Roberts, 2010) egyetlen fő tényezőt talált, jó belső megbízhatósággal (az első mintában alfa = 0,90). Egy tétel, a személyiségrészek közötti ellentét ritka megélése (az oldalon a 6. állítás), rosszul illeszkedett a többihez. Az első mintában az eredmények a tétellel és nélküle ugyanazok voltak, a másodikban a szerzők kihagyták, mert ott negatívan korrelált a többivel. Az oldalon mind a tizenkét tétel számít az átlagba; ha ez a tétel kilóg a válaszaid közül, az a skála ismert gyengéje, nem a te hibád.
 
-Campbell és munkatársai szerint a tisztább énkép a pszichés egészséggel, a lelkiismeretességgel és az érzelmi stabilitással jár együtt (ahogy Lodi-Smith és Roberts hivatkozza). A tételek forrása a későbbi közlés, amely az eredeti skálát táblázatban közli. A magyar szöveg saját fordítás, magyar validációját nem találtuk meg. Az oldalon nem jelenik meg sávhatár, mert nem találtunk publikált határértéket: az eredmény leíró, nem minősítő.
+Campbell és munkatársai szerint a tisztább énkép a pszichés egészséggel, a lelkiismeretességgel és az érzelmi stabilitással jár együtt (ahogy Lodi-Smith és Roberts hivatkozza). A tételek forrása a későbbi közlés, amely az eredeti skálát táblázatban közli. A magyar szöveg saját fordítás, magyar validációja nem ismert. Mivel publikált határérték nincs, az oldalon sávhatár sem jelenik meg: az eredmény leíró, nem minősítő.
 
 [magyarázat] Arról nem szól, hogy jó vagy rossz képed van-e magadról, és nem diagnosztikus: a bizonytalan énkép nem betegség.
+
+A Campbell-cikk címe szerint a szerzők a kulturális határokat is vizsgálták, ezért a skála jelentése kultúrafüggő lehet: az, hogy mennyire tartják fontosnak az egységes, állandó „én”-t, közegenként változik. A közlemény erre vonatkozó részletei itt nem ellenőrzöttek, ezért a kultúrák közti összehasonlítást ne vedd szó szerint.
+
+[modell] Az identitásfejlődés kamaszkorban és fiatal felnőttkorban természetesen mozgalmas: sok szerepet, nézetet és kapcsolatot próbálsz ki. Ilyenkor az alacsonyabb énkép-tisztaság gyakran az útkeresés velejárója, nem a baj jele; a Lodi-Smith–Roberts-vizsgálat szerinti átlagos ív is fiatal felnőttkortól középkorig emelkedő.
 
 ## Hogyan működik {d}
 
@@ -42,7 +46,7 @@ Campbell és munkatársai szerint a tisztább énkép a pszichés egészséggel,
 
 Többféle út is vezethet ide, de egyik sem biztos.
 
-[kutatás] Hat éven át követett 497 holland családban a szülők magasabb énkép-tisztaságot jelentettek, mint serdülő gyerekük, és az érték az évek során nőtt; az átadás iránya a szülőtől a gyerek felé mutatott, a fordított irány nem (Crocetti és mtsai, 2016).
+[kutatás] Hat éven át követett 497 holland családban az apák és az anyák magasabb énkép-tisztaságot jelentettek, mint serdülő gyerekük, és az érték az évek során nőtt; az átadás iránya a szülőtől a gyerek felé mutatott, a fordított irány nem (Crocetti és mtsai, 2016). A szerzők ezt a szülőtől a gyerek felé irányuló átadásként értelmezik; ez megfigyeléses hosszmetszeti adat, ezért az okságot nem bizonyítja, és egy-egy családra nem következtethetsz belőle.
 
 [kutatás] Felnőttkorban az életkor és az énkép-tisztaság összefüggése ívelt: fiatal felnőttkortól középkorig nő, idősebb korban csökken, és ezt az éves jövedelem, a közösségi elköteleződés és az egészség miatti szerepkorlátozottság is alakítja (Lodi-Smith és Roberts, 2010).
 
@@ -93,7 +97,7 @@ A bizonytalanság élesebb lehet szerepváltásnál: költözés, szakítás, gy
 
 ## Megkülönböztetés
 
-**Önértékelés.** Egy 460 és 412 fős fiatal felnőtt mintán a két fogalom rokon, de nem azonos: szerkezetük eltért, fejlődési pályájuk hasonló volt, de nem azonos (Weber és mtsai, 2023). Valaki lehet biztos magában, mégis elégedetlen magával, és fordítva.
+**Önértékelés.** Két fiatal felnőtt kohorszon (460 és 412 fő) a szerzők a két fogalmat „testvér-konstruktumnak” találták: szerkezetileg különböznek, keresztmetszetben összefüggnek, az idő során együtt alakulnak, de nem azonos pályán, és a későbbi életkimenetelek előrejelzésében mindkettő külön ad információt (Weber és mtsai, 2023). Valaki lehet biztos magában, mégis elégedetlen magával, és fordítva.
 
 **Önegyüttérzés.** Az, hogyan bánsz magaddal, más kérdés, mint hogy mennyire ismered magad.
 
@@ -103,17 +107,17 @@ A bizonytalanság élesebb lehet szerepváltásnál: költözés, szakítás, gy
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Publikált, ellenőrzött határérték nem áll rendelkezésre, ezért itt nincs „alacsony” vagy „magas” kategória, csak irány: minél magasabb az átlag, annál tisztábbnak látod az énképedet. Az összehasonlításhoz a saját korábbi eredményed a legjobb mérce, azonos körülmények között kitöltve.
+Publikált, ellenőrzött határérték nem áll rendelkezésre, ezért az oldal nem sorol kategóriába, csak irányt mutat: minél magasabb az átlag, annál tisztábbnak látod az énképedet. Az összehasonlításhoz a saját korábbi eredményed a legjobb mérce, azonos körülmények között kitöltve.
 
-**Alacsonyabb átlag.** Több tételnél érzel bizonytalanságot vagy ellentmondást. Ez nem hiba; jelezheti az átmeneti időszakot is.
+**Alacsonyabb átlag.** (Nem sáv, csak irány: nincs hozzá számhatár.) Több tételnél érzel bizonytalanságot vagy ellentmondást. Ez nem hiba; jelezheti az átmeneti időszakot is.
 
-**Közepes átlag.** Van, ami tiszta, és van, ami nem; érdemes megnézni, melyik tételnél tér el a válaszod a többitől.
+**Közepes átlag.** (Ez sem számhatár, hanem azt jelenti, hogy a válaszaid vegyesek.) Van, ami tiszta, és van, ami nem; érdemes megnézni, melyik tételnél tér el a válaszod a többitől.
 
 **Magasabb átlag.** Összességében biztos képed van magadról. Ez sem jelent kötelező állandóságot.
 
 ## Esetek
 
-Dóra, Gábor és Lilla szerkesztett, fiktív szereplők; a te helyzeted eltérhet tőlük.
+Dóra, Miklós és Lilla szerkesztett, fiktív szereplők; a te helyzeted eltérhet tőlük.
 
 ### Dóra, 24 éves, friss diplomás
 
@@ -132,18 +136,18 @@ Mire figyelj? Az átmeneti időszak homályossá teheti az énképet; ez még ne
 
 [kérdés] Mit csinálnál akkor is, ha senki sem látná?
 
-### Gábor, 58 éves, mérnök
+### Miklós, 58 éves, mérnök
 
-Gábor átlaga közepes. A nyugdíjhoz közeledve úgy érzi, hogy a szerepe volt az éne.
+Miklós átlaga közepes. A nyugdíjhoz közeledve úgy érzi, hogy a szerepe volt az éne.
 
-[példa] Gábornál a munkaköre tartotta a képet, és a közelgő változás ezt megingatja.
+[példa] Miklósnál a munkaköre tartotta a képet, és a közelgő változás ezt megingatja.
 
 A felesége szerint:
 
 > „Nem csak a munkád vagy.”
 > „Hát akkor ki vagyok?”
 
-Gábor elkezd naponta tíz percet azzal tölteni, amit mindig is szeretett volna kipróbálni.
+Miklós elkezd naponta tíz percet azzal tölteni, amit mindig is szeretett volna kipróbálni.
 
 Mire figyelj? A szerepváltás idején az énkép újrarendeződik; a bizonytalanság ilyenkor érthető.
 
@@ -166,7 +170,7 @@ Mire figyelj? A sok szerep elnyomhatja a saját vágyakat; ez nem jelenti azt, h
 
 [kérdés] Mi érdekelt régen, amit azóta nem engedtél meg magadnak?
 
-**A három út.** Dóra a saját döntéseit gyűjtötte, Gábor új tevékenységet keresett, Lilla a rég elfeledett érdeklődést vette elő; mindhárman a cselekvésből tanultak magukról.
+**A három út.** Dóra a saját döntéseit gyűjtötte, Miklós új tevékenységet keresett, Lilla a rég elfeledett érdeklődést vette elő; mindhárman a cselekvésből tanultak magukról.
 
 ## Kommunikációs példák
 
@@ -213,10 +217,10 @@ Kérj visszajelzést olyantól, aki jól ismer: miben vagyok mindig ugyanaz?
 
 ## Mikor érdemes segítséget kérni?
 
-Ha az énkép bizonytalansága tartósan együtt jár üresség-érzéssel, erős szorongással, a valóság elmosódásának érzésével vagy lehangoltsággal, fordulj háziorvoshoz vagy pszichológushoz. Ha önsértő gondolatok vagy az élet vége felé vezető gondolatok jönnek, ne maradj egyedül velük: még ma szólj valakinek, vagy hívd a 116-123-at (Lelki Elsősegély Telefonszolgálat, éjjel-nappal, ingyenes); közvetlen veszélyben a 112-t.
+Fontos különbség: a változási időszak bizonytalansága (új munka, költözés, szakítás, kamaszkor) jellemzően a helyzethez kötött, és ahogy a helyzet tisztul, enyhül. Tartósabb, szakember elé tartozó jel inkább az, ha az ürességérzés vagy az „nem vagyok senki” érzés hónapokon át, a változástól függetlenül is megmarad, vagy ha közben a hétköznapi működésed romlik. Ha az énkép bizonytalansága tartósan együtt jár üresség-érzéssel, erős szorongással, a valóság elmosódásának érzésével vagy lehangoltsággal, fordulj háziorvoshoz vagy pszichológushoz. Ha önsértő gondolatok vagy az élet vége felé vezető gondolatok jönnek, ne maradj egyedül velük: még ma szólj valakinek, vagy hívd a 116-123-at (Lelki Elsősegély Telefonszolgálat, éjjel-nappal, ingyenes); közvetlen veszélyben a 112-t.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Fő források: az eredeti skála (Campbell és mtsai, 1996), a tételek közlése és az életkori vizsgálat (Lodi-Smith és Roberts, 2010), a kapcsolódó kísérleti, családi, naplóvizsgálati és önértékelési munkák.
+[kutatás] Fő források: az eredeti skála (Campbell és mtsai, 1996), a tételek közlése és az életkori vizsgálat (Lodi-Smith és Roberts, 2010), az elutasításérzékenység (Ayduk és mtsai, 2009), a szülő–gyerek átadás (Crocetti és mtsai, 2016), az önértékeléstől való elkülönítés (Weber és mtsai, 2023), a napi ingadozás (Filosa és mtsai, 2025) és a megbocsátás hatása (Luchies és mtsai, 2010).
 
-[magyarázat] Ezek csoportszintű eredmények, többségük nem magyar mintán készült. A tételeket magunk fordítottuk, szakember nem olvasta át, a magyar változat validálatlan.
+[magyarázat] Ezek csoportszintű eredmények, többségük nem magyar mintán készült. A tételek saját fordítások, szakember nem olvasta át őket, a magyar változat validálatlan.

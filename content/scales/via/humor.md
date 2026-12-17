@@ -5,7 +5,7 @@ instrument: via
 tier: B
 status: mintafejezet
 review: nincs
-sources: [ruch2010, jiang2020]
+sources: [ruch2010, jiang2020, martin2003]
 related: [via.zest, via.social_iq, via.gratitude, via.hope, smi.happy]
 updated: 2026-12-15
 ---
@@ -22,17 +22,31 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-A humor három önjellemző mondatból áll, ötfokú skálán, fordított tétel nélkül. A készlet a VIA-72 rövidített, helyi összeállítása, tehát a hivatalos VIA-IS-sel nem azonosítható, és magyar validációját nem találtam.
+A humor három önjellemző mondatból áll, ötfokú skálán, fordított tétel nélkül. A készlet a VIA-72 rövidített, helyi összeállítása, tehát a hivatalos VIA-IS-sel nem azonosítható, és magyar validációja nem ismert.
 
-A tételek a nevettetésre, a humor fontosságára és a játékosságra kérdeznek. Nem különböztetik meg a humor stílusait: a barátságos, az önerősítő, a gúnyoló és az önlekicsinylő humor ugyanazt a pontot adhatja. Ez fontos, mert a kutatás szerint a stílus számít. A skála nem mér humorképességet, szellemességet vagy mások nevetését.
+A tételek a nevettetésre, a humor fontosságára és a játékosságra kérdeznek. Nem különböztetik meg a humor stílusait: a barátságos, az önerősítő, a gúnyoló és az önlekicsinylő humor ugyanazt a pontot adhatja. Ez fontos, mert a kutatás szerint a stílus számít (lásd „A négy humorstílus” lejjebb). A skála nem mér humorképességet, szellemességet vagy mások nevetését.
 
 Három válasznál egyetlen pont is látványos elmozdulás. A sávok csupán itteni felosztások, nem norma.
+
+## A négy humorstílus
+
+[modell] A humorstílus-kutatás (Martin és mtsai 2003) négy fajtát különböztet meg. A jelzők a későbbi metaanalízisben (Jiang és mtsai 2020) is így szerepelnek.
+
+**Barátságos.** Másokkal közösen nevetsz, oldod a hangulatot. Példa: „Na, ez a megbeszélés is tovább tartott, mint a rántott hús sütése.”
+
+**Önerősítő.** A saját nehézségeidet is képes vagy humoros szemmel nézni, ezzel távolságot nyersz. Példa: „Megint elaludtam; legalább a reggeli kávé pihent.”
+
+**Gúnyoló.** A nevetés más rovására megy: élcelődés, kifigurázás. Példa: „Persze, te mindig tudod a legjobban.”
+
+**Önlekicsinylő.** A saját értékedet vágod le a nevetésért. Példa: „Én úgyis béna vagyok, nevessetek csak ki.”
+
+[magyarázat] A metaanalízis szerint az első kettő jólléttel jár együtt, az utolsó kettő a jóllét csökkenésével. A határvonal nem mindig éles: ugyanaz a mondat egy bizalmas barátnak szólva barátságos, egy kevésbé ismert kollégának szólva bántó lehet. A háromtételes skála nem tudja szétválasztani a stílusokat, ezért a pontszám mellett érdemes magadtól megkérdezned, melyik stílust használod leginkább.
 
 ## Hogyan működik {d}
 
 [modell] A humor társas és belső szabályozó is lehet: közelebb hozza az embereket, enyhíti a feszültséget, és egy lépés távolságot ad a nehéz helyzettől. Ugyanaz a nevetés azonban másra is használható: eltakarhat egy fájdalmat, vagy más rovására szolgálhat.
 
-[kutatás] Jiang és munkatársai (2020) 85 vizsgálat, 27 562 résztvevő metaanalízisében a barátságos és az önerősítő humorstílus pozitívan, a gúnyoló és az önlekicsinylő negatívan járt együtt a szubjektív jólléttel. A kultúra és az életkor nem módosította érdemben az összefüggést.
+[kutatás] Jiang és munkatársai (2020) 85 vizsgálat, 27 562 résztvevő metaanalízisében a barátságos és az önerősítő humorstílus pozitívan, a gúnyoló és az önlekicsinylő negatívan járt együtt a szubjektív jólléttel. A szerzők szerint sem a kultúra, sem az életkor nem módosította az összefüggést.
 
 [kutatás] Ruch és munkatársai (2010) 42 964 fős online mintán azt találták, hogy a humor mint karaktererősség pontszáma 50 éves korig csökkent, és következetesen együtt járt az életelégedettséggel, valamint a kellemes és a lekötött élettel, leggyengébben pedig a tartalmas élettel.
 
@@ -48,7 +62,9 @@ Hogy nálad miből lett a humor, azt a kérdőív nem mutatja. Az alábbi négy 
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A humor mögött lehet a kapcsolódás, a könnyedség és a feszültségoldás szükséglete. Aki tartósan a „vidám” szerepet viszi, sokszor vágyik arra, hogy komolyan is vegyék.
+A humor mögött lehet a kapcsolódás, a könnyedség és a feszültségoldás szükséglete.
+
+[modell] Előfordul, hogy aki tartósan a „vidám” szerepet viszi, vágyik arra, hogy komolyan is vegyék.
 
 Gyakori belső konfliktus: „ha leveszem a viccet, ki leszek?” Másik: „ha viccelődöm, nem vesznek komolyan”. Mindkettő a szerep és a valódi én közötti feszültségről szól.
 
@@ -97,7 +113,7 @@ A fenntartó kör építő változata: a nevetés közelséget hoz, a közelség
 
 **Humor és elkerülés.** A nevetés nyitni vagy bezárni is tud.
 
-**Humor és mániás hangulat.** Az túlzott, vezetetlen kedélyesség mögött külön állapot lehet, a pontszám nem diagnózis.
+**Humor és tartósan felfokozott hangulat.** A tartósan túlzott, vezetetlen kedélyesség, amely mellett alig alszol, és a megszokott működésed megváltozik, nem a humor erőssége, hanem olyan jel, amelyet szakembernek érdemes megnézni. A pontszám nem diagnózis.
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -113,7 +129,7 @@ A VIA a sorrendet figyeli: a humor hol áll a többi 23 erősség között.
 
 ## Esetek
 
-Réka, Gábor és Margit kitalált szereplők.
+Réka, Ottó és Margit kitalált szereplők.
 
 ### Réka, 31 éves, óvodapedagógus
 
@@ -132,21 +148,21 @@ Mit érdemes megfigyelni? A humor mellett a komolyságnak is helye van.
 
 [kérdés] Mikor nem viccelnél, de mégis megteszed?
 
-### Gábor, 47 éves, építésvezető
+### Ottó, 47 éves, építésvezető
 
-Gábor szarkasztikus. A csapata nevet, a fia viszont visszahúzódott.
+Ottó szarkasztikus. A csapata nevet, a fia viszont visszahúzódott.
 
-[példa] Gábor humora gúnyoló: a nevetés más rovására megy, és ezt a közelségét nem érzi.
+[példa] Ottó humora gúnyoló: a nevetés más rovására megy, és ezt a közelségét nem érzi.
 
 > „Apa, miért kell mindig engem kifigurázni?”
 > „Csak vicc volt.”
 > „Nekem nem az.”
 
-Gábor bocsánatot kér, és kipróbálja, hogy a vicc saját magáról szóljon, ne a fiáról.
+Ottó bocsánatot kér, és kipróbálja, hogy a vicc saját magáról szóljon, ne a fiáról.
 
 Mit érdemes megfigyelni? A humor hatását a másik fél dönti el.
 
-[kérdés] Kinek a nevetésében van benne a te bántásod?
+[kérdés] Kinek esett rosszul egy vicced, és ezt észrevetted-e?
 
 ### Margit, 68 éves, nyugdíjas postás
 
@@ -164,7 +180,11 @@ Mit érdemes megfigyelni? A humor visszatérhet, ha tér kap.
 
 [kérdés] Melyik régi történetedet mesélnéd el szívesen?
 
-**Mi a közös?** Ugyanaz a nevetés lehet teher (Réka), bántás (Gábor) vagy halk erő (Margit).
+**Mi a közös?** Ugyanaz a nevetés lehet teher (Réka), bántás (Ottó) vagy halk erő (Margit).
+
+## Mikor nem segít a humor?
+
+Néhány helyzetben a humor inkább teher, mint segítség: gyászban, krízisben, trauma után, vagy ha valaki éppen szégyent vagy mély szomorúságot él át. Ilyenkor a „majd elviccelem” elterelhet attól, amit érzel, és a másik úgy érezheti, nem veszik komolyan. Nem baj, ha nem tudsz nevetni: a hallgatás, a jelenlét vagy egy komoly mondat is lehet kapcsolódás. Ha a nevetésképtelenség és a kedvetlenség hetek óta tart, vagy a veszteség elől csak a viccekbe menekülsz, érdemes beszélned valakivel; a Lelki Elsősegély Telefonszolgálat (116-123) bármikor hívható, közvetlen veszélyben a 112.
 
 ## Kommunikációs példák
 
@@ -219,4 +239,4 @@ Ha a nevetés mögött hetek óta szomorúság, üresség vagy szégyen van, a v
 
 [magyarázat] Az eredmények csoportszintűek, keresztmetszetiek, önbeszámolóra épülnek, és nem a háromtételes helyi skálára vonatkoznak.
 
-Végső korlát: három önjellemző mondat, norma nélkül, humorstílust nem különít el; szakmai lektorálás hiányzik, és a pontszám nem diagnózis.
+Végső korlát: három önjellemző mondat, norma nélkül, humorstílust nem különít el; szakember nem lektorálta, és a pontszám nem diagnózis.

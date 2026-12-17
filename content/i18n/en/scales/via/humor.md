@@ -15,17 +15,31 @@ title: Humor
 
 ## What the scale measures, and what it does not {d}
 
-Humor consists of three self-descriptive sentences, on a five-point scale, with no reverse-scored item. The set is a shortened, local compilation of the VIA-72, so it cannot be identified with the official VIA-IS, and I did not find a validation of the Hungarian version.
+The humor scale consists of three self-descriptive statements on a five-point scale, without reversed items. The set is a shortened, local compilation of the VIA-72, so it cannot be identified with the official VIA-IS, and its Hungarian validation is not known.
 
-The items ask about making others laugh, the importance of humor and playfulness. They do not distinguish the styles of humor: affiliative, self-enhancing, aggressive and self-defeating humor may give the same score. This matters, because according to research the style makes a difference. The scale does not measure humor ability, wit or other people's laughter.
+The items ask about making others laugh, the importance of humor and playfulness. They do not distinguish the styles of humor: affiliative, self-enhancing, aggressive and self-defeating humor can earn the same point. This matters, because according to research the style counts (see "The four humor styles" below). The scale does not measure humor ability, wit or other people's laughter.
 
 With three answers, a single point is a striking shift. The bands are merely divisions made here, not a norm.
+
+## The four humor styles
+
+[modell] Humor style research (Martin et al. 2003) distinguishes four kinds. The labels appear the same way in the later meta-analysis (Jiang et al. 2020).
+
+**Affiliative.** You laugh together with others and ease the mood. Example: "Well, this meeting took longer than frying a schnitzel."
+
+**Self-enhancing.** You can look at your own difficulties with a humorous eye, which gives you distance. Example: "I overslept again; at least the morning coffee got some rest."
+
+**Aggressive.** The laughter comes at someone else's expense: teasing, mockery. Example: "Of course, you always know best."
+
+**Self-defeating.** You cut down your own worth for the laugh. Example: "I'm hopeless anyway, go ahead and laugh at me."
+
+[magyarázat] According to the meta-analysis, the first two go together with well-being, the last two with reduced well-being. The line is not always sharp: the same sentence can be friendly said to a close friend and hurtful said to a less familiar colleague. The three-item scale cannot separate the styles, so besides the score it is worth asking yourself which style you use most.
 
 ## How it works {d}
 
 [modell] Humor can be a social and also an inner regulator: it brings people closer, eases tension, and gives you a step of distance from a difficult situation. The same laughter, however, can be used for something else: it can cover up a pain, or serve at someone else's expense.
 
-[kutatás] In a meta-analysis of 85 studies and 27,562 participants, Jiang and colleagues (2020) found that affiliative and self-enhancing humor styles went together positively, and aggressive and self-defeating styles negatively, with subjective well-being. Culture and age did not meaningfully modify the association.
+[kutatás] In a meta-analysis of 85 studies and 27,562 participants (Jiang et al., 2020), affiliative and self-enhancing humor styles went together positively with subjective well-being, and aggressive and self-defeating ones negatively. According to the authors, neither culture nor age moderated the relationship.
 
 [kutatás] In an online sample of 42,964 people, Ruch and colleagues (2010) found that the score of humor as a character strength declined up to age 50, and consistently went together with life satisfaction and with the pleasant and the engaged life, and most weakly with the meaningful life.
 
@@ -41,7 +55,9 @@ What your humor grew out of, the questionnaire does not show. The four possibili
 
 ## Unmet needs and inner conflict
 
-Behind humor there may be the need for connection, lightness and the release of tension. Someone who carries the "cheerful" role for a long time often longs to be taken seriously as well.
+Behind humor there may be the need for connection, lightness and releasing tension.
+
+[modell] It happens that someone who persistently plays the "cheerful" role longs to be taken seriously too.
 
 A common inner conflict: "if I take off the joke, who will I be?" Another: "if I joke around, they won't take me seriously." Both are about the tension between the role and the real self.
 
@@ -90,7 +106,7 @@ In the building version of the maintaining cycle, laughter brings closeness, and
 
 **Humor and avoidance.** Laughter can open or close.
 
-**Humor and manic mood.** Behind excessive, unguided cheerfulness there may be a separate state; the score is not a diagnosis.
+**Humor and persistently elevated mood.** Persistently excessive, unrestrained cheerfulness, alongside which you hardly sleep and your usual functioning changes, is not a strength of humor but a sign worth having checked by a professional. The score is not a diagnosis.
 
 ## Low, medium and high scores {d}
 
@@ -106,7 +122,7 @@ The VIA watches the order: where humor stands among the other 23 strengths.
 
 ## Cases
 
-Réka, Gábor and Margit are fictional characters.
+Réka, Ottó and Margit are fictional characters.
 
 ### Réka, 31, kindergarten teacher
 
@@ -125,21 +141,21 @@ What is worth noticing? Alongside humor, seriousness has its place too.
 
 [kérdés] When would you not joke, yet you do it anyway?
 
-### Gábor, 47, site manager
+### Ottó, 47, site manager
 
-Gábor is sarcastic. His team laughs, but his son has withdrawn.
+Ottó is sarcastic. His team laughs, but his son has withdrawn.
 
-[példa] Gábor's humor is mocking: the laughter goes at someone else's expense, and he does not feel this closeness of his.
+[példa] Ottó's humor is mocking: the laughter goes at someone else's expense, and he does not feel this closeness of his.
 
 > "Dad, why do you always have to make fun of me?"
 > "It was just a joke."
 > "Not to me."
 
-Gábor apologizes, and tries making the joke about himself, not about his son.
+Ottó apologizes, and tries making the joke about himself, not about his son.
 
 What is worth noticing? The effect of humor is decided by the other side.
 
-[kérdés] In whose laughter is there some hurt of yours?
+[kérdés] Whose joke did you make that hurt them, and did you notice?
 
 ### Margit, 68, retired postal worker
 
@@ -157,7 +173,11 @@ What is worth noticing? Humor may return if it gets room.
 
 [kérdés] Which of your old stories would you gladly tell?
 
-**What is the common thread?** The same laughter can be a burden (Réka), a hurt (Gábor) or a quiet strength (Margit).
+**What is the common thread?** The same laughter can be a burden (Réka), a hurt (Ottó) or a quiet strength (Margit).
+
+## When does humor not help?
+
+In some situations humor is more a burden than a help: in grief, in a crisis, after trauma, or when someone is just experiencing shame or deep sadness. Then "I'll just joke it away" can distract you from what you feel, and the other person may feel they are not being taken seriously. It is all right if you cannot laugh: silence, presence or one serious sentence can also be connection. If being unable to laugh and low mood have lasted for weeks, or you only flee into jokes to avoid the loss, it is worth talking to someone; the Lelki Elsősegély Telefonszolgálat (116-123) can be called at any time, in immediate danger 112.
 
 ## Communication examples
 
@@ -212,4 +232,4 @@ If behind the laughter there has been sadness, emptiness or shame for weeks, jok
 
 [magyarázat] The results are at group level, cross-sectional, rely on self-report, and do not concern the three-item local scale.
 
-Final limit: three self-descriptive sentences, without norms, no separation of humor styles; professional review is missing, and the score is not a diagnosis.
+Final limit: three self-descriptive statements, no norm, no distinction of humor styles; no expert has reviewed it, and the score is not a diagnosis.

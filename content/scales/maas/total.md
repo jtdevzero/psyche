@@ -26,6 +26,8 @@ A skála tizenöt tétele figyelemkiesésekről szól: eltörsz valamit, mert m�
 
 Az eszközt Brown és Ryan 2003-as közleménye írta le. Szerintük a MAAS a tudat egy sajátos minőségét méri, amely több jóllétmutatóval együtt jár, és megkülönbözteti a gyakorlókat másoktól. A skálát Baer és munkatársai a többi önbeszámolós mindfulness-kérdőívvel együtt vizsgálták, és az ilyen kérdőívek összességében öt jól elkülönülő összetevőt találtak, ezért a MAAS csak egyetlen szelete a „mindfulness” fogalmának: a nyitott, ítélkezésmentes hozzáállást nem kérdezi. Taleb és munkatársai 483 libanoni felnőttnél az arab változatot egydimenziósnak találták, és a gyengébb memória, a dohányzás és a negatív érzelmek alacsonyabb pontszámmal jártak együtt.
 
+Ha a pontszámod hétről hétre ingadozik, az várható: a MAAS egyszerre mutat valamit az alkatodból és az aktuális állapotodról (alvás, terhelés, hangulat), és a két hatást egyetlen kitöltésből nem lehet szétválasztani. Ezért ne egyetlen számot nézz, hanem az idő során kirajzolódó sávot: ha több kitöltésnél hasonló tartományban maradsz, az stabilabb kép; ha egy-egy különösen zaklatott hét kiugrik, az inkább az állapotot tükrözi. Rövid időközönként ismételt kitöltésnél az emlékezet és a megszokás is torzíthat, ezért a kitöltések között legalább néhány hét teljen el.
+
 A magyar szöveg helyi fordítás, a pontosságát nem vizsgálták magyar mintán. A 3 és a 4,5 csak az oldal saját vágópontja, nem norma. Grossman bírálata szerint az ilyen kérdőívek gyenge pontja, hogy a „mennyire figyelek” érzése nem feltétlenül egyezik a tényleges figyelemmel, és ráadásul a gyakorlottabbak másként értelmezhetik a mondatokat.
 
 ## Hogyan működik {d}
@@ -34,9 +36,13 @@ A kérdőív mögött egyszerű kép áll: a figyelmed vagy a jelen élményén 
 
 [példa] Kata esténként ugyanazon az útvonalon sétál haza. Három hete hívogatja az anyját, de a hívás közben mosogat, és fél füllel hall. Az anyja egyszer megkérdezi: „Itt vagy?” Kata azt mondja, igen, és csak később veszi észre, hogy semmire nem emlékszik abból, amit mondott neki.
 
-[kutatás] Killingsworth és Gilbert okostelefonos mintavételes vizsgálata szerint az emberek majdnem olyan gyakran gondolnak arra, ami éppen nem történik, mint arra, ami történik, és ettől jellemzően boldogtalanabbak. Mrazek és munkatársai véletlen besorolásos vizsgálatában a kéthetes mindfulness-tréning csökkentette a figyelem elkalandozását, javította az olvasásértést és a munkamemóriát.
+[kutatás] Killingsworth és Gilbert okostelefonos mintavételes vizsgálata szerint az emberek majdnem olyan gyakran gondolnak arra, ami éppen nem történik, mint arra, ami történik, és ilyenkor jellemzően boldogtalanabbnak számoltak be magukról. Ez megfigyeléses mintavétel: az irányt (az elkalandozás okoz-e boldogtalanságot, vagy a rossz hangulat visz el a jelenből) nem dönti el. Mrazek és munkatársai véletlen besorolásos vizsgálatában a kéthetes mindfulness-tréning csökkentette a figyelem elkalandozását, javította az olvasásértést és a munkamemóriát.
 
-[magyarázat] Ebből nem következik, hogy a jelenlét mindig jobb: a tervezés és az emlékezés is hasznos. A skála csak azt mutatja, mennyire tűnik úgy, hogy a kalandozás nem te választottad. Hill és Updegraff naplóvizsgálatában a magasabb mindfulness összefüggött a finomabb érzelemmegkülönböztetéssel és kevesebb érzelmi nehézséggel, tehát a figyelem az érzések kezelésében is szerepet kaphat.
+[magyarázat] Ebből nem következik, hogy a jelenlét mindig jobb: a tervezés és az emlékezés is hasznos. A skála csak azt mutatja, mennyire tűnik úgy, hogy a kalandozás nem te választottad.
+
+[kutatás] Hill és Updegraff mintavételes vizsgálatában a fiatal felnőtt résztvevők egy héten át, naponta hatszor számoltak be az aktuális érzelmeikről, és a magasabb mindfulness összefüggött a finomabb érzelemmegkülönböztetéssel és kevesebb érzelmi nehézséggel.
+
+[magyarázat] Ebből az következhet, hogy a figyelem az érzések kezelésében is szerepet kaphat, de a vizsgálat összefüggést mutat, okságot nem.
 
 Magas átlagnál ritkábban esel ki a pillanatból, alacsonynál gyakrabban csinálsz dolgokat „automata üzemmódban”. Egyik sem jellemző minden helyzetre: egy ismert útvonalon mindenki robotpilótára vált.
 
@@ -46,7 +52,7 @@ A kérdőívből nem derül ki, miért vagy olyan, amilyen. Több út képzelhet
 
 [modell] Az alkat része lehet: van, akinek a figyelme gyorsabban elkalandozik, van, akinek lassabban. A mostani élethelyzeted is számít: sok feladat, értesítések, kevés alvás és tartós stressz mind szűkítik, amire a figyelmed jut. Egy másik útvonal a tanult szokás: aki gyerekkorától úgy tapasztalta, hogy a figyelem a teljesítményre irányul, könnyebben fut át a jelen élményein.
 
-[kutatás] Brown és Ryan azt találta, hogy a mindfulness-gyakorlók magasabb értéket értek el, mint a többiek. Mrazek tréningvizsgálata azt mutatja, hogy a figyelem gyakorlással alakítható.
+[kutatás] Mrazek és munkatársai véletlen besorolásos vizsgálata szerint a kéthetes tréning csökkentette az elkalandozást, vagyis a figyelem gyakorlással alakítható. Ez a változtathatóságról szól, nem arról, honnan ered a mostani mintád. (Brown és Ryan csoportkülönbsége, a gyakorlók magasabb értéke a mérés érvényességéről szól, ezért „Mit mér a skála” szakaszban szerepel.)
 
 [magyarázat] Ez nem azt jelenti, hogy aki alacsonyabb értéket kap, „elrontotta”, vagy hogy tréning nélkül minden változatlan marad. A MAAS pillanatkép: egy nyugodt hét és egy határidős hónap után eltérő átlagot kaphatsz.
 
@@ -77,7 +83,7 @@ A kiesés a rutinfeladatoknál, étkezésnél, vezetésnél, telefonozásnál é
 
 **Munka.** A gépies végrehajtás hibákat okozhat, de rutin tevékenységnél hatékony is lehet.
 
-**Étkezés, mozgás.** Az étkezés közbeni figyelem a jóllakottság jelzéseit is segítheti.
+[modell] **Étkezés, mozgás.** Lehetséges, hogy az étkezés közbeni figyelem a jóllakottság jelzéseit is segíti, de ezt a fejezet forrásai nem vizsgálják.
 
 **Közlekedés.** A jól ismert útvonalon a figyelem könnyen elengedi a kormányt, ezért itt a biztonság is tét.
 
@@ -129,6 +135,8 @@ A barátnője megkérdezi:
 
 Kata nevet, aztán elgondolkodik. Egy hétig az első három falatot telefon nélkül eszi meg. Nem lesz „más ember”, de két nap múlva már észreveszi, mikor nyúl a készülékért.
 
+[példa] Kata esetében a figyelemkiesés a terheltség és a készülék együttes hatása, nem jellemhiba.
+
 [kérdés] Melyik étkezésnél lenne a legnehezebb letenni a telefont?
 
 ### Zoltán, 46 éves, projektvezető
@@ -141,6 +149,8 @@ Zoltán a megbeszélés alatt a következő megbeszélésre készül. A munkatá
 > „Akkor a következőn jár az eszem.”
 
 Zoltán úgy dönt, hogy a megbeszélések elején ír egy kérdést a jegyzetfüzetébe, és a végén visszanéz rá. Hamar kiderül, hogy a kérdés egy részére nem emlékszik a válasz.
+
+[példa] Zoltánnál a kiesés a folyamatos előre tervezésből ered, nem nemtörődömségből.
 
 [kérdés] Mi lenne a kérdésed a következő megbeszélésen?
 
@@ -156,6 +166,8 @@ A lánya megkérdezi:
 
 Ildikó végül elmegy. A háziorvos az alvásról és a hangulatról kérdezi, nem a figyelméről.
 
+[példa] Ildikónál a ködös figyelem mögött gyász és kimerültség állhat; ilyenkor a jelenlét-gyakorlat helyett az emberi támasz és a szakmai segítség az első.
+
 [kérdés] Mikor volt utoljára olyan nap, amikor kevésbé voltál ködös?
 
 ## Kommunikációs példák
@@ -167,6 +179,8 @@ Ildikó végül elmegy. A háziorvos az alvásról és a hangulatról kérdezi, 
 ## Gyakorlatok
 
 Rövid kísérletek, nem teljesítménykényszer. Ha közben tartós kimerültséget vagy önsértő gondolatot észlelsz, beszélj valakivel.
+
+[modell] A figyelemgyakorlatok néha kellemetlen élményt is hozhatnak: szorongást, a testérzetek felerősödését, szokatlan érzelmeket vagy nehéz emlékek felbukkanását. Ez nem azt jelenti, hogy rosszul csinálod. Ha ilyen történik, rövidíts, nyisd ki a szemed, nézz körül a szobában, tedd a lábad a talajra, vagy válts külső figyelemre, és hagyd abba, ha nem csillapodik. Ha korábbi traumás élményed van, vagy a gyakorlat visszatérően nyugtalanít, ezt érdemes szakemberrel átbeszélned, mielőtt folytatod.
 
 ### 1. Három lélegzet a kávé előtt
 
@@ -208,4 +222,4 @@ Ha a figyelmed szétesése mellett tartósan rosszul alszol, szorongsz, lehangol
 
 [kutatás] A fejezet a MAAS alapközleményére (Brown és Ryan 2003), a többfaktoros szemléletre (Baer 2006), a kritikára (Grossman 2011), egy friss pszichometriai vizsgálatra (Taleb 2024), a figyelem elkalandozására (Killingsworth 2010, Mrazek 2013), az érzelmi kapcsolatra (Hill 2012) és a mindfulness-alapú terápiák áttekintésére (Khoury 2013) épül. Khoury és munkatársai 209 vizsgálat alapján mérsékelt hatást találtak a terápiákra, de ez nem a MAAS-pontszámra vonatkozik.
 
-Korlátok: a magyar mondatok helyi fordítások, a sávokat az oldal húzta, és amit kérdőívben jelölsz, az nem feltétlenül egyezik azzal, amit a figyelmed ténylegesen tesz. Lektor nem olvasta. A pontszám nem diagnózis, és vizsgálatot sem pótol.
+Korlátok: a magyar mondatok helyi fordítások, a sávok az oldal saját megállapodásai, és amit kérdőívben jelölsz, az nem feltétlenül egyezik azzal, amit a figyelmed ténylegesen tesz. Szakember nem lektorálta. A pontszám nem diagnózis, és vizsgálatot sem pótol.

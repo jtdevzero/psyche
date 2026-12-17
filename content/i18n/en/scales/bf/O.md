@@ -25,9 +25,11 @@ Openness does not measure how smart you are, how artistic you are, or what your 
 
 ## How it works {d}
 
-The essence of openness is that your attention tends to turn toward the unknown and stay there. A person high in openness experiences uncertainty as a stimulus, while a person low in openness experiences it more as a risk. This is not a conscious decision: the first, automatic feeling is different.
+The essence of openness is that your attention tends to turn toward the unknown and stay there.
 
-Of the five domains, this is the least "emotional" one: it is not about mood or social energy, but about what arouses your interest and how much diversity you can tolerate. At the same time, deep experiencing of emotions (one of the facets) belongs to openness, which is why a high score also comes with sensitivity.
+[modell] One possible interpretation is that a person high in openness experiences uncertainty more as a stimulus, and a person low in openness more as a risk. This is not necessarily a conscious decision: it may be that the first, automatic feeling is already different.
+
+[modell] Of the five domains, this one stands furthest from mood: it is not about mood or social energy, but about what arouses your interest and how much diversity you tolerate. At the same time, the deep experiencing of emotions (one of the aspects) belongs to openness, so a high score also comes with sensitivity.
 
 [példa] Two colleagues get the same task: work out a new method for a repetitive process. One immediately sketches three versions, and the third is already unusual. The other asks: "Why don't we just fix the old one?" Both questions are useful, and the team needs both.
 
@@ -45,7 +47,7 @@ The questionnaire cannot decide where personality traits come from. Research sug
 
 [modell] According to the theories, openness may be strengthened if, as a child, you received a wide variety of experiences, books, travel and conversations, and if asking questions was rewarded. It may be weakened if your environment emphasized strict rules, little variety or the avoidance of uncertainty. The possible pathways can mix, and none of them is a certain explanation.
 
-[kutatás] According to the 2006 meta-analysis by Roberts and colleagues (92 samples), openness increases in adolescence and then decreases in old age. This is the average life course: your own development may differ.
+The average change with age is described further below, in the section "Openness and change" (Roberts et al. 2006). It is a group average: individual development may differ.
 
 ## Unmet needs and inner conflict
 
@@ -93,9 +95,11 @@ Openness switches on when something new, unusual or complex appears: a new place
 
 **Work.** High openness is an advantage in innovative, research, creative and consulting roles. Low openness is an advantage in precise, practical, procedure-based work. Creative roles tend toward disorganization if conscientiousness is low.
 
-**Learning.** According to Poropat's 2009 meta-analysis, academic performance is related to agreeableness, conscientiousness and openness. The link with openness is weaker than with conscientiousness, but deeper interest helps learning.
+**Learning.** According to Poropat's 2009 meta-analysis, academic performance is related to agreeableness, conscientiousness and openness. The link with openness is weaker than that with conscientiousness.
 
-**Friendship.** People high in openness often befriend many kinds of people, while people low in openness deepen their bonds within a well-known circle.
+[modell] A possible explanation is that deeper interest supports learning, but the association alone does not prove this.
+
+[példa] **Friendship.** It happens that a person high in openness befriends many kinds of people, while a person low in openness deepens ties within a well-known circle. This is a common pattern, but not a rule.
 
 **Health and lifestyle.** Trying new foods, trips and sports can be an advantage. With low openness, tried-and-true habits may protect you, but they can also get in the way of change when it is necessary for health reasons.
 
@@ -121,17 +125,17 @@ Openness switches on when something new, unusual or complex appears: a new place
 
 **Emotional sensitivity.** Deep experiencing of emotions belongs to openness, while neuroticism measures how often negative emotions occur. The two are different.
 
-**Clinical conditions.** According to the 2010 meta-analysis by Kotov and colleagues (175 studies), openness and agreeableness were mostly unrelated to the anxiety, depressive and substance use diagnoses that were analyzed. So openness does not signal illness, and unusual thinking is not a symptom.
+**Clinical conditions.** According to the 2010 meta-analysis by Kotov and colleagues (175 studies), openness and agreeableness were mostly unrelated to the analyzed anxiety, depressive and substance use diagnoses. So, based on the analyzed diagnoses, openness does not indicate illness. Unusual thinking may in itself be a harmless style, but a persistent, frightening form that detaches from reality belongs in front of a professional (see "When is it worth seeking help?").
 
 ## Low, medium and high scores {d}
 
-The domain is a total score between 12 and 60. The bands (below 22, 23–30, 31–42, 43–50, above 51) are local conventions of the platform, not published norms.
+The domain is a total score between 12 and 60. The five local bands: 22 or less (very low), 23–30 (low), 31–42 (medium), 43–50 (high), 51 or more (very high). These are the platform's local conventions, not published norms. The three groups below combine them.
 
-**Low (below 30).** More practical, concrete thinking. Facts, procedures and tried-and-true paths matter more than theories and unusual experiences.
+**Low (30 or less).** More practical, concrete thinking. Facts, procedures and tried paths matter more than theories and unusual experiences.
 
 **Medium (31–42).** You are open to the new, but you do not live in constant search. The situation decides when you choose the new and when the familiar.
 
-**High (above 43).** Strong curiosity, imagination and aesthetic sense. New ideas and experiences interest you, and variety gives you energy.
+**High (43 or more).** Strong curiosity, imagination and aesthetic sense. New ideas and experiences interest you, and variety gives you energy.
 
 Neither band is "good" or "bad". The question is whether your profile fits your life, and if it does not, where it causes friction.
 
@@ -141,15 +145,29 @@ The domain can be divided into six facets. Two items per facet do not give a rel
 
 **Imagination.** A rich inner world, "what if" thoughts. An advantage in creating, a disadvantage if it detaches you from the present.
 
+[példa] High end: "On the bus I imagine who lives behind the windows of the houses." Low end: "On the bus I look out the window, or at my phone."
+
 **Aesthetic interest.** Sensitivity to art, the beauty of nature, music. It often comes with deep experiences.
+
+[példa] High end: "A melody makes me stop in the street." Low end: "Music is background; I don't seek it out."
 
 **Experiencing emotions.** Deep perception of your own and others' emotions. It enriches life, but it can also be burdensome.
 
+[példa] High end: "After a film, its mood stays with me for days." Low end: "My feelings are simple; I don't dwell on them."
+
 **Adventurousness.** A desire for variety, new places, unusual activities. Routine is boring, uncertainty is attractive.
+
+[példa] High end: "I'm happy to set off without knowing where I'll sleep." Low end: "I like to know what awaits me."
 
 **Intellectual interest.** Enjoyment of thinking about abstract, complex problems, of asking "why".
 
+[példa] High end: "I can think about a good question for days." Low end: "I'm more interested in the solution than in the theory."
+
 **Flexibility of values.** Openness to unusual values and views. With a low value, the stability of traditional values is typical, with a high value, the examination of views.
+
+[példa] High end: "I'm happy to listen even to someone I disagree with." Low end: "What I learned from my family, I trust."
+
+[modell] In other personality models this domain is divided somewhat differently: in the HEXACO model, for example, it is also called "openness", but it is split into different aspects, and some approaches discuss it under the name "intellect". So do not compare openness scores from different questionnaires point by point: the name is similar, the content is not quite identical.
 
 ## Openness and change
 
@@ -175,7 +193,7 @@ The relationship between openness and well-being is less clear than for the othe
 
 ## When is it worth seeking help?
 
-Openness on its own is not a reason to seek help. If, however, alongside high openness you experience lasting tension, isolation, compulsive idea generation, sleep problems or a feeling of drifting away from reality, talk to a family doctor or a psychologist. If, because of low openness, avoiding change endangers your relationships, work or health, it is also worth asking for advice. In such a situation the questionnaire is only a starting point, not an examination.
+Openness alone is not a reason to seek help. The line is not how unusual your thoughts are, but what they do to you. An unusual belief or interest that does not frighten you, does not cut you off from your surroundings, and that you can talk about with others, is usually part of an individual style. The situation is different if your thoughts become frightening, if people around you repeatedly say they are worried about you, or if you feel unable to tell what is really happening. It is likewise worth turning to a professional if for days or weeks you hardly sleep yet are full of energy, and your thoughts or ideas race, while your work, relationships or finances suffer. An abundance of ideas alone is not a reason for this: it signals a problem when it appears without sleep, ever more intensely, differently from your usual functioning. If, however, alongside high openness you notice persistent tension, isolation, compulsive idea generation, sleep problems or a feeling of drifting away from reality, talk to a family doctor or psychologist. If, with low openness, avoiding change endangers your relationships, work or health, it is also worth seeking advice. In such a situation the questionnaire is only a starting point, not an examination. If you feel bad and would like to talk to someone, the Lelki Elsősegély Telefonszolgálat (Hungarian mental first-aid helpline, 116-123) can be called at any time; in immediate danger, call 112.
 
 ## How to use your result
 
@@ -211,11 +229,11 @@ What is worth noticing? The choosing was the decisive step, and the external rhy
 
 [kérdés] Which half-finished idea of yours would you finish if you could choose only one?
 
-### Gábor, 55, technical inspector
+### Dezső, 55, technical inspector
 
-Gábor has been doing the same job for thirty years, and he is excellent at it. When new software is introduced, he resists: "It has worked so far." His son often suggests new things to him, but Gábor always asks what the practical use is. At work he is close to retirement, and he is afraid that change will "sweep him away".
+Dezső has been doing the same job for thirty years, and he is excellent at it. When new software is introduced, he resists: "It has worked so far." His son often suggests new things to him, but Dezső always asks what the practical use is. At work he is close to retirement, and he is afraid that change will "sweep him away".
 
-[példa] In Gábor's case, low openness gives stability, but being forced to change causes anxiety. The schema is not a flaw, it is a security-seeking style.
+[példa] For Dezső, low openness provides stability, but under the pressure of change it causes anxiety. The style is not a flaw but a way of seeking safety.
 
 His son says once:
 
@@ -223,7 +241,7 @@ His son says once:
 > "And if it doesn't work?"
 > "Then you go back to the old one, but at least you know why."
 
-Gábor tries it one afternoon. By evening he concludes: "Two steps instead of three, but the search is awkward." The next day he asks a colleague to show him the search. Later he says: "I don't like it, but I've learned it."
+Dezső tries it one afternoon. By evening he concludes: "Two steps instead of three, but the search is awkward." The next day he asks a colleague to show him the search. Later he says: "I don't like it, but I've learned it."
 
 What is worth noticing? The small, time-limited experiment lowered the stakes. The sentence "you can go back" gave security. The practical argument (two steps instead of three) was the turning point.
 
@@ -247,7 +265,7 @@ What is worth noticing? The solution was not for Dóra to be less open, but to f
 
 [kérdés] Where can you find an environment in which your deepest interest is natural?
 
-**What do the three stories show together?** Petra found structure for high openness, Gábor small experiments for low openness, Dóra an environment that fits high openness. For none of them was the solution to change the trait, but to adjust the environment and the behavior.
+**What do the three stories show together?** Petra found structure for high openness, Dezső small experiments for low openness, Dóra an environment that fits high openness. For none of them was the solution to change the trait, but to adjust the environment and the behavior.
 
 ## Communication examples
 
