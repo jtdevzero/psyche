@@ -5,7 +5,7 @@ instrument: bpns
 tier: B
 status: mintafejezet
 review: nincs
-sources: [pietrek2022, ferrand2021, heissel2023, jozefacka2026, szulawski2021]
+sources: [chen2015, pietrek2022, ferrand2021, heissel2023, jozefacka2026, szulawski2021]
 related: [bpns.RS, bpns.AF, bpns.CF, kotodes.anx, kotodes.avo, ecr.anx, ecr.avd, ysq.ed, ysq.si, ysq.su, smi.vuln, smi.detached]
 updated: 2026-12-15
 ---
@@ -24,15 +24,15 @@ updated: 2026-12-15
 
 A négy állítás mind fájdalmas társas tapasztalatot ír le. Az első a kirekesztést, a második a mások hidegségét, a harmadik a megkedveltség hiányát, a negyedik a mélység hiányát. Nincs fordított tétel; minél magasabb a válaszod, annál erősebb a frusztráció élménye.
 
-A skála az érzett kapcsolati fájdalmat méri, nem azt, hogy valóban kirekesztenek-e. Az érzés lehet pontos, de lehet torzított is: aki sokat kapott bántást, könnyebben olvas hidegséget a semleges viselkedésbe. Ezt a skála nem tudja szétválasztani, és mi sem.
+A skála az érzett kapcsolati fájdalmat méri, nem azt, hogy valóban kirekesztenek-e. Az érzés lehet pontos, de lehet torzított is. Előfordulhat, hogy aki korábban sokat kapott bántást, könnyebben olvas hidegséget a semleges viselkedésbe; ez lehetséges magyarázat, nem mért eredmény. Ezt a skála nem tudja szétválasztani, és mi sem.
 
-Ennyi tételből nem lehet finom képet kapni: egy friss vita vagy egy nehéz hét is feltolhatja az értéket. Az alacsony–közepes–magas felosztás saját megállapodásunk. A magyar változat validációját nem találtam. Az eredeti skála lengyel munkahelyi változatának vizsgálata (Szulawski és mtsai, 2021) hat dimenziót talált, de ez nem a magyar kérdőívről szól.
+Ennyi tételből nem lehet finom képet kapni: egy friss vita vagy egy nehéz hét is feltolhatja az értéket. Az alacsony–közepes–magas felosztás saját megállapodásunk. A helyi fordítás nem validált. Az eredeti skála lengyel munkahelyi változatának vizsgálata (Szulawski és mtsai, 2021) hat dimenziót talált, de ez nem a magyar kérdőívről szól.
 
 ## Hogyan működik {d}
 
-A kirekesztettség élménye gyorsan megy végig a rendszeren. A fájdalom jelzi, hogy a kapcsolat veszélyben lehet, és ezért a figyelmed a jelekre (nem reagált, késve válaszolt, elfelejtett meghívni) élesedik. Ez néha jogos, de sokszor kétértelmű jeleket is fenyegetésnek olvas.
+[modell] A kirekesztettség élménye gyorsan végigmehet a rendszeren. A fájdalom jelezheti, hogy a kapcsolat veszélyben lehet, és ezért a figyelmed a jelekre (nem reagált, késve válaszolt, elfelejtett meghívni) élesedhet. Ez néha jogos, de előfordul, hogy kétértelmű jeleket is fenyegetésnek olvasol.
 
-A válaszok három irányba mehetnek. Visszahúzódás: kevesebbet kezdeményezel, hogy ne kaphass elutasítást. Alkalmazkodás: többet teszel, hogy megtartsanak. Támadás vagy sértődés: kemény leszel, vagy leszámolsz a másikkal. Mindhárom érthető, de a visszahúzódás és az alkalmazkodás gyakran épp a mélység hiányát tartja fenn.
+[modell] A válaszok három irányba mehetnek. Visszahúzódás: kevesebbet kezdeményezel, hogy ne kaphass elutasítást. Alkalmazkodás: többet teszel, hogy megtartsanak. Támadás vagy sértődés: kemény leszel, vagy leszámolsz a másikkal. Mindhárom érthető, de a visszahúzódás és az alkalmazkodás gyakran épp a mélység hiányát tarthatja fenn.
 
 [kutatás] Egy 2022-es összehasonlításban (Pietrek és mtsai) a major depresszióval diagnosztizált 115 felnőtt mindhárom szükséglet frusztrációját magasabbnak, a kielégülését alacsonyabbnak mondta, mint a 201 fős, nem depressziós csoport. A kapcsolódásnál és a kompetenciánál a két csoport közti rés a frusztrációs oldalon bizonyult nagyobbnak.
 
@@ -72,11 +72,11 @@ Egy másik gyakori konfliktus a sérülékenység és a védelem között feszü
 - „Ez az egész csak felszínes.”
 - „Ha eltűnnék, észre sem vennék.”
 
-Az utolsó típusú gondolatot érdemes komolyan venni: ha gyakran visszatér, szólj valakinek.
+Az utolsó típusú gondolatot érdemes komolyan venni: ha gyakran visszatér, szólj valakinek, akiben megbízol. Ha a „jobb lenne, ha nem lennék” irányába megy, vagy önbántásra gondolsz, még ma kérj támaszt, akár a 116-123-on, közvetlen veszélyben a 112-n.
 
 ## Aktiváló helyzetek és fenntartó körök
 
-[modell] Aktivál a csoportos események, a válasz nélküli üzenet, a kiszorítás jele (kihagyott meghívó), a távolságtartó hang és a közösségi médiában mások kapcsolatainak látványa. A fenntartó kör: kirekesztettnek érzed magad, visszahúzódsz, kevesebbet látnak belőled, ezért kevesebb a közös élmény, és ez igazolja az eredeti gondolatot.
+[modell] Aktiválnak a csoportos események, a válasz nélküli üzenet, a kiszorítás jele (kihagyott meghívó), a távolságtartó hang és a közösségi médiában mások kapcsolatainak látványa. A fenntartó kör: kirekesztettnek érzed magad, visszahúzódsz, kevesebbet látnak belőled, ezért kevesebb a közös élmény, és ez igazolja az eredeti gondolatot.
 
 ## Életterületek
 
@@ -106,6 +106,8 @@ Az utolsó típusú gondolatot érdemes komolyan venni: ha gyakran visszatér, s
 
 **Frusztráció és magány.** A magány a hiány érzése; a frusztráció aktívabb: kirekesztést vagy hidegséget észlelsz. Józefacka és mtsai (2026) szerint a magány leginkább a „Need Unfulfillment” profillal (alacsony kielégülés és magas frusztráció együtt) függött össze.
 
+**Kielégülés és frusztráció együtt.** A kapcsolódás-kielégülés (bpns.RS) és a kapcsolódás-frusztráció (bpns.RF) két külön skála; Józefacka és mtsai (2026) adatai szerint a kielégülés és a frusztráció egymástól független dimenzió. Négy mintázat képzelhető el. Magas kielégülés, alacsony frusztráció: meleg, biztonságos kapcsolatok. Alacsony kielégülés, alacsony frusztráció: kevés kapcsolat, de nem fáj; ez lehet választott visszahúzódás is. Magas kielégülés és magas frusztráció: van melegség, de egy közegben kirekesztettnek érzed magad, mint Benedek vagy Gábor. Alacsony kielégülés és magas frusztráció: kevés a jó kapcsolat, és a meglévők is fájnak; ez a leginkább megterhelő változat. A két skála együtt olvasva többet mond, mint külön-külön.
+
 **Frusztráció és kielégületlenség.** Az alacsony kielégülés és a magas frusztráció nem ugyanaz. Ugyanezen vizsgálatban külön mintázat volt az, amelyben a kapcsolódás-frusztráció emelkedett, miközben a kompetencia és az autonómia kielégülése közepes maradt.
 
 **Frusztráció és társas szorongás.** Az egyik előre fél a megítéléstől, a másik már átélt kirekesztettséget jelez; a kettő együtt is járhat.
@@ -132,7 +134,7 @@ Benedek, Kata és Gábor kitalált szereplők. Azt szemléltetik, hogy a kapcsol
 
 Benedek két éve dolgozik távmunkában. A csapat nagyszerű szakemberekből áll, de a beszélgetések főleg feladatokról szólnak. Amikor kiderül, hogy a többiek személyesen találkoztak egy hétvégén, Benedek nem kapott meghívót. Azt mondja magának, hogy ez természetes, hiszen ő a legújabb, de egész héten ez jár a fejében.
 
-[példa] A skálán a „felszínes kapcsolatok” és a „nem kedvelnek” tételt jelöli magasra.
+[példa] A skálán a „felszínes kapcsolatok” és a „nem kedvelnek” tételeket jelöli magasra.
 
 A csapatvezető később megkérdezi:
 
@@ -148,6 +150,8 @@ Mire érdemes figyelni: a kirekesztettség részben valós szervezési hiány vo
 Kata év közben került új osztályba. A csoportok kialakultak, és az első hetekben egyedül ebédel. Otthon azt mondja, hogy minden rendben, mert nem akarja, hogy a szülei aggódjanak. Esténként a közösségi médiában látja, hogy az osztály mit csinál.
 
 [példa] A kirekesztés-tétel nála magas, a többi közepes.
+
+Kata mondata, hogy „nem bántanak”, fontos, de nem biztos, hogy a teljes kép. A kirekesztés lehet finom (kihagyás, gúny, a háta mögötti beszéd), és az online térben is megtörténhet. Ha valakit tartósan és szándékosan kizárnak, gúnyolnak vagy zaklatnak, az nem az ő hibája. Ilyenkor érdemes az iskolapszichológushoz, az osztályfőnökhöz vagy a szüleihez fordulni, és ha nincs kihez, a 116-123 is felhívható. Katánál a zaklatást érdemes kizárni, mielőtt azt gondolnánk, hogy csak az új közeg okozza a magányt.
 
 Az osztályfőnöknél így fogalmaz:
 
@@ -223,6 +227,6 @@ A kirekesztettség fájó, de nem megváltoztathatatlan. Ha hetek óta egyedül 
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Források: három vizsgálat a szükségletfrusztráció és a lehangoltság viszonyáról (Pietrek és mtsai, 2022; Ferrand és Martinent, 2021; Heissel és mtsai, 2023), egy a profilokról és a magányról (Józefacka és mtsai, 2026), egy a munkahelyi változat lengyel adaptációjáról (Szulawski és mtsai, 2021). A skálát közreadó Chen és mtsai (2015) cikkét a PubMedben nem találtam meg.
+[kutatás] Források: három vizsgálat a szükségletfrusztráció és a lehangoltság viszonyáról (Pietrek és mtsai, 2022; Ferrand és Martinent, 2021; Heissel és mtsai, 2023), egy a profilokról és a magányról (Józefacka és mtsai, 2026), egy a munkahelyi változat lengyel adaptációjáról (Szulawski és mtsai, 2021). A skálát Chen és mtsai (2015) közölték, négy kultúrán át.
 
 Mi hiányzik még. Magyar validálás és hazai norma nincs, a fordítás helyi. A sávokat mi húztuk meg négy tétel fölé. A felhasznált adatok csoportátlagok, jórészt egy időpontból, tehát az ok és az okozat sorrendje nyitott. Diagnózist nem jelent. Ha az elszigeteltség elhúzódik, beszélj szakemberrel.

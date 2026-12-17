@@ -24,15 +24,15 @@ updated: 2026-12-15
 
 Két állítás képviseli: az egyik olyan embert ír le, akinek nagyon fontos megmutatni a képességeit, és azt szeretné, hogy az emberek csodálják, amit csinál. A másik szerint fontos, hogy nagyon sikeres legyen, és reméli, hogy az emberek elismerik az eredményeit. Hatfokú hasonlósági skálán válaszolsz. Fordított tétel nincs.
 
-A számolás: a felület a két tétel átlagából kivonja az összes válaszod átlagát, így −3 és +3 közötti centrált érték keletkezik; a nyers átlag is mentve marad. A centrálás ahhoz kell, hogy az összehasonlítás ne a válaszolási hajlamot, hanem az értékek sorrendjét mutassa. A metaanalízis szerint (Parks-Leduc és mtsai, 2015) erre az értékeknél különösen érdemes figyelni.
+A számolás: a felület a két tétel átlagából kivonja az összes válaszod átlagát, így centrált érték keletkezik, amely általában −3 és +3 közé esik; a nyers átlag is mentve marad. A centrálás ahhoz kell, hogy az összehasonlítás ne a válaszolási hajlamot, hanem az értékek sorrendjét mutassa. Parks-Leduc és mtsai (2015) metaanalízise is azt tartja ajánlottnak, hogy az értékek vizsgálatánál az egyéni skálahasználati hajlamot figyelembe vegyék.
 
-Az eredmény nem jelzi, hogy valóban sikeres vagy-e, hogy mennyit dolgozol, vagy hogy hozzád képest mi számít sikernek. A két tétel a külső elismerés felé hajlik, ezért a belső mesterségvágyat, az alkotás örömét nem mérik. A magyar változat validációját nem találtam, népességi norma nincs.
+Az eredmény nem jelzi, hogy valóban sikeres vagy-e, hogy mennyit dolgozol, vagy hogy hozzád képest mi számít sikernek. A két tétel a külső elismerés felé hajlik, ezért a belső mesterségvágyat, az alkotás örömét nem mérik. A magyar változat nem validált, népességi norma nincs.
 
 ## Hogyan működik {d}
 
 [modell] A körben a teljesítmény az önérvényesítés oldalán áll, a hatalom mellett, a hedonizmussal szomszédos, az önmeghaladással (jóindulat, univerzalizmus) szemközti oldalon. Ha egyszerre erős a kiemelkedés és a mások jólléte iránti vágy, ez belső feszültség forrása lehet: a siker és a jóindulat eltérő döntést kérhet.
 
-[kutatás] Bardi és Schwartz (2003) három vizsgálata szerint a teljesítmény értéke csak enyhén kapcsolódik az azt kifejező viselkedésekhez. A szerzők szerint ennek oka részben a normatív nyomás: a viselkedést a társas elvárások is alakítják, és elfedik az értéket.
+[kutatás] Bardi és Schwartz (2003) három vizsgálatában a teljesítmény értéke csak csekély mértékben kapcsolódott az azt kifejező viselkedésekhez (a stimuláció és a hagyomány értéke például jóval erősebben). A szerzők szerint az értékek közti különbségek részben a normatív nyomásból adódhatnak: a viselkedést a társas elvárások is alakítják, és részben elfedik az értéket.
 
 [magyarázat] Ezért előfordulhat, hogy a siker számodra fontos, mégsem látszik a tetteiden, például mert a környezet nem engedi, vagy mert a küzdelmet nem vállalod. Az érték motivációt jelent, nem eredményt.
 
@@ -42,11 +42,13 @@ Az eredmény nem jelzi, hogy valóban sikeres vagy-e, hogy mennyit dolgozol, vag
 
 Az eredet egyetlen kérdőívből nem olvasható ki, és egyszerre több szál is létezhet.
 
-[kutatás] Az értékek gyökereit tárgyaló összefoglaló (Sagiv és Schwartz, 2022) szerint a kultúra, az élethelyzet és a személyiség egyaránt számít. A teljesítmény a lelkiismeretességhez kínálkozik kapcsolónak, de a vonás és az érték nem ugyanaz (Parks-Leduc és mtsai, 2015).
+[kutatás] Az értékek tartalmát, szerkezetét, eredetét és változását kultúrákon át áttekintő összefoglaló (Sagiv és Schwartz, 2022) az értékek és a személyiségvonások kapcsolatát is tárgyalja. A teljesítmény a lelkiismeretességhez kínálkozik kapcsolónak, de a vonás és az érték nem ugyanaz (Parks-Leduc és mtsai, 2015).
 
 [modell] Lehetséges útvonal: ahol az elismerés teljesítményhez kötődött, ott a siker a szeretet jelévé válhatott. Másik: versengő iskolai vagy családi közeg. Harmadik: az a törekvés, hogy a hiányzó biztonságot vagy rangot eredménnyel pótold. Negyedik: egyszerűen élvezed a mesterségfejlődést.
 
-[kutatás] Bardi és mtsai (2014) követéses vizsgálatai szerint az értékek a választott életváltozásokhoz többnyire már induláskor illeszkednek, és csak a nagy átalakulásoknál változnak érdemben.
+[magyarázat] A teljesítmény jelentése és súlya közegenként más lehet. Az értékek szerkezete kultúrákon át hasonló mintát mutat (Sagiv és Schwartz, 2022), de hogy a mindennapokban mit nevezünk „érvényesülésnek”, az helyenként változik. Hazai környezetben az „érvényesülés” gyakran anyagi vagy biztonsági tartalmat is hordoz: sokaknál a kiemelkedés mögött az áll, hogy ne kelljen újra a szűkösséget átélni. Ez magyarázat, nem kutatási eredmény; azt érdemes magadtól megkérdezni, nálad mit takar.
+
+[kutatás] Bardi és mtsai (2014) három követéses vizsgálata (rendőrjelöltek, egyetemisták, kivándorlók) szerint az értékek a választott életváltozáshoz már a kezdetén illeszkedtek; az értékek változása akkor vált láthatóbbá, ha az átállás több életterületet érintett, például kivándorlásnál.
 
 [magyarázat] Ugyanaz a magas szám jöhet örömteli ambícióból és félelemből is, hogy értéktelen vagy, ha nem teljesítesz.
 
@@ -67,7 +69,7 @@ Gyakran a hozzáértés, az elismerés és az odatartozás vágya húzódik meg 
 
 Jellemző kiváltók: értékelés, összehasonlítás, bemutatkozási lehetőség.
 
-[modell] Megküzdési minták. *Elkerülés:* halogatod, ami kudarcot hozhat. *Behódolás:* elfogadod, hogy nem tudsz kiemelkedni, és visszavonulsz. *Túlkompenzálás:* hajszolod az eredményt, hogy a kétség ne érjen utol.
+[modell] Megküzdési minták (ez a sématerápia nyelve; itt kölcsönzött keretként szerepel, nem az értékkérdőív része). *Elkerülés:* halogatod, ami kudarcot hozhat. *Behódolás:* elfogadod, hogy nem tudsz kiemelkedni, és visszavonulsz. *Túlkompenzálás:* hajszolod az eredményt, hogy a kétség ne érjen utol.
 
 Fenntartó kör: az elismerés feszültséget old, az új mérce emel, a hajtás növeli a fáradtságot, a fáradtság rontja a teljesítményt, ami még erősebb bizonyítási vágyat kelt.
 
@@ -79,7 +81,7 @@ Fenntartó kör: az elismerés feszültséget old, az új mérce emel, a hajtás
 
 **Család.** A gyerekekre kivetített elvárás nyomást jelenthet; a mintaadás ugyanakkor motiváló lehet.
 
-**Munka.** Hajtóerő a céltudatos, mérhető környezetben; kimerítő, ha az elismerés elmarad.
+**Munka.** Hajtóerő a céltudatos, mérhető környezetben; kimerítő, ha az elismerés elmarad. Előfordulhat, hogy a nagy súlyú teljesítményérték és a kiégés együtt jár, ha a pihenésre nem marad hely, de ez nem szükségszerű, és ebből a két tételből nem derül ki. Ha tartós kimerültséget, cinizmust vagy a teljesítőképességed csökkenését észleled, jelezd háziorvosnak vagy pszichológusnak.
 
 ## Erősségek és vakfoltok
 
@@ -173,7 +175,7 @@ Semmit sem kell végigcsinálnod. Ha valamelyik növeli a nyomást, vagy önsér
 
 Írd le, mit jelentene egy cél kapcsán az „elég jó”.
 
-*Vigyázz:* ne legyen alacsonyabb, mint amit a valóság kíván.
+*Vigyázz:* a mércét ne mások elvárásából, hanem a saját helyzetedből kiindulva húzd meg.
 
 ### 2. Titkos siker
 
@@ -199,10 +201,14 @@ Mondj valakinek őszinte elismerést a munkájáért.
 
 *Vigyázz:* ne legyen versengés benne.
 
+## Mikor érdemes segítséget kérni?
+
+Ha a hajtás kimeríti az erődet, ha az önbecsülésed teljesen az eredményektől függ, vagy a kudarc gondolata elviselhetetlen, érdemes pszichológushoz fordulni. Ha az éjszakák vagy a napok elviselhetetlenné válnak, vagy önbántó gondolatod támad, a 116-123-as Lelki Elsősegély vonalon beszélhetsz valakivel, életveszélyben pedig a 112 hívható.
+
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A finomított értékelméletet Schwartz és mtsai (2012) dolgozták ki; a kényszerválasztásos mérés (Lee és mtsai, 2019) szerkezetében hasonló képet adott. Két olasz diákmintában Vecchione és Schwartz (2022) nem a teljesítmény-értéket, hanem a gondolati önirányítást és a szabálykövetést találta az osztályzatokkal összefüggőnek.
+[kutatás] A finomított értékelméletet Schwartz és mtsai (2012) dolgozták ki; a kényszerválasztásos mérés (Lee és mtsai, 2019) szerkezetében hasonló képet adott. Vecchione és Schwartz (2022) két olasz középiskolás mintában a gondolati önirányítást és a szabálykövetést vizsgálta az osztályzatok előrejelzőjeként, és ezeket találta a jegyekkel összefüggőnek; a cikk a teljesítmény-értéket nem emeli ki, ezért ebből a vizsgálatból nem derül ki, hogyan függ össze a jegyekkel.
 
 [magyarázat] Ez átlagos eredmény: egyéni útról nem mond semmit.
 
-Részletes képhez kevés a két állítás, a magyar változatot ellenőrzött validációval nem találtam, és szakmai olvasója sem volt a szövegnek. Sem a munkabírásodat, sem a vágyadat nem minősíti, és nem mondja, hogy a siker kívánatos vagy káros. Ha a hajtás kimeríti az erőd, vagy az önbecsülésed teljesen az eredményektől függ, érdemes pszichológushoz fordulni. Ha az éjszakák vagy a napok elviselhetetlenné válnak, a 116-123-as lelki segélyvonalon beszélhetsz valakivel, életveszélyben pedig a 112 hívható.
+Részletes képhez kevés a két állítás, a magyar változat nem validált, és szakmai olvasója sem volt a szövegnek. Sem a munkabírásodat, sem a vágyadat nem minősíti, és nem mondja, hogy a siker kívánatos vagy káros.

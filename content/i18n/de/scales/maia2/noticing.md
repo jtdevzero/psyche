@@ -15,7 +15,7 @@ title: Bemerken (Körperempfindungen)
 
 Hierher gehören vier Selbstauskunftsaussagen: das Bemerken des Ortes der Anspannung, das Bemerken von Unbehagen, das Bemerken angenehmer Körperteile und das Verfolgen von Veränderungen des Atems. Sie fragt nach deinem gewohnten Funktionieren in der letzten Zeit, nicht nach einem augenblicklichen Zustand.
 
-[kutatás] Die MAIA-2 ist ein Selbstauskunftsfragebogen mit acht Skalen und 37 Items, den Mehling und Kollegen an 1090 Londoner Museumsbesuchern auswerteten und dessen Achtfaktorenstruktur bestätigt wurde (Mehling et al., 2018). Das ist das internationale Messinstrument; der hier verwendete ungarische Text ist eine lokale Übersetzung, und eine Validierung der ungarischen Fassung habe ich nicht gefunden.
+[kutatás] Die MAIA-2 ist ein Selbstauskunftsfragebogen mit acht Skalen und 37 Items, den Mehling und Kollegen an 1090 Londoner Museumsbesuchern auswerteten und dessen Achtfaktorenstruktur bestätigt wurde (Mehling et al., 2018). Das ist das internationale Messinstrument; der hier verwendete ungarische Text ist eine lokale Übersetzung, und die ungarische Fassung ist nicht validiert.
 
 Was das Bemerken misst, ist die Häufigkeit des Wahrnehmens, so wie du dich selbst siehst. Es misst keine Genauigkeit: Wer meint, jedes Signal zu bemerken, kann sich irren, und wer meint, wenige zu bemerken, ebenso. Garfinkel und Kollegen trennten die tatsächliche Genauigkeit der Herzschlagwahrnehmung vom Vertrauen in die Wahrnehmung, und diese stimmen nicht überein (Garfinkel et al., 2015). Die Skala zeigt keine Krankheit, keine emotionale Störung und kein Aufmerksamkeitsdefizit an und ersetzt keine ärztliche Untersuchung.
 
@@ -41,7 +41,7 @@ Wie gut du deinen Körper heute hörst, kann sich aus mehreren Quellen speisen, 
 
 Hinter dem Bemerken steht das Bedürfnis nach innerer Orientierung: Du möchtest wissen, wo du stehst. Wenn dieses schwach ist, kann sich dein Körper nur mit lauteren Signalen melden. Wenn es stark ist, aber ohne Ruhe daneben, wird die Aufmerksamkeit leicht zu viel.
 
-Ein häufiger Widerspruch: „Ich möchte mich spüren“ und „ich habe keine Zeit für das, was ich spüren werde“. Wer viel übernimmt, bleibt oft unbewusst von seinem Körper fern, weil die Signale etwas fordern würden.
+Ein häufiger Widerspruch: „Ich möchte mich spüren“ und „ich habe keine Zeit für das, was ich spüren werde“. [modell] Wer viel übernimmt, hält bei sich möglicherweise Abstand zum Körper, weil die Signale eine Pause oder eine Veränderung fordern würden. Das ist eine mögliche Erklärung, keine Tatsache.
 
 ## Typische automatische Gedanken
 
@@ -53,7 +53,7 @@ Ein häufiger Widerspruch: „Ich möchte mich spüren“ und „ich habe keine 
 
 ## Auslösende Situationen und aufrechterhaltende Kreisläufe
 
-Das Bemerken wird schlechter bei langer Bildschirmzeit, vor einer Frist, bei Schlafmangel, im Bereitschaftsdienst, im Streit und überall, wo äußere Reize stark sind. Ein aufrechterhaltender Kreislauf: Du nimmst wenige Signale wahr, deshalb zeigt sich die Erschöpfung spät, das spät gekommene Signal ist stärker und deshalb beängstigender, und so schaust du noch weniger gern hin. In der anderen Richtung: Du nimmst viele Signale wahr, deshalb wirst du ängstlich, die Angst erzeugt neue Signale, und die Aufmerksamkeit bleibt ständig auf deinem Körper.
+[magyarázat] Das Bemerken kann schlechter werden bei langer Bildschirmzeit, vor einer Frist, bei Schlafmangel, im Bereitschaftsdienst, im Streit und überall, wo äußere Reize stark sind. Ein aufrechterhaltender Kreislauf: Du nimmst wenige Signale wahr, deshalb zeigt sich die Erschöpfung spät, das spät gekommene Signal ist stärker und deshalb beängstigender, und so schaust du noch weniger gern hin. In der anderen Richtung: Du nimmst viele Signale wahr, deshalb wirst du ängstlich, die Angst erzeugt neue Signale, und die Aufmerksamkeit bleibt ständig auf deinem Körper.
 
 ## Lebensbereiche
 
@@ -69,9 +69,11 @@ Das Bemerken wird schlechter bei langer Bildschirmzeit, vor einer Frist, bei Sch
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die Bereichsgrenzen sind lokale Vereinbarungen zur Lesehilfe; es sind keine veröffentlichten klinischen Grenzwerte, und für die ungarische Fassung gibt es keine Normdaten.
+Die Bereichsgrenzen sollen das Lesen erleichtern; es sind keine veröffentlichten klinischen Grenzwerte, und für die ungarische Fassung gibt es keine Normdaten.
 
-**Niedrig (unter 2,0).** Du bemerkst Körpersignale selten oder denkst selten an sie. Es kann sein, dass es wenige gibt, oder dass deine Aufmerksamkeit woanders ist. **Mittel (2,0–3,5).** Du nimmst sie von Zeit zu Zeit wahr, vor allem bei einem stärkeren Signal oder in einem stillen Moment. **Hoch (über 3,5).** Du verfolgst Körpersignale oft. Das ist ein Vorteil, wenn es nicht mit Sorge einhergeht; wenn doch, sieh dir das Ergebnis von Nicht-Sorgen an.
+Die App verwendet für diese Subskala fünf Bereiche (zwischen 0–1, 1–2, 2–3, 3–4, 4–5), und das Kapitel folgt ihnen.
+
+**Niedrig (unter 1).** Körpersignale erreichen dich erst, wenn sie schon sehr stark sind. Dafür kann es mehrere Gründe geben, etwa anhaltende Überlastung; das ist kein Makel, oft eine Anpassung. **Verringert (1 bis unter 2).** Manchmal bemerkst du sie, manchmal entgehen sie dir; typisch ist das Muster „ich merke zu spät, dass ich müde oder hungrig bin“. **Mittel (2 bis unter 3).** Du spürst die wichtigen Signale, feinere Nuancen können entgehen. **Gut (3 bis unter 4).** Aktive Körperaufmerksamkeit: Du bemerkst frühe Zeichen von Energie, Anspannung und Gefühl schnell. **Hoch (4–5).** Du verfolgst Körpersignale oft. Das ist ein Vorteil, wenn es nicht mit Sorge einhergeht; wenn doch, sieh dir das Ergebnis von Nicht-Sorgen an.
 
 Wenn der Mittelwert der Subskala niedrig ist, du aber regelmäßig körperliche Beschwerden hast, entscheidet nicht der Fragebogen, sondern die ärztliche Untersuchung.
 
@@ -87,7 +89,7 @@ Nach Dóras Ansicht ist mit ihrem Körper alles in Ordnung, bis die Kopfschmerze
 > „Wann hast du zuletzt nachgesehen, wie es deiner Schulter geht?“
 > „Nie. Es fällt mir nicht einmal ein.“
 
-[példa] Dóra stellt auf ihrer Uhr zwei Signaltöne ein und sieht dann mit geschlossenen Augen nach: wo es drückt, wo es nachlässt. Nach einem Monat sind die Kopfschmerzen seltener.
+[példa] Dóra stellt auf ihrer Uhr zwei Signaltöne ein und sieht dann mit geschlossenen Augen nach: wo es drückt, wo es nachlässt. Nach einem Monat hat Dóra das Gefühl, dass die Kopfschmerzen seltener sind; ob die Übung das bewirkt hat oder auch weniger Bildschirmzeit eine Rolle spielte, lässt sich nicht sagen.
 
 [kérdés] Zu welcher Tageszeit wäre es am leichtesten, einen solchen dreisekündigen „Körpercheck“ einzurichten?
 
@@ -105,7 +107,7 @@ Imre geht zum Hausarzt, der ihn zum Orthopäden schickt. Das Bemerken ist hier n
 
 ### Eszter, 34, Grundschullehrerin
 
-Eszter entgeht Körpersignalen kaum: Ihr Herzschlag, ihr Magen, ihr Hals erscheinen alle in ihrem Bewusstsein.
+Eszter kann Körpersignale kaum ausblenden: Ihr Herzschlag, ihr Magen, ihr Hals erscheinen alle in ihrem Bewusstsein.
 
 > „Als würde immer ein innerer Lautsprecher laufen.“
 > „Und was denkst du dann?“
@@ -127,6 +129,8 @@ Eszter entgeht Körpersignalen kaum: Ihr Herzschlag, ihr Magen, ihr Hals erschei
 ## Übungen
 
 Das sind kleine Experimente, keine Therapie. Wenn dich eine davon eher aufwühlt als beruhigt, leg sie beiseite.
+
+**Wichtige Vorsicht.** Die Aufmerksamkeit auf den Körper beruhigt nicht jeden. Wenn du ein Trauma erlebt hast, Panikattacken, starke Angst oder eine Essstörung hast, kann das Achten auf innere Körpersignale Unruhe, Grübeln über das Körperbild oder Erinnerungen verstärken. Wähle dann eine kürzere Variante, die auf einen äußeren Punkt gerichtet ist: Spüre, wo deine Fußsohlen den Boden berühren, oder benenne fünf Gegenstände im Raum, und kehre erst danach, wenn es sich gut anfühlt, für ein oder zwei Sekunden zu deinem Körper zurück. Wenn auch das ein schlechtes Gefühl auslöst, hör auf und sprich mit einer Fachperson, bevor du weitermachst.
 
 ### 1. Dreimal Körpercheck
 

@@ -17,7 +17,7 @@ title: Ausdauer
 
 Die Skala besteht aus drei Aussagen: „Was ich anfange, bringe ich zu Ende“, „Ich gebe nicht schnell auf, auch wenn es Hindernisse gibt“ und „Ich bin ausdauernd, auch wenn es langsam vorangeht“. Keine muss umgepolt werden; die Summe der fünfstufigen Antworten liegt zwischen 3 und 15, und die Oberfläche zeigt sie eingeordnet unter den vierundzwanzig Stärken.
 
-Die VIA-Reihe hier ist eine hauseigene Kurzfassung, nicht das offizielle Instrument; Übereinstimmung mit ihm behaupte ich nicht, und eine Validierung der ungarischen Übersetzung habe ich nicht gefunden. McGrath (2014) analysierte das lange Original an den Antworten von 458 998 Erwachsenen und stellte auch die inhaltliche Einheitlichkeit der einzelnen Skalen infrage.
+Die VIA-Reihe hier ist eine hauseigene Kurzfassung, nicht das offizielle Instrument; die Items sind lokale Zusammenstellungen und nicht validiert. McGrath (2014) analysierte das lange Original an den Antworten von 458 998 Erwachsenen und wies auch auf die Mehrdimensionalität der einzelnen Skalen hin.
 
 Was die Skala nicht verrät: warum du durchhältst oder wann es besser wäre loszulassen. Sie unterscheidet Ausdauer nicht von Sturheit, innere Leidenschaft nicht von Pflicht, und sie misst keine Leidenschaft. Die Grit-Skala von Duckworth und Quinn (2009) ist ähnlich, hat aber acht Items und zwei Faktoren; im VIA ist die Ausdauer eine davon getrennte Stärke, deshalb behandle die beiden Werte nicht als identisch.
 
@@ -27,7 +27,7 @@ Was die Skala nicht verrät: warum du durchhältst oder wann es besser wäre los
 
 [kutatás] Duckworth und Kollegen (2007) beschrieben Grit als Ausdauer und Leidenschaft für langfristige Ziele, und in mehreren Stichproben erklärte er im Durchschnitt 4 % der Varianz der Erfolgsmaße. Nach der Metaanalyse von Credé und Kollegen (2017), die 88 unabhängige Stichproben (66 807 Personen) zusammenfasst, korreliert Grit nur mäßig mit der Leistung, sehr stark mit Gewissenhaftigkeit, und nützlich scheint vor allem die Ausdauer der Anstrengung zu sein.
 
-[kutatás] Nach Jachimowicz und Kollegen (2018) erfasst die Grit-Skala eigentlich eher die Ausdauer, und das Hinzufügen von Leidenschaft sagt die Leistung voraus: In ihrer Metaanalyse von 127 Studien waren die Effekte dort größer, wo die Teilnehmenden in dem Bereich leidenschaftlicher waren.
+[kutatás] Nach Jachimowicz und Kollegen (2018) erfasst die Grit-Skala nur die Ausdauer, nicht die Leidenschaft; Ausdauer allein sagte die Leistung nicht voraus, zusammen mit erreichter Leidenschaft dagegen schon. In ihrer Metaanalyse von 127 Studien (n = 45 485) waren die Zusammenhänge dort größer, wo die Teilnehmenden in dem Bereich leidenschaftlicher waren, und auch zwei weitere Studien von ihnen fanden die Kombination von Ausdauer und Leidenschaft vorhersagekräftig.
 
 [magyarázat] Diese Studien beziehen sich auf das Grit-Konstrukt, nicht auf die VIA-Ausdauer, aber der gemeinsame Kern, die langfristige Anstrengung, gilt auch hier: Ausdauer allein ist weniger wert, wenn kein Wert dahintersteht.
 
@@ -40,6 +40,8 @@ Woher die Ausdauer bei dir kommt, lässt sich der Zahl nicht entnehmen; ihre mö
 [modell] Daneben sind mehrere Wege möglich: das Vorbild, wenn dich Erwachsene umgaben, die auch in Schwierigkeiten nicht aufgaben; ein kleines Erfolgserlebnis, das zeigte, dass sich Ausdauer auszahlt; früh Verantwortung zu übernehmen; oder aber, dass Aufgeben als Versagen oder Scham erlebt wurde und du dich deshalb nicht traust auszusteigen.
 
 [magyarázat] Der letzte Weg ist ein schattiger: Ausdauer ist manchmal keine freie Wahl, sondern die Angst, wertlos zu sein, wenn du nicht durchhältst.
+
+[magyarázat] Hinter der Ausdauer können auch familiäre oder gesellschaftliche Erwartungen stehen: „Eine Frau muss durchhalten“, „ein Mann gibt nicht auf“, „wir halten für die Kinder durch“. Eine solche Erwartung kann Ausdauer in Selbstaufopferung verwandeln und lässt wenig Raum für die Frage, was dir guttut. Ist die Lage schädlich (missbräuchliche Beziehung, anhaltendes Burnout), ist Ausdauer keine Tugend, sondern ein Risiko, und es lohnt sich, Hilfe zu suchen.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -55,7 +57,7 @@ Hinter der Ausdauer kann ein Bedürfnis nach Leistung, Anerkennung, Sicherheit s
 
 ## Auslösende Situationen und aufrechterhaltende Kreisläufe
 
-Die Ausdauer wird geprüft durch ein langes Projekt, langsame Genesung, das Plateau beim Lernen, Routinearbeit und jede Situation ohne schnelle Rückmeldung. Geschwächt wird sie durch Schlafmangel, Einsamkeit, das Fehlen eines klaren Ziels.
+Die Ausdauer wird geprüft durch ein langes Projekt, langsame Genesung, das Plateau beim Lernen, Routinearbeit und jede Situation ohne schnelle Rückmeldung. Geschwächt werden kann sie durch Schlafmangel, Einsamkeit, das Fehlen eines klaren Ziels.
 
 [modell] Bewältigungsmuster. *Vermeidung:* Du schiebst den schweren Teil auf und findest erst am Ende Kraft. *Unterwerfung:* Du ziehst alles durch und fragst nicht, ob es sich lohnt. *Überkompensation:* Du hältst auch für andere durch und wirst nervös, wenn die anderen aufgeben.
 
@@ -85,7 +87,7 @@ Aufrechterhaltender Kreislauf: Ausdauer bringt Anerkennung, die Anerkennung vers
 
 **Sturheit.** Sturheit ist Festhalten ohne Veränderung, Ausdauer ist Standhaftigkeit für ein lohnendes Ziel.
 
-**Zwanghafte Züge oder Burnout.** Wenn die Ausdauer mit Zwang und Selbstbestrafung einhergeht oder dich schon erschöpft, lohnt sich ein Gespräch mit einer Fachperson.
+**Übermäßige Selbsteinschränkung, Perfektionismus oder Burnout.** Wenn die Ausdauer mit Zwang und Selbstbestrafung einhergeht oder dich schon erschöpft, lohnt sich ein Gespräch mit einer Fachperson.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
@@ -171,6 +173,8 @@ Wähl ein langes Ziel und steck jeden Tag nur einen Zehn-Minuten-Teil hinein.
 
 Schreib neben drei deiner langen Verpflichtungen auf: warum sie wichtig ist, was sie kostet, was ich dafür geben würde.
 
+Einige Fragen können bei der Entscheidung helfen. Was gewinne ich, wenn ich weitermache, und was verliere ich? Was würde ich einer Freundin oder einem Freund in derselben Lage sagen? Gibt es in der Situation schon Erschöpfung oder Schaden (Schlaf, Beziehungen, Gesundheit)? Geht es beim „noch ein bisschen“ um die bereits investierte Zeit oder um das, was vor mir liegt? Das ist die „Sunk-Cost-Falle“: Bereits aufgewandte Zeit und Energie sind kein gutes Argument fürs Weitermachen. Schließlich: Was könnte der nächste kleine, testbare Schritt sein (ein Gespräch, eine Woche Probezeit), bevor du endgültig entscheidest?
+
 *Achte darauf:* Das Urteil sollte nicht streng sein.
 
 ### 3. Eine Pause im Plan
@@ -197,4 +201,4 @@ Denk an etwas, das du losgelassen hast, und schreib auf, was es dir gegeben und 
 
 [magyarázat] Deshalb ist Ausdauer allein nicht erstrebenswert: Auch das flexible Loslassen ist eine Stärke. Der Zusammenhang zwischen Ausdauer und Grit lässt sich nur mit Vorsicht auf die VIA-Skala übertragen.
 
-Drei Items sind für Tiefe zu wenig; eine ungarische Validierung habe ich nicht gefunden, die Bereiche sind hauseigene Grenzen, und keine Fachperson hat sie begutachtet. Wenn dich der ständige Antrieb erschöpft oder dich nichts mehr interessiert, kann eine Psychologin oder ein Psychologe helfen. In einem unerträglichen Moment kannst du die 116-123 (Ungarn; Lelki Elsősegély, seelische Erste Hilfe) wählen, bei unmittelbarer Gefahr die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+Drei Items sind für Tiefe zu wenig; eine ungarische Validierung gibt es nicht, die Bereiche sind hauseigene Grenzen, und keine Fachperson hat sie begutachtet. Wenn dich der ständige Antrieb erschöpft oder dich nichts mehr interessiert, kann eine Psychologin oder ein Psychologe helfen. In einem unerträglichen Moment kannst du die 116-123 (Ungarn; Lelki Elsősegély, seelische Erste Hilfe) wählen, bei unmittelbarer Gefahr die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).

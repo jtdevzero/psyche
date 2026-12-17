@@ -314,6 +314,14 @@ Kilenc fejezet lektori javítása és bővítése (asrs.partA, ders.total, grit.
 - Az en és de fordítások módosított szakaszait gépi fordítással igazítottam a magyar szerkezethez; 9 fejezet × 2 nyelv, a `build-index` mind a 264+264 fordítást elfogadja.
 - Mérések: 264 skála, szint-minimum 264/264, közös szöveg 7,7%. A szint: 55 / 169 / 40 skála; „kész” fejezet 0.
 
+## 10.68 – Lektori javítások (24. csomag)
+
+- Nyolc fejezet átdolgozva lektori jelentés alapján: `bpns.RF`, `fti.neg`, `imago.n56`, `maia2.noticing`, `pvq.AC`, `scs.SJ`, `tfeq.EE`, `via.perseverance`. A pontozáshoz, sávokhoz a kódban és a kérdőívfájlokhoz nem nyúltunk.
+- **Javítva:** jelöletlen ténymondatok rétegjelölővel és óvatos igékkel; a „nem találtam” típusú folyamatmondatok és a kitalált „elolvastam az absztraktot” állítás törölve; `scs.SJ` elrontott szerkezetű, ismétlő bekezdése törölve; `maia2.noticing` sávjai az alkalmazás öt sávjához igazítva (0–1, 1–2, 2–3, 3–4, 4–5); `fti.neg` sávhatárai egyértelműek (10–24 / 25–35 / 36–50); `pvq.AC` centrált érték tartománya, Jachimowicz-, Vecchione-, Bardi-, Chapman-, Fisher-, Walum-állítások az absztrakt szerint pontosítva.
+- **Források:** 35 PubMed-rekord absztraktja egybevetve a szöveggel; új forrás: `chen2015` (BPNSFS, DOI: 10.1007/s11031-014-9450-1, Crossref-rekorddal egyeztetve); `chang2026` és `rimfeld2016` felvéve a fejezetek `sources` listájába; `vukasovic2015` címkéje „Vukasović és Bratko”.
+- **Bővítés:** kapcsolódás-kielégülés és -frusztráció együtt (RF), zaklatás-jelzés Katánál (RF), kognitív és affektív empátia (neg), ötödik út és kérés-lépések (n56), óvatossági keret testfigyelemhez (noticing), kulturális jelentés és önálló „Mikor érdemes segítséget kérni?” szakasz (AC), önegyüttérzés vs. önsajnálat és segítségkérési irányok (SJ), evési roham vs. érzelmi evés és étvágytalanság (EE), „megy vagy marad” szempontok és elvárás-bekezdés (perseverance).
+- Az en/de fordítások szerkezete és a fő változtatások (gépi fordítás) követik a magyart; a kisebb szövegcsiszolások (elgépelések, óvatos igék) az en/de-ben nem mind szerepelnek.
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

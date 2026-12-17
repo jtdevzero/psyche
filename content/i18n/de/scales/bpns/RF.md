@@ -19,13 +19,13 @@ Alle vier Aussagen beschreiben eine schmerzhafte soziale Erfahrung. Die erste de
 
 Die Skala misst den gefühlten Beziehungsschmerz, nicht, ob du tatsächlich ausgeschlossen wirst. Das Gefühl kann zutreffend sein, aber auch verzerrt: Wer viel Verletzung erfahren hat, liest leichter Kälte in neutrales Verhalten hinein. Das kann die Skala nicht auseinanderhalten, und wir auch nicht.
 
-Aus so wenigen Items lässt sich kein feines Bild gewinnen: Auch ein frischer Streit oder eine schwere Woche kann den Wert hochschieben. Die Einteilung in niedrig–mittel–hoch ist unsere eigene Festlegung. Eine Validierung der ungarischen Fassung habe ich nicht gefunden. Die Untersuchung der polnischen Arbeitsplatzfassung der ursprünglichen Skala (Szulawski et al., 2021) fand sechs Dimensionen, aber das betrifft nicht den ungarischen Fragebogen.
+Aus so wenigen Items lässt sich kein feines Bild gewinnen: Auch ein frischer Streit oder eine schwere Woche kann den Wert hochschieben. Die Einteilung in niedrig–mittel–hoch ist unsere eigene Festlegung. Die lokale Übersetzung ist nicht validiert. Die Untersuchung der polnischen Arbeitsplatzfassung der ursprünglichen Skala (Szulawski et al., 2021) fand sechs Dimensionen, aber das betrifft nicht den ungarischen Fragebogen.
 
 ## Wie es funktioniert {d}
 
-Das Erleben von Ausgeschlossensein läuft schnell durch das System. Der Schmerz signalisiert, dass die Beziehung in Gefahr sein könnte, und deshalb schärft sich deine Aufmerksamkeit für Zeichen (hat nicht reagiert, spät geantwortet, vergessen, dich einzuladen). Das ist manchmal berechtigt, aber oft werden auch mehrdeutige Zeichen als Bedrohung gelesen.
+[modell] Das Erleben von Ausgeschlossensein kann schnell durch das System laufen. Der Schmerz kann signalisieren, dass die Beziehung in Gefahr sein könnte, und deshalb kann sich deine Aufmerksamkeit für Zeichen schärfen (hat nicht reagiert, spät geantwortet, vergessen, dich einzuladen). Das ist manchmal berechtigt, aber es kommt vor, dass du auch mehrdeutige Zeichen als Bedrohung liest.
 
-Die Reaktionen können in drei Richtungen gehen. Rückzug: Du ergreifst weniger die Initiative, damit du keine Ablehnung bekommen kannst. Anpassung: Du tust mehr, damit sie dich behalten. Angriff oder Gekränktsein: Du wirst hart oder rechnest mit dem anderen ab. Alle drei sind nachvollziehbar, aber Rückzug und Anpassung halten oft gerade den Mangel an Tiefe aufrecht.
+[modell] Die Reaktionen können in drei Richtungen gehen. Rückzug: Du ergreifst weniger die Initiative, damit du keine Ablehnung bekommen kannst. Anpassung: Du tust mehr, damit sie dich behalten. Angriff oder Gekränktsein: Du wirst hart oder rechnest mit dem anderen ab. Alle drei sind nachvollziehbar, aber Rückzug und Anpassung können oft gerade den Mangel an Tiefe aufrechterhalten.
 
 [kutatás] In einem Vergleich von 2022 (Pietrek et al.) gaben 115 Erwachsene mit der Diagnose einer Major Depression in allen drei Bedürfnissen höhere Frustration und niedrigere Erfüllung an als die 201-köpfige nicht depressive Gruppe. Bei Verbundenheit und Kompetenz erwies sich der Abstand zwischen den beiden Gruppen auf der Frustrationsseite als größer.
 
@@ -65,7 +65,7 @@ Ein weiterer häufiger Konflikt liegt zwischen Verletzlichkeit und Schutz: „Ic
 - „Das alles ist nur oberflächlich.“
 - „Wenn ich verschwände, würden sie es nicht einmal merken.“
 
-Den Gedanken der letzten Art solltest du ernst nehmen: Wenn er oft wiederkehrt, sag es jemandem.
+Den Gedanken der letzten Art solltest du ernst nehmen: Wenn er oft wiederkehrt, sag es jemandem, dem du vertraust. Wenn er in Richtung „es wäre besser, wenn ich nicht da wäre“ geht oder du daran denkst, dir etwas anzutun, such dir noch heute Unterstützung: Die ungarische Telefonseelsorge Lelki Elsősegély, 116-123, ist jederzeit erreichbar, in unmittelbarer Gefahr ruf die 112.
 
 ## Auslösende Situationen und aufrechterhaltende Kreisläufe
 
@@ -98,6 +98,8 @@ Den Gedanken der letzten Art solltest du ernst nehmen: Wenn er oft wiederkehrt, 
 ## Abgrenzung
 
 **Frustration und Einsamkeit.** Einsamkeit ist das Gefühl von Mangel; Frustration ist aktiver: Du nimmst Ausschluss oder Kälte wahr. Nach Józefacka et al. (2026) hing Einsamkeit am stärksten mit dem Profil „Need Unfulfillment“ (niedrige Erfüllung und hohe Frustration zusammen) zusammen.
+
+**Erfüllung und Frustration zusammen.** Die Verbundenheits-Erfüllung (bpns.RS) und die Verbundenheits-Frustration (bpns.RF) sind zwei getrennte Skalen; nach Józefacka et al. (2026) sind Erfüllung und Frustration voneinander unabhängige Dimensionen. Vier Muster sind denkbar. Hohe Erfüllung, niedrige Frustration: warme, sichere Beziehungen. Niedrige Erfüllung, niedrige Frustration: wenige Beziehungen, aber es tut nicht weh; das kann auch ein gewählter Rückzug sein. Hohe Erfüllung und hohe Frustration: Es gibt Wärme, aber in einem Umfeld fühlst du dich ausgeschlossen, wie Benedek oder Gábor. Niedrige Erfüllung und hohe Frustration: wenige gute Beziehungen, und auch die vorhandenen schmerzen; das ist die belastendste Variante. Zusammen gelesen sagen die beiden Skalen mehr als jede für sich.
 
 **Frustration und fehlende Erfüllung.** Niedrige Erfüllung und hohe Frustration sind nicht dasselbe. In derselben Untersuchung gab es ein eigenes Muster, in dem die Verbundenheits-Frustration erhöht war, während die Erfüllung von Kompetenz und Autonomie mittel blieb.
 
@@ -141,6 +143,8 @@ Worauf du achten kannst: Der Ausschluss war teils ein echtes organisatorisches V
 Kata kam mitten im Schuljahr in eine neue Klasse. Die Gruppen hatten sich gebildet, und in den ersten Wochen isst sie allein zu Mittag. Zu Hause sagt sie, es sei alles in Ordnung, weil sie nicht will, dass sich ihre Eltern Sorgen machen. Abends sieht sie in den sozialen Medien, was die Klasse macht.
 
 [példa] Bei ihr ist das Ausschluss-Item hoch, die anderen sind mittel.
+
+Katas Satz, dass sie „nicht gemobbt“ werde, ist wichtig, aber vielleicht nicht das ganze Bild. Ausschluss kann subtil sein (Auslassen, Spott, Reden hinter dem Rücken), und er kann auch online geschehen. Wenn jemand dauerhaft und absichtlich ausgeschlossen, verspottet oder schikaniert wird, ist das nicht seine Schuld. Dann lohnt es sich, sich an die Schulpsychologin, die Klassenlehrerin oder die Eltern zu wenden, und wenn niemand da ist, kann auch die Telefonseelsorge Lelki Elsősegély unter 116-123 angerufen werden. Bei Kata lohnt es sich, Schikane auszuschließen, bevor man annimmt, dass allein die neue Umgebung die Einsamkeit verursacht.
 
 Bei der Klassenlehrerin drückt sie es so aus:
 
@@ -216,6 +220,6 @@ Ausgeschlossensein tut weh, ist aber nicht unveränderlich. Wenn du dich seit Wo
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Quellen: drei Untersuchungen zum Verhältnis von Bedürfnisfrustration und gedrückter Stimmung (Pietrek et al., 2022; Ferrand und Martinent, 2021; Heissel et al., 2023), eine zu Profilen und Einsamkeit (Józefacka et al., 2026), eine zur polnischen Adaptation der Arbeitsplatzfassung (Szulawski et al., 2021). Den Artikel von Chen et al. (2015), der die Skala veröffentlichte, habe ich in PubMed nicht gefunden.
+[kutatás] Quellen: drei Untersuchungen zum Verhältnis von Bedürfnisfrustration und gedrückter Stimmung (Pietrek et al., 2022; Ferrand und Martinent, 2021; Heissel et al., 2023), eine zu Profilen und Einsamkeit (Józefacka et al., 2026), eine zur polnischen Adaptation der Arbeitsplatzfassung (Szulawski et al., 2021). Die Skala wurde von Chen et al. (2015) über vier Kulturen hinweg veröffentlicht.
 
 Was noch fehlt. Eine ungarische Validierung und heimische Normen gibt es nicht, die Übersetzung ist lokal. Die Bereiche haben wir über vier Items gezogen. Die verwendeten Daten sind Gruppenmittelwerte, zum großen Teil von einem Zeitpunkt, die Reihenfolge von Ursache und Wirkung ist also offen. Es bedeutet keine Diagnose. Wenn sich die Isolation hinzieht, sprich mit einer Fachperson.
