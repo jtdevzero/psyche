@@ -19,6 +19,8 @@ The questionnaire consists of twenty-eight statements, each beginning: "Some peo
 
 The questionnaire comes from the 1986 development by Bernstein and Putnam: the scale showed good reliability, and the scores differed between healthy adults and various clinical groups. The DES-II has been used in many languages since then, and in a sample of 320 Italians (people living in prison and in the community), Saggino and colleagues found, with a Rasch model, three items that fitted very poorly; after removing them, the 25-item version measured well and was reliable and even in measurement terms. In the survey, respondents tended to choose the lower categories. According to the meta-analysis by Lyssenko and colleagues covering 216 studies and 15,219 people, the highest DES averages appeared in dissociative disorders (above 35), in PTSD, borderline personality disorder and conversion disorder (above 25), in most other mental disorders they were also above 15, and in bipolar disorder 14.8.
 
+If you often answered yes to items 25–26 (traces of acts you do not remember: notes, evidence) or item 27 (inner voices telling you what to do), it is worth talking to a professional soon. This is no reason for alarm: there are many possible causes, and a conversation helps work out which one applies to you.
+
 From the twenty-eight items it cannot be seen what lies behind your experiences, nor whether they bother you: pleasant absorption and a lapse that signals trouble both add points. The scale does not measure trauma, gives no diagnosis, and does not separate lapses of bodily origin (sleep disorder, epilepsy, substance effects) from those of psychological origin. Our text is an in-house translation, and its Hungarian validation is not known.
 
 ## How it works {d}
@@ -102,6 +104,8 @@ The cycle is typically kept going by the confusion and shame after a lapse: if y
 **Anxiety, low mood.** They often go together with detachment; if lasting anxiety or dejection stands behind them, the assessment is a matter for a professional.
 
 **Physical causes.** Sleep disorders, migraine, epilepsy, certain medications and substances can all cause lapses. If the phenomenon is new, unexpected or intensifying, a medical examination is needed.
+
+**Panic, traumatic memories, sleep loss, substances and focal epilepsy.** In a panic attack, detachment comes together with intense fear and usually fades within minutes. When a traumatic memory is recalled, a flashback is a reliving of the past in the present, not simple absorption. With sleep deprivation, the lapses grow with the lack of sleep and disappear when rested. With substances, the episode is tied to the substance taken. Focal epilepsy can appear as brief, sudden, stereotyped lapses, often with odd movements or mouth movements, and only a medical examination (for example an EEG) can clarify it.
 
 **Difficulty with emotion regulation.** The DERS asks how you handle your feelings. The DES asks how attention and memory are interrupted. The two can also occur together.
 

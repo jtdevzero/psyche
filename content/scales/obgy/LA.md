@@ -5,7 +5,7 @@ instrument: obgy
 tier: B
 status: mintafejezet
 review: nincs
-sources: [mak2019, fredrick2020, patzak2017]
+sources: [mak2019, fredrick2020, patzak2017, bernard2018]
 related: [obgy.KI, obgy.HI, obgy.total, ysq.us, ysq.as, bf.E, scs.IS, scs.CH]
 updated: 2026-12-15
 ---
@@ -16,25 +16,32 @@ updated: 2026-12-15
 
 [modell] Az obgy.LA azt kérdezi, mennyire viseled el, ha rád irányul a figyelem vagy az elismerés: el tudod-e fogadni a dicséretet, ki tudod-e mondani, miben vagy jó, és a sikereidet magadnak is tulajdonítod-e. A skála nem a hiúságot méri, hanem azt, hogy a láthatóság mennyire kényelmetlen.
 
-[magyarázat] Sokan úgy tanulták, hogy a szerénység erény, és a dicséret elfogadása önhittség. A kényelmetlenség viszont akkor kezd problémássá válni, ha a saját érdemed rendszeresen eltűnik a történetedből.
+[magyarázat] Egyes környezetekben az a hallgatólagos szabály, hogy a szerénység erény, és a dicséret elfogadása önhittség; ez kultúrától és családtól függ. A kényelmetlenség viszont akkor kezd problémássá válni, ha a saját érdemed rendszeresen eltűnik a történetedből.
 
 [kérdés] Mit szoktál mondani, amikor valaki megdicsér, és mit szeretnél mondani helyette?
 
 ## Mit mér a skála, és mit nem {d}
 
-A „Láthatóság, elismerés” az obgy ötödik, utolsó területe, saját fejlesztésű, négy tétellel. Két egyenes tétel: „Egy dicséretet el tudok fogadni anélkül, hogy lekicsinyelném”, és „Ki tudom mondani, miben vagyok jó, anélkül, hogy kínosnak érezném”. Két fordított: „Kényelmetlen, ha rám irányul a figyelem, ezért inkább háttérben maradok”, és „Úgy érzem, a sikereim inkább a szerencsén múltak, mint rajtam”. A válaszok 1 (egyáltalán nem igaz rám) és 5 (teljesen igaz rám) közt mozognak; a terület pontszáma a megfordított átlag.
+A „Láthatóság, elismerés” az obgy ötödik, utolsó területe, saját fejlesztésű, négy tétellel. Két egyenes tétel: „Egy dicséretet el tudok fogadni anélkül, hogy lekicsinyelném”, és „Ki tudom mondani, miben vagyok jó, anélkül, hogy kínosnak érezném”. Két fordított: „Kényelmetlen, ha rám irányul a figyelem, ezért inkább háttérben maradok”, és „Úgy érzem, a sikereim inkább a szerencsén múltak, mint rajtam”. A válaszok 1 (egyáltalán nem igaz rám) és 5 (teljesen igaz rám) közt mozognak; a terület pontszáma a megfordítás utáni átlag.
 
-A négy tétel három különböző dolgot ér: a dicséret elfogadását, a nyilvános figyelem elviselését, és a siker tulajdonítását. Ezek összefügghetnek, de nem azonosak: valaki szívesen áll színpadra, mégis a szerencsének tulajdonítja a sikert. Ez az átlag elfedheti az ilyen eltéréseket. A kérdőív nem validált, normaadata nincs, és a magyar változat validációját nem találtam; egy tétel 0,25 ponttal mozdítja az átlagot.
+A négy tétel és a három szempont megfeleltetése:
 
-Az „impostor jelenséget” nem méri, arra külön, vizsgált kérdőívek léteznek. Nem mutatja meg, hogy valóban jó vagy-e abban, amiért elismernek, és azt sem, hogy a háttérbe húzódás a te döntésed vagy kényszer. A sávhatárok (kb. 2,8 és 3,8) helyi megállapodások.
+- Dicséret elfogadása (1. tétel): a dicséret elfogadása.
+- Háttérben maradás, fordított (2. tétel): a nyilvános figyelem elviselése.
+- Miben vagyok jó (3. tétel): a dicséret elfogadása és a saját érdem kimondása.
+- Szerencse, fordított (4. tétel): a siker tulajdonítása.
+
+A négy tétel három különböző dolgot ér: a dicséret elfogadását, a nyilvános figyelem elviselését, és a siker tulajdonítását. Ezek összefügghetnek, de nem azonosak: valaki szívesen áll színpadra, mégis a szerencsének tulajdonítja a sikert. Ez az átlag elfedheti az ilyen eltéréseket. A kérdőív a kurzushoz készült, nem validált, normaadata nincs, és a magyar változat validációját nem találtam. Mivel négy tételből áll, egy tételen egy pontnyi válaszváltozás 0,25 ponttal mozdítja az átlagot.
+
+Az „impostor jelenséget” nem méri, arra külön, vizsgált kérdőívek léteznek. A dicséret elhárítása és a sikernek a szerencsének tulajdonítása viszont az impostor-élményhez közel álló minta, ezért a fejezet az impostor-kutatásokra mint szomszédos területre hivatkozik, nem erre a négy tételre készült eredményként. Nem mutatja meg, hogy valóban jó vagy-e abban, amiért elismernek, és azt sem, hogy a háttérbe húzódás a te döntésed vagy kényszer. A sávhatárok (2,8 és 3,8) helyi megállapodások.
 
 ## Hogyan működik {d}
 
-[modell] A láthatóság három helyen akadhat el. A dicséretnél a „lekicsinylés” automatikus védekezés: ha elhárítod, nem kell megfelelned a következő várakozásnak. A figyelemnél a háttérben maradás csökkenti a megítélés kockázatát. A tulajdonításnál a siker külső okra (szerencse, mások) vetítése megvéd attól, hogy a következő kudarc „lelepleződéssé” váljon.
+[modell] A láthatóság három helyen akadhat el. A dicséretnél a „lekicsinylés” automatikus védekezés: ha elhárítod, nem kell megfelelned a következő várakozásnak. A figyelemnél a háttérben maradás csökkenti a megítélés kockázatát. A tulajdonításnál a siker külső okra (szerencse, mások) vetítése megvéd attól, hogy a következő kudarc „lelepleződéssé” váljon; ez az impostor-élményhez hasonló gondolkodás, amelyet itt csak rokon mintaként említünk.
 
 A kör ilyen: siker vagy elismerés érkezik, belső feszültség jelentkezik, a lekicsinylés vagy visszahúzódás megkönnyebbülést ad, de a siker nem válik belső bizonyítékká a képességedről. Így a következő alkalommal ugyanaz a bizonytalanság tér vissza.
 
-[kutatás] Fredrick és Luebbe 2020-as szisztematikus áttekintése 33 vizsgálatot összegzett a pozitív megítéléstől való félelemről (FPE). Azt találták, hogy ez a szorongás elkülönül a negatív megítéléstől való félelemtől, összefügg a szociális szorongás tüneteivel, és a negatív megítéléstől való félelmet is figyelembe véve is külön hozzájárul azokhoz.
+[kutatás] Fredrick és Luebbe 2020-as szisztematikus áttekintése 33 vizsgálatot összegzett a pozitív megítéléstől való félelemről (FPE). Azt találták, hogy ez a szorongás elkülönül a negatív megítéléstől való félelemtől, összefügg a szociális szorongás tüneteivel, és a negatív megítéléstől való félelmet figyelembe véve is összefügg a szociális szorongás tüneteivel.
 
 [magyarázat] Ez a lelet szociális szorongásról szól, és ennek a skálának a négy tétele nem azonos az FPE-kérdőívekkel. Annyit mégis jelez, hogy a dicséret és a figyelem sokaknál nem egyszerű öröm, hanem feszültség forrása is lehet.
 
@@ -42,9 +49,11 @@ A kör ilyen: siker vagy elismerés érkezik, belső feszültség jelentkezik, a
 
 Az sem látszik a számból, hogy nálad miért lett kínos a figyelem. Négy találgatás; keveredhetnek, vagy mind tévedhet.
 
-[modell] Az első a szerénység-norma: ha a környezetedben a „felvágás” rossz hír volt, a dicséret elfogadása kínossá válhatott. A második a feltételes elismerés: aki azt tanulta, hogy a dicsérethez teljesítmény kell, a dicséretben újabb mércét hallhat. A harmadik a korábbi kellemetlen figyelem: a gúny vagy a kiemelés utáni megszégyenülés a láthatóságot veszéllyel kötheti össze. A negyedik a környezeti különbség: ha másoktól eltérő csoportba tartozol (például eltérő háttér, nem vagy életkor miatt), a figyelem többet jelenthet.
+[modell] Az első a szerénység-norma: ha a környezetedben a „felvágás” rossz hír volt, a dicséret elfogadása kínossá válhatott. A második a feltételes elismerés: aki azt tanulta, hogy a dicsérethez teljesítmény kell, a dicséretben újabb mércét hallhat. A harmadik a korábbi kellemetlen figyelem: a gúny vagy a kiemelés utáni megszégyenülés a láthatóságot veszéllyel kötheti össze. A negyedik a környezeti különbség: ha másoktól eltérő csoportba tartozol (például eltérő háttér, nemi hovatartozás vagy életkor miatt), a figyelem többet jelenthet: a kiemelkedés kockázatosabbnak érződhet, ha könnyebben „kilógsz”, vagy ha tapasztaltál már hátrányos megkülönböztetést.
 
 [kutatás] Patzak és munkatársai 2017-ben 459, magas teljesítményű elsőéves egyetemistát kérdeztek online (315 nő). A magasabb impostor-jelenség pontszám alacsonyabb önegyüttérzéssel járt együtt, és az önegyüttérzés közvetítette a nemi szerepek és az impostor-élmény kapcsolatát. [magyarázat] Ez keresztmetszeti vizsgálat, ezért oksági állítás nem tehető, és egyetemistákról szól.
+
+[kutatás] Bernard és munkatársai 157 afroamerikai egyetemistát kérdeztek két időpontban. A vizsgálat szerint a faji alapú megkülönböztetés tapasztalata magasabb későbbi impostor-szintet jósolt. [magyarázat] Ez egy amerikai, egyetemista minta, és az impostor-élményre vonatkozik, nem erre a skálára; azt mutatja, hogy a kisebbségi helyzet és a hátrányos megkülönböztetés a figyelem és az elismerés megélését is alakíthatja. Magyar viszonyokra ez nem vihető át egy az egyben.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -75,7 +84,7 @@ Tipikus kiváltók: nyilvános dicséret, értékelési beszélgetés, szereplé
 
 ## Erősségek és vakfoltok
 
-*Erősségek.* Aki nehezen fogadja el a dicséretet, gyakran szerény, a csapatot is látja, és jó társ. Ezek valódi értékek.
+*Erősségek.* [magyarázat] Aki nehezen fogadja el a dicséretet, lehet, hogy szerény, a csapatot is látja, és jó társ. Ez nem szabály, de ha így van, ezek valódi értékek.
 
 *Vakfoltok.* A szerénység átcsúszhat a saját érdem tagadásába. A kimondatlan teljesítményt mások nem látják, és az elismerés elmaradhat.
 
@@ -93,11 +102,11 @@ Tipikus kiváltók: nyilvános dicséret, értékelési beszélgetés, szereplé
 
 A 2,8 és 3,8 körüli vágópontok csak az appon belül érvényes beosztások, kutatási háttér nélkül.
 
-**Alacsony (2,8 alatt).** A láthatóság és az elismerés ma kényelmetlen, és a sikereidet gyakran másnak tulajdonítod. Ez nem tévedés vagy hiba, hanem egy védekező szokás, amely lazítható.
+**Alacsony (2,8 vagy kevesebb).** A láthatóság és az elismerés ma kényelmetlen, és a sikereidet gyakran másnak tulajdonítod. Ez nem tévedés vagy hiba, hanem egy védekező szokás, amely lazítható.
 
-**Közepes (2,8–3,8).** Bizonyos embereknél és helyzetekben elfogadod az elismerést, máskor nem. Nézd meg, kinél és hol nehezebb.
+**Közepes (2,8 fölött, 3,8 alatt).** Bizonyos embereknél és helyzetekben elfogadod az elismerést, máskor nem. Nézd meg, kinél és hol nehezebb.
 
-**Magas (3,8 fölött).** Többnyire el tudod fogadni a dicséretet, és ki tudod mondani, miben vagy jó. Ilyenkor is előfordulhat, hogy bizonyos közegben mégis visszahúzódsz.
+**Magas (3,8 vagy több).** Többnyire el tudod fogadni a dicséretet, és ki tudod mondani, miben vagy jó. Ilyenkor is előfordulhat, hogy bizonyos közegben mégis visszahúzódsz. A másik véglet az önpromóció: a magas szám sem azt jelenti, hogy mindig pontosan látod a saját részed. Kérj valódi visszajelzést olyanoktól, akik látják a munkádat. Az obgy.KI és az obgy.HI területekkel együtt érdemes olvasni: a kitartás és a hatékonyság érzése mellett a láthatóság az, ahol mások is látják az eredményedet.
 
 ## Esetek
 
@@ -107,7 +116,7 @@ Noémi, Gábor és Vera képzeletbeli emberek. Három jelenet a látszódás neh
 
 Noémit konferencia-előadásra hívják. Elfogadja, de előtte hetekig azon gondolkodik, hogyan mondjon le.
 
-[példa] Itt a figyelem nem a témára irányul, hanem a megítélés kockázatát hozza magával.
+[példa] Itt a figyelem nem a témára irányul, hanem a megítélés kockázatát hozza magával. Ez az impostor-élménnyel rokon minta, a skála viszont nem azt méri.
 
 A témavezetője kérdezi:
 
@@ -117,7 +126,7 @@ A témavezetője kérdezi:
 
 Noémi megtartja az előadást, és utána két kérdést kap, amelyekre tud válaszolni.
 
-Megfigyelés: A félelem tárgya a lelepleződés, nem az előadás.
+Mi látszik ebből? A félelem tárgya a lelepleződés, nem az előadás.
 
 [kérdés] Mit veszítenél, ha a szerepléstől való félelem nem döntene helyetted?
 
@@ -135,13 +144,13 @@ A felesége este rákérdez:
 
 Gábor legközelebb két mondatban megnevezi a csapat és a saját részét.
 
-Amit érdemes észrevenni: a „mi” és az „én” egymás mellett is kimondható.
+Mi látszik ebből? A „mi” és az „én” egymás mellett is kimondható.
 
 [kérdés] Milyen részed szokott kimaradni, amikor a sikert elmeséled?
 
 ### Vera, 24 éves, junior fejlesztő
 
-Vera egy javítása kiváló eredményt hoz. Úgy érzi, a siker a szerencséé: „csak jó helyen voltam jó időben”.
+Vera egyik hibajavítása kiváló eredményt hoz a csapatnak. Úgy érzi, a siker a szerencséé: „csak jó helyen voltam jó időben”.
 
 [példa] A siker külső okra vetítése megvédi a lelepleződéstől, de megfosztja a bizonyítéktól.
 
@@ -153,7 +162,7 @@ Egy mentor azt kérdezi:
 
 Vera felír egy listát a módszerről.
 
-Megfigyelés: A „hogyan csináltam” kérdés segít a szerencse és a készség szétválasztásában.
+Mi látszik ebből? A „hogyan csináltam” kérdés segít a szerencse és a készség szétválasztásában.
 
 [kérdés] Melyik sikeredet írnád át „szerencséről” „módszerre”?
 
@@ -177,15 +186,21 @@ Négy próba jön. Ha erős szorongás, szégyen vagy pánik tör rád, lassíts
 *Cél:* a dicséret elfogadása. *Idő:* két hét.
 Dicséretre csak ennyit mondj: „Köszönöm.” Jegyezd fel, mit éreztél.
 
+*Vigyázz:* ha a dicséret fájó emléket ébreszt, hagyd abba, és beszélj róla valakivel.
+
 ### 2. A siker jegyzőkönyve
 
 *Cél:* a saját érdem láthatóvá tétele. *Időkeret:* négy hét, hetente egy bejegyzés.
 Írj le egy sikert úgy, hogy a te szereped legyen benne.
 
+*Vigyázz:* ne becsüld túl magad; csak a ténylegesen általad végzett lépéseket írd le.
+
 ### 3. Egy mondat magamról
 
 *Cél:* a „miben vagyok jó” kimondása. *Idő:* egy hét.
 Írj le egy mondatot, aztán mondd el valakinek, aki megbízható.
+
+*Vigyázz:* ha úgy érzed, ez túl sok, kezdd kisebbel, vagy elég, ha csak leírod.
 
 ### 4. Kicsi láthatóság
 
@@ -200,6 +215,6 @@ Ha a leleplezéstől való rettegés vagy a figyelem kerülése hónapok óta ko
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet forrásai: Mak és munkatársai (2019) az impostor-jelenség mérőeszközeiről (a jelenség nem diagnosztizálható állapot, és négy gyakori kérdőívet vizsgáltak); Fredrick és Luebbe (2020) a pozitív megítéléstől való félelemről; Patzak és munkatársai (2017) az impostor-élmény és az önegyüttérzés összefüggéséről. Mind csoportszintű, többnyire kérdőíves adat.
+[kutatás] A fejezet forrásai: Mak és munkatársai (2019) az impostor-jelenség mérőeszközeiről (a jelenség nem diagnosztizálható állapot, és négy gyakori kérdőívet vizsgáltak); Fredrick és Luebbe (2020) a pozitív megítéléstől való félelemről; Patzak és munkatársai (2017) az impostor-élmény és az önegyüttérzés összefüggéséről; Bernard és munkatársai (2018) a megkülönböztetés és az impostor-élmény kapcsolatáról. Mind csoportszintű, többnyire kérdőíves adat.
 
 Korlát: a skála négy tételből áll, helyben készült, ellenőrzés és magyar adat nélkül, szakember nem látta a szöveget. A pontszám nem diagnózis, és az impostor-élmény jelzésére sem alkalmas.

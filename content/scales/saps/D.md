@@ -16,7 +16,7 @@ updated: 2026-12-15
 
 [modell] A diszkrepancia a perfekcionizmus azon oldala, amely nem a mérce magasságát, hanem a távolságot méri a mérce és az elért között. A rövid Almost Perfect Scale négy állítása azt kérdezi, mennyire érzed úgy, hogy a legjobb teljesítményed sem elég, mennyire vagy elégedetlen vagy csalódott. A kutatásokban ez a „perfekcionista aggodalom” oldala, és ez áll szorosabb kapcsolatban a lelki megterheléssel.
 
-A magas szám nem gyenge teljesítményre utal, sokszor éppen a jól teljesítők mondják magukra. A skála az érzésed hangját rögzíti, nem a tényeket.
+A szám a saját mércédhez viszonyított elégedetlenséget mutatja, nem a tényleges teljesítményt. A skála az érzésed hangját rögzíti, nem a tényeket.
 
 [kérdés] Mit szoktál mondani magadnak egy jó teljesítmény után, mielőtt a hibákra terelődik a figyelmed?
 
@@ -24,11 +24,11 @@ A magas szám nem gyenge teljesítményre utal, sokszor éppen a jól teljesít�
 
 A Diszkrepancia alskála négy állításból áll: a legjobb teljesítmény sem elég; szinte soha nem vagy elégedett; gyakran frusztrál, hogy nem éred el a céljaidat; egy feladat után sokszor csalódott vagy, mert tudod, hogy jobban is meg tudtad volna csinálni. Mindegyiket hétfokú skálán értékeled, az eredmény az összeg, 4 és 28 között. Fordított tétel nincs, és a magasabb érték itt a terhesebb irány.
 
-Az APS-R (Slaney és mtsai) tételeiből Rice, Richardson és Tueller (2014) választotta ki azt a nyolcat, amely két mintán, 749 és 335 résztvevőn is állta a próbát. Később Rice és munkatársai (2024) egy ötös változatot javasoltak, ahol a diszkrepanciát három tétel képviseli; ezek a tételek egymással felcserélhetőnek bizonyultak amerikai és új-zélandi mintán. A te felületeden a saját fordítás szerepel, és a magyar validációját nem találtam.
+Az APS-R (Slaney és mtsai) tételeiből Rice, Richardson és Tueller (2014) választotta ki azt a nyolcat, amely két mintán, 749 és 335 résztvevőn is állta a próbát. Később Rice és munkatársai (2024) egy ötös változatot javasoltak, ahol a diszkrepanciát három tétel képviseli; az absztrakt szerint ezek a tételek két amerikai mintán (1103 és 803 fő) és egy új-zélandi mintával (3921 fő) összevetve is többnyire felcserélhető mutatói voltak a perfekcionista aggodalomnak. Az itteni változat saját fordítás, és a magyar validációját nem találtam.
 
 A szám nem dönti el, hogy ésszerű-e a mércéd, vagy hogy valóban elmarad-e a teljesítményed, és hangulati vagy szorongásos nehézségről sem szól. Eszköz a szembenézéshez, nem kórjelző.
 
-A profilokban a 16 pontos vonal csak a felület saját eligazodási pontja, nem szerepel kutatásban küszöbként.
+A profilokban a 16 pontos vonal (és a magas mérce 20 pontos vonala) csak a felület saját eligazodási pontja, nem szerepel kutatásban küszöbként. A felület a magas mérce (saps.S) és a diszkrepancia együtteséből négy profilt rajzol: magas mérce és magas diszkrepancia, magas mérce és alacsony diszkrepancia, alacsony mérce és magas diszkrepancia, illetve egyik sem magas. A profilok nevei (például „Megterhelő perfekcionizmus”) az oldal saját címkéi, nem publikált kategóriák. A diszkrepancia magas értéke mérce nélkül is előfordulhat; ilyenkor az elégedetlenség forrása inkább az önértékelés lehet, nem az elvárás.
 
 ## Hogyan működik {d}
 
@@ -48,9 +48,9 @@ Hogy honnan ered benned a „soha nem elég” érzés, azt a négy állítás n
 
 [modell] A másik az összehasonlítás: tanulási vagy munkakörnyezet, ahol a rangsor és az átlag folyamatosan látható volt.
 
-[magyarázat] A harmadik az érzelmi temperamentum: aki érzékenyebb a hibákra és nehezebben szabadul a rágódástól, ugyanabban a helyzetben nagyobb távolságot érez.
+[modell] A harmadik az érzelmi temperamentum: aki érzékenyebb a hibákra és nehezebben szabadul a rágódástól, ugyanabban a helyzetben nagyobb távolságot érezhet; ez feltevés, a skála nem méri.
 
-[magyarázat] A negyedik a mostani környezet: kiégést okozó munkahely, versengő közösség, közösségi média, amely mindig mutat valakit, aki „tovább jutott”.
+[modell] A negyedik a mostani környezet: kiégést okozó munkahely, versengő közösség, közösségi média, amely mindig mutat valakit, aki „tovább jutott”.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -74,13 +74,13 @@ A kör csak a szigor oldalán nem működik: a halogatás is fenntartja, mert ha
 
 ## Életterületek
 
-**Munka és tanulás.** Teljesítményszorongás, halogatás, kiégés veszélye.
+**Munka és tanulás.** Teljesítményszorongás, halogatás, kiégés veszélye. Egy beadandó vagy prezentáció előtt például napokig finomítgatsz, mert minden változat „még gyenge”, és a határidő előtti éjszakán adod le, megkönnyebbülés nélkül. Ha a feladatok emiatt rendszeresen csúsznak, érdemes előre megadni a „kész” szintjét (lásd 2. gyakorlat).
 
 **Párkapcsolat és család.** Az „elég jó partner/szülő vagyok-e” kérdés visszatérő lehet; a kritika magad felé vagy mások felé fordulhat.
 
 **Barátság és szabadidő.** Egy hobbi is munkává válhat, ha közben a hiányokat számolod, nem az élményt.
 
-**Egészség és test.** Az étkezés, a külső vagy a mozgás körüli „soha nem elég” állandó elégedetlenséghez vezethet.
+**Egészség és test.** Ha a „soha nem elég” az edzésre vagy a testképre is kiterjed (például bármilyen eredmény után csak a hiányt látod), az feszültséget tarthat fenn. Étkezés körüli kényszeres szabályok, tartós kalóriaszámolás, ellenőrzés vagy tartós lehangoltság esetén fordulj szakemberhez: háziorvoshoz vagy pszichológushoz.
 
 ## Erősségek és vakfoltok
 
@@ -94,30 +94,32 @@ A kör csak a szigor oldalán nem működik: a halogatás is fenntartja, mert ha
 
 **Diszkrepancia és depresszió.** A hasonló gondolatok mellett itt nincs diagnózis, és a hangulatzavar önmagában külön kivizsgálást kíván.
 
+**Önkritika és kényszeres ellenőrzés.** Az önkritika a teljesítményre vonatkozó, hangos belső értékelés, amely után meg tudsz nyugodni. A kényszeres ellenőrzés ismétlődő, időt és energiát felemésztő újraellenőrzés („biztosan jó?”), amely a nyugalom helyett nem enged. Ha az ellenőrzést nem tudod abbahagyni, és ez zavarja a napodat, szakemberrel érdemes átbeszélni.
+
 ## Alacsony, közepes és magas pontszám {d}
 
 A határok helyi megegyezések, a pontszám összeg (4–28).
 
-**Alacsony (12 alatt).** Ritkán érzed, hogy nem vagy elég jó a teljesítményed. Nakano (2009) vizsgálatában a magas mérce és alacsony diszkrepancia a kedvezőbb önhatékonysággal és kisebb depresszióval járt együtt. Ritkábban az alacsony érték a hibák elkerülésére vagy tagadására is utalhat.
+**Alacsony (12 alatt).** Ritkán érzed, hogy nem vagy elég jó a teljesítményed. [kutatás] Nakano (2009) japán egyetemistákon végzett vizsgálatában a magas mérce és alacsony diszkrepancia a kedvezőbb önhatékonysággal és kisebb depresszióval járt együtt. [magyarázat] Ritkábban az alacsony érték a hibák elkerülésére vagy tagadására is utalhat.
 
 **Közepes (12–15).** Néha érzed a „nem elég” nyomását, de ez nem tartós.
 
-**Magas (16 fölött).** A csalódás és a „nem elég” érzése gyakori. Ez önmagában nem jelent betegséget, de a kutatások szerint ez az oldal áll közelebb a lelki megterheléshez. Ha tartósan elnyom, beszélj valakivel.
+**Magas (16 vagy több).** A csalódás és a „nem elég” érzése gyakori. Ez önmagában nem jelent betegséget, de a kutatások szerint ez az oldal áll közelebb a lelki megterheléshez. Ha tartósan elnyom, beszélj valakivel.
 
 ## Esetek
 
-A három szereplő, Dorka, Sándor és Margit, a képzelet szülötte; csupán lehetséges megjelenéseket illusztrálnak.
+A három szereplő, Lujza, Sándor és Margit kitalált alak; csupán lehetséges megjelenéseket illusztrálnak.
 
-### Dorka, 25 éves, doktori hallgató
+### Lujza, 25 éves, doktori hallgató
 
-Dorka cikkét elfogadták, de ő csak a hibákat látja benne. Késleltet minden beadást, mert „még nem tökéletes”.
+Lujza cikkét elfogadták, de ő csak a hibákat látja benne. Késleltet minden beadást, mert „még nem tökéletes”.
 
 > „Elfogadták. Mit érzel?”
 > „Hogy a harmadik fejezet gyenge.”
 > „De elfogadták.”
 > „Mert nem vették észre.”
 
-[példa] Dorkánál a halogatás és a hiányokra figyelés tartja fenn a kört.
+[példa] Lujzánál a halogatás és a hiányokra figyelés tartja fenn a kört.
 
 Mit érdemes megfigyelni? Az öröm helyén a hiba áll.
 
@@ -144,14 +146,16 @@ Margit egész pályáján tökéletes foglalkozásokat tartott. Most a nyugdíj 
 
 > „A szülők mindig hálásak voltak.”
 > „Igen, de sokszor láttam, hogy jobban is lehetett volna.”
+> „És ha azt mondanád, mi sikerült?”
+> „Hát... a gyerekek szerettek jönni.”
 
 [példa] A visszatekintés hiányokat keres.
 
-Mit érdemes megfigyelni? A megelégedés lehetősége a visszatekintésben is megvan.
+Mit érdemes megfigyelni? A megelégedés lehetősége a visszatekintésben is megvan. Margit a nyugdíjba vonulása előtt összeírja a három legemlékezetesebb napját, és a listát odaadja a kolléganőjének.
 
 [kérdés] Melyik munkád miatt érzel a legtöbb büszkeséget, és ezt hogyan látná más?
 
-**Mit mutat a három történet együtt?** Dorka halogat, Sándor kimerül, Margit visszatekint: a „soha nem elég” mindháromnál más formában él, és a haladást az elégedetlenség elhomályosítja.
+**Mit mutat a három történet együtt?** Lujza halogat, Sándor kimerül, Margit visszatekint: a „soha nem elég” mindháromnál más formában él, és a haladást az elégedetlenség elhomályosítja.
 
 ## Kommunikációs példák
 
@@ -161,7 +165,7 @@ Mit érdemes megfigyelni? A megelégedés lehetősége a visszatekintésben is m
 
 ## Gyakorlatok
 
-Négy rövid kipróbálás következik. Ha valamelyik nyomasztóbbá teszi az elégedetlenséget, vagy önbántó gondolatot hoz, fejezd be, és fordulj valakihez.
+Négy rövid kipróbálás következik. Ha valamelyik nyomasztóbbá teszi az elégedetlenséget, vagy önbántó gondolatot hoz, fejezd be, és fordulj valakihez. Étkezéssel, ellenőrzéssel vagy tartós lehangoltsággal együtt jelentkező nehézségnél szakember segítsége kell.
 
 ### 1. Három jó dolog
 
@@ -169,17 +173,23 @@ Négy rövid kipróbálás következik. Ha valamelyik nyomasztóbbá teszi az el
 
 Elkészült munka után írj három dolgot, ami sikerült, mielőtt a hibákra térnél.
 
+*Vigyázz:* ha egyik sem jut eszedbe, kérdezz meg egy bizalmas embert; ne erőltesd.
+
 ### 2. Mikor van kész?
 
 *Cél:* a befejezési kritérium előre rögzítése. *Idő:* egy hét.
 
 Kezdés előtt írd le, mi a „kész” szintje.
 
+*Vigyázz:* ne szigorítsd utólag a kritériumot; ha mégis ezt teszed, jegyezd fel, mikor.
+
 ### 3. A barát mércéje
 
 *Cél:* a mérce összehasonlítása. *Idő:* két hét.
 
-Gondold el, ugyanezt a teljesítményt mások hogyan értékelnék, ha egy barátod mutatná.
+Gondold el, ugyanezt a teljesítményt hogyan értékelnéd, ha egy barátod mutatná.
+
+*Vigyázz:* a cél nem az, hogy szigorúbban ítéld meg magad, hanem hogy észrevedd a két mérce közti különbséget.
 
 ### 4. Az elégedettség percei
 
@@ -187,12 +197,14 @@ Gondold el, ugyanezt a teljesítményt mások hogyan értékelnék, ha egy bará
 
 Tarts meg két percet egy befejezett feladat után, és csak annyit tégy, hogy észreveszed, mit értél el.
 
+*Vigyázz:* ha az öröm helyett szorongás jön, rövidítsd egy percre, vagy hagyd abba.
+
 ## Mikor érdemes segítséget kérni?
 
 Ha az elégedetlenség hónapok óta tart, az alvásodat, étkezésedet vagy kapcsolataidat rontja, a hangulatod lehangolt, vagy önbántó gondolatok jelennek meg, érdemes szakemberhez fordulnod. Közvetlen veszélyben a 112, lelki támogatásért a 116-123.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A diszkrepancia és a megterhelés összefüggésére elsősorban Callaghan (2024) és Limburg (2017) metaanalízise támaszkodik, a kiégésre Hill és Curran (2016), a skálaépítésre Rice (2014; 2024). Mindegyik csoportszintű, jórészt egyszeri méréseken alapul.
+[kutatás] A diszkrepancia és a megterhelés összefüggésére elsősorban Callaghan (2024) és Limburg (2017) metaanalízise támaszkodik, a kiégésre Hill és Curran (2016), a skálaépítésre Rice (2014; 2024), a magas mérce és az önhatékonyság összefüggésére Nakano (2009). A Stoeber és Otto (2006) áttekintés a perfekcionizmus pozitív felfogásait tárgyalja, amelyet itt háttérként említünk. Mindegyik csoportszintű, jórészt egyszeri méréseken alapul.
 
-A szűk keretekről: négy állítás, saját fordítás, magyar norma nélkül; a sávok a felület saját megegyezései, szakmai lektorálás nem történt, diagnózisról pedig szó sincs.
+A skála kerete szűk: négy állítás, saját fordítás, magyar norma nélkül; a sávok a felület saját megegyezései, szakmai lektorálás nem történt, diagnózisról pedig szó sincs.

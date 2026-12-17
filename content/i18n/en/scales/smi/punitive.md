@@ -27,7 +27,7 @@ The cut-offs around 2, 3, 4 and 5 were set by the interface itself and do not co
 
 From the schema therapy point of view, modes are momentary states: a person is not "a punitive parent", but sometimes slips into that state. The same person can be friendly on a calm Sunday morning and cruel to themselves after a ruined workday. The score shows how often, over the past six months, this state took over, not who you are.
 
-The cycle, as the model describes it, is a series that is easy to recognize. First comes a trigger: a mistake, criticism, a need you voiced, a "this is too good" after a good day. Then comes the voice: "you messed up", "you don't deserve it", "how can you be like this". The feeling is shame, guilt, helpless anger, and sometimes relief, because punishment at least closes the tension. In the body it may show as contraction, a tight throat, a clenched stomach, a lowered head and shallow breathing. In behavior, three directions are possible: you surrender to the voice (you deny yourself rest, joy, food, company), you avoid (you distract yourself, fall asleep, do something else), or you overcompensate (you turn the harshness against others, or drive yourself toward perfection). The outcome is the same: the mistake does not become clearer, fixing it gets harder, and the inner climate gets colder.
+[modell] The cycle has a recognisable sequence. First comes a trigger situation: a mistake, criticism, a stated need, the “this is too good” after a good day. Then comes the voice: “you messed up”, “you don't deserve it”, “how can you be like this”. The feeling is shame, guilt, helpless anger, sometimes relief, because the punishment at least closes the tension. In the body it may show as contraction, a tight throat, a clenched stomach, a lowered head and shallow breathing; these are common descriptions, not part of the mode model. In behaviour three directions are possible: you surrender to the voice (withholding rest, joy, food, company from yourself), you avoid (distract yourself, fall asleep, do something else), or you overcompensate (turn the harshness against others, or drive yourself toward perfection). The consequence is the same: the mistake does not become clearer, the repair becomes harder, the inner climate colder.
 
 [kutatás] In 2004, Gilbert and colleagues, working with 246 female university students, found that self-criticism is not a single thing. They separated two forms of critical statements toward oneself: one is dwelling on mistakes and feeling that you fall short, the other is the wish to hurt yourself and self-hatred. The functions also split in two: criticism aimed at self-improvement was distinct from criticism that wants to punish and take revenge. According to the authors, the latter may be especially harmful, and it is strengthened by self-hatred and weakened by the ability to reassure oneself.
 
@@ -37,6 +37,10 @@ The cycle, as the model describes it, is a series that is easy to recognize. Fir
 
 [magyarázat] The relationship is moderate and at group level: therapy may progress with more difficulty in self-critical people, but that does not mean it will for you. Self-criticism (the voice) can be a workable target.
 
+[kutatás] Two sources point toward self-compassion. Wakelin and colleagues (2022) found 20 randomised trials and, from 19 publications with 1350 participants, calculated a medium, significant reduction in self-criticism after self-compassion-based interventions compared with controls (Hedges g = 0.51); the quality of the studies was moderate and heterogeneity was high. MacBeth and Gumley (2012), across 20 samples from 14 studies, found a large negative association between self-compassion and psychopathology (r = −0.54).
+
+[magyarázat] Both are group-level; the second association shows no direction. It only indicates that a warmer relationship to the voice is a researched direction, but it does not predict your path.
+
 ## Where it may come from {d}
 
 Where your punitive voice came from cannot be read out of a questionnaire. Four possible paths follow; they can mix, and it is not certain that any of them fits you.
@@ -45,9 +49,9 @@ Where your punitive voice came from cannot be read out of a questionnaire. Four 
 
 [modell] The second path is the search for an explanation. For a child it is often more bearable to believe that they themselves are bad than that their surroundings are unpredictable or tired: the former implies that something can be done (you have to be better). From this angle, the inner punitive voice can be a remnant of that forced explanation, although studies have not confirmed this with such precision.
 
-[magyarázat] The third path is temperament. If you are more sensitive to criticism, feel shame more deeply, or calm down with more difficulty, you may carry a stronger inner judge out of the same house than your sibling does. This is not a flaw, just a difference.
+[modell] The third path is temperament. If you are more sensitive to criticism, experience shame more deeply, or settle down more slowly, you may carry a stronger inner judge from the same house than your sibling. This is not a flaw, just a difference.
 
-[magyarázat] The fourth path is later experience: a hurtful workplace, a humiliating relationship, a community where a mistake meant public shaming. A voice can form in adulthood too, or an old one can grow louder.
+[modell] The fourth path is later experience: a hurtful workplace, a humiliating relationship, a community where a mistake brought public shaming. A voice can form in adulthood too, or an old one can grow stronger.
 
 [kutatás] Among the empirical tests of the mode model, Lobbestael and colleagues in 2008 studied modes and personality disorder features in 489 participants and confirmed most of the hypothesized relationships, while also noting that for some disorders many modes showed a connection, so the specificity of the model is in question. The study is about how modes and features occur together, not about how they come into being.
 
@@ -61,7 +65,7 @@ According to schema therapy thinking, the answer is to be sought in the healthy 
 
 ## How the voice sounds in the body and in language
 
-The punitive voice doesn't always arrive in words. For some it shows in the face and the gaze ("I look at myself out of the corner of my eye"), for some in bodily contraction, for some only in a mood that suddenly thins out. Its language, though, is characteristic: it generalizes ("always", "never"), it attacks the person instead of the behavior ("I'm stupid", not "that step was wrong"), and it passes judgment on the future too ("it won't work anyway").
+[magyarázat] The punishing voice does not always arrive in words. For some it is the face and the gaze (“I look at myself out of the corner of my eye”), for some a bodily contraction, for some just a mood that suddenly thins out. Its language, however, is typical: it generalises (“always”, “never”), attacks the person instead of the behaviour (“I am stupid”, not “this step was wrong”), and judges the future too (“it won't work anyway”).
 
 It is worth noticing where in your body it shows up first. For many it is the stomach, for others the neck or the chest. This early signal can later become a key: if it appears in your body before the thought does, you may have time to step in.
 
@@ -88,6 +92,8 @@ The maintaining cycle shows up in three variants. In surrender, the voice wins: 
 [magyarázat] This is a small, specialized clinical sample, so it cannot be generalized. The logic of the cycle may still sound familiar elsewhere: self-criticism creates shame, and shame creates more self-criticism.
 
 ## Areas of life
+
+[magyarázat] What follows are possible appearances, not research results.
 
 **Romantic relationship.** The punitive voice speaks up in closeness too: "you don't deserve such kindness", "sooner or later they'll find out". This leads either to withdrawal or to pushing away your partner's kindness. If in a conflict the voice turns outward, the argument can become personal.
 
@@ -116,6 +122,8 @@ The maintaining cycle shows up in three variants. In surrender, the voice wins: 
 **Healthy responsibility.** "I made a mistake, and I will set it right" is not punitive. Here the voice is precise, proportionate, future-oriented and allows learning. If this is what you feel, the healthy adult mode is probably speaking.
 
 **Depressive rumination.** In a low mood, thoughts can sound similar, but the punitive mode is not depression, and the score is not a diagnosis. If your mood is bad for a long time, or your sleep and appetite have changed, a professional can help.
+
+**Guilt and shame.** Guilt refers to an act (“I did this wrong”), shame to the whole self (“something is wrong with me”). The punishing voice uses both, but shame is what paralyses; guilt leads rather toward making amends. “Healthy responsibility” is close to guilt.
 
 **The real parents.** The name of the mode is parental, but the voice is not a description of your parents. Such a voice can come out of a loving environment, and a completely different one out of a strict environment. Nothing in the score ever implies that your parents or anyone else are "to blame".
 

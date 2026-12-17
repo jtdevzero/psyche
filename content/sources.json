@@ -6481,6 +6481,39 @@
         "basis": "PubMed-absztrakt",
         "result": "alátámasztott"
       }
+    },
+    "bernard2018": {
+      "label": "Bernard és mtsai · Racial discrimination, racial identity, and impostor phenomenon: A profile approach",
+      "type": "Longitudinális vizsgálat (157 afroamerikai egyetemista)",
+      "ref": "28414495",
+      "year": 2018,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt (a megkülönböztetés tapasztalata magasabb későbbi impostor-szintet jósolt)",
+        "result": "alátámasztott"
+      }
+    },
+    "hendrick1998": {
+      "label": "Hendrick és mtsai · The Love Attitudes Scale: Short Form",
+      "type": "Skálafejlesztés (3 vizsgálat, több mint 2700 résztvevő)",
+      "ref": "https://doi.org/10.1177/0265407598152001",
+      "year": 1998,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "Crossref-rekord (absztrakt: négy tétel stílusonként, három vizsgálat, 2700 feletti résztvevő)",
+        "result": "alátámasztott"
+      }
+    },
+    "chrysant2013": {
+      "label": "Chrysant · Effectiveness and safety of phosphodiesterase 5 inhibitors in patients with cardiovascular disease and hypertension",
+      "type": "Áttekintés",
+      "ref": "23917809",
+      "year": 2013,
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt (a PDE5-gátlók és a nitrátok együttes adása súlyos értágulatot és vérnyomásesést okozhat, ezért tilos)",
+        "result": "alátámasztott"
+      }
     }
   }
 }

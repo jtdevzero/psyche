@@ -27,7 +27,7 @@ Die Bereichsgrenzen um 2, 3, 4 und 5 hat die Oberfläche selbst festgelegt, sie 
 
 Aus schematherapeutischer Sicht sind Modi momentane Zustände: Der Mensch „ist“ kein strafender Elternteil, sondern gerät zeitweise in diesen Zustand. Dieselbe Person ist an einem ruhigen Sonntagvormittag freundlich und nach einem verpatzten Arbeitstag grausam zu sich selbst. Der Wert zeigt, wie oft dieser Zustand in den letzten sechs Monaten die Führung übernommen hat, nicht, wer du bist.
 
-Der Kreislauf, wie ihn das Modell beschreibt, besteht aus einer gut erkennbaren Abfolge. Zuerst kommt eine auslösende Situation: ein Fehler, Kritik, ein ausgesprochenes Bedürfnis, nach einem guten Tag das „das ist zu schön“. Dann folgt die Stimme: „du hast es verbockt“, „du verdienst es nicht“, „wie kann man nur so sein“. Das Gefühl ist Scham, Schuld, ohnmächtige Wut, manchmal Erleichterung, weil die Strafe die Spannung wenigstens beendet. Im Körper können sich Zusammenziehen, Enge im Hals, ein verkrampfter Magen, ein gesenkter Kopf und flache Atmung zeigen. Im Verhalten sind drei Richtungen möglich: Du fügst dich der Stimme (du entziehst dir Ruhe, Freude, Essen, Gesellschaft), du vermeidest (lenkst dich ab, schläfst ein, machst etwas anderes) oder du überkompensierst (du richtest die Strenge gegen andere oder treibst dich zur Perfektion). Das Ergebnis ist dasselbe: Der Fehler wird nicht klarer, die Wiedergutmachung schwerer, das innere Klima kälter.
+[modell] Der Kreislauf hat eine erkennbare Abfolge. Zuerst kommt eine auslösende Situation: ein Fehler, Kritik, ein ausgesprochenes Bedürfnis, das „das ist zu schön“ nach einem guten Tag. Dann folgt die Stimme: „du hast es verbockt“, „du verdienst es nicht“, „wie kannst du so sein“. Das Gefühl ist Scham, Schuld, hilflose Wut, manchmal Erleichterung, weil die Strafe die Spannung wenigstens beendet. Im Körper kann sich das als Zusammenziehen, Engegefühl im Hals, verkrampfter Magen, gesenkter Kopf und flache Atmung zeigen; das sind verbreitete Beschreibungen, nicht Teil des Modusmodells. Im Verhalten sind drei Richtungen möglich: Du unterwirfst dich der Stimme (du entziehst dir Ruhe, Freude, Essen, Gesellschaft), du vermeidest (lenkst dich ab, schläfst ein, tust etwas anderes) oder du überkompensierst (richtest die Strenge gegen andere oder treibst dich zur Fehlerlosigkeit). Die Folge ist dieselbe: Der Fehler wird nicht klarer, die Wiedergutmachung schwerer, das innere Klima kälter.
 
 [kutatás] Gilbert und Kollegen fanden 2004 mit 246 Studentinnen, dass Selbstkritik nicht eine einzige Sache ist. Sie unterschieden zwei Formen selbstkritischer Äußerungen: Die eine ist das Grübeln über Fehler und das Gefühl, nicht zu genügen, die andere der Wunsch, sich selbst zu verletzen, und Selbsthass. Auch die Funktionen teilten sich: Kritik zur Selbstverbesserung trennte sich von der, die bestrafen und vergelten will. Nach Ansicht der Autoren kann Letztere besonders schädlich sein; sie wird durch Selbsthass verstärkt und durch die Fähigkeit, sich zu beruhigen, abgeschwächt.
 
@@ -37,6 +37,10 @@ Der Kreislauf, wie ihn das Modell beschreibt, besteht aus einer gut erkennbaren 
 
 [magyarázat] Der Zusammenhang ist mäßig und gilt auf Gruppenebene: Bei selbstkritischen Menschen kann die Therapie schwerer vorankommen, das heißt aber nicht, dass es bei dir so sein wird. Die Selbstkritik (die Stimme) kann ein behandelbares Ziel sein.
 
+[kutatás] Zwei Quellen sprechen für Selbstmitgefühl. Wakelin und Kollegen (2022) fanden 20 randomisierte Studien und berechneten aus 19 Veröffentlichungen mit 1350 Teilnehmenden eine mittlere, signifikante Verringerung der Selbstkritik nach selbstmitgefühlsbasierten Interventionen im Vergleich zu Kontrollen (Hedges g = 0,51); die Studienqualität war mäßig und die Heterogenität hoch. MacBeth und Gumley (2012) fanden in 20 Stichproben aus 14 Studien einen starken negativen Zusammenhang zwischen Selbstmitgefühl und Psychopathologie (r = −0,54).
+
+[magyarázat] Beides sind Gruppenbefunde; der zweite Zusammenhang zeigt keine Richtung. Er deutet nur an, dass ein wärmerer Umgang mit der Stimme eine erforschte Richtung ist, sagt aber deinen Weg nicht voraus.
+
 ## Woher er kommen kann {d}
 
 Woraus sich deine strafende Stimme zusammengesetzt hat, lässt sich aus dem Fragebogen nicht herauslesen. Es folgen vier mögliche Wege; sie können sich vermischen, und es ist nicht sicher, dass einer davon auf dich passt.
@@ -45,9 +49,9 @@ Woraus sich deine strafende Stimme zusammengesetzt hat, lässt sich aus dem Frag
 
 [modell] Der zweite Weg ist die Suche nach einer Erklärung. Für ein Kind ist es oft erträglicher zu glauben, dass es selbst schlecht ist, als dass seine Umgebung unberechenbar oder müde ist: Aus Ersterem folgt nämlich, dass man etwas tun kann (man muss besser sein). Aus dieser Sicht kann die innere strafende Stimme ein Überbleibsel der erzwungenen Erklärung sein, auch wenn Studien das nicht so genau belegt haben.
 
-[magyarázat] Der dritte Weg ist das Temperament. Wenn du empfindlicher auf Kritik reagierst, Scham tiefer erlebst oder dich schwerer beruhigst, kannst du aus demselben Haus einen stärkeren inneren Richter mitnehmen als dein Bruder oder deine Schwester. Das ist kein Fehler, nur ein Unterschied.
+[modell] Der dritte Weg ist das Temperament. Wenn du empfindlicher auf Kritik reagierst, Scham tiefer erlebst oder dich schwerer beruhigst, trägst du aus demselben Haus möglicherweise einen stärkeren inneren Richter mit als dein Geschwister. Das ist kein Fehler, nur ein Unterschied.
 
-[magyarázat] Der vierte Weg ist spätere Erfahrung: ein verletzender Arbeitsplatz, eine demütigende Beziehung, eine Gemeinschaft, in der ein Fehler öffentliche Beschämung bedeutete. Auch im Erwachsenenalter kann sich eine Stimme bilden oder eine alte verstärken.
+[modell] Der vierte Weg ist spätere Erfahrung: ein verletzender Arbeitsplatz, eine demütigende Beziehung, eine Gemeinschaft, in der ein Fehler öffentliche Beschämung nach sich zog. Auch im Erwachsenenalter kann sich eine Stimme bilden oder eine alte stärker werden.
 
 [kutatás] Unter den empirischen Prüfungen des Modusmodells untersuchten Lobbestael und Kollegen 2008 mit 489 Teilnehmenden Modi und Persönlichkeitsstörungsmerkmale und bestätigten die Mehrzahl der angenommenen Zusammenhänge, wiesen aber darauf hin, dass bei manchen Störungen viele Modi Zusammenhänge zeigten, weshalb die Spezifität des Modells fraglich ist. Die Studie handelt vom gemeinsamen Auftreten von Modi und Merkmalen, nicht davon, wie sie entstehen.
 
@@ -61,7 +65,7 @@ Nach schematherapeutischem Denken ist die Antwort im gesunden Erwachsenenmodus z
 
 ## Wie die Stimme im Körper und in der Sprache klingt
 
-Die strafende Stimme kommt nicht immer in Worten. Bei manchen zeigt sie sich im Gesicht und im Blick („ich sehe mich aus dem Augenwinkel an“), bei manchen als körperliches Zusammenziehen, bei manchen nur als eine Stimmung, die plötzlich dünn wird. Ihre Sprache ist dagegen kennzeichnend: Sie verallgemeinert („immer“, „nie“), sie greift die Person statt des Verhaltens an („ich bin dumm“, nicht „dieser Schritt war falsch“), und sie urteilt auch über die Zukunft („es wird sowieso nicht klappen“).
+[magyarázat] Die strafende Stimme kommt nicht immer in Worten. Bei manchen sind es Gesicht und Blick („ich schaue mich selbst aus dem Augenwinkel an“), bei manchen ein körperliches Zusammenziehen, bei manchen nur eine plötzlich dünner werdende Stimmung. Ihre Sprache ist jedoch typisch: Sie verallgemeinert („immer“, „nie“), greift die Person statt des Verhaltens an („ich bin dumm“, nicht „dieser Schritt war falsch“) und urteilt auch über die Zukunft („es wird sowieso nicht klappen“).
 
 Es lohnt sich zu bemerken, an welcher Körperstelle sie zuerst auftaucht. Bei vielen ist es der Magen, bei anderen der Nacken oder die Brust. Dieses frühe Signal kann später ein Schlüssel werden: Wenn es in deinem Körper früher erscheint als der Gedanke, bleibt dir vielleicht Zeit, einzugreifen.
 
@@ -88,6 +92,8 @@ Der aufrechterhaltende Kreislauf zeigt sich in drei Varianten. Bei der Unterwerf
 [magyarázat] Das ist eine kleine, spezielle klinische Stichprobe und lässt sich deshalb nicht verallgemeinern. Die Logik des Kreislaufs kann dir aber auch anderswo vertraut vorkommen: Selbstkritik erzeugt Scham, und Scham erzeugt neue Selbstkritik.
 
 ## Lebensbereiche
+
+[magyarázat] Das Folgende sind mögliche Erscheinungsformen, keine Forschungsergebnisse.
 
 **Partnerschaft.** Die strafende Stimme meldet sich auch in der Nähe: „so viel Freundlichkeit verdienst du nicht“, „früher oder später kommt er oder sie sowieso dahinter“. Das führt entweder zu Rückzug oder dazu, dass du die Freundlichkeit deines Partners zurückweist. Wenn sich die Stimme im Konflikt nach außen richtet, kann der Streit persönlich werden.
 
@@ -116,6 +122,8 @@ Der aufrechterhaltende Kreislauf zeigt sich in drei Varianten. Bei der Unterwerf
 **Gesunde Verantwortungsübernahme.** „Ich habe einen Fehler gemacht und bringe das in Ordnung“ ist nicht strafend. Hier ist die Stimme genau, angemessen, zukunftsgerichtet und erlaubt Lernen. Wenn du das fühlst, spricht wahrscheinlich der gesunde Erwachsenenmodus.
 
 **Depressives Grübeln.** In Zeiten gedrückter Stimmung können Gedanken ähnlich klingen, aber der strafende Modus ist keine Depression, und der Wert ist keine Diagnose. Wenn deine Stimmung lange schlecht ist oder sich dein Schlaf und dein Appetit verändert haben, kann eine Fachperson helfen.
+
+**Schuld und Scham.** Schuld bezieht sich auf eine Handlung („das habe ich falsch gemacht“), Scham auf das ganze Selbst („mit mir stimmt etwas nicht“). Die strafende Stimme nutzt beides, aber die Scham ist es, die lähmt; Schuld führt eher zur Wiedergutmachung. „Gesunde Verantwortung“ steht der Schuld nahe.
 
 **Die wirklichen Eltern.** Der Name des Modus ist elterlich, aber die Stimme ist keine Beschreibung deiner Eltern. Aus einem liebevollen Umfeld kann eine solche Stimme kommen und aus einem strengen Umfeld eine ganz andere. Aus dem Wert folgt nie, dass deine Eltern oder sonst jemand „schuld“ wären.
 

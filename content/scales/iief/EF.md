@@ -5,7 +5,7 @@ instrument: iief
 tier: B
 status: mintafejezet
 review: nincs
-sources: [rosen1997, cappelleri1999, cappelleri2016, pyke2020, sexuality]
+sources: [rosen1997, cappelleri1999, cappelleri2016, pyke2020, chrysant2013, sexuality]
 related: [iief.OF, iief.SD, iief.IS, iief.OS, ysq.ss, ysq.ei, smi.demanding, ders.total]
 updated: 2026-12-15
 ---
@@ -26,7 +26,9 @@ updated: 2026-12-15
 
 A terület hat tételt foglal magába. Négy a gyakoriságot firtatja (létrejön-e a merevedés, elég-e a behatoláshoz, sikerül-e a behatolás, megmarad-e), egy a fenntartás nehézségét, egy pedig azt, mennyire bízol a testedben. A válaszlehetőségek a „nem próbáltam” 0 pontjától az 5 pontig tartanak, kivéve a magabiztosságot, amely 1-től 5-ig megy. Fordított tétel nincs.
 
-A felület az összeget a Cappelleri és mtsai (1999) által közölt tartományokkal olvassa: 26–30, 22–25, 17–21, 11–16, illetve 10 vagy kevesebb. Ez a közlemény 1151 férfi adatából dolgozott, akik mind próbálkoztak szexuális aktivitással, és többségük klinikai gyógyszervizsgálatban vett részt. Egy kérdés ezért máris felmerül: ha az elmúlt hónapban nem volt alkalom vagy partner, a „nem próbáltam” nulla pontja lehúzza az összeget, és ebből nem következik működési gond.
+A felület az összeget a Cappelleri és mtsai (1999) által közölt tartományokkal olvassa: 26–30, 22–25, 17–21, 11–16, illetve 10 vagy kevesebb. Ez a közlemény 1151 férfi adatából dolgozott (1035-nek volt, 116-nak nem volt merevedési zavara), akik szexuális aktivitással próbálkoztak; az adatok négy szildenafil-vizsgálatból és két kontrollmintából származtak. Az EF-pont 6 és 30 között mozgott, a helyi változat viszont a „nem próbáltam” válasz miatt 1-ig is lemehet. Ha az elmúlt hónapban nem volt alkalom vagy partner, ez a nulla pont lehúzza az összeget, és ebből nem következik működési gond.
+
+A tételek a közösülésre kérdeznek (behatolás, fenntartás a közösülés végéig). Ha az életed nem közösülés-központú, azonos nemű partnerrel vagy partner nélkül élsz, vagy az intimitásod más formákban zajlik, a pontszám kevesebbet mond rólad, és a „nem próbáltam” válasz is teljesen érthető. A szexuális egészség fogalma (WHO) általában tágabb a működésnél, ezért az eredményt ne olvasd „teljesítménymérésként”.
 
 Diagnózist nem ad. Okot sem keres: a mostani kimerültséget nem választja el a régóta fennálló gondtól, és azt sem tudja, mennyire nyomaszt ez téged. A magyar változat validációját nem találtam, a tételeket helyben fordították, és nem hasonlították össze a hivatalos eszközzel.
 
@@ -34,11 +36,13 @@ Diagnózist nem ad. Okot sem keres: a mostani kimerültséget nem választja el 
 
 [modell] A merevedés testi esemény, de nem pusztán az: ideg-, ér- és hormonális folyamat, amelyet a figyelem, a hangulat és a helyzet is befolyásol. Ezért ugyanaz a testi alapállapot egyik estén másképp működhet, mint a másikon. A skála erre a változékonyságra nem kérdez rá, csak az elmúlt négy hét összképét adja.
 
-A teljesítményszorongás kísérő körei jól ismertek. Egy nehezebb este után a következő előtt megjelenik a várakozás („ma sem fog menni”), a figyelem a testre fordul, és a feszültség maga rontja a helyzetet. Az eredmény igazolja a félelmet, ezért a kör erősödik. Pyke (2020) áttekintése szerint a szexuális teljesítményszorongás a férfiak 9–25 százalékát érinti, és hozzájárul a pszichogén erekciós zavar kialakulásához. A közlemény megjegyzi, hogy ehhez külön diagnózis sincs, és a kezelési vizsgálatok száma csekély.
+[modell] A teljesítményszorongás köre ismert minta. Egy nehezebb este után a következő előtt megjelenik a várakozás („ma sem fog menni”), a figyelem a testre fordul, és a feszültség maga rontja a helyzetet. Az eredmény igazolja a félelmet, ezért a kör erősödik.
 
-[kutatás] Rosen és munkatársai (1997) az eredeti IIEF-et több nyelven nyelvileg ellenőrizték, öt tényezőt találtak, és az egyes területek belső megbízhatósága 0,73 fölött volt. Cappelleri és mtsai (2016) szildenafil-vizsgálat adatain kimutatták, hogy az EF-pont emelkedésével a tételek „sikere” is nőtt; a 22-es pontnál például a merevedés fenntartásának valószínűsége 67 százalék volt, a magabiztosságé 32 százalék.
+[kutatás] Pyke (2020) áttekintése szerint a szexuális teljesítményszorongás, becslése szerint lakossági felmérések alapján, a férfiak 9–25 százalékát érinti, és hozzájárul a pszichogén erekciós zavarhoz és a korai magömléshez. A szerző szerint a szexuális teljesítményszorongásnak egyik nemnél sincs elismert diagnózisa, ezért a kezelésére irányuló kutatás kevés, és kontrollált vizsgálatok hiányoznak.
 
-[magyarázat] Ez azt sugallja, hogy a magabiztosság a mutatók közül a legkésőbb tér vissza. Egy sikeres este után sem biztos, hogy a bizalom egyből követi.
+[kutatás] Rosen és munkatársai (1997) az eredeti IIEF-et tíz nyelven nyelvileg ellenőrizték, öt tényezőt találtak, és az egyes területek belső megbízhatósága (Cronbach-alfa) 0,73 vagy magasabb volt. Cappelleri és mtsai (2016) szildenafil-vizsgálat adatain kimutatták, hogy az EF-pont emelkedésével a tételek „sikere” is nőtt; a 22-es pontnál például a „sikeres” válasz (a két legkedvezőbb kategória egyike) valószínűsége a merevedés fenntartásánál 67, a magabiztosságnál 32 százalék volt.
+
+[magyarázat] Ez egy keresztmetszeti összefüggés a pontszám és a tételek között, nem egy ember időbeli útja. Annyit mutat, hogy ugyanazon az összpontszámon a magabiztosság tételén ritkábban jelölik a legkedvezőbb válaszokat, mint a testi tételeken. Hogy nálad mi áll helyre előbb, ebből nem következik, de ismerős lehet, hogy a bizalom egy jó este után sem biztos, hogy egyből követi a testi működést.
 
 ## Honnan alakulhat ki {d}
 
@@ -46,7 +50,7 @@ Az okot a válaszaid nem árulják el; nálad akár több tényező is közrejá
 
 [modell] Testi oldalon szóba jöhet az érrendszeri állapot, a cukorbetegség, a hormonális változás, bizonyos gyógyszerek, az alkohol, a dohányzás vagy az alváshiány. Ezeket orvosi vizsgálat tudja felderíteni, kérdőívvel nem lehet kizárni.
 
-[modell] Lelki oldalon a feszültség, a lehangoltság, a pornófogyasztás okozta elvárás-torzulás, a korábbi kellemetlen élmény, az elutasítástól való félelem vagy a férfiasságra vonatkozó merev képek szerepet játszhatnak. Egyik sem biztos ok: lehet, hogy semmi nem igaz belőlük nálad.
+[modell] Lelki oldalon a feszültség, a lehangoltság, a pornográfiából származó, irreális elvárások (ennek hatása vitatott, az evidencia vegyes), a korábbi kellemetlen élmény, az elutasítástól való félelem vagy a férfiasságra vonatkozó merev képek szerepet játszhatnak. Egyik sem biztos ok: lehet, hogy semmi nem igaz belőlük nálad.
 
 [modell] Kapcsolati oldalon a kimondatlan sérelem, a távolság, az újdonság vagy éppen a megszokás hatása is látszhat a testen. Mivel ezek egyszerre működnek, a „csak testi” vagy „csak fejben van” kijelentés ritkán állja meg a helyét.
 
@@ -64,13 +68,15 @@ A háttérben gyakran a megfelelés szükséglete és a közelség vágya ütkö
 
 ## Aktiváló helyzetek és fenntartó körök
 
-Kiváltó lehet az új partner, a hosszabb szünet utáni első alkalom, a fáradtság, az ital, egy vita, a határidők nyomása vagy egy korábbi nehezebb este emléke. Fenntartja a kört a kerülés (nincs alkalom, nincs próbálkozás), a hallgatás és a folyamatos önmegfigyelés. Megszakítani nem a jobb „teljesítmény”, hanem a figyelem áthelyezése tud.
+Kiváltó lehet az új partner, a hosszabb szünet utáni első alkalom, a fáradtság, az ital, egy vita, a határidők nyomása vagy egy korábbi nehezebb este emléke. Fenntartja a kört a kerülés (nincs alkalom, nincs próbálkozás), a hallgatás és a folyamatos önmegfigyelés. [magyarázat] Megszakítani valószínűleg nem a jobb „teljesítmény”, hanem a figyelem áthelyezése tud, de ez gyakorlati feltevés, nem bizonyított módszer.
 
 ## Életterületek
 
 **Párkapcsolat.** A partner gyakran magára veszi a nehézséget („már nem vonzom”), ha nem beszéltek róla.
 
-**Egészség.** Ha a változás tartós vagy hirtelen jelent meg, orvosi szempontból is kivizsgálandó.
+**Egészség.** Ha a változás tartós vagy hirtelen jelent meg, orvosi szempontból is kivizsgálandó. Az erekciós nehézség néha érrendszeri betegség vagy cukorbetegség korai jele is lehet, ezért érdemes orvossal átnézetni, nem pedig csak megvárni.
+
+**Biztonság.** Az interneten, ellenőrizetlen forrásból rendelt „potencianövelők” tartalma bizonytalan lehet. Az erekciót segítő gyógyszerek és a nitrát tartalmú szívgyógyszerek együttes szedése súlyos vérnyomásesést okozhat, ezért Chrysant (2013) áttekintése szerint egyszerre szedni tilos. Gyógyszert ezért csak orvosi vizsgálat után szedj.
 
 **Munka és stressz.** A tartós nyomás, a kialvatlanság a testi reakciót is módosítja.
 
@@ -94,19 +100,21 @@ A hat tételre egy 1–30-as összeg adódik. Az alábbi sorok az 1999-es közle
 
 **26–30.** Az elmúlt négy hétben a legtöbb alkalommal zavartalan volt a működés. Ez nem garancia: a bizonytalanság érzése mellette fennállhat.
 
-**22–25 és 17–21.** Időnként vagy gyakrabban nehézség adódott. Érdemes megnézni, mikor, milyen helyzetben, és mi segít.
+**22–25.** Az 1999-es közlemény ezt a tartományt enyhébb nehézségként írja le: néha nem sikerült úgy, ahogy szerettél volna. Érdemes megnézni, mikor, milyen helyzetben, és mi segít.
 
-**11–16 és 10 alatt.** Gyakori vagy folyamatos volt a nehézség. Diagnózist nem jelent, viszont indokolt időpontot kérni az orvosodhoz. Ha a „nem próbáltam” válaszok adják a pontszám nagy részét, az érték kevésbé informatív.
+**17–21.** Itt a nehézség már gyakoribb vagy kitartóbb, az enyhe és a közepes közötti sávban. Érdemes időt szánni arra, mi húzódik meg a minta mögött, és beszélni valakivel vagy az orvossal.
+
+**11–16 és 10 vagy kevesebb.** Gyakori vagy folyamatos volt a nehézség. Diagnózist nem jelent, viszont indokolt időpontot kérni az orvosodhoz. Ha a „nem próbáltam” válaszok adják a pontszám nagy részét, az érték kevésbé informatív.
 
 ## Esetek
 
-Gergő, Tamás és Zoltán költött alakok. A te helyzeted tőlük eltérhet.
+Máté, Tamás és Zoltán költött alakok. A te helyzeted tőlük eltérhet.
 
-### Gergő, 29 éves, fejlesztő
+### Máté, 29 éves, fejlesztő
 
-Gergő két hónapja új kapcsolatban él. Az első közös este után félt, hogy „megint nem fog menni”, és a következő alkalmakon valóban kevésbé sikerült.
+Máté két hónapja új kapcsolatban él. Az első közös este után félt, hogy „megint nem fog menni”, és a következő alkalmakon valóban kevésbé sikerült.
 
-[példa] Gergőnél a várakozásból épülő figyelem a testre terelődött, és a kör önmagát erősítette.
+[példa] Máténél a várakozásból épülő figyelem a testre terelődött, és a kör önmagát erősítette.
 
 A barátja megkérdezi:
 
@@ -115,7 +123,7 @@ A barátja megkérdezi:
 > „És a lányra?”
 > „Arra nem nagyon.”
 
-Gergő megbeszéli a partnerével, hogy az első alkalmakon nem a „teljesítés” a cél. Pár hét alatt oldódik a feszültség.
+Máté megbeszéli a partnerével, hogy az első alkalmakon nem a „teljesítés” a cél. Pár hét alatt oldódik a feszültség.
 
 [kérdés] Mi lenne, ha a következő alkalommal a másik érintésére figyelnél a saját állapotod helyett?
 
@@ -196,10 +204,10 @@ Válassz nyugodt időpontot, nem az ágyban. Mondj el egy mondatot a nehézségr
 
 ## Mikor érdemes segítséget kérni?
 
-Háziorvost vagy urológust érdemes keresni, ha a nehézség három hónapnál régebb óta fennáll, hirtelen jött, fájdalmas, vagy közben az általános egészséged is romlott. Ha inkább a szorongás, a szégyen vagy a párod és közted lévő feszültség a fő teher, szexuálterapeuta vagy pszichológus lehet jó társ. Ha emiatt tartósan lehangolt vagy reménytelen vagy, hívhatod a Lelki Elsősegélyt a 116-123-on; ha azonnal veszélyben érzed magad, a 112 a megfelelő szám.
+Háziorvost vagy urológust érdemes keresni, ha a nehézség három hónapnál régebb óta fennáll (ez gyakorlati iránymutatás, nem diagnosztikai kritérium), hirtelen jött, fájdalmas, vagy közben az általános egészséged is romlott. Ha inkább a szorongás, a szégyen vagy a párod és közted lévő feszültség a fő teher, szexuálterapeuta vagy pszichológus lehet jó társ. Ha emiatt tartósan lehangolt vagy reménytelen vagy, hívhatod a Lelki Elsősegélyt a 116-123-on; ha azonnal veszélyben érzed magad, a 112 a megfelelő szám.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Alapok: az IIEF kidolgozása (Rosen 1997), az EF-terület pontértékei (Cappelleri 1999), az EF-pont értelmezése (Cappelleri 2016), a szexuális teljesítményszorongás (Pyke 2020).
+[kutatás] Alapok: az IIEF kidolgozása (Rosen 1997), az EF-terület pontértékei (Cappelleri 1999), az EF-pont értelmezése (Cappelleri 2016), a szexuális teljesítményszorongás (Pyke 2020), a gyógyszer-kölcsönhatás (Chrysant 2013) és a fogalmi keret (WHO; az oldal tartalmát az ellenőrzés nem tudta letölteni).
 
 A közlemények zöme klinikai, gyógyszeres vizsgálatok férfi résztvevőin alapul, tehát a tartományok nem egy véletlenszerű lakossági mintára készültek. A helyi hat tétel nem validált fordítás; sem diagnózis, sem orvosi vizsgálat helyettesítője.

@@ -143,6 +143,10 @@ In conversations about the Enmeshment schema, a common misunderstanding is that 
 
 **An unsafe relationship.** If alongside the enmeshment there is control, threat or violence, it is not a schema question: ask for help.
 
+**When keeping distance is protective.** If your family or partner abuses, threatens, intimidates, or controls nearly every step you take (coercive control), moving away is not betrayal and not a schema, but self-protection. Safety comes first. If you are in immediate danger, call 112; for emotional support and advice, 116-123 can be called around the clock, and a family support or victim support service can help too.
+
+**Hungarian context.** In Hungary, multigenerational living, caring for parents and financial dependence are common; on their own these are not a schema but a life situation. What matters is whether you have a choice and your own voice in this situation, or whether only compulsion and guilt keep it going. This paragraph is our own observation, not a research result; the study by Jin and Roopnarine also shows that the meaning of enmeshment varies by culture.
+
 ## Low, medium and high score {d}
 
 We calculate an average from the six-point items. The band below 2.7 and the band above 4.3 are the outer thirds of the range; we decided this division ourselves.

@@ -41,9 +41,9 @@ The four statements do not reveal where the feeling of "never enough" comes from
 
 [modell] Another is comparison: a learning or work environment where rankings and averages were constantly visible.
 
-[magyarázat] The third is emotional temperament: someone who is more sensitive to mistakes and finds it harder to break free from rumination may feel a greater distance in the same situation.
+[modell] The third is emotional temperament: someone who is more sensitive to mistakes and finds it harder to let go of rumination may feel a larger gap in the same situation; this is an assumption, and the scale does not measure it.
 
-[magyarázat] The fourth is the present environment: a workplace that causes burnout, a competitive community, social media that always shows someone who has "gotten further".
+[modell] The fourth is the current environment: a burnout-inducing workplace, a competitive community, social media that always shows someone who has “got further”.
 
 ## Unmet needs and inner conflict
 
@@ -87,6 +87,8 @@ The cycle does not work only on the side of strictness: procrastination also kee
 
 **Discrepancy and depression.** Alongside similar thoughts there is no diagnosis here, and a mood disorder in itself calls for separate assessment.
 
+**Self-criticism and compulsive checking.** Self-criticism is a loud inner evaluation of your performance, after which you can calm down. Compulsive checking is repeated re-checking that consumes time and energy (“is it really right?”) and does not let you rest. If you cannot stop the checking and it disrupts your day, it is worth talking it through with a professional.
+
 ## Low, medium and high score {d}
 
 The limits are local conventions, and the score is a sum (4–28).
@@ -99,18 +101,18 @@ The limits are local conventions, and the score is a sum (4–28).
 
 ## Cases
 
-The three characters, Dorka, Sándor and Margit, are products of imagination; they only illustrate possible appearances.
+The three characters, Lujza, Sándor and Margit, are products of imagination; they only illustrate possible appearances.
 
-### Dorka, 25, doctoral student
+### Lujza, 25, doctoral student
 
-Dorka's article was accepted, but she sees only its flaws. She delays every submission, because "it's not perfect yet".
+Lujza's article was accepted, but she sees only its flaws. She delays every submission, because "it's not perfect yet".
 
 > "It was accepted. What do you feel?"
 > "That the third chapter is weak."
 > "But it was accepted."
 > "Because they didn't notice."
 
-[példa] In Dorka's case, procrastination and attending to the gaps keep the cycle going.
+[példa] In Lujza's case, procrastination and attending to the gaps keep the cycle going.
 
 What is worth noticing? Where joy should be, there is the mistake.
 
@@ -144,7 +146,7 @@ What is worth noticing? The possibility of contentment is there in looking back,
 
 [kérdés] Which of your works makes you feel the most pride, and how would someone else see it?
 
-**What do the three stories show together?** Dorka procrastinates, Sándor gets exhausted, Margit looks back: the "never enough" lives in a different form in each of them, and dissatisfaction clouds progress.
+**What do the three stories show together?** Lujza procrastinates, Sándor gets exhausted, Margit looks back: the "never enough" lives in a different form in each of them, and dissatisfaction clouds progress.
 
 ## Communication examples
 
@@ -162,11 +164,15 @@ Four short trials follow. If one of them makes the dissatisfaction heavier, or b
 
 After finished work, write down three things that went well before you turn to the mistakes.
 
+*Take care:* if none comes to mind, ask a trusted person; do not force it.
+
 ### 2. When is it done?
 
 *Goal:* fixing the completion criterion in advance. *Time:* one week.
 
 Before starting, write down what the level of "done" is.
+
+*Take care:* do not tighten the criterion afterwards; if you do, note when.
 
 ### 3. A friend's standard
 
@@ -174,11 +180,15 @@ Before starting, write down what the level of "done" is.
 
 Imagine how others would evaluate the same performance if a friend of yours were showing it.
 
+*Take care:* the aim is not to judge yourself more harshly but to notice the difference between the two standards.
+
 ### 4. Minutes of contentment
 
 *Goal:* practicing joy. *Time:* three weeks.
 
 Keep two minutes after a finished task, and do nothing but notice what you have achieved.
+
+*Take care:* if anxiety comes instead of joy, shorten it to one minute, or stop.
 
 ## When is it worth asking for help?
 
