@@ -115,6 +115,12 @@ export const sourcesData8={
   "35961039",
   2023
  ],
+ "chen2015": [
+  "Chen és mtsai · Basic psychological need satisfaction, need frustration, and need strength across four cultures",
+  "Mérőeszköz- és kultúrák közötti vizsgálat",
+  "https://doi.org/10.1007/s11031-014-9450-1",
+  2015
+ ],
  "positive": [
   "Cebolla és mtsai · A synthesis of RCTs on psychological interventions fostering strengths and virtues: Evidence from 21 systematic reviews",
   "21 áttekintés összegzése",

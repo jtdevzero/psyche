@@ -276,6 +276,13 @@ Kilenc fejezet lektori javítása és bővítése (asrs.partA, ders.total, grit.
 - Mért szám: közös szöveg aránya 5,2–8,5% (kilenc fejezet), az oldalon 7,7% alatt; a szint-minimum 264/264.
 - en/de: a szerkezetet (szakaszok, bekezdések, rétegek) mindkét nyelven igazítottuk (gépi fordítás), a sorbeli apróbb javítások egy része nem került át (lásd a jelentést).
 
+## 10.68 – Lektori javítások (20. csomag)
+
+- Kilenc fejezet lektori javítása és bővítése (`bpns.AF`, `ft.U`, `imago.n52`, `maia2.body-listen`, `pulse.pss4`, `scs.CH`, `tas.DIF`, `via.kindness`, `ysq.ss`): rétegjelölők pótlása, a kérdőív tételeinek és sávjainak összhangba hozása a pontozással, forrásokra hivatkozó állítások pontosítása a PubMed-rekordok alapján, óvatosabb megfogalmazás ott, ahol az állítás nem volt alátámasztva, új szakaszok és gyakorlatok (köztük a `via.kindness` „Mikor érdemes segítséget kérni?” szakasza a 116-123 és 112 számmal).
+- Mélyfejezet-szószám és közös szöveg a generált auditból: bpns.AF 1980 / 8,7%, ft.U 1933 / 5,2%, imago.n52 1881 / 5,2%, maia2.body-listen 1582 / 8,0%, pulse.pss4 1140 (Részletesen 550) / 4,0%, scs.CH 3931 / 8,8%, tas.DIF 1983 / 9,3%, via.kindness 1800 / 8,6%, ysq.ss 3337 / 8,0%. Az oldalon a közös szöveg 7,7%.
+- `content/sources.json`: új forrás `chen2015` (nem ellenőrzött jelzéssel); a `tas.DIF` frontmatteréből kikerült a már nem hivatkozott `berenguer2019`.
+- Az en és de fordítások szerkezete követi a magyart (gépi fordítás); a nem szerkezeti szövegcserék egy része még csak magyarul frissült.
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

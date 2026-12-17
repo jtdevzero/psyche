@@ -45,9 +45,9 @@ The tension appears in two places: "I have to keep it," while you have grown tir
 
 ## What the voice sounds like in the body and in language
 
-The Upholder's voice is often commanding but quiet: "it has to be done," "I promised," "it's my job." In the body: a tight, upright posture, a hurried pace, relief at a ticked-off task, and tightness when something is left undone.
+[modell] The Upholder's inner voice is often commanding but quiet: "it has to be done," "I promised," "it's my job." In the body, for many people this may show up as a tight posture, a hurried pace, relief at a ticked-off task and tightness when something is left undone; these are examples, not criteria, and no study backs them for this model.
 
-With a low weight, a less obligatory language is heard: "we'll see," "no need to do it now." This can be ease, but it can also be the absence of a handhold.
+[modell] With a low weight, a less obligatory language may be heard: "we'll see," "no need to do it now." This can be ease, but it can also be the absence of a handhold.
 
 ## Typical automatic thoughts
 
@@ -74,7 +74,7 @@ One loop: discipline brings results, results reinforce discipline, so resting be
 
 **Work.** It pays off in planned, regulated areas. A blind spot is when even a pointless regulation isn't questioned, or when a colleague's slowness irritates you.
 
-**Health.** Regular medication, screenings and exercise are usually easier. The risk is excessive self-control, and not taking a bodily signal into account as "weakness."
+**Health.** It may be that regular medication, screenings and exercise go more easily when the plan is clear and written down; no study has shown this (see the Literature section). Do not decide about medication by type: if you find it hard to follow a prescription, talk to your doctor. The risk is excessive self-control, and not taking a bodily signal into account as "weakness."
 
 ## Strengths and blind spots
 
@@ -82,7 +82,7 @@ One loop: discipline brings results, results reinforce discipline, so resting be
 
 *Blind spots.* Rigidity, self-punishment, impatience, and your own rest and joy being pushed into the background. And a forced-choice questionnaire by its nature doesn't show how much this price harms you.
 
-[kutatás] Kirk and colleagues (2017) propose the model for understanding adherence, but they don't report whether advice tailored to the tendency helps. The description of the blind spots is therefore at the level of [modell].
+[modell] The description of the blind spots is not based on a verified study (see the Literature section), so it is a hypothesis.
 
 ## Telling it apart
 
@@ -92,11 +92,13 @@ One loop: discipline brings results, results reinforce discipline, so resting be
 
 **Upholder and Questioner.** The Questioner fulfills what they see the point of; the Upholder keeps a rule even without an explanation.
 
+**Upholder and compulsive rule-following.** The Upholder keeps the rule, but can handle it flexibly when it seems pointless: they can ask why it exists, and the order serves them. Compulsive rule-following is worth considering when giving up the rule causes unbearable anxiety, the ritual takes hours out of the day, or it no longer serves your own goal. The questionnaire does not measure this and does not diagnose it; if you recognize this in yourself, ask for help as described in the "When is it worth asking for help?" section.
+
 **Style of reaction and act.** A high number is not yet a guarantee of disciplined days, and a low one doesn't mean you never keep your word.
 
 ## Low, medium and high scores {d}
 
-The score is the sum of the Upholder answers across the twelve situations. The three bands are a local division: 0–2, 3–5 and 6–12. Because of the forced nature of the choice, you need the other three tendencies as well for the full picture.
+The score is the sum of the Upholder answers across the twelve situations. The three bands are a local division: 0–2, 3–5 and 6–12. Because of the forced nature of the choice, you need the other three tendencies as well for the full picture. Read the four numbers together. For example, if the Upholder and Obliger (O) counts are high together, expectations coming from others move you strongly; if the Upholder and Questioner (Q) counts are high together, your own standard does. This is your own reading, the questionnaire does not compute it for you, and the Upholder is in both sums, so use the numbers for orientation.
 
 **Low (0–2).** You rarely answer this way. Probably questioning, owing something to others or freedom lead more. Watch which plan dies out if nobody checks.
 
@@ -150,7 +152,7 @@ What does this show? Keeping a rule and improving it can happen together.
 
 ### Ágnes, 24, doctoral student
 
-In her first year, Ágnes wrote a schedule for every day. After three weeks she didn't touch her calendar for a month, and she was ashamed of that. Now she only thinks about the days without a schedule.
+In her first year, Ágnes wrote a schedule for every day. After three weeks she didn't touch her calendar for a month, and she was ashamed of that. Now she only thinks about the month without a schedule, not about the three weeks when it worked.
 
 [példa] The trap of Ágnes's Upholder pattern is "all or nothing."
 

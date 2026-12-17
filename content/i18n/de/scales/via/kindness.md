@@ -29,6 +29,8 @@ Zwei Grenzen sind wichtig. Die erste ist die soziale Erwünschtheit: Freundlichk
 
 [kutatás] In der Arbeit von Byrne und Kollegen (2023), die 30 Studien überblickt, gingen helfende Interventionen in 17 Studien mit guten gesundheitlichen Ergebnissen beim Helfenden einher, in 8 bei dem, der die Hilfe erhielt. Unter den Interventionen waren Akte der Freundlichkeit am zahlreichsten (12 Studien).
 
+[magyarázat] Freundlichkeit kann viele Formen haben: Tat (Hilfe, ein Gefallen), Wort (Anerkennung, Ermutigung) und Aufmerksamkeit (du bemerkst, was der andere braucht). Die drei Items decken vor allem die Freude am Helfen, das freundliche Selbstbild und die Aufmerksamkeit ab; die Freundlichkeit in Worten kann fehlen, ebenso jemand, der in Taten freundlich ist, sich aber nicht dafür hält (siehe Tamás' Fall). Auch bei niedrigem Wert kann also Freundlichkeit in anderer Form vorhanden sein.
+
 [magyarázat] All das ist ein Ergebnis auf Gruppenebene; es sagt nicht, dass jedes Helfen guttut oder dass glücklich ist, wer viel hilft. Die Forschenden weisen selbst darauf hin, dass weitere Untersuchungen nötig sind.
 
 ## Woher es kommen kann {d}
@@ -197,10 +199,14 @@ Bitte jemanden um eine Kleinigkeit und achte darauf, was du fühlst.
 
 *Achtung:* Wenn die Bitte sehr beängstigend ist, fang mit einer kleineren an.
 
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Freundlichkeit ist keine Pflicht, und es ist nicht schlimm, wenn du davon müde wirst. Es lohnt sich, eine Fachperson aufzusuchen, wenn dich das Helfen seit Wochen erschöpft, du dich zynisch oder leer fühlst, du nicht Nein sagen kannst, weil es Schuld oder Angst auslöst, oder du das Gefühl hast, dass andere dich regelmäßig ausnutzen. Dasselbe gilt, wenn du hinter deiner Freundlichkeit eher Zwang oder Angst spürst. Ein Hausarzt oder eine Psychologin kann helfen zu sortieren, was Last und was Wahl ist. Wenn du zusammenbrichst oder Gedanken an Selbstverletzung im Kopf hast, wartet die Lelki Elsősegély (Seelische Erste Hilfe) unter 116-123 (Ungarn) auf deinen Anruf; bei unmittelbarer Gefahr ruf die 112 an.
+
 ## Literatur und Grenzen {d}
 
-[kutatás] Als Hintergrund dienten der Überblick von Seligman und Kollegen (2005) und die VIA-Untersuchung von McGrath und Wallace (2021). Von der Wirkung helfenden Verhaltens auf das Wohlbefinden handeln die Experimente von Aknin und Kollegen (2013) und der Überblick von Byrne und Kollegen (2023), vom Zusammenhang zwischen Persönlichkeit und helfendem Verhalten die Metaanalyse von Thielmann und Kollegen (2020). Weziak-Bialowolska und Kollegen (2021) fanden in zwei Folgeuntersuchungen (1209 und 495 Personen), dass eine auf das Wohl anderer gerichtete Haltung im Zeitverlauf mit besserem Wohlbefinden, geringerer Angst, Depression und Einsamkeit einherging; das sind Beobachtungsdaten, die keine Ursache und Wirkung beweisen. Nach der Zusammenfassung von Cebolla und Kollegen (2025) sind auf Freundlichkeit gerichtete Interventionen eines der am besten belegten Gebiete.
+[kutatás] Als Hintergrund dienten der Überblick von Seligman und Kollegen (2005) und die VIA-Untersuchung von McGrath und Wallace (2021). Von der Wirkung helfenden Verhaltens auf das Wohlbefinden handeln die Experimente von Aknin und Kollegen (2013) und der Überblick von Byrne und Kollegen (2023), vom Zusammenhang zwischen Persönlichkeit und helfendem Verhalten die Metaanalyse von Thielmann und Kollegen (2020). Weziak-Bialowolska und Kollegen (2021) fanden in zwei Folgeuntersuchungen (1209 und 495 Personen), dass eine auf das Wohl anderer gerichtete Haltung im Zeitverlauf mit besserem Wohlbefinden, geringerer Angst, Depression und Einsamkeit einherging; das sind Beobachtungsdaten, die keine Ursache und Wirkung beweisen. Nach der Zusammenfassung von Cebolla und Kollegen (2025) ist Freundlichkeit eine der fünf am besten belegten Stärken, die Zahl der Untersuchungen ist allerdings gering.
 
 [magyarázat] Keine der Quellen hat die lokale Fassung mit drei Items untersucht.
 
-Was ausgespart bleibt: Der Wert ist ein Selbstbild, das die soziale Erwünschtheit zur erwünschten Antwort hinzieht; die Übersetzung wurde nicht überprüft, die drei Bereiche habe ich mir ausgedacht, und keine Fachperson hat es gelesen. Freundlichkeit ist keine Pflicht und keine Diagnose. Wenn Helfen dich erschöpft oder du das Gefühl hast, dass andere dich ausnutzen, lohnt es sich, mit einem Psychologen zu sprechen. Wenn du zusammenbrichst, hilft die Lelki Elsősegély (Seelische Erste Hilfe) unter 116-123 (Ungarn); wenn du in unmittelbarer Gefahr bist, ruf die 112 an. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+Was ausgespart bleibt: Der Wert ist ein Selbstbild, das die soziale Erwünschtheit zur erwünschten Antwort hinzieht; die Übersetzung wurde nicht überprüft, die drei Bereiche haben wir selbst festgelegt, und keine Fachperson hat es gelesen. Freundlichkeit ist keine Pflicht und keine Diagnose. Zur Hilfesuche siehe den Abschnitt „Wann lohnt es sich, Hilfe zu suchen?“.
