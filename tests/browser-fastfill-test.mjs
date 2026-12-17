@@ -41,6 +41,12 @@ try{
   assert.match(await page.locator('#jump>summary').textContent(),/Kérdések · 205 megválaszolatlan/,'39 válasz maradt a visszavonás után')
   for(const s of ['#zen7','#auto','#delay4','#mark','#reviewLink','#liveScores>summary','#jump>summary'])assert.ok(await page.locator(s).isVisible(),s+' látható az Eszközök alatt')
   for(const b of await page.locator('#qtools summary,#qtools button,#qtools a.tag,#qtools label').all()){const bb=await b.boundingBox();assert.ok(bb.height>=44-1,'eszköz célpont ≥ 44 px: '+await b.textContent()+' '+bb.height)}
+  // nyitott panelnél a kérdés szövege a viewporton belül, nem takart, a gombok helye változatlan
+  const op=await page.evaluate(()=>{const q=document.querySelector('#prompt7'),r=q.getBoundingClientRect(),b=document.querySelector('.qbody').getBoundingClientRect(),t=document.querySelector('#qtools').getBoundingClientRect(),y=document.querySelector('[data-opt]').getBoundingClientRect().y;const hit=document.elementFromPoint(r.left+r.width/2,r.top+Math.min(r.height,20)/2);return {top:r.top,bottom:r.bottom,bodyTop:b.top,bodyBottom:b.bottom,toolsBottom:t.bottom,y,vh:innerHeight,covered:!q.contains(hit)&&hit!==q,h:r.height}})
+  assert.ok(op.top>=op.bodyTop-1&&op.top+Math.min(op.h,40)<=op.bodyBottom&&op.top>=op.toolsBottom-1&&op.bottom>0&&!op.covered,`${w}×${h} nyitott panel: a kérdés látszik (${JSON.stringify(op)})`)
+  assert.ok(Math.abs(op.y-ref[0])<=1,'nyitott panelnél a gombok nem mozdulnak')
+  await page.keyboard.press('Escape');assert.equal(await page.locator('#qtools[open]').count(),0,'Escape zár');assert.ok(await page.evaluate(()=>document.activeElement.matches('#qtools>summary')),'a fókusz a nyitógombra tér vissza')
+  await page.locator('#qtools>summary').tap()
   assert.equal(await page.locator('[role=radiogroup]').count(),1);assert.equal(await page.locator('[data-opt][tabindex="0"]').count(),1)
   await page.screenshot({path:process.env.SHOT?`${process.env.SHOT}/tools-open-${w}x${h}.png`:undefined})
   assert.equal(errors.length,0,errors.join())

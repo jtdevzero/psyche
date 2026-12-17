@@ -993,5 +993,5 @@ body.focus4 main .panel:has(.qhead){height:100dvh;min-height:0;overflow:hidden}
 .qdock .qnav{margin-top:0}
 .qbody[data-len=l] #prompt7{font-size:clamp(16px,4.5vw,18px)}
 .qbody[data-len=xl] #prompt7{font-size:15px;line-height:1.25}
-.qhead .qtoolsbox[open]{max-height:45dvh;overflow-y:auto}
+.qhead .qtoolsbox[open]{max-height:max(132px,24dvh);overflow-y:auto;overscroll-behavior:contain;border-bottom:1px solid var(--line)}.qhead .qtoolsbox[open]>summary{position:sticky;top:0;z-index:2;background:var(--surface,#fff);min-height:36px}.qhead .qtoolsbox[open]>.row{margin:2px 0}.qhead,.qhead+progress,.qsec{flex:0 0 auto}
 }

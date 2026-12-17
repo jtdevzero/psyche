@@ -328,6 +328,7 @@ function question(id){
  <div class="qdock"><div role="radiogroup" aria-labelledby="prompt7" id="optgroup">${opts.map((o,j)=>`<button class="option ${selected===j?'chosen':''}" role="radio" aria-checked="${selected===j}" tabindex="${(selected==null?j===0:selected===j)?0:-1}" data-opt="${j}"><b>${j+1}</b> ${clean(o.l)}</button>`).join('')}</div>
  <div class="row sp qnav"><button id="prev" ${d.pos?'':'disabled'}>← Előző</button><button id="undo4" ${undo4?.d===d?'':'disabled'}>↶ Visszavonás</button><button class="btn" id="next" ${selected==null?'disabled':''}>${returnToReview?'Vissza az áttekintéshez':missing<0?'Kiértékelés':last?'Hiányzó válasz →':'Tovább →'}</button></div></div>`)
  $('#qtools').ontoggle=e=>{toolsOpen=e.currentTarget.open}
+ $('#qtools').onkeydown=e=>{if(e.key==='Escape'&&e.currentTarget.open){e.currentTarget.open=false;e.currentTarget.querySelector('summary').focus()}}
  const zen=$('#zen7')
  zen.setAttribute('aria-pressed',String(document.body.classList.contains('zen7')))
  zen.onclick=()=>{zen.setAttribute('aria-pressed',String(document.body.classList.toggle('zen7')));$('#prompt7').focus()}
