@@ -23,9 +23,9 @@ It gives no answer on whether your love is healthy, nor on whether you are contr
 
 ## How it works {d}
 
-In the experience of Mania, the other's attention is a fluctuating source of energy. When it is present and answering, euphoria arrives, the feeling of "I am enough"; when it is missing or uncertain, attention sticks to the signs: the late reply, the tone, the "seen but didn't write" message. In the body this can show up as a tight stomach, sleep disturbance, headache, worsening concentration.
+[modell] In the experience of Mania, the other's attention is a fluctuating source of energy. When it is present and answering, euphoria arrives, the feeling of "I am enough"; when it is missing or uncertain, attention sticks to the signs: the late reply, the tone, the "seen but didn't write" message. In the body this can show up as a tight stomach, sleep disturbance, headache, worsening concentration.
 
-One possible cycle: uncertainty, anxiety, seeking reassurance (a message, a call, checking), temporary relief, then the next uncertainty. The calm lasts only briefly, because it resolved not the cause of the anxiety but its symptoms. The more often reassurance works, the more you need the next dose.
+[modell] One possible cycle: uncertainty, anxiety, seeking reassurance (a message, a call, checking), temporary relief, then the next uncertainty. The calm lasts only briefly, because it resolved not the cause of the anxiety but its symptoms. The more often reassurance works, the more you need the next dose.
 
 [kutatás] Hammock and Richardson (2011) looked at the individual stages of the relationship separately. Mania and Agape appeared most in the everyday maintenance of the relationship, together with commitment and fidelity. At the time of a breakup the same two styles, plus Eros, went along with more painful emotions.
 
@@ -160,7 +160,7 @@ Possible sentences, not prescriptions.
 
 ## Exercises
 
-Four exercises follow. If one of them rather heightens your restlessness, break it off and tell someone.
+Five exercises follow. If one of them rather heightens your restlessness, break it off and tell someone.
 
 ### 1. The wave diary
 
@@ -193,6 +193,14 @@ List three things that depend on you and give you security (a friend, exercise, 
 Formulate one sentence with which you tell your partner your need (not the suspicion).
 
 *Be careful:* if your partner is hurtful or threatening, do not discuss it alone.
+
+### 5. Calming the body while you wait
+
+*Goal:* to have something concrete to do while waiting. *Time:* two to three minutes, then ten minutes of movement.
+
+When you tense up waiting for a reply, slow your breathing: count to four as you breathe in, six to eight as you breathe out. Then get up, walk or stretch. The ten-minute rule works better with this.
+
+*Be careful:* if you feel dizzy, just walk instead of breathing exercises.
 
 ## When is it worth seeking help?
 

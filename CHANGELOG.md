@@ -2,6 +2,15 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.68 – Lektori javítások (09. csomag)
+
+- **Fejezetek:** audit.C, des.AMN, grit.total, las.mania, obgy.KE, rrs.reflect, smi.healthy, via.bravery, ysq.ed. A lektori jelentés (SÚLYOS 1, KÖZEPES 25, KISEBB 50, ELLENŐRIZENDŐ 25, BŐVÍTENDŐ 33) tételei javítva vagy bővítve; a VIZUÁLIS tételek külön listába kerültek, nem készültek el.
+- **Pontozás és sáv:** a kérdőívfájlok nem változtak. A des.AMN fejezet a `funkcio.mjs` összpontszám-címkéit (Tipikus / Emelt / Klinikailag jelentős, 15 és 30) helyi, nem validált megegyezésként nevezi meg; a grit.total, smi.healthy és obgy.KE sávhatára a kódhoz igazodik (4,00 már magas); az audit.C alskálára kimondott házi harmadolás szerepel.
+- **Források a PubMed-absztraktból újra ellenőrizve:** Nadkarni 2019 (54 tanulmány, a határértékek tartománya), Keyes 2010, Lyssenko 2018, Beker 2024, Kate 2020, Jachimowicz 2018, Rimfeld 2016 (az r = 0,53 az erőfeszítés-alskálára és 16 évesekre vonatkozik), Lee 2014, Pichon 2020, Pérez-Díaz 2026, Sheeran 2016, Gustafsson 2017, Ng 2017, McGrath 2014, Roberts 2006, Vaillancourt-Morel 2023, Yakın és Arntz 2023. Javított állítások: Huang 1999 (a 24 és 18 tételes forma Hendrick és mtsaié), Yakın és Arntz (az „10” a témák, nem a résztvevők száma). Új hivatkozás: Wrosch 2003 (grit.total), Lee 2009 (des.AMN); kikerült: via.bravery Roberts 2006, las.mania hazan1987 és benfante2024, smi.healthy `mode`.
+- **Tartalmi bővítés:** audit.C (italegység, házi sávok, biztonsági pontok), des.AMN (alskálák, biztonság, kivizsgálás), grit.total (5. gyakorlat, elengedés), las.mania (5. gyakorlat, kontrollált fél jelei), obgy.KE (négy tétel, kockázati típusok, BFNE-II), rrs.reflect (4. gyakorlat, „Hogyan?”), smi.healthy (tételenkénti olvasás), via.bravery (VIA-keret, bejelentés, önálló segítségkérés szakasz), ysq.ed (5–6-os válaszok mutatója, önálló segítségkérés szakasz, alexitímia).
+- **Szószám (tools/content-audit.mjs):** mind a 264 skála teljesíti a szint minimumát; a Mélyebben szint: audit.C 1996, des.AMN 1877, grit.total 1509 (C-szint, Részletesen 655 a 600-as sáv fölött), las.mania 1975, obgy.KE 1844, rrs.reflect 1779, via.bravery 1613, smi.healthy 3293, ysq.ed 3509.
+- **en/de:** a szerkezet (blokkok, szakaszok) igazítva, az újonnan beszúrt szakaszok gépi fordítással; a módosított mondatok en/de változata több helyen elavult (lásd a PR-ben).
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

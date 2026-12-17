@@ -22,9 +22,9 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-Három tételről van szó: az ivás gyakoriságáról, az ilyen napokon jellemző mennyiségről, és arról, milyen gyakran fordul elő egyszerre nagyobb mennyiség. Mindegyik 0–4 pontot ér, a három összege 0 és 12 között lehet. A tételeket az elmúlt évre vonatkoztatva kell kitölteni, és a kérdőív megadja, mit tekint egy italnak.
+Három tételről van szó: az ivás gyakoriságáról, az ilyen napokon jellemző mennyiségről, és arról, milyen gyakran fordul elő egyszerre nagyobb mennyiség. Mindegyik 0–4 pontot ér, a három összege 0 és 12 között lehet. A tételeket az elmúlt évre vonatkoztatva kell kitölteni, és a kérdőív megadja, mit tekint egy italnak: kb. 10 gramm alkoholt, vagyis 2,5 dl sört, 1 dl bort vagy 3 cl töményet. Ezen múlik a második tétel pontja, ezért érdemes így számolnod.
 
-Az AUDIT-et Saunders és munkatársai 1993-ban írták le: hat országot érintő WHO-projektből keletkezett, egy 150 tételes felmérésből választották ki a tíz kérdést, 1888 alapellátásban megjelent ember adatai alapján. A tíz tétel három területet fed le: fogyasztás, ivási viselkedés és alkoholhoz kötött problémák. Ebben a három fogyasztási tételben benne van az az AUDIT-C rövid változat, amelyet Bush és munkatársai 1998-ban írtak le: egy amerikai veteránklinikákon végzett vizsgálatban a három kérdés a nagymértékű ivás kimutatásában hasonlóan teljesített, mint a teljes AUDIT.
+Az AUDIT-et Saunders és munkatársai 1993-ban írták le: hat országot érintő WHO-projektből keletkezett, egy 150 tételes felmérésből választották ki a tíz kérdést, 1888 alapellátásban megjelent ember adatai alapján. A tíz tétel három területet fed le: fogyasztás, ivási viselkedés és alkoholhoz kötött problémák. Ez a három tétel egyben az AUDIT-C rövid változat is, amelyet Bush és munkatársai 1998-ban írtak le: egy amerikai veteránklinikákon végzett vizsgálatban (a mintában nők nem szerepeltek) a három kérdés a nagymértékű ivás kimutatásában hasonlóan teljesített, mint a teljes AUDIT.
 
 A felületen futó változat helyi fordítás, validálását nem találtam. A fogyasztási alskálához nem rendelünk sávot: a nemzetközi irodalom a teljes pontszámra és az AUDIT-C-re ad javaslatokat, és ezek országonként is eltérnek.
 
@@ -38,7 +38,7 @@ A hétköznapi folyamat: valamilyen helyzetben, például társaságban, fáradt
 
 [kutatás] Reinert és Allen 2007-es áttekintése szerint az AUDIT pszichometriai tulajdonságai, mint az újratesztelési megbízhatóság és a belső konzisztencia, kedvezőek, a három fogyasztási kérdésből álló AUDIT-C pontossága közelítőleg megegyezik a teljes AUDIT-éval, ugyanakkor a kockázatos ivás kimutatásához, valamint nőknél a függőség vagy káros használat azonosításához az eredetileg ajánlott 8 pontos határértéket le kellene csökkenteni.
 
-[magyarázat] A határértékek tehát nem rögzítettek. Nadkarni és munkatársai 2019-es áttekintése, amely alacsony és közepes jövedelmű országok 54 tanulmányát vizsgálta, azt mutatta, hogy a használt határértékek kulturális és mintabeli különbségek miatt tág tartományban mozognak. A hazai viszonyokra vonatkozó, validált magyar határértékeket nem találtam, ezért a felület sem állít ilyet a fogyasztási résznél.
+[magyarázat] A határértékek tehát nem rögzítettek. Nadkarni és munkatársai 2019-es áttekintése alacsony és közepes jövedelmű országokban 54 olyan tanulmányt talált, amely a WHO ajánlásától eltérő határértéket használt; a pszichometriai eredményt közlő tizenkettőben a kockázatos ivás határa >3 és >5, a káros ivásé >5 és >16 között mozgott. A határértékek tehát kultúrától és mintától függően tág tartományban jók. A hazai viszonyokra vonatkozó, validált magyar határértékeket nem találtam, ezért a felület sem állít ilyet a fogyasztási résznél.
 
 ## Honnan alakulhat ki {d}
 
@@ -104,13 +104,13 @@ A fenntartó kör: az ital rövid távon jó érzést vagy enyhülést ad, ezér
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Erre az alskálára nincs közölt küszöb; az alábbi három szint csupán olvasási segéd, házi megegyezés, helyi fordítás alapján, amely nem validált.
+Erre az alskálára nincs közölt küszöb. Az alábbi három szint házi megegyezés: a 0–12-es tartomány nagyjából egyenlő harmada (0–4, 5–8, 9–12), olvasási segédként, helyi fordítás alapján, nem validált. A közölt AUDIT-C-vágópontok mintától és nemtől függenek, és Reinert és Allen a teljes AUDIT 8 pontos határát is csökkentendőnek tartja, ezért ezeket a felület nem veszi át.
 
-**Alacsony.** A fogyasztás gyakorisága és jellemző mennyisége az elmúlt évben mérsékeltnek mutatkozik. Ez nem jelent védettséget: ha a kontroll- vagy következménykérdésekre magasabb pontszámot adtál, azok is fontosak.
+**Alacsony (0–4).** Az elmúlt évben ritkábban ittál, és ilyenkor kisebb mennyiséget. Ez nem jelent védettséget: ha a kontroll- vagy következménykérdésekre magasabb pontszámot adtál, azok is fontosak.
 
-**Közepes.** A fogyasztás jelentős szerepet tölt be az életedben. Érdemes megnézni, milyen helyzetekhez kötődik, és hogyan érzed magad velük.
+**Közepes (5–8).** Rendszeresen iszol, vagy ilyenkor többet. Érdemes megnézni, milyen helyzetekhez kötődik, és hogyan érzed magad velük.
 
-**Magas.** Az ital gyakran, esetleg nagyobb adagokban van jelen. Ez nem ítélet. Ha a teljes AUDIT-pontod eléri a 20-at, az oldal támogató tájékoztatót jelenít meg, és jó pont lehet egy beszélgetés a háziorvossal vagy egy addiktológiai ellátóval.
+**Magas (9–12).** Az ital gyakran, esetleg nagyobb mennyiségben van jelen. Ez nem ítélet. Ha a teljes AUDIT-pontod eléri a 20-at, az oldal támogató tájékoztatót jelenít meg. Érdemes lehet beszélni a háziorvossal vagy egy addiktológiai ellátóval.
 
 ## Esetek
 
@@ -138,7 +138,7 @@ Ami feltűnő: a minta felismerése nem vádolás volt, hanem kérdés.
 
 Eszter társasági emberként ismert, és a baráti alkalmak mind italhoz kötöttek. Nem érzi problémának, de a barátja szerint egyre többször beszélnek arról, hogy „megint nagy volt az este”.
 
-[példa] Eszternél a társas norma elfedi a mintát, és a fiatal kor miatt a környezete is hasonlóan működik.
+[példa] Eszternél a társas norma elfedi a mintát, és lehet, hogy a környezete is hasonlóan működik.
 
 A barátja kérdezi:
 
@@ -154,7 +154,7 @@ Ami feltűnő: a társas környezet változtatása nem a barátság feladása.
 
 ### Pál, 63 éves, nyugdíjas műszerész
 
-Pál a feleségét elvesztette két éve. Az esti ital egyre több időt tölt ki, és a gyerekei aggódnak. Ő azt mondja, „öreg ember már, hagyják”.
+Pál a feleségét elvesztette két éve. Az esti ital egyre több időt tölt ki, és a gyerekei aggódnak. Ő azt mondja: „Jól vagyok, hagyjatok.”
 
 [példa] Pál esti italában a gyász és az egyedüllét húzódik meg; az üres estéket tölti ki.
 
@@ -217,7 +217,7 @@ Keress olyan tevékenységet, amely ugyanazt a szükségletet más módon elég�
 
 ## Mikor érdemes segítséget kérni?
 
-Keress fel háziorvost vagy addiktológiai ellátót, ha úgy érzed, az ital nagyobb helyet foglal, mint szeretnéd, ha a környezeted aggódik, ha testi panaszaid vannak, vagy ha a teljes AUDIT-eredményed magas. A segítségkérés nem szégyen: Keyes és munkatársai egy amerikai felmérésben azt találták, hogy aki erősebb megbélyegzést észlelt, annak kisebb volt az esélye, hogy ellátást vegyen igénybe, vagyis a szégyen maga is akadály. Ha rendszeresen sokat iszol, hirtelen abbahagyás előtt orvossal egyeztess. Bajban a 116-123 Lelki Elsősegély-vonalat hívhatod; közvetlen életveszélyben a 112 a megfelelő szám.
+Keress fel háziorvost vagy addiktológiai ellátót, ha úgy érzed, az ital nagyobb helyet foglal, mint szeretnéd, ha a környezeted aggódik, ha testi panaszaid vannak, vagy ha a teljes AUDIT-eredményed magas. A segítségkérés nem szégyen: Keyes és munkatársai egy amerikai felmérésben az alkoholzavarral élő felnőtteknél azt találták, hogy akik erősebb megbélyegzést észleltek a társadalom részéről, azoknál kisebb volt az esély arra, hogy valaha igénybe vegyenek ellátást, vagyis a szégyen maga is akadály lehet. Ha rendszeresen sokat iszol, a hirtelen abbahagyás elvonási tüneteket okozhat, ezek között súlyosakat is, ezért előtte orvossal egyeztess. Ugyanígy szólj az orvosnak, ha gyógyszert szedsz, terhes vagy, vagy ha az ivás után vezetnél: ilyenkor az alkohol különösen veszélyes. A háziorvos tud eligazítani, melyik addiktológiai ellátóhoz érdemes fordulnod. Bajban a 116-123 Lelki Elsősegély-vonalat hívhatod; közvetlen életveszélyben a 112 a megfelelő szám.
 
 ## Szakirodalom és korlátok {d}
 

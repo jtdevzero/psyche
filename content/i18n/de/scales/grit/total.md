@@ -103,6 +103,8 @@ Die Beständigkeit des Interesses wird durch Langeweile, neue Möglichkeiten und
 
 **Zwanghafter Antrieb.** Zwischen Durchhalten und nicht aufhören können liegt eine Grenze, die die Skala nicht zieht.
 
+**Loslassen und Aufgeben.** Das Gegenteil von Durchhalten ist nicht immer Aufgeben: Der bewusste Abschied von einem unerreichbaren Ziel kann ebenfalls Anstrengung sein. In drei Studien von Wrosch u. a. (2003) konnte die Fähigkeit, ein Ziel loszulassen und sich einem neuen zuzuwenden, mit besserem Wohlbefinden einhergehen, und beides konnte sich gegenseitig verstärken. Das heißt nicht, dass du etwas aufgeben solltest, nur dass das Abwägen zum Durchhalten gehören kann.
+
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Die drei Bereiche sind die Bequemlichkeitseinteilung dieser Seite; eine Bevölkerungsnorm steht nicht dahinter.
@@ -182,7 +184,7 @@ Worauf solltest du achten? Durchhalten braucht Nahrung.
 
 ## Übungen
 
-Vier kleine Ideen zum Ausprobieren. Wenn die Anspannung steigt, deine Stimmung sinkt oder dir der Gedanke kommt, dir selbst etwas anzutun, brich die Übung ab und sprich mit jemandem.
+Fünf kleine Ideen zum Ausprobieren. Wenn die Anspannung steigt, deine Stimmung sinkt oder dir der Gedanke kommt, dir selbst etwas anzutun, brich die Übung ab und sprich mit jemandem.
 
 ### 1. Die Drei-Monats-Probe
 
@@ -215,6 +217,14 @@ Schreib nach einem Misserfolg einen Satz auf: Was habe ich gelernt, was probiere
 Plane in einem langen Projekt die Pausen im Voraus.
 
 *Pass auf:* Eine Pause ist kein Misserfolg.
+
+### 5. Ausstiegskriterien im Voraus
+
+*Ziel:* das Loslassen planen, bevor Sturheit entscheidet. *Dauer:* 15 Minuten, danach vierteljährlich eine Durchsicht.
+
+Wähle ein längeres Ziel, in das du viel Kraft gesteckt hast. Schreibe im Voraus auf, bei welchem Zeichen du sagen würdest, dass es nicht mehr deins ist: bei welchen Kosten, wie viel Zeit oder welcher Wertänderung. Frage dich: Würde ich heute damit beginnen? Setze ein Datum für die nächste Durchsicht.
+
+*Pass auf:* Loslassen ist kein Aufgeben. Wenn die Entscheidung sehr schmerzt oder deine Gesundheit oder dein Geld betrifft, sprich sie mit jemandem durch.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 

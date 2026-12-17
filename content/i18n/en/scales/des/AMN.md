@@ -17,6 +17,8 @@ title: Memory gaps (amnesia)
 
 The platform assigns eight statements here: the feeling of "how did I get here?", clothes and purchases you do not remember, strangers greeting you as an acquaintance, a relative or friend you are told you did not recognize, uncertainty between a lie and reality, and notes that you do not remember. You answer in steps of ten, between 0 and 100%, and the subscale is the average of the eight.
 
+The DES-II has three subscales and five items that belong to none of them. Absorption (getting lost in a film or a fantasy) is the mildest and most common experience; depersonalization and amnesia are rarer. Read the total and the subscale together: if only Amnesia is high, that does not mean a disorder, and if only Absorption is high, it more often points to an absorbed, imaginative nature. The item about driving (item 1) counts toward the total but not toward this subscale.
+
 This is not a memory test: it is a self-report that records what you experience, not what has actually been left out. It cannot be used as a diagnostic tool. I found no validation of the Hungarian translation, and the band limits around 15 and 30 are a local convention.
 
 It does not distinguish deliberate forgetting, absent-mindedness, a gap caused by a substance, and a lasting, unusual memory disturbance. Only an examination can decide that.
@@ -38,6 +40,8 @@ The questionnaire does not show the cause, and several factors may be present at
 [modell] Possible routes: lasting lack of sleep and tiredness; alcohol or another substance, a medication side effect; head injury, epilepsy or another physical origin; narrowing of attention during strong stress; attention deficit and absent-mindedness; unprocessed memory gaps left over from burdensome periods in the past; simple measurement uncertainty.
 
 [kutatás] In a large sample of university students (Kate et al., 2020, 98 studies, 31,905 people), DES scores differed considerably from country to country, which suggests that the result is shaped by the environment and the measurement too.
+
+[kutatás] At the group level, dissociation scores are higher in diagnostic groups linked to burdensome experiences: Lyssenko et al. (2018) found a mean above 25 in PTSD. This is an average and does not apply to you: a burdensome life is not a certain explanation for gaps, and gaps also occur without one.
 
 [magyarázat] No individual cause can be read from this either. The important question is when the gaps occur, what comes before them, and what your doctor says.
 
@@ -71,6 +75,8 @@ Maintaining cycle: the gap frightens you, the fear worsens the night and attenti
 **Friendship.** Misleading encounters ("do I know you?") can cause confusion and shame.
 
 **Work.** Missing deadlines and meetings can be a problem, and external systems (a calendar, a list) help a lot.
+
+**Safety.** If gaps occurred while you were driving or operating a machine, or if you work night shifts, this matters more than the shame: talk to a doctor about it, and until it is clarified, be especially careful with driving and dangerous machines.
 
 ## Strengths and blind spots
 

@@ -5,7 +5,7 @@ instrument: des
 tier: B
 status: mintafejezet
 review: nincs
-sources: [lyssenko2018, thomasanterion2017, beker2024, kate2020]
+sources: [lyssenko2018, thomasanterion2017, beker2024, kate2020, lee2009]
 related: [des.ABS, des.DPD, cbi.P, bf.N, ders.aware]
 updated: 2026-12-15
 ---
@@ -22,9 +22,11 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-A felület nyolc állítást rendel ide: a „hogyan kerültem ide?" érzése, nem emlékezett ruha és vásárlás, idegenek ismerősként köszönése, mások szerint fel nem ismert rokon vagy barát, bizonytalanság egy hazugság és a valóság között, valamint olyan jegyzetek, amelyekre nem emlékszel. Tízes lépésekben, 0–100% között válaszolsz, és az alskála a nyolc átlaga.
+A felület nyolc állítást rendel ide: a „hogyan kerültem ide?" érzése, nem emlékezett ruha és vásárlás, idegenek ismerősként köszönése, mások szerint fel nem ismert rokon vagy barát, bizonytalanság egy hazugság és a valóság között, annak a nyoma, hogy megcsináltál valamit, de nem emlékszel rá, valamint olyan jegyzetek vagy rajzok, amelyekre nem emlékszel. Tízes lépésekben, 0–100% között válaszolsz, és az alskála a nyolc átlaga.
 
-Ez nem emlékezettesztet jelent: önbeszámoló, amely azt rögzíti, mit tapasztalsz, nem azt, ténylegesen mi maradt ki. Diagnosztikus eszközként nem használható. A magyar fordítás validációját nem találtam, a 15 és 30 körüli sávhatár helyi megegyezés.
+A DES-II három alskálát és öt, alskálába nem sorolt tételt tartalmaz. Az Abszorpció (belemerülés egy filmbe, fantáziába) a legenyhébb és legelterjedtebb élmény, a Depersonalizáció és az Amnézia ennél ritkább. Az összpontszámot és az alskálát együtt olvasd: ha csak az Amnézia magas, az még nem jelent zavart, és ha csak az Abszorpció, az inkább a belemerülő, képzeletgazdag alkatra utal. Az autóvezetésre kérdező tétel (1.) az összpontszámba számít bele, ebbe az alskálába nem.
+
+Ez nem emlékezettesztet jelent: önbeszámoló, amely azt rögzíti, mit tapasztalsz, nem azt, ténylegesen mi maradt ki. Diagnosztikus eszközként nem használható. A magyar fordítás validációját nem találtam. A 15 és 30 körüli sávhatár helyi megegyezés: a kérdőív az összpontszámnál ugyanezekkel a határokkal „Tipikus”, „Emelt” és „Klinikailag jelentős” címkét használ, de ez a helyi fordításra nem validált, és semmilyen diagnózist nem jelent.
 
 Nem különbözteti meg a szándékos elfelejtést, a szétszórtságot, a hatóanyag okozta kiesést és a tartós, szokatlan emlékezeti zavart. Ezt csak vizsgálat tudja eldönteni.
 
@@ -34,7 +36,7 @@ Nem különbözteti meg a szándékos elfelejtést, a szétszórtságot, a ható
 
 [kutatás] Thomas-Antérion (2017) áttekintése szerint a disszociatív amnézia a pszichológiai megterhelés mellett olykor enyhe neurológiai epizódok után jelentkezik, képalkotó vizsgálatban morfológiai eltérés nélkül, és a szerző a „funkcionális amnézia" kifejezést tartja semlegesebbnek, mert nem előlegezi meg az eredetet.
 
-[kutatás] A disszociatív identitászavarban a bejelentett identitások közötti emlékezetkiesésről szóló vizsgálatok (Beker és mtsai, 2024) szerint a mért emlékezeti átjárás részleges volt, és a szerzők a beszámolt amnézia és a laboratóriumi eredmények közötti eltérésre hívják fel a figyelmet.
+[kutatás] Egy szűk, klinikai csoportról, a disszociatív identitászavarral élőkről szól Beker és mtsai (2024) áttekintése, nem az általános lakosságról, és nem arról, ami veled történik. A szerzők a bejelentett identitások közötti emlékezetkiesést vizsgálták: a vizsgálatok egy része részleges emlékezeti átjárást mutatott, más része az amnéziához közelebbi mintát, és a módszertani korlátok (kis, egynemű minta, kevés vizsgált emlékezeti terület) miatt végleges következtetést nem vontak le.
 
 [magyarázat] Ebből azt érdemes elvinni, hogy a „nem emlékszem" élmény és a valóban elveszett emlék nem mindig ugyanaz, és hogy egyetlen kérdőívből nem derül ki, melyik áll fenn.
 
@@ -42,9 +44,11 @@ Nem különbözteti meg a szándékos elfelejtést, a szétszórtságot, a ható
 
 A kérdőív az okot nem mutatja, és több tényező egyszerre is szerepelhet. Ezekből nem következik, hogy a kiesések mögött bármilyen konkrét esemény állna.
 
-[modell] Lehetséges útvonalak: tartós alváshiány és fáradtság; alkohol vagy más hatóanyag, gyógyszermellékhatás; fejsérülés, epilepszia vagy más testi eredet; erős stressz idején a figyelem beszűkülése; figyelemhiány és szétszórtság; a múltbeli megterhelő időszakokból megmaradt, feldolgozatlan emlékezeti hézagok; egyszerű mérési bizonytalanság.
+[modell] Lehetséges útvonalak: tartós alváshiány és fáradtság; alkohol vagy más hatóanyag, gyógyszermellékhatás; fejsérülés, epilepszia vagy más testi eredet; erős stressz idején a figyelem beszűkülése; figyelemhiány és szétszórtság; egyszerű mérési bizonytalanság. Volt, aki megterhelő időszakok után számol be emlékezeti hézagokról, de ennek okáról a kutatás nem ad egyértelmű választ.
 
-[kutatás] Egyetemisták nagy mintáján (Kate és mtsai, 2020, 98 vizsgálat, 31 905 fő) a DES pontszámok országonként jelentősen eltértek, ami arra utal, hogy az eredményt a környezet és a mérés is formálja.
+[kutatás] Egyetemisták nagy mintáján (Kate és mtsai, 2020, 98 vizsgálat, 31 905 fő) a DES-pontszámok a 16 országban jelentősen eltértek, és a szerzők szerint nem Észak-Amerikában, hanem viszonylag kevésbé biztonságos országokban voltak magasabbak. Ez több magyarázatot is megenged: a kultúrát, a fordítást, a mintát és az életkörülményeket.
+
+[kutatás] Csoportszinten a disszociációs pontszámok magasabbak azokban a diagnosztikus csoportokban, amelyek megterhelő élményekhez kötődnek: Lyssenko és mtsai (2018) a PTSD-ben 25 fölötti átlagot találtak. Ez átlag, és rád nem vonatkoztatható: a megterhelő élet nem biztos magyarázata a kiesésnek, és kiesés megterhelő élet nélkül is előfordul.
 
 [magyarázat] Ebből sem lehet egyéni okot kiolvasni. A fontos kérdés az, hogy a kiesések mikor jelentkeznek, mi van előttük, és mit mond az orvosod.
 
@@ -79,6 +83,8 @@ Fenntartó kör: a kiesés megijeszt, a félelem rontja az éjszakát és a figy
 
 **Munka.** A határidők, megbeszélések kiesése gondot jelenthet, és külső rendszerek (naptár, lista) sokat segítenek.
 
+**Biztonság.** Ha olyankor fordult elő kiesés, amikor vezettél vagy gépet kezeltél, vagy éjszakai műszakban dolgozol, ez fontosabb kérdés, mint a szégyen: beszélj róla orvossal, és amíg nem tisztázódik, légy különösen óvatos a vezetéssel és a veszélyes gépekkel.
+
 ## Erősségek és vakfoltok
 
 *Erősségek:* a probléma észrevétele, a törekvés az átláthatóságra, az ellenőrzési rendszerek építése.
@@ -89,17 +95,17 @@ Fenntartó kör: a kiesés megijeszt, a félelem rontja az éjszakát és a figy
 
 **Hétköznapi felejtés.** Fáradtság, figyelmetlenség vagy túl sok információ okozza, és emlékeztetővel javul.
 
-**Alkohol- vagy szerhatás.** Egyes kiesések közvetlenül ezekhez kötődnek. A tételek ezt nem zárják ki, ezért ezt őszintén vedd figyelembe.
+**Alkohol- vagy szerhatás.** Egyes kiesések közvetlenül ezekhez kötődnek. A kitöltési útmutató azt kéri, hogy az alkohol vagy szer hatása alatti időszakokat hagyd ki; ha ezt nem tudod elkülöníteni, vedd figyelembe az eredménynél. Lee és mtsai (2009) áttekintése szerint az alkoholos kiesés az ittasság alatti új emlékek rögzítésének zavara: közben lehet beszélni, sőt vezetni is, emlékezni viszont nem fogsz rá, és leggyakrabban a véralkoholszint gyors emelkedése áll mögötte.
 
 **Neurológiai ok.** Fejsérülés, epilepszia, tartós vagy hirtelen kezdődő memóriavesztés orvosi vizsgálatot igényel.
 
 **Depresszió, szorongás.** Ezek is rontják a figyelmet és az emlékezést.
 
-**Deperszonalizáció.** Ott az emlék megvan, csak a jelenlét érzése szakad el. Lásd des.DPD.
+**Depersonalizáció.** Ott az emlék megvan, csak a jelenlét érzése szakad el. Lásd des.DPD.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A felület három sávot használ az átlag olvasásához, ezek nem orvosi küszöbök.
+A felület három sávot használ az átlag olvasásához. Ezek nem orvosi küszöbök és nem publikált határértékek, hanem helyi megegyezések, a magyar fordításra nem validáltak. Ahol a kérdőív az összpontszámnál „klinikailag jelentős” címkét használ, az sem diagnózis: azt jelenti, hogy érdemes szakemberrel átnézni az eredményt.
 
 **Alacsony (15 alatt).** Ritka kiesés, az emlékezet legtöbbször folyamatos.
 
@@ -107,7 +113,7 @@ A felület három sávot használ az átlag olvasásához, ezek nem orvosi küsz
 
 **Magas (30 vagy több).** Gyakori, zavaró kiesések. Diagnózist nem jelent, viszont jó ok arra, hogy a háziorvossal átnézzétek a testi lehetőségeket is.
 
-[kutatás] A Lyssenko és mtsai (2018) által összegyűjtött átlagok a disszociatív zavarokban 35 fölött, sok más csoportban 15 fölött voltak, ezért egyetlen szám önmagában keveset mond. A felület sávjai nem publikált határértékek.
+[kutatás] Lyssenko és mtsai (2018) 216 vizsgálat, 15 219 fő adatait összesítve a teljes DES átlaga a disszociatív zavarokban 35 fölött, a PTSD-ben, a borderline személyiségzavarban és a konverziós zavarban 25 fölött, sok más csoportban 15 fölött volt, a bipoláris zavarokban 14,8. Egyetlen szám ezért önmagában keveset mond. Ezek csoportátlagok az összpontszámra, nem az Amnézia alskálára.
 
 ## Esetek
 
@@ -115,9 +121,9 @@ Dóra, Gábor és Margit költött alakok. Három irányt mutatnak, merre keresh
 
 ### Dóra, 22 éves, egyetemista
 
-Dóra vizsgaidőszakban alig alszik, és kétszer is úgy ébredt, hogy nem tudta, hogyan jutott haza a könyvtárból. Megrémült, hogy beteg.
+Dóra vizsgaidőszakban alig alszik, és kétszer is úgy találta, hogy hazaért a könyvtárból, de nem emlékezett az útra. Megrémült, hogy beteg.
 
-[példa] Dóránál a legvalószínűbb tényező a kialvatlanság, de a rémület miatt orvosnak is meg kell néznie.
+[példa] Dóránál a legvalószínűbb tényező a kialvatlanság, de a rémület miatt érdemes orvosnak is megmutatnia.
 
 > „Mikor aludtál utoljára hat órát egyhuzamban?"
 > „Hetekkel ezelőtt."
@@ -130,7 +136,7 @@ Dóra rendezi az alvását, és a kiesések ritkulnak. Az orvosnak mégis szól.
 
 ### Gábor, 39 éves, értékesítő
 
-Gábor sokat iszik a céges rendezvényeken, és párja szerint olyanokat mond, amire másnap nem emlékszik. Gábor azt mondja, mindenki így van vele.
+Gábor sokat iszik a céges rendezvényeken, és párja szerint olyanokat mond, amire másnap nem emlékszik. Gábor szerint másoknál is így van.
 
 [példa] Gábornál az alkohol a leglátványosabb tényező, és a kiesések kérdése ezzel összefonódik.
 
@@ -139,7 +145,7 @@ Gábor sokat iszik a céges rendezvényeken, és párja szerint olyanokat mond, 
 > „És ha közben az emlékeid is változnának?"
 > „Akkor tudnám, hogy az ital volt."
 
-Gábor kipróbál egy iszogatásmentes hónapot. A kiesések megszűnnek, és megtudja, hogy az ivás szerepe jelentős volt.
+Gábor kipróbál egy ivásmentes hónapot, és a kiesések ritkulnak. Ez támpont, de nem végső magyarázat. A kiesés ivás után önmagában is ok arra, hogy orvossal beszéljen, mert az ilyen emlékezetkiesés az alkoholfogyasztás kockázatának jele lehet. Gábor időpontot kér a háziorvosánál.
 
 [kérdés] Melyik szer vagy szokás fedheti el nálad a valós okot?
 
@@ -206,7 +212,7 @@ Mesélj el egy közeli embernek, mit tapasztalsz.
 
 ## Mikor érdemes segítséget kérni?
 
-Orvoshoz érdemes sietni, ha az emlékezetkiesés hirtelen kezdődött, fejsérülés vagy zavartság kíséri, ismeretlen helyen térsz magadhoz, vagy a mindennapi biztonságod forog kockán. Ha önsértés vagy öngyilkosság gondolata is megjelenik, ne várj: a 116-123-as Lelki Elsősegély Telefonszolgálat hallgat meg, közvetlen veszélyben a 112-t hívd, és fordulj egy hozzád közel álló emberhez.
+Orvoshoz érdemes sietni, ha az emlékezetkiesés hirtelen kezdődött, fejsérülés vagy zavartság kíséri, ismeretlen helyen térsz magadhoz, vagy a mindennapi biztonságod forog kockán. Az sem kell, hogy sürgős legyen: ha a kiesések hetek óta ismétlődnek, érdemes a háziorvossal kezdeni. Vidd el az alvásnaplódat, a gyógyszereid listáját, és mondd el őszintén, mennyi alkoholt vagy más szert használsz. Ha van, aki látta a kiesést, kérd meg, hogy írja le, mit tapasztalt. A kivizsgálás a testi okok átnézésével kezdődik (vérvétel, gyógyszerek, szükség esetén neurológiai vizsgálat), és ha ezek nem adnak magyarázatot, jöhet szóba pszichiátriai vagy pszichológiai szakember. Ha önsértés vagy öngyilkosság gondolata is megjelenik, ne várj: a 116-123-as Lelki Elsősegély Telefonszolgálat hallgat meg, közvetlen veszélyben a 112-t hívd, és fordulj egy hozzád közel álló emberhez.
 
 ## Szakirodalom és korlátok {d}
 

@@ -19,6 +19,8 @@ title: Initiative and risk-taking (Practical self-confidence)
 
 Because one item is reverse-scored, the score also depends in part on the direction of the other three: an inhibited person who nevertheless ends up taking the plunge and a person who always says "yes" can get a similar number. The scale is a local development, not validated, and norm data and a validation of the Hungarian version are not known; the result is good for tracking your own change, not for comparison with others or with standards.
 
+The four items ask about four different things: a venture you are unsure of, getting to know people, applying before you are ready, and missed opportunities. If your average is low, look at which answer pulls it down. On the reversed item, "completely true of me" (5) is worth 1 point, so an honest answer about missing out also lowers the average.
+
 It cannot tell whether the risk would have been worth it: someone who turns down a bad deal decides well, yet the questionnaire sees the same thing as in a person who stays out of fear. Nor does it measure impulsivity, sensation-seeking or entrepreneurial appetite for financial risk. The band boundaries around 2.8 and 3.8 are house conventions.
 
 ## How it works {d}
@@ -79,6 +81,12 @@ Typical situations: a job application, an internal call for proposals, speaking 
 **Introversion and lack of initiative.** Someone who likes being alone is not necessarily inhibited. The question is whether your choice is free.
 
 **Impulsivity.** Even with a high score it does not follow that you decide rashly; courage and recklessness are different things.
+
+**Fear of judgment.** If what holds you back is mainly what others will say, the Fear of negative evaluation (bfne.total) is a separate scale that asks about this directly. The two areas can overlap but do not measure the same thing.
+
+**Small and large stakes.** "Take on more" is meant for small, reversible trials (a question, an application). With financial, health or legal decisions the risk is real, and caution is not inhibition.
+
+**Perfectionism.** "When I know everything" postponing can also be tied to perfectionism. According to a meta-analysis of 284 studies by Limburg et al. (2017), both main dimensions of perfectionism were associated with various psychological symptoms.
 
 **Social anxiety.** If the obstacle to initiative is a constant, strong fear among people, it is worth consulting a professional; the scale cannot tell this apart.
 
@@ -169,15 +177,21 @@ Choose one of the four tasks. If panic or strong anxiety comes up, slow down and
 *Goal:* lowering the stakes. *Time:* three weeks, once a week.
 Write a staircase of increasingly larger initiatives, and take one step a week.
 
+*Be careful:* include only small, reversible steps.
+
 ### 2. The 70% rule
 
 *Goal:* letting go of "complete preparedness." *Time:* one month.
 Apply when you are confident about roughly 70% of the requirements.
 
+*Be careful:* this is a popular rule of thumb, not a research result, and it is not meant for high-stakes, irreversible situations (money, health, legal decisions).
+
 ### 3. The missed-opportunity log
 
 *Goal:* noticing the cost of postponing. *Time:* two weeks.
 Note what you missed, and what you felt afterwards.
+
+*Be careful:* if the list stirs up guilt, one line a week is enough.
 
 ### 4. Opening line
 

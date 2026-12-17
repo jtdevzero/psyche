@@ -5,7 +5,7 @@ instrument: las
 tier: B
 status: mintafejezet
 review: nincs
-sources: [huang1999, hammock2011, benfante2024, marazziti2010, richter2022, ozeren2025, pichon2020, perezdiaz2026, hazan1987]
+sources: [huang1999, hammock2011, marazziti2010, richter2022, ozeren2025, pichon2020, perezdiaz2026]
 related: [las.eros, las.ludus, las.agape, las.storge, kotodes.anx, ecr.anx, bf.N]
 updated: 2026-12-15
 ---
@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] Bianka a párja válaszára vár. Az üzenet fél órája olvasott, de nem jött rá szó, és Bianka gyomra összeszorul. Megpróbál tanulni, de ugyanazt a bekezdést olvassa újra és újra. Amikor végül megérkezik a válasz („bocs, edzésen voltam”), a megkönnyebbülés szinte fáj.
 
-[modell] A szerelemstílusok hat alapszíne közül a Mania a lángoló, függő, aggódó szerelem: a kapcsolat a gondolatok és a hangulat középpontjába kerül, és a bizonytalanság kínzó. Négy állításunk ezt méri: hogy a figyelem elmaradása testi rosszullétet okoz, hogy más alig fér a fejedbe, hogy gyanú esetén nem tudsz megnyugodni, és hogy olyat teszel a figyelemért, amit később butaságnak tartasz. Ez nem betegség és nem diagnózis, hanem egy kapcsolati hangsúly.
+[modell] A szerelemstílusok hat alapszíne közül a Mania a lángoló, függő, aggódó szerelem: a kapcsolat a gondolatok és a hangulat középpontjába kerül, és a bizonytalanság kínzó. Négy állításunk ezt méri: hogy a figyelem elmaradása testi rosszullétet okoz, hogy más alig fér a fejedbe, hogy gyanú esetén nem tudsz megnyugodni, és hogy olyat teszel a figyelemért, amit később butaságnak tartasz. Ez nem betegség és nem diagnózis, hanem egy kapcsolati hangsúly, és nem azonos a hangulatzavarok manikus epizódjával.
 
 [kérdés] Mit csinálsz azokban az órákban, amikor nincs hír, és nem tudod, mi van a másikkal?
 
@@ -22,25 +22,25 @@ updated: 2026-12-15
 
 Négy állítást pontozol 1-től 5-ig, és a végén az átlagukat látod. Egyik sincs megfordítva, így minél nagyobb a szám, annál inkább jellemző rád az aggódó, a kapcsolatba beleolvadó, visszajelzést kereső hozzáállás. Az állításokat a jelenlegi, a legutóbbi, vagy ha ilyen nem volt, a kívánt kapcsolatra gondolva töltöd ki.
 
-[kutatás] Az eredeti Love Attitudes Scale rövidítéséről egy tajvani közlemény ad képet: két rövid forma készült (24, illetve 18 tétel), és az ottani 460 hallgatós minta nagyjából ugyanazt a szerkezetet mutatta (Huang, 1999).
+[kutatás] A kérdőív John Alan Lee szerelemstílus-elméletére épül (Lee, 1973), rövid formáját Hendrick, Hendrick és Dicke (1998) közölte stílusonként 4 tétellel. Huang (1999) tajvani közleménye szerint az ott, 460 hallgatón függetlenül készített 18 tételes rövid forma hasonló szerkezetet mutatott.
 
-[magyarázat] Az eszköz tehát külföldön is működött. Magyar vizsgálatot hozzá nem találtam; az itteni négy mondat helyi fordítás, összehasonlító adat nélkül.
+[magyarázat] Egy tajvani hallgatói mintán tehát hasonló szerkezet jelent meg. Magyar vizsgálatot hozzá nem találtam; az itteni négy mondat helyi fordítás, összehasonlító adat nélkül. A Maniát a hat stílus profiljában érdemes nézni: az Erosszal együtt mást jelent, mint a Storgéval.
 
-Arra nem ad választ, hogy egészséges-e a szerelmed, és arra sem, hogy kontrolláló vagy bántó vagy-e. Szorongásos zavart nem jelez, és nem mondja meg, meddig fog tartani a kapcsolat. Mivel csak négy válaszból áll az átlag, egyetlen pont is nagyot mozdít rajta; a tizedekből ne olvass ki semmit. A 3 és 4 körüli sávhatárok saját megállapodások.
+Arra nem ad választ, hogy egészséges-e a szerelmed, és arra sem, hogy kontrolláló vagy bántó vagy-e. Szorongásos zavart nem jelez, és nem mondja meg, meddig fog tartani a kapcsolat. Négy válasz átlagában egy pont is nagyot mozdít; a tizedekből ne olvass ki semmit. A 3 és 4 körüli sávhatárok saját megállapodások.
 
 ## Hogyan működik {d}
 
-A Mania élményében a másik figyelme hullámzó energiaforrás. Amikor jelen van és válaszol, megjön az eufória, az „elég vagyok” érzése; amikor hiányzik vagy bizonytalan, a figyelem rátapad a jelekre: a késő válaszra, a hangnemre, a „látta, de nem írt” üzenetre. A testben ez gyomorszorításként, alvászavarként, fejfájásként, a koncentráció romlásaként is jelentkezhet.
+[modell] A Mania élményében a másik figyelme hullámzó energiaforrás. Amikor jelen van és válaszol, megjöhet az eufória, az „elég vagyok” érzése; amikor hiányzik vagy bizonytalan, a figyelem rátapad a jelekre: a késő válaszra, a hangnemre, a „látta, de nem írt” üzenetre. A testben ez gyomorszorításként, alvászavarként, fejfájásként, a koncentráció romlásaként is jelentkezhet.
 
-Egy lehetséges kör: bizonytalanság, szorongás, megerősítés keresése (üzenet, hívás, ellenőrzés), átmeneti megkönnyebbülés, majd a következő bizonytalanság. A megnyugvás rövid ideig tart, mert nem a szorongás okát, hanem a tüneteit oldotta. Minél többször működik a megerősítés, annál inkább kell a következő adag.
+[modell] Egy lehetséges kör: bizonytalanság, szorongás, megerősítés keresése (üzenet, hívás, ellenőrzés), átmeneti megkönnyebbülés, majd a következő bizonytalanság. A megnyugvás rövid ideig tarthat, mert a szorongás okát nem oldja meg. Minél többször működik a megerősítés, annál gyakrabban lehet szükség a következőre.
 
-[kutatás] Hammock és Richardson (2011) a kapcsolat egyes szakaszait külön nézte. A Mania és az Agape a kapcsolat mindennapi fenntartásánál jelent meg a leginkább, elköteleződéssel és hűséggel együtt. A szakítás idején ugyanez a két stílus, plusz az Eros, fájdalmasabb érzelmekkel járt.
+[kutatás] Hammock és Richardson (2011) a kapcsolat egyes szakaszait külön nézte. A Mania és az Agape a kapcsolat mindennapi fenntartásánál jelent meg a leginkább, elköteleződéssel és hűséggel együtt. A szakítás idején ugyanez a két stílus, plusz az Eros, negatív érzelmekkel járt együtt.
 
-[magyarázat] Ez megfelel annak a hétköznapi tapasztalatnak, hogy az erős bevonódás nagy fájdalmat is rejt. Keresztmetszeti adat, nem mondja, hogy a Mania okozza a későbbi szenvedést.
+[magyarázat] Keresztmetszeti adat: nem mondja, hogy a Mania okozza a későbbi szenvedést.
 
-[kutatás] Marazziti és munkatársai 100 egészséges résztvevőnél azt találták, hogy az ECR kérdőív szorongás-skálája a féltékenység minden vizsgált dimenziójával összefüggött. A „preoccupied” kötődési stílusúak magasabb pontszámot kaptak az érzékenység, a rögeszmésség és az elvesztéstől való félelem dimenzióin, mint a biztonságosan kötődők (Marazziti és mtsai, 2010).
+[kutatás] Marazziti és munkatársai 100 egészséges résztvevőnél azt találták, hogy az ECR kérdőív szorongás-skálája a féltékenység minden vizsgált dimenziójával összefüggött. A „preoccupied” kötődési stílusúak magasabb pontszámot kaptak az interperszonális érzékenység, a rögeszmésség és az elvesztéstől való félelem dimenzióin, mint a biztonságosan kötődők (Marazziti és mtsai, 2010).
 
-[magyarázat] A Mania és a szorongó kötődés (ecr.anx, kotodes.anx) tehát valószínűleg szomszédos, de nem azonos fogalmak: az egyik a kapcsolat felfogása, a másik a közelséghez való viszony.
+[magyarázat] Marazziti az ECR-szorongást és a féltékenységet mérte, a Maniát nem. A kettő kapcsolatára Ozeren (2025) adata utal: a megszállott és a félelmes kötődés a Maniával pozitívan függött össze. [modell] Saját megkülönböztetésünk szerint a szorongó kötődés (ecr.anx, kotodes.anx) és a Mania szomszédos, de nem azonos: az egyik a közelséghez való viszony, a másik a szerelem felfogása.
 
 ## Honnan alakulhat ki {d}
 
@@ -50,11 +50,11 @@ Több útvonal lehetséges, és egyik sem biztos. [modell] Az első a kötődés
 
 [magyarázat] A féltékenység nem azonos a Maniával, de a kettő átfedhet, és mindkét kutatás keresztmetszeti: azt mutatja, mi jár együtt, azt nem, hogy mi okoz mit.
 
-[kutatás] Ozeren 335 ápolóhallgatónál a biztonságos kötődés a Mania-val negatívan, a megszállott és a félelmes kötődés pozitívan függött össze (Ozeren, 2025).
+[kutatás] Ozeren 335 ápolóhallgatónál a biztonságos kötődés a Maniával negatívan, a megszállott és a félelmes kötődés pozitívan függött össze (Ozeren, 2025).
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A Mania mögött gyakran a biztonság és a megerősítés szükséglete áll: lássanak, és ne hagyjanak el. A belső feszültség abból fakad, hogy a kapcsolat jelentőségét nagyon érzed, és ezért minden jel túl nagy súlyt kap. Egy része vonzza a közelséget, másik része retteg tőle, mert akinek ennyit számít valaki, annak sokat is veszíthet.
+A Mania mögött gyakran a biztonság és a megerősítés szükséglete áll: lássanak, és ne hagyjanak el. A belső feszültség abból fakad, hogy a kapcsolat jelentőségét nagyon érzed, és ezért minden jel túl nagy súlyt kap.
 
 ## Tipikus automatikus gondolatok
 
@@ -72,9 +72,9 @@ A Mania mögött gyakran a biztonság és a megerősítés szükséglete áll: l
 
 **Párkapcsolat.** A Mania itt érzékelhető a legerősebben: a közelség öröm és fenyegetés egyszerre. A kimondott igény („jól esne egy üzenet”) sokat segít, a kontroll („hol vagy, kivel?”) viszont rontja a bizalmat.
 
-**Család.** Szülőként vagy gyerekként ritkábban Mania, inkább aggodalom; a „ha nem vagyok ott, valami baj lesz” érzés hasonló lehet.
+**Család.** Szülőként vagy gyerekként ritkábban Mania, inkább aggodalom.
 
-**Munka.** A munkahelyi koncentrációt ronthatja, ha a kapcsolat nyugtalan. Egy-egy hiányzó válasz miatti zavar kihat a teljesítményre.
+**Munka.** A munkahelyi koncentrációt ronthatja, ha a kapcsolat nyugtalan.
 
 **Barátság.** Barátok mellett megjelenhet az elhagyástól való félelem, de ez más, mint a szerelmi bizonytalanság.
 
@@ -82,7 +82,7 @@ A Mania mögött gyakran a biztonság és a megerősítés szükséglete áll: l
 
 ## Erősségek és vakfoltok
 
-*Erősségek.* A Mania mély érzelmi bevonódást, figyelmet, igyekezetet és odaadást jelent. Aki így szeret, érzékeny a másik hangulatára, és nehezen ad fel egy kapcsolatot.
+*Erősségek.* A Mania mély érzelmi bevonódást, figyelmet, igyekezetet és odaadást jelent. Aki így szeret, érzékeny a másik hangulatára.
 
 *Vakfoltok.* A gyanakvás és a megerősítés-kérés elfoghatja a kapcsolatot. Ha az ellenőrzés a másik szabadságát korlátozza, az már nem az érzelmed, hanem a viselkedésed ügye: a másiknak joga van az életéhez.
 
@@ -102,11 +102,11 @@ A sávokat mi húztuk, orvosi vagy kutatási határérték nem áll mögöttük;
 
 **Alacsony sáv (3 alatt).** A bizonytalanság ritkán szippant be. Mögötte állhat nyugodt biztonság, de állhat távolságtartás is.
 
-**Közepes (3–4).** Néha jelen van a hullámzás, a gyanakvás vagy az elmerülés, de van mozgásterű mellette.
+**Közepes (3–4).** Néha jelen van a hullámzás, a gyanakvás vagy az elmerülés, de van mozgástér mellette.
 
 **Magas és nagyon magas (4 fölött).** A kapcsolat nagy részét kitölti a fejedben és a kedvedben. Nem betegségjel és nem minősítés. Kérdezd meg magadtól, mi nyugtatna a visszajelzésen túl, és hogyan mondhatnád el ezt a társadnak.
 
-[magyarázat] A pontszám nem jelzi, hogy van-e a kapcsolatban veszély. Ha a féltékenységed ellenőrzésbe, fenyegetésbe, a másik korlátozásába vagy bántásba fordul, az szakember bevonását érdemli.
+[magyarázat] A pontszám nem jelzi, hogy van-e veszély a kapcsolatban. Ha a féltékenységed ellenőrzésbe, fenyegetésbe, a másik korlátozásába vagy bántásba fordul, az szakember bevonását érdemli.
 
 ## Esetek
 
@@ -130,10 +130,10 @@ Bianka a hét végére felír három dolgot, amelyek a kapcsolattól független�
 
 Levente előző kapcsolatában megcsalták. Az újabb párjánál minden késés gyanút kelt. Egyik este előkereste a párja telefonját, és olvasta az üzeneteit. Utána szégyellte magát.
 
-[példa] Levente érzése érthető, de a tette átlépte a határt: a másik magánszférájának megsértése nem lehet a gyanú orvossága. A szégyen jó jel: jelzi, hogy másképp akarna cselekedni.
+[példa] Levente érzése érthető, de a tette átlépte a határt: a másik magánszférájának megsértése nem lehet a gyanú orvossága. A szégyen jelezheti, hogy másképp akarna cselekedni.
 
 > „Átnéztem a telefonodat. Rosszul tettem, és sajnálom.”
-> „Nem tudtam, hogy ennyire bizonytalan vagy.”
+> „Rosszul esett, hogy a hátam mögött néztél bele. De jó, hogy elmondtad.”
 > „Megértem, ha ez elbizonytalanít. Szeretnék beszélni valakivel, hogy ne kelljen ilyet tennem.”
 
 Levente időpontot kér egy pszichológushoz.
@@ -167,7 +167,7 @@ Lehetséges mondatok, nem előírások.
 
 ## Gyakorlatok
 
-Négy gyakorlat következik. Ha valamelyik inkább felfokozza a nyugtalanságod, hagyd félbe, és mondd el valakinek.
+Öt gyakorlat következik. Ha valamelyik inkább felfokozza a nyugtalanságod, hagyd félbe, és mondd el valakinek.
 
 ### 1. A hullám naplója
 
@@ -189,7 +189,7 @@ Ha írnál vagy ellenőriznél, előbb várj tíz percet, és tegyél közben va
 
 *Cél:* a nyugalom forrásainak szélesítése. *Idő:* egy hónap.
 
-Sorold fel három dolgot, ami tőled függ és biztonságot ad (barát, mozgás, feladat), és tarts meg hetente egyet.
+Sorolj fel három dolgot, ami tőled függ és biztonságot ad (barát, mozgás, feladat), és tarts meg hetente egyet.
 
 *Vigyázz:* ne a másik elől való elfordulásra használd.
 
@@ -201,12 +201,20 @@ Fogalmazz meg egy mondatot, amellyel a szükségletedet (nem a gyanút) elmondod
 
 *Vigyázz:* ha a társad bántó vagy fenyegető, ne egyedül beszéld meg.
 
+### 5. Testi nyugtatás várakozás közben
+
+*Cél:* a várakozás idejére legyen konkrét teendőd. *Idő:* két-három perc, utána tíz perc mozgás.
+
+Ha a válaszra várva feszülsz, lassíts a légzésen: számolj négyig belégzéskor, hat-nyolcig kilégzéskor. Utána állj fel, sétálj vagy nyújtózz. A tíz perc szabály ezzel együtt jobban megy.
+
+*Vigyázz:* ha szédülsz, légzés helyett csak sétálj.
+
 ## Mikor érdemes segítséget kérni?
 
-Érdemes szakemberhez fordulni, ha a kapcsolat miatti szorongás hónapok óta nyomaszt, nem alszol vagy nem tudsz dolgozni, ha ellenőrzés, követés, fenyegetés vagy veszekedés jellemzi a mindennapokat, vagy ha félsz, hogy a féltékenységed miatt bántani fogod a másikat vagy magadat. A Mania maga nem baj, de a kontroll, a fenyegetés és az erőszak sosem elfogadható. Ha a párod féltékenysége miatt félsz, szintén kérj segítséget. Pszichológus, páros terápia, háziorvos, családsegítő jó első lépés. A 116-123-as Lelki Elsősegély számot bármikor hívhatod; közvetlen veszélyben a 112-t.
+Érdemes szakemberhez fordulni, ha a kapcsolat miatti szorongás hónapok óta nyomaszt, nem alszol vagy nem tudsz dolgozni, ha ellenőrzés, követés, fenyegetés vagy veszekedés jellemzi a mindennapokat, vagy ha félsz, hogy a féltékenységed miatt bántani fogod a másikat vagy magadat. A Mania maga nem baj, de a kontroll, a fenyegetés és az erőszak sosem elfogadható. Ha te vagy az, akit ellenőriznek, mert a párod követ, átnézi a telefonodat, elszigetel a barátaidtól, megfenyeget, vagy félsz a reakciójától, ez nem a te hibád, és nem kell egyedül maradnod vele. Beszélj egy bizalmas emberrel, a háziorvosoddal, a családsegítővel vagy a helyi áldozatsegítő szolgálattal. Pszichológus, páros terápia, háziorvos, családsegítő jó első lépés. A 116-123-as Lelki Elsősegély számot bármikor hívhatod; közvetlen veszélyben a 112-t.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Felhasznált források: a rövid Love Attitudes Scale (Huang, 1999), a stílusok a kapcsolat különböző szakaszaiban (Hammock és Richardson, 2011), kötődés és féltékenység (Marazziti és mtsai, 2010), személyiség és féltékenység (Richter és mtsai, 2022), a Mania és a kötődési stílusok ápolóhallgatóknál (Ozeren, 2025), a hűtlenség, a féltékenység és a párkapcsolati erőszak összefüggése (Pichon és mtsai, 2020: 51 tanulmány összegzése, amely a szoros kapcsolatot mutatta, ugyanakkor a hátterében gyakran hiányos érzelemszabályozást és konfliktuskezelést jelölt), valamint a szeretetstílusok és a pszichológiai erőszak összefüggése egyetemistáknál (Pérez-Díaz és mtsai, 2026: 1118 fő, az Eros, a Ludus és a Mania mutatta a legerősebb összefüggést).
+[kutatás] Felhasznált források: a rövid Love Attitudes Scale (Huang, 1999), a stílusok a kapcsolat különböző szakaszaiban (Hammock és Richardson, 2011), kötődés és féltékenység (Marazziti és mtsai, 2010), személyiség és féltékenység (Richter és mtsai, 2022), a Mania és a kötődési stílusok ápolóhallgatóknál (Ozeren, 2025), a hűtlenség, a féltékenység és a párkapcsolati erőszak összefüggése (Pichon és mtsai, 2020: 51 tanulmány összegzése, amely következetes összefüggést talált a hűtlenség, a féltékenység és a párkapcsolati erőszak között, a mechanizmusok között a hagyományos nemi szerepeket és az érzelemszabályozási és konfliktusmegoldó készségek hiányát is megnevezve), valamint a szeretetstílusok és a pszichológiai erőszak összefüggése egyetemistáknál (Pérez-Díaz és mtsai, 2026: 1118 egyetemista, az Eros, a Ludus és a Mania stílus mutatta a legerősebb összefüggést a pszichológiai erőszak megnyilvánulásainak többségével).
 
-[magyarázat] A fenti adatok együttjárást jeleznek, nem okozást. Nem igaz az, hogy a Mania erőszakot szül, és az sem, hogy minden magas pontszám veszélyes. Sok minta hallgatói vagy kicsi. Magyar validálás nincs, szakértői átnézés nem történt. Ha foglalkoztat a téma, beszélj szakemberrel.
+[magyarázat] A fenti adatok együttjárást jeleznek, nem okozást. Az adatok nem igazolják, hogy a Mania erőszakot szül, és azt sem, hogy minden magas pontszám veszélyes. Sok minta hallgatói vagy kicsi. Magyar validálás nincs, szakértői átnézés nem történt. Ha foglalkoztat a téma, beszélj szakemberrel.

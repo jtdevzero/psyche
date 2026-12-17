@@ -19,6 +19,8 @@ Du liest drei Aussagen: „Ich stehe für das ein, woran ich glaube, auch wenn e
 
 Diese kurze, hausgemachte Itemreihe erhebt keinen Anspruch auf Übereinstimmung mit dem ursprünglichen, langen Fragebogen des VIA-IS. Die Struktur des offiziellen Instruments wurde an großen Stichproben untersucht: In den Daten von 447 573 Teilnehmenden fanden Ng und Kolleginnen und Kollegen (2017) neben sechs Tugenden einen allgemeinen Positivitätsfaktor, in dem die Tapferkeit als eigene Dimension auftrat. McGrath (2014) wies jedoch darauf hin, dass sich die sechs Tugendgruppen nicht sauber bestätigen lassen. Eine Validierung des ungarischen Textes habe ich nicht gefunden, und auf drei Items lassen sich keine feinen Schlüsse bauen.
 
+In der VIA besteht die Tugend Mut aus vier Stärken (Tapferkeit, Ausdauer, Ehrlichkeit, Lebendigkeit). [modell] Im Alltag unterscheidet man oft körperlichen, psychischen und moralischen Mut. Die drei Items fragen vor allem nach der sozialen und moralischen Seite: einstehen, durchhalten, das Wort ergreifen. Über Mut in körperlicher Gefahr sagen sie nichts.
+
 Aus der Zahl lässt sich nichts darüber ablesen, was du in echter Gefahr tun würdest, ob dein Einstehen richtig war oder wo die Tapferkeit endet und die Tollkühnheit beginnt. Weder Diagnose noch Bewertung.
 
 ## Wie es funktioniert {d}
@@ -34,8 +36,6 @@ Aus der Zahl lässt sich nichts darüber ablesen, was du in echter Gefahr tun w�
 Der Fragebogen klärt nicht, woher sie bei dir kommt, und mehrere Wege können gleichzeitig bestehen.
 
 [modell] Einer: Übung. Wer kleinere Risiken eingegangen ist und sie überstanden hat, kann gelernt haben, dass Angst auszuhalten ist. Ein anderer: eine Rolle, zum Beispiel das Kind, das seinem Geschwister oder seiner Freundin zur Seite stand. Ein dritter: Vorbildlernen, wenn du zu Hause oder in der Schule jemanden gesehen hast, der sich einer Ungerechtigkeit entgegenstellte. Ein vierter: dass das ehrliche Wort keine Folgen hatte. Auch das Gegenteil ist möglich: Wo das Äußern bestraft wurde, kann sich Tapferkeit anders zeigen, zum Beispiel als stilles Durchhalten.
-
-[kutatás] Laut einer Metaanalyse über 92 Stichproben (Roberts et al., 2006) nimmt die soziale Dominanz im Durchschnitt zwischen zwanzig und vierzig Jahren am stärksten zu. Das ist ein Gruppendurchschnitt, er sagt nichts über deinen Weg, er erinnert nur daran, dass sich Eigenschaften bewegen können.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -185,9 +185,13 @@ Schreib drei Momente des letzten Monats auf, in denen du etwas Schwieriges getan
 
 *Pass auf:* Miss es nicht an dem, was andere tun.
 
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Mut ist nicht immer sicher. Steh nicht allein ein, wenn das Gegenüber gewalttätig oder bedrohlich ist, wenn du finanziell oder wohnungsmäßig von ihm abhängst oder wenn das Einstehen dich wirklich gefährdet. Suche dann zuerst Sicherheit und Unterstützung: eine Vertrauensperson, den Hausarzt, eine Psychologin, rechtlichen Beistand. Wenn die Angst deinen Alltag lähmt oder du für dein Einstehen Drohungen oder Misshandlung erträgst, such dir fachliche Hilfe. Wenn dich Verzweiflung überwältigt, ist der Telefonseelsorge-Dienst Lelki Elsősegély (116-123) rund um die Uhr erreichbar; bei unmittelbarer Gefahr ruf die 112.
+
 ## Literatur und Grenzen {d}
 
-[kutatás] Ich habe auf vier Quellen aufgebaut: zwei großangelegte Analysen der VIA-Struktur (McGrath, 2014; Ng et al., 2017), die Übersicht zur Zivilcourage (Sasse et al., 2022) und die Metaanalyse zur Veränderung von Eigenschaften (Roberts et al., 2006).
+[kutatás] Grundlage sind drei Quellen: zwei großangelegte Analysen der VIA-Struktur (McGrath, 2014; Ng et al., 2017) und die Übersicht zur Zivilcourage (Sasse et al., 2022).
 
 [magyarázat] Zur Messung der Tapferkeit gibt es eine eigene, umfangreiche Literatur, die ich hier nicht aufgearbeitet habe; die lokalen drei Items sind nur eine Annäherung. Die Teile über den Zusammenhang von Angst und Einstehen sind größtenteils auf der Ebene [modell], ohne direkte Bestätigung durch Forschung. Moralisches Einstehen kann auch für andere Folgen haben, und nicht unbedingt alle werden es für gut halten.
 
