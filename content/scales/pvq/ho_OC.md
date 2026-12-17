@@ -3,8 +3,8 @@ id: pvq.ho_OC
 title: Nyitottság a változásra
 instrument: pvq
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [schwartz2012, boer2013, bojanowska2021covid, bardi2014, parksleduc2015]
 related: [pvq.SD, pvq.ST, pvq.HE, pvq.TR, pvq.CO, pvq.SE, pvq.ho_CO, bf.O]
 updated: 2026-12-15

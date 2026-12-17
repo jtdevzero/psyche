@@ -3,8 +3,8 @@ id: tas.DDF
 title: Az érzelmek leírásának nehézsége (TAS-20, DDF)
 instrument: tas
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [bagby2020, honkalampi2022, gaggero2021, lieberman2011, seah2022, ditzer2023, preece2024, berenguer2019]
 related: [tas.DIF, tas.EOT, tas.total, ders.clarity, ders.total, scs.total, ecr.avd, kotodes.avo, smi.detached, ysq.ei]
 updated: 2026-12-15

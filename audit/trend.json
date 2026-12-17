@@ -3027,10 +3027,10 @@
    }
   },
   {
-   "sha": "89d4634",
+   "sha": "e002b2f",
    "date": "2026-12-17",
-   "version": "10.82",
-   "title": "10.82: mobil kitöltés – Részpontok gomb, stabil nézet, képpár-regresszió",
+   "version": "10.80",
+   "title": "WIP 10.80: kész státusz (264 skála), forrásellenőrzés frissítve – még nem kész, tesztek és verziószám hátra",
    "scales": 264,
    "tiers": {
     "A": {
@@ -3057,16 +3057,16 @@
    "totalWords": 585588,
    "uniqueWords": 546730,
    "sharedPctSite": 7.9,
-   "ready": 0,
+   "ready": 264,
    "sectionsFull": 264,
-   "reviewed": 0,
+   "reviewed": 264,
    "sources": {
-    "total": 742,
-    "verified": 742,
-    "mismatched": 0,
+    "total": 779,
+    "verified": 778,
+    "mismatched": 1,
     "notRun": 0
    },
-   "chaptersWithAllSourcesVerified": 222,
+   "chaptersWithAllSourcesVerified": 263,
    "translation": {
     "huTests": 67,
     "en": {
@@ -3082,10 +3082,10 @@
    }
   },
   {
-   "sha": "78eef8e",
+   "sha": "1d9a6aa",
    "date": "2026-12-17",
-   "version": "10.82",
-   "title": "10.82: eslint – window.innerHeight/scrollTo",
+   "version": "10.80",
+   "title": "WIP 10.80: en/de megjegyzés, audit-teszt a kész-kapuval, 779/779 forrás ellenőrzött",
    "scales": 264,
    "tiers": {
     "A": {
@@ -3112,35 +3112,35 @@
    "totalWords": 585588,
    "uniqueWords": 546730,
    "sharedPctSite": 7.9,
-   "ready": 0,
+   "ready": 264,
    "sectionsFull": 264,
-   "reviewed": 0,
+   "reviewed": 264,
    "sources": {
-    "total": 742,
-    "verified": 742,
+    "total": 779,
+    "verified": 779,
     "mismatched": 0,
     "notRun": 0
    },
-   "chaptersWithAllSourcesVerified": 222,
+   "chaptersWithAllSourcesVerified": 264,
    "translation": {
     "huTests": 67,
     "en": {
      "chapters": 264,
      "tests": 67,
-     "uiKeys": 2682
+     "uiKeys": 2683
     },
     "de": {
      "chapters": 264,
      "tests": 67,
-     "uiKeys": 2682
+     "uiKeys": 2683
     }
    }
   },
   {
-   "sha": "e922126",
+   "sha": "b074668",
    "date": "2026-12-17",
-   "version": "10.81",
-   "title": "Merge main (10.81) into 10.82",
+   "version": "10.83",
+   "title": "10.83: kész státusz mind a 264 fejezetnek (CHANGELOG, verzió, generált fájlok)",
    "scales": 264,
    "tiers": {
     "A": {
@@ -3167,82 +3167,27 @@
    "totalWords": 585588,
    "uniqueWords": 546730,
    "sharedPctSite": 7.9,
-   "ready": 0,
+   "ready": 264,
    "sectionsFull": 264,
-   "reviewed": 0,
+   "reviewed": 264,
    "sources": {
-    "total": 742,
-    "verified": 742,
+    "total": 779,
+    "verified": 779,
     "mismatched": 0,
     "notRun": 0
    },
-   "chaptersWithAllSourcesVerified": 222,
+   "chaptersWithAllSourcesVerified": 264,
    "translation": {
     "huTests": 67,
     "en": {
      "chapters": 264,
      "tests": 67,
-     "uiKeys": 2682
+     "uiKeys": 2683
     },
     "de": {
      "chapters": 264,
      "tests": 67,
-     "uiKeys": 2682
-    }
-   }
-  },
-  {
-   "sha": "fd2bba2",
-   "date": "2026-12-17",
-   "version": "10.82",
-   "title": "10.82: import-választó rövidebb feliratok, en/de felületi szövegek, képpár-referencia az új importfelülettel",
-   "scales": 264,
-   "tiers": {
-    "A": {
-     "scales": 55,
-     "meetMinimum": 55,
-     "avgDeep": 3634,
-     "avgShared": 8.5
-    },
-    "B": {
-     "scales": 169,
-     "meetMinimum": 169,
-     "avgDeep": 1884,
-     "avgShared": 7.7
-    },
-    "C": {
-     "scales": 40,
-     "meetMinimum": 40,
-     "avgDeep": 1682,
-     "avgShared": 7.5
-    }
-   },
-   "meetMinimum": 264,
-   "coveragePct": 100,
-   "totalWords": 585588,
-   "uniqueWords": 546730,
-   "sharedPctSite": 7.9,
-   "ready": 0,
-   "sectionsFull": 264,
-   "reviewed": 0,
-   "sources": {
-    "total": 742,
-    "verified": 742,
-    "mismatched": 0,
-    "notRun": 0
-   },
-   "chaptersWithAllSourcesVerified": 222,
-   "translation": {
-    "huTests": 67,
-    "en": {
-     "chapters": 264,
-     "tests": 67,
-     "uiKeys": 2686
-    },
-    "de": {
-     "chapters": 264,
-     "tests": 67,
-     "uiKeys": 2686
+     "uiKeys": 2683
     }
    }
   }
@@ -3275,27 +3220,27 @@
   "totalWords": 585588,
   "uniqueWords": 546730,
   "sharedPctSite": 7.9,
-  "ready": 0,
+  "ready": 264,
   "sectionsFull": 264,
-  "reviewed": 0,
+  "reviewed": 264,
   "sources": {
-   "total": 742,
-   "verified": 742,
+   "total": 779,
+   "verified": 779,
    "mismatched": 0,
    "notRun": 0
   },
-  "chaptersWithAllSourcesVerified": 222,
+  "chaptersWithAllSourcesVerified": 264,
   "translation": {
    "huTests": 67,
    "en": {
     "chapters": 264,
     "tests": 67,
-    "uiKeys": 2686
+    "uiKeys": 2687
    },
    "de": {
     "chapters": 264,
     "tests": 67,
-    "uiKeys": 2686
+    "uiKeys": 2687
    }
   }
  }

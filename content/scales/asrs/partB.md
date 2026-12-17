@@ -3,8 +3,8 @@ id: asrs.partB
 title: B rész: a kiegészítő tizenkét tétel (ASRS v1.1)
 instrument: asrs
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [kessler2005, kessler2007, kooij2019, faraone2021]
 related: [asrs.partA, asrs.inatt, asrs.hyper, ders.total, bf.C]
 updated: 2026-12-15

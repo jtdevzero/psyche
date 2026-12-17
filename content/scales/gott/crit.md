@@ -3,8 +3,8 @@ id: gott.crit
 title: Kritika a vitában (Gottman-kapcsolattérkép)
 instrument: gott
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [gottman1992, carrere1999, hashemi2025, gottman2018, sommer2019]
 related: [gott.cont, gott.def, gott.stone, gott.repair, smi.punitive, smi.demanding, ysq.ei, ysq.us]
 updated: 2026-12-15

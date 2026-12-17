@@ -3,8 +3,8 @@ id: rrs.brood
 title: Töprengés (RRS-10, brooding)
 instrument: rrs
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [treynor2003, nolenhoeksema1991, nolenhoeksema2008, regulation, watkins2008, sutterlin2012, whitmer2012, lee2014, espinosa2022]
 related: [rrs.reflect, pswq.total, ius12.total, ders.total, scs.total, phq9.total, bf.N]
 updated: 2026-12-16

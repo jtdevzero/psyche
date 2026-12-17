@@ -3,8 +3,8 @@ id: ius12.pros
 title: Prospektív szorongás (IUS-12 előre aggódó oldal)
 instrument: ius12
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [carleton2007ius, mcevoy2012, carleton2012, carleton2016, bakos2024, shihata2016, feng2022]
 related: [ius12.total, ius12.inh, pswq.total, gad7.total, bf.N, pss.total]
 updated: 2026-12-16

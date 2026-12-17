@@ -3,8 +3,8 @@ id: smi.punitive
 title: Büntető szülő
 instrument: smi
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [smi, mode, lobbestael2008, gilbert2004, low2020, kelly2013, wakelin2022, macbeth2012, compassion, limburg2017]
 related: [ysq.pu, ysq.us, smi.demanding, smi.vuln, smi.healthy, smi.wise, scs.SJ, scs.SK]
 updated: 2026-12-15

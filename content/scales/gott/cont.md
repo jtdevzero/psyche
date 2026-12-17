@@ -3,8 +3,8 @@ id: gott.cont
 title: Megvetés a kapcsolatban (Gottman-kapcsolattérkép)
 instrument: gott
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [sommer2019, hashemi2025, gottman1992, carrere1999, driver2004]
 related: [gott.crit, gott.def, gott.stone, gott.fond, gott.repair, smi.punitive, smi.grandiose, ysq.ei]
 updated: 2026-12-15

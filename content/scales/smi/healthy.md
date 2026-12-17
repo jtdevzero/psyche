@@ -3,8 +3,8 @@ id: smi.healthy
 title: Egészséges felnőtt
 instrument: smi
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [smi, yakin2023, vandonzel2026, videler2020, zessin2015, macbeth2012, kirby2017, neff2013, lieberman2007, regulation, gross2003]
 related: [smi.happy, smi.wise, smi.vuln, smi.punitive, smi.demanding, smi.compliant, smi.detached, ysq.ed, ysq.ss, scs.total, bpns.AF, ders.clarity, ders.aware]
 updated: 2026-12-15

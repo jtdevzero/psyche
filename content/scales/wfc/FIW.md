@@ -3,8 +3,8 @@ id: wfc.FIW
 title: Család → munka konfliktus (FIW)
 instrument: wfc
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [netemeyer1996, amstad2011, nohe2015, ford2007, allen2000, adam2017, wfcItems, wfcItems2, wfcScale]
 related: [wfc.WIF, cbi.W, pss.total, uwes.total, bpns.CS]
 updated: 2026-12-16

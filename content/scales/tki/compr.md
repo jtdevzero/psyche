@@ -3,8 +3,8 @@ id: tki.compr
 title: Kompromisszumkereső mód
 instrument: tki
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [sportsman2007, labrague2018, kulesa2023, ogunyemi2010]
 related: [tki.coll, tki.comp, tki.avoid, tki.acc, smi.compliant]
 updated: 2026-12-15

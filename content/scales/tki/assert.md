@@ -3,8 +3,8 @@ id: tki.assert
 title: Önérvényesítés-index (konfliktusmódok)
 instrument: tki
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [kulesa2023, delak2022, chenhw2023, bencherifa2022, brown2013]
 related: [tki.coop, tki.comp, tki.coll, tki.avoid, tki.acc, tki.compr, obgy.KI, obgy.HA, ysq.ss, bf.A]
 updated: 2026-12-15

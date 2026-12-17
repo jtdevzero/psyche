@@ -3,8 +3,8 @@ id: bf.E
 title: Extraverzió
 instrument: bf
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [anglim2020, kotov2010, roberts2006, roberts2017, vukasovic2015]
 related: [bf.N, bf.A, bf.O, bf.C]
 updated: 2026-12-15

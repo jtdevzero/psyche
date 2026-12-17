@@ -3,8 +3,8 @@ id: smi.soother
 title: Elterelő öncsillapító
 instrument: smi
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [smi, mode, yakin2026, prefit2019, borm2025, shahidin2022, khantzian1997, bresin2021, andersen2023, bowen2014, chawla2007, regulation]
 related: [smi.detached, smi.impulsive, smi.vuln, smi.angry, smi.healthy, smi.wise, ders.total, ders.impulse, audit.total, tas.total, ysq.ei, ysq.ds]
 updated: 2026-12-15

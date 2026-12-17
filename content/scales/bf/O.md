@@ -3,8 +3,8 @@ id: bf.O
 title: Nyitottság az élményekre
 instrument: bf
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [feist1998, roberts2006, roberts2017, vukasovic2015, kotov2010, poropat2009, anglim2020]
 related: [bf.C, bf.E, bf.N, bf.A]
 updated: 2026-12-15

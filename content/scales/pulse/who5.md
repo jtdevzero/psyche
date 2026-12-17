@@ -3,8 +3,8 @@ id: pulse.who5
 title: Jóllét a havi pillanatképben (WHO-5)
 instrument: pulse
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [topp2015, laracabrera2020, nguyen2024, ghazisaeedi2022]
 related: [who5.total, pulse.pss4, pulse.sleep, pulse.cbiP, swls.total]
 updated: 2026-12-15

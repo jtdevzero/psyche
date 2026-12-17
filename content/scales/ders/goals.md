@@ -3,8 +3,8 @@ id: ders.goals
 title: Célirányos működés nehézsége feldúltan
 instrument: ders
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [kaufman2016, hallion2018, gouveia2022, eysenck2007, angelidis2019, schmeichel2007, hagger2016, tice2001, nolenhoeksema2008, wahl2019, kovacs2020, christian2020, lieberman2007, guo2022, kjaervik2024, sloan2026]
 related: [ders.total, ders.strat, ders.nonacc, ders.impulse, ders.aware, ders.clarity, bf.C, bf.N, ysq.us, ysq.ei, smi.vuln, smi.demanding, smi.detached]
 updated: 2026-12-15

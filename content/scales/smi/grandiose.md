@@ -3,8 +3,8 @@ id: smi.grandiose
 title: Túlkompenzáló önfelfújó
 instrument: smi
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [smi, schema, mode, lobbestael2008, pincus2010, cain2008, miller2011, krizan2018, back2013, brummelman2015, grijalva2015, grijalva2016, sedikides2026, rasmussen2016, grubbs2016, dieckmann2015, rogoza2018]
 related: [smi.bully, smi.vuln, smi.detached, smi.soother, smi.punitive, smi.demanding, smi.angry, smi.healthy, ysq.et, ysq.ds, ysq.ed, bf.A]
 updated: 2026-12-15

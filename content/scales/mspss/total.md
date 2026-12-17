@@ -3,8 +3,8 @@ id: mspss.total
 title: Észlelt társas támogatás (MSPSS összátlag)
 instrument: mspss
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [zimet1988, zimet1990, cohen1985, holtlunstad2010, rueger2016, papp2017mspss, mspssItems, mspssScale]
 related: [mspss.SO, mspss.FA, mspss.FR, ucla.total, bpns.RS]
 updated: 2026-12-16

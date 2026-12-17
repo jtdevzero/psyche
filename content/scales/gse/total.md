@@ -3,8 +3,8 @@ id: gse.total
 title: Általános énhatékonyság (GSE, Schwarzer és Jerusalem)
 instrument: gse
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [luszczynska2005, bandura1977, schonfeld2019, baumeister2003, orth2012]
 related: [rses.total, brs.total, grit.PE, grit.CI, obgy.KE, obgy.HI, bfne.total, pss.E]
 updated: 2026-12-15

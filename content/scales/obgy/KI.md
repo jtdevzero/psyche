@@ -3,8 +3,8 @@ id: obgy.KI
 title: Kiállás magamért (gyakorlati önbizalom)
 instrument: obgy
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [bencherifa2022, chenhw2023, kuang2025, emran2020, bandura1977]
 related: [obgy.total, obgy.HA, obgy.KE, obgy.HI, obgy.LA, tki.assert, tki.acc, tki.comp, ysq.ss, smi.compliant, bf.A]
 updated: 2026-12-15

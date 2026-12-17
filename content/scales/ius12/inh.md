@@ -3,8 +3,8 @@ id: ius12.inh
 title: Inhibitoros szorongás (IUS-12 megtorpanás-oldal)
 instrument: ius12
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [carleton2007ius, mcevoy2012, carleton2012, carleton2016, bakos2024, shihata2016]
 related: [ius12.total, ius12.pros, pswq.total, rrs.brood, phq9.total, bf.N]
 updated: 2026-12-16

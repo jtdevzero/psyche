@@ -3,8 +3,8 @@ id: gott.stone
 title: Falazás a vitában (Gottman-kapcsolattérkép)
 instrument: gott
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [gottman1992, gottman1993, levenson1983, levenson1985]
 related: [gott.def, gott.crit, gott.cont, gott.repair, ders.aware, ders.strat, ecr.avd, kotodes.avo, tki.avoid]
 updated: 2026-12-15

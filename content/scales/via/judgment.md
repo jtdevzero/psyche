@@ -3,8 +3,8 @@ id: via.judgment
 title: Ítélőképesség
 instrument: via
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [mcgrath2014, mcgrath2023, toplak2011, mellers2015]
 related: [via.creativity, via.curiosity, via.learning, bf.C, bf.O]
 updated: 2026-12-15

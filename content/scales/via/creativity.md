@@ -3,8 +3,8 @@ id: via.creativity
 title: Kreativitás
 instrument: via
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [mcgrath2014, mcgrath2023, kaufmansb2016, baas2008, beaty2016]
 related: [via.curiosity, via.judgment, via.learning, bf.O, grit.CI]
 updated: 2026-12-15

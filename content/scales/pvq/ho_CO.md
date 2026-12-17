@@ -3,8 +3,8 @@ id: pvq.ho_CO
 title: Megőrzés (magasabb rendű érték-dimenzió)
 instrument: pvq
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [schwartz2012, sagiv2022, fischer2015, bardi2003, bardi2014, parksleduc2015, bojanowska2021]
 related: [pvq.SE, pvq.CO, pvq.TR, pvq.ho_ST, pvq.ho_OC, pvq.ho_SE, pvq.SD, pvq.ST, bf.C, bf.O]
 updated: 2026-12-15

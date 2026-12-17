@@ -3,8 +3,8 @@ id: scs.CH
 title: Közös emberi tapasztalat
 instrument: scs
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [raes2011, neff2019, leary2007, muris2017, muris2022, wollast2024, hill2025, kirby2017, neff2013, zessin2015, macbeth2012, abdellaoui2019]
 related: [scs.IS, scs.total, scs.SK, scs.SJ, scs.MI, scs.OI, ysq.si, bf.E]
 updated: 2026-12-15

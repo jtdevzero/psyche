@@ -3,8 +3,8 @@ id: asrs.inatt
 title: Figyelmetlenség (felnőttkori ADHD-szűrő)
 instrument: asrs
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [kessler2005, kessler2007, lundin2019, kooij2019, faraone2021, barkley1997, tong2016, beheshti2020, moffitt2011]
 related: [asrs.hyper, bf.C, ders.goals, ders.impulse, ders.total, smi.impulsive]
 updated: 2026-12-15

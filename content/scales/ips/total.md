@@ -3,8 +3,8 @@ id: ips.total
 title: Halogatás: az irracionális késleltetés (IPS)
 instrument: ips
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [steel2010, steel2007, svartdal2017, shaw2020, guilera2018, rozental2018, sirois2026]
 related: [meq.total, bf.C, bf.N, ders.impulse, ders.goals, ders.total, smi.punitive, smi.demanding, scs.total]
 updated: 2026-12-15

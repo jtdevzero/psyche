@@ -3,8 +3,8 @@ id: ysq.ss
 title: Önfeláldozás
 instrument: ysq
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [schema, origins81, helgeson1998, fritz1998]
 related: [ysq.sb, ysq.di, ysq.em, ysq.us]
 updated: 2026-12-14

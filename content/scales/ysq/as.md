@@ -3,8 +3,8 @@ id: ysq.as
 title: Elismerés keresése
 instrument: ysq
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [schema, origins81, gerber2018, mccarthy2020, peng2026]
 related: [ysq.ds, ysq.si, ysq.us, ysq.sb]
 updated: 2026-12-14

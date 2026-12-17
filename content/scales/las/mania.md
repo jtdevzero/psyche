@@ -3,8 +3,8 @@ id: las.mania
 title: Mania (birtokló szeretetstílus)
 instrument: las
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [huang1999, hammock2011, marazziti2010, richter2022, ozeren2025, pichon2020, perezdiaz2026]
 related: [las.eros, las.ludus, las.agape, las.storge, kotodes.anx, ecr.anx, bf.N]
 updated: 2026-12-15

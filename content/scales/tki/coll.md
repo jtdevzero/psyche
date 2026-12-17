@@ -3,8 +3,8 @@ id: tki.coll
 title: Együttműködő mód
 instrument: tki
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [ogunyemi2010, labrague2018, zhang2024, sportsman2007, kulesa2023]
 related: [tki.comp, tki.compr, tki.avoid, ecr.anx, kotodes.avo, smi.healthy]
 updated: 2026-12-15

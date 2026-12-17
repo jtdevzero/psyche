@@ -3,8 +3,8 @@ id: love.B
 title: Minőségi idő
 instrument: love
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [flicker2025, mostova2022, coy2023, han2025, yam2023]
 related: [love.A, love.C, love.D, love.E, gott.turn, gott.maps, kotodes.avo]
 updated: 2026-12-15

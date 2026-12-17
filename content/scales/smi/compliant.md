@@ -3,8 +3,8 @@ id: smi.compliant
 title: Alávető
 instrument: smi
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [smi, mode, schema, gazzellini2024, wijk2018, butler2003, dryman2018, kuang2025, fritz1998, bornstein2012]
 related: [ysq.sb, ysq.ss, ysq.as, ysq.ei, ysq.ab, ysq.su, smi.vuln, smi.angry, smi.detached, smi.punitive, smi.wise, smi.healthy]
 updated: 2026-12-15

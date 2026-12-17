@@ -3,8 +3,8 @@ id: bpns.AF
 title: Autonómia – frusztráció
 instrument: bpns
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [pietrek2022, heissel2023, jozefacka2026, needs, chen2015]
 related: [bpns.AS, bpns.RF, bpns.CF, ysq.us, ysq.em, ysq.as, smi.compliant, smi.demanding, smi.punitive, ders.nonacc]
 updated: 2026-12-15

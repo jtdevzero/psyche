@@ -3,8 +3,8 @@ id: ysq.ds
 title: Fogyatékosság / szégyen
 instrument: ysq
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [schema, origins81, may2022, kim2011, macbeth2012, kelly2013, wijk2018, kirby2017, zhang2023]
 related: [ysq.ed, ysq.ma, ysq.si, ysq.fa]
 updated: 2026-12-14

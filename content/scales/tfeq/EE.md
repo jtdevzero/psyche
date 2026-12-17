@@ -3,8 +3,8 @@ id: tfeq.EE
 title: Érzelmi evés
 instrument: tfeq
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [karlsson2000, delauzon2004, malkkikeinanen2024, evers2018, sze2025, borm2025, giddens2023, arnow1995, chang2026, regulation, emotion]
 related: [tfeq.UE, tfeq.CR, ders.strat, ders.impulse, smi.soother, smi.vuln, scs.SK]
 updated: 2026-12-15

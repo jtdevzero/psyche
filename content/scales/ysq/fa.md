@@ -3,8 +3,8 @@ id: ysq.fa
 title: Teljesítmény kudarc
 instrument: ysq
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [schema, origins81, limburg2017, kim2011, macbeth2012]
 related: [ysq.ds, ysq.us, ysq.su, ysq.si]
 updated: 2026-12-14

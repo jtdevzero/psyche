@@ -3,8 +3,8 @@ id: kotodes.anx
 title: Szorongás a kötődési mélytérképen
 instrument: kotodes
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [dozier1992, berant2005, ran2018, roisman2002, roisman2007, fraley2000, luyten2015, fonagy2009, eubanks2018]
 related: [kotodes.avo, ecr.anx, ecr.avd, ysq.ab, ysq.em, ysq.ed]
 updated: 2026-12-15

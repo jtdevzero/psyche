@@ -3,8 +3,8 @@ id: gott.turn
 title: Egymás felé fordulás (Gottman-kapcsolattérkép)
 instrument: gott
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [driver2004, gable2006]
 related: [gott.repair, gott.maps, gott.fond, gott.crit, gott.cont, ecr.avd, kotodes.avo, ders.aware]
 updated: 2026-12-15

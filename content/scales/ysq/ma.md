@@ -3,8 +3,8 @@ id: ysq.ma
 title: Bizalmatlanság / abúzus
 instrument: ysq
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [origins81, may2022, spithoven2017, xu2024, vaillancourt2023, gazzellini2024, zhang2023]
 related: [ysq.ab, ysq.ed, ysq.su, ysq.si]
 updated: 2026-12-14

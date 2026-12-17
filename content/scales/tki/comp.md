@@ -3,8 +3,8 @@ id: tki.comp
 title: Versengő mód
 instrument: tki
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [ogunyemi2010, labrague2018, gelfand2002]
 related: [tki.coll, tki.compr, tki.avoid, smi.angry, smi.demanding, bf.A]
 updated: 2026-12-15

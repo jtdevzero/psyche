@@ -3,8 +3,8 @@ id: via.teamwork
 title: Csapatmunka
 instrument: via
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [beal2003, mesmermagnus2009, judge2002, positive]
 related: [via.fairness, via.leadership, via.kindness, via.humility, bf.A, bf.E]
 updated: 2026-12-15

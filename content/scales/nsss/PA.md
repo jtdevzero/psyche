@@ -3,8 +3,8 @@ id: nsss.PA
 title: Partner- és aktivitásfókuszú szexuális elégedettség (NSSS)
 instrument: nsss
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [stulhofer2010, mallory2022, beaulieu2023, mcnulty2016]
 related: [nsss.EGO, nsss.total, saq.SA, saq.AS, ecr.anx, ecr.avd]
 updated: 2026-12-15

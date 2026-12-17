@@ -3,8 +3,8 @@ id: ecrrs.avd
 title: Kötődési elkerülés kapcsolatonként (ECR-RS)
 instrument: ecrrs
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [fraley2011rs, feddern2014, fraley2000, fraley2019, mikulincer2012, hazan1987, attach]
 related: [ecrrs.anx, ecr.avd, ecr.anx, kotodes.avo, ysq.ei, ysq.ds, bf.A]
 updated: 2026-12-16

@@ -3,8 +3,8 @@ id: des.ABS
 title: Abszorpció és belemerülés
 instrument: des
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [lyssenko2018, giesbrecht2007, kate2020, sofferdudek2017, peronagarcelan2014, somer2016]
 related: [des.AMN, des.DPD, bf.O, bf.N, ders.aware, cbi.P]
 updated: 2026-12-15

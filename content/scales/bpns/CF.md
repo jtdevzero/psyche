@@ -3,8 +3,8 @@ id: bpns.CF
 title: Kompetencia-frusztráció (BPNSFS)
 instrument: bpns
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [liga2020, cordeiro2016, holden2025, huyghebaert2024]
 related: [bpns.CS, bpns.AF, bpns.RF, saps.D, saps.S, scs.SJ, smi.punitive, ysq.fa, ysq.is, ysq.us]
 updated: 2026-12-15

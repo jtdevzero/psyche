@@ -3,8 +3,8 @@ id: gott.repair
 title: Javítási kísérletek (Gottman-kapcsolattérkép)
 instrument: gott
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [gottman1999, gottman2002, gottman1992, driver2004, gottman2018]
 related: [gott.turn, gott.crit, gott.cont, gott.def, gott.stone, smi.punitive, smi.vuln, ders.strat]
 updated: 2026-12-15

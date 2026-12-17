@@ -3,8 +3,8 @@ id: kolbe.ff
 title: Tényfeltáró (Cselekvési módok)
 instrument: kolbe
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [toli2016, schwartz2002, iyengar2006]
 related: [kolbe.ft, kolbe.qs, kolbe.im, bf.O, bf.C, ft.Q]
 updated: 2026-12-15

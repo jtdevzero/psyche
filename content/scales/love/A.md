@@ -3,8 +3,8 @@ id: love.A
 title: Elismerő szavak
 instrument: love
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [mostova2022, flicker2025, coy2023, gable2006]
 related: [love.B, love.C, love.D, love.E, las.storge, kotodes.anx, gott.fond]
 updated: 2026-12-15

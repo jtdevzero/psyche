@@ -3,8 +3,8 @@ id: scs.IS
 title: Elszigeteltség (nyers)
 instrument: scs
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [raes2011, neff2019, muris2017, muris2024, hawkley2010, cacioppo2009, cacioppo2010, spithoven2017, holtlunstad2015, boomsma2007, abdellaoui2019, curtis2025, reinhard2022, masi2011]
 related: [scs.CH, scs.total, scs.SK, scs.SJ, scs.MI, scs.OI, ysq.si, bf.E]
 updated: 2026-12-15

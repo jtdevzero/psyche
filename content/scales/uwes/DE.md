@@ -3,8 +3,8 @@ id: uwes.DE
 title: Munkahelyi elköteleződés (dedication)
 instrument: uwes
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [mazzetti2023, shimazu2012, knight2017, bakker2009, kulikowski2017]
 related: [uwes.VI, uwes.AB, cbi.P, bf.C]
 updated: 2026-12-15

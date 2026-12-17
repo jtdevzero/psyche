@@ -3,8 +3,8 @@ id: apo.A
 title: Felelősség vállalása (bocsánatkérési nyelv)
 instrument: apo
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [schumann2014, schumann2010, fehr2010, forster2021]
 related: [apo.R, apo.M, apo.P, apo.F, smi.punitive, smi.demanding, ecr.avd, ysq.ei, ders.nonacc]
 updated: 2026-12-15

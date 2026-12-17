@@ -3,8 +3,8 @@ id: via.humility
 title: Alázat
 instrument: via
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [davis2011, leary2017, bai2017, positive]
 related: [via.prudence, via.honesty, via.forgiveness, via.teamwork, bf.A, ysq.ss]
 updated: 2026-12-15

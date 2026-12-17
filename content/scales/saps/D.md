@@ -3,8 +3,8 @@ id: saps.D
 title: Diszkrepancia, a „soha nem elég” érzése (SAPS)
 instrument: saps
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [rice2014, rice2024, callaghan2024, limburg2017, hill2016, nakano2009, stoeber2006]
 related: [saps.S, bpns.CF, bpns.CS, scs.SJ, scs.total, smi.punitive, smi.demanding, ysq.us, ysq.fa]
 updated: 2026-12-15

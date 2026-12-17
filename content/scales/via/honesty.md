@@ -3,8 +3,8 @@ id: via.honesty
 title: Őszinteség
 instrument: via
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [depaulo1996, zettler2020, ockerman2024, mcgrath2014, ng2017]
 related: [via.bravery, via.humility, via.fairness, bf.A, bf.C, smi.healthy]
 updated: 2026-12-15

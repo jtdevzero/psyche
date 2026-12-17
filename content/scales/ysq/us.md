@@ -3,8 +3,8 @@ id: ysq.us
 title: Könyörtelen mércék
 instrument: ysq
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [schema, origins81, casale2024, curran2026, khossousi2024]
 related: [ysq.fa, ysq.ei, ysq.ds, ysq.pu]
 updated: 2026-12-14

@@ -3,8 +3,8 @@ id: meq.total
 title: Reggeli vagy esti? A kronotípus (MEQ)
 instrument: meq
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [horne1976, zavecz2015, adan2012, wittmann2006, jones2016, henderson2019]
 related: [ips.total, bf.C, bf.N, ders.total, scs.total]
 updated: 2026-12-15

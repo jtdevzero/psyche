@@ -3,8 +3,8 @@ id: rses.total
 title: Önértékelés (Rosenberg-skála, RSES)
 instrument: rses
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [sinclair2010, orth2012, sowislo2013, baumeister2003, baumeister1996, muris2023, khossousi2024, kim2011, schmitt2005]
 related: [scs.total, obgy.HI, obgy.LA, ysq.ds, ysq.fa, smi.healthy, smi.punitive, bfne.total, gse.total]
 updated: 2026-12-15

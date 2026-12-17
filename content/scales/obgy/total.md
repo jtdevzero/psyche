@@ -3,8 +3,8 @@ id: obgy.total
 title: Gyakorlati önbizalom (összátlag)
 instrument: obgy
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [bandura1977, schonfeld2019]
 related: [obgy.KI, obgy.HA, obgy.KE, obgy.HI, obgy.LA, scs.total, ysq.ss, ysq.sb, smi.compliant, smi.punitive, lotr.total, bscs.total]
 updated: 2026-12-15

@@ -3,8 +3,8 @@ id: scs.SJ
 title: Önítélkezés (SCS-SF, nyers pontszám)
 instrument: scs
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [raes2011, neff2019, muris2017, macbeth2012, gilbert2004, low2020, kelly2013, kim2011, leary2007, breines2012, wakelin2022, compassion]
 related: [scs.total, scs.SK, scs.CH, scs.IS, scs.MI, scs.OI, ders.nonacc, ders.total, smi.punitive, smi.demanding, ysq.pu, ysq.us, ysq.ss, bf.N]
 updated: 2026-12-15

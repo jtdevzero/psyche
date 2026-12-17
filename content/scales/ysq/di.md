@@ -3,8 +3,8 @@ id: ysq.di
 title: Funkcionális függőség
 instrument: ysq
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [schema, origins81, bornstein2012, kidd2022]
 related: [ysq.em, ysq.vh, ysq.fa, ysq.ab]
 updated: 2026-12-14

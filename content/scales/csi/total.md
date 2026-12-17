@@ -3,8 +3,8 @@ id: csi.total
 title: Párkapcsolati elégedettség (CSI-4 összeg)
 instrument: csi
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [funk2007, graham2011, rogge2017, robles2014, whisman1999, karney1995, karney2020, csiItems, csiScoring]
 related: [gott.strength, gott.turn, las.eros, ecr.anx, tki.comp]
 updated: 2026-12-16

@@ -3,8 +3,8 @@ id: ysq.et
 title: Feljogosítottság
 instrument: ysq
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [schema, origins81, grubbs2016, rasmussen2016]
 related: [ysq.is, ysq.as, ysq.ei, ysq.pu]
 updated: 2026-12-14

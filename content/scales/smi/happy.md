@@ -3,8 +3,8 @@ id: smi.happy
 title: Boldog gyermek
 instrument: smi
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [smi, mode, vandonzel2026, yakin2023, videler2020, farley2021, carey2026, fredrickson2001, garland2010, chen2026, bolier2013, kashdan2009, lydonstaley2020]
 related: [smi.healthy, smi.wise, smi.vuln, smi.impulsive, smi.soother, smi.punitive, smi.demanding, ysq.ed, who5.total, swls.total, via.zest, via.curiosity, via.humor]
 updated: 2026-12-15

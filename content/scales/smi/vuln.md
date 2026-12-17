@@ -3,8 +3,8 @@ id: smi.vuln
 title: Sebezhető gyermek
 instrument: smi
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [smi, schema, mode, lobbestael2005, mertens2020, reinhard2022, hawkley2010, spithoven2017, eisenberger2012, origins81, may2022, wijk2018, macbeth2012, bamelis2014]
 related: [smi.punitive, smi.detached, smi.soother, smi.compliant, smi.angry, smi.healthy, smi.happy, ysq.ab, ysq.ed, ysq.si, ecr.anx]
 updated: 2026-12-15

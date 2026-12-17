@@ -3,8 +3,8 @@ id: via.gratitude
 title: Hála
 instrument: via
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [emmons2003, mccullough2002, wood2010, diniz2023]
 related: [via.love, via.kindness, via.hope, via.spirituality, via.zest, swls.total]
 updated: 2026-12-15

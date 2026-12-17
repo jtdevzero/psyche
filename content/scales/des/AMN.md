@@ -3,8 +3,8 @@ id: des.AMN
 title: Emlékkiesések
 instrument: des
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [lyssenko2018, thomasanterion2017, beker2024, kate2020, lee2009]
 related: [des.ABS, des.DPD, cbi.P, bf.N, ders.aware]
 updated: 2026-12-15

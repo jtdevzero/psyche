@@ -3,8 +3,8 @@ id: ecr.anx
 title: Kötődési szorongás
 instrument: ecr
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [fraley2000, fraley2003, fraley2011, fraley2019, mikulincer2012, zhang2022, hadden2014, taylor2015]
 related: [ecr.avd, kotodes.anx, ysq.ab, ysq.ma, smi.vuln]
 updated: 2026-12-15

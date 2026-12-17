@@ -3,8 +3,8 @@ id: pulse.sleep
 title: Alvás a havi állapotképben (SCI-02, két kérdés)
 instrument: pulse
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [espie2014, hertenstein2019, baglioni2011, trauer2015, deng2023]
 related: [sci.total, ess.total, pulse.who5, pulse.pss4, pulse.cbiP, pulse.ucla, gad7.total]
 updated: 2026-12-15

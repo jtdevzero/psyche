@@ -3,8 +3,8 @@ id: obgy.HA
 title: Határok, nemet mondás (Gyakorlati önbizalom)
 instrument: obgy
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [bandura1977, elbarazi2024, rutten2016]
 related: [obgy.KI, obgy.total, obgy.LA, ysq.ss, ysq.sb, smi.compliant, smi.punitive, scs.SK]
 updated: 2026-12-15

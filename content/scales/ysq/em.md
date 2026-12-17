@@ -3,8 +3,8 @@ id: ysq.em
 title: Behálózottság / összeolvadás
 instrument: ysq
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [schema, cohen2015, kivisto2015, jin2022, yap2015]
 related: [ysq.di, ysq.vh, ysq.sb, ysq.ab]
 updated: 2026-12-14

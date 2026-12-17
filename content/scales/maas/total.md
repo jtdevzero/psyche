@@ -3,8 +3,8 @@ id: maas.total
 title: Tudatos jelenlét (MAAS)
 instrument: maas
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [brown2003, baer2006, grossman2011, taleb2024, killingsworth2010, mrazek2013, hill2012, khoury2013]
 related: [ders.aware, ders.total, scs.MI, tas.total, pss.total, who5.total]
 updated: 2026-12-15

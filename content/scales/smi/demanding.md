@@ -3,8 +3,8 @@ id: smi.demanding
 title: Követelő szülő
 instrument: smi
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [smi, lobbestael2008, gilbert2004, limburg2017, hill2016, stoeber2006, compassion, wakelin2022, low2020]
 related: [smi.punitive, ysq.us, ysq.pu, smi.healthy, smi.wise, smi.soother, bf.C, scs.SK]
 updated: 2026-12-15

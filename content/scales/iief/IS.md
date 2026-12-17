@@ -3,8 +3,8 @@ id: iief.IS
 title: Közösülési elégedettség
 instrument: iief
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [rosen1997, cappelleri1999, sexuality, yafi2016]
 related: [iief.EF, iief.OF, iief.SD, iief.OS, ecr.avd, smi.demanding, ders.total]
 updated: 2026-12-15

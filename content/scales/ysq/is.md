@@ -3,8 +3,8 @@ id: ysq.is
 title: Elégtelen önkontroll
 instrument: ysq
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [schema, origins81, deridder2012, hagger2010, hagger2016, li2019]
 related: [ysq.et, ysq.us, ysq.di, ysq.pu]
 updated: 2026-12-14

@@ -3,8 +3,8 @@ id: asrs.partA
 title: A rész: a hatos szűrő (ASRS v1.1)
 instrument: asrs
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [kessler2005, kessler2007, kooij2019, faraone2021, lundin2019]
 related: [asrs.partB, asrs.inatt, asrs.hyper, ders.total, bf.C]
 updated: 2026-12-15

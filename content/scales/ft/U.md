@@ -3,8 +3,8 @@ id: ft.U
 title: Megfelelő (Upholder)
 instrument: ft
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [kirk2017]
 related: [ft.Q, ft.O, ft.R, bf.C]
 updated: 2026-12-15

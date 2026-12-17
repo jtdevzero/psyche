@@ -3,8 +3,8 @@ id: mlq.P
 title: Az értelem megléte (MLQ)
 instrument: mlq
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [martos2012, heintzelman2014, czekierda2017, boreham2023, winger2016, park2010, naghiyaee2020, lijb2019, negrusubtirica2016]
 related: [mlq.S, swls.total, who5.total, phq9.total, brs.total, scs.total, pss.total]
 updated: 2026-12-15

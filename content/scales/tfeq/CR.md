@@ -3,8 +3,8 @@ id: tfeq.CR
 title: Kognitív visszafogás
 instrument: tfeq
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [karlsson2000, delauzon2004, westenhoefer1994, timko2006, stewart2022, jansen2025, evers2018, chang2026, bonanno2013]
 related: [tfeq.EE, tfeq.UE, ders.strat, smi.demanding, smi.punitive, scs.SK]
 updated: 2026-12-15

@@ -3,8 +3,8 @@ id: ecrrs.anx
 title: Kötődési szorongás kapcsolatonként (ECR-RS)
 instrument: ecrrs
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [fraley2011rs, feddern2014, fraley2000, fraley2019, mikulincer2012, hazan1987, attach]
 related: [ecrrs.avd, ecr.anx, ecr.avd, kotodes.anx, ysq.ab, ysq.ma, bf.N]
 updated: 2026-12-16

@@ -3,8 +3,8 @@ id: smi.impulsive
 title: Impulzív gyermek
 instrument: smi
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [smi, mode, moffitt2011, amlung2019, cyders2008, deridder2012, regulation, arntz2005, lobbestael2005, yakin2026, bowen2009]
 related: [smi.angry, smi.soother, smi.happy, smi.healthy, smi.wise, ysq.is, ysq.et, ders.impulse]
 updated: 2026-12-15

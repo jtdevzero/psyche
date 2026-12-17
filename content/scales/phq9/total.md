@@ -3,8 +3,8 @@ id: phq9.total
 title: Lehangoltság (PHQ-9 összpontszám)
 instrument: phq9
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [kroenke2001, manea2012, phq, simon2013, rossom2017, kim2011, kovacs2020, teasdale2002, kuyken2016, koutsimani2019, bianchi2015]
 related: [ders.total, scs.total, brs.total, bf.N, smi.vuln, smi.punitive, ysq.ed]
 updated: 2026-12-15

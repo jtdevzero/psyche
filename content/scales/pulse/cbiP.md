@@ -3,8 +3,8 @@ id: pulse.cbiP
 title: Kimerültség a havi állapotképben (CBI személyes, rövid használat)
 instrument: pulse
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [borritz2006, hill2016, montgomery2021, koutsimani2019, salvagioni2017, bianchi2015, maslach2016]
 related: [cbi.P, cbi.W, pulse.who5, pulse.pss4, pulse.sleep, pulse.ucla, who5.total]
 updated: 2026-12-15

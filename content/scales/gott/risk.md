@@ -3,8 +3,8 @@ id: gott.risk
 title: A négy lovas (Gottman-térkép, kockázati átlag)
 instrument: gott
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [gottman1992, levenson1983, levenson1985, carrere1999, gottman1999, gottman2002, dekay2002]
 related: [gott.strength, gott.crit, gott.cont, gott.def, gott.stone, smi.angry, smi.detached, ecr.avd, kotodes.avo]
 updated: 2026-12-15

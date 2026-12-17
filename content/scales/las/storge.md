@@ -3,8 +3,8 @@ id: las.storge
 title: Storge (baráti szeretetstílus)
 instrument: las
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [hendrick1998, huang1999, benfante2024, bingol2023, clemente2020, hazan1987, leon1994, cho1995, erwin2011]
 related: [las.eros, las.pragma, las.agape, kotodes.anx, kotodes.avo, ecr.anx]
 updated: 2026-12-15

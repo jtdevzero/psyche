@@ -3,8 +3,8 @@ id: ders.impulse
 title: Impulzuskontroll nehézsége feldúltan
 instrument: ders
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [kaufman2016, hallion2018, gouveia2022, cyders2008, berg2015, tice2001, schmeichel2007, hagger2016, christian2020, smith2026, borm2025, bresin2021, amlung2019, moffitt2011, li2019, kjaervik2024, lieberman2007, guo2022, nolenhoeksema2008, sloan2026]
 related: [ders.total, ders.strat, ders.nonacc, ders.goals, ders.aware, ders.clarity, smi.impulsive, smi.angry, smi.punitive, bf.C, bf.N, ysq.ss, ysq.ei]
 updated: 2026-12-15

@@ -3,8 +3,8 @@ id: via.love
 title: Szeretet (VIA)
 instrument: via
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [fredrickson2004, holtlunstad2015, cacioppo2010, fraley2011, fraley2019, weziak2021, mcgrath2021]
 related: [via.kindness, via.social_iq, via.zest, ecr.anx, ecr.avd, kotodes.anx, kotodes.avo, bf.A]
 updated: 2026-12-15
