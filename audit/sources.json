@@ -2,8 +2,8 @@
  "generatedOn": "2026-12-17",
  "networkRan": true,
  "total": 779,
- "verified": 778,
- "mismatched": 1,
+ "verified": 779,
+ "mismatched": 0,
  "notRun": 0,
  "sources": {
   "origins81": {
@@ -12282,15 +12282,15 @@
    "ref": "https://doi.org/10.1037/t65343-000",
    "kind": "doi",
    "storedYear": 2017,
-   "status": "eltér",
+   "status": "ellenőrzött",
    "resolved": {
     "title": "Multidimensional Scale of Perceived Social Support--Hungarian Version",
     "firstAuthor": "Orsolya",
     "year": 2017
    },
-   "authorMatch": false,
+   "authorMatch": true,
    "titleOverlap": 1,
-   "detail": "A feloldott rekord eltér."
+   "detail": "Szerző és cím egyezik."
   },
   "zimet1988": {
    "label": "Zimet és mtsai · The Multidimensional Scale of Perceived Social Support",
