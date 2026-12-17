@@ -118,5 +118,16 @@ assert.deepEqual(readProfile({...plain,drafts:{ysq:{pos:1,a:{1:0},updated:1}}}).
  const a=rd('s:0;e:'),b=m(a,rd('s:1;e:'))
  eq(diffProfile(a,b).modified,['log:read-ysq.ed'],'J2 olvasási haladás bővül')
  eq(diffProfile(b,m(b,rd('s:1;e:'))),{added:[],modified:[]},'J2 ismétlés')
- console.log('10.80 import-egyesítés (J1, J2, J3): rendben')
+  // 10.85 · 7/14/30 napos útvonal: tárolás és import (a 14 napos változatlan), eltérő hosszú azonos kulcs nem keveredik
+ {
+  const rt=(n,k,days,text='start')=>({...prof({}),drafts:{},log:{[k]:{time:1,text,values:Array.from({length:n},(_,i)=>i<days?1:0)}}})
+  for(const n of [7,14,30]){
+   const f=rt(n,'route-2026-12-01',3);assert.deepEqual(readProfile({version:1,...f}).log['route-2026-12-01'].values.length,n)
+   const m=mergeProfile(rt(n,'route-2026-12-01',3),rt(n,'route-2026-12-01',5));assert.equal(m.log['route-2026-12-01'].values.filter(Boolean).length,5)
+  }
+  assert.throws(()=>readProfile({version:1,...rt(10,'route-2026-12-01',1)}),/Érvénytelen/)
+  const mixed=mergeProfile(rt(14,'route-2026-12-01',3),rt(7,'route-2026-12-01',7));assert.equal(mixed.log['route-2026-12-01'].values.length,14);assert.equal(mixed.log['route-2026-12-01'].values.filter(Boolean).length,3,'eltérő hossznál a helyi marad, a kész napok nem vesznek el')
+  assert.equal(diffProfile(rt(14,'route-2026-12-01',3),mixed).modified.length,0)
+ }
+console.log('10.80 import-egyesítés (J1, J2, J3): rendben')
 }

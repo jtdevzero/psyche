@@ -2680,5 +2680,9 @@
  "Nem sikerült előkészíteni a fájlokat. Titkosításhoz HTTPS-kapcsolatot támogató böngésző kell.": "Die Dateien konnten nicht vorbereitet werden. Für die Verschlüsselung ist ein Browser mit HTTPS-Unterstützung nötig.",
  "Küldés e-mailben (titkosított fájl)": "Per E-Mail senden (verschlüsselte Datei)",
  "Csak a jelszóval titkosított ügyfélfájl megy el. A levélszövegben nincs ügyféladat; a jelszót másik csatornán add át.": "Es wird nur die passwortverschlüsselte Klientendatei gesendet. Der E-Mail-Text enthält keine Klientendaten; gib das Passwort über einen anderen Kanal weiter.",
- "A küldés nem sikerült.": "Das Senden hat nicht funktioniert."
+ "A küldés nem sikerült.": "Das Senden hat nicht funktioniert.",
+ "A teljes profilmentés is (minden mérésed, jegyzeted, naplód)": "Auch die vollständige Profilsicherung (alle Messungen, Notizen und Tagebucheinträge)",
+ "Az eszközt elhagyó fájl: a teljes profilmentés.": "Datei, die dieses Gerät verlässt: die vollständige Profilsicherung.",
+ "Az eszközt elhagyó fájlok: a riport és a teljes profilmentés.": "Dateien, die dieses Gerät verlassen: der Bericht und die vollständige Profilsicherung.",
+ "Az eszközt elhagyó fájl: csak a riport (tételes válaszok nélkül). A teljes profil nem megy el.": "Datei, die dieses Gerät verlässt: nur der Bericht (ohne Einzelantworten). Dein vollständiges Profil verlässt das Gerät nicht."
 }

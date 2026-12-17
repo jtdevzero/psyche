@@ -2680,5 +2680,9 @@
  "Nem sikerült előkészíteni a fájlokat. Titkosításhoz HTTPS-kapcsolatot támogató böngésző kell.": "The files could not be prepared. Encryption needs a browser that supports HTTPS contexts.",
  "Küldés e-mailben (titkosított fájl)": "Send by email (encrypted file)",
  "Csak a jelszóval titkosított ügyfélfájl megy el. A levélszövegben nincs ügyféladat; a jelszót másik csatornán add át.": "Only the password-encrypted client file is sent. The email text contains no client data; hand over the password through another channel.",
- "A küldés nem sikerült.": "Sending did not work."
+ "A küldés nem sikerült.": "Sending did not work.",
+ "A teljes profilmentés is (minden mérésed, jegyzeted, naplód)": "Include the full profile backup (all your measurements, notes and journal)",
+ "Az eszközt elhagyó fájl: a teljes profilmentés.": "File leaving this device: the full profile backup.",
+ "Az eszközt elhagyó fájlok: a riport és a teljes profilmentés.": "Files leaving this device: the report and the full profile backup.",
+ "Az eszközt elhagyó fájl: csak a riport (tételes válaszok nélkül). A teljes profil nem megy el.": "File leaving this device: the report only (without item-level answers). Your full profile does not leave."
 }

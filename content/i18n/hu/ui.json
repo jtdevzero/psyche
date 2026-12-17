@@ -2680,5 +2680,9 @@
  "Nem sikerült előkészíteni a fájlokat. Titkosításhoz HTTPS-kapcsolatot támogató böngésző kell.": "Nem sikerült előkészíteni a fájlokat. Titkosításhoz HTTPS-kapcsolatot támogató böngésző kell.",
  "Küldés e-mailben (titkosított fájl)": "Küldés e-mailben (titkosított fájl)",
  "Csak a jelszóval titkosított ügyfélfájl megy el. A levélszövegben nincs ügyféladat; a jelszót másik csatornán add át.": "Csak a jelszóval titkosított ügyfélfájl megy el. A levélszövegben nincs ügyféladat; a jelszót másik csatornán add át.",
- "A küldés nem sikerült.": "A küldés nem sikerült."
+ "A küldés nem sikerült.": "A küldés nem sikerült.",
+ "A teljes profilmentés is (minden mérésed, jegyzeted, naplód)": "A teljes profilmentés is (minden mérésed, jegyzeted, naplód)",
+ "Az eszközt elhagyó fájl: a teljes profilmentés.": "Az eszközt elhagyó fájl: a teljes profilmentés.",
+ "Az eszközt elhagyó fájlok: a riport és a teljes profilmentés.": "Az eszközt elhagyó fájlok: a riport és a teljes profilmentés.",
+ "Az eszközt elhagyó fájl: csak a riport (tételes válaszok nélkül). A teljes profil nem megy el.": "Az eszközt elhagyó fájl: csak a riport (tételes válaszok nélkül). A teljes profil nem megy el."
 }

@@ -2,6 +2,14 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.85 – Megosztás: alapból csak a riport; útvonal-tárolás 7/14/30 napra (2026-12-17)
+
+- **Megosztás / e-mail:** a teljes profilmentés alapból nincs kipipálva; csak a riport (tételes válaszok nélkül) hagyja el az eszközt. Felirat mondja meg, mi megy el (riport / riport + teljes profilmentés), en/de fordítással. A jelszómező és a figyelmeztetés csak a mentésfájlnál jelenik meg.
+- **Útvonal-tárolás:** a `route-…` napló-bejegyzés hossza 7, 14 vagy 30 nap lehet (`ROUTE_LENS`); a 14 napos mentések változatlanul érvényesek. Azonos kezdőnapú, eltérő hosszú vagy azonosítójú útvonalat az import nem keveri össze (a helyi marad, a kész napok nem vesznek el). **A 7 és 30 napos útvonal tartalma és felülete még nincs meg**, csak a tárolás készült el.
+- **Dokumentáció:** `docs/AUDIT-10.78-VALASZ.md`: az audit minden pontja, a reprodukció és a bizonyíték, külön a nem elkészült részek.
+- **Tesztek:** `tests/browser-email-share-test.mjs` (alapértelmezés, felirat), `backup-test.mjs` (7/14/30, eltérő hossz).
+- Nem ellenőrzött: valódi eszköz megosztási lappal.
+
 ## 10.79 – Import: jelölések, olvasási haladás, tételenkénti egyesítés (2026-12-17)
 
 Külső audit (PSYCHE 10.78 – ismételt audit) megállapításainak önálló ellenőrzése és javítása. Az audit R1/R2 pontjai (újranyitás utáni írás, rövidülő piszkozat jelzése) a megismételt próbán rendben voltak, megőrizve.
