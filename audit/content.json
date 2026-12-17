@@ -712,7 +712,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-17",
    "sourceKeys": [
     "smi",
     "mode",
@@ -2903,7 +2903,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-17",
    "sourceKeys": [
     "fehr2010",
     "hornsey2020",
@@ -6432,7 +6432,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-17",
    "sourceKeys": [
     "gottman1992",
     "gottman1993",
@@ -7222,7 +7222,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-17",
    "sourceKeys": [
     "schwartz2012",
     "cieciuch2012",
@@ -7829,7 +7829,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-17",
    "sourceKeys": [
     "baer2006tp",
     "shihata2016"
@@ -8312,7 +8312,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-17",
    "sourceKeys": [
     "kaufman2016",
     "hallion2018",
@@ -10659,7 +10659,7 @@
     "detailed": true,
     "deep": null
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-17",
    "sourceKeys": [
     "hughes2004",
     "hawkley2010",
@@ -14261,7 +14261,7 @@
     "detailed": true,
     "deep": null
    },
-   "updated": "2026-12-16",
+   "updated": "2026-12-17",
    "sourceKeys": [
     "zimet1988",
     "zimet1990",
@@ -14554,7 +14554,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-16",
+   "updated": "2026-12-17",
    "sourceKeys": [
     "netemeyer1996",
     "allen2000",
