@@ -86,6 +86,7 @@ jobs:
           node tests/browser-figures-personal-test.mjs
           node tests/browser-device-matrix-test.mjs
           node tests/browser-question-ux-test.mjs
+          node tests/browser-zoom-de-test.mjs
           node tests/browser-chapter-test.mjs
           node tests/browser-bundle-test.mjs
           node tests/browser-therapist-test.mjs
