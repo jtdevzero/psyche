@@ -204,6 +204,10 @@ Sprich in Form einer Frage aus, was du als ungerecht empfindest: „Wie sind wir
 
 *Pass auf:* Wenn die Antwort bedrohlich ist, tritt zurück und such Halt.
 
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Wenn dich eine Kränkung seit Wochen nicht loslässt, wenn du nachts darüber grübelst, wer dir was angetan hat, wenn deine Wut auch die Beziehungen bei der Arbeit oder in der Familie vergiftet oder du inzwischen in allen nur noch die Ungerechtigkeit siehst, lohnt es sich, eine außenstehende Hilfe aufzusuchen. Ein Fragebogen zur Sensibilität für Fairness kann dir nicht sagen, ob deine Wut berechtigt ist; betrachte den Wert deshalb nicht als Urteil. Wenn Wut oder Aussichtslosigkeit dich zur Selbstverletzung hinziehen, ruf 116-123 an: Das Lelki Elsősegély (seelische Erste Hilfe) in Ungarn ist kostenlos und immer erreichbar. Bei unmittelbarer Lebensgefahr ist die 112 die Antwort.
+
 ## Literatur und Grenzen {d}
 
 [kutatás] Das Kapitel baut auf zwei experimentellen Studien auf: dem neuronalen Hintergrund des Ultimatumspiels (Sanfey et al., 2003) und den kulturellen Unterschieden bei den Fairness-Entscheidungen von Kindern (Paulus, 2015). Die Übersicht über positiv-psychologische Interventionen liefert den weiteren Hintergrund und nennt für die Stärke Fairness kein eigenes Ergebnis.

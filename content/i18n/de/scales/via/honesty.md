@@ -209,6 +209,10 @@ Notiere, wann du etwas Unwahres sagst oder etwas auslässt und was es ausgelöst
 
 *Pass auf:* Lass es nicht zur Selbstgeißelung werden.
 
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Wenn sich um die Ehrlichkeit herum seit Wochen Anspannung in dir aufbaut, weil du ein Geheimnis trägst, das dich nicht schlafen lässt, weil immer mehr Menschen sich wegen deiner ausgesprochenen Wahrheiten abwenden oder weil du aus einem Netz von Lügen keinen Ausweg siehst, lohnt sich ein Gespräch mit einer Fachperson. Ein Selbstbericht-Fragebogen liefert gerade bei der Ehrlichkeit kein fehlerfreies Bild, deshalb ist der Wert höchstens ein Ausgangspunkt für ein Gespräch. Wenn die Scham unerträglich wird und dir Selbstverletzung in den Sinn kommt, nimmt das Lelki Elsősegély (seelische Erste Hilfe) unter 116-123 (Ungarn) jederzeit und kostenlos deinen Anruf entgegen; bei unmittelbarer Lebensgefahr wähle die 112.
+
 ## Literatur und Grenzen {d}
 
 [kutatás] Das Kapitel stützt sich auf die Tagebuchstudie von DePaulo und Kollegen (1996), die HEXACO-Metaanalyse von Zettler und Kollegen (2020), die zwei Großstichproben-Studien zur Struktur der VIA (McGrath, 2014; Ng u. a., 2017) und die Chirurgenstudie von Ockerman und Kollegen (2024). In dieser ging nach den Antworten von 94 Chirurgen ein höherer Wert für authentisches Leben mit weniger Burnout (r = −0,21) und Depression (r = −0,37) einher.

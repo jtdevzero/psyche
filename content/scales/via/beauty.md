@@ -214,6 +214,10 @@ Válassz egy zenét, képet vagy verset, és mutasd meg valakinek, magyarázat n
 
 *Vigyázz:* ha a másik nem érzi ugyanazt, az nem baj.
 
+## Mikor érdemes segítséget kérni?
+
+A szépség iránti fogékonyság kincs, de ha hetek óta semmi nem érint meg: a zene, a természet vagy a művészet sem szólít meg, és a világ szürkének tűnik, vagy ha a tökéletesség hajszolása miatt semmi sem elég, érdemes elmondani valakinek, aki ért hozzá. A pontszám az esztétikai fogékonyságot mutatja, a hangulatodat nem, ezért ebben csak a beszélgetés dönthet. Ha a szürkeségben már az életet is kevésnek találod, vagy önsértésre gondolsz, tárcsázd a Lelki Elsősegély 116-123-as számát; ingyen, szünet nélkül fogadnak. Akut életveszélyben 112.
+
 ## Szakirodalom és korlátok {d}
 
 [kutatás] A fejezet Diessner és munkatársai (2008) szépségélmény-skálájára, Piff és munkatársai (2015), valamint Bai és munkatársai (2017) csodálat-vizsgálataira, és Bratman és munkatársai (2015) természetsétás-kísérletére támaszkodik. A 2025-ös összegző áttekintés (Cebolla és mtsai: 162 randomizált vizsgálat, 33 032 fő) a legjobb bizonyítékot a kedvesség, a humor, a remény, a perspektíva és a hála fejlesztésére találta; a szépség értékelése nem szerepel köztük, ezért a gyakorlatok ötletek, nem kipróbált módszerek.

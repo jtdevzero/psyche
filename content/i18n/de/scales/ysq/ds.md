@@ -265,6 +265,10 @@ Es liegt in der Natur der Scham, dass sie zum Verbergen drängt, das Verstecken 
 
 [kérdés] Was ist das, was du seit langem verbirgst, und wessen Reaktion stellst du dir vor, wenn du es erzähltest? Es lohnt sich auch zu sehen, wie sehr die vorgestellte Reaktion deine reale Erfahrung widerspiegelt und wie sehr die alte Stimme des Schemas. Wenn dieses Geheimnis schmerzhaft ist oder mit Missbrauch oder Gewalt zusammenhängt, versuche nicht, es allein zu verarbeiten: Es lohnt sich, es gemeinsam mit einer Fachperson anzugehen. Wenn dir dabei das Weiterleben unmöglich erscheint, ruf 116-123 an, bei unmittelbarer Gefahr 112.
 
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Wenn dich die Scham seit Wochen daran hindert, dich zu äußern, dich zu bewerben oder dich irgendjemandem zu zeigen, und Dinge, die dir wichtig sind, liegen bleiben, sprich mit einer Psychologin, einem Psychologen oder deinem Hausarzt darüber. Schon der Wunsch, dich nicht länger zu verstecken, ist ein gutes Zeichen. Der Wert zeigt nur eine Richtung; was du in dir trägst und warum, verrät er nicht. Wenn dich das Gefühl überkommt, dass das Leben nicht lebenswert ist, oder du dir etwas antun willst, ist der Lelki Elsősegély (Seelischer Erste-Hilfe-Dienst) unter 116-123 (Ungarn) kostenlos und rund um die Uhr erreichbar; bei unmittelbarer Lebensgefahr ruf die 112.
+
 ## Literatur und Grenzen {d}
 
 [kutatás] Die angeführten Arbeiten betreffen: den Zusammenhang von Scham und Depression (eine Analyse, die 108 Studien zusammenfasst), die Beziehung zwischen Selbstmitgefühl und psychischen Symptomen (14 Studien, 20 Stichproben, r = −0,54), die Rolle von Selbstkritik und Scham bei Essstörungen, den Zusammenhang zwischen Schemata, die an Ablehnung und Beziehungsverlust geknüpft sind, und Schwierigkeiten im Jugendalter, und schließlich die Wirkung mitgefühlsbasierter Interventionen.

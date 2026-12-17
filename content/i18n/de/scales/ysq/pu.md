@@ -328,6 +328,10 @@ Nimm einen Fehler (deinen eigenen oder den eines anderen). Schreib auf, was der 
 
 [kérdés] Wenn deine nächste Reaktion auf einen Fehler genauso bestimmt, aber eine Stufe weniger urteilend wäre, was würdest du sagen, und was würdest du damit gewinnen?
 
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Wenn dich der innere Richter seit Wochen nicht zur Ruhe kommen lässt, du dich nach einem kleinen Fehler tagelang bestrafen würdest oder auch anderen gegenüber immer härter und unversöhnlicher wirst, lohnt es sich, mit einer Psychologin oder einem Psychologen zu besprechen, woher dieser Maßstab kommt. Das gilt besonders, wenn nebenbei Probleme mit dem Essen, dem Schlaf oder der Stimmung aufgetreten sind. Der Fragebogen misst einen Teil deines Denkens, nicht dessen Hintergrund. Wenn die Selbstbestrafung bis zur körperlichen Selbstverletzung oder zu Gedanken reicht, das Leben aufzugeben, ist der Lelki Elsősegély (Seelischer Erste-Hilfe-Dienst) unter 116-123 (Ungarn) rund um die Uhr kostenlos anrufbar; bei unmittelbarer Gefahr die 112.
+
 ## Literatur und Grenzen {d}
 
 [kutatás] Drei Übersichtsarbeiten bilden den wissenschaftlichen Hintergrund: der Zusammenhang zwischen Selbstkritik und Therapieergebnis (49 Studien), die Wirkung von auf Selbstmitgefühl beruhenden Interventionen auf die Selbstkritik (19 Studien) und der Zusammenhang zwischen Selbstmitgefühl und Symptomen (14 Studien). Alle drei sind Daten auf Gruppenebene, sie entscheiden nicht über die Richtung der Ursachen und wurden an einer ungarischen Stichprobe nicht überprüft.

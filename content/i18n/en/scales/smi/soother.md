@@ -271,6 +271,10 @@ Choose a person you trust, and tell them in one sentence what you tend to do whe
 
 *Be careful:* if the other person is dismissive, that is their reaction, not about your worth. In that case look for a professional who is less personally involved.
 
+## When is it worth seeking help?
+
+If for weeks nearly every bad moment has had the same answer, one more drink, one more episode, one more order or one more hour of overtime, while your sleep, weight or bank balance gets worse, talk to your family doctor or a psychologist. It is also a sign if you try to stop and cannot. The scale shows a familiar way of soothing yourself, and it cannot tell how much harm this does you. If dark thoughts take hold of you, or you think of hurting yourself, the Lelki Elsősegély (Mental First Aid) service on 116-123 answers your call free of charge, around the clock; in immediate danger to life, dial 112. If you are outside Hungary, call your local emergency number (112 in the EU).
+
 ## References and limits {d}
 
 [kutatás] The chapter relies on twelve sources. The analysis of the shortened, 118-item mode questionnaire comes from the 2010 study by Lobbestael and colleagues; the original Schema Mode Inventory is the work of Young, Arntz and Atkinson (2007). The link between distraction and emotion regulation is illuminated by the analyses of Prefit et al. (2019), Borm et al. (2025) and Shahidin et al. (2022), the relation between substance use and emotional pain by Khantzian (1997), and drinking motives by Bresin and Mekawi (2021). According to the meta-analysis by Bresin and Mekawi, summing up 229 studies (130,705 participants), coping and enhancement motives both predicted drinking-related problems most strongly, but only enhancement predicted the amount of drinking. On the prevalence of work addiction see Andersen et al. (2023), on avoidance Chawla and Ostafin (2007), and on emotion regulation strategies the meta-analysis by Aldao et al. (2010). The 2026 study by Yakın and colleagues analyzed the modes of patients with borderline personality disorder, and among avoidant coping modes it also examined the Distracting Self-Soother.

@@ -214,6 +214,10 @@ Hívj valakit egy közös élvezetre, és kérdezd meg, mit szeret.
 
 *Vigyázz:* a másik is szabadon nemet mondhat.
 
+## Mikor érdemes segítséget kérni?
+
+Az élvezetek szeretete nem hiba. Egy szakembernek, például a háziorvosodnak érdemes elmondani, ha hetek óta evés, ital, vásárlás vagy telefon az egyetlen, ami átsegít a rossz perceken, és már nem te döntesz felőle, vagy épp fordítva: semmitől sem érzel örömöt, a kedvenc dolgaid is ízetlenek lettek. Ebből a skálából nem derül ki, mi áll mögötte. Ha értelmetlennek látod az egészet, vagy önsértés jár a fejedben, hívd a Lelki Elsősegélyt a 116-123-on, díjmentes és éjjel-nappal él; azonnali veszélyben nyomd a 112-t.
+
 ## Szakirodalom és korlátok {d}
 
 [kutatás] Az értékkör leírása Schwartz és mtsai (2012) munkáján nyugszik. Más mérési módszerrel (legjobb–legrosszabb skálázás, három vizsgálat) Lee és mtsai (2019) is támogatták a finomított értékelmélet szerkezetét. Két vizsgálatban, olasz középiskolásoknál Vecchione és Schwartz (2022) a hedonizmust és a stimulációt az osztályzatokkal negatívan összefüggőnek találta.

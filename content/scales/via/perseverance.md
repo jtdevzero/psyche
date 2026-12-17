@@ -209,6 +209,10 @@ Gondolj egy elengedett dologra, és írd le, mit adott, mit vett el.
 
 *Vigyázz:* ha szégyen vagy fájdalom tör fel, beszélj valakivel.
 
+## Mikor érdemes segítséget kérni?
+
+Ha a kitartásod már inkább megszállottság: hónapok óta nem pihensz, mert minden szünet bűntudatot kelt, a fejfájás és az alvászavar sem állít meg, vagy a feladás gondolata is pánikot vált ki, mondd el háziorvosodnak vagy egy szakembernek. A kérdőív pillanatfelvétel, abból nem derül ki, hol a határ a következetesség és az önfelőrlés között. Ha kimerülten azt érzed, hogy nem megy tovább, vagy önsértés jár a fejedben, hívhatod a Lelki Elsősegélyt a 116-123-on, a nap bármely órájában, díjtalanul; ha nem várhatsz, a 112 segít.
+
 ## Szakirodalom és korlátok {d}
 
 [kutatás] A fejezet a grit-kutatásra (Duckworth és mtsai, 2007; Duckworth és Quinn, 2009), annak metaanalitikus értékelésére (Credé és mtsai, 2017; Jachimowicz és mtsai, 2018), az alkati háttérre (Vukasović és Bratko, 2015; Rimfeld és mtsai, 2016), a célelengedés és a jóllét kapcsolatára (Wrosch és mtsai, 2003) és a VIA szerkezeti vizsgálatára (McGrath, 2014) épül.

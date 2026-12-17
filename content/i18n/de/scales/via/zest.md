@@ -214,6 +214,10 @@ Plane eine bestimmte Zeit ein, in der du nichts leisten musst.
 
 *Pass auf:* Schuldgefühle können sich zur Erholung gesellen; erzähl es dann jemandem.
 
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Begeisterung ist keine Krankheit, aber wenn auf wochenlanges Überdrehtsein ein tiefes Ausgebranntsein folgt, wenn du kaum schläfst und dennoch vor Energie sprühst oder es genau umgekehrt ist, nichts dir Lust macht und auch die Morgen schwerfallen, sag es deiner Hausärztin, deinem Hausarzt oder einer Psychologin bzw. einem Psychologen. Der Wert für Lebendigkeit verrät nicht, was dahintersteckt, deshalb gibt die Messung allein keine Antwort. Wenn zur Erschöpfung endlose Leere und der Verlust der Lebensfreude kommen oder du dir etwas antun willst, ruf 116-123 an: Das Lelki Elsősegély (seelische Erste Hilfe) in Ungarn ist kostenlos und rund um die Uhr da; in einer Notlage ist die 112 schneller.
+
 ## Literatur und Grenzen {d}
 
 [kutatás] Zur Klassifikation der Stärken und zu positiven Praktiken gibt der Überblick von Seligman und Mitarbeitenden (2005) ein Bild, zur überarbeiteten Fassung des VIA-Instruments der von McGrath und Wallace (2021); dazu kommen die Studie von Soria-Reyes und Mitarbeitenden (2023) zu Begeisterung und Hoffnung, Fredricksons (2004) Theorie, der Überblick von Cebolla und Mitarbeitenden (2025) sowie der Überblick von Yan und Chan (2020), nach dem Untersuchungen zu stärkenbasierten Interventionen bei Menschen mit chronischer Krankheit noch selten und uneinheitlich sind.

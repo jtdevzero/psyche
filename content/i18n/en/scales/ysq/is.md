@@ -296,6 +296,10 @@ Write one sentence: "If [situation], then [concrete step]." For example: "When I
 
 **A practical note on progress.** Change is rarely linear. There will be good weeks and slips, and both are information. If after a slip the next step stays the same as what has worked so far, the progress is kept. Persistence does not mean you never make mistakes, but that after a mistake there is always a next step.
 
+## When is it worth seeking help?
+
+If for weeks what you set out to do keeps slipping away, and outbursts of temper, postponed tasks or growing debt are already threatening your work, your studies or your relationships, it is worth going through with a psychologist or doctor what lies behind it; attention problems or mood swings can have a similar effect. The score indicates a tendency, not the cause. If self-loathing or utter despair reaches the point where you might do yourself harm, call the Lelki Elsősegély (Mental First Aid) service on 116-123 (Hungary), free of charge, around the clock; in immediate danger, 112.
+
 ## Literature and limits {d}
 
 [kutatás] The chapter is based on four sources: the relationship between self-control measured as a personality trait and behavior (102 studies), self-control depletion (83 studies), its preregistered replication (23 laboratories), and the association between parenting and adolescents' self-control (191 articles). All three are group-level data, largely from non-clinical samples, and they do not settle causes. The existence of the ego-depletion effect has been called into question by the replication.

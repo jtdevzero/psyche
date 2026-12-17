@@ -278,6 +278,10 @@ Válassz egy embert, akiben bízol, és mondd el neki egy mondatban, mit szoktá
 
 *Vigyázz:* ha a másik elutasító, ez az ő reakciója, nem a te értékedről szól. Ilyenkor keress szakembert, aki kevésbé személyesen érintett.
 
+## Mikor érdemes segítséget kérni?
+
+Ha hetek óta szinte minden rossz percre ugyanaz a válaszod, még egy pohár, még egy sorozatrész, még egy rendelés, és közben romlik az alvásod, a súlyod vagy a számlaegyenleged, szólj a háziorvosodnak vagy egy pszichológusnak. Az is jel, ha abbahagynád, de nem megy. A skála egy megszokott megnyugtató fogást mutat, azt nem, mekkora kárt tesz benned. Ha sötét gondolatok szállnak meg, vagy önsértésre gondolsz, a Lelki Elsősegély (116-123) ingyen, éjjel-nappal fogadja a hívásod; azonnali életveszélyben a 112 a te számod.
+
 ## Szakirodalom és korlátok {d}
 
 [kutatás] A fejezet tizenkét forrásra támaszkodik. A rövidített, 118 tételes módkérdőív elemzését Lobbestael és mtsai 2010-es vizsgálata adja; az eredeti Schema Mode Inventory Young, Arntz és Atkinson (2007) munkája. Az elterelés és az érzelemszabályozás kapcsolatát Prefit és mtsai (2019), Borm és mtsai (2025) és Shahidin és mtsai (2022) elemzései világítják meg, a szerhasználat és az érzelmi fájdalom viszonyát Khantzian (1997), az ivási motivációkét Bresin és Mekawi (2021). Bresin és Mekawi 229 vizsgálatot (130 705 résztvevő) összegző metaanalízise szerint a megküzdési és a fokozást kereső motívumok egyaránt a legerősebben jósolták az ivással kapcsolatos problémákat, az ivás mennyiségét viszont csak a fokozást kereső. A munkafüggőség előfordulásáról Andersen és mtsai (2023), az elkerülésről Chawla és Ostafin (2007), az érzelemszabályozási stratégiákról Aldao és mtsai (2010) metaanalízise szól. Yakın és munkatársai 2026-os vizsgálata borderline személyiségzavarral élő betegek módjait elemezte, és az elkerülő megküzdési módok között az Elterelő öncsillapítót is vizsgálta.

@@ -315,6 +315,10 @@ Ruf dir eine Situation in Erinnerung, in der du still wütend warst. Schreib auf
 
 *Vorsicht:* Wenn die Erinnerung zu starke Erregung oder Schmerz bringt, hör auf und such dir jemanden, dem du vertraust, oder eine Fachperson.
 
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Wenn du seit Wochen fast immer nach dem Willen anderer entscheidest, deine Wut hinunterschluckst und die Anspannung auch im Körper spürst, etwa als Kopfschmerzen, Krämpfe oder schlechten Schlaf, sprich mit einer Psychologin oder einem Psychologen oder hol die Meinung deines Arztes ein. Das gilt auch, wenn du fürchtest, durch ein Nein jemanden zu verlieren. Ob deine Beziehung verletzend ist, entscheidet kein Fragebogen; besser, jemand hört dir zu. Wenn du keinen Ausweg siehst oder dir etwas antun könntest, nimmt der Lelki Elsősegély (Seelischer Erste-Hilfe-Dienst) unter 116-123 (Ungarn) auch nachts ab, der Anruf ist kostenlos; bei unmittelbarer Gefahr wähle die 112.
+
 ## Literatur und Grenzen {d}
 
 [kutatás] Das Kapitel stützt sich auf fünf Übersichtsarbeiten: zum Zusammenhang schwieriger Kindheitserfahrungen mit Schemata (33 Studien), zum Zusammenhang überbehütender Erziehung mit frühen Schemata (16 Artikel), zum Zusammenhang intrusiver Erziehung mit den Symptomen junger Menschen (231 Studien), zum Zusammenhang elterlicher psychologischer Kontrolle mit sozialer Angst (36 Studien) und zum Zusammenhang früher Schemata mit Depression (24 Studien). Alle sind Daten auf Gruppenebene, überwiegend querschnittlich oder erinnerungsbasiert, und sie entscheiden nicht über die Richtung der Ursachen.

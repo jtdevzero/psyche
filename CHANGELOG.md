@@ -2,6 +2,14 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.78 – Segítségkérő szakasz a hiányzó 21 fejezetben (2026-12-17)
+
+- **Tartalom:** a „Mikor érdemes segítséget kérni?” szakasz 21 fejezetből hiányzott (ysq ma, ds, su, di, em, sb, is, pu; smi impulsive, soother; pvq SD, HE; grit CI; via perseverance, honesty, zest, love, fairness, humility, self_regulation, beauty). Mindegyik kapott egy, a skála témájához kötött bekezdést hu/en/de nyelven a „Szakirodalom és korlátok” szakasz elé. Tegező, diagnózis és módszerleírás nélkül; megnevezi a tartós (hetek óta fennálló), életvitelt érintő jeleket, kimondja, hogy egyetlen kérdőív nem dönt, és tartalmazza a Lelki Elsősegély Telefonszolgálatot (116-123) és a 112-t. Az erősség-skálákon (via, pvq, grit) a szöveg a téma valós kockázatához kötődik, nem tünetként kezeli az erősséget.
+- **Gépi fordítás:** az en/de bekezdések gépi fordítások, anyanyelvi átnézés nincs; a magyar szövegek szakmai átnézése sincs meg (`review: nincs`).
+- **Teljesítménykeret:** az önálló `PSYCHE.html` kerete 7600-ról 7700 KB-ra nőtt (a fájl mind a 264 fejezetet három nyelven tartalmazza, az új bekezdések 4 KB-tal átlépték a régit). Az indulási JS és az `app.mjs` kerete változatlan.
+- **Közös szöveg:** a bekezdések első változata sablonos mondatai miatt 8 fejezetnél 10 % fölé vitte a közös szöveg arányát (lint bukott); egyedi megfogalmazásra írtam át. A legmagasabb érték most 9,9 % (ysq/sb), vagyis a keret közelében van: további bővítésnél ezt a fejezetet figyelni kell.
+- Nem módosult: pontozás, sávhatár, kód, tárolás. A fejezetek státusza változatlanul `mintafejezet`.
+
 ## 10.77 – Rendrakás: iief/las, axe-útvonalak, eszközmátrix, leltár, mentés-üzenet (2026-12-17)
 
 - **Kód (iief, las, tas, DES):** három soha nem hívott `subBand` függvény (iief, DES, TAS) és a las `band5` segédfüggvénye törölve. Viselkedés nem változott.

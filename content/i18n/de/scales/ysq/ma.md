@@ -256,6 +256,10 @@ Wähle eine kleine Situation, in der du Nein sagen möchtest. Formuliere es einf
 
 Vertrauen ist kein Schalter, sondern ein schrittweiser Prozess. Viele, bei denen das Schema stark ist, denken in zwei Extremen: Entweder vertrauen sie jemandem völlig, oder sie überlassen dem anderen gar nichts. Hilfreich ist es, die Zwischenschritte zu üben: dem anderen eine Kleinigkeit anzuvertrauen, zu beobachten, wie er reagiert, und den nächsten Schritt daran anzupassen. So ist Vertrauen kein Glaube, sondern eine aus Erfahrung wachsende Entscheidung, bei der du dich auch auf deine eigene Beobachtung verlassen kannst.
 
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Wenn dich das Misstrauen seit Wochen auslaugt und deine Beziehungen bei der Arbeit oder im Freundeskreis schon darunter leiden, lohnt sich ein Gespräch mit einer Psychologin, einem Psychologen oder deinem Arzt. Das gilt auch, wenn du fast hinter jedem versteckte Absichten vermutest, die ständige Wachsamkeit dich nachts nicht ruhen lässt oder Erinnerungen an alte, verletzende Situationen immer wieder über dich hereinbrechen. Der Fragebogen beschreibt deine gewohnten Reaktionen; woher sie kommen, kann er nicht sagen. Wenn du das Gefühl hast, nicht mehr zu können, oder dir etwas antun könntest, ruf den Lelki Elsősegély (Seelischer Erste-Hilfe-Dienst) unter 116-123 an (Ungarn), kostenlos und rund um die Uhr; bei unmittelbarer Gefahr die 112.
+
 ## Literatur und Grenzen {d}
 
 [kutatás] Die genannten Arbeiten behandeln: den Zusammenhang zwischen Schwierigkeiten in der Kindheit und Schemata, die mit Misstrauen verbunden sind, Überblicke über den Zusammenhang von Vertrauen und seelischen Symptomen sowie Wirksamkeitsstudien zur Schematherapie. Alle betreffen die Gruppenebene und entscheiden die Richtung nicht.

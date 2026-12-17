@@ -210,6 +210,10 @@ Schreibe auf, wer bei einem deiner Erfolge geholfen hat und womit. Wenn du kanns
 
 *Achtung:* Wenn der Brief Schuldgefühle weckt, lohnt es sich, über die Schuldgefühle gesondert mit jemandem zu sprechen.
 
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Demut bedeutet nicht, zu verschwinden. Wenn du seit Monaten immer im Hintergrund bleibst, die Bedürfnisse anderer vor deine eigenen stellst und dich dabei immer leerer und wertloser fühlst, lohnt es sich, das mit einer Fachperson zu besprechen. Dieser Fragebogen misst eine Haltung der Zurückhaltung, nicht aber, wie sehr du ausgenutzt wirst; der Wert ersetzt deshalb kein Gespräch. Wenn du das Gefühl hast, es habe keinen Sinn weiterzumachen, oder an Selbstverletzung denkst, kannst du jederzeit und kostenlos mit jemandem sprechen, und zwar über die Leitung des Lelki Elsősegély (seelische Erste Hilfe), 116-123 (Ungarn); bei unmittelbarer Gefahr ruf die 112 an.
+
 ## Literatur und Grenzen {d}
 
 [kutatás] Das Kapitel stützt sich auf das Modell der relationalen Demut von Davis und Kollegen (2011), die Untersuchung der intellektuellen Demut von Leary und Kollegen (2017) und die Forschung zur Ehrfurcht von Bai und Kollegen (2017). Ein zusammenfassender Überblick von 2025 (Cebolla u. a.) hob unter den stärkenfördernden Interventionen Freundlichkeit, Humor, Hoffnung, Perspektive und Dankbarkeit hervor; die Demut gehörte nicht dazu, deshalb sind die Übungen Ideen zum Ausprobieren, keine bewiesenen Methoden.

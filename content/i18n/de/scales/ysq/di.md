@@ -294,6 +294,10 @@ Nimm eine Angelegenheit, in der du zwischen zwei, drei Möglichkeiten wählen mu
 
 *Sicherheitshinweis:* Wenn die Entscheidung Sicherheit oder Gesundheit betrifft, hol dir fachlichen Rat.
 
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Wenn du seit Wochen schon für kleine Entscheidungen die Zustimmung anderer brauchst und deine Arbeit, deine Finanzen oder deine Selbstständigkeit darunter leiden, oder du davor zurückschreckst, mit der Verantwortung allein zu sein, lohnt es sich, eine Psychologin, einen Psychologen oder deinen Hausarzt um Hilfe zu bitten. Der Fragebogen zeigt, wie sehr du dich auf andere stützt, aber nicht, ob das für dich gerade ein Problem ist. Wenn dir die Lage aussichtslos erscheint oder dir der Gedanke kommt, dein Leben zu beenden, ruf die 116-123 an, die Nummer des Lelki Elsősegély (Seelischer Erste-Hilfe-Dienst, Ungarn), jederzeit und kostenlos; bei unmittelbarer Gefahr ist die 112 deine Nummer.
+
 ## Literatur und Grenzen {d}
 
 [kutatás] Das Kapitel beruht auf vier Quellen: der Schematherapie-Theorie (schema), einer Metaanalyse zum Zusammenhang ungünstiger Kindheitserfahrungen und Schemata (Pilkington et al., 2021), einem Überblick zum Zusammenhang elterlicher Bindung und affektiver und Angststörungen im Erwachsenenalter (Kidd et al., 2022; 57 Studien) sowie einer Zusammenfassung zu den Folgen der Merkmalsabhängigkeit (Bornstein, 2012). Das sind Daten auf Gruppenebene, überwiegend querschnittlich oder erinnerungsbasiert, nicht auf einen individuellen Lebensweg übertragbar.

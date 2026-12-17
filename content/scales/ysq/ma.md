@@ -263,6 +263,10 @@ Válassz egy kis helyzetet, ahol nemet szeretnél mondani. Fogalmazd meg egyszer
 
 A bizalom nem kapcsoló, hanem fokozatos folyamat. Sokan, akiknek a séma erős, két végletben gondolkodnak: vagy teljesen megbíznak valakiben, vagy semmit sem hagynak a másikra. A köztes lépések gyakorlása segít: apró dolgot bízni a másikra, megfigyelni, hogyan reagál, és ehhez igazítani a következő lépést. A bizalom így nem hit, hanem tapasztalatból épülő döntés, amelyben a saját megfigyelésedre is számíthatsz.
 
+## Mikor érdemes segítséget kérni?
+
+Ha a gyanakvás hetek óta kimerít, és a munkahelyi vagy baráti kapcsolataid már látják kárát, érdemes pszichológussal vagy az orvosoddal átbeszélni. Ugyanígy, ha szinte mindenkiben rejtett szándékot sejtesz, az éber készültség éjjel sem enged pihenni, vagy régi, bántó helyzetek emlékei újra meg újra elárasztanak. A kérdőív a megszokott reakcióidat írja le, a hátterüket nem tudja megmondani. Ha úgy érzed, nem bírod tovább, vagy bántanád magad, hívd a 116-123-as Lelki Elsősegély vonalat, éjjel-nappal ingyenes; azonnali veszélyben a 112.
+
 ## Szakirodalom és korlátok {d}
 
 [kutatás] A hivatkozott munkák és témájuk: a gyermekkori nehézségek és a sémák összefüggéséről Pilkington és mtsai (2021), illetve May és mtsai (2022) írtak, a magány és az információfeldolgozás torzításáról Spithoven és mtsai (2017), Xu és mtsai (2024) a kötődés, az ellenséges szándék tulajdonítása és az agresszió kapcsolatáról, Vaillancourt-Morel és mtsai (2023) a gyermekkori rossz bánásmód és a párkapcsolati érzékelt megértés összefüggéséről, Gazzellini és mtsai (2024) a megküzdési stílusok szerkezetéről, Zhang és mtsai (2023) a sématerápia hatásvizsgálatairól. Valamennyi csoportszintű eredmény, az irányt egyik sem dönti el.

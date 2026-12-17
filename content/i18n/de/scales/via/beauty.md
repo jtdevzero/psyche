@@ -206,6 +206,10 @@ Wähle ein Musikstück, ein Bild oder ein Gedicht und zeig es jemandem ohne Erkl
 
 *Pass auf:* Wenn die andere Person nicht dasselbe fühlt, ist das nicht schlimm.
 
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Die Empfänglichkeit für Schönheit ist ein Schatz, aber wenn dich seit Wochen nichts mehr berührt, wenn dich weder Musik noch Natur oder Kunst ansprechen und die Welt grau wirkt, oder wenn dir wegen des Strebens nach Perfektion nichts je gut genug ist, lohnt es sich, es jemandem zu erzählen, der sich damit auskennt. Der Wert zeigt die ästhetische Empfänglichkeit, nicht deine Stimmung; entscheiden kann das also nur ein Gespräch. Wenn dir in der Grautönung schon das Leben selbst zu wenig erscheint oder du an Selbstverletzung denkst, wähle die Nummer des Lelki Elsősegély (seelische Erste Hilfe), 116-123 (Ungarn); dort wird kostenlos und ohne Pause abgenommen. Bei akuter Lebensgefahr 112.
+
 ## Literatur und Grenzen {d}
 
 [kutatás] Das Kapitel stützt sich auf die Skala zum Schönheitserleben von Diessner und Kollegen (2008), die Bewunderungsstudien von Piff und Kollegen (2015) sowie Bai und Kollegen (2017) und das Naturspaziergang-Experiment von Bratman und Kollegen (2015). Der zusammenfassende Review von 2025 (Cebolla et al.: 162 randomisierte Studien, 33 032 Teilnehmende) fand die beste Evidenz für die Förderung von Freundlichkeit, Humor, Hoffnung, Perspektive und Dankbarkeit; die Wertschätzung von Schönheit gehört nicht dazu, daher sind die Übungen Ideen, keine erprobten Methoden.

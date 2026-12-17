@@ -202,6 +202,10 @@ Think of something you let go of, and write down what it gave you and what it to
 
 *Be careful:* if shame or pain comes up, talk to someone.
 
+## When is it worth seeking help?
+
+If your perseverance has turned into compulsion, if you have not rested for months because every break brings guilt, if headaches and poor sleep do not slow you down, or if even the thought of giving up triggers panic, tell your family doctor or a mental health professional. The questionnaire is a snapshot; it cannot show where consistency ends and self-destruction begins. If exhausted you feel you cannot go on, or self-harm is on your mind, you can call the Lelki Elsősegély (Mental First Aid) service on 116-123 (Hungary) at any hour, free of charge; if you cannot wait, 112 will help.
+
 ## Literature and limits {d}
 
 [kutatás] The chapter builds on grit research (Duckworth and colleagues, 2007; Duckworth and Quinn, 2009), its meta-analytic evaluation (Credé and colleagues, 2017; Jachimowicz and colleagues, 2018), the constitutional background (Vukasović and Bratko, 2015; Rimfeld and colleagues, 2016), the relation between goal disengagement and well-being (Wrosch and colleagues, 2003) and the structural study of the VIA (McGrath, 2014).

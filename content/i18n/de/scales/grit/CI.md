@@ -208,6 +208,10 @@ Wenn ein langweiliger Teil kommt, setz dir eine kleine, erreichbare Stufe und ma
 
 *Pass auf:* Wenn dich statt Langeweile Angst überfällt, hol dir Hilfe.
 
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Sich für vieles zu interessieren, ist kein Makel. Wende dich an eine Hausärztin, einen Hausarzt oder eine Psychologin bzw. einen Psychologen, wenn du seit Wochen nur deshalb von einem zum anderen springst, weil dich nichts festhält, wenn zerstreute Aufmerksamkeit deine Leistung mindert oder deine Pläne zerfallen lässt, oder wenn du dir nach abgebrochenen Vorhaben ständig Vorwürfe machst und deine Tage leer wirken. Der Ausdauer-Fragebogen misst deine Gewohnheiten; was dahintersteckt, kann er nicht zeigen. Wenn du keinen Ausweg mehr siehst oder dir etwas antun könntest, ruf den Lelki Elsősegély (Seelischer Erste-Hilfe-Dienst) unter 116-123 an, rund um die Uhr kostenlos; bei unmittelbarer Gefahr die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+
 ## Literatur und Grenzen {d}
 
 [kutatás] Das Kapitel stützt sich auf acht Quellen: die ursprüngliche Beschreibung von Grit (Duckworth et al., 2007), die Kurzskala (Duckworth und Quinn, 2009), die Metaanalyse (Credé et al., 2017), eine chinesische Strukturstudie an Beschäftigten (Zhong et al., 2018; Alpha der Beständigkeit des Interesses = 0,70, 2363 Personen), die Zwillingsstudie (Rimfeld et al., 2016), eine Metaanalyse zur altersbedingten Veränderung von Persönlichkeitsmerkmalen (Roberts et al., 2006), eine Veröffentlichung zur Rolle der Leidenschaft (Jachimowicz et al., 2018) und einen Überblick zur Erblichkeit (Vukasović et al., 2015); dessen inhaltliche Rolle ist hier nur der Hintergrund. Laut Credé und Kollegen ist die Kriteriumsvalidität der Beständigkeit des Interesses schwächer als die der Ausdauer der Anstrengung.

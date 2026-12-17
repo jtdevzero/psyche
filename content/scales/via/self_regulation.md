@@ -218,6 +218,10 @@ Figyeld meg, milyen testi jelet észlelsz, mielőtt egy erős érzés eluralkodi
 
 *Vigyázz:* ha a pihenés bűntudatot kelt, azt érdemes megbeszélni valakivel.
 
+## Mikor érdemes segítséget kérni?
+
+Ha a visszafogni vágyott szokások, például az evés, az ivás, a vásárlás, a telefon vagy az indulatok hetek óta kicsúsznak a kezedből, és emiatt romlik a munkád, az egészséged vagy a kapcsolatod, kérj időpontot háziorvosnál vagy pszichológusnál. Ugyanígy, ha a szigorú önfegyelem belülről emészt. A pontszám mellett a mindennapi helyzeted is fontos, azt a kérdőív nem látja. Ha a szégyen vagy a kilátástalanság miatt bántanád magad, hívd a 116-123-at: a Lelki Elsősegély éjjel-nappal, ingyen vár; azonnali veszélyben a 112 segít.
+
 ## Szakirodalom és korlátok {d}
 
 [kutatás] A fejezet Tangney és munkatársai (2004) önkontroll-vizsgálatára, de Ridder és munkatársai (2012) metaanalízisére, Moffitt és munkatársai (2011) kohorszvizsgálatára, Gross és John (2003) érzelemszabályozási kutatására, valamint Hagger és munkatársai (2010, 2016) ego-kimerülésről szóló munkáira épül. Az utóbbi két közlemény éppen a modell megkérdőjelezését mutatja, ezért az „erő kimerül” gondolatot óvatosan érdemes kezelni.

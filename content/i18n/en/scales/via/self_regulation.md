@@ -211,6 +211,10 @@ Build in a time each week that nothing weighs on: neither performance nor useful
 
 *Be careful:* if the rest brings guilt, it is worth talking that over with someone.
 
+## When is it worth seeking help?
+
+If habits you want to restrain, such as eating, drinking, shopping, your phone or your temper, have been slipping out of your hands for weeks, and your work, health or relationships suffer because of it, make an appointment with a family doctor or a psychologist. The same applies if strict self-discipline eats you up from inside. Alongside the score, your everyday situation matters, and the questionnaire cannot see it. If shame or hopelessness makes you want to harm yourself, call 116-123: the Lelki Elsősegély (Mental First Aid) service in Hungary is waiting around the clock, free of charge; in immediate danger, 112 will help.
+
 ## Literature and limits {d}
 
 [kutatás] The chapter builds on the self-control study of Tangney and colleagues (2004), the meta-analysis of de Ridder and colleagues (2012), the cohort study of Moffitt and colleagues (2011), the emotion regulation research of Gross and John (2003), and the works of Hagger and colleagues (2010, 2016) on ego depletion. The last two publications show precisely the questioning of the model, so the idea that "strength is depleted" is worth handling with care.

@@ -296,6 +296,10 @@ Schreibe einen Satz: „Wenn [Situation], dann [konkreter Schritt].“ Zum Beisp
 
 **Eine praktische Anmerkung zum Fortschritt.** Veränderung verläuft selten linear. Es wird gute Wochen und Ausrutscher geben, und beides ist Information. Wenn nach einem Ausrutscher der nächste Schritt derselbe bleibt wie der, der bisher funktioniert hat, bleibt der Fortschritt erhalten. Ausdauer bedeutet nicht, dass du nie Fehler machst, sondern dass es nach einem Fehler immer einen nächsten Schritt gibt.
 
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Wenn dir seit Wochen immer wieder entgleitet, was du dir fest vorgenommen hast, und Wutausbrüche, aufgeschobene Aufgaben oder wachsende Schulden schon deine Arbeit, dein Studium oder deine Beziehungen bedrohen, lohnt es sich, mit einer Psychologin, einem Psychologen oder einem Arzt zu klären, was dahintersteckt; Aufmerksamkeitsprobleme oder Stimmungsschwankungen können ähnlich wirken. Der Wert zeigt eine Neigung an, nicht die Ursache. Wenn Selbsthass oder tiefe Verzweiflung so weit gehen, dass du dir schaden könntest, ruf den Lelki Elsősegély (Seelischer Erste-Hilfe-Dienst) unter 116-123 an (Ungarn), gebührenfrei und rund um die Uhr; bei unmittelbarer Gefahr die 112.
+
 ## Literatur und Grenzen {d}
 
 [kutatás] Das Kapitel beruht auf vier Quellen: dem Zusammenhang von Selbstkontrolle als Persönlichkeitsmerkmal und Verhalten (102 Studien), der Erschöpfung der Selbstkontrolle (83 Studien), deren vorab registrierter Replikation (23 Labore) und dem Zusammenhang von Erziehung und Selbstkontrolle Jugendlicher (191 Artikel). Alle drei liefern Daten auf Gruppenebene, größtenteils an nichtklinischen Stichproben, und entscheiden nichts über Ursachen. Die Existenz des Ego-Depletion-Effekts wurde durch die Replikation fraglich.

@@ -211,6 +211,10 @@ Schreib auf, wann du dich verbunden gefühlt hast, auch mit einem Fremden oder e
 
 *Achte darauf:* Zwing dich nicht zu einem positiven Ausklang; du kannst auch schreiben, dass heute nichts war.
 
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Wenn die Liebe dir seit Wochen Schmerz bereitet, wenn die Einsamkeit unerträglich ist, die Angst vor Nähe oder Verlust deine Tage bestimmt oder Eifersucht und verletzende Kreisläufe sich in deinen Beziehungen wiederholen, sprich mit einer Fachperson, die dir persönlich beim Ordnen hilft. Diese Skala misst die Neigung, Liebe zu geben und anzunehmen, nicht die Qualität deiner Beziehung; triff deshalb keine Entscheidung allein darauf. Wenn du dir etwas antun willst oder Angst vor der Person hast, mit der du lebst, ruf 116-123 an: Das Lelki Elsősegély (seelische Erste Hilfe) in Ungarn ist kostenlos und rund um die Uhr erreichbar. Bei unmittelbarer Gefahr ist die 112 der erste Schritt.
+
 ## Literatur und Grenzen {d}
 
 [kutatás] Fredrickson (2004) ordnet die Liebe in die Theorie der positiven Emotionen ein. Den Preis fehlender Beziehungen zeigen die Metaanalyse von Holt-Lunstad und Kollegen (2015) sowie die fünfjährige Verlaufsstudie von Cacioppo und Kollegen (2010), die Entwicklung der Bindung analysieren Fraley und Kollegen (2011) sowie Fraley und Roisman (2019). Weziak-Bialowolska und Kollegen (2021) fanden in zwei Verlaufsstudien (1209 und 495 Personen), dass eine auf das Wohl anderer gerichtete Haltung im Zeitverlauf mit besserer Lebenszufriedenheit, weniger Angst und weniger Einsamkeit einherging; das sind Beobachtungsdaten, die keine Ursache und Wirkung belegen.

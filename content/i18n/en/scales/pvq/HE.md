@@ -207,6 +207,10 @@ Invite someone to a shared pleasure, and ask what they like.
 
 *Take care:* the other person is also free to say no.
 
+## When is it worth seeking help?
+
+Enjoying pleasures is nothing wrong. It is worth telling a professional, for example your family doctor, if for weeks food, drink, shopping or your phone has been the only thing that gets you through bad moments and you no longer decide about it, or if it is the other way round and nothing gives you joy and even your favourite things have gone flat. This scale cannot show what lies behind it. If you see the whole thing as pointless, or self-harm is on your mind, the Lelki Elsősegély (Mental First Aid) service on 116-123 is available free of charge, around the clock; in an immediately dangerous situation 112 is the right number. If you are outside Hungary, call your local emergency number (112 in the EU).
+
 ## Literature and limitations {d}
 
 [kutatás] The description of the value circle rests on the work of Schwartz and colleagues (2012). With a different measurement method (best–worst scaling, three studies), Lee and colleagues (2019) also supported the structure of the refined value theory. In two studies of Italian high-school students, Vecchione and Schwartz (2022) found hedonism and stimulation negatively related to grades.

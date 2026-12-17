@@ -217,6 +217,10 @@ Egy vitában két kérdést tegyél fel, mielőtt a saját álláspontodat elmon
 
 *Vigyázz:* ha a levél bűntudatot kelt, a bűntudatot külön is érdemes megbeszélni valakivel.
 
+## Mikor érdemes segítséget kérni?
+
+Az alázat nem azt jelenti, hogy eltűnsz. Ha hónapok óta mindig a háttérben maradsz, mások igényeit a sajátod elé teszed, és közben egyre üresebbnek, értéktelennek érzed magad, érdemes szakemberrel átbeszélni. Ez a kérdőív az önmérséklet beállítódását méri, azt viszont nem, mennyire használnak ki, ezért a pontszám nem helyettesíti a beszélgetést. Ha úgy érzed, nincs értelme tovább, vagy önsértésre gondolsz, a Lelki Elsősegély vonalán (116-123) ingyen, bármikor szólhatsz valakinek; közvetlen veszélyben a 112-t hívd.
+
 ## Szakirodalom és korlátok {d}
 
 [kutatás] A fejezet Davis és munkatársai (2011) kapcsolati alázatmodelljére, Leary és munkatársai (2017) intellektuális alázat vizsgálatára, valamint Bai és munkatársai (2017) csodálatról szóló kutatására épül. Egy 2025-ös összegző áttekintés (Cebolla és mtsai, 21 jellemerő, 162 randomizált vizsgálat) kiemelte az erősségfejlesztő beavatkozások közül a kedvességet, a humort, a reményt, a perspektívát és a hálát; az alázat nem szerepelt ezek között, ezért a gyakorlatok kipróbálási ötletek, nem bizonyított módszerek.

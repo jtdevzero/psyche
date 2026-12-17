@@ -304,6 +304,10 @@ Szervezz magadnak rendszeres, rövid, egyedül töltött időt, amely valamilyen
 
 **Gyakorlati megjegyzés a mérés értelmezéséhez.** A skála magas pontszáma nem jelenti, hogy a kapcsolataid károsak. Sok kulturális és családi környezetben a szoros összetartozás érték.
 
+## Mikor érdemes segítséget kérni?
+
+Ha hetek óta alig érzed, hol végződsz te, és hol kezdődik a társad, a szülőd vagy a barátod, és egy kis eltávolodás is pánikot vált ki, jó, ha beszélsz erről egy pszichológussal. Ugyanígy, ha a saját terveid, ízlésed vagy véleményed szinte eltűnt a szoros kapcsolat mögött. Az eredményből nem derül ki, jó vagy rossz-e a kötődésed; ahhoz a te történeted kell. Ha az elszakadás gondolatától olyan fájdalmat érzel, hogy bántanád magad, éjjel-nappal ingyen hívhatod a 116-123-as Lelki Elsősegélyt; közvetlen veszélyben a 112-t.
+
 ## Szakirodalom és korlátok {d}
 
 [kutatás] A fejezet az enmeshment séma és a társas szorongás kapcsolatát (Cohen és mtsai, 2015), a családi összefonódás és a serdülők érzelmi szabályozását (Kivisto és mtsai, 2015; 64 fiatal), a szoros családi kapcsolatok kulturálisan eltérő jelentését (Jin és Roopnarine, 2022; 98 koreai bevándorló család), valamint a szülői bevonódásról szóló áttekintést (Yap és Jorm, 2015) használja. Kis és közepes mintákról van szó, többségük keresztmetszeti.

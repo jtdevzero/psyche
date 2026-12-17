@@ -297,6 +297,10 @@ Write down a sentence with which you would mark a boundary in a smaller situatio
 
 **A practical note on interpreting the measurement.** A high score on the scale does not mean that your relationships are harmful. In many cultural and family settings close belonging is a value, and the schema starts where the closeness is no longer a choice but a compulsion or fear.
 
+## When is it worth seeking help?
+
+If for weeks you have barely been able to tell where you end and where your partner, parent or friend begins, and even a little distance sets off panic, it is good to talk about it with a psychologist. The same applies if your own plans, tastes or opinions have almost vanished behind a close relationship. The result cannot show whether your attachment is good or bad; for that, your own story is needed. If the thought of separation brings such pain that you might harm yourself, you can call the Lelki Elsősegély (Mental First Aid) service on 116-123 (Hungary) free, day and night; in immediate danger, 112.
+
 ## Literature and limits {d}
 
 [kutatás] The chapter is built on research examining the relationship between the enmeshment schema and social anxiety (Cohen et al.), family enmeshment and adolescents' emotion regulation (64 young people), and the culturally different meaning of close family relationships (98 Korean immigrant families), supplemented by reviews on parental involvement. These are small and medium samples, most of them cross-sectional.

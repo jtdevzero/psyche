@@ -274,6 +274,10 @@ It is also important not to measure your progress against the hardest situations
 
 Groups can also do harm. In a critical, mocking or excluding setting the experience may confirm the fear, and it is not the schema that is “wrong” but the setting that is hurtful; then part of the solution is changing the setting. A group can also be harmful where your self-confidence stays in avoidance: if you always move in the same safe circle where nobody expects anything else of you, the schema's prediction is never put to the test. A yardstick: after the group you are more curious than humiliated, and you have a new, real experience.
 
+## When is it worth seeking help?
+
+If for months you have felt you are watching people from the outside, and missing them already hurts, or you keep turning down invitations because you are sure you would not belong, it may be worth talking to a therapist or telling your doctor. Loneliness is common and well treatable. The scale score is a snapshot; it does not answer the question of why. If a wish to die or an urge to hurt yourself appears alongside the loneliness, you can call the Lelki Elsősegély (Mental First Aid) number 116-123 (Hungary) at once (free, around the clock), and 112 in immediate danger.
+
 ## Literature and limits {d}
 
 [kutatás] The chapter relies on the cognitive maintenance model of social anxiety (Hofmann), the meta-analysis on fear of negative evaluation (143 studies), the summary reviewing the link between shame and social anxiety (60 articles) and the shame–depression meta-analysis (108 studies). The studies are group-level, and most of them are cross-sectional.

@@ -281,6 +281,10 @@ Fontos az is, hogy ne a legnehezebb helyzetekhez mérd a haladásodat. Egy üdv�
 
 A csoport árthat is. Egy kritikus, gúnyolódó vagy kiközösítő közegben a tapasztalat a félelmet igazolhatja, és nem a séma „téved”, hanem a közeg bántó; ilyenkor a megoldás részben a közeg váltása. Árthat az a csoport is, ahol az önbizalmad épp a kerülésben marad: ha mindig ugyanabban a biztonságos körben mozogsz, ahol senki sem vár tőled mást, a séma jóslata sosem kerül próba elé. Mérce lehet: a csoport után inkább kíváncsi vagy, mint megaláztnak érzed magad, és van egy új, valós tapasztalatod.
 
+## Mikor érdemes segítséget kérni?
+
+Ha hónapok óta úgy érzed, kívülről nézed az embereket, és a hiányuk már fáj, vagy a meghívásokat rendre lemondod, mert biztos vagy benne, hogy nem tartoznál oda, érdemes lehet terapeutával beszélned, vagy elmondani az orvosodnak. A magányérzet gyakori, és jól kezelhető. A skálapontszám pillanatfelvétel, a miértre nem ad választ. Ha a magány mellett halálvágy vagy önsértő késztetés jelenik meg, azonnal hívhatod a Lelki Elsősegély 116-123-as számát (ingyenes, éjjel-nappal), közvetlen veszélynél pedig a 112-t.
+
 ## Szakirodalom és korlátok {d}
 
 [kutatás] A fejezet a társas szorongás kognitív fenntartó modelljére (Hofmann), a negatív megítéléstől való félelemről szóló metaanalízisre (143 vizsgálat), a szégyen és társas szorongás kapcsolatát áttekintő összefoglalóra (60 cikk) a szégyen–depresszió metaanalízisre (108 vizsgálat) és a YSQ-változatok sémakészletét vizsgáló Pauwels és mtsai (2018) tanulmányra támaszkodik. A kutatások csoportszintűek, többségük keresztmetszeti.

@@ -210,6 +210,10 @@ Write down who helped with one of your successes, and with what. If you can, sen
 
 *Be careful:* if the letter stirs up guilt, it is worth talking about the guilt separately with someone.
 
+## When is it worth seeking help?
+
+Humility does not mean disappearing. If for months you have always stayed in the background, put other people's needs before your own, and feel more and more empty and worthless in the process, it is worth talking it through with a professional. This questionnaire measures an attitude of self-restraint, but not how much you are being taken advantage of, so the score does not replace a conversation. If you feel there is no point going on, or you think of harming yourself, you can talk to someone at any time, free of charge, on the Lelki Elsősegély (Mental First Aid) line, 116-123 (Hungary); in immediate danger, call 112.
+
 ## Literature and limits {d}
 
 [kutatás] The chapter builds on the relational humility model of Davis and colleagues (2011), the intellectual humility study of Leary and colleagues (2017), and the research on awe by Bai and colleagues (2017). A 2025 overview (Cebolla et al.) highlighted, among strengths-development interventions, kindness, humor, hope, perspective and gratitude; humility was not among them, so the exercises are ideas to try, not proven methods.

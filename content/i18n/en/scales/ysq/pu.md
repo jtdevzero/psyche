@@ -328,6 +328,10 @@ Take a mistake (your own or someone else's). Write down what the damage was, wha
 
 [kérdés] If your next response to a mistake were just as firm but one notch less judgmental, what would you say, and what would you gain by it?
 
+## When is it worth seeking help?
+
+If for weeks your inner judge will not let you rest, you would punish yourself for days after a small mistake, or you are growing harsher and less forgiving towards others too, it is worth talking to a psychologist about where this standard comes from. This is especially so if eating, sleep or mood problems have appeared alongside. The questionnaire measures one aspect of your thinking, not its background. If self-punishment reaches the point of physical self-harm or thoughts of giving up your life, the Lelki Elsősegély (Mental First Aid) line on 116-123 (Hungary) can be called free of charge around the clock; in immediate danger, 112.
+
 ## Literature and limits {d}
 
 [kutatás] Three summary works give the scientific background: the link between self-criticism and therapy outcome (49 studies), the effect of interventions based on self-compassion on self-criticism (19 studies) and the link between self-compassion and symptoms (14 studies). All three are group-level data, they do not settle the direction of causes, and they have not been checked on a Hungarian sample.

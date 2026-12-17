@@ -207,6 +207,10 @@ Lade jemanden zu einem gemeinsamen Genuss ein und frag, was sie oder er mag.
 
 *Achte darauf:* Auch der andere darf frei nein sagen.
 
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Genuss zu mögen ist nichts Schlechtes. Es lohnt sich, einer Fachperson, etwa deiner Hausärztin oder deinem Hausarzt, zu erzählen, wenn seit Wochen Essen, Alkohol, Einkaufen oder dein Handy das Einzige ist, was dich durch schlechte Momente bringt, und du nicht mehr selbst darüber entscheidest, oder wenn es umgekehrt ist und dich nichts mehr freut und sogar deine Lieblingsdinge fade geworden sind. Diese Skala kann nicht zeigen, was dahintersteckt. Wenn dir alles sinnlos erscheint, oder dir Selbstverletzung durch den Kopf geht, ist der Lelki Elsősegély (Seelischer Erste-Hilfe-Dienst) unter 116-123 kostenlos und rund um die Uhr erreichbar; in einer unmittelbaren Gefahrenlage ist die 112 die richtige Nummer. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+
 ## Literatur und Grenzen {d}
 
 [kutatás] Die Beschreibung des Wertekreises beruht auf der Arbeit von Schwartz und Kollegen (2012). Mit einer anderen Messmethode (Best-Worst-Skalierung, drei Studien) stützten auch Lee und Kollegen (2019) die Struktur der verfeinerten Werttheorie. In zwei Studien an italienischen Gymnasiasten fanden Vecchione und Schwartz (2022) Hedonismus und Stimulation negativ mit den Noten zusammenhängend.

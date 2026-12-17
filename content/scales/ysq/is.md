@@ -303,6 +303,10 @@ Amikor erős késztetést érzel (nassolni, telefon után nyúlni), ne tegyél s
 
 **Egy gyakorlati megjegyzés a haladásról.** A változás ritkán lineáris. Lesznek jó hetek és kisiklások, és mindkettő információ. Ha a kisiklás után a következő lépés ugyanaz marad, mint ami eddig működött, a haladás megmarad. A kitartás nem azt jelenti, hogy sosem hibázol, hanem hogy a hibázás után mindig van következő lépés.
 
+## Mikor érdemes segítséget kérni?
+
+Ha hetek óta rendre elúszik az, amit eltökélten elkezdtél, és az indulatkitörések, az elhalasztott teendők vagy a felgyülemlő adósság már a munkádat, a tanulmányaidat vagy a kapcsolataidat is fenyegetik, érdemes pszichológussal vagy orvossal átnézni, mi áll mögötte; a figyelemzavar vagy a hangulatingadozás is hasonlóan hathat. A pontszám a hajlamot jelzi, az okot nem. Ha az önutálat vagy a végső kétségbeesés odáig fajul, hogy ártanál magadnak, hívd a Lelki Elsősegélyt a 116-123-on, díjtalanul, éjjel-nappal; közvetlen veszélyben a 112-t.
+
 ## Szakirodalom és korlátok {d}
 
 [kutatás] A fejezet hat forrásra épül: Young sématerápiás modelljére (a séma leírása; a weboldal nem volt ellenőrizhető), a gyermekkori hátrányok és a sémák kapcsolatára (Pilkington és mtsai, 2021), a személyiségvonásként mért önkontroll és a viselkedés kapcsolatára (de Ridder és mtsai, 2012; 102 vizsgálat), az önkontroll-kimerülésre (Hagger és mtsai, 2010; 83 vizsgálat), annak előre regisztrált ismétlésére (Hagger és mtsai, 2016; 23 laboratórium) és a nevelés és a serdülők önkontrollja összefüggésére (Li és mtsai, 2019; 191 cikk). Mindegyik csoportszintű adat, nagyrészt nem klinikai mintákon, és az okokat nem döntik el. Az ego-kimerülés hatásának létezését az ismétlés kétségessé tette.

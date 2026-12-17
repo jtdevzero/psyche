@@ -256,6 +256,10 @@ Choose a small situation where you would like to say no. Put it simply ("I can't
 
 Trust is not a switch but a gradual process. Many people for whom the schema is strong think in two extremes: either they trust someone completely, or they leave nothing to the other. Practicing the in-between steps helps: entrusting something small to the other person, observing how they react, and adjusting the next step to that. In this way trust is not faith but a decision built from experience, in which you can also count on your own observation.
 
+## When is it worth seeking help?
+
+If suspicion has been wearing you out for weeks and your work or friendships are already suffering, it is worth talking it through with a psychologist or your doctor. The same goes if you sense hidden motives in almost everyone, the constant alertness will not let you rest even at night, or memories of old, hurtful situations keep flooding back. The questionnaire describes your usual reactions; it cannot tell you where they come from. If you feel you cannot go on, or you might harm yourself, call the Lelki Elsősegély (Mental First Aid) line on 116-123 (Hungary), free around the clock; in immediate danger, call 112.
+
 ## Literature and limitations {d}
 
 [kutatás] The works cited cover: the link between childhood difficulties and schemas tied to mistrust, reviews on the relationship between trust and psychological symptoms, and outcome studies of schema therapy. All are at group level and do not settle the direction.

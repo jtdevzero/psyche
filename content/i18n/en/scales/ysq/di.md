@@ -294,6 +294,10 @@ Take a matter where you have to choose among two or three options. Set yourself 
 
 *Safety note:* if the decision affects safety or health, ask for professional advice.
 
+## When is it worth seeking help?
+
+If for weeks even small decisions have needed other people's approval, and your work, your finances or your independence are suffering for it, or you dread being left alone with responsibility, it is worth asking a psychologist or your family doctor for help. The questionnaire shows how much you lean on others, but not whether that is a problem for you right now. If the situation feels hopeless, or the thought occurs to you to end your life, call 116-123, the Lelki Elsősegély (Mental First Aid) line (Hungary), any time, free of charge; in immediate danger, 112 is your number.
+
 ## Literature and limits {d}
 
 [kutatás] The chapter rests on four sources: schema therapy theory (schema), a meta-analysis examining the link between adverse childhood experiences and schemas (Pilkington et al., 2021), a review examining the link between parental attachment and adult mood and anxiety disorders (Kidd et al., 2022; 57 studies), and a summary discussing the consequences of trait dependence (Bornstein, 2012). These are group-level, largely cross-sectional or recollection-based data, not transferable to an individual life path.

@@ -203,6 +203,10 @@ Wähle eine vernünftige Regel und befolge sie, während du weißt: Du wählst e
 
 *Achte darauf:* Hier ist die Anpassung nicht das Ziel, sondern das Verstehen.
 
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Dass dir Unabhängigkeit wichtig ist, ist für sich genommen kein Problem. Es lohnt sich, mit einer Fachperson, etwa deiner Hausärztin oder deinem Hausarzt, darüber zu sprechen, wenn du seit Wochen das Gefühl hast, alles allein schaffen zu müssen, weil Hilfe zu suchen sich wie Versagen anfühlt, wenn dich dauerndes Überfordern erschöpft oder wenn zwischen deiner Sehnsucht nach Freiheit und den Erwartungen um dich herum kein Ausweg mehr zu sein scheint. Die Werteskala zeigt, was dir wichtig ist, aber nicht, wie viel Last du tragen kannst. Wenn dir die Lage unerträglich vorkommt oder du dir etwas antun könntest, ist der Lelki Elsősegély (Seelischer Erste-Hilfe-Dienst) unter 116-123 jederzeit kostenlos erreichbar; bei unmittelbarer Gefahr ruf die 112 an. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+
 ## Literatur und Grenzen {d}
 
 [kutatás] Das Kapitel stützt sich auf die verfeinerte Werttheorie von Schwartz et al. (2012), die Wert-Verhalten-Studie von Bardi und Schwartz (2003), die Übersicht von Sagiv und Schwartz (2022) und die Metaanalyse von Parks-Leduc et al. (2015), die 60 Studien zusammenfasst. Vecchione und Schwartz (2022) fanden in zwei italienischen Oberschulstichproben (PVQ-40 bzw. PVQ-RR, also nicht der PVQ-21), dass Selbstbestimmung im Denken positiv mit den Noten zusammenhing, Selbstbestimmung im Handeln nicht. Zercher et al. (2015) untersuchten im ESS nur die Vergleichbarkeit der PVQ-Items, die den Wert Universalismus messen, über 15 Länder und sechs Erhebungswellen (173 071 Befragte): Mit der traditionellen Methode ließen sich nur bei 37 der 90 Gruppen die Mittelwerte vergleichen, mit der approximativen (Bayes-)Methode bei 73. Das betrifft die Selbstbestimmung nicht direkt, mahnt aber zur Vorsicht beim kulturübergreifenden Vergleich.

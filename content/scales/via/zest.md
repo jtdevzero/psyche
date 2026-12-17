@@ -221,6 +221,10 @@ Szánj egy meghatározott időt arra, hogy semmit se kelljen teljesítened.
 
 *Vigyázz:* a bűntudat a pihenés mellé szegődhet; ilyenkor mondd el valakinek.
 
+## Mikor érdemes segítséget kérni?
+
+A lelkesedés nem betegség, de ha hetekig tartó túlpörgés után mély kiégés jön, alig alszol, mégis szikrázol az energiától, vagy éppen fordítva: semmi sem hoz kedvet, és a reggelek is nehezek, jelezd háziorvosodnak vagy egy pszichológusnak. Az életerő pontszáma nem árulja el, mi áll mögötte, ezért a mérés önmagában nem ad választ. Ha a kimerültséghez végtelen üresség és az életkedv elvesztése társul, vagy bántani akarod magad, hívd a 116-123-at: a Lelki Elsősegély ingyenes és éjjel-nappal él; veszélyhelyzetben a 112 a gyorsabb.
+
 ## Szakirodalom és korlátok {d}
 
 [kutatás] Az erősségek osztályozásáról és a pozitív gyakorlatokról Seligman és mtsai (2005) áttekintése, a VIA-eszköz átdolgozott változatáról McGrath és Wallace (2021) ad képet; emellett Soria-Reyes és mtsai (2023) lelkesedést és reményt vizsgáló tanulmányára, Fredrickson (2004) elméletére, Cebolla és mtsai (2025) áttekintésére, valamint Yan és Chan (2020) áttekintésére, amely szerint a krónikus betegséggel élők körében az erősségalapú beavatkozások vizsgálata még kevés és heterogén.

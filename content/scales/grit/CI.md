@@ -215,6 +215,10 @@ Amikor unalmas rész jön, tűzz ki egy kicsi, elérhető szintet, és csak azt 
 
 *Vigyázz:* ha az unalom helyett szorongás tör rád, kérj segítséget.
 
+## Mikor érdemes segítséget kérni?
+
+Ha sok minden érdekel, az nem hiba. Fordulj háziorvoshoz vagy pszichológushoz, ha hetek óta csak azért ugrálsz egyről a másikra, mert semmi nem köt le, ha a szétszórtság rontja a teljesítményed vagy szétveri a terveid, vagy ha a félbehagyott kezdések után folyton magadat hibáztatod, és üresnek érzed a napjaid. A kitartás-kérdőív a szokásaidat méri, a hátterüket nem. Ha nem látsz kiutat, vagy ártanál magadnak, a 116-123-as Lelki Elsősegély éjjel-nappal ingyenes; közvetlen veszélynél 112.
+
 ## Szakirodalom és korlátok {d}
 
 [kutatás] A fejezet nyolc forrásra támaszkodik: a grit eredeti leírására (Duckworth és mtsai, 2007), a rövid skálára (Duckworth és Quinn, 2009), a metaanalízisre (Credé és mtsai, 2017), egy kínai munkavállalói szerkezeti vizsgálatra (Zhong és mtsai, 2018; az érdeklődés konzisztenciájának alfája = 0,70, 2363 fő), az ikervizsgálatra (Rimfeld és mtsai, 2016), a személyiségvonások életkori változását vizsgáló metaanalízisre (Roberts és mtsai, 2006), a szenvedély szerepét vizsgáló közleményre (Jachimowicz és mtsai, 2018) és az örökölhetőség áttekintésére (Vukasović és mtsai, 2015); utóbbi tartalmi szerepe itt csak háttér. Credé és mtsai szerint az érdeklődés konzisztenciájának kritériumérvényessége gyengébb, mint az erőfeszítés kitartásáé.

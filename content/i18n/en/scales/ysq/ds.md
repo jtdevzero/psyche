@@ -265,6 +265,10 @@ The nature of shame is that it makes you hide, yet hiding sustains the belief th
 
 [kérdés] What is the thing you have been hiding for a long time, and whose reaction do you imagine if you told it? It is also worth looking at how much the imagined reaction reflects your real experience and how much the schema's old voice. If this secret is painful, or linked to abuse or violence, do not try to process it alone: it is worth taking it up with a professional. If in the meantime living on feels impossible, call 116-123, and in immediate danger 112.
 
+## When is it worth seeking help?
+
+If shame has been holding you back for weeks from speaking up, applying, or showing yourself to anyone, and things that matter to you are being left undone, talk about it with a psychologist or your family doctor. Even being tired of hiding is a good sign. The score only points a direction; it does not reveal what you carry inside or why. If you are overcome by the feeling that life is not worth living, or you want to hurt yourself, the Lelki Elsősegély (Mental First Aid) service on 116-123 (Hungary) is free and open around the clock; in immediate danger to life, call 112.
+
 ## Literature and limitations {d}
 
 [kutatás] The works cited cover: the link between shame and depression (an analysis summarizing 108 studies), the relationship between self-compassion and psychological symptoms (14 studies, 20 samples, r = −0.54), the role of self-criticism and shame in eating disorders, the relationship between schemas tied to rejection and loss of connection and adolescent difficulties, and finally the effect of compassion-based interventions.
