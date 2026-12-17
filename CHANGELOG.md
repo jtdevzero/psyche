@@ -63,6 +63,14 @@ A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnapló
 - **Teszt:** új `tests/browser-h1-targets-test.mjs` (82 útvonal h1-je és célpontjai; radar kilógás, sorfedés, rácsvonal-kontraszt 320/390/1280 px, világos és sötét); a CI `verify.yml` futtatja. A `tests/contrast-test.mjs` a rácspárokkal bővült.
 - **Nem változott:** pontozás, mentésformátum, krízisblokk. `app.mjs`: 93 021 → 93 101 bájt.
 
+## 10.69 – Gyors kitöltés mobilon
+
+- **Probléma:** a kérdőív-kitöltő nézetben a kérdés a képernyő ~65%-ánál kezdődött (sok vezérlő fölötte), az 1–6 gomb alig fért ki, hosszú kérdésnél lejjebb csúszott, és az alsó böngészősáv takarta.
+- **Átrendezés (`app.mjs` `question()`, `style.css`):** egy tömör fejléc-sor (← Szünet, n / N · ~perc, Eszközök) vékony folyamatsávval; a másodlagos vezérlők (Fókusz, Teljes képernyő, Automatikus továbblépés, Tempó, Megjelölés, Áttekintés, Részeredmény, Élő részpontok, Kérdések-lista) az alapból zárt „Eszközök” összecsukóba kerültek (nyitott állapotát a kérdések között megőrzi). A skála neve kis címke a kérdés fölött.
+- **Alul horgonyzott válasz-panel:** a hat válaszgomb és az Előző / Visszavonás / Tovább sor a képernyő aljára tapad (`safe-area-inset-bottom`, `100dvh`), így a gombok helye kérdéstől függetlenül azonos; a kérdés szövege a fölötte lévő területen él, hosszú szövegnél ott görgethető, 130 és 220 karakter fölött kisebb betűvel. A gombok ≥ 44 px magasak. A krízisblokk a kérdés területén marad, nem rejthető el.
+- Változatlan: `role=radiogroup` egy Tab-megállóval, szám- és Backspace-gyorsbillentyűk, automatikus továbblépés, hash-útvonalak.
+- Új teszt: `tests/browser-fastfill-test.mjs` (390×844 és 360×640; 40 tételen azonos gomb-y ±1 px, 44 px célpontok).
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

@@ -297,7 +297,7 @@ function previewTest(id){
   delete state.drafts[id];save();location.replace('#result/'+time)
  }
 }
-const liveTests=new Set()
+const liveTests=new Set();let toolsOpen=false
 function livePanel(t,d){
  const {groups,answers}=partial(t,d.a)
  if(!answers.length)return 'Az első válasz után frissül. Az előnézet befolyásolhatja a további válaszaidat.'
@@ -316,19 +316,25 @@ function question(id){
  const eta=Math.max(0,Math.ceil((m.count-answered(id))*pace/60000))
  const missing=t.items.findIndex(x=>d.a[x.n]==null)
  const selected=d.a[i.n],safety=id==='phq9'&&d.a[9]>0
- panel(`<h1 class=sr>${esc(m.title)}</h1><div class="row"><a href="#info/${id}" class="tag">← Szünet</a><small>${esc(m.n)} · ${i.n} / ${m.count} · ~${eta} perc</small></div>
- <progress value="${Object.keys(d.a).length}" max="${m.count}"></progress>
- <div class="row quiztools"><button id="zen7" aria-pressed="false">Fókusz</button><button id="fullscreen7">Teljes képernyő</button><label><input id="auto" type="checkbox" ${automatic?'checked':''}> Automatikus továbblépés</label><a class="tag" href="#preview/${id}">${missing<0?'Eredmény':'Részeredmény'} ↗</a></div>
- <div class="row"><button id="undo4" ${undo4?.d===d?'':'disabled'}>↶ Visszavonás</button><details><summary>Tempó</summary><select id="delay4" aria-label="Továbblépés ideje"><option value="0">Azonnal</option><option value="180">0,18 mp</option><option value="500">0,5 mp</option><option value="1000">1 mp</option></select><p>1–9 válaszadás · Backspace visszavonás</p></details></div>
- ${!returnToReview&&i.n>1&&(i.n-1)%30===0?'<a class="tag" href="#info/'+id+'">Tartanál szünetet? Folytathatod később →</a>':''}
+ panel(`<h1 class=sr>${esc(m.title)}</h1><div class="qhead"><a href="#info/${id}" class="tag" aria-label="Szünet: vissza a kérdőív leírásához">← Szünet</a><small>${i.n} / ${m.count} · ~${eta} perc</small>
+ <details id="qtools" class="qtoolsbox" ${toolsOpen?'open':''}><summary>Eszközök</summary>
+ <div class="row quiztools"><button id="zen7" aria-pressed="false">Fókusz</button><button id="fullscreen7">Teljes képernyő</button><label><input id="auto" type="checkbox" ${automatic?'checked':''}> Automatikus továbblépés</label><label>Tempó <select id="delay4" aria-label="Továbblépés ideje"><option value="0">Azonnal</option><option value="180">0,18 mp</option><option value="500">0,5 mp</option><option value="1000">1 mp</option></select></label></div>
+ <div class="row markbar"><button id="mark" aria-pressed="${!!d.flags?.includes(i.n)}">${flagLabel(d,i.n)}</button><a class="tag" id="reviewLink" href="#${returnToReview?overview:'review/'+id}">Áttekintés · ${d.flags?.length||0} jelölt</a><a class="tag" href="#preview/${id}">${missing<0?'Eredmény':'Részeredmény'} ↗</a></div>
+ <small>1–9 válaszadás · Backspace visszavonás</small>
  <details id="liveScores" ${liveTests.has(id)?'open':''}><summary>Élő részpontok</summary><div aria-live="polite"></div></details>
  <details id="jump"><summary>Kérdések · ${m.count-Object.keys(d.a).length} megválaszolatlan</summary><p>A színes gombok a megválaszolt kérdéseket jelölik.</p><div class="jumpgrid"></div>${missing>=0?'<button id="gap">Első üres kérdés →</button>':''}</details>
- <p>${clean(i.sec.title||m.period)}</p>${i.sec.desc?'<p>'+clean(i.sec.desc)+'</p>':''}
- <div class="row markbar"><button id="mark" aria-pressed="${!!d.flags?.includes(i.n)}">${flagLabel(d,i.n)}</button><a class="tag" id="reviewLink" href="#${returnToReview?overview:'review/'+id}">Áttekintés · ${d.flags?.length||0} jelölt</a></div>
+ </details></div>
+ <progress value="${Object.keys(d.a).length}" max="${m.count}" aria-label="Haladás"></progress>
+ <div class="qbody" data-len="${i.t.length>220?'xl':i.t.length>130?'l':'s'}">
+ ${!returnToReview&&i.n>1&&(i.n-1)%30===0?'<a class="tag" href="#info/'+id+'">Tartanál szünetet? Folytathatod később →</a>':''}
+ <small class="qsec">${esc(m.n)} · ${clean(i.sec.title||m.period)}</small>${i.sec.desc?'<p class="qdesc">'+clean(i.sec.desc)+'</p>':''}
  <h3 id="prompt7" tabindex="-1">${clean(i.t)}</h3>
- <div role="radiogroup" aria-labelledby="prompt7" id="optgroup">${opts.map((o,j)=>`<button class="option ${selected===j?'chosen':''}" role="radio" aria-checked="${selected===j}" tabindex="${(selected==null?j===0:selected===j)?0:-1}" data-opt="${j}"><b>${j+1}</b> ${clean(o.l)}</button>`).join('')}</div>
  ${crisisBlock(crisisKinds(id,{answers:d.a}))}
- <div class="row sp"><button id="prev" ${d.pos?'':'disabled'}>← Előző</button><button class="btn" id="next" ${selected==null?'disabled':''}>${returnToReview?'Vissza az áttekintéshez':missing<0?'Kiértékelés':last?'Hiányzó válasz →':'Tovább →'}</button></div>`)
+ </div>
+ <div class="qdock"><div role="radiogroup" aria-labelledby="prompt7" id="optgroup">${opts.map((o,j)=>`<button class="option ${selected===j?'chosen':''}" role="radio" aria-checked="${selected===j}" tabindex="${(selected==null?j===0:selected===j)?0:-1}" data-opt="${j}"><b>${j+1}</b> ${clean(o.l)}</button>`).join('')}</div>
+ <div class="row sp qnav"><button id="prev" ${d.pos?'':'disabled'}>← Előző</button><button id="undo4" ${undo4?.d===d?'':'disabled'}>↶ Visszavonás</button><button class="btn" id="next" ${selected==null?'disabled':''}>${returnToReview?'Vissza az áttekintéshez':missing<0?'Kiértékelés':last?'Hiányzó válasz →':'Tovább →'}</button></div></div>`)
+ $('#qtools').ontoggle=e=>{toolsOpen=e.currentTarget.open}
+ $('#qtools').onkeydown=e=>{if(e.key==='Escape'&&e.currentTarget.open){e.currentTarget.open=false;e.currentTarget.querySelector('summary').focus()}}
  const zen=$('#zen7')
  zen.setAttribute('aria-pressed',String(document.body.classList.contains('zen7')))
  zen.onclick=()=>{zen.setAttribute('aria-pressed',String(document.body.classList.toggle('zen7')));$('#prompt7').focus()}
