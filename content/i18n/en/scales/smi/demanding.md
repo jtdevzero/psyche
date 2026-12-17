@@ -15,9 +15,13 @@ title: Demanding Parent
 
 ## What the scale measures, and what it doesn't {d}
 
-This scale tracks one of the thirteen modes of the SMI: the inner parental voice that never lets you do enough. You rate five statements on a six-point scale between never and always, and the score is their average. The statements cover four themes: you are never good enough, you should always be doing more, you can't rest until you're done, and your worth stands or falls with your performance. The fifth is the expectation of a perfect result.
+The platform asks about thirteen modes (five statements each, 65 in all); this scale tracks one of them, the Demanding Parent: the inner parental voice that never lets you do enough. You rate five statements on a six-point scale between never and always, and the score is their average. The statements cover four themes: you are never good enough, you should always be doing more, you can't rest until you're done, and your worth stands or falls with your performance. The fifth is the expectation of a perfect result.
 
 Please note: the questionnaire used on this platform is a shortened version adapted into Hungarian. The longer, 118-item SMI was tested by Lobbestael and colleagues on 863 people (2010), and they found fourteen factors in it; those numbers must not be carried over here, because our five items are a different instrument. The adaptation has not been checked item by item, and there is no comparison data.
+
+[kutatás] Lobbestael and colleagues (2010) tested the 118-item short SMI on a sample of 863 (non-patients, Axis I and Axis II patients) and found fourteen factors in it. In a mixed sample of 489, the relationship between modes and personality-disorder traits was mostly in the expected direction, but according to the authors the many associations also call the specificity of the mode model into question (Lobbestael et al., 2008).
+
+[magyarázat] The numbers from these studies must not be carried over here, because our five items are a different instrument. The transfer was not checked item by item, and there is no comparison data.
 
 What stays outside the picture is your level of performance, your talent and your capacity for work. It also doesn't show whether you work too much, because that depends on your life situation. The score is not a diagnosis, and it says nothing about your parents. A high value can reflect a genuinely busy period, such as exam season, starting a business or working with a small child at home. With so few items, one answer shifts the average by a whole point, so differences in the decimals mean nothing.
 
@@ -58,6 +62,10 @@ Your score doesn't reveal what shaped your voice. I'll describe four possible pa
 Deep down, the drive often rests on the need for unconditional acceptance, the right to rest, spontaneous joy and safety. If you learned that your worth depends on your performance, calm becomes a reward too: "if I'm good enough, I can finally rest." But the "finally" keeps moving further away.
 
 The inner conflict runs between two voices. One says: "if I give in, I'll fall behind, and it will turn out I'm not enough." The other, more quietly: "I'm exhausted, and I don't know what all this is for." The fear that without the voice performance would drop is real, but not necessarily true. For many people, a more contented state doesn't reduce motivation, only the pressure.
+
+[kutatás] According to Neff's (2023) review, research refutes the common assumption that self-compassion weakens motivation. In the meta-analysis by Wakelin and colleagues (2022), which summarised 1350 participants in 19 studies, self-compassion-based interventions reduced self-criticism to a moderate degree compared with control groups (Hedges g = 0.51); study quality was moderate and the results were heterogeneous.
+
+[magyarázat] This does not promise that it will be the same for you, but it suggests that the fear of losing momentum is not a certain basis.
 
 In the schema therapy view, the Healthy Adult mode can take over the handling of standards: it sets goals that are truly yours and a pace you can sustain in the long run.
 
@@ -119,7 +127,11 @@ The three coping forms look like this. Surrender is maximum devotion: long hours
 
 **Healthy ambition.** An ambitious goal comes with joy, curiosity and choice. With the demanding voice, "have to" and "must" are the main characters, and reaching the goal doesn't bring relief either.
 
+**Perfectionism questionnaires.** Separate questionnaires exist for measuring perfectionism (for example the multidimensional perfectionism scales). The demanding voice and perfectionism can overlap, but the mode is a state while perfectionism is rather an enduring disposition, and the scores of the two scales cannot be converted into each other.
+
 **Burnout and depression.** Persistent drive can lead to burnout, but low mood and exhaustion can have other causes too. The score is not a diagnosis. If your energy, sleep or mood worsen for a long time, turn to a professional.
+
+**ADHD, autism, rigidity.** Rigidity about standards and rules can have another explanation: in autism or ADHD, systemising, difficulty switching or attention regulation can have a similar effect. The scale cannot separate these.
 
 **Your actual parents.** The mode's name is parental, but the voice is not a description of your parents. The same inner standard could have come from a supportive but successful family environment, from a school, or from your temperament.
 
@@ -137,7 +149,7 @@ No band is a merit or a fault. What matters is whether the voice has a switch or
 
 ## Cases
 
-Bence, Márta and Tamás are fictional characters. They walk three possible paths; yours may differ.
+Bence, Márton, Tamás and Júlia are fictional characters. They walk four possible paths; yours may differ.
 
 ### Bence, 22, university student
 
@@ -158,22 +170,22 @@ What is worth noticing? The negative prediction (if he rests, he'll fail) didn't
 
 [kérdés] Which of your expectations would you try, just once, one notch lower, to see what happens?
 
-### Márta, 47, project manager and mother of two
+### Márton, 47, project manager and father of two
 
-At work, Márta checks everything herself. If the team hands in a document in a form other than the one requested, she rewrites it because "it's faster that way." At home she also lives by lists: the kids' studying, the housework, the tidy kitchen. Her husband says she is never there, even when she is. Márta is getting more and more irritable, and in the evening, even once she lies down, the list is still spinning.
+At work, Márton checks everything himself. If the team hands in a document in a form other than the one requested, he rewrites it because "it's faster that way." At home he also lives by lists: the kids' studying, the housework, the tidy kitchen. His wife says he is never there, even when he is. Márton is getting more and more irritable, and in the evening, even once he lies down, the list is still spinning.
 
-[példa] For Márta overcompensation is the main form: control gives safety, but it deprives the team and the family of responsibility, and her of calm.
+[példa] For Márton overcompensation is the main form: control gives safety, but it deprives the team and the family of responsibility, and him of calm.
 
-One weekend her husband asks:
+One weekend his wife asks:
 
 > "What would happen if you didn't do one thing on Sunday?"
 > "I'd fall behind."
 > "On what?"
 > "Well... on nothing, really. Just that feeling."
 
-That day Márta tries something small: she doesn't check her child's homework. The child hands it in with one mistake, and the teacher marks it in red. Márta stays surprisingly calm, and her little boy says: "Mom, it's okay."
+That day Márton tries something small: he doesn't check his child's homework. The child hands it in with one mistake, and the teacher marks it in red. Márton stays surprisingly calm, and his little boy says: "Dad, it's okay."
 
-What is worth noticing? The small, controlled risk showed that the mistake is bearable. Márta's task is not to dismantle the standard but to distribute it sensibly.
+What is worth noticing? The small, controlled risk showed that the mistake is bearable. Márton's task is not to dismantle the standard but to distribute it sensibly.
 
 [kérdés] Which task would you hand over to someone today, if you accepted that it won't turn out exactly the way you'd do it?
 
@@ -196,7 +208,26 @@ What is worth noticing? A concrete "good enough" standard, stated in advance, en
 
 [kérdés] What would you write on the note if you had to say in advance when your next task is "done"?
 
-**What do the three stories show together?** Bence tried resting, Márta left a small thing to someone else, and Tamás named the standard before he started. In none of them did the demanding voice disappear, but the question of "what is enough" spoke up beside it.
+### Júlia, 54, consultant physician in internal medicine
+
+Júlia has worked in a hospital for thirty years. Some of her professional standards are real: a mistake can harm a patient. But the voice also demands that she never get tired, never ask for help, and not rest even after night shifts on call. If she gets ill, she regards that as work too: "who would cover for me?"
+
+[példa] In Júlia's case the demanding voice and real professional responsibility have become mixed up, so it is hard to say where the standard ends and where the voice begins.
+
+A young colleague asks:
+
+> "What would you say if this standard came out of a resident's mouth?"
+> "That it's too strict, and it wears them out."
+> "And patient safety?"
+> "That doesn't depend on being tired. A rested doctor is safer."
+
+Júlia schedules two fixed breaks into a shift, and asks her colleague to say something if she hasn't rested for too long.
+
+What is worth noticing? The real standards of professional responsibility and the demands of the voice can be told apart; it is worth keeping the former and turning down the latter.
+
+[kérdés] Which of your standards speak for someone else, and which only for the voice?
+
+**What do the four stories show together?** Bence tried resting, Márton left a small thing to someone else, Tamás named the standard before he started, and Júlia separated real responsibility from the demands of the voice. In none of them did the demanding voice disappear, but the question of "what is enough" spoke up beside it.
 
 ## Communication examples
 
@@ -210,7 +241,7 @@ Possible sentences, not prescriptions.
 
 ## Exercises
 
-I suggest four experiments. If persistent exhaustion, anxiety or self-harm thoughts come up, or if the exercise causes strong restlessness, stop, and talk to someone or seek a professional.
+I suggest five experiments. If persistent exhaustion, anxiety or self-harm thoughts come up, or if the exercise causes strong restlessness, stop, and talk to someone or seek a professional.
 
 ### 1. The "done" sentence
 
@@ -243,6 +274,14 @@ Put rest in your calendar just like a meeting: take a walk, listen to music, sta
 Write down three things that are not your performance but are still important parts of you, for example your kindness, your humor, the way you stand by your friends. Then ask: if I achieved nothing tomorrow, would these still remain?
 
 *Take care:* if this question brings sadness or emptiness, that is understandable. Talk about it with someone you trust.
+
+### 5. Two minutes for the shoulders
+
+*Goal:* to notice the bodily tension of the drive. *Time:* two minutes, any time during the day.
+
+Sit upright, let your shoulders drop, and breathe out slowly, longer than you breathed in. Notice how tight your neck and jaw were, and let them loosen a little.
+
+*Take care:* if relaxing brings dizziness, anxiety or restlessness, stop, and look around the room.
 
 ## When is it worth asking for help?
 

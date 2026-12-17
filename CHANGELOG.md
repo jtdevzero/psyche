@@ -2,6 +2,17 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.68 – Lektori javítások (05. csomag)
+
+Kilenc fejezet lektori javítása (asrs.hyper, ders.nonacc, gott.turn, kotodes.avo, nsss.PA, pvq.ho_OC, smi.demanding, uwes.DE, ysq.ab). A jelentés: 27 közepes, 44 kisebb, 22 ellenőrizendő, 33 bővítendő, 22 vizuális tétel; súlyos nem volt.
+
+- Állításokat PubMed-absztraktból ellenőriztünk újra (Kessler 2005/2007, Gable 2006, Mallory 2022, Boer 2013, Kulikowski 2017, Shimazu 2012, Saggino 2018 és mások); a számok és az irányok a lekért rekordokhoz igazodnak, a nem alátámasztott mondatok megszelídültek vagy kikerültek.
+- Új esetek: ders.nonacc (Ilona), nsss.PA (Anna és Eszter), pvq.ho_OC (Anita), smi.demanding (Júlia), uwes.DE (Dóri); új gyakorlat: ders.nonacc, smi.demanding, ysq.ab; új „Mikor érdemes segítséget kérni?” szakasz: ysq.ab.
+- smi.demanding: a sávok a kérdőív beosztásához igazítva; Márta helyett Márton.
+- A bántalmazási segélyvonal számát nem tudtuk ellenőrizni, ezért nincs leírva; a szöveg az országos szolgálat hivatalos oldalára utal.
+- en/de fordítás: a szerkezet mind a 9 fejezetben egyezik a magyarral (gépi fordítás); a módosított mondatok egy része még a régi szöveget tartalmazza.
+- Közös szöveg: ysq.ab 9,7%, minden fejezet 10% alatt; a verziószám nem változott.
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

@@ -19,6 +19,8 @@ We translated the questions ourselves on the basis of the short form of the Euro
 
 What is left out, however, is whether you actually take risks, how creative you are, and whether you start the change or it merely happens to you. The band limits around −0.5 and +0.5 were drawn by this site.
 
+[magyarázat] The score is not absolute openness but ipsative: it is relative to your own average. If you rate everything as very important, the difference from your own average can be small even when change matters to you; if you rate everything as moderate, the same answer pattern can show a larger swing. According to the meta-analysis by Parks-Leduc and colleagues (2015), individual scale-use tendencies should also be controlled for, which is why we centre. Values also differ across cultures and ages, so the same number can mean something else in another setting.
+
 ## How it works {d}
 
 [modell] On the value circle, openness stands opposite conservation: someone who gives a lot to freedom and excitement usually finds it harder to fit a greater weight of tradition and rules into the ranking, and the other way around. This is not a prohibition but a tension, which you sort out again and again over the course of your life.
@@ -35,9 +37,9 @@ Three conceivable backgrounds follow, without proof; they can also blend into on
 
 [modell] One is a safe background. If trying things was not punished at home, failure was manageable, and curiosity could develop more freely. Another is a longing for freedom from rules: someone who grew up in a rigid, strict environment may see freedom in change.
 
-[modell] Finally, age and life stage: the younger years are mostly about trying things, the later ones about keeping, but this varies enormously from person to person.
+[magyarázat] Finally, age and life stage: for many people the younger years are more about trying things and the later ones about keeping, but this varies enormously from person to person, and the scale does not measure it.
 
-[kutatás] In three follow-up studies, Bardi and colleagues saw that values are not entirely constant: at major life changes, such as moving, they can shift, but the initial resemblance to the life stage could be demonstrated even before.
+[kutatás] In three follow-up studies, Bardi and colleagues saw that values are not entirely constant: they could shift more at a major life change (for example moving from Poland to Britain) and less at a minor one, and the values already fitted the new situation at the start of the change.
 
 ## Unmet needs and inner conflict
 
@@ -86,8 +88,6 @@ One cycle: the excitement of novelty fades, then you look for something new, so 
 
 *Blind spots.* Difficulty committing, lack of perseverance, and belittling the security needs of those close to you.
 
-[kutatás] According to the multilevel meta-analysis by Petrov and colleagues (34 studies), Dark Triad traits were positively related to self-enhancement and openness, and negatively to self-transcendence and conservation. This does not mean that openness is a dark trait, only that the associations can be placed on the value circle.
-
 ## Telling it apart
 
 **Self-direction.** It is one part; this dimension is broader than it: it also includes excitement and pleasure.
@@ -95,6 +95,8 @@ One cycle: the excitement of novelty fades, then you look for something new, so 
 **Big Five openness.** The trait is a way of thinking, the value shows what matters to you.
 
 **Hedonism.** Someone who wants to be free is not necessarily chasing pleasure too, and the other way around.
+
+**Stimulation-seeking and impulsivity.** Stimulation-seeking here is a value: what you consider important. Impulsivity is behaviour: how you react under pressure (see asrs.hyper, smi.impulsive). You can be adventurous by value and still decide carefully, and the other way round.
 
 **Result and character.** A high number is not irresponsibility, a low one is not rigidity.
 
@@ -112,7 +114,7 @@ Neither classification is a value judgment; what matters is how well it fits you
 
 ## Cases
 
-Panna, Kálmán and Éva are fictional figures; they show three different appearances of openness.
+Panna, Kálmán, Éva and Anita are fictional figures; they show four different appearances of openness.
 
 ### Panna, 26, graphic designer
 
@@ -168,7 +170,22 @@ What is worth noticing? Openness is not rebellion but space.
 
 [kérdés] How much room do you give yourself for the new?
 
-**Common thread.** Panna went deeper, Kálmán named his fear, Éva asked for space. None of them gave up openness.
+### Anita, 21, university student
+
+Anita would like to apply for a scholarship abroad, but her parents would like her to stay at home and help in the family business. She feels she must choose either her own path or her family.
+
+[példa] In Anita's case openness and tradition pull between two worlds, and both are her own.
+
+> "I don't want to leave them, I want to find out who I am."
+> "Can you tell them that, just like this?"
+
+Anita writes to her parents why the scholarship matters to her, and what she would keep from the family traditions.
+
+What is worth noticing? The question is not whether the new or the old wins, but what fits of both.
+
+[kérdés] What would you take with you from the old into the new situation?
+
+**Common thread.** Panna went deeper, Kálmán named his fear, Éva asked for space, Anita did not choose between the two sides. None of them gave up openness.
 
 ## Communication examples
 

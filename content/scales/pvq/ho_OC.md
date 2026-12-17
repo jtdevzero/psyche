@@ -5,7 +5,7 @@ instrument: pvq
 tier: B
 status: mintafejezet
 review: nincs
-sources: [schwartz2012, boer2013, bojanowska2021covid, petrov2026, bardi2014, parksleduc2015]
+sources: [schwartz2012, boer2013, bojanowska2021covid, bardi2014, parksleduc2015]
 related: [pvq.SD, pvq.ST, pvq.HE, pvq.TR, pvq.CO, pvq.SE, pvq.ho_CO, bf.O]
 updated: 2026-12-15
 ---
@@ -20,19 +20,21 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-Ez a skála három értéket von össze. Az önirányítás két tétele: új ötletekkel előállni, saját módon dolgozni, illetve maga dönteni és szabadnak lenni. Az ingerkeresés két tétele: a meglepetések és az újdonságok keresése, illetve a kalandvágy és a kockázatvállalás. A hedonizmus két tétele: jól érezni magad, kényeztetni magad, illetve megragadni a szórakozás alkalmait. Hat válaszod átlagából vonjuk ki a mind a 21 tételes átlagodat.
+Ez a skála három értéket von össze. Az önirányítás két tétele: új ötletekkel előállni, saját módon dolgozni, illetve maga dönteni és szabadnak lenni. Az ingerkeresés két tétele: a meglepetések és az újdonságok keresése, illetve a kalandvágy és a kockázatvállalás. A hedonizmus két tétele: jól érezni magad, kényeztetni magad, illetve megragadni a szórakozás alkalmait. A hat válasz átlagából kivonjuk mind a huszonegy válaszod átlagát.
 
-A kérdéseket magunk fordítottuk az European Social Survey rövid formája alapján, magyar hitelesítést nem találtam hozzá. A hedonizmus elméletileg a nyitottság és az önérvényesítés határán áll, így a magasabb rendű dimenzióba sorolása konvenció, amelyet más szerzők eltérően is kezelhetnek. A hat tétel két különböző témát vegyít, a függetlenséget és az izgalmat; ha az egyikben erős vagy, a másikban gyenge, az átlag elmossa a különbséget.
+A kérdéseket magunk fordítottuk az European Social Survey 21 tételes, tíz alapértékes portrékérdőíve alapján, magyar hitelesítés nem ismert hozzá. A forrásként megadott Schwartz és mtsai (2012) a későbbi, tizenkilenc értékes finomított elméletről szól, ez a kérdőív a tíz alapértékes változatot méri. A hedonizmus elméletileg a nyitottság és az önérvényesítés határán áll, így a magasabb rendű dimenzióba sorolása konvenció, amelyet más szerzők eltérően is kezelhetnek. A hat tétel két különböző témát vegyít, a függetlenséget és az izgalmat; ha az egyikben erős vagy, a másikban gyenge, az átlag elmossa a különbséget.
 
 Az viszont kimarad, hogy ténylegesen vállalsz-e kockázatot, mennyire vagy alkotó, és hogy a változást te indítod-e, vagy csak ér. A −0,5 és +0,5 körüli sávhatárokat az oldal húzta meg.
+
+[magyarázat] A pontszám nem abszolút nyitottság, hanem ipszatív: a saját átlagodhoz viszonyít. Aki mindent nagyon fontosnak jelöl, annak a saját átlagához mért különbség akkor is kicsi lehet, ha a változás számára is fontos; aki mindent mérsékeltnek jelöl, annál ugyanaz a válaszsor nagyobb kilengést mutathat. Parks-Leduc és mtsai (2015) metaanalízise szerint is érdemes az egyéni skálahasználati hajlamot kontrollálni, ezért centrálunk. Az értékek a kultúrák és életkorok között is eltérnek, ezért ugyanaz a szám más közegben mást jelenthet.
 
 ## Hogyan működik {d}
 
 [modell] Az értékkörön a nyitottság a megőrzéssel áll szemben: aki sokat ad a szabadságra és az izgalomra, annak a hagyomány és a szabályok nagyobb súlya általában nehezebben fér a rangsorba, és fordítva. Ez nem tiltás, hanem feszültség, amit az életed során újra meg újra rendezel.
 
-[kutatás] Egy 31 országból származó összegzés (k = 91) szerint a megőrző értékek a vallási és a tekintélyt tisztelő nézetekkel álltak szorosabb kapcsolatban, mint a nyitottság értékei; kollektivista kultúrában ez erősebb volt (Boer és Fischer). Az érték tehát a nézeteket is a közeg szerint színezi.
+[kutatás] Egy 31 országból származó összegzés (k = 91) szerint a megőrző értékek a vallási és a tekintélyt tisztelő nézetekkel álltak szorosabb kapcsolatban, mint a nyitottság értékei, és a kollektivista kultúrákban a megőrző értékek és a nézetek közti kapcsolat erősebb volt (Boer és Fischer, 2013; N = 30 357). Az érték tehát a nézeteket is a közeg szerint színezi.
 
-[kutatás] Egy hatvan vizsgálatot átfogó áttekintés szerint a személyiségvonások és az értékek kapcsolata gyenge vagy közepes erősségű (Parks-Leduc és mtsai). Ezért a Big Five nyitottsága (bf.O) és ez az értékdimenzió két külön fogalom.
+[kutatás] Egy hatvan vizsgálatot átfogó áttekintés szerint a személyiségvonások és az értékek kapcsolata a Schwartz-értékekkel következetes, de nem nagy (Parks-Leduc és mtsai, 2015). A szerzők ezért a két területet külön fogalomnak tekintik, vagyis a Big Five nyitottsága (bf.O) és ez az értékdimenzió összefügg, de nem azonos.
 
 [magyarázat] Ha az önirányításnál magas, a hedonizmusnál alacsony pontot adsz, az árnyaltabb kép: a függetlenség nem jelent szükségképpen élvezetvágyat.
 
@@ -42,9 +44,9 @@ Három elképzelhető háttér következik, bizonyítottság nélkül; egymásba
 
 [modell] Az egyik a biztonságos háttér. Ha otthon a próbálkozást nem büntették, a kudarc kezelhető volt, a kíváncsiság szabadabban fejlődhetett. A másik a szabály utáni vágy: aki merev, szigorú környezetben nőtt fel, a változásban szabadságot láthat.
 
-[modell] Végül a kor és az életszakasz: a fiatalabb évek többnyire a próbálkozásról, a későbbiek a megtartásról szólnak, de ez egyénenként nagyon eltérő.
+[magyarázat] Végül a kor és az életszakasz: sokaknál a fiatalabb évek inkább a próbálkozásról, a későbbiek a megtartásról szólnak, de ez egyénenként nagyon eltérő, és a skála nem méri.
 
-[kutatás] Bardi és munkatársai három követéses vizsgálatban azt látták, hogy az értékek nem teljesen állandók: nagy életváltozásoknál, például költözésnél elmozdulhatnak, de a kezdeti hasonlóság az életszakaszhoz már előtte kimutatható volt.
+[kutatás] Bardi és munkatársai három követéses vizsgálatban azt látták, hogy az értékek nem teljesen állandók: a nagy életváltozásnál (például a Lengyelországból Nagy-Britanniába költözésnél) jobban elmozdulhattak, a kisebbnél kevésbé, és az értékek már a változás kezdetén is illeszkedtek az új helyzethez.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -75,7 +77,7 @@ Van bennük igazság, és csak ott billennek el, ahol az újdonság már menekü
 
 Az egyik kör: az újdonság izgalma elmúlik, akkor valami újat keresel, így a mélyülés elmarad, és hiányérzet marad. A másik: a megőrző környezettel való ütközés, ahol a javaslataid ellenállásba ütköznek, ezért vagy visszavonulsz, vagy eltávolodsz.
 
-[kutatás] Bojanowska és munkatársai (N = 215) szerint a járvány előtt nyitottabb emberek a zárlat első heteiben nagyobb eudaimonikus jóllétről számoltak be, mint kevésbé nyitott társaik. A kis minta miatt ez jelzés, nem szabály.
+[kutatás] Bojanowska és munkatársai (N = 215) szerint azok, akik a járvány előtt jobban értékelték a változásra való nyitottságot, a zárlat második hetében nagyobb eudaimonikus jóllétről számoltak be, mint kevésbé nyitott társaik. A mért változó itt érték, nem személyiségvonás. A kis minta miatt ez jelzés, nem szabály.
 
 ## Életterületek
 
@@ -85,7 +87,7 @@ Az egyik kör: az újdonság izgalma elmúlik, akkor valami újat keresel, így 
 
 **Munka.** Pályaváltás, vállalkozás, kreatív szerep: itt a nyitottság kincs. A rutinfeladatok és a szigorú folyamatok viszont kimeríthetnek.
 
-**Egészség.** A kockázatkeresés a mozgásban és a kipróbálásban előnyös lehet; vigyázni kell a feszültséget kereső szokásokra.
+**Egészség.** A kockázatkeresés a mozgásban és a kipróbálásban előnyös lehet; vigyázz a feszültséget kereső szokásokra, például a szerhasználatra, a szerencsejátékra vagy a kockázatos vezetésre. Ha ezekből már nem tudsz magad kiszállni, érdemes háziorvoshoz vagy pszichológushoz fordulnod.
 
 ## Erősségek és vakfoltok
 
@@ -93,15 +95,15 @@ Az egyik kör: az újdonság izgalma elmúlik, akkor valami újat keresel, így 
 
 *Vakfoltok.* Az elköteleződés nehézsége, a kitartás hiánya, és az, hogy a közeli emberek biztonságigényét lekicsinyled.
 
-[kutatás] Petrov és munkatársai többszintű metaanalízise (34 vizsgálat) szerint a Dark Triad vonások az önérvényesítéssel és a nyitottsággal pozitívan, az önmeghaladással és a megőrzéssel negatívan függtek össze. Ez nem azt jelenti, hogy a nyitottság sötét vonás, csak azt, hogy az összefüggések az értékkörön elhelyezhetők.
-
 ## Megkülönböztetés
 
-**Önirányítás.** Az egyik rész, ez a dimenzió tágabb nála: az izgalmat és az élvezetet is magában foglalja.
+**Önirányítás.** A nyitottság egyik része; a dimenzió tágabb nála, mert az izgalmat és az élvezetet is magában foglalja.
 
 **Big Five nyitottság.** A vonás a gondolkodás módja, az érték azt mutatja, mi számít neked.
 
 **Hedonizmus.** Aki szabad akar lenni, nem biztos, hogy élvezetet is hajszol, és fordítva.
+
+**Ingerkeresés és impulzivitás.** Az ingerkeresés itt érték: mit tartasz fontosnak. Az impulzivitás viselkedés: hogyan reagálsz sürgetés alatt (lásd asrs.hyper, smi.impulsive). Lehetsz kalandvágyó érték szerint, mégis megfontoltan döntő, és fordítva.
 
 **Eredmény és jellem.** A magas szám nem felelőtlenség, az alacsony nem merevség.
 
@@ -109,9 +111,9 @@ Az egyik kör: az újdonság izgalma elmúlik, akkor valami újat keresel, így 
 
 Az eredmény a hat tétel átlaga, csökkentve a saját összátlagoddal; a sávhatárok nem irodalmi értékek, az oldal húzta meg őket.
 
-**Alacsony (−0,5 alatt).** A változásra való nyitottság az értékeid hátsó felében áll, ezért valószínűleg a megszokott, kiszámítható dolgok adnak biztonságot. Ez lehet tudatos, de jelezhet félelmet is.
+**Alacsony (−0,5 alatt).** A változásra való nyitottság az értékeid hátsó felében áll, ezért lehet, hogy a megszokott, kiszámítható dolgok állnak előrébb, vagy egyszerűen más értékek (például a biztonság vagy az önmeghaladás) fontosabbak neked. A szám a saját átlagodhoz mért sorrendet mutat, nem azt, mennyire vagy nyitott.
 
-**Közepes (−0,5 és +0,5 között).** Sem az újdonság, sem a megszokás nem nyomul erősebben: az éppen adott helyzet dönt.
+**Közepes (−0,5 és +0,5 között).** Egyik oldal sem áll élen: az éppen adott helyzet dönt.
 
 **Magas (+0,5 fölött).** A nyitottság az értékeid elején áll. Érdemes megnézni, mit tartasz meg bármi mellett, hogy a kíváncsiság ne váljon meneküléssé.
 
@@ -119,7 +121,7 @@ Egyik besorolás sem értékítélet; a terveidhez mért illeszkedés számít.
 
 ## Esetek
 
-Panna, Kálmán és Éva kitalált figurák; a nyitottság három különböző megjelenését mutatják.
+Panna, Kálmán, Éva és Anita kitalált figurák; a nyitottság négy különböző megjelenését mutatják.
 
 ### Panna, 26 éves, grafikus
 
@@ -175,7 +177,22 @@ Mit érdemes megfigyelni? A nyitottság nem lázadás, hanem hely.
 
 [kérdés] Mekkora helyet adsz magadnak az újnak?
 
-**Közös szál.** Panna elmélyült, Kálmán megnevezte a félelmét, Éva helyet kért. Egyikük sem a nyitottságot adta fel.
+### Anita, 21 éves, egyetemista
+
+Anita külföldi ösztöndíjra jelentkezne, a szülei viszont azt szeretnék, hogy otthon maradjon, és a családi vállalkozásban segítsen. Úgy érzi, vagy a saját útját választja, vagy a családját.
+
+[példa] Anitánál a nyitottság és a hagyomány két világ között feszül, és mindkettő a sajátja.
+
+> „Nem elmenni akarok tőlük, hanem megtudni, ki vagyok.”
+> „Ezt el tudod mondani nekik így is?”
+
+Anita leírja a szüleinek, miért fontos neki az ösztöndíj, és mit tart meg a családi hagyományokból.
+
+Mit érdemes megfigyelni? A kérdés nem az, hogy az új vagy a régi győz, hanem hogy mi fér el mindkettőből.
+
+[kérdés] Mit vinnél magaddal az új helyzetbe a régiből?
+
+**Közös szál.** Panna elmélyült, Kálmán megnevezte a félelmét, Éva helyet kért, Anita nem választott a két oldal között. Egyikük sem a nyitottságot adta fel.
 
 ## Kommunikációs példák
 
@@ -227,6 +244,6 @@ A változás vágya önmagában rendben van. Ha viszont hónapok óta háborog b
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Források: Boer és Fischer 2013; Parks-Leduc és mtsai 2015; Bardi és mtsai 2014; Bojanowska és mtsai 2021; Petrov és mtsai 2026; háttérként Schwartz és mtsai 2012.
+[kutatás] Források: Boer és Fischer 2013; Parks-Leduc és mtsai 2015; Bardi és mtsai 2014; Bojanowska és mtsai 2021; háttérként Schwartz és mtsai 2012.
 
-Összefoglalva: hat átültetett tétel átlagára épül, magyar hitelesítést nem találtam, szakember a szöveget nem nézte át. Hajlamot mutat, nem jellemet, és a következő lépéseidet nem írja elő.
+Hat átültetett tétel átlagára épül, magyar hitelesítés nem ismert, szakember a szöveget nem nézte át. Hajlamot mutat, nem jellemet, és a következő lépéseidet nem írja elő.

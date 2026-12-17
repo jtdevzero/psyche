@@ -5,7 +5,7 @@ instrument: gott
 tier: B
 status: mintafejezet
 review: nincs
-sources: [driver2004, gottman1992, carrere1999, gottman1999, gable2006]
+sources: [driver2004, gable2006]
 related: [gott.repair, gott.maps, gott.fond, gott.crit, gott.cont, ecr.avd, kotodes.avo, ders.aware]
 updated: 2026-12-15
 ---
@@ -24,13 +24,15 @@ updated: 2026-12-15
 
 Öt tételt kapsz, mindegyikre 1-től 5-ig felelsz, fordított közöttük nincs. Az első kettő a te figyelmedről szól: reagálsz-e a párod kis jelzéseire (megjegyzés, kérdés, érintés), és észreveszed-e a hétköznapi kapcsolatteremtési kísérleteit. A harmadik azt kérdezi, érzed-e, hogy ő feléd fordul, amikor megszólítod. A negyedik a különleges alkalom nélküli közös időről szól, az ötödik arról, hogy félreteszed-e a telefonodat, amikor beszél hozzád. Az öt válasz átlaga adja a pontszámot.
 
-Abból nem látszik, mit él át ugyanebből a párod, mennyit nyom a latban a helyzetetek (gyerek, műszak, távolság), és mit jelent nálatok a „fordulás”. Van, akinek a kérdés, másnak az érintés vagy a közös hallgatás az. A tételek Gottman kapcsolati házának elemeit követik, de helyben, saját szerkesztésben készültek, nem az eredeti, jogvédett kérdőívről van szó; magyar validációról nem tudok. Egy kitöltésből azt sem lehet megmondani, jó vagy rossz-e a kapcsolatotok.
+Abból nem látszik, mit él át ugyanebből a párod, mennyit nyom a latban a helyzetetek (gyerek, műszak, távolság), és mit jelent nálatok a „fordulás”. Van, akinek a kérdés, másnak az érintés vagy a közös hallgatás az. A tételek Gottman kapcsolati házának elemeit követik, de helyben, saját szerkesztésben készültek, nem az eredeti, jogvédett kérdőívről van szó; magyar validáció nem ismert. Egy kitöltésből azt sem lehet megmondani, jó vagy rossz-e a kapcsolatotok.
 
 ## Hogyan működik {d}
 
 [modell] A gondolat egyszerű: a kapcsolat hétköznapi pillanatokban kap vagy veszít bizalmat. Egy megszólításra lehet felé fordulni (figyelek, válaszolok), elfordulni (nem veszem észre) vagy ellene fordulni (leintem). A felé fordulás kis tétje miatt könnyű, a hiánya pedig lassan, szinte észrevétlenül gyűlik.
 
-[kutatás] Driver és Gottman 49 friss házaspárt figyelt meg tíz perces vacsoraidőben, majd tizenöt perces konfliktusbeszélgetésben. Úgy találták, hogy ahol a hétköznapi percekben több volt a játékosság és a lelkesedés, ott a vita közben is több volt a humor és a szeretet; a modell a hétköznapoktól a vita felé mutató iránnyal volt erősebb. Megfigyeléses munkáról van szó, az ok-okozati irányt a szerzők sem tekintik bizonyítottnak.
+[példa] A fehér rigós mondatra háromféle válasz jöhet. Felé fordulás: „Tényleg? Hol láttad?” Elfordulás: „Aha”, és közben tovább görgetsz. Ellene fordulás: „Most tényleg ezzel zaklatsz?” Megszólítás nem csak mondat lehet: egy sóhaj, egy megmutatott kép, egy tekintet is az. A felé fordulás nem hosszú beszélgetés: elég egy szemkontaktus és egy „mesélj”.
+
+[kutatás] Driver és Gottman 49 friss házaspárt figyelt meg tíz perces vacsoraidőben, majd tizenöt perces konfliktusbeszélgetésben. A vitát a Specifikus Affektus Kódrendszerrel kódolták, a vacsoraidőre pedig új megfigyelési rendszert dolgoztak ki. Úgy találták, hogy ahol a hétköznapi percekben több volt a játékosság és a lelkesedés, ott a vita közben is több volt a humor és a szeretet; az útmodell erősebb volt, amikor az irány a hétköznapoktól a vita felé mutatott. Megfigyeléses munkáról van szó, az ok-okozati irányt a szerzők sem tekintik bizonyítottnak.
 
 [magyarázat] Vagyis a vitában használható kedvesség nem a vita pillanatában születik, hanem a megelőző hétköznapokban épül. A találat korreláció, nem recept, és friss házasokra vonatkozik.
 
@@ -40,9 +42,9 @@ Hogy miért fordulsz inkább oda vagy el, azt a kitöltött számokból nem tudh
 
 [modell] Az egyik a megszokott minta: ha a családodban a figyelem egymásra természetes volt, könnyebb észrevenni a jelzéseket; ha mindenki a saját dolgát végezte, a megszólítás gyakran válasz nélkül maradt. A második a terhelés: kimerültség, szorongás vagy túlórák mellett kevés kapacitás marad a másikra. A harmadik a kötődési stílus: aki sérülésektől tart, óvatosan fordul közel, aki elkerülő mintához szokott, könnyen „elfoglalt” marad (erről ecr.avd és kotodes.avo szól). Végül a kapcsolat története: sok elutasított kísérlet után az ember már nem is kezdeményez.
 
-[kutatás] Gable és munkatársai a pozitív események megosztására adott támogató reakciókat vizsgálták párokban, ez a téma a felé fordulással rokon; eredményeiket itt nem idézem, mert az absztraktjukat nem néztem át.
+[kutatás] Gable és munkatársai 79 randevúzó párt figyeltek meg: a felek felváltva meséltek jó és rossz eseményekről, a hallgató reakcióit megfigyelők kódolták. Két hónappal később a jó hírekre adott reakciók szorosabban függtek össze a kapcsolat jólétével és a szakítással, mint a rossz hírekre adottak (Gable és mtsai, 2006).
 
-[magyarázat] Ezek mind lehetséges útvonalak; a skála egyiket sem bizonyítja.
+[magyarázat] A felé fordulás tehát nem csak a bajban számít, hanem az örömben is: az, hogyan válaszolsz, amikor a párod valami jót mesél. Randevúzó párokról szóló kutatás ez, nem erről a kérdőívről. Az útvonalak mind lehetségesek; a skála egyiket sem bizonyítja.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -62,7 +64,9 @@ Az utolsó mondat tűnik a legártatlanabbnak: egyetlen kis jelzés valóban nem
 
 ## Aktiváló helyzetek és fenntartó körök
 
-Elfordulást válthat ki a munkahelyi hajsza, az esti képernyő, a gyerekek lefektetése utáni kimerültség, egy nemrég volt vita, vagy az, hogy valamelyikőtök éppen sértett. Fenntartó kör: ha nem válaszolsz, a párod kevesebbet kezdeményez; kevesebb jelzést látsz, ezért úgy érzed, nincs is mire válaszolnod. A másik kör a telefon: a gyors, jutalmazó figyelem leköt, a beszélgetés lassabb, így egyre kevésbé nyerő.
+Elfordulást válthat ki a munkahelyi hajsza, az esti képernyő, a gyerekek lefektetése utáni kimerültség, egy nemrég volt vita, vagy az, hogy valamelyikőtök éppen sértett. Fenntartó kör: ha nem válaszolsz, a párod kevesebbet kezdeményez; kevesebb jelzést látsz, ezért úgy érzed, nincs is mire válaszolnod. 
+
+[magyarázat] A másik kör a telefon: a gyors, jutalmazó figyelem könnyen leköthet, a beszélgetés lassabb, így egyre kevésbé tűnhet vonzónak.
 
 ## Életterületek
 
@@ -74,13 +78,15 @@ Elfordulást válthat ki a munkahelyi hajsza, az esti képernyő, a gyerekek lef
 
 **Barátság.** Ugyanez a minta barátoknál is működik, bár ott a skála nem kérdez rá.
 
+**Más párformák és élethelyzetek.** A megszólítás-példák bármilyen párkapcsolatra igazak lehetnek: azonos nemű és különnemű párra, együtt élőkre és külön élőkre. Egyedülálló szülőként, hosszú betegség vagy gyászidőszak alatt a „pár” lehet a gyerek, a gondozó vagy a legközelebbi barát is; a fordulás ilyenkor a rendelkezésre álló kis pillanatokról szól, nem a közös estékről.
+
 ## Erősségek és vakfoltok
 
 *Magasabb fordulás erősségei.* Figyelmesség, melegség, rugalmas jelenlét, a kis dolgok értékelése.
 
 *Magasabb fordulás vakfoltjai.* Ha minden jelzésre reagálsz, kimerülhetsz, és elfelejtheted, hogy neked is vannak jelzéseid; a másik jelzéseinek túlértelmezése is előfordulhat.
 
-*Alacsonyabb fordulás erősségei.* Függetlenség, nyugalom, kevesebb kényszeres reagálás.
+*Alacsonyabb fordulás erősségei.* Függetlenség, nyugalom; nem szalad minden jelzésre.
 
 *Alacsonyabb fordulás vakfoltjai.* Észrevétlen eltávolodás, a másik magányának elmulasztása, ismétlődő elutasítás.
 
@@ -100,7 +106,7 @@ A három tartományt az oldal jelölte ki; kutatási vágópontra nem támaszkod
 
 **Alacsonyabb pontszám (1,0–2,4).** Most kevés kis jelzésre reagálsz, vagy kevésnek érzed a viszonzást. Ennek oka lehet kimerültség, távolság vagy ismétlődő elutasítás.
 
-**Középső sáv (2,5–3,9).** Vegyes a kép: bizonyos napokon jelen vagy, máskor nem. A legtöbb kapcsolat többnyire itt jár.
+**Középső sáv (2,5–3,9).** Vegyes a kép: bizonyos napokon jelen vagy, máskor nem. Normaadat nincs, ezért azt nem tudjuk, hány kapcsolat van itt.
 
 **Magasabb pontszám (4,0–5,0).** Odafigyelőnek tartod magad, és úgy érzed, jön válasz is. A párod képe ettől még eltérhet, ezért kérdezd meg.
 
@@ -112,7 +118,7 @@ Mindhárom szereplő kitalált, a szemléltetésért kerültek ide; nálad másk
 
 ### Réka, 34 éves, ápoló
 
-Éjszakás műszak után Réka alig hall bármit. A párja, Bence mesél neki a napjáról, ő fáradtan bólogat.
+Éjszakás műszak után Réka alig fog fel bármit. A párja, Bence mesél neki a napjáról, ő fáradtan bólogat.
 
 > „Hallod, amit mondok?”
 > „Bocs, most csak a fejem zúg. Később szívesen meghallgatlak.”
@@ -177,7 +183,7 @@ Tedd félre a telefont, kérdezz egy nyitott kérdést, és csak hallgasd a vál
 
 Naponta egyszer te is küldj egy apró jelzést: kérdést, érintést, megjegyzést.
 
-*Vigyázz:* ne várj azonnali viszonzást; a mintát néhány hét alatt lehet látni.
+*Vigyázz:* ne várj azonnali viszonzást; a mintát néhány hét alatt lehet látni. Ha a párod hetekig semmire sem reagál, ne a gyakorlat folytatása legyen a válasz, hanem egy őszinte beszélgetés vagy párterápia.
 
 ### 4. Közös megbeszélés
 
@@ -189,10 +195,10 @@ Mondjátok el egymásnak, melyik gesztus számít nektek a legtöbbet.
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a kapcsolatban tartanod kell valakitől, ha megfenyegetnek, megaláznak, ellenőriznek vagy bántanak, az nem a fordulás hiányából ered, és gyakorlatokkal sem javítható. Beszélj meg valakivel, akiben megbízol, vagy keress szakembert; a Lelki Elsősegély (116-123) is hívható, közvetlen veszélyben pedig a 112. A tartós magány, a lehangoltság vagy a kapcsolatban kialakult kilátástalanság is jó ok pszichológus vagy párterapeuta felkeresésére.
+Ha a kapcsolatban tartanod kell valakitől, ha megfenyegetnek, megaláznak, ellenőriznek vagy bántanak, az nem a fordulás hiányából ered, és gyakorlatokkal sem javítható. Beszélj meg valakivel, akiben megbízol, vagy keress szakembert; a Lelki Elsősegély (116-123) is hívható, közvetlen veszélyben pedig a 112. A bántalmazással foglalkozó segélyvonalak és áldozatsegítő szolgálatok külön is segítenek, az elérhetőségüket az országos szolgálat hivatalos oldalán nézd meg. A tartós magány, a lehangoltság vagy a kapcsolatban kialakult kilátástalanság is jó ok pszichológus vagy párterapeuta felkeresésére.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Hivatkozott munkák: Driver és Gottman 2004 (a hétköznapok és a vita viszonya), Gottman és Levenson 1992, Carrère és Gottman 1999, Gottman és Levenson 1999, továbbá Gable és mtsai 2006 (támogató reakció a jó hírekre). Utóbbit pusztán a téma közelsége miatt említem; az absztraktot nem néztem át.
+[kutatás] Hivatkozott munkák: Driver és Gottman 2004 (a hétköznapok és a vita viszonya), továbbá Gable és mtsai 2006 (támogató reakció a jó hírekre).
 
 A vizsgálatok többnyire laborban megfigyelt friss házaspárokról szólnak, tehát párokról és nem egyénekről, és statisztikai összefüggéseket írnak le. Egy pontszám alapján nem látható előre, mi lesz a kapcsolatoddal. A kérdőívet helyben szerkesztettük, rövid és nem validált, külső lektor nem olvasta, és nem alkalmas sem pár-, sem lélektani diagnózisra.

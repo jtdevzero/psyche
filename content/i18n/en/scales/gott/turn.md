@@ -23,7 +23,9 @@ It does not show what your partner experiences of the same things, how much your
 
 [modell] The idea is simple: a relationship gains or loses trust in everyday moments. You can turn toward a bid (I'm paying attention, I answer), turn away (I don't notice), or turn against (I shut it down). Turning toward is easy because the stakes are small, and its absence builds up slowly, almost unnoticed.
 
-[kutatás] Driver and Gottman observed 49 newlywed couples during ten minutes of dinner time and then during a fifteen-minute conflict conversation. They found that where there was more playfulness and enthusiasm in everyday minutes, there was also more humor and affection during the argument; the model was stronger with the direction pointing from everyday life toward the argument. This is observational work, and the authors themselves do not consider the causal direction proven.
+[példa] There are three possible answers to the white-thrush sentence. Turning toward: “Really? Where did you see it?” Turning away: “Uh-huh,” while you keep scrolling. Turning against: “Are you seriously bothering me with this?” A bid can be more than a sentence: a sigh, a shared picture or a glance counts too. Turning toward is not a long conversation: eye contact and a “tell me” are enough.
+
+[kutatás] Driver and Gottman observed 49 newlywed couples during ten minutes of dinner time and then during a fifteen-minute conflict conversation. The conflict was coded with the Specific Affect Coding System, and a new observational system was developed for dinner time. They found that where there was more playfulness and enthusiasm in everyday minutes, there was also more humor and affection during the argument; the path model was stronger when the direction pointed from everyday life toward the argument. This is observational work, and the authors themselves do not consider the causal direction proven.
 
 [magyarázat] That is, the kindness you can use in an argument is not born in the moment of the argument but is built in the everyday life before it. The finding is a correlation, not a recipe, and it applies to newlyweds.
 
@@ -33,9 +35,9 @@ Why you tend to turn toward or away is something you cannot learn from the numbe
 
 [modell] One is the familiar pattern: if attention to one another was natural in your family, it is easier to notice the signals; if everyone went about their own business, a call often went without an answer. The second is load: with exhaustion, anxiety, or overtime, little capacity is left for the other person. The third is attachment style: someone who fears getting hurt comes close cautiously, and someone used to an avoidant pattern easily stays "busy" (this is covered by ecr.avd and kotodes.avo). Finally, the history of the relationship: after many rejected attempts, a person no longer even initiates.
 
-[kutatás] Gable and colleagues studied supportive reactions to the sharing of positive events in couples, a topic related to turning toward; I do not cite their results here, because I have not reviewed their abstract.
+[kutatás] Gable and colleagues observed 79 dating couples: the partners took turns telling about good and bad events, and observers coded the listener's reactions. Two months later, reactions to good news were more closely related to relationship well-being and break-up than reactions to bad news (Gable et al., 2006).
 
-[magyarázat] These are all possible pathways; the scale proves none of them.
+[magyarázat] So turning toward matters not only in trouble but also in joy: how you respond when your partner tells you something good. This is research on dating couples, not about this questionnaire. All of these pathways are possible; the scale proves none of them.
 
 ## Unmet needs and inner conflict
 
@@ -55,7 +57,9 @@ The last sentence seems the most innocent: a single small signal really doesn't 
 
 ## Triggering situations and maintaining cycles
 
-Turning away can be set off by the rush at work, the evening screen, the exhaustion after putting the children to bed, a recent argument, or one of you being offended at the moment. A maintaining cycle: if you don't respond, your partner initiates less; you see fewer signals, so you feel there is nothing to respond to anyway. The other cycle is the phone: fast, rewarding attention grabs you, conversation is slower, so it wins less and less.
+Turning away can be set off by the rush at work, the evening screen, the exhaustion after putting the children to bed, a recent argument, or one of you being offended at the moment. A maintaining cycle: if you don't respond, your partner initiates less; you see fewer signals, so you feel there is nothing to respond to anyway.
+
+[magyarázat] The other cycle is the phone: fast, rewarding attention can easily grab you, conversation is slower, so it may seem less and less attractive.
 
 ## Life areas
 
@@ -66,6 +70,8 @@ Turning away can be set off by the rush at work, the evening screen, the exhaust
 **Long-distance relationship.** There the signals appear in messages and calls, and a delay can be a signal, too.
 
 **Friendship.** The same pattern works with friends, although the scale does not ask about it there.
+
+**Other forms of partnership and life situations.** The examples of bids can apply to any couple: same-sex or different-sex, living together or apart. As a single parent, or during a long illness or a period of grief, the “partner” may be the child, the caregiver or the closest friend; turning toward then means the small moments available, not shared evenings.
 
 ## Strengths and blind spots
 
@@ -182,10 +188,11 @@ Tell each other which gesture matters most to you.
 
 ## When is it worth seeking help?
 
-If you have to be afraid of someone in the relationship, if you are threatened, humiliated, controlled, or hurt, that does not come from a lack of turning toward and cannot be improved with exercises. Talk to someone you trust or look for a professional; the Emotional First Aid line on 116-123 (Hungary) can also be called, and in immediate danger, 112. Lasting loneliness, low mood, or a sense of hopelessness that has developed in the relationship are also good reasons to see a psychologist or couples therapist. If you are outside Hungary, call your local emergency number (112 in the EU).
+If you have to be afraid of someone in the relationship, if you are threatened, humiliated, controlled, or hurt, that does not come from a lack of turning toward and cannot be improved with exercises. Talk to someone you trust or look for a professional; the Emotional First Aid line on 116-123 (Hungary) can also be called, and in immediate danger, 112. Helplines and victim-support services that deal with abuse can also help; look up their contact details on the official national service's website. Lasting loneliness, low mood, or a sense of hopelessness that has developed in the relationship are also good reasons to see a psychologist or couples therapist. If you are outside Hungary, call your local emergency number (112 in the EU).
 
 ## Literature and limits {d}
 
-[kutatás] Works cited: Driver and Gottman 2004 (the relationship between everyday life and the argument), Gottman and Levenson 1992, Carrère and Gottman 1999, Gottman and Levenson 1999, and also Gable et al. 2006 (supportive response to good news). I mention the latter purely because of the closeness of the topic; I have not reviewed the abstract.
+[kutatás] Works cited: Driver and Gottman 2004 (the relationship between everyday life and the argument), and Gable et al. 2006 (supportive response to good news).
 
 The studies mostly concern newlywed couples observed in the lab, so they are about couples and not individuals, and they describe statistical associations. A single score cannot predict what will become of your relationship. The questionnaire was put together locally, it is short and not validated, no external reviewer has read it, and it is not suitable for couples or psychological diagnosis.
+
