@@ -17,7 +17,9 @@ The number is not a diagnosis, it says nothing about your masculinity, and it do
 
 SIS1 consists of fifteen statements on a four-point scale (1 "strongly disagree", 4 "strongly agree"), with no reverse-scored items. Some of the items put the fear of failure into words ("if I'm afraid I won't be good enough"), others touch on attention and being judged ("if I notice that I'm being watched"), and also on factors such as tiredness, stress or the partner's dissatisfaction. The average falls between 1 and 4.
 
-This subscale comes from a development effort in 2002: the research group analysed three samples of men (about 1,180 people in total) and obtained three units from the responses, among them the inhibition arising from fear of failure, which we know as SIS1. What you are reading here is a home-made translation: not a single item of it has been compared with the English, and there is no Hungarian study of it. The result measures the fear of failure, not actual bodily functioning.
+This subscale originates from a development in 2002: the research group analyzed three male samples (408, 459 and 313 men) and obtained three units from the answers, among them the inhibition arising from fear of failure, known as SIS1. What you read here is a home-made translation: not one of its items has been compared with the English, and there is no Hungarian study on it. I could not reconcile the number of items with the published scale: here there are 15 items per subscale, 45 in total, and the per-subscale item counts in the publications may differ. The result measures fear of failure, not actual bodily functioning.
+
+The scale is a male version. Versions written for female readers and readers of other genders exist separately; the app does not include them, and I could not check their details here. If the items refer to erection and do not apply to you, do not project the result onto yourself: use the questions in the Exercises and a conversation instead.
 
 [kutatás] In the Polish adaptation, 32 of the original 45 items made up the best-fitting version. Nowosielski and colleagues found in 498 men that SIS1 was associated only slightly with age, but moderately with general behavioural inhibition.
 
@@ -29,7 +31,7 @@ This subscale comes from a development effort in 2002: the research group analys
 
 Barlow's classic paper highlights the role of anxiety and distraction of attention (cognitive interference) behind sexual difficulties. The loop is simple: the fear of failure moves attention away from the stimuli and toward the "examinee" self, toward checking your own bodily reaction; this impairs the bodily response, and that confirms the fear on the next occasion.
 
-[kutatás] In the laboratory experiment in which 40 men watched erotic films under different task loads, no difference in response appeared between the high and the low SIS1 group (Janssen and colleagues 2002b). Louizos and colleagues found, among men treated for psychogenic erectile dysfunction, higher SIS1 and lower SES in the more severely affected group, but the scales barely predicted individual outcomes.
+[modell] According to the cognitive interference model (Barlow, 1986; I verified only its title, so I do not attribute its details to it), anxiety shifts attention from the stimuli to the "examinee" self, to checking your own bodily reaction. The cycle is simple: fear of failure worsens the bodily response, and this confirms the fear the next time.
 
 [magyarázat] These patterns suggest that performance anxiety is often present alongside difficulties, but the scale score does not tell what will happen, and a laboratory situation is not the same as real togetherness either.
 
@@ -64,19 +66,19 @@ The last thought brings immediate relief, and that is exactly why it persists. M
 
 SIS1 typically steps forward with a new partner, after a longer break, alongside the memory of an earlier failure, when tired, with alcohol, or when you sense your partner's dissatisfaction.
 
-[modell] The maintaining cycle has three steps. First comes anticipatory worry ("and what if it doesn't work?"). Then the observer stance: attention narrows to your own bodily reaction. Finally the consequence: if the body really does respond more slowly, it "confirms" the fear, and the next occasion becomes even tenser. In most situations this cycle can be interrupted if attention returns from your own performance to the sensations and to your partner.
+[modell] The maintaining cycle has three steps. First comes anticipatory worry ("and what if it doesn't work?"). Then the observer stance: attention narrows to your own bodily reaction. Finally the consequence: if the body really does respond more slowly, it "confirms" the fear, and the next occasion becomes even tenser. For many people this cycle can ease if attention returns from your own performance to the sensations and to your partner.
 
-According to Bancroft and Janssen's theoretical prediction, individuals with high SIS1 respond more to medication, and those with high SIS2 to psychological treatment. This is a theory, not a proven guideline; an individual plan is a matter for the doctor and the therapist.
+[modell] According to the theoretical prediction of Bancroft and Janssen (2000), people with high SIS1 would respond more to pharmacological treatment, and people with high SIS2 more to psychological treatment. This is theory, not a proven guideline; the individual plan belongs to the doctor and the therapist, and you should never stop or start a medicine on your own.
 
 ## Areas of life
 
-**Relationship.** The partner's reaction is key. An understanding response reduces tension, a hurt or critical one increases it. Often it is the unspoken that keeps the cycle going.
+**Relationship.** The partner's reaction is key. An understanding response reduces tension, a hurt or critical one increases it. Often it is the unspoken that keeps the cycle going. It is also worth looking from your partner's side: they may easily read withdrawal as personal rejection. A sentence without blame can help: "This is not about you, I am nervous, and it would feel good to go slowly."
 
 **New relationship.** An unfamiliar partner and the pressure of the "first time" sharpen performance fear.
 
 **Work and stress.** Exhaustion and rush reduce your reserves, and inhibition steps in more easily.
 
-**Physical health and habits.** Alcohol, sleep, smoking, medication and illnesses also have an effect. If the difficulty is persistently present, a medical examination is needed, because the cause may not be purely psychological.
+**Physical health and habits.** Alcohol, sleep, smoking, medication and illnesses also have an effect. If the difficulty is persistently present, a medical examination is needed, because the cause may not be purely psychological. Medical examination may also be justified by cardiovascular or metabolic disease, hormonal causes, lack of sleep, regular heavy alcohol use and the side effects of some medicines. Do not stop a medicine on your own: talk to your doctor about side effects.
 
 ## Strengths and blind spots
 
@@ -102,13 +104,13 @@ The three ranges are only a reading aid for the interface and are calculated fro
 
 **Medium average.** In a given situation, for example with a new partner, when tired or under tension, it comes up, but it doesn't determine everything. It is the most common range, and entirely natural.
 
-**Higher average.** The "what if it doesn't work" thought often puts the brakes on. This is not a matter of willpower and not a lack of masculinity, but a sensitive tendency that can be managed well with practice, more open conversation and, if needed, a professional's help. If the worry lasts a long time and leads to avoidance, it is worth turning to a professional.
+**Higher average.** The "what if it doesn't work" thought often puts the brakes on. This is not a matter of willpower and not a lack of masculinity, but a sensitive tendency that for many people can be eased with practice, more open conversation and, if needed, a professional's help. If the worry lasts a long time and leads to avoidance, it is worth turning to a professional.
 
 Look at it together with your SES and SIS2 values too: a lower SES can accompany a higher SIS1, which means a different starting point than a high SIS1 with a strong tendency toward arousal.
 
 ## The three scales together (SES, SIS1, SIS2)
 
-The questionnaire gives three separate values. SES describes how easily you get going, SIS1 the braking that comes from fear of failure, SIS2 the withdrawal from external risks. They cannot be added up into one number: what SIS1 means also depends on how strong your tendency to get started is and how sensitively you react to external circumstances.
+The questionnaire gives three separate values. SES describes how easily you get going, SIS1 the braking that comes from fear of failure, SIS2 the withdrawal from external risks. They cannot be added up into one number: what SIS1 means also depends on how strong your tendency to get started is and how sensitively you react to external circumstances. Some cautious readings: with high SES and low SIS1, arousal comes easily and the brake is rare; with high SES and high SIS1 the desire is strong but so is the fear of failure, which can create tension; with low SES and high SIS1 arousal is harder too and the fear is strong, and here slow, pressure-free closeness helps most. These are descriptive examples, not prognoses.
 
 ## Cases
 
@@ -116,7 +118,7 @@ Bence, Gábor and Zoltán are made-up characters and say nothing about real peop
 
 ### Bence, 24, university student
 
-Since a failed first time, Bence has been afraid it will be repeated. With a new girl he is anxious even before they get together, and he would rather invent an excuse.
+Since an unsuccessful first time, Bence has feared it will be repeated. With a new partner he is anxious even before being together and would rather make up an excuse.
 
 [példa] In Bence's case performance fear and avoidance keep the cycle going. Remembering the first time raised his expectations.
 
@@ -124,7 +126,7 @@ Since a failed first time, Bence has been afraid it will be repeated. With a new
 > "That we'd have a good time."
 > "Tell her that you're nervous."
 
-The next time, Bence honestly says he is nervous. The girl reassures him, and they go more slowly.
+Next time Bence honestly says that he is nervous. His partner reassures him, and they go more slowly.
 
 What do we see here? Honesty took a burden off his shoulders, and the slower pace gave room.
 
@@ -132,14 +134,14 @@ What do we see here? Honesty took a burden off his shoulders, and the slower pac
 
 ### Gábor, 39, sales manager
 
-In a stressful period, Gábor initiates less and less often. He feels that his wife is disappointed. The man stays silent, and the tension grows.
+In a stressful period Gábor initiates less and less often. He feels his partner is disappointed. Gábor stays silent, and the tension grows.
 
 [példa] In Gábor's case, work exhaustion and the performance thought are linked. Avoidance also increases the distance in the relationship.
 
 > "It's not your fault, I'm having a hard time."
 > "I'd like you not to have to prove anything, just for us to be together."
 
-Gábor and his wife agree that for a week there will be no "goal," only closeness. Meanwhile Gábor also goes to his family doctor for a general check-up.
+Gábor and his partner agree that for a week there is no "goal", only closeness. Meanwhile Gábor also goes to the family doctor for a general check-up.
 
 What do we see here? The easing of performance pressure and the physical check-up helped together.
 
@@ -154,7 +156,7 @@ In recent years Zoltán has been responding more slowly. He is ashamed, doesn't 
 > "It's bothered me for a long time, but I never dared bring it up."
 > "Many people come with this, and there is something that can be done."
 
-The doctor examines him and also recommends a sex therapist. Zoltán goes to the first session together with his wife.
+The doctor examines him and, if needed, also recommends a specialist. Zoltán goes to the first appointment together with his partner.
 
 What do we see here? Even the first conversation reduced the loneliness.
 

@@ -15,7 +15,7 @@ title: Liebeslandkarte (Gottman-Landkarte, Kenntnis der inneren Welt deines Part
 
 ## Was die Skala misst und was nicht {d}
 
-Die fünf Items fragen nach drei Dingen: wie gut du die aktuellen Stressquellen und das soziale Umfeld deines Partners oder deiner Partnerin kennst (die engsten Freunde), seine oder ihre Zukunftspläne, die Gewohnheiten der Erholung, und wie sehr du nach seiner oder ihrer inneren Welt fragst. Das letzte Item ist Verhalten, die ersten vier sind Wissen; der Wert misst also gemischt, was du weißt und ob du es regelmäßig auffrischst.
+Die fünf Items fragen nach vier Dingen: wie gut du die aktuellen Stressquellen und das soziale Umfeld deines Partners oder deiner Partnerin kennst (die engsten Freunde), seine oder ihre Zukunftspläne und Träume, die Gewohnheiten der Erholung, und wie sehr du nach seiner oder ihrer inneren Welt fragst. Das letzte Item ist Verhalten, die ersten vier sind Wissen; der Wert misst also gemischt, was du weißt und ob du es regelmäßig auffrischst.
 
 Der Wert spiegelt deine Überzeugung wider. Er prüft nicht, ob deine Antworten für deinen Partner oder deine Partnerin tatsächlich zutreffen. Jemand kann zuversichtlich glauben, den anderen zu kennen, während sein Wissen veraltet ist; ein anderer bewertet bescheidener, als er tatsächlich weiß. Die Items wurden auf die Elemente des Modells hin geschrieben, dies ist kein Instrument des Gottman-Instituts, und über eine psychometrische Untersuchung unseres Satzes weiß ich nichts. Fünf Items sind eine dünne Grundlage, schon eine einzige Antwort verschiebt den Durchschnitt um einen ganzen Punkt.
 
@@ -27,7 +27,7 @@ Die Logik des Modells ist einfach: Wer die innere Welt des anderen kennt, verste
 
 Die Landkarte lässt sich auf zwei Arten erweitern. Die eine ist das direkte Nachfragen („was ist gerade das Schwerste?“), die andere die Aufmerksamkeit im Alltag: was am Telefon gesagt wurde, was auf dem Heimweg erzählt wurde. Beides braucht Zeit, und beides zeigt Neugier auf den anderen.
 
-[kutatás] In einer Längsschnittstudie aus dem Jahr 2000 erzählten 95 frisch verheiratete Paare in einem Interview von ihrer gemeinsamen Geschichte (Carrère und Kollegen). In der Analyse zeigte sich ein latenter Faktor namens „wahrgenommene eheliche Bindung“, und die Diskriminanzanalyse trennte laut Veröffentlichung am ersten Nachbeobachtungszeitpunkt mit 87,4 % Genauigkeit die Beziehungen, die bestehen blieben, von denen, die sich auflösten.
+[kutatás] In einer Längsschnittstudie aus dem Jahr 2000 erzählten 95 frisch verheiratete Paare in einem Interview von ihrer gemeinsamen Geschichte (Carrère und Kollegen). In der Analyse zeigte sich ein latenter Faktor namens „wahrgenommene eheliche Bindung“, und die Diskriminanzanalyse trennte laut Veröffentlichung am zweiten Erhebungszeitpunkt mit 87,4 % und am dritten mit 81 % Genauigkeit die Beziehungen, die bestehen blieben, von denen, die sich auflösten.
 
 [magyarázat] Das Interview hat nicht die Liebeslandkarte gemessen, sondern wie Paare über ihre gemeinsame Geschichte sprechen; der Zusammenhang ist also indirekt. Die Stichprobe bestand aus frisch verheirateten amerikanischen Paaren, das Ergebnis lässt sich nicht eins zu eins auf deine Situation übertragen.
 
@@ -64,11 +64,11 @@ Dass die Landkarte veraltet ist, zeigt sich oft nach großen Veränderungen: neu
 
 [modell] Der Kreislauf: wenig neue Fragen → wenig neue Informationen → das Bild vom Partner wird zum „alten Film“ → das Gespräch wird langweiliger → noch weniger Fragen. Im umgekehrten Kreislauf öffnet eine neue Frage eine neue Geschichte, und diese bringt weitere Fragen hervor.
 
-[kutatás] Laut Driver und Gottmans Untersuchung der Abendessenszeit von 2004 sagten alltägliche Verspieltheit und Begeisterung die positiven Merkmale des Streits voraus. Das Auffrischen der Liebeslandkarte kann in solchen alltäglichen Momenten geschehen.
+[kutatás] Laut Driver und Gottmans Untersuchung der Abendessenszeit von 2004 sagten alltägliche Verspieltheit und Begeisterung die positiven Merkmale des Streits voraus. Das Auffrischen der Liebeslandkarte kann in solchen alltäglichen Momenten geschehen. Gable und Kollegen (2006) untersuchten 79 Paare in einer Beziehung: Zwei Monate später hingen die Reaktionen auf Gespräche über positive Ereignisse enger mit dem Beziehungswohlbefinden und mit Trennungen zusammen als die Reaktionen auf negative Ereignisse. Die Anwesenheit bei guten Nachrichten kann also Teil der Landkarte sein: Du kannst nicht nur nach Sorgen, sondern auch nach Freuden fragen.
 
 ## Lebensbereiche
 
-**Partnerschaft.** Die Landkarte ist hier am unmittelbarsten: Kennst du den aktuellen Stress, die Wünsche, die jüngsten Ereignisse?
+**Partnerschaft.** Die Landkarte ist hier am unmittelbarsten: Kennst du den aktuellen Stress, die Wünsche, die jüngsten Ereignisse? „Dein Partner“ oder „deine Partnerin“ kann für jede Beziehung gelten, gleich welchen Geschlechts und welcher Form (auch gleichgeschlechtlich, nicht traditionell oder auf Distanz): Die Fragen funktionieren genauso. Bei den zitierten Studien weiß ich nicht immer, ob ihre Stichproben auch solche Paare enthielten.
 
 **Familie.** In der Zeit mit kleinen Kindern geht es in der Landkarte um die Kinder: Wann hast du zuletzt gefragt, was deinem Partner oder deiner Partnerin durch den Kopf geht?
 
@@ -78,7 +78,7 @@ Dass die Landkarte veraltet ist, zeigt sich oft nach großen Veränderungen: neu
 
 **Gesundheit.** Bei Krankheit ist das Wissen um die Ängste und Wünsche des anderen besonders wichtig.
 
-**Lange Ehe.** Laut der Forschung nannten ältere Paare in der Untersuchung von Levenson an 156 Ehen mehr Freudenquellen (Levenson und Kollegen 1993), die Landkarte kann also auch im höheren Alter reicher werden.
+**Lange Ehe.** [kutatás] In der Untersuchung von Levenson und Kollegen (1993) an 156 Ehen zeigten ältere Paare weniger Konfliktpotenzial und mehr Freudenquellen als Paare mittleren Alters. [magyarázat] Das beweist es nicht, lässt aber Raum dafür, dass die Landkarte auch im höheren Alter reicher werden kann.
 
 ## Stärken und blinde Flecken
 
@@ -88,7 +88,7 @@ Dass die Landkarte veraltet ist, zeigt sich oft nach großen Veränderungen: neu
 
 *Stärken eines niedrigen Durchschnitts.* Es gibt etwas zu entdecken, und der Neuanfang kann spannend sein. Wenn du neugierig bist, öffnet nur wenig so sehr.
 
-*Blinde Flecken eines niedrigen Durchschnitts.* Eine fehlende Landkarte bedeutet nicht, dass du den anderen nicht liebst. Wenn aber keine Seite der Beziehung Interesse zeigt, kann das mit der Zeit zum Auseinanderdriften führen.
+[magyarázat] *Blinde Flecken eines niedrigen Durchschnitts.* Eine fehlende Landkarte bedeutet nicht, dass du den anderen nicht liebst. Wenn aber keine Seite der Beziehung Interesse zeigt, kann das mit allmählichem Auseinanderdriften zusammenhängen.
 
 ## Abgrenzungen
 
@@ -102,11 +102,13 @@ Dass die Landkarte veraltet ist, zeigt sich oft nach großen Veränderungen: neu
 
 **Selbstbeschreibung und Wirklichkeit.** Wir wissen nicht, ob zuversichtliche Antworten tatsächlich zutreffen.
 
+[magyarázat] **Die fünf Items einzeln lesen.** Vier Items fragen nach Wissen, eines nach Verhalten. Ist nur das Nachfragen niedrig, kann deine Landkarte genau sein, aber das Auffrischen ist ausgeblieben: Beginne mit einer kleinen regelmäßigen Frage. Sind die Wissens-Items niedrig, das Nachfragen aber hoch, ist die Neugier da und die Information fehlt noch, was sich schnell bessern kann. Sind alle fünf niedrig, lohnt es sich, mit einem einzigen Bereich zu beginnen (zum Beispiel den Stressquellen).
+
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Die drei Bereiche des Durchschnitts (unter 2,5, zwischen 2,5 und 3,4 sowie 3,5 oder höher) haben die Entwickler aus Bequemlichkeit festgelegt; betrachte sie nicht als offizielle Werte.
 
-**Niedrig (unter 2,5).** Du hast wenig frisches Wissen über die innere Welt deines Partners oder deiner Partnerin oder fragst selten danach. Auf längere Sicht kann das zum Auseinanderdriften führen, lässt sich aber schnell verbessern.
+**Niedrig (unter 2,5).** Du hast wenig frisches Wissen über die innere Welt deines Partners oder deiner Partnerin oder fragst selten danach. [magyarázat] Das kann zur Distanz beitragen, lässt sich aber schnell verbessern.
 
 **Mittel (2,5–3,4).** Manche Bereiche kennst du, andere nicht. Sieh nach, welches Item einen niedrigeren Wert ergab, und fang dort mit dem Fragen an.
 
@@ -155,7 +157,7 @@ Marianns Mann Béla ist in den Ruhestand gegangen und hat sich verändert. Maria
 > „Was machst du in letzter Zeit gern?“
 > „Nichts. Ich habe das Gefühl, dass man mich nicht braucht.“
 
-Da versteht Mariann, dass Bélas Gefühl des Mangels tiefer ist, als sie dachte.
+Da versteht Mariann, dass Bélas Gefühl des Mangels tiefer ist, als sie dachte. Hält Bélas Niedergeschlagenheit seit Wochen an und haben sich auch seine Freude, sein Schlaf oder sein Appetit verändert, lohnt sich ein Gespräch mit einem Arzt oder einer Psychologin; und Mariann kann Unterstützung unter 116-123 suchen.
 
 Was lohnt sich zu beobachten? Der Wechsel der Lebensphase zeichnet auch die Landkarte neu.
 
@@ -207,12 +209,31 @@ Stell dir den Tag deines Partners oder deiner Partnerin vor und frag dann nach, 
 
 *Achtung:* Nimm es nicht als Beleidigung, wenn du dich geirrt hast.
 
+### 5. Landkarten-Fragen
+
+*Ziel:* offene Fragen, die sich nicht mit Ja oder Nein beantworten lassen. *Zeit:* ein bis zwei Fragen pro Gelegenheit.
+
+- Was belastet dich in letzter Zeit am meisten?
+- Auf wen zählst du, wenn du einen schweren Tag hast?
+- Was möchtest du im Leben noch ausprobieren?
+- Was war der schönste Moment der letzten Wochen?
+- Was lädt dich auf, und was laugt dich aus?
+- Welche Beziehung oder welcher Freund fehlt dir gerade?
+- Was wünschst du dir, dass ich besser an dir verstünde?
+- Wie sähe dein idealer freier Nachmittag aus?
+- Wovor hast du in Zukunft Angst, was du noch nicht gesagt hast?
+- Was würde helfen, damit diese Woche leichter wird?
+
+*Pass auf:* ein bis zwei Fragen pro Abend genügen; wenn der andere nicht antworten möchte, lass es.
+
 ## Wann lohnt es sich, Hilfe zu suchen?
 
 Wenn ihr seit Monaten wie Fremde nebeneinander lebt oder aus jeder Frage Streit wird, kann ein Paar- oder Familientherapeut helfen, wieder ins Gespräch zu kommen. Wenn das „Fragen“ in Kontrolle, Verfolgung oder Drohung abgleitet, ist das kein Interesse mehr, sondern eine Lage, die fachliche Hilfe und Hilfe für die Sicherheit verlangt. In einer emotionalen Krise kannst du die 116-123 (Lelki Elsősegély, Ungarn) anrufen, bei Lebensgefahr die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Worauf das Kapitel aufbaut: die interviewbasierte Beziehungsbindung (Carrère 2000), der Zusammenhang zwischen Abendessenszeit und Streit (Driver 2004), die Anwesenheit bei guten Nachrichten (Gable 2006), ältere Ehen (Levenson 1993) sowie die methodische Debatte über das Gottman-Modell (DeKay 2002). Eine kontrollierte Veröffentlichung, die den Begriff der Liebeslandkarte unmittelbar testet, habe ich nicht gefunden: Dieser Begriff stammt aus Gottmans klinischem Modell.
+[kutatás] Worauf das Kapitel aufbaut: die interviewbasierte Beziehungsbindung (Carrère 2000), der Zusammenhang zwischen Abendessenszeit und Streit (Driver 2004), die Anwesenheit bei guten Nachrichten (Gable 2006), ältere Ehen (Levenson 1993) sowie die explorative Analyse von Gottman und Levenson (2002), die ein Modell nachträglich (post hoc) an 14-jährige Verlaufsdaten anpasste. Eine kontrollierte Veröffentlichung, die den Begriff der Liebeslandkarte unmittelbar testet, habe ich nicht gefunden: Dieser Begriff stammt aus Gottmans klinischem Modell.
+
+[magyarázat] Die Rezeption des Gottman-Modells ist nicht einhellig. Die oben erwähnte Analyse von 2002 stützte sich laut Abstract auf die 21 Paare (von 79), die sich im Lauf der Zeit scheiden ließen, war also ein nachträgliches Modell und keine vorab festgelegte Vorhersage. Die Genauigkeit von Aussagen darüber, „wer zusammenbleibt“, ist daher nicht dieselbe wie bei einer im Voraus festgelegten Vorhersage, und die Liebeslandkarte ist ein klinischer Begriff, kein gemessenes Konstrukt.
 
 Wo das Wissen des Kapitels endet: Es sind fünf Items, ohne Messuntersuchung, und die Selbstauskunft zeigt nicht, wie genau deine Landkarte ist. Eine Diagnose gibt es nicht. Wenn es dringend ist: 112, wenn du seelischen Halt brauchst: 116-123 (Ungarn).

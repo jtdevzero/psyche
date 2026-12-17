@@ -9,7 +9,7 @@ title: Teamarbeit
 
 [modell] Das VIA-System ordnet die Teamarbeit der Tugend der Gerechtigkeit zu: Du arbeitest mit anderen zusammen, das gemeinsame Ziel ist dir wichtig, und du bleibst deiner Gruppe treu. Drei Aussagen beschreiben sie, und du antwortest jeweils von eins bis fünf. Die Summe liegt zwischen 3 und 15, und je höher sie ist, desto öfter erkennst du diese Eigenschaft an dir.
 
-[magyarázat] Die Zahl sagt nicht, ob du ein guter Teamkollege bist. Sie zeigt, wie sehr du dich in einem Muster wiederfindest, in dem man für eine Gruppe arbeitet.
+[magyarázat] Die Zahl sagt nicht, ob du ein guter Teamkollege bist. Sie zeigt, wie sehr du diese Haltung als deine empfindest.
 
 [kérdés] Für welche Gruppe würdest du am liebsten deine Freizeit hergeben, und warum gerade für diese?
 
@@ -17,17 +17,21 @@ title: Teamarbeit
 
 Die Items der VIA-Version, die in der App läuft, beschreiben Teamarbeit so: Du arbeitest gern im Team, das Ergebnis der Gruppe ist dir wichtig, und du bist loyal gegenüber den Gruppen, zu denen du gehörst. Die fünfstufigen Antworten (nein, eher nicht, manchmal, oft, sehr) ergeben zusammen den Punktwert, ein umgepoltes Item gibt es nicht.
 
+[modell] Das VIA-Rahmenwerk enthält 24 Charakterstärken und sechs Tugenden; Teamarbeit gehört zur Tugend der Gerechtigkeit. Das offizielle VIA-IS hat mehrere Items pro Stärke; dies ist die dreiteilige lokale Version der App, daher ist der Wert nicht das offizielle Ergebnis.
+
 Lass dich vom Namen nicht täuschen: Was du siehst, ist nicht das offizielle VIA-IS, sondern eine gekürzte Hausversion, und eine ungarische Validierung habe ich dafür nicht gefunden. Aus drei Items ergibt sich höchstens ein blasser Umriss.
 
 Es gibt keine Daten dazu, wie du in einer gemeinsamen Arbeit tatsächlich abschneidest, und auch nicht dazu, ob deine Gruppe deine Treue verdient. Wer auch an einem Arbeitsplatz mit schlechter Stimmung durchhält, kann genauso eine hohe Summe erreichen. Auch die Risiken, sich zu übernehmen oder in der Gruppe aufzugehen, bleiben außen vor.
 
 ## Wie es funktioniert {d}
 
-[modell] Diese Stärke besteht aus drei Schichten. Die erste ist die Freude: Es fühlt sich gut an, zusammenzuarbeiten, nicht nur ein Ergebnis zu liefern. Die zweite ist die Richtung der Aufmerksamkeit: Du wendest dich dem Ziel der Gruppe zu, nicht nur deiner eigenen Aufgabe. Die dritte ist die Loyalität, also dass du auch dann zur gemeinsamen Sache stehst, wenn nicht gerade du die anerkannte Figur bist.
+[modell] Dieses Kapitel teilt die Stärke in drei Seiten; das ist eine eigene Konstruktion, nicht die offizielle VIA-Einteilung. Die erste ist die Freude: Es fühlt sich gut an, zusammen zu arbeiten, nicht nur ein Ergebnis zu liefern. Die zweite ist die Richtung der Aufmerksamkeit: Du wendest dich dem Gruppenziel zu, nicht nur deiner eigenen Aufgabe. Die dritte ist die Loyalität, also bei der gemeinsamen Sache zu bleiben, auch wenn nicht du die anerkannte Person bist.
+
+[modell] Ein möglicher Kreislauf: Der Gedanke lautet „wenn ich es nicht übernehme, gerät das Team in Not“; das Gefühl ist Verantwortung und Anspannung; im Körper Müdigkeit, verspannte Schultern; das Verhalten ist, dass du Ja sagst; die Folge ist, dass das Team dankbar ist, die Last aber wächst und das Neinsagen beim nächsten Mal noch schwerer fällt.
 
 [kutatás] Eine Metaanalyse zum Zusammenhang von Gruppenkohäsion und Leistung (Beal et al., 2003) fand einen stärkeren Zusammenhang, wenn die Leistung als Verhalten und mit einem Effizienzmaß erfasst wurde und wenn der Arbeitsablauf die Mitglieder enger miteinander verband. Zusammengehörigkeit zählt also dort am meisten, wo die Mitglieder wirklich aufeinander angewiesen sind.
 
-[kutatás] Eine weitere Metaanalyse (Mesmer-Magnus und DeChurch, 2009; 72 Studien) zeigte, dass der Informationsaustausch die Teamleistung positiv vorhersagte. Das praktische Gesicht der Teamarbeit-Stärke ist also oft schlicht: Du sagst, was du weißt, und hörst zu, was die andere Person weiß.
+[kutatás] Nach einer weiteren Metaanalyse (Mesmer-Magnus und DeChurch, 2009; 72 Studien) sagte der Informationsaustausch die Teamleistung positiv voraus. Sein praktisches Gesicht kann eine Seite der Teamarbeit sein: Du sagst, was du weißt, und hörst zu, was der andere weiß.
 
 [magyarázat] Diese Studien handeln von Gruppen, nicht von deiner persönlichen Stärke. Sie sagen auch nicht, dass jemand mit einem hohen Wert das bessere Teammitglied wird.
 
@@ -39,7 +43,7 @@ Woher diese Eigenschaft stammt, lässt sich aus drei Aussagen nicht ablesen; meh
 
 [magyarázat] Es ist auch möglich, dass das Team für dich gerade wegen einsamer Arbeit oder vieler Enttäuschungen wichtig geworden ist. Der Punktwert entscheidet das nicht.
 
-[kutatás] Eine Metaanalyse zu Persönlichkeitsmerkmalen und Führungsrollen (Judge et al., 2002) ergab, dass Extraversion der beständigste Begleiter dafür ist, zur Führungskraft zu werden, während Verträglichkeit nur einen schwachen Zusammenhang zeigte. Das erinnert daran, dass die Freude an der Gruppenzugehörigkeit und das Führen einer Gruppe zwei verschiedene Dinge sind.
+[kutatás] Eine Metaanalyse zu Persönlichkeitsmerkmalen und Führungsrollen (Judge et al., 2002) ergab, dass Extraversion der beständigste Begleiter dafür ist, zur Führungskraft zu werden, während Verträglichkeit nur einen schwachen Zusammenhang zeigte. Das erinnert daran, dass die Freude an der Gruppenzugehörigkeit und das Führen einer Gruppe zwei verschiedene Dinge sind. Das hängt nur indirekt mit der Stärke Teamarbeit zusammen.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -71,13 +75,13 @@ Aufrechterhaltender Kreislauf: Du übernimmst mehr, das Team ist dankbar, die Da
 
 **Familie.** Auch ein Haushalt ist ein Team; die Frage ist, ob die Lasten gerecht verteilt sind oder ob du die unsichtbare Arbeit trägst.
 
-**Arbeit.** Hier ist es am leichtesten zu sehen, aber gerade hier kann der Unterschied zwischen wirklich gemeinsamen Zielen und nur formal gemeinsamen Aufgaben am größten sein.
+**Arbeit.** Hier ist es am leichtesten zu sehen, aber gerade hier kann der Unterschied zwischen wirklich gemeinsamen Zielen und nur formal gemeinsamen Aufgaben am größten sein. In Remote- und Hybridteams ist Anwesenheit weniger sichtbar, weshalb der Informationsaustausch bewusstere Arbeit verlangt; in einer ehrenamtlichen Gemeinschaft ist Loyalität oft unbezahlt, und auch Überengagement fällt dort später auf. Kulturen können sich darin unterscheiden, wie selbstverständlich es ist, das Gruppeninteresse voranzustellen; das haben wir hier nicht gemessen.
 
 ## Stärken und blinde Flecken
 
 *Stärken:* Verlässlichkeit, Engagement für ein gemeinsames Ziel, Kooperationsbereitschaft, Wertschätzung der Arbeit anderer.
 
-*Blinde Flecken:* Es fällt schwer, Nein zu sagen, Konflikte werden der Harmonie zuliebe vermieden, die Gefahr des Gruppendenkens, die eigenen Bedürfnisse treten in den Hintergrund.
+[magyarázat] *Blinde Flecken:* Schwierigkeit, Nein zu sagen, Konfliktvermeidung zugunsten der Harmonie, die Gefahr des Gruppendenkens (wenn die Einigkeit der Gruppe wichtiger wird als die Qualität der Entscheidung), Überengagement und das Zurückstellen der eigenen Bedürfnisse. Zeichen von Überengagement können sein: immer häufigere Müdigkeit, Gereiztheit, sich hinziehende Zusagen, Schlafstörungen. Dann ist das Neinsagen kein Verrat, sondern die Bedingung für dauerhafte Teilnahme.
 
 ## Abgrenzung
 
@@ -87,7 +91,7 @@ Aufrechterhaltender Kreislauf: Du übernimmst mehr, das Team ist dankbar, die Da
 
 **Anpassung.** Wenn du immer nach dem Willen der Mehrheit handelst, kann das auch einen anderen Grund haben, zum Beispiel die Angst vor Ablehnung. Die Skala trennt das nicht auf.
 
-**Soziale Isolation.** Wenn du in eine Gruppe gerätst, weil du sonst allein bleibst, ist das keine Stärke, sondern ein Bedürfnis.
+**Soziale Isolation.** Wenn du aus Einsamkeit eine Gruppe suchst, kann es eher auch um das Bedürfnis nach Verbundenheit gehen, nicht unbedingt um die Stärke Teamarbeit; das ist kein Problem, nur eine andere Frage.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
@@ -135,7 +139,7 @@ Réka erkennt, dass zum gemeinsamen Ziel auch die Qualität des Spiels gehört, 
 
 ### Kornélia, 52, Krankenhausassistentin
 
-Auf Kornélias Station gab es eine Umstrukturierung, der neue Chef lässt wenig Mitsprache zu. Kornélia ist loyal geblieben, aber erschöpft und unzufrieden.
+Auf Kornélias Station gab es eine Umstrukturierung, der neue Chef lässt wenig Mitsprache zu. Kornélia ist loyal geblieben, aber erschöpft und unzufrieden. Hält die Erschöpfung an, lohnt sich auch ein Gespräch mit einem Arzt oder einer Psychologin.
 
 [példa] Hier ist die Loyalität ein Bekenntnis zu einer Struktur, die es nicht erwidert.
 
@@ -147,6 +151,8 @@ Auf Kornélias Station gab es eine Umstrukturierung, der neue Chef lässt wenig 
 Gemeinsam mit den Kollegen schreibt Kornélia einen kurzen Vorschlag an die Leitung, sodass sich die Kraft des Teams auch auf Veränderung richtet.
 
 [kérdés] Wem gegenüber bist du wirklich loyal, und wem nur aus Gewohnheit?
+
+[példa] **Aus Sicht der Führung.** Gergely, Teamleiter, bemerkt, dass Dénes immer länger bleibt und nie etwas sagt. Er lobt die Überstunden nicht, sondern fragt: „Wie wäre es, wenn wir die nächste Aufgabe verteilen?“ Teamarbeit ist so auch für eine Führungskraft eine Aufgabe: die Lasten gerecht zu verteilen und die Loyalität nicht auszunutzen.
 
 ## Kommunikationsbeispiele
 
@@ -190,6 +196,10 @@ Sammle drei Dinge, die du weißt und dein Team noch nicht. Teile mindestens eine
 Sag einer Teamkollegin oder einem Teamkollegen, was sie oder er in die Arbeit eingebracht hat, ohne das es nicht gegangen wäre.
 
 *Pass auf:* Der Dank soll konkret sein und nicht zu einer Formel werden, die ihre Runden dreht.
+
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Dass dir das Team viel bedeutet, ist an sich kein Problem. Es lohnt sich, Hilfe zu suchen, wenn du seit Wochen wegen Überengagements erschöpft oder gereizt bist, schlecht schläfst, deine Beziehungen durch die Arbeit leiden oder du in einem verletzenden, demütigenden Team bist und nicht herauskommst. Zuerst können der Hausarzt, eine Psychologin oder der betriebsärztliche Dienst helfen, und auch ein vertrauliches Gespräch bedeutet viel. Du kannst jederzeit sprechen: 116-123 ist die Nummer des Lelki Elsősegély Telefonszolgálat (seelischer Erste-Hilfe-Telefondienst); bei unmittelbarer Gefahr rufe die 112 an.
 
 ## Literatur und Grenzen {d}
 

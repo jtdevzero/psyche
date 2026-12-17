@@ -17,7 +17,7 @@ title: Sicherheit
 
 Die beiden dazugehörigen Sätze beschreiben je einen Menschen. Der eine legt Wert darauf, in einer sicheren Umgebung zu leben, und meidet, was sie gefährden würde. Der andere erwartet vom Staat, dass er die Sicherheit der Bürger gegen jede Bedrohung garantiert. Auf einer sechsstufigen Skala gibst du die Ähnlichkeit an; das Programm setzt den Wert in Beziehung zu deinem eigenen 21-Item-Durchschnitt (null ist durchschnittliche Bedeutung, eine positive Zahl bedeutet, dass er dir wichtiger ist).
 
-Die Übersetzung der lokalen Fassung ist nicht offiziell, und eine ungarische Validierung habe ich nicht gefunden. Wichtig ist, dass das zweite Item gesellschaftlich-politischer Natur ist: Jemand kann sein eigenes Zuhause streng schützen und über die Rolle des Staates dennoch anders denken. In diesem Fall weichen die beiden Antworten voneinander ab, und der Durchschnitt verdeckt das.
+Die Übersetzung der lokalen Fassung ist nicht offiziell. Eine offizielle ungarische Übersetzung der ESS-Skala der menschlichen Werte kann existieren, und unser Itemwortlaut kann davon abweichen; ich konnte das hier nicht vergleichen und fand auch keine ungarische Validierung. Wichtig ist, dass das zweite Item gesellschaftlich-politischer Natur ist: Jemand würde sein eigenes Zuhause streng schützen und über die Rolle des Staates dennoch anders denken. Dann weichen die beiden Antworten voneinander ab, und der Durchschnitt verdeckt das.
 
 Über Angst, tatsächliche Vorsicht oder politische Zugehörigkeit sagt der Wert nichts aus. Er setzt sich aus zwei Antworten zusammen, ist also eher ein Stimmungsbild als eine Messung. Die Trennlinien des Bandes (±0,5) sind unsere eigene Vereinbarung.
 
@@ -25,9 +25,11 @@ Die Übersetzung der lokalen Fassung ist nicht offiziell, und eine ungarische Va
 
 [modell] Nach der Theorie blickt Sicherheit auf das Leben von der Seite der Vermeidung realer oder vermeintlicher Bedrohung und der Aufrechterhaltung der Grundbedürfnisse (Essen, Zuhause, Geschütztsein). Auf dem Kreis ist sie ein Nachbar von Konformität und Tradition: Alle drei bieten Ordnung und Bewahrung. Gegenüber stehen Stimulation und Selbstbestimmung, die das Neue und die Unabhängigkeit suchen.
 
+[magyarázat] Die Nachbarn und Gegenpole auf dem Kreis ergeben zusammen gelesen ein Bild: Sind neben der Sicherheit auch Tradition und Konformität hoch, gibt das Bewahren eine einheitliche Richtung; sind zusätzlich Stimulation oder Selbstbestimmung hoch, kann der Zug zwischen beiden Spannung erzeugen, und es lohnt sich zu schauen, welcher in welcher Situation gewinnt. Ein einzelner Wert beschreibt nie einen Menschen.
+
 [kutatás] Die Studie von Schwartz und Kolleg:innen aus dem Jahr 2012, die auf 6059 Menschen in zehn Ländern beruhte, fand, dass Werte eine kreisförmige motivationale Ordnung bilden und dass sich Sicherheit im verfeinerten Modell in weitere Unterwerte aufspaltet. Das kann erklären, warum deine beiden Items auch in gegensätzliche Richtungen weisen können.
 
-[kutatás] In der Metaanalyse von Fischer und Boer aus dem Jahr 2015, die auf 14 Ländern und 9935 Personen beruht, war der Zusammenhang zwischen Persönlichkeitseigenschaften und Werten dort lockerer, wo die finanzielle, ökologische oder gesellschaftliche Bedrohung stärker ist. Das Gefühl von Gefahr formt also nicht nur den Menschen, sondern auch, wie bei ihm Wert und Persönlichkeit zusammenhängen.
+[kutatás] In der Metaanalyse von Fischer und Boer von 2015 auf Grundlage von 14 Ländern und 9935 Personen war der Zusammenhang zwischen Persönlichkeitszügen und Werten schwächer, wo finanzielle, ökologische oder gesellschaftliche Bedrohung (Indikatoren auf Länderebene) größer war, und stärker, wo sie kleiner war. Das betrifft nicht das Gefahrenempfinden des Einzelnen, sondern die Umgebung.
 
 ## Woher sie kommen kann {d}
 
@@ -37,7 +39,7 @@ Aus dem Wert geht nicht hervor, warum das Gewicht der Sicherheit bei dir gerade 
 
 [modell] Die zweite ist die historische und wirtschaftliche Lage, in der du aufgewachsen bist. Die dritte ist das Temperament: Manche Menschen reagieren empfindlicher auf Veränderung und Risiko. Die vierte ist Verantwortung im Erwachsenenalter: Mit Kind, Wohnungskredit und alten Eltern kann Sicherheit ganz natürlich in den Vordergrund treten.
 
-[kutatás] Nach Längsschnittarbeiten mit Polizeianwärtern, Studierenden und Menschen, die aus Polen nach Großbritannien zogen (Bardi et al., 2014), passten die Werte schon zu Beginn zur neuen Situation und veränderten sich nur beim großen Umbruch, dem Umzug, wesentlich. Über Lebensabschnitte hinweg kann sich also auch das Gewicht der Sicherheit verschieben.
+[kutatás] In drei Längsschnittstudien mit Polizeianwärtern, Studierenden (Psychologie und Wirtschaft) und Menschen, die von Polen nach Großbritannien zogen (Bardi und Kollegen, 2014), passten die Werte schon zu Beginn zur neuen Situation, und Wertwandel zeigte sich am deutlichsten bei der größten Lebensveränderung, dem Umzug. [magyarázat] Nach einer großen Lebensveränderung kann sich also auch das Gewicht der Sicherheit verschieben.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -47,7 +49,7 @@ Der innere Konflikt spannt sich oft zwischen dem Wunsch nach dem Neuen und dem S
 
 ## Wie sich die Stimme im Körper und in der Sprache anhört
 
-Die Stimme der Sicherheit ist vorausschauend und bedingt: „was wenn“, „lieber nicht“, „sicher ist sicher“. Im Körper kann sich Anspannung in den Schultern zeigen, ein kontrollierender Blick, Beruhigung beim Anblick von Ordnung. Wenn die Bitte in Sorge umschlägt, werden die Sätze allgemein: „nichts ist sicher“, „man kann niemandem trauen“.
+[példa] Die Stimme der Sicherheit ist vorausschauend und bedingt: „was ist, wenn“, „lieber nicht“, „sicher ist sicher“. Im Körper kann sich Anspannung in den Schultern, ein prüfender Blick, Erleichterung beim Anblick von Ordnung zeigen. Wenn die Vorsicht in Sorge umschlägt, werden die Sätze allgemein: „nichts ist sicher“, „man kann niemandem trauen“.
 
 ## Typische automatische Gedanken
 
@@ -75,13 +77,13 @@ Eine Form des aufrechterhaltenden Kreislaufs ist das Kontrollieren: Es beruhigt 
 
 **Geld und Zuhause.** Hier ist der Wert oft greifbar: Rücklagen, Versicherung, Ordnung.
 
-**Gesundheit.** Prävention (Vorsorge, Reservemedikamente) ist ein vernünftiger Ausdruck von Sicherheit; ständiges Kontrollieren kann dagegen erschöpfen.
+**Gesundheit.** Prävention (Vorsorge, Reservemedikamente) ist ein vernünftiger Ausdruck von Sicherheit; ständiges Kontrollieren kann dagegen erschöpfen. Vernünftige Vorsicht liegt vor, wenn die Gefahr real ist und die Maßnahme ihrer Größe entspricht (Schloss, Versicherung, ärztliche Vorsorge). An ein anhaltendes Bedrohungsgefühl lohnt es sich zu denken, wenn die Gefahr klein oder ungewiss ist, die Sorge aber tagelang anhält und anderes verdrängt.
 
 ## Stärken und blinde Flecken
 
 *Stärken.* Wer Sicherheit für wichtig hält, ist in der Regel vorausschauend, verlässlich, schützend. Er ist der, der weiß, wo der Ersatzschlüssel liegt.
 
-*Blinde Flecken.* Übermäßiges Bewahren kann die Entwicklung ins Stocken bringen, und das Vermeiden von Risiko richtet manchmal größeren Schaden an als das Risiko selbst. Am anderen Ende gerät man bei niedrigem Wert Sicherheit leichter in Situationen, auf die man nicht vorbereitet ist.
+*Blinde Flecken.* [magyarázat] Zu starkes Bewahren kann die Entwicklung bremsen, und das Vermeiden von Risiko richtet manchmal mehr Schaden an als das Risiko selbst. Am anderen Ende kann es bei niedrigem Sicherheitswert vorkommen, dass man leichter in Situationen gerät, auf die man nicht vorbereitet ist.
 
 ## Abgrenzung
 
@@ -93,7 +95,9 @@ Eine Form des aufrechterhaltenden Kreislaufs ist das Kontrollieren: Es beruhigt 
 
 **Sicherheit und Macht.** Macht will beeinflussen, Sicherheit will bewahren. Beide können zur Kontrolle ziehen, aber aus anderer Triebkraft.
 
-[kutatás] Aus der Zusammenfassung von sechzig Untersuchungen (Parks-Leduc et al., 2015) geht hervor, dass der Zusammenhang zwischen Wert und Eigenschaft meist nur mittelstark ist, ein hoher Wert Sicherheit ist also nicht dasselbe wie emotionale Schwankung. Ein größerer Überblick weist auch darauf hin, dass es sich lohnt, die Werte an den eigenen Durchschnitt anzupassen.
+[magyarázat] **Die zwei Items einzeln.** Das eine handelt von persönlicher Sicherheit (deine eigene Umgebung), das andere von gesellschaftlicher (die Rolle des Staates). Ist das erste hoch und das zweite niedrig, ist dir persönlicher Schutz wichtig, du erwartest ihn aber nicht vom Staat; umgekehrt sind gemeinschaftliche Garantien wichtiger als die Ordnung deiner eigenen Umgebung. Die beiden Zahlen sagen einzeln etwas aus, der Durchschnitt nicht.
+
+[kutatás] Nach einer Zusammenfassung von sechzig Studien (Parks-Leduc und Kollegen, 2015) ist der Zusammenhang zwischen Werten und Persönlichkeitszügen konsistent, aber im Allgemeinen nicht groß, die beiden sind also verschiedene Konstrukte; emotional begründete Züge hängen weniger stark mit Werten zusammen, ein hoher Sicherheitswert ist also nicht dasselbe wie emotionale Schwankung. Dieselbe Übersicht empfiehlt, persönliche Skalennutzungstendenzen herauszurechnen, weshalb das Programm den Wert an deinen eigenen Mittelwert anpasst.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
@@ -124,7 +128,7 @@ Ihre Freundin fragt:
 > „Und was hätte das bedeutet?“
 > „Dass … ich nach Hause komme. Mehr nicht.“
 
-Nóra schreibt ihre Risiken und ihre Reserven auf, und beim nächsten Angebot entscheidet sie schon anhand der Letzteren.
+Nóra schreibt ihre Risiken und ihre Reserven auf und entscheidet beim nächsten Angebot anhand ihrer Reserven.
 
 Was lohnt sich zu beobachten? Sie hat die Gefahr nicht geleugnet, sondern bemessen.
 
@@ -167,6 +171,14 @@ Nach dem Sonntagsessen meldet sich ihre Tochter zu Wort:
 Was lohnt sich zu beobachten? Der Wert Sicherheit und Angst sind getrennte Fragen.
 
 [kérdés] Wie viele Nachrichten, wie viel Information verträgst du so, dass sie dir Sicherheit gibt und nicht nimmt?
+
+### Bence, 24 Jahre, Grafiker
+
+[példa] Bences Sicherheitswert ist niedrig: Er erlebt freie Arbeit und Umzüge als Aufregung und legt kaum Reserven an. In einem Monat fällt ein großer Auftrag weg.
+
+Bence wird nicht plötzlich vorsichtig, legt aber ein Dreimonatsminimum beiseite und belässt das Risikoeingehen dort, wo es keinen Schaden anrichtet. Ein niedriger Wert ist so kein Fehler, sondern eine Stärke, der ein Sicherheitsnetz gut tut.
+
+[kérdés] Wo hilft dir dein Risikoeingehen, und wo bräuchtest du ein Netz daneben?
 
 **Verbindender Gedanke.** Nóra zeichnete dem Risiko Proportionen, Péter gab der Flexibilität Raum, Ágnes suchte beim Arzt eine Antwort auf ihre nächtliche Unruhe.
 
@@ -221,6 +233,6 @@ An sich ist es kein Problem, dass dir Sicherheit viel bedeutet. Wende dich an ei
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Was ich hier beschrieben habe, stützt sich auf die oben genannten Untersuchungen. Das weitere Bild der kulturvergleichenden Wertforschung zeigt die Zusammenfassung von Sagiv und Schwartz (2022).
+[kutatás] Was ich hier beschrieben habe, stützt sich auf diese Untersuchungen: Schwartz und Kollegen (2012, das Kreismodell), Fischer und Boer (2015, Persönlichkeit und Werte, Bedrohung), Parks-Leduc und Kollegen (2015, Züge und Werte, Skalennutzung), Bardi und Kollegen (2014, Wertwandel bei Lebensübergängen). Ein breiteres Bild der kulturübergreifenden Wertforschung bietet die Übersicht von Sagiv und Schwartz (2022), die auch Zusammenhänge zwischen Werten und Persönlichkeit, Wohlbefinden und Verhalten behandelt.
 
 Zwei vor Ort übersetzte Items ergeben den Wert. Von einer ungarischen Validierung weiß ich nichts, eine fachliche Durchsicht hat noch nicht stattgefunden, und ein hoher Wert Sicherheit weist nicht auf eine Krankheit hin.

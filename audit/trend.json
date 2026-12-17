@@ -2600,20 +2600,20 @@
    "B": {
     "scales": 169,
     "meetMinimum": 169,
-    "avgDeep": 1634,
-    "avgShared": 7.6
+    "avgDeep": 1647,
+    "avgShared": 7.5
    },
    "C": {
     "scales": 40,
     "meetMinimum": 40,
-    "avgDeep": 1426,
+    "avgDeep": 1433,
     "avgShared": 7.4
    }
   },
   "meetMinimum": 264,
   "coveragePct": 100,
-  "totalWords": 513393,
-  "uniqueWords": 479864,
+  "totalWords": 515940,
+  "uniqueWords": 482325,
   "sharedPctSite": 7.7,
   "ready": 0,
   "sectionsFull": 264,
@@ -2624,7 +2624,7 @@
    "mismatched": 0,
    "notRun": 0
   },
-  "chaptersWithAllSourcesVerified": 256,
+  "chaptersWithAllSourcesVerified": 255,
   "translation": {
    "huTests": 67,
    "en": {

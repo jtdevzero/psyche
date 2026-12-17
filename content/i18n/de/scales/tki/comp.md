@@ -25,9 +25,11 @@ Der Wert sagt nicht, ob du hart bist, und er sagt nicht voraus, wie der nächste
 
 Das Modell verwendet zwei Achsen: wie sehr du dein eigenes Interesse verfolgst und wie sehr das des anderen. Der Konkurrenzmodus ist die Ecke „viel von meinem, wenig von deinem". Dem Modell zufolge nutzt jeder alle fünf Modi, nur mit unterschiedlicher Häufigkeit und in unterschiedlichen Situationen.
 
-Die momentane Abfolge lässt sich gut verfolgen. Auslöser: Jemand stellt sich dir in den Weg oder verlangt etwas, das du nicht für richtig hältst. Gedanke: „Hier kann ich nicht nachgeben." Gefühl: Spannung, Schwung, manchmal Wut oder der Drang, sich zu beweisen. Im Körper: aufrichtende Haltung, lauter werdende Stimme, schneller Herzschlag. Im Verhalten: entschiedenes Argumentieren, Unterbrechen, Druck, Entscheidung im Voraus. Die Folge hängt von der Situation ab: Wenn du recht hattest und es dringend war, hast du Zeit gewonnen; wenn nicht, kannst du Informationen und Vertrauen verlieren.
+[modell] Der augenblickliche Ablauf lässt sich gut verfolgen. Auslöser: Jemand stellt sich dir in den Weg oder bittet um etwas, das du nicht für richtig hältst. Der Gedanke: „Hier kann ich nicht nachgeben.“ Das Gefühl: Anspannung, Schwung, manchmal Wut oder der Wunsch, sich zu beweisen. Im Körper kann sich eine aufrechtere Haltung, eine lauter werdende Stimme, ein schnellerer Herzschlag zeigen. Im Verhalten: entschiedenes Argumentieren, Unterbrechen, Druck, Vorab-Entscheidung. Die Folge hängt von der Situation ab: Hattest du recht und war es dringend, hast du Zeit gewonnen; wenn nicht, kannst du Information und Vertrauen verlieren.
 
 [kutatás] Ogunyemi und Kollegen untersuchten 2010 19 Assistenzärzte mit dem TKI. Unter den „beitragenden" Assistenzärzten, die auch Verwaltungsaufgaben übernahmen, war der Konkurrenzwert höher (58 % gegenüber 17 %), in der problematischen, förderbedürftigen Gruppe dagegen waren Vermeidung und Anpassung höher. Die Stichprobe ist sehr klein, und die Untersuchung sagt nicht, dass Konkurrenz „gut" ist.
+
+[kutatás] Nach der integrativen Übersichtsarbeit von Labrague und Kollegen (2018), die 25 Studien zusammenfasst, nutzten Pflegefachkräfte am häufigsten den integrierenden (kooperativen) Modus, dann das Nachgeben, und Vermeiden und Konkurrieren am seltensten. Das ist ein Ergebnis auf Gruppenebene, nicht aus Ungarn, und beschreibt nicht deine Situation.
 
 [magyarázat] Daraus lässt sich höchstens ablesen, dass entschiedenes Auftreten in bestimmten Rollen und Situationen mit erfolgreichem Arbeiten einhergehen kann. Was Ursache und was Folge ist, wird nicht klar.
 
@@ -35,21 +37,19 @@ Die momentane Abfolge lässt sich gut verfolgen. Auslöser: Jemand stellt sich d
 
 Woher bei dir die Härte kommt, kann ein Fragebogen nicht wissen. Es folgen vier mögliche Wege; sie können sich verbinden, aber vielleicht ist keiner davon deiner.
 
-[modell] Der erste ist die Rolle: Wo die Entscheidung in deiner Verantwortung liegt, wird Entschiedenheit erwartet und kann mit der Zeit zur Gewohnheit werden. Führungskräfte, Rettungskräfte und Sportler gehören oft hierher.
+[modell] Der erste ist die Rolle: Wo die Entscheidung in deiner Verantwortung liegt, wird Entschiedenheit erwartet und kann mit der Zeit zur Gewohnheit werden. Das kann in leitenden oder Notfallrollen häufiger vorkommen, daraus folgt aber nicht, dass alle dort so sind.
 
 [magyarázat] Der zweite ist erlernter Erfolg. Wenn sich Beharrlichkeit oft bewährt hat (zum Beispiel in der Familie oder in der Schule), wird der Konkurrenzzug selbstverständlich. Der dritte ist Schutz: Wer früher erlebt hat, dass niemand auf ihn Rücksicht nimmt, wenn er nicht kämpft, entscheidet sich leichter für den Kampf. Der vierte sind Temperament und Kultur.
 
-[kutatás] Gelfand und Kollegen fanden 2002 in vier Untersuchungen, dass sich selbstbegünstigende Urteile über Fairness im Streit in individualistischen Kulturen (zum Beispiel in den Vereinigten Staaten) häufiger zeigen, in kollektivistischen Kulturen (zum Beispiel in Japan) weniger. Die Stichprobe ist nicht ungarisch, und es geht dabei nicht um die Herkunft des Konkurrenzmodus.
-
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
-Hinter der Konkurrenz steht oft das Bedürfnis nach Wirksamkeit, Würde, Wahrheit oder Sicherheit. Wer gelernt hat, dass eine milde Stimme untergeht, traut sich nicht, weniger einzusetzen.
+[magyarázat] Hinter dem Konkurrieren kann oft das Bedürfnis nach Wirksamkeit, Würde, Gerechtigkeit oder Sicherheit stehen. Wer gelernt hat, dass eine sanfte Stimme untergeht, tut sich vielleicht schwerer, weniger davon zu verwenden.
 
-Die innere Spannung liegt meist zwischen zwei Sätzen: „Wenn ich nicht Druck mache, passiert es nicht" und „Warum wollen sie nicht mit mir arbeiten?" Beides kann zugleich stimmen.
+[modell] Die innere Spannung liegt meist zwischen zwei Sätzen: „Wenn ich nicht Druck mache, passiert es nicht" und „Warum wollen sie nicht mit mir arbeiten?" Beides kann zugleich stimmen.
 
 ## Wie die Stimme im Körper und in der Sprache klingt
 
-Das Tempo des Konkurrenzzustands ist schnell, die Sätze sind kurz, oft im Aussagemodus: „So wird es gemacht", „da gibt es nichts zu bereden". Die Fragen sind rhetorisch. Im Körper: Muskelspannung in Schultern und Kiefer, ein nach vorn gedrehter Oberkörper, kaum Pausen im Blickkontakt.
+[példa] Der Konkurrenzzustand hat ein schnelles Tempo, die Sätze sind kurz, oft Aussagesätze: „so wird es gemacht“, „darüber gibt es nichts zu reden“. Die Fragen sind rhetorisch. Im Körper Muskelanspannung in Schultern und Kiefer, nach vorn geneigter Oberkörper, anhaltender Blickkontakt.
 
 Achte darauf, wo du das „ich muss gewinnen" zuerst spürst: in der Brust, in den Händen, im Hals? Dieses frühe Signal taugt auch dazu, schon vor dem Satz zu entscheiden, ob du wirklich diesen Modus nutzen willst.
 
@@ -75,11 +75,11 @@ Der aufrechterhaltende Kreislauf ist einfach: Druck, der andere zieht sich zurü
 
 **Familie.** Als Elternteil ist eine klare Regel nützlich, aber wenn jeder Streit in einem Befehl endet, lernt das Kind nicht zu verhandeln.
 
-**Arbeit.** Hier ist der nützliche Bereich am größten (Krise, Frist), und auch das Risiko: Das Team sagt nichts, wenn du einen Fehler machst.
+**Arbeit.** Hier ist der nützliche Bereich am größten (Krise, Frist), und auch das Risiko: Das Team sagt nichts, wenn du einen Fehler machst. Bei einem Machtgefälle (Chef und Mitarbeitende) kann konkurrierendes Verhalten für die andere Seite auch eine Sicherheitsfrage sein: Wenn sie nicht wagt, Nein zu sagen, ist Schweigen keine Zustimmung. Es kann vorkommen, dass von Frauen und Männern unterschiedliche Entschiedenheit erwartet wird; das hängt von der Situation ab und wurde in diesem Kapitel nicht untersucht.
 
 **Freundschaft.** In Streitigkeiten unter Freunden ist der Sieg selten so viel wert wie der Freund.
 
-**Gesundheit und Körper.** Anhaltende Konkurrenzspannung kann auch am Körper Spuren hinterlassen: Schlaf, Muskelspannung, Reizbarkeit.
+[magyarázat] **Gesundheit und Körper.** Anhaltende Konkurrenzspannung kann auch am Körper Spuren hinterlassen: Schlaf, Muskelspannung, Reizbarkeit.
 
 ## Stärken und blinde Flecken
 
@@ -99,15 +99,17 @@ Der aufrechterhaltende Kreislauf ist einfach: Druck, der andere zieht sich zurü
 
 **Belästigung, Misshandlung.** Der Konkurrenzmodus ist nicht dasselbe, wie wenn jemand droht oder einschüchtert. Für Letzteres ist diese Skala nicht geeignet.
 
+[magyarázat] **Zusammen mit den anderen vier Modi.** Es lohnt sich, den Konkurrenzwert zusammen mit dem kooperativen, dem Kompromiss-, dem vermeidenden und dem nachgebenden Modus zu lesen (tki.coll, tki.compr, tki.avoid, tki.acc); auch die Sammelkennwerte des Fragebogens, Durchsetzung (tki.assert) und Kooperation (tki.coop), helfen dabei. Hohe Konkurrenz- und hohe Kooperationswerte: ein entschiedener Stil, der das Gegenüber ernst nimmt; hohe Konkurrenz- und niedrige Kooperationswerte: die Gewohnheit, „gewinnen zu müssen“.
+
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Der Wert liegt zwischen 1 und 5. Die drei Bereiche haben wir selbst gezogen, ohne dahinterstehende Messung: weder Norm noch klinischer Schwellenwert.
+Der Wert liegt zwischen 1 und 5. Die drei Bereiche haben wir selbst gezogen (2,4 oder weniger; 2,5–3,5; 3,6 oder mehr); es steht keine Messung dahinter: weder eine Norm noch eine klinische Schwelle.
 
-**Niedrig (unter 2, bzw. zwischen 2 und 3).** Du setzt deine Position selten offen durch. Das kann auch friedlich sein, aber wenn dabei ein wichtiges Auftreten ausbleibt, lohnt es sich zu schauen, wer dafür zahlt.
+**Niedrig (2,4 oder weniger).** Du vertrittst deinen Standpunkt selten offen. Das kann friedlich sein, doch wenn dabei ein wichtiges Eintreten ausbleibt, lohnt der Blick darauf, wer dafür zahlt.
 
-**Mittel (3–4).** Du wechselst je nach Situation: Manchmal trittst du härter auf, manchmal nicht.
+**Mittel (2,5–3,5).** Du wechselst je nach Situation: Manchmal trittst du härter auf, manchmal nicht.
 
-**Hoch (über 4).** Oft ist der Konkurrenzmodus deine erste Reaktion. Das ist kein Fehler, aber es lohnt sich zu schauen, in wie vielen Streitfällen du ihn bewusst gewählt hast.
+**Hoch (3,6 oder mehr).** Der Konkurrenzmodus ist oft deine erste Reaktion. Das ist kein Fehler, doch lohnt sich der Blick, in wie vielen Streitigkeiten du ihn bewusst gewählt hast.
 
 Die Bereiche sind keine Noten; der Wert des Modus hängt von der Situation ab.
 
@@ -117,9 +119,9 @@ Bence, Réka und Márta sind erfundene Figuren; sie zeigen drei verschiedene Ges
 
 ### Bence, 34, Bauleiter
 
-Bence bemerkt einen Konstruktionsfehler im Treppenhaus, und die Sache duldet keinen Aufschub: Er stoppt die Arbeit. Der Vorarbeiter protestiert, aber Bence gibt nicht nach. Später stellt sich heraus, dass der Fehler real war.
+Bence bemerkt einen Konstruktionsfehler im Treppenhaus, und die Gefahr duldet keinen Aufschub: Er stoppt die Arbeit. Der Vorarbeiter protestiert, aber Bence gibt nicht nach. Später stellt sich heraus, dass der Fehler real war.
 
-[példa] Der Konkurrenzmodus war hier lebensrettend: Der Einsatz war hoch, die Zeit knapp. Das Problem war, was danach kam: Bence verteilte die ganze Woche Befehle, und die Truppe verstummte.
+[példa] Der Stopp war kein Konkurrieren im Sinne des TKI, sondern ein entschiedenes, verpflichtendes Eintreten in einer Sicherheitsfrage: Der Einsatz war hoch, die Zeit knapp. Das Konkurrieren begann danach: Bence verteilte die ganze Woche Befehle, und die Truppe verstummte.
 
 > „Wir konnten nichts sagen, weil du es sowieso abgewürgt hättest."
 > „Wegen des Fehlers musste das sein."
@@ -161,6 +163,8 @@ Márta denkt darüber tagelang nach, und bei der nächsten Versammlung beginnt s
 Was lohnt es sich zu beobachten? Auch das Fernbleiben ist eine Rückmeldung.
 
 [kérdés] Wer verstummt neben dir, und was würde er sagen, wenn er sich sicher fühlte?
+
+[példa] **Von der anderen Seite.** Dani aus der Truppe sagt: „Bis ich den Mund aufmache, ist längst entschieden.“ Er widerspricht nicht, weil er fürchtet, aus dem Team zu fallen, meldet aber auch Fehler nicht rechtzeitig. Würde Bence fragen („Was siehst du?“), könnte Dani zur Sprache bringen, was er sieht. Das Schweigen der zurückgezogenen Seite ist Information, keine Zustimmung.
 
 **Was zeigen die drei Geschichten zusammen?** Bence gab dem Team neben dem Modus Zeit, Réka übte den Rollenwechsel, Márta das Fragen. Alle drei Gewinne kamen, ohne die Entschiedenheit aufzugeben.
 
@@ -209,12 +213,20 @@ Sage nach einem heftigen Streit: „Zum Inhalt stehe ich, für den Ton entschuld
 
 *Pass auf:* Nur, wenn du es so empfindest.
 
+### 5. Auszeit im Streit
+
+*Ziel:* die Hitze unterbrechen, um wieder gutzumachen. *Zeit:* bei Gelegenheit.
+
+Sage: „Ich spreche gerade zu heftig, ich brauche zehn Minuten und komme zurück.“ Tritt zur Seite, atme langsam, kehre dann zurück und beginne damit, was du vom anderen gehört hast. Ein Wiederherstellungssatz: „Meine Position bleibt, den Ton bedauere ich, schauen wir es gemeinsam an.“
+
+*Pass auf:* Eine Auszeit ist keine Flucht: Sage, wann du wiederkommst, und halte es ein.
+
 ## Wann lohnt es sich, Hilfe zu suchen?
 
 Wenn deine Streitigkeiten regelmäßig ausarten, deine Beziehungen darunter leiden oder du dich wegen deiner Wut vor dir selbst oder vor anderen fürchtest, können Psychologen, Mediatoren oder Coaches helfen. Bei Gedanken, dir selbst oder anderen etwas anzutun, kannst du unter 116-123 (Ungarn) mit jemandem sprechen, bei unmittelbarer Gefahr muss die 112 angerufen werden. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Verweise: das TKI und die Leistung von Assistenzärzten (Ogunyemi 2010), die Verteilung der Stile bei Studierenden der Gesundheitsberufe (Sportsman 2007) und bei Pflegenden (Labrague 2018; laut der Übersicht nutzten Pflegende die Konkurrenz am seltensten), die Stabilität des Modus im ersten Assistenzjahr (Kulesa 2023, wo sich die durchschnittlichen Stile kaum veränderten) und die Rolle der Kultur im Streit (Gelfand 2002). Alle auf Gruppenebene und an nicht-ungarischen Stichproben.
+[kutatás] Quellen: das TKI und die Leistung von Assistenzärzten (Ogunyemi 2010), Konfliktstile von Pflegefachkräften (Labrague 2018) und die Rolle der Kultur im Streit (Gelfand 2002). Alle beruhen auf Gruppenebene und auf nicht ungarischen Stichproben.
 
 Schließlich der enge Rahmen: eine aus fünf Fragen bestehende, vor Ort erstellte, nicht validierte Zusammenstellung; keine Fachperson hat sie gelesen; das Ergebnis zeigt eine situationsabhängige Neigung, keinen Typ.

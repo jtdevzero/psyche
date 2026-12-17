@@ -150,7 +150,7 @@ makeTest({
   header:{status:'model',statusText:'Modell-alapú saját itemkészlet · nem a Gottman Institute kérdőíve',
     eyebrow:'Sound Relationship House · Négy lovas · Gottman (1994, 1999)',
     title:'A kapcsolatod <em style="color:#60a5fa">szerkezete</em>',
-    lead:'John Gottman 40 év alatt több ezer párt figyelt meg laborban, és nagy pontossággal jelezte előre, kik maradnak együtt. Két dolgot mért: a <strong>barátság alapjait</strong> (ismeritek-e egymást, van-e csodálat, egymás felé fordultok-e, tudtok-e békülni) és a <strong>négy lovast</strong>, a kapcsolat romlásának négy kommunikációs mintáját.',
+    lead:'John Gottman 40 év alatt több ezer párt figyelt meg laborban, és azt vizsgálta, mi függ össze azzal, kik maradnak együtt (az „előrejelzés” pontosságát a szakirodalom vitatja). Két dolgot mért: a <strong>barátság alapjait</strong> (ismeritek-e egymást, van-e csodálat, egymás felé fordultok-e, tudtok-e békülni) és a <strong>négy lovast</strong>, a kapcsolat romlásának négy kommunikációs mintáját.',
     intro:'<p><strong>Fontos:</strong> Gottman eredeti kvízei szerzői jogvédettek. Ez egy <strong>saját, a modell elemeire írt 32 tételes változat</strong>, önreflexióra, nem előrejelzésre.</p><p><strong>Kitöltés:</strong> a jelenlegi kapcsolatodra gondolj. Ha nincs, a legutóbbi hosszabbra. A „lovasok” részben a <em>saját</em> viselkedésedet értékeld, ne a párodét. Ez a legnehezebb és a leghasznosabb rész.</p><p>1 = egyáltalán nem igaz · 5 = teljesen igaz.</p>'},
   sections:[
     {title:'I. rész — <em>A barátság alapjai</em>',desc:'A kapcsolati ház alsó szintjei.',items:[

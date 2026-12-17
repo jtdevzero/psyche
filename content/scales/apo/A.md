@@ -28,7 +28,7 @@ A húsz kényszerválasztásos tételből a felelősségvállalás nyolcszor sze
 
 A választás ipszatív: a húsz döntés összesen húsz pont, tehát a felelősségvállalás növekedése más kategória csökkenésével jár. Kiegyenlített választásnál 4 körüli értéket kapnál.
 
-A kérdések arra vonatkoznak, mitől hiszed el a másik bocsánatát. Arról, te hogyan ismered be a saját hibádat, nem szólnak, és nem döntik el, hogy konkrétan ki volt a hibás. Nem pótol erkölcsi vagy jogi mérlegelést, és nem osztja szét egy vita felelősségét. A magyar változat validációját nem találtam; a sávok helyi megállapodások.
+A kérdések arra vonatkoznak, mitől hiszed el a másik bocsánatát. Arról, te hogyan ismered be a saját hibádat, nem szólnak (a Gyakorlatok első feladata ezért a tükörkép: a kapott bocsánatkérés mércéjét saját magadra fordítod), és nem döntik el, hogy konkrétan ki volt a hibás. Nem pótol erkölcsi vagy jogi mérlegelést, és nem osztja szét egy vita felelősségét. A magyar változat validációját nem találtam; a sávok helyi megállapodások.
 
 ## Hogyan működik {d}
 
@@ -37,6 +37,8 @@ A kérdések arra vonatkoznak, mitől hiszed el a másik bocsánatát. Arról, t
 A sor tipikusan így néz ki: hiba vagy sérelem történik, a testben harag, igazságérzet, feszültség jelenik meg, és vársz egy mondatot, amely megmondja, kié volt a hiba. Ha ez nem jön, a feszültség nő, és újraindul a vita arról, hogy ki mit csinált. Ha megjön, a vita sokszor lecsendesedik.
 
 [kutatás] Schumann és Dweck négy vizsgálatban azt találta, hogy az, hogy valaki elfogadja-e a felelősséget egy vétségért, összefügg azzal, hogyan gondol a személyiségére: akik a személyiséget változtathatónak látják, nagyobb eséllyel vállalták a felelősséget, valószínűleg mert számukra a helyzet inkább fejlődési lehetőség, mint fenyegetés. Schumann és Ross 2010-es vizsgálatában a nők több bocsánatot kértek, de több vétséget is jelentettek, és a vétség súlyosságának megítélése jósolta meg a bocsánatkérést.
+
+[modell] A kapott és az adott bocsánatkérés nem ugyanaz: ez a pontszám azt mutatja, mitől hiszed el a másikét, abból nem következik, hogy te is így kérsz bocsánatot. Olvasd együtt a másik négy nyelvvel: a 8–0 profil egyetlen elemre épít, a kiegyenlített (4 körüli) több jelzést is elfogad. Ha a profil egyoldalú, a hiányzó nyelvek lehetnek azok, amelyeket mások használnak.
 
 [magyarázat] Ez azt jelzi, hogy a felelősségvállalás nem egyszerű jellemhiba vagy erény kérdése, hanem szemlélettől és a sértés megítélésének küszöbétől is függ. A vizsgálatok viszont nem a kategóriát mérték, hanem általános folyamatokat.
 
@@ -54,13 +56,13 @@ Hogy nálad miért lett kulcsfontosságú a tulajdonlás, azt a skála nem látj
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-Itt gyakran az áll a háttérben, hogy a történtek szavakba kerüljenek, és ne kelljen egyedül őrizned az igazságot. Ha ez elmarad, a sérelemhez az a kínzó kétség is társulhat, hogy talán mégis te értettél félre valamit.
+[magyarázat] Itt gyakran az áll a háttérben, hogy a történtek szavakba kerüljenek, és ne kelljen egyedül őrizned az igazságot. Ha ez elmarad, a sérelemhez az a kínzó kétség is társulhat, hogy talán mégis te értettél félre valamit.
 
-A belső feszültség két mondatból áll: „bárcsak elismerné” és „ha ezt követelem, ridegnek tűnök”. Ez főleg ott nehéz, ahol a felelősség tényleg megoszlik, de te egyoldalú beismerést várnál.
+[modell] A belső feszültség két mondatból áll: „bárcsak elismerné” és „ha ezt követelem, ridegnek tűnök”. Ez főleg ott nehéz, ahol a felelősség tényleg megoszlik, de te egyoldalú beismerést várnál.
 
-## Hogyan hangzik a hang a testben és a nyelvben
+## Hogyan szólal meg a testben és a nyelvben
 
-A testben megjelenhet felsőtest-feszülés, szorított állkapocs, gyors beszéd, ha a másik hárít. A nyelv jellegzetes: „mindig ezt csinálod”, „te is…”, „ez nem tartozik ide”. A hiteles változat egyszerű: „elrontottam”, „ez az én felelősségem”, „nem hagyhatom, hogy te vigyed el”.
+[példa] A testben megjelenhet felsőtest-feszülés, szorított állkapocs, gyors beszéd, ha a másik hárít. A nyelv jellegzetes: „mindig ezt csinálod”, „te is…”, „ez nem tartozik ide”. A hiteles változat egyszerű: „elrontottam”, „ez az én felelősségem”, „nem hagyhatom, hogy te vigyed el”.
 
 ## Tipikus automatikus gondolatok
 
@@ -82,7 +84,7 @@ A kör oldódhat, ha a hibázó először a saját részét mondja ki, és ha a 
 
 **Párkapcsolat.** Itt az elismerés sokszor érzelmi töltetű: „igazad volt” nagyobb jelentést kap, mint egy ígéret.
 
-**Család.** Ha a felnőtt kimondja, hogy ő hibázott, a gyerek azt is megtanulja, hogy ez túlélhető.
+[magyarázat] **Család.** Ha a felnőtt kimondja, hogy ő hibázott, a gyerek megtapasztalhatja, hogy a hiba kimondása túlélhető. Ez nem szabály, csak egy lehetséges tanulság.
 
 **Munka.** A felelősség pontos tisztázása gyakran szükséges és elvárt, ugyanakkor szervezeti kultúrától is függ, mennyire biztonságos beismerni a hibát.
 
@@ -92,9 +94,9 @@ A kör oldódhat, ha a hibázó először a saját részét mondja ki, és ha a 
 
 ## Erősségek és vakfoltok
 
-*Erősségek.* Aki a felelősségvállalást keresi, tisztán lát, nem engedi, hogy a hiba elmosódjon, és maga is hajlamos beismerni, ha tévedett.
+[magyarázat] *Erősségek.* Aki a felelősségvállalást keresi, gyakran tisztán lát, nem engedi, hogy a hiba elmosódjon, és maga is hajlamos beismerni, ha tévedett.
 
-*Vakfoltok.* Az igazság keresése olykor mereven bűnösség-kérdéssé szűkül, és nem hagy teret a körülményeknek, a kölcsönösségnek. Ilyenkor a tulajdonlás követelése is a hatalmi küzdelem része lehet.
+[magyarázat] *Vakfoltok.* Az igazság keresése olykor mereven bűnösség-kérdéssé szűkül, és nem hagy teret a körülményeknek, a kölcsönösségnek. Ilyenkor a tulajdonlás követelése is a hatalmi küzdelem része lehet.
 
 ## Megkülönböztetés
 
@@ -105,6 +107,8 @@ A kör oldódhat, ha a hibázó először a saját részét mondja ki, és ha a 
 **Felelősségvállalás és bántalmazás.** Bántalmazó kapcsolatban az ismétlődő „én tehetek róla” után ugyanaz a viselkedés visszatérhet; ilyenkor a mondat nem javítást, hanem a ciklus részét jelentheti.
 
 **Felelősség és bűntudat.** A bűntudat érzés, a felelősség elismerés; mindkettő jelen lehet, de nem azonos.
+
+**Kierőszakolt és őszinte bocsánatkérés.** [magyarázat] Ha a mondatot kikényszerítik („mondd, hogy sajnálod!”), a szavak megvannak, a tulajdonlás nincs meg, és a másik ezt gyakran érzi. [modell] A bocsánatkérési normák kultúránként és családonként eltérnek: van, ahol a kimondott szó, van, ahol a tett vagy a jelenlét számít. Ez a skála egyetlen preferenciát mér, nem a jó kultúrát.
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -134,7 +138,7 @@ A felesége ezt mondja:
 > „De hát te is tudtad…”
 > „Kérlek, ne tedd hozzá a »de«-t.”
 
-Péter másnap azt mondja: „Elfelejtettem, és ez az én hibám.” A felesége ettől megnyugszik, és ő maga hozza szóba, hogy a határidőket együtt át lehetne beszélni.
+Péter a következő beszélgetésen azt mondja: „Elfelejtettem, és ez az én hibám.” A felesége ettől megnyugszik, és ő maga hozza szóba, hogy a határidőket együtt át lehetne beszélni.
 
 Figyeld meg: a magyarázat nem rossz, de a bocsánatkérésben elhalaszthatja a tulajdonlást.
 
@@ -175,6 +179,8 @@ Vilmos először hallgat, aztán bólint. A kerítés áthelyezése már a jóv�
 Figyeld meg: a konkrét, tulajdonos mondat egy régi fagyot is megolvaszthat.
 
 [kérdés] Van olyan régi ügy, amelyben egyetlen mondat elég lenne a nyitáshoz?
+
+[példa] **Amikor a felelősség tényleg megoszlik.** Két kolléga ütközik egy közös projekten: az egyik késve küldte az anyagot, a másik nem szólt, hogy a határidő módosult. A „részleges beismerés” ilyenkor lépésekben megy: először a saját rész („az anyagot én késve küldtem”), aztán a kérés („nézzük meg, hol akadt el a jelzés”), végül a másik részének külön beszélgetése. A részleges beismerés nem tagadás, hanem pontosság, és gyakran előbbre visz, mint a kölcsönös vádaskodás.
 
 **Mit mutat a három történet együtt?** Péter lehántotta a „de”-t, Anita a konkrét cselekvőt kérte, Vilmos kimondott „az én hibám” mondatot hallott. A közös: a tulajdonlás egyszerű, konkrét formája.
 
@@ -232,4 +238,4 @@ Ha a ki-hibás-vita újra meg újra elnyeli az estéket, ha te vagy mindig az, a
 
 [kutatás] Ahol a fejezet tudományos eredményre hivatkozik, ezekre támaszkodik: Schumann és Dweck 2014 (négy vizsgálat arról, kik fogadják el a felelősséget), Schumann és Ross 2010 (a sértés megítélésének küszöbe és a bocsánatkérés), Fehr és mtsai 2010 (metaanalízis, bocsánatkérés–megbocsátás r = 0,42), Forster és mtsai 2021 (a bocsánatkérés mint a kapcsolat értékének jelzése). A felelősségvállalás mint külön „nyelv” empirikusan nem igazolt.
 
-Szó szerint a kérdőív nem mér személyes tulajdonságot, csak egy kényszerválaszos preferenciát; magyar validációját nem találtam, a sávok házi beosztások, szakember nem lektorálta. Ha a bocsánatkérések körül bántás sejlik, ne maradj egyedül; veszélyben 112, lelki támogatásért 116-123.
+A kérdőív nem személyiségvonást mér, hanem kényszerválaszos preferenciát; magyar validációját nem találtam, a sávok házi beosztások, szakember nem lektorálta. Ha a bocsánatkérések körül bántás sejlik, ne maradj egyedül; veszélyben 112, lelki támogatásért 116-123.

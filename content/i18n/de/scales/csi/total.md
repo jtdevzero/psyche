@@ -13,9 +13,9 @@ title: Beziehungszufriedenheit (CSI-4 Gesamtwert)
 
 ## Was die Skala misst und was nicht {d}
 
-Der Couples Satisfaction Index wurde von Funk und Rogge (2007) entwickelt: Sie analysierten die Antworten von mehr als fünftausend Online-Teilnehmenden und verglichen ältere, längere Skalen (zum Beispiel die Dyadic Adjustment Scale und den Marital Adjustment Test) mit neuen Skalen, die aus einer Analyse des Itempools entstanden. Nach Angaben der Autoren maßen die neuen Skalen genauer als die alten und erfassten dasselbe Konstrukt.
+Der Couples Satisfaction Index wurde von Funk und Rogge (2007) entwickelt. Sie werteten die Antworten von mehr als fünftausend Online-Teilnehmenden aus: Acht ältere, längere Messinstrumente (zum Beispiel die Dyadic Adjustment Scale und der Marital Adjustment Test) und weitere 75 Items wurden verglichen, und aus dieser Analyse entstanden die neuen Skalen. Nach Angabe der Autoren maßen die neuen Skalen genauer als die alten und erfassten dasselbe Konstrukt.
 
-Der CSI-4 misst die globale Zufriedenheit: Er liefert eine einzige Zahl. Er zeigt nicht, woraus sich Zufriedenheit oder Unzufriedenheit zusammensetzt (Konflikt, Intimität, gemeinsame Ziele), und auch nicht, was dein Partner denkt. Die Zukunft der Beziehung sowie Fragen von Misshandlung oder Vertrauen beleuchtet er nicht. Eine validierte ungarische Fassung habe ich nicht gefunden. Den in der Literatur kursierenden Grenzwert konnte ich anhand der Grundlagenarbeit nicht überprüfen, deshalb verwenden wir auch keinen Bereich.
+Der CSI-4 misst die globale Zufriedenheit: Er liefert eine einzige Zahl. Er zeigt nicht, woraus sich Zufriedenheit oder Unzufriedenheit zusammensetzt (Konflikt, Intimität, gemeinsame Ziele), und auch nicht, was dein Partner denkt. Die Zukunft der Beziehung sowie Fragen von Misshandlung oder Vertrauen beleuchtet er nicht. Eine validierte ungarische Fassung habe ich nicht gefunden. Den in der Literatur kursierenden Grenzwert konnte ich anhand der Grundlagenarbeit nicht überprüfen, deshalb verwenden wir auch keinen Bereich. Die vier Items lassen sich auch einzeln lesen: Glück (0–6), Wärme und Behaglichkeit, belohnender Charakter, Gesamteindruck (die letzten drei 0–5). Da das erste Item eine längere Skala hat, besteht die Summe nicht aus vier gleich gewichteten Teilen. Dieselbe 17 kann zum Beispiel aus 5+4+4+4 oder 6+3+4+4 Punkten entstehen, deshalb lohnt es sich, auch die einzelnen Items anzusehen.
 
 ## Wie sie funktioniert {d}
 
@@ -23,7 +23,9 @@ Der CSI-4 misst die globale Zufriedenheit: Er liefert eine einzige Zahl. Er zeig
 
 [modell] Beziehungszufriedenheit kann also niedrig sein, weil wenig Gutes da ist oder weil viel Schwieriges da ist. Die beiden Fälle verlangen unterschiedliche Schritte: im ersten können mehr gemeinsame gute Erlebnisse helfen, im zweiten der Umgang mit der Spannung.
 
-[magyarázat] Da der CSI-4 eine einzige Zahl liefert, bleibt diese Unterscheidung bei dir.
+[modell] Ein möglicher Kreislauf: Ein schwieriges Thema kommt auf („schon wieder das Geld“), der Gedanke lautet „wir verstehen uns ohnehin nicht“; das Gefühl ist Schwere, der Körper zieht sich zusammen, die Reaktion ist Schweigen oder ein kurzer Satz. Das Gegenüber liest das als Distanz und zieht sich ebenfalls zurück. Die Folge sind weniger gemeinsame Gespräche, was sich im nächsten Fragebogen als geringere Zufriedenheit zeigen kann.
+
+[magyarázat] Da der CSI-4 eine einzige Zahl liefert, bleibt diese Unterscheidung bei dir. Eine Frage kann helfen: Gibt es wenig Gutes oder viel Schweres? Sind beide schwach, ist die Beziehung eher gleichgültig; sind sowohl das Gute als auch das Schwere stark, eher ambivalent (nach Rogge und Kollegen unterscheiden sich die beiden). Bei Gleichgültigkeit lohnt zuerst der Blick auf fehlende gemeinsame gute Erlebnisse, bei Ambivalenz darauf, wie mit der Spannung umgegangen wird.
 
 ## Woher es kommen kann {d}
 
@@ -31,11 +33,11 @@ Der CSI-4 misst die globale Zufriedenheit: Er liefert eine einzige Zahl. Er zeig
 
 [kutatás] Eine Übersichtsarbeit, die 115 Längsschnittstudien zusammenfasst, weist darauf hin, dass Forschende die zeitliche Entwicklung von Ehequalität und -stabilität mit mehreren Theorien erklären (Karney und Bradbury, 1995). Nach einer späteren Übersicht bleibt die Zufriedenheit vieler Paare lange relativ stabil und sinkt nicht zwangsläufig mit der Zeit (Karney und Bradbury, 2020).
 
-[magyarázat] Ein augenblicklicher Wert sagt also nicht voraus, wohin sich die Beziehung entwickelt.
+[magyarázat] Ein augenblicklicher Wert zeigt für sich allein nicht, wohin sich die Beziehung entwickelt; er beschreibt höchstens den jetzigen Zustand.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
-Gebraucht werden Zusammengehörigkeit, Sicherheit und Anerkennung. Der innere Widerspruch liegt oft darin, dass du Nähe möchtest, aber fürchtest, dass aus der Bitte ein Streit wird, und lieber schweigst.
+[magyarázat] Gebraucht werden Zusammengehörigkeit, Sicherheit und Anerkennung. Der innere Widerspruch liegt oft darin, dass du Nähe möchtest, aber fürchtest, dass aus der Bitte ein Streit wird, und lieber schweigst.
 
 ## Typische automatische Gedanken
 
@@ -50,7 +52,7 @@ Alltägliche Müdigkeit, ein abgebrochenes Gespräch, Feiertage, die Geburt eine
 
 ## Lebensbereiche
 
-**Intimität:** Körperliche und emotionale Nähe wirken sich auch auf die Zufriedenheit aus. **Arbeit und Familie:** Äußere Belastung sickert in die Beziehung. **Freunde und Familie:** Äußere Unterstützung kann die Beziehung entlasten. **Gesundheit:** Eine dauerhaft angespannte Beziehung kann auch Schlaf und Stimmung beeinflussen.
+[magyarázat] **Intimität:** Körperliche und emotionale Nähe wirken sich auch auf die Zufriedenheit aus. **Arbeit und Familie:** Äußere Belastung sickert in die Beziehung. **Freunde und Familie:** Äußere Unterstützung kann die Beziehung entlasten. **Gesundheit:** Eine dauerhaft angespannte Beziehung kann auch Schlaf und Stimmung beeinflussen.
 
 ## Stärken und blinde Flecken
 
@@ -62,9 +64,9 @@ Bei höherer Summe gibt die Beziehung Halt. Ein blinder Fleck kann sein, dass tr
 
 ## Niedrige, mittlere und hohe Punktzahl {d}
 
-Die Summe liegt zwischen 0 und 21. Die drei Bereiche beruhen auf Dritteln der Skala; das ist die eigene Orientierungseinteilung der App, kein veröffentlichter Grenzwert.
+Die Summe liegt zwischen 0 und 21. Für diese Skala verwenden wir keine Bereiche: Einen veröffentlichten Grenzwert konnte ich nicht überprüfen, daher wird die Zahl keiner Kategorie „unzufrieden“ oder „zufrieden“ zugeordnet, und auch das Kapitel bewertet sie nicht.
 
-**7 oder weniger:** Im Moment bist du eher unzufrieden mit der Beziehung. **8–13:** ein gemischtes Gesamtbild. **14 oder mehr:** Insgesamt bist du zufrieden. Die Zahl ist eine Momentaufnahme, keine Entscheidung über die Beziehung.
+Die Zahl gibt auf der Skala nur eine Verortung: 0 ist die niedrigstmögliche, 21 die höchstmögliche Zufriedenheit, die Werte dazwischen sind beschreibend. Sie ist eine Momentaufnahme, keine Entscheidung über die Beziehung. Wenn du den Fragebogen wiederholt ausfüllst, achte auf die dauerhafte Richtung: Ein Unterschied von ein bis zwei Punkten kann auch Messschwankung sein.
 
 ## Fälle
 
@@ -123,9 +125,13 @@ Wenn eine Aufgabe zu Streit oder starker Spannung führen würde, leg sie beisei
 
 *Wozu es gut ist:* die positive Seite der Beziehung stärken. *Wie viel:* ein Abend. Plant etwas, auf das ihr euch beide freut.
 
+### 5. Monatliche Wiederholung
+
+*Ziel:* Veränderung verfolgen, nicht die Beziehung beurteilen. *Zeitbedarf:* zehn Minuten im Monat. Fülle den CSI-4 zu ähnlicher Tageszeit erneut aus und notiere die vier Items einzeln. Deute kleine Abweichungen nicht über: Messungen schwanken. Hast du die Zahl nicht mit deinem Partner besprochen, benutze sie nicht als Argument.
+
 ## Wann lohnt es sich, Hilfe zu suchen?
 
-Wenn die Beziehung anhaltende Angst, gedrückte Stimmung oder Schlafstörungen verursacht oder ihr nicht mehr miteinander sprechen könnt, such eine Psychologin oder einen Psychologen oder eine Paar- und Familientherapeutin bzw. einen -therapeuten auf. Wenn du Angst vor deinem Partner hast, weil er dich misshandelt, bedroht oder kontrolliert, geht deine Sicherheit vor: Such eine vertraute Person oder eine helfende Fachkraft. Du kannst jederzeit mit jemandem sprechen: 116-123 ist die Nummer des Lelki Elsősegély Telefonszolgálat (ungarischer telefonischer Seelsorge-Erstdienst). Wenn dein Leben in unmittelbarer Gefahr ist, ruf die 112 an.
+Wenn die Beziehung anhaltende Angst, gedrückte Stimmung oder Schlafstörungen verursacht oder ihr nicht mehr miteinander sprechen könnt, such eine Psychologin oder einen Psychologen oder eine Paar- und Familientherapeutin bzw. einen -therapeuten auf. Wenn du Angst vor deinem Partner hast, weil er dich misshandelt, bedroht oder kontrolliert, geht deine Sicherheit vor: Such eine vertraute Person oder eine helfende Fachkraft. Du kannst jederzeit mit jemandem sprechen: 116-123 ist die Nummer des Lelki Elsősegély Telefonszolgálat (ungarischer telefonischer Seelsorge-Erstdienst). Wenn dein Leben in unmittelbarer Gefahr ist, ruf die 112 an. Zeichen von Kontrolle und Misshandlung können sein: Dein Partner bestimmt, wen du treffen darfst; kontrolliert dein Telefon, dein Geld oder deine Wege; demütigt oder bedroht dich, oder du musst seine Reaktion fürchten, wenn du Nein sagst. Wenn dir das bekannt vorkommt, bist du nicht schuld, und es lohnt sich, so bald wie möglich bei einer Vertrauensperson oder Fachleuten Hilfe zu suchen.
 
 ## Literatur und Grenzen {d}
 

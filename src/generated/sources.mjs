@@ -4452,6 +4452,18 @@ export const sourcesData8={
   "Az eredeti közlemény (RRS-10)",
   "https://doi.org/10.1023/A:1023910315561",
   2003
+ ],
+ "schwartz2002": [
+  "Schwartz és mtsai · Maximizing versus satisficing: happiness is a matter of choice",
+  "Kérdőíves és kísérleti vizsgálatok (hét minta, négy vizsgálat)",
+  "12416921",
+  2002
+ ],
+ "iyengar2006": [
+  "Iyengar és mtsai · Doing better but feeling worse. Looking for the \"best\" job undermines satisfaction",
+  "Követéses vizsgálat (végzős hallgatók álláskeresése)",
+  "16466422",
+  2006
  ]
 }
 // lusta betöltés: src/core/sources.mjs (a bundle-ben a modul beágyazott, ott ez a bejegyzés pótolja a dinamikus importot)

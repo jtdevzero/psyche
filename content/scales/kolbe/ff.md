@@ -5,7 +5,7 @@ instrument: kolbe
 tier: B
 status: mintafejezet
 review: nincs
-sources: [toli2016]
+sources: [toli2016, schwartz2002, iyengar2006]
 related: [kolbe.ft, kolbe.qs, kolbe.im, bf.O, bf.C, ft.Q]
 updated: 2026-12-15
 ---
@@ -22,7 +22,7 @@ updated: 2026-12-15
 
 A skála hat állítást tartalmaz, amelyeket 1-től 5-ig értékelsz. Négy szól a gondos utánajárásról, az adatgyűjtésről, az opciók összehasonlításáról és a precíz fogalmazásról; kettő fordított: az egyik a lényeg és a részletek unalma, a másik a kevés információból hozott gyors döntés. A fordított tételeknél a magas egyetértés csökkenti a pontot. Az átlag átváltása: (átlag − 1) / 4 × 9 + 1, kerekítve, így lesz egész szám egytől tízig.
 
-[magyarázat] Ez fontos különbség: a hivatalos Kolbe A Index kényszerválasztásos, védett, fizetős eszköz, a miénk viszont ennél egyszerűbb Likert-skála. Az egyezést a hivatalos mérőeszközzel nem állítjuk, és nem is vizsgáltuk.
+[magyarázat] A hivatalos Kolbe A Index kényszerválasztásos, védett, fizetős eszköz, a miénk viszont ennél egyszerűbb Likert-skála. Az egyezést a hivatalos mérőeszközzel nem állítjuk, és nem is vizsgáltuk.
 
 [kutatás] A Kolbe-modellre vonatkozóan PubMed-ben nem találtam olyan megbízható validációs vizsgálatot, amelyre építhetnék; a „konáció” fogalmát ezért elméleti modellként kezelem.
 
@@ -36,13 +36,17 @@ Egy lehetséges kör: nagy a tét vagy nagy a bizonytalanság, ezért még egy f
 
 [modell] A modell logikája: nem az dönt, melyik út az okosabb, hanem hogy a természetes tempód találkozik-e a környezet elvárásával. Egy kutatócsoportban a Tényfeltáró mód kincs, egy gyors tűzoltásnál teher.
 
+[kutatás] Az információgyűjtés és az elégedettség viszonyáról szólnak a maximalizálás vizsgálatai. Schwartz és mtsai (2002) hét mintában azt találták, hogy a „mindig a legjobbat keresők” (maximalizálók) körében a boldogság, az optimizmus, az önbecsülés és az életelégedettség alacsonyabb, a depresszió, a perfekcionizmus és a megbánás magasabb. Iyengar és mtsai (2006) végzős hallgatók álláskeresését követték: a magasabb maximalizálási hajlamúak 20%-kal magasabb kezdőfizetésű állást szereztek, de elégedetlenebbek voltak vele, és több negatív érzelmet éltek át; ezt részben a külső információforrásokra való erősebb támaszkodás közvetítette.
+
+[magyarázat] A maximalizálás nem azonos a Tényfeltáró móddal: mindkettő az információról szól, de a maximalizáló a „legjobbat” keresi, a Tényfeltáró a biztos talajt. Az eredmény mégis jelzi, hogy több információ nem mindig jelent nagyobb elégedettséget, és érdemes előre megmondanod, mikor elég.
+
 [kutatás] Egy 29 kísérletet összegző metaanalízis szerint a konkrét „ha-akkor” tervek, amelyek megmondják, mikor és mit teszel, nagy hatással segítették a célok elérését klinikai vagy tünetekkel jellemzett mintákban (Toli és mtsai, 2016).
 
 [magyarázat] Ez nem a Tényfeltáró módról szól, de gyakorlati szempontból hasznos: ha az utánajárás nálad lassítja a döntést, egy előre rögzített „ha eddig nem találok többet, akkor döntök” terv segíthet.
 
 ## Honnan alakulhat ki {d}
 
-Biztosat nem tudunk, de néhány lehetséges út kínálkozik. [modell] Egy: eleve így vagy huzalozva, előbb megérteni, aztán lépni. Kettő: tanultad, mert az alapos munkát értékelték körülötted. Három: egy elhamarkodott döntés ára megtanított az utánajárásra. Négy: a hivatásod, mondjuk jogi, orvosi vagy könyvvizsgálói munka, naponta gyakoroltatja a részletek figyelését.
+Biztosat nem tudunk, de néhány lehetséges út kínálkozik. [modell] Az első: eleve így működsz, előbb megérteni, aztán lépni. A második: megtanultad, mert az alapos munkát értékelték körülötted. A harmadik: egy elhamarkodott döntés ára megtanított az utánajárásra. A negyedik: a hivatásod, mondjuk jogi, orvosi vagy könyvvizsgálói munka, naponta gyakoroltatja a részletek figyelését.
 
 [magyarázat] Mindez csak feltevés; hogy nálad melyik játszik, azt a kérdőívből nem lehet kiolvasni.
 
@@ -50,7 +54,7 @@ Biztosat nem tudunk, de néhány lehetséges út kínálkozik. [modell] Egy: ele
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-Itt a biztonság, az áttekinthetőség és a megalapozott döntés vágya dolgozik. Baj ott kezdődik, ahol a határidő sürget, te meg még nem érzed szilárdnak a talajt. Aki ebben a módban inkább ellenálló, az a „túl sokat kérdezel” megjegyzésektől kerülhet zavarba.
+[magyarázat] Itt a biztonság, az áttekinthetőség és a megalapozott döntés vágya dolgozik. Baj ott kezdődik, ahol a határidő sürget, te meg még nem érzed szilárdnak a talajt. Aki ebben a módban inkább kezdeményező, a „túl sokat kérdezel” megjegyzésektől kerülhet zavarba; aki inkább ellenálló, azt a „még nem tudod eleget” kérdések zavarhatják.
 
 ## Tipikus automatikus gondolatok
 
@@ -94,9 +98,13 @@ Itt a biztonság, az áttekinthetőség és a megalapozott döntés vágya dolgo
 
 **Tényfeltáró és intelligencia.** A mód nem képességet, hanem ösztönös módszert ír le.
 
+**Tényfeltáró és Nyitottság, Lelkiismeretesség (bf.O, bf.C).** A Nyitottság az új élmények és gondolatok iránti kíváncsiság, a Lelkiismeretesség a szervezettség és a gondosság; a Tényfeltáró azt mutatja, mennyi információt gyűjtesz döntés előtt. Lehetsz kíváncsi és gyors döntő, vagy gondos és kevés háttérrel is megelégedő; a három nem azonos.
+
+[magyarázat] **Tényfeltáró és perfekcionizmus, ellenőrzési kényszer.** A perfekcionizmus vagy a kényszeres ellenőrzés mögött nem információszükséglet, hanem szorongás állhat: ha az utánajárás nem csökkenti a bizonytalanságot, hanem újabb ellenőrzést szül, az már nem munkamód-kérdés. Erről a „Mikor érdemes segítséget kérni?” szakasz szól.
+
 ## Alacsony, közepes és magas pontszám {d}
 
-A hármas beosztás (ellenálló, rugalmas, kezdeményező) ennek a kérdőívnek a saját, helyi konvenciója; a határokat nem publikált értékekből vettük, és nem klinikai küszöbök.
+A hármas beosztás (ellenálló, rugalmas, kezdeményező) ennek a kérdőívnek a saját, helyi konvenciója, nem klinikai küszöb. A Kolbe-rendszer is használ hasonló zónákat, de a hivatalos határokat itt nem tudtam ellenőrizni, és az egyezést nem állítjuk.
 
 **1–3 (ellenálló).** Hamar döntesz, kevés információból is elindulsz, és a részletek inkább zavarnak. Erőssége a tempó; a vakfolt a kihagyott részlet.
 
@@ -105,6 +113,8 @@ A hármas beosztás (ellenálló, rugalmas, kezdeményező) ennek a kérdőívne
 **7–10 (kezdeményező).** Megalapozottság nélkül nehezen indulsz el. Erőssége az alaposság; a vakfolt, hogy a döntés ellenére is sokat vársz.
 
 Egyik sáv sem jobb a másiknál, és a szám nem teljesítményt mutat.
+
+[modell] **A négy mód együtt.** A négy módot (Tényfeltáró, Rendszerező, Gyorsindító, Megvalósító) érdemes egymás mellett olvasni. Magas Tényfeltáró és alacsony Gyorsindító: sokat gyűjtesz, és nehezen vágsz bele; előre rögzített időkeret segíthet. Magas Tényfeltáró és magas Gyorsindító: sok információt akarsz, és gyorsan is szeretnél dönteni, a feszültség belül is megjelenhet. Alacsony Tényfeltáró és magas Rendszerező: kevés háttérrel is rendezetten haladsz, a részletek viszont kimaradhatnak. Ezek modell-olvasatok; hat tétel finom profilozásra nem alkalmas.
 
 ## Esetek
 
@@ -116,9 +126,9 @@ Zsolt minden szerződéshez kikeresi a korábbi eseteket. Kollégái szerint las
 
 [példa] Zsoltnál az utánajárás erősség, a határidő viszont feszít.
 
-> „Mikor elég az utánajárás?”
-> „Ha minden precedenst láttam.”
-> „Legyen három, és utána döntünk.”
+> Kolléga: „Mikor elég az utánajárás?”
+> Zsolt: „Ha minden precedenst láttam.”
+> Kolléga: „Legyen három, és utána döntünk.”
 
 Zsolt bevezeti a „három precedens” szabályt.
 
@@ -130,9 +140,9 @@ Eszter gyorsan dönt a témaválasztásnál, aztán a dolgozat felénél derül 
 
 [példa] Eszternél a gyors döntés lendületet ad, de a hiányzó háttér utólag költséges.
 
-> „Mit néztél meg a téma előtt?”
-> „Semmit, éreztem, hogy jó lesz.”
-> „Mi lenne, ha egy délutánt rászánnál a háttérre?”
+> Témavezető: „Mit néztél meg a téma előtt?”
+> Eszter: „Semmit, éreztem, hogy jó lesz.”
+> Témavezető: „Mi lenne, ha egy délutánt rászánnál a háttérre?”
 
 Eszter egy rövid áttekintő olvasással kezd.
 
@@ -144,13 +154,15 @@ Márton a pontosságra épít. A fiatalabb kollégák kérdéseire hosszan, adat
 
 [példa] Mártonnál a precizitás érték, a kommunikáció viszont nehézkessé válik.
 
-> „A lényeget szeretném tudni.”
-> „De a háttér nélkül félrevezető lenne.”
-> „Mondd el két mondatban, a többit kérésre.”
+> Fiatal kolléga: „A lényeget szeretném tudni.”
+> Márton: „De a háttér nélkül félrevezető lenne.”
+> Vezető: „Mondd el két mondatban, a többit kérésre.”
 
 Márton először a lényeget mondja el, utána kérdez, kell-e a részlet.
 
 [kérdés] Mit tudsz két mondatban elmondani a legfontosabbról?
+
+[példa] **Két pólus egy csapatban.** Dóra gyorsan dönt, és két mondatban tájékoztat; Gergely mindent dokumentál, és három forrást kér. A projektindításon Dóra türelmetlen, Gergely feszült. Megállapodnak: Dóra megadja a döntés alapját két mondatban, Gergely pedig megmondja, melyik adat változtatná meg a döntést. Mindketten kapnak valamit abból, amire szükségük van.
 
 **Mit mutat a három történet együtt?** Zsoltnál az utánajárás határa, Eszternél a hiányzó háttér, Mártonnál a közlés mértéke volt a téma. Ugyanaz a mód akkor segít, ha tudod, mikor van elég.
 
@@ -201,10 +213,10 @@ Kis tétű dologban (étterem, film) dönts öt percen belül.
 
 ## Mikor érdemes segítséget kérni?
 
-Nem munkamód-kérdés, ha az utánajárás mögött állandó aggodalom vagy ismétlődő ellenőrzési kényszer rejlik, és ez az alvásodat, a munkádat vagy a kapcsolataidat rontja: ilyenkor pszichológus vagy háziorvos jó első kapcsolat. Önbántás gondolatánál a 116-123 ingyen hívható Lelki Elsősegély segít; azonnali veszélyben tárcsázd a 112-t.
+Nem munkamód-kérdés, ha az utánajárás mögött állandó aggodalom vagy ismétlődő ellenőrzési kényszer rejlik, és ez az alvásodat, a munkádat vagy a kapcsolataidat rontja: ilyenkor pszichológus vagy háziorvos jó első kapcsolat. Önbántás gondolatánál a 116-123 ingyen hívható Lelki Elsősegély segít; azonnali veszélyben tárcsázd a 112-t. Jelek, hogy már nem munkamódról van szó: a döntés napokig megoldhatatlannak tűnik még kis tétnél is; az utánajárás csak rövid megnyugvást ad, és mindig újabb ellenőrzés kell; a gondolatok percekig keringenek és fájnak; vagy a döntésképtelenség mellett szorongás, alvászavar vagy tartós lehangoltság is jelentkezik.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A ha-akkor tervekről szóló metaanalízis (Toli és mtsai, 2016) a gyakorlati javaslat háttere; a Tényfeltáró módról közvetlen kutatást nem találtam.
+[kutatás] A ha-akkor tervekről szóló metaanalízis (Toli és mtsai, 2016) a gyakorlati javaslat háttere, a maximalizálás és az elégedettség viszonyáról Schwartz és mtsai (2002) és Iyengar és mtsai (2006) számolt be; a Tényfeltáró módról közvetlen kutatást nem találtam.
 
 A Kolbe A Index védett, kereskedelmi eszköz; ez az oldal helyi, a modell alapján írt változat, amely nem azonos vele, és nem mér egyezést. Magyar validációját nem találtam, a sávokat mi húztuk, a szöveget szakember nem nézte át. A „konáció” egy modell, nem bizonyított pszichológiai tény, és a mód nem típus. Ha a téma tartósan nyomaszt, szakembernél segítséget találhatsz; a 116-123-at bármikor hívhatod, veszélyben a 112-t.

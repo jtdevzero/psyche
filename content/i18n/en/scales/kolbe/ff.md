@@ -15,7 +15,7 @@ title: Fact Finder (Action Modes)
 
 The scale contains six statements, which you rate from 1 to 5. Four are about careful follow-up, collecting data, comparing options and precise wording; two are reversed: one is about boredom with the main point and the details, the other about quick decisions made on little information. For the reversed items, high agreement lowers the score. The conversion of the average: (average − 1) / 4 × 9 + 1, rounded, so that it becomes a whole number from one to ten.
 
-[magyarázat] This is an important difference: the official Kolbe A Index is a forced-choice, proprietary, paid instrument, while ours is a simpler Likert scale than that. We do not claim agreement with the official instrument, and we have not examined it.
+[magyarázat] The official Kolbe A Index is a forced-choice, proprietary, paid instrument, while ours is a simpler Likert scale than that. We do not claim agreement with the official instrument, and we have not examined it.
 
 [kutatás] For the Kolbe model I found no reliable validation study in PubMed that I could build on; I therefore treat the concept of "conation" as a theoretical model.
 
@@ -29,13 +29,17 @@ One possible cycle: the stakes are high or the uncertainty is great, so you look
 
 [modell] The logic of the model: what decides is not which path is smarter, but whether your natural tempo meets the expectation of the environment. In a research group the Fact Finder mode is a treasure, in quick firefighting it is a burden.
 
+[kutatás] Studies of maximizing deal with the relationship between gathering information and satisfaction. Schwartz et al. (2002) found in seven samples that among people who always look for the best (maximizers), happiness, optimism, self-esteem and life satisfaction are lower, and depression, perfectionism and regret are higher. Iyengar et al. (2006) followed final-year students' job searches: those with higher maximizing tendencies secured jobs with 20% higher starting salaries but were less satisfied with them and experienced more negative affect; this was partly mediated by a greater reliance on external sources of information.
+
+[magyarázat] Maximizing is not the same as the Fact Finder mode: both concern information, but the maximizer looks for the "best," the Fact Finder for solid ground. The result still indicates that more information does not always mean greater satisfaction, and it is worth deciding in advance when it is enough.
+
 [kutatás] According to a meta-analysis summarizing 29 experiments, concrete "if-then" plans, which say when and what you will do, helped with reaching goals to a large degree in clinical or symptom-defined samples (Toli et al., 2016).
 
 [magyarázat] This is not about the Fact Finder mode, but it is useful from a practical point of view: if following up slows your decisions, a pre-set "if I don't find more by this point, then I decide" plan can help.
 
 ## Where it can come from {d}
 
-We cannot know for sure, but a few possible paths present themselves. [modell] One: you are simply wired this way, to understand first, then step. Two: you learned it, because thorough work was valued around you. Three: the price of a hasty decision taught you to follow up. Four: your profession, say legal, medical or auditing work, makes you practice attention to detail daily.
+We cannot know for sure, but a few possible paths present themselves. [modell] The first: you simply work this way, understanding first, then stepping. The second: you learned it, because thorough work was valued around you. The third: the price of a hasty decision taught you to follow up. The fourth: your profession, say legal, medical or auditing work, makes you practice attention to detail daily.
 
 [magyarázat] All this is only supposition; which one is at play for you cannot be read from the questionnaire.
 
@@ -43,7 +47,7 @@ We cannot know for sure, but a few possible paths present themselves. [modell] O
 
 ## Unmet needs and inner conflict
 
-Here the wish for safety, clarity and a well-founded decision is at work. Trouble starts where the deadline presses, and you do not yet feel the ground is solid. Someone who is rather resistant in this mode may be embarrassed by remarks like "you ask too much".
+[magyarázat] Here the wish for safety, clarity and a well-founded decision is at work. Trouble starts where the deadline presses, and you do not yet feel the ground is solid. Someone who is rather initiating in this mode may be embarrassed by remarks like "you ask too much"; someone who is rather resistant may be bothered by questions like "you don't know enough yet."
 
 ## Typical automatic thoughts
 
@@ -87,9 +91,13 @@ Here the wish for safety, clarity and a well-founded decision is at work. Troubl
 
 **Fact Finder and intelligence.** The mode describes not an ability but an instinctive method.
 
+**Fact Finder and Openness, Conscientiousness (bf.O, bf.C).** Openness is curiosity about new experiences and ideas, Conscientiousness is orderliness and carefulness; the Fact Finder shows how much information you gather before deciding. You can be curious and a fast decider, or careful and content with little background; the three are not the same.
+
+[magyarázat] **Fact Finder and perfectionism, checking compulsion.** Behind perfectionism or compulsive checking there may be not a need for information but anxiety: if following up does not reduce uncertainty but breeds more checking, it is no longer a question of work style. The section "When is it worth seeking help?" deals with this.
+
 ## Low, medium and high score {d}
 
-The three-way division (resistant, flexible, initiating) is this questionnaire's own local convention; the boundaries were not taken from published values, and they are not clinical thresholds.
+The three-way division (resistant, flexible, initiating) is this questionnaire's own local convention, not a clinical threshold. The Kolbe system also uses similar zones, but I could not verify the official boundaries here, and we do not claim agreement.
 
 **1–3 (resistant).** You decide quickly, you set off on little information, and details rather bother you. The strength is tempo; the blind spot is the missed detail.
 
@@ -98,6 +106,8 @@ The three-way division (resistant, flexible, initiating) is this questionnaire's
 **7–10 (initiating).** Without a firm basis you find it hard to set off. The strength is thoroughness; the blind spot is that you wait a lot even after the decision.
 
 Neither band is better than the other, and the number does not show performance.
+
+[modell] **The four modes together.** It is worth reading the four modes (Fact Finder, Follow Thru, Quick Start, Implementor) side by side. High Fact Finder and low Quick Start: you gather a lot and find it hard to start; a pre-set time frame can help. High Fact Finder and high Quick Start: you want a lot of information and also want to decide fast, and the tension may show up inside you. Low Fact Finder and high Follow Thru: you proceed in an orderly way with little background, but details may be missed. These are model readings; six items are not suited to fine profiling.
 
 ## Cases
 
@@ -109,9 +119,9 @@ For every contract Zsolt looks up earlier cases. According to his colleagues he 
 
 [példa] For Zsolt following up is a strength, but the deadline strains him.
 
-> "When is following up enough?"
-> "When I have seen every precedent."
-> "Let it be three, and then we decide."
+> Colleague: "When is following up enough?"
+> Zsolt: "When I have seen every precedent."
+> Colleague: "Let it be three, and then we decide."
 
 Zsolt introduces the "three precedents" rule.
 
@@ -123,9 +133,9 @@ Eszter decides quickly on a topic, and then halfway through the paper it turns o
 
 [példa] For Eszter quick decisions give momentum, but the missing background is costly afterwards.
 
-> "What did you look at before the topic?"
-> "Nothing, I felt it would be good."
-> "What if you gave an afternoon to the background?"
+> Supervisor: "What did you look at before the topic?"
+> Eszter: "Nothing, I felt it would be good."
+> Supervisor: "What if you gave an afternoon to the background?"
 
 Eszter starts with a short overview reading.
 
@@ -137,13 +147,15 @@ Márton builds on accuracy. To the younger colleagues' questions he answers at l
 
 [példa] For Márton precision is a value, but communication becomes cumbersome.
 
-> "I'd like to know the main point."
-> "But without the background it would be misleading."
-> "Tell me in two sentences, the rest on request."
+> Younger colleague: "I'd like to know the main point."
+> Márton: "But without the background it would be misleading."
+> Manager: "Tell me in two sentences, the rest on request."
 
 Márton first tells the main point, then asks whether the detail is needed.
 
 [kérdés] What can you say in two sentences about the most important thing?
+
+[példa] **Two poles in one team.** Dóra decides quickly and informs in two sentences; Gergely documents everything and asks for three sources. At the project kick-off Dóra is impatient, Gergely tense. They agree: Dóra gives the basis of the decision in two sentences, and Gergely says which piece of data would change the decision. Both get something of what they need.
 
 **What do the three stories show together?** For Zsolt the topic was the limit of following up, for Eszter the missing background, for Márton the amount of communication. The same mode helps when you know when there is enough.
 
@@ -194,10 +206,10 @@ On something with small stakes (restaurant, film), decide within five minutes.
 
 ## When is it worth asking for help?
 
-It is not a question of work style if behind the following up there is constant worry or a repeating compulsion to check, and this worsens your sleep, your work or your relationships: in that case a psychologist or a family doctor is a good first contact. If you have thoughts of hurting yourself, the free Lelki Elsősegély (mental health first-aid line) at 116-123 (Hungary) can help; in immediate danger dial 112. If you are outside Hungary, call your local emergency number (112 in the EU).
+It is not a question of work style if behind the following up there is constant worry or a repeating compulsion to check, and this worsens your sleep, your work or your relationships: in that case a psychologist or a family doctor is a good first contact. If you have thoughts of hurting yourself, the free Lelki Elsősegély (mental health first-aid line) at 116-123 (Hungary) can help; in immediate danger dial 112. If you are outside Hungary, call your local emergency number (112 in the EU). Signs that it is no longer about work style: a decision seems unsolvable for days even over small stakes; following up gives only brief relief and more checking is always needed; thoughts circle for minutes and hurt; or besides indecision, anxiety, sleep problems or lasting low mood appear.
 
 ## Literature and limits {d}
 
-[kutatás] The meta-analysis on if-then plans (Toli et al., 2016) is the background to the practical suggestion; I found no direct research on the Fact Finder mode.
+[kutatás] The meta-analysis on if-then plans (Toli et al., 2016) is the background to the practical suggestion, and Schwartz et al. (2002) and Iyengar et al. (2006) reported on the relationship between maximizing and satisfaction; I found no direct research on the Fact Finder mode.
 
 The Kolbe A Index is a proprietary, commercial instrument; this page is a local version written on the basis of the model, which is not identical to it, and does not measure agreement. I found no Hungarian validation of it, we drew the bands ourselves, and no professional has reviewed the text. "Conation" is a model, not a proven psychological fact, and the mode is not a type. If the topic weighs on you for a long time, you can find help with a professional; you can call 116-123 (Hungary) at any time, in danger 112.

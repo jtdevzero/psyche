@@ -9,7 +9,7 @@ title: Teamwork
 
 [modell] The VIA system places teamwork under the virtue of justice: you work together with others, the common goal matters to you, and you stay loyal to your group. Three statements cover it, and you answer each on a scale from one to five. The total falls between 3 and 15, and the higher it is, the more often you see this trait in yourself.
 
-[magyarázat] The number does not tell you whether you are a good teammate. It shows how much you recognize yourself in a pattern of working for a group.
+[magyarázat] The number does not tell you whether you are a good teammate. It shows how much you feel this attitude is yours.
 
 [kérdés] Which group would you most gladly give your free time to, and why that one in particular?
 
@@ -17,17 +17,21 @@ title: Teamwork
 
 The items of the VIA version running in the app describe teamwork like this: you enjoy working in a team, the group's result is important to you, and you are loyal to the groups you belong to. The five-point answers (no, rather not, sometimes, often, very much) add up to the score, and there is no reverse-scored item.
 
+[modell] The VIA framework contains 24 character strengths and six virtues; teamwork belongs to the virtue of justice. The official VIA-IS has several items per strength; this is the app's three-item local version, so the score is not the official result.
+
 Do not be misled by the name: what you see is not the official VIA-IS but a shortened in-house version, and I found no Hungarian validation for it. Three items can give you a faint outline at most.
 
 There is no data on how you actually perform in shared work, nor on whether your group deserves your loyalty. Someone who stays on in a workplace with a poor atmosphere can get just as high a total. The risks of overcommitting and of dissolving into the group are also left out.
 
 ## How it works {d}
 
-[modell] This strength has three layers. The first is joy: it feels good to work together, not only to deliver a result. The second is the direction of your attention: you turn toward the group's goal, not only toward your own task. The third is loyalty, meaning that you stick with the shared cause even when you are not the one who gets the recognition.
+[modell] This chapter splits the strength into three sides; this is our own construction, not the official VIA division. The first is joy: it feels good to work together, not only to deliver a result. The second is the direction of attention: you turn toward the group's goal, not only toward your own task. The third is loyalty, that is, sticking with the common cause even when you are not the one being recognized.
+
+[modell] One possible cycle: the thought is "if I don't take it on, the team will be in trouble"; the feeling is responsibility and tension; in the body tiredness, tight shoulders; the behavior is that you say yes; the consequence is that the team is grateful but the load grows, and saying no next time gets even harder.
 
 [kutatás] A meta-analysis examining the link between group cohesion and performance (Beal et al., 2003) found a stronger relationship when performance was measured as behavior and with an efficiency indicator, and when the workflow tied the members more closely together. In other words, belonging matters most where members really depend on one another.
 
-[kutatás] Another meta-analysis (Mesmer-Magnus and DeChurch, 2009; 72 studies) found that information sharing positively predicted team performance. So the practical face of the teamwork strength is often simple: you say what you know, and you listen to what the other person knows.
+[kutatás] According to another meta-analysis (Mesmer-Magnus and DeChurch, 2009; 72 studies), information sharing positively predicted team performance. Its practical face can be one side of teamwork: you say what you know and listen to what the other knows.
 
 [magyarázat] These studies are about groups, not about your personal strength. Nor do they say that someone who scores high will be a better team member.
 
@@ -39,7 +43,7 @@ Where this trait comes from cannot be read out of three statements; several expl
 
 [magyarázat] It is also possible that the team became important to you precisely because of lonely work or many disappointments. The score does not settle this.
 
-[kutatás] A meta-analysis of personality traits and leadership roles (Judge et al., 2002) found that extraversion is the most consistent correlate of becoming a leader, while agreeableness showed only a weak link. This is a reminder that the joy of belonging to a group and leading a group are two separate things.
+[kutatás] A meta-analysis of personality traits and leadership roles (Judge et al., 2002) found that extraversion is the most consistent correlate of becoming a leader, while agreeableness showed only a weak link. This is a reminder that the joy of belonging to a group and leading a group are two separate things. This is only indirectly related to the teamwork strength.
 
 ## Unmet needs and inner conflict
 
@@ -71,13 +75,13 @@ Maintaining cycle: you take on more, the team is grateful, the gratitude reinfor
 
 **Family.** A household is a team too; the question is whether the burdens are shared fairly, or whether you carry the invisible work.
 
-**Work.** This is where it is easiest to see, but also where the gap can be largest between truly shared goals and tasks that are only formally shared.
+**Work.** This is where it is easiest to see, but also where the gap can be largest between truly shared goals and tasks that are only formally shared. In remote and hybrid teams presence is less visible, so information sharing needs more conscious effort; in a volunteer community loyalty is often unpaid, and overcommitment is noticed later there too. Cultures may differ in how natural it is to put the group's interest first; we did not measure this here.
 
 ## Strengths and blind spots
 
 *Strengths:* reliability, commitment to a common goal, willingness to cooperate, appreciation of others' work.
 
-*Blind spots:* difficulty saying no, avoiding conflict for the sake of harmony, the danger of groupthink, your own needs pushed into the background.
+[magyarázat] *Blind spots:* difficulty saying no, avoiding conflict for the sake of harmony, the danger of groupthink (when the group's agreement becomes more important than the quality of the decision), overcommitment and pushing your own needs into the background. Signs of overcommitment can be: more and more frequent tiredness, irritability, commitments dragging on, sleep problems. Then saying no is not betrayal but a condition of lasting participation.
 
 ## Distinctions
 
@@ -87,7 +91,7 @@ Maintaining cycle: you take on more, the team is grateful, the gratitude reinfor
 
 **Adapting.** If you always act according to the majority's will, there may be another reason too, for example anxiety about rejection. The scale does not separate this out.
 
-**Social isolation.** If you end up in a group because you are left alone, that is not a strength but a need.
+**Social isolation.** If you look for a group because of loneliness, it may be more about the need for connection too, not necessarily about the strength of teamwork; that is not a problem, just a different question.
 
 ## Low, medium and high score {d}
 
@@ -135,7 +139,7 @@ Réka realizes that the quality of play is part of the shared goal as well, and 
 
 ### Kornélia, 52, hospital assistant
 
-Kornélia's ward was reorganized, and the new boss allows little say. Kornélia has stayed loyal, yet she is exhausted and dissatisfied.
+Kornélia's ward was reorganized, and the new boss allows little say. Kornélia has stayed loyal, yet she is exhausted and dissatisfied. If the exhaustion persists, it is worth her speaking to a doctor or a psychologist too.
 
 [példa] Here loyalty is a commitment to a structure that does not return it.
 
@@ -147,6 +151,8 @@ Kornélia's ward was reorganized, and the new boss allows little say. Kornélia 
 Together with her colleagues, Kornélia writes a short proposal to the manager, so the team's strength is directed toward change as well.
 
 [kérdés] Who are you really loyal to, and who only out of habit?
+
+[példa] **From a manager's point of view.** Gergely, a team leader, notices that Dénes always stays late and never speaks up. He does not praise the overtime but asks: "What if we distributed the next task?" Teamwork is thus a task for a leader too: distributing burdens fairly and not exploiting loyalty.
 
 ## Communication examples
 
@@ -190,6 +196,10 @@ Collect three things that you know and your team does not yet. Share at least on
 Tell a teammate what they brought to the work that it could not have done without.
 
 *Be careful:* make the thanks specific, and do not let it turn into a formula that runs in circles.
+
+## When is it worth seeking help?
+
+That the team matters a lot to you is not a problem in itself. It is worth seeking help if for weeks you have been exhausted or irritable because of overcommitment, you sleep badly, your relationships suffer because of work, or you are in a hurtful, humiliating team and cannot leave. A family doctor, a psychologist or the occupational health service can help first, and a confidential conversation matters a lot too. You can talk at any time: 116-123 is the number of the Lelki Elsősegély Telefonszolgálat (mental health first-aid line); in immediate danger call 112.
 
 ## Literature and limits {d}
 
