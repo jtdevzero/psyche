@@ -24,17 +24,21 @@ updated: 2026-12-15
 
 A PVQ-21 hagyomány-tételei két portréra épülnek. Az egyik olyan emberről szól, akinek fontos, hogy alázatos és szerény legyen, és igyekszik nem magára vonni a figyelmet. A másiknak fontos a hagyomány: a vallása vagy a családja által átadott szokásokat követi. A kérdés az, mennyire hasonlít rád ez az ember, 1-től 6-ig. A pontozás a válaszaidat a saját 21 tételes átlagodhoz méri, így a pozitív szám azt jelzi, hogy a hagyomány a te rangsorodban az átlag fölött áll.
 
-A használt fordítás helyi változat, hazai validációját nem találtam. Különösen figyelj arra, hogy a két tétel egymástól eltérő: valaki szerény, de nem követ hagyományokat; más ünnepel mindent a család módján, de közben szívesen áll a középpontban. A kettős tétel átlaga ezt kisimítja.
+A használt fordítás helyi változat, hazai validációját nem találtuk. Különösen figyelj arra, hogy a két tétel egymástól eltérő: valaki szerény, de nem követ hagyományokat; más ünnepel mindent a család módján, de közben szívesen áll a középpontban. A kettős tétel átlaga ezt kisimítja.
 
 Nem derül ki az eredményből, hogy vallásos vagy-e, hogyan viszonyulsz konkrét közösségekhez, és hogy az újtól való tartózkodás vagy az elmélyült kötődés áll-e mögötte. Nem derül ki az sem, hogy mások szerint szerény vagy-e. A −0,5 és +0,5 körüli sávok saját megegyezések.
+
+A hagyomány nem azonos a politikai konzervativizmussal, a nacionalizmussal vagy valamelyik párt melletti kiállással, és nem vallási hovatartozás: ezek mást mérnek, és a kettő egymástól függetlenül is előfordulhat. A centrált pontszám azt mondja meg, hogy a saját értékeid közt hol áll a hagyomány. Egy „alacsony” érték mellett is lehet, hogy a hagyomány még mindig fontos neked, csak más értékeid, például a függetlenség vagy a jóindulat fontosabbak.
 
 ## Hogyan működik {d}
 
 [modell] Az elmélet szerint a hagyomány azt a kötelékérzést fejezi ki, hogy az ember egy nála régebbi és nála nagyobb csoport része. Mellette a konformitás és a biztonság áll, mindhárom rendet és folytonosságot ad. Ellenkező oldalon az önirányítás és a stimuláció: a saját út és az újdonság. A hagyomány a szabályokhoz (konformitás) képest hosszabb időtávot és elfogadott jelentést hordoz.
 
-[kutatás] Egy háromrészes vizsgálatban (Bardi és Schwartz, 2003) a hagyomány és a stimuláció értéke jelezte legerősebben, hogy az ember ténylegesen azt teszi, amit fontosnak tart; a biztonság és a konformitás viszont alig. Úgy látszik, a hagyomány nemcsak vélemény, hanem látható cselekvés is.
+[kutatás] Egy háromrészes vizsgálatban (Bardi és Schwartz, 2003) a stimuláció és a hagyomány értéke kapcsolódott a legerősebben az ezeket kifejező viselkedéshez; a biztonság, a konformitás, a teljesítmény és a jóindulat csak kismértékben. A szerzők szerint a különbség részben a társas normákból eredhet. Úgy látszik, a hagyomány nemcsak vélemény, hanem látható cselekvés is.
 
-[kutatás] Fischer és Boer (2015) metaanalízise 14 országban, összesen 9935 fő adatait összegezte. A nyitottság vonása és a megőrzés értékcsoportja volt az egyik legerősebb kapcsolat, a hagyomány tehát gyakran a kevésbé újdonságkereső gondolkodáshoz társul. A fenyegetettebb környezetben azonban a vonások és értékek összefüggése gyengébb volt.
+[kutatás] Schwartz és munkatársai (2012) finomított elmélete a tíz értéket tizenkilencre bontja, hogy közeli motivációkat pontosabban lehessen megkülönböztetni. A PVQ-21 hagyomány-tételei ebből a finomításból nem használnak: két tételük (szerény, hagyománykövető) a tíz értékes rendszer egyetlen hagyomány-értékét fedi le, ezért az alázat és a hagyomány hangja itt együtt szerepel.
+
+[kutatás] Fischer és Boer (2015) metaanalízise 14 országban, összesen 9935 fő adatait összegezte. A nyitottság vonása és a megőrzés értékcsoportja között találták az egyik legerősebb összefüggést (az irányt az absztrakt nem részletezi, ezért itt nem állítjuk). A szerzők szerint a vonások és az értékek kapcsolata az extraverzió kivételével gyengébb volt azokban az országokban, ahol nagyobb volt az anyagi, ökológiai és társas fenyegetettség.
 
 [magyarázat] Mindez csak átlagos hajlam: egyes emberekről semmit sem állít, és nem tesz szűklátókörűvé senkit, aki a hagyományt becsüli.
 
@@ -48,7 +52,7 @@ Hogy nálad mi alakította a hagyomány súlyát, azt a szám nem mondja. Négy 
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A hagyomány mögött gyakran a hovatartozás, a gyökerek és az értelem szükséglete áll: tudni, honnan jövök és kinek vagyok folytatása. Ha ez hiányzott, a hagyomány iránti vágy különösen erős lehet.
+A hagyomány mögött gyakran a hovatartozás, a gyökerek és az értelem szükséglete áll: tudni, honnan jövök és kinek vagyok folytatása. Lehet, hogy ha ez hiányzott, a hagyomány iránti vágy különösen erős.
 
 A feszültség tipikusan így hangzik: „szeretném továbbvinni, de nem biztos, hogy mindenben egyetértek vele”. Vagy: „a családom így csinálja, de nekem mást jelent.” Ezek nem hűtlenségek, hanem két érték, a kötődés és a saját meggyőződés találkozása. A kihívás: mit őrzök meg, és mit alakítok át úgy, hogy megmaradjon, ami számomra az értéke.
 
@@ -66,7 +70,7 @@ A szerénység hangja halk: „nem akarom, hogy rólam szóljon”, „ez nem na
 - „Nem az én dolgom megváltoztatni.”
 - „Hálásnak kell lennem azért, amit kaptam.”
 
-Ezekben sok igaz van: sok szokás valóban hosszú tapasztalat összegzése. A torzítás akkor lép be, ha a „régi” már érvként elegendő, és nem kérdezed meg, minek a célja.
+Sok szokás valóban hosszú tapasztalat összegzése. A torzítás ott kezdődik, ha a „régi” már érvként elegendő, és nem kérdezed meg, minek a célja.
 
 ## Aktiváló helyzetek és fenntartó körök
 
@@ -80,9 +84,11 @@ A fenntartó kör: a hagyomány megtartása elismerést és közösséget ad, ez
 
 **Család.** Itt a legtermészetesebb: ünnepek, nevek, történetek, recept. A nemzedékek közti különbség ütközési pont lehet.
 
+**Barátság és közösség.** A hagyomány a barátok közt is megjelenik: évente visszatérő találkozó, közös ünnep, kórus, egyesület. Ha a hagyományos szokásaid nem esnek egybe a barátaidéval, érdemes szóba hozni, mi miért fontos, és együtt kialakítani valami újat.
+
 **Munka.** Kézműves, mesterségbeli hagyományokban a hagyomány erő; gyorsan változó ágazatban feszültséget okozhat.
 
-**Egészség.** A szokások, rituálék a gyász és a nehéz idők átvészelésében sokaknak támaszt adnak.
+**Egészség.** A rituálék a gyászban és a nehéz időkben sokaknak támaszt adnak.
 
 ## Erősségek és vakfoltok
 
@@ -90,7 +96,7 @@ A fenntartó kör: a hagyomány megtartása elismerést és közösséget ad, ez
 
 *Vakfoltok.* A túlzott hűség megakaszthatja a számára fontos változtatást, és a szerénység hátráltathatja, hogy a saját teljesítményedet vagy igényedet kimondd.
 
-[kutatás] 1161 felnőtt lengyel mintán (Bojanowska és Urbańska, 2021) a megőrzés értékcsoportja a jólléttel pozitívan járt együtt. Keresztmetszeti felmérés, nem mutat okot.
+[kutatás] 1161 felnőtt lengyel mintán (Bojanowska és Urbańska, 2021) a megőrzés értékcsoportja a nyitottság a változásra és az önmeghaladás mellett pozitívan kapcsolódott a hedonikus és az eudaimonikus jólléthez; a személyiségjegyek (például lelkiismeretesség, barátságosság) módosíthatták a kapcsolatot. Keresztmetszeti felmérés, nem mutat okot.
 
 ## Megkülönböztetés
 
@@ -108,7 +114,7 @@ A fenntartó kör: a hagyomány megtartása elismerést és közösséget ad, ez
 
 A tartományokat a saját átlagodhoz mért eltérés adja; a határokat mi húztuk.
 
-**Alacsony (−0,5 alatt).** A hagyomány és a szerénység nálad kevésbé hangsúlyos. Lehet önálló út, de járhat gyökértelenség-érzéssel, főleg ha egy családi szál megszakadt.
+**Alacsony (−0,5 alatt).** A hagyomány és a szerénység nálad kevésbé hangsúlyos. Lehet önálló út, de előfordulhat, hogy gyökértelenség-érzéssel jár, főleg ha egy családi szál megszakadt.
 
 **Közepes (−0,5 és +0,5).** Egyes szokásokat örömmel viszel tovább, másokat nem; megéri kideríteni, melyeket és miért.
 
@@ -118,7 +124,7 @@ Egyik eredmény sem ítélet.
 
 ## Esetek
 
-Eszter, Gábor és Zsuzsa költöttek; a hagyomány három eltérő módon él bennük.
+Eszter, Gábor és Zsuzsa kitalált szereplők; a hagyomány három eltérő módon él bennük.
 
 ### Eszter, 31 éves, grafikus Budapesten
 
@@ -135,7 +141,7 @@ A barátnője egyszer kérdez:
 
 Eszter elkezdi a saját kis ünnepét is: szombat reggeli sütés a barátaival.
 
-Ami feltűnő: a hagyomány nemcsak átvehető, hanem újrateremthető.
+A hagyomány nemcsak átvehető, hanem újrateremthető is.
 
 [kérdés] Milyen szokást vinnél át egy teljesen új környezetbe?
 
@@ -154,7 +160,7 @@ A fia egyszer megkérdezi:
 
 Gábor kijelöl egy polcot a fiúnak.
 
-Ami feltűnő: a hagyomány magja megmaradt, a szélén teret nyílt a változásnak.
+A hagyomány magja megmaradt, a szélén pedig tér nyílt a változásnak.
 
 [kérdés] Mi az, ami nálad a hagyomány lényege, és mi csupán megszokás?
 
@@ -172,7 +178,7 @@ A lánya megkérdezi:
 
 Zsuzsa meghívja a legidősebb unokáját, aki végül kíváncsian ott marad.
 
-Ami feltűnő: a szerénység és az átadás vágya között van egy közbülső út, a meghívás.
+A szerénység és az átadás vágya között van egy közbülső út, a meghívás.
 
 [kérdés] Kinek mesélnél a hagyományodról, ha nem félnél, hogy tukmálás?
 
@@ -231,4 +237,4 @@ A hagyományokhoz való hűség önmagában nem tünet. Keress szakembert, ha a 
 
 [kutatás] A fentiek a megnevezett kutatásokra épülnek, az áttekintő keretet Sagiv és Schwartz (2022) adja.
 
-Mind csoportszintű adat. A skála két helyi fordítású tétel, hazai validációt nem találtam, szakember nem lektorálta, és a hagyomány értéke nem diagnózis.
+Mind csoportszintű adat. A skála két helyi fordítású tétel, hazai validációt nem találtunk, szakember nem lektorálta, és a hagyomány értéke nem diagnózis.

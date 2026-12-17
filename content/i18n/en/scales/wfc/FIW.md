@@ -19,17 +19,21 @@ Family → work conflict is one of the two scales developed by Netemeyer and col
 
 The scale does not measure home load: a large family can get a low number if the workplace is flexible, a small household a high one if the workplace is rigid. What lies in the background, the number does not reveal. The Carlson conflict scale has a Hungarian validation (Ádám and Konkoly Thege, 2017); this ten-item set is a different instrument, and I found no Hungarian validation for it. I did not verify a band limit either.
 
+The items include punctual arrival and overtime, which suggest office work done in a fixed place. In remote or home-based work the boundary is different: work and home are in the same space, so "the family disturbs work" shows up there in everyday slippage (interruptions, a child in the background) rather than in being late. The scale does not handle this difference; in that case read the items more broadly and the score more cautiously.
+
 ## How it works {d}
 
 [kutatás] A meta-analysis linked conflict in both directions with work, family and general outcomes, and found the association within the same domain stronger (Amstad and colleagues, 2011).
 
-[kutatás] In a summary of longitudinal studies, conflict arriving from the family side and strain predicted each other too, but to a modest degree (β = 0.03 and 0.05; Nohe and colleagues, 2015). So the relationship may run in both directions, and in neither is it strong.
+[kutatás] In the meta-analysis of Nohe and colleagues (2015), summarizing 33 repeated-measures studies, conflict coming from the family predicted later strain (β = 0.03), and strain predicted later family conflict (β = 0.05). So the relationship is two-way, and not strong in either direction.
 
-[modell] The summary of Ford and colleagues (2007) also draws attention to cross-relationships between the two life domains. Accordingly, what is difficult at home can leave a mark at work as well.
+[kutatás] The review of Allen and colleagues (2000) discusses the consequences of conflict coming from work, that is, the opposite direction; it is background here. The meta-analysis of Ford and colleagues (2007) also draws attention to cross-relations between the two life domains. Accordingly, what is difficult at home can leave a mark at work too.
 
 ## Where it can come from {d}
 
 [modell] One possible route is the family situation itself: a small child, a sick parent, a caring task, a quarrel with your partner or an unequal distribution of housework. Another is missing support: if there is no flexible workplace, grandparent, babysitter or shared load, the home challenge slides into working hours. A third to consider is tension in the relationship: an unspoken quarrel can disturb you during working hours too.
+
+[magyarázat] The division of housework and care work is often not equal within a household, and this can put more time pressure on one person. We cite no data here on its extent (we have not reviewed a source for it), so do not read it as a general rule but as a question: who takes on how much of the home tasks, and who decides this?
 
 [magyarázat] These are possible routes; which one applies to you may be seen from your life situation. Doing a family task is not a fault; the conflict comes from the collision in time of two expectations.
 
@@ -87,6 +91,10 @@ Szilvia's mean is 5.8. The child is often ill, and she did not dare to tell her 
 
 [példa] The unspoken home burden surfaces at work.
 
+Szilvia says two sentences to her manager the following week: what the situation is and what she can commit to. The manager offers a more flexible time for meetings. The home situation has not changed, but the pressure at work has eased.
+
+[kérdés] Whom would you tell first what is hard at home, and what would you ask of them?
+
 ### Gergő, 50, son caring for a sick parent
 
 Gergő's mean is 6.4. Even at work his mind is on his parent's care.
@@ -94,7 +102,9 @@ Gergő's mean is 6.4. Even at work his mind is on his parent's care.
 > "When the phone rings, my stomach clenches."
 > "With whom could you share part of the caring?"
 
-[magyarázat] The course of caring is hard to foresee, and this is felt at work too. This is a feature of the situation, not of Gergő's personality.
+[magyarázat] The course of caring is hard to foresee, and this is felt at work too. This is a feature of the situation, not of Gergő's personality. Long-term caring can also burden the carer: if Gergő's sleep, appetite or mood worsens for a long time, or he feels exhausted, it is worth turning to a family doctor and handing over part of the care.
+
+Gergő finally takes on that his sibling takes over two afternoons a week. The care burden has not decreased, but the fear at work has eased. What has not changed: the calls still come unpredictably.
 
 ### Mónika, 28, graphic designer living without children
 
@@ -102,6 +112,8 @@ Mónika's mean is 2.2. She and her partner share the housework, and her workplac
 
 > "If there is trouble at home, we can talk it through."
 > "What helps this work the way it does?"
+
+Mónika spells out that the flexible workplace and the shared housework are what hold the situation up; if one of them ended, she would look at her score again.
 
 [kérdés] Which agreement or support helps most to keep home matters from disturbing your work?
 
@@ -119,17 +131,25 @@ If any exercise is too much, stop and turn to someone you trust.
 
 *Goal:* to recognise which home matters reach the workplace. *Time:* five minutes a day for a week. Write down when and what disturbed you.
 
+*Be careful:* do not judge; the diary is only observation.
+
 ### 2. Load map
 
 *Goal:* to survey the burdens. *Time:* about twenty minutes. List the home tasks, next to them who does them, and what you could pass on.
+
+*Be careful:* the list is not an audit; if it starts an argument in the family, put it aside and return to it at a calm moment.
 
 ### 3. An open conversation
 
 *Goal:* to say what you have so far kept to yourself. *Time:* a quarter of an hour. Tell your manager or a colleague what would ease your situation.
 
+*Be careful:* first assess how safe the workplace atmosphere is, and say only as much as you want to; your private life is not mandatory public information.
+
 ### 4. Backup plan
 
-*What it is good for:* preparing for unexpected situations. *How much:* ten minutes. Think through whom you could count on if something came up tomorrow.
+*Goal:* preparing for unexpected situations. *Time:* ten minutes. Think through whom you could count on if something came up tomorrow.
+
+*Be careful:* do not plan everything in advance; two names and one possible step are enough.
 
 ## When is it worth seeking help?
 

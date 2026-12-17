@@ -96,6 +96,14 @@ A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnapló
 - Tesztek: build-index, content-audit, content-trend, stamp-sw (--check), check, v4, content-lint, content-audit-test, consistency, perf-budget, translation-completeness, i18n-check --strict, verify-sources, partial, analysis, backup – mind zöld.
 - Nem módosult: verzió, pontozás (csak a content/special.mjs egy megjegyzése). A vizuális javaslatok a külön listában vannak, nincsenek megvalósítva.
 
+## 10.68 – Lektori javítások (02. csomag)
+
+- **Érintett fejezetek (9):** apo.M, ders.clarity, gott.risk, kolbe.im, mspss.SO, pvq.TR, smi.angry, tki.coop, wfc.FIW. A lektori jelentés 16 közepes, 31 kisebb észrevétele és 31 bővítési javaslata mind kezelve; 21 ellenőrizendő tételből 18-at PubMed-absztraktból ellenőriztünk (a `tools/content-audit.mjs` szerint a szószámok a szint sávjában maradtak, a közös szöveg mindenhol 10% alatt).
+- **Tartalmi javítások forrásellenőrzés alapján:** ders.clarity: a Honkalampi-metaanalízis d = 0,64 csak az azonosítás nehézségére igaz (a leírásé 0,44), a Seah–Coifman-kimenetek és a Niles-eredmény pontosítva; gott.risk: a 82,6% a vitából, a 92,7% a vita utáni beszélgetésből jósolt pontosság, a lépcső sorrendje a kérdőívé (kritika, megvetés, védekezés, falazás); pvq.TR: Bardi–Schwartz, Fischer–Boer és Bojanowska–Urbańska állítások az absztraktokhoz igazítva; smi.angry: Pilkington-sávok, Lewis-féle váratlan eredmény, a hiányzó „Nagyon alacsony” sáv; wfc.FIW: a Nohe-féle β-k iránya; ders.clarity: az alskálára az alkalmazás nem ad sávot, ezért a fejezet leíró olvasatnak nevezi.
+- **Új szakaszok és bővítések:** biztonsági „Vigyázz” sorok (apo, mspss, tki, wfc), a harag és az erőszak elhatárolása (smi), számolt példa (tki), a négy lovas kívülről/belülről párosa (gott), a négy mód áttekintése (kolbe), a távmunka, életszakaszok és gyász kiegészítései (wfc, mspss, ders).
+- **en/de:** 18 fordított fejezetfájl szerkezete igazítva a magyarhoz (gépi fordítás az új blokkokra); a csak szövegükben módosult bekezdések fordítása elavult lehet.
+- **Nem változott:** pontozás, kérdőívfájlok, mentésformátum, krízisblokk, VERSION.
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

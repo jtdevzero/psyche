@@ -21,13 +21,17 @@ Die verwendete Übersetzung ist eine lokale Fassung, eine ungarische Validierung
 
 Aus dem Ergebnis geht nicht hervor, ob du religiös bist, wie du zu bestimmten Gemeinschaften stehst und ob Zurückhaltung gegenüber dem Neuen oder eine tiefe Verbundenheit dahintersteht. Es geht auch nicht daraus hervor, ob andere dich für bescheiden halten. Die Bänder um −0,5 und +0,5 sind eigene Vereinbarungen.
 
+Tradition ist nicht dasselbe wie politischer Konservatismus, Nationalismus oder das Eintreten für eine Partei, und sie ist keine Religionszugehörigkeit: Das messen andere Dinge, und sie können unabhängig voneinander auftreten. Der zentrierte Wert sagt dir, wo die Tradition unter deinen eigenen Werten steht. Auch bei einem „niedrigen“ Wert kann dir Tradition noch wichtig sein, nur sind dir andere Werte, etwa Unabhängigkeit oder Wohlwollen, noch wichtiger.
+
 ## Wie es funktioniert {d}
 
 [modell] Nach der Theorie drückt Tradition das Gefühl der Verbundenheit aus, dass man Teil einer Gruppe ist, die älter und größer ist als man selbst. Neben ihr stehen Konformität und Sicherheit; alle drei geben Ordnung und Kontinuität. Auf der Gegenseite stehen Selbstbestimmung und Stimulation: der eigene Weg und das Neue. Im Vergleich zu Regeln (Konformität) trägt Tradition einen längeren Zeithorizont und eine akzeptierte Bedeutung.
 
-[kutatás] In einer dreiteiligen Untersuchung (Bardi und Schwartz, 2003) zeigten die Werte Tradition und Stimulation am stärksten an, dass ein Mensch tatsächlich tut, was er für wichtig hält; Sicherheit und Konformität dagegen kaum. Es scheint, dass Tradition nicht nur eine Meinung ist, sondern auch sichtbares Handeln.
+[kutatás] In einer dreiteiligen Untersuchung (Bardi und Schwartz, 2003) hingen die Werte Stimulation und Tradition am stärksten mit dem Verhalten zusammen, das sie ausdrückt; Sicherheit, Konformität, Leistung und Wohlwollen nur geringfügig. Nach Ansicht der Autoren kann der Unterschied teilweise von sozialen Normen herrühren. Es scheint, dass Tradition nicht nur eine Meinung, sondern auch sichtbares Handeln ist.
 
-[kutatás] Die Metaanalyse von Fischer und Boer (2015) fasste Daten aus 14 Ländern mit insgesamt 9935 Personen zusammen. Die Eigenschaft Offenheit und die Wertegruppe Bewahrung bildeten einen der stärksten Zusammenhänge, Tradition geht also oft mit einer weniger neuheitssuchenden Denkweise einher. In bedrohteren Umfeldern war der Zusammenhang zwischen Eigenschaften und Werten jedoch schwächer.
+[kutatás] Die verfeinerte Theorie von Schwartz und Kolleginnen und Kollegen (2012) unterteilt die zehn Werte in neunzehn, damit nahe Motivationen genauer unterschieden werden können. Die Tradition-Items des PVQ-21 nutzen diese Verfeinerung nicht: Ihre beiden Items (bescheiden, traditionsbewusst) decken den einen Traditionswert des Zehn-Werte-Systems ab, weshalb die Stimmen von Demut und Tradition hier zusammen erscheinen.
+
+[kutatás] Die Metaanalyse von Fischer und Boer (2015) fasste Daten von 9935 Personen aus 14 Ländern zusammen. Zwischen dem Persönlichkeitsmerkmal Offenheit und der Wertegruppe Bewahrung fanden sie einen der stärksten Zusammenhänge (die Richtung nennt das Abstract nicht, deshalb behaupten wir sie hier nicht). Nach Angaben der Autoren war der Zusammenhang zwischen Merkmalen und Werten mit Ausnahme der Extraversion schwächer in Ländern mit größerer finanzieller, ökologischer und sozialer Bedrohung.
 
 [magyarázat] All das ist nur eine durchschnittliche Neigung: Über einzelne Menschen sagt sie nichts aus und macht niemanden engstirnig, der Tradition schätzt.
 
@@ -72,6 +76,8 @@ Der aufrechterhaltende Kreislauf: Das Festhalten an der Tradition bringt Anerken
 **Partnerschaft.** Die Traditionen zweier Familien treffen aufeinander: bei wem gefeiert wird, nach welchem Brauch das Kind erzogen wird. Hier besteht die Aufgabe darin, eine neue gemeinsame Tradition zu bilden. Wenn du im Namen der Tradition Zwang, Demütigung oder Gewalt erfährst, ist das kein kultureller Wert, sondern Gefahr.
 
 **Familie.** Hier ist sie am natürlichsten: Feiertage, Namen, Geschichten, Rezepte. Der Unterschied zwischen den Generationen kann ein Reibungspunkt sein.
+
+**Freundschaft und Gemeinschaft.** Tradition zeigt sich auch unter Freunden: ein jährliches Treffen, ein gemeinsames Fest, ein Chor, ein Verein. Wenn deine traditionellen Bräuche nicht mit denen deiner Freunde zusammenfallen, lohnt es sich anzusprechen, warum was wichtig ist, und gemeinsam etwas Neues zu schaffen.
 
 **Arbeit.** In handwerklichen, berufsständischen Traditionen ist Tradition eine Stärke; in einer sich schnell wandelnden Branche kann sie Spannung verursachen.
 

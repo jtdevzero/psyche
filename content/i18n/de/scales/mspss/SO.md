@@ -39,6 +39,8 @@ Der Wert hält die Wahrnehmung fest, nicht die tatsächlich erhaltene Hilfe und 
 
 Das Grundbedürfnis ist, dass es jemanden gibt, der auf dich achtet und dem auch du wichtig bist. Der Konflikt liegt oft darin, dass du jemanden nah heranlassen möchtest und zugleich fürchtest, zur Last zu werden oder dass deine Bitte abgelehnt wird.
 
+[magyarázat] Die Angst, „zur Last zu werden“, klingt oft so: „Er hat auch seine Sorgen“, „Ich will nicht, dass er sich um mich sorgt“, „später, wenn es weniger wichtig ist“. Dann vermischen sich Bitte und Belastung. Eine Bitte ist eine konkrete, kleine Sache, die man ablehnen kann („Hast du fünf Minuten zum Zuhören?“); eine Belastung ist es, wenn du vom anderen erwartest, alles zu lösen, und keinen Raum für ein Nein lässt. Der andere kann auf eine Bitte Ja und Nein sagen, und beides ist eine Information; die Angst vor der Last nimmt oft die Möglichkeit, dass sich das zeigt, dir und ihm.
+
 ## Typische automatische Gedanken
 
 - „Ich will ihn damit nicht belasten.“
@@ -53,6 +55,8 @@ Abends, an Wochenenden, bei Krankheit, nach einem Misserfolg und in einem Moment
 ## Lebensbereiche
 
 **Partnerschaft:** Die besondere Person muss kein Liebespartner sein, ist es aber oft. **Freundschaft:** Ein vertrauter Freund kann diese Rolle ausfüllen. **Arbeit:** Auch ein Mentor oder eine Kollegin kann jemand sein, der auf deine Gefühle achtet. **Familie:** Auch ein Familienmitglied kann eine besondere Person sein, doch der MSPSS fragt die Familie getrennt.
+
+In manchen Lebenslagen klingt die Frage nach dem „besonderen Menschen“ anders. *Verwitwung:* Wenn genau die Person fehlt, auf die sich die Aussagen beziehen würden, kann eine niedrige Zahl Teil der Trauer sein, kein Zeichen deiner Beziehungsfähigkeit. *Umzug oder Auswanderung:* Der alte Mensch ist weit weg, der neue muss erst aufgebaut werden; das braucht Zeit. *Neue Eltern:* Nach der Geburt eines Kindes kann sich Zeit und Aufmerksamkeit der bisherigen Stütze neu verteilen, und dein Partner kann zugleich deine Stütze und derjenige sein, der die Lasten mit dir teilt. *Alter:* Die Gleichaltrigen werden weniger, deshalb lohnt es sich, bewusst auch jüngere Beziehungen zu pflegen. *Online-Beziehungen:* Auch ein ferner Mensch, den es nur in Nachrichten gibt, kann ein bedeutsamer Anderer sein, wenn er dir wirklich Aufmerksamkeit schenkt; die Frage ist auch hier, ob es dir etwas bedeutet.
 
 ## Stärken und blinde Flecken
 
@@ -99,6 +103,8 @@ Katalins Mittelwert beträgt 3,5. Seit dem Tod ihres Mannes rufen ihre Kinder re
 
 [kérdés] Wem könntest du sagen, dass nicht die Menge an Hilfe fehlt, sondern das Verständnis?
 
+Wenn Trauer und Einsamkeit auch nach Monaten nicht nachlassen, deinen Schlaf, dein Essen oder deine alltäglichen Aufgaben stören oder du dich immer mehr von Menschen zurückziehst, lohnt es sich, eine Hausärztin, einen Hausarzt oder eine Psychologin bzw. einen Psychologen aufzusuchen. Anhaltende, den Alltag störende Trauer verdient Hilfe, und sie zu suchen heißt nicht, dass du falsch trauerst.
+
 ## Kommunikationsbeispiele
 
 - Zu jemandem, der wichtig ist: „Ich möchte dir etwas erzählen, und es wäre wichtig, dass du mir zuhörst.“
@@ -107,23 +113,31 @@ Katalins Mittelwert beträgt 3,5. Seit dem Tod ihres Mannes rufen ihre Kinder re
 
 ## Übungen
 
-Wenn bei einer Aufgabe eine schmerzhafte Erinnerung hochkommt, leg sie beiseite und sprich mit jemandem.
+Wenn bei einer Aufgabe eine schmerzhafte Erinnerung hochkommt, leg sie beiseite und sprich mit jemandem. Der MSPSS misst die wahrgenommene Unterstützung, nicht die Sicherheit: Wenn die Person, an die du denkst, kontrollierend oder verletzend ist, beginne die Übungen nicht mit ihr; suche dir eine Vertrauensperson oder fachliche Hilfe.
 
 ### 1. Die vier Sätze
 
 *Ziel:* erkennen, an wen du bei jeder Aussage denkst. *Dauer:* zehn Minuten. Schreib die vier Aussagen auf und neben jede die Person, an die du denkst. Steht bei jeder ein anderer Name, ist auch das eine Information.
 
+*Achtung:* Beurteile deine Beziehungen nicht nach den Namen.
+
 ### 2. Eine kleine Bitte
 
 *Ziel:* das Bitten erleben. *Dauer:* fünf Minuten. Wähle jemanden und bitte um etwas Kleines, wobei er gern hilft, zum Beispiel einen Rat, einen Anruf oder einen Spaziergang.
+
+*Achtung:* Wenn die Antwort Nein lautet, ist das kein Urteil über dich; bitte jemand anderen.
 
 ### 3. Ein gemeinsamer Rhythmus
 
 *Ziel:* die alltägliche Nähe stärken. *Dauer:* einmal pro Woche. Vereinbare mit jemandem einen regelmäßigen Termin, an dem nichts Besonderes ansteht und ihr einfach zusammen seid.
 
+*Achtung:* Nimm nichts in den Rhythmus auf, was schon jetzt eine Last ist; fang klein an.
+
 ### 4. Gegenseitigkeit
 
-*Wozu es gut ist:* den zweiseitigen Charakter von Unterstützung zu bemerken. *Wie viel:* zehn Minuten. Schreib auf, wessen Stütze du bist und was du ihm gibst.
+*Ziel:* den zweiseitigen Charakter von Unterstützung zu bemerken. *Dauer:* zehn Minuten. Schreib auf, wessen Stütze du bist und was du ihm gibst.
+
+*Achtung:* Rechne nicht auf, wer wie viel gegeben hat; bemerke nur, was da ist.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 

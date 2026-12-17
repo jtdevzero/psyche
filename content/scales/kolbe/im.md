@@ -22,25 +22,25 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-A skála a „Cselekvési módok” kérdőív 24 tételéből hatot használ a Megvalósító módhoz. Négy tétel egyenes (a kezeddel, fizikai tárgyakkal dolgozol; modellt vagy prototípust építesz; tartós, kézzelfogható eredményt akarsz; a tér, mozgás, anyagok, szerszámok érdekelnek), kettő fordított (inkább fejben vagy digitálisan dolgozol; nem érzed magad ügyesnek a kézi feladatokban). A választ 1-től 5-ig adod, a fordított tételeket a program átfordítja, az átlagból 1–10-es érték lesz.
+A skála a „Cselekvési módok” kérdőív 24 tételéből hatot használ a Megvalósító módhoz. Négy tétel egyenes (a kezeddel, fizikai tárgyakkal dolgozol; modellt vagy prototípust építesz; tartós, kézzelfogható eredményt akarsz; a tér, mozgás, anyagok, szerszámok érdekelnek), kettő fordított (inkább fejben vagy digitálisan dolgozol; nem érzed magad ügyesnek a kézi feladatokban). A választ 1-től 5-ig adod, a fordított tételeket a program átfordítja, a hat tétel átlagából pedig kerekítéssel 1–10-es érték lesz. Ez önbeszámolt preferencia, nem a Kolbe-féle „ösztönös” mód mérése.
 
-A Kolbe A Indexet a Kolbe Corp. adja ki fizetős, védett formában. Az itteni hat mondat ettől független szerkesztés, ezért se az eredményt, se a jelentést nem lehet átvinni egyikből a másikba. Magyar validációt nem találtam, normákat nem ismerünk.
+A Kolbe A Indexet a Kolbe Corp. adja ki fizetős, védett formában. Az itteni hat mondat ettől független szerkesztés, ezért se az eredményt, se a jelentést nem lehet átvinni egyikből a másikba. Magyar validációt nem találtunk, normákat nem ismerünk.
 
 Kézügyességről, találékonyságról vagy foglalkozási alkalmasságról nem ad ítéletet. Az „ügyetlen vagyok a kézi munkában” tétel is csak az önképedet rögzíti: akinek jól megy, még kerülheti, akinek nem, szerethet vele bíbelődni. A szám egyedül azt mutatja, merre visz a hajlamod, ha te döntesz.
 
-Az 1–3, 4–6, 7–10 beosztás a mi megegyezésünk, nem szakirodalmi küszöb.
+Az 1–3, 4–6, 7–10 beosztás a mi megegyezésünk, nem szakirodalmi küszöb. A zónák neve (kezdeményező, rugalmas, ellenálló) a Kolbe-modell elnevezéseire hasonlít, de az itteni határokat nem onnan vettük át.
 
 ## Hogyan működik {d}
 
-[modell] A konatív modell szerint a cselekvési módok az ösztönös hozzáállásodat mutatják a feladatokhoz. A Megvalósító mód a módok között a fizikai valóság felé fordulást írja le: térben, anyagban, mozgásban gondolkodsz. A kezdeményező oldalon ez prototípus, makett, szerszám; az ellenálló oldalon fogalom, diagram, digitális eszköz.
+[modell] A konatív modell (a kérdőív Kathy Kolbe 1990-es modelljére épül; ennek eredeti művét itt nem néztük át, a leírás a szerkesztő saját összefoglalója) szerint a cselekvési módok az ösztönös hozzáállásodat mutatják a feladatokhoz. Az itteni mérés viszont csak önbeszámolt hajlam, és a „nem vagyok ügyes” tanult is lehet, ezért gyakorlással változhat. A Megvalósító mód a módok között a fizikai valóság felé fordulást írja le: térben, anyagban, mozgásban gondolkodsz. A kezdeményező oldalon ez prototípus, makett, szerszám; az ellenálló oldalon fogalom, diagram, digitális eszköz.
 
 [magyarázat] A pontszám egy tendencia. Aki a magas oldalon van, nem fog mindenhez kézzel nyúlni, és aki az alacsonyon, nem ügyetlen. Ennél lényegesebb, hogy a nyomás, a fáradtság vagy a helyzet más stílust is előhozhat.
 
 A körfolyamat a következő: adott egy probléma, amit meg kell érteni. A magas Megvalósító vázlatot rajzol, makettet épít, megtapogatja, kipróbálja. Az alacsony oldalon valaki leírja, elemzi, megbeszéli, és a kézzel fogható megvalósítást inkább átadja másnak. Mindkét út eljuthat a megoldáshoz, de eltérő sebességgel és eltérő hibákkal: a kézi próba gyorsan felfedi, ami nem működik, az elemzés pedig olcsóbb, ha a próba drága.
 
-[kutatás] A kézzel végzett munka és a kreativitás kapcsolatát a Kolbe-modell nem vizsgálta PubMed-en elérhető kutatásban, amit találtam; Baer és Oldham 2006-os, 170 munkavállalón végzett vizsgálata a munkahelyi időnyomás és a kreativitás kapcsolatát mérte, a Megvalósító módot nem.
+[magyarázat] Ez a mód elméleti keret, nem kutatási eredmény, ezért a skálából ne következtess munkahelyi eredményre.
 
-[magyarázat] Ez a mód tehát elméleti keret, nem kutatási eredmény, és a skálából ne következtess munkahelyi eredményre.
+A négy mód egymás mellett: a *Tényfeltáró* az adatgyűjtést és a pontosságot, a *Rendszerező* a sorrendet és a rendet, a *Gyorsindító* a kockázatvállalást és az improvizálást, a *Megvalósító* a tapintható megoldást jelzi. Mindegyiknek saját fejezete van; ezek a profil négy tengelyét adják, és egyik sem „jobb”.
 
 ## Honnan alakulhat ki {d}
 
@@ -86,6 +86,8 @@ Magas pontszámnál a fenntartó kör: csinálsz, a kézzel fogható eredmény j
 **Munka.** Magas pontszámnál a prototípus, a próbadarab, a helyszíni munka segít. Ha a munka kizárólag szóbeli és digitális, gondolj arra, hogyan hozhatsz be tapintható elemet (vázlat, makett, tábla).
 
 **Barátság.** A közös tevékenység, mint sütés, kirándulás, szerelés, könnyű belépő a találkozásokhoz. Ha számodra a beszélgetés az elsődleges, ez is rendben van.
+
+**Tanulás.** Aki kézzel tanul (modellt épít, tapintható segédeszközt használ, kipróbál), nem lassabb, csak más úton jut el a megértésig. Ha a tanulási helyzet csak szóbeli és írásbeli, kérhetsz tárgyi példát vagy gyakorlati feladatot.
 
 **Egészség és test.** A kézzel végzett tevékenység sokaknál nyugtató lehet. Ha viszont a testi fáradtságot használod a gondolatok elől, érdemes megfigyelni, mikor lesz menekülés.
 
@@ -228,6 +230,6 @@ Hajlam és preferencia nem betegség. Ha viszont a „nem megy nekem” mögött
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Hivatkozás: Baer és Oldham 2006 (időnyomás és kreativitás munkahelyen). A Kolbe-féle konatív modell és a Megvalósító mód PubMed-en nem található kutatásokon alapul, ezért a leírás [modell].
+[kutatás] Hivatkozás: Baer és Oldham 2006 (170 munkavállaló; időnyomás és kreativitás munkahelyen). Ez a Megvalósító módot nem vizsgálta, a Kolbe-modell nem része, ezért csak háttér. A konatív modellhez és a Megvalósító módhoz független, lektorált pszichometriai vizsgálatot nem találtunk, ezért a leírás modell-réteg.
 
-Szűk keretek: hat állítás, helyben készült szöveg, validált magyar változat híján, hivatalos Kolbe-eredménnyel nem egyenértékű, belső szintekkel, szakmai ellenőrzés nélkül. A szám nem személyiségtípus, nem ügyesség és nem pályaajánlás.
+Szűk keretek: hat állítás, helyben készült szöveg, validált magyar változat híján, hivatalos Kolbe-eredménnyel nem egyenértékű, saját sávokkal, szakmai ellenőrzés nélkül. A szám nem személyiségtípus, nem ügyesség és nem pályaajánlás.

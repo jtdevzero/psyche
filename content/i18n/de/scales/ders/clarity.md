@@ -35,13 +35,15 @@ Die Kette läuft meist so. Der Körper gibt ein Signal, die Aufmerksamkeit schau
 
 [kutatás] Kashdan und Kolleginnen und Kollegen begleiteten 106 minderjährige gesellige Trinker drei Wochen lang mit einem Tagebuch auf einem Handheld-Computer. Wer seine Gefühle auch bei intensiven negativen Emotionen genau benennen konnte, trank weniger Alkohol als jemand, der sie nur allgemein als gut oder schlecht beschrieb. Pond und Kolleginnen und Kollegen fanden in drei Tagebuchstudien (628 Personen), dass unter wütenden Menschen die Aggression bei denen geringer war, die ihre Gefühle besser unterschieden.
 
-[kutatás] In der Metaanalyse von Seah und Coifman, die 17 Studien zusammenführte, ging die feinere Unterscheidung negativer Gefühle schwach, aber einheitlich mit einem geringeren Anteil schädlichen Verhaltens (Rauschtrinken, Selbstverletzung, Ablehnung der Behandlung) einher (r = −0,15). Das galt in klinischen wie nicht klinischen Stichproben und hing auch nicht vom Niveau der negativen Stimmung ab.
+[kutatás] In der Metaanalyse von Seah und Coifman, die 17 Studien zusammenführte, stand die feinere Unterscheidung negativer Emotionen in einem schwachen negativen Zusammenhang mit schädlichem Verhalten (zu den Beispielen zählen exzessives Trinken, nicht suizidale Selbstverletzung und das Nichteinhalten einer Behandlung; r = −0,15). Das galt in klinischen und nichtklinischen Stichproben gleichermaßen und hing auch nicht vom Niveau der negativen Stimmung ab.
 
-[magyarázat] Eine wichtige Präzisierung: Der Zusammenhang ist nicht stark, und viele Studien messen zu einem Zeitpunkt oder über kurze Zeit. Er bedeutet nicht, dass jemand, der mehr Gefühlswörter benutzt, automatisch besser mit sich umgeht. Er kann aber andeuten, dass dort, wo die Anspannung einen „Namen“ hat, die Chance geringer ist, dass die nächstbeste Lösung sie davonträgt.
+[kutatás] Der Metaanalyse von Honkalampi und Kolleginnen und Kollegen zufolge hängen Alexithymie und Substanzkonsum zusammen (d = 0,62), am stärksten bei der Schwierigkeit, Gefühle zu identifizieren (d = 0,64; bei der Schwierigkeit, Gefühle zu beschreiben, d = 0,44). Von den 52 Veröffentlichungen waren 50 Querschnittsstudien; es handelt sich also um Unterschiede zwischen Gruppen und nicht um den Nachweis, ob Alexithymie zum Substanzkonsum führt oder umgekehrt. Sie zeigt aber, dass es sich lohnt darauf zu achten, womit du unbenannte Anspannung „dämpfst“.
+
+[magyarázat] Der Zusammenhang ist nicht stark, und viele Studien messen zu einem Zeitpunkt oder über kurze Zeit. Das heißt nicht, dass jemand, der mehr Gefühlswörter benutzt, sich automatisch besser im Griff hat. Es kann aber darauf hindeuten, dass die nächstliegende Lösung dich dort weniger leicht mitreißt, wo die Anspannung einen „Namen“ hat.
 
 Ein verwandtes Gebiet ist das Benennen von Gefühlen. In der bildgebenden Untersuchung von Lieberman und Kolleginnen und Kollegen verringerte das Benennen emotionaler Reize die Aktivität der Amygdala. In einer späteren Reihe aus vier Studien verringerte das In-Worte-Fassen von Gefühlen auch die selbstberichtete Anspannung bei negativen Bildern, ähnlich wie Neubewertung und Ablenkung; die Teilnehmenden glaubten dennoch nicht, dass Benennen helfen würde, und bei positiven Bildern schwächte sich auch das angenehme Gefühl ab. Es scheint, dass Benennen allgemein dämpft, nicht nur das Unangenehme.
 
-Kircanski und Kolleginnen und Kollegen sahen bei Teilnehmenden mit Spinnenphobie, dass das Benennen von Gefühlen während der Konfrontation eine Woche später eine kleinere Hautleitfähigkeitsreaktion ergab, obwohl sich die selbstberichtete Angst nicht änderte. Niles und Kolleginnen und Kollegen beobachteten bei Teilnehmenden mit Angst vor öffentlichem Sprechen Ähnliches: Wer mehr Wörter benutzte, bei dem war der Rückgang der physiologischen Aktivierung größer, in den eigenen Berichten fanden sie jedoch keinen Unterschied.
+Kircanski und Kolleginnen und Kollegen sahen bei Teilnehmenden mit Spinnenphobie, dass das Benennen von Gefühlen während der Konfrontation eine Woche später eine geringere Hautleitfähigkeitsreaktion bewirkte, obwohl sich die selbstberichtete Angst nicht änderte. Niles und Kolleginnen und Kollegen beobachteten Ähnliches bei Teilnehmenden mit Angst vor öffentlichem Sprechen: Wer mehr Wörter benutzte, bei dem sank die körperliche Aktivierung stärker, bei der selbstberichteten Angst unterschieden sich die beiden Gruppen dagegen nicht.
 
 [magyarázat] Diese Experimente sind kurz, meist mit Studierenden, und die Wirkung betrifft hauptsächlich die körperliche Reaktion. Sie deuten an, dass Benennen kein Zauberwort ist, aber zum Nachlassen der Anspannung beitragen kann. Wenn du diesen Fragebogen schon ausgefüllt hast und dein Klarheitsmangel hoch ist, hast du kein Urteil bekommen: Du hast eine Richtung bekommen.
 
@@ -181,6 +183,8 @@ Der Hausarzt fragt leise:
 
 Rozália geht in eine Trauergruppe, wo sie zum ersten Mal hört, dass auch die Wut zur Trauer gehört.
 
+Wichtig: Wenn die Trauer auch nach einem Jahr noch so beklemmt, deinen Schlaf, deine Arbeit oder deinen Alltag stört oder du nach dem Verlust zunehmend niedergeschlagen bist, lohnt es sich, eine Hausärztin, einen Hausarzt oder eine Psychologin bzw. einen Psychologen aufzusuchen. Das ist keine Schwäche, und die Trauer „verspätet“ sich nicht, wenn du Hilfe holst.
+
 Was sieht man daran? Das Benennen eröffnete die Möglichkeit, dass auch die Wut zur Sprache kommt, nicht nur der Verlust.
 
 [kérdés] Gibt es ein Gefühl, dessen Namen auszusprechen schwerer fällt als bei den anderen?
@@ -222,7 +226,9 @@ Es folgen vier kurze Experimente, sie ersetzen keine Behandlung. Wenn dich bei e
 
 *Ziel:* den Gefühlswortschatz erweitern. *Dauer:* vier Wochen.
 
-Führe eine Liste über Gefühle. Schreib jeden Abend ein neues Wort auf, das du an diesem Tag gefühlt hast, zum Beispiel „erleichtert“, „enttäuscht“, „neidisch“, „beschämt“. Wenn du kein Wort findest, sieh dir ein Gefühlsrad an.
+Führe eine Liste über Gefühle. Schreibe jeden Abend ein neues Wort auf, das du an diesem Tag gefühlt hast, zum Beispiel „erleichtert“, „enttäuscht“, „neidisch“, „beschämt“. Wenn du kein Wort findest, nutze die Wortliste unten.
+
+Als Anfang, nach Gefühlsfamilien: *Wut*: gereizt, verärgert, zornig, gekränkt, unzufrieden; *Traurigkeit*: enttäuscht, verzweifelt, einsam, leer, trauernd; *Angst*: besorgt, angespannt, unsicher, verängstigt, schutzlos; *Scham*: verlegen, gedemütigt, schuldbewusst, minderwertig; *Freude*: erleichtert, dankbar, stolz, friedlich, heiter. Die Liste ist nicht vollständig und nicht verbindlich: Wenn ein anderes Wort zu dir passt, nimm dieses.
 
 *Achte darauf:* Du musst nicht schön formulieren. Auch ein schlechtes Wort genügt als Ausgangspunkt.
 

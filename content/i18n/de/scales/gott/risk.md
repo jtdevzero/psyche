@@ -23,15 +23,22 @@ Sie misst keine Misshandlung. Wenn es in der Beziehung Drohung, Einschüchterung
 
 ## Wie es wirkt {d}
 
-Die vier Reiter können auch wie aufeinander aufbauende Stufen wirken. Eine Beschwerde wird zur Kritik („du vergisst es immer“), Kritik ruft Abwehr hervor („du bist auch nicht besser“), diese kann in Verachtung umschlagen („wie erbärmlich du bist“), und am Ende zieht sich jemand zurück. Es ist keine verbindliche Reihenfolge, und nicht überall läuft es so ab, aber in vielen Beziehungen ist es erkennbar.
+[modell] Die vier apokalyptischen Reiter können auch als aufeinander aufbauende Stufen wirken, in der Reihenfolge, in der der Fragebogen sie aufführt: Eine Beschwerde wird zur Kritik („du vergisst immer alles“), die Kritik kann in Verachtung umschlagen („wie erbärmlich du bist“), die Verachtung ruft Verteidigung hervor („du bist auch nicht besser“), und am Ende zieht sich jemand zurück. Das ist eine veranschaulichende Reihenfolge: Sie ist nicht zwingend und läuft nicht überall so ab, ist aber in vielen Beziehungen wiederzuerkennen.
 
-Mauern ist oft nicht Kühle, sondern Überlastung: Die Gefühle fluten den Körper, der Puls springt hoch, und die Worte des anderen erreichen den Menschen nicht mehr. Der Rückzug ist dann Selbstschutz, kann für den anderen aber wie Zurückweisung aussehen.
+Die Paare unten zeigen, wie dasselbe Muster von außen aussehen und von innen empfunden werden kann. Es sind mögliche Lesarten.
+
+- *Kritik.* Von außen: „du immer …“, der Charakter der Person wird beurteilt. Von innen: Oft fühlt es sich an, als sei die Bitte verloren gegangen und nur die Enttäuschung übrig geblieben.
+- *Verachtung.* Von außen: Spott, Augenrollen, ein überlegener Ton. Von innen: Es kann sich anfühlen, als sei die Geduld aufgebraucht oder als täte man „mehr“.
+- *Verteidigung.* Von außen: Gegenbeschwerde, Rechtfertigung. Von innen: oft der Schutz des „Ich bin kein schlechter Mensch“.
+- *Mauern.* Von außen: Schweigen, Abwenden, Hinausgehen. Von innen: oft Überlastung, keine Kälte.
+
+[modell] Als Überflutung wird beschrieben, wenn die Gefühle den Körper überschwemmen: Der Puls springt an, und die Worte des anderen kommen kaum noch an. Der Rückzug ist dann Selbstschutz, kann auf den anderen aber wie Ablehnung wirken.
 
 [kutatás] In Gottman und Levensons Untersuchung von 1992 wurden 73 Ehepaare 1983 und 1987 betrachtet. In den „unregulierten“ Paaren gab es mehr negativen und weniger positiven Gefühlsausdruck, mehr Abwehr und mehr Sturheit und Rückzug; bei ihnen war die Wahrscheinlichkeit größer, dass die Ehe auseinanderging.
 
-[kutatás] Carrère und Gottman kodierten 1999 die ersten drei Minuten der Streitgespräche von 124 frisch verheirateten Paaren und konnten auf dieser Grundlage den Ausgang nach sechs Jahren vorhersagen. Gottman und Levenson untersuchten 1999 auch die „Rückbildung“ nach dem Streit, und die in der Veröffentlichung angegebene Genauigkeit betrug 82,6 % beziehungsweise 92,7 % bei den beiden Gesprächen.
+[kutatás] Carrère und Gottman kodierten 1999 die ersten drei Minuten der Streitgespräche von 124 frisch verheirateten Paaren und konnten darauf gestützt das Ergebnis nach sechs Jahren vorhersagen. Gottman und Levenson versuchten 1999, aus den emotionalen Merkmalen eines Streitgesprächs und eines positiven Gesprächs danach eine Scheidung über vier Jahre vorherzusagen: laut Veröffentlichung mit einer Genauigkeit von 82,6 % aus dem Streit und 92,7 % aus dem positiven Gespräch danach.
 
-[magyarázat] Diese Ergebnisse zeigen, dass der Ton eines Streits und das Verhältnis positiver zu negativer Gefühle in den untersuchten Stichproben mit dem Schicksal der Beziehung zusammenhingen. Die Zusammenfassungen erwähnen nicht, dass die Genauigkeit an einer unabhängigen Stichprobe überprüft wurde, und sie behaupten nicht, dass die vier Reiter einzeln solche Prädiktoren seien. Ihr Name ist eher Gottmans klinische Beschreibung, aus der die Items des Fragebogens entstanden sind.
+[magyarázat] Diese Ergebnisse zeigen, dass der Ton eines Streits in den untersuchten Stichproben mit dem Schicksal der Beziehung zusammenhing. Die Zusammenfassungen erwähnen nicht, dass die Genauigkeit an einer unabhängigen Stichprobe überprüft wurde, und sie behaupten nicht, dass die vier Reiter einzeln solche Prädiktoren sind; ihr Name ist eher Gottmans klinische Beschreibung, aus der die Items des Fragebogens entstanden.
 
 ## Woher es kommen kann {d}
 
@@ -75,15 +82,11 @@ Am häufigsten bringen wiederkehrende Themen (Haushalt, Geld, Verwandte, Kinder)
 
 **Partnerschaft.** Die vier Muster zeigen sich hier am deutlichsten. Der Fragebogen bezieht sich nur auf eine Beziehung, und er zeigt auch nicht, wie du dich zu welchem Partner verhältst.
 
-**Familie.** In der Eltern-Kind-Beziehung kommen Kritik und Abwehr genauso vor, aber die Machtposition ist eine andere. Die Erziehungsrolle verlangt gesondertes Nachdenken.
+**Familie und Verwandtschaft.** In der Eltern-Kind-Beziehung kommen Kritik und Verteidigung ebenso vor, aber die Machtposition ist eine andere; alte Kränkungen können bei Verwandten schneller Verteidigung auslösen.
 
 **Arbeit.** In Konflikten am Arbeitsplatz zeigt sich das Mauern oft als „professionelles“ Schweigen und die Verachtung als Sarkasmus.
 
 **Freundschaft.** In engen Freundschaften sind Abwehr und Rückzug häufiger als offene Kritik.
-
-**Eltern, Verwandte.** Hier kann die Abwehr wegen alter Kränkungen schneller kommen.
-
-**Selbstbild.** Wer sich selbst gegenüber ein „kritischer Reiter“ ist, trägt diese Stimme leichter in seine Beziehungen.
 
 ## Stärken und blinde Flecken
 
@@ -107,8 +110,6 @@ Am häufigsten bringen wiederkehrende Themen (Haushalt, Geld, Verwandte, Kinder)
 
 **Risiko und Misshandlung.** Die vier Reiter sind ein wechselseitiges Streitmuster; Kontrolle, Einschüchterung und Gewalt sind eine andere Kategorie.
 
-**Einzelner und Paar.** Die Forschung betrachtete die Interaktion zwischen Paaren. Die Zahl, die du hier erhältst, ist der Bericht eines einzelnen Menschen und sagt das Schicksal deiner Beziehung nicht voraus.
-
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Den Durchschnitt haben wir in drei Bereiche geteilt: unter 2,5, zwischen 2,5 und 3,4, ab 3,5 aufwärts. Das ist nur eine praktische Einteilung.
@@ -126,8 +127,6 @@ Dávid, Ildikó und Péter sind erfundene Figuren, ihre Beispiele zeigen jeweils
 ### Dávid, 41, Logistikleiter
 
 Dávids Risikodurchschnitt beträgt 3,8; am höchsten ist die Abwehr. Im Streit mit seiner Frau antwortet er auf jede Beschwerde sofort mit einer Gegenbeschwerde, und erst später fällt ihm ein, dass die Bitte seiner Frau berechtigt war.
-
-[példa] An Dávids Arbeitsplatz ist das seine Tugend: Er reagiert schnell. Zu Hause jedoch schadet ihm die Schnelligkeit.
 
 > „Ich weiß, dass ich es vergessen habe. Fang nur nicht schon wieder an.“
 > „Ich habe nur gefragt, wann du es wegbringst.“

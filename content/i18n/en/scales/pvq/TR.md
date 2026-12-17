@@ -21,13 +21,17 @@ The translation used is a local version, and I found no Hungarian validation for
 
 The result doesn't reveal whether you are religious, how you relate to specific communities, or whether reluctance toward the new or deep attachment stands behind it. Nor does it reveal whether others think you are modest. The bands around −0.5 and +0.5 are our own conventions.
 
+Tradition is not the same as political conservatism, nationalism or support for a party, and it is not a religious affiliation: these measure something else, and they can occur independently of one another. The centered score tells you where tradition stands among your own values. Even with a "low" value, tradition may still matter to you; it is just that other values, such as independence or benevolence, matter more.
+
 ## How it works {d}
 
 [modell] According to the theory, tradition expresses the sense of bond that a person is part of a group older and larger than themselves. Beside it stand conformity and security; all three give order and continuity. On the opposite side are self-direction and stimulation: your own path and novelty. Compared to rules (conformity), tradition carries a longer time horizon and accepted meaning.
 
-[kutatás] In a three-part study (Bardi and Schwartz, 2003), the values of tradition and stimulation were the strongest indicators that a person actually does what they consider important; security and conformity, on the other hand, hardly. It seems that tradition is not only an opinion but also visible action.
+[kutatás] In a three-part study (Bardi and Schwartz, 2003), the values of stimulation and tradition were most strongly related to the behaviors that express them; security, conformity, achievement and benevolence only slightly. According to the authors, the difference may partly stem from social norms. It seems that tradition is not only an opinion but also visible action.
 
-[kutatás] The meta-analysis by Fischer and Boer (2015) summarized data from 14 countries, 9935 people in total. The trait of openness and the conservation value group were among the strongest links, so tradition is often associated with a less novelty-seeking way of thinking. In more threatened environments, however, the relationship between traits and values was weaker.
+[kutatás] The refined theory of Schwartz and colleagues (2012) divides the ten values into nineteen so that close motivations can be told apart more precisely. The tradition items of the PVQ-21 do not use this refinement: their two items (modest, tradition-following) cover the single tradition value of the ten-value system, which is why the voices of humility and tradition appear together here.
+
+[kutatás] The meta-analysis by Fischer and Boer (2015) summarized data from 9,935 people in 14 countries. Between the openness trait and the conservation value group they found one of the strongest relationships (the abstract does not detail the direction, so we do not state it here). According to the authors, the link between traits and values, with the exception of extraversion, was weaker in countries with greater financial, ecological and social threat.
 
 [magyarázat] All this is only an average tendency: it says nothing about individuals, and doesn't make anyone narrow-minded who values tradition.
 
@@ -72,6 +76,8 @@ The maintaining cycle: keeping tradition brings recognition and community, this 
 **Relationship.** The traditions of two families meet: whose home hosts the holiday, by what custom the child is raised. Here the task is to form a new shared tradition. If in the name of tradition you receive coercion, humiliation or violence, that is not a cultural value but danger.
 
 **Family.** Here it is most natural: holidays, names, stories, recipes. The difference between generations can be a point of collision.
+
+**Friendship and community.** Tradition also appears among friends: a yearly reunion, a shared holiday, a choir, an association. If your traditional customs do not coincide with your friends', it is worth bringing up why each matters and creating something new together.
 
 **Work.** In craft and trade traditions, tradition is a strength; in a fast-changing sector it can cause tension.
 

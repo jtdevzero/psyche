@@ -28,15 +28,17 @@ A kérdőív húsz kényszerválasztásos párosításból áll. A jóvátétel 
 
 A mérés ipszatív: a húsz választásod összesen húsz pont, ezért a jóvátétel növekedése más kategória rovására történik. Ha mind az öt egyformán szerepelne, 4 körüli szám jönne ki.
 
-Amit a szám rögzít, az a te ízlésed a megkapott bocsánatkéréshez. Azt nem, hogy mi az arányos jóvátétel, melyik kár hozható helyre, vagy hogy neked mit kell adnod. Pénzügyi és jogi vitát nem dönt el. A magyar változat validációját nem találtam, a sávok saját beosztások.
+Amit a szám rögzít, az a te ízlésed a megkapott bocsánatkéréshez. Azt nem, hogy mi az arányos jóvátétel, melyik kár hozható helyre, vagy hogy neked mit kell adnod. Pénzügyi és jogi vitát nem dönt el. A magyar változat validációját nem találtuk, a sávok saját beosztások.
 
 ## Hogyan működik {d}
 
 [modell] Chapman és Thomas leírásában a jóvátétel nyelvén beszélőnek az a bizonyíték, hogy a másik hajlandó fáradni, áldozni, tenni. A szó önmagában könnyű, a tett költséges, és ezért hihető.
 
-A sor általában így néz ki: valami megsérül (bizalom, tárgy, idő, pénz, lehetőség). Dühöt, kimerültséget vagy igazságtalanságot érzel, és megfigyeled, mit tesz a másik. Ha tesz valamit, enyhülsz; ha csak beszél, a feszültség fennmarad. Viselkedésben ez kérdés lehet („és mit fogsz tenni?”), vagy hallgatás. A következmény az, hogy a szóbeli bocsánatkérés könnyen üresnek hat.
+[magyarázat] A sor gyakran így néz ki: valami megsérül (bizalom, tárgy, idő, pénz, lehetőség). Dühöt, kimerültséget vagy igazságtalanságot érzel, és megfigyeled, mit tesz a másik. Ha tesz valamit, talán enyhülsz; ha csak beszél, a feszültség megmaradhat. Kívülről ez lehet egy kérdés („és mit fogsz tenni?”), vagy hallgatás. Ilyenkor a puszta szóbeli bocsánatkérés könnyen üresnek hat.
 
-[kutatás] Komiya és munkatársai vizsgálatában azt találták, hogy a kártérítés elősegítette a megbocsátást pótolható veszteségeknél, de pótolhatatlanoknál (például átélt élmény vagy különleges kötődésű tárgy) nem. A magyarázat szerint a hatás azon múlt, hogy az áldozat úgy érezte-e, a veszteséget kellőképp kipótolták. Witvliet és munkatársai címe szerint a bocsánatkérés és a jóvátétel pszichofiziológiáját vizsgálták a megbocsátásban, olyan „elszámoltató” válaszok után, mint a kapcsolat helyreállítása.
+[kutatás] Komiya és munkatársai vizsgálatában azt találták, hogy a kártérítés elősegítette a megbocsátást pótolható veszteségeknél, de pótolhatatlanoknál (például átélt élmény vagy különleges kötődésű tárgy) nem. A magyarázat szerint a hatás azon múlt, hogy az áldozat úgy érezte-e, a veszteséget kellőképp kipótolták. Witvliet és munkatársai közleményének címe szerint a bocsánatkérés és a jóvátétel testi (pszichofiziológiai) hatását vizsgálták a megbocsátásban; a közlemény teljes szövegét nem néztük át, ezért az eredményeit nem ismertetjük.
+
+[kutatás] Fehr és munkatársai metaanalízise 175 vizsgálat 26 006 résztvevőjének adatát vonta össze a megbocsátás összefüggéseiről. A bocsánatkérés és a megbocsátás között közepes erősségű kapcsolatot találtak (r = 0,42): akik bocsánatkérést kaptak, átlagosan inkább megbocsátottak. Ez nem azt jelenti, hogy a bocsánatkérés okozza a megbocsátást, és nem a jóvátételre külön vonatkozik, hanem a bocsánatkérésre általában. Az áttekintett vizsgálatok között voltak olyanok, ahol leírt helyzetre vagy emlékre válaszoltak, ezért a szám a te helyzetedről keveset mond.
 
 [magyarázat] A jóvátétel tehát nem varázsszó: ahol a veszteség nem pótolható, a tett önmagában nem biztos, hogy elég. Ilyenkor a szó, az elismerés és az idő is szerepet kap.
 
@@ -60,7 +62,7 @@ A belső ellentmondás: „ne követeljek, hiszen a kapcsolat többet ér a jav�
 
 ## Hogyan hangzik a hang a testben és a nyelvben
 
-A hiányzó jóvátétel testben jelentkezhet türelmetlenséggel, nyugtalansággal, azzal az érzéssel, hogy „nincs lezárva”. A mondatok: „és mit fogsz tenni?”, „ez hogyan lesz rendben?”, „szó van, tett nincs”. A hiteles változat: „megcsinálom”, „fizetem”, „mondd meg, mi kell”.
+[magyarázat] A hiányzó jóvátétel testben jelentkezhet türelmetlenséggel, nyugtalansággal, azzal az érzéssel, hogy „nincs lezárva”. Ilyenkor gyakoriak a mondatok: „és mit fogsz tenni?”, „ez hogyan lesz rendben?”, „szó van, tett nincs”. A hiteles változat: „megcsinálom”, „fizetem”, „mondd meg, mi kell”.
 
 ## Tipikus automatikus gondolatok
 
@@ -70,7 +72,7 @@ A hiányzó jóvátétel testben jelentkezhet türelmetlenséggel, nyugtalanság
 - „Nem a pénz miatt kell, de lássam, hogy számít.”
 - „Ha megjavítja, minden rendben lesz.”
 
-Az utolsó gondolat az, amely csapdát rejt: a javítás fontos, de nem biztos, hogy a sérelem többi részét is elrendezi.
+Az utolsó gondolat a legcsalafintább: a javítás fontos, de nem biztos, hogy a sérelem többi részét is elrendezi.
 
 ## Aktiváló helyzetek és fenntartó körök
 
@@ -92,7 +94,7 @@ A kör oldódik, ha mindketten kimondják, hogy a tett, a szó, vagy mindkettő 
 
 ## Erősségek és vakfoltok
 
-*Erősségek.* Aki a jóvátételt keresi, reális és gyakorlatias, szereti, ha a szavakat tettek követik, és maga is tud tenni a hibáiért.
+*Erősségek.* Lehet, hogy aki a jóvátételt keresi, gyakorlatiasnak érzi magát: szereti, ha a szavakat tettek követik, és maga is hajlandó tenni a hibáiért. Ez a kérdőívből nem derül ki, csak a saját tapasztalatod mondhatja meg.
 
 *Vakfoltok.* A tett nem pótol minden veszteséget, és a jóvátétel elfogadása nem azonos a megbocsátással. Veszély, hogy a tett „megveszi” a lezárást, vagy hogy a jóvátétel mértékét a másik fél szinte büntetésként éli át.
 
@@ -104,7 +106,7 @@ A kör oldódik, ha mindketten kimondják, hogy a tett, a szó, vagy mindkettő 
 
 **Jóvátétel és felelősségvállalás.** A felelősség elismerése a „mi történt”, a jóvátétel a „mit teszek”. Az első nélkül a második könnyen kínossá válik.
 
-**Jóvátétel és manipuláció.** Ha valaki ismételten bántó viselkedés után mindig nagy gesztusokkal enyhít, a kapcsolat dinamikája érdemel figyelmet.
+**Jóvátétel és manipuláció.** Ha valaki ismételten bánt, majd nagy gesztusokkal (ajándékkal, szívességgel, látványos segítséggel) engeszteli a másikat, a kettő körforgássá válhat: a gesztus enyhít, a bántás mégis visszatér. Ezt a kérdőív nem méri, és egyetlen jelből nem is lehet eldönteni, mi történik. Ha félsz a másiktól, vagy a jóvátétel mintha a bántás folytatásának ára lenne, ne egyedül dönts: beszélj bizalmas emberrel vagy szakemberrel; veszélyben 112.
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -128,15 +130,15 @@ Csaba a szomszéd autóját a munkahelyi műhelyben megkarcolta. Rögtön bocsá
 
 [példa] A szomszéd számára a szó kevés volt. Csaba felajánlása viszont jelezte, hogy komolyan veszi a hibát.
 
-A szomszéd később így szól:
+A szomszéd és Csaba később így beszélnek:
 
-> „Nem a karcolás zavart, hanem hogy csak annyit mondtál, hogy sajnálod.”
-> „Nem volt jó, hogy nem ajánlottam fel rögtön a javítást.”
-> „Most már rendben van.”
+> Szomszéd: „Nem a karcolás zavart, hanem hogy csak annyit mondtál, hogy sajnálod.”
+> Csaba: „Igazad van, nem volt jó, hogy nem ajánlottam fel rögtön a javítást.”
+> Szomszéd: „Most már rendben van.”
 
 Csaba megjavítja, és a szomszéd meghívja egy sörre.
 
-Figyeld meg: a jóvátétel itt kézzelfogható és arányos volt a kárral.
+A jóvátétel itt kézzelfogható és arányos volt a kárral.
 
 [kérdés] Mikor mondott neked valaki sokat azzal, hogy cselekedett?
 
@@ -154,7 +156,7 @@ Fruzsina végül felhívja, és megkérdezi:
 
 Egy hónap múlva sikerül az este. A barátnője megjegyzi, hogy a kérdés („mit tehetnék”) volt az első, ami igazán jólesett.
 
-Figyeld meg: a kérdés önmagában is jóvátételi jel lehet, ha utána tett következik.
+A kérdés önmagában is jóvátételi jel lehet, ha utána tett következik.
 
 [kérdés] Kinek tartozol egy olyan estével, amit eddig csak ígértél?
 
@@ -166,13 +168,14 @@ Tivadar a fiával egy nagy családi tervben (nyaraló építése) megállapodott
 
 Tivadar a fiával beszél:
 
-> „Ezt nem tudom visszacsinálni.”
-> „Én sem tudom. De szeretném, ha tudnád, mennyire sajnálom.”
-> „Segíts azzal, hogy a következő tervet együtt csináljuk.”
+> Tivadar: „Ezt nem tudom visszacsinálni.”
+> Fia: „Én sem tudom.”
+> Tivadar: „De szeretném, ha tudnád, mennyire sajnálom. Mit tehetek most?”
+> Fia: „Azzal segítesz, ha a következő tervet együtt csináljuk.”
 
 Tivadar hozzájárul a fia új tervéhez, és megállapodnak, hogy minden döntést megbeszélnek. A bizalom lassan épül.
 
-Figyeld meg: ahol a veszteség pótolhatatlan, a jóvátétel nem teljes, de a jövőbe nézés mégis lehet.
+Ahol a veszteség pótolhatatlan, ott a jóvátétel nem teljes, de a közös jövő felé fordulás mégis lehet.
 
 [kérdés] Melyik veszteség az, amit nem lehet pótolni, mégis kérhető rá valami?
 
@@ -187,6 +190,8 @@ Javaslatok, nem előírások.
 - Ha a tett nem elég: „Köszönöm a gesztust. A fájdalom még ott van, és időre van szükségem.”
 - Ha túl nagy a jóvátétel: „Nem kell ennyit tenned, elég, ha ezt megbeszéljük.”
 - Ha egyszer nem pótolható a kár: „Tudom, hogy ezt nem tudom visszacsinálni, de szeretnék valamit tenni a jövőért.”
+- Ha nem kérsz jóvátételt, de a másik mégis ajánlja: „Nem kell semmit vennetned, elég, ha megjavítod, és szólsz, amikor kész.”
+- Ha te kapod meg a jóvátételt egy pótolhatatlan veszteségre: „Köszönöm, hogy megpróbáltad. Ez nem hozza vissza, ami elveszett, de számít, hogy látom a szándékot.”
 
 ## Gyakorlatok
 
@@ -206,7 +211,7 @@ Válassz egyet a négy közül. Ha közben szorító félelem, fájó emlék vag
 
 Kérdezd meg a másiktól, mit tartana jóvátételnek, és mondd el, te mit tudsz vállalni.
 
-*Vigyázz:* a válasz lehet „semmi”, ezt is meg lehet hallgatni.
+*Vigyázz:* a válasz lehet „semmi”, ezt is meg lehet hallgatni. Ha a másik bántó vagy kontrolláló, vagy félsz tőle, ne kérj jóvátételt egyedül: beszélj előbb szakemberrel vagy bizalmas emberrel.
 
 ### 3. Arányos gesztus
 
@@ -222,7 +227,7 @@ Gondolj egy kisebb sérelemre, és találj ki hozzá arányos, valódi gesztust.
 
 Egy bocsánatkérésben mondd ki a sajnálatot is, és vállalj egy konkrét tettet. Figyeld meg, mi változik.
 
-*Vigyázz:* ha a tett elmarad, a következő bocsánatkérés hitelét ássa alá.
+*Vigyázz:* ha a tett elmarad, a következő bocsánatkérés hitelét ássa alá. Ha olyan tettet kérnének tőled, amitől félsz, vagy ami nem a te hibád, nemet mondhatsz, és segítséget kérhetsz.
 
 ## Mikor érdemes segítséget kérni?
 
@@ -230,6 +235,6 @@ Ha a „ki mit tegyen” vita tartósan feszít, ha te vagy az egyetlen, aki ren
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Hivatkozott művek: Komiya és mtsai 2018 (kártérítés és megbocsátás pótolható és pótolhatatlan veszteségnél), Witvliet és mtsai 2020 (apology és restitution a megbocsátás pszichofiziológiájában; ebből csak a címet használom), Fehr és mtsai 2010 (metaanalízis, bocsánatkérés r = 0,42), Forster és mtsai 2021 (a bocsánatkérés a kapcsolat értékét jelzi). Csoportszintű, főleg helyzet- és vignette-alapú eredmények.
+[kutatás] Hivatkozott művek: Komiya és mtsai 2018 (kártérítés és megbocsátás pótolható és pótolhatatlan veszteségnél), Witvliet és mtsai 2020 (bocsánatkérés és jóvátétel a megbocsátás pszichofiziológiájában; a teljes szöveget nem néztük át, csak a címet használjuk), Fehr és mtsai 2010 (metaanalízis, bocsánatkérés r = 0,42), Forster és mtsai 2021 (a bocsánatkérés a kapcsolat értékét jelzi). Csoportszintű, főleg helyzet- és vignette-alapú eredmények.
 
-Végül a jóvátétel nem mindig megvalósítható és nem mindig elég. A kérdőívet helyben fordították, magyar validálását nem találtam; saját sávokkal dolgozik, szakember nem nézte át. Típust vagy diagnózist nem ad. Ha kényszer vagy bántás áll a háttérben, kérj szakmai támogatást; veszélyben 112, lelki segítségért 116-123.
+Végül a jóvátétel nem mindig megvalósítható és nem mindig elég. A kérdőívet helyben fordították, magyar validálását nem találtuk; saját sávokkal dolgozik, szakember nem nézte át. Típust vagy diagnózist nem ad. Ha kényszer vagy bántás áll a háttérben, kérj szakmai támogatást; veszélyben 112, lelki segítségért 116-123.
