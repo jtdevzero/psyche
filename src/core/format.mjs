@@ -10,4 +10,4 @@ export function dateOnly(t){return new Date(t).toLocaleDateString('hu-HU')}
 export function deltaText(v){return (v>0?'+':'')+fmt(v)}
 // A kiadás egyetlen forrása: a felületi feliratok (kezdőlap, központ) ebből jönnek.
 // A tests/consistency-test.mjs ellenőrzi, hogy az index.html lábléce, a README és a CHANGELOG ugyanezt mutatja.
-export const VERSION='10.79'
+export const VERSION='10.81'
