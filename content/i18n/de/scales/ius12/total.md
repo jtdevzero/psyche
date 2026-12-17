@@ -17,7 +17,7 @@ title: Unsicherheitsintoleranz (IUS-12-Gesamtwert)
 
 Carleton und Kolleginnen und Kollegen beschreiben Unsicherheitsintoleranz als die Neigung, die Möglichkeit eines negativen Ereignisses für unannehmbar zu halten, unabhängig von der Wahrscheinlichkeit seines Eintretens. Die zwölf Items umfassende Kurzfassung wurde aus der ursprünglichen 27-Items-Skala an zwei Studierendenstichproben abgeleitet, und es wurde eine Zwei-Faktoren-Struktur gefunden.
 
-Die Summe der zwölf Aussagen beschreibt eine eigenschaftsartige Haltung zur Ungewissheit. Sie misst nicht, wie viel Sorge du gerade hast, ist kein klinisches Angstniveau und sagt nichts über eine Angststörung. Nach Wortlaut und Auswertung, wie sie in Open-Access-Veröffentlichungen geprüft wurden, ist jedes Item 1–5, die Summe 12–60 (Vadivel 2022, Feng 2022).
+Die Summe der zwölf Aussagen beschreibt eine eigenschaftsartige Haltung zur Ungewissheit. Sie misst nicht, wie viel Sorge du gerade hast, ist kein klinisches Angstniveau und sagt nichts über eine Angststörung. Nach Wortlaut und Auswertung, wie sie in Open-Access-Veröffentlichungen geprüft wurden, ist jedes Item 1–5, die Summe 12–60 (Feng 2022).
 
 Die ungarische Übersetzung ist hier eigene Arbeit. Eine ungarische Validierungsstudie existiert (Bakos und Koós 2024, nichtklinische Stichprobe von 1747 Personen); den dort verwendeten Text habe ich nicht übernommen, ich verweise nur darauf. Diese Studie bestätigte die zweifaktorielle Struktur nicht mit konfirmatorischer Faktorenanalyse, die explorative Analyse fand jedoch dieselben zwei Faktoren, die interne Reliabilität war ausgezeichnet (α = 0,897), und die Skala zeigte einen mittleren Zusammenhang mit dem wahrgenommenen Stress (r = 0,438). Nach Angaben der Autoren ist vor dem Einsatz eine weitere Untersuchung an großer Stichprobe nötig. Einen Grenzwert geben wir nicht an: Wir haben keinen veröffentlichten Wert übernommen.
 
@@ -193,6 +193,6 @@ Wenn die durch Ungewissheit verursachte Anspannung monatelang nicht nachlässt, 
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Die Kurzfassung der Skala (Carleton 2007), die Übersicht der theoretischen Modelle (Carleton 2016), die vermittelnde Rolle (McEvoy 2012), das Sorgenmodell (Dugas 1998), die Struktur der Originalskala (Buhr 2002), die Studie zur ungarischen Fassung (Bakos 2024), die Forschungsagenda zu emotionalen Störungen (Shihata 2016), die frei zugängliche Prüfung von Items und Auswertung (Vadivel 2022, Feng 2022).
+[kutatás] Die Kurzfassung der Skala (Carleton 2007), die Übersicht der theoretischen Modelle (Carleton 2016), die vermittelnde Rolle (McEvoy 2012), das Sorgenmodell (Dugas 1998), die Struktur der Originalskala (Buhr 2002), die Studie zur ungarischen Fassung (Bakos 2024), die Forschungsagenda zu emotionalen Störungen (Shihata 2016), die frei zugängliche Prüfung von Items und Auswertung (Feng 2022).
 
 Der Großteil der Forschung entstand an englischsprachigen Stichproben, ist korrelativ, und das zugrunde liegende Modell ist umstritten. Die ungarischen Items geben wir in eigener Übersetzung wieder, der Wert ist keine Diagnose, und eine fachliche Prüfung hat nicht stattgefunden.

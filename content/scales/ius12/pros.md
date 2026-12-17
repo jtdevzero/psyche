@@ -22,7 +22,7 @@ updated: 2026-12-16
 
 ## Mit mér a skála, és mit nem {d}
 
-A hét tétel azt kérdezi, mennyire zavarnak a nem várt események, mennyire frusztrál a hiányos információ, és mennyire érzed szükségét annak, hogy mindent előre lásson és megszervezzen az ember. Carleton és munkatársai a rövid változat két tényezőjét a bizonytalanság iránti szorongás és elkerülés összetevőiként írták le; a későbbi közlemények a prospektív és az inhibitoros elnevezést használják, az előbbi hét, az utóbbi öt tétellel (Feng 2022, Vadivel 2022).
+A hét tétel azt kérdezi, mennyire zavarnak a nem várt események, mennyire frusztrál a hiányos információ, és mennyire érzed szükségét annak, hogy mindent előre lásson és megszervezzen az ember. Carleton és munkatársai a rövid változat két tényezőjét a bizonytalanság iránti szorongás és elkerülés összetevőiként írták le; a későbbi közlemények a prospektív és az inhibitoros elnevezést használják, az előbbi hét, az utóbbi öt tétellel (Feng 2022).
 
 Ez a részpontszám nem szorongásos zavart jelez, és nem a pillanatnyi aggodalmad erőssége. A skála stabil hozzáállást ír, nem pillanatnyi állapotot. Létezik magyar nyelvű pszichometriai közlemény (Bakos és Koós 2024): feltáró elemzése megtalálta a két tényezőt, a megerősítő azonban nem igazolta őket. Az itteni szöveg ettől független helyi fordítás. Pontsávokat nem rajzolunk, hiszen közölt határértéket nem használtunk.
 

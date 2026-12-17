@@ -5,7 +5,7 @@ instrument: ius12
 tier: C
 status: mintafejezet
 review: nincs
-sources: [carleton2007ius, carleton2016, mcevoy2012, dugas1998, buhr2002, bakos2024, shihata2016, vadivel2022, feng2022]
+sources: [carleton2007ius, carleton2016, mcevoy2012, dugas1998, buhr2002, bakos2024, shihata2016, feng2022]
 related: [ius12.pros, ius12.inh, pswq.total, gad7.total, rrs.brood, pss.total, bf.N]
 updated: 2026-12-16
 ---
@@ -24,7 +24,7 @@ updated: 2026-12-16
 
 Carleton és munkatársai a bizonytalanság-intoleranciát úgy írják le, mint azt a hajlamot, hogy egy kedvezőtlen esemény lehetőségét elfogadhatatlannak tartjuk, függetlenül a bekövetkezés valószínűségétől. A tizenkét tételes rövid változatot a 27 tételes eredeti skálából vezették le, két egyetemista mintán, és két tényezős szerkezetet találtak.
 
-A tizenkét állítás összesített pontja egy tulajdonságszerű hozzáállást ír le a bizonytalansághoz. Nem azt méri, mennyi aggodalmad van éppen, nem klinikai szorongásszint, és szorongásos zavarról semmit sem árul el. A tételek nyílt hozzáférésű közleményekben ellenőrzött szövege és pontozása szerint tételenként 1–5 fokú, az összeg 12–60 (Vadivel 2022, Feng 2022).
+A tizenkét állítás összesített pontja egy tulajdonságszerű hozzáállást ír le a bizonytalansághoz. Nem azt méri, mennyi aggodalmad van éppen, nem klinikai szorongásszint, és szorongásos zavarról semmit sem árul el. A tételek nyílt hozzáférésű közleményekben ellenőrzött szövege és pontozása szerint tételenként 1–5 fokú, az összeg 12–60 (Feng 2022).
 
 A magyar fordítás itt helyi munka. Magyar validációs vizsgálat létezik (Bakos és Koós 2024, 1747 fős nem klinikai minta), az ott használt szöveget nem másoltam át, csak hivatkozom rá. Ez a vizsgálat nem erősítette meg megerősítő faktorelemzéssel a kéttényezős szerkezetet, a feltáró elemzés viszont ugyanazt a két tényezőt találta, a belső megbízhatóság kiváló volt (α = 0,897), és az észlelt stresszel közepes mértékű összefüggést mutatott (r = 0,438). A szerzők szerint használat előtt további, nagy mintás vizsgálat kell. Határpontot nem adunk meg: publikált értéket nem vettünk át.
 
@@ -200,6 +200,6 @@ Ha a bizonytalanság okozta feszültség hónapokig nem enyhül, akadályozza a 
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A skála rövid változata (Carleton 2007), az elméleti modellek áttekintése (Carleton 2016), a közvetítő szerep (McEvoy 2012), az aggódási modell (Dugas 1998), az eredeti skála szerkezete (Buhr 2002), a magyar változat vizsgálata (Bakos 2024), az érzelmi zavarok kutatási menetrendje (Shihata 2016), a tételek és pontozás nyílt hozzáférésű ellenőrzése (Vadivel 2022, Feng 2022).
+[kutatás] A skála rövid változata (Carleton 2007), az elméleti modellek áttekintése (Carleton 2016), a közvetítő szerep (McEvoy 2012), az aggódási modell (Dugas 1998), az eredeti skála szerkezete (Buhr 2002), a magyar változat vizsgálata (Bakos 2024), az érzelmi zavarok kutatási menetrendje (Shihata 2016), a tételek és pontozás nyílt hozzáférésű ellenőrzése (Feng 2022).
 
 A kutatások többsége angol nyelvű mintán készült, korrelációs, és a mögöttes modell vitatott. A magyar tételeket saját fordításban közöljük, a pontszám nem kórjelzés, és szakember nem nézte át.

@@ -15,7 +15,7 @@ title: Inhibitorische Angst (IUS-12, Erstarren-Seite)
 
 ## Was die Skala misst und was nicht {d}
 
-Die fünf Items beschreiben die Handlungsunfähigkeit wegen Ungewissheit: das Verhindern eines erfüllten Lebens, das Gelähmtsein, das schlechtere Funktionieren, die stoppende Wirkung des kleinsten Zweifels und das Meiden ungewisser Situationen. Die Bezeichnung („inhibitorisch“) bezieht sich auf den zweiten Faktor der Kurzfassung, den nach den Veröffentlichungen fünf Items bilden (Feng 2022, Vadivel 2022).
+Die fünf Items beschreiben die Handlungsunfähigkeit wegen Ungewissheit: das Verhindern eines erfüllten Lebens, das Gelähmtsein, das schlechtere Funktionieren, die stoppende Wirkung des kleinsten Zweifels und das Meiden ungewisser Situationen. Die Bezeichnung („inhibitorisch“) bezieht sich auf den zweiten Faktor der Kurzfassung, den nach den Veröffentlichungen fünf Items bilden (Feng 2022).
 
 Der Teilwert weist nicht auf eine Angststörung oder Depression hin. In der Studie von Carleton und Kolleginnen und Kollegen von 2012 erzielten Gruppen mit Angst- oder Depressionsdiagnose weit höhere Werte als Bevölkerungs- und Studierendenstichproben, aber daraus lässt sich nichts über eine einzelne Person schließen. Der ungarische Wortlaut der Items ist unsere eigene Übersetzung; die ungarische Veröffentlichung (Bakos und Koós 2024) erhielt mit einer explorativen Methode ebenfalls zwei Faktoren, die konfirmatorische Analyse stützte sie aber nicht. Einen Grenzwert gibt es nicht: Wir haben keine veröffentlichte Grenze verwendet.
 

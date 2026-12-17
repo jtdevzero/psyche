@@ -17,7 +17,7 @@ title: Intolerance of uncertainty (IUS-12 total score)
 
 Carleton and colleagues describe intolerance of uncertainty as the tendency to consider the possibility of a negative event unacceptable, regardless of the probability of its occurrence. The twelve-item short version was derived from the original 27-item scale in two student samples, and a two-factor structure was found.
 
-The total of the twelve statements describes a trait-like attitude to uncertainty. It does not measure how much worry you have at the moment, it is not a clinical anxiety level, and it says nothing about an anxiety disorder. According to the wording and scoring checked in open-access papers, each item is 1–5 and the total is 12–60 (Vadivel 2022, Feng 2022).
+The total of the twelve statements describes a trait-like attitude to uncertainty. It does not measure how much worry you have at the moment, it is not a clinical anxiety level, and it says nothing about an anxiety disorder. According to the wording and scoring checked in open-access papers, each item is 1–5 and the total is 12–60 (Feng 2022).
 
 The Hungarian translation here is local work. A Hungarian validation study exists (Bakos and Koós 2024, a non-clinical sample of 1,747); I did not copy the text used there, I only refer to it. That study did not confirm the two-factor structure with confirmatory factor analysis, but the exploratory analysis found the same two factors, the internal reliability was excellent (α = 0.897), and the scale showed a moderate association with perceived stress (r = 0.438). According to the authors, further large-sample study is needed before use. We give no cut-off: we have not adopted any published value.
 
@@ -193,6 +193,6 @@ If tension caused by uncertainty does not ease for months, hinders your decision
 
 ## Literature and limitations {d}
 
-[kutatás] The short version of the scale (Carleton 2007), the overview of theoretical models (Carleton 2016), the mediating role (McEvoy 2012), the worry model (Dugas 1998), the structure of the original scale (Buhr 2002), the study of the Hungarian version (Bakos 2024), the research agenda for emotional disorders (Shihata 2016), the open-access check of items and scoring (Vadivel 2022, Feng 2022).
+[kutatás] The short version of the scale (Carleton 2007), the overview of theoretical models (Carleton 2016), the mediating role (McEvoy 2012), the worry model (Dugas 1998), the structure of the original scale (Buhr 2002), the study of the Hungarian version (Bakos 2024), the research agenda for emotional disorders (Shihata 2016), the open-access check of items and scoring (Feng 2022).
 
 Most of the research was done on English-language samples, is correlational, and the underlying model is disputed. We present the Hungarian items in our own translation, the score is not a diagnosis, and no professional has reviewed it.

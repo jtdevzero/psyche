@@ -15,7 +15,7 @@ title: Inhibitory anxiety (IUS-12 freezing side)
 
 ## What the scale measures, and what it does not {d}
 
-The five items describe being unable to act because of uncertainty: the prevention of a full life, being paralysed, functioning less well, the stopping effect of the smallest doubt, and avoiding uncertain situations. The name ("inhibitory") refers to the second factor of the short version, which according to the papers is formed by five items (Feng 2022, Vadivel 2022).
+The five items describe being unable to act because of uncertainty: the prevention of a full life, being paralysed, functioning less well, the stopping effect of the smallest doubt, and avoiding uncertain situations. The name ("inhibitory") refers to the second factor of the short version, which according to the papers is formed by five items (Feng 2022).
 
 The subscore does not indicate an anxiety disorder or depression. In the 2012 study by Carleton and colleagues, groups diagnosed with anxiety or depression scored much higher than community and student samples, but nothing can be concluded from this about an individual. The Hungarian wording of the items is our own translation; the Hungarian paper (Bakos and Koós 2024) also obtained two factors by an exploratory method, but the confirmatory analysis did not support them. There is no cut-off: we used no published limit.
 

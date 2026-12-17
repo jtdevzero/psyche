@@ -15,7 +15,7 @@ title: Prospektive Angst (IUS-12, vorausschauende Seite)
 
 ## Was die Skala misst und was nicht {d}
 
-Die sieben Items fragen, wie sehr dich unerwartete Ereignisse stören, wie sehr dich unvollständige Information frustriert und wie stark du das Bedürfnis spürst, alles im Voraus zu überblicken und zu organisieren. Carleton und Kolleginnen und Kollegen beschrieben die beiden Faktoren der Kurzfassung als ängstliche und vermeidende Komponenten der Unsicherheitsintoleranz; spätere Veröffentlichungen verwenden die Bezeichnungen prospektiv und inhibitorisch, Ersteres mit sieben, Letzteres mit fünf Items (Feng 2022, Vadivel 2022).
+Die sieben Items fragen, wie sehr dich unerwartete Ereignisse stören, wie sehr dich unvollständige Information frustriert und wie stark du das Bedürfnis spürst, alles im Voraus zu überblicken und zu organisieren. Carleton und Kolleginnen und Kollegen beschrieben die beiden Faktoren der Kurzfassung als ängstliche und vermeidende Komponenten der Unsicherheitsintoleranz; spätere Veröffentlichungen verwenden die Bezeichnungen prospektiv und inhibitorisch, Ersteres mit sieben, Letzteres mit fünf Items (Feng 2022).
 
 Dieser Teilwert weist nicht auf eine Angststörung hin und ist nicht die Stärke deiner augenblicklichen Sorge. Die Skala beschreibt eine stabile Haltung, keinen augenblicklichen Zustand. Es gibt eine ungarischsprachige psychometrische Veröffentlichung (Bakos und Koós 2024): Ihre explorative Analyse fand die zwei Faktoren, die konfirmatorische bestätigte sie aber nicht. Der Text hier ist eine davon unabhängige lokale Übersetzung. Wir ziehen keine Bänder, da wir keinen veröffentlichten Grenzwert verwendet haben.
 

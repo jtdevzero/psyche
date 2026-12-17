@@ -15,7 +15,7 @@ title: Prospective anxiety (IUS-12 forward-worrying side)
 
 ## What the scale measures, and what it does not {d}
 
-The seven items ask how much unexpected events disturb you, how much incomplete information frustrates you, and how much you feel the need to foresee and organise everything in advance. Carleton and colleagues described the two factors of the short version as the anxious and avoidance components of intolerance of uncertainty; later papers use the names prospective and inhibitory, the former with seven items and the latter with five (Feng 2022, Vadivel 2022).
+The seven items ask how much unexpected events disturb you, how much incomplete information frustrates you, and how much you feel the need to foresee and organise everything in advance. Carleton and colleagues described the two factors of the short version as the anxious and avoidance components of intolerance of uncertainty; later papers use the names prospective and inhibitory, the former with seven items and the latter with five (Feng 2022).
 
 This subscore does not indicate an anxiety disorder, and it is not the strength of your momentary worry. The scale describes a stable attitude, not a momentary state. A Hungarian-language psychometric paper exists (Bakos and Koós 2024): its exploratory analysis found the two factors, but the confirmatory analysis did not support them. The text here is a local translation independent of that. We draw no bands, since we used no published cut-off.
 

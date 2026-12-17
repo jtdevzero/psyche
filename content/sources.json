@@ -6075,7 +6075,13 @@
    "label": "Vadivel és mtsai · Intolerance of Uncertainty Scale-12: Psychometric Properties of This Construct Among Iranian Undergraduate Students",
    "type": "Nyílt hozzáférésű közlemény (az IUS-12 tételei és validitása)",
    "ref": "35756321",
-   "year": 2022
+   "year": 2022,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-rekord",
+    "result": "nem alátámasztott",
+    "note": "Visszavont közlemény (PubMed: RETRACTED ARTICLE; visszavonás: Front Psychol 2023;14:1339783). Egyik fejezet sem hivatkozik rá."
+   }
   },
   "broos2024": {
    "label": "Broos és mtsai · Trait and situation-specific intolerance of uncertainty predict affective symptoms during the COVID-19 pandemic",

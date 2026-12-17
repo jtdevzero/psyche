@@ -32,8 +32,8 @@
   },
   "ready": 0,
   "sharedPctSite": 7.7,
-  "totalWords": 515278,
-  "uniqueWords": 481629,
+  "totalWords": 515270,
+  "uniqueWords": 481621,
   "sectionsFull": 264,
   "reviewed": 0
  },
@@ -5124,7 +5124,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-17",
    "sourceKeys": [
     "berthold2014",
     "coelhojunior2022",
@@ -5588,7 +5588,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-17",
    "sourceKeys": [
     "ogunyemi2010",
     "labrague2018",
@@ -6097,7 +6097,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-17",
    "sourceKeys": [
     "carrere2000",
     "driver2004",
@@ -6711,7 +6711,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-17",
    "sourceKeys": [
     "schwartz2012",
     "bardi2003",
@@ -10546,7 +10546,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-17",
    "sourceKeys": [
     "kristensen2005",
     "borritz2006",
@@ -10777,7 +10777,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-16",
+   "updated": "2026-12-17",
    "sourceKeys": [
     "lijb2019",
     "negrusubtirica2016",
@@ -12882,7 +12882,7 @@
     "detailed": true,
     "deep": true
    },
-   "updated": "2026-12-15",
+   "updated": "2026-12-17",
    "sourceKeys": [
     "janssen2002a",
     "janssen2002b",
@@ -14814,11 +14814,11 @@
    "structure": "Markdown (content/scales)",
    "words": {
     "short": 127,
-    "detailed": 785,
-    "deep": 1614,
+    "detailed": 781,
+    "deep": 1610,
     "essay": 0,
-    "total": 1614,
-    "unique": 1559,
+    "total": 1610,
+    "unique": 1555,
     "readMinutes": 9
    },
    "sharedPct": 5.2,
@@ -14828,7 +14828,7 @@
    },
    "cases": 2,
    "exercises": 3,
-   "sources": 9,
+   "sources": 8,
    "sourceStatus": "nem ellenőrzött",
    "meetsMinimum": true,
    "limits": {
@@ -14847,7 +14847,7 @@
     "detailed": true,
     "deep": null
    },
-   "updated": "2026-12-16",
+   "updated": "2026-12-17",
    "sourceKeys": [
     "carleton2007ius",
     "carleton2016",
@@ -14856,7 +14856,6 @@
     "buhr2002",
     "bakos2024",
     "shihata2016",
-    "vadivel2022",
     "feng2022"
    ]
   },
@@ -14871,11 +14870,11 @@
    "structure": "Markdown (content/scales)",
    "words": {
     "short": 104,
-    "detailed": 470,
-    "deep": 1173,
+    "detailed": 468,
+    "deep": 1171,
     "essay": 0,
-    "total": 1173,
-    "unique": 1095,
+    "total": 1171,
+    "unique": 1093,
     "readMinutes": 6
    },
    "sharedPct": 7.2,
@@ -14925,11 +14924,11 @@
    "structure": "Markdown (content/scales)",
    "words": {
     "short": 103,
-    "detailed": 437,
-    "deep": 1044,
+    "detailed": 435,
+    "deep": 1042,
     "essay": 0,
-    "total": 1044,
-    "unique": 1013,
+    "total": 1042,
+    "unique": 1011,
     "readMinutes": 6
    },
    "sharedPct": 4.1,

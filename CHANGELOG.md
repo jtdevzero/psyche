@@ -10,6 +10,7 @@ A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnapló
 - Kérdőívfájlok (csak szöveg, pontozás nélkül): `content/ertelem.mjs` (az MLQ „szerző javasolta” 24-es határ helyett „helyi megállapodás”), `content/special.mjs` (komment a magyar fordítás státuszáról).
 - Új szakaszok: `cbi.W` „A két alskála együtt”, `gott.fond` „Ha a megbecsülés csak az egyik oldalról hiányzik”, `tki.coll` „Mikor nem az együttműködés a jó mód”, `via.spirituality` vallási/spirituális küzdelem és új 4. gyakorlat (veszteség, hit nélkül). Szereplők cseréje sztereotípia miatt: `gott.fond` (Szabolcs → Eszter), `sisses.ses` (Réka → Márk, a skála férfiakra készült).
 - Fordítások: a módosított blokkok en/de változata gépi fordítás, szerkesztői átnézés nélkül.
+- Visszavont forrás: Vadivel 2022 (PMID 35756321) kikerült az `ius12` fejezetekből (hu, en, de), a `content/sources.json`-ban „nem alátámasztott” jelzést kapott.
 - Nem változott: pontozás, mentésformátum, krízisblokk. Verziószám nem nőtt.
 
 ## 10.62 – Integrációs kiadás (2026-12-16)

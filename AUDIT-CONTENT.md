@@ -19,8 +19,8 @@
 | „Kész” státuszú fejezet | 0 |
 | Mind a 15 szakaszt tartalmazó fejezet | 264 |
 | Lektorált fejezet (belső vagy szakpszichológus) | 0 |
-| Szószám összesen (egyedi bekezdésekkel) | 515 278 |
-| Ebből nem közös szöveg | 481 629 |
+| Szószám összesen (egyedi bekezdésekkel) | 515 270 |
+| Ebből nem közös szöveg | 481 621 |
 | Közös szöveg aránya az egész oldalon | 7.7% |
 
 | Szint | Skála | Minimumot teljesít | Átl. Röviden | Átl. Részletesen | Átl. Mélyebben | Átl. közös szöveg |
@@ -126,7 +126,7 @@ Forrásjegyzék: 714 forrás, ebből ellenőrzött: 714. A forrásellenőrzés l
 | Hála (`via.gratitude`) | VIA-72 | B | mintafejezet | nincs | 128 | 750 | 1725 | 9 | 1583 | 9.1 | 15/15 | 3 | 4 | 4 | igen | 2026-12-15 |
 | Remény (`via.hope`) | VIA-72 | B | mintafejezet | nincs | 136 | 670 | 1545 | 8 | 1429 | 8.5 | 15/15 | 3 | 4 | 3 | igen | 2026-12-15 |
 | Humor (`via.humor`) | VIA-72 | B | mintafejezet | nincs | 135 | 594 | 1337 | 7 | 1253 | 7 | 15/15 | 3 | 4 | 2 | igen | 2026-12-15 |
-| Spiritualitás (`via.spirituality`) | VIA-72 | B | mintafejezet | nincs | 128 | 763 | 1693 | 9 | 1602 | 6.9 | 15/15 | 3 | 5 | 6 | igen | 2026-12-15 |
+| Spiritualitás (`via.spirituality`) | VIA-72 | B | mintafejezet | nincs | 128 | 763 | 1693 | 9 | 1602 | 6.9 | 15/15 | 3 | 5 | 6 | igen | 2026-12-17 |
 | Eros (szenvedélyes) (`las.eros`) | LAS-SF | B | mintafejezet | nincs | 127 | 905 | 1856 | 10 | 1739 | 7.5 | 15/15 | 3 | 4 | 8 | igen | 2026-12-15 |
 | Ludus (játékos) (`las.ludus`) | LAS-SF | B | mintafejezet | nincs | 137 | 887 | 1757 | 9 | 1636 | 8 | 15/15 | 3 | 4 | 8 | igen | 2026-12-15 |
 | Storge (baráti) (`las.storge`) | LAS-SF | B | mintafejezet | nincs | 125 | 871 | 1713 | 9 | 1613 | 6.9 | 15/15 | 3 | 4 | 8 | igen | 2026-12-15 |
@@ -134,7 +134,7 @@ Forrásjegyzék: 714 forrás, ebből ellenőrzött: 714. A forrásellenőrzés l
 | Mania (birtokló) (`las.mania`) | LAS-SF | B | mintafejezet | nincs | 124 | 910 | 1866 | 10 | 1736 | 8.1 | 15/15 | 3 | 4 | 9 | igen | 2026-12-15 |
 | Agape (önfeláldozó) (`las.agape`) | LAS-SF | B | mintafejezet | nincs | 123 | 885 | 1833 | 10 | 1718 | 7.6 | 15/15 | 3 | 4 | 6 | igen | 2026-12-15 |
 | Versengő (`tki.comp`) | Konfliktusmódok | B | mintafejezet | nincs | 124 | 755 | 1731 | 9 | 1637 | 6.8 | 15/15 | 3 | 4 | 5 | igen | 2026-12-15 |
-| Együttműködő (`tki.coll`) | Konfliktusmódok | B | mintafejezet | nincs | 129 | 790 | 1875 | 10 | 1775 | 6.3 | 15/15 | 3 | 4 | 5 | igen | 2026-12-15 |
+| Együttműködő (`tki.coll`) | Konfliktusmódok | B | mintafejezet | nincs | 129 | 790 | 1875 | 10 | 1775 | 6.3 | 15/15 | 3 | 4 | 5 | igen | 2026-12-17 |
 | Kompromisszumkereső (`tki.compr`) | Konfliktusmódok | B | mintafejezet | nincs | 137 | 695 | 1515 | 8 | 1448 | 5.4 | 15/15 | 3 | 4 | 4 | igen | 2026-12-15 |
 | Elkerülő (`tki.avoid`) | Konfliktusmódok | B | mintafejezet | nincs | 143 | 697 | 1532 | 8 | 1410 | 8.9 | 15/15 | 3 | 4 | 5 | igen | 2026-12-15 |
 | Alkalmazkodó (`tki.acc`) | Konfliktusmódok | B | mintafejezet | nincs | 140 | 907 | 1601 | 9 | 1515 | 8.1 | 15/15 | 3 | 4 | 5 | igen | 2026-12-15 |
@@ -143,7 +143,7 @@ Forrásjegyzék: 714 forrás, ebből ellenőrzött: 714. A forrásellenőrzés l
 | Alapok átlaga (`gott.strength`) | Gottman-térkép | B | mintafejezet | nincs | 151 | 1036 | 2379 | 12 | 2219 | 8.3 | 15/15 | 3 | 4 | 9 | igen | 2026-12-15 |
 | Négy lovas átlaga (`gott.risk`) | Gottman-térkép | B | mintafejezet | nincs | 160 | 839 | 1914 | 10 | 1793 | 8 | 15/15 | 3 | 4 | 7 | igen | 2026-12-15 |
 | Szeretet-térkép (`gott.maps`) | Gottman-térkép | B | mintafejezet | nincs | 146 | 734 | 1688 | 9 | 1611 | 6.6 | 15/15 | 3 | 4 | 5 | igen | 2026-12-15 |
-| Megbecsülés és csodálat (`gott.fond`) | Gottman-térkép | B | mintafejezet | nincs | 152 | 820 | 1864 | 10 | 1806 | 4.8 | 15/15 | 3 | 4 | 7 | igen | 2026-12-15 |
+| Megbecsülés és csodálat (`gott.fond`) | Gottman-térkép | B | mintafejezet | nincs | 152 | 820 | 1864 | 10 | 1806 | 4.8 | 15/15 | 3 | 4 | 7 | igen | 2026-12-17 |
 | Egymás felé fordulás (`gott.turn`) | Gottman-térkép | B | mintafejezet | nincs | 121 | 716 | 1530 | 8 | 1482 | 5.1 | 15/15 | 3 | 4 | 5 | igen | 2026-12-15 |
 | Javítási kísérletek (`gott.repair`) | Gottman-térkép | B | mintafejezet | nincs | 121 | 681 | 1498 | 8 | 1450 | 5.3 | 15/15 | 3 | 4 | 5 | igen | 2026-12-15 |
 | Kritika (`gott.crit`) | Gottman-térkép | B | mintafejezet | nincs | 122 | 624 | 1341 | 7 | 1290 | 5.5 | 15/15 | 3 | 4 | 5 | igen | 2026-12-15 |
@@ -154,7 +154,7 @@ Forrásjegyzék: 714 forrás, ebből ellenőrzött: 714. A forrásellenőrzés l
 | Építő (`fti.bld`) | Fisher-temperamentum | B | mintafejezet | nincs | 141 | 813 | 1697 | 9 | 1578 | 7.8 | 15/15 | 3 | 4 | 5 | igen | 2026-12-15 |
 | Irányító (`fti.dir`) | Fisher-temperamentum | B | mintafejezet | nincs | 132 | 823 | 1730 | 9 | 1609 | 7.9 | 15/15 | 3 | 4 | 4 | igen | 2026-12-15 |
 | Közvetítő (`fti.neg`) | Fisher-temperamentum | B | mintafejezet | nincs | 139 | 813 | 1658 | 9 | 1575 | 6.6 | 15/15 | 3 | 4 | 5 | igen | 2026-12-15 |
-| Önirányítás (`pvq.SD`) | PVQ-21 | B | mintafejezet | nincs | 149 | 980 | 1686 | 9 | 1624 | 5.7 | 15/15 | 3 | 4 | 7 | igen | 2026-12-15 |
+| Önirányítás (`pvq.SD`) | PVQ-21 | B | mintafejezet | nincs | 149 | 980 | 1686 | 9 | 1624 | 5.7 | 15/15 | 3 | 4 | 7 | igen | 2026-12-17 |
 | Stimuláció (`pvq.ST`) | PVQ-21 | B | mintafejezet | nincs | 133 | 713 | 1392 | 7 | 1308 | 6.9 | 15/15 | 3 | 4 | 7 | igen | 2026-12-15 |
 | Hedonizmus (`pvq.HE`) | PVQ-21 | B | mintafejezet | nincs | 134 | 623 | 1299 | 7 | 1199 | 8.5 | 15/15 | 3 | 4 | 6 | igen | 2026-12-15 |
 | Teljesítmény (`pvq.AC`) | PVQ-21 | B | mintafejezet | nincs | 135 | 725 | 1379 | 7 | 1290 | 7.5 | 15/15 | 3 | 4 | 7 | igen | 2026-12-15 |
@@ -220,11 +220,11 @@ Forrásjegyzék: 714 forrás, ebből ellenőrzött: 714. A forrásellenőrzés l
 | Tehetetlenség-érzés (`pss.H`) | PSS-10 | B | mintafejezet | nincs | 136 | 817 | 1508 | 8 | 1402 | 9 | 15/15 | 3 | 4 | 10 | igen | 2026-12-16 |
 | Megküzdési bizalom hiánya (`pss.E`) | PSS-10 | B | mintafejezet | nincs | 136 | 753 | 1462 | 8 | 1370 | 7.6 | 15/15 | 3 | 4 | 10 | igen | 2026-12-15 |
 | Személyes kiégés (`cbi.P`) | CBI | B | mintafejezet | nincs | 137 | 761 | 1715 | 9 | 1602 | 8.4 | 15/15 | 3 | 4 | 9 | igen | 2026-12-15 |
-| Munkához kötött kiégés (`cbi.W`) | CBI | B | mintafejezet | nincs | 129 | 820 | 1763 | 9 | 1662 | 7.7 | 15/15 | 3 | 4 | 7 | igen | 2026-12-15 |
+| Munkához kötött kiégés (`cbi.W`) | CBI | B | mintafejezet | nincs | 129 | 820 | 1763 | 9 | 1662 | 7.7 | 15/15 | 3 | 4 | 7 | igen | 2026-12-17 |
 | Reziliencia (BRS) (`brs.total`) | BRS | B | mintafejezet | nincs | 126 | 834 | 1815 | 10 | 1687 | 8.5 | 15/15 | 3 | 4 | 9 | igen | 2026-12-16 |
 | Magányosság (UCLA-3) (`ucla.total`) | UCLA-3 | C | mintafejezet | nincs | 96 | 489 | 900 | 5 | 841 | 8.5 | 15/15 | 3 | 4 | 6 | igen | 2026-12-15 |
 | Az értelem jelenléte (`mlq.P`) | MLQ | B | mintafejezet | nincs | 123 | 850 | 1699 | 9 | 1577 | 8.3 | 15/15 | 3 | 4 | 8 | igen | 2026-12-16 |
-| Az értelem keresése (`mlq.S`) | MLQ | B | mintafejezet | nincs | 130 | 903 | 1810 | 10 | 1696 | 7.4 | 15/15 | 3 | 4 | 6 | igen | 2026-12-16 |
+| Az értelem keresése (`mlq.S`) | MLQ | B | mintafejezet | nincs | 130 | 903 | 1810 | 10 | 1696 | 7.4 | 15/15 | 3 | 4 | 6 | igen | 2026-12-17 |
 | Tudatos jelenlét (MAAS) (`maas.total`) | MAAS | B | mintafejezet | nincs | 146 | 837 | 1630 | 9 | 1541 | 6.3 | 15/15 | 3 | 4 | 8 | igen | 2026-12-15 |
 | Alvásminőség (SCI) (`sci.total`) | SCI | C | mintafejezet | nincs | 96 | 493 | 960 | 5 | 897 | 8.1 | 15/15 | 3 | 4 | 4 | igen | 2026-12-16 |
 | Nappali álmosság (Epworth) (`ess.total`) | Epworth | C | mintafejezet | nincs | 87 | 464 | 873 | 5 | 816 | 8.5 | 15/15 | 3 | 4 | 3 | igen | 2026-12-15 |
@@ -262,7 +262,7 @@ Forrásjegyzék: 714 forrás, ebből ellenőrzött: 714. A forrásellenőrzés l
 | Önszabályozás (`maia2.self-reg`) | MAIA-2 | B | mintafejezet | nincs | 130 | 693 | 1334 | 7 | 1262 | 7.3 | 15/15 | 3 | 4 | 6 | igen | 2026-12-15 |
 | Test-hallgatás (`maia2.body-listen`) | MAIA-2 | B | mintafejezet | nincs | 138 | 655 | 1354 | 7 | 1270 | 8.1 | 15/15 | 3 | 4 | 6 | igen | 2026-12-15 |
 | Bizalom (`maia2.trusting`) | MAIA-2 | B | mintafejezet | nincs | 137 | 643 | 1278 | 7 | 1172 | 9.6 | 15/15 | 3 | 4 | 6 | igen | 2026-12-15 |
-| SES — Szexuális izgalom (`sisses.ses`) | SIS/SES | B | mintafejezet | nincs | 123 | 983 | 2274 | 12 | 2141 | 6.5 | 15/15 | 3 | 4 | 8 | igen | 2026-12-15 |
+| SES — Szexuális izgalom (`sisses.ses`) | SIS/SES | B | mintafejezet | nincs | 123 | 983 | 2274 | 12 | 2141 | 6.5 | 15/15 | 3 | 4 | 8 | igen | 2026-12-17 |
 | SIS1 — Belső gátlás (`sisses.sis1`) | SIS/SES | B | mintafejezet | nincs | 120 | 896 | 1992 | 10 | 1872 | 6.7 | 15/15 | 3 | 4 | 8 | igen | 2026-12-15 |
 | SIS2 — Külső gátlás (`sisses.sis2`) | SIS/SES | B | mintafejezet | nincs | 120 | 773 | 1866 | 10 | 1799 | 4.8 | 15/15 | 3 | 4 | 9 | igen | 2026-12-15 |
 | Szorongás (`kotodes.anx`) | Kötődési mélytérkép | A | mintafejezet | nincs | 207 | 1449 | 4305 | 22 | 4042 | 7.1 | 15/15 | 3 | 4 | 10 | igen | 2026-12-15 |
@@ -296,8 +296,8 @@ Forrásjegyzék: 714 forrás, ebből ellenőrzött: 714. A forrásellenőrzés l
 | Aggódás (PSWQ) (`pswq.total`) | PSWQ | C | mintafejezet | nincs | 108 | 762 | 1790 | 9 | 1704 | 6.1 | 15/15 | 2 | 3 | 7 | igen | 2026-12-16 |
 | Töprengés (brooding) (`rrs.brood`) | RRS-10 | B | mintafejezet | nincs | 129 | 807 | 1685 | 9 | 1647 | 3.9 | 15/15 | 2 | 3 | 9 | igen | 2026-12-16 |
 | Reflektálás (reflection) (`rrs.reflect`) | RRS-10 | B | mintafejezet | nincs | 131 | 709 | 1596 | 8 | 1555 | 3.8 | 15/15 | 2 | 3 | 7 | igen | 2026-12-16 |
-| Bizonytalanság-intolerancia (IUS-12) (`ius12.total`) | IUS-12 | C | mintafejezet | nincs | 127 | 785 | 1614 | 9 | 1559 | 5.2 | 15/15 | 2 | 3 | 9 | igen | 2026-12-16 |
-| Prospektív szorongás (`ius12.pros`) | IUS-12 | C | mintafejezet | nincs | 104 | 470 | 1173 | 6 | 1095 | 7.2 | 15/15 | 2 | 3 | 6 | igen | 2026-12-16 |
-| Inhibitoros szorongás (`ius12.inh`) | IUS-12 | C | mintafejezet | nincs | 103 | 437 | 1044 | 6 | 1013 | 4.1 | 15/15 | 2 | 3 | 6 | igen | 2026-12-16 |
+| Bizonytalanság-intolerancia (IUS-12) (`ius12.total`) | IUS-12 | C | mintafejezet | nincs | 127 | 781 | 1610 | 9 | 1555 | 5.2 | 15/15 | 2 | 3 | 8 | igen | 2026-12-17 |
+| Prospektív szorongás (`ius12.pros`) | IUS-12 | C | mintafejezet | nincs | 104 | 468 | 1171 | 6 | 1093 | 7.2 | 15/15 | 2 | 3 | 6 | igen | 2026-12-16 |
+| Inhibitoros szorongás (`ius12.inh`) | IUS-12 | C | mintafejezet | nincs | 103 | 435 | 1042 | 6 | 1011 | 4.1 | 15/15 | 2 | 3 | 6 | igen | 2026-12-16 |
 | Kötődési szorongás (ECR-RS) (`ecrrs.anx`) | ECR-RS | B | mintafejezet | nincs | 149 | 753 | 1618 | 9 | 1511 | 8.6 | 15/15 | 2 | 3 | 7 | igen | 2026-12-16 |
 | Kötődési elkerülés (ECR-RS) (`ecrrs.avd`) | ECR-RS | B | mintafejezet | nincs | 143 | 636 | 1377 | 7 | 1285 | 8.3 | 15/15 | 2 | 3 | 7 | igen | 2026-12-16 |

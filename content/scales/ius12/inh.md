@@ -22,7 +22,7 @@ updated: 2026-12-16
 
 ## Mit mér a skála, és mit nem {d}
 
-Az öt tétel a bizonytalanság miatti cselekvésképtelenséget írja le: a teljes élet megakadályozását, a megbénulást, a gyengébb működést, a legkisebb kétely megállító hatását és a bizonytalan helyzetek kerülését. Az elnevezés („inhibitoros”) a rövid változat második tényezőjére utal, amelyet a közlemények szerint öt tétel alkot (Feng 2022, Vadivel 2022).
+Az öt tétel a bizonytalanság miatti cselekvésképtelenséget írja le: a teljes élet megakadályozását, a megbénulást, a gyengébb működést, a legkisebb kétely megállító hatását és a bizonytalan helyzetek kerülését. Az elnevezés („inhibitoros”) a rövid változat második tényezőjére utal, amelyet a közlemények szerint öt tétel alkot (Feng 2022).
 
 A részpont nem szorongásos zavart vagy depressziót jelez. Carleton és munkatársai 2012-es vizsgálatában a szorongásos vagy depressziós diagnózisú csoportok pontszáma jóval magasabb volt, mint a közösségi és egyetemista mintáké, de ebből egyénre nem lehet következtetni. A tételek magyar szövege saját fordítás; a magyar közlemény (Bakos és Koós 2024) feltáró módszerrel szintén két tényezőt kapott, a megerősítő vizsgálat viszont nem támasztotta alá. Értékhatár nincs: közölt határt nem használtunk fel.
 
