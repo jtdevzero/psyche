@@ -60,7 +60,7 @@ function idle(){
 for(const ev of ['pointerdown','keydown','input'])document.addEventListener(ev,idle)
 let skip1=1 // első megjelenítés: nincs main-fókusz, az első Tab a skip linkre esik
 // az app állapota a beállítások modulnak: élő getterek és setterek
-const settings=createSettings({get state(){return state},set state(v){state=v},get db(){return db},get temporary(){return temporary},get locked(){return locked},get stale(){return stale},slot,save,lockNow,panel,rememberHub,empty})
+const settings=createSettings({get state(){return state},set state(v){state=v},get db(){return db},get temporary(){return temporary},get locked(){return locked},get stale(){return stale},slot,save,lockNow,panel,rememberHub,empty,tests,ensureTest})
 window.addEventListener('beforeunload',e=>{if(pendingWrites){e.preventDefault();e.returnValue=''}})
 async function open(){
  if(temporary){notice('Privát mód · Frissítéskor az adatok eltűnnek.');statusLine.textContent='Privát mód';route();return}

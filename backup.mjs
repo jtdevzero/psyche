@@ -185,6 +185,13 @@ function mergeDrafts(current={},incoming={},choices={}){
  }
  return res
 }
+// 10.81 · az import terve tiszta függvényből: ugyanezt használja az előnézet, az alkalmazás gomb és a teszt (nincs DOM, nincs írás).
+// found = draftConflicts(current,data); choices = {piszkozat: 'local'|'file'|{tétel:'local'|'file'}}
+export function planImport(current,data,choices={},found=draftConflicts(current,data)){
+ const open=found.reduce((n,c)=>n+(c.kind==='clash'&&!c.auto?c.clash.filter(q=>!(record(choices[c.id])?choices[c.id][q]:choices[c.id])).length:0),0)
+ const pending=mergeProfile(current,data,choices),delta=diffProfile(current,pending)
+ return {pending,delta,open,hasChanges:delta.added.length+delta.modified.length>0,canApply:open===0}
+}
 // 10.80 · közös változáslista a jelenlegi és a függő profil között: ugyanezt használja az előnézet és az alkalmazás gomb.
 // Új időbélyeg, sorrend vagy pozícióváltozás önmagában nem változás.
 export function diffProfile(current,pending){
