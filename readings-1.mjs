@@ -208,6 +208,8 @@ D.bf = {
 };
 
 var V = function(hi, lo){ return { jo: "hi", hi: hi, mid: hi, lo: lo }; };
+/* Vc: mint V, de a fejezet saját háromosztású sávjával (cut: [alsó vége, felső eleje]); helyi beosztás, nem publikált határ */
+var Vc = function(cut, hi, lo){ var r = V(hi, lo); r.cut = cut; return r; };
 D.via = {
   cim: "A karaktererősségeid mélyebben",
   bevezeto: [
@@ -216,12 +218,12 @@ D.via = {
   ],
   mutat: { top: 5, bottom: 3 },
   skalak: {
-    creativity: V("Új ötletek, szokatlan megoldások – a kreativitás nálad természetes erőforrás. Akkor vagy a legjobb, ha alkothatsz, kísérletezhetsz, nem csak végrehajtasz.", "A kreativitás kevésbé a te tereped; a bevált megoldásokat részesíted előnyben."),
-    curiosity: V("Erős kíváncsiság: minden új élmény, kérdés, terület vonz. Ez a tanulás és a kapcsolódás motorja.", "A kíváncsiság kevésbé hajt; inkább a már ismert dolgok elmélyítését választod."),
+    creativity: Vc([7, 12], "Új ötletek, szokatlan megoldások – a kreativitás nálad természetes erőforrás. Akkor vagy a legjobb, ha alkothatsz, kísérletezhetsz, nem csak végrehajtasz.", "A kreativitás kevésbé a te tereped; a bevált megoldásokat részesíted előnyben."),
+    curiosity: Vc([7, 12], "Erős kíváncsiság: minden új élmény, kérdés, terület vonz. Ez a tanulás és a kapcsolódás motorja.", "A kíváncsiság kevésbé hajt; inkább a már ismert dolgok elmélyítését választod."),
     judgment: V("Kritikus gondolkodás: mérlegelsz, több oldalról nézed a dolgokat, nem hozol elhamarkodott ítéletet.", "Kevésbé jellemző rád a hosszas mérlegelés; inkább intuitívan vagy gyorsan döntesz."),
     learning: V("A tanulás szeretete: új tudás, készségek elsajátítása önmagában örömet okoz.", "A strukturált tanulás kevésbé motivál; inkább a gyakorlatban, tapasztalatból tanulsz."),
     perspective: V("Bölcsesség és perspektíva: mások tanácsért fordulnak hozzád, mert látod a nagy képet.", "A tágabb perspektíva és a tanácsadói szerep kevésbé a te erősséged."),
-    bravery: V("Bátorság: kiállsz a meggyőződésed mellett akkor is, ha az kényelmetlen vagy kockázatos.", "A bátorság kevésbé természetes számodra; a kockázatos kiállás nehezebb."),
+    bravery: Vc([7, 12], "Bátorság: kiállsz a meggyőződésed mellett akkor is, ha az kényelmetlen vagy kockázatos.", "A bátorság kevésbé természetes számodra; a kockázatos kiállás nehezebb."),
     perseverance: V("Kitartás: végigviszed, amit elkezdtél, akadályok ellenére is.", "A kitartás kevésbé természetes; könnyebben elkezdesz, mint befejezel. Ilyenkor a külső struktúra segít."),
     honesty: V("Őszinteség és hitelesség: igaz vagy magadhoz és másokhoz, nem játszol szerepet.", "Az őszinteség mint kiemelt érték kevésbé hangsúlyos; a diplomatikus alkalmazkodás néha fontosabb számodra."),
     zest: V("Lelkesedés és életerő: energiával, élvezettel veted bele magad a dolgokba.", "A lelkesedés kevésbé jellemző; az energiád jelenleg alacsonyabb vagy visszafogottabb. Érdemes megnézni, a kimerültség vagy a hangulat áll-e mögötte."),
@@ -236,7 +238,7 @@ D.via = {
     prudence: V("Óvatosság: körültekintően döntesz, kerülöd a felesleges kockázatot.", "Az óvatosság kevésbé jellemző; spontánabban, kockázatvállalóbban döntesz."),
     self_regulation: V("Önszabályozás: uralod az impulzusaidat, érzelmeidet és szokásaidat.", "Az önszabályozás kevésbé természetes erősség – ez a VIA-ban az egyik leggyakoribb alacsony erősség. Külső struktúra és apró, befejezhető lépések segítenek."),
     beauty: V("A szépség és kiválóság értékelése: mélyen megérint a természet, a művészet, a kiváló teljesítmény.", "A szépség és kiválóság csodálata kevésbé meghatározó élmény számodra."),
-    gratitude: V("Hála: észreveszed és értékeled a jó dolgokat, és kifejezed a köszönetedet.", "A hála kevésbé természetes; a figyelmed könnyebben megy a hiányokra. A hála gyakorolható, és erősen összefügg a jólléttel."),
+    gratitude: Vc([6, 11], "Hála: észreveszed és értékeled a jó dolgokat, és kifejezed a köszönetedet.", "A hála kevésbé természetes; a figyelmed könnyebben megy a hiányokra. A hála gyakorolható, és erősen összefügg a jólléttel."),
     hope: V("Remény és optimizmus: a jövőben a lehetőséget látod, és dolgozol érte.", "A remény jelenleg kevésbé erős; a jövő bizonytalannak vagy nehéznek tűnhet. Ha ez tartós, érdemes figyelni a hangulatodra."),
     humor: V("Humor: könnyedséget hozol, megnevetteted az embereket, és a nehéz helyzetekben is meglátod a vicceset.", "A humor kevésbé jellemző eszközöd; komolyabban közelíted meg a dolgokat."),
     spirituality: V("Spiritualitás és értelemkeresés: van egy nagyobb keret vagy cél, amely értelmet ad az életednek.", "Az értelemkeresés vagy spiritualitás kevésbé hangsúlyos a mindennapjaidban.")

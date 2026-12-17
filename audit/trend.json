@@ -2697,10 +2697,10 @@
    }
   },
   {
-   "sha": "fe321d5",
+   "sha": "6911a0d",
    "date": "2026-12-17",
    "version": "10.74",
-   "title": "10.74: ábraátnézés és sávhatár-ellenőrzés (kontraszt, 6 javított sáv, saps/D törzs)",
+   "title": "10.74 – Ábraátnézés és sávhatár-ellenőrzés",
    "scales": 264,
    "tiers": {
     "A": {
@@ -2752,120 +2752,10 @@
    }
   },
   {
-   "sha": "c38aec7",
+   "sha": "e5d6360",
    "date": "2026-12-17",
    "version": "10.75",
-   "title": "10.75: új ábratípusok (venn, body, template), saját vonalzó és idősor az ábra mellett, charts-pure",
-   "scales": 264,
-   "tiers": {
-    "A": {
-     "scales": 55,
-     "meetMinimum": 55,
-     "avgDeep": 3620,
-     "avgShared": 8.4
-    },
-    "B": {
-     "scales": 169,
-     "meetMinimum": 169,
-     "avgDeep": 1879,
-     "avgShared": 7.6
-    },
-    "C": {
-     "scales": 40,
-     "meetMinimum": 40,
-     "avgDeep": 1682,
-     "avgShared": 7.5
-    }
-   },
-   "meetMinimum": 264,
-   "coveragePct": 100,
-   "totalWords": 583939,
-   "uniqueWords": 545489,
-   "sharedPctSite": 7.9,
-   "ready": 0,
-   "sectionsFull": 264,
-   "reviewed": 0,
-   "sources": {
-    "total": 742,
-    "verified": 742,
-    "mismatched": 0,
-    "notRun": 0
-   },
-   "chaptersWithAllSourcesVerified": 222,
-   "translation": {
-    "huTests": 67,
-    "en": {
-     "chapters": 264,
-     "tests": 67,
-     "uiKeys": 2682
-    },
-    "de": {
-     "chapters": 264,
-     "tests": 67,
-     "uiKeys": 2682
-    }
-   }
-  },
-  {
-   "sha": "a0b169e",
-   "date": "2026-12-17",
-   "version": "10.74",
-   "title": "Merge origin/main (10.74) a 10.75 ágba",
-   "scales": 264,
-   "tiers": {
-    "A": {
-     "scales": 55,
-     "meetMinimum": 55,
-     "avgDeep": 3620,
-     "avgShared": 8.4
-    },
-    "B": {
-     "scales": 169,
-     "meetMinimum": 169,
-     "avgDeep": 1879,
-     "avgShared": 7.6
-    },
-    "C": {
-     "scales": 40,
-     "meetMinimum": 40,
-     "avgDeep": 1682,
-     "avgShared": 7.5
-    }
-   },
-   "meetMinimum": 264,
-   "coveragePct": 100,
-   "totalWords": 583939,
-   "uniqueWords": 545489,
-   "sharedPctSite": 7.9,
-   "ready": 0,
-   "sectionsFull": 264,
-   "reviewed": 0,
-   "sources": {
-    "total": 742,
-    "verified": 742,
-    "mismatched": 0,
-    "notRun": 0
-   },
-   "chaptersWithAllSourcesVerified": 222,
-   "translation": {
-    "huTests": 67,
-    "en": {
-     "chapters": 264,
-     "tests": 67,
-     "uiKeys": 2682
-    },
-    "de": {
-     "chapters": 264,
-     "tests": 67,
-     "uiKeys": 2682
-    }
-   }
-  },
-  {
-   "sha": "60a2f0f",
-   "date": "2026-12-17",
-   "version": "10.75",
-   "title": "10.75: lábléc verziója a merge után",
+   "title": "10.75 – Új ábratípusok",
    "scales": 264,
    "tiers": {
     "A": {

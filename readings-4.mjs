@@ -51,7 +51,7 @@ D.rrs = {
     "Mikor segített, hogy végiggondoltam valamit, és mikor fokozta a rossz hangulatot?",
     "Mit tennék, ha ma nem a megértés lenne a cél?"
   ],
-  megjegyzes: "Az RRS-10-hez nem közlünk sávhatárt: nem vettünk át publikált határértéket. Ha a lehangoltság hetek óta tart, vagy felmerül, hogy nem akarsz élni, kérj segítséget: Lelki Elsősegély 116-123, azonnali veszélyben 112."
+  megjegyzes: "Az RRS-10-hez nem közlünk publikált sávhatárt: nem vettünk át ilyet, ezért az eredményoldal nem sorol sávba. A fejezetben szereplő beosztás házi, tájékozódó támpont, nem minősítés. Ha a lehangoltság hetek óta tart, vagy felmerül, hogy nem akarsz élni, kérj segítséget: Lelki Elsősegély 116-123, azonnali veszélyben 112."
 };
 
 D.ius12 = {

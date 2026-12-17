@@ -183,6 +183,32 @@ for(const id of bookIds){
 }
 ok(cutCount>=15,'kevés cut: '+cutCount)
 
+
+// ---------- 4. eredményoldal és fejezet-sávok egyezése (10.76) ----------
+// Ahol a fejezet ábrája helyi (nem publikált) beosztást ad, az eredményoldal alsó/közepes/felső olvasatának
+// ugyanazt a határt kell használnia, nem a tartomány harmadait. A pontozás nem változik, csak az olvasat osztálya.
+// lo: az alsó osztály felső vége · hi: a felső osztály kezdete (a fejezet sávjaiból)
+const CHAPTER_BANDS={
+ 'smi.healthy':{lo:2.99,hi:4},'smi.impulsive':{lo:2.99,hi:4},
+ 'tas.DDF':{lo:9,hi:14},
+ 'sdi.S':{lo:19,hi:29},'sdi.D':{lo:25,hi:39},
+ 'via.bravery':{lo:7,hi:12},'via.creativity':{lo:7,hi:12},'via.curiosity':{lo:7,hi:12},'via.gratitude':{lo:6,hi:11},
+ 'uwes.total':{lo:2.88,hi:4.66}
+}
+for(const [key,exp] of Object.entries(CHAPTER_BANDS)){
+ const [id,k]=key.split('.'),book=await loadReading(id)
+ const sc=book&&book.skalak&&book.skalak[k]
+ ok(sc&&Array.isArray(sc.cut),key+': hiányzik a cut, az eredményoldal harmadolna')
+ ok(sc.cut[0]===exp.lo&&sc.cut[1]===exp.hi,`${key}: cut ${sc.cut} ≠ a fejezet sávjai ${exp.lo}, ${exp.hi}`)
+}
+// UWES: az eredményoldal olvasata és a kézikönyvi ötosztályú sáv ugyanazon a határon vált (az átlag k/9 vagy k/3 lehet)
+{
+ const book=await loadReading('uwes'),[c0,c1]=book.skalak.total.cut
+ const band=m=>m>5.5?5:m>4.66?4:m>2.88?3:m>1.77?2:1 // content/munka.mjs: ≤4,66 átlagos, fölötte magas
+ for(let n=0;n<=54;n++){const m=n/9,cls=m>=c1?'hi':m<=c0?'lo':'mid'
+  ok(cls==='hi'===(band(m)>=4)&&(cls==='lo')===(band(m)<=2),'uwes átlag '+m.toFixed(3)+': az olvasat és a sáv eltér')}
+}
+
 // ---------- kimenet ----------
 if(KNOWN.length){
  console.log('ISMERT ELTÉRÉSEK ('+KNOWN.length+'): nem hibásítják a tesztet, de javítandók')

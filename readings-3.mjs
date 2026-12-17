@@ -111,10 +111,10 @@ D.uwes = {
     "A Job Demands–Resources modell szerint a bevonódást az erőforrások (kontroll, támogatás, fejlődés, visszajelzés) táplálják, a kiégést a tartós terhelés. A kettő egyszerre is jelen lehet."
   ],
   skalak: {
-    total: { cut: [2.88, 4.67], hi: "Magas bevonódás: a munkád energiát ad.", mid: "Átlagos bevonódás.", lo: "Alacsony bevonódás: a munkád most kevés energiát ad." },
-    VI: { cut: [2.88, 4.67], hi: "Erős lendület munka közben.", mid: "Közepes lendület.", lo: "Kevés lendület: a munka fáraszt." },
-    DE: { cut: [2.88, 4.67], hi: "Erős elkötelezettség és büszkeség.", mid: "Közepes elkötelezettség.", lo: "Kevés lelkesedés és értelem a munkában." },
-    AB: { cut: [2.88, 4.67], hi: "Gyakori elmélyülés, flow.", mid: "Időnkénti elmélyülés.", lo: "Ritka elmélyülés." }
+    total: { cut: [2.88, 4.66], hi: "Magas bevonódás: a munkád energiát ad.", mid: "Átlagos bevonódás.", lo: "Alacsony bevonódás: a munkád most kevés energiát ad." },
+    VI: { cut: [2.88, 4.66], hi: "Erős lendület munka közben.", mid: "Közepes lendület.", lo: "Kevés lendület: a munka fáraszt." },
+    DE: { cut: [2.88, 4.66], hi: "Erős elkötelezettség és büszkeség.", mid: "Közepes elkötelezettség.", lo: "Kevés lelkesedés és értelem a munkában." },
+    AB: { cut: [2.88, 4.66], hi: "Gyakori elmélyülés, flow.", mid: "Időnkénti elmélyülés.", lo: "Ritka elmélyülés." }
   },
   gyoker: [
     "A bevonódás leggyakoribb forrásai: autonómia (te döntesz a munkádról), fejlődési lehetőség, értelmes feladat, jó kapcsolatok és elismerés.",

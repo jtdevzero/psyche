@@ -2,6 +2,14 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.76 – Sávok egységesítése az eredményoldal és a fejezetek között (2026-12-17)
+
+- **Eredményoldal és fejezet egy beosztással:** ahol a fejezet ábrája helyi (nem publikált) háromosztású beosztást ad, az eredményoldal alsó/közepes/felső olvasata eddig a tartomány harmadait használta. Mostantól a fejezet saját határát (`cut`, `readings-*.mjs`): smi healthy és impulsive (3 alatt · 3–3,99 · 4-től), tas DDF (9-ig · 10–13 · 14-től), sdi S (19-ig · 20–28 · 29-től) és D (25-ig · 26–38 · 39-től), via bátorság, kreativitás, kíváncsiság (7-ig · 8–11 · 12-től) és hála (6-ig · 7–10 · 11-től). A pontszám, a kérdések és a pontozás nem változott, csak az olvasat osztálya, ezért a pontozási verzió nem nő. A határok helyi beosztások, nem publikált értékek.
+- **UWES-9:** a határ az eredményoldali kódban is 4,66 (eddig 4,67). A kilenc tétel átlaga k/9 értékeket vehet fel, így a besorolás egyetlen elérhető értéknél sem változik. A kézikönyvi ötosztályú sávval egyezést a teszt minden elérhető átlagra ellenőrzi.
+- **RRS-10:** az eredményoldal megjegyzése most pontosan írja: publikált sávhatárt nem közlünk, a fejezet beosztása házi, tájékozódó támpont. Új sávot az eredményoldal nem kapott.
+- **Teszt:** `tests/band-limit-test.mjs` új szakasza őrzi, hogy ezeknek a skáláknak a `cut` értéke egyezik a fejezet sávjaival, és az UWES olvasata minden elérhető átlagon egyezik a kézikönyvi sávval.
+- **Képi átnézés:** a venn, body és template ábrák mobil és asztali nézetben, világos és sötét témában (15 fejezet, az ábrák kinyitott szakaszokkal); túlcsordulást, levágást, olvashatatlan szöveget nem találtam. Egy ábra (bf/N venn) képét nem készítettem el, mert a szakasza alapból rejtett szint mögött van. Valódi eszközön nem néztem.
+
 ## 10.75 – Új ábratípusok (2026-12-17)
 
 - **Új típusok** (`src/ui/figures.mjs`, `docs/ABRAK.md`): `venn` (2–3 halmaz és közös rész), `body` (sematikus testalak számozott zónákkal, nem anatómiai, kényes fejezetben tiltott), `template` (kitölthető űrlap, a „Mentés a jegyzeteimbe” a meglévő jegyzetek közé ír, nincs új tárolóformátum, nincs hálózat).
