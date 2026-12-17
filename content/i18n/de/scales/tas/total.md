@@ -19,6 +19,8 @@ Die zwanzig Aussagen beantwortest du auf einer fünfstufigen Skala (1: überhaup
 
 Nach dem Überblick von Bagby und Kolleginnen und Kollegen über ein Vierteljahrhundert erfasst der Fragebogen das ursprüngliche Konzept der Alexithymie genau; die Literatur ist sich jedoch nicht einig darüber, was die Summe aussagt. Die Bereiche auf dieser Seite (unter 51, 52–60, über 61) sind lokale Lesehilfen ohne zitierten klinischen Grenzwert, und für die ungarische Fassung habe ich keine Validierung gefunden. Der Fragebogen misst, was du über dein eigenes inneres Erleben denkst, aber nicht, wie genau oder ungenau du dich tatsächlich wahrnimmst.
 
+Zu den Bereichen: In der Literatur wird eine Summe von 61 oder mehr üblicherweise zur Kennzeichnung des hohen Alexithymie-Bereichs verwendet. In der repräsentativen deutschen Stichprobe von Franz und Kolleginnen und Kollegen (2008; 1859 Personen) erreichte etwa ein Zehntel der Bevölkerung diese Grenze, und nach den Autorinnen und Autoren ist diese Schwelle für Forschungszwecke vielleicht zu streng. Die Bereiche dieser Seite (bis 51, 52–60, ab 61) folgen ihr, doch den Ursprung der 51 und des Bereichs 52–60 konnte ich aus keiner geprüften Quelle bestätigen; behandle sie daher als lokale Lesehilfen. Die Grenze ist keine Diagnose: Eine einzelne selbst ausgefüllte Summe stellt keine Alexithymie fest, und die ungarische Übersetzung ist nicht validiert. Der Fragebogen misst, was du über dein eigenes inneres Erleben denkst, nicht aber, wie genau oder ungenau du dich tatsächlich wahrnimmst.
+
 ## Wie es funktioniert {d}
 
 [modell] Der Gesamtwert verdichtet drei Dinge auf einmal. Das erste ist, ob du erkennen kannst, was in dir vorgeht. Das zweite ist, ob du es danach in Worte fassen kannst. Das dritte ist, ob sich deine Aufmerksamkeit im Allgemeinen nach innen oder nach außen richtet. Die ersten beiden Teile hängen eng zusammen, der dritte lockerer.
@@ -39,7 +41,7 @@ Der Gesamtwert zeigt nicht, warum du bei deinem jetzigen Wert gelandet bist. Meh
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
-Hinter einem fehlenden Gefühlswortschatz steht oft das Bedürfnis, dass jemand dich versteht und dass du dich auch selbst verstehen kannst. Daneben kann die Sehnsucht nach Sicherheit stehen: Was nicht benannt ist, bedroht auch nicht.
+[magyarázat] Hinter einem fehlenden Gefühlswortschatz steht oft das Bedürfnis, dass jemand dich versteht und dass du dich auch selbst verstehen kannst. Daneben kann die Sehnsucht nach Sicherheit stehen: Was nicht benannt ist, bedroht auch nicht.
 
 Innen stehen zwei Sätze gegeneinander: „Ich müsste wissen, was das ist“ und „Es ist besser, nicht hineinzuschauen“. Was zwischen ihnen bleibt, ist Nebel; er schützt und bremst zugleich.
 
@@ -76,7 +78,7 @@ Die Schwierigkeit zeigt sich vor allem in Situationen, in denen plötzlich oder 
 
 ## Stärken und blinde Flecken
 
-*Stärken.* Praxisnähe, Ruhe bei Stimmungsschwankungen, Konzentration auf die Aufgabe. Viele solche Menschen sind zuverlässig und besonnen.
+[magyarázat] *Stärken.* Praxisnähe, Ruhe bei Stimmungsschwankungen, Konzentration auf die Aufgabe. Viele solche Menschen sind zuverlässig und besonnen.
 
 *Blinde Flecken.* Eine spät bemerkte Überlastung, größere Mühe, die Gefühle anderer zu lesen, und eine Distanz in Beziehungen, die du nicht absichtlich herstellst.
 
@@ -89,6 +91,8 @@ Die Schwierigkeit zeigt sich vor allem in Situationen, in denen plötzlich oder 
 **Alexithymie und Introversion.** Dass du ruhig bist, heißt nicht, dass es dir schwerfällt, deine Gefühle zu erkennen.
 
 **Stimmung und Erschöpfung.** In einer schweren Zeit kann die Zahl höher sein; dann lohnt es sich, den Fragebogen später noch einmal auszufüllen.
+
+**Alexithymie und andere Zustände.** Alexithyme Züge können sich mit Zügen überschneiden, die für das Autismus-Spektrum typisch sind, und mit traumabezogenen Zuständen; Shah und Kolleginnen und Kollegen (2016) fanden in zwei Experimenten, dass die veränderte Genauigkeit der Körperwahrnehmung mit Alexithymie zusammenhing, nicht mit Autismus. Der Fragebogen kann diese Fragen nicht klären, und die Zahl eignet sich nicht dazu, einen solchen Zustand auszuschließen oder festzustellen; wenn diese Fragen aufkommen, kann eine Fachperson helfen.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 

@@ -19,6 +19,8 @@ Der Wert zeigt, wie vertraut dir die innere „Du musst mehr tun“-Stimme ist. 
 
 Die Fragen zielen darauf, wie stark du das Gefühl hast, immer mehr leisten zu müssen, wie schwer es dir fällt, innezuhalten und dich auszuruhen, und wie unnachgiebig du mit deinen Fehlern bist. Der Durchschnitt ergibt das Ergebnis.
 
+Neben dem Durchschnitt ist der ergänzende Indikator die Zahl der Antworten 5–6 („überwiegend“ und „vollkommen zutreffend“) von den 16 Items und ihr Anteil. Er ist keine Grenze und kein neuer Wert; er zeigt nur, ob der Durchschnitt auf wenigen sehr starken oder auf vielen mäßig starken Antworten beruht.
+
 Der Wert ist nicht dasselbe wie der klinische Begriff des Perfektionismus, und er misst nicht die Qualität deiner Leistung. Er bedeutet keine Zwangsstörung und keine Essstörung und ist keine Diagnose. Der Fragebogen hält den aktuellen inneren Druck fest, den eine Arbeits- oder Studienphase erheblich verändern kann.
 
 ## Wie es funktioniert {d}
@@ -31,7 +33,7 @@ Das wichtigste Merkmal des Schemas ist, dass der Maßstab nie endgültig erfüll
 
 [magyarázat] Das ist wichtig, weil es bei dem Schema nicht nur um Leistung geht, sondern auch darum, was andere an dir sehen könnten und was du nicht zeigen darfst.
 
-Der Maßstab kann sich außerdem auf zwei Arten halten: Entweder folgt auf den Antrieb ein Ergebnis, oder auf das Ausbleiben des Antriebs folgt ein unangenehmes Gefühl, sodass er sich von beiden Seiten verstärkt.
+[magyarázat] Der Maßstab kann sich außerdem auf zwei Arten halten: Entweder folgt auf den Antrieb ein Ergebnis, oder auf das Ausbleiben des Antriebs folgt ein unangenehmes Gefühl, sodass er sich von beiden Seiten verstärkt.
 
 ## Woher es kommen kann {d}
 
@@ -46,6 +48,8 @@ Der Fragebogen kann über die Herkunft nichts sagen. Die folgenden Wege sind nur
 Das Schema wächst oft unbemerkt in die Persönlichkeit hinein. Wer seit der Kindheit so funktioniert, erlebt den hohen Maßstab nicht als Regel, sondern als „normalen“ Zustand und sieht Ausruhen oder Nachsicht als Schwäche. Deshalb bemerken viele nicht die Strenge, sondern zuerst ihre Folgen: die Erschöpfung, die Anspannung oder dass die Menschen um sie herum vorsichtig mit ihnen umgehen.
 
 [magyarázat] Ein wichtiger Unterschied: Das Schema kritisiert nicht die Leistung, sondern den an den Maßstab gebundenen Wert. Jemand kann durchaus zielstrebig, genau und erfolgreich sein, ohne von innerem Zwang getrieben zu werden.
+
+[kutatás] Nach der Metaanalyse von Pilkington und Kolleginnen und Kollegen (2021) über 33 Studien hingen Schemawerte Erwachsener mit der Erinnerung an Vernachlässigung und Missbrauch in der Kindheit zusammen, doch nur eine der Studien hatte ein Längsschnittdesign. Die Zusammenhänge beweisen also nicht, dass eine ungünstige Kindheit das Schema verursacht, und die Zusammenfassung erwähnt das Schema Unerbittliche Standards nicht gesondert. Das Ergebnis gibt höchstens einen allgemeinen Rahmen und sagt nichts über den Ursprung deiner eigenen Maßstäbe.
 
 Die Wege der Maßstäbe können sich ebenfalls vermischen. Wer erlebt hat, dass Anerkennung an Leistung geknüpft war, kann die Strenge später verinnerlichen. Wer in einem konkurrenzbetonten oder kritischen Umfeld aufgewachsen ist, empfindet einen Fehler möglicherweise als gefährlich. Es kann auch sein, dass ein verantwortungsvolles Vorbild einen Maßstab zeigte, der nach Perfektion aussah. Das sind mögliche Erklärungen, keine Beweise dafür, dass dir das passiert ist, und der Antrieb hat oft auch echte Ergebnisse gebracht.
 
@@ -71,11 +75,11 @@ Wenn eine körperliche Beschwerde anhält oder stark ist, lohnt es sich immer, s
 
 Überhöhte Standards sind fast immer an eine innere Stimme gebunden, die meist auf drei Dinge achtet. Das erste ist der Fehler: was nicht geklappt hat, was noch fehlt. Das zweite ist der Vergleich: wer es besser gemacht hat, wer schneller vorankommt. Das dritte ist die Vorhersage: was passiert, wenn ich das jetzt loslasse.
 
-Diese Stimme ist oft vertraut: Sie wiederholt die Sätze eines Elternteils, einer Lehrerin oder eines Trainers. Es ist nicht sicher, dass sie es so gesagt haben, vielleicht hast du es so verstanden, aber der Ton der Stimme und die Geste „schon wieder nicht genug“ sind oft ein übernommenes Muster.
+[modell] Diese Stimme ist oft vertraut: Sie wiederholt die Sätze eines Elternteils, einer Lehrerin oder eines Trainers. Es ist nicht sicher, dass sie es so gesagt haben, vielleicht hast du es so verstanden, aber der Ton der Stimme und die Geste „schon wieder nicht genug“ sind oft ein übernommenes Muster.
 
 **Es lohnt sich, die Struktur der Stimme zu beobachten.** Die kritische Stimme verallgemeinert meist („immer“, „nie“), befiehlt („musst“, „muss unbedingt“) und wird persönlich („du bist schuld“). Wenn du den Satz konkret und sachlich umformulierst („der letzte Absatz fehlt, den ergänze ich“), lässt die Anspannung oft nach, während die Aufgabe bleibt.
 
-**Es lohnt sich zu fragen, was die Stimme will.** Hinter der treibenden Stimme steht meist Schutz: Sie will nicht, dass dich Kritik, Ablehnung oder Misserfolg treffen. Die Absicht ist nachvollziehbar, die Methode verlangt aber einen hohen Preis.
+[magyarázat] **Es lohnt sich zu fragen, was die Stimme will.** Hinter der treibenden Stimme steht meist Schutz: Sie will nicht, dass dich Kritik, Ablehnung oder Misserfolg treffen. Die Absicht ist nachvollziehbar, die Methode verlangt aber einen hohen Preis.
 
 ## Ausruhen und Nützlichkeit
 
@@ -179,6 +183,8 @@ Der Durchschnitt bewegt sich zwischen 1 und 6; 2,7 und 4,3 sind die eigene Einte
 
 **Hoch.** Der Maßstab übernimmt oft die Kontrolle über deine Tage, und es ist schwer, innezuhalten. Das ist weder eine Tugend noch ein Fehler, eher ein Signal: Es lohnt sich, die Anforderungen neu zu überdenken.
 
+[magyarázat] Hinter dem Maßstab steht oft eine echte Angst, die nicht von allein verschwindet.
+
 [kérdés] Wenn du eine Woche lang das Wort „müssen“ aus deinen eigenen Sätzen streichen könntest, in welcher Situation würde sich am meisten ändern? Es lohnt sich auch zu überlegen, was dir die Veränderung geben würde und was du dafür loslassen müsstest, denn hinter dem Maßstab steckt oft eine echte Angst, die nicht von allein verschwindet.
 
 ## Fallbeispiele
@@ -236,6 +242,23 @@ In der folgenden Woche sagt Ilona dreimal „das war gut“, und es fällt ihr a
 Was lohnt sich zu beobachten? Die Erkenntnis (wie oft ich verbessere) und die direkte Frage (was soll ich tun?) waren der erste Schritt. Die alte Gewohnheit auszusprechen ist leichter, als sie zu ersetzen.
 
 [kérdés] Wessen Leistung verbesserst du am häufigsten, und was könntest du stattdessen sagen?
+
+### Gergő, 44 Jahre, Vater von zwei Kindern
+
+Gergő ist der Organisator des Freundeskreises: Seit Jahren richtet er das Silvesteressen aus, bei ihm sind Menü, Musik und Tischdekoration immer perfekt. Am Ende des Abends ist er erschöpft und grübelt am nächsten Tag den ganzen Tag, dass die Suppe etwas zu salzig war. Seit Jahren hat er niemandem gesagt, dass er in den Tagen vor den Essen kaum schläft.
+
+[példa] Bei Gergő zeigt sich der Maßstab nicht in der Arbeit, sondern im Zusammensein mit Freunden und Familie: Das Gastgeben ist zur Pflicht geworden, und auch ein Abend mit Freunden ist eine Leistung.
+
+Ein alter Freund nimmt ihn beiseite:
+
+> „Mir hat die Suppe geschmeckt. Wann hast du zuletzt in Ruhe mit uns gegessen?“
+> „Ich weiß nicht. Vielleicht nie, mir geht immer durch den Kopf, was fehlt.“
+
+Dieses Jahr probiert Gergő aus, dass alle ein Gericht mitbringen und er nur eine einfache Suppe kocht. Mitten im Abend ertappt er sich dabei, dass er sich hinsetzt und lacht.
+
+Worauf lohnt es sich zu achten? Der Maßstab war hier die Form von Liebe und Zusammensein, daher kann auch das Lockern als Verbindung wirken. Das Experiment galt für einen Abend; es bedeutete nicht, das Gastgeben aufzugeben.
+
+[kérdés] Bei welchem Treffen wäre es schön, wenn auch du Gast sein könntest?
 
 **Was zeigen die drei Geschichten zusammen?** Dóra treibt sich an, Bence schiebt auf, Ilona verbessert. Bei ihnen war der Maßstab einst eine Tugend, aus der das Schema einen Zwang gemacht hat. Nicht die Abschaffung der Anforderungen änderte die Lage, sondern ein geregeltes Experiment: ein freier Vormittag, eine Frist, ein lobender Satz.
 

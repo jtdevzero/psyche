@@ -19,6 +19,8 @@ You answer the twenty items on a five-point scale (1: not at all, 5: completely)
 
 According to the quarter-century review by Bagby and colleagues, the questionnaire measures the original concept of alexithymia accurately; the literature is not unanimous, though, about what the total tells you. The bands on this page (below 51, 52–60, above 61) are local reading aids with no cited clinical cutoff, and I found no validation for the Hungarian version. The questionnaire measures what you think about your own inner experience, but not how accurately or inaccurately you actually perceive yourself.
 
+On the bands: in the literature a total of 61 or more is commonly used to mark the high alexithymia range. In the representative German sample of Franz and colleagues (2008; 1859 people) about a tenth of the population reached this limit, and according to the authors this threshold may be too strict for research purposes. The bands on this page (up to 51, 52–60, from 61) follow it, but I could not confirm the origin of the 51 and the 52–60 range from a checked source, so treat them as local reading aids. The limit is not a diagnosis: a single self-rated sum does not establish alexithymia, and the Hungarian translation is not validated. The questionnaire measures what you think about your own inner experience, but not how accurately or inaccurately you actually perceive yourself.
+
 ## How it works {d}
 
 [modell] The total score condenses three things at once. The first is whether you can recognize what is happening inside you. The second is whether you can then put it into words. The third is whether your attention generally turns inward or outward. The first two parts are closely related, the third more loosely.
@@ -39,7 +41,7 @@ Your total doesn't show why you ended up at your current value. Several paths ar
 
 ## Unmet needs and inner conflict
 
-Behind a missing emotional vocabulary there is often a need for someone to understand you, and for you to understand yourself. Next to it there may be a longing for safety: what hasn't been named can't threaten you.
+[magyarázat] Behind a missing emotional vocabulary there is often a need for someone to understand you, and for you to understand yourself. Next to it there may be a longing for safety: what hasn't been named can't threaten you.
 
 Two sentences stand against each other inside: "I should know what this is" and "It's better not to look into it." What remains between them is a haze; it protects and holds you back at the same time.
 
@@ -76,7 +78,7 @@ The difficulty shows up mainly in situations where feelings arrive suddenly or i
 
 ## Strengths and blind spots
 
-*Strengths.* Practicality, calm when moods swing, focus on the task. Many people like this are reliable and level-headed.
+[magyarázat] *Strengths.* Practicality, calm when moods swing, focus on the task. Many people like this are reliable and level-headed.
 
 *Blind spots.* Overload noticed late, more difficulty reading other people's feelings, and the distance in relationships that you don't create on purpose.
 
@@ -89,6 +91,8 @@ The difficulty shows up mainly in situations where feelings arrive suddenly or i
 **Alexithymia and introversion.** Being quiet doesn't mean it is hard for you to recognize your feelings.
 
 **Mood and exhaustion.** In a hard period the number can be higher; in that case it is worth filling it in again later.
+
+**Alexithymia and other conditions.** Alexithymic traits may overlap with traits characteristic of the autism spectrum and with trauma-related conditions; in two experiments Shah and colleagues (2016) found that the altered accuracy of bodily perception was linked to alexithymia, not to autism. The questionnaire cannot settle these questions, and the number is not suitable for ruling such a condition in or out; if these questions arise, a professional can help.
 
 ## Low, medium and high score {d}
 

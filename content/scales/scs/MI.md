@@ -24,11 +24,11 @@ updated: 2026-12-15
 
 Erre az alskálára összesen két mondat válaszol, a tizenkét tételes kérdőív hat fele közül az egyik. Az egyik arról szól, hogy fájdalmas esemény után igyekszel-e kiegyensúlyozottan látni a helyzetet, a másik arról, hogy felzaklatottan igyekszel-e egyensúlyban tartani az érzelmeidet. Mindkettő egyenesen pontozódik, tehát fordítás nélkül, a két szám átlaga adja az eredményt; minél magasabb, annál inkább jellemző rád a nyugodt, arányos észlelésre való törekvés.
 
-A rövid formát Raes és munkatársai (2011) alakították ki a 26 tételes Önegyüttérzés Skálából, és holland, valamint angol mintákon ellenőrizték: a belső megbízhatóság elfogadható volt, a rövid változat összpontszáma szinte tökéletesen egyezett a hosszúéval, és a hatfaktoros szerkezet is kimutatható volt. A szerzők a megerősítésre az összpontszámot emelik ki, ez pedig azt jelenti, hogy egyetlen alskálát, főleg kéttételeset, óvatosabban kell olvasni. A magyar szöveg helyi fordítás, nyelvi és statisztikai validálás nélkül, és magyar normaadatunk sincs.
+A rövid formát Raes és munkatársai (2011) alakították ki a 26 tételes Önegyüttérzés Skálából, két holland mintán, majd egy angol mintán ellenőrizték: a belső megbízhatóság (Cronbach-alfa) mindhárom mintában legalább 0,86 volt, a rövid változat összpontszáma szinte tökéletesen egyezett a hosszúéval (r ≥ 0,97), és a hatfaktoros szerkezet is kimutatható volt. A szerzők a megerősítésre az összpontszámot emelik ki, ez pedig azt jelenti, hogy egyetlen alskálát, főleg kéttételeset, óvatosabban kell olvasni. A magyar szöveg helyi fordítás, nyelvi és statisztikai validálás nélkül, és magyar normaadatunk sincs.
 
 Amit ez a skála nem mér: nem a meditációs gyakorlatot, nem az általános figyelmességet (hogy figyelsz-e a beszélgetésre, vagy autópilótán eszel), és nem a nyugalmat mint állapotot. A „tudatos jelenlét” szó itt szűkebb jelentésű: arra vonatkozik, hogyan viszonyulsz a saját fájdalmas élményedhez. Aki sokat meditál, de a kudarcait megvetéssel nézi, ezen az alskálán is lehet közepes; aki sosem ült párnára, de bajban nyugodtan megnevezi, mi zajlik benne, lehet magas.
 
-Egy másik buktató a fordításban és a megfogalmazásban rejlik. Az „egyensúlyban tartani az érzelmeimet” mondatot egyesek úgy olvassák, hogy uralom az érzéseimet, mások úgy, hogy engedem, hogy átfussanak rajtam. A két olvasat eltérő pontszámhoz vezethet, mégis ugyanaz lehet mögötte. A tételek szavai így kevésbé megbízhatóak, mint amilyennek két szám látszik.
+A két tétel magyar szövege: „Amikor valami fájdalmas történik, igyekszem kiegyensúlyozottan látni a helyzetet.” és „Amikor valami felzaklat, igyekszem egyensúlyban tartani az érzelmeimet.” Egy másik buktató a fordításban és a megfogalmazásban rejlik. Az „egyensúlyban tartani az érzelmeimet” mondatot egyesek úgy olvassák, hogy uralom az érzéseimet, mások úgy, hogy engedem, hogy átfussanak rajtam. A két olvasat eltérő pontszámhoz vezethet, mégis ugyanaz lehet mögötte. A tételek szavai így kevésbé megbízhatóak, mint amilyennek két szám látszik.
 
 A három sáv szélét nem ennek az alskálának a kutatásából húztuk meg: a teljes önegyüttérzés-pontszámhoz szokásos 2,5 és 3,5 körüli határokat kölcsönöztük, és két tételre alkalmaztuk. Publikált, alskálára érvényes határérték nem áll mögöttük, vagyis helyi iránymutatásként olvasd.
 
@@ -36,7 +36,7 @@ A három sáv szélét nem ennek az alskálának a kutatásából húztuk meg: a
 
 A folyamat egy rövid pillanattal kezdődik. Valami fáj: egy kritika, egy elbukott vizsga, egy veszekedés. A testben szinte azonnal jön a válasz, szorítás a torokban, forróság az arcon, gyorsabb szívverés. Ezt követően két fő irány van. Az egyikben a figyelem a fájdalomba merül, és gondolatok sorozata indul: „mindig ez van”, „ezt nem bírom”. A másikban van egy kis rés a fájdalom és a figyelem között, amelyben ki lehet mondani: most ez történik.
 
-Neff és az őt követő kutatók ezt a rést tekintik a tudatos jelenlét lényegének az önegyüttérzésben. A fájdalmas érzést egyszerre ismered el és tartod távolabb attól, hogy elnyelje a gondolkodásodat. Ez a mozdulat nem nyugalom, inkább pontos észlelés. Az érzelmek közül egyik sem lesz kisebb attól, hogy észreveszed, de a következő lépésben több választásod marad: írhatsz egy üzenetet, ihatsz egy pohár vizet, vagy mondhatsz magadnak valami gondoskodót.
+Képszerűen: ez egy kis rés a fájdalom és a reakció között. A rés a fejezet saját hasonlata, nem Neff kifejezése; Neff modelljében a tudatos jelenlét az a kiegyensúlyozott észlelés, amely a fájdalmas élményt sem nem nyomja el, sem nem nagyítja fel (lásd a fejezet elejét). A fájdalmas érzést egyszerre ismered el, és tartod távolabb attól, hogy elnyelje a gondolkodásodat. Ez a mozdulat nem nyugalom, inkább pontos észlelés. Az érzelem nem tűnik el attól, hogy észreveszed, de a megnevezés csillapíthatja a reaktivitást (lásd Lieberman alább), és a következő lépésben több választásod marad: írhatsz egy üzenetet, ihatsz egy pohár vizet, vagy mondhatsz magadnak valami gondoskodót.
 
 [kutatás] Egy agyi képalkotó kísérletben (Lieberman és mtsai, 2007) az érzelmi arcok vagy képek megnevezése mérsékelte a mandulamag válaszát, miközben a homlokkéreg jobb alsó része aktívabb lett. A szavakba foglalás tehát idegi szinten is fékezheti a reaktivitást. Ez laborhelyzet volt: egy idegen kép címkézése nem ugyanaz, mint a saját szégyenedről beszélni.
 
@@ -46,7 +46,7 @@ A kör másik fele a következmény. Ha a gondolat nem pörög tovább, gyorsabb
 
 [modell] Bernstein és munkatársai (2015) áttekintő tanulmánya a hasonló jelenségeket (decentrálás, kognitív távolságtartás, defúzió) három, egymással összefüggő folyamatra bontja: meta-tudatosság, a belső élménytől való elválás (diszidentifikáció) és a gondolat tartalmára adott kisebb reaktivitás. A modell nem az SCS-SF-hez készült, de jól rávilágít, mit érdemes külön észrevenni: a tudatosságot, a távolságot és a reakció csillapodását.
 
-[kutatás] Yamasaki és munkatársai (2024) japán egyetemisták keresztmetszeti vizsgálatában az önegyüttérzés összetevői módosították a rágódás és a szorongás kapcsolatát: ha a tudatos jelenlét magas volt, az alacsonyabb rágódás alacsonyabb vonásszorongással járt együtt, ha alacsony, ez a minta nem látszott. Egyetlen, egy időpontban felvett vizsgálat: az irányról és az okságról nem mond semmit, és másik kultúrában vagy életkorban másként alakulhat.
+[kutatás] Yamasaki és munkatársai (2024) japán egyetemisták keresztmetszeti vizsgálatában az önegyüttérzés két összetevője, a túlazonosulás és a tudatos jelenlét módosította a rágódás és a vonásszorongás kapcsolatát: ha a tudatos jelenlét magas volt, az alacsonyabb rágódás alacsonyabb vonásszorongással járt együtt, ha alacsony, ez a minta nem látszott. Egyetlen, egy időpontban felvett vizsgálat: az irányról és az okságról nem mond semmit, és másik kultúrában vagy életkorban másként alakulhat.
 
 ## Honnan alakulhat ki {d}
 
@@ -64,7 +64,7 @@ Az, hogy valaki hogyan viszonyul a saját fájdalmához, több úton alakulhat, 
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-Ha ez az alskálád alacsony, a mögötte álló szükséglet gyakran a biztonság és a kiszámíthatóság: ha a fájdalom elég közel jön ahhoz, hogy nevet adj neki, az kontrollvesztésnek érződhet. Az elterelés ilyenkor védelem, nem hanyagság. Más embereknél az ellenkezője igaz: a tudatos viszonyulás hiányát a megértettség vágya mozgatja, vagyis a fájdalmat azért árasztják szét, hogy valaki tudomást vegyen róla.
+[magyarázat] Ha ez az alskálád alacsony, a mögötte álló szükséglet lehet a biztonság és a kiszámíthatóság: ha a fájdalom elég közel jön ahhoz, hogy nevet adj neki, az kontrollvesztésnek érződhet. Az elterelés ilyenkor védelem, nem hanyagság. Más embereknél az ellenkezője igaz: a tudatos viszonyulás hiányát a megértettség vágya mozgatja, vagyis a fájdalmat azért árasztják szét, hogy valaki tudomást vegyen róla.
 
 A belső konfliktus gyakran két mondat között feszül. Az egyik: „Nem akarom érezni.” A másik: „Ha nem érzem, nem tudok vele mit kezdeni.” Mindkettő igaz, és mindkettő védhető. A skála magas tartománya ezt a feszültséget oldja, de nem szünteti meg: továbbra is fáj, csak a fájdalom nem tölti ki az egész belső teret.
 
@@ -82,13 +82,13 @@ Ezek lehetséges mondatok, nem diagnózis. Vizsgáld meg, melyik cseng ismerőse
 - „Mások is így éreznek, vagy csak velem van baj?”
 - „Nem érzek semmit, szóval jól vagyok.”
 
-Ha az utolsó három közül sokat ismersz fel, az nem hiba; jelezheti, hogy a fájdalom közvetlen észrevétele nálad kockázatosnak tűnik, és ezért óvatosságra van szükséged.
+Ha az utolsó három közül sokat ismersz fel, az nem hiba; lehet, hogy védekezés, amely eddig segített.
 
 ## Aktiváló helyzetek és fenntartó körök
 
-A tudatos jelenlét azokban a helyzetekben dől el, amikor a fájdalom hirtelen jön: közvetlen kritika, kudarc nyilvános helyen, kapcsolati konfliktus, egészségi hír, váratlan veszteség. Ilyenkor nincs idő előre készülni, ezért az a viselkedés érvényesül, amelyet a leggyakrabban használsz.
+[modell] A tudatos jelenlét azokban a helyzetekben mutatkozhat meg, amikor a fájdalom hirtelen jön: közvetlen kritika, kudarc nyilvános helyen, kapcsolati konfliktus, egészségi hír, váratlan veszteség. Ilyenkor nincs idő előre készülni, ezért gyakran az a viselkedés érvényesül, amelyet a leggyakrabban használsz.
 
-A fenntartó körök két csoportba oszthatók. Az első az elterelés köre: valami kellemetlen történik, elfordítod a figyelmedet, a feszültség átmenetileg csökken, ezért legközelebb is így csinálod. Ennek a következménye, hogy az érzés nem kap teret, és gyakran később, váratlan helyen, aránytalanul tér vissza.
+[modell] A fenntartó körök két csoportba oszthatók. Az első az elterelés köre: valami kellemetlen történik, elfordítod a figyelmedet, a feszültség átmenetileg csökken, ezért legközelebb is így csinálod. Ennek a következménye, hogy az érzés nem kap teret, és gyakran később, váratlan helyen, aránytalanul tér vissza.
 
 A második a ráfixálódás köre: valami fáj, a figyelmed a fájdalomra tapad, minden következő gondolat az előzőt erősíti. Itt a „jelenlét” szó félrevezető, mert ez nem észrevétel, hanem elmerülés. Ezt a második kört az OI alskála követi nyomon, és a két kör keveredhet: valaki napközben elterel, éjjel pedig belemerül.
 
@@ -98,7 +98,7 @@ Egy harmadik, gyakori lehetőség a „helyes technika” csapdája. Aki megtanu
 
 ## Életterületek
 
-A tudatos jelenlét minden területen ugyanaz a mozdulat, de a helyzetek mást kívánnak, ezért érdemes külön végignézni.
+[magyarázat] A tudatos jelenlét minden területen ugyanaz a mozdulat, de a helyzetek mást kívánnak, ezért érdemes külön végignézni. Az alábbiak lehetséges példák, nem általános szabályok.
 
 **Párkapcsolat.** Vitában a testi jelek gyorsabban jönnek, mint az érvek. Aki tudja, hogy „most felfelé megy bennem a düh”, tud szünetet kérni, mielőtt olyat mond, amit később megbán. Aki nem tudja, könnyebben szólal meg a düh nevében. Ugyanez fordítva is igaz: a hallgatás is lehet reakció a fájdalomra, és a párod ezt nem feltétlenül érti.
 
@@ -112,11 +112,11 @@ A tudatos jelenlét minden területen ugyanaz a mozdulat, de a helyzetek mást k
 
 ## Erősségek és vakfoltok
 
-A magasabb tartomány erőssége az, hogy a fájdalmas helyzetekben maradt választási tér. Gyorsabban észreveszed, ha egy reakciód túlzott, és gyakrabban találod meg azt a pillanatot, amikor még lehet módosítani rajta. Az ilyen emberek gyakran stabilabb támaszai másoknak is, mert nem sodródnak magukkal a hangulattal.
+[magyarázat] A magasabb tartomány erőssége az, hogy a fájdalmas helyzetekben maradhat választási tér. Gyorsabban észreveheted, ha egy reakciód túlzott, és gyakrabban találhatod meg azt a pillanatot, amikor még lehet módosítani rajta. Előfordulhat, hogy ilyenkor stabilabb támasz vagy másoknak is, de két tételből ez nem következik.
 
 A vakfolt viszont éppen a rutinban rejlik. Aki sokszor, jól és gyorsan „kiegyensúlyozza” magát, megtanulhatja átugrani azt a szakaszt, amikor az érzés még nyers. A kiegyensúlyozottság ilyenkor már egy tompítási stratégia, és a külső környezet ezt gyakran dicséri („milyen nyugodt vagy”), így tovább erősíti.
 
-Az alacsonyabb tartomány erőssége kevésbé nyilvánvaló. Aki nem szokott kívülről szemlélődni, gyakran intenzíven kapcsolódik: közvetlenül érez, spontán reagál, melegséggel fordul másokhoz. Ennek ára, hogy a saját fájdalmába is erősebben beleolvad, és ritkábban áll meg.
+Az alacsonyabb tartomány erőssége kevésbé nyilvánvaló. Aki nem szokott kívülről szemlélődni, az előfordulhat, hogy intenzíven kapcsolódik: közvetlenül érez, spontán reagál, melegséggel fordulhat másokhoz. Ennek ára, hogy a saját fájdalmába is erősebben beleolvad, és ritkábban áll meg.
 
 A skála saját vakfoltja, hogy két tételből áll, és az „igyekszem” szó miatt a szándékot méri. Aki szigorú önkritikával tekint a saját törekvésére, alacsonyabbra pontozhatja magát, mint aki lazán ítél. A pontszám tehát az önbeszámoló hangnemétől is függ.
 
@@ -130,7 +130,7 @@ A skála saját vakfoltja, hogy két tételből áll, és az „igyekszem” sz�
 
 **Érzelmi tompaság és disszociáció.** Aki nem érez semmit, és ezt „nyugalomnak” hívja, nem azonos azzal, aki érez, és látja. A disszociatív tapasztalat vagy az érzelmek tartós hiánya külön figyelmet érdemel; ezt a skála nem tudja elkülöníteni, és a DERS ders.aware fejezete jobban támpont lehet.
 
-**Túlazonosulás (OI).** Ez az alskála ellenpárja: a fájdalomba való belemerülés. A kettő lehet egyszerre magas vagy alacsony is, mert más tételeken mérik őket; az egyik nem a másik hiánya.
+**Túlazonosulás (OI).** Ez az alskála ellenpárja: a fájdalomba való belemerülés. A kettő lehet egyszerre magas vagy alacsony is, mert más tételeken mérik őket; az egyik nem a másik hiánya. A négy lehetséges együttállás: magas MI és alacsony OI esetén látod a helyzetet, és nem merülsz el benne; magas MI és magas OI esetén egyszerre mondod, hogy kiegyensúlyozottan látsz, és hogy belemerülsz, ilyenkor érdemes újragondolni, hogyan értelmezted a tételeket; alacsony MI és magas OI esetén a fájdalom elnyelhet, és nincs meg a rés (ez Dávid útja); alacsony MI és alacsony OI esetén inkább elterelés vagy távolságtartás látszik (ez Bence útja). Mindegyik olvasat tájékozódás két-két tételes alskálából, nem besorolás.
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -140,9 +140,9 @@ A pontszám a két tétel átlaga. Lehetséges értékek: 1; 1,5; 2; 2,5; 3; 3,5
 
 **Közepes (2,5–3,5).** A kiegyensúlyozott látás hol megvan, hol elillan. Kisebb bosszúságnál gyakran működik, nagyobb viharban eltűnik. Ilyenkor azt érdemes megfigyelned, mi szokta kinyitni, és mi becsukni ezt a belső rést.
 
-**Magas (4–5).** Általában igyekszel arányosan látni a fájdalmat. Ezt gyakran ellenőrizd azzal, hogy a kiegyensúlyozás mellett van-e hely a nyers érzésnek is. A magas pontszám nem minőségi jel, és nem zárja ki, hogy más alskálákon nehézségeid legyenek.
+**Magas (4–5).** Általában igyekszel arányosan látni a fájdalmat. Érdemes időnként megnézni, hogy a kiegyensúlyozás mellett van-e hely a nyers érzésnek is. A magas pontszám nem minőségi jel, és nem zárja ki, hogy más alskálákon nehézségeid legyenek.
 
-Egyetlen megváltozott válasz is fél pontot visz az átlagon, ezért két kitöltés közötti fél pontnyi különbség még a zaj tartományában van. Valódi elmozdulásról inkább egy egész pontnál nagyobb változás esetén érdemes gondolkodni, és azt is a többi alskála mellett. Ha a MI magas, az OI is magas (tehát egyszerre mondod, hogy kiegyensúlyozottan látsz, és belemerülsz), érdemes kételkedni, hogy hogyan értelmezted a tételeket.
+Egyetlen megváltozott válasz is fél pontot visz az átlagon, ezért két kitöltés közötti fél pontnyi különbség még a zaj tartományában van. Ehhez az alskálához nincs megbízhatósági adat, ezért az elmozdulás nagyságára sincs alátámasztott szabály. Óvatos, helyi ökölszabály: egy egész pontnál nagyobb változáson érdemes elgondolkodni, de ez nem publikált érték, és csak a többi alskálával együtt értelmezd. Ha a MI magas, az OI is magas (tehát egyszerre mondod, hogy kiegyensúlyozottan látsz, és belemerülsz), érdemes megnézni, hogy hogyan értelmezted a tételeket.
 
 ## Esetek
 
@@ -237,7 +237,7 @@ Vegyél egy füzetet. Egy nehéz esemény után írj két sort: az egyik „ami 
 
 ### 3. Testtérkép
 
-Az érzelmek testi nyomait keresed meg, három héten át, heti két alkalommal, alkalmanként tíz percig.
+Az érzelmek testi nyomait keresed meg, három héten át, heti két alkalommal, alkalmanként tíz percig. Ez a gyakorlat nem mindenkinek való felügyelet nélkül: ha korábban átéltél megrázó eseményt, ha a testi figyelem szorongást, zsibbadást, elszakadás- vagy valótlanságérzést kelt, vagy ha pánikra hajlasz, ne ezzel kezdd, hanem szakemberrel (pszichológussal, pszichoterapeutával) együtt vagy olyan változattal, amely a külső környezetre figyel (például az 1. gyakorlat lábad alatti talajra irányuló kiindulópontjával). Ha elborít, fejezd be azonnal.
 
 Ülj kényelmesen. Végig a testeden, a fejtetőtől a lábujjakig, figyeld meg, hol érzel feszülést, nehézséget vagy hőt. Nem kell megváltoztatni. Ha egy hely feltűnően hangos, maradj ott egy-két lélegzetvételnyit, aztán menj tovább.
 
@@ -247,7 +247,7 @@ Az érzelmek testi nyomait keresed meg, három héten át, heti két alkalommal,
 
 Az arányérzéket erősíti, nehéz esemény után, két héten át.
 
-Írd le, mit mondanál egy közeli barátnak, ha ugyanez történt volna vele. Aztán olvasd el magadnak. Grossmann és Kross (2014) kísérleteiben a távolságtartó nézőpont mérsékelte azt az aszimmetriát, hogy mások problémáiról bölcsebben gondolkodunk, mint a sajátunkról; ez a gyakorlat ennek hétköznapi változata.
+Írd le, mit mondanál egy közeli barátnak, ha ugyanez történt volna vele. Aztán olvasd el magadnak. Grossmann és Kross (2014) kísérleteiben a távolságtartó nézőpont mérsékelte azt az aszimmetriát, hogy mások problémáiról bölcsebben gondolkodunk, mint a sajátunkról; ez a gyakorlat ennek hétköznapi változata. Guo (2022) 48 vizsgálatot összegző metaanalízise szerint az érzelmi eseményre való megfigyelői rátekintés kis, de szignifikáns mértékben csillapította az érzelmi reakciókat (Hedges g = −0,26), a hatás pedig erősebb volt, amikor a vizsgálati személyek szóban vagy írásban is megfogalmazták a gondolataikat.
 
 *Vigyázz:* ha a barátnak sokkal lágyabb szavakat írsz, mint magadnak, ez nem hiba, hanem információ. Ne ítélkezz felette.
 
@@ -257,7 +257,7 @@ Ha a fájdalmak elkerülése vagy elnyomása már a mindennapjaidat korlátozza,
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Csak olyan közleményre hivatkozom, amelynek absztraktját vagy címét a PubMedben megnéztem. A rövid forma szerkezetét Raes és mtsai (2011) írták le; a tudatos jelenlét általános mérésére Brown és Ryan (2003) és Baer és mtsai (2006) munkája szolgál háttérként. A decentrálás fogalmához: Fresco és mtsai (2007), Teasdale és mtsai (2002), Bernstein és mtsai (2015). A mindfulness-alapú terápiák hatásáról: Khoury és mtsai (2013) metaanalízise, Kuyken és mtsai (2016) egyéni adatokra épülő elemzése a depressziós visszaesés megelőzéséről, Gu és mtsai (2015) a hatásmechanizmusokról. Az önegyüttérzés és a lelki tünetek összefüggéséről: MacBeth és Gumley (2012), Zessin és mtsai (2015). Az ismétlődő gondolkodás hatásairól Watkins (2008) és Nolen-Hoeksema és mtsai (2008); a tudatos jelenlét és a rágódás együttes mintázatáról Yamasaki és mtsai (2024). Az önegyüttérzés-program kis mintán végzett vizsgálata: Neff és Germer (2013). A megnevezés idegi hátteréről Lieberman és mtsai (2007), a távolságtartásról Guo (2022).
+[kutatás] A hivatkozott közleményeket a forrásjegyzék tartalmazza, az ellenőrzés állapotával együtt. A rövid forma szerkezetét Raes és mtsai (2011) írták le; a tudatos jelenlét általános mérésére Brown és Ryan (2003) és Baer és mtsai (2006) munkája szolgál háttérként. A decentrálás fogalmához: Fresco és mtsai (2007), Teasdale és mtsai (2002), Bernstein és mtsai (2015). A mindfulness-alapú terápiák hatásáról: Khoury és mtsai (2013) metaanalízise, Kuyken és mtsai (2016) egyéni adatokra épülő elemzése a depressziós visszaesés megelőzéséről, Gu és mtsai (2015) a hatásmechanizmusokról. Az önegyüttérzés és a lelki tünetek összefüggéséről: MacBeth és Gumley (2012), Zessin és mtsai (2015). Az ismétlődő gondolkodás hatásairól Watkins (2008) és Nolen-Hoeksema és mtsai (2008); a tudatos jelenlét és a rágódás együttes mintázatáról Yamasaki és mtsai (2024). Az önegyüttérzés-program kis mintán végzett vizsgálata: Neff és Germer (2013). A megnevezés idegi hátteréről Lieberman és mtsai (2007), a távolságtartásról Guo (2022).
 
 [magyarázat] Ezek a tanulmányok sokszor eltérő mérőeszközt használnak, és a „tudatos jelenlét” szó eltérő jelentésű bennük. A bizonyítékok jelentős része korrelációs vagy főként nyugati, egyetemista és női mintákon alapul, ezért a skálapontszámod és bármely eredmény közötti kapcsolat nálad nem biztos. A skála két tételből áll, így kis pontosságú, a helyi fordítás nem validált, normaadat nincs. A sávokat mi választottuk, szakember a fejezetet nem lektorálta.
 

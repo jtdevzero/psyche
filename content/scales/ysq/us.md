@@ -24,7 +24,9 @@ A szám azt mutatja, mennyire ismered a belső „többet kell” hangot. Nem mo
 
 ## Mit mér a skála, és mit nem {d}
 
-A kérdések arra irányulnak, mennyire érzed, hogy mindig többet kellene nyújtanod, mennyire nehéz megállnod és pihenned, és mennyire kíméletlen vagy a hibáiddal szemben. Az átlag adja az eredményt.
+A kérdőív ehhez a sémához 16 állítást tartalmaz, hatfokú válasszal (1: egyáltalán nem jellemző, 6: tökéletesen jellemző); fordított tétel nincs, az átlag adja az eredményt. A tételek a következő területeket fedik le: a mindig többet nyújtás kényszere és a megállni, pihenni nehézsége, a hibákkal szembeni kíméletlenség („ha hibázok, szigorú kritikát érdemlek”), a versengés (14. tétel) és a pénz, a társadalmi helyzet fontossága (15. tétel). Emellett vannak olyan tételek, amelyek a következményeket kérdezik: a kapcsolatok és az egészség kárát látja a nagy nyomásnak. A pontszám tehát többet fog át, mint a pihenés és a hibák kezelése: a versengés és a státusz iránti igény is beleszámít.
+
+Az átlag mellett a kiegészítő mutató az 5–6-os válaszok (a „többnyire” és a „tökéletesen jellemző”) száma a 16 tételből, és ennek aránya. Ez nem határérték, és nem is új pontszám, csak megmutatja, hogy az átlag mögött néhány nagyon erős vagy sok közepesen erős válasz áll-e.
 
 A pontszám nem azonos a perfekcionizmus klinikai fogalmával, és nem a teljesítményed minőségét méri. Nem jelent kényszerbetegséget vagy evészavart, és nem diagnózis. A kérdőív a jelenlegi belső nyomást rögzíti, amelyet a munkahelyi vagy tanulmányi időszak jelentősen megváltoztathat.
 
@@ -34,11 +36,11 @@ A séma legfontosabb jellemzője, hogy a mérce nem teljesíthető véglegesen. 
 
 [példa] Valaki hónapokig dolgozik egy prezentáción, amely végül jól sikerül. A visszajelzések kedvesek, ő viszont csak a harmadik dián egy elnézett formázási hibát látja. A hazaúton nem az jut eszébe, hogy ügyes volt, hanem hogy „legközelebb ezt nem szabad”.
 
-[kutatás] Egy 2024-es metaanalízis 30 vizsgálatot (37 minta, összesen 15 072 résztvevő) összegzett a perfekcionista énbemutatásról, vagyis arról, hogy valaki tökéletesnek akar látszani. A szerzők szerint ez átlépi a diagnosztikai határokat: a társas szorongással, a depresszióval és a sebezhető narcizmussal volt a legerősebb az összefüggés, kisebb mértékben a nagyzoló narcizmussal és az anorexia nervosával. Különbséget tettek a tökéletesnek látszás, a tökéletlenség látszatának elkerülése és a tökéletlenségek elhallgatása között. Az összefüggések nem bizonyítják az okok irányát.
+[kutatás] Egy 2024-es metaanalízis 30 vizsgálatot (37 minta, összesen 15 072 résztvevő) összegzett a perfekcionista énbemutatásról, vagyis arról, hogy valaki tökéletesnek akar látszani. A szerzők szerint ez átlépi a diagnosztikai határokat: a perfekcionista énbemutatás különösen a társas szorongással, a depresszióval és a sebezhető narcizmussal függött össze, kisebb mértékben a nagyzoló narcizmussal és az anorexia nervosával. Különbséget tettek a tökéletesnek látszás, a tökéletlenség látszatának elkerülése és a tökéletlenségek elhallgatása között. Az összefüggések nem bizonyítják az okok irányát.
 
-[magyarázat] Ez azért fontos, mert a séma nem csak a teljesítményről szól, hanem arról is, mit láthatnak rólad mások, és mit nem szabad megmutatnod.
+[magyarázat] A metaanalízis a perfekcionista énbemutatásról szól, ami rokon, de nem azonos a könyörtelen mércék sémájával. Ebből az következhet, hogy a séma nem csak a teljesítményről szól, hanem arról is, mit láthatnak rólad mások, és mit nem szabad megmutatnod.
 
-A mérce emellett kétféleképpen is tartósan megmaradhat: vagy a hajtás jár eredménnyel, vagy a hajtás elmaradása jár a kellemetlen érzéssel, ezért mindkét irányból megerősödik.
+[magyarázat] A mérce kétféle úton is megmaradhat: ha a hajtás eredménnyel jár, a siker megerősíti; ha a hajtás elmarad, a kellemetlen érzés (bűntudat, szorongás) hajt újra. Így mindkét irányból erősödhet.
 
 ## Honnan alakulhat ki {d}
 
@@ -52,9 +54,11 @@ A kérdőív az eredetről nem tud beszélni. A következő utak csak lehetsége
 
 A séma gyakran észrevétlenül nő hozzá a személyiséghez. Aki gyerekkora óta így működik, a magas mércét nem szabálynak, hanem a „normális” állapotnak éli meg, és a pihenést vagy az engedékenységet gyengeségnek látja. Ezért sokan nem a szigort, hanem a következményeit veszik észre először: a kimerültséget, a feszültséget vagy azt, hogy a környezetük óvatosan viselkedik velük.
 
-[magyarázat] Fontos különbség, hogy a séma nem a teljesítményt kritizálja, hanem a mércéhez kötött értéket. Teljesen jól lehet valaki céltudatos, pontos és eredményes úgy is, hogy nem a belső kényszer hajtja.
+[magyarázat] A séma nem a teljesítményt kritizálja, hanem a mércéhez kötött értéket. Teljesen jól lehet valaki céltudatos, pontos és eredményes úgy is, hogy nem a belső kényszer hajtja.
 
-A mércék útjai ugyancsak keveredhetnek. Aki úgy tapasztalta, hogy az elismerés a teljesítményhez kötött, később belsővé teheti a szigort. Aki versengő vagy kritikus közegben nőtt fel, a hibát veszélyesnek érezheti. Az is lehet, hogy a felelősségteljes példakép tökéletességnek látszó mércét mutatott. Ezek lehetséges magyarázatok, nem bizonyítékok arra, hogy veled ez történt, és a hajtás sokszor valódi eredményeket is hozott.
+[kutatás] Pilkington és munkatársai (2021) 33 vizsgálatot összegző metaanalízise szerint a felnőttkori sémapontszámok kapcsolatban álltak a gyermekkori elhanyagolás és bántalmazás emlékével, a vizsgálatok közül azonban csak egy volt hosszú távú követéses. Az összefüggések tehát nem bizonyítják, hogy a kedvezőtlen gyermekkor okozza a sémát, és az absztrakt a Könyörtelen mércék sémát külön nem említi. Az eredmény ezért legfeljebb általános keretet ad, a te mércéid eredetéről nem mond semmit.
+
+Ezek lehetséges magyarázatok, nem bizonyítékok arra, hogy veled ez történt, és a hajtás sokszor valódi eredményeket is hozott.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -78,11 +82,11 @@ Ha a testi panasz tartós vagy erős, mindig érdemes orvosnak is megmutatni, me
 
 A könyörtelen mércék szinte mindig egy belső hanghoz kötődnek, amely általában három dologra figyel. Az első a hiba: mi nem sikerült, mi hiányzik még. A második az összehasonlítás: ki csinálta jobban, ki halad gyorsabban. A harmadik az előrejelzés: mi lesz, ha ezt most elengedem.
 
-Ez a hang gyakran ismerős: egy szülő, egy tanár vagy egy edző mondatait visszhangozza. Nem biztos, hogy ők így mondták, lehet, hogy te értelmezted így, de a hang tónusa, a „megint nem elég” gesztus sokszor átvett minta.
+[modell] Előfordulhat, hogy a hang ismerős: egy szülő, egy tanár vagy egy edző mondatait visszhangozza. Nem biztos, hogy ők így mondták, lehet, hogy te értelmezted így, és az is lehet, hogy a hang tónusa, a „megint nem elég” gesztus máshonnan érkezett. A kérdőívből ez nem derül ki.
 
-**Érdemes megfigyelni a hang szerkezetét.** A kritikus hang általában általánosít („mindig”, „soha”), parancsol („kell”, „muszáj”) és személyre szól („te vagy az oka”). Ha a mondatot újrafogalmazod konkrétan és tényszerűen („az utolsó bekezdés kimaradt, ezt pótolom”), a feszültség sokszor csökken, a feladat pedig megmarad.
+**Érdemes megfigyelni a hang szerkezetét.** A kritikus hang általában általánosít („mindig”, „soha”), parancsol („kell”, „muszáj”) és személyre szól („te vagy az oka”). Ha a mondatot újrafogalmazod konkrétan és tényszerűen („az utolsó bekezdés kimaradt, ezt pótolom”), a feszültség csökkenhet, a feladat pedig megmarad. Ez gyakorlati tapasztalat és kísérlet, nem kutatási eredmény.
 
-**Érdemes megkérdezni, mit akar a hang.** A hajtó hang mögött rendszerint védelem áll: nem akarja, hogy kritika, elutasítás vagy kudarc érjen. A szándék érthető, a módszer viszont nagy árat követel.
+[magyarázat] **Érdemes megkérdezni, mit akar a hang.** A hajtó hang mögött védelem is állhat: nem akarja, hogy kritika, elutasítás vagy kudarc érjen. A szándék érthető, a módszer viszont nagy árat követel.
 
 ## Pihenés és hasznosság
 
@@ -104,11 +108,11 @@ A séma lényege a két fogalom összekötése: „ha nem teljesítek, kevesebbe
 
 **Harmadszor azt, hogy kinek a mércéje ez.** Ha a válasz egy személy, érdemes megkérdezni, valóban ezt várja-e tőled.
 
-**Végül egy kisebb lazítást próbálj ki.** Egy mérce enyhítése nem azt jelenti, hogy feladod. Kísérletként kezeld, és figyeld meg az eredményt: hogyan változott a munka minősége, a hangulatod, a kapcsolataid.
+**Végül egy kisebb lazítást próbálj ki.** Egy mérce enyhítése nem azt jelenti, hogy feladod. Kísérletként kezeld, és figyeld meg az eredményt: hogyan alakult a munka minősége, a hangulatod, a kapcsolataid. Ez saját megfigyelés, nem bizonyított módszer.
 
 ## Mikor érdemes segítséget kérni
 
-Ha a hajszoltság mellett tartós fáradtság, alvászavar, étkezési vagy ellenőrzési kényszerek jelentkeznek, vagy a mérce miatt a kapcsolataid sérülnek, érdemes szakemberrel beszélni. A sématerápia és a kognitív viselkedésterápia is ismert módszer a perfekcionista mintázatok kezelésére, de ezek hatásosságát itt nem értékeljük. A segítségkérés nem a követelmények feladása, hanem egy másféle tervezés: olyan, amelyben te is szerepelsz.
+Ha a hajszoltság mellett tartós fáradtság, alvászavar, étkezési vagy ellenőrzési kényszerek jelentkeznek, vagy a mérce miatt a kapcsolataid sérülnek, érdemes szakemberrel beszélni. Szakember segíthet abban, hogy átgondold a mérce és az önértékelés kapcsolatát; a lehetséges módszerekről (például sématerápiáról vagy kognitív viselkedésterápiáról) ő tud tájékoztatni, ezek hatásosságát itt nem értékeljük. A segítségkérés nem a követelmények feladása, hanem egy másféle tervezés: olyan, amelyben te is szerepelsz.
 
 ## Tipikus automatikus gondolatok
 
@@ -146,7 +150,7 @@ A fenntartó kör: a hajtás átmenetileg jó eredményt hoz, az eredmény viszo
 
 **Párkapcsolat.** A társ gyakran úgy érzi, hogy sosem elég jó, vagy hogy folyton javítgatják. Közben benned is feszültség van, mert a kapcsolatot is „jól kell csinálni”.
 
-**Szülőség.** A „tökéletes szülő” képe sok lelkiismeret-furdalást okoz. A gyerekek viszont jellemzően nem a hibátlan, hanem a jelen lévő felnőttre reagálnak.
+**Szülőség.** A „tökéletes szülő” képe sok lelkiismeret-furdalást okoz. Lehet, hogy a gyerekek inkább a jelen lévő felnőttre reagálnak, mint a hibátlanra; ez nem kutatási eredmény, hanem megfigyelés, amelyet érdemes megvizsgálni a saját családodban.
 
 **Barátság és közösség.** A szabad idő kötetlen együttléte nehéz lehet, mert nincs feladat. Sokan inkább szerveznek, mint pihennek.
 
@@ -186,11 +190,13 @@ Az átlag 1 és 6 között alakul; a 2,7 és a 4,3 az oldal saját beosztása, a
 
 **Magas.** A mérce sokszor átveszi az irányítást a napjaid fölött, és nehéz megállni. Nem erény és nem hiba, inkább jelzés: érdemes újra átgondolni a követelményeket.
 
-[kérdés] Ha egy hétre eltörölhetnéd a „kell” szót a saját mondataidból, melyik helyzetben változna meg a legtöbb? Érdemes végiggondolni azt is, hogy a változás mit adna, és mit kellene hozzá elengedned, mert a mérce sokszor valódi félelmet takar, amely nem tűnik el magától.
+[magyarázat] A mérce mögött sokszor valódi félelem állhat, amely nem tűnik el magától.
+
+[kérdés] Ha egy hétre eltörölhetnéd a „kell” szót a saját mondataidból, melyik helyzetben változna meg a legtöbb? Mit adna ez neked, és mit kellene hozzá elengedned?
 
 ## Esetek
 
-Mindhárom történet kitalált, valós emberre nem utal. A minta felismerését segítik, a te helyzeted attól eltérően is alakulhat.
+Mind a négy történet kitalált, valós emberre nem utal. A minta felismerését segítik, a te helyzeted attól eltérően is alakulhat.
 
 ### Dóra, 36 éves, projektvezető
 
@@ -244,7 +250,24 @@ Mit érdemes megfigyelni? A felismerés (hányszor javítok) és a közvetlen k�
 
 [kérdés] Kinek a teljesítményét javítod a leggyakrabban, és mi lenne az, amit helyette elmondhatnál?
 
-**Mit mutat a három történet együtt?** Dóra hajszol, Bence halogat, Ilona javítgat. Náluk a mérce egykor erény volt, amelyből a séma kényszert formált. Nem a követelmények eltörlése változtatott a helyzeten, hanem egy szabályozott kísérlet: egy szabad délelőtt, egy határidő, egy dicsérő mondat.
+### Gergő, 44 éves, kétgyerekes apa
+
+Gergő a baráti társaság szervezője: évek óta ő rendezi a szilveszteri vacsorát, nála mindig tökéletes a menü, a zene és a terítés. Az este végére kimerült, és másnap egész nap azon rágódik, hogy a leves kicsit sós volt. Évek óta nem szólt senkinek, hogy a vacsorák előtti napokban alig alszik.
+
+[példa] Gergőnél a mérce nem a munkában, hanem a baráti és családi együttlétben jelenik meg: a vendéglátás kötelességgé vált, és a baráti este is teljesítmény.
+
+Egy régi barátja félrehívja:
+
+> „Nekem a leves ízlett. Te mikor ettél utoljára nyugodtan velünk?”
+> „Nem is tudom. Talán soha, mindig az jár a fejemben, mi hiányzik.”
+
+Gergő idén kipróbálja, hogy mindenki hoz egy fogást, és ő csak egy egyszerű levest főz. Az este felénél azon kapja magát, hogy leül és nevet.
+
+Mit érdemes megfigyelni? A mérce itt a szeretet és az együttlét formája volt, ezért a lazítás is kapcsolatként működhet. A kísérlet egy estére szólt, nem a vendéglátás feladását jelentette.
+
+[kérdés] Melyik összejövetelnél lenne jó, ha te is vendég lehetnél?
+
+**Mit mutat a négy történet együtt?** Dóra hajszol, Bence halogat, Ilona javítgat, Gergő mindent tökéletesre szervez. Lehet, hogy náluk a mérce egykor erény volt, amelyből idővel kényszer lett, de ez a történetekből nem derül ki. Nem a követelmények eltörlése változtatott a helyzeten, hanem egy szabályozott kísérlet: egy szabad délelőtt, egy határidő, egy dicsérő mondat, egy egyszerű vacsora.
 
 ## Kommunikációs példák
 
@@ -290,7 +313,7 @@ Jelölj ki egy időszakot valamire, aminek nincs célja: séta, zene, rajzolás.
 
 Jegyezz fel egy mondatot, amit a belső kritikusod mond, mellé egy másikat, amit egy jó barátodnak mondanál ugyanabban a helyzetben. Olvasd fel mindkettőt, és nézd meg, melyik hat rád jobban.
 
-*Biztonsági megjegyzés:* ha a barát hangját nehéz elképzelni, az jelzés lehet, hogy érdemes szakemberrel beszélni.
+*Biztonsági megjegyzés:* ha nehéz elképzelned a barát hangját, az sem baj: sokaknak ez a nehezebb rész, és szakemberrel együtt könnyebb lehet.
 
 [kérdés] Mi lenne az a legkisebb „elég jó”, amelyet ma ki tudnál mondani egy kész feladatról, és kinek mondanád el először?
 
@@ -298,4 +321,4 @@ Jegyezz fel egy mondatot, amit a belső kritikusod mond, mellé egy másikat, am
 
 [kutatás] A fejezet három 2024–2026-os áttekintésre épül: a perfekcionista énbemutatás és a pszichés tünetek kapcsolatáról (30 vizsgálat), a perfekcionizmus idő szerinti változásáról (307 minta) és a perfekcionizmus és az önértékelés összefüggéséről (83 cikk). Mindhárom csoportszintű adat, részben főiskolás vagy egyetemista mintával, és az okok irányát nem döntik el. A magyar populációra való érvényességük nem ismert.
 
-Még egy figyelmeztetés: a fordítás saját munka, lektor nem látta, a sávok az oldal beosztásai, diagnózis nincs. Ha a hajtás mellett hosszan tartó kimerültség, kilátástalanság vagy önsértő gondolat is jelen van, fordulj háziorvoshoz, pszichológushoz vagy megbízható emberhez. A Lelki Elsősegély Telefonszolgálat (116-123) éjjel-nappal hívható; azonnali veszélyben a 112.
+A határokról: a fordítás saját munka, lektor nem látta, a sávok az oldal beosztásai, diagnózis nincs. Ha a hajtás mellett hosszan tartó kimerültség, kilátástalanság vagy önsértő gondolat is jelen van, fordulj háziorvoshoz, pszichológushoz vagy megbízható emberhez. A Lelki Elsősegély Telefonszolgálat (116-123) éjjel-nappal hívható; azonnali veszélyben a 112.

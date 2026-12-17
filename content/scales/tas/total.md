@@ -5,7 +5,7 @@ instrument: tas
 tier: C
 status: mintafejezet
 review: nincs
-sources: [bagby2020, preece2024, luminet2001, brewer2016, honkalampi2022, ditzer2023]
+sources: [bagby2020, preece2024, luminet2001, brewer2016, honkalampi2022, ditzer2023, gaggero2021, franz2008, shah2016]
 related: [tas.DIF, tas.DDF, tas.EOT, ders.total, ders.clarity, ders.aware, bf.N, kotodes.avo, ecr.avd, smi.detached]
 updated: 2026-12-15
 ---
@@ -22,15 +22,17 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-A húsz tételt ötfokú skálán töltöd ki (1: egyáltalán nem, 5: teljesen). Öt tétel fordított (4., 5., 10., 18., 19.), ezeknél a magasabb egyetértés kevesebb nehézséget jelent. Az összeg így 20 és 100 közé esik, a magasabb érték több nehézséget jelez. Hét tétel tartozik a DIF-hez, öt a DDF-hez, nyolc az EOT-hoz; a részleteket a három külön fejezet tárgyalja.
+A húsz tételt ötfokú skálán töltöd ki (1: egyáltalán nem, 5: teljesen). Öt tétel fordított (4., 5., 10., 18., 19.), ezeknél a magasabb egyetértés kevesebb nehézséget jelent. Az összeg így 20 és 100 közé esik, a magasabb érték több nehézséget jelez. Hét tétel tartozik a DIF-hez, öt a DDF-hez, nyolc az EOT-hoz; a részleteket a három külön fejezet tárgyalja. Röviden: a DIF (7–35) az érzelmek azonosításának és a testi érzetektől való elkülönítésének nehézségét, a DDF (5–25) az érzelmek szavakba öntésének nehézségét, az EOT (8–40) a kifelé, a külső történésekre irányuló gondolkodást méri. Mindháromnál a magasabb pontszám nagyobb nehézséget jelent, de egyetlen alskála sem diagnózis.
 
-Bagby és munkatársai negyedszázados áttekintése szerint a kérdőív az eredeti alexitímia-fogalmat pontosan méri; az irodalom viszont nem egységes abban, mit árul el az összeg. Az oldal sávjai (51 alatt, 52–60, 61 fölött) helyi olvasási segédletek, hivatkozott klinikai határérték nélkül, és a magyar változatra validációt nem találtam. A kérdőív azt méri, mit gondolsz a saját belső élményedről, de azt nem, hogy valójában milyen pontosan vagy kevéssé pontosan érzékeled magad.
+Bagby és munkatársai negyedszázados áttekintése szerint a kérdőív megbízható és érvényes mérőeszköz, amely az eredeti alexitímia-fogalom legnagyobb részét lefedi; az irodalom viszont nem egységes abban, mit árul el az összeg, és a Preece-féle vizsgálat (lásd lent) komoly érvényességi kérdéseket vet fel. A magyar változat helyi fordítás, validációja nem ismert.
+
+A sávokról: a szakirodalomban a 61 vagy annál magasabb összeget szokás a magas alexitímia-tartomány jelzésére használni. Franz és munkatársai (2008) német reprezentatív mintáján (1859 fő) a lakosság körülbelül tizede érte el ezt a határt, és a szerzők szerint ez a küszöb kutatási célra talán túl szigorú. Az oldal sávjai (51-ig, 52–60, 61-től) ehhez igazodnak, de az 51-es és az 52–60-as tartomány eredetét nem tudtam ellenőrzött forrásból igazolni, ezért ezeket helyi olvasási segédletként kezeld. A határ nem diagnózis: egyetlen önkitöltős összeg nem állapít meg alexitímiát, és a magyar fordítás nem validált. A kérdőív azt méri, mit gondolsz a saját belső élményedről, de azt nem, hogy valójában milyen pontosan vagy kevéssé pontosan érzékeled magad.
 
 ## Hogyan működik {d}
 
 [modell] Az összpontszám egyszerre három dolgot sűrít. Az első az, hogy fel tudod-e ismerni, mi történik benned. A második, hogy utána meg tudod-e fogalmazni. A harmadik, hogy általában befelé vagy kifelé fordul-e a figyelmed. Az első két rész szorosan összefügg, a harmadik lazábban.
 
-[kutatás] Preece és munkatársai 508 felnőttet vizsgálva azt találták, hogy a TAS-20 pontszámai részben az általános lelki megterheltséggel (depresszió, szorongás, stressz) fedtek át. Luminet és munkatársai 46, major depresszióban kezelt betegnél azt látták, hogy a tizennégy hetes kezelés alatt a TAS-20 összpontszáma jelentősen változott, a sorrend viszont nagyjából megmaradt: akinek kezdetben magasabb volt, annak később is magasabb maradt.
+[kutatás] Preece és munkatársai 508 felnőttet vizsgálva azt találták, hogy a TAS-20 pontszámai részben az általános lelki megterheltséggel (depresszió, szorongás, stressz) fedtek át. Luminet és munkatársai 46, major depresszióval kezelt járóbetegnél azt látták, hogy a tizennégy hetes gyógyszeres kezelés alatt a TAS-20 összpontszáma jelentősen változott, a sorrend viszont nagyjából megmaradt: akinek kezdetben magasabb volt, annak később is magasabb maradt.
 
 [magyarázat] Vagyis az összeg részben a pillanatnyi állapotot tükrözi, részben egy tartósabb hajlamot. A nehéz időszakban kitöltött kérdőív magasabb értéket adhat, mint a nyugodtabb hetekben kitöltött.
 
@@ -46,7 +48,7 @@ Az összpontszám nem mutatja, miért jutottál a mostani értékre. Több út l
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-Az érzelmi szótár hiánya mögött gyakran az az igény áll, hogy valaki megértsen, és hogy te is megérthesd magad. Mellette ott lehet a biztonság iránti vágy: ami nincs megnevezve, az nem is fenyeget.
+[magyarázat] Az érzelmi szótár hiánya mögött lehet az az igény, hogy valaki megértsen, és hogy te is megérthesd magad. Mellette ott lehet a biztonság iránti vágy: ami nincs megnevezve, az nem is fenyeget.
 
 Belül két mondat áll szemben: „Tudnom kéne, mi ez” és „Jobb, ha nem nézek bele”. Ami köztük marad, az a homály; ez egyszerre véd és fékez.
 
@@ -69,7 +71,7 @@ A nehézség főleg olyan helyzetekben mutatkozik, ahol hirtelen vagy sokféle �
 
 [kutatás] Egy 208 fős brit mintán (Brewer és mtsai) az alexitímiás vonások a testi jelzések észlelésének általános nehézségével jártak együtt; egy 814 fős, több országból toborzott mintán (Gaggero és mtsai) az érzékelési gondok főként az azonosítás és a megfogalmazás pontszámaival mutattak kapcsolatot.
 
-[magyarázat] Mivel ezek kérdőíves keresztmetszeti adatok, az irány nem tisztázott.
+[magyarázat] Mivel ezek kérdőíves keresztmetszeti adatok, az irány nem tisztázott. [magyarázat] A testi érzékeléshez (interocepció) lásd a maia2 fejezeteket is: a TAS-20 az érzelmek azonosításának és megfogalmazásának nehézségét, a MAIA-2 a testi jelek észlelését és értelmezését kérdezi, ezért a kettő nem azonos, de érintkezhet.
 
 ## Életterületek
 
@@ -83,7 +85,7 @@ A nehézség főleg olyan helyzetekben mutatkozik, ahol hirtelen vagy sokféle �
 
 ## Erősségek és vakfoltok
 
-*Erősségek.* A gyakorlatiasság, a nyugalom a hangulatingadozásban, a feladatra összpontosítás. Sok ilyen ember megbízható és higgadt.
+[magyarázat] *Erősségek.* A gyakorlatiasság és a feladatra összpontosítás. Lehet, hogy kívülről higgadtnak látszol, de ez nem jelenti, hogy belül is nyugodt vagy: az érzelemszabályozás nehézségei is jellemezhetik ezt a mintát.
 
 *Vakfoltok.* A későn észrevett túlterheltség, a mások érzéseinek nehezebb olvasása, és a kapcsolati távolság, amelyet nem szándékosan teremtesz.
 
@@ -97,15 +99,17 @@ A nehézség főleg olyan helyzetekben mutatkozik, ahol hirtelen vagy sokféle �
 
 **Hangulat és kimerültség.** Nehéz időszakban a szám magasabb lehet, ilyenkor érdemes később újra kitölteni.
 
+**Alexitímia és más állapotok.** Az alexitímiás vonások az autizmus-spektrumra jellemző vonásokkal és a traumához kapcsolódó állapotokkal is átfedhetnek; Shah és munkatársai (2016) két kísérletben azt találták, hogy a megváltozott testi érzékelés pontossága az alexitímiához, nem az autizmushoz kapcsolódott. Ezekről a kérdőívből nem lehet dönteni, és a szám nem alkalmas arra, hogy ilyen állapotot kizárj vagy megállapíts; ha ezek a kérdések felmerülnek, szakember tud segíteni.
+
 ## Alacsony, közepes és magas pontszám {d}
 
-Az oldal három tartományt jelöl: 51-ig, 52–60 és 61 fölött. Ezek nem publikált határértékek, csak segítenek a tájékozódásban.
+Az oldal három tartományt jelöl: 51-ig, 52–60 és 61-től. A 61-es határ a szakirodalomban használt érték (Franz és mtsai 2008), a többi helyi felosztás; a magyar fordítás nem validált, és a sávok nem diagnózisok.
 
-**Az első tartomány.** Többnyire tudod, mi megy végbe benned, és ki is tudod mondani. Ez nem garancia arra, hogy mindig pontosan látsz.
+**Alacsonyabb tartomány (51-ig).** Többnyire tudod, mi megy végbe benned, és ki is tudod mondani. Ez nem garancia arra, hogy mindig pontosan látsz.
 
-**Közepes összeg.** Bizonyos helyzetekben, például haragnál vagy fáradtságnál, elmosódik a kép.
+**Átmeneti tartomány (52–60).** Bizonyos helyzetekben, például haragnál vagy fáradtságnál, elmosódik a kép.
 
-**A harmadik tartomány.** Az érzések felismerése és kimondása sokszor akadozik. Ez fejleszthető terület, nem jellemhiba: a megfigyelés, a testi jelek követése és egy türelmes beszélgetőpartner sokat adhat hozzá. Ha a szám a mostani megterhelést is tükrözi, a terhek enyhülésével együtt alakulhat.
+**Magasabb tartomány (61-től).** Az érzések felismerése és kimondása sokszor akadozik. Ez fejleszthető terület, nem jellemhiba: a megfigyelés, a testi jelek követése és egy türelmes beszélgetőpartner sokat adhat hozzá. Ha a szám a mostani megterhelést is tükrözi, a terhek enyhülésével együtt alakulhat.
 
 ## Esetek
 
@@ -121,7 +125,7 @@ Bence kapcsolata véget ért, és a barátai azt kérdezik, hogy van. Ő azt fel
 > „Semmi, csak nem tudok aludni.”
 > „Az is jel. Mit gondolsz, miért?”
 
-Bence heti egy mondatban leírja, hogyan érezte magát este.
+Bence naponta egy mondatban leírja, hogyan érezte magát este.
 
 Mi látszik ebből? A napi egy mondat elég volt a kezdéshez.
 
@@ -145,7 +149,7 @@ Mi látszik ebből? Az orvosi vizsgálat és az érzés kimondása egymást egé
 
 ### Zoltán, 63 éves, nyugdíjas géplakatos
 
-Zoltán nyugdíjba vonulása óta nyugtalan. A felesége szerint „mintha elment volna valahova”, de ő szerint minden rendben.
+Zoltán nyugdíjba vonulása óta nyugtalan. A felesége szerint „mintha elment volna valahova”, de szerinte minden rendben.
 
 [példa] Zoltánnál a munka adta szerkezet hiánya felszínre hozta azt, amit korábban a feladatok elfedtek.
 
@@ -206,7 +210,7 @@ Mondd valakinek, akiben bízol: „Van valami, amit érzek, de nem tudom megfoga
 
 ## Mikor érdemes segítséget kérni?
 
-Hetek óta fennálló testi panaszra nincs orvosi magyarázat? Az érzelmi homály már a kapcsolataidban vagy a munkádban is gondot okoz? Egyre nehezebb a kedved? Ilyenkor érdemes időpontot kérni a háziorvosodhoz vagy egy pszichológushoz. Ha reménytelennek látod a helyzetet, vagy bántanád magad, hívd a Lelki Elsősegély Szolgálatot a 116-123-on; ha azonnali veszély van, a 112-t.
+Ha hetek óta tartó testi panaszra nincs orvosi magyarázat, ha az érzelmi homály már a kapcsolataidban vagy a munkádban is gondot okoz, vagy ha egyre nehezebb a kedved, kérj időpontot a háziorvosodhoz vagy egy pszichológushoz. Ha reménytelennek látod a helyzetet, vagy bántanád magad, hívd a Lelki Elsősegély Szolgálatot a 116-123-on; ha azonnali veszély van, a 112-t.
 
 ## Szakirodalom és korlátok {d}
 
