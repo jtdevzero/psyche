@@ -2,6 +2,16 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.68 – Lektori javítások (27. csomag)
+
+- **Fejezetek (8):** bscs.total, gott.crit, ius12.inh, meq.total, pvq.HE, sdi.D, tki.assert, via.self_regulation. A lektori jelentés tételeit (KÖZEPES és KISEBB) javítottuk, az ellenőrizendő állításokat a PubMed-absztraktok alapján (25 forrás) ellenőriztük, a bővítendő részeket megírtuk.
+- **Pontosítások:** a BSCS sávhatárai (2,67 és 3,67) nem „harmadolásból” jönnek, a szöveg ezt kimondja; a MEQ és a PVQ-szövegek az örökletességet, a skálatartományt és az érték-kört pontosabban írják le; a TKI-fejezet kimondja, hogy az asszertivitás-irodalom rokon, de nem azonos konstruktum, és hogy egészségügyi mintákból származik; a VIA-fejezet a BSCS-sel közös bekezdéseket hivatkozásra cseréli.
+- **Biztonsági bővítések:** párkapcsolati bántalmazás és megfélemlítés a gott.crit, tki.assert és via.self_regulation fejezetben; gyógyszert saját döntésből elhagyni tilos (sdi.D); álmos vezetés és műszakmunka (meq.total); játékszenvedély (bscs.total); kitettségi gyakorlat csak kis tétű (ius12.inh).
+- **Források:** 25 forrásbejegyzés kapott `claimCheck` mezőt (alátámasztott, az absztrakt szerint). A Vadivel 2022 (PMID 35756321) közlemény visszavont (Front Psychol 2023;14:1339783), az ius12.inh fejezetből kikerült; az ius12.total és ius12.pros fejezetben még szerepel, külön javítandó.
+- **Esetek:** nemi szereposztás cserélve vagy semlegesítve (gott.crit, pvq.HE, sdi.D, tki.assert).
+- **en/de:** a módosított szakaszok gépi fordítással frissültek mind a nyolc fejezetben (`build-index` blokk-szerkezet-ellenőrzése zöld).
+- Mért számok: 264 fejezet, B szint 169/169 minimumot teljesít, közös szöveg 7,7% az oldalon.
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

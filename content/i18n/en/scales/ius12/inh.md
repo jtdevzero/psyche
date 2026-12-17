@@ -15,17 +15,17 @@ title: Inhibitory anxiety (IUS-12 freezing side)
 
 ## What the scale measures, and what it does not {d}
 
-The five items describe being unable to act because of uncertainty: the prevention of a full life, being paralysed, functioning less well, the stopping effect of the smallest doubt, and avoiding uncertain situations. The name ("inhibitory") refers to the second factor of the short version, which according to the papers is formed by five items (Feng 2022, Vadivel 2022).
+The five items describe being unable to act because of uncertainty: preventing a full life, being paralyzed, functioning worse, the stopping effect of the slightest doubt, and avoiding uncertain situations. The name ("inhibitory") refers to the second factor of the short version, which consists of five items; the two-factor structure was supported by the 2012 study of Carleton and colleagues on clinical and community samples. The factors are disputed: the subscore (5–25) should be read more cautiously than the total score (12–60), and it is less customary to interpret it on its own.
 
-The subscore does not indicate an anxiety disorder or depression. In the 2012 study by Carleton and colleagues, groups diagnosed with anxiety or depression scored much higher than community and student samples, but nothing can be concluded from this about an individual. The Hungarian wording of the items is our own translation; the Hungarian paper (Bakos and Koós 2024) also obtained two factors by an exploratory method, but the confirmatory analysis did not support them. There is no cut-off: we used no published limit.
+[kutatás] The subscore does not indicate an anxiety disorder or depression. In the 2012 study of Carleton and colleagues, groups with an anxiety or depression diagnosis scored much higher than community and student samples, but nothing can be concluded from this for an individual. The Hungarian wording of the items is our own translation. The Hungarian paper (Bakos and Koós 2024, N = 1,747, non-clinical sample) found the same two factors (prospective and inhibitory) with exploratory analysis, but the confirmatory factor analysis did not confirm the hypothesized two-factor structure, and the authors consider further confirmatory study necessary. So we do not use the name "freezing side" here on the strong support of Hungarian data, but following the international literature. There is no cut-off: we did not use any published threshold.
 
 ## How it works {d}
 
 [modell] The inhibitory side brakes action. The sense of uncertainty signals that it is not safe to go on, so the decision or the step does not happen. The relief lasts a short time, because the question remained unsolved.
 
-[kutatás] In the study by McEvoy and Mahoney, inhibitory anxiety (inaction because of uncertainty) partially linked neuroticism with the symptoms of social anxiety, panic, agoraphobia and depression. The data come from a sample of 328 treatment seekers, with a single measurement point.
+[kutatás] In the study of McEvoy and Mahoney, inhibitory anxiety (inaction because of uncertainty) partially mediated the link between neuroticism and the symptoms of social anxiety, panic and agoraphobia, and depression; the prospective side instead mediated the link with worry (GAD) and obsessive-compulsive symptoms. The data come from a treatment-seeking sample of 328 people, and the study is cross-sectional.
 
-[magyarázat] That is, in research the freezing side went together rather with withdrawal and low mood than with worry. For you this is only a hypothesis.
+[magyarázat] That is, in the research the freezing side went together more with withdrawal and low mood than with worrying. For you, this is only a hypothesis.
 
 ## Where it may come from {d}
 
@@ -41,7 +41,7 @@ In the background there is often a desire for protection against mistakes and fo
 
 One of your voices suggests: "do not step until it is certain". The other reminds you: "meanwhile time is passing".
 
-The pull runs between the life you want and safety.
+The tension runs between the life you want and safety.
 
 ## Typical automatic thoughts
 
@@ -55,13 +55,13 @@ The pull runs between the life you want and safety.
 
 Triggers: big decisions, new relationships, introducing yourself, change at work, an initiative whose result cannot be seen.
 
-[modell] In the language of schema therapy:
+[modell] In the language of schema-therapy coping modes (our own interpretation, not a result of the questionnaire):
 
 **Surrender.** You accept that doubt stops you, and let life turn into waiting.
 
 **Avoidance.** You stay out of situations, do not apply, do not speak up, do not start.
 
-**Overcompensation.** You gather information until the possibility of deciding is lost, or others decide in your place.
+**Overcompensation.** In this interpretation: you gather information until the possibility of deciding is gone, or others decide for you.
 
 Maintaining cycle: doubt, freezing, relief, then tension from self-reproach or a missed opportunity.
 
@@ -73,7 +73,7 @@ Maintaining cycle: doubt, freezing, relief, then tension from self-reproach or a
 
 **Friendship.** Invitations and taking initiative do not happen, because the outcome is not certain.
 
-**Health.** Going to the doctor or changing lifestyle may also be delayed.
+**Health.** Going to the doctor or changing your lifestyle may also be delayed; for example, you may avoid waiting for a test result because the unknown outcome feels worse than a known bad piece of news. If you notice a symptom, do not let your tolerance of uncertainty decide for you: make an appointment.
 
 ## Strengths and blind spots
 
@@ -93,7 +93,7 @@ Maintaining cycle: doubt, freezing, relief, then tension from self-reproach or a
 
 We set no cut-off. The reference points do not judge.
 
-**Lower.** Uncertainty rarely stops you. It can be courage, but sometimes also rashness.
+**Lower.** Uncertainty rarely stops you. Whether you deliberate meanwhile, this scale does not show: a low score does not mean risk-seeking or rashness; impulsivity is a different construct.
 
 **Medium.** In certain situations you freeze, in others you do not.
 
@@ -123,9 +123,9 @@ The lesson: a small experiment can lower the stakes.
 
 ### Bence, 22, apprentice
 
-Bence's score is low; he decides fast and rarely thinks about consequences.
+Bence's score is low: uncertainty rarely stops him. With a contract, however, he signed without reading it through.
 
-[példa] For Bence speed is momentum, but once he missed out on something.
+[példa] For Bence uncertainty is not a brake; whether that is momentum or carelessness, the scale does not say, the situation shows it.
 
 His teacher remarks:
 
@@ -135,7 +135,7 @@ His teacher remarks:
 
 Since then Bence has set aside time for important documents.
 
-The lesson: a low score does not mean there is nothing to weigh up either.
+Lesson: a low score only means that uncertainty rarely stops you; deliberation is a separate decision.
 
 [kérdés] Where would it do no harm to slow down a little?
 
@@ -154,7 +154,7 @@ A short dialogue about the doubt that stops you:
 
 ## Exercises
 
-Three steps to try; they do not replace the work of a professional. If your well-being worsens, or a self-harming thought arises, pause the practice and talk to someone.
+Four steps to try; they do not replace the work of a professional. If your mood worsens, or thoughts of self-harm arise, suspend the practice and talk to someone.
 
 ### 1. The smallest step
 
@@ -180,12 +180,20 @@ Write down what you put off and what happened as a result.
 
 *Note:* do not punish yourself, just observe.
 
+### 4. Uncertainty experiment
+
+*Aim:* to experience that an open outcome is manageable. *Duration:* three weeks, once a week.
+
+Choose a low-stakes situation with an unknown outcome: a new restaurant, an unfamiliar route, a film picked without watching the trailer. Beforehand write down what you expect, afterwards what actually happened.
+
+*Note:* the trial is voluntary, low-stakes self-observation, not treatment: do not choose anything that carries financial or safety risk, and if the trial brings strong panic, stop and talk to a professional.
+
 ## When is it worth seeking help?
 
 If inaction has been narrowing your life for months, with low mood or withdrawal, consult your family doctor or turn to a clinical psychologist. If you lose hope or want to harm yourself, talk to someone the same day: the Lelki Elsősegély Telefonszolgálat (Hungarian mental first aid line) on 116-123 answers free of charge, day and night, and in immediate danger 112 can be called.
 
 ## Literature and limitations {d}
 
-[kutatás] Our sources: Carleton 2007 (the twelve-item version), Carleton 2012 (clinical and community samples), McEvoy 2012 (mediation), Carleton 2016 and Shihata 2016 (theory), Bakos 2024 (Hungarian data).
+[kutatás] Sources: Carleton 2007 (the twelve-item version), Carleton 2012 (clinical and community samples), McEvoy 2012 (mediation), Carleton 2016 and Shihata 2016 (theory), Bakos 2024 (Hungarian data).
 
 The studies show associations, not causes; their samples are mostly not Hungarian. The Hungarian text is an unreviewed translation, and the score is not a diagnosis.

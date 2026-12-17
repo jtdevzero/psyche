@@ -17,11 +17,9 @@ The number is not an assessment of character, and it does not show whether you a
 
 The thirteen sentences cover several areas: resisting temptation ("I am good at resisting temptation"), giving up bad habits, concentration, working toward long-term goals and acting without thinking. Nine statements are reverse-scored, for example "I am lazy" or "I wish I had more self-discipline", so a high average always means stronger self-control.
 
-We know the scale from the work of Tangney, Baumeister and Boone. The original paper presented the new measure in two large studies: it found good internal reliability and test-retest reliability, and that higher self-control went together with a better grade point average, fewer reported psychological symptoms, better relationships and fewer binge-eating or alcohol problems. The authors also examined the disadvantages of excessive control, and found none.
+[kutatás] We know the scale from the work of Tangney, Baumeister and Boone. The original paper presented the new measure in two large studies: it found good internal reliability and test-retest reliability, and that higher self-control went together with a better grade point average, fewer reported psychological symptoms, better relationships and fewer binge-eating or alcohol problems. The authors also examined the disadvantages of excessive control, and found none. The results rest on questionnaire self-report, the studies draw on student and non-clinical samples, and a "better grade point average" does not mean better performance at work.
 
-[kutatás] The results are based on questionnaire self-report.
-
-The Hungarian items on this page are our own translation, and I found no domestic validation data for them. The 2.67 and 3.67 come from dividing the 1-5 scale into thirds; they must not be taken as a professional limit. The questionnaire does not measure willpower in a given situation, motivation, or whether your goals are good for you at all.
+The Hungarian items on this page are our own translation, and we have no Hungarian validation data for them. The values 2.67 and 3.67 are this page's own convention (they do not mark equal thirds: the bands 1–2.67, 2.67–3.67 and 3.67–5 have different widths) and must not be taken as professional cut-offs. The questionnaire does not measure willpower in a particular situation, motivation, or whether your goals are good for you at all.
 
 ## How it works {d}
 
@@ -29,17 +27,17 @@ The Hungarian items on this page are our own translation, and I found no domesti
 
 [kutatás] In the meta-analysis by de Ridder and colleagues of 102 studies (32,648 people), differences in self-control measured with scales showed a small to medium positive association with behavior. The association was stronger for automatic behavior than for conscious, deliberate behavior, and differed greatly by life area.
 
-[magyarázat] This suggests that self-control is not merely willpower, but that habits and the environment are part of it too. Someone who seems to have good self-control often does not hold themselves in line with ever greater effort, but is exposed to fewer temptations.
+[magyarázat] This suggests that self-control is not merely willpower, but that habits and the environment are part of it. One possible interpretation (the meta-analysis does not say this; the habit-and-environment picture comes from other research): someone who seems to have good self-control often does not keep themselves in line with ever greater effort, but is exposed to fewer temptations.
 
-According to the experiments of Tice and colleagues, in a bad mood people gave in to the momentary urge more often (snacking, procrastination), but not because they were less able to control themselves: if they believed that their bad mood could not improve anyway, this effect disappeared. According to this, giving in to an urge is sometimes a means of improving the feeling.
+[kutatás] According to the experiments of Tice and colleagues, people in a bad mood gave in more often to the urge of the moment (snacking, procrastinating), but not because they were less able to control themselves: when they believed their bad mood could not improve anyway, the effect disappeared. According to this, giving in to an urge is sometimes a way of improving the feeling.
 
 ## Where it may come from {d}
 
 Thirteen sentences do not reveal where your habit comes from; several paths are possible.
 
-[modell] It is possible that your temperament is more impulsive from the start. It is possible that in a predictable, consistent environment you got used to postponing, or that you had little practice because adults kept every rule for you. A current load can also bring it down: lack of sleep, stress, burnout, lasting pain.
+[modell] It may be that your temperament is inclined to be impulsive. It may be that you got used to postponing in a predictable, consistent environment, or that you had little practice in keeping the rules yourself because others did it for you. Current load can also pull it down: lack of sleep, stress, burnout, persistent pain.
 
-[kutatás] Moffitt and colleagues followed a group of a thousand children to the age of 32. The level of childhood self-control predicted adult physical health, financial situation and criminal offending, separately from the effect of intelligence and family background; in a sample of 500 sibling pairs, the sibling with lower self-control fared worse.
+[kutatás] Moffitt and colleagues followed a group of a thousand children until age 32. Childhood self-control predicted adult physical health, financial situation and criminal record, independently of the effect of intelligence and family background; in a sample of 500 sibling pairs, the sibling with lower self-control fared worse.
 
 [magyarázat] This is a group-level picture; translated to an individual, it tells you neither your fate nor your past. Even in adulthood, the environment, routine and help can change it.
 
@@ -70,7 +68,7 @@ Control most often slips when you are tired, hungry, tense or lonely, and the te
 
 **Work and study.** Here procrastination and wandering attention stand out most.
 
-**Health.** Habits of eating, exercise, sleep and substance use. Tangney and colleagues also found an association with binge eating and alcohol problems.
+**Health.** Habits of eating, exercise, sleep and substance use. Tangney and colleagues also found an association with binge eating and alcohol problems. Everyday examples of rearranging your environment: put the snacks on a high shelf or do not bring them home, keep the phone in another room at night, leave your running shoes by the door, prepare tea in advance instead of an evening coffee. A temptation out of sight asks fewer decisions of you, especially in the evening when you are tired.
 
 **Money.** Impulse buying and saving are a typical play of urge and goal.
 
@@ -82,23 +80,23 @@ Control most often slips when you are tired, hungry, tense or lonely, and the te
 
 *Strengths.* Someone who controls well is often reliable, persistent and good at planning. With lower self-control there is often more spontaneity, playfulness, improvisational skill.
 
-*Blind spots.* A high score does not mean you feel good: behind rigid control there can be tension and exhaustion. The scale does not know whether your goal serves you. Self-report can be distorted, and self-control also depends on situations.
+*Blind spots.* A high score does not mean you feel good, and it is not a virtue either: with over-control, rigidity, the lack of leisure and tension in relationships may also appear, although Tangney and colleagues did not find this in their sample. Behind rigid control there may be tension and exhaustion. The scale does not know whether your goal serves you. Self-report can be biased, and self-control also depends on the situation.
 
 ## Distinctions
 
 **Persistence (grit).** Persistence is standing by long-term goals; self-control is handling momentary urges.
 
-**Impulsivity.** Impulsivity is the quick conversion of an urge into action; self-control can be its opposite too, but this scale does not examine difficulties that come with attention disorders.
+**Impulsivity.** Impulsivity is the quick conversion of an urge into action. Self-control and impulsivity are not mirror images of each other, and the scale does not measure the symptoms of attention difficulties (ADHD).
 
 **Anxiety or depression.** If discipline and attention have been collapsing for weeks, low mood may lie behind it, which a doctor or psychologist can judge.
 
-**Ego depletion.** According to the meta-analysis by Hagger and colleagues of 83 studies, there was an effect of people performing worse on a next task after a task requiring self-control, but the authors themselves also raise other explanations (motivation, fatigue). How large the effect is and what causes it, I cannot state with certainty in this chapter.
+**Ego depletion.** According to the meta-analysis by Hagger and colleagues of 83 studies, there was an effect of people performing worse on a next task after a task requiring self-control, and the authors themselves pointed to the role of motivation and fatigue. In a later preregistered replication in 23 laboratories with 2,141 people, however, the effect was small (d = 0.04), and its confidence interval included zero. Whether the effect exists and what causes it is disputed today; do not take away from this chapter that willpower runs out, but that the environment and habits matter a great deal.
 
 **Perfectionism.** Strict rule-following is not the same as self-control.
 
 ## Low, medium and high score {d}
 
-The bands are drawn by this page at the thirds of the scale; there is no published threshold behind them.
+The bands are drawn by this page according to its own convention (2.67 and 3.67); no published threshold stands behind them. The upper band is a fairly high average, not a "better person".
 
 **Weaker self-control (below 2.67).** More items are true of you in the sense that you slip at temptation. It is worth looking at where and when, and how much your environment supports you.
 
@@ -211,10 +209,10 @@ After a hard task, a small reward set in advance is due.
 
 ## When is it worth asking for help?
 
-A slip now and then is within the normal range. If, however, loss of control regularly takes away your health, your money or your relationships, eating, drinking, substance use or gambling slips out of your hands, or you are low, see a family doctor, a psychologist, and if needed an addiction specialist. If thoughts of self-harm or of giving up your life are in your mind, tell someone today; the Lelki Elsősegély (emotional first aid) is also available on 116-123 (Hungary), and in immediate danger the number is 112. If you are outside Hungary, call your local emergency number (112 in the EU).
+An occasional slip is fine. If, however, loss of control regularly takes away your health, your money or your relationships, eating, drinking, substance use or gambling is slipping out of your hands, or you feel low, see a family doctor, a psychologist, and if necessary an addiction specialist. This holds for gambling too: if you lose money through betting or gaming, run into debt, or hide it from those around you, do not wait for it to sort itself out; an addiction specialist and your family doctor can help. If thoughts of self-harm or of giving up your life are on your mind, tell someone today; the Lelki Elsősegély (Hungarian emotional first-aid line) can also be reached at 116-123, and in immediate danger the number is 112.
 
 ## Literature and limits {d}
 
 [kutatás] Sources: the origin of the scale (Tangney et al. 2004), the relationship between self-control and behavior (de Ridder et al. 2012), the long-term follow-up of childhood self-control (Moffitt et al. 2011), bad mood and the urge (Tice et al. 2001), ego depletion (Hagger et al. 2010). All are at group level.
 
-The Hungarian items are local translations, and their domestic confirmation is unknown to me; the two cutoff points are the decision of this page. No professional has read it through, and the number is neither a diagnosis nor a verdict.
+The Hungarian items are local translations, their Hungarian validation is not known; the two cut-offs are this page's decision. No professional has read it through, and the number is neither a diagnosis nor a judgment.

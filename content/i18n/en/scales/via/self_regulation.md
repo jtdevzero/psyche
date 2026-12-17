@@ -5,7 +5,7 @@ title: Self-regulation
 
 ## In brief {r}
 
-[példa] On Monday morning the alarm goes off at five, because you decided that running fits into your day. In the afternoon, though, in an argument with a colleague, you suddenly raise your voice, and you regret it already in the corridor. The same person can be disciplined, and still get swept away at some point.
+[példa] On Monday morning at five the alarm rings, because you have decided that running fits into your day. In the afternoon, however, in an argument with a colleague you suddenly raise your voice and regret it already in the corridor. You can be disciplined, and still drift at some point.
 
 [modell] In this division of character strengths, self-regulation belongs to the circle of temperance, and is about being able to turn your impulses, desires and habits toward your own direction. You assign a number from one to five to three statements, and adding them up you get a value between three and fifteen. Here every statement points in the same direction.
 
@@ -25,25 +25,23 @@ This is not an official VIA assessment, nobody has examined the accuracy of the 
 
 [modell] Self-regulation can be broken into three levels. The first is the goal: you know what you want in the longer term. The second is attention: you notice when the momentary urge departs from it. The third is intervention: you have a tool (waiting, changing the situation, reinterpreting) with which you do something else.
 
-For most people, an environment planned in advance is worth more than willpower on the spot. If the temptation is not at hand, you have to say no fewer times.
+[magyarázat] For many people an environment planned in advance may help more than willpower on the spot: if the temptation is not at hand, you have to say no less often. This is an interpretation, not the claim of a specific study.
 
-[kutatás] In two studies using the self-control questionnaire of Tangney and colleagues (2004), stronger self-control went together with better grades, fewer psychological symptoms, less frequent binge eating and alcohol problems, and better human relationships. The authors could not demonstrate harm from so-called overcontrol.
+[kutatás] Two sources speak about the relationship between questionnaire self-control and actual behavior. Tangney et al. (2004) found in two studies that better self-control went together with a better grade point average, better adjustment and relationships; according to the meta-analysis by de Ridder et al. (2012) the association is small to medium, varies greatly by life situation, and is stronger for automatic than for consciously controlled behavior. You will find their detailed description in the [bscs.total](bscs.total) chapter; that scale (13 items) is not identical to this three-statement scale, it measures a related construct, so the two scores cannot be compared.
 
-[kutatás] A meta-analysis summarizing 102 studies (32,648 people in total; de Ridder and colleagues, 2012) found a small to medium positive association between questionnaire self-control and behavior. The association differed greatly by area of life, and it was stronger for automatic behavior than for consciously controlled behavior.
+[magyarázat] The de Ridder data suggests that part of discipline is not heroic effort but habit; this is a possible interpretation.
 
-[magyarázat] This last piece of data suggests that part of discipline is not heroic effort but habit.
+[kutatás] The resource model claimed that self-control is a depletable stock. A meta-analysis summarizing 83 studies (Hagger et al., 2010) found a significant ego-depletion effect, and also stressed the role of motivation and fatigue; the preregistered replication in twenty-three laboratories with 2,141 people (Hagger et al., 2016), however, found only an effect of d = 0.04, whose 95% confidence interval (−0.07 to 0.15) included zero.
 
 ## Where it can come from {d}
 
 Origin cannot be read from the score, and several paths can live side by side.
 
-[kutatás] In the cohort of Moffitt and colleagues (2011), which followed a thousand children to the age of thirty-two, self-control in early childhood predicted later health, financial stability and law-abidingness in order, independently of cognitive abilities and the family's situation.
+[kutatás] In the cohort of Moffitt et al. (2011), which followed a thousand children to the age of thirty-two, childhood self-control predicted later health, financial situation and public-safety outcomes, independently of intellectual ability and family circumstances (for further details of the cohort see the bscs.total chapter).
 
 [magyarázat] This is a group-level result; it says nothing about how well you can change your habits now, and it does not rule out the possibility of development in adulthood.
 
 [modell] One possible path is temperament, in which urges are stronger or calm comes more easily. Another is upbringing: if you were surrounded by predictable rules and calm conversations together, regulation may also have been built from the inside. A third path is stress: in lasting overload or an uncertain home environment, your momentum served survival more than planning.
-
-[kutatás] The resource model claimed that self-control is a depletable supply. A meta-analysis summarizing 83 studies (Hagger and colleagues, 2010) supported the ego depletion effect, but the twenty-three preregistered laboratory replications (Hagger and colleagues, 2016; N = 2141) found only an effect of d = 0.04, whose confidence interval also contained zero.
 
 ## Unmet needs and inner conflict
 
@@ -66,13 +64,19 @@ It weakens most when you are tired, hungry or sleep-deprived, lonely or overload
 
 [modell] Coping patterns. *Avoidance:* you avoid the situation that would test you (a good tool, but not always possible). *Surrender:* you give in to the urge, followed by guilt. *Overcompensation:* you set hard, rigid rules that then break.
 
-A maintaining loop: suppression gives temporary calm, the held-back tension erupts, the eruption causes shame, and the shame breeds new strictness.
+Maintaining cycle (a practical model, not a claim of the Gross–John research; that research shows an association of suppression with less experienced or expressed positive emotion and with weaker relationships): suppression gives temporary calm, the held-back tension may burst out, the outburst brings shame, and shame breeds new strictness.
 
 ## Areas of life
 
 **Partnership.** Handling your mood calmly in an argument is a great value, but constantly hiding emotions creates distance.
 
 **Friendship.** Keeping boundaries makes a reliable friend; rigid self-control, however, lets vulnerability show less.
+
+**Health.** Regular sleep, eating and exercise are the foundation of most self-regulation plans: when sleep-deprived and hungry the urge is stronger, so the order of plans is: sleep, food, movement, only then the big resolutions.
+
+**Money.** For a larger purchase the "twenty-four-hour rule" (wait one day) is one form of an if-then plan.
+
+**Digital habits.** Phone, scrolling and gaming are a common field of self-regulation today (also in Réka's case); turning off notifications and putting the phone in another room is rearranging the environment here too.
 
 **Family.** Children learn the handling of emotions from their parents' reactions, so more useful than the feeling "I'm not doing it right" is showing the repair.
 
@@ -86,7 +90,9 @@ A maintaining loop: suppression gives temporary calm, the held-back tension erup
 
 ## Telling it apart from similar things
 
-**Self-regulation and self-restraint.** Self-restraint is narrower: it refers to holding back. Self-regulation is the whole range of handling, including recognition and rearranging the situation.
+**Self-regulation and self-restraint.** A colloquial distinction, not a research definition: self-restraint is narrower, it refers to holding back. Self-regulation is the whole repertoire of handling, including recognition and rearranging the situation.
+
+**Self-regulation and emotion regulation (DERS).** Self-regulation here is broader: it also covers goals, habits and urges; difficulties in emotion regulation are measured in more detail by [ders.total](ders.total) and [ders.strat](ders.strat). The three statements here do not by themselves tell how you deal with your emotions.
 
 **Self-regulation and emotional suppression.** Suppression (Gross and John, 2003) holds back the expression but does not dissolve the feeling. Reappraisal changes the interpretation.
 
@@ -96,7 +102,7 @@ A maintaining loop: suppression gives temporary calm, the held-back tension erup
 
 ## Low, medium and high score {d}
 
-The three ranges are the interface's own, drawn on the 3 to 15 total; no research norm stands behind them.
+The three ranges are this page's own convention, drawn on the 3–15 sum; no research norm stands behind them.
 
 **Low (3–7).** You feel it is hard to steer your impulses, habits or renunciations. It can be tiredness, overload, or that you are concentrating on something else.
 
@@ -127,14 +133,14 @@ For the time of studying Réka takes the phone out into the corridor, and writes
 
 At work Laci stays calm even in tense negotiations, but when he gets home, tension accumulated over weeks erupts. His partner is increasingly afraid of the outbursts.
 
-[példa] Daytime control and evening outburst can also be two sides of the same suppression.
+[példa] The daytime restraint and the evening outburst may be two sides of the same suppression; this is an interpretation of the case, not a general rule.
 
 > "When did you last feel that you were angry, still during the day?"
 > "During the negotiation. I swallowed it."
 > "And what did you do with it?"
 > "Nothing. Then I got home."
 
-At the end of the day Laci airs out with a ten-minute walk, and asks his partner to call him out if the tone gets out of hand.
+At the end of the day Laci airs out with a ten-minute walk, and he and his partner agree on a signal with which either of them can call a pause if the tone rises. He keeps the pause himself; his partner's fear is not his partner's job to manage.
 
 [kérdés] What happens to feelings held back for a long time, before they come out?
 
@@ -186,7 +192,7 @@ Make what you want to refrain from harder to reach, and what you would like easi
 
 Observe what bodily sign you notice before a strong feeling takes over. Write down how many minutes earlier.
 
-*Be careful:* observation, not self-judgment.
+*Careful:* observation, not self-judgment. If the bodily sign resembles panic or dissociation (a feeling of detachment, "I am not present"), stop and ask a professional for help.
 
 ### 4. Planned rest
 
@@ -202,4 +208,4 @@ Build in a time each week that nothing weighs on: neither performance nor useful
 
 [magyarázat] Questionnaire self-control and the three-statement short scale are both self-descriptions, not observed behavior.
 
-According to the text itself, our questionnaire is only good for orientation: the translation is unchecked, the bands are invented limits, and there is no ranking among the strengths. If you lastingly lose control over your temper, your eating, your drinking or another habit, a psychologist, psychiatrist or addiction specialist can help. In an unbearable moment you can call the Lelki Elsősegély (mental health first-aid) line at 116-123 (Hungary), and in immediate danger to life 112. If you are outside Hungary, call your local emergency number (112 in the EU).
+This questionnaire is only good for orientation: the translation is unchecked, the bands are this page's own conventions, and there is no ranking among strengths. If you persistently lose control over your temper, your eating, drinking or another habit, a psychologist, psychiatrist or addiction specialist can help. If your outbursts turn into abuse (shouting, threats, throwing things, hurting), or your partner is afraid of you, professional help is needed (psychologist, anger-management program): this is not only a self-regulation question. In an unbearable moment you can call the Lelki Elsősegély line at 116-123, and in immediate danger 112.

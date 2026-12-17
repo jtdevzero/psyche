@@ -19,17 +19,17 @@ The index does not consist of items of its own, but of the sum of four mode scal
 
 The formula has some consequences. If you gave the same average for every mode, the index is zero, whether you answer "completely" to everything or "not at all" to everything. Zero is therefore not a sure balance: it may be that all five modes matter to you, it may be that none does. It is also true that the sum of assertiveness and the [cooperativeness index](tki.coop) equals the difference between the collaborating and avoiding modes, and their difference equals that of the competing and accommodating modes.
 
-The items are locally written, built on the model, not the items of the official, commercial Thomas–Kilmann instrument. I found no Hungarian validation of them, and there are no norm data. The official form is forced-choice; the total of such a format is fixed, so the profile may be distorted, and a separate methodological literature has arisen to correct this (Brown and Maydeu-Olivares, 2013). Here you answer on a Likert scale, so this problem does not arise, but for exactly this reason agreement with the official one cannot be claimed.
+The items are locally written, based on the model; they are not the items of the official, commercial Thomas–Kilmann instrument. We know of no Hungarian validation of them, and there are no norm data. The official format is forced-choice; the total score of such a format is fixed, so the profile may be distorted, and separate methodological literature has arisen for correcting this (Brown and Maydeu-Olivares, 2013). Here you answer on a Likert scale, so this problem does not arise, but for exactly that reason equivalence with the official instrument cannot be claimed.
 
-The index does not show what you do under pressure: the questioning style of the [standing up for myself](obgy.KI) scale is closer to that. It does not measure merit either: even the highest number only means that your answers often favoured the competing and collaborating modes.
+The compromising mode gets its own score, but the index does not use it: if compromise is your main mode, you see it in the [tki.compr](tki.compr) chapter, not in the index. The index does not show what you do under pressure: the questioning style of the [standing up for myself](obgy.KI) scale comes closer to that. It does not measure merit either: even the highest number only means that your answers often favored the competing and the collaborating modes.
 
 ## How it works {d}
 
-In the model there are two axes: assertiveness and cooperativeness. Assertiveness is the degree to which one's own interest is pursued, that is, the competing and collaborating modes stand out on it, and the avoiding and accommodating ones are at the other end. Compromise falls in the middle of the model, which is why it does not work in the index.
+[modell] In the model there are two axes: assertiveness and cooperativeness. Assertiveness is the degree to which you pursue your own interest, so the competing and collaborating modes stand out on it, while the avoiding and accommodating modes are at the other end. Compromise falls in the middle of the model, so it does not work in the index.
 
-The index typically moves according to which side the scale tips toward in a conflict. In a disagreement, a quick inner weighing first decides whether you voice your need. If you do, you create a defined place for it; if not, your attention goes to the other person, to avoiding the situation, or to soothing it. Both directions can be reasonable: trouble begins when one mode gives the same answer in every situation.
+[modell] The index shows which side the balance tips toward in conflict. One possible interpretation: in a disagreement, quick inner weighing first decides whether you voice your need. If you do, you create a set place for it; if not, your attention goes to the other person, to avoiding the situation or to calming it. Both directions can be sensible: the trouble begins when one mode gives the same answer in every situation.
 
-[kutatás] When 45 paediatric residents were assessed twice, six months apart, their most typical mode changed in half of the cases, but the shift took place largely between the less assertive modes (avoiding and accommodating); the broader distribution hardly moved (Kulesa and colleagues, 2023).
+[kutatás] The literature we rely on here comes almost exclusively from health-care settings (residents, nurses, medical students), so it can be applied to the general reader only with caution. When 45 paediatric residents were assessed twice, six months apart, their predominant mode changed in half of the participants, but the change was largely between two low-assertiveness modes (for example from avoiding to accommodating); the distribution of modes hardly moved overall, only the use of compromise decreased appreciably (Kulesa et al., 2023).
 
 [magyarázat] This survey of 45 people, made with the official instrument, shows that low assertiveness can appear in two different ways. The index, however, cannot tell the two apart.
 
@@ -41,15 +41,15 @@ The index typically moves according to which side the scale tips toward in a con
 
 [modell] Assertiveness can take shape from experience: someone who learned that a spoken need has consequences (a scolding, coldness, rejection) steps more cautiously; someone who learned that they are listened to speaks up more easily. The role can shape it too: in a family or a workplace, assertiveness can be valued as a virtue, but also as impudence. The hierarchy of the environment also matters: where a subordinate's contradiction is risky, a low index is sound accommodation.
 
-[magyarázat] Temperament, the cultural pattern, expectations tied to gender or age, and current tiredness may also contribute. The questionnaire cannot tell which path counts in your case.
+[magyarázat] Temperament, cultural pattern, gender- or age-linked expectations and current fatigue may also contribute. In hierarchical cultures and workplaces a low index is often sensible adaptation, not weakness. The questionnaire cannot tell which path matters in your case.
 
-[kutatás] In a Tunisian survey (125 first-year medical students), roughly a third of the variation in assertiveness scores was covered by the four factors together: self-esteem, sending clear messages, anxiety-depression and sex (Ben Cherifa and colleagues, 2022).
+[kutatás] In a Tunisian survey (125 first-year medical students, Rathus assertiveness scale), about 31 percent of the variance in assertiveness scores was explained together by four factors: self-esteem, sending clear messages, anxiety or depression, and male sex (Ben Cherifa et al., 2022).
 
-[magyarázat] Data measured at one time point in one group: it shows no direction, and in another environment it may differ.
+[magyarázat] Important: assertiveness is a general behavior, not identical to the index here, which is the difference between the averages of conflict modes, and the result cannot be carried over to it. The relationship is related but not the same construct; this is data measured at one time point in one group, it shows no direction, and may differ in another setting.
 
 ## Unmet needs and inner conflict
 
-With a high index, the needs for effectiveness and autonomy are in the foreground, and next to them often the fear for the relationship. With a low one, acceptance comes to the front, and one's own need recedes. The inner argument: "if I stand up, the relationship will be hurt" and "if I don't stand up, I will be hurt".
+[modell] With a high index, the needs for effectiveness and autonomy may be in the foreground, often alongside fear for the relationship. With a low one, acceptance comes to the foreground and your own need recedes. The inner argument: "if I stand up, the relationship gets hurt" and "if I don't, I get hurt."
 
 ## Typical automatic thoughts
 
@@ -65,11 +65,11 @@ Assertiveness tips at the stakes, at time pressure, at a power difference and at
 
 ## Areas of life
 
-**Relationship.** A big difference in the index between two people can create tension: one always initiates, the other always follows. **Family.** With an adult child and with an elderly parent, too, a new balance has to be sought. **Work.** Negotiation, salary negotiation and saying "no" are the clearest test here. **Friendship.** Here assertion is less conspicuous, but it permeates the quality of the long-term relationship.
+**Relationship.** A big difference in the index between two people can create tension: one always initiates, the other always follows. **Family.** With an adult child and an elderly parent too, a new balance must be found. **Work.** Negotiation, salary negotiation and saying "no" are the clearest test here. With a power difference (boss, client) the balance may tip elsewhere than among friends. **Friendship.** Assertion is less conspicuous here, but in the long run it also affects the quality of the relationship.
 
 ## Strengths and blind spots
 
-*Strength (high index):* initiative, quick decisions, clarity. *Blind spot:* you do not hear the other's voice once you have had your say. *Strength (low index):* empathy and quick conciliation. *Blind spot:* those around you do not get to know your real needs.
+*Strength (high index):* initiative, quick decisions, clarity. *Blind spot:* you do not hear the other's voice once you have said your piece. *Strength (low index):* attention to the other and easing tension. *Blind spot:* those around you do not get to know your real needs.
 
 ## Telling things apart
 
@@ -83,41 +83,41 @@ The cut points of −1 and +1 are a local convention, with no published threshol
 
 **Medium (between −1 and +1).** The modes roughly balance each other, or you use them all similarly. The exact picture shows in the separate values of the modes.
 
-**High (above +1).** The more assertive modes dominate. This is strength if listening to the other remains alongside, and a question if others have already gone quiet.
+**High (above +1).** The more assertive modes dominate. This is strength if listening to the other remains alongside it, and a question if others have already fallen silent. In a hierarchical environment a high index is riskier and a low one is often sensible; the number alone does not decide this.
 
 ## Cases
 
 The three characters are fictional; each shows one possible face of the index.
 
-### Bence, 41, sales manager
+### Bianka, 41, sales manager
 
-Bence's index is high, but in his team ideas rarely come.
+Bianka's index is high, yet ideas rarely come from her team.
 
 > "Why didn't you speak up at the meeting?"
 > "Because I knew you'd sort it out anyway."
 > "I didn't want to sort it out, I just miss your opinion."
 
-[példa] At the next meeting Bence only asks questions for the first five minutes. The answers are surprisingly useful.
+[példa] At the next meeting Bianka only asks questions for the first five minutes. The answers are surprisingly useful.
 
-### Eszter, 27, developer
+### Ede, 27, developer
 
-Eszter's index is low. In code reviews she never signals when she disagrees.
+Ede's index is low. In code reviews he never says when he disagrees.
 
 > "Is this fine like this?"
 > "Yes, of course."
 > "Really? Because I can see in your eyes that it isn't."
 
-[példa] Eszter learns one sentence: "I see this differently, let me show you how." The meeting gets longer, the code gets better.
+[példa] Ede learns one sentence: "I see this differently, let me show you how." The meeting gets longer, the code better.
 
 ### Gabriella, 60, pharmacist
 
-Gabriella's index is around zero, yet not "balanced": she gives a high score in each of the four modes, because she is active everywhere.
+Gabriella's index is around zero, yet not "balanced": she gives a high score on each of the four modes, because she feels active everywhere.
 
 > "You do everything, but what do you actually want?"
 > "I don't know. It's always the situation that decides."
 > "Perhaps what is missing is a starting point of your own."
 
-[példa] Behind a zero index there is often not calm but haste. At the beginning of the week Gabriella writes down a single principle that she will hold to.
+[példa] Behind a zero index there may be calm, but also a response style (for example ticking "yes" to everything, a known measurement limitation of this scale). At the start of the week Gabriella writes down one principle she will keep to.
 
 [kérdés] In which situation is it missing right now that you say what you want?
 
@@ -129,11 +129,11 @@ Gabriella's index is around zero, yet not "balanced": she gives a high score in 
 
 ## Exercises
 
-If one of the exercises awakens strong fear or anger, interrupt it, and look for someone you can talk it over with.
+If any exercise stirs strong fear or anger, stop, and find someone you can talk it over with. Important: if the other person is abusive, threatening or intimidating, practicing assertiveness is not a safe strategy, and becoming more assertive can make the situation worse; in that case your safety comes first, and do not start with these exercises (see the section below).
 
 ### 1. One sentence
 
-*Aim:* voicing a need. *Time:* three days. Once a day, say one small need of yours openly.
+*Aim:* voicing a need. *Time:* three days. Once a day, say one small need openly, with low stakes (for example: "I would rather choose the other restaurant.", "I would ask for the quieter channel instead of the louder one.", "I'll skip the coffee today.").
 
 ### 2. Two halves of attention
 
@@ -153,6 +153,6 @@ If because of a lack of assertiveness you are regularly exploited, hurt or intim
 
 ## References and limits {d}
 
-[kutatás] I rely only on works whose abstracts I actually read: for the mode shift, Kulesa and colleagues (2023); for the difference between professions, Delak and Širok (2022); for the learnable components of assertiveness, Chen and colleagues (2023); for the correlates of assertiveness, Ben Cherifa and colleagues (2022); for the forced-choice format, Brown and Maydeu-Olivares (2013). The Chen meta-analysis examined training of nurses in reporting errors (11 studies, 1,299 participants), and in the training group speaking-up behaviour improved.
+[kutatás] The sources of the chapter: Kulesa et al. (2023) for mode change, Delak and Širok (2022) for differences between professions, Chen et al. (2023) for learnable components of assertiveness, Ben Cherifa et al. (2022) for correlates of assertiveness, Brown and Maydeu-Olivares (2013) for the forced-choice format. The meta-analysis of Chen examined training of nurses for speaking up about errors (11 studies with 1,299 participants, of which 9 studies with 804 participants entered the meta-analysis), and speaking-up behavior improved in the training group; this concerns nurses and reporting errors, and is not identical to the index.
 
 The index is the result of a single formula, with no questionnaire item behind it. The items are local, non-validated Hungarian texts, the cut points are our own conventions, and no professional has reviewed the chapter. Do not treat it as a diagnosis.

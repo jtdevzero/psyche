@@ -26,17 +26,17 @@ Az index nem saját tételekből áll, hanem négy módskála összegzéséből:
 
 A képletnek van néhány következménye. Ha minden módra ugyanazt az átlagot adtad, az index nulla, akár mindenre „teljesen”, akár mindenre „egyáltalán nem” felelsz. A nulla tehát nem biztos egyensúly: lehet, hogy mind az öt mód fontos neked, lehet, hogy egyik sem. Az is igaz, hogy az önérvényesítés és az [együttműködés-index](tki.coop) összege az együttműködő és az elkerülő mód különbségével egyezik meg, a különbségük pedig a versengő és az alkalmazkodó módéval.
 
-A tételek helyi írásúak, a modellre épülnek, nem a Thomas–Kilmann-féle hivatalos, kereskedelmi eszköz tételei. Magyar validálásukat nem találtam, normaadat nincs. A hivatalos forma kényszerválasztós; az ilyen formátum összpontszáma rögzített, ezért a profil torzulhat, és ennek korrekciójára külön módszertani irodalom született (Brown és Maydeu-Olivares, 2013). Itt Likert-skálán felelsz, így ez a probléma nem áll fenn, a hivatalossal való egyezés viszont éppen emiatt nem állítható.
+A tételek helyi írásúak, a modellre épülnek, nem a Thomas–Kilmann-féle hivatalos, kereskedelmi eszköz tételei. Magyar validálásukat nem ismerjük, normaadat nincs. A hivatalos forma kényszerválasztós; az ilyen formátum összpontszáma rögzített, ezért a profil torzulhat, és ennek korrekciójára külön módszertani irodalom született (Brown és Maydeu-Olivares, 2013). Itt Likert-skálán felelsz, így ez a probléma nem áll fenn, a hivatalossal való egyezés viszont éppen emiatt nem állítható.
 
-Az index nem mutatja meg, hogy mit teszel, ha nyomás alatt vagy: erre a [kiállás magamért](obgy.KI) skála kérdezésmódja közelebb áll. Nem mér érdemet sem: a legmagasabb szám is csak azt jelenti, hogy válaszaid sokszor a versengő és az együttműködő módot favorizálták.
+A kompromisszumkereső mód külön pontot kap, de az index nem használja fel: ha a kompromisszum a fő módod, azt a [tki.compr](tki.compr) fejezetben látod, az indexből nem. Az index nem mutatja meg, hogy mit teszel, ha nyomás alatt vagy: erre a [kiállás magamért](obgy.KI) skála kérdezésmódja közelebb áll. Nem mér érdemet sem: a legmagasabb szám is csak azt jelenti, hogy válaszaid sokszor a versengő és az együttműködő módot favorizálták.
 
 ## Hogyan működik {d}
 
-A modellben két tengely van: önérvényesítés és együttműködés. Az önérvényesítés a saját érdek érvényesítésének mértéke, vagyis a versengő és az együttműködő mód kiemelkedik rajta, az elkerülő és az alkalmazkodó pedig a másik végén áll. A kompromisszum a modell közepére kerül, ezért az indexben nem dolgozik.
+[modell] A modellben két tengely van: önérvényesítés és együttműködés. Az önérvényesítés a saját érdek érvényesítésének mértéke, vagyis a versengő és az együttműködő mód kiemelkedik rajta, az elkerülő és az alkalmazkodó pedig a másik végén áll. A kompromisszum a modell közepére kerül, ezért az indexben nem dolgozik.
 
-Az index jellemzően abban mozdul, hogy melyik oldal felé billen a mérleg konfliktusban. Egy nézeteltérésnél először azt dönti el a gyors belső mérlegelés, hogy kimondod-e az igényedet. Ha igen, kijelölt helyet teremtesz neki; ha nem, a figyelmed a másikra, a helyzet kikerülésére vagy a megnyugtatására megy. Mindkét irány lehet ésszerű: a baj akkor kezdődik, ha az egyik mód minden helyzetben ugyanazt a választ adja.
+[modell] Az index azt mutatja, melyik oldal felé billen a mérleg konfliktusban. Egy lehetséges értelmezés szerint egy nézeteltérésnél először azt dönti el a gyors belső mérlegelés, hogy kimondod-e az igényedet. Ha igen, kijelölt helyet teremtesz neki; ha nem, a figyelmed a másikra, a helyzet kikerülésére vagy a megnyugtatására megy. Mindkét irány lehet ésszerű: a baj akkor kezdődik, ha az egyik mód minden helyzetben ugyanazt a választ adja.
 
-[kutatás] Amikor 45 gyermekgyógyász-rezidenst hat hónap különbséggel kétszer felmértek, a legjellemzőbb módjuk fele esetben megváltozott, de a váltás jórészt a kevésbé érvényesítő módok között történt (elkerülés és alkalmazkodás); a tágabb eloszlás alig mozdult (Kulesa és mtsai, 2023).
+[kutatás] A szakirodalom, amelyre itt támaszkodunk, szinte kizárólag egészségügyi környezetből származik (rezidensek, ápolók, orvostanhallgatók), ezért általános lakossági olvasóra csak óvatosan vonatkoztatható. Amikor 45 gyermekgyógyász-rezidenst hat hónap különbséggel kétszer felmértek, a legjellemzőbb módjuk a résztvevők felénél megváltozott, de a váltás jórészt két kevéssé érvényesítő mód között történt (például elkerülésről alkalmazkodásra); a módok eloszlása összességében alig mozdult, csak a kompromisszum használata csökkent érdemben (Kulesa és mtsai, 2023).
 
 [magyarázat] Ez a 45 főre szóló, hivatalos eszközzel készült felmérés azt mutatja, hogy az alacsony önérvényesítés kétféle módon is megjelenhet. Az index viszont nem tudja megkülönböztetni a kettőt.
 
@@ -48,15 +48,15 @@ Az index jellemzően abban mozdul, hogy melyik oldal felé billen a mérleg konf
 
 [modell] Az önérvényesítés alakulhat a tapasztalatból: aki azt tanulta, hogy a kimondott igénynek következménye van (dorgálás, hidegség, elutasítás), óvatosabban lép; aki azt, hogy meghallgatják, könnyebben szól. Alakíthatja a szerep is: egy családban vagy munkahelyen a határozottságot lehet erényként, de szemtelenségként is értékelni. A környezet hierarchiája szintén számít: ahol a beosztott ellentmondása kockázatos, ott az alacsony index józan alkalmazkodás.
 
-[magyarázat] A temperamentum, a kulturális minta, a nemhez vagy korhoz kötött elvárások és az aktuális fáradtság szintén hozzájárulhatnak. A kérdőív nem tudja megmondani, nálad melyik útvonal számít.
+[magyarázat] A temperamentum, a kulturális minta, a nemhez vagy korhoz kötött elvárások és az aktuális fáradtság szintén hozzájárulhatnak. Hierarchikus kultúrákban, munkahelyeken az alacsony index sokszor észszerű alkalmazkodás, nem gyengeség. A kérdőív nem tudja megmondani, nálad melyik útvonal számít.
 
-[kutatás] Egy tunéziai felmérésben (125 elsőéves orvostanhallgató) az asszertivitás-pontszámok eltérésének nagyjából egyharmadát négy tényező összessége fedte le: az önértékelés, az egyértelmű üzenetküldés, a szorongás-depresszió és a nem (Ben Cherifa és mtsai, 2022).
+[kutatás] Egy tunéziai felmérésben (125 elsőéves orvostanhallgató, Rathus-féle asszertivitás-skála) az asszertivitás-pontszámok eltérésének nagyjából 31 százalékát négy tényező együtt magyarázta: az önértékelés, az egyértelmű üzenetküldés, a szorongás vagy depresszió és a férfi nem (Ben Cherifa és mtsai, 2022).
 
-[magyarázat] Egy időpontban, egy csoportban mért adat: irányt nem mutat, és más környezetben eltérhet.
+[magyarázat] Fontos: az asszertivitás általános viselkedés, nem azonos az itteni indexszel, amely a konfliktusmódok átlagának különbsége, és az eredmény nem vihető át rá. A kapcsolat rokon, de nem azonos konstruktum; ez egy időpontban, egy csoportban mért adat, irányt nem mutat, és más környezetben eltérhet.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A magas indexnél a hatékonyság és az autonómia szükséglete áll előtérben, mellette sokszor a kapcsolat féltése. Az alacsonynál éppen az elfogadás kerül előtérbe, és a saját igény háttérbe. A belső vita: „ha kiállok, megsérül a kapcsolat” és „ha nem állok ki, megsérülök én”.
+[modell] A magas indexnél a hatékonyság és az autonómia szükséglete állhat előtérben, mellette sokszor a kapcsolat féltése. Az alacsonynál éppen az elfogadás kerül előtérbe, és a saját igény háttérbe. A belső vita: „ha kiállok, megsérül a kapcsolat” és „ha nem állok ki, megsérülök én”.
 
 ## Tipikus automatikus gondolatok
 
@@ -72,11 +72,11 @@ Az önérvényesítés a tétnél, az időnyomásnál, a hatalmi különbségné
 
 ## Életterületek
 
-**Párkapcsolat.** A nagy különbség az indexben a két ember között feszültséget teremthet: az egyik mindig kezdeményez, a másik mindig utánamegy. **Család.** A felnőtt gyerekkel és az idős szülővel is új egyensúlyt kell keresni. **Munka.** A tárgyalás, a bértárgyalás és a „nem” kimondása itt a legvilágosabb próba. **Barátság.** Itt az érvényesítés kevésbé feltűnő, de a hosszú távú kapcsolat minőségét hatja át.
+**Párkapcsolat.** A nagy különbség az indexben a két ember között feszültséget teremthet: az egyik mindig kezdeményez, a másik mindig utánamegy. **Család.** A felnőtt gyerekkel és az idős szülővel is új egyensúlyt kell keresni. **Munka.** A tárgyalás, a bértárgyalás és a „nem” kimondása itt a legvilágosabb próba. Hatalmi különbségnél (főnök, ügyfél) a mérleg máshová billenhet, mint a barátok között. **Barátság.** Itt az érvényesítés kevésbé feltűnő, de hosszú távon a kapcsolat minőségére is hat.
 
 ## Erősségek és vakfoltok
 
-*Erősség (magas index):* a kezdeményezőkészség, a gyors döntés, az egyértelműség. *Vakfolt:* a másik hangját nem hallod meg, ha a szavadat már kimondtad. *Erősség (alacsony index):* az empátia és a gyors békítés. *Vakfolt:* a környezet nem ismeri meg a valódi igényeidet.
+*Erősség (magas index):* a kezdeményezőkészség, a gyors döntés, az egyértelműség. *Vakfolt:* a másik hangját nem hallod meg, ha a szavadat már kimondtad. *Erősség (alacsony index):* a figyelem a másikra és a feszültség csökkentése. *Vakfolt:* a környezet nem ismeri meg a valódi igényeidet.
 
 ## Megkülönböztetés
 
@@ -90,41 +90,41 @@ A −1 és +1 vágópont helyi megállapodás, publikált küszöb nincs mögöt
 
 **Közepes (−1 és +1 között).** A módok nagyjából kiegyenlítik egymást, vagy mindegyiket hasonlóan használod. A pontos kép a módok külön értékében látszik.
 
-**Magas (+1 felett).** A határozottabb módok dominálnak. Ez erő, ha mellette marad a másik meghallgatása, és kérdés, ha mások már hallgatnak.
+**Magas (+1 felett).** A határozottabb módok dominálnak. Ez erő, ha mellette marad a másik meghallgatása, és kérdés, ha mások már hallgatnak. Hierarchikus környezetben a magas index kockázatosabb, az alacsony pedig gyakran észszerű; a szám önmagában ezt nem dönti el.
 
 ## Esetek
 
 A három szereplő kitalált; egy-egy lehetséges arcát mutatják az indexnek.
 
-### Bence, 41 éves, értékesítési vezető
+### Bianka, 41 éves, értékesítési vezető
 
-Bence indexe magas, a csapatában viszont az ötletek ritkán jönnek.
+Bianka indexe magas, a csapatában viszont az ötletek ritkán jönnek.
 
 > „Miért nem szóltál a megbeszélésen?”
 > „Mert tudtam, hogy úgyis lerendezed.”
 > „Nem akartam lerendezni, csak a véleményed hiányzik.”
 
-[példa] Bence a következő értekezleten az első öt percben csak kérdez. A válaszok meglepően hasznosak.
+[példa] Bianka a következő értekezleten az első öt percben csak kérdez. A válaszok meglepően hasznosak.
 
-### Eszter, 27 éves, fejlesztő
+### Ede, 27 éves, fejlesztő
 
-Eszter indexe alacsony. A kódellenőrzéseken sosem jelzi, ha nem ért egyet.
+Ede indexe alacsony. A kódellenőrzéseken sosem jelzi, ha nem ért egyet.
 
 > „Rendben van ez így?”
 > „Igen, persze.”
 > „Tényleg? Mert látom a szemedből, hogy nem.”
 
-[példa] Eszter megtanul egy mondatot: „Ezt én másképp látom, megmutatom, hogyan.” A megbeszélés hosszabb lesz, a kód jobb.
+[példa] Ede megtanul egy mondatot: „Ezt én másképp látom, megmutatom, hogyan.” A megbeszélés hosszabb lesz, a kód jobb.
 
 ### Gabriella, 60 éves, gyógyszerész
 
-Gabriella indexe nulla körüli, mégsem „kiegyensúlyozott”: a négy módban mindegyiknél magasat ad, mert mindenhol aktív.
+Gabriella indexe nulla körüli, mégsem „kiegyensúlyozott”: a négy módnál mindegyiknél magasat ad, mert mindenhol aktívnak érzi magát.
 
 > „Te mindent csinálsz, de mit akarsz valójában?”
 > „Nem tudom. Mindig a helyzet dönt.”
 > „Talán hiányzik egy saját kiindulópont.”
 
-[példa] A nulla index mögött sokszor nem nyugalom, hanem kapkodás van. Gabriella a hét elején leír egyetlen elvet, amelyhez tartja magát.
+[példa] A nulla index mögött lehet nyugalom, de válaszstílus is (például mindenre „igen”-t jelölés, ez a skála ismert mérési korlátja). Gabriella a hét elején leír egyetlen elvet, amelyhez tartja magát.
 
 [kérdés] Melyik helyzetben hiányzik most az, hogy kimondd, mit szeretnél?
 
@@ -136,11 +136,11 @@ Gabriella indexe nulla körüli, mégsem „kiegyensúlyozott”: a négy módba
 
 ## Gyakorlatok
 
-Ha valamelyik gyakorlat erős félelmet vagy haragot ébreszt, szakítsd meg, és keress valakit, akivel megbeszélheted.
+Ha valamelyik gyakorlat erős félelmet vagy haragot ébreszt, szakítsd meg, és keress valakit, akivel megbeszélheted. Fontos: ha a másik fél bántalmazó, fenyegető vagy megfélemlít, az önérvényesítés gyakorlása nem biztonságos stratégia, és a határozottabbá válás ronthat a helyzeten; ilyenkor előbb a biztonságod számít, és ne ezekkel a gyakorlatokkal kezdj (lásd a lenti szakaszt).
 
 ### 1. Egy mondat
 
-*Cél:* az igény kimondása. *Idő:* három nap. Naponta egyszer mondd ki egy kis igényedet nyíltan.
+*Cél:* az igény kimondása. *Idő:* három nap. Naponta egyszer mondd ki egy kis igényedet nyíltan, kicsi tétnél (például: „Inkább a másik éttermet választanám.”, „A hangosabb csatorna helyett a halkabbat kérném.”, „Ma nem kérek kávét.”).
 
 ### 2. Két fél figyelem
 
@@ -160,6 +160,6 @@ Ha a határozottság hiánya miatt rendszeresen kihasználnak, bántanak vagy me
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Csak olyan művekre támaszkodom, amelyek absztraktját ténylegesen elolvastam: a módváltáshoz Kulesa és mtsai (2023), a szakmák közti különbséghez Delak és Širok (2022), az asszertivitás tanulható összetevőihez Chen és mtsai (2023), az asszertivitás összefüggéseihez Ben Cherifa és mtsai (2022), a kényszerválasztós formátumhoz Brown és Maydeu-Olivares (2013). A Chen-féle metaanalízis ápolók hibák jelzésére irányuló tréningjét vizsgálta (11 vizsgálat, 1299 résztvevő), és a tréningcsoportban a megszólalási viselkedés javult.
+[kutatás] A fejezet forrásai: a módváltáshoz Kulesa és mtsai (2023), a szakmák közti különbséghez Delak és Širok (2022), az asszertivitás tanulható összetevőihez Chen és mtsai (2023), az asszertivitás összefüggéseihez Ben Cherifa és mtsai (2022), a kényszerválasztós formátumhoz Brown és Maydeu-Olivares (2013). A Chen-féle metaanalízis ápolók hibák jelzésére irányuló tréningjét vizsgálta (11 vizsgálat 1299 résztvevővel, ebből 9 vizsgálat 804 résztvevővel került a metaanalízisbe), és a tréningcsoportban a megszólalási viselkedés javult; ez ápolókról, hibák jelzéséről szól, nem azonos az indexszel.
 
 Az index egyetlen képlet eredménye, kérdőívtétel nincs mögötte. A tételek helyi, nem validált magyar szövegek, a vágópontok saját megállapodások, szakember a fejezetet nem lektorálta. Diagnózisnak ne tekintsd.

@@ -71,7 +71,7 @@ makeTest({
 makeTest({
   id:'ius12',key:'ius12-responses-v1',name:'Bizonytalanságtűrés (IUS-12)',c1:'#0ea5a4',c2:'#6366f1',
   tab:'Bizonytalanság',tabSub:'IUS-12 · 12 item',scale:CHAR5,
-  header:{status:'valid',statusText:'Az eredeti skála validált · Carleton, Norton & Asmundson (2007) · a helyi fordítás nem validált; létezik publikált magyar validált változat (Bakos és mtsai, 2024), amelyet nem másoltunk át',
+  header:{status:'valid',statusText:'Az eredeti skála validált · Carleton, Norton & Asmundson (2007) · a helyi fordítás nem validált; létezik publikált magyar változat (Bakos és Koós, 2024): a feltáró elemzés két tényezőt adott, a megerősítő elemzés viszont nem igazolta a kéttényezős szerkezetet, ezért további megerősítés kell; a közleményt nem másoltuk át',
     eyebrow:'Intolerance of Uncertainty Scale, rövid változat · Carleton, Norton & Asmundson',
     title:'Hogyan viseled a <em style="color:#0ea5a4">bizonytalanságot</em>',
     lead:'Az IUS-12 azt méri, mennyire nehéz számodra a nem tudás: a váratlan, a kiszámíthatatlan, a nyitott kimenetű helyzetek. Két oldala van: az előre aggódó (prospektív) és a cselekvést gátló (inhibitoros) szorongás.',

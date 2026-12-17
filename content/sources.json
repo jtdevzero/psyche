@@ -586,7 +586,13 @@
    "label": "Hagger és mtsai · Ego depletion and the strength model of self-control: a meta-analysis",
    "type": "Metaanalízis",
    "ref": "20565167",
-   "year": 2010
+   "year": 2010,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "83 vizsgálat; szignifikáns hatás; a szerzők a motiváció és a fáradtság mint alternatív magyarázat támogatását jelzik: az absztrakt szerint."
+   }
   },
   "hagger2016": {
    "label": "Hagger és mtsai · A Multilab Preregistered Replication of the Ego-Depletion Effect",
@@ -599,6 +605,12 @@
     "pmid": "27474142",
     "doi": "10.1177/1745691616652873",
     "journal": "Perspect Psychol Sci"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "23 labor, N = 2141, d = 0,04, 95% CI [−0,07; 0,15]: az absztrakt szerint."
    }
   },
   "li2019": {
@@ -3708,7 +3720,13 @@
    "label": "Kulesa és mtsai · Evolution of conflict management style during first year of paediatric residency",
    "type": "Követéses vizsgálat (57, majd 45 rezidens)",
    "ref": "37491144",
-   "year": 2023
+   "year": 2023,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "57, majd 45 rezidens; a domináns mód a felénél változott, két kevéssé határozott mód között; csak a kompromisszum csökkent: az absztrakt szerint."
+   }
   },
   "gelfand2002": {
    "label": "Gelfand és mtsai · Culture and egocentric perceptions of fairness in conflict and negotiation",
@@ -3720,7 +3738,13 @@
    "label": "Delak és Širok · Physician-nurse conflict resolution styles in primary health care",
    "type": "Keresztmetszeti felmérés (173 ápoló, 125 orvos)",
    "ref": "34907657",
-   "year": 2022
+   "year": 2022,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "173 ápoló, 125 orvos; az ápolóknál az elkerülés, az orvosoknál a kompromisszum volt a domináns: az absztrakt szerint."
+   }
   },
   "brown2013": {
    "label": "Brown és Maydeu-Olivares · How IRT can solve problems of ipsative data in forced-choice questionnaires",
@@ -3732,13 +3756,25 @@
    "label": "Chen és mtsai · Assertive communication training for nurses to speak up in cases of medical errors: A systematic review and meta-analysis",
    "type": "Szisztematikus áttekintés és metaanalízis (11 vizsgálat)",
    "ref": "37121073",
-   "year": 2023
+   "year": 2023,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "11 vizsgálat 1299 fővel, 9 vizsgálat 804 fővel a metaanalízisben; a megszólalási viselkedés javult: az absztrakt szerint."
+   }
   },
   "bencherifa2022": {
    "label": "Ben Cherifa és mtsai · Predictors of assertive behaviors among a sample of first-year Tunisian medical students",
    "type": "Keresztmetszeti felmérés (125 hallgató)",
    "ref": "35775812",
-   "year": 2022
+   "year": 2022,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "125 elsőéves tunéziai orvostanhallgató; négy tényező 31%-ot magyarázott (önértékelés, üzenetküldés, szorongás/depresszió, férfi nem): az absztrakt szerint."
+   }
   },
   "emran2020": {
    "label": "Emran és mtsai · 'Silencing the self' and women's mental health problems: A narrative review",
@@ -4146,7 +4182,13 @@
    "label": "Tangney és mtsai · High self-control predicts good adjustment, less pathology, better grades, and interpersonal success",
    "type": "Empirikus vizsgálat (2 vizsgálat)",
    "ref": "15016066",
-   "year": 2004
+   "year": 2004,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "Két vizsgálat; jobb átlag, alkalmazkodás, kevesebb falás és alkoholprobléma, jobb kapcsolatok; a túlkontroll hátránya nem mutatkozott: az absztrakt szerint."
+   }
   },
   "watts2018": {
    "label": "Watts és mtsai · Revisiting the Marshmallow Test: A Conceptual Replication Investigating Links Between Early Delay of Gratification and Later Outcomes",
@@ -4254,7 +4296,13 @@
    "label": "Gottman és Levenson · Marital processes predictive of later dissolution: behavior, physiology, and health",
    "type": "Követéses vizsgálat (73 házaspár)",
    "ref": "1403613",
-   "year": 1992
+   "year": 1992,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "73 pár; szabályozott és szabályozatlan csoportok; a szabályozatlanoknál több negatív érzelem és nagyobb védekezés: az absztrakt szerint."
+   }
   },
   "levenson1983": {
    "label": "Levenson és Gottman · Marital interaction: physiological linkage and affective exchange",
@@ -4314,19 +4362,37 @@
    "label": "Sommer és mtsai · The Relation Between Contempt, Anger, and Intimate Partner Violence: A Dyadic Approach",
    "type": "Páros (dyadikus) vizsgálat",
    "ref": "27543300",
-   "year": 2019
+   "year": 2019,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "A megvetés a saját és a társ fizikai bántalmazó viselkedésével, a harag csak a sajátjával függött össze: az absztrakt szerint."
+   }
   },
   "hashemi2025": {
    "label": "Hashemi és mtsai · Understanding Marital Conflict: A Network Analysis of Gottman's Four Horsemen and Attitude Toward the past and Demographic Variables in Iranian Couples",
    "type": "Hálózatelemzés (780 iráni pár)",
    "ref": "41255247",
-   "year": 2025
+   "year": 2025,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "780 iráni pár; a megvetés a legnagyobb erősség és közöttiség, a védekezés a legnagyobb várható befolyás: az absztrakt szerint."
+   }
   },
   "gottman2018": {
    "label": "Gottman és Tabares · The Effects of Briefly Interrupting Marital Conflict",
    "type": "Randomizált vizsgálat (94 pár)",
    "ref": "28656613",
-   "year": 2018
+   "year": 2018,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "94 pár, randomizált; dicséret és kritika beavatkozás; főhatás nincs, az értelmezés számít: az absztrakt szerint."
+   }
   },
   "schwartz2012": {
    "label": "Schwartz és mtsai · Refining the theory of basic individual values",
@@ -4338,13 +4404,25 @@
    "label": "Bardi és Schwartz · Values and behavior: strength and structure of relations",
    "type": "Három empirikus vizsgálat",
    "ref": "15189583",
-   "year": 2003
+   "year": 2003,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "A hedonizmus mérsékelten kapcsolódik az őt kifejező viselkedésekhez: az absztrakt szerint."
+   }
   },
   "parksleduc2015": {
    "label": "Parks-Leduc és mtsai · Personality traits and personal values: a meta-analysis",
    "type": "Metaanalízis (60 vizsgálat)",
    "ref": "24963077",
-   "year": 2015
+   "year": 2015,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "60 vizsgálat; a kapcsolatok nem általában nagyok; az egyéni skálahasználat korrekciója javasolt: az absztrakt szerint."
+   }
   },
   "sagiv2022": {
    "label": "Sagiv és Schwartz · Personal Values Across Cultures",
@@ -4356,13 +4434,25 @@
    "label": "Lee és mtsai · Testing and Extending Schwartz Refined Value Theory Using a Best-Worst Scaling Approach",
    "type": "Mérőeszköz-vizsgálat (3 vizsgálat)",
    "ref": "30740999",
-   "year": 2019
+   "year": 2019,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "Három vizsgálat (N = 784, 439, 383), legjobb–legrosszabb skálázás (kényszerválasztásos módszer): az absztrakt szerint."
+   }
   },
   "vecchione2022": {
    "label": "Vecchione és Schwartz · Personal values and academic achievement",
    "type": "Két vizsgálat (olasz középiskolások)",
    "ref": "35037246",
-   "year": 2022
+   "year": 2022,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "Két vizsgálat (n=234 és n=215); a hedonizmus és a stimuláció negatívan függött össze az osztályzatokkal: az absztrakt szerint."
+   }
   },
   "bardi2009": {
    "label": "Bardi és mtsai · The structure of intraindividual value change",
@@ -4464,13 +4554,25 @@
    "label": "Spector és mtsai · The sexual desire inventory: development, factor structure, and evidence of reliability",
    "type": "Mérőeszköz-fejlesztés (több minta, egyetemisták)",
    "ref": "8880651",
-   "year": 1996
+   "year": 1996,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "Alfa: 0,86 (partneri), 0,96 (egyedüli); 249 nő, 131 férfi; a feltáró megoldások egyike sem illeszkedett jól: az absztrakt szerint."
+   }
   },
   "moyano2017": {
    "label": "Moyano és mtsai · Sexual Desire Inventory: Two or Three Dimensions?",
    "type": "Faktoranalitikus vizsgálat (3417 és 677 fő, spanyol minták)",
    "ref": "26756821",
-   "year": 2017
+   "year": 2017,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "3417 és 677 fős spanyol minta; három tényező; nemi különbség csak a vonzó személy iránti partneri vágynál (férfiak magasabb): az absztrakt szerint."
+   }
   },
   "callea2021": {
    "label": "Callea és Rossi · Italian Validation of the Sexual Desire Inventory (SDI-2): Psychometric Properties and Factorial Structure",
@@ -4482,7 +4584,13 @@
    "label": "Davies és mtsai · Sexual desire discrepancies: effects on sexual and relationship satisfaction in heterosexual dating couples",
    "type": "Páros vizsgálat (72 pár)",
    "ref": "10650441",
-   "year": 1999
+   "year": 1999,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "72 randevúzó heteroszexuális pár; a szexuális elégedettség közvetítette a vágykülönbség és a kapcsolati alkalmazkodás kapcsolatát mindkét nemnél: az absztrakt szerint."
+   }
   },
   "andersen1999": {
    "label": "Andersen és mtsai · Men's sexual self-schema",
@@ -5040,25 +5148,49 @@
    "label": "Zavecz és mtsai · The psychometric properties of the Hungarian version of the Morningness-Eveningness Questionnaire (MEQ-H): the separate factors of Morning Freshness and Circadian Rhythmicity",
    "type": "Mérőeszköz-vizsgálat (840 fő)",
    "ref": "26471034",
-   "year": 2015
+   "year": 2015,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "840 egészséges fő; két tényező; 13 tételes változat észszerű: az absztrakt szerint."
+   }
   },
   "wittmann2006": {
    "label": "Wittmann és mtsai · Social jetlag: misalignment of biological and social time",
    "type": "Keresztmetszeti vizsgálat (501 fő)",
    "ref": "16687322",
-   "year": 2006
+   "year": 2006,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "501 önkéntes; a legszembetűnőbb a kronotípus–dohányzás összefüggés; a szerzők a társas jetlagnek tulajdonítják: az absztrakt szerint."
+   }
   },
   "henderson2019": {
    "label": "Henderson és mtsai · Associations between social jetlag and mental health in young people: A systematic review",
    "type": "Szisztematikus áttekintés (7 vizsgálat)",
    "ref": "31387413",
-   "year": 2019
+   "year": 2019,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "7 vizsgálat; az eredmények ellentmondásosak, depresszióval (klinikai és szezonális) összefüggések, női résztvevők és magas szélességi fokú régiók: az absztrakt szerint."
+   }
   },
   "jones2016": {
    "label": "Jones és mtsai · Genome-Wide Association Analyses in 128,266 Individuals Identifies New Morningness and Sleep Duration Loci",
    "type": "Genomszintű asszociációs vizsgálat (128 266 fő)",
    "ref": "27494321",
-   "year": 2016
+   "year": 2016,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "128 266 fő (UK Biobank), 16 kronotípus-variáns, egyetlen önbevalló kérdés: az absztrakt szerint."
+   }
   },
   "adan2012": {
    "label": "Adan és mtsai · Circadian typology: a comprehensive review",
@@ -5844,7 +5976,13 @@
    "label": "Carleton és mtsai · Increasingly certain about uncertainty: Intolerance of uncertainty across anxiety and depression",
    "type": "Pszichometriai vizsgálat (klinikai és közösségi minták)",
    "ref": "22366534",
-   "year": 2012
+   "year": 2012,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "Klinikai (n=376), egyetemista (n=428), közösségi (n=571) minta; a diagnózisos csoportok jóval magasabb IUS-12 pontot adtak; a kéttényezős modell támogatott: az absztrakt szerint."
+   }
   },
   "carleton2016": {
    "label": "Carleton · Into the unknown: A review and synthesis of contemporary models involving uncertainty",
@@ -5856,13 +5994,25 @@
    "label": "McEvoy és Mahoney · To be sure, to be sure: intolerance of uncertainty mediates symptoms of various anxiety disorders and depression",
    "type": "Mediációs vizsgálat (328 fő)",
    "ref": "22697442",
-   "year": 2012
+   "year": 2012,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "328 fő, kezelést kereső minta; az inhibitoros IU a szociális szorongás, pánik/agorafóbia és depresszió, a prospektív az aggódás és a kényszer közvetítője: az absztrakt szerint."
+   }
   },
   "bakos2024": {
    "label": "Bakos és Koós · Psychometric properties of the Hungarian version of the Intolerance of Uncertainty Scale - Short Version (IUS-12)",
    "type": "Magyar pszichometriai vizsgálat (IUS-12)",
    "ref": "38603549",
-   "year": 2024
+   "year": 2024,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "N = 1747 nem klinikai minta; az EFA két tényezőt adott, a CFA nem igazolta; további megerősítés kell: az absztrakt szerint."
+   }
   },
   "feng2022": {
    "label": "Feng és mtsai · The relations between different components of intolerance of uncertainty and symptoms of depression during the COVID-19 pandemic: A network analysis",

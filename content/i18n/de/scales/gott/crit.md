@@ -7,9 +7,9 @@ title: Kritik im Streit (Gottman-Beziehungslandkarte)
 
 [példa] Du kommst nach Hause, und das Frühstücksgeschirr steht noch in der Spüle. „Du hast es schon wieder nicht weggeräumt“ könnte noch als Beschwerde durchgehen. „Du merkst nie, was zu tun ist, so bist du eben“ dagegen ist schon ein Urteil über die Person, und darauf kann der andere meist nur mit Verteidigung oder Schweigen antworten.
 
-[modell] Drei Aussagen fragen, wie sehr du deine Beschwerden auf die Persönlichkeit deines Partners oder deiner Partnerin beziehst statt auf ein konkretes Verhalten, ob du das Gefühl hast, dass mit ihm oder ihr grundsätzlich etwas nicht stimmt, und ob deine Beschwerden wie Vorwürfe klingen. Der Durchschnitt liegt zwischen 1 und 5; bei dieser Skala bedeutet ein höherer Wert ein höheres Risiko, die Richtung ist also entgegengesetzt zu den beiden vorherigen.
+[modell] Drei Aussagen fragen, wie sehr du deine Beschwerden auf die Persönlichkeit deines Partners statt auf ein konkretes Verhalten richtest, ob du das Gefühl hast, mit ihm stimme grundsätzlich etwas nicht, und ob deine Beschwerden wie Vorwürfe klingen. Der Durchschnitt liegt zwischen 1 und 5; bei dieser Skala bedeutet ein höherer Wert ein größeres Risiko, anders als bei den „Grundlagen“-Skalen.
 
-[magyarázat] Nicht die Beschwerde ist das Problem: Sie gehört ganz natürlich zu jeder Beziehung. Bei der Kritik wird aus der Beschwerde ein Angriff auf die Person.
+[magyarázat] Nicht die Beschwerde ist das Problem: Sie gehört ganz natürlich zu jeder Beziehung. Bei der Kritik wird aus der Beschwerde ein Angriff auf die Person. Diesen Unterschied wollen die drei Aussagen zusammen sichtbar machen.
 
 [kérdés] Was wolltest du erreichen, als du zuletzt zu jemandem gesagt hast: „Du immer“?
 
@@ -17,25 +17,25 @@ title: Kritik im Streit (Gottman-Beziehungslandkarte)
 
 Drei Aussagen, eine Antwortskala von 1 bis 5, keine umgepolten Items. Die erste fragt, ob du im Streit eher die Persönlichkeit deines Partners oder deiner Partnerin verantwortlich machst („immer“, „nie“) oder ein konkretes Verhalten. Die zweite geht darum, ob du oft das Gefühl hast, dass mit deinem Gegenüber grundsätzlich etwas nicht stimmt. Die dritte fragt, ob deine Beschwerden als Vorwurf ausgesprochen werden. Der Durchschnitt der drei Antworten ergibt das Ergebnis.
 
-Die Antworten sind deine Angaben über dich selbst, und die Grenze zwischen berechtigter Beschwerde und Kritik lässt sich schwer ziehen. Die Skala misst nicht, wie recht du mit deiner Beschwerde hast, und auch nicht, was dein Gegenüber aus deinem Tonfall heraushört. Es handelt sich nicht um Gottmans urheberrechtlich geschützten Originalfragebogen: Dies ist eine vor Ort verfasste, kurze Fassung, die den Elementen des Modells folgt; eine ungarische Validierung habe ich nicht gefunden.
+Die Antworten gibst du über dich selbst, und die Grenze zwischen berechtigter Beschwerde und Kritik ist schwer zu ziehen. Sie misst nicht, wie recht du in der Beschwerde hast, und auch nicht, was dein Partner aus deinem Tonfall heraushört. Es handelt sich nicht um Gottmans urheberrechtlich geschützten Original-Fragebogen: Es ist eine vor Ort geschriebene Kurzfassung, die den Elementen des Modells folgt; eine ungarische Validierung ist uns nicht bekannt.
 
 ## Wie es wirkt {d}
 
-[modell] In Gottmans Abfolge ist die Kritik der erste der „vier apokalyptischen Reiter“: Die Beschwerde kippt in eine Beurteilung des Charakters des anderen. Dann hört der Zuhörer nicht die Bitte, sondern den Angriff, verteidigt sich deshalb, schlägt zurück oder zieht sich zurück, und die erbetene Veränderung bleibt aus.
+[modell] In der Gottman-Reihe ist Kritik der erste der „vier apokalyptischen Reiter“ (die anderen drei sind Verachtung, Abwehr und Mauern; die Kapitel gott.cont, gott.def und gott.stone behandeln sie): Die Beschwerde schlägt in eine Beurteilung des Charakters des anderen um. Der Zuhörer hört dann nicht die Bitte, sondern den Angriff, verteidigt sich deshalb, schlägt zurück oder zieht sich zurück, und die erbetene Veränderung bleibt aus.
 
-[kutatás] Carrère und Gottman kodierten fünfzehnminütige Konfliktgespräche von 124 frisch verheirateten Paaren, und schon die ersten drei Minuten des Gesprächs zeigten eine Scheidung innerhalb von sechs Jahren an: Die Stimmung zu Beginn zählt viel. In einer früheren Untersuchung, die 73 Paare begleitete, fanden Gottman und Levenson bei den unregulierten Paaren mehr negative Gefühle und mehr Abwehr. Hashemi und Kollegen führten anhand von Fragebogendaten von 780 iranischen Paaren eine Netzwerkanalyse der vier Reiter durch, in der sich die Verachtung als das zentralste Element erwies.
+[kutatás] Carrère und Gottman kodierten fünfzehnminütige Konfliktgespräche von 124 frisch verheirateten Paaren, und die ersten drei Minuten des Gesprächs deuteten innerhalb von sechs Jahren auf eine Scheidung hin: Der Ton des Beginns zählt viel. In einer früheren Studie von Gottman und Levenson, die 73 Paare begleitete, äußerten die nicht regulierten Paare (bei denen das Gleichgewicht von negativen und positiven Äußerungen gestört war) mehr negative Gefühle und waren abwehrender als die regulierten Paare. Hashemi und Kollegen führten anhand von Fragebogendaten von 780 iranischen Paaren eine Netzwerkanalyse der vier Reiter durch, in der Verachtung die größte Stärke und Betweenness zeigte und Abwehr den größten erwarteten Einfluss.
 
-[magyarázat] Keine dieser Arbeiten sagt, dass ein einziger kritischer Satz die Beziehung zerstört. Untersucht wurden dauerhafte Muster von Paaren, nicht ein einzelner Streit und nicht ein einzelner Mensch.
+[kutatás] Gottman und Tabares erprobten randomisiert mit 94 Paaren zwei kurze Interventionen während eines Konflikts: In der einen machten sich die Partner Komplimente (mehr Positivität), in der anderen kritisierten sie einander (mehr Negativität). Auf die Gefühlslage des Gesprächs gab es zwischen den beiden Interventionen und der Kontrollgruppe keinen Haupteffekt; entscheidend war, wie die Paare die Aufgabe deuteten.
+
+[magyarázat] Nichts davon sagt, dass ein einzelner kritischer Satz eine Beziehung zerstört. Untersucht wurden dauerhafte Muster von Paaren, nicht ein einzelner Streit und nicht eine einzelne Person.
 
 ## Woher es kommen kann {d}
 
-Was hinter einem kritischen Ton steckt, lässt sich der Zahl nicht entnehmen. Ich zeige vier denkbare Richtungen, die sich auch vermischen können.
+Was hinter einem kritischen Ton steckt, lässt sich der Zahl nicht entnehmen. Wir zeigen vier denkbare Richtungen, die sich auch vermischen können.
 
 [modell] Eine ist der erlernte Ton: Wenn zu Hause Beschwerden als Bewertungen geäußert wurden, sprichst du vielleicht leicht selbst so. Eine andere ist das unerfüllte Bedürfnis: Wenn eine Bitte nicht erlaubt schien, bricht der Ärger als Vorwurf hervor. Die dritte ist der innere Maßstab: Wer streng zu sich selbst ist, kann es auch gegenüber dem anderen sein (darum geht es bei smi.punitive und smi.demanding). Die vierte ist der angestaute Groll: Viele unausgesprochene Beschwerden entladen sich schließlich in einem Satz.
 
-[kutatás] Gottman und Tabares testeten mit 94 Paaren zwei kurze Interventionen, Lob und Kritik, und fanden keinen Haupteffekt; entscheidend war, wie die Paare die Intervention deuteten.
-
-[magyarázat] Deshalb lohnt es sich nicht, Kritik ausschließlich als „schlechte Gewohnheit“ zu betrachten: Im Hintergrund können auch Mangel, Erschöpfung oder Angst stehen.
+[magyarázat] Deshalb lohnt es sich nicht, Kritik nur von der Seite einer „schlechten Gewohnheit“ zu sehen: Im Hintergrund können auch Mangel, Erschöpfung oder Angst stehen. (Das ist die eigene Deutung dieser Skala, kein Forschungsergebnis.)
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -65,7 +65,7 @@ Kritik kann durch Müdigkeit, Hunger, finanziellen Stress, ein wiederkehrendes T
 
 **Arbeit.** Auch bei Rückmeldungen von Vorgesetzten ist es genauso wichtig, Person und Leistung zu trennen.
 
-**Dir selbst gegenüber.** Wer andere auf der Ebene der Persönlichkeit kritisiert, spricht oft auch mit sich selbst so.
+**Mit dir selbst.** Es kann sein, dass jemand, der andere aus der Persönlichkeit heraus kritisiert, auch mit sich selbst so spricht; dazu kann die Skala smi.punitive mehr sagen, hier ist es unsere eigene Deutung, keine Forschungsaussage.
 
 ## Stärken und blinde Flecken
 
@@ -79,7 +79,7 @@ Kritik kann durch Müdigkeit, Hunger, finanziellen Stress, ein wiederkehrendes T
 
 ## Abgrenzungen
 
-**Beschwerde und Kritik.** Die eine zielt auf eine Handlung, die andere auf die Person; die Grenze verschwimmt manchmal.
+**Beschwerde und Kritik.** Das eine zeigt auf eine Handlung, das andere auf die Person; die Grenze verschwimmt manchmal. Beispiele: „Das Geschirr steht schon den dritten Tag da“ (Beschwerde) und „Du bist faul“ (Kritik); „Du hast das Treffen am Donnerstag verpasst, und das hat mich gekränkt“ (Beschwerde) und „Auf dich kann man sich nie verlassen“ (Kritik). In der Beschwerde steckt, was du dir anders wünschst; bei Kritik kann der andere nichts tun, außer sich zu verteidigen.
 
 **Verachtung (gott.cont).** Kritik greift das Verhalten oder die Person an, Verachtung kommt aus dem Herabblicken.
 
@@ -99,41 +99,41 @@ Die Bereiche hat diese Seite selbst gezogen, es steht keine Literaturquelle dahi
 
 ## Fallbeispiele
 
-Tamás, Lilla und Gergely sind erfundene Figuren; deine Geschichte kann auch anders verlaufen.
+Lilla, Tamás und Gergely sind erfundene Figuren; deine Geschichte kann anders verlaufen. Kritik und Kontrolle können bei Partnern jedes Geschlechts vorkommen.
 
-### Tamás, 36, Bauleiter
+### Lilla, 36, Bauleiterin
 
-Tamás kommt nach Hause, und seine Frau hat sein Werkzeug schon wieder nicht weggeräumt. Er platzt heraus.
+Lilla kommt nach Hause, und ihr Mann hat sein Werkzeug schon wieder nicht weggeräumt. Sie fährt aus der Haut.
 
 > „Du bist der unordentlichste Mensch, den ich kenne.“
 > „Warum musst du das jetzt so sagen?“
 > „Weil es mich auf die Palme bringt.“
 
-Später sagt Tamás: „Nicht die Unordnung ist das Problem, sondern dass ich müde bin und nicht auch noch aufräumen will. Würdest du mir helfen?“
+Später sagt Lilla: „Nicht die Unordnung ist das Problem, sondern dass ich müde bin und nicht auch noch aufräumen will. Würdest du mir helfen?“
 
 [kérdés] Was möchtest du eigentlich, wenn du kritisierst?
 
-### Lilla, 31, Kindergärtnerin
+### Tamás, 31, Kindergärtner
 
-Lilla hat das Gefühl, zu Hause alles allein zu machen. Wochenlang sagt sie nichts, dann explodiert sie eines Abends.
+Tamás hat das Gefühl, zu Hause alles zu machen. Wochenlang sagt er nichts, dann platzt er eines Abends.
 
 > „Du hilfst nie, du lässt mich immer alles allein machen!“
 > „Das stimmt nicht, ich habe diese Woche zweimal gekocht.“
 > „Darum geht es nicht!“
 
-Lilla schreibt ihre konkreten Wünsche auf. Beim nächsten Mal sagt sie: „Ich möchte, dass du am Dienstag das Kind abholst.“
+Tamás notiert sich seine konkreten Bitten. Beim nächsten Mal sagt er: „Ich möchte, dass du am Dienstag das Kind abholst.“
 
 [kérdés] Welche unausgesprochene Bitte steckt hinter deinem Ärger?
 
 ### Gergely, 44, Leiter im Kundenservice
 
-Gergely kontrolliert und kritisiert seine Frau regelmäßig: was sie ausgegeben hat, mit wem sie gesprochen hat. Seine Frau hat schon Angst, nach Hause zu kommen.
+Gergely kontrolliert und kritisiert seine Partnerin oder seinen Partner regelmäßig: was ausgegeben wurde, mit wem gesprochen wurde. Die Partnerin oder der Partner hat schon Angst, nach Hause zu kommen.
 
 > „Warum hast du nicht gesagt, wohin du gehst?“
 > „Ich mag es nicht, dass du mich kontrollierst.“
 > „Ich kontrolliere dich nicht, ich will es nur wissen.“
 
-Hier geht es nicht mehr um den Stil der Kritik, sondern um Kontrolle. Wenn jemand neben dem anderen Angst empfindet, lässt sich das nicht durch Üben in Ordnung bringen, sondern es muss Hilfe gesucht werden.
+Hier geht es nicht mehr um den Stil der Kritik, sondern um Kontrolle. Wenn jemand neben dem anderen Angst empfindet, lässt sich das nicht durch Übung ordnen, sondern es muss Hilfe gesucht werden. Sommer und Kollegen fanden auf Gruppenebene, dass Verachtung sowohl mit dem eigenen als auch mit dem körperlich übergriffigen Verhalten des Partners zusammenhing (Wut nur mit dem eigenen); das ist jedoch ein Zusammenhang, keine Ursache, und sagt nichts über ein einzelnes Paar.
 
 [kérdés] Was würdest du anders machen, wenn dein Gegenüber ohne Angst mit dir reden könnte?
 
@@ -169,7 +169,7 @@ Bevor du ein heikles Thema ansprichst, überleg dir einen Satz, mit dem du sanft
 
 Frag dich vor einer Kritik: Was brauche ich gerade?
 
-*Achtung:* Sei auch dafür nicht selbstkritisch.
+*Pass auf:* geißle dich auch nicht dafür, dass du wütend bist.
 
 ### 4. Wertschätzungs-Tagebuch
 
@@ -181,7 +181,7 @@ Schreib täglich auf, was du an deinem Partner oder deiner Partnerin geschätzt 
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 
-Wenn die Kritik in Demütigung, Drohung, ständige Kontrolle oder Gewalt umschlägt, ist das keine Frage der Kommunikation mehr, sondern eine Sicherheitslage. Wende dich an eine Fachperson oder an einen Menschen, dem du vertraust; die Telefonseelsorge Lelki Elsősegély (116-123, Ungarn) ist erreichbar, und bei unmittelbarer Gefahr ist die 112 zu wählen. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU). Wer bei sich bemerkt, dass er oder sie derjenige ist, der kontrolliert oder verletzt, sollte ebenfalls eine Fachperson suchen und keine Hausübung.
+Wenn die Kritik in Demütigung, Drohung, ständige Kontrolle oder Gewalt umschlägt, ist es keine Kommunikationsfrage mehr, sondern eine Sicherheitslage. Wende dich an eine Fachperson oder eine Vertrauensperson; die Leitung des Lelki Elsősegély (116-123) ist erreichbar, und bei unmittelbarer Gefahr ist die 112 zu wählen. Wenn du Angst vor deinem Partner hast, ist es nicht deine Aufgabe, „besser zu kommunizieren“: Sprich mit einer Vertrauensperson oder einer Fachperson (Hausarzt, Psychologin, Familienberatung), und wenn du in unmittelbarer Gefahr bist, ruf die 112 an; unter 116-123 bekommst du Unterstützung, wenn du mit jemandem sprechen möchtest. Wer bemerkt, dass er selbst kontrolliert oder verletzt, suche ebenfalls eine Fachperson auf, nicht eine Hausübung.
 
 ## Literatur und Grenzen {d}
 

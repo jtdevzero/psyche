@@ -5,7 +5,7 @@ title: Selbstregulation
 
 ## Kurz gefasst {r}
 
-[példa] Montagmorgen um fünf klingelt der Wecker, weil du dich entschieden hast, dass das Laufen in deinen Tag passt. Am Nachmittag aber, im Streit mit einem Kollegen, erhebst du plötzlich die Stimme und bereust es schon auf dem Flur. Derselbe Mensch kann diszipliniert sein und an einem Punkt trotzdem abgetrieben werden.
+[példa] Montagmorgen um fünf klingelt der Wecker, weil du dir vorgenommen hast, dass das Laufen in den Tag passt. Nachmittags im Streit mit einem Kollegen erhebst du plötzlich die Stimme und bereust es schon auf dem Flur. Du kannst diszipliniert sein und trotzdem an einem Punkt abdriften.
 
 [modell] In dieser Einteilung der Charakterstärken gehört die Selbstregulation zum Kreis der Mäßigung und handelt davon, dass du deine Impulse, Wünsche und Gewohnheiten in deine eigene Richtung lenken kannst. Du ordnest drei Aussagen eine Zahl von eins bis fünf zu, zusammengezählt ergibt das einen Wert zwischen drei und fünfzehn. Hier zeigt jede Aussage in dieselbe Richtung.
 
@@ -25,25 +25,23 @@ Von einer offiziellen VIA-Erhebung ist hier keine Rede, die Genauigkeit der unga
 
 [modell] Selbstregulation lässt sich in drei Ebenen gliedern. Die erste ist das Ziel: Du weißt, was du längerfristig willst. Die zweite ist die Aufmerksamkeit: Du bemerkst, wenn der momentane Impuls davon abweicht. Die dritte ist der Eingriff: Du hast ein Mittel (Warten, die Situation verändern, Umdeuten), mit dem du etwas anderes tust.
 
-Für die meisten Menschen ist eine im Voraus geplante Umgebung mehr wert als Willenskraft vor Ort. Wenn die Versuchung nicht zur Hand ist, musst du seltener Nein sagen.
+[magyarázat] Bei vielen Menschen kann eine im Voraus geplante Umgebung mehr helfen als Willenskraft vor Ort: Wenn die Versuchung nicht griffbereit ist, musst du seltener Nein sagen. Das ist eine Deutung, keine Aussage einer bestimmten Studie.
 
-[kutatás] In zwei Untersuchungen mit dem Selbstkontroll-Fragebogen von Tangney und Kollegen (2004) ging stärkere Selbstkontrolle mit besseren Noten, weniger psychischen Symptomen, selteneren Essanfällen und Alkoholproblemen sowie besseren menschlichen Beziehungen einher. Einen Schaden durch die sogenannte Überkontrolle konnten die Autoren nicht nachweisen.
+[kutatás] Über den Zusammenhang von Fragebogen-Selbstkontrolle und tatsächlichem Verhalten sprechen zwei Quellen. Tangney et al. (2004) fanden in zwei Studien, dass bessere Selbstkontrolle mit besserem Notendurchschnitt, besserer Anpassung und besseren Beziehungen einherging; laut der Metaanalyse von de Ridder et al. (2012) ist der Zusammenhang klein bis mittel, je nach Lebenslage sehr unterschiedlich und bei automatischem Verhalten stärker als bei bewusst gesteuertem. Ihre ausführliche Beschreibung findest du im Kapitel [bscs.total](bscs.total); jene Skala (13 Aussagen) ist nicht identisch mit dieser Skala aus drei Aussagen, sondern misst ein verwandtes Konstrukt, daher sind die beiden Werte nicht vergleichbar.
 
-[kutatás] Eine Metaanalyse, die 102 Untersuchungen zusammenfasst (insgesamt 32 648 Personen; de Ridder und Kollegen, 2012), fand einen kleinen bis mittleren positiven Zusammenhang zwischen der Selbstkontrolle im Fragebogen und dem Verhalten. Der Zusammenhang unterschied sich stark nach Lebensbereich und war bei automatischem Verhalten stärker als bei bewusst gesteuertem.
+[magyarázat] Die Daten von de Ridder legen nahe, dass ein Teil der Disziplin keine heroische Anstrengung, sondern Gewohnheit ist; das ist eine mögliche Deutung.
 
-[magyarázat] Diese letzte Angabe legt nahe, dass ein Teil der Disziplin nicht heroische Anstrengung ist, sondern Gewohnheit.
+[kutatás] Das Ressourcenmodell behauptete, Selbstkontrolle sei ein erschöpflicher Vorrat. Eine Metaanalyse über 83 Studien (Hagger et al., 2010) fand einen signifikanten Ego-Depletion-Effekt und betonte auch die Rolle von Motivation und Müdigkeit; die präregistrierte Replikation in dreiundzwanzig Laboren mit 2.141 Personen (Hagger et al., 2016) fand dagegen nur einen Effekt von d = 0,04, dessen 95-%-Konfidenzintervall (−0,07 bis 0,15) die Null einschloss.
 
 ## Woher sie kommen kann {d}
 
 Die Herkunft lässt sich dem Wert nicht entnehmen, und mehrere Wege können nebeneinander bestehen.
 
-[kutatás] In der Kohorte von Moffitt und Kollegen (2011), die tausend Kinder bis zum Alter von zweiunddreißig Jahren begleitete, sagte die Selbstkontrolle in der frühen Kindheit der Reihe nach spätere Gesundheit, finanzielle Stabilität und Gesetzestreue voraus, unabhängig von den intellektuellen Fähigkeiten und der Lage der Familie.
+[kutatás] In der Kohorte von Moffitt et al. (2011), die tausend Kinder bis zum Alter von zweiunddreißig Jahren begleitete, sagte die Selbstkontrolle in der Kindheit spätere Gesundheit, finanzielle Lage und Ergebnisse der öffentlichen Sicherheit voraus, unabhängig von intellektuellen Fähigkeiten und familiärer Lage (weitere Einzelheiten der Kohorte siehe Kapitel bscs.total).
 
 [magyarázat] Das ist ein Ergebnis auf Gruppenebene; es sagt nichts darüber, wie gut du jetzt deine Gewohnheiten ändern kannst, und es schließt auch die Möglichkeit von Entwicklung im Erwachsenenalter nicht aus.
 
 [modell] Ein möglicher Weg ist das Temperament, in dem Impulse stärker sind oder Ruhe leichter fällt. Ein anderer ist die Erziehung: Wenn dich verlässliche Regeln und gemeinsame ruhige Gespräche umgaben, kann sich die Regulation auch von innen aufgebaut haben. Ein dritter Weg ist Stress: Bei anhaltender Überlastung oder in einem unsicheren häuslichen Umfeld diente der Schwung eher dem Überleben als der Planung.
-
-[kutatás] Das Ressourcenmodell behauptete, dass Selbstkontrolle ein erschöpfbarer Vorrat ist. Eine Metaanalyse, die 83 Untersuchungen zusammenfasst (Hagger und Kollegen, 2010), stützte den Ego-Depletion-Effekt, die dreiundzwanzig präregistrierten Laborwiederholungen (Hagger und Kollegen, 2016; N = 2141) fanden dagegen nur einen Effekt von d = 0,04, dessen Konfidenzintervall auch die Null enthielt.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -66,13 +64,19 @@ Am meisten schwächt sie sich, wenn du müde, hungrig oder unausgeschlafen, eins
 
 [modell] Bewältigungsmuster. *Vermeidung:* Du umgehst die Situation, die dich auf die Probe stellen würde (ein gutes Mittel, aber nicht immer möglich). *Unterwerfung:* Du gibst dem Impuls nach, danach folgen Schuldgefühle. *Überkompensation:* Du stellst harte, starre Regeln auf, die dann zerbrechen.
 
-Aufrechterhaltender Kreislauf: Unterdrückung bringt vorübergehende Ruhe, die zurückgehaltene Spannung bricht aus, der Ausbruch erzeugt Scham, und die Scham gebiert neue Strenge.
+Aufrechterhaltender Kreislauf (ein praktisches Modell, keine Aussage der Gross-John-Forschung; diese Forschung zeigt einen Zusammenhang der Unterdrückung mit weniger erlebten oder ausgedrückten positiven Gefühlen und mit schwächeren Beziehungen): Die Unterdrückung gibt vorübergehend Ruhe, die zurückgehaltene Spannung kann ausbrechen, der Ausbruch erzeugt Scham, die Scham bringt neue Strenge hervor.
 
 ## Lebensbereiche
 
 **Partnerschaft.** Die Stimmung in einem Streit ruhig zu handhaben ist ein großer Wert, doch ständiges Verbergen von Gefühlen schafft Distanz.
 
 **Freundschaft.** Das Einhalten von Grenzen ergibt eine verlässliche Freundin oder einen verlässlichen Freund; starre Selbstbeherrschung lässt Verletzlichkeit dagegen weniger zum Vorschein kommen.
+
+**Gesundheit.** Regelmäßiger Schlaf, regelmäßiges Essen und Bewegung sind die Grundlage der meisten Selbstregulationspläne: Bei Schlafmangel und Hunger ist der Impuls stärker, daher lautet die Reihenfolge der Pläne: Schlaf, Essen, Bewegung, erst dann die großen Vorsätze.
+
+**Geld.** Bei größeren Anschaffungen ist die „Vierundzwanzig-Stunden-Regel“ (einen Tag warten) eine Form des Wenn-dann-Plans.
+
+**Digitale Gewohnheiten.** Handy, Scrollen und Spielen sind heute ein häufiges Feld der Selbstregulation (auch in Rékas Fall); Benachrichtigungen auszuschalten und das Handy in ein anderes Zimmer zu legen, ist auch hier ein Umgestalten der Umgebung.
 
 **Familie.** Kinder lernen den Umgang mit Emotionen aus den Reaktionen ihrer Eltern, deshalb ist es hilfreicher als das Gefühl „Ich mache es nicht richtig“, die Wiedergutmachung zu zeigen.
 
@@ -86,7 +90,9 @@ Aufrechterhaltender Kreislauf: Unterdrückung bringt vorübergehende Ruhe, die z
 
 ## Abgrenzung
 
-**Selbstregulation und Selbstbeherrschung.** Selbstbeherrschung ist enger: Sie bezieht sich auf das Zurückhalten. Selbstregulation ist die ganze Bandbreite des Umgangs, einschließlich Erkennen und Umgestalten der Situation.
+**Selbstregulation und Selbstbeherrschung.** Eine umgangssprachliche Unterscheidung, keine Forschungsdefinition: Selbstbeherrschung ist enger, sie bezieht sich auf das Zurückhalten. Selbstregulation ist das gesamte Repertoire des Umgangs, einschließlich Erkennen und Umgestalten der Situation.
+
+**Selbstregulation und Emotionsregulation (DERS).** Selbstregulation ist hier weiter: Sie umfasst auch Ziele, Gewohnheiten und Impulse; Schwierigkeiten der Emotionsregulation messen [ders.total](ders.total) und [ders.strat](ders.strat) genauer. Die drei Aussagen hier sagen für sich nicht, wie du mit deinen Gefühlen umgehst.
 
 **Selbstregulation und Gefühlsunterdrückung.** Unterdrückung (Gross und John, 2003) hält den Ausdruck zurück, löst das Gefühl aber nicht auf. Neubewertung verändert die Deutung.
 
@@ -96,7 +102,7 @@ Aufrechterhaltender Kreislauf: Unterdrückung bringt vorübergehende Ruhe, die z
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die drei Bereiche sind die eigenen der Oberfläche, auf die Summe von 3 bis 15 gezeichnet; eine Forschungsnorm steht nicht dahinter.
+Die drei Bereiche sind die eigene Festlegung der Seite, auf die Summe von 3–15 gezeichnet; keine Forschungsnorm steht dahinter.
 
 **Niedrig (3–7).** Du empfindest es als schwierig, deine Impulse, Gewohnheiten oder Verzichte zu steuern. Das kann Müdigkeit sein, Überlastung oder dass du dich auf etwas anderes konzentrierst.
 
@@ -127,14 +133,14 @@ Réka bringt für die Lernzeit das Handy in den Flur und schreibt ihre Fragen vo
 
 Bei der Arbeit bleibt Laci auch in angespannten Verhandlungen ruhig, doch wenn er nach Hause kommt, bricht die über Wochen angestaute Spannung aus. Seine Partnerin fürchtet sich zunehmend vor den Ausbrüchen.
 
-[példa] Die Beherrschung am Tag und der Ausbruch am Abend können auch zwei Seiten derselben Unterdrückung sein.
+[példa] Die Beherrschung am Tag und der Ausbruch am Abend können zwei Seiten derselben Unterdrückung sein; das ist eine Deutung des Falls, keine allgemeine Regel.
 
 > „Wann hast du zuletzt gespürt, dass du wütend bist, noch tagsüber?“
 > „Während der Verhandlung. Ich habe es runtergeschluckt.“
 > „Und was hast du damit gemacht?“
 > „Nichts. Dann bin ich nach Hause gekommen.“
 
-Laci lüftet am Ende des Tages mit einem zehnminütigen Spaziergang durch und bittet seine Partnerin, ihn herauszurufen, wenn der Ton ausartet.
+Laci lüftet am Ende des Tages mit einem zehnminütigen Spaziergang aus, und er und seine Partnerin oder sein Partner vereinbaren ein Zeichen, mit dem jeder eine Pause verlangen kann, wenn der Ton steigt. Die Pause hält er selbst ein; die Angst des Partners zu handhaben ist nicht dessen Aufgabe.
 
 [kérdés] Was passiert mit den lange zurückgehaltenen Gefühlen, bevor sie herauskommen?
 
@@ -186,7 +192,7 @@ Mach das, wovon du dich fernhalten willst, schwerer erreichbar und das, was du m
 
 Beobachte, welches körperliche Zeichen du bemerkst, bevor ein starkes Gefühl die Oberhand gewinnt. Schreib auf, wie viele Minuten vorher.
 
-*Achte darauf:* Beobachtung, kein Selbsturteil.
+*Pass auf:* Beobachtung, keine Selbstverurteilung. Wenn das körperliche Zeichen an Panik oder Dissoziation erinnert (Gefühl der Abgetrenntheit, „ich bin nicht da“), hör auf und such Hilfe bei einer Fachperson.
 
 ### 4. Geplante Ruhe
 
@@ -202,4 +208,4 @@ Bau jede Woche eine Zeit ein, die nichts belastet: weder Leistung noch Nützlich
 
 [magyarázat] Die Selbstkontrolle im Fragebogen und die kurze Skala mit drei Aussagen sind beide Selbstbeschreibungen, kein beobachtetes Verhalten.
 
-Unser Fragebogen taugt laut Text selbst nur zur Orientierung: Die Übersetzung ist ungeprüft, die Bereiche sind erfundene Grenzen, und unter den Stärken gibt es keine Rangfolge. Wenn du über deine Wutausbrüche, dein Essen, dein Trinken oder eine andere Gewohnheit dauerhaft die Kontrolle verlierst, kann eine Psychologin, ein Psychologe, eine Psychiaterin, ein Psychiater oder eine Suchtmedizinerin bzw. ein Suchtmediziner helfen. In einem unerträglichen Moment kannst du die Lelki Elsősegély (seelische Erste Hilfe) unter 116-123 (Ungarn) anrufen, bei unmittelbarer Lebensgefahr die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+Dieser Fragebogen taugt nur zur Orientierung: Die Übersetzung ist ungeprüft, die Bereiche sind eigene Festlegungen der Seite, und unter den Stärken gibt es keine Rangfolge. Wenn du über deine Wut, dein Essen, Trinken oder eine andere Gewohnheit dauerhaft die Kontrolle verlierst, können Psychologen, Psychiater oder Suchtfachleute helfen. Wenn deine Ausbrüche in Misshandlung umschlagen (Schreien, Drohungen, Werfen von Gegenständen, Verletzen) oder dein Partner Angst vor dir hat, braucht es fachliche Hilfe (Psychologe, Anti-Aggressions-Programm): Das ist nicht nur eine Frage der Selbstregulation. In einem unerträglichen Moment kannst du die Nummer 116-123 des Lelki Elsősegély anrufen, bei unmittelbarer Lebensgefahr die 112.

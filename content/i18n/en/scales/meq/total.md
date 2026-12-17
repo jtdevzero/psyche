@@ -7,7 +7,7 @@ title: Morning or evening? Chronotype (MEQ)
 
 [példa] An alarm ringing at six in the morning means two different worlds for two people. One has already been awake for half an hour and is fresh. The other feels as if it were the middle of the night, and even coffee works only slowly. In the afternoon the roles reverse.
 
-[modell] The Horne–Östberg questionnaire (MEQ) asks when you would like to sleep, when you feel most alert, and when you would be in top form if you could decide. The sum of the nineteen questions falls between 16 and 86: a higher value means a more morning-leaning, a lower one a more evening-leaning tendency. Around the middle, you are the intermediate type.
+[modell] The Horne–Östberg questionnaire (MEQ) asks when you would like to sleep, when you feel most alert, and when you would be in your best form if you could decide. The sum of the nineteen questions falls between 16 and 86: a higher value means more morning-type, a lower one an evening tendency. Around the middle you are at the intermediate type. Near the category boundaries, 1–2 points do not mean a change of type, and a self-report score can fluctuate by a few points between two completions.
 
 [magyarázat] This is a preference, not a merit and not a flaw. It does not tell you how disciplined you are, but in which part of your day you naturally function better. If your obligations do not fit this, it is worth knowing.
 
@@ -27,9 +27,9 @@ The scale does not measure a sleep disorder, a wake disorder, or the sleep timin
 
 [kutatás] According to the review by Adan and colleagues, circadian typology is related to the sleep–wake cycle, body temperature, cortisol and melatonin, and the researchers also reviewed its link with personality traits and psychiatric symptoms, noting methodological limitations.
 
-[kutatás] The genome-wide study by Jones and colleagues, based on the self-report of 128,266 British people, linked several genetic variants to the early–late type, which means that the tendency is partly inherited.
+[kutatás] The genome-wide study by Jones and colleagues, based on the self-report of 128,266 British people (on a single question asking about morning or evening type, not on the MEQ), linked sixteen genetic variants to chronotype, so the tendency is partly inherited.
 
-[magyarázat] This means that chronotype is not merely a habit, and cannot be switched at will as you please. Age and life stage nevertheless shape it: in young adulthood the evening tendency is more common.
+[magyarázat] This does not mean that nothing can be adjusted: besides the inherited tendency, light, routine and age also shape the preference, and age shifts chronotype too (the review by Adan and colleagues also discusses age among the influencing factors), so the category boundaries should not be taken rigidly. In young adulthood the evening tendency is more common.
 
 ## Where it may come from {d}
 
@@ -37,7 +37,7 @@ The score does not reveal what your preference arose from. Several factors can p
 
 [modell] Hereditary tendency, age, light exposure and daily routine may play a role. Someone who lived for many years with forced early waking may also see their lived preference shift. Work schedule, children or studies can, in turn, suppress the natural tendency.
 
-[kutatás] Wittmann and colleagues found, in 501 volunteers, that the difference between sleep times on workdays and free days, so-called social jet lag, was largest in the late types, and the strongest association was more frequent smoking in late types; the authors considered this more a consequence of social jet lag than of the type itself.
+[kutatás] Wittmann and colleagues found in 501 volunteers that the difference between sleep time on workdays and free days, so-called social jet lag, was largest in late types; they found the association between chronotype and smoking the most striking, smoking being more common in late types. The authors regarded this as probably a consequence of social jet lag, not merely of the type.
 
 [magyarázat] These are mixtures of social and biological factors. The questionnaire score does not reveal what childhood or family background is behind it, and there is no need to look for one.
 
@@ -45,7 +45,7 @@ The score does not reveal what your preference arose from. Several factors can p
 
 Around chronotype, most of the tension arises between independence and conformity: the inner clock says one thing, the social expectation another. The unmet need here is rest, and that people not look at you as lazy or as an excessively early riser.
 
-The inner conflict: "This is when I should perform" and "Right now I'd be at my best". With the passing of time, a strain can develop between the two voices, which can bring tiredness and mornings loaded with self-blame.
+The inner conflict: "This is when I should be performing" and "Right now I would be at my best." Over time, tension can develop between the two voices, and mornings can start with self-blame.
 
 ## Typical automatic thoughts
 
@@ -64,7 +64,7 @@ The tension comes out in the early hours of Monday mornings, with night shifts, 
 
 [modell] The cycle: you go to bed late, get up early, a sleep deficit builds up, you make it up on the weekend, and this makes settling in on Monday hard again. The wheel turns especially easily for late types.
 
-[kutatás] According to the systematic review by Henderson and colleagues covering seven studies, the link between social jet lag and mental health among young people is not clear-cut, although there are associations with depression, mainly in women and at high latitudes.
+[kutatás] According to the systematic review by Henderson and colleagues covering seven studies, the link between social jet lag and mental health among young people is not clear-cut; the results were contradictory, but associations were found with clinical and seasonal depression, in female participants and in high-latitude regions.
 
 [magyarázat] The research therefore urges caution: it cannot be claimed that being a late type in itself means a worse mental state.
 
@@ -73,6 +73,8 @@ The tension comes out in the early hours of Monday mornings, with night shifts, 
 **Relationship.** If one partner is a morning type and the other an evening type, the shared time falls in the middle of the day. It is worth discussing this in advance, because it easily becomes a grievance.
 
 **Work.** Flexible working hours help a lot. For studying and important meetings, your own peak period is the best.
+
+**Learning.** In young adulthood the evening tendency is more common, while schools and university classes often start in the morning. How this affects grades we do not claim here (we have taken no source for it): your own experience is the guide, for example when you learn best.
 
 **Physical health.** Lack of sleep can affect health in the longer run too; lasting insomnia is worth discussing with a doctor.
 
@@ -102,7 +104,7 @@ The ranges follow the usual five categories of the MEQ, but here this is only a 
 
 **Intermediate range.** You adapt more flexibly; this pattern is often seen.
 
-**Evening range.** Late afternoon and evening are your stronger phase. Early-morning obligations are harder; if you can, put the important tasks later.
+**Evening range.** Late afternoon and evening are your stronger part of the day. Early-morning obligations are harder; where you have room to move, put the important task later, but you do not rearrange exams, shifts or fixed appointments. Do not drive when drowsy, and on night or early-morning shifts take particular care to rest before the trip home: if you doze off, stop and sleep.
 
 ## Cases
 
@@ -134,7 +136,7 @@ Katalin gets up at three in the morning, and is often tired at the end of the da
 > "I can't sleep, my body got used to it."
 > "Then make use of the early quiet."
 
-On Saturday Katalin takes a walk at six o'clock, and naps in the afternoon.
+Katalin takes a walk at six on Saturdays and naps in the afternoon. She also looks after regular sleep, goes to bed on time, and if she keeps not getting rested, she discusses it with her doctor.
 
 What do we see here? She did not fight the fixed rhythm, but built it into her rest.
 
@@ -156,7 +158,7 @@ What do we see here? The question was not who is "right", but what the relations
 
 [kérdés] When would you really like to be together with someone?
 
-**Common thread.** In all three cases, understanding the rhythm, not changing it, brought relief.
+**Common thread.** In these three fictional cases understanding the rhythm brought relief; this is not a general rule, because it always matters how flexible the work schedule is and how much you sleep.
 
 ## Communication examples
 
@@ -167,7 +169,7 @@ What do we see here? The question was not who is "right", but what the relations
 
 ## Exercises
 
-The following four exercises are self-observation, not treatment. If there is a lasting sleep disorder, strong fatigue or low mood, ask for medical or professional help, and do not try on your own.
+The following five exercises are self-observation, not treatment. If you have a lasting sleep disorder, strong fatigue or a low mood, ask for medical or professional help, do not try on your own.
 
 ### 1. Energy curve
 
@@ -193,7 +195,15 @@ Tell someone the best part of your day, and ask about theirs.
 
 *Careful:* you do not have to match in everything.
 
-### 4. Observing the weekend difference
+### 4. Light and wake-up time (self-observation)
+
+*Goal:* noticing what a regular rhythm brings. *Time:* two weeks.
+
+Try getting up at roughly the same time on weekdays and weekends for two weeks, and spending half an hour in natural light after waking. Note your alertness (1–10) and the time you fall asleep.
+
+*Careful:* this is self-observation, not treatment, and we do not claim that it works; if you have a lasting sleep disorder, it is a medical matter. If you are drowsy, do not drive.
+
+### 5. Observing the weekend difference
 
 *Goal:* noticing social jet lag. *Time:* two weeks.
 
@@ -207,6 +217,6 @@ If for weeks it has been hard to fall asleep, you wake several times during the 
 
 ## Literature and limits {d}
 
-[kutatás] My sources: the original Horne–Östberg paper, the study of the Hungarian version (Zavecz et al.), the review of circadian typology (Adan et al.), the study on social jet lag (Wittmann et al.) and the review on young people (Henderson et al.), as well as a genome-wide study (Jones et al.).
+[kutatás] Sources: the original Horne–Östberg paper, the study of the Hungarian version (Zavecz et al.), the review of circadian typology (Adan et al.), the study of social jet lag (Wittmann et al.) and a review about young people (Henderson et al.), as well as a genome-wide study (Jones et al.).
 
 These are group averages, largely self-reports, and they do not decide the causes. The site uses a local version, the ranges are reading aids, and the MEQ is not a diagnostic instrument. The result is not a screening for sleep disorders.

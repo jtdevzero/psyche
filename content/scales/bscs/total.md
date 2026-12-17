@@ -5,7 +5,7 @@ instrument: bscs
 tier: C
 status: mintafejezet
 review: nincs
-sources: [tangney2004, deridder2012, moffitt2011, tice2001, hagger2010]
+sources: [tangney2004, deridder2012, moffitt2011, tice2001, hagger2010, hagger2016]
 related: [sas.total, ders.impulse, ders.total, grit.total, smi.impulsive, bf.C, scs.total]
 updated: 2026-12-15
 ---
@@ -24,11 +24,9 @@ A szám nem jellemértékelés, és nem azt mutatja, jó vagy rossz ember vagy. 
 
 A tizenhárom mondat több területet fog át: a kísértésnek való ellenállást („Jól ellenállok a kísértéseknek”), a rossz szokások elhagyását, a koncentrációt, a hosszú távú célokért végzett munkát és a meggondolatlan cselekvést. Kilenc állítás fordított pontozású, például „Lusta vagyok” vagy „Bárcsak fegyelmezettebb lennék”, így a magas átlag mindig erősebb önkontrollt jelent.
 
-A skálát Tangney, Baumeister és Boone munkája nyomán ismerjük. Az eredeti közlemény két nagy vizsgálatban mutatta be az új mérőt: jó belső megbízhatóságot és újratesztelési megbízhatóságot talált, és azt, hogy a magasabb önkontroll jobb tanulmányi átlaggal, kevesebb jelentett lelki tünettel, jobb kapcsolatokkal és kevesebb falási vagy alkoholproblémával járt együtt. A szerzők a túlzott kontroll hátrányait is vizsgálták, és nem találtak ilyet.
+[kutatás] A skálát Tangney, Baumeister és Boone munkája nyomán ismerjük. Az eredeti közlemény két nagy vizsgálatban mutatta be az új mérőt: jó belső megbízhatóságot és újratesztelési megbízhatóságot talált, és azt, hogy a magasabb önkontroll jobb tanulmányi átlaggal, kevesebb jelentett lelki tünettel, jobb kapcsolatokkal és kevesebb falási vagy alkoholproblémával járt együtt. A szerzők a túlzott kontroll hátrányait is vizsgálták, és nem találtak ilyet. Az eredmények kérdőíves önbeszámolón alapulnak, a vizsgálatok az egyetemista és nem klinikai mintákra épülnek, a „jobb tanulmányi átlag” pedig nem jelent jobb munkahelyi teljesítményt.
 
-[kutatás] Az eredmények kérdőíves önbeszámolón alapulnak.
-
-Az oldalon szereplő magyar tételek saját fordításúak, hazai validációs adatot nem találtam rájuk. A 2,67 és 3,67 az 1–5 skála harmadolásából jön; szakmai határnak nem szabad venni. A kérdőív nem méri az akaratot egy adott helyzetben, a motivációt, és azt sem, hogy a céljaid egyáltalán jók-e neked.
+Az oldalon szereplő magyar tételek saját fordításúak, hazai validációs adatot nem találtam rájuk. A 2,67 és a 3,67 az oldal saját megállapodása (a két érték nem egyenlő harmadokat jelöl: az 1–2,67, a 2,67–3,67 és a 3,67–5 sáv eltérő szélességű), szakmai határnak nem szabad venni. A kérdőív nem méri az akaratot egy adott helyzetben, a motivációt, és azt sem, hogy a céljaid egyáltalán jók-e neked.
 
 ## Hogyan működik {d}
 
@@ -36,17 +34,17 @@ Az oldalon szereplő magyar tételek saját fordításúak, hazai validációs a
 
 [kutatás] De Ridder és munkatársai 102 vizsgálat (32 648 fő) metaanalízisében az önkontroll skálákkal mért különbségei kicsi vagy közepes pozitív összefüggést mutattak a viselkedéssel. Az összefüggés erősebb volt automatikus viselkedésnél, mint tudatos, megfontolt viselkedésnél, és életterületenként erősen eltért.
 
-[magyarázat] Ez azt sugallja, hogy az önkontroll nem pusztán akaraterő, hanem a szokások és a környezet is része. Aki jó önkontrollúnak tűnik, gyakran nem egyre nagyobb erőfeszítéssel tartja magát, hanem kevesebb kísértésnek van kitéve.
+[magyarázat] Ez azt sugallja, hogy az önkontroll nem pusztán akaraterő, hanem a szokások és a környezet is része. Lehetséges értelmezés (a metaanalízis ezt nem mondja ki, a szokás–környezet kép más kutatásokból jön): aki jó önkontrollúnak tűnik, gyakran nem egyre nagyobb erőfeszítéssel tartja magát, hanem kevesebb kísértésnek van kitéve.
 
-Tice és munkatársai kísérletei szerint rossz hangulatban az emberek gyakrabban engedtek a pillanatnyi késztetésnek (nassolás, halogatás), de nem azért, mert kevésbé tudták volna kontrollálni magukat: ha azt hitték, hogy a rossz kedvük úgysem javulhat, ez a hatás eltűnt. Ezek szerint a késztetésnek való engedés néha az érzés javításának eszköze.
+[kutatás] Tice és munkatársai kísérletei szerint rossz hangulatban az emberek gyakrabban engedtek a pillanatnyi késztetésnek (nassolás, halogatás), de nem azért, mert kevésbé tudták volna kontrollálni magukat: ha azt hitték, hogy a rossz kedvük úgysem javulhat, ez a hatás eltűnt. Ezek szerint a késztetésnek való engedés néha az érzés javításának eszköze.
 
 ## Honnan alakulhat ki {d}
 
 Tizenhárom mondatból nem derül ki, honnan ered a szokásod; többféle út lehetséges.
 
-[modell] Lehet, hogy temperamentumod eleve inkább impulzív. Lehet, hogy kiszámítható, következetes környezetben szoktál hozzá a halasztáshoz, vagy épp kevés gyakorlatod volt, mert minden szabályt felnőttek tartottak be helyetted. Aktuális terhelés is lejjebb viheti: alváshiány, stressz, kiégés, tartós fájdalom.
+[modell] Lehet, hogy temperamentumod eleve inkább impulzív. Lehet, hogy kiszámítható, következetes környezetben szoktál hozzá a halasztáshoz, vagy épp kevés gyakorlatod volt abban, hogy magad tartsd be a szabályokat, mert ezt mások végezték el helyetted. Aktuális terhelés is lejjebb viheti: alváshiány, stressz, kiégés, tartós fájdalom.
 
-[kutatás] Moffitt és munkatársai egy ezer fős gyermekcsoportot követtek 32 éves korig. A gyerekkori önkontroll mértéke előre jelezte a felnőttkori testi egészséget, az anyagi helyzetet és a bűnelkövetést, az intelligencia és a családi háttér hatásától elkülönítve; egy 500 testvérpáros mintában az alacsonyabb önkontrollú testvér gyengébben járt.
+[kutatás] Moffitt és munkatársai egy ezer fős gyermekcsoportot követtek 32 éves korig. A gyerekkori önkontroll mértéke előre jelezte a felnőttkori testi egészséget, az anyagi helyzetet és a büntetett előéletet, az intelligencia és a családi háttér hatásától elkülönítve; egy 500 testvérpáros mintában az alacsonyabb önkontrollú testvér gyengébben járt.
 
 [magyarázat] Ez csoportszintű kép; egyénre lefordítva sem a sorsodat, sem a múltadat nem mondja meg. Felnőttként is változtathat rajta a környezet, a rutin és a segítség.
 
@@ -77,7 +75,7 @@ A kontroll leggyakrabban akkor csúszik, ha fáradt, éhes, feszült vagy magán
 
 **Munka és tanulás.** Itt a halasztgatás és az elkalandozó figyelem tűnik fel leginkább.
 
-**Egészség.** Az étkezés, mozgás, alvás és szerhasználat szokásai. Tangney és munkatársai a falással és az alkoholproblémával is összefüggést találtak.
+**Egészség.** Az étkezés, mozgás, alvás és szerhasználat szokásai. Tangney és munkatársai a falással és az alkoholproblémával is összefüggést találtak. Hétköznapi példák a környezet átrendezésére: a nassolnivaló kerüljön a magas polcra vagy ne kerüljön haza, a telefon éjszakára a másik szobába, a futócipő az ajtó mellé, az esti kávé helyett előre elkészített tea. A kísértés látótávolságon kívül kevesebb döntést kér tőled, főleg este, amikor fáradt vagy.
 
 **Pénz.** Az impulzusvásárlás és a spórolás a késztetés és a cél tipikus játéka.
 
@@ -89,23 +87,23 @@ A kontroll leggyakrabban akkor csúszik, ha fáradt, éhes, feszült vagy magán
 
 *Erősségek.* Aki jól kontrollál, gyakran megbízható, kitartó és jól tervez. A kisebb önkontroll mellett pedig sokszor több a spontaneitás, a játékosság, az improvizációs készség.
 
-*Vakfoltok.* A magas pont nem jelenti azt, hogy jól érzed magad: a merev kontroll mögött lehet feszültség, kimerültség. A skála nem tud arról, hogy a célod szolgál-e téged. Az önbeszámoló torz lehet, és az önkontroll a helyzetektől is függ.
+*Vakfoltok.* A magas pont nem jelenti azt, hogy jól érzed magad, és nem jelent erényt sem: túlkontrollnál a merevség, a ráérés hiánya és a kapcsolatokban a feszültség is megjelenhet, bár Tangney és munkatársai ezt a mintájukban nem mutatták ki. A merev kontroll mögött lehet feszültség, kimerültség. A skála nem tud arról, hogy a célod szolgál-e téged. Az önbeszámoló torz lehet, és az önkontroll a helyzetektől is függ.
 
 ## Megkülönböztetés
 
 **Kitartás (grit).** A kitartás a hosszú távú célok melletti kiállás; az önkontroll a pillanatnyi késztetések kezelése.
 
-**Impulzivitás.** Az impulzivitás a késztetés gyors átváltása tettre; az önkontroll ennek ellentéte is lehet, de a figyelemzavarral járó nehézségeket ez a skála nem vizsgálja.
+**Impulzivitás.** Az impulzivitás a késztetés gyors átváltása tettre. Az önkontroll és az impulzivitás nem egymás tükörképe, és a skála a figyelemzavar (ADHD) tüneteit nem méri.
 
 **Szorongás vagy depresszió.** Ha a fegyelem és a figyelem hetek óta összeomlik, lehangoltság is állhat mögötte, amit orvos vagy pszichológus tud megítélni.
 
-**Akaraterő-kimerülés.** Hagger és munkatársai 83 vizsgálat metaanalízise szerint volt hatása annak, hogy egy önkontrollt igénylő feladat után a következőn gyengébben teljesítettek az emberek, de a szerzők maguk is más magyarázatokat (motiváció, fáradtság) is felvetnek. Hogy a hatás mekkora és mi okozza, arról ebben a fejezetben nem tudok biztosat állítani.
+**Akaraterő-kimerülés.** Hagger és munkatársai 83 vizsgálat metaanalízise szerint volt hatása annak, hogy egy önkontrollt igénylő feladat után a következőn gyengébben teljesítettek az emberek, és a szerzők maguk is a motiváció és a fáradtság szerepére hívták fel a figyelmet. Egy későbbi, 23 laboratóriumban, 2141 fővel végzett előre regisztrált ismétlésben viszont a hatás kicsi volt (d = 0,04), és a konfidenciaintervalluma a nullát is tartalmazta. Hogy a hatás létezik-e, és mi okozza, ma vitatott; ebből a fejezetből ne azt vedd el, hogy az akaraterő elfogy, hanem azt, hogy a környezet és a szokások sokat számítanak.
 
 **Perfekcionizmus.** A szigorú szabálykövetés nem azonos az önkontrollal.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A sávokat az oldal húzza meg a skála harmadainál, publikált küszöb nem áll mögöttük.
+A sávokat az oldal húzza meg a saját megállapodása szerint (2,67 és 3,67), publikált küszöb nem áll mögöttük. A felső sáv elég magas átlag, nem „jobb ember”.
 
 **Gyengébb önkontroll (2,67 alatt).** Több tétel igaz arra, hogy elcsúszol a kísértésnél. Érdemes megnézni, hol és mikor, és a környezeted mennyire támogat.
 
@@ -218,10 +216,10 @@ Egy nehéz feladat után előre kijelölt kis jutalom jár.
 
 ## Mikor érdemes segítséget kérni?
 
-Egy-egy elcsúszás belefér. Ha viszont a kontrollvesztés rendszeresen az egészségedet, a pénzedet vagy a kapcsolataidat viszi el, evés, ivás, szerhasználat vagy játék kicsúszik a kezedből, esetleg lehangolt vagy, keress fel háziorvost, pszichológust, szükség esetén addiktológiai szakembert. Ha önbántalmazás vagy az élet feladása jár a fejedben, még ma szólj valakinek; a Lelki Elsősegély a 116-123-on is elérhető, közvetlen veszélynél a 112 a szám.
+Egy-egy elcsúszás belefér. Ha viszont a kontrollvesztés rendszeresen az egészségedet, a pénzedet vagy a kapcsolataidat viszi el, evés, ivás, szerhasználat vagy játék kicsúszik a kezedből, esetleg lehangolt vagy, keress fel háziorvost, pszichológust, szükség esetén addiktológiai szakembert. Ez a játékszenvedélyre is igaz: ha a fogadás vagy a játék miatt pénzt veszítesz, adósodsz, vagy titkolod a környezeted elől, ne várd meg, míg magától rendeződik; addiktológiai szakember és háziorvos segíthet. Ha önbántalmazás vagy az élet feladása jár a fejedben, még ma szólj valakinek; a Lelki Elsősegély a 116-123-on is elérhető, közvetlen veszélynél a 112 a szám.
 
 ## Szakirodalom és korlátok {d}
 
 [kutatás] Források: a skála eredete (Tangney és mtsai 2004), az önkontroll és a viselkedés kapcsolata (de Ridder és mtsai 2012), a gyerekkori önkontroll hosszú távú követése (Moffitt és mtsai 2011), a rossz hangulat és a késztetés (Tice és mtsai 2001), az akaraterő-kimerülés (Hagger és mtsai 2010). Mind csoportszintű.
 
-A magyar tételek helyi fordítások, hazai igazolásuk ismeretlen előttem; a két vágópont az oldal döntése. Szakember nem olvasta át, a szám nem diagnózis és nem ítélet.
+A magyar tételek helyi fordítások, hazai igazolásuk nem ismert; a két vágópont az oldal döntése. Szakember nem olvasta át, a szám nem diagnózis és nem ítélet.

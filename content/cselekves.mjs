@@ -218,7 +218,7 @@ makeTest({
   header:{status:'valid',statusText:'Az eredeti skála validált · Horne & Östberg (1976) · a helyi fordítás nem validált',
     eyebrow:'Morningness–Eveningness Questionnaire · Horne & Östberg (1976)',
     title:'Mikor vagy a <em style="color:#818cf8">csúcson</em>',
-    lead:'A MEQ a kronobiológia legtöbbet használt önkitöltős eszköze. Megmutatja, hová esik a <strong>belső órád</strong> a reggeli–esti skálán. A kronotípus erősen genetikai: nem akarat kérdése, hanem biológiai adottság, amihez a munkarendet érdemes igazítani, nem fordítva.',
+    lead:'A MEQ a kronobiológia legtöbbet használt önkitöltős eszköze. Megmutatja, hová esik a <strong>belső órád</strong> a reggeli–esti skálán. A kronotípusban az örökletes hajlam is szerepet játszik, de a fény, a rutin és az életkor is alakítja: nem pusztán akarat kérdése, ezért érdemes a munkarendet, ahol lehet, a saját ritmusodhoz is igazítani.',
     intro:'<p><strong>Kitöltés:</strong> arra gondolj, hogyan érezted magad <strong>az elmúlt néhány hétben</strong>, és hogyan döntenél, ha teljesen szabad lennél. Ne a jelenlegi kötelező napirended alapján válaszolj.</p><p>Összpontszám: 16–86. A magasabb érték reggelibb típust jelez.</p>'},
   sections:[{title:'19 kérdés',desc:'Egy válasz kérdésenként.',items:ITEMS}],
   score(R){const total=H.sum(R.picks.map(p=>p.opt.v));const cat=CAT.find(c=>total>=c.min);return {total,cat:cat.name};},

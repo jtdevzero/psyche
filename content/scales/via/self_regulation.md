@@ -12,7 +12,7 @@ updated: 2026-12-15
 
 ## Röviden {r}
 
-[példa] Hétfő reggel ötkor megszólal az ébresztő, mert elhatároztad, hogy a futás belefér a napba. Délután viszont a vitában, amelyet egy kollégával folytatsz, hirtelen megemeled a hangod, és már a folyosón bánod. Ugyanaz az ember tud fegyelmezett is lenni, és egy ponton mégis elsodródni.
+[példa] Hétfő reggel ötkor megszólal az ébresztő, mert elhatároztad, hogy a futás belefér a napba. Délután viszont a vitában, amelyet egy kollégával folytatsz, hirtelen megemeled a hangod, és már a folyosón bánod. Tudsz fegyelmezett is lenni, és egy ponton mégis elsodródni.
 
 [modell] Ebben a karaktererő-felosztásban az önszabályozás a mértékletesség köréhez tartozik, és arról szól, hogy az indulataidat, vágyaidat és szokásaidat képes vagy a saját irányod felé fordítani. Három mondathoz rendelsz egytől ötig számot, ezeket összeadva három és tizenöt közötti értéket kapsz. Itt minden mondat ugyanabba az irányba mutat.
 
@@ -32,25 +32,23 @@ Hivatalos VIA-felmérésről itt nincs szó, a magyar mondatok pontosságát sen
 
 [modell] Az önszabályozás három szintre bontható. Az első a cél: tudod, mit akarsz hosszabb távon. A második a figyelem: észreveszed, amikor a pillanatnyi késztetés eltér ettől. A harmadik a beavatkozás: van egy eszközöd (várakozás, helyzetváltoztatás, újraértelmezés), amellyel mást teszel.
 
-A legtöbb ember számára az előre megtervezett környezet többet ér, mint az akarat a helyszínen. Ha a kísértés nincs kéznél, kevesebbszer kell nemet mondani.
+[magyarázat] Sok embernél az előre megtervezett környezet többet segíthet, mint az akarat a helyszínen: ha a kísértés nincs kéznél, kevesebbszer kell nemet mondani. Ez értelmezés, nem egy konkrét vizsgálat állítása.
 
-[kutatás] Tangney és mtsai (2004) önkontroll-kérdőívével végzett két vizsgálatban az erősebb önkontroll jobb jegyekkel, kevesebb lelki tünettel, ritkább falási rohammal és alkoholproblémával, valamint jobb emberi kapcsolatokkal ment együtt. Az úgynevezett túlkontroll kárát a szerzők nem tudták kimutatni.
+[kutatás] A kérdőíves önkontroll és a tényleges viselkedés kapcsolatáról két forrás szól. Tangney és mtsai (2004) két vizsgálatban a jobb önkontrollt jobb tanulmányi átlaggal, jobb alkalmazkodással és kapcsolatokkal találták együtt járónak; de Ridder és mtsai (2012) metaanalízise szerint az összefüggés kicsi–közepes, élethelyzetenként nagyon eltérő, és az automatikus viselkedésnél erősebb, mint a tudatosan irányítottnál. A részletes leírásukat a [bscs.total](bscs.total) fejezetben találod; az a skála (13 tétel) nem azonos ezzel a három állításos skálával, csak rokon konstruktumot mér, ezért a két pontszám nem hasonlítható össze.
 
-[kutatás] Egy 102 vizsgálatot (összesen 32 648 fő) összegző metaanalízis (de Ridder és mtsai, 2012) kicsi–közepes pozitív összefüggést talált a kérdőíves önkontroll és a viselkedés között. Az összefüggés az élet területe szerint nagyon eltért, és az automatikus viselkedésnél erősebb volt, mint a tudatosan irányítottnál.
+[magyarázat] A de Ridder-adat azt sugallja, hogy a fegyelem egy része nem hősies erőfeszítés, hanem szokás; ez lehetséges értelmezés.
 
-[magyarázat] Ez az utolsó adat azt sugallja, hogy a fegyelem egy része nem hősies erőfeszítés, hanem szokás.
+[kutatás] Az erőforrás-modell azt állította, hogy az önkontroll egy kimerülő készlet. Egy 83 vizsgálatot összegző metaanalízis (Hagger és mtsai, 2010) szignifikáns ego-kimerülési hatást talált, és a motiváció meg a fáradtság szerepét is hangsúlyozta; a huszonhárom laboratóriumos, 2141 fős előre regisztrált ismétlés (Hagger és mtsai, 2016) viszont csak d = 0,04-es, a nullát is magában foglaló (95%-os CI: −0,07–0,15) hatást talált.
 
 ## Honnan alakulhat ki {d}
 
 Az eredet nem olvasható ki a pontszámból, és több útvonal élhet egymás mellett.
 
-[kutatás] Moffitt és mtsai (2011) kohorszában, amely ezer gyereket követett harminckét éves korig, a kisgyerekkori önkontroll sorrendben jósolta a későbbi egészséget, a pénzügyi stabilitást és a törvénytiszteletet, az értelmi képességektől és a család helyzetétől függetlenül.
+[kutatás] Moffitt és mtsai (2011) egy ezer gyereket harminckét éves korig követő kohorszában a kisgyerekkori önkontroll előre jelezte a későbbi egészséget, a pénzügyi helyzetet és a közbiztonsági kimeneteleket, az értelmi képességektől és a család helyzetétől függetlenül (a kohorsz többi részletét lásd a bscs.total fejezetben).
 
 [magyarázat] Ez csoportszintű eredmény; nem mond semmit arról, hogy te most mennyire tudod változtatni a szokásaidat, és a felnőttkori fejlődés lehetőségét sem zárja ki.
 
 [modell] Lehetséges útvonal a temperamentum, amelyben a késztetések erősebbek vagy a nyugalom könnyebb. Egy másik a nevelés: ha kiszámítható szabályok és közös nyugodt beszélgetések vettek körül, a szabályozás belülről is felépülhetett. Egy harmadik útvonal a stressz: tartós túlterheltségben vagy bizonytalan otthoni környezetben a lendület inkább a túlélést szolgálta, mint a tervezést.
-
-[kutatás] Az erőforrás-modell azt állította, hogy az önkontroll egy kimerülő készlet. Egy 83 vizsgálatot összegző metaanalízis (Hagger és mtsai, 2010) támogatta az ego-kimerülés hatását, a huszonhárom laboratóriumos előre regisztrált ismétlés (Hagger és mtsai, 2016; N = 2141) viszont csak d = 0,04-es effektust talált, amelynek konfidenciaintervalluma a nullát is tartalmazta.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -73,13 +71,19 @@ Leginkább akkor gyengül, amikor fáradt, éhes vagy kialvatlan vagy, magányos
 
 [modell] Megküzdési minták. *Elkerülés:* kikerülöd a helyzetet, amely próbára tenne (jó eszköz, de nem mindig lehetséges). *Behódolás:* engedsz a késztetésnek, majd bűntudat követi. *Túlkompenzálás:* kemény, merev szabályokat állítasz, amelyek aztán összetörnek.
 
-Fenntartó kör: az elfojtás időleges nyugalmat ad, a visszatartott feszültség kitör, a kitörés szégyent kelt, a szégyen újabb szigort szül.
+Fenntartó kör (gyakorlati modell, nem a Gross–John-kutatás állítása; az a kutatás az elfojtás és a kevesebb megélt vagy kifejezett pozitív érzelem, valamint a gyengébb kapcsolatok összefüggését mutatja): az elfojtás időleges nyugalmat ad, a visszatartott feszültség kitörhet, a kitörés szégyent kelt, a szégyen újabb szigort szül.
 
 ## Életterületek
 
 **Párkapcsolat.** A hangulatot nyugodtan kezelni egy vitában nagy érték, de a folyamatos érzelemrejtés távolságot teremt.
 
 **Barátság.** A határok betartása megbízható barátot ad; a merev önuralom viszont kevésbé hagyja megmutatkozni a sebezhetőséget.
+
+**Egészség.** Az alvás, az étkezés és a mozgás rendszeressége a legtöbb önszabályozási tervnek az alapja: kialvatlanul és éhesen a késztetés erősebb, ezért a tervek sorrendje: alvás, étel, mozgás, csak azután a nagy elhatározások.
+
+**Pénz.** A nagyobb vásárlásnál a „huszonnégy óra szabály” (egy napot várni) a ha-akkor terv egyik formája.
+
+**Digitális szokások.** A telefon, a görgetés és a játék a mai önszabályozás gyakori terepe (Réka esetében is); az értesítések kikapcsolása és a telefon másik szobába tétele itt is a környezet átrendezése.
 
 **Család.** A gyerekek a szülői reakciókból tanulják az indulatok kezelését, ezért a „nem csinálom jól” érzésnél hasznosabb a javítás megmutatása.
 
@@ -93,7 +97,9 @@ Fenntartó kör: az elfojtás időleges nyugalmat ad, a visszatartott feszülts�
 
 ## Megkülönböztetés
 
-**Önszabályozás és önuralom.** Az önuralom szűkebb: a visszatartásra utal. Az önszabályozás a kezelés teljes tárháza, beleértve a felismerést és a helyzet átrendezését.
+**Önszabályozás és önuralom.** Köznyelvi megkülönböztetés, nem kutatási definíció: az önuralom szűkebb, a visszatartásra utal. Az önszabályozás a kezelés teljes tárháza, beleértve a felismerést és a helyzet átrendezését.
+
+**Önszabályozás és érzelemszabályozás (DERS).** Az önszabályozás itt tágabb: célokat, szokásokat, késztetéseket is felölel; az érzelemszabályozási nehézségeket a [ders.total](ders.total) és a [ders.strat](ders.strat) mérik részletesebben. Az itteni három állítás önmagában nem mondja meg, hogy az érzelmeiddel hogyan bánsz.
 
 **Önszabályozás és érzelemelfojtás.** Az elfojtás (Gross és John, 2003) a megjelenést tartja vissza, de az érzést nem oldja. Az újraértékelés az értelmezést változtatja.
 
@@ -103,7 +109,7 @@ Fenntartó kör: az elfojtás időleges nyugalmat ad, a visszatartott feszülts�
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A három tartomány a felület sajátja, a 3–15-ös összegre rajzolták; kutatási norma nem áll mögötte.
+A három tartomány a felület saját megállapodása, a 3–15-ös összegre rajzolták; kutatási norma nem áll mögötte.
 
 **Alacsony (3–7).** Úgy érzed, nehezen irányítod az indulataidat, szokásaidat vagy lemondásaidat. Lehet fáradtság, túlterheltség vagy az, hogy másra összpontosítasz.
 
@@ -134,14 +140,14 @@ Réka a tanulás idejére a telefont a folyosóra viszi, és a kérdéseit előr
 
 Laci a munkahelyén nyugodt marad még feszült tárgyalásokon is, hazaérve viszont heteken át felgyülemlett feszültség robban ki. A párja egyre jobban fél a kitörésektől.
 
-[példa] A nappali uralkodás és az esti kitörés ugyanannak az elfojtásnak két oldala is lehet.
+[példa] A nappali uralkodás és az esti kitörés lehet, hogy ugyanannak az elfojtásnak két oldala; ez az eset értelmezése, nem általános szabály.
 
 > „Mikor érezted utoljára, hogy dühös vagy, még a nap közben?”
 > „A tárgyalás alatt. Lenyeltem.”
 > „És mit csináltál vele?”
 > „Semmit. Aztán hazaértem.”
 
-Laci a nap végén tíz perc sétával kiszellőztet, és megkéri a párját, hogy hívja ki, ha elfajul a hangnem.
+Laci a nap végén tíz perc sétával kiszellőztet, és megállapodnak a párjával egy jelben, amellyel bármelyikük szünetet kérhet, ha emelkedik a hangnem. A szünetet ő maga tartja be; a párja félelme nem az ő feladata.
 
 [kérdés] Mi történik a tartósan visszatartott érzésekkel, mielőtt kikerülnének?
 
@@ -193,7 +199,7 @@ Tedd nehezebben elérhetővé azt, amitől el akarsz tartózkodni, és könnyebb
 
 Figyeld meg, milyen testi jelet észlelsz, mielőtt egy erős érzés eluralkodik. Írd fel, hány perccel előbb.
 
-*Vigyázz:* megfigyelés, nem önítélet.
+*Vigyázz:* megfigyelés, nem önítélet. Ha a testi jel pánikhoz vagy disszociációhoz (elszakadás-érzés, „nem vagyok jelen”) hasonlít, hagyd abba, és kérj segítséget szakembertől.
 
 ### 4. Tervezett pihenés
 
@@ -209,4 +215,4 @@ Figyeld meg, milyen testi jelet észlelsz, mielőtt egy erős érzés eluralkodi
 
 [magyarázat] A kérdőíves önkontroll és a három állításos rövid skála egyaránt önjellemzés, nem megfigyelt viselkedés.
 
-Kérdőívünk a szöveg szerint is csak tájékozódásra jó: a fordítás ellenőrizetlen, a sávok kitalált határok, és az erősségek között nincs rangsor. Ha az indulataid, az evésed, az ivásod vagy más szokásod fölött tartósan elveszíted az irányítást, pszichológus, pszichiáter vagy addiktológus tud segíteni. Elviselhetetlen pillanatban a 116-123-as Lelki Elsősegély vonalat hívhatod, közvetlen életveszélynél pedig a 112-t.
+Ez a kérdőív csak tájékozódásra jó: a fordítás ellenőrizetlen, a sávok az oldal saját megállapodásai, és az erősségek között nincs rangsor. Ha az indulataid, az evésed, az ivásod vagy más szokásod fölött tartósan elveszíted az irányítást, pszichológus, pszichiáter vagy addiktológus tud segíteni. Ha a kitöréseid bántalmazásba csapnak át (üvöltés, fenyegetés, tárgyak dobálása, bántás), vagy a párod fél tőled, szakemberre van szükség (pszichológus, indulatkezelő program): ez nem csak önszabályozási kérdés. Elviselhetetlen pillanatban a 116-123-as Lelki Elsősegély vonalat hívhatod, közvetlen életveszélynél pedig a 112-t.

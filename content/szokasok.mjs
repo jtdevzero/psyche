@@ -81,8 +81,8 @@ makeTest({
   header:{status:'valid',statusText:'Az eredeti skála validált · Tangney, Baumeister & Boone (2004) · a helyi fordítás nem validált',
     eyebrow:'Brief Self-Control Scale · June P. Tangney, Roy F. Baumeister & Angie Luzio Boone',
     title:'Mennyire tudsz <em style="color:#10b981">ellenállni</em> a pillanatnak',
-    lead:'Az önkontroll az a képesség, hogy a pillanatnyi késztetést felülírd egy fontosabb, hosszabb távú cél kedvéért. A kutatások szerint ez jobban előrejelzi a tanulmányi és munkahelyi eredményeket, a kapcsolatok minőségét és az egészségmagatartást, mint az intelligencia.',
-    intro:'<p><strong>Kitöltés:</strong> mennyire jellemzőek rád az alábbi állítások? Kilenc állítás fordított pontozású.</p><p>Eredmény: 1–5 átlag. Tájékozódó sávok a skála harmadai szerint.</p>'},
+    lead:'Az önkontroll az a képesség, hogy a pillanatnyi késztetést felülírd egy fontosabb, hosszabb távú cél kedvéért. Az eredeti kutatás szerint a magasabb önkontroll jobb tanulmányi átlaggal, jobb alkalmazkodással, jobb kapcsolatokkal és kevesebb falási vagy alkoholproblémával járt együtt; ez egyetemista és nem klinikai mintákon, önbeszámolóval mért összefüggés.',
+    intro:'<p><strong>Kitöltés:</strong> mennyire jellemzőek rád az alábbi állítások? Kilenc állítás fordított pontozású.</p><p>Eredmény: 1–5 átlag. Tájékozódó sávok az oldal saját megállapodása szerint (2,67 és 3,67).</p>'},
   sections:[{title:'13 állítás',desc:'',items:[
     {s:'p',t:'Jól ellenállok a kísértéseknek.'},
     {s:'p',t:'Nehezen hagyom el a rossz szokásaimat.',r:true},
