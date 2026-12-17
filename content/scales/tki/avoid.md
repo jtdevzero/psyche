@@ -24,9 +24,9 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-A skála öt tétele 1–5-ig értékelhető, az eredmény az átlag. A tételek a feszült témák kerüléséről, a vita halogatásáról, a nyílt nézeteltérés vállalásának nehézségéről, a kivonulásról és arról szólnak, hogy a problémát hagyod-e „magától megoldódni”. Fordított tétel nincs.
+A skála öt tétele 1–5-ig értékelhető, az eredmény az átlag. A tételek a feszült témák kerüléséről, a vita halogatásáról, a nyílt nézeteltérés vállalásának nehézségéről, a kivonulásról és arról szólnak, hogy a problémát hagyod-e „magától megoldódni”. Fordított tétel nincs. Példaként: „Ha lehet, kerülöm a feszült témákat” és „Ha konfliktus alakul ki, inkább kivonulok a helyzetből”. A modell két tengelyén (önérvényesítés és együttműködés) az elkerülés a bal alsó sarokban áll: a saját igényt sem viszed, a másikét sem veszed fel, így a tételek egyaránt lehetnek tudatos döntések és menekülések.
 
-A TKI védett kereskedelmi tesztkészlet, kényszerválasztós formában. Ami itt van, az saját, rövid Likert-lista, amely a hivatalossal való azonosságot nem igényli, és amelynek magyar validációját nem találtam. A tanulmányok részben az eredeti TKI-val, részben más eszközökkel készültek.
+A TKI védett kereskedelmi tesztkészlet, kényszerválasztós formában. Ami itt van, az saját, rövid Likert-lista, amely nem azonos a hivatalos TKI-val, és amelynek magyar validációját nem találtam. A tanulmányok részben az eredeti TKI-val, részben más eszközökkel készültek.
 
 A pontszám nem mondja meg, hogy félsz-e, hogy gyáva vagy-e, vagy hogy a visszahúzódásod mögött mi áll: lehet nyugodt belátás, de szorongás is. A kérdőív azt sem tudja, a kivonulásod megoldás volt-e vagy menekülés. Nem diagnosztizál szorongást és nem helyettesít kötődési kérdőívet.
 
@@ -34,11 +34,13 @@ A pontszám nem mondja meg, hogy félsz-e, hogy gyáva vagy-e, vagy hogy a vissz
 
 A modell két tengelyén az elkerülés mindkettőn alacsony: sem önérvényesítés, sem együttműködés. Nem „semmit sem teszek”, hanem aktív döntés is lehet: elhalasztom, kivárom, kiszállok.
 
-A sor így néz ki. Kiváltó helyzet: feszült témába kerülsz, vagy valaki éles hangot üt meg. A gondolat: „ennek most nincs ideje” vagy „ebből baj lesz”. Az érzés: nyugtalanság, könnyebbség a kilépéskor. A testben: összehúzódás, szorító gyomor, rövid légzés, majd a menekülés enyhülése. Viselkedés: témaváltás, hallgatás, kimenekülés, napirend halogatása. Következmény: rövid távon enyhül a feszültség; hosszabb távon a téma visszatér, és a kerülés megerősödik.
+[modell] A kör így néz ki. Kiváltó helyzet: feszült témába kerülsz, vagy valaki éles hangot üt meg. A gondolat: „ennek most nincs ideje” vagy „ebből baj lesz”. Az érzés: nyugtalanság, könnyebbség a kilépéskor. A testben lehet összehúzódás, szorító gyomor, rövid légzés, majd a menekülés enyhülése, de ez egyénenként eltér. Viselkedés: témaváltás, hallgatás, kimenekülés, napirend halogatása. Következmény: rövid távon enyhül a feszültség; hosszabb távon a téma visszatér, és a kerülés megerősödik.
 
 [kutatás] Bruce és munkatársai 2024-ben 1471 amerikai felnőttnél azt találták, hogy a magasabb konfliktuskerülésű csoportok a pszichés distressz mérésén magasabb pontszámot mutattak, mint az alacsonyabbak, férfiaknál és nőknél egyaránt. A magas konfliktusmegoldás-csoport distressze alacsonyabb volt. A vizsgálat keresztmetszeti, ezért nem dönti el az irányt, és más (családi) konfliktuseszközöket használt, mint a TKI.
 
-[kutatás] A 126 egészségügyi hallgatóra épülő 2007-es felmérés szerint a résztvevők nagyjából fele két vagy több stílusban is a normák felső szintjén volt, leggyakrabban elkerülésben és alkalmazkodásban; a nem ápoló szakoknál az elkerülés volt az első.
+[kutatás] A 126 egészségügyi hallgatóra épülő 2007-es felmérés (Sportsman és Hamilton, a hivatalos TKI-val) szerint a résztvevők alig több mint fele két vagy több módban is a normák 75. percentilise fölött volt, jellemzően elkerülésben és alkalmazkodásban. Az ápolóhallgatóknál a kompromisszum, majd az elkerülés volt a leggyakoribb, a többi egészségügyi szakon az elkerülés, utána a kompromisszum és az alkalmazkodás.
+
+[kutatás] Kulesa és munkatársai 2023-ban 57, két alkalommal 45 első éves gyermekgyógyász-rezidenst követtek hat hónapon át. A válaszadók fele váltott meghatározó konfliktusmódot, és aki váltott, többnyire az egyik kis önérvényesítésű módból (elkerülés vagy alkalmazkodás) lépett a másikba. A kis minta miatt ez csak jelzés.
 
 ## Honnan alakulhat ki {d}
 
@@ -47,8 +49,6 @@ Azt, hogy nálad mi vezetett ide, kérdőív nem mondja meg; a következő magya
 [modell] Az első a védelem: aki korábban azt tapasztalta, hogy a vita veszélyes (hangos, megalázó vagy kiszámíthatatlan volt), az elkerülést biztonsági stratégiaként tanulhatta. Ez azonban nem szükségszerű, és nem kizárólag családi eredetű.
 
 [magyarázat] A második a közeg: sok helyen a nyílt ellentmondás udvariatlan, a harmónia érték. A harmadik a hangoltság: aki érzékenyebben veszi a feszültséget, hamarabb lép ki. A negyedik a hatalmi helyzet: ahol kevés a mozgástered, a hallgatás ésszerű is lehet.
-
-[kutatás] A rezidenseket két alkalommal mérő 2023-as követéses vizsgálatban a fiatal orvosok fele váltott meghatározó módot, és aki váltott, többnyire az egyik kis önérvényesítésű módból (elkerülés vagy alkalmazkodás) lépett a másikba. Ez a két mód rokonságára utal, nem az eredetükre.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -100,7 +100,7 @@ A fenntartó kör: elkerülés, megkönnyebbülés, a probléma megmarad, a köv
 
 **Elkerülő és alkalmazkodó.** Az alkalmazkodó engedi a másiknak, amit szeretne, az elkerülő a témát hagyja el.
 
-**Elkerülő és lehűlésre váró.** A „most nem, holnap igen” tudatos időzítés, nem elkerülés.
+**Elkerülő és lehűlésre váró.** A „most nem, holnap igen” tudatos időzítés, nem elkerülés. Segít a megkülönböztetésben néhány kérdés: Meg tudom mondani, mikorra halasztom? Visszatérek rá akkor is, ha kényelmetlen? Megkönnyebbülés vagy inkább szorítás marad bennem a halasztás után? Ha a válaszok többsége nem, akkor inkább elkerülésről van szó. Tudatos időzítésnél a téma lezáratlan marad, de nem tűnik el.
 
 **Elkerülő és kötődési elkerülés.** A kötődésben az elkerülés a közelség elől való visszahúzódás (lásd ECR/Kötődés elkerülés); itt a konfliktus elől.
 
@@ -122,11 +122,11 @@ Egyik tartomány sem erény vagy hiba.
 
 ## Esetek
 
-Kitalált szereplők: Zsolt, Mónika és Gyula.
+Kitalált szereplők: Dénes, Mónika és Gyula.
 
-### Zsolt, 29 éves, logisztikai ügyintéző
+### Dénes, 29 éves, logisztikai ügyintéző
 
-Zsolt főnöke évek óta többet bíz rá, mint amennyi a szerződésében áll. Zsolt nem szól, és mindig „oké”-t mond. Egy este nem tud aludni.
+Dénes főnöke évek óta többet bíz rá, mint amennyi a szerződésében áll. Dénes nem szól, és mindig „oké”-t mond. Egy este nem tud aludni.
 
 [példa] Az elkerülés itt konkrét árat jelent: több munka, kevesebb pihenés, neheztelés.
 
@@ -134,31 +134,27 @@ Zsolt főnöke évek óta többet bíz rá, mint amennyi a szerződésében áll
 > „Igen, de nem akartam szólni.”
 > „Mi lenne, ha csak azt kérnéd, hogy egyet átvegyek?”
 
-Zsolt a következő héten egyetlen feladatot ad át, és ez már elég.
-
-Mire érdemes figyelni? Már egy kis kérés is kimondás.
+Dénes a következő héten egyetlen feladatot ad át. Ez egy lépés, a főnökével még nem beszélt arról, mennyit vállal.
 
 [kérdés] Melyik kérésedet nem mondtad ki, mert nem akartál zavart okozni?
 
 ### Mónika, 44 éves, tanár
 
-Mónika a férjével nem beszéli meg a pénzügyeket, mert ilyenkor mindig hangos vita lesz. Hónapok óta ugyanazon a pontnál kezdődik a csend.
+Mónika a férjével nem beszéli meg a pénzügyeket, mert ilyenkor a férje általában felemeli a hangját, és a beszélgetés vitába fordul. Hónapok óta ugyanazon a pontnál kezdődik a csend.
 
 [példa] Itt az elkerülés védelmi funkciót tölt be: Mónika a hangos vitát akarja elkerülni. Nem gyengeség, de a téma érintetlen marad.
 
-> „Beszéljünk a számlákról, de nyugodtan.”
-> „És ha megint kiabálni fogsz?”
-> „Akkor szünetet kérek.”
+> Mónika: „Beszéljünk a számlákról, de nyugodtan.”
+> A férje: „Jó, de ha felemelem a hangom, szólj.”
+> Mónika: „Akkor szünetet kérek.”
 
-Megállapodnak, hogy bármelyikük kérhet tíz perc szünetet.
-
-Mire érdemes figyelni? Az előre megbeszélt kivonulás már nem menekülés.
+Megállapodnak, hogy bármelyikük kérhet tíz perc szünetet. Ez akkor működik, ha a hangosság ritka és nem fenyegető. Ha a férj rendszeresen kiabál, megaláz vagy fenyeget, az már nem kommunikációs, hanem biztonsági kérdés: ilyenkor a szünet kérése nem elég, és a segítségkérés (lásd az utolsó szakaszt) az első lépés.
 
 [kérdés] Mitől lenne számodra kevésbé fenyegető ez a beszélgetés?
 
 ### Gyula, 67 éves, nyugdíjas
 
-Gyula szerint a konfliktus oka a „kedvetlen” világ, ő már nem akar vitatkozni. A fia ritkán látogatja, és Gyula nem kérdezi, miért.
+Gyula szerint manapság mindenki ingerlékeny, és ő már nem akar vitatkozni. A fia ritkán látogatja, és Gyula nem kérdezi, miért.
 
 [példa] A kimondatlan kérdés helyén távolság van. Lehet, hogy a fia nem is haragszik.
 
@@ -167,13 +163,9 @@ Gyula szerint a konfliktus oka a „kedvetlen” világ, ő már nem akar vitatk
 > „Tényleg?”
 > „Hiányzol.”
 
-Gyula ezt ki tudta mondani.
-
-Mire érdemes figyelni? A hallgatás mögött vágy is lakhat.
+Gyula ezt ki tudta mondani, bár a fia válasza nem oldott meg mindent.
 
 [kérdés] Kinek mondanád ki, ami hiányzik?
-
-**Mit mutat a három történet együtt?** Zsolt egy kis kérést mondott ki, Mónika a kivonulást szabályozta, Gyula a vágyát nevezte meg. Mindhárom kis lépés volt.
 
 ## Kommunikációs példák
 
@@ -222,7 +214,7 @@ Vedd észre, hol jelentkezik a menekülési szándék, és lélegezz lassan hár
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a kerülés miatt munkád vagy fontos kapcsolataid sérülnek, tartós szorongás vagy lehangoltság kísér, vagy a vitát bántás, fenyegetés jelenti, pszichológus vagy pszichoterapeuta tud segíteni. Önsértő gondolat esetén a 116-123 telefonszámon kaphatsz meghallgatást, közvetlen veszélyben a 112 hívható. Ha bántalmazás ér, a visszavonulás nem hiba: védelmet kérj.
+Ha a kerülés miatt munkád vagy fontos kapcsolataid sérülnek, tartós szorongás vagy lehangoltság kísér, vagy a vitát bántás, fenyegetés jelenti, pszichológus vagy pszichoterapeuta tud segíteni. Önsértő gondolat esetén a 116-123 telefonszámon kaphatsz meghallgatást, közvetlen veszélyben a 112 hívható. Ha bántalmazás ér, a visszavonulás nem hiba: védelmet kérj. A visszavonulás akkor önvédelem, ha attól félsz, hogy a vita erőszakba, megalázásba vagy büntetésbe fordul. Kényszerítő vagy kontrolláló kapcsolatra utalhat, ha a másik ellenőrzi, kivel beszélsz és mire költesz, megalázva büntet a vitáért, fenyeget, vagy ha a békét azzal tartod fenn, hogy mindent megteszel, amit mond. Ilyenkor nem az a feladat, hogy jobban kommunikálj. Beszélj egy bizalmas emberrel, és ha közvetlen veszély fenyeget, hívd a 112-t; a 116-123-on is kérhetsz tanácsot.
 
 ## Szakirodalom és korlátok {d}
 

@@ -17,9 +17,9 @@ title: Avoiding mode
 
 ## What the scale measures, and what it doesn't {d}
 
-The five items of the scale are rated from 1 to 5, and the result is the average. The items ask about avoiding tense topics, putting off an argument, finding it hard to stand by an open disagreement, withdrawing, and whether you let a problem "solve itself." There are no reverse-scored items.
+The five items of the scale are rated from 1 to 5, and the result is the average. The items ask about avoiding tense topics, putting off an argument, finding it hard to stand by an open disagreement, withdrawing, and whether you let a problem "solve itself." There are no reverse-scored items. Examples: "If possible, I avoid tense topics" and "If a conflict develops, I rather withdraw from the situation." On the model's two axes (assertiveness and cooperation) avoidance sits in the lower left corner: you neither carry your own need nor take up the other's, so the items can be conscious decisions as well as escapes.
 
-The TKI is a protected commercial test kit in a forced-choice format. What you find here is our own short Likert list, which does not claim to be identical to the official one, and for which I found no Hungarian validation. The studies were done partly with the original TKI and partly with other instruments.
+The TKI is a protected commercial test kit in a forced-choice format. What you find here is our own short Likert list, which is not identical to the official TKI, and for which I found no Hungarian validation. The studies were done partly with the original TKI and partly with other instruments.
 
 The score doesn't tell you whether you are afraid, whether you are a coward, or what lies behind your withdrawal: it can be calm judgment, but it can also be anxiety. The questionnaire also can't tell whether your withdrawal was a solution or an escape. It doesn't diagnose anxiety and it doesn't replace an attachment questionnaire.
 
@@ -27,11 +27,13 @@ The score doesn't tell you whether you are afraid, whether you are a coward, or 
 
 On the model's two axes, avoidance is low on both: neither assertiveness nor cooperation. It isn't "I do nothing" so much as it can be an active decision too: I postpone, I wait it out, I step out.
 
-The sequence looks like this. Trigger: you land in a tense topic, or someone strikes a sharp tone. Thought: "there's no time for this now" or "this will lead to trouble." Feeling: unease, then relief on leaving. In the body: tightening, a clenched stomach, short breathing, then the easing of the escape. Behavior: changing the subject, silence, slipping away, putting the agenda item off. Consequence: in the short run the tension eases; in the longer run the topic returns, and the avoidance gets stronger.
+[modell] The cycle looks like this. Trigger: you land in a tense topic, or someone strikes a sharp tone. Thought: "there's no time for this now" or "this will lead to trouble." Feeling: unease, then relief on leaving. In the body there may be tightening, a clenched stomach, short breathing, then the easing of the escape, though this differs from person to person. Behavior: changing the subject, silence, slipping away, putting the agenda item off. Consequence: in the short run the tension eases; in the longer run the topic returns, and the avoidance gets stronger.
 
 [kutatás] In 2024, Bruce and colleagues found, among 1,471 American adults, that the groups with higher conflict avoidance scored higher on a measure of psychological distress than the lower-scoring groups, for men and women alike. The high conflict-resolution group had lower distress. The study was cross-sectional, so it can't settle the direction, and it used different (family) conflict tools than the TKI.
 
-[kutatás] According to a 2007 survey of 126 health-profession students, roughly half of the participants were at the upper level of the norms in two or more styles, most often in avoiding and accommodating; among the non-nursing majors, avoiding came first.
+[kutatás] According to a 2007 survey of 126 health-profession students (Sportsman and Hamilton, with the official TKI), a little over half of the participants were above the 75th percentile of the norms in two or more modes, typically in avoiding and accommodating. Among nursing students compromise came first, then avoiding; in the other health professions avoiding was the most common, followed by compromise and accommodating.
+
+[kutatás] In 2023 Kulesa and colleagues followed 57 first-year paediatric residents (45 at the second time point) over six months. Half of the respondents switched their dominant conflict mode, and those who switched mostly moved from one low-assertiveness mode (avoiding or accommodating) to the other. Because of the small sample this is only an indication.
 
 ## Where it may come from {d}
 
@@ -40,8 +42,6 @@ A questionnaire can't tell you what led you here; the following explanations can
 [modell] The first is protection: someone who earlier experienced that arguing was dangerous (loud, humiliating or unpredictable) may have learned avoidance as a safety strategy. This is not inevitable, though, and it does not come exclusively from the family.
 
 [magyarázat] The second is the environment: in many places open contradiction is impolite, and harmony is a value. The third is tuning: someone who picks up tension more sensitively steps out sooner. The fourth is the power position: where you have little room to move, silence can also be sensible.
-
-[kutatás] In a 2023 follow-up study that measured residents on two occasions, half of the young doctors switched their dominant mode, and those who switched mostly moved from one low-assertiveness mode (avoiding or accommodating) to the other. This points to the kinship of these two modes, not to their origin.
 
 ## Unmet needs and inner conflict
 
@@ -93,7 +93,7 @@ The maintaining cycle: avoidance, relief, the problem remains, the tension is gr
 
 **Avoiding and accommodating.** The accommodating person lets the other have what they want; the avoiding person leaves the topic.
 
-**Avoiding and waiting for things to cool down.** "Not now, tomorrow yes" is deliberate timing, not avoidance.
+**Avoiding and waiting for things to cool down.** "Not now, tomorrow yes" is deliberate timing, not avoidance. A few questions help to tell them apart: Can I say when I will postpone it to? Will I come back to it even if it is uncomfortable? Is relief or tightness left in me after postponing? If most answers are no, it is more likely avoidance. With deliberate timing the topic stays open, but it does not disappear.
 
 **Avoiding and attachment avoidance.** In attachment, avoidance is withdrawal from closeness (see ECR/Attachment avoidance); here it is from conflict.
 
@@ -115,11 +115,11 @@ No range is a virtue or a flaw.
 
 ## Cases
 
-Fictional characters: Zsolt, Mónika and Gyula.
+Fictional characters: Dénes, Mónika and Gyula.
 
-### Zsolt, 29, logistics administrator
+### Dénes, 29, logistics administrator
 
-For years Zsolt's boss has been handing him more than is in his contract. Zsolt doesn't speak up and always says "okay." One evening he can't sleep.
+For years Dénes's boss has been handing him more than is in his contract. Dénes doesn't speak up and always says "okay." One evening he can't sleep.
 
 [példa] Here avoidance has a concrete price: more work, less rest, resentment.
 
@@ -127,31 +127,27 @@ For years Zsolt's boss has been handing him more than is in his contract. Zsolt 
 > "Yes, but I didn't want to say anything."
 > "What if you only asked them to take over one thing?"
 
-The following week Zsolt hands over a single task, and that is already enough.
-
-What is worth noticing? Even a small request is a way of saying it out loud.
+The following week Dénes hands over a single task. That is one step; he has not yet talked to his boss about how much he takes on.
 
 [kérdés] Which request of yours have you not voiced because you didn't want to cause a disturbance?
 
 ### Mónika, 44, teacher
 
-Mónika doesn't discuss finances with her husband, because it always turns into a loud argument. For months the silence has begun at the same point.
+Mónika doesn't discuss finances with her husband, because when they do, her husband usually raises his voice and the conversation turns into an argument. For months the silence has begun at the same point.
 
 [példa] Here avoidance serves a protective function: Mónika wants to avoid the loud argument. It isn't weakness, but the topic stays untouched.
 
-> "Let's talk about the bills, but calmly."
-> "And what if you start shouting again?"
-> "Then I'll ask for a break."
+> Mónika: "Let's talk about the bills, but calmly."
+> Her husband: "Okay, but if I raise my voice, tell me."
+> Mónika: "Then I'll ask for a break."
 
-They agree that either of them can ask for a ten-minute break.
-
-What is worth noticing? A withdrawal agreed in advance is no longer an escape.
+They agree that either of them can ask for a ten-minute break. This works if the loudness is rare and not threatening. If the husband regularly shouts, humiliates or threatens, that is no longer a communication issue but a safety issue: asking for a break is not enough then, and asking for help (see the last section) is the first step.
 
 [kérdés] What would make this conversation less threatening for you?
 
 ### Gyula, 67, retired
 
-Gyula says the cause of conflict is the "joyless" world, and he no longer wants to argue. His son rarely visits, and Gyula doesn't ask why.
+Gyula says these days everyone is irritable, and he no longer wants to argue. His son rarely visits, and Gyula doesn't ask why.
 
 [példa] Where the unspoken question should be, there is distance. It's possible that his son isn't even angry.
 
@@ -160,13 +156,9 @@ Gyula says the cause of conflict is the "joyless" world, and he no longer wants 
 > "Really?"
 > "I miss you."
 
-Gyula was able to say this.
-
-What is worth noticing? Behind silence there can also live a longing.
+Gyula was able to say this, though his son's answer did not settle everything.
 
 [kérdés] Who would you tell what you are missing?
-
-**What do the three stories show together?** Zsolt voiced a small request, Mónika regulated the withdrawal, Gyula named his longing. All three were small steps.
 
 ## Communication examples
 
@@ -215,10 +207,10 @@ Notice where the urge to flee shows up, and breathe slowly three times before yo
 
 ## When is it worth seeking help?
 
-If avoidance is damaging your work or important relationships, if it comes with lasting anxiety or low mood, or if the argument means being hurt or threatened, a psychologist or psychotherapist can help. If you have thoughts of hurting yourself, you can get a listening ear on the 116-123 phone number (Hungary), and in immediate danger you can call 112. If you are outside Hungary, call your local emergency number (112 in the EU). If you are being abused, withdrawing is not a mistake: ask for protection.
+If avoidance is damaging your work or important relationships, if it comes with lasting anxiety or low mood, or if the argument means being hurt or threatened, a psychologist or psychotherapist can help. If you have thoughts of hurting yourself, you can get a listening ear on the 116-123 phone number (Hungary), and in immediate danger you can call 112. If you are outside Hungary, call your local emergency number (112 in the EU). If you are being abused, withdrawing is not a mistake: ask for protection. Withdrawal is self-defense if you fear that the argument will turn into violence, humiliation or punishment. A coercive or controlling relationship may be indicated if the other person monitors whom you talk to and what you spend, punishes you with humiliation for arguing, threatens you, or if you keep the peace by doing everything they say. Then the task is not to communicate better. Talk to a trusted person, and if there is immediate danger, call 112; on 116-123 you can also ask for advice.
 
 ## Literature and limits {d}
 
-[kutatás] Foundations: Bruce 2024 (conflict avoidance and distress), Sportsman 2007 (students), Labrague 2018 (nurses; avoiding and competing were the rarest), Ogunyemi 2010 (the negative relation of avoiding to the faculty's ratings of communication and professionalism) and Kulesa 2023 (style switching). Group-level, non-Hungarian data.
+[kutatás] Foundations: Bruce 2024 (conflict avoidance and distress), Sportsman 2007 (students), Labrague 2018 (nurses; avoiding and competing were the rarest, which differs from the student results of Sportsman 2007: different populations and instruments), Ogunyemi 2010 (the negative relation of avoiding to the faculty's ratings of communication and professionalism) and Kulesa 2023 (style switching). Group-level, non-Hungarian data.
 
 The narrow frame: a short list made here, not validated; not a diagnosis, not a type; no professional has reviewed it; we do not claim it matches the official one.

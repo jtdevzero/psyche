@@ -19,13 +19,15 @@ Die Subskala Vorhandensein enthält fünf Aussagen, zum Beispiel „Ich verstehe
 
 Den MLQ haben Steger und Kolleginnen und Kollegen entwickelt, mit zwei getrennten Dimensionen: Vorhandensein und Suche. Naghiyaee und Kolleginnen und Kollegen bestätigten die Zweifaktorenstruktur bei 301 Menschen mit lebensbedrohlicher Erkrankung, und nach Ansicht der Autoren ist der Fragebogen auch dort gut einsetzbar. In derselben Untersuchung hingen die beiden Subskalen positiv miteinander zusammen, sie müssen sich also nicht gegenläufig bewegen.
 
-Dieser ungarische Text ist eine lokale Übersetzung und wurde an keiner ungarischen Stichprobe untersucht. Das „hohe“ Band über 24 ist eine lokale Vereinbarung, kein validiertes Band, und durch keine Quelle gestützt, deshalb betrachte es nicht als Norm. Die Skala zeigt nicht, ob dein Leben objektiv Sinn hat, und sie misst weder Glück noch Religiosität noch Erfolg. Deine Antworten handeln eher davon, wie stimmig sich dein eigener Weg anfühlt, als davon, was du über die großen Fragen denkst.
+Eine ungarische Fassung des MLQ wurde an vier Stichproben (1290 Personen) als zuverlässig und gültig befunden (Martos und Konkolÿ Thege 2012); der Text hier ist eine davon unabhängige lokale Übersetzung, die nicht gesondert untersucht wurde. Das „hohe“ Band über 24 wird auf der Fragebogenseite genannt, wir konnten es aber nicht durch eine Quelle bestätigen; betrachte es als lokale Vereinbarung, nicht als Norm. Die Skala zeigt nicht, ob dein Leben objektiv Sinn hat, und sie misst weder Glück noch Religiosität noch Erfolg. Deine Antworten handeln eher davon, wie stimmig sich dein eigener Weg anfühlt, als davon, was du über die großen Fragen denkst.
 
 ## Wie es funktioniert {d}
 
-[modell] Das Sinnerleben lässt sich aus drei Fäden weben: deinen Zielen (wohin du unterwegs bist), der Verstehbarkeit (ob die Geschichte deines Lebens zusammenpasst) und der Bedeutsamkeit (ob zählt, was du tust). Sind alle drei vorhanden, fällt die Subskala Vorhandensein hoch aus. Li und Kolleginnen und Kollegen fanden bei chinesischen und italienischen Jugendlichen, dass das Vorhandensein mit geringerer psychischer Belastung einherging. Fällt einer der Fäden aus, wenn du zum Beispiel weißt, was du willst, aber nicht siehst, worum es geht, kann auch der Wert aller fünf Aussagen sinken.
+[modell] Das Sinnerleben lässt sich aus drei Fäden weben: deinen Zielen (wohin du unterwegs bist), der Verstehbarkeit (ob die Geschichte deines Lebens zusammenpasst) und der Bedeutsamkeit (ob zählt, was du tust). Sind alle drei vorhanden, fällt die Subskala Vorhandensein hoch aus. Fällt einer der Fäden aus, wenn du zum Beispiel weißt, was du willst, aber nicht siehst, worum es geht, kann auch der Wert aller fünf Aussagen sinken.
 
 [példa] Ágnes ist Lehrerin und mag ihre Arbeit, aber seit einem Monat versteht sie nicht, warum sie sie macht. Der Unterricht ist derselbe wie letztes Jahr. Als ein ehemaliger Schüler sich für eine ihrer alten Stunden bedankt, kehrt die Bedeutsamkeit plötzlich zurück, während die Ziele dieselben geblieben sind.
+
+[kutatás] Li und Kolleg:innen fanden bei chinesischen (N = 270) und italienischen (N = 279) Jugendlichen, dass das Vorhandensein von Sinn mit geringerer psychischer Belastung einherging, die Suche nach Sinn dagegen mit höherer, in beiden Stichproben ähnlich stark.
 
 [kutatás] Nach dem Überblick von Heintzelman und King bewerten Menschen in verschiedenen Stichproben den Sinn ihres Lebens typischerweise über dem Mittelpunkt der Skala. Czekierda und Kolleginnen und Kollegen fanden bei der Auswertung von 66 Studien (insgesamt 73 546 Personen) einen schwachen bis mäßigen Zusammenhang zwischen Sinnerleben und körperlicher Gesundheit, den stärksten mit subjektiven Gesundheitsmaßen. Nach der Metaanalyse von Boreham und Schutte, die 99 Stichproben umfasst, hängt das Gefühl von Lebensziel (purpose in life) stark und negativ mit Depression zusammen, etwa r = −0,49, und etwa r = −0,36 mit Angst. Das ist ein verwandtes, aber nicht genau dasselbe Konzept wie das Vorhandensein im MLQ.
 
@@ -37,7 +39,7 @@ Warum du gerade so viel Sinn hast, verrät der Fragebogen nicht. Mehrere Wege si
 
 [modell] Ein Weg sind Beziehungen: Wer als Kind von verlässlichen Erwachsenen umgeben war und erlebt hat, dass er zählt, kann sein eigenes Leben leichter als bedeutsam empfinden. Ein anderer ist die Tätigkeit: Eine lange übernommene Aufgabe, ein Beruf, eine Rolle, eine Gemeinschaft oder der Glaube geben ein Ziel. Ein dritter ist das Verstehen: Die Ereignisse des Lebens lassen sich zu einer zusammenhängenden Geschichte ordnen.
 
-[kutatás] Negru-Subtirica und Kolleginnen und Kollegen begleiteten 1062 Jugendliche über ein Schuljahr. Sie fanden, dass übernommene Bindungen und das Vorhandensein von Sinn sich gegenseitig verstärkten und dass grüblerisches Erkunden die Chance auf ein klares Sinnerleben verringerte.
+[kutatás] Negru-Subtirica und Kolleginnen und Kollegen begleiteten 1062 Jugendliche über ein Schuljahr. Sie fanden, dass Verpflichtungen und das Vorhandensein von Sinn sich gegenseitig verstärkten und dass grüblerisches Erkunden die Chance auf ein klares Sinnerleben verringerte.
 
 [kutatás] Parks theoretischer Überblick trennt den „hergestellten Sinn“ (meaning made) von der Sinnsuche und sieht die Qualität des hergestellten Sinns als mindestens ebenso wichtig an wie seine Menge.
 
@@ -79,6 +81,8 @@ Das Sinnerleben bewegt sich besonders bei Übergängen: neuer Job, Umzug, Geburt
 
 *Blinde Flecken eines höheren Vorhandenseins.* Verengung des Sinns auf eine Rolle, ein starres Ziel, Unterdrücken von Zweifeln.
 
+[modell] Auch der Lebensabschnitt zählt: Im jungen Erwachsenenalter rückt oft die Suche in den Vordergrund (Beruf, Beziehung, wohin ich gehöre); später die Fragen nach Verlusten, wechselnden Rollen, verbleibenden Beziehungen und Rückblick. Sinnquellen können sich mit dem Alter verschieben, das ist aber keine Regel und lässt sich nicht aus dem Wert ablesen. Bei Jugendlichen fanden Negru-Subtirica und Kolleg:innen, dass sich Verpflichtung und Vorhandensein von Sinn gegenseitig verstärkten.
+
 *Stärken eines niedrigeren Vorhandenseins.* Offenheit für einen Neuanfang, eine kritische Haltung gegenüber den vorgegebenen Rollen.
 
 *Blinde Flecken eines niedrigeren Vorhandenseins.* Gefühl von Ohnmacht, Aufschieben, Rückzug aus Beziehungen.
@@ -89,7 +93,12 @@ Das Sinnerleben bewegt sich besonders bei Übergängen: neuer Job, Umzug, Geburt
 
 **Stimmung (phq9.total).** In einer gedrückten Zeit ist oft auch das Sinnerleben blasser, aber die beiden sind getrennte Dinge, und aus dem Gefühl der Sinnlosigkeit folgt keine Diagnose.
 
-**Suche (mlq.S).** Wer viel sucht, empfindet vielleicht trotzdem viel Sinn. Die beiden Subskalen sind unabhängig, deshalb lohnt es sich, sie gemeinsam zu betrachten.
+**Suche (mlq.S).** Wer viel sucht, empfindet vielleicht trotzdem viel Sinn. Die beiden Subskalen sind ziemlich getrennte Dimensionen, und ihr Zusammenhang hängt von der Stichprobe ab (bei Naghiyaee und Kolleg:innen war er zum Beispiel positiv); deshalb lohnt es sich, sie gemeinsam anzusehen. Vier Konstellationen sind denkbar, jede nur ein Hinweis:
+
+- *Hohes Vorhandensein, wenig Suche:* Dein Leben ergibt Sinn, und du stellst die Frage gerade nicht neu.
+- *Hohes Vorhandensein, viel Suche:* Du hast eine Richtung und forschst weiter.
+- *Niedriges Vorhandensein, viel Suche:* Gefühl von Mangel und aktive Suche, in Übergangsphasen häufig.
+- *Niedriges Vorhandensein, wenig Suche:* Du spürst keinen Sinn und suchst auch nicht; das kann eine pragmatische Lebenshaltung sein oder ein Zeichen von Erschöpfung oder gedrückter Stimmung.
 
 **Glück.** Ein bedeutsames Leben ist nicht immer angenehm: Auch schwere Verpflichtungen können sinnvoll sein.
 
@@ -111,7 +120,7 @@ Die Bänder ordnen dich nicht in eine Rangfolge ein: Sie zeigen, wie sehr sich d
 
 ### Ágota, 33, Familienhebamme
 
-Ágota liebt ihre Arbeit, auf der MLQ-Subskala Vorhandensein hat sie einen hohen Wert erreicht. Gleichzeitig ist sie seit drei Jahren erschöpft. Eines Tages bedankt sich eine Mutter bei ihr, und Ágota bricht in Tränen aus.
+[példa] Ágota liebt ihre Arbeit, auf der MLQ-Subskala Vorhandensein hat sie einen hohen Wert erreicht. Gleichzeitig ist sie seit drei Jahren erschöpft. Eines Tages bedankt sich eine Mutter bei ihr, und Ágota bricht in Tränen aus.
 
 Ihre Kollegin fragt:
 
@@ -125,7 +134,7 @@ Ihre Kollegin fragt:
 
 ### Béla, 52, Unternehmer
 
-Bélas Unternehmen ist pleitegegangen. Sein Wert ist jetzt niedriger als vor einem Jahr. Er sagt: „Alles, was ich aufgebaut habe, ist verloren.“
+[példa] Bélas Unternehmen ist pleitegegangen. Sein Wert ist jetzt niedriger als vor einem Jahr. Er sagt: „Alles, was ich aufgebaut habe, ist verloren.“
 
 Sein Sohn fragt:
 
@@ -138,7 +147,7 @@ Béla beginnt, einmal pro Woche der Fußballmannschaft seines Sohnes zu helfen. 
 
 ### Teréz, 71, Witwe
 
-Teréz sagt, seit dem Tod ihres Mannes habe sie keinen Grund mehr aufzustehen. Ihr Wert ist niedrig, und in letzter Zeit isst sie kaum noch.
+[példa] Teréz sagt, seit dem Tod ihres Mannes habe sie keinen Grund mehr aufzustehen. Ihr Wert ist niedrig, und in letzter Zeit isst sie kaum noch.
 
 Ihre Tochter ruft an:
 
@@ -146,7 +155,9 @@ Ihre Tochter ruft an:
 > „Ich hatte keine Lust.“
 > „Ich komme vorbei und koche.“
 
-Die Tochter nimmt Teréz auch zum Arzt mit, wo neben der Trauer auch die gedrückte Stimmung zur Sprache kommt. Nach den Gesprächen beginnt Teréz wieder, wöchentlich in die Kirche zu gehen.
+Als die Tochter ankommt, fragt sie behutsam: „Mama, hast du schon einmal daran gedacht, dass du nicht mehr weiterleben möchtest?“ Teréz schweigt lange und sagt dann, manchmal komme ihr der Gedanke, wozu sie noch da sei. Die Tochter erschrickt nicht und widerspricht nicht. Sie sagt: „Danke, dass du es mir sagst. Du bleibst damit nicht allein.“ Gemeinsam rufen sie die Hausärztin an; die Tochter gibt der Mutter auch die Nummer 116-123 und fügt hinzu, dass sie bei akuter Gefahr die 112 wählen soll.
+
+Beim Arzt kommt neben der Trauer auch die gedrückte Stimmung zur Sprache. In den folgenden Wochen kommt Teréz langsam voran, nicht geradlinig: In manchen Wochen geht sie in die Kirche, in manchen nicht.
 
 [kérdés] Wem würdest du es sagen, wenn der Sinn ausginge?
 

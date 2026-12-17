@@ -5,7 +5,7 @@ instrument: via
 tier: B
 status: mintafejezet
 review: nincs
-sources: [mayer2008, joseph2010, sened2017, mcgrath2021, seligman2005, butler2003]
+sources: [mayer2008, joseph2010, sened2017, mcgrath2021, butler2003]
 related: [via.love, via.kindness, via.zest, bf.A, bf.E, ders.total, ecr.anx]
 updated: 2026-12-15
 ---
@@ -24,9 +24,9 @@ updated: 2026-12-15
 
 A három állítás: „Jól olvasom mások érzelmeit”, „Tudom, hogyan érzik magukat mások, akkor is, ha nem mondják ki”, „Ügyesen navigálok szociális helyzetekben”. Ötfokú válasz: nem, inkább nem, néha, gyakran, nagyon. A VIA-ban ez az erősség az emberség erénycsoportba tartozik. Az eredeti elmélet szerint a szociális intelligencia mások és a saját érzelmek, motívumok megértésére és a helyzethez illő viselkedésre is vonatkozik; a három tételből ennek főleg a mások érzelmeit olvasó része látszik.
 
-Ez nem képességteszt. Mayer és mtsai (2008) áttekintése az érzelmi intelligenciát az érzelmekről szóló pontos következtetés képességeként tárgyalja, Joseph és Newman (2010) metaanalízise pedig szétválasztja a képességalapú és a „kevert” mérési megközelítést. Önbecslő mondataink inkább a kevertebb, a saját benyomásra támaszkodó fajtához hasonlítanak, ezért azt rögzítik, milyennek látod magad, és nem azt, hányat találsz el.
+Ez nem képességteszt. Mayer és mtsai (2008) áttekintése az érzelmi intelligenciát az érzelmekről szóló pontos következtetés képességeként tárgyalja, Joseph és Newman (2010) metaanalízise pedig szétválasztja a képességalapú és a „kevert” mérési megközelítést. Három önbecslő mondatunk inkább az önbeszámolós, kevert modellekhez áll közel, ezért azt rögzítik, milyennek látod magad, nem azt, hányat találsz el. Korlát: három tételből kevés látszik, és az önkép eltérhet attól, ahogy mások látnak; kiegészítésül kérhetsz visszajelzést olyanoktól, akikben bízol.
 
-Hivatalos VIA-IS-ről itt nincs szó: az alkalmazás három mondatot használ erre az erősségre. A hivatalos eszköz javított változatának pszichometriai hátterét McGrath és Wallace (2021) tárgyalja, de ez nem terjed ki ránk. Magyar validálásról nem találtam közleményt. A kérdőív azt sem mutatja meg, mennyire vagy jó a saját érzelmeid megértésében, és nem mér empátiát.
+Hivatalos VIA-IS-ről itt nincs szó: az alkalmazás három mondatot használ erre az erősségre. A hivatalos eszköz pszichometriai hátterét McGrath és Wallace (2021) tárgyalja, de ez nem terjed ki ránk. Magyar validálásról nem találtam közleményt. A kérdőív nem mér empátiát. A sávok közt azonos összegnél a listában korábbi erősség előz, ezért a szociális intelligencia a kedvesség és a szeretet mögé szorulhat.
 
 ## Hogyan működik {d}
 
@@ -46,7 +46,7 @@ A kérdőív nem árulja el, honnan jön az érzékenységed. Több útvonal is 
 
 [magyarázat] Mindez csak feltevés. A magas pontszám nem igazol semmit a gyerekkorodról, és az alacsony sem hiány.
 
-[kutatás] Butler és mtsai (2003) két kísérletében, ahol idegen nők zaklató témáról beszélgettek, az egyik fél érzelmi elfojtása megzavarta a kommunikációt, növelte a partner vérnyomás-reakcióit, és csökkentette a bizalmas viszony kialakulását. A kutatás nem a szociális intelligenciát mérte, de jelzi, hogy a másik érzéseinek olvasása kölcsönös: attól is függ, mennyit mutatnak meg belőle.
+[kutatás] Butler és mtsai (2003) két kísérletében idegen nők egy felkavaró témáról beszélgettek. Ha az egyik fél elfojtotta az érzelmi megnyilvánulásait, az megzavarta a kommunikációt, növelte a vérnyomás-reakciókat, és csökkentette az összhangot (rapport). A kutatás nem a szociális intelligenciát mérte, de jelzi, hogy a másik érzéseinek olvasása kölcsönös: attól is függ, mennyit mutatnak meg belőle.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -94,7 +94,9 @@ Fenntartó kör: az éberség néha helyesen jelez, ez igazolja az éberséget, 
 
 **Szorongó kötődés (ecr.anx).** A másik jelzéseinek túlzott figyelése a kapcsolati bizonytalanság jele is lehet, nem biztos, hogy ügyesség.
 
-**Autizmus-spektrum és társas nehézségek.** Ha a társas jelzések értelmezése a mindennapokat nehezíti, ez nem hiba és nem jellemhiány; szakember tud segíteni a megértésben.
+**Társas jelzések értelmezésének nehézsége.** Ha a társas jelzések értelmezése tartósan a mindennapokat nehezíti, ez nem hiba és nem jellemhiány; a hátterében sok minden állhat (köztük az autizmus-spektrumhoz tartozó eltérő társas működés is, amely nem betegség, hanem eltérő idegrendszeri működés). Ezt kérdőívből nem lehet megállapítani, erre szakember tud választ adni.
+
+**Szociális intelligencia, érzelmi intelligencia, empátia.** A szociális intelligencia a társas helyzetek megértése és ügyes kezelése. Az érzelmi intelligencia (Mayer és mtsai 2008) az érzelmekről való pontos következtetés képessége: a sajátodéról és másokéról is. Az empátia mások érzéseire való ráhangolódás vagy törődés, és nem mindig jár együtt a helyzet ügyes kezelésével. Mindhárom részben fedi egymást, de nem ugyanaz, és egyiket sem méri ez a három mondat pontosan.
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -106,15 +108,13 @@ Az oldal nem húz sávot, csak sorba rendezi az erősségeket. Az alábbi tartom
 
 **Magas (12–15).** Jól látod magad a társas jelek értelmezésében. A magas pontszám azonban nem garancia a pontosságra, és fárasztó is lehet, ha minden jelet értelmezni kell.
 
-Azonos összegnél a listában korábbi erősség előz, a szociális intelligencia így a kedvesség és a szeretet mögé szorulhat.
-
 ## Esetek
 
 Bence, Vera és Gábor kitalált szereplők, és az ő történeteik is csak lehetséges változatok; a tiéd egész másmilyen lehet.
 
-### Bence, 33 éves, HR-es
+### Bence, 33 éves, óvodapedagógus
 
-Bence magas pontszámot ad, és a kollégái valóban szeretnek hozzá fordulni. Hazaérve viszont üres, és nem tudja, mit érez ő maga.
+Bence magas pontszámot ad, és a szülők és a kollégák valóban szeretnek hozzá fordulni. Hazaérve viszont üres, és nem tudja, mit érez ő maga.
 
 [példa] Bence mások érzéseire hangolt, a sajátjaira kevésbé.
 
@@ -127,14 +127,14 @@ Bence este három percre leül, és leírja, mit érez, mielőtt a telefonhoz ny
 
 [kérdés] Mit éreznél, ha ma csak magaddal foglalkoznál?
 
-### Vera, 45 éves, óvónő
+### Vera, 45 éves, gépészmérnök
 
-Vera szerint ő mindent észrevesz a gyerekeken és a szülőkön, és gyakran gyanakszik, hogy valaki haragszik rá. Előfordul, hogy tévedett.
+Vera szerint ő mindent észrevesz a kollégákon és az ügyfeleken, és gyakran gyanakszik, hogy valaki haragszik rá. Előfordul, hogy tévedett.
 
 [példa] Verának az érzékenysége néha túlértelmezés is, amelyet a kimondás oldhat.
 
 > „Mikor volt, hogy azt hitted, haragszik rád valaki, és kiderült, hogy nem?”
-> „Múlt héten a szülő, aki nem köszönt. Rohant a buszhoz.”
+> „Múlt héten az ügyfél, aki nem köszönt. Rohant a buszhoz.”
 > „Mi lett volna, ha megkérdezed?”
 > „Elpirultam volna, de legalább tudom.”
 
@@ -142,7 +142,7 @@ Vera kitűz egy hetet, amelyben a bizonytalan jelzésről rákérdez, mielőtt v
 
 [kérdés] Melyik feltételezésedet ellenőrizhetnéd kérdéssel?
 
-### Gábor, 58 éves, gépészmérnök
+### Gábor, 58 éves, raktárvezető
 
 Gábor pontszáma alacsony. Szerinte az emberek „bonyolultak”, és a munkahelyén többször kritizálták, hogy nem veszi észre, ha valaki feszült.
 
@@ -153,7 +153,7 @@ Gábor pontszáma alacsony. Szerinte az emberek „bonyolultak”, és a munkahe
 > „Megtehetnéd te is.”
 > „Igen. Nem szoktam.”
 
-Gábor a heti megbeszélés elején megkérdezi a kollégákat, hogyan állnak.
+Gábor a heti megbeszélés elején megkérdezi a kollégákat, hogyan állnak. Eleinte kínos neki, és nem mindig érti a választ.
 
 [kérdés] Mit fogsz megkérdezni a következő beszélgetésben ahelyett, hogy kitalálnád a választ?
 
@@ -168,7 +168,7 @@ Mondatok, amelyek a találgatás helyett a kimondást segítik.
 
 ## Gyakorlatok
 
-Négy ötlet, ha kedved van kipróbálni őket. Ha az érzelmeid felidézése túl sok, vagy önbántó gondolat jelenik meg, szünetet kell tartanod, és érdemes megszólítanod valakit, akiben bízol.
+Négy ötlet, ha kedved van kipróbálni őket. Ha az érzelmeid felidézése túl sok, vagy önbántó gondolat jelenik meg, tarts szünetet, és szólítsd meg valakit, akiben bízol.
 
 ### 1. Kérdés a találgatás helyett
 
@@ -202,10 +202,14 @@ Kérdezd meg valakit, akiben megbízol, mennyire érzi, hogy figyelsz rá.
 
 *Vigyázz:* ne védekezz; elég hallgatni.
 
+## Mikor érdemes segítséget kérni?
+
+Ha a társas helyzetek tartósan szorongással vagy kimerüléssel töltenek el, ha folyton éberen figyeled mások jelzéseit, és ez nem hagy nyugtot, vagy ha egy korábbi bántalmazás után nehezen tudsz biztonságban lenni emberek között, beszélj háziorvossal vagy pszichológussal. Ez nem gyengeség, és nem kell hozzá bizonyítani semmit. Ha úgy érzed, nem bírod tovább, vagy önbántó gondolatok jelennek meg, ne maradj egyedül: a 116-123-as Lelki Elsősegély Telefonszolgálat éjjel-nappal hívható, azonnali veszélyben pedig a 112.
+
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Felhasznált források: az erősségek rendszere (Seligman és mtsai, 2005), az érzelmi intelligencia fogalma és mérése (Mayer és mtsai, 2008; Joseph és Newman, 2010), az empátiás pontosság és az elégedettség kapcsolata (Sened és mtsai, 2017), az elfojtás társas hatásai (Butler és mtsai, 2003) és a VIA-eszköz (McGrath és Wallace, 2021).
+[kutatás] Felhasznált források: az érzelmi intelligencia fogalma és mérése (Mayer és mtsai, 2008; Joseph és Newman, 2010), az empátiás pontosság és az elégedettség kapcsolata (Sened és mtsai, 2017), az elfojtás társas hatásai (Butler és mtsai, 2003) és a VIA-eszköz (McGrath és Wallace, 2021).
 
 [magyarázat] Ezek közül egyik sem az alkalmazás három tételes önbecslését vizsgálta, ezért a következtetések korlátozottak. Az empátiás pontosság adatai párokra vonatkoznak, nem rád egyénileg.
 
-Mit nem lehet innen tudni: az önbecslésből nem látszik, mennyire találod el, amit a másik érez; a fordítás ellenőrizetlen, a tartományok házi beosztások, szakértő nem olvasta. A szociális intelligencia nem diagnózis, és nem érdem. Ha a társas helyzetek tartósan szorongással vagy kimerüléssel töltenek el, érdemes pszichológushoz fordulni. Ha elviselhetetlenné válik az éjszaka, a 116-123-as Lelki Elsősegély vonalon van, aki meghallgat; azonnali veszély esetén a 112 a megoldás.
+Mit nem lehet innen tudni: az önbecslésből nem látszik, mennyire találod el, amit a másik érez; a fordítás ellenőrizetlen, a tartományok házi beosztások, szakértő nem olvasta. A szociális intelligencia nem diagnózis, és nem érdem. Ha a társas helyzetek tartósan szorongással vagy kimerüléssel töltenek el, érdemes pszichológushoz fordulni.

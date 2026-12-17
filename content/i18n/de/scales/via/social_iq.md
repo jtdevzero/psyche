@@ -17,9 +17,9 @@ title: Soziale Intelligenz (VIA)
 
 Die drei Aussagen: „Ich lese die Gefühle anderer gut“, „Ich weiß, wie es anderen geht, auch wenn sie es nicht aussprechen“, „Ich navigiere geschickt durch soziale Situationen“. Fünfstufige Antwort: nein, eher nicht, manchmal, oft, sehr. Im VIA gehört diese Stärke zur Tugendgruppe Humanität. Nach der ursprünglichen Theorie bezieht sich soziale Intelligenz auf das Verstehen der Gefühle und Motive anderer und der eigenen sowie auf situationsangemessenes Verhalten; von den drei Items ist davon vor allem der Teil sichtbar, der die Gefühle anderer liest.
 
-Das ist kein Fähigkeitstest. Die Übersicht von Mayer und Kollegen (2008) behandelt emotionale Intelligenz als die Fähigkeit zu zutreffenden Schlussfolgerungen über Gefühle, und die Metaanalyse von Joseph und Newman (2010) trennt fähigkeitsbasierte und „gemischte“ Messansätze. Unsere Selbsteinschätzungsaussagen ähneln eher der gemischteren Art, die sich auf den eigenen Eindruck stützt, deshalb halten sie fest, als wie du dich siehst, und nicht, wie viele du triffst.
+Das ist kein Fähigkeitstest. Die Übersicht von Mayer und Kollegen (2008) behandelt emotionale Intelligenz als die Fähigkeit zu zutreffenden Schlussfolgerungen über Gefühle, und die Metaanalyse von Joseph und Newman (2010) trennt fähigkeitsbasierte und „gemischte“ Messansätze. Unsere drei Selbsteinschätzungsaussagen stehen den Selbstauskunft-Mischmodellen näher, deshalb halten sie fest, als wie du dich siehst, nicht, wie viele du triffst. Grenze: Drei Items zeigen wenig, und das Selbstbild kann davon abweichen, wie andere dich sehen; ergänzend kannst du Rückmeldung von Menschen erbitten, denen du vertraust.
 
-Das ist nicht das offizielle VIA-IS: Die App verwendet für diese Stärke drei Sätze. Den psychometrischen Hintergrund der überarbeiteten Fassung des offiziellen Instruments behandeln McGrath und Wallace (2021), er erstreckt sich aber nicht auf uns. Eine Veröffentlichung zur ungarischen Validierung habe ich nicht gefunden. Der Fragebogen zeigt auch nicht, wie gut du darin bist, deine eigenen Gefühle zu verstehen, und misst keine Empathie.
+Das ist nicht das offizielle VIA-IS: Die App verwendet für diese Stärke drei Sätze. Den psychometrischen Hintergrund des offiziellen Instruments behandeln McGrath und Wallace (2021), er erstreckt sich aber nicht auf uns. Eine Veröffentlichung zur ungarischen Validierung habe ich nicht gefunden. Der Fragebogen misst keine Empathie. Bei gleicher Summe geht die in der Liste frühere Stärke vor, die soziale Intelligenz kann so hinter Freundlichkeit und Liebe zurückgedrängt werden.
 
 ## Wie sie wirkt {d}
 
@@ -87,7 +87,9 @@ Aufrechterhaltender Kreislauf: Die Wachsamkeit schlägt manchmal zu Recht an, da
 
 **Ängstliche Bindung (ecr.anx).** Übermäßiges Beobachten der Signale des anderen kann auch ein Zeichen von Unsicherheit in der Beziehung sein und nicht unbedingt Geschicklichkeit.
 
-**Autismus-Spektrum und soziale Schwierigkeiten.** Wenn das Deuten sozialer Signale den Alltag erschwert, ist das weder ein Fehler noch ein Charaktermangel; eine Fachperson kann beim Verstehen helfen.
+**Schwierigkeit, soziale Signale zu deuten.** Wenn das Deuten sozialer Signale den Alltag dauerhaft erschwert, ist das weder ein Fehler noch ein Charaktermangel; vieles kann dahinterstehen (auch die andere soziale Funktionsweise im Autismus-Spektrum, die keine Krankheit ist, sondern eine andere Arbeitsweise des Nervensystems). Ein Fragebogen kann das nicht feststellen, eine Fachperson kann es beantworten.
+
+**Soziale Intelligenz, emotionale Intelligenz, Empathie.** Soziale Intelligenz heißt, soziale Situationen zu verstehen und geschickt zu handhaben. Emotionale Intelligenz (Mayer und Kollegen 2008) ist die Fähigkeit, zutreffend über Gefühle zu schlussfolgern: über deine eigenen und die anderer. Empathie ist das Einstimmen auf die Gefühle anderer oder Anteilnahme, und sie geht nicht immer mit dem geschickten Umgang mit der Situation einher. Alle drei überschneiden sich teilweise, sind aber nicht dasselbe, und keines davon misst diese drei Aussagen genau.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
@@ -99,15 +101,13 @@ Die Seite zieht keine Bereiche, sie bringt die Stärken nur in eine Reihenfolge.
 
 **Hoch (12–15).** Du siehst dich als gut im Deuten sozialer Signale. Ein hoher Wert ist jedoch keine Garantie für Genauigkeit und kann auch ermüdend sein, wenn jedes Signal gedeutet werden muss.
 
-Bei gleicher Summe geht die in der Liste frühere Stärke vor, die soziale Intelligenz kann so hinter Freundlichkeit und Liebe zurückgedrängt werden.
-
 ## Fallbeispiele
 
 Bence, Vera und Gábor sind erfundene Figuren, und auch ihre Geschichten sind nur mögliche Varianten; deine kann ganz anders aussehen.
 
-### Bence, 33, im Personalwesen
+### Bence, 33, Kindergartenpädagoge
 
-Bence gibt einen hohen Wert an, und seine Kollegen wenden sich tatsächlich gern an ihn. Wenn er nach Hause kommt, fühlt er sich dagegen leer und weiß nicht, was er selbst fühlt.
+Bence gibt einen hohen Wert an, und die Eltern und Kollegen wenden sich tatsächlich gern an ihn. Wenn er nach Hause kommt, fühlt er sich dagegen leer und weiß nicht, was er selbst fühlt.
 
 [példa] Bence ist auf die Gefühle anderer eingestellt, auf die eigenen weniger.
 
@@ -120,9 +120,9 @@ Am Abend setzt sich Bence drei Minuten hin und schreibt auf, was er fühlt, bevo
 
 [kérdés] Was würdest du fühlen, wenn du dich heute nur mit dir selbst beschäftigen würdest?
 
-### Vera, 45, Kindergärtnerin
+### Vera, 45, Maschinenbauingenieurin
 
-Vera sagt, sie bemerke alles an den Kindern und den Eltern, und sie vermutet oft, dass jemand böse auf sie ist. Es kommt vor, dass sie sich geirrt hat.
+Vera sagt, sie bemerke alles an den Kollegen und den Kunden, und sie vermutet oft, dass jemand böse auf sie ist. Es kommt vor, dass sie sich geirrt hat.
 
 [példa] Bei Vera ist Sensibilität manchmal auch Überinterpretation, die das Aussprechen auflösen kann.
 
@@ -135,7 +135,7 @@ Vera setzt sich eine Woche, in der sie bei einem unsicheren Signal nachfragt, be
 
 [kérdés] Welche deiner Annahmen könntest du mit einer Frage überprüfen?
 
-### Gábor, 58, Maschinenbauingenieur
+### Gábor, 58, Lagerleiter
 
 Gábors Wert ist niedrig. Seiner Meinung nach sind Menschen „kompliziert“, und bei der Arbeit wurde er mehrfach kritisiert, dass er nicht bemerke, wenn jemand angespannt ist.
 
@@ -161,7 +161,7 @@ Sätze, die dir helfen, es auszusprechen, statt zu raten.
 
 ## Übungen
 
-Vier Ideen, wenn du Lust hast, sie auszuprobieren. Wenn das Erinnern an deine Gefühle zu viel ist oder ein selbstverletzender Gedanke auftaucht, musst du eine Pause machen, und es lohnt sich, jemanden anzusprechen, dem du vertraust.
+Vier Ideen, wenn du Lust hast, sie auszuprobieren. Wenn das Erinnern an deine Gefühle zu viel ist oder ein selbstverletzender Gedanke auftaucht, mach eine Pause und sprich jemanden an, dem du vertraust.
 
 ### 1. Eine Frage statt Raten
 
@@ -195,10 +195,14 @@ Frag jemanden, dem du vertraust, wie sehr er oder sie spürt, dass du auf ihn od
 
 *Achte darauf:* Verteidige dich nicht; Zuhören genügt.
 
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Wenn soziale Situationen dich dauerhaft mit Angst oder Erschöpfung erfüllen, wenn du ständig wachsam die Signale anderer beobachtest und das keine Ruhe lässt, oder wenn es dir nach früherer Misshandlung schwerfällt, dich unter Menschen sicher zu fühlen, sprich mit einer Hausärztin, einem Hausarzt oder einer Psychologin. Das ist keine Schwäche, und du musst dafür nichts beweisen. Wenn du das Gefühl hast, nicht mehr zu können, oder selbstverletzende Gedanken auftauchen, bleib nicht allein: Der Lelki Elsősegély Telefonszolgálat (seelische Erste Hilfe) unter 116-123 ist rund um die Uhr erreichbar, bei unmittelbarer Gefahr die 112. Außerhalb Ungarns ruf die lokale Notrufnummer an (112 in der EU).
+
 ## Literatur und Grenzen {d}
 
-[kutatás] Verwendete Quellen: das System der Stärken (Seligman und Kollegen, 2005), Begriff und Messung emotionaler Intelligenz (Mayer und Kollegen, 2008; Joseph und Newman, 2010), der Zusammenhang zwischen empathischer Genauigkeit und Zufriedenheit (Sened und Kollegen, 2017), die sozialen Wirkungen der Unterdrückung (Butler und Kollegen, 2003) und das VIA-Instrument (McGrath und Wallace, 2021).
+[kutatás] Verwendete Quellen: Begriff und Messung emotionaler Intelligenz (Mayer und Kollegen, 2008; Joseph und Newman, 2010), der Zusammenhang zwischen empathischer Genauigkeit und Zufriedenheit (Sened und Kollegen, 2017), die sozialen Wirkungen der Unterdrückung (Butler und Kollegen, 2003) und das VIA-Instrument (McGrath und Wallace, 2021).
 
 [magyarázat] Keine davon untersuchte die Selbsteinschätzung mit drei Items aus der App, deshalb sind die Schlussfolgerungen eingeschränkt. Die Daten zur empathischen Genauigkeit beziehen sich auf Paare, nicht auf dich individuell.
 
-Was man von hier aus nicht wissen kann: Aus einer Selbsteinschätzung geht nicht hervor, wie gut du triffst, was der andere fühlt; die Übersetzung ist ungeprüft, die Bereiche sind hausinterne Einteilungen, und keine Fachperson hat es gelesen. Soziale Intelligenz ist keine Diagnose und kein Verdienst. Wenn soziale Situationen dich dauerhaft mit Angst oder Erschöpfung erfüllen, lohnt es sich, dich an eine Psychologin oder einen Psychologen zu wenden. Wenn die Nacht unerträglich wird, gibt es auf der Leitung der Lelki Elsősegély (seelische Erste Hilfe) unter 116-123 (Ungarn) jemanden, der zuhört; bei unmittelbarer Gefahr ist die 112 die Lösung. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+Was man von hier aus nicht wissen kann: Aus einer Selbsteinschätzung geht nicht hervor, wie gut du triffst, was der andere fühlt; die Übersetzung ist ungeprüft, die Bereiche sind hausinterne Einteilungen, und keine Fachperson hat es gelesen. Soziale Intelligenz ist keine Diagnose und kein Verdienst. Wenn soziale Situationen dich dauerhaft mit Angst oder Erschöpfung erfüllen, lohnt es sich, dich an eine Psychologin oder einen Psychologen zu wenden.

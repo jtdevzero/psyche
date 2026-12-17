@@ -17,19 +17,19 @@ title: Solitäres Verlangen (SDI-2)
 
 Die sechs Aussagen fragen nach dem vergangenen Monat: wie oft du allein sexuell aktiv sein wolltest, ob du ohne Partner Verlangen hattest, ob du dir solitäre sexuelle Aktivität vorgestellt hast, ob du im Lauf des Tages an sexuelle Freude gedacht hast, als niemand bei dir war, und wie stark dein Verlangen ist, wenn du allein bist. Die Fragen sprechen offen, aber ohne ins Detail zu gehen, von Selbstbefriedigung. Deine Antworten liegen zwischen 0 und 8, die Summe beträgt höchstens 48. Der Bereich auf der Oberfläche beruht auf Fünfteln der möglichen Summe: 9 oder weniger sehr niedrig, 10–19 niedrig, 20–28 mittel, 29–38 hoch, über 39 sehr hoch.
 
-Die ursprüngliche Fassung des Fragebogens haben Spector, Carey und Steinberg 1996 verfasst (Spector et al., 1996). Was du hier ausfüllst, ist eine eigene Zusammenstellung und Übersetzung: ob sie genau mit den veröffentlichten Aussagen übereinstimmt, kann ich nicht sagen, und eine ungarische Validierung habe ich nicht gefunden. Vergleiche sie deshalb nicht mit Mittelwerten aus ausländischen Stichproben.
+Die ursprüngliche Fassung des Fragebogens haben Spector, Carey und Steinberg 1996 verfasst (Spector et al., 1996). Was du hier ausfüllst, ist eine eigene Zusammenstellung und Übersetzung: ob Itemzahl, Antwortskalen und Auswertung genau mit dem veröffentlichten SDI-2 übereinstimmen, haben wir nicht Item für Item geprüft (die italienische Validierung verwendete zum Beispiel eine Fassung mit dreizehn Items, Callea und Rossi 2021), und eine ungarische Validierung habe ich nicht gefunden. Vergleiche sie deshalb nicht mit Mittelwerten oder Bändern aus ausländischen Stichproben.
 
 Sie gibt keine Antwort darauf, was aus dem Verlangen wird: Handlung, Unterdrückung oder nur ein flüchtiges Gefühl. Sie sieht auch nicht, ob dich die Häufigkeit stört oder ob sie zu deinen Werten passt. Sie bewertet keine Gewohnheit und stellt kein Krankheitsbild fest. Weil sie nur aus sechs Antworten besteht, kann eine einzige Antwort die Summe kippen lassen, deshalb deute keine kleinen Unterschiede.
 
 ## Wie es funktioniert {d}
 
-[kutatás] Nach der Faktorenanalyse von Spector und Kolleginnen und Kollegen trennt sich das solitäre Verlangen vom partnerbezogenen, und seine interne Reliabilität lag bei 0,96 (Spector et al., 1996). In dem spanischen Datensatz von Moyano und Kolleginnen und Kollegen mit mehr als viertausend Personen blieb das solitäre Verlangen ein eigener Faktor, und dabei fand man keinen Unterschied zwischen Frauen und Männern (Moyano et al., 2017). In der italienischen Stichprobe mit 389 Personen erwies sich die zweidimensionale Struktur als gut (Callea und Rossi, 2021).
+[kutatás] Nach der Faktorenanalyse von Spector und Kolleginnen und Kollegen trennt sich das solitäre Verlangen vom partnerbezogenen, und seine interne Reliabilität lag bei 0,96 (Spector et al., 1996). In zwei spanischen Stichproben (3417 und 677 Personen) fanden Moyano und Kolleg:innen eine dreifaktorielle Struktur, die das partnerbezogene Verlangen in zwei Teile teilt; das solitäre Verlangen blieb ein eigener Faktor, und dabei gab es keinen Unterschied zwischen Frauen und Männern (Moyano et al., 2017). In der italienischen Stichprobe mit 389 Personen erwies sich die zweidimensionale Struktur als gut (Callea und Rossi, 2021).
 
 [magyarázat] Das sind Ergebnisse aus allgemeinen, nicht klinischen Stichproben. Sie zeigen an, dass sich das solitäre Verlangen getrennt messen lässt und kein Nebenprodukt des partnerbezogenen Verlangens ist.
 
-Wie kann das im Alltag funktionieren? Das solitäre Verlangen wird oft vom körperlichen Zustand, vom Alleinsein, von Müdigkeit oder Anspannung geformt: Bei manchen gehört es zum Abschalten am Ende des Tages, bei manchen wird es in Zeiten der Einsamkeit stärker, und bei manchen verstummt es unter Stress. All das ist eine Hypothese, der Fragebogen entscheidet nicht, was bei dir zutrifft.
+[modell] Das solitäre Verlangen wird oft vom körperlichen Zustand, vom Alleinsein, von Müdigkeit oder Anspannung geformt: Bei manchen gehört es zum Abschalten am Ende des Tages, bei manchen wird es in Zeiten der Einsamkeit stärker, und bei manchen verstummt es unter Stress. All das ist eine Hypothese, der Fragebogen entscheidet nicht, was bei dir zutrifft.
 
-Der Zusammenhang zwischen Verlangen und deinem Leben geht in beide Richtungen. Wenn deine sexuellen Gefühle von Scham begleitet sind, kann ihre Unterdrückung die Spannung erhöhen; wenn sie zwanghaft werden, können sie deinem Alltag schaden. Wenn du sie aber bewusst und ruhig annimmst, im Einklang mit deinen Werten, kann auch dieser Teil ein natürlicher Teil der körperlichen Selbsterkenntnis sein.
+[magyarázat] Der Zusammenhang zwischen Verlangen und deinem Leben kann in beide Richtungen gehen. Wenn Scham deine sexuellen Gefühle begleitet, kann es sein, dass ihre Unterdrückung die Spannung erhöht; wenn sie zwanghaft werden, können sie deinem Alltag schaden. Nimmst du sie ruhig und im Einklang mit deinen Werten an, können sie Teil der körperlichen Selbsterkenntnis sein.
 
 ## Woher es kommen kann {d}
 
@@ -68,7 +68,9 @@ Das solitäre Verlangen kann in Einsamkeit, Langeweile, nach Anspannung, nachts 
 
 ## Abgrenzung
 
-**Solitäres und partnerbezogenes Verlangen.** Vom partnerbezogenen Verlangen handelt [sdi.D](sdi.D). **Solitäres Verlangen und Verlangensmangel.** Bei niedrigem solitärem Verlangen kann das partnerbezogene stark sein, und umgekehrt. **Solitäres Verlangen und Zwanghaftigkeit.** Die Häufigkeit des Verlangens ist nicht gleich Zwanghaftigkeit: Letztere handelt vom Verlust der Kontrolle und von schädlichen Folgen, nicht von Zahlen. **Solitäres Verlangen und sexuelles Selbstbild.** [ssss.PL](ssss.PL) fragt nach dem Selbstbild, nicht nach dem Verlangen.
+**Solitäres und partnerbezogenes Verlangen.** Vom partnerbezogenen Verlangen handelt [sdi.D](sdi.D). **Solitäres Verlangen und Verlangensmangel.** Bei niedrigem solitärem Verlangen kann das partnerbezogene stark sein, und umgekehrt. **Die beiden Subskalen zusammen.** Liegen solitäres und partnerbezogenes Verlangen etwa gleichauf, hängt dein Verlangen nicht stark von der Situation ab. Ist das solitäre höher als das partnerbezogene, kann das darauf hindeuten, dass die Beziehung dem Verlangen weniger Raum lässt, es kann aber einfach deine Veranlagung sein. Ist das partnerbezogene höher, wird dein Verlangen eher in der sozialen Situation gelebt. Die beiden Werte sind keine Gegensätze (sdi.D), und keiner ist besser als der andere.
+
+**Solitäres Verlangen und Zwanghaftigkeit.** Die Häufigkeit des Verlangens ist nicht gleich Zwanghaftigkeit: Letztere handelt vom Verlust der Kontrolle und von schädlichen Folgen, nicht von Zahlen. **Solitäres Verlangen und sexuelles Selbstbild.** [ssss.PL](ssss.PL) fragt nach dem Selbstbild, nicht nach dem Verlangen.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
@@ -82,7 +84,7 @@ Die Grenzen der fünf Bereiche (9, 19, 28, 38 Punkte) sind eine hauseigene Verei
 
 ## Fallbeispiele
 
-Kata, Sándor und Mária sind erfundene Figuren; sie stellen drei verschiedene Lebenslagen dar.
+Kata, Sándor, Mária und Luca sind erfundene Figuren; sie stellen vier verschiedene Lebenslagen dar.
 
 ### Kata, 27, Krankenhaus-Physiotherapeutin
 
@@ -92,7 +94,9 @@ Kata übernimmt lange Schichten und hat im Fragebogen unerwartet einen hohen Wer
 > „Was meinst du damit, dass es normal ist?“
 > „Ob andere etwas Ähnliches fühlen.“
 
-[példa] Kata versteht, dass ihr Verlangen nicht gegen ihren Partner gerichtet ist, sondern auch aus den seltenen Treffen und aus der Anspannung stammt. Sie spricht ruhiger mit ihrem Partner darüber.
+[példa] Kata versteht, dass ihr Verlangen nicht gegen ihren Partner gerichtet ist; es kann auch aus den seltenen Treffen und aus der Anspannung stammen. Sie spricht ruhiger mit ihrem Partner darüber, aber die Anspannung verschwindet nicht sofort.
+
+[kérdés] Was würdest du tun, wenn du dir dieselbe Frage selbst stellen müsstest?
 
 ### Sándor, 56, Installateur
 
@@ -102,7 +106,9 @@ Sándor ist Witwer und lebt allein. Auf der Skala hat er einen niedrigen Wert be
 > „Wie schläfst du in letzter Zeit?“
 > „Schlecht. Und viel interessiert mich nicht.“
 
-[példa] Sándor wendet sich an seinen Hausarzt, wo auch gedrückte Stimmung und Trauer zur Sprache kommen. Das Gespräch handelt nicht vom Verlangen, sondern davon, was Sándor verloren hat.
+[példa] Sándor wendet sich an seinen Hausarzt, wo auch gedrückte Stimmung und Trauer zur Sprache kommen. Das Gespräch handelt nicht vom Verlangen, sondern davon, was Sándor verloren hat. Der Arzt empfiehlt auch eine Blutuntersuchung und eine Durchsicht seiner Medikamente; die Trauer geht weiter, und dieses Gespräch ist nur der erste Schritt.
+
+[kérdés] Wem könntest du es sagen, wenn ein wichtiger Teil deines Lebens verschwände und du nicht wüsstest, warum?
 
 ### Mária, 40, Community-Managerin
 
@@ -115,6 +121,18 @@ Mária ist in einer religiösen Familie aufgewachsen, und das solitäre Verlange
 [példa] Mária trennt langsam die Scham vom Verlangen und beginnt, mit einer seelsorgerlichen Vertrauensperson und einer Psychologin darüber zu sprechen, was mit ihrem eigenen Wertesystem vereinbar ist.
 
 [kérdés] Welche Botschaft über deinen Körper hast du als Kind bekommen, die du als Erwachsene oder Erwachsener nicht mehr übernehmen würdest?
+
+### Luca, 23, Student:in
+
+Luca lebt nicht in einer Beziehung und füllt den Fragebogen zum ersten Mal aus. Lucas solitäres Verlangen ist mittel, das partnerbezogene niedrig, und Luca weiß nicht, was er oder sie damit anfangen soll, weil es gerade keinen Partner gibt. Luca ist verlegen, dass das ein „unvollständiges“ Ergebnis sei.
+
+> „Wenn ich nichts zum Vergleichen habe, was bedeutet dann die andere Zahl?“
+> „Wovon, glaubst du, handelt das solitäre Verlangen?“
+> „Von mir. Davon, was ich fühle, wenn ich allein bin.“
+
+[példa] Luca liest die Skala nicht als Mangel, sondern als Momentaufnahme: So viel zeigt sich jetzt. Man muss nicht in einer Beziehung sein, um die eigenen Gefühle kennenzulernen.
+
+[kérdés] Was würde es bedeuten, wenn du die Zahl nicht an deiner Beziehung, sondern nur an deiner jetzigen Lage messen würdest?
 
 ## Kommunikationsbeispiele
 
@@ -144,10 +162,10 @@ Es folgen vier Ideen. Wenn eine davon starke Scham auslöst, leg sie beiseite un
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 
-Wenn sich das Verlangen zwanghaft und unkontrollierbar anfühlt, deine Arbeit, deine Beziehungen, dein Geld oder deine Sicherheit gefährdet, wenn starke Scham, gedrückte Stimmung, Angst oder Schmerzen es begleiten oder wenn du dich nach etwas sehnst, das jemand anderem schaden würde, lohnt es sich, sich an eine Fachperson zu wenden: eine Psychologin oder einen Psychologen, eine Sexualtherapeutin oder einen Sexualtherapeuten, die Hausarztpraxis. Wenn dich Gedanken an Selbstverletzung quälen oder du das Gefühl hast, dir den Boden unter den Füßen wegzuziehen, kannst du bei der Lelki Elsősegély (seelische Erste Hilfe) unter 116-123 (Ungarn) Halt bekommen, und bei Lebensgefahr kann die 112 gerufen werden. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+Wenn sich das Verlangen zwanghaft und unkontrollierbar anfühlt, deine Arbeit, deine Beziehungen, dein Geld oder deine Sicherheit gefährdet, wenn starke Scham, gedrückte Stimmung, Angst oder Schmerzen es begleiten oder wenn du dich nach etwas sehnst, das jemand anderem schaden würde, lohnt es sich, sich an eine Fachperson zu wenden: eine Psychologin oder einen Psychologen, eine Sexualtherapeutin oder einen Sexualtherapeuten, die Hausarztpraxis. Eine Veränderung des Verlangens kann auch auf eine Medikamenten-Nebenwirkung, eine hormonelle oder altersbedingte Veränderung oder eine Krankheit hindeuten; bei einer anhaltenden, unerwarteten Veränderung ist deshalb der Besuch in der Hausarztpraxis der erste Schritt, nicht Scham und nicht Selbstvorwürfe. Wenn dich Gedanken an Selbstverletzung quälen oder du das Gefühl hast, dir den Boden unter den Füßen wegzuziehen, kannst du bei der Lelki Elsősegély (seelische Erste Hilfe) unter 116-123 (Ungarn) Halt bekommen, und bei Lebensgefahr kann die 112 gerufen werden. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Die Unterscheidung zwischen partnerbezogenem und solitärem Verlangen haben Spector et al. (1996) verfasst, die neuere Untersuchung der Struktur Moyano et al. (2017), die italienische Fassung Callea und Rossi (2021). Ich habe ihre Abstracts durchgelesen.
+[kutatás] Die Unterscheidung zwischen partnerbezogenem und solitärem Verlangen haben Spector et al. (1996) verfasst, die neuere Untersuchung der Struktur Moyano et al. (2017), die italienische Fassung Callea und Rossi (2021).
 
 Der Fragebogen auf der Oberfläche ist eine lokale Fassung; dass er mit dem offiziellen SDI-2 identisch ist, behaupte ich nicht. Die Bereiche haben wir selbst festgelegt. Eine fachliche Prüfung gab es nicht, bau keine Diagnose darauf.

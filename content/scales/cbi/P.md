@@ -5,7 +5,7 @@ instrument: cbi
 tier: B
 status: mintafejezet
 review: nincs
-sources: [borritz2006, montgomery2021, li2024, maslach2001, maslach2016, salvagioni2017, koutsimani2019, bianchi2015, demerouti2001]
+sources: [kristensen2005, borritz2006, montgomery2021, li2024, maslach2001, maslach2016, salvagioni2017, koutsimani2019, bianchi2015, demerouti2001]
 related: [cbi.W, grit.PE, pss.E, bf.N, bf.C]
 updated: 2026-12-15
 ---
@@ -24,7 +24,7 @@ updated: 2026-12-15
 
 A személyes kiégés alskála hat kérdést tartalmaz: milyen gyakran vagy fáradt, fizikailag kimerült, érzelmileg kimerült, gondolod azt, hogy „ezt már nem bírom”, érzed magad elcsigázottnak, illetve gyengének és betegségre hajlamosnak. Az öt válaszlehetőség a „soha, szinte soha”-tól a „mindig”-ig terjed (0, 25, 50, 75, 100), az eredmény az átlag.
 
-A CBI-t Borritz és munkatársai fejlesztették egy dán, 2391 fős követéses vizsgálathoz, és három területet fed le: a személyes, a munkához és az ügyfelekhez kötött kiégést. A felület a személyes és a munkához kötött alskálát használja. Nem találtam közlést arról, hogy a magyar mondatok validáltak lennének. Az 50-es és a 75-ös határ nálunk használt beosztás, klinikai küszöbnek nem szabad venni.
+A CBI-t Kristensen és munkatársai fejlesztették (2005). Borritz és munkatársai (2006) a dán PUMA-vizsgálatban, egy 2391 munkavállalót érintő követéses vizsgálatban használták. Három területet fed le: a személyes, a munkához és az ügyfelekhez kötött kiégést. A felület a személyes és a munkához kötött alskálát használja. Nem találtam közlést arról, hogy a magyar mondatok validáltak lennének. Az 50-es és a 75-ös határ nálunk használt beosztás, klinikai küszöbnek nem szabad venni.
 
 A skála nem állapít meg diagnózist, és azt sem mutatja, mi okozza a kimerülést. A tartós fáradtság mögött testi ok (alvászavar, vérszegénység, pajzsmirigybetegség), depresszió vagy gyász is állhat, ezt kizárólag orvosi kivizsgálás tisztázhatja.
 
@@ -50,7 +50,7 @@ A kimerülés okát a kérdőív nem találja meg, ráadásul gyakran több tén
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A kimerülés mögött leggyakrabban a pihenés, a biztonság és az elismerés szükséglete van. Ha ezek hiányoznak, a test jelez, de a belső hang tovább hajt.
+[modell] A kimerülés mögött lehet a pihenés, a biztonság vagy az elismerés kielégítetlen szükséglete. Ha ezek hiányoznak, a test jelez, de a belső hang tovább hajt.
 
 A belső konfliktus tipikusan a „kellene” és a „nem bírom” között feszül: a teljesítés vágya és a test jelzése ütközik.
 
@@ -93,13 +93,15 @@ Fenntartó kör: a fáradtság rontja az alvás minőségét és a koncentráci�
 
 **Hétköznapi fáradtság.** Pihenéssel, alvással, pár szabad nappal rendbe jön. A kiégésnél a pihenés alig segít.
 
-**Depresszió.** A tartós lehangoltság, az öröm elvesztése és a reménytelenség másik terület. A kapcsolatot vizsgálták: egy metaanalízisben (Koutsimani és mtsai, 2019) a kiégés és a depresszió r = 0,52-vel, a szorongással r = 0,46-tal függött össze, de nem találtak egyértelmű átfedést. Bianchi és mtsai (2015) áttekintése szerint a különbség fogalmilag törékeny, ezért a kérdés vitatott.
+**Depresszió.** A tartós lehangoltság, az öröm elvesztése és a reménytelenség másik terület. A kapcsolatot vizsgálták: egy metaanalízisben (Koutsimani és mtsai, 2019) a kiégés és a depresszió r = 0,52-vel, a szorongással r = 0,46-tal függött össze, a szerzők szerint azonban nincs egyértelmű átfedés, a kiégés különálló, megbízható fogalom. Bianchi és mtsai (2015) áttekintése szerint a különbség fogalmilag törékeny, ezért a kérdés vitatott.
 
-**Munkahelyi kiégés.** A munkához kötött alskála kifejezetten a munka miatti kimerültséget kérdezi.
+**Munkahelyi kiégés.** A munkához kötött alskála kifejezetten a munka miatti kimerültséget kérdezi. Hét tételből áll, és a hetedik fordított (az a kérdés, van-e még energiád a családra és a barátokra), ezért a két alskála eredménye nem ugyanazt a dolgot méri.
+
+**Mit jelent, és mit nem a személyes pontszám.** Azt mutatja, mennyire érzed magad kimerültnek mostanában. Nem mutatja meg az okát, nem jósol jövőt, és nem mond ítéletet rólad. Ha a személyes szám magas, a munkához kötött alacsony, érdemes a munkán kívül keresni a terhelést, és fordítva. Két alkalom között a változás is többet mond egyetlen számnál.
 
 **Testi betegség.** Tartós fáradtságot számos betegség is okozhat. Ezt orvos tudja kivizsgálni.
 
-**Alváshiány.** Aki rendszeresen keveset alszik, a kiégésre hasonlító tüneteket mutathat.
+**Alváshiány.** Aki rendszeresen keveset alszik, a kiégésre hasonlító tüneteket mutathat. Ha a fáradtság mellett lehangoltság, érdeklődésvesztés vagy reménytelenség is van, érdemes a PHQ-9 kérdőívet (phq9.total) is kitölteni, és az eredménnyel orvoshoz fordulni.
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -111,7 +113,7 @@ A 0–100-as átlag három sávja az oldal saját beosztása, klinikai határnak
 
 **Magas (75 vagy több).** A kimerültség szinte folyamatos. Itt már jó, ha szólsz valakinek, akár a háziorvosodnak is, és nem cipeled egyedül.
 
-A különböző kutatásokban a küszöbök eltérőek: Li és mtsai (2024) a CBI 50-es átlagát használták kiégés-jelzőnek, és ezzel 44,2% adódott kanadai sürgősségi orvosoknál. Ebből nem következik, hogy a mi beosztásunk helyes.
+A különböző kutatásokban a küszöbök eltérőek: Li és mtsai (2024) a CBI 50-es átlagát használták kiégés-jelzőnek, és ezzel 44,2% adódott a 147 kanadai sürgősségi orvos és orvosjelölt között. Ebből nem következik, hogy a mi beosztásunk helyes.
 
 ## Esetek
 
@@ -119,22 +121,22 @@ Anna, Tamás és Mari kitalált szereplők, a kimerülés három lehetséges út
 
 ### Anna, 34 éves, három gyerek anyja
 
-Anna GYES-en van. A férje sokat dolgozik, a nagymama messze él. Anna nem tud pihenni, mert mindig van valami, és este már csak zombiként áll a konyhában.
+[példa] Anna GYES-en van. A férje sokat dolgozik, a nagymama messze él. Anna nem tud pihenni, mert mindig van valami, és este már csak kimerülten áll a konyhában.
 
-[példa] Annánál a kimerülés nem a munkából, hanem a gondozásból és az alváshiányból ered.
+[példa] Annánál a kimerülés inkább a gondozásból és az alváshiányból eredhet, nem a munkából.
 
 > „Mikor töltöttél utoljára egy órát úgy, hogy senki nem akart tőled semmit?”
 > „Nem tudom. Talán a terhességem alatt.”
 > „Mit adnál ezért?”
 > „Hogy a férjem két estén hazajöjjön hatra.”
 
-Anna megbeszéli a férjével, hogy hetente két este ő veszi át a lefektetést. Három hét múlva Anna kevésbé érzi magát elcsigázottnak.
+Anna megbeszéli a férjével, hogy hetente két este ő veszi át a lefektetést. Ez nem old meg mindent: a hétvégék még mindig nehezek, de az esték már nem egyformán fogynak el.
 
 [kérdés] Melyik az a teher, amelyből egyet átadhatnál valakinek?
 
 ### Tamás, 47 éves, cégvezető
 
-Tamás hónapok óta alig alszik, vasárnap este már szorong. Nem hajlandó beszélni róla, mert „nincs ideje megállni”. A pulzusa éjszaka felgyorsul.
+[példa] Tamás hónapok óta alig alszik, vasárnap este már szorong. Nem hajlandó beszélni róla, mert „nincs ideje megállni”. A pulzusa éjszaka felgyorsul.
 
 [példa] Tamásnál a személyes és a munkahelyi kimerültség összeér, és a testi jelek már jelzik, hogy orvosra volna szükség.
 
@@ -149,15 +151,19 @@ Tamás végül elmegy. Az orvos vérvételt kér, és javasolja, hogy beszéljen
 
 ### Mari, 63 éves, nyugdíjas
 
-Mari a férjét gondozza, aki stroke után lábadozik. Mari nem panaszkodik, de a lánya észreveszi, hogy fogyott és alig alszik. Mari azt mondja: „Néha már nem bírom tovább.”
+[példa] Mari a férjét gondozza, aki stroke után lábadozik. Mari nem panaszkodik, de a lánya észreveszi, hogy fogyott és alig alszik. Mari azt mondja: „Néha már nem bírom tovább.”
 
 [példa] Marinál a gondozás hosszú távú terhe jelenik meg, és a „már nem bírom” szó kimerültséget és kétségbeesést is jelezhet.
 
 > „Mit értesz azon, hogy nem bírod tovább?”
 > „Hogy fáradt vagyok. Mindenkinek a terhe vagyok.”
-> „Nem vagy teher. Beszéljünk a háziorvossal, és kérjünk házi segítséget.”
+> „Ezt komolyan veszem. Gondoltál már arra, hogy nem akarsz élni?”
+> „Nem… csak azt szeretném, ha pihenhetnék. De néha eszembe jut, hogy jobb lenne, ha nem lennék.”
+> „Köszönöm, hogy elmondtad. Ezzel ne maradj egyedül: a 116-123-as telefonszolgálat éjjel-nappal hívható, és holnap együtt hívjuk a háziorvost is. Veszélyben a 112-t hívd.”
 
-Mari elfogadja a segítséget. A lánya heti két napon átveszi a gondozást.
+Mari végül elfogadja a segítséget, a lánya heti két napon átveszi a gondozást. Egyetlen beszélgetés nem old meg mindent, de Mari már nem egyedül viszi ezt a terhet.
+
+[magyarázat] Ha valaki azt mondja, hogy másoknak teher, vagy jobb lenne, ha nem lenne, azt érdemes közvetlenül, nyugodtan megkérdezni. A rákérdezés nem hozza az ötletet, inkább megkönnyebbülést adhat.
 
 [kérdés] Kitől kérhetnél segítséget, ha megmondanád neki, mennyire fáradt vagy?
 
@@ -166,7 +172,7 @@ Mari elfogadja a segítséget. A lánya heti két napon átveszi a gondozást.
 Ezek nem szabályok, csak mondatok, amelyek segíthetnek.
 
 - Társnak: „Ma nagyon fáradt vagyok. Nem rólad szól, hanem arról, hogy kimerültem.”
-- Munkahelyen: „Most nem tudom elvállalni, mert el kell látnom a regenerációmat.”
+- Munkahelyen: „Most nem tudom elvállalni, mert pihennem kell.”
 - Barátnak: „Nem azért nem hívlak, mert nem érdekelsz. Nincs erőm. Segít, ha te hívsz.”
 - Orvosnak: „Hetek óta kimerült vagyok, rosszul alszom, és már nem tudok pihenni.”
 - Önmagadnak: „A fáradtságom jelzés, nem hiba.”
@@ -182,6 +188,8 @@ Kis kísérletek, nem kötelező program. Ha a fáradtság közben erősödik, a
 Naponta háromszor jegyezz fel 1–10 között egy energiaértéket és azt, hogy mit csináltál előtte.
 
 *Vigyázz:* a napló ne váljon újabb kötelezettséggé.
+
+[példa] Egy lehetséges szokás: a lefekvés előtti félórában nincs kijelző és nincs teendőlista, az ébresztő mindig ugyanakkorra szól, és a nap közepén öt perc szünet jut a telefon nélküli ülésre. Ez nem gyógymód és nem ígéret, csak egy kísérlet: két hét után a naplódban látszik, változott-e valami.
 
 ### 2. Egy pihenő-ablak
 
@@ -213,7 +221,7 @@ Beszélj a háziorvosoddal vagy egy pszichológussal, ha a kimerültség hetek �
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet kilenc áttekintésre és vizsgálatra épül. A CBI eredete: Borritz és mtsai (2006). Pszichometria: Montgomery és mtsai (2021), 928 amerikai ápolónál a személyes kiégés alfa-értéke 0,91 volt. A kiégés fogalma: Maslach és mtsai (2001), Maslach és Leiter (2016). Következmények: Salvagioni és mtsai (2017) szerint a kiégés előrejelzett többek között alvászavart, depressziós tüneteket, szívbetegséget és munkahelyi hiányzást. Depresszióval való kapcsolat: Koutsimani (2019), Bianchi (2015). Mérőeszközök egyezése: Li (2024), ahol a CBI és a Maslach-féle egytételes mérés között 21,1% volt az eltérés.
+[kutatás] A fejezet tíz áttekintésre és vizsgálatra épül. A CBI eredete: Kristensen és mtsai (2005); a PUMA-vizsgálat leírása: Borritz és mtsai (2006). Pszichometria: Montgomery és mtsai (2021), 928 amerikai ápolónál a személyes kiégés alfa-értéke 0,91 volt. A kiégés fogalma: Maslach és mtsai (2001), Maslach és Leiter (2016). Következmények: Salvagioni és mtsai (2017) szerint a kiégés előrejelzett többek között alvászavart, depressziós tüneteket, szívbetegséget és munkahelyi hiányzást. Depresszióval való kapcsolat: Koutsimani (2019), Bianchi (2015). Mérőeszközök egyezése: Li (2024), ahol a CBI és a Maslach-féle egytételes mérés a válaszadók 21,1%-ánál adott ellentétes eredményt.
 
 [magyarázat] A kutatások nagy része a munkahelyi kiégésre vonatkozik, és csoportszintű összefüggéseket ír le. A személyes alskála ezek közül csak a kimerültséget érinti.
 

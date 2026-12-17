@@ -17,9 +17,9 @@ title: Social intelligence (VIA)
 
 The three statements: "I read other people's emotions well", "I know how others feel, even if they don't say it", "I navigate social situations skillfully". Five-point answer: no, rather not, sometimes, often, very much. In the VIA, this strength belongs to the virtue group of humanity. According to the original theory, social intelligence covers understanding the emotions and motives of others and of yourself, and behaving in a way that fits the situation; of this, the three items mainly show the part that reads others' emotions.
 
-This is not an ability test. The review by Mayer and colleagues (2008) discusses emotional intelligence as the ability for accurate reasoning about emotions, and the meta-analysis of Joseph and Newman (2010) separates ability-based and "mixed" measurement approaches. Our self-rating statements resemble more the mixed kind, relying on your own impression, so they record what you see yourself as, and not how many you hit.
+This is not an ability test. The review by Mayer and colleagues (2008) discusses emotional intelligence as the ability for accurate reasoning about emotions, and the meta-analysis of Joseph and Newman (2010) separates ability-based and "mixed" measurement approaches. Our three self-rating statements are closer to the self-report, mixed models, so they record what you see yourself as, not how many you hit. Limit: three items show little, and your self-image can differ from how others see you; as a supplement you can ask for feedback from people you trust.
 
-This is not the official VIA-IS: the app uses three sentences for this strength. The psychometric background of the revised version of the official instrument is discussed by McGrath and Wallace (2021), but it does not extend to us. I found no publication on Hungarian validation. The questionnaire also does not show how good you are at understanding your own emotions, and does not measure empathy.
+This is not the official VIA-IS: the app uses three sentences for this strength. The psychometric background of the official instrument is discussed by McGrath and Wallace (2021), but it does not extend to us. I found no publication on Hungarian validation. The questionnaire does not measure empathy. With equal totals, the strength earlier in the list goes first, so social intelligence can be pushed behind kindness and love.
 
 ## How it works {d}
 
@@ -87,7 +87,9 @@ A maintaining loop: the vigilance sometimes signals correctly, this confirms the
 
 **Anxious attachment (ecr.anx).** Excessive watching of the other's signals can also be a sign of relational insecurity, and not necessarily skill.
 
-**Autism spectrum and social difficulties.** If interpreting social cues makes everyday life difficult, this is neither a fault nor a flaw of character; a professional can help with understanding.
+**Difficulty interpreting social cues.** If interpreting social cues lastingly makes everyday life difficult, this is neither a fault nor a flaw of character; many things can lie behind it (including the different social functioning of the autism spectrum, which is not an illness but a different way the nervous system works). A questionnaire cannot determine this; a professional can answer it.
+
+**Social intelligence, emotional intelligence, empathy.** Social intelligence is understanding social situations and handling them skillfully. Emotional intelligence (Mayer and colleagues 2008) is the ability to reason accurately about emotions: your own and others'. Empathy is attuning to or caring about others' feelings, and it does not always go together with handling the situation skillfully. All three partly overlap, but they are not the same, and these three statements measure none of them exactly.
 
 ## Low, medium and high score {d}
 
@@ -99,15 +101,13 @@ The page draws no bands, it only puts the strengths in order. I set the ranges b
 
 **High (12–15).** You see yourself as good at interpreting social cues. A high score, however, is no guarantee of accuracy, and it can also be tiring if every cue has to be interpreted.
 
-With equal totals, the strength earlier in the list goes first, so social intelligence can be pushed behind kindness and love.
-
 ## Cases
 
 Bence, Vera and Gábor are made-up characters, and their stories too are only possible versions; yours may be quite different.
 
-### Bence, 33, HR employee
+### Bence, 33, kindergarten teacher
 
-Bence gives a high score, and his colleagues really do like to turn to him. When he gets home, though, he feels empty, and does not know what he himself feels.
+Bence gives a high score, and the parents and colleagues really do like to turn to him. When he gets home, though, he feels empty, and does not know what he himself feels.
 
 [példa] Bence is tuned to other people's feelings, less to his own.
 
@@ -120,14 +120,14 @@ In the evening Bence sits down for three minutes and writes down what he feels b
 
 [kérdés] What would you feel if today you dealt only with yourself?
 
-### Vera, 45, kindergarten teacher
+### Vera, 45, mechanical engineer
 
-Vera says she notices everything about the children and the parents, and she often suspects that someone is angry with her. It happens that she was wrong.
+Vera says she notices everything about her colleagues and clients, and she often suspects that someone is angry with her. It happens that she was wrong.
 
 [példa] For Vera, sensitivity is sometimes also over-interpretation, which saying it out loud can dissolve.
 
 > "When did you think someone was angry with you, and it turned out they weren't?"
-> "Last week, the parent who didn't say hello. They were running for the bus."
+> "Last week, the client who didn't say hello. They were running for the bus."
 > "What if you had asked?"
 > "I would have blushed, but at least I'd know."
 
@@ -135,7 +135,7 @@ Vera sets a week in which she asks about an uncertain signal before arguing with
 
 [kérdés] Which of your assumptions could you check with a question?
 
-### Gábor, 58, mechanical engineer
+### Gábor, 58, warehouse manager
 
 Gábor's score is low. He says people are "complicated", and at work he has been criticized several times for not noticing when someone is tense.
 
@@ -146,7 +146,7 @@ Gábor's score is low. He says people are "complicated", and at work he has been
 > "You could do that too."
 > "Yes. I'm not used to it."
 
-At the start of the weekly meeting Gábor asks his colleagues how they are doing.
+At the start of the weekly meeting Gábor asks his colleagues how they are doing. At first it is awkward for him, and he does not always understand the answer.
 
 [kérdés] What will you ask in the next conversation instead of working out the answer?
 
@@ -161,7 +161,7 @@ Sentences that help you say it out loud instead of guessing.
 
 ## Exercises
 
-Four ideas, if you feel like trying them. If recalling your emotions is too much, or a self-harming thought appears, you need to take a break, and it is worth reaching out to someone you trust.
+Four ideas, if you feel like trying them. If recalling your emotions is too much, or a self-harming thought appears, take a break, and reach out to someone you trust.
 
 ### 1. A question instead of guessing
 
@@ -195,10 +195,14 @@ Ask someone you trust how much they feel that you pay attention to them.
 
 *Be careful:* do not get defensive; listening is enough.
 
+## When is it worth seeking help?
+
+If social situations lastingly fill you with anxiety or exhaustion, if you keep watching others' signals vigilantly and it gives you no rest, or if after past abuse it is hard to feel safe among people, talk to a family doctor or a psychologist. This is not weakness, and you do not have to prove anything for it. If you feel you cannot go on, or self-harming thoughts appear, do not stay alone: the Lelki Elsősegély (mental health first-aid) line at 116-123 is available day and night, and in immediate danger call 112. If you are outside Hungary, call your local emergency number (112 in the EU).
+
 ## Literature and limits {d}
 
-[kutatás] Sources used: the system of strengths (Seligman and colleagues, 2005), the concept and measurement of emotional intelligence (Mayer and colleagues, 2008; Joseph and Newman, 2010), the link between empathic accuracy and satisfaction (Sened and colleagues, 2017), the social effects of suppression (Butler and colleagues, 2003) and the VIA instrument (McGrath and Wallace, 2021).
+[kutatás] Sources used: the concept and measurement of emotional intelligence (Mayer and colleagues, 2008; Joseph and Newman, 2010), the link between empathic accuracy and satisfaction (Sened and colleagues, 2017), the social effects of suppression (Butler and colleagues, 2003) and the VIA instrument (McGrath and Wallace, 2021).
 
 [magyarázat] None of these examined the three-item self-rating of the app, so the conclusions are limited. The data on empathic accuracy concern couples, not you individually.
 
-What cannot be known from here: a self-rating does not show how well you hit on what the other feels; the translation is unchecked, the ranges are in-house divisions, and no expert has read it. Social intelligence is not a diagnosis, and not a merit. If social situations fill you lastingly with anxiety or exhaustion, it is worth turning to a psychologist. If the night becomes unbearable, there is someone who will listen on the Lelki Elsősegély (mental health first-aid) line at 116-123 (Hungary); in immediate danger, 112 is the answer. If you are outside Hungary, call your local emergency number (112 in the EU).
+What cannot be known from here: a self-rating does not show how well you hit on what the other feels; the translation is unchecked, the ranges are in-house divisions, and no expert has read it. Social intelligence is not a diagnosis, and not a merit. If social situations fill you lastingly with anxiety or exhaustion, it is worth turning to a psychologist.

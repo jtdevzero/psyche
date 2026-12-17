@@ -15,9 +15,11 @@ title: Prospective anxiety (IUS-12 forward-worrying side)
 
 ## What the scale measures, and what it does not {d}
 
-The seven items ask how much unexpected events disturb you, how much incomplete information frustrates you, and how much you feel the need to foresee and organise everything in advance. Carleton and colleagues described the two factors of the short version as the anxious and avoidance components of intolerance of uncertainty; later papers use the names prospective and inhibitory, the former with seven items and the latter with five (Feng 2022, Vadivel 2022).
+The seven items ask how much unexpected events disturb you, how much incomplete information frustrates you, and how much you feel the need to foresee and organise everything in advance. Carleton and colleagues (2007) described the two factors of the short version as anxious and avoidance components; later papers (for example McEvoy and Mahoney 2012) use the names prospective and inhibitory, the former with seven items and the latter with five (Feng 2022).
 
-This subscore does not indicate an anxiety disorder, and it is not the strength of your momentary worry. The scale describes a stable attitude, not a momentary state. A Hungarian-language psychometric paper exists (Bakos and Koós 2024): its exploratory analysis found the two factors, but the confirmatory analysis did not support them. The text here is a local translation independent of that. We draw no bands, since we used no published cut-off.
+In short, the seven items: unexpected things upset you; missing information bothers you; you must look ahead to avoid surprises; one small thing can ruin everything; you want to know what the future holds; you can hardly bear surprises; and everything should be organised in advance. Your answer shows your attitude, not whether events actually turn out badly.
+
+This subscore does not indicate an anxiety disorder, and it is not the strength of your momentary worry. The scale describes a stable attitude, not a momentary state. A Hungarian-language psychometric paper exists (Bakos and Koós 2024, N = 1747): its exploratory analysis found the same two factors, but the confirmatory analysis did not support the two-factor structure. The text here is a local translation independent of that. We draw no bands, since we used no published cut-off.
 
 ## How it works {d}
 
@@ -57,7 +59,7 @@ Triggers: travel, organising holidays, upcoming presentations, a medical appoint
 
 [modell] The three responses of schema therapy may look like this on this side:
 
-**Surrender.** You do everything according to plan, and it is uncomfortable if anything departs from it.
+**Surrender.** You accept that uncertainty is unbearable and arrange your life accordingly: you give up things whose outcome is open, or leave the decision to someone else.
 
 **Avoidance.** You do not take on anything whose outcome is open.
 
@@ -83,11 +85,15 @@ Maintaining cycle: forward worry, planning, temporary calm, then the appearance 
 
 ## Distinctions
 
-**Prospective and inhibitory sides.** The prospective side is about forward worry, the inhibitory about freezing because of uncertainty. The IUS-12 gives separate points for them, and in research they were associated with different symptoms.
+**Prospective and inhibitory sides.** The prospective side is about forward worry, the inhibitory about freezing because of uncertainty. The IUS-12 gives separate points for them. In the treatment-seeking sample of McEvoy and Mahoney (2012), the prospective side was associated with worry and obsessive-compulsive symptoms, the inhibitory side with social anxiety, panic and depression.
 
 **Prospective anxiety and worry.** Worry is a concrete train of thought (PSWQ), the prospective side is the attitude behind it.
 
 **Prospective anxiety and momentary fear.** Momentary fear reacts to the present situation, the prospective one to what has not yet happened.
+
+**Intolerance of uncertainty and perfectionism.** Perfectionism is about flawlessness: "there must be no mistake". The prospective side is about not knowing: "I don't know what will happen". The two can intertwine, for example when the possibility of a mistake is itself felt as a form of uncertainty, but they are not the same. If the "I must be flawless" voice is the louder one, this scale is not the best starting point.
+
+**When is it more than thinking ahead?** If the worry lasts long, is hard to switch off, and comes with muscle tension, poor sleep or difficulty concentrating, it is worth filling in the GAD-7 (gad7.total) and the PSWQ, which measures worry (pswq.total), and discussing the result with a professional.
 
 ## Low, medium and high score {d}
 
@@ -115,9 +121,7 @@ Her husband speaks up:
 > "I'd ask someone."
 > "Then it would not be a catastrophe."
 
-Lilla leaves one day free in the programme. Looking back she says it was her favourite day of the trip.
-
-The lesson: free space left in the plan can be tried out.
+Lilla leaves one day free in the programme. Looking back she says it was her favourite day of the trip. For her it was an experiment, not a rule.
 
 [kérdés] What if you left one of your days without a plan?
 
@@ -133,9 +137,7 @@ His friend says:
 > "It'll work out."
 > "We missed the last one too."
 
-Since then Márk occasionally checks the timetable in advance.
-
-The lesson: a low score may also call for slightly more preparation.
+Since then Márk occasionally checks the timetable in advance, because a low score may also call for slightly more preparation.
 
 [kérdés] In which area would it be good to think ahead a little more?
 
@@ -164,6 +166,8 @@ Set a fixed time; write down the most likely outcome and a backup step, then clo
 
 *Note:* if a new worry comes, note it for the next day.
 
+[példa] Filled in: "Saturday's move. Most likely: the van is an hour late. Backup: I carry out the most important box and have a coffee meanwhile." The next day: "The van was half an hour late, the order of the boxes did not matter." If you write this down for two weeks, you can see how often the worst outcome was the most likely one.
+
 ### 2. An empty slot
 
 *Aim:* to try time without a plan. *Duration:* an hour a week.
@@ -186,6 +190,6 @@ If forward worry has weighed on you for months, and your sleep, your mood or you
 
 ## Literature and limitations {d}
 
-[kutatás] Works cited: the birth of the short scale (Carleton 2007), the comparison of groups (Carleton 2012), the mediating role (McEvoy 2012), the review of models (Carleton 2016; Shihata 2016), the study of the Hungarian version (Bakos 2024).
+[kutatás] Works cited: the birth of the short scale (Carleton 2007), the comparison of groups (Carleton 2012), the mediating role and the relation of the subscales (McEvoy and Mahoney 2012), the review of models (Carleton 2016; Shihata 2016), the study of the Hungarian version (Bakos 2024).
 
 Limitation: correlational data, foreign samples, an unreviewed local translation; the number does not mean a diagnosis.

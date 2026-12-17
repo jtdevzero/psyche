@@ -351,6 +351,15 @@ Kilenc fejezet lektori javítása és bővítése (asrs.partA, ders.total, grit.
 - **en/de:** a módosított szakaszok gépi fordítással frissültek mind a nyolc fejezetben (`build-index` blokk-szerkezet-ellenőrzése zöld).
 - Mért számok: 264 fejezet, B szint 169/169 minimumot teljesít, közös szöveg 7,7% az oldalon.
 
+## 10.68 – Lektori javítások (28. csomag)
+
+- Nyolc fejezet lektori javítása és bővítése (cbi.P, gott.def, ius12.pros, mlq.P, pvq.PO, sdi.S, tki.avoid, via.social_iq). A jelentés 4 súlyos, 20 közepes és 31 kisebb észrevételét, 23 ellenőrizendő és 24 bővítendő tételét kezeltük; a 16 vizuális javaslat nincs megvalósítva, csak listázva.
+- Szószám a `content-audit` szerint (rövid / részletes / mély, közös szöveg): cbi.P 137/782/1984, 8,9%; gott.def 124/715/1624, 7,5%; ius12.pros 104/578/1450, 6,2%; mlq.P 123/807/1861, 7,8%; pvq.PO 126/785/1991, 7,9%; sdi.S 125/790/1705; via.social_iq 126/819/1785; tki.avoid 143/776/1741, 9,4%.
+- Források: új `kristensen2005` (CBI szerzősége) és `martos2012` (magyar MLQ-adaptáció). A Seligman 2005 hivatkozás kikerült a via.social_iq fejezetből (intervenciós vizsgálat, nem az osztályozás). A Vadivel 2022 (PMID 35756321) a PubMedben visszavont cikk: kikerült az ius12.pros fejezetből (hu, en, de), a `sources.json`-ban `claimCheck` jelzi; az ius12.total és ius12.inh még hivatkozik rá.
+- Új vagy átírt segítségkérés-szakaszok (116-123, 112), köztük a via.social_iq új „Mikor érdemes segítséget kérni?” szakasza és kényszerítő kapcsolatra vonatkozó bekezdések a pvq.PO és tki.avoid fejezetben.
+- A nyolc fejezet en/de változata szerkezetileg követi a magyart (gépi fordítású részekkel, ellenőrizetlen).
+- Nem ellenőrizhető, ezért nem állítjuk: a „24 felett magas” MLQ-határ, az SDI 6 tételes magányos szerkezete tételenként, a Schwartz 2012 hatalom-alfaktorai, magyar bántalmazás-segélyvonalak.
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

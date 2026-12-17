@@ -37,7 +37,7 @@ The three answers do not reveal why this is your reaction. I describe four possi
 
 [modell] The first is a learned pattern: if at home a complaint was taken as an attack, or someone always had to be blamed, admitting responsibility may seem dangerous. The second is sensitivity to shame: someone who feels shame when making a mistake cannot bear the responsibility and therefore deflects it. The third is actual injustice: if there are many real accusations in the relationship, defensiveness is basically protection. The fourth is exhaustion, because when tired, there is little patience left for the second sentence.
 
-[magyarázat] None of these is a flaw or a character defect. Where there is a lot of criticism, defensiveness is understandable, and within a couple's pattern both sides contribute.
+[magyarázat] None of these is a flaw or a character defect. Where there is a lot of criticism, defensiveness is understandable. Where the criticism is mutual, both partners may contribute to the loop; with humiliation or violence this does not apply, and responsibility is not shared in that way.
 
 ## Unmet needs and inner conflict
 
@@ -96,17 +96,17 @@ The three bands below are this site's own convenience grouping, with no cutoff t
 
 ## Cases
 
-The three people below do not exist; the stories of Zsolt, Petra, and Kornél only illustrate, and yours may unfold differently.
+The four people below do not exist; the stories of Gergő, Petra, Kornél and Dalma only illustrate, and yours may unfold differently.
 
-### Zsolt, 40, warehouse manager
+### Gergő, 40, warehouse manager
 
-Zsolt's wife points out that he again didn't call her mother. Zsolt immediately lists how much he worked this week.
+Gergő's wife points out that he again didn't call her mother. Gergő immediately lists how much he worked this week.
 
 > "You didn't call Mom."
 > "I worked overtime all week, I had no time."
 > "That's not what I asked."
 
-Later, more calmly, Zsolt says: "You're right, I forgot. I'll call on the weekend."
+Later, more calmly, Gergő says: "You're right, I forgot. I'll call on the weekend."
 
 [kérdés] What would your first sentence have been if you hadn't gotten defensive?
 
@@ -134,11 +134,24 @@ Here the defensiveness is backed by a relationship pattern, not only by Kornél'
 
 [kérdés] When does explaining turn into asking for help?
 
+### Dalma, 33, bookkeeper
+
+Dalma mostly argues with her partner by message. One evening her partner writes: "You didn't answer on time last week either." In ten minutes Dalma writes a long reply in which three points are the other person's faults.
+
+[magyarázat] In writing, defensiveness easily grows longer, because the message can be reread and the tone cannot be seen.
+
+> "Sure, I didn't answer, while you..."
+> (Dalma doesn't send it, and writes this instead:) "You're right, I was late last week. If it suits you, could we talk it over by phone this evening?"
+
+[kérdés] Which message would you rewrite before sending it?
+
 ## Communication examples
 
 - Instead of: "You're no better." Try: "You're right about this part, and I'll tell you what I could do differently."
 - Instead of: "That's not how it was." Try: "I remember it differently; let's hear each other out first."
 - Instead of: "You always blame me." Try: "I feel hurt right now, please say it more slowly."
+
+Defensiveness often comes when the complaint started sharply (gott.crit). A gentle start makes this easier. Sharp: "You didn't take out the trash again, you can't be counted on for anything." Gentler: "The bin is full, and that annoys me. Could you take it down tonight?" Your answer can also be a gentle repair (gott.repair): "You're right, I forgot. I'm going now." The two pairs of sentences are not magic words; they only show that the tone of the complaint and of the answer shape each other.
 
 ## Exercises
 
@@ -178,7 +191,9 @@ In one sentence acknowledge the part that is yours, and at the same time ask wha
 
 ## When is it worth seeking help?
 
-Where there is humiliation, threat, constant monitoring, or violence, defensiveness is not poor communication but self-protection, and in such cases safety comes first. It is worth turning to a professional or someone you trust; on the Lelki Elsősegély number 116-123 (Hungary) you can talk to someone, and in immediate danger the thing to do is call 112. If you are outside Hungary, call your local emergency number (112 in the EU). Someone who notices in themselves that they hurt another person also needs the help of a professional.
+Where there is humiliation, threat, constant monitoring, or violence, defensiveness is not poor communication but self-protection, and in such cases safety comes first. It is worth turning to a professional or someone you trust; on the Lelki Elsősegély number 116-123 (Hungary) you can talk to someone, and in immediate danger the thing to do is call 112. If you are outside Hungary, call your local emergency number (112 in the EU). Someone who notices in themselves that they hurt another person should also consider seeking a professional's help.
+
+Couples therapy can help if you both want to change and there is no fear in the arguments. If one of you is afraid of the other, is controlled, humiliated or hurt, couples therapy is not the first step: individual support and a safety plan are needed, and a family doctor, the 116-123 line or a family support service can help you get started. If lasting shame, an old hurt or anxiety lies behind your defensiveness, individual therapy can also be a good starting point.
 
 ## Literature and limitations {d}
 
