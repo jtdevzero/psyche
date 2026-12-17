@@ -1,5 +1,6 @@
 // Terapeutamód nézetei (docs/MASTER-PROMPT.md, 10/B pont). A saját profil állapotához nem nyúl:
 // a saját `state`-et nem kapja meg, és semmit nem ír a saját tárolóba.
+/* global File */
 import {thEmpty,thSealVault,thOpenVault,thAddClient,thAddSession,thAssign,thUnassign,thRecordResult,thDeleteClient,thSortedClients,thSeries,thExportClient,thImportClient,thIdleLock,thOpenStore,thIssueTask,thRevokeTask,thImportReturn,TH_MIN_PASSWORD} from '../core/therapist.mjs'
 import {thReportHtml} from './therapist-report.mjs'
 const thS={vault:null,password:'',store:null,idle:null,sealed:undefined,busy:false}
@@ -187,6 +188,10 @@ ${c.sessions.length?'<ol class="thSessions">'+c.sessions.map(s=>`<li><strong>${t
    const file=await thExportClient(v,c.id,THQ('#thEpw').value)
    thDownload(file,'psyche-ugyfel-'+c.code+'.json')
    msg('Az exportfájl elkészült. Az átadásáról te döntesz.')
+   if(!THQ('#thMail'))THQ('#thMsg').insertAdjacentHTML('afterend','<div class="tools"><button type="button" class="tag" id="thMail">Küldés e-mailben (titkosított fájl)</button></div><p><small>Csak a jelszóval titkosított ügyfélfájl megy el. A levélszövegben nincs ügyféladat; a jelszót másik csatornán add át.</small></p>')
+   THQ('#thMail').onclick=async()=>{
+    try{if(!globalThis.psycheUse?.mailSealed70)await import('./use-mail.mjs');const r=await globalThis.psycheUse.mailSealed70(new File([JSON.stringify(file)],'psyche-ugyfel-'+c.code+'.json',{type:'application/json'}));if(r.via==='cancelled')msg('Megszakítottad, nem történt küldés.')}catch{msg('A küldés nem sikerült.')}
+   }
   }catch(err){msg(err.message)}
  }
  THQ('#thDel').onsubmit=async e=>{

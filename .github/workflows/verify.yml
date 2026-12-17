@@ -53,6 +53,7 @@ jobs:
           node tests/read-boot-test.mjs
           node tests/lazy-chapters-test.mjs
           node tests/perf-budget-test.mjs
+          node tests/email-share-test.mjs
           node tests/scoring-golden-2-test.mjs
           node tests/check-live-test.mjs
           node tests/sccs-test.mjs
@@ -67,6 +68,7 @@ jobs:
       - run: |
           node browser-test.mjs
           node tests/browser-security-test.mjs
+          node tests/browser-email-share-test.mjs
           node tests/browser-crisis-views-test.mjs
           node tests/browser-radiogroup-test.mjs
           node tests/browser-chapter-test.mjs

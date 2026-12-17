@@ -2,6 +2,14 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.70 – E-mailes küldés
+
+- **Új: „Küldés e-mailben”** az eredményoldalon, a riportközpontban és a Beállítások mentés-kártyáján (lusta modul: `src/features/use-mail.mjs`; az `app.mjs` csak a helyet és a hívást kapta). Mobilon, ahol a böngésző fájlt is tud megosztani (`navigator.canShare({files})`), a riportfájl és a mentésfájl csatolmányként megy a megosztási lapnak. Tartalék: a fájlok letöltődnek, és előre kitöltött `mailto:` levél nyílik (címzett nélkül), három lépéses leírással.
+- **Levélszöveg:** rövid, nem diagnosztikai összefoglaló (kérdőív neve, dátum, az érték helye a skála harmadában szóban, „nem diagnózis”, „a helyi fordítás nem validált”); nyers pontszám, tételes válasz, teljes név nincs benne. PHQ-9, AUDIT és DES-II esetén a név és az eredmény sem; krízisre utaló eredménynél csak a nyugodt támogatási sor (116-123, 112), eredményadat nélkül. A riportfájlban a krízisblokk (`support`) marad. Törzs legfeljebb 1500 karakter, `encodeURIComponent`, vezérlő- és szögletes karakterek kiszűrve.
+- **Titkosítás:** jelszó nélkül a gomb előtt figyelmeztetés („a csatolmány olvasható lesz”) és megerősítés; jelszóval a meglévő `seal()` (psyche-aes-v1) készíti a mentésfájlt. A `backup.mjs` és a mentés formátuma nem változott.
+- **Terapeutamód:** csak az eleve jelszóval titkosított ügyfélfájl küldhető, a levélszövegben nincs ügyféladat.
+- Nincs hálózati kérés, analitika vagy új függőség; en/de felületi szövegek a `content/i18n/*/ui.json`-ban. Új tesztek: `tests/email-share-test.mjs`, `tests/browser-email-share-test.mjs` (verify.yml).
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

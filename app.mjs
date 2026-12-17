@@ -440,7 +440,9 @@ function result(r){
  ${ysqHigh(r)}${resultGuide(r)}<h3>Mit jelentenek az eredményeid?</h3>
  ${Object.entries(r.d).map(([key,final])=>scoreFold(r.id,{key,name:final[0],value:final[1]},{final,old})).join('')}
  <a class="tag" href="#profile/${r.id}">Kapcsolódási térkép és saját célok →</a>${r.id==='gq6'&&r.d.total?`<p>Hat tétel átlaga · ${fmt(r.d.total[1]/6)} / 7</p>`:''}${sourceNote(r.id)}${explorer(r)}${personalReading(r)}${relatedMap(r.id)}${journalGuide(r.id)}${insight(r)}
+ <div id="mailSlot"></div>
  <div class="tools"><button id="print">Nyomtatás / PDF</button><a href="#info/${r.id}">Új mérés</a></div>`)
+ useRun('mountMail',{el:$('#mailSlot'),getRows:()=>[r],state},location.hash)
  fillRecommendation(r,state.history.filter(x=>x.id===r.id&&x.time<r.time).length)
  bindMap6(main)
  if($('#metric')){
@@ -823,7 +825,7 @@ const introDue=()=>!introSeen()&&!state.history.length&&!state.notes.length&&!Ob
 function introClose(){introMem=true;try{if(!temporary)localStorage.setItem('psyche-intro','1')}catch{}}
 function useRun(name,a,hash){
  const u=globalThis.psycheUse??={}
- ;(u[name]?Promise.resolve():import('./src/features/use-'+(/^(mountIntro|introView)$/.test(name)?'intro':/^(reports|synthesis|atlas)View$/.test(name)?'reports':'views')+'.mjs')).then(()=>{if(!locked&&!stale&&(!hash||location.hash===hash))u[name](a)})
+ ;(u[name]?Promise.resolve():import('./src/features/use-'+(/^(mountIntro|introView)$/.test(name)?'intro':/^(reports|synthesis|atlas)View$/.test(name)?'reports':name==='mountMail'?'mail':'views')+'.mjs')).then(()=>{if(!locked&&!stale&&(!hash||location.hash===hash))u[name](a)})
  .catch(()=>{if(!locked&&!stale)main.innerHTML='<p role="alert">A nézet nem töltődött be. Ellenőrizd a kapcsolatot és frissítsd az oldalt.</p><a href="#today">Kezdőlap</a>'})
 }
 function today(){
