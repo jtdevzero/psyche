@@ -65,42 +65,46 @@ Hinter einer hohen Zahl stehen oft eine regelmäßige Routine, eine stützende B
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die Skala reicht von 0 bis 100 in Vierer-Schritten. Die drei Bereiche hat die Plattform gezogen, sie sind nicht als klinische Grenzwerte zu verstehen; die ungarische Fassung ist nicht geprüft.
+Die Skala läuft von 0 bis 100 in Vierer-Schritten. Die drei Bereiche hat die Plattform gezogen, sie sind nicht als klinische Grenzwerte zu verstehen; die ungarische Fassung ist nicht überprüft.
 
-**Niedrig (0–35).** In den letzten zwei Wochen hast du dich selten wohlgefühlt; es lohnt sich, aufmerksam zu sein, und wenn es anhält, sich mit einer Fachperson zu beraten. **Mittel (36–67).** Eine wechselhafte Zeit, ein Teil des Wohlbefindens ist da. **Hoch (68–100).** Die letzten zwei Wochen verliefen überwiegend gut.
+[kutatás] Veröffentlichte Screening-Grenzwerte gibt es, sie unterscheiden sich aber nach Stichprobe und Auswertung: Bei iranischen Studierenden (400 Personen) lag der optimale WHO-5-Grenzwert zum Screening auf Depression nach der Auswertung der Veröffentlichung bei 9 Punkten (Ghazisaeedi et al., 2022). Diese Grenzwerte entstanden für andere Bevölkerungsgruppen und andere Übersetzungen, daher setze ich die Bereiche der Plattform auch nicht mit ihnen gleich; das Ergebnis ist kein Screening-Ergebnis. Es folgt daraus auch nicht, dass du keine Hilfe brauchst, wenn die Zahl gut aussieht, du dich aber schlecht fühlst.
+
+**Niedrig (0–35).** In den letzten zwei Wochen hast du dich selten wohlgefühlt; es lohnt sich, aufmerksam zu sein und, wenn es anhält, mit einer Fachperson zu sprechen. **Mittel (36–67).** Eine wechselhafte Zeit, ein Teil des Wohlbefindens ist da. **Hoch (68–100).** Die letzten zwei Wochen verliefen überwiegend gut.
 
 ## Fälle
 
-Die Figuren der Fälle sind erfunden und ähneln absichtlich keiner wirklichen Person; sie zeigen einen möglichen alltäglichen Hintergrund der Zahl.
+Die Figuren der Fallbeispiele sind erfunden und ähneln absichtlich keinem echten Menschen; sie zeigen einen möglichen Alltagshintergrund der Zahl.
 
-### Erika, 44, Lehrerin
+### Erika, 44 Jahre, Lehrerin
 
-Erika bekommt seit drei Monaten durchgehend eine Zahl um 40. Sie arbeitet, kocht, und ihre Stimmung ist dabei „grau“.
+Erika erhält seit drei Monaten durchgehend eine Zahl um 30, die nach der Plattform in den niedrigen Bereich fällt. Sie arbeitet, kocht, und ihre Stimmung ist dabei „grau".
 
-> „Ich bin nicht krank, nur müde.“
-> „Seit drei Monaten dieselbe Zahl. Was würde deine Ärztin dazu sagen?“
+> „Ich bin nicht krank, nur müde."
+> „Seit drei Monaten dieselbe Zahl. Was würde dein Arzt dazu sagen?"
 
-[példa] Erika bittet bei ihrer Hausärztin um einen Termin und nimmt die dreimonatige Zahlenreihe mit.
+[példa] Erika vereinbart einen Termin bei ihrem Hausarzt und nimmt die Zahlenreihe der drei Monate mit.
 
-### Zsolt, 31, Spediteur
+### Zsolt, 31 Jahre, Spediteur
 
-Zsolts Zahl schwankte: 72, 48, 70. Laut Aufzeichnung fiel der Tiefpunkt in die Woche nach seinen langen Fahrten.
+Zsolts Zahl schwankte: 72, 48, 70. Nach der Zahlenreihe lag der Tiefpunkt in der Woche nach seinen langen Fahrten.
 
-[modell] Die Zahl zeigt den Zustand eines kurzen Zeitraums, deshalb folgt das Auf und Ab hier dem Rhythmus der Belastung.
+[modell] Die Zahl zeigt den Zustand eines kurzen Zeitraums, die Schwankung folgt hier also dem Rhythmus der Belastung.
 
-> „Es wird nicht schlechter, es schwankt nur.“
-> „Siehst du das Muster? Wann ist der Tiefpunkt?“
+> „Es wird nicht schlechter, es schwankt nur."
+> „Siehst du das Muster? Wann ist der Tiefpunkt?"
 
-[kérdés] Was ist in den zwei Wochen passiert, in denen der Wert am niedrigsten war?
+[kérdés] Was ist in den zwei Wochen passiert, in denen sie am niedrigsten war?
 
-### Margit, 67, Rentnerin
+### Margit, 67 Jahre, Rentnerin
 
-Margits Zahlen liegen stabil über 80, aber ihr Einsamkeitsindikator ist hoch. Seit dem Tod ihres Mannes sind ihre Tage leerer.
+Margits Zahlen liegen stabil über 80, aber ihr Einsamkeitswert ist hoch. Seit dem Tod ihres Mannes sind ihre Tage leerer.
 
-> „Mir geht es gut, fragen alle.“
-> „Und was sagt die Einsamkeitszahl?“
+> „Mir geht es gut, fragen alle."
+> „Und was sagt die Einsamkeitszahl?"
 
 [példa] Margit bemerkt, dass die Wohlbefindenszahl den Mangel verdecken kann, und meldet sich zu einem Gruppenspaziergang an.
+
+[kérdés] Was zeigen deine eigenen Zahlen nicht, obwohl du es spürst?
 
 ## Kommunikationsbeispiele
 
@@ -115,19 +119,27 @@ Kleine Schritte; wenn sie sich wie eine Last anfühlen, hör damit auf.
 
 ### 1. Ein monatlicher Messpunkt
 
-*Ziel:* die Gewohnheit der Wiederholung. *Zeit:* 5 Minuten im Monat. Füll es immer am selben Tag aus. *Pass auf:* Miss nicht täglich.
+*Ziel:* die Gewohnheit der Wiederholung. *Zeit:* 5 Minuten im Monat.
+
+Füll ihn immer am selben Tag aus.
+
+*Achtung:* Miss nicht täglich.
 
 ### 2. Die fünf Aussagen durchsehen
 
-*Ziel:* der am wenigsten erfüllte Bereich. *Zeit:* 5 Minuten. Markiere, welche zwei Aussagen am schwächsten waren.
+*Ziel:* der am wenigsten erfüllte Bereich. *Zeit:* 5 Minuten.
+
+Markiere, welche zwei Aussagen am schwächsten waren.
 
 ### 3. Eine kleine Freude
 
-*Ziel:* das Wohlbefinden ein wenig steigern. *Zeit:* 10 Minuten, zweimal pro Woche. Wähle eine kleine, genussvolle Beschäftigung.
+*Ziel:* eine kleine Steigerung des Wohlbefindens. *Zeit:* 10 Minuten, zweimal pro Woche. Such dir eine kleine, angenehme Beschäftigung aus.
 
 ### 4. Eine Zahlenreihe für das Gespräch
 
-*Wozu es gut ist:* die Veränderung mit den Augen verfolgen. *Wie viel:* 5 Minuten. Notiere die letzten drei Werte und nimm sie mit, wenn du mit einer Ärztin, einem Arzt oder einer Psychologin sprichst.
+*Ziel:* die Veränderung mit den Augen verfolgen. *Zeit:* 5 Minuten.
+
+Notiere die letzten drei Werte und nimm sie mit, wenn du mit einem Arzt oder einer Psychologin sprichst.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 

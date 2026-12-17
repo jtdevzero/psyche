@@ -15,15 +15,19 @@ title: Cognitive restraint
 
 ## What the scale measures, and what it does not {d}
 
-Of the six items, three are statements: deliberately taking small portions, holding back while eating, avoiding certain foods because of weight gain. Three are questions: how often you avoid stocking tempting foods at home, how likely it is that you deliberately eat less than you would like, and what score you would give yourself on an eight-point "how much do you hold yourself back" scale. The latter eight answers are converted to four points. There is no reverse-scored item. The total is 6–24, the converted value 0–100.
+The six items fall into two groups. The first three are statements with a four-step "true–not true" answer: you deliberately take small portions to control your weight, you consciously hold yourself back at meals so as not to gain weight, and you do not eat certain foods because they are fattening. The second three are questions: how often you avoid stocking tempting foods at home, how likely it is that you deliberately eat less than you would like, and what score you would give yourself on an eight-point "how much do you hold yourself back" scale. The latter eight answers are converted to four points. There is no reverse-scored item. The total is 6–24, the converted value 0–100.
 
-The scale was carried over by Karlsson and colleagues (2000) from the longer original questionnaire into the eighteen-item short version. In their Swedish data (4,377 adults living with obesity), restraint was the most stable factor, while the structure of the other two scales was less certain. The Hungarian text is a local translation, without validation and without a norm sample.
+These six items do not separate flexible from rigid control. So the score does not show whether your rules adapt to the situation or are all-or-nothing: for that, beyond the items, you would also have to see how you behave after breaking a rule. In research, this difference was studied by looking at restraint together with the other scale (uncontrolled eating) and in a laboratory setting (Westenhoefer et al., 1994). A high number can therefore be calm, flexible planning as well as distressing rigidity; the scale does not tell the two apart.
+
+The scale was carried over by Karlsson and colleagues (2000) from the longer original questionnaire into the eighteen-item short version. In their Swedish data (4,377 middle-aged adults living with obesity), the restraint factor was consistently reproduced, while the structure of uncontrolled eating was weak. The Hungarian text is a local translation, without validation and without a norm sample.
 
 The scale asks about intention, not the amount actually eaten. Jansen's (2025) commentary stresses that restraint measured by self-report does not necessarily reflect real calorie restriction. The scale cannot tell whether your system of rules is healthy or disordered, and it is not suitable for screening for eating disorders. We drew the bands ourselves; there is no clinical threshold behind them.
 
 ## How it works {d}
 
-Restraint is an inner rulebook that can be present before, during and after a meal. Part of it is planning (what I order, what I cook), monitoring (how much I have eaten already) and judgement (was I good). The rulebook reduces uncertainty and gives a sense of control.
+Restraint is an inner rulebook that can be present before, during and after a meal. Part of it is planning (what I order, what I cook), monitoring (how much I have eaten already) and judgement (was I good).
+
+[modell] One possible reading is that the rulebook reduces uncertainty and gives a sense of control; this is an interpretation, not a measured result.
 
 [kutatás] Westenhoefer and colleagues (1994) studied 133 young women of normal weight. Those who guided their eating flexibly, depending on the situation, ate less ice cream after a preload milkshake; those practising rigid control, however, ate the same amount, so the preload did not reduce their intake.
 
@@ -82,13 +86,15 @@ Typical situations: a restaurant, a family lunch, a holiday, a trip, the weekend
 
 **Relationship.** Shared meals call for compromise; rules can make shared evenings difficult.
 
-**Family.** The way you talk about food sets an example for children; the labels "good" and "bad" can spread.
+**Family.** The way you talk about food sets an example for children; the labels "good" and "bad" can spread. With pregnancy, breastfeeding, a teenage child or an elderly parent, the rules about eating easily become a shared topic, and then a calm, factual tone helps more than repeating the rule.
 
 **Work.** Company lunches, birthday cakes, a long day: the plan can quickly cause tension.
 
 **Friendship.** Most shared activities revolve around meals, and because of the rules you may withdraw.
 
 **Health.** With medical dietary advice the rule is justified, but anxiety may still arise; then it is worth thinking it through with the doctor or a dietitian.
+
+**Sport and medical diets.** For someone who competes in sport or follows a diet because of diabetes, coeliac disease or another illness, a high number may also mean necessary attention, and not necessarily rigidity. Then, besides the number, what you experience matters more: whether you can keep the frame calmly, or whether an exception causes guilt even when the doctor would allow it. The diet is always decided by the treating doctor or the dietitian, not by the score.
 
 ## Strengths and blind spots
 

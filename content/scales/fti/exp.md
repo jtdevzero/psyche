@@ -26,7 +26,7 @@ Tíz állítást olvasol, és egytől ötig jelölöd, mennyire jellemző rád: 
 
 A hivatalos FTI ötvenhat tétele szerzői jogvédett; a te kérdőíved ettől külön, helyben megírt tíz mondat. Azonosságot a kettő között nem állítok, a magyar nyelvű validálásról pedig nem találtam adatot. A szakcikkben (Fisher és mtsai 2015) a négy vonáscsoport neve Kíváncsi/Energikus, Óvatos/Normakövető, Elemző/Kemény fejű és Proszociális/Empatikus; a „Felfedező” a népszerűsítő elnevezés.
 
-[magyarázat] A pontszám azt mondja meg, mennyire ismersz magadra ezekben a mondatokban. Nem mond semmit arról, mennyire vagy sikeres, boldog vagy megbízható, és arról sem, hogy a dopaminrendszered „erős-e”. Fisher és mtsai (2015) szerint a kérdőív „egy mutató, amely néhány agyrendszer hozzájárulását jelzi”; ezt a mondatot én olyan állításnak olvasom, amit még bizonyítani kell.
+[magyarázat] A pontszám azt mondja meg, mennyire ismersz magadra ezekben a mondatokban. Nem mond semmit arról, mennyire vagy sikeres, boldog vagy megbízható, és arról sem, hogy a dopaminrendszered „erős-e”. Fisher és mtsai (2015) a cikkükben úgy fogalmaznak, hogy a kérdőív néhány olyan agyrendszer mutatójának tekinthető, amely a temperamentumhoz hozzájárul; ez a fejezet ezt olyan állításnak olvassa, amit még bizonyítani kell.
 
 ## Hogyan működik {d}
 
@@ -38,7 +38,7 @@ Egy tipikus lánc: valami új lehetőség jelenik meg (kiváltó helyzet), a gon
 
 [kutatás] Brown, Acevedo és Fisher 2013-as képalkotó vizsgálatában a „Kíváncsi/Energikus” pontszám a szerelmi és kötődési ingerekre adott agyi választ a substantia nigra egy területén követte. A szerzők ezt a dopaminrendszer-hipotézis alátámasztásának olvassák. Én ezt nem tekintem bizonyítéknak arra, hogy a kérdőív dopamint mér: egy agyi terület aktivitása és egy kérdőív-pontszám közötti összefüggés értelmezésre szorul, és független megismétlést nem találtam.
 
-[magyarázat] Összességében azt tudjuk, hogy egy tételcsoport összetartozik, és egy Big Five-skálákhoz hasonló mintát követ. Azt nem tudjuk, hogy ennek hátterében „a dopamin” áll.
+[magyarázat] Az látszik, hogy egy tételcsoport összetartozik, és a Big Five-skálákhoz hasonló mintát követ. Az nem látszik, hogy ennek hátterében „a dopamin” áll.
 
 ## Honnan alakulhat ki {d}
 
@@ -52,13 +52,13 @@ A tíz állításból nem derül ki, hogyan lettél ilyen, és nem is feltétlen
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A Felfedező vonásokhoz gyakran az önállóság, a szabadság és a felfedezés vágya társul. A belső feszültség azonban sokszor két hang között húzódik: „ne ragadjak le” és „ne kezdjek mindent újra”. Az egyik élményt, a másik tartósságot kér.
+[magyarázat] A Felfedező vonásokhoz kapcsolódhat az önállóság, a szabadság és a felfedezés vágya; ez egy lehetséges olvasat, nem mért összefüggés. A belső feszültség azonban sokszor két hang között húzódik: „ne ragadjak le” és „ne kezdjek mindent újra”. Az egyik élményt, a másik tartósságot kér.
 
 Egy másik konfliktus a kapcsolatok és az újdonság között van: a szeretteid biztonságot, kiszámíthatóságot kérnek, te lendületet. Ha ezt egymás ellen játszotok, mindkét fél elveszíti a másik jó oldalát.
 
 ## Hogyan hangzik a hang a testben és a nyelvben
 
-Aki sok Felfedező vonást ismer fel magában, gyorsabban beszél, ha valami felcsillanó ötletről van szó: kérdez, ugrál a témák között, kéz- és arcmozgása élénk. A testben gyakori az „hajtó” izgalom, a nyugvópont hiánya, a felkelés a székből. Beszédben jellemző: „képzeld el, ha…”, „mi lenne, ha…”, „csináljuk meg most”.
+[példa] Elképzelhető, hogy aki sok Felfedező vonást ismer fel magában, gyorsabban beszél, ha valami felcsillanó ötletről van szó: kérdez, ugrál a témák között, élénken gesztikulál. A testben ilyenkor „hajtó” izgalom lehet, a nyugvópont hiánya, a felkelés a székből. Beszédben ilyen fordulatok jöhetnek elő: „képzeld el, ha…”, „mi lenne, ha…”, „csináljuk meg most”. Ez szemléltetés, nem azt írja le, hogyan viselkedik egy Felfedező vonású ember; sokan egészen másként élik meg ugyanezt a hajtást.
 
 ## Tipikus automatikus gondolatok
 
@@ -84,7 +84,7 @@ Felfedező vonásaid akkor erősödnek meg, amikor új környezetbe, szokatlan f
 
 **Család.** A gyerekeknek a kíváncsiság és a közös felfedezés ajándék, ugyanakkor a rendszeres napi ritmus is szükséglet.
 
-**Munka.** Ötletelés, indítás, változó környezet, értékesítés, kutatás: itt érzed otthon magad. Adminisztráció, utókövetés és hosszú befejezés lehet a nehéz szakasz.
+**Munka.** Ötletelés, indítás, változó környezet: sokaknál vonzó lehet, de ez nem foglalkozás–vonás párosítás, és nem mond ítéletet arról, hogy mihez értesz. Adminisztráció, utókövetés és hosszú befejezés lehet a nehéz szakasz.
 
 **Egészség és test.** Az újdonság kedvelése edzésnél frissítő, de a pénz-, alvás- és szerhasználati kockázatoknál érdemes óvatosnak lenni.
 
@@ -102,7 +102,9 @@ Felfedező vonásaid akkor erősödnek meg, amikor új környezetbe, szokatlan f
 
 **Impulzivitás.** Az impulzusok kezelése külön kérdés (lásd smi.impulsive); a Felfedező vonások nem azonosak a megfontolatlansággal.
 
-**Figyelemzavar vagy hangulati epizód.** A magas energia mögött lehet pihenés nélküli időszak vagy más ok is; ezt kérdőívből nem lehet eldönteni.
+**A másik három vonáscsoport.** Fisher modellje négy vonáscsoportot ír le, nálad mind jelen van (lásd fti.bld, fti.dir és fti.neg: Építő, Irányító és Közvetítő vonások). A Felfedező vonások a kíváncsiságról és az újdonság kereséséről szólnak, az Építő vonások inkább a hagyománytiszteletről és a rendről, az Irányító vonások az elemző, versengő gondolkodásról, a Közvetítő vonások az empátiáról és a kapcsolódásról. Ezek nem típusok: nem „te vagy” az egyik, és nem kizárják egymást, hanem a négyből álló profilod együtt ad képet. Egy magas Felfedező szám mellett is lehet magas bármelyik másik.
+
+**Figyelemzavar vagy hangulati epizód.** A magas energia önmagában nem kóros: sok ember élete tele van lendülettel és ötletekkel. Hogy nem pihenés nélküli időszak áll-e mögötte, azt érdemes megnézni: aki napokig alig alszik, mégsem fáradt, szokatlanul sokat és gyorsan beszél, vagy olyan pénzügyi vagy biztonsági döntéseket hoz, amelyeket később nem ért, az már nem vonásképnek tűnik, hanem orvosi vagy pszichológiai kérdésnek. Ugyanez igaz, ha a figyelem tartós szétszórtsága a munkádat vagy a kapcsolataidat rontja. Ezt kérdőívből nem lehet eldönteni, és nem is a kérdőív dolga; ilyenkor a háziorvos vagy a pszichológus az első cím (116-123, ha nem bírod, közvetlen veszélyben 112).
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -132,7 +134,7 @@ Lilla szereti a mozgalmas munkát, egyszerre négy fesztivált szervez. Amikor a
 
 Lilla bevezet egy ellenőrző lapot, és minden rendezvény végén egy órát szán a lezárásra.
 
-Mire érdemes figyelni? A vonás nem akadály, de a befejezéshez külső támaszték kell.
+Mit érdemes megfigyelni? A vonás nem akadály, de a befejezéshez külső támaszték kell.
 
 [kérdés] Melyik kezdeményezésed várja a befejezést?
 
@@ -140,7 +142,7 @@ Mire érdemes figyelni? A vonás nem akadály, de a befejezéshez külső támas
 
 Bence harmadszor vált munkahelyet két éven belül. Az első hónapok lelkesek, aztán a feladatok ismétlődnek, és ő visszaesik. A felesége aggódik, hogy mindig újat keres.
 
-[példa] A kíváncsiság itt a stabil életben megtartott kapcsolatokat nehezíti, nem a tehetségét.
+[példa] A kíváncsiság itt a munkahelyi stabilitást nehezíti, a tehetségét nem.
 
 > „Nem a munkahelyet unom meg, hanem azt, hogy már mindent tudok.”
 > „Van olyan projekt a cégnél, ahol újat tanulhatnál?”
@@ -148,7 +150,7 @@ Bence harmadszor vált munkahelyet két éven belül. Az első hónapok lelkesek
 
 Bence belső áthelyezést kér, és fél év után még mindig ott van.
 
-Mire érdemes figyelni? Az ismétlődés elől menekülés helyett érdemes az újat a meglévő keretben keresni.
+Mit érdemes megfigyelni? Az ismétlődés elől menekülés helyett érdemes az újat a meglévő keretben keresni.
 
 [kérdés] Mit tanulnál szívesen a jelenlegi helyzeteden belül?
 
@@ -164,7 +166,7 @@ Ilona nyugdíj után utazni kezdett, nyelvet tanul, kerámiázik. A lánya szeri
 
 Ilona egy hétre egy új dolgot enged be, a többit tartja szinten.
 
-Mire érdemes figyelni? Az „amíg tudom” hang mögött sürgetés is lehet.
+Mit érdemes megfigyelni? Az „amíg tudom” hang mögött sürgetés is lehet.
 
 [kérdés] Mi az, amit nem szeretnél lemaradni, és mi az, amit elengedhetnél?
 
@@ -223,4 +225,4 @@ Ha napokig alig alszol, mégis túlfűtött vagy, ha olyan pénzügyi vagy bizto
 
 Gerlach és mtsai (2018) szerint a személyiségtípusok létezése a kutatásban vitatott, és azok a típusok, amelyeket sikerült megerősíteniük, a Big Five-ból adódtak, nem a Fisher-modellből. Ezért itt vonáshangsúlyt használok: nem „Felfedező típus” vagy, hanem a Felfedező vonások nálad erősebbek vagy gyengébbek.
 
-Végül: a tíz tétel önbeszámoló, szakember nem lektorálta, magyar validálása nincs, a számod pedig nem diagnózis, nem jóslat és nem párkapcsolati alkalmasság. A „ki kihez illik” állításokat nem tudom megbízható forrással alátámasztani.
+A tíz tétel önbeszámoló, szakember nem lektorálta, magyar validálása nincs, a számod pedig nem diagnózis, nem jóslat és nem párkapcsolati alkalmasság. A „ki kihez illik” állításokat nem tudom megbízható forrással alátámasztani.

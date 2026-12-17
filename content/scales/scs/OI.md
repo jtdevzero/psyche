@@ -16,7 +16,7 @@ updated: 2026-12-15
 
 [modell] Neff modelljében a túlazonosulás a tudatos jelenlét ellentétes pólusa: a fájdalmas érzésben és gondolatban annyira elmerülsz, hogy az lesz a nézőpontod. A kérdőív két tétele ezt fogja meg: kudarc után elönt az elégtelenség érzése, illetve lehangoltan rágódsz és ráfixálódsz mindenre, ami rossz. Ezen az alskálán a pontszám nyers: a magasabb érték itt több túlazonosulást jelent, és ez nem a „jobb” irány.
 
-[magyarázat] A két tétel nem arról kérdez, hogy fájdalmat érzel-e, hanem arról, hogy a fájdalom mennyire kerekedik a gondolkodásod fölé. Ugyanaz a kudarc lehet egy fájdalmas, de véges nap, és lehet egy hosszú, szűk alagút. A skála ezt a különbséget próbálja megérinteni, két mondattal.
+[magyarázat] A két tétel nem arról kérdez, hogy fájdalmat érzel-e, hanem arról, hogy a fájdalom mennyire kerekedik a gondolkodásod fölé. Ugyanaz a kudarc lehet egy fájdalmas, de véges nap, és lehet egy hosszú, szűk alagút. A két tétel ennek a különbségnek csak egy durva jelzését adja.
 
 [kérdés] Mikor szűkült be utoljára annyira a figyelmed egyetlen rossz élményre, hogy másról már alig tudtál gondolkodni?
 
@@ -26,15 +26,15 @@ Az SCS-SF-ben hat alskála van, mindegyiken két tétel. A túlazonosulás téte
 
 Ez félreérthető lehet, mert az eredménylapon a többi önegyüttérző összetevő magas értéke kedvező, a túlazonosulásé nem. Ha a pontszámod 4 vagy 5, az nem „jól sikerült”, hanem azt jelzi, hogy nehéz pillanatban gyakran a fájdalom viszi a figyelmedet.
 
-A rövid formát Raes és munkatársai (2011) hozták létre és ellenőrizték holland és angol mintákon. Az eredmény egy 12 tételes, hatfaktoros szerkezetű, az összpontszámra megbízható mérőeszköz; a szerzők főként az összértéket ajánlják. Egy kéttételes alskála kevésbé stabil, ezért a magyar szöveg helyi fordítása, a hiányzó normaadat és a validálás hiánya mellett ez az egyik legfontosabb korlát.
+A rövid formát Raes és munkatársai (2011) hozták létre két holland mintán, és egy harmadik, angol mintán ellenőrizték. Az eredmény egy 12 tételes, hatfaktoros szerkezetű, az összpontszámra megbízható mérőeszköz; a szerzők főként az összértéket ajánlják. Egy kéttételes alskála kevésbé stabil, ezért a magyar szöveg helyi fordítása, a hiányzó normaadat és a validálás hiánya mellett ez az egyik legfontosabb korlát.
 
-Amit a skála nem mér: nem a rágódás teljes egészét (ahhoz külön rumináció-kérdőívek vannak), nem a depressziót vagy szorongást, és nem azt, hogy van-e valami, amiről érdemes elgondolkodni. A „ráfixálódni mindarra, ami rossz” a nem hasznos, körbeforgó gondolkodást írja le, nem azt, ha egy problémán tudatosan, megoldásra törekedve dolgozol. A „elborít az elégtelenség érzése” pedig az érzés erősségét írja le, nem azt, hogy valóban elégtelen vagy-e.
+Amit a skála nem mér: nem a rágódás teljes egészét (ahhoz külön rumináció-kérdőívek vannak), nem a depressziót vagy szorongást, és nem azt, hogy van-e valami, amiről érdemes elgondolkodni. A „ráfixálódni mindarra, ami rossz” a nem hasznos, körbeforgó gondolkodást írja le, nem azt, ha egy problémán tudatosan, megoldásra törekedve dolgozol. Az „elborít az elégtelenség érzése” pedig az érzés erősségét írja le, nem azt, hogy valóban elégtelen vagy-e.
 
-A sávok (1–2, 2,5–3,5, 4–5) a teljes skála Neff-féle határaiból származnak, és ezeket az alskálára alkalmaztuk; alskálára publikált határ nincs. Az eredmény helyi konvenció szerinti jelzés.
+A sávok (1–2, 2,5–3,5, 4–5) a felületen a teljes skálára használt háromosztatú felosztás (1–2,49 alacsony, 2,5–3,5 közepes, 3,51–5 magas) kerekített átvétele a kéttételes átlagra. Alskálára publikált határ nincs, és a teljes skála határainak eredetét sem tudom ellenőrzött forrásra visszavezetni, ezért az eredmény csak helyi konvenció szerinti jelzés.
 
 ## Hogyan működik {d}
 
-A túlazonosulás kör három lépésből álló, gyorsan pörgő folyamat. Az első lépés az esemény: egy kudarc, egy bírálat, egy elutasítás. A második a belső reakció: erős érzés (szégyen, tehetetlenség, düh), amely azonnal egyetlen mondatba sűrűsödik: „nem vagyok elég jó”. A harmadik a beszűkülés: ez a mondat nem érzésként, hanem tényként lép be, és a figyelem minden érkező információt ehhez mér.
+[modell] Neff modelljében a túlazonosulás-kör három lépésből álló, gyorsan pörgő folyamat. Az első lépés az esemény: egy kudarc, egy bírálat, egy elutasítás. A második a belső reakció: erős érzés (szégyen, tehetetlenség, düh), amely azonnal egyetlen mondatba sűrűsödik: „nem vagyok elég jó”. A harmadik a beszűkülés: ez a mondat nem érzésként, hanem tényként lép be, és a figyelem minden érkező információt ehhez mér.
 
 Ahogy a figyelem szűkül, a gondolatok jellege is változik. Elveszik a távolság („így érzem magam”), és helyébe lép az azonosság („ilyen vagyok”). A mondatok általánosabbak lesznek („mindig”, „soha”, „senki”), és a jövő is bekerül a képbe („ez már nem fog változni”). A test közben feszült marad, ami a gondolatokat tovább táplálja.
 
@@ -54,7 +54,7 @@ Ahogy a figyelem szűkül, a gondolatok jellege is változik. Elveszik a távols
 
 Hogy valakinél miért erős a túlazonosulás, nem olvasható ki két tételből. A következők lehetséges magyarázatok; egy-két útvonal is érvényes lehet, egyik sem, vagy mind.
 
-[modell] Az első lehetséges útvonal az érzelmi intenzitás. Aki erősebben és tovább él át érzelmeket, annak fájdalmas helyzetben nagyobb a tér, amit az érzés betölt. Ez temperamentum, nem jellemhiba.
+[modell] Az első lehetséges útvonal az érzelmi intenzitás. Aki erősebben és tovább él át érzelmeket, annak fájdalmas helyzetben nagyobb a tér, amit az érzés betölt. Ez inkább temperamentumhoz köthető hajlam lehet, nem jellemhiba.
 
 [modell] A második a tanult figyelmi szokás. Ha valaki gyerekként azt tanulta, hogy a hibát alaposan át kell gondolni, nehogy megismétlődjön, a rágódás a felelősségérzet formáját ölthette. Idővel az „alaposan átgondolom” és a „nem tudok leállni” összecsúszhat.
 
@@ -97,7 +97,7 @@ A harmadik a „megoldásnak álcázott rágódás” köre. Úgy érzed, dolgoz
 
 A negyedik a megerősítés köre: valamit rosszul csinálsz, rágódsz, ezért a következő alkalommal feszültebb vagy, és tényleg rosszabbul teljesítesz. Ez beigazolja a kezdeti félelmet, és a rágódás újabb lendületet kap.
 
-[kutatás] Hodgetts és munkatársai (2021) 241 idős ausztrál résztvevő adatai szerint az önegyüttérzés (és összetevői) a depressziós tünetekkel részben a rágódáson keresztül függtek össze, és a minta nőknél erősebbnek mutatkozott, mint férfiaknál. Keresztmetszeti vizsgálat, ezért az irány nem bizonyított.
+[kutatás] Hodgetts és munkatársai (2021) 241 idős (65–89 éves) ausztrál résztvevő adatai szerint az önegyüttérzés (és összetevői) a depressziós tünetekkel részben a rágódáson keresztül függtek össze, és ez a közvetett kapcsolat nőknél erősebb volt, mint férfiaknál. Keresztmetszeti vizsgálat, ezért az irány nem bizonyított.
 
 ## Életterületek
 
@@ -131,11 +131,15 @@ Az alacsony pontszám vakfoltja a gyors lezárás. Aki ritkán azonosul túl a f
 
 **Szomorúság és gyász.** A fájdalom önmagában nem túlazonosulás. Egy gyászoló embernek joga és szüksége van a mély fájdalomra. A kérdés az, hogy a fájdalom mellett van-e rés, ahonnan időnként ki lehet látni, vagy a fájdalom teljesen betölt mindent. A skála ezt nem tudja eldönteni.
 
-**Depresszió és szorongás.** Mindkettővel szoros összefüggésben lehet, de egyik sem azonos vele. Macbeth és Gumley (2012) metaanalízise az önegyüttérzés és a pszichopatológia között nagy negatív összefüggést talált (r = –0,54), de az a teljes skálára vonatkozott, nem a túlazonosulás két tételére. Ha hosszabb ideje lehangolt vagy szorongó vagy, a skála helyett szakember vizsgálata ad képet.
+**Depresszió és szorongás.** Mindkettővel szoros összefüggésben lehet, de egyik sem azonos vele. MacBeth és Gumley (2012) metaanalízise az önegyüttérzés és a pszichopatológia között nagy negatív összefüggést talált (r = –0,54), de az a teljes skálára vonatkozott, nem a túlazonosulás két tételére. Ha hosszabb ideje lehangolt vagy szorongó vagy, a skála helyett szakember vizsgálata ad képet.
 
 **Decentrálás hiánya.** Fresco és mtsai (2007) szerint a decentrálás a gondolatok és érzések megfigyelése átmeneti eseményként, nem a self igaz tükrözéseként. A túlazonosulás ennek ellentéte, de nem azonos az Experiences Questionnaire alacsony értékével, mert a két kérdőív más tételekből áll.
 
-**Tudatos jelenlét (MI).** A két alskála nem egy tengely két vége, bár Neff modellje így gondolja el őket. Magas lehet mindkettő, ha a kérdőívet kitöltő ember az egyik tételnél a szándékára, a másiknál a tényleges tapasztalatára gondol.
+**Tudatos jelenlét (MI).** A két alskála nem egy tengely két vége, bár Neff modellje így gondolja el őket.
+
+[magyarázat] Előfordulhat, hogy mindkettő magas, például ha a kérdőívet kitöltő ember az egyik tételnél a szándékára, a másiknál a tényleges tapasztalatára gondol. Ez nem bizonyított magyarázat, csak egy lehetséges ok.
+
+Együtt olvasva négy mező képzelhető el; ezek lehetséges olvasatok, nem típusok. *Magas túlazonosulás, alacsony tudatos jelenlét:* a fájdalom gyakran elnyel, és nehéz róla kívülről ránézni; ilyenkor a gyakorlatok a távolságtartás felé érdemesek. *Magas túlazonosulás, magas tudatos jelenlét:* a két tétel mást fogott meg, vagy a helyzetek szerint váltakozik; érdemes megfigyelni, mikor melyik van túlsúlyban. *Alacsony túlazonosulás, magas tudatos jelenlét:* a fájdalmat többnyire tudod látni, anélkül hogy elmerülnél benne. *Alacsony túlazonosulás, alacsony tudatos jelenlét:* ritkán merülsz el, de az érzésekkel való kapcsolat kevésbé tudatos; ez lehet könnyed természet, de elkerülés is. Mindegyik csak két-két tételből áll, ezért ne építs rá végleges képet.
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -223,7 +227,7 @@ Ezek lehetséges fordulatok, nem szabályok; igazítsd a saját hangodhoz.
 
 ## Gyakorlatok
 
-Mind a négy önállóan is kipróbálható. Ha bármelyiknél nő a fájdalom, elárasztanak az emlékek, vagy önsértő gondolat jelenik meg, abbahagyod: megnevezel öt tárgyat a szobában, majd szólsz valakinek, vagy szakembert keresel.
+Mind a négy önállóan is kipróbálható. Ha bármelyiknél nő a fájdalom, elárasztanak az emlékek, vagy önsértő gondolat jelenik meg, hagyd abba: nevezz meg öt tárgyat a szobában, majd szólj valakinek, vagy keress szakembert. Ha önsértő gondolat jelenik meg, ne maradj vele egyedül: a 116-123-as Lelki Elsősegély Telefonszolgálat hívható, közvetlen veszélyben pedig a 112.
 
 ### 1. Tízperces rágódási idő
 
@@ -245,7 +249,7 @@ Amikor egy ítélet erősen megjelenik („haszontalan vagyok”), írd át így
 
 Távolabbról nézed az élményt. Két hétig, nehéz esemény után, kb. tíz perc.
 
-Írd le a történtet a saját nevedet használva, harmadik személyben: „Zsófi ma kritikát kapott, és nagyon megviselte.” Utána írj két mondatot arról, mit mondanál egy barátodnak. Guo (2022) metaanalízise szerint a távolságtartás (az „én” helyett kívülről tekintés) kis hatással csökkentheti az érzelmi reakciókat, és az írásbeli, verbális formák hatékonyabbnak bizonyultak.
+Írd le a történtet a saját nevedet használva, harmadik személyben: „(A neved) ma kritikát kapott, és nagyon megviselte.” Utána írj két mondatot arról, mit mondanál egy barátodnak. Guo (2022) metaanalízise szerint a távolságtartás (az „én” helyett kívülről tekintés) kis hatással csökkentheti az érzelmi reakciókat, és az írásbeli, verbális formák hatékonyabbnak bizonyultak.
 
 *Vigyázz:* a hatás szerény, és nem mindenkinél jön elő. Ha az írás inkább felerősíti a fájdalmat, ne folytasd.
 
@@ -255,15 +259,15 @@ A figyelmet kimozdítja a gondolatokból. Két hétig, ha beindul a rágódás, 
 
 Amikor a rágódás beindul, mozgasd meg a testedet: állj fel, tedd a lábad a földre, lassan lélegezz, és figyeld meg három dolgot, amit hallasz. Ezután döntsd el, folytatod-e a gondolatot, vagy áttérsz valamire.
 
-*Vigyázz:* ez nem az érzés elnyomása. Ha az érzés erős, adj neki helyet, de a teste is legyen jelen.
+*Vigyázz:* ez nem az érzés elnyomása. Ha az érzés erős, adj neki helyet, de a tested is legyen jelen.
 
 ## Mikor érdemes segítséget kérni?
 
-Rágódni szinte mindenki szokott, ez önmagában nem betegség. Külső segítség akkor kell, ha hetek óta alig jut eszedbe más, ha az alvásod, a munkád vagy a kapcsolataid látják kárát, vagy ha felmerül benned, hogy az életnek nincs értelme. Háziorvos, pszichológus, pszichoterapeuta egyaránt jó első cím. Ha a teher túl nagy, ma éjjel se maradj magadra: a 116-123-as Lelki Elsősegély Telefonszolgálat díjtalan, és bármikor kapcsol valakit hozzád; közvetlen életveszélynél a 112 a teendő.
+Rágódni szinte mindenki szokott, ez önmagában nem betegség. *Mit jelent:* ha egy-két hétig tart egy kudarc után, és közben dolgozol, alszol, kapcsolatban maradsz, az rendszerint a megszokott feldolgozás része lehet. *Mit nem jelent:* hogy minden rágódás kóros; de az sem, hogy ha hetek óta tart, magadnak kell megoldanod. Három jel mutatja, hogy már érdemes másnak is szólni: az alvásod hetek óta romlik, a rágódás miatt kihagysz dolgokat, vagy a gondolatok egyre sötétebbek. Külső segítség akkor kell, ha hetek óta alig jut eszedbe más, ha az alvásod, a munkád vagy a kapcsolataid látják kárát, vagy ha felmerül benned, hogy az életnek nincs értelme. Háziorvos, pszichológus, pszichoterapeuta egyaránt jó első cím. Ha a teher túl nagy, ma éjjel se maradj magadra: a 116-123-as Lelki Elsősegély Telefonszolgálat díjtalan, és bármikor kapcsol valakit hozzád; közvetlen életveszélynél a 112 a teendő.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A hivatkozott tanulmányok közül mindegyiknek elolvastam az absztraktját. Az eszköz felépítéséről Raes és mtsai (2011) számolnak be. A rágódásról és az ismétlődő negatív gondolkodásról a fejezet Nolen-Hoeksema és mtsai (2008), Watkins (2008), Wahl és mtsai (2019) és Kovács és mtsai (2020) összefoglalóit használja; a túlazonosulás és a rágódás együttjárását Yamasaki és mtsai (2024) és Hodgetts és mtsai (2021) vizsgálják, az önegyüttérzés és a lelki tünetek általános kapcsolatát MacBeth és Gumley (2012). A gondolatoktól való eltávolodás elméleti hátterét Teasdale és mtsai (2002), Fresco és mtsai (2007) és Bernstein és mtsai (2015) adják. A gyakorlatokhoz közel álló eredmények: Kuyken és mtsai (2016), Gu és mtsai (2015), Neff és Germer (2013), Guo (2022).
+[kutatás] Az eszköz felépítéséről Raes és mtsai (2011) számolnak be. A rágódásról és az ismétlődő negatív gondolkodásról a fejezet Nolen-Hoeksema és mtsai (2008), Watkins (2008), Wahl és mtsai (2019) és Kovács és mtsai (2020) összefoglalóit használja; a túlazonosulás és a rágódás együttjárását Yamasaki és mtsai (2024) és Hodgetts és mtsai (2021) vizsgálják, az önegyüttérzés és a lelki tünetek általános kapcsolatát MacBeth és Gumley (2012). A gondolatoktól való eltávolodás elméleti hátterét Teasdale és mtsai (2002), Fresco és mtsai (2007) és Bernstein és mtsai (2015) adják. A gyakorlatokhoz közel álló eredmények: Kuyken és mtsai (2016), Gu és mtsai (2015), Neff és Germer (2013), Guo (2022).
 
 [magyarázat] Az idézett vizsgálatok többsége korrelációs, és eltérő mérőeszközöket használ; a „rágódás”, a „túlazonosulás” és az „ismétlődő negatív gondolkodás” nem azonos fogalom. A skála két tételből áll, így alacsony pontosságú; a magyar fordítás helyi, nem validált, és magyar normaadat nincs. A sávokat mi választottuk, a fejezetet szakember nem lektorálta.
 

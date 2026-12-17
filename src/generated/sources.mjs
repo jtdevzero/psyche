@@ -4446,6 +4446,18 @@ export const sourcesData8={
   "Az eredeti közlemény (RRS-10)",
   "https://doi.org/10.1023/A:1023910315561",
   2003
+ ],
+ "chen2015": [
+  "Chen és mtsai · Basic psychological need satisfaction, need frustration, and need strength across four cultures",
+  "Mérőeszköz-fejlesztés (BPNSFS, négy kultúra)",
+  "https://doi.org/10.1007/s11031-014-9450-1",
+  2015
+ ],
+ "ghazisaeedi2022": [
+  "Ghazisaeedi és mtsai · Validity, Reliability, and Optimal Cut-off Scores of the WHO-5, PHQ-9, and PHQ-2 to Screen Depression Among University Students in Iran",
+  "Mérőeszköz-vizsgálat (400 iráni egyetemista)",
+  "33495691",
+  2022
  ]
 }
 // lusta betöltés: src/core/sources.mjs (a bundle-ben a modul beágyazott, ott ez a bejegyzés pótolja a dinamikus importot)

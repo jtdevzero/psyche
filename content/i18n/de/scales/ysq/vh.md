@@ -17,41 +17,45 @@ Der Wert zeigt, wie vertraut dir dieser ständige Bereitschaftszustand ist. Er s
 
 ## Was die Skala misst und was nicht {d}
 
-Die Items fragen danach, wie sehr du ein unerwartetes Unglück, eine Krankheit, einen Unfall oder einen Zusammenbruch fürchtest und wie sehr du dein Leben darauf ausrichtest. Aus den sechsstufigen Antworten wird ein Durchschnitt berechnet. Der Hintergrund ist Youngs schematherapeutische Theorie; der ungarische Text ist eine eigene Übersetzung, nicht Item für Item überprüft.
+Die Items fragen, wie sehr du unerwartetes Unglück, Krankheit, Unfälle oder einen Zusammenbruch fürchtest und wie sehr du dein Leben danach ausrichtest. Aus den sechsstufigen Antworten wird ein Mittelwert berechnet. Der Hintergrund ist Youngs Schematherapie-Theorie; der ungarische Text ist unsere eigene Übersetzung, nicht Item für Item geprüft. Der Literaturhintergrund stützt sich auf eine beschreibende Liste der Schematherapie (eine Webseite, deren Inhalt die Redaktion nicht geprüft hat); behandle die Definition des Schemabegriffs daher als Hypothese.
 
-Ein paar Dinge sollte man genau sehen. Die Skala diagnostiziert keine Angststörung, keine Panik und keine Gesundheitsangst: Das stellt eine Fachperson fest. Sie urteilt nicht darüber, ob deine Ängste begründet sind: Wenn du mit einer realen Erkrankung lebst oder in einem Umfeld, in dem es Gefahren gibt, ist Vorsicht verständlich. Und sie ersetzt keine ärztliche Untersuchung: Wenn du ein körperliches Symptom bemerkst, lohnt es sich, ärztlichen Rat zu suchen, auch wenn dir das Schema vertraut ist.
+Die 14 Items decken mehrere Bereiche ab. Zwei fragen, ob jede Minute eine Katastrophe kommen könnte; drei betreffen Geld und die Angst, obdachlos zu werden; eines die Angst vor einem Angriff; eines, ob du dich allgemein als ängstlichen Menschen empfindest; zwei die Gefährlichkeit der Welt und schlechte Nachrichten (Kriminalität, Umweltverschmutzung). Drei Items betreffen Gesundheit und Körpersignale: dass du sehr darauf achtest, nicht krank oder verletzt zu werden, dass du eine ernste Krankheit fürchtest, obwohl dein Arzt nichts dergleichen gesagt hat, und dass du einen Herzinfarkt fürchtest, obwohl es dafür kaum einen Grund gibt. Zwei Items fragen nach dem Gefühl, „verrückt zu werden“, und nach dem Gefühl einer Angstattacke. Diese letzten fünf Sätze sind stärker, aber nicht diagnostisch: Wenn du bei einem davon hoch ankreuzt, zeigt das das Vorhandensein der Angst, nicht dass du eine solche Krankheit hast. Wenn Anfälle, Herzklopfen oder Brustschmerzen tatsächlich auftreten, muss ein Arzt sie untersuchen.
 
-[magyarázat] Das Gefühl der Verletzbarkeit kann sich auf die körperliche und die seelische Sicherheit gleichermaßen beziehen: Manche fürchten eine unerwartete Krankheit, einen Unfall oder einen finanziellen Zusammenbruch, andere die diffuse Erwartung, dass „etwas Schlimmes passieren wird“. Der Inhalt wechselt, das Gemeinsame ist, dass die Gefahr als nahes und nicht abwendbares Ereignis empfunden wird.
+Ein paar Dinge sollte man klar sehen. Die Skala diagnostiziert keine Angststörung, keine Panik und keine Gesundheitsangst: Das stellt eine Fachperson fest. Sie urteilt nicht darüber, ob deine Ängste begründet sind: Wenn du mit einer echten Krankheit lebst oder in einer Umgebung, in der es Gefahren gibt, ist Vorsicht verständlich. Und sie ersetzt keine ärztliche Untersuchung: Wenn du ein körperliches Symptom bemerkst, lohnt sich der Arztbesuch, auch wenn dir das Schema vertraut ist.
+
+[magyarázat] Das Verletzlichkeitsgefühl kann sich auf körperliche und seelische Sicherheit gleichermaßen beziehen: Manche fürchten unerwartete Krankheit, Unfälle oder finanziellen Zusammenbruch, andere die vage Erwartung, dass „etwas Schlimmes passieren wird“. Der Inhalt wechselt; gemeinsam ist, dass die Gefahr als nah und unabwendbar empfunden wird.
 
 ## Wie es funktioniert {d}
 
-Das Schema funktioniert wie eine Art innerer Alarm, der empfindlich auf alles reagiert, was an Gefahr erinnern könnte, und sich nur schwer abschaltet, wenn die Gefahr vorbei ist.
+Das Schema wirkt wie eine Art innerer Alarm, der empfindlich auf alles reagiert, was an Gefahr erinnern könnte, und sich schwer abschaltet, wenn die Gefahr vorüber ist.
 
-[példa] Morgens spürst du einen Stich in der Brust. Du bleibst sofort stehen und lauschst in dich hinein. In deinem Kopf taucht gleich der Gedanke an einen Herzinfarkt auf. Du suchst im Internet nach den Symptomen, holst ein Messgerät hervor, zählst den Puls. Der Stich ist längst vorbei, aber deine Aufmerksamkeit bleibt bei deinem Körper, und du bemerkst jede kleinste Regung. Der Vormittag vergeht unruhig, und am Abend bist du erleichtert: „Glück gehabt.“ Im nächsten Monat wiederholt sich dasselbe.
+[példa] Morgens spürst du einen Stich in der Brust. Du hältst sofort inne und achtest darauf. Im Kopf taucht gleich der Gedanke an einen Herzinfarkt auf. Du suchst nach den Symptomen, holst ein Messgerät hervor, zählst den Puls. Der Stich ist schon vorbei, aber deine Aufmerksamkeit bleibt bei deinem Körper, und du bemerkst jede kleinste Regung. Der Vormittag vergeht unruhig, und abends bist du erleichtert: „Glück gehabt.“ Im nächsten Monat wiederholt sich dasselbe.
 
-[kutatás] Eine Metaanalyse (117 Studien, 792 Effektstärken) fand, dass Angstsensitivität, also die Furcht vor den körperlichen Empfindungen, die mit Angst einhergehen, breit mit Stimmungs- und Angststörungen zusammenhängt, besonders mit Panik, allgemeiner Angst und posttraumatischem Stress. Die Studien beruhen auf gleichzeitigen Messungen, daher lässt sich nach Ansicht der Autoren keine ursächliche Richtung ableiten.
+[kutatás] Nach der Metaanalyse von Naragon-Gainey (2010) (117 Studien, 792 Effektstärken) hängt Angstsensitivität, also die Angst vor den körperlichen Empfindungen der Angst, breit mit affektiven und Angststörungen zusammen, besonders mit Panik, generalisierter Angst und posttraumatischem Stress. Die Studien beruhen auf gleichzeitigen Messungen, daher lässt sich nach Ansicht der Autoren keine Kausalrichtung ableiten.
 
-[kutatás] Eine Übersichtsarbeit kam zu dem Ergebnis, dass die mangelnde Unsicherheitstoleranz ein transdiagnostischer Risiko- und Aufrechterhaltungsfaktor bei emotionalen Störungen ist. Die Autoren betonen, dass über ihre Entwicklung, ihre Messung und ihre Beziehung zu anderen kognitiven Vulnerabilitäten noch vieles unbekannt ist.
+[kutatás] Nach dem Überblick von Shihata und Kollegen (2016) ist die Intoleranz gegenüber Unsicherheit ein transdiagnostischer Risiko- und Aufrechterhaltungsfaktor bei emotionalen Störungen. Die Autoren betonen, dass über Entwicklung, Messung und Beziehung zu anderen kognitiven Vulnerabilitäten noch vieles unbekannt ist.
 
-[magyarázat] Es ist denkbar, dass sich das Schema aus der Deutung von Unsicherheit und Körpersignalen speist und nicht aus der tatsächlichen Größe der Gefahr: Die offene Frage ist schwerer zu ertragen als eine schlechte Nachricht. Das Schema und die Angstsensitivität sind nicht dasselbe, aber der Mechanismus kann verwandt sein.
+[magyarázat] Es ist denkbar, dass sich das Schema aus der Deutung von Unsicherheit und Körpersignalen nährt, nicht aus der tatsächlichen Größe der Gefahr: Eine offene Frage ist schwerer zu ertragen als eine schlechte Nachricht. Schema und Angstsensitivität sind nicht dasselbe, aber der Mechanismus kann verwandt sein.
 
-Es gibt zwei Stellen, an denen man eingreifen kann: beim ersten alarmierenden Gedanken und im Abwarten, statt nach Kontrolle oder Beruhigung zu suchen.
+[modell] Die Funktionsweise des Schemas lässt sich als sich wiederholender Kreislauf beschreiben. Eine Nachricht, ein Zeichen oder eine Unsicherheit weckt die Aufmerksamkeit, und die Aufmerksamkeit verengt sich auf die Gefahr. Der Gedanke nimmt die Form „was, wenn …“ an, der Körper geht in Bereitschaft, und dieser Zustand selbst erscheint wie ein Zeichen von Gefahr. Beruhigung hängt dann von Vorkehrungen oder Vermeidung ab, was die Anspannung vorübergehend senkt, auf längere Sicht aber die Überzeugung stärkt, dass die Welt gefährlich ist.
 
-[modell] Die Funktionsweise des Schemas lässt sich als sich wiederholender Kreislauf beschreiben. Irgendeine Nachricht, ein Zeichen oder eine Unsicherheit weckt die Aufmerksamkeit, und die Aufmerksamkeit verengt sich auf die Gefahr. Der Gedanke nimmt die Form „was wäre, wenn …“ an, der Körper geht in Bereitschaft, und dieser Zustand erscheint selbst wie ein Gefahrensignal. Beruhigung hängt dann von Vorsichtsmaßnahmen oder Vermeidung ab, was die Anspannung vorübergehend senkt, auf längere Sicht aber die Überzeugung verstärkt, dass die Welt gefährlich ist.
+[példa] Jemand steigt nicht in die U-Bahn, weil er von einem Unfall gelesen hat. An einem Tag erspart ihm das ein unangenehmes Gefühl, am nächsten steigt er schon in die Straßenbahn angespannt ein, denn aus seiner Erfahrung hat er nicht gelernt, dass es „sicher“ ist, sondern dass „nur das Vermeiden mich geschützt hat“.
 
-[példa] Jemand steigt nicht in die U-Bahn, weil er von einem Unfall gelesen hat. An einem Tag erspart er sich damit ein unangenehmes Gefühl, am nächsten steigt er schon in die Straßenbahn angespannt ein, denn aus seiner Erfahrung hat er nicht gelernt, dass es „sicher ist“, sondern dass „nur das Vermeiden mich geschützt hat“.
+[magyarázat] Der Kreislauf lässt sich an zwei Stellen unterbrechen: beim ersten alarmierenden Gedanken und im Abwarten, statt nach Kontrolle oder Beruhigung zu suchen.
 
-[magyarázat] Das Schema unterscheidet sich von vernünftiger Vorsicht. Vorsicht reagiert auf ein konkretes Risiko und lässt sich mit einer angemessenen Maßnahme abschließen; das Verletzbarkeitsschema beruhigt sich dagegen auch dann nicht, wenn die Maßnahme getroffen wurde, denn die Frage lautet nicht „ist der Schutz gut genug?“, sondern „was, wenn es doch passiert?“.
+[magyarázat] Das Schema unterscheidet sich von vernünftiger Vorsicht. Vorsicht reagiert auf ein konkretes Risiko und lässt sich mit einer passenden Maßnahme abschließen; das Verletzlichkeitsschema hingegen kommt auch nach der Maßnahme nicht zur Ruhe, denn die Frage lautet nicht „ist der Schutz gut genug?“, sondern „was, wenn es trotzdem passiert?“.
 
 ## Woher es kommen kann {d}
 
-Wann und woraus die Angst entstanden ist, lässt sich von hier aus nicht entscheiden. Das Folgende sind lediglich Möglichkeiten.
+Wann und woraus die Angst entstand, lässt sich von hier aus nicht entscheiden. Das Folgende sind nur Möglichkeiten.
 
-[modell] Nach der Schematherapie wächst das Schema oft in einem Umfeld, in dem das Kind mit einem besorgten Elternteil lebte, häufig hörte, dass die Welt gefährlich sei, oder selbst eine Krankheit oder einen plötzlichen Verlust erlebte, den es nicht verarbeiten konnte. Auch übermäßiger Schutz kann die Botschaft vermitteln, dass die Welt für das Kind zu gefährlich ist.
+[modell] Nach der Schematherapie wächst das Schema oft in einem Umfeld, in dem das Kind mit einem besorgten Elternteil lebte, oft hörte, dass die Welt gefährlich sei, oder selbst eine Krankheit oder einen plötzlichen Verlust erlebte, den es nicht verarbeiten konnte. Auch Überbehütung kann die Botschaft vermitteln, dass die Welt für das Kind zu gefährlich ist.
 
-[kutatás] Eine Übersichtsarbeit zu Elternfaktoren bei Kindern von 5 bis 11 Jahren (141 Artikel) fand, dass geringere Wärme, misshandelndes Elternverhalten und übermäßige Einmischung verlässlich mit internalisierenden Problemen einhergingen, für Angst im Besonderen aber kein sicherer Zusammenhang gefunden wurde. Nach Ansicht der Autoren lassen sich die Ergebnisse nur eingeschränkt über Kulturen hinweg verallgemeinern.
+[kutatás] Nach der Metaanalyse von Pilkington und Kollegen (2021), die 33 Studien zusammenfasst, zeigen Schemata kleinere bis größere Korrelationen mit Vernachlässigung und Misshandlung in der Kindheit; der Zusammenhang des Verletzlichkeitsschemas betrug r = 0,20 mit emotionaler Misshandlung und r = 0,16 mit körperlicher Vernachlässigung, körperlicher und sexueller Misshandlung, am unteren Ende der untersuchten Bereiche. Nur eine Studie war längsschnittlich, daher belegen die Daten keine Kausalität und bedeuten nicht, dass dir etwas Derartiges passiert ist.
 
-[magyarázat] Mehrere Wege können gleichzeitig hierher führen: Ein empfindsames, vorsichtiges Kind kann früh lernen, dass die Welt gefährlich ist; eine schwere Krankheit, ein Unfall oder ein Verlust kann verunsichern; im Erwachsenenalter kann ein Trauma, eine erschöpfende Stressphase oder das Elternwerden das Muster verstärken. Und es kann auch sein, dass dein Umfeld tatsächlich unberechenbar ist.
+[kutatás] Nach dem Überblick von Yap und Jorm (2015) über elterliche Faktoren bei Kindern von 5 bis 11 Jahren (141 Artikel) gingen weniger Wärme, misshandelndes Elternverhalten und Überinvolviertheit verlässlich mit internalisierenden Problemen einher; für Angst allein fand sich jedoch kein sicherer Zusammenhang. Nach Ansicht der Autoren lassen sich die Ergebnisse nur begrenzt auf andere Kulturen übertragen.
+
+[magyarázat] Mehrere Wege können gleichzeitig hierher führen: Ein sensibles, vorsichtiges Kind kann früh lernen, dass die Welt gefährlich ist; eine schwere Krankheit, ein Unfall oder ein Verlust kann verunsichern; im Erwachsenenalter können ein Trauma, eine erschöpfende Stressphase oder das Elternwerden das Muster verstärken. Und es kann auch sein, dass deine Umgebung tatsächlich unberechenbar ist.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -73,15 +77,19 @@ Der Unterschied zwischen Vorsicht und Bereitschaft auf Schemaebene liegt in der 
 
 ## Unsicherheit aushalten
 
-Der tiefste Punkt des Schemas ist meist keine konkrete Gefahr, sondern dass man nicht im Voraus wissen kann, was geschieht. Unsicherheit auszuhalten ist eine Fähigkeit, die sich üben lässt, und sie bedeutet nicht, dass du gegenüber Risiken gleichgültig wirst.
+Der tiefste Punkt des Schemas ist meist keine konkrete Gefahr, sondern dass man nicht im Voraus wissen kann, was geschieht. Unsicherheit auszuhalten ist eine Fähigkeit, die sich üben lässt, und bedeutet nicht, gleichgültig gegenüber Risiken zu werden.
 
-**Der erste Schritt ist, das Risiko vom Gefühl zu trennen.** Dass sich etwas beängstigend anfühlt, ist nicht dasselbe, wie dass es wahrscheinlich ist. Es lohnt sich, beides getrennt aufzuschreiben: wie bedrohlich es sich anfühlt und was du tatsächlich über die Wahrscheinlichkeit weißt.
+[modell] Die folgenden Schritte beruhen auf kognitiv-verhaltenstherapeutischen Prinzipien aus der Behandlung von Angststörungen, zum Beispiel dem schrittweisen Abbau von Absicherungen und Kontrollen; die Rolle der Unsicherheitstoleranz überblicken Shihata und Kollegen (2016). Das ist die praktische Zusammenfassung der Plattform, kein Behandlungsplan.
 
-**Der zweite Schritt ist, die „Was wäre, wenn“-Frage zu Ende zu führen.** Das Schema hält dort an, wo die schlimmste Vorstellung beginnt. Wenn du den Gedanken weiterführst („und was würde ich dann tun?“), zeigt sich oft, dass du einen Plan hast, dass du Menschen hast und auch Spielraum. Das ist keine optimistische Vorhersage, sondern eine Einschätzung deiner Bewältigungsfähigkeit.
+**Der erste Schritt ist, Risiko und Gefühl zu trennen.** Dass sich etwas beängstigend anfühlt, ist nicht dasselbe, wie dass es wahrscheinlich ist. Es lohnt sich, beides getrennt aufzuschreiben: wie bedrohlich es sich anfühlt und was du tatsächlich über die Eintrittswahrscheinlichkeit weißt.
 
-**Der dritte Schritt ist der Umgang mit Absicherungen.** Gewohnheiten wie wiederholtes Kontrollieren, um Beruhigung bitten oder ständig die Nachrichten verfolgen bringen kurzfristig Erleichterung. Wenn du sie schrittweise und auf vorher festgelegte Weise verringerst, kannst du erfahren, dass die Anspannung auch dann vergeht, wenn du dich nicht „absicherst“.
+**Der zweite Schritt ist, die „Was, wenn“-Frage zu Ende zu führen.** Das Schema bleibt dort stehen, wo die schlimmste Vorstellung beginnt. Wenn du den Gedanken zu Ende führst („und was würde ich dann tun?“), zeigt sich oft, dass du einen Plan hast, Menschen hast und Handlungsspielraum. Das ist keine optimistische Prognose, sondern eine Einschätzung deiner Bewältigungsfähigkeit.
 
-**Der vierte Schritt ist die Deutung der Körpersignale.** Ein schnellerer Herzschlag oder ein angespannter Bauch ist ein natürlicher Begleiter der Bereitschaft und bedeutet nicht, dass Gefahr besteht. Wenn du das weißt, reagierst du auf die Signale des Körpers mit weniger neuer Angst.
+**Der dritte Schritt ist der Umgang mit Absicherungen.** Gewohnheiten wie wiederholtes Kontrollieren, Rückversicherung oder ständiges Verfolgen der Nachrichten bringen kurzfristig Erleichterung. Wenn du sie schrittweise und auf vorher festgelegte Weise verringerst, kannst du erleben, dass die Anspannung auch vergeht, wenn du dich nicht „absicherst“.
+
+**Der vierte Schritt ist die Deutung von Körpersignalen.** Ein schnellerer Herzschlag oder ein verspannter Bauch ist ein häufiger Begleiter von Bereitschaft und oft harmlos; bei neuen, schweren oder anhaltenden Symptomen solltest du jedoch ärztlichen Rat suchen. Wenn du beides auseinanderhalten kannst, reagierst du auf die Signale des Körpers mit weniger neuer Angst.
+
+**Ergänzung: das schlechte Szenario als Plan.** Es kann nützlich sein, auch das schlechte Szenario durchzudenken, aber nicht in Form endlosen Grübelns, sondern als Plan: Was ist der wahrscheinlichste Ausgang, was das Schlimmste, was denkbar ist, und was würdest du tun, wenn es einträte. Viele erkennen, dass der schlimmste Fall besser zu bewältigen ist, als die Angst nahelegt, und dass sie eine Antwort darauf haben. Von da an ist die Vorbereitung kein Zwang der Angst mehr, sondern eine kurze, abschließbare Aufgabe. Eine weitere nützliche Frage: Wen würdest du anrufen, wenn etwas wäre? Wenn du eine Antwort hast, ist das Gefahrgefühl schon kleiner.
 
 Wenn diese Anspannung deinen Alltag dauerhaft behindert, lohnt es sich, eine Fachperson aufzusuchen: Angstzustände sind behandelbar, und das ist kein Zeichen von „Schwäche“.
 
@@ -101,41 +109,41 @@ Der sechste Satz ist interessant, weil er Ruhe als gefährlich ansieht, sodass d
 
 ## Auslösende Situationen und aufrechterhaltende Kreisläufe
 
-Am häufigsten tritt es in unsicheren, unerwarteten oder unkontrollierbaren Situationen auf: Reisen, ärztliche Untersuchung, Nachrichten, Verspätung, Notfall, Kinderwunsch, finanzielle Entscheidungen. Bei Müdigkeit, Stress und nach Schlafmangel kann es ebenfalls stärker sein.
+Am häufigsten tritt es in unsicheren, unerwarteten oder unkontrollierbaren Situationen auf: Reisen, ärztliche Untersuchung, Nachrichten, Verspätung, Notfall, Kinderwunsch, finanzielle Entscheidungen. Bei Müdigkeit, Stress und nach Schlafmangel kann es auch stärker sein.
 
-[modell] Mit Verletzbarkeit kann man auf dreierlei Weise umgehen.
+[modell] Mit Verletzlichkeit lässt sich auf drei Arten umgehen.
 
-**Unterwerfung.** Du akzeptierst, dass deine Ängste das Steuer führen: Du verzichtest auf riskante Aktivitäten, reist nicht, gehst keine Verpflichtungen ein und richtest deinen Alltag um mögliche Gefahren herum aus.
+**Unterwerfung.** Du akzeptierst, dass deine Ängste das Steuer führen: Du verzichtest auf riskante Tätigkeiten, reist nicht, gehst keine Verpflichtungen ein, richtest deinen Alltag nach möglichen Gefahren aus.
 
-**Vermeidung.** Du meidest Situationen, die gefährlich wirken, oder Informationen: Du gehst nicht zum Arzt, schaust die Rechnungen nicht an, liest die Nachrichten nicht, weil du Angst vor schlechten Neuigkeiten hast.
+**Vermeidung.** Du meidest Situationen, die gefährlich wirken, oder Informationen: Du gehst nicht zum Arzt, siehst dir die Rechnungen nicht an, liest keine Nachrichten, weil du dich vor schlechten Nachrichten fürchtest.
 
 **Überkompensation.** Du kontrollierst, sicherst ab und beugst ständig vor: mehrfache Versicherungen, Rücklagen, Checklisten, ständiges Informieren. Das ist oft erschöpfend, und die Ruhe stellt sich trotzdem nicht ein.
 
-Die drei Wege stimmen in einem überein: Das Sicherheitsverhalten nimmt die Möglichkeit, zu erfahren, dass die Katastrophe nicht eingetreten ist oder sich hätte bewältigen lassen.
+Die drei Wege stimmen in einem überein: Sicherheitsverhalten nimmt die Möglichkeit, zu erleben, dass die Katastrophe nicht eintrat oder zu bewältigen gewesen wäre.
+
+[magyarázat] Das Schema verstärkt sich oft im Zusammenhang mit Lebensphasen: Nach der Geburt eines Kindes, der Krankheit eines Elternteils, einem Umzug oder Jobverlust kann sich eine früher handhabbare Sorge ausweiten. Das bedeutet nicht, dass die Gefahr gewachsen ist, sondern dass der Einsatz gestiegen ist und das Schema auf hohen Einsatz noch stärker reagiert.
 
 ## Lebensbereiche
 
-**Partnerschaft.** In der Beziehung zeigt sich das Schema oft als Sorge um die Sicherheit des anderen: häufige Anrufe, Kontrolle, um Beruhigung bitten. Der andere kann das sowohl als Fürsorge wie als Belastung erleben.
+**Partnerschaft.** In der Beziehung zeigt sich das Schema oft als Sorge um die Sicherheit des anderen: häufige Anrufe, Kontrolle, Bitten um Beruhigung. Der andere kann das sowohl als Fürsorge als auch als Belastung erleben.
 
-**Elternschaft.** Kinder zu bekommen und aufzuziehen kann das Schema besonders stark aktivieren. Übermäßiger Schutz kann auf Kosten der Selbstständigkeit des Kindes gehen, deshalb lohnt es sich, auf die Grenze zu achten.
+**Elternschaft.** Kinderwunsch und Kindererziehung können das Schema besonders aktivieren. Überbehütung kann auf Kosten der Selbstständigkeit des Kindes gehen, daher lohnt es sich, auf die Grenze zu achten.
 
-**Gesundheit.** Viele leben in ständiger körperlicher Wachsamkeit. Echte ärztliche Kontrollen sind wichtig, ständiges Kontrollieren und Suchen kann die Angst dagegen aufrechterhalten.
+**Gesundheit.** Viele leben in ständiger körperlicher Wachsamkeit. Echte ärztliche Kontrolle ist wichtig, ständiges Kontrollieren und Suchen kann die Angst jedoch aufrechterhalten.
 
-**Arbeit und Geld.** Finanzielle Sorgen, das Bilden von Rücklagen und die Angst um den Arbeitsplatz sind häufige Bereiche. Hier kommt es auf den Unterschied zwischen realistischer Planung und Schrecken an.
+**Arbeit und Geld.** Finanzielle Sorgen, Rücklagenbildung und Angst um den Arbeitsplatz sind häufige Bereiche. Hier kommt es auf den Unterschied zwischen realistischer Planung und Schrecken an.
 
-**Reisen und Freizeit.** Viele meiden Reisen, Fliegen, öffentliche Verkehrsmittel oder ungewohnte Orte. Das Vermeiden erleichtert kurzfristig, verengt auf lange Sicht aber den Lebensraum.
-
-Es kann nützlich sein, auch das schlechte Szenario durchzudenken, aber nicht nach Art des endlosen Grübelns, sondern als Plan: Was ist der wahrscheinlichste Ausgang, was das Schlimmste, das man sich vorstellen kann, und was würdest du tun, wenn es einträte. Viele Menschen stellen fest, dass der schlimmste Fall besser zu bewältigen ist, als die Angst nahelegt, und dass sie eine Antwort darauf haben. Von da an ist die Vorbereitung nicht mehr der Zwang der Angst, sondern eine kurze, abschließbare Aufgabe. Eine weitere nützliche Frage: Wen würdest du anrufen, wenn etwas passieren würde? Wenn du eine Antwort hast, ist das Gefühl der Gefahr schon kleiner.
+**Reisen und Freizeit.** Viele meiden Reisen, Fliegen, öffentliche Verkehrsmittel oder ungewohnte Orte. Vermeidung erleichtert kurzfristig, verengt aber langfristig den Lebensraum.
 
 ## Wie andere helfen können und wie nicht
 
-Das Umfeld von Menschen mit dem Verletzbarkeitsschema verstärkt das Muster oft in bester Absicht. Beruhigung („es wird nichts passieren“) bringt einen Moment der Erleichterung, vermittelt aber auch die Botschaft, dass sich die Situation allein nicht bewältigen lässt. Das Abnehmen („ich kümmere mich darum“) sieht nach Schutz aus, verringert aber in Wahrheit die Möglichkeit, deine eigene Bewältigung zu erleben.
+[modell] Das Umfeld von Menschen mit dem Verletzlichkeitsschema verstärkt das Muster oft mit guter Absicht. Beruhigung („es wird nichts passieren“) bringt augenblickliche Erleichterung, vermittelt aber auch die Botschaft, dass sich die Situation allein nicht bewältigen lässt. Abnehmen („ich kümmere mich darum“) wirkt wie Schutz, verringert aber tatsächlich die Möglichkeit, die eigene Bewältigung zu erleben.
 
-Hilfreicher ist eine Unterstützung, die das Gefühl anerkennt und es weder steigert noch kleinredet. „Ich sehe, dass dich das gerade sehr belastet. Was möchtest du damit tun?“ Diese Frage gibt dir die Entscheidung zurück und lässt dich trotzdem nicht allein.
+Hilfreicher ist eine Unterstützung, die das Gefühl anerkennt und es weder steigert noch kleinredet. „Ich sehe, dass dich das gerade sehr belastet. Was möchtest du damit tun?“ Diese Frage gibt dir die Entscheidung zurück und lässt dich dabei nicht allein.
 
-Wenn du der oder die nahe Angehörige bist, kläre auch deine eigenen Grenzen: Beruhigung immer wieder auf dieselbe Frage kann erschöpfend sein. Ihr könnt gemeinsam besprechen, dass du eine Frage einmal beantwortest und der andere danach seine eigenen Strategien versucht.
+Wenn du der nahe Angehörige bist, kläre auch deine eigenen Grenzen: Beruhigung, die immer wieder auf dieselbe Frage gegeben wird, kann erschöpfend sein. Ihr könnt gemeinsam vereinbaren, dass du eine Frage einmal beantwortest und der andere danach seine eigenen Strategien versucht.
 
-[kérdés] Wie möchtest du, dass dein Umfeld auf dich reagiert, wenn du Angst hast, und kannst du ihnen das sagen?
+[kérdés] Wie möchtest du, dass dein Umfeld auf dich reagiert, wenn du ängstlich bist, und kannst du es ihnen sagen?
 
 ## Stärken und blinde Flecken
 
@@ -145,35 +153,37 @@ Wenn du der oder die nahe Angehörige bist, kläre auch deine eigenen Grenzen: B
 
 ## Wann es sich lohnt, eine Fachperson aufzusuchen
 
-Ein hoher Wert auf der Skala bedeutet keine Diagnose, aber die Erfahrung dahinter kann ein Gespräch mit einer Fachperson wert sein, wenn die Angst dein Leben dauerhaft einengt: Du meidest Situationen, du kannst nicht schlafen, körperliche Signale (Herzklopfen, Atemnot, Schwindel) sind häufig, oder die schlechte Vorahnung lässt tagelang nicht los. Ein Hausarzt, eine Psychologin oder ein Psychiater kann helfen zu entscheiden, was im Hintergrund steht und welche Unterstützung die richtige ist. Hinter körperlichen Symptomen kann auch eine medizinische Ursache stehen, deshalb lohnt es sich, sie auch ärztlich untersuchen zu lassen und nicht nur die seelische Erklärung zu suchen.
-
-[magyarázat] Das Schema verstärkt sich oft in Verbindung mit Lebensphasen: Nach der Geburt eines Kindes, der Erkrankung eines Elternteils, einem Umzug oder dem Verlust der Arbeit kann sich eine zuvor bewältigbare Sorge ausweiten. Das bedeutet nicht, dass die Gefahr gewachsen ist, sondern dass der Einsatz gestiegen ist und das Schema auf hohen Einsatz noch stärker reagiert.
+Ein hoher Wert auf der Skala bedeutet keine Diagnose, doch die Erfahrung dahinter kann ein Gespräch mit einer Fachperson wert sein, wenn die Angst dein Leben dauerhaft einengt: Du meidest Situationen, kannst nicht schlafen, Körpersignale (Herzklopfen, Atemnot, Schwindel) sind häufig, oder das schlechte Vorgefühl lässt tagelang nicht los. Hausarzt, Psychologin oder Psychiater können helfen zu entscheiden, was im Hintergrund steht und welche Unterstützung passt. Hinter körperlichen Symptomen kann auch eine medizinische Ursache stecken, daher lohnt es sich, sie ärztlich untersuchen zu lassen und nicht nur die seelische Erklärung zu suchen. Wenn die Angst in Panik umschlägt oder Gedanken an Selbstverletzung bringt, ist der ungarische Lelki Elsősegély Telefonszolgálat (Seelische Erste Hilfe) unter 116-123 rund um die Uhr erreichbar; bei unmittelbarer Gefahr oder wenn Brustschmerz, Atemnot oder Ohnmachtsgefühl nicht vergehen, ruf die 112 an.
 
 ## Abgrenzung
 
-**Verstrickung.** Bei der Verstrickung stehen die emotionale Bindung an einen anderen Menschen und das Fehlen eines eigenen Selbst im Mittelpunkt, bei der Verletzbarkeit die Angst vor äußerer Gefahr.
+**Verstrickung.** Bei der Verstrickung stehen die emotionale Bindung an einen anderen Menschen und das Fehlen eines eigenen Selbst im Mittelpunkt, bei der Verletzlichkeit die Angst vor äußerer Gefahr.
 
-**Funktionale Abhängigkeit.** Dort ist die Angst der Mangel an alltäglicher Selbstständigkeit, hier das Eintreten der Katastrophe.
+**Abhängigkeit/Inkompetenz.** Dort ist die Angst das Fehlen alltäglicher Selbstständigkeit, hier das Eintreten der Katastrophe.
 
 **Verlassenheit.** Dort fürchtest du den Verlust des anderen, hier jedes Unglück.
 
-**Strafbereitschaft.** Dort steht die Bestrafung eines Fehlers im Mittelpunkt, hier die äußere Gefahr.
+**Bestrafungsbereitschaft.** Dort steht die Bestrafung eines Fehlers im Mittelpunkt, hier die äußere Gefahr.
 
-**Angststörungen.** Panik, allgemeine Angst, Gesundheitsangst und Zwangsstörung sind Zustände, die eine Fachperson feststellen kann; das Schema ersetzt sie nicht. Wenn die Angst dein Leben einschränkt, lohnt es sich, eine Fachperson aufzusuchen.
+**Negativismus und Pessimismus (ysq.np).** Verwandt, weil beide die Aufmerksamkeit auf das Schlechte einstellen. ysq.np handelt von einer allgemeinen, anhaltenden Ausrichtung auf das Schlechte und einem ungünstigen Zukunftsbild; die Verletzlichkeit ist die Erwartung einer konkreten, nahen Katastrophe und die Abwehr dagegen (Kontrolle, Vermeidung, Absicherung). Bei einer Person können beide hoch sein, daher lohnt es sich, die beiden Kapitel zusammen zu lesen.
 
-**Ein echtes gesundheitliches Problem.** Wenn die Symptome neu, schwer oder anhaltend sind, braucht es zuerst eine ärztliche Untersuchung.
+**Gesundheitsangst.** Die Verletzlichkeit umfasst über Krankheit hinaus auch die Angst vor Unfällen, Geld, Verbrechen und den Gefahren der Welt; die Gesundheitsangst ist enger: Körpersignale und Krankheit stehen im Mittelpunkt, und eine Fachperson stellt sie fest. Wenn die Sorge um Körpersignale deine Tage beherrscht, kann das Bild der Letzteren näherliegen.
 
-**Beobachtungsaufgabe für eine Woche.** Notiere, wie oft der „Was wäre, wenn“-Gedanke auftaucht, was ihn ausgelöst hat, was du danach getan hast und nach welcher Zeit die Anspannung nachgelassen hat. Für viele ist die erste Überraschung, dass die Anspannung auch dann abklingt, wenn nichts zu ihrer Beruhigung getan wurde.
+**Angststörungen.** Panik, generalisierte Angst, Gesundheitsangst und Zwangsstörung sind Zustände, die eine Fachperson feststellen kann; das Schema ersetzt sie nicht. Wenn die Angst dein Leben einschränkt, lohnt es sich, eine Fachperson aufzusuchen.
+
+**Ein echtes medizinisches Problem.** Wenn die Symptome neu, schwer oder anhaltend sind, braucht es zuerst eine ärztliche Untersuchung.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Das Ergebnis ist der arithmetische Durchschnitt der Items. Die Grenzen 2,7 und 4,3 sind eine lokale Konvention: Sie markieren das untere und das obere Drittel der Skala.
+Das Ergebnis ist der arithmetische Mittelwert der Items; die Skala reicht von 1 bis 6. Die Grenzen 2,7 und 4,3 sind eine lokale Konvention: Sie teilen den Bereich 1–6 in drei ungefähr gleiche Teile (eine genaue Drittelung ergibt 2,67 und 4,33). Der niedrige Bereich liegt unter 2,7, der mittlere zwischen 2,7 und 4,3, der hohe über 4,3; ein Wert auf der Grenze gehört zum oberen Bereich, und das sind keine veröffentlichten Grenzwerte.
 
-**Niedrig.** Du siehst die Welt als im Großen und Ganzen sicher und hast das Gefühl, Schwierigkeiten lösen zu können. Vorsicht ist in manchen Situationen natürlich.
+**Niedrig.** Du siehst die Welt als ungefähr sicher und hast das Gefühl, Schwierigkeiten lösen zu können. Vorsicht ist in manchen Situationen natürlich.
 
 **Mittel.** In manchen Bereichen (Gesundheit, Reisen, Geld, die Sicherheit deiner Liebsten) ist die Bereitschaft stärker. Es lohnt sich zu schauen, wo sie am größten ist.
 
-**Hoch.** Die Angst vor einer Katastrophe beeinflusst oft deine Tage. Das bedeutet nicht, dass du krank oder schwach bist, sondern dass es viel von deiner Energie kostet, und es lohnt sich, mit einer Fachperson darüber zu sprechen. Der Fragebogen hält den jetzigen Zustand fest: Ein frischer Verlust, eine Krankheit oder ein Unfall kann ihn vorübergehend erhöhen.
+**Hoch.** Die Angst vor Katastrophen beeinflusst oft deine Tage. Das bedeutet nicht, dass du krank oder schwach bist, sondern dass es viel von deiner Energie kostet und es sich lohnt, mit einer Fachperson darüber zu sprechen. Der Fragebogen hält den jetzigen Zustand fest: Ein frischer Verlust, eine Krankheit oder ein Unfall kann ihn vorübergehend erhöhen.
+
+Neben dem Mittelwert zeigt die Oberfläche auch einen ergänzenden Indikator: bei wie vielen der 14 Items du 5 oder 6 angekreuzt hast (die Zahl und der Anteil). Das ist kein Grenzwert, keine Diagnose und keine Bereichsgrenze. Es zeigt, ob hinter dem Mittelwert einige sehr starke Antworten stehen oder viele mittlere. Dass zwei Menschen denselben Mittelwert haben, heißt nicht, dass dasselbe dahintersteht.
 
 ## Fallbeispiele
 
@@ -247,13 +257,13 @@ Satzideen, mit denen sich die Angst aussprechen lässt, ohne dem anderen die Las
 
 ## Übungen
 
-Die Übungen bauen schrittweise aufeinander auf. Wenn die Angst stark ansteigt, werde langsamer und hol dir fachliche oder vertraute Hilfe.
+Die Übungen sind abgestuft. Wenn die Angst stark ansteigt, verlangsame und hole dir fachliche oder vertraute Hilfe.
 
 ### 1. Angst und Wahrscheinlichkeit
 
-*Ziel:* die wahrgenommene und die tatsächliche Größe der Gefahr vergleichen. *Dauer:* 10 Minuten.
+*Ziel:* die wahrgenommene und die reale Größe der Gefahr vergleichen. *Dauer:* 10 Minuten.
 
-Schreib deine größte Angst auf. Schätze, für wie wahrscheinlich du sie hältst (in Prozent) und was du tun würdest, wenn sie einträte. Überlege danach, was der wahrscheinlichste Ausgang ist.
+Schreibe deine größte Angst auf. Schätze, wie wahrscheinlich du sie hältst (in Prozent) und was du tun würdest, wenn sie einträte. Überlege dann, was der wahrscheinlichste Ausgang ist.
 
 *Sicherheitshinweis:* Unterschätze eine echte Gefahr (Krankheit, Symptom) nicht. Bei einem neuen oder schweren Symptom lass dich ärztlich untersuchen.
 
@@ -261,25 +271,33 @@ Schreib deine größte Angst auf. Schätze, für wie wahrscheinlich du sie hält
 
 *Ziel:* dem Grübeln einen Rahmen geben. *Dauer:* täglich 15 Minuten.
 
-Lege täglich eine Uhrzeit für die Sorgen fest. Wenn der Gedanke zu anderer Zeit kommt, notiere ihn und verschiebe ihn auf die festgelegte Zeit. Geh zu diesem Zeitpunkt die Notizen durch.
+Lege täglich eine Zeit für Sorgen fest. Kommt der Gedanke zu anderen Zeiten, notiere ihn und verschiebe ihn auf die festgelegte Zeit. Gehe dann die Notizen durch.
 
-*Sicherheitshinweis:* Wenn das Sorgen anhält, sich nicht bewältigen lässt oder mit körperlichen Symptomen einhergeht, lohnt es sich, eine Fachperson aufzusuchen.
+*Sicherheitshinweis:* Wenn das Sorgen anhaltend, nicht beherrschbar oder von körperlichen Symptomen begleitet ist, lohnt es sich, eine Fachperson aufzusuchen.
 
 ### 3. Das Kontrollieren abwarten
 
-*Ziel:* erfahren, dass die Anspannung auch ohne Kontrolle nachlässt. *Dauer:* eine Woche.
+*Ziel:* erleben, dass die Anspannung auch ohne Kontrolle sinkt. *Dauer:* eine Woche.
 
-Wähle eine wiederkehrende Kontrolle (zum Beispiel Puls, Handy, Schlösser). Schiebe sie um fünf Minuten auf. Beobachte, wie sich die Anspannung verändert. Steigere die Zeit allmählich.
+Wähle eine wiederkehrende Kontrolle (zum Beispiel Puls, Telefon, Schlösser). Schiebe sie um fünf Minuten auf. Beobachte, wie sich die Anspannung verändert. Steigere die Zeit schrittweise.
 
-*Sicherheitshinweis:* Höre nicht plötzlich mit etwas auf, das ein Arzt empfohlen hat (zum Beispiel Messungen im Zusammenhang mit Medikamenten).
+*Sicherheitshinweis:* Höre nicht abrupt mit etwas auf, das ein Arzt empfohlen hat (zum Beispiel medikamentenbezogene Messungen).
 
-### 4. Kleines Risiko
+### 4. Ein kleines Risiko
 
-*Ziel:* den enger werdenden Raum zurückerobern. *Dauer:* eine Woche.
+*Ziel:* den schrumpfenden Raum zurückgewinnen. *Dauer:* eine Woche.
 
-Wähle eine gemiedene Tätigkeit, deren reales Risiko klein ist. Plane, wann, wo und mit wem du es ausprobierst. Beobachte deine Angst davor, dabei und danach.
+Wähle eine vermiedene Tätigkeit, deren reales Risiko klein ist. Plane, wann, wo und mit wem du es versuchst. Beobachte deine Angst davor, währenddessen und danach.
 
-*Sicherheitshinweis:* Beginne nicht mit einer Situation, die wirklich gefährlich ist. Geh Schritt für Schritt vor.
+*Sicherheitshinweis:* Beginne nicht mit einer Situation, die wirklich gefährlich ist. Gehe Schritt für Schritt vor.
+
+### 5. Beobachtungsaufgabe für eine Woche
+
+*Ziel:* das Muster des „Was, wenn“-Gedankens erkennen. *Dauer:* eine Woche.
+
+Notiere, wie oft der „Was, wenn“-Gedanke auftaucht, was ihn ausgelöst hat, was du danach getan hast und wie lange es dauerte, bis die Anspannung sank. Für viele ist die erste Überraschung, dass die Anspannung auch abklingt, wenn nichts zu ihrer Beruhigung getan wurde.
+
+*Sicherheitshinweis:* Die Notizen sollten nicht zur nächsten Kontrolle werden; wenn das Zählen die Anspannung erhöht, hör auf.
 
 ## Literatur und Grenzen {d}
 

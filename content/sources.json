@@ -5911,6 +5911,18 @@
    "type": "Az eredeti közlemény (RRS-10)",
    "ref": "https://doi.org/10.1023/A:1023910315561",
    "year": 2003
+  },
+  "chen2015": {
+   "label": "Chen és mtsai · Basic psychological need satisfaction, need frustration, and need strength across four cultures",
+   "type": "Mérőeszköz-fejlesztés (BPNSFS, négy kultúra)",
+   "ref": "https://doi.org/10.1007/s11031-014-9450-1",
+   "year": 2015
+  },
+  "ghazisaeedi2022": {
+   "label": "Ghazisaeedi és mtsai · Validity, Reliability, and Optimal Cut-off Scores of the WHO-5, PHQ-9, and PHQ-2 to Screen Depression Among University Students in Iran",
+   "type": "Mérőeszköz-vizsgálat (400 iráni egyetemista)",
+   "ref": "33495691",
+   "year": 2022
   }
  }
 }

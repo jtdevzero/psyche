@@ -27,7 +27,7 @@ Die Bereiche (1–2, 2,5–3,5, 4–5) stammen aus Neffs Grenzen für die Gesamt
 
 ## Wie es funktioniert {d}
 
-Der Kreislauf der Überidentifikation ist ein schnell drehender Vorgang in drei Schritten. Der erste Schritt ist das Ereignis: ein Misserfolg, eine Kritik, eine Zurückweisung. Der zweite ist die innere Reaktion: ein starkes Gefühl (Scham, Hilflosigkeit, Wut), das sich sofort zu einem einzigen Satz verdichtet: „Ich bin nicht gut genug.“ Der dritte ist die Verengung: Dieser Satz tritt nicht als Gefühl auf, sondern als Tatsache, und die Aufmerksamkeit misst jede eintreffende Information daran.
+[modell] In Neffs Modell ist der Kreislauf der Überidentifikation ein schnell drehender Vorgang in drei Schritten. Der erste Schritt ist das Ereignis: ein Misserfolg, eine Kritik, eine Zurückweisung. Der zweite ist die innere Reaktion: ein starkes Gefühl (Scham, Hilflosigkeit, Wut), das sich sofort zu einem einzigen Satz verdichtet: „Ich bin nicht gut genug.“ Der dritte ist die Verengung: Dieser Satz tritt nicht als Gefühl auf, sondern als Tatsache, und die Aufmerksamkeit misst jede eintreffende Information daran.
 
 Wenn sich die Aufmerksamkeit verengt, verändert sich auch der Charakter der Gedanken. Die Distanz geht verloren („so fühle ich mich“) und Identität tritt an ihre Stelle („so bin ich“). Die Sätze werden allgemeiner („immer“, „nie“, „niemand“), und auch die Zukunft wird ins Bild gezogen („das wird sich nie ändern“). Der Körper bleibt dabei angespannt, was die Gedanken weiter nährt.
 
@@ -128,7 +128,11 @@ Der blinde Fleck eines niedrigen Wertes ist der schnelle Abschluss. Wer sich sel
 
 **Fehlende Dezentrierung.** Nach Fresco et al. (2007) ist Dezentrierung das Beobachten von Gedanken und Gefühlen als vorübergehende Ereignisse, nicht als wahre Abbilder des Selbst. Überidentifikation ist das Gegenteil davon, aber nicht identisch mit einem niedrigen Wert im Experiences Questionnaire, weil die beiden Fragebögen aus anderen Aussagen bestehen.
 
-**Achtsamkeit (MI).** Die beiden Subskalen sind nicht zwei Enden einer Achse, obwohl Neffs Modell sie so auffasst. Beide können hoch sein, wenn die Person, die den Fragebogen ausfüllt, bei der einen Aussage an ihre Absicht denkt und bei der anderen an ihre tatsächliche Erfahrung.
+**Achtsamkeit (MI).** Die beiden Subskalen sind nicht zwei Enden einer Achse, obwohl Neffs Modell sie so auffasst.
+
+[magyarázat] Es kann vorkommen, dass beide hoch sind, etwa wenn die Person, die den Fragebogen ausfüllt, bei der einen Aussage an ihre Absicht denkt und bei der anderen an ihre tatsächliche Erfahrung. Das ist keine bewiesene Erklärung, nur eine mögliche Ursache.
+
+Zusammen gelesen lassen sich vier Felder denken; das sind mögliche Lesarten, keine Typen. *Hohe Überidentifikation, geringe Achtsamkeit:* Der Schmerz verschlingt dich oft, und es fällt schwer, ihn von außen zu betrachten; dann lohnen sich die Übungen zum Abstandnehmen. *Hohe Überidentifikation, hohe Achtsamkeit:* Die beiden Items haben Unterschiedliches erfasst, oder es wechselt je nach Situation; es lohnt sich zu beobachten, wann welche überwiegt. *Geringe Überidentifikation, hohe Achtsamkeit:* Du kannst den Schmerz meist sehen, ohne darin zu versinken. *Geringe Überidentifikation, geringe Achtsamkeit:* Du versinkst selten, aber der Kontakt zu den Gefühlen ist weniger bewusst; das kann eine unbeschwerte Natur sein, aber auch Vermeidung. Jedes besteht nur aus zwei Items, baue also kein endgültiges Bild darauf auf.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 

@@ -2,6 +2,17 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.68 – Lektori javítások (23. csomag)
+
+- Kilenc fejezet lektori javítása: bpns.CS, fti.exp, imago.n55, maia2.not-worry, pulse.who5, scs.OI, tfeq.CR, via.love, ysq.vh. A magyar fejezetfájlokban 177 sor lett beszúrva, 107 törölve vagy átírva.
+- Súlyos tartalmi hiba javítva: a MAIA-2 Nem aggódás skálája 5, a Nem elterelés skálája 6 tételes (összesen 37 tétel); a fejezet ezt a PMC6279042 teljes szövege alapján írja (tétellista, fordított tételek: 11, 12, 15).
+- Ellenőrzés nélküli állítások visszavéve vagy puhítva: a pulse.who5 magyar validációra utaló mondata (nem találtam forrást), a WHO-5 határértékei, a scs.OI Neff-sávjának eredete, az ysq.vh sémalista forrása, több kutatási leírás a megtalált absztraktok szerint.
+- Új források a `content/sources.json`-ban: `chen2015`, `ghazisaeedi2022` (mindkettő feloldva).
+- Bővítések: életterületek, „mit jelent / mit nem jelent” blokkok, megkülönböztetések, a mikor kérj segítséget keretek 116-123 / 112 elérhetőséggel, az ysq.vh sávmagyarázata (az 5–6-os arány kiegészítő mutató, nem határérték).
+- A `bands.mjs` not-worry/alacsony szövege óvatosabb lett (csak szöveg, pontozás nem változott).
+- Az en és de fordítások módosított szakaszait gépi fordítással igazítottam a magyar szerkezethez; 9 fejezet × 2 nyelv, a `build-index` mind a 264+264 fordítást elfogadja.
+- Mérések: 264 skála, szint-minimum 264/264, közös szöveg 7,7%. A szint: 55 / 169 / 40 skála; „kész” fejezet 0.
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.
