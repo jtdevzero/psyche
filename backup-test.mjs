@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import {tests} from './bank.mjs'
-import {readProfile,mergeProfile,seal,unpack,dryRestore,profileCounts} from './backup.mjs'
+import {readProfile,mergeProfile,seal,unpack,dryRestore,profileCounts,diffProfile} from './backup.mjs'
 const state={favorites:['bf'],goals:[{id:"bf",time:5,done:true,due:"2026-12-30",text:"Cél"}],drafts:{},notes:[{id:null,time:1,text:'Minta'}],history:[]}
 for(const [id,t] of Object.entries(tests)){
  state.drafts[id]={a:{1:0},pos:0,updated:1,flags:[1,t.items.length]}
@@ -94,4 +94,29 @@ assert.deepEqual(readProfile({...plain,drafts:{ysq:{pos:1,a:{1:0},updated:1}}}).
  assert.deepEqual(dryRestore(restored,restored).added,{measurements:0,notes:0,drafts:0,favorites:0,goals:0,observations:0})
  assert.throws(()=>dryRestore(current,{...incoming,history:[{...incoming.history[0],d:{t:['x',99,0,1]}}]}))
  console.log('OK próbavisszaállítás')
+}
+
+// 10.80 · J1 (jelölések uniója), J2 (diffProfile), J3 (tételenkénti egyesítés)
+{
+ const prof=(a,flags,extra={})=>({drafts:{who5:{a,flags,pos:0,updated:1}},history:[],notes:[],goals:[],favorites:[],log:{},...extra})
+ const m=(x,y,c)=>mergeProfile(x,y,c)
+ const eq=(a,b,msg)=>{if(JSON.stringify(a)!==JSON.stringify(b)){console.error('HIBA',msg,JSON.stringify(a),JSON.stringify(b));process.exit(1)}}
+ eq(m(prof({1:0,2:1},[1,3]),prof({1:0,2:1},[2,3])).drafts.who5.flags,[1,2,3],'J1 jelölések uniója')
+ eq(m(prof({1:0,2:1}),prof({1:0,2:1},[2])).drafts.who5.flags,[2],'J1 helyi jelölés nélkül')
+ eq(m(prof({1:0,2:1},[2]),prof({1:0,2:1})).drafts.who5.flags,[2],'J1 fájl jelölés nélkül (régi mentés)')
+ const once=m(prof({1:0,2:1}),prof({1:0,2:1},[2]));eq(m(once,prof({1:0,2:1},[2])).drafts.who5.flags,[2],'J1 ismételt import')
+ eq(diffProfile(prof({1:0,2:1}),once).modified,['draft:who5:flags'],'J1 diff: csak jelölés')
+ eq(diffProfile(once,m(once,prof({1:0,2:1},[2]))),{added:[],modified:[]},'J1 ismétlés: nincs változás')
+ eq(diffProfile(prof({1:0,2:1}),{...prof({1:0,2:1}),drafts:{who5:{a:{1:0,2:1},flags:[],pos:5,updated:99}}}),{added:[],modified:[]},'puszta időbélyeg/pozíció nem változás')
+ // J3: a csak helyi 2. válasz megmarad a fájl választása mellett is
+ const loc=prof({0:0,1:1}),file=prof({1:1,2:1,3:2})
+ eq(m(loc,file,{who5:'file'}).drafts.who5.a,{0:0,1:1,2:1,3:2},'J3 fájl nyer a vitás tételen, a többi megmarad')
+ eq(m(loc,file,{who5:'local'}).drafts.who5.a,{0:0,1:1,2:1,3:2},'J3 helyi nyer')
+ eq(m(prof({1:0,2:1}),prof({1:1,2:0}),{who5:{1:'file',2:'local'}}).drafts.who5.a,{1:1,2:1},'J3 tételenkénti döntés')
+ // J2: megváltozott olvasási haladás, azonos elemszám
+ const rd=t=>({...prof({}),drafts:{},log:{'read-ysq.ed':{time:1,text:t,values:[]}}})
+ const a=rd('s:0;e:'),b=m(a,rd('s:1;e:'))
+ eq(diffProfile(a,b).modified,['log:read-ysq.ed'],'J2 olvasási haladás bővül')
+ eq(diffProfile(b,m(b,rd('s:1;e:'))),{added:[],modified:[]},'J2 ismétlés')
+ console.log('10.80 import-egyesítés (J1, J2, J3): rendben')
 }

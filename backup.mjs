@@ -158,6 +158,9 @@ export function draftConflicts(current,incoming){
  }
  return out
 }
+const mergeFlags=(a,b)=>[...new Set([...(a||[]),...(b||[])])].sort((x,y)=>x-y)
+// 10.80 · tételenkénti egyesítés: a csak egy oldalon lévő válasz mindig megmarad, a jelölések rendezett uniója egyesül.
+// choices[id] lehet 'local'|'file' (az adott piszkozat összes vitás tételére) vagy {tételszám:'local'|'file'} (tételenként).
 function mergeDrafts(current={},incoming={},choices={}){
  const res={}
  for(const [id,d] of Object.entries(incoming))res[id]=structuredClone(d)
@@ -165,16 +168,43 @@ function mergeDrafts(current={},incoming={},choices={}){
   const inc=incoming[id]
   if(!inc){res[id]=structuredClone(cur);continue}
   const [c]=draftConflicts({drafts:{[id]:cur}},{drafts:{[id]:inc}})
-  if(!c){res[id]=structuredClone(cur);continue}
-  if(c.kind==='union'){
-   const m={a:{...inc.a,...cur.a},pos:Math.max(cur.pos,inc.pos),updated:Math.max(cur.updated||0,inc.updated||0)}
-   if(cur.flags||inc.flags)m.flags=[...new Set([...(cur.flags||[]),...(inc.flags||[])])].sort((a,b)=>a-b)
-   res[id]=m;continue
+  const flags=mergeFlags(cur.flags,inc.flags)
+  if(!c){ // azonos válaszok: a helyi marad, de a fájlban lévő jelölések is bekerülnek
+   res[id]=structuredClone(cur)
+   if(flags.length!==(cur.flags||[]).length)res[id].flags=flags
+   continue
   }
-  const pick=choices[id]||c.auto||'local'
-  res[id]=structuredClone(pick==='file'?inc:cur)
+  const pick=choices[id]||c.auto||'local',perItem=record(pick)?pick:null
+  const side=q=>(perItem?perItem[q]:pick)||c.auto||'local'
+  const a={...inc.a,...cur.a}
+  for(const q of c.clash)a[q]=(side(q)==='file'?inc:cur).a[q]
+  const fileWins=c.clash.length&&c.clash.filter(q=>side(q)==='file').length*2>c.clash.length
+  const m={a,pos:c.kind==='union'?Math.max(cur.pos,inc.pos):(fileWins?inc:cur).pos,updated:Math.max(cur.updated||0,inc.updated||0)}
+  if(flags.length||cur.flags||inc.flags)m.flags=flags
+  res[id]=m
  }
  return res
+}
+// 10.80 · közös változáslista a jelenlegi és a függő profil között: ugyanezt használja az előnézet és az alkalmazás gomb.
+// Új időbélyeg, sorrend vagy pozícióváltozás önmagában nem változás.
+export function diffProfile(current,pending){
+ const out={added:[],modified:[]}
+ for(const [id,d] of Object.entries(pending.drafts||{})){
+  const cur=current.drafts?.[id]
+  if(!cur)out.added.push('draft:'+id)
+  else if(!same(cur.a,d.a)||!same(cur.flags||[],d.flags||[]))out.modified.push('draft:'+id+(same(cur.a,d.a)?':flags':''))
+ }
+ for(const [k,x] of Object.entries(pending.log||{})){
+  const cur=current.log?.[k]
+  if(!cur)out.added.push('log:'+k)
+  else if(!same({text:cur.text,values:cur.values},{text:x.text,values:x.values}))out.modified.push('log:'+k)
+ }
+ const keys=(list,f)=>new Set((list||[]).map(f))
+ for(const [name,list,f] of [['history',pending.history,x=>x.time],['notes',pending.notes,x=>x.time],['goals',pending.goals,x=>x.id??x.time],['favorites',pending.favorites,x=>x]]){
+  const have=keys(current[name],f)
+  for(const x of list||[])if(!have.has(f(x)))out.added.push(name+':'+f(x))
+ }
+ return out
 }
 // Idő szerint azonosított elemek (mérés, jegyzet, cél). Azonos idő és azonos tartalom: ismétlés, kimarad.
 // Azonos idő, eltérő tartalom: a fájl eleme nem veszhet el, ezért a legközelebbi szabad ezredmásodpercre kerül (ismételt importnál nem duplázódik).
@@ -251,6 +281,7 @@ export function dryRestore(current,incoming){
   const f=incoming.drafts[id]
   if(!f){dr.missing++;dr.answersLost+=answers(c);continue}
   if(same(draftBody(c),draftBody(f))){dr.same++;continue}
+  if(same(c.a,f.a)){dr.changed++;continue} // csak a pozíció vagy a jelölés tér el: nincs elvesző válasz
   dr.answersLost+=Object.keys(c.a).filter(k=>f.a[k]!==c.a[k]).length
   if(answers(f)<answers(c))dr.shorter++;else dr.changed++
  }
