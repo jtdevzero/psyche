@@ -2,6 +2,13 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.87 – Ellenőrzetlen területek lezárása: 200 %-os betűméret, lassú hálózat, sötét képpárok (2026-12-17)
+
+- **Hiba javítva (sötét képpár átnézésekor találtam):** a Részpontok panelben a kártya felirata, címe és értéke összetapadt, mert a `.quiztools` szabály `list-item`-re állította a kártya fejlécét. Javítva (`#liveScores .readCard>summary`), a képpárok frissítve.
+- **Lassú hálózat:** a kérdésmodul tétlen időben előre betöltődik (nem töltődik adattakarékos módban). Mérés 400 ms / 400 kbit/s szabályozással: az első kérdés megjelenése 1311 ms → 39 ms az előtöltés után. Ha a felhasználó az előtöltés előtt nyit kérdőívet, a korábbi „Kérdések betöltése…” út működik.
+- **200 %-os betűméret:** új `tests/browser-zoom-de-test.mjs` (de/en/hu, 320 és 390 px, kezdőlap, kitöltés, beállítások, könyvtár, terapeutamód): nincs vízszintes túlcsordulás. A böngésző betűméret-beállítását a gyökér `font-size:200%` közelíti; valódi böngészőbeállítás és valódi eszköz továbbra is emberi lépés.
+- Nem módosult: mentésformátum, pontozás, tartalom.
+
 ## 10.86 – app.mjs: a kérdőív-kitöltő nézet külön modulba (2026-12-17)
 
 - **Kódszerkezet:** a `question()` nézet (kérdés, válaszok, Eszközök, élő részpontok, automatikus továbblépés, visszavonás) az `app.mjs`-ből a lusta `src/features/question.mjs` modulba került; a viselkedés változatlan. Az állapot (`questionState`, `questionTimings`) az `app.mjs`-ben marad, mert a `previewTest` és a billentyűkezelő is használja.

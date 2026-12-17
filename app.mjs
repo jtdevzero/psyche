@@ -308,6 +308,8 @@ function question(id){
   if(!locked&&!stale&&location.hash===hash)questionRun(id)
  }).catch(()=>{if(!locked&&!stale)main.innerHTML='<p role="alert">A kérdések nem töltődtek be. Ellenőrizd a kapcsolatot és frissítsd az oldalt.</p><a href="#today">Kezdőlap</a>'})
 }
+// 10.87 · tétlen időben előre betöltjük a kérdésmodult (lassú hálózaton az első kérdés ne várakozzon); adattakarékos módban nem
+if(!navigator.connection?.saveData)(globalThis.requestIdleCallback||(f=>setTimeout(f,2500)))(()=>{if(!globalThis.psycheUse?.createQuestion)import('./src/features/question.mjs').catch(()=>{})},{timeout:5000})
 const topics=[...new Set(ids.map(id=>C[id].cat))]
 const latest=(id,time=Infinity)=>state.history.find(x=>x.id===id&&x.time<=time)
 function related(id){
