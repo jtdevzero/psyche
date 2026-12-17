@@ -211,8 +211,8 @@ for(const bad of ['off','hidden','disabled','dismissed','crisis','mute']){ // a 
 }
 delete globalThis.localStorage
 // minden hívási hely feltétel nélküli: a crisisBlock( sorok nem függnek beállítástól
-const callSites=(appSrc+'\n'+read('src/features/use-reports.mjs')).split('\n').filter(l=>l.includes('crisisBlock('))
-ok(callSites.length>=5,'kevés crisisBlock-hívás az app.mjs-ben: '+callSites.length)
+const callSites=(appSrc+'\n'+read('src/features/use-reports.mjs')+'\n'+read('src/features/question.mjs')) // 10.86: a kérdésnézet a question.mjs-ben van.split('\n').filter(l=>l.includes('crisisBlock('))
+ok(callSites.length>=5,'kevés crisisBlock-hívás (app.mjs, use-reports.mjs, question.mjs): '+callSites.length)
 for(const l of callSites)ok(!/settings|localStorage|prefs|hideCrisis|noCrisis/i.test(l),'feltételes krízisblokk-hívás: '+l.slice(0,120))
 // a tárolóban és a beállításokban nincs ilyen kapcsoló; a stíluslap sem rejti el
 for(const f of ['storage.mjs','backup.mjs','src/core/therapist.mjs'])ok(!/hideCrisis|crisisOff|noCrisis|disableCrisis|crisis[A-Za-z]*(Enabled|Off|Hidden)/i.test(read(f)),f+': krízisblokk-kapcsoló')

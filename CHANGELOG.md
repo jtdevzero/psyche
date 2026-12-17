@@ -2,6 +2,13 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.86 – app.mjs: a kérdőív-kitöltő nézet külön modulba (2026-12-17)
+
+- **Kódszerkezet:** a `question()` nézet (kérdés, válaszok, Eszközök, élő részpontok, automatikus továbblépés, visszavonás) az `app.mjs`-ből a lusta `src/features/question.mjs` modulba került; a viselkedés változatlan. Az állapot (`questionState`, `questionTimings`) az `app.mjs`-ben marad, mert a `previewTest` és a billentyűkezelő is használja.
+- **Méret:** `app.mjs` 93–94 KB → 86 KB (a 100 KB keretből), az indulási modulok száma változatlanul 60 (a modul az első kérdésnél töltődik, a service worker előre gyorsítótárazza, az önálló `PSYCHE.html`-ben benne van).
+- **Teszt:** nincs új viselkedés, a meglévő böngészős tesztek (kitöltés, fastfill, eszközmátrix, kérdés-UX, import, útvonalak, offline, axe, bundle) futottak.
+- Nem módosult: mentésformátum, pontozás, tartalom.
+
 ## 10.82 – Mobil kitöltés: Részpontok gomb, stabil nézet, képpár-regresszió (2026-12-17)
 
 - **Részpontok gomb:** a kérdés fejében közvetlen gomb nyitja/zárja az élő részpontokat egy érintéssel; az élő részpontok külön dobozba kerültek (nem az Eszközök panelbe), így a kérdés nyitott állapotban is látszik. A választás és a pozíció nem változik.
