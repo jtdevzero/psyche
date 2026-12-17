@@ -16,7 +16,7 @@ updated: 2026-12-16
 
 [modell] Az ECR-RS kilenc állítást tesz fel négy kapcsolatról külön: anya, apa, partner és legjobb barát. A kötődési szorongás hármat kérdez: aggódsz-e, hogy a másik valójában nem törődik veled, félsz-e, hogy elhagy, és úgy érzed-e, hogy ő kevésbé törődik veled, mint te vele. Minden válasz 1–7 fokú, a végeredmény a három tétel átlaga a négy kapcsolat összesítésében, tehát 1 és 7 között alakul. A nagyobb érték erősebb kapcsolati aggodalmat jelent.
 
-[magyarázat] Fontos, hogy ez a kérdőív nem azonos az ECR-R-rel, amely egyetlen, párkapcsolati nézőpontból kérdez 36 tétellel. A kettő pontszáma nem vethető össze, és eltérő számot kaphatsz.
+[magyarázat] Ez a kérdőív nem ugyanaz, mint az ECR-R, amely egyetlen, párkapcsolati nézőpontból, 36 tétellel kérdez. A két pontszám nem vethető össze, és eltérő számot kaphatsz.
 
 [kérdés] Melyik kapcsolatodban érzel a legtöbb bizonytalanságot afelől, hogy számítasz a másiknak?
 
@@ -24,33 +24,33 @@ A tételek négy kapcsolatra kérdeznek, de nem mindenkinek van mind a négy. Le
 
 ## Mit mér a skála, és mit nem {d}
 
-A kérdőív a Fraley, Heffernan, Vicary és Brumbaugh szerzőgárda 2011-es munkája. Céljuk az volt, hogy a kötődési szorongást és elkerülést egyszerre több kapcsolatban mérjék, mert a kutatók szerint az emberek különböző kapcsolatokban eltérő belső modelleket alakíthatnak ki.
+Az eszköz Fraley, Heffernan, Vicary és Brumbaugh 2011-es munkája. Céljuk az volt, hogy a kötődési szorongást és elkerülést egyszerre több kapcsolatban mérjék, mert a kutatók szerint az emberek különböző kapcsolatokban eltérő belső modelleket alakíthatnak ki.
 
 [kutatás] A szerzők több mint 21 000 online kitöltő adatai alapján úgy találták, hogy a pontszámok megbízhatók, és a szerkezet hasonló a többi mérőeszközéhez.
 
-[kutatás] Egy második vizsgálatukban (N = 388) a kapcsolatspecifikus mérések általában jobban jósolták a személyen belüli és személyek közötti kimeneteleket, mint az általános kötődésmérők, míg az általánosabb mérések a személyiségvonásokat jelezték jobban. Arról is beszámoltak, hogy a modellek közötti eltérések önmagukban, a biztonság átlagos szintjétől függetlenül, nem függtek össze a pszichés kimenetelekkel.
+[kutatás] Második vizsgálatukban (N = 388) a kapcsolatspecifikus mérőeszközök többnyire pontosabban jelezték előre az egyén és a kapcsolatok szintjén mért kimeneteleket, mint az általános kötődésmérők; a személyiségvonásokat viszont az általánosabb mérések jelezték jobban. Azt is közölték, hogy ha a biztonság átlagos szintjét figyelembe vették, a modellek közti különbségek önmagukban nem álltak kapcsolatban a pszichés kimenetelekkel.
 
-A szorongás-skála a közelség elvesztésétől és az elutasítástól való rettegést fogja meg. Nem szeretetmennyiséget mér, nem minősíti a kapcsolataidat, és nem ítélkezik a másikról; kórjelzés sincs mögötte. A tételek helyi fordítások, ehhez az eszközhöz magyar validálást nem találtam (az ECR-R magyar változata más kérdőív). A felület sávhatárt nem ad, mert közölt határértéket nem használtam.
+A szorongás-skála a közelség elvesztésétől és az elutasítástól való rettegést fogja meg. Nem szeretetmennyiséget mér, nem minősíti a kapcsolataidat, és nem ítélkezik a másikról; kórjelzés nem áll mögötte. A tételek helyi fordítások, ehhez az eszközhöz magyar validálást nem találtam (az ECR-R magyar változata más kérdőív). Az eszközhöz a felület nem rendel sávhatárt, mert közölt határértéket nem alkalmaztam.
 
 ## Hogyan működik {d}
 
 [modell] A kötődési elmélet szerint az ember belső modelleket alakít arról, hogy a másik elérhető és megbízható-e, és hogy ő maga szeretetre méltó-e. Hazan és Shaver (1987) tanulmánya óta kutatják, hogy ez a gondolkodás felnőttkorban a párkapcsolatban is megjelenik. A szorongó irány lényege a bizonytalan elérhetőség észlelése: a figyelem a másik jelzéseit pásztázza, a megerősítés keresése nő, és a távolság könnyen fenyegetésnek tűnik.
 
-[kutatás] Mikulincer és Shaver (2012) összefoglalója szerint a bizonytalan kötődés a pszichés zavarok egyik jelentős tényezője, a biztonság erősítése pedig támogathatja a gyógyulást. Feddern Donbaek és Elklit 15–18 éves serdülők (n = 1999) körében vizsgálta az ECR-RS-t az anya-apa és a legjobb barát kapcsolatában, és két egymással korreláló tényezőt talált, a szorongást és az elkerülést.
+[kutatás] Mikulincer és Shaver (2012) összefoglalója szerint a pszichés zavarokban jelentős szerepe lehet a bizonytalan kötődésnek, a biztonság erősítése viszont segítheti a gyógyulást. Az ECR-RS-t 15–18 éves serdülőknél (n = 1999) Feddern Donbaek és Elklit vizsgálta az anya, az apa és a legjobb barát viszonylatában; két, egymással összefüggő tényezőt találtak: a szorongást és az elkerülést.
 
-[kutatás] Fraley, Waller és Brennan (2000) négy gyakori kötődési kérdőívet elemzett 1085 fős mintán, és arra jutott, hogy a szokásos pontozás (tételek átlagolása vagy összegzése) hibás következtetésekhez vezethet, például a kötődési biztonság állandóságáról. Simpson és Rholes (2017) áttekintése szerint a szorongó és az elkerülő kötődés eltérő érzelemszabályozási mintákkal jár fenyegető vagy megterhelő helyzetekben.
+[kutatás] 1085 fős mintán négy gyakori kötődési kérdőívet vizsgált meg Fraley, Waller és Brennan (2000), és arra jutott, hogy a szokásos pontozás (tételek átlagolása vagy összegzése) hibás következtetésekhez vezethet, például a kötődési biztonság állandóságáról. Simpson és Rholes (2017) áttekintése szerint fenyegető vagy megterhelő helyzetekben a szorongó kötődéshez más érzelemszabályozási minták társulnak, mint az elkerülőhöz.
 
 [magyarázat] Ezért az átlagszámot óvatosan érdemes olvasni: a pontszám jelzés, nem mérőszalag. A kutatások csoportszintűek. Rólad az mondható, hogy a kérdőív azt rögzíti, ma hogyan élsz meg bizonyos kapcsolatokat, nem azt, hogy ez mindig így volt, vagy így is marad.
 
 ## Honnan alakulhat ki {d}
 
-Egy kérdőívből nem derül ki, hogyan jött létre a szorongás ebben a kapcsolatban.
+Egyetlen kérdőívből nem látszik, miként alakult ki a szorongás éppen ebben a kapcsolatban.
 
-[kutatás] Fraley és Roisman (2019) a hosszú követéses kutatásokat áttekintve azt írja, hogy a felnőtt kötődési stílus és a korai gondozás kapcsolata gyenge és inkonzisztens, a stílus fiatal korban formálhatóbb, és a korai tapasztalat nem sorsszerű. Szerintük még sok a nyitott kérdés.
+[kutatás] A hosszú követéses kutatásokat áttekintve Fraley és Roisman (2019) úgy látja, hogy a korai gondozás és a későbbi kötődési stílus közti kapcsolat gyenge és következetlen, a stílus fiatalabb korban alakíthatóbb, a korai tapasztalat pedig nem végzet. Szerintük sok kérdés nyitott maradt.
 
 [modell] Több út lehetséges: a gondozók elérhetősége, a korábbi kapcsolatok (barátság, párkapcsolat) élményei, kiszámíthatatlan élethelyzetek, veszteségek vagy költözések, az alkati érzékenység, illetve a jelenlegi kapcsolat viselkedése. A kapcsolatspecifikus kötődés ráadásul azt is jelenti, hogy egy másik emberrel való tapasztalat új mintát adhat.
 
-[magyarázat] Mindez feltételes magyarázat. Nem tudjuk megmondani, mi történt veled, és azt sem, hogy a gyermekkor áll-e a mai szorongás mögött.
+[magyarázat] Mindez csak feltételes magyarázat. Azt nem tudhatjuk, milyen események formáltak, és azt sem, hogy a gyermekkorban kell-e keresni a mai szorongás gyökerét.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -58,7 +58,7 @@ A háttérben leggyakrabban a megbízható közelség, az elfogadás és a bizto
 
 Egyik belső hangod megerősítést követel: „kérdezzem meg, tényleg fontos vagyok-e?” A másik fékez: „ne legyek terhes, különben még el is megy”.
 
-A másik ellentét a közeledés és az elutasítástól való félelem között húzódik: minél közelebb mennél, annál sebezhetőbb vagy.
+Másik feszültség a közeledés vágya és az elutasítástól való rettegés között húzódik: minél közelebb mennél, annál sebezhetőbb vagy.
 
 ## Tipikus automatikus gondolatok
 
@@ -105,13 +105,13 @@ A fenntartó kör: jelzés, aggodalom, megerősítés keresése, rövid megnyugv
 
 **Szorongás és elkerülés.** Az egyik a közelség elvesztésétől való félelem, a másik a közelség zavaró volta; a kettő egymástól függetlenül alakulhat.
 
-**Kötődési szorongás és általános szorongás.** A kötődési szorongás kapcsolatokra vonatkozik, az általános szorongás (például a GAD-7) tágabb tünetegyüttes.
+**Kötődési szorongás és általános szorongás.** A kötődési szorongás a kapcsolatokról szól; az általános szorongás (például a GAD-7) tágabb tünetegyüttest ölel fel.
 
 **Kötődési szorongás és az elhagyatottság-séma.** Az Elhagyatottság/instabilitás séma az YSQ-ban hasonló témát érint, de más mérőeszköz, és a pontszámok nem vethetők össze.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Értékhatárt nem adok meg. Az átlag 1 és 7 között mozog; az alábbi három leírás szemléltetés, nem sáv: nincs olyan szám, amelytől „alacsonyabb”, „közepes” vagy „magasabb” volna az átlagod.
+Értékhatárt nem adok meg. Az átlag 1 és 7 közé esik; a következő három leírás csupán szemlélteti az értelmezést, sávnak nem tekinthető: nincs olyan szám, amelytől „alacsonyabb”, „közepes” vagy „magasabb” volna az átlagod.
 
 **Alacsonyabb átlag.** A négy kapcsolat átlagában keveset aggódsz amiatt, hogy a másik elhagy vagy nem törődik veled. Ez általában biztonságot tükröz, de elfojtott aggodalmat is jelenthet.
 
@@ -121,10 +121,10 @@ A fenntartó kör: jelzés, aggodalom, megerősítés keresése, rövid megnyugv
 
 A kapcsolatonkénti bontás sokat segíthet: lehet, hogy az átlag mögött egyetlen kapcsolat áll. A bontást az eredmény fejlécében látod, ezt a fejezet nem értékeli külön. Néhány gyakori minta, és hogy mit mondanak, mit nem:
 
-- *Mind a négy kapcsolatban magas.* Az aggodalom nem egyetlen emberhez kötődik, hanem a kapcsolatokhoz általában. Ez nem azt jelenti, hogy veled van a baj, inkább azt, hogy érdemes a közös mintát megnézni.
-- *Csak egy kapcsolatban magas.* Ebben az egy kapcsolatban van valami, ami most bizonytalanságot kelt: a másik viselkedése, a helyzet vagy a közös történetetek. Ez a kapcsolat konkrét megbeszélést kíván, nem önvizsgálatot.
-- *A párkapcsolatban magas, a többiben alacsony.* Gyakori minta: a partner iránti nagyobb tét felerősítheti a félelmet. Az eredmény nem mondja meg, hogy a partner megbízható-e, csak azt, hogy te mennyire élsz meg bizonytalanságot.
-- *Egyetlen kapcsolatban sem magas.* Lehet biztonság, de lehet az is, hogy a félelem rejtve marad (lásd az Erősségek és vakfoltok szakaszt).
+- *Mind a négy kapcsolatban magas.* Az aggodalom nem egyetlen emberhez kötődik, hanem a kapcsolatokhoz általában. Ebből nem az következik, hogy veled van a baj, hanem az, hogy érdemes a közös mintát megnézni.
+- *Csak egy kapcsolatban magas.* Ebben az egy kapcsolatban van valami, ami most bizonytalanságot kelt: a másik viselkedése, a helyzet vagy a közös történetetek. Ez a kapcsolat inkább egy konkrét beszélgetést kíván, nem önvizsgálatot.
+- *A párkapcsolatban magas, a többiben alacsony.* Gyakori minta: a partner iránti nagyobb tét felerősítheti a félelmet. Az eredményből nem derül ki, megbízható-e a partner; csak az látszik, mekkora bizonytalanságot élsz át.
+- *Egyetlen kapcsolatban sem magas.* Állhat mögötte biztonság, de az is előfordulhat, hogy a félelem rejtve marad (lásd az Erősségek és vakfoltok szakaszt).
 
 ## Esetek
 
@@ -144,7 +144,7 @@ A barátnője megkérdezi:
 
 Panna felismeri, hogy a párjától megerősítést vár, amit az apjától nem. Megbeszélik, hogy este egy rövid üzenetet küldenek egymásnak.
 
-Mit mutat ez? A kapcsolatonkénti nézet segíthet észrevenni, hol erős a szorongás.
+Mit mutat ez? Kapcsolatonként nézve könnyebb észrevenni, hol erős a szorongás.
 
 [kérdés] Melyik kapcsolatodban érzel erős aggodalmat, és melyikben szinte semmit?
 
@@ -162,7 +162,7 @@ A felesége így szól:
 
 Gergő hetente egyszer megkérdezi a feleségét, hogyan érzi magát a kapcsolatban.
 
-Mit mutat ez? Az alacsony szorongás nem jelenti, hogy a másik nem vágyik kérdésre.
+Mit mutat ez? Attól, hogy te nem szorongsz, a másik még vágyhat a kérdésre.
 
 [kérdés] Mikor kérdeztél utoljára valakitől a kapcsolatotokról, nem csak a teendőkről?
 
@@ -211,10 +211,10 @@ Mondd ki egy mondatban, mire van szükséged a kapcsolatban (például „jól e
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a kapcsolati félelem hónapok óta emészti az erődet, féltékenységgel, ellenőrzési kényszerrel vagy elhúzódó szomorúsággal jár, kérj szakmai segítséget (pszichológus, terapeuta, pszichiáter). Ha egy kapcsolati veszteség után az jut eszedbe, hogy nem akarsz tovább élni, vagy kárt tennél magadban, ne várj: a Lelki Elsősegély Telefonszolgálat a 116-123-on éjjel-nappal, ingyen hívható, közvetlen veszélyben a 112. Bántalmazó kapcsolatban is érdemes azonnal segítséget kérni: ha közvetlen veszélyben vagy, hívd a 112-t; egyébként beszélj háziorvossal, pszichológussal vagy olyan szakemberrel, aki bántalmazással foglalkozik. A Lelki Elsősegély Telefonszolgálat (116-123) bántalmazás miatti nehéz helyzetben is meghallgat, és a segítő szolgálatokról tud tájékoztatni. Nem kell bizonyítanod, hogy „elég rossz” a helyzet: ha a kapcsolat megfélemlít vagy korlátoz, az elég ok a segítségkérésre.
+Ha a kapcsolati félelem hónapok óta emészti az erődet, féltékenységgel, ellenőrzési kényszerrel vagy elhúzódó szomorúsággal jár, kérj szakmai segítséget (pszichológus, terapeuta, pszichiáter). Ha egy kapcsolati veszteség után olyan gondolat merül fel benned, hogy nem akarsz tovább élni, vagy bántanád magad, ne halogasd: a 116-123-as Lelki Elsősegély Telefonszolgálat éjjel-nappal, díjmentesen hívható, közvetlen életveszélyben pedig a 112. Bántalmazó kapcsolatban sem szabad várni a segítséggel: ha azonnali veszély fenyeget, hívd a 112-t; egyébként keress háziorvost, pszichológust vagy bántalmazási ügyekben jártas szakembert. Bántalmazás okozta nehéz helyzetben a 116-123-as Lelki Elsősegély Telefonszolgálat is meghallgat, és tájékoztat a segítő szolgálatokról. Nem kell bizonyítanod, hogy „elég rossz” a helyzet: ha a kapcsolat megfélemlít vagy korlátoz, az elég ok a segítségkérésre.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet az ECR-RS első közlésére (Fraley és mtsai 2011), a serdülői mintán végzett ellenőrzésre (Feddern Donbaek és Elklit 2014), a mérőeszközök elemzésére (Fraley és mtsai 2000), a felnőtt stílusok fejlődését tárgyaló összefoglalóra (Fraley és Roisman 2019), a pszichopatológiai áttekintésre (Mikulincer és Shaver 2012), a romantikus kötődés klasszikus tanulmányára (Hazan és Shaver 1987) és Simpson és Rholes (2017) áttekintésére támaszkodik.
+[kutatás] Forrásai: az ECR-RS első közlése (Fraley és mtsai 2011), a serdülő mintán végzett ellenőrzés (Feddern Donbaek és Elklit 2014), a mérőeszközök elemzése (Fraley és mtsai 2000), a felnőtt stílusok alakulásáról szóló összefoglaló (Fraley és Roisman 2019), a pszichopatológiai áttekintés (Mikulincer és Shaver 2012), a romantikus kötődés klasszikus tanulmánya (Hazan és Shaver 1987), továbbá Simpson és Rholes (2017) áttekintése.
 
 Korlátok: főként angol nyelvű adatok, a kapcsolatspecifikus modellek még kevéssé feltártak, a magyar tételek validálatlanok, a skála önbevallás. Nem diagnózis, és nem minősíti a kapcsolataidat; szakmai lektorálás nem volt.

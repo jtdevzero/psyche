@@ -24,11 +24,11 @@ updated: 2026-12-15
 
 A „Kezdeményezés, kockázat” a Gyakorlati önbizalom nevű, saját fejlesztésű kérdőív egyik területe, amelyet a gyakorlati önbizalom egyik összetevőjeként érdemes olvasni. Négy állítása: „Belevágok olyan dologba is, amiről nem vagyok biztos, hogy sikerülni fog”, „Új emberek között én is kezdeményezek beszélgetést”, „Jelentkezem egy feladatra vagy szerepre, mielőtt teljesen felkészültnek érezném magam”, és egy fordított tétel: „Lehetőségeket hagyok ki, mert félek, hogy nem leszek elég jó”. Válaszaid 1-től 5-ig terjednek (egyáltalán nem igaz rám – teljesen igaz rám), a terület pontszáma a négy (megfordított) válasz átlaga.
 
-Mivel egyetlen tétel fordított, a pontszám részben a másik három irányától is függ: a gátlásos, de végül mégis bevállaló ember és a mindig „igent mondó” ember hasonló számot kaphat. A skála helyi fejlesztés, nem validált, normaadat és a magyar változat validációja nem ismert; a skála megbízhatóságát nem vizsgálták, ezért a saját változásod követésére is csak óvatosan használható, mások vagy sztenderdek elleni összevetésre nem.
+Mivel egyetlen tétel fordított, a pontszám részben a másik három irányától is függ: a gátlásos, de végül mégis bevállaló ember és a mindig „igent mondó” ember hasonló számot kaphat. A skála helyi fejlesztés, nem validált, normaadat nincs, és a magyar változat validációjáról sem tudunk; a skála megbízhatóságát nem vizsgálták, ezért a saját változásod követésére is csak óvatosan használható, mások vagy sztenderdek elleni összevetésre nem.
 
 A négy tétel négy különböző dolgot kérdez: a bizonytalan vállalkozást, az ismerkedést, a felkészületlen jelentkezést és a kihagyott lehetőségeket. Ha az átlagod alacsony, nézd meg, melyik válaszod húzza le. A fordított tételnél a „teljesen igaz rám” (5) 1 pontot ér, így a kimaradásról adott őszinte válasz is lejjebb viszi az átlagot.
 
-Azt nem tudja, hogy a kockázat megérte volna-e: aki elhárít egy rossz üzletet, jól dönt, a kérdőív mégis ugyanazt látja, mint a félelemből kimaradó embernél. Az impulzivitást, az ingerkeresést vagy a pénzügyi vállalkozó kedvet sem méri. A 2,8 és 3,8 körüli sávhatárok házi megállapodások.
+Azt nem tudja, hogy a kockázat megérte volna-e: aki elhárít egy rossz üzletet, jól dönt, a kérdőív mégis ugyanazt látja, mint a félelemből kimaradó embernél. Az impulzivitást, az ingerkeresést vagy a pénzügyi vállalkozó kedvet sem méri. A sávhatárokat (2,8 és 3,8 táján) házilag állapítottuk meg.
 
 ## Hogyan működik {d}
 
@@ -50,7 +50,7 @@ Hogy mi fékez téged, azt az átlag nem tudja. Öt sejtés következik, vegyít
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A kezdeményezés mögött a kompetencia és az autonómia szükséglete áll: szeretnéd átélni, hogy hatásod van a dolgokra. A konfliktus a biztonság és a növekedés között feszül. A biztonság hangja: „ne tedd ki magad, ha nem muszáj”. A növekedésé: „különben sosem derül ki, mit tudsz”. A kettő nem ellenség; a kérdés csak az, hogy a két hang közül melyik mikor vezet.
+A kezdeményezés hátterében az áll, hogy kompetensnek és önállónak szeretnéd érezni magad: szeretnéd átélni, hogy hatásod van a dolgokra. A konfliktus a biztonság és a növekedés között feszül. A biztonság hangja: „ne tedd ki magad, ha nem muszáj”. A növekedésé: „különben sosem derül ki, mit tudsz”. A kettő nem ellenség; a kérdés csak az, hogy a két hang közül melyik mikor vezet.
 
 ## Tipikus automatikus gondolatok
 
@@ -93,17 +93,17 @@ Tipikus helyzetek: állásjelentkezés, belső pályázat, hozzászólás értek
 
 **Kis és nagy tét.** A „vállalj többet” a kis tétű, visszafordítható próbákra (egy kérdés, egy jelentkezés) szól. Pénzügyi, egészségügyi vagy jogi döntésnél a kockázat valós, és az óvatosság nem gátlás.
 
-**Perfekcionizmus.** A „majd ha már mindent tudok” halasztás a perfekcionizmushoz is kötődhet. Limburg és mtsai (2017) 284 vizsgálat metaanalízise szerint a perfekcionizmus két fő dimenziója is különböző pszichés tünetekkel függött össze.
+**Perfekcionizmus.** A „majd ha már mindent tudok” halasztás a perfekcionizmushoz is kötődhet. Limburg és mtsai (2017) 284 vizsgálatot összegző metaanalízisében a perfekcionizmus mindkét fő dimenziója más-más pszichés tünetekkel járt együtt.
 
 **Szociális szorongás.** Ha a kezdeményezés akadálya állandó, erős félelem emberek között, érdemes szakemberrel egyeztetni; a skála ezt nem tudja elkülöníteni.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az alábbi sávok az oldal saját, önkényes beosztásából jönnek (a vágópontok 2,8 és 3,8 táján vannak); összehasonlító adat nem áll mögöttük. A felület a három sávot „Fejleszthető”, „Közepes” és „Erős” gyakorlati önbizalomnak nevezi.
+Az alábbi sávok az oldal saját, önkényes beosztásából jönnek (a vágópontok 2,8 és 3,8 táján vannak); összehasonlító adat nem áll mögöttük. A három sáv felirata a felületen: „Fejleszthető”, „Közepes”, „Erős” gyakorlati önbizalom.
 
-**Alacsony (2,8 vagy kevesebb).** A bizonytalanság gyakran megállít. Ez nem a képességeid mércéje, inkább egy begyakorolt védekezés, amely kisebb lépésekkel lazítható.
+**Alacsony (legfeljebb 2,8).** A bizonytalanság gyakran megállít. Ez nem a képességeid mércéje, inkább egy begyakorolt védekezés, amely kisebb lépésekkel lazítható.
 
-**Közepes (2,8 fölött, 3,8 alatt).** Egyes területeken vállalkozol, másokon meghátrálsz. Érdemes végigmenni rajtuk: hol melyik arcod jön elő.
+**Közepes (2,8 és 3,8 között).** Egyes területeken vállalkozol, másokon meghátrálsz. Érdemes végigmenni rajtuk: hol melyik arcod jön elő.
 
 **Magas (3,8 vagy több).** Gyakran kezdeményezel és vállalod a bizonytalanságot. Magas pontnál is érdemes mérlegelni, hogy a lendület nem megy-e a pihenés vagy a mérlegelés rovására.
 
@@ -209,10 +209,10 @@ Készíts két-három nyitó mondatot, és használd egyet egy kis helyzetben.
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a bizonytalanságtól való félelem már hónapok óta szűkíti a munkád, a kapcsolataid vagy a hétköznapjaid, ha szívdobogás, remegés is jár vele, vagy ha egyre inkább elzárkózol, érdemes pszichológushoz vagy terapeutához fordulni. Nehéz lelki helyzetben a 116-123-as Lelki Elsősegély vonalon van, aki meghallgat; azonnali veszélynél a 112-t hívd.
+Ha a bizonytalanságtól való félelem már hónapok óta szűkíti a munkád, a kapcsolataid vagy a hétköznapjaid, ha szívdobogás, remegés is jár vele, vagy ha egyre inkább elzárkózol, érdemes pszichológushoz vagy terapeutához fordulni. Ha lelkileg nehéz időszakban vagy, a 116-123-as Lelki Elsősegély-vonalon meghallgatnak; ha azonnali veszély van, a 112-t tárcsázd.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet alapjai: Bandura (1977) az énhatékonyság elmélete, Sheeran és munkatársai (2016) az énhatékonyság kísérletes változtatásáról egészségmagatartásnál, Gustafsson és munkatársai (2017) a kudarctól való félelemről sportolóknál, Limburg és munkatársai (2017) a perfekcionizmus és a pszichopatológia kapcsolatáról. Mind csoportszintű, többnyire kérdőíves adat.
+[kutatás] A fejezet alapjai: Bandura (1977) az énhatékonyság elmélete, Sheeran és munkatársai (2016) az énhatékonyság kísérletes változtatásáról egészségmagatartásnál, Gustafsson és munkatársai (2017) a kudarctól való félelemről sportolóknál, Limburg és munkatársai (2017) pedig a perfekcionizmus és a pszichopatológia kapcsolatát elemezte. Az adatok csoportszintűek, többnyire kérdőívesek.
 
-Egy fontos megszorítás: az obgy négytételes helyi fejlesztés, ellenőrző vizsgálat nélkül. Szakember sem olvasta át ezt a szöveget. A szám nem diagnózis, és azt sem mondja meg, hogy egy adott vállalkozás ésszerű-e.
+Egy fontos megszorítás: az obgy négytételes helyi fejlesztés, ellenőrző vizsgálat nélkül. Szakember sem olvasta át ezt a szöveget. A szám nem diagnózis, és arról sem tanúskodik, hogy egy adott vállalkozás ésszerű-e.

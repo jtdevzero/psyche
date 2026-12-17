@@ -4785,6 +4785,61 @@
      "uiKeys": 2682
     }
    }
+  },
+  {
+   "sha": "d6da3a3",
+   "date": "2026-12-17",
+   "version": "10.72",
+   "title": "10.72: VERSION, CHANGELOG-egységesítés, újragenerált fájlok, forráskulcs-javítások",
+   "scales": 264,
+   "tiers": {
+    "A": {
+     "scales": 55,
+     "meetMinimum": 55,
+     "avgDeep": 3617,
+     "avgShared": 9
+    },
+    "B": {
+     "scales": 169,
+     "meetMinimum": 169,
+     "avgDeep": 1878,
+     "avgShared": 8
+    },
+    "C": {
+     "scales": 40,
+     "meetMinimum": 40,
+     "avgDeep": 1682,
+     "avgShared": 7.6
+    }
+   },
+   "meetMinimum": 264,
+   "coveragePct": 100,
+   "totalWords": 583599,
+   "uniqueWords": 542709,
+   "sharedPctSite": 8.3,
+   "ready": 0,
+   "sectionsFull": 264,
+   "reviewed": 0,
+   "sources": {
+    "total": 742,
+    "verified": 742,
+    "mismatched": 0,
+    "notRun": 0
+   },
+   "chaptersWithAllSourcesVerified": 222,
+   "translation": {
+    "huTests": 67,
+    "en": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    },
+    "de": {
+     "chapters": 264,
+     "tests": 67,
+     "uiKeys": 2682
+    }
+   }
   }
  ],
  "current": {
@@ -4794,27 +4849,27 @@
    "A": {
     "scales": 55,
     "meetMinimum": 55,
-    "avgDeep": 3617,
-    "avgShared": 9
+    "avgDeep": 3620,
+    "avgShared": 8.4
    },
    "B": {
     "scales": 169,
     "meetMinimum": 169,
-    "avgDeep": 1878,
-    "avgShared": 8
+    "avgDeep": 1879,
+    "avgShared": 7.6
    },
    "C": {
     "scales": 40,
     "meetMinimum": 40,
     "avgDeep": 1682,
-    "avgShared": 7.6
+    "avgShared": 7.5
    }
   },
   "meetMinimum": 264,
   "coveragePct": 100,
-  "totalWords": 583598,
-  "uniqueWords": 542708,
-  "sharedPctSite": 8.3,
+  "totalWords": 583940,
+  "uniqueWords": 545489,
+  "sharedPctSite": 7.9,
   "ready": 0,
   "sectionsFull": 264,
   "reviewed": 0,

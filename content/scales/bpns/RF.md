@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] Egy csapatchatben mindenki reagál egy poénra, csak a tiédre nem szól senki. Lehet, hogy észre sem vették. Te viszont az egész estét azzal töltöd, hogy a saját mondatodat forgatod a fejedben, és közben azt érzed, hogy ez nem véletlen: valahogy mindig kívül maradsz.
 
-[modell] A kapcsolódás-frusztráció a kirekesztettség, a hidegség és a felszínesség aktív, fájó élménye. Négy állítás méri: hogy kirekesztve érzed-e magad egy csoportból, amelyhez tartoznál; hogy a fontos emberek távolságtartónak tűnnek-e; hogy kedvelnek-e azok, akikkel időt töltesz; és hogy a kapcsolataid felszínesnek hatnak-e. Mindegyik 1–5, az eredmény az átlag.
+[modell] A kapcsolódás-frusztráció a kirekesztettség, a hidegség és a felszínesség aktív, fájó élménye. Négy állítás méri: hogy kirekesztve érzed-e magad egy csoportból, amelyhez tartoznál; hogy a fontos emberek távolságtartónak tűnnek-e; hogy kedvelnek-e azok, akikkel időt töltesz; és hogy a kapcsolataid felszínesnek hatnak-e. Mindegyikre 1-től 5-ig felelsz, és az átlagot kapod eredményül.
 
 [magyarázat] Ez nem a kapcsolódás-kielégülés hiánya. Valaki lehet melegségben is gazdag és közben egy másik körben kirekesztett, vagy lehet, hogy szerény a kapcsolati hálója, mégsem fáj neki. A kettőt külön skála méri.
 
@@ -22,11 +22,11 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-A négy állítás mind fájdalmas társas tapasztalatot ír le. Az első a kirekesztést, a második a mások hidegségét, a harmadik a megkedveltség hiányát, a negyedik a mélység hiányát. Nincs fordított tétel; minél magasabb a válaszod, annál erősebb a frusztráció élménye.
+A négy állítás mind fájdalmas társas tapasztalatot ír le. Az első a kirekesztést, a második a mások hidegségét, a harmadik a megkedveltség hiányát, a negyedik a mélység hiányát. Nincs fordított tétel; a magasabb válasz erősebb frusztrációt jelent.
 
-A skála az érzett kapcsolati fájdalmat méri, nem azt, hogy valóban kirekesztenek-e. Az érzés lehet pontos, de lehet torzított is. Előfordulhat, hogy aki korábban sokat kapott bántást, könnyebben olvas hidegséget a semleges viselkedésbe; ez lehetséges magyarázat, nem mért eredmény. Ezt a skála nem tudja szétválasztani, és mi sem.
+A skála az érzett kapcsolati fájdalmat méri, nem azt, hogy ténylegesen kirekesztenek-e. Az érzés lehet pontos, de lehet torzított is. Előfordulhat, hogy aki korábban sokat kapott bántást, könnyebben olvas hidegséget a semleges viselkedésbe; ez lehetséges magyarázat, nem mért eredmény. Ezt a skála képtelen szétválasztani, és mi sem.
 
-Ennyi tételből nem lehet finom képet kapni: egy friss vita vagy egy nehéz hét is feltolhatja az értéket. Az alacsony–közepes–magas felosztás saját megállapodásunk. A helyi fordítás nem validált. Az eredeti skála lengyel munkahelyi változatának vizsgálata (Szulawski és mtsai, 2021) hat dimenziót talált, de ez nem a magyar kérdőívről szól.
+Ennyi tételből nem lehet finom képet kapni: egy friss vita vagy egy nehéz hét is feltolhatja az értéket. Az alacsony–közepes–magas felosztás saját megállapodásunk. A fordítás helyi, validálás nélkül. Az eredeti skála lengyel munkahelyi változatának vizsgálata (Szulawski és mtsai, 2021) hat dimenziót talált, de ez nem a magyar kérdőívről szól.
 
 ## Hogyan működik {d}
 
@@ -34,7 +34,7 @@ Ennyi tételből nem lehet finom képet kapni: egy friss vita vagy egy nehéz h�
 
 [modell] A válaszok három irányba mehetnek. Visszahúzódás: kevesebbet kezdeményezel, hogy ne kaphass elutasítást. Alkalmazkodás: többet teszel, hogy megtartsanak. Támadás vagy sértődés: kemény leszel, vagy leszámolsz a másikkal. Mindhárom érthető, de a visszahúzódás és az alkalmazkodás gyakran épp a mélység hiányát tarthatja fenn.
 
-[kutatás] Egy 2022-es összehasonlításban (Pietrek és mtsai) a major depresszióval diagnosztizált 115 felnőtt mindhárom szükséglet frusztrációját magasabbnak, a kielégülését alacsonyabbnak mondta, mint a 201 fős, nem depressziós csoport. A kapcsolódásnál és a kompetenciánál a két csoport közti rés a frusztrációs oldalon bizonyult nagyobbnak.
+[kutatás] Egy 2022-es összehasonlításban (Pietrek és mtsai) a major depresszióval diagnosztizált 115 felnőtt mindhárom szükséglet frusztrációját magasabbnak, a kielégülését alacsonyabbnak mondta, mint a 201 fős, nem depressziós csoport. Kapcsolódásban és kompetenciában a két csoport közti különbség a frusztrációs oldalon bizonyult nagyobbnak.
 
 [magyarázat] A kapcsolati frusztrációt tehát nem érdemes a „kevés jó kapcsolat” egyszerű változatának tekinteni. Egyetlen időpontban mért adatról van szó, az sem derül ki belőle, melyik jelent meg előbb.
 
@@ -48,9 +48,9 @@ Ennyi tételből nem lehet finom képet kapni: egy friss vita vagy egy nehéz h�
 
 ## Honnan alakulhat ki {d}
 
-Hogy nálad mi áll a háttérben, a négy válaszból nem látszik. Ami következik, csak elképzelhető út.
+Azt, hogy nálad mi van a háttérben, négy válaszból nem lehet látni. Ami következik, csak elképzelhető út.
 
-[modell] Az egyik útvonal a korábbi elutasítás vagy kiközösítés (iskolai csoport, család, munkahely). Ha többször előfordult, a figyelem érzékenyebbé válhat a kirekesztés jeleire, és kevesebb kezdeményezést kockáztat az ember.
+[modell] Az első útvonal a korábbi elutasítás vagy kiközösítés (iskolai csoport, család, munkahely). Ha többször előfordult, a figyelem érzékenyebbé válhat a kirekesztés jeleire, és kevesebb kezdeményezést kockáztat az ember.
 
 [modell] A második a mai közeg: új környezet, ahol még nem alakult ki helyed, távmunka, ahol kevés az alkalmi beszélgetés, vagy olyan csoport, amelynek tényleg zárt a belső köre.
 
@@ -72,7 +72,7 @@ Egy másik gyakori konfliktus a sérülékenység és a védelem között feszü
 - „Ez az egész csak felszínes.”
 - „Ha eltűnnék, észre sem vennék.”
 
-Az utolsó típusú gondolatot érdemes komolyan venni: ha gyakran visszatér, szólj valakinek, akiben megbízol. Ha a „jobb lenne, ha nem lennék” irányába megy, vagy önbántásra gondolsz, még ma kérj támaszt, akár a 116-123-on, közvetlen veszélyben a 112-n.
+Az utolsó típusú gondolatot érdemes komolyan venni: ha gyakran visszatér, szólj valakinek, akiben megbízol. Ha a „jobb volna, ha nem lennék” felé tart, vagy önbántásra gondolsz, még ma kérj támaszt: a 116-123-at hívhatod, azonnali veszélyben pedig a 112-t.
 
 ## Aktiváló helyzetek és fenntartó körök
 
@@ -90,13 +90,13 @@ Az utolsó típusú gondolatot érdemes komolyan venni: ha gyakran visszatér, s
 
 **Tanulás.** Új osztály vagy évfolyam, ahol a csoportok már kialakultak.
 
-**Egészség.** Betegség vagy gyász idején a környezet távolodása különösen fájhat.
+**Egészség.** Egy betegség vagy gyász közben a környezet távolodása különösen fájhat.
 
 ## Erősségek és vakfoltok
 
 *Magas pontszám erősségei.* Érzékeny vagy a kapcsolatok minőségére, és ez mély kapcsolatok iránti igényt jelezhet. Gyakran jól figyelsz másokra.
 
-*Magas pontszám vakfoltjai.* A kétértelmű jeleket negatívan olvashatod; a visszahúzódás pedig csökkenti az esélyt a közelségre.
+*Magas pontszám vakfoltjai.* A bizonytalan jeleket negatívan olvashatod; a visszahúzódás pedig csökkenti az esélyt a közelségre.
 
 *Alacsony pontszám erősségei.* Biztosnak érzed a helyedet, így könnyebben kezdeményezel.
 
@@ -106,11 +106,11 @@ Az utolsó típusú gondolatot érdemes komolyan venni: ha gyakran visszatér, s
 
 **Frusztráció és magány.** A magány a hiány érzése; a frusztráció aktívabb: kirekesztést vagy hidegséget észlelsz. Józefacka és mtsai (2026) szerint a magány leginkább a „Need Unfulfillment” profillal (alacsony kielégülés és magas frusztráció együtt) függött össze.
 
-**Kielégülés és frusztráció együtt.** A kapcsolódás-kielégülés (bpns.RS) és a kapcsolódás-frusztráció (bpns.RF) két külön skála; Józefacka és mtsai (2026) adatai szerint a kielégülés és a frusztráció egymástól független dimenzió. Négy mintázat képzelhető el. Magas kielégülés, alacsony frusztráció: meleg, biztonságos kapcsolatok. Alacsony kielégülés, alacsony frusztráció: kevés kapcsolat, de nem fáj; ez lehet választott visszahúzódás is. Magas kielégülés és magas frusztráció: van melegség, de egy közegben kirekesztettnek érzed magad, mint Benedek vagy Gábor. Alacsony kielégülés és magas frusztráció: kevés a jó kapcsolat, és a meglévők is fájnak; ez a leginkább megterhelő változat. A két skála együtt olvasva többet mond, mint külön-külön.
+**Kielégülés és frusztráció együtt.** A kapcsolódás-kielégülés (bpns.RS) és a kapcsolódás-frusztráció (bpns.RF) két külön skála; Józefacka és mtsai (2026) adatai szerint a kielégülés és a frusztráció egymástól független dimenzió. Négy mintázat képzelhető el. Magas kielégülés, alacsony frusztráció: meleg, biztonságos kapcsolatok. Alacsony kielégülés, alacsony frusztráció: kevés kapcsolat, de nem fáj; ez lehet választott visszahúzódás is. Magas kielégülés és magas frusztráció: van melegség, de egy közegben kirekesztettnek érzed magad, mint Benedek vagy Gábor. Alacsony kielégülés és magas frusztráció: kevés a jó kapcsolat, és a meglévők is fájnak; ez a leginkább megterhelő változat. Egymás mellett a két skála többet árul el, mint önmagában bármelyik.
 
-**Frusztráció és kielégületlenség.** Az alacsony kielégülés és a magas frusztráció nem ugyanaz. Ugyanezen vizsgálatban külön mintázat volt az, amelyben a kapcsolódás-frusztráció emelkedett, miközben a kompetencia és az autonómia kielégülése közepes maradt.
+**Frusztráció és kielégületlenség.** Az alacsony kielégülés és a magas frusztráció nem ugyanaz. Ugyanezen vizsgálatban külön mintázat volt az, amelyben a kapcsolódás-frusztráció emelkedett, miközben az autonómia és a kompetencia kielégülése közepes szinten maradt.
 
-**Frusztráció és társas szorongás.** Az egyik előre fél a megítéléstől, a másik már átélt kirekesztettséget jelez; a kettő együtt is járhat.
+**Frusztráció és társas szorongás.** Az egyik előre fél a megítéléstől, a másik már átélt kirekesztettséget jelez; a kettő akár egyszerre is jelen lehet.
 
 **Frusztráció és kötődési szorongás.** Az ECR szorongás-skálája az elhagyástól való félelmet méri, nem a jelenlegi kirekesztettség érzését.
 
@@ -118,11 +118,11 @@ Az utolsó típusú gondolatot érdemes komolyan venni: ha gyakran visszatér, s
 
 A tartományok az átlagból adódnak, a határokat nem kutatás igazolja.
 
-**Alacsony (2,5 alatt).** Ritkán érzed magad kirekesztve vagy távolságtartó emberek között. Ez vonatkozhat arra is, hogy ritkán tartózkodsz olyan közegben, ahol ez előfordulhatna.
+**Alacsony (2,5 alatt).** Ritkán érzed úgy, hogy kirekesztenek, vagy távolságtartó emberek vesznek körül. Ez vonatkozhat arra is, hogy ritkán tartózkodsz olyan közegben, ahol ez előfordulhatna.
 
 **Közepes (2,5–3,4).** A kimaradás néha fáj, de nem minden közegben. Jegyezd meg, hol.
 
-**Magas (3,5-től).** Gyakran érzed magad kirekesztettnek, hidegséget vagy felszínességet észlelsz. Ez nem diagnózis. Ha hetek óta tart, és kedvetlenséggel, alvászavarral vagy a mindennapokból való kivonulással jár, érdemes szakemberrel beszélni.
+**Magas (3,5-től).** Sokszor érzed kirekesztettnek magad, hidegséget vagy felszínességet észlelsz. Ez nem diagnózis. Ha hetek óta tart, és kedvetlenséggel, alvászavarral vagy a mindennapokból való kivonulással jár, érdemes szakemberrel beszélni.
 
 Nem a szám dönt, hanem az, hogy mennyire akadályoz.
 
@@ -147,11 +147,11 @@ Mire érdemes figyelni: a kirekesztettség részben valós szervezési hiány vo
 
 ### Kata, 17 éves, gimnazista
 
-Kata év közben került új osztályba. A csoportok kialakultak, és az első hetekben egyedül ebédel. Otthon azt mondja, hogy minden rendben, mert nem akarja, hogy a szülei aggódjanak. Esténként a közösségi médiában látja, hogy az osztály mit csinál.
+Kata év közben került új osztályba. A csoportok kialakultak, és az első hetekben egyedül ebédel. Otthon azt mondja, hogy minden rendben, mert nem akarja, hogy a szülei aggódjanak. Esténként a közösségi oldalakon nézi, mit csinál az osztály.
 
 [példa] A kirekesztés-tétel nála magas, a többi közepes.
 
-Kata mondata, hogy „nem bántanak”, fontos, de nem biztos, hogy a teljes kép. A kirekesztés lehet finom (kihagyás, gúny, a háta mögötti beszéd), és az online térben is megtörténhet. Ha valakit tartósan és szándékosan kizárnak, gúnyolnak vagy zaklatnak, az nem az ő hibája. Ilyenkor érdemes az iskolapszichológushoz, az osztályfőnökhöz vagy a szüleihez fordulni, és ha nincs kihez, a 116-123 is felhívható. Katánál a zaklatást érdemes kizárni, mielőtt azt gondolnánk, hogy csak az új közeg okozza a magányt.
+Kata mondata, hogy „nem bántanak”, fontos, bár a teljes képet nem feltétlenül adja. A kirekesztés lehet finom (kihagyás, gúny, a háta mögötti beszéd), és az online térben is megtörténhet. Ha valakit tartósan és szándékosan kizárnak, gúnyolnak vagy zaklatnak, az nem az ő hibája. Ilyenkor érdemes az iskolapszichológushoz, az osztályfőnökhöz vagy a szüleihez fordulni, és ha nincs kihez, a 116-123-as számon is kaphatsz segítséget. Katánál a zaklatást érdemes kizárni, mielőtt azt gondolnánk, hogy csak az új közeg okozza a magányt.
 
 Az osztályfőnöknél így fogalmaz:
 
@@ -187,19 +187,19 @@ Mire érdemes figyelni: a szerep nem rekeszti ki az embert, de elfedheti a mély
 
 ## Gyakorlatok
 
-Egymástól függetlenül kipróbálható négy gyakorlat. Ha valamelyik elnyomó szomorúságot vagy fájó emléket hoz elő, szakítsd meg, és keress valakit, aki mellett biztonságban vagy.
+Egymástól függetlenül kipróbálható négy gyakorlat. Ha valamelyik elnyomó szomorúságot vagy fájó emléket hoz elő, hagyd abba, és menj olyan ember közelébe, aki mellett biztonságban érzed magad.
 
 ### 1. Jel vagy olvasat
 
 *Mit gyakorolsz:* a megfigyelés és az értelmezés szétválasztását. *Mikor, mennyi:* tizennégy nap, öt perc este.
 
-Írd fel, mi történt (pl. nem válaszolt), és külön mit gondoltál róla (pl. nem kedvel). Keress egy másik lehetséges magyarázatot.
+Írd fel, mi történt (pl. nem válaszolt), és külön mit gondoltál róla (pl. nem kedvel). Találj ki legalább egy másik, szóba jöhető magyarázatot is.
 
-*Vigyázz:* nem az a cél, hogy mindig jó szándékot tételezz fel.
+*Vigyázz:* a cél nem az, hogy folyton jó szándékot feltételezz.
 
 ### 2. Kis kezdeményezés
 
-*Mit gyakorolsz:* a visszautasítás kockázatának vállalását. *Mikor, mennyi:* három hét, hetente egyszer.
+*Mit gyakorolsz:* a visszautasítás kockázatának vállalását. *Mikor, mennyi:* három héten át hetente egyszer.
 
 Hívj meg valakit kávéra, vagy csatlakozz egy beszélgetéshez.
 
@@ -223,10 +223,10 @@ Keress egy visszatérő közösségi alkalmat (klub, kurzus, önkéntes csoport)
 
 ## Mikor érdemes segítséget kérni?
 
-A kirekesztettség fájó, de nem megváltoztathatatlan. Ha hetek óta egyedül érzed magad, kerülöd az embereket, vagy mellé jön a rossz alvás és a kedvetlenség, keress fel háziorvost vagy pszichológust. Ha olyan gondolat merül fel benned, hogy jobb volna eltűnnöd, vagy önsértésre gondolsz, azonnal kérj támaszt: a 116-123-as Lelki Elsősegély vonal fogadja a hívásod, közvetlen veszélyben pedig a 112.
+A kirekesztettség fájó, de nem megváltoztathatatlan. Ha hetek óta egyedül érzed magad, kerülöd az embereket, vagy mellé jön a rossz alvás és a kedvetlenség, keress fel háziorvost vagy pszichológust. Ha olyan gondolat merül fel benned, hogy jobb volna eltűnnöd, vagy önsértésre gondolsz, azonnal kérj támaszt: a 116-123-as Lelki Elsősegély vonalon fogadnak, ha hívsz, azonnali veszélyben pedig a 112 a számod.
 
 ## Szakirodalom és korlátok {d}
 
 [kutatás] Források: három vizsgálat a szükségletfrusztráció és a lehangoltság viszonyáról (Pietrek és mtsai, 2022; Ferrand és Martinent, 2021; Heissel és mtsai, 2023), egy a profilokról és a magányról (Józefacka és mtsai, 2026), egy a munkahelyi változat lengyel adaptációjáról (Szulawski és mtsai, 2021). A skálát Chen és mtsai (2015) közölték, négy kultúrán át.
 
-Mi hiányzik még. Magyar validálás és hazai norma nincs, a fordítás helyi. A sávokat mi húztuk meg négy tétel fölé. A felhasznált adatok csoportátlagok, jórészt egy időpontból, tehát az ok és az okozat sorrendje nyitott. Diagnózist nem jelent. Ha az elszigeteltség elhúzódik, beszélj szakemberrel.
+Mi hiányzik még. Hazai norma és magyar validálás nem készült, a fordítás helyi. A négy tétel fölé mi rajzoltuk a sávokat. A felhasznált adatok csoportátlagok, jórészt egy időpontból, tehát az ok és az okozat sorrendje nyitott. Diagnózist nem jelent. Ha az elszigeteltség elhúzódik, beszélj szakemberrel.

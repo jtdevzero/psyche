@@ -14,21 +14,21 @@ updated: 2026-12-15
 
 [példa] A tükör előtt állsz, és nem a kinézetedről gondolkodsz, hanem arról, hogy a tested megint „cserbenhagyott”: fáj a nyak, nehéz a fej, és úgy érzed, kívülről nézed magad. Valaki más ilyenkor egyszerűen otthon van a bőrében, még ha fárad is. Neked viszont úgy tűnik, mintha egy ismeretlen szoba lakója lennél.
 
-[modell] A MAIA-2 testbizalom területe három állítással kérdezi, mennyire érzed otthonosnak a testedet, mennyire tartod biztonságos helynek, és mennyire bízol az érzeteiben. Minden tételt 0-tól (soha) 5-ig pontozol, az átlag szintén 0 és 5 közé esik.
+[modell] A MAIA-2 testbizalom területe három állítással kérdezi, mennyire érzed otthonosnak a testedet, mennyire tartod biztonságos helynek, és mennyire bízol az érzeteiben. Mindegyik tételre 0 („soha”) és 5 („mindig”) között felelsz, így az átlag is ebbe a sávba kerül.
 
-[magyarázat] A bizalom nem azt jelenti, hogy minden érzet kellemes. Azt jelenti, hogy a test alapvetően szövetségesed, nem ellenséged, még ha időnként nehéz is. A MAIA-2 nyolc területe közül ez inkább a testhez való viszonyról szól, nem figyelmi képességről.
+[magyarázat] A bizalom nem a kellemes érzetek garanciája. Azt jelenti, hogy a test alapvetően szövetségesed, nem ellenséged, még ha időnként nehéz is. A MAIA-2 nyolc területe közül ez inkább a testhez való viszonyról szól, nem figyelmi képességről.
 
-[kérdés] Mikor éreztél utoljára „otthonosságot” a testedben, és mi volt akkor másképp?
+[kérdés] Mikor éreztél utoljára „otthonosságot” a testedben, és mi állt ennek a hátterében?
 
 ## Mit mér a skála, és mit nem {d}
 
-Az interocepció a test belső jelzéseinek (szívverés, légzés, éhség, feszültség, fájdalom) érzékelése és értelmezése; az interoceptív tudatosság ennek a tudatosan elérhető, kérdőívvel mérhető része (Mehling és mtsai, 2018). A MAIA-2 ezt 8 területen méri, 37 tétellel: például a jelzések észrevétele, a figyelem irányítása, az érzelmi tudatosság, az önszabályozás, a testhallgatás és a testbizalom. Itt ezek közül csak a testbizalom három tétele szerepel, a többi terület külön fejezetben szerepel (lásd az összefüggő fejezeteket).
+Az interocepció a test belső jelzéseinek (szívverés, légzés, éhség, feszültség, fájdalom) érzékelése és értelmezése; az interoceptív tudatosság ennek a tudatosan elérhető, kérdőívvel mérhető része (Mehling és mtsai, 2018). A MAIA-2 nyolc területet fed le 37 tétellel; ilyen az észrevevés, a figyelemirányítás, az érzelmi tudatosság, az önszabályozás, a test meghallgatása és a testbizalom. Itt ezek közül csak a testbizalom három tétele szerepel, a többi terület külön fejezetben szerepel (lásd az összefüggő fejezeteket).
 
 A három tétel három szintet fed: az otthonérzést, a biztonságot és az érzetekbe vetett hitet. A szerkezet nem fordított, magasabb átlag több bizalmat jelent. A terület rövid, ezért egy-egy válasz sokat mozdít az átlagon.
 
 Nem azt mutatja, miért bízol vagy nem bízol. Aki betegség, fájdalom, sérülés vagy testképi nehézség miatt van távol a testétől, ugyanúgy alacsony átlagot kaphat, mint aki régi tapasztalat miatt. Az átlag csak helyzetet jelez, okot nem.
 
-A három tétel helyi fordítás; a magyar változatnak nincs ismert validációja. Az angol szerkezetet, vagyis a nyolc területet, egy 1090 fős londoni múzeumlátogatói mintán igazolták (Mehling és mtsai, 2018; a megerősítő elemzés a minta egyik felén futott), és ez nem a magyar szövegre vonatkozik.
+A három tételt mi fordítottuk, magyar validációról nem tudunk. Az angol nyelvű, nyolcterületes szerkezetet egy 1090 fős londoni múzeumlátogatói mintán erősítették meg (Mehling és mtsai, 2018; a megerősítő elemzés a minta egyik felén futott); a magyar szövegre ez nem terjed ki.
 
 Nem diagnózis, nem mér traumát, testképzavart vagy hangulatzavart. Ha a testtől való elidegenedés nagyon fájdalmas, vagy tartós testi panasz áll mögötte, kivizsgálás és szakmai beszélgetés kell.
 
@@ -36,17 +36,17 @@ Nem diagnózis, nem mér traumát, testképzavart vagy hangulatzavart. Ha a test
 
 A bizalom egyszerre három dolog: biztonság (nem fenyeget), otthonosság (az enyém), és megbízhatóság (amit jelez, az érdemel figyelmet). Ha az egyik sérül, a többi is meginghat: ha nem érzed biztonságosnak, nem hallgatsz rá, ha nem hallgatsz rá, kevésbé ismered, ha nem ismered, még idegenebb lesz.
 
-[kutatás] Dunne és mtsai (2021) 281 alapellátási páciens adatait elemezték egyetlen időpontban. A depresszió súlyosabb fokozatai a testbizalommal fordítottan függtek össze (p < 0,001), az enyhe fokozat is (p < 0,01), és a többszörös összehasonlítás korrekciója után a testbizalom és az enyhe, valamint a közepes–súlyos depresszió kapcsolata maradt szignifikáns.
+[kutatás] Dunne és mtsai (2021) 281 alapellátási páciens adatait elemezték egyetlen időpontban. A depresszió súlyosabb fokozatai a testbizalommal fordítottan függtek össze (p < 0,001), az enyhe fokozat is (p < 0,01), és amikor a többszörös összehasonlításra javítottak, az enyhe, valamint a közepes–súlyos depresszió és a testbizalom kapcsolata szignifikáns maradt.
 
 [magyarázat] A csoportban tehát a kisebb testbizalom és a lehangoltság együtt járt. A sorrendet nem ismerjük, és egyetlen embernek sem jósol semmit.
 
-[kutatás] Schuman-Olivier és mtsai (2024) véletlen besorolású vizsgálatában (274 fő, krónikus betegséghez kapcsolódó depresszió-, szorongás- vagy stresszzavarral küzdő alapellátási páciensek) a mindfulness-képzés hatásának egy része a testhallgatás és a testbizalom együttes (összevont) mutatóján keresztül érvényesült: ez közvetítette, mennyire kezdték el a résztvevők a választott egészségi tervüket.
+[kutatás] A véletlen besorolású vizsgálatban, amelyet Schuman-Olivier és mtsai (2024) végeztek 274 alapellátási páciensen (krónikus betegséghez kapcsolódó depresszió, szorongás vagy stresszzavar), a mindfulness-képzés hatásának egy része a testhallgatás és a testbizalom összevont mutatóján át érvényesült: ez közvetítette, mennyire kezdték el a résztvevők a választott egészségi tervüket.
 
-[magyarázat] A testbizalom tehát ebben a vizsgálatban a képzés hatásának egyik közvetítője volt, a testhallgatással együtt. Ebből nem következik, hogy a bizalom nálad ugyanígy működne, és a vizsgálat nem a bizalom „helyreállásáról” szól.
+[magyarázat] A testbizalom tehát ebben a vizsgálatban a képzés hatásának egyik közvetítője volt, a testhallgatással együtt. Nálad ez nem biztos, hogy ugyanígy zajlik, és a vizsgálat a bizalom „helyreállásáról” sem szól.
 
 ## Honnan alakulhat ki {d}
 
-Azt, hogy a bizalom miért olyan nálad, amilyen, a kérdőív nem mondja meg. Az alábbi utak feltevések, nem életrajzi tények.
+Hogy nálad miért éppen ilyen a bizalom, a kérdőívből nem derül ki. Az alábbi utak feltevések, nem életrajzi tények.
 
 [modell] Az első: betegség vagy fájdalom. Ha a test sokszor „cserbenhagyott”, a bizalom érthetően csökken.
 
@@ -94,11 +94,11 @@ Betegség, orvosi vizit, tükör, fürdő, intim helyzet, sportolás vagy kimer�
 
 ## Erősségek és vakfoltok
 
-*Magas átlag erősségei:* a testi hullámzások nem rémítenek meg, és könnyen alakítasz ki gondoskodó szokásokat.
+*Magas átlag erősségei:* a testi ingadozások nem ijesztenek meg, és könnyen alakítasz ki gondoskodó szokásokat.
 
 *Magas átlag vakfoltjai:* a bizalom elfedheti a tünetet; új vagy tartós panaszt is „majd elmúlik” alapon kezelhetsz.
 
-*Alacsony átlag erősségei:* óvatos, éber vagy a testi veszélyekkel szemben.
+*Alacsony átlag erősségei:* éberen és óvatosan reagálsz a testi veszélyekre.
 
 *Alacsony átlag vakfoltjai:* a test közelségét kerülhetsz, ezzel a pihenés és az öröm is csökken.
 
@@ -108,7 +108,7 @@ Betegség, orvosi vizit, tükör, fürdő, intim helyzet, sportolás vagy kimer�
 
 **Testbizalom és test-hallgatás.** Az utóbbi cselekvés, az előbbi viszony.
 
-**Testbizalom és disszociáció.** A testtől való eltávolodás disszociációra is utalhat, ezt a kérdőív nem méri.
+**Testbizalom és disszociáció.** A testtől való eltávolodás disszociációra is utalhat, erre a kérdőív nem kérdez rá.
 
 **Testbizalom és aggódás.** Aki aggódik az érzetektől, a „nem-aggódás” területen tér el.
 
@@ -116,7 +116,7 @@ Betegség, orvosi vizit, tükör, fürdő, intim helyzet, sportolás vagy kimer�
 
 [modell] Krónikus betegségnél, tartós fájdalomnál vagy testképi nehézségnél az alacsony átlag gyakran érthető következmény: a test valóban nehézséget okoz, vagy fájdalmat jelez. Ilyenkor ne azt kérdezd, miért nem bízol a testedben, hanem azt, mely helyzetekben és mely testrészeknél érzed még biztonságban magad. A számot ne hasonlítsd mások átlagához. Ha a fájdalom vagy a testkép gyötör, szakember (orvos, fájdalomgondozás, klinikai szakpszichológus) segíthet, és az a gyakorlat is, hogy kisebb lépésekben, saját tempódban közelítesz.
 
-Az értelmezés alapja a három válasz átlaga. A 2,5 és 3,5 közötti sávot saját döntéssel jelöltük ki, külső mérce nélkül.
+Az értelmezés alapja a három válasz átlaga. A 2,5 és 3,5 közötti középsáv saját döntésünk, külső mérce nem támasztja alá.
 
 **Alacsonyabb átlag.** A testedet ritkán érzed otthonosnak vagy biztonságosnak. Ez átmeneti is lehet, nem végleges.
 
@@ -170,15 +170,15 @@ Judit nem érzi magát biztonságban a testében, főleg ha figyelik.
 
 Ha a testre figyelés félelmet vagy elárasztó emlékeket hoz, szakíts meg, és keress szakmai kísérőt.
 
-A gyakorlatok sorrendje: kezdd az 1. és a 2. gyakorlattal, és a 3. (érintés) előtt állapítsd meg, hogy az 1. gyakorlatban találtál-e legalább egy semleges vagy kellemes pontot. Ha korábbi nehéz tapasztalat miatt a testérzetek elárasztóak, a testi figyelem előtt érdemes földelned: nyomd a talpad a padlóhoz, nevezz meg három tárgyat a szobában, figyeld a légzésed hosszát változtatás nélkül. Ha ez sem segít, hagyd abba, és kérj szakmai kísérőt.
+A gyakorlatok sorrendje: kezdd az 1. és a 2. gyakorlattal, és a 3. (érintés) előtt állapítsd meg, hogy az 1. gyakorlatban találtál-e legalább egy semleges vagy kellemes pontot. Ha korábbi nehéz tapasztalat miatt a testérzetek elárasztóak, a testi figyelem előtt érdemes földelned: told a talpad a padlónak, mondj ki három tárgyat a környezetedből, kövesd a légzésed ritmusát, anélkül hogy változtatnál rajta. Ha ez sem segít, állj le, és kérj szakmai kísérőt.
 
 ### 1. Biztonságos pont
 
-*Cél:* a testben legalább egy biztonságos pont megtalálása. *Idő:* három hét.
+*Cél:* legalább egy biztonságos pont megtalálása a testedben. *Idő:* három héten át.
 
 Keress egy részt (kéz, láb), ahol az érzet semleges vagy kellemes, és tartsd ott a figyelmed egy percig.
 
-*Vigyázz:* ha nincs, nézz körül a szobában.
+*Vigyázz:* ha nem találsz ilyet, fordítsd a figyelmed a környezetre.
 
 ### 2. Köszönő mondat
 
@@ -200,16 +200,16 @@ Fektesd a tenyered a mellkasodra vagy a karodra egy percig.
 
 *Cél:* a bizalom kis helyzeteinek gyűjtése. *Idő:* három hét.
 
-Írd fel naponta, mikor érezted a testedet segítőnek.
+Naponta jegyezd fel, mikor tapasztaltad a testedet támogatónak.
 
 *Vigyázz:* ne várj nagy változást.
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a testtől való elidegenedés tartós, ha a testi érzetek rettegést keltenek, vagy ha lehangoltság és reménytelenség társul hozzá, érdemes pszichológushoz vagy pszichoterapeutához fordulni. Tartós testi tünetnél először orvost keress. Ha önsértés gondolata jár a fejedben, a 116-123 hívható, azonnali veszélyben a 112.
+Ha a testtől való elidegenedés tartós, ha a testi érzetek rettegést keltenek, vagy ha lehangoltság és reménytelenség társul hozzá, érdemes pszichológushoz vagy pszichoterapeutához fordulni. Tartós testi tünetnél először orvost keress. Ha önsértésre gondolsz, hívd a 116-123-at; ha azonnali veszélyben vagy, a 112-t.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Alapok: a testbizalom és a depresszió súlyossága (Dunne 2021, 281 fő), a testhallgatás és testbizalom szerepe a cselekvésindításban (Schuman-Olivier 2024, 274 fő), a belső tudatosság tanítása (Price és Hooven, 2018), a terület áttekintése (Khalsa 2018) és a MAIA/MAIA-2 kidolgozása (Mehling 2012, 2018).
+[kutatás] Források: Dunne 2021 (281 fő) a testbizalomról és a depresszió súlyosságáról; Schuman-Olivier 2024 (274 fő) a testhallgatás és testbizalom szerepéről a cselekvés elindításában; Price és Hooven 2018 a belső tudatosság tanításáról; Khalsa 2018 a terület áttekintéséről; Mehling 2012 és 2018 a MAIA/MAIA-2 kidolgozásáról.
 
-Korlátok: három tétel, nem validált fordítás, saját sávhatárok. Az eredmény nem diagnózis, és nem következtethetsz belőle múltbeli eseményre. Tartós testi tünetnél orvos kell. Nehéz pillanatban a 116-123 hívható; közvetlen veszélynél 112.
+Korlátok: mindössze három tétel, validálatlan fordítás, saját sávhatárok. Diagnózist nem ad, múltbeli eseményre pedig nem következtethetsz belőle. Tartós testi tünetnél orvos kell. Nehéz pillanatban a 116-123 segít, közvetlen veszélynél a 112.

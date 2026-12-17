@@ -22,7 +22,7 @@ A pontszám csupán azt jelzi, mennyire ismerős neked ez az élmény. Azt nem m
 
 ## Mit mér a skála, és mit nem {d}
 
-A tíz tétel azt vizsgálja, mennyire érzed magad a többiektől különbözőnek, kívülállónak, elszigeteltnek a közösségekben („Nem illek sehova.”, „Mindig csoporton kívülinek érzem magam.”, „Senki sem ért meg igazán.”). A hatfokú válaszok (1 = egyáltalán nem jellemző, 6 = tökéletesen jellemző) átlaga adja az eredményt. A pontszám mellett az alkalmazás kiegészítő mutatóként azt is megadja, hány tételre válaszoltál 5-össel vagy 6-ossal, és ez a tételek hányad része. Ez a szám és az arány leíró jelzés arról, mennyi tételnél érzed erősen jellemzőnek az állítást; nem határérték, nem sáv és nem diagnosztikai jel. A tizedik tétel („Ha holnap eltűnnék, senki sem venné észre.”) a hovatartozás hiányának fájdalmasabb oldalát érinti; ha ez rád erősen igaz, vesd össze a fejezet végi segítségkérési résszel. Az elmélet Young sématerápiájából jön; a magyar tételek a mi fordításunk, soronkénti egyeztetés az eredetivel nem történt.
+A tíz tétel azt vizsgálja, mennyire érzed magad a többiektől különbözőnek, kívülállónak, elszigeteltnek a közösségekben („Nem illek sehova.”, „Mindig csoporton kívülinek érzem magam.”, „Senki sem ért meg igazán.”). Az eredmény a hatfokú válaszok (1 = egyáltalán nem jellemző, 6 = tökéletesen jellemző) átlaga. Az alkalmazás kiegészítésként azt is kiírja, hogy a tíz tételből hányat jelöltél 5-ösre vagy 6-osra, és ez mekkora hányad. A darabszám és az arány leíró jelzés arról, mennyi tételnél érzed erősen jellemzőnek az állítást; nem határérték, nem sáv és nem diagnosztikai jel. A tizedik tétel („Ha holnap eltűnnék, senki sem venné észre.”) a hovatartozás hiányának fájdalmasabb oldalát érinti; ha ez rád erősen igaz, vesd össze a fejezet végi segítségkérési résszel. Az elmélet Young sématerápiájából jön; a magyar tételek a mi fordításunk, soronkénti egyeztetés az eredetivel nem történt.
 
 [kutatás] Saggino és mtsai (2018) olasz mintán, 148 klinikai és 918 nem klinikai résztvevővel vizsgálták a hosszú YSQ-L3-at (az összes séma együtt, nem csak ezt a skálát). A szerzők szerint a belső megbízhatóság (Cronbach-alfa) minden sémánál érdemi értéket mutatott, a kérdőív elkülönítette a klinikai és a nem klinikai csoportot, a vizsgált faktormodellek azonban nem tűntek igazán megfelelőnek, bár a hierarchikus modell bizonyult a legjobbnak. Tehát az egész elméleti felépítés nem igazolódott maradéktalanul. Magyar vizsgálatról nem tudunk.
 
@@ -34,9 +34,9 @@ Társas helyzetben a séma egyfajta radarként viselkedik: azt keresi, mi külö
 
 [példa] Egy új csapatba kerülsz. Hallod, hogy mindenki ismeri a közös viccet, a közös nyaralást, a közös kollégát. Azt gondolod: „Én ide soha nem fogok beilleszkedni.” Hátrébb ülsz, kevesebbet szólsz, és az ebédnél egy kicsit korábban felállsz. A többiek ebből úgy látják, hogy zárkózott vagy, és ritkábban hívnak. Te ebből azt szűröd le, hogy végig igazad volt.
 
-[kutatás] A magányról szóló kutatások áttekintése szerint a magányos emberek fokozottan figyelnek a társas fenyegetésre, ellenséges szándékot tulajdonítanak, elutasítást várnak, önmagukat és másokat negatívabban ítélik meg, és alacsonyabb önhatékonyságot éreznek. A torzítás a szerzők szerint a társas helyzetekre jellemző. Egy másik áttekintés szerint a magány növeli a fenyegetésérzékenységet és a sebezhetőség érzését, miközben a kapcsolódás vágyát is erősíti.
+[kutatás] A magányról szóló kutatások áttekintése szerint a magányos emberek fokozottan figyelnek a társas fenyegetésre, ellenséges szándékot tulajdonítanak, elutasítást várnak, önmagukat és másokat negatívabban ítélik meg, és alacsonyabb önhatékonyságot éreznek. A szerzők szerint ez a torzítás főként társas helyzetekben jelentkezik. Egy másik áttekintés szerint a magány növeli a fenyegetésérzékenységet és a sebezhetőség érzését, miközben a kapcsolódás vágyát is erősíti.
 
-[magyarázat] Elképzelhető, hogy a magány önmagát táplálja: a fenyegetés felé forduló figyelem megnehezíti a közeledést, a közeledés elmaradása pedig megerősíti az érzést. A séma és a magány nem azonos, de a mechanizmus rokon lehet.
+[magyarázat] Elképzelhető, hogy a magány önmagát táplálja: a fenyegetés felé forduló figyelem megnehezíti a közeledést, a közeledés elmaradása pedig megerősíti az érzést. A séma és a magány különbözik egymástól, de a működésük hasonlíthat.
 
 Két helyen lehet beavatkozni: amikor meghallod a belső mondatot („nem illek ide”), és amikor a kivonulás helyett egy picike közeledést választasz.
 
@@ -48,7 +48,7 @@ A kívülállás mögötti okokról a kérdőív nem árul el semmit; a lenti le
 
 [kutatás] Felnőtt mintákat összegző, 33 vizsgálatot felölelő áttekintés az ártalmas gyerekkori élményeket és a korai maladaptív sémákat összefüggésben találta. Serdülő mintákon az érzelmi elhanyagolás emléke és a társas izoláció skála közepes-gyenge összefüggést mutatott (r = 0,23). Ezek keresztmetszeti, csoportszintű adatok, és nem mutatnak egyéni utat.
 
-[magyarázat] Az utak keveredhetnek. Egy érzékeny, introvertált gyerek maga is visszahúzódhat, és ezt kívülállásnak élheti meg. Egy migráns vagy kisebbségi család gyerekére a környezet valóban másként nézhet. Felnőttként is kialakulhat a minta: egy költözés, betegség vagy munkahelyváltás elvághatja a meglévő kapcsolatokat, és ha új hálót nem sikerül kiépíteni, az érzés megszilárdulhat. Az is lehet, hogy a környezeted valóban kevés kapcsolódási lehetőséget kínál.
+[magyarázat] Az utak keveredhetnek. Egy érzékeny, introvertált gyerek maga is visszahúzódhat, és ezt kívülállásnak élheti meg. Egy migráns vagy kisebbségi család gyerekére a környezet valóban másként nézhet. Felnőttként is kialakulhat a minta: egy költözés, betegség vagy munkahelyváltás elvághatja a meglévő kapcsolatokat, és ha új hálót nem sikerül kiépíteni, az érzés megszilárdulhat. Az sem kizárt, hogy a környezeted valóban kevés alkalmat ad a kapcsolódásra.
 
 [kutatás] Hétszáz körüli serdülő bevonásával készült keresztmetszeti felmérésben az elutasítás- és leszakadás-típusú sémák (ezek közé tartozik az izoláció is) egyaránt együtt jártak a befelé és a kifelé irányuló viselkedési problémákkal; a megküzdési válaszok közvetítő szerepet játszottak.
 
@@ -74,7 +74,7 @@ A kívülállás testi élményei finomabbak, mint a szégyené vagy a félelem�
 
 [kutatás] Eisenberger áttekintése szerint a társas fájdalom és a testi fájdalom idegtudományi kutatások alapján részben azonos agyi reprezentációkat érinthet, ezért érthető, hogy a kirekesztettség testi élményként is megjelenhet.
 
-[magyarázat] A testi jelzés abban segíthet, hogy korán észrevedd: itt most visszahúznám magam. Ilyenkor megkérdezheted magadtól, mit szeretnél valójában.
+[magyarázat] A testi jelzésre azért érdemes figyelni, mert korán megmutatja: most vissza akarok húzódni. Ilyenkor megkérdezheted magadtól, mit szeretnél valójában.
 
 Érdemes arra is figyelni, hogyan beszélsz magadról a csoportokról. Ha gyakran használod a „ők” és „én” megkülönböztetést („ők mind ismerik egymást, én meg nem”), azzal a séma már a mondat szerkezetébe beépül. Próbáld meg „mi”-re cserélni ott, ahol ez tényleg igaz: ugyanabban a teremben ülünk, ugyanazt a témát hallgatjuk. Ez nem hazugság, hanem a közös pontok tudatos észrevétele, amelyet a séma automatikusan kiszűr.
 
@@ -118,7 +118,7 @@ A három védekezés ugyanúgy szűkíti az ellenkező tapasztalat esélyét. Ha
 
 **Munka és tanulás.** Az otthoni munka, a nagy cégek vagy a kisebbségi helyzet erősíthetik az izolációt. Sokan a szakmai közösségekben, nem a közvetlen kollégák között találják meg a hovatartozást.
 
-**Közösség és identitás.** Egy kisebbségi, bevándorló, LMBTQ+, krónikus beteg vagy fogyatékossággal élő ember élete tele lehet olyan helyzetekkel, ahol a kívülállás valós. Ilyenkor a séma és a valóság összefonódik, és nem a séma „kikapcsolása” a cél, hanem a támogató közösségek megtalálása.
+**Közösség és identitás.** Egy kisebbségi, bevándorló, LMBTQ+, krónikus beteg vagy fogyatékossággal élő ember élete tele lehet olyan helyzetekkel, ahol a kívülállás valós. Ilyenkor a séma és a valóság összeszövődik, ezért nem a séma „kikapcsolása” a cél, hanem a támogató közösségek megtalálása.
 
 [kutatás] Schmitt és mtsai metaanalízise (328 hatásméret, N = 144 246) szerint az észlelt diszkrimináció és a lelki jóllét között negatív összefüggés van (r = −0,23), és ez a hátrányos helyzetű csoportokban erősebb volt (r = −0,24), mint az előnyös helyzetűekben (r = −0,10); a hosszmetszeti vizsgálatokban is kimutatható maradt (r = −0,15). Meyer (2003) a kisebbségi stressz fogalmával a stigma, az előítélet és a diszkrimináció hatását írta le a leszbikus, meleg és biszexuális emberek lelki egészségére; a keret más kisebbségekre is gyakran szóba kerül, de ez a közlemény róluk nem szól.
 
@@ -150,13 +150,13 @@ Ha a kapcsolódási lehetőségek valóban szűkösek, a kis, ismétlődő helyz
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Hat fokozatú tételekből átlag készül. Ennek 2,7 alatti szakaszát hívjuk alacsonynak, 4,3 fölöttit magasnak; ezek a határok az alkalmazás saját beosztásai. Az 5–6-os válaszok száma és aránya csak kiegészítő jelzés, nem határérték.
+Hat fokozatú tételekből átlag készül. Ennek 2,7 alatti szakaszát hívjuk alacsonynak, 4,3 fölöttit magasnak; ezek a határok az alkalmazás saját beosztásai. Az 5-ös és 6-os válaszok darabszáma és hányada kiegészítő jelzés, határértéknek nem tekinthető.
 
 **Alacsony.** Általában érzed, hogy van helyed, és hasonlítasz másokra. Egy-egy társaságban persze kívülállónak érezheted magad, ez nem gond.
 
 **Közepes.** Bizonyos közösségekben otthon érzed magad, másokban idegennek. Érdemes megnézni, mi a különbség: a csoport mérete, a téma, a hierarchia vagy valaki személye.
 
-**Magas.** A kívülállás érzése gyakran kísér, és hat arra, hová mész, kit hívsz fel, mennyire nyílsz meg. Nem hiba és nem betegség, inkább olyasmi, amiről érdemes bizalmas emberrel vagy szakemberrel beszélni. Ha emellett az az érzés is megjelenik, hogy senki nem venné észre, ha eltűnnél, vagy teher vagy másoknak, ne maradj egyedül ezzel: lásd a „Mikor érdemes segítséget kérni?” részt. A kérdőív a pillanatnyi állapotot rögzíti, egy költözés, szakítás, betegség vagy munkahelyváltás ideiglenesen feljebb viheti.
+**Magas.** A kívülállás érzése gyakran kísér, és hat arra, hová mész, kit hívsz fel, mennyire nyílsz meg. Nem hiba és nem betegség, inkább olyasmi, amiről jó beszélni valakivel, akiben megbízol, vagy egy szakemberrel. Ha emellett az az érzés is megjelenik, hogy senki nem venné észre, ha eltűnnél, vagy teher vagy másoknak, ne maradj egyedül ezzel: erről a „Mikor érdemes segítséget kérni?” szakaszban olvashatsz. A kérdőív csak a pillanatnyi állapotot rögzíti, egy költözés, szakítás, betegség vagy munkahelyváltás ideiglenesen feljebb viheti.
 
 ## Esetek
 
@@ -202,7 +202,7 @@ Mit érdemes megfigyelni? A különbség nem tűnt el, de másképp lett jelent�
 
 Gyula felesége három éve meghalt. A barátai közül sokan a feleségén keresztül kötődtek hozzá, és ők lassan eltűntek. Gyula azt mondja, hogy „most már mindenki túlmegy rajta”. Sokat van egyedül, kevés kedve van elmenni bárhova. Azt mondja, a gyerekei sem értik, mit érez.
 
-[példa] Gyula helyzetében a valós veszteség és a séma összefonódik. A társas háló valóban megcsappant, és ez nem pusztán belső mintázat. Ugyanakkor a „senki sem érti” gondolat megerősíti a visszahúzódást.
+[példa] Gyula helyzetében a valós veszteség és a séma egybefolyik. A társas háló valóban megcsappant, és ez nem pusztán belső mintázat. Ugyanakkor a „senki sem érti” gondolat megerősíti a visszahúzódást.
 
 A lánya megkérdezi:
 
@@ -218,7 +218,7 @@ Mit érdemes megfigyelni? A „hasonló” emberek közössége néha könnyebb 
 
 [kérdés] Kik azok, akik valószínűleg értenék, min mész keresztül?
 
-**Mit mutat a három történet együtt?** Dávid kerüli a társaságot, Panna túlalkalmazkodik, Gyula a veszteség után húzódott be. Mindegyiküknél volt valós alapja a kívülállásnak: költözés, más háttér, gyász. Egyikük sem tömegben kezdett újra, hanem egyetlen emberrel, egyetlen mondattal vagy egy kis körben. A séma az ilyen apró, sikeres kapcsolódásokon gyengül.
+**Mi a közös a három történetben?** Dávid kerüli a társaságot, Panna túlalkalmazkodik, Gyula a veszteség után húzódott be. Mindegyiküknél volt valós alapja a kívülállásnak: költözés, más háttér, gyász. Egyikük sem tömegben kezdett újra, hanem egyetlen emberrel, egyetlen mondattal vagy egy kis körben. A séma az ilyen apró, sikeres kapcsolódásokon gyengül.
 
 ## Kommunikációs példák
 
@@ -228,7 +228,7 @@ Mondatötletek a kapcsolódáshoz: hasznosítsd, ami hozzád illik, a többit ha
 - Ehelyett: „Úgysem jönnének.” Próbáld így: „Szombaton főzök, van kedvetek benézni?”
 - Ehelyett: lemondás előre. Próbáld így: „Jövök, de egy órát maradok.”
 - Ehelyett: a másság elrejtése. Próbáld így: „Nálunk ez másképp szokott lenni, nálatok hogy van?”
-- Ehelyett: „Úgysem értenéd.” Próbáld így: „Ezt nehéz elmondanom, de szeretném, ha tudnád.”
+- Ehelyett: „Úgysem értenéd meg.” Próbáld így: „Ezt nem könnyű kimondani, de fontos, hogy tudj róla.”
 
 ## Gyakorlatok
 
@@ -252,9 +252,9 @@ Rajzolj egy térképet a közösségeidről: család, munka, barátok, hobbi, on
 
 ### 3. Egy ember, egy lépés
 
-*Cél:* kicsi, kockázatmentes kapcsolódás. *Időtartam:* egy hét.
+*Cél:* kicsi, kockázatmentes kapcsolódás. *Időtartam:* egy hét alatt.
 
-Válassz egy embert, akivel kicsit már kapcsolatban vagy. Küldj neki egy rövid üzenetet vagy hívd meg egy kávéra. Figyeld meg, mit érzel előtte, közben és utána.
+Szemelj ki valakit, akivel már van némi kapcsolatod. Küldj neki egy rövid üzenetet vagy hívd meg egy kávéra. Figyeld meg, mit érzel előtte, közben és utána.
 
 *Biztonsági megjegyzés:* ne várj tökéletes eredményt. Egy elutasítás nem ítélet, de ha fájt, beszélj róla valakivel.
 
@@ -274,14 +274,14 @@ A társas izoláció mérséklésében ritkán a nagy gesztusok segítenek. Hat�
 
 ## Mikor érdemes segítséget kérni?
 
-A kívülállás érzése önmagában nem baj, és sokszor társas helyzetekkel, gyásszal vagy költözéssel együtt múlik. Szakember (háziorvos, pszichológus, pszichoterapeuta) segítsége akkor kell, ha hetek óta tartó levertség, örömtelenség, alvás- vagy étvágyváltozás kíséri, ha a mindennapjaidat (munka, tanulás) akadályozza, vagy ha a visszahúzódás egyre teljesebb. Különösen fontos szólni valakinek, ha az az érzés, hogy másoknak teher vagy, és hogy senki nem venné észre, ha eltűnnél, reménytelenséggel, vagy azzal a gondolattal párosul, hogy nem akarsz élni, esetleg bántanád magad. Ilyenkor még ma beszélj valakivel, akiben bízol.
+A kívülállás érzése önmagában nem baj, és sokszor társas helyzetekkel, gyásszal vagy költözéssel együtt múlik. Szakember (háziorvos, pszichológus, pszichoterapeuta) segítsége akkor kell, ha hetek óta tartó levertség, örömtelenség, alvás- vagy étvágyváltozás kíséri, ha a mindennapjaidat (munka, tanulás) akadályozza, vagy ha a visszahúzódás egyre teljesebb. Különösen fontos szólni valakinek, ha az az érzés, hogy másoknak teher vagy, és hogy senki nem venné észre, ha eltűnnél, reménytelenséggel, vagy azzal a gondolattal párosul, hogy nem akarsz élni, esetleg bántanád magad. Ilyenkor még ma keress meg egy bizalmas embert, és mondd el neki.
 
-A Lelki Elsősegély Telefonszolgálat a 116-123-as számon éjjel-nappal elérhető és ingyenes. Közvetlen veszélyben hívd a 112-t. Ne maradj egyedül akkor sem, ha a segítségkérés kínosnak tűnik: a kívülállás érzése éppen a kimondással kezdhet oldódni.
+Ingyenes segítség a Lelki Elsősegély Telefonszolgálat (116-123), amely a nap minden órájában hívható. Ha közvetlen veszély van, tárcsázd a 112-t. Ne maradj egyedül akkor sem, ha a segítségkérés kínosnak tűnik: a kívülállás érzése éppen a kimondással kezdhet oldódni.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet kutatási állításai a hivatkozott áttekintésekre és vizsgálatokra támaszkodnak: a magányos emberek társas információfeldolgozására (Spithoven és mtsai), a magány következményeire és mechanizmusaira (Hawkley és Cacioppo), a társas elszigeteltség és a magány egészségi következményeire (Leigh-Hunt és mtsai: 40 szisztematikus áttekintés, főként megfigyeléses vizsgálatok), a magány csökkentését célzó beavatkozásokra (Masi és mtsai), a társas fájdalom idegtudományi hátterére (Eisenberger), valamint a sémák és a gyerekkori élmények kapcsolatára.
+[kutatás] Ami itt kutatásként szerepel, az a hivatkozott áttekintésekből és vizsgálatokból ered: a magányos emberek társas információfeldolgozására (Spithoven és mtsai), a magány következményeire és mechanizmusaira (Hawkley és Cacioppo), a társas elszigeteltség és a magány egészségi következményeire (Leigh-Hunt és mtsai: 40 szisztematikus áttekintés, főként megfigyeléses vizsgálatok), a magány csökkentését célzó beavatkozásokra (Masi és mtsai), a társas fájdalom idegtudományi hátterére (Eisenberger), valamint a sémák és a gyerekkori élmények kapcsolatára.
 
 [kutatás] Leigh-Hunt és munkatársai szerint a társas elszigeteltség és a magány a teljes halálozás növekedésével függ össze, a társas elszigeteltség pedig a szív- és érrendszeri betegségekkel is, a mentális egészségi következmények kapcsolata is következetes, de az ok-okozati irányra az adatok korlátozottan alkalmasak. A sématerápia személyiségzavarokban mért átlagos hatása kis–közepes volt (g = 0,359). Ezek az eredmények nem a társas izoláció sémájáról, hanem tágabb kérdésekről szólnak, és nem bizonyítják, hogy egy gyakorlat vagy fejezet ugyanezt a hatást hozza.
 
-Mit nem tud ez a fejezet? A magyar tételek saját fordítások, soronként nem egyeztettük őket, szakmai lektor nem nézte át. A sávhatárok szerkesztői megállapodások. A hivatkozott kutatások többnyire keresztmetszetiek és önbeszámolóra épülnek. Diagnózist nem ad, segítséget nem pótol. Segítségkérésről a „Mikor érdemes segítséget kérni?” rész szól.
+Mi marad ki ebből a fejezetből? A magyar tételeket mi fordítottuk, soronként nem vetettük őket egybe az eredetivel, és szakmai lektor sem olvasta át. A sávhatárok szerkesztői megállapodás eredményei. A hivatkozott kutatások többnyire keresztmetszetiek és önbeszámolóra épülnek. Diagnózist nem ad, segítséget nem pótol. A segítségkérésről a „Mikor érdemes segítséget kérni?” rész ír.

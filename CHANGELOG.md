@@ -7,6 +7,7 @@ A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnapló
 - Beolvasztva egy kiadásba: 10.63 (DES-II krízisblokk), 10.64 (jelszó NFC), 10.65 (14 napos útvonal, menü), 10.66 (h1, radar, érintési célpontok), 10.67 (terapeutamód rev), 10.69 (gyors kitöltés mobilon), 10.70 (e-mailes küldés), 10.71 (kötődés fordított pontozás, pontozási revízió 2), a mentési hibák javítása (P1, P2) és a 30 lektori csomag (10.68).
 - **Visszafelé nem kompatibilis irány:** a 10.65-ös `route-YYYY-MM-DD` napló-kulcsot és a 2-es pontozási revíziójú kötődés-mérést a korábbi kiadások elutasítják (az új kiadás a régi mentéseket olvassa).
 - A számozás a külön ágakon elkészült 10.63–10.71-es bejegyzéseket követi; a VERSION az integrációs kiadásé.
+- **Teljesítménykeret:** az `ysq` fejezetcsomag a lektori bővítések miatt 525 KB-ról 590 KB-ra nőtt (188 KB gzip); a „fejezet többlete” keret (`tests/browser-perf-test.mjs`) 700 KB-ról 800 KB-ra, az önálló `PSYCHE.html` kerete (`tests/perf-budget-test.mjs`) 7400 KB-ról 7600 KB-ra emelve (a mért méret 7437 KB). Az indulási keretek változatlanok.
 - A fordítások (en/de) a módosított magyar fejezetekhez gépi úton igazodnak, részben elavultak; szakmai és anyanyelvi átnézés nincs.
 
 ## 10.63 – DES-II krízisblokk (2026-12-16)

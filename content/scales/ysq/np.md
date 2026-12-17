@@ -26,7 +26,7 @@ A pontszám azt mutatja, mennyire hangolódik rá a gondolkodásod a negatívra.
 
 A 11 tétel témái: a jó időszak átmenetinek látása, a jó után várt rossz, az „elővigyázatosság nem elég” érzése, a pénzügyi és a döntési aggodalom (katasztrófa-gondolkodás), a kis döntéseken való rágódás, a védekező várakozás („ha eleve nem remélek, nem csalódom”), a negatív oldalra figyelés, a pesszimizmus önleírása, a környezet visszajelzése („aggodalmaskodónak tartanak”) és mások lelkesedésének lehűtése. Az 1–6-os válaszok átlaga az eredmény.
 
-Az átlag mellett kiegészítő mutató az is, hány tételnél jelöltél 5-öt vagy 6-ot (az eredményoldalon „x / 11 tétel erősen jellemző”-ként látod). Ez nem határérték és nem diagnózis, nem validált: csak azt mutatja meg, hány állítás áll közel hozzád a leginkább, és az átlag mellett árnyalhatja a képet (például ugyanaz az átlag eredhet sok közepes vagy kevés, de erős válaszból). Young sématerápiás elmélete adja a keretet; a tételek magyar változata helyi fordítás, hazai érvényességi vizsgálatot nem találtam.
+Az átlag mellé egy második számot is kapsz: azt, hogy hány tételnél választottál 5-öst vagy 6-ost (az eredményoldalon „x / 11 tétel erősen jellemző” felirat alatt találod). Ez nem határérték és nem diagnózis, nem validált: csak azt mutatja meg, hány állítás áll közel hozzád a leginkább, és az átlag mellett árnyalhatja a képet (például ugyanaz az átlag eredhet sok közepes vagy kevés, de erős válaszból). A keretet Young sématerápiás elmélete adja; a tételek magyar változata helyi fordítás, és hazai érvényességi vizsgálatot nem találtam hozzá.
 
 Nem azt méri, hogy depressziós vagy-e. A depresszió diagnózisa klinikai vizsgálatot kíván, és a kedvetlenség, alvásváltozás, érdektelenség és más tünetek együttesét jelenti. A pontszám csak a gondolkodás és a figyelem irányát mutatja. Nem azonos az aggodalmaskodással, a szorongásos zavarokkal és a valóban nehéz élethelyzettel, bár ezekkel kapcsolódhat. Aki nehéz időszakban él, reális okokból is magasabb értéket jelölhet.
 
@@ -46,13 +46,13 @@ A pontszám változhat is: hosszabb stresszes időszak, betegség vagy vesztesé
 
 A kérdőívből nem látszik, a te borúlátó szűrőd miből nőtt ki. Több magyarázat is szóba jön, akár egyszerre, de egyikről sem mondható ki, hogy nálad így történt.
 
-[modell] Az elmélet szerint a séma olyan környezetben erősödhet, ahol a negatív gondolkodás modell volt: a szülők aggodalmaskodtak, a bajt jósolták, a jót kétkedéssel fogadták („ne örülj korán”). Máshol a gyerek hirtelen veszteséggel, betegséggel vagy bizonytalan helyzettel találkozott, és megtanulta, hogy a jó nem tart sokáig. Egy további útvonal a kritikus közeg: ahol a hibákat észrevették, a sikert természetesnek vették, ott a figyelem a hibára hangolódott. Előfordul, hogy a pesszimizmus védekezés: a rossz előre elképzelése kisebbíti a váratlan csalódás fájdalmát.
+[modell] Az elmélet értelmében a séma ott szilárdulhat meg, ahol a negatív gondolkodás volt a minta: a szülők aggodalmaskodtak, a bajt jósolták, a jót kétkedéssel fogadták („ne örülj korán”). Máshol a gyerek hirtelen veszteséggel, betegséggel vagy bizonytalan helyzettel találkozott, és megtanulta, hogy a jó nem tart sokáig. Egy további útvonal a kritikus közeg: ahol a hibákat észrevették, a sikert természetesnek vették, ott a figyelem a hibára hangolódott. Előfordul, hogy a pesszimizmus védekezés: a rossz előre elképzelése kisebbíti a váratlan csalódás fájdalmát.
 
 [modell] Az alkat is szerepet játszhat: aki érzelmileg reaktívabb, vagy hajlamosabb a negatív érzelmekre (a Big Five neuroticizmus dimenzióját lásd a bf.N fejezetben), ugyanabból a környezetből könnyebben von le borúlátó tanulságot. A jelenlegi körülmények is számítanak: tartós anyagi bizonytalanság, betegség, veszteség vagy kimerítő időszak a hangolódást átmenetileg a rossz felé tolhatja, még ha a múltad nyugodt is volt. Ezek közül egyik sem igazolt nálad, a kérdőív csak a mostani mintát mutatja.
 
-[kutatás] Hét adatbázisból összegyűjtött 24 vizsgálat (serdülők 10–18, fiatal felnőttek 19–29 évesek) alapján a sémák összesített mértéke és a depressziós tünetek között nagy korrelációt számoltak (r = 0,56; 95%-os CI: 0,49–0,63). A kapcsolat a leszakadás és elutasítás, a korlátozott önállóság és teljesítmény, illetve a másokra irányítottság területén kissé erősebbnek adódott. A kor és a nem nem módosította érdemben az eredményt.
+[kutatás] Hét adatbázisból összegyűjtött 24 vizsgálat (serdülők 10–18, fiatal felnőttek 19–29 évesek) alapján a sémák összesített mértéke és a depressziós tünetek között nagy korrelációt számoltak (r = 0,56; 95%-os CI: 0,49–0,63). Kissé erősebbnek adódott a kapcsolat a másokra irányítottság, valamint a leszakadás és elutasítás, illetve a korlátozott önállóság és teljesítmény területén. A kor és a nem nem módosította érdemben az eredményt.
 
-[kutatás] Pilkington és munkatársai (2021) 33 vizsgálatot összegző metaanalízise szerint a felnőttek sémapontszámai közepes, kisebb-nagyobb korrelációt mutattak a gyermekkori elhanyagolással és bántalmazással (például az érzelmi elhanyagolással r = 0,16 és 0,51 között), de a 33 vizsgálatból csak egy volt longitudinális.
+[kutatás] A Pilkington és munkatársai (2021) által összegzett 33 vizsgálatban a felnőttek sémapontszámai közepes, kisebb-nagyobb összefüggést jeleztek a gyermekkori elhanyagolással és bántalmazással (az érzelmi elhanyagolásnál például r = 0,16 és 0,51 között); longitudinális elrendezésű viszont mindössze egy vizsgálat volt a 33 közül.
 
 [magyarázat] A negativizmus/pesszimizmus séma a Young-féle V. tartományba (túlzott éberség és gátlás) tartozik, amely nem tartozott a Tariq-féle három kiemelt terület közé; hogy a két metaanalízis ezt a sémát külön vizsgálta-e, az absztraktokból nem derül ki, ezért ezekből közvetlenül nem lehet rá következtetni. Az eredmények általánosan azt mutatják, hogy a korai sémák, a kedvezőtlen gyermekkori tapasztalatok és a depressziós tünetek együtt járnak, de a korrelációs adat nem jelzi az irányt, és nem azt, hogy nálad ez történt.
 
@@ -72,7 +72,7 @@ Belül az a feszültség, hogy a pesszimizmus óvni akar a csalódástól, de az
 
 A rossz várakozás a testben is megjelenik: megfeszült váll és nyak, gyomorgörcs, nyugtalan éjszakák, korai ébredés a pörgő gondolatok miatt. Sokaknak úgy tűnik, mintha a testük folyton „készenlétben” állna.
 
-Ha a tünetek tartósak vagy erősek, vagy ha az alvás, étvágy és kedv tartósan romlik, érdemes orvosi és pszichológiai kivizsgálást kérni.
+Ha a tünetek tartósak vagy erősek, vagy ha az alvás, étvágy és kedv tartósan romlik, célszerű orvosi és pszichológiai kivizsgálást kérned.
 
 ## Tipikus automatikus gondolatok
 
@@ -148,9 +148,9 @@ Az eredmény a tételek átlaga egytől hatig. A 2,7-es és a 4,3-as határt mi 
 
 **Közepes.** Bizonyos területeken (pénz, egészség, kapcsolatok) a borúlátás erősebb. Érdemes megnézni, hol és milyen helyzetben.
 
-**Magas.** A borús várakozás gyakran megszabja a napod hangulatát és a döntéseidet. Nem jellemhiba és nem diagnózis; azt jelzi, hogy a figyelem egyensúlyát érdemes edzeni, ha kell, szakember mellett.
+**Magas.** A borús várakozás gyakran megszabja a napod hangulatát és a döntéseidet. Ez sem jellemhiba, sem diagnózis; arra utal, hogy a figyelem egyensúlyát érdemes gyakorolni, ha kell, szakember mellett.
 
-A sávokat érdemes az idővel is összevetni: ha két-három hónap múlva újra kitöltöd a kérdőívet, a változás többet mond, mint egyetlen szám. Egy rossz hét vagy egy terhelt időszak felfelé viheti a pontszámot anélkül, hogy a tartós beállítódásod megváltozott volna. Ezért a magasabb eredményt ne ítéletként olvasd, hanem kiindulópontként: kérdezd meg magadtól, mely helyzetekben vagy napszakokban erősödik a borúlátó szűrő, és mi segít, hogy kicsit enyhüljön.
+A sávokat érdemes az idővel is összevetni: ha két-három hónap múlva ismét kitöltöd a kérdőívet, a különbség többet árul el, mint egyetlen szám. Egy nehéz hét vagy egy terhelt időszak felfelé viheti a pontszámot anélkül, hogy a tartós beállítódásod megváltozott volna. Ezért a magasabb eredményt ne ítéletként olvasd, hanem kiindulópontként: kérdezd meg magadtól, mely helyzetekben vagy napszakokban erősödik a borúlátó szűrő, és mi segít, hogy kicsit enyhüljön.
 
 ## A figyelem átállítása
 
@@ -182,7 +182,7 @@ Nem minden aggodalom ugyanaz. A megoldható aggodalomra („lejár az útlevelem
 
 Ha a borúlátás hetek óta rányomja a bélyegét a munkádra vagy a kapcsolataidra, ha semminek sem tudsz örülni, vagy a jövőtől tartva halogatod a fontos döntéseket, keress pszichológust vagy sématerápiában jártas szakembert. Ez nem kudarc: a mintát jól ismerik, és apró lépésekben lehet rajta alakítani.
 
-A borúlátás és a reménytelenség nem ugyanaz, de közel állhat egymáshoz. Ha az az érzésed, hogy semminek sincs értelme, hogy a jövőben nincs számodra jó, vagy ha az a gondolat jelenik meg, hogy nem érdemes élni, vagy bántani akarod magad, ne várj és ne maradj egyedül: hívd a 116-123-as Lelki Elsősegély Telefonszolgálatot, közvetlen veszélyben a 112-t, és mondd el valakinek, akiben bízol, vagy keresd fel a háziorvosodat.
+A borúlátás és a reménytelenség nem ugyanaz, de közel állhat egymáshoz. Ha úgy érzed, hogy semminek sincs értelme, a jövőben nincs számodra jó, vagy felmerül benned, hogy nem érdemes élni, esetleg bántani akarod magad, ne várj, és ne maradj egyedül. Hívd éjjel-nappal a 116-123-as Lelki Elsősegély Telefonszolgálatot; ha közvetlen a veszély, a 112-t. Mondd el valakinek, akiben megbízol, vagy keresd fel a háziorvosodat.
 
 ## Hogyan beszélj a környezeteddel?
 
@@ -250,7 +250,7 @@ Az aggodalom és az öröm kimondása együtt kevésbé volt fenyegető, mint a 
 
 Edit férje két éve meghalt. A lányai szeretnék elvinni nyaralni, de Edit mindig azt mondja: „Minek, úgyis csak baj lesz.” A kertjét is elhanyagolja, mert „már úgysem érdemes”. A lánya aggódik, de nem tudja, mit mondjon. Az a kérdés is felmerül, hogy ez még gyász és borúlátás-e, vagy már tartós lehangoltság.
 
-[példa] Editnél a gyász és a séma összefonódik: a veszteség a „nem érdemes remélni” gondolatot erősíti. Ebben az esetben nem csak séma, hanem gyász is jelen van, ami szakmai figyelmet kérhet.
+[példa] Edit esetében a veszteség és a séma egymásba kapaszkodik: a gyász a „nem érdemes remélni” gondolatot erősíti. Itt nem csupán sémáról van szó, hanem gyászról is, és ez szakmai figyelmet kérhet.
 
 A háziorvosa, aki az éves kontrollon megérzi a változást, megkérdezi:
 
@@ -281,7 +281,7 @@ Nóra kijelöl magának heti három jelentkezést, és mellé egy beszélgetést
 
 [kérdés] Melyik kudarcból vontál le olyan következtetést, amit egyetlen eset még nem indokol?
 
-**Mit mutat a négy történet együtt?** Zsófinál a siker, Gergőnél a szeretet, Editnél a kedv, Nórának a reális jövőkép veszett el a negatív szűrő mögött. A fordulat mindhárom esetben egyetlen kimondott szóval vagy apró tettel kezdődött, és mellette ott állt valaki, aki nem vitatkozott a borúlátással, csak hozzátett egy másik szempontot.
+**Mit mutat a négy történet együtt?** Zsófi a sikert, Gergő a szeretetet, Edit a kedvet, Nóra a reális jövőképet veszítette el a negatív szűrő mögött. A fordulat mindhárom esetben egyetlen kimondott szóval vagy apró tettel kezdődött, és mellette ott állt valaki, aki nem vitatkozott a borúlátással, csak hozzátett egy másik szempontot.
 
 ## Kommunikációs példák
 
@@ -295,7 +295,7 @@ Néhány mondat arra, hogyan hangozhat a borúlátás szelídebben. Nem kötelez
 
 ## Gyakorlatok
 
-Ezek kis kísérletek, könnyen kipróbálhatók. Ha közben a borúlátás mély reménytelenséggé mélyül, vagy önbántó gondolat jelenik meg, ne maradj egyedül: keress embert, aki segít.
+Ezek kis kísérletek, könnyen kipróbálhatók. Ha közben a borúlátás mély reménytelenséggé mélyül, vagy önbántó gondolat bukkan fel, ne maradj vele egyedül: keress valakit, aki segíthet.
 
 ### 1. Három jó dolog
 
@@ -319,7 +319,7 @@ Jegyezd fel a jóslatod és az esélyét százalékban, később pedig azt, mi l
 
 Napi tíz percet szánj aggodalmakra, lehetőleg mindig ugyanabban az időpontban. Közben jegyezd fel őket, és nézd meg, mi tartozik megoldható problémához.
 
-*Vigyázz:* ha az aggodalom felerősödik, vagy pánikrohamot érzel, hagyd abba, és kérj segítséget.
+*Vigyázz:* ha az aggodalom felerősödik, vagy pánikrohamot érzel, szakítsd meg a gyakorlatot, és kérj segítséget.
 
 ### 4. Öröm megállítása
 
@@ -331,6 +331,6 @@ Ha valami jó történik, tarts egy perc szünetet, és vedd észre, hol és hog
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet három metaanalízisre épül: az egyik a rágódást vetette össze depressziós és bipoláris zavarban (Kovács és mtsai, 2020; 12 vizsgálat, 2071 fő), a második a sémák és a depresszió kapcsolatát nézte fiataloknál (Tariq és mtsai, 2021; 24 vizsgálat), a harmadik a sémák és a gyermekkori kedvezőtlen élmények kapcsolatát (Pilkington és mtsai, 2021; 33 vizsgálat). A sématerápiás keret (Young) forrását, a Schema Therapy Institute weboldalát nem ellenőriztük részletesen. Csoportszintű eredmények, az ok-okozati irányt nem döntik el. A rágódás nem azonos a negativizmus sémával, és a pontszám betegséget nem jelez.
+[kutatás] A fejezet három metaanalízisre épül: az egyik a rágódást vetette össze depressziós és bipoláris zavarban (Kovács és mtsai, 2020; 12 vizsgálat, 2071 fő), a második a sémák és a depresszió kapcsolatát nézte fiataloknál (Tariq és mtsai, 2021; 24 vizsgálat), a harmadik a sémák és a gyermekkori kedvezőtlen élmények kapcsolatát (Pilkington és mtsai, 2021; 33 vizsgálat). A sématerápiás keret (Young) forrását, a Schema Therapy Institute weboldalát nem ellenőriztük részletesen. Csoportszintű eredmények, amelyekből az ok-okozati irány nem olvasható ki. A rágódás nem azonos a negativizmus sémával, és a pontszám betegséget nem jelez.
 
-Amit a fejezet nem tud: szakmai lektor nem olvasta át, diagnózist nem ad, és a sávhatárok nem mérésből származnak. Ha a borúlátás hetek óta nyomaszt, az alvásod, az étvágyad vagy a munkád megsínyli, esetleg önsértő gondolat is megjelenik, beszélj háziorvossal, pszichológussal vagy valakivel, akiben bízol. A Lelki Elsősegély Telefonszolgálat 116-123 éjjel-nappal hívható; közvetlen veszélyben a 112 a szám.
+Amit a fejezet nem tud: szakmai lektor nem olvasta át, diagnózist nem ad, és a sávhatárok nem mérésből származnak. Ha a borúlátás hetek óta nyomaszt, az alvásod, az étvágyad vagy a munkád megsínyli, esetleg önsértő gondolat is megjelenik, szólj háziorvosnak, pszichológusnak vagy egy megbízható embernek. A Lelki Elsősegély Telefonszolgálatot (116-123) bármikor felhívhatod; közvetlen veszélyben a 112-es számot tárcsázd.

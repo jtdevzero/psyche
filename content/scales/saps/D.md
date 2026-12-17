@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] Sikerült az előadásod, a hallgatóság tapsol, valaki odajön és megköszöni. Te a hazaúton már csak azt hallod magadban, hogy a harmadik dián hadartál, és a zárás is lehetett volna erősebb. A dicséret valahogy nem ér el, a hibák viszont ragyognak.
 
-[modell] A diszkrepancia a perfekcionizmus azon oldala, amely nem a mérce magasságát, hanem a távolságot méri a mérce és az elért között. A rövid Almost Perfect Scale négy állítása azt kérdezi, mennyire érzed úgy, hogy a legjobb teljesítményed sem elég, mennyire vagy elégedetlen vagy csalódott. A kutatásokban ez a „perfekcionista aggodalom” oldala, és ez áll szorosabb kapcsolatban a lelki megterheléssel.
+[modell] A diszkrepancia a perfekcionizmus azon oldala, amely nem a mérce magasságát, hanem a távolságot méri a mérce és az elért között. A rövid Almost Perfect Scale négy tétele arra kérdez rá, mennyire érzed, hogy a legjobb teljesítményed sem elég, mennyire vagy elégedetlen vagy csalódott. A kutatásokban ez a „perfekcionista aggodalom” oldala, és ez áll szorosabb kapcsolatban a lelki megterheléssel.
 
 A szám a saját mércédhez viszonyított elégedetlenséget mutatja, nem a tényleges teljesítményt. A skála az érzésed hangját rögzíti, nem a tényeket.
 
@@ -22,29 +22,29 @@ A szám a saját mércédhez viszonyított elégedetlenséget mutatja, nem a té
 
 ## Mit mér a skála, és mit nem {d}
 
-A Diszkrepancia alskála négy állításból áll: a legjobb teljesítmény sem elég; szinte soha nem vagy elégedett; gyakran frusztrál, hogy nem éred el a céljaidat; egy feladat után sokszor csalódott vagy, mert tudod, hogy jobban is meg tudtad volna csinálni. Mindegyiket hétfokú skálán értékeled, az eredmény az összeg, 4 és 28 között. Fordított tétel nincs, és a magasabb érték itt a terhesebb irány.
+A Diszkrepancia alskála négy állításból áll: a legjobb teljesítmény sem elég; szinte soha nem vagy elégedett; gyakran frusztrál, hogy nem éred el a céljaidat; egy feladat után sokszor csalódott vagy, mert tudod, hogy jobban is meg tudtad volna csinálni. Hétfokú skálán felelsz mindegyikre, az eredmény az összeg, 4 és 28 között. Fordított tétel nincs, és a magasabb érték itt a terhesebb irány.
 
-Az APS-R (Slaney és mtsai) tételeiből Rice, Richardson és Tueller (2014) választotta ki azt a nyolcat, amely két mintán, 749 és 335 résztvevőn is állta a próbát. Később Rice és munkatársai (2024) egy ötös változatot javasoltak, ahol a diszkrepanciát három tétel képviseli; az absztrakt szerint ezek a tételek két amerikai mintán (1103 és 803 fő) és egy új-zélandi mintával (3921 fő) összevetve is többnyire felcserélhető mutatói voltak a perfekcionista aggodalomnak. Az itteni változat saját fordítás, és a magyar validációját nem találtam.
+Az APS-R (Slaney és mtsai) tételeiből Rice, Richardson és Tueller (2014) választotta ki azt a nyolcat, amely két mintán, 749 és 335 résztvevőn is állta a próbát. Később Rice és munkatársai (2024) egy ötös változatot javasoltak, ahol a diszkrepanciát három tétel képviseli; az absztrakt szerint ezek a tételek két amerikai mintán (1103 és 803 fő) és egy új-zélandi mintával (3921 fő) összevetve is többnyire felcserélhető mutatói voltak a perfekcionista aggodalomnak. Az itteni változat saját fordítás; magyar validációt nem találtam hozzá.
 
-A szám nem dönti el, hogy ésszerű-e a mércéd, vagy hogy valóban elmarad-e a teljesítményed, és hangulati vagy szorongásos nehézségről sem szól. Eszköz a szembenézéshez, nem kórjelző.
+A pontszám azt sem dönti el, hogy ésszerű-e a mércéd, vagy hogy valóban elmarad-e a teljesítményed, és hangulati vagy szorongásos nehézségről sem szól. Eszköz a szembenézéshez, nem kórjelző.
 
-A profilokban a 16 pontos vonal (és a magas mérce 20 pontos vonala) csak a felület saját eligazodási pontja, nem szerepel kutatásban küszöbként. A felület a magas mérce (saps.S) és a diszkrepancia együtteséből négy profilt rajzol: magas mérce és magas diszkrepancia, magas mérce és alacsony diszkrepancia, alacsony mérce és magas diszkrepancia, illetve egyik sem magas. A profilok nevei (például „Megterhelő perfekcionizmus”) az oldal saját címkéi, nem publikált kategóriák. A diszkrepancia magas értéke mérce nélkül is előfordulhat; ilyenkor az elégedetlenség forrása inkább az önértékelés lehet, nem az elvárás.
+A profilokban a 16 pontos vonal (és a magas mérce 20 pontos vonala) csak a felület saját eligazodási pontja, nem szerepel kutatásban küszöbként. A felület a magas mérce (saps.S) és a diszkrepancia együtteséből négy profilt rajzol: magas mérce és magas diszkrepancia, magas mérce és alacsony diszkrepancia, alacsony mérce és magas diszkrepancia, illetve egyik sem magas. A profilok nevei (például „Megterhelő perfekcionizmus”) az oldal saját címkéi, nem publikált kategóriák. A diszkrepancia magas értéke mérce nélkül is előfordulhat; ilyenkor az elégedetlenség oka inkább az önértékelésben kereshető, nem az elvárásokban.
 
 ## Hogyan működik {d}
 
 A diszkrepancia egy összehasonlítás eredménye: az elvárásod és a megvalósult közti különbség. Ha a mérce magas és a haladás nem ér fel hozzá, a frusztráció természetes. A probléma ott kezdődik, ha a mérce olyan szinten van, ahol a haladás sem „számít”, vagy ha az összehasonlítás kizárólag a hiányokra figyel.
 
-[kutatás] Callaghan és munkatársai (2024) 416 vizsgálatot összegző metaanalízisében, 113 118 felnőtt adatával, a perfekcionista aggodalom közepes erősségű összefüggést mutatott a szorongással, az OCD-vel és a depressziós tünetekkel (pooled r = 0,38–0,43), a törekvés pedig kisebbet (r = 0,10–0,21). Limburg és munkatársai (2017) 284 vizsgálatot elemezve a perfekcionizmust transzdiagnosztikus tényezőnek nevezték, mert mindkét dimenzió összefügg többféle pszichopatológiával.
+[kutatás] Callaghan és munkatársai (2024) 416 vizsgálatot összegző metaanalízisében, 113 118 felnőtt adatával, a szorongással, az OCD-vel és a depressziós tünetekkel a perfekcionista aggodalom közepes mértékben függött össze (pooled r = 0,38–0,43), a törekvésnél kisebb volt a kapcsolat (r = 0,10–0,21). Limburg és munkatársai (2017) 284 vizsgálatot elemezve a perfekcionizmust transzdiagnosztikus tényezőnek nevezték, mert mindkét dimenzió összefügg többféle pszichopatológiával.
 
-[magyarázat] Átlagos, többnyire egy mérési időpontra szóló kapcsolatokról van szó. Az irányt nem mutatják: lehet, hogy a diszkrepancia emeli a lehangoltságot, lehet, hogy fordítva, és a te helyzetedről sem szólnak.
+[magyarázat] Átlagos, jórészt egyetlen mérésből származó összefüggésekről beszélünk. Az irányt nem mutatják: lehet, hogy a diszkrepancia emeli a lehangoltságot, lehet, hogy fordítva, és a te helyzetedről sem szólnak.
 
-A kiégés kutatásában is hasonló mintázat látszik: Hill és Curran (2016) 43 vizsgálatot összegezve azt találta, hogy az aggodalom oldal közepes-nagy, a törekvés viszont kicsi negatív vagy nem szignifikáns kapcsolatban állt a kiégéssel.
+A kiégés kutatásában is hasonló mintázat látszik: Hill és Curran (2016) 43 vizsgálatot összesítve azt kapta, hogy a kiégéssel az aggodalom oldal közepes-nagy mértékben függ össze, a törekvés viszont gyengén negatívan, vagy egyáltalán nem szignifikánsan.
 
 ## Honnan alakulhat ki {d}
 
-Hogy honnan ered benned a „soha nem elég” érzés, azt a négy állítás nem fedi fel. A felsorolt útvonalak keveredhetnek, de lehet, hogy egyik sem a tiéd.
+Hogy honnan ered benned a „soha nem elég” érzés, azt a négy állítás nem fedi fel. Az alábbi útvonalak keveredhetnek egymással, és az is lehet, hogy egyik sem illik rád.
 
-[modell] Az egyik útvonal a feltételes elfogadás: ha a figyelem és a szeretet a teljesítményhez kötődött, a „még jobb” a biztonság ígéretévé válhatott.
+[modell] Az egyik útvonal a feltételes elfogadás: ha a törődés és a figyelem a teljesítményedhez kapcsolódott, a „még jobb” a biztonság ígéretévé válhatott.
 
 [modell] A másik az összehasonlítás: tanulási vagy munkakörnyezet, ahol a rangsor és az átlag folyamatosan látható volt.
 
@@ -104,7 +104,7 @@ A határok helyi megegyezések, a pontszám összeg (4–28).
 
 **Közepes (12–15).** Néha érzed a „nem elég” nyomását, de ez nem tartós.
 
-**Magas (16 vagy több).** A csalódás és a „nem elég” érzése gyakori. Ez önmagában nem jelent betegséget, de a kutatások szerint ez az oldal áll közelebb a lelki megterheléshez. Ha tartósan elnyom, beszélj valakivel.
+**Magas (16 vagy több).** A csalódás és a „nem elég” érzése gyakori. Betegséget ez önmagában nem jelent, a kutatások mégis azt mutatják, hogy a lelki megterheléshez ez az oldal áll közelebb. Ha tartósan elnyom, beszélj valakivel.
 
 ## Esetek
 
@@ -155,7 +155,7 @@ Mit érdemes megfigyelni? A megelégedés lehetősége a visszatekintésben is m
 
 [kérdés] Melyik munkád miatt érzel a legtöbb büszkeséget, és ezt hogyan látná más?
 
-**Mit mutat a három történet együtt?** Lujza halogat, Sándor kimerül, Margit visszatekint: a „soha nem elég” mindháromnál más formában él, és a haladást az elégedetlenség elhomályosítja.
+**Mit hoz ki a három történet együtt?** Lujza halogat, Sándor kimerül, Margit visszatekint: a „soha nem elég” mindháromnál más formában él, és a haladást az elégedetlenség elhomályosítja.
 
 ## Kommunikációs példák
 
@@ -165,7 +165,7 @@ Mit érdemes megfigyelni? A megelégedés lehetősége a visszatekintésben is m
 
 ## Gyakorlatok
 
-Négy rövid kipróbálás következik. Ha valamelyik nyomasztóbbá teszi az elégedetlenséget, vagy önbántó gondolatot hoz, fejezd be, és fordulj valakihez. Étkezéssel, ellenőrzéssel vagy tartós lehangoltsággal együtt jelentkező nehézségnél szakember segítsége kell.
+Négy rövid kísérlet jön. Ha valamelyik nyomasztóbbá teszi az elégedetlenséget, vagy önbántó gondolatot hoz, fejezd be, és fordulj valakihez. Étkezéssel, ellenőrzéssel vagy tartós lehangoltsággal együtt jelentkező nehézségnél szakember segítsége kell.
 
 ### 1. Három jó dolog
 
@@ -187,7 +187,7 @@ Kezdés előtt írd le, mi a „kész” szintje.
 
 *Cél:* a mérce összehasonlítása. *Idő:* két hét.
 
-Gondold el, ugyanezt a teljesítményt hogyan értékelnéd, ha egy barátod mutatná.
+Képzeld el, hogyan értékelnéd ugyanezt a teljesítményt, ha a barátod hozná eléd.
 
 *Vigyázz:* a cél nem az, hogy szigorúbban ítéld meg magad, hanem hogy észrevedd a két mérce közti különbséget.
 

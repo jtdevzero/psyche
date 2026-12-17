@@ -16,7 +16,7 @@ updated: 2026-12-14
 
 [modell] A büntető készenlét sémája azt a belső meggyőződést jelenti, hogy aki hibázik, azt szigorúan meg kell büntetni. Ez magunkra és másokra egyaránt vonatkozik: nehéz megbocsátani, nehéz figyelembe venni a körülményeket, és gyorsan jön a harag, a türelmetlenség vagy a megvetés. A büntetés itt nem mindig kimondott, lehet csak belső ítélet, hideg távolságtartás vagy elégtelenség-érzés.
 
-A pontszám azt mutatja meg, mennyire jelen van benned a szigorú belső bíró. Nem azt állítja, hogy rossz ember vagy, és nem is azt, hogy az igazságérzeted téves: a következetesség és a méltányosság érték.
+A pontszám azt mutatja meg, mennyire jelen van benned a szigorú belső bíró. Nem mondja ki, hogy rossz vagy, és azt sem, hogy az igazságérzeted téves: a következetesség és a méltányosság érték.
 
 [magyarázat] A séma ára gyakran a kapcsolatokban és a belső békében jelentkezik: ha minden hibára szigorúság a válasz, a tanulás és a közelség kevesebb teret kap.
 
@@ -24,7 +24,7 @@ A pontszám azt mutatja meg, mennyire jelen van benned a szigorú belső bíró.
 
 ## Mit mér a skála, és mit nem {d}
 
-A tételek azt firtatják, mennyire tartod természetesnek, hogy a hibát szigorú következménynek kell követnie, mennyire nehezen bocsátasz meg magadnak és másoknak, és mennyire fogy el a türelmed, ha valaki nem felel meg a várakozásnak. Hatfokú válaszok átlaga adja az eredményt. A háttér Young sématerápiás elmélete; a magyar szöveg helyi fordítás, az angol eredetivel tételenként még nem vetették egybe.
+A tételek azt firtatják, mennyire tartod természetesnek, hogy a hibát szigorú következménynek kell követnie, mennyire nehezen bocsátasz meg magadnak és másoknak, és mennyire fogy el a türelmed, ha valaki nem felel meg a várakozásnak. Az eredményt a hatfokú válaszok átlagából számoljuk. Elméleti alapja Young sématerápiás megközelítése; a magyar szöveg helyi fordítás, amelyet az angol eredetivel tételenként még nem vetettek egybe.
 
 A pontszám nem azonos a harag- vagy agressziókezelési problémával, a személyiségzavarral vagy a haragtartással mint klinikai jelenséggel. Nem mond ítéletet az igazságérzetedről, és nem azt méri, hogy mennyire vagy kritikus a munkádban. A skála a belső hozzáállást rögzíti, amely helyzettől és ember szerint is eltérhet.
 
@@ -34,7 +34,7 @@ A séma két irányba is működhet. Befelé ostorozásként: a hiba után bels�
 
 [példa] Valaki egy rossz döntés után hetekig magát gyötri, pedig senki más nem emlékszik rá. Később a párja ugyanilyen kisebb hibát követ el, és ő hideg csendben hetekig nem szól hozzá. Mindkét esetben ugyanaz a szabály működik: a hiba bűn, a bűnért pedig lakolni kell.
 
-[kutatás] Egy metaanalízis 49 követéses vizsgálat (56 független hatásméret, 3277 beteg) alapján azt találta, hogy a kezelés előtti magasabb önkritika gyengébb pszichoterápiás eredménnyel függ össze (r = –0,20, 95%-os konfidenciaintervallum –0,25 és –0,16 között). Az összefüggés erősebb volt bizonyos zavaroknál, például evészavaroknál. Az önkritika változásáról szóló vizsgálatok eredménye ellentmondásos volt. Ez csoportszintű összefüggés, nem jósolja meg egy ember kimenetelét.
+[kutatás] Egy metaanalízis 49 követéses vizsgálat (56 független hatásméret, 3277 beteg) adatai szerint a terápia előtti magasabb önkritika gyengébb pszichoterápiás eredménnyel jár együtt (r = –0,20, 95%-os konfidenciaintervallum –0,25 és –0,16 között). Az összefüggés erősebb volt bizonyos zavaroknál, például evészavaroknál. Az önkritika változásáról szóló vizsgálatok eredménye ellentmondásos volt. Ez csoportszintű összefüggés, nem jósolja meg egy ember kimenetelét.
 
 [magyarázat] Vagyis a szigorú belső hang nem a változás motorja, hanem inkább akadálya lehet: aki folyamatosan ítél, nehezebben tanul a hibáiból.
 
@@ -44,13 +44,13 @@ Mindkét irány fenntartja a másikat: aki magával szigorú, hajlamos a másokk
 
 ## Honnan alakulhat ki {d}
 
-Az eredetről a kérdőív semmit nem tud. Ami következik, csak lehetséges útvonal, amely másokkal keveredhet, és egyik sem biztos magyarázat.
+Az eredetről a kérdőív semmit nem tud. Ami következik, csupán lehetséges útvonal; ezek keveredhetnek, és egyik sem tekinthető biztos magyarázatnak.
 
-[modell] Az elmélet szerint a séma olyan környezetben gyökerezhet, ahol a hibát szigorú vagy hideg büntetés követte: kiabálás, megszégyenítés, szeretet-visszavonás, elvárás a tökéletes viselkedésre. A gyerek ilyenkor átveheti a büntető hangot, és később maga mond ítéletet magán, vagy másokon. Máshol a minta a felnőttek egymás közötti viszonyából tanulódott: a szülők megbocsátás nélküli, haragtartó légköre. Egy harmadik út a szorongás kezelése: aki úgy érzi, a világ veszélyes és a hibák következményei súlyosak, az szigorú szabályokkal próbálja visszaszerezni az ellenőrzést.
+[modell] Az elmélet értelmében a séma ott gyökerezhet meg, ahol a hibát szigorú vagy hideg büntetés követte: kiabálás, megszégyenítés, szeretet-visszavonás, elvárás a tökéletes viselkedésre. A gyerek ilyenkor átveheti a büntető hangot, és később maga mond ítéletet magán, vagy másokon. Máshol a minta a felnőttek egymás közötti viszonyából tanulódott: a szülők megbocsátás nélküli, haragtartó légköre. Egy harmadik út a szorongás kezelése: aki úgy érzi, a világ veszélyes és a hibák következményei súlyosak, az szigorú szabályokkal próbálja visszaszerezni az ellenőrzést.
 
 [magyarázat] Nem szükséges, hogy valaki bántalmazást éljen át ahhoz, hogy a séma kialakuljon: egy teljesítmény- vagy erkölcsi értékekre épülő, nagyon szigorú családi vagy vallási közeg is elegendő lehet. Ugyanez a minta a temperamentum és a környezet kölcsönhatásából is magyarázható.
 
-[kutatás] Pilkington és munkatársai (2021) áttekintése 33 vizsgálat alapján azt találta, hogy a gyermekkori elhanyagolás és bántalmazás kis és nagy közti összefüggést mutat a felnőttkori sémapontszámokkal. Az absztrakt a büntető sémára külön adatot nem emel ki, a vizsgálatok közül csak egy követéses volt, tehát ez a kapcsolat egy okot nem bizonyít, és a séma-eredetet sem.
+[kutatás] Pilkington és munkatársai (2021) áttekintésében 33 vizsgálat szerint a felnőttkori sémapontszámok kis és nagy közötti összefüggésben állnak a gyermekkori elhanyagolással és bántalmazással. Az absztrakt a büntető sémára külön adatot nem emel ki, a vizsgálatok közül csak egy követéses volt, tehát ez a kapcsolat egy okot nem bizonyít, és a séma-eredetet sem.
 
 [magyarázat] Fontos különbséget tenni a hiba és a hibázó között. A séma a kettőt összevonja: a hibából az emberre ítélet lesz. A változás egyik első lépése ezek szétválasztása: a viselkedés lehet elfogadhatatlan anélkül, hogy a személyt elutasítanád.
 
@@ -66,7 +66,7 @@ A mögöttes szükséglet a megbocsátás, a megértés és a biztonságos hibá
 
 **Helyreállítás.** A hibát jóvátétel és tanulás követi, nem pusztán büntetés.
 
-A belső konfliktus abban áll, hogy a szigor védelmet ígér a jövőbeli hibák ellen, miközben fenntartja azt a feszültséget, amelytől védeni akarna. A kemény belső bíró és a megértésre vágyó rész gyakran egyszerre szólal meg.
+A belső feszültség forrása, hogy a szigor védelmet ígér a jövőbeli hibák ellen, miközben fenntartja azt a feszültséget, amelytől védeni akarna. A kemény belső bíró és a megértésre vágyó rész gyakran egyszerre szólal meg.
 
 ## Hogyan néz ki a büntető hang a testben
 
@@ -124,11 +124,11 @@ Leginkább akkor lép működésbe, ha valaki megsért egy szabályt vagy elvár
 
 **Elkerülés.** Eltolsz magadtól minden helyzetet, amelyben hibázhatnál vagy ítélkezhetnél: nem vállalsz felelősséget, nem kérsz bocsánatot, kerülöd a konfliktust. A feszültség ilyenkor lappang.
 
-**Túlkompenzálás.** A séma ellentétét játszod el: kivételesen engedékeny vagy, mindent elnézel, nem mersz ítélni, mert félsz a saját szigorodtól. Ez nem azt jelenti, hogy a séma nincs jelen; lehet, hogy lappang, és később váratlanul, nagy erővel tör ki a harag. Ez a három megküzdési mód Young sématerápiás modelljén alapul; modell, nem mért eredmény.
+**Túlkompenzálás.** A séma ellentétét játszod el: kivételesen engedékeny vagy, mindent elnézel, nem mersz ítélni, mert félsz a saját szigorodtól. Ebből nem következik, hogy a séma hiányzik; lehet, hogy lappang, és később váratlanul, nagy erővel tör ki a harag. Ez a három megküzdési mód Young sématerápiás modelljén alapul; modell, nem mért eredmény.
 
 A fenntartó kör: a szigor rövid távon rendet és kontrollérzést ad, hosszú távon viszont a környezet elhúzódik vagy védekezik, ami tovább erősíti a „nem megbízható emberek” hiedelmét.
 
-[kutatás] Egy 2012-es metaanalízis szerint az önegyüttérzés és a pszichés tünetek között erős negatív összefüggés van (r = –0,54, 95%-os konfidenciaintervallum –0,57 és –0,51 között; 14 vizsgálat, 20 minta). A szerzők jelentős heterogenitást találtak, és nem találtak jelentős publikációs torzításra utaló jelet. Az eredmény korrelációs, nem mutatja az ok-okozati irányt.
+[kutatás] Egy 2012-es metaanalízis erős negatív összefüggést talált az önegyüttérzés és a pszichés tünetek között (r = –0,54, 95%-os konfidenciaintervallum –0,57 és –0,51 között; 14 vizsgálat, 20 minta). A szerzők jelentős heterogenitást találtak, és nem találtak jelentős publikációs torzításra utaló jelet. Korrelációs eredményről van szó, amely az irányt nem tisztázza.
 
 ## Életterületek
 
@@ -154,11 +154,11 @@ Hasznos kérdés a megkülönböztetéshez: a szigorod a hibázás utáni tanul�
 
 **Könyörtelen mércék.** Ott a mérce az elvárás a teljesítményre (ysq.us); itt a hiba utáni büntetés a fő kérdés. A kettő gyakran együtt jár.
 
-**Büntető szülő mód és Büntető készenlét séma.** A Büntető szülő (smi.punitive) egy pillanatnyi belső állapot, amelyben a belső hang ítélkezik; a Büntető készenlét (ysq.pu) tartósabb meggyőződés a büntetés szükségességéről, és másokra is vonatkozik. A mód a séma egyik megnyilvánulása lehet, de a kettő nem azonos.
+**Büntető szülő mód és Büntető készenlét séma.** A Büntető szülő (smi.punitive) pillanatnyi belső állapot, amelyben a belső hang ítélkezik; a Büntető készenlét (ysq.pu) tartósabb meggyőződés a büntetés szükségességéről, és másokra is vonatkozik. A mód a séma egyik megnyilvánulása lehet, de a kettő nem azonos.
 
 **Büntető készenlét és önfeláldozás.** Az önfeláldozás (ysq.ss) mások igényeinek előtérbe helyezése; ha szigorú vagy magaddal, az a mások kényelméért hozott áldozatban is megjelenhet, de a két séma különböző kérdést tesz fel.
 
-**Fogyatékosság és szégyen.** (A „fogyatékosság” itt nem testi vagy értelmi fogyatékosságot jelent, hanem a hibásság érzését; ez a ysq.ds séma elnevezése.) A szégyennél az a fő meggyőződés, hogy te magad hibás vagy; itt a hibához kapcsolódó büntetési igény áll középen.
+**Fogyatékosság és szégyen.** (A ysq.ds séma elnevezésében a „fogyatékosság” nem testi vagy értelmi fogyatékosságra utal, hanem a hibásság érzésére.) A szégyennél az a fő meggyőződés, hogy te magad hibás vagy; itt a hibához kapcsolódó büntetési igény áll középen.
 
 **Bizalmatlanság.** Ott a másik szándékától való félelem; itt a másik hibájának megtorlása.
 
@@ -170,15 +170,15 @@ Hasznos kérdés a megkülönböztetéshez: a szigorod a hibázás utáni tanul�
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az eredmény 1 és 6 közé eső átlag, a sávok a skála szélső harmadait jelölik (2,7 és 4,3). Ezek szerkesztői megállapodások, nem publikált határértékek.
+Az eredmény egy 1 és 6 közötti átlag; a sávok a skála alsó és felső harmadát jelölik (2,7 és 4,3). Ezeket a szerkesztők állapították meg, publikált határértéknek nem tekinthetők.
 
-Az átlag mellett a felület kiegészítő mutatóként azt is megmutatja, hány válaszod volt 5 vagy 6 (a „többnyire” vagy „teljesen jellemző”), és ez a válaszaid hány százaléka. Ez nem határérték és nem diagnosztikus jel: az átlag elfedheti, ha néhány állítás nagyon, a többi alig igaz rád, az 5–6-os válaszok aránya pedig ezt mutatja meg. Mindkettőt a saját korábbi értékeidhez érdemes mérni.
+A felület az átlag mellé egy kiegészítő számot is kiír: hány válaszod volt 5-ös vagy 6-os (a „többnyire” vagy „teljesen jellemző”), és ez a válaszaid hány százaléka. Határértéknek és diagnosztikus jelnek ezt se tekintsd: az átlag elfedheti, ha néhány állítás nagyon, a többi alig igaz rád, az 5–6-os válaszok aránya pedig ezt megmutatja. Mindkettőt a saját korábbi értékeidhez érdemes mérni.
 
 **Alacsony.** Többnyire megbocsátó vagy magaddal és másokkal, és a hibát tanulási lehetőségnek látod. Ez nem jelenti, hogy nincsenek határaid.
 
 **Közepes.** Bizonyos helyzetekben (munka, szülőség) szigorúbb vagy, máshol megértőbb. Érdemes megnézni, melyik területen a legnagyobb a feszültség.
 
-**Magas.** A szigorú belső hang és a harag gyakran irányítja a viselkedésedet. Ez nem jellemhiba és nem diagnózis: jelzés, hogy érdemes a megbocsátás, a megértés és a helyreállítás készségeit gyakorolni.
+**Magas.** A szigorú belső hang és a harag gyakran irányítja a viselkedésedet. Nem jellemhibáról és nem diagnózisról van szó, hanem jelzésről: érdemes a megbocsátás, a megértés és a helyreállítás készségeit gyakorolni.
 
 ## Igazságérzet és szigor: hol a különbség?
 
@@ -196,7 +196,7 @@ Az igazságérzet érték, és a séma nem ellene szól. A kérdés az, hogy a s
 
 A kutatások szerint az önegyüttérzés az önkritika enyhítésének egyik ígéretes útja. Az önegyüttérzés három összetevője a kedvesség önmagunkhoz, a közös emberi tapasztalat felismerése („mások is hibáznak”) és a tudatos jelenlét (a fájdalom észlelése anélkül, hogy elnyomnánk vagy eltúlozzuk).
 
-[kutatás] Egy 2022-es metaanalízis 20 véletlen besorolású vizsgálatot talált, ebből 19 közlemény (összesen 1350 résztvevő) adatait összegezte, és azt találta, hogy az önegyüttérzésre épülő beavatkozások közepes mértékben csökkentették az önkritikát a kontrollcsoporthoz képest (Hedges g = 0,51; 95%-os konfidenciaintervallum 0,33–0,69). Hosszabb beavatkozásokkal és passzív kontrollcsoporthoz mérve nagyobb volt a csökkenés. A vizsgálatok minősége közepes volt, ezért az eredményt ígéretesnek, nem véglegesnek tekintik.
+[kutatás] Egy 2022-es metaanalízis 20 véletlen besorolású vizsgálatot talált, ebből 19 közlemény (összesen 1350 résztvevő) adatait összegezte, szerint az önegyüttérzésre épülő beavatkozások a kontrollcsoporthoz képest közepes mértékben csökkentették az önkritikát (Hedges g = 0,51; 95%-os konfidenciaintervallum 0,33–0,69). Hosszabb beavatkozásokkal és passzív kontrollcsoporthoz mérve nagyobb volt a csökkenés. A vizsgálatok minősége közepes volt, ezért az eredményt ígéretesnek, nem véglegesnek tekintik.
 
 [magyarázat] Az önegyüttérzés nem engedékenység és nem lemondás a mércéről: a cél, hogy a hibára való reakció ne a támadás, hanem a támogató korrekció legyen. Sokan attól tartanak, hogy az önegyüttérzés ellazítaná őket. A hivatkozott áttekintés az önkritika csökkenését vizsgálta, azt nem, hogy az önegyüttérzés a mércéket vagy a teljesítményt lazítja-e, ezért erre a kérdésre ez a forrás nem felel. A saját tapasztalatod a mérvadó: érdemes kipróbálni, mi történik, ha a hibára nem büntetéssel, hanem érthetően reagálsz.
 
@@ -328,6 +328,6 @@ Vegyél egy hibát (a sajátodat vagy másét). Írd le, mi volt a kár, mit leh
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Három összefoglaló munka adja a tudományos hátteret: az önkritika és a terápiás kimenetel összefüggése (49 vizsgálat), az önegyüttérzésen alapuló beavatkozások hatása az önkritikára (19 vizsgálat) és az önegyüttérzés és a tünetek kapcsolata (14 vizsgálat). Mindhárom csoportszintű adat, az okok irányát nem dönti el, és magyar mintára nem ellenőrzött.
+[kutatás] Három összefoglaló munka adja a tudományos hátteret: az önkritika és a terápiás kimenetel összefüggése (49 vizsgálat), az önegyüttérzésen alapuló beavatkozások hatása az önkritikára (19 vizsgálat) és az önegyüttérzés és a tünetek kapcsolata (14 vizsgálat). Mindhárom csoportszintű adatot közöl, ezekből az okok iránya nem olvasható ki, és magyar mintán nem ellenőrizték őket.
 
-Korlátok. Saját fordítású szöveg, szakember nem nézte át, a sávhatárok szerkesztői döntések, diagnózist nem ad. Ha a haragtól tartasz, hogy másnak árthatsz, vagy az önvád mellett reménytelenség vagy önsértő gondolatok jönnek, fordulj háziorvoshoz, pszichológushoz vagy megbízható emberhez. Éjjel-nappal hívható a Lelki Elsősegély Telefonszolgálat (116-123), közvetlen veszélyben a 112.
+Korlátok. Saját fordítású szöveg, szakember nem nézte át, a sávhatárok szerkesztői döntések, diagnózist nem ad. Ha attól tartasz, hogy a haragod másnak árthat, vagy az önvád mellé reménytelenség vagy önsértő gondolatok társulnak, keress fel háziorvost, pszichológust, vagy beszélj egy megbízható emberrel. A Lelki Elsősegély Telefonszolgálat (116-123) éjjel-nappal elérhető; azonnali veszélyben hívd a 112-t.

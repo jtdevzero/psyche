@@ -22,9 +22,9 @@ Az érték önmagában kevés ahhoz, hogy a hatását megítéld. Ahhoz a másik
 
 ## Mit mér a skála, és mit nem {d}
 
-A Magas mérce alskála négy állításból áll (például „Magasak az elvárásaim önmagammal szemben”, „A legjobbat várom el magamtól”), és mindegyiket hétfokú skálán értékeled: az 1 az egyáltalán nem, a 7 a teljesen egyetértek. Az alskála az összeg, tehát 4 és 28 között alakul. Nincs fordított tétel.
+A Magas mérce alskála négy állításból áll (például „Magasak az elvárásaim önmagammal szemben”, „A legjobbat várom el magamtól”), és hétfokú skálán válaszolsz rájuk, ahol az 1 az „egyáltalán nem”, a 7 a „teljesen egyetértek”. Az alskála az összeg, tehát 4 és 28 között alakul. Nincs fordított tétel.
 
-A rövid, nyolctételes változat Rice, Richardson és Tueller (2014) munkája, amely az eredeti Almost Perfect Scale–Revised (Slaney és mtsai) tételeiből két tényezőt, a mércét és a diszkrepanciát tartja meg. Az amerikai egyetemista mintákon (749 és 335 fő) jó megbízhatóságot és érvényességet mutatott. A felületen a magyar fordítás szerepel; a magyar változat validációját nem találtam. Rice és munkatársai (2024) egy még rövidebb, ötösre csökkentett változatot is közöltek, amelyben a mércét már két tétel képviseli.
+A rövid, nyolctételes változat Rice, Richardson és Tueller (2014) munkája, amely az eredeti Almost Perfect Scale–Revised (Slaney és mtsai) tételeiből két tényezőt, a mércét és a diszkrepanciát tartja meg. Az amerikai egyetemista mintákon (749 és 335 fő) jó megbízhatóságot és érvényességet mutatott. A felületen magyar fordítás fut, de magyar validációs vizsgálatról nem tudok. Rice és munkatársai (2024) ennél is rövidebb, ötösre csökkentett változatot is közöltek, amelyben a mércét már két tétel képviseli.
 
 A skála azt nem mutatja meg, mennyire jól teljesítesz valójában, miért teszel magasra egy mércét, és milyen áron tartod. A magas mérce ugyanúgy jöhet belső örömből, mint félelemből vagy elvárásból.
 
@@ -70,7 +70,7 @@ Az első két gondolat a magas mérce természetes hangja; az utolsó kettő má
 
 [modell] A mérce olyan helyzetekben szokott megjelenni, ahol a teljesítményed látszik, új szerepet kapsz, vagy valami neked fontos. A kedvező kör: kitűzöl egy célt, erőfeszítést teszel, eléred vagy közel kerülsz, és a haladás is örömöt ad. A kedvezőtlen kör: a mérce egyre feljebb csúszik, minden elért cél „természetes” lesz, és a következő már nagyobb feszültséggel jár.
 
-[kutatás] Hill és Curran (2016) kiégési metaanalízise szerint a perfekcionista törekvés kicsi negatív vagy nem szignifikáns kapcsolatban állt a kiégéssel, az aggodalom oldal viszont közepes-nagy pozitívban. Ebből az látszik, hogy a mérce önmagában nem a kiégés oka, a kísérő aggodalom viszont fontos.
+[kutatás] Hill és Curran (2016) kiégésről szóló metaanalízisében a perfekcionista törekvés a kiégéssel vagy alig mutatott összefüggést, vagy kicsi negatívat, az aggodalom oldal viszont közepes-nagy pozitívat. Ebből az látszik, hogy a mérce önmagában nem a kiégés oka, a kísérő aggodalom viszont fontos.
 
 ## Életterületek
 
@@ -102,7 +102,7 @@ Az első két gondolat a magas mérce természetes hangja; az utolsó kettő má
 
 A határok helyi konvenciók. Az alskála 4 és 28 közötti összeg. A felület két vágást használ: a Magas mérce alskálánál 20, a Diszkrepanciánál 16 a határ, és a kettő kombinációjából négy profilt ad. Ezen a fejezeten kívül további sávot nem ad, ezért a fejezet sem talál ki újat.
 
-**20 alatt (Magas mérce).** A mércéd nem kiemelkedően magas. Lehet rugalmas, lazább hozzáállás, de akár a tétek hiánya vagy a motiváció csökkenése is. Ha a diszkrepancia magas (16 vagy több), a felület az „Elégedetlenség magas mérce nélkül” profilt mutatja: ilyenkor az elégedetlenség forrása inkább az önértékelés, mint az elvárás.
+**20 alatt (Magas mérce).** A mércéd nem kiemelkedően magas. Lehet rugalmas, lazább hozzáállás, de akár a tétek hiánya vagy a motiváció csökkenése is. Ha a diszkrepancia magas (16 vagy több), a felület az „Elégedetlenség magas mérce nélkül” profilt mutatja: az elégedetlenséged gyökere ekkor valószínűbben az önértékelésedben keresendő, nem az elvárásaidban.
 
 **20 vagy több (Magas mérce).** A mércéd magas. Hogy ez erőforrás vagy teher, a diszkrepancia dönti el (saps.D): 16 alatt a felület a „Magas mérce, elégedettséggel”, 16 vagy több mellett a „Megterhelő perfekcionizmus” profilt adja. A kutatások szerint alacsony diszkrepanciával kedvezőbb a kép.
 
@@ -152,7 +152,7 @@ Mit érdemes megfigyelni? Ilka válasza azt mutatja, hogy a mérce nála az önk
 
 [kérdés] Ki vagy te a mércéd nélkül?
 
-**Mit mutat a három történet együtt?** A mérce Anitánál hajtóerő és öröm, Mihálynál a környezetére is rátelepszik, Ilkánál az önazonosságot kezdi kiszorítani. A szám ugyanaz lehet, a hatás nem.
+**Mit tanít a három történet együtt?** A mérce Anitánál hajtóerő és öröm, Mihálynál a környezetére is rátelepszik, Ilkánál az önazonosságot kezdi kiszorítani. A szám ugyanaz lehet, a hatás nem.
 
 ## Kommunikációs példák
 
@@ -190,9 +190,9 @@ Tervezz be pihenést, ugyanúgy, mint a feladatot.
 
 ### 4. Elég jó kísérlet
 
-*Cél:* a „jó elég” kipróbálása. *Idő:* egy hét.
+*Cél:* a „jó elég” szint kipróbálása. *Idő:* egy hétig.
 
-Válassz egy kis feladatot, és szándékosan hagyd 80 százalékon.
+Vegyél elő egy apró feladatot, és szándékosan 80 százaléknál told el.
 
 *Vigyázz:* ne olyat válassz, amelyben biztonsági vagy egészségügyi tét van, és ne a vizsga-, munkahelyi határidőt.
 
@@ -202,9 +202,9 @@ Ha a magas mérce miatt tartósan kimerült vagy, kerülöd a kapcsolatokat, a h
 
 ## Perfekcionizmus és lelki nehézségek {d}
 
-[kutatás] A kutatás a perfekcionizmust nem egyetlen zavar jellemzőjének, hanem több nehézségben is megjelenő mintának látja. Limburg és munkatársai (2017) 284 vizsgálat 2047 hatásmérete alapján azt találták, hogy a törekvés és az aggodalom is összefügg többféle lelki nehézséggel. Callaghan és munkatársai (2024) 416 vizsgálat (113 118 résztvevő) adatát összesítették. Az aggodalom oldalán a szorongással, a kényszeres tünetekkel és a depresszióval közepes erősségű volt a kapcsolat (r = 0,38–0,43), a törekvés oldalán gyenge (r = 0,10–0,21). A szociális szorongásnál egyik oldalon sem találtak összefüggést.
+[kutatás] A kutatás a perfekcionizmust nem egyetlen zavar jellemzőjének, hanem több nehézségben is megjelenő mintának látja. Limburg és munkatársai (2017) 284 vizsgálat 2047 hatásmérete között azt látták, hogy mind a törekvés, mind az aggodalom összefügg többféle lelki nehézséggel. Callaghan és munkatársai (2024) 416 vizsgálat (113 118 résztvevő) adatát összesítették. A szorongással, a kényszeres tünetekkel és a depresszióval az aggodalom közepes erősséggel függött össze (r = 0,38–0,43); a törekvésnél a kapcsolat gyenge maradt (r = 0,10–0,21). A szociális szorongásnál egyik oldalon sem találtak összefüggést.
 
-[magyarázat] Ez csoportszintű, nagyrészt keresztmetszeti kép, nem mutatja az okok irányát, és nem diagnózis. Azt jelenti, hogy a magas mérce sem mindig „ártalmatlan”, különösen az aggodalom és a diszkrepancia mellett.
+[magyarázat] Csoportszintű, főleg keresztmetszeti kép ez: az okok irányát nem mutatja, diagnózist pedig végképp nem jelent. Annyit üzen, hogy a magas mérce sem mindig „ártalmatlan”, különösen az aggodalom és a diszkrepancia mellett.
 
 ## Szakirodalom és korlátok {d}
 

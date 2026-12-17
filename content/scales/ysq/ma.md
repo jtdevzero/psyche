@@ -14,7 +14,7 @@ updated: 2026-12-14
 
 [példa] Egy kolléga váratlanul felajánlja, hogy átvesz tőled egy feladatot. Hálás lennél, de először az jut eszedbe, mit akarhat cserébe. A mondatot nem mondod ki, csak udvariasan nemet mondasz. Később azon rágódsz, hogy talán túl óvatos voltál. Vagy talán pont jól döntöttél. Nem tudod eldönteni, és ez a bizonytalanság kimerítő.
 
-[modell] A sématerápia szerint a bizalmatlanság / abúzus séma lényege az állandó készenlét: mások valószínűleg bántanak, kihasználnak, megaláznak vagy becsapnak, és ezt szándékosan vagy súlyos hanyagsággal teszik. Ebben a modellben a séma nem hibás gondolkodás, hanem egy olyan védelmi keret, amely valamikor észszerű lehetett. A sématerápia elmélete szerint a gyermekkori trauma és elhanyagolás korai maladaptív sémákhoz vezethet (Pilkington és mtsai, 2021), a séma pedig megküzdési stílusokat hív elő; ez elmélet, nem a kérdőívből következő tény.
+[modell] A sématerápia szerint a bizalmatlanság / abúzus séma lényege az állandó készenlét: mások valószínűleg bántanak, kihasználnak, megaláznak vagy becsapnak, és ezt szándékosan vagy súlyos hanyagsággal teszik. Ebben a modellben a séma nem hibás gondolkodás, hanem egy olyan védelmi keret, amely valamikor észszerű lehetett. A sématerápia elmélete szerint a gyermekkori trauma és elhanyagolás korai maladaptív sémákhoz vezethet (lásd Pilkington és mtsai, 2021), a séma pedig megküzdési stílusokat hív elő; ez elmélet, nem a kérdőívből következő tény.
 
 A kapott szám csak azt rögzíti, mennyire érzed magadra igaznak a gyanakvásról szóló mondatokat. Abból nem derül ki, hogy valaki bántott-e, és az sem, hogy a mai környezeted biztonságos-e. Ez a fejezet azt segít átgondolni, mikor szolgál a körültekintés, és mikor zárja ki a kapcsolódás lehetőségét.
 
@@ -26,7 +26,7 @@ Ebben az alkalmazásban a skála a hosszú YSQ-kérdőív egyik egysége, hat fo
 
 [modell] A mérőeszköz Jeffrey Young sématerápiás modelljére épül. A hazai változat helyi fordítás, ezért az itteni számok csak tájékozódásra valók.
 
-Az átlag mellett kiegészítő mutató is megjelenik: hány tételre válaszoltál 5-össel vagy 6-ossal a skála 17 tételéből („x / 17”). Ez nem határérték és nem diagnosztikus jel, csak azt mutatja, hány állítás illik rád erősen, akkor is, ha az átlagot a közepes válaszok lehúzzák. Egy mérsékelt átlag mellett is lehet néhány nagyon erős tétel, és fordítva.
+Az átlag mellett kiegészítő szám is látszik („x / 17”): a skála 17 tételéből hánynál jelöltél 5-öst vagy 6-ost. Küszöbnek és diagnosztikai jelzésnek nem szánjuk, csupán azt mutatja meg, hány állítás illik rád erősen, akkor is, ha az átlagot a közepes válaszok lehúzzák. Egy mérsékelt átlag mellett is lehet néhány nagyon erős tétel, és fordítva.
 
 Három dolgot ne olvass bele az eredménybe. A magas szám nem paranoia és nem személyiségzavar. Nem is emlékezet: a mai ítéleted tükre, nem a régi események jegyzőkönyve. És azt sem dönti el, hogy a gyanakvásod jogos-e: ha tényleg kihasználtak vagy bántottak, az óvatosságod érthető és értékes, akkor is, ha a kérdőívben magas pontot ad.
 
@@ -40,7 +40,7 @@ Egy gyanakvó pillanat általában öt egymásba kapaszkodó elemből áll: az e
 
 [példa] A főnököd a megbeszélésen megdicsér. Azt gondolod: „Biztos kér majd valamit.” Feszültté válsz, a vállad megemelkedik, a légzésed felszínes lesz. Röviden megköszönöd, aztán órákig azt figyeled, mi lehet a hátsó szándék. A főnök érzi a távolságot, és óvatosabban beszél veled. Te ebből azt olvasod ki, hogy igazad volt.
 
-[kutatás] Spithoven és mtsai (2017) a magányos emberek információfeldolgozásáról szóló áttekintése szerint a magány fokozott figyelemmel járhat együtt a társas fenyegetést jelző ingerek iránt, valamint ellenséges szándék tulajdonításával és az elutasítás várásával. Ez a negatív torzítás főleg a társas helyzetekben jelent meg. A bizalmatlanság sémája nem azonos a magánnyal, de a mechanizmus hasonló lehet: a gyanakvás befolyásolja, mit veszel észre.
+[kutatás] A magányos emberek információfeldolgozását vizsgáló áttekintés (Spithoven és mtsai, 2017) szerint a magány fokozott figyelemmel járhat együtt a társas fenyegetést jelző ingerek iránt, valamint ellenséges szándék tulajdonításával és az elutasítás várásával. A negatív torzítás főként társas helyzetekben mutatkozott meg. A bizalmatlanság sémája nem ugyanaz, mint a magány, a mechanizmus azonban rokon lehet: a gyanakvás befolyásolja, mit veszel észre.
 
 A kör két pontján lehet változtatni. A gondolatnál a másik magyarázat keresése segíthet, a viselkedésnél egy kis lépés a megszokottól eltérően.
 
@@ -48,9 +48,9 @@ A kör két pontján lehet változtatni. A gondolatnál a másik magyarázat ker
 
 A gyanakvás eredetét a kérdőív nem tudja feltárni; az alábbiak csak lehetséges magyarázatok.
 
-[modell] Az elmélet szerint ide olyan tapasztalatok vezethetnek, amelyekben fontos emberek bántottak, megaláztak, kihasználtak vagy kiszámíthatatlanul fenyegettek. Hatása lehet annak is, ha a gyerek mások bántását látta, vagy ha a környezet egészében nem volt biztonságos.
+[modell] Az elmélet szerint ide olyan tapasztalatok vezethetnek, amelyekben fontos emberek bántottak, megaláztak, kihasználtak vagy kiszámíthatatlanul fenyegettek. Számíthat az is, ha a gyerek mások bántását nézte végig, vagy ha a környezet egésze nem volt biztonságos.
 
-[kutatás] May és mtsai (2022) serdülőkről szóló metaanalízise szerint a gyermekkori érzelmi elhanyagolás és a bizalmatlanság/abúzus séma közepes erősséggel függött össze (r = 0,41). Pilkington és mtsai (2021) 33 felnőtt vizsgálatot összegzett: a gyermekkori bántalmazás és elhanyagolás kis és erős közötti korrelációban állt a sémákkal, de a vizsgálatok csaknem mind keresztmetszetiek voltak. Az adat korrelációs, így az irány nem dönthető el: a kapcsolat oka lehet több tényező együtt is.
+[kutatás] A serdülőkről szóló metaanalízisben (May és mtsai, 2022) a gyermekkori érzelmi elhanyagolás és a bizalmatlanság/abúzus séma közepes erősséggel függött össze (r = 0,41). A 33 felnőtt vizsgálatot összegző munkában (Pilkington és mtsai, 2021) a gyermekkori bántalmazás és elhanyagolás kis és erős közötti korrelációban állt a sémákkal, de a vizsgálatok csaknem mind keresztmetszetiek voltak. Az adat korrelációs, így az irány nem dönthető el: a kapcsolat oka lehet több tényező együtt is.
 
 [magyarázat] A minta többféleképpen is kialakulhat. Egy gyerek, akit kiszámíthatatlanul bántottak, megtanulhatja, hogy a gyanakvás véd. Egy másik, aki másokat látott kihasználva, szintén óvatos lehet. Egy kamasz kortársi bántalmazás vagy kiközösítés után is elkezdhet másképp bízni. Felnőttként egy árulás, átverés vagy bántalmazó kapcsolat megerősítheti egy korábban gyenge mintát. És előfordulhat, hogy a bizalmatlanságod nem egy korai élményből jön, hanem abból, hogy a mostani környezetedben valóban kevés a megbízható ember.
 
@@ -98,7 +98,7 @@ Leginkább ott lép működésbe, ahol rá vagy szorulva valaki jóindulatára, 
 
 [modell] A sématerápia három megküzdési stílusa a bizalmatlanságnál így néz ki.
 
-**Behódolás.** Elfogadod, hogy kihasználnak, és nem állsz ellen. Előfordulhat, hogy olyan kapcsolatokban maradsz, amelyekben bántanak vagy visszaélnek veled; ez nem a te hibád, és gyakran a megszokás vagy a félelem tartja ott az embert. Közben belül feszültség van, de kifelé nem mutatod.
+**Behódolás.** Elfogadod, hogy kihasználnak, és nem állsz ellen. Előfordulhat, hogy olyan kapcsolatokban maradsz, amelyekben bántanak vagy visszaélnek veled; ebben nem te vagy a hibás, és gyakran a megszokás vagy a félelem tartja ott az embert. Közben belül feszültség van, de kifelé nem mutatod.
 
 **Elkerülés.** Nem engedsz közel senkit, vagy nem mondod el magadról a lényeges dolgokat. Kapcsolataid felszínesek maradnak, a bizalmas témákat elkerülöd. Egy változat: szétválasztod a kapcsolataidat, hogy senki ne ismerjen teljesen.
 
@@ -108,7 +108,7 @@ A kört az tartja fenn, hogy a védekezés csökkenti a rövid távú kockázato
 
 ## Életterületek
 
-**Párkapcsolat.** A közelség és a sebezhetőség itt a legnagyobb, ezért a séma itt a legerősebb. A bizalom lassan épül, egy-egy kisebb sértés pedig nagy visszalépést hozhat. Gyakori nehézség, hogy a másik jóindulatú gesztusait is gyanúsnak látod, vagy hogy tesztelsz: kérdéseket, helyzeteket találsz ki, hogy kiderüljön, megbízható-e. Ha a társad, hozzátartozód bizalmatlan, segíthet, ha kiszámítható vagy: betartod, amit ígérsz, előre szólsz, ha változik valami, és nem veszed személyes támadásnak a kérdéseit. Ne tesztelj és ne erőltesd a megnyílást: a tempót ő határozza meg. Ha a gyanakvás ellenőrzéssé, kontrollá vagy bántalmazássá válik, az már nem a te feladatod megoldani: kérj segítséget (Lelki Elsősegély 116-123; veszélyben 112).
+**Párkapcsolat.** A közelség és a sebezhetőség itt a legnagyobb, ezért a séma itt a legerősebb. A bizalom lassan épül, egy-egy kisebb sértés pedig nagy visszalépést hozhat. Gyakori nehézség, hogy a másik jóindulatú gesztusait is gyanúsnak látod, vagy hogy tesztelsz: kérdéseket, helyzeteket találsz ki, hogy kiderüljön, megbízható-e. Ha a társad, hozzátartozód bizalmatlan, segíthet, ha kiszámítható vagy: betartod, amit ígérsz, előre szólsz, ha változik valami, és nem veszed személyes támadásnak a kérdéseit. Ne tesztelj és ne erőltesd a megnyílást: a tempót ő határozza meg. Ha a gyanakvás ellenőrzéssé, kontrollá vagy bántalmazássá fajul, ezt nem neked kell egyedül megoldanod: kérj segítséget (Lelki Elsősegély 116-123; veszélyben 112).
 
 [kutatás] Vaillancourt-Morel és mtsai (2023) 228 pár részvételével végzett 35 napos naplóvizsgálata szerint a gyerekkori rossz bánásmódról több beszámolót adó emberek átlagosan kevésbé érezték úgy, hogy a párjuk megérti és törődik velük. Ez a minta önbevalláson alapul, és nem jelent ítéletet a kapcsolatról.
 
@@ -136,17 +136,17 @@ A kört az tartja fenn, hogy a védekezés csökkenti a rövid távú kockázato
 
 **Valós veszélyhelyzet vagy trauma utáni állapot.** Ha bántalmazást éltél át, és ma is gyakran riadt vagy éber vagy, a kérdőív nem választja szét, mi a séma, és mi a trauma utáni stresszreakció. Szakember segíthet ebben.
 
-**Tartós gyanakvás, amely mások szerint is eltúlzott, és súlyos félelemmel jár.** Ha azt érzed, hogy üldöznek, megfigyelnek, vagy mások el akarják tenni láb alól, és ez hónapok óta tart, nem a séma-olvasat a legfontosabb. Fordulj háziorvoshoz vagy pszichiáterhez. Ilyenkor egy szakember átnézheti, mi áll a háttérben; ez nem a te hibád, és a szakmai segítség nem jelenti, hogy „bolond” vagy.
+**Tartós gyanakvás, amely mások szerint is eltúlzott, és súlyos félelemmel jár.** Ha azt érzed, hogy üldöznek, megfigyelnek, vagy mások el akarják tenni láb alól, és ez hónapok óta tart, nem a séma-olvasat a legfontosabb. Fordulj háziorvoshoz vagy pszichiáterhez. Ilyenkor egy szakember átnézheti, mi áll a háttérben; ebben nem te vagy a hibás, és a szakmai segítség nem azt jelenti, hogy „bolond” vagy.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az átlagot hatfokú válaszokból számoljuk; a 2,7 alatti alacsony, a 4,3 feletti magas sáv a mi választásunk (a skála szélső harmadai), nem publikált küszöb. A felület a sávokat az átlagnál nem rajzolja fel, csak az átlagot és az 5–6-os válaszok számát mutatja; a fenti leírások a tájékozódást szolgálják.
+Az átlagot hatfokú válaszokból számoljuk; a 2,7 alatti alacsony, a 4,3 feletti magas sáv a mi választásunk (a skála szélső harmadai), nem publikált küszöb. A felület az átlagnál nem rajzol sávokat, csak az átlagot és az 5-ös, 6-os válaszok darabszámát mutatja; a fenti leírások a tájékozódást szolgálják.
 
 **Alacsony.** A legtöbb állítás nem illik rád. Alapesetben jóhiszemű vagy, nem várod, hogy kihasználnak, de ha a helyzet indokolja, éber tudsz maradni.
 
 **Közepes.** Vannak helyzetek vagy kapcsolatok, ahol erős az óvatosság, máshol nem. Érdemes megnézni, mi a közös a gyanakvást kiváltó helyzetekben: pénz, hierarchia, közelség, vagy egy bizonyos típusú ember?
 
-**Magas.** A gyanakvás gyakran ott húzódik a háttérben. Nem jellemhiba, nem betegség, csak azt jelzi, hogy a téma sok helyet foglal el nálad; segíthet, ha bizalmas emberrel vagy szakemberrel megbeszéled. A gyanakvás néha valódi tapasztalatból nőtt ki, és védelmet is adott.
+**Magas.** A gyanakvás gyakran ott húzódik a háttérben. Nem jellemhiba, nem betegség, csak azt jelzi, hogy a téma sok helyet foglal el nálad; segíthet, ha egy megbízható emberrel vagy szakemberrel átbeszéled. A gyanakvás néha valódi tapasztalatból nőtt ki, és védelmet is adott.
 
 ## Esetek
 
@@ -202,7 +202,7 @@ Ildikó végül egy mondatot ír: „Most nem tudok kölcsönt adni. Szívesen t
 
 [kérdés] Ha tudnád, hogy a kapcsolat kibírja, melyik kérést vagy határt mondanád ki először?
 
-**Mit mutat a három történet együtt?** A három ember három különböző módon védekezik: Katinka kontrollal, Rezső távolsággal, Ildikó beletörődéssel. Mindegyikben van valós elem (egy korábbi tapasztalat, egy sérülékeny kapcsolat, egy terhet jelentő családi minta) és van olyan rész is, amelyet a séma felerősít. A változás nem azt jelentette, hogy hirtelen mindenkiben megbíznak. Egy kis lépés volt, amelynek az eredményét meg lehetett figyelni. Katinkánál a kontroll helyét átvette egy közös szabály, Rezsőnél a távolságot egy apró őszinte mondat törte meg, Ildikónál a hallgatást egy kimondott határ. Egyiküknél sem tűnt el a félelem, de mindhárman tapasztaltak valamit, ami nem illett a régi jóslathoz. [modell] A sématerápiás elképzelés szerint az ilyen apró eltérések gyengíthetik a sémát, mert a gyanakvás mellé ellenkező adat is kerül; ez nem bizonyított mechanizmus.
+**Mit tanít együtt a három történet?** A három ember három különböző módon védekezik: Katinka kontrollal, Rezső távolsággal, Ildikó beletörődéssel. Mindegyikben van valós elem (egy korábbi tapasztalat, egy sérülékeny kapcsolat, egy terhet jelentő családi minta) és van olyan rész is, amelyet a séma felerősít. A változás nem azt jelentette, hogy hirtelen mindenkiben megbíznak. Egy kis lépés volt, amelynek az eredményét meg lehetett figyelni. Katinkánál a kontroll helyét átvette egy közös szabály, Rezsőnél a távolságot egy apró őszinte mondat törte meg, Ildikónál a hallgatást egy kimondott határ. Egyiküknél sem tűnt el a félelem, de mindhárman éltek át valamit, ami ellentmondott a régi jóslatnak. [modell] A sématerápiás elképzelés szerint az ilyen apró eltérések gyengíthetik a sémát, mert a gyanakvás mellé ellenkező adat is kerül; ez nem bizonyított mechanizmus.
 
 ## Kommunikációs példák
 
@@ -256,8 +256,8 @@ A bizalom nem kapcsoló, hanem fokozatos folyamat. Sokan, akiknek a séma erős,
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A hivatkozott munkák: Pilkington és mtsai (2021) és May és mtsai (2022) a gyermekkori nehézségek és a sémák összefüggéséről, Spithoven és mtsai (2017) a magány és az információfeldolgozás torzításáról, Xu és mtsai (2024) a kötődés, az ellenséges szándék tulajdonítása és az agresszió kapcsolatáról, Vaillancourt-Morel és mtsai (2023) a gyermekkori rossz bánásmód és a párkapcsolati érzékelt megértés összefüggéséről, Gazzellini és mtsai (2024) a megküzdési stílusok szerkezetéről, Zhang és mtsai (2023) a sématerápia hatásvizsgálatairól. Mind csoportszintű, az irányt nem döntik el.
+[kutatás] A hivatkozott munkák és témájuk: a gyermekkori nehézségek és a sémák összefüggéséről Pilkington és mtsai (2021), illetve May és mtsai (2022) írtak, a magány és az információfeldolgozás torzításáról Spithoven és mtsai (2017), Xu és mtsai (2024) a kötődés, az ellenséges szándék tulajdonítása és az agresszió kapcsolatáról, Vaillancourt-Morel és mtsai (2023) a gyermekkori rossz bánásmód és a párkapcsolati érzékelt megértés összefüggéséről, Gazzellini és mtsai (2024) a megküzdési stílusok szerkezetéről, Zhang és mtsai (2023) a sématerápia hatásvizsgálatairól. Valamennyi csoportszintű eredmény, az irányt egyik sem dönti el.
 
 A sématerápia hatékonyságát összegző metaanalízis személyiségzavarral élők klinikai vizsgálataira épül, nem önismereti kérdőívekre. A megküzdési stílusok háromfaktoros szerkezetét (behódolás, elkerülés, túlkompenzálás) Gazzellini és mtsai (2024) 602 fős olasz felnőtt mintán támasztották alá, de ez nem a PSYCHE kérdőívének validálása.
 
-A fejezet korlátai: szakember nem lektorálta, a tételek fordítását senki nem vetette össze egyenként az eredetivel, a sávhatárokat az oldal húzza meg. A bizalmatlanságról szóló kutatások többnyire önbeszámolóra és egyszeri felmérésre épülnek. Az oldal nem dönti el, ért-e bántalmazás, és szakembert nem helyettesít. Ha a gyanakvás tartós rettegéssé vagy reménytelenséggé fajul, vagy önsértő gondolat jelenik meg, beszélj háziorvossal vagy pszichológussal. A Lelki Elsősegély Telefonszolgálat 116-123 éjjel-nappal hívható; közvetlen veszélyben 112.
+Korlátok: szakmai lektor nem olvasta, a tételek fordítását senki nem vetette egybe tételenként az angol eredetivel, a sávhatárokat az oldal jelöli ki. A bizalmatlanságról szóló kutatások többnyire önbeszámolóra és egyszeri felmérésre épülnek. Az oldal nem állapítja meg, hogy bántalmaztak-e, és szakembert nem helyettesít. Ha a gyanakvásod tartós rettegéssé vagy reménytelenséggé mélyül, vagy önsértésre utaló gondolat tűnik fel, fordulj háziorvoshoz vagy pszichológushoz. A Lelki Elsősegély Telefonszolgálat a 116-123-as számon a nap bármely órájában elérhető; közvetlen veszélyben a 112 hívható.

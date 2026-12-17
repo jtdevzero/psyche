@@ -14,7 +14,7 @@ updated: 2026-12-14
 
 [példa] Valaki megdicsér egy előadás után, te pedig már a következő mondatnál azon gondolkodsz, mit vett észre belőle, amit te is látsz magadon. A dicséretet elteszed, de nem hiszed el. Hazafelé fejben lejátszod azt a két helyet, ahol megakadtál. A többiek már rég mást csinálnak.
 
-[modell] A sématerápia a fogyatékosság / szégyen sémáját azzal a mély meggyőződéssel írja le, hogy valami alapvetően hibás, értéktelen vagy szeretetre méltatlan vagy bennem, és ha ezt mások meglátnák, elfordulnának tőlem. A „fogyatékosság” itt nem testi vagy értelmi állapotot jelent, hanem azt az érzést, hogy valami hiányzik belőlem ahhoz, hogy teljes értékű legyek.
+[modell] A sématerápia a fogyatékosság / szégyen sémáját azzal a mély meggyőződéssel írja le, hogy valami alapvetően hibás, értéktelen vagy szeretetre méltatlan vagy bennem, és ha ezt mások meglátnák, elfordulnának tőlem. A „fogyatékosság” szó ebben a sémában nem testi vagy értelmi állapotra utal, hanem azt az érzést, hogy valami hiányzik belőlem ahhoz, hogy teljes értékű legyek.
 
 A skálán kapott szám azt jelzi, mennyire ismerős ez az önkép. Azt nem mondja meg, hogy valóban van-e rajtad valami szégyellnivaló: a szégyen gyakran a legrokonszenvesebb embereket is megtalálja. A fejezet abban segít, hogy elkülöníthesd a belső ítélőt attól, ami valójában rólad igaz.
 
@@ -22,9 +22,9 @@ A skálán kapott szám azt jelzi, mennyire ismerős ez az önkép. Azt nem mond
 
 ## Mit mér a skála, és mit nem {d}
 
-Az állítások arra kérdeznek rá, mennyire tartod magad hibásnak, szeretetre méltatlannak vagy kevesebbnek másoknál, és mennyire félsz, hogy a „valódi” éned napvilágra kerül. A hatfokú válaszokat átlagoljuk. Jeffrey Young sématerápiás modellje a háttér; a magyar szöveg helyi fordítás, tételenként nem vetettük össze az eredetivel. Hazai mintán végzett pszichometriai ellenőrzést nem találtunk.
+Az állítások arra kérdeznek rá, mennyire tartod magad hibásnak, szeretetre méltatlannak vagy kevesebbnek másoknál, és mennyire félsz, hogy a „valódi” éned napvilágra kerül. A hatfokú válaszokat átlagoljuk. Jeffrey Young sématerápiás modellje a háttér; a magyar szöveg saját, helyi fordítás, amelyet tétel szerint nem hasonlítottunk az eredetihez. Hazai mintán végzett pszichometriai ellenőrzést nem találtunk.
 
-Hasznos tudni, mit nem mér. Nem méri a tényleges teljesítményedet vagy értékedet: a szégyen és a valós képességek között sokkal lazább a kapcsolat, mint hinnéd. Nem méri a múltadat sem, csak azt, hogyan ítéled meg ma magad. És nem dönti el, hogy egy adott szégyenérzet jogos bűntudatból vagy tévedésből ered-e: aki valóban kárt okozott, annak a bűntudata lehet helyénvaló, a szégyen viszont az egész személyre vonatkozik, és ritkán segít jóvátenni valamit.
+Hasznos tudni, mit nem mér. Nem méri a tényleges teljesítményedet vagy értékedet: a szégyen és a valós képességek között sokkal lazább a kapcsolat, mint hinnéd. Nem méri a múltadat sem, csak azt, hogyan ítéled meg ma magad. Azt sem tudja megmondani, hogy egy adott szégyenérzet jogos bűntudatból vagy tévedésből táplálkozik-e: aki valóban kárt okozott, annak a bűntudata lehet helyénvaló, a szégyen viszont az egész személyre vonatkozik, és ritkán segít jóvátenni valamit.
 
 ## Hogyan működik {d}
 
@@ -32,7 +32,7 @@ A szégyen sémája belső figyelőrendszerként működik. Folyamatosan azt mé
 
 [példa] Új munkahelyen a vezető rád néz, és csak ennyit mond: „Ezt még átnézzük.” A fejedben már a bizonyíték áll: nem vagy elég jó. Hirtelen forróság, torokszorítás, a tekinteted lesüllyed. A délután hátralévő részében óvatosabban beszélsz, kevesebbet kérdezel. A kolléga ebből azt látja, hogy visszahúzódó vagy, a vezető azt, hogy talán nem érdekel a feladat. A kör bezárult.
 
-[kutatás] A szégyenkutatás egyik nagy áttekintése 108 vizsgálatot és 22 411 résztvevőt összegzett. A szégyen erősebben függött össze a depressziós tünetekkel (r = 0,43), mint a bűntudat (r = 0,28), és a külső szégyen, amikor magadat mások szemén át látod rossznak, erősebb összefüggést mutatott (r = 0,56), mint a belső (r = 0,42). Az adatok korrelációsak, a szerzők óvatosan fogalmaznak az okságról.
+[kutatás] A szégyenkutatás egyik nagy áttekintése 108 vizsgálatot és 22 411 résztvevőt összegzett. A bűntudathoz képest (r = 0,28) a szégyen erősebben kötődött a depressziós tünetekhez (r = 0,43); a külső szégyen, amikor magadat mások szemén át látod rossznak, erősebb összefüggést mutatott (r = 0,56), mint a belső (r = 0,42). Az adatok korrelációsak, a szerzők óvatosan fogalmaznak az okságról.
 
 [magyarázat] Ez azt sugallhatja, hogy a külső szemlélet fontos szerepet kaphat a szégyenben, de a korrelációból ok nem olvasható ki. Ha így van, érthető, miért nehéz kimondani azt, amiről szégyellünk beszélni: a megosztás kockázatnak tűnik, a titok pedig a szégyent éppen fenntartja.
 
@@ -40,15 +40,15 @@ A kör két ponton törhető meg: a belső mondatnál (amikor észreveszed az í
 
 ## Honnan alakulhat ki {d}
 
-Hogy a szégyen honnan jött, arról a kérdőív nem árulkodik. Az alábbi utak mind elképzelhetők, egyik sem biztos.
+Hogy a szégyen honnan jött, arról a kérdőív nem árulkodik. Az alábbi utak közül bármelyik lehetséges, de egyik sem bizonyos.
 
-[modell] Az elmélet szerint a szégyen sémája gyakran olyan környezetben szilárdul meg, ahol a gyerek értékét teljesítményhez, megfelelő viselkedéshez vagy külső szabályokhoz kötötték, ahol sokat bírálták, megszégyenítették vagy elutasították, vagy ahol egy családi titok, függőség, betegség, anyagi gond miatt szégyen vette körül a családot. Hatása lehet egy kortárscsoport kiközösítésének, bántalmazásának vagy gúnyolódásnak is, amelyet a gyerek magáról szóló ítéletként él meg.
+[modell] Az elmélet szerint a szégyen sémája gyakran olyan környezetben szilárdul meg, ahol a gyerek értékét teljesítményhez, megfelelő viselkedéshez vagy külső szabályokhoz kötötték, ahol sokat bírálták, megszégyenítették vagy elutasították, vagy ahol egy családi titok, függőség, betegség, anyagi gond miatt szégyen vette körül a családot. Hatással lehet egy kortárscsoport kiközösítése is, bántalmazásának vagy gúnyolódásnak is, amelyet a gyerek magáról szóló ítéletként él meg.
 
-[kutatás] Egy felnőtt mintákat összegző, kiterjedt áttekintés az ártalmas gyerekkori élmények és a korai maladaptív sémák között kapcsolatot talált. Serdülőkori vizsgálatok metaanalízise (12 vizsgálat) szerint az érzelmi bántalmazás kis–közepes mértékben összefüggött a sémapontszámokkal (például az Érzelmi depriváció sémával r = 0,33; May és mtsai, 2022); a Fogyatékosság / szégyen sémára vonatkozó külön értéket az összefoglaló nem közöl, így azt itt nem idézzük. Ezek az eredmények csoportszintűek és többnyire keresztmetszetiek, ezért egyéni életútról nem mondanak ki semmit.
+[kutatás] Felnőtt mintákat összegző, kiterjedt áttekintés összefüggést talált a korai maladaptív sémák és a károsító gyerekkori élmények között. Serdülőkori vizsgálatok metaanalízise (12 vizsgálat) szerint az érzelmi bántalmazás kis–közepes mértékben összefüggött a sémapontszámokkal (például az Érzelmi depriváció sémával r = 0,33; May és mtsai, 2022); a Fogyatékosság / szégyen sémára vonatkozó külön értéket az összefoglaló nem közöl, így azt itt nem idézzük. Ezek az eredmények csoportszintűek és többnyire keresztmetszetiek, ezért egyéni életútról nem mondanak ki semmit.
 
-[magyarázat] Ezek az utak együtt is működhetnek. Egy érzékeny gyerek már egy kisebb kritikát is mélyen átél, a kiemelkedően teljesítő gyerek pedig azt tanulhatja meg, hogy annyit ér, amennyit nyújt. Felnőttként egy megalázó párkapcsolat vagy munkahely tovább erősítheti. És az is lehet, hogy a szégyen nem a múltból ered, hanem egy jelenlegi, tényleg bíráló közegből.
+[magyarázat] Ezek az utak együtt is működhetnek. Egy érzékeny gyerek már egy kisebb kritikát is mélyen átél, a kiemelkedően teljesítő gyerek pedig azt tanulhatja meg, hogy annyit ér, amennyit nyújt. Felnőttként egy megalázó párkapcsolat vagy munkahely tovább erősítheti. Az is elképzelhető, hogy a szégyen nem a múltból származik, hanem egy jelenlegi, tényleg bíráló közegből.
 
-[kutatás] Serdülőkori mintán (699 fő, klinikai és nem klinikai) a kapcsolat megszakadásához és elutasításhoz kötődő sémák, köztük a szégyen, mind a befelé forduló, mind a kifelé forduló problémákkal összefüggtek, és ezt a megküzdési válaszok, valamint a sémamódok közvetítették (van Wijk-Herbrink és mtsai, 2018). A vizsgálat keresztmetszeti, és nem mutat egyéni utat.
+[kutatás] Serdülőkori mintán (699 fő, klinikai és nem klinikai) a kapcsolat megszakadásához és elutasításhoz kötődő sémák, köztük a szégyen, egyaránt összefüggtek a befelé és a kifelé forduló problémákkal, és ezt a megküzdési válaszok, valamint a sémamódok közvetítették (van Wijk-Herbrink és munkatársai, 2018). A vizsgálat keresztmetszeti, és nem mutat egyéni utat.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -130,7 +130,7 @@ A fenntartó kör közös vonása, hogy a védekezés elejét veszi annak, hogy 
 
 **Kudarc.** A kudarcséma a teljesítményről szól, a szégyenséma az értékről. Gyakran járnak együtt, mégis különböznek: a sikeres ember is szégyellheti magát.
 
-**Hosszan tartó levertség.** Ha a szégyen mellé heteken át tartó üresség, érdeklődésvesztés, kilátástalanság vagy önsértő gondolat jön, a kérdés már túlmutat a sémán. Szólj háziorvosnak vagy pszichológusnak; sürgős esetben a 116-123 hívható.
+**Hosszan tartó levertség.** Ha a szégyen mellé heteken át tartó üresség, érdeklődésvesztés, kilátástalanság vagy önsértő gondolat jön, a kérdés már túlmutat a sémán. Fordulhatsz a háziorvosodhoz vagy egy pszichológushoz; sürgős esetben a 116-123 hívható.
 
 **Testképzavar vagy evészavar.** Ha a szégyen elsősorban a testtel, evéssel vagy súlylyal kapcsolatos, és ez uralja a mindennapokat, érdemes szakemberhez fordulni.
 
@@ -138,13 +138,13 @@ A fenntartó kör közös vonása, hogy a védekezés elejét veszi annak, hogy 
 
 A pontszám egyszerű átlag. A 2,7 és 4,3 körüli sávhatár a skála harmadolásából jön, helyi megállapodás, nem szakirodalmi érték.
 
-A YSQ-ban az átlag mellett az 5–6-os válaszok száma és aránya kiegészítő mutató: azt mutatja, hány tételnél jelöltél a két legmagasabb fokot. Két ember ugyanazt az átlagot kaphatja úgy, hogy az egyiknek néhány tétel nagyon erős, a másiknak sok tétel közepes. Ez a mutató sem határérték és nem diagnosztikus; azt segít látni, mely állítások súlyosak számodra, és a Fogyatékosság / szégyen tételeinél is érdemes megnézni, melyiknél jelöltél 5-öst vagy 6-ost, és utána azt a helyzetet átgondolni.
+Az átlag mellett az eredményben kiegészítésként ott van az is, hányszor és milyen arányban választottad az 5-öst vagy a 6-ost: ebből látszik, hány tételnél jelölted a két legmagasabb fokot. Két ember ugyanazt az átlagot kaphatja úgy, hogy az egyiknek néhány tétel nagyon erős, a másiknak sok tétel közepes. Ez sem határérték, és diagnosztikai jelzésnek sem szolgál; azt segít látni, mely állítások súlyosak számodra, és a Fogyatékosság / szégyen tételeinél is érdemes megnézni, melyiknél jelöltél 5-öst vagy 6-ost, és utána azt a helyzetet átgondolni.
 
 **Alacsony.** Az állítások többsége távol áll tőled. Alapvetően rendben lévőnek érzed magad, és a hibáidat is elbírod. Egy-egy helyzetben persze előjöhet a szégyen, ez természetes.
 
 **Közepes.** Bizonyos helyzetekben (munka, külső, kapcsolatok) erősebb a belső ítélő, máshol nem. Érdemes megfigyelni, melyik területen jelentkezik leginkább, és kitől félsz a legjobban a megítéléstől.
 
-**Magas.** A szégyen sok döntésedet és kapcsolatodat befolyásolja. Ez nem bizonyítja, hogy valóban hibás vagy, és nem is betegség jele; azt mutatja, hogy a téma sok energiádat leköti, és jó lehet átbeszélni egy bizalmas emberrel vagy szakemberrel. A kérdőív pillanatnyi állapotot rögzít, egy friss megszégyenülés, kudarc vagy szakítás ideiglenesen emelheti.
+**Magas.** A szégyen sok döntésedet és kapcsolatodat befolyásolja. Ez nem bizonyítja, hogy valóban hibás vagy, és nem is betegség jele; azt mutatja, hogy a téma sok energiádat leköti, és jó lehet átbeszélni egy hozzád közel álló személlyel vagy egy szakemberrel. A kérdőív csak egy adott pillanatot rögzít, egy friss megszégyenülés, kudarc vagy szakítás ideiglenesen emelheti.
 
 A szám tehát nem ítélet, hanem kiindulópont. Ha később újra kitöltöd, érdemes nem az egyetlen értéket nézni, hanem azt, mely állításoknál jelöltél következetesen magasat, és milyen helyzetekben kapcsol be leginkább a belső ítélőbíró. Az ilyen mintázat többet mond a szégyenedről, mint bármelyik átlag, és megmutatja, hol érdemes a legkisebb, legbiztonságosabb lépéssel kezdeni.
 
@@ -186,7 +186,7 @@ Zita beleegyezik, hogy az egyik képet, amelyet nem érez kiemelkedőnek, megmut
 
 A kritikus visszajelzés és a szégyen különböző dolgok. Az első információt ad, a második ítéletet.
 
-[kérdés] Mit tennél, ha biztosan tudnád, hogy a visszajelzés a munkádra szól, és nem rád?
+[kérdés] Hogyan reagálnál, ha biztosan tudnád: a visszajelzés a munkádra vonatkozik, és nem rád?
 
 ### Margit, 58 éves, adminisztrátor
 
@@ -207,7 +207,7 @@ A szégyen néha úgy szól, hogy nem „érdemled”, nem hogy nem „akarod”
 
 [kérdés] Mi az az apró dolog, amit szeretnél, de eddig nem kértél?
 
-Közös bennük: Bence túlteljesít, Zita elbújik, Margit összehúzza magát. Ugyanazt védik mindhárman: azt a hitet, hogy a hiba lelepleződése az elfogadás végét jelenti. A szégyen egyiküknél sem szűnt meg; egy apró, kockázatos lépés után viszont olyan tapasztalatot kaptak, amely nem illett a régi jóslathoz. [magyarázat] Az ilyen kisebb, nem a jóslatnak megfelelő tapasztalatok gyengíthetik a sémát, de ezt ez a három kitalált történet nem bizonyítja.
+Közös bennük: Bence túlteljesít, Zita elbújik, Margit összehúzza magát. Ugyanazt védik mindhárman: azt a hitet, hogy a hiba lelepleződése az elfogadás végét jelenti. A szégyen egyiküknél sem szűnt meg; egy apró, kockázatos lépés után viszont olyan tapasztalatot kaptak, amely ellentmondott a régi jóslatnak. [magyarázat] Az ilyen kisebb, nem a jóslatnak megfelelő tapasztalatok gyengíthetik a sémát, de ezt ez a három kitalált történet nem bizonyítja.
 
 ## Kommunikációs példák
 
@@ -229,7 +229,7 @@ Mindegyik lépés kicsi, és bármikor abbahagyható. Ha nagyon fáj, ne erőlte
 
 Gondolj egy helyzetre, amikor szégyent éreztél. Jegyezd le szó szerint, mit mondott a belső hang, aztán azt is, mit mondana ugyanerre egy jóindulatú barát.
 
-*Vigyázz:* ha a hang kegyetlen, vagy önsértő gondolatot hoz, ne folytasd egyedül: hívd a 116-123-at, közvetlen veszélyben a 112-t.
+*Vigyázz:* ha a belső hang könyörtelen, vagy önsértő gondolat kíséri, szakítsd meg a feladatot, és ne maradj magadra vele: a 116-123 felhívható, azonnali veszély esetén a 112.
 
 ### 2. Bűntudat vagy szégyen?
 
@@ -241,11 +241,11 @@ Vegyél egy hibát. Írd fel, mi volt a konkrét tett, és mi hozható helyre be
 
 ### 3. Egy kis megosztás
 
-*Cél:* kipróbálni, mi történik, ha megmutatsz valamit magadból. *Ráfordítás:* egy hét.
+*Cél:* kipróbálni, mi történik, ha megmutatsz valamit magadból. *Ráfordítás:* hét nap.
 
-Válassz egy embert, akivel biztonságos a kapcsolatod, és egy kis, nem túl kényes dolgot magadról. Oszd meg vele. Figyeld meg a saját testi reakciódat és a másik válaszát.
+Keress valakit, akivel biztonságos a kapcsolatod, és egy kis, nem túl kényes dolgot magadról. Oszd meg vele. Figyeld meg a saját testi reakciódat és a másik válaszát.
 
-*Vigyázz:* ne a legkényesebb témával indíts. Ha a válasz bántó, az a kapcsolatról árul el valamit, nem rólad. A traumához vagy bántalmazáshoz kötődő szégyent ne egyedül, hanem pszichológussal vagy pszichoterapeutával dolgozd fel; első lépésként a háziorvosod vagy az egészségbiztosítós pszichiátriai járóbeteg-szakrendelés segíthet, és a 116-123-as Lelki Elsősegély Telefonszolgálat is hívható, ha kevés a támaszod.
+*Vigyázz:* ne a legkényesebb témával indíts. Ha a válasz bántó, ez a kapcsolatról mond el valamit, nem rólad. A traumához vagy bántalmazáshoz kötődő szégyent ne egyedül, hanem pszichológussal vagy pszichoterapeutával dolgozd fel; első lépésként a háziorvosod vagy az egészségbiztosítós pszichiátriai járóbeteg-szakrendelés segíthet, és ha kevés a támaszod, a Lelki Elsősegély Telefonszolgálattal (116-123) is beszélhetsz.
 
 ### 4. Önegyüttérző levél
 
@@ -261,12 +261,12 @@ A fejezet utolsó része a szégyen és a rejtőzködés kapcsolatáról szól; 
 
 A szégyen természete, hogy elrejtésre késztet, a rejtőzködés viszont fenntartja a hiedelmet, hogy a rejtett rész elfogadhatatlan. A változás ritkán a teljes feltárással indul. Egy megbízható embernek kimondott kisebb nehézség már megmutatja, hogy a kapcsolat kibírja a valóságot, és ez a tapasztalat lassan átrajzolja a „ha látnának, elfordulnának” meggyőződést.
 
-[kérdés] Mi az a dolog, amelyet régóta rejtegetsz, és kinek a reakcióját képzeled el, ha elmondanád? Érdemes azt is megnézni, mennyire tükrözi a képzelt reakció a valódi tapasztalatodat, és mennyire a séma régi hangját. Ha ez a titok fájdalmas, vagy bántalmazáshoz, erőszakhoz kapcsolódik, ne egyedül próbáld feldolgozni: szakemberrel együtt érdemes elővenni. Ha közben lehetetlennek érzed a továbbélést, hívd a 116-123-at, közvetlen veszélyben a 112-t.
+[kérdés] Mi az a dolog, amelyet régóta rejtegetsz, és kinek a reakcióját képzeled el, ha elmondanád? Érdemes azt is megnézni, mennyire tükrözi a képzelt reakció a valódi tapasztalatodat, és mennyire a séma régi hangját. Ha ez a titok fájdalmas, vagy bántalmazáshoz, erőszakhoz kapcsolódik, ne egyedül próbáld feldolgozni: szakemberrel együtt érdemes elővenni. Ha közben azt érzed, hogy nem bírod tovább, a 116-123 felé fordulhatsz; közvetlen veszélyben a 112 az elérhető szám.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Az idézett munkák: a szégyen és a depresszió összefüggése (108 vizsgálatot összegző elemzés), az önegyüttérzés és a lelki tünetek kapcsolata (14 vizsgálat, 20 minta, r = −0,54; MacBeth és Gumley, 2012), az önkritika és a szégyen szerepe az evészavarokban, az elutasításhoz és kapcsolatvesztéshez kötődő sémák és a serdülőkori nehézségek kapcsolata, végül az együttérzés-alapú beavatkozások hatása.
+[kutatás] Az idézett munkák témái: a szégyen és a depresszió összefüggése (108 vizsgálatot összegző elemzés), az önegyüttérzés és a lelki tünetek kapcsolata (14 vizsgálat, 20 minta, r = −0,54; MacBeth és Gumley, 2012), az önkritika és a szégyen szerepe az evészavarokban, az elutasításhoz és kapcsolatvesztéshez kötődő sémák és a serdülőkori nehézségek kapcsolata, végül az együttérzés-alapú beavatkozások hatása.
 
 [kutatás] Az együttérzésalapú beavatkozásokat 21 randomizált vizsgálat (1285 résztvevő) összegzése szerint az önegyüttérzés (d = 0,70) és a depresszió (d = 0,64) mutatói a kontrollcsoporthoz képest kedvezően változtak. A szerzők szerint a bizonyítékok jórészt kis mintákra épülnek. A sématerápia személyiségzavarokban mért hatásáról szóló metaanalízis (8 randomizált vizsgálat, 587 fő) közepes átlagos hatást talált (g = 0,359; Zhang és mtsai, 2023). Egyik sem önismereti kérdőívről szól, és nem bizonyítja, hogy egy gyakorlat vagy egy fejezet ugyanilyen hatást hoz.
 
-Mielőtt továbblépsz: ez nem klinikai eszköz. A magyar tételek fordítását nem vetettük össze egyenként az eredetivel, a sávhatárokat az oldal húzza meg. A szégyenkutatások nagy része kérdőíves pillanatkép, így nem dönti el, mi mit okoz. Ha a szégyen mellé hetekig tartó reménytelenség, önsértő gondolat vagy cselekvésképtelen levertség jön, szólj háziorvosnak vagy pszichológusnak. A Lelki Elsősegély Telefonszolgálat éjjel-nappal hívható a 116-123-on; közvetlen életveszélyben a 112.
+Mielőtt továbblépsz: ez nem klinikai eszköz. A magyar tételeket tételenként nem vetettük egybe az angol eredetivel, a sávhatárokat pedig az oldal jelöli ki. A szégyenkutatások nagy része kérdőíves pillanatkép, így nem dönti el, mi mit okoz. Ha a szégyen mellé hetekig tartó reménytelenség, önsértő gondolat vagy cselekvésképtelen levertség jön, kérj időpontot háziorvosnál vagy pszichológusnál. A Lelki Elsősegély Telefonszolgálat a nap minden órájában várja a hívásokat a 116-123-on; közvetlen életveszély esetén 112.

@@ -24,9 +24,9 @@ A szám azt jelzi, hogy a belső békéd mennyire függ mások helyeslésétől.
 
 ## Mit mér a skála, és mit nem {d}
 
-A tételek arra keresik a választ, mennyire számít neked mások elismerése, mennyire igazítod hozzá a viselkedésedet ahhoz, ahogy megítélnek, és mennyire érzed úgy, hogy az értéked külső jelzéseken (pénz, rang, külső, népszerűség) múlik. Az eredmény a hatfokú válaszok átlaga. Elméleti háttere Young sématerápiás modellje; a magyar szöveg helyi fordítás, hitelesített validáció nem ismert hozzá.
+A tételek arra keresik a választ, mennyire számít neked mások elismerése, mennyire igazítod hozzá a viselkedésedet ahhoz, ahogy megítélnek, és mennyire érzed úgy, hogy az értéked külső jelzéseken (pénz, rang, külső, népszerűség) múlik. A pontszámot a hatfokú válaszaid átlagából kapod. Elméleti alapja Young sématerápiás modellje; a magyar nyelvű szöveg helyi fordítás, és nem ismerünk hozzá hitelesített validációt.
 
-A tizennégy tétel nagyjából négy témát érint: azt, hogy mindenki szeressen és helyeseljen, a külső jelekre (pénz, rang, külső, népszerűség) épülő értéket, a megfelelést mások elvárásaihoz, és azt, hogy a kritika vagy a hallgatás nem a viselkedésedet, hanem az értékedet érinti. Az átlag mellett kiegészítő mutató, hogy a tételek hány százalékára adtál 5-ös vagy 6-os választ; például 14 tételből 6 ilyen válasz 43%. Ez nem határérték és nem diagnózis, csak azt mutatja, hány állításra mondtad, hogy erősen igaz rád, és az átlagtól eltérő képet adhat: egy mérsékelt átlag mögött lehet néhány nagyon erős állítás.
+A tizennégy tétel nagyjából négy témát érint: azt, hogy mindenki szeressen és helyeseljen, a külső jelekre (pénz, rang, külső, népszerűség) épülő értéket, a megfelelést mások elvárásaihoz, és azt, hogy a kritika vagy a hallgatás nem a viselkedésedet, hanem az értékedet érinti. Az átlagot kiegészíti egy másik mutató is: a tételek hány százalékára válaszoltál 5-össel vagy 6-ossal; például 14 tételből 6 ilyen válasz 43%. Ez nem határérték és nem diagnózis, csak azt mutatja, hány állításra mondtad, hogy erősen igaz rád, és az átlagtól eltérő képet adhat: egy mérsékelt átlag mögött lehet néhány nagyon erős állítás.
 
 Nem azt méri, hogy hiú vagy-e, és nem is személyiségzavar-jelző. Aki szereti a visszajelzést, még nem él ebben a sémában: a kérdés az, hogy elviseled-e, ha elmarad. A skála nem különíti el, hogy az elismerést a bizonytalanság, a kultúra vagy a szakmád (színész, eladó, vezető) hajtja. Kényszeres közösségimédia-használatot, társas szorongást vagy narcizmust sem mér, bár ezekkel kapcsolódhat.
 
@@ -48,17 +48,17 @@ A minta nem mindig látványos. Sokan csendes, szorgalmas emberként élik meg: 
 
 Hogy nálad honnan jön ez a minta, azt a kérdőív nem tudja. Az alábbi utak közül akár több is igaz lehet, de egyikről sem biztos.
 
-[modell] Az elmélet szerint a séma olyan környezetben erősödhet, ahol a szeretet vagy a figyelem feltételekhez volt kötve: a gyereket a teljesítményéért, a jó viselkedéséért vagy a megjelenéséért dicsérték, a „csak úgy” szeretet pedig kevésbé volt tapasztalható. Más útvonalon a család a státuszt, a tekintélyt, a „mit szólnak a szomszédok” szempontját emelte kiemelt értékké. Egy harmadik lehetőség a kortárs környezet: ahol az elfogadottság az iskolai vagy baráti közegben a dolgok mércéje volt, ott a visszajelzésre való ráállás is megerősödhetett. A kisebbségi vagy bizonytalan helyzet, amelyben az elfogadás tétje magas, szintén szerepelhet.
+[modell] Az elmélet alapján erre a sémára az adhat táptalajt, ha a szeretet vagy a figyelem feltételekhez kötődött: a gyereket a teljesítményéért, a jó viselkedéséért vagy a megjelenéséért dicsérték, a „csak úgy” szeretet pedig kevésbé volt tapasztalható. Más útvonalon a család a státuszt, a tekintélyt, a „mit szólnak a szomszédok” szempontját emelte kiemelt értékké. Egy harmadik lehetőség a kortárs környezet: ahol az elfogadottság az iskolai vagy baráti közegben a dolgok mércéje volt, ott a visszajelzésre való ráállás is megerősödhetett. A kisebbségi vagy bizonytalan helyzet, amelyben az elfogadás tétje magas, szintén szerepelhet.
 
-[kutatás] Pilkington és mtsai (2021) 33 vizsgálatot összegző metaanalízise szerint a felnőttkori sémapontok kis és nagy közötti korrelációt mutattak a gyermekkori elhanyagolással és bántalmazással, de a vizsgálatok közül csak egy volt hosszmetszeti. Ez nem mondja meg, hogy veled mi történt, és nem erre az egy sémára vonatkozik; az eredet nálad más útvonalon is alakulhatott.
+[kutatás] A Pilkington és mtsai (2021) által összegzett 33 vizsgálatban a felnőttkori sémapontok a gyermekkori elhanyagolással és bántalmazással kis és nagy közötti korrelációban álltak; hosszmetszeti elrendezésű azonban csupán egyetlen vizsgálat volt. Ebből nem derül ki, hogy veled mi történt, és nem erre az egy sémára vonatkozik; az eredet nálad más útvonalon is alakulhatott.
 
-[kutatás] A szociális szorongás kutatásában a negatív megítéléstől való félelem központi kognitív elem. Egy 2026-os metaanalízis 143 vizsgálat 146 független mintáját (N = 80 285) összegezve közepes pozitív összefüggést talált a negatív megítéléstől való félelem és a szociális szorongás között (r = 0,53; 95%-os CI: 0,50–0,55). A kapcsolat nyugati mintákban erősebb volt (r = 0,59), mint keletiekben (r = 0,52). A heterogenitás nagy volt (I² = 88,6%).
+[kutatás] A szociális szorongás kutatásában a negatív megítéléstől való félelem központi kognitív elem. Egy 2026-os metaanalízis 143 vizsgálat 146 független mintáját (N = 80 285) összegezte, és a szociális szorongás és a negatív megítéléstől való félelem között közepes pozitív összefüggést talált (r = 0,53; 95%-os CI: 0,50–0,55). Ez a kapcsolat nyugati mintákban erősebb volt (r = 0,59), mint keletiekben (r = 0,52). A heterogenitás nagy volt (I² = 88,6%).
 
 [magyarázat] Az elismeréskeresés és a szociális szorongás nem azonos, de átfedhetnek: mindkettő a mások véleményére hangolt figyelemből táplálkozik. A korrelációs adat nem mutatja az irányt.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-Itt a feltétel nélküli elfogadás hiányzik: annak átélése, hogy akkor is értékes vagy, ha nem tűnsz ki, nem teljesítettél, és senki sem tapsol.
+Itt a feltétel nélküli elfogadás hiányzik: annak átélése, hogy értékes maradsz akkor is, ha nem tűnsz ki, nem teljesítettél, és senki sem tapsol.
 
 **Feltétel nélküli értékesség.** Átéled, hogy a puszta létezésed is elég a kapcsolathoz.
 
@@ -114,7 +114,7 @@ A fenntartó kör: a megerősítés ideiglenes megnyugvást ad, ami megerősíti
 
 **Barátság.** Sok barátod lehet, de kevés olyan, akinek az igazi arcodat mutatod. A közösségben a kedvelt szerepbe zárkózol.
 
-**Megjelenés és test.** Az öltözet, az edzés vagy a külső alakítása mögött lehet a külső elfogadás igénye is, de sokféle más ok is állhat (egészség, öröm, kifejezés); ezt a kérdőívből nem lehet megtudni. Ha a testképpel kapcsolatos gondolatok uralják a napjaidat, vagy az étkezéssel, mozgással kapcsolatos kényszer jelenik meg, érdemes pszichológushoz vagy háziorvoshoz fordulni; nem kell megvárnod, hogy „elég súlyos” legyen.
+**Megjelenés és test.** Az öltözet, az edzés vagy a külső alakítása mögött lehet a külső elfogadás igénye is, de sokféle más ok is állhat (egészség, öröm, kifejezés); ezt a kérdőívből nem lehet megtudni. Ha a testképpel kapcsolatos gondolatok uralják a napjaidat, vagy az étkezéssel, mozgással kapcsolatos kényszer jelenik meg, jó ötlet pszichológushoz vagy háziorvoshoz fordulnod; nem szükséges kivárnod, amíg „elég súlyos” lesz.
 
 **Online tér.** A közösségi média azonnali, számszerű visszajelzést ad, ezért alkalmas lehet az elismeréskeresés fenntartására. Ha az online visszajelzés ellenőrzése szorongást kelt, elviszi az alvásod vagy a munkád idejét, vagy nem tudod abbahagyni, érdemes szakemberrel beszélned róla.
 
@@ -140,7 +140,7 @@ A fenntartó kör: a megerősítés ideiglenes megnyugvást ad, ami megerősíti
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az átlag 1 és 6 közé esik. A 2,7 és a 4,3 az oldal saját sávhatára, nem közölt klinikai határérték.
+Az átlagos pontszám 1 és 6 között mozog. A 2,7-es és a 4,3-as érték az oldal saját sávhatára, nem publikált klinikai küszöb.
 
 **Alacsony (2,7 alatt).** A külső visszajelzés örömet okoz, de nem ez dönti el, mennyire tartod magad. Nem közömbös neked, mit mondanak, de te választod ki, mit veszel komolyan.
 
@@ -198,7 +198,7 @@ Sokan azt hiszik, hogy ha elérnek egy célt (előléptetés, elismerés, népsz
 
 ## Mikor érdemes segítséget kérni?
 
-Ha az elismerés hiánya tartósan szorongással tölt el, értéktelennek érzed magad, kerülöd a megmérettetést, vagy a megfelelésben elveszíted a kapcsolatot a saját vágyaiddal, keress pszichológust vagy sématerápiában jártas szakembert. Ez nem ítélet: a mintát jól ismerik, és formálható.
+Ha az elismerés hiánya tartósan szorongással tölt el, értéktelennek érzed magad, kerülöd a megmérettetést, vagy a megfelelésben elveszíted a kapcsolatot a saját vágyaiddal, fordulj pszichológushoz, vagy olyan szakemberhez, aki a sématerápiát ismeri. Ez nem ítélet: a mintát jól ismerik, és formálható.
 
 ## Esetek
 
@@ -234,7 +234,7 @@ A mentora egyszer megkérdezi:
 > „Akkor nem lennék senki.”
 > „Szerinted az, aki a családodnak vagy, ugyanaz?”
 
-Tamás nem szól. A következő héten túrázni megy a lányával, és egy napot telefon nélkül tölt. Este ezt mondja a feleségének: „Furcsa volt, hogy senki nem nézett fel rám. De jó volt.”
+Tamás nem szól. A következő héten túrázni megy a lányával, és egy napot telefon nélkül tölt. Este ezt mondja a feleségének: „Furcsa volt, hogy senki nem nézett fel rám. Mégis jó volt.”
 
 Mit érdemes megfigyelni? A séma nem magát a sikert fenyegeti, hanem a siker nélküli énképet. Az a kis tapasztalat, hogy a kapcsolat státusz nélkül is él, volt az első repedés.
 
@@ -272,7 +272,7 @@ Néhány mondat arról, hogyan válaszolhatsz másképp a visszajelzésre és a 
 
 ## Gyakorlatok
 
-Ezek apró lépések. Ha közben erős szorongás, pánik vagy önsértő gondolat jelentkezik, hagyd abba, és beszélj egy bizalmas emberrel vagy szakemberrel.
+Ezek apró lépések. Ha közben erős szorongás, pánik vagy önsértő gondolat jelentkezik, állj le, és mondd el egy bizalmas embernek vagy szakembernek.
 
 ### 1. Belső visszajelzés
 
@@ -308,6 +308,6 @@ Három napig ne tegyél közzé semmit, és ne nézd a megtekintéseket. Jegyezd
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet négy áttekintésre épül: a társas összehasonlítás hatvanéves kutatásainak metaanalízise (Gerber és mtsai, 2018), a társas összehasonlítás és a depresszió, szorongás összefüggésének áttekintése (McCarthy és Morina, 2020), a gyermekkori bántalmazás és a sémák metaanalízise (Pilkington és mtsai, 2021), valamint a negatív megítéléstől való félelem és a szociális szorongás kapcsolatának metaanalízise (Peng és mtsai, 2026). A séma leírása a Schema Therapy Institute oldalára támaszkodik, amelynek tartalmi egyezése nem ellenőrzött. Mindegyik csoportszintű, nagyrészt keresztmetszeti adat, és az okok irányát nem dönti el. Közvetlenül az elismeréskeresés sémáját nem vizsgálják, ezért az összekapcsolásuk értelmezés.
+[kutatás] A fejezet négy áttekintésre épül: a társas összehasonlítás hatvanéves kutatásainak metaanalízise (Gerber és mtsai, 2018), a társas összehasonlítás és a depresszió, szorongás összefüggésének áttekintése (McCarthy és Morina, 2020), a gyermekkori bántalmazás és a sémák metaanalízise (Pilkington és mtsai, 2021), valamint a negatív megítéléstől való félelem és a szociális szorongás kapcsolatának metaanalízise (Peng és mtsai, 2026). A séma leírása a Schema Therapy Institute oldalára támaszkodik, amelynek tartalmi egyezése nem ellenőrzött. Mindegyik csoportszintű, többnyire keresztmetszeti adatot ad, amelyből az okok iránya nem olvasható ki. Közvetlenül az elismeréskeresés sémáját nem vizsgálják, ezért az összekapcsolásuk értelmezés.
 
-A szöveg határai: saját szerkesztés, szakember nem lektorálta, diagnózist nem ad, a sávhatárok nem klinikai küszöbök. Ha a megítéléstől való félelem miatt kerülöd a munkát vagy a kapcsolatokat, tartósan le vagy lombozva, vagy önsértő gondolat támad, szólj háziorvosnak, pszichológusnak vagy megbízható embernek. A Lelki Elsősegély Telefonszolgálat (116-123) éjjel-nappal hívható; közvetlen veszélyben a 112.
+A szöveg határai: saját szerkesztés, szakember nem lektorálta, diagnózist nem ad, a sávhatárok nem klinikai küszöbök. Ha a megítéléstől való félelem miatt kerülöd a munkát vagy az embereket, hosszan nyomaszt a kedvetlenség, vagy önsértő gondolat jelenik meg, mondd el háziorvosnak, pszichológusnak vagy olyannak, akiben megbízol. Éjjel-nappal hívhatod a Lelki Elsősegély Telefonszolgálatot (116-123); ha azonnali a veszély, a 112-t.

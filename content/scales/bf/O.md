@@ -48,11 +48,11 @@ A nyitottság lényege az, hogy a figyelmed hajlamos az ismeretlen felé forduln
 
 A személyiségvonások eredetéről a kérdőív nem tud dönteni. A kutatások szerint genetikai és környezeti hatás egyaránt szerepet játszik, de egyéni szinten nem lehet szétválasztani őket.
 
-[kutatás] Vukasović és Bratko 2015-ös metaanalízise 62 független hatásméret alapján, több mint százezer résztvevő adataival azt találta, hogy a személyiségi különbségek átlagosan 40%-át magyarázzák genetikai tényezők, a többit a környezet. Az ikervizsgálatok magasabb becslést adtak (0,47), mint a család- és örökbefogadási vizsgálatok (0,22). A szerzők szerint a becslés független a személyiségmodelltől és a nemtől.
+[kutatás] Vukasović és Bratko 2015-ös metaanalízise 62 független hatásméret alapján, több mint százezer résztvevő adataival azt találta, hogy a személyiségi különbségek átlagosan 40%-át magyarázzák genetikai tényezők, a többit a környezet. Az ikervizsgálatok magasabb becslést adtak (0,47), az örökbefogadott és a rokon családokat vizsgáló kutatások viszont alacsonyabbat (0,22). A szerzők szerint a becslés független a személyiségmodelltől és a nemtől.
 
 [magyarázat] A 40% csoportszintű átlag: nem azt jelenti, hogy nálad pontosan ennyire örökletes a nyitottság, és nem jelenti azt, hogy a vonás „adott”. A fennmaradó rész lehet a családi környezet, az iskola, a barátok, a kultúra és az egyéni élmények hatása.
 
-[modell] Az elméletek szerint a nyitottságot erősítheti, ha gyerekként sokféle élményt, könyvet, utazást, beszélgetést kaptál, és ha a kérdezést jutalmazták. Csökkentheti, ha a környezet szigorú szabályokat, kevés változatosságot vagy a bizonytalanság elkerülését hangsúlyozta. A lehetséges útvonalak keveredhetnek, és egyik sem biztos magyarázat.
+[modell] Az elméletek szerint a nyitottságot erősítheti, ha gyerekként sokféle élményt, könyvet, utazást, beszélgetést kaptál, és ha a kérdezést jutalmazták. Csökkentheti, ha a környezet szigorú szabályokat, kevés változatosságot vagy a bizonytalanság elkerülését hangsúlyozta. Ezek az útvonalak össze is keveredhetnek, és egyik sem tekinthető bizonyított magyarázatnak.
 
 Az életkorral járó átlagos változást lejjebb, „A nyitottság és a változás” szakasz írja le (Roberts és mtsai 2006). Ez csoportátlag: az egyéni alakulás eltérhet.
 
@@ -102,7 +102,7 @@ A nyitottság akkor lép működésbe, amikor valami új, szokatlan vagy összet
 
 **Munka.** A magas nyitottság az innovatív, kutató, alkotó, tanácsadói szerepekben előny. Az alacsony nyitottság a pontos, gyakorlati, eljárásrendi munkában. A kreatív szerepek hajlamosak a szervezetlenségre, ha a lelkiismeretesség alacsony.
 
-**Tanulás.** Poropat 2009-es metaanalízise szerint a tanulmányi teljesítmény a barátságossággal, a lelkiismeretességgel és a nyitottsággal függ össze. A nyitottság kapcsolata gyengébb, mint a lelkiismeretességé.
+**Tanulás.** Poropat 2009-es metaanalízisében az iskolai és egyetemi teljesítmény a barátságossággal, a lelkiismeretességgel és a nyitottsággal mutatott kapcsolatot. A nyitottság kapcsolata gyengébb, mint a lelkiismeretességé.
 
 [modell] Lehetséges magyarázat, hogy a mélyebb érdeklődés segíti a tanulást, de ezt az összefüggés önmagában nem bizonyítja.
 
@@ -132,11 +132,11 @@ A nyitottság akkor lép működésbe, amikor valami új, szokatlan vagy összet
 
 **Érzelmi érzékenység.** Az érzelmek mély átélése a nyitottsághoz tartozik, a neuroticizmus viszont a negatív érzelmek gyakoriságát méri. A kettő különböző.
 
-**Klinikai állapotok.** Kotov és munkatársai 2010-es metaanalízise (175 vizsgálat) szerint a nyitottság és a barátságosság többnyire nem függött össze az elemzett szorongásos, depressziós és szerhasználati diagnózisokkal. A nyitottság tehát az elemzett diagnózisok alapján nem jelez betegséget. A szokatlan gondolkodás ettől még lehet önmagában ártalmatlan stílus, de tartós, ijesztő vagy a valóságtól elszakadó formája már szakember elé tartozik (lásd „Mikor érdemes segítséget kérni?”).
+**Klinikai állapotok.** Kotov és munkatársai 2010-ben, 175 vizsgálat összegzése után azt írták, hogy a nyitottság és a barátságosság többnyire nem függött össze az elemzett szorongásos, depressziós és szerhasználati diagnózisokkal. A nyitottság tehát az elemzett diagnózisok alapján nem jelez betegséget. A szokatlan gondolkodás ettől még lehet önmagában ártalmatlan stílus, de tartós, ijesztő vagy a valóságtól elszakadó formája már szakember elé tartozik (lásd „Mikor érdemes segítséget kérni?”).
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A tartomány 12 és 60 közötti összpontszám. Az öt helyi sáv: 22 vagy kevesebb (nagyon alacsony), 23–30 (alacsony), 31–42 (közepes), 43–50 (magas), 51 vagy több (nagyon magas). Ezek a platform helyi konvenciói, nem publikált normák. Az alábbi három csoport ezeket vonja össze.
+Az összpontszám 12 és 60 között lehet. A platform öt helyi sávot használ: nagyon alacsony (22 vagy kevesebb), alacsony (23–30), közepes (31–42), magas (43–50) és nagyon magas (51 felett). Ez helyi megállapodás, nem publikált norma. A következő három csoport ezeket vonja össze.
 
 **Alacsony (30 vagy kevesebb).** Gyakorlatiasabb, konkrét gondolkodás. A tények, az eljárások és a bevált utak fontosabbak, mint az elméletek és a szokatlan élmények.
 
@@ -144,7 +144,7 @@ A tartomány 12 és 60 közötti összpontszám. Az öt helyi sáv: 22 vagy keve
 
 **Magas (43 vagy több).** Erős kíváncsiság, képzelőerő és esztétikai érzék. Az új ötletek és élmények érdekelnek, a változatosság energiát ad.
 
-Egyik sáv sem „jó” vagy „rossz”. A kérdés az, hogy a profilod illik-e az életedhez, és ha nem, hol okoz súrlódást.
+Nincs „jó” vagy „rossz” sáv. Az a kérdés, hogy a profilod illik-e az életedhez, és ha nem, hol okoz súrlódást.
 
 ## A nyitottság hat aspektusa
 
@@ -190,7 +190,7 @@ A személyiségvonásokat sokáig állandónak gondolták. A kutatások árnyalt
 
 A nyitottság és a jóllét kapcsolata kevésbé egyértelmű, mint a többi tartományé.
 
-[kutatás] Anglim és munkatársai 2020-as metaanalízise (k = 462, n = 334 567) a Big Five és a HEXACO tartományai, valamint az önbeszámolós jóllét (életelégedettség, pozitív és negatív érzelmek, pszichológiai jóllét) közötti összefüggéseket összegezte. A szerzők szerint a neuroticizmus, az extraverzió és a lelkiismeretesség bizonyult a legfontosabbnak. Az összefoglaló a nyitottságot nem emeli ki ezek között.
+[kutatás] Anglim és munkatársai 2020-as metaanalízise (k = 462, n = 334 567) a Big Five és a HEXACO tartományai, valamint az önbeszámolós jóllét (életelégedettség, pozitív és negatív érzelmek, pszichológiai jóllét) közötti összefüggéseket összegezte. A szerzők megállapítása: a legfontosabbnak a neuroticizmus, az extraverzió és a lelkiismeretesség bizonyult. Az összefoglaló a nyitottságot nem emeli ki ezek között.
 
 [magyarázat] Vagyis a magas nyitottság az adatok alapján nem a jóllét legerősebb előrejelzője. Hogy mit ad a nyitottság a mindennapi életedben, azt az absztrakt alapján nem tudom megmondani, ezért ezt kérdésként érdemes kezelned: mikor érzed jobbnak a napot attól, hogy valami újat tanultál vagy láttál?
 
@@ -200,7 +200,7 @@ A nyitottság és a jóllét kapcsolata kevésbé egyértelmű, mint a többi ta
 
 ## Mikor érdemes segítséget kérni?
 
-A nyitottság önmagában nem ok segítségkérésre. A határ nem az, hogy mennyire szokatlanok a gondolataid, hanem hogy mit tesznek veled. Egy szokatlan hit vagy érdeklődés, amely nem rémít meg, nem szakít el a környezetedtől, és meg tudod beszélni másokkal, általában az egyéni stílus része. Más a helyzet, ha a gondolataid ijesztővé válnak, a környezeted többször jelzi, hogy aggódik érted, vagy úgy érzed, hogy nem tudod megkülönböztetni, mi történik valójában. Ugyanígy érdemes szakemberhez fordulnod, ha napokon-heteken át alig alszol, mégis tele vagy energiával, és a gondolataid vagy ötleteid száguldanak, miközben a munkád, a kapcsolataid vagy a pénzügyeid sérülnek. Az ötleteid bősége önmagában nem ok erre: akkor jelez problémát, ha alvás nélkül, egyre fokozódva, a megszokott működésedtől eltérően jelentkezik. Ha viszont a magas nyitottság mellett tartós feszültséget, elszigetelődést, kényszeres ötletgyártást, alvászavart vagy a valóságtól való eltávolodás érzését tapasztalod, beszélj háziorvossal vagy pszichológussal. Ha az alacsony nyitottság miatt a változás elkerülése kapcsolatokat, munkát vagy egészséget veszélyeztet, szintén érdemes tanácsot kérni. A kérdőív ilyen helyzetben csak kiindulópont, nem vizsgálat. Ha rosszul vagy, és beszélnél valakivel, a Lelki Elsősegély Telefonszolgálat (116-123) bármikor hívható, közvetlen veszélyben a 112.
+A nyitottság önmagában nem ok segítségkérésre. A határ nem az, hogy mennyire szokatlanok a gondolataid, hanem hogy mit tesznek veled. Egy szokatlan hit vagy érdeklődés, amely nem rémít meg, nem szakít el a környezetedtől, és meg tudod beszélni másokkal, általában az egyéni stílus része. Más a helyzet, ha a gondolataid ijesztővé válnak, a környezeted többször jelzi, hogy aggódik érted, vagy úgy érzed, hogy nem tudod megkülönböztetni, mi történik valójában. Ugyanígy érdemes szakemberhez fordulnod, ha napokon-heteken át alig alszol, ám közben túlcsordul benned az energia, és a gondolataid vagy ötleteid száguldanak, miközben a munkád, a kapcsolataid vagy a pénzügyeid sérülnek. Az ötleteid bősége önmagában nem ok erre: akkor jelez problémát, ha alvás nélkül, egyre fokozódva, a megszokott működésedtől eltérően jelentkezik. Ha viszont a magas nyitottság mellett tartós feszültséget, elszigetelődést, kényszeres ötletgyártást, alvászavart vagy a valóságtól való eltávolodás érzését tapasztalod, beszélj háziorvossal vagy pszichológussal. Ha az alacsony nyitottság miatt a változás elkerülése kapcsolatokat, munkát vagy egészséget veszélyeztet, szintén érdemes tanácsot kérni. A kérdőív ilyen helyzetben csak kiindulópont, nem vizsgálat. Ha rosszul vagy, és beszélnél valakivel, a Lelki Elsősegély Telefonszolgálat (116-123) bármikor hívható, közvetlen veszélyben a 112.
 
 ## Hogyan használd az eredményt?
 
@@ -216,7 +216,7 @@ A válaszok egy hét múlva is érvényesek lehetnek, ezért érdemes felírnod 
 
 ## Esetek
 
-A három történet kitalált, valós személyre nem utal. Egy-egy lehetséges mintát mutatnak, a te helyzeted másként is alakulhat.
+Mindhárom történet kitalált, valós személyre nem vonatkozik. Egy-egy lehetséges mintát mutatnak, a te helyzeted másként is alakulhat.
 
 ### Petra, 29 éves, grafikus
 
@@ -286,7 +286,7 @@ Példák arra, hogyan beszélhetsz a vonásodról másokkal. Nem előírások.
 
 ## Gyakorlatok
 
-A gyakorlatok kis lépések. Ha közben tartós szorongás, lehangoltság vagy önsértő gondolat jelenik meg, beszélj bizalmas emberrel vagy szakemberrel.
+A gyakorlatok kis lépések. Ha a gyakorlás közben tartós szorongás, lehangoltság vagy önsértő gondolat tör rád, osszd meg valakivel, akiben bízol, vagy szakemberrel.
 
 ### 1. Az ötlet-parkoló
 
@@ -300,7 +300,7 @@ A gyakorlatok kis lépések. Ha közben tartós szorongás, lehangoltság vagy �
 
 *Cél:* az új dolgok kipróbálásának gyakorlása kis téttel. *Idő:* egy hónap.
 
-Hetente próbálj ki egy kis dolgot, amit eddig kerültél: új étel, új útvonal, új zene. Jegyezd fel, mit éreztél és mi lett belőle.
+Hetente próbálj ki egy kis dolgot, amit eddig kerültél: új étel, új útvonal, új zene. Írd fel, hogyan éltél meg és mi lett az eredménye.
 
 *Vigyázz:* nem kell mindent megszeretned; a cél a tapasztalat.
 
@@ -322,6 +322,6 @@ Válassz egy témát, amely érdekel, és szánj rá hetente három órát. Ne v
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet metaanalíziseken alapul: Feist 1998 (kreativitás és személyiség), Roberts és mtsai 2006 (a személyiség életpályája), Vukasović és Bratko 2015 (öröklődés), Kotov és mtsai 2010 (személyiség és klinikai állapotok), Poropat 2009 (tanulmányi teljesítmény) és Anglim és mtsai 2020 (személyiség és jóllét). Mind csoportszintű adat, az okok irányát nem döntik el.
+[kutatás] A fejezet metaanalíziseken alapul: Feist 1998 (kreativitás és személyiség), Roberts és mtsai 2006 (a személyiség életpályája), Vukasović és Bratko 2015 (öröklődés), Kotov és mtsai 2010 (személyiség és klinikai állapotok), Poropat 2009 (tanulmányi teljesítmény) és Anglim és mtsai 2020 (személyiség és jóllét). Csoportszintű adatokról van szó, amelyek az okok irányáról nem döntenek.
 
-Korlátok. A platform kérdőíve rövid, modell-alapú változat, nem hivatalos tételkészlet, a magyar tételek nem validáltak, a sávok nem publikált normák. A szöveg szakember által nem lektorált, diagnózist nem ad. A nyitottság nem betegség és nem hiba. Ha a gondolkodásod hirtelen megváltozik, aggasztó élményeid vannak, vagy tartósan rosszul érzed magad, fordulj háziorvoshoz vagy pszichológushoz. A Lelki Elsősegély Telefonszolgálat (116-123) bármikor hívható, közvetlen veszélyben a 112.
+Korlátok. A platform kérdőíve rövid, modell-alapú változat, nem hivatalos tételkészlet, a magyar tételek nem validáltak, a sávok nem publikált normák. A szöveg szakember által nem lektorált, diagnózist nem ad. A nyitottság nem betegség és nem hiba. Ha a gondolkodásod hirtelen megváltozik, aggasztó élményeid vannak, vagy tartósan rosszul érzed magad, keress meg egy háziorvost vagy pszichológust. A 116-123-as Lelki Elsősegély Telefonszolgálat éjjel-nappal elérhető; közvetlen veszélyben a 112 a megfelelő szám.

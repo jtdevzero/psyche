@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] Évek óta nem beszéltél a nővéreddel, mert egy családi ünnepen olyat mondott, ami máig fáj. Most hív, hogy megszületett a gyereke. A kezedben a telefon, és nem tudod, azt éled-e meg, hogy a harag lassan alább hagyott, vagy azt, hogy nem akarod újra kinyitni a sebet.
 
-[modell] A VIA-keretben a megbocsátás a mértékletesség erénycsoportjába tartozó erősség (a VIA-keret ezt így rendezi; ehhez itt nem hivatkozom külön forrásra): a bántás után le tudod tenni a bosszúvágyat és a haragot, és nem kell tovább azzal a teherrel élned. Három állításra felelsz egytől ötig, és a válaszok összege 3 és 15 közé esik.
+[modell] A VIA-keretben a megbocsátás a mértékletesség erénycsoportjába tartozó erősség (a VIA-keret ezt így rendezi; ehhez itt nem hivatkozom külön forrásra): a bántás után le tudod tenni a bosszúvágyat és a haragot, és nem kell tovább azzal a teherrel élned. Három állításra felelsz egytől ötig, így az összpontszámod 3 és 15 között lehet.
 
 [magyarázat] A megbocsátás nem kötelesség, és nem is jutalom a másiknak. Nem azonos azzal, hogy elfelejted, mentegeted, vagy visszaengeded a másikat az életedbe. Ha valaki bántalmazott, a megbocsátás nem része a biztonságodnak.
 
@@ -34,7 +34,7 @@ Azt nem látja, hogy egy konkrét sérelmet megbocsátottál-e, és azt sem, has
 
 [modell] A szakirodalom megkülönbözteti a döntéses megbocsátást (úgy döntesz, nem torolsz, és másképp viselkedsz a másikkal) és az érzelmi megbocsátást (a harag, a keserűség és a félelem valóban csökken). A két folyamat nem feltétlenül jár együtt, és eltérő ütemű lehet (Worthington és mtsai, 2007). Ezért nem „csalás”, ha a döntés előbb megvan, mint az érzés, és nem kudarc, ha az érzés még késik.
 
-[kutatás] Egy metaanalízis (Fehr és mtsai, 2010; 175 vizsgálat, 26 006 résztvevő) szerint a megbocsátással a legerősebben az empátia (r = 0,51), a bocsánatkérés (0,42) és a düh (−0,41) függött össze, a bántó szándék észlelése pedig negatívan (−0,49). A nemnek nem volt hatása, a kornak elhanyagolható.
+[kutatás] Fehr és mtsai (2010) metaanalízisében – 175 vizsgálat, 26 006 résztvevő – a megbocsátással a legerősebben az empátia (r = 0,51), a bocsánatkérés (0,42) és a düh (−0,41) függött össze, a bántó szándék észlelése pedig negatívan (−0,49). A nemnek nem volt hatása, a kornak elhanyagolható.
 
 [kutatás] Egy másik metaanalízis (Rasmussen és mtsai, 2019; 103 minta, 26 043 résztvevő) a megbocsátás és az egészség között megbízható összefüggést talált, erősebbet a lelki, mint a testi egészségnél.
 
@@ -52,7 +52,7 @@ A szám nem mutatja meg, miből lett nálad ez a hajlam; több ok is dolgozhatot
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A megbocsátás vagy annak hiánya mögött gyakran a biztonság, a méltóság, az igazság és a kapcsolat szükséglete áll. Aki nem bocsát meg, annak éppen az lehet fontos, hogy a bántás súlyát elismerjék, vagy hogy ne ismétlődhessen meg. Aki gyorsan megbocsát, az néha a kapcsolat megőrzését védi, olykor saját fájdalma árán.
+Ha valaki megbocsát, vagy éppen nem, emögött sokszor a biztonság, a méltóság, az igazságosság és a kötődés igénye húzódik. Aki nem bocsát meg, annak éppen az lehet fontos, hogy a bántás súlyát elismerjék, vagy hogy ne ismétlődhessen meg. Aki gyorsan megbocsát, az néha a kapcsolat megőrzését védi, olykor saját fájdalma árán.
 
 Tipikus ellentét: „el akarom engedni”, de „ne higgye, hogy nem számított”. Vagy: békére vágysz, miközben még dühös vagy.
 
@@ -158,7 +158,7 @@ Katalin férje többször megütötte, és mindig bocsánatot kért. Katalin ily
 > „Mit tennél, ha nem bocsátanál meg?”
 > „Akkor… talán elmennék.”
 
-A barátnő nem sürgeti, egyszerűen ott marad mellette, és megemlíti, hogy van, aki a bántalmazással foglalkozik, és hogy lelki támaszt a 116-123-as számon is kaphat; közvetlen életveszélynél a 112 segít.
+A barátnő nem sürgeti, egyszerűen ott marad mellette, és megemlíti, hogy van, aki a bántalmazással foglalkozik, és hogy lelki támaszt a 116-123-as telefonszámon is találhat; ha életveszélybe kerülne, a 112-t kell hívni.
 
 [kérdés] Ha biztonságban lennél, mit tennél másképp a megbocsátással?
 
@@ -207,14 +207,14 @@ Figyeld meg, mikor és milyen helyzetben tör fel a haragod, és mit kapsz, mit 
 
 ## Mikor érdemes segítséget kérni?
 
-Érdemes segítséget kérni, ha a harag hónapok óta nem enged, és az alvásodat, a kapcsolataidat vagy a munkádat viseli meg; ha a megbocsátás kényszere miatt újra és újra feladod a saját határaidat; vagy ha a bántás ma is tart, ismétlődik, fenyegetéssel, kontrollal vagy erőszakkal jár. Utóbbinál ne a megbocsátás legyen az első lépés, hanem a biztonságod: bizalmas ember, háziorvos, bántalmazással foglalkozó szakember vagy áldozatsegítő szolgálat segíthet. Lelki támogatásért a Lelki Elsősegély Telefonszolgálat hívható a 116-123-as számon (ingyenes, éjjel-nappal), közvetlen veszélyben a 112.
+Érdemes segítséget kérni, ha a harag hónapok óta nem enged, és az alvásodat, a kapcsolataidat vagy a munkádat viseli meg; ha a megbocsátás kényszere miatt újra és újra feladod a saját határaidat; vagy ha a bántás ma is tart, ismétlődik, fenyegetéssel, kontrollal vagy erőszakkal jár. Utóbbinál ne a megbocsátás legyen az első lépés, hanem a biztonságod: bizalmas ember, háziorvos, bántalmazással foglalkozó szakember vagy áldozatsegítő szolgálat segíthet. Ha a terhet nem bírod egyedül cipelni, a Lelki Elsősegély Telefonszolgálatot a 116-123-ra telefonálva ingyen, bármely órában elérheted; ha a bántás közvetlenül fenyeget, a 112-t tárcsázd.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet három metaanalízisre és egy áttekintésre épül (a döntéses és érzelmi megbocsátás megkülönböztetése: Worthington és mtsai, 2007); a megbocsátás a VIA-keretben a mértékletesség erénycsoportjába tartozik, ennek külön forrását nem vettem fel. Az alábbi három metaanalízis a következő: a megbocsátás helyzeti és személyes összefüggéseire (Fehr és mtsai, 2010), a megbocsátás-központú terápiák hatékonyságára (Wade és mtsai, 2014) és a megbocsátás és egészség kapcsolatára (Rasmussen és mtsai, 2019).
+[kutatás] A fejezet alapja három metaanalízis és egy áttekintés (a döntéses és érzelmi megbocsátás megkülönböztetése: Worthington és mtsai, 2007); a megbocsátás a VIA-keretben a mértékletesség erénycsoportjába tartozik, ennek külön forrását nem vettem fel. Az alábbi három metaanalízis a következő: a megbocsátás helyzeti és személyes összefüggéseire (Fehr és mtsai, 2010), a megbocsátás-központú terápiák hatékonyságára (Wade és mtsai, 2014) és a megbocsátás és egészség kapcsolatára (Rasmussen és mtsai, 2019).
 
 [kutatás] A bántalmazással összefüggő két vizsgálat óvatosságot kér. Egyetemista nők mintájában (N = 502; Davidson és mtsai, 2015) a párkapcsolati erőszak élménye több elkerüléssel és bosszúvággyal, valamint kevesebb jóindulattal és megbocsátással járt együtt. Egy másik vizsgálat (Gilbert és Gordon, 2017) szerint a bántalmazott nőknél az elköteleződés a megbocsátás előrejelzője volt, a bántalmazás kicsinyítése közvetítő szerepével.
 
 [magyarázat] Ezek összefüggések, korlátozott mintákon, és nem azt mondják, hogy az áldozatnak meg kellene bocsátania. Óvatosan annyit jeleznek, hogy bántalmazó kapcsolatban a megbocsátás összefügghet a bántalmazás kicsinylésével, ezért ott a biztonságot kell előre venni.
 
-Három tétel, általános megbocsátási hajlam: ennyit lát a skála. Magyar validálást nem találtam, a sávokat mi osztottuk be, és szakember nem látta a fejezetet. A szám sem diagnózis, sem kötelezettség a megbocsátásra. Ha a harag régóta nyomaszt, szakemberrel érdemes beszélned. Ha fenyegetés, kontroll vagy erőszak árnyékolja a kapcsolatod, keress támaszt: a Lelki Elsősegély Telefonszolgálat a 116-123-on hívható, azonnali veszélyben pedig a 112.
+Három tétel, általános megbocsátási hajlam: ennyit lát a skála. Magyar validálásról nem tudok, a sávhatárokat mi húztuk meg, és szakember nem látta a fejezetet. A szám sem diagnózis, sem kötelezettség a megbocsátásra. Ha a harag régóta nyomaszt, szakemberrel érdemes beszélned. Ha fenyegetés, kontroll vagy erőszak árnyékolja a kapcsolatod, keress támaszt: a 116-123-on a Lelki Elsősegély Telefonszolgálat vár, azonnali veszély esetén a 112 segít.

@@ -24,23 +24,23 @@ Ez a saját észlelésed: a partnered ugyanarra ugyanígy válaszolna-e, azt a s
 
 ## Mit mér a skála, és mit nem {d}
 
-A Štulhofer, Buško és Brouillard által 2010-ben közölt New Sexual Satisfaction Scale húsz tételből áll, és a szerzők szerint két dimenzióra bontható: a saját tapasztalatra irányuló (ego-fókuszú) és a partnerre, valamint a szexuális aktivitásra irányuló dimenzióra. Az eredeti öt tervezett dimenzió nem igazolódott, mindkét tényező mindegyik elméleti területből tartalmazott tételeket. A megbízhatóság és a konstruktumvaliditás a horvát és amerikai mintákban megfelelő volt; a szerzők szerint az eszköz nemtől, szexuális irányultságtól és kapcsolati státusztól függetlenül használható.
+A Štulhofer, Buško és Brouillard által 2010-ben közölt New Sexual Satisfaction Scale húsz tételből áll, és a szerzők szerint két dimenzióra bontható: a saját tapasztalatra irányuló (ego-fókuszú) és a partnerre, valamint a szexuális aktivitásra irányuló dimenzióra. Az eredeti öt tervezett dimenzió nem igazolódott, mindkét tényező mindegyik elméleti területből tartalmazott tételeket. A megbízhatóság és a konstruktumvaliditás a horvát és amerikai mintákban megfelelő volt; a szerzők úgy látták, hogy a kérdőív független attól, ki milyen nemű, milyen szexuális irányultságú, és milyen kapcsolatban él.
 
-Az alkalmazásban a partner- és aktivitásfókuszú alskála tíz tételből áll (például a partner orgazmusának minősége, szexuális kreativitása, elérhetősége, érzelmi megnyílása, kezdeményezése, a tevékenységek változatossága és gyakorisága, az adás és kapás egyensúlya). Mindegyik 1-től 5-ig értékelhető, az összeg 10–50. Fordított tétel nincs. Az időkeret az elmúlt hat hónap.
+Az alkalmazásban a partner- és aktivitásfókuszú alskála tíz tételből áll (például a partner orgazmusának minősége, szexuális kreativitása, elérhetősége, érzelmi megnyílása, kezdeményezése, az együttléteid változatossága és gyakorisága, valamint az, mennyire egyensúlyban van az adás és a kapás). Mindegyik 1-től 5-ig értékelhető, az összeg 10–50. Fordított tétel nincs. Az időkeret az elmúlt hat hónap.
 
 A partnerre vonatkozó tételeket csak akkor tudod megválaszolni, ha van vagy volt olyan kapcsolatod, amelyre gondolhatsz; ha nincs, ez az alskála kimarad, és az összpontszám sem számolódik.
 
-A tételek magyar megfogalmazása helyi munka, szó szerinti egyeztetés az eredetivel nem történt, magyarországi validáló vizsgálat nem ismert, ezért az eredeti eszköz eredményével nem azonosítom. A skála nem diagnosztizál, nem mondja meg, hogy a partnered „elég jó-e”, és nem helyettesít kapcsolati vagy orvosi vizsgálatot. Azt sem méri, mennyire vágysz a szexre, csak az elégedettséget. Ha a szexualitás számodra kevéssé fontos, vagy aszexuális vagy, az alacsonyabb szám nem hiba: lehet, hogy a kérdések nem rólad szólnak. A határok (alacsony 10–29, közepes 30–39, magas 40–50) a felület saját megállapodásai.
+A tételek magyar megfogalmazása helyi munka, szó szerinti egyeztetés az eredetivel nem történt, magyarországi validáló vizsgálat nem ismert, ezért az eredeti eszköz eredményével nem azonosítom. A skála nem diagnosztizál, nem mondja meg, hogy a partnered „elég jó-e”, és nem helyettesít kapcsolati vagy orvosi vizsgálatot. Azt sem méri, mennyire vágysz a szexre, csak az elégedettséget. Ha a szexualitás számodra kevéssé fontos, vagy aszexuális vagy, az alacsonyabb szám nem hiba: lehet, hogy a kérdések nem rólad szólnak. A felület a sávokat maga jelölte ki: 10–29 alacsony, 30–39 közepes, 40–50 magas; ezek nem külső normák.
 
 ## Hogyan működik {d}
 
 [modell] Az elégedettség ebben a dimenzióban két forrásból áll össze: abból, amit a másik tesz vagy nem tesz, és abból, amit közösen csináltok. A két forrás összeolvad, de nem azonos: lehet, hogy a partnered kezdeményez és kreatív, mégis kevés a közös idő, vagy fordítva.
 
-[kutatás] Mallory (2022) metaanalízise 93 vizsgálatra és 38 499 emberre épül: a páron belüli szexuális beszélgetés pozitívan függött össze a kapcsolati (r = 0,37) és a szexuális elégedettséggel (r = 0,43). A beszélgetés minősége (r = 0,52) erősebben kapcsolódott a szexuális elégedettséghez, mint a beszélgetések gyakorisága (r = 0,31).
+[kutatás] Mallory (2022) metaanalízise 93 vizsgálatra és 38 499 emberre épül: a páron belüli szexuális beszélgetés pozitívan függött össze a kapcsolati elégedettséggel (r = 0,37), valamint a szexuálissal (r = 0,43). A beszélgetés minősége (r = 0,52) erősebben kapcsolódott a szexuális elégedettséghez, mint a beszélgetések gyakorisága (r = 0,31).
 
 [magyarázat] Ez nem az NSSS adatai, hanem a kapcsolati kommunikációról szóló összefoglaló, de értelmezhető: az elégedettség a partneri tételeknél nem csak azon múlik, mit csinál a másik, hanem azon is, mennyire beszéltek róla. A kutatás szerint azok, akik jobban beszélnek róla, átlagosan elégedettebbek; hogy nálad mi okoz mit, ebből nem tudhatjuk.
 
-[kutatás] Beaulieu és munkatársai 145 hosszú távú pár három mérési pontján (13 hónap) azt találták, hogy az intimitást kifejező viselkedés és a szexuális, valamint kapcsolati elégedettség között kétirányú összefüggés van: az intimitás-viselkedés előre jelezte a későbbi elégedettséget, és a nagyobb elégedettség is előre jelezte a későbbi intimitás-viselkedést.
+[kutatás] Egy 145 hosszú távú párral készült, három mérési pontos (13 hónapos) vizsgálatban Beaulieu és munkatársai azt találták, hogy az intimitást kifejező viselkedés és a szexuális, valamint kapcsolati elégedettség között kétirányú összefüggés van: az intimitás-viselkedés előre jelezte a későbbi elégedettséget, és a nagyobb elégedettség is előre jelezte a későbbi intimitás-viselkedést.
 
 ## Honnan alakulhat ki {d}
 
@@ -73,7 +73,7 @@ Az utolsó mondat az, amelyik nem vádol, nem is hallgat el, hanem kérdéssé v
 
 [modell] A partnerfókuszú elégedettség érzékeny a kapcsolati eseményekre: vita, távolság, terhesség, szülés után, betegség, munkahelyi stressz, közös élethelyzet változása, új tapasztalat vagy a szexuális élettől való elfordulás idején.
 
-Fenntartó kör lehet: kevesebb közös idő, kevesebb kezdeményezés, ezért kevesebb elégedettség, az pedig tovább csökkenti a kedvet (a gyakoriság és az elégedettség McNulty vizsgálata szerint kölcsönösen hat egymásra). A másik: a ki nem mondott igény miatt a partner nem tudja, mi hiányzik, ezért nem változik semmi.
+Fenntartó kör lehet: kevesebb közös idő, kevesebb kezdeményezés, ezért kevesebb elégedettség, az pedig tovább csökkenti a kedvet (McNulty vizsgálatában a gyakoriság és az elégedettség egymást is alakította). A másik: a ki nem mondott igény miatt a partner nem tudja, mi hiányzik, ezért nem változik semmi.
 
 A kör jó irányban is működhet: egy jól sikerült beszélgetés a következőt is könnyebbé teszi.
 
@@ -229,10 +229,10 @@ Ajánlj egy apró újdonságot (hely, idő, hangulat), és kérd, hogy a másik 
 
 ## Mikor érdemes segítséget kérni?
 
-Érdemes segítséget kérni, ha az elégedetlenség tartósan megterhel, ha a kapcsolatban nyomás, fenyegetés, kényszer vagy félelem van, ha a közös szexuális élet fájdalommal jár, vagy ha a testi működésben tartós változás történt. Háziorvos, nőgyógyász, urológus, pszichológus, páros- vagy szexuálterapeuta egyaránt segíthet. A hozzájárulás nélküli vagy kikényszerített szexuális érintkezés nem „elégedetlenség”, hanem bántalmazás: jogod van nemet mondani. Erőszak vagy veszély esetén hívd a 112-t, lelki támogatásért a 116-123-at (Lelki Elsősegély Telefonszolgálat); a bántalmazással foglalkozó szolgálatok elérhetőségét az országos szolgálat hivatalos oldalán találod.
+Érdemes segítséget kérni, ha az elégedetlenség tartósan megterhel, ha a kapcsolatban nyomás, fenyegetés, kényszer vagy félelem van, ha a közös szexuális élet fájdalommal jár, vagy ha a testi működésben tartós változás történt. Háziorvos, nőgyógyász, urológus, pszichológus, páros- vagy szexuálterapeuta egyaránt segíthet. A hozzájárulás nélküli vagy kikényszerített szexuális érintkezés nem „elégedetlenség”, hanem bántalmazás: jogod van nemet mondani. Ha erőszak vagy veszély fenyeget, a 112 a hívandó szám; ha lelki támogatásra volna szükséged, a Lelki Elsősegély Telefonszolgálat a 116-123-on érhető el; a bántalmazással foglalkozó szolgálatok elérhetőségét az országos szolgálat hivatalos oldalán találod.
 
 ## Szakirodalom és korlátok {d}
 
 [kutatás] A fejezet forrásai: a skálát Štulhofer, Buško és Brouillard írta le 2010-ben; a beszélgetés és az elégedettség viszonyát Mallory (2022), az intimitásét Beaulieu és munkatársai (2023), az időbeli változást McNulty és munkatársai (2016) vizsgálták. Ezek párokra vonatkoznak, nem egyetlen emberre, és az NSSS partner-alskáláját külön egyik sem elemzi.
 
-Amit nem tud: az alskála tíz helyi fordítású tétel, hazai normák nélkül, a sávokat a felület rögzítette, szakmai lektor nem látta. Diagnózis nem következik belőle, a partnered nézőpontját nem tartalmazza. Ha elakadsz, a 116-123 a Lelki Elsősegély Telefonszolgálat száma; közvetlen veszélyben a 112 hívandó.
+Amit nem tud: az alskála tíz helyi fordítású tétel, hazai normák nélkül, a sávokat a felület rögzítette, szakmai lektor nem látta. Diagnózis nem következik belőle, a partnered nézőpontját nem tartalmazza. Ha elakadnál, a Lelki Elsősegély Telefonszolgálatot a 116-123-on keresheted; azonnali veszélyben a 112-t tárcsázd.

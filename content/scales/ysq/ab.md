@@ -28,7 +28,7 @@ A PSYCHE-ben az Elhagyatottság / instabilitás a 244 tételes YSQ-L kérdőív 
 
 [kutatás] A hosszú változat olasz kipróbálásában (Saggino és mtsai, 2018) a klinikai (148 fő) és a nem klinikai (918 fő) csoport együtt több mint ezer fős volt; a belső megbízhatóság minden sémánál megfelelt, a faktorszerkezetet viszont egyik modell sem igazolta meggyőzően (a hierarchikus volt a legjobb), a szerzők maguk is előzetes eredménynek nevezték. Hazai ellenőrzésről nem tudunk.
 
-Az átlag mellett azt is látod, hány tételre válaszoltál 5-öt vagy 6-ot (az eredményoldalon: x / a skála tételeinek száma). Ez a sématerápiás gyakorlatban használt kiegészítő áttekintés, nem határérték és nem validált küszöb: azt mutatja, hány állítás cseng erősen igaznak, és nem azt, hogy van-e „séma”.
+Az eredményoldalon az átlag mellett egy törtet is találsz (x / a skála tételeinek száma): ennyi tételnél jelöltél 5-öst vagy 6-ost. Ez a sématerápiás gyakorlatból átvett kiegészítő áttekintés, nem határérték és nem validált küszöb. Azt jelzi, hány állítás tűnik erősen igaznak, azt nem, hogy „van-e sémád”.
 
 Háromszor érdemes óvatosnak lenni. Nem diagnosztizál semmit, a magas érték nem jelent kapcsolati zavart. Nem bizonyít múltbeli eseményt, mert a válaszod a mai értelmezésedet tükrözi. És nem jelzi előre, hogy a következő kapcsolatod hogyan alakul. Ha a közeli emberek viselkedése valóban kiszámíthatatlan vagy bántó, az nem séma kérdése, hanem a kapcsolat jellemzője, és külön figyelmet érdemel.
 
@@ -48,7 +48,7 @@ Az eredetről csak feltételesen beszélhetünk: a skála a mai tapasztalatodat 
 
 [modell] A sématerápia szerint a séma azokból a korai tapasztalatokból táplálkozhat, amelyekben a fontos emberek kiszámíthatatlanul, szakaszosan vagy tartósan nem voltak elérhetők: költözés, betegség, válás, haláleset, a szülők gyakori távolléte vagy hangulati ingadozása. Az is előfordulhat, hogy semmi dramatikus nem történt, egyszerűen nem lehetett biztosan tudni, mikor ki lesz jelen.
 
-[kutatás] May és munkatársai (2022) serdülőkori mintákat összegző metaanalízise szerint az érzelmi elhanyagolás emlékei és az Elhagyatottság séma között kis-közepes együttjárás volt kimutatható (r = 0,25). Pilkington és munkatársai (2021) 33 vizsgálatot összegző, felnőtt mintákon végzett metaanalízise általában is együttjárást talált a korai maladaptív sémák és a gyerekkori elhanyagolás, illetve bántalmazás emlékei között. Szinte minden vizsgálat keresztmetszeti volt, ezért ok-okozatra nem következtethetünk.
+[kutatás] A serdülőkori mintákat összegző May-féle metaanalízis (May és munkatársai, 2022) szerint az érzelmi elhanyagolás emlékei és az Elhagyatottság séma között kis-közepes együttjárás volt kimutatható (r = 0,25). Felnőtt mintákon Pilkingtonék (2021) 33 vizsgálatot gyűjtöttek össze, és általában is együttjárást találtak a korai maladaptív sémák és a gyerekkori elhanyagolás, illetve bántalmazás emlékei között. Szinte minden vizsgálat keresztmetszeti volt, ezért ok-okozatra nem következtethetünk.
 
 [magyarázat] Az együttjárás mögött több folyamat is állhat. Egy gyerek, akinek a fontos felnőttje hol közel van, hol eltűnik, megtanulhat gyorsan figyelni a távolodás jeleire. Egy érzékeny temperamentumú gyerek erősebben érzékelheti a változékonyságot, akkor is, ha a környezet nem volt rossz. Egy felnőttkori szakítás, válás vagy gyász újra aktiválhat egy korábban csak halványan jelen lévő mintát. És előfordulhat, hogy az érintett nem emlékszik semmilyen vonatkozó eseményre, vagy hogy a minta kizárólag a mostani, valóban bizonytalan kapcsolatokból alakult ki.
 
@@ -116,7 +116,7 @@ Mindhárom stílus ugyanabba a csapdába visz: rövid távon enyhíti a feszült
 
 ## Megkülönböztetés
 
-**Érzelmi depriváció.** Ott az a tapasztalat, hogy az emberek jelen vannak, de nem adják, amire szükséged van. Az elhagyatottságnál a jelenlét *tartósságán* van a hangsúly: attól félsz, hogy a másik elmegy. Ha mindkettő magas, nézd meg, melyik szólal meg előbb egy-egy helyzetben.
+**Érzelmi depriváció.** Ott úgy élsz, hogy a közeli emberek ott vannak ugyan, de nem adják meg, amire szükséged van. Az elhagyatottságnál a jelenlét *tartósságán* van a hangsúly: attól félsz, hogy a másik elmegy. Ha mindkettő magas, nézd meg, melyik szólal meg előbb egy-egy helyzetben.
 
 **Bizalmatlanság / abúzus.** Itt a másik szándékára vonatkozik a félelem: bántani, kihasználni fog. Az elhagyatottság esetén nem a rosszindulatot várod, hanem a távozást vagy megbízhatatlanságot. A kettő eltérő megküzdést kíván.
 
@@ -189,11 +189,11 @@ Egy beszélgetésben a nővérével először mondja ki:
 > „Mit kérnél tőle, ha tudnád, hogy nem szakít miatta?”
 > „Hogy legalább azt mondja meg, mikor jön haza.”
 
-Zsófi másnap megfogalmaz egyetlen kérést: „Szeretném, ha szólnál, ha három napnál tovább nem leszel itthon.” A párja egy héten át betartja, aztán elfelejti. Ha a kiszámíthatatlanság mellé megalázás, fenyegetés vagy ellenőrzés társul, az már nem séma kérdése, hanem a kapcsolat biztonságáé, és segítséget kell kérni (lásd a „Mikor érdemes segítséget kérni?” szakaszt). Zsófi ebből két dolgot tanul. A kérés kimondható volt. És az, hogy a párja nem tartja be, fontos információ arról, mi az, amit ebben a kapcsolatban kaphat. Ez önmagában még nem döntés, de segít tisztábban látni.
+Zsófi másnap megfogalmaz egyetlen kérést: „Szeretném, ha szólnál, ha három napnál tovább nem leszel itthon.” A párja egy héten át betartja, aztán elfelejti. Ha a kiszámíthatatlanság mellé megalázás, fenyegetés vagy ellenőrzés társul, az már nem séma kérdése, hanem a kapcsolat biztonságáé, és segítséget kell kérni (erről a fejezet végén, a segítségkérésről szóló részben olvashatsz). Zsófi ebből két dolgot tanul. A kérés kimondható volt. És az, hogy a párja nem tartja be, fontos információ arról, mi az, amit ebben a kapcsolatban kaphat. Ez önmagában még nem döntés, de segít tisztábban látni.
 
 [kérdés] Mi az az egyetlen kérés, amit megfogalmaznál, ha biztos lennél benne, hogy nem fenyeget miatta veszteség?
 
-**Mit mutat a három történet együtt?**
+**Mit árul el együtt a három történet?**
 
 Az elhagyatottság itt három arcot mutat: a kapaszkodást, az előre menekülést és a beletörődést. Márknál a feszültség kifelé irányult, Kingánál a kapcsolattól elfelé, Zsófinál befelé, a saját igény elnyomása felé. Mindhárom megküzdés védeni akar valamit, és mindhárom ára az, hogy a másik nem tudhatja meg, mire van szükséged. A változás első lépése egyiküknél sem a séma legyőzése volt. Egyetlen kimondott mondat volt, amelyre a másik válaszolhatott.
 
@@ -201,7 +201,7 @@ Az elhagyatottság itt három arcot mutat: a kapaszkodást, az előre menekülé
 
 Mondatminták, nem szabályok: arra valók, hogy lásd, hogyan lehet a félelmet kimondani vádaskodás nélkül.
 
-- Ehelyett: „Miért nem írtál egész nap?” Próbáld így: „Ma sokat gondoltam rád, és hiányoztál. Mikor tudunk beszélni?”
+- Ehelyett: „Egész nap hallgattál, mi van?” Próbáld így: „Ma sokat gondoltam rád, és hiányoztál. Mikor tudunk beszélni?”
 - Ehelyett: „Úgyis elmész, mint a többiek.” Próbáld így: „Néha félek, hogy elveszítelek. Ez az én félelmem, nem a te hibád, de jólesik, ha beszélünk róla.”
 - Ehelyett: hallgatás és hidegség, hogy a másik jöjjön. Próbáld így: „Rosszul esett, hogy elhalasztottad. Nem kell megoldani, csak szeretném, ha tudnál róla.”
 - Ehelyett: a találkozó lemondása, mielőtt a másik lemondaná. Próbáld így: „Szeretnék találkozni, de bizonytalan vagyok. Elmondhatom, mi az, amitől tartok?”
@@ -209,7 +209,7 @@ Mondatminták, nem szabályok: arra valók, hogy lásd, hogyan lehet a félelmet
 
 ## Gyakorlatok
 
-A feladatok kicsik, és bármikor félbehagyhatók. Ha a kellemetlen érzés túl erős, állj le, és keress valakit, akiben megbízol.
+A feladatok kicsik, és bármikor félbehagyhatók. Ha a kellemetlen érzés túl erős, fejezd be, és keress egy közeli embert, akinek elmondhatod.
 
 ### 1. A késés három magyarázata
 
@@ -253,12 +253,12 @@ Válassz egy szokásos időpontot, amikor egyedül vagy, és tölts el tíz perc
 
 ## Mikor érdemes segítséget kérni?
 
-Kérj segítséget, ha az elhagyástól való félelem hónapok óta uralja a napjaidat, ha a megfigyelés, ellenőrzés vagy számonkérés elmérgesíti a kapcsolataidat, ha egy szakítás után tartósan nem tudsz aludni, enni vagy dolgozni, vagy ha a kapcsolatodban megalázást, fenyegetést vagy ellenőrzést élsz át. Első lépés lehet a háziorvos, a pszichológus, a pszichoterapeuta vagy a kapcsolati tanácsadó. Ha önsértő gondolat vagy reménytelenség jelenik meg, a Lelki Elsősegély Telefonszolgálat a 116-123-as számon éjjel-nappal hívható; közvetlen veszélyben hívd a 112-t. Bántalmazó kapcsolatnál az áldozatsegítő és bántalmazással foglalkozó szolgálatok is segítenek, az elérhetőségüket az országos szolgálat hivatalos oldalán nézd meg.
+Kérj segítséget, ha az elhagyástól való félelem hónapok óta uralja a napjaidat, ha a megfigyelés, ellenőrzés vagy számonkérés elmérgesíti a kapcsolataidat, ha egy szakítás után tartósan nem tudsz aludni, enni vagy dolgozni, vagy ha a kapcsolatodban megalázást, fenyegetést vagy ellenőrzést élsz át. Elsőként a háziorvoshoz, pszichológushoz, pszichoterapeutához vagy kapcsolati tanácsadóhoz fordulhatsz. Ha önsértő gondolat vagy reménytelenség tör rád, a Lelki Elsősegély Telefonszolgálat a 116-123-as számon bármikor felvehető, közvetlen életveszélyben pedig a 112-t kell hívni. Bántalmazó kapcsolatban az áldozatsegítő és bántalmazással foglalkozó szolgálatok is támogatnak; az elérhetőségeiket az országos szolgálat hivatalos oldalán találod.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet kutatási állításai a hivatkozott áttekintésekre és vizsgálatokra támaszkodnak: a gyerekkori elhanyagolás emlékei és az Elhagyatottság skála együttjárására, a kötődési szorongás és elkerülés stresszkezelési mintázataira, a társas fájdalom idegtudományi modelljére, valamint arra, hogy magányos emberek hajlamosak lehetnek a társas fenyegetés fokozottabb észlelésére. Az utóbbi összefoglaló csoportszintű összefüggéseket ír le, és az egyedi helyzetekre nem vonatkoztatható.
+[kutatás] Az itt olvasható kutatási állítások a hivatkozott áttekintésekből és vizsgálatokból származnak. Négy témakörre épülnek: a gyerekkori elhanyagolás emlékeinek és az Elhagyatottság skálának az együttjárására, a kötődési szorongás és elkerülés stresszkezelési mintázataira, a társas fájdalom idegtudományi modelljére, valamint arra, hogy magányos emberek hajlamosak lehetnek a társas fenyegetés fokozottabb észlelésére. Az utóbbi összefoglaló csoportszintű összefüggéseket ír le, és az egyedi helyzetekre nem vonatkoztatható.
 
 A sématerápia hatékonyságára vonatkozó metaanalízis személyiségzavarral élő emberek klinikai vizsgálatait összegzi, és nem az önismereti kérdőívek hatásáról szól. A megküzdési stílusok három dimenziója (behódolás, elkerülés, túlkompenzálás) olasz felnőtt mintán megerősítette háromfaktoros szerkezetét, ez azonban nem a PSYCHE kérdőívének validálása.
 
-Mire nem használható: a tételfordítást senki sem hasonlította össze soronként az eredetivel, szakember nem olvasta, a sávokat az oldal állítja be. Az elhagyatottságról szóló tanulmányok többnyire önbeszámolón és egyszeri felmérésen alapulnak. A szöveg szakembert nem helyettesít. Ha az elvesztéstől való rettegés tartós szorongássá vagy kilátástalansággá válik, vagy önsértő gondolat jelenik meg, szólj háziorvosnak vagy pszichológusnak. A Lelki Elsősegély Telefonszolgálat (116-123) éjjel-nappal hívható; közvetlen veszélyben a 112.
+Mire nem használható: a tételfordítást senki sem hasonlította össze soronként az eredetivel, szakember nem olvasta, a sávokat az oldal állítja be. Az elhagyatottságról szóló tanulmányok többnyire önbeszámolón és egyszeri felmérésen alapulnak. A szöveg szakembert nem helyettesít. Ha az elvesztéstől való rettegés tartós szorongássá vagy kilátástalansággá nő, vagy önsértésre késztető gondolat támad, jelentkezz a háziorvosodnál vagy egy pszichológusnál. A 116-123-as Lelki Elsősegély Telefonszolgálat éjjel és nappal fogadja a hívásokat; azonnali életveszélyben a 112 a teendő.
