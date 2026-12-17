@@ -45,9 +45,9 @@ Die Spannung tritt an zwei Stellen auf: „ich muss es einhalten“, obwohl du m
 
 ## Wie die Stimme im Körper und in der Sprache klingt
 
-Die Stimme des Erfüllers ist oft befehlend, aber leise: „das muss gemacht werden“, „ich habe es versprochen“, „das ist meine Sache“. Im Körper: eine straffe, aufrechte Haltung, ein eiliges Tempo, Erleichterung bei der abgehakten Aufgabe und Enge, wenn etwas liegen bleibt.
+[modell] Die innere Stimme des Erfüllers ist oft befehlend, aber leise: „das muss gemacht werden“, „ich habe es versprochen“, „das ist meine Sache“. Im Körper kann sich das bei vielen als straffe Haltung, eiliges Tempo, Erleichterung bei der abgehakten Aufgabe und Enge bei liegen gebliebenen Aufgaben zeigen; das sind Beispiele, keine Merkmale, und für dieses Modell gibt es dazu keine Untersuchung.
 
-Bei geringem Gewicht hört man eine weniger verpflichtende Sprache: „wir werden sehen“, „das muss jetzt nicht sein“. Das kann Leichtigkeit sein, aber auch das Fehlen eines Halts.
+[modell] Bei geringem Gewicht kann man eine weniger verpflichtende Sprache hören: „wir werden sehen“, „das muss jetzt nicht sein“. Das kann Leichtigkeit sein, aber auch das Fehlen eines Halts.
 
 ## Typische automatische Gedanken
 
@@ -74,7 +74,7 @@ Ein Kreislauf: Disziplin bringt Ergebnisse, Ergebnisse stärken die Disziplin, d
 
 **Arbeit.** In geplanten, geregelten Bereichen zahlt es sich aus. Ein blinder Fleck ist, wenn selbst eine sinnlose Vorschrift nicht infrage gestellt wird oder wenn dich die Langsamkeit eines Kollegen ärgert.
 
-**Gesundheit.** Regelmäßige Medikamenteneinnahme, Vorsorge und Training fallen meist leichter. Ein Risiko ist übermäßige Selbstkontrolle und dass du ein Körpersignal als „Schwäche“ nicht beachtest.
+**Gesundheit.** Möglicherweise fallen regelmäßige Medikamenteneinnahme, Vorsorge und Training leichter, wenn der Plan klar und aufgeschrieben ist; eine Studie hat das nicht belegt (siehe den Abschnitt Literatur). Entscheide über Medikamente nicht nach dem Typ: Wenn es dir schwerfällt, eine Verordnung einzuhalten, sprich mit deiner Ärztin oder deinem Arzt. Ein Risiko ist übermäßige Selbstkontrolle und dass du ein Körpersignal als „Schwäche“ nicht beachtest.
 
 ## Stärken und blinde Flecken
 
@@ -82,7 +82,7 @@ Ein Kreislauf: Disziplin bringt Ergebnisse, Ergebnisse stärken die Disziplin, d
 
 *Blinde Flecken.* Starrheit, Selbstbestrafung, Ungeduld, und dass dein eigenes Ausruhen und deine Freude in den Hintergrund rücken. Ein Zwangswahl-Fragebogen zeigt von Natur aus nicht, wie sehr dir dieser Preis schadet.
 
-[kutatás] Kirk und Kolleginnen und Kollegen (2017) schlagen das Modell zum Verständnis der Einhaltung vor, berichten aber nicht, ob eine auf die Tendenz zugeschnittene Beratung nützt. Die Beschreibung der blinden Flecken liegt deshalb auf der Ebene von [modell].
+[modell] Die Beschreibung der blinden Flecken beruht nicht auf einer überprüften Untersuchung (siehe den Abschnitt Literatur), ist also eine Vermutung.
 
 ## Abgrenzung
 
@@ -92,11 +92,13 @@ Ein Kreislauf: Disziplin bringt Ergebnisse, Ergebnisse stärken die Disziplin, d
 
 **Erfüller und Hinterfrager.** Der Hinterfrager erfüllt, wessen Sinn er sieht; der Erfüller hält eine Regel auch ohne Erklärung ein.
 
+**Erfüller und zwanghaftes Regelbefolgen.** Der Erfüller hält die Regel ein, kann aber flexibel damit umgehen, wenn sie sinnlos erscheint: Er kann fragen, warum es sie gibt, und die Ordnung dient ihm. An zwanghaftes Regelbefolgen lohnt es sich zu denken, wenn das Aufgeben der Regel unerträgliche Angst auslöst, das Ritual Stunden des Tages kostet oder nicht einmal mehr dein eigenes Ziel dient. Der Fragebogen misst das nicht und diagnostiziert es nicht; wenn du dich darin wiedererkennst, hole dir Hilfe, wie im Abschnitt „Wann lohnt es sich, Hilfe zu suchen?“ beschrieben.
+
 **Reaktionsstil und Tat.** Eine hohe Zahl ist noch keine Garantie für disziplinierte Tage, und eine niedrige bedeutet nicht, dass du nie dein Wort hältst.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Der Wert ist die Summe der Erfüller-Antworten aus den zwölf Situationen. Die drei Bänder sind eine lokale Einteilung: 0–2, 3–5 und 6–12. Wegen des erzwungenen Charakters der Wahl brauchst du für das Gesamtbild auch die anderen drei Tendenzen.
+Der Wert ist die Summe der Erfüller-Antworten aus den zwölf Situationen. Die drei Bänder sind eine lokale Einteilung: 0–2, 3–5 und 6–12. Wegen des erzwungenen Charakters der Wahl brauchst du für das Gesamtbild auch die anderen drei Tendenzen. Lies die vier Zahlen zusammen. Sind zum Beispiel die Zahlen von Erfüller und Pflichtbewusst (O) zusammen hoch, bewegen dich Erwartungen von außen stark; sind Erfüller und Hinterfrager (Q) zusammen hoch, ist es dein eigener Maßstab. Das ist deine eigene Lesart, der Fragebogen rechnet sie nicht für dich aus, und der Erfüller steckt in beiden Summen, nutze die Zahlen also zur Orientierung.
 
 **Niedrig (0–2).** Du antwortest selten so. Wahrscheinlich führen eher das Hinterfragen, das Anderen-verpflichtet-Sein oder die Freiheit. Beobachte, welcher Plan eingeht, wenn niemand kontrolliert.
 
@@ -150,7 +152,7 @@ Was zeigt das? Eine Regel einzuhalten und sie zu verbessern, geht gleichzeitig.
 
 ### Ágnes, 24, Doktorandin
 
-Im ersten Jahr schrieb Ágnes für jeden Tag einen Plan. Nach drei Wochen rührte sie einen Monat lang ihren Kalender nicht an und schämte sich dafür. Jetzt denkt sie nur an die Tage ohne Plan.
+Im ersten Jahr schrieb Ágnes für jeden Tag einen Plan. Nach drei Wochen rührte sie einen Monat lang ihren Kalender nicht an und schämte sich dafür. Jetzt denkt sie nur an den Monat ohne Plan, nicht an die drei Wochen, in denen es funktionierte.
 
 [példa] Die Falle von Ágnes' Erfüller-Muster ist das „alles oder nichts“.
 

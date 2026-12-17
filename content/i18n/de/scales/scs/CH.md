@@ -17,13 +17,15 @@ title: Gemeinsame Menschlichkeit
 
 Die Subskala Gemeinsame Menschlichkeit beruht auf zwei Aussagen. Die eine verlangt, dass du deine Fehler als Teil des Menschseins siehst; die andere fragt, ob du dich daran erinnerst, dass die meisten Menschen das Gefühl der Unzulänglichkeit kennen. Bei beiden gibst du an, wie oft du dich in einer schwierigen Lage so verhältst, zwischen „fast nie" und „fast immer". Der Wert ist der Durchschnitt der beiden Antworten, es sind also neun verschiedene Ergebnisse möglich: 1, 1,5, 2 und so weiter bis 5.
 
+[példa] Die beiden Items in der lokalen Übersetzung: „Ich versuche, meine Fehler als Teil des Menschseins zu sehen." und „Wenn ich mich in etwas unzulänglich fühle, versuche ich mich daran zu erinnern, dass die meisten Menschen dieses Gefühl kennen."
+
 Der Fragebogen ist die kurze Form der Selbstmitgefühlsskala mit zwölf Items. Raes und Kollegen entwickelten sie 2011 an zwei niederländischen und einer englischen Stichprobe und fanden, dass der Gesamtwert fast völlig mit dem der langen Skala übereinstimmt (r ≥ 0,97) und dass die Sechs-Faktoren-Struktur auch in der Kurzform erhalten blieb. Die Autoren selbst hielten fest, dass die Kurzform vor allem für den Gesamtwert geeignet ist. Eine einzelne Subskala besteht aus zwei Items, und das ist eine sehr dünne Grundlage: Verschiebt sich eine Antwort um einen Schritt, wandert das Ergebnis um einen halben Punkt, und in zwei Wochen würde derselbe Satz in anderer Stimmung eine andere Zahl bekommen.
 
 Die ungarische Formulierung der Items ist unsere eigene Übersetzung und wurde an keiner ungarischen Stichprobe erprobt. Nutze die ausländische Forschung deshalb nur als Rahmen; für die Genauigkeit deines eigenen Ergebnisses spricht sie nicht.
 
 Was misst sie nicht? Sie sagt nicht, wie viele Menschen um dich sind, und sie misst nicht, ob du tatsächlich Hilfe bittest oder bekommst. Mit Empathie ist sie ebenfalls nicht identisch: Empathie heißt, sich auf die Gefühle anderer einzustellen, hier geht es darum, die eigene Schwierigkeit unter den menschlichen Erfahrungen einzuordnen. Sie kann auch nicht unterscheiden, ob der Gedanke „anderen geht es genauso" ein echter Trost ist oder ein Kurzschluss-Satz, um sich nicht mit dem eigenen Kummer zu befassen. Eine Diagnose gibt sie in keiner Form.
 
-Ob etwas „niedrig" oder „hoch" ist, hat diese Seite entschieden, und bei dem Durchschnitt zweier Antworten beweist das nicht viel. Wir haben die üblichen Grenzen um 2,5 und 3,5 verwendet, ohne Normwerte.
+Ob etwas „niedrig" oder „hoch" ist, hat diese Seite entschieden, und bei dem Durchschnitt zweier Antworten beweist das nicht viel. Die Einleitung des Fragebogens nennt die Einteilung um 2,5 und 3,5 für den Gesamtwert „Neffs Bänder"; diese Quelle konnten wir hier nicht überprüfen, deshalb behandeln wir sie als lokale Einteilung. Für eine Subskala aus zwei Items hat niemand eine solche Grenze veröffentlicht, Normwerte gibt es nicht.
 
 ## Wie es funktioniert {d}
 
@@ -113,17 +115,21 @@ Alle drei Stile versperren den Weg zu der Erfahrung, die das Gefühl der gemeins
 
 ## Stärken und blinde Flecken
 
-*Stärken eines hohen Werts.* Die Scham löst sich schneller. Es fällt leichter, um Hilfe zu bitten, weil die Bitte nicht wie Schwäche aussieht. Schwierige Lagen werden seltener als persönliche Untauglichkeit erlebt, und das bedeutet mehr Verbindung und weniger Verstecken.
+[magyarázat] Auch das sind Annahmen; die zwei Items messen sie nicht.
+
+*Stärken eines hohen Werts.* Die Scham kann sich schneller lösen. Es kann leichter fallen, um Hilfe zu bitten, weil die Bitte nicht wie Schwäche aussieht. Schwierige Lagen erlebst du vielleicht seltener als persönliche Untauglichkeit, und das kann mehr Verbindung und weniger Verstecken bedeuten.
 
 *Blinde Flecken eines hohen Werts.* Der Satz „auch anderen fällt es schwer" kann das eigene Bedürfnis verdecken. Manchmal verdeckt die allgemeine Wahrheit das, was in der konkreten Lage einzigartig ist und konkretes Handeln verlangen würde. Es kommt vor, dass jemand damit erklärt, warum er nichts ändert („das ist eben menschlich").
 
-*Stärken eines niedrigen Werts.* Ein starkes persönliches Verantwortungsgefühl, große Aufmerksamkeit für die eigenen Fehler und oft gute Selbstkenntnis darüber, wie man funktioniert. Wer sich selten mit „das passiert jedem" beruhigt, neigt nicht dazu, Ausreden zu suchen.
+*Stärken eines niedrigen Werts.* Dein persönliches Verantwortungsgefühl ist vielleicht stark, deine Aufmerksamkeit für die eigenen Fehler groß, und du kennst womöglich gut, wie du funktionierst. Wer sich selten mit „das passiert jedem" beruhigt, neigt nicht dazu, Ausreden zu suchen.
 
 *Blinde Flecken eines niedrigen Werts.* Fehler werden persönlich und führen leicht zu dem Schluss „mit mir stimmt etwas nicht". Es wird weniger geteilt, sodass der Vergleich mit anderen Menschen nur die nach außen gezeigte Seite sieht.
 
 ## Abgrenzungen
 
 **Gemeinsame Menschlichkeit und Isolation.** Die beiden sind Gegensätze, aber zwei Items sind kein einfaches Spiegelbild der anderen zwei. In der Metaanalyse von Muris und Petrocchi aus dem Jahr 2017, die auf 18 Studien beruht, hingen die positiven Komponenten (darunter die gemeinsame Menschlichkeit) negativ und die negativen (darunter die Isolation) positiv mit Psychopathologie zusammen, und der letztere Zusammenhang erwies sich als stärker. Neff und Kollegen argumentierten 2019 anhand von 20 Stichproben mit insgesamt 11 685 Personen, dass sich sowohl die sechs Subskalen als auch der Gesamtwert verwenden lassen. Die Debatte ist offen: Muris und Otgaar sahen 2022, dass die weitere Verwendung des Gesamtwerts den Unterschied zwischen der schützenden und der verletzlich machenden Seite verwischt. Deshalb lohnt es sich, auch dein Ergebnis bei [scs.IS](scs.IS) anzusehen, nicht nur das Gegenstück.
+
+**Gemeinsame Menschlichkeit und Isolation zugleich hoch.** [példa] Wenn sowohl die gemeinsame Menschlichkeit (CH) als auch die roh gezeigte Isolation (IS) hoch sind, kann das zweierlei bedeuten: tröstende und isolierende Gedanken sind gleichzeitig da („anderen geht es genauso, aber ich muss es trotzdem allein durchstehen"), oder eine der Antworten spiegelt eine momentane Stimmung. Zieh aus je zwei Items keine weitreichenden Schlüsse; beobachte lieber, welcher Gedanke an einem schweren Tag auftaucht.
 
 **Gemeinsame Menschlichkeit und Empathie.** Empathie richtet sich auf die Gefühle anderer. Hier geht es darum, dass dein eigener Schmerz seinen Platz unter den menschlichen Erfahrungen findet.
 

@@ -29,6 +29,8 @@ Two limits are important. The first is social desirability: kindness is a trait 
 
 [kutatás] In the work of Byrne and colleagues (2023) reviewing 30 studies, helping interventions went together with good health outcomes in the helper in 17 studies, and in the recipient of the help in 8. Among the interventions, the most numerous were acts of kindness (12 studies).
 
+[magyarázat] Kindness can take several forms: deed (help, a favour), word (appreciation, encouragement) and attention (you notice what the other needs). The three items mainly cover the joy of helping, the kind self-image and attention; kindness expressed in words may be left out, as may someone who is kind in deeds but does not consider themselves so (see Tamás's case). So kindness in another form can be present even with a low score.
+
 [magyarázat] All this is a group-level result; it does not say that all helping feels good, or that someone who helps a lot is happy. The researchers themselves note that further studies are needed.
 
 ## Where it may come from {d}
@@ -197,10 +199,14 @@ Ask someone for a small thing, and notice what you feel.
 
 *Be careful:* if the request is very frightening, start with a smaller one.
 
+## When is it worth asking for help?
+
+Kindness is not a duty, and it is no problem if you get tired of it. It is worth turning to a professional if helping has exhausted you for weeks, you feel cynical or empty, you cannot say no because it brings guilt or fear, or you feel that others regularly take advantage of you. The same applies if behind your kindness you feel compulsion or fear rather than choice. A family doctor or a psychologist can help sort out what is a burden and what is a choice. If you fall apart, or thoughts of self-harm are on your mind, the Lelki Elsősegély (Mental First Aid) service at 116-123 (Hungary) is waiting for your call; in immediate danger, call 112.
+
 ## Literature and limits {d}
 
-[kutatás] The background was the overview of Seligman and colleagues (2005) and the VIA study of McGrath and Wallace (2021). On the effect of helping behavior on well-being, the experiments of Aknin and colleagues (2013) and the review of Byrne and colleagues (2023) speak, on the relation between personality and helping behavior the meta-analysis of Thielmann and colleagues (2020). Weziak-Bialowolska and colleagues (2021) found in two follow-up studies (1209 and 495 people) that an orientation toward the good of others went together over time with better well-being, lower anxiety, depression and loneliness; it is observational data, and does not prove cause and effect. According to the summary of Cebolla and colleagues (2025), interventions aimed at kindness are one of the best-supported areas.
+[kutatás] The background was the overview of Seligman and colleagues (2005) and the VIA study of McGrath and Wallace (2021). On the effect of helping behavior on well-being, the experiments of Aknin and colleagues (2013) and the review of Byrne and colleagues (2023) speak, on the relation between personality and helping behavior the meta-analysis of Thielmann and colleagues (2020). Weziak-Bialowolska and colleagues (2021) found in two follow-up studies (1209 and 495 people) that an orientation toward the good of others went together over time with better well-being, lower anxiety, depression and loneliness; it is observational data, and does not prove cause and effect. According to the summary of Cebolla and colleagues (2025), kindness is one of the five best-supported strengths, although the number of studies is small.
 
 [magyarázat] None of the sources examined the three-item local version.
 
-What is left out: the score is a self-image, which social desirability pulls toward the desirable answer; the translation has not been checked, I made up the three ranges, and no professional has read it. Kindness is not a duty and not a diagnosis. If helping exhausts you, or you feel that others are using you, it is worth talking to a psychologist. If you fall apart, the Lelki Elsősegély (Mental First Aid) service at 116-123 (Hungary) helps; if you are in immediate danger, call 112. If you are outside Hungary, call your local emergency number (112 in the EU).
+What is left out: the score is a self-image, which social desirability pulls toward the desirable answer; the translation has not been checked, we set the three ranges ourselves, and no professional has read it. Kindness is not a duty and not a diagnosis. For seeking help, see the section "When is it worth asking for help?".

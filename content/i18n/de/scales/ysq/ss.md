@@ -17,7 +17,11 @@ Das Ergebnis handelt davon, wie einseitig und zwanghaft deine Fürsorge geworden
 
 ## Was die Skala misst und was nicht {d}
 
-Die Fragen erfassen, wie sehr du das Wohl anderer auf deinen Schultern trägst, wie sehr dein eigenes Bedürfnis untergeht und wie viel Schuld das begleitet. Das Endergebnis ist der Durchschnitt der Antworten.
+Die Fragen erfassen, wie sehr du das Wohl anderer auf deinen Schultern trägst, wie sehr dein eigenes Bedürfnis untergeht und wie viel Schuld das begleitet. Die Skala hat 17 Items, die Antworten reichen von 1 bis 6, das Endergebnis ist der Durchschnitt.
+
+[példa] Drei Items in der lokalen Übersetzung: „Ich gebe anderen mehr, als ich bekomme.“ · „Ich fühle mich schuldig, wenn ich andere im Stich lasse oder enttäusche.“ · „Es fällt mir sehr schwer, andere zu bitten, sich um meine Bedürfnisse zu kümmern.“
+
+Neben dem Durchschnitt zeigt die Seite auch, bei wie vielen Items du 5 oder 6 angekreuzt hast und welcher Anteil der Items das ist. Das ist ein ergänzendes Signal: Es zeigt, wie stark sich die kräftigsten Antworten bündeln, ist aber kein Grenzwert und ersetzt den Durchschnitt nicht.
 
 Sie misst nicht, ob du in einem helfenden Beruf arbeitest, und auch nicht das Ausmaß eines Burnouts. Empathie und Fürsorge sind gesunde Eigenschaften; die Skala fragt nicht, ob ein Mensch gibt, sondern ob er empfangen kann und sich selbst bewahrt, während er sich kümmert. Wer ein kleines Kind oder einen kranken Angehörigen pflegt, kann auch aus einem realistischen Grund einen höheren Wert angeben: In diesem Fall verlangt die Situation Opfer, und es wirkt nicht unbedingt das Schema.
 
@@ -45,7 +49,7 @@ Der Fragebogen zeigt nicht, woher die Selbstaufopferung stammt. Mehrere der Wege
 
 [magyarázat] Wichtig ist, dass auch ein empfindsames, einfühlsames Temperament eine Rolle spielen kann: Wer stärker mitfühlt, bleibt leichter in der Fürsorge hängen. Das ist kein Fehler, aber Umfeld und Erfahrungen prägen, wie daraus ein Muster wird.
 
-Die Wege zur Selbstaufopferung schließen einander nicht aus, und dasselbe Verhalten kann aus mehreren Quellen gespeist werden. Wer in der Kindheit erfahren hat, dass Liebe davon abhängt, nützlich zu sein, sucht später vielleicht in der Hilfsbereitschaft seinen Platz. Wer neben einem hilfsbedürftigen Familienmitglied aufgewachsen ist, empfindet Fürsorge vielleicht als selbstverständliche Aufgabe. Auch Kultur und Umfeld geben Vorbilder: In vielen Gemeinschaften gilt der zurückhaltende, auf andere achtende Mensch als gut. Das sind alles mögliche Erklärungen, und keine beweist, dass es bei dir so war. Wenn es dich interessiert, lohnt es sich, deine eigenen Erinnerungen und deine heutigen Beziehungen nebeneinanderzulegen, aber du musst keine Erklärung finden, um am Muster zu feilen.
+[modell] Die Wege zur Selbstaufopferung schließen einander nicht aus, und dasselbe Verhalten kann aus mehreren Quellen gespeist werden. Wer in der Kindheit erfahren hat, dass Liebe davon abhängt, nützlich zu sein, sucht später vielleicht in der Hilfsbereitschaft seinen Platz. Wer neben einem hilfsbedürftigen Familienmitglied aufgewachsen ist, empfindet Fürsorge vielleicht als selbstverständliche Aufgabe. Auch Kultur und Umfeld geben Vorbilder: In vielen Gemeinschaften gilt der zurückhaltende, auf andere achtende Mensch als gut. Das sind alles mögliche Erklärungen ([magyarázat]), und keine beweist, dass es bei dir so war. [kutatás] Die Metaanalyse von Pilkington und Kollegen (2021), die 33 Studien zusammenfasst, fand zwischen Vernachlässigung und Misshandlung in der Kindheit und frühen maladaptiven Schemata im Erwachsenenalter Zusammenhänge von klein bis groß; nur eine der Studien war eine Längsschnittstudie, und die Zusammenfassung behandelt die Selbstaufopferung nicht gesondert. Wenn es dich interessiert, lohnt es sich, deine eigenen Erinnerungen und deine heutigen Beziehungen nebeneinanderzulegen, aber du musst keine Erklärung finden, um am Muster zu feilen.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -61,7 +65,7 @@ Innerlich ist die Spannung, dass Fürsorge Sinn und Nähe gibt, zugleich aber er
 
 ## Wie die ständige Bereitschaft sich im Körper anfühlt
 
-Dauerhafte Überlastung hinterlässt körperliche Zeichen: chronische Müdigkeit, Schlafstörungen, Kopfschmerzen, Rückenschmerzen, häufige Erkrankungen, langsame Erholung. Viele bremsen erst, wenn der Körper stehen bleibt. In den ersten Urlaubstagen bricht oft eine Krankheit aus, wenn die Anspannung nachlässt.
+[magyarázat] Dauerhafte Überlastung kann körperliche Zeichen hinterlassen: chronische Müdigkeit, Schlafstörungen, Kopfschmerzen, Rückenschmerzen, häufige Erkrankungen, langsame Erholung. Es kommt vor, dass jemand erst bremst, wenn der Körper stehen bleibt, oder dass in den ersten Urlaubstagen eine Krankheit ausbricht, wenn die Anspannung nachlässt. Diese Liste ist ein Beispiel, kein Kriterium, und sie beweist nicht, dass das Schema vorhanden ist.
 
 Bei anhaltenden oder starken Beschwerden ist unbedingt eine ärztliche Abklärung nötig: Eine körperliche Ursache des Symptoms lässt sich nicht ausschließen.
 
@@ -119,6 +123,8 @@ Der aufrechterhaltende Kreislauf: Andere gewöhnen sich an die Fürsorge und fra
 
 **Funktionale Abhängigkeit.** Dort klammerst du dich in deiner Unsicherheit an jemand anderen; bei der Selbstaufopferung bist du diejenige oder derjenige, an den oder die man sich klammert.
 
+**Freie Großzügigkeit oder Schema? Fünf Fragen.** [kérdés] Kann ich ohne Schuldgefühl Nein sagen, wenn ich müde bin? Kann ich um Hilfe bitten und sie annehmen? Bleibt mir Zeit für meine eigenen Dinge? Freue ich mich über das, was ich gebe, oder bin ich eher erleichtert, wenn es vorbei ist? Bemerke ich, wenn ich gekränkt bin? Wenn die Antwort auf mehrere Fragen „nein“ lautet, lohnt es sich, das Muster genauer anzusehen; das ist kein Test und keine Diagnose.
+
 **Suche nach Anerkennung.** Hier entspringt die Fürsorge dem Bedürfnis der anderen Person; dort dem Aufrechterhalten äußerer Anerkennung. Auch hinter der Selbstaufopferung kann der Wunsch nach Anerkennung stehen, aber das ist nicht zwingend.
 
 **Gesunde Großzügigkeit.** Wer frei und mit Freude gibt und Nein sagen kann, lebt nicht in diesem Schema. Der Unterschied ist die freie Wahl.
@@ -153,7 +159,7 @@ Selbstaufopferung ist schwer zu bemerken, weil sie sich wie ein Verdienst anfüh
 
 ## Schuld neu rahmen
 
-Eines der stärksten Elemente des Schemas ist die Schuld. Wichtig ist zu wissen, dass Schuld nicht immer anzeigt, dass du etwas Falsches getan hast: Oft zeigt sie nur, dass du gegen das gewohnte Muster gehandelt hast.
+[magyarázat] Eines der stärksten Elemente des Schemas ist die Schuld. Wichtig ist zu wissen, dass Schuld nicht immer anzeigt, dass du etwas Falsches getan hast: Oft zeigt sie nur, dass du gegen das gewohnte Muster gehandelt hast.
 
 **Frag nach.** Habe ich wirklich jemandem geschadet, oder habe ich nur verweigert, was ich üblicherweise gebe?
 

@@ -24,19 +24,21 @@ updated: 2026-12-15
 
 A Közös emberi tapasztalat alskála két állításra épül. Az egyik azt kéri, hogy a hibáidat az emberi lét részeként lásd; a másik arra kérdez, emlékeztetsz-e magadat, hogy az elégtelenség érzését a legtöbb ember ismeri. Mindkettőre azt jelölöd, milyen gyakran viselkedsz így nehéz helyzetben, a „szinte soha" és a „szinte mindig" között. A két válasz átlagából lesz az érték, tehát kilenc különböző eredmény lehetséges: az 1, az 1,5, a 2, és így tovább 5-ig.
 
+[példa] A két tétel a helyi fordításban: „Igyekszem a hibáimat az emberi lét részeként látni.” és „Amikor valamiben elégtelennek érzem magam, igyekszem emlékeztetni magam, hogy ezt az érzést a legtöbb ember ismeri.”
+
 A kérdőív az önegyüttérzés rövid, tizenkét tételes változata. Raes és munkatársai 2011-ben hozták létre két holland és egy angol mintán, és azt találták, hogy az összpontszám szinte teljesen egyezik a hosszú skáláéval (r ≥ 0,97), a hatfaktoros szerkezet pedig a rövid formában is megmaradt. A szerzők maguk is úgy fogalmaztak, hogy a rövid forma főleg az összpontszámra alkalmas. Egyetlen alskála két tételből áll, ami nagyon vékony alap: egy válasz elmozdítása fél ponttal viszi arrébb az eredményt, és két hét múlva ugyanaz a mondat más hangulatban másik számot kapna.
 
 A tételek magyar megfogalmazása saját fordításunk, hazai mintán senki nem próbálta ki. A külföldi kutatásokat ezért csak keretnek használd, a te eredményed pontosságát nem támasztják alá.
 
 Mit nem mér? Nem mondja meg, hányan vannak körülötted, és nem méri, hogy ténylegesen kérsz-e vagy kapsz-e segítséget. Nem azonos az empátiával sem: az mások érzéseire való ráhangolódás, ez pedig a saját nehézséged elhelyezése az emberi tapasztalatok között. Azt sem tudja megkülönböztetni, hogy a „mások is így vannak ezzel" gondolat valódi vigasz-e, vagy rövidre zárt mondat arra, hogy ne foglalkozz a saját bajoddal. Diagnózist semmilyen formában nem ad.
 
-Hogy valami „alacsony" vagy „magas", azt az oldal döntötte el, és két válasz átlagán nem sokat bizonyít. A szokásos 2,5 és 3,5 körüli vonalakat használtuk, norma nélkül.
+Hogy valami „alacsony" vagy „magas", azt az oldal döntötte el, és két válasz átlagán nem sokat bizonyít. A kérdőív bevezetője az összpontszámra a 2,5 és 3,5 körüli beosztást „Neff sávjaiként" említi; ezt a forrást itt nem tudtuk ellenőrizni, ezért helyi beosztásnak tekintjük. Az alskálára, két tételre ilyen határt senki nem publikált, norma nincs.
 
 ## Hogyan működik {d}
 
 A közös emberi tapasztalat valójában egy figyelmi mozdulat. Amikor valami fájdalmas történik, a figyelem hajlamos beszűkülni: a hiba, a szégyen, a következmények kerülnek középre, a környezet pedig eltűnik a látómezőből. A közös emberi tapasztalat ilyenkor kitágítja a képet, és megjelenik benne a tágabb emberi közeg. Egy ismerős, egy kolléga, egy olvasott történet. Az eredeti helyzet nem változik, de a hozzá fűződő viszonyod igen.
 
-A kör a következőképp zajlik. Kiváltó helyzet: elromlik valami, ami fontos volt. Első gondolat: „ez rajtam múlt". Ha ezután az jön, hogy „ez másoknak is megesik, ez ismerős emberi helyzet", a szégyen és a feszültség csökkenhet, a testben kicsit lazul a vállak és a has környéke, a légzés lejjebb ereszkedik. Ilyenkor könnyebb megtenni a következő lépést: elmondani valakinek, újrapróbálni vagy javítani. A következmény többnyire kevesebb elrejtőzés és több kapcsolat. A kudarcot az emberi tapasztalat részeként láthatod, így a következő kudarc is kevésbé fenyeget.
+A kör a következőképp zajlik. Kiváltó helyzet: elromlik valami, ami fontos volt. Első gondolat: „ez rajtam múlt". Ha ezután az jön, hogy „ez másoknak is megesik, ez ismerős emberi helyzet", a szégyen és a feszültség csökkenhet, sokaknál lazulhat a váll és a has környéke, a légzés mélyebbé válhat (ez gyakori leírás, nem mért adat). Ilyenkor könnyebb megtenni a következő lépést: elmondani valakinek, újrapróbálni vagy javítani. A következmény többnyire kevesebb elrejtőzés és több kapcsolat. A kudarcot az emberi tapasztalat részeként láthatod, így a következő kudarc is kevésbé fenyeget.
 
 A másik kör fordított előjelű: a „csak velem történik ez" gondolat szégyent szül, a szégyen elhallgatást, az elhallgatás pedig azt a benyomást erősíti, hogy a többiek nem küzdenek. Erről a párról (az elszigeteltség oldaláról) a [scs.IS](scs.IS) fejezet szól részletesen.
 
@@ -52,7 +54,7 @@ A figyelmi mozdulatnak ára is lehet. Aki folyton azzal nyugtatja magát, hogy �
 
 ## Honnan alakulhat ki {d}
 
-Két tételből nem derül ki, hogy a te közös emberi tapasztalatod miért pont ilyen. A négy szál össze is fonódhat; arról, hogy melyik illik rád, nincs tudomásunk, és az is lehet, hogy egyik sem.
+Két tételből nem derül ki, hogy a te közös emberi tapasztalatod miért pont ilyen. Az öt szál össze is fonódhat; arról, hogy melyik illik rád, nincs tudomásunk, és az is lehet, hogy egyik sem.
 
 [modell] Az első útvonal a szóbeli normalizálás. Ha egy gyerek hibázik, és a felnőtt azt mondja: „Ezt mindenki elrontja egyszer, gyere, nézzük meg együtt", akkor a hibát nem ítélet kíséri, hanem tapasztalat. Aki sokat hallott ilyet, később maga is mondhatja magának. Az ellentéte a hallgatás vagy a megszégyenítés: a gyerek azt tanulja, hogy a hiba a személyes alkalmatlanság jele, és hogy nem mondható ki.
 
@@ -114,23 +116,27 @@ Mindhárom stílus útját állja annak a tapasztalatnak, amely a közös emberi
 
 **Munka.** A munkahelyi környezet vagy segíti, vagy akadályozza a hibák közös vizsgálatát. Egy olyan csapatban, ahol a tévedést kimondják és tanulságot vonnak le belőle, a közös emberi tapasztalat gyakorlati értéket kap. Ahol a tévedés büntetést von maga után, ott a titkolózás ésszerű védekezés, még ha ára van is.
 
-**Szülőség és gondoskodás.** A szülői szerep különösen kedvez az „egyedül vagyok vele" érzésnek, mert a mások szülői teljesítményéről alkotott kép általában szűrt. Ugyanitt a legerősebb a megkönnyebbülés, amikor egy másik szülő őszintén mesél.
+**Szülőség és gondoskodás.** A szülői szerep különösen kedvez az „egyedül vagyok vele" érzésnek, mert a mások szülői teljesítményéről alkotott kép általában szűrt. Ugyanitt különösen nagy lehet a megkönnyebbülés, amikor egy másik szülő őszintén mesél.
 
 **Egészség.** Betegségnél a „miért pont én?" kérdés természetes. A közös emberi tapasztalat itt azt jelenti, hogy vannak mások is, akik ezt élik, és hogy a támogató csoportok vagy beteg-közösségek értékesek lehetnek. A tapasztalat nem adhat reményt vagy gyógyulást, csak társat.
 
 ## Erősségek és vakfoltok
 
-*Magas pontszám erősségei.* A szégyen gyorsabban oldódik. Könnyebb segítséget kérni, mert a kérés nem gyengeségnek tűnik. A nehéz helyzeteket kevésbé élik át személyes alkalmatlanságként, és ez több kapcsolatot, kevesebb elrejtőzést jelent.
+[magyarázat] Ezek is feltevések, a két tétel nem méri őket.
+
+*Magas pontszám erősségei.* A szégyen gyorsabban oldódhat. Könnyebb lehet segítséget kérni, mert a kérés nem gyengeségnek tűnik. A nehéz helyzeteket kevésbé élheted át személyes alkalmatlanságként, és ez több kapcsolatot, kevesebb elrejtőzést jelenthet.
 
 *Magas pontszám vakfoltjai.* A „másoknak is nehéz" mondat elfedheti a saját szükségletet. Néha az általános igazság eltakarja azt, ami az adott helyzetben egyedi, és ami konkrét cselekvést kívánna. Előfordul, hogy valaki ezzel magyarázza a változtatás elmaradását („ez csak emberi dolog").
 
-*Alacsony pontszám erősségei.* Erős személyes felelősségérzet, nagy figyelem a saját hibákra, és sokszor jó önismeret a saját működéséről. Aki ritkán nyugtatja magát a „mindenkivel megesik" mondattal, nem szokott ürügyet keresni.
+*Alacsony pontszám erősségei.* Lehet, hogy erős a személyes felelősségérzeted, nagy a figyelmed a saját hibákra, és jól ismered a saját működésedet. Aki ritkán nyugtatja magát a „mindenkivel megesik" mondattal, nem szokott ürügyet keresni.
 
 *Alacsony pontszám vakfoltjai.* A hibák személyessé válnak, és könnyen a „velem baj van" következtetéshez vezetnek. Kevesebb a megosztás, így a más emberekkel való összehasonlítás csak a kifelé mutatott oldalt látja.
 
 ## Megkülönböztetés
 
 **Közös emberi tapasztalat és elszigeteltség.** A kettő egymás ellentéte, de két tétel nem egyszerű tükörképe a másik kettőnek. Muris és Petrocchi 2017-es, 18 vizsgálatra épülő metaanalízisében a pozitív összetevők (köztük a közös emberi tapasztalat) negatívan, a negatívak (köztük az elszigeteltség) pozitívan kapcsolódtak a pszichopatológiához, és az utóbbi kapcsolat bizonyult erősebbnek. Neff és munkatársai 2019-ben 20 mintán, összesen 11 685 fő adatai alapján amellett érveltek, hogy a hat alskála és az összpontszám is használható. A vita nyitott: Muris és Otgaar 2022-ben úgy látta, hogy az összpontszám további használata elmossa a védő és a sebezhetővé tevő oldal közti különbséget. Ezért érdemes a [scs.IS](scs.IS) eredményét is megnézni, nem csupán a fordítottját.
+
+**Közös emberi tapasztalat és elszigeteltség együtt magas.** [példa] Ha a közös emberi tapasztalat (CH) és a nyersen mutatott elszigeteltség (IS) is magas, az két dolgot jelenthet: egyszerre vannak jelen a vigasztaló és az elszigetelő gondolatok („mások is így vannak ezzel, de nekem mégis egyedül kell végigcsinálnom”), vagy az egyik válasz pillanatnyi hangulatot tükröz. Két-két tételnél ne vonj le messzemenő következtetést; inkább figyeld meg, melyik gondolat jön elő nehéz napon.
 
 **Közös emberi tapasztalat és empátia.** Az empátia mások érzéseire irányul. Itt arról van szó, hogy a saját fájdalmad elhelyeződik az emberi tapasztalatok között.
 
@@ -144,9 +150,9 @@ Mindhárom stílus útját állja annak a tapasztalatnak, amely a közös emberi
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A határvonalakat mi húztuk meg. Két válasz átlagára épülnek, így egyetlen megváltozott válasz is átvihet a szomszédos sávba.
+A határvonalakat mi húztuk meg. Két válasz átlagára épülnek, így egyetlen megváltozott válasz is átvihet a szomszédos sávba. Mivel az átlag csak fél pontonként változik, az 1–2, a 2,5–3,5 és a 4–5 sáv között nincs fennmaradó rés.
 
-**Alacsony (átlag 1–2).** Nehéz pillanatban ritkán gondolsz arra, hogy mások is átmennek hasonlón. A hibát inkább a saját, egyedi fogyatékosságodnak látod, mint közös emberi tapasztalatnak. Ez nem hiba: az utóbbi idők megpróbáltatásai vagy a környezeted szabályai taníthattak rá. Egy kis lépés lehet, ha egyetlen megbízható embernek elmondod.
+**Alacsony (átlag 1–2).** Nehéz pillanatban ritkán gondolsz arra, hogy mások is átmennek hasonlón. A hibát inkább a saját, egyedi fogyatékosságodnak látod, mint közös emberi tapasztalatnak. Ez nem hiba: lehet, hogy az utóbbi idők megpróbáltatásai vagy a környezeted szabályai alakították így. Egy kis lépés lehet, ha egyetlen megbízható embernek elmondod.
 
 **Közepes (átlag 2,5–3,5).** Előfordul, hogy eszedbe jut a közös emberi vonás, de nem mindig, és főleg a kisebb bosszúságoknál működik. Nagyobb csapásnál gyakran visszacsúszol a „csak velem" gondolatba. Érdemes megfigyelni, mikor segít a tágabb kép, és mikor nem.
 
@@ -170,7 +176,7 @@ A védőnő a vizitnél megkérdezi:
 > „Jól, persze, megvagyunk."
 > „A legtöbben az első hónapokban nem sokat alszanak, és sokan sírnak. Nálad milyen?"
 
-Dóra elhallgat, aztán azt mondja: „Hát, kevés az alvás, és néha összeomlok." A védőnő bólint: „Ez nagyon ismerős." Dóra két hét múlva egy kisbabás találkozón elmondja egy másik anyának, hogy az éjszakák nehezek. A másik arca ellágyul: „Én is." Dóra hazafelé hosszú idő óta először érez könnyebbséget.
+Dóra elhallgat, aztán azt mondja: „Hát, kevés az alvás, és néha összeomlok." A védőnő bólint: „Ez nagyon ismerős. De ha ez a lehangoltság és a kimerültség hetek óta nem enged, mondd el a háziorvosodnak is: a szülés utáni időszakban a lelki nehézségre is van segítség. Ha pedig egyre rosszabb, vagy bántanád magad, hívd a 116-123-at, közvetlen veszélyben a 112-t." Dóra két hét múlva egy kisbabás találkozón elmondja egy másik anyának, hogy az éjszakák nehezek. A másik arca ellágyul: „Én is." Dóra hazafelé hosszú idő óta először érez könnyebbséget.
 
 Mit érdemes megfigyelni? Nem a nehézség lett kisebb, hanem a magány. A védőnő kérdése tette lehetővé a szót, a másik anya válasza pedig a megkönnyebbülést.
 
@@ -189,7 +195,7 @@ A felesége egy este halkan megkérdezi:
 > „És magadnak?"
 > „…Hogy ne drámázzak."
 
-Gergő hosszan hallgat. Néhány nap múlva felhív egy volt kollégát, akit szintén elbocsátottak, és ketten sörözni mennek. Gergő először mondja ki hangosan, hogy fél, nem találok állást, és hogy szégyelli magát. A kolléga azt feleli: „Én az első három hétben ki sem mentem a házból."
+Gergő hosszan hallgat. Néhány nap múlva felhív egy volt kollégát, akit szintén elbocsátottak, és ketten sörözni mennek. Gergő először mondja ki hangosan, hogy fél, nem talál állást, és hogy szégyelli magát. A kolléga azt feleli: „Én az első három hétben ki sem mentem a házból."
 
 Mit érdemes megfigyelni? A magas pontszám nem védte meg a szükségletek elhallgatásától. A közös tapasztalat akkor kezdett működni, amikor nem lezárta, hanem megnyitotta a beszélgetést.
 
@@ -252,9 +258,9 @@ Válassz valakit, aki eddig nem ítélkezett, és mondj el neki egy kisebb nehé
 
 Olvass el egy olyan önéletrajzi történetet, interjút vagy blogbejegyzést, amelyben valaki a te nehézségedhez hasonló élményt mesél. Utána írd le, mi volt ismerős, és mi nem.
 
-*Vigyázz:* a közösségi média szűrt képei ellentétes hatást érhetnek el. Olyan forrást válassz, ahol valaki szögletesebben, őszintébben beszél.
+*Vigyázz:* a közösségi média szűrt képei ellentétes hatást érhetnek el. Olyan forrást válassz, ahol valaki nyíltabban beszél.
 
-### 4. Önmagam barátja leveled
+### 4. Önmagam barátjának levele
 
 *Cél:* a közös emberi tapasztalat és a személyes vigasz együttes gyakorlása. *Idő:* húsz perc, havonta egyszer.
 
@@ -264,7 +270,7 @@ Olvass el egy olyan önéletrajzi történetet, interjút vagy blogbejegyzést, 
 
 ## Mikor érdemes segítséget kérni?
 
-Sokan éreznek úgy olykor, hogy a baj épp őket sújtja, és ez önmagában nem kóros. Szakemberhez akkor érdemes fordulnod, ha ez az érzés hetekig nem enged, ha a szégyen miatt már kerülöd az embereket, vagy ha egy kudarc után alvás- és étvágyzavar, szerhasználat vagy önbántó gondolat jelentkezik. Első címnek jó a háziorvos és a pszichológus. Ha úgy érzed, nem bírod tovább, vagy az önbántáson jár az eszed, hívd a Lelki Elsősegély Telefonszolgálatot a 116-123-as számon; közvetlen veszélyben a 112 hívható.
+Sokan éreznek úgy olykor, hogy a baj épp őket sújtja, és ez önmagában nem kóros. Szakemberhez akkor érdemes fordulnod, ha ez az érzés hetekig nem enged, ha a szégyen miatt már kerülöd az embereket, vagy ha egy kudarc után alvás- és étvágyzavar, szerhasználat vagy önbántó gondolat jelentkezik. Elsőként a háziorvost vagy a pszichológust érdemes felkeresni. Szülés utáni lehangoltság, tartós sírás, nagyon kevés alvás vagy az az érzés, hogy nem bírod, szintén ok arra, hogy szólj a védőnőnek vagy a háziorvosnak; gyász után pedig akkor érdemes segítséget kérni, ha a fájdalom hónapokig megakadályozza a mindennapokat. Ha a gondolataid egyre sötétebbek, vagy önbántáson jár az eszed, hívd a 116-123-at (Lelki Elsősegély); közvetlen veszélyben a 112 a megfelelő szám.
 
 ## Szakirodalom és korlátok {d}
 

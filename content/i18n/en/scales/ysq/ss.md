@@ -17,7 +17,11 @@ The result is about how one-sided and compulsive your caring has become. A good 
 
 ## What the scale measures, and what it does not {d}
 
-The questions map how much of other people's well-being you carry on your shoulders, how much your own need gets lost, and how much guilt goes with this. The final result is the average of the answers.
+The questions map how much of other people's well-being you carry on your shoulders, how much your own need gets lost, and how much guilt goes with this. The scale has 17 items, the answers run from 1 to 6, and the final result is the average.
+
+[példa] Three items in the local translation: "I give more to others than I get." · "I feel guilty when I let others down or disappoint them." · "I find it very hard to ask others to take care of my needs."
+
+Besides the average, the site also shows on how many items you marked 5 or 6, and what share of the items that is. This is a supplementary signal: it shows how concentrated the strongest answers are, but it is not a cut-off, and it does not replace the average.
 
 It does not measure whether you work in a helping profession, and it does not measure the degree of burnout. Empathy and caring are healthy qualities; the scale does not ask whether a person gives, but whether they can receive, and whether they keep hold of themselves while caring. Someone who looks after a small child or a sick relative may also mark a higher value for a realistic reason: in that case the situation demands sacrifice, and it is not necessarily the schema at work.
 
@@ -45,7 +49,7 @@ The questionnaire does not show where self-sacrifice comes from. Several of the 
 
 [magyarázat] It is important that a sensitive, empathic temperament may also play a part: someone who feels with others more strongly gets caught up in caring more easily. This is not a flaw, but the environment and experiences shape how it becomes a pattern.
 
-The paths to self-sacrifice do not exclude each other, and the same behavior can be fed from several places. Someone who experienced in early childhood that love depends on being useful may later look for their place in helpfulness. Someone who grew up next to a family member in need may feel caring is a natural task. Culture and environment also give models: in many communities the reserved person who watches out for others counts as good. These are all possible explanations, and none of them proves that this is what happened with you. If you are interested, it is worth putting your own memories and your present relationships side by side, but you don't have to find an explanation in order to fine-tune the pattern.
+[modell] The paths to self-sacrifice do not exclude each other, and the same behavior can be fed from several places. Someone who experienced in early childhood that love depends on being useful may later look for their place in helpfulness. Someone who grew up next to a family member in need may feel caring is a natural task. Culture and environment also give models: in many communities the reserved person who watches out for others counts as good. These are all possible explanations ([magyarázat]), and none of them proves that this is what happened with you. [kutatás] The meta-analysis by Pilkington and colleagues (2021), summarizing 33 studies, found correlations between childhood neglect and abuse and early maladaptive schemas in adulthood ranging from small to large; only one of the studies was longitudinal, and the summary does not discuss self-sacrifice separately. If you are interested, it is worth putting your own memories and your present relationships side by side, but you don't have to find an explanation in order to fine-tune the pattern.
 
 ## Unmet needs and inner conflict
 
@@ -61,7 +65,7 @@ Inside, the tension is that caring gives meaning and closeness, yet it also exha
 
 ## What constant readiness looks like in the body
 
-Lasting overload leaves physical signs: chronic tiredness, disturbed sleep, headaches, back pain, frequent illness, slow recovery. Many people slow down only when the body stops. In the first days of a holiday illness often hits them, when the tension lets go.
+[magyarázat] Lasting overload may leave physical signs: chronic tiredness, disturbed sleep, headaches, back pain, frequent illness, slow recovery. It can happen that someone slows down only when the body stops, or that illness arrives in the first days of a holiday, when the tension lets go. This list is an example, not a criterion, and it does not prove that the schema is present.
 
 With lasting or strong complaints a medical check-up is definitely needed: a physical cause of the symptom cannot be ruled out.
 
@@ -119,6 +123,8 @@ The maintaining loop: others get used to the caring and don't ask about your nee
 
 **Functional dependence.** There, you cling to someone else in your insecurity; with self-sacrifice, you are the one who is clung to.
 
+**Free generosity or schema? Five questions.** [kérdés] Can I say no without guilt when I am tired? Can I ask for and accept help? Do I have time left for my own things? Am I glad about what I give, or rather relieved when it is over? Do I notice when I feel resentful? If the answer to several questions is "no", it is worth looking at the pattern more closely; this is not a test and not a diagnosis.
+
 **Seeking approval.** Here caring springs from the other person's need; there, from maintaining outside approval. Behind self-sacrifice there can also be a wish for approval, but this is not necessary.
 
 **Healthy generosity.** Someone who gives freely, with enjoyment, and can say no does not live in this schema. The difference is free choice.
@@ -153,7 +159,7 @@ Self-sacrifice is hard to notice, because it feels like merit. A balance log can
 
 ## Reframing guilt
 
-One of the strongest elements of the schema is guilt. It is important to know that guilt does not always signal that you did something wrong: often it only shows that you acted against the usual pattern.
+[magyarázat] One of the strongest elements of the schema is guilt. It is important to know that guilt does not always signal that you did something wrong: often it only shows that you acted against the usual pattern.
 
 **Ask yourself.** Did I really harm someone, or did I just refuse what I usually give?
 

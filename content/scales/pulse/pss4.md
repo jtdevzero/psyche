@@ -22,15 +22,15 @@ updated: 2026-12-15
 
 A négy tétel: mennyire érezted, hogy nem tudod irányítani az életed fontos dolgait; mennyire voltál biztos abban, hogy meg tudod oldani a személyes problémáidat (fordított); mennyire alakultak a dolgok a kedved szerint (fordított); mennyire halmozódtak fel a nehézségek, hogy leküzdhetetlennek tűntek. Válaszok: soha, szinte soha, néha, elég gyakran, nagyon gyakran.
 
-[kutatás] A PSS Cohen és mtsai (1983) szerint egy globális mérőeszköz arra, hogyan észleli valaki az élethelyzeteit stresszesnek. Egy norvég felnőtt ADHD-s mintán (423 fő) a négy tételes változat kéttényezős modellje jól illeszkedett, és a szerzők szerint használható rövid mérőként (Pedersen és mtsai, 2026).
+[kutatás] A PSS Cohen és mtsai (1983) szerint egy globális mérőeszköz arra, hogyan észleli valaki az élethelyzeteit stresszesnek. Egy norvég felnőtt ADHD-s mintán (423 fő) a négy tételes változat kéttényezős modellje jól illeszkedett, és a szerzők szerint ebben a csoportban használható rövid mérőként (Pedersen és mtsai, 2026); az általános lakosságra ez nem következik belőle.
 
 Az észlelést kapod meg, nem az események számát, és az okot sem. A magyar fordítás ellenőrzését nem találtam.
 
 ## Hogyan működik {d}
 
-A négy tétel két irányból néz: a kontroll hiányát és a megbirkózás hiányát kérdezi. A két fordított tétel azt méri, hogy mennyire bízol a megoldásban, és ezek összege fordítva számít.
+A négy tétel két irányból néz: a kontroll hiányát és a megbirkózás hiányát kérdezi. A két fordított tétel (a második és a harmadik) a megbirkózásba vetett bizalmat és azt az érzést méri, hogy a dolgok kedvezően alakulnak; ezek értéke fordítva számít.
 
-[modell] A stressz-észlelés itt a követelmények és az észlelt erőforrások aránya: ha a terhelés nő, de van, ami támaszt ad, a szám alacsonyabb marad. Ez a skála elméleti háttere, nem mért okság.
+[modell] A stressz-észlelés gyakori értelmezése a követelmények és az észlelt erőforrások viszonya: ha a terhelés nő, de van, ami támaszt ad, a szám alacsonyabb maradhat. Ez általános keret, nem a PSS-4 saját definíciója, és külön forrásra itt nem hivatkozunk; okságot nem mér.
 
 [magyarázat] Mivel a skála rövid, érzékeny a pillanatnyi hangulatra; a havi ismétlés ezért hasznosabb, mint az egyszeri érték.
 
@@ -70,11 +70,15 @@ Az alacsony számhoz gyakran tartozik a rugalmasság és a támogató környezet
 
 **Stressz és szorongás.** A stressz a követelményre adott válasz, a szorongás hosszan fennmaradhat követelmény nélkül is. **Stressz és kimerültség.** A kimerültség (CBI) a testi-lelki energia fogyása, a stressz a nyomás érzete. **Stressz és lehangoltság.** Ha a szám mellé reménytelenség társul, a PHQ-9 és szakember segít.
 
+**A havi kép többi száma.** A stressz mellett a havi felmérés a jóllétet (WHO-5), a kimerültséget (CBI), az alvást és a magányt is mutatja. Ha csak a stressz magas, miközben a jóllét és az alvás rendben van, inkább átmeneti nyomásról lehet szó. Ha a stresszel együtt a jóllét alacsony, vagy a kimerültség és az alvászavar is jelzett, érdemes a részletes kérdőívekhez (pss.total, who5, cbi) fordulni, és ha tartósan így marad, szakemberhez.
+
 ## Alacsony, közepes és magas pontszám {d}
 
 Az összeg 0–16. A három sáv a platform helyi beosztása, nem forrásból átvett határérték, és a magyar változat ellenőrzetlen.
 
 **Alacsony (0–5).** Az elmúlt hónapban többnyire irányítottnak éreztél. **Közepes (6–10).** Vegyes hónap. **Magas (11–16).** Az elmúlt hónapban gyakran éreztél túlterheltséget; érdemes megnézni az alvás és a kimerültség számát is, és ha tartós, szakemberrel beszélni.
+
+[magyarázat] Mekkora elmozdulás számít? Négy tételnél egy-két pont ingadozás belefér a pillanatnyi hangulat hatásába, ezért ne tekintsd változásnak (ez saját megfontolás, nem publikált küszöb). Ha több hónapon át ugyanabba az irányba mozdul az érték, vagy sávot váltasz, és közben az alvás vagy a kimerültség száma is változik, érdemes utánanézni, mi történt.
 
 ## Esetek
 
@@ -82,10 +86,10 @@ A következő három ember kitalált; helyzetük egy lehetséges olvasata a szá
 
 ### Tibor, 38 éves, két gyerek apja
 
-Tibor stresszértéke 12, és ezt a hónapot a gyerekek betegsége és a munka csúcsidőszaka okozta. Ő is látja az okát.
+Tibor stresszértéke 12, és ezt a hónapot a gyerekek betegsége és a munka csúcsidőszaka okozta. Ő is látja az okát. A felesége beszélget vele:
 
-> „Nem a gondolkodás a baj, hanem hogy nincs idő.”
-> „Mit adhatnál át, még ha csak két hétre is?”
+> Tibor: „Tudom, mi lenne a teendő, csak nincs rá időm.”
+> A felesége: „Mit adhatnál át, még ha csak két hétre is?”
 
 [példa] Tibor a nagymamát kéri meg a hét két délutánjára. A szám következő hónapban 8.
 
@@ -93,10 +97,10 @@ Tibor stresszértéke 12, és ezt a hónapot a gyerekek betegsége és a munka c
 
 Orsolya tavaly óta 4–6 közötti számokat kap, de a fordított tételeknél alacsony a bizalma: „megoldom”, de nem hiszi.
 
-[modell] Alacsony összeg mellett is lehet, hogy az egyik tétel gyengébb; a szám nem helyettesíti a tételek nézését.
+> Orsolya: „Alacsony a számom, mégis nyomaszt.”
+> Kérdező: „A második tételnél mit választottál?”
 
-> „Alacsony a számom, mégis nyomaszt.”
-> „A második tételnél mit választottál?”
+[modell] Alacsony összeg mellett is lehet, hogy az egyik tétel gyengébb; a szám nem helyettesíti a tételek nézését.
 
 [kérdés] Melyik tétel volt a legnehezebb a négy közül, és miért?
 
@@ -107,7 +111,7 @@ Béla 14-es számot kapott. Az alvása rossz, a pénze bizonytalan, és a kapcso
 > „Én csak meg akarom csinálni, aztán pihenek.”
 > „És ha közben belefáradsz?”
 
-[példa] Béla felírja az alvás és a stressz számát, és vállalja, hogy az egyik hétvégét szabadon tartja. Ha két hónap múlva sem javul, szakemberhez fordul.
+[példa] Béla felírja az alvás és a stressz számát, és vállalja, hogy az egyik hétvégét szabadon tartja. Ha néhány héten belül nem javul, vagy reménytelenség jelenik meg, szakemberhez fordul.
 
 ## Kommunikációs példák
 
@@ -138,10 +142,10 @@ Rövid feladatok; ha inkább nyomást adnak, hagyd el őket.
 
 ## Mikor érdemes segítséget kérni?
 
-Ha a magas szám hosszabb ideig megmarad, és közben az alvásod, az étvágyad vagy a kapcsolataid romlanak, háziorvost vagy pszichológust érdemes felkeresni. Reménytelenség vagy önsértő gondolat esetén a Lelki Elsősegély (116-123) azonnal elérhető, közvetlen veszélyben a 112.
+Ha a magas szám néhány hétnél tovább megmarad, és közben az alvásod, az étvágyad vagy a kapcsolataid romlanak, háziorvost vagy pszichológust érdemes felkeresni. Reménytelenség vagy önsértő gondolat esetén a Lelki Elsősegély (116-123) azonnal elérhető, közvetlen veszélyben a 112.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A PSS-t Cohen és mtsai (1983) közölték; a négy tételes változat construct validitását norvég felnőtt ADHD-s mintán Pedersen és mtsai (2026) vizsgálták.
+[kutatás] A PSS-t Cohen és mtsai (1983) közölték; a négy tételes változat konstruktumvaliditását norvég felnőtt ADHD-s mintán Pedersen és mtsai (2026) vizsgálták.
 
 Hiányzik a magyar négy tételes változat ellenőrzése és a szakmai átnézés; négy tételnél a szám a pillanatnyi hangulatra is érzékeny. A teljes skála értelmezése a pss.total fejezetben található.

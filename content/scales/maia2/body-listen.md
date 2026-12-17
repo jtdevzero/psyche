@@ -24,9 +24,11 @@ updated: 2026-12-15
 
 A három tétel aktív szokást ír le: odafordulsz a testi jelzéshez, és hasznosítod. Az első az érzelmi állapotra, a második a zaklatottság közbeni vizsgálatra, a harmadik a cselekvés irányára vonatkozik. Nem fordított tételű, nincs benne elterelés vagy aggódás.
 
-Nem azt méri, hogy a test üzenete helyes-e. Dunn és mtsai (2010) második vizsgálatában a jobb interocepciós képesség segítette az előnyös döntést, ha az előzetes testi jelzés is az előnyös lehetőség felé mutatott, és rontotta, ha félrevezető volt. A magas átlag tehát nem garantálja a jó döntést.
+Nem azt méri, hogy a test üzenete helyes-e. Dunn és mtsai (2010) második vizsgálatában a jobb interocepciós képesség segítette az előnyös döntést, ha az előzetes testi jelzés is az előnyös lehetőség felé mutatott, és rontotta, ha félrevezető volt. Fontos különbség: az első vizsgálatuk szívdobbanás-követéssel, teljesítménnyel mért pontosságot használt, a MAIA-2 viszont önbeszámolós szokást mér. Egy magas átlag ezért nem garantálja a pontos érzékelést, és a pontos érzékelés sem a jó döntést (a két fogalom elkülönítéséről lásd Garfinkel és mtsai, 2015, a Megkülönböztetés szakaszban).
 
-A kérdőív magyar szövege helyi fordítás, és a magyar változat validációját nem találtam. Az angol eredetit egy londyni múzeum 1090 látogatóján próbálták ki (Mehling és mtsai, 2018).
+A kérdőív magyar szövege helyi fordítás, és a magyar változat validációját nem találtam. A 37 tételes, nyolc területes MAIA-2-t a londoni Science Museum 1090 látogatóján próbálták ki (Mehling és mtsai, 2018).
+
+[példa] A három tétel a helyi fordításban a 32–34. kérdés: „Figyelek arra, milyen információt ad a testem az érzelmi állapotomról.” · „Amikor zaklatott vagyok, időt szánok arra, hogy megvizsgáljam, hogyan érzi magát a testem.” · „Hallgatok a testemre, hogy segítsen eldönteni, mit tegyek.” A test-hallgatás a MAIA-2 nyolc területének egyike; a többi (például a bizalom vagy a figyelemszabályozás) külön értéket kap, ezért ez az átlag a testi tudatosság egészéről nem mond ítéletet.
 
 Nem diagnózis, nem mér érzelmi problémát, és a testi tünet értelmezését nem helyettesíti orvosi vizsgálat. Hiába hallgatsz a testedre, az új vagy tartós panasz kivizsgálást kér.
 
@@ -34,11 +36,11 @@ Nem diagnózis, nem mér érzelmi problémát, és a testi tünet értelmezésé
 
 A szokás lépései: jelzés érkezik, megáll a figyelmed, rákérdezel („mit mond ez?”), és választ szűrsz le, amit a döntésedben figyelembe veszel.
 
-[kutatás] Dunn és mtsai (2010) első vizsgálatában a pontosabb szívdobbanás-követés erősebb kapcsolatot jelentett a pulzus és a kép izgalmi értékelése között. A második vizsgálatban a testi érzékelés javítása segítette vagy akadályozta a döntést, aszerint, hogy az előzetes testi jelzések az előnyös vagy hátrányos választást támogatták.
+[kutatás] Dunn és mtsai (2010) első vizsgálatában a pontosabb szívdobbanás-követés erősebb kapcsolatot jelentett a pulzusreakció és az érzelmes képek izgalmi értékelése között (a pozitív–negatív értékelésnél nem). A második vizsgálatban a testi érzékelés javítása segítette vagy akadályozta a döntést, aszerint, hogy az előzetes testi jelzések az előnyös vagy hátrányos választást támogatták.
 
 [magyarázat] A test tehát nem tévedhetetlen jelzőrendszer. Az információ mellé mindig kell másik: tények, tapasztalat, mások véleménye.
 
-[kutatás] Schuman-Olivier és mtsai (2024) 274 alapellátási páciensen azt találták, hogy a mindfulness-képzés a testhallgatás és a testbizalom együttes növekedése révén segítette az egészségmagatartás megkezdését; a hatást a depresszió súlyossága módosította.
+[kutatás] Schuman-Olivier és mtsai (2024) 274 alapellátási páciensen azt találták, hogy a testhallgatás és a testbizalom együttes mutatója (az „interoceptív megbecsülés”) közvetítette a mindfulness-képzés hatását az egészségmagatartási terv megkezdésére. Depresszió nélkül (n = 76) a testhallgatás, közepes–súlyos depressziónál (n = 132) a testbizalom közvetített részben.
 
 [magyarázat] A testi jelzés tehát lendületet adhat a cselekvéshez. Ez csoportátlag; arról nem szól, hogy nálad mi történne, és azt sem állítja, hogy a hallgatás egyedül elég.
 
@@ -50,7 +52,9 @@ Hogy miért hallgatsz a testedre ennyit vagy ilyen keveset, azt három tétel ne
 
 [modell] A második: szakmai vagy hobbi hatás: sport, tánc, zene, ápolás, kézművesség a test jelzéseire épít.
 
-[magyarázat] A harmadik: tapasztalat. Aki egyszer jó irányba „érezte” egy döntést, könnyebben bízik benne legközelebb; aki egyszer tévedett, óvatosabb. A negyedik a testtel kapcsolatos negatív élmény (betegség, fájdalom), ami miatt a hallgatás kényelmetlen lehet.
+[modell] A harmadik: tapasztalat. Aki egyszer jó irányba „érezte” egy döntést, könnyebben bízik benne legközelebb; aki egyszer tévedett, óvatosabb.
+
+[modell] A negyedik a testtel kapcsolatos negatív élmény (betegség, fájdalom), ami miatt a hallgatás kényelmetlen lehet.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -66,7 +70,7 @@ A belső konfliktus: az „ésszerű” és az „érzem” hangja szemben áll 
 - „Nem érek rá megvizsgálni, mit érzek.”
 - „Ha ráhallgatok, kiszolgáltatott leszek.”
 
-Ezek óvatosságot is jelenthetnek. A baj akkor van, ha a testi jelzés mindig kimarad, vagy ha mindig egyedül döntő szerepe lesz.
+[magyarázat] Ezek óvatosságot is jelenthetnek. A baj akkor van, ha a testi jelzés mindig kimarad, vagy ha mindig egyedül döntő szerepe lesz.
 
 ## Aktiváló helyzetek és fenntartó körök
 
@@ -94,7 +98,7 @@ Leginkább döntések (munka, kapcsolat, költözés), tárgyalások, kényes be
 
 *Magas átlag vakfoltjai:* a testi jelzést tévedhetetlennek vélheted; a szorongás miatti testi jelzés is „üzenetnek” tűnhet.
 
-*Alacsony átlag erősségei:* tényekre, érvekre támaszkodsz, kevésbé vagy kitéve a hangulat hullámzásának.
+*Alacsony átlag erősségei:* lehet, hogy inkább tényekre és érvekre támaszkodsz; hogy ez a hangulat hullámzásától is véd-e, azt a skála nem mutatja.
 
 *Alacsony átlag vakfoltjai:* elmulaszthatod a korai figyelmeztetést; a kimerültség későn tűnik fel.
 
@@ -110,13 +114,13 @@ Leginkább döntések (munka, kapcsolat, költözés), tárgyalások, kényes be
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A pontszám a három válasz átlaga. A 2,5 és 3,5 körüli határok az alkalmazás belső beosztását követik; klinikai vagy hazai alapjuk nincs.
+A pontszám a három válasz átlaga, 0 és 5 között. Az alkalmazás eredménynézete öt, egy egység széles sávot használ (a sávok klinikai vagy hazai normán nem alapulnak, az alkalmazás saját olvasati beosztásai); a mélyelemzés a 0–5 tartományt három egyenlő részre bontja. A két beosztás nem azonos, ezért a határ körüli értéket ne vedd élesnek.
 
-**Alacsonyabb átlag.** Ritkán kérdezed a testedet. Ez lehet életstílus is, de a fáradtság jelzései könnyen elkerülik a figyelmedet.
+**Nagyon alacsony (0–<1) és alacsony (1–<2).** Ritkán vagy csak időnként kérdezed a testedet. Ez lehet életstílus is, de a fáradtság jelzései könnyen elkerülik a figyelmedet.
 
-**Középérték.** Egyes helyzetekben hallgatsz a testedre, másokban nem; érdemes kideríteni, mely helyzetekben.
+**Közepes (2–<3).** Egyes helyzetekben hallgatsz a testedre, másokban nem; érdemes kideríteni, mely helyzetekben.
 
-**Magas (3,5 fölött).** Rendszeresen használod a test jelzéseit. Ha minden jelzés aggodalmat kelt, érdemes szakemberrel átbeszélni.
+**Magas (3–<4) és nagyon magas (4–5).** Rendszeresen használod a test jelzéseit. Ha minden jelzés aggodalmat kelt, érdemes szakemberrel átbeszélni.
 
 ## Esetek
 
@@ -163,7 +167,7 @@ Nóra minden testi jelzést jelentésként olvas, és ettől állandóan feszül
 
 ## Gyakorlatok
 
-Ha a testre fordított figyelemtől elárasztottnak érzed magad, vagy pánik jön, állj le.
+Ha a testre fordított figyelemtől elárasztottnak érzed magad, vagy pánik jön, állj le. Különös óvatosságot kér, ha volt traumás élményed, evészavarod vagy egészségszorongásod van: ilyenkor a testi figyelem erősítheti a szorongást, ezért rövidítsd a gyakorlatokat vagy hagyd el őket, és szakemberrel (pszichológussal, pszichoterapeutával) érdemes átbeszélni, mi segít.
 
 ### 1. Döntés előtti három lélegzet
 
@@ -203,6 +207,6 @@ Ha a testi jelzések tartósan szorongást keltenek, vagy minden érzet veszély
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Alapok: testi előjelzés és intuitív döntés (Dunn 2010, két vizsgálat); testhallgatás, testbizalom és cselekvésindítás (Schuman-Olivier 2024); a depresszió súlyossága és az alacsonyabb testhallgatás együttjárása (Dunne 2021, keresztmetszeti); pontosság és önbecslés elkülönülése (Garfinkel 2015); a kérdőív fejlesztése (Mehling 2012, 2018).
+[kutatás] Alapok: testi előjelzés és intuitív döntés (Dunn 2010, két vizsgálat); testhallgatás, testbizalom és cselekvésindítás (Schuman-Olivier 2024); a depresszió súlyossága és az alacsonyabb testhallgatás együttjárása közepes–súlyos depressziónál, ami a többszörös összehasonlítás korrekciója után csak a testbizalomnál maradt meg (Dunne 2021, 281 beteg, keresztmetszeti); pontosság és önbecslés elkülönülése (Garfinkel 2015); a kérdőív fejlesztése (Mehling 2012, 2018).
 
 Korlátok: három tétel nagyon szűk minta, a fordítás nem validált, a sávokat mi állítottuk fel, és semmi nem diagnózis. Ami a testedben tartósan változik, azt orvossal nézesd meg. Ha elviselhetetlen a helyzet, hívd a 116-123-at, vagy a 112-t.

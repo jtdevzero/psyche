@@ -178,6 +178,18 @@
     "result": "alátámasztott"
    }
   },
+  "chen2015": {
+   "label": "Chen és mtsai · Basic psychological need satisfaction, need frustration, and need strength across four cultures",
+   "type": "Mérőeszköz- és kultúrák közötti vizsgálat",
+   "ref": "https://doi.org/10.1007/s11031-014-9450-1",
+   "year": 2015,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "Crossref-rekord (szerzők, cím, folyóirat)",
+    "result": "nem ellenőrzött",
+    "note": "Az absztrakt nem érhető el az engedélyezett adatbázisokból; a fejezet számot nem idéz belőle."
+   }
+  },
   "positive": {
    "label": "Interventions fostering strengths and virtues",
    "type": "21 áttekintés összegzése",

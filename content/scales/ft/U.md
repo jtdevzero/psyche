@@ -52,9 +52,9 @@ A feszültség két helyen lép fel: „be kell tartanom”, miközben elfáradt
 
 ## Hogyan hangzik a hang a testben és a nyelvben
 
-A Megfelelő hangja gyakran parancsoló, de csendes: „meg kell csinálni”, „megígértem”, „ez a dolgom”. A testben egy feszes, egyenes tartás, sietős tempó, megkönnyebbülés a kipipált feladatnál, és szorítás, ha valami elmarad.
+[modell] A Megfelelő belső hangja gyakran parancsoló, de csendes: „meg kell csinálni”, „megígértem”, „ez a dolgom”. A testben ez többeknél feszes tartásként, sietős tempóként, a kipipált feladatnál megkönnyebbülésként, elmaradó feladatnál szorításként jelenhet meg; ezek példák, nem ismérvek, és a modellhez nincs ilyen vizsgálat.
 
-Alacsony súlynál kevésbé kötelező nyelv hallatszik: „majd meglátjuk”, „nem kell most”. Ez lehet könnyedség, de kapaszkodó hiánya is.
+[modell] Alacsony súlynál kevésbé kötelező nyelv hallatszhat: „majd meglátjuk”, „nem kell most”. Ez lehet könnyedség, de kapaszkodó hiánya is.
 
 ## Tipikus automatikus gondolatok
 
@@ -81,7 +81,7 @@ Az egyik körforgás: a fegyelem eredményt ad, az eredmény megerősíti a fegy
 
 **Munka.** Előre tervezett, szabályozott területeken kamatoztatható. Vakfolt, ha az értelmetlen előírás sem kérdőjeleződik meg, vagy ha a kolléga lassúsága bosszant.
 
-**Egészség.** A rendszeres gyógyszerszedés, szűrés, edzés általában könnyebb. Kockázat a túlzott önkontroll és az, hogy a testi jelzést „gyengeségként” nem veszed figyelembe.
+**Egészség.** Lehet, hogy a rendszeres gyógyszerszedés, a szűrés és az edzés könnyebben megy, ha a terv világos és le van írva; ezt vizsgálat nem igazolta (lásd a Szakirodalom szakaszt). Gyógyszerelési kérdésben ne a típus alapján dönts: ha nehezen követed az előírást, beszélj az orvosoddal. Kockázat a túlzott önkontroll és az, hogy a testi jelzést „gyengeségként” nem veszed figyelembe.
 
 ## Erősségek és vakfoltok
 
@@ -89,7 +89,7 @@ Az egyik körforgás: a fegyelem eredményt ad, az eredmény megerősíti a fegy
 
 *Vakfoltok.* A merevség, az önbüntetés, a türelmetlenség, és hogy a saját pihenésed és örömöd háttérbe kerül. A kényszerválasztásos kérdőív pedig eleve nem mutatja, mennyire árt neked ez az ár.
 
-[kutatás] Kirk és munkatársai (2017) a betartás megértéséhez javasolják a modellt, azt viszont nem közlik, hogy a tendenciához igazított tanácsadás használ-e. A vakfoltok leírása ezért [modell] szintű.
+[modell] A vakfoltok leírása ellenőrzött vizsgálaton nem alapul (lásd a Szakirodalom szakaszt), ezért feltevés.
 
 ## Megkülönböztetés
 
@@ -99,11 +99,13 @@ Az egyik körforgás: a fegyelem eredményt ad, az eredmény megerősíti a fegy
 
 **Megfelelő és Kérdező.** A Kérdező azt teljesíti, aminek értelmét látja; a Megfelelő a szabályt magyarázat nélkül is betartja.
 
+**Megfelelő és kényszeres szabálykövetés.** A Megfelelő a szabályt akkor is megtartja, de rugalmasan kezelheti, ha felmerül, hogy értelmetlen: meg tudja kérdezni, miért van, és a rend szolgálja őt. Kényszeres szabálykövetésről akkor érdemes gondolkodni, ha a szabály elhagyása elviselhetetlen szorongást okoz, a rituálé órákat visz el a napból, vagy már a saját célodat sem szolgálja. Ezt a kérdőív nem méri, és nem is diagnosztizálja; ha ezt ismered fel magadon, a Mikor érdemes segítséget kérni? szakasz szerint kérj segítséget.
+
 **Reakcióstílus és tett.** Egy magas szám még nem garancia a fegyelmezett napokra, egy alacsony pedig nem jelenti, hogy sosem tartod a szavad.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A pontszám a Megfelelő-válaszok összege a tizenkét helyzetből. A három sáv helyi beosztás: 0–2, 3–5 és 6–12. A választás kényszerített jellege miatt a teljes képhez a másik három tendencia is kell.
+A pontszám a Megfelelő-válaszok összege a tizenkét helyzetből. A három sáv helyi beosztás: 0–2, 3–5 és 6–12. A választás kényszerített jellege miatt a teljes képhez a másik három tendencia is kell. A négy számot együtt érdemes olvasni. Ha például a Megfelelő és a Kötelességtudó (O) együtt magas, a másoktól jövő elvárás erősen mozgat; ha a Megfelelő és a Kérdező (Q) együtt magas, a saját mércéd. Ez saját olvasat, a kérdőív nem számolja ki helyetted, és a Megfelelő mindkét összegben benne van, ezért a számokat tájékozódásra használd.
 
 **Alacsony (0–2).** Ritkán válaszolsz így. Valószínűleg a kérdezés, a másoknak tartozás vagy a szabadság vezet inkább. Figyeld, melyik terv hal el, ha senki sem ellenőrzi.
 
@@ -157,9 +159,9 @@ Mit mutat ez? Betartani egy szabályt és javítani rajta egyszerre lehet.
 
 ### Ágnes, 24 éves, doktorandusz
 
-Ágnes az első évben minden napra beosztást írt. Három hét után egy hónapig nem nyúlt a naptárhoz, és ettől szégyellte magát. Most csak a beosztás nélküli napokra gondol.
+Ágnes az első évben minden napra beosztást írt. Három hét után egy hónapig nem nyúlt a naptárhoz, és ettől szégyellte magát. Most csak arra a hónapra gondol, amikor nem volt beosztása, és nem arra a három hétre, amikor működött.
 
-[példa] Ágnes Megfelelő mintájának a csapdája az „vagy minden, vagy semmi”.
+[példa] Ágnes Megfelelő mintájának csapdája a „vagy minden, vagy semmi”.
 
 A témavezetője mondja:
 
