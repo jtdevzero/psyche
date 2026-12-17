@@ -2,6 +2,13 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.81 – Import felület: tételenkénti döntés, böngészős próba (2026-12-17)
+
+- **J3 felület:** vitás piszkozatnál tételenként választható a helyi vagy a fájlbeli válasz (a tétel szövegével és a két válasz címkéjével), plusz „minden vitás tételnél” gyorsválasztó. A csak az egyik oldalon szereplő válaszok mindig megmaradnak; nyitott döntéssel nem menthető az egyesítés.
+- **Kódszerkezet:** az import számítása tiszta `planImport` függvény (`backup.mjs`): döntéslista, változáslista, nyitott döntések. A felület ezt hívja.
+- **Teszt:** új `tests/browser-import-test.mjs` (CI-ben): jelölés-bővülés, olvasási haladás, új gyakorlat, új kész nap, ismételt import (nincs változás), tételes döntés. `backup-test.mjs` a `planImport`-ot is fedi.
+- Nem módosult: mentésformátum, pontozás. Nem ellenőrzött: valódi eszköz, képernyőolvasó.
+
 ## 10.79 – Import: jelölések, olvasási haladás, tételenkénti egyesítés (2026-12-17)
 
 Külső audit (PSYCHE 10.78 – ismételt audit) megállapításainak önálló ellenőrzése és javítása. Az audit R1/R2 pontjai (újranyitás utáni írás, rövidülő piszkozat jelzése) a megismételt próbán rendben voltak, megőrizve.
