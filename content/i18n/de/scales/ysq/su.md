@@ -17,9 +17,11 @@ Die Zahl hält nur dein eigenes Urteil fest. Sie kann nicht entscheiden, ob dich
 
 ## Was die Skala misst und was nicht {d}
 
-Die Aussagen des Fragebogens fragen danach, wie sehr du dich in gesellschaftlichen Situationen für unliebenswert, ungeschickt, langweilig oder unangenehm im Aussehen hältst. Aus den sechsstufigen Antworten wird ein Durchschnitt. Die Skala knüpft an Youngs schematherapeutische Theorie an; der ungarische Text ist eine lokale Übersetzung, die noch nicht Item für Item mit dem Original abgeglichen wurde.
+Die neun Items der Skala fragen aus drei Richtungen: nach deinem Aussehen („Ich bin nicht sexuell attraktiv“, „Ich bin zu dick“, „Ich bin hässlich“), nach deiner sozialen Gewandtheit („Ich kann kein normales Gespräch führen“, „In Gesellschaft bin ich dumm und langweilig“, „Ich weiß nie, was ich gerade sagen soll“) sowie nach sozialer Akzeptanz und Stellung („Die Leute wollen nicht, dass ich zu ihrem Kreis gehöre“, „…würden wegen meiner niedrigen sozialen Stellung nicht mit mir reden“, „In Gegenwart anderer bin ich sehr verlegen“). Aus den sechsstufigen Antworten wird ein Mittelwert. Die Skala hängt mit Youngs Schematherapie-Theorie zusammen: „Soziale Unerwünschtheit“ ist ein Schema aus der älteren, 16 Schemata umfassenden Langfassung des YSQ (YSQ-L2) (Pauwels et al., 2018); wo es in der neueren Fassung mit 18 Schemata steht, kann ich dieser Quelle nicht entnehmen, hier misst es die lokale Fassung mit neun Items. Der ungarische Text ist eine lokale Übersetzung und wurde noch nicht Item für Item mit dem Original verglichen.
 
-Drei Dinge sind im Auge zu behalten. Die Skala misst dein eigenes Urteil, nicht deinen tatsächlichen sozialen Erfolg. Wer meint, „niemand mag mich“, hat oft mehr Bekannte und Freundschaften, als er denkt. Zweitens geht es in der Skala nicht um dein Aussehen: Schönheitsideale und Körperbild sind eine eigene Frage, auch wenn sie sich überschneiden können. Drittens entscheidet sie nicht, ob eine bestimmte unangenehme Erfahrung von dir (Ausgrenzung, Spott) real war. Wenn du wegen deines Aussehens oder Verhaltens wirklich verletzt wurdest, sind dein Misstrauen und dein Rückzug verständlich.
+Neben dem Mittelwert siehst du auf der Ergebnisseite auch, bei wie vielen Items du 5 oder 6 geantwortet hast (hier von neun, und wie viel Prozent das sind). Das ist ein ergänzender Indikator, kein Grenzwert und keine Diagnose; bei neun Items verschiebt eine Antwort den Anteil um etwa 11 Prozentpunkte.
+
+Drei Dinge solltest du im Blick behalten. Die Skala misst dein eigenes Urteil, nicht deinen tatsächlichen sozialen Erfolg. Wer sagt „niemand mag mich“, hat möglicherweise mehr Bekannte und Freundschaften, als er denkt. Zweitens berührt die Skala auch das Äußere, misst aber keine Körperbildstörung: Schönheitsideale und Körperbild sind eine eigene Frage, die sich allerdings überschneiden kann. Drittens entscheidet sie nicht, ob eine bestimmte unangenehme Erfahrung (Ausgrenzung, Spott) real war. Wenn du wegen deines Aussehens oder Verhaltens wirklich verletzt wurdest, sind dein Misstrauen und dein Rückzug verständlich.
 
 ## Wie es funktioniert {d}
 
@@ -119,7 +121,7 @@ Eines der schwierigsten Merkmale der sozialen Unerwünschtheit ist, dass das Gef
 
 ## Stärken und blinde Flecken
 
-*Stärken.* Wer so lebt, ist oft aufmerksam für andere, nimmt soziale Feinheiten gut wahr, ist freundlich und frei von abwehrender Aggression. Viele hören sehr gut zu und mögen kleinere, tiefere Gespräche.
+[modell] *Stärken.* Möglicherweise bist du aufmerksam gegenüber anderen, nimmst soziale Feinheiten gut wahr und magst kleinere, tiefere Gespräche. Das ist keine Charakterisierung, nur ein mögliches Bild: Nicht bei jedem ist es so.
 
 *Blinde Flecken.* Am häufigsten hältst du die eigene Anspannung für die Meinung anderer. Ein weiterer ist, dass das Sicherheitsverhalten (Vermeidung, Kontrolle) verhindert, dass sich die Situationen verbessern. Der dritte ist, dass du positive Rückmeldung als „Höflichkeit“ abbuchst.
 
@@ -260,6 +262,8 @@ Gib dir nach einer sozialen Situation 10 Minuten zum Nachdenken. Schreib auf, wa
 Gruppensituationen sind das natürliche Terrain des Schemas: Hier sieht man am besten, wer sich zurückzieht, wer verlegen zuschaut und wer ums Wort bittet. Ein kleineres, strukturiertes Umfeld (gemeinsame Aufgabe, Hobbyverein, Kurs) ist in der Regel besser zu bewältigen als freie, ungezwungene Gesellschaft, weil das Thema einen äußeren Fokus gibt. Wenn das Schema stark ist, lohnt es sich nicht, mit der größten Gesellschaft anzufangen, sondern mit einem Anlass, bei dem es etwas zu tun gibt und der auch ein Ende hat.
 
 Wichtig ist auch, deinen Fortschritt nicht an den schwersten Situationen zu messen. Auch ein Gruß, eine kurze Frage oder ein bestätigender Satz ist ein bedeutsamer Schritt. Der Maßstab für Erfolg ist nicht, dass alle dich mögen werden, sondern dass du in der Situation geblieben bist und deine Aufmerksamkeit zum Teil auf die andere Person gewandert ist.
+
+Eine Gruppe kann auch schaden. In einem kritischen, spöttischen oder ausgrenzenden Umfeld kann die Erfahrung die Angst bestätigen, und nicht das Schema „irrt“, sondern das Umfeld ist verletzend; dann besteht die Lösung teilweise im Wechsel des Umfelds. Schaden kann auch eine Gruppe, in der dein Selbstvertrauen in der Vermeidung bleibt: Wenn du dich immer im selben sicheren Kreis bewegst, in dem niemand etwas anderes von dir erwartet, wird die Vorhersage des Schemas nie auf die Probe gestellt. Ein Maßstab: Nach der Gruppe bist du eher neugierig als gedemütigt und hast eine neue, echte Erfahrung.
 
 ## Literatur und Grenzen {d}
 

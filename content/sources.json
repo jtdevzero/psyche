@@ -122,13 +122,23 @@
    "label": "Interpersonal supports for basic psychological needs",
    "type": "Metaanalízis",
    "ref": "38635183",
-   "year": 2024
+   "year": 2024,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "body": {
    "label": "Mehling és mtsai · MAIA-2",
    "type": "Mérőeszköz-vizsgálat",
    "ref": "30513087",
-   "year": 2018
+   "year": 2018,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "traits": {
    "label": "Trajectories of Big Five Personality Traits",
@@ -182,7 +192,12 @@
    "label": "Interventions fostering strengths and virtues",
    "type": "21 áttekintés összegzése",
    "ref": "40825671",
-   "year": 2025
+   "year": 2025,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "plan": {
    "label": "Psychology of Planning",
@@ -421,6 +436,11 @@
     "pmid": "20716644",
     "doi": "10.1177/1088868310377394",
     "journal": "Pers Soc Psychol Rev"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
    }
   },
   "leighhunt2017": {
@@ -467,13 +487,24 @@
    "label": "Hofmann · Cognitive factors that maintain social anxiety disorder: a comprehensive model and its treatment implications",
    "type": "Elméleti áttekintés",
    "ref": "18049945",
-   "year": 2007
+   "year": 2007,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "swee2021": {
    "label": "Swee és mtsai · Examining the relationship between shame and social anxiety disorder: A systematic review",
    "type": "Szisztematikus áttekintés",
    "ref": "34598054",
-   "year": 2021
+   "year": 2021,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "részben alátámasztott",
+    "note": "a szégyen és a társas szorongás kapcsolódási pontjai szerzői javaslatok; a fejezet így fogalmaz"
+   }
   },
   "bornstein2012": {
    "label": "Bornstein · Illuminating a neglected clinical issue: societal costs of interpersonal dependency and dependent personality disorder",
@@ -2316,6 +2347,11 @@
     "pmid": "27853532",
     "doi": "10.1098/rsos.150664",
     "journal": "R Soc Open Sci"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
    }
   },
   "garfinkel2015": {
@@ -2368,6 +2404,11 @@
     "pmid": "37261746",
     "doi": "10.1037/bul0000391",
     "journal": "Psychol Bull"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
    }
   },
   "lieberman2011": {
@@ -2381,6 +2422,11 @@
     "pmid": "21534661",
     "doi": "10.1037/a0023503",
     "journal": "Emotion"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
    }
   },
   "kircanski2012": {
@@ -2485,6 +2531,11 @@
     "pmid": "38320659",
     "doi": "10.1016/j.jad.2024.01.271",
     "journal": "J Affect Disord"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
    }
   },
   "honkalampi2022": {
@@ -2498,6 +2549,11 @@
     "pmid": "35436351",
     "doi": "10.1111/sjop.12821",
     "journal": "Scand J Psychol"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
    }
   },
   "gaggero2021": {
@@ -2511,6 +2567,11 @@
     "pmid": "34898643",
     "doi": "10.1371/journal.pone.0261126",
     "journal": "PLoS One"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
    }
   },
   "hoemann2023": {
@@ -2751,6 +2812,11 @@
     "pmid": "25910392",
     "doi": "10.1177/1745691614568352",
     "journal": "Perspect Psychol Sci"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
    }
   },
   "cacioppo2010": {
@@ -2764,6 +2830,11 @@
     "pmid": "20545429",
     "doi": "10.1037/a0017216",
     "journal": "Psychol Aging"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
    }
   },
   "cacioppo2009": {
@@ -2790,6 +2861,11 @@
     "pmid": "40015144",
     "doi": "10.1016/j.socscimed.2025.117860",
     "journal": "Soc Sci Med"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
    }
   },
   "boomsma2007": {
@@ -2803,6 +2879,11 @@
     "pmid": "17564516",
     "doi": "10.1375/twin.10.2.267",
     "journal": "Twin Res Hum Genet"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
    }
   },
   "abdellaoui2019": {
@@ -2816,6 +2897,11 @@
     "pmid": "29752830",
     "doi": "10.1111/jopy.12397",
     "journal": "J Pers"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
    }
   },
   "brown2003": {
@@ -3546,13 +3632,23 @@
    "label": "Liga és mtsai · The Basic Psychological Need Satisfaction and Frustration Scale: Construct and Predictive Validity in the Italian Context",
    "type": "Mérőeszköz-vizsgálat",
    "ref": "30277410",
-   "year": 2020
+   "year": 2020,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "jozefacka2026": {
    "label": "Józefacka és mtsai · Basic psychological needs satisfaction and frustration forming five profiles with associations to loneliness and relationship status",
    "type": "Empirikus vizsgálat",
    "ref": "42215697",
-   "year": 2026
+   "year": 2026,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "pietrek2022": {
    "label": "Pietrek és mtsai · Basic psychological need satisfaction and frustration in major depressive disorder",
@@ -3648,19 +3744,35 @@
    "label": "Dunn és mtsai · Listening to your heart. How interoception shapes emotion experience and intuitive decision making",
    "type": "Kísérleti vizsgálatok (2 vizsgálat)",
    "ref": "21106893",
-   "year": 2010
+   "year": 2010,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "dunne2021": {
    "label": "Dunne és mtsai · Losing trust in body sensations: Interoceptive awareness and depression symptom severity among primary care patients",
    "type": "Keresztmetszeti vizsgálat (281 beteg)",
    "ref": "33601698",
-   "year": 2021
+   "year": 2021,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "részben alátámasztott",
+    "note": "a többszörös összehasonlítás korrekciója után csak a testbizalom kapcsolata maradt szignifikáns; a fejezet ezt jelzi"
+   }
   },
   "shah2016": {
    "label": "Shah és mtsai · Alexithymia, not autism, is associated with impaired interoception",
    "type": "Kísérleti vizsgálatok (2 kísérlet)",
    "ref": "27253723",
-   "year": 2016
+   "year": 2016,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "price2018": {
    "label": "Price és Hooven · Interoceptive Awareness Skills for Emotion Regulation: Theory and Approach of Mindful Awareness in Body-Oriented Therapy (MABT)",
@@ -4074,7 +4186,12 @@
    "label": "Beal és mtsai · Cohesion and performance in groups: a meta-analytic clarification of construct relations",
    "type": "Metaanalízis",
    "ref": "14640811",
-   "year": 2003
+   "year": 2003,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "mesmermagnus2009": {
    "label": "Mesmer-Magnus és DeChurch · Information sharing and team performance: a meta-analysis",
@@ -4098,7 +4215,12 @@
    "label": "Judge és mtsai · Personality and leadership: a qualitative and quantitative review",
    "type": "Metaanalízis",
    "ref": "12184579",
-   "year": 2002
+   "year": 2002,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "fehr2010": {
    "label": "Fehr és mtsai · The road to forgiveness: a meta-analytic synthesis of its situational and dispositional correlates",
@@ -4764,7 +4886,12 @@
    "label": "Aron és mtsai · Couples' shared participation in novel and arousing activities and experienced relationship quality",
    "type": "Kérdőíves vizsgálatok és kísérletek (3 laboratóriumi kísérlet)",
    "ref": "10707334",
-   "year": 2000
+   "year": 2000,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "debrot2013": {
    "label": "Debrot és mtsai · Touch as an interpersonal emotion regulation process in couples' daily lives: the mediating role of psychological intimacy",
@@ -4824,7 +4951,12 @@
    "label": "Fisher és mtsai · Four broad temperament dimensions: description, convergent validation correlations, and comparison with the Big Five",
    "type": "Empirikus vizsgálat",
    "ref": "26284018",
-   "year": 2015
+   "year": 2015,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "munafo2008": {
    "label": "Munafò és mtsai · Association of the dopamine D4 receptor (DRD4) gene and approach-related personality traits: meta-analysis and new data",
@@ -4848,7 +4980,12 @@
    "label": "Gerlach és mtsai · A robust data-driven approach identifies four personality types across four large data sets",
    "type": "Empirikus vizsgálat",
    "ref": "31406291",
-   "year": 2018
+   "year": 2018,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "chapman2006": {
    "label": "Chapman és mtsai · Fetal testosterone and empathy: evidence from the empathy quotient (EQ) and the \"reading the mind in the eyes\" test",
@@ -4860,13 +4997,23 @@
    "label": "Schinka és mtsai · A meta-analysis of the association between the serotonin transporter gene polymorphism (5-HTTLPR) and trait anxiety",
    "type": "Metaanalízis",
    "ref": "14966478",
-   "year": 2004
+   "year": 2004,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "sen2004": {
    "label": "Sen és mtsai · Meta-analysis of the association between a serotonin transporter promoter polymorphism (5-HTTLPR) and anxiety-related personality traits",
    "type": "Metaanalízis",
    "ref": "15108187",
-   "year": 2004
+   "year": 2004,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "boer2013": {
    "label": "Boer és Fischer · How and when do personal values guide our attitudes and sociality? Explaining cross-cultural variability in attitude-value linkages",
@@ -5184,7 +5331,12 @@
    "label": "Espie és mtsai · The Sleep Condition Indicator: a clinical screening tool to evaluate insomnia disorder",
    "type": "Mérőeszköz-fejlesztés (30 941 fő)",
    "ref": "24643168",
-   "year": 2014
+   "year": 2014,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "johns1991": {
    "label": "Johns · A new method for measuring daytime sleepiness: the Epworth sleepiness scale",
@@ -5400,25 +5552,45 @@
    "label": "Hertenstein és mtsai · Insomnia as a predictor of mental disorders: A systematic review and meta-analysis",
    "type": "Szisztematikus áttekintés és metaanalízis (13 vizsgálat)",
    "ref": "30537570",
-   "year": 2019
+   "year": 2019,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "trauer2015": {
    "label": "Trauer és mtsai · Cognitive Behavioral Therapy for Chronic Insomnia: A Systematic Review and Meta-analysis",
    "type": "Szisztematikus áttekintés és metaanalízis (20 vizsgálat, 1162 fő)",
    "ref": "26054060",
-   "year": 2015
+   "year": 2015,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "deng2023": {
    "label": "Deng és mtsai · The association between loneliness and sleep quality among older adults: A systematic review and meta-analysis",
    "type": "Szisztematikus áttekintés és metaanalízis (16 vizsgálat)",
    "ref": "36470104",
-   "year": 2023
+   "year": 2023,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "baglioni2011": {
    "label": "Baglioni és mtsai · Insomnia as a predictor of depression: a meta-analytic evaluation of longitudinal epidemiological studies",
    "type": "Metaanalízis (21 vizsgálat)",
    "ref": "21300408",
-   "year": 2011
+   "year": 2011,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "kroenke2001": {
    "label": "Kroenke és mtsai · The PHQ-9: validity of a brief depression severity measure",
@@ -5448,7 +5620,12 @@
    "label": "Brown és mtsai · Neural correlates of four broad temperament dimensions: testing predictions for a novel construct of personality",
    "type": "Empirikus vizsgálat",
    "ref": "24236043",
-   "year": 2013
+   "year": 2013,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "zhang2022sex": {
    "label": "Zhang és mtsai · Female Sexual Assertiveness and Sexual Satisfaction Among Chinese Couples in Hong Kong: A Dyadic Approach",
@@ -5911,6 +6088,39 @@
    "type": "Az eredeti közlemény (RRS-10)",
    "ref": "https://doi.org/10.1023/A:1023910315561",
    "year": 2003
+  },
+  "yogman2018": {
+   "label": "Yogman és mtsai · The Power of Play: A Pediatric Role in Enhancing Development in Young Children",
+   "type": "Klinikai állásfoglalás (AAP)",
+   "ref": "30126932",
+   "year": 2018,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
+  },
+  "taras2010": {
+   "label": "Taras és mtsai · Examining the impact of Culture's consequences: a three-decade, multilevel, meta-analytic review of Hofstede's cultural value dimensions",
+   "type": "Metaanalízis (598 vizsgálat)",
+   "ref": "20476824",
+   "year": 2010,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
+  },
+  "pauwels2018": {
+   "label": "Pauwels és mtsai · Validation of the Young Schema Questionnaire-Short Form in a Flemish Community Sample",
+   "type": "Mérőeszköz-vizsgálat (672 fő)",
+   "ref": "30479806",
+   "year": 2018,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   }
  }
 }

@@ -12,7 +12,7 @@ updated: 2026-12-15
 
 ## Röviden {r}
 
-[példa] Hónap végén beírod, hogy a legtöbb héten három éjszakán is gondod volt az alvással, és a rossz alvás „valamennyire” zavart. A képernyő 3 pontot mutat a 0–8-as skálán. Fordítva olvasod, mint a többi mutatót: itt a magasabb szám a jobb alvást jelzi.
+[példa] Hónap végén beírod, hogy a legtöbb héten három éjszakán is gondod volt az alvással, és a rossz alvás „valamennyire” zavart. A képernyő 4 pontot mutat a 0–8-as skálán (három éjszaka 2 pont, „valamennyire” zavart 2 pont). Fordítva olvasod, mint a többi mutatót: itt a magasabb szám a jobb alvást jelzi.
 
 [modell] A havi felmérés két kérdése az alvásprobléma gyakoriságát és azt kérdezi, mennyire zavar. Ez a Sleep Condition Indicator két kérdéses rövid változata (SCI-02). Az eredeti nyolckérdéses skála teljes pontszámával a szerzők szerint szorosan egybeesik (r = 0,90).
 
@@ -24,7 +24,7 @@ updated: 2026-12-15
 
 A két kérdés: hetente hány éjszakán van gondod az alvással (0–1, 2, 3, 4, 5–7), illetve mennyire zavart általában a rossz alvás (egyáltalán nem … rendkívül). A válaszok 4-től 0-ig pontoznak, vagyis az összeg 0 és 8 között alakul, és a nagyobb szám a jobb alvás.
 
-Espie és munkatársai a SCI-t több mint 30 000 fős mintán vizsgálták, és a két kérdéses változatot regressziós modellel vezették le a nyolckérdésesből. A magyar szövegről validációt nem találtam, vágópontot pedig a közlés absztraktjában nem láttam, ezért itt nem adok meg ilyet.
+Espie és munkatársai (2014) a SCI-t öt mintán, összesen 30 941 fővel vizsgálták, és a két kérdéses változatot regressziós modellel vezették le a nyolckérdésesből. A magyar szövegről validációt nem találtam, vágópontot pedig a közlés absztraktjában nem láttam, ezért itt nem adok meg ilyet.
 
 A skála nem mér alvási apnoét, nyugtalan láb szindrómát vagy nappali aluszékonyságot, és nem mutatja meg, mennyit alszol. Csak a panasz gyakoriságát és terhét rögzíti.
 
@@ -32,7 +32,7 @@ A skála nem mér alvási apnoét, nyugtalan láb szindrómát vagy nappali alus
 
 [modell] Az alvás és a hangulat kétirányú kapcsolatban áll: a rossz alvás megterheli a nappalt, a feszült nappal pedig rontja az éjszakát. A havi trend azért hasznos, mert elválasztja a pár rossz éjszakát a tartósabb mintától.
 
-[kutatás] Baglioni és munkatársai 21 hosszú távú vizsgálat összegzésében az álmatlanság a későbbi depresszió előrejelzőjének bizonyult (OR = 2,60). Hertenstein és munkatársai 13 vizsgálatot összevonva az álmatlanságot a depresszió, a szorongás és az alkoholhasználat későbbi kialakulásával hozták összefüggésbe.
+[kutatás] Baglioni és munkatársai 21 hosszú távú vizsgálat összegzésében az álmatlanság a későbbi depresszió előrejelzőjének bizonyult (OR = 2,60). Hertenstein és munkatársai 13 vizsgálatot összevonva az álmatlanságot a depresszió, a szorongás, az alkoholabúzus (két vizsgálat alapján) és a pszichózis (egy vizsgálat) későbbi kialakulásának kockázatával hozták összefüggésbe.
 
 [magyarázat] Ezek csoportszintű kockázatok, nem jóslat arra, hogy veled mi lesz.
 
@@ -63,7 +63,7 @@ A rossz alvás gyakran nagy változások után jön: munkahelyi határidő, vizs
 
 **Munka.** A hosszú műszakok, éjszakai munka és a késő esti levelezés eltolja a ritmust.
 
-**Kapcsolatok.** A mellettünk alvó horkolása, a kisgyerek ébredése is alvásgond lehet.
+**Kapcsolatok.** A melletted alvó horkolása, a kisgyerek ébredése is alvásgond lehet.
 
 **Szokások.** Késő esti kávé, alkohol, képernyő, sötétítés hiánya.
 
@@ -81,7 +81,7 @@ A rossz alvás gyakran nagy változások után jön: munkahelyi határidő, vizs
 
 **Álmatlanság és nappali álmosság.** Aki keveset alszik, nem biztos, hogy nappal is álmos; ezt az Epworth-skála külön vizsgálja.
 
-**Alvás és hangulat.** A hosszan elhúzódó rossz alvás gyakran lehangoltsággal vagy szorongással társul.
+**Alvás és hangulat.** A hosszan elhúzódó rossz alvás gyakran lehangoltsággal vagy szorongással társul. A havi nézetben érdemes együtt figyelni az alvást a WHO-5 jóllét- és a PSS-4 stresszmutatóval: ha egyszerre romlanak, az a terhelés jele lehet, de az okot nem mondja meg.
 
 **Pihenés és alvás.** Lehet valaki kipihent kevés alvás után, és fordítva.
 
@@ -91,9 +91,9 @@ Itt a nagyobb szám jobb alvást jelent. Az alábbi szakaszok csak eligazítanak
 
 **Magas (6–8).** Az alvás ritkán okoz gondot, és nem zavar sokat. Ez nem jelenti, hogy sosem lesz rossz éjszaka.
 
-**Közepes (3–5).** Hetente többször van gondod, és valamennyire zavar. Itt a trend számít: ha három hónapja romlik, érdemes a rutinon és a terheléseken változtatni.
+**Közepes (3–5).** Például hetente két-három éjszaka van gondod, és valamennyire zavar; a pontot más kombináció is adhatja. Itt a trend számít: ha három hónapja romlik, érdemes a rutinon és a terheléseken változtatni.
 
-**Alacsony (0–2).** Gyakori és zavaró alvásprobléma. Ha több hete tart, beszélj háziorvossal; az álmatlanság kezelésére létezik hatékony, nem gyógyszeres módszer is (Trauer és mtsai 2015: az álmatlanság kognitív viselkedésterápiája javította az elalvási időt és az alvás hatékonyságát).
+**Alacsony (0–2).** Gyakori és zavaró alvásprobléma. Ha több hete tart, beszélj háziorvossal, és vidd el az alvásnaplót (1. gyakorlat); az álmatlanság kezelésére létezik hatékony, nem gyógyszeres módszer is (Trauer és mtsai 2015: az álmatlanság kognitív viselkedésterápiája javította az elalvási időt és az alvás hatékonyságát).
 
 ## Esetek
 
@@ -157,7 +157,7 @@ Négy apró kísérlet, szakember helyett nem. Ha szorongás, lehangoltság vagy
 
 ### 2. Rögzített ébredési idő
 
-*Idő:* három hét. Ugyanabban az időben kelj, a hétvégén is, akkor is, ha rosszul aludtál.
+*Idő:* három hét. Ugyanabban az időben kelj, a hétvégén is, akkor is, ha rosszul aludtál. *Vigyázz:* álmosan ne ülj volán mögé; műszakmunkánál ne erőltesd a merev ébredési időt, ha az a biztonságodat veszélyezteti.
 
 ### 3. Aggodalom-jegyzet
 
@@ -169,7 +169,7 @@ Négy apró kísérlet, szakember helyett nem. Ha szorongás, lehangoltság vagy
 
 ## Mikor érdemes segítséget kérni?
 
-Fordulj háziorvoshoz, ha a rossz alvás több hete tart és a nappalaidat is rontja, ha horkolás közben légzéskimaradást vettek észre nálad, vagy ha a szám a lehangoltság mellett csökken. Ha reménytelenség, önbántás vagy meghalni vágyás gondolata jön, még ma beszélj valakivel: hívd a 116-123-as Lelki Elsősegély számot, közvetlen életveszélyben a 112-t.
+Fordulj háziorvoshoz, ha a rossz alvás több hete tart és a nappalaidat is rontja, ha horkolás közben légzéskimaradást vettek észre nálad, vagy ha a szám a lehangoltság mellett csökken. Hirtelen romlásnál előbb a háziorvossal zárjátok ki a gyógyszert, a koffeint és a fájdalmat mint okot; az alvásnaplót vidd magaddal, és kérdezd meg, elérhető-e álmatlanságra szabott kognitív viselkedésterápia (CBT-I). Ha reménytelenség, önbántás vagy meghalni vágyás gondolata jön, még ma beszélj valakivel: hívd a 116-123-as Lelki Elsősegély számot, közvetlen életveszélyben a 112-t.
 
 ## Szakirodalom és korlátok {d}
 

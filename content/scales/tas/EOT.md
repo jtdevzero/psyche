@@ -36,15 +36,17 @@ A nehézség akkor jelenik meg, amikor az érzés maga volna a lényeg: egy gyá
 
 [kutatás] Gaggero és munkatársai kérdőíves vizsgálatában a testi jelek észlelésének nehézsége inkább az azonosítással és megfogalmazással járt együtt, a kifelé irányuló gondolkodással gyengébben.
 
+[kutatás] Brewer és mtsai (2016) 208 fős mintán az alexitímiát a nem érzelmi testi jelek (például éhség, hőmérséklet) gyengébb önbevallott észlelésével is összefüggésben találták; ez az alexitímia egészére szól, az EOT-ra külön adatot nem láttam.
+
 [magyarázat] Ez arra utal, hogy az EOT más jellegű, mint a másik két alskála: kevésbé a belső jelek észleléséről szól, inkább a figyelem és a hozzáállás stílusáról.
 
 ## Honnan alakulhat ki {d}
 
 Hogy nálad miért erős ez a stílus, nyolc állításból nem derül ki. Többféle út lehetséges, akár egyszerre is.
 
-[modell] Az egyik a vérmérséklet: sokan eleve a tárgyak, rendszerek, tények felé vonzódnak. A második a környezet: ahol a teljesítmény és a hasznosság értéket kapott, az érzelmek megbeszélése luxusnak tűnhetett. A harmadik a szakma vagy a szerep, mert egyes munkák (mérnöki, jogi, gazdasági) jutalmazzák a tárgyszerű gondolkodást. A negyedik a védelem: ha az érzésekkel való foglalkozás fájdalmas volt, a tényekre fordulás megnyugtatott.
+[modell] Az egyik a vérmérséklet: sokan eleve a tárgyak, rendszerek, tények felé vonzódnak. A második a környezet: ahol a teljesítmény és a hasznosság értéket kapott, az érzelmek megbeszélése luxusnak tűnhetett. A harmadik a szakma vagy a szerep, mert előfordulhat, hogy egyes munkák jutalmazzák a tárgyszerű gondolkodást. A negyedik a védelem: ha az érzésekkel való foglalkozás fájdalmas volt, a tényekre fordulás megnyugtatott.
 
-[kutatás] A gyerekkori bántalmazásról szóló nagy összesítés (Ditzer és mtsai) az alexitímia egészére talált gyenge-közepes kapcsolatot; az EOT-ra külön adatot nem láttam.
+[kutatás] A gyerekkori bántalmazásról szóló nagy összesítés (Ditzer és mtsai, 2023; 99 minta, r = 0,23) az alexitímia egészére talált gyenge-közepes kapcsolatot; az EOT-ra külön adatot nem láttam.
 
 [magyarázat] Ezért az, hogy nálad magas az EOT, nem utal semmilyen konkrét korai eseményre. Sok ember egyszerűen így gondolkodik, és jól érzi magát benne.
 
@@ -81,6 +83,8 @@ Az EOT főleg stresszben, időnyomás alatt, vitában és olyan beszélgetésekb
 
 **Munka.** Tárgyszerű, jól szervezett, de a csapatban a hangulat figyelmen kívül maradhat.
 
+**Nem, kor, közeg.** [modell] Az „érzelmekről nem beszélünk” minta sok helyen a szocializáció része lehet: egyes családokban, közösségekben a fiúktól vagy a férfiaktól inkább a tettekben megmutatkozó törődést várják, másokban a szavakban kifejezettet. Ezek általánosítások, nem szabályok, és egyénenként nagyon eltérőek; a pontszámodból nem olvasható ki, honnan jön a te stílusod.
+
 **Szülőség.** A gyerek érzelmeinek megnevezésében szerepel a minta: ha megtanítod a szót, ő is megtanulja.
 
 **Barátság.** A közös tevékenység (túra, játék, munka) a barátság természetes formája, de néha jó beszélni is.
@@ -99,7 +103,7 @@ Az EOT főleg stresszben, időnyomás alatt, vitában és olyan beszélgetésekb
 
 **EOT és introspekció.** Aki sokat gondolkodik, de a tárgyakról és nem az érzésekről, magas EOT-t kaphat, miközben gazdag belső élete van.
 
-**EOT és kreativitás.** A „rejtett jelentések” iránti nyitottság más lehet, mint az érzelmi tudatosság; az ízlés tételei ilyenkor a TAS-ban torzíthatnak.
+**EOT és ízlés.** A 16. és a 20. tétel a szórakozási ízlésről szól (könnyed műsor vagy lélektani dráma). Az ízlés nem biztos, hogy az érzelmi világról árulkodik, ezért ezek a tételek torzíthatják az EOT összegét.
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -110,6 +114,8 @@ A nyolctételes összegre adott három sáv csupán helyi segítség, forrásbó
 **Közepes összeg.** Rugalmasan váltasz a tények és az érzések között, a helyzettől függően. Ez a leggyakoribb tartomány.
 
 **Magasabb összeg.** Inkább a tényekre, a teendőre és a külső világra figyelsz. Ez erősség, főleg ha feladatot kell megoldani, és csak akkor nehézség, ha a kapcsolataidban az érzelmi oldal hiányát jelzik vissza, vagy ha te magad érzed szűknek a belső világodat. Ilyenkor érdemes kicsiben, kíváncsisággal bővíteni a repertoárt.
+
+[modell] Az EOT-t érdemes a DIF-fel (tas.DIF) és a DDF-fel (tas.DDF) együtt olvasni. Néhány lehetséges profil, nem típus: alacsony DIF és magas EOT: az érzéseidet jól azonosítod, mégis inkább a tényekre figyelsz; ez gyakran stílus, nem hiány. Magas DIF és magas EOT: nehezen azonosítod az érzéseket, és a figyelmed is a külvilág felé fordul; ilyenkor a nevek hiánya miatt kerülhetnek háttérbe az érzések. Alacsony EOT és magas DIF vagy DDF: sokat foglalkozol a belső világoddal, de nehezen jutsz szóhoz vagy névhez; ez kimerítő lehet. Alacsony mindhárom: az érzéseidre könnyen ráhangolódsz és ki is fejezed őket. Az összegek helyi sávok, és más-más kérdést mérnek, ezért egyik profil sem diagnózis.
 
 ## Esetek
 
@@ -141,7 +147,7 @@ Noémi a betegeivel kiváló, a barátnői szerint viszont „nem beszél magár
 > „A rendrakás alatt?”
 > „Valami nyomás volt a mellkasomban.”
 
-Noémi a hét végén egy percet szán arra, hogy a mellkasi nyomásnak nevet adjon. A „hiány” szót választja.
+Noémi a hét végén egy percet szán arra, hogy a mellkasi nyomásnak nevet adjon. A „hiány” szót választja. (Ha a mellkasi nyomás új vagy erős, orvosi kivizsgálás kell, nem csak névadás.)
 
 Mi látszik ebből? A tevékenység mellett kis teret kapott az érzés is.
 
@@ -192,7 +198,7 @@ A napi teendők mellé egyetlen sort írj: „Ma ezt éreztem: …”
 
 *Vigyázz:* nem kell elemezni, csak lejegyezni.
 
-### 3. Film érzések nélkül és érzésekkel
+### 3. Film: tények és érzések
 
 *Cél:* az ízlés és az érzések elválasztása. *Idő:* egy este.
 
@@ -214,6 +220,6 @@ Ha a tényközpontúság mellett ürességet vagy elszigeteltséget érzel, ha a
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet alapja a TAS-20 25 éves értékelése, az alexitímia és a szerhasználat 52 közleményt egybevető elemzése, két kérdőíves és testérzékelési tanulmány, a TAS-20 és a distressz elkülönítésének vizsgálata, a megnevezés kísérletei és a gyerekkori bántalmazás metaanalízise (a szerzők a források között).
+[kutatás] A fejezet alapja Bagby és mtsai (2020) a TAS-20 25 éves értékelése, Honkalampi és mtsai (2022) az alexitímia és a szerhasználat 52 közleményt egybevető elemzése, Gaggero és mtsai (2021) és Brewer és mtsai (2016) kérdőíves testérzékelési tanulmánya, Preece és mtsai (2024) a TAS-20 és a distressz elkülönítésének vizsgálata, Lieberman és mtsai (2011) a megnevezés kísérletei és Ditzer és mtsai (2023) a gyerekkori bántalmazás metaanalízise.
 
 Az idézett számok átlagok, a te esetedre nem érvényesek automatikusan. Az EOT önjellemző kérdőív, tételeinek egy része (16. és 20.) az ízlést kérdezi, ezért önmagában kevés alapot ad nagy következtetésekhez. A fordítás helyi és nem validált, a sávok saját megállapodások, az összeg nem diagnózis és nem pótol szakmai beszélgetést.

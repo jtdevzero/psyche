@@ -4446,6 +4446,24 @@ export const sourcesData8={
   "Az eredeti közlemény (RRS-10)",
   "https://doi.org/10.1023/A:1023910315561",
   2003
+ ],
+ "yogman2018": [
+  "Yogman és mtsai · The Power of Play: A Pediatric Role in Enhancing Development in Young Children",
+  "Klinikai állásfoglalás (AAP)",
+  "30126932",
+  2018
+ ],
+ "taras2010": [
+  "Taras és mtsai · Examining the impact of Culture's consequences: a three-decade, multilevel, meta-analytic review of Hofstede's cultural value dimensions",
+  "Metaanalízis (598 vizsgálat)",
+  "20476824",
+  2010
+ ],
+ "pauwels2018": [
+  "Pauwels és mtsai · Validation of the Young Schema Questionnaire-Short Form in a Flemish Community Sample",
+  "Mérőeszköz-vizsgálat (672 fő)",
+  "30479806",
+  2018
  ]
 }
 // lusta betöltés: src/core/sources.mjs (a bundle-ben a modul beágyazott, ott ez a bejegyzés pótolja a dinamikus importot)

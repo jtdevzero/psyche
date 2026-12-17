@@ -5,7 +5,7 @@ instrument: ysq
 tier: A
 status: mintafejezet
 review: nincs
-sources: [schema, origins81, kim2011, hofmann2007, swee2021, peng2026, spithoven2017]
+sources: [schema, origins81, kim2011, hofmann2007, swee2021, peng2026, spithoven2017, pauwels2018]
 related: [ysq.ds, ysq.si, ysq.ma, ysq.fa]
 updated: 2026-12-14
 ---
@@ -24,9 +24,11 @@ A szám csupán a saját megítélésedet rögzíti. Azt nem döntheti el, hogy 
 
 ## Mit mér a skála, és mit nem {d}
 
-A kérdőív állításai arra kérdeznek rá, mennyire tartod magad szerethetetlennek, ügyetlennek, unalmasnak vagy kellemetlen megjelenésűnek a társasági helyzetekben. A hatfokú válaszokból átlag lesz. A skála Young sématerápiás elméletéhez kapcsolódik; a magyar szöveg helyi fordítás, tételenként még nem vetették össze az eredetivel.
+A skála kilenc tétele három irányból kérdez: a külsődről („Nem vagyok szexuálisan vonzó”, „Túl kövér vagyok”, „Csúnya vagyok”), a társas ügyességedről („Nem tudok normálisan lefolytatni egy beszélgetést”, „Társasági helyzetben buta és unalmas vagyok”, „Soha nem tudom, mit kellene éppen mondanom”), valamint a társas elfogadottságról és helyzetről („Az emberek nem akarják, hogy a körükhöz tartozzam”, „…nem állnának szóba velem, alacsony társadalmi helyzetem miatt”, „Mások jelenlétében nagyon zavarban vagyok”). A hatfokú válaszokból átlag lesz. A skála Young sématerápiás elméletéhez kapcsolódik: a „Társas nemkívánatosság” a YSQ korábbi, 16 sémát tartalmazó hosszú változatából (YSQ-L2) ismert séma (Pauwels és mtsai, 2018); hogy az újabb, 18 sémás változatban hol van a helye, ebből a forrásból nem tudom megállapítani, itt a helyi kilenc tétel méri. A magyar szöveg helyi fordítás, tételenként még nem vetették össze az eredetivel.
 
-Három dolgot érdemes szem előtt tartani. A skála a saját megítélésedet méri, nem a tényleges társas sikeredet. Aki szerint „senki sem kedvel”, gyakran több ismerőssel és barátsággal rendelkezik, mint gondolná. Másodszor, a skála nem a külsődről szól: a szépségeszmény és a testkép külön kérdés, bár átfedhet vele. Harmadszor, nem dönti el, hogy egy adott kellemetlen élményed (kiközösítés, gúnyolódás) valós volt-e. Ha valóban bántottak a külsőd vagy a viselkedésed miatt, a bizalmatlanságod és a visszahúzódásod érthető.
+Az eredményoldalon az átlag mellett azt is látod, hány tételre válaszoltál 5-tel vagy 6-tal (itt kilenc tételből hányra, és ez hány százalék). Ez kiegészítő mutató, nem határérték és nem diagnózis; kilenc tételnél egy válasz körülbelül 11 százalékpontot mozdít az arányon.
+
+Három dolgot érdemes szem előtt tartani. A skála a saját megítélésedet méri, nem a tényleges társas sikeredet. Előfordulhat, hogy aki szerint „senki sem kedvel”, valójában több ismerőssel és barátsággal rendelkezik, mint gondolná. Másodszor, a skála a külsőről is szól, de a testképzavart nem méri: a szépségeszmény és a testkép külön kérdés, bár átfedhet vele. Harmadszor, nem dönti el, hogy egy adott kellemetlen élményed (kiközösítés, gúnyolódás) valós volt-e. Ha valóban bántottak a külsőd vagy a viselkedésed miatt, a bizalmatlanságod és a visszahúzódásod érthető.
 
 ## Hogyan működik {d}
 
@@ -50,7 +52,7 @@ A kérdőív a mai önképedet rögzíti, a múltról nem tud. Ami következik, 
 
 [magyarázat] A lehetséges utak keveredhetnek. Egy félénk, érzékeny gyerek kisebb megjegyzéseket is mélyen megélhet. Egy kamasz, akinek a testi változásait kigúnyolták, a társas helyzeteket veszélyesnek tanulhatja meg. Felnőttként egy kellemetlen élmény (kinevetés, visszautasítás) is újra felélesztheti a mintát. És az is lehet, hogy a kritikus kép egy olyan környezetből ered, amelyben a külsőt és a „társas sikert” túlértékelik, és ezért mindenki bizonytalan.
 
-[kutatás] A szégyen és a depresszió összefüggéséről szóló metaanalízis (108 vizsgálat) szerint az a szégyen, amely abból táplálkozik, hogy mások szemében látod magad rossznak, erősebben kötődik a depressziós tünetekhez (r = 0,56), mint amikor csak a saját szemedben látod hibásnak magad (r = 0,42). A társas szorongás és a szégyen kapcsolatát tárgyaló, 60 cikket áttekintő összefoglaló szerint a két jelenség több ponton kölcsönhat.
+[kutatás] A szégyen és a depresszió összefüggéséről szóló metaanalízis (108 vizsgálat) szerint az a szégyen, amely abból táplálkozik, hogy mások szemében látod magad rossznak, erősebben kötődik a depressziós tünetekhez (r = 0,56), mint amikor csak a saját szemedben látod hibásnak magad (r = 0,42). Swee és mtsai (2021) 60 cikket áttekintő összefoglalója a szégyen és a társas szorongás kapcsolatát tárgyalja, és javaslatot tesz arra, hogy a szégyen öt ponton (környezeti élmények, önképek, a mások általi negatív megítélés érzékelése, utólagos gondolkodás, viselkedés) kapcsolódhat a társas szorongás kognitív-viselkedéses modelljéhez; ez javaslat, nem bizonyított mechanizmus.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -64,11 +66,11 @@ A séma mögött az elfogadottság és a vonzó, értékes társ szerepének sz�
 
 [modell] A belső konfliktus gyakran így jelenik meg: vágysz a közelségre és a megbecsülésre, ugyanakkor biztos vagy abban, hogy a közelség leleplezi a hiányosságaidat. Ha elbújsz, megvéded magad a szégyentől, de magányos maradsz. Ha megmutatod magad, a szorongás megnő, és a feszültség valóban rontja a benyomást, így a félelem látszólag igazolódik.
 
-## Hogyan néz ki a kellemetlen hatás érzése a testben
+## Hogyan jelenik meg a testben
 
-A társas nemkívánatosság a test és az arc feszültségében nagyon kézzelfogható. Sokan arcpírulást, izzadást, remegő hangot, merev mosolyt vagy lesütött tekintetet írnak le. Mások „leblokkolnak”: a fejük üres lesz, nem találnak szavakat. Egyes emberek ilyenkor a kezükkel takarják az arcukat, a hajukat igazgatják, vagy egy tárgyba kapaszkodnak. A testi jelek gyorsak, és maguk is újabb bizonyítéknak tűnnek: „látják, hogy izgulok.” Érdemes ellenőrizni, hogy a környezet valóban látja-e mindazt, amit te érzel: erre szolgál a második gyakorlat.
+A társas nemkívánatosság a test és az arc feszültségében kézzelfogható lehet. Sokan arcpírulást, izzadást, remegő hangot, merev mosolyt vagy lesütött tekintetet írnak le. Mások „leblokkolnak”: a fejük üres lesz, nem találnak szavakat. Egyes emberek ilyenkor a kezükkel takarják az arcukat, a hajukat igazgatják, vagy egy tárgyba kapaszkodnak. A testi jelek gyorsak, és maguk is újabb bizonyítéknak tűnnek: „látják, hogy izgulok.” Érdemes ellenőrizni, hogy a környezet valóban látja-e mindazt, amit te érzel: erre szolgál a második gyakorlat.
 
-A társas helyzetek előtt és után is érdemes különbséget tenni két dolog között: amit érzel, és amit a külső nézőpontról feltételezel. Az érzés (feszengés, forróság) valódi. Az, hogy „mindenki látja”, következtetés. Ha leírod mindkettőt, gyakran kiderül, hogy a következtetés egyetlen bizonyítékra épül: a saját belső feszültségedre. Ez a feszültség pedig nem látható kívülről olyan élesen, ahogy belül hangzik, és ezt egy bizalmas ember visszajelzése ellenőrizheti.
+A társas helyzetek előtt és után is érdemes különbséget tenni két dolog között: amit érzel, és amit a külső nézőpontról feltételezel. Az érzés (feszengés, forróság) valódi. Az, hogy „mindenki látja”, következtetés. [modell] Ha leírod mindkettőt, előfordulhat, hogy a következtetés egyetlen bizonyítékra épül: a saját belső feszültségedre, amely kívülről lehet, hogy kevésbé látszik, mint ahogy belül érzed. Ezt egy bizalmas ember visszajelzése ellenőrizheti.
 
 ## Tipikus automatikus gondolatok
 
@@ -116,7 +118,7 @@ A mindennapokban a legtöbbet az segít, ha a helyzeteket apró egységekre bont
 
 ## A bizonyíték és az érzés közötti szakadék
 
-A társas nemkívánatosság egyik legnehezebb vonása, hogy az érzésnek ritkán van közvetlen bizonyítéka. Nem tudod pontosan megmondani, kitől és mikor hallottad, hogy „nem vagy kívánatos”, mégis biztosnak érzed. Ez nem hazugság és nem képzelgés: a séma a korábbi tapasztalatokból tanult mintát vetíti rá az új helyzetekre.
+A társas nemkívánatosság egyik legnehezebb vonása, hogy az érzésnek ritkán van közvetlen bizonyítéka. Nem tudod pontosan megmondani, kitől és mikor hallottad, hogy „nem vagy kívánatos”, mégis biztosnak érzed. Ez nem hazugság és nem képzelgés: lehet, hogy a séma korábbi tapasztalatokból tanult mintát vetít rá az új helyzetekre.
 
 [modell] Érdemes három szintet megkülönböztetni. Az első a tény: „a csoport tagjai nem szóltak hozzám a beszélgetés első tíz percében.” A második az értelmezés: „azért, mert nem akarnak velem lenni.” A harmadik az érzés: szégyen, csalódás, visszahúzódás. A séma a három szintet összeolvasztja, és a tényből közvetlenül az ítéletre ugrik. Ha külön írod le mindhármat, látható lesz, hogy a ténynek több magyarázata is lehetett: mindenki új volt, a téma nem kapcsolódott hozzád, vagy a többiek is feszengtek.
 
@@ -126,7 +128,7 @@ A társas nemkívánatosság egyik legnehezebb vonása, hogy az érzésnek ritk�
 
 ## Erősségek és vakfoltok
 
-*Erősségek.* Aki így él, gyakran figyelmes másokra, jól érzékeli a társas finomságokat, kedves és védekező agresszió nélküli ember. Sokan nagyon jól hallgatnak, és szeretik a kisebb, mélyebb beszélgetéseket.
+[modell] *Erősségek.* Lehet, hogy figyelmes vagy másokra, jól érzékeled a társas finomságokat, és szereted a kisebb, mélyebb beszélgetéseket. Ez nem jellemzés, csak egy lehetséges kép: nem mindenkinél így van.
 
 *Vakfoltok.* A leggyakoribb, hogy a saját feszültségedet a mások véleményének hiszed. Egy másik, hogy a biztonsági viselkedés (kerülés, ellenőrzés) megakadályozza, hogy a helyzetek javuljanak. A harmadik, hogy a pozitív visszajelzést „udvariasságnak” könyveled el.
 
@@ -250,7 +252,7 @@ Egy fontos társas helyzet előtt írd le, mit gondolsz, mit fognak látni rajta
 
 *Cél:* felismerni, mit teszel a félelem csökkentésére. *Időtartam:* 15 perc.
 
-Írd le, mit szoktál csinálni társaságban, hogy kevésbé légy kitéve (a hajad igazgatása, telefon, ital, korai távozás). Válassz egyet, és egyszer hagyd el. Figyeld meg, mi történik.
+Írd le, mit szoktál csinálni társaságban, hogy kevésbé légy kitéve (a hajad igazgatása, telefon, ital, korai távozás). Válassz egyet, és egyszer hagyd el. Figyeld meg, mi történik. Az alkohol különösen kockázatos biztonsági viselkedés: ha rendszeresen iszol a feszengés ellen, ezzel ne kezdd a kísérletezést; ez az AUDIT-kérdőív és szakember (háziorvos, pszichológus, addiktológus) ügye.
 
 *Biztonsági megjegyzés:* ne a legnehezebbel kezdd. A cél a tapasztalat, nem a teljesítmény.
 
@@ -268,8 +270,10 @@ A csoportos helyzetek a séma természetes terepei: itt látszik a legjobban, ki
 
 Fontos az is, hogy ne a legnehezebb helyzetekhez mérd a haladásodat. Egy üdvözlés, egy rövid kérdés vagy egy visszaigazoló mondat is érdemi lépés. A siker mércéje nem az, hogy mindenki kedvelni fog, hanem hogy a helyzetben maradtál, és a figyelmed részben a másikra került.
 
+A csoport árthat is. Egy kritikus, gúnyolódó vagy kiközösítő közegben a tapasztalat a félelmet igazolhatja, és nem a séma „téved”, hanem a közeg bántó; ilyenkor a megoldás részben a közeg váltása. Árthat az a csoport is, ahol az önbizalmad épp a kerülésben marad: ha mindig ugyanabban a biztonságos körben mozogsz, ahol senki sem vár tőled mást, a séma jóslata sosem kerül próba elé. Mérce lehet: a csoport után inkább kíváncsi vagy, mint megaláztnak érzed magad, és van egy új, valós tapasztalatod.
+
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet a társas szorongás kognitív fenntartó modelljére (Hofmann), a negatív megítéléstől való félelemről szóló metaanalízisre (143 vizsgálat), a szégyen és társas szorongás kapcsolatát áttekintő összefoglalóra (60 cikk) és a szégyen–depresszió metaanalízisre (108 vizsgálat) támaszkodik. A kutatások csoportszintűek, többségük keresztmetszeti.
+[kutatás] A fejezet a társas szorongás kognitív fenntartó modelljére (Hofmann), a negatív megítéléstől való félelemről szóló metaanalízisre (143 vizsgálat), a szégyen és társas szorongás kapcsolatát áttekintő összefoglalóra (60 cikk) a szégyen–depresszió metaanalízisre (108 vizsgálat) és a YSQ-változatok sémakészletét vizsgáló Pauwels és mtsai (2018) tanulmányra támaszkodik. A kutatások csoportszintűek, többségük keresztmetszeti.
 
-Korlátok. A magyar szöveg helyi fordítás, szakmai lektorálás nélkül; a sávok saját megállapodások. Ez a fejezet nem diagnosztizál és nem pótolja a segítséget. Ha a társas helyzetektől való félelem jelentősen korlátozza az életed, vagy önsértő gondolat jelenik meg, fordulj orvoshoz vagy pszichológushoz. Éjjel-nappal hívható a 116-123-as Lelki Elsősegély vonal, közvetlen veszélyben a 112.
+Korlátok. A „Társas nemkívánatosság” megnevezés a YSQ korábbi változatából való (Pauwels és mtsai, 2018). A sémaleírás webes forrását (Schema Therapy Institute) nem tudtam ellenőrizni. A magyar szöveg helyi fordítás, szakmai lektorálás nélkül; a sávok saját megállapodások. Ez a fejezet nem diagnosztizál és nem pótolja a segítséget. Ha a társas helyzetektől való félelem jelentősen korlátozza az életed, vagy önsértő gondolat jelenik meg, fordulj orvoshoz vagy pszichológushoz. Éjjel-nappal hívható a 116-123-as Lelki Elsősegély vonal, közvetlen veszélyben a 112.

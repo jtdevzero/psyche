@@ -2,6 +2,15 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.68 – Lektori javítások (21. csomag, 2026-12-17)
+
+- **Érintett fejezetek (9):** `bpns/AS`, `fti/bld`, `imago/n53`, `maia2/emotional-aware`, `pulse/sleep`, `scs/IS`, `tas/EOT`, `via/leadership`, `ysq/su`. Szószám a Részletesen szinten (audit): 2097 · 1936 · 1786 · 1831 · 1280 · 3662 · 1967 · 1730 · 3458; közös szöveg 4,4–8,5%; mind a 264 fejezet eléri a szint-minimumot.
+- **Tartalmi hibák javítása:** pulse/sleep pontozási példa (3 éjszaka + „valamennyire” = 4 pont), maia2 érzelmi tudatosság tételei (2 kellemetlen + 3 jó érzelmi tétel), ysq/su „Mit mér” a kilenc tétel tartalma szerint, a YSQ 5–6-os válaszok kiegészítő mutatójának magyarázata, bpns/AS Liga-minta és Józefacka-profilok, scs/IS Reinhard-minta, via/leadership és fti/bld hivatkozások pontosítása.
+- **Bővítések:** új bekezdések a skálák együttolvasásáról (EOT–DIF–DDF, Észrevevés–Testbizalom–Érzelmi tudatosság, FTI-vonások), kulturális közegről (scs/IS, via/leadership, tas/EOT), segítségkérésről (via/leadership új szakasz 116-123 és 112, sleep CBT-I, ysq/su csoport árthat is, imago, fti). Az óvatlan állítások „modell” vagy „magyarázat” jelölést kaptak.
+- **Források:** 3 új forrás (`yogman2018`, `taras2010`, `pauwels2018`); 38 forrásbejegyzés kapott PubMed-absztrakton alapuló `claimCheck` mezőt; `dunne2021` és `swee2021` „részben alátámasztott”.
+- **en/de:** a kilenc fejezet blokkszerkezete és rétegjelölői követik a magyart (`build-index`: en 264, de 264; `i18n-check --strict`: 138/138). Egyes finomabb magyar módosítások szövegszinten még nincsenek lefordítva.
+- Nem változott: pontozás, kérdések, `VERSION`. A vizuális javaslatok listája külön készült (nem implementálva).
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

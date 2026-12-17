@@ -25,7 +25,7 @@ Es bleibt außen vor, ob du gut entschieden hast, ob es eine echte Alternative g
 
 Der Mechanismus ist einfach und trotzdem leicht misszuverstehen. Das Autonomieerleben entsteht nicht dadurch, dass du nichts tun musst, sondern dadurch, dass du zu dem, was deine Aufgabe ist, stehen kannst. Ein Mensch, der der Familie zuliebe Nachtschichten übernimmt, kann starke Erfüllung erleben, wenn es seine eigene Entscheidung ist. Ein anderer, der dasselbe „aus Zwang“ tut, wird sie nicht erleben.
 
-Drei Fäden gehen meist zusammen. Der erste ist die Nachvollziehbarkeit: Du weißt, warum du etwas tust, und der Grund ist deiner. Der zweite ist der Wahlspielraum: Es gibt mindestens zwei gangbare Wege, und nicht nur einer ist erlaubt. Der dritte ist das Interesse: Zumindest ein Teil deines Tages besteht aus Dingen, die dich um ihrer selbst willen interessieren. Die Items der Skala greifen diese drei Fäden auf.
+[modell] Drei Fäden gehen meist zusammen. Der erste ist die Nachvollziehbarkeit: Du weißt, warum du etwas tust, und der Grund ist deiner. Der zweite ist der Wahlspielraum: Es gibt mindestens zwei gangbare Wege, und nicht nur einer ist erlaubt. Der dritte ist das Interesse: Zumindest ein Teil deines Tages besteht aus Dingen, die dich um ihrer selbst willen interessieren. Die Items der Skala greifen diese drei Fäden auf.
 
 [kutatás] Slemp und Kolleginnen und Kollegen untersuchten 2024 in einer Metaanalyse mit 881 unabhängigen Stichproben und 443.556 Personen, wie die Unterstützung durch das Umfeld mit der Erfüllung und der Frustration der Grundbedürfnisse zusammenhängt. Unterstützung ging stark positiv mit Erfüllung und stark negativ mit Frustration einher; auch das Wohlbefinden war stark mit der Unterstützung verbunden. Die Ergebnisse waren zwischen den Kulturen weitgehend stabil, wobei der Zusammenhang zwischen Autonomieunterstützung und autonomer Motivation mit zunehmendem Individualismus schwächer wurde.
 
@@ -47,7 +47,7 @@ Was dieses Erleben bei dir begründet hat, lässt sich aus den vier Antworten ni
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
-Wenn du auf der Skala hoch liegst, ist das Bedürfnis weitgehend erfüllt. Die Frage ist eher, womit es bezahlt wird: Oft kann das Bedürfnis nach Sicherheit und Verbundenheit auf der anderen Waagschale liegen. Wer sehr frei lebt, lässt um sich herum manchmal weniger feste Punkte, und wer viel wählt, kann sich auch oft irren.
+[modell] Wenn du auf der Skala hoch liegst, ist das Bedürfnis weitgehend erfüllt. Die Frage ist eher, womit es bezahlt wird: Oft kann das Bedürfnis nach Sicherheit und Verbundenheit auf der anderen Waagschale liegen. Wer sehr frei lebt, lässt um sich herum manchmal weniger feste Punkte, und wer viel wählt, kann sich auch oft irren.
 
 Eine häufige Form des inneren Konflikts: „Ich will frei sein, aber ich will nicht allein bleiben.“ Die beiden Bedürfnisse schließen sich nicht aus, erzeugen aber Spannung. Die andere Variante: Jemand verwechselt Autonomie mit Widerstand und erlebt jede Bitte als Eingriff, selbst wenn er ihr zustimmt.
 
@@ -99,6 +99,8 @@ Der aufrechterhaltende Kreislauf baut sich in positiver Richtung so auf: Eine En
 
 **Autonomie und Bequemlichkeit.** Wer immer den leichteren Weg wählt, ist nicht unbedingt autonom: Vielleicht weicht er nur aus.
 
+**Autonomie und gemeinschaftliche Werte.** [kutatás] In der Metaanalyse von Slemp und Kollegen (2024) war der Zusammenhang zwischen Autonomieunterstützung und autonomer Motivation in stärker individualistischen Stichproben schwächer, während der Zusammenhang zwischen Unterstützung und Bedürfniserfüllung über Kulturen hinweg weitgehend stabil blieb. [magyarázat] Autonomie ist also nicht dasselbe wie eine individuelle Entscheidung: Auch in einem gemeinschaftlichen Umfeld kannst du sie erleben, wenn du eine gemeinsam getroffene Entscheidung als deine eigene trägst. Was bei dir gilt, lässt sich der Zahl nicht entnehmen.
+
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Wir betrachten den Mittelwert der vier Antworten. Die Grenzen haben wir gezogen, es sind keine klinischen Werte.
@@ -110,6 +112,13 @@ Wir betrachten den Mittelwert der vier Antworten. Die Grenzen haben wir gezogen,
 **Hoch (ab 3,5).** Meist folgst du deinem eigenen Weg. Das ist eine Stärke, aber wenn auch die Frustrationsskala hoch ist, ist das Bild differenzierter.
 
 Kein Bereich bewertet dich; wichtig ist, was sich in dir und um dich herum bewegen lässt.
+
+[modell] Es lohnt sich, die Autonomie-Erfüllung zusammen mit der Autonomie-Frustration (bpns.AF) zu lesen, denn die beiden sind getrennte Achsen. Vier Kombinationen:
+
+- **Hohe Erfüllung, geringe Frustration.** Du gehst meist deinen eigenen Weg, und es gibt wenig Zwang. Das ist die eindeutigste Paarung der beiden Skalen.
+- **Hohe Erfüllung, hohe Frustration.** In manchem bist du frei, in anderem unter Druck: etwa ist dein Privatleben deins, während sich die Arbeit nach Zwang anfühlt. Hier hilft die Aufschlüsselung nach Lebensbereichen.
+- **Geringe Erfüllung, geringe Frustration.** Nichts drückt, aber dein eigener Wille ist auch nicht sichtbar: Das kann Dahintreiben, Gleichgültigkeit oder einfach eine strenge Beantwortung der Items sein.
+- **Geringe Erfüllung, hohe Frustration.** Die schwerste Kombination: wenig Wahl, viel Zwang. Wenn es seit Wochen so ist, lohnt es sich, es auch mit einer Fachperson zu besprechen.
 
 ## Fallbeispiele
 
