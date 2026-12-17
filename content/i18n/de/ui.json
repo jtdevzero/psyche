@@ -2685,5 +2685,9 @@
  "Mind a vitásnál: — válassz —": "Alle strittigen: — wählen —",
  "Mind a vitásnál a helyi": "Alle strittigen: lokal",
  "Mind a vitásnál a fájlbeli": "Alle strittigen: aus Datei",
- "Szakpszichológus lektorálta. A példák szerkesztett, fiktív helyzetek. Az eredményből nem állítható fel diagnózis.": "Das ungarische Original wurde von einer Fachpsychologin bzw. einem Fachpsychologen geprüft; diese Übersetzung ist maschinell erstellt und nicht geprüft. Die Beispiele sind bearbeitete, fiktive Situationen. Aus dem Ergebnis lässt sich keine Diagnose ableiten."
+ "Szakpszichológus lektorálta. A példák szerkesztett, fiktív helyzetek. Az eredményből nem állítható fel diagnózis.": "Das ungarische Original wurde von einer Fachpsychologin bzw. einem Fachpsychologen geprüft; diese Übersetzung ist maschinell erstellt und nicht geprüft. Die Beispiele sind bearbeitete, fiktive Situationen. Aus dem Ergebnis lässt sich keine Diagnose ableiten.",
+ "A teljes profilmentés is (minden mérésed, jegyzeted, naplód)": "Auch die vollständige Profilsicherung (alle Messungen, Notizen und Tagebucheinträge)",
+ "Az eszközt elhagyó fájl: a teljes profilmentés.": "Datei, die dieses Gerät verlässt: die vollständige Profilsicherung.",
+ "Az eszközt elhagyó fájlok: a riport és a teljes profilmentés.": "Dateien, die dieses Gerät verlassen: der Bericht und die vollständige Profilsicherung.",
+ "Az eszközt elhagyó fájl: csak a riport (tételes válaszok nélkül). A teljes profil nem megy el.": "Datei, die dieses Gerät verlässt: nur der Bericht (ohne Einzelantworten). Dein vollständiges Profil verlässt das Gerät nicht."
 }

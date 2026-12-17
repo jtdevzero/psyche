@@ -40,6 +40,12 @@ try{
  {
   const {ctx,page}=await fresh({share:true});await load(page,seedFile)
   await page.goto(url+'#result/'+(T0+1e5));await page.waitForSelector('#mail70Go')
+  // 10.85 · alapból csak a riport hagyhatja el az eszközt; a teljes profilmentés külön, tudatos választás
+  assert.equal(await page.isChecked('#mail70Bk'),false,'a profilmentés alapból nincs kipipálva')
+  assert.match(await page.innerText('#mail70Leaves'),/csak a riport.*A teljes profil nem megy el/)
+  assert.equal(await page.isVisible('#mail70P1'),false,'jelszómező csak mentésfájlnál')
+  await page.check('#mail70Bk')
+  assert.match(await page.innerText('#mail70Leaves'),/a riport és a teljes profilmentés/)
   assert.match(await page.innerText('#mail70Warn'),/olvasható lesz/,'figyelmeztetés jelszó nélkül')
   assert.deepEqual(await small(page,'#mail70Go,.mail70-opt,#mail70P1,#mail70P2'),[],'44 px')
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth),'nincs túlcsordulás')
@@ -60,7 +66,7 @@ try{
   const {ctx,page}=await fresh({share:false});await load(page,seedFile)
   await page.goto(url+'#result/'+(T0+1e5));await page.waitForSelector('#mail70Go')
   const dl=[];page.on('download',d=>dl.push(d.suggestedFilename()))
-  await page.click('#mail70Go');await page.waitForSelector('#mail70Out ol')
+  await page.check('#mail70Bk');await page.click('#mail70Go');await page.waitForSelector('#mail70Out ol')
   await page.waitForFunction(()=>window.__mail.mailto.length)
   const m=await mail(page);assert.equal(m.shared.length,0);assert.match(m.mailto[0],/^mailto:\?subject=[^&\s]+&body=[^\s]+$/)
   const body=decodeURIComponent(m.mailto[0].split('&body=')[1]);assert.ok(body.length<=1500&&!FORBID.test(body)&&/csatold/.test(body))
