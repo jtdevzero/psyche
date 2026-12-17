@@ -297,6 +297,15 @@ Schreib vor einer kleineren Entscheidung auf: Was ist mir dabei wichtig (zwei We
 
 *Pass auf:* Wenn dir jede Entscheidung wie ein Misserfolg vorkommt, wähle eine noch kleinere. Das Ziel ist das Üben, nicht die perfekte Entscheidung.
 
+~~~ábra template
+cím: Wert und Entscheidung
+leírás: Dies ist die ausfüllbare Fassung der Übung „Wert und Entscheidung“. Die Notiz bleibt nur auf diesem Gerät.
+mező: Die Entscheidung | Eine kleinere Entscheidung, die vor dir liegt.
+mező: Zwei Werte | Was ist mir dabei wichtig?
+mező: Der leichteste Schritt | Welcher Schritt wäre jetzt am leichtesten?
+mező: Was besser passt | Welcher Schritt steht deinen Werten näher?
+~~~
+
 ## Wann lohnt es sich, Hilfe zu suchen?
 
 Das Fehlen oder die Schwäche des Modus Weiser Erwachsener ist an sich keine Krankheit, und dafür braucht es keine Fachperson. Es lohnt sich aber, Hilfe zu suchen, wenn deine Gefühlsausbrüche regelmäßig in deinen Beziehungen oder bei der Arbeit Schaden anrichten, wenn du deine Gefühle nicht benennen kannst und dadurch dauerhafte Anspannung oder körperliche Beschwerden begleiten, wenn du schon längere Zeit traurig oder leer bist oder wenn du Gedanken hast, dass es sich nicht lohnt zu leben oder dass du dir etwas antun würdest. Wende dich dann an eine Hausärztin oder einen Hausarzt, an eine Psychologin oder einen Psychologen oder an eine Psychotherapeutin oder einen Psychotherapeuten. Der Lelki Elsősegély Telefonszolgálat, der telefonische seelische Erste-Hilfe-Dienst (116-123, Ungarn), ist kostenlos und rund um die Uhr erreichbar, bei unmittelbarer Gefahr die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).

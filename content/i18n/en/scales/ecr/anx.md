@@ -249,6 +249,15 @@ When you feel a cue as threatening (they don't reply, a short message), write do
 
 *Be careful:* if the other person's behavior is truly hurtful or repeated, the exercise is not for explaining everything away with it.
 
+~~~ábra template
+cím: Two explanations
+leírás: This is the fillable version of the “Two explanations” exercise. The note stays on this device only.
+mező: The signal | What felt threatening, for example no reply or a short message? Don’t write a name, a role is enough.
+mező: Another explanation 1 | One that is not about you. You don’t have to believe it.
+mező: Another explanation 2 | Writing it down is enough.
+mező: Another explanation 3 | Writing it down is enough.
+~~~
+
 ### 3. Voicing the request
 
 *Goal:* to practice the open request instead of indirect signals (hinting, sulking). *Time:* one month, once a week.

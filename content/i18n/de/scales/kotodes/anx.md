@@ -335,6 +335,15 @@ Wenn die Angst auftaucht, schreib sie in drei Spalten auf: was tatsächlich gesc
 
 *Gib acht:* Sei nicht hart zu dir, wenn die Geschichte bleibt. Bei der Übung geht es um Beobachtung.
 
+~~~ábra template
+cím: Signal, Geschichte, Körper
+leírás: Dies ist die ausfüllbare Fassung der Übung „Signal, Geschichte, Körper“. Die Notiz bleibt nur auf diesem Gerät.
+mező: Was tatsächlich geschah | Das, was eine Kamera aufgenommen hätte.
+mező: Meine Geschichte dazu | Wie hast du es dir erklärt?
+mező: Was ich im Körper spürte | Wo und wie hast du es gespürt?
+mező: Eine andere mögliche Geschichte | Such eine andere. Wenn es nicht klappt, ist das in Ordnung.
+~~~
+
 ### 3. Ein ausgesprochenes Bedürfnis statt einer Probe
 
 *Ziel:* indirekte Proben durch eine direkte Bitte ersetzen. *Dauer:* ein Monat.

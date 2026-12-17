@@ -231,6 +231,14 @@ Rajzolj két oszlopot: az én részem, a másik része. Írd be a konkrét tény
 
 *Vigyázz:* ha az oszlopok aránytalanok, vizsgáld meg, nem az önhibáztatás vagy a hibáztatás dolgozik-e.
 
+~~~ábra template
+cím: A részek szétválasztása
+leírás: A „A részek szétválasztása” gyakorlat kitölthető változata. A jegyzet csak ezen az eszközön marad.
+mező: Az én részem | Konkrét tények, nem szándékok.
+mező: A másik része | Konkrét tények, nem szándékok. Ne írj nevet, elég a szerep.
+mező: Amit az arányról látok | Ha aránytalan, nézd meg, nem az önhibáztatás vagy a hibáztatás dolgozik-e.
+~~~
+
 ### 4. A megbocsátás előtti szünet
 
 *Cél:* türelem a felelősség kimondásával. *Idő:* alkalmanként.

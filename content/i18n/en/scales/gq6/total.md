@@ -215,6 +215,14 @@ In the evening write down three things that were good that day, and in one sente
 
 *Be careful:* do not force it. If there is nothing to write, one is enough: a warm drink, a smile.
 
+~~~ábra template
+cím: Three good things
+leírás: This is the fillable version of the “Three good things” exercise. The note stays on this device only.
+mező: Good thing 1 | What was good today, and in one sentence, why?
+mező: Good thing 2 | If there is no more, one is enough: a warm drink, a smile.
+mező: Good thing 3 | You can leave this one empty too.
+~~~
+
 ### 2. Thank-you message
 
 *Goal:* saying gratitude out loud. *Time:* one a week.

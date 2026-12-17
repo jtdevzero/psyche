@@ -256,6 +256,15 @@ Ha egy jelet fenyegetőnek érzel (nem válaszol, rövid üzenet), írj le háro
 
 *Vigyázz:* ha a másik viselkedése valóban bántó vagy ismétlődő, a gyakorlat nem arra szolgál, hogy mindent elmagyarázz vele.
 
+~~~ábra template
+cím: Két magyarázat
+leírás: A „Két magyarázat” gyakorlat kitölthető változata. A jegyzet csak ezen az eszközön marad.
+mező: A jel | Mit éreztél fenyegetőnek, például hogy nem válaszol, vagy rövid az üzenet? Ne írj nevet, elég a szerep.
+mező: Más magyarázat 1 | Olyan, amelyik nem rólad szól. Nem kell hinned benne.
+mező: Más magyarázat 2 | Elég leírnod.
+mező: Más magyarázat 3 | Elég leírnod.
+~~~
+
 ### 3. A kérés kimondása
 
 *Cél:* a közvetett jelzések (utalgatás, sértődés) helyett a nyílt kérés gyakorlása. *Idő:* egy hónap, hetente egy alkalom.

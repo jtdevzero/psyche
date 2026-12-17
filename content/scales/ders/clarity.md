@@ -265,6 +265,14 @@ Amikor azt mondod: „Úgy érzem, hogy te nem érdekelsz”, írd le külön: m
 
 *Vigyázz:* ne vitatkozz saját magaddal arról, hogy igaz-e a gondolat. Elég szétválasztani őket.
 
+~~~ábra template
+cím: Érzés vagy gondolat?
+leírás: Az „Érzés vagy gondolat?” gyakorlat kitölthető változata. A jegyzet csak ezen az eszközön marad.
+mező: A mondatom | A mondat, amit magadnak mondtál, például „Úgy érzem, hogy te nem érdekelsz.”
+mező: Az érzés benne | Mi benne az érzés (például szomorúság)?
+mező: A gondolat benne | Mi benne a gondolat? Nem kell eldöntened, igaz-e.
+~~~
+
 ### 4. Beszélgetős megerősítés
 
 *Cél:* a megnevezés kipróbálása másokkal. *Idő:* két hét.

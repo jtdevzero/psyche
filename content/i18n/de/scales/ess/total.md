@@ -27,6 +27,14 @@ Gemessen wird die allgemeine Einschlafneigung, nicht Müdigkeit, Schlafmangel od
 
 Beides kann sich addieren: zu wenig Schlaf bei gleichzeitig gestörter Atmung, oder eine stressige Zeit mit Tagen, die auf Kaffee aufgebaut sind. Deshalb sagt ein hoher Wert allein nichts über die Ursache aus.
 
+~~~ábra venn
+cím: Zwei Wege zur Tagesschläfrigkeit
+leírás: Ein veranschaulichendes Modell, keine Messdaten. Die beiden Wege können sich addieren, deshalb zeigt ein hoher Wert allein nicht die Ursache.
+halmaz: Zu wenig Schlaf | du schläfst regelmäßig weniger, als du brauchst
+halmaz: Schlechte Qualität des Nachtschlafs | zerstückelter Schlaf, aussetzende Atmung
+metszet: Beides zusammen | zu wenig Schlaf bei gestörter Atmung
+~~~
+
 [kutatás] Auf den Zusammenhang zwischen Apnoe und Schläfrigkeit deutet hin, dass der ESS-Wert bei Apnoe-Patienten mit nächtlichen Messwerten korrelierte (Johns, 1991).
 
 ## Woher es kommen kann {d}

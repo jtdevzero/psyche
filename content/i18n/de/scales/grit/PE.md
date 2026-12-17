@@ -97,6 +97,14 @@ Die Probe der Beharrlichkeit sind Ermüdung, langsamer Fortschritt, Kritik und R
 
 **Gewissenhaftigkeit.** Beide überlappen weitgehend: Bei 16-jährigen britischen Zwillingen fanden Rimfeld et al. (2016) r = 0,53 und eine genetische Korrelation von 0,86, und Grit trug über die Gewissenhaftigkeit hinaus wenig zur Vorhersage der schulischen Leistung bei. In der zusammenfassenden Analyse von 88 Stichproben durch Credé et al. (2017) war die Korrelation zwischen Grit und Gewissenhaftigkeit ebenfalls sehr stark, und die Autoren stellten Grit als eigenständige Eigenschaft infrage; die Ausdauer der Anstrengung erklärte schulische Leistung jedoch auch nach Kontrolle der Gewissenhaftigkeit. Betrachte diese Skala daher nicht als „besondere Stärke", sondern als ein sehr praktisches Gesicht der Gewissenhaftigkeit. Gewissenhaftigkeit ist breiter: Sie umfasst auch Ordnung, Planung und Vorsicht.
 
+~~~ábra venn
+cím: Beständigkeit der Anstrengung und Gewissenhaftigkeit
+leírás: Ein veranschaulichendes Modell, keine Messdaten. Beide überlappen weitgehend, Gewissenhaftigkeit ist aber breiter.
+halmaz: Beständigkeit der Anstrengung | die Anstrengungshälfte der Grit-S
+halmaz: Gewissenhaftigkeit | auch Ordnung, Planung und Vorsicht
+metszet: Weitgehend überlappend | praktische, ausdauernde Arbeit
+~~~
+
 **Anstrengung und Beständigkeit des Interesses.** Die beiden Hälften der Grit-S messen getrennt (siehe grit.CI). Hohe Anstrengung und geringe Beständigkeit des Interesses kann bedeuten, dass du hart arbeitest, aber oft das Ziel wechselst; umgekehrt, dass du lange an einem Interesse festhältst, die Arbeit aber schwer in Gang kommt. Laut Jachimowicz et al. (2018) erfasst die Grit-Skala nur die Ausdauer und sagte Leistung besser voraus, wenn auch die erreichte Leidenschaft gemessen wurde. Die beiden Subskalen zeigen zusammen mehr als jede für sich.
 
 **Perfektionismus.** Perfektionismus handelt auch von der Angst vor Fehlern; die Beharrlichkeit nicht unbedingt.

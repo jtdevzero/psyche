@@ -210,6 +210,14 @@ The two processes are related, but not the same, and they can be handled differe
 
 **What do they have in common?** Both start almost unnoticed, and swallow time. The first step is recognition: "I'm spinning this again." This sentence doesn't stop the thought, but it gives room for choice.
 
+~~~ábra venn
+cím: Worry and rumination
+leírás: An illustrative model, not measured data. The two processes are related, but not the same.
+halmaz: Worry | directed at the future: "What if…?"
+halmaz: Rumination | directed at the past and the present: "Why did this happen to me?"
+metszet: What they share | they start almost unnoticed and swallow time
+~~~
+
 **When is help needed?** If rumination or worry takes hours a day, causes sleep disturbance, or your mood is getting lastingly worse. In that case a professional (a psychologist, a psychiatrist) can also recognize a treatable condition.
 
 ## How do you talk to others about your feelings?

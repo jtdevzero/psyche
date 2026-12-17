@@ -9,6 +9,7 @@ import {schemaCases8,compare81} from './schema8.mjs'
 import {probes8,schemaProbes8} from './questions8.mjs'
 import {sources8,concepts8} from './glossary8.mjs'
 import {hasChapter,getChapter,huChapter,chapterSlugs,isChapterLoaded,loadChapter,renderSections,renderSources,renderRelated,visibleAt,levelWords,levelMinutes,chapterStatusNote,layerLegend,exerciseCount} from './src/features/chapter.mjs'
+import {figRuler,figSeries,figRadar} from './src/ui/figures.mjs'
 import {TABS,PATHS,glossaryFor,buildIndex,searchIndex,queryWords,snippet} from './src/features/reader.mjs'
 import {readProgress,setProgress,progressSummary} from './src/core/progress.mjs'
 export const lessons9=[
@@ -162,7 +163,16 @@ function mdChapter9(id,key){
 }
 function bindMd9(main,id,key,history,state,save){
  const slug=id+'.'+key,ch=getChapter(slug),root=main.querySelector('#md10')
- root.insertAdjacentHTML('beforebegin',personal10(history,id,key))
+ const bf=root.querySelector('.fig-bands'),figData=bf?{lo:+bf.dataset.lo,hi:+bf.dataset.hi,tos:[...bf.children].map(li=>+li.dataset.to)}:null
+ root.insertAdjacentHTML('beforebegin',personal10(history,id,key,figData))
+ root.querySelectorAll('.figt-template [data-tpl-save]').forEach(btn=>{btn.onclick=()=>{
+  const form=btn.closest('form'),note=form.querySelector('[data-tpl-note]'),parts=[]
+  form.querySelectorAll('textarea').forEach(t=>{const v=t.value.trim();if(v)parts.push(t.dataset.f+': '+v)})
+  if(!parts.length){note.textContent='Írj legalább egy mezőbe.';return}
+  if(!Array.isArray(state.notes))state.notes=[]
+  state.notes.unshift({id:null,text:form.dataset.tpl+'\n\n'+parts.join('\n\n'),time:Date.now()});save()
+  form.querySelectorAll('textarea').forEach(t=>{t.value=''});note.textContent='Elmentve a jegyzeteid közé.'
+ }})
  const toc=main.querySelector('#toc10'),buttons=main.querySelectorAll('[data-depth10]'),tabs=[...main.querySelectorAll('[data-tab10]')]
  const secs=[...root.querySelectorAll(':scope > section')],mains=secs.filter(el=>el.dataset.i!=null),note=main.querySelector('#tabnote10')
  const exTotal=exerciseCount(ch)
@@ -372,7 +382,7 @@ function library10(main,state){
  }
  box.oninput=()=>{clearTimeout(timer);timer=setTimeout(run,150)}
 }
-export function personal10(history,id,key){
+export function personal10(history,id,key,fig){
  const rows=history.filter(r=>r.id===id&&Object.hasOwn(r.d||{},key)&&Array.isArray(r.d[key])).sort((a,b)=>b.time-a.time)
  if(!rows.length)return ''
  const r=rows[0],v=r.d[key],prev=rows[1],old=prev?.d[key],probe=probes8[id+'.'+key]||schemaProbes8[id+'.'+key]
@@ -381,5 +391,5 @@ export function personal10(history,id,key){
  const score=m=>e9(m.d[key][1]).replace('.',',')
  const diff=comparable?Math.round((v[1]-old[1])*100)/100:0
  const prompt=!comparable?'Melyik közelmúltbeli esemény jutott eszedbe a kitöltéskor? Keress egy eltérő példát is.':diff===0?'Az érték változatlan. Miben különbözött mégis a két időszak?':'Mi változott a két kitöltés körülményeiben? A különbség önmagában nem igazol tartós változást.'
- return '<details class="sheet9 personal10"><summary>Saját eredményem megjelenítése</summary><h3>'+e9(v[0])+'</h3><p>'+date(r)+' · <b>'+score(r)+'</b> · tartomány '+e9(v[2])+'–'+e9(v[3])+'</p>'+(comparable?'<p>'+date(prev)+' · '+score(prev)+' · eltérés '+(diff>0?'+':'')+diff.toLocaleString('hu-HU')+'</p>':'')+'<p>'+prompt+'</p><p>'+e9(probe)+'</p>'+link9('work8/'+id+'/'+key,'Válasz a naplóban')+link9('history','Teljes eredmények')+'</details>'
+ return '<details class="sheet9 personal10"><summary>Saját eredményem megjelenítése</summary><h3>'+e9(v[0])+'</h3><p>'+date(r)+' · <b>'+score(r)+'</b> · tartomány '+e9(v[2])+'–'+e9(v[3])+'</p>'+(comparable?'<p>'+date(prev)+' · '+score(prev)+' · eltérés '+(diff>0?'+':'')+diff.toLocaleString('hu-HU')+'</p>':'')+'<p>'+prompt+'</p><p>'+e9(probe)+'</p>'+figRuler(v,fig)+figSeries(history,id,key)+figRadar(history,id)+link9('work8/'+id+'/'+key,'Válasz a naplóban')+link9('history','Teljes eredmények')+'</details>'
 }

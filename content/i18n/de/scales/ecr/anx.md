@@ -249,6 +249,15 @@ Wenn du ein Signal als bedrohlich empfindest (er antwortet nicht, eine kurze Nac
 
 *Pass auf:* Wenn das Verhalten des anderen wirklich verletzend ist oder sich wiederholt, dient die Übung nicht dazu, damit alles wegzuerklären.
 
+~~~ábra template
+cím: Zwei Erklärungen
+leírás: Dies ist die ausfüllbare Fassung der Übung „Zwei Erklärungen“. Die Notiz bleibt nur auf diesem Gerät.
+mező: Das Signal | Was wirkte bedrohlich, zum Beispiel keine Antwort oder eine kurze Nachricht? Schreib keinen Namen, die Rolle genügt.
+mező: Andere Erklärung 1 | Eine, die nicht von dir handelt. Du musst nicht daran glauben.
+mező: Andere Erklärung 2 | Aufschreiben genügt.
+mező: Andere Erklärung 3 | Aufschreiben genügt.
+~~~
+
 ### 3. Die Bitte aussprechen
 
 *Ziel:* statt indirekter Signale (Andeutungen, Beleidigtsein) die offene Bitte zu üben. *Zeit:* ein Monat, einmal pro Woche.

@@ -125,6 +125,14 @@ If a task would lead to an argument or strong tension, put it aside and ask the 
 
 *Goal:* seeing the two sides of the relationship separately. *Time:* fifteen minutes. Note three good and three difficult things, and see which list is longer.
 
+~~~ábra template
+cím: Three good, three difficult
+leírás: This is the fillable version of the “Three good, three difficult” exercise. The note stays on this device only.
+mező: Three good things | Three good things in your relationship.
+mező: Three difficult things | Three difficult things in your relationship. Don’t write a name, a role is enough.
+mező: Which list is longer | Just look, there is no need to judge.
+~~~
+
 ### 2. Weekly conversation
 
 *Goal:* tending the relationship beyond the to-dos. *Time:* thirty minutes a week. Talk about what felt good and what was missing during the week.

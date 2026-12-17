@@ -304,6 +304,15 @@ Egy kisebb döntés előtt írd fel: mi a fontos nekem ebben (két érték), mi 
 
 *Vigyázz:* ha minden döntés kudarcnak tűnik, válassz egy még kisebbet. A cél a gyakorlás, nem a tökéletes döntés.
 
+~~~ábra template
+cím: Érték és döntés
+leírás: Az „Érték és döntés” gyakorlat kitölthető változata. A jegyzet csak ezen az eszközön marad.
+mező: A döntés | Egy kisebb döntés, ami előtted áll.
+mező: Két érték | Mi a fontos nekem ebben?
+mező: A legkönnyebb lépés | Melyik lépés volna most a legkönnyebb?
+mező: Melyik felel meg jobban | Melyik lépés áll közelebb az értékeidhez?
+~~~
+
 ## Mikor érdemes segítséget kérni?
 
 A Bölcs felnőtt mód hiánya vagy gyengesége önmagában nem betegség, és nem kell hozzá szakember. Érdemes viszont segítséget kérni, ha az indulataid rendszeresen kárt okoznak a kapcsolataidban vagy a munkádban, ha az érzéseidet nem tudod megnevezni, és emiatt tartós feszültség vagy testi panasz kísér, ha hosszabb ideje szomorú vagy üres vagy, vagy ha olyan gondolataid vannak, hogy nem érdemes élni, vagy hogy bántanád magad. Ilyenkor fordulj háziorvoshoz, pszichológushoz vagy pszichoterapeutához. A Lelki Elsősegély Telefonszolgálat (116-123) ingyenesen, éjjel-nappal hívható, közvetlen veszélyben pedig a 112.

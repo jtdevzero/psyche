@@ -1071,3 +1071,18 @@ body.focus4 main .panel:has(.qhead){height:100dvh;min-height:0;overflow:hidden}
 .fig-bv{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
 @media(max-width:560px){.fig-flow li{flex-basis:100%}.fig-bars li{grid-template-columns:1fr auto}.fig-bars .fig-bt{grid-column:1/-1;grid-row:2}}
 @media print{.fig10{break-inside:avoid;border-color:#999}}
+/* 10.75 · új ábratípusok: venn, body, template; saját skála (personal10) */
+.fig-vc{fill:var(--mist6,var(--surface));fill-opacity:.55;stroke:var(--blue);stroke-width:1.5}
+.fig-vc1{stroke:var(--jade6,var(--blue))}.fig-vc2{stroke:var(--gold6,var(--blue))}
+.fig-sil{fill:none;stroke:var(--muted);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.fig-tpl{display:grid;gap:10px}
+.fig-f{display:grid;gap:4px;font-size:14px}.fig-f small{color:var(--muted)}
+.fig-f textarea{width:100%;box-sizing:border-box;min-height:44px;font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:inherit}
+.fig-ta{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.fig-ta .btn{min-height:44px}
+.fig10 p.fig-tn{margin:0;font-size:12px;line-height:1.4;color:var(--muted)}
+.ruler10{position:relative;height:44px;margin:14px 8px 6px}
+.ruler10 .rl{position:absolute;left:0;right:0;top:22px;height:4px;border-radius:2px;background:var(--line)}
+.ruler10 .tk{position:absolute;top:18px;width:2px;height:12px;background:var(--muted);transform:translateX(-1px)}
+.ruler10 .mk{position:absolute;top:8px;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--jade6,var(--blue));border:3px solid var(--surface);box-shadow:0 0 0 2px var(--jade6,var(--blue))}
+.ruler10 .ends{position:absolute;top:32px;left:0;right:0;display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
+.mine10 .timeplot{width:100%;max-width:440px;color:var(--jade6,var(--blue))}

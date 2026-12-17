@@ -255,6 +255,14 @@ Minden este jegyezz fel egy apróságot, amikor valaki figyelmes volt veled: egy
 
 *Biztonsági megjegyzés:* a cél nem az, hogy meggyőzd magad arról, minden rendben van. A cél a pontosabb kép.
 
+~~~ábra template
+cím: Kivétel keresése – mai jegyzet
+leírás: A „Kivétel keresése” gyakorlat kitölthető változata. A jegyzet csak ezen az eszközön marad.
+mező: Az apróság | Egy kérdés, egy gesztus vagy egy kedves üzenet, amit ma kaptál. Ha nem volt, hagyd üresen.
+mező: Amit észrevettem | Egy-két mondat arról, mit jelentett neked.
+mező: Amit természetesnek tartok | A hét végén olvasd át, mit tartasz természetesnek.
+~~~
+
 ### 4. Levél egy baráti hangon
 
 *Cél:* érzelmi támogatás adása magadnak. *Időtartam:* 15 perc.

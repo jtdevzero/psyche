@@ -258,6 +258,14 @@ Wenn du sagst: „Ich habe das Gefühl, dass du mich nicht interessierst“, sch
 
 *Achte darauf:* Streite nicht mit dir selbst darüber, ob der Gedanke stimmt. Es genügt, sie zu trennen.
 
+~~~ábra template
+cím: Gefühl oder Gedanke?
+leírás: Dies ist die ausfüllbare Fassung der Übung „Gefühl oder Gedanke?“. Die Notiz bleibt nur auf diesem Gerät.
+mező: Mein Satz | Der Satz, den du zu dir gesagt hast, zum Beispiel „Ich fühle, dass du dich nicht für mich interessierst.“
+mező: Das Gefühl darin | Was ist das Gefühl darin (zum Beispiel Traurigkeit)?
+mező: Der Gedanke darin | Was ist der Gedanke darin? Du musst nicht entscheiden, ob er stimmt.
+~~~
+
 ### 4. Bestätigung im Gespräch
 
 *Ziel:* das Benennen mit anderen ausprobieren. *Dauer:* zwei Wochen.

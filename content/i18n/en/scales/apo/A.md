@@ -224,6 +224,14 @@ Draw two columns: my part, the other's part. Write in concrete facts, not intent
 
 *Be careful:* if the columns are disproportionate, check whether self-blame or blaming is at work.
 
+~~~ábra template
+cím: Separating the parts
+leírás: This is the fillable version of the “Separating the parts” exercise. The note stays on this device only.
+mező: My part | Concrete facts, not intentions.
+mező: The other person’s part | Concrete facts, not intentions. Don’t write a name, a role is enough.
+mező: What I see in the proportion | If it is lopsided, check whether self-blame or blaming is at work.
+~~~
+
 ### 4. The pause before forgiving
 
 *Goal:* patience with the statement of responsibility. *Time:* occasionally.

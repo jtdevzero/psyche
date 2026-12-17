@@ -132,6 +132,14 @@ Az erősség és a vakfolt egy tőről fakad: az önállóság értékes, de akk
 
 **Kötődési szorongás.** A másik dimenzió a közelség elvesztésétől való félelmet méri. A két dimenzió független: lehetsz mindkettőn magas (ilyenkor a közelség vágya és félelme együtt van jelen), mindkettőn alacsony, vagy az egyiken magas.
 
+~~~ábra venn
+cím: Elkerülés és szorongás: két külön dimenzió
+leírás: Szemléltető modell, nem mért adat. A két dimenzió független, ezért egy emberen mindkettő lehet magas.
+halmaz: Kötődési elkerülés | a közelség és a függés kényelmetlen
+halmaz: Kötődési szorongás | a közelség elvesztésétől való félelem
+metszet: Mindkettőn magas | a közelség vágya és félelme együtt van jelen
+~~~
+
 **Érzelmi depriváció (ysq.ed).** A séma a szükségletek kielégítetlenségének tartós várakozása, az elkerülés pedig a közelségre adott válasz. A kettő összefüggő lehet, de nem azonos.
 
 **Érzelmi gátoltság (ysq.ei).** Ez az érzelmek kifejezésének általános visszafogása; az elkerülés a kapcsolati közelségre és függésre irányul.

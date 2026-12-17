@@ -227,6 +227,15 @@ Wenn du abends auf den Tag zurückblickst, halte deinen stärksten Drang fest: W
 
 *Pass auf:* Wenn das Tagebuch Scham auslöst, reichen drei Wörter. Ziel ist das Muster, nicht der Selbstvorwurf.
 
+~~~ábra template
+cím: Auslöser-Tagebuch – ein Abendeintrag
+leírás: Dies ist die ausfüllbare Fassung der Übung „Auslöser-Tagebuch“. Die Notiz bleibt nur auf diesem Gerät.
+mező: Was davor war | Situation, körperlicher Zustand, Tageszeit.
+mező: Was ich fühlte | Der stärkste Impuls und das Gefühl daneben.
+mező: Was ich tat | Nur die Tatsache, ohne Urteil.
+mező: Was die Folge war | Ein paar Worte genügen. Es geht um das Muster, nicht um Selbstvorwürfe.
+~~~
+
 ### 2. Zehn-Minuten-Regel
 
 *Ziel:* Zeit zwischen Wunsch und Handlung gewinnen. *Dauer:* drei Wochen, jedes Mal, wenn der Drang auftaucht.

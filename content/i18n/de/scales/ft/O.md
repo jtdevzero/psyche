@@ -196,6 +196,13 @@ Formuliere: „Wenn ich am Dienstag nach Hause komme, dann widme ich zwanzig Min
 
 *Pass auf:* Plane einen einzigen kleinen Schritt.
 
+~~~ábra template
+cím: Wenn-dann-Plan
+leírás: Dies ist die ausfüllbare Fassung der Übung „Wenn-dann-Plan“. Die Notiz bleibt nur auf diesem Gerät.
+mező: Wenn … | Wann und wo? Zum Beispiel am Dienstag, wenn ich nach Hause komme.
+mező: Dann … | Ein einziger kleiner Schritt für dein eigenes Ziel.
+~~~
+
 ### 4. Ein Nein
 
 *Ziel:* eine Grenze erleben. *Zeit:* eine Woche.

@@ -206,6 +206,14 @@ Write down when the urge to withdraw came, what triggered it, and what you did.
 
 *Pay attention:* observe, do not judge.
 
+~~~ábra template
+cím: Closeness diary – one entry
+leírás: This is the fillable version of the “Closeness diary” exercise. The note stays on this device only.
+mező: When the urge came | When did you feel the urge to withdraw?
+mező: What triggered it | What happened just before?
+mező: What I did | Observe, don’t judge.
+~~~
+
 ### 4. Relationship map
 
 *Aim:* seeing in which relationship it is easier or harder, and why. *Duration:* one occasion, 15 minutes.

@@ -176,6 +176,14 @@ Schreib auf: Was war mein Anteil, was fühle ich, worum bitte ich beim nächsten
 
 *Achtung:* Schick es nicht sofort ab, wenn du noch kochst; lies es vorher durch.
 
+~~~ábra template
+cím: Drei Sätze nach einem Streit
+leírás: Dies ist die ausfüllbare Fassung der Übung „Drei Sätze nach einem Streit“. Die Notiz bleibt nur auf diesem Gerät.
+mező: Mein Anteil | Was war mein Anteil am Streit? Schreib keinen Namen, die Rolle genügt.
+mező: Was ich fühle | Ein bis zwei Sätze über dein Gefühl.
+mező: Was ich mir beim nächsten Mal wünsche | Eine konkrete Bitte. Wenn du noch kochst, schick sie nicht sofort ab.
+~~~
+
 ### 3. Annehmen üben
 
 *Ziel:* die Geste des anderen aufnehmen. *Zeit:* zwei Wochen.

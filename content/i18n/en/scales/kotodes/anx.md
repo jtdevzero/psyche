@@ -335,6 +335,15 @@ When anxiety appears, write it in three columns: what actually happened (what a 
 
 *Be careful:* do not be hard on yourself if the story stays. The exercise is about observation.
 
+~~~ábra template
+cím: Signal, story, body
+leírás: This is the fillable version of the “Signal, story, body” exercise. The note stays on this device only.
+mező: What actually happened | What a camera would have recorded.
+mező: The story I told about it | How did you explain it to yourself?
+mező: What I felt in my body | Where did you feel it, and what was it like?
+mező: Another possible story | Look for another one. If it doesn’t work, that is fine.
+~~~
+
 ### 3. A spoken need instead of a test
 
 *Aim:* replacing indirect tests with a direct request. *Time:* one month.

@@ -222,6 +222,14 @@ Este írj le három dolgot, ami aznap jó volt, és egy mondatban azt is, miért
 
 *Vigyázz:* ne kényszerítsd. Ha nincs mit írni, elég egy: egy meleg ital, egy mosoly.
 
+~~~ábra template
+cím: Három jó dolog
+leírás: A „Három jó dolog” gyakorlat kitölthető változata. A jegyzet csak ezen az eszközön marad.
+mező: Jó dolog 1 | Mi volt ma jó, és egy mondatban: miért?
+mező: Jó dolog 2 | Ha nincs több, elég az egyik: egy meleg ital, egy mosoly.
+mező: Jó dolog 3 | Ezt is hagyhatod üresen.
+~~~
+
 ### 2. Köszönő üzenet
 
 *Cél:* a hála kimondása. *Idő:* hetente egy.

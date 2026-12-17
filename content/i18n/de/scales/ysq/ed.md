@@ -248,6 +248,14 @@ Notiere jeden Abend eine Kleinigkeit, bei der jemand aufmerksam zu dir war: eine
 
 *Sicherheitshinweis:* Das Ziel ist nicht, dich davon zu überzeugen, dass alles in Ordnung ist. Das Ziel ist ein genaueres Bild.
 
+~~~ábra template
+cím: Ausnahmen suchen – Notiz von heute
+leírás: Dies ist die ausfüllbare Fassung der Übung „Ausnahmen suchen“. Die Notiz bleibt nur auf diesem Gerät.
+mező: Die Kleinigkeit | Eine Frage, eine Geste oder eine freundliche Nachricht von heute. Lass das Feld leer, wenn es nichts gab.
+mező: Was mir aufgefallen ist | Ein bis zwei Sätze dazu, was es für dich bedeutet hat.
+mező: Was ich für selbstverständlich halte | Lies am Ende der Woche nach, was du für selbstverständlich hältst.
+~~~
+
 ### 4. Ein Brief mit der Stimme einer Freundin oder eines Freundes
 
 *Ziel:* dir selbst emotionale Unterstützung zu geben. *Dauer:* 15 Minuten.

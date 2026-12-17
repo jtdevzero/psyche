@@ -227,6 +227,15 @@ When you look back over the day in the evening, note your strongest urge: what c
 
 *Be careful:* if the diary triggers shame, three words are enough. The goal is the pattern, not self-blame.
 
+~~~ábra template
+cím: Trigger diary – one evening entry
+leírás: This is the fillable version of the “Trigger diary” exercise. The note stays on this device only.
+mező: What came before | Situation, physical state, time of day.
+mező: What I felt | The strongest urge and the feeling next to it.
+mező: What I did | Just the fact, without judgment.
+mező: What the consequence was | A few words are enough. The goal is the pattern, not self-blame.
+~~~
+
 ### 2. Ten-minute rule
 
 *Goal:* to gain time between desire and action. *Duration:* three weeks, whenever the urge appears.

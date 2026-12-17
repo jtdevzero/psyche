@@ -297,6 +297,15 @@ Before a smaller decision, write down: what matters to me in this (two values), 
 
 *Be careful:* if every decision feels like a failure, choose an even smaller one. The aim is practice, not the perfect decision.
 
+~~~ábra template
+cím: Value and decision
+leírás: This is the fillable version of the “Value and decision” exercise. The note stays on this device only.
+mező: The decision | A smaller decision in front of you.
+mező: Two values | What matters to me in this?
+mező: The easiest step | Which step would be the easiest right now?
+mező: Which fits better | Which step is closer to your values?
+~~~
+
 ## When is it worth asking for help?
 
 The absence or weakness of the Wise Adult mode is not an illness in itself, and no professional is needed for it. It is worth asking for help, though, if your tempers regularly do harm in your relationships or at work, if you can't name your feelings and are accompanied by lasting tension or bodily complaints as a result, if you have been sad or empty for a longer time, or if you have thoughts that life is not worth living or that you would hurt yourself. Then turn to a family doctor, a psychologist or a psychotherapist. The Lelki Elsősegély Telefonszolgálat, the Hungarian emotional first aid line (116-123, Hungary), can be called free of charge around the clock, and in immediate danger call 112. If you are outside Hungary, call your local emergency number (112 in the EU).

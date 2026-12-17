@@ -2,6 +2,15 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.75 – Új ábratípusok (2026-12-17)
+
+- **Új típusok** (`src/ui/figures.mjs`, `docs/ABRAK.md`): `venn` (2–3 halmaz és közös rész), `body` (sematikus testalak számozott zónákkal, nem anatómiai, kényes fejezetben tiltott), `template` (kitölthető űrlap, a „Mentés a jegyzeteimbe” a meglévő jegyzetek közé ír, nincs új tárolóformátum, nincs hálózat).
+- **Saját mérés az ábra mellett:** a fejezet alapból zárt „Saját eredményem megjelenítése” blokkja vonalzót mutat az utolsó mért értékkel és a fejezet sávhatáraival (csak ha a mentett skála min–max értéke pontosan egyezik az ábráéval), ≥ 2 azonos verziójú mérésnél idősort, a Big Five fejezeteken az eredményoldali radart. A pont helyet jelöl, besorolást nem ad.
+- **Szerkezet:** a tiszta diagramfüggvények (`plot`, `radar`) a `src/ui/charts-pure.mjs`-be kerültek, hogy Node-tesztben is betölthetők legyenek (a `charts.mjs` csak az eseménykötést tartja); az indulási kérések száma 66 → 67 (`tests/browser-perf-test.mjs` kerete emelve, +~3 KB), a bájtkeretek változatlanok.
+- **Szabály, teszttel őrizve:** a Gyakorlatok szakaszban csak `template` ábra lehet; testalak és sablon nem kerül des, phq9, audit, iief, sdi, saq, bpns, asrs fejezetbe; segítségkérő és 116-123/112 szakaszba semmilyen ábra; az ábra HTML-jében nincs inline eseménykezelő (CSP).
+- **Tartalom:** a tényleges darabszámokat a `tests/figures-test.mjs` kimenete adja. Az en/de ábraszövegek gépi fordítások.
+- Nem ellenőrzött: valódi eszközön a megjelenés, az en/de szövegek szakmai és anyanyelvi átnézése; a sablonok a meglévő gyakorlatokat tükrözik, szakmai átnézés nincs.
+
 ## 10.74 – Ábraátnézés és sávhatár-ellenőrzés (2026-12-17)
 
 - **Képi és geometriai átnézés:** mind a 251 ábrás fejezet betöltve mobil (390 px) és asztali (1100 px) nézetben, világos és sötét témában (4 variáns). Túlcsordulást, levágott vagy szó közepén törő szöveget, üres ábrát automatikusan kerestem; hibát nem találtam. Az ábrák egy részét képen is átnéztem (összes ábra mobil/világos, a sáv-, rács-, körcikk- és oszlopábrák asztali/sötét). Egy hibát találtam és javítottam: a kiemelt körcikk és kör számjegye sötét háttéren alig látszott (kontraszt).

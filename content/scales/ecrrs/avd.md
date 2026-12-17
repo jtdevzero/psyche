@@ -213,6 +213,14 @@ Kérj egy apró dolgot valakitől (egy tanácsot, egy szívességet), és figyel
 
 *Figyelj:* megfigyelj, ne ítélkezz.
 
+~~~ábra template
+cím: Közelség-napló – egy bejegyzés
+leírás: A „Közelség-napló” gyakorlat kitölthető változata. A jegyzet csak ezen az eszközön marad.
+mező: Mikor jött a késztetés | Mikor éreztél késztetést arra, hogy elvonulj?
+mező: Mi váltotta ki | Mi történt közvetlenül előtte?
+mező: Mit tettem | Megfigyelj, ne ítélkezz.
+~~~
+
 ### 4. Kapcsolati térkép
 
 *Cél:* látni, melyik kapcsolatban miért könnyebb vagy nehezebb. *Időtartam:* egy alkalom, 15 perc.

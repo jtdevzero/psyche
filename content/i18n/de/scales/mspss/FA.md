@@ -137,6 +137,15 @@ Wenn ein Familienthema zu schwer ist, kannst du die Übung abbrechen und mit ein
 
 *Ziel:* sehen, was von ihnen kommt. *Dauer:* fünfzehn Minuten. Schreib auf, wer was gibt: praktische Hilfe, Zuhören, Rat, Sicherheit.
 
+~~~ábra template
+cím: Unterstützungsliste
+leírás: Dies ist die ausfüllbare Fassung der Übung „Unterstützungsliste“. Die Notiz bleibt nur auf diesem Gerät.
+mező: Praktische Hilfe | Was bekommst du von deiner Familie? Schreib eine Rolle, keinen Namen.
+mező: Zuhören | Wer hört dir zu, und wann?
+mező: Rat | Welchen Rat bekommst du, und von wem (eine Rolle)?
+mező: Sicherheit | Wodurch fühlst du dich bei ihnen sicher?
+~~~
+
 ### 3. Eine Grenze
 
 *Ziel:* das Gleichgewicht von Fürsorge und Selbstständigkeit. *Dauer:* fünf Minuten. Überleg dir einen Satz, mit dem du signalisierst, welche Entscheidung du selbst treffen möchtest.

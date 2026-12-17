@@ -103,6 +103,14 @@ A kitartás próbája a fáradás, a lassú haladás, a bírálat és a visszaes
 
 **Lelkiismeretesség.** A kettő nagyrészt átfed: Rimfeld és mtsai (2016) 16 éves brit ikrek körében r = 0,53-at, genetikai korrelációként 0,86-ot találtak, és a grit keveset tett hozzá a tanulmányi eredmény előrejelzéséhez a lelkiismeretességen túl. Credé és mtsai (2017) 88 minta összesítésében a grit és a lelkiismeretesség korrelációja is nagyon erős volt, a szerzők a grit különálló voltát megkérdőjelezték; az erőfeszítés kitartása viszont a lelkiismeretesség kontrollja után is magyarázott tanulmányi teljesítményt. Ezért ezt a skálát ne „különleges erőnek”, hanem a lelkiismeretesség egy erősen gyakorlati arcának tekintsd. A lelkiismeretesség tágabb: rendet, tervezést és óvatosságot is jelent.
 
+~~~ábra venn
+cím: Az erőfeszítés kitartása és a lelkiismeretesség
+leírás: Szemléltető modell, nem mért adat. A kettő nagyrészt átfed, a lelkiismeretesség viszont tágabb.
+halmaz: Az erőfeszítés kitartása | a Grit-S erőfeszítés-fele
+halmaz: Lelkiismeretesség | rend, tervezés és óvatosság is
+metszet: Nagyrészt átfed | a gyakorlati, kitartó munka
+~~~
+
 **Erőfeszítés és az érdeklődés állandósága.** A Grit-S két fele külön mér (lásd grit.CI). Magas erőfeszítés és alacsony érdeklődés-állandóság azt jelentheti, hogy keményen dolgozol, de gyakran váltasz célt; fordítva, hogy hosszan ragaszkodsz egy érdeklődéshez, de a munka nehezen indul. Jachimowicz és mtsai (2018) szerint a grit-skála csak a kitartást fogja meg, és a teljesítményt jobban jelezte, ha a szenvedély elérését is mérték. A két alskála együtt mutat többet, mint külön-külön.
 
 **Perfekcionizmus.** A perfekcionizmus a hibától való félelemről is szól; a kitartás nem feltétlenül.

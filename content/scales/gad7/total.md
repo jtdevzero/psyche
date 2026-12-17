@@ -100,6 +100,14 @@ lépés: Halasztás, kerülés | rövid távon enyhít
 
 **Szorongás és lehangoltság.** A tünetek részben átfednek (alvás, koncentráció, fáradtság). Ha az örömtelenség vagy a reménytelenség áll előtérben, a kivizsgálás szakember dolga.
 
+~~~ábra venn
+cím: Szorongás és lehangoltság: részben átfedő tünetek
+leírás: Szemléltető modell, nem mért adat és nem diagnosztikai ábra. A tünetek részben átfednek, a megkülönböztetés szakember dolga.
+halmaz: Szorongás | a várt bajra való készülés
+halmaz: Lehangoltság | az örömtelenség és a reménytelenség előtérben állhat
+metszet: Átfedő tünetek | alvás, koncentráció, fáradtság
+~~~
+
 **Szorongás és személyiségvonás.** Az érzelmi labilitás (neuroticizmus) hosszú távú hajlam, a GAD-7 az utolsó két hét állapota.
 
 **Testi okok.** Pajzsmirigy-túlműködés, szívritmuszavar, koffein és bizonyos gyógyszerek is okozhatnak hasonló tüneteket; ezt orvos tudja eldönteni.

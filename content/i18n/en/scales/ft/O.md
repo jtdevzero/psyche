@@ -196,6 +196,13 @@ Phrase it: "If I get home on Tuesday, then I'll set aside twenty minutes for the
 
 *Be careful:* plan a single small step.
 
+~~~ábra template
+cím: If-then plan
+leírás: This is the fillable version of the “If-then plan” exercise. The note stays on this device only.
+mező: If… | When and where? For example, on Tuesday when I get home.
+mező: Then… | One small step toward your own goal.
+~~~
+
 ### 4. One no
 
 *Goal:* to experience a boundary. *Time:* one week.

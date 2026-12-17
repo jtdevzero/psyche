@@ -34,6 +34,14 @@ A mért dolog az általános elalvási hajlam, nem a fáradtság, a kialvatlans�
 
 A kettő összeadódhat: kevés alvás és közben zavart légzés, vagy stresszes időszak és kávéra épülő nappal. Ezért a magas pontszám önmagában nem mondja meg az okát.
 
+~~~ábra venn
+cím: A nappali álmosság két útvonala
+leírás: Szemléltető modell, nem mért adat. A két útvonal összeadódhat, ezért a magas pontszám önmagában nem mutatja az okot.
+halmaz: Kevés alvás | rendszeresen kevesebbet alszol, mint amennyi kell
+halmaz: Rossz minőségű éjszakai alvás | tagolt alvás, megszakadó légzés
+metszet: Együtt | kevés alvás és közben zavart légzés
+~~~
+
 [kutatás] Az apnoé és az álmosság összefüggésére utal, hogy az ESS-pontszám az apnoés betegeknél az éjszakai mutatókkal korrelált (Johns, 1991).
 
 ## Honnan alakulhat ki {d}

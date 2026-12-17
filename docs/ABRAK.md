@@ -14,3 +14,16 @@ Kulcsok (`kulcs: érték`, soronként): `cím:` (kötelező, látható cím és 
 | `wheel` | 3–12 × `szelet: címke \| megjegyzés` (körcikkek) | – |
 
 Szabályok: a szerkezet (típus és tételek száma) a hu, en és de fájlban azonos (`build-index` ellenőrzi). `bands` és `bars` számai csak a kérdőívfájlból (`content/*.mjs`) vagy publikált forrásból jöhetnek, a fejezet „helyi sáv”-ként jelölje, ha nem publikált. Nincs ábra a Gyakorlatok és a „Mikor érdemes segítséget kérni?” szakaszban, a 116-123/112 szöveget tartalmazó szakaszban, és a phq9, des, audit fejezetekben. Az ábra nem személyes eredmény, hanem magyarázó rajz; a kitöltő pontját a már meglévő eredményoldali grafikonok mutatják.
+
+
+## 10.75 – új típusok és saját skála
+
+| típus | tételek | megjegyzés |
+|---|---|---|
+| `venn` | 2–3 × `halmaz: címke \| leírás`, 0–1 × `metszet: címke \| leírás` | kör-átfedés, számozott szöveges lista |
+| `body` | 2–9 × `zóna: kulcs \| címke \| leírás`; kulcs: fej, nyak, váll, mellkas, has, medence, kar, kéz, láb | sematikus alak, nem anatómiai ábra; kényes fejezetben nem használható |
+| `template` | 1–6 × `mező: címke \| súgó` | kitölthető űrlap; „Mentés a jegyzeteimbe” → meglévő jegyzet (`state.notes`), csak a Gyakorlatok szakaszban és magyarázó szakaszban használható, kényes fejezetben nem |
+
+**Saját skála (sávábra mellett):** a fejezet „Saját eredményem megjelenítése” blokkja (alapból zárt) vonalzót ad az utolsó mért értékkel és a fejezet sávhatáraival, ha a mentett mérés skálája (min, max) pontosan egyezik az ábráéval; ≥ 2 azonos verziójú mérésnél idősort is. A pont helyet jelöl, besorolást nem ad.
+
+**Radar:** a bf (Big Five) fejezeteken a „Saját eredményem” blokk ugyanazt a radart mutatja, mint az eredményoldal; más eszközre nem értelmezett.
