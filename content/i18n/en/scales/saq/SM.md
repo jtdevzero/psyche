@@ -41,7 +41,7 @@ Where this comes from for you cannot be read off the items; what follows are onl
 
 [modell] One is an evaluating environment: if sexuality was mostly talked about in judging sentences, jokes or comparisons, a person more easily learns to look at their body and behavior through other people's eyes. Another is the idealized image coming from the media and pornography or from social spaces, against which a person measures themselves.
 
-[magyarázat] The third is an earlier awkward or hurtful experience: after a rejection, a mocking remark or a failure, attention can become defensively controlling. The fourth is personal sensitivity: someone who is otherwise more anxious about being judged is also more prone to self-observation in a sexual situation.
+[modell] The third is an earlier awkward or hurtful experience: after a rejection, a mocking remark or a failure, attention can become defensively controlling. This can include sexual experiences involving coercion, pressure or violence: if such a memory is in the background, this is not a "performance problem" and not your fault. A trauma-informed professional can help, so do not try to process it alone; in a crisis the Hungarian Lelki Elsősegély helpline 116-123 can be called, and 112 in immediate danger. The fourth is personal sensitivity: someone who is anxious about being judged anyway is also more prone to self-monitoring in sexual situations.
 
 [kutatás] According to Woertman and van den Brink's 2012 summary, attending to yourself is one of the keys to the link between body image and sexuality. It does not follow from this that your worry has its origin in body image.
 
@@ -114,7 +114,7 @@ No band ranks you.
 
 ## Cases
 
-Vera, Bálint and Edit are invented characters.
+Vera, Bálint, Edit and Dani are invented characters.
 
 ### Vera, 27, graphic designer
 
@@ -163,7 +163,20 @@ What is worth noticing? The physical and the psychological side both got room.
 
 [kérdés] What would you say to your girlfriend if she told you the same thing?
 
-**The three stories together:** Vera said her worry out loud, Bálint loosened the performance frame, Edit addressed both the physical and the inner layer. None of them stopped worrying in a day, but they related to it differently.
+### Dani, 29, graphic designer
+
+Dani is a man and lives with a man. He constantly watches how "masculine enough" or "good enough" he is in his partner's eyes, and what drives him is not performance but the wish to match an imagined picture among his friends too. He feels that others in his environment look at him this way too.
+
+[példa] For Dani, the fear of being judged is not about performance during sex but about the watching that also stems from a minority position. His monitoring score may be raised partly because he seeks acceptance compared with others.
+
+> "It's as if there were always an outside eye."
+> "I don't see what you fear I see."
+
+Over the following weeks Dani tries to notice when the outside eye appears, and once reads from his diary to his partner. It does not disappear, but he can now name it.
+
+[kérdés] Through whose eyes do you look at yourself when you watch yourself: your partner's, or an imagined audience's?
+
+**The four stories together:** Vera said her worry out loud, Bálint loosened the performance frame, Edit addressed both the physical and the inner layer, and Dani brought the named "outside eye" into the conversation. None of them stopped worrying in a day, but they related to it differently.
 
 ## Communication examples
 

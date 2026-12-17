@@ -35,7 +35,7 @@ The value is not a prediction, and it tells little about your mood state. Betwee
 
 It cannot be known where your confidence or its absence comes from. I outline four paths, these may mix, and none of them may be yours.
 
-[magyarázat] One path is reliable experience: if difficult periods were followed by a good outcome, faith in the future is better grounded. Another is the pattern of the environment: the talk of hopeful parents, teachers, communities. The third is temperament: some people are by disposition more cheerful. The fourth is the experience of coping: if you once managed to get out of a hard situation, in the next one this is a reference point.
+[modell] One path is reliable experience: if difficult periods were followed by a good outcome, faith in the future is better grounded. Another is the pattern of the environment: the talk of hopeful parents, teachers, communities. The third is temperament: some people are by disposition more cheerful. The fourth is the experience of coping: if you once managed to get out of a hard situation, in the next one this is a reference point.
 
 [magyarázat] With low hope too, several paths are possible: repeated disappointments, an unpredictable environment, lasting strain, low mood. These are not failures, they are understandable consequences, and they may change.
 

@@ -17,13 +17,15 @@ Der Wert zeigt, wie stark sich dein Denken auf das Negative einstellt. Er misst 
 
 ## Was die Skala misst und was nicht {d}
 
-Die Fragen tasten ab, ob du damit rechnest, dass die Dinge schlecht ausgehen, wie lange du bei Verlust und Fehlern verweilst und wie schwer es dir fällt, dich über eine gute Nachricht zu freuen. Der Durchschnitt der Antworten von 1 bis 6 ist das Ergebnis. Den Rahmen liefert Youngs Schematherapie-Theorie; die ungarische Fassung der Items ist eine eigene Übersetzung, eine Validitätsstudie aus Ungarn habe ich nicht gefunden.
+Die Themen der 11 Items: eine gute Phase als vorübergehend sehen, das nach dem Guten erwartete Schlechte, das Gefühl „man kann nicht vorsichtig genug sein“, finanzielle und Entscheidungssorgen (Katastrophisieren), Grübeln über kleine Entscheidungen, defensive Erwartung („wenn ich nicht hoffe, werde ich nicht enttäuscht“), Fokus auf die negative Seite, die Selbstbeschreibung als pessimistisch, Rückmeldungen anderer („sie halten mich für einen Sorgenmenschen“) und das Dämpfen der Begeisterung anderer. Das Ergebnis ist der Durchschnitt der Antworten auf der Skala 1–6. Youngs Schematherapie liefert den Rahmen; die ungarische Fassung der Items ist eine lokale Übersetzung, eine inländische Validierung habe ich nicht gefunden.
+
+Neben dem Durchschnitt ist ein ergänzender Indikator, bei wie vielen Items du 5 oder 6 angekreuzt hast (auf der Ergebnisseite als „x / 11 Items stark zutreffend“). Er ist kein Grenzwert, keine Diagnose und nicht validiert: Er zeigt nur, wie viele Aussagen dir am nächsten stehen, und kann neben dem Durchschnitt das Bild verfeinern (derselbe Durchschnitt kann aus vielen mittleren oder wenigen starken Antworten stammen).
 
 Sie misst nicht, ob du depressiv bist. Die Diagnose einer Depression erfordert eine klinische Untersuchung und bezeichnet das Zusammenspiel von Antriebslosigkeit, verändertem Schlaf, Interesselosigkeit und anderen Symptomen. Der Wert zeigt nur die Richtung von Denken und Aufmerksamkeit. Er ist nicht dasselbe wie Grübeln, Angststörungen oder eine wirklich schwierige Lebenslage, auch wenn er damit zusammenhängen kann. Wer eine schwere Zeit durchlebt, kann auch aus realistischen Gründen einen höheren Wert angeben.
 
 ## Wie es funktioniert {d}
 
-Der Kern des Schemas ist ein Filter. Aus deinen Erfahrungen bemerkst und speicherst du, was den schlechten Ausgang stützt, und das Gute verbuchst du als Ausnahme oder Glück. Dieser Filter ist schnell und automatisch, deshalb erscheinen deine Gedanken wie „Tatsachen“.
+[modell] Der Kern des Schemas ist ein Filter. Aus deinen Erfahrungen bemerkst und speicherst du, was den schlechten Ausgang stützt, und das Gute verbuchst du als Ausnahme oder Glück. Dieser Filter ist schnell und automatisch, deshalb erscheinen deine Gedanken wie „Tatsachen“.
 
 [példa] Jemand hört seinen Chef sagen: „Im Grunde bin ich zufrieden, aber die Zahlen am Ende des Berichts verfeinere bitte noch.“ Von den drei Sätzen nimmt er den letzten mit nach Hause. Am Abend fragt er sich, ob man ihm noch mehr verschweigt, und am nächsten Tag mustert er die Gesichter der Kollegen.
 
@@ -39,9 +41,13 @@ Aus dem Fragebogen lässt sich nicht erkennen, woraus dein düsterer Filter ents
 
 [modell] Der Theorie zufolge kann sich das Schema in einem Umfeld verstärken, in dem negatives Denken das Vorbild war: Die Eltern machten sich Sorgen, sagten Unheil voraus und nahmen Gutes mit Zweifel auf („Freu dich nicht zu früh“). Anderswo begegnete das Kind plötzlichem Verlust, Krankheit oder einer unsicheren Lage und lernte, dass Gutes nicht lange währt. Ein weiterer Weg ist ein kritisches Umfeld: Wo Fehler bemerkt und Erfolg als selbstverständlich genommen wurde, stellte sich die Aufmerksamkeit auf den Fehler ein. Es kommt vor, dass Pessimismus eine Verteidigung ist: Das Schlechte vorab zu denken, mindert den Schmerz unerwarteter Enttäuschung.
 
+[modell] Auch das Temperament kann eine Rolle spielen: Wer emotional reaktiver oder anfälliger für negative Emotionen ist (zur Big-Five-Dimension Neurotizismus siehe Kapitel bf.N), zieht aus demselben Umfeld leichter düstere Lehren. Auch die aktuellen Umstände zählen: anhaltende finanzielle Unsicherheit, Krankheit, Verlust oder eine erschöpfende Zeit können die Abstimmung vorübergehend zum Schlechten verschieben, selbst wenn deine Vergangenheit ruhig war. Nichts davon ist für dich belegt; der Fragebogen zeigt nur das gegenwärtige Muster.
+
 [kutatás] Auf Grundlage von 24 Studien aus sieben Datenbanken (Jugendliche von 10 bis 18, junge Erwachsene von 19 bis 29 Jahren) wurde zwischen dem Gesamtausmaß der Schemata und depressiven Symptomen eine große Korrelation berechnet (r = 0,56; 95-%-KI: 0,49–0,63). Der Zusammenhang erwies sich in den Bereichen Abgetrenntheit und Zurückweisung, beeinträchtigte Autonomie und Leistung sowie Außenorientierung als etwas stärker. Alter und Geschlecht veränderten das Ergebnis nicht nennenswert.
 
-[magyarázat] Das Negativitätsschema ist in der Studie unter den genannten Bereichen nicht gesondert aufgeführt, deshalb lässt sich daraus nicht unmittelbar auf es schließen; das Ergebnis zeigt allgemein, dass frühe Schemata und depressive Symptome zusammen auftreten. Ein korrelativer Befund zeigt keine Richtung an.
+[kutatás] Nach der Metaanalyse von Pilkington und Kollegen (2021) mit 33 Studien zeigten die Schemawerte Erwachsener kleine bis große Korrelationen mit Vernachlässigung und Misshandlung in der Kindheit (zum Beispiel mit emotionaler Vernachlässigung zwischen r = 0,16 und 0,51), aber nur eine der 33 Studien war längsschnittlich.
+
+[magyarázat] Das Negativitäts-/Pessimismus-Schema gehört zu Youngs Bereich V (übermäßige Wachsamkeit und Hemmung), der nicht zu den drei hervorgehobenen Bereichen der Tariq-Studie gehörte; ob die beiden Metaanalysen dieses Schema gesondert untersuchten, geht aus den Abstracts nicht hervor, daher lässt sich daraus nichts direkt auf es schließen. Die Ergebnisse zeigen allgemein, dass frühe Schemata, ungünstige Kindheitserfahrungen und depressive Symptome zusammen auftreten, aber korrelative Daten zeigen die Richtung nicht und auch nicht, dass dir das so geschehen ist.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -121,6 +127,8 @@ Der aufrechterhaltende Kreislauf: Negative Erwartung bringt Sorge und Vermeidung
 
 **Reale Schwierigkeit.** Krankheit, Verlust oder eine knappe finanzielle Lage können dem Pessimismus eine reale Grundlage geben. Dann ist nicht das Denken fehlerhaft, sondern die Lage schwierig.
 
+**Defensiver Pessimismus und Persönlichkeitszüge.** [modell] Düsterkeit ist manchmal eine bewusste Strategie: Jemand stellt sich absichtlich das Schlimmste vor, um sich vorzubereiten, und es funktioniert für ihn. Das unterscheidet sich vom Schema, bei dem die negative Erwartung automatisch ist und erschöpft. Die allgemeine, anhaltende Neigung zu negativen Emotionen ist die Big-Five-emotionale Instabilität (siehe bf.N), die Zuversicht für die Zukunft die VIA-Stärke Hoffnung (siehe via.hope): Das sind eigene Messungen, nicht dasselbe wie dieses Schema; lies ihre Werte nicht aufeinander.
+
 **Kulturelle Muster.** Mancherorts ist die Haltung „Prahl nicht, sonst verschreist du es“ selbstverständlich. Zum Schema kann sie werden, wenn sie dir schon die Freude nimmt.
 
 Neben dem Durchschnitt lohnt es sich zu schauen, bei welchen Items du hohe Werte angegeben hast: bei den Fragen zur Zukunft, zum Verlust oder zur Freude. Das zeigt, welcher Bereich die meiste Aufmerksamkeit braucht.
@@ -139,17 +147,9 @@ Die Bereiche lohnt es sich auch im Zeitverlauf zu vergleichen: Wenn du den Frage
 
 ## Die Aufmerksamkeit umstellen
 
-Der negative Filter lässt sich nicht mit einem Handgriff abschalten, aber die Aufmerksamkeit lässt sich lenken. Die folgenden Schritte sind kleine Übungen.
-
-**Das Gute bemerken.** Das ist kein Leugnen des Schlechten: Das Gute ist ergänzende Information. Notiere täglich drei Dinge, die gut gelaufen sind, und was dazu beigetragen hat, dass sie gelangen.
-
-**Vorhersage-Prüfung.** Schreibe deine schlechte Vorhersage und ihre Wahrscheinlichkeit in Prozent auf. Notiere danach, was tatsächlich geschehen ist. Nach einigen Wochen siehst du, wie oft sie eingetreten ist.
-
-**Sorgenzeit.** Lege täglich zehn Minuten für Sorgen fest und verschiebe sie für den Rest des Tages auf diese Zeit. Das kann das ständige Grübeln verringern.
+Der negative Filter lässt sich nicht mit einer Bewegung abschalten, aber die Aufmerksamkeit lässt sich lenken. Die einzelnen Schritte (drei gute Dinge, Vorhersage-Tagebuch, Sorgenzeit, Freude anhalten) beschreibt der Abschnitt Übungen; hier das Prinzip: Das Gute zu bemerken heißt nicht, das Schlechte zu leugnen, sondern zusätzliche Information zu haben, und die Vorhersage lohnt sich mit dem Ergebnis zu vergleichen.
 
 **Ein Plan für das Schlimmste.** Wenn dich etwas wirklich beunruhigt, schreibe auf, was du tun würdest, wenn es einträte. Der Plan beruhigt, weil er statt Ungewissheit Handlung gibt.
-
-**Freude anhalten.** Wenn etwas Gutes geschieht, bleib eine Minute dabei, bevor du zum nächsten Gedanken wechselst.
 
 ## Zukunftsbild und Hoffnung
 
@@ -175,6 +175,8 @@ Nicht jede Sorge ist gleich. Bei einer lösbaren Sorge („Mein Reisepass läuft
 
 Wenn die Düsterkeit seit Wochen deine Arbeit oder deine Beziehungen prägt, wenn du dich über nichts freuen kannst oder wenn du aus Angst vor der Zukunft wichtige Entscheidungen aufschiebst, such eine Psychologin oder eine in Schematherapie erfahrene Fachperson auf. Das ist kein Scheitern: Das Muster ist gut bekannt und lässt sich in kleinen Schritten verändern.
 
+Düsterkeit und Hoffnungslosigkeit sind nicht dasselbe, aber sie können nah beieinander liegen. Wenn du das Gefühl hast, dass nichts einen Sinn hat, dass dir nichts Gutes bevorsteht, oder wenn der Gedanke auftaucht, dass das Leben nicht lebenswert ist, oder du dich verletzen willst, warte nicht und bleibe nicht allein: Rufe die ungarische Telefonseelsorge Lelki Elsősegély unter 116-123 an, bei unmittelbarer Gefahr die 112, und sage es jemandem, dem du vertraust, oder suche deinen Hausarzt auf.
+
 ## Wie sprichst du mit deinem Umfeld?
 
 Pessimismus zeigt sich auch in Beziehungen: Das Umfeld hört von dir oft schlechte Nachrichten und entfernt sich oder versucht, dir Mut zuzusprechen, was für euch beide frustrierend sein kann.
@@ -199,7 +201,7 @@ Es kommt vor, dass sich die schlechte Erwartung bestätigt. Dann sagt das Schema
 
 ## Fallbeispiele
 
-Zsófi, Gergő und Edit sind erfundene Personen und verweisen auf keinen echten Menschen. Jeder zeigt einen möglichen Verlauf; deiner kann anders aussehen.
+Zsófi, Gergő, Edit und Nóra sind erfundene Personen und verweisen auf keinen echten Menschen. Jeder zeigt einen möglichen Verlauf; deiner kann anders aussehen.
 
 ### Zsófi, 30, Buchhalterin
 
@@ -249,13 +251,30 @@ Ihr Hausarzt, der bei der jährlichen Kontrolle die Veränderung spürt, fragt:
 > „Dass ich jemanden hatte, für den ich kochen konnte.“
 > „Gibt es jemanden, für den Sie jetzt kochen könnten?“
 
+Der Hausarzt fragt auch direkt, ob es manchmal vorkommt, dass nichts einen Sinn zu haben scheint, dass das Leben nicht lebenswert ist oder dass ihre Lebenslust nachgelassen hat. Edit sagt, an schweren Tagen komme ihr auch der Gedanke „wozu“, aber sie wolle sich nicht verletzen. Der Arzt nimmt das ernst: Sie besprechen, an wen sie sich wenden kann, wenn es schlimmer wird (ihre Tochter, der Arzt, die Hotline 116-123), und er empfiehlt auch eine Psychologin.
+
 Am nächsten Tag ruft Edit ihre Nachbarin an und lädt sie zum Mittagessen ein. Später sagt sie ihrer Tochter: „Ich weiß nicht, warum, aber es war schön zu kochen.“ Der Arzt empfiehlt auch eine Trauergruppe.
 
-Was lohnt es sich zu beobachten? Die Verarbeitung des Verlusts und das Schema sind getrennte Stränge. Die kleine, konkrete Tätigkeit (für jemanden kochen) brachte den Sinn zurück. Bei anhaltend gedrückter Stimmung ist es angezeigt, eine Fachperson einzubeziehen.
+Die Verarbeitung des Verlusts und das Schema sind getrennte Stränge. Die kleine, konkrete Tätigkeit (für jemanden kochen) brachte den Sinn zurück, ersetzt aber nicht den Einbezug einer Fachperson: Bleibt das Gefühl „es lohnt sich nicht mehr“ bestehen oder schwinden auch Lebenslust und Sinnempfinden, warte nicht, hole dir Hilfe.
 
 [kérdés] Was hast du früher gern getan und wegen des Gedankens „Es lohnt sich ohnehin nicht mehr“ aufgegeben?
 
-**Was zeigen die drei Geschichten zusammen?** Bei Zsófi ging der Erfolg, bei Gergő die Liebe, bei Edit die Lust hinter dem negativen Filter verloren. In allen drei Fällen begann die Wende mit einem einzigen ausgesprochenen Wort oder einer kleinen Tat, und daneben stand jemand, der nicht mit der Düsterkeit stritt, sondern nur einen anderen Blickwinkel hinzufügte.
+### Nóra, 23 Jahre, frische Absolventin
+
+Nóra sucht seit zwei Monaten nach dem Abschluss eine Stelle; sie hat sich an acht Stellen beworben, von zweien eine Rückmeldung bekommen, beide Absagen. „Ich werde keine Stelle finden“, sagt sie. Ihre Eltern meinen, sie sei „zu düster“.
+
+[példa] Bei Nóra ist die negative Erwartung teilweise realistisch: Die Absagen sind real. Das Schema liegt nicht darin, dass sie sich sorgt, sondern darin, dass sie aus einem Misserfolg auf alle künftigen Versuche schließt. Dennoch lohnt es sich, auch die Situation anzuerkennen, nicht nur das Denken zu verbessern.
+
+> „Wie viele Stellen könntest du dich noch bewerben?“
+> „Ich weiß nicht. Viele. Aber wozu?“
+> „Was würdest du sagen, wenn eine Freundin sich bei acht Stellen beworben hätte und zwei abgesagt hätten?“
+> „Dass es zu früh ist, aufzugeben.“
+
+Nóra setzt sich drei Bewerbungen pro Woche vor, dazu ein Gespräch mit jemandem aus der Branche. Die Unsicherheit bleibt, aber der Satz „ich werde nicht“ wird durch „ich habe noch keine gefunden“ ersetzt.
+
+[kérdés] Aus welchem Misserfolg hast du einen Schluss gezogen, den ein einzelner Fall noch nicht rechtfertigt?
+
+**Was zeigen die vier Geschichten zusammen?** Bei Zsófi ging der Erfolg, bei Gergő die Liebe, bei Edit die Lust, bei Nóra der realistische Ausblick hinter dem negativen Filter verloren. In allen drei Fällen begann die Wende mit einem einzigen ausgesprochenen Wort oder einer kleinen Tat, und daneben stand jemand, der nicht mit der Düsterkeit stritt, sondern nur einen anderen Blickwinkel hinzufügte.
 
 ## Beispiele für die Kommunikation
 

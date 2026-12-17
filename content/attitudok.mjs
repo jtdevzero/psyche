@@ -316,7 +316,7 @@ function scoreSub(s){
 }
 const SUBSCALES={
   SC:{name:'Szexuális Tudatosság',en:'Sexual Consciousness',color:'#065f46',desc:'Belső, reflexív figyelem a saját szexuális érzelmeidre és gondolataidra. Introspektív dimenzió.'},
-  SM:{name:'Szexuális Monitorozás',en:'Sexual Monitoring',color:'#7c2d3c',desc:'Aggodalom afelől, hogyan látnak és értékelnek mások szexuálisan. A kutatásokban a „spectator mode” egyik mérési megközelítése.'},
+  SM:{name:'Szexuális Monitorozás',en:'Sexual Monitoring',color:'#7c2d3c',desc:'Aggodalom afelől, hogyan látnak és értékelnek mások szexuálisan. A „spectator mode” (szex közbeni önmegfigyelés) fogalmához rokon, de nem azonos azzal.'},
   SA:{name:'Vonzerő-Tudatosság',en:'Sex-Appeal Consciousness',color:'#b8912e',desc:'Figyelem arra, hogy mennyire tűnsz szexuálisan vonzónak. Kapcsolódhat testképhez, önértékeléshez.'},
   AS:{name:'Szexuális Asszertivitás',en:'Sexual Assertiveness',color:'#1e3a8a',desc:'Képesség a szexuális vágyak, preferenciák, határok kifejezésére a partnerrel szemben.'}
 };
@@ -334,10 +334,10 @@ const INTERP = {
     verylow:`Nagyon alacsony szexuális tudatosság. A szexuális élményeidhez való introspektív hozzáférés hiányzik. Ez gyakori alexitímia (TAS-20) és avoidant kötődés esetén.`
   },
   SM:{
-    high:`<strong>Magas Sexual Monitoring — aktív spectator mode.</strong> A szex közben (és előtte) folyamatos önmegfigyelés zajlik: "hogyan látszom?", "elég jó vagyok?", "értékel?". Ez a klinikai <em>spectator role</em> pontos képe. Masters & Johnson szerint ez az egyik legerősebb pszichogén erekciós zavar és PE tényező. A cél nem "több kontroll" — hanem a monitorozó rendszer <em>kikapcsolása</em> (mindfulness, Sensate Focus).`,
+    high:`<strong>Magas Sexual Monitoring — gyakori aggódás a megítélés miatt.</strong> A szex előtt és közben gyakran előfordulhat önmegfigyelés: "hogyan látszom?", "elég jó vagyok?", "értékel?". Ez rokon a szexuálterápiában „spectatoring”-nak nevezett jelenséggel, de az SAQ monitorozás-pontszáma nem azonos annak mérésével, és nem diagnózis. A cél nem "több kontroll" — hanem a monitorozó rendszer <em>kikapcsolása</em> (mindfulness, Sensate Focus).`,
     mid:`Közepes szintű monitorozás. Bizonyos helyzetekben (új partner, teljesítmény-nyomás alatt) aktiválódik.`,
     low:`Alacsony monitorozás. Szex közben jelen tudsz maradni, nem "kívülről nézed" magad. Ez kedvező profil.`,
-    verylow:`Nagyon alacsony monitorozás. A jelenlét szex közben erős — kevés belső "külső szem". Optimális állapot.`
+    verylow:`Nagyon alacsony monitorozás. A jelenlét szex közben erős — kevés belső "külső szem". Ez a jelenlét szempontjából kedvező lehet, de nem „optimális állapot”: alacsony pont mögött közöny is állhat.`
   },
   SA:{
     high:`Éberen figyeled, hogyan látnak mások szexuálisan. Ez lehet egészséges kompetencia-érzés vagy szorongás-alapú monitorozás (átfed az SM-mel). Ha SM is magas → szorongásos átfedés; ha SM alacsony → egészséges kompetencia.`,
@@ -355,7 +355,7 @@ const INTERP = {
 function getCrossLinks(scores){
   const links=[];
   if(scores.SM>=32){
-    links.push({label:'Magas Monitoring → IIEF-15 EF-domén megnézése',text:`Aktív spectator mode klinikailag korrelál pszichogén erekciós zavarral. Ha nem töltötted még ki az IIEF-15-öt, most érdemes.`});
+    links.push({label:'Magas Monitoring → IIEF-15 EF-domén megnézése',text:`A szex közbeni önmegfigyelés kapcsolatba hozható a szexuális működési nehézségekkel, de ez az SAQ pontszámból nem következik. Ha működési nehézséget is észlelsz, az IIEF-15 kitöltése hozzájárulhat a képhez, és orvossal is érdemes beszélni.`});
     links.push({label:'SIS/SES: érdemes a SIS1-et is megnézni',text:`A Sexual Monitoring és a SIS1 (Sexual Inhibition — teljesítmény-fenyegetés) rokon jelenséget mérnek különböző szögből. Ha kitöltötted a SIS/SES-t, nézd meg, nálad is magasabb-e a SIS1.`});
   }
   if(scores.AS<=18 && scores.SM>=27){

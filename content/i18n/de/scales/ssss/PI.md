@@ -37,7 +37,9 @@ Was bei dir das jetzige Bild zusammengesetzt hat, verraten diese sieben Adjektiv
 
 [modell] Einer ist das frühe sexuelle Lernen: welche Botschaften du darüber bekommen hast, wie ein Mann oder eine Frau zu sein hat, was er oder sie erbitten darf, wer die Initiative ergreift. Ein anderer ist die Erfahrung: Die eine oder andere vertrauensvolle, gelungene oder misslungene Beziehung kann das Bild umschreiben. Ein dritter ist das Temperament: Selbstsicherheit und Unverblümtheit kommen zum Teil aus der allgemeinen Persönlichkeit.
 
-[kutatás] Nach den Autoren der Originalarbeit geht das sexuelle Schema von Männern auf frühere sexuelle Erfahrung zurück. Nach der Zusammenfassung von Astle und Kollegen, die 236 Artikel durchsieht, wurde das sexuelle Selbstbild typischerweise an cisgeschlechtlichen, heterosexuellen, weißen, amerikanischen Stichproben untersucht.
+[modell] Die Hypothese der Originalautoren, die ihre Daten stützten, lautet, dass das sexuelle Schema von Männern aus früherer sexueller Erfahrung stammt, sich in der aktuellen Erfahrung zeigt und künftiges Verhalten lenkt. Das ist eine theoretische Aussage, keine Tatsache über dein Leben.
+
+[kutatás] Nach der Zusammenfassung von Astle und Kollegen, die 236 Artikel durchsieht, wurde das sexuelle Selbstbild typischerweise an cisgeschlechtlichen, heterosexuellen, weißen, amerikanischen Stichproben untersucht.
 
 [magyarázat] Das bedeutet, dass die Deutung der Skala in einer anderen Kultur, bei einer anderen Geschlechtsidentität oder einer abweichenden sexuellen Orientierung unsicherer ist. Der Wert heißt also nicht, dass sich dein Bild genau so, aus dieser Quelle entwickelt hat.
 
@@ -108,7 +110,7 @@ Keiner der Bereiche ist von vornherein besser; es kommt darauf an, was dir und d
 
 ## Fallbeispiele
 
-Gergő, Ilona und Dezső sind erfundene Figuren, keine realen Personen; sie zeigen drei verschiedene Arten, die Skala zu verwenden.
+Gergő, Imre, Dezső und Máté sind erfundene Figuren, keine realen Personen; da die Subskala aus der Männerversion stammt, sind alle Männer, die Beispiele zeigen aber nicht nur heterosexuelle, leistungszentrierte Situationen.
 
 ### Gergő, 29 Jahre, Informatiker
 
@@ -126,19 +128,19 @@ Was ist beachtenswert? Die Initiative zu teilen heißt nicht, die Führung zu ve
 
 [kérdés] In welchem Moment würde es dir guttun, wenn der andere die Initiative übernähme?
 
-### Ilona, 41 Jahre, Lehrerin
+### Imre, 41 Jahre, Lehrer
 
-Ilona hat sich in sexuellen Situationen nie stark gefühlt, und sie möchte es auch so. In ihrer Beziehung wird gemeinsam entschieden, aber manchmal hat sie das Gefühl, mehr bitten zu müssen.
+Imre hat sich in sexuellen Situationen nie stark gefühlt, und er möchte es auch so. In seiner Beziehung wird gemeinsam entschieden, aber manchmal hat er das Gefühl, mehr einfordern zu sollen.
 
-[példa] Bei Ilona ist der schwache Wert kein Mangel, sondern ein Stil.
+[példa] Bei Imre ist der schwache Wert kein Mangel, sondern ein Stil.
 
-> „Ich will nicht lenken, aber ich will auch nicht verschwinden.“
-> „Worum würdest du morgen bitten?“
+> „Ich will nicht bestimmen, aber ich will auch nicht verschwinden.“
+> „Was würdest du dir für morgen wünschen?“
 > „Dass wir einander zuhören, bevor wir entscheiden.“
 
-Ilona sagt das einmal und ist erleichtert.
+Imre sagt das einmal und ist erleichtert.
 
-Beachte: Bestimmtheit kann auch leise sein, sie muss keine Führung sein.
+Durchsetzungsfähigkeit kann auch leise sein; sie muss keine Führung sein.
 
 [kérdés] Wann hast du zuletzt laut um das gebeten, wonach du dich wirklich gesehnt hast?
 
@@ -158,7 +160,20 @@ Was ist beachtenswert? Stärke ist nicht dasselbe wie Unverändertsein.
 
 [kérdés] Welcher Teil von dir bliebe auch dann, wenn sich dein Körper oder deine Lage verändern müsste?
 
-**Gemeinsamer Faden.** Die sieben Adjektive sind bei Gergő eine Schutzmauer, bei Ilona eine bewusste Entscheidung und bei Dezső ein Halt in der Unsicherheit.
+### Máté, 34 Jahre, Koch
+
+Máté ist ein Mann, und sein Partner ist auch ein Mann. Er ergreift selten die Initiative und empfindet das nicht als Problem; seine Freunde sagen jedoch, er „sollte sich äußern“. In ihrer Beziehung gibt es keinen festgelegten Anführer, und Máté mag das so.
+
+[példa] Bei Máté ist ein niedriger Wert keine „fehlende Männlichkeit“, sondern die eigene Funktionsweise der Beziehung. Die Adjektive der Skala wurden nicht für deine Beziehung gemacht.
+
+> „Bei uns führt niemand, und das ist gut für mich.“
+> „Dann gibt es nichts zu verbessern, nur zu benennen.“
+
+Im nächsten Gespräch bestätigt Máté mit seinem Partner, dass es beiden so passt.
+
+[kérdés] Welche Erwartung, wie „stark“ du sein solltest, hast du von anderen übernommen?
+
+**Gemeinsamer Faden.** Die sieben Adjektive sind bei Gergő eine Schutzmauer, bei Imre eine bewusste Entscheidung, bei Máté die Erkenntnis, dass die Skala nicht die Sprache jeder Beziehung ist, und bei Dezső ein Halt in der Unsicherheit.
 
 ## Beispiele für das Gespräch
 

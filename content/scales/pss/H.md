@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] Csütörtök délután egyszerre három dolog történik: a munkahelyi rendszerben újabb hibajegy jelenik meg, az iskolából üzenet jön egy hétvégi programról, és a villanyszámla másfélszer akkora, mint vártad. Egyik sem katasztrófa. Mégis az jár a fejedben, hogy kicsúszott a kezedből az irányítás, és bármit csinálsz, jön a következő.
 
-[modell] Az észlelt stressz kérdőív tehetetlenség-alskálája erre az érzésre kérdez rá, hat állításon át: a váratlan események felzaklatnak, a fontos dolgok nem irányíthatók, az ember ideges, nem bír a teendőivel, rajta kívül álló okok miatt dühös, és a nehézségek egyre csak gyűlnek. Minden állítást 0-tól 4-ig pontozol az elmúlt hónapra, az összeg 0 és 24 között lehet. Magasabb szám erősebb tehetetlenség-érzést jelent. Időablaka egy hónap, ezért inkább pillanatnyi állapotot mutat, mint jellemvonást.
+[modell] Az észlelt stressz kérdőív tehetetlenség-alskálája erre az érzésre kérdez rá, hat állításon át: a váratlan események felzaklatnak, a fontos dolgok nem irányíthatók, idegesnek és stresszesnek érzed magad, úgy érzed, nem bírsz megbirkózni mindennel, amit el kellett végezned, rajtad kívül álló okok miatt dühös vagy, és a nehézségek egyre csak gyűlnek. Minden állítást 0-tól 4-ig pontozol az elmúlt hónapra, az összeg 0 és 24 között lehet. Magasabb szám erősebb tehetetlenség-érzést jelent. Időablaka egy hónap, ezért inkább pillanatnyi állapotot mutat, mint jellemvonást.
 
 [kérdés] Mikor gondoltad utoljára azt, hogy ez már nem rajtad múlik, és mi volt akkor a legkevésbé irányítható elem?
 
@@ -22,15 +22,17 @@ updated: 2026-12-15
 
 Az eredeti Perceived Stress Scale (Cohen és mtsai, 1983) nem az események számát vizsgálta, hanem azt, mennyire élted meg a saját életedet terhesnek, kiszámíthatatlannak és túl soknak. A tízes változat tételei két csoportra bomlanak. A tehetetlenség-alskála hat negatívan megfogalmazott állítása a felületen az 1., 2., 3., 6., 9. és 10. kérdés; egyiket sem kell megfordítani. A másik csoport (a megküzdési bizalom) külön fejezetben szerepel.
 
-[kutatás] Hogy a tízes változat két részre válik, azt széles körű kutatás támasztja alá. Hetvenhat minta egyesített elemzésében a két, egymással összefüggő faktor írta le legjobban a tételeket, és ez életkortól, valamint klinikai státusztól függetlenül azonosan mérhetőnek bizonyult (Koğar és Koğar, 2024). A német változatnál a járóbetegek és az egészségesek is két alskálát adtak (Schneider és mtsai, 2020); egy országos mintán a szerzők kifejezetten azt ajánlották, hogy az alskálákat ne csak az összegben nézzék (Bastianon és mtsai, 2020).
+[kutatás] Hogy a tízes változat két részre válik, azt széles körű kutatás támasztja alá. Az 57 vizsgálatból származó 76 minta egyesített elemzésében a két, egymással összefüggő faktor írta le legjobban a tételeket, és a mérés szerkezete az életkor és a klinikai státusz szerint is egyezett (Koğar és Koğar, 2024). A német változatnál a járóbetegek és az egészségesek is két alskálát adtak (Schneider és mtsai, 2020); egy németországi, országosan reprezentatív mintán (N = 2527; német és bevándorló hátterű lakosok) a szerzők azt javasolták, hogy a jövőbeli kutatások az alskálákat külön is elemezzék, ne csak az összpontot használják (Bastianon és mtsai, 2020).
 
-A helyi magyar változatot nem validáltuk. Hamvai és mtsai (2021) magyar mintán vizsgálták a járványspecifikus PSS-PAN-t, de az más eszköz, és ott egyetlen faktor jött ki; ez nem igazolja a mi fordításunkat. Az alskála hat tételből áll, ezért egy válasz is sokat mozdít az összegen.
+A helyi magyar változatot nem validáltuk. Hamvai és mtsai (2021) magyar mintán (n = 1164) vizsgálták a járványspecifikus PSS-PAN-t, de az más eszköz, és ott egyetlen faktor jött ki; ez nem igazolja a mi fordításunkat. Az alskála hat tételből áll, ezért egy válasz is sokat mozdít az összegen.
+
+[magyarázat] A tehetetlenség-érzést érdemes a megküzdési bizalom hiányával (a másik alskálával, pss.E) együtt olvasni. Ha a tehetetlenség-pontod magas, de a megküzdési bizalom hiányáé alacsony, az azt jelezheti, hogy a helyzetet szinte kezelhetetlennek érzed, mégis bízol magadban: ilyenkor a külső teher csökkentése segíthet. Ha mindkettő magas, a teher mellett a saját erődbe vetett bizalom is megingott. Ha csak a bizalomhiány magas, az inkább a magabiztosságról és a tapasztalatról szól, mint a mostani terhelésről. Ezek olvasási javaslatok, nem validált típusok.
 
 Nem látszik belőle a valódi teher nagysága, és az sem, hogy a tehetetlenséged helyzetből fakad (például hosszas betegápolásból, anyagi szorításból), vagy inkább a rossz hangulat festi sötétre. Depressziót és szorongást nem mér, megnevezést nem ad.
 
 ## Hogyan működik {d}
 
-A kör ritkán kezdődik nagy eseménnyel. Gyakran apró dolgok összeadódnak, és a figyelmed arra áll rá, hogy mi nem megy. Az értékelés: „ezt nem tudom kézben tartani”. Ezt követi az érzés (idegesség, düh, nyomás a mellkasban), majd a viselkedés: sietsz, halogatsz, vagy mindenre igent mondasz, hogy legalább valamit csinálj. A kapkodás újabb csúszást szül, a csúszás a következő bizonyítékot.
+[modell] A kör ritkán kezdődik nagy eseménnyel. Gyakran apró dolgok összeadódnak, és a figyelmed arra áll rá, hogy mi nem megy. Az értékelés: „ezt nem tudom kézben tartani”. Ezt követi az érzés (idegesség, düh, nyomás a mellkasban), majd a viselkedés: sietsz, halogatsz, vagy mindenre igent mondasz, hogy legalább valamit csinálj. A kapkodás újabb csúszást szül, a csúszás a következő bizonyítékot.
 
 [kutatás] Az állatkísérletes tanulmány összefoglalója szerint a tartós, kontrollálhatatlan megterhelésre a passzivitás az alapértelmezett reakció, nem tanult; a kontroll észlelése a prefrontális területek révén fékezheti ezt a passzivitást (Maier és Seligman, 2016).
 
@@ -67,7 +69,7 @@ Leginkább hirtelen változások, többfelől jövő követelések és mások k�
 
 ## Életterületek
 
-**Párkapcsolat.** Ingerlékenységként vagy csendként bukkanhat fel, és a társad könnyen magára veszi. **Munka.** Ott nő a leginkább, ahol sűrűn cserélődnek a prioritások, és te nem szólhatsz bele. **Család.** Kisgyerekes években a kiszámíthatatlanság természetes velejáró, így a pontszám a körülményeket is mutatja.
+**Párkapcsolat.** Ingerlékenységként vagy csendként bukkanhat fel, és a társad könnyen magára veszi. **Munka.** Ott nő a leginkább, ahol sűrűn cserélődnek a prioritások, és te nem szólhatsz bele. **Család.** Kisgyerekes években a kiszámíthatatlanság természetes velejáró, így a pontszám a körülményeket is mutatja. **Egészség.** A tartós tehetetlenség-érzés az alvásban, az étkezésben és a feszültségben is megmutatkozhat; ha ilyen testi jelek tartósan megjelennek, orvos is segíthet. **Barátság.** Aki tehetetlennek érzi magát, gyakran elhalasztja a találkozókat, hogy ne legyen még egy kötelezettsége; a barát ezt könnyen elutasításnak érti, ezért érdemes kimondani, mi történik.
 
 ## Erősségek és vakfoltok
 
@@ -135,7 +137,7 @@ A gyakorlatok aprók. Ha valamelyik inkább fokozza a nyomást, semmint oldaná,
 
 ### 1. Kéz és nem kéz
 
-*Mire jó:* látod, mi tartozik rád és mi nem. *Mennyi:* hetente tíz perc. Egy lapon két oszlop: az egyikbe az kerül, amin tudsz változtatni, a másikba az, amin nem. *Vigyázz:* a második oszlop miatt ne magadat hibáztasd.
+*Mire jó:* látod, mi tartozik rád és mi nem. *Mennyi:* hetente tíz perc. Egy lapon két oszlop: az egyikbe az kerül, amin tudsz változtatni, a másikba az, amin nem. Példa kitöltve: „Amin tudok változtatni: a reggeli első órám, hogy mikor nézem a leveleket, egy kérés a főnökömtől. Amin nem: hogy a prioritások cserélődnek, hogy a kollégám beteg.” *Vigyázz:* a második oszlop miatt ne magadat hibáztasd.
 
 ### 2. Egy lépés
 
@@ -155,6 +157,6 @@ Egy-két hétnyi hajtás még elfér az életben. Ha azonban romlik az alvásod 
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Az eredeti skála Cohen és mtsai (1983) munkája. A PSS-10 tehetetlenség-felének felépítését Koğar és Koğar (2024), Schneider és mtsai (2020) és Bastianon és mtsai (2020) elemezte. Az áttekintések szerint a PSS-10 mutatói jobbak a tizennégy tételes változaténál, ám a vizsgálatok többsége egyetemistákat és dolgozókat vont be (Lee, 2012), a fordítások megbízhatósága pedig nyelvtől és mintától függően ingadozik (Milo és mtsai, 2025). A tanult tehetetlenség elméleti hátterét Abramson és mtsai (1978) és Maier és Seligman (2016) adja, a gondolkodási teljesítménnyel való kapcsolatot Korten és mtsai (2017) vizsgálták.
+[kutatás] Az eredeti skála Cohen és mtsai (1983) munkája. A PSS-10 tehetetlenség-felének felépítését Koğar és Koğar (2024), Schneider és mtsai (2020) és Bastianon és mtsai (2020) elemezte. Lee (2012) 19 közleményt áttekintő munkája szerint a PSS-10 pszichometriai mutatói általában jobbak a tizennégy tételes változaténál, ám a vizsgálatok többségét főleg egyetemisták vagy dolgozók körében végezték, a fordítások megbízhatósága pedig nyelvtől és mintától függően ingadozik (Milo és mtsai, 2025). A tanult tehetetlenség elméleti hátterét Abramson és mtsai (1978) és Maier és Seligman (2016) adja, a gondolkodási teljesítménnyel való kapcsolatot Korten és mtsai (2017) vizsgálták.
 
 Még nincs magyar normaadat, nincs validálva a fordításunk, és szakember sem olvasta át. A sávok helyi megállapodások, nem validált sávok. A pontszám nem diagnózis, és a jövőbeli viselkedésedre sem jósol.

@@ -35,7 +35,7 @@ Der Wert ist keine Vorhersage, und über deinen Stimmungszustand sagt er wenig. 
 
 Es lässt sich nicht wissen, woher deine Zuversicht oder ihr Fehlen kommt. Ich skizziere vier Pfade, sie können sich mischen, und vielleicht ist keiner deiner.
 
-[magyarázat] Ein Weg ist die verlässliche Erfahrung: Wenn auf schwere Zeiten ein guter Ausgang folgte, ist der Glaube an die Zukunft besser begründet. Ein anderer ist das Muster der Umgebung: die Rede zuversichtlicher Eltern, Lehrer, Gemeinschaften. Der dritte ist das Temperament: Manche sind von der Anlage her heiterer. Der vierte ist die Bewältigungserfahrung: Wenn du einmal aus einer schweren Lage herausgekommen bist, ist das bei der nächsten ein Bezugspunkt.
+[modell] Ein Weg ist die verlässliche Erfahrung: Wenn auf schwere Zeiten ein guter Ausgang folgte, ist der Glaube an die Zukunft besser begründet. Ein anderer ist das Muster der Umgebung: die Rede zuversichtlicher Eltern, Lehrer, Gemeinschaften. Der dritte ist das Temperament: Manche sind von der Anlage her heiterer. Der vierte ist die Bewältigungserfahrung: Wenn du einmal aus einer schweren Lage herausgekommen bist, ist das bei der nächsten ein Bezugspunkt.
 
 [magyarázat] Auch bei niedriger Hoffnung sind mehrere Wege möglich: wiederholte Enttäuschungen, ein unberechenbares Umfeld, anhaltende Belastung, gedrückte Stimmung. Das sind keine Misserfolge, sondern nachvollziehbare Folgen, und sie können sich ändern.
 

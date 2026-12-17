@@ -7304,6 +7304,17 @@
         "basis": "Crossref-rekord",
         "result": "alátámasztott"
       }
+    },
+    "snyder1991": {
+      "label": "Snyder és mtsai · The will and the ways: development and validation of an individual-differences measure of hope",
+      "type": "Mérőeszköz-fejlesztés és validálás (remény: akaraterő és utak)",
+      "ref": "2037968",
+      "year": 1991,
+      "claimCheck": {
+        "on": "2026-12-16",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     }
   }
 }

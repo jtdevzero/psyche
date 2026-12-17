@@ -19,13 +19,15 @@ Das Ergebnis zeigt nicht, ob du Menschen magst: Auch ein introvertierter Mensch 
 
 Die Extraversionsdomäne ist Teil des 60 Items umfassenden, IPIP-basierten Big-Five-Fragebogens. Sie untersucht sechs Facetten, mit je zwei Items pro Facette: Herzlichkeit gegenüber neuen Bekanntschaften, Geselligkeit, Durchsetzungsfähigkeit, Aktivitätsniveau, Erlebnissuche und Frohsinn. Du antwortest auf einer Skala von 1 bis 5, die Gesamtsumme der Domäne liegt zwischen 12 und 60.
 
-Wichtig: Das ist nicht der offizielle NEO-Itemsatz. Die ungarischen Übersetzungen wurden nicht geprüft, und die Grenzen 22–30–42–50 ergeben sich nur aus dem Umfang der Skala und zeigen nicht deine Position im Vergleich zur Bevölkerung.
+Zu jeder der sechs Facetten gehören zwei Items: Eines fragt nach der Stärke der Eigenschaft, das andere nach ihrem Fehlen, deshalb sind 6 der 12 Items umgekehrt gepolt (zum Beispiel „Ich halte Abstand zu anderen“, „Ich meide Menschenmengen“, „Ich lasse mich von anderen lenken“). Die Oberfläche übernimmt das automatisch; kreuze immer an, wie sehr der Satz auf dich zutrifft. Der Wert ist die Summe der 12 (bereits umgekehrten) Itemwerte.
+
+Wichtig: Das ist nicht der offizielle NEO-Itemsatz. Die ungarischen Übersetzungen wurden nicht geprüft, und die oberen Grenzen 22–30–42–50 ergeben sich nur aus dem Umfang der Skala und zeigen nicht deine Position im Vergleich zur Bevölkerung.
 
 Die Skala misst weder soziale Fertigkeiten noch Beliebtheit oder soziale Angst, und sie zeigt nicht, ob du glücklich bist. Eine vorübergehende Lebenslage, zum Beispiel eine neue Arbeit, eine Krankheit oder ein Umzug, kann die Selbstauskunft verändern. Es kommt auch vor, dass sich jemand wegen seiner Rolle (Vertrieb, Unterricht) extravertierter verhält, als er sich fühlt.
 
 ## Wie es funktioniert {d}
 
-Eine häufige Erklärung der Extraversion ist, dass einzelne Menschen unterschiedlich auf Belohnungen und Reize reagieren. Ein extravertierter Mensch erlebt Begeisterung schneller und stärker, wenn er neue Menschen trifft oder handelt, sodass das Aufsuchen sozialer Situationen sich selbst verstärkt. Ein introvertierter Mensch ist schneller gesättigt und sucht deshalb seltener und kürzer starke Reize.
+[modell] Eine häufige Erklärung der Extraversion ist, dass einzelne Menschen unterschiedlich auf Belohnungen und Reize reagieren. Ein extravertierter Mensch erlebt Begeisterung schneller und stärker, wenn er neue Menschen trifft oder handelt, sodass das Aufsuchen sozialer Situationen sich selbst verstärkt. Ein introvertierter Mensch ist schneller gesättigt und sucht deshalb seltener und kürzer starke Reize.
 
 Das ist kein Unterschied der Fähigkeit, sondern der Abstimmung. Auch ein introvertierter Mensch kann einen Vortrag halten, und auch ein extravertierter kann allein arbeiten, aber der Preis ist ein anderer: Der eine braucht nach Gesellschaft Erholung, der andere nach dem Alleinsein.
 
@@ -129,15 +131,21 @@ Die Extraversion wird in sozialen und reizreichen Situationen aktiviert: Party, 
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die Bereiche der Gesamtsumme von 12–60 (unter 30, 31–42, über 43) sind interne Festlegungen, hinter denen keine Norm steht.
+Die fünf Bereiche der Gesamtsumme von 12–60 (12–22, 23–30, 31–42, 43–50, 51–60) sind interne Festlegungen, hinter denen keine Norm steht.
 
-**Niedrig (unter 30).** Die introvertierte Seite. Längere soziale Situationen ermüden, Ruhe und ein kleinerer Kreis laden auf.
+**Sehr niedrig (12–22).** Der unterste Teil der Skala. Längere soziale Situationen ermüden schnell, Ruhe und der engste Kreis laden auf.
+
+**Niedrig (23–30).** Die introvertierte Seite. Längere soziale Situationen ermüden, Ruhe und ein kleinerer Kreis laden auf.
 
 **Mittel (31–42).** Ein ausgewogenes, „ambivertiertes“ Profil. Mal lädt dich Gesellschaft auf, mal das Alleinsein, je nach Situation.
 
-**Hoch (über 43).** Die extravertierte Seite. Gesellschaft, Aktivität und Reize geben dir Energie, und die Suche nach Kontakt ist natürlich.
+**Hoch (43–50).** Die extravertierte Seite. Gesellschaft, Aktivität und Reize geben dir Energie, und die Suche nach Kontakt ist natürlich.
 
-Die Bereiche bewerten nicht, und die meisten Menschen liegen im mittleren Bereich, aber der Fragebogenbereich belegt das nicht.
+**Sehr hoch (51–60).** Der oberste Teil der Skala. Das Fehlen von sozialem Erleben und Tempo fällt schnell auf, das Alleinsein kann schwerfallen.
+
+Eine Facette besteht aus zwei Items, ihr Wert liegt also zwischen 2 und 10. Er zeigt nur eine Richtung: 5–6 Punkte können auch geteilte Antworten auf die beiden Items bedeuten (zum Beispiel bist du gern in Gesellschaft, suchst sie aber nicht), 2–3 oder 9–10 Punkte, dass beide Items in dieselbe Richtung weisen. Kein Facettenwert bewertet dich, und aus zwei Items lässt sich kein verlässliches Profil bilden.
+
+Die Bereiche bewerten nicht. Ob die meisten Menschen im mittleren Bereich liegen, belegt der Fragebogenbereich nicht.
 
 ## Die sechs Facetten der Extraversion
 

@@ -16,13 +16,13 @@ updated: 2026-12-15
 
 [modell] Chapman felosztásában a szolgálat a szeretet gyakorlati kifejezése: a másik megkönnyíti a napodat, elvégez helyetted valamit, vagy segít egy teherben. A helyi kérdőívben a pontszám azt mutatja, hányszor húztad előre a harminc pár közül a segítségről, megkönnyítésről szóló állítást (0–12).
 
-[magyarázat] Chapman rendszerét sokan ismerik, a tudományos háttere viszont vékony, ez a kérdőív pedig saját, ellenőrizetlen fordítás. Ha nálad magas lett a szám, abból nem az következik, hogy követelned kell a házimunkát; csak azt látszik, hogy számodra a tettek beszélnek.
+[magyarázat] Chapman rendszerét sokan ismerik, a tudományos háttere viszont vékony, ez a kérdőív pedig helyi szerkesztésű, nem validált tételsor (a felület is terápiás önreflexiós keretnek nevezi, nem mérőeszköznek). Chapman 1992-es könyvét nem ellenőriztük forrásként. Ha nálad magas lett a szám, abból nem az következik, hogy követelned kell a házimunkát; csak azt látszik, hogy számodra a tettek beszélnek.
 
 [kérdés] Mit tett utoljára valaki helyetted úgy, hogy ettől tényleg törődést éreztél?
 
 ## Mit mér a skála, és mit nem {d}
 
-A kérdőív harminc pár közül kér egy-egy választást. A szolgálat tizenkét állításban szerepel: a feladat átvétele, a heti terhek csökkentése, segítség egy konkrét teendőben, a házimunka elvégzése, a szívesség és az a gondolat, hogy a tettek hangosabbak a szavaknál. Az eredmény 0 és 12 közötti szám; az öt nyelv összege 30.
+A kérdőív harminc pár közül kér egy-egy választást. A szolgálat tizenkét állításban szerepel: a feladat átvétele, a heti terhek csökkentése, segítség egy konkrét teendőben, a házimunka elvégzése, a szívesség és az a gondolat, hogy a tettek hangosabbak a szavaknál. Az eredmény 0 és 12 közötti szám; az öt nyelv összege mindig 30, mert minden párból pontosan egyet választasz. Ez ipszatív (önmagadhoz viszonyított) pontozás: ha az egyik nyelv pontja nő, valamelyik másiké szükségszerűen csökken. A szolgálat magas pontja ezért azt mondja, hogy a másik négyhez képest gyakrabban húztad előre, nem azt, hogy abszolút értelemben sok segítségre van szükséged.
 
 A skála azt méri, mennyire vonzanak téged a tettek mint szeretetjelek. Azt nem méri, ki végzi el a háztartási munka valóságos részét otthon, és azt sem, igazságos-e az elosztás. Az önbeszámoló nem helyettesít egy őszinte beszélgetést a feladatokról.
 
@@ -30,9 +30,9 @@ A három sáv a felület kitalációja, normaadat nincs mögötte. A kényszerv�
 
 ## Hogyan működik {d}
 
-A modell szerint a szolgálat nyelvén a törődés látható: valaki vállalja a teher egy részét, és ez az időt, a fáradságot és a figyelmet is kifejezi. Ha ez elmarad, a „csak a szavak” üresnek hat, ha pedig a segítség megérkezik, a kapcsolat biztonságosabbnak tűnhet.
+[modell] A modell szerint a szolgálat nyelvén a törődés látható: valaki vállalja a teher egy részét, és ez az időt, a fáradságot és a figyelmet is kifejezi. Ha ez elmarad, a „csak a szavak” üresnek hat, ha pedig a segítség megérkezik, a kapcsolat biztonságosabbnak tűnhet.
 
-[kutatás] Mostova és munkatársai 2022-ben 100 heteroszexuális párt vizsgáltak. A párok kitöltötték, hogyan szeretnék kapni és kifejezni a szeretetet az öt nyelven. Azok voltak elégedettebbek a kapcsolatukkal és szexuálisan is, akik úgy fejezték ki az érzelmeiket, ahogy a társuk szerette volna. Az empátia szerepére csak a férfiaknál találtak némi támogatást.
+[kutatás] Mostova és munkatársai 2022-ben 100 heteroszexuális párt vizsgáltak. A párok kitöltötték, hogyan szeretnék kapni és kifejezni a szeretetet az öt nyelven. Azok voltak elégedettebbek a kapcsolatukkal és szexuálisan is, akik úgy fejezték ki az érzelmeiket, ahogy a társuk szerette volna. Az empátia szerepére vonatkozó feltevés a férfi résztvevőknél kapott némi támogatást, a nőknél nem.
 
 [magyarázat] Ez nem azt jelenti, hogy a szolgálat vagy bármelyik nyelv különleges, hanem azt, hogy a ráhangolódás hasznos lehet. A mintában csak heteroszexuális párok szerepeltek, és a vizsgálat keresztmetszeti, ezért ok-okozatot nem mutat.
 
@@ -40,15 +40,19 @@ A modell szerint a szolgálat nyelvén a törődés látható: valaki vállalja 
 
 [magyarázat] Vagyis nem biztos, hogy a szolgálat fontosabb annak, akinek a skála ezt mutatja. Hasznosabb lehet a kapcsolatban a segítség teljes képét nézni.
 
-[kutatás] Gillespie és munkatársai 2019-ben 10 236 online válasz alapján azt találták, hogy a házimunka és a közös kiadások méltányosságának megítélése összefügg a kapcsolati elégedettséggel és a szexuális gyakorisággal. A saját magunk számára igazságtalannak ítélt helyzet erősebben jósolta a kapcsolati minőséget, mint a társra nézve igazságtalannak ítélt, és a közös kiadások méltányossága erősebb előrejelző volt, mint a házimunkáé.
+[kutatás] Gillespie és munkatársai 2019-ben 10 236, egy hírportálon gyűjtött online válasz alapján, eltérő nemű párok körében vizsgálták, hogyan függ össze a házimunka és a közös kiadások méltányosságának megítélése a kapcsolati elégedettséggel és a szexuális gyakorisággal. A saját magunk számára igazságtalannak ítélt helyzet erősebben jósolta a kapcsolati minőséget, mint a társra nézve igazságtalannak ítélt, és a közös kiadások méltányossága erősebb előrejelző volt, mint a házimunkáé. A szerzők szerint a férfiak és a nők megítélése között is volt némi eltérés a kimenetekben; ennek részleteit nem ismertetjük.
 
 [magyarázat] A minta önkéntes volt, és a kapcsolatot más tényezők is alakítják. Annyit mégis jelez, hogy a segítség nem csak „kedves gesztus”: az is számít, igazságosnak éled-e meg az elosztást.
+
+[kutatás] Coy és Rodriguez (2023) 84 párt vizsgált, mindkét fél adatait együtt elemezve: az emberek jellemzően torzan ismerik a társuk szeretetmód-preferenciáit, és ez a torzítás hatott arra, hogyan fejezték ki az érzelmeiket; aki pontosabban értette a társa preferenciáit, elégedettebb volt a kapcsolatával.
+
+[magyarázat] Vagyis a kimondott igény többet segíthet, mint a találgatás: nem az számít, hogy neked a szolgálat-e a fő nyelved, hanem hogy a társad tudja-e, mi esik jól.
 
 ## Honnan alakulhat ki {d}
 
 Miért a tettek hatnak rád, azt ez a lap nem tudja megmondani, és kutatást sem találtam arról, hogyan formálódnak a szeretetnyelvek. Ami következik, találgatás.
 
-[modell] Lehet, hogy olyan otthonban nőttél fel, ahol a szeretet főleg tettekben látszott: ahol a szülő a reggelit, a lefekvést, a ruhák rendben tartását jelentette. Lehet, hogy ott, ahol a szavak ritkák voltak, a segítség volt az egyetlen biztos jel. Lehet az is, hogy a mostani terhelésed teszi különösen értékessé, ha valaki átvesz tőled egy feladatot.
+[modell] Lehet, hogy olyan otthonban nőttél fel, ahol a szeretet főleg tettekben látszott: ahol a szülő a reggelit, a lefekvést, a ruhák rendben tartását jelentette. Lehet, hogy ott, ahol a szavak ritkák voltak, a segítség volt az egyetlen biztos jel. Lehet az is, hogy a mostani terhelésed teszi különösen értékessé, ha valaki átvesz tőled egy feladatot. Közrejátszhat az alkatod is: aki érzékenyebb a túlterheltségre, az a segítséget is erősebben érzékeli. Mindez feltevés, a fejezet nem tud kutatást mutatni arra, hogy ez a preferencia hogyan alakul ki.
 
 [magyarázat] Egyik útvonal sem bizonyított, és több is érvényes lehet egyszerre. Nem következik belőle, hogy gyerekkorodban hiány vagy teher volt, csak hogy a tettek jelentést kaptak.
 
@@ -82,7 +86,7 @@ Ezek a mondatok nem hibák. Veszélyessé akkor válnak, ha a segítség hiány�
 
 **Család.** Gyerekkel, beteg vagy idős hozzátartozóval a gondoskodás nagyrészt gyakorlati teendő; az idős szülőnek gyakran éppen a segítség elfogadása esik nehezére.
 
-**Munka.** Egy kolléga, aki átvesz egy feladatot, látható szolidaritást mutat. A túlterhelés és a „nem merek szólni” helyzete is idetartozik.
+**Munka.** Egy kolléga, aki átvesz egy feladatot, látható szolidaritást mutat. A túlterhelés és a „nem merek szólni” helyzete is idetartozik. Otthon is létezik „láthatatlan munka” (köznyelvi fogalom, adat nélkül): például hogy ki jegyzi meg az orvosi időpontot, ki gondol a bevásárlólistára. Ezt a másik gyakran nem látja, ezért érdemes kimondani és a térképen (lásd Gyakorlatok) felírni.
 
 **Barátság.** A költözésnél, betegségnél vállalt segítség tartós bizalmat építhet.
 
@@ -98,9 +102,9 @@ Ezek a mondatok nem hibák. Veszélyessé akkor válnak, ha a segítség hiány�
 
 **Szolgálat és kötelesség.** A szeretetnyelv választott, szabad gesztus. A kötelességből, félelemből végzett munka nem ugyanaz.
 
-**Szolgálat és mártírszerep.** Ha folyamatosan áldozatot hozol, majd számon kéred, a minta mélyebb okokat is rejthet (például áldozatkészség típusú sémát, de ezt ez a kérdőív nem mutatja meg).
+**Szolgálat és mártírszerep.** Ha folyamatosan áldozatot hozol, majd számon kéred, érdemes lehet megnézni, mi áll mögötte: ezt ez a kérdőív nem mutatja meg, de beszélgetésben vagy terápiában feltárható.
 
-**Szolgálat és kontroll.** Ha a „segítség” a döntéseid átvételét, az anyagi függést vagy a megalázást jelenti, az nem szeretetnyelv, hanem bántalmazás is lehet.
+**Szolgálat és kontroll.** Ha a „segítség” a döntéseid átvételét, az anyagi függést vagy a megalázást jelenti, az nem szeretetnyelv, hanem bántalmazás is lehet. Ha félsz a társadtól, ha megfenyeget, kontrollál vagy megaláz, vagy ha nem mered kimondani a saját igényedet, ez nem „kommunikációs nehézség”: fordulj bizalmas szakemberhez vagy áldozatsegítő szolgálathoz (ilyen szolgálat elérhetőségét a helyi önkormányzat vagy a rendőrség is megadja), és közvetlen veszélyben hívd a 112-t.
 
 **Szolgálat és munkamegosztás.** Az, hogy a segítség mit jelent, nem azonos azzal, ki mennyit visz a háztartásból; a kettőt külön érdemes tárgyalni.
 
@@ -120,33 +124,33 @@ Egyik tartomány sem jobb vagy rosszabb, és a szám nem a kapcsolatod minősít
 
 ## Esetek
 
-Réka, Tamás és Ágnes néni nem valós emberek; példák, nem előrejelzések.
+Dávid, Zsófia és Ágnes néni nem valós emberek; példák, nem előrejelzések.
 
-### Réka, 34 éves, két kisgyerek anyja
+### Dávid, 34 éves, két kisgyerek apja
 
-Réka férje szeretettel beszél hozzá, de a háztartás zöme rá marad. Réka kimerült, és már nem tudja, hogy dühös vagy szomorú.
+Dávid felesége szeretettel beszél hozzá, de a háztartás zöme rá marad, mert a felesége hosszabb műszakban dolgozik. Dávid kimerült, és már nem tudja, hogy dühös vagy szomorú.
 
-[példa] Rékánál a szolgálat igénye összefonódik az igazságos elosztással. A kérdés nem csak a hála, hanem a teher.
+[példa] Dávidnál a szolgálat igénye összefonódik az igazságos elosztással. A kérdés nem csak a hála, hanem a teher.
 
 > „Nem a virágot hiányolom. Hanem hogy este te vidd át a gyereket fürdeni.”
 > „Azt hittem, a szavak elég.”
 > „Nekem a tettek számítanak. Heti három este?”
 
-A férj elvállal két estét és a mosogatást, és Réka másnap először mosolyog a reggelinél.
+A felesége két estét elvállal, a harmadikban megegyeznek, hogy a mosogatást Dávid helyett a hétvégén közösen intézik. Dávid még fáradt, de már tudja, mi változott: megkérdezték, és a kérése számított.
 
 [kérdés] Melyik feladat levétele jelentené neked azt, hogy törődnek veled?
 
-### Tamás, 41 éves, informatikus
+### Zsófia, 41 éves, informatikus
 
-Tamás mindig segít a párjának: szerel, elintéz, szállít. Közben érzi, hogy mintha ez természetes lenne, és senki nem látná meg.
+Zsófia mindig segít a párjának: szerel, elintéz, szállít. Közben érzi, hogy mintha ez természetes lenne, és senki nem látná meg.
 
-[példa] Tamásnál a szolgálat adás-oldala sérül: a tette nem találkozik a másik nyelvével.
+[példa] Zsófiánál a szolgálat adás-oldala sérül: a tette nem találkozik a másik nyelvével.
 
 > „Rengeteget csinálok neked.”
 > „Tudom, köszönöm.”
 > „Nem a köszönet a lényeg. Szeretném, ha egyszer te kezdeményeznél.”
 
-Tamás megkéri a párját, hogy ő is kezdeményezzen egy napot egy hónapban.
+Zsófia megkéri a párját, hogy ő is kezdeményezzen egy napot egy hónapban.
 
 [kérdés] Mit szeretnél, hogyan vegyék észre, amit a másikért teszel?
 
@@ -164,7 +168,7 @@ A beszélgetésből heti rutin lesz: a szomszéd a bevásárlást, Ágnes néni 
 
 [kérdés] Nehezebb adnod vagy elfogadnod a segítséget, és mi áll ennek a hátterében?
 
-**Mit mutat a három történet együtt?** Rékánál az igazságos elosztás, Tamásnál a látszó segítség, Ágnes néninél a segítség elfogadása volt a téma. A tettek értéke akkor teljes, ha a kapcsolat a jelentésükről is szól.
+**Mit mutat a három történet együtt?** Dávidnál az igazságos elosztás, Zsófiánál a látszó segítség, Ágnes néninél a segítség elfogadása volt a téma. A tettek értéke akkor teljes, ha a kapcsolat a jelentésükről is szól.
 
 ## Kommunikációs példák
 
@@ -215,6 +219,6 @@ Beszélj szakemberrel, ha a teher miatt tartósan kimerült vagy szomorú vagy, 
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Itt Mostova és munkatársai (2022), Flicker és Sancier-Barbosa (2025), Coy és Rodriguez (2023), valamint Gillespie és munkatársai (2019, az elosztás megítélése) vizsgálatait használtuk; a méretekre és az eredményekre a fenti bekezdések utalnak.
+[kutatás] Itt Mostova és munkatársai (2022), Flicker és Sancier-Barbosa (2025), Coy és Rodriguez (2023), valamint Gillespie és munkatársai (2019, az elosztás megítélése) vizsgálatait használtuk; a méretekre és az eredményekre a fenti bekezdések utalnak. Mindegyik csoportszintű, többnyire eltérő nemű párokra épül, és nem azt mutatja, hogy a te kapcsolatodban mi igaz.
 
-A szolgálat külön szeretetnyelvként való érvényességét nem találtam alátámasztva. A kérdőív kényszerválasztásos, helyi fordítás, nem validált, nem diagnosztizál és nem vizsgálja a kapcsolatod igazságosságát. Egy pontszám egy időszak egyik lenyomata.
+A szolgálat külön szeretetnyelvként való érvényességét nem találtam alátámasztva. A kérdőív kényszerválasztásos, helyi szerkesztésű, nem validált, nem diagnosztizál és nem vizsgálja a kapcsolatod igazságosságát. Egy pontszám egy időszak egyik lenyomata.

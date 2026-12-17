@@ -233,6 +233,18 @@ Kilenc fejezet lektori javítása és bővítése (asrs.partA, ders.total, grit.
 - Új forrás: `snell1991` (Crossref-rekord alapján); az iief.SD-ből kikerült az ellenőrizhetetlen `sexuality`, a ysq.ma-ból a `schema` hivatkozás. Új esetek: Gergely (iief.SD), Dorina (saq.SC), Réka (ssss.OD); új szakasz: bf.C „Külső struktúra nagyon alacsony pontszámnál".
 - Az en/de fordítások szerkezete igazodik a magyarhoz (gépi fordítás, a módosított bekezdések szövege részben elavult lehet).
 
+## 10.68 – Lektori javítások (16. csomag)
+
+- **Fejezetek (9):** bf.E, ess.total, imago.n48, love.D, pss.H, saq.SM, ssss.PI, via.hope, ysq.np. A szakmai lektori jelentés (report16) minden tétele javítva vagy bővítve; ami nem ellenőrizhető, a szövegben megjelölve maradt.
+- **Szószám (audit, részletes + mély szint) és közös szöveg aránya:** bf.E 3364 (8,5%), ess.total 1062 (7,5%), imago.n48 2269 (9,1%), love.D 2050 (7,8%), pss.H 1698 (8,0%), saq.SM 2165 (8,5%), ssss.PI 1988 (9,3%), via.hope 1742 (9,2%), ysq.np 3663 (8,0%).
+- **Ellenőrzött állítások:** a PubMed-absztraktokkal egyeztetve javítva (pl. Johns 1992, Rosenthal & Dolan 2008, Koğar 2024, Bastianon 2020, Hamvai 2021, Murray 2023, Silva 2016, Pilkington 2021). Új forrás: `snyder1991` (PMID 2037968).
+- **Sávhatárok:** a bf.E, saq.SM és via.hope fejezetek sávjai a kódban lévő pontozáshoz igazítva (a pontozás nem változott).
+- **Biztonsági szövegek:** a bántalmazásra, kényszerre és reménytelenségre vonatkozó segítségkérő részek a 116-123 és 112 számmal bővítve; módszer nincs leírva.
+- **Új esetek:** Imre (imago.n48), Dani (saq.SM), Máté (ssss.PI), Nóra (ysq.np). Nemi szempontból kiegyensúlyozott példák a love.D és ssss.PI fejezetekben.
+- **Szövegmódosítás a kérdőívfájlokban (pontozás nélkül):** `content/attitudok.mjs` (saq.SM leírás, sávszövegek), `content/special.mjs` (ysq.np eredet, feltételes megfogalmazás).
+- **Fordítás:** az en/de fájlok szerkezete egyezik (264/264), az új bekezdések gépi fordítással készültek; a helyben módosított magyar mondatok fordítása nem frissült, ezért a kilenc fejezet en/de változata részben elavult.
+- A VERSION nem változott. Generált fájlok újragenerálva (`build-index`, `content-audit`, `content-trend`, `stamp-sw`).
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

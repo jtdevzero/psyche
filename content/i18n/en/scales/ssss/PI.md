@@ -35,9 +35,11 @@ The bands (very weak 0–12, weak 13–20, medium 21–31, strong 32–42) are t
 
 What put together your current picture, these seven adjectives do not reveal. Several strands are conceivable, possibly at the same time.
 
-[modell] One is early sexual learning: what messages you received about what a man or a woman should be like, what they may ask for, who initiates. Another is experience: a trusting, successful or unsuccessful relationship can rewrite the picture. A third is temperament: confidence and outspokenness come partly from general personality.
+[modell] One is early sexual learning: what messages you received about what you should be like, what they may ask for, who initiates. Another is experience: a trusting, successful or unsuccessful relationship can rewrite the picture. A third is temperament: confidence and outspokenness come partly from general personality.
 
-[kutatás] According to the authors of the original paper, men's sexual schema derives from earlier sexual experience. According to Astle and colleagues' summary reviewing 236 articles, sexual self-image has typically been studied on cisgender, heterosexual, white, American samples.
+[modell] The original authors' hypothesis, which their data supported, is that men's sexual schema derives from earlier sexual experience, is manifest in current experience and guides future behaviour. This is a theoretical claim, not a fact about your life.
+
+[kutatás] According to Astle and colleagues' summary reviewing 236 articles, sexual self-image has typically been studied on cisgender, heterosexual, white, American samples.
 
 [magyarázat] This means that interpreting the scale is less certain in another culture, with another gender identity or a different sexual orientation. So the score does not mean that yours developed in exactly this way, from this source.
 
@@ -108,7 +110,7 @@ Neither range is better in advance; what matters is what is good for you and for
 
 ## Cases
 
-Gergő, Ilona and Dezső are made-up characters, not real people; they show three different ways of using the scale.
+Gergő, Imre, Dezső and Máté are made-up characters, not real people; since the subscale comes from the male version, all of them are men, but the examples do not show only heterosexual, performance-centred situations.
 
 ### Gergő, 29, IT specialist
 
@@ -126,19 +128,19 @@ What is worth noticing? Sharing the initiative is not losing the lead.
 
 [kérdés] In which moment would it feel good for you if the other person took over the initiative?
 
-### Ilona, 41, teacher
+### Imre, 41, teacher
 
-Ilona has never felt strong in sexual situations, and she would like it that way. In her relationship decisions are mutual, but sometimes she feels she should ask for more.
+Imre has never felt strong in sexual situations, and he would like it that way. In his relationship decisions are mutual, but sometimes he feels he should ask for more.
 
-[példa] In Ilona's case the weak score is not a deficiency but a style.
+[példa] In Imre's case the weak score is not a deficiency but a style.
 
 > "I don't want to control, but I don't want to disappear either."
 > "What would you ask for tomorrow?"
 > "That we listen to each other before we decide."
 
-Ilona says this once, and feels relieved.
+Imre says this once, and feels relieved.
 
-Notice: assertiveness can be quiet too; it doesn't have to be leadership.
+Assertiveness can be quiet too; it doesn't have to be leadership.
 
 [kérdés] When did you last ask out loud for what you truly longed for?
 
@@ -158,7 +160,20 @@ What is worth noticing? Strength is not the same as staying unchanged.
 
 [kérdés] Which part of you would remain even if your body or your situation had to change?
 
-**Common thread.** The seven adjectives are a protective wall for Gergő, a conscious choice for Ilona, and for Dezső a handhold that holds him in his uncertainty.
+### Máté, 34, cook
+
+Máté is a man, and his partner is a man too. He rarely initiates and does not feel that is a problem; his friends, however, say he "should speak up". There is no designated leader in their relationship, and Máté likes it that way.
+
+[példa] For Máté a low score is not "missing masculinity" but the relationship's own way of working. The adjectives of the scale were not made for your relationship.
+
+> "Nobody leads in our relationship, and that suits me."
+> "Then there is nothing to fix, just to name."
+
+In the next conversation Máté confirms with his partner that this suits them both.
+
+[kérdés] Which expectation of how "strong" you should be have you taken over from others?
+
+**Common thread.** The seven adjectives are a protective wall for Gergő, a conscious choice for Imre, for Máté the fact that the scale is not the language of every relationship, and for Dezső a handhold that holds him in his uncertainty.
 
 ## Communication examples
 

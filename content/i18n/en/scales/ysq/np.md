@@ -17,13 +17,15 @@ The score shows how strongly your thinking tunes in to the negative. It does not
 
 ## What the scale measures and what it does not {d}
 
-The questions feel out whether you expect things to turn out badly, how long you linger on loss and mistakes, and how hard it is for you to be glad about good news. The average of the 1 to 6 answers is the result. Young's schema therapy theory provides the framework; the Hungarian version of the items is a local translation, and I found no Hungarian validity study.
+The 11 items' themes: seeing a good period as temporary, the bad expected after good, the feeling that "you can't be careful enough", financial and decision worries (catastrophising), brooding over small decisions, defensive expectation ("if I don't hope, I won't be disappointed"), focus on the negative side, describing yourself as pessimistic, feedback from others ("they think I'm a worrier") and dampening others' enthusiasm. The result is the average of the answers on the 1–6 scale. Young's schema therapy theory gives the frame; the Hungarian version of the items is a local translation, and I found no domestic validation study.
+
+Besides the average, a supplementary indicator is how many items you rated 5 or 6 (on the result page as "x / 11 items strongly characteristic"). It is not a threshold, not a diagnosis and not validated: it only shows how many statements are closest to you, and can refine the picture beside the average (the same average may come from many medium or few strong answers).
 
 It does not measure whether you are depressed. Diagnosing depression requires a clinical assessment, and refers to a combination of low mood, changes in sleep, disinterest and other symptoms. The score shows only the direction of thinking and attention. It is not the same as worrying, anxiety disorders or a truly difficult life situation, although it can be connected with them. Someone going through a hard period may mark a higher value for realistic reasons as well.
 
 ## How it works {d}
 
-The core of the schema is a filter. Out of your experiences, you notice and store what supports the bad outcome, and you file the good under exception or luck. This filter is fast and automatic, which is why your thoughts seem like "facts".
+[modell] The core of the schema is a filter. Out of your experiences, you notice and store what supports the bad outcome, and you file the good under exception or luck. This filter is fast and automatic, which is why your thoughts seem like "facts".
 
 [példa] Someone hears their boss say: "Overall I'm satisfied, but please refine the numbers at the end of the report." Of the three sentences, they take the last one home. In the evening they wonder whether more is being hidden from them, and the next day they scan their colleagues' faces.
 
@@ -39,9 +41,13 @@ The questionnaire cannot show what your gloomy filter grew out of. Several expla
 
 [modell] According to the theory, the schema can grow stronger in an environment where negative thinking was the model: the parents worried, predicted trouble, and received good things with doubt ("don't be glad too soon"). Elsewhere the child met sudden loss, illness or an uncertain situation, and learned that good doesn't last long. A further path is a critical environment: where mistakes were noticed and success was taken for granted, attention tuned to the mistake. It also happens that pessimism is a defense: imagining the bad in advance reduces the pain of unexpected disappointment.
 
+[modell] Temperament may also play a part: someone who is emotionally more reactive, or more prone to negative emotions (for the Big Five neuroticism dimension see chapter bf.N), draws gloomy lessons from the same environment more easily. Current circumstances matter too: lasting financial uncertainty, illness, loss or an exhausting period can shift attunement towards the bad temporarily, even if your past was calm. None of these is established for you; the questionnaire shows only the present pattern.
+
 [kutatás] Based on 24 studies collected from seven databases (adolescents aged 10-18, young adults aged 19-29), a large correlation was calculated between the overall level of schemas and depressive symptoms (r = 0.56; 95% CI: 0.49-0.63). The relationship turned out to be slightly stronger in the domains of disconnection and rejection, impaired autonomy and performance, and other-directedness. Age and sex did not materially change the result.
 
-[magyarázat] The negativity schema is not listed separately among the domains mentioned in the study, so nothing can be inferred directly about it from this; in general, the result shows that early schemas and depressive symptoms go together. A correlational finding does not indicate direction.
+[kutatás] According to the meta-analysis of Pilkington and colleagues (2021), covering 33 studies, adults' schema scores showed small to large correlations with childhood neglect and abuse (for example with emotional neglect between r = 0.16 and 0.51), but only one of the 33 studies was longitudinal.
+
+[magyarázat] The negativity/pessimism schema belongs to Young's domain V (overvigilance and inhibition), which was not among the three highlighted domains in Tariq's study; whether the two meta-analyses examined this schema separately is not apparent from the abstracts, so nothing can be concluded directly about it. The results generally show that early schemas, unfavourable childhood experiences and depressive symptoms go together, but correlational data do not show the direction, nor that this happened to you.
 
 ## Unmet needs and inner conflict
 
@@ -121,6 +127,8 @@ The maintaining cycle: negative expectation brings worry and avoidance, this red
 
 **Real difficulty.** Illness, loss or a tight financial situation can give pessimism a real basis. In that case it is not the thinking that is at fault, but the situation that is hard.
 
+**Defensive pessimism and personality traits.** [modell] Gloominess is sometimes a conscious strategy: someone deliberately imagines the worst to prepare, and it works for them. This differs from the schema, where the negative expectation is automatic and exhausting. A general, lasting tendency towards negative emotions is the Big Five emotional instability (see bf.N), and hopefulness about the future is the VIA strength of hope (see via.hope): these are separate measures, not the same as this schema; do not read their scores onto each other.
+
 **Cultural patterns.** In some places the attitude "don't boast, or you'll jinx it" is natural. It can become a schema if it already deprives you of joy.
 
 Besides the average, it is worth looking at which items you marked high: the questions about the future, about loss or about joy. This shows which area needs the most attention.
@@ -139,17 +147,9 @@ It is also worth comparing the bands over time: if you fill in the questionnaire
 
 ## Redirecting attention
 
-The negative filter can't be switched off with one move, but attention can be directed. The steps below are small exercises.
+The negative filter can't be switched off with one movement, but attention can be directed. The Practices section describes the detailed steps (three good things, prediction diary, worry time, pausing joy); here is the principle: noticing the good is not denying the bad but additional information, and the prediction is worth comparing with the outcome.
 
-**Noticing the good.** This is not denying the bad: the good is complementary information. Each day, note down three things that went well and what contributed to their success.
-
-**Prediction check.** Write down your bad prediction and its probability as a percentage. Afterward, note what actually happened. After a few weeks you see how often it came true.
-
-**Worry time.** Set aside ten minutes a day for worries, and put them off to that time for the rest of the day. This can reduce constant rumination.
-
-**A plan for the worst.** If something really worries you, write down what you would do if it happened. The plan reassures, because instead of uncertainty it gives action.
-
-**Pausing joy.** When something good happens, stay with it for a minute before you move on to the next thought.
+**A plan for the worst.** If something truly worries you, write down what you would do if it happened. The plan calms, because it gives action instead of uncertainty.
 
 ## Outlook and hope
 
@@ -175,6 +175,8 @@ Not every worry is the same. For a solvable worry ("my passport is expiring") th
 
 If gloominess has been leaving its mark on your work or relationships for weeks, if you can't be glad about anything, or if, fearing the future, you put off important decisions, look for a psychologist or a professional experienced in schema therapy. This is not failure: the pattern is well known, and it can be shaped in small steps.
 
+Gloominess and hopelessness are not the same, but they can be close. If you feel that nothing has meaning, that there is nothing good ahead for you, or if the thought appears that life is not worth living or you want to hurt yourself, do not wait and do not stay alone: call the Lelki Elsősegély helpline 116-123, in immediate danger 112, and tell someone you trust or see your family doctor.
+
 ## How do you talk with the people around you?
 
 Pessimism shows up in relationships too: the people around you often hear bad news from you, and either drift away or try to cheer you up, which can be frustrating for both of you.
@@ -199,7 +201,7 @@ It happens that the bad expectation is confirmed. In that case the schema says: 
 
 ## Cases
 
-Zsófi, Gergő and Edit are fictional people and do not refer to any real person. Each shows one possible process; yours may turn out differently.
+Zsófi, Gergő, Edit and Nóra are fictional people and do not refer to any real person. Each shows one possible process; yours may turn out differently.
 
 ### Zsófi, 30, accountant
 
@@ -249,13 +251,30 @@ Her family doctor, who senses the change at the annual check-up, asks:
 > "That I had someone to cook for."
 > "Is there someone you could cook for now?"
 
+The family doctor also asks directly whether it sometimes happens that nothing seems to have meaning, that life is not worth living, or that her zest for life has declined. Edit says that on hard days the thought "what for" occurs to her too, but she does not want to hurt herself. The doctor takes this seriously: they agree whom she can turn to if it gets worse (her daughter, the doctor, the 116-123 helpline) and he also suggests a psychologist.
+
 The next day Edit calls her neighbor and invites her to lunch. Later she tells her daughter: "I don't know why, but it was good to cook." The doctor also recommends a grief group.
 
-What is worth noticing? Processing the loss and the schema are separate threads. The small, concrete activity (cooking for someone) brought back meaning. If low mood is lasting, involving a professional is warranted.
+Processing the loss and the schema are separate threads. The small, concrete activity (cooking for someone) brought back meaning, but does not replace involving a professional: if the "it's not worth it anymore" feeling stays, or the zest for life and the sense of meaning also fade, do not wait, ask for help.
 
 [kérdés] What is something you used to enjoy doing and gave up because of the thought "it's not worth it anymore"?
 
-**What do the three stories show together?** In Zsófi's case the success, in Gergő's the love, in Edit's the desire got lost behind the negative filter. In all three cases the turn began with a single spoken word or a small deed, and next to it stood someone who did not argue with the gloominess, only added another perspective.
+### Nóra, 23, recent graduate
+
+Nóra has been looking for a job for two months since graduating; she applied to eight places, got feedback from two, and both were rejections. "I won't find a job," she says. Her parents say she is "too gloomy".
+
+[példa] In Nóra's case the negative expectation is partly realistic: the rejections are real. The schema does not lie in her worrying but in drawing conclusions about all future attempts from one failure. Even so, it is worth acknowledging the situation too, not just improving the thinking.
+
+> "How many more places could you apply to?"
+> "I don't know. Many. But what for?"
+> "What would you say if a friend had applied to eight places and two said no?"
+> "That it is too early to give up."
+
+Nóra sets herself three applications a week, plus a conversation with someone from the field. The uncertainty stays, but the sentence "I won't" is replaced by "I haven't found one yet".
+
+[kérdés] From which failure did you draw a conclusion that a single case does not yet justify?
+
+**What do the four stories show together?** In Zsófi's case the success, in Gergő's the love, in Edit's the desire, in Nóra's the realistic outlook got lost behind the negative filter. In all three cases the turn began with a single spoken word or a small deed, and next to it stood someone who did not argue with the gloominess, only added another perspective.
 
 ## Communication examples
 

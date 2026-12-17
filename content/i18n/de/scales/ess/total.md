@@ -13,17 +13,19 @@ title: Tagesschläfrigkeit (Epworth-Schläfrigkeitsskala, Gesamtwert)
 
 ## Was die Skala misst und was nicht {d}
 
-Johns (1991) beschrieb einen einfachen Selbstbeurteilungsfragebogen, geprüft an 180 Erwachsenen: 30 gesunden Kontrollpersonen und 150 Patientinnen und Patienten mit Schlafstörungen. Der Wert trennte die Gesunden von Betroffenen mit obstruktiver Schlafapnoe, Narkolepsie und idiopathischer Hypersomnie und hing mit der Einschlaflatenz und mit nächtlichen Atemparametern zusammen. Wer nur schnarchte, unterschied sich nicht von den Kontrollen.
+[kutatás] Johns (1991) beschrieb einen einfachen Selbstbeurteilungsfragebogen, geprüft an 180 Erwachsenen: 30 gesunden Kontrollpersonen und 150 Patientinnen und Patienten mit Schlafstörungen. Der Wert trennte die Gesunden von Betroffenen mit obstruktiver Schlafapnoe, Narkolepsie und idiopathischer Hypersomnie und hing mit der Einschlaflatenz und mit nächtlichen Atemparametern zusammen. Wer nur schnarchte, unterschied sich nicht von den Kontrollen.
 
-[kutatás] Nach Johns (1992) zeigte sich die einfaktorielle Struktur sowohl bei 104 Medizinstudierenden als auch bei 150 Patientinnen und Patienten; die interne Konsistenz lag bei Cronbachs α = 0,88, die Retest-Korrelation nach fünf Monaten bei gesunden Studierenden bei r = 0,82. Bei Apnoe-Patienten normalisierte sich der Wert nach der Behandlung.
+Die acht Situationen: sitzend lesen, fernsehen, untätig an einem öffentlichen Ort sitzen, eine Stunde als Beifahrer im Auto fahren, nachmittags ausruhen, sitzend ein Gespräch führen, nach dem Mittagessen (ohne Alkohol) ruhig sitzen und im Auto im Verkehr anhalten. Auch zwischen den Situationen gibt es Unterschiede: Wenn du im Gespräch oder beim Fahren (letzte Situation) einschlafen würdest, ist das ein praktisches Risiko und besonders ernst zu nehmen, das Eindösen vor dem Fernseher weniger. Die Bereiche gelten nur für die Gesamtsumme; einzelne Itemwerte werten wir nicht gesondert aus.
+
+[kutatás] Nach Johns (1992) zeigte sich die einfaktorielle Struktur sowohl bei 104 Medizinstudierenden als auch bei 150 Patientinnen und Patienten; die interne Konsistenz lag bei Cronbachs α = 0,88, die Retest-Korrelation nach fünf Monaten bei gesunden Studierenden bei r = 0,82. In einer weiteren Gruppe von 54 Patientinnen und Patienten mit Schlafapnoe näherten sich die anfangs hohen Werte nach 3–9 Monaten Behandlung mit kontinuierlichem Atemwegsüberdruck (CPAP) dem Normalbereich an.
 
 Gemessen wird die allgemeine Einschlafneigung, nicht Müdigkeit, Schlafmangel oder Energielosigkeit. Eine Validierung der lokalen ungarischen Übersetzung habe ich nicht gefunden.
 
 ## Wie es funktioniert {d}
 
-Hinter der Tagesschläfrigkeit stehen zwei Hauptwege. Der eine ist zu wenig Schlaf: Wenn du regelmäßig weniger schläfst, als du brauchst, häuft der Körper Nacht für Nacht eine Schuld an und treibt sie tagsüber ein. Der andere ist die schlechte Qualität des Nachtschlafs: Wenn der Schlaf zerstückelt ist oder die Atmung aussetzt, kannst du auch nach langer Zeit im Bett schläfrig bleiben.
+[modell] Hinter der Tagesschläfrigkeit stehen zwei Hauptwege. Der eine ist zu wenig Schlaf: Wenn du regelmäßig weniger schläfst, als du brauchst, häuft der Körper Nacht für Nacht eine Schuld an und treibt sie tagsüber ein. Der andere ist die schlechte Qualität des Nachtschlafs: Wenn der Schlaf zerstückelt ist oder die Atmung aussetzt, kannst du auch nach langer Zeit im Bett schläfrig bleiben.
 
-[modell] Beides kann sich addieren: zu wenig Schlaf bei gleichzeitig gestörter Atmung, oder eine stressige Zeit mit Tagen, die auf Kaffee aufgebaut sind. Deshalb sagt ein hoher Wert allein nichts über die Ursache aus.
+Beides kann sich addieren: zu wenig Schlaf bei gleichzeitig gestörter Atmung, oder eine stressige Zeit mit Tagen, die auf Kaffee aufgebaut sind. Deshalb sagt ein hoher Wert allein nichts über die Ursache aus.
 
 [kutatás] Auf den Zusammenhang zwischen Apnoe und Schläfrigkeit deutet hin, dass der ESS-Wert bei Apnoe-Patienten mit nächtlichen Messwerten korrelierte (Johns, 1991).
 

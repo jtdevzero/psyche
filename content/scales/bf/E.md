@@ -26,19 +26,21 @@ Az eredmény nem azt jelzi, hogy szereted-e az embereket: az introvertált is le
 
 Az extraverzió-tartomány a 60 tételes, IPIP-alapú Big Five-kérdőív része. Hat aspektust vizsgál, aspektusonként két tétellel: a barátságosságot az új ismeretségekben, a társasági hajlamot, az érvényesülést, az aktivitási szintet, az izgalomkeresést és a vidámságot. A választ 1–5-ös skálán adod, a tartomány összpontszáma 12 és 60 közötti.
 
-Fontos: ez nem a hivatalos NEO-sor. A magyar fordításokat nem vizsgálták, a 22–30–42–50-es határok pedig csak a skála méretéből adódnak, és nem a lakossághoz mért helyzetedet mutatják.
+Mind a hat aspektushoz két tétel tartozik: az egyik az adott tulajdonság erősségét, a másik a hiányát kérdezi, ezért a 12 tételből 6 fordított pontozású (például „Tartok másoktól”, „Kerülöm a tömeget”, „Hagyom, hogy mások irányítsanak”). A felület ezt automatikusan kezeli, te mindig azt jelöld, mennyire igaz rád a mondat. A pontszám a 12 (már megfordított) tételérték összege.
+
+Fontos: ez nem a hivatalos NEO-sor. A magyar fordításokat nem vizsgálták, a 22–30–42–50-es felső határok pedig csak a skála méretéből adódnak, és nem a lakossághoz mért helyzetedet mutatják.
 
 A skála nem méri a szociális készségeket, a népszerűséget vagy a szociális szorongást, és nem jelzi, hogy boldog vagy-e. Egy átmeneti élethelyzet, például új munka, betegség vagy költözés az önbeszámolót módosíthatja. Az is előfordul, hogy valaki szerepe miatt (értékesítés, tanítás) extravertáltabban viselkedik, mint ahogy érez.
 
 ## Hogyan működik {d}
 
-Az extraverzió egyik gyakori magyarázata az, hogy az egyes emberek eltérően reagálnak a jutalmakra és az ingerekre. Az extravertált ember hamarabb és erősebben él át lelkesedést, ha új emberekkel találkozik vagy cselekszik, így a társas helyzetek keresése önmagát erősíti. Az introvertált ember hamarabb telítődik, ezért ritkábban és rövidebben keresi a nagy ingereket.
+[modell] Az extraverzió egyik gyakori magyarázata az, hogy az emberek eltérően reagálnak a jutalmakra és az ingerekre. Az elmélet szerint az extravertált ember hamarabb és erősebben él át lelkesedést, ha új emberekkel találkozik vagy cselekszik, így a társas helyzetek keresése önmagát erősítheti. Az introvertált ember az elmélet szerint hamarabb telítődik, ezért ritkábban és rövidebben keresi a nagy ingereket. Ez magyarázó keret, nem mért tény rólad.
 
-Ez nem képesség-, hanem hangolódásbeli különbség. Az introvertált ember is tud előadást tartani, és az extravertált ember is tud egyedül dolgozni, de az ár más: az egyiknek a társaság, a másiknak a magány után van szüksége regenerálódásra.
+Eszerint ez nem képesség-, hanem hangolódásbeli különbség. Az introvertált ember is tud előadást tartani, és az extravertált ember is tud egyedül dolgozni, de az ár más: az egyiknek a társaság, a másiknak a magány után van szüksége regenerálódásra.
 
-[példa] Két kolléga csapatépítő hétvégén vesz részt. Az egyik az éjszakai beszélgetéseken tölt fel, és hétfőn friss. A másik vasárnap este zárkózik be a szobájába, és hétfőn még fáradt. A két reakció nem erény és hiba, hanem eltérő töltődési mód.
+[példa] Két kolléga csapatépítő hétvégén vesz részt. Az egyik az éjszakai beszélgetéseken tölt fel, és hétfőn friss. A másik vasárnap este zárkózik be a szobájába, és hétfőn még fáradt. A két reakció eltérő töltődési mód, és egyik sem rosszabb a másiknál.
 
-[kutatás] A személyiségváltozásról szóló, 92 mintás metaanalízis (Roberts és mtsai, 2006) az extraverzión belül külön kezelte a társas dominanciát és a társas vitalitást: előbbi főleg 20 és 40 éves kor között erősödött, utóbbi serdülőkorban nőtt, idős korban csökkent.
+[kutatás] A személyiségváltozásról szóló metaanalízis (Roberts és mtsai, 2006; 92 hosszmetszeti vizsgálati minta) az extraverzión belül külön kezelte a társas dominanciát és a társas vitalitást: előbbi főleg 20 és 40 éves kor között erősödött, utóbbi serdülőkorban nőtt, idős korban csökkent.
 
 [magyarázat] Vagyis az extraverzió összetett: a magabiztos fellépés és a lelkesedés külön úton változik az életkorral. Ez csoportátlag, az egyéni pályák eltérhetnek.
 
@@ -54,11 +56,11 @@ Azt, hogy a te profilod miből alakult, a kérdőív nem tudja megmondani. A kö
 
 [magyarázat] A 40% átlag, nem rólad szól. Az extraverzió részben alkati, de a környezet is jelentősen formálja.
 
-[modell] Az elméletek szerint az extraverziót erősítheti, ha a gyerek sok társas élményt kapott, bátorították a megszólalást, és a közösségi szerepek jutalmat hoztak. Gyengítheti, ha a környezet csendet, visszafogottságot vagy sok kritikát tartott értéknek, vagy ha a társas helyzetek ismétlődően kellemetlenek voltak. A kultúra is formálja: van olyan közeg, ahol a hangos önkifejezés elvárás, és olyan, ahol a visszafogottság.
+[modell] Tanulási elméleti hipotézis, nem bizonyított ok: a megerősítéses tanulás szerint az extraverziót erősítheti, ha a megszólalást és a társas kezdeményezést visszajelzés jutalmazta, gyengítheti, ha a társas helyzetek ismétlődően kellemetlenek voltak. Hogy ez nálad így volt-e, a kérdőív nem tudja megmondani, és a vonás más útvonalakon is kialakulhat. Az öröklött alkat mellett ide tartozhat a mostani helyzeted is: a munkahelyi szerep, a költözés, a gyerekek érkezése vagy egy hosszú home office-időszak átmenetileg más irányba tolhatja az önbeszámolót. A kultúra is formálhatja a megítélést: van olyan közeg, ahol a hangos önkifejezés elvárás, és olyan, ahol a visszafogottság; erről itt nincs mért adatunk.
 
 [kutatás] Egy 2017-es áttekintés 207 beavatkozásos vizsgálatot elemezett: a személyiségmérők átlagosan 24 hét alatt d = 0,37 értékkel változtak. Az érzelmi stabilitás mozdult legtöbbet, az extraverzió a második volt (Roberts és mtsai).
 
-[magyarázat] Ez az átlagos pályát mutatja, főleg klinikai mintákban. Nem következik belőle, hogy aki introvertált, extravertálttá válhat. Azt viszont igen, hogy a társas viselkedés és a kényelem fokozható.
+[magyarázat] Ez az átlagos pályát mutatja, főleg klinikai mintákban. A vonáspontszámok csoportátlagban elmozdultak; hogy ez nálad mit jelent, azt nem tudjuk. Nem következik belőle, hogy aki introvertált, extravertálttá válik.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -104,9 +106,9 @@ Az extraverzió a társas és ingergazdag helyzetekben aktivizálódik: buli, cs
 
 **Család.** A gyerekek temperamentuma is eltérő: a csendes gyerek nem „hiányos”, és a hangos nem „rossz”. A szülői megértés sokat számít.
 
-**Munka.** A magas extraverzió előnyös az értékesítésben, vezetésben és csapatmunkában. Az introverzió a mélymunkában, elemzésben, írásban erősség. A nyílt iroda az introvertáltakat nehezebben viseli.
+**Munka.** A tapasztalat szerint a magas extraverzió gyakran jól illeszkedik az értékesítéshez, vezetéshez és csapatmunkához, az introverzió pedig a mélymunkához, elemzéshez, íráshoz. Ez általánosítás: egyéni munkastílusból nem lehet pályaalkalmasságot kiolvasni. A nyílt iroda az introvertáltak közül sokaknak nehezebb.
 
-**Barátság.** Az extravertáltak sok ismerőst, az introvertáltak kevesebb, mély kapcsolatot ápolnak. Mindkettő működhet.
+**Barátság.** Gyakori minta, hogy az extravertáltak több ismerőst, az introvertáltak kevesebb, de mély kapcsolatot ápolnak, de ez nem szabály. Mindkettő működhet.
 
 **Egészség és jóllét.** A jóllét személyiségi előrejelzőit összegző 2020-as elemzés (462 vizsgálat, n = 334 567; Anglim és mtsai) a HEXACO-modellben az extraverziót találta a legerősebb korrelátumnak, a Big Fiveban pedig a neuroticizmus, az extraverzió és a lelkiismeretesség szerepét emelte ki. A kapcsolat korrelációs.
 
@@ -136,21 +138,27 @@ Az extraverzió a társas és ingergazdag helyzetekben aktivizálódik: buli, cs
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A 12–60-as összpontszám sávjai (30 alatt, 31–42, 43 fölött) belső megállapodások, norma nem áll mögöttük.
+A 12–60-as összpontszám öt sávja (12–22, 23–30, 31–42, 43–50, 51–60) belső megállapodás, norma nem áll mögöttük.
 
-**Alacsony (30 alatt).** Introvertált oldal. A hosszabb társas helyzetek fárasztanak, a csend és a kisebb kör tölt fel.
+**Nagyon alacsony (12–22).** A skála legalsó része. A hosszabb társas helyzetek gyorsan fárasztanak, a csend és a legszűkebb kör tölt fel.
+
+**Alacsony (23–30).** Introvertált oldal. A hosszabb társas helyzetek fárasztanak, a csend és a kisebb kör tölt fel.
 
 **Közepes (31–42).** Kiegyensúlyozott, „ambivert” profil. Néha a társaság, néha a magány tölt fel, a helyzettől függően.
 
-**Magas (43 fölött).** Extravertált oldal. A társaság, az aktivitás és az ingerek energiát adnak, és a kapcsolatkeresés természetes.
+**Magas (43–50).** Extravertált oldal. A társaság, az aktivitás és az ingerek energiát adnak, és a kapcsolatkeresés természetes.
 
-A sávok nem minősítenek, és az emberek többsége a közepes tartományban van, de a kérdőíves sáv ezt nem bizonyítja.
+**Nagyon magas (51–60).** A skála legfelső része. A társas élmény és a tempó hiánya hamar észrevehető, az egyedüllét nehéz lehet.
+
+Egy aspektus két tételből áll, a pontja 2 és 10 között mozog. Ez csak irányt jelez: az 5–6 pont a két tétel megoszló válaszát is jelentheti (például szeretsz társaságban lenni, de nem keresed), a 2–3 vagy a 9–10 pont pedig azt, hogy mindkét tétel ugyanabba az irányba mutat. Egy aspektuspont sem minősít, és két tételből nem lehet megbízható profilt rajzolni.
+
+A sávok nem minősítenek. Hogy az emberek többsége a közepes tartományba esik-e, a kérdőíves sáv nem bizonyítja.
 
 ## Az extraverzió hat aspektusa
 
 A hat aspektus felsorolása szemléltetés, mert két tételből nem számítható megbízható aspektuspont.
 
-**Barátságosság új emberekkel.** Mennyire könnyen szólsz oda idegenekhez. Magasan könnyed kapcsolatteremtés, alacsonyan tartózkodás.
+**Közvetlenség új emberekkel.** Mennyire könnyen szólsz oda idegenekhez, és mennyire melegen közelítesz feléjük (az angol eredeti neve friendliness, ez nem azonos a Barátságosság személyiségdimenzióval). Magasan könnyed kapcsolatteremtés, alacsonyan tartózkodás.
 
 **Társasági hajlam.** A nagy társaság és a tömeg iránti vonzódás. Alacsonyan a kisebb kör kedvelt.
 
@@ -228,7 +236,7 @@ A legtöbb párban eltér a társas igény. Ez önmagában nem baj, de ha kimond
 
 ## Mikor érdemes segítséget kérni?
 
-Mindkét pólus a normál működés része. Segítséget akkor érdemes keresni, ha a társas helyzetek kerülése miatt nem tudod fenntartani a munkádat, tanulásodat vagy kapcsolataidat, ha a visszahúzódás hirtelen és tartós lehangoltsággal jár, ha a magány elviselhetetlen, vagy ha önsértő gondolat jelentkezik. Első lépés lehet a háziorvos, a pszichológus vagy egy támogató közösség. A kérdőív kiindulópont, nem vizsgálat.
+Mindkét pólus a normál működés része. Segítséget akkor érdemes keresni, ha a társas helyzetek kerülése miatt nem tudod fenntartani a munkádat, tanulásodat vagy kapcsolataidat, ha a visszahúzódás hirtelen és tartós lehangoltsággal jár, ha a magány elviselhetetlen, vagy ha önsértő gondolat jelentkezik. Első lépés lehet a háziorvos, a pszichológus vagy egy támogató közösség. A kérdőív kiindulópont, nem vizsgálat. Ha a magány vagy a lehangoltság mellett az az érzés jelenik meg, hogy nem érdemes élni, vagy bántani akarod magad, ne várj: hívd a 116-123-as Lelki Elsősegély Telefonszolgálatot, közvetlen veszélyben pedig a 112-t.
 
 Ha tartósan fáradt vagy, és ez nem a társas ingerekkel függ össze, orvosi kivizsgálás is indokolt lehet, mert a kimerültségnek testi okai is lehetnek.
 
@@ -240,7 +248,7 @@ Máté, Zita és Olga kitalált alakok, valódi emberre nem hasonlítanak. A ti�
 
 Máté a csapat lelke: lelkesen mesél, hamar összebarátkozik az ügyfelekkel, és minden eseményen ott van. A járvány idején, home office-ban azonban egyre rosszabbul érezte magát: unatkozott, ingerlékeny lett, és este is csak a telefont nyomogatta. Úgy érezte, hogy valami hiányzik, de nem tudta megnevezni.
 
-[példa] Mátéban az energiaszint a társas kapcsolatokhoz kötődik. Amikor a társaság elmaradt, a lendület is. Ez nem gyengeség, hanem a vonás természetes velejárója.
+[példa] Mátéban az energiaszint a társas kapcsolatokhoz kötődik. Amikor a társaság elmaradt, a lendület is. A vonás természetes velejárója, hogy ilyenkor a lendület is elfogy.
 
 Egy barátja megkérdezi:
 
@@ -250,7 +258,7 @@ Egy barátja megkérdezi:
 
 Máté rájön, hogy az emberekkel való spontán beszélgetés. Heti két napot egy közös irodában tölt, hetente egyszer megszervezi a barátaival a közös edzést, és napi egy telefonhívást beiktat a nap közepére. Egy hónap múlva azt mondja: „Már nem érzem magam zárva.”
 
-Mit érdemes megfigyelni? Máté nem a vonásán változtatott, hanem a napirendjén: a környezetet igazította magához, és a konkrét társas pontok pótolták a hiányzó ingert.
+Figyeld meg: Máté nem a vonásán változtatott, hanem a napirendjén: a környezetet igazította magához, és a konkrét társas pontok pótolták a hiányzó ingert.
 
 [kérdés] Mely társas pontok hiányoznak a hetedből, amelyek feltöltenének?
 
@@ -268,7 +276,7 @@ A párja azt kérdezi:
 
 Zita megkéri a főnökét, hogy heti két napot otthon dolgozhasson, és a megbeszélések előtt kapjon napirendet. A főnök beleegyezik. Zita hozzászólásai jobbak lesznek, mert előre átgondolhatja őket.
 
-Mit érdemes megfigyelni? A konkrét, teljesítményhez kötött kérés (napirend, csendes nap) hatékonyabb volt, mint a „kicsit zárkózott” címke. Az introvertált erősség (előkészítés, mélység) láthatóvá vált.
+Zitánál az a lényeges, hogy a konkrét, teljesítményhez kötött kérés (napirend, csendes nap) hatékonyabb volt, mint a „kicsit zárkózott” címke, ami csak minősített. Az introvertált erősség (előkészítés, mélység) láthatóvá vált.
 
 [kérdés] Mi az a változtatás a környezetedben, amely a teljesítményedet is segítené?
 
@@ -286,7 +294,7 @@ A lánya egy javaslattal áll elő:
 
 Olga csatlakozik egy könyvklubhoz. Az első alkalmon kevesebbet beszél, de a másodikon már elmondja a véleményét. A harmadik után azt mondja: „Végre van, akivel megbeszélhetem, amit olvasok.”
 
-Mit érdemes megfigyelni? A kapcsolatok nem a nagy társaságban, hanem a közös érdeklődésű kis körben építhetők újra. A vonást nem kellett megváltoztatni, csak a kapcsolat formáját kellett hozzáigazítani.
+Ami Olgánál működött: a kapcsolatok nem a nagy társaságban, hanem a közös érdeklődésű kis körben építhetők újra. A vonást nem kellett megváltoztatni, csak a kapcsolat formáját kellett hozzáigazítani.
 
 [kérdés] Milyen kis, érdeklődésen alapuló körhöz csatlakoznál szívesen?
 
