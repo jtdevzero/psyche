@@ -39,7 +39,7 @@ try{
   await page.locator('#undo4').tap();await page.waitForFunction(()=>/^40 \//.test(document.querySelector('.qhead small').textContent))
   await page.locator('#qtools>summary').tap();assert.equal(await page.locator('#qtools[open]').count(),1)
   assert.match(await page.locator('#jump>summary').textContent(),/Kérdések · 205 megválaszolatlan/,'39 válasz maradt a visszavonás után')
-  for(const s of ['#zen7','#auto','#delay4','#mark','#reviewLink','#liveScores>summary','#jump>summary'])assert.ok(await page.locator(s).isVisible(),s+' látható az Eszközök alatt')
+  for(const s of ['#zen7','#auto','#delay4','#mark','#reviewLink','#partsBtn','#jump>summary'])assert.ok(await page.locator(s).isVisible(),s+' látható az Eszközök alatt')
   for(const b of await page.locator('#qtools summary,#qtools button,#qtools a.tag,#qtools label').all()){const bb=await b.boundingBox();assert.ok(bb.height>=44-1,'eszköz célpont ≥ 44 px: '+await b.textContent()+' '+bb.height)}
   // nyitott panelnél a kérdés szövege a viewporton belül, nem takart, a gombok helye változatlan
   const op=await page.evaluate(()=>{const q=document.querySelector('#prompt7'),r=q.getBoundingClientRect(),b=document.querySelector('.qbody').getBoundingClientRect(),t=document.querySelector('#qtools').getBoundingClientRect(),y=document.querySelector('[data-opt]').getBoundingClientRect().y;const hit=document.elementFromPoint(r.left+r.width/2,r.top+Math.min(r.height,20)/2);return {top:r.top,bottom:r.bottom,bodyTop:b.top,bodyBottom:b.bottom,toolsBottom:t.bottom,y,vh:innerHeight,covered:!q.contains(hit)&&hit!==q,h:r.height}})

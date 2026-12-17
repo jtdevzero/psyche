@@ -2,6 +2,14 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.82 – Mobil kitöltés: Részpontok gomb, stabil nézet, képpár-regresszió (2026-12-17)
+
+- **Részpontok gomb:** a kérdés fejében közvetlen gomb nyitja/zárja az élő részpontokat egy érintéssel; az élő részpontok külön dobozba kerültek (nem az Eszközök panelbe), így a kérdés nyitott állapotban is látszik. A választás és a pozíció nem változik.
+- **Stabil nézet:** az automatikus továbblépés a `scrollTo(0,0)` helyett csak akkor görget vissza, ha a kérdés feje kicsúszott a látványból.
+- **Teszt:** új `tests/browser-question-ux-test.mjs` (CI-ben): 320–430 px, 44 px célpont, nincs vízszintes görgetés, látható kérdésfej, egy érintéses nyitás/zárás, 200 %-os betűméret (gyökér `font-size` közelítéssel).
+- **Képpár-regresszió:** új `tools/visual-pairs.mjs` + `tests/visual/*.png` (8 nézet, világos/sötét). Kézi átnézésre való, nem CI-kapu; a referenciaképeket a tulajdonos/ember nézze át, automatikusan nem frissülnek.
+- **Nem ellenőrzött:** valódi iOS/Android készülék, képernyőolvasó (VoiceOver/TalkBack), böngészőbeli betűméret-beállítás (csak közelítés), német felirat 200 %-nál. A kezdőlap-referencia a kiadás számát is tartalmazza, ezért minden kiadásnál eltér (várt). Ismert apróság: az élő részpont-kártya címsorában a „Kitöltöttség” és a skálanév közt szűk a térköz (korábbi stílus).
+
 ## 10.79 – Import: jelölések, olvasási haladás, tételenkénti egyesítés (2026-12-17)
 
 Külső audit (PSYCHE 10.78 – ismételt audit) megállapításainak önálló ellenőrzése és javítása. Az audit R1/R2 pontjai (újranyitás utáni írás, rövidülő piszkozat jelzése) a megismételt próbán rendben voltak, megőrizve.

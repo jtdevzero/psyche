@@ -993,7 +993,7 @@ main form>label:has(>input[type=number]){display:inline-flex;align-items:center;
 .qhead .qtoolsbox[open]>summary{float:none;display:flex;justify-content:flex-end}
 .qhead .qtoolsbox>.row{justify-content:flex-start;gap:6px 12px;margin:4px 0}
 .qhead .qtoolsbox select{padding:6px 8px;border-radius:10px}
-.panel:has(.qhead) .qhead>a.tag{display:inline-flex;align-items:center;min-height:44px}
+.panel:has(.qhead) .qhead>a.tag,.panel:has(.qhead) .qhead>#partsBtn{display:inline-flex;align-items:center;min-height:44px}
 .qsec{display:block;margin:6px 0 0;line-height:1.3}.qdesc{margin:2px 0!important;font-size:13px!important}
 .qnav{position:sticky;bottom:0;z-index:5;margin:10px 0 0;padding:8px 0 calc(8px + env(safe-area-inset-bottom));background:var(--surface,#fff);gap:8px;flex-wrap:nowrap}
 .qnav button{flex:1 1 0;min-width:0;min-height:44px;padding:8px 6px;font-size:14px}
@@ -1025,6 +1025,8 @@ body.focus4 main .panel:has(.qhead){height:100dvh;min-height:0;overflow:hidden}
 .qbody[data-len=l] #prompt7{font-size:clamp(16px,4.5vw,18px)}
 .qbody[data-len=xl] #prompt7{font-size:15px;line-height:1.25}
 .qhead .qtoolsbox[open]{max-height:max(132px,24dvh);overflow-y:auto;overscroll-behavior:contain;border-bottom:1px solid var(--line)}.qhead .qtoolsbox[open]>summary{position:sticky;top:0;z-index:2;background:var(--surface,#fff);min-height:36px}.qhead .qtoolsbox[open]>.row{margin:2px 0}.qhead,.qhead+progress,.qsec{flex:0 0 auto}
+/* 10.82 · az élő részpontok külön, az Eszközöktől független doboz; nyitva a kérdés látható marad */
+.qhead .livebox{flex:1 0 100%;order:10;margin:0;max-height:max(150px,32dvh);overflow-y:auto;overscroll-behavior:contain}.qhead .livebox>summary{min-height:44px;display:flex;align-items:center}.qhead .livebox:not([open]){display:none} /* zárva a Részpontok gomb a kezelője: nem foglal helyet */
 }
 
 .mail70 label{display:block;margin:8px 0}.mail70 input[type=password]{display:block;min-height:44px;width:100%;max-width:26rem}.mail70-opt{display:flex!important;align-items:center;gap:10px;min-height:44px}.mail70-opt input{width:24px;height:24px;flex:none}.mail70 h3 .mail70-i,.mail70 .btn .mail70-i{vertical-align:-4px;margin-right:6px}.mail70 #mail70Out ol{padding-left:1.4em}.mail70 #mail70Out a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline}@media print{.mail70{display:none}}
