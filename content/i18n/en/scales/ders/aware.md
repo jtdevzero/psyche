@@ -45,9 +45,15 @@ The typical course of an awareness deficit is ordinary. Something happens, the b
 
 [magyarázat] This pattern suggests that attention and naming can go together, but the study covers a single week, with young people, and does not prove that increasing attention changes anything. At most, the practical lesson is that attention and naming probably help each other.
 
-The other half of the circle is defense. If a feeling is unpleasant, attention easily moves away. This is not always driven by a conscious decision: many people have simply grown used to "not picking it up". According to the summary by Chawla and Ostafin, avoidance of inner experiences (experiential avoidance) lies behind several psychological problems, although the definition of the concept still needs refining. Avoidance is comfortable, but it has a price: what gets no attention does not get resolved either, and next time it returns more unexpectedly.
+The other half of the circle is defense. If a feeling is unpleasant, attention easily moves away. This is not always driven by a conscious decision: many people have simply got used to "I don't pick it up."
 
-Aldao and colleagues (2010), summarizing 114 studies, saw that rumination was most strongly linked to psychological symptoms, while reappraisal and acceptance were linked much more loosely. So attention alone does not heal: someone who keeps looking at their feeling while ruminating is not "aware" but stuck. What matters is the attitude: do you observe, or do you get swallowed up?
+[kutatás] According to Chawla and Ostafin's review, avoidance of inner experiences (experiential avoidance) comes up as a possible factor in several psychological problems, although the definition and measurement of the concept still need refinement.
+
+[magyarázat] Avoidance is comfortable, but it may have a price: what gets no attention may not get solved, and it may come back more unexpectedly next time.
+
+[kutatás] Aldao and colleagues (2010), based on 241 effect sizes from 114 studies, found that rumination was linked most strongly to psychological symptoms (a large effect size), while reappraisal and acceptance were linked to a small to medium degree.
+
+[magyarázat] So attention alone may not help: someone who keeps looking at their feeling while ruminating is not "aware" but stuck. The decisive thing may be the attitude: whether you observe or get absorbed.
 
 ## Where it can come from {d}
 
@@ -63,7 +69,9 @@ You cannot read where your habit of attention comes from out of three sentences.
 
 [magyarázat] These studies concern alexithymia, not specifically the DERS awareness area, and they are about group averages. The fact that someone pays little attention to their feelings does not mean they were abused; and someone who lived through that does not necessarily lose their attention to feelings. The fourth route: there is nothing special in the past, only a long, exhausting period. Exhaustion, overload, lack of sleep and lasting anxiety all narrow attention, and the first thing we drop then is watching our own state.
 
-According to Nook and colleagues, between the ages of 6 and 25 the structure of emotion concepts also changes: children at first think mainly along the good-bad axis, later the axis of arousal appears, and growth in vocabulary mediates this. This is not directly about awareness, but it shows that the refinement of perception can be learned and develops with age.
+[kutatás] According to Nook and colleagues, between the ages of 6 and 25 the structure of emotion concepts also changes: children think mainly along the good–bad (positive–negative) axis at first, the axis of liveliness (arousal) appears later, and the growth of vocabulary mediates this.
+
+[magyarázat] This concerns the structure of emotion concepts and says nothing directly about attention or awareness. At most it suggests that our words also shape our thinking about emotions.
 
 ## Unmet needs and inner conflict
 
@@ -99,7 +107,9 @@ Attention tends to drop out most when several things meet: the pace is high (dea
 
 **Overcompensation.** You place yourself above it: you are disciplined, organized, always in control. Feelings must not have a say, so you do not look in their direction. The picture is solid from outside, while inside the tension settles in the body, for example as headaches, stomach complaints or sleep problems.
 
-Butler and colleagues, in two studies, let pairs of unacquainted women talk about an upsetting topic. Where one partner suppressed the expression of their emotions, communication got worse, the conversation partner's blood pressure also rose, and the intimate atmosphere decreased. Gross and John found in five studies that people who used suppression more often experienced fewer positive emotions, and their relationships were less close. These do not measure exactly the same thing as a lack of awareness, but they strengthen the suspicion that suppressing a feeling is more expensive than it looks.
+[kutatás] In two studies, Butler and colleagues had pairs of unacquainted women talk about an upsetting topic. Where one partner suppressed the display of her emotions, communication worsened, the conversation partner's blood pressure also rose, and the feeling of rapport decreased. Gross and John found in five studies that those who used suppression more often experienced and expressed less positive emotion and reported poorer social functioning.
+
+[magyarázat] These do not measure exactly the same thing as a lack of awareness, but they strengthen the suspicion that suppressing a feeling may have a price.
 
 ## Areas of life
 
@@ -109,9 +119,9 @@ Butler and colleagues, in two studies, let pairs of unacquainted women talk abou
 
 **Family.** You know a great deal about your children or your parents, and less about yourself. As a parent, noticing your own tension matters because the child reacts to your mood, not to your words.
 
-**Work.** A lack of awareness is most dangerous here in the phase before burnout. Someone who doesn't notice that their strength is running out receives the bill later, all at once.
+[magyarázat] **Work.** A lack of awareness here may be risky in the phase before burnout. Someone who doesn't notice that their strength is running out may find that the exhaustion arrives later, all at once.
 
-**Health and body.** Bodily signals are the first carriers of emotional signals. Recurring headaches, a tense neck, stomach cramps are not always emotional in origin, so a medical check-up cannot be skipped. But if there is no physical explanation, it is worth examining what came before them.
+**Health and body.** Bodily signals are the first carriers of emotional signals. Recurring headaches, a tense neck, stomach cramps are not always emotional in origin, so a medical check-up cannot be skipped. But if there is no physical explanation, it is worth examining what came before them. If a physical complaint is new, getting worse, also occurs at night, or comes with chest pain, shortness of breath or major weight loss, do not put it down to emotions: see a doctor. Do not confuse a low DERS awareness score with alexithymia: it does not necessarily mean insensitivity to bodily signals, and the reverse is not true either.
 
 ## Strengths and blind spots
 
@@ -172,7 +182,7 @@ What can we see here? Her attention did not grow, it just got a designated place
 
 ### Tamás, 52, small business owner
 
-Tamás runs an auto repair shop. In his view feelings are "women's business", he looks at the facts. But for three months he has been sleeping badly, his stomach keeps hurting, and he often argues with his wife. His doctor had him examined: there is no physical cause.
+Tamás runs an auto repair shop. In his view it is not worth dealing with feelings, only with facts. He learned this rule somewhere; it is not dictated by his nature. But for three months he has been sleeping badly, his stomach keeps hurting, and he often argues with his wife. His doctor had him examined: there is no physical cause.
 
 [példa] Tamás doesn't feel that there are feelings in the background, yet his body signals. The lack of awareness here comes from the rule that "only facts count".
 
@@ -200,7 +210,7 @@ Her mother asked:
 > "When did you last sit down without anyone asking anything of you?"
 > "I don't even know... maybe after the birth."
 
-Ildikó agreed with her husband that once a week she would be alone for an hour and a half. At first she didn't even know what to do with it. Then it turned out that she was angry, and that she had been tired for a long time.
+Ildikó agreed with her husband that once a week she would be alone for an hour and a half. At first she didn't even know what to do with it. Then it turned out that she was angry, and that she had been tired for a long time. If such freezing repeats, or lasting low mood or anxiety joins it, it is worth talking to a family doctor or a district nurse; an hour and a half a week does not replace a check-up.
 
 What can we see here? Noticing is not always pleasant, but it is what opens the possibility of change.
 
@@ -229,6 +239,8 @@ The four experiments are not a substitute for treatment. If panic comes over you
 Once a day, sit down for three minutes. Go through your body from your feet to your head, and just note where you feel tightness, heat, heaviness or nothing. You don't need to interpret.
 
 *Be careful:* if paying attention to the body is unsettling or frightening, shorten it to one minute, open your eyes, or choose a neutral point (hand, foot).
+
+*If body attention is difficult.* If it is difficult or frightening to pay attention to your body (for example because of traumatic or dissociative experiences), do not force it. Choose an external anchor: look at three objects in the room, listen to three sounds, feel the floor under your feet, or hold a cool object in your hand. This is also attention, just starting from the outside. If even this stirs you up, stop and talk to a professional.
 
 ### 2. Gatekeeper question
 

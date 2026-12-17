@@ -37,7 +37,11 @@ The questionnaire reveals nothing about the origin, and several factors may play
 
 [kutatás] The overview on the sources of values (Sagiv and Schwartz, 2022) mentions culture, living conditions and personality, and relative stability by adulthood. The meta-analysis (Parks-Leduc et al., 2015; 60 studies) found no large relationship between values and the five traits.
 
-[kutatás] In three longitudinal studies, Bardi et al. (2014) saw that people's values already fit the new setting at the start of a life-stage change, and a stronger effect of the change appeared only with a major transformation.
+[kutatás] In three longitudinal studies (police recruits, psychology and business students, people moving from Poland to Britain), Bardi and colleagues (2014) saw that people's values fitted the new setting already at the start of the new life stage (self-selection), while the socialization effect was stronger when the transition affected more areas of life, for example with migration.
+
+[kutatás] According to the four longitudinal studies of Bardi and colleagues (2009), the greater the impact of life events, the greater the value change; age, taking life events into account, predicted change only slightly.
+
+[magyarázat] So your stimulation score may not be for life: bigger turning points (moving, a child, a new job) can shift it. This chapter does not claim how stimulation changes with age or across cultures: the review by Sagiv and Schwartz (2022) discusses similarities between cultures and the stability of values, but we could not verify the details from the abstract.
 
 [modell] One possible path is a lively temperament, for which a stimulus-poor environment is hard. Another is childhood: where curiosity was allowed and trying things out was natural, novelty was learned as safe. A third: where life was unpredictable, seeking excitement can be a kind of familiar terrain.
 
@@ -74,6 +78,8 @@ Maintaining cycle: boredom creates restlessness, the new thing dissolves it, and
 
 **Work.** It works well in a varied, fast-changing role, with more difficulty in repetitive, long processes.
 
+**Health, sleep, substances.** Novelty seeking can also affect physical health: late nights, postponing sleep, trying alcohol or other substances, dangerous sports or gambling can be easy but costly sources of excitement. The scale does not tell you whether this is so for you; if you notice that you risk your sleep, your health or your money for the excitement, it is worth looking at this honestly, and you can ask for help too.
+
 ## Strengths and blind spots
 
 *Strengths:* energy, initiative, adapting to change, tolerating uncertainty.
@@ -88,7 +94,9 @@ Maintaining cycle: boredom creates restlessness, the new thing dissolves it, and
 
 **Extraversion (bf.E).** Social liveliness and the stimulation value can differ: someone can be introverted and novelty-seeking.
 
-**Attention lapses.** If restlessness and stimulus-seeking get in the way of everything, it may have a different source, and it is worth discussing with a doctor or psychologist.
+**Sensation seeking and openness (bf.O).** Sensation seeking is a trait about seeking intense stimuli and experiences, while Big Five openness (bf.O) describes curiosity and receptiveness to new ideas. These are separate constructs with different instruments; the score of the stimulation value cannot be compared with them directly, even if they are close in content.
+
+**Attention problems or restlessness.** If restlessness and stimulus-seeking get in the way of everything (for example you cannot pay attention for long, or you keep losing the thread), it may have a different source, and it is worth discussing with a doctor or psychologist.
 
 ## Low, medium and high score {d}
 
@@ -191,6 +199,10 @@ Choose an everyday thing and deliberately keep it unchanged.
 Invite someone to an activity that is new to you.
 
 *Take care:* consider what the other person can handle.
+
+## When is it worth seeking help?
+
+If chasing excitement brings you into danger, for example through substance use, gambling, dangerous sports or reckless financial decisions, and you cannot stop, or if your sleep, your work or your relationships suffer because of it, talk to a family doctor or a psychologist. If the feeling that nothing is exciting enough comes with lasting low mood or emptiness, that is also a good reason to talk. In case of self-harming thoughts you can call the 116-123 Lelki Elsősegély helpline (Hungary) at any time, and in immediate danger 112.
 
 ## Literature and limitations {d}
 

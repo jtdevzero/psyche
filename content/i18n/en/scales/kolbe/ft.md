@@ -9,6 +9,8 @@ title: Follow Thru (Action Modes)
 
 [modell] In Kolbe's conative division, the Follow Thru expresses whether you put your work in order, build a system around it, and close things off one by one. In this version you get a value on a ten-point scale from six statements (1–3 resistant, 4–6 flexible, 7–10 initiating). Neither orderliness nor flexibility earns extra points, and the result is not the official Kolbe index, only a home-made measure in a similar spirit, from which you can get to know how you work.
 
+[modell] Conation (in Kolbe's view) is one of the three parts of the mind: cognition is knowing and thinking, affect is feeling and attitude, and conation is how you instinctively switch into action. The four modes: Fact Finder shows how you gather information, Follow Thru how you build order and sequence, Quick Start how you start things and improvise, Implementor how you deal with objects and space.
+
 [kérdés] When others do not keep to the order, what do you feel sooner: discomfort or relief?
 
 ## What the scale measures, and what it does not {d}
@@ -17,23 +19,25 @@ You rate six statements from 1 to 5. Building systems, templates, following thro
 
 [magyarázat] The commercial Kolbe A Index is forced-choice and legally protected, while this is a simple Likert series: we do not claim even a similarity. I found no publication on Hungarian validation.
 
-[kutatás] For the Kolbe model I found no scientific validation in PubMed; "conation" therefore appears here as a theoretical framework, not as a proven trait.
+[magyarázat] On 16 December 2026, searching PubMed for "Kolbe A Index," "Kolbe Conative Index" and "Kolbe conation" in the title and abstract returned zero hits, so "conation" appears here as a theoretical frame, not as a proven trait. The search covers one database; the negative statement means only this: we found no scientific validation.
 
 This does not reveal how conscientious, compulsive or skilled an organizer you are; it only sees how much at home you feel in a system. With six items, even a single answer can shift the result by a whole point.
 
 ## How it works {d}
 
-The essence of the Follow Thru mode is the need for predictability. If you know what comes next, you work better: the logical succession of steps gives calm, while an unfinished matter gives tension. Someone who acts this way gladly makes checklists, folder structures, schedules, and finds joy in finishing.
+[modell] The essence of the Follow Thru mode is the need for predictability. If you know what comes next, you work better: the logical succession of steps gives calm, while an unfinished matter gives tension. Someone who acts this way gladly makes checklists, folder structures, schedules, and finds joy in finishing.
 
-One possible cycle: order reduces uncertainty, which makes you efficient, so you cling even more to the system, and an unexpected change becomes harder and harder. On the opposite side, someone who is resistant in this mode feels constraint as a burden, runs on many threads at once, and often leaves many half-finished things behind.
+[modell] One possible cycle: order reduces uncertainty, which makes you efficient, so you cling even more to the system, and an unexpected change becomes harder and harder. On the opposite side, someone who is resistant in this mode feels constraint as a burden, runs on many threads at once, and often leaves many half-finished things behind.
 
 [modell] In the Kolbe view, the Follow Thru and the flexible, many-threaded style are both valuable; the tension arises from their mixing. In a team where one member writes lists and another improvises, finding the common tempo is the task.
 
-[kutatás] According to a 2009 series of experiments, people who often used several media at the same time were more sensitive to distracting stimuli and performed worse on a task-switching test (Ophir et al., 2009). A later publication containing two replications and a meta-analysis, however, called this association into question in laboratory tasks (Wiradhany and Nieuwenstein, 2017).
+[kutatás] A 2009 series of experiments (Ophir and colleagues) showed the distractor sensitivity of people who use several media in parallel; a later paper with two replications and a meta-analysis (Wiradhany and Nieuwenstein, 2017) cast doubt on the association in laboratory tasks.
 
 [magyarázat] This research is about the variety of media use, not about Kolbe modes; cautiously it shows only that the relationship between "I do more at once" and efficiency is disputed, so it is worth neither praising nor condemning.
 
-[kutatás] The meta-analysis on concrete "if this happens, then I do this" plans found a large effect on the achievement of goals in samples where people struggled with mental difficulties (Toli et al., 2016); for the Follow Thru this is useful because planning is its natural terrain.
+[kutatás] The meta-analysis on concrete "if this happens, then I do this" plans (Toli and colleagues, 2016) found a large effect on goal attainment in samples where people struggled with mental health problems (29 experiments, d+ = 0.99).
+
+[magyarázat] This is not about the Kolbe mode, nor about the Follow Thru. It only suggests that concrete planning may help in achieving goals; that this may be a particularly natural terrain for those in the Follow Thru mode is an assumption the study did not examine.
 
 ## Where it can come from {d}
 
@@ -101,7 +105,7 @@ Neither band is a ranking.
 
 ## Cases
 
-Kata, Levente and Gizella are fictional characters, with three possible situations.
+Kata, Levente, Gizella and Bence are fictional characters, with four possible situations.
 
 ### Kata, 41, logistics coordinator
 
@@ -145,7 +149,21 @@ Gizella keeps the morning routine, and leaves the afternoon free.
 
 [kérdés] Which part of your day would you protect, and what would you let go?
 
-**What do the three stories show together?** For Kata the topic was the reserve, for Levente the closing, for Gizella the protected routine. A system helps where it leaves room for change.
+### Bence, 29, graphic designer
+
+Bence falls in the resistant band: schedules constrain him, and he feels bad with deadline systems. Every month he tries a new project management program, and he always fails with it. One day he spent half an hour color-coding his tasks, and in the end felt he had only proven again that he "cannot work in a system." His sleep is getting worse, and because of evening anxiety he works until dawn.
+
+[példa] For Bence systems are not missing but pressing: every new system is another yardstick he can fail.
+
+> "What would be the smallest order that does not press?"
+> "Maybe just a list of three things a day."
+> "Then one such list is enough."
+
+For three weeks Bence keeps a three-item list. His anxiety eases; he has learned that a system can also be small. If the anxiety and the poor sleep stay for long, he should talk to a family doctor or a psychologist.
+
+[kérdés] Which system pressed on you most recently, and what would its smallest version have been?
+
+**What do the four stories show together?** For Kata the topic was the reserve, for Levente closure, for Gizella the protected routine, for Bence the small system. A system helps where it leaves room for change.
 
 ## Communication examples
 

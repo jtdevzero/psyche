@@ -14,7 +14,9 @@ updated: 2026-12-15
 
 [példa] Kata hétfő reggel a naptárat rendezi: mi mikor jár le, ki mire vár, melyik doboz hová kerül. Csak utána kezd el dolgozni, de onnan nem ragad el. Ha valaki közben három ügyet is a kezébe nyom, szinte fizikai kényelmetlenséget érez, és legszívesebben mindegyiket külön vinné végig.
 
-[modell] Kolbe konatív felosztásában a Rendszerező azt fejezi ki, hogy a munkádat sorrendbe szeded-e, rendszert építesz-e hozzá, és egyenként lezárod-e a dolgokat. Ebben a változatban hat állításból tízes skálás értéket kapsz (1–3 ellenálló, 4–6 rugalmas, 7–10 kezdeményező). Sem a rendezettség, sem a rugalmasság nem kap pluszpontot, és az eredmény nem a hivatalos Kolbe-index, csak egy hasonló szellemű, házi mérés, amelyből megismerheted a saját működésedet.
+[modell] Kolbe konatív felosztásában a Rendszerező azt fejezi ki, hogy a munkádat sorrendbe szeded-e, rendszert építesz-e hozzá, és egyenként lezárod-e a dolgokat. Ebben a változatban hat állításból tízes skálás értéket kapsz (1–3 ellenálló, 4–6 rugalmas, 7–10 kezdeményező). Sem a rendezettség, sem a rugalmasság nem kap pluszpontot, és az eredmény nem a hivatalos Kolbe-index, csak egy hasonló szellemű, helyi mérés, amelyből megismerheted a saját működésedet.
+
+[modell] A konáció (Kolbe felfogásában) a gondolkodás három része közül az egyik: a kogníció a tudás és a gondolkodás, az affektus az érzés és a hozzáállás, a konáció pedig az, ahogyan ösztönösen cselekvésre váltasz. A négy mód: a Tényfeltáró azt mutatja, hogyan gyűjtesz információt, a Rendszerező azt, hogyan építesz rendet és sorrendet, a Gyorsindító azt, hogyan indítasz el dolgokat és rögtönzöl, a Megvalósító azt, hogyan bánsz a tárgyakkal és a térrel.
 
 [kérdés] Amikor mások nem tartják a sorrendet, te mit érzel hamarabb: kényelmetlenséget vagy megkönnyebbülést?
 
@@ -22,25 +24,27 @@ updated: 2026-12-15
 
 Hat állítást értékelsz 1-től 5-ig. A rendszerépítés, a sablonok, a végigvitel, az ütemterv és a rend hiányának zavaró volta felfelé húz; két állítás fordított (a beosztás megköt; egyszerre sok szálon futsz, nem sorban), ezeknél az egyetértés levon. A végső szám az átlagból jön a (átlag − 1) / 4 × 9 + 1 képlettel, egészre kerekítve.
 
-[magyarázat] A kereskedelmi Kolbe A Index kényszerválasztásos és jogvédett, ez pedig egy egyszerű Likert-sor: hasonlóságot sem állítunk. Hazai validációról nem találtam közleményt.
+[magyarázat] A kereskedelmi Kolbe A Index kényszerválasztásos és jogvédett, ez pedig egy egyszerű Likert-sor: hasonlóságot sem állítunk. Hazai validációról nem ismerünk közleményt.
 
-[kutatás] A Kolbe-modellre PubMed-ben nem találtam tudományos validációt; a „konáció” ezért itt elméleti keretként szerepel, nem bizonyított tulajdonságként.
+[magyarázat] A PubMedben 2026. december 16-án a „Kolbe A Index”, „Kolbe Conative Index” és „Kolbe conation” kifejezésekre a címben és az absztraktban egyaránt nulla találatot kaptunk, ezért a „konáció” itt elméleti keretként szerepel, nem bizonyított tulajdonságként. A keresés egy adatbázist fed le, a tagadó állítás ennyit jelent: nem találtunk tudományos validációt.
 
 Ebből nem derül ki, mennyire vagy lelkiismeretes, kényszeres vagy ügyes szervező; csak azt látja, mennyire érzed otthonosnak a rendszert. Hat tétel mellett egyetlen válasz is egy egész ponttal elmozdíthatja az eredményt.
 
 ## Hogyan működik {d}
 
-A Rendszerező mód lényege a kiszámíthatóság igénye. Ha tudod, mi következik, jobban dolgozol: a lépések logikus egymásutánja nyugalmat ad, a félbemaradt ügy viszont feszültséget. Aki így cselekszik, szívesen készít ellenőrzőlistát, mappaszerkezetet, ütemtervet, és a befejezésben talál örömöt.
+[modell] A Rendszerező mód lényege a kiszámíthatóság igénye. Ebben a felfogásban, ha tudod, mi következik, lehet, hogy jobban dolgozol: a lépések logikus egymásutánja nyugalmat adhat, a félbemaradt ügy viszont feszültséget. Aki így cselekszik, szívesen készít ellenőrzőlistát, mappaszerkezetet, ütemtervet, és a befejezésben találhat örömöt.
 
-Egy lehetséges kör: a rend csökkenti a bizonytalanságot, ettől hatékony vagy, ezért még jobban ragaszkodsz a rendszerhez, így a váratlan változás egyre nehezebb. Ellenkező oldalon, aki ebben a módban ellenálló, az a megkötést érzi tehernek, sok szálon fut egyszerre, és gyakran sok félkész dolgot hagy maga mögött.
+[modell] Egy lehetséges kör: a rend csökkenti a bizonytalanságot, ettől hatékony vagy, ezért még jobban ragaszkodsz a rendszerhez, így a váratlan változás egyre nehezebb. Ellenkező oldalon, aki ebben a módban ellenálló, az lehet, hogy a megkötést érzi tehernek, sok szálon fut egyszerre, és sok félkész dolgot hagyhat maga mögött.
 
 [modell] A Kolbe-féle felfogásban a Rendszerező és a rugalmas, sok szálon futó stílus egyaránt értékes; a feszültség a keveredésükből adódik. Egy csapatban, ahol az egyik tag listát ír, a másik rögtönöz, a közös tempó megtalálása a feladat.
 
-[kutatás] Egy 2009-es kísérletsorozat szerint a gyakran több médiát párhuzamosan használók érzékenyebbek voltak a zavaró ingerekre, és rosszabbul teljesítettek a feladatváltás tesztjén (Ophir és mtsai, 2009). Egy későbbi két ismétlést és metaanalízist tartalmazó közlemény viszont kétségbe vonta ezt az összefüggést a laboratóriumi feladatokban (Wiradhany és Nieuwenstein, 2017).
+[kutatás] A több médiát párhuzamosan használók zavaróinger-érzékenységét egy 2009-es kísérletsorozat (Ophir és mtsai) mutatta ki, egy későbbi két ismétlést és metaanalízist tartalmazó közlemény (Wiradhany és Nieuwenstein, 2017) viszont kétségbe vonta az összefüggést laboratóriumi feladatokban.
 
-[magyarázat] Ez a kutatás a médiahasználat sokrétűségéről szól, nem a Kolbe-módokról; óvatosan annyit mutat, hogy a „többet csinálok egyszerre” és a hatékonyság kapcsolata vitatott, tehát nem érdemes sem dicsérni, sem elítélni.
+[magyarázat] Ez a médiahasználatról szól, nem a Kolbe-módokról; csak annyit jelez, hogy a „többet csinálok egyszerre” és a hatékonyság kapcsolata vitatott, tehát nem érdemes sem dicsérni, sem elítélni.
 
-[kutatás] A konkrét „ha ez történik, akkor ezt teszem” tervekről szóló metaanalízis nagy hatást talált a célok megvalósulására olyan mintákban, ahol az emberek mentális nehézségekkel küzdöttek (Toli és mtsai, 2016); a Rendszerezőnek ez azért hasznos, mert a tervezés természetes terepe.
+[kutatás] A konkrét „ha ez történik, akkor ezt teszem” tervekről szóló metaanalízis (Toli és mtsai, 2016) nagy hatást talált a célok megvalósulására olyan mintákban, ahol az emberek mentális nehézségekkel küzdöttek (29 kísérlet, d+ = 0,99).
+
+[magyarázat] Ez nem a Kolbe-módról szól, és a Rendszerezőről sem. Annyit jelez, hogy a konkrét tervezés segíthet a célok megvalósításában; hogy ez a Rendszerező módban lévőknek különösen természetes terep lehet, az feltevés, amelyet a vizsgálat nem vizsgált.
 
 ## Honnan alakulhat ki {d}
 
@@ -66,11 +70,11 @@ A háttérben sokszor a stabilitás, az átláthatóság és a lezárás szüks�
 
 ## Életterületek
 
-**Párkapcsolat.** A közös rutin biztonság, de a spontaneitás nehezebb; érdemes beszélni arról, kinek mit jelent a rend.
+**Párkapcsolat.** A közös rutin biztonság, de a spontaneitás nehezebb; érdemes beszélni arról, kinek mit jelent a rend. Például ha a heti közös vacsora mindig vasárnap este van, de a párod hirtelen programot javasol, kérdezd meg: „Mit tudunk megtartani a tervből, és mit engedhetünk el?”
 
-**Család.** A napirend, bevásárlólista, beosztás segíti a gyerekes hétköznapokat.
+**Család.** A napirend, bevásárlólista, beosztás segíti a gyerekes hétköznapokat. Ha a gyerek reggel nem tartja a sorrendet, nem feltétlenül ellenkezik: lehet, hogy neki a rend más jelet jelent.
 
-**Munka.** Folyamatok, ütemtervek, minőségellenőrzés: itt a mód erőforrás.
+**Munka.** Folyamatok, ütemtervek, minőségellenőrzés: itt a mód erőforrás. Ha váratlan feladat érkezik, az első lépés lehet egy sorrend felállítása: mit teszel előbb, mit később, mi marad ki.
 
 **Barátság.** A pontos előzetes egyeztetést kedveled, a „majd meglátjuk” nehezebb.
 
@@ -108,7 +112,7 @@ Egyik sáv sem rangsor.
 
 ## Esetek
 
-Kata, Levente és Gizella fiktív alakok, három lehetséges helyzettel.
+Kata, Levente, Gizella és Bence fiktív alakok, négy lehetséges helyzettel.
 
 ### Kata, 41 éves, logisztikai koordinátor
 
@@ -152,7 +156,21 @@ Gizella a reggeli rutint megtartja, a délutánt szabadon hagyja.
 
 [kérdés] Melyik részét védenéd a napodnak, és mit engednél el?
 
-**Mit mutat a három történet együtt?** Katánál a tartalék, Leventénél a lezárás, Gizellánál a védett rutin volt a téma. A rendszer ott segít, ahol hagy helyet a változásnak.
+### Bence, 29 éves, grafikus
+
+Bence az ellenálló sávba esik: a beosztások megkötik, a határidős rendszerektől rosszul érzi magát. Minden hónapban új projektkezelő programot próbál, és mindig elbukik rajta. Egy napon fél órát töltött azzal, hogy a feladatait színekkel jelölje, és a végén úgy érezte, hogy csak megint azt bizonyította be, hogy „nem tud rendszerben dolgozni”. Az alvása romlik, az esti szorongás miatt hajnalig dolgozik.
+
+[példa] Bencénél a rendszerek nem hiányoznak, hanem szorítanak: minden új rendszer egy újabb mérce, amelyen elbukhat.
+
+> „Mi lenne a legkisebb rend, amely nem szorít?”
+> „Talán csak egy lista három dologról naponta.”
+> „Akkor elég egy ilyen.”
+
+Bence három hétig három tételes listát vezet. A szorongása enyhül; azt tanulta meg, hogy a rendszer lehet kicsi is. Ha a szorongás és a rossz alvás tartósan marad, érdemes háziorvossal vagy pszichológussal beszélnie.
+
+[kérdés] Melyik rendszer szorított meg utoljára, és mi lett volna a legkisebb változata?
+
+**Mit mutat a négy történet együtt?** Katánál a tartalék, Leventénél a lezárás, Gizellánál a védett rutin, Bencénél a kis rendszer volt a téma. A rendszer ott segít, ahol hagy helyet a változásnak.
 
 ## Kommunikációs példák
 
@@ -205,6 +223,6 @@ Ha a rend igénye kényszeres ellenőrzésbe, órákig tartó ismételgetésbe c
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A ha-akkor tervek metaanalízise (Toli és mtsai, 2016) a gyakorlati javaslat háttere; a médiamultitasking-kutatások (Ophir és mtsai, 2009; Wiradhany és Nieuwenstein, 2017) nem a Kolbe-módról szólnak, és az eredményük vitatott. Magát a modellt kutatás nem támasztja alá, amit PubMed-en találtam.
+[kutatás] A ha-akkor tervek metaanalízise (Toli és mtsai, 2016) a gyakorlati javaslat háttere; a médiamultitasking-kutatások (Ophir és mtsai, 2009; Wiradhany és Nieuwenstein, 2017) nem a Kolbe-módról szólnak, és az eredményük vitatott. Magát a modellt a PubMedben végzett keresésünk szerint publikált kutatás nem támasztja alá.
 
-A Kolbe A Index védett, kereskedelmi eszköz; ez a helyi hatpontos változat nem azonos vele, egyezést nem állítunk. Magyar validációt nem találtam, a sávokat kézzel húztuk, szakmai szemle nem volt. A konáció modell, nem biztos tény, és a Rendszerező nem típus. Ha a téma tartósan nyomaszt, beszélj szakemberrel; a 116-123 bármikor hívható, veszélyben a 112.
+A Kolbe A Index védett, kereskedelmi eszköz; ez a helyi hatpontos változat nem azonos vele, egyezést nem állítunk. Magyar validációról nem tudunk, a sávokat kézzel húztuk, szakmai szemle nem volt. A konáció modell, nem biztos tény, és a Rendszerező nem típus. Ha a téma tartósan nyomaszt, beszélj szakemberrel; a 116-123 bármikor hívható, veszélyben a 112.

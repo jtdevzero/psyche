@@ -27,6 +27,8 @@ The friends subscale is about dependability and shareability. It does not measur
 
 [magyarázat] According to Uchino (2009), it is worth treating separately what you perceive as support and what you actually receive: they may have different antecedents and mechanisms. A high friends score therefore does not automatically mean that you received a lot of help.
 
+[magyarázat] Online and long-distance friendship can also be supportive: an exchange of messages, a shared game or a video call can also give the feeling that you can count on someone. The MSPSS does not distinguish whether you reach the friend in person or online, so this does not show in the score. If the question is whether an online relationship "counts", your own experience is decisive: how much you feel you can count on it.
+
 ## Where it can come from {d}
 
 [modell] One route is the way friendships were built: who found it easy to take the initiative in childhood and adolescence, and what you learned about how risky honesty is. The second is life situation: a move, having a child, a change of job or illness can rearrange the circle of friends. The third is the standard: if we expect perfect availability from a friend, we are easily disappointed.
@@ -50,25 +52,35 @@ After a success or a failure, on a birthday, after a longer break, or when someo
 
 ## Areas of life
 
-**Partnership:** friends can give separate support alongside the relationship, especially in conflict. **Work:** a friendship at work helps, but can be hard too when the topic is work. **Family:** friends often complement family support. **Community:** groups, sport or a hobby can also bring friendship, which the MSPSS does not distinguish from the rest.
+**Partnership.** Friends can give separate support alongside the relationship, especially in conflict: there are things that are easier to tell a friend than a partner.
+
+**Work.** A friendship at work helps, but can be hard too when the topic is work. For example, a colleague you have lunch with is not necessarily the one you would also tell your worry about the boss.
+
+**Family.** Friends often complement family support, and you can share things with them where this is hard in the family.
+
+**Community.** Groups, sport or a hobby can also bring friendship, for example a running club or a choir, which the MSPSS does not distinguish from the rest.
 
 ## Strengths and blind spots
 
-With a high mean, friends are a resource, and time together can do good in itself. The blind spot is that behind satisfaction there can be superficiality: you get along with everyone but are deep with no one. With a lower mean, independence and confident solitude are strengths; the blind spot is that you may unnoticed leave out the relationships that could deepen.
+With a high mean, friends are a resource, and time together can do good in itself. The blind spot is that behind satisfaction there can be superficiality: you get along with everyone but are deep with no one.
 
-[magyarázat] The four statements of the friends subscale are about support from the circle of friends: help, emotional backing, dependability in trouble and whether you can talk through your troubles with friends. This number is your own perception, not an evaluation of your friendships. Someone who keeps in touch with many people can also feel that there is nobody to count on, and someone with few can feel it is enough.
+[magyarázat] With a lower mean, independence or the comfort of being alone may also be present, but this is only an assumption, and it does not belittle the low perceived support: if a sense of lack lies behind it, take it seriously. The blind spot is that you may unnoticed leave out the relationships that could deepen.
 
 [kérdés] Who are the friends you find it easiest to turn to after a bad day, and when did you last reach out to someone for this purpose?
 
 ## Distinctions
 
+**Friends, family and significant other.** The mspss.FA and mspss.SO are made on the same 1–7 scale, with the same instrument, four items each, so the means of the three subscales can be compared: if the friends' mean is lower than the family's or the significant other's, it shows that your perceived support is not evenly distributed across the three sources. This does not mean that one source is "better", only where you feel it is stronger.
+
 **Friends and the number of friends.** The MSPSS does not count the quantity of relationships. **Friends and social anxiety.** The BFNE-II measures fear of judgment; this can hinder opening up, but it is not the same as perceiving support. **Friends and loneliness.** The sense of lack is asked by the UCLA-3; someone can be lonely even with friendly support, especially if an important relationship is absent.
 
 ## Low, medium and high score {d}
 
-The three descriptions are tied to equal thirds of the seven-point scale. This is our own orientation division, not a cutoff from the literature.
+The three descriptions are tied to equal thirds of the seven-point scale: up to 3.0, above 3.0 up to 5.0, and above 5.0. This is our own, local, orientation division, not a cutoff from the literature.
 
 **Lower mean:** you feel you can count on your friends little right now, or you have few such relationships. **Medium mean:** there are people you can count on, but not in every situation or not on everyone. **Higher mean:** you can lean on your friends and can share your difficulties with them too.
+
+Two concrete examples: 3.0 means that on average you stand at "mildly disagree" for the four statements, that is, you feel you can count on your friends little right now; 6.5 means that for almost everything your answer is "strongly" or "very strongly agree." Neither rates the quality of your friendships: it shows how available you feel the support to be.
 
 ## Cases
 

@@ -9,6 +9,8 @@ title: Systematiker (Handlungsmodi)
 
 [modell] In Kolbes konativer Einteilung drückt der Systematiker (Follow Thru) aus, ob du deine Arbeit in eine Reihenfolge bringst, ein System dafür aufbaust und die Dinge nacheinander abschließt. In dieser Fassung erhältst du aus sechs Aussagen einen Wert auf einer Zehnerskala (1–3 widerstehend, 4–6 flexibel, 7–10 initiierend). Weder Ordentlichkeit noch Flexibilität bekommt einen Pluspunkt, und das Ergebnis ist nicht der offizielle Kolbe-Index, sondern nur eine hausgemachte Messung in ähnlichem Geist, mit der du deine eigene Arbeitsweise kennenlernen kannst.
 
+[modell] Die Konation (in Kolbes Sicht) ist einer der drei Teile des Denkens: Kognition ist Wissen und Denken, Affekt ist Fühlen und Haltung, Konation ist, wie du instinktiv ins Handeln wechselst. Die vier Modi: Der Faktenfinder zeigt, wie du Informationen sammelst, der Systematiker, wie du Ordnung und Reihenfolge aufbaust, der Schnellstarter, wie du Dinge anstößt und improvisierst, der Umsetzer, wie du mit Gegenständen und Raum umgehst.
+
 [kérdés] Wenn andere die Reihenfolge nicht einhalten, was spürst du eher: Unbehagen oder Erleichterung?
 
 ## Was die Skala misst und was nicht {d}
@@ -17,23 +19,25 @@ Du bewertest sechs Aussagen von 1 bis 5. Systemaufbau, Vorlagen, Durchhalten bis
 
 [magyarázat] Der kommerzielle Kolbe A Index ist ein Forced-Choice-Instrument und rechtlich geschützt, dies hier dagegen eine einfache Likert-Reihe: Wir behaupten nicht einmal eine Ähnlichkeit. Zu einer ungarischen Validierung habe ich keine Veröffentlichung gefunden.
 
-[kutatás] Zum Kolbe-Modell habe ich in PubMed keine wissenschaftliche Validierung gefunden; „Konation" erscheint hier deshalb als theoretischer Rahmen, nicht als bewiesene Eigenschaft.
+[magyarázat] Am 16. Dezember 2026 ergab die Suche in PubMed nach „Kolbe A Index“, „Kolbe Conative Index“ und „Kolbe conation“ in Titel und Abstract null Treffer, daher erscheint die „Konation“ hier als theoretischer Rahmen, nicht als bewiesene Eigenschaft. Die Suche deckt eine Datenbank ab; die negative Aussage bedeutet nur: Wir haben keine wissenschaftliche Validierung gefunden.
 
 Daraus lässt sich nicht ablesen, wie gewissenhaft, zwanghaft oder geschickt du als Organisator bist; es sieht nur, wie heimisch du dich in einem System fühlst. Bei sechs Items kann schon eine einzelne Antwort das Ergebnis um einen ganzen Punkt verschieben.
 
 ## Wie es wirkt {d}
 
-Das Wesen des Modus Systematiker ist das Bedürfnis nach Berechenbarkeit. Wenn du weißt, was als Nächstes kommt, arbeitest du besser: Die logische Abfolge der Schritte gibt Ruhe, eine unfertige Sache dagegen Spannung. Wer so handelt, macht gern Checklisten, Ordnerstrukturen, Zeitpläne und findet Freude am Abschließen.
+[modell] Das Wesen des Modus Systematiker ist das Bedürfnis nach Berechenbarkeit. Wenn du weißt, was als Nächstes kommt, arbeitest du besser: Die logische Abfolge der Schritte gibt Ruhe, eine unfertige Sache dagegen Spannung. Wer so handelt, macht gern Checklisten, Ordnerstrukturen, Zeitpläne und findet Freude am Abschließen.
 
-Ein möglicher Kreislauf: Ordnung verringert Unsicherheit, dadurch bist du effizient, deshalb hältst du noch stärker am System fest, und eine unerwartete Änderung wird immer schwerer. Auf der Gegenseite empfindet jemand, der in diesem Modus widerstehend ist, die Bindung als Last, läuft auf vielen Fäden gleichzeitig und lässt oft viele halbfertige Dinge hinter sich.
+[modell] Ein möglicher Kreislauf: Ordnung verringert Unsicherheit, dadurch bist du effizient, deshalb hältst du noch stärker am System fest, und eine unerwartete Änderung wird immer schwerer. Auf der Gegenseite empfindet jemand, der in diesem Modus widerstehend ist, die Bindung als Last, läuft auf vielen Fäden gleichzeitig und lässt oft viele halbfertige Dinge hinter sich.
 
 [modell] In der Kolbe-Auffassung sind der Systematiker und der flexible, vielfädige Stil beide wertvoll; die Spannung entsteht aus ihrer Vermischung. In einem Team, in dem ein Mitglied Listen schreibt und ein anderes improvisiert, besteht die Aufgabe darin, das gemeinsame Tempo zu finden.
 
-[kutatás] Nach einer Versuchsreihe von 2009 waren Menschen, die oft mehrere Medien gleichzeitig nutzten, empfindlicher für ablenkende Reize und schnitten in einem Aufgabenwechsel-Test schlechter ab (Ophir et al., 2009). Eine spätere Veröffentlichung mit zwei Wiederholungen und einer Metaanalyse stellte diesen Zusammenhang in Laboraufgaben dagegen infrage (Wiradhany und Nieuwenstein, 2017).
+[kutatás] Eine Versuchsreihe von 2009 (Ophir und Kollegen) zeigte die Ablenkungsempfindlichkeit von Menschen, die mehrere Medien parallel nutzen; eine spätere Arbeit mit zwei Replikationen und einer Metaanalyse (Wiradhany und Nieuwenstein, 2017) stellte den Zusammenhang in Laboraufgaben in Frage.
 
 [magyarázat] Diese Forschung handelt von der Vielfalt der Mediennutzung, nicht von Kolbe-Modi; vorsichtig zeigt sie nur, dass der Zusammenhang zwischen „ich mache mehr gleichzeitig" und Effizienz umstritten ist, es lohnt sich also weder zu loben noch zu verurteilen.
 
-[kutatás] Die Metaanalyse zu konkreten „wenn das passiert, dann tue ich das"-Plänen fand eine große Wirkung auf die Zielerreichung in Stichproben, in denen Menschen mit psychischen Schwierigkeiten zu kämpfen hatten (Toli et al., 2016); für den Systematiker ist das nützlich, weil Planung sein natürliches Terrain ist.
+[kutatás] Die Metaanalyse zu konkreten „Wenn das passiert, dann tue ich das“-Plänen (Toli und Kollegen, 2016) fand eine große Wirkung auf die Zielerreichung in Stichproben von Menschen mit psychischen Schwierigkeiten (29 Experimente, d+ = 0,99).
+
+[magyarázat] Das betrifft weder den Kolbe-Modus noch den Systematiker. Es deutet nur an, dass konkretes Planen beim Erreichen von Zielen helfen kann; dass dies für Menschen im Modus des Systematikers ein besonders natürliches Terrain sein könnte, ist eine Annahme, die die Studie nicht untersucht hat.
 
 ## Woher es sich entwickeln kann {d}
 
@@ -101,7 +105,7 @@ Keiner der Bereiche ist eine Rangfolge.
 
 ## Fallbeispiele
 
-Kata, Levente und Gizella sind fiktive Figuren, mit drei möglichen Situationen.
+Kata, Levente, Gizella und Bence sind fiktive Figuren, mit vier möglichen Situationen.
 
 ### Kata, 41 Jahre, Logistikkoordinatorin
 
@@ -145,7 +149,21 @@ Gizella behält die Morgenroutine und lässt den Nachmittag frei.
 
 [kérdés] Welchen Teil deines Tages würdest du schützen, und was würdest du loslassen?
 
-**Was zeigen die drei Geschichten zusammen?** Bei Kata war die Reserve das Thema, bei Levente der Abschluss, bei Gizella die geschützte Routine. Ein System hilft dort, wo es Platz für Veränderung lässt.
+### Bence, 29 Jahre, Grafiker
+
+Bence fällt in das ablehnende Band: Zeitpläne schränken ihn ein, und mit Fristensystemen fühlt er sich schlecht. Jeden Monat probiert er ein neues Projektmanagement-Programm aus, und immer scheitert er daran. Eines Tages verbrachte er eine halbe Stunde damit, seine Aufgaben farblich zu markieren, und hatte am Ende das Gefühl, nur wieder bewiesen zu haben, dass er „nicht in einem System arbeiten kann“. Sein Schlaf wird schlechter, und wegen der Abendangst arbeitet er bis zum Morgengrauen.
+
+[példa] Bei Bence fehlen die Systeme nicht, sie drücken: Jedes neue System ist ein weiterer Maßstab, an dem er scheitern kann.
+
+> „Was wäre die kleinste Ordnung, die nicht drückt?“
+> „Vielleicht nur eine Liste mit drei Dingen pro Tag.“
+> „Dann reicht eine solche Liste.“
+
+Drei Wochen lang führt Bence eine Liste mit drei Punkten. Seine Angst lässt nach; er hat gelernt, dass ein System auch klein sein kann. Bleiben die Angst und der schlechte Schlaf lange bestehen, sollte er mit einem Hausarzt oder einer Psychologin sprechen.
+
+[kérdés] Welches System hat dich zuletzt eingeengt, und was wäre seine kleinste Version gewesen?
+
+**Was zeigen die vier Geschichten zusammen?** Bei Kata war das Thema die Reserve, bei Levente der Abschluss, bei Gizella die geschützte Routine, bei Bence das kleine System. Ein System hilft dort, wo es Raum für Veränderung lässt.
 
 ## Kommunikationsbeispiele
 

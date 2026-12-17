@@ -25,9 +25,11 @@ Hierher gehören fünfzehn Items (im Fragebogen die mit den Nummern 29–39 und 
 
 [modell] Nach dem Dual-Control-Modell entsteht die sexuelle Reaktion aus dem Gleichgewicht zweier Systeme: dem Gaspedal (Erregung) und zwei Arten von Bremsen. SIS1 rührt von der Angst vor der Leistung her, SIS2 daher, dass die Situation „nicht passt“. Letztere ist eine Art Umwelt- und Moralbewertung: Ist die Situation nicht sicher, fährt das System zurück.
 
-Die Funktionsweise ist einfach: Aufmerksamkeit und Bewertung. Das Gehirn prüft die Situation (wer hört mit, was könnte daraus werden, was empfindet der andere), und findet es ein Gefahrensignal, wendet sich die Aufmerksamkeit von dem ab, was die Erregung nährt. Das geht schnell und oft unbewusst, weshalb sich hinterher nicht immer sagen lässt, warum die Stimmung „weg war“.
+[magyarázat] Eine mögliche Deutung: Aufmerksamkeit und Bewertung. Gibt es in der Situation ein Warnsignal (wer kann es hören, was kann daraus werden, was empfindet der andere), kann sich die Aufmerksamkeit von dem abwenden, was die Erregung nährt. Das geht schnell und oft unbewusst, deshalb lässt sich hinterher nicht immer sagen, warum die Stimmung "weg" war.
 
 [kutatás] In dem Laborexperiment von Janssen und Kollegen (40 Männer) reagierte die Gruppe mit niedrigem SIS2 auf bedrohliche Filme körperlich stärker als die mit hohem, bei ungefährlichem Material gab es dagegen keinen Unterschied. In den Fragebogenstudien von Bancroft und Kollegen ging niedriges SIS2 mit mehr riskantem Sex ohne Schutz einher, sowohl bei schwulen als auch bei heterosexuellen Männern.
+
+[kutatás] Laut der Übersicht von Bancroft und Kollegen (2009) sind "normale" Ausprägungen der Hemmungsneigung anpassungsfähig. Laut der Zusammenfassung von Janssen und Bancroft (2023), die 152 Veröffentlichungen auswertet, spielt sexuelle Hemmung eine Rolle bei Funktionsstörungen, Risikoverhalten und Aggression, oft in Wechselwirkung mit der Erregung.
 
 [magyarázat] Die schützende Rolle von SIS2 ist also eine akzeptable Annahme, folgt aber aus Durchschnittswerten, und ein Laborraum ist kein Schlafzimmer.
 
@@ -37,7 +39,9 @@ Was bei dir diese Bremsung hervorgebracht hat, ist aus den Antworten nicht zu er
 
 [modell] Eine ist die Konstitution und das Temperament: Wer generell vorsichtiger ist, bemerkt Risiken empfindlicher. Die zweite ist das Lernen: Eine unangenehme Situation (Ertapptwerden, der Schreck wegen einer ungewollten Schwangerschaft, Beschämung) kann sich tief einprägen. Die dritte sind Werte und Erziehung: Wo du strenge Regeln über Sexualität gelernt hast, wirken moralische Signale unter Umständen stärker. Die vierte ist die aktuelle Lebenssituation: ein kleines Kind im Nebenzimmer, eine dünne Wand, eine unsichere Beziehung.
 
-[kutatás] In der polnischen Studie hing SIS2 nicht mit dem Alter zusammen, SIS1 dagegen schon. Nach den Daten von 2045 Studierenden von Carpenter und Kollegen zeigten Frauen im Durchschnitt eine höhere Hemmung und eine geringere Erregungsneigung als Männer.
+[kutatás] Nach den Daten von Carpenter und Kollegen von 2045 Studierenden (1067 Frauen und 978 Männer) zeigten Frauen im Durchschnitt höhere Hemmung und eine geringere Erregungsneigung als Männer.
+
+[magyarázat] Die Skala wurde für Männer entwickelt, für Frauen entstand ein eigener Fragebogen (SESII-W) (Bancroft und Kollegen, 2009). Eine Validierung für nicht-binäre Menschen oder gleichgeschlechtliche Beziehungen ist uns nicht bekannt; lies die Wörter "Frau" und "Partner" daher auf deine eigene Situation übertragen und deute die Zahl vorsichtiger.
 
 [magyarázat] Daraus lässt sich nicht herauslesen, welche Erfahrung hinter einem individuellen hohen Wert steht. Auch auf eine Verletzung in der Kindheit lässt sich nicht schließen.
 
@@ -78,9 +82,11 @@ SIS2 tritt typischerweise an einem fremden Ort, zwischen dünnen Wänden, neben 
 
 **Körperliche Gesundheit und Gewohnheiten.** Steht hinter der Hemmung eine anhaltende Angst vor Ansteckung, können ärztliche Aufklärung und Tests die Angst lösen.
 
+**Schwangerschaft, Krankheit, Medikamente.** Nach Schwangerschaft oder Geburt können Angst, Schmerz und Müdigkeit eigens bremsen; bei chronischer Krankheit die Erschöpfung; manche Medikamente können als Nebenwirkung auch das Verlangen beeinflussen. Dann kann die behandelnde Ärztin helfen; setze Medikamente nicht eigenmächtig ab.
+
 ## Stärken und blinde Flecken
 
-*Stärken.* Ein höherer SIS2-Wert zeigt oft Sorgfalt, Verantwortungsgefühl und Aufmerksamkeit für den anderen an. Wer auf Folgen empfindlich achtet, gerät seltener in riskante Situationen, und auch das Gegenüber kann sich sicher fühlen.
+[magyarázat] *Stärken.* Ein höherer SIS2-Wert zeigt oft Sorgfalt, Verantwortungsgefühl und Aufmerksamkeit für den anderen an. Wer auf Folgen empfindlich achtet, gerät seltener in riskante Situationen, und auch das Gegenüber kann sich sicher fühlen.
 
 *Blinde Flecken.* Zu viel Vorsicht kann das Erleben nehmen, und der andere vermisst vielleicht Spontaneität. Ein weiterer blinder Fleck: Du kannst die äußeren Bedingungen auch als Vorwand benutzen, wenn in Wirklichkeit etwas anderes (Scham, Leistungsangst) bremst. Ein dritter: Ist SIS2 sehr niedrig, kann das Risiko aus dem Blick geraten, was ebenfalls etwas Aufmerksamkeit verdient.
 
@@ -93,6 +99,8 @@ SIS2 tritt typischerweise an einem fremden Ort, zwischen dünnen Wänden, neben 
 **SIS2 und Bindungsangst.** Wenn die Unsicherheit über den emotionalen Zustand des Gegenübers das stärkste Item ist, lohnt es sich, auch die Bindungsskalen anzuschauen.
 
 **Funktionsprobleme.** Ein hoher SIS2-Wert beweist nichts, ein niedriger schließt nichts aus: Das ist kein diagnostisches Instrument.
+
+**Angst, Trauma und Schmerz.** Anhaltende sexuelle Angst, die Erinnerung an belastende Erlebnisse oder Schmerzen bei der Intimität (zum Beispiel Vaginismus, Dyspareunie) sind nicht dasselbe wie ein hoher SIS2-Wert, und die Skala misst sie nicht; eine Ärztin oder ein Sexualtherapeut kann sie abklären.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
@@ -120,8 +128,6 @@ Die drei Bereiche sind eine lokale Hilfe, keine Schwelle aus der Fachliteratur: 
 
 Ákos und seine Freundin mieten für das Wochenende ein Zimmer in einem kleinen Gästehaus. Ákos ist zuerst überrascht, wie viel leichter es ist.
 
-Was sehen wir daran? Neben der Lösung der äußeren Umstände hat auch das offene Gespräch geholfen.
-
 [kérdés] Was bräuchte es, damit die Situation für dich sicher genug ist?
 
 ### Tibor, 41 Jahre, Vater von drei Kindern
@@ -135,8 +141,6 @@ Wegen der Kinder sind Tibor und seine Frau selten zu zweit. Auch hinter der gesc
 
 Tibor und seine Frau bitten die Großeltern, die Kinder zu nehmen. Danach sagt Tibor, die Ruhe habe einen größeren Unterschied gemacht, als er gedacht hatte.
 
-Was sehen wir daran? Ein wenig Organisation löste, was monatelang unbewältigbar schien.
-
 [kérdés] Wen könntest du um Hilfe bitten, um die Umstände herzustellen?
 
 ### Gyula, 66 Jahre, Witwer
@@ -149,8 +153,6 @@ Gyula ist seit zwei Jahren Witwer und lernt jetzt jemanden kennen. Die emotional
 > „Mir geht es genauso. Und ich habe auch ein bisschen Angst.“
 
 Gyula und seine Partnerin gehen gemeinsam zum Hausarzt, um sich zu informieren. Danach gehen sie langsamer, aber ruhiger vor.
-
-Was sehen wir daran? Das offene Gespräch und die ärztliche Aufklärung verringerten die Unsicherheit.
 
 [kérdés] Was möchtest du vom anderen wissen, um dich sicher zu fühlen?
 

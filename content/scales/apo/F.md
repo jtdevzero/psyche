@@ -12,9 +12,9 @@ updated: 2026-12-15
 
 ## Röviden {r}
 
-[példa] Kinga és a barátnője hónapokkal ezelőtt összevesztek egy lemondott nyaralás miatt. Azóta a másik két alkalommal is bocsánatot kért Kingától, de mindig körülírva: „nem akartam, hogy rossz legyen”. Kinga hiányolta a mondatot, amelyben a barátnő egyenesen megkérdezi, megbocsát-e neki.
+[példa] Kinga és a barátnője hónapokkal ezelőtt összevesztek egy lemondott nyaralás miatt. A barátnője azóta még kétszer is bocsánatot kért tőle, de mindig körülírva: „nem akartam, hogy rossz legyen”. Kinga hiányolta a mondatot, amelyben a barátnő egyenesen megkérdezi, megbocsát-e neki.
 
-[modell] A Chapman–Thomas-féle modellben a „bocsánat kérése” az a bocsánatkérési nyelv, amely szerint a sértett félnek ki kell mondani a kérdést is: „megbocsátasz?”. Ez a nyelv a lezárás aktusára figyel. Nem elég, hogy a másik sajnálja és vállalja, ami történt: azt várod, hogy a megbocsátás döntését rád bízza, és ezt ki is mondja.
+[modell] A Chapman–Thomas-féle modellben a „bocsánat kérése” az a bocsánatkérési nyelv, amely szerint a bocsánatot kérőnek ki kell mondania a kérdést is: „megbocsátasz?”. Ez a nyelv a lezárás aktusára figyel. Nem elég, hogy a másik sajnálja és vállalja, ami történt: azt várod, hogy a megbocsátás döntését rád bízza, és ezt ki is mondja.
 
 [magyarázat] Ha ez a nyelved, a kimondott kérdés visszaadja a kontrollt: te döntesz, mikor és hogyan zárod le. Alacsony pontszámnál lehet, hogy a kérdést túl nagy nyomásnak érzed.
 
@@ -24,29 +24,35 @@ updated: 2026-12-15
 
 A kérdőív húsz páros választásból áll, és mindegyikben két bocsánatkérési mondat közül azt jelölöd, amelyik hitelesebb. A „bocsánat kérése” mondat nyolc alkalommal szerepel, tehát a pontszám 0-tól 8-ig terjed: azt mutatja, hányszor választottad a formális kérést, például a „kérlek, bocsáss meg” vagy a „megbocsátasz?” típusú mondatot.
 
-A párok egymással versengenek, ezért a pontszám relatív: ha többet választasz ebből, kevesebbet az Őszinte megbánásból vagy a Jóvátételből. Nem derül ki belőle, hogy neked mennyire fontos a bocsánat, mennyire adsz könnyen megbocsátást, vagy hogy általában hogyan kezeled a konfliktust.
+A párok egymással versengenek, ezért a pontszám relatív: ha többet választasz ebből, kevesebbet az őszinte megbánásból vagy a jóvátételből. Nem derül ki belőle, hogy neked mennyire fontos a bocsánat, mennyire adsz könnyen megbocsátást, vagy hogy általában hogyan kezeled a konfliktust.
 
-Az alapötlet Chapman és Thomas könyvéből jön, de az itteni páros választás önismereti játék, nem mérőeszköz. Az öt nyelvet külön vizsgáló, validált magyar kérdőívet nem találtam, a szövegek helyi fordításban futnak. A sávok (0–2, 3–5, 6–8) a felület házi beosztásai, nem publikált határértékek.
+Az alapötlet Chapman és Thomas könyvéből jön, de az itteni páros választás önismereti játék, nem mérőeszköz. Az öt nyelvet külön vizsgáló, validált magyar kérdőívről nem tudunk, a szövegek helyi fordításban futnak. A sávok (0–2, 3–5, 6–8) a felület házi beosztásai, nem publikált határértékek.
 
 ## Hogyan működik {d}
 
-Aki ezt a nyelvet beszéli, annak a lezárás szertartásszerű: az egyik oldalon kimondott kérés, a másikon döntés. A kérdés nélkül a sérelem sokszor függőben marad, mert a megbocsátás nem egy elmúlt érzés, hanem egy választás, amelyhez a másik fél hívása kell. A kimondás számít: a kérés elismeri, hogy a megbocsátás a sértett hatalmában van.
+Aki ezt a nyelvet beszéli, annak a lezárás szertartásszerű: az egyik oldalon kimondott kérés, a másikon döntés.
 
-A kör: sérelem, távolság, bocsánatkérés, kérdés és válasz. Ha a kérdés elmarad, a sértett fél sokszor nem tudja, hogyan lépjen ki a megsértődöttségből, a másik pedig nem tudja, hogy még mindig neheztelés van. Ha a kérdés megszületik, gyorsabban kiderül, vannak-e nyitva maradt tételek („nem tudom még”, „igen, de..”).
+[modell] Ebben a felfogásban a megbocsátás nem egy elmúlt érzés, hanem egy választás, amelyhez a másik fél hívása kell, és a kérés elismeri, hogy a döntés a sértett kezében van. Egyes helyzetekben a kérdés nélkül a sérelem függőben maradhat.
 
-[kutatás] Fehr és munkatársai metaanalízise (175 vizsgálat, 26 006 fő) szerint a bocsánatkérés és a megbocsátás között közepes összefüggés volt (r = 0,42), és a helyzeti tényezők, vagyis hogy mi történt és hogyan, többet magyaráztak a megbocsátás kimeneteléből, mint a sértett jellemzői.
+A kör: sérelem, távolság, bocsánatkérés, kérdés és válasz. Ha a kérdés elmarad, a sértett fél előfordul, hogy nem tudja, hogyan lépjen ki a megsértődöttségből, a másik pedig nem tudja, hogy még mindig neheztelés van. Ha a kérdés megszületik, gyorsabban kiderül, vannak-e nyitva maradt tételek („nem tudom még”, „igen, de..”).
+
+[kutatás] Fehr és munkatársai metaanalízise (175 vizsgálat, 26 006 fő) szerint a bocsánatkérés és a megbocsátás között közepes összefüggés volt (r = 0,42), és a helyzeti tényezők a szerzők szerint nagyobb szórást magyaráztak a megbocsátásból, mint a sértett személyes jellemzői.
 
 [magyarázat] Ez nem azt mondja, hogy a megbocsátásra való kifejezett kérés külön jobb lenne, hanem hogy a helyzet és a bocsánatkérés számít. A kérés szerepéről külön adatot ebből nem lehet kiolvasni.
 
-[kutatás] Beyens és munkatársai kísérletében, ahol a résztvevők egy versengő játékban fájdalmas ingert kaptak, azok kevésbé büntették meg az ellenfelet, aki bocsánatot kért, mint azt, aki nem. A résztvevők implicit attitűdje is kedvezőbb volt a bocsánatot kérő felé.
+[kutatás] Beyens és munkatársai kísérletében a résztvevők egy versengő játékban az ellenfél által választott, erősebb vagy gyengébb fájdalmas ingert kaptak, a szünetben pedig két ellenféltől egy-egy üzenetet: az egyik bocsánatot kért, a másik nem. Szerepcsere után a résztvevők kevésbé büntették a bocsánatot kérő ellenfelet. Az implicit attitűd (IAT) kedvezőbb volta a bocsánatot kérő felé csak a női résztvevőknél látszott.
 
 [magyarázat] Kis laboratóriumi helyzet, nem párkapcsolati sérelem; a bocsánatkérés hatását mutatja, a „megbocsátasz?” kérdését külön nem.
+
+[magyarázat] **Ha te vagy, aki kér.** A kérdés akkor ad valódi döntést, ha nem sürget. Hagyj időt a bocsánatkérés és a kérdés között, és mondd ki előre, hogy a „még nem” is elfogadható válasz. Ha a másik nemet vagy halasztást mond, ez nem a bocsánatkérés kudarca: az ő tempója. Kérdezz egyszer, ne ismételd, és ne kötődjön a kérdéshez határidő vagy jutalom.
 
 ## Honnan alakulhat ki {d}
 
 Több magyarázat elképzelhető, de egyik sem biztos. [modell] Az első a közösségi vagy vallási keret: ahol a bűnbánat és a megbocsátás kimondott rituálé, ott a kérés természetes lezárás. A második a családi minta: ha otthon a veszekedéseket egy formális „nincs harag” zárta le, felnőttként is ezt várod. A harmadik a hiányból fakad: ha régen elmaradt a lezárás, a kérdés hiánya most is fájhat. A negyedik a személyes autonómiaigény: aki sokat kontrollálva élt, annak a döntés lehetősége különösen fontos.
 
 [magyarázat] Egyik útvonal sem jelenti, hogy neked ez „sérülésed”. Lehet egyszerűen a stílusod: szeretsz tiszta lezárást.
+
+[magyarázat] A bocsánatkérés rituáléja kultúránként, közösségenként és vallásonként eltérhet: máshol a gesztus, a közös étkezés, egy harmadik személy közvetítése vagy a nyilvános elismerés hordozza azt, amit itt a kimondott kérdés. Ezért nem biztos, hogy a másik „nem kér”, lehet, hogy más nyelven kér.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -86,11 +92,15 @@ A kérés-nyelv mögött gyakran a tisztelet és az önrendelkezés szükséglet
 
 **Bocsánat kérése és sajnálat.** Az apo.R a felszabaduló érzelemre figyel; itt a meghívás számít, hogy te dönthess.
 
+[kutatás] Russell és munkatársai metaanalízise (22 vizsgálat) szerint az érzelmeket kifejező bocsánatkérés általában elősegíti a megbocsátást a semleges vagy érzelemkifejezés nélküli bocsánatkéréshez képest, de eddig szűk érzelemkört vizsgáltak.
+
+[magyarázat] A kimondott kérdést ez külön nem vizsgálja.
+
 **Bocsánat kérése és felelősségvállalás.** Az apo.A azt tartja hitelesnek, ha a másik tulajdonolja a hibát; a kérés azt, hogy rád bízza a döntést.
 
 **Bocsánat kérése és megbocsátás.** Aki a kérdést várja, nem biztos, hogy meg is bocsát: a nyelv a lezárás módját jelzi, a megbocsátási készséget nem.
 
-**Bocsánat kérése és engedelmesség.** Ha mindig te kérsz bocsánatot, hogy fenntartsd a békét, az inkább a konfliktuskerülésre vagy szorongó kötődésre (kotodes.anx) utalhat.
+[magyarázat] **Bocsánat kérése és engedelmesség.** Ha mindig te kérsz bocsánatot, hogy fenntartsd a békét, az lehet konfliktuskerülés vagy szorongó kötődés (kotodes.anx) is, de ez nem a skála tárgya: a skála azt méri, mit tartasz hiteles bocsánatkérésnek, nem azt, milyen gyakran kérsz bocsánatot.
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -100,7 +110,7 @@ A sávhatárokat helyben jelöltük ki, kutatási érték nincs mögöttük; a s
 
 **Közepes (3–5).** A formális kérés szokott fontos lenni, de más jelek is számítanak. A helyzettől függhet, mikor várod el.
 
-**Magas (6–8).** Fontos, hogy a másik kimondja a kérdést, és rád bízza a döntést. Mondd ki előre, ha ezt várod: a másik nem biztos, hogy tudja.
+**Magas (6–8).** Fontos, hogy a másik kimondja a kérdést, és rád bízza a döntést. Mondd ki előre, ha ezt várod: a másik nem biztos, hogy tudja. Ez nem azt jelenti, hogy a megbocsátást ki lehet kényszeríteni: a skála relatív, azt mutatja, mit tartasz hitelesebbnek a többi nyelvhez képest, nem azt, mennyi bocsánatot várhatsz el.
 
 [magyarázat] Magas számból nem következik haragtartás, alacsonyból sem nagylelkűség.
 
@@ -204,8 +214,8 @@ Beszélj valakivel, ha a megbocsátást mintha rád erőltetnék, ha a bántás 
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Hivatkozott munkák: a nagy megbocsátás-metaanalízis (Fehr és mtsai, 2010), az érzelemkifejezés metaanalízise (Russell és mtsai, 2025), a bocsánatkérés és a visszavágás laboratóriumi vizsgálata (Beyens és mtsai, 2015), valamint egy spanyol kísérlet, amely szerint az erőszakot kevésbé bocsátják meg, mint a hűtlenséget, ugyanakkor a nagyobb partnerfüggés és bűntudat a megbocsátás valószínűségét növelte az erőszak esetén is (Beltrán-Morillas és mtsai, 2019; 173 egyetemista nő).
+[kutatás] Hivatkozott munkák: a nagy megbocsátás-metaanalízis (Fehr és mtsai, 2010), az érzelmeket kifejező bocsánatkérések metaanalízise (Russell és mtsai, 2025), a bocsánatkérés és a visszavágás laboratóriumi vizsgálata (Beyens és mtsai, 2015), valamint egy spanyol kísérlet, amelyben a testi erőszakot kevésbé bocsátották meg, mint a szexuális hűtlenséget, a nagyobb partnerfüggés pedig több bűntudaton át nagyobb megbocsátással járt együtt (Beltrán-Morillas és mtsai, 2019; 173 egyetemista nő).
 
 [magyarázat] Ez utóbbi nem azt jelenti, hogy az erőszakot meg kell bocsátani: arra utal, hogy a függés és a bűntudat nyomást gyakorolhat a megbocsátásra, ezért a kérdés nem lehet kényszer.
 
-Olyan kutatást, amely kifejezetten a megbocsátás kimondott kérését vizsgálná, nem találtam, és a magyar változat sincs validálva. Az elemzés helyi, a szöveget nem ellenőrizte szakember. A pontszámot ne vesd össze másokéval, mert a választás kényszerű. Ha a téma hosszan fáj, szakember segíthet.
+Olyan kutatást, amely kifejezetten a megbocsátás kimondott kérését vizsgálná, nem ismerünk, és a magyar változat sincs validálva. Az elemzés helyi, a szöveget nem ellenőrizte szakember. A pontszámot ne vesd össze másokéval, mert a választás kényszerű. Ha a téma hosszan fáj, szakember segíthet.

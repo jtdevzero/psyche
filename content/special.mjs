@@ -183,7 +183,7 @@ const SCALES = {
 };
 
 // teljes itemlista — Janssen et al. (2002) men's 45-item változat
-// magyar fordítás (validált változat alapján)
+// magyar szöveg: helyi, nem validált; a tételek saját szövegezésűek, nem az eredeti Janssen-tételek fordításai
 const ITEMS = [
   // SES (14)
   {n:1, scale:'ses', t:'Amikor egy nagyon vonzó embert látok, már az is felizgat.'},

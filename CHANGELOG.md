@@ -2,6 +2,15 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.68 – Lektori javítások (01. csomag)
+
+- Kilenc fejezet átdolgozva a lektori jelentés alapján (apo.F, ders.aware, gott.repair, kolbe.ft, mspss.FR, pvq.ST, sisses.sis2, tki.compr, via.zest): szószám (Részletesen) 1978 / 3818 / 1714 / ~1757 / 1464 / 1752 / 1998 / 1764 / 1962; közös szöveg 4,6–8,4%.
+- Javított állítások: forrásokhoz igazított megfogalmazások (Beyens, Bardi, Nowosielski, Gottman, Nook, Fredrickson stb.), kitalált testi jelek és általánosítások törlése, új szakaszok (pvq.ST „Mikor érdemes segítséget kérni?”), új életterületek és esetek (Imre, Bence).
+- Új forrás: Gratz és Roemer (2004); 39 meglévő forráshoz claimCheck-bejegyzés (PubMed-absztrakt alapján).
+- A fejezetek en/de fordítása szerkezetileg igazítva (build-index zöld: 264 fejezet, en 264, de 264); a helyben átfogalmazott bekezdések fordítása elavult lehet, újrafordítás javasolt.
+- Tesztek: build-index, content-audit, content-trend, stamp-sw (--check), check, v4, content-lint, content-audit-test, consistency, perf-budget, translation-completeness, i18n-check --strict, verify-sources, partial, analysis, backup – mind zöld.
+- Nem módosult: verzió, pontozás (csak a content/special.mjs egy megjegyzése). A vizuális javaslatok a külön listában vannak, nincsenek megvalósítva.
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

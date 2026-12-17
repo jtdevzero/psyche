@@ -25,13 +25,15 @@ The score doesn't tell you whether you are flexible, or whether you always stop 
 
 ## How it works {d}
 
-According to the model, compromise is the middle of the two axes: some of your own interest and some of the shared one. It is fast, which is why it is popular. It doesn't ask for deep exploration, it doesn't need complete trust, and it works even when the strength of the parties is nearly equal.
+[modell] According to the model, compromise is the middle of the two axes: some of your own interest and some of the shared one. It is fast, which is why it is popular. It doesn't ask for deep exploration, it doesn't need complete trust, and it works even when the strength of the parties is nearly equal.
 
-The momentary sequence: a trigger situation in which two needs clash and there is no time for a long argument. The thought: "let's meet somewhere in the middle." Feeling: impatience, mild weighing up. In the body: medium tone, leaning slightly forward, an offering posture. In behavior: counting, splitting, "I give way on this, you on that." Consequence: faster closure, but it happens that neither of you ends up really satisfied.
+[modell] The momentary sequence: a trigger situation in which two needs clash and there is no time for a long argument. The thought: "let's meet somewhere in the middle." Feeling: impatience, mild weighing up. In the body: medium tone, leaning slightly forward, an offering posture. In behavior: counting, splitting, "I give way on this, you on that." Consequence: faster closure, but it happens that neither of you ends up really satisfied.
 
 [kutatás] In the 2007 study of 126 students, nursing students most often chose compromise, and avoiding second; among students of the other health-profession programs, avoiding led, followed by compromise and accommodating. Level of training and gender made no difference.
 
 [kutatás] Kulesa and colleagues measured pediatric residents twice, six months apart: of the five modes, only the compromise score fell significantly. The second survey had 45 participants, so the sample is small.
+
+[kutatás] Based on data from 19 residents, Ogunyemi and colleagues found that compromise scores were positively related to two areas of faculty evaluation (problem-based learning, professionalism). The sample is very small and the relationship is not causal.
 
 [magyarázat] At most, this implies that compromise can be sensitive to pressure from the environment or to a change in role. The study says nothing about the cause.
 
@@ -85,6 +87,8 @@ The maintaining cycle: a quick solution, little conflict, so you feel good about
 
 **Health and body.** When it comes to treatment, "doing it halfway" is usually not a good compromise.
 
+**Power and culture.** In a hierarchical workplace, or in an environment where polite giving way is expected, "fifty-fifty" is not always a free choice: the weaker party may give more, and what counts as "the middle" is a matter of perspective. It is worth looking at compromise in the light of power relations.
+
 ## Strengths and blind spots
 
 *Strengths.* Fast, striving for fairness, adaptable; the argument doesn't drag on.
@@ -117,7 +121,7 @@ There is no good or bad range; the stakes and the situation matter.
 
 ## Cases
 
-Fictional characters: Lilla, Ferenc and Anikó.
+Fictional characters: Lilla, Ferenc, Anikó and Imre.
 
 ### Lilla, 26, graphic designer
 
@@ -165,7 +169,22 @@ What is worth noticing? A compromise is fair if both sides see the middle in the
 
 [kérdés] Who says where the middle is in your case?
 
-**What do the three stories show together?** For Lilla the quick bargain paid off, Ferenc realized where splitting ends, and Anikó learned to set the "middle" together.
+### Imre, 34, software tester
+
+Imre's score is low: he rarely bargains. When there is a dispute in the team he sticks to his position and would rather argue at length than give way. His colleagues speak to him less and less, because "he won't give in anyway". Imre does not feel he means any harm; he thinks professional truth cannot be split in half.
+
+[példa] For Imre, persistence is a matter of principle, but it stays even in small matters, and that makes him lonely.
+
+> "What is something you would never give way on?"
+> "Faulty code."
+> "And the deadline, the task allocation?"
+> "Well... maybe on that."
+
+Imre sets two things he will not give way on (quality control and safety), and tries splitting the difference on the rest.
+
+[kérdés] What would you never give way on, and what would you, if you thought about it?
+
+**What do the four stories show together?** For Lilla the quick bargain paid off, Ferenc found out where splitting the difference ends, Anikó learned to set the "middle" together, and Imre learned that not bargaining can have a limit too.
 
 ## Communication examples
 

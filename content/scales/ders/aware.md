@@ -5,7 +5,7 @@ instrument: ders
 tier: A
 status: mintafejezet
 review: nincs
-sources: [kaufman2016, hallion2018, gouveia2022, garfinkel2015, khalsa2018, mehling2012, brewer2016, gaggero2021, hill2012, hogeveen2021, bagby2020, ditzer2023, chawla2007, koelen2015, regulation, gross2003, butler2003, nook2017]
+sources: [gratz2004, kaufman2016, hallion2018, gouveia2022, garfinkel2015, khalsa2018, mehling2012, brewer2016, gaggero2021, hill2012, hogeveen2021, bagby2020, ditzer2023, chawla2007, koelen2015, regulation, gross2003, butler2003, nook2017]
 related: [ders.total, ders.clarity, ders.nonacc, ders.strat, ders.impulse, ders.goals, ysq.ei, ysq.ds, smi.detached, smi.vuln, bf.N, ecr.avd, kotodes.avo, scs.MI, scs.OI]
 updated: 2026-12-15
 ---
@@ -22,7 +22,7 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-A terület három mondata: az első a figyelem szokását firtatja („Odafigyelek arra, hogyan érzem magam”), a második az érzésekre való ügyelést („Figyelmes vagyok az érzéseimre”), a harmadik a feldúlt pillanatot („Amikor feldúlt vagyok, elismerem az érzéseimet”). Egytől ötig válaszolsz („szinte soha” – „szinte mindig”), és a válaszok megfordítva számítanak: a legtöbb odafordulás 3, a legkevesebb 15 pontot jelent.
+A terület három mondata: az első a figyelem szokását firtatja („Odafigyelek arra, hogyan érzem magam”), a második az érzésekre való ügyelést („Figyelmes vagyok az érzéseimre”), a harmadik a feldúlt pillanatot („Amikor feldúlt vagyok, elismerem az érzéseimet”). Egytől ötig válaszolsz („szinte soha” – „szinte mindig”), és a válaszok megfordítva számítanak: a legtöbb odafordulás 3, a legkevesebb 15 pontot jelent. Például ha az „Odafigyelek arra, hogyan érzem magam” mondatra az 5-öt („szinte mindig”) jelölöd, az 1 pontot ér; ha az 1-et („szinte soha”), akkor 5 pontot. Így a magasabb szám mindig a kevesebb odafigyelést jelzi.
 
 A rövidítést Kaufman és munkatársai készítették: a hosszú DERS tételeinek egyik felét hagyták meg, így lett belőle tizennyolc állítás, és a hat területnek mindegyike megmaradt. Gouveia és munkatársai portugál nyelven, 646 fős mintán vizsgálták ugyanezt, és a nőknél meg a férfiaknál is hasonló szerkezetet kaptak.
 
@@ -36,7 +36,7 @@ Ez a magyar mondatsor itt, helyben készült; nincs mögötte visszafordítás v
 
 ## Hogyan működik {d}
 
-[modell] Gratz és Roemer felfogásában az érzelmek tudatosítása az első lépés: aki nem veszi észre, hogy felbosszankodott, az nem tud mit kezdeni vele. Ez nem jelent bonyolult elemzést. Elég annyi, hogy egy rövid jelzés (feszes torok, forró arc, hirtelen fáradtság) eljut a figyelmedig, és nem söpröd félre.
+[modell] Gratz és Roemer (2004) felfogásában, amelyből a DERS származik, az érzelmek tudatosítása az első lépés: aki nem veszi észre, hogy felbosszankodott, az nem tud mit kezdeni vele. Ez nem jelent bonyolult elemzést. Elég annyi, hogy egy rövid jelzés (feszes torok, forró arc, hirtelen fáradtság) eljut a figyelmedig, és nem söpröd félre.
 
 A tudatosság-hiány tipikus lefolyása hétköznapi. Valami történik, a test elkezd reagálni, de a figyelmed már egy másik feladaton jár: a levelek, a gyerek, a vacsora, a telefon. A jel kintrekedt. Később, órákkal vagy napokkal azután, hirtelen kiderül: a türelmed elfogyott, a fejed fáj, egy apróság miatt kiabálsz. Úgy tűnik, mintha a hullám a semmiből jönne, pedig sokáig gyűlt.
 
@@ -52,9 +52,15 @@ A tudatosság-hiány tipikus lefolyása hétköznapi. Valami történik, a test 
 
 [magyarázat] Ez a minta arra utal, hogy a figyelem és a megnevezés együtt járhat, de a vizsgálat egyetlen hétről szól, fiatalokkal, és nem bizonyítja, hogy a figyelem növelése bármit megváltoztat. Gyakorlati tanulság legfeljebb annyi, hogy a figyelem és a megnevezés valószínűleg egymást segíti.
 
-A kör egy másik fele a védekezés. Ha az érzés kellemetlen, a figyelem könnyen elmozdul. Ezt nem mindig tudatos döntés vezérli: sok ember egyszerűen megszokta, hogy „nem veszem fel”. Chawla és Ostafin összefoglalója szerint a belső élmények elől való elkerülés (tapasztalati elkerülés) több lelki probléma hátterében felbukkan, bár a fogalom meghatározása még finomításra szorul. Az elkerülés kényelmes, de ára van: ami nem kap figyelmet, nem is oldódik meg, és legközelebb váratlanabbul tér vissza.
+A kör egy másik fele a védekezés. Ha az érzés kellemetlen, a figyelem könnyen elmozdul. Ezt nem mindig tudatos döntés vezérli: sok ember egyszerűen megszokta, hogy „nem veszem fel”.
 
-Aldao és munkatársai (2010) 114 vizsgálatot összegezve azt látták, hogy a rágódás kapcsolódott a legszorosabban a lelki tünetekhez, az újraértékelés és az elfogadás sokkal lazábban. A figyelem tehát önmagában nem gyógyít: aki folyton rágódva tekint az érzésére, nem „tudatos”, hanem beleragadt. A döntő a hozzáállás: szemlélődsz, vagy elmerülsz.
+[kutatás] Chawla és Ostafin áttekintése szerint a belső élmények elől való elkerülés (tapasztalati elkerülés) több lelki problémánál felmerül mint lehetséges tényező, bár a fogalom meghatározása és mérése még finomításra szorul.
+
+[magyarázat] Az elkerülés kényelmes, de ára lehet: ami nem kap figyelmet, nem biztos, hogy megoldódik, és legközelebb váratlanabbul térhet vissza.
+
+[kutatás] Aldao és munkatársai (2010) 114 vizsgálat 241 hatásmérete alapján azt találták, hogy a rágódás kapcsolódott a legszorosabban a lelki tünetekhez (nagy hatásméret), az újraértékelés és az elfogadás kisebb–közepes mértékben.
+
+[magyarázat] A figyelem tehát önmagában nem biztos, hogy segít: aki folyton rágódva tekint az érzésére, nem „tudatos”, hanem beleragadt. A döntő a hozzáállás lehet: szemlélődsz, vagy elmerülsz.
 
 ## Honnan alakulhat ki {d}
 
@@ -70,7 +76,9 @@ Hogy a figyelmed szokása honnan ered, azt három mondatból nem lehet kiolvasni
 
 [magyarázat] Ezek a kutatások alexitímiára, nem kifejezetten a DERS tudatosság-területére vonatkoznak, és csoportátlagokról szólnak. Attól, hogy valaki kevés figyelmet fordít az érzéseire, még nem biztos, hogy bántalmazás érte; és aki ilyet élt át, nem szükségszerűen veszíti el az érzésfigyelést. A negyedik útvonal: nincs semmi különös a múltban, csak egy hosszú, kimerítő időszak. A kimerültség, a túlterheltség, az alváshiány és a tartós szorongás mind szűkíti a figyelmet, és ilyenkor az első, amit elhagyunk, éppen a saját állapotunk figyelése.
 
-Nook és munkatársai szerint 6 és 25 éves kor között az érzelmi fogalmak szerkezete is változik: a gyerekek eleinte főleg a jó-rossz tengelyen gondolkodnak, később jelenik meg az élénkség tengelye is, és ebben a szókincs gyarapodása közvetít. Ez nem a tudatosságról szól közvetlenül, de jelzi, hogy az észlelés finomodása tanulható, és életkorral fejlődik.
+[kutatás] Nook és munkatársai szerint 6 és 25 éves kor között az érzelmi fogalmak szerkezete is változik: a gyerekek eleinte főleg a jó–rossz (pozitív–negatív) tengelyen gondolkodnak, később jelenik meg az élénkség (aktivációs szint) tengelye is, és ebben a szókincs gyarapodása közvetít.
+
+[magyarázat] Ez az érzelmi fogalmak szerkezetéről szól, a figyelemről vagy a tudatosságról közvetlenül nem mond semmit. Legfeljebb annyit jelez, hogy a szavaink az érzelmekről szóló gondolkodásunkat is alakítják.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -106,7 +114,9 @@ A figyelem akkor szokott legjobban kihagyni, amikor több dolog találkozik: nag
 
 **Túlkompenzálás.** Fölébe helyezed magad: fegyelmezett vagy, szervezett, mindig kontrollál. Az érzések nem szólhatnak bele, ezért nem is nézel feléjük. Kívülről szilárd a kép, belül pedig a feszültség a testben ül meg, például fejfájásként, gyomorpanaszként vagy alvászavarként.
 
-Butler és munkatársai két vizsgálatban ismeretlen nőpárokat hagytak egy felkavaró témáról beszélgetni. Ahol az egyik fél elfojtotta az érzelmei kimutatását, ott romlott a kommunikáció, a beszélgetőtárs vérnyomása is emelkedett, és csökkent a bizalmas hangulat. Gross és John öt vizsgálatban azt találta, hogy az elfojtást gyakrabban alkalmazók kevesebb pozitív érzelmet éltek át, és a kapcsolataik kevésbé voltak közeliek. Ezek nem pontosan ugyanazt mérik, mint a tudatosság hiánya, de azt a gyanút erősítik, hogy az érzés elnyomása drágább, mint amilyennek látszik.
+[kutatás] Butler és munkatársai két vizsgálatban ismeretlen nőpárokat hagytak egy felkavaró témáról beszélgetni. Ahol az egyik fél elfojtotta az érzelmei kimutatását, ott romlott a kommunikáció, a beszélgetőtárs vérnyomása is emelkedett, és csökkent a bizalmas hangulat. Gross és John öt vizsgálatban azt találta, hogy az elfojtást gyakrabban alkalmazók kevesebb pozitív érzelmet éltek át és fejeztek ki, és rosszabb társas működésről számoltak be.
+
+[magyarázat] Ezek nem pontosan ugyanazt mérik, mint a tudatosság hiánya, de azt a gyanút erősítik, hogy az érzés elnyomásának ára lehet.
 
 ## Életterületek
 
@@ -116,15 +126,15 @@ Butler és munkatársai két vizsgálatban ismeretlen nőpárokat hagytak egy fe
 
 **Család.** A gyerekeidről vagy a szüleidről rengeteget tudsz, magadról kevesebbet. Szülőként a saját feszültség észrevétele azért fontos, mert a gyerek a hangulatodra reagál, nem a szavaidra.
 
-**Munka.** A tudatosság hiánya itt a kiégés előtti szakaszban a legveszélyesebb. Aki nem veszi észre, hogy fogy az ereje, később, egyszerre kapja meg a számlát.
+[magyarázat] **Munka.** A tudatosság hiánya itt a kiégés előtti szakaszban lehet kockázatos. Aki nem veszi észre, hogy fogy az ereje, annak a kimerültség később, egyszerre is jelentkezhet.
 
-**Egészség és test.** A testi jelek az érzelmi jelek első hordozói. A visszatérő fejfájás, a feszes nyak, a gyomorgörcs nem mindig érzelmi eredetű, ezért az orvosi kivizsgálás nem kihagyható. De ha nincs testi magyarázat, érdemes megvizsgálni, mi előzte meg őket.
+**Egészség és test.** A testi jelek az érzelmi jelek első hordozói. A visszatérő fejfájás, a feszes nyak, a gyomorgörcs nem mindig érzelmi eredetű, ezért az orvosi kivizsgálás nem kihagyható. De ha nincs testi magyarázat, érdemes megvizsgálni, mi előzte meg őket. Ha a testi panasz új, erősödik, éjszaka is jelentkezik, vagy mellkasi fájdalommal, légszomjjal, nagy fogyással jár, ne az érzelmekre fogd: fordulj orvoshoz. A DERS-tudatosság alacsony pontszámát ne keverd az alexitímiával: az nem feltétlenül jelent testi jelek iránti érzéketlenséget, és fordítva sem.
 
 ## Erősségek és vakfoltok
 
 *Magas pontszám (kevés odafigyelés) erősségei.* Aki nem hagyja, hogy az érzések megzavarják, sokszor stabilan, tervszerűen, hatékonyan dolgozik, és válsághelyzetben nyugodt marad. Ez értékes: a kevésbé „érzelmi” működés tehermentesíti az embert egy sürgős pillanatban.
 
-*Magas pontszám vakfoltjai.* Késve érkezik a számla. Ami észrevétlen marad, az nem szűnik meg, hanem később, váratlan formában tér vissza: indulatként, fáradtságként, testi tünetként. Emellett a környezeted sem tud segíteni, ha nem látja, mi zajlik benned.
+*Magas pontszám vakfoltjai.* Késve érkezhet a visszahatás. Ami észrevétlen marad, az nem szűnik meg, hanem később, váratlan formában tér vissza: indulatként, fáradtságként, testi tünetként. Emellett a környezeted sem tud segíteni, ha nem látja, mi zajlik benned.
 
 *Alacsony pontszám (sok odafigyelés) erősségei.* Aki hamar észreveszi magán a változást, jobban időzítheti a pihenést és a segítségkérést, és könnyebben beszél az érzéseiről.
 
@@ -132,7 +142,7 @@ Butler és munkatársai két vizsgálatban ismeretlen nőpárokat hagytak egy fe
 
 ## Megkülönböztetés
 
-**Odanézés és értelmezés.** Az itteni terület azt firtatja, van-e figyelmed a belső jelekre; a szomszédos tisztánlátás-terület azt, hogy a jelből lesz-e érthető élmény. Egyik sem következik a másikból: aki nagyon figyeli magát, még bizonytalan lehet abban, mit lát, és aki gyorsan megnevez mindent, annak sem biztos, hogy odafigyelt.
+**Odanézés és értelmezés.** Az itteni terület azt firtatja, van-e figyelmed a belső jelekre; a szomszédos tisztánlátás-terület (ders.clarity, szintén három tétel) azt, hogy a jelből lesz-e érthető élmény („Fogalmam sincs, hogyan érzem magam”). Egyik sem következik a másikból: aki nagyon figyeli magát, még bizonytalan lehet abban, mit lát, és aki gyorsan megnevez mindent, annak sem biztos, hogy odafigyelt. A két alskála együtt mutat többet: ha a figyelem erős, a tisztánlátás gyenge, az ismeretlen jelekkel való bánásmód a téma; ha fordítva, az észlelés kimarad.
 
 **Alexitímia.** A Torontói Alexitímia Skála azt méri, mennyire nehéz felismerni és leírni az érzéseket, és mennyire külső tárgyakra irányul a gondolkodás. Bagby és munkatársai a skála huszonöt évét áttekintve a megbízhatóságot és az érvényességet összességében megerősítették, de maguk is jeleznek vitákat. A DERS-tudatosság ennek csak egy szelete, és főként a figyelem hiányát érinti.
 
@@ -152,7 +162,7 @@ A sávokat a három tétel átlaga adja: 2,5 alatt, 2,5 és 3,5 között, 3,5 f�
 
 **Jelentős hiány (11–15).** Az érzéseid többnyire nem jutnak el a tudatodig, vagy nem engeded őket magadhoz. Ez nem betegség és nem hiba, lehet védekezés vagy puszta szokás. Ha közben kimerült, kiégett, belül üres vagy, vagy a testi tüneteid szokatlanul gyakoriak, beszélj valakivel, és orvossal is nézesd meg őket. Hallion és munkatársai kezelésre jelentkező mintáján a tudatosság-terület mérése volt a legkevésbé megbízható, így a magas szám nem ítélet, hanem kiindulópont.
 
-Egyetlen számot nem érdemes önmagában értelmezni. Hasonlítsd össze a tisztánlátás-területtel és az összpontszámmal: ha a tudatosság magas, de a többi alacsony, valószínűleg a figyelem a gyenge pont; ha minden magas, az egész szabályozás kimerült.
+Egyetlen számot nem érdemes önmagában értelmezni. Hasonlítsd össze a tisztánlátás-területtel és az összpontszámmal, de ugyanazon a skálán: a területeknél a három tétel átlagát (1–5), az összpontszámnál a tizennyolc tétel átlagát nézd. Ha a tudatosság átlaga magas, de a többié alacsony, a figyelem lehet a gyenge pont; ha több területen is magas az átlag, több helyen is nehézség látszik, de ez nem diagnózis.
 
 ## Esetek
 
@@ -179,9 +189,9 @@ Mi látszik ebből? A figyelem nem lett nagyobb, csak kapott egy kijelölt helye
 
 ### Tamás, 52 éves, kisvállalkozó
 
-Tamás egy szerelőműhelyt vezet. Szerinte az érzések „nők dolga”, ő a tényeket nézi. Három hónapja azonban rosszul alszik, a gyomra folyton fáj, és a feleségével gyakran vitatkozik. Az orvosa kivizsgáltatta: testi ok nincs.
+Tamás egy szerelőműhelyt vezet. Szerinte az érzésekkel nem érdemes foglalkozni, csak a tényekkel. Ezt a szabályt valahol megtanulta, nem a természete diktálja. Három hónapja azonban rosszul alszik, a gyomra folyton fáj, és a feleségével gyakran vitatkozik. Az orvosa kivizsgáltatta: testi ok nincs.
 
-[példa] Tamás nem érzi úgy, hogy érzések lennének a háttérben, mégis a teste jelez. A tudatosság hiánya itt a „csak a tények számítanak” szabályból ered.
+[példa] Tamás nem érzi úgy, hogy érzések lennének a háttérben, mégis a teste jelez. A tudatosság hiánya itt a „csak a tények számítanak” tanult szabályból ered.
 
 A feleségével egy vasárnap reggel:
 
@@ -207,7 +217,7 @@ Az anyja így kérdezett:
 > „Mikor ültél le utoljára úgy, hogy senki nem kért tőled semmit?”
 > „Nem is tudom… talán a szülés után.”
 
-Ildikó megállapodott a férjével, hogy hetente egyszer másfél órára egyedül lesz. Először azt sem tudta, mit kezdjen vele. Aztán kiderült, hogy dühös, és hogy rég elfáradt.
+Ildikó megállapodott a férjével, hogy hetente egyszer másfél órára egyedül lesz. Először azt sem tudta, mit kezdjen vele. Aztán kiderült, hogy dühös, és hogy rég elfáradt. Ha az ilyen lebénulás ismétlődik, vagy tartós lehangoltság, szorongás is társul hozzá, érdemes háziorvossal vagy védőnővel beszélni; egy heti másfél óra nem pótol egy kivizsgálást.
 
 Mi látszik ebből? Az észrevétel nem mindig kellemes, de ez adja meg a lehetőséget a változtatásra.
 
@@ -236,6 +246,8 @@ A négy kísérlet kezelést nem helyettesít. Ha közben pánik tör rád, ijed
 Naponta egyszer ülj le három percre. Végigmész a testeden a lábtól a fejig, és csak annyit jegyzel meg, hol érzel feszességet, hőt, nehézséget vagy semmit. Nem kell értelmezned.
 
 *Vigyázz:* ha a testi figyelem nyugtalanító vagy ijesztő, rövidítsd egy percre, nyisd ki a szemed, vagy válassz egy semleges pontot (kéz, láb).
+
+*Ha a testfigyelés nehéz.* Ha nehéz vagy ijesztő a testedre figyelni (például traumatikus vagy disszociációs élmények miatt), ne erőltesd. Válassz külső támpontot: nézz meg három tárgyat a szobában, hallgass meg három hangot, érezd a talpad alatt a padlót, vagy tarts a kezedben egy hűvös tárgyat. Ez is odafigyelés, csak kívülről indul. Ha ez is felkavar, hagyd abba, és beszélj szakemberrel.
 
 ### 2. Kapuőr-kérdés
 
@@ -267,7 +279,7 @@ Egy sűrű hét után szinte természetes, hogy elmosódsz magad előtt. Szakemb
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Hivatkozott munkák, témánként. Kérdőív: Kaufman 2016, Gouveia 2022, Hallion 2018. Belső testi jelek: Garfinkel 2015, Khalsa 2018, Mehling 2012, Brewer 2016, Gaggero 2021. Figyelem és megnevezés: Hill és Updegraff 2012, Hogeveen és Grafman 2021. Eredet: Ditzer 2023, Koelen 2015, Nook 2017. Szabályozási stratégiák: Aldao 2010, Gross és John 2003, Butler 2003, Chawla és Ostafin 2007; az alexitímia mérése: Bagby 2020. Mindegyik PubMedben ellenőrzött közlemény.
+[kutatás] Hivatkozott munkák, témánként. Kérdőív: Gratz és Roemer 2004, Kaufman 2016, Gouveia 2022, Hallion 2018. Belső testi jelek: Garfinkel 2015, Khalsa 2018, Mehling 2012, Brewer 2016, Gaggero 2021. Figyelem és megnevezés: Hill és Updegraff 2012, Hogeveen és Grafman 2021. Eredet: Ditzer 2023, Koelen 2015, Nook 2017. Szabályozási stratégiák: Aldao és mtsai 2010 (Emotion-regulation strategies across psychopathology), Gross és John 2003, Butler 2003, Chawla és Ostafin 2007; az alexitímia mérése: Bagby 2020. Mindegyik PubMedben ellenőrzött közlemény, kivéve Gratz és Roemer 2004-et, amelyet a DOI alapján (Crossref) ellenőriztünk.
 
 A hivatkozott vizsgálatok többsége egy időpontban mér, és csoportátlagról szól. Sok közülük alexitímiára vagy testi érzékelésre vonatkozik, nem pontosan a DERS három tételére, így nálad az okokat nem tudják megmondani. A megnevezett kapcsolatok oksági irányát a keresztmetszeti adatok nem bizonyítják.
 

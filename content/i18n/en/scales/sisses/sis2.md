@@ -25,9 +25,11 @@ Fifteen items belong here (in the questionnaire, those numbered 29–39 and 42�
 
 [modell] According to the dual control model, the sexual response arises from the balance of two systems: the accelerator (arousal) and two types of brake. SIS1 stems from fear of performance, SIS2 from the situation being "not right." The latter is a kind of environmental and moral appraiser: if the situation is not safe, the system holds back.
 
-The way it works is simple: attention and appraisal. The brain scans the situation (who can hear, what could come of it, what the other person feels), and if it finds a danger signal, attention turns away from whatever feeds arousal. This is fast and often unconscious, which is why afterwards it is not always possible to say why the mood "went away."
+[magyarázat] One possible interpretation: attention and appraisal. If there is a warning sign in the situation (who can hear, what may come of it, what the other person feels), attention can turn away from what feeds arousal. This is fast and often not conscious, so afterwards it cannot always be said why the mood "went away".
 
 [kutatás] In Janssen and colleagues' laboratory experiment (40 men), the low-SIS2 group responded more strongly physically to threatening films than the high-SIS2 group, while for non-threatening material there was no difference. In Bancroft and colleagues' questionnaire studies, low SIS2 went together with more risky sex without protection, among both gay and heterosexual men.
+
+[kutatás] According to the review by Bancroft and colleagues (2009), "normal" levels of the propensity for inhibition are adaptive. According to the summary by Janssen and Bancroft (2023), which reviewed 152 publications, sexual inhibition plays a role in sexual dysfunction, risk taking and aggression, often interacting with excitation.
 
 [magyarázat] So the protective role of SIS2 is an acceptable assumption, but it is inferred from averages, and a laboratory room is not a bedroom.
 
@@ -37,7 +39,9 @@ What produced this braking in you cannot be seen from the answers. Many explanat
 
 [modell] One is constitution and temperament: someone who is generally more cautious notices risks more sensitively. The second is learning: an unpleasant situation (being walked in on, the shock of an unwanted pregnancy scare, being humiliated) can be deeply remembered. The third is values and upbringing: where you learned strict rules about sex, moral cues may work more strongly. The fourth is the current life situation: a small child in the next room, a thin wall, an uncertain relationship.
 
-[kutatás] In the Polish study SIS2 was not related to age, though SIS1 was. According to data from 2,045 university students by Carpenter and colleagues, women showed on average higher inhibition and a lower tendency toward arousal than men.
+[kutatás] According to the data of Carpenter and colleagues from 2,045 university students (1,067 women and 978 men), women on average showed higher inhibition and lower propensity for excitation than men.
+
+[magyarázat] The scale was developed for men; a separate questionnaire (SESII-W) was created for women (Bancroft and colleagues, 2009). We know of no validation for non-binary people or for same-sex relationships, so read the words "woman" and "partner" translated to your own situation, and interpret the number more cautiously.
 
 [magyarázat] From this it cannot be read out what experience lies behind an individual high value. No conclusion about childhood injury can be drawn either.
 
@@ -78,9 +82,11 @@ SIS2 typically steps forward in an unfamiliar place, between thin walls, next to
 
 **Physical health and habits.** If a persistent fear of infection stands behind the inhibition, medical information and testing can ease the anxiety.
 
+**Pregnancy, illness, medication.** After pregnancy or childbirth fear, pain and tiredness can brake separately; in chronic illness exhaustion; some medications can also affect desire as a side effect. Your treating doctor can help; do not stop a medication on your own.
+
 ## Strengths and blind spots
 
-*Strengths.* A higher SIS2 value often indicates carefulness, a sense of responsibility and attention to the other person. Someone who is sensitive to consequences is less likely to drift into risky situations, and the partner can feel safe too.
+[magyarázat] *Strengths.* A higher SIS2 value often indicates carefulness, a sense of responsibility and attention to the other person. Someone who is sensitive to consequences is less likely to drift into risky situations, and the partner can feel safe too.
 
 *Blind spots.* Too much caution can take away the experience, and the other person may miss spontaneity. Another blind spot is that you may also use external conditions as an excuse when something else (shame, fear of performing) is really the brake. A third: if SIS2 is very low, risk may go unnoticed, which also deserves some attention.
 
@@ -93,6 +99,8 @@ SIS2 typically steps forward in an unfamiliar place, between thin walls, next to
 **SIS2 and attachment anxiety.** If the uncertainty around the partner's emotional state is the strongest item, it is worth looking at the attachment scales too.
 
 **Functional problems.** A high SIS2 value proves nothing, and a low one rules nothing out: this is not a diagnostic tool.
+
+**Anxiety, trauma and pain.** Persistent sexual anxiety, the memory of distressing experiences, or pain during intimacy (for example vaginismus, dyspareunia) is not the same as a high SIS2, and the scale does not measure these; a doctor or sex therapist can examine them.
 
 ## Low, medium and high score {d}
 
@@ -120,8 +128,6 @@ The three ranges are a local aid, not a threshold from the literature: an averag
 
 Ákos and his girlfriend book a small guesthouse room for the weekend. At first Ákos is surprised at how much easier it is.
 
-What do we see here? Besides solving the external circumstance, the open conversation also helped.
-
 [kérdés] What would it take for the situation to be safe enough for you?
 
 ### Tibor, 41, father of three
@@ -135,8 +141,6 @@ Because of the children, Tibor and his wife are rarely alone. Even behind a clos
 
 Tibor and his wife ask the grandparents to take the children. Afterwards Tibor says the calm made a bigger difference than he had thought.
 
-What do we see here? A little organising solved what had seemed unmanageable for months.
-
 [kérdés] Whom could you ask for help in creating the circumstances?
 
 ### Gyula, 66, widower
@@ -149,8 +153,6 @@ Gyula has been a widower for two years and is now getting to know someone. The e
 > "I feel the same. And I'm a little afraid too."
 
 Gyula and his partner go together to the family doctor for information. After that they move more slowly, but more calmly.
-
-What do we see here? The open discussion and the medical information reduced the uncertainty.
 
 [kérdés] What would you like to know about the other person in order to feel safe?
 

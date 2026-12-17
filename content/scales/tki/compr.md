@@ -26,21 +26,23 @@ updated: 2026-12-15
 
 A skálának öt tétele van, 1–5-ig értékeled őket, az eredmény az átlag. A tételek a középút keresésére, a kölcsönös engedésre, a „fele-fele” megoldásra, a különbség megosztására és az elfogadható megoldás előnyben részesítésére vonatkoznak a hosszú vitával szemben. Fordított tétel nincs.
 
-Az eredeti TKI forgalmazott, védett teszt, ahol két állítás közül kell választani. Az itteni lista ettől eltér: Likert-skálás, helyben írt. Egyezést a hivatalossal nem tulajdonítok neki, magyar érvényességi vizsgálatot nem találtam, a hivatkozott kutatások pedig az eredeti tesztet használták.
+Az eredeti TKI (Thomas és Kilmann konfliktusmód-kérdőíve) forgalmazott, védett teszt, ahol két állítás közül kell választani. Az itteni lista ettől eltér: Likert-skálás, helyben írt. Egyezést a hivatalossal nem tulajdonítunk neki, magyar érvényességi vizsgálatról nem tudunk, a hivatkozott kutatások pedig az eredeti tesztet használták.
 
 A pontszám nem mondja meg, hogy rugalmas vagy-e, vagy hogy mindig jó helyen állsz meg a vita közepén. Nem méri a megoldás minőségét, és nem különbözteti meg azt, aki a kompromisszumot választja, attól, aki a konfliktust ezzel kerüli.
 
 ## Hogyan működik {d}
 
-A modell szerint a kompromisszum a két tengely közepe: valamennyi saját és valamennyi közös érdek. Gyors, ezért népszerű. Nem kér mély feltárást, nem kell hozzá teljes bizalom, és működik akkor is, ha a felek ereje közel egyenlő.
+[modell] A TKI kétdimenziós modellje két tengelyen helyezi el a konfliktuskezelést: mennyire érvényesíted a saját érdekedet (asszertivitás), és mennyire törődsz a másikéval (együttműködés). Öt mód adódik: versengés (magas–alacsony), együttműködés (magas–magas), elkerülés (alacsony–alacsony), alkalmazkodás (alacsony–magas), és középen a kompromisszum. A kompromisszum itt a két tengely közepe: valamennyi saját és valamennyi közös érdek. Gyors, ezért vonzó lehet; nem kér mély feltárást, nem kell hozzá teljes bizalom, és működhet akkor is, ha a felek ereje közel egyenlő.
 
-A pillanatnyi sor: kiváltó helyzet, amikor két igény ütközik és idő sincs hosszú vitára. A gondolat: „valahol középen találkozzunk”. Érzés: türelmetlenség, enyhe mérlegelés. A testben: közepes tónus, kicsit előrehajló, ajánlattevő testtartás. Viselkedésben: számolgatás, felezés, „én engedek ebben, te abban”. Következmény: gyorsabb lezárás, de előfordul, hogy egyikőtök sem lesz igazán elégedett.
+[modell] A pillanatnyi sor egy lehetséges leírása: két igény ütközik, és nincs idő hosszú vitára. A gondolat: „valahol középen találkozzunk”. Az érzés: türelmetlenség, mérlegelés. A viselkedés: felezés, „én engedek ebben, te abban”. A következmény: gyorsabb lezárás, de előfordulhat, hogy egyikőtök sem lesz igazán elégedett.
 
 [kutatás] A 126 hallgatót vizsgáló 2007-es tanulmányban az ápolóhallgatók leggyakrabban a kompromisszumot, másodikként az elkerülést választották; a többi egészségügyi szak hallgatóinál az elkerülés vezetett, a kompromisszum és az alkalmazkodás követte. A képzési szint és a nem nem hozott különbséget.
 
-[kutatás] Kulesa és munkatársai gyermekgyógyász rezidenseket mértek meg kétszer, hat hónapos különbséggel: az öt mód közül egyedül a kompromisszum pontszáma csökkent szignifikánsan. A második felmérésen 45 fő vett részt, tehát a minta kicsi.
+[kutatás] Kulesa és munkatársai gyermekgyógyász rezidenseket mértek meg kétszer, hat hónapos különbséggel: az öt mód közül egyedül a kompromisszum pontszáma csökkent szignifikánsan. A második felmérésen 45 fő vett részt (az első felmérés résztvevőinek 57 fő volt), tehát a minta kicsi.
 
-[magyarázat] Ebből legfeljebb annyi következik, hogy a kompromisszum érzékeny lehet a környezet nyomására vagy a szerep változására. Az okról a tanulmány nem szól.
+[kutatás] Ogunyemi és munkatársai 19 rezidens adatai alapján a kompromisszum pontszámok pozitívan függtek össze a kari értékelés két területével (problémaalapú tanulás, professzionalizmus). A minta nagyon kicsi, a kapcsolat nem ok-okozati.
+
+[magyarázat] Ebből legfeljebb annyi következik, hogy a kompromisszum érzékeny lehet a környezet nyomására vagy a szerep változására. Az okról a tanulmány nem szól, és a kis minták miatt egyik eredmény sem általánosítható.
 
 ## Honnan alakulhat ki {d}
 
@@ -60,7 +62,7 @@ Sokan szeretnek ebben az egyensúlyban megállni, de utólag felmerülhet: „mi
 
 ## Hogyan hangzik a hang a testben és a nyelvben
 
-A kompromisszumkereső nyelv tárgyal: „ha te ezt, akkor én azt”, „menjünk középre”, „osszuk el”. A hangsúly kiegyenlített, gyakran számokkal vagy arányokkal operál. Testi jele a türelmes, de kicsit sürgető tempó, mintha a döntés előrébb húzná a levegőt.
+A kompromisszumkereső nyelv tárgyal: „ha te ezt, akkor én azt”, „menjünk középre”, „osszuk el”. A hangsúly kiegyenlített, gyakran számokkal vagy arányokkal operál. Testi jelet a kutatás nem köt hozzá; figyeld meg magadon, hogy a „jó lesz így” pillanatában mit érzel.
 
 Érdemes megfigyelni, mikor jön a „jó lesz így” érzés megkönnyebbüléssel és mikor fáradtsággal: a két érzés eltérő jelentésű.
 
@@ -90,7 +92,9 @@ A fenntartó kör: gyors megoldás, kevés konfliktus, ezért jól érzed magad 
 
 **Barátság.** Eldönteni, hol találkozzatok, vagy kinek jön el a következő alkalom: itt jól működik.
 
-**Egészség és test.** Ha gyógykezelésről van szó, a „félig csinálom” általában nem jó kompromisszum.
+**Egészség és test.** Kezelésről, gyógyszerről vagy életmódváltásról ne a felezés döntsön: ezt az orvosoddal egyeztesd.
+
+**Hatalom és kultúra.** Hierarchikus munkahelyen vagy olyan környezetben, ahol az udvarias engedés elvárás, a „fele-fele” nem mindig szabad választás: lehet, hogy a gyengébb pozíciójú fél enged többet, és nézőpont kérdése, ki mit tekint „középnek”. A kompromisszumot ilyenkor érdemes az erőviszonyok fényében nézni.
 
 ## Erősségek és vakfoltok
 
@@ -106,7 +110,7 @@ A fenntartó kör: gyors megoldás, kevés konfliktus, ezért jól érzed magad 
 
 **Kompromisszum és elkerülés.** Aki „középre megy”, hogy ne kelljen kimondani a lényeget, valójában elkerül.
 
-**Kompromisszum és megegyezés a kötelezettségekről.** Ha a felek erőviszonya nagyon eltér, a felezés nem kompromisszum, hanem a gyengébb fél engedménye.
+**Kompromisszum és erőviszony.** Ha a felek erőviszonya nagyon eltér, a felezés nem kompromisszum, hanem a gyengébb fél engedménye.
 
 **Rugalmasság.** A rugalmasság tágabb, a kompromisszumkeresés egy konkrét mód.
 
@@ -124,7 +128,7 @@ Nincs jó vagy rossz tartomány; a tét és a helyzet számít.
 
 ## Esetek
 
-Kitalált szereplők: Lilla, Ferenc és Anikó.
+Kitalált szereplők: Lilla, Ferenc, Anikó és Imre.
 
 ### Lilla, 26 éves, grafikus
 
@@ -136,7 +140,7 @@ Lilla és a megrendelő a határidőn vitatkoznak. Lilla négy napot kérne, a m
 > „Három nap, és a vázlatot holnap küldöm.”
 > „Rendben.”
 
-Mire érdemes figyelni? Itt a gyorsaság volt az érték.
+A gyorsaság volt itt az érték.
 
 [kérdés] Melyik ügyet zárnád le gyorsabban, ha nem kellene mindent tökéletesre vinni?
 
@@ -152,7 +156,7 @@ Ferenc és a felesége évek óta vitatkoznak a nyaralásról: ő hegyet, a fele
 
 Egy hétvégi tó mellett találnak valamit, ami mindkettőt kielégíti.
 
-Mire érdemes figyelni? Van, amikor a felezés után még dolgozni kell.
+Van, amikor a felezés után még dolgozni kell.
 
 [kérdés] Melyik visszatérő vitádnál nem a megoldás hiányzik, hanem az, hogy a mögöttes ok kimondatlan?
 
@@ -168,11 +172,26 @@ Anikó a csapatban mindig megoldást ad az ellentétes kérésekre: egy kicsit e
 
 Anikó megkérdezi a csapatot, mit tartanak középnek.
 
-Mire érdemes figyelni? A kompromisszum akkor fair, ha mindkét fél ugyanott látja a közepet.
+A kompromisszum akkor fair, ha mindkét fél ugyanott látja a közepet.
 
 [kérdés] Ki mondja meg nálad, hol a közép?
 
-**Mit mutat a három történet együtt?** Lillánál a gyors alku kifizetődött, Ferenc rájött, hol ér véget a felezés, Anikó pedig a „közép” közös kijelölését tanulta meg.
+### Imre, 34 éves, szoftvertesztelő
+
+Imre pontszáma alacsony: ritkán alkuszik. Ha a csapatban vita van, kitart az álláspontja mellett, és inkább hosszan érvel, mint hogy engedjen. A kollégái egyre kevésbé szólnak neki, mert „úgysem enged”. Imre nem érzi, hogy rosszat akarna; úgy gondolja, hogy a szakmai igazság nem felezhető.
+
+[példa] Imrénél a kitartás elvi, de a kis ügyeknél is megmarad, és ez magányossá teszi.
+
+> „Mi az, amiből sosem engednél?”
+> „A hibás kódból.”
+> „És a határidőből, a feladatbeosztásból?”
+> „Hát… abból talán igen.”
+
+Imre kitűz két dolgot, amelyből nem enged (a minőségellenőrzés és a biztonság), a többiben kipróbálja a felezést.
+
+[kérdés] Miből nem engednél soha, és miből igen, ha belegondolsz?
+
+**Mit mutat a négy történet együtt?** Lillánál a gyors alku kifizetődött, Ferenc rájött, hol ér véget a felezés, Anikó a „közép” közös kijelölését tanulta meg, Imre pedig azt, hogy a nem alkuvásnak is lehet határa.
 
 ## Kommunikációs példák
 
@@ -221,10 +240,10 @@ Visszatérő vitánál két külön kérdés: „Mit szerettem volna valójában
 
 ## Mikor érdemes segítséget kérni?
 
-Ha minden vitában te adod fel a legtöbbet, a „fele-fele” mögött neheztelés gyűlik, vagy a kapcsolatban már nincs közös hang, pszichológus, mediátor vagy párterapeuta bevonható. Kilátástalanság, önsértő gondolatok esetén a 116-123-at lehet tárcsázni, veszélyhelyzetben a 112-t.
+Ha minden vitában te adod fel a legtöbbet, a „fele-fele” mögött neheztelés gyűlik, vagy a kapcsolatban már nincs közös hang, pszichológus, mediátor vagy párterapeuta bevonható. Ha a „felezés” valójában kényszer, fenyegetés vagy félelem miatti engedés, az nem kompromisszum, hanem biztonsági kérdés: mondd el háziorvosodnak vagy családsegítőnek, és közvetlen veszélyben hívd a 112-t. Kilátástalanság, önsértő gondolatok esetén a 116-123-at lehet tárcsázni, veszélyhelyzetben a 112-t.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet erre épül: Sportsman 2007 (hallgatók stílusai), Labrague 2018 (ápolók), Kulesa 2023 (a kompromisszum csökkenése az első rezidensi évben) és Ogunyemi 2010 (a kompromisszum pozitív kapcsolata a problémaalapú tanulás és a professzionalizmus kari értékelésével). Mind csoportszintű és nem magyar minta.
+[kutatás] A fejezet erre épül: Sportsman és Hamilton 2007 (hallgatók stílusai), Labrague és mtsai 2018 (ápolók), Kulesa és mtsai 2023 (a kompromisszum csökkenése az első rezidensi évben) és Ogunyemi és mtsai 2010 (19 rezidens). Mind csoportszintű és nem magyar minta.
 
 A határok: öt tételes helyi összeállítás, validálatlan, nem lektorált, hivatalos teszttel való egyezése nem állítható. Az érték hajlamot jelez, nem típust. Ha tartósan szenvedsz, orvos vagy pszichológus segíthet.

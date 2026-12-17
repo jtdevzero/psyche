@@ -62,7 +62,7 @@ export const sourcesData8={
   2002
  ],
  "regulation": [
-  "Aldao és mtsai · Emotion-regulation strategies",
+  "Aldao és mtsai · Emotion-regulation strategies across psychopathology: A meta-analytic review",
   "Metaanalízis",
   "20015584",
   2010
@@ -116,7 +116,7 @@ export const sourcesData8={
   2023
  ],
  "positive": [
-  "Interventions fostering strengths and virtues",
+  "Cebolla és mtsai · A synthesis of RCTs on psychological interventions fostering strengths and virtues: Evidence from 21 systematic reviews",
   "21 áttekintés összegzése",
   "40825671",
   2025
@@ -1122,6 +1122,12 @@ export const sourcesData8={
   "Keresztmetszeti vizsgálat (314 fő)",
   "29593627",
   2018
+ ],
+ "gratz2004": [
+  "Gratz és Roemer · Multidimensional Assessment of Emotion Regulation and Dysregulation: Development, Factor Structure, and Initial Validation of the Difficulties in Emotion Regulation Scale",
+  "Mérőeszköz-vizsgálat",
+  "https://doi.org/10.1023/B:JOBA.0000007455.08539.94",
+  2004
  ],
  "kaufman2016": [
   "Kaufman és mtsai · The Difficulties in Emotion Regulation Scale Short Form (DERS-SF): Validation and Replication in Adolescent and Adult Samples",

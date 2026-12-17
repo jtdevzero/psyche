@@ -23,23 +23,29 @@ Die Grundidee stammt aus dem Buch von Chapman und Thomas, aber die Paarwahl hier
 
 ## Wie es funktioniert {d}
 
-Für jemanden, der diese Sprache spricht, ist der Abschluss rituell: auf der einen Seite die ausgesprochene Bitte, auf der anderen eine Entscheidung. Ohne die Frage bleibt die Kränkung oft in der Schwebe, denn Vergebung ist kein vergangenes Gefühl, sondern eine Wahl, für die die Einladung des anderen nötig ist. Das Aussprechen zählt: Die Bitte erkennt an, dass die Vergebung in der Macht der gekränkten Person liegt.
+Für jemanden, der diese Sprache spricht, ist der Abschluss rituell: auf der einen Seite die ausgesprochene Bitte, auf der anderen eine Entscheidung.
 
-Der Kreislauf: Kränkung, Distanz, Entschuldigung, Frage und Antwort. Fehlt die Frage, weiß die gekränkte Person oft nicht, wie sie aus der Gekränktheit herauskommen soll, und der andere weiß nicht, dass noch Groll da ist. Wird die Frage gestellt, zeigt sich schneller, ob Punkte offen geblieben sind („ich weiß es noch nicht“, „ja, aber …“).
+[modell] In dieser Sicht ist Vergebung kein vergangenes Gefühl, sondern eine Wahl, für die die Einladung des anderen nötig ist, und die Bitte erkennt an, dass die Entscheidung bei der gekränkten Person liegt. In manchen Situationen kann die Kränkung ohne die Frage in der Schwebe bleiben.
 
-[kutatás] Nach der Metaanalyse von Fehr und Kollegen (175 Studien, 26.006 Personen) bestand zwischen Entschuldigung und Vergebung ein mittlerer Zusammenhang (r = 0,42), und situative Faktoren, also was geschehen ist und wie, erklärten mehr vom Ausgang der Vergebung als die Merkmale der gekränkten Person.
+Der Kreislauf: Kränkung, Distanz, Entschuldigung, Frage und Antwort. Fehlt die Frage, kann es vorkommen, dass die gekränkte Person nicht weiß, wie sie aus der Gekränktheit herauskommen soll, und der andere nicht weiß, dass noch Groll da ist. Wird die Frage gestellt, zeigt sich schneller, ob Punkte offen geblieben sind („ich weiß es noch nicht“, „ja, aber …“).
+
+[kutatás] Nach der Metaanalyse von Fehr und Kollegen (175 Studien, 26.006 Personen) bestand zwischen Entschuldigung und Vergebung ein mittlerer Zusammenhang (r = 0,42), und situative Faktoren, also was geschehen ist und wie, erklärten nach Angabe der Autoren mehr Varianz der Vergebung als die persönlichen Merkmale der gekränkten Person.
 
 [magyarázat] Das besagt nicht, dass eine ausdrückliche Bitte um Vergebung für sich besser wäre, sondern dass die Situation und die Entschuldigung zählen. Über die Rolle der Bitte lässt sich daraus keine gesonderte Angabe herauslesen.
 
-[kutatás] In dem Experiment von Beyens und Kollegen, in dem die Teilnehmenden in einem Wettbewerbsspiel einen schmerzhaften Reiz erhielten, bestraften sie den Gegner, der sich entschuldigte, weniger als den, der es nicht tat. Auch die implizite Einstellung der Teilnehmenden war gegenüber dem, der sich entschuldigte, günstiger.
+[kutatás] In dem Experiment von Beyens und Kollegen erhielten die Teilnehmenden in einem Wettbewerbsspiel einen vom Gegner gewählten stärkeren oder schwächeren schmerzhaften Reiz und in der Pause von zwei Gegnern je eine Notiz: Der eine entschuldigte sich, der andere nicht. Nach dem Rollentausch bestraften die Teilnehmenden den sich entschuldigenden Gegner weniger. Die günstigere implizite Einstellung (IAT) gegenüber dem, der sich entschuldigte, zeigte sich nur bei den weiblichen Teilnehmenden.
 
 [magyarázat] Eine kleine Laborsituation, keine Kränkung in einer Beziehung; sie zeigt die Wirkung einer Entschuldigung, nicht die der Frage „Verzeihst du mir?“ für sich.
+
+[magyarázat] **Wenn du es bist, der bittet.** Die Frage gibt nur dann eine echte Entscheidung, wenn sie nicht drängt. Lass zwischen Entschuldigung und Frage Zeit, und sag vorher, dass „noch nicht“ auch eine akzeptable Antwort ist. Sagt der andere nein oder bittet um Aufschub, ist das nicht das Scheitern der Entschuldigung: Es ist sein Tempo. Frag einmal, wiederhole es nicht und knüpfe weder Frist noch Belohnung an die Frage.
 
 ## Woher es kommen kann {d}
 
 Mehrere Erklärungen sind denkbar, aber keine ist sicher. [modell] Die erste ist der gemeinschaftliche oder religiöse Rahmen: Wo Reue und Vergebung ein ausgesprochenes Ritual sind, ist die Bitte ein natürlicher Abschluss. Die zweite ist das Familienmuster: Wenn Streit zu Hause mit einem förmlichen „Nichts für ungut“ beendet wurde, erwartest du das auch als Erwachsener. Die dritte entspringt dem Fehlen: Wenn der Abschluss früher ausblieb, kann das Fehlen der Frage auch jetzt wehtun. Die vierte ist das persönliche Bedürfnis nach Autonomie: Wer viel kontrolliert gelebt hat, dem ist die Möglichkeit zu entscheiden besonders wichtig.
 
 [magyarázat] Keiner der Wege bedeutet, dass das deine „Verletzung“ ist. Es kann einfach dein Stil sein: Du magst einen klaren Abschluss.
+
+[magyarázat] Das Ritual der Entschuldigung kann je nach Kultur, Gemeinschaft und Religion unterschiedlich sein: Anderswo trägt die Geste, ein gemeinsames Essen, die Vermittlung einer dritten Person oder die öffentliche Anerkennung das, was hier die ausgesprochene Frage trägt. Es ist also nicht sicher, dass der andere „nicht bittet“; vielleicht bittet er in einer anderen Sprache.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -79,11 +85,15 @@ Hinter der Sprache der Bitte steht oft das Bedürfnis nach Respekt und Selbstbes
 
 **Um Verzeihung bitten und Bedauern.** Die apo.R achtet auf das Gefühl, das frei wird; hier zählt die Einladung, damit du entscheiden kannst.
 
+[kutatás] Nach der Metaanalyse von Russell und Kollegen (22 Studien) fördert eine Entschuldigung, die Emotionen ausdrückt, die Vergebung im Allgemeinen im Vergleich zu einer neutralen oder emotionslosen Entschuldigung, doch bisher wurde nur ein enges Spektrum von Emotionen untersucht.
+
+[magyarázat] Die ausgesprochene Frage wird dadurch nicht gesondert untersucht.
+
 **Um Verzeihung bitten und Verantwortung übernehmen.** Die apo.A hält es für glaubwürdig, wenn der andere den Fehler übernimmt; die Bitte, wenn er dir die Entscheidung überlässt.
 
 **Um Verzeihung bitten und Vergeben.** Wer die Frage erwartet, vergibt nicht zwangsläufig auch: Die Sprache zeigt die Art des Abschlusses, nicht die Bereitschaft zur Vergebung.
 
-**Um Verzeihung bitten und Gefügigkeit.** Wenn immer du es bist, der um Verzeihung bittet, um den Frieden zu wahren, kann das eher auf Konfliktvermeidung oder ängstliche Bindung (kotodes.anx) hindeuten.
+[magyarázat] **Um Verzeihung bitten und Unterordnung.** Wenn immer du es bist, der sich entschuldigt, um den Frieden zu wahren, kann das Konfliktvermeidung oder ängstliche Bindung (kotodes.anx) sein, doch das ist nicht der Gegenstand der Skala: Sie misst, was du für eine glaubwürdige Entschuldigung hältst, nicht, wie oft du dich entschuldigst.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
