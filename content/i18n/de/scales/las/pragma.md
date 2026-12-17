@@ -19,6 +19,8 @@ Pragma besteht aus vier Items; du antwortest jeweils von 1 bis 5, der Wert ist d
 
 [magyarázat] Eine Wiederholung in einem anderen Land ist ermutigend, reicht für den Einsatz hierzulande aber nicht aus. Eine ungarische Validierung habe ich nicht gefunden; was du auf dieser Seite siehst, ist eine eigene Übersetzung.
 
+Der Anleitung nach denkst du an deine jetzige, letzte oder vorgestellte Beziehung. Die Items der Pragma-Skala stehen in der Vergangenheit und betreffen die Partnerwahl („war ein wichtiger Gesichtspunkt“); wenn du gerade keine Beziehung hast oder deine Beziehung nicht mit einer bewussten Wahl begann, passen die Antworten schlechter, und der Wert ist weniger gut zu deuten. Dann ist es besser, die Gesichtspunkte der Items zu durchdenken, als auf die Zahl zu schauen.
+
 Bei vier Fragen verschiebt schon eine einzige Antwort das Ergebnis stark, deshalb gib auf kleine Unterschiede nicht viel. Die Skala beurteilt nicht, ob du gut gewählt hast, sie verrät nicht, ob du eher auf dein Herz oder auf deinen Kopf gehört hast, und sie sagt die Beziehungszufriedenheit nicht voraus. Aufgrund der Art der Items kannst du sie auch ausfüllen, wenn deine Beziehung nicht mit einer bewussten „Auswahl“ begonnen hat, nur passen die Antworten dann schlechter. Die Bereiche sind hausinterne Festlegungen.
 
 ## Wie es wirkt {d}
@@ -63,6 +65,8 @@ Hinter Pragma kann das Bedürfnis nach Vorhersagbarkeit, Sicherheit und Verantwo
 
 ## Lebensbereiche
 
+**Kultureller Rahmen.** Das Gewicht praktischer Gesichtspunkte bei der Partnerwahl kann je nach Kultur, Familie und Generation unterschiedlich sein: Anderswo und zu anderen Zeiten ist es selbstverständlich, dass die Familie mitredet, woanders gilt das als Einmischung. Die taiwanischen Daten von Cho und Cross weisen in diese Richtung; ungarische Daten haben wir unter unseren Quellen nicht gefunden. Halte deshalb deinen Wert nicht gegen einen „Durchschnitt“, sondern schau, welchen Gesichtspunkt du frei gewählt und welchen du übernommen hast.
+
 **Partnerschaft.** Das Klären gemeinsamer Ziele kann eine stabile Grundlage geben. Die Frage ist, ob auch für das Herz und für Freundlichkeit Platz bleibt.
 
 **Familie.** Für viele ist die Meinung der Familie tatsächlich ein Gesichtspunkt, und das ist keine Schwäche. Schwierig wird es, wenn die Meinung der Familie die eigenen Gefühle überstimmt.
@@ -93,17 +97,19 @@ Hinter Pragma kann das Bedürfnis nach Vorhersagbarkeit, Sicherheit und Verantwo
 
 Die Grenzen hat die Seite festgelegt; lies sie nicht als Norm oder klinischen Schwellenwert. Der Wert ist der 1–5-Durchschnitt der vier Antworten.
 
-**Sehr niedrig oder niedrig (unter 3).** Du erinnerst dich, dass du Hintergrund, Familie und Karriere vorher nicht abgeglichen hast. Das Gefühl oder der Zufall hat dich geleitet.
+**Sehr niedrig (unter 2).** Du erinnerst dich, dass du Herkunft, Familie und Karriere vorher kaum gegeneinander abgewogen hast. Das Gefühl oder der Zufall führte.
+
+**Niedrig (zwischen 2 und 3).** Einige praktische Gesichtspunkte kamen vor, entschieden aber nicht.
 
 **Mittel (3–4).** Hintergrund und Zukunft waren ein Gesichtspunkt, aber nicht der einzige. In vielen längeren Beziehungen ist das typisch.
 
-**Hoch oder sehr hoch (über 4).** Bei der Wahl deines Partners hat die praktische Passung viel gezählt. Das ist noch keine Kälte und keine Berechnung; es genügt zu prüfen, ob auch die emotionale Seite Platz bekommt.
+**Stark (4 oder mehr).** Bei der Wahl deines Partners oder deiner Partnerin hat die praktische Passung viel gezählt. Das ist noch keine Kälte oder Berechnung; es genügt zu prüfen, ob auch die emotionale Seite Raum bekommt.
 
 Keiner der Bereiche bewertet dich.
 
 ## Fallbeispiele
 
-Réka, Attila und Judit sind keine realen Personen; sie veranschaulichen drei denkbare Lebenssituationen.
+Réka, Attila, Judit sowie Ákos und Márton sind keine realen Personen; sie veranschaulichen vier denkbare Lebenssituationen.
 
 ### Réka, 33 Jahre, Juristin
 
@@ -147,7 +153,20 @@ Judit schreibt drei Dinge auf, die sie über ihr Gefühl weiß, und drei von ihr
 
 [kérdés] Welchen Gesichtspunkt würdest du aus deiner früheren Beziehung mitnehmen, und welchen würdest du dort lassen?
 
-**Was bringen die Fälle von Réka, Attila und Judit zum Vorschein?** Bei Réka das Verhältnis von Planen und ehrlicher Annäherung, bei Attila der Zusammenstoß von Liste und Gefühl, bei Judit die aus der früheren Ehe mitgebrachte Vorsicht. Pragma ist kein Mangel an Gefühl.
+### Ákos und Márton, 37 und 39, in einer langjährigen Beziehung
+
+Ákos und Márton leben seit acht Jahren zusammen und möchten eine Wohnung kaufen. An ihren Gefühlen gibt es keine Frage; das Gespräch dreht sich um Kreditrückzahlung, Miteigentum und darum, was ist, wenn einer von ihnen im Ausland Arbeit bekommt. Ákos wirkt das kühl, Márton meint, genau das zeige, dass sie es ernst meinen.
+
+[példa] Hier findet die praktische Abstimmung in einer bereits emotional sicheren Beziehung statt, nicht am Anfang der Wahl. Die Items der Pragma-Skala fragen nach der Vergangenheit, das jetzige Gespräch zeigt dagegen, wie die pragmatische Haltung heute gebraucht wird.
+
+> „Es ist seltsam, dass wir über Papiere reden, während wir es deinetwegen tun.“
+> „Gerade deshalb lohnt es sich: damit später kein Streit daraus wird.“
+
+Sie schaffen es nicht, alles auf einmal zu klären: Die Frage der Arbeit im Ausland vertagen sie, weil einer von ihnen noch keine Antwort hat.
+
+[kérdés] Bei welcher gemeinsamen Entscheidung würde es guttun, die praktische und die emotionale Seite getrennt, aber nebeneinander zu besprechen?
+
+**Was zeigen die vier Fälle?** Bei Réka das Verhältnis von Planung und ehrlicher Annäherung, bei Attila der Zusammenstoß von Liste und Gefühl, bei Judit die aus der früheren Ehe mitgebrachte Vorsicht, bei Ákos und Márton die praktische Abstimmung in einer dauerhaften Beziehung. Pragma sagt für sich genommen nichts darüber, wie stark deine Gefühle sind.
 
 ## Kommunikationsbeispiele
 

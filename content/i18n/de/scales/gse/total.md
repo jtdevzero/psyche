@@ -51,7 +51,7 @@ Der innere Konflikt: „Ich will es tun“ und „Ich weiß nicht, ob es gelingt
 - „Alles bleibt an mir hängen, weil nur ich es kann.“
 - „Es lohnt sich nicht anzufangen, wenn es nicht sicher ist.“
 
-Der vierte Satz ist die Schattenseite hohen Vertrauens: als würde Wirksamkeit zur Pflicht, und es bliebe kein Platz für eine Bitte.
+[magyarázat] Der vierte Satz ist die Schattenseite hohen Vertrauens: als würde Wirksamkeit zur Pflicht, und es bliebe kein Platz für eine Bitte.
 
 ## Auslösende Situationen und aufrechterhaltende Kreisläufe
 
@@ -109,8 +109,6 @@ Nach der ersten Klausur sagt Barnabás, er habe das falsche Fach gewählt. Die a
 
 [példa] Bei Barnabás ist eine misslungene Erfahrung zu einem allgemeinen Urteil geworden.
 
-Sein Kommilitone sagt:
-
 > „Wie viele Aufgaben hast du richtig gelöst?“
 > „Sechs von zehn.“
 > „Fürs erste Mal nicht schlecht.“
@@ -126,8 +124,6 @@ Was lohnt sich zu bemerken? Ein konkreter Schritt hat das Gefühl „Ich kann da
 Ilona löst alles, und wenn eine Kollegin ausfällt, übernimmt sie deren Schicht. Ihr Körper meldet sich währenddessen: Immer öfter tut ihr der Kopf weh, sie schläft schlecht. Ihrer Meinung nach „wird es nicht gut, wenn ich es nicht mache“.
 
 [példa] Bei Ilona fließt die hohe Selbstwirksamkeit mit dem Übernehmen zu vieler Aufgaben zusammen, sodass für das Um-Hilfe-Bitten kein Platz bleibt.
-
-Ihr Mann sagt beim Abendessen:
 
 > „Was würde passieren, wenn du einmal nicht da wärst?“
 > „Etwas würde kaputtgehen.“
@@ -145,8 +141,6 @@ Was lässt sich daran sehen? Das Vertrauen dient ihr, wenn auch andere eine Chan
 Nach seiner Herzoperation hat Tódor Angst vor Bewegung. Bevor er anfängt, möchte er wissen, dass „sicher nichts passiert“. Sein Arzt hat eine Rehabilitation empfohlen, aber er will nicht hingehen.
 
 [példa] Bei Tódor hat die gesundheitliche Erfahrung das Vertrauen in seine körperlichen Fähigkeiten verringert. Das ist eine verständliche Reaktion, keine Schwäche.
-
-Die Reha-Pflegerin sagt:
 
 > „Ich bitte Sie nicht zu laufen. Gehen Sie nur zehn Minuten mit mir spazieren.“
 > „Und wenn mir wieder schlecht wird?“

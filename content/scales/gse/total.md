@@ -24,17 +24,17 @@ updated: 2026-12-15
 
 A tíz állítás egyaránt arra kérdez, megtalálod-e a megoldást, ha akadály van, kitartasz-e, kezelni tudod-e a váratlant, megőrzöd-e a nyugalmadat, és találsz-e több kiutat is. Négy válasz közül választasz: „egyáltalán nem igaz” (1) és „teljesen igaz” (4) között. Fordított tétel nincs.
 
-Luszczynska, Scholz és Schwarzer 1933 fős, három országból (Németország, Lengyelország, Dél-Korea) származó mintán vizsgálta a skálát, és következetes összefüggéseket talált a megküzdéssel, a jóléttel és az egészségmagatartással. A szerzők szerint az általános énhatékonyság ebben az értelemben általánosan elterjedt konstruktum.
+Luszczynska, Scholz és Schwarzer 1933 fős, három országból (Németország, Lengyelország, Dél-Korea) származó mintán vizsgálta a skálát, és több országban és mintában is következetes összefüggéseket talált az énhatékonyság, valamint a megküzdés, a jóllét, az egészségmagatartás és más szociálkognitív változók között. A szerzők szerint az általános énhatékonyság több kultúrában is értelmezhető, érdemi összefüggéseket adó fogalom.
 
-Egy konkrét helyzetről, például egy vizsgáról vagy tárgyalásról nem mond semmit: az általános és a feladatspecifikus énhatékonyság két külön dolog. Nem mutatja a tényleges képességedet sem. Magyar validálását nem találtam; a szöveg helyi fordítás.
+Egy konkrét helyzetről, például egy vizsgáról vagy tárgyalásról nem mond semmit: az általános és a feladatspecifikus énhatékonyság két külön dolog. Valaki lehet általában magabiztos, és mégis bizonytalan egy új nyelvvizsgán; más a vezetésben otthonos, de a nyilvános beszédben nem. Nem mutatja a tényleges képességedet sem. Magyar validálását nem találtam; a szöveg helyi fordítás.
 
 ## Hogyan működik {d}
 
-[modell] Bandura elmélete szerint az énhatékonyság elvárás: azt gondolod, hogy képes vagy elvégezni, ami a célhoz kell. Ez befolyásolja, mibe vágsz bele, mennyit kitartasz, és hogyan élsz meg egy akadályt. Négy forrásból táplálkozik: a saját korábbi sikerek, mások sikerének megfigyelése, a hiteles biztatás, és az, ahogy a testi-lelki állapotodat értelmezed.
+[modell] Bandura elmélete szerint az énhatékonyság elvárás: azt gondolod, hogy képes vagy elvégezni, ami a célhoz kell. Ez befolyásolja, mibe vágsz bele, mennyit kitartasz, és hogyan élsz meg egy akadályt. Négy forrásból táplálkozik: a saját korábbi sikerek, mások sikerének megfigyelése, a hiteles biztatás, és az, ahogy a testi-lelki állapotodat értelmezed. Egy példa: aki sokszor átélte, hogy egy elsőre ijesztő feladat részekre bontva menni kezdett, az a következő nehéz feladatnál is ezt várhatja (saját siker); aki látta, hogy egy hozzá hasonló kolléga megoldott valamit, könnyebben hiszi, hogy neki is menni fog (másokról tanult); egy tanár hiteles megjegyzése, hogy „ez menni fog, a múltkor is ezt csináltad”, szintén erősít; a hevesen vert szívet pedig lehet izgalomnak is, nem csak pánikjelnek értelmezni.
 
 Egy kör így nézhet ki: nehéz feladat, a „megoldom” érzés, több kísérlet, siker, még erősebb bizalom. A lefelé tartó kör: nehéz feladat, „nem bírom”, kerülés vagy gyors feladás, a feladat nem sikerül, a hit megerősödik.
 
-[kutatás] Schönfeld és munkatársai tanulmánya az énhatékonyságot a napi stressz és a lelki egészség közötti kapcsolat mechanizmusaként vizsgálja egyetemistáknál; innen csupán azt veszem át, hogy a kapcsolat elképzelhető, a mértékét nem.
+[kutatás] Schönfeld és munkatársai (2019) 2160 kínai egyetemistát követtek három időpontban, egyéves különbséggel. A napi stressz összefüggött a depressziós, szorongásos és stressztünetek növekedésével és a jóllét csökkenésével, és az énhatékonyságon keresztüli közvetett utak mindkét irányban (pozitív és negatív lelki egészség) szignifikánsak voltak. A szerzők szerint az énhatékonyság a beavatkozásokban és a megelőzésben is érdemes célpont. Ez egyetemista minta, és a közvetítő hatás nagyságát nem tudjuk magyar felnőttekre vonatkoztatni.
 
 ## Honnan alakulhat ki {d}
 
@@ -42,13 +42,13 @@ Egy kör így nézhet ki: nehéz feladat, a „megoldom” érzés, több kísé
 
 Te ennek a hatásnak mást láthatsz a saját történetedben. Nem biztos, hogy a gyerekkorodra vezethető vissza; egy betegség, egy elbocsátás vagy egy válás is megrendítheti a bizalmat.
 
-[kutatás] Orth és munkatársai életút-vizsgálatában az önbecsülés prospektív hatást mutatott a mindennapi életkimenetelekre; ez nem énhatékonysági adat, csak annyit jelez, hogy a rólunk alkotott hitek hatnak a későbbi életre.
+[kutatás] Orth és munkatársai (2012) 1824 fős, 12 évet átfogó, öt mérési időpontos vizsgálatában az önbecsülés később a kapcsolati és munkahelyi elégedettség, a hangulat és a depresszió alakulásával függött össze; ez önbecsülési, nem énhatékonysági adat, csak annyit jelez, hogy a rólunk alkotott hitek összefügghetnek a későbbi élettel.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-Mögötte a hozzáértés és a biztonság vágya áll: legyen a világ kezelhető, és ne egyedül kelljen vele szembenézni. Aki úgy nőtt fel, hogy a nehézségeket más oldotta meg helyette, annak a „megoldom” érzés gyakran hiányzik.
+Mögötte a hozzáértés és a biztonság vágya áll: legyen a világ kezelhető, és ne egyedül kelljen vele szembenézni. [modell] Elképzelhető, hogy akinek a nehézségeket gyerekkorában más oldotta meg helyette, annál a „megoldom” érzés kevésbé alakult ki; ez azonban csak egy lehetséges útvonal.
 
-A belső konfliktus: „meg akarom csinálni” és „nem tudom, sikerül-e”. Aki túl magas énhatékonyságot él meg, annak gyakran az a feszültség, hogy „nem kérhetek segítséget”.
+A belső konfliktus: „meg akarom csinálni” és „nem tudom, sikerül-e”. Aki nagyon erős, kivétel nélküli énhatékonyságot él meg, annál előfordulhat az a feszültség, hogy „nem kérhetek segítséget”. Ez nem a GSE magas pontjából következik, hanem a túlzott felelősségvállalás külön mintájából.
 
 ## Tipikus automatikus gondolatok
 
@@ -58,13 +58,13 @@ A belső konfliktus: „meg akarom csinálni” és „nem tudom, sikerül-e”.
 - „Minden rám marad, mert csak én tudom megcsinálni.”
 - „Nem érdemes belevágni, ha nem biztos.”
 
-A negyedik mondat a magas bizalom árnyoldala: mintha a hatékonyság kötelességgé válna, és nem maradna hely a kérésnek.
+[magyarázat] A negyedik mondat inkább a túlzott felelősségvállalás vagy a perfekcionizmus gondolata, mint az énhatékonyságé. A GSE magas pontja ezt nem jelzi előre, és nem is méri, de együtt járhat vele: ha a hatékonyság kötelességgé válik, nem marad hely a kérésnek.
 
 ## Aktiváló helyzetek és fenntartó körök
 
 Az énhatékonyság új, nem rutinfeladatnál, váratlan fordulatnál, kudarc után, betegségnél vagy túlterheltségnél lesz érzékeny.
 
-[modell] Fenntartó kör alacsony bizalomnál: kerülés → nincs sikerélmény → a bizalom nem frissül. Magas bizalomnál: túlvállalás → kimerülés → elrejtett nehézségek → később nagyobb zuhanás.
+[modell] Fenntartó kör alacsony bizalomnál: kerülés → nincs sikerélmény → a bizalom nem frissül. Magas bizalom mellett, ha társul hozzá a túlzott felelősségvállalás (amit a GSE nem mér): túlvállalás → kimerülés → elrejtett nehézségek → később nagyobb zuhanás.
 
 ## Életterületek
 
@@ -74,7 +74,7 @@ Az énhatékonyság új, nem rutinfeladatnál, váratlan fordulatnál, kudarc ut
 
 **Család.** Szülőként sokat számít a bizalom, a „hibátlannak kellene lennem” nyomás viszont lerontja.
 
-**Egészség.** A szokásváltoztatásban (mozgás, alvás, leszokás) az énhatékonyság az egyik leggyakrabban vizsgált tényező.
+**Egészség.** A szokásváltoztatásban (mozgás, alvás, leszokás) az énhatékonyság az egyik leggyakrabban vizsgált tényező. A GSE ugyanakkor általános hitet mér, nem azt, hogy elhiszed-e: „hetente háromszor el tudok menni tornázni”. Ez a konkrét, célhoz kötött hit külön dolog, és a változtatáshoz sokszor ez a hasznosabb kérdés.
 
 **Tanulás.** Új készségnél az első lépések során a bizalom alakul, és a „még nem megy” fogalmazás segít.
 
@@ -82,7 +82,7 @@ Az énhatékonyság új, nem rutinfeladatnál, váratlan fordulatnál, kudarc ut
 
 *Erősségek.* A magasabb szám cselekvőkészséget, kitartást és nyugalmat jelezhet; az alacsonyabb szám óvatosságot, alaposságot és a kockázatok komolyan vételét.
 
-*Vakfoltok.* A túl magas bizalom alábecsülheti a kockázatot, és nehezen kér segítséget. Az alacsony bizalom elnyomhatja a próbálkozást, még ott is, ahol a képesség megvan. Baumeister és munkatársai áttekintése szerint a magas önbecsülés és a teljesítmény kapcsolata nem egyirányú; ez az énhatékonyságra is figyelmeztethet: a hit és a tényleges eredmény nem azonos.
+*Vakfoltok.* A nagyon erős, kivétel nélküli bizalom alábecsülheti a kockázatot, és mellette előfordulhat, hogy nehezen kérsz segítséget (ez nem a GSE-ből következik, hanem külön minta lehet). Az alacsony bizalom elnyomhatja a próbálkozást, még ott is, ahol a képesség megvan. Baumeister és munkatársai áttekintése szerint a magas önbecsülés és a teljesítmény kapcsolata nem egyirányú; ez az énhatékonyságra is figyelmeztethet: a hit és a tényleges eredmény nem azonos.
 
 ## Megkülönböztetés
 
@@ -98,9 +98,9 @@ Az énhatékonyság új, nem rutinfeladatnál, váratlan fordulatnál, kudarc ut
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A három sáv (25 alatt, 25–34, 35 fölött) csak tájékozódásra szolgál. Az alkalmazás leírása szerint nemzetközi átlagokon nyugszik, de ez forrással nem ellenőrzött, és magyar norma sincs.
+A három sáv (25 alatt, 25–34, 35 fölött) csak tájékozódásra szolgál. A kérdőív bevezetője szerint 25 nemzetközi minta átlaga körülbelül 29,5, szórása körülbelül 5,3; ebből a 25 nagyjából az átlagnál egy szórással alacsonyabb, a 35 nagyjából egy szórással magasabb érték. Ezt az átlagot és szórást forrásból nem tudtuk ellenőrizni, ezért tájékoztató adatnak tekintsd, és magyar norma sincs.
 
-**Alacsonyabb (25 alatt).** Az állítások jelentős része nem igaz rád, vagy csak ritkán. Ez a mostani bizalmadat írja le, és gyakran kimerültséghez, bizonytalan időszakhoz kötődik. Ha ez mellett lehangoltság vagy reménytelenség is van, érdemes beszélni valakivel.
+**Alacsonyabb (25 alatt).** Az állítások jelentős része nem igaz rád, vagy csak ritkán. Ez a mostani bizalmadat írja le, és kapcsolódhat kimerültséghez vagy bizonytalan időszakhoz, de ez nem mért összefüggés. Ha ez mellett lehangoltság vagy reménytelenség is van, érdemes beszélni valakivel.
 
 **Átlagos (25–34).** A bizalmad helyzetfüggő: ismerős területen erősebb, újban gyengébb. Érdemes megnézni, hol bizonytalanodsz el.
 
@@ -116,15 +116,13 @@ Barnabás az első zárthelyi után azt mondja, hogy rossz szakot választott. A
 
 [példa] Barnabásnál egy sikertelen élmény általános ítéletté vált.
 
-Az évfolyamtársa mondja:
-
-> „Hány feladatot oldottál meg jól?”
-> „Hatot a tízből.”
-> „Az elsőre nem rossz.”
+> Az évfolyamtársa: „Hány feladatot oldottál meg jól?”
+> Barnabás: „Hatot a tízből.”
+> Az évfolyamtársa: „Az elsőre nem rossz.”
 
 Barnabás átnézi a hibás feladatokat, és kettőt megért. A következő zárthelyin nyolcat old meg.
 
-Mit érdemes észrevenni? Egy konkrét lépés visszahozta a „meg tudom érteni” érzést.
+Egy konkrét lépés visszahozta a „meg tudom érteni” érzést, bár a bizonytalanság egy része maradt.
 
 [kérdés] Melyik apró lépéssel kezdenéd, ha most nem kellene mindent egyszerre megoldanod?
 
@@ -134,16 +132,14 @@ Ilona mindent megold, és ha egy kolléga kiesik, átveszi a műszakját. A test
 
 [példa] Ilonánál a magas énhatékonyság összecsúszik a túlvállalással, így a segítségkérésnek nem marad hely.
 
-A férje mondja a vacsoránál:
-
-> „Mi történne, ha egyszer nem te lennél ott?”
-> „Valami elromolna.”
-> „És utána?”
-> „…Valószínűleg megoldanák.”
+> Vacsoránál a férje: „Mi történne, ha egyszer nem te lennél ott?”
+> Ilona: „Valami elromolna.”
+> A férje: „És utána?”
+> Ilona: „…Valószínűleg megoldanák.”
 
 Ilona a következő héten egy műszakot átad, és megfigyeli, hogy a patika működik.
 
-Mi látszik ebből? A bizalom akkor szolgálja, ha mások is kapnak lehetőséget.
+Ilona megkönnyebbül, de a következő hetekben többször visszaesik a régi mintába, és újra át kell gondolnia, mit enged el. A bizalom akkor szolgálja, ha mások is kapnak lehetőséget.
 
 [kérdés] Melyik feladatot engednéd el, ha tudnád, hogy más is elvégzi?
 
@@ -153,15 +149,13 @@ Tódor a szívműtétje után fél a mozgástól. Mielőtt belevágna, szeretné
 
 [példa] Tódornál az egészségi élmény csökkentette a bizalmat a testi képességeiben. Ez érthető reakció, nem gyengeség.
 
-A rehabilitációs nővér azt mondja:
-
-> „Nem azt kérem, hogy fusson. Csak sétáljon tíz percet velem.”
-> „És ha megint rosszul leszek?”
-> „Akkor itt vagyunk. Meg is figyeljük.”
+> A rehabilitációs nővér: „Nem azt kérem, hogy fusson. Csak sétáljon tíz percet velem.”
+> Tódor: „És ha megint rosszul leszek?”
+> A nővér: „Akkor itt vagyunk. Meg is figyeljük.”
 
 Tódor tíz percet sétál. A harmadik héten húszat.
 
-Mi látszik ebből? A felügyelt kis lépés visszaadta a bizalmat anélkül, hogy a kockázatot letagadta volna.
+A felügyelt kis lépés visszaadta a bizalmat anélkül, hogy a kockázatot letagadta volna.
 
 [kérdés] Kitől fogadnál el biztonságot egy új lépéshez?
 
@@ -214,8 +208,8 @@ Az, hogy kevéssé bízol a megoldóképességedben, még nem lelki baj. Keress 
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A hivatkozások PubMedben ellenőrzött absztraktokra épülnek. Luszczynska és mtsai (2005) a skála több kultúrában végzett vizsgálata, Bandura (1977) az énhatékonyság elmélete, Baumeister és mtsai (2003), valamint Orth és mtsai (2012) az önbecsüléssel való összefüggést tárgyalják; Schönfeld és mtsai (2019) csak a címe alapján szerepel.
+[kutatás] A hivatkozások PubMedben ellenőrzött absztraktokra épülnek. Luszczynska és mtsai (2005) a skála több kultúrában végzett vizsgálata, Bandura (1977) az énhatékonyság elmélete, Baumeister és mtsai (2003), valamint Orth és mtsai (2012) az önbecsüléssel való összefüggést tárgyalják; Schönfeld és mtsai (2019) a napi stressz és a lelki egészség közötti közvetítő szerepet vizsgálták.
 
 [magyarázat] Csoportátlagok ezek, nem a te életed leírásai, és a megfigyeléses vizsgálatok az okot nem döntik el.
 
-A skála tíz, helyben lefordított állításból áll; magyar vizsgálatot nem találtam. A 25-ös és 35-ös határ az oldal saját megegyezése. Szakmai lektor nem látta, az eredmény nem diagnózis, és jövőbeli teljesítményre sem következtet.
+A skála tíz, helyben lefordított állításból áll; magyar vizsgálatot nem találtunk. A 25-ös és 35-ös határ az oldal saját megegyezése. Szakmai lektor nem látta, az eredmény nem diagnózis, és jövőbeli teljesítményre sem következtet.

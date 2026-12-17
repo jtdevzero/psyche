@@ -3692,7 +3692,7 @@
     },
     "sofferdudek2017": {
       "label": "Soffer-Dudek · Daily Elevations in Dissociative Absorption and Depersonalization in a Nonclinical Sample Are Related to Daily Stress and Psychopathological Symptoms",
-      "type": "Naplóvizsgálat (184 egyetemista, ebből 78 14 napos naplóval)",
+      "type": "Naplóvizsgálat (184 egyetemista, közülük 78 napi napló 14 napon át)",
       "ref": "29087250",
       "year": 2017,
       "claimCheck": {
@@ -6444,6 +6444,42 @@
         "basis": "PubMed-absztrakt",
         "result": "alátámasztott",
         "note": "14 tételes skála, 447 fő, 45 ország"
+      }
+    },
+    "schmitt2005": {
+      "label": "Schmitt és Allik · Simultaneous administration of the Rosenberg Self-Esteem Scale in 53 nations: exploring the universal and culture-specific features of global self-esteem",
+      "type": "Kultúrák közti mérőeszköz-vizsgálat (53 ország, 16 998 fő)",
+      "ref": "16287423",
+      "year": 2005,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "16287423",
+        "doi": "10.1037/0022-3514.89.4.623",
+        "journal": "J Pers Soc Psychol"
+      },
+      "claimCheck": {
+        "on": "2026-12-16",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
+    },
+    "bowen2009": {
+      "label": "Bowen és Marlatt · Surfing the urge: brief mindfulness-based intervention for college student smokers",
+      "type": "Randomizált kísérlet (123 egyetemista dohányos)",
+      "ref": "20025372",
+      "year": 2009,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "20025372",
+        "doi": "10.1037/a0017127",
+        "journal": "Psychol Addict Behav"
+      },
+      "claimCheck": {
+        "on": "2026-12-16",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
       }
     }
   }

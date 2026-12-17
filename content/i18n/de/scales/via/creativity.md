@@ -17,6 +17,8 @@ title: Kreativität
 
 Die lokale Version VIA-72 misst vierundzwanzig Stärken mit je drei Aussagen. Die Aussagen zur Kreativität: Deine neuen Ideen überraschen andere oft, du genießt es, dich in neue und ungewöhnliche Gedanken zu vertiefen, und andere halten dich für kreativ. Du kreuzt auf einer fünfstufigen Skala an, die Extreme sind „gar nicht“ und „sehr“, die Summe bewegt sich zwischen drei und fünfzehn. Die App ordnet die Stärken der Reihe nach und hebt die ersten fünf hervor.
 
+Kreativität ist hier nicht dasselbe wie Kunst: Alltagskreativität ist es auch, wenn jemand einen neuen Weg findet, eine Aufgabe in Familie oder Beruf zu lösen, während ein herausragendes, auch für andere neues Werk eine seltenere, eigene Frage ist. Die drei Items betreffen vor allem Ersteres.
+
 Von dem offiziellen VIA-Fragebogen ist hier nicht die Rede: Die Seite selbst nennt es eine modellbasierte Kurzfassung. Zur ungarischen Validierung habe ich keine Angaben gefunden, deshalb behaupte ich auch keine Übereinstimmung mit dem offiziellen Ergebnis.
 
 Die drei Sätze fragen gleichzeitig nach deiner Denkweise und nach der Rückmeldung deines Umfelds. Sie zeigen nicht, ob du wirklich etwas schaffst, ob deine Ideen brauchbar sind und was du alles anders machst als deine Umgebung. In einer schwungvollen Woche kann der Wert höher sein, in einer erschöpften Zeit niedriger.
@@ -183,7 +185,15 @@ Wähle eine alltägliche Tätigkeit und ändere ein Element darin: den Weg, die 
 
 *Pass auf:* Experimentiere nicht in einer sicherheitsrelevanten oder reglementierten Situation.
 
-### 4. Um Rückmeldung bitten
+### 4. Zwei unvereinbare Dinge
+
+*Ziel:* Ideenfindung mit Kombination und Einschränkung üben. *Zeit:* zehn Minuten, jederzeit.
+
+Wähle zufällig zwei weit voneinander entfernte Gegenstände oder Begriffe (zum Beispiel „Regenschirm“ und „Kalender“) und schreibe innerhalb von zehn Minuten mindestens fünf Möglichkeiten auf, wie sie sich verbinden lassen oder wie daraus etwas Neues werden könnte. Setze ein Zeitlimit und wähle währenddessen nicht aus.
+
+*Vorsicht:* Löst die Einschränkung Angst aus, verlängere die Zeit; das Ziel ist das Spiel.
+
+### 5. Um Rückmeldung bitten
 
 *Ziel:* die Idee nach draußen zu stellen. *Dauer:* ein Gespräch.
 

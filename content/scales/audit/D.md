@@ -12,11 +12,11 @@ updated: 2026-12-15
 
 ## Röviden {r}
 
-[példa] Valaki azzal indul el egy estére, hogy „csak egy kis ideig maradok”, és hajnalban jön rá, hogy megint nem úgy alakult, ahogy szánta. Nem történt tragédia, a másnapi teendők viszont megcsúsztak, és a gyomra mellett egy kellemetlen kérdés is nyugtalanítja: miért nem tudtam megállni ott, ahol akartam?
+[példa] Valaki azzal indul el egy estére, hogy „csak egy kis ideig maradok”, és hajnalban jön rá, hogy megint nem úgy alakult, ahogy szánta. Nem történt tragédia, a másnapi teendők viszont megcsúsztak, és egy kellemetlen kérdés is nyugtalanítja: miért nem tudtam megállni ott, ahol akartam?
 
 [modell] Az AUDIT második három tétele a kontrollról szól: előfordult-e, hogy ha elkezdtél inni, nem tudtad abbahagyni; hogy az ivás miatt kimaradt, amit elvárnak tőled; és hogy egy nagyobb ivás után reggel innod kellett, hogy beinduljon a napod. Összpontszámuk 0–12. A kutatók ezt a területet a szándék és a viselkedés közti szakadék jelének tekintik.
 
-[magyarázat] Ez a három kérdés gyakran kényelmetlen, mert nem a mennyiségről, hanem a szándék és a tett viszonyáról szól. Aki ezeket megválaszolta, többet tett, mint amennyit gondol: szembenézett velük.
+[magyarázat] Ez a három kérdés gyakran kényelmetlen, mert a szándék és a tett viszonyáról kérdez, és nem arról, mennyit ittál. Aki ezeket megválaszolta, többet tett, mint amennyit gondol: szembenézett velük.
 
 [kérdés] Volt már olyan este, amikor másként akartad lezárni, mint ahogy végül történt?
 
@@ -26,13 +26,15 @@ A skála három tételből áll, amelyek mind az elmúlt évre vonatkoznak, és 
 
 Az AUDIT-et 1993-ban mutatta be Saunders és csapata: egy hat országra kiterjedő WHO-program terméke, amelyhez 1888 alapellátásban megjelent ember adata szolgált alapul. A teljes, tízkérdéses változat a fogyasztást, az ivási viselkedést és az alkoholhoz köthető bajokat veszi sorra. Reinert és Allen 2007-es összefoglalója kedvezően értékelte például az újratesztelési megbízhatóságot, és jelezte, hogy a nem angol nyelvű változatokat még vizsgálni kell.
 
+A három tétel az AUDIT 4–6. kérdése, vagyis a függőségi tünetek felé eső része. Önmagában nem mondja meg, milyen az ivási mintád egésze: ehhez a fogyasztást és a következményeket is látni kell. A teljes, tízkérdéses pontszámot a repó saját zónabeosztása szerint külön oldal mutatja (audit.total), és a D-pontot érdemes azzal együtt olvasni.
+
 Az oldalon futó szöveg házi fordítás, magyar validálását nem találtam. Ehhez a három kérdéshez közölt küszöböt sem rendelünk.
 
 A három tétel nem diagnosztizál, és nem mondja meg, függőség áll-e fenn. Önbevalláson alapul, és egy-egy kiugró válasz is jelentős lehet. A magas pontszámú kontrollkérdések ugyanakkor olyan jelek, amelyeket érdemes komolyan venni, és szakemberrel átbeszélni.
 
 ## Hogyan működik {d}
 
-[modell] A kontroll elvesztése, amelyet a szakirodalom gyakran „csökkent kontroll”-nak vagy „impaired control”-nak nevez, Leeman és munkatársai 2014-es áttekintése szerint azt jelenti: a fogyasztás korlátozására irányuló szándék összeomlik. A szerzők szerint ezt a függőség történelmileg fontos elemének tekintették, mégis kevés kutatás foglalkozott vele, és érdemes korai jelzőnek tekinteni a későbbi problémás ivás felé.
+[modell] A kontroll elvesztése, amelyet a szakirodalom gyakran „csökkent kontroll”-nak vagy „impaired control”-nak nevez, Leeman és munkatársai 2014-es áttekintése szerint azt jelenti: a fogyasztás korlátozására irányuló szándék összeomlik. A szerzők szerint ezt a függőség történelmileg fontos elemének tekintették, mégis kevés kutatás foglalkozott vele, és a későbbi problémás ivás kockázatának lehetséges korai jelzője lehet.
 
 A folyamat a mindennapokban így nézhet ki. Van egy szándék: korlátozni szeretnéd magad. Közben jön egy helyzet: társaság, fáradtság, feszültség, ünnep. A viselkedés megindul, és egy ponton a szándék már nem irányít. Utána következik a megbánás, a szégyen vagy a megkönnyebbülés, majd egy új szándék. Ez a kör nem egyedi gyengeség, hanem sokak tapasztalata.
 
@@ -40,7 +42,7 @@ A folyamat a mindennapokban így nézhet ki. Van egy szándék: korlátozni szer
 
 [kutatás] Leeman és munkatársai szerint a kontroll elvesztésének mérése összetett: önbevallási nehézségek, laboratóriumi modellek és más fogalmakhoz (impulzivitás, sóvárgás) való kapcsolódása is kérdéses. Két lehetséges magyarázó mechanizmust említenek: idegrendszeri működési zavart és családi hátteret vagy genetikát.
 
-[magyarázat] Az áttekintés a tudományos térképet rajzolja meg, a te hátteredről nem mond semmit.
+[magyarázat] Az áttekintés a tudományos térképet rajzolja meg; a te hátteredről semmit sem állít.
 
 ## Honnan alakulhat ki {d}
 
@@ -72,7 +74,7 @@ Az akaraterőre fókuszáló gondolat különösen csapdás: a kontrollvesztés 
 
 A fenntartó kör: kontrollvesztés, szégyen, újabb szándék, majd feszültség, ami az italt vonzóbbá teszi. A szégyen és a titkolózás elszigetel, és az elszigeteltség növeli a feszültséget.
 
-[magyarázat] A kör megszakításának egyik első lépése nem az erőfeszítés, hanem a kimondás: valaki megtudja, mi történik.
+[magyarázat] A kör megszakításának egyik első lépése lehet a kimondás: valaki megtudja, mi történik, és az erőfeszítést nem egyedül kell vinned.
 
 ## Életterületek
 
@@ -85,6 +87,8 @@ A fenntartó kör: kontrollvesztés, szégyen, újabb szándék, majd feszülts�
 **Barátság.** A barátok néha az elsők, akik észreveszik a változást. Ha valaki megszólít, ez bizalom, nem támadás.
 
 **Egészség.** Az alvás, a kedély és a szervezet is érintett lehet; egy orvosi beszélgetés a testi biztonságot teheti rendbe.
+
+**Közlekedés és gyógyszerek.** Ha a megállás nehéz, a vezetés és az ital együtt különösen kockázatos helyzetet teremt, ezért érdemes előre eldönteni, hogyan jutsz haza, mielőtt elkezdesz inni. Nyugtatók, altatók vagy fájdalomcsillapítók mellett az alkohol hatása kiszámíthatatlanabb lehet, ezt kérdezd meg az orvosodtól vagy a gyógyszerészedtől.
 
 ## Erősségek és vakfoltok
 
@@ -106,13 +110,13 @@ A fenntartó kör: kontrollvesztés, szégyen, újabb szándék, majd feszülts�
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Közölt küszöb nincs; a három szint az oldal saját olvasási segédlete, helyi fordításra támaszkodva, validálás nélkül.
+Közölt küszöb nincs; az alábbi három szint (0–2, 3–6, 7–12 pont a 0–12-es tartományban) az oldal saját beosztása, nem publikált határérték, helyi fordításra támaszkodik, validálás nélkül. Mivel az öt válasz 0–4 pontot ér (a „havonta” 2, a „hetente” 3 pont), a 3–6 sáv nagyjából havi-heti előfordulást jelent, a 7 pont fölötti pedig azt, hogy több tétel is hetente vagy gyakrabban igaz. A harmadik, „reggeli ital” tételnél már egyetlen nullánál nagyobb válasz is figyelmet érdemel, akkor is, ha az összeg alacsony.
 
-**Alacsony.** Az elmúlt évben ritka volt, hogy a szándékod és a viselkedésed szétvált. Ez megnyugtató, de a másik két terület is számít.
+**Alacsony (0–2).** Az elmúlt évben ritka volt, hogy a szándékod és a viselkedésed szétvált. Ez megnyugtató, de a másik két terület is számít.
 
-**Közepes.** Előfordult, hogy nem sikerült tartani a szándékod, vagy a teendők elmaradtak. Érdemes észrevenni, mi vezetett ide, és kivel lehetne ezt megbeszélni.
+**Közepes (3–6).** Előfordult, hogy nem sikerült tartani a szándékod, vagy a teendők elmaradtak. Érdemes észrevenni, mi vezetett ide, és kivel lehetne ezt megbeszélni.
 
-**Magas.** A szándék és a tett gyakran szétválik, vagy a reggeli ital is felmerül. Ez nem elmarasztalás, inkább jelzés, hogy jó lenne szakemberrel is átbeszélni. Ha a teljes AUDIT-pontod legalább 20, az oldal külön támogató blokkot mutat.
+**Magas (7–12).** A szándék és a tett gyakran szétválik, vagy a reggeli ital is felmerül. Ez nem elmarasztalás, inkább jelzés, hogy jó lenne szakemberrel is átbeszélni. Ha a teljes AUDIT-pontod legalább 20, az oldal külön támogató blokkot mutat.
 
 ## Esetek
 
@@ -126,13 +130,13 @@ Dániel gyakran tervezi, hogy rövid ideig marad a baráti összejöveteleken, d
 
 A főnöke nyugodt hangon szól:
 
-> „Észrevettem, hogy az utóbbi hónapokban többször elmaradtak a reggeli megbeszélések.”
-> „Ez nem fog többet előfordulni.”
-> „Nem büntetni akarlak. Ha kell, van mivel segíteni.”
+> A főnöke: „Észrevettem, hogy az utóbbi hónapokban többször elmaradtak a reggeli megbeszélések.”
+> Dániel: „Ez nem fog többet előfordulni.”
+> A főnöke: „Nem büntetni akarlak. Ha kell, van mivel segíteni.”
 
-Dániel napokig gondolkodik, aztán felkeresi a háziorvosát.
+Dániel napokig gondolkodik. Először csak annyit tesz, hogy időpontot foglal a háziorvosánál, aztán le is mondja, majd két héttel később újra foglal. A beszélgetés még nem old meg mindent, de az első lépés megtörtént.
 
-Ami feltűnő: a nem ítélkező megkeresés megkönnyítette a lépést.
+Ami feltűnő: a nem ítélkező megkeresés megkönnyítette a lépést, még ha nem is vezetett azonnal célba.
 
 [kérdés] Mi az, ami elmaradt nálad, és kivel beszélnéd meg nyugodtan?
 
@@ -144,13 +148,13 @@ Mónika éjszakai műszak után néha nehezen indul be, és előfordult, hogy re
 
 Egy kolléganője megkérdezi:
 
-> „Jól vagy? Az utóbbi időben másnak látszol.”
-> „Fáradt vagyok.”
-> „Ha bármi van, én itt vagyok. És ha neked könnyebb, a háziorvos is.”
+> A kolléganője: „Jól vagy? Az utóbbi időben másnak látszol.”
+> Mónika: „Fáradt vagyok.”
+> A kolléganője: „Ha bármi van, én itt vagyok. És ha neked könnyebb, a háziorvos is.”
 
 Mónika egy hét múlva időpontot kér, és őszintén elmondja, mi történik.
 
-Ami feltűnő: a segítségkérés az ápolónál is nehéz, és az orvos nem ítélt, hanem szóba hozta a testi biztonságot.
+A segítségkérés az ápolónál is nehéz, és ő is ezt mondja utólag: az orvos nem ítélt, hanem szóba hozta a testi biztonságot, ami megkönnyebbülés volt.
 
 [kérdés] Mi tart vissza attól, hogy elmondd valakinek, amit észrevettél?
 
@@ -162,13 +166,13 @@ István évtizedek óta iszik rendszeresen. Nemrég úgy döntött, hirtelen abb
 
 A felesége ragaszkodik:
 
-> „Hívjuk fel az orvost, most.”
-> „Majd elmúlik.”
-> „Nem kockáztatok. Én hívom.”
+> Az asszony: „Hívjuk fel az orvost, most.”
+> István: „Majd elmúlik.”
+> Az asszony: „Nem kockáztatok. Én hívom.”
 
-Az orvos útmutatást ad, és István szakmai segítségben részesül.
+Az orvos útmutatást ad. István eleinte vonakodik, és a rendelői beszélgetés után még hetekig bizonytalan, mennyit akar változtatni.
 
-Ami feltűnő: a testi tünetek nem akaraterő kérdései, és az orvosi segítség biztonságot ad.
+A testi tünetek nem akaraterő kérdései, és az orvosi segítség biztonságot ad, akkor is, ha a további döntések idővel érnek meg.
 
 [kérdés] Kinek szólnál, ha a testi tünetek aggasztanának?
 
@@ -219,7 +223,7 @@ Rajzolj két hasábot: az egyikbe a tényeket, a másikba a szégyen mondatait �
 
 ## Mikor érdemes segítséget kérni?
 
-Ha többször kudarcot vallasz a szándékoddal, ha az ivás miatt elmaradnak a vállalásaid, ha reggel is vágysz az italra, vagy testi tüneteket (remegés, izzadás, nyugtalanság) tapasztalsz, kérj időpontot háziorvosnál vagy addiktológiai ellátónál. Aki rendszeresen sokat iszik, hirtelen abbahagyás előtt orvossal egyeztessen, mert a megvonás veszélyes lehet. Keyes és munkatársai szerint az alkoholzavarral élők közül azok, akik erősebb megbélyegzést észleltek, kisebb eséllyel vettek igénybe ellátást: a szégyen valódi akadály, és nem szükséges egyedül cipelned. Ha kétségbeesés fog el, a 116-123-on a Lelki Elsősegély beszélget veled; közvetlen veszélyben a 112 hívható.
+Ha többször kudarcot vallasz a szándékoddal, ha az ivás miatt elmaradnak a vállalásaid, ha reggel is vágysz az italra, vagy testi tüneteket (remegés, izzadás, nyugtalanság) tapasztalsz, kérj időpontot háziorvosnál vagy addiktológiai ellátónál. Aki rendszeresen sokat iszik, hirtelen abbahagyás előtt orvossal egyeztessen, mert a megvonás veszélyes lehet. Ha az ivás abbahagyása vagy jelentős csökkentése után zavartság, rohamszerű rángás, látott vagy hallott dolgok (hallucináció) vagy erős, nem csillapodó remegés jelentkezik, ne várj időpontra: hívd a 112-t, vagy kérj azonnal segítséget valakitől, aki a közelben van. Keyes és munkatársai egy amerikai, országos keresztmetszeti felmérésben azt találták, hogy az alkoholzavarral élők közül azok, akik erősebb megbélyegzést észleltek, kisebb eséllyel vettek igénybe ellátást (az összefüggés nem bizonyít okságot): a szégyen valódi akadály, és nem szükséges egyedül cipelned. Ha kétségbeesés fog el, a 116-123-on a Lelki Elsősegély beszélget veled; közvetlen veszélyben a 112 hívható.
 
 ## Szakirodalom és korlátok {d}
 

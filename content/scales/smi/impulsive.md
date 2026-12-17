@@ -5,7 +5,7 @@ instrument: smi
 tier: A
 status: mintafejezet
 review: nincs
-sources: [smi, mode, moffitt2011, amlung2019, cyders2008, deridder2012, regulation, arntz2005, lobbestael2005, yakin2026]
+sources: [smi, mode, moffitt2011, amlung2019, cyders2008, deridder2012, regulation, arntz2005, lobbestael2005, yakin2026, bowen2009]
 related: [smi.angry, smi.soother, smi.happy, smi.healthy, smi.wise, ysq.is, ysq.et, ders.impulse]
 updated: 2026-12-15
 ---
@@ -18,15 +18,15 @@ updated: 2026-12-15
 
 Az eredmény öt állításra adott válaszaid átlaga, 1 és 6 között. Ha magas, ez az állapot sokszor kezébe veszi a kormányt. Azt nem jelenti, hogy gyenge az akaraterőd, és azt sem, hogy baj van veled.
 
-[magyarázat] Az Impulzív gyermek szinte mindig mögöttes érzésből dolgozik: unalomból, feszültségből, ürességből vagy abból az érzésből, hogy valamit most azonnal el kell intézni. A sietség sokszor a kényelmetlenség elől menekül.
+[magyarázat] Az Impulzív gyermek gyakran valamilyen mögöttes érzésből dolgozik: unalomból, feszültségből, ürességből vagy abból az érzésből, hogy valamit most azonnal el kell intézni. A sietség lehet, hogy a kényelmetlenség elől menekül, de nem minden esetben.
 
 [kérdés] Melyik pillanatban érzed legerősebben a „most rögtön kell” húzását, és mit éreznél, ha tíz percig nem engednél neki?
 
 ## Mit mér a skála, és mit nem {d}
 
-Az öt tétel három dologról kérdez: a várakozás nehézségéről („Türelmetlen vagyok, ha nem kapom meg azonnal, amit akarok”), a magadnak mondott nemről („Nehéz nemet mondanom magamnak”), és a döntések utólagos megbánásáról, az unalmas feladatok kerüléséről és az azonnali jutalom választásáról hosszabb távú kár árán. A válaszok hatfokozatúak, a „soha” és a „mindig” között. Az átlagot a felület számolja, az öt tétel összege 5 és 30 között mozoghat.
+Az öt tétel öt dologról kérdez: a várakozás nehézségéről („Türelmetlen vagyok, ha nem kapom meg azonnal, amit akarok”), a magadnak mondott nemről („Nehéz nemet mondanom magamnak”), és a döntések utólagos megbánásáról, az unalmas feladatok kerüléséről és az azonnali jutalom választásáról hosszabb távú kár árán. A válaszok hatfokozatúak, a „soha” és a „mindig” között. Az átlagot a felület számolja, az öt tétel összege 5 és 30 között mozoghat.
 
-A kérdőív alapja a sématerápiás módmodell. A magyar szöveg tételenként nem átvizsgált, és csak ötös csokrokat ad módonként. A 2010-es publikált rövid Sémamód-kérdőív (Lobbestael és mtsai) ennél sokkal bővebb volt: 118 tétel, 14 mód, 863 résztvevő, Cronbach-alfa .79 és .96 között, mérsékelt konstruktumvaliditás. Ezek a számok a helyi, módonként ötös változatra nem érvényesek.
+A kérdőív alapja a sématerápiás módmodell. A magyar szöveg tételenként nem átvizsgált, és csak ötös csokrokat ad módonként: az oldalon 13 mód fut, módonként öt tétellel, összesen 65 tétellel. A 2010-es publikált rövid Sémamód-kérdőív (Lobbestael és mtsai) ennél sokkal bővebb volt: 118 tétel, 14 mód, 863 résztvevő (nem betegek, I. és II. tengelyes betegek), Cronbach-alfa .79 és .96 között, mérsékelt konstruktumvaliditás. Ezek a számok a helyi, módonként ötös változatra nem érvényesek, és az irodalmi 14 módlista nem azonos az oldal 13 módjával.
 
 Amit a pontszám nem mutat meg: nem mér hiperaktivitást, figyelemzavart, függőséget, és nem jelzi, hogy konkrét kárt okozott-e a viselkedésed. Nem tudja megkülönböztetni az örömteli spontaneitást (ezt a Boldog gyermek mód méri) a sajnálatba forduló kapkodástól. Nem mondja meg, honnan ered, és diagnózist sem ad. A mód pillanatnyi állapotot ír le, az „általában, az utóbbi hat hónapban” időablakon át, nem veled született tulajdonságot.
 
@@ -34,11 +34,11 @@ Amit a pontszám nem mutat meg: nem mér hiperaktivitást, figyelemzavart, függ
 
 Az Impulzív gyermek működése gyakran egy négy lépéses körben írható le. Először valami belső feszültség jelenik meg: unalom, szorongás, egy sértés, egy fájó csend. Másodszor a figyelem beszűkül, és a cél egyetlen dolog lesz: a feszültség megszüntetése, lehetőleg most. Harmadszor megtörténik a cselekvés (vásárlás, üzenet, evés, kilépés a megbeszélésből, még egy epizód, még egy pohár). Negyedszer rövid megkönnyebbülés következik, majd a megbánás vagy a szégyen, amely új feszültséget hoz. A kör ettől lesz önfenntartó: a megbánás kényelmetlen, és a kényelmetlenség ugyanazt a lépést hívja elő.
 
-[példa] Réka éjfél után dolgozik egy beadandón. Fél tizenkettőkor már a harmadik hírportált nyitja meg, mert a tervezett bekezdés nehéznek tűnik. Egy óra múlva új tabot nyit, és rendel valamit, ami másnap megjön. A feladat is megvan egy része, de a fáradtság és a szégyen is. A mód a nehézségből indul, nem a lustaságból.
+[példa] Tímea éjfél után dolgozik egy beadandón. Fél tizenkettőkor már a harmadik hírportált nyitja meg, mert a tervezett bekezdés nehéznek tűnik. Egy óra múlva új tabot nyit, és rendel valamit, ami másnap megjön. A feladat is megvan egy része, de a fáradtság és a szégyen is. A mód ilyenkor a nehézség elől indul el, és ezt nem a lustaság magyarázza.
 
 [kutatás] Cyders és Smith 2008-as áttekintő tanulmánya a „sürgetés” (urgency) két rokon vonását írja le: az ember hajlamos elhamarkodott, rosszul átgondolt cselekvésre, ha erős pozitív vagy negatív érzelmi állapotban van. A szerzők szerint ezek a vonások elkülönülnek az elhamarkodott cselekvés más hajlamaitól, és külön szerepet játszanak az olyan problémás viselkedésekben, mint az alkoholfogyasztás, a falásroham, a drogfogyasztás és a kockázatos szexuális viselkedés.
 
-[magyarázat] Ebből az következik, hogy az impulzivitás nem egyetlen dolog. Aki türelmetlen egy sorban állás közben, az még nem feltétlenül cselekszik elhamarkodottan indulat hatására. Az Impulzív gyermek tételei a türelmetlenséget és az azonnali kielégülést fogják meg, a „sürgetés” viszont erős érzelemhez kötődik. A kettő átfedhet, de nem azonos.
+[magyarázat] Ebből az következhet, hogy az impulzivitás nem egyetlen dolog. Aki türelmetlen egy sorban állás közben, az még nem feltétlenül cselekszik elhamarkodottan indulat hatására. Az Impulzív gyermek tételei a türelmetlenséget és az azonnali kielégülést fogják meg, a „sürgetés” viszont erős érzelemhez kötődik. A kettő átfedhet, de nem azonos.
 
 A kör mellett van egy gyorsabb, szinte automatikus változat is: nincs hosszú belső vita, a kéz már a billentyűn van. Ilyenkor a megbánás is gyorsan érkezik, és ez a mintázat az, amelyben a leginkább érződik, hogy a fékező rész „nincs jelen”. A sématerápiás nyelv ezt úgy írja le, hogy a Bölcs vagy Egészséges felnőtt háttérbe szorul. Ez metafora, nem agyi terület leírása.
 
@@ -52,7 +52,9 @@ Egy rövid kérdőívből nem látszik, miért kerülsz nálad gyakran éppen eb
 
 [modell] A módelmélet szerint az Impulzív gyermek akkor lehet erősebb, ha a gyerekkori környezetben a szükségletek kielégítése kiszámíthatatlan volt, vagy ha a határokat vagy túl lazán, vagy túl keményen tartották. Egyik útvonal szerint a gyerek nem tanul meg várni, mert minden vágya teljesül, vagy mert semmi sem teljesül, és ilyenkor a „most” az egyetlen biztos pillanat. Másik útvonal, hogy a szabályok önkényesek voltak, és a lázadás vagy a kiszámíthatatlan engedmény vált a minta részévé. Harmadik: a gyerek egyszerűen élénk, érzelmileg erős temperamentummal született, amelyhez nehéz volt alkalmazkodni. Ezek feltételes útvonalak, és együtt is előfordulhatnak.
 
-[kutatás] A módokat korán klinikai csoportokon próbálták ki. Arntz és mtsai 2005-ben a borderline csoportban négy módot találtak jellemzőnek, köztük a Dühös/Impulzív gyermeket. Lobbestael és mtsai 2005-ös, kisebb (16–16–16 fős) mintán a borderline és az antiszociális csoportban találták meg ugyanezt a négy módot, és mindkét csoport jelentősen több korai bántalmazásról számolt be, mint a nem betegek.
+[kutatás] A módokat korán klinikai csoportokon próbálták ki. Arntz és mtsai 2005-ben (18 borderline beteg, 18 C-klaszteres személyiségzavaros beteg, 18 kontroll) a borderline csoportban négy módot találtak jellemzőnek: a Távolságtartó védelmezőt, a Büntető szülőt, a Bántalmazott/Elhagyott gyermeket és a Dühös/Impulzív gyermeket. Lobbestael és mtsai 2005-ös, kisebb (16–16–16 fős) mintán a borderline és az antiszociális csoportban négy hasonló módot találtak (a gyermekmódot Dühös gyermek néven), és mindkét csoport jelentősen több korai bántalmazásról számolt be, mint a nem betegek.
+
+[magyarázat] Fontos, hogy az irodalomban ez egyetlen összevont „Dühös/Impulzív gyermek” mód a borderline csoportra, míg ezen az oldalon a Dühös gyermek és az Impulzív gyermek külön mód. A klinikai mintákról szóló eredmények tehát nem ugyanazt a konstruktumot írják le, és nem általánosíthatók erre az önismereti módra.
 
 [magyarázat] Ezek kis, klinikai mintákon végzett, korreláló eredmények. Nem mondják, hogy az impulzív állapot bántalmazásból ered, és az sem következik belőlük, hogy ha te sokszor kapkodsz, akkor ilyen előzményed lenne. Az ilyen mintázat jelzi a lehetséges kapcsolatot, nem bizonyítja az utat.
 
@@ -92,7 +94,7 @@ Az állapotot leggyakrabban unalom, halogatott feladat, feszült csend, fáradts
 
 **Túlkompenzálás.** Merev, szigorú szabályokkal próbálod féken tartani magad („soha többet cukrot”, „mától nincs vásárlás”). A szabály rövid ideig működik, aztán egyetlen kisiklás után a visszalendülés erősebb.
 
-A túlkompenzáló szigor különösen gyakori: a Büntető szülő módja megszólal, a szégyen pedig a következő impulzív lépés üzemanyaga lesz.
+A túlkompenzáló szigor előfordul: a Büntető szülő módja megszólalhat, a szégyen pedig a következő impulzív lépés üzemanyaga lehet.
 
 ## Életterületek
 
@@ -105,6 +107,8 @@ A túlkompenzáló szigor különösen gyakori: a Büntető szülő módja megsz
 **Munka.** Határidő előtti kapkodás, megbeszélésből való kilépés, hirtelen felmondás, vagy éppen a szürke, rutinjellegű feladatok halogatása. A kreatív, gyors reagálású környezetben ugyanaz a mintázat erőforrás lehet.
 
 **Egészség és szokások.** Evés, alkohol, képernyőidő. Ez a terület átfed az Elterelő öncsillapító móddal. Ha az alkoholfogyasztás vagy a szerhasználat aggasztó, a felületen elérhető AUDIT-kérdőív segíthet, és szükség esetén szakember.
+
+**Kockázatos területek.** Az impulzivitás a szerencsejátéknál (online fogadás, nyerőgépek, kriptokereskedés), a gyors vezetésnél és a hirtelen kockázatos döntéseknél a legkárosabb, mert a következmény gyors és nehezen visszafordítható. Ha ezeken a területeken többször nem tudtad megtartani, amit elhatároztál, vagy adósság, titkolózás vagy veszély kíséri, keresd meg a háziorvosodat vagy egy addiktológiai gondozót; módszert itt nem írunk le, de segítséget kérni nem szégyen.
 
 **Barátság.** Spontán programok, megbeszélt találkozók lemondása az utolsó pillanatban. Az impulzivitás itt kedves (te vagy a társaság motorja), de kimerítő is lehet.
 
@@ -130,78 +134,92 @@ A túlkompenzáló szigor különösen gyakori: a Büntető szülő módja megsz
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A sávok (2, 3, 4 és 5 alatt, illetve fölött) helyi megállapodások, nem klinikai küszöbök. Öt tételnél egy válasz 0,2-et mozdít az átlagon.
+A sávok (2, 3, 4 és 5 pontnál húzódnak: 2 alatt nagyon alacsony, 2–2,99 alacsony, 3–3,99 közepes, 4–4,99 magas, 5 vagy több nagyon magas) helyi megállapodások, nem klinikai küszöbök. Öt tételnél egy válasz 0,2-et mozdít az átlagon.
 
 **Nagyon alacsony és alacsony (3 alatt).** Ritkán vagy csak néha jellemző, hogy a pillanatnyi vágy irányít. Ez nem feltétlenül jó hír: aki sosem enged a spontaneitásnak, annak a Boldog gyermek módját is érdemes megnézni. Az alacsony pontszám lehet józan önuralom, de lehet merev szabálykövetés is.
 
 **Közepes (3–3,99).** Időnként vezet az állapot. Valószínűleg vannak helyzeteid, amelyekben könnyebben csúszol (fáradtan, stresszesen, egy bizonyos környezetben), és vannak, amelyekben nem. Érdemes megkeresni, melyek ezek.
 
-**Magas és nagyon magas (4 fölött).** Az állapot gyakran irányít. Ez nem jelenti, hogy beteg vagy, vagy hogy tehetetlen vagy. Azt jelzi, hogy a hétköznapjaidban gyakran győz a „most”, és érdemes megnézni, milyen kárt és milyen előnyt hoz. Ha a következmények tartósak (adósság, kapcsolatvesztés, szerhasználat, balesetveszély), kérj szakmai segítséget.
+**Magas (4–4,99) és nagyon magas (5 vagy több).** Az állapot gyakran irányít. Ez nem jelenti, hogy beteg vagy, vagy hogy tehetetlen vagy. Azt jelzi, hogy a hétköznapjaidban gyakran győz a „most”, és érdemes megnézni, milyen kárt és milyen előnyt hoz. Ha a következmények tartósak (adósság, kapcsolatvesztés, szerhasználat, balesetveszély), kérj szakmai segítséget.
 
 Az eredmény az utóbbi időszakról szól. Egy lezárult nehéz fél év után a pontszám újra mérve más is lehet.
 
 ## Esetek
 
-Dóra, Gergő és Margit kitalált alakok. Három lehetséges helyzetet mutatnak, a tiéd lehet egészen más.
+Kamilla, Gergő, Margit és Ottó kitalált alakok. Négy lehetséges helyzetet mutatnak, a tiéd lehet egészen más.
 
-### Dóra, 24 éves, egyetemista
+### Kamilla, 24 éves, egyetemista
 
-Dóra a vizsgaidőszak közepén éjjel háromkor ruhákat nézeget, és beteszi a kosárba azokat, amiket „megérdemel”. A következő napokban a ruhák megjönnek, de a tanulnivaló nem csökken. Közben a számlája is megérzi. A barátnője azt kérdezi, miért nem sír vagy kiabál inkább, ha ennyire nyomja a vizsga. Dóra nevet, majd elhallgat.
+Kamilla a vizsgaidőszak közepén éjjel háromkor ruhákat nézeget, és beteszi a kosárba azokat, amiket „megérdemel”. A következő napokban a ruhák megjönnek, de a tanulnivaló nem csökken. Közben a számlája is megérzi. A barátnője azt kérdezi, miért nem mondja ki inkább, hogy mennyire nyomja a vizsga. Kamilla nevet, majd elhallgat.
 
-[példa] Dóránál az Impulzív gyermek a vizsgaszorongás elől menekül. A vásárlás nem az élvezetről szól, hanem arról, hogy tíz percre eltűnjön a feszültség. Később szégyen jön, és a szégyen visszavezet a kosárhoz.
+[példa] Kamillánál az Impulzív gyermek a vizsgaszorongás elől menekülhet. A vásárlás itt kevésbé az élvezetről szólhat, inkább arról, hogy tíz percre eltűnjön a feszültség. Később szégyen jön, és a szégyen visszavezet a kosárhoz.
 
 A barátnője másnap megkérdezi:
 
-> „Mit éreztél, mielőtt rákattintottál a vásárlásra?”
-> „Hogy nem fogom megcsinálni. Hogy kevés vagyok hozzá.”
-> „És a ruha segített?”
-> „Tíz percig.”
+> A barátnője: „Mit éreztél, mielőtt rákattintottál a vásárlásra?”
+> Kamilla: „Hogy nem fogom megcsinálni. Hogy kevés vagyok hozzá.”
+> A barátnője: „És a ruha segített?”
+> Kamilla: „Tíz percig.”
 
-Dóra bevezet egy szabályt: éjfél után a kosárba tesz, de nem fizet, másnap este nézi meg újra. Az első héten kilenc darabból hármat vesz meg. A feszültség is megmarad, de már nevet is tud adni neki, mielőtt kattintana.
+Kamilla bevezet egy szabályt: éjfél után a kosárba tesz, de nem fizet, másnap este nézi meg újra. Az első héten kilenc darabból hármat vesz meg, a másodikon viszont egy rossz nap után mégis rendel egy nagyobb tételt. A feszültség megmarad, de már nevet is tud adni neki, mielőtt kattintana.
 
-Mit érdemes megfigyelni? Dóra nem az akaraterejét erősítette, hanem a döntést és a lehetőséget választotta szét időben.
+Kamilla a döntést és a lehetőséget választotta szét időben, és ez az első hetekben segített, de a visszaesés is hozzátartozott a folyamathoz.
 
 [kérdés] Mit mondana a kosárba tett tárgy helyett az a feszültség, amelyik elindította a keresést?
 
 ### Gergő, 39 éves, értékesítési vezető
 
-Gergő gyors, ötletes, szeretik az ügyfelek. A baj az, hogy az ígéreteit nem mindig tartja: három projektet vállal be egyszerre, és a unalmas részeket (dokumentáció, utánkövetés) a csapatára hagyja. Egy hónapja egy megbeszélésen belefojtotta a szót egy kollégájába, és ez azóta is nyomja. A felesége azt mondja, hogy otthon is kapkod: a gyerekek ötlete az „ötletei”, a hétvégi programot pedig szombat reggel találja ki.
+Gergő gyors, ötletes, szeretik az ügyfelek. A baj az, hogy az ígéreteit nem mindig tartja: három projektet vállal be egyszerre, és a unalmas részeket (dokumentáció, utánkövetés) a csapatára hagyja. Egy hónapja egy megbeszélésen belefojtotta a szót egy kollégájába, és ez azóta is nyomja. A felesége azt mondja, hogy otthon is kapkod: a hétvégi programot szombat reggel találja ki, és a gyerekek kérdéseire már a második mondatnál türelmetlen.
 
-[példa] Gergőnél a lendület valódi erősség, de a türelmetlenség a megbízhatóságot terheli. Az unalmas feladatok halogatása nála nem lustaság: az érzése az, hogy ami nem pörgős, az nem is él.
+[példa] Gergőnél a lendület valódi erősség, de a türelmetlenség a megbízhatóságot terheli. Az unalmas feladatok halogatása nála inkább abból fakadhat, hogy ami nem pörgős, az nem is tűnik élőnek.
 
 A felesége egy este megkérdezi:
 
-> „Mit érzel, amikor a gyerek harmadszor kérdezi ugyanazt?”
-> „Hogy menjünk már tovább.”
-> „És ha nem mennénk tovább, mi történne?”
-> „Nem tudom… Azt hiszem, szorongani kezdenék.”
+> A felesége: „Mit érzel, amikor a gyerek harmadszor kérdezi ugyanazt?”
+> Gergő: „Hogy menjünk már tovább.”
+> A felesége: „És ha nem mennénk tovább, mi történne?”
+> Gergő: „Nem tudom… Azt hiszem, szorongani kezdenék.”
 
 Gergő felismeri, hogy a tempó neki menedék is. Kitalál egy szabályt: minden vállalás előtt negyedóra szünet, és csak utána mond igent. A csapatának is elmondja, hogy a háttérmunkát megbeszélve osztja szét, nem odadobja.
 
-Mit érdemes megfigyelni? Gergő nem a lendületét tompította, hanem betett elé egy rövid szünetet. Az a negyedóra a döntés és az ígéret közé került.
+Gergő nem a lendületét tompította, hanem betett elé egy rövid szünetet. Az a negyedóra a döntés és az ígéret közé került, és a következő hetekben többször elfelejtette betartani.
 
 [kérdés] Melyik vállalásodat nem vállalnád el, ha tudnád, hogy egy éjszakát kell aludnod rá?
 
 ### Margit, 58 éves, nyugdíjba készülő tanár
 
-Margit egész életében fegyelmezett volt. Most, hogy a gyerekei kirepültek, és a férje betegsége után egyedül maradt, azon kapja magát, hogy hétvégén többet iszik, mint szeretne, és éjszaka online rendel dolgokat, amelyekre nincs szüksége. Nem érti, hogyan lett „ilyen”. Szégyelli, és nem mondja el senkinek.
+Margit egész életében fegyelmezett volt. Most, hogy a gyerekei kirepültek, és a férje egy hosszú betegség után meghalt, azon kapja magát, hogy hétvégén többet iszik, mint szeretne, és éjszaka online rendel dolgokat, amelyekre nincs szüksége. Nem érti, hogyan lett „ilyen”. Szégyelli, és nem mondja el senkinek.
 
 [példa] Margitnál az Impulzív gyermek és az Elterelő öncsillapító együtt jelenik meg: a hirtelen vágy a magány és a gyász elől menekül. A szégyen miatt a titkolózás tovább nehezíti a helyzetet.
 
 A háziorvosa egy kontrolleseten így kérdez:
 
-> „Hogy van mostanában, a hétvégék hogy telnek?”
-> „Hosszúak.”
-> „Mit csinál, amikor hosszúnak érzi őket?”
-> „Hát… iszom egy pohár bort. Néha többet.”
+> Az orvos: „Hogy van mostanában, a hétvégék hogy telnek?”
+> Margit: „Hosszúak.”
+> Az orvos: „Mit csinál, amikor hosszúnak érzi őket?”
+> Margit: „Hát… iszom egy pohár bort. Néha többet.”
 
-Margit hónapok óta először mondja ki hangosan. Az orvos javasol egy beszélgetést szakemberrel, és megmutatja a felület AUDIT-kérdőívét is. Margit újra elkezd kertészkedni, a régi hobbijával, és csatlakozik egy női beszélgetőkörhöz.
+Margit hónapok óta először mondja ki hangosan. Az orvos javasol egy beszélgetést szakemberrel, és szóba hozza, hogy a gyász és az ivás együtt külön figyelmet érdemel. Margit újra elkezd kertészkedni, a régi hobbijával, és csatlakozik egy női beszélgetőkörhöz.
 
-Mit érdemes megfigyelni? A titkolózás volt a legnagyobb üzemanyag. Amikor kimondta, a „vágy” is érthetővé vált: nem akaraterő hiánya volt, hanem hiány, amit betöltött volna.
+A titkolózás volt a legnagyobb üzemanyag. Amikor kimondta, a „vágy” is érthetővé vált: inkább a hiányt próbálta betölteni, mint hogy az akaraterő hiányzott volna. A hétvégék egy ideig még nehezek maradnak.
 
 [kérdés] Ki az az egy ember, akinek elmondanád, hogy mostanában mit csinálsz, amikor nehéz az este?
 
-**Mit mutat a három történet együtt?** Dóra szétválasztotta a vágyat és a döntést, Gergő szünetet tett az igen elé, Margit kimondta, ami eddig titok volt. Mindhármuknál a mód mögött érzés állt, és a változást az hozta, hogy az érzést néven nevezték.
+### Ottó, 29 éves, raktári dolgozó
+
+Ottó műszak után a telefonján fogad. Eleinte kis tétekkel kezdte, most a havi fizetése nagy része elmegy rá, és fizetésnap előtt kölcsönkér. Ha veszít, azonnal újra tesz, hogy „visszanyerje”. A barátainak azt állítja, minden rendben van, a párja viszont már többször kérdezte, hová tűnik a pénz.
+
+[példa] Ottónál az impulzív állapot a veszteség és a szégyen körül erősödik: a „most azonnal jóvá kell tennem” a következő tétet hozza. Az esetet azért írtuk le, hogy az Impulzív gyermek ne csak vásárláshoz vagy kapkodáshoz kapcsolódjon: a szerencsejátéknál a következmény súlyos és gyors.
+
+> A párja: „Nem a pénz a legnagyobb baj. Az, hogy nem mondod el.”
+> Ottó: „Nem akartalak megijeszteni.”
+> A párja: „Most jobban megijedtem.”
+
+Ottó első lépésként felhívja a háziorvosát, aki addiktológiai gondozóhoz irányítja. Egyelőre csak az első időpontot tudja megtartani, a többiről még nem döntött.
+
+[kérdés] Ha egy szokásod anyagi kárral jár, kinek mondanád el először?
+
+**Mit mutat a négy történet együtt?** Kamilla szétválasztotta a vágyat és a döntést, Gergő szünetet tett az igen elé, Margit kimondta, ami eddig titok volt, Ottó pedig az első segítségkérésig jutott. Mindegyiküknél a mód mögött érzés állt, és a változás mellett a visszaesés is megjelent.
 
 ## Kommunikációs példák
 
@@ -223,7 +241,9 @@ Négy kipróbálható gyakorlat. Ha a vágyaid önsértéshez vagy veszélyes sz
 
 Amikor erős vágyat érzel valami azonnalira (vásárlás, üzenet, evés), írd fel, mit szeretnél, és állíts be tíz percet. Tíz perc után döntsd el újra. Jegyezd fel, hogy változott-e az érzés. Nem kell tiltanod magadnak: a cél a szünet, nem a lemondás.
 
-*Vigyázz:* ha a vágy veszélyes vagy önsértő irányba húz, ne várj egyedül: a Lelki Elsősegély vonal a 116-123, közvetlen veszélynél 112.
+[kutatás] A „késztetés-hullám” (urge surfing) technikája arra épül, hogy a késztetést nem elnyomni, hanem megfigyelni próbálod, mint egy hullámot, amely emelkedik, és hagyod elmúlni. Bowen és Marlatt (2009) 123 egyetemista dohányossal végzett kísérletében a rövid, figyelemalapú utasítás nem csökkentette érdemben a késztetés erejét, de a hét napos követés alatt a csoport kevesebb cigarettát szívott el; ez azt sugallja, hogy a technika inkább a késztetésre adott választ változtathatja meg. Ez előzetes eredmény, egyetlen dohányzási kontextusban, nem bizonyíték a vásárlásra vagy más szokásokra. Próbáld meg a tíz percet figyelemmel tölteni: hol érzed a testedben a húzást, erősödik, vagy halkul-e.
+
+*Vigyázz:* ha a vágy veszélyes vagy önsértő irányba húz, ne várj egyedül: a Lelki Elsősegély vonal a 116-123, közvetlen veszélynél 112. Szerencsejátéknál vagy szerhasználatnál a késztetés megfigyelése nem helyettesíti a szakember segítségét.
 
 ### 2. Mi van a vágy alatt?
 
@@ -251,8 +271,8 @@ Minden nagyobb döntésnél kérdezd meg: „Mit szólna ehhez a tegnapi és a h
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Kilenc ellenőrzött közlemény áll a háttérben: a módkérdőív (Lobbestael 2010), két klinikai módvizsgálat (Arntz 2005; Lobbestael 2005), egy kezeléskutatás (Yakın 2026), a sürgetés-vonás (Cyders és Smith 2008), a diszkontálási metaanalízis (Amlung 2019), a gyerekkori önkontroll követéses vizsgálata (Moffitt 2011), a vonásönkontroll metaanalízise (de Ridder 2012) és az érzelemszabályozási metaanalízis (Aldao 2010). Az Amlung-féle metaanalízis szerint 43 vizsgálatban a diszkontálás meredekebb volt többek között major depresszióban, borderline személyiségzavarban és falászavarokban, anorexiában viszont laposabb; a közleményhez később javítás (erratum) és kritikai hozzászólások is megjelentek, ezért az eredményt óvatosan érdemes olvasni. A de Ridder-féle metaanalízis 102 vizsgálatot összegzett, és kis-közepes pozitív összefüggést talált a vonásönkontroll és a viselkedés között. Mind csoportszintű adat, az okok irányát nem döntik el.
+[kutatás] Tíz ellenőrzött közlemény áll a háttérben (a „mode” forrás egy weboldal, nem közlemény): a módkérdőív (Lobbestael 2010), két klinikai módvizsgálat (Arntz 2005; Lobbestael 2005), egy kezeléskutatás (Yakın 2026), a sürgetés-vonás (Cyders és Smith 2008), a diszkontálási metaanalízis (Amlung 2019), a gyerekkori önkontroll követéses vizsgálata (Moffitt 2011), a vonásönkontroll metaanalízise (de Ridder 2012), az érzelemszabályozási metaanalízis (Aldao 2010) és a késztetés-hullám technika kísérlete (Bowen és Marlatt 2009). Az Amlung-féle metaanalízis szerint 43 vizsgálatban a diszkontálás meredekebb volt többek között major depresszióban, borderline személyiségzavarban és falászavarokban, anorexiában viszont laposabb; a közleményhez később javítás (erratum) és kritikai hozzászólások is megjelentek, ezért az eredményt óvatosan érdemes olvasni. A de Ridder-féle metaanalízis 102 vizsgálatot összegzett, és kis-közepes pozitív összefüggést talált a vonásönkontroll és a viselkedés között. Mind csoportszintű adat, az okok irányát nem döntik el.
 
-A kezeléskutatásban Yakın és munkatársai (2026) 494 borderline betegnél elemezték a módok időbeli kapcsolatát a súlyossággal. Az Impulsive Child és a súlyosság összefüggése itt egyirányú volt. Klinikai csoportról szól, a te pontszámodra nem alkalmazható.
+A kezeléskutatásban Yakın és munkatársai (2026) 494 borderline betegnél elemezték a módok időbeli kapcsolatát a súlyossággal. Az absztrakt szerint az Impulzív gyermek és a súlyosság közötti kapcsolat egyirányú volt, de az irányt nem adja meg, ezért ezt nem értelmezzük tovább. Klinikai csoportról szól, a te pontszámodra nem alkalmazható.
 
 Végül a határok: ez az öt tételes helyi változat nem normált, a fordítása nem átvizsgált, a sávok helyi megállapodások, és szakpszichológus nem olvasta át. Diagnózist nem ad, és az utóbbi fél év önbeszámolóját tükrözi. Ha az impulzív lépéseid veszélyt, súlyos adósságot vagy kapcsolati kárt okoznak, vagy szerhasználathoz kötődnek, érdemes szakemberhez fordulni. Ha önsértésre gondolsz, vagy nem tartod magad biztonságban, hívd a Lelki Elsősegély Telefonszolgálatot a 116-123-on (ingyenes, éjjel-nappal), közvetlen veszély esetén a 112-t.

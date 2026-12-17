@@ -217,6 +217,18 @@ export const sourcesData8={
   "21219057",
   2011
  ],
+ "schmitt2005": [
+  "Schmitt és Allik · Simultaneous administration of the Rosenberg Self-Esteem Scale in 53 nations: exploring the universal and culture-specific features of global self-esteem",
+  "Kultúrák közti mérőeszköz-vizsgálat (53 ország, 16 998 fő)",
+  "16287423",
+  2005
+ ],
+ "bowen2009": [
+  "Bowen és Marlatt · Surfing the urge: brief mindfulness-based intervention for college student smokers",
+  "Randomizált kísérlet (123 egyetemista dohányos)",
+  "20025372",
+  2009
+ ],
  "macbeth2012": [
   "MacBeth és Gumley · Exploring compassion: a meta-analysis of the association between self-compassion and psychopathology",
   "Metaanalízis",
@@ -2055,7 +2067,7 @@ export const sourcesData8={
  ],
  "sofferdudek2017": [
   "Soffer-Dudek · Daily Elevations in Dissociative Absorption and Depersonalization in a Nonclinical Sample Are Related to Daily Stress and Psychopathological Symptoms",
-  "Naplóvizsgálat (184 egyetemista, 14 nap)",
+  "Naplóvizsgálat (184 egyetemista, közülük 78 napi napló 14 napon át)",
   "29087250",
   2017
  ],

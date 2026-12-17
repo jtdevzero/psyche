@@ -96,6 +96,8 @@ In group work Lilla always does the most, because she does not want to speak up 
 
 [példa] At the next meeting Lilla draws a table and asks: "Who is taking which part?" The group accepts it surprisingly easily.
 
+[kérdés] When was the last time a simple question met less resistance than you expected?
+
 ### Péter, 36, IT team leader
 
 At the management meeting Péter politely but consistently says when he disagrees. He knows the tone, but in his family he does not do this.
@@ -106,15 +108,17 @@ At the management meeting Péter politely but consistently says when he disagree
 
 [példa] Péter tells his mother that he does not plan to move, and asks how they can get closer in another way. The first conversation is painful, but the following ones are clearer.
 
-### Ilona, 63, retiree
+[kérdés] Where are you in Péter's situation: where it is easy to stand up for yourself at work, but hard at home?
 
-For years Ilona has not asked her doctor what one of her medications is for.
+### Edit, 63, retiree
+
+For years Edit has not asked her doctor what one of her medications is for.
 
 > "Did you understand what I said about the medication?"
 > "Of course, doctor."
 > "Do you have any questions?"
 
-[példa] Ilona writes her three questions on a slip of paper, and at the next visit reads them off the slip. The doctor explains, and for the first time Ilona feels she is part of her own treatment.
+[példa] Edit writes her three questions on a slip of paper, and at the next visit reads them off the slip. The doctor explains, and for the first time Edit feels she is part of her own treatment.
 
 [kérdés] What is the question or request you have been putting off for a long time?
 
@@ -123,6 +127,8 @@ For years Ilona has not asked her doctor what one of her medications is for.
 - When opinions differ: "I think about this differently, may I say why?"
 - A request: "I would need this, when could you do it?"
 - In the case of injustice: "This doesn't seem fair to me, let's talk about it."
+
+If the wording is hard to find, you can use a three-step structure: situation, impact, request. For example: "When you change the deadline on the last day (situation), I don't have time to finish properly (impact). Please let me know about the change earlier (request)." Or: "When the washing-up after dinner always falls to me, I get tired and start to resent it. I'd like us to take turns." This structure is known from communication training; the sources cited here did not examine it, so treat it as a practical idea, not a proven method.
 
 ## Exercises
 

@@ -51,7 +51,7 @@ The inner conflict: "I want to do it" and "I don't know if it will work". For so
 - "Everything is left to me, because only I can do it."
 - "It's not worth starting if it isn't certain."
 
-The fourth sentence is the shadow side of high trust: as if effectiveness became a duty, and there were no room left for asking.
+[magyarázat] The fourth sentence is the shadow side of high trust: as if effectiveness became a duty, and there were no room left for asking.
 
 ## Triggering situations and maintaining cycles
 
@@ -109,8 +109,6 @@ After the first midterm, Barnabás says he chose the wrong degree. In his view t
 
 [példa] In Barnabás's case one unsuccessful experience has turned into a general verdict.
 
-His fellow student says:
-
 > "How many problems did you solve correctly?"
 > "Six out of ten."
 > "Not bad for the first time."
@@ -126,8 +124,6 @@ What is worth noticing? One concrete step brought back the feeling of "I can und
 Ilona solves everything, and if a colleague drops out, she takes over their shift. Meanwhile her body signals: more and more often her head aches, she sleeps badly. In her view "if I don't do it, it won't go well".
 
 [példa] In Ilona's case high self-efficacy merges with taking on too much, so there is no room left for asking for help.
-
-Her husband says at dinner:
 
 > "What would happen if you weren't there for once?"
 > "Something would break."
@@ -145,8 +141,6 @@ What can be seen from this? Trust serves her when others get a chance too.
 After his heart surgery, Tódor is afraid of exercise. Before starting, he would like to know that "nothing will surely go wrong". His doctor recommended rehabilitation, but he does not want to go.
 
 [példa] In Tódor's case the health experience reduced his trust in his physical abilities. This is an understandable reaction, not weakness.
-
-The rehabilitation nurse says:
 
 > "I'm not asking you to run. Just walk ten minutes with me."
 > "And what if I feel unwell again?"

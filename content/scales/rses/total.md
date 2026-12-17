@@ -5,7 +5,7 @@ instrument: rses
 tier: C
 status: mintafejezet
 review: nincs
-sources: [sinclair2010, orth2012, sowislo2013, baumeister2003, baumeister1996, muris2023, khossousi2024, kim2011]
+sources: [sinclair2010, orth2012, sowislo2013, baumeister2003, baumeister1996, muris2023, khossousi2024, kim2011, schmitt2005]
 related: [scs.total, obgy.HI, obgy.LA, ysq.ds, ysq.fa, smi.healthy, smi.punitive, bfne.total, gse.total]
 updated: 2026-12-15
 ---
@@ -24,9 +24,13 @@ updated: 2026-12-15
 
 A tíz tétel az önmagaddal való elégedettségről, a jó tulajdonságokról, a büszkeségről, a haszontalanság érzéséről, az egyenrangúságról és az önbecsülés hiányáról kérdez. Öt állítás negatív irányú („Időnként úgy gondolom, hogy semmit sem érek”), ezeket a pontozás megfordítja. A négy válaszlépcső az „egyáltalán nem értek egyet” és a „teljesen egyetértek” között húzódik.
 
-Sinclair és munkatársai 503 amerikai felnőtt adatain azt találták, hogy a skála szerkezete megfelel az elméleti elvárásnak, és két összetevőt érdemes megkülönböztetni: az énkompetenciát és az önkedvelést. Az összpontszám az életkor, az iskolázottság, a jövedelem és a családi állapot szerint is eltért a csoportok között.
+Sinclair és munkatársai 503 amerikai felnőtt adatain azt találták, hogy a skála pszichometriai vizsgálatai alátámasztották a feltételezett szerkezetet, és két alösszetevőt vizsgáltak: az önkompetenciát és az önkedvelést (a pozitív és a negatív megfogalmazású tételek külön faktorként való viselkedésével ez az absztrakt alapján nem foglalkozik). Az összpontszám az életkor, az iskolázottság, a jövedelem és a családi állapot szerint is eltért a csoportok között.
 
 [magyarázat] Így ugyanaz az összeg egy huszonévesnél és egy hatvanévesnél mást jelenthet, egyetlen mérce nem igazságos. Magyar validálást nem találtam: helyi fordítás fut.
+
+A skála Rosenberg nevéhez fűződik; eredetét itt nem hivatkozott forrásból támasztjuk alá. Schmitt és Allik (2005) 53 országban, 16 998 résztvevővel, 28 nyelven vizsgálta: a szerkezet nagyjából azonos volt, minden ország átlaga az elméleti közép fölött volt, de a kollektivistább kultúrákban gyakoribb volt a semleges válaszok felé húzás, és a negatív tételeket országonként eltérően értelmezték. A szerzők szerint ezért az országok pontszámainak közvetlen összehasonlítása korlátozott értékű. Mindez azt jelenti, hogy a skála pontszámait érdemes a saját korábbi értékeiddel összevetni, nem külföldi átlagokkal.
+
+Az önbecsülésnek van egy tartós, vonásszerű és egy pillanatnyi, helyzethez kötött része is: a skála az általános viszonyt kérdezi, ezért egy rossz hét átmenetileg mozdíthatja, de nem ezt méri elsősorban. A fordított tételek (öt negatív megfogalmazású állítás) módszertani kérdést is jelentenek: a válaszstílus és a nyelvi nehézség ezeknél erősebben szólhat bele, ezért érdemes lassan kitölteni, és minden tételt külön elolvasni.
 
 Az nem derül ki belőle, megalapozott vagy felfújt-e az önképed, mennyire szilárd, és hogy melyik területen tudsz sokat.
 
@@ -34,7 +38,7 @@ Az nem derül ki belőle, megalapozott vagy felfújt-e az önképed, mennyire sz
 
 [modell] Az önértékelés egyfajta háttérzaj: amikor semmi nem történik, elég csendes, hogy ne vedd észre. Ha egy kritika, sikertelenség vagy visszautasítás megérkezik, a háttér eldönti, mennyi marad meg belőle. Stabilabb önbecsülésnél az eset „történt valami” maradhat; törékenyebbnél „rólam szól valami”.
 
-[kutatás] Orth és munkatársai 1824 fő adatán, tizenkét év alatt öt időpontban követve azt találták, hogy az önbecsülés a serdülőkortól a középkorig emelkedik, nagyjából ötven évesen tetőzik, majd az idős korban csökken; a kapcsolati és munkahelyi elégedettségre, az érzelmekre és a depresszióra való hatása közepes vagy kicsi volt.
+[kutatás] Orth és munkatársai 1824 fő adatán, tizenkét év alatt öt időpontban követve azt találták, hogy az önbecsülés a serdülőkortól a középkorig emelkedik, nagyjából ötven évesen tetőzik, majd az idős korban csökken; az önbecsülés hatása az érzelmekre és a depresszióra közepes, a kapcsolati és munkahelyi elégedettségre kicsi–közepes, az egészségre nagyon kicsi volt.
 
 [magyarázat] A minta többgenerációs és hosszú távú, de nem magyar. Azt jelzi, hogy az önbecsülés életkorral mozog, és hogy ez nem csupán a sikerek tükörképe.
 
@@ -44,13 +48,13 @@ A tíz állításból a gyökerek nem olvashatók ki. Többféle útvonal is leh
 
 [modell] Az egyik útvonal a korai visszajelzés: ha gyerekként azt tapasztaltad, hogy olyan vagy, amilyen, és ez rendben van, könnyebb elraktározni a „megfelelek” érzést. Ha a szeretet inkább teljesítményhez kötődött, vagy sokat hallottad, miben vagy kevés, az alapviszony törékenyebb lehet. A másik útvonal a későbbi tapasztalat: kapcsolatok, bántások, kudarcok, de jó élmények, barátságok, egy támogató tanár vagy főnök is. A harmadik a temperamentum: aki hangulatilag érzékenyebb, annak a kritika erősebben ülhet meg.
 
-[kutatás] Khossousi és munkatársai szisztematikus áttekintése a perfekcionizmus és az önbecsülés felnőttkori kapcsolatát vizsgálja.
+[kutatás] Khossousi és munkatársai (2024) szisztematikus áttekintése és metaanalízise 83 cikk, 32 304 felnőtt adatát összegezte: a perfekcionista aggodalmak mérsékelt negatív összefüggést mutattak az önbecsüléssel (r = −0,42), a perfekcionista törekvés viszont elhanyagolható, kicsi pozitív összefüggést (r = 0,06).
 
-[magyarázat] Ebből is csak annyi olvasható ki, hogy a magas mérce és az önbecsülés összefügghet; oksági irányt és egyéni történetet nem mutat.
+[magyarázat] Ebből az olvasható ki, hogy nem a magas mérce önmagában, hanem a hibáktól és az elégtelenségtől való aggodalom jár együtt az alacsonyabb önbecsüléssel; oksági irányt és egyéni történetet nem mutat.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A mélyén gyakran az elfogadás és az értékelt egyenrangúság szükséglete áll: az a tapasztalat, hogy nem kell megérdemelned, hogy létezz. Ha ez nem teljesült elég stabilan, az ember vagy folyton bizonyít, vagy kerüli azokat a helyzeteket, amelyekben kiderülhetne a hiányosság.
+[modell] A mélyén állhat az elfogadás és az egyenrangúság szükséglete: az a tapasztalat, hogy nem kell megérdemelned, hogy létezz. Ha ez nem teljesült elég stabilan, az ember vagy folyton bizonyíthat, vagy kerülheti azokat a helyzeteket, amelyekben kiderülhetne a hiányosság. Ez elméleti keret, nem mindenkinél igaz.
 
 A belső konfliktus egyik szólama: „meg kell felelnem”, a másiké: „úgysem leszek elég”. Közben a harmadik hang is jelen lehet: „jó lenne végre nem figyelni erre”.
 
@@ -85,7 +89,7 @@ Az önértékelés ott lesz hangos, ahol értékelnek: értekezlet, vizsga, els�
 
 ## Erősségek és vakfoltok
 
-*Erősségek.* Aki szerényebben ítéli meg magát, gyakran önkritikus, figyelmes a másikra, és kevésbé hajlamos a felfújt magabiztosságra. A stabil önbecsülés szabadságot ad: kevesebb energiát visz el a megfelelés.
+*Erősségek.* A szerénység és a mérsékelt önkritika erény lehet, de az alacsony önbecsülés nem azonos a szerénységgel: Sowislo és Orth szerint az alacsony önbecsülés a depresszió kockázati tényezője. A stabil önbecsülés szabadságot adhat: kevesebb energiát visz el a megfelelés.
 
 *Vakfoltok.* Az alacsony szám mögött rejtőzhet a hasznos önkritika és az önleértékelés keveréke; a magas szám mögött pedig ott lehet a törékeny, védekező magabiztosság, amely kritikánál támadásba vált. Baumeister és munkatársai szerint a magas önbecsülés heterogén csoport: az őszinte önelfogadástól a nárcisztikus és védekező formákig terjedhet. A skála ezt a különbséget nem látja.
 
@@ -93,13 +97,13 @@ Az önértékelés ott lesz hangos, ahol értékelnek: értekezlet, vizsga, els�
 
 **Önbecsülés és önhatékonyság.** A GSE azt kérdezi, megoldod-e, ami jön; az RSES azt, hogy értékesnek érzed-e magad. Lehet valaki elfogadó magával, és bizonytalan a feladataiban, és fordítva.
 
-**Önbecsülés és önegyüttérzés.** Muris és Otgaar áttekintése az önbecsülés és az önegyüttérzés kapcsolatát vizsgálja. Az önegyüttérzés nem pontszám-központú: akkor is kedves marad, ha épp rosszul teljesítesz (scs.total).
+**Önbecsülés és önegyüttérzés.** [kutatás] Muris és Otgaar (2023) metaanalízise (76 vizsgálat, 35 537 fő) erős átlagos összefüggést talált a kettő között (r = 0,65), és úgy látja, hogy kiegészítik egymást. Az önegyüttérzés nem pontszám-központú: akkor is kedves marad, ha épp rosszul teljesítesz (scs.total).
 
-**Önbecsülés és szégyen.** A szégyen az elfogadás hiányának heves, testi élménye. Kim és munkatársai metaanalízisében a szégyen szorosabban járt együtt a depressziós tünetekkel, mint a bűntudat.
+**Önbecsülés és szégyen.** [magyarázat] A szégyen sokaknál a visszautasítástól való félelemhez kötődő, testi tünetekkel is járó élmény. [kutatás] Kim és munkatársai (2011) metaanalízisében a szégyen szorosabban járt együtt a depressziós tünetekkel (r = 0,43), mint a bűntudat (r = 0,28); az adatok korrelációsak, az okság nem dönthető el.
 
-**Önbecsülés és depresszió.** Sowislo és Orth 77 depressziós és 18 szorongásos vizsgálat longitudinális adatai alapján a depresszióra az alacsony önbecsülés erősebb előrejelző volt (β = −0,16), mint fordítva (β = −0,08); a szorongásnál a két irány kiegyenlítettebb volt. Ez nem diagnózis, és nem mondja meg, nálad mi az ok.
+**Önbecsülés és depresszió.** [kutatás] Sowislo és Orth 77 depressziós és 18 szorongásos vizsgálat longitudinális adatai alapján a depresszióra az alacsony önbecsülés erősebb előrejelző volt (β = −0,16), mint fordítva (β = −0,08); a szorongásnál a két irány kiegyenlítettebb volt. Ez nem diagnózis, és nem mondja meg, nálad mi az ok.
 
-**Önbecsülés és nárcizmus.** A magas szám nem azonos az egészséges önbecsüléssel; a védekező, törékeny forma kritika hatására agresszióhoz is társulhat (Baumeister és mtsai, 1996).
+**Önbecsülés és nárcizmus.** [kutatás] A magas szám nem azonos az egészséges önbecsüléssel; a védekező, törékeny forma kritika hatására agresszióhoz is társulhat (Baumeister és mtsai, 1996).
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -113,7 +117,7 @@ A három sáv a felület tájékozódó vonala: 15 alatt alacsonyabb, 15–25 á
 
 ## Esetek
 
-A három szereplő kitalált, nincs valódi párjuk. Nem azt mutatják meg, ami veled történik, hanem azt, hogy ugyanaz az érték sokféle életben jelenhet meg.
+A három szereplő kitalált, nincs valódi párjuk. Azt szemléltetik, hogy ugyanaz az érték sokféle életben jelenhet meg.
 
 ### Dóra, 24 éves, frissen végzett jogász
 
@@ -123,14 +127,14 @@ Dóra gyakornokként dolgozik egy irodában. Egy ügyvéd megjegyzi, hogy a bead
 
 Az anyja telefonon kérdezi:
 
-> „Mit mondott pontosan?”
-> „Hogy a második rész pontatlan.”
-> „Az egész beadványról vagy csak arról a részről?”
-> „…Csak arról.”
+> Az anyja: „Mit mondott pontosan?”
+> Dóra: „Hogy a második rész pontatlan.”
+> Az anyja: „Az egész beadványról vagy csak arról a részről?”
+> Dóra: „…Csak arról.”
 
 Dóra aznap este átírja a második részt. Másnap azt mondja a főnökének: „Köszönöm, így jobb lett.”
 
-Mi látszik ebből? A kérdés szétválasztotta a részletet az egésztől.
+A kérdés szétválasztotta a részletet az egésztől.
 
 [kérdés] Mi az, ami a legutóbbi kritikában valóban rólad szólt, és mi csak a feladatról?
 
@@ -142,13 +146,13 @@ Imre vezetőként tekintélyes, a kollégái szerint magabiztos. Amikor azonban 
 
 A felesége megkérdezi:
 
-> „Mit tennél, ha egy barátod mondaná, hogy nem volt elég jó apa?”
-> „Azt mondanám neki, hogy fáradt, és még van idő.”
-> „Magadnak miért nem mondod?”
+> A felesége: „Mit mondanál egy barátodnak, ha azt hinné, hogy nem volt elég jó apa?”
+> Imre: „Azt mondanám neki, hogy a lánya csak fáradt, és még van idő.”
+> A felesége: „Magadnak miért nem mondod?”
 
 Imre hosszan hallgat, majd felhívja a lányát, és meghívja vasárnap ebédre.
 
-Mi látszik ebből? Az a kedvesség, amit másnak odaadott, hozzá is eljutott.
+Az a kedvesség, amit másnak odaadott volna, ezúttal hozzá is eljutott, bár a hosszabb szokás nem változik egy ebéd alatt.
 
 [kérdés] Mit mondanál egy közeli barátodnak, ha ugyanazt a mondatot hallanád?
 
@@ -156,17 +160,17 @@ Mi látszik ebből? Az a kedvesség, amit másnak odaadott, hozzá is eljutott.
 
 Zsuzsi már évek óta nem nyilvánul meg a szülői értekezleteken, pedig tud a gyerekekről a legtöbbet. Azt mondja: „Úgysem hallgatnának rám.” A kollégái nemrég kijelölték vezető óvónőnek, ő pedig visszautasítana.
 
-[példa] Zsuzsi nem azt kérdezi, hogy mihez ért, hanem azt, hogy jogosult-e a szóra. A kérdés az értékhez, nem a tudáshoz kapcsolódik.
+[példa] Zsuzsi azon gondolkodik, jogosult-e a szóra, mielőtt azt mérlegelné, mihez ért. A kérdés az értékhez, nem a tudáshoz kapcsolódik.
 
 A munkatársa így szól hozzá:
 
-> „Te hívtad fel a szülőket tavaly minden héten.”
-> „Az csak a dolgom volt.”
-> „Szerintem a dolgod a szóbeli beszámoló.”
+> A munkatársa: „Te hívtad fel a szülőket tavaly minden héten.”
+> Zsuzsi: „Az csak a dolgom volt.”
+> A munkatársa: „Akkor a vezetői szerep is csak a dolgod lenne: ugyanezt kellene mondani a szülőknek.”
 
 Zsuzsi három hétre vállalja a szerepet, próbaidőre. A harmadik héten azt mondja: „Nem volt olyan szörnyű.”
 
-Mit érdemes észrevenni? Egy kis kockázat könnyebb, mint a végleges igen vagy nem.
+Egy kis kockázat könnyebb, mint a végleges igen vagy nem.
 
 [kérdés] Melyik szerepet utasítanád vissza, ha nem az „úgysem” döntene?
 
@@ -213,13 +217,21 @@ Egy hiba után írj három sort: mi történt, mit tanultam, mi a következő l�
 
 *Vigyázz:* ha a hibák állandóan elborítanak, érdemes beszélni valakivel.
 
+### 5. Alapok
+
+*Cél:* az önbecsülést támogató alapfeltételek rendben tartása. *Idő:* két hét.
+
+Nézd meg, hogy az alvás, az étkezés és a mozgás hogyan alakul, és válassz egyet, amin egy apró lépéssel javítanál (például egy órával korábbi lefekvés két estére). Az éhes, kimerült állapot felerősítheti az önkritikát, de ez javaslat, nem bizonyított összefüggés.
+
+*Vigyázz:* ha az alvás vagy az étkezés tartósan felborult, ne egyedül próbáld rendezni; háziorvosnál is jelezd.
+
 ## Mikor érdemes segítséget kérni?
 
 A szerény önkép még nem kórkép. Ha viszont napról napra az önutálat vagy a „semmit sem érek” érzés dönt helyetted, munkát, barátot, szerelmet kerülsz miatta, vagy felbukkan, hogy nem akarsz élni, esetleg ártanál magadnak, keress meg egy háziorvost vagy pszichológust. Sürgős lelki támaszért a 116-123 szám (Lelki Elsősegély) szól, közvetlen életveszélynél a 112.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Az absztraktjukat a PubMedben ellenőriztem: Sinclair és mtsai (2010) a skála szerkezete és normái, Orth és mtsai (2012) az önbecsülés életkori alakulása, Sowislo és Orth (2013) a depresszióval és szorongással való kapcsolat, Baumeister és mtsai (2003, 1996) a magas önbecsülés következményei, Kim és mtsai (2011) a szégyen. Muris és Otgaar, illetve Khossousi és mtsai munkáját csak a cím alapján említem.
+[kutatás] Az itt hivatkozott absztraktok PubMedben ellenőrzöttek: Sinclair és mtsai (2010) a skála szerkezete és normái, Schmitt és Allik (2005) a skála országok közti használata, Orth és mtsai (2012) az önbecsülés életkori alakulása, Sowislo és Orth (2013) a depresszióval és szorongással való kapcsolat, Baumeister és mtsai (2003, 1996) a magas önbecsülés következményei, Kim és mtsai (2011) a szégyen, Muris és Otgaar (2023) az önegyüttérzéssel való kapcsolat, Khossousi és mtsai (2024) a perfekcionizmussal való kapcsolat.
 
 [magyarázat] Az idézett kutatások főleg angol nyelvű csoportokból származnak; átlagokat írnak le, így az nem derül ki belőlük, nálad mi áll az önértékelés hátterében.
 
