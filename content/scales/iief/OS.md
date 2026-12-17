@@ -24,19 +24,21 @@ updated: 2026-12-15
 
 A két tétel így hangzik lényegében: „Mennyire voltál elégedett a szexuális életeddel összességében?” és „Mennyire voltál elégedett a partneri szexuális kapcsolatoddal?” A választ egytől (nagyon elégedetlen) ötig (nagyon elégedett) jelölöd, a pontszám a két érték összege, tehát legalább 2, legfeljebb 10. A felületen a sávokat a skála tartományának arányából számoljuk: 2–3 alacsony, 4–5 közepes, 6–7 jó, 8–10 magas.
 
-A műszert Rosen és munkatársai alkották meg: tizenöt kérdés, öt terület (erekció, orgazmus, vágy, közösülési és általános elégedettség), és tíz nyelven nyelvi ellenőrzés (Rosen és mtsai, 1997). A helyi változat fordítása tételenként nem ellenőrzött, és a magyar változat validációját nem találtam, ezért a számot nem vethetjük össze publikált értékekkel. A sávhatárok saját megállapodások, nem klinikai határértékek.
+A műszert Rosen és munkatársai alkották meg: tizenöt kérdés, öt terület (erekció, orgazmus, vágy, közösülési és általános elégedettség), és tíz nyelven nyelvi ellenőrzés (Rosen és mtsai, 1997). Az eredeti eszköz férfiak szexuális működésére készült, és az elmúlt négy hét szexuális aktivitására kérdez. Ha ebben az időszakban nem volt szexuális együttlét, a két elégedettségi tételre adott válasz kevésbé informatív. A helyi változat fordítása tételenként nem ellenőrzött, és a magyar változat validációját nem találtam, ezért a számot nem vethetjük össze publikált értékekkel. A sávhatárok saját megállapodások, nem klinikai határértékek.
 
-Két tétel kevés: egy válasz egy ötödnyit mozdít a skálán, ezért a 7 és a 8 közti különbségből ne olvass ki sokat. A skála az elégedettséget méri, nem azt, hogy mi miatt alakult így. Az sem látszik belőle, hogy a partnered mit gondol, hogy van-e vágyad, vagy hogy az elégedetlenség a testből, a kapcsolatból vagy az elvárásokból jön. Diagnózist nem ad, és a „normális szexuális élet” fogalmára nincs mércéje.
+Két tétel kevés: a 2–10-es tartomány nyolc pontnyi, és egy lépés a válaszban egy pontot mozdít rajta, ezért a 7 és a 8 közti különbségből ne olvass ki sokat. A skála az elégedettséget méri, nem azt, hogy mi miatt alakult így. Az sem látszik belőle, hogy a partnered mit gondol, hogy van-e vágyad, vagy hogy az elégedetlenség a testből, a kapcsolatból vagy az elvárásokból jön. Diagnózist nem ad, és a „normális szexuális élet” fogalmára nincs mércéje.
+
+A tételek „partneri szexuális kapcsolatról” és „szexuális életről” kérdeznek. Ezt nem csak közösülésként érdemes érteni: ha a szexuális életed nem közösülés-központú, vagy a partnered azonos nemű, a két kérdés akkor is érvényes, hiszen az elégedettséget kérdezik, nem a gyakoriságot vagy a módot. A kérdőív egyéb területei (különösen az erekció és a közösülési elégedettség) viszont a szűkebb, közösülés-központú élethelyzetre vannak megírva, ezért ott a pontszám kevésbé tükrözi a te tapasztalatodat.
 
 ## Hogyan működik {d}
 
-[kutatás] Rosen és munkatársai főkomponens-elemzése öt faktort talált: erekciós funkciót, orgazmusfunkciót, szexuális vágyat, közösülési elégedettséget és általános elégedettséget. Az öt terület belső megbízhatósága jó volt (Cronbach-alfa 0,73 fölött), és a kezelésre reagáló betegeknél mindegyik terület javult, a nem reagálóknál nem (Rosen és mtsai, 1997). Egy későbbi áttekintés szerint az eszközt harminckét nyelven ellenőrizték nyelvileg, és több mint ötven klinikai vizsgálatban használták (Rosen és mtsai, 2002).
+[kutatás] Rosen és munkatársai főkomponens-elemzése öt faktort talált: erekciós funkciót, orgazmusfunkciót, szexuális vágyat, közösülési elégedettséget és általános elégedettséget. Az öt terület belső megbízhatósága jó volt (Cronbach-alfa 0,73 vagy magasabb), és a kezelésre reagáló betegeknél mindegyik terület szignifikánsan változott, a nem reagálóknál nem (Rosen és mtsai, 1997). Egy későbbi áttekintés szerint az eszközt harminckét nyelven ellenőrizték nyelvileg, és több mint ötven klinikai vizsgálatban használták (Rosen és mtsai, 2002).
 
 [magyarázat] Ebből az következik, hogy az általános elégedettség a műszerben önálló terület, nem az erekciós pontszám másolata. Gyógyszeres vagy más kezelés mellett viszont együtt mozoghat a működéssel. Itt a fejezet a vizsgált, klinikai mintákra támaszkodik, a te helyzetedre nem vonatkozik közvetlenül.
 
 Az elégedettség általában több szálból áll. Az egyik a testi működés: ha az ébredés, a vágy, a fenntartás vagy a kielégülés akadozik, az elégedettség is csökkenhet. A második a kapcsolat: a bizalom, a kimondott igények, az, hogy mennyire érzed magad látottnak. A harmadik a viszonyítás: mit tartasz „elégnek”, kihez mérsz, mit olvastál vagy láttál. A negyedik a pillanatnyi állapot: kimerültség, stressz, alvás, gyógyszerek.
 
-[kutatás] Egy 87 fős, tizennyolc hónapos követéses vizsgálat szerint a szexuális és a kapcsolati elégedettség egyszerre változott, és a változás egy részét az intim kommunikáció minősége magyarázta; az egyik oksági irányát a szerző nem tudta megerősíteni (Byers, 2005). Egy 145 párral készült, tizenhárom hónapos vizsgálatban az intimitást kifejező viselkedések és a szexuális, valamint a kapcsolati elégedettség kölcsönösen erősítették egymást (Beaulieu és mtsai, 2023).
+[kutatás] Egy 87 fős, tizennyolc hónapos követéses vizsgálat szerint a szexuális és a kapcsolati elégedettség egyszerre változott, és a változás egy részét az intim kommunikáció minősége magyarázta; egyik oksági irányra sem talált a szerző erős bizonyítékot (Byers, 2005). Egy 145 hosszú távú párral készült, tizenhárom hónapos vizsgálatban az intimitást kifejező viselkedések és a szexuális, valamint a kapcsolati elégedettség között kétirányú összefüggés mutatkozott (Beaulieu és mtsai, 2023).
 
 [magyarázat] Párokra és csoportokra vonatkozó eredmények, rólad nem mondanak semmit pontosan. Azt azonban megerősítik, hogy a beszélgetés és a gyengédség a szexuális élet alkotóeleme, nem csupán kísérője.
 
@@ -83,19 +85,21 @@ Rendszerint változás előzi meg: újszülött, hajtós időszak a munkában, b
 
 A négy tartományt (2–3, 4–5, 6–7, 8–10) mi húztuk meg a lehetséges összegek arányában; klinikai szakirodalomból nem erednek, és két tételnél eleve szemcsések.
 
-**Alacsony (2–3).** Mostanában elégedetlen vagy. Ez érték, nem ítélet: érdemes megnézni, melyik szál a leginkább hiányos (test, kapcsolat, elvárás, pillanatnyi állapot). Ha a testi működés is aggaszt, a háziorvos, az urológus vagy a szexuálterapeuta jó első lépés.
+**Alacsony (2–3).** Mostanában elégedetlen vagy. Érdemes megnézni, melyik szál a leginkább hiányos (test, kapcsolat, elvárás, pillanatnyi állapot). Ha a testi működés is aggaszt, a háziorvos, az urológus vagy a szexuálterapeuta jó első lépés.
 
 **Közepes (4–5).** Vegyes képed van: bizonyos dolgokkal elégedett vagy, másokkal nem. Ez a legtöbb ember tipikus tartománya lehet, de ezt a skála nem bizonyítja.
 
-**Jó vagy magas (6–10).** Összességében elégedett vagy. Ez nem jelent tökéletességet, és nem zárja ki, hogy egy-egy területen szeretnél változtatni. Kérdezd meg magadtól azt is, hogy a másik fél is így érez-e.
+**Jó (6–7).** Összességében inkább elégedett vagy, de van, amin szívesen változtatnál. Ez a tartomány gyakran reális kép: nem kell „tökéletesnek” lennie.
+
+**Magas (8–10).** Összességében nagyon elégedett vagy. Ettől még egy-egy területen szeretnél változtatni, és ez rendben van. Kérdezd meg magadtól azt is, hogy a másik fél is így érez-e.
 
 ## Esetek
 
-A három szereplő, Dani, Zsuzsa és Imre, nem létező ember. Egy-egy ismerős helyzetet vázolnak fel, nem receptet.
+A három szereplő, Dani, Zoltán és Imre, nem létező ember. Mindhárman felnőtt férfiak, mert az IIEF-15 eredetileg férfiakra készült. Egy-egy ismerős helyzetet vázolnak fel, nem receptet.
 
 ### Dani, 38 éves, szoftverfejlesztő
 
-Dani és a felesége két kisgyerek mellett alig alszik. A szex ritka és fáradt, de Dani nem tudja, hogy ez miatt elégedetlen-e, vagy csak vágyik valamire, ami régen volt.
+Dani és a férje két kisgyerek mellett alig alszik. A szex ritka és fáradt, de Dani nem tudja, hogy ez miatt elégedetlen-e, vagy csak vágyik valamire, ami régen volt.
 
 > „Mi lenne, ha szombaton elmennénk egy délutánra kettesben?”
 > „Szívesen, de félek, hogy elalszom.”
@@ -103,15 +107,15 @@ Dani és a felesége két kisgyerek mellett alig alszik. A szex ritka és fárad
 
 [példa] Dani pontszáma közepes volt, és ebből a beszélgetésből kiderült, hogy neki a közelség hiányzik inkább, mint a gyakoriság. A következő hetekben ő is kezdeményezi a hétköznapi érintéseket.
 
-### Zsuzsa, 52 éves, általános iskolai tanár
+### Zoltán, 52 éves, általános iskolai tanár
 
-Zsuzsa három éve egyedül él. A második tételre nehezen felelt, mert nem tudta, kire vonatkoztassa.
+Zoltán három éve vált el, és két hónapja ismerkedik valakivel. A második tételre nehezen felelt, mert a kapcsolat még nagyon új, és nem tudta, mit jelent rá a „partneri szexuális kapcsolat”.
 
-> „Nem tudom, mit írjak az elégedettségre, ha nincs kivel.”
+> „Nem tudom, mit írjak az elégedettségre, ha még nem tudom, mi ez köztünk.”
 > „Mire vágysz, ha rágondolsz?”
 > „Arra, hogy valaki megérintsen úgy, hogy nem kell magyarázkodnom.”
 
-[példa] Zsuzsa azt veszi észre, hogy az elégedetlensége inkább a közelségről szól, mint magáról a szexről, és ezt beszélgetés közben megnevezi egy barátnőjének.
+[példa] Zoltán azt veszi észre, hogy az elégedetlensége inkább a közelségről szól, mint magáról a szexről, és ezt beszélgetés közben megnevezi egy barátjának.
 
 ### Imre, 61 éves, nyugdíjas buszsofőr
 
@@ -121,7 +125,7 @@ Imre vérnyomásgyógyszert szed, és azóta kevésbé magabiztos az ágyban. A 
 > „Nem akartam felhozni.”
 > „Pedig ő már sokszor hallotta, és lehet, hogy van más gyógyszer.”
 
-[példa] Imre három hét múlva elmegy a háziorvoshoz, és ott kiderül, hogy a kezelés módosítható. A pontszám nem változik azonnal, de a hallgatás megszűnik.
+[példa] Imre három hét múlva elmegy a háziorvoshoz, és ott kiderül, hogy a kezelés módosítható. A gyógyszerét közben nem hagyja abba: a változtatásról az orvos dönt. A pontszám nem változik azonnal, de a hallgatás megszűnik.
 
 [kérdés] Melyik az a mondat a közös szexuális életetekről, amelyet évek óta csak magadban fogalmazol?
 
@@ -149,14 +153,14 @@ Négy kipróbálható lépés. Ha valamelyiknél szégyent, haragot vagy szorong
 
 ### 4. Orvosi kérdéslista
 
-*Cél:* a testi szálat kivizsgáltatni. *Mikor:* ha a működés tartósan változott. Gyűjtsd össze, mióta, mikor és milyen helyzetben tapasztalod, és hozd el az orvoshoz.
+*Cél:* a testi szálat kivizsgáltatni. *Mikor:* ha a működés tartósan változott. Gyűjtsd össze, mióta, mikor és milyen helyzetben tapasztalod, és hozd el az orvoshoz. *Vigyázz:* a gyógyszeredet ne hagyd abba és ne változtasd magadtól, még ha gyanítod is, hogy az okozza a panaszt: egyeztess az orvossal, aki át tudja nézni az alternatívákat.
 
 ## Mikor érdemes segítséget kérni?
 
-Ha az elégedetlenség hetek óta tart, ha testi változás áll mögötte, ha fájdalom, szorongás vagy szégyen nehezíti, vagy ha a kapcsolatban nyomás, kényszer vagy bántalmazás van, kérj segítséget: háziorvos, urológus vagy nőgyógyász, pszichológus, szexuálterapeuta. Ha kétségbeesett vagy önbántó gondolataid vannak, a 116-123-as Lelki Elsősegély-vonal hívható, közvetlen veszélyben a 112.
+Ha az elégedetlenség hetek óta tart, ha testi változás áll mögötte, ha fájdalom, szorongás vagy szégyen nehezíti, vagy ha a kapcsolatban nyomás, kényszer vagy bántalmazás van, kérj segítséget: háziorvos, urológus vagy nőgyógyász, pszichológus, szexuálterapeuta. Kényszer vagy bántalmazás esetén közvetlen veszélyben hívd a 112-t; egyébként a Lelki Elsősegély Telefonszolgálat (116-123) meghallgat, és a további segítségről tud tájékoztatni. Ha kétségbeesett vagy önbántó gondolataid vannak, a 116-123-as Lelki Elsősegély-vonal hívható, közvetlen veszélyben a 112.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A műszer kidolgozását Rosen és mtsai (1997), a későbbi áttekintést Rosen és mtsai (2002) írták le, a szexuális és kapcsolati elégedettség együttjárását Byers (2005) és Beaulieu és mtsai (2023) vizsgálta. Az itt idézett közlemények absztraktját végigolvastam.
+[kutatás] A műszer kidolgozását Rosen és mtsai (1997), a későbbi áttekintést Rosen és mtsai (2002) írták le, a szexuális és kapcsolati elégedettség együttjárását Byers (2005) és Beaulieu és mtsai (2023) vizsgálta. A közlemények megállapításait a PubMed-absztraktok alapján vettem fel.
 
 Amit a felületen kitöltesz, az az IIEF helyi fordítása; a hivatalos műszerrel való egyezést nem állítom, és tételenkénti nyelvi ellenőrzése nem történt meg. A tartományhatárok házi megállapodások. Szakember nem lektorálta ezt a szöveget, ezért diagnózisként ne használd.

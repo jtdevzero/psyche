@@ -21,7 +21,13 @@ Die Fragen gehen dem nach, wie schwer es dir fällt, bei einer anstrengenden Auf
 
 Der Wert deutet nicht auf eine Suchterkrankung, eine Aufmerksamkeitsdefizitstörung oder eine Impulskontrollstörung hin und schließt sie auch nicht aus. Solche Zustände erfordern eine fachliche Abklärung. Der Fragebogen misst Willenskraft nicht als feste Eigenschaft: Selbstkontrolle hängt von der Situation ab und verschlechtert sich bei jedem Menschen bei Müdigkeit, Stress oder Schlafmangel.
 
-Das Schema wird auch dadurch begünstigt, dass die Bequemlichkeit des Augenblicks sofort und sicher eintritt, die langfristige Belohnung aber fern und unsicher ist. Das Gehirn überbewertet diesen Unterschied ganz natürlich, deshalb muss für das geplante Verhalten ständig eine innere Anstrengung aufrechterhalten werden. Bei jemandem, der müde, hungrig oder angespannt ist, ist diese Anstrengung noch schwerer.
+Das Schema wird auch dadurch gestützt, dass der augenblickliche Komfort sofort und sicher eintrifft, die langfristige Belohnung dagegen fern und unsicher ist.
+
+[modell] Nach der Erfahrung vieler Menschen zieht die nahe Belohnung stärker als die ferne, deshalb muss für das geplante Verhalten ein ständiger innerer Aufwand aufrechterhalten werden. Wer müde, hungrig oder angespannt ist, dem fällt dieser Aufwand noch schwerer.
+
+Neben dem Wert gibt der Fragebogen als ergänzenden Indikator an, bei wie vielen Aussagen du mit 5 oder 6 geantwortet hast („überwiegend zutreffend“ oder „vollkommen zutreffend“) und welchen Anteil an allen Aussagen das ausmacht. Das ist kein Grenzwert und keine Diagnose: Es zeigt, ob hinter dem Durchschnitt einige starke Aussagen oder viele mittlere Antworten stehen. Hinter zwei gleichen Durchschnitten können bei der einen Person drei sehr starke Aussagen stehen, bei der anderen neun mittlere, und beides verlangt Unterschiedliches. Deshalb lohnt es sich, den Durchschnitt zusammen mit der Zahl der 5–6-Antworten zu lesen.
+
+Zu den Aussagen gehören zum Beispiel das Ablegen einer Gewohnheit (Trinken, Rauchen, Überessen) und impulsives Verhalten. Ein hoher Wert kann also teilweise auch daher kommen. Hängt die Schwierigkeit mit Substanzkonsum zusammen oder fällt es dir schwer, deinen Alkohol- oder Beruhigungsmittelkonsum im Griff zu behalten, geben der AUDIT-Fragebogen und eine Fachperson (Hausarzt, Suchtmediziner) ein genaueres Bild als dieses Schema.
 
 ## Wie es funktioniert {d}
 

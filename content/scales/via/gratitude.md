@@ -12,7 +12,7 @@ updated: 2026-12-15
 
 ## Röviden {r}
 
-[példa] Szerda reggel a lépcsőházban valaki tartja neked az ajtót, a pékségben pontosan azt a kiflit kapod, amit szeretsz, a telefonodon pedig ott egy üzenet egy régi barátodtól. Ebből a három apróságból az ember vagy semmit nem lát, vagy kerek, jó reggelt. A hála ennek az észrevételnek és a viszonzásnak a készsége.
+[példa] Szerda reggel a lépcsőházban valaki tartja neked az ajtót, a pékségben pontosan azt a kiflit kapod, amit szeretsz, a telefonodon pedig ott egy üzenet egy régi barátodtól. Ebből a három apróságból az ember vagy semmit nem vesz észre, vagy jó reggelnek érzi. A hála ennek az észrevételnek és a viszonzásnak a készsége.
 
 [modell] A VIA a hálát a transzcendencia erényei közé teszi: a jó észrevétele, értékelése és megköszönése tartozik ide. A helyi, rövid változat azt kérdezi, hány dologra érzel hálát, mondasz-e köszönetet a segítőidnek, és megállsz-e szándékosan észrevenni a jót. A pontszám 3 és 15 között van.
 
@@ -26,23 +26,27 @@ Az oldalon futó VIA-72 huszonnégy erősséget kérdez, mindegyiket három mond
 
 A skála nem méri, mennyire vagy valóban hálás ember másoknak, csak azt, mennyire írod le így magad. Nem derül ki belőle, hogy a hálád őszinte-e, vagy udvariassági szokás, és az sem, mennyi nehézséget hordasz közben. Mivel csak három válaszból áll össze az érték, a 10 és 11 közti különbség zaj. A pontszám erősségek közötti sorrendet ad az adott időpillanatban, nem erkölcsi minősítést.
 
+A VIA-eredményben a hála helye a 24 erősség rangsorában ugyanolyan fontos, mint a három válasz összege. Ha a hála a lista elején áll, ez az egyik legjellemzőbb erősséged a többihez képest; ha a végén, az nem jelenti, hogy hálátlan vagy: csak azt, hogy a többi erősséged most erősebben jelenik meg, vagy hogy a hála épp nehezebben megy. A rangsor relatív: egy alacsony hely egy magas pontszámú, sok erősséggel rendelkező embernél is előfordulhat. Ha a hála az alsó harmadban van, érdemes megnézni, hogy fáradtság, adósságérzet vagy egyszerűen gyakorlatlanság áll-e mögötte.
+
 A sávokat itt a felület húzza meg, nem szakirodalmi norma.
 
 ## Hogyan működik {d}
 
 [modell] A hálát többféleképpen szokták leírni. Wood, Froh és Geraghty (2010) modelljében két oldala van: az a hála, amely egy segítség nyomán jön, és a szokásszerű figyelem az élet pozitív oldalaira. A helyi rövid skála mindkettőt érinti: a köszönetmondás az első, a „tudatosan megállok” a második.
 
-[kutatás] McCullough és munkatársai (2002) négy vizsgálatban azt találták, hogy a hálára hajlamosabb emberek önbeszámolóban és mások megítélésében is több pozitív érzelmet és jóllétet mutattak, segítőbbek voltak, és gyakrabban számoltak be vallásosságról vagy spiritualitásról. A hála a féltékenységgel és az anyagiasság iránti vonzódással negatívan járt együtt, és az összefüggések megmaradtak az extraverzió, a neuroticizmus és az együttműködés kontrollálása után is.
+[kutatás] McCullough és munkatársai (2002) négy vizsgálatban azt találták, hogy a hálára hajlamosabb emberek önbeszámolóban és mások megítélésében is több pozitív érzelmet és jóllétet mutattak, segítőbbek voltak, és gyakrabban számoltak be vallásosságról vagy spiritualitásról. A hála a féltékenységgel és az anyagiasság iránti vonzódással negatívan járt együtt, és az összefüggések megmaradtak az extraverzió, a neuroticizmus és a barátságosság kontrollálása után is.
 
 [kutatás] Emmons és McCullough (2003) kísérletekben három csoportba sorolt résztvevőket: egyik a bosszúságokat, másik a hálás dolgokat, a harmadik semleges eseményeket (vagy összehasonlítást) jegyezte. A hálalistázók több mérőszámon jobb jóllétet mutattak, bár nem mindegyiken, és a pozitív érzelmekre gyakorolt hatás volt a legerősebb. A harmadik vizsgálatban neuromuszkuláris betegségben szenvedők is részt vettek.
 
-[magyarázat] Ezek alapján a hála nem pusztán jókedv-következmény: tanítható szokás is lehet, de a hatások mérsékeltek és eredménytől függők.
+[kutatás] Diniz és munkatársai (2023) 64 randomizált vizsgálatot összegző metaanalízise szerint a hálaintervenciókat kapók nagyobb hálát, jobb mentális egészséget, kevesebb szorongást és depressziós tünetet jelentettek.
+
+[magyarázat] Ezek alapján a hála nem pusztán jókedv-következmény: tanítható szokás is lehet. Az eredmények nem minden mérőszámon egyformák, és az intervenciók módja vizsgálatonként eltér, ezért a hatásnak a nagyságát egyénre nem érdemes számolni.
 
 ## Honnan alakulhat ki {d}
 
 Három tétel nem mondja meg, mitől lett éppen ilyen a te hálád. Négy lehetséges útról írok, és ezek össze is kapcsolódhatnak.
 
-[magyarázat] Az egyik út a minta: aki gyerekként azt látta, hogy felnőttek köszönetet mondanak, megemlítik, mi sikerült, az könnyebben beépíti a gesztust. A másik a tapasztalt segítség: ha tudod, hogy valaki odafigyelt rád, és ez neked fontos volt, a hála természetesen előjön. A harmadik a figyelem edzése: aki gyakorolja, hogy észreveszi a jót, az idővel gyakrabban talál rá. A negyedik a nehézségből tanult megbecsülés: egy betegség, egy veszteség után sokan újra látják, mi az, ami van.
+[modell] Az egyik út a minta: aki gyerekként azt látta, hogy felnőttek köszönetet mondanak, megemlítik, mi sikerült, az könnyebben beépíti a gesztust. A másik a tapasztalt segítség: ha tudod, hogy valaki odafigyelt rád, és ez neked fontos volt, a hála természetesen előjön. A harmadik a figyelem edzése: aki gyakorolja, hogy észreveszi a jót, az idővel gyakrabban talál rá. A negyedik a nehézségből tanult megbecsülés: egy betegség, egy veszteség után sokan újra látják, mi az, ami van.
 
 [magyarázat] Fordítva is igaz lehet: ha a környezet kritikus vagy követelő volt, vagy ha a segítséget kötelességként, adósságként tapasztaltad, a hála feszültséggel járhatott együtt. Ez nem hiba, érthető tanulási eredmény. Az eredetről feltételezések szólnak, nem biztos tények.
 
@@ -61,7 +65,7 @@ A belső konfliktus gyakori formája: „ha hálás vagyok, akkor nem szabad pan
 - „Hálásnak kéne lennem, mégsem érzem.”
 - „A jó dolgok úgyis elmúlnak, minek örüljek.”
 
-A mondatok nem hibásak, de tartalmaznak torzítást. Az első azt a hatást kelti, hogy a hála és a fájdalom kizárják egymást. Az utolsó a veszteségtől való félelmet a jelen élmény elé teszi.
+A mondatok érthetők, de torzíthatnak. Az első azt a hatást kelti, hogy a hála és a fájdalom kizárják egymást. Az utolsó a veszteségtől való félelmet a jelen élmény elé teszi.
 
 ## Aktiváló helyzetek és fenntartó körök
 
@@ -70,6 +74,8 @@ A mondatok nem hibásak, de tartalmaznak torzítást. Az első azt a hatást kel
 A fenntartó kör kétféle lehet. Az építő változatban a kimondott köszönet jó érzést ad a másiknak, aki szívesebben segít legközelebb, és te is többet veszel észre. A kiüresedő változatban a köszönet formálissá válik (rutinszerű „köszi”), vagy kötelezően, bűntudatból hangzik el, ilyenkor semmi nem épül fel belőle.
 
 ## Életterületek
+
+**Köszönet és társas jelentés.** A „köszönöm” közegtől függően mást jelent: van, ahol udvariassági forma, van, ahol komoly gesztus, és van, ahol adósságot teremt. Ha a köszönetet kötelező viszonzásnak éled meg, a hála kellemetlen lehet. Érdemes különbséget tenni: a köszönet az észrevételről szól, nem arról, hogy tartozol. Ha a szomszéd behozta a csomagodat, a „köszönöm, nagyon jólesett, hogy gondoltál rám” elég, nem kell rögtön viszonoznod.
 
 **Párkapcsolat.** A hála a mindennapi apróságok megnevezése: ki főzött, ki vitte el a gyereket. Ha elmarad, a másik elégedetlennek érzi magát.
 
@@ -217,8 +223,8 @@ Egy hálaszám önmagában nem indok a szakember felkeresésére. Más a helyzet
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet forrásai: a hála diszpozíciójának leírása és a Gratitude Questionnaire (McCullough és mtsai, 2002), a hálalistázó kísérletek (Emmons és McCullough, 2003), az elméleti áttekintés (Wood és mtsai, 2010), és a hálaintervenciók metaanalízise (Diniz és mtsai, 2023, 64 randomizált vizsgálat; javulás a hálában, a mentális egészségben, kevesebb szorongás és depresszió).
+[kutatás] A fejezet forrásai: a hála diszpozíciójának leírása és a Gratitude Questionnaire (McCullough és mtsai, 2002), a hálalistázó kísérletek (Emmons és McCullough, 2003), az elméleti áttekintés (Wood és mtsai, 2010), és a hálaintervenciók metaanalízise (Diniz és mtsai, 2023, 64 randomizált vizsgálat).
 
-[magyarázat] Az eredmények csoportszintűek és sokszor önbeszámolóra épülnek; a hatásméret mérsékelt, és a kutatások többségében az intervenciók módja eltér.
+[magyarázat] Az eredmények csoportszintűek és sokszor önbeszámolóra épülnek, az intervenciók módja vizsgálatonként eltér.
 
 Korlát: a három tétel saját összeállítású, normák nélkül, a szöveget szakember még nem olvasta át, és a hivatalos VIA-IS-sel való egyezés nem állítható. A hálaszám nem diagnózis.

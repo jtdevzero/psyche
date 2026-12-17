@@ -19,7 +19,9 @@ The number doesn't measure your moral worth: an agreeable person can become easy
 
 The items in this domain touch on six areas, two per area: trust, straightforwardness, altruism, cooperation, modesty and compassion. The sum of the 1–5 answers falls between 12 and 60.
 
-It follows the structure of the IPIP, but it is short and is not the same as the official NEO item set. The Hungarian sentences have not been tested, so the band limits of 22–30–42–50 are only conventions that follow from the size of the scale: they do not tell you where you stand compared with others.
+It follows the structure of the IPIP, but it is short and is not the same as the official NEO item set. The Hungarian sentences have not been tested, so the interface's band limits are only conventions that follow from the size of the scale: they do not tell you where you stand compared with others. The interface uses five bands: 12–22 very low, 23–30 low, 31–42 medium, 43–50 high, 51–60 very high. The section "Low, medium and high score" merges these into three wider bands.
+
+Half of the items state the absence of agreeableness, and the system reverses them when it adds up. Reverse-scored items are, for example, "I am suspicious of other people's intentions", "I like conflict when necessary", "I am not interested in other people's problems" and "I feel I am better than others". So for such an item, "not at all true" counts toward agreeableness, not against it. When you read the total, do not look for "right" and "wrong" answers item by item: the score is where the items pull together. Single items do not give a reliable picture, and the total is only indicative too.
 
 The scale doesn't measure whether you actually treat others well. A self-report reflects how you see yourself, and this is a delicate area, because most people would like to see themselves as more agreeable. The score doesn't indicate suitability for the helping professions, and it passes no judgment on your moral worth. A period of conflict can also pull the value down temporarily.
 
@@ -34,6 +36,10 @@ The two strategies pay off in different situations. Trust and cooperation build 
 [kutatás] Thielmann and colleagues (2020) analyzed, on the basis of 770 studies and 3,523 effect sizes, how well personality traits predict prosocial behavior in experimental economic games. The correlations ranged from −0.18 to 0.26, and most of the significant associations were tied to situational opportunities, for example the opportunity to exploit someone. According to the authors, both broad and narrow traits may explain behavior.
 
 [magyarázat] This suggests that the effect of traits depends on the situation: the same person behaves differently when it is easier to exploit the other. The correlations are moderate, so a trait doesn't tell you in advance what you will do in a particular situation.
+
+[kutatás] Anglim and colleagues (2020), in a meta-analysis (462 associations, 334,567 people), examined how the Big Five relate to well-being. The summary highlights neuroticism, extraversion and conscientiousness as the most important trait correlates of well-being; the abstract makes no separate claim about agreeableness.
+
+[magyarázat] So your agreeableness score does not imply that you are better or worse off emotionally. If you are curious about your well-being, it is worth looking at it together with other questionnaires and your own experience.
 
 Agreeableness also depends on context: someone can be very accommodating in the family and firm at work. Besides the average, look at which relationship you behave differently in.
 
@@ -101,11 +107,19 @@ Agreeableness is activated in social situations, especially in conflict, when as
 
 **Work.** Agreeableness helps cooperation, teamwork and client relationships. In negotiation, in setting boundaries and in a competitive environment, a lower score can be an advantage too.
 
-**Learning.** A meta-analysis of academic performance (Poropat, 2009) found agreeableness, conscientiousness and openness significantly related to performance; the abstract doesn't detail the role of agreeableness, so interpret it with caution.
+**Learning.**
+
+[kutatás] According to Poropat's (2009) meta-analysis, academic performance was significantly related to agreeableness, conscientiousness and openness; the relation with conscientiousness was largely independent of intelligence.
+
+[magyarázat] This is a group-level association: it says nothing about an individual learning path.
 
 **Friendship.** People high in agreeableness generally make connections easily; those with a low score keep fewer friendships, but honest ones.
 
 **Public life.** Trust and compassion also show up in community matters: volunteering, helping others. A low score is an advantage in critical thinking and in questioning authority.
+
+[magyarázat] What counts as agreeable also depends on the setting. At a family celebration, polite nodding can be good manners; at a work meeting the same may look like evasion. An open objection from a newly arrived colleague is a useful contribution in one team and an insult in another. The same goes for cultural background and generations: a firm "no" is honesty in one family and disrespect in another. So part of your score may also be shaped by the norms of your surroundings, and your answers depend on which setting you have in mind.
+
+[kérdés] In which setting (family, work, circle of friends) is agreeableness most expected of you, and how much are you yourself there?
 
 ## Strengths and blind spots
 
@@ -125,7 +139,9 @@ Agreeableness is activated in social situations, especially in conflict, when as
 
 **Naivety and trust.** Trust can be a conscious, considered decision, whereas naivety means overlooking the signs. The questionnaire doesn't separate the two.
 
-**Antisocial functioning.** A very low score is not the same as antisocial behavior. In a 2010 meta-analysis of 175 studies (Kotov and colleagues), agreeableness and openness were largely unrelated to the diagnoses analyzed, while substance use disorder went together with low agreeableness and increased disinhibition. This is group-level data, not a diagnostic tool.
+**Low score and clinical conditions.** A very low score is not the same as antisocial behavior.
+
+[kutatás] The meta-analysis by Kotov and colleagues (2010), covering 175 studies, examined anxiety, depressive and substance use disorders, not antisocial functioning. Agreeableness and openness were largely unrelated to these diagnoses, while substance use disorder went together with a less agreeable and more disinhibited profile. This is group-level data, not a diagnostic tool.
 
 **Role.** A job role (customer service, nursing) calls for more agreeable behavior than you would naturally show. Felt and displayed agreeableness are not the same.
 

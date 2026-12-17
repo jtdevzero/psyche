@@ -10,6 +10,13 @@
         "on": "2026-12-16",
         "basis": "PubMed-absztrakt",
         "result": "alátámasztott"
+      },
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "33270299",
+        "doi": "10.1002/cpp.2533",
+        "journal": "Clin Psychol Psychother"
       }
     },
     "schema": {
@@ -45,6 +52,13 @@
         "on": "2026-12-16",
         "basis": "PubMed-absztrakt",
         "result": "alátámasztott"
+      },
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "20487590",
+        "doi": "10.1017/s1352465810000226",
+        "journal": "Behav Cogn Psychother"
       }
     },
     "attach": {
@@ -212,7 +226,19 @@
       "label": "Levis és mtsai · PHQ-9 screening accuracy",
       "type": "Egyéni adatok metaanalízise",
       "ref": "30967483",
-      "year": 2019
+      "year": 2019,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "30967483",
+        "doi": "10.1136/bmj.l1476",
+        "journal": "BMJ"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "may2022": {
       "label": "May és mtsai · Adolescent maladaptive schemas and childhood abuse and neglect: A systematic review and meta-analysis",
@@ -591,13 +617,32 @@
         "on": "2026-12-16",
         "basis": "PubMed-absztrakt",
         "result": "alátámasztott"
+      },
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "21878607",
+        "doi": "10.1177/1088868311418749",
+        "journal": "Pers Soc Psychol Rev"
       }
     },
     "hagger2010": {
       "label": "Hagger és mtsai · Ego depletion and the strength model of self-control: a meta-analysis",
       "type": "Metaanalízis",
       "ref": "20565167",
-      "year": 2010
+      "year": 2010,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "20565167",
+        "doi": "10.1037/a0019486",
+        "journal": "Psychol Bull"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "hagger2016": {
       "label": "Hagger és mtsai · A Multilab Preregistered Replication of the Ego-Depletion Effect",
@@ -610,6 +655,11 @@
         "pmid": "27474142",
         "doi": "10.1177/1745691616652873",
         "journal": "Perspect Psychol Sci"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
       }
     },
     "li2019": {
@@ -623,6 +673,11 @@
         "pmid": "31491364",
         "doi": "10.1177/1745691619863046",
         "journal": "Perspect Psychol Sci"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
       }
     },
     "low2020": {
@@ -705,6 +760,11 @@
         "pmid": "32777651",
         "doi": "10.1016/j.jad.2020.07.131",
         "journal": "J Affect Disord"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
       }
     },
     "grubbs2016": {
@@ -770,6 +830,11 @@
         "pmid": "16435954",
         "doi": "10.1037/0033-2909.132.1.1",
         "journal": "Psychol Bull"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
       }
     },
     "roberts2017": {
@@ -796,6 +861,11 @@
         "pmid": "25961374",
         "doi": "10.1037/bul0000017",
         "journal": "Psychol Bull"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
       }
     },
     "kotov2010": {
@@ -809,6 +879,11 @@
         "pmid": "20804236",
         "doi": "10.1037/a0020327",
         "journal": "Psychol Bull"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
       }
     },
     "bogg2004": {
@@ -835,6 +910,11 @@
         "pmid": "19254083",
         "doi": "10.1037/a0014996",
         "journal": "Psychol Bull"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
       }
     },
     "anglim2020": {
@@ -848,6 +928,11 @@
         "pmid": "31944795",
         "doi": "10.1037/bul0000226",
         "journal": "Psychol Bull"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
       }
     },
     "thielmann2020": {
@@ -861,6 +946,11 @@
         "pmid": "31841013",
         "doi": "10.1037/bul0000217",
         "journal": "Psychol Bull"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
       }
     },
     "lahey2009": {
@@ -1201,6 +1291,13 @@
         "on": "2026-12-16",
         "basis": "PubMed-absztrakt",
         "result": "alátámasztott"
+      },
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "24322378",
+        "doi": "10.1176/appi.ajp.2013.12040518",
+        "journal": "Am J Psychiatry"
       }
     },
     "lobbestael2010": {
@@ -1380,6 +1477,13 @@
         "on": "2026-12-16",
         "basis": "PubMed-absztrakt",
         "result": "alátámasztott"
+      },
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "41265075",
+        "doi": "10.1016/j.jbtep.2025.102074",
+        "journal": "J Behav Ther Exp Psychiatry"
       }
     },
     "hunter2004": {
@@ -1902,6 +2006,13 @@
         "on": "2026-12-16",
         "basis": "PubMed-absztrakt",
         "result": "alátámasztott"
+      },
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "28346113",
+        "doi": "10.1177/1745691616672066",
+        "journal": "Perspect Psychol Sci"
       }
     },
     "grossmann2019": {
@@ -1913,6 +2024,13 @@
         "on": "2026-12-16",
         "basis": "PubMed-absztrakt",
         "result": "alátámasztott"
+      },
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "30688474",
+        "doi": "10.1037/xge0000543",
+        "journal": "J Exp Psychol Gen"
       }
     },
     "grossmann2021": {
@@ -1924,6 +2042,13 @@
         "on": "2026-12-16",
         "basis": "PubMed-absztrakt",
         "result": "alátámasztott"
+      },
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "33539229",
+        "doi": "10.1177/0956797620969170",
+        "journal": "Psychol Sci"
       }
     },
     "guo2022": {
@@ -2953,6 +3078,11 @@
         "pmid": "11952186",
         "doi": "10.1037//0022-006x.70.2.275",
         "journal": "J Consult Clin Psychol"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
       }
     },
     "bernstein2015": {
@@ -3024,6 +3154,11 @@
         "pmid": "27119968",
         "doi": "10.1001/jamapsychiatry.2016.0076",
         "journal": "JAMA Psychiatry"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
       }
     },
     "yamasaki2024": {
@@ -3283,13 +3418,37 @@
       "label": "Koutsimani és mtsai · The Relationship Between Burnout, Depression, and Anxiety: A Systematic Review and Meta-Analysis",
       "type": "Szisztematikus áttekintés és metaanalízis",
       "ref": "30918490",
-      "year": 2019
+      "year": 2019,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "30918490",
+        "doi": "10.3389/fpsyg.2019.00284",
+        "journal": "Front Psychol"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "bianchi2015": {
       "label": "Bianchi és mtsai · Burnout-depression overlap: a review",
       "type": "Szisztematikus áttekintés",
       "ref": "25638755",
-      "year": 2015
+      "year": 2015,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "25638755",
+        "doi": "10.1016/j.cpr.2015.01.004",
+        "journal": "Clin Psychol Rev"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "demerouti2001": {
       "label": "Demerouti és mtsai · The job demands-resources model of burnout",
@@ -4188,7 +4347,19 @@
       "label": "Hazan és Shaver · Romantic love conceptualized as an attachment process",
       "type": "Kérdőíves vizsgálatok",
       "ref": "3572722",
-      "year": 1987
+      "year": 1987,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "3572722",
+        "doi": "10.1037//0022-3514.52.3.511",
+        "journal": "J Pers Soc Psychol"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "mikulincer1991": {
       "label": "Mikulincer és Erev · Attachment style and the structure of romantic love",
@@ -4584,25 +4755,73 @@
       "label": "Emmons és McCullough · Counting blessings versus burdens: an experimental investigation of gratitude and subjective well-being in daily life",
       "type": "Kísérleti vizsgálat (3 vizsgálat)",
       "ref": "12585811",
-      "year": 2003
+      "year": 2003,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "12585811",
+        "doi": "10.1037//0022-3514.84.2.377",
+        "journal": "J Pers Soc Psychol"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "mccullough2002": {
       "label": "McCullough és mtsai · The grateful disposition: a conceptual and empirical topography",
       "type": "Mérőeszköz-vizsgálat (4 vizsgálat)",
       "ref": "11811629",
-      "year": 2002
+      "year": 2002,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "11811629",
+        "doi": "10.1037//0022-3514.82.1.112",
+        "journal": "J Pers Soc Psychol"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "wood2010": {
       "label": "Wood és mtsai · Gratitude and well-being: a review and theoretical integration",
       "type": "Elméleti áttekintés",
       "ref": "20451313",
-      "year": 2010
+      "year": 2010,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "20451313",
+        "doi": "10.1016/j.cpr.2010.03.005",
+        "journal": "Clin Psychol Rev"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "diniz2023": {
       "label": "Diniz és mtsai · The effects of gratitude interventions: a systematic review and meta-analysis",
       "type": "Szisztematikus áttekintés és metaanalízis (64 RCT)",
       "ref": "37585888",
-      "year": 2023
+      "year": 2023,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "37585888",
+        "doi": "10.31744/einstein_journal/2023rw0371",
+        "journal": "Einstein (Sao Paulo)"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "rasmussen2009": {
       "label": "Rasmussen és mtsai · Optimism and physical health: a meta-analytic review",
@@ -4872,6 +5091,13 @@
         "on": "2026-12-17",
         "basis": "PubMed-absztrakt",
         "result": "alátámasztott"
+      },
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "9187685",
+        "doi": "10.1016/s0090-4295(97)00238-0",
+        "journal": "Urology"
       }
     },
     "cappelleri1999": {
@@ -4923,19 +5149,55 @@
       "label": "Rosen és mtsai · The International Index of Erectile Function (IIEF): a state-of-the-science review",
       "type": "Áttekintés",
       "ref": "12152111",
-      "year": 2002
+      "year": 2002,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "12152111",
+        "doi": "10.1038/sj.ijir.3900857",
+        "journal": "Int J Impot Res"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "byers2005": {
       "label": "Byers · Relationship satisfaction and sexual satisfaction: a longitudinal study of individuals in long-term relationships",
       "type": "Követéses vizsgálat (87 fő, 18 hónap)",
       "ref": "16123841",
-      "year": 2005
+      "year": 2005,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "16123841",
+        "doi": "10.1080/00224490509552264",
+        "journal": "J Sex Res"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "beaulieu2023": {
       "label": "Beaulieu és mtsai · Toward an Integrative Model of Intimacy, Sexual Satisfaction, and Relationship Satisfaction: A Prospective Study in Long-Term Couples",
       "type": "Követéses páros vizsgálat (145 pár, 13 hónap)",
       "ref": "36205506",
-      "year": 2023
+      "year": 2023,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "36205506",
+        "doi": "10.1080/00224499.2022.2129557",
+        "journal": "J Sex Res"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "spector1996": {
       "label": "Spector és mtsai · The sexual desire inventory: development, factor structure, and evidence of reliability",
@@ -5036,19 +5298,55 @@
       "label": "Dove és Wiederman · Cognitive distraction and women's sexual functioning",
       "type": "Keresztmetszeti kérdőíves vizsgálat (74 fiatal felnőtt nő)",
       "ref": "10693117",
-      "year": 2000
+      "year": 2000,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "10693117",
+        "doi": "10.1080/009262300278650",
+        "journal": "J Sex Marital Ther"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "silva2016": {
       "label": "Silva és mtsai · Beliefs About Appearance, Cognitive Distraction and Sexual Functioning in Men and Women: A Mediation Model Based on Cognitive Theory",
       "type": "Keresztmetszeti vizsgálat (426 fő)",
       "ref": "27444158",
-      "year": 2016
+      "year": 2016,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "27444158",
+        "doi": "10.1016/j.jsxm.2016.06.005",
+        "journal": "J Sex Med"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "tavares2020": {
       "label": "Tavares és mtsai · The Role of Cognitive Processing Factors in Sexual Function and Dysfunction in Women and Men: A Systematic Review",
       "type": "Szisztematikus áttekintés (67 vizsgálat)",
       "ref": "32402763",
-      "year": 2020
+      "year": 2020,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "32402763",
+        "doi": "10.1016/j.sxmr.2020.03.002",
+        "journal": "Sex Med Rev"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "stephenson2017": {
       "label": "Stephenson és Kerth · Effects of Mindfulness-Based Therapies for Female Sexual Dysfunction: A Meta-Analytic Review",
@@ -5066,7 +5364,19 @@
       "label": "Woertman és van den Brink · Body image and female sexual functioning and behavior: a review",
       "type": "Áttekintés (57 vizsgálat)",
       "ref": "22380588",
-      "year": 2012
+      "year": 2012,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "22380588",
+        "doi": "10.1080/00224499.2012.658586",
+        "journal": "J Sex Res"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "morokoff1997": {
       "label": "Morokoff és mtsai · Sexual Assertiveness Scale (SAS) for women: development and validation",
@@ -5099,6 +5409,13 @@
         "on": "2026-12-17",
         "basis": "PubMed-absztrakt",
         "result": "alátámasztott"
+      },
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "35731784",
+        "doi": "10.1371/journal.pone.0269429",
+        "journal": "PLoS One"
       }
     },
     "flicker2025": {
@@ -5110,6 +5427,13 @@
         "on": "2026-12-17",
         "basis": "PubMed-absztrakt",
         "result": "alátámasztott"
+      },
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "39420529",
+        "doi": "10.1111/jmft.12747",
+        "journal": "J Marital Fam Ther"
       }
     },
     "coy2023": {
@@ -5121,6 +5445,13 @@
         "on": "2026-12-17",
         "basis": "PubMed-absztrakt",
         "result": "alátámasztott"
+      },
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "37431256",
+        "doi": "10.1111/jmft.12655",
+        "journal": "J Marital Fam Ther"
       }
     },
     "chen2025": {
@@ -5133,13 +5464,37 @@
       "label": "Han és mtsai · Young adult partner phubbing and relationship satisfaction: the mediating role of attachment anxiety and the moderating role of constructive conflict coping style",
       "type": "Keresztmetszeti vizsgálat (837 egyetemista)",
       "ref": "40070905",
-      "year": 2025
+      "year": 2025,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "40070905",
+        "doi": "10.3389/fpsyg.2025.1490363",
+        "journal": "Front Psychol"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "yam2023": {
       "label": "Yam · The Relationship Between Partner Phubbing and Life Satisfaction: The Mediating Role of Relationship Satisfaction and Perceived Romantic Relationship Quality",
       "type": "Keresztmetszeti vizsgálat (308 fő)",
       "ref": "36461943",
-      "year": 2023
+      "year": 2023,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "36461943",
+        "doi": "10.1177/00332941221144611",
+        "journal": "Psychol Rep"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "gillespie2019": {
       "label": "Gillespie és mtsai · Gendered perceptions of fairness in housework and shared expenses: Implications for relationship satisfaction and sex frequency",
@@ -6048,25 +6403,73 @@
       "label": "Kroenke és mtsai · The PHQ-9: validity of a brief depression severity measure",
       "type": "Mérőeszköz-vizsgálat (6000 fő)",
       "ref": "11556941",
-      "year": 2001
+      "year": 2001,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "11556941",
+        "doi": "10.1046/j.1525-1497.2001.016009606.x",
+        "journal": "J Gen Intern Med"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "simon2013": {
       "label": "Simon és mtsai · Does response on the PHQ-9 Depression Questionnaire predict subsequent suicide attempt or suicide death?",
       "type": "Követéses vizsgálat (84 418 járóbeteg)",
       "ref": "24036589",
-      "year": 2013
+      "year": 2013,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "24036589",
+        "doi": "10.1176/appi.ps.201200587",
+        "journal": "Psychiatr Serv"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "rossom2017": {
       "label": "Rossom és mtsai · Suicidal ideation reported on the PHQ9 and risk of suicidal behavior across age groups",
       "type": "Követéses vizsgálat (297 290 járóbeteg)",
       "ref": "28319695",
-      "year": 2017
+      "year": 2017,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "28319695",
+        "doi": "10.1016/j.jad.2017.03.037",
+        "journal": "J Affect Disord"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "manea2012": {
       "label": "Manea és mtsai · Optimal cut-off score for diagnosing depression with the Patient Health Questionnaire (PHQ-9): a meta-analysis",
       "type": "Metaanalízis (18 vizsgálat)",
       "ref": "22184363",
-      "year": 2012
+      "year": 2012,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "22184363",
+        "doi": "10.1503/cmaj.110829",
+        "journal": "CMAJ"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "brown2013fmri": {
       "label": "Brown és mtsai · Neural correlates of four broad temperament dimensions: testing predictions for a novel construct of personality",
@@ -6606,13 +7009,37 @@
       "label": "Fraley és mtsai · The Experiences in Close Relationships-Relationship Structures questionnaire: a method for assessing attachment orientations across relationships",
       "type": "Az eredeti közlemény (ECR-RS)",
       "ref": "21443364",
-      "year": 2011
+      "year": 2011,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "21443364",
+        "doi": "10.1037/a0022898",
+        "journal": "Psychol Assess"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "feddern2014": {
       "label": "Feddern Donbaek és Elklit · A validation of the Experiences in Close Relationships-Relationship Structures scale (ECR-RS) in adolescents",
       "type": "Pszichometriai vizsgálat (serdülők)",
       "ref": "24215182",
-      "year": 2014
+      "year": 2014,
+      "check": {
+        "status": "ellenőrzött",
+        "checked": "2026-12-16",
+        "pmid": "24215182",
+        "doi": "10.1080/14616734.2013.850103",
+        "journal": "Attach Hum Dev"
+      },
+      "claimCheck": {
+        "on": "2026-12-17",
+        "basis": "PubMed-absztrakt",
+        "result": "alátámasztott"
+      }
     },
     "maghfira2023": {
       "label": "Maghfira és mtsai · The Indonesian Young-Adult Attachment (IYAA): An audio-video dataset for behavioral young-adult attachment assessment",
@@ -6845,19 +7272,20 @@
     },
     "snell1991": {
       "label": "Snell és mtsai · Development of the Sexual Awareness Questionnaire: Components, reliability, and validity",
-      "type": "Mérőeszköz-fejlesztés",
-      "ref": "https://doi.org/10.1007/BF00850140",
+      "type": "Az eredeti közlemény (SAQ)",
+      "ref": "https://doi.org/10.1007/bf00850140",
       "year": 1991,
       "check": {
         "status": "ellenőrzött",
         "checked": "2026-12-17",
-        "doi": "10.1007/BF00850140",
+        "doi": "10.1007/bf00850140",
         "journal": "Annals of Sex Research"
       },
       "claimCheck": {
         "on": "2026-12-17",
-        "basis": "Crossref-rekord",
-        "result": "alátámasztott"
+        "basis": "Crossref-rekord (szerzők, cím, folyóirat, évfolyam, oldalszám)",
+        "result": "részben alátámasztott",
+        "note": "Az absztrakt a Crossrefben nem érhető el; csak a bibliográfiai adat és az alskálák száma (négy, a kérdőív saját szerkezete szerint) ellenőrzött, a tartalmi állítás nem."
       }
     },
     "worthington2007": {

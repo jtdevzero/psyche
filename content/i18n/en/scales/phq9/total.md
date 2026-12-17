@@ -17,7 +17,9 @@ title: Low mood (PHQ-9 total score)
 
 The nine items follow the nine symptoms of a depressive episode, and the answers are "not at all" (0), "several days" (1), "more than half the days" (2) and "nearly every day" (3). The last, ninth item asks about thoughts of death and thoughts of self-harm. In addition, at the end of the questionnaire an unscored question clarifies how much the symptoms made everyday life difficult.
 
-The instrument is known from the 2001 paper by Kroenke, Spitzer and Williams. It was studied mainly in 6,000 primary care and obstetrics-gynecology patients; in a subsample of 580 people it was compared with an independent professional's interview. A total score of 10 or higher indicated major depression with 88% sensitivity and 88% specificity, and the authors named 5, 10, 15 and 20 points as mild, moderate, moderately severe and severe symptom levels.
+The instrument is known from the 2001 paper by Kroenke, Spitzer and Williams.
+
+[kutatás] In the study by Kroenke and colleagues (2001), 6,000 primary care and obstetrics-gynecology patients completed the questionnaire; in a subsample of 580 people it was compared with an independent professional's interview. A total score of 10 or higher indicated major depression with 88% sensitivity and 88% specificity, and scores of 5, 10, 15 and 20 were named mild, moderate, moderately severe and severe symptom levels.
 
 The question set here is a locally translated Hungarian text; I found no Hungarian validation study for it. The 5/10/15/20 steps come from the original English-language paper, and they have not been confirmed for the Hungarian version. The PHQ-9 does not tell you whether you are depressed: a diagnosis requires a professional's interview, and the questionnaire does not separate other mental and physical conditions either.
 
@@ -27,9 +29,11 @@ The question set here is a locally translated Hungarian text; I found no Hungari
 
 [modell] The symptoms of low mood are connected to one another. Less joy strengthens withdrawal, withdrawal reduces good experiences, and little sleep worsens mood and attention as well. By the time you notice, the difficulty shows up in several areas.
 
-A typical player is rumination: the same sad, self-critical train of thought goes around and around, and nothing moves forward in the meantime. The meta-analysis by Kovács and colleagues describes rumination as one of the significant processes in major depression and bipolar disorder. Shame belongs here too: in the summary of 108 studies by Kim and colleagues, the link between shame and depressive symptoms (r = 0.43) was stronger than that of guilt (r = 0.28).
+A typical player is rumination: the same sad, self-critical train of thought goes around and around, and nothing moves forward in the meantime. Shame can be connected here too.
 
-[kutatás] According to a 2002 study by Teasdale and colleagues, metacognitive awareness, that is, seeing your thoughts as thoughts and not as facts, was linked to preventing relapse. The meta-analysis by Kuyken and colleagues examined mindfulness-based cognitive therapy in preventing depressive relapse.
+[kutatás] According to the meta-analysis by Kovács and colleagues (2020), rumination is a significant process in both major depression and bipolar disorder. In the summary of 108 studies by Kim and colleagues (2011), the link between shame and depressive symptoms (r = 0.43) was stronger than that of guilt (r = 0.28).
+
+[kutatás] According to a study by Teasdale and colleagues (2002), metacognitive awareness, that is, seeing your thoughts as thoughts and not as facts, was linked to preventing relapse. According to the meta-analysis by Kuyken and colleagues (2016), people with recurrent depression who received mindfulness-based cognitive therapy had a lower risk of relapse (hazard ratio 0.69) than those who did not receive such therapy.
 
 [magyarázat] These are group-level results. On their own they do not tell you what keeps your mood going, but they point to where it is worth looking: sleep, withdrawal and loops of thought.
 
@@ -92,6 +96,8 @@ Common triggers: a loss, losing your job or being overloaded, a long dark winter
 
 **Anxiety.** They often appear together. The GAD-7 is a separate questionnaire for anxiety.
 
+**Bipolar disorder.** The PHQ-9 does not distinguish the depressive phase of bipolar disorder from unipolar depression. If your life has ever included an unusually elevated period (high energy despite little sleep, racing thoughts, reckless spending), tell the doctor in any case: treatment may then be different. Only a doctor should start or stop an antidepressant, not you on your own, because stopping abruptly can cause withdrawal symptoms and a return of symptoms.
+
 ## Low, medium and high score {d}
 
 The bands below come from the 2001 paper by Kroenke and colleagues, and the Hungarian translation is not validated. It is not a diagnosis.
@@ -106,7 +112,13 @@ The bands below come from the 2001 paper by Kroenke and colleagues, and the Hung
 
 **20 and above: severe symptoms.** This symptom level deserves a professional conversation as soon as possible; calmly, but do not put it off.
 
-If you marked anything other than "not at all" on question 9, or if your total score is at least 20, support appears alongside the questionnaire result. An answer marked on item 9 does not mean you are in danger, but it must be taken seriously: based on data from 84,418 outpatients, Simon and colleagues found that the answer to item 9 indicated the risk of a suicide attempt within a year; Rossom and colleagues obtained a similar result on data from 297,290 patients. This is a group-level association, not a prediction about you.
+**The tenth question.** The unscored question at the end of the questionnaire shows how much the symptoms made your work, your tasks at home or your relationships difficult ("not at all", "somewhat", "very", "extremely"). It is not part of the total, yet it says a lot: behind two identical scores there can be very different everyday lives. If the symptoms made your life "very" or "extremely" difficult, that is a reason to talk even if the total is low. If "not at all", it does not mean there is nothing to notice, only that your everyday life is still working.
+
+If you marked anything other than "not at all" on question 9, or if your total score is at least 20, support appears alongside the questionnaire result. An answer marked on item 9 does not mean you are in danger, but it must be taken seriously.
+
+[kutatás] Based on data from 84,418 outpatients, Simon and colleagues (2013) found that the answer to item 9 indicated the risk of a suicide attempt within a year; Rossom and colleagues (2017), on data from 297,290 outpatients, found that daily thoughts raised the risk of both suicide attempt and death.
+
+[magyarázat] This is a group-level association, not a prediction about you.
 
 ## Cases
 

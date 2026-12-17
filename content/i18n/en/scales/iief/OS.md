@@ -19,7 +19,9 @@ In essence, the two items read: "How satisfied have you been with your sex life 
 
 The instrument was created by Rosen and colleagues: fifteen questions, five domains (erectile function, orgasm, desire, intercourse satisfaction and overall satisfaction), and a linguistic validation in ten languages (Rosen et al., 1997). The local version's translation has not been checked item by item, and I did not find a validation of the Hungarian version, so the number cannot be compared with published values. The band boundaries are our own conventions, not clinical cut-offs.
 
-Two items are few: one answer moves you a fifth of the way along the scale, so don't read too much into the difference between a 7 and an 8. The scale measures satisfaction, not what led to it. It also does not show what your partner thinks, whether you have desire, or whether the dissatisfaction comes from the body, the relationship or your expectations. It gives no diagnosis, and it has no yardstick for the idea of a "normal sex life".
+Two items are few: the 2–10 range is eight points wide, and one step in an answer moves it by one point, so don't read too much into the difference between a 7 and an 8. The scale measures satisfaction, not what led to it. It also does not show what your partner thinks, whether you have desire, or whether the dissatisfaction comes from the body, the relationship or your expectations. It gives no diagnosis, and it has no yardstick for a "normal sex life".
+
+The items ask about a "partner sexual relationship" and about "sexual life". Do not understand this only as intercourse: if your sexual life is not centered on intercourse, or your partner is of the same sex, the two questions are still valid, since they ask about satisfaction, not about frequency or manner. The other areas of the questionnaire (especially erection and intercourse satisfaction), however, are written for the narrower, intercourse-centered life situation, so there the score reflects your experience less well.
 
 ## How it works {d}
 
@@ -80,7 +82,9 @@ We drew the four ranges (2-3, 4-5, 6-7, 8-10) in proportion to the possible sums
 
 **Medium (4-5).** Your picture is mixed: you are satisfied with some things and not with others. This may be the typical range for most people, but the scale does not prove it.
 
-**Good or high (6-10).** Overall you are satisfied. This does not mean perfection, and it does not rule out wanting to change something in one area or another. Ask yourself whether the other person feels the same way.
+**Good (6-7).** Overall you are rather satisfied, but there is something you would gladly change. This range is often a realistic picture: it does not have to be "perfect".
+
+**High (8-10).** Overall you are very satisfied. You may still want to change something in one area or another, and that is fine. Ask yourself whether the other person feels the same way.
 
 ## Cases
 

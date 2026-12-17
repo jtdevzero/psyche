@@ -51,7 +51,9 @@ Bei vielen klingt das so: Ich möchte die Aufmerksamkeit genießen, aber ich fü
 
 ## Wie die Stimme im Körper und in der Sprache klingt
 
-Diese Stimme tastet oft ab: Spiegel, Schaufenster, Handy, die Blicke anderer. Ihre Sätze sind meist vergleichend („Sie sieht besser aus“) oder vorhersagend („Sie haben es bestimmt gemerkt“). Im Körper kann sie begleitet sein vom Zurechtrücken der Haltung, von Anspannung im Bauch oder von einem schnelleren Herzschlag.
+[modell] Diese Stimme tastet oft ab: Spiegel, Schaufenster, Handy, die Blicke anderer. Ihre Sätze sind meist vergleichend („sie sieht besser aus“) oder vorhersagend („sie haben es bestimmt bemerkt“).
+
+[magyarázat] Im Körper kann sie von einem Zurechtrücken der Haltung, Anspannung im Bauch oder einem schnelleren Herzschlag begleitet sein, aber nicht bei jedem ist das so.
 
 Es ist auch nützlich, die freudvolle Variante zu beobachten: wann die Aufmerksamkeit leicht und spielerisch kommt und wann im Kontrollmodus.
 
@@ -102,11 +104,13 @@ Auch Vermeidung hält es aufrecht: Wer sich dem Angeschautwerden nicht aussetzt,
 
 Die Einteilung beruht auf drei Grenzen (18, 27, 36); der Wert ist die Summe der neun Aussagen.
 
-**Sehr niedrig und niedrig (unter 27).** Du verfolgst kaum, wie du auf andere wirkst. Dahinter können innere Ruhe, Rückzug oder einfach andere Interessen stehen.
+**Sehr niedrig (9–17).** Deine Antworten liegen meist auf der Seite „eher nicht“: Du achtest selten darauf, wie du auf andere wirkst. Dahinter können innere Ruhe, Rückzug oder einfach andere Interessen stehen.
+
+**Niedrig (18–26).** Deine Antworten liegen unter dem neutralen Punkt (27): Du achtest seltener darauf, als die Skalenmitte andeuten würde. Das heißt nicht, dass du die Signale nicht bemerkst.
 
 **Mittel (27–35).** Die Situation entscheidet, wie sehr du darauf achtest, und es wird selten zur Last.
 
-**Hoch (über 36).** Du verfolgst wachsam, wie du wirkst. Die Frage ist, ob das ein Spiel oder ein Zwang ist.
+**Hoch (36–45).** Du verfolgst wachsam, wie du wirkst. Die Frage ist, ob das ein Spiel oder ein Zwang ist.
 
 Kein Bereich kennzeichnet eine Tugend oder einen Fehler.
 
