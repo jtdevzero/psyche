@@ -33,6 +33,18 @@ The feeling of isolation often steps in when the spirit sinks lower. Something i
 
 The steps of the loop follow one another like this. Trigger: failure, rejection or low mood. Thought: "the others are doing better, I have to carry this." Feeling: shame, tired bitterness, loneliness. Body: heavy chest, tight throat, slowed movements. Behavior: you write less, you do not take part, to the question you answer "I'm fine." Consequence: nobody finds out that it is hard, so no reply comes either, and being left out confirms the starting assumption.
 
+~~~ábra flow
+cím: The cycle of isolation
+leírás: One possible course, not a rule: after a failure, silence brings no response and confirms the starting assumption.
+ikon: lanc
+lépés: Trigger | failure, rejection, low mood
+lépés: Thought | "the others are doing better"
+lépés: Feeling | shame, tired bitterness, loneliness
+lépés: Body | heavy chest, tight throat
+lépés: Behaviour | writing less, "I'm fine"
+lépés: Consequence | no response comes, the assumption is confirmed
+~~~
+
 [kutatás] According to the 2010 review by Hawkley and Cacioppo, feeling lonely heightens vigilance for social threat and the sense of vulnerability, while also increasing the desire for connection. The vigilance influences psychological processes, worsens sleep quality, and in the long run the risk of illness. According to the authors, loneliness is not simply being alone. The 2009 summary by Cacioppo and Hawkley describes a similar pattern: heightened sensitivity to social threat and a confirmatory bias that is self-protective but paradoxically self-defeating.
 
 [magyarázat] These results are about loneliness in general, not about these two items. The mechanism is nevertheless familiar: if attention tunes to threat, the picture "everyone is happier" is easily confirmed, connection seems riskier, and one step less is taken toward it.

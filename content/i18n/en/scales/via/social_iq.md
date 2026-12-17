@@ -25,6 +25,15 @@ This is not the official VIA-IS: the app uses three sentences for this strength.
 
 [modell] Social intelligence can be described in three steps: you notice the cues (face, voice, pause, content), you interpret them, and then you act accordingly. You can go wrong at any step. A sensitive observer can also interpret badly, and a good interpreter can also react badly.
 
+~~~ábra flow
+cím: The three steps of social intelligence
+leírás: A theoretical model: noticing signals, interpreting them, acting; a mistake is possible at any step.
+ikon: szem
+lépés: Noticing signals | face, voice, pause, content
+lépés: Interpreting | what the signals might mean
+lépés: Acting | a response that fits the interpretation
+~~~
+
 [kutatás] According to the meta-analytic model of Joseph and Newman (2010), emotion perception precedes understanding emotions, this precedes the conscious regulation of emotions, and this in turn precedes performance. The link between ability-based emotional intelligence and job performance was not one-directional: positive in occupations demanding a lot of emotional labor, negative in those demanding little.
 
 [kutatás] According to the meta-analysis of Sened and colleagues (2017) of 21 studies (2,739 people), couples' empathic accuracy had a small but significant relationship with relationship satisfaction (r = 0.134), and this was stronger for recognizing negative emotions (r = 0.171).

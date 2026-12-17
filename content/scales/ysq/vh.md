@@ -46,6 +46,17 @@ A séma egyfajta belső riasztóként működik, amely érzékenyen reagál mind
 
 [modell] A séma működése egy ismétlődő körként írható le. Valamilyen hír, jel vagy bizonytalanság felkelti a figyelmet, a figyelem pedig a veszélyre szűkül. A gondolat „mi lesz, ha…” formát ölt, a test készenléti állapotba kerül, és ez az állapot maga is veszély jelzésének tűnik. A megnyugvás ezután óvintézkedésektől vagy kerüléstől függ, ami átmenetileg csökkenti a feszültséget, hosszabb távon viszont megerősíti azt a meggyőződést, hogy a világ veszélyes.
 
+~~~ábra cycle
+cím: A készenléti kör
+leírás: Egy lehetséges kör, modell: a figyelem a veszélyre szűkül, a test készenlétbe kerül, az óvintézkedés átmenetileg csillapít, de megerősíti a meggyőződést, hogy a világ veszélyes.
+ikon: pajzs
+lépés: Hír vagy jel | bizonytalanság
+lépés: „Mi lesz, ha…” | a figyelem a veszélyre szűkül
+lépés: Testi készenlét | a test riasztónak érzi magát
+lépés: Óvintézkedés vagy kerülés | átmeneti enyhülés
+lépés: Megerősödő meggyőződés | a világ veszélyes
+~~~
+
 [példa] Valaki nem ül be a metróba, mert olvasott egy balesetről. Az egyik napon ezzel elkerül egy kellemetlen érzést, a következőn viszont már a villamosra is feszülten száll fel, mert a tapasztalatából nem azt tanulta meg, hogy „biztonságos”, hanem azt, hogy „csak a kerülés védett meg”.
 
 [magyarázat] A kör két ponton szakítható meg: az első riasztó gondolatnál, és az ellenőrzés vagy megnyugtatás keresése helyett a kivárásnál.

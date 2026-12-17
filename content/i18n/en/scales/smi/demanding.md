@@ -33,6 +33,16 @@ According to the model, the Demanding Parent mode steps in when you read a situa
 
 The loop looks like this. The trigger can be a task, an evaluation, a comparison, or even an empty afternoon. Then the voice comes: "you're not done yet," "how is this going to look," "the others got there long ago." The feeling is tension, pressure, restlessness, trembling before success and emptiness after it. In the body, the shoulders and neck tighten, breathing turns shallow, and rest shows up as a strange, almost forbidden experience. Behavior can go in three directions. You surrender: you push on and give yourself no room. You avoid: you procrastinate because the bar is so high that you never start, or you escape into distracting activity. You overcompensate: you control every detail, expect full commitment from others too, and take mistakes critically. The consequence is similar in all three: performance doesn't bring safety, exhaustion grows, and in the end the voice is even less satisfied.
 
+~~~ábra cycle
+cím: The loop of the demanding voice
+leírás: One possible description, not a measured process: under the voice's pressure you respond by driving yourself, delaying or controlling, and the voice ends up even less satisfied.
+lépés: Trigger | a task, an evaluation, a comparison
+lépés: Voice | "you are not done yet"
+lépés: Tension | pressure, shallow breathing
+lépés: Response | drive, delay or control
+lépés: Consequence | exhaustion grows, the voice is less satisfied
+~~~
+
 [kutatás] The 2017 meta-analysis by Limburg and colleagues examined 284 studies and 2047 effect sizes on the link between the two main dimensions of perfectionism (striving and concern) and psychopathology. According to the authors, both dimensions are associated with signs of various disorders, so perfectionism may be a transdiagnostic factor.
 
 [magyarázat] The Demanding Parent mode is not the same as perfectionism, but an overlap is likely: the voice may be the inner expression of perfectionistic functioning. This is our interpretation; the scale has not been compared with the perfectionism questionnaires used in the research.

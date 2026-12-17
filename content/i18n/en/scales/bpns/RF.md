@@ -71,6 +71,15 @@ The last type of thought is worth taking seriously: if it returns often, tell so
 
 [modell] It is triggered by group events, an unanswered message, a sign of being pushed out (a missed invitation), a distant tone, and the sight of other people's relationships on social media. The maintaining loop: you feel excluded, you withdraw, they see less of you, so there are fewer shared experiences, and this confirms the original thought.
 
+~~~ábra cycle
+cím: The loop that keeps exclusion going
+leírás: One possible course, a theoretical model, not a rule; for you it may unfold differently.
+lépés: You feel excluded | a missed invitation, an unanswered message
+lépés: You withdraw | you start fewer contacts
+lépés: Fewer shared experiences | people see less of you
+lépés: The thought is confirmed | the original thought gets stronger
+~~~
+
 ## Areas of life
 
 **Work.** Being left out of shared lunches and information; with remote work, invisibility.

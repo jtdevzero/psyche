@@ -25,6 +25,16 @@ The statements capture the love of learning, not how effective your learning is.
 
 [modell] The love of learning is typically a loop: you look for a small difficulty, and then you are rewarded at the moment of understanding. If the task is too easy, it is boring; if it is too hard, it is discouraging. Liking grows when you can see your progress.
 
+~~~ábra cycle
+cím: The cycle of the love of learning
+leírás: A model, not a measured link: a small difficulty, the moment of understanding and visible progress together can strengthen the wish for the next challenge.
+ikon: lampa
+lépés: Small difficulty | not too easy, not too hard
+lépés: Understanding | the moment it clicks
+lépés: Reward | you see the progress
+lépés: Next challenge | the appetite grows
+~~~
+
 [kutatás] In the experiment of Roediger and Karpicke (2006), rereading a text gave better results in the short term, but a week later the retrieval tests inserted in between produced better retention, even though the rereaders were more confident. According to the authors, testing is not only a way of measuring but also a tool of learning.
 
 [magyarázat] In other words, the pleasant feeling that "it's going well" does not always mean that it will really stay. If you like learning, it can be worth choosing the more uncomfortable way of retrieval from time to time.

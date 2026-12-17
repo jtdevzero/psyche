@@ -70,6 +70,16 @@ Az őszinteség kérdése akkor ég, ha kérdeznek, ha hibáztál, ha elváráso
 
 Fenntartó kör: az udvarias elkerülés rövid távon megkönnyebbülés, de a kimondatlan marad, a távolság nő, és egyre nehezebb kimondani.
 
+~~~ábra cycle
+cím: Az udvarias elkerülés köre
+leírás: Az udvarias elkerülés rövid távon megkönnyebbülés, de a kimondatlan megmarad, a távolság nő, és egyre nehezebb kimondani.
+ikon: kor
+lépés: Kérdés vagy hiba | az őszinteség próbája
+lépés: Udvarias elkerülés | kitérsz, általánosságot mondasz
+lépés: Megkönnyebbülés | rövid távon
+lépés: Nő a távolság | a kimondatlan megmarad, egyre nehezebb kimondani
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** [modell] Az őszinteség a közelség egyik alapja lehet, de a kegyetlen nyíltság is bánthat; a hangnem számít.

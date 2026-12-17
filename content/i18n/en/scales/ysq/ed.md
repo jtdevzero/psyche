@@ -29,6 +29,16 @@ A schema is a kind of preloaded expectation. You do not think about it every tim
 
 [példa] On Tuesday you write to your friend that you had a terrible day. Three hours later he replies: “Hi, sorry, I was busy, is everything okay?” Your thought: “He doesn’t really care anyway.” The feeling is a dull sadness, the bodily signal is a tightness in the chest, and your hands seem to grow heavy. The behavior: you answer “nothing serious.” The consequence: your friend relaxes and moves on to something else, and you come away with the experience that he really didn’t care. Your short reply played a part in this, just as your friend’s delay did.
 
+~~~ábra cycle
+cím: The cycle of the Tuesday message
+leírás: A fictional example from the chapter, not a rule: the thought becomes a feeling and a bodily signal, these lead to behavior, and the consequence can confirm the expectation.
+lépés: Thought | "He doesn't really care anyway."
+lépés: Feeling | dull sadness
+lépés: Body signal | tightness in the chest
+lépés: Behavior | "nothing serious"
+lépés: Consequence | the friend moves on, the expectation grows stronger
+~~~
+
 Nobody in this example means any harm. Your friend was busy, and he could believe what you wrote. The loop works because the expectation shapes what you say, and the other person’s reaction confirms what you already assumed. The exercises in this chapter try to build a small pause in at exactly this point.
 
 ## How it can develop {d}
@@ -124,6 +134,16 @@ The coping patterns around the schema are not flaws. At one time they were reaso
 ## Low, medium and high scores {d}
 
 The scale ranges from 1 to 6. We distinguish three bands: low (below about 2.7), medium, and high (above about 4.3). The limits mark the lower and upper third of the 1–6 range. This is a local editorial convention, not a published clinical cut-off.
+
+~~~ábra bands
+cím: The bands of the Emotional Deprivation average
+leírás: A local editorial convention, not a published clinical cut-off: on the 1–6 average, below 2.7 is low, between 2.7 and 4.3 medium, above 4.3 high.
+min: 1
+max: 6
+sáv: 2.7 | Low | below 2.7
+sáv: 4.3 | Medium | 2.7–4.3
+sáv: 6 | High | above 4.3
+~~~
 
 **Low.** Most of the items do not describe you. You typically feel that if you need something, there is someone to ask, and you generally get it. This does not mean you never feel a lack, only that it is not the recurring voice.
 

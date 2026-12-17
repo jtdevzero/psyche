@@ -76,6 +76,18 @@ Solitary desire can appear in loneliness, in boredom, after tension, at night or
 
 The limits of the five ranges (9, 19, 28, 38 points) are an in-house agreement, not a norm and not a clinical threshold; the number describes desire, it does not evaluate it.
 
+~~~ábra bands
+cím: The five ranges of the 0–48 total
+leírás: An in-house convention, not a norm and not a clinical threshold: the upper limits of the five ranges are 9, 19, 28, 38 and 48 points.
+min: 0
+max: 48
+sáv: 9 | Very low | 0–9
+sáv: 19 | Low | 10–19
+sáv: 28 | Medium | 20–28
+sáv: 38 | High | 29–38
+sáv: 48 | Very high | 39–48
+~~~
+
 **Very low and low (19 or fewer).** In the past month you rarely felt solitary desire. This can be personal makeup, life stage, a religious or value-based decision, or a consequence, for example of tiredness, low mood or medication. If a change is behind it and it bothers you, it is worth talking to a doctor.
 
 **Medium (20–28).** It is present, but it does not dominate. This is the middle of the scale's range, not a "normal" level.

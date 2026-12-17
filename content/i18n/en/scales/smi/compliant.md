@@ -29,6 +29,17 @@ We sort the result into five bands; the cut-offs are our own conventions, not th
 
 [magyarázat] The cycle is one possible description. Trigger: someone asks, expects or resents, and you feel you could say no. Thought: "if I say no, they'll get angry, leave me, hurt me." Feeling: tension, fear, guilt. Body: a tight stomach, a deep but short breath, a smile that isn't real, shoulders dropping forward. Behaviour: you say yes, or stay silent, or shift the decision onto someone else. Short-term consequence: relief, a grateful look, the tension eases. Long-term consequence: the unspoken need piles up, resentment leaves a mark, and the other person doesn't know where your boundaries are.
 
+~~~ábra flow
+cím: The sequence of the Compliant mode
+leírás: One possible description, not a measured process: from the trigger to saying yes, short-term relief and the long-term consequence.
+lépés: Trigger | someone asks, expects or resents
+lépés: Thought | "If I say no, they will be angry."
+lépés: Feeling | tension, fear, guilt
+lépés: Body | tight stomach, short breath
+lépés: Behaviour | yes, silence or handing off the decision
+lépés: Consequence | short-term relief, long-term pent-up need
+~~~
+
 [kutatás] In 2003, in two experiments, Butler and colleagues asked pairs of women who were strangers to each other to talk about an upsetting topic. With the person who had been instructed to hold back the expression of her emotions (expressive suppression), the conversation flowed less smoothly, her partner's blood pressure rose, and the conversation resulted in less rapport and a less close relationship.
 
 [magyarázat] This is not a direct study of the Compliant Surrenderer mode, but the laboratory effect of holding emotions back. It roughly shows that a compliant silence that preserves calm can also create tension in the other person, and can reduce closeness. The situation and the sample (young female participants, strangers) differ from your real life, so it can be generalised only moderately.

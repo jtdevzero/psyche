@@ -67,6 +67,14 @@ There is truth in each thought, since everyday caution often protects. It goes w
 
 One form of the maintaining cycle is checking: it reassures in the short term, in the longer term the task grows, because even without evidence a person checks themselves again. The other form is avoidance: someone who avoids the new doesn't experience that change can also be survived, so the fear doesn't decrease.
 
+~~~ábra cycle
+cím: The circle of checking
+leírás: Theoretical model. Checking calms you in the short run, but without evidence you check yourself again, so the task grows.
+lépés: Sense of threat | news, uncertainty, change
+lépés: Checking | calms you in the short run
+lépés: The task grows | you check yourself again
+~~~
+
 ## Areas of life
 
 **Relationship.** A person seeking security is a reliable partner, but the need for predictability can collide with the partner's spontaneity. If there is a threat in the relationship, that isn't a value but danger.

@@ -25,6 +25,16 @@ It does not reveal whether the stonewalling comes from your own overload, from y
 
 [modell] In the Gottman model, stonewalling is the fourth of the "four horsemen": during an argument the listener turns away, does not react, withdraws. According to the model, behind this there is often physiological overload, that is, flooding: the body goes into a stress state, and thinking narrows. In this framework the word is a model concept; that this is so in every case of stonewalling has not been proven.
 
+~~~ábra flow
+cím: From flooding to stonewalling
+leírás: A theoretical model, not a measured value: flooding narrows thinking, withdrawal can follow, and the other person may experience it as rejection.
+ikon: ajto
+lépés: Flooding | the body goes into a stress state
+lépés: Narrowing | thinking narrows
+lépés: Stonewalling | turning away, withdrawing
+lépés: For the other person | may feel like rejection
+~~~
+
 [kutatás] In 1983 Levenson and Gottman measured the heartbeat, skin resistance, and other physiological signs of 30 married couples while they held an everyday and a conflictual conversation. According to the authors, the degree of physiological "linkage" alone explained 60 percent of the variance in marital satisfaction. In their 1985 follow-up study, the physiological activity of 19 couples predicted how much their satisfaction would decline over three years: the greater the general physiological arousal in 1980, the more marital satisfaction fell.
 
 [kutatás] Gottman and Levenson followed 73 married couples in 1992, and the unregulated couples showed stubbornness and withdrawal from the conversation more often, and the risk of divorce was also greater later. In Gottman's 1993 study, one type of the unstable couples was the "hostile/detached," and among the stable ones the "avoider" group appeared.

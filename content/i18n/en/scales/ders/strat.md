@@ -87,6 +87,15 @@ The belief kicks in most when the tension comes suddenly or lasts: after a confl
 
 [modell] The maintaining loop goes like this: tension arises, the prediction says that it will stay, so you try to do nothing or choose only rumination, the mood doesn't improve or gets worse, and this “confirms” the prediction. The belief doesn't follow experience but filters it.
 
+~~~ábra cycle
+cím: The cycle of prediction
+leírás: One possible cycle, not a rule: the prediction filters experience, so a mood that does not improve seems to "confirm" the belief.
+lépés: Tension | arises
+lépés: Prediction | "this will stay"
+lépés: No step | you try nothing, or only ruminate
+lépés: Mood does not improve | it "confirms" the prediction
+~~~
+
 [kutatás] According to the 2008 review by Nolen-Hoeksema and colleagues, rumination worsens depression, strengthens negative thinking, weakens problem solving and activity, and worsens social support. It predicted the development of depression more consistently than its duration. The authors describe that rumination is also related to other problems (anxiety, eating and drinking episodes, self-harm), and that in experiments pleasant distraction eased low mood.
 
 [magyarázat] So rumination typically doesn't “work” on the problem but sustains the mood. Distraction may have been useful in experiments, but it isn't worth raising to a rule: the right strategy always depends on the situation.

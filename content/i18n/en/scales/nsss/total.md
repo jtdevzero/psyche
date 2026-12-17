@@ -27,6 +27,15 @@ It does not measure desire or bodily functioning; other questionnaires exist for
 
 A typical chain goes like this. Because of everyday tiredness and routine, being together becomes less frequent. Because being together is less frequent, abandon is harder. If abandon is missing, the other's activity also seems less good, and the conversation about the topic does not happen. And the missing conversation strengthens the feeling of "it's no longer like it used to be".
 
+~~~ábra cycle
+cím: A typical chain
+leírás: One possible chain from the text, not a rule; for you it may unfold differently.
+lépés: Tiredness and routine | being together is rarer
+lépés: Harder to let go | the other's actions seem less good too
+lépés: The talk is skipped | the subject is not raised
+lépés: "Not like it used to be" | the feeling grows stronger
+~~~
+
 [kutatás] According to data collected from 145 long-term couples at three time points over 13 months by Beaulieu and colleagues, behaviors expressing closeness and sexual as well as relationship satisfaction were in a two-way relationship: greater closeness later went together with greater satisfaction, and greater satisfaction with later closeness. According to the systematic summary by Vasconcelos and colleagues reviewing 63 studies, indicators of sexual health consistently went together with lower depression and anxiety and with greater quality of life and life satisfaction.
 
 [magyarázat] These results show an association, they do not prove that one causes the other, and they were made on couples, not on people living alone. Satisfaction is therefore part of the relationship and of well-being, but it is not the only yardstick, and not a mandatory goal either.

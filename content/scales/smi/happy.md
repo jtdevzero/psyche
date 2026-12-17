@@ -34,6 +34,15 @@ Ez az eredmény nem a boldogságod mértéke úgy, ahogyan az életelégedettsé
 
 Egyszerűbben: a biztonságérzet teret ad a játéknak, a játék kapcsolódást és örömöt teremt, az öröm pedig tovább növeli a biztonságérzetet. A kör ritkán folyamatos: egy szemrehányó gondolat is megszakíthatja.
 
+~~~ábra cycle
+cím: Az erősítő kör
+leírás: Az erősítő kör a fejezet szerint: a biztonságérzet teret ad a játéknak, a játék kapcsolódást és örömöt teremt, az öröm pedig tovább növeli a biztonságérzetet. A kör ritkán folyamatos, egy szemrehányó gondolat is megszakíthatja.
+ikon: hullam
+lépés: Biztonságérzet | teret ad a játéknak
+lépés: Játék | kapcsolódást teremt
+lépés: Öröm | tovább növeli a biztonságérzetet
+~~~
+
 [kutatás] Fredrickson elmélete szerint a pozitív érzelmek kitágítják a pillanatnyi gondolkodási és cselekvési lehetőségeidet, és ezáltal idővel tartós erőforrásokat építenek: testieket, értelmieket, társasakat és lelkieket. Garland és munkatársai (2010) szerint a pozitív érzelmek megerősíthetik a megküzdést.
 
 [kutatás] Játékosságra vonatkozóan Farley és munkatársai 175 ausztrál felnőttel végzett feltáró vizsgálatában a játékosság mutatta a legerősebb pozitív összefüggést a pozitív érzelmekkel, a másokkal és a tevékenységek közben megélt elmélyüléssel, a kapcsolatokkal, az értelemérzéssel és a teljes jólléttel. Carey és munkatársai 345 fiatal ausztrál felnőttet vizsgálva azt találták, hogy a játékos mozgás a fokozott élvezeten és a jobb érzelemszabályozási képességen keresztül összefügg a több pozitív és kevesebb negatív érzelemmel.

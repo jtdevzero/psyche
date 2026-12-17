@@ -29,6 +29,15 @@ Sie zeigt nicht, wie groß die Entscheidungsangst ist, ob dahinter Aufschieben o
 
 [modell] Vorsicht lässt sich in drei Schritte gliedern. Zuerst spürst du, dass der Einsatz einer Entscheidung höher ist als gewöhnlich. Dann gibst du dir Zeit: Du fragst jemanden, informierst dich, schläfst eine Nacht darüber. Schließlich handelst du nach dem Abwägen und bleibst nicht im Kreis stecken.
 
+~~~ábra flow
+cím: Die drei Schritte der Besonnenheit
+leírás: Theoretisches Modell, kein Messwert: Ohne den dritten Schritt kann Besonnenheit zum Aufschieben werden.
+ikon: kompasz
+lépés: Du spürst, was auf dem Spiel steht | die Entscheidung wiegt mehr als sonst
+lépés: Du gibst dir Zeit | du fragst jemanden, informierst dich, schläfst darüber
+lépés: Du handelst | nach dem Abwägen, du bleibst nicht im Kreis stecken
+~~~
+
 Fehlt der dritte Schritt, wird die Vorsicht leicht zum Aufschieben. Die Tugend beginnt dort, wo die Umsicht der Entscheidung dient, statt sie zu ersetzen.
 
 [kutatás] Tangney und Kollegen (2004) brachten in zwei Untersuchungen gute Selbstkontrolle mit besseren schulischen Leistungen, weniger psychischen Symptomen, besseren Beziehungen und weniger Ess- oder Alkoholproblemen in Verbindung; für einen Nachteil von Überkontrolle fanden sie keine Belege. Das ist keine Vorsichtsskala, aber sie untersuchte verwandte Konzepte.

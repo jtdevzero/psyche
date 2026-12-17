@@ -56,6 +56,15 @@ A B rész konkrét viselkedést kérdez, nem elvont nehézséget. Ezért az ered
 
 Zajos, nyitott tér, hosszú értekezlet, sorbanállás és ünnepi társaság váltja ki leginkább. A kör: a nyugtalanság belefog a beszélgetésbe, a félbeszakítás után szégyen jön, és a következő alkalommal az igyekezet még több feszültséget hoz. Aki visszahúzódik, kevesebb helyzetben próbálkozik, és kisebb lesz a mozgástere.
 
+~~~ábra cycle
+cím: A nyugtalanság köre
+leírás: Egy lehetséges lefutás, nem szabály: a nyugtalanság belefog a beszélgetésbe, a félbeszakítás után szégyen jön, és az igyekezet a következő alkalommal még több feszültséget hoz.
+lépés: Nyugtalanság | belefog a beszélgetésbe
+lépés: Szégyen | a félbeszakítás után
+lépés: Igyekezet | a következő alkalommal
+lépés: Több feszültség | az igyekezet még többet hoz
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** A félbeszakítás és a figyelmetlen hallgatás sértésnek tűnhet. **Munka.** Az értekezlet és a zajos iroda a legnehezebb. **Barátok.** A beszédlendület élénkséget ad, de elnyomhatja a csendesebbeket. **Önmagaddal.** A lazítás nehézsége a szabadidőt is feladattá teheti.

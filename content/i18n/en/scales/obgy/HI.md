@@ -26,6 +26,17 @@ This is not a perfectionism test, not a mood meter, and gives no picture of your
 
 The loop in which failure sticks: the mistake happens, an unpleasant feeling arises, a thought generalizes ("I always do this"), rumination starts, and meanwhile no new step emerges that would fix the situation. Rumination gives a temporary sense of control, but it delays the actual repair.
 
+~~~ábra cycle
+cím: The cycle of failure
+leírás: One possible cycle, not a rule: rumination gives a sense of control, but meanwhile no step arises that would put the situation right.
+ikon: kor
+lépés: A mistake | it happens
+lépés: Unpleasant feeling | it appears
+lépés: Generalising | "I always do this"
+lépés: Rumination | gives a sense of control
+lépés: No new step | the repair is delayed
+~~~
+
 [kutatás] Flynn and Yoon's 2025 exploratory review dealt with "post-event processing" observed in social anxiety, that is, repetitive, negative, self-directed thinking that begins after a social situation. According to the results, it is more common after performance situations (for example, a presentation) than after simple conversations, it is mutually related to a worsening judgment of one's own performance, and attention directed at oneself may trigger it.
 
 [magyarázat] These findings concern social anxiety, not everyone. Our reading is that replaying after a mistake is not merely a "bad habit" but typically a process that grows stronger after public performance, one in which directing attention can help.

@@ -65,6 +65,15 @@ A kompetencia és a biztonság szükséglete kerül előtérbe. A belső konflik
 
 Új feladat, változás, értékelési helyzet vagy olyan dolog, amiben korábban elbuktál. Fenntartó kör: a kétely miatt elkerülsz, az elkerülés miatt nincs megerősítő tapasztalat. Túlkompenzáció is lehetséges: mindent százszorosan ellenőrzöl, hogy elfedd a bizonytalanságot.
 
+~~~ábra cycle
+cím: A kétely és az elkerülés köre
+leírás: Fenntartó kör: a kétely miatt elkerülsz, az elkerülés miatt nincs megerősítő tapasztalat, ez újra a kétellyel zár. Egy lehetséges lefutás.
+ikon: kor
+lépés: Kétely | új feladat, értékelés vagy változás előtt
+lépés: Elkerülés | kihátrálsz vagy halogatsz
+lépés: Nincs megerősítő tapasztalat | nem derül ki, hogy menne
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** Aki nem bízik a saját döntéseiben, sokat kérdez, vagy mindent a másikra hagy, és a partner ezt idővel teherként érezheti. **Munka.** Új szerepnél, előléptetésnél és vezetői feladatnál a kétely gyakran felerősödik, de a rutinmunkában is megjelenhet. **Egészség.** Szokásváltoztatásnál (mozgás, alvás, dohányzás) az, hogy elhiszed-e: menni fog, sokat számít, és a visszaesés után sem mindegy, hogy kudarcnak vagy tanulságnak látod. **Család.** Szülőként a „jól csinálom?” kérdés nagyon erős lehet.

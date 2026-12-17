@@ -62,6 +62,16 @@ The first and the last can also be helpful if action is joined to them; "it'll w
 
 The building version of the maintaining cycle: hope – small step – small success – more hope. The eroding version: disillusionment – less trying – fewer successes – even less hope. So hope often needs not a great turn but a piece of evidence.
 
+~~~ábra cycle
+cím: The building cycle of hope
+leírás: The building version: hope, a small step, a small success, more hope. The eroding version: disillusion, fewer attempts, fewer successes, even less hope.
+ikon: kor
+lépés: Hope | you trust in a small advance
+lépés: Small step | one concrete action
+lépés: Small success | a tiny piece of evidence
+lépés: More hope | stronger trust
+~~~
+
 ## Areas of life
 
 **Relationship.** Confidence refers to the common future: do we believe that we can get through the difficulty. If one partner's hope has run out, the other's voiced cheerfulness may seem hurtful.

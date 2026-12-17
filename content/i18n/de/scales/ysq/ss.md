@@ -139,6 +139,16 @@ Das Schema lässt sich oft nur von außen bemerken, durch Hinweise des Umfelds: 
 
 Wir mitteln die sechsstufigen Antworten; 2,7 und 4,3 sind die eigenen Bereichsgrenzen dieser Seite, keine klinischen Schwellenwerte.
 
+~~~ábra bands
+cím: Lesebereiche für den Durchschnitt der Selbstaufopferung
+leírás: Die eigene Lesegrenze der Seite, kein klinischer Schwellenwert und keine veröffentlichte Norm: 2,7 und 4,3 teilen den Bereich von 1 bis 6 in ein unteres und ein oberes Drittel. Der Anteil der Antworten 5–6 ist ein ergänzender Indikator, kein Grenzwert.
+min: 1
+max: 6
+sáv: 2,7 | niedrig | unter 2,7
+sáv: 4,3 | mittel | 2,7–4,3
+sáv: 6 | hoch | über 4,3
+~~~
+
 **Niedrig.** Du kannst helfen und auch deine eigenen Bedürfnisse vertreten. Das heißt nicht, dass du dich nie aufopferst: Die Wahl liegt bei dir.
 
 **Mittel.** In bestimmten Beziehungen oder Rollen (Familie, Arbeit) lastet die Fürsorge stärker auf dir. Es lohnt sich zu schauen, wo das Ungleichgewicht am größten ist.

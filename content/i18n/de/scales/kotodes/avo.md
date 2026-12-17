@@ -43,6 +43,16 @@ Der Kreislauf des vermeidenden Musters ist weniger auffällig als der des ängst
 
 **Folge.** Kurzfristig lässt die Anspannung nach. Langfristig wird der andere einsam, die Beziehung wird oberflächlicher, und deine Überzeugung, dass „Nähe schwer ist“, bestätigt sich.
 
+~~~ábra cycle
+cím: Der Kreislauf des vermeidenden Musters
+leírás: Eine mögliche Beschreibung, kein gemessener Prozess: vom Signal über Gedanke und Verhalten bis zur Folge, die Nähe schwerer machen kann.
+lépés: Signal | der andere kommt emotional näher
+lépés: Gedanke | „Das ist zu viel.“
+lépés: Gefühl und Körper | Gereiztheit, Anspannung oder Leere
+lépés: Verhalten | Kritik, Flucht in die Arbeit, Rückzug
+lépés: Folge | Entlastung, dann eine oberflächlichere Beziehung
+~~~
+
 [modell] Die Bindungstheorie nennt das Deaktivierung: Das System dämpft die Bindungssignale, damit es sich der Unsicherheit oder dem Risiko der Zurückweisung nicht stellen muss.
 
 [kutatás] Dozier und Kobak (1992) maßen die Hautleitfähigkeit von 50 Studierenden während des Adult Attachment Interviews. Diejenigen, die eine deaktivierende Strategie verwendeten, zeigten bei den Fragen zu Trennung, Zurückweisung und Bedrohung einen deutlichen Anstieg der elektrischen Leitfähigkeit der Haut, was nach den Autoren auf Konflikt oder Hemmung hindeutet.

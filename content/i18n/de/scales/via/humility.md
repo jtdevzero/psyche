@@ -72,6 +72,16 @@ Die Demut wird am meisten durch Lob, Kritik, Rangfolgen, Beförderung, den Verlu
 
 Aufrechterhaltender Kreislauf: Du wehrst Lob ab, das Umfeld lobt weniger, du fühlst dich weniger sichtbar, und deshalb ziehst du dich noch mehr in den Hintergrund zurück.
 
+~~~ábra cycle
+cím: Der Kreislauf des Lob-Abwehrens
+leírás: Ein aufrechterhaltender Kreislauf: Du wehrst Lob ab, das Umfeld lobt weniger, du fühlst dich weniger sichtbar und ziehst dich deshalb noch mehr in den Hintergrund zurück.
+ikon: kor
+lépés: Du wehrst Lob ab | du nimmst es nicht an
+lépés: Weniger Lob | das Umfeld sagt weniger
+lépés: Weniger sichtbar | du fühlst dich weniger gesehen
+lépés: Du ziehst dich zurück | noch mehr in den Hintergrund
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Einen Fehler zuzugeben, sich zu entschuldigen und um Hilfe zu bitten ist die Grundlage der Nähe; die belastende, ständige Selbstkritik erschöpft dagegen auch den anderen.

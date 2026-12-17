@@ -82,6 +82,17 @@ A függőség és a bizalom megkülönböztetése is segít. Aki megbízik egy s
 
 [modell] A függőség sémája sokszor nem a döntés pillanatában, hanem előtte és utána működik. Az alábbi öt szakasz szemléltető felosztás, nem kutatásból származó modell. Érdemes a döntést kisebb szakaszokra bontani, hogy lásd, melyik szakaszban adod át a kormányt.
 
+~~~ábra flow
+cím: A döntés öt szakasza
+leírás: Szemléltető felosztás, nem kutatásból származó modell: azt segít látni, melyik szakaszban adod át a kormányt.
+ikon: kompasz
+lépés: Kérdés | „azt kell eldöntenem, hogy…”
+lépés: Információ | előre megszabod, hány forrást nézel meg
+lépés: Mérlegelés | a saját szempontjaid, nem másokéi
+lépés: Kimondás | hangosan vagy leírva, mielőtt megmutatod
+lépés: Következmények | tanulságos döntés, nem „rossz” döntés
+~~~
+
 **Az első szakasz a kérdés megfogalmazása.** Sokszor már itt elakad a folyamat: nem tudod, mit akarsz eldönteni, és ezért mindenkitől mást kérdezel. Ha leírod egy mondatban, hogy „azt kell eldöntenem, hogy…”, a kérdés kisebbé és kezelhetőbbé válik.
 
 **A második szakasz az információgyűjtés.** Itt a séma gyakran túlzásba visz: egyre több forrást nézel meg, mert az elegendő információ érzete nem jön el. Segít, ha előre megszabod, hány forrást nézel meg, és mikor állsz meg.

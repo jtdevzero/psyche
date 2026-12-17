@@ -101,6 +101,16 @@ The maintaining cycle: a hard feeling, analysis, partial understanding, a new qu
 
 There is no cut-off here either: no published cut-off was taken over. What follows is only an orientation, not a judgement.
 
+~~~ábra bands
+cím: Rough bands of the reflection score
+leírás: A home-made, orienting grouping, not a published cut-off: on the 5–20 total, roughly up to 9 is a lower score, up to 14 a middle one, above that a higher one.
+min: 5
+max: 20
+sáv: 9 | Lower | up to 9
+sáv: 14 | Middle | up to 14
+sáv: 20 | Higher | above 14
+~~~
+
 **Smaller score (around 5–9).** You rarely turn inward deliberately when in a bad mood. This can be a coping style (you rather act, or get distracted), but it can also be that your feelings less often come into the centre of your attention.
 
 **Middle score (around 10–14).** You sometimes give time to thinking things over. It is worth seeing what follows: a step, relief or another round.

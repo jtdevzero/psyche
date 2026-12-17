@@ -27,6 +27,16 @@ Unsere Übersetzung ist nicht validiert, und für die Summe der neun Items gibt 
 
 Im Erwachsenenalter ist Hyperaktivität selten Herumrennen. Häufiger ist ein innerer Motor: Die Gedanken rasen, es fällt schwer, still zu sitzen, selbst Ausruhen fühlt sich wie eine Aufgabe an. Impulsivität ist eine schnelle Reaktion: Du unterbrichst, sagst, was dir einfällt, und kannst nicht abwarten, bis du an der Reihe bist.
 
+~~~ábra wheel
+cím: Die Gesichter der Unruhe im Erwachsenenalter
+leírás: Eine Veranschaulichung, keine gemessene Einteilung: Laut Kapitel ist Hyperaktivität im Erwachsenenalter eher innerlich, Impulsivität eine schnelle Reaktion.
+szelet: Innerer Motor | die Gedanken rasen
+szelet: Ausruhen | selbst Ruhe fühlt sich wie eine Aufgabe an
+szelet: Stillsitzen | es fällt schwer, ruhig zu bleiben
+szelet: Unterbrechen | du sagst, was dir einfällt
+szelet: Warten | du hältst das Warten nicht aus
+~~~
+
 [modell] Barkleys Theorie beschreibt die Schwierigkeit als Verhaltenshemmung: Das Hinauszögern der primären Reaktion und die motorische Kontrolle sind schwächer (Barkley, 1997). Das Alltagsbild davon sind Unterbrechen und Ungeduld.
 
 [kutatás] Laut einer Metaanalyse, die 37 Vergleiche zusammenfasst, wählten Teilnehmende mit ADHS häufiger die kleine, sofortige Belohnung statt der größeren, verzögerten als Kontrollpersonen (Marx et al., 2021). Die Autoren erklärten das mit einer erhöhten Abneigung gegen Verzögerung.

@@ -94,6 +94,15 @@ A hit leginkább akkor lép működésbe, amikor a feszültség hirtelen jön va
 
 [modell] A fenntartó kör ilyen: feszültség keletkezik, a jóslat azt mondja, hogy marad, ezért nem próbálsz tenni semmit vagy csak a rágódást választod, a hangulat nem javul vagy tovább romlik, és ez „igazolja” a jóslatot. A hit nem a tapasztalatot követi, hanem szűri azt.
 
+~~~ábra cycle
+cím: A jóslat köre
+leírás: Egy lehetséges kör, nem szabály: a jóslat szűri a tapasztalatot, ezért a hangulat nem javuló szakasza „igazolja” a hitet.
+lépés: Feszültség | keletkezik
+lépés: Jóslat | „ez marad”
+lépés: Nincs lépés | nem próbálsz tenni, vagy csak rágódsz
+lépés: Nem javul a hangulat | ez „igazolja” a jóslatot
+~~~
+
 [kutatás] Nolen-Hoeksema és munkatársai 2008-as áttekintése szerint a rumináció ront a depresszión, erősíti a negatív gondolkodást, gyengíti a problémamegoldást és a tevékenységet, és rontja a társas támogatást. Következetesebben jósolta a depresszió kialakulását, mint az időtartamát. A szerzők leírják, hogy a rumináció más problémákkal (szorongás, evés- és ivási epizódok, önsértés) is összefüggésben áll, és hogy kísérletekben a kellemes elterelés enyhítette a lehangoltságot.
 
 [magyarázat] A rágódás tehát tipikusan nem „dolgozik” a problémán, hanem fenntartja a hangulatot. Az elterelés kísérletekben hasznos lehetett, de ezt nem érdemes szabállyá emelni: a megfelelő stratégia mindig függ a helyzettől.

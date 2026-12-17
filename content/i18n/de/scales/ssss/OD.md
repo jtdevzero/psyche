@@ -66,6 +66,15 @@ Die letzten beiden Sätze der Aufzählung formulieren zwei gegensätzliche Prinz
 
 In der einen Richtung schließt sich der Kreis so: Deine Offenheit bewährt sich, du wirst noch selbstsicherer, und es kann vorkommen, dass du das Tempo des anderen weniger wahrnimmst. In der anderen: Zurückhaltung schützt, aber es gibt weniger Erprobung und Rückmeldung, sodass das Bild sich verfestigt.
 
+~~~ábra cycle
+cím: Der Kreislauf der Zurückhaltung
+leírás: Eine Richtung des Kreislaufs: Zurückhaltung schützt, doch es gibt weniger Versuche und weniger Rückmeldung, so verfestigt sich das Bild. Ein möglicher Verlauf, keine Regel.
+lépés: Zurückhaltung | sie schützt
+lépés: Weniger Versuche | wenig neue Erfahrung
+lépés: Weniger Rückmeldung | nichts, was das Bild verändern würde
+lépés: Verfestigtes Bild | das Selbstbild bleibt gleich
+~~~
+
 Wenn ihr unterschiedlich offen seid, ist der Unterschied an sich kein Problem. Der Beziehung hilft es, darüber zu sprechen und dass beide wissen, dass Neinsagen und Jasagen erlaubt sind.
 
 ## Lebensbereiche

@@ -27,6 +27,15 @@ Der Wert ist nicht dasselbe wie der klinische Begriff des Perfektionismus, und e
 
 Das wichtigste Merkmal des Schemas ist, dass der Maßstab nie endgültig erfüllt werden kann. Wenn du ein Ziel erreichst, rutscht die Messlatte höher, und statt Erleichterung taucht die nächste Anforderung auf. So ist Erfolg kein Ruhepunkt, sondern ein neuer Ausgangspunkt.
 
+~~~ábra flow
+cím: Die gleitende Messlatte
+leírás: Das Kennzeichen des Schemas ist, dass die Messlatte nie endgültig erfüllt werden kann: Nach einem erreichten Ziel rückt sie nach oben, und statt Erleichterung erscheint eine neue Forderung.
+ikon: lanc
+lépés: Ziel erreicht | die Arbeit gelingt
+lépés: Die Messlatte rückt nach oben | Erfolg ist kein Ruhepunkt
+lépés: Neue Forderung | statt Erleichterung
+~~~
+
 [példa] Jemand arbeitet monatelang an einer Präsentation, die am Ende gut gelingt. Die Rückmeldungen sind freundlich, aber er sieht nur einen übersehenen Formatierungsfehler auf der dritten Folie. Auf dem Heimweg denkt er nicht daran, dass er gut war, sondern: „Das darf mir beim nächsten Mal nicht passieren.“
 
 [kutatás] Eine Metaanalyse von 2024 fasste 30 Studien (37 Stichproben, insgesamt 15.072 Teilnehmende) zur perfektionistischen Selbstdarstellung zusammen, also zu dem Wunsch, perfekt zu wirken. Nach Ansicht der Autoren überschreitet sie diagnostische Grenzen: Der stärkste Zusammenhang bestand mit sozialer Angst, Depression und verletzlichem Narzissmus, ein geringerer mit grandiosem Narzissmus und Anorexia nervosa. Sie unterschieden zwischen perfekt wirken, dem Vermeiden des Anscheins von Unvollkommenheit und dem Verschweigen von Unvollkommenheiten. Die Zusammenhänge beweisen nicht die Richtung der Ursachen.
@@ -134,6 +143,16 @@ Am häufigsten tritt es in Bewertungssituationen auf: Prüfung, Übergabe bei de
 **Überkompensation.** Du projizierst den Maßstab auf andere: Du bist kritisch gegenüber deiner Familie und deinen Kolleginnen und Kollegen und willst alles kontrollieren. Dein Umfeld wird davon müde und defensiv.
 
 Der aufrechterhaltende Kreislauf: Der Antrieb bringt vorübergehend ein gutes Ergebnis, und das Ergebnis bestätigt, dass der Maßstab „funktioniert“. Der Preis sind Erschöpfung, vernachlässigte Beziehungen und weniger Freude, und das Schema antwortet darauf mit noch mehr Antrieb.
+
+~~~ábra cycle
+cím: Der Kreislauf des Antreibens
+leírás: Ein möglicher Kreislauf: Das Antreiben bringt ein gutes Ergebnis, das Ergebnis bestätigt die Messlatte, der Preis sind Erschöpfung und weniger Freude, und das Schema antwortet mit noch mehr Antrieb.
+ikon: lanc
+lépés: Antreiben | die Messlatte erreichen
+lépés: Gutes Ergebnis | die Messlatte „funktioniert“
+lépés: Erschöpfung | weniger Freude, vernachlässigte Beziehungen
+lépés: Noch mehr Antrieb | die Antwort des Schemas
+~~~
 
 [kutatás] Eine Metaanalyse von 2024 (83 Artikel, 32.304 erwachsene Teilnehmende) fand, dass perfektionistische Sorgen einen mäßigen negativen Zusammenhang mit dem Selbstwert zeigten (r = –0,42), das Streben dagegen einen vernachlässigbar kleinen positiven (r = 0,06). Das deutet darauf hin, dass Streben an sich nicht mit geringerem Selbstwert einherging; das Problem liegt eher dort, wo dein Selbstwert davon abhängt, das Ziel zu erreichen, und jeder Fehler als Bedrohung gilt.
 

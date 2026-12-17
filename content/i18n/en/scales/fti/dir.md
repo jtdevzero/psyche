@@ -73,6 +73,16 @@ The first two signal clarity; the last two may also contain a message to the oth
 
 [modell] The loop: factual speech brings quick results, so it gets reinforced; meanwhile the other person withdraws or gets defensive, and the next time you see this as an "emotional burden," which brings an even more factual tone. The relationship drifts apart, the task goes well.
 
+~~~ábra cycle
+cím: The cycle of factual speech
+leírás: One possible cycle, a theoretical model: factual speech brings quick results, the other withdraws, and you see this as an "emotional burden". The relationship drifts apart while the task moves on.
+ikon: lanc
+lépés: Factual speech | quick results
+lépés: Withdrawal | the other becomes defensive
+lépés: "Emotional burden" | how you see the other's reaction
+lépés: Even more factual tone | the relationship grows distant
+~~~
+
 ## Areas of life
 
 **Partnership.** You can be an honest and direct partner, but the other person may need you to listen before the solution.

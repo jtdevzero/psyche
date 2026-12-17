@@ -36,6 +36,16 @@ Ez nem szorongás- vagy hangulatmérő, nem diagnosztikai eszköz. Alacsony átl
 
 A mintázat egyszerű: a test jelez (szorít, gyorsul), te észreveszed, és olyan lépést teszel, amely a testtel dolgozik (lassabb kilégzés, lazítás, a talp érzékelése), majd a változást ellenőrzöd. Ha jól megy, a gondolat is lecsendesedhet.
 
+~~~ábra flow
+cím: A testtel való szabályozás lépései
+leírás: Egy lehetséges lefutás, gondolati keret, nem ígéret; hogy nálad mi működik, a kipróbálás mutatja meg.
+ikon: hullam
+lépés: A test jelez | szorít, gyorsul
+lépés: Észreveszed | tudatossá válik a jel
+lépés: Testtel dolgozó lépés | lassabb kilégzés, lazítás, a talp érzékelése
+lépés: Ellenőrzöd a változást | a gondolat is lecsendesedhet
+~~~
+
 [kutatás] Price és Hooven (2018) áttekintése szerint az érzelemszabályozás összefügg a belső testi jelzések érzékelésével, és a testi tudatosság képességeinek tanítása a szabályozást javíthatja. Az általuk ismertetett terápiás modell (MABT) a jelzések azonosítására, elérésére és értékelésére épül.
 
 [magyarázat] Ez gondolati keret, nem ígéret: hogy a te módszered működik-e, azt csak a kipróbálás mutatja meg.

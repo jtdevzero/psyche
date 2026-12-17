@@ -40,6 +40,18 @@ Az elszigeteltség érzése gyakran akkor lép be, amikor a lélek lejjebb eresz
 
 A kör lépései így követik egymást. Kiváltó esemény: kudarc, elutasítás vagy lehangoltság. Gondolat: „a többiek jobban vannak, ezt nekem kell cipelnem". Érzés: szégyen, fáradt keserűség, magány. Test: nehéz a mellkas, összeszorul a torok, lelassulnak a mozdulatok. Viselkedés: kevesebbet írsz, nem veszel részt, a kérdésre azt feleled, hogy „jól vagyok". Következmény: senki nem tudja meg, hogy nehéz, így nem is érkezik válasz, és a kimaradás megerősíti a kiinduló feltevést.
 
+~~~ábra flow
+cím: Az elszigeteltség köre
+leírás: Egy lehetséges lefutás, nem szabály: a kudarc után a hallgatás elmarad a válasz, és megerősíti a kiinduló feltevést.
+ikon: lanc
+lépés: Kiváltó | kudarc, elutasítás, lehangoltság
+lépés: Gondolat | „a többiek jobban vannak”
+lépés: Érzés | szégyen, fáradt keserűség, magány
+lépés: Test | nehéz mellkas, összeszoruló torok
+lépés: Viselkedés | kevesebb írás, „jól vagyok”
+lépés: Következmény | nem érkezik válasz, a feltevés megerősödik
+~~~
+
 [kutatás] Hawkley és Cacioppo 2010-es áttekintése szerint a magányérzés fokozza a társas fenyegetésre való éberséget és a sebezhetőség érzését, miközben növeli a kapcsolódás vágyát is. A társas fenyegetésre való, sokszor nem tudatos éberség megváltoztatja a lélektani folyamatokat, rontja az alvás minőségét, és hosszú távon növeli a megbetegedés kockázatát. A szerzők szerint a magány nem egyszerűen az egyedüllét. Cacioppo és Hawkley 2009-es összefoglalója hasonló mintát ír le: fokozott érzékenység a társas fenyegetésre és megerősítő torzítás, amely önvédő, de paradox módon önsorsrontó.
 
 [magyarázat] Ezek az eredmények a magányról általában szólnak, nem erről a két tételről. A mechanizmus mégis ismerős: ha a figyelem a fenyegetésre hangolódik, a „mindenki boldogabb" kép könnyen igazolódik, a kapcsolódás kockázatosabbnak tűnik, és egy lépéssel kevesebb történik felé.

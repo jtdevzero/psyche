@@ -25,6 +25,14 @@ Daraus geht nicht hervor, was dein Gegenüber von alldem erlebt, wie viel eure S
 
 [példa] Auf den Satz mit dem weißen Drosselvogel sind drei Antworten möglich. Zuwendung: „Wirklich? Wo hast du ihn gesehen?“ Abwendung: „Aha“, während du weiter scrollst. Gegen-Wendung: „Kommst du jetzt ernsthaft damit?“ Eine Ansprache kann mehr sein als ein Satz: ein Seufzer, ein gezeigtes Bild, ein Blick zählt auch. Zuwendung ist kein langes Gespräch: Ein Blickkontakt und ein „erzähl“ genügen.
 
+~~~ábra wheel
+cím: Drei Antworten auf eine Ansprache
+leírás: Nach Gottmans Modell kann man sich einer alltäglichen Ansprache zuwenden, abwenden oder gegen sie wenden. Das Beispiel des Kapitels: der Satz über die Amsel.
+szelet: Zuwenden | „Wirklich? Wo hast du sie gesehen?“
+szelet: Abwenden | „Aha“, und du scrollst weiter
+szelet: Gegenwenden | „Damit nervst du mich jetzt wirklich?“
+~~~
+
 [kutatás] Driver und Gottman beobachteten 49 frisch verheiratete Paare während zehn Minuten beim Abendessen und dann in einem fünfzehnminütigen Konfliktgespräch. Das Konfliktgespräch wurde mit dem Specific Affect Coding System kodiert, für die Abendessenszeit wurde ein neues Beobachtungssystem entwickelt. Sie fanden, dass dort, wo es in den alltäglichen Minuten mehr Verspieltheit und Begeisterung gab, auch im Streit mehr Humor und Zuneigung vorkamen; das Pfadmodell war stärker, wenn die Richtung vom Alltag zum Streit zeigte. Es handelt sich um beobachtende Arbeit, und die Autoren halten die ursächliche Richtung selbst nicht für bewiesen.
 
 [magyarázat] Das heißt: Die Freundlichkeit, die du im Streit nutzen kannst, entsteht nicht im Moment des Streits, sondern baut sich in den vorangegangenen Alltagstagen auf. Der Befund ist eine Korrelation, kein Rezept, und er gilt für frisch Verheiratete.

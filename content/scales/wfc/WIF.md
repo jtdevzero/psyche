@@ -36,6 +36,14 @@ A skála az ütközést mérő számot ad, a munka vagy a család értékéről 
 
 [magyarázat] A munka felől érkező konfliktus lehet időbeli ütközés, hazahozott feszültség vagy az otthoni tervek átszervezése; az öt tétel ezek közül többet is érint, ezért két ember azonos átlaga mögött eltérő helyzet állhat: az egyiknél a hosszú műszak, a másiknál a hazavitt gond. Ez a felosztás szemléltető, nem mért alskála.
 
+~~~ábra wheel
+cím: A munka felőli konfliktus három arca
+leírás: Szemléltető felosztás, nem mért alskála: időbeli ütközés, hazahozott feszültség és az otthoni tervek átszervezése.
+szelet: Időbeli ütközés | a munka kiszorítja az otthoni időt
+szelet: Hazahozott feszültség | a fejedben még a munka van
+szelet: Átszervezés | a családi terveket át kell rakni
+~~~
+
 [kérdés] Melyik a te esetedben a jellemzőbb: az, hogy nincs elég időd otthonra, vagy az, hogy a fejedben még a munka van?
 
 ## Honnan alakulhat ki {d}

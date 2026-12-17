@@ -25,6 +25,16 @@ Es geht daraus nicht hervor, ob das Mauern aus deiner eigenen Überlastung, aus 
 
 [modell] Im Gottmanschen Modell ist das Mauern der vierte der „vier apokalyptischen Reiter“: Der Zuhörer wendet sich im Streit ab, reagiert nicht, zieht sich zurück. Nach dem Modell steht dahinter oft die physiologische Überlastung, also die Überflutung: Der Körper gerät in einen Stresszustand, und das Denken verengt sich. Das Wort ist in diesem Rahmen ein Modellbegriff; dass es bei jedem Mauern so ist, ist nicht bewiesen.
 
+~~~ábra flow
+cím: Von der Überflutung zur Mauer
+leírás: Theoretisches Modell, kein gemessener Wert: Überflutung verengt das Denken, daraus kann der Rückzug folgen, den die andere Person als Zurückweisung erleben kann.
+ikon: ajto
+lépés: Überflutung | der Körper gerät in einen Stresszustand
+lépés: Verengung | das Denken wird enger
+lépés: Mauern | sich abwenden, zurückziehen
+lépés: Für die andere Person | kann sich wie Ablehnung anfühlen
+~~~
+
 [kutatás] Levenson und Gottman maßen 1983 bei 30 Ehepaaren Herzschlag, Hautwiderstand und andere körperliche Zeichen, während sie ein alltägliches und ein konfliktreiches Gespräch führten. Nach Angaben der Autoren erklärte das Maß der körperlichen „Kopplung“ allein 60 Prozent der Varianz der ehelichen Zufriedenheit. In ihrer Längsschnittuntersuchung von 1985 sagte die körperliche Aktivität von 19 Paaren voraus, wie stark ihre Zufriedenheit in drei Jahren sinkt: Je größer die allgemeine körperliche Erregung 1980 war, desto stärker sank die eheliche Zufriedenheit.
 
 [kutatás] Gottman und Levenson begleiteten 1992 73 Ehepaare, und die unregulierten Paare zeigten häufiger Sturheit und Rückzug aus dem Gespräch, und später war auch das Scheidungsrisiko größer. In Gottmans Untersuchung von 1993 war ein Typ der instabilen Paare der „hostile/detached“, und unter den stabilen erschien die Gruppe der „avoider“.

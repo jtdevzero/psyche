@@ -27,6 +27,17 @@ Es ist kein diagnostisches Instrument und misst weder Alexithymie noch eine Stim
 
 Der Vorgang besteht aus vier Schritten: Ein Ereignis löst eine körperliche Veränderung aus, die Veränderung gelangt in dein Bewusstsein, du findest eine Verbindung zum Ereignis, und daraus wird ein emotionaler Name (zum Beispiel „ich bin nervös“). Die Skala berührt alle vier Schritte, aber vor allem den dritten: ob du das, was in deinem Körper geschieht, mit dem verbindest, was in deinem Leben geschieht.
 
+~~~ábra flow
+cím: Vom Körpersignal zum Gefühlsnamen
+leírás: Die vier Schritte aus dem Kapitel: ein Ereignis, eine körperliche Veränderung, Bewusstwerden, dann die Verbindung zum Ereignis und ein Gefühlsname. Die Skala fragt vor allem nach dieser Verbindung.
+ikon: hullam
+lépés: Ereignis | etwas geschieht
+lépés: Körperliche Veränderung | der Körper reagiert
+lépés: Bewusstwerden | du bemerkst die Veränderung
+lépés: Verbindung | du verknüpfst sie mit dem Ereignis
+lépés: Gefühlsname | zum Beispiel „ich bin nervös“
+~~~
+
 [kutatás] In der ersten Studie von Dunn und Kollegen (2010) war der Zusammenhang zwischen der Pulsveränderung und der Erregungsbewertung emotionaler Bilder umso stärker, je genauer die Teilnehmenden ihren Herzschlag verfolgten. Der Zusammenhang zeigte sich für die Erregung, nicht für die Angenehmheit.
 
 [magyarázat] Nach dem Laborergebnis kann die Wahrnehmung innerer Signale das Gefühl lauter machen. Über deinen Alltag und über die Selbstbeschreibung im Fragebogen folgt daraus noch nichts.

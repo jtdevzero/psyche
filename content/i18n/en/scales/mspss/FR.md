@@ -50,6 +50,16 @@ The need is belonging and being understood, that is, being surrounded by people 
 
 After a success or a failure, on a birthday, after a longer break, or when someone needs help. Maintaining cycle: you write less often, your friends know less about you, the relationships become more superficial, and you take this as confirmation that there is nobody to count on.
 
+~~~ábra cycle
+cím: The circle of drifting friendships
+leírás: One possible loop, not a rule. You write less often, your friends know less about you, the connections become shallower, and you take this as confirmation that there is no one to count on.
+ikon: kor
+lépés: You write less | less contact
+lépés: They know less | friends do not know what is going on with you
+lépés: Shallower connection | drifting apart
+lépés: "No one to count on" | it feels like confirmation
+~~~
+
 ## Areas of life
 
 **Partnership.** Friends can give separate support alongside the relationship, especially in conflict: there are things that are easier to tell a friend than a partner.

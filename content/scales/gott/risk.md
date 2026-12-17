@@ -32,6 +32,16 @@ Nem mér bántalmazást. Ha a kapcsolatban fenyegetés, megfélemlítés, kontro
 
 [modell] A négy lovas egymásra épülő lépcsőként is működhet, a kérdőív felsorolási sorrendjét követve: egy panasz kritikává válik („mindig elfelejted”), a kritika megvetésbe fordulhat („milyen szánalmas vagy”), a megvetés védekezést hív elő („te se vagy különb”), a végén pedig valaki kivonul. Ez szemléltető sorrend: nem kötelező, és nem mindenhol így zajlik, de sok kapcsolatban felismerhető.
 
+~~~ábra flow
+cím: A négy lovas lépcsője
+leírás: Szemléltető sorrend a kérdőív felsorolása szerint, nem kötelező és nem mindenhol így zajlik: a panasz kritikává, a kritika megvetéssé, a megvetés védekezéssé válik, a végén valaki kivonul.
+lépés: Panasz | „mindig elfelejted”
+lépés: Kritika | a személy jellemét minősíti
+lépés: Megvetés | gúny, fölényes hang
+lépés: Védekezés | ellenpanasz, magyarázkodás
+lépés: Falazás | elhallgatás, kivonulás
+~~~
+
 Az alábbi párok azt mutatják, hogyan látszik ugyanaz a minta kívülről és hogyan érződhet belülről. Ezek lehetséges olvasatok.
 
 - *Kritika.* Kívülről: „te mindig…”, a személy jellemét minősíti. Belülről: gyakran az érződik, hogy a kérés elveszett, és már csak a csalódás maradt.

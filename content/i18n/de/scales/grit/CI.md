@@ -25,6 +25,16 @@ Die Skala zeigt nicht, warum du wechselst, und auch nicht, ob der Wechsel eine g
 
 [modell] Der Kreislauf sieht ungefähr so aus. Eine neue Möglichkeit taucht auf und wirkt anziehend. Die Aufregung ist stark, die Grundaufgabe dagegen wirkt plötzlich langweilig. In so einem Moment drängt sich Anspannung oder Schuldgefühl auf, die die neue Richtung sofort lindert. Kurzfristig ist der Wechsel eine Erleichterung, längerfristig häufen sich Ergebnis, Übung und Können nicht an.
 
+~~~ábra cycle
+cím: Der Kreislauf des Wechselns
+leírás: Ein möglicher Kreislauf, keine Regel. Kurzfristig ist der Wechsel eine Erleichterung; langfristig sammeln sich Ergebnis, Übung und Können nicht an.
+ikon: kompasz
+lépés: Neue Möglichkeit | sie wirkt anziehend
+lépés: Langweilige Kernaufgabe | Anspannung oder Schuldgefühl drängt sich auf
+lépés: Wechsel | die neue Richtung entlastet sofort
+lépés: Nichts sammelt sich an | Ergebnis und Übung bleiben aus
+~~~
+
 [magyarázat] Einer möglichen Deutung zufolge ist Konsistenz hier keine Willenskraft, sondern die Frage, wie wichtig das Ziel auch dann bleibt, wenn die anfängliche Neuheit verflogen ist. Das ist unsere eigene Lesart, nicht Duckworths Definition. Wenn die Wichtigkeit fraglich ist, gewinnt die neue Idee leichter.
 
 [magyarázat] Im letzten Abschnitt eines Plans, der seit Monaten läuft, lässt die Aufregung bei den meisten Menschen auf natürliche Weise nach. Die Frage ist, wie du darauf reagierst: Du wartest ab, du gestaltest es um, oder du schließt es ab und wählst im Wissen darum etwas Neues.

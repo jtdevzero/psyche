@@ -89,6 +89,16 @@ Die Gewissenhaftigkeit tritt in Kraft, wenn eine Frist, eine Verantwortung, eine
 
 **Niedrige Gewissenhaftigkeit.** Aufschieben bringt kurzfristig Erleichterung, was das Aufschieben verstärkt. Am Ende kann der Endspurt gelingen, aber Stress und Schuldgefühle wachsen. Auch das Umfeld kann ermüden, wenn gemeinsame Fristen von dir abhängen.
 
+~~~ábra cycle
+cím: Der Kreislauf des Aufschiebens
+leírás: Ein möglicher Kreislauf bei niedriger Gewissenhaftigkeit: Aufschieben bringt Erleichterung und verstärkt damit das Aufschieben; der Endspurt kann gelingen, doch Stress und Schuldgefühl wachsen. Bei dir kann es anders verlaufen.
+ikon: kor
+lépés: Aufschieben | die Aufgabe rückt nach hinten
+lépés: Erleichterung | kurzfristig leichter
+lépés: Endspurt | am Ende kann es klappen
+lépés: Schuldgefühl | Stress und Schuldgefühl wachsen
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Der geordnete und der spontane Partner organisieren anders: Der eine plant, der andere lebt flexibel. Reibung ist häufig, lässt sich aber besprechen: Wer übernimmt was, und was ist nicht verhandelbar.

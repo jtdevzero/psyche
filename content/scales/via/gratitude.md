@@ -109,6 +109,16 @@ A fenntartó kör kétféle lehet. Az építő változatban a kimondott köszön
 
 Három válasz összege adja a számot, ezért 3 és 15 között mozog; a sávhatárokat az app húzta meg.
 
+~~~ábra bands
+cím: A hála három sávja
+leírás: Az app saját beosztása, nem szakirodalmi norma: három válasz összege 3 és 15 közé esik; 3–6 ritkán megélt, 7–10 időnként megjelenő, 11–15 gyakori és tudatos hála.
+min: 3
+max: 15
+sáv: 7 | Ritkán megélt | 3–6
+sáv: 11 | Időnként megjelenő | 7–10
+sáv: 15 | Gyakori, tudatos | 11–15
+~~~
+
 **3–6.** Az utóbbi időszakban kevésbé jelent meg nálad a hála mint gyakori élmény vagy szokás. Ez lehet az aktuális terhelés, fáradtság, vagy egyszerűen más erősségeid vannak előtérben.
 
 **7–10.** A hála időnként megjelenik, de nem meghatározó. Ebben a sávban könnyen alakítható a szokás.

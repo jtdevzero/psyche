@@ -85,6 +85,17 @@ Tipikus helyzetek: étterem vagy büfé, ünnepi asztal, filmnézés, egyedül m
 
 [modell] A fenntartó kör: ingerek, késztetés, evés, bűntudat vagy ígéret („holnaptól”), új feszültség, újabb inger. A bűntudat nem fékez, inkább visszahajt a körbe.
 
+~~~ábra cycle
+cím: A kontrollvesztés köre
+leírás: Egy lehetséges lefutás, elméleti modell, nem szabály; a bűntudat nem fékez, inkább visszahajt a körbe.
+lépés: Ingerek | illat, reklám, társaság
+lépés: Késztetés | az étvágy felébred
+lépés: Evés | az inger erősebb a szándéknál
+lépés: Bűntudat vagy ígéret | „holnaptól”
+lépés: Új feszültség | újabb inger jön
+kiemelés: 3
+~~~
+
 [kutatás] Borm és mtsai (2025) összesítése szerint az evési rohamokat következetesen rossz hangulat előzte meg, a roham utáni hangulat javulása viszont nem volt egyértelmű.
 
 [magyarázat] A roham-vizsgálatok erősebb eseteket néznek, mint amit a kérdőív három fokozata mér. Mégis hasznos kérdés: mi volt az a hangulat, amelyből az evés indult?

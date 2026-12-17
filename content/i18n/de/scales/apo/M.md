@@ -29,6 +29,15 @@ Was die Zahl festhält, ist dein Geschmack gegenüber einer erhaltenen Entschuld
 
 [magyarázat] Der Ablauf sieht oft so aus: Etwas wird beschädigt (Vertrauen, ein Gegenstand, Zeit, Geld, eine Gelegenheit). Du spürst Ärger, Erschöpfung oder Ungerechtigkeit und beobachtest, was der andere tut. Wenn er etwas tut, lässt es vielleicht nach; wenn er nur redet, bleibt die Spannung womöglich bestehen. Von außen kann das eine Frage sein („und was wirst du tun?“) oder Schweigen. Dann wirkt eine bloß mündliche Entschuldigung leicht leer.
 
+~~~ábra flow
+cím: Worauf man in der Sprache der Wiedergutmachung achtet
+leírás: Ein möglicher Verlauf, keine Regel. Nach einer Verletzung beobachtest du, was der andere tut; tut er etwas, lässt es vielleicht nach, redet er nur, kann die Spannung bleiben.
+lépés: Etwas wird beschädigt | Vertrauen, Gegenstand, Zeit, Geld
+lépés: Ärger, Erschöpfung | Gefühl von Ungerechtigkeit
+lépés: Du beobachtest den anderen | was er tut, nicht nur was er sagt
+lépés: Ergebnis | eine Tat: Entlastung; nur Worte: die Spannung bleibt
+~~~
+
 [kutatás] Komiya und Kolleginnen und Kollegen fanden in ihrer Studie, dass Entschädigung die Vergebung bei ersetzbaren Verlusten förderte, bei nicht ersetzbaren (zum Beispiel einem erlebten Ereignis oder einem Gegenstand mit besonderer Bindung) dagegen nicht. Der Erklärung nach hing die Wirkung davon ab, ob das Opfer den Verlust als ausreichend ausgeglichen empfand. Dem Titel der Arbeit von Witvliet und Kolleginnen und Kollegen zufolge untersuchten sie die körperlichen (psychophysiologischen) Wirkungen von Entschuldigung und Wiedergutmachung bei der Vergebung; den Volltext der Arbeit haben wir nicht durchgesehen, deshalb berichten wir ihre Ergebnisse nicht.
 
 [kutatás] Die Metaanalyse von Fehr und Kolleginnen und Kollegen fasste die Daten von 26.006 Teilnehmenden aus 175 Studien zu den Zusammenhängen der Vergebung zusammen. Zwischen Entschuldigung und Vergebung fanden sie einen mittelstarken Zusammenhang (r = 0,42): Wer eine Entschuldigung erhielt, vergab im Durchschnitt eher. Das heißt nicht, dass die Entschuldigung die Vergebung verursacht, und es gilt nicht für Wiedergutmachung im Besonderen, sondern für Entschuldigungen allgemein. Unter den ausgewerteten Studien gab es solche, in denen auf eine beschriebene Situation oder eine Erinnerung geantwortet wurde; die Zahl sagt also wenig über deine eigene Lage.

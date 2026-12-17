@@ -29,6 +29,16 @@ For someone who speaks this language, closure is ritual-like: on one side a spok
 
 The cycle: hurt, distance, apology, question and answer. If the question is left out, it can happen that the hurt person does not know how to step out of the offense, and the other does not know there is still resentment. If the question is asked, it comes to light faster whether there are items left open ("I don't know yet," "yes, but...").
 
+~~~ábra flow
+cím: The path of the apology and the question
+leírás: Theoretical model. After the hurt, distance arises; after the apology, the question and the answer decide whether anything remains open. If the question is left out, resentment may stay hidden.
+lépés: Hurt | the relationship is left hanging
+lépés: Distance | being offended, resentment
+lépés: Apology | the other person says it
+lépés: Question | "will you forgive me?"
+lépés: Answer | even "I don't know yet"
+~~~
+
 [kutatás] According to Fehr and colleagues' meta-analysis (175 studies, 26,006 people), there was a moderate association between apology and forgiveness (r = 0.42), and according to the authors situational factors, that is, what happened and how, explained more of the variance in forgiveness than the personal characteristics of the hurt person.
 
 [magyarázat] This does not say that an explicit request for forgiveness is separately better, but that the situation and the apology matter. No separate data about the role of the request can be read from this.

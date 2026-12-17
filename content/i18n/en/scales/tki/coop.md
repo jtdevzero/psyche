@@ -29,6 +29,19 @@ A worked example. Anna's mode averages: collaborating 4, accommodating 3, compet
 
 In the model, on one side stands the mode that pushes its own cause (competing) and the withdrawing one (avoiding), on the other the ones that also take the other person's interest into account (collaborating, accommodating). The collaborating mode ends up here in such a way that it doesn't give up your own interest either.
 
+~~~ábra matrix
+cím: Where the collaborating mode sits in the TKI model
+leírás: Theoretical model, not a measured value. The highlighted quadrant is the collaborating mode: it counts the other's interest without giving up your own.
+ikon: kompasz
+x: Cooperativeness (the other's interest)
+y: Assertiveness (your own interest)
+negyed: Competing | pushes its own cause
+negyed: Collaborating | both interests count
+negyed: Avoiding | withdraws
+negyed: Accommodating | counts the other's interest, not its own
+kiemelés: 2
+~~~
+
 In a disagreement, this axis decides whether you see the other person's interest as a burden or as a resource. If as a resource, you ask, you list the possibilities, and the argument becomes shared problem-solving. If as a burden, you either hold on hard or step back, because the other person's discomfort is harder to bear than your own.
 
 [kutatás] In the Slovenian primary care sample (173 nurses, 125 physicians), compromising and avoiding occurred most often, and accommodating, collaborating and competing less often (Delak and Širok, 2022).

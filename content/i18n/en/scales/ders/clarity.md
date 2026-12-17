@@ -33,6 +33,16 @@ It does not measure vocabulary, does not examine whether your label is correct, 
 
 The chain usually goes like this. The body gives a signal, attention looks at it, and gets stuck there: is this nervous, angry or scared? Since there is no precise enough word, the signal stays "bad", and "bad" goes into a single wide sack. A wide sack has no natural thing to do about it. So what is left is the most obvious option: distraction, rumination, or again "it'll pass".
 
+~~~ábra flow
+cím: The "bad" bag
+leírás: One possible chain, not a rule. The body signals, but without a precise word the signal stays "bad," and the most obvious response is distraction or rumination.
+lépés: The body signals | attention looks over
+lépés: It stalls | am I nervous, angry or scared?
+lépés: No precise word | the signal stays "bad"
+lépés: One broad bag | no natural thing to do
+lépés: The nearest response | distraction, rumination, "it'll pass"
+~~~
+
 [kutatás] Kashdan and colleagues followed 106 under-age social drinkers for three weeks with a handheld computer diary. Those who could accurately name their feelings even alongside intense negative emotions drank less alcohol than those who described them only as generally good or bad. Pond and colleagues found in three diary studies (628 people) that among angry people, aggression was lower in those who distinguished their feelings better.
 
 [kutatás] In the meta-analysis of Seah and Coifman, which combined 17 studies, finer differentiation of negative emotions was weakly negatively related to harmful behaviors (the examples include binge drinking, non-suicidal self-injury and treatment non-compliance; r = −0.15). This held in clinical and non-clinical samples alike, and it did not depend on the level of negative mood either.

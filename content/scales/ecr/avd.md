@@ -40,6 +40,18 @@ A skála nem méri, hogy valóban nyitott vagy zárt vagy-e a másik felé, csak
 
 A kör gyakran így fut. Egy jel (a másik érzelmes mondata, a közös jövőről szóló terv, egy sírás) → gondolat („Ez túl sok”, „Majd én megoldom egyedül”) → érzés (feszengés, ingerültség, tágasság utáni vágy) → testi jelzés (megfeszült váll, szorító mellkas, a mozgás vagy a kilépés késztetése) → viselkedés (témaváltás, munkába menekülés, humor, csendes eltűnés) → következmény (megkönnyebbülés, majd a másik csalódása vagy visszahúzódása, ami a távolságot állandósítja).
 
+~~~ábra cycle
+cím: A kötődési elkerülés köre
+leírás: Egy lehetséges lefutás, nem szabály: a jeltől a gondolaton, érzésen és testi jelzésen át a viselkedésig, majd a következményig, amely a távolságot állandósítja.
+ikon: kor
+lépés: Jel | a másik érzelmes mondata, közös jövőről szóló terv
+lépés: Gondolat | „Ez túl sok”, „majd egyedül megoldom”
+lépés: Érzés | feszengés, ingerültség, tágasság utáni vágy
+lépés: Testi jelzés | megfeszült váll, szorító mellkas
+lépés: Viselkedés | témaváltás, munkába menekülés, csendes eltűnés
+lépés: Következmény | megkönnyebbülés, majd a másik csalódása
+~~~
+
 [példa] Márton a barátnőjével két éve él együtt. Ha a lány elsírja magát, Márton lelkiismeret-furdalással, de azonnal vizet hoz neki, és megkérdezi, kér-e valamit. Két mondat után már a vacsoráról beszél. A lány nem azt hallja, hogy törődik vele, hanem azt, hogy elmenekül.
 
 [kutatás] Két intenzív idősoros vizsgálat (az egyik 203 fővel, harminc napig, a másik 388 fővel, egy évig) arra jutott, hogy a felnőtt kötődés ingadozása egy tartós háttérérték körül zajlik, ezt nevezték prototípus-modellnek. A személyiségjegyek hasonlóan állandóak voltak, de a kötődés tartósságát nem ők magyarázták (Fraley és mtsai, 2011).

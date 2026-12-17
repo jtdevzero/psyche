@@ -27,6 +27,14 @@ Relatedness does not come into being by itself just because you are among people
 
 [modell] Three components can be distinguished. The first is reciprocity: not only do you care, but you are cared for as well. The second is reliability: you can count on the other person not disappearing when things are hard. The third is showing yourself: you can be present as you are, and you do not have to play a role.
 
+~~~ábra wheel
+cím: The three components of relatedness
+leírás: Theoretical model, not a measured value: even if one is missing, relatedness satisfaction can still be high.
+szelet: Reciprocity | not only you care, you are cared for too
+szelet: Reliability | you can count on the other not to vanish when things are hard
+szelet: Self-disclosure | you can be present as you are
+~~~
+
 [magyarázat] If something is missing among these, the scale can still be high, for example if the warmth in one relationship is very strong but there is little in other areas. This is why you should read the lower items together.
 
 [kutatás] According to the 2024 meta-analysis by Slemp and colleagues, based on 881 samples and 443,556 people, interpersonal support and the satisfaction of basic needs are strongly and positively related, and well-being is also strongly linked to support. They also found that competence- and relatedness-supportive behaviors explained satisfaction beyond autonomy support, and that lateral support (received from peers) added to vertically received support.

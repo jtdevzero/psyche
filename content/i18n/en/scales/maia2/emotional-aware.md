@@ -27,6 +27,17 @@ It is not a diagnostic tool, and it does not measure alexithymia, mood disorder 
 
 The process has four steps: an event triggers a bodily change, the change reaches your awareness, you find a connection with the event, and from this an emotional name arises (for example "I'm nervous"). The scale touches all four steps, but mainly the third: whether you connect what is going on in your body with what is going on in your life.
 
+~~~ábra flow
+cím: From body signal to emotional name
+leírás: The four steps in the chapter: an event, a bodily change, awareness, then a link with the event and an emotional name. The scale mainly asks about finding that link.
+ikon: hullam
+lépés: Event | something happens
+lépés: Bodily change | the body responds
+lépés: Awareness | you notice the change
+lépés: Link | you connect it to the event
+lépés: Emotion name | for example "I am nervous"
+~~~
+
 [kutatás] In the first study by Dunn and colleagues (2010), the more accurately participants tracked their heartbeat, the stronger the link between their pulse change and their arousal rating of emotional pictures. The link appeared for arousal, not for pleasantness.
 
 [magyarázat] According to the laboratory result, sensing inner signals can make emotion louder. Nothing follows from this yet about your everyday life or the questionnaire self-description.

@@ -31,6 +31,16 @@ Das Rebell-Muster ist durch eine innere Stimme geprägt, die schon den Satz „d
 
 Ein möglicher Kreislauf: Jemand bittet oder schreibt vor, das Gefühl von Freiheit sinkt, das löst Widerstand aus, wegen des Widerstands bleibt die Aufgabe liegen, der Druck aus dem Umfeld wächst, was neuen Widerstand weckt. Der Kreislauf kann sich lösen, wenn statt der Erwartung eine Möglichkeit oder eine Wahl formuliert wird.
 
+~~~ábra cycle
+cím: Der Kreislauf des Widerstands
+leírás: Ein möglicher Kreislauf, keine Regel: Eine Erwartung mindert das Gefühl von Freiheit, Widerstand erzeugt Druck, und Druck erzeugt weiteren Widerstand.
+lépés: Erwartung | jemand bittet oder schreibt vor
+lépés: Weniger Freiheit | das Gefühl, gebunden zu sein
+lépés: Widerstand | „jetzt erst recht nicht“
+lépés: Liegengebliebene Aufgabe | das Erbetene geschieht nicht
+lépés: Wachsender Druck | die Umgebung wird drängender
+~~~
+
 [kutatás] Ein Überblick über psychologische Reaktanz geht von Brehms Theorie von 1966 aus und untersucht Reaktionen auf Situationen, die die Freiheit bedrohen; er merkt an, dass viele Fragen noch ungeklärt sind (Steindl et al., 2015).
 
 [kutatás] In zwei Studierendenexperimenten (N = 88 und 51) löste eine verbietende Regel Reaktanz aus, und in der freien Essensphase aßen diese Personen mehr als diejenigen, denen nur etwas vorgeschlagen worden war (Stok et al., 2015).

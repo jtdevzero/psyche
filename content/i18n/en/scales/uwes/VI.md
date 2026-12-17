@@ -119,6 +119,16 @@ Vigor is most easily shaken by a long deadline, an urgent reorganisation, confli
 
 The app does not give its own band for the vigor subscale. I borrow the following three ranges for the 0–6 average from the orienting values of the whole scale; they are not norms.
 
+~~~ábra bands
+cím: Orientation ranges for vigor
+leírás: The three ranges of the 0–6 mean: 2.88 or below is low, between 2.88 and 4.66 is medium, above 4.66 is high. The limits are indicative values of the whole scale from a foreign sample, not subscale norms and not Hungarian data.
+min: 0
+max: 6
+sáv: 2.88 | Low | up to 2.88
+sáv: 4.66 | Medium | 2.88–4.66
+sáv: 6 | High | above 4.66
+~~~
+
 **Low (below 2.9).** Your energy often runs down while you work, and mornings are hard. This can also be a sign of momentary overload.
 
 **Medium (2.9–4.7).** There are good days and hard days, and your reserve is mostly enough.

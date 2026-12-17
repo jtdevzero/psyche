@@ -80,6 +80,16 @@ Az első kettő segíthet a probléma megragadásában, az utolsó kettő a más
 
 [modell] A kör: a tényszerű beszéd gyors eredményt hoz, így megerősödik; közben a másik visszahúzódik vagy védekezik, ezt pedig a következő alkalommal „érzelmi tehernek” látod, ami még tényszerűbb hangot hoz. A kapcsolat távolodik, a feladat jól halad.
 
+~~~ábra cycle
+cím: A tényszerű beszéd köre
+leírás: Egy lehetséges kör, elméleti modell: a tényszerű beszéd gyors eredményt hoz, a másik visszahúzódik, és ezt „érzelmi teherként” látod. A kapcsolat távolodik, a feladat halad.
+ikon: lanc
+lépés: Tényszerű beszéd | gyors eredmény
+lépés: Visszahúzódás | a másik védekezik
+lépés: „Érzelmi teher” | így látod a másik reakcióját
+lépés: Még tényszerűbb hang | a kapcsolat távolodik
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** Őszinte és egyenes partner lehetsz, de a másiknak szüksége lehet arra, hogy a megoldás előtt meghallgasd.

@@ -69,6 +69,17 @@ A leggyakoribb kiváltók az unalom, a várakozás, a lefekvés előtti idő, a 
 
 [modell] A fenntartó kör ilyen: feszültség, telefon, rövid megnyugvás, elmaradt dolog, új feszültség, telefon. Közben a szégyen („miért nem bírom megállni?”) is fűti a kört.
 
+~~~ábra cycle
+cím: A feszültség és a telefon köre
+leírás: Fenntartó kör: feszültség, telefon, rövid megnyugvás, elmaradt dolog, új feszültség, megint telefon. A szégyen is fűti a kört.
+ikon: kor
+lépés: Feszültség | unalom, várakozás, kellemetlen érzés
+lépés: Telefon | a kéz magától nyúl érte
+lépés: Rövid megnyugvás | enyhül az érzés
+lépés: Elmaradt dolog | a feladat vagy a kapcsolat várakozik
+lépés: Új feszültség | és megint a telefon
+~~~
+
 ## Életterületek
 
 **Munka és tanulás.** A koncentráció széttöredezik, a feladatok tovább tartanak. A skála első két tétele éppen erre kérdez.

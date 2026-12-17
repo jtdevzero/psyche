@@ -32,6 +32,15 @@ Hivatalos VIA-felmérésről itt nincs szó, a magyar mondatok pontosságát sen
 
 [modell] Az önszabályozás három szintre bontható. Az első a cél: tudod, mit akarsz hosszabb távon. A második a figyelem: észreveszed, amikor a pillanatnyi késztetés eltér ettől. A harmadik a beavatkozás: van egy eszközöd (várakozás, helyzetváltoztatás, újraértelmezés), amellyel mást teszel.
 
+~~~ábra flow
+cím: Az önszabályozás három szintje
+leírás: Elméleti modell: az önszabályozás három egymásra épülő szintje, a céltól a figyelmen át a beavatkozásig.
+ikon: kompasz
+lépés: Cél | tudod, mit akarsz hosszabb távon
+lépés: Figyelem | észreveszed, ha a késztetés eltér a céltól
+lépés: Beavatkozás | várakozás, helyzetváltoztatás vagy újraértelmezés
+~~~
+
 [magyarázat] Sok embernél az előre megtervezett környezet többet segíthet, mint az akarat a helyszínen: ha a kísértés nincs kéznél, kevesebbszer kell nemet mondani. Ez értelmezés, nem egy konkrét vizsgálat állítása.
 
 [kutatás] A kérdőíves önkontroll és a tényleges viselkedés kapcsolatáról két forrás szól. Tangney és mtsai (2004) két vizsgálatban a jobb önkontrollt jobb tanulmányi átlaggal, jobb alkalmazkodással és kapcsolatokkal találták együtt járónak; de Ridder és mtsai (2012) metaanalízise szerint az összefüggés kicsi–közepes, élethelyzetenként nagyon eltérő, és az automatikus viselkedésnél erősebb, mint a tudatosan irányítottnál. A részletes leírásukat a [bscs.total](bscs.total) fejezetben találod; az a skála (13 tétel) nem azonos ezzel a három állításos skálával, csak rokon konstruktumot mér, ezért a két pontszám nem hasonlítható össze.

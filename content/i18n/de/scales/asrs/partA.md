@@ -76,6 +76,15 @@ Hinter den Items stehen oft Schwung, schnell kreisende Ideen und Interessen, die
 
 Die Zahl der markierten Aussagen liegt zwischen 0 und 6. Es gibt zwei Ergebnisse: Bei 0–3 markierten Aussagen lautet die Bezeichnung „nicht symptomkonsistent“, bei 4–6 „symptomkonsistent“. Die Schwelle ist die Anwendung der Screening-Regel durch die Plattform; ihre lokale Überprüfung ist nicht belegt, und ein Ergebnis an der Grenze ist nur ein Hinweis.
 
+~~~ábra bands
+cím: Anzahl der markierten Items
+leírás: Die Zahl der markierten Items liegt zwischen 0 und 6: Bei 0–3 Items lautet die Bezeichnung „nicht symptomkonsistent“, bei 4–6 „symptomkonsistent“. Die Schwelle ist die Anwendung der Screeningregel durch die Plattform; sie ist ein Hinweis, keine Diagnose.
+min: 0
+max: 6
+sáv: 3 | Nicht symptomkonsistent | 0–3
+sáv: 6 | Symptomkonsistent | 4–6
+~~~
+
 **0–3 markierte Aussagen.** Das Sechser-Screening wertet dies nicht als symptomkonsistent, schließt ADHS aber nicht aus: Die Sensitivität lag in der oben genannten Studie bei 68,7 %, das heißt, in der untersuchten Stichprobe blieb rund ein Drittel der Fälle unentdeckt. Wenn die Schwierigkeit anhaltend ist und dich stört, lohnt sich ein Gespräch mit einer Fachperson trotzdem; Teil B und die ausführlichen Kapitel können das Bild verfeinern. **4–6 markierte Aussagen.** Es kann sich lohnen, das mit einer Fachperson zu besprechen. Das ist keine Diagnose und zeigt nicht, ob die Schwierigkeit schon in der Kindheit bestand.
 
 [kutatás] **Was 4–6 markierte Aussagen bedeuten und was nicht.** Die Genauigkeit des Sechser-Screenings wurde an einer Stichprobe gemessen, in der Personen mit gemeldeter ADHS in der Kindheit überrepräsentiert waren (Kessler et al., 2005); laut der schwedischen Bevölkerungsstudie hat das Screening auch in der Allgemeinbevölkerung eine angemessene Validität, doch die sechs Aussagen funktionieren nicht gleich gut, die Aufmerksamkeitsaussagen trennen besser (Lundin et al., 2019). [magyarázat] Daraus folgt: Ein symptomkonsistentes Ergebnis ist eher ein guter Anlass für ein weiteres Gespräch als die Benennung eines Zustands; es kann auch in Situationen auftreten, die durch Schlafmangel, Angst oder gedrückte Stimmung entstehen, und bei einem relativ seltenen Zustand können unter den markierten Ergebnissen in der Allgemeinbevölkerung viele Fehlalarme sein.

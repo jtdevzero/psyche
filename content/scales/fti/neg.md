@@ -80,6 +80,16 @@ A Közvetítő vonások akkor erősödnek, ha feszült emberek vannak körülöt
 
 [modell] A kör: a ráhangolódás megnyugtatja a másikat, ezért tőled várják; te még többet figyelsz, még többet vállalsz, és egyre kevesebb marad a saját szükségletedre. A kapcsolatok melegek, de egyre drágábbak.
 
+~~~ábra cycle
+cím: A ráhangolódás köre
+leírás: Elméleti modell, nem mért érték: egy lehetséges kör, amelyben a figyelmesség egyre többe kerül.
+ikon: kor
+lépés: Ráhangolódsz | megnyugtatod a másikat
+lépés: Tőled várják | a figyelmed természetessé válik
+lépés: Többet vállalsz | még többet figyelsz
+lépés: Kevesebb marad magadra | a kapcsolatok melegek, de egyre drágábbak
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** Érzékeny, figyelmes partner lehetsz; kihívás a saját igény kimondása és a vita vállalása.

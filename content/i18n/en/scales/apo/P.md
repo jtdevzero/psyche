@@ -27,6 +27,15 @@ The idea comes from Chapman and Thomas's book, but this version is a self-reflec
 
 The cycle you can imagine in connection with the model: hurt, apology, hope, then either repetition or change. If repetition comes, the next apology already meets suspicion, and more has to be done to earn it. If change comes, time itself becomes the evidence. Someone who speaks this language often wants to hear a concrete plan ("what will I do differently?") and has difficulty accepting a general promise.
 
+~~~ábra cycle
+cím: From the hurt to change
+leírás: One possible loop: hurt, apology, hope, then either repetition or change. A theoretical model, not a measured value.
+lépés: Hurt | something hurt you
+lépés: Apology | a spoken "I'm sorry"
+lépés: Hope | you watch what happens in the following weeks
+lépés: Repetition or change | time will show
+~~~
+
 [kutatás] The meta-analysis by Fehr and colleagues, published in 2010, covered 175 studies and 26,006 participants and examined what is associated with a wronged person forgiving another person. The association of apology with forgiveness was r = 0.42.
 
 [magyarázat] The review generally examined whether an apology was given, not which component of remorse matters most, so nothing can be concluded from it about the separate importance of the remorse language.

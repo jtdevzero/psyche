@@ -137,6 +137,18 @@ Der Gesamtwert ist eine einzige Zahl. Es lohnt sich zu schauen, welcher Bereich 
 
 Die sechs Subskalen werden in eigenen Kapiteln ausgeführt; hier steht nur eine kurze Übersicht. Jede liegt zwischen 3 und 15. Drei Aussagen in einer Subskala sind wenig, lies sie also als Muster, nicht als eigenständige Messwerte.
 
+~~~ábra wheel
+cím: Karte der sechs Bereiche
+leírás: Die sechs Subskalen der DERS-18, jede zwischen 3 und 15. Drei Items pro Subskala sind wenig, lies sie daher als Muster, nicht als eigenständige Messgröße.
+ikon: hullam
+lépés: Eingeschränkte Strategien | im Aufruhr lässt sich nichts tun
+lépés: Nichtakzeptanz von Gefühlen | Scham darüber, so zu fühlen
+lépés: Impulskontrolle | die Tat kommt vor der Entscheidung
+lépés: Zielgerichtetes Handeln | im Aufruhr ist Arbeit schwer zu halten
+lépés: Mangel an Gefühlsbewusstsein | du achtest nicht darauf, was du fühlst
+lépés: Mangel an Gefühlsklarheit | schwer zu benennen, was du fühlst
+~~~
+
 **Begrenzte Strategien.** Der Glaube, dass man im aufgewühlten Zustand nichts tun kann, dass der Zustand dauerhaft ist und sich nicht ändern lässt. Bei einem hohen Wert bekommt das Gefühl keinen Schritt, sondern ein Abwarten.
 
 **Nichtakzeptanz von Gefühlen.** Scham, Schuld oder Verlegenheit darüber, dass du überhaupt so fühlst. Die zweite Schicht ist Schmerz auf den ersten.

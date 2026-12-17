@@ -25,6 +25,16 @@ The two orgasm items (2 and 9) are not a yardstick for everyone: satisfaction do
 
 The scale shows no diagnosis, does not establish whether your sexual functioning works, and gives no answer to the question "why" either: low satisfaction can have physical, relational and psychological causes alike. The bands (low 10–29, medium 30–39, high 40–50) are the interface's own agreements, not published clinical values.
 
+~~~ábra bands
+cím: The three bands of the ego subscale
+leírás: The sum of the ten items lies between 10 and 50: low 10–29, medium 30–39, high 40–50. A local grouping, not a published clinical cut-off.
+min: 10
+max: 50
+sáv: 29 | Low | 10–29
+sáv: 39 | Medium | 30–39
+sáv: 50 | High | 40–50
+~~~
+
 Diversity: the authors trust that the instrument can be used regardless of gender, sexual orientation and relationship status; this chapter cannot confirm that. Without a partner, in a same-sex relationship or as an asexual person, the result can also be meaningful, but the items also rest on a heterosexual, in-a-relationship reading, and the chapter's cases and the McElroy review also concern heterosexual situations. Do not take what is a result there as a norm.
 
 ## How it works {d}

@@ -52,6 +52,15 @@ Two needs may collide: caring for your relatives and reliable work. Both are val
 
 A sick child, school holidays, caring for a parent, a move, an unspoken quarrel with your partner. Maintaining cycle: the home worry seeps into work, work performance drops, you become anxious about it, and the anxiety takes up your attention even more, at home and at work too.
 
+~~~ábra cycle
+cím: When a problem at home seeps into work
+leírás: One possible loop, not a rule. The problem at home seeps into work, performance drops, this makes you anxious, and the anxiety takes up even more of your attention.
+lépés: A problem at home | a sick child, an unspoken argument
+lépés: Seeps into work | attention is divided
+lépés: Performance drops | it leaves a mark at work too
+lépés: Anxiety | takes up attention at home and at work
+~~~
+
 ## Areas of life
 
 **Work:** delays, unfinished tasks, reduced attention. **Partnership:** quarrels about the distribution of the home load affect work. **Children or elderly relatives:** the time that care requires can be unpredictable. **Health:** lasting strain affects sleep and energy too.

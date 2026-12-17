@@ -23,6 +23,16 @@ It does not diagnose illness, does not look for the cause, and does not replace 
 
 The five items one by one: good spirits and cheerfulness; calm and relaxation; activity and energy; waking up rested; and whether your days were filled with things that interested you. If only one item is low (for example feeling rested), it points more to a specific area (sleep, load) than to a general low mood. If all five are low, the picture is broader, and it is worth looking more deeply at what has tipped the balance.
 
+~~~ábra wheel
+cím: The five items of the WHO-5
+leírás: The five statements refer to the past two weeks: cheerfulness, calm, energy, feeling rested and days full of interesting things.
+szelet: Cheerfulness | you were cheerful and in good spirits
+szelet: Calm | you were calm and relaxed
+szelet: Energy | you felt active and vigorous
+szelet: Rested | you woke up fresh and rested
+szelet: Interest | your days were filled with things that interested you
+~~~
+
 ## How it works {d}
 
 [modell] Well-being consists of several layers that reinforce one another: sleep and energy, the daily rhythm of mood, the quality of relationships, and whether there is something that draws you. If one layer falters (for example, sleep), the others often follow: less energy, less desire to meet people, fewer interesting experiences.

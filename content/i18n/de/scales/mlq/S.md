@@ -65,6 +65,14 @@ Der letzte Satz ist eine typische Falle: Das Wissen verschiebt das Handeln, wäh
 
 Eine Suchphase kann der Tod eines Großelternteils, der Auszug des Kindes, das Ausbrennen bei der Arbeit, ein „runder“ Geburtstag oder eine Reise auslösen. Ein aufrechterhaltender Kreislauf: Je mehr du suchst, desto mehr Möglichkeiten siehst du und desto weniger kannst du wählen. Ein weiterer Kreislauf ist die Vermeidung: Das Suchen als „andauernder“ Zustand erspart dir das Risiko der Entscheidung.
 
+~~~ábra cycle
+cím: Der Kreislauf, der die Suche aufrechterhält
+leírás: Ein möglicher Kreislauf: Je mehr du suchst, desto mehr Möglichkeiten siehst du, und desto schwerer fällt die Wahl.
+lépés: Suchen | je mehr du suchst
+lépés: Mehr Möglichkeiten | du siehst immer mehr
+lépés: Schwerere Wahl | die Entscheidung bleibt aus
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Die Suche kann ein gemeinsames Unternehmen sein, aber wenn nur eine Person aufbricht, kann sich die andere zurückgelassen fühlen.
@@ -102,6 +110,16 @@ Eine Suchphase kann der Tod eines Großelternteils, der Auszug des Kindes, das A
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Die folgenden Bänder sind nur lokale Vereinbarungen (das „hoch“ ist der Schnitt der Oberfläche über 24), Normen stehen nicht dahinter.
+
+~~~ábra bands
+cím: Drei Bereiche der Summe von 5–35
+leírás: Eine lokale Festlegung, keine Norm: niedriger 5–17, mittel 18–24, höher 25–35 Punkte.
+min: 5
+max: 35
+sáv: 17 | Niedriger | 5–17
+sáv: 24 | Mittel | 18–24
+sáv: 35 | Höher | 25–35
+~~~
 
 **Niedriger (5–17).** Du suchst gerade wenig nach deinem Ziel. Das kann Beruhigung, Desinteresse oder Erschöpfung bedeuten; die Subskala Präsenz hilft zu unterscheiden.
 

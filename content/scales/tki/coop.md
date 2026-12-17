@@ -36,6 +36,19 @@ Egy számolt példa. Anna módátlagai: együttműködő 4, alkalmazkodó 3, ver
 
 A modellben az egyik oldalon a saját ügyet hajtó (versengő) és a visszahúzódó (elkerülő) mód áll, a másikon az, amelyik a másik érdekét is számba veszi (együttműködő, alkalmazkodó). Az együttműködő mód úgy kerül ide, hogy közben a sajátodat sem adja fel.
 
+~~~ábra matrix
+cím: Hol az együttműködő mód a TKI-modellben
+leírás: Elméleti modell, nem mért érték. A kiemelt negyed az együttműködő mód: úgy veszi számba a másik érdekét, hogy a sajátját sem adja fel.
+ikon: kompasz
+x: Együttműködés (a másik érdeke)
+y: Önérvényesítés (a saját érdek)
+negyed: Versengő | a saját ügyet hajtja
+negyed: Együttműködő | mindkét érdek számít
+negyed: Elkerülő | visszahúzódik
+negyed: Alkalmazkodó | a másik érdekét számba veszi, a sajátját nem
+kiemelés: 2
+~~~
+
 Egy nézeteltérésben ez a tengely azt dönti el, hogy a másik érdekét teherként vagy forrásként látod-e. Ha forrás, kérdezel, felsorolod a lehetőségeket, és a vita közös problémamegoldássá válik. Ha teher, vagy keményen kitartasz, vagy visszalépsz, mert a másik kellemetlensége nehezebben viselhető, mint a sajátod.
 
 [kutatás] A szlovén alapellátási mintában (173 ápoló, 125 orvos) a legtöbbször a kompromisszum és az elkerülés fordult elő, az alkalmazkodás, az együttműködés és a versengés ritkábban (Delak és Širok, 2022).

@@ -17,6 +17,14 @@ Sie besteht aus drei Aussagen, der Mittelwert der Antworten liegt zwischen 0 und
 
 Du antwortest auf drei Sätze: ob deine Arbeit dich begeistert, ob sie dich inspiriert und ob du stolz auf sie bist. Bei jeder Aussage markierst du, wie oft du das so empfindest, zwischen nie und jeden Tag; das Ergebnis ist der Mittelwert der drei Zahlen. Umgekehrt gepolte Aussagen gibt es nicht.
 
+~~~ábra wheel
+cím: Die drei Aussagen der Hingabe
+leírás: Die drei Items der Subskala: ob deine Arbeit dich begeistert, inspiriert und ob du stolz darauf bist.
+szelet: Begeisterung | deine Arbeit begeistert dich
+szelet: Inspiration | deine Arbeit inspiriert dich
+szelet: Stolz | du bist stolz auf deine Arbeit
+~~~
+
 Der Fragebogen liefert diese drei Aussagen als Teil der 9-Item-UWES. Das Instrument ist mit dem Namen von Schaufeli und Kollegen verbunden; eine Validierung der ungarischen Formulierung auf dieser Oberfläche habe ich nicht gefunden, betrachte sie daher als lokale Übersetzung. Die Bereiche habe ich aus den Orientierungswerten (2,88 und 4,66) der gesamten Skala aus nicht ungarischen Stichproben übernommen; für die Subskala ist das nur eine Idee, keine Norm.
 
 Du erfährst daraus nicht, was deine Begeisterung nährt: die Aufgabe, die Gemeinschaft, das Gehalt oder dein Selbstbild. Er misst auch keine Loyalität, entscheidet nicht, ob du bleiben sollst, und sagt keinen Erfolg voraus.

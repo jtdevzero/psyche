@@ -75,6 +75,14 @@ A SIS1 jellemzően új partnernél, hosszabb szünet után, korábbi kudarc eml�
 
 [modell] A fenntartó kör három lépcsős. Először jön az előzetes aggodalom („és ha nem megy?”). Aztán a megfigyelő állás: a figyelem a saját testi reakcióra szűkül. Végül a következmény: ha a test valóban lassabban reagál, az „igazolja” a félelmet, és a következő alkalom még feszesebb lesz. Ez a kör sokaknál enyhíthető, ha a figyelem a saját teljesítményről visszatér az érzetekre és a partnerre.
 
+~~~ábra cycle
+cím: A fenntartó kör három lépcsője
+leírás: Elméleti modell. Az előzetes aggodalom után a figyelem a saját testi reakcióra szűkül, és a lassabb reakció igazolja a félelmet; a figyelem visszavezetése az érzetekre és a partnerre enyhíthet rajta.
+lépés: Előzetes aggodalom | „és ha nem megy?”
+lépés: Megfigyelő állás | a figyelem a saját reakcióra szűkül
+lépés: Igazolódó félelem | a következő alkalom még feszesebb
+~~~
+
 [modell] Bancroft és Janssen (2000) elméleti jóslata szerint a magas SIS1-es egyének inkább gyógyszeres, a magas SIS2-esek inkább pszichológiai kezelésre válaszolnának. Ez elmélet, nem bizonyított iránymutatás; az egyéni terv az orvosé és a terapeutáé, és gyógyszert soha ne hagyj el vagy kezdj el önállóan.
 
 ## Életterületek

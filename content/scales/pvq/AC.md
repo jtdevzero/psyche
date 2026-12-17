@@ -32,6 +32,22 @@ Az eredmény nem jelzi, hogy valóban sikeres vagy-e, hogy mennyit dolgozol, vag
 
 [modell] A körben a teljesítmény az önérvényesítés oldalán áll, a hatalom mellett, a hedonizmussal szomszédos, az önmeghaladással (jóindulat, univerzalizmus) szemközti oldalon. Ha egyszerre erős a kiemelkedés és a mások jólléte iránti vágy, ez belső feszültség forrása lehet: a siker és a jóindulat eltérő döntést kérhet.
 
+~~~ábra wheel
+cím: A teljesítmény helye az értékkörön
+leírás: Elméleti modell, nem mért érték: a teljesítmény a hatalom és a hedonizmus között áll, szemben az önmeghaladás két értékével (jóindulat, univerzalizmus).
+szelet: Önirányítás
+szelet: Ingerkeresés
+szelet: Hedonizmus | szomszéd
+szelet: Teljesítmény | kiemelve
+szelet: Hatalom | szomszéd, önérvényesítés
+szelet: Biztonság
+szelet: Megfelelés
+szelet: Hagyomány
+szelet: Jóindulat | szemközti oldal
+szelet: Univerzalizmus | szemközti oldal
+kiemelés: 4
+~~~
+
 [kutatás] Bardi és Schwartz (2003) három vizsgálatában a teljesítmény értéke csak csekély mértékben kapcsolódott az azt kifejező viselkedésekhez (a stimuláció és a hagyomány értéke például jóval erősebben). A szerzők szerint az értékek közti különbségek részben a normatív nyomásból adódhatnak: a viselkedést a társas elvárások is alakítják, és részben elfedik az értéket.
 
 [magyarázat] Ezért előfordulhat, hogy a siker számodra fontos, mégsem látszik a tetteiden, például mert a környezet nem engedi, vagy mert a küzdelmet nem vállalod. Az érték motivációt jelent, nem eredményt.

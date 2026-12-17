@@ -12,6 +12,8 @@ const LAYER=/\[(kutatás|modell|magyarázat|példa|kérdés)\]/g
 // 2) intézménynevek (a krízisblokk magyar szolgálatai: Lelki Elsősegély, Kék Vonal)
 const PHRASES=[/Lelki[ -]Elsősegély(?:[ -](?:Telefonszolgálat|Szolgálat))?/g,/Kék Vonal/g]
 // 3) linkcélok és kódkulcsok: a Markdown-hivatkozás zárójeles célja, kódformázott részek
+// 3b) ábrablokk-kulcsok: a `~~~ábra` blokk szintaxisa (kulcsok és típusnevek) a rendszer kódja
+const FIGKEY=/^(~~~ábra [a-z]+|(cím|leírás|ikon|kiemelés|lépés|negyed|szelet|sáv|oszlop|min|max|x|y):)/gm
 const LINK_TARGET=/\]\([^)]*\)/g, CODE=/`[^`]*`/g
 // 4) személynevek (kitalált példaszereplők és szerzők), a birtokos „s” toldással együtt
 const NAMES=new Set(`Gariépy Réka Dóra Gábor Tamás Péter Zoltán Nóra Márk Gergő Ildikó Zsófi Zsófia Máté Dávid Béla Bálint Márton Márta Barnabás Pál Noémi Dániel Kornél Kornélia Erzsébet Ágnes Mária Ákos Rozália Sándor Ádám Kovács István Éva Zalán Miklós Károly Kristóf Dezső Anikó Sára Kálmán Balázs Mónika Dénes Ágota Teréz Klára Józsi Flóra Ági Ottó Olivér Mihály László Krisztián Jolán Irén Tódor András Rózsa
@@ -28,7 +30,7 @@ const ACC=/[áéíóúőűÁÉÍÓÚŐŰ]/
 const HU_WORDS=new Set('és hogy nem vagy egy még nagyon soha mindig gyakran csak kell lehet mert minden nincs talán akkor ilyen olyan amikor azért magam vagyok érzem után előtt között'.split(' '))
 const MAX_ACCENT_RATIO=0.004 // magyar ékezetes betűk aránya a betűkhöz képest, kivételek levonása után
 export function scrub(s){
-  let t=String(s).replace(LAYER,' ').replace(LINK_TARGET,'] ').replace(CODE,' ')
+  let t=String(s).replace(FIGKEY,' ').replace(LAYER,' ').replace(LINK_TARGET,'] ').replace(CODE,' ')
   for(const p of PHRASES)t=t.replace(p,' ')
   return t
 }

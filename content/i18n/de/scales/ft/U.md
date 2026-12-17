@@ -66,6 +66,15 @@ Daran ist etwas Wahres; es kippt dort, wo die Regel ohne Abwägung der Folgen en
 
 Ein Kreislauf: Disziplin bringt Ergebnisse, Ergebnisse stärken die Disziplin, deshalb wird Ausruhen immer schwerer. Die andere Form: Wer immer hält, was er verspricht, erwartet das auch von anderen, und die Enttäuschung kann zu anhaltendem Ärger werden.
 
+~~~ábra cycle
+cím: Der Kreislauf der Disziplin
+leírás: Ein möglicher Kreislauf, keine Regel: Disziplin bringt Ergebnisse, die Ergebnisse stärken die Disziplin, und dabei wird Ausruhen immer schwerer.
+lépés: Disziplin | du hältst, was du versprochen hast
+lépés: Ergebnis | die Ordnung funktioniert
+lépés: Stärkere Disziplin | das Ergebnis bestärkt sie
+lépés: Schwereres Ausruhen | du erlaubst dir immer weniger Pausen
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Verlässlichkeit ist eine Tugend, erzeugt aber Reibung, wenn die andere Person Vereinbarungen lockerer handhabt. Es kommt nicht darauf an, wer ehrlicher ist, sondern was in das Tempo von euch beiden passt. Wenn du im Namen der „Ordnung“ Kontrolle, Drohung oder Gewalt erlebst, ist das kein Typunterschied mehr: Hol dir Hilfe.

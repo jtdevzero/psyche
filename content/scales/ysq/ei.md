@@ -38,6 +38,14 @@ A séma két lépésben dolgozik. Először egy érzés vagy késztetés jelentk
 
 [példa] Az esküvőn a tanú pohárköszöntőt mond, és te meghatódsz. A torkod összeszorul, a szemed könnybe lábad, de gyorsan a telefonodért nyúlsz, és fotózni kezdesz. A jelenet jól sikerült fotó lesz, a megható pillanatot viszont nem éltél át teljesen.
 
+~~~ábra flow
+cím: A visszafogás pillanata
+leírás: Fiktív példa a fejezetből: meghatódsz, a belső ellenőr közbelép, és a pillanat átélés nélkül elmúlik.
+lépés: Érzés | meghatódsz, összeszorul a torkod
+lépés: Belső ellenőr | „ne most, ne itt, ne így”
+lépés: Visszafogás | a telefonért nyúlsz, a pillanat elmúlik
+~~~
+
 [kutatás] Egy 2026-os áttekintés 29 vizsgálatot (összesen 8357 résztvevő) összegzett az érzelemkifejezés rugalmasságáról, vagyis arról, hogy valaki helyzettől függően fel tudja erősíteni vagy vissza tudja fogni a látható érzelmi reakcióit. A nagyobb rugalmasság általában kevesebb pszichés tünettel és jobb társas működéssel járt együtt; a depressziós tünetekkel mért összefüggés pontszáma r = –0,14, a szorongással r = –0,13 volt. Az eredmények nagy része keresztmetszeti, nem klinikai mintákból származik, a vizsgálatok erősen különböztek egymástól, és a szerzők az okokról nem tartják megalapozottnak a határozott következtetést.
 
 [modell] A sématerápia szerint a séma lényege az lehet, hogy a visszafogás nem helyzettől függ, hanem szabállyá vált. A rugalmassági áttekintés (Eilert) ezt nem bizonyítja, csak azt mutatja, hogy a nagyobb rugalmasság kevesebb tünettel járt együtt.
@@ -173,6 +181,16 @@ Ha az érzelmek visszatartása mellett tartós lehangoltság, feszültségtől v
 ## Alacsony, közepes és magas pontszám {d}
 
 Az eredmény az 1–6 közötti átlag. A határokat (2,7 és 4,3) a felület rajzolta meg a skála szélső harmadai szerint (az 1–6 tartomány harmadolópontjai 2,67 és 4,33); nem publikált értékek. Kiegészítésként látod, hány tételt jelöltél 5-ösre vagy 6-osra (itt a kilenc közül hányat találsz „erősen jellemzőnek”) és ennek az arányát; ez nem határérték és nem nyers klinikai jelzés, csak azt mutatja, mely állítások illenek rád a legerősebben. Az átlag és ez az arány eltérhet: lehet kis átlag mellett egy-két erős tétel, vagy közepes átlag mellett sok közepes válasz.
+
+~~~ábra bands
+cím: Az Érzelmi gátoltság átlagának sávjai
+leírás: A felület saját beosztása a skála szélső harmadai szerint, nem publikált érték: az 1–6-os átlagon 2,7 alatt alacsony, 2,7 és 4,3 között közepes, 4,3 fölött magas.
+min: 1
+max: 6
+sáv: 2.7 | Alacsony | 2,7 alatt
+sáv: 4.3 | Közepes | 2,7–4,3
+sáv: 6 | Magas | 4,3 fölött
+~~~
 
 **Alacsony.** Többnyire szabadon kifejezed az érzéseidet, és nem félsz tőlük. Az érzelmi nyitottság helyzetfüggő, ezért ez sem jelenti, hogy mindig mindent meg kell osztani.
 

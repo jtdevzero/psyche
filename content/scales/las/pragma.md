@@ -36,6 +36,15 @@ A gyakorlatias hozzáállás lényege, hogy a kapcsolat az élet egyéb terület
 
 Egy lehetséges kör: a gyakorlati szempontok szűrnek, a szűrés kevesebb meglepetést hozhat, ez bizalmat adhat, és erősítheti a szűrő használatát (ez elméleti kör, nem mért). Csapda, ha a lista „kipipálása” elnyomja a beszélgetést arról, mit éreztek egymás mellett.
 
+~~~ábra cycle
+cím: A gyakorlati szűrő köre
+leírás: Elméleti kör, nem mért összefüggés: a gyakorlati szempontok szűrnek, ez kevesebb meglepetést és több bizalmat hozhat, ami a szűrő használatát erősíti.
+lépés: Szűrés | lakhely, munka, család, pénz, értékek
+lépés: Kevesebb meglepetés | ismertebb a helyzet
+lépés: Bizalom | biztosabb vagy a döntésedben
+lépés: Erősebb szűrő | a szempontok még többet számítanak
+~~~
+
 [kutatás] Hammock és Richardson szerint a Pragma elsősorban a kapcsolat kezdetén, a megfelelő partner kiválasztásánál volt jelen (Hammock és Richardson, 2011).
 
 [magyarázat] Ez illik a skála tételeihez: a Pragma a „kezdetről” szól, kevésbé a kapcsolat fenntartásáról. A kérdőív viszont nem tudja megmondani, mennyire marad meg ez a szemlélet évek múlva.
@@ -103,6 +112,17 @@ A Pragma mögött a kiszámíthatóság, a biztonság és a felelősség szüks�
 ## Alacsony, közepes és magas pontszám {d}
 
 A határokat az oldal jelölte ki (a pontosan 4,0 már az „erős”, a pontosan 3,0 a „mérsékelt”, a 2,0 az „alacsony” sávba esik), normaként vagy klinikai küszöbként ne olvasd. A pontszám a négy válasz 1–5-ös átlaga.
+
+~~~ábra bands
+cím: A Pragma átlagának sávjai
+leírás: Helyi beosztás, nem norma és nem klinikai küszöb: az 1–5-ös átlagon 2 alatt nagyon alacsony, 2–3 alacsony, 3–4 mérsékelt, 4-től erős.
+min: 1
+max: 5
+sáv: 2 | Nagyon alacsony | 2 alatt
+sáv: 3 | Alacsony | 2–3
+sáv: 4 | Mérsékelt | 3–4
+sáv: 5 | Erős | 4-tól
+~~~
 
 **Nagyon alacsony (2 alatt).** Úgy emlékszel, hogy a hátteret, a családot és a karriert alig vetetted össze előre. Az érzés vagy a véletlen vezetett.
 

@@ -27,6 +27,16 @@ The three statements ask about the importance of relationships and the intention
 
 [modell] The strength of love rests on reciprocity: you open up toward someone, the other responds, trust grows out of this, and trust makes the next opening easier. The loop can stall anywhere: if the response does not come, if earlier hurts make it hard to believe that you are loved, or if closeness feels more like a threat.
 
+~~~ábra cycle
+cím: The cycle of reciprocity
+leírás: A model: you open up to someone, the other responds, trust grows from this, and trust makes the next opening easier. The cycle can stall anywhere.
+ikon: kor
+lépés: Opening up | you share something
+lépés: Response | the other reacts
+lépés: Trust | it feels safer
+lépés: Easier opening | the next sharing
+~~~
+
 [kutatás] Fredrickson's (2004) broaden-and-build theory describes love as a positive emotion that, in safe, close relationships, sets off a cycle of joy, interest and contentment. According to the author, these broadened experiences build lasting resources.
 
 [kutatás] The review by Holt-Lunstad and colleagues (2015): both social isolation and loneliness were associated with a higher chance of early death (by 29 and 26 percent on average, respectively). In the five-year follow-up study by Cacioppo and colleagues (2010; 229 people), loneliness predicted later depressive symptoms.

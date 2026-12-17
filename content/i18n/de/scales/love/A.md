@@ -103,6 +103,16 @@ Die Sprache wird zum empfindlichen Punkt, wenn etwas gelingt (Prüfung, Projekt,
 
 Die folgenden Bereiche hat sich die Oberfläche ausgedacht.
 
+~~~ábra bands
+cím: Die drei Bereiche der Worte der Anerkennung
+leírás: Eine lokale Einteilung, kein veröffentlichter Grenzwert: 0–3 Punkte selten, 4–8 mittel, 9–12 häufig. Kein Band ist besser als ein anderes; wegen der Zwangswahl ergeben die fünf Sprachen immer zusammen 30.
+min: 0
+max: 12
+sáv: 4 | Selten | 0–3
+sáv: 9 | Mittel | 4–8
+sáv: 12 | Häufig | 9–12
+~~~
+
 **Selten (0–3).** Worte haben bei den Paarvergleichen selten gewonnen. Das ist keine Gleichgültigkeit: Andere Möglichkeiten haben dich stärker angesprochen.
 
 **Mittel (4–8).** Worte sind wichtig, aber nicht die einzige Quelle des Liebeserlebens. Die meisten Menschen liegen hier, weil fünf Sprachen 30 Punkte untereinander verteilen.

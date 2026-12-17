@@ -67,6 +67,16 @@ Bei niedrigeren Werten sind diese Sätze seltener, und oft erscheint ihr Gegenst
 
 Der aufrechterhaltende Kreislauf baut sich in positiver Richtung so auf: Eine Entscheidung, die sich bewährt, erhöht das Vertrauen, daraus wird eine mutigere Entscheidung, bei der der Erfolg ein weiterer Beleg ist. Die negative Variante: Wenn eine Entscheidung schlecht ausgeht und das Umfeld oder du selbst dich dafür schimpfst, triffst du die nächste vorsichtiger, und die Erfüllung wird kleiner.
 
+~~~ábra cycle
+cím: Der positive Kreislauf der Autonomie
+leírás: Ein theoretisches Modell: Eine Entscheidung, die sich bewährt, stärkt das Vertrauen, und daraus wird eine mutigere Entscheidung. Kein gemessener Wert; bei dir kann es anders verlaufen.
+ikon: kompasz
+lépés: Entscheidung | eigene Wahl, die du trägst
+lépés: Sie bewährt sich | die Entscheidung funktioniert
+lépés: Vertrauen wächst | mehr Zutrauen in dein eigenes Urteil
+lépés: Mutigere Wahl | die nächste Entscheidung ist größer
+~~~
+
 ## Lebensbereiche
 
 **Arbeit.** Autonomie heißt hier Mitsprache bei Methoden, Zeiteinteilung und Prioritäten. Bei hoher Erfüllung fühlt sich die Arbeit wie deine eigene an, auch wenn sie hart ist.

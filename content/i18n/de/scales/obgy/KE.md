@@ -27,6 +27,14 @@ Sie kann nicht wissen, ob sich das Risiko gelohnt hätte: Wer ein schlechtes Ges
 
 [modell] Initiative besteht aus drei erkennbaren Stufen: Du bemerkst die Gelegenheit, du wägst ab, ob du dazu fähig bist, und du handelst. Obgy.KE fragt nach der dritten Stufe, entschieden wird aber vor allem auf der zweiten. Nach Banduras Selbstwirksamkeitstheorie beeinflusst das, was du über deine eigene Fähigkeit in einer bestimmten Aufgabe denkst, ob du dich daran machst, wie viel du investierst und wie lange du bei Schwierigkeiten durchhältst.
 
+~~~ábra flow
+cím: Die drei Stufen der Initiative
+leírás: Ein theoretisches Modell, kein gemessener Wert: Du bemerkst die Gelegenheit, wägst ab, ob du es kannst, und handelst dann; entschieden wird vor allem auf der zweiten Stufe.
+lépés: Du bemerkst | die Gelegenheit
+lépés: Du wägst ab | ob du es kannst
+lépés: Du handelst | du legst los
+~~~
+
 Der Kreislauf, der das Nichtergreifen von Initiative aufrechterhalten kann: Eine unsichere Situation kommt, es entsteht Enge in der Brust oder ein Magenkrampf, der Gedanke „es wird nicht reichen“, dann Aufschieben oder Auslassen. Kurzfristig bist du erleichtert, erfährst aber nie, wozu du fähig gewesen wärst.
 
 [kutatás] Die Metaanalyse von Sheeran und Kolleginnen und Kollegen aus dem Jahr 2016 fasste 204 experimentelle Untersuchungen zusammen, in denen mit zufälliger Zuteilung die Einstellung, die Wahrnehmung von Normen oder die Selbstwirksamkeitsüberzeugung der Teilnehmenden verändert wurde. Eine Steigerung der Selbstwirksamkeit ging mit einer mittelgroßen Veränderung der Absicht (d+ = 0,51) und einer kleinen bis mittleren Verhaltensänderung (d+ = 0,47) einher; die Untersuchungen betrafen Gesundheitsverhalten.
@@ -93,6 +101,16 @@ Typische Situationen: eine Bewerbung, eine interne Ausschreibung, ein Redebeitra
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Die folgenden Bänder stammen aus der eigenen, willkürlichen Einteilung der Seite (die Schnittpunkte liegen um 2,8 und 3,8); Vergleichsdaten stehen nicht dahinter.
+
+~~~ábra bands
+cím: Die Bänder des praktischen Selbstvertrauens
+leírás: Die eigene, willkürliche Einteilung der Seite, kein veröffentlichter Grenzwert: bis 2,8 entwickelbar, zwischen 2,8 und 3,8 mittel, ab 3,8 stark im Durchschnitt von 1 bis 5.
+min: 1
+max: 5
+sáv: 2.8 | Entwickelbar | bis 2,8
+sáv: 3.8 | Mittel | 2,8–3,8
+sáv: 5 | Stark | ab 3,8
+~~~
 
 **Niedrig (unter 2,8).** Unsicherheit hält dich oft auf. Das ist kein Maßstab für deine Fähigkeiten, eher eine eingeübte Abwehr, die sich mit kleineren Schritten lockern lässt.
 

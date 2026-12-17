@@ -38,6 +38,15 @@ Ami a számból nem derül ki: hogy valójában mennyit hibázol, hogy az ítél
 
 [modell] Ezután kétféle útra léphetsz. Az egyik a rágódás: a jelenetet újra és újra lejátszod, amíg ki nem fáradsz. A másik a menekülés: elterelsz, elfogyasztasz, elaltatsz valamit, hogy ne halld a hangot. Mindkét úton könnyen elvész a hiba pontos tanulsága.
 
+~~~ábra cycle
+cím: A hibától az ítéletig
+leírás: Egy lehetséges lefutás, elméleti modell, nem mért érték; a hang és az út nálad másként is alakulhat.
+lépés: Hiba | valami nem sikerül
+lépés: Minősítő mondat | „megint”, „mindig”, „milyen ember vagy”
+lépés: Testi jel | forró arc, összeszoruló torok
+lépés: Rágódás vagy menekülés | a jelenet újrajátszása, vagy elterelés
+~~~
+
 [kutatás] Gilbert és munkatársai (2004) 246 egyetemista nő válaszai alapján két formát különítettek el az önkritikán belül. Az egyikben a hiányosság, az elégtelenség érzése és a hibákon való elidőzés dominált, a másikban az önutálat és a magunk bántására irányuló vágy. Az önkritika céljai szintén két csoportba rendeződtek: önjavítás, illetve a hibáért való büntetés. A szerzők mediációs elemzése szerint éppen a magunk bántására irányuló szándék tűnt különösen károsnak: ezt az önutálat erősítette, a megnyugtatni tudás pedig gyengítette.
 
 [magyarázat] Az SCS-SF két állítása ennél kevesebbet fed le: az elutasítást és a türelmetlenséget méri, a mélyebb önutálatot nem. Ha a saját hangod ennél is kegyetlenebb, ez a kérdőív ezt nem mutatja meg.

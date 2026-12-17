@@ -103,6 +103,17 @@ Fenntartó kör: a fáradt figyelem hibákat szül, a hibák nyomást, a nyomás
 
 [magyarázat] Ha a munkához kötött érték magas, a személyes alacsonyabb, a kimerültség főként a munkához tapad, és ott érdemes változtatni: terhelés, beosztás, támogatás. Ha a személyes érték magas, a munkához kötött alacsonyabb, a fáradtság nem elsősorban a munkából jön: alvás, testi állapot, otthoni terhek, hangulat is szóba jöhet. Ha mindkettő magas, a kimerültség átterjed az élet minden területére, ilyenkor nem elég a munkahelyi helyzeten gondolkodni, érdemes szakemberrel is átnézni. Ha mindkettő alacsony, ez a mérés most nem mutat jelentős kimerültséget. Ez négy leegyszerűsített kép, nem diagnózis, és a sávok helyi beosztások.
 
+~~~ábra matrix
+cím: A két alskála együtt
+leírás: Négy leegyszerűsített kép, nem diagnózis: a munkához kötött és a személyes kimerültség magas vagy alacsony voltából más-más következik; a sávok helyi beosztások.
+x: Személyes kiégés
+y: Munkához kötött kiégés
+negyed: Főként a munkához tapad | itt a terhelés, a beosztás, a támogatás számít
+negyed: Minden területre átterjed | a munkahelyi helyzet mellett szakember is szóba jön
+negyed: Most nem látszik | nincs jelentős kimerültség
+negyed: Nem elsősorban a munka | alvás, testi állapot, otthoni terhek, hangulat
+~~~
+
 ## Alacsony, közepes és magas pontszám {d}
 
 A sávok a felület helyi beosztásai, nem szakmai határok.

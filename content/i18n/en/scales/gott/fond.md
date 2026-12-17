@@ -72,6 +72,15 @@ It most often wears away in exhausted, routine periods: the years with small chi
 
 [modell] The cycle: little recognition → the other person feels unseen → gives back less recognition → both say even less. It works the other way around too: one concrete thank-you opens the other person up.
 
+~~~ábra cycle
+cím: The cycle of appreciation
+leírás: One possible cycle: little recognition brings less recognition back, and both say less and less; it also works the other way round, a specific thank-you opens the other up.
+lépés: Little recognition | one partner says little
+lépés: Not seen | the other feels unnoticed
+lépés: Less given back | they also say less
+lépés: Even less | both say less and less
+~~~
+
 [kutatás] According to Fredrickson's 2001 theory, positive emotions broaden attention and build long-term resources. This is a general model, not one specifically about couples, but it fits the cycle of appreciation.
 
 [kutatás] In the videotaped conversations of 79 dating couples, Gable and colleagues (2006) found that the response to good news signaled the well-being of the relationship and breakups two months later more strongly than the response to bad news.

@@ -30,6 +30,16 @@ Betegséget nem állapít meg, az okot nem keresi, és orvosi vagy pszichológia
 
 Az öt tétel egyenként: a jókedv és vidámság; a nyugalom és ellazultság; az aktivitás és energia; a kipihenten ébredés; és az, hogy a napjaid tele voltak-e érdeklődésedet felkeltő dolgokkal. Ha csak egy tétel alacsony (például a kipihentség), az inkább egy konkrét területre (alvás, terhelés) mutat, nem általános rossz közérzetre. Ha mind az öt alacsony, a kép tágabb, és érdemes mélyebben megnézni, mi billent meg.
 
+~~~ábra wheel
+cím: A WHO-5 öt tétele
+leírás: Az öt állítás az elmúlt két hétre vonatkozik: jókedv, nyugalom, energia, kipihentség és érdeklődést keltő napok.
+szelet: Jókedv | jókedvű és vidám voltál
+szelet: Nyugalom | nyugodt és ellazult voltál
+szelet: Energia | aktívnak és energikusnak éreztél magad
+szelet: Kipihentség | frissen és kipihenten ébredtél
+szelet: Érdeklődés | a napjaid tele voltak érdekes dolgokkal
+~~~
+
 ## Hogyan működik {d}
 
 [modell] A jóllét több egymást erősítő rétegből áll: alvás és energia, a nap hangulati ritmusa, a kapcsolatok minősége, és az, hogy van-e valami, ami vonz. Ha az egyik réteg megbicsaklik (például az alvás), a többi gyakran követi: kevesebb energia, kevesebb kedv a találkozáshoz, kevesebb érdekes élmény.

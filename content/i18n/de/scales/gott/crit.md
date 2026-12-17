@@ -57,6 +57,14 @@ Der letzte Gedanke ist der trügerischste: Nur weil etwas wahr ist, heißt das n
 
 Kritik kann durch Müdigkeit, Hunger, finanziellen Stress, ein wiederkehrendes Thema oder das Gefühl öffentlicher Bloßstellung ausgelöst werden. Ein aufrechterhaltender Kreislauf: Kritik, Verteidigung, noch schärfere Kritik. Ein anderer Kreislauf ist die Anhäufung: Du sagst nichts zu den kleinen Dingen, sagst dann alles auf einmal, und der andere erlebt es als Angriff.
 
+~~~ábra cycle
+cím: Der Kreislauf, der Kritik aufrechterhält
+leírás: Ein möglicher Kreislauf, keine Regel: Auf Kritik folgt Verteidigung, auf Verteidigung noch schärfere Kritik.
+lépés: Kritik | die Beschwerde trifft die Person
+lépés: Verteidigung | der andere schützt sich
+lépés: Schärfere Kritik | die Bitte wird immer noch nicht gehört
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Kritik zeigt sich am häufigsten rund um Haushalt, Geld, Aufmerksamkeit und Aufgaben als Eltern.

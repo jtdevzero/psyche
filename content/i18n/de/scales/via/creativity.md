@@ -27,6 +27,14 @@ Die drei Sätze fragen gleichzeitig nach deiner Denkweise und nach der Rückmeld
 
 [modell] Kreatives Denken wird oft als zwei Bewegungen beschrieben: Zuerst tauchen viele Möglichkeiten auf, dann wählst du die brauchbare aus und arbeitest sie aus. Die erste Phase ist das freie Verknüpfen, die zweite das Abwägen. Wer nur die erste ausführt, sammelt viele halbfertige Ideen; wer nur die zweite, arbeitet genau, aber ohne Neuheit.
 
+~~~ábra flow
+cím: Zwei Bewegungen: viele Ideen, dann Auswahl
+leírás: Ein theoretisches Modell, kein gemessener Wert: Zuerst entstehen viele Möglichkeiten, dann wählst du die brauchbare aus und arbeitest sie aus.
+ikon: lampa
+lépés: Viele Möglichkeiten | freies Verknüpfen
+lépés: Auswählen und ausarbeiten | Abwägen
+~~~
+
 [kutatás] Laut der Übersicht von Beaty und Kolleginnen und Kollegen (2016) arbeiten bei verschiedenen kreativen Aufgaben, von ungewöhnlichen Verwendungsideen bis zur musikalischen Improvisation, zwei Netzwerke des Gehirns zusammen, das System, das von selbst entstehendes Denken unterstützt, und das System, das die zielgerichtete Aufmerksamkeit steuert. Diese Übersicht handelt nicht von deinem Fragebogenwert.
 
 [magyarázat] Was das im Alltag bedeutet: Eine kreative Idee kommt nicht aus einem Mangel an Disziplin, sondern aus dem Wechsel von freiem und bewusst gelenktem Denken. Deine drei Antworten zeigen davon nur, wie vertraut dir diese Arbeitsweise vorkommt.
@@ -92,6 +100,16 @@ Aufrechterhaltender Kreislauf: Aus Angst vor Kritik hältst du deine Ideen zurü
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Für diese Stärke gibt es keinen veröffentlichten Grenzwert. Wenn du die Summe zwischen drei und fünfzehn dennoch in Worte fassen möchtest, können drei weite Bereiche helfen; die habe ich selbst gezogen, in den Handbüchern stehen sie nicht.
+
+~~~ábra bands
+cím: Die Bänder der Summe „Kreativität“
+leírás: Die eigene, weite Einteilung der Seite, in den Handbüchern nicht enthalten: auf der Summe von 3 bis 15 ist 3–7 zurückhaltend, 8–11 mäßig, 12–15 hoch.
+min: 3
+max: 15
+sáv: 7 | Zurückhaltend | 3–7
+sáv: 11 | Mäßig | 8–11
+sáv: 15 | Hoch | 12–15
+~~~
 
 **Zurückhaltende Summe (3–7).** Die Beschreibung passt weniger auf dich. Das ist kein Mangel: Vielleicht ist das Ideenspiel im Alltag nicht dein Gebiet, oder du nennst es anders.
 

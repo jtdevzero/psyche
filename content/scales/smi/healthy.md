@@ -32,6 +32,15 @@ Hiányzik belőle az, hogy valójában mit teszel, és hogy mások mit látnak r
 
 [modell] A mód működése három lépésben írható le. Először észleled, mi zajlik benned: a fáradtságot, a feszültséget, a szomorúságot vagy a vágyat. Másodszor értelmezed: ez melyik résznek a hangja, mire utal, mit kérne. Harmadszor cselekszel: pihensz, kérsz, határt húzol, vagy éppen vállalsz valamit, mert úgy döntöttél. A testi jelzések itt a nyers információ: összeszoruló gyomor, nehéz szemhéj, hirtelen felszökő indulat. Az egészséges működés nem azt jelenti, hogy ezeket nem érzed, hanem azt, hogy van, aki meghallgatja őket.
 
+~~~ábra flow
+cím: Az Egészséges felnőtt három lépése
+leírás: Elméleti modell, nem mért érték: észleled, mi zajlik benned, értelmezed, majd cselekszel.
+ikon: kompasz
+lépés: Észlelsz | fáradtság, feszültség, szomorúság, vágy
+lépés: Értelmezel | melyik rész hangja, mit kérne
+lépés: Cselekszel | pihensz, kérsz, határt húzol
+~~~
+
 [kutatás] Yakın és Arntz célzottan toborzott, viszonylag erős Egészséges felnőtt móddal rendelkező résztvevőkkel készített 45–60 perces interjúkat. A résztvevőket úgy választották ki, hogy a pozitív érzelmeket és az életelégedettséget mérő kérdőíveken magas, a korai maladaptív sémákat és a tüneteket mérőkön alacsony pontot értek el. Az interjúalanyokat arra kérték, hogy segítsenek a képeken látható gyermekmódokon. Három fő téma rajzolódott ki: az Egészséges felnőtt és a sebezhető gyermekmódok közötti kötődés, a felnőtt és a gyermeki érzelmek kifejezése és visszafogása közötti egyensúly, és a követelő, kritizáló hangokkal, illetve a maladaptív megküzdési módokkal szembeni küzdelem. A szerzők szerint a kapcsolat kétirányú: a felnőtt gondoskodást és védelmet ad a gyermekmódoknak, azok pedig spontaneitással és boldogsággal töltik fel a felnőttet.
 
 [magyarázat] Ez célzottan válogatott kvalitatív minta, ezért nem általánosítható. Annyit mutat, hogy az Egészséges felnőtt működése leírható konkrét mozdulatokkal: közel megy a sebezhető részhez, mérlegel a kimondás és a visszatartás között, és nem hagyja, hogy a szigorú hang diktáljon.
@@ -129,6 +138,18 @@ A szociális és anyagi helyzet is számít. Ahol a „nem” kimondása szankci
 ## Alacsony, közepes és magas pontszám {d}
 
 A felület a 2-es, 3-as, 4-es és 5-ös átlagnál húzta meg a sávokat. Ez saját döntés: népességi összehasonlítás és klinikai küszöb nincs mögötte.
+
+~~~ábra bands
+cím: Az Egészséges felnőtt átlagának sávjai
+leírás: Helyi beosztás, nem klinikai küszöb: az 1–6-os átlagon a 2-es, 3-as, 4-es és 5-ös határnál húzódnak a sávok.
+min: 1
+max: 6
+sáv: 2 | Nagyon alacsony | 2-ig
+sáv: 3 | Alacsony | 2–3
+sáv: 4 | Közepes | 3–4
+sáv: 5 | Magas | 4–5
+sáv: 6 | Nagyon magas | 5 fölött
+~~~
 
 **Nagyon alacsony és alacsony (3 alatt).** A gondoskodó, határtartó belső hang az utóbbi időben ritkán szólalt meg. Ez nem hiányosságod jele: lehet, hogy túl nehéz volt az időszak, a szerepeid sokat követelnek, vagy a megszokott minták útját állták a tanulásnak. A tételenkénti mintázat itt hasznosabb az átlagnál: lehet, hogy a szükségleteidet ismered, de a nemet nem tudod kimondani.
 

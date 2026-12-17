@@ -32,6 +32,16 @@ Nem derül ki belőle, hogy a falazás a te túlterheltségedből, a párod hang
 
 [modell] A Gottman-féle modellben a falazás a „négy lovas” negyedik tagja: a hallgató a vita közben elfordul, nem reagál, kivonul. A modell szerint ennek hátterében gyakran a fiziológiai túlterheltség, vagyis az elárasztás áll: a test stresszállapotba kerül, és a gondolkodás beszűkül. Az „elárasztás” ebben a keretben modell-fogalom; az, hogy ez minden falazásnál így van, nem bizonyított.
 
+~~~ábra flow
+cím: Az elárasztástól a falazásig
+leírás: Elméleti modell, nem mért érték: az elárasztás beszűkíti a gondolkodást, ebből jöhet a kivonulás, amelyet a másik elutasításnak élhet meg.
+ikon: ajto
+lépés: Elárasztás | a test stresszállapotba kerül
+lépés: Beszűkülés | a gondolkodás szűkül
+lépés: Falazás | elfordulás, kivonulás
+lépés: A másik oldalán | elutasításnak élheti meg
+~~~
+
 [kutatás] Levenson és Gottman 1983-ban 30 házaspár szívverését, bőrellenállását és más élettani jeleit mérte, miközben egy hétköznapi és egy konfliktusos beszélgetést folytattak. A szerzők szerint a házassági elégedettség varianciájának 60 százalékát magyarázta az élettani „összekapcsolódás” mértéke önmagában. 1985-ös követéses vizsgálatukban 19 pár élettani aktivitása azt jósolta, hogy a három év alatt mennyit csökken az elégedettségük: minél nagyobb volt az általános élettani izgalom 1980-ban, annál többet csökkent a házassági elégedettség.
 
 [kutatás] Gottman és Levenson 1992-ben 73 házaspárt követett, és a szabályozatlan párok a makacsságot és a beszélgetésből való kivonulást többször mutatták, és később nagyobb volt a válás kockázata is. Gottman 1993-as vizsgálatában az instabil párok egyik típusa a „hostile/detached”, a stabilak közt pedig az „avoider” csoport szerepelt.

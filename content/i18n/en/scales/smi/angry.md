@@ -33,6 +33,16 @@ An important distinction: anger is not the same as violence or control. Anger is
 
 [magyarázat] After the outburst, many people feel relief, then guilt or shame. The Punitive Parent mode may reinforce this: "see what you are like." Shame can make you more vulnerable, and vulnerability can become the basis of new anger, so the circle may close.
 
+~~~ábra cycle
+cím: The circle of anger and shame
+leírás: Theoretical model. After an outburst or held-back silence comes relief, then guilt or shame; shame makes you more vulnerable and can become the ground for more anger.
+lépés: A sense of injustice | your need is not counted
+lépés: Fast bodily response | clenched jaw, quickening pulse
+lépés: Outburst or silence | often followed by relief
+lépés: Guilt, shame | "see what you're like"
+lépés: Vulnerability | the ground for more anger
+~~~
+
 [kutatás] In 2005, Lobbestael and colleagues compared sixteen people with borderline personality disorder, sixteen with antisocial personality disorder and sixteen healthy participants using a schema mode questionnaire. In both patient groups, four maladaptive modes became characteristic, among them the Angry Child. The sample was small, and clinical.
 
 [kutatás] In Dunne and colleagues' study of 208 male prisoners, early maladaptive schemas were related to aggression, but once schema modes were also taken into account, the schemas no longer explained any separate variance. Three modes, the Enraged Child, the Impulsive Child and the Bully and Attack mode, predicted aggression. Lewis and colleagues, studying 59 male forensic patients under psychiatric care, found that the questionnaire (SMI) and observer (nurse) ratings of modes were only weakly related, and that the Angry Child mode as rated by observers predicted aggression in the follow-up month, as expected. They also found unexpected associations, including one with the SMI Angry Child mode.

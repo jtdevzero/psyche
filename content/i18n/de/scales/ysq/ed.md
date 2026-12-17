@@ -29,6 +29,16 @@ Ein Schema ist eine Art vorgeladene Erwartung. Du denkst nicht jedes Mal darübe
 
 [példa] Am Dienstag schreibst du deinem Freund, dass du einen furchtbaren Tag hattest. Er antwortet drei Stunden später: „Hi, sorry, ich hatte zu tun, ist alles okay?“ Dein Gedanke: „Es interessiert ihn sowieso nicht wirklich.“ Das Gefühl ist eine dumpfe Traurigkeit, das Körpersignal ein Druck auf der Brust, und deine Hände fühlen sich an, als würden sie schwer. Das Verhalten: Du antwortest „nichts Schlimmes“. Die Folge: Dein Freund ist beruhigt und wendet sich etwas anderem zu, und du machst die Erfahrung, dass es ihn tatsächlich nicht interessiert hat. Deine kurze Antwort hatte daran ebenso ihren Anteil wie die Verspätung deines Freundes.
 
+~~~ábra cycle
+cím: Der Kreislauf der Dienstagsnachricht
+leírás: Ein fiktives Beispiel aus dem Kapitel, keine Regel: Aus dem Gedanken werden Gefühl und Körpersignal, daraus Verhalten, und die Folge kann die Erwartung bestätigen.
+lépés: Gedanke | „Es interessiert ihn eh nicht wirklich.“
+lépés: Gefühl | dumpfe Traurigkeit
+lépés: Körpersignal | Enge in der Brust
+lépés: Verhalten | „nichts Ernstes“
+lépés: Folge | der Freund wendet sich anderem zu, die Erwartung festigt sich
+~~~
+
 In diesem Beispiel meint es niemand böse. Dein Freund war beschäftigt und konnte deiner Nachricht glauben. Der Kreislauf funktioniert, weil die Erwartung beeinflusst, was du sagst, und die Reaktion des anderen bestätigt, was du ohnehin dachtest. Die Übungen dieses Kapitels versuchen, an genau dieser Stelle eine kleine Pause einzubauen.
 
 ## Wie es entstehen kann {d}
@@ -124,6 +134,16 @@ Die Bewältigungsmuster rund um das Schema sind keine Fehler. Sie waren einmal v
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Die Skala bewegt sich zwischen 1 und 6. Wir unterscheiden drei Bereiche: niedrig (unter etwa 2,7), mittel und hoch (über etwa 4,3). Die Grenzen markieren das untere und das obere Drittel des Bereichs von 1 bis 6. Das ist eine lokale redaktionelle Konvention, kein veröffentlichter klinischer Grenzwert.
+
+~~~ábra bands
+cím: Die Bänder des Durchschnitts „Emotionale Entbehrung“
+leírás: Eine lokale redaktionelle Konvention, kein veröffentlichter klinischer Grenzwert: auf dem Durchschnitt von 1 bis 6 ist unter 2,7 niedrig, zwischen 2,7 und 4,3 mittel, über 4,3 hoch.
+min: 1
+max: 6
+sáv: 2.7 | Niedrig | unter 2,7
+sáv: 4.3 | Mittel | 2,7–4,3
+sáv: 6 | Hoch | über 4,3
+~~~
 
 **Niedrig.** Die meisten Items treffen auf dich nicht zu. Typischerweise hast du das Gefühl, dass es jemanden gibt, den du bitten kannst, wenn du etwas brauchst, und dass du es in der Regel auch bekommst. Das heißt nicht, dass du nie einen Mangel spürst, nur dass es nicht die wiederkehrende Stimme ist.
 

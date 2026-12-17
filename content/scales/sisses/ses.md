@@ -119,6 +119,14 @@ Az alábbi tartományokat az oldal rendezte az átlag köré; folyóiratból át
 
 A gázpedál (SES) mellett két fék szerepel a modellben: az egyik a kudarctól való félelem (SIS1), a másik a környezet és a következmények érzékelése (SIS2). Mivel egymástól függetlenül ingadoznak, a három érték külön-külön mond valamit, összeadva viszont semmit. Egy magas SES mellé társulhat erős fék, és ilyenkor az izgalom könnyen indul, de gyorsan el is akad.
 
+~~~ábra wheel
+cím: A kettős kontroll három skálája
+leírás: Elméleti modell: a SES a gázpedál, a SIS1 és a SIS2 két fék; a három érték külön mond valamit, összeadni nem érdemes.
+szelet: SES | gázpedál, az izgalom fokozása
+szelet: SIS1 | fék: a kudarctól való félelem
+szelet: SIS2 | fék: a környezet és a következmények érzékelése
+~~~
+
 ## Esetek
 
 Dániel, Márk és Tamás kitalált szereplők, nem létező embereket takarnak. Nálad máshogy is lehet.

@@ -119,6 +119,16 @@ Die Vitalität ins Wanken bringen können vor allem eine lange Frist, eine dring
 
 Für die Subskala Vitalität gibt die App keinen eigenen Bereich an. Die folgenden drei Bereiche für den Mittelwert von 0 bis 6 entlehne ich den Orientierungswerten der gesamten Skala, es sind keine Normen.
 
+~~~ábra bands
+cím: Orientierungsbereiche für Vitalität
+leírás: Die drei Bereiche des Mittelwerts 0–6: bis 2,88 niedrig, zwischen 2,88 und 4,66 mittel, über 4,66 hoch. Die Grenzen sind Richtwerte der Gesamtskala aus einer ausländischen Stichprobe, keine Subskalen-Normen und keine ungarischen Daten.
+min: 0
+max: 6
+sáv: 2,88 | Niedrig | bis 2,88
+sáv: 4,66 | Mittel | 2,88–4,66
+sáv: 6 | Hoch | über 4,66
+~~~
+
 **Niedrig (unter 2,9).** Deine Energie nimmt bei der Arbeit oft ab, die Morgen sind schwer. Das kann auch ein Zeichen momentaner Überlastung sein.
 
 **Mittel (2,9–4,7).** Es gibt gute und schwere Tage, deine Reserve reicht meistens aus.

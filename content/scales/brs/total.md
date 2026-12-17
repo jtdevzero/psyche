@@ -34,6 +34,15 @@ A BRS a reziliencia legszűkebb értelmezését használja: a stressz utáni vis
 
 [modell] A veszteség utáni pályákat gyakran négy szemléltető mintával írják le (a BRS ezek közül csak a visszatérés sebességét érinti). Az *ellenálló* pálya: a működés alig zavarodik meg. A *felépülő* pályán a működés egy időre romlik, majd fokozatosan visszatér. A *tartós* pályán a nehézség hónapokig-évekig megmarad. A *késleltetett* pályán a megterhelés csak később jelenik meg. Ez szemléltető modell, nem besorolás: a saját utad több mintából is állhat. Bonanno 2004-es áttekintésének absztraktja azt rögzíti, hogy az ellenállás a felépüléstől különálló pálya, és hogy a reziliencia többféle úton alakulhat; a négy minta részletes leírása a cikk teljes szövegében van, ezt itt nem az absztrakt igazolja.
 
+~~~ábra wheel
+cím: A veszteség utáni négy szemléltető pálya
+leírás: Szemléltető modell, nem besorolás és nem adat: a saját utad több mintából is állhat. A BRS ezek közül csak a visszatérés sebességét érinti.
+szelet: Ellenálló | a működés alig zavarodik meg
+szelet: Felépülő | a működés egy időre romlik, majd visszatér
+szelet: Tartós | a nehézség hónapokig-évekig megmarad
+szelet: Késleltetett | a megterhelés csak később jelenik meg
+~~~
+
 [kutatás] Bonanno áttekintése szerint a veszteség vagy lehetséges trauma utáni reziliencia gyakoribb, mint azt a szakirodalom hosszú ideig gondolta, és többféle, néha váratlan úton is kialakulhat. Aburn és munkatársai (2016) száz empirikus cikk áttekintése alapján megállapították, hogy a reziliencia fogalmának nincs egyetemesen elfogadott meghatározása.
 
 [magyarázat] Ezért a BRS csak azt mutatja, hogyan látod a saját talpra állásod.
@@ -119,6 +128,16 @@ A skála tartalma akkor aktiválódik, ha váratlan veszteség, munkahelyi kudar
 ## Alacsony, közepes és magas pontszám {d}
 
 A kérdőív három sávot használ: 3,00 alatt alacsony, 3,00–4,30 átlagos, 4,30 fölött magas. A kérdőív ezeket a skála szerzőinek tájékozódó sávjaiként közli, de a hivatkozott közlemény absztraktja a határokat nem tartalmazza, így forrásból nem igazoltuk őket. Magyar norma nincs, ezért csak tájékozódásra használd őket.
+
+~~~ábra bands
+cím: A BRS három tájékozódó sávja
+leírás: A kérdőív tájékozódó sávjai az 1–5 átlagon; a határokat forrásból nem igazoltuk, magyar norma nincs.
+min: 1
+max: 5
+sáv: 3 | Alacsony | 3 alatt
+sáv: 4.3 | Átlagos | 3–4,3
+sáv: 5 | Magas | 4,3 fölött
+~~~
 
 **Alacsony (3,00 alatt).** A nehéz események után lassabban vagy nehezebben érzed magad újra a régi önmagad. Ez a mostani helyzetedet írja le, nem a jellemedet, és az alacsony szám mögött néha kimerültség áll.
 

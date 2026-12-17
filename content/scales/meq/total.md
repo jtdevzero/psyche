@@ -71,6 +71,17 @@ A feszültség a hétfő reggeli korai órákban, az éjszakai műszakoknál, az
 
 [modell] A kör: későn fekszel, korán kelsz, alvásdeficit keletkezik, a hétvégén pótolod, ezzel a hétfői beállás megint nehéz. A kerék a késői típusoknál különösen könnyen forog.
 
+~~~ábra cycle
+cím: A hétfői beállás köre
+leírás: Egy lehetséges kör: a késői fekvés és a korai kelés alvásdeficitet okoz, a hétvégi pótlás után a hétfői beállás újra nehéz.
+ikon: hullam
+lépés: Késői fekvés | az esti éberség még tart
+lépés: Korai kelés | a munka vagy az iskola ezt kívánja
+lépés: Alvásdeficit | hétközben felgyűlik
+lépés: Hétvégi pótlás | későbbi kelés
+lépés: Nehéz hétfő | újra korán kell beállni
+~~~
+
 [kutatás] Henderson és munkatársai hét vizsgálatot áttekintő szisztematikus áttekintése szerint a társas jetlag és a mentális egészség kapcsolata fiatalok körében nem egyértelmű, az eredmények ellentmondásosak voltak, de a klinikai és a szezonális depresszióval találtak összefüggést, női résztvevőknél és a magas szélességi fokú régiókban.
 
 [magyarázat] A kutatás tehát óvatosságra int: nem állítható, hogy a késői típus önmagában rosszabb lelki állapotot jelentene.

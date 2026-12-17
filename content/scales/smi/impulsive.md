@@ -34,6 +34,15 @@ Amit a pontszám nem mutat meg: nem mér hiperaktivitást, figyelemzavart, függ
 
 Az Impulzív gyermek működése gyakran egy négy lépéses körben írható le. Először valami belső feszültség jelenik meg: unalom, szorongás, egy sértés, egy fájó csend. Másodszor a figyelem beszűkül, és a cél egyetlen dolog lesz: a feszültség megszüntetése, lehetőleg most. Harmadszor megtörténik a cselekvés (vásárlás, üzenet, evés, kilépés a megbeszélésből, még egy epizód, még egy pohár). Negyedszer rövid megkönnyebbülés következik, majd a megbánás vagy a szégyen, amely új feszültséget hoz. A kör ettől lesz önfenntartó: a megbánás kényelmetlen, és a kényelmetlenség ugyanazt a lépést hívja elő.
 
+~~~ábra cycle
+cím: Az Impulzív gyermek négy lépéses köre
+leírás: Elméleti modell, nem mért érték: belső feszültség, beszűkülés, cselekvés, majd megbánás vagy szégyen, ami új feszültséget hoz.
+lépés: Feszültség | unalom, szorongás, sértés, fájó csend
+lépés: Beszűkülés | a cél: a feszültség megszüntetése, most
+lépés: Cselekvés | vásárlás, üzenet, evés, kilépés
+lépés: Megbánás | rövid megkönnyebbülés után szégyen
+~~~
+
 [példa] Tímea éjfél után dolgozik egy beadandón. Fél tizenkettőkor már a harmadik hírportált nyitja meg, mert a tervezett bekezdés nehéznek tűnik. Egy óra múlva új tabot nyit, és rendel valamit, ami másnap megjön. A feladat is megvan egy része, de a fáradtság és a szégyen is. A mód ilyenkor a nehézség elől indul el, és ezt nem a lustaság magyarázza.
 
 [kutatás] Cyders és Smith 2008-as áttekintő tanulmánya a „sürgetés” (urgency) két rokon vonását írja le: az ember hajlamos elhamarkodott, rosszul átgondolt cselekvésre, ha erős pozitív vagy negatív érzelmi állapotban van. A szerzők szerint ezek a vonások elkülönülnek az elhamarkodott cselekvés más hajlamaitól, és külön szerepet játszanak az olyan problémás viselkedésekben, mint az alkoholfogyasztás, a falásroham, a drogfogyasztás és a kockázatos szexuális viselkedés.
@@ -135,6 +144,18 @@ A túlkompenzáló szigor előfordul: a Büntető szülő módja megszólalhat, 
 ## Alacsony, közepes és magas pontszám {d}
 
 A sávok (2, 3, 4 és 5 pontnál húzódnak: 2 alatt nagyon alacsony, 2–2,99 alacsony, 3–3,99 közepes, 4–4,99 magas, 5 vagy több nagyon magas) helyi megállapodások, nem klinikai küszöbök. Öt tételnél egy válasz 0,2-et mozdít az átlagon.
+
+~~~ábra bands
+cím: Az Impulzív gyermek átlagának sávjai
+leírás: Helyi megállapodás, nem klinikai küszöb: az 1–6-os átlagon a sávok a 2, 3, 4 és 5 pontnál húzódnak.
+min: 1
+max: 6
+sáv: 2 | Nagyon alacsony | 2-ig
+sáv: 3 | Alacsony | 2–3
+sáv: 4 | Közepes | 3–4
+sáv: 5 | Magas | 4–5
+sáv: 6 | Nagyon magas | 5 fölött
+~~~
 
 **Nagyon alacsony és alacsony (3 alatt).** Ritkán vagy csak néha jellemző, hogy a pillanatnyi vágy irányít. Ez nem feltétlenül jó hír: aki sosem enged a spontaneitásnak, annak a Boldog gyermek módját is érdemes megnézni. Az alacsony pontszám lehet józan önuralom, de lehet merev szabálykövetés is.
 

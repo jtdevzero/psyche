@@ -30,6 +30,18 @@ A CSI-4 a globális elégedettséget méri: egyetlen számot ad. Nem mutatja meg
 
 [modell] A kapcsolati elégedettség tehát lehet alacsony azért, mert kevés a jó, vagy azért, mert sok a nehéz. A két eset más-más lépést kíván: az elsőnél több közös jó élmény, a másodiknál a feszültség kezelése segíthet.
 
+~~~ábra matrix
+cím: Kevés a jó, vagy sok a nehéz?
+leírás: Elméleti modell, nem mért érték. A közömbös és az ambivalens kapcsolat ugyanarra az egydimenziós pontszámra kerülhet, de más lépést kíván: több közös jó élményt, illetve a feszültség kezelését.
+x: Nehéz (negatív minőség)
+y: Jó (pozitív minőség)
+negyed: Sok jó, kevés nehéz | elégedett kapcsolat
+negyed: Sok jó, sok nehéz | ambivalens: a feszültség kezelése segít
+negyed: Kevés jó, kevés nehéz | közömbös: közös jó élmények hiányoznak
+negyed: Kevés jó, sok nehéz | a nehéz dominál
+kiemelés: 2,3
+~~~
+
 [modell] Egy lehetséges kör: nehéz téma kerül elő („megint a pénz”), a gondolat: „úgysem értjük meg egymást”; az érzés elnehezülés, a test összehúzódik, a válasz csend vagy rövid mondat. A másik ezt távolságként olvassa, és ő is visszahúzódik. A következmény kevesebb közös beszélgetés, ami a következő kérdőívben alacsonyabb elégedettségként jelenhet meg.
 
 [magyarázat] Mivel a CSI-4 egyetlen számot ad, ez a megkülönböztetés rád marad. Egy kérdés segíthet: kevés a jó, vagy sok a nehéz? Ha mindkettő halvány, a kapcsolat inkább közömbös; ha a jó és a nehéz is erős, inkább ambivalens (Rogge és mtsai szerint a kettő eltérő). A közömbösnél a közös jó élmények hiányát, az ambivalensnél a feszültség kezelését érdemes először megnézni.

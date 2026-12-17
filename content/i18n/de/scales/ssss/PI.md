@@ -68,6 +68,15 @@ Der letzte Satz ist der ruhige Strang, weder zu stark noch zu zurückgezogen.
 
 Der aufrechterhaltende Kreislauf kann zweierlei sein. Wenn du dich auf Selbstsicherheit stützt und das aufgeht, festigt sich das Bild, und du bittest seltener um Hilfe. Wenn das unabhängige Auftreten dazu führt, dass sich das Gegenüber ausgeschlossen fühlt, wächst die Distanz, und das unabhängige Ich fühlt sich wieder bestätigt.
 
+~~~ábra cycle
+cím: Der Kreislauf des unabhängigen Selbstbilds
+leírás: Eine Richtung des Kreislaufs: Wegen des unabhängigen Stils fühlt sich der andere ausgeschlossen, die Distanz wächst, und das unabhängige Selbst fühlt sich erneut bestätigt. Ein möglicher Verlauf.
+lépés: Unabhängiger Stil | Selbstsicherheit, Eigenständigkeit
+lépés: Der andere bleibt außen vor | fühlt sich nicht dazugehörig
+lépés: Die Distanz wächst | weniger gemeinsames Erleben
+lépés: Erneut bestätigt | das unabhängige Selbst fühlt sich im Recht
+~~~
+
 Nach der Forschung ist die Kommunikation in der Beziehung hier entscheidend. Nach Mallorys Metaanalyse, die 93 Studien zusammenfasst, hing die sexuelle Kommunikation von Paaren positiv sowohl mit der sexuellen (r = 0,43) als auch mit der Beziehungszufriedenheit (r = 0,37) zusammen, und die Qualität der Kommunikation zeigte einen stärkeren Zusammenhang als ihre Häufigkeit. Das handelt nicht vom stark-unabhängigen Selbstbild, deutet aber darauf hin, dass dieselbe Selbstsicherheit anders wirkt, wenn du auch dem anderen gegenüber offen bleibst.
 
 ## Lebensbereiche

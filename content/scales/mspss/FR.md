@@ -57,6 +57,16 @@ A szükséglet a hovatartozás és a megértés, vagyis hogy olyan emberek vegye
 
 Egy sikeres vagy kudarcos esemény után, születésnapon, hosszabb közös szünet után, vagy amikor valakinek segítség kellene. A fenntartó kör: ritkábban írsz, a barátok kevesebbet tudnak rólad, a kapcsolatok felszínesebbek lesznek, és ezt megerősítésnek veszed arra, hogy nincs kire számítani.
 
+~~~ábra cycle
+cím: A távolodó barátságok köre
+leírás: Egy lehetséges kör, nem szabály. Ritkábban írsz, a barátok kevesebbet tudnak rólad, a kapcsolatok felszínesebbek lesznek, és ezt megerősítésnek veszed arra, hogy nincs kire számítani.
+ikon: kor
+lépés: Ritkábban írsz | kevesebb kapcsolattartás
+lépés: Kevesebbet tudnak rólad | a barátok nem tudják, mi van veled
+lépés: Felszínesebb kapcsolat | távolodás
+lépés: „Nincs kire számítani” | megerősítésnek érzed
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** A barátok külön támogatást adhatnak a párkapcsolat mellett, főleg konfliktusnál: van, amit könnyebb egy barátnak elmondani, mint a párnak.

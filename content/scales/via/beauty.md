@@ -32,6 +32,15 @@ Ez a kérdőív nem a hivatalos VIA-eszköz, és a magyar változat validálás�
 
 [modell] A szépség iránti érzékenység három mozzanatra bontható: észreveszed, megállsz, és engeded, hogy hasson. Az első figyelmet kíván, a második időt, a harmadik némi bátorságot, mert a megérintődés kiszolgáltatottá tesz. Aki sietős, az gyönyörű környezetben is átrohan mellette.
 
+~~~ábra flow
+cím: A szépség három mozzanata
+leírás: A szépség iránti érzékenység három mozzanatra bontható. A hatás nem feltétlenül nyugalom: lehet meghatódottság, csodálat, vágyakozás vagy kicsinység-érzés.
+ikon: szem
+lépés: Észreveszed | ehhez figyelem kell
+lépés: Megállsz | ehhez idő kell
+lépés: Engeded, hogy hasson | ehhez némi bátorság kell
+~~~
+
 A hatás nem feltétlenül nyugalom. Gyakran meghatódottság, csodálat, néha fájdalmas vágyakozás vagy egyfajta kicsinység-érzés.
 
 [kutatás] Piff és munkatársai (2015) öt vizsgálatban (összesen 2078 fő) a csodálat átélése, például egy magas fák közötti állás, kisebb énérzést váltott ki, és növelte az adakozást, a segítőkészséget, és csökkentette a jogosultság-érzést. Bai és munkatársai (2017) hat vizsgálatban (2137 fő) szintén azt találták, hogy a csodálat csökkenti az „én fontos” érzést, és ez a közösségi bekapcsolódás növekedéséhez vezetett, több kultúrában, eltérő mértékben.

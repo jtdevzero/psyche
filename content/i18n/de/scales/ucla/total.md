@@ -25,6 +25,15 @@ Was fehlt: die Zahl und Qualität deiner Beziehungen, der Grund für das konkret
 
 [modell] Der Mechanismus kann ein Kreislauf sein: Durch die Einsamkeit wirst du wachsamer und vorsichtiger, andere können das als Distanziertheit lesen, dadurch gibt es weniger Verbundenheit, und die Einsamkeit wird dauerhafter. Der Kreislauf lässt sich an jedem Punkt durchbrechen: bei der Aufmerksamkeit, beim Verhalten oder bei den Beziehungen.
 
+~~~ábra cycle
+cím: Der Kreislauf der Einsamkeit
+leírás: Ein möglicher Kreislauf, keine Regel: Einsamkeit macht wachsamer, andere können das als Distanz lesen, es gibt weniger Verbindung, und die Einsamkeit wird beständiger.
+lépés: Einsamkeit | die Gesellschaft fehlt
+lépés: Wachsamkeit | du wirst vorsichtiger
+lépés: Distanz | andere können es so lesen
+lépés: Weniger Verbindung | die Einsamkeit wird beständiger
+~~~
+
 [kutatás] Nach der Metaanalyse von Holt-Lunstad und Kolleginnen und Kollegen (2015) hingen sowohl Einsamkeit als auch soziale Isolation mit einer höheren Wahrscheinlichkeit für frühen Tod zusammen (bei Einsamkeit OR = 1,26 in den kontrollierten Studien); das ist ein durchschnittliches Ergebnis auf Gruppenebene.
 
 [magyarázat] Die Ergebnisse stammen vor allem aus älteren, westlichen Stichproben; ob dasselbe bei dir genau so funktioniert, können wir nicht wissen.

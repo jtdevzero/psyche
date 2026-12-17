@@ -34,6 +34,16 @@ Egy konkrét helyzetről, például egy vizsgáról vagy tárgyalásról nem mon
 
 Egy kör így nézhet ki: nehéz feladat, a „megoldom” érzés, több kísérlet, siker, még erősebb bizalom. A lefelé tartó kör: nehéz feladat, „nem bírom”, kerülés vagy gyors feladás, a feladat nem sikerül, a hit megerősödik.
 
+~~~ábra cycle
+cím: A felfelé tartó kör
+leírás: Egy lehetséges lefutás, nem mért összefüggés: a nehéz feladatból sikeres kísérlet, abból pedig erősebb bizalom lehet.
+lépés: Nehéz feladat | akadály, elsőre ijesztő munka
+lépés: „Megoldom” | a hit, hogy menni fog
+lépés: Több kísérlet | részekre bontva haladsz
+lépés: Siker | saját, átélt tapasztalat
+lépés: Erősebb bizalom | a következő feladatnál is
+~~~
+
 [kutatás] Schönfeld és munkatársai (2019) 2160 kínai egyetemistát követtek három időpontban, egyéves különbséggel. A napi stressz összefüggött a depressziós, szorongásos és stressztünetek növekedésével és a jóllét csökkenésével, és az énhatékonyságon keresztüli közvetett utak mindkét irányban (pozitív és negatív lelki egészség) szignifikánsak voltak. A szerzők szerint az énhatékonyság a beavatkozásokban és a megelőzésben is érdemes célpont. Ez egyetemista minta, és a közvetítő hatás nagyságát nem tudjuk magyar felnőttekre vonatkoztatni.
 
 ## Honnan alakulhat ki {d}
@@ -99,6 +109,16 @@ Az énhatékonyság új, nem rutinfeladatnál, váratlan fordulatnál, kudarc ut
 ## Alacsony, közepes és magas pontszám {d}
 
 A három sáv (25 alatt, 25–34, 35 fölött) csak tájékozódásra szolgál. A kérdőív bevezetője szerint 25 nemzetközi minta átlaga körülbelül 29,5, szórása körülbelül 5,3; ebből a 25 nagyjából az átlagnál egy szórással alacsonyabb, a 35 nagyjából egy szórással magasabb érték. Ezt az átlagot és szórást forrásból nem tudtuk ellenőrizni, ezért tájékoztató adatnak tekintsd, és magyar norma sincs.
+
+~~~ábra bands
+cím: Az énhatékonyság-összeg sávjai
+leírás: Tájékozódó, helyi beosztás a 10–40-es összegre: 25 alatt alacsonyabb, 25–34 átlagos, 35 fölött magasabb. Nem klinikai határérték, magyar norma nincs.
+min: 10
+max: 40
+sáv: 25 | Alacsonyabb | 25 alatt
+sáv: 35 | Átlagos | 25–34
+sáv: 40 | Magasabb | 35-tól
+~~~
 
 **Alacsonyabb (25 alatt).** Az állítások jelentős része nem igaz rád, vagy csak ritkán. Ez a mostani bizalmadat írja le, és kapcsolódhat kimerültséghez vagy bizonytalan időszakhoz, de ez nem mért összefüggés. Ha ez mellett lehangoltság vagy reménytelenség is van, érdemes beszélni valakivel.
 

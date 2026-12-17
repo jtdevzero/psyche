@@ -36,6 +36,15 @@ A játékos hozzáállásban a kapcsolat fő értéke a könnyedség és a szaba
 
 Egy lehetséges kör: a közelség szűknek tűnik, ezért távolságot tartasz; ez csökkenti a feszültséget, de a másik bizonytalanabb lesz; az ő követelőzése megerősíti, hogy jobb szabadnak maradni.
 
+~~~ábra cycle
+cím: A távolságtartás köre
+leírás: Egy lehetséges kör, nem szabály: a távolság csökkenti a feszültséget, de a másik bizonytalanabb lesz, és az ő követelőzése megerősíti a távolságot.
+lépés: Szűk a közelség | távolságot tartasz
+lépés: Kisebb feszültség | a másik bizonytalanabb lesz
+lépés: Követelőzés | a másik részéről
+lépés: Megerősödik a távolság | „jobb szabadnak maradni”
+~~~
+
 [kutatás] Hammock és Richardson vizsgálatában a Ludus a kapcsolatok minden szakaszához kötődött: a ludikus hozzáállás együtt járt azzal, hogy nem foglalkoztatta a partner hűsége, rövidebb, kevésbé elkötelezett kapcsolatokkal, és pozitív érzésekkel a kapcsolat megszűnésekor (Hammock és Richardson, 2011).
 
 [magyarázat] Ebből nem az következik, hogy a ludikus ember nem szeret: a szerzők a stílus és a kapcsolati tapasztalatok összefüggését írják le, ok-okozatról a keresztmetszeti adat nem dönt.

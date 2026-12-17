@@ -104,6 +104,16 @@ Ausfälle sind häufig bei Routineaufgaben, beim Essen, beim Fahren, am Handy un
 
 Die Grenzen sind nur Festlegungen dieser Seite, eine Norm steht nicht dahinter.
 
+~~~ábra bands
+cím: Die drei lokalen Bereiche der Präsenz
+leírás: Lokale Einteilung, kein veröffentlichter Grenzwert. Beim Durchschnitt von 1 bis 6 bedeutet bis 3 häufigen Autopiloten, über 3 und unter 4,5 mittlere Präsenz, ab 4,5 starke Präsenz.
+min: 1
+max: 6
+sáv: 3 | häufiger Autopilot | bis 3
+sáv: 4,5 | mittlere Präsenz | 3–4,5
+sáv: 6 | starke Präsenz | ab 4,5
+~~~
+
 **Niedriger (3 oder weniger).** Du gerätst oft in den mechanischen Modus. Das ist in belasteten Zeiten häufig; es lohnt sich zu schauen, was deine Aufmerksamkeit wegnimmt.
 
 **Mittel (über 3, unter 4,5).** Die Gegenwärtigkeit hängt von der Situation ab: Bei manchen Tätigkeiten passt du gut auf, bei anderen schaltest du ab.

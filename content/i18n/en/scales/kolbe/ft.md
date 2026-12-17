@@ -29,6 +29,16 @@ This does not reveal how conscientious, compulsive or skilled an organizer you a
 
 [modell] One possible cycle: order reduces uncertainty, which makes you efficient, so you cling even more to the system, and an unexpected change becomes harder and harder. On the opposite side, someone who is resistant in this mode feels constraint as a burden, runs on many threads at once, and often leaves many half-finished things behind.
 
+~~~ábra cycle
+cím: The circle of order
+leírás: One possible loop, not a rule. Order reduces uncertainty, which makes you efficient, and you hold on to the system even more, so unexpected change gets harder.
+lépés: Order | list, folder, schedule
+lépés: Less uncertainty | you know what comes next
+lépés: Efficiency | the steps follow each other logically
+lépés: Holding on to the system | even more order
+lépés: Harder to change | the unexpected disturbs more and more
+~~~
+
 [modell] In the Kolbe view, the Follow Thru and the flexible, many-threaded style are both valuable; the tension arises from their mixing. In a team where one member writes lists and another improvises, finding the common tempo is the task.
 
 [kutatás] A 2009 series of experiments (Ophir and colleagues) showed the distractor sensitivity of people who use several media in parallel; a later paper with two replications and a meta-analysis (Wiradhany and Nieuwenstein, 2017) cast doubt on the association in laboratory tasks.

@@ -103,6 +103,16 @@ Empfindliche Punkte sind Schichtarbeit, die Ankunft eines kleinen Kindes, Reisen
 
 Die Grenzen sind lokale Vereinbarungen, keine Normen.
 
+~~~ábra bands
+cím: Die drei Bereiche der gemeinsamen Zeit
+leírás: Eine lokale Vereinbarung, kein veröffentlichter Grenzwert: 0–3 Punkte selten, 4–8 mittel, 9–12 häufig. Kein Bereich ist ein Wert oder ein Fehler; wegen der Zwangswahl ergeben die fünf Sprachen immer zusammen 30.
+min: 0
+max: 12
+sáv: 4 | Selten | 0–3
+sáv: 9 | Mittel | 4–8
+sáv: 12 | Häufig | 9–12
+~~~
+
 **Selten (0–3).** Gemeinsame Zeit war selten deine erste Wahl. Möglicherweise sind andere Kanäle stärker, oder das Zusammensein fehlt dir im Moment nicht.
 
 **Mittel (4–8).** Aufmerksamkeit und gemeinsame Zeit sind wichtig, aber nicht das Einzige, was wesentlich ist. Das ist der häufigste Bereich.

@@ -33,6 +33,17 @@ Research distinguishes two faces, and it is worth knowing them, because the mode
 
 [modell] Schema therapy theory ties these two faces together in a loop. The trigger is a small insult: criticism, being overlooked, someone else's success, being caught in a mistake. This touches the inner vulnerable layer (the feeling of "I'm not enough" or "I don't matter") and sets off an immediate unpleasant wave: heat, tension, a knot in the stomach. The mode offers the opposite in response: superiority, belittling, control. The tension does ease then, since confidence replaces the pain. The effect is short, because the vulnerable feeling got no response.
 
+~~~ábra cycle
+cím: The cycle of superiority
+leírás: One possible cycle according to schema therapy theory, not a rule: superiority brings momentary relief, but the vulnerable feeling gets no answer.
+ikon: pajzs
+lépés: Small slight | criticism, being overlooked, someone else's success
+lépés: Vulnerable feeling | "I am not enough", heat, a knot in the stomach
+lépés: Superiority | belittling, taking control
+lépés: Brief relief | the vulnerable feeling got no answer
+lépés: Loneliness, a new slight | others seek you out less, or hit back
+~~~
+
 [modell] Dieckmann and Behary (2015), writing from the schema therapy perspective about patients with narcissistic personality disorder, describe that they respond to a wounded self-image with vulnerable emotions, but often don't show them. Instead they move into a coping mode, such as the Self-Aggrandizer and the Detached Self-Soother, in which superior self-presentation and compulsive, addiction-like behavior serve a self-regulating role.
 
 [kutatás] Back and colleagues (2013) described two paths by which someone for whom it is important maintains a large self-image: one is seeking admiration, the other rivalry, that is, putting down competitors. The two strivings are positively related, but have different consequences, especially in friendships and romantic relationships. [magyarázat] Of the mode's questionnaire items, "I look down on the weak" is closer to the second direction, "I am better than most people" more to the first; the questionnaire, however, does not separate the two.

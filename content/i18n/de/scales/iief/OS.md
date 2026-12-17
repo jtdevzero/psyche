@@ -31,6 +31,15 @@ Die Items fragen nach einer „partnerschaftlichen sexuellen Beziehung“ und na
 
 Zufriedenheit setzt sich in der Regel aus mehreren Strängen zusammen. Der eine ist die körperliche Funktion: Wenn Erregung, Verlangen, Aufrechterhaltung oder Befriedigung haken, kann auch die Zufriedenheit sinken. Der zweite ist die Beziehung: Vertrauen, ausgesprochene Wünsche, wie gesehen du dich fühlst. Der dritte ist der Vergleich: was du für „genug“ hältst, woran du dich misst, was du gelesen oder gesehen hast. Der vierte ist der augenblickliche Zustand: Erschöpfung, Stress, Schlaf, Medikamente.
 
+~~~ábra wheel
+cím: Die vier Fäden der Zufriedenheit
+leírás: Zufriedenheit besteht meist aus mehreren Fäden: der körperlichen Funktion, der Beziehung, dem Vergleich und dem augenblicklichen Zustand. Ein theoretischer Rahmen, kein gemessener Wert.
+szelet: Körperliche Funktion | Erregung, Lust, Aufrechterhaltung, Befriedigung
+szelet: Beziehung | Vertrauen, ausgesprochene Bedürfnisse, sich gesehen fühlen
+szelet: Vergleich | was du für genug hältst, womit du dich vergleichst
+szelet: Augenblicklicher Zustand | Erschöpfung, Stress, Schlaf, Medikamente
+~~~
+
 [kutatás] In einer Längsschnittstudie mit 87 Personen über achtzehn Monate veränderten sich sexuelle und Beziehungszufriedenheit gleichzeitig, und ein Teil der Veränderung ließ sich durch die Qualität der intimen Kommunikation erklären; die Richtung der Ursache in einem der Fälle konnte der Autor nicht bestätigen (Byers, 2005). In einer dreizehnmonatigen Studie mit 145 Paaren verstärkten sich intimitätsausdrückende Verhaltensweisen und die sexuelle sowie die Beziehungszufriedenheit gegenseitig (Beaulieu et al., 2023).
 
 [magyarázat] Das sind Ergebnisse zu Paaren und Gruppen, über dich sagen sie nichts Genaues. Sie bestätigen aber, dass Gespräch und Zärtlichkeit ein Bestandteil des Sexuallebens sind und nicht bloß seine Begleiter.
@@ -77,6 +86,17 @@ Meist geht eine Veränderung voraus: ein Neugeborenes, eine hektische Zeit bei d
 ## Niedriger, mittlerer und hoher Punktwert {d}
 
 Die vier Bereiche (2–3, 4–5, 6–7, 8–10) haben wir im Verhältnis der möglichen Summen gezogen; sie stammen nicht aus der klinischen Fachliteratur und sind bei zwei Items von vornherein grobkörnig.
+
+~~~ábra bands
+cím: Die vier Bänder der allgemeinen Zufriedenheit
+leírás: Eine lokale Vereinbarung, kein veröffentlichter Grenzwert: Die Summe der zwei Aussagen liegt zwischen 2 und 10; 2–3 niedrig, 4–5 mittel, 6–7 gut, 8–10 hoch. Bei nur zwei Aussagen sind die Bänder grob.
+min: 2
+max: 10
+sáv: 4 | Niedrig | 2–3
+sáv: 6 | Mittel | 4–5
+sáv: 8 | Gut | 6–7
+sáv: 10 | Hoch | 8–10
+~~~
 
 **Niedrig (2–3).** Du bist in letzter Zeit unzufrieden. Das ist ein Wert, kein Urteil: Es lohnt sich zu schauen, welcher Strang am meisten fehlt (Körper, Beziehung, Erwartung, augenblicklicher Zustand). Wenn dich auch die körperliche Funktion beunruhigt, sind Hausarzt oder Hausärztin, Urologe oder Urologin oder eine Sexualtherapeutin bzw. ein Sexualtherapeut ein guter erster Schritt.
 

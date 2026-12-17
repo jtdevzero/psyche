@@ -81,6 +81,14 @@ Mindegyik mondat mögött van valós igény, de a „mindenki más” torzít: a
 
 Fenntartó körként működik a kerülés is: ha kihagyod a helyzeteket, megmarad a félelem, mert nem derül ki, hogy kibírható. A kontroll is fenntartja: a folyamatos figyelés elvonja a figyelmet a másikról és a közösen átéltről.
 
+~~~ábra cycle
+cím: A kerülés köre
+leírás: Kerülésnél megmarad a félelem, mert nem derül ki, hogy a helyzet kibírható. Lehetséges lefutás, nem szabály.
+lépés: Aggodalom | mit gondolnak rólad
+lépés: Kerülés | kihagyod a helyzeteket
+lépés: Marad a félelem | nem derül ki, hogy kibírható
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** Új kapcsolatban az óvatosság gyakori. Hosszabb kapcsolatban a monitorozás elhalványulhat, de krízis után visszatérhet.

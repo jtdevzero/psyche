@@ -28,6 +28,15 @@ In a playful attitude, one important value of the relationship is lightness and 
 
 One possible cycle: closeness seems threatening or confining, so you keep distance; distance reduces tension, but the other becomes more uncertain; their demanding confirms that it is better to stay free.
 
+~~~ábra cycle
+cím: The cycle of keeping distance
+leírás: One possible cycle, not a rule: distance reduces tension, but the other grows more uncertain, and their demands confirm the distance.
+lépés: Closeness feels tight | you keep your distance
+lépés: Less tension | the other grows more uncertain
+lépés: Demands | from the other side
+lépés: Distance is confirmed | "better to stay free"
+~~~
+
 [kutatás] In Hammock and Richardson's study, Ludus was tied to all stages of relationships: a ludic attitude went together with being less preoccupied with the partner's fidelity, with shorter, less committed relationships, and with positive feelings when the relationship ended (Hammock and Richardson, 2011).
 
 [magyarázat] It does not follow that a ludic person does not love: the authors describe how the style is connected to relationship experiences. Cross-sectional data do not decide cause and effect.

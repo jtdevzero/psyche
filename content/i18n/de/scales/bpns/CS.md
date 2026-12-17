@@ -63,6 +63,17 @@ Das sind gesunde Varianten, aber sie haben eine Schattenseite: Das „Ich kann d
 
 [modell] Das Kompetenzgefühl regt sich meist bei neuen Aufgaben, Bewertung, einem unerwarteten Problem und Vergleich. Die günstige Variante des aufrechterhaltenden Kreislaufs: Herausforderung, Anstrengung, Fortschritt, bestärkendes Erlebnis, neue Herausforderung. Wenn dieser Kreis unterbrochen wird, zum Beispiel weil die Aufgaben zu leicht oder zu schwer sind, verblasst das Gefühl.
 
+~~~ábra cycle
+cím: Der günstige Kreislauf der Kompetenz
+leírás: Ein theoretisches Modell: Auf Herausforderung, Anstrengung, Fortschritt und eine bestärkende Erfahrung folgt eine neue Herausforderung. Sind die Aufgaben zu leicht oder zu schwer, bricht der Kreislauf ab und das Gefühl verblasst.
+ikon: kompasz
+lépés: Herausforderung | eine lösbar wirkende Aufgabe
+lépés: Anstrengung | du arbeitest daran
+lépés: Fortschritt | du siehst, dass du vorankommst
+lépés: Bestärkende Erfahrung | das Kompetenzgefühl wächst
+lépés: Neue Herausforderung | der Kreislauf beginnt von vorn
+~~~
+
 Auch ein hoher Wert kann brüchig sein: Wenn er an einen Erfolg gebunden ist, kann er beim ersten Scheitern einstürzen. Dann ist der stabilere Grund der Prozess, das Lernen, nicht das Ergebnis.
 
 ## Lebensbereiche

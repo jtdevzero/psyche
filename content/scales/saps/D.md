@@ -100,6 +100,16 @@ A kör csak a szigor oldalán nem működik: a halogatás is fenntartja, mert ha
 
 A határok helyi megegyezések, a pontszám összeg (4–28).
 
+~~~ábra bands
+cím: A Diszkrepancia-összeg sávjai
+leírás: Helyi megegyezés, nem publikált határérték: a 4–28-as összegen 12 alatt alacsony, 12–15 közepes, 16-tól magas.
+min: 4
+max: 28
+sáv: 11 | Alacsony | 4–11
+sáv: 15 | Közepes | 12–15
+sáv: 28 | Magas | 16–28
+~~~
+
 **Alacsony (12 alatt).** Ritkán érzed, hogy nem vagy elég jó a teljesítményed. [kutatás] Nakano (2009) japán egyetemistákon végzett vizsgálatában a magas mérce és alacsony diszkrepancia a kedvezőbb önhatékonysággal és kisebb depresszióval járt együtt. [magyarázat] Ritkábban az alacsony érték a hibák elkerülésére vagy tagadására is utalhat.
 
 **Közepes (12–15).** Néha érzed a „nem elég” nyomását, de ez nem tartós.

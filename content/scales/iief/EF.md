@@ -38,6 +38,15 @@ Diagnózist nem ad. Okot sem keres: a mostani kimerültséget nem választja el 
 
 [modell] A teljesítményszorongás köre ismert minta. Egy nehezebb este után a következő előtt megjelenik a várakozás („ma sem fog menni”), a figyelem a testre fordul, és a feszültség maga rontja a helyzetet. Az eredmény igazolja a félelmet, ezért a kör erősödik.
 
+~~~ábra cycle
+cím: A teljesítményszorongás köre
+leírás: Ismert minta, elméleti kör, nem mért érték: a várakozás a testre fordítja a figyelmet, a feszültség ront a helyzeten, az eredmény pedig a félelmet igazolja.
+lépés: Várakozás | „ma sem fog menni”
+lépés: Testfigyelés | a figyelem a testre fordul
+lépés: Feszültség | maga is rontja a helyzetet
+lépés: Igazolt félelem | a kör erősödik
+~~~
+
 [kutatás] Pyke (2020) áttekintése szerint a szexuális teljesítményszorongás, becslése szerint lakossági felmérések alapján, a férfiak 9–25 százalékát érinti, és hozzájárul a pszichogén erekciós zavarhoz és a korai magömléshez. A szerző szerint a szexuális teljesítményszorongásnak egyik nemnél sincs elismert diagnózisa, ezért a kezelésére irányuló kutatás kevés, és kontrollált vizsgálatok hiányoznak.
 
 [kutatás] Rosen és munkatársai (1997) az eredeti IIEF-et tíz nyelven nyelvileg ellenőrizték, öt tényezőt találtak, és az egyes területek belső megbízhatósága (Cronbach-alfa) 0,73 vagy magasabb volt. Cappelleri és mtsai (2016) szildenafil-vizsgálat adatain kimutatták, hogy az EF-pont emelkedésével a tételek „sikere” is nőtt; a 22-es pontnál például a „sikeres” válasz (a két legkedvezőbb kategória egyike) valószínűsége a merevedés fenntartásánál 67, a magabiztosságnál 32 százalék volt.

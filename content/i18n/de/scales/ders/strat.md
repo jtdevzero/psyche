@@ -87,6 +87,15 @@ Der Glaube setzt am stärksten ein, wenn die Anspannung plötzlich kommt oder an
 
 [modell] Der aufrechterhaltende Kreislauf sieht so aus: Anspannung entsteht, die Vorhersage sagt, dass sie bleibt, deshalb versuchst du nichts zu tun oder wählst nur das Grübeln, die Stimmung bessert sich nicht oder wird weiter schlechter, und das „bestätigt“ die Vorhersage. Der Glaube folgt nicht der Erfahrung, sondern filtert sie.
 
+~~~ábra cycle
+cím: Der Kreislauf der Vorhersage
+leírás: Ein möglicher Kreislauf, keine Regel: Die Vorhersage filtert die Erfahrung, darum scheint die ausbleibende Besserung den Glauben zu „bestätigen“.
+lépés: Anspannung | entsteht
+lépés: Vorhersage | „das bleibt so“
+lépés: Kein Schritt | du versuchst nichts oder grübelst nur
+lépés: Keine Besserung | sie „bestätigt“ die Vorhersage
+~~~
+
 [kutatás] Nach dem Überblick von Nolen-Hoeksema und Kolleg:innen aus dem Jahr 2008 verschlechtert Grübeln die Depression, verstärkt negatives Denken, schwächt Problemlösen und Aktivität und verschlechtert die soziale Unterstützung. Es sagte die Entstehung der Depression konsequenter voraus als ihre Dauer. Die Autor:innen beschreiben, dass das Grübeln auch mit anderen Problemen (Angst, Ess- und Trinkepisoden, Selbstverletzung) zusammenhängt und dass in Experimenten angenehme Ablenkung die Niedergeschlagenheit linderte.
 
 [magyarázat] Das Grübeln „arbeitet“ also typischerweise nicht am Problem, sondern hält die Stimmung aufrecht. Die Ablenkung konnte in Experimenten nützlich sein, aber es lohnt sich nicht, daraus eine Regel zu machen: Die passende Strategie hängt immer von der Situation ab.

@@ -27,6 +27,14 @@ There is no data on how you actually perform in shared work, nor on whether your
 
 [modell] This chapter splits the strength into three sides; this is our own construction, not the official VIA division. The first is joy: it feels good to work together, not only to deliver a result. The second is the direction of attention: you turn toward the group's goal, not only toward your own task. The third is loyalty, that is, sticking with the common cause even when you are not the one being recognized.
 
+~~~ábra wheel
+cím: The three sides of teamwork
+leírás: This chapter's own division, not the official VIA breakdown: joy, attention and loyalty.
+szelet: Joy | working together feels good, beyond results
+szelet: Attention | you turn toward the group's goal
+szelet: Loyalty | you stay with it even when you are not the one recognised
+~~~
+
 [modell] One possible cycle: the thought is "if I don't take it on, the team will be in trouble"; the feeling is responsibility and tension; in the body tiredness, tight shoulders; the behavior is that you say yes; the consequence is that the team is grateful but the load grows, and saying no next time gets even harder.
 
 [kutatás] A meta-analysis examining the link between group cohesion and performance (Beal et al., 2003) found a stronger relationship when performance was measured as behavior and with an efficiency indicator, and when the workflow tied the members more closely together. In other words, belonging matters most where members really depend on one another.

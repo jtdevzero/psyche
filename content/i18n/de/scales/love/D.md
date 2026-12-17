@@ -73,6 +73,15 @@ Empfindliche Situationen sind Krankheit, Umzug, die Belastung durch ein kleines 
 
 [modell] Ein möglicher Kreislauf: Es bleibt zu viel an dir hängen, du sagst nichts, der andere weiß nicht, dass du Hilfe brauchst, du wirst immer müder und zorniger, und die Beziehung wird angespannter. Ein anderer: Du tust viel für den anderen, sagst aber nicht, was du im Gegenzug erwarten würdest, und die Spannung bricht später auf einmal aus. Der Ausweg ist oft, dass ihr sowohl die Aufgaben als auch ihre Bedeutung besprecht.
 
+~~~ábra cycle
+cím: Wenn der Bedarf an Hilfe unausgesprochen bleibt
+leírás: Ein möglicher Kreislauf: Zu viel bleibt an dir hängen, du sagst nichts, der andere weiß nicht, dass du Hilfe brauchst, du wirst müder und wütender, die Beziehung wird angespannter. Der Ausweg ist oft, die Aufgaben und ihre Bedeutung zu besprechen.
+lépés: Zu viel bleibt an dir hängen | Belastung, Aufgaben
+lépés: Du sagst nichts | der andere weiß nicht, was du brauchst
+lépés: Müdigkeit und Wut | immer schwerer
+lépés: Angespanntere Beziehung | die Umstände bleiben gleich
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Hausarbeit, Aufgaben rund um die Kinder und unerwartete Hilfe können Bedeutung bekommen. Die Gerechtigkeit der Verteilung ist eine eigene Frage.

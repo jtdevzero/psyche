@@ -27,6 +27,16 @@ Our translation is not validated, and there is no published cut-off for the sum 
 
 In adulthood, hyperactivity is rarely running around. More often it is an inner motor: thoughts racing, difficulty sitting in silence, even rest feeling like a task. Impulsivity is a quick reaction: you interrupt, you say whatever comes to mind, you can't wait for your turn.
 
+~~~ábra wheel
+cím: The faces of adult restlessness
+leírás: An illustration, not a measured division: according to the chapter, hyperactivity in adulthood is more internal, and impulsivity is a quick reaction.
+szelet: Inner motor | thoughts race
+szelet: Resting | even rest feels like a task
+szelet: Sitting quietly | it is hard to stay still
+szelet: Interrupting | you say whatever comes to mind
+szelet: Waiting | you cannot wait your turn
+~~~
+
 [modell] Barkley's theory describes the difficulty as behavioural inhibition: the delaying of the primary response and motor control are weaker (Barkley, 1997). The everyday picture of this is interrupting and impatience.
 
 [kutatás] According to a meta-analysis combining 37 comparisons, participants with ADHD chose the small, immediate reward over the larger, delayed one more often than controls (Marx et al., 2021). The authors explained this by an increased aversion to delay.

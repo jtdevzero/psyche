@@ -30,6 +30,15 @@ A szám ezért nem bizonyítja, hogy jól figyelsz, csak azt, hogy szerinted men
 
 A figyelem szabályozása több részből áll: kiválasztod a célt (légzés, talp, kéz), fenntartod, észreveszed az elkalandozást, és kedvesen visszahozod. A gyakorlat nagy része az utolsó két lépés, vagyis az elkalandozás észrevétele és a visszatérés.
 
+~~~ábra cycle
+cím: A figyelem szabályozásának köre
+leírás: A figyelem szabályozása négy részből áll: célt választasz, fenntartod, észreveszed az elkalandozást, és visszahozod.
+lépés: Cél kiválasztása | légzés, talp, kéz
+lépés: Fenntartás | a figyelem a testen marad
+lépés: Elkalandozás észrevétele | rájössz, hogy máshol jártál
+lépés: Kedves visszatérés | visszahozod a figyelmet
+~~~
+
 [kutatás] Mrazek és munkatársai randomizált kísérletében a rövid mindfulness-tréning javította a munkamemóriát és csökkentette az elkalandozást (Mrazek és mtsai, 2013). Haase és munkatársai 20 órás, mindfulness-alapú tréninget kapó katonai (tengerészgyalogos) csoportban csökkent jobb oldali anterior insula- és cingularis aktiválást találtak egy kellemetlen légzési terhelés alatt (online 2014-ben, nyomtatásban 2016-ban jelent meg; Haase és mtsai, 2016).
 
 [magyarázat] Ezek arra utalnak, hogy a figyelem gyakorlása hatással lehet a kellemetlen belső ingerek feldolgozására. Kontrollcsoportos vizsgálatok, de speciális mintán vagy feladaton, ezért nem mondják meg, hogy a te hétköznapjaidban mennyit javulna.

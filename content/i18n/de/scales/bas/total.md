@@ -105,6 +105,16 @@ Schlechter fühlen kannst du dich in deinem Körper im Badeanzug, auf einem Foto
 
 Ich habe drei Bereiche um die Durchschnitte drei und vier gezogen; das sind Lösungen dieser Seite, nicht aus einer Studie.
 
+~~~ábra bands
+cím: Die drei Bänder der Körperwertschätzung
+leírás: Eine lokale Einteilung, kein aus einer Studie übernommener Grenzwert: unter 3 ein angespanntes, distanziertes Verhältnis, zwischen 3 und 4 gemischt, ab 4 annehmend. Der Mittelwert liegt zwischen 1 und 5.
+min: 1
+max: 5
+sáv: 3 | Angespannt, distanziert | unter 3
+sáv: 4 | Gemischt | 3–4
+sáv: 5 | Annehmend | ab 4
+~~~
+
 **Kritisch (unter 3).** Die meisten Aussagen treffen selten oder nur manchmal zu. Deine Beziehung zu deinem Körper ist im Moment eher angespannt oder distanziert. Das bedeutet keine Krankheit.
 
 **Gemischt (zwischen 3 und 4).** An manchen Tagen oder in manchen Situationen respektierst du deinen Körper, zu anderen Zeiten fällt es schwerer. Sieh nach, welche deiner Antworten den Durchschnitt nach unten zieht.

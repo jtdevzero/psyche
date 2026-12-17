@@ -29,6 +29,16 @@ We drew the line between low, medium and high ourselves: we put the values of 2.
 
 At first sight the loop is simple. Something happens, a feeling comes up, and in the next moment something decides: this feeling is fine, or it isn't. If the judgment is that it isn't fine, shame appears (“what is wrong with me?”), or guilt (“I shouldn't feel this”), or embarrassment (“just don't let anyone notice”). Since this is itself unpleasant, the emotional pressure grows further. It is not the hurt that doubles, but what is said about it.
 
+~~~ábra cycle
+cím: The loop of judging a feeling
+leírás: As the chapter describes it, judging a feeling gives rise to a further unpleasant feeling, and the emotional pressure keeps rising. An illustrative model, not a measured value.
+lépés: Event | something happens
+lépés: Feeling | a feeling comes up
+lépés: Judgement | "this is not okay"
+lépés: Shame, guilt, confusion | the feeling about the judgement
+lépés: Pressure rises | the hurt does not double, what is about it does
+~~~
+
 Three typical outcomes can be seen. One is holding back: you swallow it, don't say it, stay calm outwardly. The second is diversion: you push down the tension with work, scrolling or eating. The third is magnification: the feeling turns into a character flaw (“I'm too sensitive”, “I'm weak”). None of these is a mistake in itself, but all three have a price, and if this pattern sets in, the feeling keeps the judgment itself going.
 
 [kutatás] In 2006 Campbell-Sills and colleagues studied sixty participants with anxiety or mood disorders and thirty control persons after an emotion-inducing film clip. Negative emotion rose similarly in both groups in response to the film, but the members of the clinical group judged their feelings as less acceptable and suppressed them more. Strong suppression went with more negative emotion in everyone, during the film and afterwards, and in the clinical group, judging the feelings as unacceptable explained part of the link between suppression and the strength of the feeling.

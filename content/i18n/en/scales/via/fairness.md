@@ -25,6 +25,15 @@ It does not show whether others consider you fair. Self-report tends toward the 
 
 [modell] Fair weighing consists of three steps. First you notice that someone is being treated differently. Then you ask why: is there a reasonable cause, or just sympathy. Finally, if the cause doesn't hold up, you act, even if it is uncomfortable.
 
+~~~ábra flow
+cím: The three steps of fair weighing
+leírás: An editorial model, not a description taken from a source: you notice the different treatment, ask for the reason, and if the reason does not hold, you act.
+ikon: ter
+lépés: I notice | someone is treated differently
+lépés: I ask | there is a reasonable cause, or just sympathy
+lépés: I act | if the cause does not hold, even if it is uncomfortable
+~~~
+
 [kutatás] In an experimental study (Sanfey et al., 2003), brain imaging was used to observe participants in the ultimatum game as they decided on offers for dividing money. Unfair offers activated areas tied both to emotion (the anterior insula) and to thinking (the dorsolateral prefrontal cortex), the insula more strongly for offers that were rejected.
 
 [magyarázat] This is not a map of your sense of justice; it only indicates that the perception of injustice is also a bodily-emotional process, not just a matter of principle. This is also why fairness may trigger anger or discomfort.

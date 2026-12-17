@@ -36,6 +36,17 @@ A séma lényege egy belső mérleg, amelyben a saját igényed nehezebb, mint a
 
 [kutatás] Grubbs és Exline (2016) áttekintése a pszichológiai feljogosítottságot olyan személyiségvonásként írja le, amelyet általános „jár nekem” és különlegességérzés, valamint eltúlzott elvárások jellemeznek. A szerzők háromlépéses modellt javasolnak: az eltúlzott elvárások miatt a feljogosított ember gyakran szembesül teljesületlen elvárással; ezt úgy értelmezi, hogy csalódást, az énje megfenyegetettségét és igazságtalanságérzetet él át, ami elégedetlenséghez, haraghoz és ingadozó érzelmekhez vezethet; végül a sérülés után megerősíti a feljogosított énképet, és a kör újraindul. A szerzők szerint az empirikus adatok ezt a modellt előzetesen támogatják.
 
+~~~ábra cycle
+cím: A feljogosítottság köre (Grubbs és Exline)
+leírás: Elméleti modell, nem mért érték: az eltúlzott elvárás teljesületlen elvárásba ütközik, ez csalódást, fenyegetett ént és igazságtalanságérzetet hoz, majd haragot, végül megerősödik a feljogosított énkép, és a kör újraindul.
+ikon: kor
+lépés: Eltúlzott elvárás | „nekem ez jár”
+lépés: Teljesületlen elvárás | a környezet nem teljesít
+lépés: Sérülés | csalódás, fenyegetett én, igazságtalanságérzet
+lépés: Harag | elégedetlenség, ingadozó érzelmek
+lépés: Megerősödő énkép | a feljogosított kép igazolva érződik
+~~~
+
 [kutatás] A feljogosítottság és a megtorló reakció kapcsolatáról Rasmussen (2016) metaanalízise szól: 84 független minta (N = 11 297) alapján a narcizmus pozitívan függött össze a provokált agresszióval (ρ = 0,25), erősebben gyermek- és serdülőmintákban (ρ = 0,36), valamint ott, ahol feljogosítottságot vagy sebezhető narcizmust mértek (ρ = 0,29). Ez nem az eredetről, hanem a sérelem utáni reakcióról szól; a metaanalízis a narcizmust vizsgálta, nem közvetlenül Young sémáját, és csoportszintű adat.
 
 [magyarázat] Ez a modell arra utal, hogy a feljogosítottság nem kényelmes kiváltság, hanem szenvedés forrása is lehet: a teljesületlen elvárások folyamatos frusztrációt hoznak. Ez nem jelenti, hogy a környezet kárát el lehet hanyagolni, csak azt, hogy az érintett is veszít.

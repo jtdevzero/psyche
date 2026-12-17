@@ -108,6 +108,16 @@ A fenntartó kör: nehéz érzés, elemzés, részleges megértés, újabb kérd
 
 Publikált értékhatár nincs, ezért az alábbi házi tájékozódó beosztás csupán támpont, nem minősítés.
 
+~~~ábra bands
+cím: A reflektálás-pontszám tájékozódó sávjai
+leírás: Házi, tájékozódó beosztás, nem publikált határérték: az 5–20-as összegen nagyjából 9-ig kisebb, 14-ig középső, efölött nagyobb pontszám.
+min: 5
+max: 20
+sáv: 9 | Kisebb | 9-ig
+sáv: 14 | Középső | 14-ig
+sáv: 20 | Nagyobb | 14 fölött
+~~~
+
 **Kisebb pontszám (az 5–9 tájék).** Ritkán fordulsz tudatosan befelé, ha rossz kedved van. Ez lehet megküzdési stílus (inkább cselekszel, elterelődsz), de az is, hogy az érzéseid kevésbé kerülnek a figyelmed középpontjába.
 
 **Középső pontszám (a 10–14 tájék).** Néha szánsz időt az átgondolásra. Érdemes megnézni, mi következik utána: lépés, megkönnyebbülés vagy újabb kör.

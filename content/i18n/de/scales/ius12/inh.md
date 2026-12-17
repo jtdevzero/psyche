@@ -65,6 +65,15 @@ Auslöser: große Entscheidungen, neue Beziehungen, Sich-Vorstellen, Veränderun
 
 Aufrechterhaltender Kreislauf: Zweifel, Erstarren, Erleichterung, dann Anspannung wegen Selbstvorwurf oder verpasster Gelegenheit.
 
+~~~ábra cycle
+cím: Der Kreislauf des Erstarrens
+leírás: Ein möglicher aufrechterhaltender Kreislauf: Aus Zweifel wird Erstarren, und nach kurzer Erleichterung kehrt die Anspannung durch Selbstvorwurf oder verpasste Gelegenheit zurück.
+lépés: Zweifel | du siehst den Ausgang nicht voraus
+lépés: Erstarren | die Entscheidung oder der Schritt bleibt aus
+lépés: Erleichterung | sie dauert nur kurz
+lépés: Anspannung | Selbstvorwurf, verpasste Gelegenheit
+~~~
+
 ## Lebensbereiche
 
 **Arbeit.** Initiative und Bewerbung bleiben aus, die Laufbahn driftet auf ein „Später“ zu.

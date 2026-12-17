@@ -96,6 +96,17 @@ Aufrechterhaltender Kreislauf: Müde Aufmerksamkeit erzeugt Fehler, Fehler erzeu
 
 [magyarázat] Ist der arbeitsbezogene Wert hoch und der persönliche niedriger, haftet die Erschöpfung vor allem an der Arbeit, und dort lohnt sich Veränderung: Arbeitsmenge, Einteilung, Unterstützung. Ist der persönliche Wert hoch und der arbeitsbezogene niedriger, kommt die Müdigkeit nicht vorrangig von der Arbeit: Schlaf, körperlicher Zustand, Belastungen zu Hause und Stimmung können ebenfalls eine Rolle spielen. Sind beide hoch, hat sich die Erschöpfung auf alle Lebensbereiche ausgeweitet; dann reicht es nicht, nur über die Arbeitssituation nachzudenken, und es lohnt sich, sie auch mit einer Fachperson durchzugehen. Sind beide niedrig, zeigt diese Messung derzeit keine deutliche Erschöpfung. Das sind vier vereinfachte Bilder, keine Diagnose, und die Bänder sind lokale Einteilungen.
 
+~~~ábra matrix
+cím: Die beiden Subskalen zusammen
+leírás: Vier vereinfachte Bilder, keine Diagnose: Ob arbeitsbezogene und persönliche Erschöpfung hoch oder niedrig sind, führt zu unterschiedlichen Lesarten; die Bänder sind lokale Einteilungen.
+x: Persönliches Burnout
+y: Arbeitsbezogenes Burnout
+negyed: Vor allem an die Arbeit gebunden | hier zählen Belastung, Einteilung, Unterstützung
+negyed: Greift auf alle Bereiche über | neben der Arbeitssituation ist auch Fachhilfe ein Thema
+negyed: Zeigt sich derzeit nicht | keine nennenswerte Erschöpfung
+negyed: Nicht in erster Linie die Arbeit | Schlaf, körperlicher Zustand, Belastungen zu Hause, Stimmung
+~~~
+
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Die Bereiche sind lokale Einteilungen dieser Seite, keine fachlichen Grenzen.

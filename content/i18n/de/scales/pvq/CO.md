@@ -25,6 +25,22 @@ Was draußen bleibt: deine tatsächliche Anpassung, dein Mut, die Eigenständigk
 
 [modell] Auf den beiden Seiten des Kreises stehen zwei entgegengesetzte Richtungen. Die eine ist die Bewahrung: Sicherheit, Tradition und Konformität. Die andere ist die Offenheit für Veränderung; dort sind auch Selbstbestimmung und Stimulation eingeordnet. Konformität und Tradition liegen nebeneinander, aber die Konformität richtet sich nach dem unmittelbaren, persönlichen Umfeld, die Tradition nach einem länger zurückreichenden kulturellen Erbe.
 
+~~~ábra wheel
+cím: Der Platz der Konformität im Wertekreis
+leírás: Theoretisches Modell, kein Messwert: Die Konformität steht auf der Seite der Bewahrung, neben der Tradition, gegenüber Selbstbestimmung und Anregung.
+szelet: Selbstbestimmung | Offenheit für Wandel
+szelet: Anregung | Offenheit für Wandel
+szelet: Hedonismus
+szelet: Leistung
+szelet: Macht
+szelet: Sicherheit | Bewahrung
+szelet: Konformität | hervorgehoben
+szelet: Tradition | Nachbar, der längere Zeithorizont
+szelet: Wohlwollen
+szelet: Universalismus
+kiemelés: 7
+~~~
+
 [kutatás] Eine Untersuchung mit fünfzehn Stichproben aus zehn Ländern (Schwartz et al., 2012; N = 6059) ergab, dass Werte nicht zehn getrennte Schubladen bilden, sondern einen kontinuierlichen Kreis, und dass sich neunzehn Werte unterscheiden ließen. Auch die Konformität kann sich in zwei Teile aufspalten: in Regeln und in die Unversehrtheit persönlicher Beziehungen.
 
 [magyarázat] Das erklärt, warum es nicht egal ist, bei welchem Item du hoch angekreuzt hast: „auch wenn niemand hinsieht“ handelt von Regeln, „andere würden es für falsch halten“ von sozialer Behaglichkeit.

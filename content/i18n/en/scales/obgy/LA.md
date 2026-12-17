@@ -34,6 +34,16 @@ It does not measure the “impostor phenomenon”; separate, studied questionnai
 
 The loop goes like this: success or recognition arrives, inner tension appears, belittling or withdrawal brings relief, but the success does not become inner evidence of your ability. So next time the same uncertainty returns.
 
+~~~ábra cycle
+cím: The cycle of deflecting praise
+leírás: A theoretical cycle, not a measured value: recognition creates tension, downplaying brings relief, but the success does not become inner proof.
+lépés: Recognition arrives | a success or a compliment
+lépés: Inner tension | the weight of the next expectation
+lépés: Downplaying | withdrawing, deflecting
+lépés: Relief | but the success does not become inner proof
+lépés: The same uncertainty | next time
+~~~
+
 [kutatás] Fredrick and Luebbe's 2020 systematic review summarized 33 studies on fear of positive evaluation (FPE). They found that this anxiety is separate from fear of negative evaluation, is related to symptoms of social anxiety, and contributes to them separately even when fear of negative evaluation is taken into account.
 
 [magyarázat] This finding is about social anxiety, and the four items of this scale are not identical to FPE questionnaires. It does indicate, though, that for many people praise and attention are not simple joy, but can also be a source of tension.
@@ -94,6 +104,16 @@ Typical triggers: public praise, an evaluation conversation, a presentation, cel
 ## Low, medium and high score {d}
 
 The cut points around 2.8 and 3.8 are divisions valid only within the app, without a research background.
+
+~~~ábra bands
+cím: The bands of the Visibility average
+leírás: A grouping valid only within the app, without research background: on the 1–5 average, up to 2.8 is low, between 2.8 and 3.8 medium, from 3.8 high.
+min: 1
+max: 5
+sáv: 2.8 | Low | up to 2.8
+sáv: 3.8 | Medium | 2.8–3.8
+sáv: 5 | High | 3.8 and up
+~~~
 
 **Low (below 2.8).** Visibility and recognition are uncomfortable for you at the moment, and you often attribute your successes to something else. This is not a mistake or a flaw, but a defensive habit that can be loosened.
 

@@ -78,6 +78,15 @@ Az utolsó típusú gondolatot érdemes komolyan venni: ha gyakran visszatér, s
 
 [modell] Aktiválnak a csoportos események, a válasz nélküli üzenet, a kiszorítás jele (kihagyott meghívó), a távolságtartó hang és a közösségi médiában mások kapcsolatainak látványa. A fenntartó kör: kirekesztettnek érzed magad, visszahúzódsz, kevesebbet látnak belőled, ezért kevesebb a közös élmény, és ez igazolja az eredeti gondolatot.
 
+~~~ábra cycle
+cím: A kirekesztettség fenntartó köre
+leírás: Egy lehetséges lefutás, elméleti modell, nem szabály; nálad másként is alakulhat.
+lépés: Kirekesztettnek érzed magad | kihagyott meghívó, válasz nélküli üzenet
+lépés: Visszahúzódsz | kevesebbet kezdeményezel
+lépés: Kevesebb közös élmény | kevesebbet látnak belőled
+lépés: Igazolódik a gondolat | az eredeti gondolat megerősödik
+~~~
+
 ## Életterületek
 
 **Munka.** Kimaradás a közös ebédekből, információból; távmunkánál a láthatatlanság.

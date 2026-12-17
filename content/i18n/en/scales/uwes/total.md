@@ -111,6 +111,18 @@ For the nine-item mean the site uses the orienting limits of the manual derived 
 
 The code distinguishes five bands: up to 1.77 very low, 1.78–2.88 low, 2.89–4.66 average, 4.67–5.50 high, above 5.50 very high. In the interface, for the explanation we use the concepts low, average and high among these.
 
+~~~ábra bands
+cím: The five indicative bands of the UWES-9
+leírás: The five bands of the 0–6 mean: up to 1.77 very low, up to 2.88 low, up to 4.66 average, up to 5.50 high, above that very high. The limits are indicative values from the manual's foreign sample, not Hungarian norms.
+min: 0
+max: 6
+sáv: 1.77 | Very low | up to 1.77
+sáv: 2.88 | Low | 1.77–2.88
+sáv: 4.66 | Average | 2.88–4.66
+sáv: 5.5 | High | 4.66–5.50
+sáv: 6 | Very high | above 5.50
+~~~
+
 **Low (2.88 or less).** Work rarely refills you, mornings are hard. It may be temporary overload.
 
 **Medium (2.89–4.66).** There are good and hard days.

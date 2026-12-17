@@ -73,6 +73,15 @@ Ebben van valami igaz; ott fordul át, ahol a szabály a következmények mérle
 
 Az egyik körforgás: a fegyelem eredményt ad, az eredmény megerősíti a fegyelmet, ezért pihenni egyre nehezebb. A másik forma: aki mindig megtartja, amit ígér, másoktól is ezt várja, és a csalódottság tartós haraggá válhat.
 
+~~~ábra cycle
+cím: A fegyelem körforgása
+leírás: Egy lehetséges körforgás, nem szabály: a fegyelem eredményt ad, az eredmény megerősíti a fegyelmet, és közben a pihenés egyre nehezebb.
+lépés: Fegyelem | megtartod, amit ígértél
+lépés: Eredmény | a rend működik
+lépés: Erősebb fegyelem | az eredmény megerősíti
+lépés: Nehezebb pihenés | egyre kevésbé engedsz meg szünetet
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** A megbízhatóság erény, de súrlódást kelt, ha a másik lazábban kezeli a megegyezéseket. Nem az számít, ki a becsületesebb, hanem hogy mi fér el a kettőtök tempójában. Ha a „rend” nevében kontrollt, fenyegetést vagy erőszakot tapasztalsz, az már nem típuskülönbség: kérj segítséget.

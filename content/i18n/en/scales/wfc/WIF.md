@@ -29,6 +29,14 @@ The scale gives a number for the collision; it says nothing about the value of w
 
 [magyarázat] The conflict coming from work can be time collision, tension brought home, or reorganising home plans; the five items touch on several of these, so behind the same mean two people can be in different situations: for one it is the long shift, for the other the worry taken home. This division is illustrative, not a measured subscale.
 
+~~~ábra wheel
+cím: Three faces of work-to-family conflict
+leírás: An illustrative division, not a measured subscale: a clash of time, tension brought home, and rearranging plans at home.
+szelet: Clash of time | work crowds out time at home
+szelet: Tension brought home | work is still on your mind
+szelet: Rearranging | family plans have to be moved
+~~~
+
 [kérdés] Which is more typical in your case: not having enough time for home, or having work still in your head?
 
 ## Where it can come from {d}

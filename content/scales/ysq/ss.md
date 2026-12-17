@@ -146,6 +146,16 @@ A sémát gyakran csak kívülről, a környezet jelzéséből lehet észrevenni
 
 A hatfokú válaszokat átlagoljuk; a 2,7 és a 4,3 az 1–6 tartomány alsó és felső harmada, az oldal saját olvasási határa, nem klinikai küszöb és nem publikált norma. Az 5–6-os válaszok száma és aránya kiegészítő mutató, nem határérték.
 
+~~~ábra bands
+cím: Az önfeláldozás átlagának olvasási sávjai
+leírás: Az oldal saját olvasási határa, nem klinikai küszöb és nem publikált norma: az 1–6 tartományt alsó és felső harmadra osztja a 2,7 és a 4,3. Az 5–6-os válaszok aránya kiegészítő mutató, nem határérték.
+min: 1
+max: 6
+sáv: 2,7 | alacsony | 2,7 alatt
+sáv: 4,3 | közepes | 2,7–4,3
+sáv: 6 | magas | 4,3 fölött
+~~~
+
 **Alacsony.** Tudsz segíteni, és tudod a saját szükségleteidet is képviselni. Ez nem jelenti, hogy sosem áldozol: a választás a tiéd.
 
 **Közepes.** Bizonyos kapcsolatokban vagy szerepekben (család, munka) jobban rád nehezedik a gondoskodás. Érdemes megnézni, hol a legnagyobb az egyensúlytalanság.

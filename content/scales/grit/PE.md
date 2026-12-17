@@ -32,6 +32,15 @@ A skála nem méri a tehetséget, az eredményességet, és azt sem, hogy milyen
 
 [modell] A mechanizmus: kitűzöl valamit, és az első akadálynál nem a kiszállás, hanem a „hogyan tovább” kérdés jön. A nehézség így jelzés, nem ítélet. A visszajelzések nyomán korrigálsz, folytatod, és a gyakorlat halmozódik.
 
+~~~ábra cycle
+cím: Az erőfeszítés köre
+leírás: A fejezet szerinti mechanizmus: a nehézség jelzés, nem ítélet. A visszajelzések nyomán korrigálsz, folytatod, és a gyakorlat halmozódik.
+lépés: Cél | kitűzöl valamit
+lépés: Akadály | nem a kiszállás, hanem a „hogyan tovább?” jön
+lépés: Korrekció | a visszajelzés nyomán folytatod
+lépés: Halmozódó gyakorlat | a kör újra indul
+~~~
+
 A kör támaszai a szokás, a világos részcélok és a hit abban, hogy az erőfeszítés számít. Gyengítheti a kimerültség, az értelmetlennek érzett cél és a környezet támogatásának hiánya.
 
 [kutatás] Duckworth és mtsai (2007) szerint a grit átlagosan 4%-ot magyarázott a sikermutatók szórásából, és az intelligenciával nem járt együtt pozitívan, a lelkiismeretességgel viszont erősen. Ez a vizsgálat a teljes gritet mérte, nem csak az erőfeszítés felét.

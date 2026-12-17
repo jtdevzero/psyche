@@ -27,6 +27,18 @@ The model has two axes: assertiveness and cooperativeness. The collaborating mod
 
 [modell] The momentary process may look like this. Trigger: a disagreement with someone with whom the relationship matters. The thought: "there is a way that works for both of us." The feeling: curiosity, sometimes impatience. In the body there may be calmer breathing and a more open posture. In behaviour: asking questions, summarizing ("if I understand correctly…"), brainstorming. The consequence may be stronger commitment; if, however, the other does not go along with it, tiredness. This is a possible description of a process, not a measured sequence.
 
+~~~ábra flow
+cím: The moment of collaborating
+leírás: One possible description of the process, not a measured sequence: from the disagreement through questioning to stronger commitment, or to fatigue.
+ikon: kompasz
+lépés: Trigger | disagreement with someone important
+lépés: Thought | "there is a way that works for both of us"
+lépés: Feeling | curiosity, sometimes impatience
+lépés: Body | calmer breathing, more open posture
+lépés: Behavior | asking, summarizing, brainstorming
+lépés: Consequence | stronger commitment or fatigue
+~~~
+
 [kutatás] In the 2010 study by Ogunyemi and colleagues of 19 residents, collaborating scores correlated positively with faculty evaluations in several areas (medical knowledge, communication, problem-based learning, systems-based practice, professionalism). In the concerning group (those in a remediation programme for academic or professional performance) the collaborating score was lower. The sample was small, and they worked with the official TKI.
 
 [kutatás] In a 2007 study of 126 nursing and allied health students (Sportsman and Hamilton), only 9.8% of participants reached the 75th percentile or higher of the official TKI norms on collaboration. This shows something only relative to the norms of the official, forced-choice TKI, and does not apply to this scale of our own, with five-point answers.

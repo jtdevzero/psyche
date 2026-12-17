@@ -75,6 +75,15 @@ A negyedik és az ötödik mondat torzíthat: a spiritualitás nem erkölcsi ran
 
 [modell] Az építő kör: gyakorlat – nyugalom – értelemélmény – több gyakorlat. A zárkózó kör: kétely – elhallgatás – magány – még több kétely. A „spirituális elkerülés” is lehetséges: a nagyobb értelemre hivatkozva nem foglalkozol a konkrét fájdalommal.
 
+~~~ábra cycle
+cím: Az építő kör
+leírás: Egy lehetséges kör: a gyakorlat nyugalmat ad, a nyugalom értelemélményt, az értelemélmény pedig újabb gyakorlatot hoz.
+lépés: Gyakorlat | ima, csend, természet, gondoskodás
+lépés: Nyugalom | ritmus és nyugalom
+lépés: Értelemélmény | a nagyobb összefüggés érzése
+lépés: Több gyakorlat | a kör újraindul
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** A különböző világnézetek vitát vagy gazdagodást hozhatnak. A közös értékekről szóló beszélgetés közelíthet.

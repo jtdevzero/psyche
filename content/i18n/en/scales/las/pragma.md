@@ -29,6 +29,15 @@ The essence of the practical approach is that the relationship is understood in 
 
 One possible cycle: practical considerations filter, filtering brings fewer surprises, fewer surprises give trust, and trust strengthens the use of the filter. It becomes a trap when "ticking off" the list pushes out the conversation about what you feel next to each other.
 
+~~~ábra cycle
+cím: The cycle of the practical filter
+leírás: A theoretical cycle, not a measured relationship: practical considerations filter, which can bring fewer surprises and more trust, and that strengthens the use of the filter.
+lépés: Filtering | home, work, family, money, values
+lépés: Fewer surprises | the situation is more familiar
+lépés: Trust | you feel surer of your decision
+lépés: Stronger filter | the criteria count for even more
+~~~
+
 [kutatás] According to Hammock and Richardson, Pragma was present mainly at the beginning of the relationship, when choosing the right partner (Hammock and Richardson, 2011).
 
 [magyarázat] This fits the items of the scale: Pragma is about the "beginning", and less about maintaining the relationship. The questionnaire, however, cannot tell how much this outlook persists years later.
@@ -96,6 +105,17 @@ Behind Pragma there may be a need for predictability, security and responsibilit
 ## Low, medium and high score {d}
 
 The limits were set by the site; don't read them as a norm or a clinical threshold. The score is the 1–5 average of the four answers.
+
+~~~ábra bands
+cím: The bands of the Pragma average
+leírás: A local grouping, not a norm or a clinical threshold: on the 1–5 average, below 2 is very low, 2–3 low, 3–4 moderate, from 4 strong.
+min: 1
+max: 5
+sáv: 2 | Very low | below 2
+sáv: 3 | Low | 2–3
+sáv: 4 | Moderate | 3–4
+sáv: 5 | Strong | 4 and up
+~~~
 
 **Very low (below 2).** You remember that you hardly weighed up background, family and career beforehand. Feeling or chance led the way.
 

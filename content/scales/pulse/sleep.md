@@ -59,6 +59,16 @@ A teljesítményre irányuló nyomás („muszáj elaludnom”) gyakran önmagá
 
 A rossz alvás gyakran nagy változások után jön: munkahelyi határidő, vizsga, gyász, új baba, műszakváltás, utazás. Fenntartó kör, hogy az ágyban töltött ébrenlét hozzákapcsolja az ágyat az aggódáshoz, és a rossz éjszaka utáni fáradtság miatt napközben korán fekszel le vagy sokat kávézol, ami megint az éjszakát rontja.
 
+~~~ábra cycle
+cím: Az alvászavar fenntartó köre
+leírás: Egy lehetséges kör: a rossz éjszaka utáni fáradtság miatt korán fekszel le vagy sokat kávézol, és ez megint az éjszakát rontja.
+ikon: hullam
+lépés: Rossz éjszaka | ébrenlét az ágyban, aggódás
+lépés: Fáradt nappal | a kimerültség átmegy a napra
+lépés: Korai fekvés, kávé | kiegyenlítési kísérlet
+lépés: Rosszabb éjszaka | az ágy és az aggódás összekapcsolódik
+~~~
+
 ## Életterületek
 
 **Munka.** A hosszú műszakok, éjszakai munka és a késő esti levelezés eltolja a ritmust.

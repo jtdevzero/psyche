@@ -32,6 +32,16 @@ Három mondatból nem derül ki, milyen fajta kíváncsiságról van szó. A sza
 
 [modell] A kíváncsiság egyszerű körként írható le: észreveszel egy hiányt a tudásodban, ez enyhe feszültséget kelt, a válasz megkeresése örömet ad, és az öröm a következő kérdést is megnyitja. Ha a hiány túl nagy, a kör nem indul be, ha túl kicsi, nincs mit megkeresni.
 
+~~~ábra cycle
+cím: A kíváncsiság köre
+leírás: Elméleti modell, nem mért érték: a tudás hiánya enyhe feszültséget kelt, a válasz megkeresése örömet ad, az öröm pedig a következő kérdést nyitja meg.
+ikon: lampa
+lépés: Hiány | észreveszel valamit, amit nem tudsz
+lépés: Enyhe feszültség | tudni szeretnéd
+lépés: Keresés | a válasz megtalálása örömet ad
+lépés: Újabb kérdés | az öröm megnyitja
+~~~
+
 [kutatás] Kidd és Hayden (2015) szerint a kíváncsiság a tanulás motorja és a döntéshozatalt is befolyásolja, de hiányzik az egységes meghatározása. Ők a kíváncsiságot az információkeresés mozgatórugójaként javasolják vizsgálni. Gruber és mtsai (2014) fMRI-vizsgálatában az érdeklődést keltő kérdések válaszait a résztvevők jobban megjegyezték, és a magas kíváncsiságú állapotban látott, mellékes anyagra is jobban emlékeztek, mind azonnali, mind egy nappal késleltetett emlékezeti teszten; az agyban a középagy, a nucleus accumbens és a hippokampusz aktivitása járt ezzel.
 
 [magyarázat] A laboratóriumban egyszeri kérdésekre mért kíváncsiság más, mint a három tételes vonásmérés. De a hétköznapi tanulság közös: amit tényleg tudni akarsz, azt könnyebb megtanulnod.
@@ -95,6 +105,16 @@ Fenntartó kör: a sok nyitott lap szétszórhatja a figyelmed, ez bűntudatot k
 ## Alacsony, közepes és magas pontszám {d}
 
 Az oldal a huszonnégy erősséget sorba állítja, értelmező küszöböt nem ad. Az itt következő három tartomány a felület saját javaslata arra, hogyan olvasd a 3–15-ös összeget; nem norma, és nem a hivatalos eszközből ered.
+
+~~~ábra bands
+cím: A Kíváncsiság összegének sávjai
+leírás: A felület saját javaslata, nem norma és nem a hivatalos eszközből ered: a 3–15-ös összegen 3–7 kisebb, 8–11 köztes, 12–15 nagyobb.
+min: 3
+max: 15
+sáv: 7 | Kisebb | 3–7
+sáv: 11 | Köztes | 8–11
+sáv: 15 | Nagyobb | 12–15
+~~~
 
 **Kisebb összeg (3–7).** Ezek az állítások kevésbé jellemzők rád. Ez lehet nyugodt, elmélyülő alkat, de átmeneti fáradtság vagy elfoglaltság is. Ha szeretnéd, apró lépésekkel élesztheted: egy kérdés naponta, egy ismeretlen téma hetente; ha a nyugodt, elmélyülő alkatod jól működik, nem kell átalakulnod.
 

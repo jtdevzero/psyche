@@ -27,6 +27,17 @@ It doesn't show whom you owe what, or when a yes is justified and when a no. Hel
 
 [magyarázat] The loop may often close like this: a request arrives, inside comes the no, but the vision of guilt or disappointment appears, you say yes, then tension or resentment slowly follows, which you discharge on the other or on yourself. Meanwhile the other may learn that they can count on you, so they count on you next time too. The behavior can thus be reinforced.
 
+~~~ábra cycle
+cím: The cycle of saying yes
+leírás: One possible cycle, not a rule: the reward of yes (relief) comes quickly, its price (exhaustion, anger) later.
+ikon: ajto
+lépés: A request arrives | inside, a no forms
+lépés: Guilt | the vision of disappointing
+lépés: You say yes | immediate relief
+lépés: Resentment | tension slowly builds
+lépés: The pattern strengthens | next time they count on you again
+~~~
+
 [kutatás] In 2024, ElBarazi and colleagues randomly divided 100 students at a private university in Egypt into two groups (50 and 50). The experimental group took part in eight sessions of 90 minutes each of a program adapted from DBT skills training, which included mindfulness, assertiveness and problem solving. Compared with the control group, the measure of stress (d = 0.52), anxiety (d = 0.30) and depression (d = 0.21) decreased more, and the score on the Rathus assertiveness schedule increased more (d = 0.38). The effect sizes are small or medium and the groups are small (50 and 50), so the reliability of the smaller ones (depression and anxiety) should be treated with caution.
 
 [magyarázat] The program was a package, not a pure assertiveness exercise, so it cannot be determined which component brought the improvement. The authors themselves draw only a cautious conclusion: increasing assertiveness may perhaps help. The sample consisted of university students, without a short follow-up, so we know nothing about a long-term effect.

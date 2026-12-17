@@ -29,6 +29,19 @@ The sentences here are in-house translations; I did not find a Hungarian validat
 
 [modell] According to Duckworth's theory, long-term success rests on two elements: the sustained direction of attention and the effort that remains during difficulties. The two can differ: one person is hard-working but opens up in many directions; another stays with one thing but progresses slowly.
 
+~~~ábra matrix
+cím: The two axes of grit
+leírás: A theoretical model, not a measured value. The four patterns emerge from the consistency of interest and the persistence of effort; the highlighted quadrant is where both are high.
+ikon: kompasz
+x: Consistency of interest
+y: Persistence of effort
+negyed: Hard-working, open in many directions | high effort, low consistency
+negyed: Deep absorption | both high
+negyed: Still looking for direction | both low
+negyed: Staying with one thing, progressing slowly | high consistency, low effort
+kiemelés: 2
+~~~
+
 [kutatás] According to the meta-analysis by Jachimowicz and colleagues of 127 studies (n = 45,485), the relationship between grit and performance is larger in studies where participants were more passionate about the given field. This suggests that lasting effort may also require an emotional attachment to the goal.
 
 [magyarázat] Perseverance is not only willpower: what you consider valuable and what support you get matter too.
@@ -108,6 +121,16 @@ Consistency of interest is shaken by boredom, new opportunities and slow progres
 ## Low, medium and high scores {d}
 
 The three ranges are this site's convenience division; there is no population norm behind them.
+
+~~~ábra bands
+cím: The three bands of the Grit-S
+leírás: A local grouping, not a published cut-off: an average below 3 is lower, between 3 and 4 is medium, 4 and above is higher on the 1–5 scale. None of the bands is a ranking.
+min: 1
+max: 5
+sáv: 3 | Lower | below 3
+sáv: 4 | Medium | 3–4
+sáv: 5 | Higher | 4 and up
+~~~
 
 **Lower (below 3).** You change goals often, or find it hard to get to the end. This may not be a deficit but a conscious search.
 

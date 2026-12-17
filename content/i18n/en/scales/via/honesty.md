@@ -63,6 +63,16 @@ The question of honesty burns when you are asked, when you made a mistake, when 
 
 Maintaining cycle: polite avoidance is a relief in the short run, but the unsaid remains, the distance grows, and it becomes harder and harder to say.
 
+~~~ábra cycle
+cím: The cycle of polite avoidance
+leírás: Polite avoidance brings relief in the short run, but what is unsaid remains, the distance grows, and it becomes harder and harder to say.
+ikon: kor
+lépés: A question or a mistake | honesty is tested
+lépés: Polite avoidance | you sidestep, speak in generalities
+lépés: Relief | in the short run
+lépés: Distance grows | the unsaid stays, harder to say
+~~~
+
 ## Areas of life
 
 **Relationship.** Honesty is the basis of closeness, but cruel openness can also hurt; tone matters.

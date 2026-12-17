@@ -29,6 +29,15 @@ It is not a diagnosis, and it does not measure trauma, body image disorder or mo
 
 Trust is three things at once: safety (it doesn't threaten you), familiarity (it is mine), and reliability (what it signals deserves attention). If one of them is damaged, the others can waver too: if you don't feel it is safe, you don't listen to it; if you don't listen to it, you know it less; if you don't know it, it becomes even more foreign.
 
+~~~ábra cycle
+cím: When trust in the body wavers
+leírás: One possible course, a theoretical model, not a rule; the three components of trust affect each other.
+lépés: You do not feel it is safe | the body does not seem reliable
+lépés: You do not listen to it | the signals fade into the background
+lépés: You know it less | less experience builds up
+lépés: It becomes even stranger | trust decreases further
+~~~
+
 [kutatás] Dunne et al. (2021) analyzed data from 281 primary care patients at a single point in time. The more severe grades of depression were inversely related to body trust (p < 0.001), and so was the mild grade (p < 0.01), and after correction for multiple comparisons only this relationship remained significant.
 
 [magyarázat] In that group, then, lower body trust and low mood went together. We don't know the order, and it predicts nothing for any single person.

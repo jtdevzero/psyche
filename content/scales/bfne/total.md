@@ -36,6 +36,17 @@ A skála nem mutatja meg, hogy a félelem mit vált ki benned, mennyire nehezít
 
 Egy tipikus kör: vendégség, belső figyelem, „unalmas vagyok”, rövid mondatok, kevesebb visszajelzés, az, amitől féltél, megerősödik.
 
+~~~ábra cycle
+cím: A társas helyzet köre
+leírás: Egy tipikus kör, nem szabály: a belső figyelem és a rövid válaszok megerősítik azt, amitől félsz.
+lépés: Vendégség | társas helyzet
+lépés: Belső figyelem | magadat figyeled
+lépés: „Unalmas vagyok” | az elképzelt kép, amelyet valóságnak tartasz
+lépés: Rövid mondatok | biztonsági viselkedés
+lépés: Kevesebb visszajelzés | a másik is visszahúzódik
+lépés: Megerősödő félelem | az, amitől féltél, igazolódni látszik
+~~~
+
 [kutatás] Peng és munkatársai a negatív megítéléstől való félelem és a szociális szorongás összefüggését gyűjtötték össze, Dryman és Heimberg pedig a szociális szorongás és a depresszió érzelemszabályozását. Peng és mtsai 2026-os metaanalízise 143 vizsgálat, 146 független minta (N = 80 285) alapján a két jelenség között közepes pozitív összefüggést talált (r = 0,53); Dryman és Heimberg áttekintése szerint a szociális szorongásra az elfojtás túlzott használata és a kognitív újraértékelés hatástalan alkalmazása jellemző. Mindkettőt a PubMed-absztrakt alapján ellenőriztük.
 
 ## Honnan alakulhat ki {d}

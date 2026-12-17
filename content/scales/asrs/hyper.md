@@ -34,6 +34,16 @@ A fordításunk nem validált, a kilenc tétel összegére nincs publikált hat�
 
 Felnőttkorban a hiperaktivitás ritkán rohangálás. Gyakoribb a belső motor: a gondolatok pörögnek, nehéz csendben ülni, a pihenés is feladatnak érződik. Az impulzivitás a gyors reakció: félbeszakítasz, kimondod, ami eszedbe jut, nem bírod kivárni a sorodat.
 
+~~~ábra wheel
+cím: A felnőttkori nyugtalanság arcai
+leírás: Szemléltetés, nem mért felosztás: a fejezet szerint felnőttkorban a hiperaktivitás inkább belső, az impulzivitás pedig gyors reakció.
+szelet: Belső motor | a gondolatok pörögnek
+szelet: Pihenés | a pihenés is feladatnak érződik
+szelet: Csendben ülés | nehéz nyugton maradni
+szelet: Félbeszakítás | kimondod, ami eszedbe jut
+szelet: Várakozás | nem bírod kivárni a sorodat
+~~~
+
 [modell] Barkley elmélete a nehézséget viselkedéses gátlásként írja le: az elsődleges válasz késleltetése és a motoros kontroll gyengébb (Barkley, 1997). Ennek hétköznapi képe a félbeszakítás és a türelmetlenség.
 
 [kutatás] Egy 37 összehasonlítást egyesítő metaanalízis szerint az ADHD-s résztvevők gyakrabban választották a kis, azonnali jutalmat a nagyobb, késleltetett helyett, mint a kontrollok (Marx és mtsai, 2021). A szerzők a késleltetés fokozott kerülésével magyarázták.

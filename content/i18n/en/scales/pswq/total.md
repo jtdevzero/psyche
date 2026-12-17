@@ -72,6 +72,15 @@ Common triggers: deadlines, unexpected news, waiting for a result, the hours bef
 
 The cycle often closes like this: worry, a little relief from planning or checking, then the feeling of "I may have left something out".
 
+~~~ábra cycle
+cím: The cycle of worry
+leírás: One possible course, not a rule: checking brings slight relief, and then the thought returns that something was left out.
+lépés: Worry | the thought of a possible bad outcome
+lépés: Planning or checking | you go over it once more
+lépés: Slight relief | the unease quietens for a short while
+lépés: Doubt | "maybe I've missed something"
+~~~
+
 ## Areas of life
 
 **Work.** Worrying about tasks and deadlines can be useful, but if after every finished piece of work you immediately fear the next one, rest does not happen.

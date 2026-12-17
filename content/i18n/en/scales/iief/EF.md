@@ -31,6 +31,15 @@ It gives no diagnosis. It does not look for a cause either: it does not separate
 
 [modell] The cycle of performance anxiety is a familiar pattern. After a harder evening, before the next one, anticipation appears (“it won't work today either”), attention turns to the body, and the tension itself worsens the situation. The result confirms the fear, so the cycle strengthens.
 
+~~~ábra cycle
+cím: The cycle of performance anxiety
+leírás: A familiar pattern, a theoretical cycle, not a measured value: anticipation turns attention to the body, tension makes things worse, and the outcome confirms the fear.
+lépés: Anticipation | "it won't work tonight either"
+lépés: Watching the body | attention turns to the body
+lépés: Tension | itself makes things worse
+lépés: Confirmed fear | the cycle strengthens
+~~~
+
 [kutatás] Rosen and colleagues (1997) linguistically validated the original IIEF in several languages, found five factors, and the internal reliability of the individual domains was above 0.73. Using data from a sildenafil study, Cappelleri et al. (2016) showed that as the EF score rises, the "success" of the items also rises; at a score of 22, for example, the probability of maintaining the erection was 67 percent and that of confidence was 32 percent.
 
 [kutatás] Rosen and colleagues (1997) linguistically validated the original IIEF in ten languages, found five factors, and the internal reliability of each domain (Cronbach's alpha) was 0.73 or higher. Cappelleri and colleagues (2016), using data from a sildenafil trial, showed that as the EF score rises, the “success” of the items also rises; at a score of 22, for example, the probability of a “successful” answer (one of the two most favourable categories) was 67 percent for maintaining the erection and 32 percent for confidence.

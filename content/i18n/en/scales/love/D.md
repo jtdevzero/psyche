@@ -73,6 +73,15 @@ Sensitive situations are illness, moving, the load of a small child or a parent 
 
 [modell] One possible cycle: too much is left to you, you don't say anything, the other doesn't know you need help, you become more and more tired and angry, and the relationship becomes tenser. Another: you do a lot for the other but don't say what you would expect in return, and the tension later breaks out all at once. The way out is often to discuss both the tasks and their meaning.
 
+~~~ábra cycle
+cím: When the need for help stays unspoken
+leírás: One possible cycle: too much is left to you, you say nothing, the other doesn't know you need help, you grow more tired and angry, and the relationship becomes more strained. The way out is often talking about the tasks and what they mean.
+lépés: Too much is left to you | load, tasks
+lépés: You say nothing | the other doesn't know what you need
+lépés: Tiredness and anger | harder and harder
+lépés: A more strained relationship | the circumstances stay the same
+~~~
+
 ## Life domains
 
 **Partnership.** Housework, tasks with the children and unexpected help can take on meaning. The fairness of the distribution is a separate question.

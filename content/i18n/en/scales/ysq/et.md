@@ -29,6 +29,17 @@ The core of the schema is an inner scale on which your own need weighs more than
 
 [kutatás] A 2016 review describes psychological entitlement as a personality trait characterized by a general sense of "I'm owed" and of being special, along with exaggerated expectations. The authors propose a three-step model: because of the exaggerated expectations, the entitled person often runs into unmet expectations; they interpret this as meaning that they experience disappointment, a threat to the self and a sense of injustice, which can lead to dissatisfaction, anger and fluctuating emotions; finally, after the injury, they reinforce the entitled self-image, and the cycle starts again. According to the authors, the empirical data tentatively support this model.
 
+~~~ábra cycle
+cím: The cycle of entitlement (Grubbs and Exline)
+leírás: A theoretical model, not a measured value: an exaggerated expectation meets an unmet expectation, which brings disappointment, a threatened self and a sense of injustice, then anger, and finally the entitled self-image grows stronger and the loop restarts.
+ikon: kor
+lépés: Exaggerated expectation | "I deserve this"
+lépés: Unmet expectation | the environment does not deliver
+lépés: Injury | disappointment, threatened self, sense of injustice
+lépés: Anger | dissatisfaction, unstable emotions
+lépés: Strengthened self-image | the entitled picture feels confirmed
+~~~
+
 [kutatás] A 2016 meta-analysis by Rasmussen covers the link between entitlement and retaliatory reaction: based on 84 independent samples (N = 11,297), narcissism was positively related to provoked aggression (ρ = 0.25), more strongly in child and adolescent samples (ρ = 0.36), and where entitlement or vulnerable narcissism was measured (ρ = 0.29). This is about the reaction after a slight, not about origin; the meta-analysis examined narcissism, not Young's schema directly, and it is group-level data.
 
 [magyarázat] This model suggests that entitlement is not a comfortable privilege but can also be a source of suffering: unmet expectations bring constant frustration. This does not mean that the harm done to the people around can be neglected, only that the person affected loses out as well.

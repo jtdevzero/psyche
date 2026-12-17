@@ -71,6 +71,18 @@ A kontroll leggyakrabban akkor csúszik, ha fáradt, éhes, feszült vagy magán
 
 [modell] A kör: késztetés, engedés, megkönnyebbülés, bűntudat, rossz érzés, újabb késztetés. A bűntudat így nem megállít, hanem újabb engedésre vihet. A tartós kört gyakran nem a hiányzó fegyelem, hanem a rossz érzés kezelése hajtja.
 
+~~~ábra cycle
+cím: Az engedés köre
+leírás: Elméleti modell, nem szabály: a késztetésnek való engedés után a bűntudat és a rossz érzés újabb késztetést indíthat el.
+ikon: lanc
+lépés: Késztetés | a kísértés kéznél van
+lépés: Engedés | a pillanatnyi jutalom győz
+lépés: Megkönnyebbülés | rövid enyhülés
+lépés: Bűntudat | „megint elrontottam”
+lépés: Rossz érzés | feszültség, önkritika
+lépés: Újabb késztetés | a rossz érzés kezelése hajtja
+~~~
+
 ## Életterületek
 
 **Munka és tanulás.** Itt a halasztgatás és az elkalandozó figyelem tűnik fel leginkább.

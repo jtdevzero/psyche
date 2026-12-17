@@ -1,7 +1,8 @@
 // Fejezetábrák (10.73): a fejezet markdownjában ~~~ábra <típus> blokk, ebből tiszta HTML/SVG, minden szöveg escape-elve.
 // Saját, egységes vonalikon-készlet (emoji nincs). Az ábra szövege a fejezet nyelvén áll; a szöveges lista (ol/ul) a képernyőolvasónak is teljes.
+// bands: `sáv: felső határ | címke | tartomány-szöveg` (a szélességet a határok adják; a kiírt tartomány a 3. mező, egész számú összegnél a fejezet saját szavaival, pl. „9–13”).
 // Típusok: flow (lépéssor), cycle (kör, nyilakkal), matrix (2×2), bands (sávok egy skálán), bars (vízszintes oszlopok), wheel (körcikkek).
-const esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+import {esc} from '../core/format.mjs'
 export const FIG_TYPES=['flow','cycle','matrix','bands','bars','wheel']
 export const FIG_ICONS={
  kompasz:'<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/>',
@@ -15,43 +16,44 @@ export const FIG_ICONS={
  lampa:'<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.3 1 2.1h5c0-.8.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>',
  ter:'<path d="M4 20V10l8-6 8 6v10zM10 20v-6h4v6"/>'
 }
-const icon=n=>FIG_ICONS[n]?'<svg class="fig-ic" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">'+FIG_ICONS[n]+'</svg>':''
-const num=n=>Math.max(0,Math.min(1e6,Number(String(n).replace(',','.'))||0))
-const hl=(b,i)=>(b.hl||[]).includes(i+1)
-function flow(b){
+const figIcon=n=>FIG_ICONS[n]?'<svg class="fig-ic" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">'+FIG_ICONS[n]+'</svg>':''
+const figSnum=n=>Math.max(-1e6,Math.min(1e6,Number(String(n).replace(',','.').replace('−','-'))||0))
+const figNum=n=>Math.max(0,Math.min(1e6,Number(String(n).replace(',','.'))||0))
+const figHl=(b,i)=>(b.hl||[]).includes(i+1)
+function figFlow(b){
  return '<ol class="fig-flow">'+b.items.map((r,i)=>'<li><span class="fig-n" aria-hidden="true">'+(i+1)+'</span><span class="fig-t"><b>'+esc(r[0])+'</b>'+(r[1]?'<span>'+esc(r[1])+'</span>':'')+'</span></li>').join('')+'</ol>'
 }
-function ring(n,r,cx,cy,k){const a=-Math.PI/2+2*Math.PI*k/n;return [cx+r*Math.cos(a),cy+r*Math.sin(a)]}
-function cycle(b){
- const n=b.items.length,R=62,C=80,nodes=b.items.map((_,k)=>ring(n,R,C,C,k))
+function figRing(n,r,cx,cy,k){const a=-Math.PI/2+2*Math.PI*k/n;return [cx+r*Math.cos(a),cy+r*Math.sin(a)]}
+function figCycle(b){
+ const n=b.items.length,R=62,C=80,nodes=b.items.map((_,k)=>figRing(n,R,C,C,k))
  const arcs=nodes.map((p,k)=>{const q=nodes[(k+1)%n],a0=-Math.PI/2+2*Math.PI*(k+.2)/n,a1=-Math.PI/2+2*Math.PI*(k+.8)/n;const x0=C+R*Math.cos(a0),y0=C+R*Math.sin(a0),x1=C+R*Math.cos(a1),y1=C+R*Math.sin(a1);return '<path d="M'+x0.toFixed(1)+' '+y0.toFixed(1)+'A'+R+' '+R+' 0 0 1 '+x1.toFixed(1)+' '+y1.toFixed(1)+'" marker-end="url(#fig-arr)"/>'}).join('')
- const dots=nodes.map((p,k)=>'<g><circle cx="'+p[0].toFixed(1)+'" cy="'+p[1].toFixed(1)+'" r="13" class="fig-node'+(hl(b,k)?' on':'')+'"/><text x="'+p[0].toFixed(1)+'" y="'+(p[1]+4.5).toFixed(1)+'" text-anchor="middle" class="fig-nt">'+(k+1)+'</text></g>').join('')
+ const dots=nodes.map((p,k)=>'<g><circle cx="'+p[0].toFixed(1)+'" cy="'+p[1].toFixed(1)+'" r="13" class="fig-node'+(figHl(b,k)?' on':'')+'"/><text x="'+p[0].toFixed(1)+'" y="'+(p[1]+4.5).toFixed(1)+'" text-anchor="middle" class="fig-nt">'+(k+1)+'</text></g>').join('')
  return '<div class="fig-cyc"><svg viewBox="0 0 160 160" width="170" height="170" aria-hidden="true" focusable="false"><defs><marker id="fig-arr" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4 0 8z" fill="currentColor"/></marker></defs><g fill="none" stroke="currentColor" stroke-width="1.6" class="fig-arcs">'+arcs+'</g>'+dots+'</svg>'
   +'<ol class="fig-leg">'+b.items.map(r=>'<li><b>'+esc(r[0])+'</b>'+(r[1]?' <span>'+esc(r[1])+'</span>':'')+'</li>').join('')+'</ol></div>'
 }
-function matrix(b){
+function figMatrix(b){
  const q=[0,1,2,3].map(i=>b.items[i]||['',''])
- return '<div class="fig-mx"><span class="fig-ax fig-ay">'+esc(b.y)+' ↑</span><div class="fig-grid">'+q.map((r,i)=>'<div class="fig-q'+(hl(b,i)?' on':'')+'"><b>'+esc(r[0])+'</b>'+(r[1]?'<span>'+esc(r[1])+'</span>':'')+'</div>').join('')+'</div><span class="fig-ax fig-axx">'+esc(b.x)+' →</span></div>'
+ return '<div class="fig-mx"><span class="fig-ax fig-ay">'+esc(b.y)+' ↑</span><div class="fig-grid">'+q.map((r,i)=>'<div class="fig-q'+(figHl(b,i)?' on':'')+'"><b>'+esc(r[0])+'</b>'+(r[1]?'<span>'+esc(r[1])+'</span>':'')+'</div>').join('')+'</div><span class="fig-ax fig-axx">'+esc(b.x)+' →</span></div>'
 }
-function bands(b){
- const lo=num(b.min),hi=num(b.max)||100;let prev=lo
- const segs=b.items.map((r,i)=>{const to=Math.min(hi,Math.max(prev,num(r[0]))),w=hi>lo?100*(to-prev)/(hi-lo):0,s='<li style="flex:'+w.toFixed(2)+' 1 0" data-i="'+(i%5)+'"><b>'+esc(r[1])+'</b><span>'+prev+'–'+to+'</span></li>';prev=to;return s}).join('')
+function figBands(b){
+ const lo=figSnum(b.min),hi=figSnum(b.max)||100;let prev=lo
+ const segs=b.items.map((r,i)=>{const to=Math.min(hi,Math.max(prev,figSnum(r[0]))),w=Math.max(hi>lo?100*(to-prev)/(hi-lo):0,16),s='<li style="flex:'+w.toFixed(2)+' 1 0" data-i="'+(i%5)+'"><b>'+esc(r[1])+'</b>'+(r[2]?'<span>'+esc(r[2])+'</span>':'')+'</li>';prev=to;return s}).join('')
  return '<ol class="fig-bands" aria-label="'+esc(b.title)+'">'+segs+'</ol>'
 }
-function bars(b){
- return '<ul class="fig-bars">'+b.items.map(r=>{const v=num(r[1]),m=num(r[2])||100;return '<li><span class="fig-bl">'+esc(r[0])+'</span><span class="fig-bt" aria-hidden="true"><i style="width:'+Math.min(100,100*v/m).toFixed(1)+'%"></i></span><span class="fig-bv">'+v+' / '+m+'</span></li>'}).join('')+'</ul>'
+function figBars(b){
+ return '<ul class="fig-bars">'+b.items.map(r=>{const v=figNum(r[1]),m=figNum(r[2])||100;return '<li><span class="fig-bl">'+esc(r[0])+'</span><span class="fig-bt" aria-hidden="true"><i style="width:'+Math.min(100,100*v/m).toFixed(1)+'%"></i></span><span class="fig-bv">'+v+' / '+m+'</span></li>'}).join('')+'</ul>'
 }
-function wheel(b){
+function figWheel(b){
  const n=b.items.length,R=70,r=34,C=80
  const pt=(a,rad)=>(C+rad*Math.cos(a)).toFixed(1)+' '+(C+rad*Math.sin(a)).toFixed(1)
  const segs=b.items.map((_,k)=>{const a0=-Math.PI/2+2*Math.PI*k/n+.02,a1=-Math.PI/2+2*Math.PI*(k+1)/n-.02,am=(a0+a1)/2,lg=a1-a0>Math.PI?1:0
-  return '<g><path class="fig-seg'+(hl(b,k)?' on':'')+'" d="M'+pt(a0,R)+'A'+R+' '+R+' 0 '+lg+' 1 '+pt(a1,R)+'L'+pt(a1,r)+'A'+r+' '+r+' 0 '+lg+' 0 '+pt(a0,r)+'z"/><text class="fig-nt" x="'+(C+(R+r)/2*Math.cos(am)).toFixed(1)+'" y="'+(C+(R+r)/2*Math.sin(am)+4.5).toFixed(1)+'" text-anchor="middle">'+(k+1)+'</text></g>'}).join('')
- return '<div class="fig-cyc"><svg viewBox="0 0 160 160" width="190" height="190" aria-hidden="true" focusable="false">'+segs+'</svg><ol class="fig-leg">'+b.items.map((r,i)=>'<li'+(hl(b,i)?' class="on"':'')+'><b>'+esc(r[0])+'</b>'+(r[1]?' <span>'+esc(r[1])+'</span>':'')+'</li>').join('')+'</ol></div>'
+  return '<g><path class="fig-seg'+(figHl(b,k)?' on':'')+'" d="M'+pt(a0,R)+'A'+R+' '+R+' 0 '+lg+' 1 '+pt(a1,R)+'L'+pt(a1,r)+'A'+r+' '+r+' 0 '+lg+' 0 '+pt(a0,r)+'z"/><text class="fig-nt" x="'+(C+(R+r)/2*Math.cos(am)).toFixed(1)+'" y="'+(C+(R+r)/2*Math.sin(am)+4.5).toFixed(1)+'" text-anchor="middle">'+(k+1)+'</text></g>'}).join('')
+ return '<div class="fig-cyc"><svg viewBox="0 0 160 160" width="190" height="190" aria-hidden="true" focusable="false">'+segs+'</svg><ol class="fig-leg">'+b.items.map((r,i)=>'<li'+(figHl(b,i)?' class="on"':'')+'><b>'+esc(r[0])+'</b>'+(r[1]?' <span>'+esc(r[1])+'</span>':'')+'</li>').join('')+'</ol></div>'
 }
-const TYPES={flow,cycle,matrix,bands,bars,wheel}
+const FIG_RENDER={flow:figFlow,cycle:figCycle,matrix:figMatrix,bands:figBands,bars:figBars,wheel:figWheel}
 export function figureHtml(b){
- const f=TYPES[b.type];if(!f||!Array.isArray(b.items))return ''
- return '<figure class="fig10 figt-'+esc(b.type)+'" role="group" aria-label="'+esc(b.title)+'"><figcaption>'+icon(b.icon)+'<span><b>'+esc(b.title)+'</b>'+(b.desc?'<small>'+esc(b.desc)+'</small>':'')+'</span></figcaption>'+f(b)+'</figure>'
+ const f=FIG_RENDER[b.type];if(!f||!Array.isArray(b.items))return ''
+ return '<figure class="fig10 figt-'+esc(b.type)+'" role="group" aria-label="'+esc(b.title)+'"><figcaption>'+figIcon(b.icon)+'<span><b>'+esc(b.title)+'</b>'+(b.desc?'<small>'+esc(b.desc)+'</small>':'')+'</span></figcaption>'+f(b)+'</figure>'
 }
 // ~~~ábra blokk törzse → blokk (a build-index.mjs hívja; hibákat a visszaadott errors tömb tartalmazza)
 export function parseFigure(type,lines){

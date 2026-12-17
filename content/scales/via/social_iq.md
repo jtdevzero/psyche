@@ -32,6 +32,15 @@ Hivatalos VIA-IS-ről itt nincs szó: az alkalmazás három mondatot használ er
 
 [modell] A szociális intelligencia három lépésben írható le: észreveszed a jeleket (arc, hang, szünet, tartalom), értelmezed őket, majd ennek megfelelően cselekszel. Bármelyik lépésnél tévedhetsz. Az érzékeny megfigyelő is rosszul értelmezhet, és a jó értelmező is rosszul reagálhat.
 
+~~~ábra flow
+cím: A szociális intelligencia három lépése
+leírás: Elméleti modell: jelek észlelése, értelmezés, cselekvés; bármelyik lépésnél lehet tévedés.
+ikon: szem
+lépés: Jelek észlelése | arc, hang, szünet, tartalom
+lépés: Értelmezés | mit jelenthetnek a jelek
+lépés: Cselekvés | az értelmezésnek megfelelő válasz
+~~~
+
 [kutatás] Joseph és Newman (2010) metaanalitikus modellje szerint az érzelemészlelés megelőzi az érzelmek megértését, ez az érzelmek tudatos szabályozását, ez pedig a teljesítményt. A képességalapú érzelmi intelligencia és a munkateljesítmény kapcsolata nem volt egyirányú: a nagy érzelmi munkát igénylő foglalkozásoknál pozitív, az alacsony érzelmi munkát igénylőknél negatív.
 
 [kutatás] Sened és mtsai (2017) 21 vizsgálat (2739 fő) metaanalízise szerint a párok empátiás pontossága kicsi, de szignifikáns kapcsolatban állt a párkapcsolati elégedettséggel (r = 0,134), és ez erősebb volt a negatív érzelmek felismerésénél (r = 0,171).

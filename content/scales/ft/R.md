@@ -38,6 +38,16 @@ A Lázadó mintát az a belső hang jellemzi, amely a „meg kell csinálnod” 
 
 Egy lehetséges kör: valaki kér vagy előír, a szabadság érzése csökken, ez ellenállást vált ki, az ellenállás miatt a feladat elmarad, a környezet nyomása nő, ami újabb ellenállást kelt. A kör kiszakadhat, ha az elvárás helyett lehetőség vagy választás fogalmazódik meg.
 
+~~~ábra cycle
+cím: Az ellenállás köre
+leírás: Egy lehetséges kör, nem szabály: az elvárás csökkenti a szabadság érzését, az ellenállás nyomást szül, a nyomás újabb ellenállást.
+lépés: Elvárás | valaki kér vagy előír
+lépés: Kevesebb szabadság | az érzés, hogy kötve vagy
+lépés: Ellenállás | „pont azért sem”
+lépés: Elmaradó feladat | nem történik meg, amit kértek
+lépés: Nő a nyomás | a környezet sürgetőbb lesz
+~~~
+
 [kutatás] A pszichológiai reaktanciáról szóló áttekintés Brehm 1966-os elméletétől indul, és a szabadságot fenyegető helyzetekre adott reakciókat vizsgálja; megjegyzi, hogy sok kérdés még tisztázatlan (Steindl és mtsai, 2015).
 
 [kutatás] Két hallgatói kísérletben (N = 88 és 51) a tiltó szabály reaktanciát váltott ki, és a szabad evési szakaszban a tiltást kapók többet fogyasztottak, mint azok, akiknek csak javasoltak valamit, vagy akik nem kaptak szabályt (Stok és mtsai, 2015).

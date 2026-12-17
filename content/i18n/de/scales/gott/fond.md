@@ -72,6 +72,15 @@ Am häufigsten nutzt sie sich in erschöpften, routinierten Zeiten ab: in den Ja
 
 [modell] Der Kreislauf: wenig Anerkennung → der andere fühlt sich nicht gesehen → gibt weniger Anerkennung zurück → beide sagen noch weniger. Er funktioniert auch umgekehrt: Ein konkretes Dankeschön öffnet den anderen.
 
+~~~ábra cycle
+cím: Der Kreislauf der Wertschätzung
+leírás: Ein möglicher Kreislauf: Wenig Anerkennung bringt weniger Anerkennung zurück, und beide sagen immer weniger; es funktioniert auch umgekehrt, ein konkreter Dank öffnet den anderen.
+lépés: Wenig Anerkennung | ein Partner sagt wenig
+lépés: Nicht gesehen | der andere fühlt sich unbemerkt
+lépés: Weniger zurück | er sagt ebenfalls weniger
+lépés: Noch weniger | beide sagen immer weniger
+~~~
+
 [kutatás] Nach Fredricksons Theorie von 2001 erweitern positive Gefühle die Aufmerksamkeit und bauen langfristige Ressourcen auf. Das ist ein allgemeines Modell, nicht eigens auf Paare bezogen, aber es passt zum Kreislauf der Wertschätzung.
 
 [kutatás] In den gefilmten Gesprächen von 79 Dating-Paaren zeigte die Reaktion auf gute Nachrichten laut Gable und Kollegen (2006) zwei Monate später das Wohlbefinden der Beziehung und Trennungen stärker an als die Reaktion auf schlechte Nachrichten.

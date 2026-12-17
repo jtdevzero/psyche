@@ -71,6 +71,15 @@ A belső ellentét gyakran így szól: „szeretnék közel kerülni, de félek 
 
 Az érzelmes oldal leginkább új kapcsolatban, szakítás után, intim beszélgetésben vagy akkor kerül előtérbe, ha valaki gyengéden közelít. Fenntartó körként működhet, hogy a gyengédséget kerülöd (mert ellenkezik az önképeddel), emiatt kevesebb az érintés, kevesebb az intimitás, és az önkép még inkább elszakad a gyengédségtől. Ennek fordítottja, ha csak a gyengédséget engeded meg, és a vágyad háttérbe szorul.
 
+~~~ábra cycle
+cím: A gyengédség kerülésének köre
+leírás: Fenntartó körként működhet, hogy a gyengédséget kerülöd, emiatt kevesebb az érintés és az intimitás, és az önkép még inkább elszakad a gyengédségtől. Lehetséges lefutás.
+lépés: Gyengédség kerülése | ellenkezik az önképeddel
+lépés: Kevesebb érintés | ritkábbak a közeli pillanatok
+lépés: Kevesebb intimitás | kisebb a közelség
+lépés: Elszakadó önkép | még távolabb kerül a gyengédségtől
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** A gyengédség és a szexuális közelség összekapcsolhatja a feleket. Egy tartós kapcsolatban az is változhat, mennyire mondod ki ezeket a szavakat: a kezdeti lelkesedés után sok pár a hétköznapi gesztusokra vált, mint Laci esete mutatja. **Szakítás után.** Ilyenkor a gyengédség iránti igényed és a bizalmad külön mozoghat: lehet, hogy a szerető oldal megvan, de a kockázatvállalásra kevesebb az erőd. Ágnes története ilyen helyzet. **Egyedüllét.** A szerető oldal akkor is létezik, ha nincs jelenleg partnered: megnyilvánulhat barátságban, gondoskodásban, a magad iránti gyengédségben. **Munka.** Ritkán jelenik meg, bár az empátia és a kedvesség munkahelyi tulajdonság is. **Barátság.** Az érzelmi melegség itt is a kapcsolódás alapja.

@@ -50,6 +50,16 @@ Az elkerülő mintázat köre kevésbé látványos, mint a szorongóé, mert a 
 
 **Következmény.** Rövid távon enyhül a feszültség. Hosszú távon a másik elmagányosodik, a kapcsolat felszínesebbé válik, és az a meggyőződésed, hogy „a közelség nehéz”, igazolódik.
 
+~~~ábra cycle
+cím: Az elkerülő minta köre
+leírás: Egy lehetséges leírás, nem mért folyamat: a jeltől a gondolaton és a viselkedésen át a következményig, amely a közelséget nehezebbé teheti.
+lépés: Jel | a másik érzelmileg közel jön
+lépés: Gondolat | „Ez túl sok.”
+lépés: Érzés és test | ingerlékenység, feszültség vagy üresség
+lépés: Viselkedés | kritika, menekülés a munkába, visszahúzódás
+lépés: Következmény | enyhülés, majd felszínesebb kapcsolat
+~~~
+
 [modell] A kötődéselmélet ezt deaktivációnak nevezi: a rendszer lecsendesíti a kötődési jeleket, hogy ne kelljen szembenéznie a bizonytalansággal vagy az elutasítás kockázatával.
 
 [kutatás] Dozier és Kobak (1992) 50 egyetemista bőrvezetését mérte a felnőtt kötődési interjú alatt. Azok, akik deaktiváló stratégiát használtak, a szétválás, az elutasítás és a fenyegetés kérdéseinél határozott növekedést mutattak a bőr elektromos vezetésében, ami a szerzők szerint konfliktusra vagy gátlásra utal.

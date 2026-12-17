@@ -80,6 +80,15 @@ Ezek a mondatok nem hibák. Veszélyessé akkor válnak, ha a segítség hiány�
 
 [modell] Egy lehetséges kör: túl sok marad rád, nem szólsz, a másik nem tudja, hogy segítségre van szükséged, te egyre fáradtabb és haragosabb leszel, és a kapcsolat feszültebb. Egy másik: sokat teszel a másikért, de nem mondod meg, hogy mit várnál cserébe, és a feszültség később egyszerre tör ki. A kiút gyakran az, hogy a feladatokat és a jelentésüket is megbeszélitek.
 
+~~~ábra cycle
+cím: Amikor nem derül ki a segítség iránti igény
+leírás: Lehetséges kör: túl sok marad rád, nem szólsz, a másik nem tudja, hogy segítségre van szükséged, te fáradtabb és haragosabb leszel, a kapcsolat feszültebb lesz. A kiút gyakran a feladatok és jelentésük megbeszélése.
+lépés: Túl sok marad rád | terhelés, feladatok
+lépés: Nem szólsz | a másik nem tudja, mire van szükséged
+lépés: Fáradtság és harag | egyre nehezebb
+lépés: Feszültebb kapcsolat | a körülmények ugyanazok maradnak
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** A házimunka, a gyerekekkel kapcsolatos teendők és a váratlan segítség jelentést kaphat. Az elosztás igazságossága önálló kérdés.

@@ -64,6 +64,17 @@ The tension comes out in the early hours of Monday mornings, with night shifts, 
 
 [modell] The cycle: you go to bed late, get up early, a sleep deficit builds up, you make it up on the weekend, and this makes settling in on Monday hard again. The wheel turns especially easily for late types.
 
+~~~ábra cycle
+cím: The cycle of the Monday restart
+leírás: One possible cycle: going to bed late and getting up early builds a sleep deficit, and after catching up at the weekend the Monday restart is hard again.
+ikon: hullam
+lépés: Late bedtime | evening alertness is still going
+lépés: Early rise | work or school requires it
+lépés: Sleep deficit | builds up during the week
+lépés: Weekend catch-up | getting up later
+lépés: Hard Monday | an early start once more
+~~~
+
 [kutatás] According to the systematic review by Henderson and colleagues covering seven studies, the link between social jet lag and mental health among young people is not clear-cut; the results were contradictory, but associations were found with clinical and seasonal depression, in female participants and in high-latitude regions.
 
 [magyarázat] The research therefore urges caution: it cannot be claimed that being a late type in itself means a worse mental state.

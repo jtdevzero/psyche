@@ -15,6 +15,14 @@ title: Offenheit für Wandel
 
 Diese Skala fasst drei Werte zusammen. Die zwei Aussagen zur Selbstbestimmung: mit neuen Ideen kommen und auf eigene Art arbeiten, sowie selbst entscheiden und frei sein. Die zwei Aussagen zur Stimulation: Überraschungen und Neues suchen, sowie Abenteuerlust und Risikobereitschaft. Die zwei Aussagen zum Hedonismus: sich wohlfühlen und sich verwöhnen, sowie die Gelegenheiten für Vergnügen ergreifen. Vom Mittelwert deiner sechs Antworten ziehen wir deinen Mittelwert über alle 21 Aussagen ab.
 
+~~~ábra wheel
+cím: Die drei Werte der Offenheit
+leírás: Die Skala fasst drei Werte mit je zwei Items zusammen: Selbstbestimmung, Stimulation und Hedonismus.
+szelet: Selbstbestimmung | neue Ideen, eigener Weg, freie Entscheidung
+szelet: Stimulation | Überraschungen, Abenteuerlust, Risikobereitschaft
+szelet: Hedonismus | sich wohlfühlen, Gelegenheiten zum Vergnügen nutzen
+~~~
+
 Die Fragen haben wir selbst nach der Kurzform des European Social Survey übersetzt; eine ungarische Validierung dazu habe ich nicht gefunden. Der Hedonismus steht theoretisch an der Grenze zwischen Offenheit und Selbststärkung, seine Einordnung in die übergeordnete Dimension ist also eine Konvention, die andere Autoren auch anders handhaben können. Die sechs Aussagen mischen zwei verschiedene Themen, Unabhängigkeit und Aufregung; wenn du in dem einen stark und in dem anderen schwach bist, verwischt der Mittelwert den Unterschied.
 
 Was dagegen fehlt: ob du tatsächlich Risiken eingehst, wie schöpferisch du bist und ob du die Veränderung selbst anstößt oder sie dich nur trifft. Die Bandgrenzen um −0,5 und +0,5 hat diese Seite festgelegt.

@@ -34,6 +34,17 @@ Azt, hogy a mindennapokban mennyire élsz önállóan, a szám nem tükrözi, é
 
 [modell] A tíz értéket négy magasabb csoportba szokás rendezni, ahogy a felület is: Változásra nyitottság (önirányítás, stimuláció, hedonizmus), Önérvényesítés (teljesítmény, hatalom), Megőrzés (biztonság, konformitás, hagyomány) és Önmeghaladás (jóindulat, univerzalizmus). Az önirányítás a Változásra nyitottság csoportban van, vele szemben a Megőrzés áll: ezért érzed gyakran, hogy a szabadság és a biztonság, a saját út és a megszokott rend egymás ellen húz.
 
+~~~ábra wheel
+cím: A négy magasabb értékcsoport
+leírás: Elméleti modell, nem mért érték: a tíz érték négy csoportba rendeződik; az önirányítás a változásra nyitottság csoportjában van, vele szemben a megőrzés áll.
+ikon: kor
+szelet: Változásra nyitottság | önirányítás, stimuláció, hedonizmus
+szelet: Önérvényesítés | teljesítmény, hatalom
+szelet: Megőrzés | biztonság, konformitás, hagyomány
+szelet: Önmeghaladás | jóindulat, univerzalizmus
+kiemelés: 1
+~~~
+
 [kutatás] Három vizsgálatban az önirányítás mérsékelten függött össze a hozzá illő viselkedéssel (Bardi és Schwartz, 2003). A magyarázat szerint, ahol a környezet erősen előír vagy tilt valamit, ott az érték kevésbé látszik a tettekből.
 
 [magyarázat] Ezért előfordulhat, hogy erős önirányítás mellett is szabálykövetően élsz, például mert a munkahelyed ezt kéri. Az érték a motivációt jelzi, nem a külső viselkedést.

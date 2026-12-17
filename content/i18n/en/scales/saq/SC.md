@@ -76,6 +76,15 @@ The last sentence is not "better" than the previous ones, only different in tone
 
 The maintaining loop is conceivable in both directions. If inner consciousness is low, there will be little to say to your partner, which means less feedback and less learning. If analytic attention is too strong, an inner commentary becomes the accompaniment to the situation, which can draw you away from being present.
 
+~~~ábra cycle
+cím: The cycle of little inner attention
+leírás: The cycle in one direction: little inner awareness leaves little to say to the partner, which means less feedback and less learning. The reverse version is attention that analyses too much.
+lépés: Little inner awareness | few words for your own experience
+lépés: Little to say | to the partner as well
+lépés: Less feedback | no response to learn from
+lépés: Less learning | attention fades further
+~~~
+
 ## Areas of life
 
 **Romantic relationship.** Someone who knows their own inner state better finds it easier to talk about. If the difference between partners is large (one analyzes a lot, the other less), it can lead to misunderstandings.

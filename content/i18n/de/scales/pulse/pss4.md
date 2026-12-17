@@ -51,6 +51,15 @@ Hinter Stress steht oft das Bedürfnis nach Kontrolle und Sicherheit. Der Konfli
 
 Fristen, kollidierende Verpflichtungen, finanzieller Druck, Krankheit in der Familie. Der Kreislauf: Anspannung verschlechtert den Schlaf, Schlafstörung senkt die Toleranz, und selbst kleinere Dinge wirken größer. Der Ausstieg ist meist eine kleine, echte Entscheidung, die du wieder in die eigene Hand nehmen kannst.
 
+~~~ábra cycle
+cím: Der Kreislauf von Stress und Schlaf
+leírás: Ein möglicher Kreislauf, keine Regel: Anspannung verschlechtert den Schlaf, Schlafstörungen senken die Toleranz, und auch kleine Dinge wirken größer.
+lépés: Anspannung | Fristen, Druck, Verpflichtungen
+lépés: Schlechterer Schlaf | die Anspannung stört den Schlaf
+lépés: Geringere Toleranz | Schlafmangel senkt die Geduld
+lépés: Größer wirkende Dinge | selbst Kleines fällt schwer, die Anspannung wächst
+~~~
+
 ## Lebensbereiche
 
 **Arbeit.** Fristen und Unsicherheit. **Familie.** Fürsorge und Aufgaben zu Hause. **Geld.** Wie berechenbar die Ausgaben sind. **Gesundheit.** Schlaf, Müdigkeit. **Beziehungen.** Unterstützung oder Konflikt.

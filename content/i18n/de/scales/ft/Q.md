@@ -70,6 +70,15 @@ In jedem steckt etwas Wahres; verzerrt wird es dort, wo das Fragen aufschiebt, w
 
 Eine Form des aufrechterhaltenden Kreislaufs: Das Recherchieren beruhigt kurzfristig, deshalb recherchierst du weiter, und die Entscheidung wird hinausgezögert, wodurch der Druck wächst. Die andere Form: Wer alles hinterfragt, bekommt in seinem Umfeld weniger Vertrauen, deshalb werden seine Auseinandersetzungen schwerer, und er muss noch mehr begründen.
 
+~~~ábra cycle
+cím: Der Kreislauf der Recherche
+leírás: Ein möglicher aufrechterhaltender Kreislauf, keine Regel: Die Recherche beruhigt, die Entscheidung wird aufgeschoben, der Druck wächst, und es folgt weitere Recherche.
+lépés: Hoher Einsatz | eine Regel ohne Begründung oder eine wichtige Entscheidung
+lépés: Recherche | noch eine Quelle, noch ein Datenpunkt
+lépés: Beruhigung | kurzfristig lässt die Unsicherheit nach
+lépés: Aufgeschobene Entscheidung | der Druck wächst, weitere Recherche nötig
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Das Fragen kann ein Mittel zu tieferem Verstehen sein, aber in einer Beziehung klingt „Warum?" oft nach Zur-Rede-Stellen. Es hilft, wenn du vorher signalisierst: Ich bin neugierig, ich zweifle nicht an dir. Wenn du wegen deiner Fragen Einschüchterung oder Gewalt erlebst, ist das kein Typunterschied: Such Hilfe.

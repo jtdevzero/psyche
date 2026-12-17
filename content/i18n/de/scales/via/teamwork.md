@@ -27,6 +27,14 @@ Es gibt keine Daten dazu, wie du in einer gemeinsamen Arbeit tatsächlich abschn
 
 [modell] Dieses Kapitel teilt die Stärke in drei Seiten; das ist eine eigene Konstruktion, nicht die offizielle VIA-Einteilung. Die erste ist die Freude: Es fühlt sich gut an, zusammen zu arbeiten, nicht nur ein Ergebnis zu liefern. Die zweite ist die Richtung der Aufmerksamkeit: Du wendest dich dem Gruppenziel zu, nicht nur deiner eigenen Aufgabe. Die dritte ist die Loyalität, also bei der gemeinsamen Sache zu bleiben, auch wenn nicht du die anerkannte Person bist.
 
+~~~ábra wheel
+cím: Die drei Seiten der Teamarbeit
+leírás: Die eigene Einteilung dieses Kapitels, nicht die offizielle VIA-Aufteilung: Freude, Aufmerksamkeit und Loyalität.
+szelet: Freude | gemeinsam zu arbeiten fühlt sich gut an, nicht nur das Ergebnis
+szelet: Aufmerksamkeit | du richtest dich auf das Ziel der Gruppe
+szelet: Loyalität | du bleibst dabei, auch wenn nicht du die anerkannte Person bist
+~~~
+
 [modell] Ein möglicher Kreislauf: Der Gedanke lautet „wenn ich es nicht übernehme, gerät das Team in Not“; das Gefühl ist Verantwortung und Anspannung; im Körper Müdigkeit, verspannte Schultern; das Verhalten ist, dass du Ja sagst; die Folge ist, dass das Team dankbar ist, die Last aber wächst und das Neinsagen beim nächsten Mal noch schwerer fällt.
 
 [kutatás] Eine Metaanalyse zum Zusammenhang von Gruppenkohäsion und Leistung (Beal et al., 2003) fand einen stärkeren Zusammenhang, wenn die Leistung als Verhalten und mit einem Effizienzmaß erfasst wurde und wenn der Arbeitsablauf die Mitglieder enger miteinander verband. Zusammengehörigkeit zählt also dort am meisten, wo die Mitglieder wirklich aufeinander angewiesen sind.

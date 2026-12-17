@@ -35,6 +35,17 @@ Bei drei Antworten ist ein einziger Punkt eine auffällige Verschiebung. Die Ber
 
 [magyarázat] Laut der Metaanalyse gehen die ersten beiden mit Wohlbefinden einher, die letzten beiden mit vermindertem Wohlbefinden. Die Grenze ist nicht immer scharf: Derselbe Satz kann zu einem engen Freund gesagt freundlich sein und zu einer weniger vertrauten Kollegin gesagt verletzend. Die Drei-Item-Skala kann die Stile nicht trennen, deshalb lohnt es sich, neben dem Wert selbst zu fragen, welchen Stil du am meisten nutzt.
 
+~~~ábra matrix
+cím: Die vier Humorstile
+leírás: Theoretisches Modell, kein gemessener Wert. Der verbindende und der selbststärkende Stil gehen mit Wohlbefinden einher, der aggressive und der selbstabwertende mit dessen Abnahme; die Stile unterscheiden sich danach, auf wen sie gerichtet sind.
+x: Auf andere gerichtet
+y: Geht mit Wohlbefinden einher
+negyed: Selbststärkend | die eigenen Schwierigkeiten mit Humor sehen
+negyed: Verbindend | gemeinsam mit anderen lachen
+negyed: Selbstabwertend | den eigenen Wert herabsetzen
+negyed: Aggressiv | das Lachen geht auf Kosten anderer
+~~~
+
 ## Wie es funktioniert {d}
 
 [modell] Humor kann ein sozialer und auch ein innerer Regulator sein: Er bringt Menschen näher, mildert Spannung und verschafft dir einen Schritt Abstand zu einer schweren Situation. Dasselbe Lachen kann aber auch anderem dienen: Es kann einen Schmerz verdecken oder auf Kosten anderer gehen.

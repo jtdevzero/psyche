@@ -17,6 +17,15 @@ title: The foundations of the relationship (Gottman map, average of the basics)
 
 The twenty statements fall into four blocks of five sentences each. **Love map:** knowing your partner's life, for example "I know my partner's current biggest source of stress." **Fondness and admiration:** whether you can recall and also voice what you admire in them ("I often express my appreciation to my partner."). **Turning toward:** the response to small everyday bids ("I don't look at my phone when my partner is talking to me."). **Repair:** how you can ease tension and find your way back after an argument ("After an argument we can find our way back to each other."). If one block stands out, it is worth looking first at what is going on there before drawing conclusions from the overall average. The score is the average of the four block averages, so each block counts equally, even if you can say little about one of them. There is no reverse-scored item; for every statement a 5 is "completely true".
 
+~~~ábra wheel
+cím: The four parts of the relationship foundation
+leírás: The four blocks of the measure, five statements each; placing repair here is our own grouping, not an exact copy of the Gottman model.
+szelet: Love map | knowing your partner's life
+szelet: Appreciation | recalling and voicing what you admire
+szelet: Turning toward | responding to small everyday bids
+szelet: Repair | finding your way back after an argument
+~~~
+
 This self-description speaks from your point of view. It does not show how your partner sees the same, and it does not measure the actual behaviour of the relationship, which Gottman's research examined in the lab, recorded on camera. The items were written for the elements of the model; the Gottman Institute's own questionnaires are copyrighted, and this is not a copy of them. How far our item set measures the same thing as the methods used in the research has not been examined; there are no published data on this.
 
 When you fill it in together, the difference is the most valuable information: if you both fill it in, do not compare the two averages as a scoreboard, but look for the item where your answers differ most, and ask each other what the other had in mind. If one of you reacts dismissively or does not want to fill it in, do not push: it is enough to talk about your own answers ("I miss this") rather than about what the other did wrong. The samples here (married, American, mostly heterosexual couples) are narrow: do not take them as a norm of what a relationship "should" be.

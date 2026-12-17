@@ -76,6 +76,15 @@ Behind the items there is often momentum, quickly spinning ideas and interests p
 
 The number of flagged items falls between 0 and 6. There are two outcomes: with 0–3 flagged items the label is "not symptom-consistent", with 4–6 it is "symptom-consistent". The threshold is the platform's application of the screening rule; its local verification is not established, and a result on the border is only an indication.
 
+~~~ábra bands
+cím: Number of flagged items
+leírás: The number of flagged items ranges from 0 to 6: with 0–3 items the label is "not symptom-consistent", with 4–6 "symptom-consistent". The threshold is the platform's application of the screening rule; it is a signal, not a diagnosis.
+min: 0
+max: 6
+sáv: 3 | Not symptom-consistent | 0–3
+sáv: 6 | Symptom-consistent | 4–6
+~~~
+
 **0–3 flagged items.** The six-item screener does not mark this as symptom-consistent, but that does not rule out ADHD: sensitivity in the study cited above was 68.7%, meaning that in the sample studied about a third of the cases were missed. If the difficulty is persistent and bothers you, it is worth talking to a professional anyway; Part B and the detailed chapters can refine the picture. **4–6 flagged items.** It may be worth discussing with a professional. This is not a diagnosis, and it does not show whether the difficulty was also present in childhood.
 
 [kutatás] **What 4–6 flagged items mean, and what they do not.** The accuracy of the six-item screener was measured in a sample in which people reporting childhood ADHD were over-represented (Kessler et al., 2005); according to the Swedish population study the screener has adequate validity in the general population too, but the six items do not work equally well, and the attention items discriminate better (Lundin et al., 2019). [magyarázat] It follows that a symptom-consistent result is rather a good reason to talk further than a naming of a condition: it can also come out in situations caused by lack of sleep, anxiety or low mood, and for a relatively rare condition in the general population there may be many false alarms among the flagged results.

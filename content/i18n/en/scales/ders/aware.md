@@ -33,6 +33,16 @@ This Hungarian set of sentences was made here, locally; there is no back-transla
 
 The typical course of an awareness deficit is ordinary. Something happens, the body starts to react, but your attention is already on another task: the emails, the child, dinner, the phone. The signal is left outside. Later, hours or days afterward, it suddenly turns out that your patience has run out, your head aches, and you are shouting over a trifle. It seems as if the wave came out of nowhere, yet it had been building for a long time.
 
+~~~ábra flow
+cím: Where the bodily signal goes
+leírás: One possible course, not a rule. The body reacts but attention is elsewhere, the signal stays outside, and only hours or days later does it turn out that patience has run out.
+ikon: szem
+lépés: Something happens | the body starts to react
+lépés: Attention elsewhere | emails, the child, dinner, the phone
+lépés: The signal is shut out | it never reaches attention
+lépés: Later it shows | dwindling patience, headache, shouting
+~~~
+
 [kutatás] Garfinkel and colleagues showed in a sample of 80 people that sensing internal bodily signals is not a single ability. They separated accuracy (for example, performance on a heartbeat detection task), sensibility (what a person believes about themselves) and metacognitive awareness (how well confidence reflects actual accuracy). The three dimensions proved to be largely independent of one another.
 
 [magyarázat] The three DERS awareness statements touch the self-report side, that is, "sensibility". You may be accurate or inaccurate in sensing bodily signals while believing that you pay attention; and you may be taking in far more information than you admit to yourself. The questionnaire cannot tell.

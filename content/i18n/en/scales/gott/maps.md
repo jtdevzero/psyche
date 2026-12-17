@@ -64,6 +64,16 @@ The map becoming outdated often shows after big changes: a new job, the birth of
 
 [modell] The cycle: few new questions → little new information → the picture of your partner becomes an "old film" → conversation gets duller → even fewer questions. In the reverse cycle, one new question opens another story, and that gives rise to further questions.
 
+~~~ábra cycle
+cím: How the map goes out of date
+leírás: Theoretical model. Few new questions bring little new information, the picture of your partner becomes an "old film," conversation gets duller, and there are even fewer questions. One new question can start the circle in the opposite direction.
+ikon: kompasz
+lépés: Few new questions | the routine stays the same
+lépés: Little new information | their world changes meanwhile
+lépés: "Old film" | the picture of your partner goes stale
+lépés: Duller conversation | even fewer questions
+~~~
+
 [kutatás] According to Driver and Gottman's 2004 study of the dinner-time period, everyday playfulness and enthusiasm predicted the positive features of the argument. Refreshing the love map can happen in such everyday moments. Gable et al. (2006) studied 79 dating couples: two months later, responses to discussions of positive events were more closely related to relationship well-being and break-up than responses to negative events. Being present for good news may thus be part of the map: you can ask not only about worries but about joys too.
 
 ## Areas of life

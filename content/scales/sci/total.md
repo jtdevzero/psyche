@@ -77,6 +77,16 @@ A határok helyi konvenciók, nem publikált klinikai értékek; a magyar válto
 
 A sávok egész pontszámokra vonatkoznak, nem fedik egymást: a 16 még a legalsó sáv, a 17 már a középső. A 16-os határ a közölt vágópont (Espie és mtsai), a 24-es és a 25-ös helyi felosztás, nem publikált érték. A nyolc tétel mindegyike 0–4 pontot ér; az eredménynél a „gyenge pontok” azok a tételek, ahol a válaszod 0 vagy 1 pontot kapott, vagyis ahol a legnagyobb a nehézség. Két azonos összpontszám mögött így más-más gond állhat: az egyiknél az elalvás, a másiknál a nappali hatás.
 
+~~~ábra bands
+cím: Az alvásminőség három sávja
+leírás: A 0–32 pontos skálán a 16-ig tartó sávban tartósan nehéz az alvás, 17–24 között vannak nehezebb időszakok, 25-től többnyire elég jó. A 16-os határ a közölt vágópont, a 24-es helyi beosztás, nem publikált érték; nem diagnózis.
+min: 0
+max: 32
+sáv: 16 | tartós nehézség | 0–16
+sáv: 24 | nehezebb időszakok | 17–24
+sáv: 32 | többnyire elég jó | 25–32
+~~~
+
 ## Esetek
 
 Az alábbi szereplők kitaláltak; mindegyikükhöz más típusú alvásnehézség tartozik.

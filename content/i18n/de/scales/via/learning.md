@@ -25,6 +25,16 @@ Die Aussagen erfassen die Liebe zum Lernen, nicht die Wirksamkeit deines Lernens
 
 [modell] Die Liebe zum Lernen ist typischerweise ein Kreislauf: Du suchst eine kleine Schwierigkeit und wirst im Moment des Verstehens belohnt. Ist die Aufgabe zu leicht, langweilt sie, ist sie zu schwer, entmutigt sie. Das Gefallen wächst, wenn du deinen Fortschritt siehst.
 
+~~~ábra cycle
+cím: Der Kreislauf der Liebe zum Lernen
+leírás: Ein Modell, kein gemessener Zusammenhang: Eine kleine Schwierigkeit, der Moment des Verstehens und sichtbarer Fortschritt können zusammen die Lust auf die nächste Herausforderung stärken.
+ikon: lampa
+lépés: Kleine Schwierigkeit | nicht zu leicht, nicht zu schwer
+lépés: Verstehen | der Moment, in dem es klick macht
+lépés: Belohnung | du siehst den Fortschritt
+lépés: Nächste Herausforderung | die Lust wächst
+~~~
+
 [kutatás] Im Experiment von Roediger und Karpicke (2006) brachte das erneute Lesen eines Textes kurzfristig bessere Ergebnisse, doch nach einer Woche erzielten die zwischengeschalteten Abruftests die bessere Behaltensleistung, obwohl die Wiederleser sich sicherer fühlten. Nach Ansicht der Autoren ist das Testen nicht nur eine Messung, sondern auch ein Mittel des Lernens.
 
 [magyarázat] Das angenehme Gefühl, dass es „läuft“, heißt also nicht immer, dass es wirklich hängen bleibt. Wer gern lernt, tut manchmal gut daran, auch die unbequemere Art des Abrufens zu wählen.

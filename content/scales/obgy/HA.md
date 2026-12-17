@@ -34,6 +34,17 @@ Nem mutatja meg, hogy kinek mivel tartozol, mikor indokolt az igen, és mikor a 
 
 [magyarázat] A kör gyakran így zárulhat: kérés érkezik, belül jön a nem, de megjelenik a bűntudat vagy a csalódás víziója, kimondod az igent, utána lassan jön a feszültség vagy az ellenérzés, amit a másikon vagy magadon vezetsz le. Közben a másik azt tanulhatja, hogy rád lehet számítani, ezért legközelebb is rád számít. A viselkedés így megerősödhet.
 
+~~~ábra cycle
+cím: Az igen köre
+leírás: Egy lehetséges kör, nem szabály: az igen jutalma (a megkönnyebbülés) hamar jön, az ára (kimerülés, harag) később.
+ikon: ajto
+lépés: Kérés érkezik | belül jön a nem
+lépés: Bűntudat | a csalódás víziója
+lépés: Kimondod az igent | azonnali megkönnyebbülés
+lépés: Ellenérzés | lassan jön a feszültség
+lépés: Megerősödik a minta | a másik legközelebb is rád számít
+~~~
+
 [kutatás] ElBarazi és munkatársai 2024-ben egy egyiptomi magánegyetemen 100 hallgatót osztottak véletlenszerűen két csoportba (50 és 50 fő). A kísérleti csoport nyolc, egyenként 90 perces alkalmon vett részt egy DBT-készségtréningből adaptált programban, amely figyelmességet, asszertivitást és problémamegoldást tartalmazott. A kontrollcsoporthoz képest a stressz (d = 0,52), a szorongás (d = 0,30) és a depresszió (d = 0,21) mérőszáma jobban csökkent, a Rathus-féle asszertivitásskála pontja pedig jobban nőtt (d = 0,38). A hatásméretek kicsiek vagy közepesek, a csoportok pedig kicsik (50 és 50 fő), ezért a kisebbek (a depresszióé és a szorongásé) megbízhatóságát óvatosan érdemes kezelni.
 
 [magyarázat] A program csomag volt, nem tiszta asszertivitás-gyakorlat, ezért nem lehet kideríteni, melyik összetevő hozta a javulást. A szerzők maguk is csak óvatos következtetést vonnak le: az asszertivitás növelése talán segíthet. A mintában egyetemisták szerepeltek, rövid követés nélkül, így hosszú távú hatásról nem tudunk.

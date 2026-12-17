@@ -26,6 +26,15 @@ This result is not a measure of your happiness in the sense that life satisfacti
 
 Put more simply: a sense of safety gives play room, play creates connection and joy, and joy in turn increases the sense of safety. The cycle is rarely continuous, and a reproachful thought or a minor failure can break it.
 
+~~~ábra cycle
+cím: The reinforcing cycle
+leírás: The reinforcing cycle as the chapter describes it: a sense of safety gives room to play, play creates connection and joy, and joy further raises the sense of safety. The cycle is rarely continuous; a reproachful thought can interrupt it.
+ikon: hullam
+lépés: Sense of safety | gives room to play
+lépés: Play | creates connection
+lépés: Joy | further raises the sense of safety
+~~~
+
 [kutatás] According to Fredrickson's theory, positive emotions broaden your momentary range of thoughts and actions, and thereby build lasting resources over time: physical, intellectual, social and spiritual ones. According to Garland et al. (2010), positive emotions can strengthen coping.
 
 [kutatás] On playfulness, in the exploratory study by Farley and colleagues with 175 Australian adults, playfulness showed the strongest positive association with positive emotions, with absorption in others and in activities, with relationships, with a sense of meaning and with overall well-being. Carey and colleagues, studying 345 young Australian adults, found that playful movement is associated with more positive and fewer negative emotions, through greater enjoyment and better emotion regulation ability. They found no association, however, with self-esteem or with movement-related self-efficacy.

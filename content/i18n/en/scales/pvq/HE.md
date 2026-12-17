@@ -25,6 +25,23 @@ The number does not measure your happiness, nor by what route you reach pleasure
 
 [modell] In the value circle, hedonism lies on the border between openness to change and self-enhancement (power, achievement), next to stimulation. Opposite it stand the values of conservation (conformity, tradition, security), and partly self-transcendence (benevolence, universalism). The balance between present enjoyment and a longer-term or other-directed goal can therefore at times be strained.
 
+~~~ábra wheel
+cím: Where hedonism sits in the value circle
+leírás: A theoretical model, not a measured value: Schwartz's ten basic values form a circle; hedonism lies on the border of openness to change and self-enhancement, opposite the conservation values.
+ikon: kor
+szelet: Self-direction | openness to change
+szelet: Stimulation | openness to change
+szelet: Hedonism | border of openness and self-enhancement
+szelet: Achievement | self-enhancement
+szelet: Power | self-enhancement
+szelet: Security | conservation
+szelet: Conformity | conservation
+szelet: Tradition | conservation
+szelet: Benevolence | self-transcendence
+szelet: Universalism | self-transcendence
+kiemelés: 3
+~~~
+
 [kutatás] In the studies of Bardi and Schwartz (2003), hedonism was moderately linked to the behaviors that express it. That is, the value shows somewhat in your days, but not unambiguously.
 
 [magyarázat] The link is loose partly because the expression of pleasure is shaped by the norms of the environment.

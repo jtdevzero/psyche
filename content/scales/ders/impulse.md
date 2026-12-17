@@ -40,6 +40,15 @@ Két óvatosság következik ebből. Egyrészt három tételből nem lehet finom
 
 Egy tipikus folyamat négy lépcsőből áll. Először megjelenik a belső hullám: feszülés, forróság, szorítás. Másodszor a hullám fájdalmas, és az elme gyors megkönnyebbülést keres. Harmadszor a legközelebbi eszköz, amely azonnal segít, előlép: egy kemény mondat, egy rendelés, egy evés, egy elküldött üzenet, egy csapott ajtó. Negyedszer a megkönnyebbülés rövid, a következmény hosszabb, és a megbánás új kellemetlen érzést ad a következő körhöz.
 
+~~~ábra cycle
+cím: A késztetés négy lépcsője
+leírás: Egy tipikus folyamat négy lépésben: belső hullám, megkönnyebbülés keresése, gyors eszköz, majd rövid megkönnyebbülés és megbánás. Szemléltető modell, nem mért adat.
+lépés: Belső hullám | feszülés, forróság, szorítás
+lépés: Megkönnyebbülés keresése | az elme gyors enyhülést akar
+lépés: Gyors eszköz | kemény mondat, rendelés, evés, üzenet
+lépés: Megbánás | rövid megkönnyebbülés, hosszabb következmény
+~~~
+
 [kutatás] Tice és munkatársai három kísérletben azt találták, hogy az emberek rosszkedvben a rövid távú hangulatjavítást helyezik előre az önkontroll más céljaival szemben. Amikor a résztvevők elhitték, hogy a rossz hangulatuk „be van fagyva”, vagyis az adott pillanatban semmi sem tud rajta változtatni, megszűnt a rosszkedv miatti hajlam a hizlaló nasira, az azonnali jutalomra és a halogatásra. A szerzők szerint ilyenkor az történik, hogy az ember a pillanatnyi jobbulást keresi.
 
 [magyarázat] Ez átrendezi a kérdést. A „nincs akaratom” helyett pontosabb lehet az, hogy az elme a megkönnyebbülést szolgálja, nem a későbbi célt. A késztetés mögött nem gyengeség, hanem sürgős szabályozási igény áll, amely rossz eszközt választ.

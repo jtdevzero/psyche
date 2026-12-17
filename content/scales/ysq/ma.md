@@ -106,6 +106,15 @@ Leginkább ott lép működésbe, ahol rá vagy szorulva valaki jóindulatára, 
 
 A kört az tartja fenn, hogy a védekezés csökkenti a rövid távú kockázatot, de nem hagy teret az ellenkező tapasztalatnak. Aki sosem mutatja meg magát, nem tudhatja meg, hogy a másik elbírná-e. Ha pedig a gyanakvásod miatt a másik elhúzódik, az újabb megerősítést ad.
 
+~~~ábra cycle
+cím: A védekezés és a gyanakvás köre
+leírás: A védekezés csökkenti a rövid távú kockázatot, de nem hagy teret az ellenkező tapasztalatnak; ha a másik a gyanakvás miatt elhúzódik, az újabb megerősítést ad. Modell, nem szabály.
+lépés: Gyanakvás | a másik szándéka bizonytalan
+lépés: Védekezés | rejtőzés, ellenőrzés vagy visszahúzódás
+lépés: Nincs ellentapasztalat | nem derül ki, hogy a másik elbírná
+lépés: Újabb megerősítés | a másik elhúzódik, a gyanakvás megerősödik
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** A közelség és a sebezhetőség itt a legnagyobb, ezért a séma itt a legerősebb. A bizalom lassan épül, egy-egy kisebb sértés pedig nagy visszalépést hozhat. Gyakori nehézség, hogy a másik jóindulatú gesztusait is gyanúsnak látod, vagy hogy tesztelsz: kérdéseket, helyzeteket találsz ki, hogy kiderüljön, megbízható-e. Ha a társad, hozzátartozód bizalmatlan, segíthet, ha kiszámítható vagy: betartod, amit ígérsz, előre szólsz, ha változik valami, és nem veszed személyes támadásnak a kérdéseit. Ne tesztelj és ne erőltesd a megnyílást: a tempót ő határozza meg. Ha a gyanakvás ellenőrzéssé, kontrollá vagy bántalmazássá fajul, ezt nem neked kell egyedül megoldanod: kérj segítséget (Lelki Elsősegély 116-123; veszélyben 112).

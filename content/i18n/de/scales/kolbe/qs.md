@@ -23,6 +23,16 @@ Vorsicht beim Namen: Der Kolbe A Index ist ein kommerzieller, urheberrechtlich g
 
 Die Bereiche 1–3, 4–6 und 7–10 sind interne Festlegungen der Seite; keine externe Quelle stützt sie.
 
+~~~ábra bands
+cím: Der Quick-Start-Wert in drei Zonen
+leírás: Der Wert von 1–10 gliedert sich in drei Zonen: 1–3 widerstehend, 4–6 flexibel, 7–10 initiierend. Lokale Einteilung, kein veröffentlichter Grenzwert und nicht die Zonen des Kolbe-Instruments.
+min: 1
+max: 10
+sáv: 3 | Widerstehend | 1–3
+sáv: 6 | Flexibel | 4–6
+sáv: 10 | Initiierend | 7–10
+~~~
+
 ## Wie es funktioniert {d}
 
 [modell] Nach der Auffassung von Kolbe ist die Konation neben Denken und Fühlen ein dritter, eigenständiger Bereich: die Art, wie du instinktiv ins Handeln kommst. Es gibt vier Modi, und in jedem sind drei Zonen möglich: initiierend, flexibel oder widerstehend. Beim Schnellstarter ist die initiierende Zone der experimentierende, improvisierende, risikobereite Stil, die widerstehende die, die Stabilität und einen vorherigen Plan bevorzugt.

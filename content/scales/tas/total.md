@@ -105,6 +105,16 @@ A nehézség főleg olyan helyzetekben mutatkozik, ahol hirtelen vagy sokféle �
 
 Az oldal három tartományt jelöl: 51-ig, 52–60 és 61-től. A 61-es határ a szakirodalomban használt érték (Franz és mtsai 2008), a többi helyi felosztás; a magyar fordítás nem validált, és a sávok nem diagnózisok.
 
+~~~ábra bands
+cím: A TAS-20 összpontszám három tartománya
+leírás: Az 51-ig, 52–60 és 61-től tartomány az oldal olvasási sávja. A 61-es határ a szakirodalomban használt érték (Franz és mtsai 2008), a többi helyi felosztás; a magyar fordítás nem validált, és a sávok nem diagnózisok.
+min: 20
+max: 100
+sáv: 51 | Alacsonyabb tartomány | 20–51
+sáv: 60 | Átmeneti tartomány | 52–60
+sáv: 100 | Magasabb tartomány | 61–100
+~~~
+
 **Alacsonyabb tartomány (51-ig).** Többnyire tudod, mi megy végbe benned, és ki is tudod mondani. Ez nem garancia arra, hogy mindig pontosan látsz.
 
 **Átmeneti tartomány (52–60).** Bizonyos helyzetekben, például haragnál vagy fáradtságnál, elmosódik a kép.

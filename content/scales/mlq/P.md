@@ -32,6 +32,15 @@ Az MLQ magyar változatát négy minta (1290 fő) adatai alapján megbízhatóna
 
 [modell] Az értelemérzés három szálból szőhető: a céljaid (hová tartasz), a megérthetőség (az életed története összeáll-e) és a jelentőség (számít-e, amit teszel). Ha mind a három megvan, a megléte alskála magas lesz. Ha az egyik kiesik, például tudod, mit akarsz, de nem látod, mi a tétje, az öt tétel értéke is leeshet.
 
+~~~ábra wheel
+cím: Az értelemérzés három szála
+leírás: Elméleti modell, nem mért érték: az értelemérzés három szálból szőhető, a célból, a megérthetőségből és a jelentőségből.
+ikon: kompasz
+szelet: Cél | hová tartasz
+szelet: Megérthetőség | az életed története összeáll
+szelet: Jelentőség | számít, amit teszel
+~~~
+
 [példa] Ágnes tanár, és szereti a munkáját, de egy hónapja nem érti, miért csinálja. Amikor egy volt tanítványa megköszöni az egyik régi óráját, hirtelen visszatér a jelentőség, a célok pedig ugyanazok maradtak.
 
 [kutatás] Li és munkatársai kínai (N = 270) és olasz (N = 279) serdülőknél azt találták, hogy az értelem megléte kisebb lelki distresszel, az értelem keresése pedig nagyobb distresszel járt együtt, mindkét mintában hasonló mértékben.

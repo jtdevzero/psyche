@@ -9,7 +9,7 @@ Kulcsok (`kulcs: érték`, soronként): `cím:` (kötelező, látható cím és 
 | `flow` | 2–7 × `lépés: címke \| rövid szöveg` | – |
 | `cycle` | 3–6 × `lépés: címke \| rövid szöveg` (kör nyilakkal) | – |
 | `matrix` | pontosan 4 × `negyed: címke \| megjegyzés` (sorrend: bal felső, jobb felső, bal alsó, jobb alsó) | `x:` és `y:` tengelynév (kötelező) |
-| `bands` | 2–6 × `sáv: felső határ \| címke` (a sávok egymás után, a határok növekvők) | `min:` (alap 0) és `max:` (kötelező) |
+| `bands` | 2–6 × `sáv: felső határ \| címke \| tartomány-szöveg` (a szélességet a határok adják; a 3. mező a kiírt tartomány a fejezet szavaival, pl. `9–13` vagy `14 felett`; ha hiányzik, nem látszik szám) | `min:` (alap 0) és `max:` (kötelező) |
 | `bars` | 2–8 × `oszlop: címke \| érték \| maximum` | – |
 | `wheel` | 3–12 × `szelet: címke \| megjegyzés` (körcikkek) | – |
 

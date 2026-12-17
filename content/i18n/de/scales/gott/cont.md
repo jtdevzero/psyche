@@ -57,6 +57,15 @@ Diese Sätze verschaffen schnell Erleichterung, zugleich zerlegen sie den Respek
 
 Verachtung kann durch eine lang andauernde, ungelöste Kränkung ausgelöst werden, durch Hierarchie in der Beziehung (finanziell oder in den Rollen), Müdigkeit und öffentliche Beschämung. Ein aufrechterhaltender Kreislauf: Das Herabsehen verletzt den anderen, der sich zurückzieht oder zurückschlägt, was wie ein weiterer Beweis dafür wirkt, dass er „wirklich kleiner“ ist. Der andere Kreislauf ist der heimliche innere Kommentar: Der Mensch spricht es nicht aus, bewertet den anderen aber in Gedanken fortwährend.
 
+~~~ábra cycle
+cím: Der Kreislauf der Verachtung
+leírás: Ein möglicher Verlauf, ein theoretisches Modell, keine Regel; beide Seiten tragen dazu bei, aber der Kreis lässt sich an jeder Stelle unterbrechen.
+lépés: Verachtung | der Wert des anderen wird angegriffen
+lépés: Der andere wird verletzt | er zieht sich zurück oder schlägt zurück
+lépés: „Wirklich kleiner“ | die Reaktion wirkt wie ein neuer Beweis
+lépés: Mehr Verachtung | der Kreis verstärkt sich
+~~~
+
 ## Wenn du die Verachtung abbekommst
 
 [modell] Die Skala fragt nur nach deinem eigenen Verhalten, aber auch das Erleben der Person, die Verachtung abbekommt, gehört hierher. Wer oft Augenrollen, Spott oder Herablassung erhält, kann wiederkehrende Gefühle entwickeln: Scham, Wut, Verunsicherung oder den Wunsch, möglichst wenig zu sagen.

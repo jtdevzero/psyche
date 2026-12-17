@@ -32,6 +32,16 @@ A mondatok a tanulás iránti szeretetet tapintják, nem a tanulás hatékonysá
 
 [modell] A tanulás szeretete lehet egy kis nehézséget kereső, majd a megértés pillanatában jutalmat kapó kör. Ha a feladat túl könnyű, unalmas lehet, ha túl nehéz, kedvetlen. A kedvelés erősödhet, ha a haladást látod. Ez a kör modell, nem mért összefüggés.
 
+~~~ábra cycle
+cím: A tanulás szeretetének köre
+leírás: Modell, nem mért összefüggés: egy kis nehézség, a megértés pillanata és a látható haladás együtt erősíthetik a kedvet az újabb kihíváshoz.
+ikon: lampa
+lépés: Kis nehézség | nem túl könnyű, nem túl nehéz
+lépés: Megértés | a pillanat, amikor összeáll
+lépés: Jutalom | látod a haladást
+lépés: Újabb kihívás | erősödik a kedv
+~~~
+
 [kutatás] Roediger és Karpicke (2006) kísérletében a szöveg újraolvasása rövid távon jobb eredményt adott, de egy hét múlva a közbeiktatott felidézéses tesztek hozták a nagyobb megtartást, miközben az újraolvasók magabiztosabbak voltak. A szerzők szerint a tesztelés nemcsak mérés, hanem a tanulás eszköze.
 
 [magyarázat] Vagyis a kellemes érzés, hogy „megy”, nem mindig jelenti, hogy tényleg megmarad. Aki szereti a tanulást, annak érdemes néha a felidézés kényelmetlenebb módját is választania.

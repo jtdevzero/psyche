@@ -32,6 +32,22 @@ Ami kimarad: a valóságos alkalmazkodásod, a bátorságod, a gondolkodásod ö
 
 [modell] A kör két oldalán két ellentétes irány áll. Az egyik a megőrzés: biztonság, hagyomány és konformitás. A másik a változásra nyitottság; ide sorolódik az önirányítás és a stimuláció is. A konformitás és a hagyomány egymás mellett áll, de a konformitás az azonnali, személyes környezethez, a hagyomány a hosszabb időtávú kulturális örökséghez igazít.
 
+~~~ábra wheel
+cím: A konformitás helye az értékkörön
+leírás: Elméleti modell, nem mért érték: a konformitás a megőrzés oldalán áll, a hagyomány szomszédjaként, szemben az önirányítással és az ingerkereséssel.
+szelet: Önirányítás | változásra nyitottság
+szelet: Ingerkeresés | változásra nyitottság
+szelet: Hedonizmus
+szelet: Teljesítmény
+szelet: Hatalom
+szelet: Biztonság | megőrzés
+szelet: Megfelelés | kiemelve
+szelet: Hagyomány | szomszéd, a hosszabb időtáv
+szelet: Jóindulat
+szelet: Univerzalizmus
+kiemelés: 7
+~~~
+
 [kutatás] Egy tizenöt mintás, tíz országból származó vizsgálat (Schwartz és mtsai, 2012; N = 6059) szerint az értékek nem tíz külön dobozt, hanem egy folytonos kört adnak, és tizenkilenc értéket sikerült elkülöníteni. A finomított elmélet értékei között a konformitás két részre válik: a szabályokra és a személyes kapcsolatok épségére (ez a részlet a cikk teljes szövegéből, nem az absztraktból való).
 
 [magyarázat] Ez magyarázat arra, miért nem mindegy, melyik tételnél jelöltél magasat: az „akkor is, ha senki sem figyel” a szabályokról, a „mások helytelennek tartanák” a társas kényelemről szól.

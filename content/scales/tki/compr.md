@@ -34,6 +34,18 @@ A pontszám nem mondja meg, hogy rugalmas vagy-e, vagy hogy mindig jó helyen á
 
 [modell] A TKI kétdimenziós modellje két tengelyen helyezi el a konfliktuskezelést: mennyire érvényesíted a saját érdekedet (asszertivitás), és mennyire törődsz a másikéval (együttműködés). Öt mód adódik: versengés (magas–alacsony), együttműködés (magas–magas), elkerülés (alacsony–alacsony), alkalmazkodás (alacsony–magas), és középen a kompromisszum. A kompromisszum itt a két tengely közepe: valamennyi saját és valamennyi közös érdek. Gyors, ezért vonzó lehet; nem kér mély feltárást, nem kell hozzá teljes bizalom, és működhet akkor is, ha a felek ereje közel egyenlő.
 
+~~~ábra matrix
+cím: Hol áll a kompromisszum a modellben
+leírás: Elméleti modell, nem mért érték. A négy sarok a négy másik módot adja; a kompromisszum a két tengely közepén áll: valamennyi saját és valamennyi közös érdek.
+ikon: kompasz
+x: Együttműködés (a másik érdeke)
+y: Önérvényesítés (a saját érdek)
+negyed: Versengés | magas–alacsony
+negyed: Együttműködés | magas–magas
+negyed: Elkerülés | alacsony–alacsony
+negyed: Alkalmazkodás | alacsony–magas
+~~~
+
 [modell] A pillanatnyi sor egy lehetséges leírása: két igény ütközik, és nincs idő hosszú vitára. A gondolat: „valahol középen találkozzunk”. Az érzés: türelmetlenség, mérlegelés. A viselkedés: felezés, „én engedek ebben, te abban”. A következmény: gyorsabb lezárás, de előfordulhat, hogy egyikőtök sem lesz igazán elégedett.
 
 [kutatás] A 126 hallgatót vizsgáló 2007-es tanulmányban az ápolóhallgatók leggyakrabban a kompromisszumot, másodikként az elkerülést választották; a többi egészségügyi szak hallgatóinál az elkerülés vezetett, a kompromisszum és az alkalmazkodás követte. A képzési szint és a nem nem hozott különbséget.

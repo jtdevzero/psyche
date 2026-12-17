@@ -69,6 +69,16 @@ Az első és az utolsó segítő is lehet, ha mellé cselekvés társul; a „ma
 
 A fenntartó kör építő változata: remény – kis lépés – kis siker – több remény. A leépítő változat: kiábrándulás – kevesebb próbálkozás – kevesebb siker – még kisebb remény. A reménynek tehát gyakran nem nagy fordulatra, hanem egy bizonyítékra van szüksége.
 
+~~~ábra cycle
+cím: A remény építő köre
+leírás: Az építő változat: remény, kis lépés, kis siker, több remény. A leépítő változat: kiábrándulás, kevesebb próbálkozás, kevesebb siker, még kisebb remény.
+ikon: kor
+lépés: Remény | bízol egy kis előrelépésben
+lépés: Kis lépés | egy konkrét tett
+lépés: Kis siker | egy apró bizonyíték
+lépés: Több remény | erősebb bizalom
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** A bizakodás a közös jövőre vonatkozik: elhisszük-e, hogy a nehézségen át tudunk menni. Ha az egyik fél reménye elfogyott, a másik hangoztatott derűje sértőnek tűnhet.

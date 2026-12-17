@@ -35,6 +35,17 @@ With three answers, a single point is a striking shift. The bands are merely div
 
 [magyarázat] According to the meta-analysis, the first two go together with well-being, the last two with reduced well-being. The line is not always sharp: the same sentence can be friendly said to a close friend and hurtful said to a less familiar colleague. The three-item scale cannot separate the styles, so besides the score it is worth asking yourself which style you use most.
 
+~~~ábra matrix
+cím: The four humour styles
+leírás: A theoretical model, not a measured value. The affiliative and self-enhancing styles go with well-being, the aggressive and self-defeating with a decrease in it; the styles differ along the axis of whom they are directed at.
+x: Directed at others
+y: Goes with well-being
+negyed: Self-enhancing | you can see your own difficulties with humour
+negyed: Affiliative | you laugh together with others
+negyed: Self-defeating | you cut down your own worth
+negyed: Aggressive | the laughter is at someone else's expense
+~~~
+
 ## How it works {d}
 
 [modell] Humor can be a social and also an inner regulator: it brings people closer, eases tension, and gives you a step of distance from a difficult situation. The same laughter, however, can be used for something else: it can cover up a pain, or serve at someone else's expense.

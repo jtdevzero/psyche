@@ -87,6 +87,16 @@ Maintaining cycle: if standing up gets a favourable reception, it gets stronger;
 
 The ranges below are in-house aids for the 3–15 sum, not population norms, and the app rather shows the relative order of the strengths.
 
+~~~ábra bands
+cím: The bands of the Bravery total
+leírás: A home-made aid, not a population norm: on the 3–15 total of the three items, 3–7 is low, 8–11 medium, 12–15 high.
+min: 3
+max: 15
+sáv: 7 | Low | 3–7
+sáv: 11 | Medium | 8–11
+sáv: 15 | High | 12–15
+~~~
+
 **Low (3–7).** Standing up and speaking out are rare or difficult. This can be caution, experience or a strategy that gives you safety, not a fault.
 
 **Medium (8–11).** There are places where you stand up and places where you keep a low profile; the stakes and the setting decide.

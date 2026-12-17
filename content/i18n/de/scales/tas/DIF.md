@@ -25,6 +25,16 @@ Bagby, Parker und Taylor fassten fünfundzwanzig Jahre Forschung zur TAS-20 zusa
 
 [modell] Ein Gefühl zu erkennen hat mehrere Schritte: Im Körper regt sich etwas, die Aufmerksamkeit bemerkt es, mit Erfahrung und Worten bekommt es eine Kategorie, und die Situation entscheidet, welche Kategorie dazu passt. Bei der DIF reißt der Faden typischerweise zwischen den ersten beiden Schritten und dem dritten: Du spürst den Druck oder das Zittern, aber nichts nennt es „Traurigkeit“ oder „Wut“.
 
+~~~ábra flow
+cím: Die Schritte beim Erkennen eines Gefühls
+leírás: Das Erkennen eines Gefühls hat mehrere Schritte. Bei DIF reißt der Faden typischerweise zwischen den ersten beiden Schritten und dem dritten: Du spürst den Druck oder das Zittern, aber es gibt kein Wort, das es benennt.
+lépés: Körpersignal | im Körper regt sich etwas
+lépés: Bemerken | die Aufmerksamkeit nimmt es wahr
+lépés: Kategorie | Erfahrung und Worte liefern sie
+lépés: Situation | entscheidet, welche Kategorie passt
+kiemelés: 3
+~~~
+
 [kutatás] In einer englischen Untersuchung (Brewer und Kollegen, 208 Personen) gingen alexithyme Züge auch bei nichtemotionalen Körpersignalen wie Hunger oder Müdigkeit mit einer schwächeren Selbsteinschätzung einher. In einer Fragebogenarbeit über drei Länder mit 814 Personen (Gaggero und Kollegen) hingen Schwierigkeiten der Körperwahrnehmung vor allem mit der Schwierigkeit zusammen, Gefühle zu identifizieren und zu beschreiben.
 
 [magyarázat] Diese Muster legen nahe, dass die DIF teilweise mit der Verarbeitung körperlicher Signale zusammenhängt. Die ursächliche Richtung zeigen sie aber nicht, und sie beruhen auf Selbstauskunft im Fragebogen.

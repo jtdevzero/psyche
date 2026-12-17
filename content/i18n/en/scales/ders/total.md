@@ -137,6 +137,18 @@ The total score is a single number. It is worth looking at which area pushes it 
 
 The six subscales are detailed in separate chapters; only a short map stands here. Each is between 3 and 15. Three items in a subscale are few, so read them as a pattern, not as independent measures.
 
+~~~ábra wheel
+cím: Map of the six areas
+leírás: The six subscales of the DERS-18, each between 3 and 15. Three items in a subscale are few, so read them as a pattern, not as a standalone measure.
+ikon: hullam
+lépés: Limited strategies | nothing can be done when upset
+lépés: Non-acceptance of emotions | shame about feeling this way
+lépés: Impulse control | the act comes before the decision
+lépés: Goal-directed action | work is hard to sustain when upset
+lépés: Lack of emotional awareness | you do not attend to what you feel
+lépés: Lack of emotional clarity | hard to name what you feel
+~~~
+
 **Limited strategies.** The belief that when upset there is nothing to do, that the state is lasting and cannot be changed. With a high value the feeling gets not a step but a wait.
 
 **Nonacceptance of emotions.** Shame, guilt or embarrassment about feeling this way at all. The second layer is pain on top of the first.

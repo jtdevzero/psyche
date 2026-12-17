@@ -57,6 +57,14 @@ The last thought is the most deceptive: just because something is true does not 
 
 Criticism can be set off by tiredness, hunger, financial stress, a recurring topic, or a feeling of public humiliation. A maintaining cycle: criticism, defensiveness, even harsher criticism. Another cycle is accumulation: you say nothing about the small things, then say them all at once, and the other person experiences it as an attack.
 
+~~~ábra cycle
+cím: The cycle that keeps criticism going
+leírás: One possible cycle, not a rule: criticism is met with defensiveness, and defensiveness with even harsher criticism.
+lépés: Criticism | the complaint hits the person
+lépés: Defensiveness | the other protects themselves
+lépés: Harsher criticism | the request is still not heard
+~~~
+
 ## Areas of life
 
 **Partnership.** Criticism most often shows up around housework, money, attention, and parenting tasks.

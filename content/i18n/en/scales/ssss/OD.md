@@ -66,6 +66,15 @@ The last two sentences in the list express two opposing principles: one is the c
 
 In one direction the cycle closes like this: your openness works out, you become even more confident, and it can happen that you notice the other person's pace less. In the other: reserve gives protection, but there are fewer trials and less feedback, so the picture becomes fixed.
 
+~~~ábra cycle
+cím: The cycle of reserve
+leírás: One direction of the cycle: reserve offers protection, but there are fewer trials and less feedback, so the picture becomes fixed. One possible course, not a rule.
+lépés: Reserve | it offers protection
+lépés: Fewer trials | little new experience
+lépés: Less feedback | nothing that would adjust the picture
+lépés: A fixed picture | the self-image stays the same
+~~~
+
 If the two of you are open to different degrees, the difference in itself is not a problem. What helps the relationship is talking about it, and both of you knowing that saying no and saying yes are both allowed.
 
 ## Areas of life

@@ -138,6 +138,18 @@ A nyitottság akkor lép működésbe, amikor valami új, szokatlan vagy összet
 
 Az összpontszám 12 és 60 között lehet. A platform öt helyi sávot használ: nagyon alacsony (22 vagy kevesebb), alacsony (23–30), közepes (31–42), magas (43–50) és nagyon magas (51 felett). Ez helyi megállapodás, nem publikált norma. A következő három csoport ezeket vonja össze.
 
+~~~ábra bands
+cím: A nyitottság öt helyi sávja
+leírás: Helyi beosztás, nem publikált határérték. A 12–60 pontos skála öt sávra oszlik: 22-ig nagyon alacsony, 30-ig alacsony, 42-ig közepes, 50-ig magas, felette nagyon magas.
+min: 12
+max: 60
+sáv: 22 | nagyon alacsony | 12–22
+sáv: 30 | alacsony | 23–30
+sáv: 42 | közepes | 31–42
+sáv: 50 | magas | 43–50
+sáv: 60 | nagyon magas | 51–60
+~~~
+
 **Alacsony (30 vagy kevesebb).** Gyakorlatiasabb, konkrét gondolkodás. A tények, az eljárások és a bevált utak fontosabbak, mint az elméletek és a szokatlan élmények.
 
 **Közepes (31–42).** Nyitott vagy az újra, de nem élsz állandó keresésben. A helyzet határozza meg, mikor választod az újat és mikor a megszokottat.

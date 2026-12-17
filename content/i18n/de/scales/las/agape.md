@@ -29,6 +29,15 @@ In einer Beziehung mit Agape-Schwerpunkt kommt die Freude oft aus dem Geben: dar
 
 Ein möglicher Kreislauf: Das Bedürfnis des anderen taucht auf, du tust etwas, er ist dankbar oder erleichtert, du fühlst dich gut und springst beim nächsten Mal noch schneller ein. Der Kreislauf ist gut, solange er gegenseitig ist und auch du etwas bekommst. Wenn deine eigenen Bedürfnisse aber monatelang unausgesprochen bleiben, wird die Dankbarkeit allmählich von Müdigkeit, Groll oder Leere abgelöst.
 
+~~~ábra cycle
+cím: Der Kreislauf des Gebens bei Agape
+leírás: Ein möglicher Kreislauf, keine Regel. Er trägt, solange er gegenseitig ist: Bleiben deine eigenen Bedürfnisse monatelang unausgesprochen, kann die Dankbarkeit Müdigkeit, Groll oder Leere weichen.
+lépés: Bedürfnis | beim anderen taucht etwas auf
+lépés: Du handelst | du tust etwas
+lépés: Dankbarkeit | er oder sie ist dankbar oder erleichtert
+lépés: Gutes Gefühl | beim nächsten Mal handelst du noch schneller
+~~~
+
 [kutatás] Als Hammock und Richardson die Phasen einer Beziehung analysierten, trat Agape (zusammen mit Mania) am deutlichsten in der Aufrechterhaltungsphase hervor, im Zusammenhang mit Indikatoren für Engagement und Treue; bei der Auflösung der Beziehung gingen Agape, Mania und Eros alle mit negativen Gefühlen einher (Hammock und Richardson, 2011).
 
 [magyarázat] Das heißt: Der hingebungsvolle Stil kann in der Beziehung viel geben und am Ende auch viel verlieren. Das sind Querschnitts- und Korrelationsdaten, die Ursachen kennen wir nicht.

@@ -72,6 +72,16 @@ Humility is tested most by praise, criticism, ranking, promotion, losing an argu
 
 Maintaining cycle: you deflect praise, the environment praises less, you feel less visible, so you withdraw into the background even more.
 
+~~~ábra cycle
+cím: The cycle of deflecting praise
+leírás: A maintaining cycle: you deflect praise, the people around you praise less, you feel less visible, and so you retreat even further into the background.
+ikon: kor
+lépés: You deflect praise | you don't accept it
+lépés: Less praise | others say less
+lépés: Less visible | you feel less seen
+lépés: You step back | you withdraw even more
+~~~
+
 ## Areas of life
 
 **Relationship.** Admitting a mistake, apologizing and asking for help are the basis of closeness; oppressive, constant self-criticism, however, wears the other person out too.

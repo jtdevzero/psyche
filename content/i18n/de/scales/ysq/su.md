@@ -31,6 +31,15 @@ Dieses Schema ist besonders in sozialen Situationen aktiv: Die Aufmerksamkeit ri
 
 [példa] Ein Bekannter erzählt dir etwas, und du überlegst dabei, wie man dein errötendes Gesicht nicht sieht. Du hörst weniger von dem, was er sagt, lachst deshalb zu spät oder antwortest schlecht. Auf dem Heimweg spielst du jeden deiner Sätze noch einmal ab und kennzeichnest die schwachen Momente als Beweis. Am nächsten Tag schreibt dein Freund: „Es war schön, mit dir zu reden.“ Du denkst: Er ist bestimmt nur höflich.
 
+~~~ábra cycle
+cím: Der Kreislauf der nach innen gerichteten Aufmerksamkeit
+leírás: Ein möglicher Kreislauf aus dem kognitiven Modell sozialer Angst, keine bewiesene Beschreibung des Schemas: Die Aufmerksamkeit richtet sich nach innen, Sicherheitsverhalten und Grübeln halten die Anspannung aufrecht.
+lépés: Aufmerksamkeit nach innen | du kontrollierst deine Wirkung
+lépés: Sicherheitsverhalten | verbergen, Perfektion anstreben
+lépés: Grübeln danach | deine Sätze noch einmal abspielen
+lépés: Stärkere Annahme | der schwache Moment wird zum „Beweis“
+~~~
+
 [kutatás] Eine Analyse, die 143 Studien zusammenfasst (146 Stichproben, 80 285 Personen), fand einen mittelstarken Zusammenhang zwischen der Angst vor negativer Bewertung und sozialer Angst (r = 0,53; 95-%-KI: 0,50–0,55). In westlichen Stichproben war der Zusammenhang stärker (r = 0,59) als in östlichen (r = 0,52). Die meisten Studien sind Querschnittsstudien, deshalb lässt sich die Richtung nicht entscheiden, und zwischen den Stichproben war die Abweichung groß.
 
 Der Kreislauf kann unterbrochen werden, wenn du die Aufmerksamkeit von der inneren Kontrolle auf die äußere Welt lenkst: was die andere Person sagt, was du im Raum siehst.

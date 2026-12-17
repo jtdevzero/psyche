@@ -32,6 +32,15 @@ Az eredmény nem mutatja meg, hogy a tanácsaid jók-e, hogy mások valóban bö
 
 [modell] A perspektíva a hétköznapokban egy lépésnyi távolság: nem a jelenet közepén állsz, hanem kicsit kijjebb, ahonnan a részletek és az arányok is látszanak. Ilyenkor kevesebb a „mindig” és a „soha”, több a „ez a helyzet mit kér?”. A tanácsadás az erősség látható oldala, de a háttérmunka a kérdezés, a mérlegelés és az, hogy megengedsz magadnak bizonytalanságot.
 
+~~~ábra flow
+cím: Egy lépésnyi távolság
+leírás: Elméleti modell, nem mért érték: a jelenet közepéről egy lépést hátralépve más arányok látszanak.
+ikon: szem
+lépés: A jelenet közepén | a részletek elnyelnek, sok a „mindig” és a „soha”
+lépés: Egy lépésnyi távolság | kijjebb állsz
+lépés: Rálátás | látszanak az arányok: „ez a helyzet mit kér?”
+~~~
+
 [kutatás] Grossmann és Kross (2014) három kísérletben, 693 résztvevővel azt találta, hogy az emberek bölcsebben érvelnek mások problémáiról, mint a sajátjukról, vagyis felismerik tudásuk korlátait, és belátják a kompromisszum fontosságát. Ha a résztvevők távolságot tartottak a saját helyzetüktől, ez az aszimmetria eltűnt. Életkori különbséget nem találtak a személyes konfliktusokról való bölcs érvelésben.
 
 [magyarázat] Ez magyarázhatja a bevezető példát. A jó tanács a más ügyében könnyű, a sajátunkban a kényelmetlenség és a félelem elhomályosítja a képet. A skála erre nem kérdez, ezért a magas pontszám együtt járhat azzal, hogy a saját dolgaidban nehezebb a távolságtartás.

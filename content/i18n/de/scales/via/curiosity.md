@@ -25,6 +25,16 @@ Aus drei Sätzen geht nicht hervor, um welche Art von Neugier es sich handelt. I
 
 [modell] Neugier lässt sich als einfacher Kreislauf beschreiben: Du bemerkst eine Lücke in deinem Wissen, das erzeugt eine leichte Spannung, die Antwort zu finden bereitet Freude, und die Freude öffnet auch die nächste Frage. Wenn die Lücke zu groß ist, kommt der Kreislauf nicht in Gang, wenn sie zu klein ist, gibt es nichts zu suchen.
 
+~~~ábra cycle
+cím: Der Kreislauf der Neugier
+leírás: Ein theoretisches Modell, kein gemessener Wert: Eine Wissenslücke erzeugt leichte Spannung, das Finden der Antwort bringt Freude, und die Freude öffnet die nächste Frage.
+ikon: lampa
+lépés: Lücke | du bemerkst etwas, das du nicht weißt
+lépés: Leichte Spannung | du möchtest es wissen
+lépés: Suchen | die Antwort zu finden bringt Freude
+lépés: Nächste Frage | die Freude öffnet sie
+~~~
+
 [kutatás] Laut Kidd und Hayden (2015) ist Neugier der Motor des Lernens und beeinflusst auch das Entscheiden, es fehlt aber eine einheitliche Definition. Sie schlagen vor, Neugier als Antrieb der Informationssuche zu untersuchen. In der fMRT-Studie von Gruber und Kolleginnen und Kollegen (2014) merkten sich die Teilnehmenden die Antworten auf Fragen, die Interesse weckten, besser und erinnerten sich auch an nebenbei gesehenes Material in einem Zustand hoher Neugier besser, sowohl sofort als auch einen Tag später; im Gehirn ging damit die Aktivität des Belohnungssystems und des Hippocampus einher.
 
 [magyarázat] Die im Labor an einzelnen Fragen gemessene Neugier ist etwas anderes als die Messung der Eigenschaft mit drei Items. Doch die Alltagserkenntnis ist gemeinsam: Was du wirklich wissen willst, lernst du leichter.
@@ -88,6 +98,16 @@ Aufrechterhaltender Kreislauf: Die vielen offenen Seiten zerstreuen deine Aufmer
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Die Seite ordnet die vierundzwanzig Stärken der Reihe nach und gibt keine Deutungsgrenze an. Die drei folgenden Bereiche sind meine Idee dafür, wie du die Summe von 3 bis 15 lesen kannst; sie sind keine Norm und stammen nicht aus dem offiziellen Instrument.
+
+~~~ábra bands
+cím: Die Bänder der Summe „Neugier“
+leírás: Der eigene Vorschlag der Seite, keine Norm und nicht aus dem offiziellen Instrument: auf der Summe von 3 bis 15 ist 3–7 kleiner, 8–11 mittel, 12–15 größer.
+min: 3
+max: 15
+sáv: 7 | Kleiner | 3–7
+sáv: 11 | Mittel | 8–11
+sáv: 15 | Größer | 12–15
+~~~
 
 **Kleinere Summe (3–7).** Diese Aussagen sind weniger typisch für dich. Das kann eine ruhige, vertiefende Veranlagung sein, aber auch vorübergehende Müdigkeit oder Beschäftigung.
 

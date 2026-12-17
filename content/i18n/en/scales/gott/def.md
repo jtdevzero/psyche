@@ -58,6 +58,15 @@ Behind defensiveness there is often the need to be understood and respected: "do
 
 It appears strongly when someone lists mistakes one after another, when you are criticized in front of others, when you are tired, or when the topic of an old argument comes back. The maintaining cycle: complaint, defensiveness, the complaint repeated in a stronger voice, even stronger defensiveness. There is also a quieter version: the defensive person does not shout, just asks "in confusion," or keeps explaining the context.
 
+~~~ábra cycle
+cím: The escalating cycle of defensiveness
+leírás: One possible maintaining cycle: the complaint is met with defensiveness, the complaint is repeated more forcefully, and the defensiveness grows stronger.
+lépés: Complaint | the request is voiced
+lépés: Defensiveness | deflecting responsibility
+lépés: Repeated complaint | in a stronger voice
+lépés: Stronger defensiveness | the complaint is still not heard properly
+~~~
+
 ## Areas of life
 
 **Partnership.** Arguments about the household, money, parents, and child-rearing.

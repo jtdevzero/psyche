@@ -29,6 +29,16 @@ Die Hürde bei sexueller Kommunikation sind oft nicht fehlende Worte, sondern da
 
 Der Kreislauf: Ein Wunsch oder Bedürfnis taucht auf, ein Gedanke taucht auf („Ich will nicht schwierig sein“), das Gefühl ist Anspannung oder Scham, das Verhalten ist Schweigen, Andeuten oder Anpassen, und die Folge ist, dass das Bedürfnis unerfüllt bleibt, was stille Unzufriedenheit erzeugt. Im Körper kann sich das als Schluckhemmung, Enge in der Brust oder als Abwenden zeigen.
 
+~~~ábra cycle
+cím: Der Kreislauf des Risikos, es auszusprechen
+leírás: Ein möglicher Verlauf, keine Regel: Ein Wunsch oder Bedürfnis taucht auf, doch das Risiko, es auszusprechen, führt zu Schweigen, und das unerfüllte Bedürfnis erzeugt stille Unzufriedenheit.
+lépés: Bedürfnis | ein Wunsch taucht auf
+lépés: Gedanke | „Sei nicht schwierig“
+lépés: Gefühl | Anspannung oder Scham
+lépés: Verhalten | Schweigen, Andeuten oder Anpassen
+lépés: Folge | unerfülltes Bedürfnis, stille Unzufriedenheit
+~~~
+
 [kutatás] Morokoff und Kolleginnen und Kollegen entwickelten 1997 in vier Studien mit insgesamt 1613 Frauen eine Skala zur sexuellen Durchsetzungsfähigkeit. Sie fanden, dass sexuelle Erfahrung, die Angst vor einer schlechten Reaktion des Partners und die Selbstwirksamkeit durchgängige Vorhersagefaktoren der Durchsetzungsfähigkeit sind und dass sie mäßig mit der Beziehungszufriedenheit zusammenhängt.
 
 [kutatás] Mallorys Metaanalyse von 2022 fasste die Daten von 38 499 Personen aus 93 Studien zusammen und fand einen positiven Zusammenhang zwischen sexueller Kommunikation und der Beziehungszufriedenheit (r = 0,37) sowie der sexuellen Zufriedenheit (r = 0,43); die Qualität der Kommunikation hing stärker mit der Zufriedenheit zusammen als ihre Häufigkeit.

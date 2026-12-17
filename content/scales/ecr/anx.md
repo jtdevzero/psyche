@@ -40,6 +40,18 @@ Az ECR-R tételei a partnerről szólnak („a partnerem…”), ezért a skála
 
 [modell] A kör többnyire így fut. Egy jel (késő válasz, rövid mondat, lefoglalt hétvége) → gondolat („Valami baj van velem”, „Már nem fontos neki”) → érzés (nyugtalanság, szorítás, harag) → testi jelzés (gyors szívverés, görcsös gyomor, alvási nehézség) → viselkedés (ellenőrzés, rákérdezés, kapcsolatkeresés, vagy éppen sértett csend) → következmény (a másik megnyugtat vagy visszahúzódik, a kör pedig megerősödik).
 
+~~~ábra cycle
+cím: A kötődési szorongás köre
+leírás: Egy lehetséges lefutás, nem szabály: a jeltől a gondolaton, érzésen és testi jelzésen át a viselkedésig és a következményig, ami újra megerősíti a kört.
+ikon: kor
+lépés: Jel | késői válasz, rövid mondat, lefoglalt hétvége
+lépés: Gondolat | „Valami baj van velem”
+lépés: Érzés | nyugtalanság, szorítás, harag
+lépés: Testi jelzés | gyors szívverés, görcsös gyomor
+lépés: Viselkedés | ellenőrzés, rákérdezés, sértett csend
+lépés: Következmény | a másik megnyugtat vagy visszahúzódik
+~~~
+
 [modell] A kötődéselmélet kutatói a szorongó működést hiperaktiváló stratégiának nevezik: a közelség keresése fokozódik, a figyelem a másik elérhetősége felé szűkül, a fenyegetés pedig gyorsan és élénken jelentkezik. Mikulincer és Shaver áttekintő cikke szerint a kötődési bizonytalanság a mentális zavarok jelentős hozzájárulója, a biztonság erősítése pedig segítheti a javulást (Mikulincer és Shaver, 2012). Az áttekintés a kapcsolat irányát nem bizonyítja, és nem jelenti azt, hogy a szorongó kötődés bármilyen betegség „oka” lenne.
 
 [példa] Sándor a párja munkahelyi vacsorája miatt aznap este egyedül marad. Az első egy órában csak annyi történik, hogy hiányolja őt. A második órában már azt gondolja, hogy a másik szándékosan marad ott. A harmadikban ír egy rövid, vádló üzenetet, amit reggel megbán.

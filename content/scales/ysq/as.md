@@ -178,6 +178,15 @@ Az elismerés és a szeretet nem ugyanaz, bár a mindennapokban összekeveredhet
 
 Az elismeréskeresés fontos része a társas összehasonlítás. Nem kell teljesen leállítani; az összehasonlítás információt is ad. A kérdés az, hogy kivel, mire és milyen céllal hasonlítasz.
 
+~~~ábra wheel
+cím: Az összehasonlítás négy iránya
+leírás: Négy irány, amelyből összehasonlíthatsz. Nem kell leállítani az összehasonlítást, a kérdés az, hogy kivel, mire és milyen céllal hasonlítasz.
+lépés: Felfelé | példaként motiválhat, mércéként lehúz
+lépés: Oldalra | reálisabb kép, kevesebb egyedüllét
+lépés: Lefelé | átmenetileg megnyugtat, de nem épít
+lépés: Önmagadhoz | ahhoz képest, ahol egy éve voltál
+~~~
+
 **Felfelé nézés.** Ha a nálad jobban teljesítőt példaként látod („ő is így kezdte, megtanulom a módszerét”), motiváló lehet. Ha mércének („nekem is ennyinek kellene lennem”), lehúz.
 
 **Oldalra nézés.** A hozzád hasonló helyzetű emberekkel való beszélgetés gyakran reálisabb képet ad, és csökkenti az egyedüllét érzését.

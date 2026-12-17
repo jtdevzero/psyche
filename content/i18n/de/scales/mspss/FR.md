@@ -50,6 +50,16 @@ Das Bedürfnis ist Zugehörigkeit und Verstandenwerden, also von Menschen umgebe
 
 Nach einem Erfolg oder Misserfolg, an einem Geburtstag, nach einer längeren Pause oder wenn jemand Hilfe braucht. Aufrechterhaltender Kreislauf: Du schreibst seltener, die Freunde wissen weniger von dir, die Beziehungen werden oberflächlicher, und das nimmst du als Bestätigung, dass es niemanden gibt, auf den du zählen kannst.
 
+~~~ábra cycle
+cím: Der Kreis sich entfernender Freundschaften
+leírás: Ein möglicher Kreislauf, keine Regel. Du schreibst seltener, deine Freunde wissen weniger von dir, die Verbindungen werden oberflächlicher, und du nimmst das als Bestätigung, dass man sich auf niemanden verlassen kann.
+ikon: kor
+lépés: Du schreibst seltener | weniger Kontakt
+lépés: Sie wissen weniger | Freunde wissen nicht, was bei dir los ist
+lépés: Oberflächlichere Verbindung | Entfernung
+lépés: „Niemand, auf den man zählen kann“ | fühlt sich wie Bestätigung an
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Freunde können neben der Beziehung eigene Unterstützung geben, besonders bei Konflikten: Manches lässt sich einer Freundin oder einem Freund leichter erzählen als dem Partner.

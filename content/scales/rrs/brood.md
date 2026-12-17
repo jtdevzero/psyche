@@ -34,6 +34,17 @@ A skála azt méri, hogyan szoktál reagálni a rossz hangulatodra. Azt nem áru
 
 [modell] A kör tipikusan egy kellemetlen eseménnyel indul. Megjelenik a gondolat („miért velem?”), ettől szomorúság, tehetetlenség vagy düh jön, a test elfárad, és a viselkedés két irányba mehet: kevesebb tevékenység, vagy a beszélgetés és az események újra meg újra felidézése. Végül a hangulat nem emelkedik, a teendők csúsznak, és még több lesz az ok a további töprengésre.
 
+~~~ábra cycle
+cím: A töprengés köre
+leírás: Egy lehetséges kör a fejezet modellje szerint, nem szabály; nálad másként is alakulhat.
+ikon: kor
+lépés: Kellemetlen esemény | elindítja a kört
+lépés: Gondolat | „miért velem?”
+lépés: Érzés | szomorúság, tehetetlenség vagy düh
+lépés: Viselkedés | kevesebb tevékenység, vagy újra meg újra felidézés
+lépés: Nem emelkedik a hangulat | több ok a további töprengésre
+~~~
+
 [kutatás] Nolen-Hoeksema 1991-es elmélete szerint a rossz hangulat tüneteire, okaira és következményeire koncentráló választ adók depressziós időszaka tovább tarthat, mint azoké, akik elterelik a figyelmüket vagy cselekszenek, mert a töprengés torzítja a gondolkodást és gátolja a gyakorlati cselekvést és a problémamegoldást. Az elmélet későbbi áttekintése szerint a rumináció fokozhatja a depressziót, a negatív gondolkodást, rontja a problémamegoldást és a társas támogatást, viszont a kutatások szerint inkább a kezdetet jósolja, mint az időtartamot.
 
 [kutatás] Aldao és munkatársai 114 vizsgálat 241 hatásméretét összevonva azt találták, hogy a rumináció és a pszichés tünetek (szorongás, depresszió, evési és szerhasználati zavarok) között nagy hatásméretű összefüggés volt; a másik öt vizsgált stratégiánál az összefüggés közepes–nagy vagy kisebb volt.

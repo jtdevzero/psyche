@@ -36,6 +36,15 @@ A sávok (1–2, 2,5–3,5, 4–5) a felületen a teljes skálára használt há
 
 [modell] Neff modelljében a túlazonosulás-kör három lépésből álló, gyorsan pörgő folyamat. Az első lépés az esemény: egy kudarc, egy bírálat, egy elutasítás. A második a belső reakció: erős érzés (szégyen, tehetetlenség, düh), amely azonnal egyetlen mondatba sűrűsödik: „nem vagyok elég jó”. A harmadik a beszűkülés: ez a mondat nem érzésként, hanem tényként lép be, és a figyelem minden érkező információt ehhez mér.
 
+~~~ábra flow
+cím: A túlazonosulás három lépése
+leírás: Neff modellje szerint a túlazonosulás-kör gyorsan pörgő folyamat: esemény, belső reakció, majd a beszűkülés, amelyben a mondat tényként lép be.
+ikon: lanc
+lépés: Esemény | kudarc, bírálat, elutasítás
+lépés: Belső reakció | szégyen, tehetetlenség, „nem vagyok elég jó”
+lépés: Beszűkülés | a mondat tényként lép be
+~~~
+
 Ahogy a figyelem szűkül, a gondolatok jellege is változik. Elveszik a távolság („így érzem magam”), és helyébe lép az azonosság („ilyen vagyok”). A mondatok általánosabbak lesznek („mindig”, „soha”, „senki”), és a jövő is bekerül a képbe („ez már nem fog változni”). A test közben feszült marad, ami a gondolatokat tovább táplálja.
 
 [kutatás] Nolen-Hoeksema és munkatársai (2008) áttekintésükben amellett érveltek, hogy a rumináció következetesebben jósolja a depresszió kezdetét, mint annak időtartamát, hogy erodálhatja a társas támogatást és rontja a problémamegoldást, és hogy nemcsak a depresszióval, hanem szorongással, falási rohamokkal, nagy mennyiségű alkoholfogyasztással és önsértéssel is összefügghet. Megkülönböztették a rágódást a konstruktívabb önreflexiótól.

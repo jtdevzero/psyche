@@ -96,6 +96,17 @@ Maintaining cycle: tired attention produces mistakes, mistakes produce pressure,
 
 [magyarázat] If the work-related score is high and the personal one lower, the exhaustion mainly sticks to work, and that is where change is worth seeking: workload, scheduling, support. If the personal score is high and the work-related one lower, the tiredness does not come mainly from work: sleep, physical state, burdens at home and mood may also play a part. If both are high, the exhaustion has spread to every area of life; then it is not enough to think about the work situation, and it is worth going through it with a professional too. If both are low, this measurement shows no marked exhaustion right now. These are four simplified pictures, not a diagnosis, and the bands are local divisions.
 
+~~~ábra matrix
+cím: The two subscales together
+leírás: Four simplified pictures, not a diagnosis: whether work-related and personal exhaustion are high or low leads to different readings; the bands are local divisions.
+x: Personal burnout
+y: Work-related burnout
+negyed: Mostly tied to work | workload, scheduling and support matter here
+negyed: Spreads to every area | besides the work situation, a professional is worth considering
+negyed: Not showing now | no notable exhaustion
+negyed: Not mainly work | sleep, physical condition, burdens at home, mood
+~~~
+
 ## Low, medium and high scores {d}
 
 The bands are this site's local groupings, not professional limits.

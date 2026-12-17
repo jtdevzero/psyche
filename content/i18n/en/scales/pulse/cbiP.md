@@ -57,6 +57,15 @@ The "when it's done" thought is especially sneaky, because the list never ends, 
 
 Exhaustion jumps when the load suddenly increases (a new task, fewer colleagues, a move, illness in the family), or when rest drops out (travel, guests, poor sleep). The maintaining loop is simple: when tired you decide worse and move slower, so you keep working longer, and become even more tired.
 
+~~~ábra cycle
+cím: The maintaining cycle of exhaustion
+leírás: One possible cycle, not a rule: tiredness slows you down, so you work longer and become even more tired.
+lépés: Tiredness | you decide less well
+lépés: Slower progress | the same task takes longer
+lépés: Longer work | you keep working
+lépés: Even more tired | the cycle starts again
+~~~
+
 [modell] Exhaustion and low mood share symptoms (sleep, energy, concentration), so a high number does not settle which of the two it is.
 
 [kutatás] Koutsimani and colleagues examined the relationship of burnout with depression and anxiety, and Bianchi and colleagues reviewed the overlap between burnout and depression; the two conditions are not the same, yet they resemble each other in many ways.

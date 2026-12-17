@@ -69,6 +69,15 @@ Each of these sentences contains some truth, and each also crosses a line. The f
 
 [modell] The wish for touch can grow stronger under stress, at partings, and after a long absence, illness, grief or an argument. The loop often closes like this: one person seeks closeness, the other steps back in the tension, the seeker answers with even stronger seeking, and the other retreats even further. This is more a rhythm of the relationship than a personal fault. In such moments a hand on the shoulder or half a minute of hugging can help.
 
+~~~ábra cycle
+cím: The cycle of seeking closeness and stepping back
+leírás: One partner seeks closeness, the other steps back in the tension, the seeker seeks harder, and the other backs away further. This is more a rhythm of the relationship than a personal fault.
+lépés: Seeks closeness | one partner
+lépés: Steps back | the other, in the tension
+lépés: Seeks harder | the seeker's response
+lépés: Backs away further | the cycle goes on
+~~~
+
 ## Areas of life
 
 **Partnership.** This is where it is most common: greetings, partings, evenings together. Tender touch can be completely independent of sexuality; for many people, its absence is exactly what hurts.

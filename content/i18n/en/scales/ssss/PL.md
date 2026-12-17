@@ -64,6 +64,15 @@ The inner opposition often goes like this: "I'd like to get close, but I'm afrai
 
 The emotional side comes to the fore most in a new relationship, after a breakup, in an intimate conversation, or when someone approaches tenderly. A maintaining cycle can be that you avoid tenderness (because it conflicts with your self-image), so there is less touch, less intimacy, and the self-image becomes even more detached from tenderness. The reverse of this is when you allow only tenderness, and your desire is pushed into the background.
 
+~~~ábra cycle
+cím: The cycle of avoiding tenderness
+leírás: It can work as a maintaining cycle: you avoid tenderness, so there is less touch and less intimacy, and the self-image drifts even further from tenderness. One possible course.
+lépés: Avoiding tenderness | it clashes with your self-image
+lépés: Less touch | close moments are rarer
+lépés: Less intimacy | less closeness
+lépés: A drifting self-image | even further from tenderness
+~~~
+
 ## Areas of life
 
 **Relationship.** Tenderness and sexual closeness can bind the two people together. **Being alone.** The loving side exists even when you have no partner at the moment. **Work.** It rarely appears there, though empathy and kindness are workplace qualities too. **Friendship.** Emotional warmth is the basis of connection here too.

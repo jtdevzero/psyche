@@ -52,6 +52,16 @@ Das Grundbedürfnis ist, dass es jemanden gibt, der auf dich achtet und dem auch
 
 Abends, an Wochenenden, bei Krankheit, nach einem Misserfolg und in einem Moment großer Freude kann auftauchen, dass es niemanden gibt, dem du es erzählen kannst. Aufrechterhaltender Kreislauf: Du erzählst nichts, der andere weiß nichts davon und fragt deshalb nicht, und aus der fehlenden Frage schließt du auf sein Desinteresse.
 
+~~~ábra cycle
+cím: Wenn niemand da ist, dem man es erzählen kann
+leírás: Ein möglicher Kreislauf, keine Regel. Du sagst es nicht, der andere weiß nichts davon, fragt deshalb nicht, und aus der fehlenden Frage schließt du auf sein Desinteresse.
+ikon: kor
+lépés: Du sagst es nicht | niemand da
+lépés: Der andere weiß es nicht | nichts, wonach er fragen könnte
+lépés: Er fragt nicht | die Frage bleibt aus
+lépés: Wirkt wie Desinteresse | bestätigt das Schweigen
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft:** Die besondere Person muss kein Liebespartner sein, ist es aber oft. **Freundschaft:** Ein vertrauter Freund kann diese Rolle ausfüllen. **Arbeit:** Auch ein Mentor oder eine Kollegin kann jemand sein, der auf deine Gefühle achtet. **Familie:** Auch ein Familienmitglied kann eine besondere Person sein, doch der MSPSS fragt die Familie getrennt.

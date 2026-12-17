@@ -22,6 +22,17 @@ updated: 2026-12-15
 
 A dimenzió öt PVQ-21 tételből számolódik. Kettő a jóindulat tartalma: segíteni a körülötted élőknek, és hűségesnek lenni a barátokhoz. Három az univerzalizmusé: mindenki egyenlő bánásmódot kapjon, a tőled különbözőket is érdemes meghallgatni, és vigyázni kell a természetre. Minden állításnál hatfokú skálán jelzed, mennyire hasonlít rád a leírt ember. A végeredmény az öt tétel átlagából a saját teljes átlagod levonása.
 
+~~~ábra wheel
+cím: Az önmeghaladás öt tétele
+leírás: A dimenzió öt tételből áll: kettő a jóindulaté (kiemelve), három az univerzalizmusé. Szerkezeti ábra, nem mért érték.
+kiemelés: 1,2
+lépés: Segítés | segíteni a körülötted élőknek
+lépés: Hűség | hűségesnek lenni a barátokhoz
+lépés: Egyenlőség | mindenki kapjon egyenlő bánásmódot
+lépés: Meghallgatás | a tőled különbözőket is érdemes meghallgatni
+lépés: Természet | vigyázni kell a természetre
+~~~
+
 A tételeket a platform fordította le az European Social Survey rövid formájából; magyar validáció vagy norma nem igazolt. A két értéket nem egyformán fedi le: az univerzalizmust három tétel, a jóindulatot két tétel képviseli.
 
 Nem látszik belőle, hogy ténylegesen segítesz-e, mennyire merítenek ki a mások gondjai, és az sem, hogy szeretnél-e valakit megváltoztatni. A −0,5 és +0,5 körüli sávhatárokat az oldal jelöli ki; publikált mérce nem áll mögöttük. Mivel a kiindulás a saját 21 tételes átlagod, az eredmény mindig a saját rangsorodról szól: egy magas „minden fontos nekem” válaszsor is nullához közeli eredményt adhat.

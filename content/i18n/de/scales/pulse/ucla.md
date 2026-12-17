@@ -23,6 +23,16 @@ Die Skala misst subjektive Einsamkeit: das Gefühl, weniger oder schwächere Bez
 
 [modell] Das Einsamkeitsgefühl ist ein Signal, ähnlich wie Hunger: Es zeigt, dass das Bedürfnis nach Verbundenheit nicht erfüllt wird. Ein aufrechterhaltender Kreislauf kann sein, dass du wegen der Einsamkeit vorsichtiger und misstrauischer wirst, weniger Initiative zeigst und so noch weniger Beziehungen entstehen.
 
+~~~ábra cycle
+cím: Der aufrechterhaltende Kreislauf der Einsamkeit
+leírás: Ein möglicher Kreislauf, ein Modell: Einsamkeit macht dich vorsichtiger, du ergreifst weniger die Initiative, und es entstehen noch weniger Kontakte.
+ikon: kor
+lépés: Einsamkeitsgefühl | das Bedürfnis nach Verbindung bleibt unerfüllt
+lépés: Vorsicht | du bist misstrauischer
+lépés: Weniger Initiative | weniger Schreiben, Anrufen
+lépés: Weniger Kontakte | die Einsamkeit bleibt
+~~~
+
 [kutatás] Laut dem Überblick von Hawkley und Cacioppo lässt sich Einsamkeit zusammen mit ihren längerfristigen Folgen und Mechanismen untersuchen; Cacioppo und Kolleginnen und Kollegen begleiteten 229 Erwachsene im Alter von 50 bis 68 Jahren fünf Jahre lang: Einsamkeit sagte spätere Veränderungen depressiver Symptome voraus, umgekehrt nicht. Laut Hughes und Kolleginnen und Kollegen hängen tatsächliche soziale Isolation und Einsamkeitsgefühl zusammen, aber nur mäßig, es handelt sich also um zwei verschiedene Dinge.
 
 ## Woher sie kommen kann {d}

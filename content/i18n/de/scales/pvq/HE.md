@@ -25,6 +25,23 @@ Dein Glück misst die Zahl nicht, auch nicht, auf welchem Weg du zur Freude komm
 
 [modell] Im Wertekreis liegt der Hedonismus an der Grenze zwischen Offenheit für Wandel und Selbststärkung (Macht, Leistung), neben der Stimulation. Gegenüber stehen die Werte der Bewahrung (Konformität, Tradition, Sicherheit) und teilweise die Selbsttranszendenz (Wohlwollen, Universalismus). Die Waage zwischen dem Genuss der Gegenwart und einem langfristigen oder auf andere gerichteten Ziel kann deshalb zeitweise angespannt sein.
 
+~~~ábra wheel
+cím: Der Platz des Hedonismus im Wertekreis
+leírás: Ein theoretisches Modell, kein gemessener Wert: Schwartz' zehn Grundwerte bilden einen Kreis; der Hedonismus liegt an der Grenze von Offenheit für Wandel und Selbststärkung, gegenüber den Bewahrungswerten.
+ikon: kor
+szelet: Selbstbestimmung | Offenheit für Wandel
+szelet: Stimulation | Offenheit für Wandel
+szelet: Hedonismus | Grenze von Offenheit und Selbststärkung
+szelet: Leistung | Selbststärkung
+szelet: Macht | Selbststärkung
+szelet: Sicherheit | Bewahrung
+szelet: Konformität | Bewahrung
+szelet: Tradition | Bewahrung
+szelet: Wohlwollen | Selbsttranszendenz
+szelet: Universalismus | Selbsttranszendenz
+kiemelés: 3
+~~~
+
 [kutatás] In den Untersuchungen von Bardi und Schwartz (2003) hing der Hedonismus mäßig mit den Verhaltensweisen zusammen, die ihn ausdrücken. Das heißt, der Wert zeigt sich einigermaßen in deinen Tagen, aber nicht eindeutig.
 
 [magyarázat] Der Zusammenhang ist teilweise deshalb locker, weil der Ausdruck von Genuss von den Normen des Umfelds geformt wird.

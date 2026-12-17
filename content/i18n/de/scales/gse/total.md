@@ -27,6 +27,16 @@ Luszczynska, Scholz und Schwarzer untersuchten die Skala an einer Stichprobe von
 
 Ein Kreislauf kann so aussehen: schwierige Aufgabe, das Gefühl „Ich schaffe das“, mehr Versuche, Erfolg, noch stärkeres Vertrauen. Der abwärts gerichtete Kreislauf: schwierige Aufgabe, „Ich halte das nicht aus“, Vermeidung oder schnelles Aufgeben, die Aufgabe gelingt nicht, der Glaube bestätigt sich.
 
+~~~ábra cycle
+cím: Der Aufwärtskreislauf
+leírás: Ein möglicher Verlauf, kein gemessener Zusammenhang: Aus einer schweren Aufgabe kann ein erfolgreicher Versuch werden und daraus stärkeres Vertrauen.
+lépés: Schwere Aufgabe | ein Hindernis, eine zunächst beängstigende Arbeit
+lépés: „Ich schaffe das“ | der Glaube, dass es klappt
+lépés: Mehr Versuche | du kommst in Teilen voran
+lépés: Erfolg | eigene, erlebte Erfahrung
+lépés: Stärkeres Vertrauen | auch bei der nächsten Aufgabe
+~~~
+
 [kutatás] Die Studie von Schönfeld und Kollegen untersucht Selbstwirksamkeit als Mechanismus des Zusammenhangs zwischen Alltagsstress und seelischer Gesundheit bei Studierenden; daraus übernehme ich nur, dass der Zusammenhang denkbar ist, nicht sein Ausmaß.
 
 ## Woher es kommen kann {d}
@@ -92,6 +102,16 @@ Die Selbstwirksamkeit wird empfindlich bei einer neuen, nicht routinemäßigen A
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Die drei Bereiche (unter 25, 25–34, über 35) dienen nur der Orientierung. Nach Angabe der Oberfläche beruhen sie auf internationalen Durchschnittswerten, das ist aber nicht quellengeprüft, und eine ungarische Norm gibt es ebenfalls nicht.
+
+~~~ábra bands
+cím: Die Bänder der Selbstwirksamkeitssumme
+leírás: Eine orientierende lokale Einteilung für die Summe von 10 bis 40: unter 25 niedriger, 25–34 durchschnittlich, über 35 höher. Kein klinischer Grenzwert, und es gibt keine ungarische Norm.
+min: 10
+max: 40
+sáv: 25 | Niedriger | unter 25
+sáv: 35 | Durchschnittlich | 25–34
+sáv: 40 | Höher | ab 35
+~~~
 
 **Niedriger (unter 25).** Ein erheblicher Teil der Aussagen trifft auf dich nicht oder nur selten zu. Das beschreibt dein Vertrauen jetzt und hängt oft mit Erschöpfung oder einer unsicheren Zeit zusammen. Wenn daneben auch gedrückte Stimmung oder Hoffnungslosigkeit da ist, lohnt es sich, mit jemandem zu sprechen.
 

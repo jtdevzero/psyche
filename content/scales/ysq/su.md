@@ -38,6 +38,15 @@ Ez a séma különösen a társas helyzetekben aktív: a figyelem befelé fordul
 
 [példa] Egy ismerősöd mesél valamit, te pedig közben azon gondolkodsz, hogy ne látszódjon a piruló arcod. Kevésbé hallod, amit mond, ezért későn nevetsz fel, vagy rosszul válaszolsz. Hazafelé minden mondatodat újra lejátszod, és a gyenge pillanatokat jelölöd meg bizonyítéknak. Másnap a barátod azt írja: „Jó volt veled beszélgetni.” Te azt gondolod: biztos csak udvarias.
 
+~~~ábra cycle
+cím: A figyelem befelé fordulásának köre
+leírás: Egy lehetséges kör, a társas szorongás kognitív modelljéből, nem a séma bizonyított leírása: a figyelem befelé fordul, a biztonsági viselkedés és a rágódás fenntartja a feszültséget.
+lépés: Figyelem befelé | a saját hatásodat ellenőrzöd
+lépés: Biztonsági viselkedés | elrejtés, tökéletesre törekvés
+lépés: Helyzet utáni rágódás | a mondataid újralejátszása
+lépés: Megerősödő feltevés | a gyenge pillanat „bizonyíték”
+~~~
+
 [kutatás] Egy 143 vizsgálatot (146 minta, 80 285 fő) összegző elemzés szerint a negatív megítéléstől való félelem és a társas szorongás között közepes erősségű összefüggés van (r = 0,53; 95%-os CI: 0,50–0,55). A nyugati mintákban erősebb volt az összefüggés (r = 0,59), mint a keletiekben (r = 0,52). A vizsgálatok többsége keresztmetszeti, ezért az irány nem dönthető el, és a minták között nagy volt az eltérés.
 
 A kör megszakítható akkor, amikor a figyelmet a belső ellenőrzésről a külső világra tereled: mit mond a másik, mit látsz a szobában.

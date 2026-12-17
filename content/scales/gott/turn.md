@@ -32,6 +32,14 @@ Abból nem látszik, mit él át ugyanebből a párod, mennyit nyom a latban a h
 
 [példa] A fehér rigós mondatra háromféle válasz jöhet. Felé fordulás: „Tényleg? Hol láttad?” Elfordulás: „Aha”, és közben tovább görgetsz. Ellene fordulás: „Most tényleg ezzel zaklatsz?” Megszólítás nem csak mondat lehet: egy sóhaj, egy megmutatott kép, egy tekintet is az. A felé fordulás nem hosszú beszélgetés: elég egy szemkontaktus és egy „mesélj”.
 
+~~~ábra wheel
+cím: Három válasz a megszólításra
+leírás: Gottman modellje szerint a hétköznapi megszólításra lehet felé fordulni, elfordulni vagy ellene fordulni. A fejezet példája: a fehér rigós mondat.
+szelet: Felé fordulás | „Tényleg? Hol láttad?”
+szelet: Elfordulás | „Aha”, és tovább görgetsz
+szelet: Ellene fordulás | „Most tényleg ezzel zaklatsz?”
+~~~
+
 [kutatás] Driver és Gottman 49 friss házaspárt figyelt meg tíz perces vacsoraidőben, majd tizenöt perces konfliktusbeszélgetésben. A vitát a Specifikus Affektus Kódrendszerrel kódolták, a vacsoraidőre pedig új megfigyelési rendszert dolgoztak ki. Úgy találták, hogy ahol a hétköznapi percekben több volt a játékosság és a lelkesedés, ott a vita közben is több volt a humor és a szeretet; az útmodell erősebb volt, amikor az irány a hétköznapoktól a vita felé mutatott. Megfigyeléses munkáról van szó, az ok-okozati irányt a szerzők sem tekintik bizonyítottnak.
 
 [magyarázat] Vagyis a vitában használható kedvesség nem a vita pillanatában születik, hanem a megelőző hétköznapokban épül. A találat korreláció, nem recept, és friss házasokra vonatkozik.

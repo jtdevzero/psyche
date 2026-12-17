@@ -29,6 +29,18 @@ The four family items are about two kinds of support: practical and emotional he
 
 [modell] One possible cycle: the thought is "they would not understand anyway," the feeling is anxiety or shame, the body tenses, the behavior is silence or changing the subject. The family sees from this that something is wrong and asks more, and you withdraw even further. The cycle is a defense, not a fault, and a small, safe disclosure can ease it.
 
+~~~ábra cycle
+cím: The circle of withdrawing within the family
+leírás: One possible loop, not a rule. The thought "they wouldn't understand anyway" leads to silence, the family asks more, and you withdraw even further; one small, safe disclosure can ease it.
+ikon: kor
+lépés: Thought | "they wouldn't understand anyway"
+lépés: Feeling | anxiety or shame
+lépés: Body | tensing up
+lépés: Silence | changing the subject
+lépés: The family asks | guesses, crosses boundaries
+lépés: More withdrawal | the loop starts again
+~~~
+
 [magyarázat] You do not choose the family you were born into: you have to do something with the people you were given; a chosen family is different, there you decide. This explains why attachment and distance can be present at the same time.
 
 ## Where it can come from {d}

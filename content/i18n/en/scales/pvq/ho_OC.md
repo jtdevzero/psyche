@@ -15,6 +15,14 @@ title: Openness to change
 
 This scale combines three values. The two self-direction items: coming up with new ideas and working in your own way, and making your own decisions and being free. The two stimulation items: looking for surprises and novelties, and the desire for adventure and risk-taking. The two hedonism items: enjoying yourself and pampering yourself, and seizing opportunities for fun. From the average of your six answers we subtract your average across all 21 items.
 
+~~~ábra wheel
+cím: The three values of openness
+leírás: The scale combines three values with two items each: self-direction, stimulation and hedonism.
+szelet: Self-direction | new ideas, your own way, free choice
+szelet: Stimulation | surprises, adventure, risk-taking
+szelet: Hedonism | enjoying yourself, seizing chances for fun
+~~~
+
 We translated the questions ourselves on the basis of the short form of the European Social Survey; I have not found a Hungarian validation for it. Hedonism theoretically stands on the border of openness and self-enhancement, so placing it in the higher-order dimension is a convention that other authors may treat differently. The six items mix two different topics, independence and excitement; if you are strong in one and weak in the other, the average blurs the difference.
 
 What is left out, however, is whether you actually take risks, how creative you are, and whether you start the change or it merely happens to you. The band limits around −0.5 and +0.5 were drawn by this site.

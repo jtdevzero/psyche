@@ -79,6 +79,15 @@ Gyakori kiváltók: határidők, váratlan hírek, várakozás eredményre, dön
 
 A kör gyakran így zár: aggodalom, kis megkönnyebbülés a tervezéstől vagy ellenőrzéstől, aztán a „még lehet, hogy valamit kihagytam” érzés.
 
+~~~ábra cycle
+cím: Az aggódás köre
+leírás: Egy lehetséges lefutás, nem szabály: az ellenőrzés kis megkönnyebbülést ad, majd újra felmerül, hogy valami kimaradt.
+lépés: Aggodalom | a lehetséges rossz kimenet gondolata
+lépés: Tervezés vagy ellenőrzés | még egyszer végigmész rajta
+lépés: Kis megkönnyebbülés | rövid időre csendesedik a nyugtalanság
+lépés: Kétely | „még lehet, hogy valamit kihagytam”
+~~~
+
 ## Életterületek
 
 **Munka.** A feladatok és határidők miatti aggódás hasznos is lehet, de ha minden befejezett munka után azonnal a következőtől tartasz, a pihenés elmarad.

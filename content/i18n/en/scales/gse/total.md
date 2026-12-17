@@ -27,6 +27,16 @@ It says nothing about a specific situation, such as an exam or a negotiation: ge
 
 One cycle may look like this: a difficult task, the feeling of "I can handle it", more attempts, success, even stronger trust. The downward cycle: a difficult task, "I can't cope", avoidance or quick giving up, the task does not work out, the belief is confirmed.
 
+~~~ábra cycle
+cím: The upward cycle
+leírás: One possible course, not a measured relationship: a hard task can lead to a successful attempt, and that to stronger confidence.
+lépés: Hard task | an obstacle, a daunting piece of work
+lépés: "I can handle it" | the belief that it will work
+lépés: More attempts | you progress in parts
+lépés: Success | your own lived experience
+lépés: Stronger confidence | for the next task as well
+~~~
+
 [kutatás] The study by Schönfeld and colleagues examines self-efficacy as a mechanism linking daily stress and mental health in university students; from it I take only that the link is conceivable, not its size.
 
 ## Where it can come from {d}
@@ -92,6 +102,16 @@ Self-efficacy becomes sensitive with a new, non-routine task, an unexpected turn
 ## Low, medium and high scores {d}
 
 The three bands (below 25, 25–34, above 35) serve only for orientation. According to the interface they rest on international averages, but I did not verify this, and there is no Hungarian norm either.
+
+~~~ábra bands
+cím: The bands of the self-efficacy total
+leírás: An orienting local grouping for the 10–40 total: below 25 is lower, 25–34 average, above 35 higher. Not a clinical cut-off, and there is no Hungarian norm.
+min: 10
+max: 40
+sáv: 25 | Lower | below 25
+sáv: 35 | Average | 25–34
+sáv: 40 | Higher | 35 and up
+~~~
 
 **Lower (below 25).** A significant part of the statements is not true of you, or only rarely. This describes your trust right now, and it is often tied to exhaustion or an uncertain period. If low mood or hopelessness is also present alongside this, it is worth talking to someone.
 

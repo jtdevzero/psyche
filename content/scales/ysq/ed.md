@@ -36,6 +36,16 @@ A séma egyfajta előre betöltött elvárás. Nem gondolkodsz el rajta minden a
 
 [példa] Kedden azt írod a barátodnak, hogy borzasztó napod volt. Háromórás késéssel válaszol: „Szia, bocs, dolgom volt, minden oké?” A gondolatod: „Úgysem érdekli igazán.” Az érzés tompa szomorúság, a testi jelzés a mellkas szorulása, és mintha elnehezülne a kéz. A viselkedés: azt válaszolod, hogy „semmi komoly”. A következmény: a barátod megnyugodva rátér másra, te pedig azt fogod tapasztalni, hogy tényleg nem érdekelte. A rövid válaszodnak is szerepe volt ebben, ahogy a barát késésének is.
 
+~~~ábra cycle
+cím: A keddi üzenet köre
+leírás: Fiktív példa a fejezetből, nem szabály: a gondolatból érzés és testi jelzés lesz, ebből viselkedés, a következmény pedig megerősítheti az elvárást.
+lépés: Gondolat | „Úgysem érdekli igazán.”
+lépés: Érzés | tompa szomorúság
+lépés: Testi jelzés | a mellkas szorulása
+lépés: Viselkedés | „semmi komoly”
+lépés: Következmény | a barát rátér másra, az elvárás megerősödik
+~~~
+
 Ebben a példában senki sem rosszindulatú. A barátod elfoglalt volt, és hihetett az üzenetedben. A kör attól működik, hogy a várakozás befolyásolja, mit mondasz, a másik reakciója pedig megerősíti, amit eleve gondoltál. A fejezet gyakorlatai ezen a ponton próbálnak apró szünetet beiktatni.
 
 ## Honnan alakulhat ki {d}
@@ -131,6 +141,16 @@ A séma körüli megküzdési minták nem hibák. Valamikor észszerű válaszok
 ## Alacsony, közepes és magas pontszám {d}
 
 A skála 1–6 között mozog. Három sávot különböztetünk meg: alacsony (kb. 2,7 alatt), közepes és magas (kb. 4,3 felett). A határok az 1–6 tartomány alsó és felső harmadát jelölik. Ez helyi szerkesztői konvenció, nem publikált klinikai határérték.
+
+~~~ábra bands
+cím: Az Érzelmi depriváció átlagának sávjai
+leírás: Helyi szerkesztői konvenció, nem publikált klinikai határérték: az 1–6-os átlagon 2,7 alatt alacsony, 2,7 és 4,3 között közepes, 4,3 fölött magas.
+min: 1
+max: 6
+sáv: 2.7 | Alacsony | 2,7 alatt
+sáv: 4.3 | Közepes | 2,7–4,3
+sáv: 6 | Magas | 4,3 fölött
+~~~
 
 **Alacsony.** A tételek többsége nem jellemző rád. Jellemzően úgy érzed, hogy ha szükséged van valamire, van kitől kérni, és általában kapsz is. Ez nem azt jelenti, hogy sosem érzel hiányt, csak nem ez a visszatérő hang.
 

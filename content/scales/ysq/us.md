@@ -34,6 +34,15 @@ A pontszám nem azonos a perfekcionizmus klinikai fogalmával, és nem a teljes�
 
 A séma legfontosabb jellemzője, hogy a mérce nem teljesíthető véglegesen. Ha elérsz egy célt, a mérce feljebb csúszik, és a megkönnyebbülés helyett a következő követelmény jelenik meg. Így a siker nem nyugvópont, hanem újabb kiindulási pont.
 
+~~~ábra flow
+cím: A csúszó mérce
+leírás: A séma jellemzője, hogy a mérce nem teljesíthető véglegesen: egy elért cél után feljebb csúszik, és megkönnyebbülés helyett újabb követelmény jelenik meg.
+ikon: lanc
+lépés: Cél elérése | a munka sikerül
+lépés: A mérce feljebb csúszik | a siker nem nyugvópont
+lépés: Újabb követelmény | megkönnyebbülés helyett
+~~~
+
 [példa] Valaki hónapokig dolgozik egy prezentáción, amely végül jól sikerül. A visszajelzések kedvesek, ő viszont csak a harmadik dián egy elnézett formázási hibát látja. A hazaúton nem az jut eszébe, hogy ügyes volt, hanem hogy „legközelebb ezt nem szabad”.
 
 [kutatás] Egy 2024-es metaanalízis 30 vizsgálatot (37 minta, összesen 15 072 résztvevő) összegzett a perfekcionista énbemutatásról, vagyis arról, hogy valaki tökéletesnek akar látszani. A szerzők szerint ez átlépi a diagnosztikai határokat: a perfekcionista énbemutatás különösen a társas szorongással, a depresszióval és a sebezhető narcizmussal függött össze, kisebb mértékben a nagyzoló narcizmussal és az anorexia nervosával. Különbséget tettek a tökéletesnek látszás, a tökéletlenség látszatának elkerülése és a tökéletlenségek elhallgatása között. Az összefüggések nem bizonyítják az okok irányát.
@@ -141,6 +150,16 @@ Leggyakrabban értékelési helyzetben jelentkezik: vizsga, munkahelyi átadás,
 **Túlkompenzálás.** A mércét másokra vetíted: kritikus vagy a családoddal, kollégáiddal, és ellenőrizni akarsz mindent. A környezet ettől fáradt és védekező lesz.
 
 A fenntartó kör: a hajtás átmenetileg jó eredményt hoz, az eredmény viszont megerősíti, hogy a mérce „működik”. Az ára a kimerültség, a kapcsolatok elhanyagolása és az öröm csökkenése, és ezekre a séma újabb hajtással válaszol.
+
+~~~ábra cycle
+cím: A hajtás köre
+leírás: Egy lehetséges kör: a hajtás jó eredményt hoz, az eredmény megerősíti a mércét, az ára kimerültség és kevesebb öröm, és a séma újabb hajtással válaszol.
+ikon: lanc
+lépés: Hajtás | a mérce elérése
+lépés: Jó eredmény | a mérce „működik”
+lépés: Kimerültség | kevesebb öröm, elhanyagolt kapcsolatok
+lépés: Újabb hajtás | a séma erre válaszol
+~~~
 
 [kutatás] Egy 2024-es metaanalízis (83 cikk, 32 304 felnőtt résztvevő) szerint az önértékeléssel a perfekcionista aggodalmak mérsékelt negatív összefüggést mutattak (r = –0,42), a törekvések viszont elhanyagolhatóan kicsi pozitívat (r = 0,06). Ez arra utal, hogy a törekvések önmagukban nem jártak alacsonyabb önértékeléssel; a gond inkább ott van, ha az önbecsülésed a cél eléréséhez kötődik, és minden hiba fenyegetésnek számít.
 

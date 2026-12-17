@@ -62,6 +62,16 @@ A feszült aggódás alatt gyakran a biztonság, az előre látható világ és 
 
 A szorongás megugrik váratlan hír, új feladat, döntés, betegség, anyagi bizonytalanság vagy egyedüllét idején. A fenntartó kör: a feszültség miatt rosszabbul alszol, a kialvatlanság erősíti az aggódást, és a halasztás, kerülés rövid távon enyhít, hosszú távon fenntartja a félelmet.
 
+~~~ábra cycle
+cím: A szorongás fenntartó köre
+leírás: Egy lehetséges lefutás, elméleti modell, nem szabály; a kerülés rövid távon enyhít, hosszú távon fenntartja a félelmet.
+ikon: hullam
+lépés: Feszültség | váratlan hír, új feladat, bizonytalanság
+lépés: Rosszabb alvás | a feszültség miatt
+lépés: Erősebb aggódás | a kialvatlanság erősíti
+lépés: Halasztás, kerülés | rövid távon enyhít
+~~~
+
 [kutatás] Koutsimani és munkatársai a kiégés, a depresszió és a szorongás kapcsolatát vizsgáló munkákat gyűjtötték össze, és az átfedés ott is jelentős.
 
 ## Életterületek

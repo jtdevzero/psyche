@@ -29,6 +29,17 @@ The scale does not show what the fear triggers in you, how much it makes your ev
 
 A typical cycle: a visit, inner attention, "I'm boring", short sentences, less feedback, and what you feared is strengthened.
 
+~~~ábra cycle
+cím: The cycle of the social situation
+leírás: A typical cycle, not a rule: inward attention and short answers confirm what you fear.
+lépés: Visit | a social situation
+lépés: Inward attention | you watch yourself
+lépés: "I'm boring" | the imagined picture you take for reality
+lépés: Short sentences | safety behaviour
+lépés: Less feedback | the other person pulls back too
+lépés: Stronger fear | what you feared seems to be confirmed
+~~~
+
 [kutatás] Peng and colleagues collected the association between fear of negative evaluation and social anxiety, and Dryman and Heimberg the emotion regulation of social anxiety and depression. The 2026 meta-analysis by Peng and colleagues, covering 143 studies and 146 independent samples (N = 80,285), found a moderate positive association between the two (r = 0.53); according to Dryman and Heimberg's review, social anxiety is characterized by overreliance on expressive suppression and ineffective use of cognitive reappraisal. Both were checked against the PubMed abstract.
 
 ## Where it may come from {d}

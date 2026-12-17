@@ -29,6 +29,17 @@ Der Kern des Schemas ist eine innere Waage, auf der dein eigener Anspruch schwer
 
 [kutatás] Ein Review von 2016 beschreibt psychologische Anspruchshaltung als Persönlichkeitsmerkmal, das durch ein allgemeines „Mir steht es zu“ und ein Gefühl der Besonderheit sowie durch übertriebene Erwartungen gekennzeichnet ist. Die Autoren schlagen ein dreistufiges Modell vor: Wegen der übertriebenen Erwartungen erlebt der anspruchsvolle Mensch häufig unerfüllte Erwartungen; er deutet das so, dass er Enttäuschung, eine Bedrohung des Selbst und ein Gefühl der Ungerechtigkeit erlebt, was zu Unzufriedenheit, Wut und schwankenden Gefühlen führen kann; schließlich bestätigt er nach der Verletzung das anspruchsvolle Selbstbild, und der Kreislauf beginnt von vorn. Den Autoren zufolge stützen die empirischen Daten dieses Modell vorläufig.
 
+~~~ábra cycle
+cím: Der Kreislauf der Anspruchshaltung (Grubbs und Exline)
+leírás: Ein theoretisches Modell, kein gemessener Wert: Eine übertriebene Erwartung trifft auf eine unerfüllte Erwartung, das bringt Enttäuschung, ein bedrohtes Selbst und ein Ungerechtigkeitsgefühl, dann Wut, und schließlich festigt sich das anspruchsvolle Selbstbild, und der Kreis beginnt von vorn.
+ikon: kor
+lépés: Übertriebene Erwartung | „Mir steht das zu“
+lépés: Unerfüllte Erwartung | die Umgebung liefert nicht
+lépés: Kränkung | Enttäuschung, bedrohtes Selbst, Ungerechtigkeitsgefühl
+lépés: Wut | Unzufriedenheit, schwankende Gefühle
+lépés: Gefestigtes Selbstbild | das anspruchsvolle Bild fühlt sich bestätigt
+~~~
+
 [kutatás] Rasmussens Metaanalyse von 2016 betrifft den Zusammenhang zwischen Anspruchsdenken und Vergeltungsreaktion: Auf Grundlage von 84 unabhängigen Stichproben (N = 11 297) hing Narzissmus positiv mit provozierter Aggression zusammen (ρ = 0,25), stärker in Kinder- und Jugendstichproben (ρ = 0,36) sowie dort, wo Anspruchsdenken oder verletzlicher Narzissmus gemessen wurde (ρ = 0,29). Das betrifft nicht die Herkunft, sondern die Reaktion nach einer Kränkung; die Metaanalyse untersuchte Narzissmus, nicht direkt Youngs Schema, und es sind Daten auf Gruppenebene.
 
 [magyarázat] Dieses Modell deutet darauf hin, dass Anspruchshaltung kein bequemes Privileg ist, sondern auch eine Quelle von Leid sein kann: Unerfüllte Erwartungen bringen ständige Frustration. Das heißt nicht, dass der Schaden für das Umfeld vernachlässigt werden kann, sondern nur, dass auch der Betroffene verliert.

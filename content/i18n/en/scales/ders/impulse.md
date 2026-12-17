@@ -33,6 +33,15 @@ Two cautions follow from this. First, you cannot read fine differences from thre
 
 A typical process has four steps. First, the inner wave appears: tension, heat, tightness. Second, the wave hurts, and the mind looks for quick relief. Third, the nearest tool that helps immediately steps forward: a harsh sentence, an order, a bite to eat, a message sent, a slammed door. Fourth, the relief is short, the consequence is longer, and regret adds a new unpleasant feeling for the next round.
 
+~~~ábra cycle
+cím: The four steps of an urge
+leírás: A typical process in four steps: an inner wave, a search for relief, a quick tool, then brief relief and regret. An illustrative model, not measured data.
+lépés: Inner wave | tension, heat, tightness
+lépés: Seeking relief | the mind wants quick relief
+lépés: Quick tool | a harsh word, an order, eating, a message
+lépés: Regret | short relief, longer consequence
+~~~
+
 [kutatás] In three experiments, Tice and colleagues found that when people are in a bad mood, they put short-term mood repair ahead of other self-control goals. When participants believed that their bad mood was “frozen”, that is, that nothing could change it in that moment, the bad-mood-driven tendency toward fattening snacks, immediate rewards and procrastination disappeared. According to the authors, what happens in such moments is that the person is seeking momentary improvement.
 
 [magyarázat] This rearranges the question. Instead of “I have no willpower”, it may be more accurate to say that the mind is serving relief, not the later goal. Behind the urge there is not weakness but an urgent need for regulation, which picks the wrong tool.

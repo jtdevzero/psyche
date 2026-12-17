@@ -25,6 +25,22 @@ The result does not indicate whether you are actually successful, how much you w
 
 [modell] In the circle, achievement stands on the self-enhancement side, next to power, neighboring hedonism, and opposite self-transcendence (benevolence, universalism). If the desire to stand out and the desire for others' well-being are both strong at once, this can be a source of inner tension: success and benevolence may ask for different decisions.
 
+~~~ábra wheel
+cím: Where achievement sits on the value circle
+leírás: Theoretical model, not a measured value: achievement lies between power and hedonism, opposite the two self-transcendence values (benevolence, universalism).
+szelet: Self-direction
+szelet: Stimulation
+szelet: Hedonism | neighbour
+szelet: Achievement | highlighted
+szelet: Power | neighbour, self-enhancement
+szelet: Security
+szelet: Conformity
+szelet: Tradition
+szelet: Benevolence | opposite side
+szelet: Universalism | opposite side
+kiemelés: 4
+~~~
+
 [kutatás] In three studies by Bardi and Schwartz (2003), the value of achievement was only marginally connected to the behaviors that express it (stimulation and tradition, for example, much more strongly). According to the authors, the differences between values may partly stem from normative pressure: behavior is also shaped by social expectations, which partly mask the value.
 
 [magyarázat] So it can happen that success is important to you, yet it does not show in your actions, for example because the environment does not allow it, or because you do not take on the struggle. A value means motivation, not an outcome.

@@ -28,6 +28,14 @@ Az sem derül ki, hogy mit teszel: szavazol, adományozol, szelektíven gyűjtes
 
 A pontszám centrált, vagyis a saját átlagodhoz viszonyított: az univerzalizmus tételeinek átlagából levonjuk mind a 21 válaszod átlagát, így kiesik, hogy valaki általában magasra vagy alacsonyra jelöl. Ha például az univerzalizmus átlaga 5,3, a teljes átlagod 4,6, akkor az érték +0,7: nálad a többi értékhez képest előrébb áll. Egy 5,3-es nyers szám ilyen összevetést nem enged.
 
+~~~ábra flow
+cím: A centrált pont kiszámítása
+leírás: Példa a fejezetből: az univerzalizmus átlaga 5,3, a teljes átlag 4,6, a különbség +0,7, vagyis a többi értékhez képest előrébb áll.
+lépés: Univerzalizmus átlaga | 5,3
+lépés: Mind a 21 válasz átlaga | 4,6
+lépés: Különbség | +0,7: a többi értékhez képest előrébb áll
+~~~
+
 ## Hogyan működik {d}
 
 [kutatás] Schwartz és mtsai (2012) finomított elmélete 19 értéket különít el, és a kör alakú motivációs folytonosságot 15 mintában, 10 országban igazolta. A PVQ-21 a tíz alapértékkel dolgozik, ezek közül az egyik az univerzalizmus.

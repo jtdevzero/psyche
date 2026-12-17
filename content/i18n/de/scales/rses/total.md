@@ -102,6 +102,16 @@ Der Selbstwert wird dort laut, wo bewertet wird: Besprechung, Prüfung, erstes D
 
 Die drei Bereiche sind die Orientierungslinien der Oberfläche: unter 15 niedriger, 15–25 durchschnittlich, über 26 höher. Das sind keine klinischen Grenzwerte, und es stehen keine ungarischen Normdaten dahinter.
 
+~~~ábra bands
+cím: Die Bänder der Selbstwertsumme
+leírás: Orientierende Linien auf der Summe von 0 bis 30: unter 15 niedriger, 15–25 durchschnittlich, über 26 höher. Kein klinischer Grenzwert, und es gibt keine ungarischen Normdaten.
+min: 0
+max: 30
+sáv: 15 | Niedriger | unter 15
+sáv: 25 | Durchschnittlich | 15–25
+sáv: 30 | Höher | ab 26
+~~~
+
 **Niedriger (unter 15).** Bei einem guten Teil der Aussagen stimmst du eher nicht zu. Daraus folgt nicht, dass du weniger wert bist, es zeigt eher, dass du dich gerade viel kritisierst. Wenn das seit Wochen anhält und daneben auch anhaltend gedrückte Stimmung, Hoffnungslosigkeit oder ein Gedanke an Selbstverletzung bestehen, lohnt es sich, mit einer Fachperson zu sprechen.
 
 **Durchschnittlich (15–25).** Die meisten Menschen sind hier. Dein Selbstwert ist an guten Tagen stabil und schwankt an schweren Tagen. Es lohnt sich zu schauen, wann er ausschlägt.

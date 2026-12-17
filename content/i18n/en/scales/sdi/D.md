@@ -80,6 +80,18 @@ Desire is mostly brought out by novelty, attention, calm time and physical close
 
 The limits (12, 25, 38, 51) were calculated from fifths of the possible total, not from norms and not from clinical thresholds, and there is no desirable range either.
 
+~~~ábra bands
+cím: Fifths of the 0–64 total
+leírás: A local division, not a published cut-off and not a norm: fifths of the possible total, separated at 12, 25, 38 and 51 points.
+min: 0
+max: 64
+sáv: 12 | Very low | 0–12
+sáv: 25 | Low | 13–25
+sáv: 38 | Medium | 26–38
+sáv: 51 | High | 39–51
+sáv: 64 | Very high | 52–64
+~~~
+
 **Very low and low (25 points or less).** In the past month you rarely or only weakly felt sexual desire. It may have physical, psychological or relational causes, but it may also be natural constitution or a life stage. If it bothers you for a long time, or if it changed suddenly, it is worth talking to a doctor, psychologist or sex therapist.
 
 **Medium (26–38).** Desire is present, but does not fill your thoughts. The scale gives no basis for comparison, so it does not say how common this range is.

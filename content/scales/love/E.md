@@ -76,6 +76,15 @@ Mindegyik mondat tartalmaz igazságot, és mindegyik át is lép egy határt. Az
 
 [modell] Az érintés iránti vágy felerősödhet stressznél, búcsúnál, hosszú távollét, betegség, gyász vagy veszekedés után. A kör gyakran így zárul: az egyik fél közelséget keres, a másik a feszültségben hátrébb lép, a kereső ezt még erősebb kereséssel viszonozza, a másik még jobban hátrál. Ez inkább kapcsolati ritmus, mint személyes hiba. Ilyenkor egy kéz a vállon vagy fél perc ölelés is segíthet.
 
+~~~ábra cycle
+cím: A közelségkeresés és a hátralépés köre
+leírás: Az egyik fél közelséget keres, a másik a feszültségben hátrébb lép, a kereső erősebben keres, a másik még jobban hátrál. Ez inkább kapcsolati ritmus, mint személyes hiba.
+lépés: Közelséget keres | az egyik fél
+lépés: Hátralép | a másik a feszültségben
+lépés: Erősebben keres | a kereső ezzel válaszol
+lépés: Még jobban hátrál | a kör folytatódik
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** Itt a leggyakoribb: köszönések, elválások, esti együttlét. A gyengéd érintés lehet teljesen független a szexualitástól; sokaknál éppen ez a hiány okoz fájdalmat.

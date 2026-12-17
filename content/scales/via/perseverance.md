@@ -32,6 +32,15 @@ Ami a skálából nem derül ki: miért tartasz ki, vagy mikor lenne jobb elenge
 
 [modell] A kitartás körforgásában van egy induló lendület, egy unalmas vagy nehéz középső szakasz, majd egy döntés: tovább, átalakítva tovább, vagy lezárás. A kitartó ember a középső szakaszban a tényleges haladásra figyel, nem az érzésre. Ha a cél személyesen fontos, a fáradtság elviselhetőbb.
 
+~~~ábra flow
+cím: A kitartás három szakasza
+leírás: Elméleti modell, nem mért érték: induló lendület, nehéz középső szakasz, majd döntés.
+ikon: kompasz
+lépés: Induló lendület | a cél még friss
+lépés: Nehéz középső szakasz | a tényleges haladásra figyelsz, nem az érzésre
+lépés: Döntés | tovább, átalakítva tovább, vagy lezárás
+~~~
+
 [kutatás] Duckworth és mtsai (2007) a gritet a hosszú távú célok iránti kitartásként és szenvedélyként írták le, és több mintán a sikerkimenetek varianciájának átlagosan 4%-át magyarázta. Credé és mtsai (2017) 88 független mintát (66 807 fő) összegző metaanalízise szerint a grit csak mérsékelten korrelál a teljesítménnyel, nagyon erősen a lelkiismeretességgel, és főleg az erőfeszítés kitartása tűnik hasznosnak.
 
 [kutatás] Jachimowicz és mtsai (2018) szerint a grit-skála csak a kitartást ragadja meg, a szenvedélyt nem; a kitartás önmagában nem, a szenvedély elérésével együtt viszont jósolta a teljesítményt. A 127 vizsgálatot (n = 45 485) összegző metaanalízisükben az összefüggések nagyobbak voltak ott, ahol a résztvevők szenvedélyesebbek voltak az adott területen, és két további vizsgálatuk is a kitartás és a szenvedély együttesét találta előrejelzőnek.

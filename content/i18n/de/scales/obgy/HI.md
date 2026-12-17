@@ -26,6 +26,17 @@ Das ist kein Perfektionismus-Test, kein Stimmungsmesser und gibt kein Bild deine
 
 Der Kreislauf, in dem der Misserfolg bestehen bleibt: Der Fehler passiert, ein unangenehmes Gefühl entsteht, ein Gedanke verallgemeinert („das mache ich immer“), das Grübeln beginnt, und währenddessen entsteht kein neuer Schritt, der die Lage in Ordnung bringen würde. Das Grübeln gibt ein vorübergehendes Gefühl von Kontrolle, verzögert aber die eigentliche Korrektur.
 
+~~~ábra cycle
+cím: Der Kreislauf des Misserfolgs
+leírás: Ein möglicher Kreislauf, keine Regel: Das Grübeln gibt ein Gefühl von Kontrolle, doch inzwischen entsteht kein Schritt, der die Lage in Ordnung bringt.
+ikon: kor
+lépés: Ein Fehler | er passiert
+lépés: Unangenehmes Gefühl | es stellt sich ein
+lépés: Verallgemeinern | „ich mache das immer“
+lépés: Grübeln | gibt ein Gefühl von Kontrolle
+lépés: Kein neuer Schritt | die Korrektur verzögert sich
+~~~
+
 [kutatás] Flynn und Yoon befassten sich in ihrer explorativen Übersicht von 2025 mit der bei sozialer Angst beobachteten „Verarbeitung nach dem Ereignis“, also dem wiederholten, negativen, auf sich selbst gerichteten Denken, das nach einer sozialen Situation einsetzt. Den Ergebnissen zufolge ist sie nach Leistungssituationen (zum Beispiel einem Vortrag) häufiger als nach einfachen Gesprächen, hängt wechselseitig mit einer sich verschlechternden Beurteilung der Leistung zusammen, und die auf sich selbst gerichtete Aufmerksamkeit kann sie auslösen.
 
 [magyarázat] Diese Befunde beziehen sich auf soziale Angst, nicht auf alle Menschen. Unsere Lesart ist, dass das Durchspielen nach einem Fehler nicht bloß eine „schlechte Gewohnheit“ ist, sondern typischerweise ein Prozess, der nach öffentlichen Auftritten stärker wird und bei dem die Lenkung der Aufmerksamkeit helfen kann.

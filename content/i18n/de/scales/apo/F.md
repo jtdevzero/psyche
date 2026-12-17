@@ -29,6 +29,16 @@ Für jemanden, der diese Sprache spricht, ist der Abschluss rituell: auf der ein
 
 Der Kreislauf: Kränkung, Distanz, Entschuldigung, Frage und Antwort. Fehlt die Frage, kann es vorkommen, dass die gekränkte Person nicht weiß, wie sie aus der Gekränktheit herauskommen soll, und der andere nicht weiß, dass noch Groll da ist. Wird die Frage gestellt, zeigt sich schneller, ob Punkte offen geblieben sind („ich weiß es noch nicht“, „ja, aber …“).
 
+~~~ábra flow
+cím: Der Weg von Entschuldigung und Frage
+leírás: Theoretisches Modell. Nach der Kränkung entsteht Distanz; nach der Entschuldigung entscheiden Frage und Antwort, ob etwas offen bleibt. Bleibt die Frage aus, kann der Groll verborgen bleiben.
+lépés: Kränkung | die Beziehung bleibt in der Schwebe
+lépés: Distanz | Gekränktsein, Groll
+lépés: Entschuldigung | die andere Person spricht sie aus
+lépés: Frage | „Verzeihst du mir?“
+lépés: Antwort | auch „Ich weiß es noch nicht“
+~~~
+
 [kutatás] Nach der Metaanalyse von Fehr und Kollegen (175 Studien, 26.006 Personen) bestand zwischen Entschuldigung und Vergebung ein mittlerer Zusammenhang (r = 0,42), und situative Faktoren, also was geschehen ist und wie, erklärten nach Angabe der Autoren mehr Varianz der Vergebung als die persönlichen Merkmale der gekränkten Person.
 
 [magyarázat] Das besagt nicht, dass eine ausdrückliche Bitte um Vergebung für sich besser wäre, sondern dass die Situation und die Entschuldigung zählen. Über die Rolle der Bitte lässt sich daraus keine gesonderte Angabe herauslesen.

@@ -55,6 +55,16 @@ Why distraction is typical for you cannot be seen from the questionnaire. Severa
 
 It shows up mostly in deadline work, on-call duty, next to a small child, in sport, in competition and during conflict. A maintaining loop: unpleasant signal → distraction → temporary relief → the signal returns more strongly later → another distraction. The other direction is "pushing through by force", where performance is good for a while, then illness, injury or burnout comes. It also happens that you do not notice emotional tension as a bodily signal, and only a sudden outburst or crying shows it.
 
+~~~ábra cycle
+cím: The maintaining cycle of distraction
+leírás: One possible cycle: distraction brings temporary relief, but the signal returns more strongly later, and further distraction follows.
+ikon: hullam
+lépés: Unpleasant signal | tension, tiredness
+lépés: Distraction | screen, work, food
+lépés: Temporary relief | the relief acts as a reward
+lépés: Stronger return | the signal is louder later
+~~~
+
 ## Areas of life
 
 **Work.** Skipping regular breaks, getting through with painkillers. **Sport.** The gym mentality of "no pain, no gain"; distinguishing injury from exertion. **Family.** Keeping quiet about illness or tiredness for the sake of the others. **Leisure.** Screen, food, alcohol or scrolling as automatic numbing; if these have become almost the only forms of distraction, it is worth paying attention to them.

@@ -73,6 +73,15 @@ A felsorolásban az utolsó két mondat két ellentétes elvet fogalmaz meg: egy
 
 A kör az egyik irányban így zárul: a nyitottságod beválik, még magabiztosabb leszel, és előfordul, hogy a másik tempóját kevésbé veszed észre. A másik irányban: a zárkózottság védelmet ad, de kevesebb a próba és a visszajelzés, így a kép állandósul.
 
+~~~ábra cycle
+cím: A zárkózottság köre
+leírás: A kör egyik iránya: a zárkózottság védelmet ad, de kevesebb a próba és a visszajelzés, így a kép állandósul. Lehetséges lefutás, nem szabály.
+lépés: Zárkózottság | védelmet ad
+lépés: Kevesebb próba | kevés új tapasztalat
+lépés: Kevesebb visszajelzés | nincs, ami módosítaná a képet
+lépés: Állandósuló kép | az önkép ugyanaz marad
+~~~
+
 Ha a pártok eltérően nyitottak, a különbség önmagában nem baj. A kapcsolatot az segíti, ha beszéltek róla, és mindkét fél tudja, hogy nemet mondani és igent mondani is szabad.
 
 ## Életterületek

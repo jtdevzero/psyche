@@ -33,6 +33,18 @@ Die Skala misst nicht, ob du dem anderen gegenüber wirklich offen oder verschlo
 
 Der Kreislauf läuft oft so. Ein Signal (ein gefühlvoller Satz des anderen, ein Plan für die gemeinsame Zukunft, Weinen) → Gedanke („Das ist zu viel“, „Ich regle das allein“) → Gefühl (Unbehagen, Gereiztheit, Sehnsucht nach Weite) → Körpersignal (verspannte Schultern, enge Brust, der Drang, sich zu bewegen oder wegzugehen) → Verhalten (Themenwechsel, Flucht in die Arbeit, Humor, stilles Verschwinden) → Folge (Erleichterung, dann die Enttäuschung oder der Rückzug des anderen, was den Abstand festigt).
 
+~~~ábra cycle
+cím: Der Kreislauf der Bindungsvermeidung
+leírás: Ein möglicher Verlauf, keine Regel: vom Signal über Gedanke, Gefühl und Körpersignal zum Verhalten, dann die Folge, die die Distanz dauerhaft macht.
+ikon: kor
+lépés: Signal | der gefühlvolle Satz des anderen, ein Plan für die gemeinsame Zukunft
+lépés: Gedanke | „Das ist zu viel“, „Ich regle das allein“
+lépés: Gefühl | Unbehagen, Gereiztheit, Sehnsucht nach Weite
+lépés: Körpersignal | angespannte Schultern, enge Brust
+lépés: Verhalten | Themenwechsel, Flucht in die Arbeit, stilles Verschwinden
+lépés: Folge | Erleichterung, dann die Enttäuschung des anderen
+~~~
+
 [példa] Márton lebt seit zwei Jahren mit seiner Freundin zusammen. Wenn sie in Tränen ausbricht, bringt Márton ihr mit schlechtem Gewissen, aber sofort ein Glas Wasser und fragt, ob sie etwas braucht. Nach zwei Sätzen spricht er schon vom Abendessen. Sie hört nicht, dass er sich um sie kümmert, sondern dass er flieht.
 
 [kutatás] Zwei intensive Längsschnittstudien (die eine mit 203 Personen über dreißig Tage, die andere mit 388 Personen über ein Jahr) kamen zu dem Ergebnis, dass die Schwankung der Erwachsenenbindung um einen dauerhaften Hintergrundwert herum stattfindet; das nannten sie das Prototypmodell. Persönlichkeitsmerkmale waren ähnlich stabil, erklärten aber die Beständigkeit der Bindung nicht (Fraley et al., 2011).

@@ -34,6 +34,16 @@ A három állítás a kapcsolatok fontosságát és az építés szándékát k�
 
 [modell] A szeretet erőssége kölcsönösségen alapul: kinyílsz valaki felé, a másik válaszol, ebből bizalom lesz, és a bizalom a következő nyitást könnyebbé teszi. A kör bárhol elakadhat: ha a válasz elmarad, ha korábbi sérülések miatt nehéz elhinni, hogy szeretnek, vagy ha a közelség inkább fenyegetésnek tűnik.
 
+~~~ábra cycle
+cím: A kölcsönösség köre
+leírás: Modell: kinyílsz valaki felé, a másik válaszol, ebből bizalom lesz, és a bizalom a következő nyitást könnyebbé teszi. A kör bárhol elakadhat.
+ikon: kor
+lépés: Kinyílás | megosztasz valamit
+lépés: Válasz | a másik reagál
+lépés: Bizalom | biztonságosabbnak érzed
+lépés: Könnyebb nyitás | a következő megosztás
+~~~
+
 [kutatás] Fredrickson (2004) bővítő-építő elmélete a szeretetet olyan pozitív érzelemként írja le, amely biztonságos, közeli kapcsolatokban az öröm, az érdeklődés és az elégedettség körforgását indítja el. A szerző szerint ezek a kiszélesedett élmények tartós erőforrásokat építenek.
 
 [kutatás] Holt-Lunstad és mtsai (2015) áttekintése: a társas elszigeteltséghez és a magányhoz egyaránt nagyobb korai halálozási esély társult (átlagosan 29, illetve 26 százalékkal). Cacioppo és mtsai (2010) öt évet követő vizsgálatában (229 fő) a magány a későbbi depressziós tüneteket jelezte előre.

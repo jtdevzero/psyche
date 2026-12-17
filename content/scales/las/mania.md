@@ -34,6 +34,15 @@ Arra nem ad választ, hogy egészséges-e a szerelmed, és arra sem, hogy kontro
 
 [modell] Egy lehetséges kör: bizonytalanság, szorongás, megerősítés keresése (üzenet, hívás, ellenőrzés), átmeneti megkönnyebbülés, majd a következő bizonytalanság. A megnyugvás rövid ideig tarthat, mert a szorongás okát nem oldja meg. Minél többször működik a megerősítés, annál gyakrabban lehet szükség a következőre.
 
+~~~ábra cycle
+cím: A megerősítés-kör
+leírás: Elméleti modell, nem mért érték: a bizonytalanságot szorongás követi, a megerősítés rövid megkönnyebbülést ad, majd újra bizonytalanság jön.
+lépés: Bizonytalanság | késő válasz, megváltozott hangnem
+lépés: Szorongás | rátapadó figyelem a jelekre
+lépés: Megerősítés keresése | üzenet, hívás, ellenőrzés
+lépés: Megkönnyebbülés | rövid ideig tart
+~~~
+
 [kutatás] Hammock és Richardson (2011) a kapcsolat egyes szakaszait külön nézte. A Mania és az Agape a kapcsolat mindennapi fenntartásánál jelent meg a leginkább, elköteleződéssel és hűséggel együtt. A szakítás idején ugyanez a két stílus, plusz az Eros, negatív érzelmekkel járt együtt.
 
 [magyarázat] Keresztmetszeti adat: nem mondja, hogy a Mania okozza a későbbi szenvedést.

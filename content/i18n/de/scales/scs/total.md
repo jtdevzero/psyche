@@ -157,6 +157,18 @@ Ein Schritt des Mittelwerts entspricht einer Verschiebung der Antwort auf ein ei
 
 Die drei Achsen sind eine Illustration, keine eigene Messung: Aus je zwei Items lässt sich kein zuverlässiger Subskalenwert berechnen.
 
+~~~ábra wheel
+cím: Die drei Achsen des Selbstmitgefühls mit sechs Polen
+leírás: Eine Illustration, keine eigene Messung: Aus je zwei Items lässt sich kein verlässlicher Subskalenwert berechnen. Auf jeder Achse gibt es einen wärmeren und einen kälteren Pol.
+szelet: Selbstfreundlichkeit | trennt die Tat von der Person
+szelet: Selbstverurteilung | die Stimme fällt Urteile
+szelet: Gemeinsames Menschsein | Schmerz gehört zum menschlichen Leben
+szelet: Isolation | Schmerz ist privat und beschämend
+szelet: Achtsamkeit | du beobachtest das schwere Gefühl
+szelet: Überidentifikation | das schwere Gefühl verschlingt dich
+kiemelés: 2
+~~~
+
 **Selbstfreundlichkeit und Selbstverurteilung.** Wenn du einen Fehler machst, erklärt oder bewertet deine Stimme. Die freundliche Variante spricht dich nicht frei, sondern trennt die Tat von der Person.
 
 **Gemeinsame Menschlichkeit und Isolation.** Der Schmerz erscheint als Privatsache oder als Teil des menschlichen Lebens. Isolation bedeutet nicht notwendigerweise Beziehungslosigkeit, oft eher, dass es peinlich ist, darüber zu sprechen.

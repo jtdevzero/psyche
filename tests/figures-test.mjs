@@ -38,7 +38,7 @@ bad('flow',[...base,'lépés: a','lépés: b','furcsa: x'],/ismeretlen ábrakulc
 // saját ikonok: érvényes SVG-részletek, emoji nincs
 for(const [k,v] of Object.entries(FIG_ICONS)){assert.ok(/^<(path|circle|rect)/.test(v),k);assert.ok(!/[\u{1F300}-\u{1FAFF}\u2600-\u27BF]/u.test(v),k+': emoji')}
 // a bands szélessége a határokból jön
-const b=figureHtml(mk('bands',cases.bands));assert.match(b,/flex:18\.75 1 0/);assert.match(b,/9–28/)
+const b=figureHtml(mk('bands',cases.bands.map(l=>l==='sáv: 28 | Közepes'?'sáv: 28 | Közepes | 10–27':l)));assert.match(b,/flex:18\.75 1 0/);assert.match(b,/10–27/);assert.ok(!/<span>0–9/.test(b),'a határból nem írunk ki tartományt')
 // tartalom: az ábra helye
 const root=new URL('../content/scales/',import.meta.url).pathname
 let figs=0

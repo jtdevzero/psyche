@@ -101,6 +101,16 @@ Der aufrechterhaltende Kreislauf: ein schweres Gefühl, Analyse, teilweises Vers
 
 Auch hier gibt es keinen Grenzwert: Es wurde kein veröffentlichter Grenzwert übernommen. Was folgt, ist nur ein Anhaltspunkt, keine Bewertung.
 
+~~~ábra bands
+cím: Grobe Bänder des Reflexionswerts
+leírás: Eine hauseigene, orientierende Einteilung, kein veröffentlichter Grenzwert: auf der Summe von 5 bis 20 ist ein Wert bis etwa 9 niedriger, bis 14 mittel, darüber höher.
+min: 5
+max: 20
+sáv: 9 | Niedriger | bis 9
+sáv: 14 | Mittel | bis 14
+sáv: 20 | Höher | über 14
+~~~
+
 **Kleinerer Wert (etwa 5–9).** Du wendest dich bei schlechter Laune selten bewusst nach innen. Das kann ein Bewältigungsstil sein (du handelst eher oder lenkst dich ab), es kann aber auch sein, dass deine Gefühle weniger in den Mittelpunkt deiner Aufmerksamkeit rücken.
 
 **Mittlerer Wert (etwa 10–14).** Du nimmst dir manchmal Zeit zum Durchdenken. Es lohnt sich zu schauen, was danach folgt: ein Schritt, Erleichterung oder eine weitere Runde.

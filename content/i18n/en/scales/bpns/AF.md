@@ -111,6 +111,16 @@ Escape can also turn into a loop: if resistance or procrastination keeps repeati
 
 The average comes from the four answers, and the cut-offs are likewise local, with no medical value behind them.
 
+~~~ábra bands
+cím: The three local bands of the sense of being forced
+leírás: Local banding, not a published cut-off. On the 1–5 average of the four items, the range is low below 2.5, medium between 2.5 and 3.49, and high from 3.5.
+min: 1
+max: 5
+sáv: 2.5 | low | below 2.5
+sáv: 3.5 | medium | 2.5–3.49
+sáv: 5 | high | 3.5 and up
+~~~
+
 **Low (below 2.5).** You rarely feel that you live out of compulsion. Your schedule may be free, but it may also be that few expectations weigh on you.
 
 **Medium (2.5–3.4).** In some places it presses, in others it does not. It is worth going through where it is which.

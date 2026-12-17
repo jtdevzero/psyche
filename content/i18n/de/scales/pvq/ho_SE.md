@@ -70,6 +70,14 @@ Darin steckt Wahrheit; die Verzerrung beginnt dort, wo dein Wert ganz an deine E
 
 Eine Form des aufrechterhaltenden Kreislaufs: Erfolg gibt kurze Beruhigung, dann steigt der Maßstab, sodass die Zufriedenheit ausbleibt. Eine andere: Weil Wertschätzung fehlt, leistest du noch mehr, erschöpfst dich dadurch, und deine Beziehungen rücken in den Hintergrund.
 
+~~~ábra flow
+cím: Wenn Erfolg nicht genügt
+leírás: Eine Form des aufrechterhaltenden Kreislaufs aus dem Text: Der Erfolg beruhigt kurz, dann steigt die Messlatte, und die Zufriedenheit bleibt aus.
+lépés: Erfolg | beruhigt kurz
+lépés: Steigende Messlatte | das nächste Ziel liegt höher
+lépés: Ausbleibende Zufriedenheit | die Beruhigung hält nicht an
+~~~
+
 Zum aufrechterhaltenden Kreislauf gehört, dass schon der bloße Anblick begehrter Gegenstände genügen kann, um die Stimmung zu verschlechtern und das soziale Engagement zu verringern, wie das erste Experiment von Bauer et al. (2012) zeigte. Dabei geht es um das Auslösen einer materialistischen Haltung, nicht um den Wert im Allgemeinen.
 
 ## Lebensbereiche

@@ -6,7 +6,8 @@ import {measure} from '../tools/perf-measure.mjs'
 const KB=1024
 // 10.19: startRequests 62 → 64: az eredmény-extrák, profilkártya, idősor, emlékeztetők és auditoldal külön modul (+1 mért kérés, 1 tartalék). Következő lépés: az auditoldal lusta betöltése.
 // 10.51: startRequests 64 → 65: a korai olvashatósági szkript (read-boot.js, 0,9 KB) külső fájl, mert a CSP-ben nincs inline szkript (tests/escape-fuzz-test.mjs); villanás nélküli alkalmazáshoz a megjelenítés előtt kell futnia, lusta betöltés nem jó.
-const BUDGET={startRawKB:1450,startGzipKB:520,startRequests:65,chapterExtraKB:800,startMs:6000,chapterMs:8000}
+// 10.73: startRequests 65 → 66: az ábramotor (figures.mjs, ~8 KB) külön modul, a fejezetnézet szinkron rajzolja; a bájtkeretek változatlanok.
+const BUDGET={startRawKB:1450,startGzipKB:520,startRequests:66,chapterExtraKB:800,startMs:6000,chapterMs:8000}
 const srv=await startServer(),browser=await launch()
 try{
  const start=await measure(srv.url,'#today',browser,{wait:'.welcome'})

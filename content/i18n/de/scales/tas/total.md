@@ -98,6 +98,16 @@ Die Schwierigkeit zeigt sich vor allem in Situationen, in denen plötzlich oder 
 
 Die Seite kennzeichnet drei Bereiche: bis 51, 52–60 und über 61. Das sind keine veröffentlichten Grenzwerte, sie helfen nur bei der Orientierung.
 
+~~~ábra bands
+cím: Die drei Bereiche der TAS-20-Gesamtsumme
+leírás: Die Bereiche bis 51, 52–60 und ab 61 sind die Lesebänder der Seite. Die Grenze 61 ist ein in der Literatur verwendeter Wert (Franz u. a. 2008), die übrigen sind lokale Einteilungen; die ungarische Übersetzung ist nicht validiert, und die Bänder sind keine Diagnosen.
+min: 20
+max: 100
+sáv: 51 | Niedrigerer Bereich | 20–51
+sáv: 60 | Mittlerer Bereich | 52–60
+sáv: 100 | Höherer Bereich | 61–100
+~~~
+
 **Der erste Bereich.** Du weißt meist, was in dir vorgeht, und kannst es auch aussprechen. Das ist keine Garantie dafür, dass du dich immer genau siehst.
 
 **Eine mittlere Summe.** In bestimmten Situationen, zum Beispiel bei Wut oder Müdigkeit, verschwimmt das Bild.

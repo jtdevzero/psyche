@@ -36,6 +36,15 @@ A kérdőív arról kérdez, mit tartasz hitelesnek, amikor neked kérnek bocsá
 
 [magyarázat] Egy lehetséges menet: valaki megbánt, a testedben feszültség, harag vagy szomorúság jelenik meg, és vársz egy jelet, hogy a másik is ezt látja. Ha a jel megjön, megkönnyebbülhetsz; ha elmarad, az érzés a bizalmatlanság felé fordulhat. Viselkedésben ez lehet az, hogy tovább kérdezel, bizonyítékot kérsz a megbánásra, vagy mereven visszahúzódsz. Így az is előfordulhat, hogy a bocsánatkérés látszólag megvolt, de te nem érzed lezártnak.
 
+~~~ábra flow
+cím: Mi történik, ha vársz a jelre
+leírás: Egy lehetséges menet, nem szabály: ha a másik megérzett megbánása megjön, megkönnyebbülés követi, ha elmarad, bizalmatlanság.
+lépés: Sérelem | valaki megbánt
+lépés: Érzés | feszültség, harag vagy szomorúság
+lépés: Várt jel | a másik is látja és érzi-e
+lépés: Kimenet | megjön: megkönnyebbülés; elmarad: bizalmatlanság
+~~~
+
 [kutatás] Az érzelem szerepéről Russell és munkatársai 2025-ös metaanalízise 22 vizsgálatot összesítve azt találta, hogy az érzelem kifejezése a bocsánatkérésben általában elősegíti a megbocsátást, ugyanakkor kevés, szűk körű érzelmet vizsgáltak, és kevés kutatás hasonlította össze a különböző nézőpontokat. Beyens és munkatársai kísérletében a bocsánatkérő jegyzetet kapott ellenfél ellen kisebb volt a visszavágó agresszió, a nők (a férfiak nem) kedvezőbb implicit attitűdöt mutattak iránta.
 
 [magyarázat] Ezek nem a „sajnálat nyelvű” embereket vizsgálták, hanem a bocsánatkérés általános hatását. Az érzelem szerepe tehát valós lehet, de nem mindenkinél ugyanakkora.

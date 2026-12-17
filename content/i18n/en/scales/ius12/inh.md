@@ -65,6 +65,15 @@ Triggers: big decisions, new relationships, introducing yourself, change at work
 
 Maintaining cycle: doubt, freezing, relief, then tension from self-reproach or a missed opportunity.
 
+~~~ábra cycle
+cím: The cycle of freezing
+leírás: One possible maintaining cycle: doubt turns into freezing, and after a brief relief the tension of self-blame or a missed opportunity returns.
+lépés: Doubt | you cannot foresee the outcome
+lépés: Freezing | the decision or the step is left undone
+lépés: Relief | it lasts only briefly
+lépés: Tension | self-blame, a missed opportunity
+~~~
+
 ## Areas of life
 
 **Work.** Taking initiative and applying do not happen, and the career drifts toward "later".

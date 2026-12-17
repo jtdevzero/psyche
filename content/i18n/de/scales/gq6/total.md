@@ -29,6 +29,15 @@ Die Skala misst keine konkrete Dankbarkeit, sondern eine längerfristige Bereits
 
 [modell] Ein möglicher Kreislauf funktioniert so: Wenn du bemerkst, dass jemand geholfen hat, fühlst du dich besser und bist eher bereit, etwas zurückzugeben. Das Erwidern stärkt die Beziehung, und die Beziehung bringt noch mehr Gutes, das du wahrnehmen kannst. Der umgekehrte Kreislauf funktioniert ähnlich: Das Betonen des Mangels entfernt dich vom anderen, was weniger Gutes bringt, und das Gefühl „ich habe nichts, wofür ich danken müsste“ verstärkt sich.
 
+~~~ábra cycle
+cím: Der Kreislauf der Dankbarkeit
+leírás: Ein möglicher Kreislauf, keine Regel. Der umgekehrte Kreislauf funktioniert ähnlich: Wer das Fehlende betont, rückt vom anderen ab, und das Gefühl „ich habe nichts, wofür ich danken könnte“ wächst.
+lépés: Du bemerkst | jemand hat geholfen
+lépés: Du fühlst dich besser | es tut gut
+lépés: Du erwiderst | du bist eher dazu bereit
+lépés: Bindung wächst | sie bringt mehr Gutes, das du bemerkst
+~~~
+
 [kutatás] In drei Experimenten von Emmons und McCullough wurden die Teilnehmenden zufällig einer „Dankbarkeitsliste“, einer „Ärgerliste“ oder einer neutralen Gruppe zugeteilt; in den Dankbarkeitsgruppen verbesserte sich das Wohlbefinden in mehreren Bereichen, und die Wirkung auf positive Emotionen war am stabilsten. Nach dem Überblick von Wood und Kollegen hängt Dankbarkeit eng mit dem Wohlbefinden zusammen, wie auch immer sie definiert wird, und einfache Übungen zur Steigerung der Dankbarkeit gelten als vielversprechend, aber noch begrenzt erprobt. Nach der Metaanalyse von Davis und Kollegen zeigten Dankbarkeitsübungen im Vergleich zu einer Kontrolle ohne Behandlung eine kleine Wirkung auf das Wohlbefinden (d = 0,31), im Vergleich zu einer aktiven Vergleichsbedingung war die Wirkung klein (d = 0,17), und im Vergleich zu einer anderen psychologischen Intervention gab es keinen Unterschied.
 
 [magyarázat] Das deutet darauf hin, dass eine Dankbarkeitsübung nützlich sein kann, aber kein Wundermittel ist: Meist bringt sie so viel wie eine andere gut gewählte seelische Übung. Dankbarkeit wirkt, wenn sie aufrichtig ist und nicht erzwungen.

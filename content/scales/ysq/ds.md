@@ -32,6 +32,16 @@ A szégyen sémája belső figyelőrendszerként működik. Folyamatosan azt mé
 
 [példa] Új munkahelyen a vezető rád néz, és csak ennyit mond: „Ezt még átnézzük.” A fejedben már a bizonyíték áll: nem vagy elég jó. Hirtelen forróság, torokszorítás, a tekinteted lesüllyed. A délután hátralévő részében óvatosabban beszélsz, kevesebbet kérdezel. A kolléga ebből azt látja, hogy visszahúzódó vagy, a vezető azt, hogy talán nem érdekel a feladat. A kör bezárult.
 
+~~~ábra cycle
+cím: A szégyen köre
+leírás: A fejezet példájából: a kör két ponton törhető meg, a belső mondatnál és a viselkedésnél. Egy lehetséges lefutás, nem szabály.
+lépés: Kiváltó | a vezető: „Ezt még átnézzük.”
+lépés: Belső mondat | „nem vagyok elég jó”
+lépés: Test | forróság, torokszorítás, lesütött tekintet
+lépés: Viselkedés | óvatosabb beszéd, kevesebb kérdés
+lépés: Nincs új adat | a belső ítélet nem kap választ
+~~~
+
 [kutatás] A szégyenkutatás egyik nagy áttekintése 108 vizsgálatot és 22 411 résztvevőt összegzett. A bűntudathoz képest (r = 0,28) a szégyen erősebben kötődött a depressziós tünetekhez (r = 0,43); a külső szégyen, amikor magadat mások szemén át látod rossznak, erősebb összefüggést mutatott (r = 0,56), mint a belső (r = 0,42). Az adatok korrelációsak, a szerzők óvatosan fogalmaznak az okságról.
 
 [magyarázat] Ez azt sugallhatja, hogy a külső szemlélet fontos szerepet kaphat a szégyenben, de a korrelációból ok nem olvasható ki. Ha így van, érthető, miért nehéz kimondani azt, amiről szégyellünk beszélni: a megosztás kockázatnak tűnik, a titok pedig a szégyent éppen fenntartja.

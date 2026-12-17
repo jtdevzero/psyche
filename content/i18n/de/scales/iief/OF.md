@@ -97,6 +97,16 @@ Eine Stärke kann die Aufmerksamkeit für die Signale des anderen und die Bereit
 
 **0–3.** Seltener oder ausbleibender Orgasmus und Samenerguss. Wenn es keine sexuelle Gelegenheit gab, ist die niedrige Zahl kein Zeichen einer Schwierigkeit. Wenn es eine gab und es dich stört, ist ein ärztliches oder therapeutisches Gespräch angezeigt. Die Bereichsgrenzen sind lokale Vereinbarungen, die ungarische Fassung ist nicht validiert.
 
+~~~ábra bands
+cím: Die drei Bänder der Orgasmusfunktion
+leírás: Eine lokale Vereinbarung, kein veröffentlichter Grenzwert: 0–3 Punkte selten oder ausbleibend, 4–7 wechselnd, 8–10 häufig Ejakulation und Orgasmus. Gab es keine Gelegenheit, zeigt eine niedrige Zahl keine Schwierigkeit an.
+min: 0
+max: 10
+sáv: 4 | Selten oder ausbleibend | 0–3
+sáv: 8 | Wechselnd | 4–7
+sáv: 10 | Häufig | 8–10
+~~~
+
 ## Fallbeispiele
 
 Dávid, Ervin, Pál und Ákos sind erfundene Personen, keine echten Männer.

@@ -36,6 +36,16 @@ Hogy hol van az alacsony, a közepes és a magas közti vonal, azt mi húztuk me
 
 A kör az első látásra egyszerű. Valami megtörténik, feljön egy érzés, és a következő pillanatban dönt valami: ez az érzés rendben van, vagy nem. Ha az ítélet az, hogy nincs rendben, megjelenik a szégyen („mi bajom van?”), a bűntudat („nem szabadna ezt éreznem”) vagy a zavar („csak ne vegye észre senki”). Mivel ez maga is kellemetlen, az érzelmi nyomás tovább nő. Nem a bántódás duplázódik meg, hanem az, ami róla szól.
 
+~~~ábra cycle
+cím: Az érzés elítélésének köre
+leírás: A fejezet leírása szerint az érzés elítélése újabb kellemetlen érzést szül, és az érzelmi nyomás tovább nő. Szemléltető modell, nem mért érték.
+lépés: Esemény | valami történik
+lépés: Érzés | feljön egy érzés
+lépés: Ítélet | „ez nincs rendben”
+lépés: Szégyen, bűntudat, zavar | az ítéletről szóló érzés
+lépés: Nő a nyomás | nem a bántódás duplázódik, hanem ami róla szól
+~~~
+
 Három tipikus kimenet látszik. Az egyik a visszafogás: lenyeled, nem mondod ki, kifelé nyugodt maradsz. A második az elterelés: a feszültséget dolgozással, görgetéssel vagy evéssel nyomod el. A harmadik a felnagyítás: az érzésből jellemhiba lesz („túl érzékeny vagyok”, „gyenge vagyok”). Egyik sem hiba önmagában, de mindháromnak ára van, és ha ez a mintázat rögzül, az érzés magát az ítéletet is fenntartja.
 
 [kutatás] Campbell-Sills és munkatársai 2006-ban hatvan szorongásos vagy hangulatzavaros résztvevőt és harminc kontrollszemélyt vizsgáltak egy érzelemkeltő filmrészlet után. A filmre mindkét csoportban hasonlóan nőtt a negatív érzelem, de a klinikai csoport tagjai kevésbé fogadhatónak ítélték az érzéseiket, és jobban elnyomták azokat. Az erős elnyomás mindenkinél több negatív érzelemmel járt a film alatt és utána is, a klinikai csoportban pedig az érzések elfogadhatatlannak ítélése magyarázta az elnyomás és az érzés erőssége közti kapcsolat egy részét.

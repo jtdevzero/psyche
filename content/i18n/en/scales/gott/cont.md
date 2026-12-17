@@ -57,6 +57,15 @@ These sentences bring quick relief, yet at the same time they take apart the res
 
 Contempt can be triggered by a long-standing, unresolved grievance, hierarchy in the relationship (financial or in roles), tiredness and public humiliation. A maintaining loop: looking down wounds the other person, who withdraws or hits back, which looks like further proof that they are "really smaller." The other loop is the secret inner commentary: the person doesn't say it, but in their mind keeps evaluating the other.
 
+~~~ábra cycle
+cím: The loop of contempt
+leírás: One possible course, a theoretical model, not a rule; both partners feed it, but the loop can be broken at any point.
+lépés: Contempt | the other person's worth is attacked
+lépés: The other is hurt | they withdraw or hit back
+lépés: "Really smaller" | the reaction looks like fresh proof
+lépés: More contempt | the loop strengthens
+~~~
+
 ## If you are the one receiving contempt
 
 [modell] The scale asks only about your own behaviour, but the experience of the person receiving contempt belongs here too. Someone who often receives eye-rolling, mockery or condescension may develop recurring feelings: shame, anger, insecurity, or a wish to say as little as possible.

@@ -25,6 +25,14 @@ It does not show what your partner experiences of the same things, how much your
 
 [példa] There are three possible answers to the white-thrush sentence. Turning toward: “Really? Where did you see it?” Turning away: “Uh-huh,” while you keep scrolling. Turning against: “Are you seriously bothering me with this?” A bid can be more than a sentence: a sigh, a shared picture or a glance counts too. Turning toward is not a long conversation: eye contact and a “tell me” are enough.
 
+~~~ábra wheel
+cím: Three responses to a bid
+leírás: In Gottman's model, an everyday bid can be turned toward, turned away from or turned against. The chapter's example: the sentence about the white thrush.
+szelet: Turning toward | "Really? Where did you see it?"
+szelet: Turning away | "Uh-huh", and you keep scrolling
+szelet: Turning against | "Are you seriously bothering me with this?"
+~~~
+
 [kutatás] Driver and Gottman observed 49 newlywed couples during ten minutes of dinner time and then during a fifteen-minute conflict conversation. The conflict was coded with the Specific Affect Coding System, and a new observational system was developed for dinner time. They found that where there was more playfulness and enthusiasm in everyday minutes, there was also more humor and affection during the argument; the path model was stronger when the direction pointed from everyday life toward the argument. This is observational work, and the authors themselves do not consider the causal direction proven.
 
 [magyarázat] That is, the kindness you can use in an argument is not born in the moment of the argument but is built in the everyday life before it. The finding is a correlation, not a recipe, and it applies to newlyweds.

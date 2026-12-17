@@ -25,6 +25,18 @@ Der Wert 0 bedeutet bei jeder Aussage etwas anderes. Bei der ersten (Versuche) h
 
 Die Plattform ordnet die Summe fünf Bändern zu und zieht die Grenzen bei 20, 40, 60 und 80 Prozent des möglichen Maximums (15), also 0–2, 3–5, 6–8, 9–11 und 12–15 Punkte (sehr niedrig, niedrig, mittel, gut, hoch). Das ist eine lokale Konvention, kein veröffentlichter Grenzwert. Eine Validierung der ungarischen Fassung habe ich nicht gefunden, und eine Identität mit dem offiziellen Instrument behaupte ich nicht. Für ein breiteres Verständnis sexueller Gesundheit kann der Begriffsrahmen der WHO Orientierung bieten.
 
+~~~ábra bands
+cím: Die fünf Bänder der Befriedigung beim Geschlechtsverkehr
+leírás: Eine lokale Vereinbarung, kein veröffentlichter Grenzwert: Die Grenzen liegen bei 20, 40, 60 und 80 Prozent der möglichen 15 Punkte. Der Wert bewertet nicht; gab es keinen Geschlechtsverkehr, zeigt er nur fehlende Gelegenheiten.
+min: 0
+max: 15
+sáv: 3 | Sehr niedrig | 0–3
+sáv: 6 | Niedrig | 4–6
+sáv: 9 | Mittel | 7–9
+sáv: 12 | Gut | 10–12
+sáv: 15 | Hoch | 13–15
+~~~
+
 ## Wie es funktioniert {d}
 
 [modell] Zufriedenheit ist nicht bloß das Ergebnis der körperlichen Funktion. Sie wird davon beeinflusst, was du erwartet hast, womit du es vergleichst, wie anwesend du warst, wie sicher du dich gefühlt hast und ob auch der andere Nähe empfunden hat. Eine technisch problemlose Gelegenheit kann leer sein, eine unsichere dagegen warm und befriedigend.

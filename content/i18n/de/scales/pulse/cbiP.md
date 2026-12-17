@@ -57,6 +57,15 @@ Das „wenn es fertig ist“ ist besonders tückisch, denn die Liste endet nie, 
 
 Die Erschöpfung springt an, wenn die Belastung plötzlich steigt (neue Aufgabe, weniger Personal, Umzug, Krankheit in der Familie) oder wenn die Erholung wegfällt (Reise, Besuch, schlechter Schlaf). Der aufrechterhaltende Kreislauf ist einfach: Müde entscheidest du schlechter und kommst langsamer voran, also arbeitest du länger und wirst noch müder.
 
+~~~ábra cycle
+cím: Der aufrechterhaltende Kreislauf der Erschöpfung
+leírás: Ein möglicher Kreislauf, keine Regel: Müdigkeit bremst, deshalb arbeitest du länger und wirst noch müder.
+lépés: Müdigkeit | du entscheidest schlechter
+lépés: Langsamerer Fortschritt | dieselbe Aufgabe dauert länger
+lépés: Längeres Arbeiten | du arbeitest weiter
+lépés: Noch mehr Müdigkeit | der Kreislauf beginnt von vorn
+~~~
+
 [modell] Erschöpfung und gedrückte Stimmung teilen Symptome (Schlaf, Energie, Konzentration), deshalb entscheidet eine hohe Zahl nicht, um welches von beiden es sich handelt.
 
 [kutatás] Koutsimani und Kolleginnen und Kollegen untersuchten den Zusammenhang von Burnout mit Depression und Angst, Bianchi und Kolleginnen und Kollegen überblickten die Überschneidung von Burnout und Depression; die beiden Zustände sind nicht identisch, ähneln sich aber in vielem.

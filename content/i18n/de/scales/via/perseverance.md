@@ -25,6 +25,15 @@ Was die Skala nicht verrät: warum du durchhältst oder wann es besser wäre los
 
 [modell] Im Kreislauf der Ausdauer gibt es einen anfänglichen Schwung, eine langweilige oder schwere Mittelphase und dann eine Entscheidung: weiter, verändert weiter oder abschließen. In der Mittelphase achtet der ausdauernde Mensch auf den tatsächlichen Fortschritt, nicht auf das Gefühl. Wenn das Ziel persönlich wichtig ist, ist Müdigkeit leichter zu ertragen.
 
+~~~ábra flow
+cím: Die drei Phasen der Ausdauer
+leírás: Theoretisches Modell, kein Messwert: anfänglicher Schwung, eine schwierige Mitte, dann eine Entscheidung.
+ikon: kompasz
+lépés: Anfänglicher Schwung | das Ziel ist noch frisch
+lépés: Schwierige Mitte | du achtest auf den tatsächlichen Fortschritt, nicht auf das Gefühl
+lépés: Entscheidung | weitermachen, verändert weitermachen oder abschließen
+~~~
+
 [kutatás] Duckworth und Kollegen (2007) beschrieben Grit als Ausdauer und Leidenschaft für langfristige Ziele, und in mehreren Stichproben erklärte er im Durchschnitt 4 % der Varianz der Erfolgsmaße. Nach der Metaanalyse von Credé und Kollegen (2017), die 88 unabhängige Stichproben (66 807 Personen) zusammenfasst, korreliert Grit nur mäßig mit der Leistung, sehr stark mit Gewissenhaftigkeit, und nützlich scheint vor allem die Ausdauer der Anstrengung zu sein.
 
 [kutatás] Nach Jachimowicz und Kollegen (2018) erfasst die Grit-Skala nur die Ausdauer, nicht die Leidenschaft; Ausdauer allein sagte die Leistung nicht voraus, zusammen mit erreichter Leidenschaft dagegen schon. In ihrer Metaanalyse von 127 Studien (n = 45 485) waren die Zusammenhänge dort größer, wo die Teilnehmenden in dem Bereich leidenschaftlicher waren, und auch zwei weitere Studien von ihnen fanden die Kombination von Ausdauer und Leidenschaft vorhersagekräftig.

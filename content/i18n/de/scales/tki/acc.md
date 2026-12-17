@@ -25,6 +25,19 @@ Sie kann nicht sagen, ob du zu Recht nachgegeben hast: Dazu müsste man die Situ
 
 Das Modell ordnet die Modi auf zwei Achsen: wie stark du deine eigene Sache vorantreibst und wie sehr du auf die des anderen achtest. Das Nachgeben ist die Ecke „wenig Eigenes, viel vom anderen“. Wer hierher tritt, dessen augenblickliches Ziel ist meist der Schutz der Beziehung, nicht das Gewinnen der Sache.
 
+~~~ábra matrix
+cím: Das Nachgeben im Thomas-Kilmann-Modell
+leírás: Theoretisches Modell, kein Messwert. Das hervorgehobene Viertel ist das Nachgeben: wenig eigenes, viel fremdes Anliegen. Der Kompromiss liegt zwischen beiden, in der Mitte.
+ikon: kompasz
+x: Aufmerksamkeit für das Anliegen des anderen
+y: Vertreten des eigenen Anliegens
+negyed: Konkurrieren | viel eigenes, wenig fremdes Anliegen
+negyed: Zusammenarbeiten | beides viel
+negyed: Vermeiden | beides wenig
+negyed: Nachgeben | wenig eigenes, viel fremdes Anliegen
+kiemelés: 4
+~~~
+
 Der Ablauf im Alltag: Spannung entsteht, deine Aufmerksamkeit springt zu Gesicht und Stimme des anderen, du schätzt ein, wie wütend oder enttäuscht er wäre, und das Nachgeben ist der nächstliegende Ausweg. Kurzfristig bringt das Beruhigung. Das zurückgestellte Bedürfnis verschwindet aber nicht, es kann sich als kleiner Groll ansammeln.
 
 [kutatás] In der slowenischen Studie in der Primärversorgung von Delak und Širok (2022) füllten 173 Pflegekräfte und 125 Ärztinnen und Ärzte den offiziellen TKI aus; am häufigsten erschienen Kompromiss und Vermeidung, danach das Nachgeben.
@@ -69,6 +82,17 @@ Hinter dem nachgebenden Modus steht oft das Bedürfnis nach Bindung und Akzeptan
 ## Auslösende Situationen und aufrechterhaltende Kreisläufe
 
 Er tritt vor allem dort ein, wo die emotionale Stimme des anderen steigt, wo es Hierarchie gibt, wo alte Rollen leben (Eltern–Kind, Chef–Untergebener) oder wo die Beziehung zerbrechlich scheint. Der Kreislauf ist dieser: Du gibst nach, die Spannung löst sich, dein Gehirn speichert diese Erleichterung als Belohnung, das eigene Bedürfnis tritt zurück, der Groll wächst, und in der nächsten Situation gibst du noch schneller nach. Manchmal durchbricht ein plötzlicher Ausbruch den Kreislauf, der für den anderen unerwartet und für dich peinlich ist.
+
+~~~ábra cycle
+cím: Der Kreislauf des Nachgebens
+leírás: Ein möglicher Verlauf, ein Modell, keine Messung; manchmal durchbricht ein plötzlicher Ausbruch den Kreis.
+ikon: kor
+lépés: Anspannung | die Stimme des anderen wird lauter
+lépés: Du gibst nach | die Anspannung löst sich
+lépés: Erleichterung | das kann das Nachgeben verstärken
+lépés: Groll | das eigene Bedürfnis tritt zurück
+lépés: Noch schnelleres Nachgeben | in der nächsten Situation
+~~~
 
 ## Lebensbereiche
 

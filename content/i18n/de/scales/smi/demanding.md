@@ -33,6 +33,16 @@ Nach dem Modell tritt der Modus des Fordernden Elternteils ein, wenn du die Situ
 
 Der Kreislauf sieht so aus. Der Auslöser kann eine Aufgabe sein, eine Bewertung, ein Vergleich, aber auch ein leerer Nachmittag. Dann kommt die Stimme: „Du bist noch nicht fertig“, „wie sieht das denn aus“, „die anderen sind längst viel weiter“. Das Gefühl ist Anspannung, Druck, Unruhe, vor dem Erfolg Zittern, danach Leere. Im Körper verspannen sich Schultern und Nacken, die Atmung wird flach, und Ruhe erscheint als seltsame, fast verbotene Erfahrung. Das Verhalten kann in drei Richtungen gehen. Du fügst dich: Du treibst dich an und gönnst dir dabei keinen Raum. Du vermeidest: Du schiebst auf, weil die Latte so hoch liegt, dass du gar nicht erst anfängst, oder du flüchtest in ablenkende Tätigkeiten. Du überkompensierst: Du kontrollierst jedes Detail, erwartest auch von anderen vollen Einsatz und nimmst Fehler kritisch auf. Die Folge ist bei allen dreien ähnlich: Leistung bringt keine Sicherheit, die Erschöpfung wächst, und die Stimme wird am Ende noch unzufriedener.
 
+~~~ábra cycle
+cím: Der Kreislauf der fordernden Stimme
+leírás: Eine mögliche Beschreibung, kein gemessener Prozess: Unter dem Druck der Stimme antwortest du mit Antreiben, Aufschieben oder Kontrolle, und die Stimme wird am Ende noch unzufriedener.
+lépés: Auslöser | Aufgabe, Bewertung, Vergleich
+lépés: Stimme | „du bist noch nicht fertig“
+lépés: Anspannung | Druck, flache Atmung
+lépés: Reaktion | Antreiben, Aufschieben oder Kontrolle
+lépés: Folge | Erschöpfung wächst, die Stimme ist unzufriedener
+~~~
+
 [kutatás] Die Metaanalyse von Limburg und Kollegen von 2017 untersuchte 284 Studien und 2047 Effektstärken zum Zusammenhang zwischen den zwei Hauptdimensionen des Perfektionismus (Streben und Besorgnis) und Psychopathologie. Nach den Autoren hängen beide Dimensionen mit Anzeichen verschiedener Störungen zusammen, sodass Perfektionismus ein transdiagnostischer Faktor sein könnte.
 
 [magyarázat] Der Modus des Fordernden Elternteils ist nicht dasselbe wie Perfektionismus, aber eine Überschneidung ist wahrscheinlich: Die Stimme kann die innere Erscheinungsform perfektionistischen Funktionierens sein. Das ist unsere Deutung; die Skala wurde nicht mit den in der Forschung verwendeten Perfektionismus-Fragebögen verglichen.

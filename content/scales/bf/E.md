@@ -140,6 +140,18 @@ Az extraverzió a társas és ingergazdag helyzetekben aktivizálódik: buli, cs
 
 A 12–60-as összpontszám öt sávja (12–22, 23–30, 31–42, 43–50, 51–60) belső megállapodás, norma nem áll mögöttük.
 
+~~~ábra bands
+cím: Az extraverzió összpontszáma
+leírás: A 12–60 pontos összeg öt sávja (12–22, 23–30, 31–42, 43–50, 51–60) belső megállapodás, norma nem áll mögötte.
+min: 12
+max: 60
+sáv: 22 | Nagyon alacsony | 12–22
+sáv: 30 | Alacsony | 23–30
+sáv: 42 | Közepes | 31–42
+sáv: 50 | Magas | 43–50
+sáv: 60 | Nagyon magas | 51–60
+~~~
+
 **Nagyon alacsony (12–22).** A skála legalsó része. A hosszabb társas helyzetek gyorsan fárasztanak, a csend és a legszűkebb kör tölt fel.
 
 **Alacsony (23–30).** Introvertált oldal. A hosszabb társas helyzetek fárasztanak, a csend és a kisebb kör tölt fel.

@@ -67,6 +67,16 @@ With lower scores these sentences are rarer, and their counterpart often appears
 
 In the positive direction the maintaining loop builds up like this: a choice that works out increases trust, this leads to a bolder choice, where the success is further evidence. The negative version: if a choice goes badly and the environment or you yourself scold you for it, you make the next decision more cautiously, and satisfaction becomes smaller.
 
+~~~ábra cycle
+cím: The positive cycle of autonomy
+leírás: A theoretical model: a choice that works out raises confidence, and that leads to a bolder choice. Not a measured value, and it may unfold differently for you.
+ikon: kompasz
+lépés: Choice | your own decision, which you take on
+lépés: It works out | the decision holds up
+lépés: Confidence grows | more trust in your own judgement
+lépés: Bolder choice | the next decision is bigger
+~~~
+
 ## Areas of life
 
 **Work.** Here autonomy means having a say in methods, scheduling and priorities. With high satisfaction, the work feels like your own, even if it is hard.

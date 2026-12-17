@@ -70,6 +70,14 @@ There is truth in these; the distortion starts where your worth is tied entirely
 
 One form of the maintaining cycle: success gives brief relief, then the bar rises, so contentment does not come. Another: because esteem is missing you achieve even more, you get exhausted by it, and your relationships are pushed into the background.
 
+~~~ábra flow
+cím: When success is not enough
+leírás: One form of the sustaining cycle from the text: success brings brief relief, then the bar rises, so satisfaction does not arrive.
+lépés: Success | brings brief relief
+lépés: Rising bar | the next goal is set higher
+lépés: Missing satisfaction | the relief does not last
+~~~
+
 Part of the maintaining cycle is that merely seeing desired objects can be enough to worsen mood and reduce social involvement, as the first experiment of Bauer et al. (2012) showed. This is about triggering a materialistic mindset, not about the value in general.
 
 ## Areas of life

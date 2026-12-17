@@ -108,6 +108,18 @@ A határok helyi konvenciók. Az alskála 4 és 28 közötti összeg. A felület
 
 A negyedik profil, a „Nem perfekcionista”, mindkét alskálán a határ alatt jelenik meg.
 
+~~~ábra matrix
+cím: A négy profil: mérce és diszkrepancia
+leírás: Helyi beosztás, nem publikált határérték: a felület a Magas mérce (20 pontnál) és a Diszkrepancia (16 pontnál) vágásából négy profilt képez. Az egyik profil a megterhelő perfekcionizmus: magas mérce és magas diszkrepancia együtt.
+x: Diszkrepancia
+y: Magas mérce
+negyed: Magas mérce, elégedettséggel | magas mérce (20 vagy több), diszkrepancia 16 alatt
+negyed: Megterhelő perfekcionizmus | magas mérce (20 vagy több), diszkrepancia 16 vagy több
+negyed: Nem perfekcionista | mindkettő a határ alatt
+negyed: Elégedetlenség magas mérce nélkül | mérce 20 alatt, diszkrepancia 16 vagy több
+kiemelés: 2
+~~~
+
 ## Esetek
 
 Anita, Mihály és Ilka képzeletbeli alakok, a példák kedvéért.

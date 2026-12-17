@@ -33,6 +33,15 @@ Daraus folgen zwei Vorsichtsregeln. Erstens lassen sich aus drei Aussagen keine 
 
 Ein typischer Ablauf besteht aus vier Stufen. Zuerst taucht die innere Welle auf: Anspannung, Hitze, Enge. Zweitens tut die Welle weh, und der Verstand sucht schnelle Erleichterung. Drittens tritt das nächstliegende Mittel hervor, das sofort hilft: ein harter Satz, eine Bestellung, ein Bissen, eine abgeschickte Nachricht, eine zugeschlagene Tür. Viertens ist die Erleichterung kurz, die Folge länger, und die Reue fügt für die nächste Runde ein neues unangenehmes Gefühl hinzu.
 
+~~~ábra cycle
+cím: Die vier Stufen eines Drangs
+leírás: Ein typischer Ablauf in vier Schritten: innere Welle, Suche nach Erleichterung, schnelles Mittel, dann kurze Erleichterung und Reue. Anschauliches Modell, keine Messdaten.
+lépés: Innere Welle | Anspannung, Hitze, Enge
+lépés: Suche nach Erleichterung | der Geist will rasche Linderung
+lépés: Schnelles Mittel | ein hartes Wort, eine Bestellung, Essen, eine Nachricht
+lépés: Reue | kurze Erleichterung, längere Folge
+~~~
+
 [kutatás] Tice und Kolleg:innen fanden in drei Experimenten, dass Menschen bei schlechter Stimmung die kurzfristige Stimmungsaufhellung anderen Selbstkontrollzielen vorziehen. Als die Teilnehmenden glaubten, ihre schlechte Stimmung sei „eingefroren“, das heißt, im gegebenen Moment könne nichts an ihr etwas ändern, verschwand die durch die schlechte Stimmung bedingte Neigung zu fettreichen Snacks, zu sofortiger Belohnung und zum Aufschieben. Nach Ansicht der Autor:innen geschieht in solchen Momenten, dass der Mensch die augenblickliche Besserung sucht.
 
 [magyarázat] Das ordnet die Frage neu. Statt „ich habe keinen Willen“ kann es treffender sein, dass der Verstand der Erleichterung dient und nicht dem späteren Ziel. Hinter dem Drang steht keine Schwäche, sondern ein dringendes Regulationsbedürfnis, das ein schlechtes Mittel wählt.

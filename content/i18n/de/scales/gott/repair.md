@@ -57,6 +57,15 @@ Der letzte Gedanke ist nicht unbegründet: Die Pause ist gut, wenn ihr auch dara
 
 Reparatur ist dort am schwersten, wo viele Themen durcheinandergeraten (Geld, Verwandte, Haushalt), wenn es spät ist oder beide müde sind oder wenn der vorherige Streit nicht abgeschlossen wurde. Ein aufrechterhaltender Kreislauf: Wenn du die Geste zurückweist, versucht dein Partner oder deine Partnerin es beim nächsten Mal weniger, und der Streit bleibt ungelöst. Der andere Kreislauf ist die Scheinreparatur: ein schnelles „Sorry“, damit es vorbei ist, das die Kränkung nicht berührt, und so kehrt das Thema zurück.
 
+~~~ábra cycle
+cím: Wenn die Reparatur ausbleibt
+leírás: Ein möglicher Kreislauf, keine Regel. Weist du die Geste zurück, versucht es dein Partner beim nächsten Mal weniger, und der Streit bleibt ungelöst.
+lépés: Reparaturversuch | ein Scherz, ein „Tut mir leid“, eine kurze Pause
+lépés: Zurückweisung | die Geste findet kein Gehör
+lépés: Weniger Versuche | der andere ist beim nächsten Mal zurückhaltender
+lépés: Ungelöster Streit | die Spannung bleibt
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Die Reparatur hat hier ihre sichtbarste Rolle, aber die Gewohnheiten bilden sich in den alltäglichen Kleinigkeiten.

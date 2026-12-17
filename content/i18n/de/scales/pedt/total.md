@@ -29,6 +29,16 @@ Der PEDT und die Ejakulationslatenzzeit (IELT, die Zeit von der Penetration bis 
 
 Dieser Kreislauf läuft bei vielen so ab. Ein früheres Mal endete schneller, als du wolltest. Vor dem neuen Mal bist du angespannter. Die Anspannung und das Beobachten verringern die Wahrnehmung weiter, der Samenerguss ist wieder schnell, und vor dem nächsten ist die Last noch größer. Am Ende des Ganzen steht der Gedanke „Mit mir stimmt etwas nicht“, der das nächste Mal noch schwerer macht.
 
+~~~ábra cycle
+cím: Der Kreislauf des Leistungsbewusstseins
+leírás: Ein möglicher Verlauf, keine Regel und keine Diagnose: Nach einem schnellen Mal verringern Anspannung und Beobachten das Spüren, was erneut zu einem schnellen Höhepunkt und noch größerer Last führt.
+lépés: Schnelles Mal | endete früher als gewünscht
+lépés: Anspannung | vor dem nächsten Mal
+lépés: Beobachten | das Spüren nimmt ab
+lépés: Schneller Höhepunkt | wieder
+lépés: Größere Last | „mit mir stimmt etwas nicht“
+~~~
+
 [kutatás] Nach dem internationalen Fachgremium (ISSM, 2014) zeigen die lebenslange und die später erworbene Form drei gemeinsame Merkmale: eine kurze Latenzzeit (bei der ersten Form etwa eine Minute, bei der zweiten etwa drei Minuten oder weniger), verminderte Kontrolle und negative persönliche Folgen, zum Beispiel Leidensdruck, Frustration oder Vermeidung sexueller Intimität. Bei der später erworbenen Form sind erektile Dysfunktion, Begleiterkrankungen und kardiovaskuläres Risiko häufiger.
 
 Rosen und Althof fanden bei der Durchsicht von elf Beobachtungsstudien, dass vorzeitiger Samenerguss bedeutende seelische und partnerschaftliche Folgen haben kann: Angst, niedergedrückte Stimmung, Belastung der Partnerin oder des Partners und das Ausbleiben neuer Beziehungen.

@@ -73,6 +73,16 @@ Die Vermittler-Züge verstärken sich, wenn angespannte Menschen um dich sind, w
 
 [modell] Der Kreislauf: Dein Einstimmen beruhigt das Gegenüber, deshalb erwartet man es von dir; du achtest noch mehr, übernimmst noch mehr, und für deine eigenen Bedürfnisse bleibt immer weniger. Die Beziehungen sind warm, aber immer teurer.
 
+~~~ábra cycle
+cím: Der Kreislauf der Einfühlung
+leírás: Theoretisches Modell, kein Messwert: ein möglicher Kreislauf, in dem die Aufmerksamkeit immer mehr kostet.
+ikon: kor
+lépés: Du stimmst dich ein | du beruhigst das Gegenüber
+lépés: Man erwartet es von dir | deine Aufmerksamkeit wird selbstverständlich
+lépés: Du übernimmst mehr | du achtest auf noch mehr
+lépés: Für dich selbst bleibt weniger | die Beziehungen sind warm, aber immer teurer
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Du kannst ein sensibler, aufmerksamer Partner oder eine solche Partnerin sein; die Herausforderung ist, das eigene Bedürfnis auszusprechen und einen Streit auszutragen.

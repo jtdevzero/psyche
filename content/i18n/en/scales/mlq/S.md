@@ -65,6 +65,14 @@ The last sentence is a typical trap: knowing postpones action, while the goal of
 
 A searching phase can be triggered by a grandparent's death, a child moving out, burnout at work, a "round" birthday, or a trip. A maintaining loop: the more you search, the more options you see, and the less you can choose. Another loop is avoidance: searching as a "continuous" state spares you the risk of deciding.
 
+~~~ábra cycle
+cím: The cycle that keeps the search going
+leírás: One possible cycle: the harder you search, the more possibilities you see, and the harder it is to choose.
+lépés: Searching | the harder you search
+lépés: More possibilities | you see more and more
+lépés: Harder to choose | the decision is postponed
+~~~
+
 ## Areas of life
 
 **Relationship.** Searching can be a shared venture, but if only one person sets out, the other may feel left behind.
@@ -102,6 +110,16 @@ A searching phase can be triggered by a grandparent's death, a child moving out,
 ## Low, medium and high score {d}
 
 The bands below are only local agreements (the "high" is the interface's cut above 24); there are no norms behind them.
+
+~~~ábra bands
+cím: Three ranges of the 5–35 total
+leírás: A local convention, not a norm: lower 5–17, medium 18–24, higher 25–35 points.
+min: 5
+max: 35
+sáv: 17 | Lower | 5–17
+sáv: 24 | Medium | 18–24
+sáv: 35 | Higher | 25–35
+~~~
 
 **Lower (5–17).** You are searching little for your purpose now. This can mean calm, indifference or exhaustion; the presence subscale helps tell them apart.
 

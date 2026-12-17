@@ -93,6 +93,16 @@ The cycle does not work only on the side of strictness: procrastination also kee
 
 The limits are local conventions, and the score is a sum (4–28).
 
+~~~ábra bands
+cím: The bands of the Discrepancy total
+leírás: A local agreement, not a published cut-off: on the 4–28 total, below 12 is low, 12–15 medium, from 16 high.
+min: 4
+max: 28
+sáv: 11 | Low | 4–11
+sáv: 15 | Medium | 12–15
+sáv: 28 | High | 16–28
+~~~
+
 **Low (below 12).** You rarely feel that your performance is not good enough. In the study by Nakano (2009), high standards with low discrepancy went together with more favorable self-efficacy and less depression. More rarely, a low value can also point to avoiding or denying mistakes.
 
 **Medium (12–15).** Sometimes you feel the pressure of "not enough", but it is not lasting.

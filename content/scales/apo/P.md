@@ -34,6 +34,15 @@ Chapman és Thomas könyve adja az ötletet, de ez önismereti kérdéssor, nem 
 
 A modell egy lehetséges kört is felrajzol: sérelem, bocsánatkérés, remény, majd vagy ismétlődés, vagy változás. Ha az ismétlődés érkezik, a következő bocsánatkérés gyanúval találkozhat; ha a változás, az idő maga is bizonyíték lehet. Aki ezt a nyelvet beszéli, gyakran szeretne konkrét tervet hallani („mit teszek másképp?”), és nehezen fogad el általános ígéretet.
 
+~~~ábra cycle
+cím: A sérelemtől a változásig
+leírás: Egy lehetséges kör: sérelem, bocsánatkérés, remény, majd vagy ismétlődés, vagy változás. Elméleti modell, nem mért érték.
+lépés: Sérelem | valami megbántott
+lépés: Bocsánatkérés | kimondott „sajnálom”
+lépés: Remény | figyeled, mi történik a következő hetekben
+lépés: Ismétlődés vagy változás | az idő mutatja meg
+~~~
+
 [kutatás] A Fehr-féle, 2010-ben megjelent metaanalízis 175 vizsgálatot és 26 006 résztvevőt fogott át, és azt nézte, mi függ össze azzal, hogy egy sértett megbocsát egy másik embernek. A bocsánatkérés összefüggése a megbocsátással r = 0,42 volt.
 
 [magyarázat] Az áttekintés a bocsánatkérés meglétét vizsgálta, nem azt, hogy a megbánás melyik összetevője számít legtöbbet, ezért a megbánás-nyelv külön fontosságára ebből nem következtethetünk.

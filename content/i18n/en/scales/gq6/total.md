@@ -29,6 +29,15 @@ The scale does not measure concrete gratitude but a longer-term readiness. It do
 
 [modell] One possible cycle works like this. When you notice that someone helped, you feel better and are more inclined to reciprocate. Reciprocating strengthens the relationship, and the relationship brings even more good that you can notice. The reverse cycle works similarly: emphasising what is lacking pulls you away from the other person, which brings less good, and the feeling of "I have nothing to thank anyone for" strengthens.
 
+~~~ábra cycle
+cím: The cycle of gratitude
+leírás: One possible cycle, not a rule. The reverse cycle works similarly: stressing what is missing pulls you away from the other person, and the feeling of "nothing to be thankful for" grows.
+lépés: You notice | someone helped
+lépés: You feel better | it feels good
+lépés: You give back | you are more inclined to
+lépés: Bond strengthens | it brings more good to notice
+~~~
+
 [kutatás] In three experiments by Emmons and McCullough, participants were randomly assigned to a "gratitude list", a "hassles list" or a neutral group; in the gratitude groups well-being improved in several areas, and the effect on positive emotion was the most stable. According to the review by Wood and colleagues, gratitude is closely related to well-being however it is defined, and simple exercises for increasing gratitude are considered promising but still of limited tested value. According to the meta-analysis by Davis and colleagues, gratitude exercises showed a small effect on well-being compared with a no-treatment control (d = 0.31), the effect compared with an active comparison was small (d = 0.17), and compared with another psychological intervention there was no difference.
 
 [magyarázat] This indicates that a gratitude practice can be useful but is not a miracle cure: it mostly gives as much as another well-chosen mental practice. Gratitude works when it is sincere and not forced.

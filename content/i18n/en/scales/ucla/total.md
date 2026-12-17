@@ -25,6 +25,15 @@ What it leaves out: the number and quality of your relationships, the cause of t
 
 [modell] The mechanism can be a cycle: loneliness makes you more watchful and cautious, others may read this as keeping their distance, this leads to less connection, and the loneliness becomes more lasting. The cycle can be broken at any point: at the level of attention, behavior or relationships.
 
+~~~ábra cycle
+cím: The loop of loneliness
+leírás: One possible loop, not a rule: loneliness makes you more watchful, others may read this as distance, there is less connection, and loneliness becomes more lasting.
+lépés: Loneliness | you miss company
+lépés: Watchfulness | you become more cautious
+lépés: Distance | others may read it that way
+lépés: Less connection | loneliness becomes more lasting
+~~~
+
 [kutatás] According to the meta-analysis by Holt-Lunstad and colleagues (2015), both loneliness and social isolation were associated with a higher likelihood of early mortality (for loneliness OR = 1.26 in the controlled studies); this is an average group-level result.
 
 [magyarázat] The results come mainly from older, Western samples; we can't know whether exactly the same works in you.

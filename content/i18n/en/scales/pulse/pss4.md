@@ -51,6 +51,15 @@ Behind stress there is often a need for control and safety. The conflict: you wo
 
 Deadlines, conflicting obligations, financial pressure, illness in the family. The loop: tension worsens sleep, poor sleep lowers tolerance, and even smaller things seem bigger. The way out is usually a small, real decision that you can bring back into your own hands.
 
+~~~ábra cycle
+cím: The cycle of stress and sleep
+leírás: One possible cycle, not a rule: tension worsens sleep, poor sleep lowers tolerance, and even small things seem bigger.
+lépés: Tension | deadlines, pressure, obligations
+lépés: Worse sleep | tension spoils sleep
+lépés: Lower tolerance | poor sleep reduces patience
+lépés: Bigger-seeming things | even small matters feel hard, tension grows
+~~~
+
 ## Areas of life
 
 **Work.** Deadlines and uncertainty. **Family.** Caregiving and household tasks. **Money.** How predictable the expenses are. **Health.** Sleep, tiredness. **Relationships.** Support or conflict.

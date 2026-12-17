@@ -63,6 +63,16 @@ Die Frage der Ehrlichkeit brennt, wenn man dich fragt, wenn du einen Fehler gema
 
 Aufrechterhaltender Kreislauf: Die höfliche Vermeidung ist kurzfristig eine Erleichterung, aber das Unausgesprochene bleibt, die Distanz wächst, und es wird immer schwerer, es zu sagen.
 
+~~~ábra cycle
+cím: Der Kreislauf der höflichen Vermeidung
+leírás: Höfliche Vermeidung bringt kurzfristig Erleichterung, doch das Unausgesprochene bleibt, die Distanz wächst, und es wird immer schwerer, es auszusprechen.
+ikon: kor
+lépés: Eine Frage oder ein Fehler | die Ehrlichkeit wird geprüft
+lépés: Höfliche Vermeidung | du weichst aus, bleibst allgemein
+lépés: Erleichterung | kurzfristig
+lépés: Die Distanz wächst | das Unausgesprochene bleibt, schwerer zu sagen
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Ehrlichkeit ist die Grundlage der Nähe, aber auch grausame Offenheit kann verletzen; der Ton zählt.

@@ -103,6 +103,16 @@ The language becomes a sensitive point when something succeeds (an exam, a proje
 
 The ranges below were invented by the interface.
 
+~~~ábra bands
+cím: The three ranges of words of affirmation
+leírás: A local grouping, not a published cut-off: 0–3 points rare, 4–8 medium, 9–12 frequent. No band is better than another; because of the forced choice, the five languages always add up to 30.
+min: 0
+max: 12
+sáv: 4 | Rare | 0–3
+sáv: 9 | Medium | 4–8
+sáv: 12 | Frequent | 9–12
+~~~
+
 **Rare (0–3).** Words rarely won in the pairings. This is not indifference: other options spoke to you more strongly.
 
 **Medium (4–8).** Words are important, but not the only source of the experience of love. Most people land here, because five languages share 30 points.

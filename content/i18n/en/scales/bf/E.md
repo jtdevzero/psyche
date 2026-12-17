@@ -133,6 +133,18 @@ Extraversion is activated in social and stimulation-rich situations: a party, te
 
 The five bands of the 12–60 total (12–22, 23–30, 31–42, 43–50, 51–60) are internal conventions, with no norm behind them.
 
+~~~ábra bands
+cím: The total score for extraversion
+leírás: The five bands of the 12–60 total (12–22, 23–30, 31–42, 43–50, 51–60) are an internal convention with no norm behind them.
+min: 12
+max: 60
+sáv: 22 | Very low | 12–22
+sáv: 30 | Low | 23–30
+sáv: 42 | Medium | 31–42
+sáv: 50 | High | 43–50
+sáv: 60 | Very high | 51–60
+~~~
+
 **Very low (12–22).** The lowest part of the scale. Longer social situations tire you quickly, and quiet and the narrowest circle recharge you.
 
 **Low (23–30).** The introverted side. Longer social situations tire you, and quiet and a smaller circle recharge you.

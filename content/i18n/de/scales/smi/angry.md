@@ -33,6 +33,16 @@ Eine wichtige Abgrenzung: Wut ist nicht dasselbe wie Gewalt oder Kontrolle. Wut 
 
 [magyarázat] Nach dem Ausbruch kommt bei vielen Erleichterung, dann Schuldgefühl oder Scham. Der Modus Strafender Elternteil kann das verstärken: „Siehst du, wie du bist.“ Scham kann verletzlicher machen, und Verletzlichkeit kann Grundlage neuer Wut werden; so kann sich der Kreis schließen.
 
+~~~ábra cycle
+cím: Der Kreis aus Wut und Scham
+leírás: Theoretisches Modell. Nach einem Ausbruch oder zurückgehaltenem Schweigen kommt Erleichterung, dann Schuld oder Scham; Scham macht verletzlicher und kann der Boden für neue Wut werden.
+lépés: Gefühl von Ungerechtigkeit | dein Bedürfnis zählt nicht
+lépés: Schnelle körperliche Reaktion | angespannter Kiefer, schnellerer Puls
+lépés: Ausbruch oder Schweigen | oft folgt Erleichterung
+lépés: Schuld, Scham | „siehst du, wie du bist“
+lépés: Verletzlichkeit | Boden für neue Wut
+~~~
+
 [kutatás] Lobbestael und Kollegen verglichen 2005 sechzehn Personen mit Borderline-Persönlichkeitsstörung, sechzehn mit antisozialer Persönlichkeitsstörung und sechzehn gesunde Teilnehmende mithilfe eines Schemamodus-Fragebogens. In beiden Patientengruppen wurden vier dysfunktionale Modi charakteristisch, darunter das Wütende Kind. Die Stichprobe war klein und klinisch.
 
 [kutatás] In der Untersuchung von Dunne und Kollegen mit 208 männlichen Inhaftierten hingen frühe maladaptive Schemata mit Aggression zusammen, aber nachdem auch die Schemamodi berücksichtigt wurden, erklärten die Schemata keine eigene Varianz mehr. Drei Modi, das Rasende Kind, das Impulsive Kind und der Angreifer-Modus (Bully and Attack), sagten die Aggression voraus. Lewis und Kollegen fanden bei 59 männlichen forensischen Patienten in psychiatrischer Behandlung, dass die Modus-Einschätzung per Fragebogen (SMI) und durch Beobachter (Pflegekräfte) nur schwach zusammenhing und dass das von Beobachtern eingeschätzte Wütende Kind im Folgemonat wie erwartet Aggression vorhersagte. Sie fanden auch unerwartete Zusammenhänge, darunter einen mit dem Wütenden-Kind-Modus des SMI.

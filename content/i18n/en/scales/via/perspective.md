@@ -25,6 +25,15 @@ The result does not show whether your advice is good, whether others really cons
 
 [modell] In everyday life, perspective is one step of distance: you are not standing in the middle of the scene but a little further out, from where both the details and the proportions can be seen. Then there is less "always" and "never", and more "what does this situation ask for?". Giving advice is the visible side of the strength, but the background work is asking questions, weighing, and allowing yourself uncertainty.
 
+~~~ábra flow
+cím: One step of distance
+leírás: Theoretical model, not a measured value: stepping back from the middle of the scene shows different proportions.
+ikon: szem
+lépés: In the middle of the scene | details swallow you, lots of "always" and "never"
+lépés: One step of distance | you stand a little further out
+lépés: Perspective | proportions show: "what does this situation ask for?"
+~~~
+
 [kutatás] In three experiments with 693 participants, Grossmann and Kross (2014) found that people reason more wisely about other people's problems than about their own, that is, they recognize the limits of their knowledge and see the importance of compromise. When participants kept a distance from their own situation, this asymmetry disappeared. They found no age difference in wise reasoning about personal conflicts.
 
 [magyarázat] This may explain the example at the start. Good advice is easy in someone else's matter; in our own, discomfort and fear cloud the picture. The scale does not ask about this, so a high score can go together with distance being harder in your own affairs.

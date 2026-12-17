@@ -111,6 +111,16 @@ Auch die Flucht kann zum Kreislauf werden: Wenn sich Widerstand oder Aufschieben
 
 Der Mittelwert ergibt sich aus den vier Antworten, die Grenzen sind ebenfalls lokal, ein medizinischer Wert steht nicht dahinter.
 
+~~~ábra bands
+cím: Die drei lokalen Bereiche des Zwangserlebens
+leírás: Lokale Einteilung, kein veröffentlichter Grenzwert. Beim Durchschnitt der vier Aussagen von 1 bis 5 ist der Bereich unter 2,5 niedrig, von 2,5 bis 3,49 mittel und ab 3,5 hoch.
+min: 1
+max: 5
+sáv: 2,5 | niedrig | unter 2,5
+sáv: 3,5 | mittel | 2,5–3,49
+sáv: 5 | hoch | ab 3,5
+~~~
+
 **Niedrig (unter 2,5).** Du hast selten das Gefühl, aus Zwang zu leben. Dein Zeitplan kann frei sein, es kann aber auch sein, dass nur wenige Erwartungen auf dir lasten.
 
 **Mittel (2,5–3,4).** An manchen Stellen drückt es, an anderen nicht. Es lohnt sich, durchzugehen, wo was zutrifft.

@@ -82,6 +82,16 @@ Az Építő vonások erősödnek, ha nagy a felelősség, sok a tét, ha bizonyt
 
 [modell] A kör: a terv biztonságot ad, ezért még többet tervezel; ha a világ mégis eltér a tervtől, a tervet még szigorúbbra fogod, és egyre kevésbé vagy rugalmas. A megkönnyebbülés ideig-óráig ott van, a nyomás viszont nő.
 
+~~~ábra cycle
+cím: Amikor a terv egyre szigorúbb
+leírás: Elméleti modell, nem mért érték. A terv biztonságot ad, ezért még többet tervezel; ha a világ eltér tőle, a tervet még szigorúbban fogod.
+ikon: lanc
+lépés: Terv | biztonságot ad
+lépés: Több tervezés | a megkönnyebbülés pillanatnyi
+lépés: Eltérés | a világ nem a terv szerint megy
+lépés: Szigorúbb terv | kevesebb rugalmasság, nő a nyomás
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** Hűséges, megbízható partner lehetsz; a spontán változtatás vagy a más tempó azonban súrlódást okozhat.

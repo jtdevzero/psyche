@@ -98,6 +98,16 @@ The difficulty shows up mainly in situations where feelings arrive suddenly or i
 
 The page marks three ranges: up to 51, 52–60 and above 61. These are not published cutoffs, they only help with orientation.
 
+~~~ábra bands
+cím: The three ranges of the TAS-20 total
+leírás: The ranges up to 51, 52–60 and from 61 are the page's reading bands. The 61 cut-off is a value used in the literature (Franz et al. 2008); the others are local divisions; the Hungarian translation is not validated, and the bands are not diagnoses.
+min: 20
+max: 100
+sáv: 51 | Lower range | 20–51
+sáv: 60 | Intermediate range | 52–60
+sáv: 100 | Higher range | 61–100
+~~~
+
 **The first range.** You mostly know what is going on inside you, and you can say it. This is no guarantee that you always see yourself accurately.
 
 **A medium total.** In certain situations, for example when you are angry or tired, the picture blurs.

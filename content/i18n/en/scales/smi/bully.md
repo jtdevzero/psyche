@@ -27,6 +27,17 @@ It is also important that self-report can be especially distorted in this area: 
 
 [modell] To an outside observer the functioning of the Bully and Attack mode often looks sudden, but from the inside it can be a sequence of steps that is easy to follow. First comes the triggering situation: criticism, contradiction, a moment felt as humiliation, loss of control, or the suspicion that the other wants to cheat you. The inner interpretation is lightning-fast: "This is an attack." "If I give in now, it's over." "I have to make the first move." The feeling seems like anger or rage, but under it there is often fear, shame or helplessness. In the body it may show as tension, a racing heart, raised shoulders, narrower vision. The action: raising your voice, mockery, threat, a sharp personal remark, silencing the other or taking control of the situation.
 
+~~~ábra flow
+cím: The sequence of the Bully mode
+leírás: A theoretical model, not a measured value: from trigger to action and a twofold consequence. Beneath the anger there is often fear, shame or helplessness.
+lépés: Trigger | criticism, contradiction, humiliation
+lépés: Interpretation | "This is an attack."
+lépés: Feeling | anger, beneath it fear, shame or helplessness
+lépés: Body | tension, racing heartbeat
+lépés: Action | raised voice, mockery, threats
+lépés: Consequence | short-term relief, longer-term damaged relationship
+~~~
+
 The consequence is twofold. In the short run the tension drops, the other backs down, and it seems as if you win: this reinforces the mode. In the longer run the relationship deteriorates, the other doesn't tell you the truth because they are afraid, and as a result you develop the feeling that nobody is honest with you. This feeds the original suspicion, and the cycle goes on.
 
 [kutatás] The 2026 meta-analysis by Smith and colleagues summarised 137 publications and more than 250,000 participants on the relationship between emotion regulation and aggression. The use of maladaptive strategies showed an association of r = 0.33, and emotion regulation difficulties around r = 0.25, with greater aggression, while adaptive strategies showed a smaller one in the opposite direction. The difficulties were more closely related to reactive than to proactive aggression. According to the authors, interventions targeting emotion regulation and anger control may help prevent aggression.

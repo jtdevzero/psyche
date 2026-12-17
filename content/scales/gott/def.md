@@ -65,6 +65,15 @@ A „megmagyarázom” a leggyakoribb álca: a magyarázat néha valódi tájék
 
 Erősen jelenik meg, ha valaki sorozatban sorolja a hibákat, ha mások előtt kritizálnak, ha fáradt vagy, vagy ha egy régi vita témája tér vissza. A fenntartó kör: panasz, védekezés, megismételt panasz erősebb hangon, még erősebb védekezés. Ennek van egy csendesebb változata is: a védekező nem kiabál, csak „értetlenül” rákérdez, vagy folyton a kontextust magyarázza.
 
+~~~ábra cycle
+cím: A védekezés fokozódó köre
+leírás: Egy lehetséges fenntartó kör: a panaszra védekezés jön, a panaszt erősebb hangon megismétlik, a védekezés pedig erősödik.
+lépés: Panasz | a kérés elhangzik
+lépés: Védekezés | a felelősség elhárítása
+lépés: Megismételt panasz | erősebb hangon
+lépés: Erősebb védekezés | a panasz még mindig nem hangzik el érdemben
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** Háztartás, pénz, szülők, nevelés körüli viták.

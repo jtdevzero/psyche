@@ -87,6 +87,16 @@ The reaction is triggered by uncertainty, criticism, loss, time pressure, confli
 
 **Worry and avoidance.** To avoid the tension, putting off or avoiding the situation gives relief, which strengthens the avoidance. The loop narrows life.
 
+~~~ábra cycle
+cím: The cycle of worry and avoidance
+leírás: Postponing or avoiding the situation to escape tension brings relief, which reinforces the avoidance; the cycle narrows life.
+ikon: kor
+lépés: Worry | tension before the situation
+lépés: Avoidance | postponing or skipping
+lépés: Relief | the tension eases
+lépés: Stronger avoidance | the cycle narrows life
+~~~
+
 **Rumination.** Repeating negative thoughts seems like a solution for a while, but it prolongs the bad mood.
 
 **Self-criticism.** The thought "why am I like this?" creates new tension, which increases sensitivity.

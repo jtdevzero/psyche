@@ -59,6 +59,16 @@ Az alapszükséglet az, hogy legyen valaki, aki rád figyel, és akinek te is fo
 
 Estéken, hétvégéken, betegség idején, kudarc után és nagy öröm pillanatában is előjöhet az, hogy nincs kinek elmondani. A fenntartó kör: nem mondod el, a másik nem tud róla, ezért nem is kérdez, te pedig a kérdés hiányából az érdektelenségére következtetsz.
 
+~~~ábra cycle
+cím: Amikor nincs kinek elmondani
+leírás: Egy lehetséges kör, nem szabály. Nem mondod el, a másik nem tud róla, ezért nem kérdez, és te a kérdés hiányából az érdektelenségére következtetsz.
+ikon: kor
+lépés: Nem mondod el | nincs kinek
+lépés: A másik nem tud róla | nincs mit kérdeznie
+lépés: Nem kérdez | a kérdés elmarad
+lépés: Érdektelenségnek érzed | megerősíti a hallgatást
+~~~
+
 ## Életterületek
 
 **Párkapcsolat:** a jelentős másik nem kell, hogy párkapcsolati partner legyen, de gyakran az. **Barátság:** egy bizalmas barát betöltheti ezt a szerepet. **Munka:** egy mentor vagy kolléga is lehet olyan személy, aki az érzéseidre is figyel. **Család:** a családtag is jelentős másik lehet, de az MSPSS külön kérdezi a családot.

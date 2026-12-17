@@ -31,6 +31,19 @@ The wise state is not an emotion-free state. If deliberation consisted of switch
 
 Trigger: a conflict, a criticism, a pressure to decide, a tired evening. Feeling: anger, fear, shame, desire, which at first is always strong. Body: the heart beats faster, the shoulders rise, the throat is narrow, the hands look for something. Here is the first move of the wise state: you notice the signal, and with that a gap opens between stimulus and response. The second move is naming ("this is hurt, this is fear"). The third is a change of perspective: what would an outsider think about this, what would I think about it in a week? The fourth is the decision: you say it, you wait, you ask, or you let it go. Consequence: the situation is not certain to get better, but you won't be a prisoner of your own reaction.
 
+~~~ábra flow
+cím: The gap between stimulus and response
+leírás: One possible course, not a rule: from the trigger through feeling and bodily signal to the four moves of the wise state: you notice, you name, you shift perspective, you decide.
+ikon: ter
+lépés: Trigger | conflict, criticism, a tired evening
+lépés: Feeling | anger, fear, shame, desire
+lépés: Body | faster heartbeat, raised shoulders
+lépés: I notice | a gap between stimulus and response
+lépés: I name it | "this is hurt, this is fear"
+lépés: Perspective | what would an outsider think of this?
+lépés: Decision | I say it, wait, ask or let go
+~~~
+
 [kutatás] The 2014 study by Grossmann and Kross, made up of three experiments (693 participants in total), found that people reason more wisely about other people's relationship problems than about their own: they showed more intellectual humility, recognition of change and consideration of others' perspectives when it wasn't about themselves. An instruction to distance from oneself eliminated this asymmetry, and it worked similarly for participants aged 20–40 and 60–80. According to the authors, age by itself did not bring wiser reasoning in personal conflicts.
 
 [magyarázat] In our language that means: the wiser perspective is often not missing, just harder to reach when it's about ourselves. Slowing down and the question "what would I say to a friend" essentially create this distance. The two situations (a laboratory scenario and your Friday afternoon) are not the same, so this points a direction, not a guarantee.

@@ -34,6 +34,17 @@ Nem diagnosztikai eszköz, nem mér alexitímiát, hangulatzavart vagy testi bet
 
 A folyamat négy lépésből áll: egy esemény testi változást vált ki, a változás eljut a tudatodig, kapcsolatot találsz az eseménnyel, és ebből érzelmi név lesz (például „ideges vagyok”). A skála mind a négy lépést érinti, de főleg a harmadikat: összekötöd-e azt, ami a testedben zajlik, azzal, ami az életedben.
 
+~~~ábra flow
+cím: A testi jeltől az érzelmi névig
+leírás: A fejezet négy lépése: esemény, testi változás, tudatosulás, majd kapcsolat az eseménnyel és érzelmi név. A skála főleg a kapcsolatkeresésre kérdez.
+ikon: hullam
+lépés: Esemény | valami történik
+lépés: Testi változás | a test reagál
+lépés: Tudatosul | észreveszed a változást
+lépés: Kapcsolat | összekötöd az eseménnyel
+lépés: Érzelmi név | például „ideges vagyok”
+~~~
+
 [kutatás] Dunn és mtsai (2010) első vizsgálatában minél pontosabban követték a résztvevők a szívverésüket, annál erősebb volt a kapcsolat a pulzusváltozásuk és az érzelmes képekre adott izgalmi értékelésük között. A kapcsolat az izgalomra jelent meg, a kellemességre nem.
 
 [magyarázat] A laboratóriumi eredmény szerint a belső jelzések érzékelése hangosabbá teheti az érzelmet. A hétköznapjaidról és a kérdőíves önjellemzésről ebből még semmi sem következik.

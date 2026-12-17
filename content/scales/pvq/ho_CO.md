@@ -24,6 +24,14 @@ Ez a pontszám nem külön kérdésekből áll: hat meglévő PVQ-21 tétel átl
 
 A megőrzés három alértékből áll. A **biztonság** (SE) a környezet és a közösség stabilitásáról szól; a **konformitás** (CO) a másoknak fájdalmat vagy felfordulást okozó, normasértő cselekvések visszafogásáról; a **hagyomány** (TR) a szerénységről és a családtól, vallástól kapott szokások tiszteletéről. A kérdőív mindegyikhez két tételt ad, és a megőrzés pontja ezek átlaga. Ha az egyik kiugrik, a három külön fejezet (Biztonság, Konformitás, Hagyomány) pontosabb képet ad: lehet például, hogy a hagyomány fontos, a szabálykövetés pedig kevésbé. Az értékek közösségenként és korosztályonként is eltérnek, magyar normát nem ismerünk; mivel a pont a saját átlagodhoz viszonyított, nem azt mondja meg, hogy a környezetedhez képest mennyire vagy hagyománytisztelő.
 
+~~~ábra wheel
+cím: A megőrzés három alértéke
+leírás: A megőrzés pontja a biztonság, a konformitás és a hagyomány átlaga, mindegyikhez két tétellel.
+szelet: Biztonság | a környezet és a közösség stabilitása
+szelet: Konformitás | a másoknak fájdalmat vagy felfordulást okozó cselekvések visszafogása
+szelet: Hagyomány | szerénység, a családtól és vallástól kapott szokások tisztelete
+~~~
+
 A kérdőív saját fordításunk, az European Social Survey rövid változatából készült. Magyar validációjáról és normáiról nincs ismert közlemény. A szám ezért csak a saját rangsorodat tükrözi.
 
 Amit ez a szám nem mutat meg: hogy valóban követed-e a szabályokat, hogy konfliktuskerülő vagy-e, hogy mennyire vagy kíváncsi, és hogy a kedvelt rendnek mi a tartalma (egy vallási közösség, egy munkahelyi eljárásrend, egy családi szokás egészen mást jelent). A három sáv határát (−0,5 és +0,5) az oldal jelöli ki, publikált mérce nincs mögötte.

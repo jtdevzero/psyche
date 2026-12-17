@@ -101,6 +101,18 @@ The limits are local conventions. The subscale is a sum between 4 and 28.
 
 **High (above 20).** Your standard is high. Whether this is a resource or a burden is decided by discrepancy (saps.D): with low discrepancy, according to research, the picture is more favorable.
 
+~~~ábra matrix
+cím: The four profiles: standard and discrepancy
+leírás: A local grouping, not a published cut-off: the interface forms four profiles from the High Standards cut (at 20 points) and the Discrepancy cut (at 16 points). One profile is burdensome perfectionism: a high standard and a high discrepancy together.
+x: Discrepancy
+y: High standards
+negyed: High standards, satisfied | high standards (20 or more), discrepancy below 16
+negyed: Burdensome perfectionism | high standards (20 or more), discrepancy 16 or more
+negyed: Not a perfectionist | both below the cut
+negyed: Dissatisfaction without high standards | standards below 20, discrepancy 16 or more
+kiemelés: 2
+~~~
+
 ## Cases
 
 Anita, Péter and Ilka are imaginary figures, for the sake of the examples.

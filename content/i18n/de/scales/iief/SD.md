@@ -87,6 +87,17 @@ Eine Stärke kann die Ehrlichkeit gegenüber den eigenen Bedürfnissen sein, das
 
 Die Plattform markiert vier Bereiche, nach den 2-10 Punkten, die sich aus den beiden Items zum Verlangen ergeben.
 
+~~~ábra bands
+cím: Punktzahl der beiden Verlangen-Items
+leírás: Die Skala reicht von 2 bis 10 Punkten; die vier Bereiche (2–3, 4–5, 6–7, 8–10) sind eine lokale Einteilung, kein klinischer Grenzwert.
+min: 2
+max: 10
+sáv: 3 | Niedrig | 2–3
+sáv: 5 | Mittel | 4–5
+sáv: 7 | Gut | 6–7
+sáv: 10 | Hoch | 8–10
+~~~
+
 **2-3 (Niedrig).** In den letzten vier Wochen trat das Verlangen selten oder kaum auf. Das kann vorübergehend oder anhaltend sein; es ist kein Problem, wenn es dich nicht stört.
 
 **4-5 (Mittel).** Wechselndes Verlangen, das von der Situation abhängt. Es lohnt sich zu beobachten, wann es stärker ist und was hilft.

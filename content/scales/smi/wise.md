@@ -38,6 +38,19 @@ A bölcs állapot nem érzelemmentes állapot. Ha a megfontolás az érzések ki
 
 Kiváltó helyzet: egy konfliktus, egy kritika, egy döntési kényszer, egy fáradt este. Érzés: harag, félelem, szégyen, vágy, ami először mindig erős. Test: a szív gyorsabban ver, a váll felhúzódik, a torok szűk, a kezek keresnek valamit. Itt van a bölcs állapot első mozdulata: észreveszed a jelzést, és ezzel egy rés keletkezik az inger és a válasz között. A második mozdulat a megnevezés („ez megsértődés, ez félelem”). A harmadik a perspektívaváltás: mit gondolna erről egy kívülálló, mit gondolnék erről egy hét múlva? A negyedik a döntés: megmondod, megvárod, kérsz, vagy elengeded. Következmény: a helyzet nem biztos, hogy jobb lesz, de te nem leszel a saját reakciód foglya.
 
+~~~ábra flow
+cím: A rés az inger és a válasz között
+leírás: Egy lehetséges lefutás, nem szabály: a kiváltó helyzettől az érzésen és a testi jelzésen át a bölcs állapot négy mozdulatáig: észreveszed, megnevezed, perspektívát váltasz, döntesz.
+ikon: ter
+lépés: Kiváltó helyzet | konfliktus, kritika, fáradt este
+lépés: Érzés | harag, félelem, szégyen, vágy
+lépés: Test | gyorsabb szívverés, felhúzott váll
+lépés: Észreveszem | rés az inger és a válasz között
+lépés: Megnevezem | „ez megsértődés, ez félelem”
+lépés: Perspektíva | mit gondolna erről egy kívülálló?
+lépés: Döntés | megmondom, megvárom, kérek vagy elengedem
+~~~
+
 [kutatás] Grossmann és Kross 2014-es, három kísérletből álló vizsgálata (összesen 693 résztvevő) azt találta, hogy az emberek bölcsebben érvelnek mások kapcsolati problémáiról, mint a sajátjukról: több intellektuális alázatot, a változás elismerését és mások nézőpontjának figyelembevételét mutatták, ha nem magukról volt szó. Az önmagunktól való távolságtartásra szóló utasítás ezt az aszimmetriát megszüntette, és ez 20–40 és 60–80 éves résztvevőknél is hasonlóan működött. A szerzők szerint az életkor önmagában nem hozta meg a bölcsebb érvelést a személyes konfliktusoknál.
 
 [magyarázat] Grossmann és Kross ezt az aszimmetriát „Salamon-paradoxonnak” nevezte el: mások problémáiról bölcsebben gondolkodunk, mint a sajátunkról. Ez a mi nyelvünkön azt jelenti: a bölcsebb nézőpont gyakran nem hiányzik, csak nehezebben érhető el, ha magunkról van szó. A lassítás és a „mit mondanék egy barátomnak” kérdés lényegében ezt a távolságot teremti meg. A két helyzet (laboratóriumi forgatókönyv és a te péntek délutánod) nem azonos, ezért csak irányt mutat, nem garanciát.

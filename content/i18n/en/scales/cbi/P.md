@@ -25,6 +25,16 @@ The scale makes no diagnosis, and it does not show what causes the exhaustion. L
 
 [modell] The cycle: under lasting strain or with too little rest, your energy reserves run down. The tiredness shows up in physical signs (heavy limbs, disturbed sleep, frequent illness) and in emotional ones (irritability, emotional flatness, the feeling of "I can't take it anymore"). Many people respond by taking on even more to catch up, and that drains them further.
 
+~~~ábra cycle
+cím: The cycle of exhaustion
+leírás: A theoretical model: sustained strain leads to depleted reserves and physical and emotional signs, and taking on even more drains you further.
+ikon: elem
+lépés: Sustained strain | with little rest
+lépés: Dwindling reserves | the energy runs out
+lépés: Physical and emotional signs | sleep problems, irritability, "I can't take it anymore"
+lépés: Taking on more | to catch up with yourself
+~~~
+
 [kutatás] The classic description of burnout (Maslach et al., 2001) names exhaustion, cynicism and a reduced sense of efficacy as the response to lasting emotional and interpersonal stress at work. The personal subscale of the CBI resembles the exhaustion element of this, but it asks regardless of work.
 
 [kutatás] According to Demerouti et al. (2001), job demands are mainly associated with exhaustion, while a lack of resources is associated more with disengagement.

@@ -27,6 +27,14 @@ Drei Aussagen auf Basis von Selbstauskunft sind etwas anderes als ein Denktest. 
 
 [modell] Das Urteilsvermögen besteht aus drei Bewegungen: Du hältst vor der schnellen Antwort inne, du nimmst die andere Perspektive ein, und du lässt neue Information deine Meinung verändern. Die dritte ist die schwerste, weil der erste Eindruck bis dahin schon unser ist und wir ihn verteidigen wollen.
 
+~~~ábra flow
+cím: Die drei Bewegungen des Urteilsvermögens
+leírás: Urteilsvermögen besteht aus drei Bewegungen: Du hältst vor der schnellen Antwort inne, nimmst die andere Sichtweise ein und lässt neue Informationen deine Meinung verändern. Die dritte ist die schwierigste.
+lépés: Innehalten | keine sofortige schnelle Antwort
+lépés: Andere Sichtweise | du prüfst, wie jemand anderes es sieht
+lépés: Anpassen | neue Informationen verändern deine Meinung
+~~~
+
 [kutatás] Mellers und Kollegen (2015) verfolgten in Prognoseturnieren, wer geopolitische Ereignisse genau einschätzen kann. Die Besten wurden als „Superforecaster“ ausgewählt, und ihre Genauigkeit blieb von Jahr zu Jahr bestehen. Die Autoren fanden vier ineinandergreifende Erklärungen: kognitive Fähigkeiten und Stil, aufgabenspezifische Fertigkeiten, Motivation und Engagement sowie eine anregungsreiche Umgebung. Ihrer Ansicht nach lassen sich Superforecaster teils entdecken, teils entwickeln.
 
 [magyarázat] Als Alltagsbotschaft: Gutes Urteilen ist nicht bloß eine Gabe. Es ist auch eine geübte, auf Rückmeldung gebaute Gewohnheit, und das lässt sich auch bei dir stärken. Das Material der Turniere ist freilich ein enges Gebiet und spiegelt keine privaten Dilemmata wider.

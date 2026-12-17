@@ -25,6 +25,15 @@ What the scale does not reveal: why you persist, or when it would be better to l
 
 [modell] The cycle of perseverance has an initial momentum, a boring or hard middle stretch, and then a decision: go on, go on in a changed form, or close. In the middle stretch the persistent person pays attention to actual progress, not to the feeling. If the goal is personally important, tiredness is easier to bear.
 
+~~~ábra flow
+cím: The three phases of perseverance
+leírás: Theoretical model, not a measured value: initial momentum, a hard middle stretch, then a decision.
+ikon: kompasz
+lépés: Initial momentum | the goal is still fresh
+lépés: Hard middle stretch | you watch actual progress, not the feeling
+lépés: Decision | go on, go on in a changed form, or close it
+~~~
+
 [kutatás] Duckworth and colleagues (2007) described grit as perseverance and passion for long-term goals, and across several samples it explained on average 4% of the variance in success outcomes. According to the meta-analysis of Credé and colleagues (2017), which summarized 88 independent samples (66,807 people), grit correlates only moderately with performance and very strongly with conscientiousness, and it is mainly the perseverance of effort that seems useful.
 
 [kutatás] According to Jachimowicz and colleagues (2018), the grit scale captures only perseverance, not passion; perseverance alone did not predict performance, but together with attained passion it did. In their meta-analysis of 127 studies (n = 45,485), the associations were larger where participants were more passionate about the field, and two further studies of theirs also found the combination of perseverance and passion predictive.

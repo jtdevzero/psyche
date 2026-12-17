@@ -68,6 +68,15 @@ Der vierte und der fünfte Satz können verzerren: Spiritualität ist keine mora
 
 [modell] Der aufbauende Kreis: Praxis – Ruhe – Sinnerleben – mehr Praxis. Der verschließende Kreis: Zweifel – Verstummen – Einsamkeit – noch mehr Zweifel. Auch „spirituelles Umgehen" ist möglich: Du beziehst dich auf einen größeren Sinn und befasst dich nicht mit dem konkreten Schmerz.
 
+~~~ábra cycle
+cím: Der aufbauende Kreislauf
+leírás: Ein möglicher Kreislauf: Übung bringt Ruhe, Ruhe bringt Sinnerleben, und das Sinnerleben führt zu mehr Übung.
+lépés: Übung | Gebet, Stille, Natur, Fürsorge
+lépés: Ruhe | Rhythmus und Ruhe
+lépés: Sinnerleben | das Gefühl eines größeren Zusammenhangs
+lépés: Mehr Übung | der Kreislauf beginnt von vorn
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Unterschiedliche Weltanschauungen können Streit oder Bereicherung bringen. Ein Gespräch über gemeinsame Werte kann einander näherbringen.

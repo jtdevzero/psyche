@@ -31,6 +31,17 @@ An unpleasant bodily signal is ambiguous: it can be a harmless fluctuation, tire
 
 [modell] The loop: signal → threatening interpretation → heightened vigilance → muscle tension, rapid heartbeat, fast breathing → new signals → strengthening worry. Vigilance and bodily anxiety themselves produce sensations that seem to confirm the fear.
 
+~~~ábra cycle
+cím: The cycle of worry about bodily signals
+leírás: An explanatory model, not a measurement result: you read the uncertain signal as a threat, the alertness produces bodily anxiety, and this seems to confirm the fear.
+ikon: hullam
+lépés: Signal | an uncertain bodily sensation
+lépés: Threatening reading | the worst explanation
+lépés: Heightened alertness | you monitor your body
+lépés: Bodily anxiety | muscle tension, racing heart, fast breathing
+lépés: Growing worry | new signals
+~~~
+
 [kutatás] In a sample of 280 people living with chronic pain and elevated central sensitisation scores, Not-Worrying, together with Not-Distracting, was an independent predictor of fewer central sensitisation symptoms and lower pain intensity (Colgan et al., 2022).
 
 [magyarázat] This is cross-sectional data, so it does not prove that reducing worry eases pain. It is, however, consistent with the assumption that the emotional response to signals also shapes the experience of pain.

@@ -23,6 +23,14 @@ This scale is the course's own self-reflective tool on this site, not a standard
 
 Standing up is decided in a short inner decision sequence. First you notice that something is off (the attitude, the distribution, the request). Then you weigh the price of speaking: resistance, tension in the relationship, a bad impression. Finally you either say it or swallow it. Saying it, in the best case, clarifies the situation and teaches your brain that the fear was bigger than the real consequence. Swallowing gives calm, but the tension and the unresolved matter remain.
 
+~~~ábra flow
+cím: The inner decision sequence of speaking up
+leírás: A short inner sequence: you notice that something is off, weigh the price of saying it, then say it or swallow it. Saying it can clarify things; swallowing it can bring calm in the short run, but the tension may remain.
+lépés: You notice | something is off
+lépés: You weigh | the price of saying it: resistance, tension
+lépés: You say it or swallow it | things clear up, or the tension stays
+~~~
+
 [modell] According to self-efficacy theory (Bandura, 1977), the feeling of "I can do it" is built largely from your own successful attempts. It follows that standing up can grow stronger with practice, and small steps count too. This is a theoretical idea, not a result measured by the questionnaire.
 
 [kutatás] Ben Cherifa et al. (2022) studied Tunisian first-year medical students (125 people) with the Rathus scale. According to them, roughly one third of the variance in assertiveness was explained by self-esteem, clear message-sending, anxiety-depression and sex.
@@ -75,6 +83,16 @@ Hierarchical situations (boss, doctor, older relative), public spaces, emotional
 ## Low, medium and high score {d}
 
 The 2.8 and 3.8 cut points are this page's convention, with no published value behind them.
+
+~~~ábra bands
+cím: The bands of the assertiveness average
+leírás: A convention of this site, not a published value: on the 1–5 average, up to 2.8 is low, between 2.8 and 3.8 medium, from 3.8 high.
+min: 1
+max: 5
+sáv: 2.8 | Low | up to 2.8
+sáv: 3.8 | Medium | 2.8–3.8
+sáv: 5 | High | 3.8 and up
+~~~
 
 **Low (2.8 or less).** You often swallow your opinion or your need. It is worth looking at where this causes real harm, and where it is a chosen, peaceful step.
 

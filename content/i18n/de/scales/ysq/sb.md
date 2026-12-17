@@ -155,6 +155,16 @@ Das „Nein“ auszusprechen ist nicht ein einzelner Schritt. Man kann es in Abs
 
 **Die fünfte Stufe: das Nein aufrechterhalten.** Die andere Person kann erneut bitten, Druck ausüben. Dann genügt der Satz „Ich verstehe, aber meine Entscheidung bleibt dieselbe.“
 
+~~~ábra flow
+cím: Die fünf Stufen des Neinsagens
+leírás: Fünf aufeinanderfolgende Stufen, vom kleinen Einsatz bis zum Aufrechterhalten des Neins: Vorliebe äußern, Zeit gewinnen, teilweises Nein, volles Nein, das Nein aufrechterhalten.
+lépés: Vorliebe | „Ich würde lieber den anderen Ort wählen.“
+lépés: Zeit gewinnen | „Das muss ich mir überlegen, morgen antworte ich.“
+lépés: Teilweises Nein | „Dabei kann ich helfen, dabei nicht.“
+lépés: Volles Nein | „Das übernehme ich nicht.“
+lépés: Nein aufrechterhalten | „Ich verstehe, aber meine Entscheidung bleibt.“
+~~~
+
 Nach jeder Stufe ist Schuldgefühl natürlich und zeigt nicht, dass du etwas Falsches getan hast. Bei vielen Menschen lässt es mit der Zeit und durch Wiederholung nach.
 
 ## Wut und Bedürfnis: die verborgene Botschaft

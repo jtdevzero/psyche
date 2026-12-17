@@ -40,6 +40,17 @@ A kutatásban két arc különül el, és ezt érdemes ismerni, mert a mód mind
 
 [modell] A sématerápiás elmélet ezt a két arcot egy körben fogja össze. A kiváltó helyzet egy kis sértés: kritika, mellőzés, valaki más sikere, egy hibán való rajtakapás. Ez a belső sérülékeny réteget érinti (a „nem vagyok elég” vagy „nem számítok” érzést), és azonnali kellemetlen hullámot kelt: forróság, feszültség, gyomorszorítás. A mód erre az ellenkezőjét kínálja: fölényt, lekicsinylést, irányítást. A feszültség ilyenkor valóban enyhül, hiszen a fájdalom helyét a magabiztosság veszi át. A hatás rövid, mert a sebezhető érzés nem kapott választ.
 
+~~~ábra cycle
+cím: A fölény köre
+leírás: Egy lehetséges kör a sématerápiás elmélet szerint, nem szabály: a fölény pillanatnyi enyhülést ad, de a sebezhető érzés nem kap választ.
+ikon: pajzs
+lépés: Kis sértés | kritika, mellőzés, valaki más sikere
+lépés: Sebezhető érzés | „nem vagyok elég”, forróság, gyomorszorítás
+lépés: Fölény | lekicsinylés, irányítás
+lépés: Rövid enyhülés | a sebezhető érzés nem kapott választ
+lépés: Magány, újabb sértés | a környezet kevésbé keresi, vagy visszavág
+~~~
+
 [modell] Dieckmann és Behary (2015) a sématerápia nézőpontjából, narcisztikus személyiségzavarral élő páciensekről írva azt írja le, hogy a megsértett önképre sebezhető érzelmekkel reagálnak, ezeket azonban gyakran nem mutatják ki. Helyette megküzdési módba lépnek, ilyen az Önfelfújó és az Elterelő öncsillapító, amelyekben a fölényes önmegjelenítés és a kényszeres, függőségszerű viselkedés önszabályozó szerepet tölt be.
 
 [kutatás] Back és munkatársai (2013) két úton írták le, hogyan tartja fenn a nagy énképet az, akinek a fontos: az egyik a csodálat keresése, a másik a rivalizálás, vagyis a vetélytársak lehúzása. A két törekvés pozitívan összefügg, de eltérő következményei vannak, különösen a barátságokban és a párkapcsolatokban. [magyarázat] A mód kérdőívtételei közül a „lenézem a gyengéket” a második irányhoz áll közelebb, a „jobb vagyok, mint a legtöbb ember” inkább az elsőhöz; a kérdőív azonban nem különíti el a kettőt.

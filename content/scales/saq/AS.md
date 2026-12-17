@@ -36,6 +36,16 @@ A szexuális kommunikáció gátja gyakran nem a szavak hiánya, hanem a kimond�
 
 A kör: a vágy vagy igény megjelenik, a gondolat megjelenik („ne legyek nehéz”), az érzés feszültség vagy szégyen, a viselkedés hallgatás, utalgatás vagy igazodás, a következmény pedig az, hogy az igény teljesületlen marad, ami csendes elégedetlenséget szül. A testben ez nyelési gátlásként, mellkasi szorításként, elfordulásként jelentkezhet.
 
+~~~ábra cycle
+cím: A kimondás kockázatának köre
+leírás: Egy lehetséges lefutás, nem szabály: a vágy vagy igény megjelenik, de a kimondás kockázata miatt hallgatás következik, és a teljesületlen igény csendes elégedetlenséget szül.
+lépés: Igény | vágy vagy kívánság megjelenik
+lépés: Gondolat | „ne legyek nehéz”
+lépés: Érzés | feszültség vagy szégyen
+lépés: Viselkedés | hallgatás, utalgatás vagy igazodás
+lépés: Következmény | teljesületlen igény, csendes elégedetlenség
+~~~
+
 [kutatás] Morokoff és munkatársai 1997-ben négy vizsgálatban, összesen 1613 nő bevonásával fejlesztettek szexuális asszertivitás-skálát. Azt találták, hogy a szexuális tapasztalat, a partner rossz válaszától való félelem és az önhatékonyság következetes előrejelzői az asszertivitásnak, és hogy az asszertivitás mérsékelten kapcsolódik a kapcsolati elégedettséghez.
 
 [kutatás] Mallory 2022-es metaanalízise 93 vizsgálat 38 499 fő adatát összegezve pozitív összefüggést talált a szexuális kommunikáció és a kapcsolati (r = 0,37), illetve a szexuális elégedettség (r = 0,43) között; a kommunikáció minősége erősebben függött össze az elégedettséggel, mint a gyakorisága.

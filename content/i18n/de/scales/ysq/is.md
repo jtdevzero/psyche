@@ -33,6 +33,17 @@ Zu den Aussagen gehören zum Beispiel das Ablegen einer Gewohnheit (Trinken, Rau
 
 Der Kern des Schemas ist ein schnelles Feilschen zwischen der Bequemlichkeit des Augenblicks und dem fernen Ziel. Wenn die Aufgabe unangenehm ist, verschiebt sich die Aufmerksamkeit zur bequemeren Möglichkeit, und die Stimme „später“ klingt überzeugend. Das unangenehme Gefühl vergeht, die Aufgabe aber bleibt, und beim nächsten Mal geht das innere Feilschen noch leichter.
 
+~~~ábra cycle
+cím: Der Handel mit dem augenblicklichen Komfort
+leírás: Ein möglicher Verlauf, keine Regel: Bei der unangenehmen Aufgabe bringt die Stimme „später“ Erleichterung, die Aufgabe bleibt, und beim nächsten Mal geht der Handel noch leichter.
+ikon: kor
+lépés: Unangenehme Aufgabe | langweilig, lang oder ungewiss
+lépés: „Später“ | die Aufmerksamkeit rutscht zum Bequemeren
+lépés: Erleichterung | das unangenehme Gefühl verfliegt
+lépés: Die Aufgabe bleibt | Ärger, ein neues unangenehmes Gefühl
+lépés: Leichterer Handel | beim nächsten Mal geht es noch leichter
+~~~
+
 [példa] Jemand macht sich an den Haushalt, öffnet aber in der zweiten Minute das Handy, um nur „kurz auf die Uhr zu schauen“. Eine halbe Stunde später ist die Aufgabe unberührt, und er ist verärgert. Der Ärger ist aber wieder ein unangenehmes Gefühl, das der nächste Blick auf den Bildschirm lindert.
 
 [kutatás] Eine Metaanalyse von 2012 fasste 102 Studien (insgesamt 32 648 Teilnehmende) dazu zusammen, wie Selbstkontrolle als Persönlichkeitsmerkmal mit Verhalten zusammenhängt. Der Effekt lag zwischen klein und mittel, war beim Ausführen erwünschten Verhaltens und beim Zurückhalten unerwünschten Verhaltens ähnlich, variierte aber stark nach Lebensbereich. Der Zusammenhang war bei automatischem Verhalten stärker als bei bewusst gesteuertem. Das Ergebnis gilt auf Gruppenebene und sagt nichts über den Erfolg eines einzelnen Menschen.

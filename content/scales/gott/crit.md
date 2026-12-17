@@ -64,6 +64,14 @@ Az utolsó gondolat a legcsalóbb: attól, hogy valami igaz, a másik még nem b
 
 Kritikát válthat ki a fáradtság, az éhség, a pénzügyi stressz, egy visszatérő téma, vagy a nyilvános megszégyenítés érzése. Fenntartó kör: kritika, védekezés, még szigorúbb kritika. Egy másik kör a halmozódás: nem szólsz a kis dolgokról, majd egyszerre mondod mindet, és a másik támadásnak éli.
 
+~~~ábra cycle
+cím: A kritika fenntartó köre
+leírás: Egy lehetséges, nem szabályszerű kör: a kritikára védekezés jön, a védekezésre pedig még szigorúbb kritika.
+lépés: Kritika | a panasz a személyt éri
+lépés: Védekezés | a másik megvédi magát
+lépés: Szigorúbb kritika | a kérés még mindig nem hallatszik
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** A kritika leggyakrabban a házimunka, a pénz, a figyelem és a szülői teendők körül jelenik meg.

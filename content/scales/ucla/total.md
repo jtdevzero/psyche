@@ -32,6 +32,15 @@ Ami kimarad: a kapcsolataid száma és minősége, a konkrét hiányérzet oka (
 
 [modell] A mechanizmus kör lehet: a magány miatt éberebb és óvatosabb leszel, ezt mások távolságtartásnak olvashatják, ettől kevesebb a kapcsolódás, és a magány tartósabbá válik. A kör bármelyik pontján meg lehet törni: a figyelem, a viselkedés vagy a kapcsolatok szintjén.
 
+~~~ábra cycle
+cím: A magány köre
+leírás: Egy lehetséges kör, nem szabály: a magány éberebbé tesz, ezt mások távolságtartásnak olvashatják, kevesebb lesz a kapcsolódás, és a magány tartósabbá válik.
+lépés: Magány | hiányzik a társaság
+lépés: Éberség | óvatosabb vagy
+lépés: Távolságtartás | mások így olvashatják
+lépés: Kevesebb kapcsolódás | a magány tartósabbá válik
+~~~
+
 [kutatás] Holt-Lunstad és mtsai (2015) metaanalízise szerint a magányosság és a társas elszigeteltség egyaránt összefüggött a korai halálozás nagyobb esélyével (a magányosságnál OR = 1,26, a kontrollált vizsgálatokban); ez átlagos csoportszintű adat.
 
 [magyarázat] Az eredmények főként idősebb, nyugati mintákon születtek; hogy ugyanez pontosan így működik-e nálad, nem tudhatjuk.

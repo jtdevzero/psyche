@@ -74,6 +74,16 @@ Leginkább a vezető nélküli csoportok, a határidők, a krízisek és az olya
 
 Fenntartó kör: átveszed az irányítást, a többiek hagyják, te egyre több terhet viselsz, kimerülsz, ezért még erősebben szorítod a gyeplőt.
 
+~~~ábra cycle
+cím: A vezetői teher köre
+leírás: Egy lehetséges kör, nem ítélet: ha mindent átveszel, a többiek hagyják, te kimerülsz, és még erősebben szorítod a gyeplőt.
+ikon: lanc
+lépés: Átveszed az irányítást | te döntesz mindenről
+lépés: A többiek hagyják | passzívabbá válnak
+lépés: Több teher | egyre többet viselsz
+lépés: Kimerülés | ezért még erősebben szorítasz
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** A „te döntesz mindent” vagy az „én döntök mindent” mintája egyaránt kimerítő; a vezetés itt inkább kölcsönös kezdeményezés.

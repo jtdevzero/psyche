@@ -38,6 +38,16 @@ Huyghebaert-Zouaghi és munkatársai (2024) két diákmintán (középiskolások
 
 [magyarázat] A kör gyakran így zárul: bizonytalanság, óvatosság vagy halogatás, kevesebb sikerélmény, még nagyobb bizonytalanság. A frusztráció így önfenntartóvá válhat.
 
+~~~ábra cycle
+cím: A kompetencia-frusztráció köre
+leírás: Egy lehetséges kör: a bizonytalanság óvatosságot vagy halogatást szül, ettől kevesebb a sikerélmény, és a bizonytalanság még nagyobb lesz.
+ikon: lanc
+lépés: Bizonytalanság | „ez most nem megy”
+lépés: Óvatosság, halogatás | kevesebb kísérlet
+lépés: Kevesebb sikerélmény | nincs, ami cáfolná a kételyt
+lépés: Nagyobb bizonytalanság | a frusztráció önfenntartóvá válik
+~~~
+
 ## Honnan alakulhat ki {d}
 
 A négy tétel nem árulja el az okot. Az alábbiak lehetőségek.

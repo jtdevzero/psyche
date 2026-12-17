@@ -94,6 +94,16 @@ Fenntartó kör: ha a kiállás kedvező fogadtatást kap, erősödik; ha bünte
 
 Az alábbi tartományok házi segédletek a 3–15-ös összegre, nem népességi normák, és a felület inkább az erősségek egymáshoz viszonyított sorrendjét mutatja.
 
+~~~ábra bands
+cím: A Bátorság összegének sávjai
+leírás: Házi segédlet, nem népességi norma: a három tétel 3–15-ös összege 3–7 alacsony, 8–11 közepes, 12–15 magas.
+min: 3
+max: 15
+sáv: 7 | Alacsony | 3–7
+sáv: 11 | Közepes | 8–11
+sáv: 15 | Magas | 12–15
+~~~
+
 **Alacsony (3–7).** A kiállás és a megszólalás ritka vagy nehéz. Ez lehet óvatosság, tapasztalat vagy biztonságot adó stratégia, nem hiba.
 
 **Közepes (8–11).** Van, ahol kiállsz, van, ahol meghúzod magad; a tét és a közeg dönt.

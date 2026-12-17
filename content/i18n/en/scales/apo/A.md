@@ -29,6 +29,15 @@ The questions concern what makes you believe the other person's apology. They sa
 
 The sequence typically looks like this: a mistake or hurt happens, anger, a sense of justice and tension appear in the body, and you wait for a sentence that says whose fault it was. If it does not come, the tension grows, and the argument about who did what starts again. If it comes, the argument often quiets down.
 
+~~~ábra flow
+cím: What the language of taking responsibility waits for
+leírás: Theoretical model. After a mistake, anger and tension arise, and you wait for the sentence that says whose fault it was; if it comes, the argument often calms down, if not, the tension grows.
+lépés: Mistake or hurt | deadline, promise, misunderstanding
+lépés: Tension | anger, a sense of justice in the body
+lépés: The awaited sentence | says whose mistake it was
+lépés: Outcome | it comes: calm; it does not: the argument restarts
+~~~
+
 [kutatás] In four studies, Schumann and Dweck found that whether someone accepts responsibility for an offense is related to how they think about their personality: people who see personality as changeable were more likely to take responsibility, probably because for them the situation is more a chance to grow than a threat. In Schumann and Ross's 2010 study, women apologized more, but also reported more offenses, and the judged severity of the offense predicted the apology.
 
 [modell] Receiving and giving an apology are not the same thing: this score shows what makes you believe someone else's apology, and it does not follow that you apologize this way yourself. Read it together with the other four languages: an 8–0 profile rests on a single element, while a balanced one (around 4) accepts several signals. If the profile is lopsided, the missing languages may be the ones other people use.

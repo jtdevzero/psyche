@@ -94,6 +94,16 @@ A reakciót bizonytalanság, bírálat, veszteség, időnyomás, konfliktus és 
 
 **Aggódás és elkerülés.** A feszültség elkerüléséhez a helyzet halasztása vagy elkerülése enyhülést ad, ami megerősíti az elkerülést. A kör szűkíti az életet.
 
+~~~ábra cycle
+cím: Az aggódás és az elkerülés köre
+leírás: A feszültség elkerüléséhez a helyzet halasztása enyhülést ad, ami megerősíti az elkerülést; a kör szűkíti az életet.
+ikon: kor
+lépés: Aggódás | feszültség a helyzet előtt
+lépés: Elkerülés | halasztás vagy kihagyás
+lépés: Megkönnyebbülés | enyhül a feszültség
+lépés: Erősödő elkerülés | a kör szűkíti az életet
+~~~
+
 **Rágódás.** A negatív gondolatok ismételgetése időlegesen megoldásnak tűnik, de meghosszabbítja a rossz hangulatot.
 
 **Önkritika.** A „miért vagyok ilyen?” gondolat új feszültséget teremt, ami fokozza az érzékenységet.

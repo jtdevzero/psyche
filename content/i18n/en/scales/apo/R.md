@@ -29,6 +29,15 @@ The questionnaire asks what you consider credible when someone apologises to you
 
 [magyarázat] One possible sequence: someone hurts you, tension, anger or sadness appears in your body, and you wait for a sign that the other person sees this too. If the sign comes, you may feel relief; if it doesn't, the feeling may turn toward distrust. In behaviour, this can be that you keep asking, ask for proof of remorse, or withdraw stiffly. So it can also happen that the apology was apparently spoken, but you don't feel it as closed.
 
+~~~ábra flow
+cím: What happens when you wait for the sign
+leírás: One possible course, not a rule: if the other person's felt remorse comes through, relief follows; if it does not, mistrust.
+lépés: Hurt | someone hurt you
+lépés: Feeling | tension, anger or sadness
+lépés: Expected sign | whether the other sees and feels it too
+lépés: Outcome | it comes: relief; it does not: mistrust
+~~~
+
 [kutatás] On the role of emotion, the 2025 meta-analysis by Russell and colleagues, pooling 22 studies, found that expressing emotion in an apology generally promotes forgiveness; however, few studies examined a narrow range of emotions, and few compared different perspectives. In the experiment by Beyens and colleagues, retaliatory aggression was lower against an opponent who had sent an apologetic note, and women (but not men) showed a more favourable implicit attitude toward that opponent.
 
 [magyarázat] These did not study people who "speak the regret language", but the general effect of apology. The role of emotion may therefore be real, but not equally large for everyone.

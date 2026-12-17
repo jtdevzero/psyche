@@ -30,6 +30,14 @@ Ez a skála a kurzushoz készült saját, önreflexiós eszköz az oldalon, nem 
 
 A kiállás egy rövid belső döntési sorban dől el. Először észreveszed, hogy valami nem stimmel (a hozzáállás, az elosztás, a kérés). Aztán megmérlegeled a kimondás árát: ellenállás, kapcsolati feszültség, rossz benyomás. Végül vagy kimondod, vagy lenyeled. [modell] A kimondás jó esetben tisztázhatja a helyzetet, és megtapasztalhatod, hogy a félelem nagyobb volt a valós következménynél, bár ez nem mindig így alakul. A lenyelés rövid távon nyugalmat adhat, de a feszültség és a megoldatlan ügy megmaradhat.
 
+~~~ábra flow
+cím: A kiállás belső döntési sora
+leírás: Rövid belső sor: észreveszed, hogy valami nem stimmel, megméred a kimondás árát, majd kimondod vagy lenyeled. A kimondás tisztázhat; a lenyelés rövid távon nyugalmat adhat, de a feszültség megmaradhat.
+lépés: Észreveszed | valami nem stimmel
+lépés: Mérlegelsz | a kimondás ára: ellenállás, feszültség
+lépés: Kimondod vagy lenyeled | tisztázódik, illetve marad a feszültség
+~~~
+
 [modell] Az önhatékonyság elmélete (Bandura, 1977) szerint a „meg tudom csinálni” érzése nagyrészt a saját, sikeres próbálkozásokból épül. Ebből az következik, hogy a kiállás gyakorlással erősödhet, és a kis lépések is számítanak. Ez elméleti gondolat, nem a kérdőíven mért eredmény.
 
 [kutatás] Tunéziai elsőéves orvostanhallgatókat (125 fő) vizsgált a Rathus-skálával Ben Cherifa és munkatársai (2022). Szerintük az asszertivitás pontszámainak szóródásából 31%-ot az önértékelés, a világos üzenetek küldése (kommunikációs készség), a szorongás vagy lehangoltság és a férfi nem együtt magyarázta.
@@ -82,6 +90,16 @@ Hierarchikus helyzetek (főnök, orvos, idősebb rokon), nyilvános terek, érze
 ## Alacsony, közepes és magas pontszám {d}
 
 A 2,8-as és a 3,8-as vágópont ennek az oldalnak a megegyezése, publikált érték nincs mögötte.
+
+~~~ábra bands
+cím: A kiállás átlagának sávjai
+leírás: Az oldal megegyezése, nem publikált érték: az 1–5-ös átlagon 2,8-ig alacsony, 2,8 és 3,8 között közepes, 3,8-tól magas.
+min: 1
+max: 5
+sáv: 2.8 | Alacsony | 2,8-ig
+sáv: 3.8 | Közepes | 2,8–3,8
+sáv: 5 | Magas | 3,8-tól
+~~~
 
 **Alacsony (2,8 vagy kevesebb).** Gyakran lenyeled a véleményedet vagy az igényedet. Érdemes megnézni, hol okoz ez valódi kárt, és hol választott, békés lépés.
 

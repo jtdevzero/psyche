@@ -51,6 +51,16 @@ Behind well-being you mostly want to rest, to enjoy things and to be occupied wi
 
 The number can fall after a peak period at work, illness, loss or long, poor sleep. The loop: because of low energy, what would recharge you (a walk, meeting someone) falls away, and joy decreases further as a result. The other way around: even a small, successful experience can start things upward.
 
+~~~ábra cycle
+cím: The cycle of energy and joy
+leírás: One possible cycle: low energy means what would recharge you gets skipped, and joy decreases further. In reverse, even one small well-received experience can start things upward.
+ikon: hullam
+lépés: Low energy | tiredness, exhaustion
+lépés: Recharging is skipped | a walk, meeting someone
+lépés: Less joy | well-being keeps falling
+lépés: Even less energy | the cycle restarts
+~~~
+
 ## Areas of life
 
 **Health.** Sleep and movement. **Work.** Load and meaning. **Relationships.** How much shared time there is for the people who matter to you. **Free time.** The presence or absence of things that interest you.

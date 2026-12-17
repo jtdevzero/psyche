@@ -111,6 +111,18 @@ Für den Neun-Aussagen-Durchschnitt nutzt die Seite die orientierenden Grenzen d
 
 Der Code unterscheidet fünf Bänder: bis 1,77 sehr niedrig, 1,78–2,88 niedrig, 2,89–4,66 durchschnittlich, 4,67–5,50 hoch, über 5,50 sehr hoch. In der Oberfläche verwenden wir für die Erklärung davon die Begriffe niedrig, durchschnittlich und hoch.
 
+~~~ábra bands
+cím: Die fünf Richtwertbereiche der UWES-9
+leírás: Die fünf Bereiche des Mittelwerts 0–6: bis 1,77 sehr niedrig, bis 2,88 niedrig, bis 4,66 durchschnittlich, bis 5,50 hoch, darüber sehr hoch. Die Grenzen sind Richtwerte aus der ausländischen Stichprobe des Handbuchs, keine ungarischen Normen.
+min: 0
+max: 6
+sáv: 1,77 | Sehr niedrig | bis 1,77
+sáv: 2,88 | Niedrig | 1,77–2,88
+sáv: 4,66 | Durchschnittlich | 2,88–4,66
+sáv: 5,5 | Hoch | 4,66–5,50
+sáv: 6 | Sehr hoch | über 5,50
+~~~
+
 **Niedrig (2,88 oder weniger).** Die Arbeit lädt selten auf, die Morgen sind schwer. Es kann eine vorübergehende Überlastung sein.
 
 **Mittel (2,89–4,66).** Es gibt gute und schwere Tage.

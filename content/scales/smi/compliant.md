@@ -36,6 +36,17 @@ Az eredményt öt sávba soroljuk; a vágópontok a mi megállapodásaink, nem s
 
 [magyarázat] A kör egy lehetséges leírás. Kiváltó helyzet: valaki kér, elvár vagy neheztel, és te érzed, hogy nemet mondhatnál. Gondolat: „ha nemet mondok, megharagszik, elhagy, megbánt.” Érzés: feszültség, félelem, bűntudat. Test: gyomorszorítás, mély, de rövid légvétel, mosoly, ami nem igazi, a váll előreesik. Viselkedés: igent mondasz, vagy hallgatsz, vagy másra hárítod a döntést. Rövid távú következmény: megkönnyebbülés, hálás tekintet, a feszültség csökken. Hosszú távú következmény: a kimondatlan igény felgyülemlik, a harag nyomot hagy, és a másik nem tudja, hol vannak a határaid.
 
+~~~ábra flow
+cím: Az Alávető mód lépéssora
+leírás: Egy lehetséges leírás, nem mért folyamat: a kiváltó helyzettől az igenig, a rövid távú megkönnyebbülésig és a hosszú távú következményig.
+lépés: Kiváltó | valaki kér, elvár vagy neheztel
+lépés: Gondolat | „Ha nemet mondok, megharagszik.”
+lépés: Érzés | feszültség, félelem, bűntudat
+lépés: Test | gyomorszorítás, rövid légvétel
+lépés: Viselkedés | igen, hallgatás vagy a döntés átadása
+lépés: Következmény | rövid távon enyhülés, hosszú távon felgyülemlő igény
+~~~
+
 [kutatás] Butler és munkatársai 2003-ban két kísérletben ismeretlen nőpárokat kértek meg, hogy egy felkavaró témáról beszélgessenek. Akit arra utasítottak, hogy tartsa vissza az érzelmei kifejezését (expresszív szuppresszió), azzal a beszélgetés kevésbé volt gördülékeny, partnere vérnyomása megemelkedett, a beszélgetés pedig kisebb összhangot (rapport) és kevésbé szoros kapcsolatot eredményezett.
 
 [magyarázat] Ez nem az Alávető mód közvetlen vizsgálata, hanem az érzelmek visszatartásának laboratóriumi hatása. Hozzávetőleg azt mutatja, hogy az engedelmes csend, ami megóvja a nyugalmat, a másik félben is feszültséget kelthet, és a közelséget is csökkentheti. A helyzet és a minta (fiatal női résztvevők, ismeretlenek) különbözik a valós életedtől, ezért csak mérsékelten általánosítható.

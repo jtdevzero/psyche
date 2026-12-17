@@ -27,6 +27,17 @@ Sie zeigt nicht, wem du was schuldest und wann ein Ja berechtigt ist und wann ei
 
 [magyarázat] Der Kreislauf kann sich oft so schließen: Eine Bitte kommt, innerlich kommt das Nein, doch die Vision von Schuld oder Enttäuschung taucht auf, du sagst Ja, danach kommt langsam Anspannung oder Groll, den du am anderen oder an dir selbst abbaust. Währenddessen kann der andere lernen, dass man auf dich zählen kann, und zählt deshalb auch das nächste Mal auf dich. Das Verhalten kann sich so verfestigen.
 
+~~~ábra cycle
+cím: Der Kreislauf des Jasagens
+leírás: Ein möglicher Kreislauf, keine Regel: Der Lohn des Ja (Erleichterung) kommt schnell, sein Preis (Erschöpfung, Ärger) später.
+ikon: ajto
+lépés: Eine Bitte kommt | innen entsteht ein Nein
+lépés: Schuldgefühl | die Vorstellung, zu enttäuschen
+lépés: Du sagst Ja | sofortige Erleichterung
+lépés: Groll | die Anspannung wächst langsam
+lépés: Das Muster festigt sich | beim nächsten Mal zählt man wieder auf dich
+~~~
+
 [kutatás] ElBarazi und Kollegen teilten 2024 an einer privaten Universität in Ägypten 100 Studierende zufällig in zwei Gruppen (50 und 50). Die Versuchsgruppe nahm an acht Sitzungen von je 90 Minuten eines aus einem DBT-Fertigkeitentraining adaptierten Programms teil, das Achtsamkeit, Selbstbehauptung und Problemlösen enthielt. Im Vergleich zur Kontrollgruppe sanken die Maße für Stress (d = 0,52), Angst (d = 0,30) und Depression (d = 0,21) stärker, und der Wert der Rathus-Assertivitätsskala stieg stärker (d = 0,38). Die Effektstärken sind klein oder mittel und die Gruppen klein (50 und 50), deshalb sollte die Verlässlichkeit der kleineren (Depression und Angst) mit Vorsicht behandelt werden.
 
 [magyarázat] Das Programm war ein Paket, keine reine Assertivitätsübung, deshalb lässt sich nicht herausfinden, welcher Bestandteil die Verbesserung brachte. Die Autoren selbst ziehen nur eine vorsichtige Schlussfolgerung: Die Steigerung der Assertivität kann vielleicht helfen. In der Stichprobe waren Studierende, ohne kurze Nachverfolgung, über eine Langzeitwirkung wissen wir also nichts.

@@ -31,6 +31,22 @@ What it does not see: what you are really like in your friends' eyes, how much t
 
 [modell] The ten values of the value circle follow each other in this order: self-direction, stimulation, hedonism, achievement, power, security, conformity, tradition, benevolence, universalism, and then self-direction again. Neighboring values are related, those on opposite sides may clash: benevolence and universalism (self-transcendence) stand opposite power and achievement (self-enhancement).
 
+~~~ábra wheel
+cím: Where benevolence sits on the value circle
+leírás: Theoretical model, not a measured value: the order of the ten values around the circle; universalism is the neighbour of benevolence, power and achievement lie opposite.
+szelet: Self-direction
+szelet: Stimulation
+szelet: Hedonism
+szelet: Achievement | opposite side
+szelet: Power | opposite side
+szelet: Security
+szelet: Conformity
+szelet: Tradition
+szelet: Benevolence | highlighted
+szelet: Universalism | neighbour
+kiemelés: 9
+~~~
+
 ## Where it can come from {d}
 
 Three possible explanations follow. None of them is proven for you, they can mix, and your story may be different.

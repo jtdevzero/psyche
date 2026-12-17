@@ -27,6 +27,17 @@ Die Zahl spiegelt nicht wider, wie selbstständig du im Alltag lebst, und sie is
 
 [modell] Die zehn Werte werden üblicherweise in vier übergeordnete Gruppen geordnet, wie es auch die Anwendung tut: Offenheit für Wandel (Selbstbestimmung, Stimulation, Hedonismus), Selbststärkung (Leistung, Macht), Bewahrung (Sicherheit, Konformität, Tradition) und Selbsttranszendenz (Wohlwollen, Universalismus). Die Selbstbestimmung liegt in der Gruppe Offenheit für Wandel, ihr gegenüber steht die Bewahrung: Deshalb hast du oft das Gefühl, dass Freiheit und Sicherheit, der eigene Weg und die gewohnte Ordnung gegeneinander ziehen.
 
+~~~ábra wheel
+cím: Die vier übergeordneten Wertegruppen
+leírás: Ein theoretisches Modell, kein gemessener Wert: Die zehn Werte ordnen sich in vier Gruppen; Selbstbestimmung gehört zur Offenheit für Wandel, gegenüber der Bewahrung.
+ikon: kor
+szelet: Offenheit für Wandel | Selbstbestimmung, Stimulation, Hedonismus
+szelet: Selbststärkung | Leistung, Macht
+szelet: Bewahrung | Sicherheit, Konformität, Tradition
+szelet: Selbsttranszendenz | Wohlwollen, Universalismus
+kiemelés: 1
+~~~
+
 [kutatás] In drei Untersuchungen hing Selbstbestimmung mäßig mit dem dazu passenden Verhalten zusammen (Bardi und Schwartz, 2003). Der Erklärung nach zeigt sich der Wert dort, wo das Umfeld etwas stark vorschreibt oder verbietet, weniger im Handeln.
 
 [magyarázat] Es kann also vorkommen, dass du auch bei starker Selbstbestimmung regelkonform lebst, zum Beispiel weil dein Arbeitsplatz es verlangt. Der Wert zeigt die Motivation, nicht das äußere Verhalten.

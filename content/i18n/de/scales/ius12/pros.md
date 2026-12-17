@@ -67,6 +67,15 @@ Auslöser: Reisen, Organisation von Feiertagen, bevorstehende Präsentationen, e
 
 Aufrechterhaltender Kreislauf: vorausschauendes Sorgen, Planen, vorübergehende Beruhigung, dann das Auftauchen des nächsten möglichen Fehlers.
 
+~~~ábra cycle
+cím: Der Kreislauf des Vorab-Sorgens
+leírás: Ein möglicher aufrechterhaltender Kreislauf: Auf das Vorab-Sorgen folgt Planen, die Beruhigung ist nur vorübergehend, und der nächste mögliche Fehler taucht auf.
+lépés: Vorab sorgen | eine mögliche Unannehmlichkeit beschäftigt dich
+lépés: Planen | Listen, Ersatzpläne, Kontrolle
+lépés: Vorübergehende Beruhigung | der Plan reicht vorerst
+lépés: Neuer möglicher Fehler | der Plan deckt nicht alles ab
+~~~
+
 ## Lebensbereiche
 
 **Arbeit.** Sorgfältiges Planen ist ein Wert, aber wenn du jede Besprechung zehnmal durchdenkst, bleibt keine Zeit zur Erholung.

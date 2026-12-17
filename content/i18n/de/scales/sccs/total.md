@@ -68,6 +68,14 @@ Die Unsicherheit kann bei einem Rollenwechsel schärfer werden: Umzug, Trennung,
 
 [modell] Ein aufrechterhaltender Kreislauf: Du weißt nicht, was du willst, entscheidest also nach anderen, die Entscheidung ist nicht deine, und so fühlst du dein Leben noch weniger als deins.
 
+~~~ábra cycle
+cím: Der aufrechterhaltende Kreislauf des Selbstbildes
+leírás: Ein möglicher aufrechterhaltender Kreislauf, keine Regel: Wenn du nach anderen entscheidest, fühlt sich das Leben weniger wie dein eigenes an.
+lépés: Unsicherheit | du weißt nicht, was du willst
+lépés: Nach anderen entscheiden | die Entscheidung ist nicht deine
+lépés: Fremdes Leben | du fühlst dein Leben weniger als dein eigenes
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Es ist schwer zu sagen, was du willst, wenn es dir selbst nicht klar ist.

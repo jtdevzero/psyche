@@ -64,6 +64,18 @@ Control most often slips when you are tired, hungry, tense or lonely, and the te
 
 [modell] The cycle: urge, giving in, relief, guilt, bad feeling, another urge. Guilt in this way does not stop you but can lead to giving in again. A lasting cycle is often driven not by missing discipline but by handling the bad feeling.
 
+~~~ábra cycle
+cím: The cycle of giving in
+leírás: A theoretical model, not a rule: after giving in to an urge, guilt and a bad feeling can set off another urge.
+ikon: lanc
+lépés: Urge | the temptation is at hand
+lépés: Giving in | the momentary reward wins
+lépés: Relief | a brief easing
+lépés: Guilt | "I blew it again"
+lépés: Bad feeling | tension, self-criticism
+lépés: Another urge | driven by handling the bad feeling
+~~~
+
 ## Life areas
 
 **Work and study.** Here procrastination and wandering attention stand out most.

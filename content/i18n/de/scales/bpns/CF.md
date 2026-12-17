@@ -31,6 +31,16 @@ Huyghebaert-Zouaghi und Kolleginnen und Kollegen (2024) untersuchten an zwei Sch
 
 [magyarázat] Der Kreis schließt sich oft so: Unsicherheit, Vorsicht oder Aufschieben, weniger Erfolgserlebnisse, noch größere Unsicherheit. So kann die Frustration sich selbst aufrechterhalten.
 
+~~~ábra cycle
+cím: Der Kreislauf der Kompetenzfrustration
+leírás: Ein möglicher Kreislauf: Unsicherheit führt zu Vorsicht oder Aufschieben, dadurch gibt es weniger Erfolgserlebnisse, und die Unsicherheit wird größer.
+ikon: lanc
+lépés: Unsicherheit | „das klappt gerade nicht“
+lépés: Vorsicht, Aufschieben | weniger Versuche
+lépés: Weniger Erfolge | nichts widerlegt den Zweifel
+lépés: Größere Unsicherheit | die Frustration hält sich selbst am Leben
+~~~
+
 ## Woher es kommen kann {d}
 
 Die vier Items verraten die Ursache nicht. Das Folgende sind Möglichkeiten.

@@ -29,6 +29,15 @@ The bands (1–2, 2.5–3.5, 4–5) come from Neff's cut-offs for the full scale
 
 [modell] In Neff's model, the over-identification loop is a fast-spinning process of three steps. The first step is the event: a failure, a criticism, a rejection. The second is the inner reaction: a strong feeling (shame, helplessness, anger) that immediately condenses into a single sentence: "I'm not good enough." The third is narrowing: this sentence does not enter as a feeling but as a fact, and your attention measures every incoming piece of information against it.
 
+~~~ábra flow
+cím: The three steps of over-identification
+leírás: In Neff's model the over-identification loop is a fast-spinning process: an event, an inner reaction, then narrowing, in which the sentence enters as fact.
+ikon: lanc
+lépés: Event | failure, criticism, rejection
+lépés: Inner reaction | shame, helplessness, "I'm not good enough"
+lépés: Narrowing | the sentence enters as fact
+~~~
+
 As attention narrows, the character of your thoughts changes too. Distance is lost ("this is how I feel") and identity takes its place ("this is who I am"). The sentences become more general ("always", "never", "nobody"), and the future gets pulled into the picture ("this will never change"). Meanwhile the body stays tense, which feeds the thoughts further.
 
 [kutatás] In their review, Nolen-Hoeksema and colleagues (2008) argued that rumination predicts the onset of depression more consistently than its duration, that it can erode social support and impair problem solving, and that it may be linked not only to depression but also to anxiety, binge eating, heavy alcohol use and self-harm. They distinguished brooding from more constructive self-reflection.

@@ -78,6 +78,17 @@ Typical situations: a restaurant or buffet, a festive table, watching a film, an
 
 [modell] The maintaining cycle: cues, urge, eating, guilt or a promise ("from tomorrow"), new tension, new cue. Guilt does not brake, it rather drives back into the cycle.
 
+~~~ábra cycle
+cím: The loss-of-control loop
+leírás: One possible course, a theoretical model, not a rule; guilt does not brake, it drives you back into the loop.
+lépés: Cues | a smell, an advert, company
+lépés: Urge | appetite wakes up
+lépés: Eating | the cue is stronger than the intention
+lépés: Guilt or a promise | "from tomorrow"
+lépés: New tension | another cue comes
+kiemelés: 3
+~~~
+
 [kutatás] According to the pooled analysis by Borm and colleagues (2025), binge-eating episodes were consistently preceded by a bad mood, while an improvement in mood after the episode was not clear.
 
 [magyarázat] Binge studies look at stronger cases than what the three grades of the questionnaire measure. Still, a useful question is: what was the mood from which the eating started?

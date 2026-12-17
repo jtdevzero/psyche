@@ -71,6 +71,16 @@ In ihnen steckt viel Wahres: Viele Bräuche sind tatsächlich die Summe langer E
 
 Der aufrechterhaltende Kreislauf: Das Festhalten an der Tradition bringt Anerkennung und Gemeinschaft, das stärkt die Bindung, die Fragen treten dagegen in den Hintergrund. In der Gegenrichtung kann auch die Bescheidenheit selbst zum Kreislauf werden: Wer nicht auffällt, bekommt weniger Rückmeldung und glaubt weniger, dass es sich lohnen würde, das Wort zu ergreifen.
 
+~~~ábra cycle
+cím: Der aufrechterhaltende Kreis der Tradition
+leírás: Theoretisches Modell. Das Bewahren der Tradition bringt Anerkennung und Gemeinschaft, was die Bindung stärkt, während Fragen in den Hintergrund treten.
+ikon: elem
+lépés: Bewahren | Fest, Brauch, Familienereignis
+lépés: Anerkennung, Gemeinschaft | die Tradition gibt Rückmeldung
+lépés: Stärkere Bindung | die Tradition wird noch wichtiger
+lépés: Fragen treten zurück | weniger Zweifel werden ausgesprochen
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Die Traditionen zweier Familien treffen aufeinander: bei wem gefeiert wird, nach welchem Brauch das Kind erzogen wird. Hier besteht die Aufgabe darin, eine neue gemeinsame Tradition zu bilden. Wenn du im Namen der Tradition Zwang, Demütigung oder Gewalt erfährst, ist das kein kultureller Wert, sondern Gefahr.

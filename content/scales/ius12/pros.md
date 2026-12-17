@@ -74,6 +74,15 @@ Kiváltók: utazás, ünnepek szervezése, közelgő bemutatók, orvosi időpont
 
 Fenntartó kör: előre aggódás, tervezés, átmeneti megnyugvás, majd a következő lehetséges hiba felbukkanása.
 
+~~~ábra cycle
+cím: Az előre aggódás köre
+leírás: Egy lehetséges fenntartó kör: az előre aggódást tervezés követi, a megnyugvás átmeneti, és felbukkan a következő lehetséges hiba.
+lépés: Előre aggódás | a lehetséges kellemetlenség foglalkoztat
+lépés: Tervezés | listák, tartalék tervek, ellenőrzés
+lépés: Átmeneti megnyugvás | a terv most elég
+lépés: Újabb lehetséges hiba | a terv nem fed le mindent
+~~~
+
 ## Életterületek
 
 **Munka.** A gondos tervezés érték, de ha minden megbeszélést tízszer átgondolsz, nincs idő a pihenésre.

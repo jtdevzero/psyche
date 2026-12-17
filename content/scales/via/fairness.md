@@ -32,6 +32,15 @@ Nem mutatja meg, hogy mások szerint igazságos vagy-e. Az önbevallás hajlamos
 
 [modell] Szerkesztői modell, nem forrásból átvett leírás: az igazságos mérlegelés három lépésből állhat. Először észreveszed, hogy valakivel másként bánnak. Aztán megkérdezed, miért: van-e észszerű ok, vagy csak szimpátia. Végül ha az ok nem áll meg, cselekszel, akár kellemetlenül is.
 
+~~~ábra flow
+cím: Az igazságos mérlegelés három lépése
+leírás: Szerkesztői modell, nem forrásból átvett leírás: észreveszed az eltérő bánásmódot, megkérdezed az okát, és ha az ok nem áll meg, cselekszel.
+ikon: ter
+lépés: Észreveszem | valakivel másként bánnak
+lépés: Megkérdezem | észszerű ok van, vagy csak szimpátia
+lépés: Cselekszem | ha az ok nem áll meg, akár kellemetlenül is
+~~~
+
 [kutatás] Egy kísérleti vizsgálatban (Sanfey és mtsai, 2003) agyi képalkotással figyelték az ultimátumjáték résztvevőit, akik pénzfelosztási ajánlatokról döntöttek. A méltánytalan ajánlatok az érzelemhez (elülső inzula) és a gondolkodáshoz (dorzolaterális prefrontális kéreg) köthető területeket is aktiválták, az inzulában erősebben azoknál az ajánlatoknál, amelyeket elutasítottak.
 
 [magyarázat] Ez nem a te igazságérzeted térképe, csak annyit jelez, hogy az igazságtalanság észlelése testi-érzelmi folyamat is, nem csak elvi megfontolás. Ezért is lehet, hogy az igazságosság dühöt vagy kényelmetlenséget vált ki.

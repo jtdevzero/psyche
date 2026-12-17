@@ -51,6 +51,16 @@ Hinter dem Wohlbefinden steht meist, dass du dich ausruhen, dich freuen und dich
 
 Die Zahl kann nach einer Hochphase bei der Arbeit, nach Krankheit, Verlust oder langem schlechtem Schlaf sinken. Der Kreislauf: Wegen der geringen Energie fällt weg, was dich aufladen würde (ein Spaziergang, ein Treffen), und dadurch nimmt die Freude weiter ab. Umgekehrt: Auch ein kleines, gelungenes Erlebnis kann etwas nach oben in Gang bringen.
 
+~~~ábra cycle
+cím: Der Kreislauf von Energie und Freude
+leírás: Ein möglicher Kreislauf: Bei wenig Energie entfällt, was dich aufladen würde, und die Freude sinkt weiter. Umgekehrt kann schon ein kleines gelungenes Erlebnis nach oben führen.
+ikon: hullam
+lépés: Wenig Energie | Müdigkeit, Erschöpfung
+lépés: Aufladendes entfällt | ein Spaziergang, ein Treffen
+lépés: Weniger Freude | das Wohlbefinden sinkt weiter
+lépés: Noch weniger Energie | der Kreislauf beginnt von vorn
+~~~
+
 ## Lebensbereiche
 
 **Gesundheit.** Schlaf und Bewegung. **Arbeit.** Belastung und Sinn. **Beziehungen.** Wie viel gemeinsame Zeit auf die Menschen entfällt, die dir wichtig sind. **Freizeit.** Das Vorhandensein oder Fehlen von Dingen, die dich interessieren.

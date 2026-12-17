@@ -112,6 +112,14 @@ It is worth looking at the SES value together with the two inhibition scales: yo
 
 Besides the accelerator (SES), two brakes appear in the model: one is fear of failure (SIS1), the other is the perception of the environment and consequences (SIS2). Because they fluctuate independently of one another, the three values say something separately, but nothing when added up. A strong brake can accompany a high SES, and in that case arousal starts easily, but also gets stuck quickly.
 
+~~~ábra wheel
+cím: The three scales of dual control
+leírás: A theoretical model: the SES is the accelerator, SIS1 and SIS2 are two brakes; the three values each say something separately and should not be added up.
+szelet: SES | accelerator, the build-up of arousal
+szelet: SIS1 | brake: fear of failure
+szelet: SIS2 | brake: awareness of surroundings and consequences
+~~~
+
 ## Cases
 
 Dániel, Márk and Tamás are fictional characters, they do not stand for real people. It may be different for you.

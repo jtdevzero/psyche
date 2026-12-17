@@ -59,6 +59,15 @@ Két szükséglet ütközhet: a gondoskodás a hozzátartozókról és a megbíz
 
 Beteg gyerek, iskolai szünet, szülő ápolása, költözés, kimondatlan vita a pároddal. Ide tartoznak a kiszámíthatatlan helyzetek is: egy váratlan hívás az iskolából vagy a kórházból. A fenntartó kör: az otthoni gond átszivárog a munkába, a munkahelyi teljesítmény romlik, ettől szorongsz, és a szorongás még jobban lefoglalja a figyelmedet otthon és a munkában is.
 
+~~~ábra cycle
+cím: Amikor az otthoni gond átszivárog a munkába
+leírás: Egy lehetséges kör, nem szabály. Az otthoni gond a munkába szivárog, a teljesítmény romlik, ettől szorongsz, és a szorongás még jobban lefoglalja a figyelmedet.
+lépés: Otthoni gond | beteg gyerek, kimondatlan vita
+lépés: Átszivárog a munkába | a figyelem megoszlik
+lépés: Romló teljesítmény | a munkában is nyomot hagy
+lépés: Szorongás | lefoglalja a figyelmet otthon és a munkában
+~~~
+
 ## Életterületek
 
 **Munka:** késések, elmaradt feladatok, csökkent figyelem. **Párkapcsolat:** az otthoni teher elosztásáról szóló viták hatással vannak a munkára. **Gyerekek vagy idősek:** a gondozás időigénye kiszámíthatatlan lehet. **Egészség:** a tartós feszültség alvásra és energiára is hat. **Távmunka:** az otthoni és a munkahelyi határ elmosódhat, ezért érdemes tudatosan kijelölni a munkaidő kezdetét és végét, és megbeszélni a családdal, mikor vagy elérhető. **Barátok és közösség:** ha a barátaidnak nem tudod elmondani, mi zajlik otthon, a teher egyedül marad rajtad.

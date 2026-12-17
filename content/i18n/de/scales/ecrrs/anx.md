@@ -76,6 +76,17 @@ Typische Auslöser: eine unbeantwortete Nachricht, die Beschäftigung des andere
 
 Der aufrechterhaltende Kreislauf: Signal, Sorge, Suche nach Bestätigung, kurze Beruhigung, dann bringt das nächste Schweigen wieder Unruhe. Der andere erlebt das Suchen manchmal als Druck und zieht sich dadurch tatsächlich zurück.
 
+~~~ábra cycle
+cím: Der aufrechterhaltende Kreislauf der Angst
+leírás: Ein möglicher Verlauf, keine Regel: vom Signal über Sorge und Suche nach Bestätigung zur kurzen Beruhigung, die das nächste Schweigen wieder unterbricht.
+ikon: kor
+lépés: Signal | unbeantwortete Nachricht, der andere ist beschäftigt
+lépés: Sorge | die Unsicherheit wird stärker
+lépés: Bestätigung suchen | nachfragen, kontrollieren
+lépés: Kurze Beruhigung | Entspannung
+lépés: Nächstes Schweigen | erneut Unruhe
+~~~
+
 ## Lebensbereiche
 
 **Mutter, Vater.** Angst vor den Eltern ist nicht dasselbe wie Liebe. Dazu kann das Gefühl gehören, alles getan zu haben und trotzdem nicht geschätzt zu werden, oder dass familiäre Nähe an Bedingungen geknüpft ist.

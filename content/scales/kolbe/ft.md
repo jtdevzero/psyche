@@ -36,6 +36,16 @@ Ebből nem derül ki, mennyire vagy lelkiismeretes, kényszeres vagy ügyes szer
 
 [modell] Egy lehetséges kör: a rend csökkenti a bizonytalanságot, ettől hatékony vagy, ezért még jobban ragaszkodsz a rendszerhez, így a váratlan változás egyre nehezebb. Ellenkező oldalon, aki ebben a módban ellenálló, az lehet, hogy a megkötést érzi tehernek, sok szálon fut egyszerre, és sok félkész dolgot hagyhat maga mögött.
 
+~~~ábra cycle
+cím: A rend köre
+leírás: Egy lehetséges kör, nem szabály. A rend csökkenti a bizonytalanságot, ettől hatékony vagy, és még jobban ragaszkodsz a rendszerhez, így a váratlan változás egyre nehezebb.
+lépés: Rend | lista, mappa, ütemterv
+lépés: Kisebb bizonytalanság | tudod, mi következik
+lépés: Hatékonyság | a lépések logikusan követik egymást
+lépés: Ragaszkodás a rendszerhez | még több rend
+lépés: Nehezebb változás | a váratlan egyre jobban zavar
+~~~
+
 [modell] A Kolbe-féle felfogásban a Rendszerező és a rugalmas, sok szálon futó stílus egyaránt értékes; a feszültség a keveredésükből adódik. Egy csapatban, ahol az egyik tag listát ír, a másik rögtönöz, a közös tempó megtalálása a feladat.
 
 [kutatás] A több médiát párhuzamosan használók zavaróinger-érzékenységét egy 2009-es kísérletsorozat (Ophir és mtsai) mutatta ki, egy későbbi két ismétlést és metaanalízist tartalmazó közlemény (Wiradhany és Nieuwenstein, 2017) viszont kétségbe vonta az összefüggést laboratóriumi feladatokban.

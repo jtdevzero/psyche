@@ -103,6 +103,16 @@ Sensitive points are shift work, the arrival of a small child, travel, phone use
 
 The limits are local conventions, not norms.
 
+~~~ábra bands
+cím: The three ranges of quality time
+leírás: A local convention, not a published cut-off: 0–3 points rare, 4–8 medium, 9–12 frequent. No range is a value or a flaw; because of the forced choice, the five languages always add up to 30.
+min: 0
+max: 12
+sáv: 4 | Rare | 0–3
+sáv: 9 | Medium | 4–8
+sáv: 12 | Frequent | 9–12
+~~~
+
 **Rare (0–3).** Shared time was rarely your first choice. Other channels may be stronger, or togetherness may not be something you are missing right now.
 
 **Medium (4–8).** Attention and shared time are important, but not the only important thing. This is the most common range.

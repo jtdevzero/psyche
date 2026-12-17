@@ -67,6 +67,15 @@ Triggers: travel, organising holidays, upcoming presentations, a medical appoint
 
 Maintaining cycle: forward worry, planning, temporary calm, then the appearance of the next possible mistake.
 
+~~~ábra cycle
+cím: The cycle of worrying ahead
+leírás: One possible maintaining cycle: worrying ahead is followed by planning, the reassurance is temporary, and the next possible mistake appears.
+lépés: Worrying ahead | a possible unpleasantness occupies you
+lépés: Planning | lists, backup plans, checking
+lépés: Temporary reassurance | the plan seems enough for now
+lépés: Another possible mistake | the plan does not cover everything
+~~~
+
 ## Areas of life
 
 **Work.** Careful planning is a value, but if you think over every meeting ten times, there is no time for rest.

@@ -83,6 +83,16 @@ It becomes noticeable when work or study coincides with an upset stretch: during
 
 The most common maintaining cycle: upset, attention narrows, the work doesn't progress, this increases tension, and meanwhile the belief "I'm not good" also gets stronger.
 
+~~~ábra cycle
+cím: The loop of distress and work
+leírás: An illustrative model, not measured data: distress narrows attention, work stalls, tension rises, and the belief "I am no good" grows stronger.
+lépés: Distress | a strong unpleasant state
+lépés: Narrowing attention | part of it follows the feeling
+lépés: Work falls behind | the task does not progress
+lépés: Tension rises | pressure, a deadline
+lépés: "I am no good" | the belief gets stronger
+~~~
+
 ## Areas of life
 
 **Work.** Here the difficulty is most obvious: slipping deadlines, mistakes, hasty emails, and the fact that catching up afterward takes longer than the original task did. Many people regularly compensate with overtime, which in the longer run can also prepare burnout.

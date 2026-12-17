@@ -40,6 +40,16 @@ Fontos elhatárolás: a harag nem azonos az erőszakkal vagy a kontrollal. A har
 
 [magyarázat] A kitörés után sokaknál megkönnyebbülés jön, majd bűntudat vagy szégyen. Ezt a Büntető szülő mód felerősítheti: „látod, milyen vagy.” A szégyen sebezhetőbbé tehet, a sebezhetőség pedig újabb harag alapja lehet, így zárulhat be a kör.
 
+~~~ábra cycle
+cím: A harag és a szégyen köre
+leírás: Elméleti modell. A kitörés vagy a visszafojtott hallgatás után megkönnyebbülés, majd bűntudat vagy szégyen jön; a szégyen sebezhetőbbé tesz, és újabb harag alapja lehet.
+lépés: Igazságtalanság érzete | a szükségleted nem számít
+lépés: Gyors testi válasz | szorító állkapocs, gyorsuló pulzus
+lépés: Kitörés vagy hallgatás | gyakran megkönnyebbülés követi
+lépés: Bűntudat, szégyen | „látod, milyen vagy”
+lépés: Sebezhetőség | újabb harag alapja
+~~~
+
 [kutatás] Lobbestael és munkatársai 2005-ben tizenhat borderline, tizenhat antiszociális személyiségzavarral élő és tizenhat egészséges résztvevőt hasonlítottak össze sémamód-kérdőívvel. Mindkét betegcsoportnál négy kóros mód vált jellemzővé, köztük a Dühös gyermek. A minta kicsi volt, és klinikai.
 
 [kutatás] Dunne és munkatársai 208 férfi fogvatartottal végzett vizsgálatában a korai maladaptív sémák összefüggtek az agresszióval, de miután a sémamódokat is figyelembe vették, a sémák már nem magyaráztak külön szórást. Három mód, az Elszabadult gyermek, az Impulzív gyermek és a Támadó jósolta az agressziót. Lewis és munkatársai 59 férfi, pszichiátriai kezelés alatt álló forenzikus beteg körében azt találták, hogy a kérdőíves (SMI) és a megfigyelői (ápolói) módbecslés gyengén függött össze, és a megfigyelői értékelésű Dühös gyermek mód a követési hónapban előre jelezte az agressziót, ahogy várták. Váratlanul az önbeszámolt (SMI) Dühös gyermek mód is összefüggött az agresszióval (az absztrakt az irányt nem részletezi), miközben az önbeszámolt és a megfigyelői mérés egyébként gyengén egyezett.

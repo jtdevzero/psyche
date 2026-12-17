@@ -36,6 +36,19 @@ Az itteni mondatok házi fordítások; magyar hitelesítő vizsgálatot nem tal�
 
 [modell] Duckworth elmélete szerint a hosszú távú siker két elemen áll: a figyelem hosszan tartó irányán és a nehézségek közben megmaradó erőfeszítésen. A kettő különbözhet, így négy minta rajzolódhat ki: ha az érdeklődés állandósága és az erőfeszítés is magas, mélyen elmerülsz egy dologban; ha az erőfeszítés magas, de az érdeklődés alacsony, szorgalmas vagy, de sokfelé nyitsz; ha fordítva, egy dolog mellett maradsz, de lassan haladsz; ha mindkettő alacsony, még keresed az irányt.
 
+~~~ábra matrix
+cím: A kitartás két tengelye
+leírás: Elméleti modell, nem mért érték. A négy minta az érdeklődés állandósága és az erőfeszítés kitartása szerint rajzolódik ki; a kiemelt negyedben mindkettő magas.
+ikon: kompasz
+x: Az érdeklődés állandósága
+y: Az erőfeszítés kitartása
+negyed: Szorgalmas, sokfelé nyitó | magas erőfeszítés, alacsony állandóság
+negyed: Mély elmerülés | mindkettő magas
+negyed: Még keresed az irányt | mindkettő alacsony
+negyed: Egy dolog mellett maradó, lassan haladó | magas állandóság, alacsony erőfeszítés
+kiemelés: 2
+~~~
+
 [kutatás] Jachimowicz és munkatársai 127 vizsgálat (n = 45 485) metaanalízise szerint a grit és a teljesítmény kapcsolata nagyobb azokban a vizsgálatokban, ahol a résztvevők szenvedélyesebbek voltak az adott területen. Ez azt jelzi, hogy a tartós erőfeszítésnek a célhoz való érzelmi kötődés is feltétele lehet.
 
 [magyarázat] A kitartás nem csak akaraterő: az is számít, mit tartasz értékesnek, és milyen támogatást kapsz. A szerzők szerint a Grit-S maga is csak a kitartást fogja meg, a szenvedélyt nem.
@@ -115,6 +128,16 @@ Az érdeklődés állandóságát megingatják az unalom, az új lehetőségek, 
 ## Alacsony, közepes és magas pontszám {d}
 
 A három tartomány az oldal kényelmi felosztása; népességi mérce nincs mögötte.
+
+~~~ábra bands
+cím: A Grit-S három sávja
+leírás: Helyi beosztás, nem publikált határérték: 3 alatt alacsonyabb, 3 és 4 között közepes, 4-től magasabb átlag az 1–5-ös skálán. Egyik sáv sem rangsor.
+min: 1
+max: 5
+sáv: 3 | Alacsonyabb | 3 alatt
+sáv: 4 | Közepes | 3–4
+sáv: 5 | Magasabb | 4-tól
+~~~
 
 **Alacsonyabb (3 alatt).** Sűrűn cserélsz célt, vagy nehezen jutsz el a végéig. Lehet, hogy ez keresés is.
 

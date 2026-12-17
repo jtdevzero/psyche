@@ -23,6 +23,15 @@ The number therefore does not prove that you pay attention well, only that in yo
 
 Regulating attention consists of several parts: you choose the target (breath, sole of the foot, hand), you sustain it, you notice the wandering, and you kindly bring it back. Most of the practice is the last two steps, that is, noticing the wandering and returning.
 
+~~~ábra cycle
+cím: The cycle of regulating attention
+leírás: Regulating attention has four parts: you choose a target, sustain it, notice the mind wandering, and bring it back.
+lépés: Choosing the target | breath, soles, hand
+lépés: Sustaining | attention stays on the body
+lépés: Noticing the drift | you realise you were elsewhere
+lépés: Gentle return | you bring attention back
+~~~
+
 [kutatás] In the randomised experiment by Mrazek and colleagues, a brief mindfulness training improved working memory and reduced mind-wandering (Mrazek et al., 2013). Haase and colleagues found reduced right anterior insula and cingulate activation during an unpleasant breathing load in a military group receiving 20 hours of mindfulness-based training (Haase et al., 2016).
 
 [magyarázat] These suggest that practising attention may have an effect on the processing of unpleasant inner stimuli. They are studies with control groups, but on a special sample or task, so they do not tell you how much you would improve in your everyday life.

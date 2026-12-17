@@ -25,6 +25,15 @@ Sie sieht nicht, ob du eine konkrete Kränkung vergeben hast, und auch nicht, ob
 
 [modell] Der Prozess ist meist keine einzelne Entscheidung. Zuerst geschieht die Verletzung, dann kommen Schmerz, Wut und das Erleben von Ungerechtigkeit. Es folgt die Verarbeitung: Du verstehst, was geschehen ist und was es für dich bedeutete. Oft lässt danach die Wut nach, der Rachewunsch erlischt, und du denkst an den anderen nicht mehr nur aufgrund der Kränkung, die Reihenfolge ist aber nicht streng. Das dauert manchmal Monate, manchmal Jahre, und es kann sein, dass es nie kommt.
 
+~~~ábra flow
+cím: Der nicht gerade Weg der Vergebung
+leírás: Eine mögliche, nicht strenge Reihenfolge: Kränkung, Schmerz und Wut, Verarbeitung, dann lässt die Wut nach. Das kann Monate oder Jahre dauern, und vielleicht kommt es nie.
+lépés: Kränkung | was geschehen ist
+lépés: Schmerz, Wut | das Erleben von Ungerechtigkeit
+lépés: Verarbeitung | du verstehst, was geschah und was es bedeutete
+lépés: Die Wut lässt nach | der Rachewunsch verblasst
+~~~
+
 [modell] Die Literatur unterscheidet die entscheidungsbasierte Vergebung (du entscheidest, nicht zu vergelten und dich dem anderen gegenüber anders zu verhalten) von der emotionalen Vergebung (Wut, Bitterkeit und Angst nehmen wirklich ab). Die beiden Prozesse gehen nicht unbedingt zusammen und können ein unterschiedliches Tempo haben (Worthington et al., 2007). Es ist also kein „Betrug“, wenn die Entscheidung vor dem Gefühl da ist, und kein Scheitern, wenn das Gefühl noch auf sich warten lässt.
 
 [kutatás] Laut einer Metaanalyse (Fehr et al., 2010; 175 Studien, 26 006 Teilnehmende) hing Vergebung am stärksten mit Empathie (r = 0,51), Entschuldigung (0,42) und Wut (−0,41) zusammen, und negativ mit der Wahrnehmung böser Absicht (−0,49). Das Geschlecht hatte keinen Einfluss, das Alter einen vernachlässigbaren.

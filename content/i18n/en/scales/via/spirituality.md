@@ -68,6 +68,15 @@ The fourth and fifth sentences can distort: spirituality is not a moral ranking.
 
 [modell] The building cycle: practice – calm – experience of meaning – more practice. The withdrawing cycle: doubt – silence – loneliness – even more doubt. "Spiritual bypassing" is also possible: you refer to a greater meaning and do not deal with the concrete pain.
 
+~~~ábra cycle
+cím: The building cycle
+leírás: One possible cycle: practice brings calm, calm brings a sense of meaning, and the sense of meaning leads to more practice.
+lépés: Practice | prayer, silence, nature, caring
+lépés: Calm | rhythm and calm
+lépés: Sense of meaning | feeling part of something larger
+lépés: More practice | the cycle starts again
+~~~
+
 ## Areas of life
 
 **Partnership.** Different worldviews can bring dispute or enrichment. A conversation about shared values can bring you closer.

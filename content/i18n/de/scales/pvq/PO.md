@@ -102,6 +102,15 @@ Eine Form des aufrechterhaltenden Kreislaufs: Das Streben nach Kontrolle schafft
 
 So liest du es: Nimm den Durchschnitt deiner beiden Macht-Items und ziehe davon deinen Durchschnitt über alle 21 Items ab. Beispiel: Lauten deine Antworten auf die Macht-Items 3 und 4 (Durchschnitt 3,5) und liegt dein Durchschnitt über alle 21 Items bei 4,2, ergibt das −0,7: Macht liegt gerade unter deinen übrigen Werten. Liegt dein eigener Durchschnitt bei 3,0, sind dieselben 3,5 schon +0,5: Die Wichtigkeit von Macht wird an deinen übrigen Werten gemessen, nicht an deiner Antwortgewohnheit. Die Grenzen der drei Bereiche sind eine hausinterne Vereinbarung.
 
+~~~ábra flow
+cím: So liest du den Macht-Wert
+leírás: Das Beispiel des Kapitels: Die beiden Macht-Items haben den Durchschnitt 3,5, der Durchschnitt über alle 21 Items ist 4,2, die Differenz beträgt −0,7, Macht liegt also unter deinen anderen Werten.
+lépés: Durchschnitt der zwei Items | 3 und 4, Durchschnitt 3,5
+lépés: Dein eigener Durchschnitt | 4,2 über alle 21 Items
+lépés: Differenz | 3,5 − 4,2 = −0,7
+lépés: Lesart | Macht liegt unter deinen anderen Werten
+~~~
+
 **Niedrig (unter −0,5).** Bei dir spielen Rang und Vermögen eine bescheidenere Rolle. Oft bedeutet das Gelassenheit gegenüber Status, manchmal aber auch, dass dein eigenes Wort nicht zum Vorschein kommt.
 
 **Mittel (zwischen −0,5 und +0,5).** Er treibt dich weder an, noch schreckt er dich: Macht nimmt etwa so viel Platz ein wie die anderen Werte im Durchschnitt.

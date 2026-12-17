@@ -66,6 +66,17 @@ Aufschieben zeigt sich am häufigsten bei langweiligen Aufgaben, bei Aufgaben mi
 
 [modell] Der Kreislauf schließt sich so: Die Aufgabe belastet dich, du vermeidest sie, kurze Zeit geht es dir besser, dann nähert sich die Frist, die Angst wächst, du erledigst sie hastig oder in schlechterer Qualität, dann bekommst du Schuldgefühle, die den Start bei der nächsten Aufgabe noch schwerer machen.
 
+~~~ábra cycle
+cím: Der Kreislauf des Aufschiebens
+leírás: Ein möglicher Verlauf, ein theoretisches Modell, keine Regel; die kurze Erleichterung hält das Muster aufrecht.
+ikon: kor
+lépés: Die Aufgabe lastet auf dir | unangenehm, groß oder ungewiss
+lépés: Du vermeidest sie | du fühlst dich eine Weile besser
+lépés: Die Frist rückt näher | die Angst steigt
+lépés: Du hetzt | schlechtere Qualität
+lépés: Schuldgefühl | der Start der nächsten Aufgabe fällt schwerer
+~~~
+
 [kutatás] Nach der Metaanalyse von Sirois und Monaghan, die 36 Querschnittsstichproben (insgesamt 8603 Personen) untersucht, ging chronisches Aufschieben mit schwächerer selbst eingeschätzter Gesundheit einher (im Durchschnitt r = 0,21), und das wurde teilweise durch Stress erklärt.
 
 [magyarázat] Die Daten zeigen nicht, dass das Aufschieben das Gesundheitsproblem verursacht; es kann sein, dass die Belastung beides beeinflusst.

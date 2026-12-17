@@ -33,6 +33,18 @@ The ECR-R items are about the partner ("my partner…"), so the scale measures r
 
 [modell] The loop usually runs like this. A cue (a late reply, a short sentence, a booked-up weekend) → a thought ("Something is wrong with me", "I'm not important to them anymore") → a feeling (restlessness, tightness, anger) → a bodily signal (racing heart, a knotted stomach, trouble sleeping) → behavior (checking, asking, seeking contact, or a hurt silence) → a consequence (the other person reassures you or withdraws, and the loop gets stronger).
 
+~~~ábra cycle
+cím: The cycle of attachment anxiety
+leírás: One possible course, not a rule: from the cue through thought, feeling and bodily signal to behavior and a consequence that strengthens the loop again.
+ikon: kor
+lépés: Cue | a late reply, a short sentence, a booked-up weekend
+lépés: Thought | "Something is wrong with me"
+lépés: Feeling | restlessness, tightness, anger
+lépés: Bodily signal | racing heart, a knotted stomach
+lépés: Behavior | checking, asking, a hurt silence
+lépés: Consequence | the other reassures you or withdraws
+~~~
+
 [modell] Researchers of attachment theory call the anxious way of functioning a hyperactivating strategy: the seeking of closeness intensifies, attention narrows to the other person's availability, and threat appears quickly and vividly. According to Mikulincer and Shaver's review article, attachment insecurity is a significant contributor to mental disorders, and strengthening security may help improvement (Mikulincer and Shaver, 2012). The review does not prove the direction of the relationship, and it does not mean that anxious attachment would be the "cause" of any illness.
 
 [példa] Sándor is left alone that evening because of his partner's work dinner. In the first hour all that happens is that he misses her. In the second hour he already thinks she is staying there on purpose. In the third he writes a short, accusing message, which he regrets in the morning.

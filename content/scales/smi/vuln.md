@@ -36,6 +36,16 @@ Az öt tétel közül az utolsó (a félelem az elhagyástól) átfed az Elhagya
 
 A kör lépései általában ezek. Egy kiváltó helyzet (elmaradt találkozó, kritika, csend a telefonban) jelez valamit az elutasításról vagy a távolságról. Utána jön a testi hullám: szorítás a mellkasban, gombóc, üresség a gyomorban, fáradtság. Megjelenik egy gondolat („úgysem számítok”). Majd a viselkedés: bezárkózás, ragaszkodás, ismételt üzenetírás, vagy éppen a nyugodtnak látszó visszavonulás. A következmény gyakran megerősíti az eredeti jóslatot: aki visszahúzódik, azt kevésbé keresik, aki sokat ír, azt a másik néha túlzottnak érzi.
 
+~~~ábra cycle
+cím: A Sebezhető gyermek módjának köre
+leírás: Egy lehetséges lefutás, nem szabály: a kiváltó helyzet után testi hullám, gondolat és viselkedés következik, a következmény pedig gyakran megerősíti az eredeti jóslatot.
+lépés: Kiváltó helyzet | elmaradt találkozó, kritika, csend a telefonban
+lépés: Testi hullám | szorítás a mellkasban, gombóc, üresség
+lépés: Gondolat | „úgysem számítok”
+lépés: Viselkedés | bezárkózás, ragaszkodás, ismételt üzenet
+lépés: Következmény | megerősíti az eredeti jóslatot
+~~~
+
 [kutatás] Hawkley és Cacioppo áttekintése szerint a magány fokozza az éberséget a társas veszélyjelekre és a sérülékenység érzését, ugyanakkor az újrakapcsolódás vágyát is felkelti. Spithoven és munkatársai áttekintése leírja, hogy a magányosak a társas fenyegető jelekre jobban figyelnek, ellenségesebb szándékot olvasnak ki, és elutasításra számítanak. Eisenberger a saját kutatási programját összefoglalva amellett érvel, hogy a társas és a testi fájdalom részben közös idegi területekre épül; ez a szerző saját vonalának összegzése, ezért óvatosan olvasd.
 
 [magyarázat] Mindez magyarázhatja, miért olyan valóságos testi élmény egy elutasító üzenet, és miért olvasod tovább a csendet rosszabbul, mint amilyen. A kutatások csoportszintűek és magányra, elutasításra vonatkoznak: a Sebezhető gyermek mód nem azonos a magánnyal, de a kettő érintkezik.

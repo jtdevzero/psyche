@@ -68,6 +68,15 @@ SIS2 tritt typischerweise an einem fremden Ort, zwischen dünnen Wänden, neben 
 
 [modell] Der Kreis: Ich nehme ein Gefahrensignal wahr, die Aufmerksamkeit wendet sich ab, die Erregung sinkt, und ich werte das als Rückmeldung, dass es „wirklich keine gute Idee war“. Breche ich die Situation ab, vergeht die Gefahr, und die Erleichterung verstärkt die nächste Vorsicht. Bringe ich die äußeren Bedingungen in Ordnung (eine abschließbare Tür, Schutz, ein offenes Gespräch), schwächt sich der Kreis oft von selbst ab.
 
+~~~ábra cycle
+cím: Der Kreis äußerer Gefahrensignale
+leírás: Theoretisches Modell. Beim Gefahrensignal wendet sich die Aufmerksamkeit ab und die Erregung sinkt; die Erleichterung nach dem Abbruch verstärkt die nächste Vorsicht. Werden die äußeren Bedingungen geordnet, kann der Kreis schwächer werden.
+lépés: Gefahrensignal | die Situation ist „nicht passend“
+lépés: Die Aufmerksamkeit wendet sich ab | die Erregung sinkt
+lépés: Abbruch | die Gefahr vergeht
+lépés: Erleichterung | verstärkt die nächste Vorsicht
+~~~
+
 [kutatás] Nach Bancroft und Kollegen ging ein hohes SIS1, das eng mit Erektionsschwierigkeiten zusammenhängt, bei schwulen Männern unerwartet auch mit längerfristigem Risiko einher; ein niedriges SIS2 dagegen mit riskanterem Sex.
 
 [magyarázat] Das heißt, die beiden Bremsen wirken auf unterschiedliche Weise und lassen sich nicht unter einer Zahl zusammenfassen.

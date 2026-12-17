@@ -63,6 +63,17 @@ These are healthy versions, but they have a shadow side: "I can do it" sometimes
 
 [modell] The sense of competence tends to stir with new tasks, evaluation, an unexpected problem and comparison. The favorable version of the maintaining loop: challenge, effort, progress, a reinforcing experience, a new challenge. If this loop is interrupted, for example because the tasks are too easy or too hard, the feeling fades.
 
+~~~ábra cycle
+cím: The favourable cycle of competence
+leírás: A theoretical model: challenge, effort, progress and a confirming experience are followed by a new challenge. If tasks are too easy or too hard, the cycle breaks and the feeling fades.
+ikon: kompasz
+lépés: Challenge | a task that seems solvable
+lépés: Effort | you work on it
+lépés: Progress | you see yourself moving forward
+lépés: Confirming experience | the sense of competence grows
+lépés: New challenge | the cycle starts again
+~~~
+
 A high score can also be fragile: if it is tied to a success, it can collapse at the first failure. In that case the more stable foundation is the process, the learning, and not the result.
 
 ## Areas of life

@@ -25,6 +25,15 @@ Das Ergebnis zeigt nicht, ob deine Ratschläge gut sind, ob andere dich wirklich
 
 [modell] Im Alltag ist Perspektive ein Schritt Abstand: Du stehst nicht mitten in der Szene, sondern etwas weiter außen, von wo aus Einzelheiten und Proportionen zu sehen sind. Dann gibt es weniger „immer“ und „nie“ und mehr „Was verlangt diese Situation?“. Ratgeben ist die sichtbare Seite der Stärke, doch die Arbeit im Hintergrund besteht aus Fragen, Abwägen und daraus, dir Unsicherheit zu erlauben.
 
+~~~ábra flow
+cím: Ein Schritt Abstand
+leírás: Theoretisches Modell, kein Messwert: Tritt man aus der Mitte der Szene einen Schritt zurück, zeigen sich andere Proportionen.
+ikon: szem
+lépés: Mitten in der Szene | Details verschlingen dich, viel „immer“ und „nie“
+lépés: Ein Schritt Abstand | du stehst etwas weiter außen
+lépés: Überblick | die Proportionen werden sichtbar: „was verlangt diese Situation?“
+~~~
+
 [kutatás] Grossmann und Kross (2014) fanden in drei Experimenten mit 693 Teilnehmenden, dass Menschen über die Probleme anderer weiser urteilen als über ihre eigenen, das heißt, sie erkennen die Grenzen ihres Wissens und sehen die Bedeutung von Kompromissen. Wenn die Teilnehmenden Abstand zu ihrer eigenen Situation hielten, verschwand diese Asymmetrie. Einen Altersunterschied beim weisen Urteilen über persönliche Konflikte fanden sie nicht.
 
 [magyarázat] Das kann das einleitende Beispiel erklären. Guter Rat fällt in der Sache eines anderen leicht; in der eigenen trüben Unbehagen und Angst das Bild. Die Skala fragt danach nicht, deshalb kann ein hoher Wert damit einhergehen, dass Abstand in den eigenen Angelegenheiten schwerer fällt.

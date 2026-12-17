@@ -32,6 +32,18 @@ Az egyes tételek 0 értéke mást jelent. Az első tételnél (próbálkozások
 
 A felület az összeget öt sávba rendezi: a lehetséges maximum (15) 20, 40, 60 és 80 százalékánál húz határt, vagyis 0–2, 3–5, 6–8, 9–11 és 12–15 pont a felület sávja (Nagyon alacsony, Alacsony, Közepes, Jó, Magas). Ez helyi megegyezés, nem publikált határérték. A magyar változat validációját nem találtam, és hivatalos eszközzel való azonosságot nem állítok. A szexuális egészség tágabb értelmezéséhez a WHO fogalmi kerete adhat támpontot.
 
+~~~ábra bands
+cím: A közösülési elégedettség öt sávja
+leírás: Helyi megegyezés, nem publikált határérték: a lehetséges 15 pont 20, 40, 60 és 80 százalékánál húz határt. Az érték nem minősít; ha nem volt együttlét, csak alkalom hiányát jelzi.
+min: 0
+max: 15
+sáv: 3 | Nagyon alacsony | 0–3
+sáv: 6 | Alacsony | 4–6
+sáv: 9 | Közepes | 7–9
+sáv: 12 | Jó | 10–12
+sáv: 15 | Magas | 13–15
+~~~
+
 ## Hogyan működik {d}
 
 [modell] Az elégedettség nem pusztán a testi működés eredménye. Befolyásolja, mit vártál, mihez hasonlítod, mennyire voltál jelen, mennyire érezted biztonságban magad, és érzett-e a másik is közelséget. Egy technikailag problémamentes alkalom is lehet üres, egy bizonytalan viszont meleg és kielégítő.

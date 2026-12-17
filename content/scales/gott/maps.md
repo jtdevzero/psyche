@@ -71,6 +71,16 @@ A térkép elavulása gyakran nagy váltások után látszik: új munka, gyereks
 
 [modell] A kör: kevés új kérdés → kevés új információ → a párról alkotott kép „régi film” → a beszélgetés unalmasabb → még kevesebb kérdés. A fordított körben egy új kérdés újabb történetet nyit, és ez további kérdéseket szül.
 
+~~~ábra cycle
+cím: A térkép elavulása
+leírás: Elméleti modell. Kevés új kérdés kevés új információt ad, a párról alkotott kép „régi filmmé” válik, a beszélgetés unalmasabb lesz, és még kevesebb a kérdés. Egy új kérdés a fordított irányba indíthatja a kört.
+ikon: kompasz
+lépés: Kevés új kérdés | a rutin ugyanaz marad
+lépés: Kevés új információ | a másik világa közben változik
+lépés: „Régi film” | a kép a párról elavul
+lépés: Unalmasabb beszélgetés | még kevesebb a kérdés
+~~~
+
 [kutatás] Driver és Gottman 2004 vacsoraidőszak-vizsgálata szerint a hétköznapi játékosság és lelkesedés előre jelezte a vita pozitív jegyeit. A szeretet-térkép frissítése ilyen hétköznapi pillanatokban történhet. Gable és mtsai (2006) 79 randevúzó párt vizsgáltak: két hónap múlva a pozitív események megbeszélésére adott válaszok szorosabban kapcsolódtak a kapcsolati jólléthez és a szakításhoz, mint a negatív eseményekre adottak. A „jó hír melletti jelenlét” tehát a térkép része lehet: nemcsak a gondokra, az örömökre is rákérdezhetsz.
 
 ## Életterületek

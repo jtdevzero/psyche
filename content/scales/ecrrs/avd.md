@@ -81,6 +81,17 @@ Kiváltók: nehéz helyzet, amelyben támogatásra volna szükség; a másik ér
 
 Fenntartó kör: nehézség, visszahúzódás, rövid megkönnyebbülés, a másik távolodása vagy nyomása, megerősödő „egyedül jobb” meggyőződés.
 
+~~~ábra cycle
+cím: Az „egyedül jobb” köre
+leírás: Fenntartó kör: nehézség, visszahúzódás, rövid megkönnyebbülés, a másik távolodása vagy nyomása, majd megerősödő „egyedül jobb” meggyőződés. Egy lehetséges lefutás, nem szabály.
+ikon: kor
+lépés: Nehézség | támogatásra volna szükség
+lépés: Visszahúzódás | kihátrálsz a beszélgetésből
+lépés: Megkönnyebbülés | rövid ideig enyhül a feszültség
+lépés: Távolodás vagy nyomás | a másik eltávolodik, vagy nyomást érez
+lépés: „Egyedül jobb” | a meggyőződés megerősödik
+~~~
+
 ## Életterületek
 
 [modell] **Anya, apa.** A szülői kapcsolatban az elkerülés lehet udvarias felszíni kapcsolattartás vagy kerülő téma. Ez nem jelent szeretetlenséget. Kulturális és generációs norma is lehet: előfordul, hogy a szülők és a gyerekek között az érzelmekről beszélni nem volt szokás (magyar családokban is), ezért a visszafogottság a közös nyelv hiányát is jelezheti, nem csak a távolságot. A normák kultúránként és generációnként eltérnek, a skálához nincs ilyen bontású magyar viszonyítási adat.

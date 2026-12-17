@@ -89,6 +89,16 @@ Conscientiousness kicks in when a deadline, a responsibility, an expectation or 
 
 **Low conscientiousness.** Postponing gives relief in the short term, which strengthens the postponing. In the end the last-minute rush may succeed, but stress and guilt grow. The people around you may also get tired if shared deadlines depend on you.
 
+~~~ábra cycle
+cím: The cycle of putting things off
+leírás: One possible cycle with low conscientiousness: postponing brings relief, which reinforces postponing; the last-minute sprint may succeed, but stress and guilt grow. For you it may unfold differently.
+ikon: kor
+lépés: Postponing | the task moves to later
+lépés: Relief | easier in the short run
+lépés: Sprint | it may work out in the end
+lépés: Guilt | stress and guilt grow
+~~~
+
 ## Areas of life
 
 **Romantic relationship.** The orderly and the spontaneous partner organize differently: one plans, the other lives flexibly. Friction is common, but it can be talked through: who takes on what, and what is non-negotiable.

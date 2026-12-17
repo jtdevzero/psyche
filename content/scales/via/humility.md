@@ -79,6 +79,16 @@ Az alázatot leginkább a dicséret, a kritika, a rangsorolás, az előlépteté
 
 Fenntartó kör: a dicséretet elhárítod, a környezet kevesebbet dicsér, te kevésbé érzed magad láthatónak, ezért még inkább a háttérbe vonulsz.
 
+~~~ábra cycle
+cím: A dicséret elhárításának köre
+leírás: Fenntartó kör: a dicséretet elhárítod, a környezet kevesebbet dicsér, te kevésbé érzed magad láthatónak, ezért még inkább a háttérbe vonulsz.
+ikon: kor
+lépés: Elhárítod a dicséretet | nem fogadod el
+lépés: Kevesebb dicséret | a környezet kevesebbet mond
+lépés: Kevésbé látható vagy | kevésbé érzed magad láthatónak
+lépés: Háttérbe vonulsz | még inkább visszahúzódsz
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** Hibát beismerni, bocsánatot kérni és kérni segítséget a közelség alapja; a nyomasztó, folyamatos önkritika viszont a másikat is kimeríti.

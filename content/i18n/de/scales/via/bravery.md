@@ -87,6 +87,16 @@ Aufrechterhaltender Kreislauf: Wenn das Einstehen eine günstige Aufnahme findet
 
 Die folgenden Bereiche sind hausinterne Hilfen für die Summe von 3 bis 15, keine Bevölkerungsnormen, und die App zeigt eher die relative Reihenfolge der Stärken.
 
+~~~ábra bands
+cím: Die Bänder der Summe „Tapferkeit“
+leírás: Eine hauseigene Hilfe, keine Bevölkerungsnorm: auf der Summe der drei Aussagen von 3 bis 15 gilt 3–7 als niedrig, 8–11 als mittel, 12–15 als hoch.
+min: 3
+max: 15
+sáv: 7 | Niedrig | 3–7
+sáv: 11 | Mittel | 8–11
+sáv: 15 | Hoch | 12–15
+~~~
+
 **Niedrig (3–7).** Einstehen und Sich-Äußern sind selten oder schwer. Das kann Vorsicht sein, Erfahrung oder eine Strategie, die dir Sicherheit gibt, kein Fehler.
 
 **Mittel (8–11).** Es gibt Orte, an denen du einstehst, und Orte, an denen du dich zurückhältst; der Einsatz und das Umfeld entscheiden.

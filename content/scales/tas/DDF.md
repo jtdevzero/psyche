@@ -105,6 +105,16 @@ A leírási nehézség a legerősebben közeli kapcsolatokban, számonkérő pil
 
 Az alábbi hármas bontás csak helyi olvasási segéd, szakirodalmi határérték nincs mögötte: 5–9 az alacsonyabb, 10–13 a közepes, 14-től felfelé a magasabb tartomány.
 
+~~~ábra bands
+cím: Az érzések leírásának három helyi sávja
+leírás: Helyi olvasási segéd, nem publikált határérték. Az 5–25 pontos alskálán 9-ig alacsonyabb, 10–13 között közepes, 14-től magasabb a tartomány.
+min: 5
+max: 25
+sáv: 9 | alacsonyabb | 5–9
+sáv: 13 | közepes | 10–13
+sáv: 25 | magasabb | 14–25
+~~~
+
 **Alacsonyabb összeg.** Az érzéseid kifejezése többnyire könnyen megy, vagy legalábbis nem zavar. Ez nem jelenti, hogy mindent ki kell mondanod; a választás szabadsága is érték.
 
 **Közepes összeg.** Bizonyos helyzetekben (új emberek, nagy tét) kevesebb a szó, máskor bőven van. Sokan itt vannak, és ez nem hiba.

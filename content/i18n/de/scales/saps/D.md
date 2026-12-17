@@ -93,6 +93,16 @@ Der Kreislauf funktioniert nicht nur auf der Seite der Strenge: Auch das Aufschi
 
 Die Grenzen sind lokale Festlegungen, der Wert ist eine Summe (4–28).
 
+~~~ábra bands
+cím: Die Bänder der Diskrepanzsumme
+leírás: Eine lokale Vereinbarung, kein veröffentlichter Grenzwert: auf der Summe von 4 bis 28 ist unter 12 niedrig, 12–15 mittel, ab 16 hoch.
+min: 4
+max: 28
+sáv: 11 | Niedrig | 4–11
+sáv: 15 | Mittel | 12–15
+sáv: 28 | Hoch | 16–28
+~~~
+
 **Niedrig (unter 12).** Du hast selten das Gefühl, dass deine Leistung nicht gut genug ist. In der Untersuchung von Nakano (2009) gingen ein hoher Maßstab und niedrige Diskrepanz mit günstigerer Selbstwirksamkeit und weniger Depression einher. Seltener kann ein niedriger Wert auch auf das Vermeiden oder Leugnen von Fehlern hindeuten.
 
 **Mittel (12–15).** Manchmal spürst du den Druck des „nicht genug", aber er ist nicht anhaltend.

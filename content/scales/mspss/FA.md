@@ -36,6 +36,18 @@ A családnak szánt négy tétel kétféle támogatásról szól: gyakorlati és
 
 [modell] Egy lehetséges kör: a gondolat „úgysem értenék meg”, az érzés szorongás vagy szégyen, a test megfeszül, a viselkedés hallgatás vagy témaváltás. A család ebből azt látja, hogy valami baj van, és többet kérdez, te pedig még inkább bezárkózol. A kör védekezés, nem hiba, és egy kis, biztonságos kimondás enyhíthet rajta.
 
+~~~ábra cycle
+cím: A bezárkózás köre a családban
+leírás: Egy lehetséges kör, nem szabály. A „úgysem értenék meg” gondolat hallgatáshoz vezet, a család többet kérdez, és te még inkább bezárkózol; egy kis, biztonságos kimondás enyhíthet rajta.
+ikon: kor
+lépés: Gondolat | „úgysem értenék meg”
+lépés: Érzés | szorongás vagy szégyen
+lépés: Test | megfeszülés
+lépés: Hallgatás | témaváltás
+lépés: A család kérdez | találgat, átlépi a határokat
+lépés: Még több bezárkózás | a kör újraindul
+~~~
+
 [magyarázat] A vér szerinti családot nem választod meg: akit kaptál, azzal kell kezdened valamit; a választott család más, ott te döntesz. Ez magyarázza, miért lehet egyszerre jelen a ragaszkodás és a távolság.
 
 ## Honnan alakulhat ki {d}

@@ -36,6 +36,17 @@ A sématerápiás szemlélet szerint a módok pillanatnyi állapotok: az ember n
 
 [modell] A kör jól felismerhető sorból áll. Először jön egy kiváltó helyzet: hiba, kritika, egy kimondott szükséglet, egy jó nap után az „ez túl szép”. Ezt követi a hang: „elrontottad”, „nem érdemled meg”, „hogy lehetsz ilyen”. Az érzés szégyen, bűntudat, tehetetlen düh, olykor megkönnyebbülés, mert a büntetés legalább lezárja a feszültséget. A testben összehúzódás, torokszorítás, gyomorfeszülés, lehajtott fej és sekély légzés jelezheti; ezek gyakori leírások, nem a módmodell részei. Viselkedésben három irány lehetséges: behódolsz a hangnak (megvonod magadtól a pihenést, az örömöt, az ételt, a társaságot), elkerülöd (elterelsz, elalszol, mást csinálsz), vagy túlkompenzálsz (mások ellen fordítod a szigort, vagy tökélyre hajtasz). A következmény ugyanaz: a hiba nem lesz világosabb, a javítás nehezebb, a belső légkör hidegebb.
 
+~~~ábra cycle
+cím: A büntető hang köre
+leírás: Elméleti modell, nem mért érték: kiváltó helyzet, hang, érzés, test, viselkedés, következmény; a következmény új kiváltót jelenthet.
+lépés: Kiváltó helyzet | hiba, kritika, kimondott szükséglet
+lépés: A hang | „elrontottad”, „nem érdemled meg”
+lépés: Érzés | szégyen, bűntudat, tehetetlen düh
+lépés: Test | összehúzódás, torokszorítás
+lépés: Viselkedés | behódolás, elkerülés vagy túlkompenzálás
+lépés: Következmény | hidegebb belső légkör
+~~~
+
 [kutatás] Gilbert és munkatársai 2004-ben 246 egyetemista nő bevonásával azt találták, hogy az önkritika nem egyetlen dolog. Az önmagunkkal szembeni kritikus megnyilvánulásoknak két formáját különítették el: az egyik a hibákon való rágódás és a megfelelés hiányának érzése, a másik az önmagunk bántásának vágya és az önutálat. A funkciók is kettéváltak: az önjavítás célú kritika elkülönült attól, amely büntetni, megtorolni akar. A szerzők szerint az utóbbi lehet különösen káros, és ezt az önutálat erősíti, a megnyugtatni tudás pedig gyengíti.
 
 [magyarázat] Ez a megkülönböztetés jól illeszkedik a módmodellhez. A büntető szülő mód a büntető, megtorló funkcióhoz áll közel, nem a hibajavító önkritikához. A hozzárendelés a mi értelmezésünk, a szerzők nem a módok nyelvén fogalmaztak, és a minta kicsi, egyetemista nőkből állt.

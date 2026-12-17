@@ -118,6 +118,18 @@ A kilenctételes átlaghoz a kézikönyv külföldi mintából származó, táj�
 
 A kód öt sávot különböztet meg: legfeljebb 1,77 nagyon alacsony, 1,78–2,88 alacsony, 2,89–4,66 átlagos, 4,67–5,50 magas, 5,50 fölött nagyon magas. A felületen ezek közül az alacsony, az átlagos és a magas fogalmát használjuk a magyarázathoz.
 
+~~~ábra bands
+cím: Az UWES-9 öt tájékozódó sávja
+leírás: A 0–6 átlag öt sávja: 1,77-ig nagyon alacsony, 2,88-ig alacsony, 4,66-ig átlagos, 5,50-ig magas, fölötte nagyon magas. A határok a kézikönyv külföldi mintából származó tájékozódó értékei, nem magyar normák.
+min: 0
+max: 6
+sáv: 1,77 | Nagyon alacsony | 1,77-ig
+sáv: 2,88 | Alacsony | 1,77–2,88
+sáv: 4,66 | Átlagos | 2,88–4,66
+sáv: 5,5 | Magas | 4,66–5,50
+sáv: 6 | Nagyon magas | 5,50 fölött
+~~~
+
 **Alacsony (2,88 vagy kevesebb).** A munka ritkán tölt fel, a reggelek nehezek. Lehet átmeneti túlterheltség.
 
 **Közepes (2,89–4,66).** Vannak jó és nehéz napok.

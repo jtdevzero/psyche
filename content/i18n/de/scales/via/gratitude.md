@@ -102,6 +102,16 @@ Der aufrechterhaltende Kreislauf kann zwei Formen haben. In der aufbauenden Vari
 
 Die Summe dreier Antworten ergibt die Zahl, sie liegt also zwischen 3 und 15; die Bereichsgrenzen hat die App gezogen.
 
+~~~ábra bands
+cím: Die drei Bänder der Dankbarkeit
+leírás: Die eigene Einteilung der App, keine Norm aus der Literatur: Die Summe dreier Antworten liegt zwischen 3 und 15; 3–6 selten erlebt, 7–10 zeitweise vorhanden, 11–15 häufige und bewusste Dankbarkeit.
+min: 3
+max: 15
+sáv: 7 | Selten erlebt | 3–6
+sáv: 11 | Zeitweise vorhanden | 7–10
+sáv: 15 | Häufig, bewusst | 11–15
+~~~
+
 **3–6.** In der letzten Zeit ist Dankbarkeit bei dir weniger als häufiges Erleben oder als Gewohnheit aufgetreten. Das kann an der aktuellen Belastung, an Müdigkeit liegen oder einfach daran, dass andere Stärken von dir im Vordergrund stehen.
 
 **7–10.** Dankbarkeit zeigt sich hin und wieder, ist aber nicht bestimmend. In diesem Bereich lässt sich die Gewohnheit leicht gestalten.

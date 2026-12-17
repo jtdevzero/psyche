@@ -15,6 +15,17 @@ title: Self-transcendence (higher-order value dimension)
 
 The dimension is calculated from five PVQ-21 items. Two are the content of benevolence: helping the people around you, and being loyal to your friends. Three belong to universalism: everyone should receive equal treatment, it is worth listening to those who differ from you, and nature must be looked after. For each statement you indicate on a six-point scale how much the described person resembles you. The final result is the average of the five items minus your own overall average.
 
+~~~ábra wheel
+cím: The five items of self-transcendence
+leírás: The dimension has five items: two belong to benevolence (highlighted), three to universalism. A structural diagram, not a measured value.
+kiemelés: 1,2
+lépés: Helping | helping the people around you
+lépés: Loyalty | being loyal to friends
+lépés: Equality | everyone should be treated equally
+lépés: Listening | it is worth hearing those who differ from you
+lépés: Nature | nature must be looked after
+~~~
+
 The items were translated by the platform from the short form of the European Social Survey; Hungarian validation or norms are not established. The two values are not covered equally: universalism is represented by three items, benevolence by two.
 
 It does not show whether you actually help, how much others' troubles drain you, or whether you would like to change someone. The band limits around −0.5 and +0.5 are set by this site; no published standard stands behind them. Because the reference point is your own 21-item mean, the result is always about your own ranking: even a high "everything is important to me" answer pattern can give a result near zero.

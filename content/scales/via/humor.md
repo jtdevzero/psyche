@@ -42,6 +42,17 @@ Három válasznál egyetlen pont is látványos elmozdulás. A sávok csupán it
 
 [magyarázat] A metaanalízis szerint az első kettő jólléttel jár együtt, az utolsó kettő a jóllét csökkenésével. A határvonal nem mindig éles: ugyanaz a mondat egy bizalmas barátnak szólva barátságos, egy kevésbé ismert kollégának szólva bántó lehet. A háromtételes skála nem tudja szétválasztani a stílusokat, ezért a pontszám mellett érdemes magadtól megkérdezned, melyik stílust használod leginkább.
 
+~~~ábra matrix
+cím: A négy humorstílus
+leírás: Elméleti modell, nem mért érték. A barátságos és az önerősítő stílus jólléttel jár együtt, a gúnyoló és az önlekicsinylő a jóllét csökkenésével; a stílusok a kire irányul-tengelyen különülnek el.
+x: Mások felé irányul
+y: Jólléttel jár együtt
+negyed: Önerősítő | a saját nehézséget is humorral nézed
+negyed: Barátságos | másokkal együtt nevetsz
+negyed: Önlekicsinylő | a saját értékedet vágod le
+negyed: Gúnyoló | a nevetés más rovására megy
+~~~
+
 ## Hogyan működik {d}
 
 [modell] A humor társas és belső szabályozó is lehet: közelebb hozza az embereket, enyhíti a feszültséget, és egy lépés távolságot ad a nehéz helyzettől. Ugyanaz a nevetés azonban másra is használható: eltakarhat egy fájdalmat, vagy más rovására szolgálhat.

@@ -31,6 +31,17 @@ Ein unangenehmes Körpersignal ist mehrdeutig: Es kann eine harmlose Schwankung 
 
 [modell] Der Kreislauf: Signal → bedrohliche Deutung → erhöhte Wachsamkeit → Muskelanspannung, schneller Herzschlag, schnelles Atmen → neue Signale → verstärkte Sorge. Wachsamkeit und körperliche Angst erzeugen selbst Empfindungen, die die Furcht zu bestätigen scheinen.
 
+~~~ábra cycle
+cím: Der Kreislauf der Sorge um Körpersignale
+leírás: Ein Erklärungsmodell, kein Messergebnis: Du deutest das unklare Signal als Bedrohung, die Wachsamkeit erzeugt körperliche Angst, und das scheint die Furcht zu bestätigen.
+ikon: hullam
+lépés: Signal | ein unklares Körpergefühl
+lépés: Bedrohliche Deutung | die schlimmste Erklärung
+lépés: Erhöhte Wachsamkeit | du beobachtest deinen Körper
+lépés: Körperliche Angst | Muskelanspannung, rasender Herzschlag, schnelle Atmung
+lépés: Wachsende Sorge | neue Signale
+~~~
+
 [kutatás] In einer Stichprobe von 280 Menschen mit chronischen Schmerzen und erhöhten Werten der zentralen Sensibilisierung war Nicht-Sorgen zusammen mit Nicht-Ablenken ein eigenständiger Prädiktor für weniger Symptome der zentralen Sensibilisierung und eine geringere Schmerzintensität (Colgan et al., 2022).
 
 [magyarázat] Das sind Querschnittsdaten, sie beweisen also nicht, dass eine Verringerung der Sorge den Schmerz lindert. Sie passen aber zu der Annahme, dass die emotionale Reaktion auf Signale auch das Schmerzerleben formt.

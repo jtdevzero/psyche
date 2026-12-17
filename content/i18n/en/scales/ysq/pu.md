@@ -121,6 +121,15 @@ It mostly kicks in when someone breaks a rule or an expectation: being late, a p
 
 The maintaining loop: in the short term harshness gives order and a sense of control, but in the long term the people around you pull away or become defensive, which further strengthens the belief that “people can't be trusted.”
 
+~~~ábra cycle
+cím: The cycle of strictness and distance
+leírás: Strictness gives order and a sense of control in the short run; in the long run people pull away or defend themselves, which strengthens the belief that "people can't be trusted". A model, not a rule.
+lépés: Strictness | someone, or you, breaks a rule
+lépés: Order and control | calming in the short run
+lépés: Others pull away | withdraw or defend themselves
+lépés: "People can't be trusted" | the belief gets stronger
+~~~
+
 [kutatás] A 2012 meta-analysis found a strong negative association between self-compassion and psychological symptoms (r = –0.54, 95% confidence interval –0.57 to –0.51; 14 studies, 20 samples). The authors found large heterogeneity and did not detect publication bias. The result is correlational and does not show the direction of cause and effect.
 
 ## Areas of life

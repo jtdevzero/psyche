@@ -38,6 +38,16 @@ Amit az eredmény nem mutat meg: nem méri, mennyire vagy kedves másokkal, és 
 
 [modell] A testi oldal gyorsan érzékelhető lehet. A kemény hangra a váll felhúzódhat, a mellkas összeszorulhat, a gyomor megrándulhat. A gyengéd hangra gyakran lassul a légzés, és kinyílhat az a rés, amelyben mérlegelni lehet. Ez egyéni tapasztalat és modell, nem mért adat. Ebben a résben dől el, mit csinálsz: felhívod a megbízót és bocsánatot kérsz, vagy lehúzod a rolót, és három napig nem nézel a postaládára.
 
+~~~ábra flow
+cím: A hiba utáni rés
+leírás: Egy lehetséges lefutás, elméleti modell, nem mért adat; a hang hangneme dönti el, marad-e hely a mérlegelésre.
+lépés: Valami nem sikerül | vagy fáj
+lépés: A hang hangneme | türelmes vagy kemény
+lépés: A test | lassuló légzés, vagy felhúzódó váll
+lépés: A rés | ebben mérlegelni lehet
+lépés: Döntés | bocsánatkérés, vagy a rolót lehúzod
+~~~
+
 [kutatás] A következmények is különböznek. Leary és munkatársai (2007) öt vizsgálatából kiderült, hogy az önegyüttérzők a kellemetlen események után kevésbé estek szét; egy kísérletben, amely önegyüttérző szemléletet váltott ki, a résztvevők elismerték a saját részüket a történtekben, anélkül hogy elöntötte volna őket a negatív érzelem. Egy másik vizsgálatban az alacsony önegyüttérzésűek alábecsülték a saját, felvételen látott teljesítményüket a külső megfigyelőkhöz képest.
 
 [kutatás] Breines és Chen (2012) négy kísérletben vizsgálta, mi történik, ha egy hiba után önegyüttérző nézőpontot kap valaki. Az önegyüttérzés csoportjában a résztvevők nagyobb hajlandóságot jeleztek a gyengeségük javítására, egy nehéz teszt előtt hosszabb ideig tanultak az első kudarc után, és erősebb volt a szándékuk a jóvátételre egy erkölcsi vétség után. A kontroll az önbecsülést erősítő feltétel volt, és voltak olyanok is, amelyekben nem kaptak beavatkozást, vagy csak pozitív elterelést.

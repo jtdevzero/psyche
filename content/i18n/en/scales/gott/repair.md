@@ -57,6 +57,15 @@ The last thought is not baseless: a pause is good if you also return to it, and 
 
 Repair is hardest where there are many tangled topics (money, relatives, housework), when it is late or both are tired, or when the previous argument was not closed. A maintaining cycle: if you reject the gesture, your partner tries less next time, and the argument stays unresolved. The other cycle is pseudo-repair: a quick "sorry" so that it will be over, which does not touch the grievance, and so the topic returns.
 
+~~~ábra cycle
+cím: When repair does not happen
+leírás: One possible loop, not a rule. If you turn the gesture down, your partner tries less next time, and the argument stays unresolved.
+lépés: Repair attempt | a joke, a "sorry," a short pause
+lépés: Rejection | the gesture finds no reception
+lépés: Fewer attempts | the other is more reserved next time
+lépés: Unresolved argument | the tension remains
+~~~
+
 ## Areas of life
 
 **Partnership.** Repair has its most visible role here, but the habits are formed in everyday trifles.

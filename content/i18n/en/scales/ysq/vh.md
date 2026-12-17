@@ -39,6 +39,17 @@ The schema works like a kind of inner alarm that reacts sensitively to anything 
 
 [modell] The workings of the schema can be described as a repeating cycle. Some news, sign or uncertainty draws your attention, and the attention narrows to the danger. The thought takes the form "what if...", the body goes into a state of readiness, and this state itself seems like a sign of danger. Calm then depends on precautions or avoidance, which reduces tension for a while but in the longer run strengthens the conviction that the world is dangerous.
 
+~~~ábra cycle
+cím: The cycle of readiness
+leírás: One possible cycle, a model: attention narrows to danger, the body goes on alert, a precaution soothes for the moment but strengthens the conviction that the world is dangerous.
+ikon: pajzs
+lépés: News or signal | uncertainty
+lépés: "What if..." | attention narrows to the danger
+lépés: Bodily alert | the body feels on alarm
+lépés: Precaution or avoidance | temporary relief
+lépés: Stronger conviction | the world is dangerous
+~~~
+
 [példa] Someone does not get on the metro because they read about an accident. On one day this spares them an unpleasant feeling, but on the next they board even the tram tensely, because from their experience they did not learn that "it is safe," but that "only avoidance protected me."
 
 [magyarázat] The cycle can be broken at two points: at the first alarming thought, and in waiting it out instead of seeking checking or reassurance.

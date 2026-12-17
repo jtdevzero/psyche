@@ -153,6 +153,18 @@ Den Wert beeinflusst auch deine Lage: Ein andauernder Konflikt bei der Arbeit od
 
 Die Bereiche unter 30, von 31 bis 42 und über 43 sind die eigene Einteilung der Plattform und beruhen nicht auf einer Norm.
 
+~~~ábra bands
+cím: Die fünf Bänder der Verträglichkeit
+leírás: Die eigene Einteilung der Oberfläche, keine Norm und kein veröffentlichter Grenzwert: Die Summe liegt zwischen 12 und 60; 12–22 sehr niedrig, 23–30 niedrig, 31–42 mittel, 43–50 hoch, 51–60 sehr hoch. Kein Band ist besser als ein anderes.
+min: 12
+max: 60
+sáv: 22 | Sehr niedrig | 12–22
+sáv: 30 | Niedrig | 23–30
+sáv: 42 | Mittel | 31–42
+sáv: 50 | Hoch | 43–50
+sáv: 60 | Sehr hoch | 51–60
+~~~
+
 **Niedrig (unter 30).** Ein kritischerer, wettbewerbsorientierterer, offenerer Stil. Du bist nicht naiv und richtest dich nicht um jeden Preis nach den Erwartungen anderer.
 
 **Mittel (31–42).** Ausgewogen. Du arbeitest zusammen, kannst aber auch für dich einstehen, und die Situation bestimmt, welchen Stil du wählst.

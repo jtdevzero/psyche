@@ -76,6 +76,15 @@ Der letzte Satz ist nicht „besser“ als die vorigen, nur anders im Ton: neugi
 
 Der aufrechterhaltende Kreislauf ist in beide Richtungen denkbar. Wenn die innere Bewusstheit gering ist, gibt es wenig, was man dem Partner sagen kann, wodurch es weniger Rückmeldung und weniger Lernen gibt. Wenn die analysierende Aufmerksamkeit zu stark ist, wird ein innerer Kommentar zum Begleiter der Situation, der die Anwesenheit schmälern kann.
 
+~~~ábra cycle
+cím: Der Kreislauf der geringen inneren Aufmerksamkeit
+leírás: Der Kreislauf in der einen Richtung: wenig innere Wahrnehmung, daher wenig, was dem Partner mitgeteilt wird, dadurch weniger Rückmeldung und weniger Lernen. Die Gegenvariante ist eine zu stark analysierende Aufmerksamkeit.
+lépés: Wenig innere Wahrnehmung | wenige Worte für das eigene Erleben
+lépés: Wenig zu sagen | auch dem Partner gegenüber
+lépés: Weniger Rückmeldung | keine Antwort, aus der man lernen könnte
+lépés: Weniger Lernen | die Aufmerksamkeit verblasst weiter
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Wer seinen eigenen inneren Zustand besser kennt, kann leichter darüber sprechen. Wenn der Unterschied zwischen den Partnern groß ist (einer analysiert sehr viel, der andere weniger), kann das zu Missverständnissen führen.

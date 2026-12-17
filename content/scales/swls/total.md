@@ -76,6 +76,15 @@ A kérdés élesebben előjön évfordulókon, költözéskor, szakítás után,
 
 [modell] Egy kör: összehasonlítás, hiányérzet, szűkülő figyelem a hiányra, még nagyobb hiányérzet. A másik: észrevett jó dolgok, hála, több kapcsolat, nagyobb elégedettség.
 
+~~~ábra cycle
+cím: Az összehasonlítás köre
+leírás: Egy lehetséges kör, nem szabály: az összehasonlítás hiányérzetet kelt, a figyelem a hiányra szűkül, és a hiányérzet nő.
+lépés: Összehasonlítás | a saját élet a másokéhoz mérve
+lépés: Hiányérzet | valami kevesebbnek tűnik
+lépés: Szűkülő figyelem | a hiányra figyelsz
+lépés: Nagyobb hiányérzet | még több összehasonlítás következik
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** Az összkép nagy része a kapcsolataidból jön.

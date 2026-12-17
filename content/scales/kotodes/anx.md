@@ -50,6 +50,16 @@ A szorongó kötődési mintát legkönnyebben egy ismétlődő körként lehet 
 
 **Következmény.** Ha a másik válaszol és megnyugtat, a feszültség rövid időre elenged, de a rendszered megtanulja: a bizonytalanságot a megerősítés oldja. Ha a másik visszahúzódik a nyomástól, a kezdeti félelem igazolódni látszik. Mindkét esetben a kör erősödhet.
 
+~~~ábra cycle
+cím: A szorongó kötődési minta köre
+leírás: Egy lehetséges leírás, nem mért folyamat: a jeltől a gondolaton, az érzésen és a viselkedésen át a következményig, amely erősítheti a kört.
+lépés: Jel | a másik most kevésbé elérhetőnek tűnik
+lépés: Gondolat | „Valamit rosszul csináltam.”
+lépés: Érzés és test | szorítás, kapkodó légzés
+lépés: Viselkedés | elemzés befelé vagy ellenőrzés kifelé
+lépés: Következmény | rövid enyhülés, a kör erősödhet
+~~~
+
 [modell] A kötődéselmélet ezt a mintázatot hiperaktivációnak nevezi: a kötődési rendszer „felhangosodik", és a figyelem, valamint a közelségkeresés felerősödik. Dozier és Kobak (1992) absztraktja szerint a felnőtt kötődési interjúban a szabályozási stratégiák két dimenzió mentén írhatók le: biztonság–szorongás és deaktiváció–hiperaktiváció. Az 50 egyetemista bőrvezetési vizsgálatukból főleg a deaktiváló oldalról tudunk meg többet, a hiperaktivációt viszont ez a tanulmány nem mérte közvetlenül, ezért itt csak a keretet vesszük át belőle.
 
 [kutatás] Ran és Zhang (2018) 12 képalkotó vizsgálat összevonásából azt találták, hogy a kötődési szorongás pontszáma pozitívan járt együtt a bal amygdala aktivitásával az érzelmi ingerek feldolgozása közben. A szerzők ezt fokozott éberségként értelmezték.

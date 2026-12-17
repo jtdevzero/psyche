@@ -111,6 +111,16 @@ A kiesés a rutinfeladatoknál, étkezésnél, vezetésnél, telefonozásnál é
 
 A határok csak az oldal megállapodásai, nincs mögöttük norma.
 
+~~~ábra bands
+cím: A jelenlét három helyi sávja
+leírás: Helyi beosztás, nem publikált határérték. Az 1–6 közötti átlagnál 3-ig gyakori a robotpilóta, 3 fölött és 4,5 alatt közepes a jelenlét, 4,5-től erős.
+min: 1
+max: 6
+sáv: 3 | gyakori robotpilóta | 3-ig
+sáv: 4,5 | közepes jelenlét | 3–4,5
+sáv: 6 | erős jelenlét | 4,5-tól
+~~~
+
 **Alacsonyabb (3 vagy kevesebb).** Gyakran kerülsz gépies üzemmódba. Ez gyakori terhelt időszakban; érdemes megnézni, mi viszi el a figyelmed.
 
 **Közepes (3 fölött, 4,5 alatt).** A jelenlét helyzettől függ: egyes tevékenységeknél jól odafigyelsz, másoknál kikapcsolsz.

@@ -29,6 +29,18 @@ Der Wert ist kein Urteil. Auch bei einem hohen Durchschnitt kann es sein, dass d
 
 [modell] Der Kreislauf der Flucht lässt sich gut in Zeitlupe betrachten. Zuerst kommt der auslösende Moment: ein unangenehmer Anruf, eine Ablehnung, Langeweile, Einsamkeit, Müdigkeit, eine aufgeschobene Aufgabe. Darauf folgt das innere Signal, das die meisten nicht einmal benennen, sie nehmen nur plötzlich ein Unbehagen wahr. Der Gedanke ist oft nur so kurz: „Jetzt nicht.“ Dann erscheint die körperliche Welle: Angst in der Brust, Spannung in den Schultern, eine unruhige Hand. Die Handlung läuft in drei Schritten ab: Du greifst zum Handy, zum Kühlschrank oder zur nächsten E-Mail. Die Folge ist doppelt: Kurz sinkt die Anspannung, auf längere Sicht bleibt aber die Sache, der du ausgewichen bist, und dazu kommen Schuld oder Scham.
 
+~~~ábra cycle
+cím: Der Kreislauf der ablenkenden Flucht
+leírás: Ein möglicher Verlauf in Zeitlupe: vom Auslöser über inneres Signal, Gedanke und Körperwelle zur Handlung, dann die doppelte Folge. Die Erleichterung lehrt, darum schließt sich der Kreis.
+ikon: kor
+lépés: Auslöser | unangenehmer Anruf, Langeweile, Einsamkeit, Müdigkeit
+lépés: Inneres Signal | plötzliches Unbehagen, unbenannt
+lépés: Gedanke | „Jetzt nicht.“
+lépés: Körperwelle | Enge in der Brust, angespannte Schultern
+lépés: Handlung | Handy, Kühlschrank, die nächste E-Mail
+lépés: Folge | kurze Erleichterung, dann Schuldgefühl
+~~~
+
 Der Teufelskreis schließt sich dadurch, dass die Erleichterung lehrt. Das Gehirn merkt sich: Das hat funktioniert. Beim nächsten Mal greifst du schneller zum Gleichen, und die Ablenkung wird langsam zum automatischen Reiz, der einsetzt, bevor du bemerkst, was in dir geschieht.
 
 [kutatás] Die Metaanalyse von Prefit und Kollegen von 2019 untersuchte anhand von 96 Studien und 239 Effektstärken den Zusammenhang zwischen Emotionsregulation und Essproblemen. Sie fanden mittlere und große Zusammenhänge zwischen dem Fehlen von Bewusstheit, Klarheit und Akzeptanz von Emotionen sowie Schwierigkeiten damit und Essstörungen. Die Vermeidung von Emotionen, das Grübeln und die Unterdrückung zeigten besonders bei Anorexie und Bulimie einen starken Zusammenhang. Nach Ansicht der Autoren scheinen Schwierigkeiten bei der Emotionsregulation bei Essstörungen ein übergreifendes Merkmal zu sein, nicht eines einzelner Diagnosen.

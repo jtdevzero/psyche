@@ -33,6 +33,18 @@ Das Gefühl der Isolation tritt oft dann ein, wenn die Stimmung sinkt. Etwas Wic
 
 Die Schritte des Kreislaufs folgen so aufeinander. Auslöser: Misserfolg, Ablehnung oder gedrückte Stimmung. Gedanke: „Den anderen geht es besser, das muss ich allein tragen." Gefühl: Scham, müde Bitterkeit, Einsamkeit. Körper: schwere Brust, zugeschnürte Kehle, verlangsamte Bewegungen. Verhalten: Du schreibst weniger, nimmst nicht teil, auf die Frage antwortest du „mir geht's gut". Folge: Niemand erfährt, dass es schwer ist, also kommt auch keine Antwort, und das Außenvorbleiben bestätigt die Ausgangsannahme.
 
+~~~ábra flow
+cím: Der Kreislauf der Isolation
+leírás: Ein möglicher Verlauf, keine Regel: Nach einem Misserfolg bringt das Schweigen keine Antwort und bestätigt die Ausgangsannahme.
+ikon: lanc
+lépés: Auslöser | Misserfolg, Ablehnung, gedrückte Stimmung
+lépés: Gedanke | „den anderen geht es besser“
+lépés: Gefühl | Scham, müde Bitterkeit, Einsamkeit
+lépés: Körper | schwere Brust, enge Kehle
+lépés: Verhalten | weniger schreiben, „mir geht es gut“
+lépés: Folge | keine Antwort, die Annahme wird bestätigt
+~~~
+
 [kutatás] Nach dem Überblick von Hawkley und Cacioppo aus dem Jahr 2010 steigert das Einsamkeitsgefühl die Wachsamkeit gegenüber sozialer Bedrohung und das Gefühl der Verletzlichkeit, während es zugleich den Wunsch nach Verbindung erhöht. Die Wachsamkeit beeinflusst psychologische Prozesse, verschlechtert die Schlafqualität und auf lange Sicht das Erkrankungsrisiko. Nach Ansicht der Autoren ist Einsamkeit nicht einfach Alleinsein. Die Zusammenfassung von Cacioppo und Hawkley aus dem Jahr 2009 beschreibt ein ähnliches Muster: erhöhte Empfindlichkeit gegenüber sozialer Bedrohung und eine bestätigende Verzerrung, die selbstschützend, aber paradoxerweise selbstschädigend ist.
 
 [magyarázat] Diese Ergebnisse handeln von Einsamkeit im Allgemeinen, nicht von diesen zwei Items. Der Mechanismus ist dennoch vertraut: Wenn sich die Aufmerksamkeit auf Bedrohung einstellt, bestätigt sich das Bild „alle sind glücklicher" leicht, Verbindung erscheint riskanter, und ein Schritt auf sie zu geschieht weniger.

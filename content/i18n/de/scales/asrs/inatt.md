@@ -58,6 +58,16 @@ Im Hintergrund steht oft das Bedürfnis nach Verlässlichkeit und Kompetenz: Du 
 
 Ausgelöst wird es vor allem durch lange, eintönige Arbeit, Behördengänge und Papierkram aus vielen kleinen Schritten, ein lautes Großraumbüro und mehrere offene Aufgaben gleichzeitig. Der Kreislauf: Unerledigtes häuft sich, die Scham wächst, das Anfangen wird noch schwerer, und der Druck löst erst im letzten Moment etwas. Wer überkompensiert (zehn Erinnerungen, ein farbcodierter Kalender), verbringt manchmal mehr Zeit mit der Pflege des Systems als mit der Aufgabe. Wer vermeidet, übernimmt weniger, und sein Lebensraum wird kleiner.
 
+~~~ábra cycle
+cím: Der Kreislauf der unerledigten Aufgaben
+leírás: Ein möglicher Verlauf, keine Regel: Unerledigtes häuft sich, die Scham wächst, der Anfang fällt schwerer, und erst der Druck im letzten Moment löst etwas.
+ikon: kor
+lépés: Unerledigtes | halb Fertiges häuft sich
+lépés: Scham | die Scham wächst
+lépés: Schwerer anfangen | der Anfang wird noch schwerer
+lépés: Letzter Moment | der Druck löst etwas
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Vergessene Absprachen und liegengebliebene Hausarbeit können dem Partner oder der Partnerin wie Gleichgültigkeit erscheinen, obwohl es eher ein Organisationsproblem ist. **Arbeit.** Fristen und routinemäßiger Papierkram sind die häufigste Schwierigkeit, kreative, abwechslungsreiche Aufgaben laufen öfter gut. **Freunde.** Abgesagte oder vergessene Treffen kühlen die Beziehung nach und nach ab, wenn ihr nicht darüber sprecht.

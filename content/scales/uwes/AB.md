@@ -24,6 +24,14 @@ Ez a mérőszám a három közül a legnehezebben megfogható, és Mazzetti és 
 
 Az elmerülés alskála három állítása: boldog vagy, amikor intenzíven dolgozol (6. tétel); elmerülsz a munkádban (8.); munka közben elragad a lendület (9.). Az első inkább az élvezetet, a második a lekötöttséget kérdezi, a harmadik a lendületet idézi, ezért a lendület-alskálával átfed. Mindháromra a nulla és a hat közötti gyakorisági skálán felelsz, a három szám átlaga adja az alskála pontját. Fordított tételt nem tartalmaz.
 
+~~~ábra wheel
+cím: Az elmerülés három állítása
+leírás: Az alskála három tétele: élvezet, lekötöttség és lendület. A harmadik szóhasználata átfed a lendület fogalmával.
+szelet: Boldogság | boldog vagy, amikor intenzíven dolgozol (6. tétel)
+szelet: Lekötöttség | elmerülsz a munkádban (8. tétel)
+szelet: Lendület | munka közben elragad a lendület (9. tétel)
+~~~
+
 Fontos, hogy a harmadik állítás szóhasználata („elragad a lendület”) átfedésben van a lendület fogalmával, ami már a kérdőív megfogalmazásában is nehezíti a tiszta elkülönítést. Az alkalmazás ezt az alskálát Elmélyülésnek, a fejezet elmerülésnek hívja (az UWES angol „absorption” fogalmának magyarítása); a 8. tétel szó szerint: „Elmerülök a munkámban.” Az alkalmazásban szereplő magyar szöveg helyi fordítás, validált magyar változatról nincs ismert közlemény. A sávok az egész skála nem magyar mintából származó tájékozódó értékeire (2,88 és 4,66) épülnek, az alskálán helyi konvenciónak számítanak; a kézikönyv esetleges külön alskála-normáit nem ellenőriztük, ezért ne tekintsd normának őket.
 
 A kérdőív nem méri a „flow” élményt a maga teljességében, nem mondja meg, hogy mi köt le, és azt sem, hogy a figyelmed jól vagy rosszul működik. Nem különbözteti meg a hasznos elmélyülést a kényszeres elkerüléstől (például amikor a munka azért kell, hogy más ne jusson eszedbe).

@@ -36,6 +36,16 @@ A három sáv szélét nem ennek az alskálának a kutatásából húztuk meg: a
 
 A folyamat egy rövid pillanattal kezdődik. Valami fáj: egy kritika, egy elbukott vizsga, egy veszekedés. A testben szinte azonnal jön a válasz, szorítás a torokban, forróság az arcon, gyorsabb szívverés. Ezt követően két fő irány van. Az egyikben a figyelem a fájdalomba merül, és gondolatok sorozata indul: „mindig ez van”, „ezt nem bírom”. A másikban van egy kis rés a fájdalom és a figyelem között, amelyben ki lehet mondani: most ez történik.
 
+~~~ábra flow
+cím: A rés a fájdalom és a reakció között
+leírás: A fejezet hasonlata, nem Neff kifejezése: ha a fájdalom és a figyelem között van egy kis rés, gyorsabban jön a lecsengés. Ha a rés elmarad, a második fájdalom nő.
+ikon: hullam
+lépés: Fájdalom | kritika, elbukott vizsga, veszekedés
+lépés: Testi válasz | szorítás a torokban, forróság az arcon
+lépés: Kis rés | „most ez történik”
+lépés: Lecsengés | kevesebb önmarcangolás
+~~~
+
 Képszerűen: ez egy kis rés a fájdalom és a reakció között. A rés a fejezet saját hasonlata, nem Neff kifejezése; Neff modelljében a tudatos jelenlét az a kiegyensúlyozott észlelés, amely a fájdalmas élményt sem nem nyomja el, sem nem nagyítja fel (lásd a fejezet elejét). A fájdalmas érzést egyszerre ismered el, és tartod távolabb attól, hogy elnyelje a gondolkodásodat. Ez a mozdulat nem nyugalom, inkább pontos észlelés. Az érzelem nem tűnik el attól, hogy észreveszed, de a megnevezés csillapíthatja a reaktivitást (lásd Lieberman alább), és a következő lépésben több választásod marad: írhatsz egy üzenetet, ihatsz egy pohár vizet, vagy mondhatsz magadnak valami gondoskodót.
 
 [kutatás] Egy agyi képalkotó kísérletben (Lieberman és mtsai, 2007) az érzelmi arcok vagy képek megnevezése mérsékelte a mandulamag válaszát, miközben a homlokkéreg jobb alsó része aktívabb lett. A szavakba foglalás tehát idegi szinten is fékezheti a reaktivitást. Ez laborhelyzet volt: egy idegen kép címkézése nem ugyanaz, mint a saját szégyenedről beszélni.

@@ -9,6 +9,14 @@ title: Assertiveness index (conflict modes)
 
 [modell] One axis of the Thomas–Kilmann model is assertiveness: how far you stand up for your own cause in a disagreement. In the interface this is not a separate group of questions but a derived number: from the average of the competing and collaborating modes we subtract the average of the avoiding and accommodating modes. The result ranges between −4 and +4; a positive value indicates that you marked the more assertive modes more often.
 
+~~~ábra flow
+cím: How the assertiveness index is derived
+leírás: On the platform it is a derived number: the average of the competing and collaborating modes minus the average of the avoiding and accommodating modes; compromising does not count.
+lépés: Assertive modes | average of competing and collaborating
+lépés: Restrained modes | average of avoiding and accommodating
+lépés: Difference | between −4 and +4
+~~~
+
 [magyarázat] What you get is a proportion, the lean of your answers: the number says nothing about courage, competence or correct behaviour.
 
 [kérdés] In which situation are you more assertive today than a year ago, and in which less?
@@ -78,6 +86,16 @@ Assertiveness tips at the stakes, at time pressure, at a power difference and at
 ## Low, medium and high scores {d}
 
 The cut points of −1 and +1 are a local convention, with no published threshold behind them.
+
+~~~ábra bands
+cím: Three readings of the index
+leírás: A local convention, not a published threshold: below −1 the assertiveness index is low, between −1 and +1 medium, above +1 high.
+min: -4
+max: 4
+sáv: -1 | Low | below −1
+sáv: 1 | Medium | −1 to +1
+sáv: 4 | High | above +1
+~~~
 
 **Low (below −1).** You marked the avoiding and accommodating modes more often. This can be caution, wise selection too; it is worth checking whether there is a situation where your voice is missing.
 

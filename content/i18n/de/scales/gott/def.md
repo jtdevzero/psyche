@@ -58,6 +58,15 @@ Hinter der Abwehr steht oft das Bedürfnis, verstanden und respektiert zu werden
 
 Sie tritt stark auf, wenn jemand Fehler der Reihe nach aufzählt, wenn man vor anderen kritisiert wird, wenn du müde bist oder wenn das Thema eines alten Streits wiederkehrt. Der aufrechterhaltende Kreislauf: Beschwerde, Abwehr, wiederholte Beschwerde mit schärferer Stimme, noch stärkere Abwehr. Es gibt auch eine leisere Variante: Der Abwehrende schreit nicht, fragt nur „verständnislos“ nach oder erklärt ständig den Kontext.
 
+~~~ábra cycle
+cím: Der sich verstärkende Kreislauf der Verteidigung
+leírás: Ein möglicher aufrechterhaltender Kreislauf: Auf die Beschwerde folgt Verteidigung, die Beschwerde wird nachdrücklicher wiederholt, und die Verteidigung wird stärker.
+lépés: Beschwerde | die Bitte wird ausgesprochen
+lépés: Verteidigung | Verantwortung abwehren
+lépés: Wiederholte Beschwerde | in schärferem Ton
+lépés: Stärkere Verteidigung | die Beschwerde kommt noch immer nicht an
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Streit um Haushalt, Geld, Eltern und Erziehung.

@@ -112,6 +112,16 @@ Rosszabbul érezheted magad a testedben fürdőruhában, fényképen, orvosi viz
 
 Három sávot rajzoltam a hármas és négyes átlag köré, ezek ennek az oldalnak a megoldásai, nem tanulmányból valók.
 
+~~~ábra bands
+cím: A testmegbecsülés három sávja
+leírás: Helyi beosztás, nem tanulmányból való határérték: 3 alatt feszült, távolságtartó viszony, 3 és 4 között vegyes, 4-től elfogadó. Az átlag 1 és 5 közé esik.
+min: 1
+max: 5
+sáv: 3 | Feszült, távolságtartó | 3 alatt
+sáv: 4 | Vegyes | 3–4
+sáv: 5 | Elfogadó | 4-tól
+~~~
+
 **Feszült, távolságtartó (3 alatt).** Az állítások többsége ritkán vagy csak néha igaz. A testedhez fűződő viszony most inkább feszült vagy távolságtartó. Ez nem jelent betegséget.
 
 **Vegyes (3–4 között).** Egyes napokon vagy helyzetekben tiszteled a testedet, máskor nehezebben megy. Nézd meg, melyik válaszod húzza le az átlagot.

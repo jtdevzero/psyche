@@ -29,6 +29,15 @@ Der Fragebogen fragt, was du für glaubwürdig hältst, wenn man sich bei dir en
 
 [magyarázat] Ein möglicher Ablauf: Jemand kränkt dich, in deinem Körper tauchen Spannung, Wut oder Traurigkeit auf, und du wartest auf ein Zeichen, dass der andere das auch sieht. Kommt das Zeichen, kannst du dich erleichtert fühlen; bleibt es aus, kann das Gefühl in Richtung Misstrauen kippen. Im Verhalten kann das heißen, dass du weiterfragst, einen Beweis für die Reue verlangst oder dich starr zurückziehst. So kann es auch sein, dass die Entschuldigung dem Anschein nach erfolgt ist, du sie aber nicht als abgeschlossen empfindest.
 
+~~~ábra flow
+cím: Was geschieht, wenn du auf das Zeichen wartest
+leírás: Ein möglicher Verlauf, keine Regel: Kommt das spürbare Bedauern des anderen an, folgt Erleichterung, bleibt es aus, Misstrauen.
+lépés: Verletzung | jemand hat dich gekränkt
+lépés: Gefühl | Anspannung, Wut oder Traurigkeit
+lépés: Erwartetes Zeichen | ob der andere es auch sieht und fühlt
+lépés: Ausgang | es kommt: Erleichterung; es bleibt aus: Misstrauen
+~~~
+
 [kutatás] Zur Rolle der Emotion: Die Metaanalyse von Russell und Kollegen (2025) mit 22 Studien fand, dass der Ausdruck von Emotionen in einer Entschuldigung die Vergebung im Allgemeinen fördert; allerdings wurde nur ein enges Spektrum an Emotionen untersucht, und wenige Studien verglichen verschiedene Perspektiven. In dem Experiment von Beyens und Kollegen war die vergeltende Aggression gegenüber einem Gegner, der eine entschuldigende Notiz geschickt hatte, geringer, und die Frauen (nicht aber die Männer) zeigten ihm gegenüber eine günstigere implizite Einstellung.
 
 [magyarázat] Diese Arbeiten haben nicht Menschen der „Bedauern-Sprache“ untersucht, sondern die allgemeine Wirkung der Entschuldigung. Die Rolle der Emotion kann also real sein, aber nicht bei allen gleich groß.

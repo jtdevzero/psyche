@@ -27,6 +27,18 @@ Der Wert sagt nicht, ob du flexibel bist oder ob du mitten im Streit immer an de
 
 [modell] Dem Modell zufolge ist der Kompromiss die Mitte der beiden Achsen: etwas eigenes und etwas gemeinsames Interesse. Er ist schnell, deshalb beliebt. Er verlangt keine tiefe Erkundung, braucht kein volles Vertrauen und funktioniert auch, wenn die Kräfte der Beteiligten nahezu gleich sind.
 
+~~~ábra matrix
+cím: Wo der Kompromiss im Modell steht
+leírás: Theoretisches Modell, kein Messwert. Die vier Ecken ergeben die vier anderen Modi; der Kompromiss steht in der Mitte beider Achsen: ein Teil der eigenen und ein Teil der gemeinsamen Interessen.
+ikon: kompasz
+x: Kooperation (Interesse des anderen)
+y: Durchsetzung (eigenes Interesse)
+negyed: Wettbewerb | hoch–niedrig
+negyed: Zusammenarbeit | hoch–hoch
+negyed: Vermeidung | niedrig–niedrig
+negyed: Anpassung | niedrig–hoch
+~~~
+
 [modell] Die momentane Abfolge: eine Auslösesituation, in der zwei Bedürfnisse aufeinanderprallen und keine Zeit für einen langen Streit ist. Der Gedanke: „Treffen wir uns irgendwo in der Mitte." Gefühl: Ungeduld, leichtes Abwägen. Im Körper: mittlere Spannung, leicht nach vorn geneigte, anbietende Haltung. Im Verhalten: Rechnen, Teilen, „ich gebe hier nach, du dort". Folge: schnelleres Ende, aber es kommt vor, dass keiner von euch wirklich zufrieden ist.
 
 [kutatás] In der Untersuchung von 2007 mit 126 Studierenden wählten die Pflegestudierenden am häufigsten den Kompromiss, am zweithäufigsten die Vermeidung; bei den Studierenden der anderen Gesundheitsfächer lag die Vermeidung vorn, gefolgt von Kompromiss und Anpassung. Ausbildungsstufe und Geschlecht machten keinen Unterschied.

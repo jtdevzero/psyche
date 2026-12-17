@@ -103,6 +103,15 @@ Sensitive times: birthdays, anniversaries, holidays, coming home after a trip, a
 
 The bands are arbitrary, not norms, not clinical values.
 
+~~~ábra bands
+cím: Number of pairs where you chose the gift
+leírás: The three bands of the 0–12 range (0–3, 4–8, 9–12) are an arbitrary local division, not a norm and not a clinical value.
+max: 12
+sáv: 3 | Rare | 0–3
+sáv: 8 | Medium | 4–8
+sáv: 12 | Frequent | 9–12
+~~~
+
 **Rare (0–3).** The tangible sign rarely won in the pairs. You can still enjoy a gift.
 
 **Medium (4–8).** A gift can feel good, but it takes on meaning alongside other gestures. Most respondents land here, since 30 points have to be distributed.

@@ -29,6 +29,15 @@ Sie ist keine Diagnose, misst kein emotionales Problem, und die Deutung eines k�
 
 Die Schritte der Gewohnheit: Ein Signal kommt, deine Aufmerksamkeit hält an, du fragst nach („was sagt mir das?“) und leitest eine Antwort ab, die du in deiner Entscheidung berücksichtigst.
 
+~~~ábra flow
+cím: Die Schritte des Körperhörens
+leírás: Die vier Schritte der Gewohnheit: Ein Signal kommt an, deine Aufmerksamkeit hält inne, du fragst nach, und die Antwort fließt in deine Entscheidung ein.
+lépés: Signal | der Körper meldet etwas
+lépés: Innehalten | die Aufmerksamkeit hält an
+lépés: Nachfragen | „was sagt mir das?“
+lépés: Antwort in der Entscheidung | berücksichtigt, neben anderen Informationen
+~~~
+
 [kutatás] In der ersten Studie von Dunn und Kollegen (2010) bedeutete eine genauere Verfolgung des Herzschlags einen stärkeren Zusammenhang zwischen der Pulsreaktion und der Erregungsbewertung emotionaler Bilder (nicht ihrer positiv-negativ-Bewertung). In der zweiten Studie half oder behinderte die Verbesserung der Körperwahrnehmung die Entscheidung, je nachdem, ob die vorangehenden Körpersignale die vorteilhafte oder die nachteilige Wahl unterstützten.
 
 [magyarázat] Der Körper ist also kein unfehlbares Signalsystem. Neben der Information braucht es immer eine andere: Fakten, Erfahrung, die Meinung anderer.

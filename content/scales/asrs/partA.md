@@ -83,6 +83,15 @@ A tételek mögött sokszor lendület, gyorsan pörgő ötletek és sokfelé hú
 
 A jelzett tételek száma 0 és 6 közé esik. Két kimenet létezik: 0–3 jelzett tételnél „nem tünetkonzisztens”, 4–6-nál „tünetkonzisztens” a felirat. A küszöb a szűrőszabály platformbeli alkalmazása; hazai ellenőrzése nem igazolt, és a határon álló eredmény is csak jelzés.
 
+~~~ábra bands
+cím: A jelzett tételek száma
+leírás: A jelzett tételek száma 0 és 6 közé esik: 0–3 tételnél „nem tünetkonzisztens”, 4–6-nál „tünetkonzisztens” a felirat. A küszöb a szűrőszabály platformbeli alkalmazása, jelzés, nem diagnózis.
+min: 0
+max: 6
+sáv: 3 | Nem tünetkonzisztens | 0–3
+sáv: 6 | Tünetkonzisztens | 4–6
+~~~
+
 **0–3 jelzett tétel.** A hatos szűrő ezt nem jelzi tünetkonzisztensnek, de ez nem zárja ki az ADHD-t: az érzékenység a fent idézett vizsgálatban 68,7% volt, vagyis a vizsgált mintában az esetek mintegy harmada kimaradt. Ha a nehézség tartós és zavar, akkor is érdemes beszélni szakemberrel; a B rész és a részletes fejezetek árnyalhatják a képet. **4–6 jelzett tétel.** Érdemes lehet szakemberrel átbeszélni. Ez nem diagnózis, és nem mutatja, hogy a nehézség gyerekkorban is megvolt-e.
 
 [kutatás] **Mit jelent, és mit nem a 4–6 jelzett tétel.** A hatos szűrő pontosságát olyan mintán mérték, amelyben a gyermekkori ADHD-t jelzők felül voltak reprezentálva (Kessler és mtsai, 2005); a svéd lakossági vizsgálat szerint a szűrő általános népességben is elfogadható érvényességű, de a hat tétel nem egyformán jól működik, a figyelmi tételek elkülönítenek jobban (Lundin és mtsai, 2019). [magyarázat] Ebből az következik, hogy egy tünetkonzisztens eredmény inkább jó ok a továbbbeszélésre, mint állapotmegnevezés: olyan helyzetekben is kijöhet, amelyeket alváshiány, szorongás vagy lehangoltság okoz, és egy viszonylag ritka állapotnál az általános népességben a jelzett eredmények között sok lehet a téves jelzés.

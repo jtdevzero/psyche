@@ -90,6 +90,16 @@ Akkor válik érezhetővé, ha a munka vagy a tanulás egybeesik egy feldúlt sz
 
 A leggyakoribb fenntartó kör: feldúltság, a figyelem szűkül, a munka nem halad, ettől nő a feszültség, és közben a „nem vagyok jó” hit is erősödik.
 
+~~~ábra cycle
+cím: A feldúltság és a munka köre
+leírás: Szemléltető modell, nem mért adat: a feldúltság szűkíti a figyelmet, a munka nem halad, nő a feszültség, és erősödik a „nem vagyok jó” hit.
+lépés: Feldúltság | erős kellemetlen állapot
+lépés: Szűkülő figyelem | egy része az érzést követi
+lépés: Elmaradó munka | a feladat nem halad
+lépés: Nő a feszültség | sürgetés, határidő
+lépés: „Nem vagyok jó” | a hit megerősödik
+~~~
+
 ## Életterületek
 
 **Munka.** Itt a nehézség a legnyilvánvalóbb: elcsúszó határidők, hibák, kapkodó levelek, és az, hogy utólag tovább tart bepótolni, mint amennyi idő alatt az eredeti feladat megvolt. Sokan rendszeresen túlórával kompenzálnak, ami hosszabb távon a kiégést is előkészítheti.

@@ -78,6 +78,16 @@ Sok szokás valóban hosszú tapasztalat összegzése. A torzítás ott kezdődi
 
 A fenntartó kör: a hagyomány megtartása elismerést és közösséget ad, ez megerősíti a kötődést, a kérdések viszont háttérbe szorulnak. Az ellentétes irányban a szerénység maga is körré válhat: aki nem tűnik ki, kevesebb visszajelzést kap, és kevésbé hiszi el, hogy érdemes lenne megszólalnia.
 
+~~~ábra cycle
+cím: A hagyomány fenntartó köre
+leírás: Elméleti modell. A hagyomány megtartása elismerést és közösséget ad, ez erősíti a kötődést, a kérdések viszont háttérbe szorulnak.
+ikon: elem
+lépés: Megtartás | ünnep, szokás, családi esemény
+lépés: Elismerés, közösség | a hagyomány visszajelzést ad
+lépés: Erősebb kötődés | a hagyomány még fontosabb
+lépés: Háttérbe szoruló kérdések | kevesebb kétely hangzik el
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** Két család hagyománya találkozik: kinél az ünnep, milyen szokás szerint nevelik a gyereket. Itt a közös új hagyomány kialakítása a feladat. Ha a hagyomány nevében kényszert, megaláztatást vagy erőszakot kapsz, az nem kulturális érték, hanem veszély.
