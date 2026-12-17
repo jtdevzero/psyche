@@ -15,25 +15,27 @@ title: Relatedness satisfaction
 
 ## What the scale measures, and what it does not {d}
 
-The four statements ask about the felt quality of your existing relationships. One captures reciprocity (I am important to the person you are important to), another care, the third closeness, the fourth warmth. None is reversed: the higher your answer, the more relatedness you experience.
+The four statements ask about the felt quality of your existing relationships. This is what you read, word for word: “I feel that people who are important to me also see me as important”; “I feel connected to people who care about me and about whom I care”; “I feel close to and connected with those who are important to me”; “I feel warmth with the people I spend time with”. One captures reciprocity (I am important to the person you are important to), another care, the third closeness, the fourth warmth. None is reversed: the higher your answer, the more relatedness you experience.
 
-The question is not how many people you keep in touch with, and not how much time you spend with them either. Someone can give a high average with a single close person, another a medium one with a dozen friends. The scale measures felt and not observable closeness, so it does not know the other person's point of view.
+The question is not how many people you keep in touch with, and not how much time you spend with them either. Someone can give a high average with a single close person, another a medium one with a dozen friends. The scale measures felt closeness; it does not know the other person's point of view.
 
-The four sentences do not reveal whom you are thinking of: your partner, your family, your friends or your coworkers. The three bands are the app's own division, no published limit stands behind them, and I did not find a validation of the Hungarian version. Liga and colleagues (2020) analyzed the structure of the six scales on the Italian version; this says nothing about your result.
+The four sentences do not reveal whom you are thinking of: your partner, your family, your friends or your coworkers. The three bands are the app's own division, no published limit stands behind them, and I did not find a validation of the Hungarian version. Liga and colleagues (2020) analyzed the structure of the six scales on the Italian version; this says nothing about your result. The scale was introduced by Chen and colleagues (2015) in four cultures.
 
 ## How it works {d}
 
-Relatedness does not come into being by itself just because you are among people. Three components can be seen. The first is reciprocity: not only do you care, but you are cared for as well. The second is reliability: you can count on the other person not disappearing when things are hard. The third is showing yourself: you can be present as you are, and you do not have to play a role.
+Relatedness does not come into being by itself just because you are among people.
 
-If something is missing among these, the scale can still be high, for example if the warmth in one relationship is very strong but there is little in other areas. This is why you should read the lower items together.
+[modell] Three components can be distinguished. The first is reciprocity: not only do you care, but you are cared for as well. The second is reliability: you can count on the other person not disappearing when things are hard. The third is showing yourself: you can be present as you are, and you do not have to play a role.
+
+[magyarázat] If something is missing among these, the scale can still be high, for example if the warmth in one relationship is very strong but there is little in other areas. This is why you should read the lower items together.
 
 [kutatás] According to the 2024 meta-analysis by Slemp and colleagues, based on 881 samples and 443,556 people, interpersonal support and the satisfaction of basic needs are strongly and positively related, and well-being is also strongly linked to support. They also found that competence- and relatedness-supportive behaviors explained satisfaction beyond autonomy support, and that lateral support (received from peers) added to vertically received support.
 
-[magyarázat] It follows that not only the warmth of a boss or a parent counts: that of friends and colleagues does too. This is group data, not about your relationships.
+[magyarázat] The group-level data indicate that not only the warmth of a boss or a parent counts: that of friends and colleagues does too. It says nothing about your relationships.
 
 [kutatás] In the 2026 study of 383 adults (Józefacka et al.), in one profile relatedness satisfaction was high, while the frustration of autonomy and competence was also elevated.
 
-[magyarázat] That is, good relationships do not automatically protect against pressure that shows up elsewhere, but they may help you bear it.
+[magyarázat] Good relationships, then, do not automatically protect against every pressure that shows up elsewhere. Whether they help you bear it cannot be read from these data.
 
 ## Where it may come from {d}
 
@@ -43,7 +45,7 @@ We cannot know why the experience of relatedness is the way it is in your case. 
 
 [modell] The second is today's environment. A community in which you have a place (a sports team, a circle at work, a hobby, a congregation) is built from regular small occasions. Rarely the big gestures, rather the recurring meetings provide it.
 
-[magyarázat] The third is the capacity to open up: someone who can say what is going on with them gets answers more often, and so reciprocity grows stronger. The fourth is the situation: in a new city, during illness or grief, satisfaction can drop temporarily without the quality of your relationships changing.
+[magyarázat] The third is the capacity to open up: it may be that someone who can say what is going on with them gets answers more often, and so reciprocity grows stronger. The fourth is the situation: in a new city, during illness or grief, satisfaction can drop temporarily without the quality of your relationships changing.
 
 ## Unmet needs and inner conflict
 
@@ -69,23 +71,23 @@ The maintaining loop: if you receive warmth from someone, you open up, then they
 
 ## Areas of life
 
-**Relationship.** The small everyday presence counts, not only the big moments.
+**Relationship.** The small everyday presence counts, not only the big moments. In a long-distance relationship, a regular, predictable call often gives more than a rare, long meeting.
 
 **Family.** The family circle can be warm and burdensome at the same time; the scale asks about the warm side.
 
-**Work.** A good relationship with colleagues means a lot, even if it does not turn into friendship.
+**Work.** A good relationship with colleagues means a lot, even if it does not turn into friendship. In a team, what matters is who dares to ask, who gets feedback, and who is left out of shared meetings; when working remotely these signals are rarer, so they have to be replaced more deliberately.
 
-**Friendship.** Friendship needs maintenance: even a short message counts.
+**Friendship.** Friendship needs maintenance: even a short message counts. An online relationship can be real support, but it also happens that among many acquaintances the feeling remains that nobody really knows you; the scale does not tell these apart.
 
 **Health.** In illness or grief, the presence of supportive people helps a great deal.
 
 ## Strengths and blind spots
 
-*Strengths of a high score.* A secure backdrop, you bear hard periods more easily, you are good at building relationships.
+*Strengths of a high score.* You may feel a secure backdrop behind you, and bear hard periods more easily. Four items do not establish this; the scale measures only the felt warmth of relationships.
 
 *Blind spots of a high score.* You find it harder to take on conflict so as not to damage the relationship; it is also possible that you lean on support too much.
 
-*Strengths of a low score.* You are independent, and less dependent on other people's opinions.
+*Strengths of a low score.* You may have learned to manage on your own. The scale does not measure this, so do not read it as a strength.
 
 *Blind spots of a low score.* The lack is hard to put into words, and over time isolation can reinforce itself. It is also possible that you judge your relationships too strictly.
 
@@ -97,15 +99,15 @@ The maintaining loop: if you receive warmth from someone, you open up, then they
 
 **Relatedness and attachment style.** Attachment questionnaires (the ECR and others) measure anxiety and avoidance in intimate relationships, not how satisfied you feel with your relatedness.
 
-**Relatedness and loneliness.** Someone can be alone and not lonely, or lonely among people.
+**Relatedness and loneliness.** Someone can be alone and not lonely, or lonely among people. Social support (MSPSS) asks how much support you feel from family, friends and one significant person; loneliness (UCLA) measures the experience of isolation. These are three separate constructs: their scores cannot be compared, and none replaces another.
 
 ## Low, medium and high score {d}
 
-We divided the average into three ranges; the cut points are customary, not from research.
+We divided the average into three ranges; the cut points follow a simple division of our own, not research.
 
 **Low (average below 2.5).** You feel little that someone is close to you. It can be a temporary state (a move, a loss), but also an older pattern. Look at the frustration scale alongside it.
 
-**Medium (between 2.5 and 3.4).** With some people you feel close, with others less, or only sometimes. Write down with whom it is true.
+**Medium (from 2.5 up to below 3.5).** With some people you feel close, with others less, or only sometimes. Write down with whom it is true.
 
 **High (3.5 and above).** You mostly feel that you matter, and that you are connected to people who are also important to others. This can be a protective factor, but not a guarantee.
 
@@ -157,9 +159,9 @@ Nóra writes back:
 
 What to watch for: relatedness here depends not on quantity, but on whether you are seen as yourself.
 
-[kérdés] In front of whom can you be not your role, but you?
+[kérdés] In front of whom can you be not your role, but yourself?
 
-**What the three cases have in common.** Tamás took the initiative, Erzsi counted on others even alongside loss, Nóra was affirmed by a small act of attention. In all three, the satisfaction was built from small but regular signs.
+**What the three cases have in common.** Tamás took the initiative, Erzsi counted on others even alongside loss, Nóra was affirmed by a small act of attention. In all three, relatedness was strengthened by small but regular signs.
 
 ## Communication examples
 
@@ -210,6 +212,6 @@ The quality of our relationships fluctuates; this is natural. If, however, for m
 
 ## Literature and limits {d}
 
-[kutatás] Background: the meta-analytic picture of a supportive environment (Slemp et al., 2024), the five satisfaction–frustration profiles (Józefacka et al., 2026), the six-factor structure in an Italian sample (Liga et al., 2020). I did not find the work by Chen et al. (2015) introducing the scale in PubMed, so it is not on the source list.
+[kutatás] Background: the meta-analytic picture of a supportive environment (Slemp et al., 2024), the five satisfaction–frustration profiles (Józefacka et al., 2026), the six-factor structure in an Italian sample (Liga et al., 2020). The introducing work: Chen et al. (2015).
 
 Limits. The translation is local, in the absence of Hungarian validation and norms. Only four statements, with hand-drawn bands. The cited data concern groups and mostly a single time point, and are not suited to individual prediction. It gives no diagnosis. If loneliness weighs on you persistently, tell a professional.

@@ -322,6 +322,15 @@ Kilenc fejezet lektori javítása és bővítése (asrs.partA, ders.total, grit.
 - **Bővítés:** kapcsolódás-kielégülés és -frusztráció együtt (RF), zaklatás-jelzés Katánál (RF), kognitív és affektív empátia (neg), ötödik út és kérés-lépések (n56), óvatossági keret testfigyelemhez (noticing), kulturális jelentés és önálló „Mikor érdemes segítséget kérni?” szakasz (AC), önegyüttérzés vs. önsajnálat és segítségkérési irányok (SJ), evési roham vs. érzelmi evés és étvágytalanság (EE), „megy vagy marad” szempontok és elvárás-bekezdés (perseverance).
 - Az en/de fordítások szerkezete és a fő változtatások (gépi fordítás) követik a magyart; a kisebb szövegcsiszolások (elgépelések, óvatos igék) az en/de-ben nem mind szerepelnek.
 
+## 10.68 – Lektori javítások (25. csomag)
+
+- **Fejezetek:** `bpns.RS`, `gad7.total`, `imago.n57`, `maia2.self-reg`, `pvq.BE`, `scs.SK`, `tfeq.UE`, `via.perspective` (8 fejezet). Szószám (Mélyebben, audit): 1834 · 1448 · 1530 · 1472 · 1966 · 3651 · 1903 · 1789; közös szöveg 9,6 / 8,9 / 7,8 / 7,6 / 8,3 / 8,3 / 8,5 / 8,5%. Mindegyik a szintsávján belül van, a tartalmi lint zöld.
+- **Hibajavítás:** munkafolyamat-megjegyzések törölve az olvasói szövegből (bpns, scs); jelöletlen ténymondatok `[modell]`/`[magyarázat]` jelöléssel és feltételes megfogalmazással; a GAD-7 szokásainál a kávé nem „enyhít”; a Kroenke-adat (41%) a szorongászavarral élőkre vonatkozik; a Nezlek-adat az univerzalizmus negatív összefüggését írja; a Westenhoefer-, Giddens-, Timko-, Chang-, Bardi- és Hayek-hivatkozás az absztrakt szerint pontosítva; a MAIA-2 londoni mintája (Science Museum, N = 1090) helyesen a MAIA-2-hez kötve; sávhatárok egységesítve (bpns, maia2, scs); az `scs.SK` fejléc nélküli bekezdése a Röviden blokkba került; a `via.perspective` önálló „Mikor érdemes segítséget kérni?” szakaszt kapott.
+- **Bővítés:** tételszövegek (bpns, gad7, scs, via), életterületek (bpns, pvq, imago, via), megkülönböztetések (bpns–MSPSS/UCLA, pvq, imago, via, tfeq), értékkör szöveges leírása (pvq), trauma-érzékeny megjegyzés és napló-sablon (maia2), 5. gyakorlat (imago: mentorbeszélgetés; scs: önegyüttérzés-szünet), krízis- és sürgősségi mondatok (gad7: mellkasi fájdalom → 112; tfeq: étkezési zavar jelzései).
+- **Források:** új `chen2015` (DOI, Crossref-rekord szerint ellenőrzött); 22 meglévő forráshoz `claimCheck` (PubMed-absztrakt alapján, megjegyzésekkel).
+- **en/de:** a nyolc fejezet en és de fordítása a módosított magyar blokkokhoz igazítva (gépi fordítás, nyelvi lektor nem látta).
+- **Generált:** `AUDIT-CONTENT.md`, `audit/*`, `docs/TREND.md`, `sw.js` gyorsítótár-név frissítve. Pontozás, kérdőívfájl és `src/` nem változott.
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

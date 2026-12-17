@@ -11,13 +11,13 @@ title: Self-kindness (SCS-SF)
 
 [magyarázat] With a high value, warmth often reaches you too; with a low one, rarely. Neither is a good character sketch: they are two snapshots of the tone in which you speak to yourself when things are hard.
 
-[kérdés] In what tone would you say the same thing to your best friend, and what happens in you when you say the same sentence to yourself?
+[modell] Kindness here is about the tone between difficult moments: whether after your mistake or pain you turn toward yourself with understanding or coldly. The two items give only a rough picture, so use them as a conversation starter.
 
-Kindness here is about the tone in the hard moments: whether, after your mistake or your pain, you turn toward yourself with understanding or coldly. The two items give only a rough picture, so use it as a conversation starter.
+[kérdés] In what tone would you say the same thing to your best friend, and what happens in you when you say the same sentence to yourself?
 
 ## What the scale measures, and what it does not {d}
 
-The twelve statements of the SCS-SF break down into six subscales, each with two items. Following the Hungarian translation used here, the two self-kindness items can be rendered like this: you are patient and understanding toward the parts of your personality you do not like; and in a very difficult period you give yourself the care you need. You rate the two from 1 ("almost never") to 5 ("almost always") according to how true they are of you. The result is the average of the two numbers: the sum falls between 2 and 10, and the average moves in half-point steps.
+The twelve statements of the SCS-SF break down into six subscales, each with two items: self-kindness (SK), self-judgment (SJ), common humanity (CH), isolation (IS), mindfulness (MI) and over-identification (OI). The two self-kindness items in the Hungarian translation used here are: "I try to be understanding and patient toward those aspects of my personality I don't like" and "When I'm going through a very hard time, I give myself the caring and tenderness I need." You rate the two from 1 ("almost never") to 5 ("almost always") according to how true they are of you. The result is the average of the two numbers: the sum falls between 2 and 10, and the average moves in half-point steps.
 
 The two statements do not ask the same thing. The first is about your traits, about calm acceptance without trying to fix them. The second is about an act, when things are hard: you give yourself care. That is why people who land on the same average can differ: 3.0 can come from two threes, but also from a five and a one.
 
@@ -27,11 +27,11 @@ What the result does not show: it does not measure how kind you are to others, n
 
 ## How it works {d}
 
-The loop starts at the moment of the mistake. Something does not work out, or hurts, and your attention immediately sets off somewhere. If the inner voice is patient, the situation actually becomes smaller: you see what happened, and you also see that this is not yet all about you. If the voice is harsh, the mistake immediately grows into a verdict.
+[modell] The loop starts at the moment of the mistake. Something does not work out, or hurts, and your attention immediately sets off somewhere. If the inner voice is patient, the situation actually becomes smaller: you see what happened, and you also see that this is not yet all about you. If the voice is harsh, the mistake immediately grows into a verdict.
 
-The bodily side can be sensed quickly. At the harsh voice the shoulders rise, the chest tightens, the stomach twists. At a gentle voice the breathing often slows, and the gap opens in which you can weigh things. What you do is decided in this gap: you call the client and apologize, or you pull down the shutter and do not look at your mailbox for three days.
+[modell] The bodily side may be sensed quickly. At the harsh voice the shoulders may rise, the chest may tighten, the stomach may twist. At a gentle voice the breathing often slows, and a gap may open in which you can weigh things. This is individual experience and a model, not measured data. What you do is decided in this gap: you call the client and apologize, or you pull down the shutter and do not look at your mailbox for three days.
 
-The consequences differ too. Five studies by Leary and colleagues (2007) showed that self-compassionate people fell apart less after unpleasant events; in an experiment that induced a self-compassionate outlook, participants acknowledged their own part in what happened without being flooded by negative emotion. In another study, people with low self-compassion underestimated their own performance, seen on video, compared with outside observers.
+[kutatás] The consequences differ too. Five studies by Leary and colleagues (2007) showed that self-compassionate people fell apart less after unpleasant events; in an experiment that induced a self-compassionate outlook, participants acknowledged their own part in what happened without being flooded by negative emotion. In another study, people with low self-compassion underestimated their own performance, seen on video, compared with outside observers.
 
 [kutatás] Breines and Chen (2012) examined in four experiments what happens when someone is given a self-compassionate perspective after a mistake. In the self-compassion group, participants showed a greater willingness to improve their weakness, studied longer after the first failure before a difficult test, and had a stronger intention to make amends after a moral transgression. The control was a condition that strengthened self-esteem, and there were also ones with no intervention or only a positive distraction.
 
@@ -43,13 +43,13 @@ None of the twelve statements asks about the past, so why your inner voice is th
 
 [modell] One thread is the voice heard. A child often takes on how people spoke to them when they made a mistake: "never mind, try again" or "well, that didn't work out." Part of the inner sentences may sound in the same rhythm in adulthood. Not only the voice of parents can stick like this, but also that of teachers, coaches, classmates.
 
-[magyarázat] The second route is recognition based on performance. If attention and praise mostly came when something went well, the impression can easily form that care is a reward for achievement. In this situation, receiving tenderness in a painful moment may feel foreign.
+[magyarázat] The second route is recognition based on performance. If attention and praise mostly came when something went well, the impression can form that care is a reward for achievement. In this situation, receiving tenderness in a painful moment may feel foreign.
 
 [magyarázat] The third factor is temperament: for someone more sensitive to criticism, inner severity lands harder, and they may learn to hide from it or behind it. This is a tendency, not destiny; in a protective environment the same sensitivity can make someone more receptive to warmth and to subtle self-knowledge as well.
 
 [magyarázat] The fourth thread is later experience. A supportive friendship, a patient mentor, a good therapeutic relationship or the birth of a child can show what care is like. It also works the other way: a merciless workplace or relationship can set the inner voice harsher.
 
-[kutatás] Self-kindness can also be learned. Neff and Germer (2013) tested the eight-week Mindful Self-Compassion programme in a pilot and a randomized, waitlist-controlled study (the second with 52 participants): those in the programme reported a greater increase in self-compassion than those on the waitlist, and this was maintained after six months and after a year. In the summary of 21 RCTs by Kirby and colleagues (2017), compassion-based interventions showed a medium effect on self-compassion (d = 0.70, 13 studies). Based on 19 RCTs and 1,350 participants, Wakelin and colleagues (2022) found a medium reduction of g = 0.51 in self-criticism, larger for longer programmes.
+[kutatás] Self-kindness can also be learned. Neff and Germer (2013) tested the eight-week Mindful Self-Compassion programme in a pilot and a randomized, waitlist-controlled study (the second with 52 participants): those in the programme reported a greater increase in self-compassion than those on the waitlist, and this was maintained after six months and after a year. In the summary of 21 RCTs by Kirby and colleagues (2017), compassion-based interventions showed an effect between medium and large on self-compassion (d = 0.70, 13 studies). Based on 19 RCTs and 1,350 participants, Wakelin and colleagues (2022) found a medium reduction of g = 0.51 in self-criticism, larger for longer programmes.
 
 [magyarázat] The samples are small, most of them were volunteers who signed up, and the outcome was measured by self-report similar to the SCS-SF.
 
@@ -101,11 +101,11 @@ The same pattern repeats in all three: the hard moment gets a harsh voice, the h
 
 [kutatás] Summarizing 79 samples, Zessin and colleagues (2015) found r = 0.47 between self-compassion and well-being, and MacBeth and Gumley (2012), on 20 samples, r = −0.54 with psychological symptoms; both examined total self-compassion, not self-kindness separately.
 
-*Strengths of a high score.* After mistakes you get back on your feet sooner, you ask for and accept help more easily, and for making changes you do not have to fear your own verdict. The experience that you can look after yourself well on a hard day can also bring calm to your relationships.
+*Strengths of a high score.* You may get back on your feet sooner after mistakes, and ask for and accept help more easily. Two items do not establish this; if it is so, looking after yourself well on a hard day can also bring calm to your relationships.
 
 *Blind spots of a high score.* The two statements are self-report, so behind a high score there can also be a desirable self-image. Kindness sometimes serves to avoid the unpleasant truth: if you still cannot talk about responsibility, tenderness bypasses repair. In the experiment by Leary and colleagues (2007), alongside the self-compassionate outlook participants acknowledged their role, so the two do not exclude each other, they only ask for separate attention.
 
-*Strengths of a low score.* You have a high standard, you are sensitive to quality and consequences. In many cases harshness is the shadow of conscientiousness, and this is worth keeping.
+*Strengths of a low score.* You may have a high standard and be sensitive to quality. The scale does not show this: a low score and a high standard are not the same thing. If it is so for you, the standard is worth keeping; it is the tone that can be reconsidered.
 
 *Blind spots of a low score.* The standard often replaces kindness, but does not take its place: there is nowhere to flee when the standard is not met. With a low value it also happens that someone sees their own harshness exactly, and this recognition is followed by another verdict.
 
@@ -125,7 +125,7 @@ The same pattern repeats in all three: the hard moment gets a harsh voice, the h
 
 ## Low, medium and high score {d}
 
-For interpretation we use the average of the two answers. The average of two numbers can only take the values 1; 1.5; 2; … 5. We took the limits of the three bands (below 2.5, between 2.5 and 3.5, above) from the usual division of the whole questionnaire, as a local convention. No Hungarian data supports it, and with two items it is especially rough.
+For interpretation we use the average of the two answers. The average of two numbers can only take the values 1; 1.5; 2; … 5. We drew the limits of the three bands (below 2.5, between 2.5 and 3.5, above) as a simple division of our own: we know of no published three-band division for the SCS-SF. No Hungarian data supports it, and with two items it is especially rough.
 
 **Low (sum 2–4, average at most 2).** In hard minutes, patience or care rarely speaks up in you. This describes your present habit, not a lack of character. If even a single situation comes to mind where it did work, that is worth starting from.
 
@@ -152,9 +152,7 @@ After a post-mortem, his mentor asks:
 > "And to yourself?"
 > "How could I overlook something like that."
 
-For days Gergő chews over the difference. Two weeks later, next to the bug tickets he also writes what he learned and what he would do differently, instead of reproach. The post-mortems become faster, and the team begins to report its own delays earlier.
-
-Gergő kept the standard and only swapped the tone, and as a result the error reports got faster too.
+For days Gergő chews over the difference. Two weeks later, next to the bug tickets he also writes what he learned and what he would do differently, instead of reproach. The post-mortems become faster, and the team begins to report its own delays earlier. The standard stays, only the tone is different.
 
 [kérdés] To whom would you say the same sentence you said to yourself today, and how would it sound to them?
 
@@ -204,7 +202,7 @@ These are suggestions, not mandatory wording. Change them so that they are natur
 - To yourself, instead of: "I have no right to be tired." Try: "Today was a lot. I deserve this much: ten minutes of quiet."
 - To a partner, instead of: "No problem, I'll handle it alone." Try: "Today wore me out. Could you take care of dinner today?"
 - To a colleague, instead of: "Sorry, my fault, I'll fix it right away." Try: "I overlooked it, I'm fixing this, and by tomorrow I'll look at how it can be prevented."
-- To a child, when you lost your composure, instead of: "I'm sorry, you have a bad mother." Try: "I lost my patience. That's my business, not yours. Now I'd like to start again."
+- To a child, when you lost your composure, instead of: "I'm sorry, I wasn't a good parent." Try: "I lost my patience. That's my business, not yours. Now I'd like to start again."
 - To a friend: "I realized I'm much harder on myself than on you. Would you help me notice when I do this?"
 
 ## Exercises
@@ -243,12 +241,20 @@ Collect three sentences you tend to say to yourself when you make a mistake. For
 
 *Be careful:* if the second version also stays harsh, do not force it. This is common. You may write the "fine" sentence on another day.
 
+### 5. Self-compassion break
+
+*Time required:* three minutes, a few times a week for two weeks. *What it is good for:* trying the three elements of Neff's model together.
+
+In a hard moment, say to yourself: "This hurts right now" (mindfulness); "Others have been in this too" (common humanity); then put your hand on your chest and say one kind sentence: "May I be patient with myself now" (self-kindness).
+
+*Be careful:* if the sentences feel false or the touch is unpleasant, drop the gesture and use only the first two sentences.
+
 ## When is it worth asking for help?
 
 For most people the absence of self-kindness is not an illness but a learned habit. But turn to a professional if the harsh inner voice has been getting in the way of your work, your sleep or your relationships for weeks; if the thought of gentle words frightens you or makes you feel ill; or if your mood is persistently low. A psychologist, a psychotherapist and a GP are all suitable as a first step. If the thought comes that you would harm yourself, or you no longer want to live, do not wait for it to pass: the 116-123 Lelki Elsősegély (Emotional First Aid) Telephone Service (Hungary) can be called at any time, and in immediate danger, 112. If you are outside Hungary, call your local emergency number (112 in the EU).
 
 ## References and limitations {d}
 
-[kutatás] I read through the abstracts of thirteen publications before citing them. The short questionnaire: Raes (2011), Neff (2019). Self-compassion and mental health: MacBeth and Gumley (2012), Zessin (2015), Muris and Petrocchi (2017), Muris and Otgaar (2023). The consequences of a gentle attitude: Leary (2007), Breines and Chen (2012), Gilbert (2004). Developing it through practice: Neff and Germer (2013), Kirby (2017), Wakelin (2022); an overview of the model: Neff (2023). Group averages, largely from cross-sectional or laboratory data of students and volunteers.
+[kutatás] The short questionnaire: Raes (2011), Neff (2019). Self-compassion and mental health: MacBeth and Gumley (2012), Zessin (2015), Muris and Petrocchi (2017), Muris and Otgaar (2023). The consequences of a gentle attitude: Leary (2007), Breines and Chen (2012), Gilbert (2004). Developing it through practice: Neff and Germer (2013), Kirby (2017), Wakelin (2022); an overview of the model: Neff (2023). Group averages, largely from cross-sectional or laboratory data of students and volunteers.
 
-What can this chapter not do? The Hungarian text of the items is a local translation, with no official Hungarian norm or validation. Self-kindness consists of two statements, so a single answer moves the average by half a point, and on a bad day you may get a different number. The bands were borrowed from the usual division of the total score, with no literature threshold behind them. A professional psychologist has not reviewed the text. The number is not a diagnosis, and does not tell you what kind of person you are. If the inner voice has become exhausting, a professional can help; if your world is narrowing, the 116-123 helpline (Hungary) can be called at any time, and in immediate danger, 112.
+What can this chapter not do? The Hungarian text of the items is a local translation, with no official Hungarian norm or validation. Self-kindness consists of two statements, so a single answer moves the average by half a point, and on a bad day you may get a different number. The bands are a simple division of our own, with no literature threshold behind them. A professional psychologist has not reviewed the text. The number is not a diagnosis, and does not tell you what kind of person you are. If the inner voice has become exhausting, a professional can help; if your world is narrowing, the 116-123 helpline (Hungary) can be called at any time, and in immediate danger, 112.

@@ -5,7 +5,7 @@ instrument: bpns
 tier: B
 status: mintafejezet
 review: nincs
-sources: [needs, jozefacka2026, liga2020]
+sources: [needs, jozefacka2026, liga2020, chen2015]
 related: [bpns.RF, bpns.AS, bpns.CS, kotodes.anx, kotodes.avo, ecr.anx, ecr.avd, ysq.ed, ysq.si, smi.happy, smi.healthy]
 updated: 2026-12-15
 ---
@@ -22,25 +22,27 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-A négy állítás a meglévő kapcsolatok érzett minőségét kérdezi. Az egyik a kölcsönösséget (fontos vagyok annak, akinek te fontos vagy), a másik a gondoskodást, a harmadik a közelséget, a negyedik a melegséget fogja meg. Egyik sincs megfordítva: minél magasabb a válaszod, annál több az átélt kapcsolódás.
+A négy állítás a meglévő kapcsolatok érzett minőségét kérdezi. Szó szerint ezt olvasod: „azoknak, akik fontosak nekem, én is fontos vagyok”; „kapcsolódom olyan emberekhez, akik törődnek velem, és akikkel én is törődöm”; „közel érzem magam azokhoz, akik fontosak nekem”; „melegséget érzek azokkal, akikkel időt töltök”. Az egyik a kölcsönösséget (fontos vagyok annak, akinek te fontos vagy), a másik a gondoskodást, a harmadik a közelséget, a negyedik a melegséget fogja meg. Egyik sincs megfordítva: minél magasabb a válaszod, annál több az átélt kapcsolódás.
 
-Nem az a kérdés, hány emberrel tartod a kapcsolatot, és az sem, hogy mennyi időt töltesz velük. Valaki egyetlen közeli ember mellett is magas átlagot adhat, más tucatnyi baráttal is közepeset. A skála az érzett és nem a megfigyelhető közelséget méri, ezért a másik ember nézőpontját nem ismeri.
+Nem az a kérdés, hány emberrel tartod a kapcsolatot, és az sem, hogy mennyi időt töltesz velük. Valaki egyetlen közeli ember mellett is magas átlagot adhat, más tucatnyi baráttal is közepeset. A skála az érzett közelséget méri, a másik fél nézőpontját nem ismeri.
 
-A négy mondatból nem derül ki, kikre gondolsz: a társadra, a családodra, a barátaidra vagy a munkatársaidra. A három sáv az app saját beosztása, publikált határérték nem áll mögötte, a magyar változat validálását pedig nem találtam. Liga és munkatársai (2020) az olasz változaton a hat skála szerkezetét elemezték; a te eredményedről ez semmit sem állít.
+A négy mondatból nem derül ki, kikre gondolsz: a társadra, a családodra, a barátaidra vagy a munkatársaidra. A három sáv az app saját beosztása, publikált határérték nem áll mögötte, a magyar változat validálását pedig nem találtam. Liga és munkatársai (2020) az olasz változaton a hat skála szerkezetét elemezték; a te eredményedről ez semmit sem állít. Az eredeti skálát Chen és munkatársai (2015) mutatták be négy kultúrában.
 
 ## Hogyan működik {d}
 
-A kapcsolódás nem jön létre magától attól, hogy emberek között vagy. Három összetevő látszik. Az első a kölcsönösség: nem csak te törődsz, hanem veled is törődnek. A második a megbízhatóság: számíthatsz arra, hogy a másik nem tűnik el, ha nehéz van. A harmadik a megmutatkozás: úgy lehetsz jelen, ahogy vagy, és nem kell szerepet játszanod.
+A kapcsolódás nem jön létre magától attól, hogy emberek között vagy.
 
-Ha ezek közül hiányzik valami, a skála akkor is lehet magas, például ha egy kapcsolatban nagyon erős a melegség, de a többi területen kevés. Ezért olvasd együtt az alacsonyabb tételeket.
+[modell] Három összetevő különíthető el. Az első a kölcsönösség: nem csak te törődsz, hanem veled is törődnek. A második a megbízhatóság: számíthatsz arra, hogy a másik nem tűnik el, ha nehéz van. A harmadik a megmutatkozás: úgy lehetsz jelen, ahogy vagy, és nem kell szerepet játszanod.
+
+[magyarázat] Ha ezek közül hiányzik valami, a skála akkor is lehet magas, például ha egy kapcsolatban nagyon erős a melegség, de a többi területen kevés. Ezért olvasd együtt az alacsonyabb tételeket.
 
 [kutatás] Slemp és munkatársai 2024-es, 881 mintán és 443 556 emberen alapuló metaanalízise szerint az interperszonális támogatás és az alapszükségletek kielégülése erősen, pozitívan függ össze, és a jóllét is erősen kapcsolódik a támogatáshoz. Azt is találták, hogy a kompetencia- és kapcsolódás-támogató viselkedések az autonómiatámogatáson túl is magyaráztak a kielégülésből, és az oldalirányú támogatás (társaktól kapott) is hozzátett a vertikálisan kapott támogatás mellett.
 
-[magyarázat] Ebből az következik, hogy nem csak a főnök vagy a szülő melege számít: a barátoké, a kollégáké is. Csoportadat, nem a te kapcsolataidról szól.
+[magyarázat] A csoportszintű adat azt jelzi, hogy nem csak a főnök vagy a szülő melege számít: a barátoké, a kollégáké is. A te kapcsolataidról nem szól.
 
 [kutatás] A 383 felnőttet vizsgáló, 2026-os munkában (Józefacka és mtsai) az egyik profilban a kapcsolódás-kielégülés magas volt, ugyanakkor az autonómia és a kompetencia frusztrációja is emelkedett.
 
-[magyarázat] Vagyis a jó kapcsolatok nem védik ki automatikusan a máshol jelentkező nyomást, de lehet, hogy segítenek elviselni.
+[magyarázat] A jó kapcsolatok tehát nem védenek ki automatikusan minden máshol jelentkező nyomást. Hogy segítenek-e elviselni, az ebből az adatból nem olvasható ki.
 
 ## Honnan alakulhat ki {d}
 
@@ -50,7 +52,7 @@ Nem tudhatjuk, hogy nálad miért ilyen a kapcsolódás élménye. A lehetőség
 
 [modell] A második a mai környezet. Egy közösség, amelyben van helyed (sportcsapat, munkahelyi kör, hobbi, hitközség), rendszeres, kis alkalmakból építkezik. Ritkán a nagy gesztusok, inkább az ismétlődő találkozások adják.
 
-[magyarázat] A harmadik a megnyílás képessége: aki ki tudja mondani, mi van vele, gyakrabban kap választ, és így erősödik a kölcsönösség. A negyedik a szituáció: új városban, betegség vagy gyász idején a kielégülés átmenetileg csökkenhet, anélkül hogy a kapcsolataid minősége változna.
+[magyarázat] A harmadik a megnyílás képessége: lehet, hogy aki ki tudja mondani, mi van vele, gyakrabban kap választ, és így erősödik a kölcsönösség. A negyedik a szituáció: új városban, betegség vagy gyász idején a kielégülés átmenetileg csökkenhet, anélkül hogy a kapcsolataid minősége változna.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -76,23 +78,23 @@ A fenntartó kör: ha valakitől melegséget kapsz, megnyílsz, mire ő is megny
 
 ## Életterületek
 
-**Párkapcsolat.** A mindennapi apró jelenlét számít, nem csak a nagy pillanatok.
+**Párkapcsolat.** A mindennapi apró jelenlét számít, nem csak a nagy pillanatok. Távkapcsolatban a rendszeres, kiszámítható hívás sokszor többet ad, mint a ritka, hosszú találkozás.
 
 **Család.** A családi kör lehet meleg és megterhelő egyszerre; a skála a meleg oldalt kérdezi.
 
-**Munka.** A kollégákkal való jó viszony sokat jelent, még ha barátságba nem is fordul.
+**Munka.** A kollégákkal való jó viszony sokat jelent, még ha barátságba nem is fordul. Csapatban az számít, hogy ki mer kérdezni, ki kap visszajelzést, és ki marad ki a közös megbeszélésekből; távmunkában ezek a jelek ritkábbak, ezért tudatosabban kell őket pótolni.
 
-**Barátság.** A barátság karbantartást igényel: egy rövid üzenet is számít.
+**Barátság.** A barátság karbantartást igényel: egy rövid üzenet is számít. Az online kapcsolat lehet valódi támasz, de az is előfordul, hogy sok ismerős mellett marad az érzés, hogy senki sem ismer igazán; ezt a skála nem különíti el.
 
 **Egészség.** Betegségben vagy gyászban a támogató emberek jelenléte sokat segít.
 
 ## Erősségek és vakfoltok
 
-*Magas pontszám erősségei.* Biztos háttér, a nehéz időszakokat könnyebben viseled, jó vagy a kapcsolatépítésben.
+*Magas pontszám erősségei.* Lehet, hogy biztos hátteret érzel magad mögött, és a nehéz időszakokat is könnyebben viseled. Négy tételből ez nem következik; a skála csak a kapcsolatok érzett melegét méri.
 
 *Magas pontszám vakfoltjai.* Nehezebben vállalod a konfliktust, hogy ne rontsd a kapcsolatot; az is lehet, hogy a támogatásra túlságosan támaszkodsz.
 
-*Alacsony pontszám erősségei.* Önálló vagy, és kevésbé függsz mások véleményétől.
+*Alacsony pontszám erősségei.* Lehet, hogy megtanultál egyedül boldogulni. Ezt a skála nem méri, ezért ne olvasd erősségnek.
 
 *Alacsony pontszám vakfoltjai.* A hiányt nehéz kimondani, és idővel az elszigetelődés megerősítheti önmagát. Az is lehet, hogy túl szigorúan értékeled a kapcsolataidat.
 
@@ -104,15 +106,15 @@ A fenntartó kör: ha valakitől melegséget kapsz, megnyílsz, mire ő is megny
 
 **Kapcsolódás és kötődési stílus.** A kötődési kérdőívek (ECR és társai) az intim kapcsolatok szorongását és elkerülését mérik, nem azt, hogy mennyire érzed kielégültnek a kapcsolódásodat.
 
-**Kapcsolódás és magány.** Valaki lehet egyedül és nem magányos, vagy emberek között magányos.
+**Kapcsolódás és magány.** Valaki lehet egyedül és nem magányos, vagy emberek között magányos. A Szociális támogatás (MSPSS) azt kérdezi, mennyi támaszt érzel a családtól, a barátoktól és egy fontos embertől; a Magány (UCLA) az elszigeteltség élményét méri. Ez három külön konstruktum: a pontszámaik nem hasonlíthatók össze, és egyik sem helyettesíti a másikat.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az átlagot három tartományra osztottuk; a vágópontok szokás szerintiek, nem kutatásból származnak.
+Az átlagot három tartományra osztottuk; a vágópontok saját, egyszerű beosztást követnek, nem kutatásból származnak.
 
 **Alacsony (az átlag 2,5 alatt).** Kevéssé érzed, hogy valaki közel áll hozzád. Lehet átmeneti állapot (költözés, veszteség), de régebbi mintázat is. Nézd meg mellé a frusztráció-skálát.
 
-**Közepes (2,5 és 3,4 között).** Egyeknél közel érzed magad, másoknál kevésbé, vagy csak néha. Írd össze, kiknél igaz.
+**Közepes (2,5-től 3,5 alatt).** Egyesekhez közel érzed magad, másoknál kevésbé, vagy csak néha. Írd össze, kiknél igaz.
 
 **Magas (3,5-től).** Többnyire úgy érzed, hogy fontos vagy, és kapcsolatban vagy mások számára is fontos embereiddel. Ez védő tényező lehet, de nem garancia.
 
@@ -164,9 +166,9 @@ Nóra megírja:
 
 Mire érdemes figyelni: a kapcsolódás itt nem a mennyiségen, hanem azon múlik, hogy önmagadként látnak-e.
 
-[kérdés] Kinek az előtt lehetsz nem a szereped, hanem te?
+[kérdés] Ki előtt lehetsz nem a szereped, hanem te?
 
-**A három eset közös pontja.** Tamás kezdeményezett, Erzsi a veszteség mellett is számított másokra, Nóra egy kis figyelmen kapott megerősítést. Mindháromnál a kielégülés kicsi, de rendszeres jelekből épült.
+**A három eset közös pontja.** Tamás kezdeményezett, Erzsi a veszteség mellett is számított másokra, Nóra egy kis figyelmen kapott megerősítést. Mindháromnál a kapcsolódást kicsi, de rendszeres jelek erősítették.
 
 ## Kommunikációs példák
 
@@ -217,6 +219,6 @@ A kapcsolataink minősége hullámzik, ez természetes. Ha viszont hónapok óta
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Háttér: a támogató környezet metaanalitikus képe (Slemp és mtsai, 2024), az öt kielégülés–frusztráció profil (Józefacka és mtsai, 2026), a hat faktoros szerkezet olasz mintán (Liga és mtsai, 2020). A skálát bevezető Chen és mtsai (2015) munkát PubMedben nem találtam meg, ezért nincs a forráslistán.
+[kutatás] Háttér: a támogató környezet metaanalitikus képe (Slemp és mtsai, 2024), az öt kielégülés–frusztráció profil (Józefacka és mtsai, 2026), a hat faktoros szerkezet olasz mintán (Liga és mtsai, 2020). A bevezető munka: Chen és mtsai (2015).
 
 Határok. A fordítás helyi, magyar validálás és norma híján. Csak négy állítás, kézzel húzott sávokkal. A hivatkozott adatok csoportokra és többnyire egyetlen időpontra vonatkoznak, egyéni jóslatra nem valók. Diagnózist nem ad. Ha a magány tartósan nyomaszt, szólj egy szakembernek.
