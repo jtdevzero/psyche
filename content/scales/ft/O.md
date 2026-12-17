@@ -34,6 +34,16 @@ A minta lényege a motiváció iránya. Aki Kötelességtudó módon reagál, an
 
 Egy lehetséges kör: másnak teljesít, így megerősítést kap, ezért még többet vállal, miközben a saját ügyei hátrébb csúsznak, ami nehezteléshez vezethet. A neheztelés nem mindig látszik, de nő a feszültség, és egyszer váratlanul kicsorbul: egy kis kérés is elég lehet ahhoz, hogy valaki nemet mondjon, ami addig sosem fordult elő.
 
+~~~ábra cycle
+cím: Másnak teljesítek, magamnak halogatok
+leírás: Egy lehetséges kör: másnak teljesít, megerősítést kap, még többet vállal, a saját ügyei hátrébb csúsznak, nő a neheztelés, és egy kis kérésnél váratlanul nemet mond.
+lépés: Másnak teljesít | a külső elvárás lendít
+lépés: Megerősítést kap | ezért még többet vállal
+lépés: Saját ügyek hátrébb | a saját terv elsikkad
+lépés: Neheztelés | nő a feszültség
+lépés: Váratlan nem | egy kis kérésnél kicsorbul
+~~~
+
 [kutatás] Az önmeghatározás-elméletet egészségügyi környezetben vizsgáló metaanalízis (184 adathalmaz) szerint ott jobbak a kimenetek, ahol a motiváció autonóm, és ahol az alapvető pszichológiai szükségletek kielégülnek (Ng és mtsai, 2012).
 
 [magyarázat] Ez árnyalja a képet: a külső nyomás elindíthat, de tartósan az segít, ha a cél a sajátoddá válik. A Kötelességtudó mintánál ezért nem az a feladat, hogy kemény legyél magadhoz, hanem hogy a saját célod mellé külső kapaszkodót és valódi saját okot is találj.

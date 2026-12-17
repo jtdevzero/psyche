@@ -74,6 +74,17 @@ Auslöser: eine schwierige Lage, in der Unterstützung nötig wäre; der emotion
 
 Der aufrechterhaltende Kreislauf: Schwierigkeit, Rückzug, kurze Erleichterung, Distanzierung oder Druck des anderen und eine sich verstärkende Überzeugung „allein ist besser“.
 
+~~~ábra cycle
+cím: Der Kreislauf „allein ist besser“
+leírás: Ein aufrechterhaltender Kreislauf: Schwierigkeit, Rückzug, kurze Erleichterung, Distanz oder Druck vom anderen, dann eine stärkere Überzeugung „allein ist besser“. Ein möglicher Verlauf, keine Regel.
+ikon: kor
+lépés: Schwierigkeit | Unterstützung wäre nötig
+lépés: Rückzug | du ziehst dich aus dem Gespräch zurück
+lépés: Erleichterung | die Spannung lässt kurz nach
+lépés: Distanz oder Druck | der andere zieht sich zurück oder spürt Druck
+lépés: „Allein ist besser“ | die Überzeugung wird stärker
+~~~
+
 ## Lebensbereiche
 
 [modell] **Mutter, Vater.** In der Elternbeziehung kann Vermeidung höflicher oberflächlicher Kontakt oder ein gemiedenes Thema sein. Das bedeutet keinen Mangel an Liebe.

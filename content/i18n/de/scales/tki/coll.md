@@ -27,6 +27,18 @@ Das Modell hat zwei Achsen: Durchsetzung und Kooperation. Der Kooperationsmodus 
 
 [modell] Der augenblickliche Ablauf kann so aussehen. Auslöser: eine Meinungsverschiedenheit mit jemandem, bei dem die Beziehung wichtig ist. Der Gedanke: „Es gibt einen Weg, der für uns beide passt." Das Gefühl: Neugier, manchmal Ungeduld. Im Körper kann es ruhigeres Atmen und eine offenere Haltung geben. Im Verhalten: Fragen stellen, Zusammenfassen („wenn ich richtig verstehe …"), Ideen sammeln. Die Folge kann eine stärkere Bindung sein; zieht der andere jedoch nicht mit, Müdigkeit. Das ist eine mögliche Beschreibung eines Ablaufs, keine gemessene Abfolge.
 
+~~~ábra flow
+cím: Der Moment der Zusammenarbeit
+leírás: Eine mögliche Prozessbeschreibung, keine gemessene Reihenfolge: vom Meinungsunterschied über das Nachfragen bis zu stärkerer Bindung oder Erschöpfung.
+ikon: kompasz
+lépés: Auslöser | Meinungsverschiedenheit mit einem wichtigen Menschen
+lépés: Gedanke | „es gibt einen Weg für uns beide“
+lépés: Gefühl | Neugier, manchmal Ungeduld
+lépés: Körper | ruhigere Atmung, offenere Haltung
+lépés: Verhalten | fragen, zusammenfassen, Ideen sammeln
+lépés: Folge | stärkere Bindung oder Erschöpfung
+~~~
+
 [kutatás] In der Studie von Ogunyemi und Kollegen aus dem Jahr 2010 mit 19 Assistenzärztinnen und -ärzten korrelierten die Kooperationswerte positiv mit den Bewertungen durch die Fakultät in mehreren Bereichen (medizinisches Wissen, Kommunikation, problembasiertes Lernen, systembasierte Praxis, Professionalität). In der auffälligen Gruppe (jene, die wegen akademischer oder beruflicher Leistung in einem Förderprogramm waren) war der Kooperationswert niedriger. Die Stichprobe war klein, und sie arbeiteten mit dem offiziellen TKI.
 
 [kutatás] In einer Studie von 2007 mit 126 Studierenden der Pflege und der Gesundheitsberufe (Sportsman und Hamilton) erreichten nur 9,8 % der Teilnehmenden bei der Kooperation das 75. Perzentil oder mehr der Normen des offiziellen TKI. Das zeigt nur etwas im Verhältnis zu den Normen des offiziellen TKI mit erzwungener Wahl und lässt sich auf diese eigene, fünfstufige Skala nicht anwenden.

@@ -36,6 +36,15 @@ Nem diagnózis, nem mér traumát, testképzavart vagy hangulatzavart. Ha a test
 
 A bizalom egyszerre három dolog: biztonság (nem fenyeget), otthonosság (az enyém), és megbízhatóság (amit jelez, az érdemel figyelmet). Ha az egyik sérül, a többi is meginghat: ha nem érzed biztonságosnak, nem hallgatsz rá, ha nem hallgatsz rá, kevésbé ismered, ha nem ismered, még idegenebb lesz.
 
+~~~ábra cycle
+cím: Ha a testbizalom megingik
+leírás: Egy lehetséges lefutás, elméleti modell, nem szabály; a bizalom három összetevője egymásra hat.
+lépés: Nem érzed biztonságosnak | a test nem tűnik megbízhatónak
+lépés: Nem hallgatsz rá | a jelek háttérbe szorulnak
+lépés: Kevésbé ismered | kevesebb tapasztalat gyűlik
+lépés: Még idegenebb lesz | a bizalom tovább csökken
+~~~
+
 [kutatás] Dunne és mtsai (2021) 281 alapellátási páciens adatait elemezték egyetlen időpontban. A depresszió súlyosabb fokozatai a testbizalommal fordítottan függtek össze (p < 0,001), az enyhe fokozat is (p < 0,01), és amikor a többszörös összehasonlításra javítottak, az enyhe, valamint a közepes–súlyos depresszió és a testbizalom kapcsolata szignifikáns maradt.
 
 [magyarázat] A csoportban tehát a kisebb testbizalom és a lehangoltság együtt járt. A sorrendet nem ismerjük, és egyetlen embernek sem jósol semmit.

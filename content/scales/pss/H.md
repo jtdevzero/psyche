@@ -67,6 +67,15 @@ A háttérben a kompetencia és az önrendelkezés szükséglete áll: szeretné
 
 Leginkább hirtelen változások, többfelől jövő követelések és mások késedelme váltja ki: határidő-eltolódás, betegség a családban, váratlan költség. A fenntartó kör: a tervek szétesnek, ezért nem is terveződ, ebből még kevesebb kontroll lesz. Aki túlkompenzál (mindent ellenőriz), kimerül; aki behódol, belecsúszik a halogatásba; aki elkerül, nem nézi a levelezést.
 
+~~~ábra cycle
+cím: A szétesett tervek köre
+leírás: Fenntartó kör: a tervek szétesnek, ezért nem is tervezel, ebből még kevesebb kontroll lesz. Lehetséges lefutás.
+ikon: kor
+lépés: Szétesnek a tervek | hirtelen változás, több felől jövő követelés
+lépés: Nem is tervezel | úgysem jön be
+lépés: Kevesebb kontroll | még kevésbé tartod kézben
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** Ingerlékenységként vagy csendként bukkanhat fel, és a társad könnyen magára veszi. **Munka.** Ott nő a leginkább, ahol sűrűn cserélődnek a prioritások, és te nem szólhatsz bele. **Család.** Kisgyerekes években a kiszámíthatatlanság természetes velejáró, így a pontszám a körülményeket is mutatja. **Egészség.** A tartós tehetetlenség-érzés az alvásban, az étkezésben és a feszültségben is megmutatkozhat; ha ilyen testi jelek tartósan megjelennek, orvos is segíthet. **Barátság.** Aki tehetetlennek érzi magát, gyakran elhalasztja a találkozókat, hogy ne legyen még egy kötelezettsége; a barát ezt könnyen elutasításnak érti, ezért érdemes kimondani, mi történik.

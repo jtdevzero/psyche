@@ -32,6 +32,16 @@ Bagby, Parker és Taylor a TAS-20 huszonöt évének kutatását összegezte. É
 
 [modell] Az érzelem felismerése több lépésből áll: valami megmozdul a testben, a figyelem észreveszi, a tapasztalat és a szavak segítségével kategóriát kap, a helyzet pedig eldönti, melyik kategória illik hozzá. A DIF-nél jellemzően az első két lépés és a harmadik közt szakad el a szál: érzed a nyomást vagy a remegést, de nincs, ami „szomorúságnak” vagy „haragnak” nevezné.
 
+~~~ábra flow
+cím: Az érzelem felismerésének lépései
+leírás: Az érzelem felismerése több lépésből áll. A DIF-nél jellemzően az első két lépés és a harmadik között szakad el a szál: érzed a nyomást vagy a remegést, de nincs szó, amely megnevezné.
+lépés: Testi jelzés | valami megmozdul a testben
+lépés: Észrevétel | a figyelem észreveszi
+lépés: Kategória | a tapasztalat és a szavak adják
+lépés: Helyzet | eldönti, melyik kategória illik
+kiemelés: 3
+~~~
+
 [kutatás] Brewer és mtsai (208 fő, köztük pszichiátriai diagnózist jelző csoport) szerint az alexitímia a nem érzelmi testi jelzések, például az éhség vagy a fáradtság önbeszámolt észlelésének gyengébb voltával is együtt járt. Egy olasz, amerikai és szingapúri mintát egyesítő, 814 fős kérdőíves munka (Gaggero és mtsai) szerint az önbeszámolt testi észlelés gondjai főleg az azonosítás és a megfogalmazás nehézségével jártak együtt.
 
 [magyarázat] Ezek a minták arra utalnak, hogy a DIF részben a testi jelek feldolgozásával függ össze. Az oksági irányt viszont nem mutatják meg, és kérdőíves önbeszámolóra épülnek.

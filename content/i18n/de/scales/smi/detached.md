@@ -27,6 +27,15 @@ Der Wert misst weder Dissoziation noch Depression noch eine Persönlichkeitsstö
 
 [modell] Nach einer möglichen Beschreibung läuft der Distanzierte Beschützer in vier Schritten ab; nicht bei allen ist es so. Erstens wird etwas ausgelöst, das emotionale Last bringt: Nähe, Kritik, Misserfolg, Trauer, eine Erinnerung. Zweitens stellt sich Überflutung ein, vielleicht mit körperlichen Zeichen: Enge in der Brust, Magenkrampf, Schwindel. Drittens „wendet sich“ die Aufmerksamkeit ab: Das Denken verlangsamt sich, der Kopf leert sich, die Stimme wird flacher. Viertens kommt Erleichterung, die sich wie Stille anfühlt, doch der Preis der Stille ist auch der Verlust von Verbindung und Freude. Das ist keine bewusste Entscheidung; oft bemerkst du es erst hinterher.
 
+~~~ábra flow
+cím: Die vier Schritte des Distanzierten Beschützers
+leírás: Eine mögliche Beschreibung; nicht bei jedem ist es so. Es ist keine bewusste Entscheidung, und oft bemerkst du es erst hinterher.
+lépés: Auslöser | Nähe, Kritik, Scheitern, Trauer oder eine Erinnerung
+lépés: Überflutung | mit körperlichen Zeichen, etwa Enge in der Brust
+lépés: Abwenden | das Denken verlangsamt sich, der Kopf leert sich
+lépés: Erleichterung | eine Stille, deren Preis der Verlust von Verbindung und Freude ist
+~~~
+
 [példa] Zwei Tage nach der Beerdigung seiner Schwester geht András schon wieder zur Arbeit und sagt allen, es gehe ihm gut. Abends sitzt er in der Küche und denkt: „Es tut nicht einmal weh. Mit mir stimmt bestimmt etwas nicht.“ Der Beschützer hat das Gefühl für ein paar Tage abgeschaltet, aber mit ihm auch den Trost: Er weint nicht und bittet niemanden, bei ihm zu sein.
 
 [kutatás] In einem niederländischen Experiment von 2005 (Arntz und Kollegen) füllten dreimal achtzehn Frauen einen Modusfragebogen nach einem neutralen und einem emotional belastenden Filmausschnitt aus: Frauen mit Borderline-Diagnose, Frauen mit einer Persönlichkeitsstörung des Clusters C und Nichtpatientinnen. Nach der spannungsgeladenen Szene stieg der Wert des Distanzierten Beschützers in der Borderline-Gruppe auffällig an, in den beiden anderen Gruppen nicht.

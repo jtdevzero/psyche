@@ -62,6 +62,17 @@ Die häufigsten Auslöser sind Langeweile, Warten, die Zeit vor dem Schlafengehe
 
 [modell] Der aufrechterhaltende Kreislauf sieht so aus: Anspannung, Handy, kurze Beruhigung, liegen gebliebene Sache, neue Anspannung, Handy. Währenddessen heizt auch die Scham („warum kann ich nicht aufhören?“) den Kreislauf an.
 
+~~~ábra cycle
+cím: Der Kreislauf aus Anspannung und Handy
+leírás: Ein aufrechterhaltender Kreislauf: Anspannung, Handy, kurze Beruhigung, etwas bleibt liegen, neue Anspannung, wieder das Handy. Auch die Scham treibt den Kreislauf an.
+ikon: kor
+lépés: Anspannung | Langeweile, Warten, ein unangenehmes Gefühl
+lépés: Handy | die Hand greift danach
+lépés: Kurze Beruhigung | das Gefühl lässt nach
+lépés: Etwas bleibt liegen | die Aufgabe oder die Beziehung wartet
+lépés: Neue Anspannung | und wieder das Handy
+~~~
+
 ## Lebensbereiche
 
 **Arbeit und Lernen.** Die Konzentration zersplittert, die Aufgaben dauern länger. Die ersten beiden Aussagen der Skala fragen genau danach.

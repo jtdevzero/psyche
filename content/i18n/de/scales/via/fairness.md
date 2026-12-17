@@ -25,6 +25,15 @@ Sie zeigt nicht, ob andere dich für fair halten. Die Selbstauskunft neigt zum g
 
 [modell] Das faire Abwägen besteht aus drei Schritten. Zuerst bemerkst du, dass jemand anders behandelt wird. Dann fragst du, warum: Gibt es einen vernünftigen Grund, oder nur Sympathie. Schließlich handelst du, wenn der Grund nicht standhält, auch wenn es unangenehm ist.
 
+~~~ábra flow
+cím: Die drei Schritte des gerechten Abwägens
+leírás: Ein redaktionelles Modell, keine aus einer Quelle übernommene Beschreibung: Du bemerkst die unterschiedliche Behandlung, fragst nach dem Grund und handelst, wenn der Grund nicht trägt.
+ikon: ter
+lépés: Ich bemerke | jemand wird anders behandelt
+lépés: Ich frage | es gibt einen vernünftigen Grund oder nur Sympathie
+lépés: Ich handle | wenn der Grund nicht trägt, auch unbequem
+~~~
+
 [kutatás] In einer experimentellen Untersuchung (Sanfey et al., 2003) wurden mit bildgebenden Verfahren des Gehirns Teilnehmende des Ultimatumspiels beobachtet, die über Angebote zur Aufteilung von Geld entschieden. Unfaire Angebote aktivierten sowohl Areale, die mit Emotion (vordere Insula) als auch solche, die mit Denken (dorsolateraler präfrontaler Kortex) verbunden sind, in der Insula stärker bei den Angeboten, die abgelehnt wurden.
 
 [magyarázat] Das ist keine Karte deines Gerechtigkeitssinns, es deutet nur an, dass die Wahrnehmung von Ungerechtigkeit auch ein körperlich-emotionaler Vorgang ist und nicht nur eine Frage von Prinzipien. Deshalb kann Fairness auch Wut oder Unbehagen auslösen.

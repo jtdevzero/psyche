@@ -104,6 +104,17 @@ Avoidance also maintains it: someone who does not take on being looked at does n
 
 The division rests on three cuts (18, 27, 36); the value is the sum of the nine items.
 
+~~~ábra bands
+cím: The four bands of appearance awareness
+leírás: The page's own grouping, not an official clinical cut-off: the total of the nine items runs from 9 to 45; 9–17 very low, 18–26 low, 27–35 medium, 36–45 high. No band is a virtue or a flaw.
+min: 9
+max: 45
+sáv: 18 | Very low | 9–17
+sáv: 27 | Low | 18–26
+sáv: 36 | Medium | 27–35
+sáv: 45 | High | 36–45
+~~~
+
 **Very low (9–17).** Your answers are mostly on the "rather not" side: you rarely attend to how you come across to others. Behind it there can be inner calm, withdrawal or simply other interests.
 
 **Low (18–26).** Your answers are below the neutral point (27): you attend to this less often than the middle of the scale would indicate. This does not mean you do not notice the signals.

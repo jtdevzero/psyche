@@ -66,6 +66,16 @@ Die EOT lebt vor allem in Stress, unter Zeitdruck, im Streit und in Gesprächen,
 
 [modell] Der Kreislauf schließt sich so: Jemand erzählt ein schweres Erlebnis, ich biete eine Lösung an, er fühlt sich nicht gehört und zieht sich zurück. Daraus schließe ich, dass das emotionale Gespräch nicht nützlich ist, und wechsle beim nächsten Mal noch schneller zur Lösung.
 
+~~~ábra cycle
+cím: Wenn die Lösung das Zuhören übertönt
+leírás: Ein möglicher Kreislauf: Du bietest eine Lösung an, der andere fühlt sich nicht gehört, und du wechselst beim nächsten Mal noch schneller zur Lösung.
+ikon: kor
+lépés: Schwere Erfahrung | jemand erzählt sie
+lépés: Lösung | du gibst einen Rat
+lépés: Nicht gehört | der andere zieht sich zurück
+lépés: „Nicht nützlich“ | beim nächsten Mal wechselst du noch schneller zur Lösung
+~~~
+
 [kutatás] In den Experimenten zum Benennen (Lieberman und Kollegen) verringerte das In-Worte-Fassen die Anspannung, die Teilnehmenden glaubten aber vorher nicht, dass das nützt.
 
 [magyarázat] Es ist denkbar, dass emotionale Arbeit für Menschen mit Neigung zur EOT auch bei guter Absicht „nutzlos“ erscheint, obwohl sie messbar erleichtern kann.

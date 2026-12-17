@@ -75,6 +75,14 @@ A bizonytalanság élesebb lehet szerepváltásnál: költözés, szakítás, gy
 
 [modell] Fenntartó kör: nem tudod, mit akarsz, ezért mások szerint döntesz, a döntés nem a tiéd, ezért még kevésbé érzed magadénak az életedet.
 
+~~~ábra cycle
+cím: Az énkép fenntartó köre
+leírás: Egy lehetséges fenntartó kör, nem szabály: ha mások szerint döntesz, az élet kevésbé érződik sajátnak.
+lépés: Bizonytalanság | nem tudod, mit akarsz
+lépés: Mások szerint döntesz | a döntés nem a tiéd
+lépés: Idegen élet | kevésbé érzed magadénak az életedet
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** Nehéz kimondani, mit szeretnél, ha magad előtt sem világos.

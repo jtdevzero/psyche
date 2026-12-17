@@ -160,6 +160,18 @@ A pontszámot a helyzeted is befolyásolja: tartós konfliktus a munkahelyen vag
 
 A 12–30, a 31–42 és a 43–60 közötti sáv a felület saját beosztása, normán nem alapul. A felület az alsó és a felső sávot még kettéosztja (22, illetve 50 pontnál), de a leírás szempontjából elég a három.
 
+~~~ábra bands
+cím: A barátságosság öt sávja
+leírás: A felület saját beosztása, nem norma és nem publikált határérték: az összeg 12 és 60 közé esik; 12–22 nagyon alacsony, 23–30 alacsony, 31–42 közepes, 43–50 magas, 51–60 nagyon magas. Egyik sáv sem jobb a másiknál.
+min: 12
+max: 60
+sáv: 22 | Nagyon alacsony | 12–22
+sáv: 30 | Alacsony | 23–30
+sáv: 42 | Közepes | 31–42
+sáv: 50 | Magas | 43–50
+sáv: 60 | Nagyon magas | 51–60
+~~~
+
 **Alacsony (12–30).** Kritikusabb, versengőbb, nyíltabb stílus. Lehet, hogy kevésbé igazodsz mindenáron mások elvárásaihoz, és gyanakvóbban figyeled mások szándékát.
 
 **Közepes (31–42).** Kiegyensúlyozott. Együttműködsz, de ki tudsz állni magadért is, a helyzet határozza meg, melyik stílust választod.

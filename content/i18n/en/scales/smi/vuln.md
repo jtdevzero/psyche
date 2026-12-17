@@ -29,6 +29,16 @@ Of the five items, the last one (fear of abandonment) overlaps with the Abandonm
 
 The steps of the cycle are usually these. A triggering situation (a cancelled meeting, criticism, silence on the phone) signals something about rejection or distance. Then comes the bodily wave: tightness in the chest, a lump in the throat, emptiness in the stomach, tiredness. A thought appears ("I don't matter anyway"). Then the behaviour: withdrawing, clinging, writing message after message, or a seemingly calm retreat. The consequence often confirms the original prediction: if you withdraw, people look for you less; if you write a lot, the other person sometimes finds it too much.
 
+~~~ábra cycle
+cím: The cycle of the Vulnerable Child mode
+leírás: One possible course, not a rule: after the trigger come a bodily wave, a thought and a behavior, and the consequence often confirms the original prediction.
+lépés: Trigger | a missed meeting, criticism, silence on the phone
+lépés: Bodily wave | tight chest, a lump, emptiness
+lépés: Thought | "I don't matter anyway"
+lépés: Behavior | withdrawal, clinging, repeated messages
+lépés: Consequence | confirms the original prediction
+~~~
+
 [kutatás] According to the review by Hawkley and Cacioppo, loneliness heightens vigilance for social threat cues and the feeling of vulnerability, but it also awakens the wish to reconnect. The review by Spithoven and colleagues describes that lonely people pay more attention to social threat cues, read more hostile intent into them, and expect rejection. According to Eisenberger's summary, social and physical pain partly rely on the same neural areas.
 
 [magyarázat] All this may explain why a rejecting message is such a real bodily experience, and why you read the silence more negatively than it actually is. The research is at group level and concerns loneliness: the Vulnerable Child mode is not identical to loneliness, but the two touch.

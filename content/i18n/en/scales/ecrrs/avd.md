@@ -74,6 +74,17 @@ Triggers: a hard situation in which support would be needed; the other's emotion
 
 The maintaining loop: difficulty, withdrawal, brief relief, the other's distancing or pressure, and a strengthening "better alone" conviction.
 
+~~~ábra cycle
+cím: The "better alone" cycle
+leírás: A maintaining cycle: difficulty, withdrawal, brief relief, the other person drifting away or pressing, then a stronger belief that it is "better alone". One possible course, not a rule.
+ikon: kor
+lépés: Difficulty | support would be needed
+lépés: Withdrawal | you back out of the conversation
+lépés: Relief | the tension eases for a while
+lépés: Distance or pressure | the other pulls away or feels pressure
+lépés: "Better alone" | the belief grows stronger
+~~~
+
 ## Areas of life
 
 [modell] **Mother, father.** In the parental relationship, avoidance can be polite surface contact or a avoided topic. This does not mean a lack of love.

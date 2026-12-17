@@ -29,6 +29,19 @@ Die Sätze hier sind hauseigene Übersetzungen; eine ungarische Validierungsstud
 
 [modell] Nach Duckworths Theorie beruht langfristiger Erfolg auf zwei Elementen: der anhaltenden Ausrichtung der Aufmerksamkeit und der Anstrengung, die in Schwierigkeiten bestehen bleibt. Die beiden können sich unterscheiden: Der eine ist fleißig, öffnet aber an vielen Stellen etwas Neues; ein anderer bleibt bei einer Sache, kommt aber langsam voran.
 
+~~~ábra matrix
+cím: Die zwei Achsen der Beharrlichkeit
+leírás: Ein theoretisches Modell, kein gemessener Wert. Die vier Muster ergeben sich aus der Beständigkeit des Interesses und der Ausdauer der Anstrengung; das hervorgehobene Feld ist das, in dem beides hoch ist.
+ikon: kompasz
+x: Beständigkeit des Interesses
+y: Ausdauer der Anstrengung
+negyed: Fleißig, in viele Richtungen offen | hohe Anstrengung, geringe Beständigkeit
+negyed: Tiefes Aufgehen | beides hoch
+negyed: Noch auf der Suche nach der Richtung | beides gering
+negyed: Bei einer Sache bleibend, langsam vorankommend | hohe Beständigkeit, geringe Anstrengung
+kiemelés: 2
+~~~
+
 [kutatás] Nach der Metaanalyse von Jachimowicz und Kollegen über 127 Studien (n = 45 485) ist der Zusammenhang zwischen Grit und Leistung größer in Studien, in denen die Teilnehmenden für das jeweilige Gebiet leidenschaftlicher waren. Das deutet darauf hin, dass für anhaltende Anstrengung auch eine emotionale Bindung an das Ziel Voraussetzung sein kann.
 
 [magyarázat] Durchhaltevermögen ist nicht nur Willenskraft: Es zählt auch, was du für wertvoll hältst und welche Unterstützung du bekommst.
@@ -108,6 +121,16 @@ Die Beständigkeit des Interesses wird durch Langeweile, neue Möglichkeiten und
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Die drei Bereiche sind die Bequemlichkeitseinteilung dieser Seite; eine Bevölkerungsnorm steht nicht dahinter.
+
+~~~ábra bands
+cím: Die drei Bänder der Grit-S
+leírás: Eine lokale Einteilung, kein veröffentlichter Grenzwert: ein Durchschnitt unter 3 ist niedriger, zwischen 3 und 4 mittel, ab 4 höher auf der Skala von 1 bis 5. Kein Band ist eine Rangordnung.
+min: 1
+max: 5
+sáv: 3 | Niedriger | unter 3
+sáv: 4 | Mittel | 3–4
+sáv: 5 | Höher | ab 4
+~~~
 
 **Niedriger (unter 3).** Du wechselst oft das Ziel oder kommst schwer bis zum Ende. Das ist vielleicht kein Mangel, sondern eine bewusste Suche.
 

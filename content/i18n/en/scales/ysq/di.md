@@ -75,6 +75,17 @@ Telling dependence apart from trust also helps. Someone who trusts a professiona
 
 [modell] The dependence schema often works not in the moment of decision but before and after. The five stages below are an illustrative division, not a model from research. It is worth breaking the decision into smaller stages so you can see at which stage you hand over the steering wheel.
 
+~~~ábra flow
+cím: The five stages of a decision
+leírás: An illustrative division, not a model from research: it helps you see at which stage you hand over the wheel.
+ikon: kompasz
+lépés: Question | "what I have to decide is…"
+lépés: Information | you fix in advance how many sources to check
+lépés: Weighing | your own criteria, not other people's
+lépés: Saying it | aloud or in writing, before you show anyone
+lépés: Consequences | an instructive decision, not a "bad" one
+~~~
+
 **The first stage is formulating the question.** The process often stalls already here: you do not know what you want to decide, and so you ask everyone something different. If you write in one sentence "what I have to decide is whether...", the question becomes smaller and more manageable.
 
 **The second stage is gathering information.** Here the schema often overdoes it: you look at more and more sources, because the feeling of having enough information does not come. It helps if you set in advance how many sources you will look at, and when you will stop.

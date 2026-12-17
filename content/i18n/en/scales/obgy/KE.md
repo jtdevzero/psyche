@@ -27,6 +27,14 @@ It cannot tell whether the risk would have been worth it: someone who turns down
 
 [modell] Initiative consists of three recognizable steps: you notice the opportunity, you weigh whether you are capable of it, and you act. The obgy.KE asks about the third step, but it is mostly decided at the second. According to Bandura's self-efficacy theory, what you think about your own ability in a given task influences whether you set out, how much you invest, and how long you can last through difficulties.
 
+~~~ábra flow
+cím: The three steps of taking initiative
+leírás: A theoretical model, not a measured value: you notice the opportunity, weigh whether you can do it, then act; the decision is mostly made at the second step.
+lépés: You notice | the opportunity
+lépés: You weigh | whether you can do it
+lépés: You act | you set off
+~~~
+
 The loop that can sustain not taking initiative: an uncertain situation comes, there is a tightness in the chest or a stomach cramp, the thought "it won't be enough," then postponing or skipping. In the short term you feel relief, but you never find out what you would have been capable of.
 
 [kutatás] The 2016 meta-analysis by Sheeran and colleagues summarized 204 experimental studies in which participants' attitude, perception of norms or self-efficacy belief was changed with random assignment. Raising self-efficacy went together with a medium-sized change in intention (d+ = 0.51) and a small-to-medium change in behavior (d+ = 0.47); the studies concerned health behavior.
@@ -93,6 +101,16 @@ Typical situations: a job application, an internal call for proposals, speaking 
 ## Low, medium and high score {d}
 
 The bands below come from the page's own arbitrary division (the cut points are around 2.8 and 3.8); there are no comparison data behind them.
+
+~~~ábra bands
+cím: The bands of practical self-confidence
+leírás: The site's own arbitrary grouping, not a published cut-off: up to 2.8 is developable, between 2.8 and 3.8 is medium, from 3.8 is strong on the 1–5 average.
+min: 1
+max: 5
+sáv: 2.8 | Developable | up to 2.8
+sáv: 3.8 | Medium | 2.8–3.8
+sáv: 5 | Strong | 3.8 and up
+~~~
 
 **Low (below 2.8).** Uncertainty often stops you. This is not a measure of your abilities, rather a practiced defense that can be loosened with smaller steps.
 

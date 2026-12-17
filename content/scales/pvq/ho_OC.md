@@ -22,6 +22,14 @@ updated: 2026-12-15
 
 Ez a skála három értéket von össze. Az önirányítás két tétele: új ötletekkel előállni, saját módon dolgozni, illetve maga dönteni és szabadnak lenni. Az ingerkeresés két tétele: a meglepetések és az újdonságok keresése, illetve a kalandvágy és a kockázatvállalás. A hedonizmus két tétele: jól érezni magad, kényeztetni magad, illetve megragadni a szórakozás alkalmait. A hat válasz átlagából kivonjuk mind a huszonegy válaszod átlagát.
 
+~~~ábra wheel
+cím: A nyitottság három értéke
+leírás: A skála három értéket von össze, mindegyikhez két tétellel: önirányítás, ingerkeresés és hedonizmus.
+szelet: Önirányítás | új ötletek, saját út, szabad döntés
+szelet: Ingerkeresés | meglepetések, kalandvágy, kockázatvállalás
+szelet: Hedonizmus | jól érezni magad, megragadni a szórakozás alkalmait
+~~~
+
 A kérdéseket magunk fordítottuk az European Social Survey 21 tételes, tíz alapértékes portrékérdőíve alapján, magyar hitelesítés nem ismert hozzá. A forrásként megadott Schwartz és mtsai (2012) a későbbi, tizenkilenc értékes finomított elméletről szól, ez a kérdőív a tíz alapértékes változatot méri. A hedonizmus elméletileg a nyitottság és az önérvényesítés határán áll, így a magasabb rendű dimenzióba sorolása konvenció, amelyet más szerzők eltérően is kezelhetnek. A hat tétel két különböző témát vegyít, a függetlenséget és az izgalmat; ha az egyikben erős vagy, a másikban gyenge, az átlag elmossa a különbséget.
 
 Az viszont kimarad, hogy ténylegesen vállalsz-e kockázatot, mennyire vagy alkotó, és hogy a változást te indítod-e, vagy csak ér. A −0,5 és +0,5 körüli sávhatárokat az oldal húzta meg.

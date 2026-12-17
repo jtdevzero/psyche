@@ -73,6 +73,16 @@ Az alacsony pontszám azt jelzi, hogy napközben többnyire éber vagy; vakfoltj
 
 A határok helyi tájékozódó sávok; a magyar változat nem validált. A felosztás a közkeletű ESS-értelmezést követi, publikált forrását nem ellenőriztük, a Rosenthal–Dolan-tanulmány pedig a 10-es határ érzékenységéről szól, nem a sávokról.
 
+~~~ábra bands
+cím: A nappali álmosság pontszáma
+leírás: A 0–24 pontos skála helyi tájékozódó sávjai: 0–10 normál, 11–12 enyhe, 13–15 közepes, 16–24 súlyos. A magyar változat nem validált, a sávok nem diagnózisok.
+max: 24
+sáv: 10 | Normál | 0–10
+sáv: 12 | Enyhe | 11–12
+sáv: 15 | Közepes | 13–15
+sáv: 24 | Súlyos | 16–24
+~~~
+
 **0–10:** a nappali álmosság nem kiugró (normál tartomány). **11–12:** enyhe. **13–15:** közepes. **16–24:** súlyos. Rosenthal és Dolan (2008) 268, apnoéval már diagnosztizált beteg adatait elemezte: az apnoé azonosításában (apnoé–hypopnoé index 5 vagy több) a javasolt 10-es határnál az érzékenység 66% volt, 8-nál 76%, ezért klinikai szűrésnél a 8-as határt javasolták. A pontszám tehát nem zárja ki a problémát, ha alacsony, és nem jelent bizonyítékot, ha magas.
 
 ## Esetek

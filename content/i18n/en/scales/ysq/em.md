@@ -27,6 +27,16 @@ The schema works like an emotional "system of communicating vessels" in which th
 
 [példa] Your partner arrives one evening in a bad mood. Without your asking, you too become down, and you postpone the meeting you planned with your friend. Later your partner announces that they are feeling better, and asks why you did not go. You cannot say what you actually would have liked. The next time you do not arrange anything in the first place, because "the other person's mood is what counts anyway."
 
+~~~ábra cycle
+cím: The cycle of the absorbed mood
+leírás: A fictional example from the chapter: the other person's bad mood is written into yours, your own plan is postponed, and next time you don't even organize anything.
+lépés: The other's mood | arrives in a bad mood
+lépés: Taking over | you become low too
+lépés: Own plan set aside | you postpone the meeting
+lépés: Own trace vanishing | you can't say what you wanted
+lépés: Next time | you don't organize anything
+~~~
+
 [kutatás] According to the introduction of one study, the enmeshment schema (excessive emotional involvement, lack of differentiation from the family) goes together with higher anxiety, depression and weaker relationship satisfaction. The study itself found that social anxiety mediated the relationship between enmeshment and quality of life, especially in the areas of personal growth, social functioning and performance. The data are questionnaire-based and correlational, so the direction cannot be decided.
 
 [magyarázat] It is conceivable that when every decision passes through the other person's reaction, less room remains for independent experience, and this may also increase the fear of social situations.
@@ -150,6 +160,16 @@ In conversations about the Enmeshment schema, a common misunderstanding is that 
 ## Low, medium and high score {d}
 
 We calculate an average from the six-point items. The band below 2.7 and the band above 4.3 are the outer thirds of the range; we decided this division ourselves.
+
+~~~ábra bands
+cím: The bands of the Enmeshment average
+leírás: A grouping of our own by the outer thirds of the scale, with no research threshold behind it: on the 1–6 average, below 2.7 is low, between 2.7 and 4.3 medium, above 4.3 high.
+min: 1
+max: 6
+sáv: 2.7 | Low | below 2.7
+sáv: 4.3 | Medium | 2.7–4.3
+sáv: 6 | High | above 4.3
+~~~
 
 **Low.** Closeness and independence are in balance: in your relationships you can remain a separate person.
 

@@ -27,6 +27,16 @@ Das Schema wirkt wie ein emotionales System „kommunizierender Gefäße“, in 
 
 [példa] Dein Partner kommt eines Abends schlecht gelaunt nach Hause. Ohne dass du fragst, wirst auch du niedergeschlagen und verschiebst das mit deiner Freundin geplante Treffen. Später erklärt dein Partner, dass es ihm schon besser geht, und fragt, warum du nicht hingegangen bist. Du kannst nicht sagen, was du eigentlich gewollt hättest. Beim nächsten Mal organisierst du von vornherein nichts mehr, weil „sowieso die Stimmung des anderen zählt“.
 
+~~~ábra cycle
+cím: Der Kreislauf der übernommenen Stimmung
+leírás: Ein fiktives Beispiel aus dem Kapitel: Die schlechte Laune des anderen schreibt sich in deine ein, dein eigener Plan wird verschoben, und beim nächsten Mal organisierst du gar nichts mehr.
+lépés: Stimmung des anderen | kommt schlecht gelaunt an
+lépés: Übernahme | du wirst auch niedergeschlagen
+lépés: Eigener Plan zurückgestellt | du verschiebst das Treffen
+lépés: Eigene Spur verschwindet | du weißt nicht, was du wolltest
+lépés: Beim nächsten Mal | du organisierst nichts
+~~~
+
 [kutatás] Nach der Einleitung einer Studie geht das Enmeshment-Schema (übermäßige emotionale Einbindung, fehlende Abgrenzung von der Familie) mit höherer Angst, Depression und geringerer Beziehungszufriedenheit einher. Die Studie selbst fand, dass soziale Angst den Zusammenhang zwischen Enmeshment und Lebensqualität, besonders in den Bereichen persönliche Entwicklung, soziales Funktionieren und Leistung. Die Daten stammen aus Fragebögen und sind korrelativ, deshalb lässt sich die Richtung nicht entscheiden.
 
 [magyarázat] Es ist vorstellbar, dass, wenn jede Entscheidung über die Reaktion des anderen läuft, weniger Raum für eigenständige Erfahrung bleibt, und das kann auch die Angst vor sozialen Situationen vergrößern.
@@ -150,6 +160,16 @@ In Gesprächen über das Schema Verstrickung ist ein häufiges Missverständnis,
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Aus den sechsstufigen Items berechnen wir einen Durchschnitt. Das Band unter 2,7 und das Band über 4,3 sind die äußeren Drittel des Bereichs; diese Einteilung haben wir selbst festgelegt.
+
+~~~ábra bands
+cím: Die Bänder des Durchschnitts „Verstrickung“
+leírás: Eine eigene Einteilung nach den äußeren Dritteln der Skala, ohne Forschungsschwelle dahinter: auf dem Durchschnitt von 1 bis 6 ist unter 2,7 niedrig, zwischen 2,7 und 4,3 mittel, über 4,3 hoch.
+min: 1
+max: 6
+sáv: 2.7 | Niedrig | unter 2,7
+sáv: 4.3 | Mittel | 2,7–4,3
+sáv: 6 | Hoch | über 4,3
+~~~
 
 **Niedrig.** Nähe und Eigenständigkeit sind im Gleichgewicht: In deinen Beziehungen kannst du ein eigener Mensch bleiben.
 

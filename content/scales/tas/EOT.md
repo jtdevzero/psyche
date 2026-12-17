@@ -73,6 +73,16 @@ Az EOT főleg stresszben, időnyomás alatt, vitában és olyan beszélgetésekb
 
 [modell] A kör így zárul: valaki elmond egy nehéz élményt, én megoldást ajánlok, ő úgy érzi, hogy nem hallgattam meg, visszahúzódik. Én ebből azt a következtetést vonom le, hogy az érzelmi beszélgetés nem hasznos, és legközelebb még gyorsabban megoldásra váltok.
 
+~~~ábra cycle
+cím: Amikor a megoldás elnyomja a meghallgatást
+leírás: Egy lehetséges kör: megoldást ajánlasz, a másik nem érzi meghallgatva, és te még gyorsabban váltasz megoldásra.
+ikon: kor
+lépés: Nehéz élmény | valaki elmondja
+lépés: Megoldás | tanácsot adsz
+lépés: Nem hallgattak meg | a másik visszahúzódik
+lépés: „Nem hasznos” | legközelebb még gyorsabban váltasz megoldásra
+~~~
+
 [kutatás] A megnevezéses kísérletekben (Lieberman és mtsai) a szavakba öntés mérsékelte a feszültséget, a résztvevők azonban előre nem hitték, hogy ez használ.
 
 [magyarázat] Elképzelhető, hogy az EOT-ra hajlamos emberek számára az érzelmi munka jó szándékkal is „haszontalannak” tűnik, miközben mérhetően könnyíthet.

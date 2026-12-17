@@ -24,6 +24,14 @@ Elnevezés: az angol dedication a kérdőívben elkötelezettség, itt elkötele
 
 Három mondatra felelsz: lelkesít-e a munkád, inspirál-e, és büszke vagy-e rá. Minden tételnél azt jelölöd, milyen gyakran érzed így, a soha és a minden nap között; az eredmény a három szám átlaga. Fordított tétel nincs.
 
+~~~ábra wheel
+cím: Az elköteleződés három állítása
+leírás: Az alskála három tétele: lelkesít-e a munkád, inspirál-e, és büszke vagy-e rá.
+szelet: Lelkesedés | a munkád lelkesít
+szelet: Inspiráció | a munkád inspirál
+szelet: Büszkeség | büszke vagy a munkádra
+~~~
+
 A kérdőív a 9 tételes UWES részeként ezt a három tételt adja. Az eszköz Schaufeli és munkatársai nevéhez fűződik; a felületen látható magyar megfogalmazás validációja nem ismert, így helyi fordításnak tekintsd. A sávhatárok (2,88 és 4,66) a kérdőív fejléce szerint a kézikönyv tájékozódó, nem magyar mintákból származó értékei az egész skálára; a forrásukat nem tudtuk ellenőrizni. Az alskálára ez csak ötlet, nem norma.
 
 Azt nem tudhatod meg belőle, mi táplálja a lelkesedésed: a feladat, a társaság, a fizetés vagy az önképed. Lojalitást sem mér, nem dönti el, hogy maradj-e, és sikert sem jósol.

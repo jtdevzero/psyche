@@ -29,6 +29,16 @@ Wo die Linie zwischen niedrig, mittel und hoch liegt, haben wir gezogen: Wir hab
 
 Der Kreislauf ist auf den ersten Blick einfach. Etwas geschieht, ein Gefühl steigt auf, und im nächsten Augenblick entscheidet etwas: Dieses Gefühl ist in Ordnung, oder es ist es nicht. Lautet das Urteil, dass es nicht in Ordnung ist, erscheint die Scham („was ist los mit mir?“), das Schuldgefühl („das dürfte ich nicht fühlen“) oder die Verlegenheit („hoffentlich merkt es niemand“). Da das selbst unangenehm ist, wächst der emotionale Druck weiter. Nicht die Kränkung verdoppelt sich, sondern das, was darüber gesagt wird.
 
+~~~ábra cycle
+cím: Der Kreislauf der Verurteilung eines Gefühls
+leírás: Wie das Kapitel es beschreibt, erzeugt die Verurteilung eines Gefühls ein weiteres unangenehmes Gefühl, und der emotionale Druck steigt weiter. Anschauliches Modell, kein gemessener Wert.
+lépés: Ereignis | etwas geschieht
+lépés: Gefühl | ein Gefühl taucht auf
+lépés: Urteil | „das ist nicht in Ordnung“
+lépés: Scham, Schuld, Verwirrung | das Gefühl über das Urteil
+lépés: Druck steigt | nicht der Schmerz verdoppelt sich, sondern das, was darüber ist
+~~~
+
 Drei typische Ausgänge sind zu sehen. Einer ist das Zurückhalten: Du schluckst es hinunter, sagst es nicht, bleibst nach außen ruhig. Der zweite ist die Ablenkung: Du drückst die Spannung mit Arbeit, Scrollen oder Essen nieder. Der dritte ist das Aufbauschen: Aus dem Gefühl wird ein Charakterfehler („ich bin zu empfindlich“, „ich bin schwach“). Keiner davon ist an sich ein Fehler, aber alle drei haben einen Preis, und wenn sich dieses Muster festsetzt, hält das Gefühl das Urteil selbst aufrecht.
 
 [kutatás] Campbell-Sills und Kolleg:innen untersuchten 2006 sechzig Teilnehmende mit Angst- oder Stimmungsstörungen und dreißig Kontrollpersonen nach einem gefühlsauslösenden Filmausschnitt. Das negative Gefühl stieg in beiden Gruppen ähnlich auf den Film an, aber die Mitglieder der klinischen Gruppe hielten ihre Gefühle für weniger akzeptabel und unterdrückten sie stärker. Starkes Unterdrücken ging bei allen mit mehr negativem Gefühl während des Films und danach einher, und in der klinischen Gruppe erklärte die Beurteilung der Gefühle als inakzeptabel einen Teil des Zusammenhangs zwischen Unterdrückung und Gefühlsstärke.

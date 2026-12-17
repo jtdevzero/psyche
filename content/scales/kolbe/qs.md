@@ -30,6 +30,16 @@ Bátorságról, felelőtlenségről vagy kreativitásról semmit nem állít, a 
 
 Az 1–3, 4–6 és 7–10 közötti szakaszok az oldal belső megegyezései, külső forrás nem támasztja alá őket.
 
+~~~ábra bands
+cím: A Gyorsindító értéke három zónában
+leírás: Az 1–10 közötti érték három zónára oszlik: 1–3 ellenálló, 4–6 rugalmas, 7–10 kezdeményező. Helyi beosztás, nem publikált határérték, és nem a Kolbe-eszköz zónái.
+min: 1
+max: 10
+sáv: 3 | Ellenálló | 1–3
+sáv: 6 | Rugalmas | 4–6
+sáv: 10 | Kezdeményező | 7–10
+~~~
+
 ## Hogyan működik {d}
 
 [modell] A konáció régi pszichológiai fogalom: a gondolkodás és az érzelem mellett a harmadik, akarati-cselekvési terület. A Kolbe-féle felfogás ezt úgy értelmezi, hogy van egy ösztönös módszer, ahogy cselekvésbe kezdesz. E szerint négy mód létezik (Faktfelderítő, Követő rendszer, Gyorsindító, Megvalósító), és mindegyiken három zóna lehetséges: kezdeményező, rugalmas vagy ellenálló. A Gyorsindítónál a kezdeményező zóna a kísérletező, rögtönző, kockázatot vállaló stílus, az ellenálló pedig a stabilitást és az előzetes tervet kedvelő.

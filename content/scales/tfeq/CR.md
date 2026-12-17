@@ -85,6 +85,15 @@ Tipikus helyzetek: étterem, családi ebéd, ünnep, utazás, hétvége, mérleg
 
 [modell] A fenntartó kör: szabály, feszültség a betartásakor, a tartás megnyugtat, a megszegés bűntudatot kelt, a bűntudat szigorúbb szabályt szül. A kör akkor is működhet, ha kívülről semmi sem látszik belőle.
 
+~~~ábra cycle
+cím: A szabály és a bűntudat köre
+leírás: Egy lehetséges kör, modell: a szabály betartása megnyugtat, a megszegése bűntudatot kelt, és a bűntudat szigorúbb szabályt szül. Kívülről akár semmi sem látszik belőle.
+lépés: Szabály | belső szabálykönyv
+lépés: Betartás | feszültség, majd megnyugvás
+lépés: Megszegés | bűntudat
+lépés: Szigorúbb szabály | a kör újraindul
+~~~
+
 [kutatás] Az 56 kísérletet összevető metaanalízisben a visszafogó étkezők rossz hangulatban többet ettek; ez más csoportoknál (elhízással élők, étkezési zavarral élők, érzelmi evőnek vallók) nem látszott (Evers és mtsai, 2018).
 
 [magyarázat] A rossz hangulat és a szabályok tehát együtt hathatnak. A visszafogás érzelmi feszültség idején megingatható lehet, ami magyarázat arra, miért követheti szigorú időszak elengedés.

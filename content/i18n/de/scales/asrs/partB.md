@@ -48,6 +48,15 @@ Die Items des Teils B beschreiben feinere Situationen als Teil A: Sie fragen nic
 
 Am ehesten lösen es ein lauter, offener Raum, eine lange Besprechung, Schlangestehen und eine festliche Runde aus. Der Kreislauf: Die Unruhe mischt sich ins Gespräch, nach dem Unterbrechen kommt Scham, und beim nächsten Mal bringt das Bemühen noch mehr Anspannung. Wer sich zurückzieht, versucht es in weniger Situationen, und sein Spielraum wird kleiner.
 
+~~~ábra cycle
+cím: Der Kreislauf der Unruhe
+leírás: Ein möglicher Verlauf, keine Regel: Die Unruhe fällt ins Gespräch, nach dem Unterbrechen kommt Scham, und die Anstrengung beim nächsten Mal bringt noch mehr Anspannung.
+lépés: Unruhe | fällt ins Gespräch
+lépés: Scham | nach dem Unterbrechen
+lépés: Anstrengung | beim nächsten Mal
+lépés: Mehr Anspannung | die Anstrengung bringt noch mehr
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Unterbrechen und unaufmerksames Zuhören können wie eine Kränkung wirken. **Arbeit.** Die Besprechung und das laute Büro sind am schwersten. **Freunde.** Der Redeschwung gibt Lebendigkeit, kann aber die Stilleren übertönen. **Mit dir selbst.** Die Schwierigkeit zu entspannen kann sogar die Freizeit zur Aufgabe machen.

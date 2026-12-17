@@ -23,6 +23,15 @@ Die Zahl beweist daher nicht, dass du gut aufpasst, sondern nur, dass es deiner 
 
 Die Regulation der Aufmerksamkeit besteht aus mehreren Teilen: Du wählst das Ziel (Atem, Fußsohle, Hand), hältst es aufrecht, bemerkst das Abschweifen und holst die Aufmerksamkeit freundlich zurück. Der größte Teil der Übung sind die letzten beiden Schritte, also das Bemerken des Abschweifens und die Rückkehr.
 
+~~~ábra cycle
+cím: Der Kreislauf der Aufmerksamkeitsregulation
+leírás: Die Regulation der Aufmerksamkeit hat vier Teile: Du wählst ein Ziel, hältst es aufrecht, bemerkst das Abschweifen und holst die Aufmerksamkeit zurück.
+lépés: Ziel wählen | Atem, Fußsohlen, Hand
+lépés: Aufrechterhalten | die Aufmerksamkeit bleibt im Körper
+lépés: Abschweifen bemerken | du merkst, dass du woanders warst
+lépés: Sanfte Rückkehr | du holst die Aufmerksamkeit zurück
+~~~
+
 [kutatás] In dem randomisierten Experiment von Mrazek und Kollegen verbesserte ein kurzes Achtsamkeitstraining das Arbeitsgedächtnis und verringerte das Abschweifen (Mrazek et al., 2013). Haase und Kollegen fanden in einer Militärgruppe, die ein 20-stündiges achtsamkeitsbasiertes Training erhielt, bei einer unangenehmen Atembelastung eine verringerte Aktivierung der rechten vorderen Insula und des Gyrus cinguli (Haase et al., 2016).
 
 [magyarázat] Diese Befunde deuten darauf hin, dass das Üben der Aufmerksamkeit die Verarbeitung unangenehmer innerer Reize beeinflussen kann. Es sind Studien mit Kontrollgruppen, aber an einer besonderen Stichprobe oder bei einer besonderen Aufgabe, deshalb sagen sie nicht, wie viel du dich in deinem Alltag verbessern würdest.

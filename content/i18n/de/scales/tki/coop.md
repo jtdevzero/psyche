@@ -29,6 +29,19 @@ Ein durchgerechnetes Beispiel. Annas Modusmittelwerte: kooperativ 4, nachgiebig 
 
 Im Modell stehen auf der einen Seite der Modus, der die eigene Sache vorantreibt (konkurrierend), und der zurückgezogene (vermeidend), auf der anderen die, die auch das Interesse des anderen berücksichtigen (kooperierend, anpassend). Der kooperierende Modus gehört so hierher, dass er dabei dein eigenes Interesse nicht aufgibt.
 
+~~~ábra matrix
+cím: Wo der kooperative Modus im TKI-Modell steht
+leírás: Theoretisches Modell, kein Messwert. Das hervorgehobene Feld ist der kooperative Modus: Er berücksichtigt das Interesse des anderen, ohne das eigene aufzugeben.
+ikon: kompasz
+x: Kooperation (Interesse des anderen)
+y: Durchsetzung (eigenes Interesse)
+negyed: Wettbewerb | verfolgt die eigene Sache
+negyed: Zusammenarbeit | beide Interessen zählen
+negyed: Vermeidung | zieht sich zurück
+negyed: Anpassung | berücksichtigt das Interesse des anderen, nicht das eigene
+kiemelés: 2
+~~~
+
 In einer Meinungsverschiedenheit entscheidet diese Achse, ob du das Interesse des anderen als Last oder als Quelle siehst. Wenn als Quelle, fragst du, zählst die Möglichkeiten auf, und der Streit wird zum gemeinsamen Problemlösen. Wenn als Last, hältst du entweder hart fest oder trittst zurück, weil das Unbehagen des anderen schwerer zu ertragen ist als dein eigenes.
 
 [kutatás] In der slowenischen Stichprobe aus der Grundversorgung (173 Pflegende, 125 Ärzte) kamen am häufigsten Kompromiss und Vermeidung vor, seltener Anpassung, Kooperation und Konkurrenz (Delak und Širok, 2022).

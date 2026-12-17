@@ -34,6 +34,14 @@ A három mondat egyszerre kérdez a gondolkodásmódodról és a környezeted vi
 
 [modell] A kreatív gondolkodást gyakran két mozdulatként szokás leírni: először sok lehetőség jelenik meg, aztán kiválasztod és kidolgozod a használhatót. Az első szakasz a szabad kapcsolódás, a második a mérlegelés. Aki csak az elsőt végzi, sok félkész ötletet gyűjt; aki csak a másodikat, az pontosan, de újdonság nélkül dolgozik.
 
+~~~ábra flow
+cím: Két mozdulat: sok ötlet, majd válogatás
+leírás: Elméleti modell, nem mért érték: először sok lehetőség jelenik meg, aztán kiválasztod és kidolgozod a használhatót.
+ikon: lampa
+lépés: Sok lehetőség | szabad kapcsolódás
+lépés: Válogatás és kidolgozás | mérlegelés
+~~~
+
 [kutatás] Beaty és munkatársai (2016) áttekintése szerint a különböző kreatív feladatokban, a szokatlan használati ötletektől a zeneimprovizációig, az agy két nagy hálózata, az önmagától induló gondolkodást támogató (alapértelmezett) és a célirányos figyelmet vezérlő rendszer, amelyek egyébként gyakran egymással szemben működnek, együttműködni látszik. Ez az áttekintés nem a kérdőíves pontszámodról szól.
 
 [magyarázat] A hétköznapi jelentése: a kreatív ötlet születésében a szabad és a tudatosan irányított gondolkodás együttműködhet. [modell] A kétlépéses kép (előbb sok ötlet, aztán válogatás) szemléletes leírás, de a váltakozás ebben a formában nem a Beaty-áttekintés állítása. A te három válaszod ebből csak azt mutatja, mennyire érzed ismerősnek ezt a működést.
@@ -99,6 +107,16 @@ Fenntartó kör: a kritikától tartva visszatartod az ötleteid, ezért nem kap
 ## Alacsony, közepes és magas pontszám {d}
 
 Ehhez az erősséghez nincs közölt határérték. Ha mégis szavakba öntenéd a három és tizenöt közötti összeget, három tágas sáv segíthet; ezeket az oldal állapította meg, a kézikönyvekben nem szerepelnek.
+
+~~~ábra bands
+cím: A Kreativitás összegének sávjai
+leírás: Az oldal saját, tág beosztása, a kézikönyvekben nem szerepel: a 3–15-ös összegen 3–7 visszafogott, 8–11 mérsékelt, 12–15 magas.
+min: 3
+max: 15
+sáv: 7 | Visszafogott | 3–7
+sáv: 11 | Mérsékelt | 8–11
+sáv: 15 | Magas | 12–15
+~~~
 
 **Visszafogott összeg (3–7).** Kevésbé illik rád a leírás. Ez nem hiány: lehet, hogy az ötletelés a hétköznapokban nem a te terepeted, vagy te másnak nevezed.
 

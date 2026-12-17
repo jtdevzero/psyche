@@ -162,6 +162,16 @@ A „nem” kimondása nem egyetlen lépés. Fokozatokban gyakorolható, kicsi t
 
 **Az ötödik fokozat: a nem fenntartása.** A másik újra kérhet, nyomást gyakorolhat. Ilyenkor a „értem, de a döntésem ugyanaz” mondat elég.
 
+~~~ábra flow
+cím: A nemet mondás öt fokozata
+leírás: Öt egymás utáni fokozat, kis téttől a nem fenntartásáig: preferencia kimondása, időhúzás, részleges nem, teljes nem, a nem fenntartása.
+lépés: Preferencia | „Én inkább a másik helyet választanám.”
+lépés: Időhúzás | „Ezt át kell gondolnom, holnap válaszolok.”
+lépés: Részleges nem | „Ebben tudok segíteni, abban nem.”
+lépés: Teljes nem | „Ezt nem vállalom.”
+lépés: A nem fenntartása | „Értem, de a döntésem ugyanaz.”
+~~~
+
 Az egyes fokozatok után a bűntudat természetes, és nem jelzi, hogy rosszat tettél. Sokaknál az idővel, ismétléssel enyhül.
 
 ## Harag és igény: a rejtett üzenet

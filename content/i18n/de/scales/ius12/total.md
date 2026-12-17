@@ -70,6 +70,16 @@ Typische Auslöser: das Warten auf ein Ergebnis, eine neue Situation, Veränderu
 
 So schließt sich der Kreis: offene Situation, Unruhe, Suche nach Rückversicherung, kurze Beruhigung, dann wieder eine offene Situation.
 
+~~~ábra cycle
+cím: Wie sich der Kreis der Ungewissheit schließt
+leírás: Ein möglicher Kreislauf: Eine offene Situation bringt Unruhe, die Suche nach Absicherung gibt kurze Beruhigung, dann folgt wieder eine offene Situation.
+ikon: lanc
+lépés: Offene Situation | der Ausgang ist nicht absehbar
+lépés: Unruhe | „was, wenn“
+lépés: Absicherung suchen | kontrollieren, nachfragen, überplanen
+lépés: Kurze Beruhigung | die Ungewissheit kehrt zurück
+~~~
+
 ## Lebensbereiche
 
 **Arbeit.** Ein unklarer Auftrag, eine Umstrukturierung oder eine neue Aufgabe können leicht aus dem Gleichgewicht bringen. Der Zustand „Ich weiß es noch nicht“ lässt sich auch eine Zeit lang arbeitsfähig aushalten.

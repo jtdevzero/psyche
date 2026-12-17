@@ -76,6 +76,15 @@ Wahrgenommener Stress ist nicht dasselbe wie Angst, gedrückte Stimmung oder Bur
 
 Die folgenden Bereiche haben wir selbst zur Orientierung festgelegt; es sind keine fachlichen Grenzwerte, und die Übersetzung ist nicht validiert.
 
+~~~ábra bands
+cím: Die Gesamtpunktzahl des wahrgenommenen Stresses
+leírás: Drei Orientierungsbereiche auf der Skala 0–40: 0–13, 14–26, 27–40. Eine in der Literatur verwendete Konvention, kein validierter fachlicher Grenzwert, und auch die Übersetzung ist nicht validiert.
+max: 40
+sáv: 13 | Niedrig | 0–13
+sáv: 26 | Mittel | 14–26
+sáv: 40 | Hoch | 27–40
+~~~
+
 **0–13:** Du erlebst den letzten Monat überwiegend als bewältigbar. **14–26:** eine wechselhafte Zeit; es lohnt sich zu schauen, an welchen Tagen die Waage kippt. **27–40:** Du fühlst dich anhaltend überlastet. Das ist kein Urteil, sondern ein Zeichen, dass sich an der Belastung oder an der Unterstützung etwas ändern muss; wenn es seit Wochen so ist, lohnt sich auch das Gespräch mit einer Fachperson (Hausärztin oder Hausarzt, Psychologin oder Psychologe).
 
 ## Fallbeispiele

@@ -26,6 +26,17 @@ The scale measures how you tend to respond to your low mood. It does not reveal 
 
 [modell] The cycle typically starts with an unpleasant event. The thought appears ("why me?"), this brings sadness, helplessness or anger, the body tires, and behaviour can go two ways: less activity, or going over conversations and events again and again. In the end the mood does not lift, tasks slip, and there is even more reason for further brooding.
 
+~~~ábra cycle
+cím: The cycle of brooding
+leírás: One possible cycle according to the chapter's model, not a rule; for you it may unfold differently.
+ikon: kor
+lépés: Unpleasant event | starts the cycle
+lépés: Thought | "why me?"
+lépés: Feeling | sadness, helplessness or anger
+lépés: Behaviour | less activity, or replaying again and again
+lépés: Mood does not lift | more reason for further brooding
+~~~
+
 [kutatás] According to Nolen-Hoeksema's 1991 theory, people who respond by concentrating on the symptoms, causes and consequences of their low mood may have longer depressive episodes than those who distract themselves or act, because brooding distorts thinking and hinders practical action and problem solving. According to a later review of the theory, rumination can intensify depression and negative thinking and impair problem solving and social support, but research suggests that it predicts onset more consistently than duration.
 
 [kutatás] Combining 241 effect sizes from 114 studies, Aldao and colleagues found a large-effect association between rumination and psychological symptoms (anxiety, depression, eating and substance-related disorders), larger than for the other strategies examined.

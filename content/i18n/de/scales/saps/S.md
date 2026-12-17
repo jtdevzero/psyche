@@ -101,6 +101,18 @@ Die Grenzen sind lokale Konventionen. Die Subskala ist eine Summe zwischen 4 und
 
 **Hoch (über 20).** Dein Maßstab ist hoch. Ob das eine Ressource oder eine Last ist, entscheidet die Diskrepanz (saps.D): Bei niedriger Diskrepanz ist das Bild nach der Forschung günstiger.
 
+~~~ábra matrix
+cím: Die vier Profile: Maßstab und Diskrepanz
+leírás: Eine lokale Einteilung, kein veröffentlichter Grenzwert: Die Oberfläche bildet aus dem Schnitt bei Hohe Maßstäbe (20 Punkte) und Diskrepanz (16 Punkte) vier Profile. Eines davon ist belastender Perfektionismus: hoher Maßstab und hohe Diskrepanz zugleich.
+x: Diskrepanz
+y: Hohe Maßstäbe
+negyed: Hoher Maßstab, zufrieden | hoher Maßstab (20 oder mehr), Diskrepanz unter 16
+negyed: Belastender Perfektionismus | hoher Maßstab (20 oder mehr), Diskrepanz 16 oder mehr
+negyed: Kein Perfektionist | beides unter der Grenze
+negyed: Unzufriedenheit ohne hohen Maßstab | Maßstab unter 20, Diskrepanz 16 oder mehr
+kiemelés: 2
+~~~
+
 ## Fallbeispiele
 
 Anita, Péter und Ilka sind erdachte Figuren, um der Beispiele willen.

@@ -21,6 +21,14 @@ It also does not reveal what you do: whether you vote, donate or separate your w
 
 The score is centered, that is, relative to your own average: from the mean of the universalism items we subtract the mean of all 21 of your answers, so it does not matter whether someone generally answers high or low. If, for example, the universalism mean is 5.3 and your overall mean is 4.6, the value is +0.7: compared with your other values it ranks higher for you. A raw 5.3 would not allow such a comparison.
 
+~~~ábra flow
+cím: Calculating the centred score
+leírás: Example from the chapter: the universalism mean is 5.3, the overall mean is 4.6, the difference is +0.7, so it ranks higher relative to your other values.
+lépés: Universalism mean | 5.3
+lépés: Mean of all 21 answers | 4.6
+lépés: Difference | +0.7: ranks higher relative to your other values
+~~~
+
 ## How it works {d}
 
 [kutatás] The refined theory of Schwartz and colleagues (2012) distinguishes 19 values and confirmed the circular motivational continuum in 15 samples from 10 countries. The PVQ-21 works with the ten basic values, one of which is universalism.

@@ -33,6 +33,18 @@ Die ECR-R-Aussagen handeln vom Partner bzw. der Partnerin („mein Partner …�
 
 [modell] Der Kreislauf läuft meist so. Ein Signal (späte Antwort, kurzer Satz, ein verplantes Wochenende) → Gedanke („Mit mir stimmt etwas nicht“, „Ich bin ihm nicht mehr wichtig“) → Gefühl (Unruhe, Enge, Wut) → Körpersignal (schneller Herzschlag, verkrampfter Magen, Schlafprobleme) → Verhalten (Kontrollieren, Nachfragen, Kontaktsuche oder auch gekränktes Schweigen) → Folge (der andere beruhigt dich oder zieht sich zurück, und der Kreislauf verstärkt sich).
 
+~~~ábra cycle
+cím: Der Kreislauf der Bindungsangst
+leírás: Ein möglicher Verlauf, keine Regel: vom Signal über Gedanke, Gefühl und Körpersignal zu Verhalten und einer Folge, die den Kreislauf wieder verstärkt.
+ikon: kor
+lépés: Signal | späte Antwort, kurzer Satz, verplantes Wochenende
+lépés: Gedanke | „Mit mir stimmt etwas nicht“
+lépés: Gefühl | Unruhe, Enge, Wut
+lépés: Körpersignal | schneller Herzschlag, verkrampfter Magen
+lépés: Verhalten | Kontrollieren, Nachfragen, gekränktes Schweigen
+lépés: Folge | der andere beruhigt dich oder zieht sich zurück
+~~~
+
 [modell] Forschende der Bindungstheorie nennen die ängstliche Funktionsweise eine hyperaktivierende Strategie: Die Suche nach Nähe nimmt zu, die Aufmerksamkeit verengt sich auf die Erreichbarkeit des anderen, und Bedrohung tritt schnell und lebhaft auf. Laut dem Übersichtsartikel von Mikulincer und Shaver trägt Bindungsunsicherheit wesentlich zu psychischen Störungen bei, und die Stärkung der Sicherheit kann die Besserung unterstützen (Mikulincer und Shaver, 2012). Die Übersicht beweist die Richtung des Zusammenhangs nicht und bedeutet nicht, dass ängstliche Bindung die „Ursache“ irgendeiner Krankheit wäre.
 
 [példa] Sándor bleibt an diesem Abend wegen des Arbeitsessens seiner Partnerin allein. In der ersten Stunde passiert nur, dass er sie vermisst. In der zweiten denkt er schon, dass sie absichtlich dort bleibt. In der dritten schreibt er eine kurze, vorwurfsvolle Nachricht, die er am Morgen bereut.

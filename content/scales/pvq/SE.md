@@ -74,6 +74,14 @@ Mindegyik gondolatban van igazság, hiszen a hétköznapi óvatosság gyakran v�
 
 A fenntartó kör egyik formája az ellenőrzés: rövid távon megnyugtat, hosszabb távon a feladat nő, mert az ember a bizonyíték hiányában is újra ellenőrzi magát. A másik forma az elkerülés: aki kerüli az újat, nem tapasztalja meg, hogy a változás is túlélhető, így a félelem nem csökken.
 
+~~~ábra cycle
+cím: Az ellenőrzés köre
+leírás: Elméleti modell. Az ellenőrzés rövid távon megnyugtat, de bizonyíték hiányában újra ellenőrzöd magad, így a feladat nő.
+lépés: Fenyegetés érzete | hír, bizonytalanság, változás
+lépés: Ellenőrzés | rövid távon megnyugtat
+lépés: Nő a feladat | újra ellenőrzöd magad
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** A biztonságot kereső ember megbízható társ, de a kiszámíthatóság igénye ütközhet a partner spontaneitásával. Ha a kapcsolatban fenyegetettség van, az nem érték, hanem veszély.

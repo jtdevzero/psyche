@@ -24,6 +24,17 @@ Az eredmény nem ítélet a személyiségedről, és nem is képesség-mérés. 
 
 A kérdőív húsz tételből áll, öt négytételes területre osztva: kiállás magadért (KI), határok és nemet mondás (HA), kezdeményezés és kockázat (KE), hibák és kudarc kezelése (HI), láthatóság és elismerés (LA). Öt fokon válaszolsz, nyolc tétel fordított, például „Ha igazságtalanság ér, inkább lenyelem”. Az összátlag a húsz tétel számtani közepe, a területek külön-külön is kiszámolódnak.
 
+~~~ábra wheel
+cím: A gyakorlati önbizalom öt területe
+leírás: A húsz tétel öt négytételes területre oszlik; a területátlagok külön is kiszámolódnak, így látszik, melyik helyzetben van a legkevésbé jelen a viselkedésed.
+ikon: kompasz
+szelet: Kiállás magadért (KI) | négy tétel
+szelet: Határok és nemet mondás (HA) | négy tétel
+szelet: Kezdeményezés és kockázat (KE) | négy tétel
+szelet: Hibák és kudarc kezelése (HI) | négy tétel
+szelet: Láthatóság és elismerés (LA) | négy tétel
+~~~
+
 A kérdőív saját fejlesztés, egy önismereti kurzushoz készült. Nincs publikált validációja, nem hasonlították össze más mérőkkel, és az oldal sem mondja validáltnak. Az itteni sávok (2,8 és 3,8) csak kényelmi vágópontok, nem tudományos küszöbök.
 
 [kutatás] Erre a kérdőívre vonatkozó vizsgálatot nem találtam. A fejezet ezért a hit és a cselekvés viszonyának általános elméleti hátterét használja.
@@ -108,6 +119,16 @@ A fejezetek külön kifejtik az öt területet; itt csak az összkép szerepel.
 ## Alacsony, közepes és magas pontszám {d}
 
 A három sávot az oldal jelöli ki 2,8-nál és 3,8-nál, kutatási alapja nincs. Pontosan 2,8 még az alsó sávba, pontosan 3,8 már az Erős sávba tartozik.
+
+~~~ábra bands
+cím: A gyakorlati önbizalom három sávja
+leírás: Helyi beosztás, nem publikált határérték: legfeljebb 2,8 fejleszthető, 2,8 fölött és 3,8 alatt közepes, 3,8-tól erős gyakorlati önbizalom. Az átlag 1 és 5 közé esik.
+min: 1
+max: 5
+sáv: 2.8 | Fejleszthető | 2,8-ig
+sáv: 3.8 | Közepes | 2,8–3,8
+sáv: 5 | Erős | 3,8-tól
+~~~
 
 **Fejleszthető gyakorlati önbizalom (legfeljebb 2,8).** Több területen kerülsz vagy nyelsz le olyat, amit szívesen mondanál vagy tennél. Érdemes kiválasztani egy területet, ahol a legkisebb lépés megtehető.
 

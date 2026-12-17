@@ -25,6 +25,18 @@ The 0 value means something different for each item. For the first item (attempt
 
 The platform sorts the total into five bands, drawing the boundaries at 20, 40, 60 and 80 percent of the possible maximum (15), i.e. 0–2, 3–5, 6–8, 9–11 and 12–15 points (Very low, Low, Medium, Good, High). This is a local convention, not a published cut-off. I did not find a validation of the Hungarian version, and I do not claim identity with the official instrument. For a broader understanding of sexual health, the WHO conceptual framework can offer orientation.
 
+~~~ábra bands
+cím: The five bands of intercourse satisfaction
+leírás: A local convention, not a published cut-off: the boundaries sit at 20, 40, 60 and 80 percent of the possible 15 points. The value does not judge; if there was no sexual activity, it only shows a lack of occasions.
+min: 0
+max: 15
+sáv: 3 | Very low | 0–3
+sáv: 6 | Low | 4–6
+sáv: 9 | Medium | 7–9
+sáv: 12 | Good | 10–12
+sáv: 15 | High | 13–15
+~~~
+
 ## How it works {d}
 
 [modell] Satisfaction is not merely the result of physical functioning. It is influenced by what you expected, what you compare it to, how present you were, how safe you felt, and whether the other person also felt closeness. A technically trouble-free occasion can still be empty, while an uncertain one can be warm and satisfying.

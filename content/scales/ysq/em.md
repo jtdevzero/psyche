@@ -34,6 +34,16 @@ A séma olyan érzelmi „kapcsolt edényként” működik, amelyben a másik k
 
 [példa] A párod egy este rossz hangulatban érkezik. Anélkül, hogy kérdeznéd, te is lehangolt leszel, és elhalasztod a barátnőddel tervezett találkozót. Később a párod kijelenti, hogy már jobban van, és megkérdezi, miért nem mentél el. Te nem tudod megmondani, hogy valójában mit szerettél volna. A következő alkalommal már eleve nem szervezel semmit, mert „úgyis a másik kedve számít”.
 
+~~~ábra cycle
+cím: Az átvett hangulat köre
+leírás: Fiktív példa a fejezetből: a másik rossz kedve átíródik a sajátodba, a saját terved elhalasztódik, és legközelebb már nem is szervezel.
+lépés: A másik hangulata | rossz kedvvel érkezik
+lépés: Átvétel | te is lehangolt leszel
+lépés: Saját terv félretéve | elhalasztod a találkozót
+lépés: Eltűnő saját nyom | nem tudod, mit szerettél volna
+lépés: Legközelebb | nem szervezel semmit
+~~~
+
 [kutatás] Cohen és munkatársai (2015) közleménye az enmeshment sémát (érzelmi túlzott bevonódás, a családtól való különbségtétel hiánya) a szorongással, a depresszióval és a gyengébb kapcsolati elégedettséggel hozza összefüggésbe; ezt a bevezetőben a korábbi irodalomra hivatkozva állítják. A saját vizsgálatuk azt találta, hogy a társas szorongás közvetítette az enmeshment és az életminőség kapcsolatát, különösen a személyes fejlődés, a társas működés és a teljesítmény területén. Az adat kérdőíves és korrelációs, ezért az irány nem dönthető el.
 
 [magyarázat] Elképzelhető, hogy ha minden döntés a másik reakcióján át megy, kevesebb tér marad az önálló tapasztalatra, és ez a társas helyzetektől való félelmet is növelheti.
@@ -157,6 +167,16 @@ Az összefonódás sémájáról szóló beszélgetésekben gyakori félreérté
 ## Alacsony, közepes és magas pontszám {d}
 
 A hatfokú tételekből átlagot számolunk. Az 1–6-os tartomány harmadai kb. 2,7-nél és 4,3-nál húzódnak (2,67 és 4,33); a 2,7 alatti és a 4,3 fölötti sáv a szélső harmad, ezt a beosztást mi döntöttük el, kutatási küszöb nincs mögötte. Az átlag mellett a YSQ eredményeknél kiegészítő mutatóként azt is megmutatjuk, hány tételre adtál 5-ös vagy 6-os választ és ez a tételek hányad része; ez nem határérték, hanem annak jelzése, hol sűrűsödnek a legerősebb válaszok.
+
+~~~ábra bands
+cím: A Behálózottság átlagának sávjai
+leírás: Saját beosztás a skála szélső harmadai szerint, kutatási küszöb nincs mögötte: az 1–6-os átlagon 2,7 alatt alacsony, 2,7 és 4,3 között közepes, 4,3 fölött magas.
+min: 1
+max: 6
+sáv: 2.7 | Alacsony | 2,7 alatt
+sáv: 4.3 | Közepes | 2,7–4,3
+sáv: 6 | Magas | 4,3 fölött
+~~~
 
 **Alacsony (2,7 alatt).** A közelség és az önállóság egyensúlyban van: a kapcsolataidban külön emberként tudsz maradni.
 

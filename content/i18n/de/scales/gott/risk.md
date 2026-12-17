@@ -25,6 +25,16 @@ Sie misst keine Misshandlung. Wenn es in der Beziehung Drohung, Einschüchterung
 
 [modell] Die vier apokalyptischen Reiter können auch als aufeinander aufbauende Stufen wirken, in der Reihenfolge, in der der Fragebogen sie aufführt: Eine Beschwerde wird zur Kritik („du vergisst immer alles“), die Kritik kann in Verachtung umschlagen („wie erbärmlich du bist“), die Verachtung ruft Verteidigung hervor („du bist auch nicht besser“), und am Ende zieht sich jemand zurück. Das ist eine veranschaulichende Reihenfolge: Sie ist nicht zwingend und läuft nicht überall so ab, ist aber in vielen Beziehungen wiederzuerkennen.
 
+~~~ábra flow
+cím: Die Treppe der vier Reiter
+leírás: Eine veranschaulichende Reihenfolge nach der Aufzählung des Fragebogens, nicht zwingend und nicht überall so: die Beschwerde wird zur Kritik, die Kritik zur Verachtung, die Verachtung zur Verteidigung, am Ende zieht sich jemand zurück.
+lépés: Beschwerde | „du vergisst immer“
+lépés: Kritik | bewertet den Charakter der Person
+lépés: Verachtung | Spott, überlegener Ton
+lépés: Verteidigung | Gegenbeschwerde, Rechtfertigung
+lépés: Mauern | Verstummen, Rückzug
+~~~
+
 Die Paare unten zeigen, wie dasselbe Muster von außen aussehen und von innen empfunden werden kann. Es sind mögliche Lesarten.
 
 - *Kritik.* Von außen: „du immer …“, der Charakter der Person wird beurteilt. Von innen: Oft fühlt es sich an, als sei die Bitte verloren gegangen und nur die Enttäuschung übrig geblieben.

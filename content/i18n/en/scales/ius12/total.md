@@ -70,6 +70,16 @@ Typical triggers: waiting for a result, a new situation, change at work, ambigui
 
 The cycle closes like this: an open situation, unease, seeking reassurance, brief calm, then an open situation again.
 
+~~~ábra cycle
+cím: How the circle of uncertainty closes
+leírás: One possible cycle: an open situation brings unease, seeking reassurance gives brief calm, and then an open situation comes round again.
+ikon: lanc
+lépés: Open situation | the outcome is not visible
+lépés: Unease | "what if"
+lépés: Seeking reassurance | checking, asking, over-planning
+lépés: Brief calm | the uncertainty returns
+~~~
+
 ## Areas of life
 
 **Work.** An unclear assignment, a reorganisation or a new task can easily unsettle you. The state of "I don't know yet" can also be held in a workable way for a while.

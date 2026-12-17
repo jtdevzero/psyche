@@ -103,6 +103,15 @@ Empfindliche Zeitpunkte: Geburtstag, Jahrestag, Feiertage, die Heimkehr nach ein
 
 Die Bereiche sind willkürlich, keine Normen, keine klinischen Werte.
 
+~~~ábra bands
+cím: Anzahl der Paare, in denen du das Geschenk gewählt hast
+leírás: Die drei Bereiche des Bereichs 0–12 (0–3, 4–8, 9–12) sind eine willkürliche lokale Einteilung, keine Norm und kein klinischer Wert.
+max: 12
+sáv: 3 | Selten | 0–3
+sáv: 8 | Mittel | 4–8
+sáv: 12 | Häufig | 9–12
+~~~
+
 **Selten (0–3).** Das greifbare Zeichen hat bei den Paaren selten gewonnen. Trotzdem kannst du dich über ein Geschenk freuen.
 
 **Mittel (4–8).** Ein Geschenk kann guttun, bekommt aber neben anderen Gesten seine Bedeutung. Die meisten Antwortenden landen hier, denn es sind 30 Punkte zu verteilen.

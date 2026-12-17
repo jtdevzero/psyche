@@ -17,6 +17,14 @@ This score is not made up of separate questions: it is calculated from the avera
 
 Conservation consists of three sub-values. **Security** (SE) is about the stability of the environment and the community; **conformity** (CO) is about restraining actions that hurt others or cause upheaval by breaking norms; **tradition** (TR) is about modesty and respect for the customs received from family or religion. The questionnaire gives two items for each, and the conservation score is their average. If one stands out, the three separate chapters (Security, Conformity, Tradition) give a more precise picture: it may be, for example, that tradition is important and rule-following less so. Values differ by community and age group too, and we know of no Hungarian norm; since the score is relative to your own average, it does not tell you how tradition-respecting you are compared with your surroundings.
 
+~~~ábra wheel
+cím: The three sub-values of conservation
+leírás: The conservation score is the mean of security, conformity and tradition, with two items for each.
+szelet: Security | stability of the environment and community
+szelet: Conformity | restraining actions that cause others pain or upheaval
+szelet: Tradition | modesty, respect for customs from family and religion
+~~~
+
 The questionnaire is our own translation, made from the short version of the European Social Survey. There is no known publication on its Hungarian validation or norms. The number therefore reflects only your own ranking.
 
 What this number does not show: whether you actually follow rules, whether you avoid conflict, how curious you are, and what content the order you favor has (a religious community, a workplace procedure and a family custom mean entirely different things). The edges of the three bands (−0.5 and +0.5) are set by this site; there is no published benchmark behind them.

@@ -24,6 +24,15 @@ This questionnaire is not the official VIA instrument, and I know of no validati
 
 [modell] Sensitivity to beauty can be broken down into three moments: you notice, you stop, and you let it affect you. The first needs attention, the second time, the third a little courage, because being moved makes you vulnerable. Someone who is hurried or driven can rush past even in beautiful surroundings.
 
+~~~ábra flow
+cím: Three moments of beauty
+leírás: Sensitivity to beauty can be broken into three moments. The effect is not necessarily calm: it can be being moved, admiration, longing or a feeling of smallness.
+ikon: szem
+lépés: You notice | this takes attention
+lépés: You pause | this takes time
+lépés: You let it affect you | this takes some courage
+~~~
+
 The effect is not necessarily calm. Often it is being touched, admiration, sometimes a painful longing or a kind of feeling of smallness.
 
 [kutatás] In five studies (2,078 people in total), Piff and colleagues (2015) found that experiencing awe, for example standing among tall trees, produced a smaller sense of self, increased giving and helpfulness, and reduced the sense of entitlement. In six studies (2,137 people), Bai and colleagues (2017) likewise found that awe reduces the feeling of "I am important", and that this led to an increase in community engagement; the effect appeared in several cultures, but to different degrees.

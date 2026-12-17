@@ -40,6 +40,16 @@ A modell szerint a követelő szülő mód akkor lép be, ha a helyzetet teljes�
 
 A kör így épül fel. A kiváltó helyzet lehet egy feladat, egy értékelés, egy összehasonlítás, de akár egy üres délután is. Jön a hang: „még nem végeztél”, „ez hogy fog kinézni”, „a többiek már rég ott tartanak”. Az érzés feszültség, nyomás, nyugtalanság, a siker előtt remegés, utána üresség. A testben a vállak és a nyak megfeszülnek, a légzés felszínes lesz, a pihenés pedig fura, szinte tiltott élményként jelenik meg. A viselkedés három irányba mehet. Behódolsz: hajtasz, és közben nem engedsz teret magadnak. Elkerülsz: halogatsz, mert a mérce olyan magas, hogy el sem kezded, vagy elterelő tevékenységbe menekülsz. Túlkompenzálsz: minden részletet kontrollálsz, mástól is elvárod a teljes odaadást, és a hibát kritikusan fogadod. A következmény mindháromnál hasonló: a teljesítmény nem hoz biztonságot, a kimerültség nő, és a hang végül még kevésbé elégedett.
 
+~~~ábra cycle
+cím: A követelő hang köre
+leírás: Egy lehetséges leírás, nem mért folyamat: a hang nyomására hajtással, halogatással vagy kontrollal válaszolsz, és a hang végül még elégedetlenebb lesz.
+lépés: Kiváltó | feladat, értékelés, összehasonlítás
+lépés: Hang | „még nem végeztél”
+lépés: Feszültség | nyomás, felszínes légzés
+lépés: Válasz | hajtás, halogatás vagy kontroll
+lépés: Következmény | nő a kimerültség, a hang elégedetlenebb
+~~~
+
 [kutatás] Limburg és munkatársai 2017-es metaanalízise 284 vizsgálatot és 2047 hatásméretet vizsgált a perfekcionizmus két fő dimenziója (a törekvés és az aggodalom) és a pszichopatológia között. A szerzők szerint mindkét dimenzió összefügg a különböző zavarok jeleivel, így a perfekcionizmus transzdiagnosztikai tényező lehet.
 
 [magyarázat] A követelő szülő mód nem azonos a perfekcionizmussal, de átfedés valószínű: a hang a perfekcionista működés belső megjelenése lehet. Ez a mi értelmezésünk, a skálát a kutatásban használt perfekcionizmus-kérdőívekkel nem vetették össze.

@@ -62,6 +62,16 @@ Der erste und der letzte können auch hilfreich sein, wenn Handeln dazukommt; da
 
 Die aufbauende Variante des aufrechterhaltenden Kreislaufs: Hoffnung – kleiner Schritt – kleiner Erfolg – mehr Hoffnung. Die abbauende Variante: Ernüchterung – weniger Versuche – weniger Erfolge – noch weniger Hoffnung. Die Hoffnung braucht also oft keine große Wende, sondern einen Beleg.
 
+~~~ábra cycle
+cím: Der aufbauende Kreislauf der Hoffnung
+leírás: Die aufbauende Variante: Hoffnung, kleiner Schritt, kleiner Erfolg, mehr Hoffnung. Die abbauende Variante: Ernüchterung, weniger Versuche, weniger Erfolge, noch weniger Hoffnung.
+ikon: kor
+lépés: Hoffnung | du vertraust auf einen kleinen Fortschritt
+lépés: Kleiner Schritt | eine konkrete Tat
+lépés: Kleiner Erfolg | ein winziger Beleg
+lépés: Mehr Hoffnung | stärkeres Vertrauen
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Zuversicht bezieht sich auf die gemeinsame Zukunft: Glauben wir, dass wir die Schwierigkeit durchstehen können. Wenn die Hoffnung des einen aufgebraucht ist, kann die geäußerte Heiterkeit des anderen verletzend wirken.

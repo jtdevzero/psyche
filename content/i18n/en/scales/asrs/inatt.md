@@ -58,6 +58,16 @@ Often the need for reliability and competence lies in the background: you would 
 
 It is triggered mostly by long, monotonous work, paperwork consisting of many small steps, a noisy open-plan office and several open tasks at once. The cycle: unfinished things pile up, shame grows, getting started becomes even harder, and pressure releases something only at the last minute. Someone who overcompensates (ten reminders, a colour-coded calendar) sometimes spends more time maintaining the system than on the task. Someone who avoids takes on less, and their living space shrinks.
 
+~~~ábra cycle
+cím: The cycle of unfinished tasks
+leírás: One possible course, not a rule: unfinished things pile up, shame grows, starting gets harder, and only last-minute pressure releases something.
+ikon: kor
+lépés: Unfinished things | half-done tasks pile up
+lépés: Shame | the shame grows
+lépés: Harder to start | starting becomes even harder
+lépés: Last minute | pressure finally releases something
+~~~
+
 ## Areas of life
 
 **Relationship.** Forgotten arrangements and unfinished housework can look like indifference to a partner, though it is more an organisational problem. **Work.** Deadlines and routine paperwork are the most common difficulty; creative, varied tasks more often go well. **Friends.** Cancelled or forgotten meetings gradually cool the relationship if you don't talk about it.

@@ -68,6 +68,14 @@ Der Wert verstärkt sich, wenn Eintönigkeit einen Menschen umgibt, eine neue M�
 
 Aufrechterhaltender Kreislauf: Langeweile erzeugt Unruhe, das Neue löst sie auf, und durch Gewöhnung kommt die Unruhe schnell wieder.
 
+~~~ábra cycle
+cím: Der Kreis aus Langeweile und Neuem
+leírás: Theoretisches Modell. Langeweile erzeugt Unruhe, das Neue löst sie auf, doch durch Gewöhnung kehrt die Unruhe schnell zurück.
+lépés: Langeweile | erzeugt Unruhe
+lépés: Etwas Neues | löst die Unruhe auf
+lépés: Gewöhnung | das Neue verliert seine Wirkung
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Gemeinsame Abenteuer verbinden, aber das Sicherheitsbedürfnis des Partners kann mit dem Wunsch nach Veränderung zusammenstoßen.

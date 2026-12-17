@@ -66,6 +66,15 @@ There is something true in this; it turns over where the rule decides without we
 
 One loop: discipline brings results, results reinforce discipline, so resting becomes harder and harder. The other form: someone who always keeps what they promise expects the same of others, and the disappointment can turn into lasting anger.
 
+~~~ábra cycle
+cím: The cycle of discipline
+leírás: One possible cycle, not a rule: discipline brings results, the results reinforce discipline, and meanwhile rest becomes harder.
+lépés: Discipline | you keep what you promised
+lépés: Result | the order works
+lépés: Stronger discipline | the result reinforces it
+lépés: Harder rest | you allow yourself fewer pauses
+~~~
+
 ## Areas of life
 
 **Partnership.** Reliability is a virtue, but it creates friction if the other person treats agreements more loosely. What matters isn't who is more honest, but what fits into the pace of the two of you. If, in the name of "order," you experience control, threats or violence, that is no longer a difference of type: ask for help.

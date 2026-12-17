@@ -31,6 +31,15 @@ Was aus der Zahl nicht hervorgeht: wie viele Fehler du tatsächlich machst, ob d
 
 [modell] Danach kannst du zwei Wege einschlagen. Der eine ist das Grübeln: Du spielst die Szene immer wieder ab, bis du erschöpft bist. Der andere ist die Flucht: Du lenkst dich ab, konsumierst, betäubst etwas, damit du die Stimme nicht hörst. Auf beiden Wegen geht die genaue Lehre aus dem Fehler leicht verloren.
 
+~~~ábra cycle
+cím: Vom Fehler zum Urteil
+leírás: Ein möglicher Verlauf, ein theoretisches Modell, kein Messwert; Stimme und Weg können bei dir anders sein.
+lépés: Fehler | etwas gelingt nicht
+lépés: Bewertender Satz | „schon wieder“, „immer“, „was bist du für ein Mensch“
+lépés: Körpersignal | heißes Gesicht, sich zuschnürende Kehle
+lépés: Grübeln oder Flucht | die Szene immer wieder abspielen oder sich ablenken
+~~~
+
 [kutatás] Anhand der Antworten von 246 Studentinnen unterschieden Gilbert und Kollegen (2004) innerhalb der Selbstkritik zwei Formen. In der einen dominierten das Gefühl der Mangelhaftigkeit und Unzulänglichkeit und das Verweilen bei Fehlern, in der anderen Selbsthass und der Wunsch, uns selbst zu verletzen. Auch die Ziele der Selbstkritik ordneten sich in zwei Gruppen: Selbstverbesserung beziehungsweise Bestrafung für den Fehler. Nach der Mediationsanalyse der Autoren erschien gerade die Absicht, uns selbst zu verletzen, besonders schädlich: Sie wurde durch Selbsthass verstärkt und durch die Fähigkeit, sich zu beruhigen, abgeschwächt.
 
 [magyarázat] Die zwei Aussagen der SCS-SF decken weniger ab als das: Sie messen Ablehnung und Ungeduld, nicht den tieferen Selbsthass. Wenn deine eigene Stimme noch grausamer ist, zeigt dieser Fragebogen das nicht.

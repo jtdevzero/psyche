@@ -25,6 +25,15 @@ This is not an official VIA assessment, nobody has examined the accuracy of the 
 
 [modell] Self-regulation can be broken into three levels. The first is the goal: you know what you want in the longer term. The second is attention: you notice when the momentary urge departs from it. The third is intervention: you have a tool (waiting, changing the situation, reinterpreting) with which you do something else.
 
+~~~ábra flow
+cím: The three levels of self-regulation
+leírás: A theoretical model: three levels of self-regulation building on each other, from goal through attention to intervention.
+ikon: kompasz
+lépés: Goal | you know what you want in the longer term
+lépés: Attention | you notice when the urge departs from the goal
+lépés: Intervention | waiting, changing the situation or reframing
+~~~
+
 [magyarázat] For many people an environment planned in advance may help more than willpower on the spot: if the temptation is not at hand, you have to say no less often. This is an interpretation, not the claim of a specific study.
 
 [kutatás] Two sources speak about the relationship between questionnaire self-control and actual behavior. Tangney et al. (2004) found in two studies that better self-control went together with a better grade point average, better adjustment and relationships; according to the meta-analysis by de Ridder et al. (2012) the association is small to medium, varies greatly by life situation, and is stronger for automatic than for consciously controlled behavior. You will find their detailed description in the [bscs.total](bscs.total) chapter; that scale (13 items) is not identical to this three-statement scale, it measures a related construct, so the two scores cannot be compared.

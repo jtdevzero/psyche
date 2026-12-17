@@ -38,6 +38,17 @@ A kellemetlen testi jel kétértelmű: lehet ártalmatlan hullámzás, fáradts�
 
 [modell] A kör: jel → fenyegető értelmezés → fokozott éberség → izomfeszülés, szapora szívverés, gyors légzés → újabb jelek → megerősödő aggodalom. Az éberség és a testi szorongás maga is előállít olyan érzeteket, amelyek a félelmet igazolni látszanak.
 
+~~~ábra cycle
+cím: Az aggodalom köre a testi jelekkel
+leírás: Magyarázó modell, nem mérési eredmény: a bizonytalan jelet fenyegetően értelmezed, az éberség testi szorongást kelt, és ez a félelmet igazolni látszik.
+ikon: hullam
+lépés: Jel | bizonytalan testi érzet
+lépés: Fenyegető értelmezés | a legrosszabb magyarázat
+lépés: Fokozott éberség | figyeled a testedet
+lépés: Testi szorongás | izomfeszülés, szapora szívverés, gyors légzés
+lépés: Erősödő aggodalom | újabb jelek
+~~~
+
 [kutatás] Colgan és mtsai (2022) 280, tartós fájdalommal élő és magas központi szenzitizációs pontszámú résztvevőt vizsgáltak: a Nem-aggódás és a Nem-elterelődés külön-külön is összefüggött a kisebb tünetterheléssel és a gyengébb fájdalommal.
 
 [magyarázat] Ez keresztmetszeti adat, ezért nem bizonyítja, hogy az aggódás csökkentése enyhíti a fájdalmat. Összhangban áll viszont azzal a feltevéssel, hogy a jelekre adott érzelmi válasz a fájdalom élményét is formálja.

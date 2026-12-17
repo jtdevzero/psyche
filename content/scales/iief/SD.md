@@ -94,6 +94,17 @@ Erősség lehet az őszinteség a saját igényeiddel szemben, a kapcsolódás m
 
 A felület négy sávot jelöl, a vágy két tételéből adódó 2–10 pont szerint.
 
+~~~ábra bands
+cím: A vágy két tételének pontja
+leírás: A skála 2–10 pont között mozog; a négy sáv (2–3, 4–5, 6–7, 8–10) helyi beosztás, nem klinikai határérték.
+min: 2
+max: 10
+sáv: 3 | Alacsony | 2–3
+sáv: 5 | Közepes | 4–5
+sáv: 7 | Jó | 6–7
+sáv: 10 | Magas | 8–10
+~~~
+
 **2–3 (Alacsony).** Az elmúlt négy hétben ritkán vagy alig jelent meg a vágy. Lehet átmeneti, lehet tartós; nem baj, ha téged nem zavar.
 
 **4–5 (Közepes).** Változó vágy, amely helyzettől függ. Érdemes megfigyelni, mikor erősebb és mi segíti.

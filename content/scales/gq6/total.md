@@ -36,6 +36,15 @@ A skála nem mér konkrét hálát, hanem hosszabb távú hajlandóságot. Nem m
 
 [modell] Egy lehetséges kör így működik. Ha észreveszed, hogy valaki segített, jobban érzed magad, és hajlamosabb vagy viszonozni. A viszonzás erősíti a kapcsolatot, a kapcsolat pedig még több észrevehető jót hoz. A fordított kör hasonlóan működik: a hiány hangsúlyozása elhúz a másiktól, ami kevesebb jót hoz, és a „nincs mit megköszönnöm” érzés megerősödik.
 
+~~~ábra cycle
+cím: A hála köre
+leírás: Egy lehetséges kör, nem szabály. A fordított kör hasonlóan működik: a hiány hangsúlyozása elhúz a másiktól, és a „nincs mit megköszönnöm” érzés megerősödik.
+lépés: Észreveszed | valaki segített
+lépés: Jobban érzed magad | jólesik
+lépés: Viszonzol | hajlamosabb vagy rá
+lépés: Erősödik a kapcsolat | több észrevehető jót hoz
+~~~
+
 [kutatás] Emmons és McCullough három vizsgálatából az első kettőben a résztvevők véletlenszerűen kerültek a bosszúságok, a hála-lista vagy egy semleges (illetve társas összehasonlító) csoportba, a harmadikban neuromuszkuláris betegséggel élők hála- vagy kontrollcsoportba; a hála-csoportokban a jóllét több, de nem minden mutatón javult, és a pozitív érzelemre gyakorolt hatás tűnt a legerősebbnek (Emmons és McCullough, 2003). Wood és munkatársai áttekintése szerint a hála szorosan összefügg a jólléttel, bárhogyan határozzák is meg, a hála növelésére szolgáló egyszerű gyakorlatokat pedig ígéretesnek, de még korlátozottan kipróbáltnak tartják. Davis és munkatársai metaanalízise szerint a hálagyakorlatok a csak mérést kapó kontrollhoz képest kis hatást mutattak a pszichológiai jóllétre (d = 0,31, de a bizonytalansági sáv széles: 0,04–0,58), egy másik tevékenységhez képest még kisebbet (d = 0,17), egy lélektanilag aktív összehasonlításhoz mérve pedig nem volt különbség.
 
 [magyarázat] Ez azt jelzi, hogy a hálagyakorlat hasznos lehet, de nem csodaszer: többnyire annyit ad, mint más, jól megválasztott lelki gyakorlat. A hála akkor működik, ha őszinte, és nem kényszer.

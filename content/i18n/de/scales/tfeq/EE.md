@@ -76,6 +76,17 @@ Typische Auslöser: Abend, allein sein, nach einem langen Tag, Streit bei der Ar
 
 [modell] Der aufrechterhaltende Kreislauf: Gefühl, Essen, kurze Erleichterung, Scham oder Selbstkritik, neue Anspannung, Essen. Der Kreislauf beginnt nicht beim Essen, sondern bei der Anspannung, deshalb beginnt auch das Auseinandernehmen des Kreislaufs dort.
 
+~~~ábra cycle
+cím: Der Kreislauf des emotionalen Essens
+leírás: Ein möglicher Verlauf, ein theoretisches Modell, keine Regel; der Kreislauf beginnt bei der Anspannung, nicht beim Essen.
+lépés: Gefühl | Anspannung, Angst, ein leerer Abend
+lépés: Essen | schnelle Erleichterung in Reichweite
+lépés: Kurze Entlastung | der Druck lässt für ein paar Minuten nach
+lépés: Scham oder Selbstkritik | nach der Erleichterung
+lépés: Neue Anspannung | der Kreislauf beginnt von vorn
+kiemelés: 1
+~~~
+
 [kutatás] Die drei Teile der Skala zum emotionalen Essen von Arnow und Kollegen (1995) (Ärger/Frustration, Angst, gedrückte Stimmung) hingen alle mit Essanfällen zusammen und nicht mit Restriktion.
 
 [magyarázat] Emotionales Essen ist also ein eigenes Muster, keine Variante der Restriktion.

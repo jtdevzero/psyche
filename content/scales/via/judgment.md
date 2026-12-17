@@ -34,6 +34,14 @@ Három önbevalláson alapuló mondat más, mint egy gondolkodási teszt. Toplak
 
 [modell] Az ítélőképesség három mozdulatból áll: megállsz a gyors válasz előtt, előveszed a másik nézőpontot, és hagyod, hogy az új információ módosítsa a véleményedet. A harmadik a legnehezebb, mert addigra az első benyomás már a miénk, és védeni akarjuk.
 
+~~~ábra flow
+cím: Az ítélőképesség három mozdulata
+leírás: Az ítélőképesség három mozdulatból áll: megállsz a gyors válasz előtt, előveszed a másik nézőpontot, és hagyod, hogy az új információ módosítsa a véleményedet. A harmadik a legnehezebb.
+lépés: Megállás | nem adsz azonnal gyors választ
+lépés: Másik nézőpont | megnézed, hogyan látja más
+lépés: Módosítás | az új információ változtat a véleményeden
+~~~
+
 [kutatás] Mellers és mtsai (2015) előrejelzési versenyeken követték, kik tudnak pontosan becsülni geopolitikai eseményeket. A legjobbakat „szuperelőrejelzőkké” válogatták, és a pontosságuk évről évre megmaradt. A szerzők négy összefonódó magyarázatot találtak: kognitív képességek és stílus, feladatspecifikus készségek, motiváció és elköteleződés, valamint gazdag környezet. Szerintük a szuperelőrejelzők részben felfedezhetők, részben kialakíthatók.
 
 [magyarázat] Hétköznapi üzenetként: a jó ítélet nem pusztán adottság. Gyakorolt, visszajelzésre épülő szokás is, és ez a te esetedben is erősíthető. Az előrejelzési versenyek anyaga persze szűk terület, nem a magánéleti dilemmákat tükrözi.

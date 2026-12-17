@@ -68,6 +68,14 @@ SIS1 typically steps forward with a new partner, after a longer break, alongside
 
 [modell] The maintaining cycle has three steps. First comes anticipatory worry ("and what if it doesn't work?"). Then the observer stance: attention narrows to your own bodily reaction. Finally the consequence: if the body really does respond more slowly, it "confirms" the fear, and the next occasion becomes even tenser. For many people this cycle can ease if attention returns from your own performance to the sensations and to your partner.
 
+~~~ábra cycle
+cím: The three steps of the maintaining loop
+leírás: Theoretical model. After anticipatory worry, attention narrows to your own bodily reaction, and a slower response seems to confirm the fear; returning attention to sensations and to your partner can ease it.
+lépés: Anticipatory worry | "what if it doesn't work?"
+lépés: Observer stance | attention narrows to your own reaction
+lépés: Fear seems confirmed | the next time is even tenser
+~~~
+
 [modell] According to the theoretical prediction of Bancroft and Janssen (2000), people with high SIS1 would respond more to pharmacological treatment, and people with high SIS2 more to psychological treatment. This is theory, not a proven guideline; the individual plan belongs to the doctor and the therapist, and you should never stop or start a medicine on your own.
 
 ## Areas of life

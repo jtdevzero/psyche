@@ -70,6 +70,16 @@ The limits are local conventions, not published clinical values; the Hungarian v
 
 The bands refer to whole scores and do not overlap: 16 is still the lowest band, 17 already the middle one. The 16 limit is the published cut-off (Espie et al.); the 24 and 25 limits are local divisions, not published values. Each of the eight items is worth 0-4 points; in the result, the "weak points" are the items where your answer scored 0 or 1, that is, where the difficulty is greatest. Two identical totals can therefore hide different problems: for one it is falling asleep, for the other the daytime effect.
 
+~~~ábra bands
+cím: The three bands of sleep quality
+leírás: On the 0–32 point scale, in the band up to 16 sleep is persistently difficult, between 17 and 24 there are harder periods, and from 25 it is mostly good enough. The limit of 16 is the published cut-off, the 24 is a local division, not a published value; not a diagnosis.
+min: 0
+max: 32
+sáv: 16 | persistent difficulty | 0–16
+sáv: 24 | harder periods | 17–24
+sáv: 32 | mostly good enough | 25–32
+~~~
+
 ## Cases
 
 The characters below are fictional; each of them goes with a different type of sleep difficulty.

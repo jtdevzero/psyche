@@ -23,6 +23,16 @@ Er stellt keine Krankheit fest, sucht die Ursache nicht und ersetzt keine ärztl
 
 Die fünf Aussagen einzeln: gute Laune und Fröhlichkeit; Ruhe und Entspannung; Aktivität und Energie; ausgeruht aufwachen; und ob deine Tage mit Dingen gefüllt waren, die dein Interesse weckten. Wenn nur eine Aussage niedrig ist (zum Beispiel das Ausgeruhtsein), weist das eher auf einen bestimmten Bereich (Schlaf, Belastung) als auf allgemeines Unwohlsein hin. Wenn alle fünf niedrig sind, ist das Bild breiter, und es lohnt sich, genauer hinzusehen, was das Gleichgewicht gekippt hat.
 
+~~~ábra wheel
+cím: Die fünf Items des WHO-5
+leírás: Die fünf Aussagen beziehen sich auf die letzten zwei Wochen: Frohsinn, Ruhe, Energie, Ausgeruhtheit und Tage voller interessanter Dinge.
+szelet: Frohsinn | du warst froh und guter Laune
+szelet: Ruhe | du warst ruhig und entspannt
+szelet: Energie | du hast dich aktiv und energiegeladen gefühlt
+szelet: Ausgeruht | du bist frisch und ausgeruht aufgewacht
+szelet: Interesse | deine Tage waren voller interessanter Dinge
+~~~
+
 ## Wie es funktioniert {d}
 
 [modell] Wohlbefinden besteht aus mehreren Schichten, die sich gegenseitig stärken: Schlaf und Energie, der Stimmungsrhythmus des Tages, die Qualität der Beziehungen und ob es etwas gibt, das dich anzieht. Gerät eine Schicht ins Wanken (zum Beispiel der Schlaf), folgen die anderen oft: weniger Energie, weniger Lust auf Treffen, weniger interessante Erlebnisse.

@@ -27,6 +27,17 @@ Wichtig ist auch, dass die Selbstauskunft in diesem Bereich besonders verzerrt s
 
 [modell] Die Funktionsweise des Angreifer-Modus wirkt auf einen Außenstehenden oft plötzlich, von innen kann sie jedoch eine gut nachvollziehbare Schrittfolge sein. Zuerst kommt die auslösende Situation: Kritik, Widerspruch, ein als Demütigung empfundener Moment, Kontrollverlust oder der Verdacht, dass der andere dich übers Ohr hauen will. Die innere Deutung ist dann blitzschnell: „Das ist ein Angriff.“ „Wenn ich jetzt nachgebe, ist es vorbei.“ „Ich muss zuerst handeln.“ Das Gefühl erscheint als Zorn oder Erregung, darunter liegen jedoch oft Angst, Scham oder Ohnmacht. Im Körper können Anspannung, schneller Herzschlag, hochgezogene Schultern und ein engeres Sehfeld darauf hinweisen. Die Handlung: die Stimme heben, Spott, Drohung, eine scharfe persönliche Bemerkung, den anderen zum Schweigen bringen oder die Kontrolle über die Situation an sich reißen.
 
+~~~ábra flow
+cím: Die Abfolge des Angreifer-Modus
+leírás: Theoretisches Modell, kein gemessener Wert: vom Auslöser über die Handlung zur doppelten Folge. Unter der Wut liegen oft Angst, Scham oder Hilflosigkeit.
+lépés: Auslöser | Kritik, Widerspruch, Demütigung
+lépés: Deutung | „Das ist ein Angriff.“
+lépés: Gefühl | Wut, darunter Angst, Scham oder Hilflosigkeit
+lépés: Körper | Anspannung, schneller Herzschlag
+lépés: Handlung | lauter werden, Spott, Drohung
+lépés: Folge | kurzfristig Erleichterung, langfristig belastete Beziehung
+~~~
+
 Die Folge ist doppelt. Kurzfristig sinkt die Anspannung, der andere weicht zurück, und es scheint, als würdest du gewinnen: Das verstärkt den Modus. Längerfristig verschlechtert sich die Beziehung, der andere sagt dir nicht die Wahrheit, weil er Angst hat, und daraufhin entsteht bei dir das Gefühl, dass niemand ehrlich zu dir ist. Das nährt den ursprünglichen Verdacht, und der Kreislauf geht weiter.
 
 [kutatás] Die Metaanalyse von Smith und Kollegen von 2026 fasste 137 Veröffentlichungen und mehr als 250.000 Teilnehmende zum Zusammenhang zwischen Emotionsregulation und Aggression zusammen. Der Einsatz nicht angepasster Strategien zeigte einen Zusammenhang von r = 0,33, Schwierigkeiten der Emotionsregulation von etwa r = 0,25 mit stärkerer Aggression, angepasste Strategien einen kleineren in die Gegenrichtung. Die Schwierigkeiten hingen enger mit reaktiver als mit proaktiver Aggression zusammen. Nach Ansicht der Autoren können Interventionen, die auf Emotionsregulation und Impulskontrolle zielen, helfen, Aggression vorzubeugen.

@@ -75,6 +75,14 @@ Az érték akkor erősödik fel, ha egyhangúság veszi körül az embert, új l
 
 Fenntartó kör: az unalom nyugtalanságot kelt, az új dolog feloldja, a megszokás miatt gyorsan újra jön a nyugtalanság.
 
+~~~ábra cycle
+cím: Az unalom és az új inger köre
+leírás: Elméleti modell. Az unalom nyugtalanságot kelt, az új dolog feloldja, de a megszokás miatt a nyugtalanság gyorsan újra jön.
+lépés: Unalom | nyugtalanságot kelt
+lépés: Új dolog | feloldja a nyugtalanságot
+lépés: Megszokás | az újdonság elveszti a hatását
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** A közös kalandok összekötnek, de a társ biztonságigénye ütközhet a változásvággyal.

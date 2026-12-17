@@ -29,6 +29,16 @@ Daraus lässt sich nicht ablesen, wie gewissenhaft, zwanghaft oder geschickt du 
 
 [modell] Ein möglicher Kreislauf: Ordnung verringert Unsicherheit, dadurch bist du effizient, deshalb hältst du noch stärker am System fest, und eine unerwartete Änderung wird immer schwerer. Auf der Gegenseite empfindet jemand, der in diesem Modus widerstehend ist, die Bindung als Last, läuft auf vielen Fäden gleichzeitig und lässt oft viele halbfertige Dinge hinter sich.
 
+~~~ábra cycle
+cím: Der Kreis der Ordnung
+leírás: Ein möglicher Kreislauf, keine Regel. Ordnung verringert die Unsicherheit, das macht dich effizient, und du hältst noch stärker am System fest, sodass unerwartete Veränderung immer schwerer wird.
+lépés: Ordnung | Liste, Ordner, Zeitplan
+lépés: Weniger Unsicherheit | du weißt, was folgt
+lépés: Effizienz | die Schritte folgen logisch aufeinander
+lépés: Festhalten am System | noch mehr Ordnung
+lépés: Schwerere Veränderung | Unerwartetes stört immer mehr
+~~~
+
 [modell] In der Kolbe-Auffassung sind der Systematiker und der flexible, vielfädige Stil beide wertvoll; die Spannung entsteht aus ihrer Vermischung. In einem Team, in dem ein Mitglied Listen schreibt und ein anderes improvisiert, besteht die Aufgabe darin, das gemeinsame Tempo zu finden.
 
 [kutatás] Eine Versuchsreihe von 2009 (Ophir und Kollegen) zeigte die Ablenkungsempfindlichkeit von Menschen, die mehrere Medien parallel nutzen; eine spätere Arbeit mit zwei Replikationen und einer Metaanalyse (Wiradhany und Nieuwenstein, 2017) stellte den Zusammenhang in Laboraufgaben in Frage.

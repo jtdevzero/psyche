@@ -104,6 +104,16 @@ Lapses are common during routine tasks, meals, driving, phone use and conversati
 
 The boundaries are only this page's conventions, with no norm behind them.
 
+~~~ábra bands
+cím: The three local bands of presence
+leírás: Local banding, not a published cut-off. On the 1–6 average, up to 3 means frequent autopilot, above 3 and below 4.5 is medium presence, and from 4.5 it is strong.
+min: 1
+max: 6
+sáv: 3 | frequent autopilot | up to 3
+sáv: 4.5 | medium presence | 3–4.5
+sáv: 6 | strong presence | 4.5 and up
+~~~
+
 **Lower (3 or less).** You often slip into mechanical mode. This is common in demanding periods; it is worth looking at what takes your attention away.
 
 **Medium (above 3, below 4.5).** Presence depends on the situation: with some activities you pay good attention, with others you switch off.

@@ -98,6 +98,16 @@ The difficulty of describing comes up most strongly in close relationships, in m
 
 The three-way split below is only a local reading aid, with no threshold from the literature behind it: 5–9 is the lower, 10–13 the medium, and 14 and above the higher range.
 
+~~~ábra bands
+cím: The three local bands of describing feelings
+leírás: A local reading aid, not a published cut-off. On the 5–25 point subscale the range is lower up to 9, medium between 10 and 13, and higher from 14.
+min: 5
+max: 25
+sáv: 9 | lower | 5–9
+sáv: 13 | medium | 10–13
+sáv: 25 | higher | 14–25
+~~~
+
 **Lower sum.** Expressing your feelings mostly goes easily, or at least doesn't bother you. This does not mean you have to say everything; the freedom of choice is also a value.
 
 **Medium sum.** In certain situations (new people, high stakes) there are fewer words, at other times plenty. Many people are here, and it is not a flaw.

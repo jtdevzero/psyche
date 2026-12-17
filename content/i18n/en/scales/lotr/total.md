@@ -100,6 +100,17 @@ Your expectations come to the foreground most when the outcome is uncertain: a n
 
 The interface uses three bands (14 and 19 are the cut points). We treat them as a local convention: we found no published, verified source for the 14 and 19 cut-offs, and the Hungarian translation has no norm table.
 
+~~~ábra bands
+cím: The three bands of the LOT-R
+leírás: A local convention, not a published cut-off: below 14 points a pessimistic disposition, from 14 to 19 moderate optimism, from 19 an optimistic disposition. The total runs from 0 to 24.
+ikon: lampa
+min: 0
+max: 24
+sáv: 14 | Pessimistic disposition | below 14
+sáv: 19 | Moderate optimism | 14–18
+sáv: 24 | Optimistic disposition | 19 and up
+~~~
+
 **Pessimistic disposition (below 14).** Expecting a bad outcome is more frequent for you. It is worth looking at in which areas you feel this most strongly, and whether it is a defense or experience.
 
 **Moderate optimism (14–18).** You count on both the good and the bad, depending on what is at stake. The band is the middle part of the scale; we make no claim about its distribution.

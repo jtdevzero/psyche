@@ -25,6 +25,15 @@ Es fehlt darin, was du tatsächlich tust und was andere an dir sehen. Es handelt
 
 [modell] Die Funktionsweise des Modus lässt sich in drei Schritten beschreiben. Erstens nimmst du wahr, was in dir vorgeht: die Müdigkeit, die Anspannung, die Traurigkeit oder die Sehnsucht. Zweitens deutest du es: welcher Teil da spricht, worauf es hinweist, worum er bitten würde. Drittens handelst du: Du ruhst dich aus, bittest, setzt eine Grenze oder übernimmst etwas, weil du dich dafür entschieden hast. Die Körpersignale sind hier die Rohinformation: ein sich zusammenziehender Magen, schwere Augenlider, ein plötzlich aufsteigender Zorn. Gesundes Funktionieren heißt nicht, dass du das nicht fühlst, sondern dass es jemanden gibt, der es anhört.
 
+~~~ábra flow
+cím: Die drei Schritte des Gesunden Erwachsenen
+leírás: Ein theoretisches Modell, kein gemessener Wert: Du nimmst wahr, was in dir vorgeht, deutest es und handelst dann.
+ikon: kompasz
+lépés: Du nimmst wahr | Müdigkeit, Spannung, Traurigkeit, Wunsch
+lépés: Du deutest | welcher Teil spricht, was er bräuchte
+lépés: Du handelst | ruhst dich aus, bittest, setzt eine Grenze
+~~~
+
 [kutatás] Yakın und Arntz führten Tiefeninterviews mit zehn Teilnehmenden, die einen relativ starken Modus Gesunder Erwachsener hatten. Die Teilnehmenden wurden so ausgewählt, dass sie in Fragebögen zu positiven Emotionen und Lebenszufriedenheit hohe und in Fragebögen zu frühen maladaptiven Schemata und Symptomen niedrige Werte erreichten. Die Befragten wurden gebeten, bei den auf Bildern dargestellten Kindmodi zu helfen. Drei Hauptthemen zeichneten sich ab: die Verbindung zwischen dem Gesunden Erwachsenen und den verletzlichen Kindmodi, die Balance zwischen dem Ausdruck und dem Zurückhalten erwachsener und kindlicher Gefühle und das Ringen mit fordernden, kritisierenden Stimmen und mit maladaptiven Bewältigungsmodi. Nach Ansicht der Autoren verläuft die Beziehung in beide Richtungen: Der Erwachsene gibt den Kindmodi Fürsorge und Schutz, und diese erfüllen den Erwachsenen mit Spontaneität und Glück.
 
 [magyarázat] Das ist eine kleine, gezielt ausgewählte qualitative Stichprobe und daher nicht verallgemeinerbar. Sie zeigt nur, dass sich das Funktionieren des Gesunden Erwachsenen mit konkreten Handgriffen beschreiben lässt: Er geht nah an den verletzlichen Teil heran, wägt zwischen Aussprechen und Zurückhalten ab und lässt die strenge Stimme nicht diktieren.
@@ -122,6 +131,18 @@ Auch die soziale und finanzielle Lage zählt. Wo das „Nein“ Sanktionen nach 
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Die Oberfläche hat die Bereiche bei den Durchschnitten 2, 3, 4 und 5 gezogen. Das ist eine eigene Entscheidung: Dahinter stehen weder ein Bevölkerungsvergleich noch ein klinischer Schwellenwert.
+
+~~~ábra bands
+cím: Die Bänder des Durchschnitts „Gesunder Erwachsener“
+leírás: Eine lokale Einteilung, keine klinische Schwelle: Auf dem Durchschnitt von 1 bis 6 verlaufen die Bänder bei 2, 3, 4 und 5.
+min: 1
+max: 6
+sáv: 2 | Sehr niedrig | bis 2
+sáv: 3 | Niedrig | 2–3
+sáv: 4 | Mittel | 3–4
+sáv: 5 | Hoch | 4–5
+sáv: 6 | Sehr hoch | über 5
+~~~
 
 **Sehr niedrig und niedrig (unter 3).** Die fürsorgliche, grenzhaltende innere Stimme hat sich ein halbes Jahr lang kaum gemeldet. Das ist kein Zeichen eines Mangels bei dir: Vielleicht war die Zeit zu schwer, deine Rollen fordern viel, oder gewohnte Muster standen dem Lernen im Weg. Das Muster nach Items ist hier nützlicher als der Durchschnitt: Vielleicht kennst du deine Bedürfnisse, kannst aber das Nein nicht aussprechen.
 

@@ -64,6 +64,15 @@ A „majd, ha kész lesz” különösen alattomos, mert a lista soha nem ér v�
 
 A kimerültség akkor ugrik meg, amikor a terhelés hirtelen nő (új feladat, kevesebb létszám, költözés, betegség a családban), vagy amikor a pihenés kiesik (utazás, vendégek, rossz alvás). A fenntartó kör egyszerű: fáradtan gyengébben döntesz, lassabban haladsz, ezért tovább dolgozol, és még fáradtabb leszel.
 
+~~~ábra cycle
+cím: A kimerültség fenntartó köre
+leírás: Egy lehetséges kör, nem szabály: a fáradtság lassít, ezért tovább dolgozol, és még fáradtabb leszel.
+lépés: Fáradtság | gyengébben döntesz
+lépés: Lassabb haladás | több idő kell ugyanahhoz
+lépés: Hosszabb munka | tovább dolgozol
+lépés: Még nagyobb fáradtság | a kör újra indul
+~~~
+
 [modell] A kimerültség és a lehangoltság közös tünetekkel jár (alvás, energia, koncentráció), ezért egy magas szám nem dönti el, melyikről van szó.
 
 [kutatás] Koutsimani és munkatársai a kiégés kapcsolatát vizsgálták a depresszióval és a szorongással, Bianchi és munkatársai a kiégés–depresszió átfedést tekintették át; a két állapot nem azonos, mégis sokban hasonlít.

@@ -74,6 +74,14 @@ Hinter jedem Satz steht ein echtes Bedürfnis, aber das „alle anderen“ verze
 
 Als aufrechterhaltender Kreislauf wirkt auch das Vermeiden: Wenn du die Situationen auslässt, bleibt die Angst, weil sich nie zeigt, dass sie auszuhalten ist. Auch Kontrolle hält es aufrecht: Das ständige Beobachten lenkt die Aufmerksamkeit vom anderen und vom gemeinsam Erlebten ab.
 
+~~~ábra cycle
+cím: Der Kreislauf der Vermeidung
+leírás: Bei Vermeidung bleibt die Angst, weil sich nicht zeigt, dass die Situation auszuhalten ist. Ein möglicher Verlauf, keine Regel.
+lépés: Sorge | was andere über dich denken
+lépés: Vermeidung | du lässt die Situationen aus
+lépés: Die Angst bleibt | es zeigt sich nicht, dass sie auszuhalten ist
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** In einer neuen Beziehung ist Vorsicht häufig. In einer längeren Beziehung kann das Monitoring verblassen, nach einer Krise aber wiederkehren.

@@ -98,6 +98,16 @@ Die Beschreibungsschwierigkeit tritt am stärksten in nahen Beziehungen auf, in 
 
 Die folgende Dreiteilung ist nur eine lokale Lesehilfe, ohne Grenzwert aus der Fachliteratur dahinter: 5–9 ist der niedrigere, 10–13 der mittlere und ab 14 der höhere Bereich.
 
+~~~ábra bands
+cím: Die drei lokalen Bereiche beim Beschreiben von Gefühlen
+leírás: Lokale Lesehilfe, kein veröffentlichter Grenzwert. Auf der Teilskala von 5 bis 25 Punkten ist der Bereich bis 9 niedriger, von 10 bis 13 mittel, ab 14 höher.
+min: 5
+max: 25
+sáv: 9 | niedriger | 5–9
+sáv: 13 | mittel | 10–13
+sáv: 25 | höher | 14–25
+~~~
+
 **Niedrigere Summe.** Dein Gefühlsausdruck gelingt meist leicht oder stört dich zumindest nicht. Das heißt nicht, dass du alles aussprechen musst; die Freiheit der Wahl ist auch ein Wert.
 
 **Mittlere Summe.** In bestimmten Situationen (neue Menschen, hoher Einsatz) fehlen die Worte, ein andermal gibt es reichlich. Viele sind hier, und das ist kein Fehler.

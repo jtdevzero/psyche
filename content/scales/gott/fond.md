@@ -79,6 +79,15 @@ Leggyakrabban a kimerült, rutinszerű időszakokban kopik: kisgyerekes évek, k
 
 [modell] A kör: kevés elismerés → a másik úgy érzi, nem látják → kevesebb elismerést ad vissza → mindkettő még kevesebbet mond. Fordítva is működik: egy konkrét köszönet megnyitja a másikat.
 
+~~~ábra cycle
+cím: A megbecsülés körforgása
+leírás: Egy lehetséges kör: a kevés elismerés kevesebb elismerést hoz vissza, és mindkét fél egyre kevesebbet mond; fordítva is működik, egy konkrét köszönet megnyitja a másikat.
+lépés: Kevés elismerés | az egyik fél keveset mond
+lépés: Nem látják | a másik úgy érzi, nem veszik észre
+lépés: Kevesebb visszaadva | ő is kevesebbet mond
+lépés: Még kevesebb | mindketten egyre kevesebbet mondanak
+~~~
+
 [kutatás] Fredrickson 2001-es elmélete szerint a pozitív érzelmek tágítják a figyelmet és hosszú távú erőforrásokat építenek. Ez általános modell, nem kifejezetten párokra szól, de illeszkedik a megbecsülés körforgásához.
 
 [kutatás] Gable és mtsai (2006) 79 randevúzó pár videózott beszélgetéseiben a jó hírre adott válasz két hónap múlva erősebben jelezte a kapcsolat jólétét és a szakítást, mint a rossz hírre adott.

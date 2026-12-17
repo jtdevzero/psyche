@@ -67,6 +67,14 @@ In jedem Gedanken steckt Wahrheit, denn alltägliche Vorsicht schützt oft. Es k
 
 Eine Form des aufrechterhaltenden Kreislaufs ist das Kontrollieren: Es beruhigt kurzfristig, auf längere Sicht wächst die Aufgabe, weil man sich auch ohne Beleg erneut kontrolliert. Die andere Form ist die Vermeidung: Wer das Neue meidet, erlebt nicht, dass man auch Veränderung überstehen kann, und so nimmt die Angst nicht ab.
 
+~~~ábra cycle
+cím: Der Kreis des Kontrollierens
+leírás: Theoretisches Modell. Kontrollieren beruhigt kurzfristig, doch ohne Beweis kontrollierst du dich erneut, sodass die Aufgabe wächst.
+lépés: Gefühl der Bedrohung | Nachrichten, Unsicherheit, Veränderung
+lépés: Kontrollieren | beruhigt kurzfristig
+lépés: Die Aufgabe wächst | du kontrollierst dich erneut
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Wer Sicherheit sucht, ist ein verlässlicher Partner, aber das Bedürfnis nach Berechenbarkeit kann mit der Spontaneität des anderen zusammenstoßen. Wenn in der Beziehung Bedrohung herrscht, ist das kein Wert, sondern Gefahr.

@@ -36,6 +36,15 @@ A kérdések arra vonatkoznak, mitől hiszed el a másik bocsánatát. Arról, t
 
 A sor tipikusan így néz ki: hiba vagy sérelem történik, a testben harag, igazságérzet, feszültség jelenik meg, és vársz egy mondatot, amely megmondja, kié volt a hiba. Ha ez nem jön, a feszültség nő, és újraindul a vita arról, hogy ki mit csinált. Ha megjön, a vita sokszor lecsendesedik.
 
+~~~ábra flow
+cím: Mire vár a felelősségvállalás nyelve
+leírás: Elméleti modell. Hiba után harag és feszültség jön, és várod a mondatot, amely megmondja, kié volt a hiba; ha megjön, a vita sokszor lecsendesedik, ha nem, a feszültség nő.
+lépés: Hiba vagy sérelem | határidő, ígéret, félreértés
+lépés: Feszültség | harag, igazságérzet a testben
+lépés: A várt mondat | megmondja, kié volt a hiba
+lépés: Kimenet | megjön: lecsendesedés; elmarad: újraindul a vita
+~~~
+
 [kutatás] Schumann és Dweck négy vizsgálatban azt találta, hogy az, hogy valaki elfogadja-e a felelősséget egy vétségért, összefügg azzal, hogyan gondol a személyiségére: akik a személyiséget változtathatónak látják, nagyobb eséllyel vállalták a felelősséget, valószínűleg mert számukra a helyzet inkább fejlődési lehetőség, mint fenyegetés. Schumann és Ross 2010-es vizsgálatában a nők több bocsánatot kértek, de több vétséget is jelentettek, és a vétség súlyosságának megítélése jósolta meg a bocsánatkérést.
 
 [modell] A kapott és az adott bocsánatkérés nem ugyanaz: ez a pontszám azt mutatja, mitől hiszed el a másikét, abból nem következik, hogy te is így kérsz bocsánatot. Olvasd együtt a másik négy nyelvvel: a 8–0 profil egyetlen elemre épít, a kiegyenlített (4 körüli) több jelzést is elfogad. Ha a profil egyoldalú, a hiányzó nyelvek lehetnek azok, amelyeket mások használnak.

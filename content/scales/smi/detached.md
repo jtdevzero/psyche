@@ -34,6 +34,15 @@ A pontszám sem disszociációt, sem depressziót, sem személyiségzavart nem m
 
 [modell] Az Elszakadó védő működése egy lehetséges leírás szerint négy lépésből áll; nem mindenkinél ilyen. Először elindul valami, ami érzelmi terhet hoz: közelség, kritika, kudarc, gyász, egy emlék. Másodszor megjelenik az elárasztottság, esetleg testi jelekkel: szorítás a mellkasban, gyomorgörcs, szédülés. Harmadszor „elfordul” a figyelem: lelassul a gondolkodás, kiürül a fej, a hang is laposabb lesz. Negyedszer jön a megkönnyebbülés, ami csendnek érződik, de a csend ára a kapcsolódás és az öröm elvesztése is. Ez nem tudatos döntés, sokszor csak utólag veszed észre.
 
+~~~ábra flow
+cím: Az Elszakadó védő négy lépése
+leírás: Egy lehetséges leírás, nem mindenkinél ilyen. Ez nem tudatos döntés, sokszor csak utólag veszed észre.
+lépés: Kiváltó | közelség, kritika, kudarc, gyász vagy egy emlék
+lépés: Elárasztottság | testi jelekkel, például szorítás a mellkasban
+lépés: Elfordulás | lelassul a gondolkodás, kiürül a fej
+lépés: Megkönnyebbülés | csend, amelynek ára a kapcsolódás és az öröm elvesztése
+~~~
+
 [példa] András a nővére temetése után két nappal már dolgozni megy, és mindenkinek azt mondja, hogy jól van. Este a konyhában ül, és azt gondolja: „Nem is fáj. Biztos velem van valami.” A védő pár napra kikapcsolta az érzést, de vele együtt a vigaszt is: nem sír, és nem kér senkit magához.
 
 [kutatás] Egy 2005-ös holland kísérletben (Arntz és mtsai) háromszor tizennyolc nő töltött ki módkérdőívet egy semleges és egy érzelmileg megterhelő filmrészlet után: borderline diagnózissal élők, C-klaszteres személyiségzavarral élők és nem betegek. A feszítő jelenet után az Elszakadó védő pontszáma a borderline csoportban emelkedett meg szembetűnően, a másik két csoportnál nem.

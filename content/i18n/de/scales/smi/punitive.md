@@ -29,6 +29,17 @@ Aus schematherapeutischer Sicht sind Modi momentane Zustände: Der Mensch „ist
 
 [modell] Der Kreislauf hat eine erkennbare Abfolge. Zuerst kommt eine auslösende Situation: ein Fehler, Kritik, ein ausgesprochenes Bedürfnis, das „das ist zu schön“ nach einem guten Tag. Dann folgt die Stimme: „du hast es verbockt“, „du verdienst es nicht“, „wie kannst du so sein“. Das Gefühl ist Scham, Schuld, hilflose Wut, manchmal Erleichterung, weil die Strafe die Spannung wenigstens beendet. Im Körper kann sich das als Zusammenziehen, Engegefühl im Hals, verkrampfter Magen, gesenkter Kopf und flache Atmung zeigen; das sind verbreitete Beschreibungen, nicht Teil des Modusmodells. Im Verhalten sind drei Richtungen möglich: Du unterwirfst dich der Stimme (du entziehst dir Ruhe, Freude, Essen, Gesellschaft), du vermeidest (lenkst dich ab, schläfst ein, tust etwas anderes) oder du überkompensierst (richtest die Strenge gegen andere oder treibst dich zur Fehlerlosigkeit). Die Folge ist dieselbe: Der Fehler wird nicht klarer, die Wiedergutmachung schwerer, das innere Klima kälter.
 
+~~~ábra cycle
+cím: Der Kreislauf der strafenden Stimme
+leírás: Ein theoretisches Modell, kein gemessener Wert: Auslöser, Stimme, Gefühl, Körper, Verhalten, Folge; die Folge kann zu einem neuen Auslöser werden.
+lépés: Auslöser | ein Fehler, Kritik, ein ausgesprochenes Bedürfnis
+lépés: Die Stimme | „du hast es verbockt“, „du verdienst es nicht“
+lépés: Gefühl | Scham, Schuld, ohnmächtige Wut
+lépés: Körper | Zusammenziehen, enge Kehle
+lépés: Verhalten | Unterwerfen, Vermeiden oder Überkompensieren
+lépés: Folge | ein kälteres inneres Klima
+~~~
+
 [kutatás] Gilbert und Kollegen fanden 2004 mit 246 Studentinnen, dass Selbstkritik nicht eine einzige Sache ist. Sie unterschieden zwei Formen selbstkritischer Äußerungen: Die eine ist das Grübeln über Fehler und das Gefühl, nicht zu genügen, die andere der Wunsch, sich selbst zu verletzen, und Selbsthass. Auch die Funktionen teilten sich: Kritik zur Selbstverbesserung trennte sich von der, die bestrafen und vergelten will. Nach Ansicht der Autoren kann Letztere besonders schädlich sein; sie wird durch Selbsthass verstärkt und durch die Fähigkeit, sich zu beruhigen, abgeschwächt.
 
 [magyarázat] Diese Unterscheidung passt gut zum Modusmodell. Der Modus des Strafenden Elternteils steht der strafenden, vergeltenden Funktion nahe, nicht der auf Verbesserung zielenden Selbstkritik. Diese Zuordnung ist unsere Deutung, die Autoren haben nicht in der Sprache der Modi formuliert, und die Stichprobe war klein und bestand aus Studentinnen.

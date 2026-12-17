@@ -33,6 +33,16 @@ Sie misst keinen Wortschatz, prüft nicht, ob deine Benennung zutrifft, und zäh
 
 Die Kette läuft meist so. Der Körper gibt ein Signal, die Aufmerksamkeit schaut hin und bleibt dort hängen: Bin ich jetzt nervös, wütend oder ängstlich? Da es kein genau genügendes Wort gibt, bleibt das Signal „schlecht“, und das „Schlechte“ kommt in einen einzigen weiten Sack. Ein weiter Sack hat kein natürliches Vorgehen. Deshalb bleibt das Naheliegendste: Ablenkung, Grübeln oder wieder „das geht schon vorbei“.
 
+~~~ábra flow
+cím: Der „schlechte“ Sack
+leírás: Eine mögliche Kette, keine Regel. Der Körper meldet sich, doch ohne genaues Wort bleibt das Signal „schlecht“, und das Naheliegendste ist Ablenkung oder Grübeln.
+lépés: Der Körper meldet sich | die Aufmerksamkeit schaut hin
+lépés: Es bleibt hängen | bin ich nervös, wütend oder erschrocken?
+lépés: Kein genaues Wort | das Signal bleibt „schlecht“
+lépés: Ein breiter Sack | keine natürliche Handlung
+lépés: Das Naheliegende | Ablenkung, Grübeln, „vergeht schon“
+~~~
+
 [kutatás] Kashdan und Kolleginnen und Kollegen begleiteten 106 minderjährige gesellige Trinker drei Wochen lang mit einem Tagebuch auf einem Handheld-Computer. Wer seine Gefühle auch bei intensiven negativen Emotionen genau benennen konnte, trank weniger Alkohol als jemand, der sie nur allgemein als gut oder schlecht beschrieb. Pond und Kolleginnen und Kollegen fanden in drei Tagebuchstudien (628 Personen), dass unter wütenden Menschen die Aggression bei denen geringer war, die ihre Gefühle besser unterschieden.
 
 [kutatás] In der Metaanalyse von Seah und Coifman, die 17 Studien zusammenführte, stand die feinere Unterscheidung negativer Emotionen in einem schwachen negativen Zusammenhang mit schädlichem Verhalten (zu den Beispielen zählen exzessives Trinken, nicht suizidale Selbstverletzung und das Nichteinhalten einer Behandlung; r = −0,15). Das galt in klinischen und nichtklinischen Stichproben gleichermaßen und hing auch nicht vom Niveau der negativen Stimmung ab.

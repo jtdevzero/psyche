@@ -25,6 +25,15 @@ Das ist nicht das offizielle VIA-IS: Die App verwendet für diese Stärke drei S
 
 [modell] Soziale Intelligenz lässt sich in drei Schritten beschreiben: Du bemerkst die Signale (Gesicht, Stimme, Pause, Inhalt), du deutest sie, und dann handelst du entsprechend. Bei jedem Schritt kannst du dich irren. Auch ein sensibler Beobachter kann falsch deuten, und auch ein guter Deuter kann falsch reagieren.
 
+~~~ábra flow
+cím: Die drei Schritte der sozialen Intelligenz
+leírás: Ein theoretisches Modell: Signale wahrnehmen, deuten, handeln; bei jedem Schritt kann man sich irren.
+ikon: szem
+lépés: Signale wahrnehmen | Gesicht, Stimme, Pause, Inhalt
+lépés: Deuten | was die Signale bedeuten könnten
+lépés: Handeln | eine Antwort, die zur Deutung passt
+~~~
+
 [kutatás] Nach dem metaanalytischen Modell von Joseph und Newman (2010) geht die Wahrnehmung von Emotionen dem Verstehen von Emotionen voraus, dieses der bewussten Regulation von Emotionen und diese wiederum der Leistung. Der Zusammenhang zwischen fähigkeitsbasierter emotionaler Intelligenz und Arbeitsleistung war nicht einseitig: positiv bei Berufen mit viel Emotionsarbeit, negativ bei solchen mit wenig.
 
 [kutatás] Nach der Metaanalyse von Sened und Kollegen (2017) über 21 Untersuchungen (2739 Personen) stand die empathische Genauigkeit von Paaren in einem kleinen, aber signifikanten Zusammenhang mit der Beziehungszufriedenheit (r = 0,134), und dieser war beim Erkennen negativer Gefühle stärker (r = 0,171).

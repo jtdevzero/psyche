@@ -128,6 +128,15 @@ Leginkább akkor lép működésbe, ha valaki megsért egy szabályt vagy elvár
 
 A fenntartó kör: a szigor rövid távon rendet és kontrollérzést ad, hosszú távon viszont a környezet elhúzódik vagy védekezik, ami tovább erősíti a „nem megbízható emberek” hiedelmét.
 
+~~~ábra cycle
+cím: A szigor és a távolodás köre
+leírás: A szigor rövid távon rendet és kontrollérzést ad, hosszú távon a környezet elhúzódik vagy védekezik, ami erősíti a „nem megbízható emberek” hiedelmét. Modell, nem szabály.
+lépés: Szigor | szabályt sért valaki, vagy te
+lépés: Rend és kontroll | rövid távon megnyugtat
+lépés: A környezet távolodik | elhúzódik vagy védekezik
+lépés: „Nem megbízható emberek” | a hiedelem megerősödik
+~~~
+
 [kutatás] Egy 2012-es metaanalízis erős negatív összefüggést talált az önegyüttérzés és a pszichés tünetek között (r = –0,54, 95%-os konfidenciaintervallum –0,57 és –0,51 között; 14 vizsgálat, 20 minta). A szerzők jelentős heterogenitást találtak, és nem találtak jelentős publikációs torzításra utaló jelet. Korrelációs eredményről van szó, amely az irányt nem tisztázza.
 
 ## Életterületek

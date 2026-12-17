@@ -155,6 +155,16 @@ Saying “no” is not a single step. It can be practiced in degrees, starting w
 
 **The fifth degree: holding the no.** The other person can ask again, can apply pressure. Then the sentence “I understand, but my decision is the same” is enough.
 
+~~~ábra flow
+cím: The five steps of saying no
+leírás: Five consecutive steps, from low stakes to holding the no: stating a preference, buying time, a partial no, a full no, holding the no.
+lépés: Preference | "I'd rather choose the other place."
+lépés: Buying time | "I need to think it over; I'll answer tomorrow."
+lépés: Partial no | "I can help with this, not with that."
+lépés: Full no | "I won't take this on."
+lépés: Holding the no | "I understand, but my decision is the same."
+~~~
+
 After each degree, guilt is natural and does not show that you did something wrong. For many people it eases over time, with repetition.
 
 ## Anger and need: the hidden message

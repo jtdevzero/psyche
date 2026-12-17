@@ -27,6 +27,15 @@ Das Wesen des Modus Faktensucher ist, dass der Begriff des Wissens für dich ein
 
 Ein möglicher Kreislauf: Der Einsatz ist hoch oder die Unsicherheit groß, deshalb schaust du noch eine Quelle an, das eröffnet neue Fragen, für die wieder Informationen nötig sind, und währenddessen verschiebt sich die Entscheidung. Am anderen Ende des Kreislaufs kommt auch vor, dass jemandem die schnelle Entscheidung natürlich ist: Ihn stören auch fehlende Details nicht, und er bemerkt erst hinterher, was er ausgelassen hat.
 
+~~~ábra cycle
+cím: Wenn Recherchieren die Unsicherheit nicht verringert
+leírás: Ein möglicher Kreislauf, keine Regel. Bei hohem Einsatz schaust du noch eine Quelle an, das wirft neue Fragen auf, und die Entscheidung verschiebt sich unterdessen.
+lépés: Hoher Einsatz | oder große Unsicherheit
+lépés: Noch eine Quelle | nachschlagen, vergleichen
+lépés: Neue Fragen | die wieder Information brauchen
+lépés: Sich verschiebende Entscheidung | die Zeit vergeht, die Entscheidung wartet
+~~~
+
 [modell] Die Logik des Modells: Entscheidend ist nicht, welcher Weg klüger ist, sondern ob dein natürliches Tempo auf die Erwartung des Umfelds trifft. In einer Forschungsgruppe ist der Modus Faktensucher ein Schatz, bei schnellem Krisenmanagement eine Last.
 
 [kutatás] Mit dem Verhältnis von Informationssuche und Zufriedenheit befassen sich die Untersuchungen zum Maximieren. Schwartz und Kollegen (2002) fanden in sieben Stichproben, dass bei denen, die immer das Beste suchen (Maximierern), Glück, Optimismus, Selbstwert und Lebenszufriedenheit niedriger, Depression, Perfektionismus und Bedauern höher sind. Iyengar und Kollegen (2006) begleiteten die Jobsuche von Studierenden im Abschlussjahr: Wer stärker zum Maximieren neigte, erhielt Stellen mit 20 % höherem Einstiegsgehalt, war damit aber unzufriedener und erlebte mehr negative Gefühle; das wurde zum Teil durch eine stärkere Stützung auf externe Informationsquellen vermittelt.

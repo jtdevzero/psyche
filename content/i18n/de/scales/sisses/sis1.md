@@ -68,6 +68,14 @@ SIS1 tritt typischerweise bei einer neuen Partnerin oder einem neuen Partner in 
 
 [modell] Der aufrechterhaltende Kreislauf hat drei Stufen. Zuerst kommt die Vorab-Sorge („und wenn es nicht klappt?“). Dann die Beobachterhaltung: Die Aufmerksamkeit verengt sich auf die eigene körperliche Reaktion. Zuletzt die Folge: Wenn der Körper tatsächlich langsamer reagiert, „bestätigt“ das die Angst, und das nächste Mal wird noch angespannter. Dieser Kreis kann sich bei vielen lindern, wenn die Aufmerksamkeit von der eigenen Leistung zu den Empfindungen und zum Gegenüber zurückkehrt.
 
+~~~ábra cycle
+cím: Die drei Stufen des aufrechterhaltenden Kreises
+leírás: Theoretisches Modell. Nach der vorausgehenden Sorge verengt sich die Aufmerksamkeit auf die eigene körperliche Reaktion, und eine langsamere Reaktion scheint die Angst zu bestätigen; die Aufmerksamkeit zurück auf Empfindungen und auf den Partner zu lenken kann ihn lindern.
+lépés: Vorausgehende Sorge | „und wenn es nicht klappt?“
+lépés: Beobachterhaltung | die Aufmerksamkeit verengt sich auf die eigene Reaktion
+lépés: Bestätigte Angst | das nächste Mal ist noch angespannter
+~~~
+
 [modell] Nach der theoretischen Vorhersage von Bancroft und Janssen (2000) würden Personen mit hohem SIS1 eher auf medikamentöse, solche mit hohem SIS2 eher auf psychologische Behandlung ansprechen. Das ist Theorie, keine bewiesene Richtlinie; der individuelle Plan gehört zu Arzt und Therapeut, und du solltest nie eigenmächtig ein Medikament absetzen oder beginnen.
 
 ## Lebensbereiche

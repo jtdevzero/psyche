@@ -78,6 +78,15 @@ Typische Situationen: Restaurant, Familienessen, Fest, Reise, Wochenende, der Mo
 
 [modell] Der aufrechterhaltende Kreislauf: Regel, Spannung beim Einhalten, das Einhalten beruhigt, das Brechen löst Schuldgefühle aus, die Schuld bringt eine strengere Regel hervor. Der Kreislauf kann auch dann wirken, wenn von außen nichts davon zu sehen ist.
 
+~~~ábra cycle
+cím: Der Kreislauf von Regel und Schuldgefühl
+leírás: Ein möglicher Kreislauf, ein Modell: Die Regel einzuhalten beruhigt, sie zu brechen löst Schuldgefühle aus, und das Schuldgefühl bringt eine strengere Regel hervor. Von außen muss davon nichts zu sehen sein.
+lépés: Regel | ein inneres Regelbuch
+lépés: Einhalten | Anspannung, dann Erleichterung
+lépés: Brechen | Schuldgefühl
+lépés: Strengere Regel | der Kreislauf beginnt von vorn
+~~~
+
 [kutatás] In einer Metaanalyse, die 56 Experimente zusammenführte, aßen zurückhaltende Esser bei schlechter Stimmung mehr; bei anderen Gruppen (Menschen mit Adipositas, mit Essstörung, solche, die sich als emotionale Esser bezeichnen) zeigte sich das nicht (Evers und Kollegen, 2018).
 
 [magyarázat] Schlechte Stimmung und Regeln können also zusammenwirken. Restriktion kann in Zeiten emotionaler Anspannung ins Wanken geraten, was erklären kann, warum auf eine strenge Phase ein Loslassen folgen kann.

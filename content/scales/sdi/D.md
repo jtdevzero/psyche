@@ -87,6 +87,18 @@ A vágyat többnyire az újdonság, a figyelem, a nyugodt idő és a testi köze
 
 A határokat (12, 25, 38, 51) a lehetséges összeg ötödeiből számoltuk, nem normákból és nem klinikai küszöbökből, és kívánatos tartomány sincs.
 
+~~~ábra bands
+cím: A 0–64 pontos összeg ötödei
+leírás: Helyi beosztás, nem publikált határérték és nem norma: a lehetséges összeg ötödei, 12, 25, 38 és 51 pontnál elválasztva.
+min: 0
+max: 64
+sáv: 12 | Nagyon alacsony | 0–12
+sáv: 25 | Alacsony | 13–25
+sáv: 38 | Közepes | 26–38
+sáv: 51 | Magas | 39–51
+sáv: 64 | Nagyon magas | 52–64
+~~~
+
 **Nagyon alacsony és alacsony (25 pont vagy kevesebb).** Az elmúlt hónapban ritkán vagy gyengén éreztél szexuális vágyat. Ennek lehet testi, lelki, kapcsolati oka, de lehet természetes alkat vagy életszakasz is. Ha tartósan zavar, vagy ha hirtelen változott, érdemes orvossal, pszichológussal vagy szexuálterapeutával beszélni.
 
 **Közepes (26–38).** A vágy jelen van, de nem tölti ki a gondolataidat. A skála nem ad összehasonlítási alapot, ezért nem mondja meg, mennyire gyakori ez a tartomány.

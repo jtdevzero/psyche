@@ -104,6 +104,17 @@ Auch Vermeidung hält es aufrecht: Wer sich dem Angeschautwerden nicht aussetzt,
 
 Die Einteilung beruht auf drei Grenzen (18, 27, 36); der Wert ist die Summe der neun Aussagen.
 
+~~~ábra bands
+cím: Die vier Bänder der Attraktivitätsbewusstheit
+leírás: Die eigene Einteilung der Seite, kein offizieller klinischer Grenzwert: Die Summe der neun Aussagen liegt zwischen 9 und 45; 9–17 sehr niedrig, 18–26 niedrig, 27–35 mittel, 36–45 hoch. Kein Band ist eine Tugend oder ein Fehler.
+min: 9
+max: 45
+sáv: 18 | Sehr niedrig | 9–17
+sáv: 27 | Niedrig | 18–26
+sáv: 36 | Mittel | 27–35
+sáv: 45 | Hoch | 36–45
+~~~
+
 **Sehr niedrig (9–17).** Deine Antworten liegen meist auf der Seite „eher nicht“: Du achtest selten darauf, wie du auf andere wirkst. Dahinter können innere Ruhe, Rückzug oder einfach andere Interessen stehen.
 
 **Niedrig (18–26).** Deine Antworten liegen unter dem neutralen Punkt (27): Du achtest seltener darauf, als die Skalenmitte andeuten würde. Das heißt nicht, dass du die Signale nicht bemerkst.

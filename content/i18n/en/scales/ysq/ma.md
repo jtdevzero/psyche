@@ -99,6 +99,15 @@ It comes into play most where you depend on someone's goodwill, or where you wou
 
 The cycle is kept going by the fact that defense lowers the short-term risk but leaves no room for the opposite experience. Someone who never shows themselves cannot find out whether the other could bear it. And if your suspicion makes the other person pull away, that gives further confirmation.
 
+~~~ábra cycle
+cím: The cycle of defence and suspicion
+leírás: Defence lowers the short-term risk but leaves no room for the opposite experience; if the other person pulls away because of the suspicion, that is further confirmation. A model, not a rule.
+lépés: Suspicion | the other's intent is uncertain
+lépés: Defence | hiding, checking or withdrawing
+lépés: No opposing experience | it never shows whether the other could bear it
+lépés: Further confirmation | the other pulls away, suspicion grows
+~~~
+
 ## Areas of life
 
 **Partnership.** Closeness and vulnerability are greatest here, so the schema is strongest here. Trust builds slowly, and a single smaller hurt can mean a big step back. A common difficulty is that you see even the other person's well-meant gestures as suspicious, or that you test: you invent questions and situations to find out whether they are reliable. If your partner or relative is mistrustful, it can help if you are predictable: you keep what you promise, you warn in advance when something changes, and you do not take their questions as a personal attack. Do not test and do not force opening up: they set the pace. If suspicion turns into monitoring, control or abuse, it is not your task to solve: ask for help (Lelki Elsősegély 116-123; in danger 112).

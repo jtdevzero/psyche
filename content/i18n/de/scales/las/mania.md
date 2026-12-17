@@ -27,6 +27,15 @@ Sie gibt keine Antwort darauf, ob deine Liebe gesund ist, und auch nicht darauf,
 
 [modell] Ein möglicher Kreislauf: Unsicherheit, Angst, Suche nach Bestätigung (Nachricht, Anruf, Kontrolle), vorübergehende Erleichterung, dann die nächste Unsicherheit. Die Beruhigung hält nur kurz, weil sie nicht die Ursache der Angst, sondern ihre Symptome gelöst hat. Je öfter die Bestätigung wirkt, desto mehr braucht es die nächste Dosis.
 
+~~~ábra cycle
+cím: Der Kreislauf der Bestätigung
+leírás: Ein theoretisches Modell, kein gemessener Wert: Auf die Unsicherheit folgt Angst, die Bestätigung bringt kurze Erleichterung, dann kehrt die Unsicherheit zurück.
+lépés: Unsicherheit | späte Antwort, veränderter Ton
+lépés: Angst | die Aufmerksamkeit haftet an den Zeichen
+lépés: Bestätigung suchen | Nachricht, Anruf, Kontrolle
+lépés: Erleichterung | hält nur kurz an
+~~~
+
 [kutatás] Hammock und Richardson (2011) betrachteten die einzelnen Phasen der Beziehung getrennt. Mania und Agape traten am stärksten bei der alltäglichen Aufrechterhaltung der Beziehung auf, zusammen mit Bindung und Treue. Zur Zeit der Trennung gingen dieselben beiden Stile, dazu Eros, mit schmerzhafteren Gefühlen einher.
 
 [magyarázat] Das entspricht der Alltagserfahrung, dass starke Beteiligung auch großen Schmerz birgt. Es sind Querschnittsdaten, die nicht sagen, dass Mania das spätere Leiden verursacht.

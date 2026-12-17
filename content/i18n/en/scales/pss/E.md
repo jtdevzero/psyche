@@ -58,6 +58,15 @@ The need for competence and safety comes to the fore. The inner conflict is ofte
 
 A new task, change, an evaluation situation, or something in which you failed before. Maintaining loop: because of the doubt you avoid, because of the avoidance there is no reassuring experience. Overcompensation is also possible: you check everything a hundred times over to cover up the uncertainty.
 
+~~~ábra cycle
+cím: The cycle of doubt and avoidance
+leírás: A maintaining cycle: doubt leads you to avoid, avoidance leaves no confirming experience, and that returns to doubt. One possible course.
+ikon: kor
+lépés: Doubt | before a new task, an evaluation or a change
+lépés: Avoidance | you back out or put it off
+lépés: No confirming experience | it never turns out that you could do it
+~~~
+
 ## Areas of life
 
 **Partnership.** Someone who does not trust their own decisions asks a lot of questions or leaves everything to the other, and the partner may in time feel this as a burden. **Work.** With a new role, promotion and a leadership task the doubt often intensifies, but it can also appear in routine work. **Health.** When changing habits (exercise, sleep, smoking), whether you believe it will work matters a lot, and after a relapse it also makes a difference whether you see it as failure or as a lesson. **Family.** As a parent, the question "am I doing it right?" can be very strong.

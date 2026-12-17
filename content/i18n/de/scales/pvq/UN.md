@@ -21,6 +21,14 @@ Ebenso wenig erfährst du, was du tust: ob du wählst, spendest oder Müll trenn
 
 Der Wert ist zentriert, also auf deinen eigenen Durchschnitt bezogen: Vom Mittelwert der Universalismus-Items ziehen wir den Mittelwert aller 21 deiner Antworten ab, sodass es nicht darauf ankommt, ob jemand generell hoch oder niedrig antwortet. Beträgt der Universalismus-Mittelwert zum Beispiel 5,3 und dein Gesamtmittelwert 4,6, ist der Wert +0,7: Im Vergleich zu deinen anderen Werten steht er bei dir weiter vorn. Eine rohe 5,3 erlaubte keinen solchen Vergleich.
 
+~~~ábra flow
+cím: Berechnung des zentrierten Wertes
+leírás: Beispiel aus dem Kapitel: Der Universalismus-Mittelwert beträgt 5,3, der Gesamtmittelwert 4,6, die Differenz +0,7, also steht er im Vergleich zu deinen anderen Werten weiter vorn.
+lépés: Mittelwert Universalismus | 5,3
+lépés: Mittelwert aller 21 Antworten | 4,6
+lépés: Differenz | +0,7: im Vergleich zu deinen anderen Werten weiter vorn
+~~~
+
 ## Wie es funktioniert {d}
 
 [kutatás] Die verfeinerte Theorie von Schwartz und Kolleginnen und Kollegen (2012) unterscheidet 19 Werte und bestätigte das kreisförmige Motivationskontinuum in 15 Stichproben aus 10 Ländern. Der PVQ-21 arbeitet mit den zehn Grundwerten, von denen einer der Universalismus ist.

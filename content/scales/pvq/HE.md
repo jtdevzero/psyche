@@ -32,6 +32,23 @@ Boldogságodat a szám nem méri, és azt sem, milyen úton jutsz örömhöz, va
 
 [modell] Az értékkörben a hedonizmus az újdonságnyitottság és az önérvényesítés (hatalom, teljesítmény) határán áll, a stimuláció mellett. Vele szemben a megőrzés értékei (konformitás, hagyomány, biztonság) állnak, és részben az önmeghaladás (jóindulat, univerzalizmus) is. A jelen élvezetének és a hosszabb távú vagy mások felé irányuló célnak a mérlege így időnként feszülhet.
 
+~~~ábra wheel
+cím: A hedonizmus helye az értékkörben
+leírás: Elméleti modell, nem mért érték: Schwartz tíz alapértéke egy körben áll; a hedonizmus az újdonságnyitottság és az önérvényesítés határán van, a megőrzés értékeivel szemben.
+ikon: kor
+szelet: Önirányítás | újdonságnyitottság
+szelet: Stimuláció | újdonságnyitottság
+szelet: Hedonizmus | újdonságnyitottság és önérvényesítés határán
+szelet: Teljesítmény | önérvényesítés
+szelet: Hatalom | önérvényesítés
+szelet: Biztonság | megőrzés
+szelet: Konformitás | megőrzés
+szelet: Hagyomány | megőrzés
+szelet: Jóindulat | önmeghaladás
+szelet: Univerzalizmus | önmeghaladás
+kiemelés: 3
+~~~
+
 [kutatás] Bardi és Schwartz (2003) vizsgálataiban a hedonizmus közepesen kapcsolódott az őt kifejező viselkedésekhez. Vagyis az érték valamennyire látszik a napokon, de nem egyértelműen.
 
 [magyarázat] A kapcsolat részben azért laza, mert az élvezet kifejezését a környezet normái formálják.

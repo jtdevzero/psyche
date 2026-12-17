@@ -111,6 +111,17 @@ A kerülés is fenntartó: aki nem vállalja a figyelmet, nem tapasztalja meg, h
 
 A beosztás három vágáson alapul (18, 27, 36); az érték a kilenc tétel összege, a határok zártak.
 
+~~~ábra bands
+cím: A vonzerő-tudatosság négy sávja
+leírás: Az oldal saját beosztása, nem hivatalos klinikai határérték: a kilenc tétel összege 9 és 45 közé esik; 9–17 nagyon alacsony, 18–26 alacsony, 27–35 közepes, 36–45 magas. Egyik sáv sem erény vagy hiba.
+min: 9
+max: 45
+sáv: 18 | Nagyon alacsony | 9–17
+sáv: 27 | Alacsony | 18–26
+sáv: 36 | Közepes | 27–35
+sáv: 45 | Magas | 36–45
+~~~
+
 **Nagyon alacsony (9–17).** A válaszaid többnyire az „inkább nem” oldalon vannak: ritkán figyelsz arra, hogyan hatsz másokra. Állhat mögötte belső nyugalom, visszahúzódás vagy egyszerűen más érdeklődés.
 
 **Alacsony (18–26).** A válaszaid a semleges pont (27) alatt vannak: ritkábban figyelsz erre, mint ahogy a skála közepe jelezné. Ez nem jelenti, hogy nem veszed észre a jeleket.

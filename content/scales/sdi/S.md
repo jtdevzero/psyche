@@ -83,6 +83,18 @@ A szóló vágy jelenhet meg magányban, unalomban, feszültség után, éjszaka
 
 Az öt tartomány határa (9, 19, 28, 38 pont) házi megállapodás, nem norma és nem klinikai küszöb; a szám leírja a vágyat, nem értékeli.
 
+~~~ábra bands
+cím: A 0–48 pontos összeg öt tartománya
+leírás: Házi megállapodás, nem norma és nem klinikai küszöb: az öt tartomány felső határa 9, 19, 28, 38 és 48 pont.
+min: 0
+max: 48
+sáv: 9 | Nagyon alacsony | 0–9
+sáv: 19 | Alacsony | 10–19
+sáv: 28 | Közepes | 20–28
+sáv: 38 | Magas | 29–38
+sáv: 48 | Nagyon magas | 39–48
+~~~
+
 **Nagyon alacsony és alacsony (19 vagy kevesebb).** Az elmúlt hónapban ritkán éreztél szóló vágyat. Ez lehet személyes alkat, életszakasz, vallási vagy értékrendi döntés, vagy következmény, például fáradtságé, lehangoltságé, gyógyszeré. Ha változás áll mögötte, és zavar, érdemes orvossal beszélni.
 
 **Közepes (20–28).** Jelen van, de nem uralkodik. Ez a skála tartományának közepe, nem „normális” szint.

@@ -39,6 +39,17 @@ Das Schema wirkt wie eine Art innerer Alarm, der empfindlich auf alles reagiert,
 
 [modell] Die Funktionsweise des Schemas lässt sich als sich wiederholender Kreislauf beschreiben. Eine Nachricht, ein Zeichen oder eine Unsicherheit weckt die Aufmerksamkeit, und die Aufmerksamkeit verengt sich auf die Gefahr. Der Gedanke nimmt die Form „was, wenn …“ an, der Körper geht in Bereitschaft, und dieser Zustand selbst erscheint wie ein Zeichen von Gefahr. Beruhigung hängt dann von Vorkehrungen oder Vermeidung ab, was die Anspannung vorübergehend senkt, auf längere Sicht aber die Überzeugung stärkt, dass die Welt gefährlich ist.
 
+~~~ábra cycle
+cím: Der Kreislauf der Bereitschaft
+leírás: Ein möglicher Kreislauf, ein Modell: Die Aufmerksamkeit verengt sich auf die Gefahr, der Körper geht in Alarmbereitschaft, eine Vorsichtsmaßnahme beruhigt vorübergehend, bestärkt aber die Überzeugung, dass die Welt gefährlich ist.
+ikon: pajzs
+lépés: Nachricht oder Signal | Ungewissheit
+lépés: „Was, wenn…“ | die Aufmerksamkeit verengt sich auf die Gefahr
+lépés: Körperliche Alarmbereitschaft | der Körper fühlt sich alarmiert
+lépés: Vorsicht oder Vermeidung | vorübergehende Erleichterung
+lépés: Stärkere Überzeugung | die Welt ist gefährlich
+~~~
+
 [példa] Jemand steigt nicht in die U-Bahn, weil er von einem Unfall gelesen hat. An einem Tag erspart ihm das ein unangenehmes Gefühl, am nächsten steigt er schon in die Straßenbahn angespannt ein, denn aus seiner Erfahrung hat er nicht gelernt, dass es „sicher“ ist, sondern dass „nur das Vermeiden mich geschützt hat“.
 
 [magyarázat] Der Kreislauf lässt sich an zwei Stellen unterbrechen: beim ersten alarmierenden Gedanken und im Abwarten, statt nach Kontrolle oder Beruhigung zu suchen.

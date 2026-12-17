@@ -24,6 +24,15 @@ updated: 2026-12-15
 
 A húsz állítás négy blokkra oszlik, mindegyikben öt mondat. **Szeretet-térkép:** a párod életének ismerete, például „Ismerem a párom jelenlegi legnagyobb stresszforrását.” **Megbecsülés:** hogy fel tudod-e idézni és ki is mondod-e, mit csodálsz benne („Gyakran kifejezem a páromnak a megbecsülésemet.”). **Odafordulás:** a kis hétköznapi jelzésekre adott válasz („Nem a telefonomat nézem, amikor a párom beszél hozzám.”). **Javítás:** hogyan tudtok enyhíteni és visszatalálni egy vita után („Vita után vissza tudunk találni egymáshoz.”). Ha az egyik blokk kilóg, érdemes először ott keresni, mi történik, mielőtt az összátlagból következtetsz. A pontszám a négy blokk átlagának átlaga, így mindegyik blokk egyforma súllyal számít, akkor is, ha az egyiknél keveset tudsz mondani. Fordított tétel nincs, minden állításnál az 5-ös a „teljesen igaz”.
 
+~~~ábra wheel
+cím: A kapcsolati alap négy része
+leírás: A mutató négy blokkja, egyenként öt állítással; a javítás besorolása itt saját csoportosítás, nem a Gottman-modell pontos másolata.
+szelet: Szeretet-térkép | a párod életének ismerete
+szelet: Megbecsülés | felidézed és kimondod, mit csodálsz benne
+szelet: Odafordulás | válasz a kis hétköznapi jelzésekre
+szelet: Javítás | visszatalálás egy vita után
+~~~
+
 Ez az önjellemzés a te nézőpontodból szól. Nem mutatja meg, hogy a párod hogyan látja ugyanezt, és nem méri a kapcsolat tényleges viselkedését, amit Gottman kutatásai laborban, kamerával rögzítve néztek. A tételek a modell elemeire íródtak, a Gottman Intézet saját kérdőívei jogvédettek, és ez nem azok másolata. Hogy a mi tételkészletünk mennyire mér ugyanazt, mint a kutatásokban használt módszerek, azt nem vizsgálták; erről nincs publikált adat.
 
 Közös kitöltésnél az eltérés a legértékesebb információ: ha mindketten kitöltitek, ne a két átlagot hasonlítsátok össze mint pontversenyt, hanem azt a tételt keressétek, amelyiknél a leginkább eltér a válaszotok, és kérdezzétek meg egymást, mire gondolt a másik. Ha az egyik fél elutasítóan reagál, vagy nem akar kitölteni, ne erőltesd: elég, ha a saját válaszaidról beszélsz („nekem ez hiányzik”), és nem arról, hogy a másik mit rontott el. Az itteni minták (házas, amerikai, nagyrészt heteroszexuális párok) szűk körűek: ne tekintsd normának, hogy egy kapcsolat milyen „kell legyen”.

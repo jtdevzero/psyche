@@ -77,6 +77,15 @@ Mindegyikben akad igazság; ott torzul, ahol a kérdezés elhalasztja azt, amit 
 
 A fenntartó kör egyik formája: a kutatás rövid távon megnyugtat, ezért tovább kutatsz, és a döntés elodázódik, ami miatt a nyomás nő. A másik forma: aki mindent megkérdez, a környezetében kevesebb bizalmat kap, ezért a vitái nehezebbek, és még többet kell indokolnia.
 
+~~~ábra cycle
+cím: A kutatás köre
+leírás: Egy lehetséges fenntartó kör, nem szabály: a kutatás megnyugtat, a döntés elodázódik, a nyomás nő, és újabb kutatás következik.
+lépés: Nagy tét | indoklás nélküli szabály vagy fontos döntés
+lépés: Kutatás | még egy forrás, még egy adat
+lépés: Megnyugvás | rövid távon enyhül a bizonytalanság
+lépés: Elodázott döntés | a nyomás nő, újabb kutatás kell
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** A kérdezés lehet a mélyebb megértés eszköze, de kapcsolatban a „miért?” sokszor számonkérésnek hangzik. Segít, ha előre jelzed: kíváncsi vagyok, nem kételkedem benned. Ha a kérdéseid miatt megfélemlítést vagy erőszakot tapasztalsz, az nem típuskülönbség: keress segítséget.

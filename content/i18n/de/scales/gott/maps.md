@@ -64,6 +64,16 @@ Dass die Landkarte veraltet ist, zeigt sich oft nach großen Veränderungen: neu
 
 [modell] Der Kreislauf: wenig neue Fragen → wenig neue Informationen → das Bild vom Partner wird zum „alten Film“ → das Gespräch wird langweiliger → noch weniger Fragen. Im umgekehrten Kreislauf öffnet eine neue Frage eine neue Geschichte, und diese bringt weitere Fragen hervor.
 
+~~~ábra cycle
+cím: Wie die Landkarte veraltet
+leírás: Theoretisches Modell. Wenige neue Fragen bringen wenig neue Information, das Bild vom Partner wird zum „alten Film“, das Gespräch wird langweiliger, und es gibt noch weniger Fragen. Eine neue Frage kann den Kreis in die Gegenrichtung lenken.
+ikon: kompasz
+lépés: Wenige neue Fragen | die Routine bleibt gleich
+lépés: Wenig neue Information | seine Welt verändert sich inzwischen
+lépés: „Alter Film“ | das Bild vom Partner veraltet
+lépés: Langweiligeres Gespräch | noch weniger Fragen
+~~~
+
 [kutatás] Laut Driver und Gottmans Untersuchung der Abendessenszeit von 2004 sagten alltägliche Verspieltheit und Begeisterung die positiven Merkmale des Streits voraus. Das Auffrischen der Liebeslandkarte kann in solchen alltäglichen Momenten geschehen. Gable und Kollegen (2006) untersuchten 79 Paare in einer Beziehung: Zwei Monate später hingen die Reaktionen auf Gespräche über positive Ereignisse enger mit dem Beziehungswohlbefinden und mit Trennungen zusammen als die Reaktionen auf negative Ereignisse. Die Anwesenheit bei guten Nachrichten kann also Teil der Landkarte sein: Du kannst nicht nur nach Sorgen, sondern auch nach Freuden fragen.
 
 ## Lebensbereiche

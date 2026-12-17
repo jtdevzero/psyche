@@ -139,6 +139,16 @@ The schema can often be noticed only from outside, from the signals of the peopl
 
 We average the six-point answers; 2.7 and 4.3 are this site's own band limits, not clinical thresholds.
 
+~~~ábra bands
+cím: Reading bands for the self-sacrifice average
+leírás: The page's own reading limits, not a clinical threshold or a published norm: 2.7 and 4.3 divide the 1–6 range into a lower and an upper third. The share of 5–6 answers is a supplementary indicator, not a cut-off.
+min: 1
+max: 6
+sáv: 2.7 | low | below 2.7
+sáv: 4.3 | medium | 2.7–4.3
+sáv: 6 | high | above 4.3
+~~~
+
 **Low.** You can help, and you can also represent your own needs. This does not mean you never sacrifice: the choice is yours.
 
 **Medium.** In certain relationships or roles (family, work) caring weighs on you more. It is worth looking at where the imbalance is greatest.

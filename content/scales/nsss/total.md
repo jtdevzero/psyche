@@ -34,6 +34,15 @@ Vágyat és testi működést nem mér. Az appban erre a férfiaknak szóló IIE
 
 Egy tipikus lánc ilyen. A mindennapi fáradtság és a rutin miatt ritkább az együttlét. A ritkább együttlét miatt nehezebb az önfeledtség. Ha az önfeledtség hiányzik, a másik tevékenysége is kevésbé tűnik jónak, és a beszélgetés a témáról elmarad. Az elmaradt beszélgetés pedig megerősíti a „már nem olyan, mint régen” érzést.
 
+~~~ábra cycle
+cím: Egy tipikus lánc
+leírás: Egy lehetséges lánc a szövegből, nem szabály; nálad másként is alakulhat.
+lépés: Fáradtság és rutin | ritkább az együttlét
+lépés: Nehezebb az önfeledtség | a másik tevékenysége is kevésbé tűnik jónak
+lépés: Elmarad a beszélgetés | a témáról nem esik szó
+lépés: „Már nem olyan, mint régen” | megerősödik az érzés
+~~~
+
 [kutatás] Beaulieu és munkatársai 145 hosszú távú pár (vegyes nemű és vegyes nemi összetételű párok) három időpontban, 13 hónapon át gyűjtött adatai szerint a közelséget kifejező viselkedések és a szexuális, valamint a kapcsolati elégedettség kétirányú kapcsolatban álltak: a nagyobb közelség később nagyobb elégedettséggel járt együtt, és a nagyobb elégedettség későbbi közelséggel is. Vasconcelos és munkatársai 63 vizsgálatot áttekintő szisztematikus összefoglalója szerint a szexuális egészség mutatói következetesen együtt jártak az alacsonyabb depresszióval és szorongással, valamint a nagyobb életminőséggel és életelégedettséggel.
 
 [magyarázat] Ezek az eredmények összefüggést mutatnak, nem bizonyítják, hogy az egyik okozza a másikat, és párokon, nem egyedül élőkön készültek. Az elégedettség tehát a kapcsolat és a jóllét része, de nem az egyetlen mérce, és nem is kötelező cél.

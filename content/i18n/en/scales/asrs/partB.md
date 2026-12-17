@@ -48,6 +48,15 @@ The items of Part B describe finer situations than Part A: they ask not about ab
 
 It is triggered most by a noisy, open space, a long meeting, standing in line and a festive gathering. The cycle: restlessness cuts into the conversation, shame comes after the interruption, and the next time the effort brings even more tension. Someone who withdraws tries in fewer situations, and their room to move gets smaller.
 
+~~~ábra cycle
+cím: The cycle of restlessness
+leírás: One possible course, not a rule: restlessness cuts into the conversation, shame follows the interruption, and next time the effort brings even more tension.
+lépés: Restlessness | cuts into the conversation
+lépés: Shame | after the interruption
+lépés: Effort | the next time
+lépés: More tension | the effort brings even more
+~~~
+
 ## Life areas
 
 **Relationship.** Interrupting and inattentive listening can feel like an insult. **Work.** The meeting and the noisy office are the hardest. **Friends.** Talking momentum gives liveliness, but can overpower the quieter ones. **With yourself.** Difficulty relaxing can turn even free time into a task.

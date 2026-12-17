@@ -69,6 +69,15 @@ Die Frage kommt schärfer hervor an Jahrestagen, beim Umzug, nach einer Trennung
 
 [modell] Ein Kreislauf: Vergleich, Gefühl des Mangels, sich verengende Aufmerksamkeit auf den Mangel, noch größeres Mangelgefühl. Der andere: bemerkte gute Dinge, Dankbarkeit, mehr Verbindungen, größere Zufriedenheit.
 
+~~~ábra cycle
+cím: Der Kreislauf des Vergleichens
+leírás: Ein möglicher Kreislauf, keine Regel: Der Vergleich weckt ein Gefühl des Mangels, die Aufmerksamkeit verengt sich auf das Fehlende, und das Mangelgefühl wächst.
+lépés: Vergleich | das eigene Leben an dem anderer gemessen
+lépés: Mangelgefühl | etwas erscheint weniger
+lépés: Verengte Aufmerksamkeit | du achtest auf das Fehlende
+lépés: Größeres Mangelgefühl | noch mehr Vergleichen folgt
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Ein großer Teil des Gesamtbildes kommt aus deinen Beziehungen.

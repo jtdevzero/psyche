@@ -16,6 +16,14 @@ updated: 2026-12-15
 
 [modell] A Thomas–Kilmann-modell egyik tengelye az önérvényesítés: mennyire állsz ki a saját ügyedért egy nézeteltérésben. A felületen ez nem külön kérdéscsoport, hanem származtatott szám: a versengő és az együttműködő mód átlagából kivonjuk az elkerülő és az alkalmazkodó mód átlagát. Az eredmény −4 és +4 között mozog; pozitív érték azt jelzi, hogy a határozottabb módokat többször jelölted meg.
 
+~~~ábra flow
+cím: Hogyan jön ki az önérvényesítés-index
+leírás: A felületen származtatott szám: a versengő és az együttműködő mód átlagából kivonjuk az elkerülő és az alkalmazkodó mód átlagát; a kompromisszum nem számít bele.
+lépés: Határozott módok | versengő és együttműködő átlaga
+lépés: Visszafogott módok | elkerülő és alkalmazkodó átlaga
+lépés: Különbség | −4 és +4 között
+~~~
+
 [magyarázat] Egy arányt kapsz, a válaszaid hajlását: bátorságról, hozzáértésről vagy helyes viselkedésről a szám nem szól.
 
 [kérdés] Melyik helyzetben vagy ma határozottabb, mint egy évvel ezelőtt, és melyikben kevésbé?
@@ -85,6 +93,16 @@ Az önérvényesítés a tétnél, az időnyomásnál, a hatalmi különbségné
 ## Alacsony, közepes és magas pontszám {d}
 
 A −1 és +1 vágópont helyi megállapodás, publikált küszöb nincs mögötte.
+
+~~~ábra bands
+cím: Az index három olvasata
+leírás: Helyi megállapodás, nem publikált küszöb: −1 alatt alacsony, −1 és +1 között közepes, +1 fölött magas az önérvényesítés-index.
+min: -4
+max: 4
+sáv: -1 | Alacsony | −1 alatt
+sáv: 1 | Közepes | −1 és +1 között
+sáv: 4 | Magas | +1 fölött
+~~~
 
 **Alacsony (−1 alatt).** Az elkerülő és az alkalmazkodó módot jelölted meg gyakrabban. Ez lehet óvatosság, bölcs válogatás is; érdemes megnézni, hogy van-e olyan helyzet, ahol hiányzik a hangod.
 

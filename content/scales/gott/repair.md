@@ -64,6 +64,15 @@ Az utolsó gondolat nem alaptalan: a szünet akkor jó, ha vissza is tértek hoz
 
 A javítás legnehezebb ott, ahol sok az összekuszált téma (pénz, rokonok, házimunka), amikor késő van, vagy mindketten fáradtak, illetve ha az előző vita nem zárult le. Fenntartó kör: ha a gesztust elutasítod, a párod legközelebb kevésbé próbálkozik, és a vita lezáratlan marad. A másik kör az ál-javítás: gyors „bocsi”, hogy vége legyen, ami a sérelmet nem érinti, és így a téma visszatér.
 
+~~~ábra cycle
+cím: Amikor a javítás elmarad
+leírás: Egy lehetséges kör, nem szabály. Ha a gesztust elutasítod, a párod legközelebb kevésbé próbálkozik, és a vita lezáratlan marad.
+lépés: Javítási kísérlet | tréfa, „bocs”, rövid szünet
+lépés: Elutasítás | a gesztus nem talál fogadásra
+lépés: Kevesebb próbálkozás | a másik legközelebb visszafogottabb
+lépés: Lezáratlan vita | a feszültség megmarad
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** A javításnak itt van a leglátványosabb szerepe, de a szokások a hétköznapi apróságokban formálódnak.

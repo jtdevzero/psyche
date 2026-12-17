@@ -25,6 +25,15 @@ Die Skala zeigt nicht, woher deine Energie kommt und auch nicht, was sie dich ko
 
 [modell] Begeisterung lässt sich auch als Kreislauf verstehen. Du machst dich auf etwas zu, die Tätigkeit gibt etwas zurück (Freude, Fortschritt, die Reaktion anderer), dadurch hast du mehr Energie, und der nächste Schritt fällt leichter. Der Kreislauf kann natürlich unterbrochen werden: Erschöpfung, Verlust, eintönige Arbeit oder ein dauerhaft ablehnendes Umfeld bremsen ihn.
 
+~~~ábra cycle
+cím: Der Kreislauf der Begeisterung
+leírás: Eine mögliche Sichtweise, keine Regel. Du brichst auf, die Tätigkeit gibt etwas zurück, du hast mehr Energie, und der nächste Schritt fällt leichter; Erschöpfung, Verlust oder monotone Arbeit können ihn unterbrechen.
+lépés: Du brichst auf | auf etwas zu
+lépés: Rückmeldung | Freude, Fortschritt, Reaktionen anderer
+lépés: Mehr Energie | die Tätigkeit gibt etwas zurück
+lépés: Leichterer nächster Schritt | der Kreis beginnt von vorn
+~~~
+
 [kutatás] Nach Fredricksons (2004) Broaden-and-Build-Theorie erweitern positive Emotionen wie Freude oder Interesse das momentane Repertoire an Gedanken und Handlungen und bauen dadurch mit der Zeit Ressourcen auf. Die Theorie handelt nicht von der VIA-Stärke Begeisterung, beschreibt aber dieselbe Bewegung: Energie und Freude sind nicht nur eine Folge, sondern auch ein Werkzeug.
 
 [kutatás] In einer spanischen Querschnittsstudie (Soria-Reyes et al., 2023; 117 Frauen mit Brustkrebs) waren Begeisterung und Hoffnung unter den VIA-IS-Stärken die beiden stärksten Prädiktoren der Lebenszufriedenheit. Das ist eine kleine, besondere Stichprobe und ein Querschnittsbefund: Die Richtung des Zusammenhangs zeigt er nicht.

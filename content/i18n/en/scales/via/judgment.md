@@ -27,6 +27,14 @@ Three statements based on self-report are different from a thinking test. Toplak
 
 [modell] Judgment consists of three moves: you stop before the quick answer, you take up the other perspective, and you let new information modify your opinion. The third is the hardest, because by then the first impression is already ours, and we want to defend it.
 
+~~~ábra flow
+cím: The three moves of judgment
+leírás: Judgment has three moves: you pause before the quick answer, take up the other point of view, and let new information change your opinion. The third is the hardest.
+lépés: Pausing | you don't give a quick answer at once
+lépés: Other viewpoint | you check how someone else sees it
+lépés: Revising | new information changes your opinion
+~~~
+
 [kutatás] Mellers and colleagues (2015) followed in forecasting tournaments who can estimate geopolitical events accurately. The best were selected as "superforecasters," and their accuracy persisted from year to year. The authors found four intertwined explanations: cognitive abilities and style, task-specific skills, motivation and engagement, and an enriched environment. In their view superforecasters can partly be discovered and partly developed.
 
 [magyarázat] As an everyday message: good judgment is not merely a given. It is also a practiced habit built on feedback, and in your case too it can be strengthened. The material of the tournaments is of course a narrow area, and does not reflect private-life dilemmas.

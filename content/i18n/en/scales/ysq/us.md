@@ -27,6 +27,15 @@ The score is not the same as the clinical concept of perfectionism, and it does 
 
 The most important feature of the schema is that the standard can never be met for good. When you reach a goal, the standard slides higher, and instead of relief the next demand appears. So success is not a resting point but another starting point.
 
+~~~ábra flow
+cím: The sliding standard
+leírás: The schema's feature is that the standard can never be met for good: after a goal is reached it moves up, and a new demand appears instead of relief.
+ikon: lanc
+lépés: Goal reached | the work succeeds
+lépés: The standard moves up | success is not a resting point
+lépés: A new demand | instead of relief
+~~~
+
 [példa] Someone works on a presentation for months, and it finally goes well. The feedback is kind, but all they see is an overlooked formatting error on the third slide. On the way home it does not occur to them that they did well, only that "next time this must not happen."
 
 [kutatás] A 2024 meta-analysis summarized 30 studies (37 samples, 15,072 participants in total) on perfectionistic self-presentation, meaning the wish to appear perfect. According to the authors, this crosses diagnostic boundaries: the strongest links were with social anxiety, depression and vulnerable narcissism, and smaller ones with grandiose narcissism and anorexia nervosa. They distinguished between appearing perfect, avoiding the appearance of imperfection and concealing imperfections. These associations do not prove the direction of causes.
@@ -134,6 +143,16 @@ It most often appears in evaluative situations: an exam, a work handover, a perf
 **Overcompensation.** You project the standard onto others: you are critical of your family and colleagues, and you want to check everything. The people around you become tired and defensive.
 
 The maintaining cycle: the drive brings a good result for a while, and the result confirms that the standard "works." The price is exhaustion, neglected relationships and less joy, and the schema answers these with more drive.
+
+~~~ábra cycle
+cím: The cycle of driving yourself
+leírás: One possible cycle: the drive brings a good result, the result confirms the standard, the price is exhaustion and less joy, and the schema responds with more drive.
+ikon: lanc
+lépés: Drive | reaching the standard
+lépés: Good result | the standard "works"
+lépés: Exhaustion | less joy, neglected relationships
+lépés: More drive | the schema's answer
+~~~
 
 [kutatás] A 2024 meta-analysis (83 articles, 32,304 adult participants) found that perfectionistic concerns had a moderate negative association with self-esteem (r = –0.42), while striving showed a negligibly small positive one (r = 0.06). This suggests that striving in itself was not linked to lower self-esteem; the trouble lies rather where your self-esteem depends on reaching the goal and every mistake counts as a threat.
 

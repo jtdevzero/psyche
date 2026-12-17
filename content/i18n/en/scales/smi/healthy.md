@@ -25,6 +25,15 @@ What it leaves out is what you actually do, and what others see in you. It is a 
 
 [modell] The way the mode works can be described in three steps. First you perceive what is going on inside you: the tiredness, the tension, the sadness or the longing. Second you interpret it: which part's voice this is, what it points to, what it would ask for. Third you act: you rest, ask, set a boundary, or take something on because you decided to. Bodily signals are the raw information here: a tightening stomach, heavy eyelids, a sudden surge of anger. Healthy functioning does not mean you do not feel these, but that there is someone who listens to them.
 
+~~~ábra flow
+cím: The three steps of the Healthy Adult
+leírás: A theoretical model, not a measured value: you notice what is going on inside you, interpret it, then act.
+ikon: kompasz
+lépés: You notice | tiredness, tension, sadness, desire
+lépés: You interpret | which part is speaking, what it would ask for
+lépés: You act | rest, ask, set a boundary
+~~~
+
 [kutatás] Yakın and Arntz conducted in-depth interviews with ten participants who had a relatively strong Healthy Adult mode. The participants were selected so that they scored high on questionnaires measuring positive emotions and life satisfaction, and low on those measuring early maladaptive schemas and symptoms. The interviewees were asked to help with the child modes shown in pictures. Three main themes emerged: the bond between the Healthy Adult and the vulnerable child modes, the balance between expressing and holding back adult and childlike emotions, and the struggle with demanding, critical voices and with maladaptive coping modes. According to the authors, the relationship runs both ways: the adult gives care and protection to the child modes, and they in turn fill the adult with spontaneity and happiness.
 
 [magyarázat] This is a small, purposively selected qualitative sample, so it cannot be generalized. It shows only that the functioning of the Healthy Adult can be described with concrete moves: it goes close to the vulnerable part, weighs speaking up against holding back, and does not let the harsh voice dictate.
@@ -122,6 +131,18 @@ Social and financial circumstances matter too. Where saying "no" brings sanction
 ## Low, medium and high scores {d}
 
 The interface drew the bands at averages of 2, 3, 4 and 5. This is its own decision: there is no population comparison or clinical cutoff behind it.
+
+~~~ábra bands
+cím: The bands of the Healthy Adult average
+leírás: A local grouping, not a clinical threshold: on the 1–6 average the bands are drawn at 2, 3, 4 and 5.
+min: 1
+max: 6
+sáv: 2 | Very low | up to 2
+sáv: 3 | Low | 2–3
+sáv: 4 | Medium | 3–4
+sáv: 5 | High | 4–5
+sáv: 6 | Very high | above 5
+~~~
 
 **Very low and low (below 3).** The caring, boundary-keeping inner voice has hardly spoken in half a year. This is not a sign of a deficiency in you: the period may have been too hard, your roles may demand a lot, or familiar patterns may have stood in the way of learning. The item-by-item pattern is more useful than the average here: you may know your needs but be unable to say no.
 

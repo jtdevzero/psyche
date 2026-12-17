@@ -66,6 +66,16 @@ The EOT lives mainly in stress, under time pressure, in arguments, and in conver
 
 [modell] The cycle closes like this: someone tells a hard experience, I offer a solution, they feel I did not listen, and withdraw. From this I conclude that emotional conversation is not useful, and next time I switch to solutions even faster.
 
+~~~ábra cycle
+cím: When the solution drowns out listening
+leírás: One possible cycle: you offer a solution, the other doesn't feel heard, and you switch to solutions even faster next time.
+ikon: kor
+lépés: Hard experience | someone shares it
+lépés: Solution | you give advice
+lépés: Not heard | the other withdraws
+lépés: "Not useful" | next time you switch to solutions even faster
+~~~
+
 [kutatás] In the labelling experiments (Lieberman and colleagues), putting feelings into words reduced tension, yet the participants did not believe in advance that this would help.
 
 [magyarázat] It is conceivable that for people prone to the EOT, emotional work seems "useless" even with good intentions, while it can measurably ease things.

@@ -40,7 +40,26 @@ A közös emberi tapasztalat valójában egy figyelmi mozdulat. Amikor valami f�
 
 A kör a következőképp zajlik. Kiváltó helyzet: elromlik valami, ami fontos volt. Első gondolat: „ez rajtam múlt". Ha ezután az jön, hogy „ez másoknak is megesik, ez ismerős emberi helyzet", a szégyen és a feszültség csökkenhet, sokaknál lazulhat a váll és a has környéke, a légzés mélyebbé válhat (ez gyakori leírás, nem mért adat). Ilyenkor könnyebb megtenni a következő lépést: elmondani valakinek, újrapróbálni vagy javítani. A következmény többnyire kevesebb elrejtőzés és több kapcsolat. A kudarcot az emberi tapasztalat részeként láthatod, így a következő kudarc is kevésbé fenyeget.
 
+~~~ábra flow
+cím: Amikor a tágabb kép megjelenik
+leírás: Egy lehetséges lefutás, nem szabály: ha a „ez rajtam múlt” mellé a „ez másoknak is megesik” gondolat társul, a szégyen enyhülhet, és könnyebb a következő lépés.
+lépés: Kiváltó helyzet | elromlik valami, ami fontos volt
+lépés: Első gondolat | „ez rajtam múlt”
+lépés: Tágabb kép | „ez másoknak is megesik”
+lépés: Enyhülő szégyen | kisebb feszültség
+lépés: Következő lépés | elmondod valakinek, újrapróbálod vagy javítod
+~~~
+
 A másik kör fordított előjelű: a „csak velem történik ez" gondolat szégyent szül, a szégyen elhallgatást, az elhallgatás pedig azt a benyomást erősíti, hogy a többiek nem küzdenek. Erről a párról (az elszigeteltség oldaláról) a [scs.IS](scs.IS) fejezet szól részletesen.
+
+~~~ábra cycle
+cím: A „csak velem történik ez” köre
+leírás: Egy lehetséges fordított kör, nem szabály: a „csak velem történik ez” gondolat szégyent szül, a szégyen elhallgatást, az elhallgatás pedig azt a benyomást erősíti, hogy a többiek nem küzdenek.
+lépés: „Csak velem történik ez” | az elszigetelő gondolat
+lépés: Szégyen | a nehézség titokká válik
+lépés: Elhallgatás | nem mondod el senkinek
+lépés: Úgy tűnik, a többiek nem küzdenek | az elszigeteltség érzése erősödik
+~~~
 
 [kutatás] Leary és munkatársai 2007-ben öt vizsgálatban nézték, hogyan kezelik az önegyüttérző emberek a kellemetlen eseményeket. Az utolsó vizsgálatban kísérletileg hoztak létre önegyüttérző szemléletet, és azt találták, hogy ennek hatására az emberek elismerték a saját szerepüket a negatív eseményekben anélkül, hogy elöntötték volna őket a negatív érzelmek. A szerzők szerint az önegyüttérzés más, és bizonyos esetekben előnyösebb hatású az önbecsüléshez képest.
 

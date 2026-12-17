@@ -87,6 +87,16 @@ Die Reaktion wird durch Unsicherheit, Kritik, Verlust, Zeitdruck, Konflikt und K
 
 **Sorgen und Vermeiden.** Um die Anspannung zu vermeiden, bringt das Aufschieben oder Vermeiden der Situation Erleichterung, was das Vermeiden verstärkt. Der Kreislauf verengt das Leben.
 
+~~~ábra cycle
+cím: Der Kreislauf aus Sorge und Vermeidung
+leírás: Wer die Situation aufschiebt oder meidet, um der Anspannung zu entgehen, findet Erleichterung, die die Vermeidung verstärkt; der Kreislauf verengt das Leben.
+ikon: kor
+lépés: Sorge | Anspannung vor der Situation
+lépés: Vermeidung | aufschieben oder auslassen
+lépés: Erleichterung | die Anspannung lässt nach
+lépés: Stärkere Vermeidung | der Kreislauf verengt das Leben
+~~~
+
 **Grübeln.** Das Wiederholen negativer Gedanken scheint eine Zeit lang eine Lösung zu sein, verlängert aber die schlechte Stimmung.
 
 **Selbstkritik.** Der Gedanke „Warum bin ich so?“ schafft neue Anspannung, die die Empfindlichkeit erhöht.

@@ -62,6 +62,16 @@ Hogy nálad miért jellemző az elterelés, nem derül ki a kérdőívből. Töb
 
 Leginkább határidős munkában, ügyeletben, kisgyerek mellett, sportban, versenyen és konfliktus alatt jelentkezik. Fenntartó kör: kellemetlen jel → elterelés → átmeneti enyhülés → a jel később erősebben tér vissza → újabb elterelés. A másik irány az „erőből átlépés”, ahol a teljesítmény ideig-óráig jó, aztán betegség, sérülés vagy kiégés jön. Az is előfordul, hogy az érzelmi feszültséget testi jelként nem veszed észre, és csak a hirtelen indulat vagy sírás mutatja meg.
 
+~~~ábra cycle
+cím: Az elterelés fenntartó köre
+leírás: Egy lehetséges kör: az elterelés átmeneti enyhülést ad, de a jel később erősebben tér vissza, és újabb elterelés következik.
+ikon: hullam
+lépés: Kellemetlen jel | feszültség, fáradtság
+lépés: Elterelés | képernyő, munka, étel
+lépés: Átmeneti enyhülés | a megkönnyebbülés jutalom
+lépés: Erősebb visszatérés | a jel később hangosabb
+~~~
+
 ## Életterületek
 
 **Munka.** A rendszeres szünetek kihagyása, a fájdalomcsillapítóval való átlendülés. **Sport.** Az edzőtermi „nincs fájdalom, nincs fejlődés” mentalitás; a sérülés és a megerőltetés megkülönböztetése. **Család.** A betegség vagy fáradtság elhallgatása a többiek érdekében. **Szabadidő.** A képernyő, az étel, az alkohol vagy a görgetés mint automatikus tompítás; ha ezek már az elterelés szinte egyetlen formái, érdemes figyelni rájuk.

@@ -31,6 +31,15 @@ The items ask about a "partner sexual relationship" and about "sexual life". Do 
 
 Satisfaction usually has several strands. One is physical functioning: if arousal, desire, maintaining arousal or fulfilment is shaky, satisfaction may fall as well. The second is the relationship: trust, needs that have been spoken aloud, how seen you feel. The third is comparison: what you consider "enough", who you measure yourself against, what you have read or seen. The fourth is your state in the moment: exhaustion, stress, sleep, medications.
 
+~~~ábra wheel
+cím: The four threads of satisfaction
+leírás: Satisfaction usually has several threads: bodily function, the relationship, comparison and the current state. A theoretical frame, not a measured value.
+szelet: Bodily function | arousal, desire, maintenance, fulfilment
+szelet: Relationship | trust, spoken needs, feeling seen
+szelet: Comparison | what you consider enough, who you compare with
+szelet: Current state | exhaustion, stress, sleep, medication
+~~~
+
 [kutatás] In an eighteen-month follow-up study of 87 people, sexual and relationship satisfaction changed together, and part of the change was explained by the quality of intimate communication; the author could not confirm the causal direction in one of the cases (Byers, 2005). In a thirteen-month study of 145 couples, behaviours expressing intimacy and sexual and relationship satisfaction reinforced each other (Beaulieu et al., 2023).
 
 [magyarázat] These are results about couples and groups, and they say nothing precise about you. They do, however, confirm that talking and tenderness are part of sex life, not merely its companions.
@@ -77,6 +86,17 @@ A change usually comes first: a newborn, a hectic period at work, illness, a new
 ## Low, medium and high scores {d}
 
 We drew the four ranges (2-3, 4-5, 6-7, 8-10) in proportion to the possible sums; they do not come from the clinical literature, and with two items they are coarse to begin with.
+
+~~~ábra bands
+cím: The four bands of overall satisfaction
+leírás: A local convention, not a published cut-off: the total of the two items runs from 2 to 10; 2–3 low, 4–5 medium, 6–7 good, 8–10 high. With only two items the bands are coarse.
+min: 2
+max: 10
+sáv: 4 | Low | 2–3
+sáv: 6 | Medium | 4–5
+sáv: 8 | Good | 6–7
+sáv: 10 | High | 8–10
+~~~
 
 **Low (2-3).** You have been dissatisfied lately. This is a value, not a verdict: it is worth looking at which strand is the most lacking (body, relationship, expectations, state in the moment). If your physical functioning worries you too, a family doctor, a urologist or a sex therapist is a good first step.
 

@@ -27,6 +27,16 @@ The essence of the pattern is the direction of motivation. For someone who react
 
 One possible cycle: they deliver for others, so they get reinforcement, so they take on even more, while their own affairs slide back, which can lead to resentment. The resentment does not always show, but the tension grows, and one day it unexpectedly breaks out: even a small request can be enough for someone to say no, which had never happened before.
 
+~~~ábra cycle
+cím: Delivering for others, putting off my own
+leírás: One possible cycle: you deliver for others, get confirmation, take on even more, your own matters slip back, resentment grows, and at a small request you suddenly say no.
+lépés: Delivers for others | external expectation drives you
+lépés: Gets confirmation | so takes on even more
+lépés: Own matters slip | your own plan fades away
+lépés: Resentment | tension grows
+lépés: A sudden no | at a small request it spills over
+~~~
+
 [kutatás] According to a meta-analysis (184 data sets) that examined self-determination theory in health contexts, outcomes are better where motivation is autonomous and where basic psychological needs are satisfied (Ng et al., 2012).
 
 [magyarázat] This adds nuance to the picture: outer pressure can get you started, but in the long run it helps if the goal becomes your own. So with the Obliger pattern the task is not to be hard on yourself, but to find an outer handhold and a real reason of your own alongside your own goal.

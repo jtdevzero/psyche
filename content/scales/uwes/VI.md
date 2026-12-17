@@ -125,6 +125,16 @@ A lendületet a hosszú határidő, a sürgős átszervezés, a konfliktus vagy 
 
 A lendület alskálán a felület nem ad saját sávot. A következő három tartományt a 0–6 átlaghoz a teljes skála tájékozódó értékeiből (2,88 és 4,66) vettük át, nem alskála-normákból.
 
+~~~ábra bands
+cím: A lendület tájékozódó tartományai
+leírás: A 0–6 átlag három tartománya: 2,88 vagy alatta alacsony, 2,88 és 4,66 között közepes, 4,66 fölött magas. A határok a teljes skála külföldi mintából származó tájékozódó értékei, nem alskála-normák és nem magyar adatok.
+min: 0
+max: 6
+sáv: 2,88 | Alacsony | 2,88-ig
+sáv: 4,66 | Közepes | 2,88–4,66
+sáv: 6 | Magas | 4,66 fölött
+~~~
+
 **Alacsony (2,88 vagy alatta).** Az energiád a munka közben gyakran fogy, a reggelek nehezek. Ez lehet a pillanatnyi túlterheltség jele is.
 
 **Közepes (2,88 fölött, 4,66-ig).** Vannak jó és vannak nehéz napok, a tartalékod többnyire elegendő.

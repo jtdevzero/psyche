@@ -110,6 +110,16 @@ A gondolatok ismerősek lehetnek, és nem biztos, hogy igazak. A „nem szán r�
 
 A határok helyi megállapodások, nem normák.
 
+~~~ábra bands
+cím: A minőségi idő három tartománya
+leírás: Helyi megállapodás, nem publikált határérték: 0–3 pont ritka, 4–8 közepes, 9–12 gyakori. Egyik tartomány sem érték vagy hiba; az öt nyelv összege a kényszerválasztás miatt mindig 30.
+min: 0
+max: 12
+sáv: 4 | Ritka | 0–3
+sáv: 9 | Közepes | 4–8
+sáv: 12 | Gyakori | 9–12
+~~~
+
 **Ritka (0–3).** A közös idő ritkán lett az első választásod. Lehet, hogy más csatornák erősebbek, vagy hogy az együttlét nálad most nem hiányzik.
 
 **Közepes (4–8).** A figyelem és a közös idő fontos, de nem az egyetlen lényeges dolog. Ez a skála középső tartománya: ha mind a tizenkét párban találomra választanál, kb. 6 lenne az átlagos pontszám.

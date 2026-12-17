@@ -27,6 +27,14 @@ The three sentences ask at the same time about your way of thinking and about th
 
 [modell] Creative thinking is often described as two movements: first many possibilities appear, then you select and develop the usable one. The first phase is free association, the second is weighing up. Someone who only does the first collects many half-finished ideas; someone who only does the second works precisely, but without novelty.
 
+~~~ábra flow
+cím: Two moves: many ideas, then selection
+leírás: A theoretical model, not a measured value: first many possibilities appear, then you choose and develop the usable one.
+ikon: lampa
+lépés: Many possibilities | free association
+lépés: Selecting and developing | weighing
+~~~
+
 [kutatás] According to the review by Beaty and colleagues (2016), in different creative tasks, from unusual-uses ideas to musical improvisation, two networks of the brain, the system that supports self-generated thinking and the one that governs goal-directed attention, work together. This review is not about your questionnaire score.
 
 [magyarázat] What this means in everyday terms: a creative idea does not come from a lack of discipline, but from the alternation of free and consciously directed thinking. Your three answers show only how familiar this way of working feels to you.
@@ -92,6 +100,16 @@ Maintaining cycle: fearing criticism, you hold your ideas back, so you get no us
 ## Low, medium and high scores {d}
 
 No cut-off has been published for this strength. If you still want to put the sum between three and fifteen into words, three broad bands may help; I drew these myself, and they do not appear in the manuals.
+
+~~~ábra bands
+cím: The bands of the Creativity total
+leírás: The site's own broad grouping, not found in the manuals: on the 3–15 total, 3–7 is subdued, 8–11 moderate, 12–15 high.
+min: 3
+max: 15
+sáv: 7 | Subdued | 3–7
+sáv: 11 | Moderate | 8–11
+sáv: 15 | High | 12–15
+~~~
 
 **Reserved sum (3–7).** The description fits you less. This is not a lack: it may be that brainstorming is not your terrain in everyday life, or that you call it something else.
 

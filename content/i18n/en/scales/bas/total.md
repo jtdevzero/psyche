@@ -105,6 +105,16 @@ You may feel worse in your body in a swimsuit, in a photo, at a medical examinat
 
 I drew three bands around the averages of three and four; these are this page's solutions, not from a study.
 
+~~~ábra bands
+cím: The three bands of body appreciation
+leírás: A local grouping, not a cut-off taken from a study: below 3 a tense, distant relationship, between 3 and 4 mixed, from 4 accepting. The average runs from 1 to 5.
+min: 1
+max: 5
+sáv: 3 | Tense, distant | below 3
+sáv: 4 | Mixed | 3–4
+sáv: 5 | Accepting | 4 and up
+~~~
+
 **Critical (below 3).** Most of the statements are true rarely or only sometimes. Your relationship with your body is at the moment rather tense or distant. This does not mean illness.
 
 **Mixed (between 3 and 4).** On some days or in some situations you respect your body, at other times it is harder. Look at which of your answers pulls the average down.

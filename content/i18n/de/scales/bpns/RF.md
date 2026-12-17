@@ -71,6 +71,15 @@ Den Gedanken der letzten Art solltest du ernst nehmen: Wenn er oft wiederkehrt, 
 
 [modell] Auslösen können Gruppenveranstaltungen, eine unbeantwortete Nachricht, ein Zeichen des Verdrängtwerdens (eine übergangene Einladung), ein distanzierter Ton und der Anblick der Beziehungen anderer in den sozialen Medien. Der aufrechterhaltende Kreislauf: Du fühlst dich ausgeschlossen, ziehst dich zurück, man sieht weniger von dir, deshalb gibt es weniger gemeinsame Erlebnisse, und das bestätigt den ursprünglichen Gedanken.
 
+~~~ábra cycle
+cím: Der Kreislauf, der das Ausgeschlossensein aufrechterhält
+leírás: Ein möglicher Verlauf, ein theoretisches Modell, keine Regel; bei dir kann es anders laufen.
+lépés: Du fühlst dich ausgeschlossen | eine übergangene Einladung, eine unbeantwortete Nachricht
+lépés: Du ziehst dich zurück | du gehst seltener auf andere zu
+lépés: Weniger gemeinsame Erlebnisse | andere sehen weniger von dir
+lépés: Der Gedanke bestätigt sich | der ursprüngliche Gedanke wird stärker
+~~~
+
 ## Lebensbereiche
 
 **Arbeit.** Ausgelassen werden bei gemeinsamen Mittagessen und bei Informationen; im Homeoffice die Unsichtbarkeit.

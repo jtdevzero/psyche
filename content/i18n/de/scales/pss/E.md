@@ -58,6 +58,15 @@ Das Bedürfnis nach Kompetenz und Sicherheit rückt in den Vordergrund. Der inne
 
 Eine neue Aufgabe, eine Veränderung, eine Bewertungssituation oder etwas, bei dem du früher gescheitert bist. Aufrechterhaltender Kreislauf: Wegen des Zweifels vermeidest du, wegen der Vermeidung gibt es keine bestärkende Erfahrung. Auch Überkompensation ist möglich: Du kontrollierst alles hundertfach, um die Unsicherheit zu verdecken.
 
+~~~ábra cycle
+cím: Der Kreislauf aus Zweifel und Vermeidung
+leírás: Ein aufrechterhaltender Kreislauf: Der Zweifel führt zur Vermeidung, die Vermeidung lässt keine bestätigende Erfahrung zu, und das führt zurück zum Zweifel. Ein möglicher Verlauf.
+ikon: kor
+lépés: Zweifel | vor einer neuen Aufgabe, Bewertung oder Veränderung
+lépés: Vermeidung | du ziehst dich zurück oder schiebst auf
+lépés: Keine bestätigende Erfahrung | es zeigt sich nicht, dass du es könntest
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Wer den eigenen Entscheidungen nicht traut, fragt viel oder überlässt alles dem anderen, und der Partner kann das mit der Zeit als Last empfinden. **Arbeit.** Bei einer neuen Rolle, einer Beförderung und einer Führungsaufgabe verstärkt sich der Zweifel oft, er kann aber auch in der Routinearbeit auftreten. **Gesundheit.** Bei der Änderung von Gewohnheiten (Bewegung, Schlaf, Rauchen) spielt es eine große Rolle, ob du glaubst, dass es klappt, und auch nach einem Rückfall ist es nicht gleichgültig, ob du ihn als Misserfolg oder als Lehre siehst. **Familie.** Als Elternteil kann die Frage „mache ich es richtig?“ sehr stark sein.

@@ -29,6 +29,16 @@ The PEDT and the ejaculatory latency time (IELT, the time from penetration to ej
 
 For many people this cycle runs like this. An earlier occasion ended faster than you would have liked. Before the new occasion you are more tense. The tension and the monitoring further reduce perception, ejaculation is again quick, and before the next one the burden is even greater. At the end of it all comes the thought: "there's something wrong with me", which makes the next occasion even harder.
 
+~~~ábra cycle
+cím: The cycle of performance awareness
+leírás: One possible course, not a rule and not a diagnosis: after a quick occasion, tension and monitoring reduce sensing, which leads again to a quick climax and an even heavier load.
+lépés: Quick occasion | it ended sooner than you wanted
+lépés: Tension | before the next occasion
+lépés: Monitoring | sensing decreases
+lépés: Quick climax | again
+lépés: Heavier load | "something is wrong with me"
+~~~
+
 [kutatás] According to the international expert committee (ISSM, 2014), the lifelong and the later-acquired forms share three features: a short latency time (about one minute in the first form, about three minutes or less in the second), reduced control, and negative personal consequences, such as distress, frustration or avoidance of sexual intimacy. In the later-acquired form, erectile dysfunction, accompanying illness and cardiovascular risk are more frequent.
 
 Reviewing eleven observational studies, Rosen and Althof found that premature ejaculation can have significant mental and relational consequences: anxiety, low mood, strain on the partner, and the failure of new relationships to develop.

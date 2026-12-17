@@ -27,6 +27,17 @@ The number does not reflect how independently you live day to day, and it is not
 
 [modell] The ten values are usually arranged into four higher-order groups, as the application does too: Openness to change (self-direction, stimulation, hedonism), Self-enhancement (achievement, power), Conservation (security, conformity, tradition) and Self-transcendence (benevolence, universalism). Self-direction is in the Openness to change group, with Conservation opposite it: this is why you may often feel that freedom and security, your own path and the familiar order pull against each other.
 
+~~~ábra wheel
+cím: The four higher-order value groups
+leírás: A theoretical model, not a measured value: the ten values fall into four groups; self-direction belongs to openness to change, opposite conservation.
+ikon: kor
+szelet: Openness to change | self-direction, stimulation, hedonism
+szelet: Self-enhancement | achievement, power
+szelet: Conservation | security, conformity, tradition
+szelet: Self-transcendence | benevolence, universalism
+kiemelés: 1
+~~~
+
 [kutatás] In three studies, self-direction was moderately related to the matching behavior (Bardi and Schwartz, 2003). According to the explanation, where the environment strongly prescribes or forbids something, the value shows less in actions.
 
 [magyarázat] So it can happen that you live in a rule-following way even with strong self-direction, for example because your workplace asks for it. The value shows the motivation, not outward behavior.

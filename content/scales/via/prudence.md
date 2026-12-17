@@ -36,6 +36,15 @@ Nem mutatja meg, mennyi a döntési szorongás, hogy a halogatás vagy a megfont
 
 [modell] Az óvatosság három lépésre bontható. Először megérzed, hogy egy döntés tétje nagyobb a szokásosnál. Aztán időt adsz magadnak: megkérdezel valakit, utánanézel, alszol rá egyet. Végül a mérlegelés után cselekszel, nem maradsz bent a körben.
 
+~~~ábra flow
+cím: Az óvatosság három lépése
+leírás: Elméleti modell, nem mért érték: a harmadik lépés nélkül az óvatosság halogatássá válhat.
+ikon: kompasz
+lépés: Megérzed a tétet | a döntés tétje nagyobb a szokásosnál
+lépés: Időt adsz magadnak | megkérdezel valakit, utánanézel, alszol rá egyet
+lépés: Cselekszel | mérlegelés után, nem maradsz bent a körben
+~~~
+
 A harmadik lépés hiányában az óvatosság könnyen halogatássá válik. Az erény ott kezdődik, ahol a körültekintés a döntést szolgálja.
 
 [kutatás] Tangney és munkatársai (2004) két vizsgálatban a jó önkontrollt jobb tanulmányi eredménnyel, kevesebb pszichés tünettel, jobb kapcsolatokkal és kevesebb falásrohammal vagy alkoholproblémával hozták összefüggésbe; a túlkontroll hátrányára utaló jelet nem találtak. Ez nem az óvatosság skálája, de közeli fogalmakat vizsgált.

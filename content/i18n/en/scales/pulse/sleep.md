@@ -52,6 +52,16 @@ The pressure to perform ("I must fall asleep") often keeps you awake all by itse
 
 Poor sleep often comes after big changes: a deadline at work, an exam, grief, a new baby, a shift change, travel. A maintaining loop is that wakefulness spent in bed ties the bed to worry, and because of the tiredness after a bad night you go to bed early during the day or drink a lot of coffee, which again worsens the night.
 
+~~~ábra cycle
+cím: The maintaining cycle of poor sleep
+leírás: One possible cycle: after a bad night, tiredness leads you to go to bed early or drink a lot of coffee, which again worsens the night.
+ikon: hullam
+lépés: Bad night | lying awake in bed, worrying
+lépés: Tired day | exhaustion carries into the day
+lépés: Early bed, coffee | an attempt to compensate
+lépés: Worse night | bed and worry become linked
+~~~
+
 ## Areas of life
 
 **Work.** Long shifts, night work and late-evening email push the rhythm out of place.

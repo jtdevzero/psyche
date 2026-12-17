@@ -76,6 +76,17 @@ Felfedező vonásaid akkor erősödnek meg, amikor új környezetbe, szokatlan f
 
 [modell] A kör: az újdonság jó érzést ad, a jó érzés további újat keres, ha viszont a belevágás után a lendület csökken, a kezdés öröme átmegy az elengedés vágyába, és a félbehagyott dolgok halmozódnak. A megoldás rövid távon az újabb kezdés, hosszú távon a kimerítő tennivaló-halom.
 
+~~~ábra cycle
+cím: Az újdonság és a félbehagyott dolgok köre
+leírás: Elméleti modell, nem mért érték: az újdonság jó érzést ad, de ha a belevágás után a lendület csökken, a félbehagyott dolgok halmozódnak, és a megoldás az újabb kezdés.
+ikon: kompasz
+lépés: Újdonság | jó érzés, vágy a folytatásra
+lépés: Belevágás | izgalom és lendület
+lépés: Csökkenő lendület | az elengedés vágya
+lépés: Félbehagyott dolgok | halmozódnak
+lépés: Újabb kezdés | rövid távú megoldás
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** Lelkes és kalandos partner lehetsz, de a „nincs rutin, nincs tartósság” érzés a másiknak bizonytalanságot adhat. A közös kalandok mellett a kiszámítható szokás is kapcsolat.

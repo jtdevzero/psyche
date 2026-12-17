@@ -40,6 +40,16 @@ Szókincset nem mér, azt sem vizsgálja, hogy a megnevezésed helyes-e, és nem
 
 A lánc rendszerint így megy. A test jelzést ad, a figyelem odanéz, és ott megakad: ez most ideges, dühös vagy ijedt vagyok? Mivel nincs elég pontos szó, a jel „rossznak” marad, és a „rossz” egyetlen széles zsákba kerül. Egy széles zsáknak nincs természetes teendője. Ezért marad a legkézenfekvőbb teendő: elterelés, rágódás, vagy ismét az, hogy „majd elmúlik”.
 
+~~~ábra flow
+cím: A „rossz” zsák
+leírás: Egy lehetséges lánc, nem szabály. A test jelez, de nincs elég pontos szó, így a jel „rossz” marad, és a legkézenfekvőbb teendő az elterelés vagy a rágódás.
+lépés: A test jelez | a figyelem odanéz
+lépés: Megakad | ideges, dühös vagy ijedt vagyok?
+lépés: Nincs pontos szó | a jel „rossz” marad
+lépés: Egy széles zsák | nincs természetes teendője
+lépés: A kéznél lévő teendő | elterelés, rágódás, „majd elmúlik”
+~~~
+
 [kutatás] Kashdan és munkatársai 106, az alkoholfogyasztás törvényes korhatára alatti társasági ivót kísértek három héten át kézi számítógépes naplóval. Aki intenzív negatív érzelmek mellett is jól tudta pontosan megnevezni az érzéseit, kevesebb alkoholt fogyasztott, mint aki csak általánosan jónak vagy rossznak jellemezte őket. Pond és munkatársai három naplóvizsgálatban (628 fő) találták, hogy a haragos emberek közül azoknál volt kisebb az agresszió, akik jobban megkülönböztették az érzéseiket.
 
 [kutatás] Seah és Coifman 17 vizsgálatot egybevető metaanalízisében a negatív érzelmek finomabb megkülönböztetése gyenge negatív kapcsolatban állt a káros viselkedésekkel (a példák között mértéktelen ivás, nem öngyilkossági célú önsértés és a kezelés be nem tartása szerepel; r = −0,15). Ez klinikai és nem klinikai mintában is igaz volt, és a negatív hangulat szintjétől sem függött.

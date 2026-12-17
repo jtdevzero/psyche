@@ -36,6 +36,15 @@ Nem diagnózis, nem mér érzelmi problémát, és a testi tünet értelmezésé
 
 A szokás lépései: jelzés érkezik, megáll a figyelmed, rákérdezel („mit mond ez?”), és választ szűrsz le, amit a döntésedben figyelembe veszel.
 
+~~~ábra flow
+cím: A testhallgatás lépései
+leírás: A szokás négy lépése: jelzés érkezik, megáll a figyelmed, rákérdezel, és a kapott választ figyelembe veszed a döntésedben.
+lépés: Jelzés | a test jelez valamit
+lépés: Megállás | megáll a figyelmed
+lépés: Rákérdezés | „mit mond ez?”
+lépés: Válasz a döntésben | figyelembe veszed, más információ mellett
+~~~
+
 [kutatás] Dunn és mtsai (2010) első vizsgálatában a pontosabb szívdobbanás-követés erősebb kapcsolatot jelentett a pulzusreakció és az érzelmes képek izgalmi értékelése között (a pozitív–negatív értékelésnél nem). A második vizsgálatban a testi érzékelés javítása segítette vagy akadályozta a döntést, aszerint, hogy az előzetes testi jelzések az előnyös vagy hátrányos választást támogatták.
 
 [magyarázat] A test tehát nem tévedhetetlen jelzőrendszer. Az információ mellé mindig kell másik: tények, tapasztalat, mások véleménye.

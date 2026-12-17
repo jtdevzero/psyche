@@ -75,6 +75,16 @@ The Builder traits grow stronger when responsibility is great, the stakes are hi
 
 [modell] The loop: the plan gives security, so you plan even more; if the world still deviates from the plan, you hold the plan even tighter, and become less and less flexible. The relief is there for a while, but the pressure grows.
 
+~~~ábra cycle
+cím: When the plan gets ever stricter
+leírás: A theoretical model, not a measured value. The plan gives security, so you plan even more; when the world departs from it, you hold the plan even tighter.
+ikon: lanc
+lépés: Plan | gives security
+lépés: More planning | the relief is only brief
+lépés: Deviation | the world does not follow the plan
+lépés: Stricter plan | less flexibility, more pressure
+~~~
+
 ## Areas of life
 
 **Partnership.** You can be a loyal, reliable partner; spontaneous change or a different pace, however, can cause friction.

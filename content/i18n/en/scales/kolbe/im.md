@@ -68,6 +68,14 @@ The last two turn a style into a judgment. The others are self-observation, but 
 
 With a high score the maintaining cycle is: you do, the tangible result rewards you, and meanwhile the theoretical, planning or communication parts get left out, which frustrates the other party. With a low score: you avoid the manual task, so you do not practice it, so you go on feeling clumsy.
 
+~~~ábra cycle
+cím: The maintaining loop of the low side
+leírás: One possible loop, not a rule. If you avoid hands-on tasks you do not practise, so you go on feeling clumsy, and the uncertainty grows.
+lépés: You avoid the hands-on task | you write it up or analyse instead
+lépés: You do not practise | little hands-on experience
+lépés: You feel clumsy | uncertainty grows
+~~~
+
 [magyarázat] The second cycle is the one worth thinking about: avoidance increases uncertainty.
 
 ## Life areas

@@ -25,6 +25,16 @@ Three sentences do not reveal what kind of curiosity is involved. In the literat
 
 [modell] Curiosity can be described as a simple loop: you notice a gap in your knowledge, this creates mild tension, finding the answer gives pleasure, and the pleasure opens up the next question as well. If the gap is too large, the loop doesn't start; if it is too small, there is nothing to look for.
 
+~~~ábra cycle
+cím: The cycle of curiosity
+leírás: A theoretical model, not a measured value: a gap in knowledge creates mild tension, finding the answer brings joy, and the joy opens up the next question.
+ikon: lampa
+lépés: Gap | you notice something you don't know
+lépés: Mild tension | you want to know
+lépés: Searching | finding the answer brings joy
+lépés: Next question | the joy opens it up
+~~~
+
 [kutatás] According to Kidd and Hayden (2015), curiosity is the engine of learning and also influences decision making, but a unified definition is missing. They propose examining curiosity as the driving force of information seeking. In the fMRI study by Gruber and colleagues (2014), participants remembered the answers to questions that aroused interest better, and also remembered incidental material seen in a state of high curiosity better, both immediately and a day later; activity of the reward system and the hippocampus in the brain went with this.
 
 [magyarázat] Curiosity measured in the laboratory on one-off questions is different from a three-item trait measure. But the everyday lesson is shared: what you really want to know, you learn more easily.
@@ -88,6 +98,16 @@ Maintaining cycle: the many open tabs scatter your attention, this causes guilt,
 ## Low, medium and high scores {d}
 
 The page ranks the twenty-four strengths in order and gives no interpretive threshold. The three ranges that follow are my own idea of how to read the 3–15 sum; they are not a norm, and do not come from the official instrument.
+
+~~~ábra bands
+cím: The bands of the Curiosity total
+leírás: The site's own suggestion, not a norm and not from the official instrument: on the 3–15 total, 3–7 is smaller, 8–11 intermediate, 12–15 larger.
+min: 3
+max: 15
+sáv: 7 | Smaller | 3–7
+sáv: 11 | Intermediate | 8–11
+sáv: 15 | Larger | 12–15
+~~~
 
 **Smaller sum (3–7).** These statements are less characteristic of you. This can be a calm, deeply absorbing disposition, but also temporary tiredness or being busy.
 

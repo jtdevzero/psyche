@@ -27,6 +27,15 @@ The score doesn't measure dissociation, depression or a personality disorder, an
 
 [modell] According to one possible description, the Detached Protector works in four steps; it is not like this for everyone. First, something sets off an emotional load: closeness, criticism, failure, grief, a memory. Second, overwhelm appears, perhaps with bodily signs: tightness in the chest, stomach cramp, dizziness. Third, attention "turns away": thinking slows, the head empties, the voice gets flatter. Fourth comes relief, which feels like quiet, but the price of the quiet is also the loss of connection and joy. This is not a conscious decision; often you only notice it afterwards.
 
+~~~ábra flow
+cím: The four steps of the Detached Protector
+leírás: One possible description; it is not like this for everyone. It is not a conscious decision, and you often notice it only afterwards.
+lépés: Trigger | closeness, criticism, failure, grief or a memory
+lépés: Overwhelm | with bodily signs, such as tightness in the chest
+lépés: Turning away | thinking slows, the mind goes blank
+lépés: Relief | a quiet whose price is losing connection and joy
+~~~
+
 [példa] Two days after his sister's funeral, András goes back to work and tells everyone he's fine. In the evening he sits in the kitchen and thinks: "It doesn't even hurt. There must be something wrong with me." For a few days the protector switched off the feeling, but the comfort along with it: he doesn't cry, and he doesn't ask anyone to be near him.
 
 [kutatás] In a 2005 Dutch experiment (Arntz and colleagues), three groups of eighteen women filled in a mode questionnaire after a neutral and an emotionally distressing film clip: people diagnosed with borderline personality disorder, people with a cluster C personality disorder, and non-patients. After the tense scene, the Detached Protector score rose markedly in the borderline group, but not in the other two.

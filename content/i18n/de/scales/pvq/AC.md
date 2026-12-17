@@ -25,6 +25,22 @@ Das Ergebnis zeigt nicht, ob du tatsächlich erfolgreich bist, wie viel du arbei
 
 [modell] Im Kreis steht Leistung auf der Seite der Selbststärkung, neben Macht, benachbart zum Hedonismus und gegenüber der Selbsttranszendenz (Wohlwollen, Universalismus). Wenn der Wunsch, hervorzustechen, und der Wunsch nach dem Wohl anderer gleichzeitig stark sind, kann das eine Quelle innerer Spannung sein: Erfolg und Wohlwollen können unterschiedliche Entscheidungen verlangen.
 
+~~~ábra wheel
+cím: Der Platz der Leistung im Wertekreis
+leírás: Theoretisches Modell, kein Messwert: Die Leistung liegt zwischen Macht und Hedonismus, gegenüber den beiden Werten der Selbstüberschreitung (Wohlwollen, Universalismus).
+szelet: Selbstbestimmung
+szelet: Anregung
+szelet: Hedonismus | Nachbar
+szelet: Leistung | hervorgehoben
+szelet: Macht | Nachbar, Selbststärkung
+szelet: Sicherheit
+szelet: Konformität
+szelet: Tradition
+szelet: Wohlwollen | gegenüberliegende Seite
+szelet: Universalismus | gegenüberliegende Seite
+kiemelés: 4
+~~~
+
 [kutatás] In drei Untersuchungen von Bardi und Schwartz (2003) hing der Wert Leistung nur geringfügig mit den Verhaltensweisen zusammen, die ihn ausdrücken (Stimulation und Tradition zum Beispiel deutlich stärker). Nach Ansicht der Autoren können die Unterschiede zwischen den Werten teilweise vom normativen Druck herrühren: Das Verhalten wird auch von sozialen Erwartungen geformt, die den Wert zum Teil verdecken.
 
 [magyarázat] Es kann also vorkommen, dass dir Erfolg wichtig ist, er sich aber in deinen Taten nicht zeigt, zum Beispiel weil das Umfeld es nicht zulässt oder weil du den Kampf nicht auf dich nimmst. Ein Wert bedeutet Motivation, nicht Ergebnis.

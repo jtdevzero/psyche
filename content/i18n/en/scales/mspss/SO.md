@@ -52,6 +52,16 @@ The basic need is that there is someone who pays attention to you and to whom yo
 
 In the evenings, at weekends, in illness, after a failure and at a moment of great joy, it can come up that there is nobody to tell. Maintaining cycle: you do not tell, the other person does not know and so does not ask, and from the lack of a question you conclude they are uninterested.
 
+~~~ábra cycle
+cím: When there is no one to tell
+leírás: One possible loop, not a rule. You do not say it, the other does not know, so they do not ask, and from the lack of a question you conclude they are uninterested.
+ikon: kor
+lépés: You do not tell | no one to tell
+lépés: The other does not know | nothing to ask about
+lépés: They do not ask | the question is missing
+lépés: It feels like disinterest | it confirms the silence
+~~~
+
 ## Areas of life
 
 **Partnership:** the significant other need not be a romantic partner, but often is. **Friendship:** a confidential friend can fill this role. **Work:** a mentor or colleague can also be a person who pays attention to your feelings. **Family:** a family member can be a significant other too, but the MSPSS asks about family separately.

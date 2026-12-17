@@ -34,7 +34,7 @@ export function blocks(html){
  return out
 }
 // Markdown-fejezet: a build-index parserével (egy definíció)
-const blockTexts=b=>b.k==='ul'||b.k==='ol'?b.items:b.k==='q'?b.lines:b.k==='h3'?[]:[b.t]
+const blockTexts=b=>b.k==='fig'?[]:b.k==='ul'||b.k==='ol'?b.items:b.k==='q'?b.lines:b.k==='h3'?[]:[b.t]
 export function chapterParts(text,where){
  const {fm,sections,errors}=parseScale(text,where)
  const texts=ss=>ss.flatMap(x=>x.blocks.flatMap(blockTexts))

@@ -78,6 +78,17 @@ Typische Situationen: Restaurant oder Büfett, festlicher Tisch, Filmabend, ein 
 
 [modell] Der aufrechterhaltende Kreislauf: Reize, Drang, Essen, Schuldgefühl oder Versprechen („ab morgen“), neue Anspannung, neuer Reiz. Das Schuldgefühl bremst nicht, es treibt eher zurück in den Kreislauf.
 
+~~~ábra cycle
+cím: Der Kreislauf des Kontrollverlusts
+leírás: Ein möglicher Verlauf, ein theoretisches Modell, keine Regel; Schuldgefühl bremst nicht, es treibt eher zurück in den Kreis.
+lépés: Reize | ein Duft, Werbung, Gesellschaft
+lépés: Drang | der Appetit erwacht
+lépés: Essen | der Reiz ist stärker als die Absicht
+lépés: Schuldgefühl oder Vorsatz | „ab morgen“
+lépés: Neue Anspannung | der nächste Reiz kommt
+kiemelés: 3
+~~~
+
 [kutatás] Nach der Zusammenfassung von Borm und Kollegen (2025) ging Essanfällen durchgängig schlechte Stimmung voraus, die Besserung der Stimmung nach dem Anfall war dagegen nicht eindeutig.
 
 [magyarázat] Studien zu Essanfällen betrachten stärkere Fälle als das, was die drei Stufen des Fragebogens messen. Trotzdem ist eine nützliche Frage: Welche Stimmung war es, aus der das Essen begann?

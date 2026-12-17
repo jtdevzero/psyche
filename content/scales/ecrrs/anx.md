@@ -83,6 +83,17 @@ Tipikus kiváltók: válasz nélküli üzenet, a másik elfoglaltsága, egy vita
 
 A fenntartó kör: jelzés, aggodalom, megerősítés keresése, rövid megnyugvás, majd a következő csend ismét nyugtalanságot hoz. A másik néha nyomásnak éli meg a keresést, és ettől tényleg eltávolodik.
 
+~~~ábra cycle
+cím: A szorongás fenntartó köre
+leírás: Egy lehetséges lefutás, nem szabály: a jelzéstől az aggodalmon és a megerősítés keresésén át a rövid megnyugvásig, amit a következő csend újra megszakít.
+ikon: kor
+lépés: Jelzés | válasz nélküli üzenet, a másik elfoglaltsága
+lépés: Aggodalom | a bizonytalanság felerősödik
+lépés: Megerősítés keresése | rákérdezés, ellenőrzés
+lépés: Rövid megnyugvás | enyhülés
+lépés: Következő csend | újra nyugtalanság
+~~~
+
 ## Életterületek
 
 **Anya, apa.** A szülőkkel kapcsolatos szorongás nem azonos a szeretettel. Ide tartozhat az az érzés, hogy hiába tettél meg mindent, nem értékelnek, vagy hogy a családi közelség feltételekhez kötött.

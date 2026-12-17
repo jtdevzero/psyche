@@ -29,6 +29,15 @@ Wo die Freundschaft die Beziehung trägt, liegt die Freude oft im gemeinsamen Al
 
 Ein möglicher Kreislauf: Gemeinsame Zeit steigert die Vertrautheit, Vertrautheit gibt Sicherheit, und Sicherheit erlaubt noch mehr Offenheit. Dieser Kreislauf ist bequem. Das Risiko ist jedoch, dass die Stille der Freundschaft verdeckt, wenn etwas unausgesprochen bleibt oder wenn sich einer von beiden mehr emotionale oder körperliche Nähe wünscht.
 
+~~~ábra cycle
+cím: Der Kreislauf einer freundschaftlich getragenen Beziehung
+leírás: Ein möglicher Kreislauf, kein gemessener Zusammenhang: Gemeinsame Zeit kann Vertrautheit bringen, Vertrautheit Sicherheit und Sicherheit Offenheit.
+lépés: Gemeinsame Zeit | Alltag, Gespräche
+lépés: Vertrautheit | Verlässlichkeit, Humor
+lépés: Sicherheit | eine ruhige, berechenbare Beziehung
+lépés: Mehr Offenheit | noch mehr gemeinsame Zeit
+~~~
+
 [kutatás] Nach den Fragebogenstudien von Hazan und Shaver ist erwachsene romantische Liebe eine Form des Bindungsprozesses, und Bindungsstile erleben Liebe jeweils anders (Hazan und Shaver, 1987).
 
 [magyarázat] Der Zusammenhang zwischen Storge und Bindung ist nicht geradlinig. Ein freundschaftlicher Charakter kann ein Zeichen sicherer Bindung sein, er kann aber auch bei jemandem vorliegen, der Leidenschaft fürchtet. Was bei dir zutrifft, geht aus dem Fragebogen nicht hervor.
@@ -94,6 +103,16 @@ Hinter Storge steht oft das Bedürfnis nach Sicherheit, Verlässlichkeit und dan
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Die Bereiche hat die Seite festgelegt; wir verstehen sie weder als Norm noch als klinische Grenze. Die Zahl ist der Durchschnitt von vier Antworten zwischen 1 und 5.
+
+~~~ábra bands
+cím: Die Bänder des Storge-Durchschnitts
+leírás: Die eigene Einteilung der Seite, keine Norm und keine klinische Grenze: auf dem Durchschnitt von 1 bis 5 ist unter 3 niedrig, zwischen 3 und 4 mittel, ab 4 hoch.
+min: 1
+max: 5
+sáv: 3 | Niedrig | unter 3
+sáv: 4 | Mittel | 3–4
+sáv: 5 | Hoch | ab 4
+~~~
 
 **Sehr niedrig oder niedrig (unter 3).** Deine Beziehung ist nicht von einer langsamen, auf Freundschaft aufgebauten Geschichte geprägt. Möglicherweise begann sie mit schnellem Feuer oder mit praktischer Überlegung.
 

@@ -171,6 +171,15 @@ Recognition and love are not the same, although in everyday life they can get mi
 
 Social comparison is an important part of approval seeking. It does not need to be stopped completely; comparison also gives information. The question is with whom, about what and for what purpose you compare.
 
+~~~ábra wheel
+cím: Four directions of comparison
+leírás: Four directions in which you can compare. Comparison need not be stopped; the question is whom you compare with, on what, and for what purpose.
+lépés: Upward | as an example it can motivate, as a yardstick it pulls you down
+lépés: Sideways | a more realistic picture, less loneliness
+lépés: Downward | soothes for a while, but builds nothing
+lépés: To yourself | compared with where you were a year ago
+~~~
+
 **Looking up.** If you see someone who performs better than you as an example ("they started like this too, I'll learn their method"), it can be motivating. If you see them as a yardstick ("I should be that good too"), it pulls you down.
 
 **Looking sideways.** Talking with people in a similar situation to yours often gives a more realistic picture and reduces the feeling of being alone.

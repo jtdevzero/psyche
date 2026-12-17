@@ -66,6 +66,16 @@ Ein niedriger Wert zeigt, dass du tagsüber meist wach bist; der blinde Fleck is
 
 Die Grenzen sind lokale Orientierungsbereiche; die ungarische Fassung ist nicht validiert.
 
+~~~ábra bands
+cím: Die Punktzahl der Tagesschläfrigkeit
+leírás: Lokale Orientierungsbereiche auf der Skala 0–24: 0–10 normal, 11–12 leicht, 13–15 mittel, 16–24 schwer. Die ungarische Fassung ist nicht validiert, die Bereiche sind keine Diagnosen.
+max: 24
+sáv: 10 | Normal | 0–10
+sáv: 12 | Leicht | 11–12
+sáv: 15 | Mittel | 13–15
+sáv: 24 | Schwer | 16–24
+~~~
+
 **0–10:** Die Tagesschläfrigkeit fällt nicht aus dem Rahmen. **11–12:** leicht. **13–15:** mittel. **16–24:** stark. Nach Rosenthal und Dolan (2008) war die Sensitivität des Grenzwerts 10 bei der Erkennung von Apnoe gering (66 %), und in einer klinischen Stichprobe wurde der Grenzwert 8 vorgeschlagen (76 %). Ein niedriger Wert schließt also ein Problem nicht aus, und ein hoher ist kein Beweis dafür.
 
 ## Fallbeispiele

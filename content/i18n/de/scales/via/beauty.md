@@ -24,6 +24,15 @@ Dieser Fragebogen ist nicht das offizielle VIA-Instrument, und von einer Validie
 
 [modell] Die Empfänglichkeit für das Schöne lässt sich in drei Momente zerlegen: Du bemerkst, du hältst inne, und du lässt es wirken. Der erste erfordert Aufmerksamkeit, der zweite Zeit, der dritte etwas Mut, denn das Berührtwerden macht verletzlich. Wer in Eile oder getrieben ist, rauscht auch in schönster Umgebung daran vorbei.
 
+~~~ábra flow
+cím: Drei Momente der Schönheit
+leírás: Die Empfänglichkeit für Schönheit lässt sich in drei Momente zerlegen. Die Wirkung ist nicht unbedingt Ruhe: Es können Ergriffenheit, Bewunderung, Sehnsucht oder ein Gefühl der Kleinheit sein.
+ikon: szem
+lépés: Du bemerkst | dazu braucht es Aufmerksamkeit
+lépés: Du hältst inne | dazu braucht es Zeit
+lépés: Du lässt es wirken | dazu braucht es etwas Mut
+~~~
+
 Die Wirkung ist nicht unbedingt Ruhe. Oft ist es Ergriffenheit, Bewunderung, manchmal eine schmerzhafte Sehnsucht oder eine Art Gefühl der Kleinheit.
 
 [kutatás] In fünf Studien (insgesamt 2078 Personen) fanden Piff und Kolleginnen und Kollegen (2015), dass das Erleben von Ehrfurcht, etwa beim Stehen zwischen hohen Bäumen, ein kleineres Selbstgefühl auslöste, das Geben und die Hilfsbereitschaft erhöhte und das Anspruchsdenken verringerte. Bai und Kolleginnen und Kollegen (2017) fanden in sechs Studien (2137 Personen) ebenfalls, dass Ehrfurcht das Gefühl „Ich bin wichtig“ verringert und dass dies zu mehr gemeinschaftlichem Engagement führte; der Effekt zeigte sich in mehreren Kulturen, aber in unterschiedlichem Maß.

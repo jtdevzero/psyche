@@ -133,6 +133,18 @@ Die Extraversion wird in sozialen und reizreichen Situationen aktiviert: Party, 
 
 Die fünf Bereiche der Gesamtsumme von 12–60 (12–22, 23–30, 31–42, 43–50, 51–60) sind interne Festlegungen, hinter denen keine Norm steht.
 
+~~~ábra bands
+cím: Die Gesamtpunktzahl der Extraversion
+leírás: Die fünf Bereiche der Summe 12–60 (12–22, 23–30, 31–42, 43–50, 51–60) sind eine interne Vereinbarung ohne Norm dahinter.
+min: 12
+max: 60
+sáv: 22 | Sehr niedrig | 12–22
+sáv: 30 | Niedrig | 23–30
+sáv: 42 | Mittel | 31–42
+sáv: 50 | Hoch | 43–50
+sáv: 60 | Sehr hoch | 51–60
+~~~
+
 **Sehr niedrig (12–22).** Der unterste Teil der Skala. Längere soziale Situationen ermüden schnell, Ruhe und der engste Kreis laden auf.
 
 **Niedrig (23–30).** Die introvertierte Seite. Längere soziale Situationen ermüden, Ruhe und ein kleinerer Kreis laden auf.

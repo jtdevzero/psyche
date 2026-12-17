@@ -100,6 +100,17 @@ Deine Erwartungen treten besonders dann in den Vordergrund, wenn der Ausgang uns
 
 Die Oberfläche verwendet drei Bereiche (14 und 19 sind die Schnittpunkte). Wir betrachten sie als lokale Konvention: Für die Grenzen 14 und 19 haben wir keine veröffentlichte, geprüfte Quelle gefunden, und die ungarische Übersetzung hat keine Normtabelle.
 
+~~~ábra bands
+cím: Die drei Bänder des LOT-R
+leírás: Eine lokale Vereinbarung, kein veröffentlichter Grenzwert: unter 14 Punkten pessimistische Grundhaltung, von 14 bis 19 mäßiger Optimismus, ab 19 optimistische Grundhaltung. Die Summe liegt zwischen 0 und 24.
+ikon: lampa
+min: 0
+max: 24
+sáv: 14 | Pessimistische Grundhaltung | unter 14
+sáv: 19 | Mäßiger Optimismus | 14–18
+sáv: 24 | Optimistische Grundhaltung | ab 19
+~~~
+
 **Pessimistische Grundhaltung (unter 14).** Die Erwartung eines schlechten Ausgangs ist bei dir häufiger. Es lohnt sich zu schauen, in welchen Bereichen du das am stärksten spürst und ob es ein Schutz oder eine Erfahrung ist.
 
 **Mäßiger Optimismus (14–18).** Du rechnest je nach Thema mit Gutem und mit Schlechtem. Das Band ist der mittlere Abschnitt der Skala; über seine Verteilung machen wir keine Aussage.

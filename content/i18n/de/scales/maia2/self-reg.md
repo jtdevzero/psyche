@@ -29,6 +29,16 @@ Das ist kein Maß für Angst oder Stimmung und kein diagnostisches Instrument. A
 
 Das Muster ist einfach: Der Körper meldet sich (er wird eng, er beschleunigt), du bemerkst es und tust etwas, das mit dem Körper arbeitet (langsameres Ausatmen, Lockern, die Fußsohlen spüren), und dann prüfst du die Veränderung. Wenn es gut läuft, können sich auch die Gedanken beruhigen.
 
+~~~ábra flow
+cím: Schritte der Regulation über den Körper
+leírás: Ein möglicher Verlauf, ein gedanklicher Rahmen, kein Versprechen; ob es bei dir wirkt, zeigt nur das Ausprobieren.
+ikon: hullam
+lépés: Der Körper meldet sich | es zieht sich zusammen, beschleunigt
+lépés: Du bemerkst es | das Signal wird bewusst
+lépés: Ein Schritt mit dem Körper | langsamer ausatmen, lockern, die Fußsohlen spüren
+lépés: Du prüfst die Veränderung | auch die Gedanken können ruhiger werden
+~~~
+
 [kutatás] Nach dem Überblick von Price und Hooven (2018) hängt Emotionsregulation damit zusammen, innere Körpersignale wahrzunehmen, und das Erlernen von Körperwahrnehmungsfähigkeiten kann die Regulation verbessern. Das von ihnen beschriebene therapeutische Modell (MABT) beruht darauf, die Signale zu erkennen, zu erreichen und zu bewerten.
 
 [magyarázat] Das ist ein gedanklicher Rahmen, kein Versprechen: Ob deine Methode funktioniert, zeigt nur das Ausprobieren.

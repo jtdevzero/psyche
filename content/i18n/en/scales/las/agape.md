@@ -29,6 +29,15 @@ In a relationship with an Agape emphasis, joy often comes from giving: from the 
 
 One possible cycle: the other's need arises, you do something, they are grateful or relieved, you feel good, and next time you step in even faster. The cycle is good as long as it is mutual and you receive too. If, however, your own needs stay unspoken for months, gratitude is gradually replaced by tiredness, resentment or emptiness.
 
+~~~ábra cycle
+cím: The cycle of giving in Agape
+leírás: One possible cycle, not a rule. It works as long as it is mutual: if your own needs stay unspoken for months, gratitude may give way to tiredness, resentment or emptiness.
+lépés: A need | something comes up for the other
+lépés: You act | you do something
+lépés: Gratitude | they are thankful or relieved
+lépés: Good feeling | next time you step in even faster
+~~~
+
 [kutatás] When Hammock and Richardson analysed the stages of a relationship, Agape (together with Mania) was most apparent during maintenance, in connection with indicators of involvement and loyalty; at the dissolution of the relationship, Agape, Mania and Eros were all associated with negative emotions (Hammock and Richardson, 2011).
 
 [magyarázat] That is, the devoted style can give a lot within a relationship, and can lose a lot at the end. This is cross-sectional, correlational data; we do not know the causes.

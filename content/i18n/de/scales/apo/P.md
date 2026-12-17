@@ -27,6 +27,15 @@ Die Idee stammt aus dem Buch von Chapman und Thomas, aber diese Fassung ist ein 
 
 Der Kreislauf, den man sich im Zusammenhang mit dem Modell vorstellen kann: Kränkung, Entschuldigung, Hoffnung, dann entweder Wiederholung oder Veränderung. Kommt die Wiederholung, trifft die nächste Entschuldigung schon auf Misstrauen, und es muss mehr dafür getan werden. Kommt die Veränderung, wird die Zeit selbst zum Beweis. Wer diese Sprache spricht, möchte oft einen konkreten Plan hören („Was mache ich anders?“) und tut sich schwer damit, ein allgemeines Versprechen anzunehmen.
 
+~~~ábra cycle
+cím: Von der Verletzung zur Veränderung
+leírás: Ein möglicher Kreislauf: Verletzung, Entschuldigung, Hoffnung, dann entweder Wiederholung oder Veränderung. Theoretisches Modell, kein gemessener Wert.
+lépés: Verletzung | etwas hat dich gekränkt
+lépés: Entschuldigung | ein ausgesprochenes „Es tut mir leid“
+lépés: Hoffnung | du beobachtest, was in den nächsten Wochen geschieht
+lépés: Wiederholung oder Veränderung | die Zeit zeigt es
+~~~
+
 [kutatás] Die 2010 erschienene Metaanalyse von Fehr und Kollegen umfasste 175 Studien und 26.006 Teilnehmende und untersuchte, wovon es abhängt, dass eine gekränkte Person einer anderen Person verzeiht. Der Zusammenhang der Entschuldigung mit dem Verzeihen lag bei r = 0,42.
 
 [magyarázat] Die Übersicht untersuchte im Allgemeinen, ob eine Entschuldigung vorlag, nicht, welcher Bestandteil der Reue am meisten zählt; auf die eigene Bedeutung der Reue-Sprache lässt sich daraus also nicht schließen.

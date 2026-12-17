@@ -73,6 +73,17 @@ A halogatás leggyakrabban unalmas, bizonytalan eredményű, nagy vagy kellemetl
 
 [modell] A kör így zárul: a feladat nyomaszt, elkerülöd, rövid ideig jobban vagy, aztán közeledik a határidő, nő a szorongás, kapkodva vagy rosszabb minőségben végzed el, majd bűntudatod lesz, ami a következő feladatnál még nehezebbé teszi az indulást.
 
+~~~ábra cycle
+cím: A halogatás köre
+leírás: Egy lehetséges lefutás, elméleti modell, nem szabály; a rövid megkönnyebbülés tartja fenn a mintát.
+ikon: kor
+lépés: A feladat nyomaszt | kellemetlen, nagy vagy bizonytalan
+lépés: Elkerülöd | rövid ideig jobban vagy
+lépés: Közeledik a határidő | nő a szorongás
+lépés: Kapkodsz | rosszabb minőség
+lépés: Bűntudat | a következő feladatnál nehezebb az indulás
+~~~
+
 [kutatás] Sirois és Monaghan 36 keresztmetszeti mintát (összesen 8603 fő) vizsgáló metaanalízise szerint a tartós halogatás gyengébb önértékelt egészséggel járt együtt (átlagosan r = 0,21), és ezt részben a stressz magyarázta.
 
 [magyarázat] Az adatok nem mutatják, hogy a halogatás okozza az egészségi gondot; lehet, hogy a megterhelés mindkettőt befolyásolja.

@@ -102,6 +102,16 @@ Self-esteem becomes loud wherever you are evaluated: a meeting, an exam, a first
 
 The three bands are the screen's orienting lines: below 15 lower, 15-25 average, above 26 higher. These are not clinical cut-offs, and there is no Hungarian normative data behind them.
 
+~~~ábra bands
+cím: The bands of the self-esteem total
+leírás: Orienting lines on the 0–30 total: below 15 is lower, 15–25 average, above 26 higher. Not a clinical cut-off, and there are no Hungarian norms.
+min: 0
+max: 30
+sáv: 15 | Lower | below 15
+sáv: 25 | Average | 15–25
+sáv: 30 | Higher | 26 and up
+~~~
+
 **Lower (below 15).** For a good part of the statements you tend to disagree. This does not mean you are worth less; it rather shows that you are criticizing yourself a lot right now. If this has lasted for weeks, and there is also lasting low mood, hopelessness or a thought of hurting yourself, it is worth talking to a professional.
 
 **Average (15-25).** Most people are here. Your self-esteem is stable on good days and fluctuates on hard days. It is worth looking at when it swings.

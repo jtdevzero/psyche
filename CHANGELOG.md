@@ -2,6 +2,15 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.73 – Fejezetábrák (2026-12-17)
+
+- **Ábramotor:** `src/ui/figures.mjs`, hat típus (lépéssor, kör, 2×2 rács, sávok, vízszintes oszlopok, körcikkek), saját SVG-vonalikonokkal, emoji nélkül. A fejezetfájlban `~~~ábra <típus>` blokk írja le; a szintaxist a `docs/ABRAK.md` rögzíti. Minden szöveg escape-elve jelenik meg, a kör és a körcikk SVG-je képernyőolvasó elől rejtett, mellette számozott szöveges lista áll.
+- **Tartalom:** magyar fejezetekben ábra, az en/de párokban azonos típussal és tételszámmal. A tényleges darabszámot a `tests/figures-test.mjs` kimenete adja. Az ábra magyarázó, nem személyes eredmény; szövege nem számít bele a szószámba és a közös szöveg arányába.
+- **Sávok:** a kiírt tartomány a sávsor harmadik mezője (`sáv: felső határ | címke | tartomány`), így egész összegű skálán nem jelenik meg félrevezető „0–3 / 3–6” felirat. A sávhatárok többsége helyi beosztás, a fejezet szavaival és a „nem publikált határérték” jelzéssel; a maia2.noticing ötsávos ábráját kiszedtem, mert a határokat a kód nem igazolja.
+- **Szabály:** nincs ábra a Gyakorlatok, a „Mikor érdemes segítséget kérni?” és a 116-123 / 112 szakaszokban, valamint a phq9, des és audit fejezetekben (teszt őrzi).
+- A `tests/translation-completeness-test.mjs` az ábrablokk kulcsait rendszerkódként kezeli. A `tests/figures-test.mjs` a `verify.yml`-ben fut.
+- Nem ellenőrzött: valódi eszközön a megjelenés, az en/de ábraszövegek szakmai és anyanyelvi átnézése, a sávhatárok forrásigazolása ott, ahol „helyi beosztás” a jelzés.
+
 ## 10.72 – Integrációs kiadás (2026-12-17)
 
 - Beolvasztva egy kiadásba: 10.63 (DES-II krízisblokk), 10.64 (jelszó NFC), 10.65 (14 napos útvonal, menü), 10.66 (h1, radar, érintési célpontok), 10.67 (terapeutamód rev), 10.69 (gyors kitöltés mobilon), 10.70 (e-mailes küldés), 10.71 (kötődés fordított pontozás, pontozási revízió 2), a mentési hibák javítása (P1, P2) és a 30 lektori csomag (10.68).

@@ -58,6 +58,15 @@ A stressz mögött gyakran az irányítás és a biztonság szükséglete áll. 
 
 Határidők, összeütköző kötelezettségek, anyagi nyomás, betegség a családban. A kör: a feszültség rontja az alvást, az alvászavar csökkenti a toleranciát, és a kisebb dolgok is nagyobbnak tűnnek. A kilépés általában egy kis, valódi döntés, amelyet vissza tudsz hozni a saját kezedbe.
 
+~~~ábra cycle
+cím: A stressz és az alvás köre
+leírás: Egy lehetséges kör, nem szabály: a feszültség rontja az alvást, az alvászavar csökkenti a toleranciát, és a kisebb dolgok is nagyobbnak tűnnek.
+lépés: Feszültség | határidő, nyomás, kötelezettségek
+lépés: Rosszabb alvás | a feszültség rontja az alvást
+lépés: Kisebb tolerancia | az alvászavar csökkenti a türelmet
+lépés: Nagyobbnak tűnő dolgok | még a kisebb ügyek is nehezek, nő a feszültség
+~~~
+
 ## Életterületek
 
 **Munka.** Határidők és bizonytalanság. **Család.** Gondoskodás és otthoni teendők. **Pénz.** A kiadások kiszámíthatósága. **Egészség.** Alvás, fáradtság. **Kapcsolatok.** Támogatás vagy konfliktus.

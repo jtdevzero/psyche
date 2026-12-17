@@ -17,6 +17,17 @@ Das Ergebnis ist kein Urteil über deine Persönlichkeit und auch keine Fähigke
 
 Der Fragebogen besteht aus zwanzig Items, aufgeteilt in fünf Bereiche zu je vier Items: für dich einstehen (KI), Grenzen und Neinsagen (HA), Initiative und Risiko (KE), Umgang mit Fehlern und Misserfolg (HI), Sichtbarkeit und Anerkennung (LA). Du antwortest auf fünf Stufen, acht Items sind umgekehrt, zum Beispiel „Wenn mir Unrecht geschieht, schlucke ich es lieber runter“. Der Gesamtmittelwert ist das arithmetische Mittel der zwanzig Items, die Bereiche werden auch einzeln berechnet.
 
+~~~ábra wheel
+cím: Die fünf Bereiche des praktischen Selbstvertrauens
+leírás: Die zwanzig Aussagen verteilen sich auf fünf Bereiche mit je vier Aussagen; die Bereichsmittelwerte werden auch einzeln berechnet, so siehst du, in welcher Situation dein Verhalten am wenigsten sichtbar ist.
+ikon: kompasz
+szelet: Für sich eintreten (KI) | vier Aussagen
+szelet: Grenzen und Neinsagen (HA) | vier Aussagen
+szelet: Initiative und Risiko (KE) | vier Aussagen
+szelet: Umgang mit Fehlern und Misserfolg (HI) | vier Aussagen
+szelet: Sichtbarkeit und Anerkennung (LA) | vier Aussagen
+~~~
+
 Der Fragebogen ist eine Eigenentwicklung, entstanden für einen Selbsterkenntniskurs. Er hat keine veröffentlichte Validierung, wurde nicht mit anderen Messinstrumenten verglichen, und auch die Seite nennt ihn nicht validiert. Die Bereiche hier (2,8 und 3,8) sind nur bequeme Schnittpunkte, keine wissenschaftlichen Schwellen.
 
 [kutatás] Eine Studie zu diesem Fragebogen habe ich nicht gefunden. Das Kapitel nutzt deshalb den allgemeinen theoretischen Hintergrund zum Verhältnis von Glauben und Handeln.
@@ -101,6 +112,16 @@ Die Kapitel erläutern die fünf Bereiche gesondert; hier steht nur das Gesamtbi
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Die drei Bereiche setzt die Seite bei 2,8 und 3,8 fest, eine Forschungsgrundlage gibt es nicht.
+
+~~~ábra bands
+cím: Die drei Bänder des praktischen Selbstvertrauens
+leírás: Eine lokale Einteilung, kein veröffentlichter Grenzwert: bis 2,8 ausbaufähig, über 2,8 und unter 3,8 mittel, ab 3,8 starkes praktisches Selbstvertrauen. Der Mittelwert liegt zwischen 1 und 5.
+min: 1
+max: 5
+sáv: 2.8 | Ausbaufähig | bis 2,8
+sáv: 3.8 | Mittel | 2,8–3,8
+sáv: 5 | Stark | ab 3,8
+~~~
 
 **Entwickelbares praktisches Selbstvertrauen (2,8 oder weniger).** In mehreren Bereichen vermeidest du oder schluckst herunter, was du gern sagen oder tun würdest. Es lohnt sich, einen Bereich zu wählen, in dem der kleinste Schritt möglich ist.
 

@@ -29,6 +29,17 @@ From the schema therapy point of view, modes are momentary states: a person is n
 
 [modell] The cycle has a recognisable sequence. First comes a trigger situation: a mistake, criticism, a stated need, the “this is too good” after a good day. Then comes the voice: “you messed up”, “you don't deserve it”, “how can you be like this”. The feeling is shame, guilt, helpless anger, sometimes relief, because the punishment at least closes the tension. In the body it may show as contraction, a tight throat, a clenched stomach, a lowered head and shallow breathing; these are common descriptions, not part of the mode model. In behaviour three directions are possible: you surrender to the voice (withholding rest, joy, food, company from yourself), you avoid (distract yourself, fall asleep, do something else), or you overcompensate (turn the harshness against others, or drive yourself toward perfection). The consequence is the same: the mistake does not become clearer, the repair becomes harder, the inner climate colder.
 
+~~~ábra cycle
+cím: The cycle of the punitive voice
+leírás: A theoretical model, not a measured value: trigger, voice, feeling, body, behavior, consequence; the consequence can become a new trigger.
+lépés: Trigger | a mistake, criticism, a stated need
+lépés: The voice | "you messed up", "you don't deserve it"
+lépés: Feeling | shame, guilt, helpless anger
+lépés: Body | contraction, a tight throat
+lépés: Behavior | submitting, avoiding or overcompensating
+lépés: Consequence | a colder inner climate
+~~~
+
 [kutatás] In 2004, Gilbert and colleagues, working with 246 female university students, found that self-criticism is not a single thing. They separated two forms of critical statements toward oneself: one is dwelling on mistakes and feeling that you fall short, the other is the wish to hurt yourself and self-hatred. The functions also split in two: criticism aimed at self-improvement was distinct from criticism that wants to punish and take revenge. According to the authors, the latter may be especially harmful, and it is strengthened by self-hatred and weakened by the ability to reassure oneself.
 
 [magyarázat] This distinction fits the mode model well. The Punitive Parent mode is close to the punishing, retaliatory function, not to self-criticism that aims at correction. This mapping is our own interpretation, the authors did not write in the language of modes, and the sample was small and made up of female university students.

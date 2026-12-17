@@ -69,6 +69,16 @@ All of these contain something of the truth, and all of them distort: they infla
 
 The maintaining cycle is simple: pressure, the other person withdraws or falls silent, you feel this as agreement, the decision is "quick and clean," but hidden resistance appears later, in another form. At the next argument you have to stand your ground even harder, because there is less trust.
 
+~~~ábra cycle
+cím: The hidden cost of competing
+leírás: One possible loop, not a rule. Under pressure the other person goes quiet, you take this as agreement, and the hidden resistance returns later in another form.
+ikon: lanc
+lépés: Pressure | firm arguing, deciding in advance
+lépés: Going quiet | the other pulls back
+lépés: Apparent agreement | a quick, clean decision
+lépés: Hidden resistance | later, in another form
+~~~
+
 ## Areas of life
 
 **Romantic relationship.** In a heated argument, "winning" can endanger the relationship: the partner goes quiet, or avoids the topic afterwards.

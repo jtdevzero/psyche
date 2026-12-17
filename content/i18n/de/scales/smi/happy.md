@@ -26,6 +26,15 @@ Dieses Ergebnis ist nicht das Maß deines Glücks in dem Sinne, wie Lebenszufrie
 
 Einfacher gesagt: Das Sicherheitsgefühl gibt dem Spiel Raum, das Spiel schafft Verbundenheit und Freude, und die Freude steigert wiederum das Sicherheitsgefühl. Der Kreislauf läuft selten durchgehend; ein vorwurfsvoller Gedanke oder ein kleiner Misserfolg kann ihn unterbrechen.
 
+~~~ábra cycle
+cím: Der verstärkende Kreislauf
+leírás: Der verstärkende Kreislauf nach dem Kapitel: Das Sicherheitsgefühl schafft Raum zum Spielen, Spiel erzeugt Verbundenheit und Freude, und die Freude erhöht das Sicherheitsgefühl weiter. Der Kreislauf ist selten ununterbrochen; ein vorwurfsvoller Gedanke kann ihn unterbrechen.
+ikon: hullam
+lépés: Sicherheitsgefühl | schafft Raum zum Spielen
+lépés: Spiel | erzeugt Verbundenheit
+lépés: Freude | erhöht das Sicherheitsgefühl weiter
+~~~
+
 [kutatás] Nach Fredricksons Theorie erweitern positive Emotionen dein momentanes Spektrum an Gedanken und Handlungen und bauen dadurch mit der Zeit dauerhafte Ressourcen auf: körperliche, intellektuelle, soziale und seelische. Laut Garland et al. (2010) können positive Emotionen die Bewältigung stärken.
 
 [kutatás] Zur Verspieltheit: In der explorativen Untersuchung von Farley und Kollegen mit 175 australischen Erwachsenen zeigte die Verspieltheit den stärksten positiven Zusammenhang mit positiven Emotionen, mit dem Aufgehen in anderen Menschen und in Tätigkeiten, mit Beziehungen, mit dem Sinnerleben und mit dem Wohlbefinden insgesamt. Carey und Kollegen fanden bei 345 jungen australischen Erwachsenen, dass verspielte Bewegung über größere Freude und bessere Emotionsregulationsfähigkeit mit mehr positiven und weniger negativen Emotionen zusammenhängt. Mit dem Selbstwert und mit der bewegungsbezogenen Selbstwirksamkeit fand sich dagegen kein Zusammenhang.

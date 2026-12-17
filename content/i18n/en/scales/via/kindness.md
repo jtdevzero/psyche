@@ -25,6 +25,15 @@ Two limits are important. The first is social desirability: kindness is a trait 
 
 [modell] The simple circle of kindness: you notice a need, you do what you can, the other person is relieved or thanks you, and this makes you feel better too. This feedback makes it lasting. It can get stuck if the help feels like being used, if no thanks come, or if the helper's own needs are pushed into the background.
 
+~~~ábra cycle
+cím: The simple cycle of kindness
+leírás: One possible cycle, not a rule: helping brings feedback, which can make kindness lasting; it may stall if help feels exploited, if no thanks come, or if the helper's own needs are pushed aside.
+lépés: Noticing a need | you see the other needs something
+lépés: Helping | you do what you can
+lépés: Thanks | the other is relieved or thanks you
+lépés: Feeling better | you feel better too
+~~~
+
 [kutatás] Aknin and colleagues (2013) analyzed data from 136 countries and found that money spent for the benefit of others went together with a higher level of happiness in rich and poor countries alike. In experiments (Canada, Uganda, India) it also turned out that recalling earlier helping spending increased happiness, and in a Canadian-South African study those who bought for a charitable purpose reported more positive emotions than those who spent on themselves.
 
 [kutatás] In the work of Byrne and colleagues (2023) reviewing 30 studies, helping interventions went together with good health outcomes in the helper in 17 studies, and in the recipient of the help in 8. Among the interventions, the most numerous were acts of kindness (12 studies).

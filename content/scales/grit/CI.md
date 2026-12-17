@@ -32,6 +32,16 @@ A skála nem mutatja meg, miért váltasz, és azt sem, hogy a váltás jó vagy
 
 [modell] A kör nagyjából így néz ki. Új lehetőség jelenik meg, és vonzónak tűnik. Az izgalom erős, az alapfeladat viszont hirtelen unalmasnak hat. Ilyenkor feszültség vagy bűntudat tolakodik be, amit az új irány azonnal enyhít. Rövid távon a váltás megkönnyebbülés, hosszabb távon az eredmény, a gyakorlat és a készség nem halmozódik.
 
+~~~ábra cycle
+cím: A váltás köre
+leírás: Egy lehetséges kör, nem szabály. Rövid távon a váltás megkönnyebbülés, hosszabb távon az eredmény, a gyakorlat és a készség nem halmozódik.
+ikon: kompasz
+lépés: Új lehetőség | vonzónak tűnik
+lépés: Unalmas alapfeladat | feszültség vagy bűntudat jön
+lépés: Váltás | az új irány azonnal enyhít
+lépés: Nem halmozódik | az eredmény és a gyakorlat elmarad
+~~~
+
 [magyarázat] Egy lehetséges értelmezés szerint a konzisztencia itt nem akaraterő, hanem az, hogy a cél mennyire marad fontos akkor is, amikor a kezdeti újdonság elmúlt. Ez saját olvasat, nem Duckworth meghatározása. Ha a fontosság kérdéses, az új ötlet könnyebben nyer.
 
 [magyarázat] Egy hónapok óta tartó terv utolsó szakaszában a legtöbb embernek természetesen csökken az izgalma. A kérdés az, hogy erre hogyan reagálsz: kivárod, átalakítod, vagy lezárod és ennek tudatában választasz újat.

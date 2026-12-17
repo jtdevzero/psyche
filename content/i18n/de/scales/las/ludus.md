@@ -28,6 +28,15 @@ In einer spielerischen Haltung ist ein wichtiger Wert der Beziehung Leichtigkeit
 
 Ein möglicher Kreislauf: Nähe wirkt bedrohlich oder eng, deshalb hältst du Abstand; der Abstand verringert die Spannung, aber der andere wird unsicherer; sein Fordern bestätigt, dass es besser ist, frei zu bleiben.
 
+~~~ábra cycle
+cím: Der Kreislauf der Distanz
+leírás: Ein möglicher Kreislauf, keine Regel: Distanz senkt die Anspannung, doch der andere wird unsicherer, und seine Forderungen bestätigen die Distanz.
+lépés: Nähe wirkt eng | du hältst Abstand
+lépés: Weniger Anspannung | der andere wird unsicherer
+lépés: Forderungen | von der anderen Seite
+lépés: Distanz bestätigt sich | „besser frei bleiben“
+~~~
+
 [kutatás] In der Untersuchung von Hammock und Richardson war Ludus an alle Phasen von Beziehungen gebunden: Eine ludische Haltung ging damit einher, dass die Treue des Partners weniger beschäftigte, mit kürzeren, weniger verbindlichen Beziehungen und mit positiven Gefühlen beim Ende der Beziehung (Hammock und Richardson, 2011).
 
 [magyarázat] Daraus folgt nicht, dass ein ludischer Mensch nicht liebt: Die Autoren beschreiben, wie der Stil mit Beziehungserfahrungen zusammenhängt. Über Ursache und Wirkung entscheiden Querschnittsdaten nicht.

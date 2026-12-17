@@ -70,6 +70,15 @@ There is some truth in each; it gets distorted where questioning postpones what 
 
 One form of the maintaining cycle: research calms you in the short run, so you go on researching, and the decision is put off, which makes the pressure grow. The other form: someone who asks about everything receives less trust in their environment, so their disputes become harder, and they have to justify even more.
 
+~~~ábra cycle
+cím: The cycle of research
+leírás: One possible maintaining loop, not a rule: research reassures, the decision is put off, the pressure grows, and more research follows.
+lépés: High stakes | a rule without a reason or an important decision
+lépés: Research | one more source, one more data point
+lépés: Relief | uncertainty eases in the short run
+lépés: Delayed decision | pressure grows, more research is needed
+~~~
+
 ## Areas of life
 
 **Relationship.** Questioning can be a tool for deeper understanding, but in a relationship "why?" often sounds like calling to account. It helps if you signal in advance: I am curious, I do not doubt you. If you experience intimidation or violence because of your questions, that is not a difference of type: seek help.

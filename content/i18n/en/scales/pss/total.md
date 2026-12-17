@@ -76,6 +76,15 @@ Perceived stress is not the same as anxiety, low mood or burnout; they may overl
 
 We set the bands below ourselves for orientation; they are not professional cutoffs, and the translation is not validated.
 
+~~~ábra bands
+cím: The total score for perceived stress
+leírás: Three orienting bands on the 0–40 scale: 0–13, 14–26, 27–40. A convention used in the literature, not a validated professional cut-off, and the translation is not validated either.
+max: 40
+sáv: 13 | Low | 0–13
+sáv: 26 | Medium | 14–26
+sáv: 40 | High | 27–40
+~~~
+
 **0–13:** you mostly experience the past month as manageable. **14–26:** a changeable period; it is worth looking at on which days the balance tips. **27–40:** you feel persistently overloaded. This is not a verdict but a sign that the load or the support needs to change; if it has been like this for weeks, it is also worth talking to a professional (family doctor, psychologist).
 
 ## Cases

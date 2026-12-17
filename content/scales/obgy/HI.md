@@ -34,6 +34,17 @@ Ez nem perfekcionizmus-teszt, nem hangulatmérő, és nem ad képet a valódi te
 
 A kör, amelyben a kudarc megmarad: a hiba megtörténik, kellemetlen érzés jelentkezik, a gondolat általánosít („mindig ezt csinálom”), rágódás indul, és közben nem születik olyan új lépés, amely kijavítaná a helyzetet. A rágódás kontrollérzést ad, de a javítást késlelteti.
 
+~~~ábra cycle
+cím: A kudarc köre
+leírás: Egy lehetséges kör, nem szabály: a rágódás kontrollérzést ad, de közben nem születik olyan lépés, amely kijavítaná a helyzetet.
+ikon: kor
+lépés: Hiba | megtörténik
+lépés: Kellemetlen érzés | jelentkezik
+lépés: Általánosítás | „mindig ezt csinálom”
+lépés: Rágódás | kontrollérzést ad
+lépés: Nincs új lépés | a javítás késik
+~~~
+
 [kutatás] Flynn és Yoon 2025-ös feltáró áttekintése a szociális szorongásban megfigyelt „esemény utáni feldolgozásról”, vagyis a társas helyzet után kezdődő ismétlődő, negatív gondolkodásról szólt. Eszerint ez gyakoribb teljesítményhelyzetek (például előadás) után, mint egyszerű beszélgetések után, kölcsönösen összefügg a teljesítmény romló megítélésével, és az önmagunkra irányuló figyelem válthatja ki.
 
 [magyarázat] Ez szociális szorongásra vonatkozik, nem minden emberre. Olvasatunk szerint a hiba utáni lejátszás nem pusztán „rossz szokás”, hanem tipikusan a nyilvános teljesítmény után erősödő folyamat, amelyen a figyelem irányítása segíthet.

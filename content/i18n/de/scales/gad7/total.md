@@ -55,6 +55,16 @@ Unter dem angespannten Sorgen liegt oft der Wunsch nach Sicherheit, nach einer v
 
 Die Angst steigt bei unerwarteten Nachrichten, neuen Aufgaben, Entscheidungen, Krankheit, finanzieller Unsicherheit oder Alleinsein. Der aufrechterhaltende Kreislauf: Durch die Anspannung schläfst du schlechter, der Schlafmangel verstärkt das Sorgen, und Aufschieben oder Vermeiden bringt kurzfristig Erleichterung, hält die Angst aber langfristig aufrecht.
 
+~~~ábra cycle
+cím: Der Kreislauf, der die Angst aufrechterhält
+leírás: Ein möglicher Verlauf, ein theoretisches Modell, keine Regel; Vermeidung entlastet kurzfristig und hält die Angst langfristig aufrecht.
+ikon: hullam
+lépés: Anspannung | unerwartete Nachricht, neue Aufgabe, Unsicherheit
+lépés: Schlechterer Schlaf | wegen der Anspannung
+lépés: Stärkeres Grübeln | Schlafmangel verstärkt es
+lépés: Aufschieben, Vermeiden | entlastet kurzfristig
+~~~
+
 [kutatás] Koutsimani und Kollegen haben die Arbeiten zum Zusammenhang von Burnout, Depression und Angst zusammengetragen, und auch dort ist die Überschneidung erheblich.
 
 ## Lebensbereiche

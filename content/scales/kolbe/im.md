@@ -75,6 +75,14 @@ Az utolsó kettő a stílust ítéletté alakítja. A többi önmegfigyelés, de
 
 Magas pontszámnál a fenntartó kör: csinálsz, a kézzel fogható eredmény jutalmaz, és közben az elméleti, tervezési vagy kommunikációs részek elmaradnak, amiért a másik fél frusztrált. Alacsonynál: elkerülöd a kézi feladatot, ezért nem gyakorlod, így tovább érzed ügyetlennek magad.
 
+~~~ábra cycle
+cím: Az alacsony oldal fenntartó köre
+leírás: Egy lehetséges kör, nem szabály. Aki elkerüli a kézi feladatot, nem gyakorolja, így tovább érzi ügyetlennek magát, és nő a bizonytalanság.
+lépés: Elkerülöd a kézi feladatot | inkább leírod, elemzed
+lépés: Nem gyakorlod | kevés a kézi tapasztalat
+lépés: Ügyetlennek érzed magad | nő a bizonytalanság
+~~~
+
 [magyarázat] A második kör az, amelyen érdemes elgondolkodni: a kerülés növeli a bizonytalanságot.
 
 ## Életterületek

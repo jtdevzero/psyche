@@ -27,6 +27,15 @@ It gives no answer on whether your love is healthy, nor on whether you are contr
 
 [modell] One possible cycle: uncertainty, anxiety, seeking reassurance (a message, a call, checking), temporary relief, then the next uncertainty. The calm lasts only briefly, because it resolved not the cause of the anxiety but its symptoms. The more often reassurance works, the more you need the next dose.
 
+~~~ábra cycle
+cím: The reassurance cycle
+leírás: A theoretical model, not a measured value: uncertainty is followed by anxiety, reassurance brings brief relief, and then uncertainty returns.
+lépés: Uncertainty | a late reply, a changed tone
+lépés: Anxiety | attention sticks to the signs
+lépés: Seeking reassurance | a message, a call, checking
+lépés: Relief | lasts only a short while
+~~~
+
 [kutatás] Hammock and Richardson (2011) looked at the individual stages of the relationship separately. Mania and Agape appeared most in the everyday maintenance of the relationship, together with commitment and fidelity. At the time of a breakup the same two styles, plus Eros, went along with more painful emotions.
 
 [magyarázat] This matches the everyday experience that strong involvement also hides great pain. It is cross-sectional data and does not say that Mania causes the later suffering.

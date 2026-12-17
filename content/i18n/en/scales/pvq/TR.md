@@ -71,6 +71,16 @@ There is much truth in these: many customs really are the sum of long experience
 
 The maintaining cycle: keeping tradition brings recognition and community, this strengthens the attachment, while the questions recede into the background. In the opposite direction modesty can itself become a cycle: someone who doesn't stand out gets less feedback, and believes less that speaking up would be worthwhile.
 
+~~~ábra cycle
+cím: The maintaining loop of tradition
+leírás: Theoretical model. Keeping tradition brings recognition and community, which strengthens attachment, while questions recede into the background.
+ikon: elem
+lépés: Keeping it | festival, custom, family event
+lépés: Recognition, community | tradition gives feedback
+lépés: Stronger attachment | tradition matters even more
+lépés: Questions recede | fewer doubts are voiced
+~~~
+
 ## Areas of life
 
 **Relationship.** The traditions of two families meet: whose home hosts the holiday, by what custom the child is raised. Here the task is to form a new shared tradition. If in the name of tradition you receive coercion, humiliation or violence, that is not a cultural value but danger.

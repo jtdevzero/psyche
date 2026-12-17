@@ -102,6 +102,15 @@ Leginkább változás, bizonytalanság, vizsgák, orvosi leletek, pénzügyi dö
 
 A fenntartó kör: a negatív várakozás aggodalmat és elkerülést hoz, ez csökkenti a jó tapasztalatok esélyét, ami viszont megerősíti, hogy „nem is jön jó”.
 
+~~~ábra cycle
+cím: A negatív várakozás köre
+leírás: A fenntartó kör: a negatív várakozás aggodalmat és elkerülést hoz, ez csökkenti a jó tapasztalatok esélyét, ami megerősíti, hogy „nem is jön jó”. Modell, nem szabály.
+lépés: Negatív várakozás | „úgyis baj lesz”
+lépés: Aggodalom és elkerülés | nem kezdesz el, nem tervezel
+lépés: Kevesebb jó tapasztalat | csökken az esélye
+lépés: „Nem is jön jó” | a várakozás megerősödik
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** A borúlátás lehűtheti az örömöt, és a társad azt érezheti, hogy semmi sem elég jó neked. Az aggodalom a kapcsolatot akarja óvni, de a könnyedség ráfizet.

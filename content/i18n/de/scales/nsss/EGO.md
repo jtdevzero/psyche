@@ -25,6 +25,16 @@ Die beiden Orgasmus-Aussagen (2 und 9) sind nicht für jeden ein Maßstab: Zufri
 
 Die Skala zeigt keine Diagnose, stellt nicht fest, ob deine sexuelle Funktion in Ordnung ist, und gibt auch auf die Frage „warum“ keine Antwort: Niedrige Zufriedenheit kann körperliche, partnerschaftliche und psychische Ursachen haben. Die Bänder (niedrig 10–29, mittel 30–39, hoch 40–50) sind eigene Festlegungen der Oberfläche, keine veröffentlichten klinischen Werte.
 
+~~~ábra bands
+cím: Die drei Bänder der Ego-Subskala
+leírás: Die Summe der zehn Items liegt zwischen 10 und 50: niedrig 10–29, mittel 30–39, hoch 40–50. Lokale Einteilung, kein veröffentlichter klinischer Grenzwert.
+min: 10
+max: 50
+sáv: 29 | Niedrig | 10–29
+sáv: 39 | Mittel | 30–39
+sáv: 50 | Hoch | 40–50
+~~~
+
 Vielfalt: Die Autoren vertrauen darauf, dass das Instrument unabhängig von Geschlecht, sexueller Orientierung und Beziehungsstatus verwendet werden kann; das kann dieses Kapitel nicht bestätigen. Ohne Partner, in einer gleichgeschlechtlichen Beziehung oder als asexueller Mensch kann das Ergebnis ebenfalls sinnvoll sein, doch die Aussagen beruhen auch auf einer heterosexuellen Lesart in einer Beziehung, und auch die Fälle des Kapitels und der McElroy-Überblick betreffen heterosexuelle Situationen. Betrachte nicht als Norm, was dort ein Ergebnis ist.
 
 ## Wie es funktioniert {d}

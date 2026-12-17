@@ -68,6 +68,14 @@ Die letzten beiden machen aus einem Stil ein Urteil. Die anderen sind Selbstbeob
 
 Bei hohem Wert sieht der aufrechterhaltende Kreislauf so aus: Du machst, das greifbare Ergebnis belohnt dich, und währenddessen bleiben die theoretischen, planenden oder kommunikativen Teile liegen, worüber die andere Seite frustriert ist. Bei niedrigem Wert: Du meidest die handwerkliche Aufgabe, übst sie deshalb nicht und hältst dich so weiter für ungeschickt.
 
+~~~ábra cycle
+cím: Der aufrechterhaltende Kreis der niedrigen Seite
+leírás: Ein möglicher Kreislauf, keine Regel. Wer praktische Aufgaben meidet, übt nicht und fühlt sich weiter ungeschickt, und die Unsicherheit wächst.
+lépés: Du meidest die praktische Aufgabe | lieber aufschreiben, analysieren
+lépés: Du übst nicht | wenig praktische Erfahrung
+lépés: Du fühlst dich ungeschickt | die Unsicherheit wächst
+~~~
+
 [magyarázat] Über den zweiten Kreislauf lohnt es sich nachzudenken: Vermeidung vergrößert die Unsicherheit.
 
 ## Lebensbereiche

@@ -75,6 +75,15 @@ Az utolsó mondat a nyugodt, sem túl erős, sem túl visszahúzódó szál.
 
 Kétféle önfenntartó kör is elképzelhető. Ha a magabiztosságra támaszkodsz, és az beválik, megerősödik a kép, és kevésbé kérsz segítséget. Ha a független stílus miatt a másik úgy érzi, kimarad, a távolság nő, és a független én újra igazolva érzi magát.
 
+~~~ábra cycle
+cím: A független önkép köre
+leírás: A kör egyik iránya: a független stílus miatt a másik úgy érzi, kimarad, a távolság nő, és a független én újra igazolva érzi magát. Lehetséges lefutás.
+lépés: Független stílus | magabiztosság, önállóság
+lépés: A másik kimarad | úgy érzi, nem része a dolognak
+lépés: Nő a távolság | kevesebb a közös tapasztalat
+lépés: Újra igazolva | a független én igazoltnak érzi magát
+~~~
+
 Mallory 93 vizsgálatot összegző metaanalízise szerint a párok szexuális kommunikációja pozitívan függ össze mind a szexuális (r = 0,43), mind a kapcsolati elégedettséggel (r = 0,37), és a kommunikáció minősége erősebb összefüggést mutatott, mint a gyakorisága. Ez korreláció, nem ok-okozat. Ez nem az erős-független önképről szól, de arra utal, hogy ugyanaz a magabiztosság másképp hat, ha a másik felé is nyitott marad.
 
 ## Életterületek

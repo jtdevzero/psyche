@@ -27,6 +27,15 @@ Was der Punktwert nicht zeigt: Er misst keine Hyperaktivität, keine Aufmerksamk
 
 Das Funktionieren des Impulsiven Kindes lässt sich oft in einem Kreislauf aus vier Schritten beschreiben. Erstens tritt eine innere Anspannung auf: Langeweile, Angst, eine Kränkung, ein schmerzhaftes Schweigen. Zweitens verengt sich die Aufmerksamkeit, und das Ziel wird eine einzige Sache: die Anspannung zu beenden, möglichst jetzt. Drittens geschieht die Handlung (ein Kauf, eine Nachricht, Essen, das Verlassen einer Besprechung, noch eine Folge, noch ein Glas). Viertens folgt eine kurze Erleichterung, dann Bedauern oder Scham, die neue Anspannung bringen. Das macht den Kreislauf selbsterhaltend: Das Bedauern ist unangenehm, und das Unbehagen ruft denselben Schritt hervor.
 
+~~~ábra cycle
+cím: Der Vier-Schritte-Kreislauf des Impulsiven Kindes
+leírás: Ein theoretisches Modell, kein gemessener Wert: innere Spannung, Verengung, Handlung, dann Reue oder Scham, die neue Spannung bringt.
+lépés: Spannung | Langeweile, Angst, eine Kränkung, ein schmerzendes Schweigen
+lépés: Verengung | das Ziel: die Spannung beenden, jetzt
+lépés: Handlung | Kaufen, Nachricht, Essen, Weggehen
+lépés: Reue | Scham nach kurzer Erleichterung
+~~~
+
 [példa] Timea arbeitet nach Mitternacht an einer Abgabe. Um halb zwölf öffnet sie schon das dritte Nachrichtenportal, weil der geplante Absatz schwer erscheint. Eine Stunde später öffnet sie einen neuen Tab und bestellt etwas, das am nächsten Tag ankommt. Ein Teil der Aufgabe ist auch geschafft, aber auch die Müdigkeit und die Scham sind da. Der Modus geht von der Schwierigkeit aus, nicht von Faulheit.
 
 [kutatás] Die Überblicksarbeit von Cyders und Smith von 2008 beschreibt zwei verwandte Merkmale der „Dringlichkeit“ (Urgency): Der Mensch neigt zu übereiltem, schlecht durchdachtem Handeln, wenn er sich in einem starken positiven oder negativen Gefühlszustand befindet. Nach Ansicht der Autoren sind diese Merkmale von anderen Neigungen zu übereiltem Handeln getrennt und spielen eine eigene Rolle bei problematischen Verhaltensweisen wie Alkoholkonsum, Essanfällen, Drogenkonsum und riskantem Sexualverhalten.
@@ -128,6 +137,18 @@ Die überkompensierende Strenge ist besonders häufig: Der Modus des Strafenden 
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Die Bereiche (unter beziehungsweise über 2, 3, 4 und 5) sind lokale Vereinbarungen, keine klinischen Schwellenwerte. Bei fünf Items verschiebt eine Antwort den Durchschnitt um 0,2.
+
+~~~ábra bands
+cím: Die Bänder des Durchschnitts „Impulsives Kind“
+leírás: Eine lokale Vereinbarung, keine klinische Schwelle: auf dem Durchschnitt von 1 bis 6 verlaufen die Bänder bei 2, 3, 4 und 5.
+min: 1
+max: 6
+sáv: 2 | Sehr niedrig | bis 2
+sáv: 3 | Niedrig | 2–3
+sáv: 4 | Mittel | 3–4
+sáv: 5 | Hoch | 4–5
+sáv: 6 | Sehr hoch | über 5
+~~~
 
 **Sehr niedrig und niedrig (unter 3).** Es ist selten oder nur manchmal charakteristisch, dass der momentane Wunsch steuert. Das ist nicht unbedingt eine gute Nachricht: Wer nie der Spontaneität nachgibt, sollte sich auch den Modus Glückliches Kind ansehen. Ein niedriger Punktwert kann besonnene Selbstbeherrschung sein, aber auch starres Regelbefolgen.
 

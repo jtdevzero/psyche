@@ -95,6 +95,15 @@ It is triggered mostly by change, uncertainty, exams, medical results, financial
 
 The maintaining cycle: negative expectation brings worry and avoidance, this reduces the chance of good experiences, which in turn confirms that "nothing good is coming".
 
+~~~ábra cycle
+cím: The cycle of negative expectation
+leírás: The maintaining cycle: negative expectation brings worry and avoidance, which lowers the chance of good experiences, which confirms that "nothing good will come". A model, not a rule.
+lépés: Negative expectation | "it'll go wrong anyway"
+lépés: Worry and avoidance | you don't start, don't plan
+lépés: Fewer good experiences | the chance shrinks
+lépés: "Nothing good will come" | the expectation is confirmed
+~~~
+
 ## Areas of life
 
 **Partnership.** Gloominess can cool joy, and your partner may feel that nothing is ever good enough for you. The worry wants to protect the relationship, but lightness pays the price.

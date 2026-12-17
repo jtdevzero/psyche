@@ -40,6 +40,16 @@ Ez a magyar mondatsor itt, helyben készült; nincs mögötte visszafordítás v
 
 A tudatosság-hiány tipikus lefolyása hétköznapi. Valami történik, a test elkezd reagálni, de a figyelmed már egy másik feladaton jár: a levelek, a gyerek, a vacsora, a telefon. A jel kintrekedt. Később, órákkal vagy napokkal azután, hirtelen kiderül: a türelmed elfogyott, a fejed fáj, egy apróság miatt kiabálsz. Úgy tűnik, mintha a hullám a semmiből jönne, pedig sokáig gyűlt.
 
+~~~ábra flow
+cím: Hová tűnik a testi jel
+leírás: Egy lehetséges lefutás, nem szabály. A test reagál, de a figyelem máshol jár, a jel kintreked, és később, órákkal vagy napokkal azután derül ki, hogy fogyott a türelem.
+ikon: szem
+lépés: Valami történik | a test elkezd reagálni
+lépés: Figyelem máshol | levelek, gyerek, vacsora, telefon
+lépés: A jel kintreked | nem jut el a figyelemig
+lépés: Később kiderül | elfogyó türelem, fejfájás, kiabálás
+~~~
+
 [kutatás] Garfinkel és munkatársai 80 fős mintán mutatták ki, hogy a belső testi jelek érzékelése nem egyetlen képesség. Elkülönítették a pontosságot (például egy szívverésészlelő feladatban nyújtott teljesítményt), az érzékenységet (amit az ember magáról gondol) és a metakognitív tudatosságot (mennyire tükrözi a magabiztosság a tényleges pontosságot). A három dimenzió egymástól jórészt függetlennek bizonyult.
 
 [magyarázat] A DERS-tudatosság három állítása az önértékelés, vagyis az „érzékenység” oldalát érinti. Lehet, hogy pontos vagy pontatlan vagy a testi jelekben, miközben azt hiszed, hogy figyelsz; és lehet, hogy sokkal több információt veszel fel, mint amennyit magadnak elismersz. A kérdőívből ez nem derül ki.

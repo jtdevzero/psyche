@@ -112,6 +112,14 @@ Es lohnt sich, den SES-Wert zusammen mit den beiden Hemmungsskalen zu betrachten
 
 Neben dem Gaspedal (SES) gibt es im Modell zwei Bremsen: Die eine ist die Angst vor dem Versagen (SIS1), die andere die Wahrnehmung von Umgebung und Folgen (SIS2). Weil sie unabhängig voneinander schwanken, sagen die drei Werte einzeln etwas aus, zusammengezählt aber nichts. Zu einer hohen SES kann sich eine starke Bremse gesellen, und dann beginnt die Erregung leicht, bleibt aber auch schnell stecken.
 
+~~~ábra wheel
+cím: Die drei Skalen der dualen Kontrolle
+leírás: Ein theoretisches Modell: Die SES ist das Gaspedal, SIS1 und SIS2 sind zwei Bremsen; die drei Werte sagen einzeln etwas aus und sollten nicht addiert werden.
+szelet: SES | Gaspedal, Steigerung der Erregung
+szelet: SIS1 | Bremse: Angst vor dem Versagen
+szelet: SIS2 | Bremse: Wahrnehmung von Umgebung und Folgen
+~~~
+
 ## Fallbeispiele
 
 Dániel, Márk und Tamás sind erfundene Figuren, sie stehen nicht für wirkliche Menschen. Bei dir kann es anders sein.

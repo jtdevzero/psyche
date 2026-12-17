@@ -33,6 +33,17 @@ The steps of the cycle often follow one another like this: situation, thought, f
 
 [példa] The situation: your friend cancels Sunday's meeting. The thought: "She must be tired of me." The feeling: panic and sadness. The body signal: a knot in your stomach, trembling hands. The behavior: you immediately write five messages, or, on the contrary, you do not get in touch for weeks so that you do not have to endure the rejection. The consequence: your friend replies in confusion, or does not understand at all what happened, and the distance really does grow.
 
+~~~ábra flow
+cím: The loop of a cancelled meeting
+leírás: The chapter's example: from the situation through thought, feeling and bodily signal to behaviour and consequence. A fictional example.
+lépés: Situation | your friend cancels the Sunday meeting
+lépés: Thought | "She must be tired of me."
+lépés: Feeling | panic and sadness
+lépés: Body signal | clenched stomach, shaking hand
+lépés: Behaviour | five messages, or weeks of silence
+lépés: Consequence | the friend is confused, the distance grows
+~~~
+
 In this cycle there are two points where change is possible: the thought and the behavior. A thought does not disappear on command, but you can place another explanation next to it. And behavior can be made more predictable by building in a short pause.
 
 ## Where it may come from {d}

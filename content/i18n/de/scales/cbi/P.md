@@ -25,6 +25,16 @@ Die Skala stellt keine Diagnose und zeigt auch nicht, was die Erschöpfung verur
 
 [modell] Der Kreislauf: Bei anhaltender Belastung oder zu wenig Erholung schwinden die Energiereserven. Die Müdigkeit zeigt sich in körperlichen Zeichen (schwere Glieder, Schlafstörungen, häufige Krankheiten) und in seelischen (Gereiztheit, emotionale Flachheit, das Gefühl „Ich kann nicht mehr"). Viele laden sich darauf noch mehr auf, um den Rückstand aufzuholen, und das zehrt weiter.
 
+~~~ábra cycle
+cím: Der Kreislauf der Erschöpfung
+leírás: Ein theoretisches Modell: Anhaltende Belastung führt zu aufgebrauchten Reserven und körperlichen wie seelischen Zeichen, und noch mehr Verpflichtungen laugen weiter aus.
+ikon: elem
+lépés: Anhaltende Belastung | bei wenig Erholung
+lépés: Schwindende Reserven | die Energie geht aus
+lépés: Körperliche und seelische Zeichen | Schlafstörung, Gereiztheit, „ich kann nicht mehr“
+lépés: Noch mehr übernehmen | um sich einzuholen
+~~~
+
 [kutatás] Die klassische Beschreibung von Burnout (Maslach u. a., 2001) nennt als Antwort auf anhaltenden emotionalen und zwischenmenschlichen Stress bei der Arbeit Erschöpfung, Zynismus und ein vermindertes Wirksamkeitsgefühl. Die persönliche Subskala des CBI erinnert an das Erschöpfungselement davon, fragt aber unabhängig von der Arbeit.
 
 [kutatás] Nach Demerouti u. a. (2001) hängen Arbeitsanforderungen vor allem mit Erschöpfung zusammen, fehlende Ressourcen eher mit innerem Rückzug (Disengagement).

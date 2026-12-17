@@ -15,6 +15,17 @@ title: Selbsttranszendenz (übergeordnete Wertdimension)
 
 Die Dimension wird aus fünf PVQ-21-Aussagen berechnet. Zwei sind der Inhalt des Wohlwollens: den Menschen um dich herum helfen und den Freunden treu sein. Drei gehören zum Universalismus: Alle sollen gleich behandelt werden, es lohnt sich, auch Menschen anzuhören, die anders sind als du, und man muss auf die Natur achten. Bei jeder Aussage gibst du auf einer sechsstufigen Skala an, wie sehr dir die beschriebene Person ähnelt. Das Endergebnis ist der Mittelwert der fünf Aussagen abzüglich deines eigenen Gesamtmittelwerts.
 
+~~~ábra wheel
+cím: Die fünf Items der Selbsttranszendenz
+leírás: Die Dimension besteht aus fünf Items: zwei gehören zum Wohlwollen (hervorgehoben), drei zum Universalismus. Ein Strukturdiagramm, kein Messwert.
+kiemelés: 1,2
+lépés: Helfen | den Menschen um dich herum helfen
+lépés: Treue | Freunden treu sein
+lépés: Gleichheit | alle sollen gleich behandelt werden
+lépés: Zuhören | auch Andersdenkende anzuhören lohnt sich
+lépés: Natur | auf die Natur muss man achten
+~~~
+
 Die Aussagen hat die Plattform aus der Kurzform des European Social Survey übersetzt; eine ungarische Validierung oder Norm ist nicht belegt. Die beiden Werte werden nicht gleich abgedeckt: Den Universalismus vertreten drei Aussagen, das Wohlwollen zwei.
 
 Es zeigt nicht, ob du tatsächlich hilfst, wie sehr dich die Sorgen anderer erschöpfen, und auch nicht, ob du jemanden verändern möchtest. Die Bandgrenzen um −0,5 und +0,5 setzt diese Seite; ein veröffentlichter Maßstab steht nicht dahinter. Da der Ausgangspunkt dein eigenes 21-Aussagen-Mittel ist, handelt das Ergebnis immer von deiner eigenen Rangfolge: Auch ein hohes „alles ist mir wichtig“-Antwortmuster kann ein Ergebnis nahe null ergeben.

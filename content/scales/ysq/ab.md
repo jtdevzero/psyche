@@ -40,6 +40,17 @@ A kör lépései gyakran így követik egymást: helyzet, gondolat, érzés, tes
 
 [példa] A helyzet: a barátnőd lemondja a vasárnapi találkozót. A gondolat: „Biztos megunt.” Az érzés: pánik és szomorúság. A testi jelzés: gyomorszorítás, remegés a kézben. A viselkedés: azonnal öt üzenetet írsz, vagy épp ellenkezőleg, hetekig nem jelentkezel, hogy ne kelljen elszenvedned a visszautasítást. A következmény: a barátnőd zavartan válaszol, vagy egyáltalán nem érti, mi történt, és a távolság valóban nő.
 
+~~~ábra flow
+cím: Egy lemondott találkozó köre
+leírás: A fejezet példája: a helyzettől a gondolaton, az érzésen és a testi jelzésen át a viselkedésig és a következményig. Fiktív példa.
+lépés: Helyzet | a barátnőd lemondja a vasárnapi találkozót
+lépés: Gondolat | „Biztos megunt.”
+lépés: Érzés | pánik és szomorúság
+lépés: Testi jelzés | gyomorszorítás, remegő kéz
+lépés: Viselkedés | öt üzenet, vagy hetekig hallgatás
+lépés: Következmény | a barátnő zavart, a távolság nő
+~~~
+
 Ebben a körben két pont van, ahol a változtatás lehetséges: a gondolat és a viselkedés. A gondolat nem tűnik el parancsra, de lehet mellé másik magyarázatot is tenni. A viselkedés pedig kiszámíthatóbbá tehető egy kis szünet beiktatásával.
 
 ## Honnan alakulhat ki {d}

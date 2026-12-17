@@ -33,7 +33,26 @@ Common humanity is really a movement of attention. When something painful happen
 
 One loop runs like this. Trigger: something goes wrong that mattered. First thought: "this is on me". If what follows is "this happens to others too, this is a familiar human situation", shame and tension may decrease, the shoulders and the belly loosen a little, and the breath settles lower. Then the next step is easier: telling someone, trying again or repairing. The result is usually less hiding and more connection. You can see the failure as part of human experience, so the next failure also feels less threatening.
 
+~~~ábra flow
+cím: When the wider picture appears
+leírás: One possible course, not a rule: if the thought "this happens to others too" joins the thought "this was down to me", shame may ease and the next step becomes easier.
+lépés: Trigger | something that mattered goes wrong
+lépés: First thought | "this was down to me"
+lépés: Wider picture | "this happens to others too"
+lépés: Easing shame | less tension
+lépés: Next step | you tell someone, try again or put it right
+~~~
+
 The other loop has the opposite sign: the thought "this only happens to me" breeds shame, shame breeds silence, and silence strengthens the impression that others are not struggling. The chapter [scs.IS](scs.IS) deals with this pair (the isolation side) in detail.
+
+~~~ábra cycle
+cím: The cycle of "this only happens to me"
+leírás: One possible reversed cycle, not a rule: the thought "this only happens to me" breeds shame, shame breeds silence, and silence strengthens the impression that the others aren't struggling.
+lépés: "This only happens to me" | the isolating thought
+lépés: Shame | the difficulty becomes a secret
+lépés: Silence | you tell no one
+lépés: Others seem not to struggle | the feeling of isolation grows
+~~~
 
 [kutatás] Leary and colleagues in 2007 looked, across five studies, at how self-compassionate people handle unpleasant events. In the last study they induced a self-compassionate mindset experimentally, and found that as a result people acknowledged their own role in negative events without being flooded by negative emotions. According to the authors, self-compassion differs from self-esteem in its effects, and in some cases is more beneficial.
 

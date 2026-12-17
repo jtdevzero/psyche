@@ -109,6 +109,15 @@ A fenntartó kör egyik formája: a kontrollra való törekvés rövid távon re
 
 Hogyan olvasd: vedd a két hatalom-tételed átlagát, vond ki belőle a mind a 21 tételre vett átlagodat. Például ha a hatalom-tételekre 3 és 4 a válaszod (átlag 3,5), a 21 tételre vett átlagod pedig 4,2, akkor az érték −0,7: a hatalom nálad most a többi érték alatt van. Ha a saját átlagod 3,0, ugyanez a 3,5 már +0,5: a hatalom fontosságát a többi értékedhez mérjük, nem a válaszadási szokásodhoz. A három tartomány határa házi megegyezés.
 
+~~~ábra flow
+cím: Hogyan olvasd a hatalom-pontot
+leírás: A fejezet példája: a két hatalom-tétel átlaga 3,5, a 21 tételes átlag 4,2, a különbség −0,7, vagyis a hatalom nálad a többi érték alatt áll.
+lépés: Két tétel átlaga | 3 és 4, átlag 3,5
+lépés: Saját átlagod | mind a 21 tételre 4,2
+lépés: Különbség | 3,5 − 4,2 = −0,7
+lépés: Olvasat | a hatalom a többi érték alatt áll
+~~~
+
 **Alacsony (−0,5 alatt).** Nálad a rang és a vagyon szerényebb szerepet kap. Gyakran jelent nyugalmat a státusszal szemben, néha viszont azt, hogy a saját szavad nem kerül elő.
 
 **Közepes (−0,5 és +0,5 között).** Se nem hajt, se nem riaszt: a hatalom nagyjából annyi helyet foglal, mint a többi érték átlagosan.

@@ -76,6 +76,17 @@ Typical triggers: evening, being alone, after a long day, an argument at work, a
 
 [modell] The maintaining cycle: feeling, eating, brief relief, shame or self-criticism, new tension, eating. The cycle does not start at eating but at the tension, so taking the cycle apart also starts there.
 
+~~~ábra cycle
+cím: The emotional-eating loop
+leírás: One possible course, a theoretical model, not a rule; the loop starts at the tension, not at the eating.
+lépés: Feeling | tension, anxiety, an empty evening
+lépés: Eating | quick relief close at hand
+lépés: Brief relief | the pressure eases for a few minutes
+lépés: Shame or self-criticism | after the relief
+lépés: New tension | the loop starts again
+kiemelés: 1
+~~~
+
 [kutatás] The three parts of the emotional eating scale of Arnow and colleagues (1995) (anger/frustration, anxiety, low mood) were all linked with binge-eating episodes, and not linked with restraint.
 
 [magyarázat] Emotional eating is therefore a separate pattern, not a variant of restraint.

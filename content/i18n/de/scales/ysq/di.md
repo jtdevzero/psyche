@@ -75,6 +75,17 @@ Auch die Unterscheidung zwischen Abhängigkeit und Vertrauen hilft. Wer einer Fa
 
 [modell] Das Abhängigkeitsschema wirkt oft nicht im Moment der Entscheidung, sondern davor und danach. Die folgenden fünf Phasen sind eine veranschaulichende Einteilung, kein Modell aus der Forschung. Es lohnt sich, die Entscheidung in kleinere Phasen zu zerlegen, damit du siehst, in welcher Phase du das Steuer abgibst.
 
+~~~ábra flow
+cím: Die fünf Phasen einer Entscheidung
+leírás: Eine veranschaulichende Einteilung, kein Modell aus der Forschung: Sie hilft zu sehen, in welcher Phase du das Steuer abgibst.
+ikon: kompasz
+lépés: Frage | „ich muss entscheiden, ob …“
+lépés: Information | du legst vorher fest, wie viele Quellen du ansiehst
+lépés: Abwägen | deine eigenen Kriterien, nicht die anderer
+lépés: Aussprechen | laut oder schriftlich, bevor du es jemandem zeigst
+lépés: Folgen | eine lehrreiche, keine „schlechte“ Entscheidung
+~~~
+
 **Der erste Abschnitt ist, die Frage zu formulieren.** Oft stockt der Prozess schon hier: Du weißt nicht, was du entscheiden willst, und fragst deshalb jeden etwas anderes. Wenn du in einem Satz aufschreibst: „Ich muss entscheiden, ob …“, wird die Frage kleiner und handhabbarer.
 
 **Der zweite Abschnitt ist das Sammeln von Informationen.** Hier übertreibt das Schema oft: Du siehst dir immer mehr Quellen an, weil das Gefühl, genug Informationen zu haben, nicht kommt. Es hilft, wenn du vorher festlegst, wie viele Quellen du dir ansiehst und wann du aufhörst.

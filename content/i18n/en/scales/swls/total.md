@@ -69,6 +69,15 @@ The question comes up more sharply at anniversaries, when moving, after a breaku
 
 [modell] One loop: comparison, feeling of lack, narrowing attention to the lack, an even bigger feeling of lack. The other: noticed good things, gratitude, more connections, greater satisfaction.
 
+~~~ábra cycle
+cím: The cycle of comparison
+leírás: One possible loop, not a rule: comparison creates a sense of lack, attention narrows to what is missing, and the feeling of lack grows.
+lépés: Comparison | your own life measured against others'
+lépés: Sense of lack | something seems like less
+lépés: Narrowing attention | you focus on what is missing
+lépés: Greater lack | even more comparison follows
+~~~
+
 ## Areas of life
 
 **Partnership.** A large part of the overall picture comes from your relationships.

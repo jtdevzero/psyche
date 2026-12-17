@@ -23,6 +23,16 @@ It says nothing about courage, recklessness or creativity, and it does not predi
 
 The ranges 1–3, 4–6 and 7–10 are the site's internal conventions; no external source supports them.
 
+~~~ábra bands
+cím: The Quick Start value in three zones
+leírás: The 1–10 value splits into three zones: 1–3 resistant, 4–6 flexible, 7–10 initiating. A local grouping, not a published cut-off, and not the zones of the Kolbe instrument.
+min: 1
+max: 10
+sáv: 3 | Resistant | 1–3
+sáv: 6 | Flexible | 4–6
+sáv: 10 | Initiating | 7–10
+~~~
+
 ## How it works {d}
 
 [modell] According to Kolbe's view, conation is a third, separate area besides thinking and feeling: the way you instinctively begin to act. There are four modes, and on each of them three zones are possible: initiating, flexible or resisting. For the Quick Start, the initiating zone is the experimenting, improvising, risk-taking style, and the resisting zone is the one that prefers stability and a plan made in advance.

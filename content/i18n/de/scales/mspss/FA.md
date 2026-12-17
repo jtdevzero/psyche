@@ -29,6 +29,18 @@ Die vier Familien-Items handeln von zwei Arten der Unterstützung: praktischer u
 
 [modell] Ein möglicher Kreislauf: Der Gedanke lautet „sie würden mich ohnehin nicht verstehen“, das Gefühl ist Angst oder Scham, der Körper spannt sich an, das Verhalten ist Schweigen oder Themenwechsel. Die Familie sieht daran, dass etwas nicht stimmt, und fragt mehr, und du ziehst dich noch weiter zurück. Der Kreislauf ist eine Abwehr, kein Fehler, und ein kleines, sicheres Aussprechen kann ihn lindern.
 
+~~~ábra cycle
+cím: Der Kreis des Rückzugs in der Familie
+leírás: Ein möglicher Kreislauf, keine Regel. Der Gedanke „sie würden mich sowieso nicht verstehen“ führt zum Schweigen, die Familie fragt mehr, und du ziehst dich noch weiter zurück; ein kleines, sicheres Aussprechen kann ihn lindern.
+ikon: kor
+lépés: Gedanke | „sie würden mich sowieso nicht verstehen“
+lépés: Gefühl | Angst oder Scham
+lépés: Körper | Anspannung
+lépés: Schweigen | Themenwechsel
+lépés: Die Familie fragt | rät, überschreitet Grenzen
+lépés: Noch mehr Rückzug | der Kreis beginnt von vorn
+~~~
+
 [magyarázat] Die Herkunftsfamilie wählst du nicht: Mit den Menschen, die du bekommen hast, musst du etwas anfangen; eine gewählte Familie ist anders, dort entscheidest du. Das erklärt, warum Verbundenheit und Distanz gleichzeitig vorhanden sein können.
 
 ## Woher es kommen kann {d}

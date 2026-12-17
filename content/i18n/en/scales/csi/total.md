@@ -23,6 +23,18 @@ The CSI-4 measures global satisfaction: it gives a single number. It does not sh
 
 [modell] Relationship satisfaction can thus be low because there is little that is good, or because there is a lot that is difficult. The two cases call for different steps: in the first, more shared good experiences can help; in the second, managing the tension.
 
+~~~ábra matrix
+cím: Little that is good, or a lot that is hard?
+leírás: Theoretical model, not a measured value. An indifferent and an ambivalent relationship can land on the same one-dimensional score, but they call for different steps: more shared good experiences, or managing the tension.
+x: Hard (negative quality)
+y: Good (positive quality)
+negyed: A lot good, little hard | a satisfied relationship
+negyed: A lot good, a lot hard | ambivalent: managing the tension helps
+negyed: Little good, little hard | indifferent: shared good experiences are missing
+negyed: Little good, a lot hard | the hard part dominates
+kiemelés: 2,3
+~~~
+
 [modell] One possible cycle: a difficult topic comes up ("money again"), the thought is "we will never understand each other"; the feeling is heaviness, the body tightens, the response is silence or a short sentence. The other person reads this as distance and withdraws too. The result is fewer shared conversations, which may show up as lower satisfaction on the next questionnaire.
 
 [magyarázat] Since the CSI-4 gives a single number, this distinction is left to you. One question may help: is there little that is good, or a lot that is hard? If both are faint, the relationship is rather indifferent; if both the good and the hard are strong, it is rather ambivalent (according to Rogge et al., the two differ). With indifference it is worth looking first at the lack of shared good experiences, with ambivalence at how the tension is handled.

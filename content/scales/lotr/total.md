@@ -107,6 +107,17 @@ A várakozásaid leginkább akkor kerülnek előtérbe, ha bizonytalan a kimenet
 
 A felület három sávot használ (14 és 19 a vágópont). Ezeket helyi megegyezésnek tekintjük: publikált, ellenőrzött forrást a 14-es és 19-es határra nem találtunk, a magyar fordításnak pedig nincs normatáblázata.
 
+~~~ábra bands
+cím: A LOT-R három sávja
+leírás: Helyi megegyezés, nem publikált határérték: 14 pont alatt pesszimista beállítódás, 14 és 19 között mérsékelt optimizmus, 19-től optimista beállítódás. Az összeg 0 és 24 közé esik.
+ikon: lampa
+min: 0
+max: 24
+sáv: 14 | Pesszimista beállítódás | 14 alatt
+sáv: 19 | Mérsékelt optimizmus | 14–18
+sáv: 24 | Optimista beállítódás | 19-tól
+~~~
+
 **Pesszimista beállítódás (14 alatt).** A rossz kimenetel várása gyakoribb nálad. Érdemes megnézni, mely területeken érzed ezt a legerősebben, és hogy ez védekezés-e vagy tapasztalat.
 
 **Mérsékelt optimizmus (14–18).** A jóra és a rosszra is számítasz, attól függően, miről van szó. A sáv a skála középső szakasza, nem állítunk róla eloszlást.

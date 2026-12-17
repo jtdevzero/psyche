@@ -68,6 +68,15 @@ The last sentence is the calm strand, neither too strong nor too withdrawn.
 
 The maintaining cycle can be of two kinds. If you rely on confidence and it works out, the picture is strengthened and you ask for help less. If the independent style makes the other person feel left out, the distance grows, and the independent self feels confirmed again.
 
+~~~ábra cycle
+cím: The cycle of the independent self-image
+leírás: One direction of the cycle: because of the independent style the other feels left out, the distance grows, and the independent self feels confirmed again. One possible course.
+lépés: Independent style | confidence, self-reliance
+lépés: The other is left out | feels not part of it
+lépés: Distance grows | less shared experience
+lépés: Confirmed again | the independent self feels justified
+~~~
+
 According to research, communication in the relationship is decisive here. In Mallory's meta-analysis summarising 93 studies, couples' sexual communication was positively related both to sexual satisfaction (r = 0.43) and to relationship satisfaction (r = 0.37), and the quality of communication showed a stronger relationship than its frequency. This is not about the powerful-independent self-image, but it suggests that the same confidence works differently when you also stay open toward the other person.
 
 ## Areas of life

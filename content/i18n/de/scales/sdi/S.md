@@ -76,6 +76,18 @@ Das solitäre Verlangen kann in Einsamkeit, Langeweile, nach Anspannung, nachts 
 
 Die Grenzen der fünf Bereiche (9, 19, 28, 38 Punkte) sind eine hauseigene Vereinbarung, keine Norm und kein klinischer Schwellenwert; die Zahl beschreibt das Verlangen, sie bewertet es nicht.
 
+~~~ábra bands
+cím: Die fünf Bereiche der Summe von 0–48
+leírás: Eine hausinterne Festlegung, keine Norm und keine klinische Schwelle: Die Obergrenzen der fünf Bereiche liegen bei 9, 19, 28, 38 und 48 Punkten.
+min: 0
+max: 48
+sáv: 9 | Sehr niedrig | 0–9
+sáv: 19 | Niedrig | 10–19
+sáv: 28 | Mittel | 20–28
+sáv: 38 | Hoch | 29–38
+sáv: 48 | Sehr hoch | 39–48
+~~~
+
 **Sehr niedrig und niedrig (19 oder weniger).** Im vergangenen Monat hast du selten solitäres Verlangen gespürt. Das kann persönliche Veranlagung sein, die Lebensphase, eine religiöse oder wertebasierte Entscheidung oder eine Folge, zum Beispiel von Müdigkeit, gedrückter Stimmung oder Medikamenten. Wenn eine Veränderung dahintersteht und es dich stört, lohnt sich ein Gespräch mit einer Ärztin oder einem Arzt.
 
 **Mittel (20–28).** Es ist da, beherrscht aber nicht. Das ist die Mitte des Bereichs der Skala, kein „normales“ Niveau.

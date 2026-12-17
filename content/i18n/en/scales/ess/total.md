@@ -66,6 +66,16 @@ A low score shows that you are mostly alert during the day; its blind spot is th
 
 The cut-offs are local orientation bands; the Hungarian version is not validated.
 
+~~~ábra bands
+cím: The daytime sleepiness score
+leírás: Local, orienting bands on the 0–24 scale: 0–10 normal, 11–12 mild, 13–15 moderate, 16–24 severe. The Hungarian version is not validated and the bands are not diagnoses.
+max: 24
+sáv: 10 | Normal | 0–10
+sáv: 12 | Mild | 11–12
+sáv: 15 | Moderate | 13–15
+sáv: 24 | Severe | 16–24
+~~~
+
 **0–10:** daytime sleepiness is not marked. **11–12:** mild. **13–15:** moderate. **16–24:** strong. According to Rosenthal and Dolan (2008), the sensitivity of the cut-off of 10 for identifying apnoea was low (66%), and in a clinical sample a cut-off of 8 was suggested (76%). So a low score does not rule out a problem, and a high score is not proof of one.
 
 ## Cases

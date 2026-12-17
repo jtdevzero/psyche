@@ -74,6 +74,16 @@ Alacsonyabb pontszámnál ezek a mondatok ritkábbak, és gyakran az ellenpárju
 
 A fenntartó kör pozitív irányban így épül: egy választás, amely beválik, növeli a bizalmat, ebből merészebb választás lesz. A negatív változat: ha egy választás rosszul sül el, és szidod érte magad, a következő döntést óvatosabban hozod meg, és kisebb lesz a kielégülés.
 
+~~~ábra cycle
+cím: Az autonómia pozitív köre
+leírás: Elméleti modell: egy beváló választás növeli a bizalmat, ebből merészebb választás lesz. Nem mért érték, és nálad másként is alakulhat.
+ikon: kompasz
+lépés: Választás | saját döntés, amelyet vállalsz
+lépés: Beválik | a döntés működik
+lépés: Bizalom nő | több hited van a saját ítéleted iránt
+lépés: Merészebb választás | a következő döntés nagyobb
+~~~
+
 ## Életterületek
 
 **Munka.** Az autonómia itt a módszerekbe, az időbeosztásba és a prioritásokba való beleszólás. Magas kielégülésnél a munka sajátodnak tűnik, még ha kemény is.

@@ -62,6 +62,17 @@ The most common triggers are boredom, waiting, the time before bed, starting a d
 
 [modell] The maintaining loop goes like this: tension, phone, brief calm, something left undone, new tension, phone. Meanwhile shame ("why can't I stop?") also fuels the loop.
 
+~~~ábra cycle
+cím: The cycle of tension and the phone
+leírás: A maintaining cycle: tension, phone, brief calm, something left undone, new tension, the phone again. Shame also fuels the cycle.
+ikon: kor
+lépés: Tension | boredom, waiting, an unpleasant feeling
+lépés: Phone | the hand reaches for it
+lépés: Brief calm | the feeling eases
+lépés: Something left undone | the task or relationship waits
+lépés: New tension | and the phone again
+~~~
+
 ## Areas of life
 
 **Work and study.** Concentration fragments, tasks take longer. The first two items of the scale ask exactly about this.

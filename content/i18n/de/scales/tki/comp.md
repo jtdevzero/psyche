@@ -69,6 +69,16 @@ Alle enthalten etwas Wahres, und alle verzerren: Sie blasen die Dringlichkeit, d
 
 Der aufrechterhaltende Kreislauf ist einfach: Druck, der andere zieht sich zurück oder verstummt, du empfindest das als Zustimmung, die Entscheidung ist „schnell und klar", der verdeckte Widerstand zeigt sich aber später in anderer Form. Beim nächsten Streit musst du noch härter auftreten, weil das Vertrauen geringer ist.
 
+~~~ábra cycle
+cím: Der verborgene Preis des Durchsetzens
+leírás: Ein möglicher Kreislauf, keine Regel. Unter Druck verstummt die andere Person, du hältst das für Zustimmung, und der verdeckte Widerstand kehrt später in anderer Form zurück.
+ikon: lanc
+lépés: Druck | bestimmtes Argumentieren, vorab entscheiden
+lépés: Verstummen | die andere Person zieht sich zurück
+lépés: Scheinbare Zustimmung | eine schnelle, klare Entscheidung
+lépés: Verdeckter Widerstand | später, in anderer Form
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Im heftigen Streit kann das „Gewinnen" die Beziehung gefährden: Der Partner verstummt oder meidet das Thema hinterher.

@@ -29,6 +29,16 @@ We did not draw the edges of the three bands from research on this subscale: we 
 
 The process begins with a short moment. Something hurts: a criticism, a failed exam, an argument. The body answers almost at once, a squeeze in the throat, heat in the face, a faster heartbeat. After that there are two main directions. In one, attention sinks into the pain, and a series of thoughts starts: "it's always like this", "I can't bear this". In the other, there is a small gap between the pain and the attention, in which you can say: this is what is happening now.
 
+~~~ábra flow
+cím: The gap between the pain and the reaction
+leírás: The chapter's image, not Neff's term: if there is a small gap between the pain and attention, the easing comes faster. If the gap is missing, the second pain grows.
+ikon: hullam
+lépés: Pain | criticism, a failed exam, an argument
+lépés: Bodily response | tight throat, flushed face
+lépés: A small gap | "this is happening now"
+lépés: Easing | less self-torment
+~~~
+
 Neff and the researchers following her regard this gap as the essence of mindfulness in self-compassion. You acknowledge the painful feeling and at the same time keep it from swallowing your thinking. This movement is not calm, more like precise perception. None of the emotions gets smaller by your noticing it, but in the next step you keep more choices: you can write a message, drink a glass of water, or say something caring to yourself.
 
 [kutatás] In a brain imaging experiment (Lieberman et al., 2007), naming emotional faces or images moderated the response of the amygdala, while the right lower part of the prefrontal cortex became more active. Putting things into words may thus also dampen reactivity at the neural level. This was a laboratory situation: labeling a stranger's image is not the same as talking about your own shame.

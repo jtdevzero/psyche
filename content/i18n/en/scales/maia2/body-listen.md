@@ -29,6 +29,15 @@ It is not a diagnosis, it does not measure an emotional problem, and a medical e
 
 The steps of the habit: a signal arrives, your attention stops, you ask ("what is this telling me?"), and you draw an answer that you take into account in your decision.
 
+~~~ábra flow
+cím: The steps of listening to the body
+leírás: The four steps of the habit: a signal arrives, your attention stops, you ask, and you take the answer into account in your decision.
+lépés: Signal | the body signals something
+lépés: Pause | your attention stops
+lépés: Asking | "what is this telling me?"
+lépés: Answer in the decision | taken into account, alongside other information
+~~~
+
 [kutatás] In the first study by Dunn and colleagues (2010), more accurate heartbeat tracking meant a stronger link between the pulse reaction and the arousal rating of emotional pictures (not their positive–negative rating). In the second study, improving bodily sensing helped or hindered the decision, depending on whether the preceding bodily signals supported the advantageous or the disadvantageous choice.
 
 [magyarázat] So the body is not an infallible signalling system. Alongside the information you always need other information: facts, experience, the opinions of others.

@@ -102,6 +102,16 @@ The maintaining cycle can take two forms. In the building version, a thank you s
 
 The number is the sum of three answers, so it ranges from 3 to 15; the band limits were drawn by the app.
 
+~~~ábra bands
+cím: The three bands of gratitude
+leírás: The app's own grouping, not a norm from the literature: the total of three answers runs from 3 to 15; 3–6 rarely experienced, 7–10 appearing from time to time, 11–15 frequent and conscious gratitude.
+min: 3
+max: 15
+sáv: 7 | Rarely experienced | 3–6
+sáv: 11 | Appearing at times | 7–10
+sáv: 15 | Frequent, conscious | 11–15
+~~~
+
 **3–6.** Recently, gratitude has appeared less often in your life as a frequent experience or habit. This may be the current load, tiredness, or simply that other strengths of yours are in the foreground.
 
 **7–10.** Gratitude appears from time to time, but it is not defining. In this band the habit is easy to shape.

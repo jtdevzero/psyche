@@ -27,6 +27,15 @@ Verlangen und körperliche Funktion misst sie nicht, dafür gibt es andere Frage
 
 Eine typische Kette sieht so aus. Durch die Müdigkeit im Alltag und die Routine wird das Zusammensein seltener. Weil das Zusammensein seltener ist, fällt das Sichgehenlassen schwerer. Fehlt das Sichgehenlassen, erscheint auch das Tun des anderen weniger gut, und das Gespräch über das Thema bleibt aus. Und das ausbleibende Gespräch bestärkt das Gefühl „Es ist nicht mehr wie früher“.
 
+~~~ábra cycle
+cím: Eine typische Kette
+leírás: Eine mögliche Kette aus dem Text, keine Regel; bei dir kann es anders verlaufen.
+lépés: Müdigkeit und Routine | seltener Zusammensein
+lépés: Schwerer, sich fallen zu lassen | auch das Tun des anderen wirkt weniger gut
+lépés: Das Gespräch bleibt aus | das Thema wird nicht angesprochen
+lépés: „Nicht mehr wie früher“ | das Gefühl verstärkt sich
+~~~
+
 [kutatás] Nach Daten, die Beaulieu und Kollegen bei 145 langjährigen Paaren zu drei Zeitpunkten über 13 Monate erhoben, standen Verhaltensweisen, die Nähe ausdrücken, und die sexuelle sowie die Beziehungszufriedenheit in einer wechselseitigen Beziehung: Größere Nähe ging später mit größerer Zufriedenheit einher und größere Zufriedenheit mit späterer Nähe. Nach der systematischen Zusammenfassung von Vasconcelos und Kollegen, die 63 Studien durchsieht, gingen Indikatoren sexueller Gesundheit durchgängig mit geringerer Depression und Angst sowie mit größerer Lebensqualität und Lebenszufriedenheit einher.
 
 [magyarázat] Diese Ergebnisse zeigen einen Zusammenhang, sie beweisen nicht, dass das eine das andere verursacht, und sie entstanden an Paaren, nicht an allein Lebenden. Zufriedenheit ist also Teil der Beziehung und des Wohlbefindens, aber nicht der einzige Maßstab und auch kein Pflichtziel.

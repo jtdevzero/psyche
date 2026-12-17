@@ -38,6 +38,16 @@ Társas helyzetben a séma egyfajta radarként viselkedik: azt keresi, mi külö
 
 [magyarázat] Elképzelhető, hogy a magány önmagát táplálja: a fenyegetés felé forduló figyelem megnehezíti a közeledést, a közeledés elmaradása pedig megerősíti az érzést. A séma és a magány különbözik egymástól, de a működésük hasonlíthat.
 
+~~~ábra cycle
+cím: A kívülállás köre
+leírás: Egy lehetséges kör, nem szabály: a visszahúzódás ritkább meghívásokhoz vezet, ez pedig megerősíti az érzést, hogy nem tartozol oda.
+lépés: Új csoport | mindenki ismeri a közös viccet
+lépés: Gondolat | „Én ide soha nem fogok beilleszkedni.”
+lépés: Visszahúzódás | hátrébb ülsz, kevesebbet szólsz
+lépés: Ritkább meghívás | a többiek zárkózottnak látnak
+lépés: Igazolás | „végig igazam volt”
+~~~
+
 Két helyen lehet beavatkozni: amikor meghallod a belső mondatot („nem illek ide”), és amikor a kivonulás helyett egy picike közeledést választasz.
 
 ## Honnan alakulhat ki {d}

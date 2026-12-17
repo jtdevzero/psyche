@@ -72,6 +72,15 @@ Kiváltók: nagy döntések, új kapcsolatok, bemutatkozás, változtatás a mun
 
 Fenntartó kör: kétely, megtorpanás, könnyebbülés, majd önvád vagy elszalasztott lehetőség miatti feszültség.
 
+~~~ábra cycle
+cím: A megtorpanás köre
+leírás: Egy lehetséges fenntartó kör: a kételyből megtorpanás lesz, a rövid megkönnyebbülés után pedig az önvád vagy az elszalasztott lehetőség feszültsége tér vissza.
+lépés: Kétely | nem látod előre a kimenetelt
+lépés: Megtorpanás | a döntés vagy a lépés elmarad
+lépés: Könnyebbülés | rövid ideig tart
+lépés: Feszültség | önvád, elszalasztott lehetőség
+~~~
+
 ## Életterületek
 
 **Munka.** A kezdeményezés és a jelentkezés elmarad, a pályafutás a „majd később” felé sodródik.

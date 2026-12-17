@@ -83,6 +83,17 @@ Tipikus kiváltók: este, egyedül, hosszú nap után, munkahelyi vita, magányo
 
 [modell] A fenntartó kör: érzés, evés, rövid enyhülés, szégyen vagy önbírálat, újabb feszültség, evés. A kör nem az evésnél indul, hanem a feszültségnél, ezért a kör szétszedése is ott kezdődik.
 
+~~~ábra cycle
+cím: Az érzelmi evés köre
+leírás: Egy lehetséges lefutás, elméleti modell, nem szabály; a kör a feszültségnél indul, nem az evésnél.
+lépés: Érzés | feszültség, szorongás, üres este
+lépés: Evés | gyors, kéznél lévő megkönnyebbülés
+lépés: Rövid enyhülés | pár percig enyhül a nyomás
+lépés: Szégyen vagy önbírálat | a megkönnyebbülés után
+lépés: Újabb feszültség | a kör újraindul
+kiemelés: 1
+~~~
+
 [kutatás] Arnow és mtsai (1995) érzelmi evési skálájának három része (düh/frusztráció, szorongás, lehangoltság) mind összefüggött az evési rohamokkal, és nem függött össze a visszafogással.
 
 [magyarázat] Az érzelmi evés tehát külön minta, nem a visszafogás változata.

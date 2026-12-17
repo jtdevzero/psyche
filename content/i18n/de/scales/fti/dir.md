@@ -73,6 +73,16 @@ Die ersten beiden zeigen Klarsicht an, die letzten beiden können auch eine Bots
 
 [modell] Der Kreislauf: Sachliche Rede bringt schnelle Ergebnisse und festigt sich dadurch; währenddessen zieht sich das Gegenüber zurück oder verteidigt sich, und das siehst du beim nächsten Mal als „emotionale Last“, was einen noch sachlicheren Ton bringt. Die Beziehung entfernt sich, die Aufgabe läuft gut.
 
+~~~ábra cycle
+cím: Der Kreislauf der sachlichen Rede
+leírás: Ein möglicher Kreislauf, ein theoretisches Modell: Sachliche Rede bringt schnelle Ergebnisse, der andere zieht sich zurück, und du siehst darin eine „emotionale Last“. Die Beziehung entfernt sich, die Aufgabe kommt voran.
+ikon: lanc
+lépés: Sachliche Rede | schnelles Ergebnis
+lépés: Rückzug | der andere wird defensiv
+lépés: „Emotionale Last“ | so siehst du die Reaktion des anderen
+lépés: Noch sachlicherer Ton | die Beziehung wird distanzierter
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Du kannst ein ehrlicher und gerader Partner oder eine solche Partnerin sein, aber die andere Person braucht vielleicht, dass du vor der Lösung zuhörst.

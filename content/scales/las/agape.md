@@ -36,6 +36,15 @@ Az Agape-hangsúlyú kapcsolatban az öröm gyakran az adásból jön: abból, h
 
 Egy lehetséges kör: a másik szükséglete felmerül, te teszel valamit, ő hálás vagy megkönnyebbül, te jól érzed magad, és legközelebb még gyorsabban lépsz. A kör addig jó, amíg kölcsönös, és te is kapsz. Ha viszont a te szükségleteid hónapokig kimondatlanok maradnak, a hálát fokozatosan a fáradtság, a neheztelés vagy a kiüresedés váltja.
 
+~~~ábra cycle
+cím: Az adás köre az Agape-ban
+leírás: Egy lehetséges kör, nem szabály. Addig jó, amíg kölcsönös: ha a te szükségleteid hónapokig kimondatlanok maradnak, a hálát fáradtság, neheztelés vagy kiüresedés válthatja.
+lépés: Szükséglet | a másiknak felmerül valami
+lépés: Te lépsz | teszel valamit
+lépés: Hála | ő hálás vagy megkönnyebbül
+lépés: Jó érzés | legközelebb még gyorsabban lépsz
+~~~
+
 [kutatás] Amikor Hammock és Richardson a kapcsolat életszakaszait elemezte, az Agape (a Maniával együtt) leginkább a fenntartásnál tűnt elő, a bevonódás és a hűség mutatóival összefüggésben; a kapcsolat felbomlásakor az Agape, a Mania és az Eros is negatív érzelmekkel járt együtt (Hammock és Richardson, 2011).
 
 [magyarázat] Vagyis az odaadó stílus a kapcsolatban sokat adhat, és a végén fájdalmat is hozhat. Keresztmetszeti, korrelációs adat, az okokat nem ismerjük.

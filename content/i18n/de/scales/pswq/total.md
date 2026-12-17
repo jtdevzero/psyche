@@ -72,6 +72,15 @@ Häufige Auslöser: Fristen, unerwartete Nachrichten, das Warten auf ein Ergebni
 
 Der Kreislauf schließt sich oft so: Sorge, kleine Erleichterung durch Planen oder Kontrollieren, dann das Gefühl „Vielleicht habe ich etwas ausgelassen“.
 
+~~~ábra cycle
+cím: Der Kreislauf des Grübelns
+leírás: Ein möglicher Verlauf, keine Regel: Das Prüfen bringt leichte Erleichterung, dann taucht der Gedanke wieder auf, etwas ausgelassen zu haben.
+lépés: Sorge | der Gedanke an einen möglichen schlechten Ausgang
+lépés: Planen oder Prüfen | du gehst es noch einmal durch
+lépés: Leichte Erleichterung | die Unruhe lässt kurz nach
+lépés: Zweifel | „vielleicht habe ich etwas übersehen“
+~~~
+
 ## Lebensbereiche
 
 **Arbeit.** Das Sorgen um Aufgaben und Fristen kann auch nützlich sein, aber wenn du nach jeder abgeschlossenen Arbeit sofort die nächste fürchtest, bleibt die Erholung aus.

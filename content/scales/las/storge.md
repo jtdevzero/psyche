@@ -36,6 +36,15 @@ Ahol a barátság viszi a kapcsolatot, ott az öröm sokszor a közös hétközn
 
 Egy lehetséges kör: a közös idő növeli az ismerősséget, az ismerősség biztonságot ad, a biztonság még több nyíltságot enged. Ez a kör kényelmes. A kockázata viszont az, hogy a barátság csendje elfedi, ha valami kimondatlan marad, vagy ha az egyik fél többet szeretne az érzelmi vagy testi közelségből.
 
+~~~ábra cycle
+cím: A barátságra épülő kapcsolat köre
+leírás: Egy lehetséges kör, nem mért összefüggés: a közös idő ismerősséget, az ismerősség biztonságot, a biztonság nyíltságot hozhat.
+lépés: Közös idő | hétköznapok, beszélgetések
+lépés: Ismerősség | megbízhatóság, humor
+lépés: Biztonság | nyugodt, kiszámítható kapcsolat
+lépés: Több nyíltság | még több közös idő
+~~~
+
 [kutatás] Hazan és Shaver kérdőíves vizsgálatai alapján a felnőtt szerelem a kötődési folyamat egyik formája, és a kötődési stílusok mást-mást élnek meg szerelemként (Hazan és Shaver, 1987).
 
 [magyarázat] A Storge és a kötődés kapcsolata nem egyenes. A barátsági jelleg lehet biztonságos kötődés jele, lehet olyan embernél is, aki a szenvedélytől tart. Hogy nálad melyik áll fenn, a kérdőívből nem derül ki.
@@ -101,6 +110,16 @@ A Storge mögött gyakran a biztonság, a megbízhatóság és a „nem kell meg
 ## Alacsony, közepes és magas pontszám {d}
 
 A sávokat az oldal állapította meg; sem normának, sem klinikai határnak nem szánjuk. A szám négy, 1 és 5 közötti válasz átlaga.
+
+~~~ábra bands
+cím: A Storge átlagának sávjai
+leírás: Az oldal saját beosztása, nem norma és nem klinikai határ: az 1–5-ös átlagon 3 alatt alacsony, 3 és 4 között közepes, 4-től magas.
+min: 1
+max: 5
+sáv: 3 | Alacsony | 3 alatt
+sáv: 4 | Közepes | 3–4
+sáv: 5 | Magas | 4-tól
+~~~
 
 **Nagyon alacsony vagy alacsony (3 alatt; a 2 alatti nagyon alacsony).** Kapcsolatodat nem a lassú, barátságból épülő történet jellemzi. Lehet, hogy gyors tűzzel indult, vagy gyakorlati megfontolással.
 

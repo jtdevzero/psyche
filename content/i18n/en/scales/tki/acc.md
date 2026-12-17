@@ -25,6 +25,19 @@ It cannot tell you whether you gave way rightly: for that the situation and the 
 
 The model places the modes on two axes: how much you push your own cause, and how much you attend to the other's. Accommodating is the "little of my own, much of the other's" corner. For someone who steps here, the momentary aim is mostly protecting the relationship, not winning the matter.
 
+~~~ábra matrix
+cím: Accommodating in the Thomas–Kilmann model
+leírás: Theoretical model, not a measured value. The highlighted quadrant is accommodating: little of your own concern, a lot of the other's. Compromise sits between the two, in the middle.
+ikon: kompasz
+x: Attention to the other's concern
+y: Pursuing your own concern
+negyed: Competing | much own, little of the other's concern
+negyed: Collaborating | much of both
+negyed: Avoiding | little of both
+negyed: Accommodating | little own, much of the other's concern
+kiemelés: 4
+~~~
+
 How it runs in everyday life: tension arises, your attention jumps to the other person's face and voice, you estimate how angry or disappointed they would be, and giving way is the nearest exit. In the short run this brings calm. The need set aside does not disappear, however, and may pile up as small resentment.
 
 [kutatás] In the Slovenian primary care study by Delak and Širok (2022), 173 nurses and 125 doctors completed the official TKI; compromising and avoiding appeared most often, followed by accommodating.
@@ -69,6 +82,17 @@ Behind the accommodating mode there is often the need for attachment and accepta
 ## Triggering situations and maintaining cycles
 
 It comes in mostly where the other person's emotional voice rises, where there is hierarchy, where old roles are alive (parent–child, boss–subordinate), or where the relationship seems fragile. The cycle is this: you give way, the tension dissolves, your brain stores this relief as a reward, your own need recedes, the resentment grows, and in the next situation you give way even faster. Sometimes a sudden outburst breaks the cycle, which is unexpected for the other person and embarrassing for you.
+
+~~~ábra cycle
+cím: The giving-in loop
+leírás: One possible course, a model, not a measurement; sometimes a sudden outburst breaks the loop.
+ikon: kor
+lépés: Tension | the other's voice rises
+lépés: You give in | the tension dissolves
+lépés: Relief | this may strengthen giving in
+lépés: Resentment | your own need moves to the background
+lépés: Even quicker giving in | in the next situation
+~~~
 
 ## Areas of life
 

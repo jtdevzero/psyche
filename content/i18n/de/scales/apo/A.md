@@ -29,6 +29,15 @@ Die Fragen beziehen sich darauf, wodurch du die Entschuldigung des anderen glaub
 
 Der Ablauf sieht typischerweise so aus: Ein Fehler oder eine Verletzung geschieht, im Körper tauchen Ärger, Gerechtigkeitsempfinden und Anspannung auf, und du wartest auf einen Satz, der sagt, wessen Fehler es war. Kommt er nicht, wächst die Anspannung, und der Streit darüber, wer was getan hat, beginnt von vorn. Kommt er, beruhigt sich der Streit oft.
 
+~~~ábra flow
+cím: Worauf die Sprache der Verantwortungsübernahme wartet
+leírás: Theoretisches Modell. Nach einem Fehler entstehen Ärger und Anspannung, und du wartest auf den Satz, der sagt, wessen Fehler es war; kommt er, beruhigt sich der Streit oft, sonst wächst die Spannung.
+lépés: Fehler oder Kränkung | Frist, Versprechen, Missverständnis
+lépés: Anspannung | Ärger, Gerechtigkeitsgefühl im Körper
+lépés: Der erwartete Satz | sagt, wessen Fehler es war
+lépés: Ergebnis | er kommt: Beruhigung; er bleibt aus: Streit beginnt neu
+~~~
+
 [kutatás] Schumann und Dweck fanden in vier Studien, dass es damit zusammenhängt, wie jemand über seine Persönlichkeit denkt, ob er für ein Vergehen die Verantwortung übernimmt: Wer Persönlichkeit für veränderbar hält, übernahm mit größerer Wahrscheinlichkeit Verantwortung, vermutlich weil die Situation für ihn eher eine Entwicklungschance als eine Bedrohung ist. In Schumanns und Ross’ Studie von 2010 entschuldigten sich Frauen häufiger, berichteten aber auch mehr Vergehen, und die Einschätzung der Schwere des Vergehens sagte die Entschuldigung vorher.
 
 [modell] Eine Entschuldigung zu empfangen und eine zu geben ist nicht dasselbe: Dieser Wert zeigt, wodurch du die Entschuldigung eines anderen glaubst, und daraus folgt nicht, dass du selbst so um Verzeihung bittest. Lies ihn zusammen mit den anderen vier Sprachen: Ein 8–0-Profil stützt sich auf ein einziges Element, ein ausgeglichenes (um 4) lässt mehrere Signale gelten. Ist das Profil einseitig, können die fehlenden Sprachen diejenigen sein, die andere benutzen.

@@ -27,6 +27,15 @@ Die BRS verwendet das engste Verständnis von Resilienz: die Rückkehr nach Stre
 
 [modell] Verläufe nach einem Verlust werden oft mit vier anschaulichen Mustern beschrieben (die BRS berührt davon nur das Tempo der Rückkehr). Im *resilienten* Verlauf wird das Funktionieren kaum gestört. Im *sich erholenden* Verlauf verschlechtert sich das Funktionieren eine Zeit lang und kehrt dann allmählich zurück. Im *chronischen* Verlauf bleibt die Belastung monate- oder jahrelang bestehen. Im *verzögerten* Verlauf zeigt sich die Belastung erst später. Das ist ein anschauliches Modell, keine Einordnung: Dein eigener Weg kann aus mehreren Mustern bestehen. Der Abstract von Bonannos Übersicht von 2004 hält fest, dass Resilienz ein von der Erholung getrennter Verlauf ist und auf mehreren Wegen entstehen kann; die genaue Beschreibung der vier Muster steht im Volltext des Artikels, der Abstract bestätigt sie hier nicht.
 
+~~~ábra wheel
+cím: Vier anschauliche Verläufe nach einem Verlust
+leírás: Veranschaulichendes Modell, keine Einteilung und keine Daten: Dein eigener Weg kann aus mehreren Mustern bestehen. Die BRS berührt nur die Geschwindigkeit der Rückkehr.
+szelet: Widerstandsfähig | die Funktionsfähigkeit wird kaum gestört
+szelet: Erholend | die Funktionsfähigkeit lässt eine Zeit nach, dann kehrt sie zurück
+szelet: Anhaltend | die Schwierigkeit bleibt Monate bis Jahre
+szelet: Verzögert | die Belastung zeigt sich erst später
+~~~
+
 [kutatás] Nach Bonannos Übersicht ist Resilienz nach Verlust oder möglichem Trauma häufiger, als die Fachliteratur lange annahm, und sie kann auf mehreren, manchmal unerwarteten Wegen entstehen. Aburn und Kolleginnen und Kollegen (2016) stellten auf der Grundlage einer Übersicht über hundert empirische Artikel fest, dass es für den Begriff der Resilienz keine allgemein akzeptierte Definition gibt.
 
 [magyarázat] Deshalb zeigt die BRS nur, wie du dein eigenes Wiederaufrappeln siehst.
@@ -112,6 +121,16 @@ Der Inhalt der Skala wird aktiviert, wenn ein unerwarteter Verlust, ein Misserfo
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Der Fragebogen verwendet drei Bereiche: unter 3,00 niedrig, 3,00–4,30 durchschnittlich, über 4,30 hoch. Nach Angabe der Seite sind das orientierende Bereiche der Autorinnen und Autoren der Skala. Sie sind nicht quellengeprüft, eine ungarische Norm gibt es nicht, deshalb verwende sie nur zur Orientierung.
+
+~~~ábra bands
+cím: Die drei Orientierungsbereiche der BRS
+leírás: Die Orientierungsbereiche des Fragebogens auf dem Mittelwert 1–5; die Grenzen wurden nicht anhand einer Quelle überprüft, und es gibt keine ungarische Norm.
+min: 1
+max: 5
+sáv: 3 | Niedrig | unter 3
+sáv: 4.3 | Durchschnittlich | 3–4,3
+sáv: 5 | Hoch | über 4,3
+~~~
 
 **Niedrig (unter 3,00).** Nach schweren Ereignissen fühlst du dich langsamer oder mühsamer wieder wie dein altes Ich. Das beschreibt deine jetzige Lage, nicht deinen Charakter, und hinter einer niedrigen Zahl steht manchmal Erschöpfung.
 

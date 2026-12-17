@@ -24,6 +24,15 @@ The scale does not measure talent or effectiveness, nor the price at which you w
 
 [modell] The mechanism: you set something, and at the first obstacle what comes up is not quitting but the question "how do I go on." Difficulty is thus a signal, not a verdict. You correct in response to feedback, you continue, and practice accumulates.
 
+~~~ábra cycle
+cím: The cycle of effort
+leírás: The mechanism as the chapter describes it: difficulty is a signal, not a verdict. You adjust in light of feedback, carry on, and practice accumulates.
+lépés: Goal | you set something
+lépés: Obstacle | "how do I go on?" instead of quitting
+lépés: Adjustment | you continue in light of feedback
+lépés: Accumulating practice | the cycle starts again
+~~~
+
 The supports of the cycle are habit, clear subgoals, and belief that effort matters. It can be weakened by exhaustion, a goal that feels pointless, and the lack of support from your surroundings.
 
 [kutatás] According to Duckworth et al. (2007), grit explained 4% on average of the variance in success measures, and it was not positively related to intelligence, but it was strongly related to conscientiousness.

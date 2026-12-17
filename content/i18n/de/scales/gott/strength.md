@@ -17,6 +17,15 @@ title: Das Fundament der Beziehung (Gottman-Landkarte, Durchschnitt der Grundlag
 
 Die zwanzig Aussagen gliedern sich in vier Blöcke mit je fünf Sätzen. **Liebeslandkarte:** das Wissen über das Leben deiner Partnerin oder deines Partners, zum Beispiel „Ich kenne die derzeit größte Stressquelle meines Partners.“ **Zuneigung und Bewunderung:** ob du dir ins Gedächtnis rufen und auch aussprechen kannst, was du an ihm bewunderst („Ich drücke meinem Partner häufig meine Wertschätzung aus.“). **Zuwendung:** die Antwort auf die kleinen Signale des Alltags („Ich schaue nicht auf mein Handy, wenn mein Partner mit mir spricht.“). **Reparatur:** wie ihr Spannung abbauen und nach einem Streit zueinander zurückfinden könnt („Nach einem Streit finden wir wieder zueinander.“). Wenn ein Block herausfällt, lohnt es sich, zuerst dort zu schauen, was los ist, bevor du aus dem Gesamtdurchschnitt Schlüsse ziehst. Der Wert ist der Durchschnitt der vier Blockdurchschnitte, jeder Block zählt also gleich viel, auch wenn du zu einem nur wenig sagen kannst. Umgekehrt gepolte Aussagen gibt es nicht; bei jeder Aussage bedeutet die 5 „trifft völlig zu“.
 
+~~~ábra wheel
+cím: Die vier Teile des Beziehungsfundaments
+leírás: Die vier Blöcke des Maßes, je fünf Aussagen; die Einordnung der Reparatur ist hier eine eigene Gruppierung, keine exakte Kopie des Gottman-Modells.
+szelet: Liebeslandkarte | das Leben deines Partners kennen
+szelet: Wertschätzung | dich erinnern und aussprechen, was du bewunderst
+szelet: Zuwendung | auf kleine Signale des Alltags antworten
+szelet: Reparatur | nach einem Streit zueinander zurückfinden
+~~~
+
 Diese Selbstbeschreibung spricht aus deiner Sicht. Sie zeigt nicht, wie dein Partner dasselbe sieht, und misst nicht das tatsächliche Verhalten in der Beziehung, das Gottmans Forschung im Labor mit der Kamera aufgezeichnet untersucht hat. Die Aussagen sind auf die Elemente des Modells hin geschrieben; die eigenen Fragebögen des Gottman-Instituts sind urheberrechtlich geschützt, und dies ist keine Kopie davon. Wie weit unser Aussagensatz dasselbe misst wie die in der Forschung verwendeten Methoden, wurde nicht untersucht; dazu gibt es keine veröffentlichten Daten.
 
 Beim gemeinsamen Ausfüllen ist der Unterschied die wertvollste Information: Wenn ihr beide ausfüllt, vergleicht nicht die beiden Durchschnitte wie eine Wertung, sondern sucht die Aussage, bei der eure Antworten am meisten abweichen, und fragt einander, was der andere gemeint hat. Wenn einer von euch abweisend reagiert oder nicht ausfüllen möchte, dränge nicht: Es genügt, über die eigenen Antworten zu sprechen („mir fehlt das“) und nicht darüber, was der andere falsch gemacht hat. Die hiesigen Stichproben (verheiratete, amerikanische, überwiegend heterosexuelle Paare) sind eng: Betrachte sie nicht als Norm dafür, wie eine Beziehung „sein muss“.

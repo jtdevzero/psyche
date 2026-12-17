@@ -40,6 +40,17 @@ A tételek között szerepel például a szokásról való leszokás (ivás, doh
 
 A séma lényege egy gyors alkudozás a pillanatnyi kényelem és a távoli cél között. Amikor a feladat kellemetlen, a figyelem a kényelmesebb lehetőség felé tolódik, és a „majd később” hang meggyőzően szól. A kellemetlen érzés elmúlik, a feladat viszont megmarad, és a következő alkalommal a belső alku még könnyebben megy.
 
+~~~ábra cycle
+cím: A pillanatnyi kényelem alkuja
+leírás: Egy lehetséges lefutás, nem szabály: a kellemetlen feladat mellett a „majd később” hang enyhülést ad, a feladat megmarad, és legközelebb az alku még könnyebben megy.
+ikon: kor
+lépés: Kellemetlen feladat | unalmas, hosszú vagy bizonytalan
+lépés: „Majd később” | a figyelem a kényelmesebb felé tolódik
+lépés: Enyhülés | a kellemetlen érzés elmúlik
+lépés: A feladat megmarad | bosszúság, újabb kellemetlen érzés
+lépés: Könnyebb alku | legközelebb még könnyebben megy
+~~~
+
 [példa] Valaki nekiáll a háztartási feladatoknak, de a második percben kinyitja a telefont, hogy csak „megnézi az időt”. Fél óra múlva a feladat érintetlen, ő pedig bosszús. A bosszúság viszont újabb kellemetlen érzés, amit az újabb képernyőnézés enyhít.
 
 [kutatás] De Ridder és munkatársai (2012) metaanalízise 102 vizsgálatot (összesen 32 648 résztvevő) összegzett arról, hogyan függ össze a személyiségvonásként mért önkontroll a viselkedéssel. A hatás kicsi és közepes között volt, hasonló a kívánt viselkedés végrehajtásánál és a nemkívánt viselkedés visszatartásánál, de az élet területei szerint nagyon változott. Erősebb volt az összefüggés az automatikus, mint a tudatosan irányított viselkedésnél. Az eredmény csoportszintű, és nem mond semmit egyetlen ember sikeréről.

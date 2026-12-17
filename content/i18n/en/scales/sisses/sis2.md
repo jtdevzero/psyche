@@ -68,6 +68,15 @@ SIS2 typically steps forward in an unfamiliar place, between thin walls, next to
 
 [modell] The cycle: I perceive a danger signal, attention turns away, arousal drops, and I take this as feedback that "it really wasn't a good idea." If I break off the situation, the danger passes, and the relief reinforces the next round of caution. If I put the external conditions in order (a door that locks, protection, an open conversation), the cycle often weakens by itself.
 
+~~~ábra cycle
+cím: The circle of external danger signals
+leírás: Theoretical model. At a danger signal attention turns away and arousal drops; the relief after stopping reinforces the next caution. If the external conditions are put in order, the loop may weaken.
+lépés: Danger signal | the situation is "not right"
+lépés: Attention turns away | arousal drops
+lépés: Stopping | the danger passes
+lépés: Relief | reinforces the next caution
+~~~
+
 [kutatás] According to Bancroft and colleagues, high SIS1, which is closely tied to erectile difficulties, was unexpectedly also associated with longer-term risk among gay men; and low SIS2 with riskier sex.
 
 [magyarázat] That is, the two brakes work in different ways and cannot be brought under one number.

@@ -27,6 +27,15 @@ Liebesstile sind keine Typen, in die du eingeordnet werden müsstest, sondern se
 
 [magyarázat] Der Kreislauf kann oft so aufgebaut sein: Die Anziehung gibt ein starkes emotionales Signal, auf das Signal hin trittst du näher, die Annäherung wird erwidert, und das kann die Anziehung weiter steigern. Im Körper kann sich das als schneller Herzschlag, Wärme, unruhige Freude zeigen. Im Verhalten verbringst du mehr Zeit zusammen, achtest mehr, planst weniger voraus. Das ist eine allgemeine Beschreibung, kein gemessener Prozess.
 
+~~~ábra cycle
+cím: Der Kreislauf von Eros
+leírás: Eine allgemeine Beschreibung, kein gemessener Prozess: Die Anziehung gibt ein Signal, die Annäherung wird erwidert, und das kann die Anziehung weiter steigern.
+lépés: Anziehung | ein starkes emotionales Signal
+lépés: Du kommst näher | als Antwort auf das Signal
+lépés: Erwiderung | die Annäherung wird erwidert
+lépés: Stärkere Anziehung | der Kreislauf beginnt von vorn
+~~~
+
 [kutatás] Nach einer britischen Replikation, die sich auf eine amerikanische Untersuchung bezieht, zeigten Studierende, die sagten, dass sie gerade verliebt sind, höhere Eros- und Agape-Werte und einen niedrigeren Ludus-Wert (Erwin, 1999).
 
 [kutatás] In der Arbeit von Hammock und Richardson zu Trennungen gingen Eros, Agape und Mania alle mit negativen Gefühlen am Ende der Beziehung einher (Hammock und Richardson, 2011).

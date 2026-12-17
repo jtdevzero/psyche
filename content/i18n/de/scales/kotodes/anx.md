@@ -43,6 +43,16 @@ Das ängstliche Bindungsmuster lässt sich am leichtesten als sich wiederholende
 
 **Folge.** Wenn der andere antwortet und dich beruhigt, löst sich die Anspannung für kurze Zeit, aber dein System lernt: Die Unsicherheit löst sich durch Bestätigung. Wenn der andere sich vor dem Druck zurückzieht, scheint sich die anfängliche Furcht zu bestätigen. In beiden Fällen kann sich der Kreislauf verstärken.
 
+~~~ábra cycle
+cím: Der Kreislauf des ängstlichen Bindungsmusters
+leírás: Eine mögliche Beschreibung, kein gemessener Prozess: vom Signal über Gedanke, Gefühl und Verhalten bis zur Folge, die den Kreislauf verstärken kann.
+lépés: Signal | der andere wirkt gerade weniger verfügbar
+lépés: Gedanke | „Ich habe etwas falsch gemacht.“
+lépés: Gefühl und Körper | Enge, hastige Atmung
+lépés: Verhalten | nach innen grübeln oder nach außen prüfen
+lépés: Folge | kurze Entlastung, der Kreislauf kann sich verstärken
+~~~
+
 [modell] Die Bindungstheorie nennt dieses Muster Hyperaktivierung: Das Bindungssystem wird „lauter“, und Aufmerksamkeit und Nähesuche verstärken sich. Nach dem Abstract von Dozier und Kobak (1992) lassen sich im Erwachsenen-Bindungsinterview die Regulationsstrategien entlang zwei Dimensionen beschreiben: Sicherheit–Angst und Deaktivierung–Hyperaktivierung. Aus ihrer Hautleitfähigkeitsstudie mit 50 Studierenden erfahren wir vor allem etwas über die deaktivierende Seite; die Hyperaktivierung wurde in dieser Studie nicht direkt gemessen, deshalb übernehmen wir hier nur den Rahmen.
 
 [kutatás] Ran und Zhang (2018) fanden in der Zusammenführung von 12 Bildgebungsstudien, dass der Wert der Bindungsangst positiv mit der Aktivität der linken Amygdala während der Verarbeitung emotionaler Reize zusammenhing. Die Autoren deuteten das als erhöhte Wachsamkeit.

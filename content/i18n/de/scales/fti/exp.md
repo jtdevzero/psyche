@@ -69,6 +69,17 @@ Deine Entdecker-Züge verstärken sich, wenn du in eine neue Umgebung, eine unge
 
 [modell] Der Kreislauf: Neuheit fühlt sich gut an, das gute Gefühl sucht weiteres Neues, lässt aber nach dem Hineinstürzen der Schwung nach, geht die Freude am Beginnen in den Wunsch zum Loslassen über, und Unfertiges häuft sich an. Die Lösung ist kurzfristig der nächste Anfang, langfristig ein erschöpfender Berg an Aufgaben.
 
+~~~ábra cycle
+cím: Der Kreislauf von Neuem und Unfertigem
+leírás: Ein theoretisches Modell, kein gemessener Wert: Neues fühlt sich gut an, doch lässt nach dem Beginn der Schwung nach, häufen sich unfertige Dinge, und die Lösung ist ein neuer Anfang.
+ikon: kompasz
+lépés: Neues | ein gutes Gefühl, Lust auf mehr
+lépés: Loslegen | Aufregung und Schwung
+lépés: Nachlassender Schwung | der Wunsch loszulassen
+lépés: Unfertiges | häuft sich an
+lépés: Neuer Anfang | die kurzfristige Lösung
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Du kannst ein begeisterter und abenteuerlustiger Partner oder eine solche Partnerin sein, aber das Gefühl „keine Routine, keine Beständigkeit“ kann dem anderen Unsicherheit geben. Neben gemeinsamen Abenteuern ist auch eine berechenbare Gewohnheit eine Verbindung.

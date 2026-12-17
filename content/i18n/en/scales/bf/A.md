@@ -153,6 +153,18 @@ Your situation also influences the score: a lasting conflict at work or in the f
 
 The bands below 30, 31–42 and above 43 are the platform's own division and are not based on a norm.
 
+~~~ábra bands
+cím: The five bands of agreeableness
+leírás: The interface's own grouping, not a norm and not a published cut-off: the total runs from 12 to 60; 12–22 very low, 23–30 low, 31–42 medium, 43–50 high, 51–60 very high. No band is better than another.
+min: 12
+max: 60
+sáv: 22 | Very low | 12–22
+sáv: 30 | Low | 23–30
+sáv: 42 | Medium | 31–42
+sáv: 50 | High | 43–50
+sáv: 60 | Very high | 51–60
+~~~
+
 **Low (below 30).** A more critical, more competitive, more open style. You are not naive, and you don't adapt to others' expectations at any price.
 
 **Medium (31–42).** Balanced. You cooperate, but you can also stand up for yourself, and the situation decides which style you choose.

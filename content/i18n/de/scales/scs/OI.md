@@ -29,6 +29,15 @@ Die Bereiche (1–2, 2,5–3,5, 4–5) stammen aus Neffs Grenzen für die Gesamt
 
 [modell] In Neffs Modell ist der Kreislauf der Überidentifikation ein schnell drehender Vorgang in drei Schritten. Der erste Schritt ist das Ereignis: ein Misserfolg, eine Kritik, eine Zurückweisung. Der zweite ist die innere Reaktion: ein starkes Gefühl (Scham, Hilflosigkeit, Wut), das sich sofort zu einem einzigen Satz verdichtet: „Ich bin nicht gut genug.“ Der dritte ist die Verengung: Dieser Satz tritt nicht als Gefühl auf, sondern als Tatsache, und die Aufmerksamkeit misst jede eintreffende Information daran.
 
+~~~ábra flow
+cím: Die drei Schritte der Überidentifikation
+leírás: In Neffs Modell ist der Überidentifikations-Kreislauf ein schnell drehender Prozess: ein Ereignis, eine innere Reaktion, dann die Verengung, in der der Satz als Tatsache auftritt.
+ikon: lanc
+lépés: Ereignis | Misserfolg, Kritik, Ablehnung
+lépés: Innere Reaktion | Scham, Hilflosigkeit, „ich bin nicht gut genug“
+lépés: Verengung | der Satz tritt als Tatsache auf
+~~~
+
 Wenn sich die Aufmerksamkeit verengt, verändert sich auch der Charakter der Gedanken. Die Distanz geht verloren („so fühle ich mich“) und Identität tritt an ihre Stelle („so bin ich“). Die Sätze werden allgemeiner („immer“, „nie“, „niemand“), und auch die Zukunft wird ins Bild gezogen („das wird sich nie ändern“). Der Körper bleibt dabei angespannt, was die Gedanken weiter nährt.
 
 [kutatás] Nolen-Hoeksema und Kollegen (2008) argumentierten in ihrer Übersicht, dass Rumination den Beginn einer Depression konsistenter vorhersagt als deren Dauer, dass sie die soziale Unterstützung untergraben und das Problemlösen verschlechtern kann und dass sie nicht nur mit Depression, sondern auch mit Angst, Essanfällen, hohem Alkoholkonsum und Selbstverletzung zusammenhängen kann. Sie unterschieden das Grübeln von konstruktiverer Selbstreflexion.

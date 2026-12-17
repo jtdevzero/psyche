@@ -27,6 +27,18 @@ The score doesn't tell you whether you are flexible, or whether you always stop 
 
 [modell] According to the model, compromise is the middle of the two axes: some of your own interest and some of the shared one. It is fast, which is why it is popular. It doesn't ask for deep exploration, it doesn't need complete trust, and it works even when the strength of the parties is nearly equal.
 
+~~~ábra matrix
+cím: Where compromise sits in the model
+leírás: Theoretical model, not a measured value. The four corners give the four other modes; compromise sits in the middle of the two axes: some of your own and some of the shared interests.
+ikon: kompasz
+x: Cooperativeness (the other's interest)
+y: Assertiveness (your own interest)
+negyed: Competing | high–low
+negyed: Collaborating | high–high
+negyed: Avoiding | low–low
+negyed: Accommodating | low–high
+~~~
+
 [modell] The momentary sequence: a trigger situation in which two needs clash and there is no time for a long argument. The thought: "let's meet somewhere in the middle." Feeling: impatience, mild weighing up. In the body: medium tone, leaning slightly forward, an offering posture. In behavior: counting, splitting, "I give way on this, you on that." Consequence: faster closure, but it happens that neither of you ends up really satisfied.
 
 [kutatás] In the 2007 study of 126 students, nursing students most often chose compromise, and avoiding second; among students of the other health-profession programs, avoiding led, followed by compromise and accommodating. Level of training and gender made no difference.

@@ -96,6 +96,16 @@ A lelkiismeretesség akkor lép működésbe, ha határidő, felelősség, elvá
 
 **Alacsony lelkiismeretesség.** A halasztás rövid távon enyhülést ad, ami megerősíti a halasztást. A végén a hajrá sikeres lehet, de a stressz és a bűntudat nő. A környezet is fáradhat, ha rajtad múlnak a közös határidők.
 
+~~~ábra cycle
+cím: A halasztás köre
+leírás: Alacsony lelkiismeretességnél lehetséges kör: a halasztás enyhülést ad, ez megerősíti a halasztást, a hajrá sikerülhet, de nő a stressz és a bűntudat. Nálad másként is alakulhat.
+ikon: kor
+lépés: Halasztás | a feladat későbbre kerül
+lépés: Enyhülés | rövid távon könnyebb
+lépés: Hajrá | a végén sikerülhet
+lépés: Bűntudat | nő a stressz és a bűntudat
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** A rendezett és a spontán fél másképp szervez: az egyik tervez, a másik rugalmasan él. A súrlódás gyakori, de megbeszélhető: ki mit vállal, mi az, ami nem alku tárgya.

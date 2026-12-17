@@ -25,6 +25,16 @@ It does not measure abuse. If there is threat, intimidation, control, or physica
 
 [modell] The four horsemen can also work as steps that build on one another, following the order in which the questionnaire lists them: a complaint becomes criticism ("you always forget"), criticism may turn into contempt ("how pathetic you are"), contempt calls up defensiveness ("you're no better"), and in the end someone withdraws. This is an illustrative order: it is not mandatory, and it does not go this way everywhere, but in many relationships it can be recognized.
 
+~~~ábra flow
+cím: The staircase of the four horsemen
+leírás: An illustrative order following the questionnaire's list, not mandatory and not how it goes everywhere: the complaint becomes criticism, criticism becomes contempt, contempt becomes defensiveness, and in the end someone withdraws.
+lépés: Complaint | "you always forget"
+lépés: Criticism | judges the person's character
+lépés: Contempt | mockery, a superior tone
+lépés: Defensiveness | counter-complaint, explaining oneself
+lépés: Stonewalling | going silent, withdrawing
+~~~
+
 The pairs below show how the same pattern can look from the outside and how it can feel from the inside. These are possible readings.
 
 - *Criticism.* From the outside: "you always...", judging the person's character. From the inside: often it feels as if the request got lost and only disappointment is left.

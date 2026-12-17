@@ -67,6 +67,16 @@ It is called forth most by groups without a leader, deadlines, crises, and situa
 
 Maintaining cycle: you take over control, the others let you, you carry more and more of the burden, you wear yourself out, and so you grip the reins even tighter.
 
+~~~ábra cycle
+cím: The cycle of the leader's load
+leírás: One possible cycle, not a judgement: if you take everything over, the others let you, you wear out, and you grip the reins even harder.
+ikon: lanc
+lépés: You take control | you decide everything
+lépés: Others let you | they become more passive
+lépés: More load | you carry more and more
+lépés: Exhaustion | so you grip even harder
+~~~
+
 ## Areas of life
 
 **Relationship.** The pattern of "you decide everything" or "I decide everything" is equally exhausting; here leadership is rather mutual initiative.

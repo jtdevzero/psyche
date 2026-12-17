@@ -64,6 +64,15 @@ Der innere Gegensatz lautet oft so: „Ich möchte nahekommen, aber ich habe Ang
 
 Die gefühlvolle Seite tritt am stärksten in einer neuen Beziehung, nach einer Trennung, in einem intimen Gespräch oder dann in den Vordergrund, wenn sich jemand zärtlich nähert. Als aufrechterhaltender Kreislauf kann wirken, dass du Zärtlichkeit meidest (weil sie deinem Selbstbild widerspricht), dadurch gibt es weniger Berührung, weniger Intimität, und das Selbstbild löst sich noch mehr von der Zärtlichkeit. Das Gegenstück dazu ist, dass du nur Zärtlichkeit zulässt und dein Begehren in den Hintergrund tritt.
 
+~~~ábra cycle
+cím: Der Kreislauf der Zärtlichkeitsvermeidung
+leírás: Er kann als aufrechterhaltender Kreislauf wirken: Du meidest Zärtlichkeit, daher gibt es weniger Berührung und weniger Intimität, und das Selbstbild entfernt sich noch weiter von der Zärtlichkeit. Ein möglicher Verlauf.
+lépés: Zärtlichkeit meiden | sie widerspricht deinem Selbstbild
+lépés: Weniger Berührung | nahe Momente werden seltener
+lépés: Weniger Intimität | weniger Nähe
+lépés: Sich entfernendes Selbstbild | noch weiter von Zärtlichkeit weg
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Zärtlichkeit und sexuelle Nähe können die beiden Menschen verbinden. **Alleinsein.** Die liebevolle Seite besteht auch dann, wenn du gerade keine Partnerin oder keinen Partner hast. **Arbeit.** Sie zeigt sich dort selten, obwohl Empathie und Freundlichkeit auch Eigenschaften am Arbeitsplatz sind. **Freundschaft.** Emotionale Wärme ist auch hier die Grundlage der Verbindung.

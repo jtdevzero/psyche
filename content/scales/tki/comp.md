@@ -76,6 +76,16 @@ Ezek mind tartalmaznak valamit az igazságból, és mind torzítanak: a sürgős
 
 A fenntartó kör egyszerű: nyomás, a másik visszahúzódik vagy elhallgat, te ezt egyetértésnek érzed, a döntés „gyors és tiszta”, a rejtett ellenállás viszont később, más formában jelentkezik. A következő vitánál még keményebben kell kiállni, mert a bizalom kevesebb.
 
+~~~ábra cycle
+cím: A versengés rejtett ára
+leírás: Egy lehetséges kör, nem szabály. A nyomás nyomán a másik elhallgat, ezt egyetértésnek érzed, a rejtett ellenállás pedig később, más formában tér vissza.
+ikon: lanc
+lépés: Nyomás | határozott érvelés, döntés előre
+lépés: Elhallgatás | a másik visszahúzódik
+lépés: Látszólagos egyetértés | gyors és tiszta döntés
+lépés: Rejtett ellenállás | később, más formában
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** Heves vitában a „nyerés” a kapcsolatot veszélyeztetheti: a partner elhallgat, vagy utólag kerüli a témát.

@@ -29,6 +29,15 @@ Es ist keine Diagnose und misst weder Trauma noch Körperbildstörung noch eine 
 
 Vertrauen ist drei Dinge zugleich: Sicherheit (er bedroht dich nicht), Vertrautheit (er gehört mir) und Verlässlichkeit (was er meldet, verdient Aufmerksamkeit). Wird eines davon beschädigt, können auch die anderen ins Wanken geraten: Wenn du ihn nicht für sicher hältst, hörst du nicht auf ihn; wenn du nicht auf ihn hörst, kennst du ihn weniger; wenn du ihn nicht kennst, wird er dir noch fremder.
 
+~~~ábra cycle
+cím: Wenn das Körpervertrauen ins Wanken gerät
+leírás: Ein möglicher Verlauf, ein theoretisches Modell, keine Regel; die drei Bestandteile des Vertrauens beeinflussen einander.
+lépés: Du hältst ihn nicht für sicher | der Körper wirkt nicht verlässlich
+lépés: Du hörst nicht auf ihn | die Signale treten in den Hintergrund
+lépés: Du kennst ihn weniger | es sammelt sich weniger Erfahrung
+lépés: Er wird noch fremder | das Vertrauen sinkt weiter
+~~~
+
 [kutatás] Dunne et al. (2021) analysierten Daten von 281 Patientinnen und Patienten aus der Primärversorgung zu einem einzigen Zeitpunkt. Die schwereren Grade der Depression hingen umgekehrt mit dem Körpervertrauen zusammen (p < 0,001), der leichte Grad ebenso (p < 0,01), und nach der Korrektur für mehrfache Vergleiche blieb nur dieser Zusammenhang signifikant.
 
 [magyarázat] In der Gruppe gingen also geringeres Körpervertrauen und gedrückte Stimmung zusammen. Die Reihenfolge kennen wir nicht, und für den einzelnen Menschen sagt das nichts voraus.

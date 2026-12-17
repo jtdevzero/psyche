@@ -31,6 +31,16 @@ In sozialen Situationen verhält sich das Schema wie eine Art Radar: Es sucht da
 
 [magyarázat] Es ist denkbar, dass sich Einsamkeit selbst nährt: Die auf Bedrohung gerichtete Aufmerksamkeit erschwert die Annäherung, und das Ausbleiben der Annäherung bestätigt das Gefühl. Das Schema und die Einsamkeit sind nicht dasselbe, aber der Mechanismus könnte verwandt sein.
 
+~~~ábra cycle
+cím: Der Kreislauf des Außenseitergefühls
+leírás: Ein möglicher Kreislauf, keine Regel: Der Rückzug führt zu selteneren Einladungen, und das bestätigt das Gefühl, nicht dazuzugehören.
+lépés: Neue Gruppe | alle kennen den gemeinsamen Witz
+lépés: Gedanke | „Ich werde hier nie dazugehören.“
+lépés: Rückzug | du sitzt weiter hinten und sagst weniger
+lépés: Seltenere Einladungen | die anderen halten dich für verschlossen
+lépés: Bestätigung | „ich hatte die ganze Zeit recht“
+~~~
+
 An zwei Stellen kannst du eingreifen: wenn du den inneren Satz hörst („Ich passe hier nicht hin“) und wenn du statt des Rückzugs einen winzigen Schritt auf jemanden zu wählst.
 
 ## Woher es kommen kann {d}

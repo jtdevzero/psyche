@@ -31,6 +31,15 @@ Eine Diagnose gibt sie nicht. Eine Ursache sucht sie auch nicht: Sie trennt die 
 
 [modell] Der Kreislauf der Leistungsangst ist ein bekanntes Muster. Nach einem schwierigeren Abend stellt sich vor dem nächsten die Erwartung ein („heute klappt es auch nicht“), die Aufmerksamkeit richtet sich auf den Körper, und die Anspannung selbst verschlechtert die Situation. Das Ergebnis bestätigt die Angst, und der Kreis verstärkt sich.
 
+~~~ábra cycle
+cím: Der Kreislauf der Leistungsangst
+leírás: Ein bekanntes Muster, ein theoretischer Kreislauf, kein gemessener Wert: Die Erwartung lenkt die Aufmerksamkeit auf den Körper, die Anspannung verschlechtert die Lage, und das Ergebnis bestätigt die Angst.
+lépés: Erwartung | „heute klappt es auch nicht“
+lépés: Körperbeobachtung | die Aufmerksamkeit richtet sich auf den Körper
+lépés: Anspannung | verschlechtert die Lage selbst
+lépés: Bestätigte Angst | der Kreislauf verstärkt sich
+~~~
+
 [kutatás] Rosen und Kollegen (1997) prüften den ursprünglichen IIEF sprachlich in mehreren Sprachen, fanden fünf Faktoren, und die innere Zuverlässigkeit der einzelnen Bereiche lag über 0,73. Cappelleri u. a. (2016) zeigten anhand von Daten einer Sildenafil-Studie, dass mit dem Anstieg des EF-Wertes auch der „Erfolg“ der einzelnen Aussagen steigt; bei einem Wert von 22 lag zum Beispiel die Wahrscheinlichkeit, die Erektion aufrechtzuerhalten, bei 67 Prozent und die des Selbstvertrauens bei 32 Prozent.
 
 [kutatás] Rosen und Kollegen (1997) validierten den ursprünglichen IIEF sprachlich in zehn Sprachen, fanden fünf Faktoren, und die interne Reliabilität der einzelnen Bereiche (Cronbach-Alpha) lag bei 0,73 oder höher. Cappelleri und Kollegen (2016) zeigten anhand von Daten einer Sildenafil-Studie, dass mit steigendem EF-Wert auch der „Erfolg“ der Items steigt; bei einem Wert von 22 betrug die Wahrscheinlichkeit einer „erfolgreichen“ Antwort (eine der beiden günstigsten Kategorien) beim Aufrechterhalten der Erektion 67 und bei der Zuversicht 32 Prozent.

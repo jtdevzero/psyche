@@ -99,6 +99,15 @@ Am stärksten wird es dort aktiv, wo du auf jemandes Wohlwollen angewiesen bist 
 
 Der Kreislauf wird dadurch aufrechterhalten, dass die Abwehr das kurzfristige Risiko senkt, aber der gegenteiligen Erfahrung keinen Raum lässt. Wer sich nie zeigt, kann nicht erfahren, ob der andere es aushalten würde. Und wenn dein Argwohn dazu führt, dass sich der andere zurückzieht, ist das eine weitere Bestätigung.
 
+~~~ábra cycle
+cím: Der Kreislauf aus Abwehr und Misstrauen
+leírás: Die Abwehr senkt das kurzfristige Risiko, lässt aber keinen Raum für die gegenteilige Erfahrung; zieht sich der andere wegen des Misstrauens zurück, ist das eine weitere Bestätigung. Ein Modell, keine Regel.
+lépés: Misstrauen | die Absicht des anderen ist unklar
+lépés: Abwehr | verstecken, kontrollieren oder zurückziehen
+lépés: Keine Gegenerfahrung | es zeigt sich nicht, ob der andere es aushielte
+lépés: Weitere Bestätigung | der andere zieht sich zurück, das Misstrauen wächst
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Nähe und Verletzlichkeit sind hier am größten, deshalb ist das Schema hier am stärksten. Vertrauen entsteht langsam, und eine einzelne kleinere Kränkung kann einen großen Rückschritt bedeuten. Eine häufige Schwierigkeit ist, dass du selbst wohlmeinende Gesten des anderen verdächtig findest oder dass du testest: Du erfindest Fragen und Situationen, um herauszufinden, ob er oder sie verlässlich ist. Wenn dein Partner oder Angehöriger misstrauisch ist, kann es helfen, berechenbar zu sein: Du hältst, was du versprichst, sagst vorher Bescheid, wenn sich etwas ändert, und nimmst seine Fragen nicht als persönlichen Angriff. Teste nicht und dräng nicht zur Öffnung: Das Tempo bestimmt er. Wenn Argwohn in Überwachung, Kontrolle oder Misshandlung übergeht, ist das nicht deine Aufgabe: Hol dir Hilfe (Lelki Elsősegély 116-123; bei Gefahr 112).

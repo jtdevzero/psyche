@@ -31,6 +31,22 @@ Was sie nicht sieht: wie du in den Augen deiner Freunde wirklich bist, wie viel 
 
 [modell] Die zehn Werte des Wertekreises folgen in dieser Reihenfolge aufeinander: Selbstbestimmung, Stimulation, Hedonismus, Leistung, Macht, Sicherheit, Konformität, Tradition, Wohlwollen, Universalismus, dann wieder Selbstbestimmung. Benachbarte Werte sind verwandt, gegenüberliegende können einander widersprechen: Wohlwollen und Universalismus (Selbsttranszendenz) stehen Macht und Leistung (Selbststärkung) gegenüber.
 
+~~~ábra wheel
+cím: Der Platz des Wohlwollens im Wertekreis
+leírás: Theoretisches Modell, kein Messwert: die Reihenfolge der zehn Werte auf dem Kreis; Universalismus ist der Nachbar des Wohlwollens, gegenüber liegen Macht und Leistung.
+szelet: Selbstbestimmung
+szelet: Anregung
+szelet: Hedonismus
+szelet: Leistung | gegenüberliegende Seite
+szelet: Macht | gegenüberliegende Seite
+szelet: Sicherheit
+szelet: Konformität
+szelet: Tradition
+szelet: Wohlwollen | hervorgehoben
+szelet: Universalismus | Nachbar
+kiemelés: 9
+~~~
+
 ## Woher es kommen kann {d}
 
 Es folgen drei mögliche Erklärungen. Keine davon ist für dich bewiesen, sie können sich mischen, und deine Geschichte kann auch eine andere sein.

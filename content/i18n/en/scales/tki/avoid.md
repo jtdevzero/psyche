@@ -27,7 +27,32 @@ The score doesn't tell you whether you are afraid, whether you are a coward, or 
 
 On the model's two axes, avoidance is low on both: neither assertiveness nor cooperation. It isn't "I do nothing" so much as it can be an active decision too: I postpone, I wait it out, I step out.
 
+~~~ábra matrix
+cím: The two axes of the Thomas–Kilmann model
+leírás: A theoretical model, not a measured value. The highlighted quadrant is avoidance: low assertiveness and low cooperativeness. Compromise sits between the two, in the middle.
+ikon: kompasz
+x: Cooperativeness
+y: Assertiveness
+negyed: Competing | high assertiveness, low cooperativeness
+negyed: Collaborating | both high
+negyed: Avoiding | both low
+negyed: Accommodating | low assertiveness, high cooperativeness
+kiemelés: 3
+~~~
+
 [modell] The cycle looks like this. Trigger: you land in a tense topic, or someone strikes a sharp tone. Thought: "there's no time for this now" or "this will lead to trouble." Feeling: unease, then relief on leaving. In the body there may be tightening, a clenched stomach, short breathing, then the easing of the escape, though this differs from person to person. Behavior: changing the subject, silence, slipping away, putting the agenda item off. Consequence: in the short run the tension eases; in the longer run the topic returns, and the avoidance gets stronger.
+
+~~~ábra flow
+cím: The cycle of avoidance
+leírás: One possible course, not a rule; for you it may unfold differently.
+ikon: ajto
+lépés: Trigger | a tense topic or a sharp tone
+lépés: Thought | "there's no time for this now"
+lépés: Feeling | unease, then relief
+lépés: Body | tight shoulders, a clenched stomach
+lépés: Behaviour | postponing, waiting, stepping out
+lépés: Consequence | the issue stays unresolved and returns
+~~~
 
 [kutatás] In 2024, Bruce and colleagues found, among 1,471 American adults, that the groups with higher conflict avoidance scored higher on a measure of psychological distress than the lower-scoring groups, for men and women alike. The high conflict-resolution group had lower distress. The study was cross-sectional, so it can't settle the direction, and it used different (family) conflict tools than the TKI.
 

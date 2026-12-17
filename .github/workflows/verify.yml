@@ -36,6 +36,7 @@ jobs:
           node tests/verify-sources-test.mjs
           node tests/therapist-test.mjs
           node tests/password-nfc-test.mjs
+          node tests/figures-test.mjs
 
           node tests/therapist-rev-test.mjs
           node tests/therapist-large-test.mjs

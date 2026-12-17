@@ -70,6 +70,17 @@ Ezek egészséges változatok, de van árnyoldaluk: a „meg tudom csinálni” 
 
 [modell] A kompetencia-érzés új feladatoknál, értékelésnél, váratlan problémánál és összehasonlításnál szokott megmozdulni. A fenntartó kör kedvező változata: kihívás, erőfeszítés, haladás, megerősítő élmény, újabb kihívás. Ha ez a kör megszakad, például mert a feladatok túl könnyűek vagy túl nehezek, az érzés elhalványul.
 
+~~~ábra cycle
+cím: A kompetencia kedvező köre
+leírás: Elméleti modell: kihívás, erőfeszítés, haladás és megerősítő élmény után újabb kihívás jön. Ha a feladatok túl könnyűek vagy túl nehezek, a kör megszakad, és az érzés elhalványul.
+ikon: kompasz
+lépés: Kihívás | megoldhatónak tűnő feladat
+lépés: Erőfeszítés | dolgozol rajta
+lépés: Haladás | látod, hogy előbbre jutsz
+lépés: Megerősítő élmény | a kompetencia érzése erősödik
+lépés: Újabb kihívás | a kör újraindul
+~~~
+
 A magas pontszám is lehet törékeny: ha egy sikerhez kötött, akkor az első kudarcnál leomolhat. Ilyenkor a stabilabb alap a folyamat, a tanulás, és nem az eredmény.
 
 ## Életterületek

@@ -32,6 +32,16 @@ A két orgazmus-tétel (2. és 9.) nem mindenki számára mérce: az elégedetts
 
 A skála nem mutat diagnózist, nem állapítja meg, hogy működik-e a szexuális működésed, és a „miért” kérdésre sem ad választ: az alacsony elégedettségnek testi, kapcsolati és pszichés oka egyaránt lehet. A sávok (alacsony 10–29, közepes 30–39, magas 40–50) a felület saját megállapodásai, nem publikált klinikai értékek.
 
+~~~ábra bands
+cím: Az ego-alskála három sávja
+leírás: A tíz tétel összege 10 és 50 között van: alacsony 10–29, közepes 30–39, magas 40–50. Helyi beosztás, nem publikált klinikai határérték.
+min: 10
+max: 50
+sáv: 29 | Alacsony | 10–29
+sáv: 39 | Közepes | 30–39
+sáv: 50 | Magas | 40–50
+~~~
+
 Sokféleség: a szerzők abban bíznak, hogy az eszköz nemtől, szexuális irányultságtól és kapcsolati helyzettől függetlenül használható; ezt a fejezet nem tudja megerősíteni. Partner nélkül, azonos nemű kapcsolatban vagy aszexuálisként is lehet értelmes az eredmény, de a tételek heteroszexuális, kapcsolatban élő olvasatra is épülnek, és a fejezet esetei és a McElroy-áttekintés is heteroszexuális helyzetekre vonatkoznak. Ne tekintsd normának, ami ott eredmény.
 
 ## Hogyan működik {d}

@@ -78,6 +78,15 @@ Typical situations: a restaurant, a family lunch, a holiday, a trip, the weekend
 
 [modell] The maintaining cycle: rule, tension while keeping it, keeping it calms, breaking it brings guilt, guilt breeds a stricter rule. The cycle can work even when nothing of it is visible from outside.
 
+~~~ábra cycle
+cím: The cycle of rule and guilt
+leírás: One possible cycle, a model: keeping the rule calms you, breaking it brings guilt, and guilt gives rise to a stricter rule. From the outside nothing may show.
+lépés: Rule | an inner rulebook
+lépés: Keeping it | tension, then relief
+lépés: Breaking it | guilt
+lépés: Stricter rule | the cycle restarts
+~~~
+
 [kutatás] In a meta-analysis comparing 56 experiments, restrained eaters ate more in a bad mood; this was not seen in other groups (people living with obesity, people with eating disorders, those who call themselves emotional eaters) (Evers and colleagues, 2018).
 
 [magyarázat] So a bad mood and rules may act together. Restraint can be shaken in times of emotional tension, which may explain why a strict period can be followed by letting go.

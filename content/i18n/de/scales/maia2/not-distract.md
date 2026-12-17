@@ -55,6 +55,16 @@ Warum Ablenkung bei dir typisch ist, geht aus dem Fragebogen nicht hervor. Mehre
 
 Es zeigt sich vor allem bei Arbeit unter Termindruck, im Bereitschaftsdienst, neben einem kleinen Kind, im Sport, im Wettkampf und während eines Konflikts. Ein aufrechterhaltender Kreislauf: unangenehmes Signal → Ablenkung → vorübergehende Linderung → das Signal kehrt später stärker zurück → wieder Ablenkung. Die andere Richtung ist das „gewaltsame Darüber-Hinweggehen“, bei dem die Leistung eine Zeitlang gut ist, dann Krankheit, Verletzung oder Ausbrennen kommen. Es kommt auch vor, dass du emotionale Anspannung nicht als Körpersignal bemerkst und erst ein plötzlicher Wutausbruch oder Weinen sie zeigt.
 
+~~~ábra cycle
+cím: Der aufrechterhaltende Kreislauf der Ablenkung
+leírás: Ein möglicher Kreislauf: Ablenkung bringt vorübergehende Erleichterung, doch das Signal kehrt später stärker zurück, und es folgt weitere Ablenkung.
+ikon: hullam
+lépés: Unangenehmes Signal | Anspannung, Müdigkeit
+lépés: Ablenkung | Bildschirm, Arbeit, Essen
+lépés: Vorübergehende Erleichterung | die Erleichterung wirkt als Belohnung
+lépés: Stärkere Rückkehr | das Signal ist später lauter
+~~~
+
 ## Lebensbereiche
 
 **Arbeit.** Das Auslassen regelmäßiger Pausen, das Durchkommen mit Schmerzmitteln. **Sport.** Die Fitnessstudio-Mentalität „no pain, no gain“; Verletzung und Anstrengung unterscheiden. **Familie.** Krankheit oder Müdigkeit den anderen zuliebe verschweigen. **Freizeit.** Bildschirm, Essen, Alkohol oder Scrollen als automatische Betäubung; wenn diese fast die einzigen Formen der Ablenkung geworden sind, lohnt es sich, darauf zu achten.

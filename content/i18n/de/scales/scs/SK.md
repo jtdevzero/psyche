@@ -31,6 +31,16 @@ Was das Ergebnis nicht zeigt: Es misst nicht, wie freundlich du zu anderen bist,
 
 [modell] Die körperliche Seite lässt sich vielleicht schnell wahrnehmen. Bei der harten Stimme können sich die Schultern hochziehen, die Brust eng werden, der Magen zucken. Bei einer sanften Stimme verlangsamt sich oft der Atem, und es kann sich die Lücke öffnen, in der man abwägen kann. Das ist individuelle Erfahrung und ein Modell, keine gemessenen Daten. In dieser Lücke entscheidet sich, was du tust: Du rufst den Auftraggeber an und entschuldigst dich, oder du ziehst den Rollladen herunter und schaust drei Tage lang nicht in den Briefkasten.
 
+~~~ábra flow
+cím: Die Lücke nach einem Fehler
+leírás: Ein möglicher Verlauf, ein theoretisches Modell, keine Messdaten; der Ton der inneren Stimme entscheidet, ob Raum zum Abwägen bleibt.
+lépés: Etwas misslingt | oder tut weh
+lépés: Der Ton der Stimme | geduldig oder hart
+lépés: Der Körper | langsamere Atmung oder hochgezogene Schultern
+lépés: Die Lücke | hier lässt sich abwägen
+lépés: Entscheidung | eine Entschuldigung oder die Rollladen herunterlassen
+~~~
+
 [kutatás] Auch die Folgen sind verschieden. Aus fünf Untersuchungen von Leary und Kollegen (2007) ging hervor, dass selbstmitfühlende Menschen nach unangenehmen Ereignissen weniger auseinanderfielen; in einem Experiment, das eine selbstmitfühlende Sichtweise hervorrief, erkannten die Teilnehmenden ihren eigenen Anteil an dem Geschehenen an, ohne von negativen Gefühlen überflutet zu werden. In einer anderen Untersuchung unterschätzten Menschen mit geringem Selbstmitgefühl ihre eigene, auf Video gesehene Leistung im Vergleich zu außenstehenden Beobachtern.
 
 [kutatás] Breines und Chen (2012) untersuchten in vier Experimenten, was geschieht, wenn jemand nach einem Fehler eine selbstmitfühlende Perspektive erhält. In der Selbstmitgefühl-Gruppe zeigten die Teilnehmenden eine größere Bereitschaft, ihre Schwäche zu verbessern, lernten vor einem schweren Test nach dem ersten Misserfolg länger und hatten nach einem moralischen Vergehen eine stärkere Absicht zur Wiedergutmachung. Die Kontrolle war eine Bedingung, die den Selbstwert stärkte, und es gab auch solche ohne Intervention oder nur mit positiver Ablenkung.

@@ -32,6 +32,16 @@ A skála nem állapít meg diagnózist, és azt sem mutatja, mi okozza a kimerü
 
 [modell] A kör: tartós terhelés vagy kevés pihenés mellett az energiatartalékok fogynak. A fáradtság testi jelekben (nehéz végtagok, alvászavar, gyakori betegség) és lelki jelekben (ingerlékenység, érzelmi laposság, a „már nem bírom” érzése) jelenik meg. Erre sokan még többet vállalnak, hogy utolérjék magukat, az pedig tovább merít.
 
+~~~ábra cycle
+cím: A kimerülés köre
+leírás: Elméleti modell: a tartós terhelés felélt tartalékokhoz és testi-lelki jelekhez vezet, a még több vállalás pedig tovább merít.
+ikon: elem
+lépés: Tartós terhelés | kevés pihenés mellett
+lépés: Fogyó tartalék | az energia elfogy
+lépés: Testi és lelki jelek | alvászavar, ingerlékenység, „már nem bírom”
+lépés: Még több vállalás | hogy utolérd magad
+~~~
+
 [kutatás] A kiégés klasszikus leírása (Maslach és mtsai, 2001) a munkahelyi, tartós érzelmi és személyközi stresszre adott válaszként a kimerültséget, a cinizmust, valamint a hatékonyságérzés csökkenését nevezi meg. A CBI személyes alskálája ennek kimerültség-elemére emlékeztet, de a munkától függetlenül kérdez.
 
 [kutatás] Demerouti és mtsai (2001) szerint a munkahelyi követelmények főként a kimerüléssel járnak együtt, az erőforrások hiánya pedig inkább az eltávolodással.

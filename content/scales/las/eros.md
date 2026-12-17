@@ -34,6 +34,15 @@ A szerelemstílusok nem típusok, amelyekbe be kellene sorolódnod, hanem hat, e
 
 [magyarázat] A kör gyakran így épülhet: a vonzalom erős érzelmi jelzést ad, a jelzésre közelebb lépsz, a közeledés viszonzást kap, és ez tovább fokozhatja a vonzalmat. A testben ez gyors szívverésként, melegségként, nyugtalan örömként jelenhet meg. Viselkedésben több időt töltesz együtt, többet figyelsz, kevesebbet tervezel előre. Ez általános leírás, nem mért folyamat.
 
+~~~ábra cycle
+cím: Az Eros köre
+leírás: Általános leírás, nem mért folyamat: a vonzalom jelzést ad, a közeledés viszonzást kap, és ez tovább fokozhatja a vonzalmat.
+lépés: Vonzalom | erős érzelmi jelzés
+lépés: Közelebb lépsz | a jelzésre közeledsz
+lépés: Viszonzás | a közeledés viszonzást kap
+lépés: Fokozódó vonzalom | a kör újra indul
+~~~
+
 [kutatás] Egy amerikai vizsgálatra hivatkozó brit replikáció szerint azok az egyetemisták, akik azt mondták, hogy jelenleg szerelmesek, magasabb Eros- és Agape-pontszámot, alacsonyabb Ludus-pontszámot mutattak (Erwin, 1999).
 
 [kutatás] Hammock és Richardson szakításokat vizsgáló munkájában az Eros, az Agape és a Mania egyaránt negatív érzelmekkel járt együtt a kapcsolat végén (Hammock és Richardson, 2011).

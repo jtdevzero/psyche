@@ -83,6 +83,16 @@ Spürbar wird es, wenn Arbeit oder Lernen mit einer aufgewühlten Phase zusammen
 
 Der häufigste aufrechterhaltende Kreislauf: Aufgewühltsein, die Aufmerksamkeit verengt sich, die Arbeit kommt nicht voran, dadurch wächst die Anspannung, und währenddessen verstärkt sich auch der Glaube „ich bin nicht gut“.
 
+~~~ábra cycle
+cím: Der Kreislauf von Belastung und Arbeit
+leírás: Ein anschauliches Modell, keine Messdaten: Belastung verengt die Aufmerksamkeit, die Arbeit stockt, die Anspannung steigt und der Glaube „Ich bin nicht gut“ wird stärker.
+lépés: Belastung | ein starker unangenehmer Zustand
+lépés: Verengte Aufmerksamkeit | ein Teil folgt dem Gefühl
+lépés: Liegengebliebene Arbeit | die Aufgabe kommt nicht voran
+lépés: Anspannung steigt | Druck, Frist
+lépés: „Ich bin nicht gut“ | die Überzeugung verfestigt sich
+~~~
+
 ## Lebensbereiche
 
 **Arbeit.** Hier ist die Schwierigkeit am offensichtlichsten: rutschende Termine, Fehler, hastige E-Mails und dass das Nachholen im Nachhinein länger dauert als die ursprüngliche Aufgabe. Viele kompensieren regelmäßig mit Überstunden, was auf längere Sicht auch den Burnout vorbereiten kann.

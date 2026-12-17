@@ -24,6 +24,16 @@ Das Schamschema arbeitet wie ein inneres Überwachungssystem. Es misst ständig,
 
 [példa] An einem neuen Arbeitsplatz sieht dich deine Chefin an und sagt nur: „Das gehen wir noch einmal durch.“ In deinem Kopf liegt der Beweis schon vor: Du bist nicht gut genug. Plötzliche Hitze, ein enger Hals, dein Blick senkt sich. Den Rest des Nachmittags sprichst du vorsichtiger und fragst weniger. Dein Kollege sieht jemanden, der sich zurückzieht, deine Chefin jemanden, den die Aufgabe vielleicht nicht interessiert. Der Kreis hat sich geschlossen.
 
+~~~ábra cycle
+cím: Der Kreislauf der Scham
+leírás: Aus dem Beispiel des Kapitels: Der Kreislauf lässt sich an zwei Stellen unterbrechen, beim inneren Satz und beim Verhalten. Ein möglicher Verlauf, keine Regel.
+lépés: Auslöser | die Chefin: „Das sehen wir uns noch an.“
+lépés: Innerer Satz | „ich bin nicht gut genug“
+lépés: Körper | Hitze, enge Kehle, gesenkter Blick
+lépés: Verhalten | vorsichtigeres Sprechen, weniger Fragen
+lépés: Keine neuen Daten | das innere Urteil bekommt keine Antwort
+~~~
+
 [kutatás] Ein großer Überblick über die Schamforschung fasste 108 Studien mit 22.411 Teilnehmenden zusammen. Scham hing stärker mit depressiven Symptomen zusammen (r = 0,43) als Schuld (r = 0,28), und äußere Scham, bei der du dich durch die Augen anderer als schlecht siehst, zeigte einen stärkeren Zusammenhang (r = 0,56) als innere (r = 0,42). Die Daten sind korrelativ, und die Autorinnen und Autoren äußern sich zur Kausalität vorsichtig.
 
 [magyarázat] Das könnte nahelegen, dass der Blick von außen bei Scham eine wichtige Rolle spielen kann, aus einer Korrelation lässt sich aber keine Ursache ablesen. Wenn es so ist, wird verständlich, warum es schwer ist, auszusprechen, wofür wir uns schämen: Teilen scheint ein Risiko, und das Geheimnis hält die Scham gerade aufrecht.

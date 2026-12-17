@@ -60,6 +60,15 @@ Im Hintergrund steht das Bedürfnis nach Kompetenz und Selbstbestimmung: Du möc
 
 Am ehesten lösen es plötzliche Veränderungen, von mehreren Seiten kommende Anforderungen und die Verspätung anderer aus: verschobene Fristen, Krankheit in der Familie, unerwartete Kosten. Der aufrechterhaltende Kreislauf: Die Pläne fallen auseinander, deshalb planst du gar nicht erst, daraus wird noch weniger Kontrolle. Wer überkompensiert (alles kontrolliert), erschöpft sich; wer sich fügt, rutscht ins Aufschieben; wer vermeidet, sieht die Post nicht durch.
 
+~~~ábra cycle
+cím: Der Kreislauf der zerfallenden Pläne
+leírás: Ein aufrechterhaltender Kreislauf: Die Pläne zerfallen, also planst du nicht mehr, und daraus wird noch weniger Kontrolle. Ein möglicher Verlauf.
+ikon: kor
+lépés: Pläne zerfallen | plötzliche Änderung, Forderungen von mehreren Seiten
+lépés: Du planst nicht mehr | es klappt ohnehin nicht
+lépés: Weniger Kontrolle | du hast die Dinge noch weniger im Griff
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Es kann als Gereiztheit oder als Schweigen auftauchen, und dein Partner bezieht es leicht auf sich. **Arbeit.** Es wächst am meisten dort, wo die Prioritäten oft wechseln und du nicht mitreden kannst. **Familie.** In den Jahren mit kleinen Kindern gehört Unvorhersehbarkeit natürlich dazu, deshalb zeigt der Wert auch die Umstände.

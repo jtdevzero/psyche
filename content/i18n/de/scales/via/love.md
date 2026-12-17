@@ -27,6 +27,16 @@ Die drei Aussagen fragen nach der Wichtigkeit von Beziehungen und der Absicht, s
 
 [modell] Die Stärke Liebe beruht auf Gegenseitigkeit: Du öffnest dich jemandem, der andere antwortet, daraus wird Vertrauen, und das Vertrauen macht die nächste Öffnung leichter. Der Kreislauf kann überall ins Stocken geraten: wenn die Antwort ausbleibt, wenn es wegen früherer Verletzungen schwerfällt zu glauben, dass man geliebt wird, oder wenn Nähe eher wie eine Bedrohung wirkt.
 
+~~~ábra cycle
+cím: Der Kreislauf der Gegenseitigkeit
+leírás: Ein Modell: Du öffnest dich jemandem, der andere antwortet, daraus wird Vertrauen, und Vertrauen macht die nächste Öffnung leichter. Der Kreislauf kann überall ins Stocken geraten.
+ikon: kor
+lépés: Sich öffnen | du teilst etwas mit
+lépés: Antwort | der andere reagiert
+lépés: Vertrauen | es fühlt sich sicherer an
+lépés: Leichteres Öffnen | das nächste Teilen
+~~~
+
 [kutatás] Fredricksons (2004) Broaden-and-build-Theorie beschreibt Liebe als positive Emotion, die in sicheren, engen Beziehungen einen Kreislauf aus Freude, Interesse und Zufriedenheit in Gang setzt. Nach Ansicht der Autorin bauen diese erweiterten Erfahrungen dauerhafte Ressourcen auf.
 
 [kutatás] Die Übersichtsarbeit von Holt-Lunstad und Kollegen (2015): Sowohl soziale Isolation als auch Einsamkeit waren mit einem höheren Risiko eines frühen Todes verbunden (im Durchschnitt um 29 beziehungsweise 26 Prozent). In der fünfjährigen Folgeuntersuchung von Cacioppo und Kollegen (2010; 229 Personen) sagte Einsamkeit spätere depressive Symptome voraus.

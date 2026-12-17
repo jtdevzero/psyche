@@ -83,6 +83,15 @@ Az észlelt stressz nem azonos a szorongással, a lehangoltsággal vagy a kiég�
 
 Az alábbi sávok az irodalomban gyakran használt tájékozódó konvenciók, nem validált szakmai határértékek, és a fordítás sem validált.
 
+~~~ábra bands
+cím: Az észlelt stressz összpontszáma
+leírás: A 0–40 pontos skála három tájékozódó sávja: 0–13, 14–26, 27–40. Az irodalomban használt konvenció, nem validált szakmai határérték, és a fordítás sem validált.
+max: 40
+sáv: 13 | Alacsony | 0–13
+sáv: 26 | Közepes | 14–26
+sáv: 40 | Magas | 27–40
+~~~
+
 **0–13:** az elmúlt hónapot többnyire kezelhetőnek éled meg. **14–26:** váltakozó időszak; érdemes nézni, mely napokon billen meg a mérleg. **27–40:** tartósan túlterheltnek érzed magad. Ez nem ítélet, hanem jel arra, hogy a terhelésen vagy a támogatáson változtatni kell; ha hetek óta így van, szakemberrel (háziorvos, pszichológus) is érdemes beszélni.
 
 ## Esetek

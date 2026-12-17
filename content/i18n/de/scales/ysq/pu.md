@@ -121,6 +121,15 @@ Am ehesten wird es aktiv, wenn jemand eine Regel oder Erwartung verletzt: Versp�
 
 Der aufrechterhaltende Kreislauf: Kurzfristig gibt die Strenge Ordnung und ein Gefühl von Kontrolle, langfristig aber ziehen sich die Menschen um dich zurück oder gehen in Abwehr, was den Glauben „Menschen sind nicht verlässlich“ weiter verstärkt.
 
+~~~ábra cycle
+cím: Der Kreislauf aus Strenge und Distanz
+leírás: Strenge gibt kurzfristig Ordnung und ein Gefühl von Kontrolle; langfristig ziehen sich die Menschen zurück oder wehren sich, was den Glauben „Menschen sind nicht vertrauenswürdig“ stärkt. Ein Modell, keine Regel.
+lépés: Strenge | jemand oder du verletzt eine Regel
+lépés: Ordnung und Kontrolle | kurzfristig beruhigend
+lépés: Das Umfeld rückt ab | zieht sich zurück oder wehrt sich
+lépés: „Menschen sind nicht vertrauenswürdig“ | der Glaube wird stärker
+~~~
+
 [kutatás] Eine Metaanalyse von 2012 fand einen starken negativen Zusammenhang zwischen Selbstmitgefühl und psychischen Symptomen (r = –0,54, 95-%-Konfidenzintervall –0,57 bis –0,51; 14 Studien, 20 Stichproben). Die Autoren stellten eine große Heterogenität fest und wiesen keine Publikationsverzerrung nach. Das Ergebnis ist korrelativ und zeigt nicht die Richtung von Ursache und Wirkung.
 
 ## Lebensbereiche

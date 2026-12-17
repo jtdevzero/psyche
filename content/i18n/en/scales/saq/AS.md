@@ -29,6 +29,16 @@ The barrier to sexual communication is often not a lack of words but the risk of
 
 The loop goes like this: a desire or need appears, a thought appears ("I shouldn't be difficult"), the feeling is tension or shame, the behavior is silence, hinting or going along, and the consequence is that the need stays unmet, which breeds quiet dissatisfaction. In the body this can show up as a tight swallow, pressure in the chest, or turning away.
 
+~~~ábra cycle
+cím: The cycle of the risk of speaking up
+leírás: One possible course, not a rule: a wish or need appears, but the risk of saying it leads to silence, and the unmet need breeds quiet dissatisfaction.
+lépés: Need | a wish or desire appears
+lépés: Thought | "don't be difficult"
+lépés: Feeling | tension or shame
+lépés: Behavior | silence, hinting or going along
+lépés: Consequence | unmet need, quiet dissatisfaction
+~~~
+
 [kutatás] In 1997, Morokoff and colleagues developed a sexual assertiveness scale across four studies with 1,613 women in total. They found that sexual experience, fear of the partner's negative response and self-efficacy were consistent predictors of assertiveness, and that assertiveness was moderately related to relationship satisfaction.
 
 [kutatás] Mallory's 2022 meta-analysis pooled data from 38,499 people across 93 studies and found a positive association between sexual communication and relationship satisfaction (r = 0.37) and sexual satisfaction (r = 0.43); the quality of communication was more strongly related to satisfaction than its frequency.

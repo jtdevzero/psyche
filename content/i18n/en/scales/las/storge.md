@@ -29,6 +29,15 @@ Where friendship carries the relationship, the joy is often in the shared everyd
 
 One possible cycle: time together increases familiarity, familiarity gives security, and security allows still more openness. This cycle is comfortable. Its risk, however, is that the quiet of friendship can cover up something left unsaid, or the fact that one partner would like more emotional or physical closeness.
 
+~~~ábra cycle
+cím: The cycle of a friendship-based relationship
+leírás: One possible cycle, not a measured relationship: shared time can bring familiarity, familiarity safety, and safety openness.
+lépés: Shared time | everyday life, conversations
+lépés: Familiarity | reliability, humor
+lépés: Safety | a calm, predictable relationship
+lépés: More openness | even more shared time
+~~~
+
 [kutatás] Based on Hazan and Shaver's questionnaire studies, adult romantic love is one form of the attachment process, and attachment styles experience love in different ways (Hazan and Shaver, 1987).
 
 [magyarázat] The relationship between Storge and attachment is not straightforward. A friendship-like character can be a sign of secure attachment, but it can also be present in someone who is afraid of passion. Which applies to you can't be seen from the questionnaire.
@@ -94,6 +103,16 @@ Behind Storge there is often a need for security, reliability, and for "not havi
 ## Low, medium and high score {d}
 
 The bands were set by the site; we mean them neither as a norm nor as a clinical limit. The number is the average of four answers between 1 and 5.
+
+~~~ábra bands
+cím: The bands of the Storge average
+leírás: The site's own grouping, not a norm or a clinical limit: on the 1–5 average, below 3 is low, between 3 and 4 medium, from 4 high.
+min: 1
+max: 5
+sáv: 3 | Low | below 3
+sáv: 4 | Medium | 3–4
+sáv: 5 | High | 4 and up
+~~~
 
 **Very low or low (below 3).** Your relationship is not characterized by a slow story built on friendship. It may have started with a quick fire, or with practical consideration.
 

@@ -60,6 +60,15 @@ In the background stands the need for competence and self-determination: you wou
 
 It is triggered mostly by sudden changes, demands coming from several sides, and other people's delays: a shifted deadline, illness in the family, an unexpected expense. The maintaining loop: plans fall apart, so you do not even plan, which leaves even less control. Someone who overcompensates (checks everything) becomes exhausted; someone who gives in slides into procrastination; someone who avoids does not look at the mail.
 
+~~~ábra cycle
+cím: The cycle of plans falling apart
+leírás: A maintaining cycle: plans fall apart, so you stop planning, which leaves even less control. One possible course.
+ikon: kor
+lépés: Plans fall apart | sudden change, demands from several sides
+lépés: You stop planning | it won't work out anyway
+lépés: Less control | you hold things even less
+~~~
+
 ## Areas of life
 
 **Partnership.** It can appear as irritability or silence, and your partner may easily take it personally. **Work.** It grows most where priorities are swapped often and you have no say. **Family.** In the years with small children, unpredictability is a natural part, so the score also shows the circumstances.

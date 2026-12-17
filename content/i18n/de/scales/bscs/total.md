@@ -64,6 +64,18 @@ Die Kontrolle rutscht am häufigsten dann, wenn du müde, hungrig, angespannt od
 
 [modell] Der Kreislauf: Impuls, Nachgeben, Erleichterung, Schuldgefühl, schlechtes Gefühl, nächster Impuls. Das Schuldgefühl hält dich so nicht auf, sondern kann zu erneutem Nachgeben führen. Einen dauerhaften Kreislauf treibt oft nicht die fehlende Disziplin an, sondern der Umgang mit dem schlechten Gefühl.
 
+~~~ábra cycle
+cím: Der Kreislauf des Nachgebens
+leírás: Ein theoretisches Modell, keine Regel: Nach dem Nachgeben können Schuldgefühl und schlechte Stimmung den nächsten Impuls auslösen.
+ikon: lanc
+lépés: Impuls | die Versuchung ist griffbereit
+lépés: Nachgeben | die momentane Belohnung gewinnt
+lépés: Erleichterung | kurzes Nachlassen
+lépés: Schuldgefühl | „schon wieder verdorben“
+lépés: Schlechte Stimmung | Anspannung, Selbstkritik
+lépés: Neuer Impuls | getrieben vom Umgang mit dem schlechten Gefühl
+~~~
+
 ## Lebensbereiche
 
 **Arbeit und Lernen.** Hier fallen das Aufschieben und die abschweifende Aufmerksamkeit am meisten auf.

@@ -38,6 +38,15 @@ A tételek „partneri szexuális kapcsolatról” és „szexuális életről�
 
 Az elégedettség általában több szálból áll. Az egyik a testi működés: ha az ébredés, a vágy, a fenntartás vagy a kielégülés akadozik, az elégedettség is csökkenhet. A második a kapcsolat: a bizalom, a kimondott igények, az, hogy mennyire érzed magad látottnak. A harmadik a viszonyítás: mit tartasz „elégnek”, kihez mérsz, mit olvastál vagy láttál. A negyedik a pillanatnyi állapot: kimerültség, stressz, alvás, gyógyszerek.
 
+~~~ábra wheel
+cím: Az elégedettség négy szála
+leírás: Az elégedettség általában több szálból áll: a testi működésből, a kapcsolatból, a viszonyításból és a pillanatnyi állapotból. Elméleti keret, nem mért érték.
+szelet: Testi működés | ébredés, vágy, fenntartás, kielégülés
+szelet: Kapcsolat | bizalom, kimondott igények, a látottság érzése
+szelet: Viszonyítás | mit tartasz elégnek, kihez mérsz
+szelet: Pillanatnyi állapot | kimerültség, stressz, alvás, gyógyszerek
+~~~
+
 [kutatás] Egy 87 fős, tizennyolc hónapos követéses vizsgálat szerint a szexuális és a kapcsolati elégedettség egyszerre változott, és a változás egy részét az intim kommunikáció minősége magyarázta; egyik oksági irányra sem talált a szerző erős bizonyítékot (Byers, 2005). Egy 145 hosszú távú pár részvételével zajló, tizenhárom hónapos vizsgálatban az intimitást kifejező viselkedések és a szexuális, illetve kapcsolati elégedettség egymást kölcsönösen kísérte (Beaulieu és mtsai, 2023).
 
 [magyarázat] Párokra és csoportokra vonatkozó eredmények, rólad nem mondanak semmit pontosan. Azt azonban megerősítik, hogy a beszélgetés és a gyengédség a szexuális élet alkotóeleme, nem csupán kísérője.
@@ -84,6 +93,17 @@ Rendszerint változás előzi meg: újszülött, hajtós időszak a munkában, b
 ## Alacsony, közepes és magas pontszám {d}
 
 A négy tartományt (2–3, 4–5, 6–7, 8–10) mi húztuk meg a lehetséges összegek arányában; klinikai szakirodalomból nem erednek, és két tételnél eleve szemcsések.
+
+~~~ábra bands
+cím: Az általános elégedettség négy sávja
+leírás: Helyi megegyezés, nem publikált határérték: a két tétel összege 2 és 10 közé esik; 2–3 alacsony, 4–5 közepes, 6–7 jó, 8–10 magas. Két tételnél a sávok szemcsések.
+min: 2
+max: 10
+sáv: 4 | Alacsony | 2–3
+sáv: 6 | Közepes | 4–5
+sáv: 8 | Jó | 6–7
+sáv: 10 | Magas | 8–10
+~~~
 
 **Alacsony (2–3).** Mostanában elégedetlen vagy. Érdemes megnézni, melyik szál a leginkább hiányos (test, kapcsolat, elvárás, pillanatnyi állapot). Ha a testi működés is aggaszt, a háziorvos, az urológus vagy a szexuálterapeuta jó első lépés.
 

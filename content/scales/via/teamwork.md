@@ -34,6 +34,14 @@ Arról nincs adat, hogyan teljesítesz valójában egy közös munkában, és ar
 
 [modell] Ez a fejezet három oldalra bontja az erősséget, ez saját konstrukció, nem a VIA hivatalos felosztása. Az első az öröm: jó érzés együtt dolgozni, nem csak eredményt hozni. A második a figyelem iránya: a csoport célja felé fordulsz, nem csak a saját feladatod felé. A harmadik a hűség, vagyis az, hogy akkor is kitartasz a közös ügy mellett, ha nem épp te vagy az elismert szereplő.
 
+~~~ábra wheel
+cím: A csapatmunka három oldala
+leírás: A fejezet saját felosztása, nem a VIA hivatalos beosztása: öröm, figyelem és hűség.
+szelet: Öröm | jó együtt dolgozni, nem csak eredményt hozni
+szelet: Figyelem | a csoport célja felé fordulsz
+szelet: Hűség | kitartasz akkor is, ha nem te vagy az elismert szereplő
+~~~
+
 [modell] Egy lehetséges kör: a gondolat „ha én nem vállalom, a csapat bajban lesz”; az érzés felelősség és feszültség; a testben fáradtság, vállfeszülés; a viselkedés az, hogy igent mondasz; a következmény, hogy a csapat hálás, a teher viszont nő, és a következő igen még nehezebb kimondani nemet.
 
 [kutatás] A csoportkohézió és a teljesítmény kapcsolatát vizsgáló metaanalízis (Beal és mtsai, 2003) erősebb összefüggést talált, ha a teljesítményt viselkedésként és hatékonysági mutatóval mérték, és ha a munkafolyamat szorosabban összekapcsolta a tagokat. Vagyis az összetartozás ott számít legtöbbet, ahol a tagok valóban egymásra vannak utalva.

@@ -23,6 +23,14 @@ Diese Skala ist das eigene selbstreflexive Instrument des Kurses auf dieser Seit
 
 Das Eintreten entscheidet sich in einer kurzen inneren Entscheidungsfolge. Zuerst bemerkst du, dass etwas nicht stimmt (die Haltung, die Verteilung, die Bitte). Dann wägst du den Preis des Aussprechens ab: Widerstand, Spannung in der Beziehung, ein schlechter Eindruck. Am Ende sagst du es entweder, oder du schluckst es hinunter. Das Aussprechen klärt im günstigen Fall die Lage und bringt deinem Gehirn bei, dass die Angst größer war als die tatsächliche Folge. Das Hinunterschlucken gibt Ruhe, aber die Spannung und die ungelöste Sache bleiben.
 
+~~~ábra flow
+cím: Die innere Entscheidungsfolge beim Eintreten für dich
+leírás: Eine kurze innere Folge: Du bemerkst, dass etwas nicht stimmt, wägst den Preis des Aussprechens ab und sagst es dann oder schluckst es hinunter. Aussprechen kann klären; Hinunterschlucken kann kurzfristig Ruhe geben, aber die Spannung kann bleiben.
+lépés: Du bemerkst | etwas stimmt nicht
+lépés: Du wägst ab | der Preis des Aussprechens: Widerstand, Spannung
+lépés: Aussprechen oder schlucken | es klärt sich, oder die Spannung bleibt
+~~~
+
 [modell] Nach der Theorie der Selbstwirksamkeit (Bandura, 1977) baut sich das Gefühl „ich kann das“ großteils aus eigenen erfolgreichen Versuchen auf. Daraus folgt, dass das Eintreten durch Übung stärker werden kann und auch kleine Schritte zählen. Das ist ein theoretischer Gedanke, kein mit dem Fragebogen gemessenes Ergebnis.
 
 [kutatás] Ben Cherifa et al. (2022) untersuchten tunesische Medizinstudierende im ersten Jahr (125 Personen) mit der Rathus-Skala. Ihnen zufolge erklärten Selbstwertgefühl, klare Botschaftsvermittlung, Angst-Depression und Geschlecht zusammen etwa ein Drittel der Streuung der Selbstsicherheit.
@@ -75,6 +83,16 @@ Hierarchische Situationen (Chef, Arzt, ältere Verwandte), öffentliche Räume, 
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Die Schnittpunkte 2,8 und 3,8 sind eine Vereinbarung dieser Seite, ein veröffentlichter Wert steht nicht dahinter.
+
+~~~ábra bands
+cím: Die Bänder des Durchschnitts „Eintreten für sich“
+leírás: Eine Vereinbarung dieser Seite, kein veröffentlichter Wert: auf dem Durchschnitt von 1 bis 5 ist bis 2,8 niedrig, zwischen 2,8 und 3,8 mittel, ab 3,8 hoch.
+min: 1
+max: 5
+sáv: 2.8 | Niedrig | bis 2,8
+sáv: 3.8 | Mittel | 2,8–3,8
+sáv: 5 | Hoch | ab 3,8
+~~~
 
 **Niedrig (2,8 oder weniger).** Du schluckst deine Meinung oder dein Bedürfnis oft hinunter. Es lohnt sich zu schauen, wo das echten Schaden anrichtet und wo es ein gewählter, friedlicher Schritt ist.
 

@@ -27,6 +27,16 @@ Der Kern des Musters ist die Richtung der Motivation. Für jemanden, der als Obl
 
 Ein möglicher Kreislauf: Er oder sie leistet für andere, bekommt dadurch Bestätigung, übernimmt deshalb noch mehr, während die eigenen Angelegenheiten nach hinten rutschen, was zu Groll führen kann. Der Groll ist nicht immer sichtbar, aber die Spannung wächst und bricht eines Tages unerwartet aus: Schon eine kleine Bitte kann genügen, dass jemand Nein sagt, was es bis dahin nie gegeben hat.
 
+~~~ábra cycle
+cím: Für andere liefern, das Eigene aufschieben
+leírás: Ein möglicher Kreislauf: Du lieferst für andere, bekommst Bestätigung, übernimmst noch mehr, deine eigenen Dinge rutschen nach hinten, der Groll wächst, und bei einer kleinen Bitte sagst du plötzlich Nein.
+lépés: Liefert für andere | die äußere Erwartung treibt an
+lépés: Bekommt Bestätigung | übernimmt daher noch mehr
+lépés: Eigenes rutscht nach hinten | der eigene Plan verkümmert
+lépés: Groll | die Spannung wächst
+lépés: Plötzliches Nein | bei einer kleinen Bitte läuft es über
+~~~
+
 [kutatás] Nach einer Metaanalyse (184 Datensätze), die die Selbstbestimmungstheorie im Gesundheitsbereich untersuchte, sind die Ergebnisse dort besser, wo die Motivation autonom ist und wo die grundlegenden psychologischen Bedürfnisse befriedigt werden (Ng u. a., 2012).
 
 [magyarázat] Das nuanciert das Bild: Äußerer Druck kann in Gang bringen, auf Dauer hilft aber, wenn das Ziel zu deinem eigenen wird. Beim Obliger-Muster besteht die Aufgabe deshalb nicht darin, hart zu dir zu sein, sondern neben deinem eigenen Ziel einen äußeren Halt und einen echten eigenen Grund zu finden.

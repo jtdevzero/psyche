@@ -30,6 +30,16 @@ A skála a szubjektív magányt méri: azt az érzést, hogy kevesebb vagy gyeng
 
 [modell] A magányérzet jelzés, hasonlóan az éhséghez: azt mutatja, hogy a kapcsolódás szükséglete nem teljesül. Fenntartó kör lehet, hogy a magány miatt óvatosabb, bizalmatlanabb leszel, kevesebbet kezdeményezel, így még kevesebb kapcsolat jön létre.
 
+~~~ábra cycle
+cím: A magány fenntartó köre
+leírás: Egy lehetséges kör, modell: a magány miatt óvatosabb leszel, kevesebbet kezdeményezel, így még kevesebb kapcsolat jön létre.
+ikon: kor
+lépés: Magányérzet | a kapcsolódás szükséglete nem teljesül
+lépés: Óvatosság | bizalmatlanabb vagy
+lépés: Kevesebb kezdeményezés | kevesebb írás, hívás
+lépés: Kevesebb kapcsolat | a magány megmarad
+~~~
+
 [kutatás] Hawkley és Cacioppo áttekintése szerint a magány a hosszabb távú következményekkel és mechanizmusokkal együtt vizsgálható, Cacioppo és munkatársai 229, 50–68 éves felnőttet öt évig követtek: a magányosság a későbbi depressziós tünetek változását jósolta, fordítva nem. Hughes és munkatársai szerint a tényleges társas elszigeteltség és a magányérzet összefügg, de a kapcsolat viszonylag szerény, vagyis két külön dologról van szó. Holt-Lunstad és munkatársai (2015) metaanalízise szerint a magányosság és a társas elszigeteltség egyaránt összefügg a korai halálozás nagyobb valószínűségével (a magányosságra a kontrollált vizsgálatokban OR = 1,26). Ez csoportszintű összefüggés, nem jóslat a saját életedre.
 
 ## Honnan alakulhat ki {d}

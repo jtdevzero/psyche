@@ -25,6 +25,16 @@ The scale does not show why you switch, nor whether the switch was a good or bad
 
 [modell] The cycle looks roughly like this. A new opportunity appears and seems attractive. The excitement is strong, while the basic task suddenly feels boring. At such a moment tension or guilt creeps in, which the new direction relieves at once. In the short term, switching is a relief; in the longer term, results, practice, and skill do not accumulate.
 
+~~~ábra cycle
+cím: The cycle of switching
+leírás: One possible cycle, not a rule. In the short run the switch is a relief; in the longer run results, practice and skill do not accumulate.
+ikon: kompasz
+lépés: New opportunity | it looks attractive
+lépés: Boring core task | tension or guilt creeps in
+lépés: Switch | the new direction relieves it at once
+lépés: Nothing accumulates | results and practice fall short
+~~~
+
 [magyarázat] One possible interpretation is that consistency here is not willpower, but how important the goal remains even after the initial novelty has worn off. This is our own reading, not Duckworth's definition. If the importance is in question, the new idea wins more easily.
 
 [magyarázat] In the last stretch of a plan that has been going for months, most people naturally feel less excitement. The question is how you react to this: you wait it out, you reshape it, or you close it and, knowing that, choose something new.

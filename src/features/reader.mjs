@@ -47,7 +47,7 @@ export const PATHS=[
 // --- szószedet: a fejezet magyar szövegében előforduló tudástár-fogalmak (ragozás miatt tőalapú egyezés) ---
 export const fold=s=>String(s??'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase()
 const stem=w=>w.length<=5?w:w.slice(0,w.length-2)
-export const plainText=ch=>ch.sections.map(s=>s.h+'\n'+s.blocks.map(b=>b.k==='ul'||b.k==='ol'?b.items.join('\n'):b.k==='q'?b.lines.join('\n'):b.t).join('\n')).join('\n')
+export const plainText=ch=>ch.sections.map(s=>s.h+'\n'+s.blocks.map(b=>b.k==='ul'||b.k==='ol'?b.items.join('\n'):b.k==='q'?b.lines.join('\n'):b.k==='fig'?b.title:b.t).join('\n')).join('\n')
 export function glossaryFor(huChapter,max=8){
  const text=' '+fold(plainText(huChapter)).replace(/[^a-z0-9]+/g,' ')+' ',found=[]
  concepts8.forEach(([src,title],i)=>{
@@ -65,7 +65,7 @@ export function glossaryFor(huChapter,max=8){
 export function buildIndex(chapters){
  const rows=[]
  for(const [slug,ch] of Object.entries(chapters))ch.sections.forEach((s,i)=>{
-  const text=s.blocks.map(b=>b.k==='ul'||b.k==='ol'?b.items.join(' ')+' ':b.k==='q'?b.lines.join(' ')+' ':(b.t||'')+' ').join('').replace(/\*/g,'')
+  const text=s.blocks.map(b=>b.k==='ul'||b.k==='ol'?b.items.join(' ')+' ':b.k==='q'?b.lines.join(' ')+' ':b.k==='fig'?'':(b.t||'')+' ').join('').replace(/\*/g,'')
   rows.push({slug,i,h:s.h,text,norm:fold(text)})
  })
  return rows

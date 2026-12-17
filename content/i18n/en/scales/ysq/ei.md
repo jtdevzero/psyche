@@ -31,6 +31,14 @@ The schema works in two steps. First a feeling or impulse appears: you feel like
 
 [példa] At a wedding the best man gives a toast, and you are moved. Your throat tightens, your eyes fill with tears, but you quickly reach for your phone and start taking photos. The scene becomes a well-made photo, but you did not fully live through the touching moment.
 
+~~~ábra flow
+cím: The moment of holding back
+leírás: A fictional example from the chapter: you are moved, the inner monitor steps in, and the moment passes without being fully lived.
+lépés: Feeling | you are moved, your throat tightens
+lépés: Inner monitor | "not now, not here, not like this"
+lépés: Holding back | you reach for your phone, the moment passes
+~~~
+
 [kutatás] A 2026 review summarized 29 studies (8,357 participants in total) on the flexibility of emotional expression, that is, on whether someone can, depending on the situation, amplify or hold back their visible emotional reactions. Greater flexibility was generally associated with fewer psychological symptoms and better social functioning; the association with depressive symptoms was r = −0.14, and with anxiety r = −0.13. Most of the results come from cross-sectional, non-clinical samples, the differences between studies were large, and according to the authors no firm conclusion can be drawn about causes.
 
 [modell] So the essence of the schema is not that you hold yourself back, but that this holding back does not depend on the situation but has become a rule.
@@ -166,6 +174,16 @@ If, besides holding back emotions, there is lasting low mood, physical sickness 
 ## Low, medium and high score {d}
 
 The result is an average between 1 and 6. The limits (2.7 and 4.3) were drawn by the site according to the outer thirds of the scale; they are not published values.
+
+~~~ábra bands
+cím: The bands of the Emotional Inhibition average
+leírás: The site's own grouping by the outer thirds of the scale, not a published value: on the 1–6 average, below 2.7 is low, between 2.7 and 4.3 medium, above 4.3 high.
+min: 1
+max: 6
+sáv: 2.7 | Low | below 2.7
+sáv: 4.3 | Medium | 2.7–4.3
+sáv: 6 | High | above 4.3
+~~~
 
 **Low.** For the most part you express your feelings freely, and you are not afraid of them. Emotional openness depends on the situation, so even this does not mean that you must always share everything.
 

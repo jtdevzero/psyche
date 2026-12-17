@@ -32,6 +32,19 @@ Azt nem tudja megmondani, helyesen engedtél-e: ehhez a helyzetet és a tétet k
 
 A modell két tengelyen helyezi el a módokat: mennyire viszed a saját ügyedet, és mennyire figyelsz a másikéra. Az alkalmazkodás a „kevés saját, sok másik” sarok. Aki ide lép, annak a pillanatnyi célja többnyire a kapcsolat védelme, nem az ügy megnyerése.
 
+~~~ábra matrix
+cím: Az alkalmazkodás helye a Thomas–Kilmann-modellben
+leírás: Elméleti modell, nem mért érték. A kiemelt negyed az alkalmazkodás: kevés saját, sok másik ügy. A kompromisszum a kettő között, középen áll.
+ikon: kompasz
+x: Figyelem a másik ügyére
+y: A saját ügy képviselete
+negyed: Versengés | sok saját, kevés másik ügy
+negyed: Együttműködés | mindkettő sok
+negyed: Elkerülés | mindkettő kevés
+negyed: Alkalmazkodás | kevés saját, sok másik ügy
+kiemelés: 4
+~~~
+
 Hétköznapi lefutása: feszültség támad, a figyelmed a másik arcára és hangjára ugrik, megbecsülöd, mennyire lenne dühös vagy csalódott, és az engedés a legközelebbi kiút. Rövid távon ez megnyugvást hoz. A félretett igény viszont nem szűnik meg, apró neheztelésként gyűlhet.
 
 [kutatás] Delak és Širok (2022) szlovén alapellátási vizsgálatában 173 ápoló és 125 orvos töltötte ki a hivatalos TKI-t; leggyakrabban a kompromisszum és az elkerülés jelent meg, ezután az alkalmazkodás.
@@ -76,6 +89,17 @@ Az alkalmazkodó mód mögött gyakran a kötődés és az elfogadás szükségl
 ## Aktiváló helyzetek és fenntartó körök
 
 Leginkább ott lép be, ahol a másik érzelmi hangja felcsúszik, ahol hierarchia van, ahol régi szerepek élnek (szülő-gyerek, főnök-beosztott), vagy ahol a kapcsolat törékenynek tűnik. A kör ez: engedsz, a feszültség oldódik, ez a megkönnyebbülés megerősítheti az engedést (ez modell, nem mérés), a saját igény háttérbe kerül, a neheztelés nő, és a következő helyzetben még gyorsabban engedsz. Néha a hirtelen kitörés töri meg a kört, ami a másiknak váratlan, neked pedig kínos.
+
+~~~ábra cycle
+cím: Az engedés köre
+leírás: Egy lehetséges lefutás, modell, nem mérés; néha a hirtelen kitörés töri meg a kört.
+ikon: kor
+lépés: Feszültség | a másik hangja felcsúszik
+lépés: Engedsz | a feszültség oldódik
+lépés: Megkönnyebbülés | ez megerősítheti az engedést
+lépés: Neheztelés | a saját igény háttérbe kerül
+lépés: Még gyorsabb engedés | a következő helyzetben
+~~~
 
 ## Életterületek
 

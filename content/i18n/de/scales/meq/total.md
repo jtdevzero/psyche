@@ -64,6 +64,17 @@ Die Spannung kommt in den frühen Stunden der Montagmorgen, bei Nachtschichten, 
 
 [modell] Der Kreislauf: Du gehst spät schlafen, stehst früh auf, ein Schlafdefizit entsteht, du holst es am Wochenende nach, und damit ist das Einstellen am Montag wieder schwer. Das Rad dreht sich bei den späten Typen besonders leicht.
 
+~~~ábra cycle
+cím: Der Kreislauf des Montagsstarts
+leírás: Ein möglicher Kreislauf: Spätes Zubettgehen und frühes Aufstehen erzeugen ein Schlafdefizit, und nach dem Aufholen am Wochenende fällt der Montagsstart wieder schwer.
+ikon: hullam
+lépés: Spät ins Bett | die abendliche Wachheit hält noch an
+lépés: Früh aufstehen | Arbeit oder Schule verlangen es
+lépés: Schlafdefizit | sammelt sich unter der Woche an
+lépés: Aufholen am Wochenende | später aufstehen
+lépés: Schwerer Montag | wieder früh in Gang kommen
+~~~
+
 [kutatás] Laut der systematischen Übersicht von Henderson und Kollegen über sieben Studien ist der Zusammenhang zwischen sozialem Jetlag und psychischer Gesundheit bei jungen Menschen nicht eindeutig; die Ergebnisse waren widersprüchlich, aber es zeigten sich Zusammenhänge mit klinischer und saisonaler Depression, bei weiblichen Teilnehmern und in Regionen mit hohen Breitengraden.
 
 [magyarázat] Die Forschung mahnt also zur Vorsicht: Man kann nicht behaupten, dass ein später Typ für sich genommen einen schlechteren seelischen Zustand bedeute.

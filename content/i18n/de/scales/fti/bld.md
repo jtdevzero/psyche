@@ -75,6 +75,16 @@ Die Baumeister-Züge verstärken sich, wenn die Verantwortung groß ist, viel au
 
 [modell] Der Kreislauf: Der Plan gibt Sicherheit, deshalb planst du noch mehr; weicht die Welt dennoch vom Plan ab, hältst du den Plan noch strenger fest und wirst immer weniger flexibel. Die Erleichterung ist eine Weile da, der Druck aber wächst.
 
+~~~ábra cycle
+cím: Wenn der Plan immer strenger wird
+leírás: Ein theoretisches Modell, kein gemessener Wert. Der Plan gibt Sicherheit, darum planst du noch mehr; weicht die Welt davon ab, hältst du den Plan noch fester.
+ikon: lanc
+lépés: Plan | gibt Sicherheit
+lépés: Mehr Planung | die Erleichterung hält nur kurz
+lépés: Abweichung | die Welt folgt dem Plan nicht
+lépés: Strengerer Plan | weniger Flexibilität, mehr Druck
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Du kannst ein treuer, verlässlicher Partner oder eine solche Partnerin sein; spontane Änderungen oder ein anderes Tempo können jedoch Reibung verursachen.

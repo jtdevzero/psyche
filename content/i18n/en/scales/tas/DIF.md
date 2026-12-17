@@ -25,6 +25,16 @@ Bagby, Parker and Taylor summed up twenty-five years of research on the TAS-20. 
 
 [modell] Recognising an emotion has several steps: something stirs in the body, attention notices it, experience and words give it a category, and the situation decides which category fits. With the DIF, the thread typically breaks between the first two steps and the third: you feel the pressure or the trembling, but there is nothing to call it "sadness" or "anger".
 
+~~~ábra flow
+cím: The steps of recognising an emotion
+leírás: Recognising an emotion has several steps. With DIF the thread typically breaks between the first two steps and the third: you feel the pressure or trembling, but there is no word to name it.
+lépés: Bodily signal | something stirs in the body
+lépés: Noticing | attention picks it up
+lépés: Category | experience and words supply it
+lépés: Situation | decides which category fits
+kiemelés: 3
+~~~
+
 [kutatás] In an English study (Brewer and colleagues, 208 people), alexithymic traits went with weaker self-rated perception even of non-emotional bodily signals such as hunger or tiredness. In a questionnaire study across three countries with 814 participants (Gaggero and colleagues), difficulties with bodily perception were mainly linked to difficulty identifying and describing feelings.
 
 [magyarázat] These patterns suggest that the DIF is partly related to how bodily signals are processed. They do not show the direction of causation, however, and they rest on questionnaire self-report.

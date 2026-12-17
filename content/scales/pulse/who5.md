@@ -58,6 +58,16 @@ A jóllét hátterében többnyire pihenni, örülni és értelmes dolgokkal fog
 
 Csökkenhet a szám munkahelyi csúcsidőszak, betegség, veszteség vagy hosszú, rossz alvás után. A kör: az alacsony energia miatt elmarad, ami feltöltene (séta, találkozó), és emiatt tovább csökken az öröm. Fordítva: egy kis, jól sikerült élmény is felfelé indíthat.
 
+~~~ábra cycle
+cím: Az energia és az öröm köre
+leírás: Egy lehetséges kör: az alacsony energia miatt elmarad, ami feltöltene, és emiatt tovább csökken az öröm. Fordítva: egy kis jól sikerült élmény is felfelé indíthat.
+ikon: hullam
+lépés: Alacsony energia | fáradtság, kimerültség
+lépés: Elmarad a feltöltő | séta, találkozó
+lépés: Kevesebb öröm | tovább csökken a jóllét
+lépés: Még kevesebb energia | a kör újraindul
+~~~
+
 ## Életterületek
 
 **Egészség.** Alvás és mozgás. **Munka.** Terhelés és értelem. **Kapcsolatok.** Mennyi közös idő jut a számodra fontos emberekre. **Szabadidő.** Az érdeklődést keltő dolgok megléte vagy hiánya.

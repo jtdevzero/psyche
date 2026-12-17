@@ -25,6 +25,15 @@ A Hungarian version of the MLQ was found reliable and valid in four samples (1,2
 
 [modell] The sense of meaning can be woven from three strands: your goals (where you are headed), comprehension (whether the story of your life holds together) and significance (whether what you do matters). If all three are present, the presence subscale will be high. If one drops out, for example you know what you want but don't see what is at stake, the value of all five items can fall as well.
 
+~~~ábra wheel
+cím: The three threads of meaning
+leírás: A theoretical model, not a measured value: the sense of meaning is woven of three threads, purpose, comprehension and significance.
+ikon: kompasz
+szelet: Purpose | where you are heading
+szelet: Comprehension | the story of your life holds together
+szelet: Significance | what you do matters
+~~~
+
 [példa] Ágnes is a teacher and likes her work, but for a month she hasn't understood why she does it. The classes are the same as last year. When a former student thanks her for one of her old lessons, significance suddenly returns, while the goals have stayed the same.
 
 [kutatás] Li and colleagues found in Chinese (N = 270) and Italian (N = 279) adolescents that presence of meaning went together with less psychological distress, while search for meaning went together with more distress, with similar magnitude in both samples.

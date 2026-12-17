@@ -29,6 +29,15 @@ It does not show how much decision anxiety there is, whether procrastination or 
 
 [modell] Prudence can be broken into three steps. First you sense that the stakes of a decision are higher than usual. Then you give yourself time: you ask someone, look into it, sleep on it. Finally, after weighing, you act, and do not stay inside the loop.
 
+~~~ábra flow
+cím: The three steps of prudence
+leírás: Theoretical model, not a measured value: without the third step, prudence can turn into procrastination.
+ikon: kompasz
+lépés: You sense the stakes | the decision matters more than usual
+lépés: You give yourself time | ask someone, look into it, sleep on it
+lépés: You act | after weighing it up, you do not stay stuck in the loop
+~~~
+
 Without the third step, prudence easily turns into procrastination. The virtue starts where circumspection serves the decision, not replaces it.
 
 [kutatás] In two studies, Tangney and colleagues (2004) linked good self-control to better academic results, fewer psychological symptoms, better relationships and fewer eating or alcohol problems; they found no evidence of a disadvantage of overcontrol. This is not a prudence scale, but it examined related concepts.

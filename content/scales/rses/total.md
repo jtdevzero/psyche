@@ -109,6 +109,16 @@ Az önértékelés ott lesz hangos, ahol értékelnek: értekezlet, vizsga, els�
 
 A három sáv a felület tájékozódó vonala: 15 alatt alacsonyabb, 15–25 átlagos, 26 fölött magasabb. Ezek nem klinikai határértékek, és magyar normaadat nincs mögöttük.
 
+~~~ábra bands
+cím: Az önbecsülés-összeg sávjai
+leírás: Tájékozódó vonalak a 0–30-as összegen: 15 alatt alacsonyabb, 15–25 átlagos, 26 fölött magasabb. Nem klinikai határérték, magyar normaadat nincs.
+min: 0
+max: 30
+sáv: 15 | Alacsonyabb | 15 alatt
+sáv: 25 | Átlagos | 15–25
+sáv: 30 | Magasabb | 26-tól
+~~~
+
 **Alacsonyabb (15 alatt).** Az állítások jelentős részénél inkább egyet nem értesz. Ebből nem következik, hogy kevesebbet érsz, inkább azt mutatja, hogy most sokat bírálod magad. Ha ez hetek óta tart, és mellette tartós lehangoltság, reménytelenség vagy önbántó gondolat is van, érdemes szakemberrel beszélni.
 
 **Átlagos (15–25).** A legtöbb ember itt van. Az önbecsülésed kedvező napokon stabil, nehéz napokon ingadozik. Érdemes megnézni, mikor leng ki.

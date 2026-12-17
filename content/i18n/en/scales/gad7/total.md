@@ -55,6 +55,16 @@ Beneath tense worry there is often a longing for safety, a predictable world and
 
 Anxiety spikes at times of unexpected news, a new task, a decision, illness, financial uncertainty or being alone. The maintaining cycle: the tension makes you sleep worse, the lack of sleep strengthens the worry, and postponing or avoiding gives relief in the short run but sustains the fear in the long run.
 
+~~~ábra cycle
+cím: The loop that keeps anxiety going
+leírás: One possible course, a theoretical model, not a rule; avoidance relieves in the short term and keeps the fear going in the long term.
+ikon: hullam
+lépés: Tension | unexpected news, a new task, uncertainty
+lépés: Worse sleep | because of the tension
+lépés: Stronger worrying | sleep loss strengthens it
+lépés: Postponing, avoiding | relieves in the short term
+~~~
+
 [kutatás] Koutsimani and colleagues collected the studies on the relationship between burnout, depression and anxiety, and the overlap there is considerable too.
 
 ## Life areas

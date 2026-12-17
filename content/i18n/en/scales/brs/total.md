@@ -27,6 +27,15 @@ The BRS uses the narrowest understanding of resilience: the return after stress.
 
 [modell] Trajectories after a loss are often described with four illustrative patterns (the BRS touches only the speed of the return). In the *resilient* trajectory functioning is hardly disturbed. In the *recovering* trajectory functioning worsens for a while and then returns gradually. In the *chronic* trajectory the difficulty remains for months or years. In the *delayed* trajectory the burden appears only later. This is an illustrative model, not a classification: your own path may combine several patterns. The abstract of Bonanno's 2004 review records that resilience is a trajectory distinct from recovery and that resilience can develop along several routes; the detailed description of the four patterns is in the full text of the article, and the abstract does not confirm it here.
 
+~~~ábra wheel
+cím: Four illustrative paths after a loss
+leírás: Illustrative model, not a classification and not data: your own path may combine several patterns. The BRS touches only the speed of bouncing back.
+szelet: Resilient | functioning is barely disturbed
+szelet: Recovering | functioning worsens for a while, then returns
+szelet: Chronic | the difficulty lasts for months or years
+szelet: Delayed | the strain appears only later
+~~~
+
 [kutatás] According to Bonanno's review, resilience after loss or potential trauma is more common than the literature long assumed, and it can develop along several, sometimes unexpected routes. Aburn and colleagues (2016), on the basis of a review of a hundred empirical articles, concluded that the concept of resilience has no universally accepted definition.
 
 [magyarázat] That is why the BRS only shows how you see your own bouncing back.
@@ -112,6 +121,16 @@ The content of the scale is activated when an unexpected loss, a failure at work
 ## Low, medium and high score {d}
 
 The questionnaire uses three bands: below 3.00 low, 3.00–4.30 average, above 4.30 high. According to the site, these are orienting bands from the authors of the scale. They are not source-checked, and there is no Hungarian norm, so use them for orientation only.
+
+~~~ábra bands
+cím: The three orienting bands of the BRS
+leírás: The questionnaire's orienting bands on the 1–5 mean; the limits were not verified against a source, and there is no Hungarian norm.
+min: 1
+max: 5
+sáv: 3 | Low | below 3
+sáv: 4.3 | Average | 3–4.3
+sáv: 5 | High | above 4.3
+~~~
 
 **Low (below 3.00).** After hard events you feel like your old self again more slowly or with more difficulty. This describes your present situation, not your character, and behind a low number there is sometimes exhaustion.
 

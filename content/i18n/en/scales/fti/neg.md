@@ -73,6 +73,16 @@ The Negotiator traits strengthen when there are tense people around you, when so
 
 [modell] The loop: your attunement calms the other person, so they expect it of you; you attend to even more, take on even more, and less and less is left for your own needs. The relationships are warm, but more and more costly.
 
+~~~ábra cycle
+cím: The attunement loop
+leírás: Theoretical model, not a measured value: one possible loop in which being attentive costs more and more.
+ikon: kor
+lépés: You tune in | you calm the other person
+lépés: They expect it from you | your attention becomes taken for granted
+lépés: You take on more | you attend to even more
+lépés: Less is left for yourself | the relationships are warm but increasingly costly
+~~~
+
 ## Areas of life
 
 **Partnership.** You can be a sensitive, attentive partner; the challenge is stating your own need and taking on a dispute.

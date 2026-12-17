@@ -36,6 +36,15 @@ Amit a szám rögzít, az a te ízlésed a megkapott bocsánatkéréshez. Azt ne
 
 [magyarázat] A sor gyakran így néz ki: valami megsérül (bizalom, tárgy, idő, pénz, lehetőség). Dühöt, kimerültséget vagy igazságtalanságot érzel, és megfigyeled, mit tesz a másik. Ha tesz valamit, talán enyhülsz; ha csak beszél, a feszültség megmaradhat. Kívülről ez lehet egy kérdés („és mit fogsz tenni?”), vagy hallgatás. Ilyenkor a puszta szóbeli bocsánatkérés könnyen üresnek hat.
 
+~~~ábra flow
+cím: Amit a jóvátétel nyelvén hallgató figyel
+leírás: Egy lehetséges lefutás, nem szabály. Sérülés után azt figyeled, mit tesz a másik; ha tesz valamit, talán enyhülsz, ha csak beszél, a feszültség megmaradhat.
+lépés: Valami megsérül | bizalom, tárgy, idő, pénz
+lépés: Harag, kimerültség | igazságtalanság érzése
+lépés: Figyeled a másikat | mit tesz, nem csak mit mond
+lépés: Kimenet | tett: enyhülés; csak szó: marad a feszültség
+~~~
+
 [kutatás] Komiya és munkatársai vizsgálatában azt találták, hogy a kártérítés elősegítette a megbocsátást pótolható veszteségeknél, de pótolhatatlanoknál (például átélt élmény vagy különleges kötődésű tárgy) nem. A magyarázat szerint a hatás azon múlt, hogy az áldozat úgy érezte-e, a veszteséget kellőképp kipótolták. Witvliet és munkatársai közleményének címe szerint a bocsánatkérés és a jóvátétel testi (pszichofiziológiai) hatását vizsgálták a megbocsátásban; a közlemény teljes szövegét nem néztük át, ezért az eredményeit nem ismertetjük.
 
 [kutatás] Fehr és munkatársai metaanalízise 175 vizsgálat 26 006 résztvevőjének adatát vonta össze a megbocsátás összefüggéseiről. A bocsánatkérés és a megbocsátás között közepes erősségű kapcsolatot találtak (r = 0,42): akik bocsánatkérést kaptak, átlagosan inkább megbocsátottak. Ez nem azt jelenti, hogy a bocsánatkérés okozza a megbocsátást, és nem a jóvátételre külön vonatkozik, hanem a bocsánatkérésre általában. Az áttekintett vizsgálatok között voltak olyanok, ahol leírt helyzetre vagy emlékre válaszoltak, ezért a szám a te helyzetedről keveset mond.

@@ -31,6 +31,15 @@ What the number does not reveal: how much you actually make mistakes, whether th
 
 [modell] After that you can step onto two kinds of path. One is rumination: you replay the scene again and again until you are worn out. The other is escape: you distract, consume, or numb something so that you do not hear the voice. On both paths the exact lesson of the mistake is easily lost.
 
+~~~ábra cycle
+cím: From the mistake to the verdict
+leírás: One possible course, a theoretical model, not a measured value; the voice and the path may differ for you.
+lépés: Mistake | something does not go well
+lépés: Judging sentence | "again", "always", "what kind of person are you"
+lépés: Body signal | hot face, tightening throat
+lépés: Rumination or escape | replaying the scene, or distracting yourself
+~~~
+
 [kutatás] Based on the answers of 246 female university students, Gilbert and colleagues (2004) distinguished two forms within self-criticism. In one, a sense of inadequacy, of not being enough, and dwelling on mistakes dominated; in the other, self-hatred and a wish to hurt ourselves. The aims of self-criticism also fell into two groups: self-improvement, and punishment for the mistake. According to the authors' mediation analysis, it was precisely the intention to hurt ourselves that seemed particularly harmful: it was strengthened by self-hatred and weakened by the ability to reassure oneself.
 
 [magyarázat] The two statements of the SCS-SF cover less than this: they measure rejection and impatience, not the deeper self-hatred. If your own voice is even crueller than that, this questionnaire does not show it.

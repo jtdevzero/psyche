@@ -102,6 +102,15 @@ One form of the maintaining cycle: striving for control creates order in the sho
 
 How to read it: take the average of your two power items and subtract from it your average over all 21 items. For example, if your answers to the power items are 3 and 4 (average 3.5) and your average over all 21 items is 4.2, the value is −0.7: power is now below your other values. If your own average is 3.0, the same 3.5 is +0.5: the importance of power is measured against your other values, not against your habit of answering. The limits of the three ranges are an in-house convention.
 
+~~~ábra flow
+cím: How to read the power score
+leírás: The chapter's example: the two power items average 3.5, the 21-item average is 4.2, the difference is −0.7, so power sits below your other values.
+lépés: Average of two items | 3 and 4, average 3.5
+lépés: Your own average | 4.2 over all 21 items
+lépés: Difference | 3.5 − 4.2 = −0.7
+lépés: Reading | power is below your other values
+~~~
+
 **Low (below −0.5).** For you rank and wealth play a more modest role. It often means calm toward status, but sometimes that your own voice doesn't come forward.
 
 **Medium (between −0.5 and +0.5).** It neither drives nor alarms you: power takes up roughly as much room as the other values do on average.

@@ -74,6 +74,14 @@ Behind each sentence there is a real need, but the "everyone else" distorts: in 
 
 Avoidance also works as a maintaining loop: if you skip the situations, the fear remains, because it never turns out that it can be endured. Control maintains it too: constant watching draws attention away from the other person and from what is experienced together.
 
+~~~ábra cycle
+cím: The cycle of avoidance
+leírás: With avoidance the fear stays, because it never becomes clear that the situation can be borne. One possible course, not a rule.
+lépés: Worry | what others think of you
+lépés: Avoidance | you skip the situations
+lépés: The fear stays | it never shows it can be borne
+~~~
+
 ## Areas of life
 
 **Romantic relationship.** In a new relationship, caution is common. In a longer relationship monitoring can fade, but it can return after a crisis.

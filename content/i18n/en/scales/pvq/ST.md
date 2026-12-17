@@ -68,6 +68,14 @@ The value grows stronger when monotony surrounds a person, when a new opportunit
 
 Maintaining cycle: boredom creates restlessness, the new thing dissolves it, and through habituation the restlessness quickly returns.
 
+~~~ábra cycle
+cím: The circle of boredom and novelty
+leírás: Theoretical model. Boredom creates restlessness, the new thing relieves it, but through habituation the restlessness soon returns.
+lépés: Boredom | creates restlessness
+lépés: Something new | relieves the restlessness
+lépés: Habituation | the novelty loses its effect
+~~~
+
 ## Areas of life
 
 **Relationship.** Shared adventures bind you together, but a partner's need for security can collide with the longing for change.

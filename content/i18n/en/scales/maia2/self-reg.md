@@ -29,6 +29,16 @@ This is not a measure of anxiety or mood, and not a diagnostic tool. With a low 
 
 The pattern is simple: the body signals (it tightens, it speeds up), you notice, and you take a step that works with the body (a slower exhale, loosening up, feeling the soles of your feet), and then you check what has changed. If it goes well, your thoughts may quiet down as well.
 
+~~~ábra flow
+cím: Steps of regulating with the body
+leírás: One possible course, a conceptual frame, not a promise; whether it works for you only trying will show.
+ikon: hullam
+lépés: The body signals | it tightens, speeds up
+lépés: You notice | the signal becomes conscious
+lépés: A step that works with the body | slower exhale, loosening, feeling the soles of your feet
+lépés: You check the change | thoughts may quieten too
+~~~
+
 [kutatás] According to the review by Price and Hooven (2018), emotion regulation is linked to sensing internal bodily signals, and teaching body awareness skills may improve regulation. The therapeutic model they describe (MABT) is built on identifying, accessing and appraising those signals.
 
 [magyarázat] This is a conceptual framework, not a promise: whether your own method works only trying it out can show.

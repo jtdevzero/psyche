@@ -38,6 +38,22 @@ Amit nem lát: milyen vagy valójában a barátaid szemében, mennyi időt és p
 
 [modell] Az értékkör tíz értéke ebben a sorrendben követi egymást: önirányítás, ingerkeresés, hedonizmus, teljesítmény, hatalom, biztonság, megfelelés, hagyomány, jóindulat, univerzalizmus, majd újra az önirányítás. A szomszédos értékek rokonok, a szemközti pároké ütközhet: a jóindulat és az univerzalizmus (önmeghaladás) szemben áll a hatalommal és a teljesítménnyel (önérvényesítés).
 
+~~~ábra wheel
+cím: A jóindulat helye az értékkörön
+leírás: Elméleti modell, nem mért érték: a tíz érték sorrendje a körön; a jóindulat szomszédja az univerzalizmus, szemben a hatalom és a teljesítmény áll.
+szelet: Önirányítás
+szelet: Ingerkeresés
+szelet: Hedonizmus
+szelet: Teljesítmény | szemközti oldal
+szelet: Hatalom | szemközti oldal
+szelet: Biztonság
+szelet: Megfelelés
+szelet: Hagyomány
+szelet: Jóindulat | kiemelve
+szelet: Univerzalizmus | szomszéd
+kiemelés: 9
+~~~
+
 ## Honnan alakulhat ki {d}
 
 Három lehetséges magyarázat következik. Egyik sem bizonyított rád nézve, keveredhetnek, és a te történeted más is lehet.

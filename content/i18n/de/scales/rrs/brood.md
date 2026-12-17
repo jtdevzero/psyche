@@ -26,6 +26,17 @@ Die Skala misst, wie du üblicherweise auf deine gedrückte Stimmung reagierst. 
 
 [modell] Der Kreislauf beginnt typischerweise mit einem unangenehmen Ereignis. Der Gedanke taucht auf („Warum ich?“), daraus entstehen Traurigkeit, Ohnmacht oder Wut, der Körper ermüdet, und das Verhalten kann zwei Richtungen nehmen: weniger Aktivität oder das immer wieder Durchgehen von Gesprächen und Ereignissen. Am Ende hebt sich die Stimmung nicht, die Aufgaben rutschen, und es gibt noch mehr Anlass zum weiteren Grübeln.
 
+~~~ábra cycle
+cím: Der Kreislauf des Grübelns
+leírás: Ein möglicher Kreislauf nach dem Modell des Kapitels, keine Regel; bei dir kann es anders verlaufen.
+ikon: kor
+lépés: Unangenehmes Ereignis | setzt den Kreislauf in Gang
+lépés: Gedanke | „warum ich?“
+lépés: Gefühl | Traurigkeit, Hilflosigkeit oder Wut
+lépés: Verhalten | weniger Aktivität oder ständiges Wiederdurchspielen
+lépés: Stimmung hebt sich nicht | mehr Anlass zum weiteren Grübeln
+~~~
+
 [kutatás] Nach Nolen-Hoeksemas Theorie von 1991 können depressive Phasen bei Menschen, die sich auf Symptome, Ursachen und Folgen ihrer gedrückten Stimmung konzentrieren, länger dauern als bei denen, die sich ablenken oder handeln, weil Grübeln das Denken verzerrt und praktisches Handeln und Problemlösen behindert. Nach einem späteren Überblick über die Theorie kann Rumination Depression und negatives Denken verstärken und Problemlösen und soziale Unterstützung beeinträchtigen, die Forschung deutet aber darauf hin, dass sie eher den Beginn als die Dauer vorhersagt.
 
 [kutatás] Aldao und Kolleginnen und Kollegen fanden bei der Zusammenfassung von 241 Effektstärken aus 114 Studien einen Zusammenhang mit großer Effektstärke zwischen Rumination und psychischen Symptomen (Angst, Depression, Ess- und substanzbezogene Störungen), größer als bei den anderen untersuchten Strategien.

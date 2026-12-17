@@ -17,6 +17,14 @@ It consists of three items, and the average of the answers lies between 0 and 6.
 
 You respond to three sentences: whether your work enthuses you, whether it inspires you, and whether you are proud of it. For each item you mark how often you feel this way, between never and every day; the result is the average of the three numbers. There are no reverse-scored items.
 
+~~~ábra wheel
+cím: The three statements of dedication
+leírás: The three items of the subscale: whether your work enthuses you, inspires you, and whether you are proud of it.
+szelet: Enthusiasm | your work enthuses you
+szelet: Inspiration | your work inspires you
+szelet: Pride | you are proud of your work
+~~~
+
 As part of the 9-item UWES, the questionnaire supplies these three items. The instrument is associated with Schaufeli and colleagues; I did not find a validation of the Hungarian wording shown on this site, so consider it a local translation. I took the bands from the indicative values for the whole scale (2.88 and 4.66), which come from non-Hungarian samples; for the subscale this is only an idea, not a norm.
 
 You can't learn from it what feeds your enthusiasm: the task, the company, the pay or your self-image. It doesn't measure loyalty either, doesn't decide whether you should stay, and doesn't predict success.

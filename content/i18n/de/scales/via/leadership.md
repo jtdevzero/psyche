@@ -67,6 +67,16 @@ Hervorgerufen wird sie am ehesten durch Gruppen ohne Leitung, Fristen, Krisen un
 
 Aufrechterhaltender Kreislauf: Du übernimmst die Lenkung, die anderen lassen es zu, du trägst immer mehr Last, erschöpfst dich und hältst deshalb die Zügel noch fester.
 
+~~~ábra cycle
+cím: Der Kreislauf der Führungslast
+leírás: Ein möglicher Kreislauf, kein Urteil: Wenn du alles übernimmst, lassen die anderen dich machen, du erschöpfst dich und hältst die Zügel noch fester.
+ikon: lanc
+lépés: Du übernimmst die Führung | du entscheidest alles
+lépés: Die anderen lassen dich | sie werden passiver
+lépés: Mehr Last | du trägst immer mehr
+lépés: Erschöpfung | darum hältst du noch fester
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Das Muster „du entscheidest alles“ oder „ich entscheide alles“ ist gleichermaßen erschöpfend; Führung ist hier eher gegenseitige Initiative.

@@ -31,6 +31,15 @@ This schema is especially active in social situations: attention turns inward, c
 
 [példa] An acquaintance tells you something, and meanwhile you are thinking about how to keep your blushing face from showing. You hear less of what they say, so you laugh late, or answer badly. On the way home you replay every sentence of yours, and mark the weak moments as evidence. The next day your friend writes: “It was great talking to you.” You think: surely he is just being polite.
 
+~~~ábra cycle
+cím: The cycle of inward attention
+leírás: One possible cycle, drawn from the cognitive model of social anxiety, not a proven account of the schema: attention turns inward, and safety behaviours and rumination keep the tension going.
+lépés: Attention inward | you monitor your own impression
+lépés: Safety behaviour | hiding, striving for perfection
+lépés: Post-event rumination | replaying your sentences
+lépés: Stronger assumption | the weak moment becomes "evidence"
+~~~
+
 [kutatás] An analysis summarizing 143 studies (146 samples, 80,285 people) found a moderate association between fear of negative evaluation and social anxiety (r = 0.53; 95% CI: 0.50–0.55). The association was stronger in Western samples (r = 0.59) than in Eastern ones (r = 0.52). Most of the studies are cross-sectional, so the direction cannot be determined, and there was great variation between the samples.
 
 The loop can be broken when you move your attention from inner checking to the outside world: what the other person is saying, what you see in the room.

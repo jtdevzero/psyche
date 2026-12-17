@@ -24,6 +24,16 @@ The shame schema works like an internal surveillance system. It keeps checking h
 
 [példa] At a new job your manager looks at you and says only, "We'll go over this again." In your head the evidence is already in: you are not good enough. Sudden heat, a tight throat, your gaze drops. For the rest of the afternoon you speak more cautiously and ask fewer questions. Your colleague sees someone withdrawn, and your manager sees someone who may not care about the task. The circle has closed.
 
+~~~ábra cycle
+cím: The cycle of shame
+leírás: From the chapter's example: the cycle can be broken at two points, the inner sentence and the behaviour. One possible course, not a rule.
+lépés: Trigger | the manager: "We'll look at this again."
+lépés: Inner sentence | "I'm not good enough"
+lépés: Body | heat, a tight throat, lowered gaze
+lépés: Behaviour | more careful speech, fewer questions
+lépés: No new data | the inner verdict gets no answer
+~~~
+
 [kutatás] One major review of shame research summarized 108 studies and 22,411 participants. Shame was more strongly related to depressive symptoms (r = 0.43) than guilt was (r = 0.28), and external shame, when you see yourself as bad through other people's eyes, showed a stronger association (r = 0.56) than internal shame (r = 0.42). The data are correlational, and the authors are cautious about causation.
 
 [magyarázat] This may suggest that an external view can play an important role in shame, but no cause can be read from a correlation. If so, it is understandable why it is hard to say what we are ashamed to talk about: sharing seems a risk, and secrecy keeps the shame going.

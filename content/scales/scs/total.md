@@ -164,6 +164,18 @@ Az átlag egy lépése egy-egy tétel válaszának 0,083 pontnyi elmozdulása, v
 
 A három tengely illusztráció, nem külön mérés: egyenként két tételből nem számítható megbízható alskálapont.
 
+~~~ábra wheel
+cím: Az önegyüttérzés három tengelye, hat pólussal
+leírás: Illusztráció, nem külön mérés: egyenként két tételből nem számítható megbízható alskálapont. Minden tengelyen egy melegebb és egy hidegebb pólus áll.
+szelet: Önkedvesség | a tettet választja szét a személytől
+szelet: Önítélkezés | a hang minősít
+szelet: Közös emberi tapasztalat | a fájdalom az emberi élet része
+szelet: Elszigeteltség | a fájdalom magánügy és szégyen
+szelet: Tudatos jelenlét | megfigyeled a nehéz érzést
+szelet: Túlazonosulás | a nehéz érzés elnyel
+kiemelés: 2
+~~~
+
 **Önkedvesség és önítélkezés.** Amikor hibázol, a hangod magyaráz vagy minősít. A kedves változat nem ment fel, hanem a tettet választja szét a személytől.
 
 **Közös emberi tapasztalat és elszigeteltség.** A fájdalom magánügynek vagy az emberi élet részének tűnik. Az elszigeteltség nem szükségszerűen kapcsolat nélküliséget jelent, gyakran inkább azt, hogy kínos beszélni róla.

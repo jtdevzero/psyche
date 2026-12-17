@@ -144,6 +144,18 @@ Az összpontszám egyetlen szám. Érdemes megnézni, melyik terület viszi felf
 
 A hat alskálát külön fejezetek részletezik, itt csak a rövid térkép áll. Mindegyik 3 és 15 közötti. Három tétel egy alskálában kevés, ezért ezeket mintázatként, ne önálló mérőszámként olvasd.
 
+~~~ábra wheel
+cím: A hat terület térképe
+leírás: A DERS-18 hat alskálája, mindegyik 3 és 15 közötti. Három tétel egy alskálában kevés, ezért mintázatként olvasd, ne önálló mérőszámként.
+ikon: hullam
+lépés: Korlátozott stratégiák | feldúltan nincs mit tenni
+lépés: Érzelmek el nem fogadása | szégyen amiatt, hogy így érzel
+lépés: Impulzuskontroll | a tett előbb van, mint a döntés
+lépés: Célirányos működés | feldúltan nehezen tartható a munka
+lépés: Érzelmi tudatosság hiánya | nem figyelsz oda, mit érzel
+lépés: Érzelmi tisztánlátás hiánya | nehéz megnevezni, mit érzel
+~~~
+
 **Korlátozott stratégiák.** Az a hit, hogy feldúltan nincs mit tenni, az állapot tartós és nem lehet rajta változtatni. Magas értéknél az érzés nem lépést kap, hanem várakozást.
 
 **Érzelmek el nem fogadása.** Szégyen, bűntudat vagy zavar amiatt, hogy egyáltalán így érzel. A második réteg fájdalom az elsőre.

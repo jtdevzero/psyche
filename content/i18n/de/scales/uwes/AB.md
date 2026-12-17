@@ -17,6 +17,14 @@ Dieses Maß ist das eigentümlichste der drei: am schwersten zu fassen und nach 
 
 Die drei Aussagen der Absorptions-Subskala: Du bist glücklich, wenn du intensiv arbeitest; du gehst in deiner Arbeit auf; bei der Arbeit reißt dich der Schwung mit. Alle drei beantwortest du auf einer Häufigkeitsskala von null bis sechs, der Mittelwert der drei Zahlen ergibt den Wert der Subskala. Umgekehrt gepolte Aussagen enthält sie nicht.
 
+~~~ábra wheel
+cím: Die drei Aussagen der Vertiefung
+leírás: Die drei Items der Subskala: Freude, Gefesseltsein und Schwung. Die Formulierung des dritten überschneidet sich mit dem Begriff der Vitalität.
+szelet: Glück | du bist glücklich, wenn du intensiv arbeitest (Item 6)
+szelet: Gefesseltsein | du gehst in deiner Arbeit auf (Item 8)
+szelet: Schwung | bei der Arbeit reißt es dich mit (Item 9)
+~~~
+
 Wichtig ist, dass die Wortwahl der dritten Aussage („der Schwung reißt mich mit") sich mit dem Begriff der Vitalität (im Ungarischen Lendület, „Schwung") überschneidet, was schon in der Formulierung des Fragebogens eine saubere Trennung erschwert. Der ungarische Text in der App ist eine lokale Übersetzung; von einer validierten ungarischen Fassung weiß ich nichts. Die Bereiche beruhen auf den Orientierungswerten (2,88 und 4,66) für die gesamte Skala aus einer nicht ungarischen Stichprobe und gelten für die Subskala als lokale Konvention.
 
 Der Fragebogen misst das „Flow"-Erlebnis nicht in seiner Gesamtheit, sagt nicht, was dich fesselt, und auch nicht, ob deine Aufmerksamkeit gut oder schlecht arbeitet. Er unterscheidet nicht die nützliche Vertiefung von zwanghafter Vermeidung (zum Beispiel wenn du die Arbeit brauchst, damit dir nichts anderes in den Sinn kommt).

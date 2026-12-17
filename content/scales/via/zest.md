@@ -32,6 +32,15 @@ A skála nem mutatja meg, honnan jön az energiád, és azt sem, hogy mennyibe k
 
 [modell] A lelkesedés körforgásként is felfogható. Elindulsz valami felé, a tevékenység visszaad valamit (öröm, haladás, mások reakciója), ettől több energiád lesz, és könnyebb a következő lépés. A kör természetesen megszakadhat: kimerülés, veszteség, egyhangú munka vagy tartósan elutasító közeg lelassítja.
 
+~~~ábra cycle
+cím: A lelkesedés körforgása
+leírás: Egy lehetséges felfogás, nem szabály. Elindulsz, a tevékenység visszaad valamit, több energiád lesz, és könnyebb a következő lépés; kimerülés, veszteség vagy egyhangú munka megszakíthatja.
+lépés: Elindulsz | valami felé
+lépés: Visszajelzés | öröm, haladás, mások reakciója
+lépés: Több energia | a tevékenység visszaad valamit
+lépés: Könnyebb következő lépés | a kör újraindul
+~~~
+
 [kutatás] Fredrickson (2004) bővítő-építő elmélete szerint az olyan pozitív érzelmek, mint az öröm vagy az érdeklődés, kiszélesítik a pillanatnyi gondolati és cselekvési repertoárt, ezáltal idővel erőforrásokat építenek. Az elmélet nem a lelkesedés VIA-erősségéről szól, hanem pozitív érzelmekről; a lelkesedésre csak hasonló mozgást ír le: az öröm és az érdeklődés idővel több lehetőséget és erőforrást nyithat.
 
 [kutatás] Egy spanyol keresztmetszeti vizsgálatban (Soria-Reyes és mtsai, 2023; 117 mellrákkal élő nő) a lelkesedés és a remény volt az életelégedettség két legerősebb előrejelzője a VIA-IS erősségei közül. Ez egy szűk, különleges minta, és keresztmetszeti adat: a kapcsolat irányát nem mutatja.

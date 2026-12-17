@@ -23,6 +23,16 @@ The scale measures subjective loneliness: the feeling that you have fewer or wea
 
 [modell] The feeling of loneliness is a signal, much like hunger: it shows that the need for connection is not being met. A maintaining loop can be that because of loneliness you become more cautious and distrustful, initiate less, and so even fewer relationships come about.
 
+~~~ábra cycle
+cím: The maintaining cycle of loneliness
+leírás: One possible cycle, a model: loneliness makes you more cautious and you initiate less, so even fewer connections form.
+ikon: kor
+lépés: Feeling lonely | the need for connection goes unmet
+lépés: Caution | you are more distrustful
+lépés: Less initiating | less writing, calling
+lépés: Fewer connections | the loneliness stays
+~~~
+
 [kutatás] According to the review by Hawkley and Cacioppo, loneliness can be studied together with its longer-term consequences and mechanisms; Cacioppo and colleagues followed 229 adults aged 50-68 for five years: loneliness predicted later changes in depressive symptoms, but not the other way around. According to Hughes and colleagues, actual social isolation and the feeling of loneliness are related, but only moderately, so they are two separate things.
 
 ## Where it can come from {d}

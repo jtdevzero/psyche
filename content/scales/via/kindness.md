@@ -32,6 +32,15 @@ Két korlát fontos. Az első a társas kívánatosság: a kedvesség olyan jell
 
 [modell] A kedvesség egyszerű köre: észreveszel egy szükségletet, megteszed, ami tőled telik, a másik megkönnyebbül vagy megköszöni, és ettől te is jobban érzed magad. Ez a visszajelzés teszi tartóssá. Elakadhat, ha a segítség kihasználásnak tűnik, ha nem jön köszönet, vagy ha a segítő saját szükségletei háttérbe szorulnak.
 
+~~~ábra cycle
+cím: A kedvesség egyszerű köre
+leírás: Egy lehetséges kör, nem szabály: a segítés visszajelzést hoz, ettől a kedvesség tartóssá válhat; elakadhat, ha kihasználásnak tűnik, ha nincs köszönet, vagy ha a segítő szükségletei háttérbe szorulnak.
+lépés: Szükséglet észrevétele | feltűnik, hogy a másiknak kell valami
+lépés: Segítés | megteszed, ami tőled telik
+lépés: Köszönet | a másik megkönnyebbül vagy megköszöni
+lépés: Jobb érzés | te is jobban érzed magad
+~~~
+
 [kutatás] Aknin és mtsai (2013) 136 ország adatait elemezték, és azt találták, hogy a mások javára költött pénz a boldogság magasabb szintjével járt együtt gazdag és szegény országokban is. Kísérletekben (Kanada, Uganda, India) az is kiderült, hogy a korábbi segítő költés felidézése fokozta a boldogságot, és egy kanadai-dél-afrikai vizsgálatban a jótékony célra vásárlók pozitívabb érzelmekről számoltak be, mint akik magukra költöttek.
 
 [kutatás] Byrne és mtsai (2023) 30 vizsgálatot áttekintő munkájában a proszociális beavatkozások 17 vizsgálatban jártak jó egészségi eredménnyel a segítőnél, 8-ban a kapott segítségnél. A proszociális beavatkozások között a legtöbb a kedvesség cselekedete volt (12 vizsgálat).

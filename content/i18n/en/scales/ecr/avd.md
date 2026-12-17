@@ -33,6 +33,18 @@ The scale does not measure whether you are truly open or closed toward another p
 
 The cycle often runs like this. A cue (the other person's emotional sentence, a plan about a shared future, crying) → thought ("This is too much", "I'll sort it out on my own") → feeling (awkwardness, irritation, a longing for spaciousness) → body signal (tense shoulders, a tight chest, an urge to move or to leave) → behaviour (changing the subject, escaping into work, humour, quietly disappearing) → consequence (relief, then the other person's disappointment or withdrawal, which makes the distance permanent).
 
+~~~ábra cycle
+cím: The cycle of attachment avoidance
+leírás: One possible course, not a rule: from the cue through thought, feeling and bodily signal to behavior, then the consequence that makes the distance permanent.
+ikon: kor
+lépés: Cue | the other's emotional sentence, a plan for a shared future
+lépés: Thought | "This is too much", "I'll handle it alone"
+lépés: Feeling | awkwardness, irritation, longing for space
+lépés: Bodily signal | tense shoulders, tight chest
+lépés: Behavior | changing the subject, escaping into work, quiet disappearance
+lépés: Consequence | relief, then the other's disappointment
+~~~
+
 [példa] Márton has been living with his girlfriend for two years. When she bursts into tears, Márton, with a pang of guilt, immediately brings her water and asks whether she wants anything. After two sentences he is already talking about dinner. She does not hear that he cares about her, but that he is running away.
 
 [kutatás] Two intensive longitudinal studies (one with 203 people over thirty days, the other with 388 people over a year) concluded that fluctuation in adult attachment takes place around a lasting background value, which they called the prototype model. Personality traits were similarly stable, but they did not explain the persistence of attachment (Fraley et al., 2011).

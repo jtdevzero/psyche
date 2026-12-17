@@ -43,6 +43,16 @@ The anxious attachment pattern is easiest to describe as a repeating cycle.
 
 **Consequence.** If the other person replies and reassures you, the tension eases for a short time, but your system learns that uncertainty is dissolved by reassurance. If the other person withdraws from the pressure, the initial fear seems to be confirmed. In both cases the cycle can strengthen.
 
+~~~ábra cycle
+cím: The loop of the anxious attachment pattern
+leírás: One possible description, not a measured process: from the signal through thought, feeling and behaviour to the consequence, which can strengthen the loop.
+lépés: Signal | the other seems less available now
+lépés: Thought | "I did something wrong."
+lépés: Feeling and body | tightness, rapid breathing
+lépés: Behaviour | analysing inward or checking outward
+lépés: Consequence | brief relief, the loop may strengthen
+~~~
+
 [modell] Attachment theory calls this pattern hyperactivation: the attachment system "gets louder", and attention and proximity seeking intensify. According to the abstract of Dozier and Kobak (1992), in the adult attachment interview, regulatory strategies can be described along two dimensions: security–anxiety and deactivation–hyperactivation. In their skin-conductance study of 50 college students we learn mainly about the deactivating side; hyperactivation was not measured directly in that study, so here we only take over the framework from it.
 
 [kutatás] Ran and Zhang (2018), pooling 12 imaging studies, found that the attachment anxiety score was positively associated with activity of the left amygdala during the processing of emotional stimuli. The authors interpreted this as heightened vigilance.

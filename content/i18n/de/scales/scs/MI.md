@@ -29,6 +29,16 @@ Die Ränder der drei Bänder haben wir nicht aus der Forschung zu dieser Subskal
 
 Der Prozess beginnt mit einem kurzen Augenblick. Etwas tut weh: eine Kritik, eine durchgefallene Prüfung, ein Streit. Der Körper antwortet fast sofort, Druck in der Kehle, Hitze im Gesicht, schnellerer Herzschlag. Danach gibt es zwei Hauptrichtungen. In der einen versinkt die Aufmerksamkeit im Schmerz, und eine Reihe von Gedanken setzt ein: „immer dasselbe", „das halte ich nicht aus". In der anderen gibt es eine kleine Lücke zwischen dem Schmerz und der Aufmerksamkeit, in der man sagen kann: Das passiert jetzt.
 
+~~~ábra flow
+cím: Die Lücke zwischen Schmerz und Reaktion
+leírás: Das Bild des Kapitels, nicht Neffs Begriff: Gibt es eine kleine Lücke zwischen Schmerz und Aufmerksamkeit, klingt es schneller ab. Fehlt die Lücke, wächst der zweite Schmerz.
+ikon: hullam
+lépés: Schmerz | Kritik, eine verpatzte Prüfung, ein Streit
+lépés: Körperliche Reaktion | enge Kehle, heißes Gesicht
+lépés: Eine kleine Lücke | „das geschieht jetzt“
+lépés: Abklingen | weniger Selbstquälerei
+~~~
+
 Neff und die Forschenden nach ihr sehen in dieser Lücke das Wesen der Achtsamkeit im Selbstmitgefühl. Du erkennst das schmerzhafte Gefühl an und hältst es zugleich davon fern, dein Denken zu verschlingen. Diese Bewegung ist keine Ruhe, eher genaue Wahrnehmung. Kein Gefühl wird dadurch kleiner, dass du es bemerkst, aber im nächsten Schritt bleiben dir mehr Wahlmöglichkeiten: Du kannst eine Nachricht schreiben, ein Glas Wasser trinken oder dir selbst etwas Fürsorgliches sagen.
 
 [kutatás] In einem Experiment mit bildgebenden Verfahren (Lieberman u. a., 2007) dämpfte das Benennen emotionaler Gesichter oder Bilder die Reaktion der Amygdala, während der rechte untere Teil des präfrontalen Kortex aktiver wurde. In Worte zu fassen kann die Reaktivität also auch auf neuronaler Ebene bremsen. Das war eine Laborsituation: Das Etikettieren des Bildes eines Fremden ist nicht dasselbe, wie über die eigene Scham zu sprechen.

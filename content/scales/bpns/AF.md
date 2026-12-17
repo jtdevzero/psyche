@@ -118,6 +118,16 @@ A kimenekülés is körré válhat: ha az ellenállás vagy a halogatás ismétl
 
 Az átlag a négy válaszból jön, a határok szintén helyiek, orvosi érték nincs mögöttük.
 
+~~~ábra bands
+cím: A kényszerélmény három helyi sávja
+leírás: Helyi beosztás, nem publikált határérték. A négy tétel 1–5 közötti átlagánál 2,5 alatt alacsony, 2,5–3,49 között közepes, 3,5-től magas a tartomány.
+min: 1
+max: 5
+sáv: 2,5 | alacsony | 2,5 alatt
+sáv: 3,5 | közepes | 2,5–3,49
+sáv: 5 | magas | 3,5-tól
+~~~
+
 **Alacsony (2,5 alatt).** Ritkán érzed, hogy kényszerből élsz. Szabad lehet a beosztásod, de az is, hogy kevés elvárás nehezedik rád.
 
 **Közepes (2,5–3,49).** Van, ahol szorít, van, ahol nem. Érdemes végigmenni rajta, hol melyik.

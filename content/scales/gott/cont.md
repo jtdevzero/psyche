@@ -64,6 +64,15 @@ Ezek a mondatok gyorsan megkönnyebbülést adnak, ugyanakkor szétszedik a tisz
 
 Megvetést válthat ki a hosszan tartó, megoldatlan sérelem, a hierarchia a kapcsolatban (anyagi vagy szerepbeli), a fáradtság és a nyilvános megszégyenítés. Fenntartó kör: a lenézés megsebzi a másikat, aki visszavonul vagy visszavág, ami újabb bizonyítéknak tűnik arra, hogy „tényleg kisebb”. A másik kör a titkos belső kommentár: az ember nem mondja ki, de gondolatban folyamatosan értékeli a másikat.
 
+~~~ábra cycle
+cím: A lenézés köre
+leírás: Egy lehetséges lefutás, elméleti modell, nem szabály; a kapcsolatban mindkét fél hozzájárul, de a kör bármelyik ponton megszakítható.
+lépés: Lenézés | a másik értékét éri a támadás
+lépés: A másik megsebződik | visszavonul vagy visszavág
+lépés: „Tényleg kisebb” | a reakció újabb bizonyítéknak tűnik
+lépés: Újabb lenézés | a kör megerősödik
+~~~
+
 ## Ha te kapod a megvetést
 
 [modell] A skála csak a saját viselkedésedre kérdez, de a megvetést kapó fél élménye is ide tartozik. Aki gyakran kap szemforgatást, gúnyt vagy lekezelést, abban ismétlődő érzések alakulhatnak ki: szégyen, düh, elbizonytalanodás, vagy az a vágy, hogy minél kevesebbet mondjon.

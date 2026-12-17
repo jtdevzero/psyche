@@ -34,6 +34,15 @@ A Tényfeltáró mód lényege az, hogy a tudás fogalma számodra biztonsági t
 
 Egy lehetséges kör: nagy a tét vagy nagy a bizonytalanság, ezért még egy forrást megnézel, ez új kérdéseket nyit, amelyekre megint információ kell, és közben a döntés eltolódik. A kör másik végén az is előfordul, hogy valakinek a gyors döntés a természetes: a hiányzó részletek sem zavarják, és csak utólag veszi észre, mit hagyott ki.
 
+~~~ábra cycle
+cím: Amikor az utánajárás nem csökkenti a bizonytalanságot
+leírás: Egy lehetséges kör, nem szabály. Nagy tétnél még egy forrást megnézel, ez új kérdéseket nyit, és közben a döntés eltolódik.
+lépés: Nagy tét | vagy nagy bizonytalanság
+lépés: Még egy forrás | utánajárás, összevetés
+lépés: Új kérdések | amelyekre megint információ kell
+lépés: Eltolódó döntés | az idő telik, a döntés várat magára
+~~~
+
 [modell] A modell logikája: nem az dönt, melyik út az okosabb, hanem hogy a természetes tempód találkozik-e a környezet elvárásával. Egy kutatócsoportban a Tényfeltáró mód kincs, egy gyors tűzoltásnál teher.
 
 [kutatás] Az információgyűjtés és az elégedettség viszonyáról szólnak a maximalizálás vizsgálatai. Schwartz és mtsai (2002) hét mintában azt találták, hogy a „mindig a legjobbat keresők” (maximalizálók) körében a boldogság, az optimizmus, az önbecsülés és az életelégedettség alacsonyabb, a depresszió, a perfekcionizmus és a megbánás magasabb. Iyengar és mtsai (2006) végzős hallgatók álláskeresését követték: a magasabb maximalizálási hajlamúak 20%-kal magasabb kezdőfizetésű állást szereztek, de elégedetlenebbek voltak vele, és több negatív érzelmet éltek át; ezt részben a külső információforrásokra való erősebb támaszkodás közvetítette.

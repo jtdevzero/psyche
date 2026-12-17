@@ -23,6 +23,18 @@ Der CSI-4 misst die globale Zufriedenheit: Er liefert eine einzige Zahl. Er zeig
 
 [modell] Beziehungszufriedenheit kann also niedrig sein, weil wenig Gutes da ist oder weil viel Schwieriges da ist. Die beiden Fälle verlangen unterschiedliche Schritte: im ersten können mehr gemeinsame gute Erlebnisse helfen, im zweiten der Umgang mit der Spannung.
 
+~~~ábra matrix
+cím: Wenig Gutes oder viel Schwieriges?
+leírás: Theoretisches Modell, kein Messwert. Eine gleichgültige und eine ambivalente Beziehung können auf demselben eindimensionalen Wert landen, verlangen aber andere Schritte: mehr gemeinsame gute Erlebnisse oder den Umgang mit der Spannung.
+x: Schwieriges (negative Qualität)
+y: Gutes (positive Qualität)
+negyed: Viel Gutes, wenig Schwieriges | zufriedene Beziehung
+negyed: Viel Gutes, viel Schwieriges | ambivalent: Umgang mit der Spannung hilft
+negyed: Wenig Gutes, wenig Schwieriges | gleichgültig: gemeinsame gute Erlebnisse fehlen
+negyed: Wenig Gutes, viel Schwieriges | das Schwierige überwiegt
+kiemelés: 2,3
+~~~
+
 [modell] Ein möglicher Kreislauf: Ein schwieriges Thema kommt auf („schon wieder das Geld“), der Gedanke lautet „wir verstehen uns ohnehin nicht“; das Gefühl ist Schwere, der Körper zieht sich zusammen, die Reaktion ist Schweigen oder ein kurzer Satz. Das Gegenüber liest das als Distanz und zieht sich ebenfalls zurück. Die Folge sind weniger gemeinsame Gespräche, was sich im nächsten Fragebogen als geringere Zufriedenheit zeigen kann.
 
 [magyarázat] Da der CSI-4 eine einzige Zahl liefert, bleibt diese Unterscheidung bei dir. Eine Frage kann helfen: Gibt es wenig Gutes oder viel Schweres? Sind beide schwach, ist die Beziehung eher gleichgültig; sind sowohl das Gute als auch das Schwere stark, eher ambivalent (nach Rogge und Kollegen unterscheiden sich die beiden). Bei Gleichgültigkeit lohnt zuerst der Blick auf fehlende gemeinsame gute Erlebnisse, bei Ambivalenz darauf, wie mit der Spannung umgegangen wird.

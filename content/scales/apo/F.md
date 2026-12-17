@@ -36,6 +36,16 @@ Aki ezt a nyelvet beszéli, annak a lezárás szertartásszerű: az egyik oldalo
 
 A kör: sérelem, távolság, bocsánatkérés, kérdés és válasz. Ha a kérdés elmarad, a sértett fél előfordul, hogy nem tudja, hogyan lépjen ki a megsértődöttségből, a másik pedig nem tudja, hogy még mindig neheztelés van. Ha a kérdés megszületik, gyorsabban kiderül, vannak-e nyitva maradt tételek („nem tudom még”, „igen, de..”).
 
+~~~ábra flow
+cím: A bocsánatkérés és a kérdés útja
+leírás: Elméleti modell. A sérelem után távolság keletkezik; a bocsánatkérés után a kérdés és a válasz dönti el, maradt-e nyitva tétel. Ha a kérdés elmarad, a neheztelés rejtve maradhat.
+lépés: Sérelem | függőben maradó kapcsolat
+lépés: Távolság | sértettség és neheztelés
+lépés: Bocsánatkérés | a másik fél kimondja
+lépés: Kérdés | „megbocsátasz?”
+lépés: Válasz | akár „nem tudom még”
+~~~
+
 [kutatás] Fehr és munkatársai metaanalízise (175 vizsgálat, 26 006 fő) szerint a bocsánatkérés és a megbocsátás között közepes összefüggés volt (r = 0,42), és a helyzeti tényezők a szerzők szerint nagyobb szórást magyaráztak a megbocsátásból, mint a sértett személyes jellemzői.
 
 [magyarázat] Ez nem azt mondja, hogy a megbocsátásra való kifejezett kérés külön jobb lenne, hanem hogy a helyzet és a bocsánatkérés számít. A kérés szerepéről külön adatot ebből nem lehet kiolvasni.

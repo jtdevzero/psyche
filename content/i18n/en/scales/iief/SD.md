@@ -87,6 +87,17 @@ Strengths can be honesty towards your own needs, commitment to connection and a 
 
 The platform marks four bands, according to the 2-10 points arising from the two desire items.
 
+~~~ábra bands
+cím: Score of the two desire items
+leírás: The scale runs from 2 to 10 points; the four bands (2–3, 4–5, 6–7, 8–10) are a local division, not a clinical cut-off.
+min: 2
+max: 10
+sáv: 3 | Low | 2–3
+sáv: 5 | Medium | 4–5
+sáv: 7 | Good | 6–7
+sáv: 10 | High | 8–10
+~~~
+
 **2-3 (Low).** In the past four weeks desire appeared rarely or hardly at all. It may be temporary, it may be lasting; it is not a problem if it doesn't bother you.
 
 **4-5 (Medium).** Variable desire that depends on the situation. It is worth observing when it is stronger and what helps.

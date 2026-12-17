@@ -11,6 +11,7 @@
 //   ### Alcím    alfejezet (pl. egy eset vagy gyakorlat)
 //   [kutatás] [modell] [magyarázat] [példa] [kérdés]   bekezdés elején: a szöveg rétege
 //   > idézet vagy párbeszédsor · - lista · 1. számozott lista · **félkövér** · *dőlt*
+import {parseFigure} from '../src/ui/figures.mjs'
 import {readFileSync,writeFileSync,readdirSync,existsSync,mkdirSync,unlinkSync} from 'node:fs'
 import {createHash} from 'node:crypto'
 import {fileURLToPath,pathToFileURL} from 'node:url'
@@ -35,7 +36,7 @@ export function parseFrontmatter(text){
  return {fm,body:m[2]}
 }
 function sectionBlocks(lines,errors,where){
- const blocks=[];let para=[],list=null,quote=null
+ const blocks=[];let para=[],list=null,quote=null,fig=null
  const flush=()=>{
   if(para.length){
    let t=para.join(' ').trim(),layer
@@ -49,6 +50,9 @@ function sectionBlocks(lines,errors,where){
  for(const raw of lines){
   const line=raw.replace(/\s+$/,'')
   let m
+  // ~~~ábra <típus> … ~~~: fejezetábra (src/ui/figures.mjs)
+  if(fig){if(/^~~~\s*$/.test(line)){const r=parseFigure(fig.type,fig.lines);for(const e of r.errors)errors.push(where+': '+e);blocks.push(r.block);fig=null}else fig.lines.push(line);continue}
+  if((m=/^~~~\s*ábra\s+([a-z]+)\s*$/.exec(line))){flush();fig={type:m[1],lines:[]};continue}
   if(!line.trim()){flush();continue}
   if((m=/^###\s+(.+)$/.exec(line))){flush();blocks.push({k:'h3',t:m[1].trim()});continue}
   if((m=/^>\s?(.*)$/.exec(line))){if(para.length||list){flush()};(quote??=[]).push(m[1]);continue}
@@ -57,10 +61,11 @@ function sectionBlocks(lines,errors,where){
   if(list||quote)flush()
   para.push(line.trim())
  }
+ if(fig)errors.push(where+': lezáratlan ~~~ábra blokk')
  flush()
  return blocks
 }
-const blockText=b=>b.k==='ul'||b.k==='ol'?b.items:b.k==='q'?b.lines:[b.t]
+const blockText=b=>b.k==='fig'?[]:b.k==='ul'||b.k==='ol'?b.items:b.k==='q'?b.lines:[b.t]
 export function parseScale(text,where='fejezet',translation=false){
  const errors=[]
  const {fm,body}=parseFrontmatter(text)
@@ -126,7 +131,7 @@ export function build(){
    else sections.forEach((sec,i)=>{
     const h=hu.sections[i]
     if(sec.level!==h.level)errors.push(`${where}: a(z) ${i+1}. szakasz szintjelölése eltér (${sec.level} ≠ ${h.level})`)
-    const kinds=b=>b.map(x=>x.k+(x.layer?':'+x.layer:'')).join(',')
+    const kinds=b=>b.map(x=>x.k+(x.layer?':'+x.layer:'')+(x.k==='fig'?':'+x.type+':'+x.items.length:'')).join(',')
     if(kinds(sec.blocks)!==kinds(h.blocks))errors.push(`${where}: a(z) ${i+1}. szakasz blokk-szerkezete eltér a magyartól`)
    })
    out[slug]={title:fm.title,sections:sections.map(({h,level,blocks})=>({h,level,blocks}))}

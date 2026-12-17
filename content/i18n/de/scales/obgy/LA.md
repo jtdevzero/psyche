@@ -34,6 +34,16 @@ Das „Impostor-Phänomen“ misst sie nicht; dafür gibt es eigene, geprüfte F
 
 Der Kreislauf sieht so aus: Ein Erfolg oder eine Anerkennung kommt, innere Spannung entsteht, das Kleinreden oder der Rückzug bringt Erleichterung, aber der Erfolg wird nicht zum inneren Beleg für deine Fähigkeit. So kehrt beim nächsten Mal dieselbe Unsicherheit zurück.
 
+~~~ábra cycle
+cím: Der Kreislauf der Lobabwehr
+leírás: Ein theoretischer Kreislauf, kein gemessener Wert: Anerkennung erzeugt Spannung, das Herunterspielen bringt Erleichterung, aber der Erfolg wird nicht zum inneren Beweis.
+lépés: Anerkennung kommt | ein Erfolg oder ein Lob
+lépés: Innere Spannung | das Gewicht der nächsten Erwartung
+lépés: Herunterspielen | Rückzug, Abwehr
+lépés: Erleichterung | doch der Erfolg wird kein innerer Beweis
+lépés: Dieselbe Unsicherheit | beim nächsten Mal
+~~~
+
 [kutatás] Die systematische Übersicht von Fredrick und Luebbe aus dem Jahr 2020 fasste 33 Untersuchungen zur Angst vor positiver Bewertung (fear of positive evaluation, FPE) zusammen. Sie fanden, dass sich diese Angst von der Angst vor negativer Bewertung unterscheidet, mit Symptomen sozialer Angst zusammenhängt und auch bei Berücksichtigung der Angst vor negativer Bewertung eigenständig zu ihnen beiträgt.
 
 [magyarázat] Dieser Befund handelt von sozialer Angst, und die vier Items dieser Skala sind nicht mit den FPE-Fragebögen identisch. Er deutet aber an, dass Lob und Aufmerksamkeit für viele keine einfache Freude sind, sondern auch eine Quelle von Anspannung sein können.
@@ -94,6 +104,16 @@ Typische Auslöser: öffentliches Lob, ein Bewertungsgespräch, ein Auftritt, da
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Die Schnittpunkte um 2,8 und 3,8 sind Einteilungen, die nur innerhalb der App gelten, ohne Forschungshintergrund.
+
+~~~ábra bands
+cím: Die Bänder des Durchschnitts „Sichtbarkeit“
+leírás: Eine nur innerhalb der App gültige Einteilung ohne Forschungshintergrund: auf dem Durchschnitt von 1 bis 5 ist bis 2,8 niedrig, zwischen 2,8 und 3,8 mittel, ab 3,8 hoch.
+min: 1
+max: 5
+sáv: 2.8 | Niedrig | bis 2,8
+sáv: 3.8 | Mittel | 2,8–3,8
+sáv: 5 | Hoch | ab 3,8
+~~~
 
 **Niedrig (unter 2,8).** Sichtbarkeit und Anerkennung sind dir derzeit unangenehm, und deine Erfolge schreibst du oft etwas anderem zu. Das ist kein Irrtum oder Fehler, sondern eine Schutzgewohnheit, die sich lockern lässt.
 

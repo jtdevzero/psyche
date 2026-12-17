@@ -17,6 +17,14 @@ Dieser Wert besteht nicht aus eigenen Fragen: Er wird aus dem Mittelwert von sec
 
 Bewahrung besteht aus drei Unterwerten. **Sicherheit** (SE) handelt von der Stabilität der Umgebung und der Gemeinschaft; **Konformität** (CO) von der Zurückhaltung bei Handlungen, die anderen wehtun oder durch Normbruch Aufruhr verursachen; **Tradition** (TR) von Bescheidenheit und Achtung vor den von Familie oder Religion übernommenen Bräuchen. Der Fragebogen gibt zu jedem zwei Aussagen, und der Bewahrungswert ist ihr Durchschnitt. Wenn einer herausragt, liefern die drei einzelnen Kapitel (Sicherheit, Konformität, Tradition) ein genaueres Bild: Es kann zum Beispiel sein, dass Tradition wichtig ist und Regelbefolgung weniger. Werte unterscheiden sich auch nach Gemeinschaft und Altersgruppe, und eine ungarische Norm kennen wir nicht; da der Wert auf deinen eigenen Durchschnitt bezogen ist, sagt er nicht, wie traditionsachtend du im Vergleich zu deinem Umfeld bist.
 
+~~~ábra wheel
+cím: Die drei Teilwerte der Bewahrung
+leírás: Der Wert für Bewahrung ist der Mittelwert aus Sicherheit, Konformität und Tradition, mit je zwei Items.
+szelet: Sicherheit | Stabilität von Umfeld und Gemeinschaft
+szelet: Konformität | Handlungen zurückhalten, die anderen Schmerz oder Unruhe bringen
+szelet: Tradition | Bescheidenheit, Achtung vor Bräuchen aus Familie und Religion
+~~~
+
 Der Fragebogen ist unsere eigene Übersetzung und wurde aus der Kurzfassung des European Social Survey erstellt. Zu seiner ungarischen Validierung und zu Normen ist keine Veröffentlichung bekannt. Die Zahl spiegelt daher nur deine eigene Rangfolge wider.
 
 Was diese Zahl nicht zeigt: ob du Regeln tatsächlich befolgst, ob du Konflikten aus dem Weg gehst, wie neugierig du bist und welchen Inhalt die bevorzugte Ordnung hat (eine religiöse Gemeinschaft, ein Verfahren am Arbeitsplatz, ein Familienbrauch bedeuten etwas ganz Verschiedenes). Die Grenzen der drei Bänder (−0,5 und +0,5) legt diese Seite fest, einen veröffentlichten Maßstab gibt es dafür nicht.

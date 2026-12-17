@@ -27,6 +27,15 @@ Love styles are not types you have to be sorted into, but six emphases that mix 
 
 [magyarázat] The loop may often be built like this: attraction gives a strong emotional signal, you step closer in response to the signal, the approach is reciprocated, and this may further intensify the attraction. In the body this may appear as a fast heartbeat, warmth, restless joy. In behavior you spend more time together, pay more attention, plan less ahead. This is a general description, not a measured process.
 
+~~~ábra cycle
+cím: The cycle of Eros
+leírás: A general description, not a measured process: attraction gives a signal, the approach is returned, and this can further intensify the attraction.
+lépés: Attraction | a strong emotional signal
+lépés: You move closer | in response to the signal
+lépés: Reciprocation | the approach is returned
+lépés: Stronger attraction | the cycle starts again
+~~~
+
 [kutatás] According to a British replication referring to an American study, university students who said they were currently in love showed higher Eros and Agape scores and a lower Ludus score (Erwin, 1999).
 
 [kutatás] In Hammock and Richardson's work on breakups, Eros, Agape and Mania were all associated with negative emotions at the end of the relationship (Hammock and Richardson, 2011).

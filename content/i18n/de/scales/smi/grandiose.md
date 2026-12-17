@@ -33,6 +33,17 @@ Die Forschung unterscheidet zwei Gesichter, und es lohnt sich, sie zu kennen, we
 
 [modell] Die schematherapeutische Theorie fasst diese beiden Gesichter in einem Kreislauf zusammen. Der Auslöser ist eine kleine Kränkung: Kritik, Übergangenwerden, der Erfolg eines anderen, das Ertapptwerden bei einem Fehler. Das trifft die innere verletzliche Schicht (das Gefühl „Ich bin nicht genug“ oder „Ich zähle nicht“) und löst sofort eine unangenehme Welle aus: Hitze, Anspannung, Magenkrampf. Der Modus bietet darauf das Gegenteil an: Überlegenheit, Herabsetzung, Kontrolle. Die Anspannung lässt dann tatsächlich nach, denn an die Stelle des Schmerzes tritt Selbstsicherheit. Die Wirkung ist kurz, weil das verletzliche Gefühl keine Antwort bekommen hat.
 
+~~~ábra cycle
+cím: Der Kreislauf der Überlegenheit
+leírás: Ein möglicher Kreislauf nach der Schematherapie, keine Regel: Überlegenheit bringt kurze Erleichterung, aber das verletzliche Gefühl bekommt keine Antwort.
+ikon: pajzs
+lépés: Kleine Kränkung | Kritik, Übergangenwerden, der Erfolg eines anderen
+lépés: Verletzliches Gefühl | „ich genüge nicht“, Hitze, Magendruck
+lépés: Überlegenheit | Herabsetzen, Kontrollieren
+lépés: Kurze Entlastung | das verletzliche Gefühl bekam keine Antwort
+lépés: Einsamkeit, neue Kränkung | die Umgebung sucht dich weniger auf oder schlägt zurück
+~~~
+
 [modell] Dieckmann und Behary (2015) beschreiben aus Sicht der Schematherapie, dass Patientinnen und Patienten mit narzisstischer Persönlichkeitsstörung auf ein verletztes Selbstbild mit verletzlichen Gefühlen reagieren, diese aber oft nicht zeigen. Stattdessen gehen sie in einen Bewältigungsmodus über, wie den Selbstüberhöher und den Distanzierten Selbstberuhiger, in denen die überlegene Selbstdarstellung und zwanghaftes, suchtähnliches Verhalten eine selbstregulierende Rolle erfüllen.
 
 [kutatás] Back und Kollegen (2013) beschrieben zwei Wege, auf denen jemand, dem es wichtig ist, ein großes Selbstbild aufrechterhält: Der eine ist das Suchen von Bewunderung, der andere die Rivalität, also das Herabsetzen von Konkurrenten. Die beiden Bestrebungen hängen positiv zusammen, haben aber unterschiedliche Folgen, besonders in Freundschaften und Liebesbeziehungen. [magyarázat] Von den Fragebogenaussagen des Modus steht „ich sehe auf die Schwachen herab“ der zweiten Richtung näher, „ich bin besser als die meisten Menschen“ eher der ersten; der Fragebogen trennt die beiden jedoch nicht.

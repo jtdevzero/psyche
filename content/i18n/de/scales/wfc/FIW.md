@@ -52,6 +52,15 @@ Zwei Bedürfnisse können kollidieren: die Fürsorge für die Angehörigen und v
 
 Ein krankes Kind, Schulferien, die Pflege eines Elternteils, ein Umzug, ein unausgesprochener Streit mit dem Partner. Aufrechterhaltender Kreislauf: Die häusliche Sorge sickert in die Arbeit, die Arbeitsleistung sinkt, du wirst deswegen ängstlich, und die Angst nimmt deine Aufmerksamkeit noch mehr in Anspruch, zu Hause und bei der Arbeit.
 
+~~~ábra cycle
+cím: Wenn ein Problem von zu Hause in die Arbeit hineinsickert
+leírás: Ein möglicher Kreislauf, keine Regel. Das Problem von zu Hause sickert in die Arbeit, die Leistung sinkt, das macht dich ängstlich, und die Angst bindet noch mehr deiner Aufmerksamkeit.
+lépés: Ein Problem zu Hause | krankes Kind, unausgesprochener Streit
+lépés: Sickert in die Arbeit | die Aufmerksamkeit teilt sich
+lépés: Sinkende Leistung | hinterlässt auch bei der Arbeit Spuren
+lépés: Angst | bindet Aufmerksamkeit zu Hause und bei der Arbeit
+~~~
+
 ## Lebensbereiche
 
 **Arbeit:** Verspätungen, liegen gebliebene Aufgaben, nachlassende Aufmerksamkeit. **Partnerschaft:** Streit über die Verteilung der häuslichen Last wirkt sich auf die Arbeit aus. **Kinder oder ältere Angehörige:** Der Zeitbedarf der Pflege kann unvorhersehbar sein. **Gesundheit:** Anhaltende Anspannung wirkt sich auch auf Schlaf und Energie aus.

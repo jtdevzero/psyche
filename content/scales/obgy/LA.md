@@ -41,6 +41,16 @@ Az „impostor jelenséget” nem méri, arra külön, vizsgált kérdőívek l�
 
 A kör ilyen: siker vagy elismerés érkezik, belső feszültség jelentkezik, a lekicsinylés vagy visszahúzódás megkönnyebbülést ad, de a siker nem válik belső bizonyítékká a képességedről. Így a következő alkalommal ugyanaz a bizonytalanság tér vissza.
 
+~~~ábra cycle
+cím: A dicséret-elhárítás köre
+leírás: Elméleti kör, nem mért érték: az elismerés feszültséget kelt, a lekicsinylés megkönnyebbülést ad, de a siker nem válik belső bizonyítékká.
+lépés: Elismerés érkezik | siker vagy dicséret
+lépés: Belső feszültség | a következő várakozás súlya
+lépés: Lekicsinylés | visszahúzódás, elhárítás
+lépés: Megkönnyebbülés | de a siker nem lesz belső bizonyíték
+lépés: Ugyanaz a bizonytalanság | a következő alkalommal
+~~~
+
 [kutatás] Fredrick és Luebbe 2020-as szisztematikus áttekintése 33 vizsgálatot összegzett a pozitív megítéléstől való félelemről (FPE). Azt találták, hogy ez a szorongás elkülönül a negatív megítéléstől való félelemtől, összefügg a szociális szorongás tüneteivel, és a negatív megítéléstől való félelmet figyelembe véve is összefügg a szociális szorongás tüneteivel.
 
 [magyarázat] Ez a lelet szociális szorongásról szól, és ennek a skálának a négy tétele nem azonos az FPE-kérdőívekkel. Annyit mégis jelez, hogy a dicséret és a figyelem sokaknál nem egyszerű öröm, hanem feszültség forrása is lehet.
@@ -101,6 +111,16 @@ Tipikus kiváltók: nyilvános dicséret, értékelési beszélgetés, szereplé
 ## Alacsony, közepes és magas pontszám {d}
 
 A 2,8 és 3,8 körüli vágópontok csak az appon belül érvényes beosztások, kutatási háttér nélkül.
+
+~~~ábra bands
+cím: A Láthatóság átlagának sávjai
+leírás: Csak az appon belül érvényes beosztás, kutatási háttér nélkül: az 1–5-ös átlagon 2,8-ig alacsony, 2,8 és 3,8 között közepes, 3,8-tól magas.
+min: 1
+max: 5
+sáv: 2.8 | Alacsony | 2,8-ig
+sáv: 3.8 | Közepes | 2,8–3,8
+sáv: 5 | Magas | 3,8-tól
+~~~
 
 **Alacsony (2,8 vagy kevesebb).** A láthatóság és az elismerés ma kényelmetlen, és a sikereidet gyakran másnak tulajdonítod. Ez nem tévedés vagy hiba, hanem egy védekező szokás, amely lazítható.
 

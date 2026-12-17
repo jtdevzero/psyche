@@ -33,6 +33,16 @@ Dieser ungarische Satzsatz ist hier vor Ort entstanden; dahinter stehen weder ei
 
 Der typische Verlauf einer mangelnden Bewusstheit ist alltäglich. Etwas geschieht, der Körper beginnt zu reagieren, aber deine Aufmerksamkeit ist schon bei einer anderen Aufgabe: den E-Mails, dem Kind, dem Abendessen, dem Handy. Das Signal bleibt draußen. Später, Stunden oder Tage danach, zeigt sich plötzlich: Deine Geduld ist aufgebraucht, dein Kopf schmerzt, wegen einer Kleinigkeit schreist du. Es scheint, als käme die Welle aus dem Nichts, dabei hat sie sich lange aufgebaut.
 
+~~~ábra flow
+cím: Wohin das körperliche Signal verschwindet
+leírás: Ein möglicher Verlauf, keine Regel. Der Körper reagiert, doch die Aufmerksamkeit ist woanders, das Signal bleibt draußen, und erst Stunden oder Tage später zeigt sich, dass die Geduld aufgebraucht ist.
+ikon: szem
+lépés: Etwas geschieht | der Körper beginnt zu reagieren
+lépés: Aufmerksamkeit woanders | Mails, das Kind, Abendessen, Telefon
+lépés: Das Signal bleibt draußen | es erreicht die Aufmerksamkeit nicht
+lépés: Später zeigt es sich | schwindende Geduld, Kopfschmerz, Schreien
+~~~
+
 [kutatás] Garfinkel und Kolleginnen und Kollegen zeigten an einer Stichprobe von 80 Personen, dass die Wahrnehmung innerer körperlicher Signale keine einheitliche Fähigkeit ist. Sie trennten Genauigkeit (zum Beispiel die Leistung bei einer Herzschlag-Wahrnehmungsaufgabe), Empfindlichkeit (was jemand über sich selbst denkt) und metakognitive Bewusstheit (wie gut das Vertrauen in die eigene Wahrnehmung die tatsächliche Genauigkeit widerspiegelt). Die drei Dimensionen erwiesen sich als weitgehend voneinander unabhängig.
 
 [magyarázat] Die drei Bewusstheits-Aussagen der DERS berühren die Selbsteinschätzung, also die Seite der „Empfindlichkeit“. Es kann sein, dass du körperliche Signale genau oder ungenau wahrnimmst, während du glaubst, aufmerksam zu sein; und es kann sein, dass du viel mehr Information aufnimmst, als du dir eingestehst. Aus dem Fragebogen geht das nicht hervor.

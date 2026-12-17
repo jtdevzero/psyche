@@ -33,6 +33,17 @@ Die Schritte des Kreislaufs folgen oft so aufeinander: Situation, Gedanke, Gefü
 
 [példa] Die Situation: Deine Freundin sagt das Treffen am Sonntag ab. Der Gedanke: „Sie hat bestimmt genug von mir.“ Das Gefühl: Panik und Traurigkeit. Das Körpersignal: Magenkrampf, zitternde Hände. Das Verhalten: Du schreibst sofort fünf Nachrichten, oder umgekehrt, du meldest dich wochenlang nicht, damit du die Zurückweisung nicht ertragen musst. Die Folge: Deine Freundin antwortet verwirrt oder versteht gar nicht, was passiert ist, und die Distanz wächst tatsächlich.
 
+~~~ábra flow
+cím: Der Kreislauf eines abgesagten Treffens
+leírás: Das Beispiel des Kapitels: von der Situation über Gedanke, Gefühl und Körpersignal zu Verhalten und Folge. Ein fiktives Beispiel.
+lépés: Situation | deine Freundin sagt das Sonntagstreffen ab
+lépés: Gedanke | „Sie hat mich bestimmt satt.“
+lépés: Gefühl | Panik und Traurigkeit
+lépés: Körpersignal | Magendruck, zitternde Hand
+lépés: Verhalten | fünf Nachrichten oder wochenlanges Schweigen
+lépés: Folge | die Freundin ist verwirrt, die Distanz wächst
+~~~
+
 In diesem Kreislauf gibt es zwei Punkte, an denen Veränderung möglich ist: der Gedanke und das Verhalten. Ein Gedanke verschwindet nicht auf Befehl, aber du kannst ihm eine andere Erklärung zur Seite stellen. Und das Verhalten lässt sich durch eine kurze Pause berechenbarer machen.
 
 ## Woher es kommen kann {d}

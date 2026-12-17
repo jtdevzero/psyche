@@ -80,6 +80,18 @@ Das Verlangen wird meist durch Neuheit, Aufmerksamkeit, ruhige Zeit und körperl
 
 Die Grenzen (12, 25, 38, 51) haben wir aus den Fünfteln der möglichen Summe berechnet, nicht aus Normen und nicht aus klinischen Schwellenwerten, und einen wünschenswerten Bereich gibt es auch nicht.
 
+~~~ábra bands
+cím: Die Fünftel der Summe von 0–64
+leírás: Eine lokale Einteilung, kein veröffentlichter Grenzwert und keine Norm: Fünftel der möglichen Summe, getrennt bei 12, 25, 38 und 51 Punkten.
+min: 0
+max: 64
+sáv: 12 | Sehr niedrig | 0–12
+sáv: 25 | Niedrig | 13–25
+sáv: 38 | Mittel | 26–38
+sáv: 51 | Hoch | 39–51
+sáv: 64 | Sehr hoch | 52–64
+~~~
+
 **Sehr niedrig und niedrig (25 Punkte oder weniger).** Im vergangenen Monat hast du selten oder schwach sexuelles Verlangen gespürt. Das kann körperliche, seelische oder partnerschaftliche Gründe haben, aber auch natürliche Veranlagung oder Lebensphase sein. Wenn es dich anhaltend stört oder sich plötzlich verändert hat, lohnt sich ein Gespräch mit einem Arzt, Psychologen oder Sexualtherapeuten.
 
 **Mittel (26–38).** Das Verlangen ist da, füllt aber nicht deine Gedanken aus. Die Skala bietet keine Vergleichsbasis, sagt also nicht, wie häufig dieser Bereich ist.

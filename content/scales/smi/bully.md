@@ -34,6 +34,17 @@ Fontos az is, hogy az önbeszámoló ezen a területen különösen torzulhat: a
 
 [modell] A Támadó mód működése a külső szemlélő számára gyakran hirtelennek tűnik, belülről viszont követhető lépéssorozat lehet. Elsőként érkezik a kiváltó helyzet: kritika, ellentmondás, megaláztatásnak érzett pillanat, kontrollvesztés, vagy a gyanú, hogy a másik át akar verni. A belső értelmezés ilyenkor villámgyors: „Ez támadás.” „Ha most engedek, vége.” „Előbb kell lépnem.” Az érzés dühnek vagy indulatnak tűnik, alatta azonban gyakran ott a félelem, a szégyen vagy a tehetetlenség. A testben feszülés, gyors szívverés, felvont váll, szűkebb látás jelezheti. A cselekvés: hang emelése, gúny, fenyegetés, éles személyes megjegyzés, a másik elhallgattatása vagy a helyzet fölötti irányítás megszerzése.
 
+~~~ábra flow
+cím: A Támadó mód lépéssorozata
+leírás: Elméleti modell, nem mért érték: a kiváltótól a cselekvésig és a kettős következményig. A düh alatt gyakran félelem, szégyen vagy tehetetlenség áll.
+lépés: Kiváltó | kritika, ellentmondás, megaláztatás
+lépés: Értelmezés | „Ez támadás.”
+lépés: Érzés | düh, alatta félelem, szégyen vagy tehetetlenség
+lépés: Test | feszülés, gyors szívverés
+lépés: Cselekvés | hangemelés, gúny, fenyegetés
+lépés: Következmény | rövid távon enyhülés, hosszabb távon romló kapcsolat
+~~~
+
 A következmény kettős lehet. Rövid távon a feszültség lecsökken, a másik meghátrál, és mintha nyernél: ez megerősítheti a módot. Hosszabb távon a kapcsolat romolhat, a másik nem mondja el az igazat, mert fél, és ennek nyomán az az érzésed alakulhat ki, hogy senki sem őszinte hozzád. Ez táplálja az eredeti gyanút, és a kör megy tovább.
 
 [kutatás] Smith és munkatársai 2026-os metaanalízise 137 közleményt és több mint 250 ezer résztvevőt összegzett az érzelemszabályozás és az agresszió kapcsolatáról. A nem alkalmazkodó stratégiák használata r = 0,33, az érzelemszabályozási nehézségek r = 0,25 körüli összefüggést mutattak a nagyobb agresszióval, az alkalmazkodó stratégiáké kisebbet és fordított irányút. A nehézségek a reaktív agresszióval szorosabban függtek össze, mint a proaktívval. A szerzők szerint az érzelemszabályozást és az indulatkontrollt célzó beavatkozások segíthetnek az agresszió megelőzésében.

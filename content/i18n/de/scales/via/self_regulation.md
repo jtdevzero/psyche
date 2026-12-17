@@ -25,6 +25,15 @@ Von einer offiziellen VIA-Erhebung ist hier keine Rede, die Genauigkeit der unga
 
 [modell] Selbstregulation lässt sich in drei Ebenen gliedern. Die erste ist das Ziel: Du weißt, was du längerfristig willst. Die zweite ist die Aufmerksamkeit: Du bemerkst, wenn der momentane Impuls davon abweicht. Die dritte ist der Eingriff: Du hast ein Mittel (Warten, die Situation verändern, Umdeuten), mit dem du etwas anderes tust.
 
+~~~ábra flow
+cím: Die drei Ebenen der Selbstregulation
+leírás: Ein theoretisches Modell: drei aufeinander aufbauende Ebenen der Selbstregulation, vom Ziel über die Aufmerksamkeit bis zum Eingreifen.
+ikon: kompasz
+lépés: Ziel | du weißt, was du langfristig willst
+lépés: Aufmerksamkeit | du merkst, wenn der Impuls vom Ziel abweicht
+lépés: Eingreifen | Abwarten, Situation ändern oder Umdeuten
+~~~
+
 [magyarázat] Bei vielen Menschen kann eine im Voraus geplante Umgebung mehr helfen als Willenskraft vor Ort: Wenn die Versuchung nicht griffbereit ist, musst du seltener Nein sagen. Das ist eine Deutung, keine Aussage einer bestimmten Studie.
 
 [kutatás] Über den Zusammenhang von Fragebogen-Selbstkontrolle und tatsächlichem Verhalten sprechen zwei Quellen. Tangney et al. (2004) fanden in zwei Studien, dass bessere Selbstkontrolle mit besserem Notendurchschnitt, besserer Anpassung und besseren Beziehungen einherging; laut der Metaanalyse von de Ridder et al. (2012) ist der Zusammenhang klein bis mittel, je nach Lebenslage sehr unterschiedlich und bei automatischem Verhalten stärker als bei bewusst gesteuertem. Ihre ausführliche Beschreibung findest du im Kapitel [bscs.total](bscs.total); jene Skala (13 Aussagen) ist nicht identisch mit dieser Skala aus drei Aussagen, sondern misst ein verwandtes Konstrukt, daher sind die beiden Werte nicht vergleichbar.

@@ -34,6 +34,18 @@ A modellben két tengely van: önérvényesítés és együttműködés. Az egy�
 
 [modell] A pillanatnyi folyamat így nézhet ki. Kiváltó helyzet: nézeteltérés olyan emberrel, akivel fontos a kapcsolat. A gondolat: „ennek van mindkettőnknek megfelelő útja”. Az érzés: kíváncsiság, néha türelmetlenség. A testben lehet nyugodtabb légzés és nyitottabb testtartás. Viselkedésben: kérdezés, összefoglalás („ha jól értem…”), ötletelés. A következmény lehet erősebb elköteleződés, ha viszont a másik nem tart vele, fáradság. Ez egy lehetséges folyamatleírás, nem mért sorrend.
 
+~~~ábra flow
+cím: Az együttműködő mód pillanata
+leírás: Egy lehetséges folyamatleírás, nem mért sorrend: a nézeteltéréstől a kérdezésen át az erősebb elköteleződésig, illetve a fáradságig.
+ikon: kompasz
+lépés: Kiváltó | nézeteltérés fontos emberrel
+lépés: Gondolat | „van mindkettőnknek megfelelő út”
+lépés: Érzés | kíváncsiság, néha türelmetlenség
+lépés: Test | nyugodtabb légzés, nyitottabb testtartás
+lépés: Viselkedés | kérdezés, összefoglalás, ötletelés
+lépés: Következmény | erősebb elköteleződés vagy fáradság
+~~~
+
 [kutatás] Ogunyemi és munkatársai 2010-es, 19 rezidenst érintő vizsgálatában az együttműködő pontszámok pozitívan korreláltak a kari értékelések több területével (orvosi tudás, kommunikáció, problémaalapú tanulás, rendszerszemlélet, professzionalizmus). Az aggályos csoportban (akik tanulmányi vagy szakmai teljesítmény miatt javító programban voltak) az együttműködő pontszám alacsonyabb volt. A minta kicsi, és a hivatalos TKI-val dolgoztak.
 
 [kutatás] Egy 2007-es, 126 ápolás- és egészségügyi hallgatót vizsgáló kutatásban (Sportsman és Hamilton) a résztvevők mindössze 9,8%-a ért el az együttműködésben a hivatalos TKI-normák 75. percentilisét vagy többet. Ez csak a hivatalos, kényszerválasztásos TKI normáihoz képest mutat valamit, erre a saját, ötfokú skálára nem alkalmazható.

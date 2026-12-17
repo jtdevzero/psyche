@@ -171,6 +171,15 @@ Anerkennung und Liebe sind nicht dasselbe, auch wenn sie sich im Alltag vermisch
 
 Ein wichtiger Teil des Strebens nach Anerkennung ist der soziale Vergleich. Du musst ihn nicht völlig abstellen; Vergleichen liefert auch Information. Die Frage ist, mit wem, worin und mit welchem Ziel du vergleichst.
 
+~~~ábra wheel
+cím: Vier Richtungen des Vergleichs
+leírás: Vier Richtungen, in denen du vergleichen kannst. Der Vergleich muss nicht abgestellt werden; die Frage ist, mit wem, worin und zu welchem Zweck du vergleichst.
+lépés: Aufwärts | als Vorbild motiviert es, als Maßstab zieht es herunter
+lépés: Seitwärts | ein realistischeres Bild, weniger Einsamkeit
+lépés: Abwärts | beruhigt vorübergehend, baut aber nichts auf
+lépés: Mit dir selbst | verglichen mit dem, wo du vor einem Jahr standest
+~~~
+
 **Nach oben schauen.** Wenn du jemanden, der mehr leistet als du, als Beispiel siehst („Er hat auch so angefangen, ich lerne seine Methode“), kann das motivieren. Wenn du ihn als Maßstab siehst („So gut sollte ich auch sein“), zieht es dich herunter.
 
 **Zur Seite schauen.** Das Gespräch mit Menschen in einer ähnlichen Lage wie deiner gibt oft ein realistischeres Bild und verringert das Gefühl, allein zu sein.

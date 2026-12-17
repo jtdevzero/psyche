@@ -29,6 +29,17 @@ Die Skala zeigt nicht, was die Angst in dir auslöst, wie sehr sie deinen Alltag
 
 Ein typischer Kreislauf: ein Besuch, innere Aufmerksamkeit, „ich bin langweilig“, kurze Sätze, weniger Rückmeldung, und das, wovor du Angst hattest, wird bestärkt.
 
+~~~ábra cycle
+cím: Der Kreislauf der sozialen Situation
+leírás: Ein typischer Kreislauf, keine Regel: Nach innen gerichtete Aufmerksamkeit und kurze Antworten bestätigen, was du befürchtest.
+lépés: Besuch | eine soziale Situation
+lépés: Innere Aufmerksamkeit | du beobachtest dich selbst
+lépés: „Ich bin langweilig“ | das vorgestellte Bild, das du für Wirklichkeit hältst
+lépés: Kurze Sätze | Sicherheitsverhalten
+lépés: Weniger Rückmeldung | auch das Gegenüber zieht sich zurück
+lépés: Stärkere Angst | das Befürchtete scheint sich zu bestätigen
+~~~
+
 [kutatás] Peng und Mitarbeitende haben den Zusammenhang zwischen der Angst vor negativer Bewertung und sozialer Angst zusammengetragen, Dryman und Heimberg die Emotionsregulation bei sozialer Angst und Depression. Diese erwähne ich nur anhand des Titels.
 
 ## Woher es kommen kann {d}

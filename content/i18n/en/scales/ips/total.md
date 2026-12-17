@@ -66,6 +66,17 @@ Procrastination most often appears with boring tasks, tasks with an uncertain ou
 
 [modell] The cycle closes like this: the task weighs on you, you avoid it, for a short time you feel better, then the deadline approaches, anxiety grows, you finish it in a rush or at lower quality, then you feel guilty, which makes starting even harder with the next task.
 
+~~~ábra cycle
+cím: The procrastination loop
+leírás: One possible course, a theoretical model, not a rule; the brief relief keeps the pattern going.
+ikon: kor
+lépés: The task weighs on you | unpleasant, big or uncertain
+lépés: You avoid it | you feel better for a while
+lépés: The deadline approaches | anxiety rises
+lépés: You rush | lower quality
+lépés: Guilt | starting the next task is harder
+~~~
+
 [kutatás] According to the meta-analysis by Sirois and Monaghan, covering 36 cross-sectional samples (8,603 people in total), chronic procrastination went together with weaker self-rated health (on average r = 0.21), and this was partly explained by stress.
 
 [magyarázat] The data do not show that procrastination causes the health problem; it may be that the load influences both.

@@ -110,6 +110,15 @@ Ezek a gondolatok nem mind igazak. Akkor okoznak bajt, ha az elmaradt ajándékb
 
 A sávok önkényesek, nem normák, nem klinikai értékek.
 
+~~~ábra bands
+cím: Az ajándékot választó párok száma
+leírás: A 0–12 tartomány három sávja (0–3, 4–8, 9–12) önkényes helyi beosztás, nem norma és nem klinikai érték.
+max: 12
+sáv: 3 | Ritka | 0–3
+sáv: 8 | Közepes | 4–8
+sáv: 12 | Gyakori | 9–12
+~~~
+
 **Ritka (0–3).** A megfogható jel ritkán nyert a kényszerválasztásos párokban. Ettől még örülhetsz egy ajándéknak.
 
 **Közepes (4–8).** Az ajándék jól eshet, de más gesztusok mellett kap jelentést. A kényszerválasztás miatt a harminc pont várhatóan szétoszlik az öt nyelv között, de ehhez nincs magyar viszonyítási adat.

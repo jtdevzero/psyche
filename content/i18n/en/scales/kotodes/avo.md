@@ -43,6 +43,16 @@ The cycle of the avoidant pattern is less spectacular than that of the anxious o
 
 **Consequence.** In the short run the tension eases. In the long run the other person becomes lonely, the relationship becomes more superficial, and your conviction that "closeness is hard" is confirmed.
 
+~~~ábra cycle
+cím: The loop of the avoidant pattern
+leírás: One possible description, not a measured process: from the signal through thought and behaviour to the consequence, which can make closeness harder.
+lépés: Signal | the other comes emotionally close
+lépés: Thought | "This is too much."
+lépés: Feeling and body | irritability, tension or emptiness
+lépés: Behaviour | criticism, escape into work, withdrawal
+lépés: Consequence | relief, then a more superficial relationship
+~~~
+
 [modell] Attachment theory calls this deactivation: the system quietens the attachment signals so that it does not have to face uncertainty or the risk of rejection.
 
 [kutatás] Dozier and Kobak (1992) measured the skin conductance of 50 university students during the Adult Attachment Interview. Those who used a deactivating strategy showed a marked increase in skin conductance at the questions about separation, rejection and threat, which according to the authors points to conflict or inhibition.

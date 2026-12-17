@@ -77,6 +77,16 @@ Tipikus kiváltók: várakozás eredményre, új helyzet, változás a munkahely
 
 Így zár a kör: nyitott helyzet, nyugtalanság, biztosítékkeresés, rövid megnyugvás, majd újra nyitott helyzet.
 
+~~~ábra cycle
+cím: Hogyan zár a bizonytalanság köre
+leírás: Egy lehetséges kör: a nyitott helyzet nyugtalanságot hoz, a biztosítékkeresés rövid megnyugvást ad, majd újra nyitott helyzet következik.
+ikon: lanc
+lépés: Nyitott helyzet | a kimenetel nem látszik
+lépés: Nyugtalanság | „mi lesz, ha”
+lépés: Biztosítékkeresés | ellenőrzés, kérdezgetés, túltervezés
+lépés: Rövid megnyugvás | a bizonytalanság újra előjön
+~~~
+
 ## Életterületek
 
 **Munka.** Határozatlan megbízás, átszervezés vagy új feladat könnyen kibillent. A „még nem tudom” állapotot egy ideig működőképesen is lehet vállalni.

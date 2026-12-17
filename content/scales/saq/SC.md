@@ -83,6 +83,15 @@ Az utolsó mondat nem „jobb”, mint az előzőek, csak más hangnemű: kívá
 
 A fenntartó kör mindkét irányban elképzelhető. Ha kevés a belső tudatosság, kevés lesz a mondanivaló a partner felé, ami miatt kevesebb a visszajelzés, és kevesebb a tanulás. Ha túl erős az elemző figyelem, a helyzet kíséretévé válik a belső kommentár, ami elvonhatja a jelenlétet.
 
+~~~ábra cycle
+cím: A túl kevés belső figyelem köre
+leírás: Az egyik irányú kör: kevés a belső tudatosság, ezért kevés a mondanivaló a partner felé, kevesebb a visszajelzés, és kevesebb a tanulás. A fordított változat a túl erős elemző figyelem.
+lépés: Kevés belső tudatosság | kevés szó a saját élményre
+lépés: Kevés mondanivaló | a partner felé is
+lépés: Kevesebb visszajelzés | nem jön válasz, amiből tanulhatnál
+lépés: Kevesebb tanulás | a figyelem tovább halványul
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** Aki jobban ismeri a saját belső állapotát, könnyebben beszél róla. Ha az eltérés nagy a partnerek között (az egyik nagyon elemez, a másik kevésbé), félreértésekhez vezethet.

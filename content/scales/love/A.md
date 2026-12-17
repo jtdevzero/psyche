@@ -110,6 +110,16 @@ A nyelv akkor lesz érzékeny pont, amikor valami sikerül (vizsga, projekt, ott
 
 Az alábbi tartományokat a felület találta ki.
 
+~~~ábra bands
+cím: Az elismerő szavak három tartománya
+leírás: Helyi beosztás, nem publikált határérték: 0–3 pont ritka, 4–8 közepes, 9–12 gyakori. Egyik sáv sem jobb a másiknál; a kényszerválasztás miatt az öt nyelv összege mindig 30.
+min: 0
+max: 12
+sáv: 4 | Ritka | 0–3
+sáv: 9 | Közepes | 4–8
+sáv: 12 | Gyakori | 9–12
+~~~
+
 **Ritka (0–3).** A szavak ritkán nyertek a párosításokban. Ez nem közömbösség: más lehetőségek szóltak hozzád erősebben.
 
 **Közepes (4–8).** A szavak fontosak, de nem egyedüli forrásai a szeretetélménynek. Az öt nyelv átlaga 6 pont, ezért sokan a középső sávban találhatják magukat.

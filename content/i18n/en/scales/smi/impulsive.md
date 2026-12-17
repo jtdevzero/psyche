@@ -27,6 +27,15 @@ What the score does not show: it does not measure hyperactivity, attention disor
 
 The functioning of the Impulsive Child can often be described in a cycle of four steps. First some inner tension appears: boredom, anxiety, an insult, a painful silence. Second, attention narrows, and the goal becomes one thing: ending the tension, preferably now. Third, the action happens (a purchase, a message, eating, walking out of a meeting, one more episode, one more glass). Fourth, a brief relief follows, then regret or shame, which brings new tension. This is what makes the cycle self-sustaining: regret is uncomfortable, and the discomfort calls up the same step.
 
+~~~ábra cycle
+cím: The four-step cycle of the Impulsive Child
+leírás: A theoretical model, not a measured value: inner tension, narrowing, action, then regret or shame, which brings new tension.
+lépés: Tension | boredom, anxiety, an insult, a painful silence
+lépés: Narrowing | the goal: end the tension, now
+lépés: Action | buying, messaging, eating, walking out
+lépés: Regret | shame after brief relief
+~~~
+
 [példa] Timea is working on an assignment after midnight. At half past eleven she is already opening the third news site, because the planned paragraph feels hard. An hour later she opens a new tab and orders something that will arrive the next day. Part of the assignment is done too, but so are the tiredness and the shame. The mode starts from the difficulty, not from laziness.
 
 [kutatás] The 2008 review by Cyders and Smith describes two related traits of "urgency": a person is prone to rash, poorly thought-out action when in a strong positive or negative emotional state. According to the authors, these traits are distinct from other tendencies toward rash action, and play a separate role in problematic behaviors such as alcohol use, binge eating, drug use and risky sexual behavior.
@@ -128,6 +137,18 @@ The overcompensating strictness is especially common: the mode of the Punitive P
 ## Low, medium and high scores {d}
 
 The bands (below or above 2, 3, 4 and 5) are local conventions, not clinical cutoffs. With five items, one answer moves the average by 0.2.
+
+~~~ábra bands
+cím: The bands of the Impulsive Child average
+leírás: A local agreement, not a clinical threshold: on the 1–6 average the bands are drawn at 2, 3, 4 and 5.
+min: 1
+max: 6
+sáv: 2 | Very low | up to 2
+sáv: 3 | Low | 2–3
+sáv: 4 | Medium | 3–4
+sáv: 5 | High | 4–5
+sáv: 6 | Very high | above 5
+~~~
 
 **Very low and low (below 3).** It is rarely or only sometimes characteristic that the momentary desire steers. This is not necessarily good news: someone who never gives in to spontaneity may also want to look at their Happy Child mode. A low score can be sober self-control, but it can also be rigid rule-following.
 

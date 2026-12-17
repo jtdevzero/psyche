@@ -76,6 +76,17 @@ Typical triggers: an unanswered message, the other's busyness, silence after an 
 
 The maintaining loop: a signal, worry, reassurance-seeking, brief calm, then the next silence brings unease again. The other sometimes experiences the seeking as pressure, and really does withdraw because of it.
 
+~~~ábra cycle
+cím: The maintaining cycle of anxiety
+leírás: One possible course, not a rule: from the signal through worry and reassurance-seeking to brief relief, which the next silence breaks again.
+ikon: kor
+lépés: Signal | an unanswered message, the other being busy
+lépés: Worry | the uncertainty grows stronger
+lépés: Seeking reassurance | asking, checking
+lépés: Brief relief | easing
+lépés: Next silence | restlessness again
+~~~
+
 ## Areas of life
 
 **Mother, father.** Anxiety about parents is not the same as love. It can include the feeling that you did everything and still are not appreciated, or that family closeness comes with conditions.

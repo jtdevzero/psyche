@@ -65,6 +65,16 @@ A háttérben gyakran a megbízhatóság és a kompetencia szükséglete áll: s
 
 Leginkább hosszú, egyhangú munka, sok apró lépésből álló ügyintézés, zajos nyitott iroda és több nyitott feladat egyszerre váltja ki. A kör: a lezáratlan dolgok gyűlnek, a szégyen nő, a nekikezdés még nehezebb lesz, és a nyomás csak az utolsó pillanatban old fel valamit. Aki túlkompenzál (tíz emlékeztető, színkódolt naptár), néha több időt tölt a rendszer karbantartásával, mint a feladattal. Aki elkerül, kevesebbet vállal, és kisebb lesz az élettere.
 
+~~~ábra cycle
+cím: A lezáratlan feladatok köre
+leírás: Egy lehetséges lefutás, nem szabály: a lezáratlan dolgok gyűlnek, nő a szégyen, nehezebb a nekikezdés, és a nyomás csak az utolsó pillanatban old fel valamit.
+ikon: kor
+lépés: Lezáratlan dolgok | a félbehagyott feladatok gyűlnek
+lépés: Szégyen | nő a szégyen
+lépés: Nehezebb nekikezdés | a nekikezdés még nehezebb lesz
+lépés: Utolsó pillanat | a nyomás old fel valamit
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** A felejtett megbeszélések és a félbehagyott házimunka a partnernek közönynek tűnhetnek, pedig inkább szervezési probléma. **Munka.** A határidők és a rutin papírmunka a leggyakoribb nehézség, a kreatív, változatos feladatok többször jól mennek. **Barátok.** A lemondott vagy elfelejtett találkozók apránként kihűtik a kapcsolatot, ha nem beszéltek róla.

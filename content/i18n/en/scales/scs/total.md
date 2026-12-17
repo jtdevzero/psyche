@@ -157,6 +157,18 @@ One step of the mean is a 0.083-point shift in the answer to a single item, so s
 
 The three axes are an illustration, not a separate measurement: a reliable subscale score cannot be computed from two items each.
 
+~~~ábra wheel
+cím: The three axes of self-compassion, with six poles
+leírás: An illustration, not a separate measurement: a reliable subscale score cannot be computed from two items each. On every axis there is a warmer and a colder pole.
+szelet: Self-kindness | separates the act from the person
+szelet: Self-judgment | the voice passes verdicts
+szelet: Common humanity | pain is part of human life
+szelet: Isolation | pain is private and shameful
+szelet: Mindfulness | you observe the hard feeling
+szelet: Over-identification | the hard feeling swallows you
+kiemelés: 2
+~~~
+
 **Self-kindness and self-judgment.** When you make a mistake, your voice explains or classifies. The kind version does not excuse you, but separates the act from the person.
 
 **Common humanity and isolation.** The pain seems like a private matter or a part of human life. Isolation does not necessarily mean being without connection, but often rather that it is awkward to talk about.

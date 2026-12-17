@@ -25,6 +25,15 @@ Zwei Grenzen sind wichtig. Die erste ist die soziale Erwünschtheit: Freundlichk
 
 [modell] Der einfache Kreis der Freundlichkeit: Du bemerkst ein Bedürfnis, du tust, was dir möglich ist, der andere ist erleichtert oder dankt, und davon geht es auch dir besser. Diese Rückmeldung macht sie dauerhaft. Sie kann ins Stocken geraten, wenn die Hilfe wie Ausnutzung wirkt, wenn kein Dank kommt oder wenn die Bedürfnisse des Helfers in den Hintergrund gedrängt werden.
 
+~~~ábra cycle
+cím: Der einfache Kreislauf der Freundlichkeit
+leírás: Ein möglicher Kreislauf, keine Regel: Helfen bringt Rückmeldung, die Freundlichkeit dauerhaft machen kann; er kann ins Stocken geraten, wenn sich Hilfe ausgenutzt anfühlt, kein Dank kommt oder die Bedürfnisse des Helfenden zurückgestellt werden.
+lépés: Bedürfnis bemerken | dir fällt auf, dass der andere etwas braucht
+lépés: Helfen | du tust, was du kannst
+lépés: Dank | der andere ist erleichtert oder bedankt sich
+lépés: Besseres Gefühl | auch du fühlst dich besser
+~~~
+
 [kutatás] Aknin und Kollegen (2013) analysierten Daten aus 136 Ländern und fanden, dass Geld, das zum Wohl anderer ausgegeben wurde, in reichen wie in armen Ländern mit einem höheren Glücksniveau einherging. In Experimenten (Kanada, Uganda, Indien) zeigte sich auch, dass das Erinnern an früheres helfendes Ausgeben das Glück steigerte, und in einer kanadisch-südafrikanischen Untersuchung berichteten diejenigen, die für einen wohltätigen Zweck einkauften, von positiveren Gefühlen als diejenigen, die für sich selbst ausgaben.
 
 [kutatás] In der Arbeit von Byrne und Kollegen (2023), die 30 Studien überblickt, gingen helfende Interventionen in 17 Studien mit guten gesundheitlichen Ergebnissen beim Helfenden einher, in 8 bei dem, der die Hilfe erhielt. Unter den Interventionen waren Akte der Freundlichkeit am zahlreichsten (12 Studien).

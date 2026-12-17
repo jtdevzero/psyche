@@ -33,7 +33,26 @@ Gemeinsame Menschlichkeit ist eigentlich eine Bewegung der Aufmerksamkeit. Wenn 
 
 Der eine Kreislauf läuft so ab. Auslöser: Etwas geht schief, das dir wichtig war. Erster Gedanke: „Das liegt an mir." Folgt darauf „Das passiert anderen auch, das ist eine vertraute menschliche Situation", können Scham und Anspannung nachlassen, Schultern und Bauch lockern sich ein wenig, und der Atem sinkt tiefer. Dann ist der nächste Schritt leichter: es jemandem erzählen, es noch einmal versuchen oder es wiedergutmachen. Die Folge ist meist weniger Verstecken und mehr Verbindung. Du kannst das Scheitern als Teil der menschlichen Erfahrung sehen, und so bedroht dich auch das nächste Scheitern weniger.
 
+~~~ábra flow
+cím: Wenn das größere Bild auftaucht
+leírás: Ein möglicher Verlauf, keine Regel: Gesellt sich zum Gedanken „das lag an mir“ der Gedanke „das passiert auch anderen“, kann die Scham nachlassen, und der nächste Schritt fällt leichter.
+lépés: Auslöser | etwas Wichtiges geht schief
+lépés: Erster Gedanke | „das lag an mir“
+lépés: Größeres Bild | „das passiert auch anderen“
+lépés: Nachlassende Scham | weniger Anspannung
+lépés: Nächster Schritt | du erzählst es jemandem, versuchst es erneut oder korrigierst es
+~~~
+
 Der andere Kreislauf hat das umgekehrte Vorzeichen: Der Gedanke „das passiert nur mir" erzeugt Scham, die Scham erzeugt Schweigen, und das Schweigen verstärkt den Eindruck, dass die anderen nicht kämpfen. Von diesem Paar (von der Seite der Isolation her) handelt ausführlich das Kapitel [scs.IS](scs.IS).
+
+~~~ábra cycle
+cím: Der Kreislauf von „nur mir passiert das“
+leírás: Ein möglicher umgekehrter Kreislauf, keine Regel: Der Gedanke „nur mir passiert das“ erzeugt Scham, Scham erzeugt Schweigen, und Schweigen verstärkt den Eindruck, die anderen kämpften nicht.
+lépés: „Nur mir passiert das“ | der isolierende Gedanke
+lépés: Scham | die Schwierigkeit wird zum Geheimnis
+lépés: Schweigen | du erzählst es niemandem
+lépés: Die anderen scheinen nicht zu kämpfen | das Gefühl der Isolation wächst
+~~~
 
 [kutatás] Leary und Kollegen untersuchten 2007 in fünf Studien, wie selbstmitfühlende Menschen mit unangenehmen Ereignissen umgehen. In der letzten Studie erzeugten sie experimentell eine selbstmitfühlende Sichtweise und fanden, dass die Menschen dadurch ihre eigene Rolle bei negativen Ereignissen anerkannten, ohne von negativen Gefühlen überschwemmt zu werden. Nach Ansicht der Autoren wirkt Selbstmitgefühl anders als Selbstwert und in manchen Fällen günstiger.
 

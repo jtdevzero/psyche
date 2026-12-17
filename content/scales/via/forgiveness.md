@@ -32,6 +32,15 @@ Azt nem látja, hogy egy konkrét sérelmet megbocsátottál-e, és azt sem, has
 
 [modell] A folyamat általában nem egyetlen döntés. Először a bántás történik, majd a fájdalom, harag és az igazságtalanság élménye. Ezt követi a feldolgozás: megérted, mi történt, és mit jelentett számodra. Gyakran ezután csökken a harag, a bosszúvágy elhal, és a másikra már nem csak a sérelem alapján gondolsz, de a sorrend nem szigorú. Ez néha hónapokig, máskor évekig tart, és lehet, hogy sosem jön el.
 
+~~~ábra flow
+cím: A megbocsátás nem egyenes útja
+leírás: Egy lehetséges, nem szigorú sorrend: bántás, fájdalom és harag, feldolgozás, majd a harag csökkenése. Hónapokig vagy évekig tarthat, és az is lehet, hogy sosem jön el.
+lépés: Bántás | ami történt
+lépés: Fájdalom, harag | az igazságtalanság élménye
+lépés: Feldolgozás | megérted, mi történt és mit jelentett
+lépés: A harag csökken | a bosszúvágy elhal
+~~~
+
 [modell] A szakirodalom megkülönbözteti a döntéses megbocsátást (úgy döntesz, nem torolsz, és másképp viselkedsz a másikkal) és az érzelmi megbocsátást (a harag, a keserűség és a félelem valóban csökken). A két folyamat nem feltétlenül jár együtt, és eltérő ütemű lehet (Worthington és mtsai, 2007). Ezért nem „csalás”, ha a döntés előbb megvan, mint az érzés, és nem kudarc, ha az érzés még késik.
 
 [kutatás] Fehr és mtsai (2010) metaanalízisében – 175 vizsgálat, 26 006 résztvevő – a megbocsátással a legerősebben az empátia (r = 0,51), a bocsánatkérés (0,42) és a düh (−0,41) függött össze, a bántó szándék észlelése pedig negatívan (−0,49). A nemnek nem volt hatása, a kornak elhanyagolható.

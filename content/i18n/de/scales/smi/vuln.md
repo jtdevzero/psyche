@@ -29,6 +29,16 @@ Von den fünf Items überschneidet sich das letzte (Angst vor dem Verlassenwerde
 
 Die Schritte des Kreislaufs sind meist diese. Eine auslösende Situation (ein abgesagtes Treffen, Kritik, Schweigen am Telefon) signalisiert etwas über Ablehnung oder Distanz. Dann kommt die körperliche Welle: Enge in der Brust, ein Kloß im Hals, Leere im Magen, Müdigkeit. Ein Gedanke taucht auf („Ich zähle sowieso nicht"). Dann das Verhalten: Rückzug, Klammern, wiederholtes Nachrichtenschreiben oder ein scheinbar ruhiger Rückzug. Die Folge bestätigt oft die ursprüngliche Vorhersage: Wer sich zurückzieht, wird weniger gesucht; wer viel schreibt, wirkt auf den anderen manchmal zu viel.
 
+~~~ábra cycle
+cím: Der Kreislauf des Modus Verletzliches Kind
+leírás: Ein möglicher Verlauf, keine Regel: Nach dem Auslöser folgen eine Körperwelle, ein Gedanke und ein Verhalten, und die Folge bestätigt oft die ursprüngliche Vorhersage.
+lépés: Auslöser | ein geplatztes Treffen, Kritik, Stille am Telefon
+lépés: Körperwelle | Enge in der Brust, Kloß, Leere
+lépés: Gedanke | „Ich zähle sowieso nicht“
+lépés: Verhalten | Rückzug, Klammern, wiederholte Nachrichten
+lépés: Folge | bestätigt die ursprüngliche Vorhersage
+~~~
+
 [kutatás] Nach dem Überblick von Hawkley und Cacioppo steigert Einsamkeit die Wachsamkeit gegenüber sozialen Bedrohungssignalen und das Gefühl der Verletzlichkeit, weckt aber zugleich auch den Wunsch nach erneutem Anschluss. Der Überblick von Spithoven und Kollegen beschreibt, dass einsame Menschen sozialen Bedrohungssignalen mehr Aufmerksamkeit schenken, darin mehr feindselige Absicht lesen und mit Ablehnung rechnen. Nach Eisenbergers Zusammenfassung beruhen soziale und körperliche Schmerzen teilweise auf denselben neuronalen Bereichen.
 
 [magyarázat] All das kann erklären, warum eine ablehnende Nachricht ein so reales körperliches Erlebnis ist und warum du das Schweigen schlimmer liest, als es ist. Die Forschung ist auf Gruppenebene und bezieht sich auf Einsamkeit: Der Modus des Verletzbaren Kindes ist nicht identisch mit Einsamkeit, aber beide berühren sich.

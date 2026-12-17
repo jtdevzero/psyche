@@ -68,6 +68,14 @@ Uncertainty can be sharper at a change of role: a move, a break-up, the birth of
 
 [modell] A maintaining loop: you do not know what you want, so you decide according to others, the decision is not yours, so you feel your life is even less your own.
 
+~~~ábra cycle
+cím: The maintaining loop of self-concept
+leírás: One possible maintaining loop, not a rule: if you decide by what others think, life feels less like your own.
+lépés: Uncertainty | you don't know what you want
+lépés: Deciding by others | the decision is not yours
+lépés: A life that feels foreign | you feel your life is less your own
+~~~
+
 ## Areas of life
 
 **Relationship.** It is hard to say what you want if it is not clear even to yourself.

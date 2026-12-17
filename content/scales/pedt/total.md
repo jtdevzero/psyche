@@ -36,6 +36,16 @@ A PEDT és az ejakulációs késleltetési idő (IELT, a behatolástól a magöm
 
 Ez a kör sokaknál így fut. Egy korábbi alkalom gyorsabban végződött, mint ahogy szerettél volna. Az új alkalom előtt feszültebb vagy. A feszültség és a figyelés tovább csökkenti az érzékelést, a magömlés ismét gyors, és a következő előtt még nagyobb a teher. Az egész végén a gondolat: „velem van valami”, amelytől a következő alkalom még nehezebb.
 
+~~~ábra cycle
+cím: A teljesítménytudat köre
+leírás: Egy lehetséges lefutás, nem szabály és nem diagnózis: a gyors alkalom után a feszültség és a figyelés csökkenti az érzékelést, ami újra a gyors végkifejlethez és még nagyobb teherhez vezet.
+lépés: Gyors alkalom | korábban hamarabb ért véget, mint szerettél volna
+lépés: Feszültség | az új alkalom előtt
+lépés: Figyelés | csökken az érzékelés
+lépés: Gyors végkifejlet | ismét
+lépés: Nagyobb teher | „velem van valami”
+~~~
+
 [kutatás] A nemzetközi szakmai bizottság (ISSM, 2014) szerint az élethosszig tartó és a később kialakult forma három közös vonást mutat: rövid latenciaidő (az első formában nagyjából egy perc, a másodikban körülbelül három perc vagy kevesebb), csökkent kontroll, és negatív személyes következmények, például distressz, frusztráció vagy a szexuális együttlét elkerülése. A később kialakult formában gyakoribb az erekciós zavar, a kísérőbetegség és a szív- és érrendszeri kockázat.
 
 Rosen és Althof tizenegy megfigyeléses vizsgálatot áttekintve azt találta, hogy a korai magömlés jelentős lelki és kapcsolati következményekkel járhat: szorongással, lehangoltsággal, a partner megviseltségével, és az új kapcsolatok kialakulásának elmaradásával.

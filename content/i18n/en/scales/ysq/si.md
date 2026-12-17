@@ -31,6 +31,16 @@ In social situations, the schema behaves like a kind of radar: it searches for w
 
 [magyarázat] It's possible that loneliness feeds itself: attention turned toward threat makes it harder to approach people, and the lack of approach reinforces the feeling. The schema and loneliness are not the same thing, but the mechanism may be related.
 
+~~~ábra cycle
+cím: The cycle of feeling like an outsider
+leírás: One possible cycle, not a rule: withdrawing leads to fewer invitations, which confirms the feeling that you don't belong.
+lépés: New group | everyone knows the shared joke
+lépés: Thought | "I'll never fit in here."
+lépés: Withdrawing | you sit further back and speak less
+lépés: Fewer invitations | the others see you as reserved
+lépés: Confirmation | "I was right all along"
+~~~
+
 There are two places where you can step in: when you hear the inner sentence ("I don't fit in here"), and when you choose one tiny step toward someone instead of withdrawing.
 
 ## Where it might come from {d}

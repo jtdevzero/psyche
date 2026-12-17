@@ -69,6 +69,17 @@ Your Explorer traits strengthen when you end up in a new environment, an unusual
 
 [modell] The loop: novelty feels good, the good feeling looks for more new things, but if after jumping in the momentum drops, the joy of starting turns into the wish to let go, and unfinished things pile up. The solution in the short term is a new start, in the long term an exhausting pile of things to do.
 
+~~~ábra cycle
+cím: The cycle of novelty and unfinished things
+leírás: A theoretical model, not a measured value: novelty feels good, but when momentum drops after starting, unfinished things pile up, and the solution is a new start.
+ikon: kompasz
+lépés: Novelty | a good feeling, the wish for more
+lépés: Starting | excitement and momentum
+lépés: Waning momentum | the wish to let go
+lépés: Unfinished things | they pile up
+lépés: A new start | the short-term solution
+~~~
+
 ## Areas of life
 
 **Partnership.** You can be an enthusiastic and adventurous partner, but the "no routine, no permanence" feeling can give the other person insecurity. Alongside shared adventures, a predictable habit is also a connection.

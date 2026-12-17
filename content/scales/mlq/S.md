@@ -72,6 +72,14 @@ Az utolsó mondat tipikus csapda: a tudás elhalasztja a cselekvést, miközben 
 
 Kereső szakaszt válthat ki a nagyszülő halála, a gyerek elköltözése, a munkahelyi kiégés, a „kerek” születésnap, vagy egy utazás. Fenntartó kör: minél jobban keresel, annál több lehetőséget látsz, és annál kevésbé tudsz választani. Egy másik kör az elkerülés: a keresés „folyamatos” állapotként megkímél a döntés kockázatától.
 
+~~~ábra cycle
+cím: A keresés fenntartó köre
+leírás: Egy lehetséges kör: minél jobban keresel, annál több lehetőséget látsz, és annál nehezebb választani.
+lépés: Keresés | minél jobban keresel
+lépés: Több lehetőség | egyre többet látsz
+lépés: Nehezebb választás | a döntés elmarad
+~~~
+
 ## Életterületek
 
 **Párkapcsolat.** A keresés lehet közös vállalkozás, de ha egyvalaki indul útnak, a másik elhagyva érezheti magát.
@@ -109,6 +117,16 @@ Kereső szakaszt válthat ki a nagyszülő halála, a gyerek elköltözése, a m
 ## Alacsony, közepes és magas pontszám {d}
 
 Az alábbi sávok csak helyi megállapodások (a „magas” a felület 24 fölötti vágása), norma nem áll mögöttük.
+
+~~~ábra bands
+cím: Az 5–35 pontos összeg három tartománya
+leírás: Helyi megállapodás, nem norma: alacsonyabb 5–17, közepes 18–24, magasabb 25–35 pont.
+min: 5
+max: 35
+sáv: 17 | Alacsonyabb | 5–17
+sáv: 24 | Közepes | 18–24
+sáv: 35 | Magasabb | 25–35
+~~~
 
 **Alacsonyabb (5–17).** Most kevéssé keresed a célodat. Ezt jelentheti megnyugvás, érdektelenség vagy kifáradás; a jelenlét alskála segít különbséget tenni.
 

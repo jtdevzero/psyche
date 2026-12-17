@@ -17,6 +17,17 @@ The result is not a judgment of your personality, and not a measurement of abili
 
 The questionnaire consists of twenty items, divided into five areas of four items each: standing up for yourself (KI), boundaries and saying no (HA), initiative and risk (KE), handling mistakes and failure (HI), visibility and recognition (LA). You answer on five levels, and eight items are reversed, for example "If I am treated unfairly, I'd rather swallow it". The overall mean is the arithmetic mean of the twenty items, and the areas are also calculated separately.
 
+~~~ábra wheel
+cím: The five areas of practical self-confidence
+leírás: The twenty items are split into five areas of four items; the area averages are also calculated separately, so you can see in which situation your behavior shows up least.
+ikon: kompasz
+szelet: Standing up for yourself (KI) | four items
+szelet: Boundaries and saying no (HA) | four items
+szelet: Initiative and risk (KE) | four items
+szelet: Handling mistakes and failure (HI) | four items
+szelet: Visibility and recognition (LA) | four items
+~~~
+
 The questionnaire is our own development, made for a self-knowledge course. It has no published validation, it has not been compared with other measures, and the site does not call it validated either. The bands here (2.8 and 3.8) are only convenience cut points, not scientific thresholds.
 
 [kutatás] I found no study on this questionnaire. The chapter therefore uses the general theoretical background of the relationship between belief and action.
@@ -101,6 +112,16 @@ The chapters explain the five areas separately; here only the overall picture ap
 ## Low, medium and high score {d}
 
 The three bands are set by the site at 2.8 and 3.8, with no research basis.
+
+~~~ábra bands
+cím: The three bands of practical self-confidence
+leírás: A local grouping, not a published cut-off: up to 2.8 is developable, above 2.8 and below 3.8 is medium, from 3.8 strong practical self-confidence. The average runs from 1 to 5.
+min: 1
+max: 5
+sáv: 2.8 | Developable | up to 2.8
+sáv: 3.8 | Medium | 2.8–3.8
+sáv: 5 | Strong | 3.8 and up
+~~~
 
 **Developable practical confidence (2.8 or less).** In several areas you avoid or swallow something you would gladly say or do. It is worth choosing one area where the smallest step can be taken.
 

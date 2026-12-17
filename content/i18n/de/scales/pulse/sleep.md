@@ -52,6 +52,16 @@ Der Leistungsdruck („ich muss einschlafen“) hält oft schon für sich allein
 
 Schlechter Schlaf kommt oft nach großen Veränderungen: Frist bei der Arbeit, Prüfung, Trauer, ein neues Baby, Schichtwechsel, Reise. Ein aufrechterhaltender Kreislauf ist, dass das im Bett verbrachte Wachsein das Bett mit Sorgen verknüpft, und wegen der Müdigkeit nach einer schlechten Nacht gehst du tagsüber früh ins Bett oder trinkst viel Kaffee, was die Nacht wieder verschlechtert.
 
+~~~ábra cycle
+cím: Der aufrechterhaltende Kreislauf schlechten Schlafs
+leírás: Ein möglicher Kreislauf: Nach einer schlechten Nacht führt die Müdigkeit dazu, dass du früh ins Bett gehst oder viel Kaffee trinkst, was die Nacht wieder verschlechtert.
+ikon: hullam
+lépés: Schlechte Nacht | wach im Bett, Grübeln
+lépés: Müder Tag | die Erschöpfung zieht sich in den Tag
+lépés: Früh ins Bett, Kaffee | Ausgleichsversuch
+lépés: Schlechtere Nacht | Bett und Sorgen verknüpfen sich
+~~~
+
 ## Lebensbereiche
 
 **Arbeit.** Lange Schichten, Nachtarbeit und späte abendliche E-Mails verschieben den Rhythmus.

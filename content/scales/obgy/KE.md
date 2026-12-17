@@ -34,6 +34,14 @@ Azt nem tudja, hogy a kockázat megérte volna-e: aki elhárít egy rossz üzlet
 
 [modell] A kezdeményezés három felismerhető lépcsőből áll: észreveszed a lehetőséget, mérlegeled, hogy képes vagy-e rá, és cselekszel. Ez a terület a harmadik lépcsőt kérdezi, de leginkább a másodikon dől el. Bandura énhatékonyság-elmélete szerint az, hogy mit gondolsz a saját képességedről egy adott feladatban, befolyásolja, hogy nekivágsz-e, mennyit fektetsz bele, és meddig bírod nehézségek közt.
 
+~~~ábra flow
+cím: A kezdeményezés három lépcsője
+leírás: Elméleti modell, nem mért érték: észreveszed a lehetőséget, mérlegeled, hogy képes vagy-e rá, majd cselekszel; a döntés leginkább a második lépcsőn dől el.
+lépés: Észreveszed | a lehetőséget
+lépés: Mérlegelsz | képes vagy-e rá
+lépés: Cselekszel | nekivágsz
+~~~
+
 A kör, amely a nem kezdeményezést fenntarthatja: bizonytalan helyzet jön, a mellkasban szorítás vagy gyomorgörcs jelentkezik, a gondolat: „nem lesz elég”, majd halasztás vagy kihagyás. Rövid távon megkönnyebbülsz, de tovább nem tudod meg, hogy mire lettél volna képes.
 
 [kutatás] Sheeran és munkatársai 2016-os metaanalízise 204 kísérletes vizsgálatot összegzett, amelyekben véletlen besorolással változtatták a résztvevők hozzáállását, a norma-érzékelését vagy az énhatékonyság-hitét. Az énhatékonyság növelése közepes méretű szándékváltozással (d+ = 0,51) és kis-közepes méretű viselkedésváltozással (d+ = 0,47) járt együtt, a vizsgálatok egészségmagatartást érintettek.
@@ -100,6 +108,16 @@ Tipikus helyzetek: állásjelentkezés, belső pályázat, hozzászólás értek
 ## Alacsony, közepes és magas pontszám {d}
 
 Az alábbi sávok az oldal saját, önkényes beosztásából jönnek (a vágópontok 2,8 és 3,8 táján vannak); összehasonlító adat nem áll mögöttük. A három sáv felirata a felületen: „Fejleszthető”, „Közepes”, „Erős” gyakorlati önbizalom.
+
+~~~ábra bands
+cím: A gyakorlati önbizalom sávjai
+leírás: Az oldal saját, önkényes beosztása, nem publikált határérték: 2,8-ig fejleszthető, 2,8 és 3,8 között közepes, 3,8-tól erős az 1–5-ös átlag.
+min: 1
+max: 5
+sáv: 2.8 | Fejleszthető | 2,8-ig
+sáv: 3.8 | Közepes | 2,8–3,8
+sáv: 5 | Erős | 3,8-tól
+~~~
 
 **Alacsony (legfeljebb 2,8).** A bizonytalanság gyakran megállít. Ez nem a képességeid mércéje, inkább egy begyakorolt védekezés, amely kisebb lépésekkel lazítható.
 

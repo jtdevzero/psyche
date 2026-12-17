@@ -34,6 +34,14 @@ A kapcsolódás nem jön létre magától attól, hogy emberek között vagy.
 
 [modell] Három összetevő különíthető el. Az első a kölcsönösség: nem csak te törődsz, hanem veled is törődnek. A második a megbízhatóság: számíthatsz arra, hogy a másik nem tűnik el, ha nehéz van. A harmadik a megmutatkozás: úgy lehetsz jelen, ahogy vagy, és nem muszáj szerepet vállalnod.
 
+~~~ábra wheel
+cím: A kapcsolódás három összetevője
+leírás: Elméleti modell, nem mért érték: ha az egyik hiányzik, a kapcsolódás-kielégülés akkor is lehet magas.
+szelet: Kölcsönösség | nem csak te törődsz, veled is törődnek
+szelet: Megbízhatóság | számíthatsz rá, hogy a másik nem tűnik el, ha nehéz van
+szelet: Megmutatkozás | úgy lehetsz jelen, ahogy vagy
+~~~
+
 [magyarázat] Ha ezek közül hiányzik valami, a skála akkor is lehet magas, például ha egy kapcsolatban nagyon erős a melegség, de a többi területen kevés. Ezért olvasd együtt az alacsonyabb tételeket.
 
 [kutatás] Slemp és munkatársai 2024-ben közölt, 881 mintán és 443 556 emberen alapuló metaanalízise szerint az interperszonális támogatás és az alapszükségletek kielégülése erősen, pozitívan függ össze, és a jóllét is erősen kapcsolódik a támogatáshoz. Azt is találták, hogy a kompetencia- és kapcsolódás-támogató viselkedések az autonómiatámogatáson túl is magyaráztak a kielégülésből, és az oldalirányú támogatás (társaktól kapott) is hozzátett a vertikálisan kapott támogatás mellett.

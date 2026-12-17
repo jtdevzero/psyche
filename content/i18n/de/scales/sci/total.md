@@ -70,6 +70,16 @@ Die Grenzen sind lokale Konventionen, keine veröffentlichten klinischen Werte; 
 
 Die Bereiche gelten für ganze Punktzahlen und überlappen nicht: 16 ist noch der unterste Bereich, 17 schon der mittlere. Die Grenze 16 ist der veröffentlichte Trennwert (Espie et al.); die Grenzen 24 und 25 sind lokale Einteilungen, keine veröffentlichten Werte. Jedes der acht Items zählt 0–4 Punkte; die „schwachen Punkte“ im Ergebnis sind die Items, bei denen deine Antwort 0 oder 1 Punkt ergab, also wo die Schwierigkeit am größten ist. Zwei gleiche Gesamtwerte können daher verschiedene Probleme verbergen: beim einen das Einschlafen, beim anderen die Tagesfolgen.
 
+~~~ábra bands
+cím: Die drei Bereiche der Schlafqualität
+leírás: Auf der Skala von 0 bis 32 Punkten ist der Schlaf im Bereich bis 16 dauerhaft schwierig, zwischen 17 und 24 gibt es schwierigere Zeiten, ab 25 ist er meist gut genug. Die Grenze 16 ist der veröffentlichte Grenzwert, die 24 eine lokale Einteilung, kein veröffentlichter Wert; keine Diagnose.
+min: 0
+max: 32
+sáv: 16 | dauerhafte Schwierigkeit | 0–16
+sáv: 24 | schwierigere Zeiten | 17–24
+sáv: 32 | meist gut genug | 25–32
+~~~
+
 ## Fälle
 
 Die folgenden Figuren sind erfunden; zu jeder von ihnen gehört eine andere Art von Schlafschwierigkeit.

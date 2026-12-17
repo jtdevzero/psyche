@@ -25,6 +25,15 @@ It cannot see whether you have forgiven a specific grievance, nor whether it did
 
 [modell] The process is usually not a single decision. First comes the hurt, then pain, anger and the experience of injustice. This is followed by processing: you understand what happened and what it meant for you. Often the anger then decreases, the desire for revenge fades, and you no longer think of the other only on the basis of the grievance, but the order is not strict. This sometimes takes months, sometimes years, and it may never come.
 
+~~~ábra flow
+cím: The non-straight path of forgiveness
+leírás: One possible, not strict order: hurt, pain and anger, processing, then the anger easing. It can take months or years, and it may never come.
+lépés: Hurt | what happened
+lépés: Pain, anger | the experience of injustice
+lépés: Processing | you understand what happened and what it meant
+lépés: The anger eases | the wish for revenge fades
+~~~
+
 [modell] The literature distinguishes decisional forgiveness (you decide not to retaliate and to behave differently towards the other) from emotional forgiveness (anger, bitterness and fear really decrease). The two processes do not necessarily go together and may have different paces (Worthington et al., 2007). So it is not "cheating" if the decision is there before the feeling, and not a failure if the feeling is still late.
 
 [kutatás] According to a meta-analysis (Fehr et al., 2010; 175 studies, 26,006 participants), forgiveness was most strongly related to empathy (r = 0.51), apology (0.42) and anger (−0.41), and negatively to the perception of harmful intent (−0.49). Gender had no effect, and age a negligible one.

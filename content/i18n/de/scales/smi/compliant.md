@@ -29,6 +29,17 @@ Das Ergebnis ordnen wir fünf Bereichen zu; die Schnittpunkte sind unsere eigene
 
 [magyarázat] Der Kreislauf ist eine mögliche Beschreibung. Auslöser: Jemand bittet, erwartet oder ist gekränkt, und du spürst, dass du Nein sagen könntest. Gedanke: „Wenn ich Nein sage, wird er wütend, verlässt mich, verletzt mich.“ Gefühl: Anspannung, Angst, Schuld. Körper: Magendruck, ein tiefer, aber kurzer Atemzug, ein unechtes Lächeln, die Schultern sinken nach vorn. Verhalten: Du sagst Ja, schweigst oder schiebst die Entscheidung auf jemand anderen. Kurzfristige Folge: Erleichterung, ein dankbarer Blick, die Anspannung lässt nach. Langfristige Folge: Das unausgesprochene Bedürfnis staut sich an, der Ärger hinterlässt Spuren, und der andere weiß nicht, wo deine Grenzen liegen.
 
+~~~ábra flow
+cím: Die Abfolge des Angepassten Modus
+leírás: Eine mögliche Beschreibung, kein gemessener Prozess: vom Auslöser über das Ja bis zur kurzfristigen Erleichterung und langfristigen Folge.
+lépés: Auslöser | jemand bittet, erwartet oder grollt
+lépés: Gedanke | „Wenn ich nein sage, wird er wütend.“
+lépés: Gefühl | Anspannung, Angst, Schuld
+lépés: Körper | flacher Magen, kurzer Atem
+lépés: Verhalten | Ja, Schweigen oder die Entscheidung abgeben
+lépés: Folge | kurzfristig Entlastung, langfristig aufgestauter Bedarf
+~~~
+
 [kutatás] Butler und Kollegen baten 2003 in zwei Experimenten Paare einander unbekannter Frauen, über ein aufwühlendes Thema zu sprechen. Mit derjenigen, die angewiesen worden war, den Ausdruck ihrer Gefühle zurückzuhalten (expressive Suppression), verlief das Gespräch weniger flüssig, der Blutdruck ihrer Partnerin stieg, und das Gespräch führte zu weniger Rapport (Einklang) und einer weniger engen Beziehung.
 
 [magyarázat] Das ist keine direkte Untersuchung des Modus des Unterwürfigen, sondern die Laborwirkung des Zurückhaltens von Gefühlen. Es zeigt in etwa, dass ein gehorsames Schweigen, das die Ruhe bewahrt, auch beim anderen Anspannung erzeugen und die Nähe verringern kann. Die Situation und die Stichprobe (junge weibliche Teilnehmende, Fremde) unterscheiden sich von deinem wirklichen Leben, deshalb lässt es sich nur mäßig verallgemeinern.

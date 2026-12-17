@@ -31,6 +31,16 @@ Huyghebaert-Zouaghi and colleagues (2024) examined in two student samples (secon
 
 [magyarázat] The loop often closes like this: insecurity, caution or procrastination, fewer experiences of success, even greater insecurity. In this way frustration can become self-sustaining.
 
+~~~ábra cycle
+cím: The cycle of competence frustration
+leírás: One possible cycle: uncertainty leads to caution or procrastination, which means fewer experiences of success, and the uncertainty grows.
+ikon: lanc
+lépés: Uncertainty | "this isn't working right now"
+lépés: Caution, delay | fewer attempts
+lépés: Fewer successes | nothing to refute the doubt
+lépés: Greater uncertainty | the frustration sustains itself
+~~~
+
 ## Where it may come from {d}
 
 The four items do not reveal the cause. What follows are possibilities.

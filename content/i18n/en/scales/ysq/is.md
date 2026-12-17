@@ -33,6 +33,17 @@ The items include, for example, giving up a habit (drinking, smoking, overeating
 
 The core of the schema is a quick bargaining between momentary comfort and a distant goal. When the task is unpleasant, attention shifts toward the more comfortable option, and the "later" voice sounds convincing. The unpleasant feeling passes, but the task remains, and next time the inner bargaining goes even more easily.
 
+~~~ábra cycle
+cím: The bargain with momentary comfort
+leírás: One possible course, not a rule: next to the unpleasant task, the "later" voice brings relief, the task remains, and next time the bargain goes even more easily.
+ikon: kor
+lépés: Unpleasant task | boring, long or uncertain
+lépés: "Later" | attention shifts to the more comfortable option
+lépés: Relief | the unpleasant feeling fades
+lépés: The task remains | annoyance, a new unpleasant feeling
+lépés: Easier bargain | next time it goes even more easily
+~~~
+
 [példa] Someone starts on the housework, but in the second minute opens their phone just to "check the time". Half an hour later the task is untouched, and they are annoyed. But the annoyance is another unpleasant feeling, which another look at the screen eases.
 
 [kutatás] A 2012 meta-analysis summarized 102 studies (32,648 participants in total) on how self-control measured as a personality trait relates to behavior. The effect was between small and medium, similar for carrying out desired behavior and for holding back unwanted behavior, but it varied greatly by area of life. The association was stronger for automatic than for consciously directed behavior. The result is at group level and says nothing about the success of any one person.

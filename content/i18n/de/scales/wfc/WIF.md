@@ -29,6 +29,14 @@ Die Skala liefert eine Zahl für die Kollision; über den Wert von Arbeit oder F
 
 [magyarázat] Der Konflikt, der von der Arbeit ausgeht, kann eine zeitliche Kollision, mit nach Hause gebrachte Anspannung oder das Umorganisieren der Pläne für zu Hause sein; die fünf Items berühren mehrere davon, daher können hinter demselben Mittelwert zwei Menschen in unterschiedlichen Lagen stecken: bei dem einen die lange Schicht, bei dem anderen die mit nach Hause genommene Sorge. Diese Einteilung ist veranschaulichend, keine gemessene Subskala.
 
+~~~ábra wheel
+cím: Drei Gesichter des Konflikts von der Arbeit her
+leírás: Anschauliche Einteilung, keine gemessene Subskala: zeitliche Überschneidung, nach Hause gebrachte Anspannung und das Umplanen von Familienterminen.
+szelet: Zeitliche Überschneidung | die Arbeit verdrängt die Zeit zu Hause
+szelet: Mitgebrachte Anspannung | im Kopf ist noch die Arbeit
+szelet: Umplanen | Familienpläne müssen verschoben werden
+~~~
+
 [kérdés] Was ist bei dir typischer: dass du nicht genug Zeit für zu Hause hast oder dass die Arbeit noch in deinem Kopf ist?
 
 ## Woher es kommen kann {d}

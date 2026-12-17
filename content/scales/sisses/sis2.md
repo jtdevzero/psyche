@@ -74,6 +74,15 @@ A SIS2 jellemzően idegen helyen, vékony falak közt, kisgyerek mellett, védek
 
 [modell] A kör: veszélyjelet érzékelek, a figyelem elfordul, az izgalom csökken, és ezt visszajelzésnek veszem, hogy „tényleg nem jó ötlet”. Ha ilyenkor megszakítom a helyzetet, a veszély elmúlik, a megkönnyebbülés megerősíti a következő óvatosságot. Ha a külső feltételeket rendbe teszem, a kör gyengülhet.
 
+~~~ábra cycle
+cím: A külső veszélyjelek köre
+leírás: Elméleti modell. A veszélyjelre a figyelem elfordul és az izgalom csökken; a megszakítás utáni megkönnyebbülés megerősíti a következő óvatosságot. Ha a külső feltételek rendeződnek, a kör gyengülhet.
+lépés: Veszélyjel | a helyzet „nem megfelelő”
+lépés: A figyelem elfordul | az izgalom csökken
+lépés: Megszakítás | a veszély elmúlik
+lépés: Megkönnyebbülés | megerősíti a következő óvatosságot
+~~~
+
 [kutatás] Bancroft és mtsai (2003) szerint a magas SIS1, amely az erekciós nehézségekkel áll szoros kapcsolatban, a meleg férfiaknál váratlanul a magasabb hosszabb távú kockázattal is együtt járt; az alacsony SIS2 pedig a védekezés nélküli szexszel.
 
 [magyarázat] Vagyis a két fék más-más módon hat, nem lehet őket egy szám alá vonni.

@@ -29,6 +29,15 @@ Der Kern der praktischen Haltung ist, dass die Beziehung im Zusammenhang mit den
 
 Ein möglicher Kreislauf: Die praktischen Gesichtspunkte filtern, das Filtern bringt weniger Überraschungen, weniger Überraschungen geben Vertrauen, und das stärkt den Gebrauch des Filters. Zur Falle wird es, wenn das „Abhaken“ der Liste das Gespräch darüber verdrängt, was ihr füreinander empfindet.
 
+~~~ábra cycle
+cím: Der Kreislauf des praktischen Filters
+leírás: Ein theoretischer Kreislauf, kein gemessener Zusammenhang: Praktische Gesichtspunkte filtern, das kann weniger Überraschungen und mehr Vertrauen bringen, und das stärkt den Gebrauch des Filters.
+lépés: Filtern | Wohnort, Arbeit, Familie, Geld, Werte
+lépés: Weniger Überraschungen | die Lage ist vertrauter
+lépés: Vertrauen | du bist dir deiner Entscheidung sicherer
+lépés: Stärkerer Filter | die Kriterien zählen noch mehr
+~~~
+
 [kutatás] Nach Hammock und Richardson war Pragma vor allem zu Beginn der Beziehung vorhanden, bei der Wahl des passenden Partners (Hammock und Richardson, 2011).
 
 [magyarázat] Das passt zu den Items der Skala: Pragma handelt vom „Anfang“, weniger von der Aufrechterhaltung der Beziehung. Der Fragebogen kann aber nicht sagen, wie sehr diese Sichtweise nach Jahren erhalten bleibt.
@@ -96,6 +105,17 @@ Hinter Pragma kann das Bedürfnis nach Vorhersagbarkeit, Sicherheit und Verantwo
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Die Grenzen hat die Seite festgelegt; lies sie nicht als Norm oder klinischen Schwellenwert. Der Wert ist der 1–5-Durchschnitt der vier Antworten.
+
+~~~ábra bands
+cím: Die Bänder des Pragma-Durchschnitts
+leírás: Eine lokale Einteilung, keine Norm und keine klinische Schwelle: auf dem Durchschnitt von 1 bis 5 ist unter 2 sehr niedrig, 2–3 niedrig, 3–4 mäßig, ab 4 stark.
+min: 1
+max: 5
+sáv: 2 | Sehr niedrig | unter 2
+sáv: 3 | Niedrig | 2–3
+sáv: 4 | Mäßig | 3–4
+sáv: 5 | Stark | ab 4
+~~~
 
 **Sehr niedrig (unter 2).** Du erinnerst dich, dass du Herkunft, Familie und Karriere vorher kaum gegeneinander abgewogen hast. Das Gefühl oder der Zufall führte.
 

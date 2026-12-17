@@ -31,6 +31,14 @@ Das Schema arbeitet in zwei Schritten. Zuerst meldet sich ein Gefühl oder Impul
 
 [példa] Bei der Hochzeit hält der Trauzeuge eine Rede, und du bist gerührt. Dir schnürt es die Kehle zu, die Augen füllen sich mit Tränen, aber du greifst schnell zum Handy und fängst an zu fotografieren. Die Szene wird ein gelungenes Foto, den rührenden Moment hast du aber nicht ganz durchlebt.
 
+~~~ábra flow
+cím: Der Moment des Zurückhaltens
+leírás: Ein fiktives Beispiel aus dem Kapitel: Du bist gerührt, die innere Kontrolle greift ein, und der Moment vergeht, ohne ganz erlebt zu werden.
+lépés: Gefühl | du bist gerührt, die Kehle schnürt sich zu
+lépés: Innere Kontrolle | „nicht jetzt, nicht hier, nicht so“
+lépés: Zurückhalten | du greifst zum Handy, der Moment vergeht
+~~~
+
 [kutatás] Ein Überblick von 2026 fasste 29 Studien (insgesamt 8357 Teilnehmende) zur Flexibilität des Gefühlsausdrucks zusammen, also dazu, ob jemand je nach Situation seine sichtbaren emotionalen Reaktionen verstärken oder zurückhalten kann. Größere Flexibilität ging im Allgemeinen mit weniger psychischen Symptomen und besserem sozialem Funktionieren einher; der Zusammenhang mit depressiven Symptomen betrug r = –0,14, mit Angst r = –0,13. Der größte Teil der Ergebnisse stammt aus Querschnittsstudien an nichtklinischen Stichproben, die Unterschiede zwischen den Studien waren groß, und nach Ansicht der Autoren lässt sich über die Ursachen kein sicherer Schluss ziehen.
 
 [modell] Der Kern des Schemas ist also nicht, dass du dich zurückhältst, sondern dass dieses Zurückhalten nicht von der Situation abhängt, sondern zur Regel geworden ist.
@@ -166,6 +174,16 @@ Wenn neben dem Zurückhalten von Gefühlen anhaltende Niedergeschlagenheit, kör
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Das Ergebnis ist der Durchschnitt zwischen 1 und 6. Die Grenzen (2,7 und 4,3) hat die Seite nach den äußeren Dritteln der Skala gezogen; es sind keine veröffentlichten Werte.
+
+~~~ábra bands
+cím: Die Bänder des Durchschnitts „Emotionale Gehemmtheit“
+leírás: Die eigene Einteilung der Seite nach den äußeren Dritteln der Skala, kein veröffentlichter Wert: auf dem Durchschnitt von 1 bis 6 ist unter 2,7 niedrig, zwischen 2,7 und 4,3 mittel, über 4,3 hoch.
+min: 1
+max: 6
+sáv: 2.7 | Niedrig | unter 2,7
+sáv: 4.3 | Mittel | 2,7–4,3
+sáv: 6 | Hoch | über 4,3
+~~~
 
 **Niedrig.** Meistens drückst du deine Gefühle frei aus und hast keine Angst vor ihnen. Emotionale Offenheit hängt von der Situation ab, deshalb heißt auch das nicht, dass du immer alles teilen musst.
 

@@ -31,6 +31,19 @@ Der weise Zustand ist kein gefühlloser Zustand. Wenn das Abwägen im Abschalten
 
 Auslösende Situation: ein Konflikt, eine Kritik, ein Entscheidungszwang, ein müder Abend. Gefühl: Wut, Angst, Scham, Verlangen, das zuerst immer stark ist. Körper: Das Herz schlägt schneller, die Schultern ziehen sich hoch, der Hals ist eng, die Hände suchen etwas. Hier ist die erste Bewegung des weisen Zustands: Du bemerkst das Signal, und damit entsteht eine Lücke zwischen Reiz und Reaktion. Die zweite Bewegung ist das Benennen („das ist Gekränktsein, das ist Angst“). Die dritte ist der Perspektivwechsel: Was würde ein Außenstehender dazu denken, was würde ich in einer Woche darüber denken? Die vierte ist die Entscheidung: Du sagst es, du wartest, du bittest oder du lässt es los. Folge: Es ist nicht sicher, dass die Situation besser wird, aber du wirst nicht zum Gefangenen deiner eigenen Reaktion.
 
+~~~ábra flow
+cím: Die Lücke zwischen Reiz und Reaktion
+leírás: Ein möglicher Verlauf, keine Regel: vom Auslöser über Gefühl und Körpersignal zu den vier Bewegungen des weisen Zustands: Du bemerkst, benennst, wechselst die Perspektive und entscheidest.
+ikon: ter
+lépés: Auslöser | Konflikt, Kritik, ein müder Abend
+lépés: Gefühl | Wut, Angst, Scham, Verlangen
+lépés: Körper | schnellerer Herzschlag, hochgezogene Schultern
+lépés: Ich bemerke | eine Lücke zwischen Reiz und Reaktion
+lépés: Ich benenne | „das ist Kränkung, das ist Angst“
+lépés: Perspektive | was würde ein Außenstehender dazu denken?
+lépés: Entscheidung | ich sage es, warte, bitte oder lasse los
+~~~
+
 [kutatás] Die Untersuchung von Grossmann und Kross von 2014 aus drei Experimenten (insgesamt 693 Teilnehmende) fand, dass Menschen über die Beziehungsprobleme anderer weiser urteilen als über ihre eigenen: Sie zeigten mehr intellektuelle Bescheidenheit, das Anerkennen von Veränderung und die Berücksichtigung der Perspektive anderer, wenn es nicht um sie selbst ging. Die Anweisung, Abstand zu sich selbst zu nehmen, beseitigte diese Asymmetrie, und das wirkte bei Teilnehmenden von 20–40 und 60–80 Jahren ähnlich. Nach Ansicht der Autoren brachte das Alter allein bei persönlichen Konflikten kein weiseres Urteilen.
 
 [magyarázat] In unserer Sprache heißt das: Die weisere Perspektive fehlt oft nicht, sie ist nur schwerer erreichbar, wenn es um uns selbst geht. Das Verlangsamen und die Frage „was würde ich einem Freund sagen“ schaffen im Wesentlichen diesen Abstand. Die beiden Situationen (ein Laborszenario und dein Freitagnachmittag) sind nicht identisch, deshalb zeigt das nur eine Richtung, keine Garantie.

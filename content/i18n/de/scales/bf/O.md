@@ -131,6 +131,18 @@ Die Offenheit wird aktiv, wenn etwas Neues, Ungewöhnliches oder Komplexes aufta
 
 Der Bereich ist ein Gesamtwert zwischen 12 und 60. Die fünf lokalen Bänder: 22 oder weniger (sehr niedrig), 23–30 (niedrig), 31–42 (mittel), 43–50 (hoch), 51 oder mehr (sehr hoch). Das sind lokale Konventionen der Plattform, keine veröffentlichten Normen. Die drei Gruppen unten fassen sie zusammen.
 
+~~~ábra bands
+cím: Die fünf lokalen Bereiche der Offenheit
+leírás: Lokale Einteilung, kein veröffentlichter Grenzwert. Die Skala von 12 bis 60 Punkten gliedert sich in fünf Bereiche: bis 22 sehr niedrig, bis 30 niedrig, bis 42 mittel, bis 50 hoch, darüber sehr hoch.
+min: 12
+max: 60
+sáv: 22 | sehr niedrig | 12–22
+sáv: 30 | niedrig | 23–30
+sáv: 42 | mittel | 31–42
+sáv: 50 | hoch | 43–50
+sáv: 60 | sehr hoch | 51–60
+~~~
+
 **Niedrig (30 oder weniger).** Praktischeres, konkreteres Denken. Fakten, Verfahren und bewährte Wege sind wichtiger als Theorien und ungewöhnliche Erfahrungen.
 
 **Mittel (31–42).** Du bist offen für Neues, lebst aber nicht in ständiger Suche. Die Situation bestimmt, wann du das Neue wählst und wann das Gewohnte.

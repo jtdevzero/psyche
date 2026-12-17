@@ -29,6 +29,18 @@ The score is not a verdict. With a high average your habits may still not be cau
 
 [modell] The cycle of escape is worth watching in slow motion. First comes the trigger moment: an unpleasant call, a rejection, boredom, loneliness, tiredness, a postponed task. Then comes the inner signal, which most people don't even name, they just notice a sudden discomfort. The thought is often this short: "Not now." Then the bodily wave appears: anxiety in the chest, tension in the shoulders, a restless hand. The action takes place in three steps: you reach for the phone, the fridge or the next email. The consequence is twofold: the tension drops for a short while, but in the longer run the matter you avoided is still there, and guilt or shame come along with it.
 
+~~~ábra cycle
+cím: The cycle of distracting escape
+leírás: One possible course in slow motion: from the trigger through the inner signal, the thought and the bodily wave to the action, then the double consequence. Relief teaches, so the loop closes.
+ikon: kor
+lépés: Trigger | an unpleasant call, boredom, loneliness, tiredness
+lépés: Inner signal | sudden discomfort, left unnamed
+lépés: Thought | "Not now."
+lépés: Bodily wave | tight chest, tense shoulders
+lépés: Action | phone, fridge, the next e-mail
+lépés: Consequence | brief relief, then guilt
+~~~
+
 The vicious circle closes because relief teaches. The brain remembers: that worked. Next time you reach for the same thing faster, and the distraction slowly becomes an automatic stimulus that kicks in before you notice what is happening inside you.
 
 [kutatás] The 2019 meta-analysis by Prefit and colleagues, based on 96 studies and 239 effect sizes, examined the link between emotion regulation and eating problems. They found moderate and large associations between lack of emotional awareness, clarity and acceptance, as well as difficulties in these, and eating disorders. Avoidance of emotions, rumination and suppression showed a strong association especially with anorexia and bulimia. According to the authors, emotion regulation difficulties seem to be a broad feature of eating disorders, not one characteristic of a single diagnosis.

@@ -69,6 +69,15 @@ Jeder dieser Sätze enthält Wahres, und jeder überschreitet auch eine Grenze. 
 
 [modell] Der Wunsch nach Berührung kann bei Stress, bei Abschieden, nach langer Abwesenheit, Krankheit, Trauer oder einem Streit stärker werden. Der Kreislauf schließt sich oft so: Der eine sucht Nähe, der andere weicht in der Anspannung zurück, der Suchende antwortet mit noch stärkerem Suchen, der andere zieht sich noch weiter zurück. Das ist eher ein Rhythmus der Beziehung als ein persönlicher Fehler. In solchen Momenten kann eine Hand auf der Schulter oder eine halbe Minute Umarmung helfen.
 
+~~~ábra cycle
+cím: Der Kreislauf aus Nähesuche und Rückzug
+leírás: Der eine sucht Nähe, der andere tritt in der Anspannung zurück, der Suchende sucht stärker, der andere weicht noch weiter zurück. Das ist eher ein Beziehungsrhythmus als ein persönlicher Fehler.
+lépés: Sucht Nähe | der eine Partner
+lépés: Tritt zurück | der andere, in der Anspannung
+lépés: Sucht stärker | die Antwort des Suchenden
+lépés: Weicht weiter zurück | der Kreislauf geht weiter
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Hier ist es am häufigsten: Begrüßungen, Abschiede, gemeinsame Abende. Zärtliche Berührung kann völlig unabhängig von Sexualität sein; für viele ist gerade ihr Fehlen schmerzhaft.

@@ -29,6 +29,15 @@ What the number records is your taste regarding the apology you receive. It does
 
 [magyarázat] The sequence often looks like this: something is damaged (trust, an object, time, money, an opportunity). You feel anger, exhaustion or injustice, and you watch what the other does. If they do something, you may ease; if they only talk, the tension may remain. From the outside this can be a question ("and what are you going to do?") or silence. In such cases a mere verbal apology easily feels empty.
 
+~~~ábra flow
+cím: What a listener in the language of making amends watches for
+leírás: One possible course, not a rule. After something is damaged you watch what the other person does; if they do something you may ease, if they only talk the tension may remain.
+lépés: Something is damaged | trust, an object, time, money
+lépés: Anger, exhaustion | a sense of injustice
+lépés: You watch the other | what they do, not only what they say
+lépés: Outcome | an act: relief; only words: the tension stays
+~~~
+
 [kutatás] Komiya and colleagues found in their study that compensation promoted forgiveness for replaceable losses, but not for irreplaceable ones (for example a lived experience or an object with special attachment). According to the explanation, the effect depended on whether the victim felt the loss had been adequately made up. According to the title of Witvliet and colleagues' paper, they examined the physical (psychophysiological) effects of apology and restitution in forgiveness; we have not gone through the full text of the paper, so we do not report its results.
 
 [kutatás] Fehr and colleagues' meta-analysis pooled the data of 26,006 participants in 175 studies on the correlates of forgiveness. They found a medium-strength relationship between apology and forgiveness (r = 0.42): on average, people who received an apology were more likely to forgive. This does not mean that the apology causes the forgiveness, and it does not apply to making amends separately but to apology in general. Among the studies reviewed there were ones in which people responded to a described situation or a memory, so the number says little about your own situation.

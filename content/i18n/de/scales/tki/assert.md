@@ -9,6 +9,14 @@ title: Durchsetzungsindex (Konfliktmodi)
 
 [modell] Eine Achse des Thomas-Kilmann-Modells ist die Durchsetzung: wie sehr du in einer Meinungsverschiedenheit für deine eigene Sache einstehst. Auf der Oberfläche ist das keine eigene Fragengruppe, sondern eine abgeleitete Zahl: Vom Durchschnitt des konkurrierenden und des kooperierenden Modus ziehen wir den Durchschnitt des vermeidenden und des nachgebenden Modus ab. Das Ergebnis liegt zwischen −4 und +4; ein positiver Wert zeigt, dass du die entschiedeneren Modi öfter angekreuzt hast.
 
+~~~ábra flow
+cím: Wie der Durchsetzungsindex entsteht
+leírás: Auf der Oberfläche ist es eine abgeleitete Zahl: Vom Durchschnitt der Modi Wettbewerb und Zusammenarbeit wird der Durchschnitt der Modi Vermeidung und Anpassung abgezogen; der Kompromiss zählt nicht mit.
+lépés: Bestimmte Modi | Durchschnitt aus Wettbewerb und Zusammenarbeit
+lépés: Zurückhaltende Modi | Durchschnitt aus Vermeidung und Anpassung
+lépés: Differenz | zwischen −4 und +4
+~~~
+
 [magyarázat] Du bekommst ein Verhältnis, die Neigung deiner Antworten: Über Mut, Kompetenz oder richtiges Verhalten sagt die Zahl nichts.
 
 [kérdés] In welcher Situation bist du heute entschiedener als vor einem Jahr, und in welcher weniger?
@@ -78,6 +86,16 @@ Die Durchsetzung kippt bei hohem Einsatz, bei Zeitdruck, bei Machtgefälle und b
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Die Trennwerte −1 und +1 sind eine lokale Festlegung, hinter der kein veröffentlichter Schwellenwert steht.
+
+~~~ábra bands
+cím: Drei Lesarten des Index
+leírás: Eine lokale Festlegung, kein veröffentlichter Schwellenwert: Unter −1 ist der Durchsetzungsindex niedrig, zwischen −1 und +1 mittel, über +1 hoch.
+min: -4
+max: 4
+sáv: -1 | Niedrig | unter −1
+sáv: 1 | Mittel | −1 bis +1
+sáv: 4 | Hoch | über +1
+~~~
 
 **Niedrig (unter −1).** Du hast den vermeidenden und den nachgebenden Modus öfter angekreuzt. Das kann Vorsicht, auch kluges Auswählen sein; es lohnt sich zu schauen, ob es eine Situation gibt, in der deine Stimme fehlt.
 

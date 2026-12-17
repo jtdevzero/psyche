@@ -31,6 +31,16 @@ The Rebel pattern is characterized by an inner voice that experiences the senten
 
 One possible loop: someone asks or prescribes, the feeling of freedom decreases, this triggers resistance, because of the resistance the task is left undone, the pressure from your surroundings grows, which creates more resistance. The loop can break open if the wording shifts from expectation to possibility or choice.
 
+~~~ábra cycle
+cím: The cycle of resistance
+leírás: One possible cycle, not a rule: an expectation reduces the sense of freedom, resistance brings pressure, and pressure brings more resistance.
+lépés: Expectation | someone asks or prescribes
+lépés: Less freedom | the feeling of being tied down
+lépés: Resistance | "not on your life"
+lépés: Task left undone | what was asked does not happen
+lépés: Rising pressure | the surroundings become more insistent
+~~~
+
 [kutatás] A review of psychological reactance starts from Brehm's 1966 theory and examines reactions to situations that threaten freedom; it notes that many questions are still unclear (Steindl et al., 2015).
 
 [kutatás] In two student experiments (N = 88 and 51), a prohibiting rule triggered reactance, and in the free-eating phase, those given the prohibition ate more than those who had only been given a suggestion or no rule (Stok et al., 2015).

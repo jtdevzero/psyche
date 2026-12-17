@@ -27,6 +27,15 @@ The essence of the Fact Finder mode is that for you the notion of knowledge is a
 
 One possible cycle: the stakes are high or the uncertainty is great, so you look at one more source, this opens new questions that again need information, and meanwhile the decision shifts. At the other end of the cycle it also happens that a quick decision is natural for someone: they are not even bothered by missing details, and only afterwards notice what they left out.
 
+~~~ábra cycle
+cím: When looking things up does not reduce uncertainty
+leírás: One possible loop, not a rule. When the stakes are high you check one more source, this opens new questions, and the decision slips meanwhile.
+lépés: High stakes | or high uncertainty
+lépés: One more source | checking, comparing
+lépés: New questions | which again need information
+lépés: Slipping decision | time passes, the decision waits
+~~~
+
 [modell] The logic of the model: what decides is not which path is smarter, but whether your natural tempo meets the expectation of the environment. In a research group the Fact Finder mode is a treasure, in quick firefighting it is a burden.
 
 [kutatás] Studies of maximizing deal with the relationship between gathering information and satisfaction. Schwartz et al. (2002) found in seven samples that among people who always look for the best (maximizers), happiness, optimism, self-esteem and life satisfaction are lower, and depression, perfectionism and regret are higher. Iyengar et al. (2006) followed final-year students' job searches: those with higher maximizing tendencies secured jobs with 20% higher starting salaries but were less satisfied with them and experienced more negative affect; this was partly mediated by a greater reliance on external sources of information.

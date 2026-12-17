@@ -25,6 +25,15 @@ Eine ungarische Fassung des MLQ wurde an vier Stichproben (1290 Personen) als zu
 
 [modell] Das Sinnerleben lässt sich aus drei Fäden weben: deinen Zielen (wohin du unterwegs bist), der Verstehbarkeit (ob die Geschichte deines Lebens zusammenpasst) und der Bedeutsamkeit (ob zählt, was du tust). Sind alle drei vorhanden, fällt die Subskala Vorhandensein hoch aus. Fällt einer der Fäden aus, wenn du zum Beispiel weißt, was du willst, aber nicht siehst, worum es geht, kann auch der Wert aller fünf Aussagen sinken.
 
+~~~ábra wheel
+cím: Die drei Fäden des Sinnerlebens
+leírás: Ein theoretisches Modell, kein gemessener Wert: Das Sinnerleben ist aus drei Fäden gewebt, aus Ziel, Verstehbarkeit und Bedeutsamkeit.
+ikon: kompasz
+szelet: Ziel | wohin du unterwegs bist
+szelet: Verstehbarkeit | die Geschichte deines Lebens fügt sich
+szelet: Bedeutsamkeit | was du tust, zählt
+~~~
+
 [példa] Ágnes ist Lehrerin und mag ihre Arbeit, aber seit einem Monat versteht sie nicht, warum sie sie macht. Der Unterricht ist derselbe wie letztes Jahr. Als ein ehemaliger Schüler sich für eine ihrer alten Stunden bedankt, kehrt die Bedeutsamkeit plötzlich zurück, während die Ziele dieselben geblieben sind.
 
 [kutatás] Li und Kolleg:innen fanden bei chinesischen (N = 270) und italienischen (N = 279) Jugendlichen, dass das Vorhandensein von Sinn mit geringerer psychischer Belastung einherging, die Suche nach Sinn dagegen mit höherer, in beiden Stichproben ähnlich stark.

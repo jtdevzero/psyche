@@ -36,6 +36,18 @@ A pontszám nem ítélet. Magas átlag mellett is lehet, hogy a szokásaid még 
 
 [modell] A menekülés körét érdemes lassított felvételen nézni. Először jön a kiváltó pillanat: egy kellemetlen hívás, egy elutasítás, unalom, magány, fáradtság, egy eltolt feladat. Ezt követi a belső jelzés, amelyet a legtöbben nem is neveznek meg, csak hirtelen kényelmetlenséget érzékelnek. A gondolat gyakran ilyen rövid: „Most ne.” Majd megjelenik a testi hullám: szorongás a mellkasban, feszültség a vállban, nyugtalan kéz. A cselekvés sokféle lehet: nyúlsz a telefonért, a hűtőért vagy a következő e-mailért. A következmény kettős: rövid ideig csökken a feszültség, hosszabb távon viszont megmarad az az ügy, amit elkerültél, és mellé kerül a bűntudat vagy a szégyen.
 
+~~~ábra cycle
+cím: Az elterelő menekülés köre
+leírás: Egy lehetséges lefutás lassított felvételen: a kiváltótól a belső jelzésen, a gondolaton és a testi hullámon át a cselekvésig, majd a kettős következményig. A megkönnyebbülés tanít, ezért a kör zárul.
+ikon: kor
+lépés: Kiváltó | kellemetlen hívás, unalom, magány, fáradtság
+lépés: Belső jelzés | hirtelen kényelmetlenség, névtelenül
+lépés: Gondolat | „Most ne.”
+lépés: Testi hullám | mellkasi szorongás, feszült váll
+lépés: Cselekvés | telefon, hűtő, a következő e-mail
+lépés: Következmény | rövid megkönnyebbülés, majd bűntudat
+~~~
+
 Az ördögi kör ott zár be, hogy a megkönnyebbülés tanít. Az agy megjegyzi: ez bevált. Következő alkalommal gyorsabban nyúlsz ugyanahhoz, és az elterelés lassan automatikus ingerré válik, amely előbb lép be, mint hogy észrevennéd, mi történik benned.
 
 [kutatás] Prefit és munkatársai 2019-es metaanalízise 96 vizsgálat és 239 hatásméret alapján vizsgálta az érzelemszabályozás és az étkezési problémák kapcsolatát. Közepes és nagy összefüggéseket találtak az érzelmek tudatosságának, tisztaságának és elfogadásának hiánya, valamint a problémák és az étkezési zavarok között. Az érzelmek elkerülése, a rágódás és az elnyomás különösen az anorexia és a bulimia mellett mutatott erős összefüggést. A szerzők szerint az érzelemszabályozási nehézségek az étkezési zavarokban átfogó, nem egy-egy diagnózisra jellemző jegynek tűnnek.

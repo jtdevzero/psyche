@@ -25,6 +25,15 @@ The scale does not show where your energy comes from, nor what it costs you. The
 
 [modell] Zest can also be understood as a cycle. You set out toward something, the activity gives something back (joy, progress, other people's reactions), this gives you more energy, and the next step comes more easily. The cycle can naturally break: exhaustion, loss, monotonous work or a persistently rejecting environment slow it down.
 
+~~~ábra cycle
+cím: The cycle of zest
+leírás: One possible view, not a rule. You set out, the activity gives something back, you have more energy, and the next step is easier; exhaustion, loss or monotonous work can interrupt it.
+lépés: You set out | toward something
+lépés: Feedback | joy, progress, others' reactions
+lépés: More energy | the activity gives something back
+lépés: An easier next step | the cycle starts again
+~~~
+
 [kutatás] According to Fredrickson's (2004) broaden-and-build theory, positive emotions such as joy or interest broaden the momentary repertoire of thoughts and actions, and in this way build resources over time. The theory is not about the VIA strength of zest, but it describes the same movement: energy and joy are not only a consequence but also a tool.
 
 [kutatás] In a Spanish cross-sectional study (Soria-Reyes et al., 2023; 117 women living with breast cancer), zest and hope were the two strongest predictors of life satisfaction among the VIA-IS strengths. This is a narrow, special sample, and cross-sectional data: it does not show the direction of the relationship.

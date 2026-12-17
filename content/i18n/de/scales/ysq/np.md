@@ -95,6 +95,15 @@ Ausgelöst wird es vor allem durch Veränderung, Ungewissheit, Prüfungen, mediz
 
 Der aufrechterhaltende Kreislauf: Negative Erwartung bringt Sorge und Vermeidung, das verringert die Chance auf gute Erfahrungen, was wiederum bestätigt, dass „nichts Gutes kommt“.
 
+~~~ábra cycle
+cím: Der Kreislauf der negativen Erwartung
+leírás: Der aufrechterhaltende Kreislauf: Die negative Erwartung bringt Sorge und Vermeidung, das senkt die Chance auf gute Erfahrungen, was bestätigt, dass „nichts Gutes kommt“. Ein Modell, keine Regel.
+lépés: Negative Erwartung | „es geht ohnehin schief“
+lépés: Sorge und Vermeidung | du fängst nicht an, planst nicht
+lépés: Weniger gute Erfahrungen | die Chance sinkt
+lépés: „Nichts Gutes kommt“ | die Erwartung wird bestätigt
+~~~
+
 ## Lebensbereiche
 
 **Partnerschaft.** Düsterkeit kann die Freude abkühlen, und dein Partner kann das Gefühl haben, dass dir nichts gut genug ist. Die Sorge will die Beziehung schützen, aber die Leichtigkeit zahlt dafür.

@@ -24,6 +24,15 @@ Die Skala misst weder Begabung noch Effektivität noch, um welchen Preis du arbe
 
 [modell] Der Mechanismus: Du setzt dir etwas vor, und beim ersten Hindernis kommt nicht der Ausstieg, sondern die Frage „wie weiter“. Die Schwierigkeit ist so ein Signal, kein Urteil. Du korrigierst aufgrund der Rückmeldungen, machst weiter, und die Übung häuft sich an.
 
+~~~ábra cycle
+cím: Der Kreislauf der Anstrengung
+leírás: Der Mechanismus nach dem Kapitel: Die Schwierigkeit ist ein Signal, kein Urteil. Du korrigierst nach dem Feedback, machst weiter, und die Übung sammelt sich an.
+lépés: Ziel | du setzt dir etwas vor
+lépés: Hindernis | „wie geht es weiter?“ statt Aufgeben
+lépés: Korrektur | du machst nach dem Feedback weiter
+lépés: Wachsende Übung | der Kreislauf beginnt von vorn
+~~~
+
 Stützen des Kreislaufs sind Gewohnheit, klare Teilziele und der Glaube, dass Anstrengung zählt. Schwächen können ihn Erschöpfung, ein als sinnlos empfundenes Ziel und fehlende Unterstützung des Umfelds.
 
 [kutatás] Nach Duckworth u. a. (2007) erklärte Grit im Durchschnitt 4 % der Streuung der Erfolgsmaße, hing mit der Intelligenz nicht positiv zusammen, mit der Gewissenhaftigkeit dagegen stark.

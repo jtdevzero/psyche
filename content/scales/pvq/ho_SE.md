@@ -77,6 +77,14 @@ Ezekben van igazság; a torzulás ott kezdődik, ahol az értékességed teljese
 
 A fenntartó kör egyik formája: a siker rövid megnyugvást ad, majd a mérce emelkedik, így a megelégedettség elmarad. A másik: a megbecsülés hiánya miatt még többet teljesítesz, ettől kimerülsz, és a kapcsolataid háttérbe szorulnak.
 
+~~~ábra flow
+cím: Amikor a siker nem elég
+leírás: A fenntartó kör egyik formája a szövegből: a siker rövid megnyugvást ad, majd a mérce emelkedik, így a megelégedettség elmarad.
+lépés: Siker | rövid megnyugvást ad
+lépés: Emelkedő mérce | a következő cél feljebb kerül
+lépés: Elmaradó megelégedettség | a megnyugvás nem tart
+~~~
+
 A fenntartó körhöz tartozik, hogy a vágyott tárgyak puszta látványa is elég lehet a hangulat romlásához és a társas bevonódás csökkenéséhez, ahogy Bauer és mtsai (2012) első kísérlete mutatta. Ez a materialista beállítódás kiváltásáról szól, nem általában az értékről.
 
 ## Életterületek

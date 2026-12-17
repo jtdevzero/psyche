@@ -25,6 +25,22 @@ What stays out: your actual adaptation, your courage, the independence of your t
 
 [modell] On the two sides of the circle there are two opposing directions. One is conservation: security, tradition and conformity. The other is openness to change; self-direction and stimulation are placed here too. Conformity and tradition stand next to each other, but conformity adjusts to the immediate, personal environment, while tradition adjusts to a longer-term cultural heritage.
 
+~~~ábra wheel
+cím: Where conformity sits on the value circle
+leírás: Theoretical model, not a measured value: conformity is on the conservation side, next to tradition, opposite self-direction and stimulation.
+szelet: Self-direction | openness to change
+szelet: Stimulation | openness to change
+szelet: Hedonism
+szelet: Achievement
+szelet: Power
+szelet: Security | conservation
+szelet: Conformity | highlighted
+szelet: Tradition | neighbour, the longer time horizon
+szelet: Benevolence
+szelet: Universalism
+kiemelés: 7
+~~~
+
 [kutatás] A study of fifteen samples from ten countries (Schwartz et al., 2012; N = 6059) found that values form not ten separate boxes but a continuous circle, and nineteen values could be told apart. Conformity too can split into two parts: rules, and the integrity of personal relationships.
 
 [magyarázat] This is an explanation of why it matters on which item you marked high: "even when no one is watching" is about rules, "others would think it wrong" is about social comfort.

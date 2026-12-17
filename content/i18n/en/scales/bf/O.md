@@ -131,6 +131,18 @@ Openness switches on when something new, unusual or complex appears: a new place
 
 The domain is a total score between 12 and 60. The five local bands: 22 or less (very low), 23–30 (low), 31–42 (medium), 43–50 (high), 51 or more (very high). These are the platform's local conventions, not published norms. The three groups below combine them.
 
+~~~ábra bands
+cím: The five local bands of openness
+leírás: Local banding, not a published cut-off. The 12–60 point scale is divided into five bands: up to 22 very low, up to 30 low, up to 42 medium, up to 50 high, above that very high.
+min: 12
+max: 60
+sáv: 22 | very low | 12–22
+sáv: 30 | low | 23–30
+sáv: 42 | medium | 31–42
+sáv: 50 | high | 43–50
+sáv: 60 | very high | 51–60
+~~~
+
 **Low (30 or less).** More practical, concrete thinking. Facts, procedures and tried paths matter more than theories and unusual experiences.
 
 **Medium (31–42).** You are open to the new, but you do not live in constant search. The situation decides when you choose the new and when the familiar.

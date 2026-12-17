@@ -27,6 +27,14 @@ Verbundenheit entsteht nicht von selbst dadurch, dass du unter Menschen bist.
 
 [modell] Drei Bestandteile lassen sich unterscheiden. Der erste ist die Gegenseitigkeit: Nicht nur du sorgst dich, sondern man sorgt sich auch um dich. Der zweite ist die Verlässlichkeit: Du kannst damit rechnen, dass der andere nicht verschwindet, wenn es schwer ist. Der dritte ist das Sichzeigen: Du kannst so anwesend sein, wie du bist, und musst keine Rolle spielen.
 
+~~~ábra wheel
+cím: Die drei Bestandteile der Verbundenheit
+leírás: Theoretisches Modell, kein Messwert: Auch wenn einer fehlt, kann die Befriedigung der Verbundenheit hoch sein.
+szelet: Gegenseitigkeit | nicht nur du sorgst dich, man sorgt sich auch um dich
+szelet: Verlässlichkeit | du kannst darauf zählen, dass der andere in schweren Zeiten nicht verschwindet
+szelet: Sich zeigen | du kannst so da sein, wie du bist
+~~~
+
 [magyarázat] Wenn davon etwas fehlt, kann die Skala trotzdem hoch sein, zum Beispiel wenn in einer Beziehung die Wärme sehr stark ist, in den anderen Bereichen aber wenig. Deshalb lies die niedrigeren Items mit.
 
 [kutatás] Nach der Metaanalyse von Slemp und Kolleginnen und Kollegen aus dem Jahr 2024, die auf 881 Stichproben und 443.556 Personen beruht, hängen zwischenmenschliche Unterstützung und die Erfüllung der Grundbedürfnisse stark positiv zusammen, und auch das Wohlbefinden ist stark mit der Unterstützung verbunden. Sie fanden außerdem, dass kompetenz- und verbundenheitsunterstützendes Verhalten über die Autonomieunterstützung hinaus einen Teil der Erfüllung erklärte und dass auch die seitliche Unterstützung (von Gleichgestellten) zusätzlich zur vertikal erhaltenen etwas beitrug.

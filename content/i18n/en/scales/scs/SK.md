@@ -31,6 +31,16 @@ What the result does not show: it does not measure how kind you are to others, n
 
 [modell] The bodily side may be sensed quickly. At the harsh voice the shoulders may rise, the chest may tighten, the stomach may twist. At a gentle voice the breathing often slows, and a gap may open in which you can weigh things. This is individual experience and a model, not measured data. What you do is decided in this gap: you call the client and apologize, or you pull down the shutter and do not look at your mailbox for three days.
 
+~~~ábra flow
+cím: The gap after a mistake
+leírás: One possible course, a theoretical model, not measured data; the tone of the inner voice decides whether there is room to weigh things up.
+lépés: Something goes wrong | or hurts
+lépés: The tone of the voice | patient or harsh
+lépés: The body | slower breathing, or raised shoulders
+lépés: The gap | here you can weigh things up
+lépés: Decision | an apology, or pulling down the shutter
+~~~
+
 [kutatás] The consequences differ too. Five studies by Leary and colleagues (2007) showed that self-compassionate people fell apart less after unpleasant events; in an experiment that induced a self-compassionate outlook, participants acknowledged their own part in what happened without being flooded by negative emotion. In another study, people with low self-compassion underestimated their own performance, seen on video, compared with outside observers.
 
 [kutatás] Breines and Chen (2012) examined in four experiments what happens when someone is given a self-compassionate perspective after a mistake. In the self-compassion group, participants showed a greater willingness to improve their weakness, studied longer after the first failure before a difficult test, and had a stronger intention to make amends after a moral transgression. The control was a condition that strengthened self-esteem, and there were also ones with no intervention or only a positive distraction.
