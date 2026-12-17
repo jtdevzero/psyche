@@ -179,10 +179,16 @@
    }
   },
   "positive": {
-   "label": "Interventions fostering strengths and virtues",
-   "type": "21 áttekintés összegzése",
+   "label": "Cebolla és mtsai · Interventions fostering strengths and virtues",
+   "type": "Szisztematikus áttekintés RCT-kről (162 RCT, 33 032 fő)",
    "ref": "40825671",
-   "year": 2025
+   "year": 2025,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "162 RCT, 33 032 fő; a legjobb bizonyíték a kedvesség, humor, remény, perspektíva és hála fejlesztésére"
+   }
   },
   "plan": {
    "label": "Psychology of Planning",
@@ -814,7 +820,7 @@
    }
   },
   "poropat2009": {
-   "label": "Poropat és mtsai · A meta-analysis of the five-factor model of personality and academic performance",
+   "label": "Poropat · A meta-analysis of the five-factor model of personality and academic performance",
    "type": "Metaanalízis",
    "ref": "19254083",
    "year": 2009,
@@ -1561,6 +1567,12 @@
     "pmid": "26158958",
     "doi": "10.1111/j.1745-6924.2008.00088.x",
     "journal": "Perspect Psychol Sci"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "a rumináció inkább a depresszió kezdetét jósolja, mint az időtartamot"
    }
   },
   "wahl2019": {
@@ -2907,6 +2919,12 @@
     "pmid": "18298268",
     "doi": "10.1037/0033-2909.134.2.163",
     "journal": "Psychol Bull"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "konstruktív és nem konstruktív ismétlődő gondolkodás; elvont és konkrét szint"
    }
   },
   "gu2015": {
@@ -3084,37 +3102,73 @@
    "label": "Duckworth és mtsai · Grit: perseverance and passion for long-term goals",
    "type": "Empirikus vizsgálat (6 minta)",
    "ref": "17547490",
-   "year": 2007
+   "year": 2007,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "átlagosan 4% a sikermutatók szórásából; IQ-val nem, lelkiismeretességgel erősen függ össze"
+   }
   },
   "duckworth2009": {
    "label": "Duckworth és Quinn · Development and validation of the short grit scale (grit-s)",
    "type": "Mérőeszköz-vizsgálat",
    "ref": "19205937",
-   "year": 2009
+   "year": 2009,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "a Grit-S megőrzi a kétfaktoros szerkezetet, kevesebb tétellel"
+   }
   },
   "crede2017": {
    "label": "Credé és mtsai · Much ado about grit: A meta-analytic synthesis of the grit literature",
    "type": "Metaanalízis (88 minta)",
    "ref": "27845531",
-   "year": 2017
+   "year": 2017,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "88 minta; az erőfeszítés kitartása a lelkiismeretesség kontrollja után is magyaráz tanulmányi teljesítményt; a grit és a lelkiismeretesség nagyon erősen korrelál"
+   }
   },
   "jachimowicz2018": {
    "label": "Jachimowicz és mtsai · Why grit requires perseverance and passion to positively predict performance",
    "type": "Metaanalízis és két empirikus vizsgálat",
    "ref": "30224491",
-   "year": 2018
+   "year": 2018,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "a grit-skála szerzők szerint csak a kitartást fogja meg; a szenvedély elérésével együtt jelez jobban"
+   }
   },
   "rimfeld2016": {
    "label": "Rimfeld és mtsai · True grit and genetics: Predicting academic achievement from personality",
    "type": "Ikervizsgálat (4642 fő)",
    "ref": "26867111",
-   "year": 2016
+   "year": 2016,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "4642 16 éves; örökölhetőség 37%, fenotípusos r = 0,53, genetikai korreláció 0,86"
+   }
   },
   "zhong2018": {
    "label": "Zhong és mtsai · Assessing construct validity of the Grit-S in Chinese employees",
    "type": "Mérőeszköz-vizsgálat (2363 fő)",
    "ref": "30576360",
-   "year": 2018
+   "year": 2018,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "2363 kínai alkalmazott; alfa 0,75 az erőfeszítésre"
+   }
   },
   "borritz2006": {
    "label": "Borritz és mtsai · Burnout among employees in human service work: design and baseline findings of the PUMA study",
@@ -3294,25 +3348,49 @@
    "label": "Kessler és mtsai · The World Health Organization Adult ADHD Self-Report Scale (ASRS): a short screening scale for use in the general population",
    "type": "Mérőeszköz-vizsgálat (154 fő)",
    "ref": "15841682",
-   "year": 2005
+   "year": 2005,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "154 fős minta; a hatos szűrő jobb egyezése az absztrakt szerint"
+   }
   },
   "kessler2007": {
    "label": "Kessler és mtsai · Validity of the World Health Organization Adult ADHD Self-Report Scale (ASRS) Screener in a representative sample of health plan members",
    "type": "Mérőeszköz-vizsgálat (668 fő)",
    "ref": "17623385",
-   "year": 2007
+   "year": 2007,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "a hatos szűrő (A rész) ellenőrzése, 668 fő"
+   }
   },
   "kooij2019": {
    "label": "Kooij és mtsai · Updated European Consensus Statement on diagnosis and treatment of adult ADHD",
    "type": "Konszenzusos áttekintés",
    "ref": "30453134",
-   "year": 2019
+   "year": 2019,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "gyermekkori gyakoriság, felnőttkori fennmaradás"
+   }
   },
   "faraone2021": {
    "label": "Faraone és mtsai · The World Federation of ADHD International Consensus Statement: 208 Evidence-based conclusions about the disorder",
    "type": "Konszenzusos áttekintés",
    "ref": "33549739",
-   "year": 2021
+   "year": 2021,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "208 állítás, cél a tévhitek és a megbélyegzés csökkentése"
+   }
   },
   "lundin2019": {
    "label": "Lundin és mtsai · Testing the Discriminant and Convergent Validity of the World Health Organization Six-Item Adult ADHD Self-Report Scale Screener Using the Stockholm Public Health Cohort",
@@ -3492,25 +3570,49 @@
    "label": "Lyssenko és mtsai · Dissociation in Psychiatric Disorders: A Meta-Analysis of Studies Using the Dissociative Experiences Scale",
    "type": "Metaanalízis (216 vizsgálat, 15 219 fő)",
    "ref": "28946763",
-   "year": 2018
+   "year": 2018,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "216 vizsgálat, 15 219 fő; bipoláris zavarokban a legalacsonyabb (14,8)"
+   }
   },
   "giesbrecht2007": {
    "label": "Giesbrecht és mtsai · The dissociative experiences taxon is related to fantasy proneness",
    "type": "Empirikus vizsgálat (több csoport)",
    "ref": "17984778",
-   "year": 2007
+   "year": 2007,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "930 egyetemista és öt kisebb csoport; a taxon-pontszám kisebb mértékben függ össze az abszorpcióval, nem kizárólag a gyermekkori szexuális bántalmazással"
+   }
   },
   "kate2020": {
    "label": "Kate és mtsai · The prevalence of Dissociative Disorders and dissociative experiences in college populations: a meta-analysis of 98 studies",
    "type": "Metaanalízis (98 vizsgálat, 31 905 egyetemista)",
    "ref": "31461395",
-   "year": 2020
+   "year": 2020,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "országok közti eltérés, 31 905 egyetemista"
+   }
   },
   "sofferdudek2017": {
    "label": "Soffer-Dudek · Daily Elevations in Dissociative Absorption and Depersonalization in a Nonclinical Sample Are Related to Daily Stress and Psychopathological Symptoms",
-   "type": "Naplóvizsgálat (184 egyetemista, 14 nap)",
+   "type": "Naplóvizsgálat (184 egyetemista, ebből 78 14 napos naplóval)",
    "ref": "29087250",
-   "year": 2017
+   "year": 2017,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "184 egyetemista, ebből 78 14 napos naplóval; az abszorpció időben megelőzte a kényszeres tünetek emelkedését"
+   }
   },
   "thomasanterion2017": {
    "label": "Thomas-Antérion · Dissociative amnesia: Disproportionate retrograde amnesia, stressful experiences and neurological circumstances",
@@ -3522,7 +3624,25 @@
    "label": "Perona-Garcelán és mtsai · Relationship between childhood trauma, mindfulness, and dissociation in subjects with and without hallucination proneness",
    "type": "Keresztmetszeti vizsgálat (318 fő)",
    "ref": "24377971",
-   "year": 2014
+   "year": 2014,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "318 egészséges személy, hallucinációra való hajlam szerint két csoport"
+   }
+  },
+  "somer2016": {
+   "label": "Somer és mtsai · Development and validation of the Maladaptive Daydreaming Scale (MDS)",
+   "type": "Mérőeszköz-vizsgálat (447 fő, 45 ország)",
+   "ref": "26707384",
+   "year": 2016,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "14 tételes skála, 447 fő, 45 ország"
+   }
   },
   "rotenstein2018": {
    "label": "Rotenstein és mtsai · Prevalence of Burnout Among Physicians: A Systematic Review",
@@ -3774,13 +3894,25 @@
    "label": "Burnette és mtsai · A systematic review and meta-analysis of growth mindset interventions: For whom, how, and why might such interventions work?",
    "type": "Szisztematikus áttekintés és metaanalízis (53 minta)",
    "ref": "36227318",
-   "year": 2023
+   "year": 2023,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "53 minta; d = 0,14 (tanulmányi) és 0,32 (mentális egészség) célzott alcsoportban, jó megvalósítással"
+   }
   },
   "flynn2025": {
    "label": "Flynn és Yoon · Post-event processing in social anxiety: A scoping review",
    "type": "Feltáró áttekintés (scoping review)",
    "ref": "39622110",
-   "year": 2025
+   "year": 2025,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "az esemény utáni feldolgozás gyakoribb teljesítményhelyzetek után"
+   }
   },
   "mak2019": {
    "label": "Mak és mtsai · Impostor Phenomenon Measurement Scales: A Systematic Review",
@@ -3804,25 +3936,49 @@
    "label": "Huang · Cross-cultural similarity in the love attitudes scale: short form",
    "type": "Skálafejlesztés (460 hallgató, Tajvan)",
    "ref": "10335075",
-   "year": 1999
+   "year": 1999,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "460 tajvani hallgató, 18 tételes rövid forma"
+   }
   },
   "hammock2011": {
    "label": "Hammock és Richardson · Love attitudes and relationship experience",
    "type": "Kérdőíves vizsgálat",
    "ref": "22017076",
-   "year": 2011
+   "year": 2011,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "a Ludus minden kapcsolati szakaszhoz kötődött"
+   }
   },
   "erwin1999": {
    "label": "Erwin · Love attitudes and romantic involvement: a replication and extension",
    "type": "Kérdőíves replikáció",
    "ref": "10214659",
-   "year": 1999
+   "year": 1999,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "brit hallgatók; a szerelmesek alacsonyabb Ludus-pontszámot adtak"
+   }
   },
   "erwin2011": {
    "label": "Erwin és Pressler · Love styles, shyness, and patterns of emotional self-disclosure",
    "type": "Kérdőíves vizsgálat (143 hallgató)",
    "ref": "21879619",
-   "year": 2011
+   "year": 2011,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "143 hallgató, r = 0,18–0,30"
+   }
   },
   "neto2002": {
    "label": "Neto · Colors associated with styles of love",
@@ -3840,13 +3996,25 @@
    "label": "Lacey és mtsai · Sexual-moral attitudes, love styles, and mate selection",
    "type": "Kérdőíves vizsgálat (klaszterelemzés)",
    "ref": "15326537",
-   "year": 2004
+   "year": 2004,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "négy klaszter, elsősorban Ludus és Pragma különbség"
+   }
   },
   "benfante2024": {
    "label": "Benfante és mtsai · Love actually: Is relationship status associated with dark triad personality traits and attitudes towards love?",
    "type": "Keresztmetszeti vizsgálat (1101 fő)",
    "ref": "39748964",
-   "year": 2024
+   "year": 2024,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "1101 fő; férfiak ludikusabbak és agapikusabbak; a házas/együtt élők alacsonyabb Sötét Triád és Ludus"
+   }
   },
   "clemente2020": {
    "label": "Clemente és mtsai · Types of love as a function of satisfaction and age",
@@ -3876,13 +4044,25 @@
    "label": "Williams és Schill · Adult attachment, love styles, and self-defeating personality characteristics",
    "type": "Kérdőíves vizsgálat (79 férfi, 79 nő)",
    "ref": "7984743",
-   "year": 1994
+   "year": 1994,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "79 férfi, 79 nő; a játékos szeretetmód az önsorsrontó nőknél jelent meg"
+   }
   },
   "parra1998": {
    "label": "Parra és mtsai · Love styles among Guatemalans in a local village",
    "type": "Kérdőíves vizsgálat (81 fő)",
    "ref": "10079716",
-   "year": 1998
+   "year": 1998,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "81 fő; a férfiak magasabb Ludus-pontszámot értek el"
+   }
   },
   "leon1994": {
    "label": "Leon és mtsai · Love-styles among university students in Mexico",
@@ -4164,7 +4344,13 @@
    "label": "Diessner és mtsai · Engagement with beauty: appreciating natural, artistic, and moral beauty",
    "type": "Mérőeszköz-fejlesztés (3 vizsgálat)",
    "ref": "18589939",
-   "year": 2008
+   "year": 2008,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "természeti, művészi és erkölcsi szépség skála"
+   }
   },
   "bai2017": {
    "label": "Bai és mtsai · Awe, the diminished self, and collective engagement: Universals and cultural variations in the small self",
@@ -5802,7 +5988,13 @@
    "label": "Sütterlin és mtsai · Rumination and age: some things get better",
    "type": "Nyílt hozzáférésű közlemény (az RRS 10 tétele)",
    "ref": "22500227",
-   "year": 2012
+   "year": 2012,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "300 fő, 15–87 év, kétfaktoros szerkezet"
+   }
   },
   "whitmer2012": {
    "label": "Whitmer és Gotlib · Depressive rumination and the C957T polymorphism of the DRD2 gene",
@@ -5812,15 +6004,27 @@
   },
   "lee2014": {
    "label": "Lee és Kim · Cross-cultural adaptation, reliability, and validity of the revised korean version of ruminative response scale",
-   "type": "Pszichometriai vizsgálat (koreai RRS)",
+   "type": "Pszichometriai vizsgálat (koreai RRS-R, 79 depressziós beteg)",
    "ref": "24605125",
-   "year": 2014
+   "year": 2014,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "79 depressziós beteg, koreai RRS-R, két faktor"
+   }
   },
   "espinosa2022": {
    "label": "Espinosa és mtsai · Repetitive Negative Thinking Processes Account for Gender Differences in Depression and Anxiety During Adolescence",
    "type": "Nyílt hozzáférésű közlemény (a töprengés tételeinek számozása)",
    "ref": "35251444",
-   "year": 2022
+   "year": 2022,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "159 serdülő; a lányok több töprengést jeleztek"
+   }
   },
   "carleton2007ius": {
    "label": "Carleton és mtsai · Fearing the unknown: a short version of the Intolerance of Uncertainty Scale",

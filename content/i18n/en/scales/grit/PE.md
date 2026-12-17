@@ -2,7 +2,6 @@
 id: grit.PE
 title: Perseverance of effort
 ---
-
 ## In brief {r}
 
 [példa] In the seventh week of the half-marathon training it rains, your knee hurts, and two people in the group have already dropped out. You put on your running shoes, not because you feel like it, but because you said you would see it through. After crossing the finish line you don't celebrate, you just check what could have been improved.
@@ -45,18 +44,20 @@ The origin can be understood through several pathways, and the questionnaire can
 
 ## Unmet needs and inner conflict
 
-Behind perseverance there is the need for competence, recognition, and control; with a high score, permission to rest is often what is missing. With a low one, what is missing is safety: that failure does not mean the end of the world.
+[modell] Behind perseverance there is the need for competence, recognition, and control; with a high score, permission to rest is often what is missing. With a low one, what is missing is safety: that failure does not mean the end of the world.
 
 With a high score, the inner conflict stretches between "one more round" and "enough now"; with a low one, between "I would like to" and "I'm afraid it won't work out."
 
 ## Typical automatic thoughts
 
 **With a high score:**
+
 - "I can't stop what I've started."
 - "I'll rest when it's done."
 - "If I give up, that's weakness."
 
 **With a low score:**
+
 - "It won't work out anyway."
 - "This is too hard, why force it."
 - "Others can handle it better."
@@ -85,7 +86,9 @@ The test of perseverance is fatigue, slow progress, criticism, and setbacks. At 
 
 ## Distinctions
 
-**Conscientiousness.** The two largely overlap (r = 0.53 according to Rimfeld et al.). Conscientiousness is broader: it also means order, planning, and caution.
+**Conscientiousness.** The two largely overlap: in 16-year-old British twins Rimfeld et al. (2016) found r = 0.53 and a genetic correlation of 0.86, and grit added little to predicting academic results beyond conscientiousness. In the pooled analysis of 88 samples by Credé et al. (2017), the correlation between grit and conscientiousness was also very strong, and the authors questioned grit as a separate trait; perseverance of effort, however, explained academic performance even after controlling for conscientiousness. So do not regard this scale as a "special strength" but as a very practical face of conscientiousness. Conscientiousness is broader: it also includes order, planning and caution.
+
+**Effort and consistency of interest.** The two halves of the Grit-S measure separately (see grit.CI). High effort and low consistency of interest can mean that you work hard but often switch goals; the reverse, that you stick with an interest for a long time but the work is slow to start. According to Jachimowicz et al. (2018), the grit scale captures only perseverance, and it predicted performance better when attained passion was also measured. The two subscales together show more than either alone.
 
 **Perfectionism.** Perfectionism is also about fear of mistakes; perseverance is not necessarily.
 
@@ -95,7 +98,7 @@ The test of perseverance is fatigue, slow progress, criticism, and setbacks. At 
 
 ## Low, medium, and high score {d}
 
-These three bands serve only the convenience of the interface: they divide the average into bands, but there is no reported sampling behind them.
+The interface gives these three bands for the overall mean; apply them to the perseverance subscale only as orientation. No sampling is behind them.
 
 **Low (below 3).** Difficulties throw you off more easily, and finishing can be hard. It can indicate exhaustion, uncertainty, or a goal that feels pointless.
 
@@ -201,4 +204,8 @@ Each week, note one result that came out of your perseverance.
 
 [kutatás] The text builds on the work of Duckworth et al. (2007) and Duckworth and Quinn (2009). According to the meta-analysis by Credé et al. (2017), perseverance of effort predicts performance more strongly than consistency of interests, and it explains academic performance even after controlling for conscientiousness. Poropat (2009) examined the relationship between conscientiousness and academic performance. According to Jachimowicz et al. (2018), the Grit-S measures perseverance, not passion. Zhong et al. (2018) found a two-factor structure in Chinese employees (alpha = 0.75 for effort).
 
-What this page cannot do: four items are too few for precise measurement, the Hungarian text is unverified, the bands are made up, and no psychologist has seen the chapter yet. It does not make a diagnosis. If working hard already leads you to exhaustion, or your mood and calm are lacking for a long time, a family doctor or a psychologist is the next step. On a bad night, the 116-123 (Hungary) Emotional First Aid Telephone Service will also pick up; in danger to life, dial 112. If you are outside Hungary, call your local emergency number (112 in the EU).
+What this page cannot do: four items are too few for precise measurement, the Hungarian text is unchecked, the bands are local conventions, and no psychologist has seen the chapter yet. It makes no diagnosis.
+
+## When is it worth seeking help?
+
+If hard work already drives you to exhaustion, if your mood and calm stay away for long, or if behind a low perseverance you feel low mood or loss of interest, talk to a family doctor or a psychologist. Exhaustion and low mood are not a question of willpower. On a bad night the Emotional First Aid Phone Service at 116-123 will pick up; in danger to life, call 112.

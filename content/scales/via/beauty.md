@@ -24,17 +24,17 @@ updated: 2026-12-15
 
 A három állítás három külön forrásra kérdez rá: a természet szépségére, a művészet által kiváltott mély érzésekre és a kiváló emberi teljesítmény általi megrendülésre. A válaszod a „nem” és a „nagyon” közötti ötfokú skálán áll, az eredmény az összeg.
 
-Mivel mindhárom tétel pozitív, a három közötti különbség ugyanolyan fontos lehet, mint az összeg. Valaki a természetben él át nagyon sokat, de a művészet hidegen hagyja; másnak fordítva van. Diessner és munkatársai (2008) a szépséggel való találkozás három fajtáját, a természeti, a művészi és az erkölcsi szépséget külön mérő skálát építettek, és ez a skála a VIA hasonló alskálájával is összefüggött. Ez a rövid helyi lista az erkölcsi szépséget (például egy önzetlen tett látványát) nem kérdezi külön.
+Mivel mindhárom tétel pozitív, a három közötti különbség ugyanolyan fontos lehet, mint az összeg: valaki a természetben él át sokat, de a művészet hidegen hagyja. Diessner és munkatársai (2008) a természeti, művészi és erkölcsi szépséget külön mérő skálát építettek, amely a VIA hasonló alskálájával is összefüggött. Ez a rövid helyi lista az erkölcsi szépséget (például egy önzetlen tett látványát) nem kérdezi külön; a harmadik tétel a „kiváló teljesítményt” kérdezi, ami ennek közeli rokona.
 
-Ez a kérdőív nem a hivatalos VIA-eszköz, és a magyar változat validálásáról nem tudok. Az összeg nem mondja meg, mire jársz ki a szépségért, mennyi időd van rá, milyen a hangulatod, vagy hogy a kultúrád milyen formákat tart szépnek. A lehangoltság, a közöny és az érzelmi tompaság okait sem vizsgálja.
+Ez a kérdőív nem a hivatalos VIA-eszköz, és a magyar változat validálását nem találtuk meg. Az összeg nem mondja meg, mennyi időd van a szépségre, milyen a hangulatod, vagy hogy a kultúrád milyen formákat tart szépnek; a lehangoltság és az érzelmi tompaság okait sem vizsgálja.
 
 ## Hogyan működik {d}
 
-[modell] A szépség iránti érzékenység három mozzanatra bontható: észreveszed, megállsz, és engeded, hogy hasson. Az első figyelmet kíván, a második időt, a harmadik némi bátorságot, mert a megérintődés kiszolgáltatottá tesz. Aki sietős vagy hajszolt, az akár gyönyörű környezetben is átrohan mellette.
+[modell] A szépség iránti érzékenység három mozzanatra bontható: észreveszed, megállsz, és engeded, hogy hasson. Az első figyelmet kíván, a második időt, a harmadik némi bátorságot, mert a megérintődés kiszolgáltatottá tesz. Aki sietős, az gyönyörű környezetben is átrohan mellette.
 
 A hatás nem feltétlenül nyugalom. Gyakran meghatódottság, csodálat, néha fájdalmas vágyakozás vagy egyfajta kicsinység-érzés.
 
-[kutatás] Piff és munkatársai (2015) öt vizsgálatban (összesen 2078 fő) a csodálat átélése, például egy magas fák közötti állás, kisebb énérzést váltott ki, és növelte az adakozást, a segítőkészséget, és csökkentette a jogosultság-érzést. Bai és munkatársai (2017) hat vizsgálatban (2137 fő) szintén azt találták, hogy a csodálat csökkenti az „én fontos” érzést, és ez a közösségi bekapcsolódás növekedéséhez vezetett, a hatás több kultúrában jelentkezett, de eltérő mértékben.
+[kutatás] Piff és munkatársai (2015) öt vizsgálatban (összesen 2078 fő) a csodálat átélése, például egy magas fák közötti állás, kisebb énérzést váltott ki, és növelte az adakozást, a segítőkészséget, és csökkentette a jogosultság-érzést. Bai és munkatársai (2017) hat vizsgálatban (2137 fő) szintén azt találták, hogy a csodálat csökkenti az „én fontos” érzést, és ez a közösségi bekapcsolódás növekedéséhez vezetett, több kultúrában, eltérő mértékben.
 
 [magyarázat] Ezek a vizsgálatok a csodálatot kutatták, nem a „szépség értékelése” erősséget. A kettő rokon, de nem azonos: a szépség iránti érzékenység a csodálat egyik lehetséges kapuja.
 
@@ -46,13 +46,13 @@ A pontszám az eredetet nem mutatja, és több útvonal kapcsolódhat össze.
 
 [kutatás] Bratman és munkatársai (2015) egészséges résztvevőkkel kimutatták, hogy egy kilencvenperces természetben tett séta csökkentette az önbeszámolós rágódást és az ezzel kapcsolatba hozott agyterület, a szubgenuális prefrontális kéreg aktivitását, míg egy városi séta nem.
 
-[magyarázat] A vizsgálat nem a szépségre, hanem a természetben töltött időre vonatkozott, és nem mond semmit arról, hogy egy adott embernél mennyi idő kell, vagy mit érez az illető. Mindenesetre azt jelzi, hogy a környezet is formálja, mennyire érzed a szépség hatását.
+[magyarázat] A vizsgálat a természetben töltött időre vonatkozott, nem a szépségre, és egy adott emberről nem mond semmit. Azt jelzi, hogy a környezet is formálhatja, mennyire hat rád a szépség.
 
 [magyarázat] Ellenkező irányú útvonal is lehet: tartós túlterheltség, gyász vagy lehangoltság idején a szépség kevésbé ér el hozzád, és ez nem jellemhiba.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A szépség iránti vágy mögött gyakran a jelentés, a kapcsolódás és a megnyugvás szükséglete áll. Ha ezeket a hétköznapok nem adják meg, a természet, a zene vagy egy kiváló teljesítmény látványa időszakos pótlás lehet, más esetben igazi forrás.
+[modell] A szépség iránti vágy mögött lehet a jelentés, a kapcsolódás és a megnyugvás szükséglete. Ha ezeket a hétköznapok nem adják meg, a természet, a zene vagy egy kiváló teljesítmény látványa időszakos pótlás lehet, más esetben igazi forrás.
 
 A belső feszültség gyakran a „nincs időm megállni” és a „hiányzik, hogy megérintsen valami” között húzódik. Máskor a „ez csak felesleges érzelgősség” hang kerül szembe a vággyal.
 
@@ -79,6 +79,8 @@ Fenntartó kör: a sietség miatt nem veszed észre a szépet, ezért kevesebb �
 
 **Barátság.** Egy közösen megélt természetélmény vagy koncert hosszabb emléket hagy, mint a sok kisebb program.
 
+**Hozzáférés.** Nem mindenkinek elérhető a természet vagy a koncert: lakhelytől, pénztől, időtől, egészségtől és munkabeosztástól is függ. Ha nem jutsz ilyen élményekhez, az alacsonyabb szám nem érzékenységhiány; a szépség kisebb formákban is megjelenhet (egy ablak, egy rádióban hallott dal, egy jól megírt mondat, egy kolléga ügyes munkája).
+
 **Család.** A gyerekek megtanulják figyelni a szépet, ha te is megmutatod; ugyanakkor a „nézd, milyen szép” időnként teher is lehet nekik.
 
 **Munka.** A kiválóság iránti érzék a minőségtudatot erősíti. Túlzásba víve viszont tökéletességi kényszerhez vezethet.
@@ -97,17 +99,19 @@ Fenntartó kör: a sietség miatt nem veszed észre a szépet, ezért kevesebb �
 
 **Szépség és kíváncsiság (via.curiosity).** A kíváncsiság kérdez és felfedez; a szépség iránti érzék megáll és befogad.
 
-**Érzékenység és lehangoltság.** Ha semmi nem szép, semmi nem érint, és ez hetek óta tart, az más kérdés, mint egy alacsony pontszám. Ez beszélgetést érdemel szakemberrel.
+**Érzékenység és lehangoltság.** Ha semmi nem szép, semmi nem érint, és ez hetek óta tart, az más kérdés, mint egy alacsony pontszám. Az érzelmi tompaság vagy az örömképtelenség (amikor korábban kedvelt dolgok sem hatnak) lehangoltság, kiégés vagy gyász kísérője is lehet, és nem jellemhiba. Ha ez két hétnél tovább tart, vagy az alvásod, étvágyad, munkád is romlik, beszélj háziorvossal vagy pszichológussal; ha eszedbe jut, hogy nem érdemes élni, hívd a 116-123-at, közvetlen veszélyben a 112-t.
+
+**Természeti, művészi és erkölcsi szépség.** A harmadik tétel a kiváló emberi teljesítményről kérdez, és ez közel áll az erkölcsi szépséghez: ahhoz a megrendüléshez, amelyet egy másik ember jósága, bátorsága vagy tudása vált ki. [modell] Ez a felemelő érzés a természeti vagy művészi szépség élményétől különbözhet: nem a látványra, hanem egy emberi tettre irányul, és gyakran a „én is lehetnék jobb” vágyat ébreszti. Diessner és mtsai (2008) skálája, amely Haidt munkájára is épít, a három szépségfajtát külön méri; ha a kérdőívben a harmadik tételnél magasat jelöltél, a többinél alacsonyat, az nem kevesebb érzékenységet, hanem más forrást jelent.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az alábbi három tartomány a felület saját beosztása a 3–15 közötti összegre, mások eredményeivel nem összehasonlítható.
+Az alábbi három tartomány e fejezet tájékozódó beosztása a 3–15 közötti összegre (az alkalmazás ennél a mérőnél nem sávoz, csak rangsorol), mások eredményeivel nem összehasonlítható.
 
 **Alacsony (3–7).** Ritkán érzed, hogy a természet, a művészet vagy a kiválóság megérint. Lehet, hogy más ér el hozzád (például a beszélgetés vagy a mozgás), vagy hogy most kevés tér jut rá.
 
 **Közepes (8–11).** Bizonyos területeken érzékeny vagy, másokon kevésbé; sokaknál a három forrás közül egy kiemelkedik.
 
-**Magas (12–15).** Könnyen megérint a természet, a művészet és a kiválóság. Érdemes figyelni, hogy a szépség ne helyettesítse a nehezebb, kevésbé szép dolgok megoldását.
+**Magas (12–15).** Könnyen megérint a természet, a művészet és a kiválóság. Ez erősség; ha észreveszed, hogy a szépbe menekülsz a nehezebb dolgok elől, az érdemes egy kérdésre, de nem szabály.
 
 ## Esetek
 
@@ -139,7 +143,7 @@ Zoltán pontszáma alacsony. Azt mondja, a művészet nem az ő világa. Egy kol
 > „Ez megérintett?”
 > „Igen. Nem a zene, inkább a koncentráció.”
 
-Zoltán rájön, hogy a kiválóságot a munka oldaláról érzi meg, és ezt a következő hónapban más területeken is kipróbálja.
+Zoltán felfigyel arra, hogy a kiválóságot a munka oldaláról érzi meg, és ezt a következő hónapban más területeken is kipróbálja.
 
 [kérdés] Melyik szépség ér el hozzád, ha nem a megszokott formában keresed?
 
@@ -179,9 +183,9 @@ Minden nap vegyél észre egyetlen szép dolgot, és írd fel egy mondatban.
 
 ### 2. Kilencven perc a természetben
 
-*Cél:* a rágódás oldása. *Idő:* egy alkalom hetente, egy hónapig.
+*Cél:* a természetben töltött idő kipróbálása. *Idő:* egy alkalom hetente, egy hónapig.
 
-Sétálj zöld környezetben telefon nélkül vagy halk hangon. Figyeld, mit hallasz, látsz.
+Sétálj zöld környezetben telefon nélkül vagy halk hangon. Figyeld, mit hallasz, látsz. Bratman és mtsai egyetlen 90 perces sétát vizsgáltak, a heti ismétlés hatásáról ez nem szól; ez ötlet, nem bizonyított módszer.
 
 *Vigyázz:* ha a természetben gyász vagy szorongás tör rád, rövidítsd le a sétát, és hívj fel valakit.
 
@@ -203,8 +207,8 @@ Válassz egy zenét, képet vagy verset, és mutasd meg valakinek, magyarázat n
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet Diessner és munkatársai (2008) szépségélmény-skálájára, Piff és munkatársai (2015), valamint Bai és munkatársai (2017) csodálat-vizsgálataira, és Bratman és munkatársai (2015) természetsétás-kísérletére támaszkodik. A 2025-ös összegző áttekintés (Cebolla és mtsai) a szépség értékelésére nem emelt ki jól bizonyított beavatkozást, ezért a gyakorlatok ötletek, nem kipróbált módszerek.
+[kutatás] A fejezet Diessner és munkatársai (2008) szépségélmény-skálájára, Piff és munkatársai (2015), valamint Bai és munkatársai (2017) csodálat-vizsgálataira, és Bratman és munkatársai (2015) természetsétás-kísérletére támaszkodik. A 2025-ös összegző áttekintés (Cebolla és mtsai: 162 randomizált vizsgálat, 33 032 fő) a legjobb bizonyítékot a kedvesség, a humor, a remény, a perspektíva és a hála fejlesztésére találta; a szépség értékelése nem szerepel köztük, ezért a gyakorlatok ötletek, nem kipróbált módszerek.
 
 [magyarázat] A csodálat és a természetélmény kutatása a szépség iránti érzékenységet nem méri közvetlenül, tehát az itt leírt kapcsolatok hipotézisek.
 
-Három állítás nem ad részletes képet, a fordítás nem validált, a sávok házi megállapodások, és a karaktererők nem hierarchikusak, nem diagnózisok. Ha az érzelmi tompaság, a lehangoltság vagy a gyász hetek óta nehezíti a napjaidat, pszichológus vagy orvos tud segíteni. Ha nagyon rossz pillanatban vagy, a 116-123-as Lelki Elsősegély Telefonszolgálat elérhető, közvetlen életveszélynél pedig hívd a 112-t.
+Három állítás nem ad részletes képet, a fordítás nem validált, a sávok helyi megállapodások, és a karaktererők nem hierarchikusak, nem diagnózisok. Ha az érzelmi tompaság, a lehangoltság vagy a gyász hetek óta nehezíti a napjaidat, pszichológus vagy orvos tud segíteni. Ha nagyon rossz pillanatban vagy, a 116-123-as Lelki Elsősegély Telefonszolgálat elérhető, közvetlen életveszélynél pedig hívd a 112-t.

@@ -2,7 +2,6 @@
 id: ysq.ds
 title: Defectiveness / Shame
 ---
-
 ## In brief {r}
 
 [példa] Someone compliments you after a presentation, and by the next sentence you are already wondering what they noticed that you can see in yourself too. You tuck the compliment away, but you don't believe it. On the way home you replay the two spots where you stumbled. Everyone else has long since moved on to something else.
@@ -17,8 +16,6 @@ The number you get on the scale shows how familiar this self-image is to you. It
 
 The statements ask how much you consider yourself flawed, unlovable or lesser than others, and how much you fear that your "real" self will come to light. The six-point answers are averaged. The background is Jeffrey Young's schema therapy model; the Hungarian text is a local translation that has not been compared with the original item by item.
 
-[kutatás] In an Italian survey of the long version, nearly a thousand non-clinical and a hundred and fifty clinical participants took part. The individual scales measured consistently, but the structure of the whole model only partly emerged. We found no similar check on a Hungarian sample.
-
 It is useful to know what it does not measure. It does not measure your actual performance or worth: the link between shame and real abilities is much looser than you would think. It does not measure your past either, only how you judge yourself today. And it does not decide whether a particular feeling of shame comes from justified guilt or from a mistake: someone who has truly caused harm may have appropriate guilt, but shame concerns the whole person and rarely helps make anything right.
 
 ## How it works {d}
@@ -29,7 +26,7 @@ The shame schema works like an internal surveillance system. It keeps checking h
 
 [kutatás] One major review of shame research summarized 108 studies and 22,411 participants. Shame was more strongly related to depressive symptoms (r = 0.43) than guilt was (r = 0.28), and external shame, when you see yourself as bad through other people's eyes, showed a stronger association (r = 0.56) than internal shame (r = 0.42). The data are correlational, and the authors are cautious about causation.
 
-[magyarázat] It may follow from this that the greatest pain comes not from the flaw itself but from the other person's eyes. If so, it is understandable why it is hard to say aloud what we are ashamed to talk about: sharing feels like a risk, and secrecy is exactly what keeps shame going.
+[magyarázat] This may suggest that an external view can play an important role in shame, but no cause can be read from a correlation. If so, it is understandable why it is hard to say what we are ashamed to talk about: sharing seems a risk, and secrecy keeps the shame going.
 
 The circle can be broken at two points: at the inner sentence (when you notice the judgment) and at the behavior (when you take one small step instead of withdrawing).
 
@@ -39,7 +36,7 @@ The questionnaire does not reveal where your shame came from. All of the paths b
 
 [modell] According to the theory, the shame schema often becomes entrenched in an environment where the child's worth was tied to performance, proper behavior or external rules, where the child was criticized, humiliated or rejected a great deal, or where the family was surrounded by shame because of a family secret, addiction, illness or money trouble. Exclusion by a peer group, bullying or mockery can also have an effect, if the child experiences it as a verdict about themselves.
 
-[kutatás] An extensive review summarizing adult samples found a link between harmful childhood experiences and early maladaptive schemas. According to a meta-analysis of studies on adolescents, emotional abuse was associated with schema scores, and with the emotional deprivation scale at r = 0.33. These findings are at the group level and mostly cross-sectional, so they say nothing about an individual's life path.
+[kutatás] An extensive review summarising adult samples found a link between harmful childhood experiences and early maladaptive schemas. According to a meta-analysis of adolescent studies (12 studies), emotional abuse was associated with schema scores to a small-to-moderate degree (for example r = 0.33 with the Emotional Deprivation schema; May et al., 2022); the summary does not report a separate value for the Defectiveness / Shame schema, so we do not quote one here. These results are group-level and mostly cross-sectional, so they say nothing about an individual life course.
 
 [magyarázat] These paths can also work together. A sensitive child may feel even a minor criticism deeply, and a child who excels may learn that they are worth as much as they deliver. In adulthood, a humiliating relationship or workplace can reinforce it further. And it is also possible that the shame does not come from the past at all, but from a current environment that really is critical.
 
@@ -61,7 +58,7 @@ The difference between shame and sound self-knowledge is that self-knowledge nam
 
 ## What shame looks like in the body
 
-Shame is one of the most bodily emotions. Many people experience it as blushing, a lowered gaze, a curled-up posture or an emptiness in the stomach, along with an instinctive wish to disappear or not be seen by anyone. Some become too loud or too funny at such moments, trying to ease the tension. Others freeze, and afterward remember almost nothing of the conversation. The bodily signs are useful because they come faster than thoughts. If you notice that your gaze has already turned downward, you can ask: what just happened, and what part of it is true?
+[magyarázat] Shame is one of the most bodily emotions. Many people experience it as blushing, a lowered gaze, a curled-up posture or an emptiness in the stomach, along with an instinctive wish to disappear or not be seen by anyone. Some become too loud or too funny at such moments, trying to ease the tension. Others freeze, and afterward remember almost nothing of the conversation. The bodily signs are useful because they come faster than thoughts. If you notice that your gaze has already turned downward, you can ask: what just happened, and what part of it is true?
 
 ## Typical automatic thoughts
 
@@ -75,7 +72,7 @@ This is how the inner judge speaks when shame is present. They are voices, not s
 - "I don't deserve to be cared for."
 - "It's better not to speak up, because it will come out anyway how little I know."
 
-The fourth thought deserves special attention: the schema can reinterpret even positive feedback so that it never contradicts it. This way the inner picture gets no correction, no matter how much praise you receive.
+[magyarázat] The fourth thought deserves special attention: the schema can reinterpret even positive feedback so that it never contradicts it. This way the inner picture gets no correction, no matter how much praise you receive.
 
 ## Triggering situations and maintaining cycles
 
@@ -119,6 +116,10 @@ What the maintaining cycles have in common is that the defense prevents the inne
 
 **Mistrust / abuse.** There the danger is the other person's ill intent; here it is your own flawedness.
 
+**Social undesirability (ysq.su) and subjugation (ysq.ss).** Social undesirability means the conviction that you do not fit in, that you are an outsider among others; in the shame schema it is rather the belief that you are flawed inside. Subjugation means yielding to the other's will to avoid conflict or punishment; submission can also stem from shame, but the core of the schema is handing over control, not the feeling of being flawed. The three often go together, so it is worth reading the items separately.
+
+**Real disadvantage and minority stress.** Not all shame is internal in origin. If your environment really does look down on you, exclude you or hold prejudice (because of your origin, gender, sexual orientation, body, an illness or disability), the shame is partly a reaction to the outside treatment, not merely a distorted inner voice. Then the question is what the environment can do, not only what you think about yourself. The schema can still be present, but acknowledging the real disadvantage is also part of reducing self-blame. If you experience lasting discrimination, you can also look for legal or advocacy help alongside emotional support.
+
 **Failure.** The failure schema is about performance, the shame schema is about worth. They often occur together, yet they differ: even a successful person can feel ashamed of themselves.
 
 **Prolonged low mood.** If, alongside the shame, you have weeks of emptiness, loss of interest, hopelessness or thoughts of self-harm, the question goes beyond the schema. Talk to your family doctor or a psychologist; in an urgent case you can call 116-123 (Hungary). If you are outside Hungary, call your local emergency number (112 in the EU).
@@ -128,6 +129,8 @@ What the maintaining cycles have in common is that the defense prevents the inne
 ## Low, medium and high score {d}
 
 The score is a simple average. The band limits around 2.7 and 4.3 come from dividing the scale into thirds; they are a local convention, not a value from the literature.
+
+In the YSQ, beside the average, the number and proportion of 5–6 answers is a supplementary indicator: it shows on how many items you marked the two highest degrees. Two people can get the same average where one has a few very strong items and the other many medium ones. This indicator is not a cut-off and not diagnostic either; it helps you see which statements are heavy for you, and with the Defectiveness / Shame items it is also worth looking at where you marked a 5 or 6, and then thinking through that situation.
 
 **Low.** Most of the statements are far from you. You basically feel fine, and you can bear your flaws too. Of course shame can come up in a given situation; that is natural.
 
@@ -234,7 +237,7 @@ Take a mistake. Write down what the specific act was, and what part of it can be
 
 Choose one person with whom your relationship is safe, and one small, not too delicate thing about yourself. Share it with them. Observe your own bodily reaction and the other person's response.
 
-*Be careful:* don't start with the most delicate topic. If the response is hurtful, that says something about the relationship, not about you.
+*Be careful:* do not begin with the most delicate topic. If the answer is hurtful, that says something about the relationship, not about you. Do not work through shame linked to trauma or abuse alone, but with a psychologist or psychotherapist; as a first step your GP or the psychiatric outpatient clinic covered by health insurance can help, and the 116-123 Emotional First Aid Hotline can also be called if your support is thin.
 
 ### 4. Self-compassion letter
 
@@ -246,9 +249,11 @@ Write yourself a letter as if you were writing to a good friend who had made the
 
 ## Shame and visibility
 
+The last part of the chapter is about the link between shame and hiding; it touches a sensitive topic, so go at your own pace.
+
 The nature of shame is that it makes you hide, yet hiding sustains the belief that the hidden part is unacceptable. Change rarely begins with full disclosure. A smaller difficulty spoken to a trustworthy person already shows that the relationship can bear reality, and this experience slowly redraws the conviction "if they saw me, they would turn away."
 
-[kérdés] What is the thing you have been hiding for a long time, and whose reaction do you imagine when you think about how familiar the hiding is? It is also worth looking at how much the imagined reaction reflects your real experience, and how much the old voice of the schema.
+[kérdés] What is the thing you have been hiding for a long time, and whose reaction do you imagine if you told it? It is also worth looking at how much the imagined reaction reflects your real experience and how much the schema's old voice. If this secret is painful, or linked to abuse or violence, do not try to process it alone: it is worth taking it up with a professional. If in the meantime living on feels impossible, call 116-123, and in immediate danger 112.
 
 ## Literature and limitations {d}
 

@@ -2,7 +2,6 @@
 id: asrs.partB
 title: "Part B: the additional twelve items (ASRS v1.1)"
 ---
-
 ## In brief {r}
 
 [példa] In a meeting you feel like getting up, in conversation you cut into the other person's sentence, and on a quiet evening you cannot unwind. These everyday little things are the questions of Part B: not the quick screener, but the supplementary, more detailed picture.
@@ -23,21 +22,19 @@ Counting the answers of "often" or stronger is the platform's own indicator, not
 
 The items of Part B describe finer situations than Part A: they ask not about abstract difficulty but about concrete behavior. That is why the result is often more nuanced: you may flag many items among the attention ones and fewer among the motor-impulsive ones, or the other way around.
 
-[modell] In adulthood, motor restlessness often appears not as running around but as difficulty unwinding and talking a lot; I write this here as an assumption without a source. That is why the restlessness and conversation items are also part of the picture, not only the attention ones.
+[magyarázat] In adulthood, motor restlessness is not only seen as running around: it can also appear as inner tension, difficulty winding down, and a lot of talking. This is a reading aid, not the result of a particular study. That is why the restlessness and conversation items are part of the picture too, not only the attention ones.
 
 [magyarázat] The count simply adds up in how many situations you crossed the "often" level; two people can reach the same number with entirely different items. The asrs.inatt and asrs.hyper chapters discuss the two groups separately.
 
 ## Where it may come from {d}
 
-Frequent difficulty flagged on the Part B items can develop along several paths, and the questionnaire does not choose between them.
+[kutatás] According to the European consensus, ADHD is one of the most common psychiatric conditions of childhood and often persists into adulthood; at the same time, in many countries adult ADHD goes unrecognised (Kooij et al., 2019). The international consensus statement collects 208 well-supported statements in order to reduce misconceptions and stigma (Faraone et al., 2021).
 
-[kutatás] According to the international statement, many claims about the essential questions of ADHD are backed by strong evidence (Faraone et al., 2021); the European version emphasizes the lack of recognition in adulthood (Kooij et al., 2019).
-
-[magyarázat] Another path is the current life situation: constant tension, little sleep, taking on too much or low mood can all intensify restlessness, interrupting and getting distracted. A third path is a physical background. These do not exclude each other.
+[magyarázat] The questionnaire cannot tell whether the difficulty has been there since childhood or appeared later; an interview clarifies this. Another path is the current life situation: constant tension, little sleep, too many commitments or a low mood can all amplify restlessness, interrupting and distraction. A third path is the physical background. These do not exclude each other.
 
 ## Unmet needs and inner conflict
 
-In the background there is often the need for attention and connection: you would like to be part of the conversation, which is why you cut in, and meanwhile you would like to be listened to as well. The conflict is that your momentum can disturb others.
+[magyarázat] In the background there is often the need for attention and connection: you would like to be part of the conversation, which is why you cut in, and meanwhile you would like to be listened to as well. The conflict is that your momentum can disturb others.
 
 ## Typical automatic thoughts
 
@@ -61,13 +58,13 @@ Behind a high count there is often liveliness, verbal ease and quick reaction. T
 
 ## Distinctions
 
-**Part B and Part A.** Part A is the quick screener, do not regard Part B as a separate "second result". **Restlessness and anxiety.** Restlessness arising from tension points to a different cause. **Talking a lot and an excited, cheerful period.** If an unusually strong momentum lasting for days comes with a reduced need for sleep, it is worth discussing with a doctor. **ADHD and other conditions.** This is decided by a detailed interview (Kooij et al., 2019).
+**Part B and Part A.** Part A is the quick screener; do not treat Part B as a separate "second result". **Restlessness and anxiety.** Restlessness arising from tension points to a different cause. **Lots of talking and an elated, cheerful period.** If unusually strong energy lasting for days comes with a reduced need for sleep, it is worth discussing with a doctor. **ADHD and other conditions.** A detailed interview decides this (Kooij et al., 2019). **Lack of sleep, anxiety, low mood.** These can produce a picture similar to ADHD: with little sleep attention is harder, with anxiety restlessness, with low mood concentration. If something like this is present too, say so at the assessment, because the picture is then read differently. **Medication.** Whether medication is needed is decided solely by a doctor after an assessment; the questionnaire result says nothing about this.
 
 ## Low, medium and high score {d}
 
 The count can be 12 at most. The ranges 0-3, 4-7 and 8-12 are the platform's own division, they do not come from research, and we have not verified the Hungarian version.
 
-**0-3 frequent items.** You experience difficulty in a few situations. **4-7 frequent items.** It is regular in several situations as well; it is worth noting in which area. **8-12 frequent items.** The difficulties are wide-ranging; it is worth going over them with a professional, especially if Part A also flags. The number is a snapshot of the past six months.
+**0–3 frequent items.** You have difficulty in a few situations. **4–7 frequent items.** Regular in several situations; note where. **8–12 frequent items.** The difficulties are wide-ranging; it is worth going through them with a professional, especially if Part A also flags. Read Parts A and B together: if the Part A screener flags (at least four of the six items marked) and Part B also has many frequent items, that rather confirms that a professional review is worthwhile, but it does not decide anything. If only one flags, look at which items cause it. The number is a snapshot of the past six months.
 
 ## Cases
 
@@ -84,7 +81,7 @@ Vilma flagged nine items on Part B, and her friends laugh that she is always the
 
 ### Gyula, 49, construction site manager
 
-Gyula got a low count (two items), but according to his wife he "never listens". The questionnaire measured not attention but frequency.
+Gyula scored a low count (two items), but his wife says he "never listens". The questionnaire does not measure his attention, but how frequent he perceives the difficulties to be.
 
 [modell] The number comes from your own experience, the outside perspective may be different. Both are information.
 

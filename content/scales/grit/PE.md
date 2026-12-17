@@ -16,7 +16,7 @@ updated: 2026-12-15
 
 [modell] Az erőfeszítés kitartása a Grit-S két fele közül az, amelyik a munkabírásról és a nehézségek utáni továbbmenetelről szól. Négy állítás vonatkozik rá: dolgozol-e keményen, szorgalmas vagy-e, befejezed-e, amit elkezdtél, és a kudarc nem veszi-e el a kedvedet. Az eredmény 1 és 5 közötti átlag, itt egyik tétel sincs fordítva, tehát a magasabb szám nagyobb kitartást jelent.
 
-[magyarázat] A pontszám a kitartás önképedet tükrözi, nem azt, hogy a következő hét nehézségében is így viselkedsz. Ezen kívül azt sem mondja meg, hogy az a cél, amelyért erőlködsz, megéri-e.
+[magyarázat] A pontszám a kitartásról alkotott önképedet tükrözi, nem azt, hogy a következő hét nehézségében is így viselkedsz. Azt sem mondja meg, hogy az a cél, amelyért erőlködsz, megéri-e.
 
 [kérdés] Melyik pillanatban segített igazán, hogy nem adtad fel, és melyikben kellett volna inkább megállnod?
 
@@ -24,7 +24,7 @@ updated: 2026-12-15
 
 A Grit-S négy tétele az erőfeszítéshez tartozik: „A kudarcok nem vesznek el a kedvemtől”, „Keményen dolgozom”, „Amit elkezdek, azt befejezem”, és „Szorgalmas vagyok”. Ötfokú jellemzőségi skálán jelölöd őket, a felület pedig a négy válasz átlagát adja. Az érték negyedpontonként léphet, így egyetlen válasz is érezhetően mozdítja.
 
-A Grit-S tizenkét tételes elődjének kétfaktoros szerkezetét őrzi, kevesebb tétellel (Duckworth és Quinn, 2009). A magyar megfogalmazás a felület saját fordítása, amelynek hitelesítéséről semmit sem tudok. A 3-as és 4-es határvonal házi megállapodás, nem a lakosságból mért érték.
+A Grit-S tizenkét tételes elődjének kétfaktoros szerkezetét őrzi, kevesebb tétellel (Duckworth és Quinn, 2009). A magyar megfogalmazás a felület saját fordítása, amelynek hitelesítését nem találtuk meg. A 3-as és 4-es határvonal helyi megállapodás, nem a lakosságból mért érték.
 
 A skála nem méri a tehetséget, az eredményességet, és azt sem, hogy milyen áron dolgozol. Nem tesz különbséget a kitartás és a kényszeres hajtás között, és a négy állítás önbeszámoló, amelyet a jókedv vagy a fáradtság is befolyásol.
 
@@ -34,9 +34,9 @@ A skála nem méri a tehetséget, az eredményességet, és azt sem, hogy milyen
 
 A kör támaszai a szokás, a világos részcélok és a hit abban, hogy az erőfeszítés számít. Gyengítheti a kimerültség, az értelmetlennek érzett cél és a környezet támogatásának hiánya.
 
-[kutatás] Duckworth és mtsai (2007) szerint a grit átlagosan 4%-ot magyarázott a sikermutatók szórásából, és az intelligenciával nem járt együtt pozitívan, a lelkiismeretességgel viszont erősen.
+[kutatás] Duckworth és mtsai (2007) szerint a grit átlagosan 4%-ot magyarázott a sikermutatók szórásából, és az intelligenciával nem járt együtt pozitívan, a lelkiismeretességgel viszont erősen. Ez a vizsgálat a teljes gritet mérte, nem csak az erőfeszítés felét.
 
-[magyarázat] A kutatás közepes méretű összefüggést talált. A kitartás számít, de a siker sosem csak rajta múlik.
+[magyarázat] Ez kis, de nem elhanyagolható hatás: a kitartás számít, de a siker sosem csak rajta múlik.
 
 ## Honnan alakulhat ki {d}
 
@@ -52,7 +52,7 @@ Az eredet több útvonalon át is érthető, és a kérdőív egyikről sem tud 
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
-A kitartás mögött a kompetencia, az elismerés és a kontroll szükséglete áll, a magas pontszám mellett gyakran a pihenés engedélye hiányzik. Alacsonynál a biztonság hiányzik: az, hogy a kudarc nem jelenti a világ végét.
+[modell] A kitartás mögött lehet a kompetencia, az elismerés és a kontroll szükséglete, és magas pontszám mellett előfordulhat, hogy a pihenés engedélye hiányzik. Alacsonynál hiányozhat a biztonság: az, hogy a kudarc nem jelenti a világ végét.
 
 A belső konfliktus magasnál a „még egy kört” és a „most már elég” között feszül, alacsonynál a „szeretném” és a „félek, hogy nem sikerül” között.
 
@@ -92,7 +92,9 @@ A kitartás próbája a fáradás, a lassú haladás, a bírálat és a visszaes
 
 ## Megkülönböztetés
 
-**Lelkiismeretesség.** A kettő nagyrészt átfed (Rimfeld és mtsai szerint r = 0,53). A lelkiismeretesség tágabb: rendet, tervezést és óvatosságot is jelent.
+**Lelkiismeretesség.** A kettő nagyrészt átfed: Rimfeld és mtsai (2016) 16 éves brit ikrek körében r = 0,53-at, genetikai korrelációként 0,86-ot találtak, és a grit keveset tett hozzá a tanulmányi eredmény előrejelzéséhez a lelkiismeretességen túl. Credé és mtsai (2017) 88 minta összesítésében a grit és a lelkiismeretesség korrelációja is nagyon erős volt, a szerzők a grit különálló voltát megkérdőjelezték; az erőfeszítés kitartása viszont a lelkiismeretesség kontrollja után is magyarázott tanulmányi teljesítményt. Ezért ezt a skálát ne „különleges erőnek”, hanem a lelkiismeretesség egy erősen gyakorlati arcának tekintsd. A lelkiismeretesség tágabb: rendet, tervezést és óvatosságot is jelent.
+
+**Erőfeszítés és az érdeklődés állandósága.** A Grit-S két fele külön mér (lásd grit.CI). Magas erőfeszítés és alacsony érdeklődés-állandóság azt jelentheti, hogy keményen dolgozol, de gyakran váltasz célt; fordítva, hogy hosszan ragaszkodsz egy érdeklődéshez, de a munka nehezen indul. Jachimowicz és mtsai (2018) szerint a grit-skála csak a kitartást fogja meg, és a teljesítményt jobban jelezte, ha a szenvedély elérését is mérték. A két alskála együtt mutat többet, mint külön-külön.
 
 **Perfekcionizmus.** A perfekcionizmus a hibától való félelemről is szól; a kitartás nem feltétlenül.
 
@@ -102,7 +104,7 @@ A kitartás próbája a fáradás, a lassú haladás, a bírálat és a visszaes
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Ez a három sáv csak a felület kényelmét szolgálja: az átlagot sávozza, de mögötte nincs közölt mintavétel.
+A felület ezt a három sávot az összátlagra adja; az erőfeszítés alskálájára csak tájékozódóan vidd át. Mögötte nincs közölt mintavétel.
 
 **Alacsony (3 alatt).** A nehézségek könnyebben kibillentenek, és a befejezés nehéz lehet. Jelezhet kimerültséget, bizonytalanságot vagy értelmetlennek érzett célt.
 
@@ -206,6 +208,10 @@ Hetente jegyezz fel egy eredményt, amely a kitartásodból született.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A szöveg Duckworth és mtsai (2007) és Duckworth és Quinn (2009) munkájára épül. Credé és mtsai (2017) metaanalízise szerint az erőfeszítés kitartása erősebben előrejelzi a teljesítményt, mint az érdeklődés konzisztenciája, és a tanulmányi teljesítményt a lelkiismeretesség kontrollja után is magyarázza. Poropat (2009) a lelkiismeretesség és a tanulmányi teljesítmény kapcsolatát vizsgálta. Jachimowicz és mtsai (2018) szerint a Grit-S a kitartást méri, a szenvedélyt nem. Zhong és mtsai (2018) kétfaktoros szerkezetet találtak kínai munkavállalóknál (alfa = 0,75 az erőfeszítésre).
+[kutatás] A szöveg Duckworth és mtsai (2007) és Duckworth és Quinn (2009) munkájára épül. Credé és mtsai (2017) metaanalízise szerint az erőfeszítés kitartása erősebben előrejelzi a teljesítményt, mint az érdeklődés konzisztenciája. Poropat (2009) a lelkiismeretesség és a tanulmányi teljesítmény kapcsolatát vizsgálta. Jachimowicz és mtsai (2018) szerint a grit-skála csak a kitartást méri, a szenvedély elérését külön kell mérni. Zhong és mtsai (2018) 2363 kínai biztosítási alkalmazottnál kétfaktoros szerkezetet találtak (alfa = 0,75 az erőfeszítésre).
 
-Mit nem tud ez az oldal: a négy tétel kevés a pontos méréshez, a magyar szöveg ellenőrizetlen, a sávok kitaláltak, és pszichológus még nem látta a fejezetet. Nem állít fel diagnózist. Ha a keményen dolgozás már a kimerülésig visz, vagy a kedved és a nyugalmad tartósan elmarad, a háziorvos vagy egy pszichológus a következő lépés. Rossz éjszakán a 116-123-as Lelki Elsősegély Telefonszolgálat is felvesz, életveszélynél a 112-t tárcsázd.
+Mit nem tud ez az oldal: a négy tétel kevés a pontos méréshez, a magyar szöveg ellenőrizetlen, a sávok helyi megállapodások, és pszichológus még nem látta a fejezetet. Nem állít fel diagnózist.
+
+## Mikor érdemes segítséget kérni?
+
+Ha a keményen dolgozás már a kimerülésig visz, ha a kedved és a nyugalmad tartósan elmarad, vagy ha alacsony kitartás mögött lehangoltságot, érdeklődésvesztést érzel, beszélj háziorvossal vagy pszichológussal. A kimerülés és a lehangoltság nem akaraterő kérdése. Rossz éjszakán a 116-123-as Lelki Elsősegély Telefonszolgálat is felvesz, életveszélynél a 112-t tárcsázd.

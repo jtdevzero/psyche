@@ -2,7 +2,6 @@
 id: asrs.partB
 title: "Teil B: die zwölf ergänzenden Items (ASRS v1.1)"
 ---
-
 ## Kurz gefasst {r}
 
 [példa] In der Besprechung hast du das Gefühl, aufstehen zu müssen, im Gespräch fällst du dem anderen ins Wort, und am ruhigen Abend kannst du nicht abschalten. Diese alltäglichen Kleinigkeiten sind die Fragen des Teils B: nicht der schnelle Screener, sondern das ergänzende, ausführlichere Bild.
@@ -23,21 +22,19 @@ Das Zählen der Antworten „oft“ oder stärker ist ein eigener Indikator der 
 
 Die Items des Teils B beschreiben feinere Situationen als Teil A: Sie fragen nicht nach der abstrakten Schwierigkeit, sondern nach konkretem Verhalten. Deshalb ist das Ergebnis oft differenzierter: Es kann sein, dass du bei den Aufmerksamkeitsitems viele markierst und bei den motorisch-impulsiven weniger, oder umgekehrt.
 
-[modell] Im Erwachsenenalter zeigt sich motorische Unruhe oft nicht als Herumrennen, sondern als Schwierigkeit abzuschalten und als viel Reden; das schreibe ich hier als Annahme ohne Quelle. Deshalb gehören auch die Items zu Unruhe und Gespräch zum Bild, nicht nur die zur Aufmerksamkeit.
+[magyarázat] Im Erwachsenenalter zeigt sich motorische Unruhe nicht nur als Herumrennen: Sie kann auch als innere Anspannung, als Schwierigkeit, abzuschalten, und als vieles Reden erscheinen. Das ist eine Lesehilfe, kein Ergebnis einer bestimmten Studie. Deshalb gehören auch die Items zu Unruhe und Gesprächen zum Gesamtbild, nicht nur die Aufmerksamkeitsitems.
 
 [magyarázat] Die Anzahl addiert einfach, in wie vielen Situationen du die Stufe „oft“ überschritten hast; zwei Menschen können dieselbe Zahl mit ganz unterschiedlichen Items erreichen. Die Kapitel asrs.inatt und asrs.hyper behandeln die beiden Gruppen getrennt.
 
 ## Woher es kommen kann {d}
 
-Häufige Schwierigkeiten bei den Items des Teils B können auf mehreren Wegen entstehen, und der Fragebogen unterscheidet nicht zwischen ihnen.
+[kutatás] Dem europäischen Konsens zufolge ist ADHS eine der häufigsten psychiatrischen Erkrankungen des Kindesalters und besteht oft bis ins Erwachsenenalter fort; zugleich wird ADHS bei Erwachsenen in vielen Ländern nicht erkannt (Kooij et al., 2019). Die internationale Konsenserklärung sammelt 208 gut belegte Aussagen, um Missverständnisse und Stigmatisierung abzubauen (Faraone et al., 2021).
 
-[kutatás] Nach der internationalen Stellungnahme sind viele Aussagen zu den wesentlichen Fragen von ADHS durch starke Evidenz gestützt (Faraone et al., 2021); die europäische Fassung betont, dass die Erkennung im Erwachsenenalter fehlt (Kooij et al., 2019).
-
-[magyarázat] Ein anderer Weg ist die gegenwärtige Lebenslage: Dauerspannung, wenig Schlaf, zu viele Verpflichtungen oder gedrückte Stimmung können Unruhe, Dazwischenreden und Abgelenktsein verstärken. Ein dritter Weg ist ein körperlicher Hintergrund. Diese schließen einander nicht aus.
+[magyarázat] Aus dem Fragebogen geht nicht hervor, ob die Schwierigkeit seit der Kindheit besteht oder später aufgetreten ist; das klärt ein Gespräch. Ein weiterer Weg ist die aktuelle Lebenssituation: Dauerstress, wenig Schlaf, zu viele Verpflichtungen oder gedrückte Stimmung können Unruhe, Unterbrechen und Ablenkung verstärken. Ein dritter Weg ist der körperliche Hintergrund. Diese Wege schließen sich nicht aus.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
-Im Hintergrund steht häufig das Bedürfnis nach Aufmerksamkeit und Verbindung: Du möchtest am Gespräch teilhaben, deshalb redest du dazwischen, und gleichzeitig möchtest du, dass man dir auch zuhört. Der Konflikt ist, dass dein Schwung andere stören kann.
+[magyarázat] Im Hintergrund steht häufig das Bedürfnis nach Aufmerksamkeit und Verbindung: Du möchtest am Gespräch teilhaben, deshalb redest du dazwischen, und gleichzeitig möchtest du, dass man dir auch zuhört. Der Konflikt ist, dass dein Schwung andere stören kann.
 
 ## Typische automatische Gedanken
 
@@ -61,13 +58,13 @@ Hinter einer hohen Anzahl stehen oft Lebendigkeit, sprachliche Leichtigkeit und 
 
 ## Abgrenzung
 
-**Teil B und Teil A.** Teil A ist der schnelle Screener, betrachte Teil B nicht als gesondertes „zweites Ergebnis“. **Unruhe und Angst.** Unruhe, die aus Anspannung stammt, deutet auf eine andere Ursache hin. **Viel Reden und eine aufgeregte, gutgelaunte Phase.** Wenn ein ungewöhnlich starker, tagelanger Schwung mit vermindertem Schlafbedürfnis einhergeht, lohnt es sich, das mit einem Arzt zu besprechen. **ADHS und andere Zustände.** Das entscheidet ein ausführliches Interview (Kooij et al., 2019).
+**Teil B und Teil A.** Teil A ist das schnelle Screening; betrachte Teil B nicht als eigenes „zweites Ergebnis". **Unruhe und Angst.** Unruhe, die aus Anspannung entsteht, weist auf eine andere Ursache hin. **Viel Reden und eine gehobene, fröhliche Phase.** Wenn ungewöhnlich starker, tagelanger Schwung mit vermindertem Schlafbedürfnis einhergeht, solltest du das mit einer Ärztin oder einem Arzt besprechen. **ADHS und andere Zustände.** Das entscheidet ein ausführliches Gespräch (Kooij et al., 2019). **Schlafmangel, Angst, gedrückte Stimmung.** Sie können ein ADHS-ähnliches Bild ergeben: Bei wenig Schlaf fällt Aufmerksamkeit schwerer, bei Angst die Ruhe, bei gedrückter Stimmung die Konzentration. Wenn so etwas auch vorliegt, sage es bei der Untersuchung, denn dann wird das Bild anders gelesen. **Medikamente.** Ob Medikamente nötig sind, entscheidet allein ein Arzt nach einer Untersuchung; das Fragebogenergebnis sagt dazu nichts.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Die Anzahl kann höchstens 12 betragen. Die Bereiche 0–3, 4–7 und 8–12 sind die eigene Einteilung der Plattform, stammen nicht aus der Forschung, und die ungarische Fassung haben wir nicht überprüft.
 
-**0–3 häufige Items.** In einigen Situationen erlebst du Schwierigkeiten. **4–7 häufige Items.** Auch in mehreren Situationen regelmäßig; es lohnt sich zu notieren, in welchem Bereich. **8–12 häufige Items.** Die Schwierigkeiten sind weitreichend; es lohnt sich, sie mit einer Fachperson durchzugehen, besonders wenn auch Teil A markiert. Die Zahl ist eine Momentaufnahme der letzten sechs Monate.
+**0–3 häufige Items.** In einigen Situationen hast du Schwierigkeiten. **4–7 häufige Items.** In mehreren Situationen regelmäßig; notiere, wo. **8–12 häufige Items.** Die Schwierigkeiten sind weit gestreut; es lohnt sich, sie mit einer Fachperson durchzugehen, besonders wenn auch Teil A anschlägt. Lies Teil A und Teil B zusammen: Wenn das Screening in Teil A anschlägt (mindestens vier der sechs Items markiert) und auch Teil B viele häufige Items hat, bestärkt das eher, dass sich eine fachliche Durchsicht lohnt, entscheidet aber nichts. Wenn nur eines anschlägt, schau, welche Items es auslösen. Die Zahl ist eine Momentaufnahme der letzten sechs Monate.
 
 ## Fallbeispiele
 
@@ -84,7 +81,7 @@ Vilma hat im Teil B neun Items markiert, und ihre Freundinnen lachen, dass sie i
 
 ### Gyula, 49, Bauleiter
 
-Gyula hat eine niedrige Anzahl erhalten (zwei Items), aber laut seiner Frau „hört er nie zu“. Der Fragebogen hat nicht die Aufmerksamkeit gemessen, sondern die Häufigkeit.
+Gyula erreichte eine niedrige Anzahl (zwei Items), aber seine Frau sagt, er „hört nie zu". Der Fragebogen misst nicht seine Aufmerksamkeit, sondern wie häufig er die Schwierigkeiten wahrnimmt.
 
 [modell] Die Zahl ergibt sich aus deinem eigenen Erleben, die Sicht von außen kann eine andere sein. Beides ist Information.
 

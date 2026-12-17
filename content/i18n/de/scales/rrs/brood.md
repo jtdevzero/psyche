@@ -2,7 +2,6 @@
 id: rrs.brood
 title: Grübeln (RRS-10, Brooding)
 ---
-
 ## Kurz gefasst {r}
 
 [példa] Eine Bekannte oder ein Bekannter hat auf deine Nachricht nicht geantwortet, und den Rest des Nachmittags kreist dir das im Kopf: „Was habe ich falsch gemacht? Warum passiert mir das immer?“ Die Fragen drehen sich im Kreis, doch eine Antwort kommt nicht.
@@ -43,7 +42,7 @@ Aus dem Fragebogen lässt sich nicht erkennen, woher deine Neigung zum Grübeln 
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
-Hinter dem Grübeln steht oft das Bedürfnis nach Verstehen und Gerechtigkeit: Du möchtest wissen, warum es geschehen ist, um es beim nächsten Mal zu vermeiden.
+[modell] Hinter dem Grübeln steht oft das Bedürfnis nach Verstehen und Gerechtigkeit: Du möchtest wissen, warum es geschehen ist, um es beim nächsten Mal zu vermeiden.
 
 Die eine Stimme flüstert: „Wenn ich die Ursache herausfinde, bin ich erleichtert.“ Die andere: „Ich habe es tausendmal durchdacht, und es ist nicht besser geworden.“ Zwischen den beiden bleibt man leicht stecken.
 
@@ -100,17 +99,17 @@ Der aufrechterhaltende Kreislauf ist dieser: gedrückte Stimmung, wiederholte Fr
 
 **Grübeln und Selbstmitgefühl.** Selbstmitgefühl bedeutet, in welchem Ton du in schweren Zeiten mit dir sprichst; es kann der Gegenpol des Grübelns sein.
 
+**Grübeln und Reflektieren zusammen.** Die App gibt beide Werte an, und es lohnt sich, sie gemeinsam zu lesen. *Hohes Grübeln, hohe Reflexion:* Du denkst viel über die schlechte Stimmung nach und schaust auch, was sich damit anfangen ließe; das Grübeln kann auch hier eine Last sein, aber die Reflexion kann zeigen, dass du einen Ausweg suchst. *Hohes Grübeln, niedrige Reflexion:* Neben den wiederkehrenden Fragen gibt es wenig gezieltes Nachdenken; dann können konkrete Fragen statt des „Warum" helfen (siehe die Übungen). *Niedriges Grübeln, hohe Reflexion:* eher gezieltes Denken, wenig Selbstquälerei. *Beides niedrig:* Du denkst selten lange über deine schlechte Stimmung nach. Sütterlin et al. (2012) bestätigten, dass beide Komponenten existieren, doch die Deutung der Wertkombinationen ist hier kein Forschungsergebnis, nur eine Lesehilfe, und nicht diagnostisch.
+
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Wir ziehen keine Bänder, weil kein Grenzwert aus einer Veröffentlichung übernommen wurde. Das Folgende sind beschreibende Anhaltspunkte, keine Rangfolge und keine Diagnose.
+Es wurde kein Grenzwert veröffentlicht; die folgenden Bereiche dienen nur der Orientierung, sie sind weder Rangfolge noch Diagnose.
 
 **Niedriger Bereich (etwa 5–9).** Bei gedrückter Stimmung bleibst du selten an „Warum ich?“-Fragen hängen. Das ist oft ein gutes Zeichen, es kann aber vorkommen, dass du dich eher ablenkst und Gefühle zu kurz kommen.
 
 **Mittlerer Bereich (etwa 10–14).** Gelegentlich zieht sich das Grübeln hin. Es lohnt sich zu beobachten, wann.
 
 **Hoher Bereich (etwa 15–20).** Bei gedrückter Stimmung grübelst du oft, und das belastet dich wahrscheinlich. Wenn das seit Wochen besteht und den Alltag stört, lohnt sich ein Gespräch mit jemandem. Die Ursache zeigt der Fragebogen nicht.
-
-Die Zahlen sind Orientierungsnäherungen nach Punktebereich, keine veröffentlichten Grenzwerte.
 
 ## Fallbeispiele
 
@@ -136,7 +135,7 @@ Daran sieht man, dass Konkretisieren der Fragen helfen kann, das Gefühl aber ni
 
 ### Tibor, 52, Lehrer
 
-Seit seiner Scheidung spielt Tibor abends seine Streitigkeiten durch. Sein Wert ist mittel, am Abend jedoch hoch.
+Seit seiner Scheidung spielt Tibor abends seine Streitigkeiten immer wieder durch. Sein Wert ist mittel, doch nach eigener Aussage ist das Grübeln abends stärker, als die Zahl zeigt.
 
 [példa] Bei Tibor verstärkt sich das Grübeln mit der Einsamkeit: Es gibt niemanden, dem er es erzählen könnte.
 
@@ -187,7 +186,15 @@ Wähle bei gedrückter Stimmung eine kleine Aufgabe (ein Spaziergang, Duschen, e
 
 *Beachte:* Miss nicht an der Stimmung, ob es gelungen ist. Schon der getane Schritt zählt.
 
-### 3. Teilen
+### 3. Konkret, nicht allgemein
+
+*Ziel:* von der abstrakten Ebene des Grübelns zur konkreten wechseln. *Zeit:* eine Woche, abends.
+
+Wenn die Frage „Warum bin ich so?" kommt, schreibe auf, was genau geschah: wann, wo, wer was sagte und was der erste kleine Schritt ist. Laut Watkins' (2008) Übersichtsarbeit beeinflusst auch die abstrakte oder konkrete Ebene des Denkens, ob ein wiederkehrender Gedanke hilft oder schadet.
+
+*Pass auf:* Das ist keine Therapie, sondern ein Experiment; wenn es nicht nachlässt, sprich mit einer Fachperson.
+
+### 4. Teilen
 
 *Ziel:* den Gedankenkreis vor eine außenstehende Person bringen. *Dauer:* einmal pro Woche.
 
@@ -200,6 +207,8 @@ Erzähle jemandem, was dir durch den Kopf geht, und höre dir an, was er oder si
 Wenn Grübeln und gedrückte Stimmung seit Wochen anhalten und auch dein Schlaf, dein Interesse oder deine Arbeit darunter leiden, wende dich an eine Hausärztin oder einen Hausarzt, eine Psychologin, einen Psychologen oder an Psychiatrie. Wenn der Gedanke kommt, dass du nicht mehr leben möchtest oder dich verletzen willst, bleib nicht allein: Der ungarische Lelki Elsősegély Telefonszolgálat (seelische Erste Hilfe, 116-123) ist kostenlos und durchgehend erreichbar, bei unmittelbarer Gefahr ruf die 112 an.
 
 ## Literatur und Grenzen {d}
+
+[kutatás] Geschlechtsunterschied: In einer Studie mit 159 Jugendlichen berichteten Mädchen mehr Grübeln und Sorgen, und das erklärte den Geschlechtsunterschied bei depressiven und Angstsymptomen (Espinosa et al., 2022). Das ist ein Ergebnis auf Gruppenebene für Jugendliche und lässt sich nicht auf Erwachsene oder Einzelne übertragen.
 
 [kutatás] Quellen: die Originalveröffentlichung zum RRS-10 (Treynor 2003), die Theorie der Reaktionsstile (Nolen-Hoeksema 1991), ihr Überblick (Nolen-Hoeksema 2008), die Metaanalyse der Strategien (Aldao 2010), die konstruktiven und unkonstruktiven Formen wiederholten Denkens (Watkins 2008), die Struktur von Subskalen und Items in Open-Access-Veröffentlichungen (Sütterlin 2012, Whitmer 2012, Lee 2014, Espinosa 2022).
 

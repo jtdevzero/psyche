@@ -2,7 +2,6 @@
 id: las.ludus
 title: Ludus (spielerischer Liebesstil)
 ---
-
 ## Kurz gesagt {r}
 
 [példa] Mit fünfunddreißig sagt Dani von sich, dass Liebe für ihn ein Spiel ist. Er mag das Flirten, lässt sich nicht gern „einkreisen“, und es gibt einen Teil seines Lebens, den seine Partnerin nicht kennt. Er sei kein Lügner, sagt er, er finde nur nicht, dass man alles teilen müsse.
@@ -17,7 +16,7 @@ Die Zahl auf der Skala zeigt einen Schwerpunkt, keinen Charakter, und derselbe M
 
 Der Ludus-Wert auf der Seite ist der Mittelwert aus vier Aussagen auf der Skala von 1 bis 5, ohne umgekehrte Aussage. Die Aussagen handeln wörtlich davon: Was mein Partner nicht über mich weiß, tut ihm nicht weh; ich musste meine anderen Beziehungen geheim halten; mein Partner wäre aufgebracht über einiges, was ich mit anderen getan habe; ich genieße das „Liebesspiel“ mit meinem Partner und auch mit anderen.
 
-[kutatás] Die Aussagen stammen aus einer gekürzten Fassung der Love Attitudes Scale; nach der Beschreibung einer taiwanesischen Veröffentlichung stellten Hendrick, Hendrick und Dicke eine Fassung mit 24 Aussagen (vier pro Subtyp) und eine mit 18 Aussagen vor, und in der taiwanesischen Stichprobe von 460 ergab sich eine ähnliche Struktur (Huang, 1999).
+[kutatás] Die Items stammen aus einer Kurzform der Love Attitudes Scale. Hendrick, Hendrick und Dicke erstellten zwei Kurzformen: eine mit 24 Items (vier pro Stil) und eine mit 18 Items (je drei). Unabhängig von ihnen entwickelte Huang (1999) mit 460 taiwanischen Studierenden eine 18-Item-Form, und die Struktur fiel ähnlich aus.
 
 [magyarázat] Es ist ein bekannter Rahmen, aber eine ungarischsprachige Validierung habe ich nicht gefunden, und der auf der Oberfläche laufende Text ist eine eigene Übersetzung ohne Referenzwerte.
 
@@ -43,9 +42,7 @@ Es kommen mehrere Erklärungen in Frage, und es kann auch sein, dass keine zu di
 
 [kutatás] In einer guatemaltekischen Dorfstichprobe (81 Personen) erzielten Männer einen signifikant höheren Ludus-Wert als Frauen (Parra et al., 1998). Nach einer italienischen Stichprobe (1101 Personen) waren Männer ludischer und agapischer (Benfante et al., 2024).
 
-[magyarázat] Der Geschlechtsunterschied fällt je nach Studie unterschiedlich aus, und wir wissen nicht, wie viel davon Sozialisation und wie viel Eigenart der Messung ist. Auf individueller Ebene bedeutet er nichts.
-
-[kutatás] Williams und Schill fanden bei 79 Männern und 79 Frauen, dass Frauen mit selbstschädigenden Persönlichkeitsmerkmalen ihre Art zu lieben eher als spielerisch und weniger romantisch eingebunden beschrieben (Williams und Schill, 1994).
+[magyarázat] Der Geschlechtsunterschied bedeutet auf individueller Ebene nichts. Die Struktur der Skala fiel bei taiwanischen Studierenden ähnlich aus wie bei amerikanischen (Huang, 1999); wie akzeptiert ein ludischer Stil ist, kann von Kultur zu Kultur verschieden sein.
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -73,11 +70,13 @@ Hinter Ludus steht oft, die Eigenständigkeit zu bewahren und Verletzlichkeit zu
 
 **Freundschaft.** Unter Freunden ist Ludus selten ein Thema, aber auch dort können halb Ausgesprochenes das Vertrauen abnutzen.
 
+**Wenn dein Partner oder deine Partnerin der ludische Typ ist.** Wenn dich das betrifft: Das „nur ein Spiel" kann bei dir Unsicherheit, Eifersucht oder Kränkung auslösen, während der andere nicht aus böser Absicht spielt. Du musst nicht entscheiden, ob er oder sie schlecht ist. Sag konkret, was wehtut (zum Beispiel „wenn du etwas verheimlichst, weiß ich nicht, was ich erwarten soll"), frag, was er oder sie über Offenheit denkt, und einigt euch auf gemeinsame Regeln. Wenn das nicht klappt oder dein Vertrauen anhaltend leidet, könnt ihr es in Paar- oder Einzeltherapie gemeinsam durchgehen.
+
 **Gesundheit.** Wenn das Beziehungsspiel mit riskantem Verhalten einhergeht (zum Beispiel Sex ohne Schutz), ist es auch eine gesundheitliche Frage: Darüber lohnt es sich, mit einer Fachperson zu sprechen.
 
 ## Stärken und blinde Flecken
 
-*Stärken.* Eine spielerische Haltung kann Leichtigkeit, Humor und Flexibilität bringen und vor verkrampfter Abhängigkeit schützen. Wer so liebt, klammert selten und verkraftet eine Trennung leicht.
+*Stärken.* Eine spielerische Haltung kann Leichtigkeit, Humor und Flexibilität bringen und vor klammernder Abhängigkeit schützen. [magyarázat] Wer so liebt, hält oft weniger verkrampft fest und kann eine Trennung leichter verkraften; Hammock und Richardson (2011) fanden bei der Trennung positive Gefühle, doch das gilt nicht für alle.
 
 *Blinde Flecken.* Geheimhaltung zehrt Vertrauen auf, wenn der Partner etwas anderes erwartet. Abstandhalten kann isolieren, und die Gefühle des anderen werden durch das „Spiel“ leicht verharmlost.
 
@@ -89,7 +88,9 @@ Hinter Ludus steht oft, die Eigenständigkeit zu bewahren und Verletzlichkeit zu
 
 **Ludus und offene Beziehung.** Vereinbarte, allen bekannte Offenheit unterscheidet sich von Geheimhaltung. Die Aussagen der Skala fragen auch nach Geheimhaltung, deshalb ist sie nicht identisch mit der offenen, gemeinsam gewählten Form.
 
-**Ludus und Persönlichkeitsstörung.** Ein hoher Wert ist keine Diagnose.
+**Ludus und Manipulativität.** Die Ludus-Items handeln von Geheimhaltung und Spiel, nicht davon, andere gezielt auszunutzen. Die Merkmale der Dunklen Triade (Narzissmus, Machiavellismus, Psychopathie) lassen sich mit einem eigenen Instrument messen; in einer Befragung von 1101 Personen erzielten Verheiratete und Zusammenlebende bei allen drei Maßen der Dunklen Triade und auch bei Ludus niedrigere Werte als Singles (Benfante et al., 2024). Das ist ein durchschnittlicher Unterschied zwischen Beziehungsstatus und bedeutet nicht, dass ein ludischer Mensch manipulativ ist. Laut Williams und Schill (1994) waren Menschen mit selbstschädigenden Merkmalen weniger sicher gebunden; der spielerische Liebesstil ging in dieser Studie nur bei einem Geschlecht damit einher und lässt sich daher nicht verallgemeinern. Ein hoher Ludus-Wert ist weder eine Diagnose noch ein Charakterfehler.
+
+**Vereinbarte Offenheit und Geheimhaltung.** Wenn Partner gemeinsam und offen eine freiere Beziehung wählen, ist der Begriff „Geheimnis" ein anderer: Es wird nichts verborgen. Die Grenze liegt darin, ob alle davon wissen und zugestimmt haben. Die Ludus-Items fragen nach Verheimlichung, daher bedeutet eine offene Vereinbarung keinen hohen Wert, eine verheimlichte aber schon.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
@@ -97,7 +98,7 @@ Die Bandgrenzen sind eigene Entscheidungen der Seite; sie stützen sich nicht au
 
 **Sehr niedrig oder niedrig (unter 3).** Spielerisches, ein geheimer Bereich und freie Bewegung kennzeichnen deine Beziehung gerade kaum. Der Grund kann ein Bedürfnis nach Transparenz sein, aber auch Angst vor Geheimnissen.
 
-**Mittel (3–4).** Einige Aussagen treffen auf dich zu, einige nicht. Viele haben etwas, das sie für sich behalten, und das ist in Ordnung.
+**Mittel (3–4).** Einige Items treffen auf dich zu, andere nicht.
 
 **Hoch oder sehr hoch (über 4).** Es kann sein, dass dich die Beziehung wenig bindet oder dass es viele Bereiche gibt, die du nicht teilst. Das ist kein moralisches Urteil. Es lohnt sich zu überlegen, was dein Partner darüber denkt und wie gemeinsam diese Vorstellung ist.
 

@@ -2,14 +2,13 @@
 id: des.ABS
 title: Absorption
 ---
-
 ## Kurz gefasst {r}
 
 [példa] Du startest eine Folge einer Serie „nur für eine Folge", und als du aufblickst, ist es draußen dunkel, der Tee ist kalt geworden, und dein Handy zeigt drei Nachrichten. Oder du versinkst im Bus in einem Gedanken und fährst eine Haltestelle zu weit.
 
 [modell] Die Absorptions-Subskala des DES-II ist der Durchschnitt von neun Aussagen. Sie fragt, in wie viel Prozent der Zeit du so tief in einen Film, einen Gedanken oder eine Fantasie versinkst, dass die Umgebung verblasst. Der Wert zwischen 0 und 100 zeigt die Häufigkeit des Versinkens, nicht seine Qualität.
 
-[magyarázat] Von den drei DES-Subskalen ist diese die am wenigsten beunruhigende: Viele kennen sie als natürliche Begleiterin von Konzentration und Vorstellungskraft. Ein hoher Wert bedeutet für sich genommen keine Störung und ist oft gerade ein Zeichen einer reichen Innenwelt.
+[magyarázat] Von den drei DES-Subskalen gilt diese am häufigsten als alltäglich: Viele kennen sie als natürlichen Teil von Konzentration und Vorstellungskraft. Ein hoher Wert bedeutet für sich genommen keine Störung und ist oft harmlos, manchmal sogar Zeichen einer reichen Innenwelt. Nicht jedes Item ist jedoch so: Einige (lebhaftes Wiedererleben, Vermischung von Erinnerung und Traum, ein vertrauter Ort, der fremd wirkt) fragen nach etwas anderem als dem Versinken in einem Film.
 
 Ein wichtiger Unterschied ist, ob du nach dem Versinken frischer oder müder bist und ob du von allein wieder herauskommst.
 
@@ -19,15 +18,17 @@ Ein wichtiger Unterschied ist, ob du nach dem Versinken frischer oder müder bis
 
 Sie besteht aus neun Aussagen: abschweifende Aufmerksamkeit im Gespräch, lebhaftes Erinnern, Unsicherheit zwischen Erinnerung und Traum, Versinken in einem Film oder einer Fantasie, Zeitverlust beim Starren, Mit-dir-selbst-Sprechen wie mit einem anderen Menschen und schwierige Dinge, die „von selbst" gehen. In Zehnerschritten gibst du zwischen 0 und 100 % an, für welchen Teil der Zeit es zutrifft. Die Subskala ist der Durchschnitt der neun Antworten.
 
-Das DES-II wurde von Carlson und Putnam entwickelt. Die Plattform kennzeichnet einen Durchschnitt unter 15 als niedrig und über 30 als hoch; das sind lokale Übereinkünfte, keine veröffentlichten klinischen Grenzwerte. Eine Validierung der ungarischen Fassung habe ich nicht gefunden, und das Instrument ist nicht diagnostisch.
+Der DES-II wurde von Carlson und Putnam entwickelt. Für die Absorptions-Subskala gibt es keinen veröffentlichten Grenzwert; die Bereiche unter 15, 15–29 und ab 30 sind eine orientierende, lokale Einteilung. Eine Validierung der ungarischen Fassung haben wir nicht gefunden, und das Instrument ist nicht diagnostisch.
 
-Sie sieht nicht, ob dein Versinken Genuss oder Flucht ist, und sie sagt nichts über deine Vergangenheit. Ein Nachmittag mit einem guten Buch gibt genauso Punkte wie ein hilfloses Ausfallen.
+Bei den Items 14, 15 und 16 lohnt es sich innezuhalten: Sie fragen nach lebhaftem Wiedererleben, der unsicheren Grenze zwischen Erinnerung und Traum und der Fremdheit eines vertrauten Ortes, was mehr als bloßes Versinken ist. Der Absorptionsmittelwert ist Teil des gesamten DES-II-Mittelwerts, das vollständige Bild entsteht aber zusammen mit den Subskalen Amnesie und Depersonalisation.
+
+Sie kann nicht erkennen, ob dein Versinken Freude oder Flucht ist, und sagt nichts über deine Vergangenheit aus.
 
 ## Wie es funktioniert {d}
 
 [modell] Die Aufmerksamkeit arbeitet wie ein enger Scheinwerfer: Wenn er etwas beleuchtet, tritt der Rest in den Hintergrund. Bei Absorption ist dieses Licht besonders stark und anhaltend, und Signale der Außenwelt (dein Name, ein Geräusch, das Vergehen der Zeit) dringen weniger durch.
 
-[kutatás] In der zweiwöchigen Tagebuchstudie von Soffer-Dudek (2017), die Studierende täglich ausfüllten, zeigte die Absorption einen eigenständigen Zusammenhang mit Zwangssymptomen, und an den Tagen, an denen sie stärker war, waren auch Stress und Zwangssymptome höher. Nach der zeitlichen Analyse ging die Absorption dem Anstieg der Zwangssymptome voraus. Die Autorin bringt deshalb ins Spiel, dass sie nicht immer als „harmloses" Phänomen gelten kann.
+[kutatás] In der Studie von Soffer-Dudek (2017) füllten 184 Studierende Fragebögen aus, 78 von ihnen führten zusätzlich 14 Tage lang ein Tagebuch; Absorption zeigte einen eigenständigen Zusammenhang mit Zwangssymptomen, und an Tagen, an denen sie stärker war, waren auch Stress und Zwangssymptome höher. Die zeitliche Analyse zeigte, dass Absorption Anstiegen der Zwangssymptome tendenziell vorausging. Die Autorin fordert Studien an klinischen Stichproben, um zu entscheiden, ob Absorption als „nicht pathologisch" gelten kann.
 
 [magyarázat] Das Versinken kann also belohnend sein, in einer stressigen Zeit aber auch zum Fluchtweg werden. Welches von beiden geschieht, ist eine Frage der Situation und des Menschen.
 
@@ -37,7 +38,7 @@ Den Ursprung zeigt der Fragebogen nicht, und mehrere Erklärungen können gleich
 
 [modell] Mögliche Wege: eine natürliche Neigung zur Vorstellungskraft und zu tiefer Aufmerksamkeit; eine Kindheit, die auf kreativem oder einsamem Spiel aufbaute; emotionale Überlastung, bei der das Versinken beruhigt; Müdigkeit und Schlafmangel, bei denen die Aufmerksamkeit leichter „wegkippt"; neurodivergente Aufmerksamkeit.
 
-[kutatás] In der Untersuchung von Giesbrecht u. a. (2007) mit etwa tausend Studierenden und klinischen Gruppen hing der Taxon-Wert des DES weniger stark mit Absorption und Fantasieneigung zusammen als der ursprüngliche DES, und es wurde gezeigt, dass auch Berichte über Misshandlung in der Kindheit ihn nicht ausschließlich erklären. Perona-Garcelán u. a. (2014) fanden in einer Stichprobe von 318 Personen einen positiven Zusammenhang von Kindheitstraumata, Absorption und Depersonalisation und einen negativen mit Achtsamkeit.
+[kutatás] In der Studie von Giesbrecht et al. (2007) mit 930 Studierenden und fünf kleineren, teils klinischen Gruppen hing der DES-„Taxon"-Wert in geringerem Maß mit Absorption und Fantasieversunkenheit zusammen als die ursprüngliche DES. In allen Gruppen außer bei gesunden Erwachsenen wurde ein beträchtlicher Anteil der Personen dem Taxon zugeordnet, weshalb die Autoren bezweifeln, dass das Taxon pathologische Dissoziation zuverlässig anzeigt; der Wert hing zudem nicht ausschließlich mit Berichten über sexuellen Missbrauch in der Kindheit zusammen. In einer Stichprobe von 318 gesunden Personen fanden Perona-Garcelán et al. (2014) einen positiven Zusammenhang zwischen Kindheitstraumata und Absorption bzw. Depersonalisation sowie einen negativen zwischen Achtsamkeit und Absorption bzw. Depersonalisation.
 
 [magyarázat] Das sind Zusammenhänge auf Gruppenebene. Keiner davon behauptet, dass dein Versinken aus irgendeinem Ereignis der Kindheit stammt.
 
@@ -90,6 +91,8 @@ Aufrechterhaltender Kreislauf: Stress führt ins Versinken, die verlorene Zeit v
 
 **Amnesie-Subskala.** Hier entsteht die Gedächtnislücke nicht durch fehlende Aufmerksamkeit, sondern durch tatsächlich fehlende Erinnerung. Siehe des.AMN.
 
+**Maladaptives Tagträumen.** Wenn das Fantasieren täglich Stunden einnimmt, schwer zu beenden ist und schulische, berufliche oder soziale Aufgaben darunter leiden, nennt die Fachliteratur das „maladaptives Tagträumen" (maladaptive daydreaming). In einer Studie mit 447 Personen hingen die Werte einer 14-Item-Skala mit dissoziativer Absorption, Zwangsgedanken und Aufmerksamkeitsproblemen zusammen, weniger mit psychotischen Symptomen (Somer et al., 2016). Das misst ein eigener Fragebogen, nicht die DES, und auch dieser diagnostiziert nicht. Ilonas Fall kommt dem nahe, aber ein Einzelfall sagt nichts über den Zustand aus. **Wann geht es in ein anderes Erleben über?** Wenn du dich dabei von deinem Körper oder der Welt entfernt fühlst (du siehst dich von außen, die Umgebung wirkt unwirklich), ist das keine Absorption, sondern Depersonalisation oder Derealisation; dann helfen das Kapitel des.DPD und eine Fachperson.
+
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Die folgenden Bereiche sind nur lokale Einteilungen dieser Seite für den Durchschnitt.
@@ -100,7 +103,7 @@ Die folgenden Bereiche sind nur lokale Einteilungen dieser Seite für den Durchs
 
 **Hoch (30 oder mehr).** Das Versinken ist für einen erheblichen Teil der Zeit typisch. Für sich genommen ist es keine Störung, aber es lohnt sich zu schauen, ob es angenehm ist und im Alltag keine Probleme macht.
 
-[kutatás] In der Zusammenfassung von Lyssenko u. a. (2018) lag der DES-Durchschnitt in den meisten psychiatrischen Gruppen über 15, deshalb kann diese Zahl nicht unterscheiden, wer Schwierigkeiten hat.
+[kutatás] In der zusammenfassenden Analyse von Lyssenko et al. (2018) lag der DES-Mittelwert in den meisten psychiatrischen Gruppen über 15 (am niedrigsten bei bipolaren Störungen, 14,8); daher eignet sich 15 nicht als diagnostischer Grenzwert.
 
 ## Fallbeispiele
 
@@ -189,7 +192,15 @@ Schreib nach jedem längeren Versinken einen Satz darüber, wovor du geflohen bi
 
 *Pass auf:* Kritisiere nicht, beobachte nur.
 
-### 4. Eine Pause für die Aufmerksamkeit
+### 4. Sicherheitscheck vor dem Fahren
+
+*Ziel:* Aufmerksamkeitsaussetzern vorbeugen, wenn du fährst oder Maschinen bedienst. *Zeit:* vor jeder längeren Fahrt.
+
+Schlafe ausreichend, plane mindestens alle zwei Stunden eine Pause ein, und wenn deine Aufmerksamkeit „davonschwebt", halte an einem sicheren Ort an, lüfte und bewege dich ein paar Minuten. Verlass dich nicht auf Kaffee oder Radio.
+
+*Pass auf:* Wenn Aussetzer unterwegs mehrfach vorkommen oder du dich an die gefahrene Strecke nicht erinnerst, setz dich nicht wieder ans Steuer, bevor du mit einer Ärztin oder einem Arzt gesprochen hast.
+
+### 5. Pause für die Aufmerksamkeit
 
 *Ziel:* die müde Aufmerksamkeit wiederherstellen. *Zeit:* eine Woche.
 

@@ -116,8 +116,8 @@ export const sourcesData8={
   2023
  ],
  "positive": [
-  "Interventions fostering strengths and virtues",
-  "21 áttekintés összegzése",
+  "Cebolla és mtsai · Interventions fostering strengths and virtues",
+  "Szisztematikus áttekintés RCT-kről (162 RCT, 33 032 fő)",
   "40825671",
   2025
  ],
@@ -506,7 +506,7 @@ export const sourcesData8={
   2004
  ],
  "poropat2009": [
-  "Poropat és mtsai · A meta-analysis of the five-factor model of personality and academic performance",
+  "Poropat · A meta-analysis of the five-factor model of personality and academic performance",
   "Metaanalízis",
   "19254083",
   2009
@@ -2043,7 +2043,7 @@ export const sourcesData8={
  ],
  "sofferdudek2017": [
   "Soffer-Dudek · Daily Elevations in Dissociative Absorption and Depersonalization in a Nonclinical Sample Are Related to Daily Stress and Psychopathological Symptoms",
-  "Naplóvizsgálat (184 egyetemista, 14 nap)",
+  "Naplóvizsgálat (184 egyetemista, ebből 78 14 napos naplóval)",
   "29087250",
   2017
  ],
@@ -2058,6 +2058,12 @@ export const sourcesData8={
   "Keresztmetszeti vizsgálat (318 fő)",
   "24377971",
   2014
+ ],
+ "somer2016": [
+  "Somer és mtsai · Development and validation of the Maladaptive Daydreaming Scale (MDS)",
+  "Mérőeszköz-vizsgálat (447 fő, 45 ország)",
+  "26707384",
+  2016
  ],
  "rotenstein2018": [
   "Rotenstein és mtsai · Prevalence of Burnout Among Physicians: A Systematic Review",
@@ -4347,7 +4353,7 @@ export const sourcesData8={
  ],
  "lee2014": [
   "Lee és Kim · Cross-cultural adaptation, reliability, and validity of the revised korean version of ruminative response scale",
-  "Pszichometriai vizsgálat (koreai RRS)",
+  "Pszichometriai vizsgálat (koreai RRS-R, 79 depressziós beteg)",
   "24605125",
   2014
  ],

@@ -2,6 +2,14 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.68 – Lektori javítások (08. csomag)
+
+- **Fejezetek (9):** asrs.partB, des.ABS, grit.PE, las.ludus, obgy.HI, rrs.brood, smi.happy, via.beauty, ysq.ds – a lektori észrevételek javítása és a javasolt bővítések megírása. Szószám a `node tools/content-audit.mjs` kimenete szerint (rövid / részletes / mély): asrs.partB 92/598/1243, des.ABS 155/803/1807, grit.PE 141/680/1603, las.ludus 137/811/1922, obgy.HI 145/828/1669, rrs.brood 129/826/1887, smi.happy 175/1364/3357, via.beauty 128/813/1875, ysq.ds 152/1169/3381.
+- **Források:** a PubMed-absztraktok alapján javított állítások (pl. Soffer-Dudek, Giesbrecht, Lyssenko, Credé, Rimfeld, Breines és Chen, Limburg, May és mtsai); egy új forrás (`somer2016`), három címke/típus javítva, 35 forrásnál új `claimCheck`. Egy nem forrásolható olasz YSQ-vizsgálat törölve a ysq.ds fejezetből.
+- **des.ABS / `content/funkcio.mjs`:** csak a `totalBand` leírószövege változott (pontozás és sávhatár nem): a 15 helyi, tájékozódó határ; a 30-as szűrőértéket publikált vizsgálat használta (Carlson és mtsai, 1993), „a helyi fordítás nem validált”, nem diagnózis.
+- **Fordítások:** az en/de változat mind a 9 fejezetnél szerkezetileg egyezik a magyarral. Az új és erősen módosult egységek gépi fordítással készültek; a kisebb módosítású egységek régi fordítása marad (elavult lehet): asrs 5, ABS 7, grit 6, ludus 19, obgy 17, rrs 8, smi 18, via 7, ysq 12 egység.
+- **Nem változott:** pontozás, kérdések, VERSION; az ábrajavaslatok külön listába kerültek, nem készültek el.
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

@@ -5,7 +5,7 @@ instrument: des
 tier: B
 status: mintafejezet
 review: nincs
-sources: [lyssenko2018, giesbrecht2007, kate2020, sofferdudek2017, peronagarcelan2014]
+sources: [lyssenko2018, giesbrecht2007, kate2020, sofferdudek2017, peronagarcelan2014, somer2016]
 related: [des.AMN, des.DPD, bf.O, bf.N, ders.aware, cbi.P]
 updated: 2026-12-15
 ---
@@ -16,7 +16,7 @@ updated: 2026-12-15
 
 [modell] A DES-II abszorpció-alskálája kilenc állítás átlaga. Azt kérdezi, az idő hány százalékában merülsz el annyira egy filmben, gondolatban vagy fantáziában, hogy a környezet elhalványul. A 0–100 közötti érték a belemerülés gyakoriságát jelzi, nem a minőségét.
 
-[magyarázat] Ez a három DES-alskála közül a legkevésbé aggasztó: sokan a koncentráció és a képzelet természetes velejárójaként ismerik. A magas érték önmagában nem jelent zavart, és sokszor éppen a gazdag belső világ jele.
+[magyarázat] Ez a három DES-alskála közül a leggyakrabban hétköznapinak tartott: sokan a koncentráció és a képzelet természetes velejárójaként ismerik. A magas érték önmagában nem jelent zavart, és gyakran ártalmatlan, akár a gazdag belső világ jele is lehet. Nem minden tétel ilyen azonban: néhány (az élénk újraélés, az emlék és az álom összekeveredése, az ismerős hely idegennek tűnése) mást kérdez, mint a filmbe merülés.
 
 Fontos különbség, hogy az elmerülés után frissebb vagy fáradtabb vagy, és hogy magadtól ki tudsz-e jönni belőle.
 
@@ -24,19 +24,21 @@ Fontos különbség, hogy az elmerülés után frissebb vagy fáradtabb vagy, é
 
 ## Mit mér a skála, és mit nem {d}
 
-Kilenc állítás alkotja: elsodródó figyelem beszélgetés közben, élénk felidézés, bizonytalanság emlék és álom között, belefeledkezés filmbe vagy fantáziába, bámulás közbeni időkiesés, magadhoz mint másik emberhez szólás, és a nehéz dolgok „magától" menése. Tízes lépésekben, 0–100% között jelölöd, az idő mekkora részére igaz. Az alskála a kilenc válasz átlaga.
+Kilenc állítás alkotja: elsodródó figyelem beszélgetés közben, élénk felidézés, bizonytalanság emlék és álom között, ismerős hely idegennek tűnése, belefeledkezés filmbe vagy fantáziába, bámulás közbeni időkiesés, magadhoz mint másik emberhez szólás, és a nehéz dolgok „magától" menése. Tízes lépésekben, 0–100% között jelölöd, az idő mekkora részére igaz. Az alskála a kilenc válasz átlaga.
 
-A DES-II-t Carlson és Putnam dolgozta ki. A felület 15 alatt alacsonynak, 30 fölött magasnak jelöli az átlagot, ezek helyi megegyezések, nem publikált klinikai határértékek. A magyar változat validációját nem találtam, és az eszköz nem diagnosztikus.
+A DES-II-t Carlson és Putnam dolgozta ki. Az abszorpció-alskálára nincs publikált határérték; a 15 alatti, 15–29 és 30-tól induló sáv tájékozódó, helyi beosztás. A magyar változat validációját nem találtuk meg, és az eszköz nem diagnosztikus.
 
-Azt nem látja, hogy a belemerülésed öröm vagy menekülés, és a múltadról sem állít semmit. Egy jó könyv mellett eltöltött délután ugyanúgy pontot ad, mint a tehetetlen kiesés.
+A 14., 15. és 16. tételnél érdemes megállni: ezek az élénk újraélésről, az emlék és az álom bizonytalan határáról és az ismerős hely idegenségéről kérdeznek, ami már nem csak elmélyülés. Az abszorpció átlaga a DES-II teljes átlagának része, de a teljes kép az amnézia- és a deperszonalizáció-alskálával együtt rajzolódik ki.
+
+Azt nem látja, hogy a belemerülésed öröm vagy menekülés, és a múltadról sem állít semmit.
 
 ## Hogyan működik {d}
 
 [modell] A figyelem szűk reflektorként működik: ha valamire rávilágít, a többi háttérbe kerül. Abszorpciónál ez a fény különösen erős és tartós, a külvilági jelek (a neved, a hang, az idő múlása) kevésbé jutnak át.
 
-[kutatás] Soffer-Dudek (2017) kéthetes naplóvizsgálatában, amelyet egyetemisták töltöttek ki naponta, az abszorpció a kényszeres tünetekkel mutatott önálló kapcsolatot, és azokon a napokon, amikor erősebb volt, a stressz és a kényszeres tünetek is magasabbak voltak. Az időbeli elemzés szerint az abszorpció megelőzte a kényszeres tünetek emelkedését. A szerző ezért felveti, hogy nem biztos, hogy mindig „ártalmatlan" jelenségnek tekinthető.
+[kutatás] Soffer-Dudek (2017) vizsgálatában 184 egyetemista töltött ki kérdőíveket, közülük 78-an 14 napon át naplót is vezettek; az abszorpció a kényszeres tünetekkel mutatott önálló kapcsolatot, és azokon a napokon, amikor erősebb volt, a stressz és a kényszeres tünetek is magasabbak voltak. Az időbeli elemzés szerint az abszorpció hajlamos volt megelőzni a kényszeres tünetek emelkedését. A szerző klinikai mintájú vizsgálatokat sürget annak eldöntésére, hogy az abszorpció „nem kórosnak" tekinthető-e.
 
-[magyarázat] A belemerülés tehát lehet jutalmazó, de stresszes időszakban menekülési útvonallá is válhat. Hogy melyik történik, az helyzet és ember kérdése.
+[magyarázat] A belemerülés lehet jutalmazó, de stresszes időszakban menekülési útvonallá is válhat; hogy melyik, az helyzet és ember kérdése.
 
 ## Honnan alakulhat ki {d}
 
@@ -44,9 +46,9 @@ Az eredetet a kérdőív nem láttatja, és több magyarázat is egyszerre állh
 
 [modell] Lehetséges útvonalak: természetes hajlam a képzeletre és a mély figyelemre; kreatív vagy magányos játékra épülő gyerekkor; érzelmi túlterhelés, amikor a belemerülés megnyugtat; fáradtság és alváshiány, amikor a figyelem könnyebben „leesik"; neurodiverz figyelemműködés.
 
-[kutatás] Giesbrecht és mtsai (2007) mintegy ezer egyetemista és klinikai csoportok vizsgálatában a DES taxon-pontszáma kevésbé függött össze az abszorpcióval és a fantáziába merüléssel, mint az eredeti DES, és kimutatták, hogy a gyerekkori bántalmazásról szóló beszámolók sem magyarázzák kizárólagosan. Perona-Garcelán és mtsai (2014) 318 fős mintában a gyerekkori traumák, az abszorpció és a deperszonalizáció pozitív, a mindfulness pedig negatív kapcsolatát találták.
+[kutatás] Giesbrecht és mtsai (2007) 930 egyetemista és öt kisebb, részben klinikai csoport vizsgálatában a DES „taxon”-pontszáma kisebb mértékben függött össze az abszorpcióval és a fantáziába merüléssel, mint az eredeti DES. Az egészséges felnőttek kivételével minden csoportban jelentős arányban sorolták a személyeket a taxonba, ezért a szerzők kétségesnek tartják, hogy a taxon megbízhatóan jelzi a kóros disszociációt; a pontszám pedig nem kizárólag a gyerekkori szexuális bántalmazásról szóló beszámolókkal függött össze. Perona-Garcelán és mtsai (2014) 318 egészséges személyből álló mintában a gyerekkori traumák és az abszorpció, illetve a deperszonalizáció között pozitív, a mindfulness és az abszorpció, illetve a deperszonalizáció között negatív kapcsolatot találtak.
 
-[magyarázat] Ezek csoportszintű kapcsolatok. A te belemerüléseidről egyik sem állítja, hogy valamilyen gyerekkori eseményből erednének.
+[magyarázat] Ezek csoportszintű kapcsolatok; a te belemerüléseidről egyik sem állítja, hogy gyerekkori eseményből erednének.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -95,7 +97,9 @@ Fenntartó kör: a stressz elmerülésbe visz, az elveszett idő bűntudatot és
 
 **Deperszonalizáció.** Ott az az érzés, hogy kívülről nézed magad, vagy a világ nem valóságos. Lásd des.DPD.
 
-**Amnézia-alskála.** Az emlékkiesés itt nem a figyelem hiányából ered, hanem tényleges memóriahiányból. Lásd des.AMN.
+**Amnézia-alskála.** Az emlékkiesés itt nem a figyelem elterelődéséből ered, hanem emlékrögzítési vagy előhívási kiesésből. Lásd des.AMN.
+
+**Maladaptív szárnyalás.** Ha a fantáziálás napi órákat visz el, nehéz abbahagyni, és az iskolai, munkahelyi vagy társas teendők látják kárát, a szakirodalom „maladaptív szárnyalásnak" (maladaptive daydreaming) nevezi. Egy 447 fős vizsgálatban kidolgozott, 14 tételes skála pontszámai összefüggtek a disszociatív abszorpcióval, a kényszeres gondolatokkal és a figyelemzavarral, a pszichotikus tünetekkel kevésbé (Somer és mtsai, 2016). Ezt külön kérdőív méri, nem a DES, és az sem diagnosztizál. Ilona esete közel áll ehhez, de egy eset nem mond ki semmit az állapotról. **Mikor lép át más élménybe?** Ha közben a testedtől vagy a világtól eltávolodást érzed (kívülről látod magad, a környezet valószerűtlen), az nem belemerülés, hanem deperszonalizáció vagy derealizáció; ilyenkor a des.DPD fejezet és szakember segít.
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -107,7 +111,7 @@ Az alábbi sávok csak a felület helyi beosztásai az átlagra.
 
 **Magas (30 vagy több).** A belemerülés az idő jelentős részében jellemző. Önmagában nem rendellenesség, de érdemes megnézni, kellemes-e, és nem okoz-e gondot a mindennapokban.
 
-[kutatás] Lyssenko és mtsai (2018) összesítésében a DES átlag a legtöbb pszichiátriai csoportban 15 fölött volt, ezért ez a szám nem tudja elkülöníteni, kinek van nehézsége.
+[kutatás] Lyssenko és mtsai (2018) összesítésében a DES átlaga a legtöbb pszichiátriai csoportban 15 fölött volt (a legalacsonyabb a bipoláris zavaroknál, 14,8), ezért a 15 nem alkalmas diagnosztikus határnak.
 
 ## Esetek
 
@@ -117,7 +121,7 @@ Eszter, Bálint és Ilona nem létező szereplők. Három kitalált kép az elme
 
 Eszter órákra eltűnik egy-egy projektben, és a kollégák azt mondják, „ha dolgozik, mintha ott sem lenne". Szereti ezt az állapotot, de a párja panaszkodik, hogy vacsoránál sem hallja meg.
 
-[példa] Eszternél a munkához kötött elmélyülés érték, a társas helyzetben viszont átjáró hiányzik.
+[példa] Eszternél a munkához kötött elmélyülés érték, a társas helyzetben viszont nincs átjárás a munkából a vacsoraasztalhoz.
 
 > „Mi segítene, hogy a vacsoránál is itt legyél?"
 > „Ha beállítanék egy telefonos csengőt hétre."
@@ -196,7 +200,15 @@ Minden hosszabb elmerülés után írj egy mondatot arról, mi elől menekülté
 
 *Vigyázz:* ne bírálj, csak figyelj.
 
-### 4. A figyelem pihenője
+### 4. Vezetés előtti biztonsági próba
+
+*Cél:* a figyelem kiesésének megelőzése, ha vezetsz vagy gépet kezelsz. *Idő:* minden hosszabb út előtt.
+
+Aludj eleget, tervezz be pihenőt legalább kétóránként, és ha a figyelmed „elszáll", állj meg biztonságos helyen, szellőztess, mozogj pár percet. Ne a kávéra vagy a rádióra hagyatkozz.
+
+*Vigyázz:* ha az út közbeni kiesés többször előfordul, vagy nem emlékszel a megtett szakaszra, ne ülj újra volán mögé, amíg orvossal nem beszéltél.
+
+### 5. A figyelem pihenője
 
 *Cél:* a fáradt figyelem helyreállítása. *Idő:* egy hét.
 
@@ -210,8 +222,8 @@ Keress háziorvost vagy pszichológust, ha az elmerülés olyankor jön, amikor 
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Öt munkára támaszkodtam. Lyssenko és mtsai (2018) 216 vizsgálatot összegeztek a DES átlagairól különböző diagnosztikus csoportokban (15 219 fő). Giesbrecht és mtsai (2007) a DES taxon-változatát vizsgálták a fantáziahajlammal összevetve. Kate és mtsai (2020) 98 egyetemi mintát elemeztek, és az országok közötti nagy eltérésre hívták fel a figyelmet. Soffer-Dudek (2017) a napi stressz és az abszorpció kapcsolatát követte. Perona-Garcelán és mtsai (2014) a mindfulness és az abszorpció összefüggését írták le.
+[kutatás] Hat munkára támaszkodunk. Lyssenko és mtsai (2018) 216 vizsgálatot összegeztek a DES átlagairól különböző diagnosztikus csoportokban (15 219 fő). Giesbrecht és mtsai (2007) a DES taxon-változatát vizsgálták a fantáziahajlammal összevetve. Kate és mtsai (2020) 98 egyetemi mintát elemeztek, és az országok közötti nagy eltérésre hívták fel a figyelmet. Soffer-Dudek (2017) a napi stressz és az abszorpció kapcsolatát követte. Perona-Garcelán és mtsai (2014) a mindfulness és az abszorpció összefüggését írták le. Somer és mtsai (2016) a maladaptív szárnyalás mérésére kidolgozott skála fejlesztését mutatták be.
 
 [magyarázat] A kutatások jórészt egyetemisták és klinikai csoportok önbeszámolóira épülnek, kapcsolatot írnak le, nem ok-okozatot.
 
-Ami hiányzik: kilenc tétel áll mögötte, a magyar fordítás validációját nem találtam, a sávok helyiek. A DES nem diagnosztizál, és a magas átlag nem bizonyít zavart. Szakértő még nem olvasta át ezt a fejezetet.
+Ami hiányzik: kilenc tétel áll mögötte, a magyar fordítás validációját nem találtuk meg, a sávok helyiek. A DES nem diagnosztizál, és a magas átlag nem bizonyít zavart. Szakértő még nem olvasta át ezt a fejezetet.

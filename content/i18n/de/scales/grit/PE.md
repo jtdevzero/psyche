@@ -2,7 +2,6 @@
 id: grit.PE
 title: Beharrlichkeit der Anstrengung
 ---
-
 ## Kurz gesagt {r}
 
 [példa] In der siebten Woche der Halbmarathon-Vorbereitung regnet es, dein Knie schmerzt, und in der Gruppe sind schon zwei ausgestiegen. Du ziehst die Laufschuhe an, nicht weil du Lust hast, sondern weil du gesagt hast, dass du es durchziehst. Nach dem Zieleinlauf feierst du nicht, du schaust nur nach, was sich hätte verbessern lassen.
@@ -45,18 +44,20 @@ Der Ursprung lässt sich über mehrere Wege verstehen, und der Fragebogen kann k
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
-Hinter der Beharrlichkeit stehen das Bedürfnis nach Kompetenz, Anerkennung und Kontrolle; bei einem hohen Wert fehlt oft die Erlaubnis zur Ruhe. Bei einem niedrigen fehlt Sicherheit: dass ein Misserfolg nicht das Ende der Welt bedeutet.
+[modell] Hinter der Beharrlichkeit stehen das Bedürfnis nach Kompetenz, Anerkennung und Kontrolle; bei einem hohen Wert fehlt oft die Erlaubnis zur Ruhe. Bei einem niedrigen fehlt Sicherheit: dass ein Misserfolg nicht das Ende der Welt bedeutet.
 
 Der innere Konflikt spannt sich bei einem hohen Wert zwischen „noch eine Runde“ und „jetzt ist es genug“, bei einem niedrigen zwischen „ich möchte“ und „ich fürchte, es gelingt nicht“.
 
 ## Typische automatische Gedanken
 
 **Bei einem hohen Wert:**
+
 - „Ich darf nicht aufhören, was ich angefangen habe.“
 - „Ich ruhe mich aus, wenn es fertig ist.“
 - „Wenn ich aufgebe, ist das Schwäche.“
 
 **Bei einem niedrigen Wert:**
+
 - „Es wird sowieso nicht klappen.“
 - „Das ist zu schwer, warum soll ich es erzwingen.“
 - „Andere halten es besser aus.“
@@ -85,7 +86,9 @@ Die Probe der Beharrlichkeit sind Ermüdung, langsamer Fortschritt, Kritik und R
 
 ## Abgrenzung
 
-**Gewissenhaftigkeit.** Die beiden überschneiden sich weitgehend (r = 0,53 nach Rimfeld u. a.). Die Gewissenhaftigkeit ist weiter gefasst: Sie bedeutet auch Ordnung, Planung und Vorsicht.
+**Gewissenhaftigkeit.** Beide überlappen weitgehend: Bei 16-jährigen britischen Zwillingen fanden Rimfeld et al. (2016) r = 0,53 und eine genetische Korrelation von 0,86, und Grit trug über die Gewissenhaftigkeit hinaus wenig zur Vorhersage der schulischen Leistung bei. In der zusammenfassenden Analyse von 88 Stichproben durch Credé et al. (2017) war die Korrelation zwischen Grit und Gewissenhaftigkeit ebenfalls sehr stark, und die Autoren stellten Grit als eigenständige Eigenschaft infrage; die Ausdauer der Anstrengung erklärte schulische Leistung jedoch auch nach Kontrolle der Gewissenhaftigkeit. Betrachte diese Skala daher nicht als „besondere Stärke", sondern als ein sehr praktisches Gesicht der Gewissenhaftigkeit. Gewissenhaftigkeit ist breiter: Sie umfasst auch Ordnung, Planung und Vorsicht.
+
+**Anstrengung und Beständigkeit des Interesses.** Die beiden Hälften der Grit-S messen getrennt (siehe grit.CI). Hohe Anstrengung und geringe Beständigkeit des Interesses kann bedeuten, dass du hart arbeitest, aber oft das Ziel wechselst; umgekehrt, dass du lange an einem Interesse festhältst, die Arbeit aber schwer in Gang kommt. Laut Jachimowicz et al. (2018) erfasst die Grit-Skala nur die Ausdauer und sagte Leistung besser voraus, wenn auch die erreichte Leidenschaft gemessen wurde. Die beiden Subskalen zeigen zusammen mehr als jede für sich.
 
 **Perfektionismus.** Perfektionismus handelt auch von der Angst vor Fehlern; die Beharrlichkeit nicht unbedingt.
 
@@ -95,7 +98,7 @@ Die Probe der Beharrlichkeit sind Ermüdung, langsamer Fortschritt, Kritik und R
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Diese drei Bereiche dienen nur der Bequemlichkeit der Oberfläche: Sie teilen den Durchschnitt in Bereiche ein, aber dahinter steht keine mitgeteilte Stichprobe.
+Die Oberfläche gibt diese drei Bereiche für den Gesamtmittelwert an; übertrage sie auf die Subskala Ausdauer nur als Orientierung. Dahinter steht keine Stichprobe.
 
 **Niedrig (unter 3).** Schwierigkeiten bringen dich leichter aus dem Tritt, und das Beenden kann schwerfallen. Das kann auf Erschöpfung, Unsicherheit oder ein als sinnlos empfundenes Ziel hinweisen.
 
@@ -201,4 +204,8 @@ Notiere jede Woche ein Ergebnis, das aus deiner Beharrlichkeit entstanden ist.
 
 [kutatás] Der Text baut auf der Arbeit von Duckworth u. a. (2007) sowie Duckworth und Quinn (2009) auf. Nach der Metaanalyse von Credé u. a. (2017) sagt die Beharrlichkeit der Anstrengung die Leistung stärker voraus als die Konstanz der Interessen und erklärt die schulische bzw. akademische Leistung auch nach Kontrolle der Gewissenhaftigkeit. Poropat (2009) untersuchte den Zusammenhang zwischen Gewissenhaftigkeit und akademischer Leistung. Nach Jachimowicz u. a. (2018) misst die Grit-S die Beharrlichkeit, nicht die Leidenschaft. Zhong u. a. (2018) fanden bei chinesischen Beschäftigten eine Zweifaktorenstruktur (Alpha = 0,75 für die Anstrengung).
 
-Was diese Seite nicht kann: Vier Aussagen sind zu wenig für eine genaue Messung, der ungarische Text ist ungeprüft, die Bereiche sind ausgedacht, und eine Psychologin oder ein Psychologe hat das Kapitel noch nicht gesehen. Sie stellt keine Diagnose. Wenn hartes Arbeiten dich schon bis zur Erschöpfung bringt oder Lust und Ruhe dauerhaft ausbleiben, ist die Hausärztin oder der Hausarzt oder eine Psychologin oder ein Psychologe der nächste Schritt. In einer schlechten Nacht nimmt dich auch die Nummer 116-123 (Ungarn) des Lelki Elsősegély Telefonszolgálat entgegen, bei Lebensgefahr wähle die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+Was diese Seite nicht kann: Vier Items sind zu wenig für eine genaue Messung, der ungarische Text ist ungeprüft, die Bereiche sind lokale Festlegungen, und noch keine Psychologin und kein Psychologe hat das Kapitel gesehen. Sie stellt keine Diagnose.
+
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Wenn harte Arbeit dich schon bis zur Erschöpfung treibt, wenn deine Stimmung und Ruhe lange ausbleiben oder wenn du hinter geringer Ausdauer gedrückte Stimmung oder Interessenverlust spürst, sprich mit einer Hausärztin, einem Hausarzt oder einer Psychologin. Erschöpfung und gedrückte Stimmung sind keine Frage der Willenskraft. In einer schlechten Nacht nimmt der Telefondienst für Seelische Erste Hilfe unter 116-123 ab; bei Lebensgefahr rufe 112 an.

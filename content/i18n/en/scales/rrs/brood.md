@@ -2,7 +2,6 @@
 id: rrs.brood
 title: Brooding (RRS-10, brooding)
 ---
-
 ## In brief {r}
 
 [példa] An acquaintance has not replied to your message, and for the rest of the afternoon this goes round in your head: "What did I do wrong? Why does this always happen to me?" The questions circle and circle, yet no answer comes.
@@ -43,7 +42,7 @@ The questionnaire cannot tell where your tendency to brood comes from. Several p
 
 ## Unmet needs and inner conflict
 
-Behind brooding there is often a need for understanding and a sense of fairness: you would like to know why it happened, so that you can avoid it next time.
+[modell] Behind brooding there is often a need for understanding and a sense of fairness: you would like to know why it happened, so that you can avoid it next time.
 
 One voice whispers: "if I find out the cause, I'll feel relieved". The other: "I've thought it through a thousand times, and it did not get better". It is easy to get stuck between the two.
 
@@ -100,17 +99,17 @@ The maintaining cycle is this: low mood, repeated questions, the mood does not i
 
 **Brooding and self-compassion.** Self-compassion means what tone you take with yourself in times of trouble; it can be the counterpole of brooding.
 
+**Brooding and reflection together.** The app gives both scores, and it is worth reading them together. *High brooding, high reflection:* you think a lot about the low mood, and you also look into what could be done about it; brooding can still be a burden here, but the reflection may show that you are looking for a way out. *High brooding, low reflection:* beside the repeating questions there is little targeted thinking; in that case concrete questions instead of "why" may help (see the exercises). *Low brooding, high reflection:* more targeted thinking, little self-torment. *Both low:* you rarely think long about your low mood. Sütterlin et al. (2012) confirmed that both components exist, but interpreting combinations of the scores is not a research result here, only a reading aid, and it is not diagnostic.
+
 ## Low, medium and high score {d}
 
-We draw no bands, because no cut-off was taken over from a publication. What follows are descriptive reference points, not a ranking and not a diagnosis.
+No cut-off has been published; the bands below are for orientation only, not a ranking and not a diagnosis.
 
 **Low range (around 5–9).** In a low mood you rarely get stuck on "why me?" kinds of questions. This is often a good sign, but it can happen that you rather get distracted and feelings are left out.
 
 **Middle range (around 10–14).** At times brooding drags on. It is worth observing when.
 
 **High range (around 15–20).** In a low mood you often brood, and this is probably a burden. If it has been going on for weeks and disturbs everyday life, it is worth talking to someone. The questionnaire does not reveal the cause.
-
-The numbers are orientation approximations by score range, not published cut-offs.
 
 ## Cases
 
@@ -136,7 +135,7 @@ What this shows is that making the questions concrete can help, but it does not 
 
 ### Tibor, 52, teacher
 
-Since his divorce, Tibor replays his arguments in the evenings. His score is medium, but high in the evening.
+Since his divorce, Tibor replays his arguments every evening. His score is medium, but by his own account the brooding is stronger in the evening than the number shows.
 
 [példa] In Tibor's case brooding grows alongside loneliness: there is no one he could tell.
 
@@ -187,7 +186,15 @@ In a low mood, choose a small task (a walk, a shower, a message) and do it befor
 
 *Note:* do not measure by mood whether it worked. The step taken already counts.
 
-### 3. Sharing
+### 3. Concrete, not general
+
+*Goal:* to move from the abstract level of brooding to the concrete. *Time:* one week, in the evenings.
+
+When the question "why am I like this?" comes, write down what exactly happened: when, where, who said what, and what the first small step is. According to Watkins's (2008) review, the abstract or concrete level of thinking also influences whether a repetitive thought helps or harms.
+
+*Be careful:* this is not therapy but an experiment; if it does not ease, talk to a professional.
+
+### 4. Sharing
 
 *Aim:* to bring the thought loop before an outsider. *Time:* once a week.
 
@@ -200,6 +207,8 @@ Tell someone what is on your mind, and listen to what they see in it.
 If brooding and low mood have lasted for weeks, and your sleep, your interest or your work suffers too, turn to a family doctor, a psychologist or a psychiatrist. If the thought comes that you no longer want to live, or you want to harm yourself, do not stay alone: the Hungarian mental first aid line, Lelki Elsősegély Telefonszolgálat (116-123), is free and always available, and in immediate danger call 112.
 
 ## Literature and limitations {d}
+
+[kutatás] Gender difference: in a study of 159 adolescents, girls reported more brooding and worry, and this explained the gender difference in depressive and anxiety symptoms (Espinosa et al., 2022). This is a group-level result concerning adolescents and cannot be generalised to adults or individuals.
 
 [kutatás] Sources: the original paper on the RRS-10 (Treynor 2003), the response styles theory (Nolen-Hoeksema 1991), its review (Nolen-Hoeksema 2008), the meta-analysis of strategies (Aldao 2010), the constructive and unconstructive forms of repetitive thought (Watkins 2008), the structure of subscales and items in open-access papers (Sütterlin 2012, Whitmer 2012, Lee 2014, Espinosa 2022).
 
