@@ -16,17 +16,15 @@ updated: 2026-12-15
 
 [modell] Az önítélkezés az SCS-SF-ben két állításon alapul: az egyik a hibáiddal és hiányosságaiddal szembeni elutasító, ítélkező hozzáállásra, a másik a nem kedvelt személyiségrészekkel szembeni türelmetlenségre kérdez. A felület ezt nyers átlagként mutatja, 1–5 között, és itt a magas szám jelent több önítélkezést.
 
-[magyarázat] Ez nem azt méri, mennyit hibázol, hanem azt, mit teszel a hibáddal a fejedben. Egyetlen pontszám nem mondja meg, honnan tanultad ezt a hangot, és azt sem, hogy segít-e vagy árt.
+[magyarázat] Ez nem azt méri, mennyit hibázol, hanem azt, mit teszel a hibáddal a fejedben. Egyetlen pontszám nem mondja meg, honnan tanultad ezt a hangot, és azt sem, hogy segít-e vagy árt. Két tételből csak durva kép adódik, ezért inkább kiindulópont a gondolkodáshoz, mint megállapítás rólad. A fejezet többi része azt mutatja meg, hogyan működhet ez a hang, honnan eredhet, és mit lehet kezdeni vele.
 
 [kérdés] Ha a belső hangod egy másik ember lenne, szívesen utaznál vele egy hosszabb autóútra?
 
-
-Az önítélkezés a belső bíráló hangot méri: mennyire ítéled el magad a hibáid vagy hiányosságaid miatt. A két tétel durva képet ad, ezért ne vonj le belőle messzemenő következtetést.
 ## Mit mér a skála, és mit nem {d}
 
 Az SCS-SF tizenkét állításából kettő tartozik az önítélkezéshez. Magyar fordításukat röviden így adhatjuk vissza: elutasító és ítélkező vagy a saját hibáiddal és hiányosságaiddal szemben; és türelmetlen, intoleráns vagy a személyiséged azon részeivel, amelyeket nem szeretsz. Mindkettőre 1 (szinte soha) és 5 (szinte mindig) közötti választ adsz. A két szám átlaga az eredmény, az összeg 2 és 10 között mozog.
 
-Az előjel miatt itt különösen érdemes pontosnak lenni. Az SCS egészében az ilyen negatív állítások fordítva számítanak bele az összpontszámba, hogy a magas érték több önegyüttérzést jelentsen. Ennél az alskálánál a felület a nyers értéket mutatja, és a „(nyers)” jelzés erre utal: a magas szám több önítélkezés, az alacsony kevesebb. Ha az összpontszámmal vagy az önkedvességgel vetegeted össze, ezt tartsd észben.
+Az előjel miatt itt különösen érdemes pontosnak lenni. Az SCS egészében az ilyen negatív állítások fordítva számítanak bele az összpontszámba, hogy a magas érték több önegyüttérzést jelentsen. Ennél az alskálánál a felület a nyers értéket mutatja, és a „(nyers)” jelzés erre utal: a magas szám több önítélkezés, az alacsony kevesebb. Ha az összpontszámmal vagy az önkedvességgel veted össze, ezt tartsd észben.
 
 A két állítás különböző pontra céloz. Az első a hibákról szól: mit teszel azzal, amit elrontottál, vagy ami hiányzik belőled. A második a személyiségről: türelmesen állsz-e ahhoz, ami nem tetszik benned. Előfordul, hogy valaki a hibáira kíméletlen, a személyiségére viszont nem, vagy fordítva.
 
@@ -36,9 +34,9 @@ Ami a számból nem derül ki: hogy valójában mennyit hibázol, hogy az ítél
 
 ## Hogyan működik {d}
 
-Az önítélkezés a hiba felismerése és az ítélet közötti szűk résben történik. A helyzet nem a hibával kezdődik, hanem azzal a mondattal, amely a hibát jellemhibává változtatja: „megint”, „mindig”, „milyen ember vagy”. A mondat gyorsan éri el a testet: forró arc, összeszoruló torok, összehúzódó váll, a tekintet leesik.
+[modell] Az önítélkezés a hiba felismerése és az ítélet közötti szűk résben történhet. A helyzet nem a hibával kezdődik, hanem azzal a mondattal, amely a hibát jellemhibává változtatja: „megint”, „mindig”, „milyen ember vagy”. A mondat gyakran gyorsan eléri a testet: forró arc, összeszoruló torok, összehúzódó váll, a tekintet leesik.
 
-Ezután kétféle útra léphetsz. Az egyik a rágódás: a jelenetet újra és újra lejátszod, amíg ki nem fáradsz. A másik a menekülés: elterelsz, elfogyasztasz, elaltatsz valamit, hogy ne halld a hangot. Mindkettőnél a hiba pontos tanulsága elvész.
+[modell] Ezután kétféle útra léphetsz. Az egyik a rágódás: a jelenetet újra és újra lejátszod, amíg ki nem fáradsz. A másik a menekülés: elterelsz, elfogyasztasz, elaltatsz valamit, hogy ne halld a hangot. Mindkét úton könnyen elvész a hiba pontos tanulsága.
 
 [kutatás] Gilbert és munkatársai (2004) 246 egyetemista nő válaszai alapján két formát különítettek el az önkritikán belül. Az egyikben a hiányosság, az elégtelenség érzése és a hibákon való elidőzés dominált, a másikban az önutálat és a magunk bántására irányuló vágy. Az önkritika céljai szintén két csoportba rendeződtek: önjavítás, illetve a hibáért való büntetés. A szerzők mediációs elemzése szerint éppen a magunk bántására irányuló szándék tűnt különösen károsnak: ezt az önutálat erősítette, a megnyugtatni tudás pedig gyengítette.
 
@@ -68,7 +66,7 @@ Az önítélkezés mögött gyakran a hovatartozás szükséglete áll: azt szer
 
 A belső konfliktus ritkán egyszerű. Az egyik oldal azt mondja, hogy a hiba valós, és tennem kell valamit. A másik azt, hogy már így is elég. A kemény hang az első oldal nevében szól, de a második oldalt is elnyomja, és ezzel az egész ügy elakad: a hiba nem javul, a fájdalom nem csillapodik.
 
-Gyakori a mindkét irányban érvényes harag is: haragszol magadra, amiért nem vagy olyan, mint amilyennek lenned kellene, és haragszol azokra, akik ezt a „kellene”-t belétetted. Ez a kettős harag gyakran csak később kerül elő, ha a szigor enyhül.
+Gyakori a kettős harag is: haragszol magadra, amiért nem vagy olyan, mint amilyennek lenned kellene, és haragszol azokra, akik ezt a „kellene”-t belétetted. Ez a kettős harag gyakran csak később kerül elő, ha a szigor enyhül.
 
 ## Tipikus automatikus gondolatok
 
@@ -91,13 +89,13 @@ Az önítélkezés leginkább akkor lép be, amikor valaki másnak is kárt okoz
 
 [modell] A fenntartó kört a megküzdési stílusok mentén három irányban lehet követni. *Behódolás:* a hang minden szavát igaznak fogadod, és ehhez igazítod a viselkedésed: kevesebbet vállalsz, visszahúzódsz, nem kérsz. *Elkerülés:* a hangot nem akarod hallani, ezért munkába, alkoholba, képernyőbe, evésbe vagy hosszú alvásba menekülsz, de a hang este visszatér. *Túlkompenzálás:* hogy ne legyen mit ítélni, tökéletességre törekszel, ami új hibákat és újabb ítéleteket terem.
 
-A közös elem: az ítélet rövid távon enyhíti a bizonytalanságot („legalább tudom, mi a baj velem”), hosszú távon viszont fenntartja a hibától való félelmet. A hibától való félelem pedig növeli a hibák valószínűségét és csökkenti a bejelentésük hajlandóságát.
+[magyarázat] A közös elem: az ítélet rövid távon enyhítheti a bizonytalanságot („legalább tudom, mi a baj velem”), hosszú távon viszont fenntarthatja a hibától való félelmet. A hibától való félelem pedig növelheti a hibák valószínűségét, és csökkentheti a hajlandóságot a bejelentésükre.
 
 [kutatás] Löw és mtsai (2020) 49 longitudinális vizsgálat, 3277 beteg adatait összegezték. A kezelés előtti önkritika és a terápiás eredmény között r = −0,20-as kapcsolatot találtak: a magasabb önkritika a gyengébb eredménnyel járt együtt, az étkezési zavaroknál erősebben. A hatás nem nagy, és csoportra vonatkozik; egyén esetében semmit nem mond meg előre.
 
 ## Életterületek
 
-**Párkapcsolat.** Az önítélkező ember sokszor jobb partner, mint amilyennek érzi magát, de nehéz elhinnie. A vita utáni önvád gyakran gyorsabb, mint a bocsánatkérés, és a másik nem tudja, hogy a hallgatás mögött éppen szigor van. Elő is fordulhat, hogy a másik megnyugtatása a szégyent mélyíti: „jó hozzám, én pedig ilyen vagyok.”
+**Párkapcsolat.** Az önítélkező ember lehet, hogy jobb partner, mint amilyennek érzi magát, de ezt nehéz elhinnie. A vita utáni önvád gyakran gyorsabb, mint a bocsánatkérés, és a másik nem tudja, hogy a hallgatás mögött éppen szigor van. Az is előfordulhat, hogy a másik megnyugtatása a szégyent mélyíti: „jó hozzám, én pedig ilyen vagyok.”
 
 **Család.** Szülőként a türelmetlenség pillanatait a legkevésbé könnyű megbocsátani. Az ítélet után sokan túlkompenzálnak: engedékenyebbek vagy túlzottan gondoskodók, ami a gyereknek zavaros jel lehet. Egy nyugodt „elvesztettem a türelmemet, sajnálom” többnyire egyszerűbb.
 
@@ -109,9 +107,9 @@ A közös elem: az ítélet rövid távon enyhíti a bizonytalanságot („legal
 
 ## Erősségek és vakfoltok
 
-*Magas pontszám erősségei.* Érzékeny vagy a saját viselkedésed következményeire, felelősséget érzel, és igényes vagy. Sok szakmában ez értékes tulajdonság. Az önítélkezés gyakran a lelkiismeretesség, a törődés és a megfelelés vágy kemény változata.
+*Magas pontszám erősségei.* Érzékeny vagy a saját viselkedésed következményeire, felelősséget érzel, és igényes vagy. Sok szakmában ez értékes tulajdonság. Előfordulhat, hogy az önítélkezés a lelkiismeretesség, a törődés és a megfelelési vágy kemény változata.
 
-*Magas pontszám vakfoltjai.* A szigor elvihet a tanulástól: ha a hiba ítéletet vált ki, a figyelem a védekezésre fordul, nem a tanulságra. Az is előfordul, hogy a magas önítélkezés mellett valaki a körülményeket és a mások szerepét nem látja. Leary és munkatársai (2007) egyik vizsgálatában az alacsony önegyüttérzésű résztvevők a saját videóra vett teljesítményüket rosszabbnak értékelték, mint a külső megfigyelők, vagyis az ítélet nem mindig igazodik a valósághoz.
+*Magas pontszám vakfoltjai.* A szigor elvihet a tanulástól: ha a hiba ítéletet vált ki, a figyelem a védekezésre fordul, nem a tanulságra. Az is előfordul, hogy a magas önítélkezés mellett valaki a körülményeket és a mások szerepét nem látja. Leary és munkatársai (2007) negyedik vizsgálatában, ahol a résztvevők videóra vett, kínos helyzetbeli teljesítményüket értékelték, az alacsony önegyüttérzésű résztvevők a saját videóra vett teljesítményüket rosszabbnak értékelték, mint a külső megfigyelők, vagyis az ítélet nem mindig igazodik a valósághoz.
 
 *Alacsony pontszám erősségei.* A hibáid mellett is megőrzöd a nyugalmadat, és ez mozgásteret ad. Kevesebb erőt visz el az önvád, így jut belőle a javításra.
 
@@ -121,11 +119,13 @@ A közös elem: az ítélet rövid távon enyhíti a bizonytalanságot („legal
 
 **Önítélkezés és igényesség.** Az igényesség mércét tart, az önítélkezés megvetést ad hozzá. Az egyikről a hiba után azt kérdezed: „mit szeretnék másképp?”, a másikról azt: „milyen ember vagyok?” A kemény hang gyakran a mérce nevében szól, de a mérce a javítást szolgálja, az ítélet a büntetést.
 
-**Önítélkezés és szégyen.** A szégyen érzés, az önítélkezés beszéd. A szégyen a testben jelenik meg (arc, pillantás, hang), az önítélkezés mondatokban. Egymás nélkül is előfordulhatnak, de gyakran társulnak. Kim és mtsai (2011) a szégyen és a bűntudat között is különbséget találtak a depressziós tünetekkel való kapcsolatban.
+**Önítélkezés és szégyen.** A szégyen jellemzően érzés, az önítélkezés beszéd. A szégyen gyakran a testben jelenik meg (arc, pillantás, hang), az önítélkezés inkább mondatokban. Egymás nélkül is előfordulhatnak, de gyakran társulnak. Kim és mtsai (2011) a szégyen és a bűntudat között is különbséget találtak a depressziós tünetekkel való kapcsolatban.
 
 **Önítélkezés és bűntudat.** A bűntudat egy tettre vonatkozik, és jóvátételhez vezethet. Az önítélkezés az egész énre vonatkozik, és ritkán vezet a jóvátételhez. Gyakorlati próba: ha a gondolat tudja, mit lehet tenni, bűntudat; ha csak azt tudja, hogy „én vagyok a hiba”, önítélkezés.
 
 **Önítélkezés és a belső kritikus mód.** A sématerápia büntető szülő módja (smi.punitive) a belső ítélkező hang szélesebb, személyiségmódként leírt változata. Az önítélkezés alskála két állítása ennek csak egy szeletét fogja meg.
+
+**Önegyüttérzés és önsajnálat, kifogáskeresés, engedékenység.** Gyakori tévhit, hogy aki kedves magához, az felmenti magát, és nem vállal felelősséget. A kísérleti adatok ennek az ellenkezőjét mutatják: Breines és Chen (2012) kísérleteiben az önegyüttérző nézőpontot kapók a kudarc után inkább akartak javítani, és Leary és mtsai (2007) ötödik vizsgálatában az önegyüttérző nézőpont mellett a résztvevők inkább elismerték a saját szerepüket a kellemetlen eseményben, anélkül hogy elárasztották volna őket a negatív érzések. Az önsajnálat a fájdalomra szűkít és elszigetel, a kifogáskeresés a felelősséget tolja el, az engedékenység a mércét engedi el. Az önegyüttérzés a fájdalmat is, a felelősséget is megtartja, csak az ítéletet hagyja el.
 
 **Önítélkezés és túlazonosulás.** A túlazonosulás (scs.OI) azt mutatja, hogy az érzés elnyel; az önítélkezés azt, hogy az érzés mellé ítélet kerül. Gyakran együtt járnak, de az egyiket mérő állítás nem helyettesíti a másikat.
 
@@ -253,10 +253,10 @@ Vegyél elő három mondatot a hangleltárból, és írd át úgy, hogy tartalma
 
 ## Mikor érdemes segítséget kérni?
 
-Az önítélkező belső hang sok emberben megszólal, és önmagában nem betegség. Segítséget érdemes kérni, ha hetek óta alig van nyugodt perced a saját fejedben, ha a szigor miatt nem mersz hibázni vagy kérni, ha a szégyen miatt kerülsz embereket, vagy ha étkezésed, alvásod, munkád sínyli meg. Az önutálat, a magadat büntetni akaró gondolatok és a kilátástalanság különösen fontos jelek. Háziorvos, pszichológus vagy pszichoterapeuta bármikor jó első lépés. Ha eszedbe jut, hogy ártasz magadnak, vagy nem akarsz tovább élni, ne maradj egyedül ezzel a gondolattal: a 116-123-as Lelki Elsősegély Telefonszolgálat a nap bármely órájában ingyenesen hívható, közvetlen veszélyben pedig a 112 a helyes szám.
+Az önítélkező belső hang sok emberben megszólal, és önmagában nem betegség. Segítséget érdemes kérni, ha hetek óta alig van nyugodt perced a saját fejedben, ha a szigor miatt nem mersz hibázni vagy kérni, ha a szégyen miatt kerülsz embereket, vagy ha étkezésed, alvásod, munkád sínyli meg. Az önutálat, a magadat büntetni akaró gondolatok és a kilátástalanság különösen fontos jelek. Háziorvos, pszichológus vagy pszichoterapeuta bármikor jó első lépés. Ha a belső kemény hang tartós, olyan szakembert érdemes keresned, aki az önkritikával és a szégyennel is dolgozik: ilyen az együttérzés-fókuszú terápia vagy a sématerápia. Egy metaanalízis szerint az önegyüttérzés-alapú beavatkozások közepes mértékben csökkentették az önkritikát (Wakelin és mtsai, 2022), de ez átlagos eredmény, nem ígéret. Ha az önutálat hátterében régi bántalmazás vagy megalázás emléke áll, ez lehetséges összefüggés, nem tény; az ilyen témához traumákkal is dolgozó szakember való, nem önsegítő füzet. Ha eszedbe jut, hogy ártasz magadnak, vagy nem akarsz tovább élni, ne maradj egyedül ezzel a gondolattal: a 116-123-as Lelki Elsősegély Telefonszolgálat a nap bármely órájában ingyenesen hívható, közvetlen veszélyben pedig a 112 a helyes szám.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A hivatkozott tizenkét közlemény közül mindegyiknek elolvastam az absztraktját. A rövid kérdőív felépítéséhez Raes és mtsai (2011) és Neff és mtsai (2019) tartozik. Hogy a negatív oldal külön súlyú, azt Muris és Petrocchi (2017) mutatta, a teljes önegyüttérzés összefüggéséhez a tünetekkel MacBeth és Gumley (2012) nyújt adatot. Az önkritika alakjairól és hatásairól Gilbert és mtsai (2004), Löw és mtsai (2020), Kelly és Carter (2013) írt, a szégyenről Kim és mtsai (2011). Leary és mtsai (2007), valamint Breines és Chen (2012) azt vizsgálta, mire jó és mire nem a kemény hang. A csökkentés lehetőségéről Wakelin és mtsai (2022) szól; az elmélet Neff (2023) áttekintésében olvasható. Csoportszintű adatok, egyetemisták, önkéntesek vagy betegek mintáiból, többnyire keresztmetszeti vagy rövid laboratóriumi elrendezésben.
+[kutatás] A fejezet tizenkét forrásra támaszkodik; az A-szintű, sok kérdést érintő fejezetnél ez több a szokásosnál. A rövid kérdőív felépítéséhez Raes és mtsai (2011) és Neff és mtsai (2019) tartozik. Hogy a negatív oldal külön súlyú, azt Muris és Petrocchi (2017) mutatta, a teljes önegyüttérzés összefüggéséhez a tünetekkel MacBeth és Gumley (2012) nyújt adatot. Az önkritika alakjairól és hatásairól Gilbert és mtsai (2004), Löw és mtsai (2020), Kelly és Carter (2013) írt, a szégyenről Kim és mtsai (2011). Leary és mtsai (2007), valamint Breines és Chen (2012) azt vizsgálta, mire jó és mire nem a kemény hang. A csökkentés lehetőségéről Wakelin és mtsai (2022) szól; az elmélet Neff (2023) áttekintésében olvasható. Csoportszintű adatok, egyetemisták, önkéntesek vagy betegek mintáiból, többnyire keresztmetszeti vagy rövid laboratóriumi elrendezésben.
 
 Korlátok. A magyar tételszöveg helyi fordítás, normák és validálás nélkül. Két állításból áll az alskála, ezért egyetlen válasz fél pontot mozdít, és kis változások kimutatására nem alkalmas. Mivel itt nyers, a magasabb szám több önítélkezés, vagyis ellentétes irányú az összpontszámmal, így közvetlenül nem vethető össze vele. A tartományhatárok helyi megállapodások. Szakpszichológus nem olvasta át a fejezetet. A szám nem diagnózis és nem ítélet. Ha az önítélkezés elviselhetetlenné válik, kérj szakmai segítséget; ha nem bírod tovább, a 116-123-as Lelki Elsősegély-vonal hívható, közvetlen veszélyben a 112.

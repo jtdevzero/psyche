@@ -775,7 +775,7 @@
    }
   },
   "vukasovic2015": {
-   "label": "Vukasović és mtsai · Heritability of personality: A meta-analysis of behavior genetic studies",
+   "label": "Vukasović és Bratko · Heritability of personality: A meta-analysis of behavior genetic studies",
    "type": "Metaanalízis",
    "ref": "25961374",
    "year": 2015,
@@ -3577,6 +3577,18 @@
    "type": "Mérőeszköz-vizsgálat",
    "ref": "34735468",
    "year": 2021
+  },
+  "chen2015": {
+   "label": "Chen és mtsai · Basic psychological need satisfaction, need frustration, and need strength across four cultures",
+   "type": "Mérőeszköz-fejlesztés és validálás (négy kultúra)",
+   "ref": "https://doi.org/10.1007/s11031-014-9450-1",
+   "year": 2015,
+   "check": {
+    "status": "ellenőrzött",
+    "checked": "2026-12-16",
+    "doi": "10.1007/s11031-014-9450-1",
+    "journal": "Motiv Emot"
+   }
   },
   "cordeiro2016": {
    "label": "Cordeiro és mtsai · The Portuguese Validation of the Basic Psychological Need Satisfaction and Frustration Scale: Concurrent and Longitudinal Relations to Well-being and Ill-being",

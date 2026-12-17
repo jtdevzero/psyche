@@ -17,7 +17,9 @@ The score is the sum of your ten answers, and it reveals only your self-image; i
 
 The ten statements are about reading other people's emotions and gestures, empathy, seeing from several perspectives, intuition, the importance of depth in relationships, good language ability, idealism, being easily moved, weighing many factors at once, and the priority of building trust. You rate them from one to five, and the sum is between ten and fifty. There is no reverse-scored item here either.
 
-This list is independent of the copyrighted, fifty-six-item FTI and is phrased by us; I don't claim it measures the same thing, and I found no validation of a Hungarian version. It is also a mixed group of items: empathy (emotional and cognitive), intuition and language skill are three different things.
+This list is independent of the copyrighted, fifty-six-item FTI and is phrased by us; this is not the same measurement; the items were written locally and are not validated. The group of items is mixed: empathy (emotional and cognitive), intuition and language skill are three different things.
+
+[modell] The Fisher model describes four trait groups tied to neurochemical systems: Explorer (called "Curious/Energetic" in the paper, dopamine), Builder ("Cautious/Social Norm Compliant", serotonin), Director ("Analytical/Tough-minded", testosterone) and Negotiator ("Prosocial/Empathetic", estrogen/oxytocin); the correspondences are hypotheses. According to the model these are not exclusive types: everyone has all four, to different degrees, and this scale touches only the fourth. That is why the chapter speaks of traits rather than a "Negotiator type" (see the Literature section).
 
 [magyarázat] It doesn't measure the actual display of empathy. With a high score, someone considers themselves empathic, but whether those around them see it that way, or whether they read others' feelings accurately, is a separate question. Nor does it say how well you can mediate in a dispute.
 
@@ -25,13 +27,13 @@ This list is independent of the copyrighted, fifty-six-item FTI and is phrased b
 
 [modell] Fisher connected the estrogen and oxytocin system with social sensitivity, verbal and networked thinking, and empathy. According to the model, this system helps you see the connections among many threads, and think in terms of relationships.
 
-A typical chain: a social situation arises (triggering situation), the thought is "what might the other person feel, what is in the background?", in the body heightened alertness, a fine attunement, in behavior asking questions, adding nuance, softening conflict. The consequence: warm relationships, but tiredness and postponed decisions if you carry too many perspectives.
+[modell] A possible chain: a social situation arises (triggering situation), the thought is "what might the other person feel, what is in the background?", in the body heightened alertness, a fine attunement, in behavior asking questions, adding nuance, softening conflict. The consequence may be: warm relationships, but tiredness and postponed decisions if you carry too many perspectives.
 
-[kutatás] On a large online sample, Fisher and colleagues (2015) identified the Prosocial/Empathetic group as a fourth dimension, and among university students they also compared it with the NEO-FFI. Exactly which Big Five dimension it was close to can't be seen from the abstract.
+[kutatás] On a large online sample (39,913 members of a US dating site and more than 70,000 from other countries), Fisher and colleagues (2015) described the Prosocial/Empathetic group as a fourth dimension, and on a university sample (n = 215) they also compared it with the NEO-FFI and reported convergent validity. Exactly which Big Five dimension it was close to can't be seen from the abstract.
 
 [kutatás] In two fMRI studies, Brown and colleagues (2013) found that the Prosocial/Empathetic score went along with the activity of the inferior frontal gyrus, the anterior insula and the fusiform gyrus; the authors link these areas with mirror neurons and empathy, and interpret them as supporting the estrogen–oxytocin hypothesis. They did not measure oxytocin or estrogen. The mirror-neuron interpretation is itself a disputed area.
 
-[kutatás] Direct oxytocin research is difficult terrain: according to Walum, Waldman and Young (2016), nasal-spray oxytocin studies mostly have low statistical power, and it is highly probable that most of the published results are not real effects. The authors therefore recommend handling the results with caution.
+[kutatás] Direct oxytocin research is difficult terrain: according to Walum, Waldman and Young (2016), nasal-spray oxytocin studies are generally underpowered, and it is highly probable that most of the published intranasal oxytocin findings do not represent true effects. The authors therefore recommend handling the results with caution.
 
 [magyarázat] All this means: the "oxytocin type" label can't be backed with reliable data today, and the popular picture of the "love hormone" gives no basis for explaining a personality trait either.
 
@@ -41,7 +43,7 @@ From ten items one can't infer the origin of a fine attunement, and several path
 
 [modell] Temperament: many children react more sensitively to other people's moods even when small. Learning: if feelings were a topic of conversation in the family, or if you had to watch the adults' mood (for example in a tense home), your attention became attuned early. Role: in a nursing, teaching or mediating profession, the trait grows stronger still.
 
-[kutatás] On the relationship with hormones, research has worked largely with fetal testosterone: among 193 children, Chapman and colleagues (2006) found a negative association between fetal testosterone level and empathy measures (EQ-C, Reading the Mind in the Eyes). This is not about estrogen or oxytocin, doesn't apply to adults, and is at group level.
+[kutatás] On the relationship with hormones, research has worked largely with fetal testosterone: among 193 children aged 6–8, Chapman and colleagues (2006) found a negative association between fetal testosterone level (from amniotic fluid taken in the second trimester) and empathy measures (the EQ-C completed by mothers and the children's Reading the Mind in the Eyes task). This is not about estrogen or oxytocin, doesn't apply to adults, and is at group level.
 
 [magyarázat] The occurrence and strength of empathy is therefore probably the result of many kinds of influences. If you feel yourself to be very attuned, this may be early-childhood adaptation, a special sensitivity, a learned habit, or a mixture of these; none of them is "proven."
 
@@ -53,7 +55,7 @@ Another conflict: between depth and a business-like, matter-of-fact decision. If
 
 ## What the voice sounds like in the body and in language
 
-Negotiator tone: questions, comparisons, "if I understand correctly, you feel...", "on the one hand... on the other hand...". In the body, an open face, flexible eye contact, frequent nodding; in tiredness, a tightness in the chest and throat, a heavy head.
+Negotiator tone: questions, comparisons, "if I understand correctly, you feel...", "on the one hand... on the other hand...". In the body, an open face, flexible eye contact, frequent nodding; in tiredness, a tightness in the chest and throat or a heavy head may occur. This is a general description, not measured data.
 
 ## Typical automatic thoughts
 
@@ -99,15 +101,17 @@ The Negotiator traits strengthen when there are tense people around you, when so
 
 **Empathy and emotional contagion.** Someone who takes on the other person's anxiety doesn't necessarily understand better, and their own boundaries also blur.
 
+[modell] **Cognitive and affective empathy, empathic exhaustion.** Cognitive empathy means that you understand what the other thinks and feels; affective empathy means that you yourself experience some of it. The two do not always go together: someone can read the other well without being moved, and conversely can feel something without understanding the reason. If you take on another person's pain day after day (for example in helping work), empathic exhaustion or compassion fatigue can also develop: tiredness, irritability, numbing. This is not a stronger empathy but a sign that recharging has been missing. The ten statements mostly ask about self-image and do not separate the cognitive and affective sides. Related chapters: bf.A (agreeableness and caring, but not the same as empathy) and bf.O (openness, that is, receptiveness to new perspectives).
+
 ## Low, medium and high scores {d}
 
 The ranges are local agreements of this page, with no norm and no clinical threshold.
 
-**Below 25.** The described features are less characteristic of you: extensive attunement to other people's inner states and the search for the big picture are not your strongest side.
+**10–24.** The described features are less characteristic of you: extensive attunement to other people's inner states and the search for the big picture are not your strongest side.
 
-**Between 25 and 35.** Sometimes you sense the other person and add nuance, at other times you decide objectively.
+**25–35.** Sometimes you sense the other person and add nuance, at other times you decide objectively.
 
-**Above 35.** Attuning, relationship-centered thinking that weighs several perspectives is strongly present. Pay attention to your own boundaries and to being able to decide.
+**36–50.** Attuning, relationship-centered thinking that weighs several perspectives is strongly present. Pay attention to your own boundaries and to being able to decide.
 
 None of the bands tells how good a person you are or how accurately you read others.
 
@@ -216,6 +220,6 @@ If you take on other people's emotions so much that you are exhausted, if you ca
 
 [kutatás] Sources: Fisher et al. (2015) on the model and the four trait groups; Brown et al. (2013) on brain activity; Walum et al. (2016) on the reliability of oxytocin studies; Chapman et al. (2006) on the relationship between fetal testosterone and empathy. The Fisher papers come from the model's authors, and for the estrogen/oxytocin correspondence I found no independent confirmation.
 
-Gerlach et al. (2018) did find four personality types in large data, but these arose from the Big Five, not from Fisher's traits; that is why I write traits instead of a "Negotiator type."
+Gerlach et al. (2018) did find four personality types in large data, but these arose from the Big Five, not from Fisher's traits; that is why the chapter speaks of traits instead of a "Negotiator type."
 
 The questionnaire is ten statements written locally, no professional has reviewed it, and there is no Hungarian validation. The score is not a diagnosis, not an indicator of aptitude for the helping professions, and doesn't tell you who suits you.

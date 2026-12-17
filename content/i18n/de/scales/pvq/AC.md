@@ -17,15 +17,15 @@ title: Leistung (Schwartz-Werte)
 
 Zwei Aussagen vertreten ihn: Die eine beschreibt einen Menschen, dem es sehr wichtig ist, seine Fähigkeiten zu zeigen, und der möchte, dass die Leute bewundern, was er tut. Nach der anderen ist es wichtig, sehr erfolgreich zu sein, und er hofft, dass die Leute seine Leistungen anerkennen. Du antwortest auf einer sechsstufigen Ähnlichkeitsskala. Ein umgekehrtes Item gibt es nicht.
 
-Die Berechnung: Die Oberfläche zieht vom Mittelwert der beiden Items den Mittelwert all deiner Antworten ab, so entsteht ein zentrierter Wert zwischen −3 und +3; der Rohmittelwert wird ebenfalls gespeichert. Die Zentrierung ist nötig, damit der Vergleich nicht die Antwortneigung, sondern die Rangfolge der Werte zeigt. Nach der Metaanalyse (Parks-Leduc et al., 2015) lohnt es sich, bei Werten besonders darauf zu achten.
+Die Berechnung: Die Oberfläche zieht vom Mittelwert der beiden Items den Mittelwert all deiner Antworten ab, so entsteht ein zentrierter Wert, der in der Regel zwischen −3 und +3 liegt; der Rohmittelwert wird ebenfalls gespeichert. Die Zentrierung ist nötig, damit der Vergleich nicht die Antwortneigung, sondern die Rangfolge der Werte zeigt. Auch die Metaanalyse von Parks-Leduc et al. (2015) hält es für ratsam, bei der Untersuchung von Werten die individuelle Antwortneigung zu berücksichtigen.
 
-Das Ergebnis zeigt nicht, ob du tatsächlich erfolgreich bist, wie viel du arbeitest oder was in Bezug auf dich als Erfolg gilt. Die beiden Items neigen zur äußeren Anerkennung, deshalb messen sie weder das innere Streben nach Meisterschaft noch die Freude am Schaffen. Eine Validierung der ungarischen Fassung habe ich nicht gefunden, eine Bevölkerungsnorm gibt es nicht.
+Das Ergebnis zeigt nicht, ob du tatsächlich erfolgreich bist, wie viel du arbeitest oder was in Bezug auf dich als Erfolg gilt. Die beiden Items neigen zur äußeren Anerkennung, deshalb messen sie weder das innere Streben nach Meisterschaft noch die Freude am Schaffen. Die ungarische Fassung ist nicht validiert, eine Bevölkerungsnorm gibt es nicht.
 
 ## Wie es funktioniert {d}
 
 [modell] Im Kreis steht Leistung auf der Seite der Selbststärkung, neben Macht, benachbart zum Hedonismus und gegenüber der Selbsttranszendenz (Wohlwollen, Universalismus). Wenn der Wunsch, hervorzustechen, und der Wunsch nach dem Wohl anderer gleichzeitig stark sind, kann das eine Quelle innerer Spannung sein: Erfolg und Wohlwollen können unterschiedliche Entscheidungen verlangen.
 
-[kutatás] Nach drei Untersuchungen von Bardi und Schwartz (2003) hängt der Wert Leistung nur schwach mit den Verhaltensweisen zusammen, die ihn ausdrücken. Nach Ansicht der Autoren liegt das teilweise am normativen Druck: Das Verhalten wird auch von sozialen Erwartungen geformt, und sie verdecken den Wert.
+[kutatás] In drei Untersuchungen von Bardi und Schwartz (2003) hing der Wert Leistung nur geringfügig mit den Verhaltensweisen zusammen, die ihn ausdrücken (Stimulation und Tradition zum Beispiel deutlich stärker). Nach Ansicht der Autoren können die Unterschiede zwischen den Werten teilweise vom normativen Druck herrühren: Das Verhalten wird auch von sozialen Erwartungen geformt, die den Wert zum Teil verdecken.
 
 [magyarázat] Es kann also vorkommen, dass dir Erfolg wichtig ist, er sich aber in deinen Taten nicht zeigt, zum Beispiel weil das Umfeld es nicht zulässt oder weil du den Kampf nicht auf dich nimmst. Ein Wert bedeutet Motivation, nicht Ergebnis.
 
@@ -35,11 +35,13 @@ Das Ergebnis zeigt nicht, ob du tatsächlich erfolgreich bist, wie viel du arbei
 
 Die Herkunft lässt sich aus einem einzigen Fragebogen nicht ablesen, und mehrere Fäden können gleichzeitig existieren.
 
-[kutatás] Nach der Übersicht, die die Wurzeln von Werten behandelt (Sagiv und Schwartz, 2022), zählen Kultur, Lebenslage und Persönlichkeit gleichermaßen. Leistung bietet sich als Verbindung zur Gewissenhaftigkeit an, doch Wesenszug und Wert sind nicht dasselbe (Parks-Leduc et al., 2015).
+[kutatás] Die Übersicht über Inhalt, Struktur, Ursprung und Wandel von Werten über Kulturen hinweg (Sagiv und Schwartz, 2022) behandelt auch den Zusammenhang von Werten und Persönlichkeitsmerkmalen. Leistung bietet sich als Verbindung zur Gewissenhaftigkeit an, doch Wesenszug und Wert sind nicht dasselbe (Parks-Leduc et al., 2015).
 
 [modell] Ein möglicher Weg: Wo Anerkennung an Leistung gebunden war, kann Erfolg zum Zeichen von Liebe geworden sein. Ein anderer: ein wettbewerbsorientiertes Umfeld in Schule oder Familie. Ein dritter: das Bestreben, fehlende Sicherheit oder fehlenden Rang durch Ergebnisse auszugleichen. Ein vierter: Du genießt einfach die Entwicklung von Meisterschaft.
 
-[kutatás] Nach den Verlaufsuntersuchungen von Bardi et al. (2014) passen sich die Werte den gewählten Lebensveränderungen meist schon zu Beginn an und ändern sich nur bei großen Umbrüchen wesentlich.
+[magyarázat] Bedeutung und Gewicht von Leistung können je nach Umfeld verschieden sein. Die Struktur der Werte zeigt über Kulturen hinweg ein ähnliches Muster (Sagiv und Schwartz, 2022), aber was im Alltag „Vorankommen“ heißt, ist von Ort zu Ort verschieden. Im ungarischen Umfeld trägt „Vorankommen“ oft auch eine finanzielle oder Sicherheitsbedeutung: Bei vielen steckt hinter dem Hervorstechen, dass sie Knappheit nicht noch einmal erleben wollen. Das ist eine Erklärung, kein Forschungsergebnis; frag dich selbst, was es bei dir bedeutet.
+
+[kutatás] Nach den drei Verlaufsuntersuchungen von Bardi et al. (2014) (Polizeianwärter, Studierende, Migranten) passten die Werte schon zu Beginn zur gewählten Lebensveränderung; die Veränderung der Werte wurde sichtbarer, wenn der Übergang viele Lebensbereiche betraf, etwa bei Migration.
 
 [magyarázat] Dieselbe hohe Zahl kann aus freudigem Ehrgeiz kommen und auch aus der Angst, wertlos zu sein, wenn du keine Leistung bringst.
 
@@ -60,7 +62,7 @@ Oft steht dahinter der Wunsch nach Können, Anerkennung und Zugehörigkeit. Wenn
 
 Typische Auslöser: Bewertung, Vergleich, eine Gelegenheit zur Selbstdarstellung.
 
-[modell] Bewältigungsmuster. *Vermeidung:* Du schiebst auf, was Misserfolg bringen könnte. *Unterwerfung:* Du akzeptierst, dass du nicht herausragen kannst, und ziehst dich zurück. *Überkompensation:* Du jagst dem Ergebnis nach, damit dich der Zweifel nicht einholt.
+[modell] Bewältigungsmuster (das ist die Sprache der Schematherapie, hier als geliehener Rahmen, nicht Teil des Wertefragebogens). *Vermeidung:* Du schiebst auf, was Misserfolg bringen könnte. *Unterwerfung:* Du akzeptierst, dass du nicht herausragen kannst, und ziehst dich zurück. *Überkompensation:* Du jagst dem Ergebnis nach, damit dich der Zweifel nicht einholt.
 
 Aufrechterhaltender Kreislauf: Anerkennung löst Spannung, der neue Maßstab hebt, der Antrieb erhöht die Müdigkeit, die Müdigkeit verschlechtert die Leistung, was einen noch stärkeren Wunsch auslöst, sich zu beweisen.
 
@@ -72,7 +74,7 @@ Aufrechterhaltender Kreislauf: Anerkennung löst Spannung, der neue Maßstab heb
 
 **Familie.** Eine auf die Kinder projizierte Erwartung kann Druck bedeuten; ein Vorbild zu sein kann dagegen motivieren.
 
-**Arbeit.** Eine Triebkraft in einem zielstrebigen, messbaren Umfeld; erschöpfend, wenn die Anerkennung ausbleibt.
+**Arbeit.** Eine Triebkraft in einem zielstrebigen, messbaren Umfeld; erschöpfend, wenn die Anerkennung ausbleibt. Ein hoher Leistungswert und Burnout können zusammen auftreten, wenn für Erholung kein Raum bleibt, aber das ist nicht zwangsläufig so und aus diesen beiden Items nicht ablesbar. Wenn du anhaltende Erschöpfung, Zynismus oder nachlassende Leistungsfähigkeit bemerkst, sprich mit deiner Hausärztin oder einem Psychologen.
 
 ## Stärken und blinde Flecken
 
@@ -166,7 +168,7 @@ Du musst nichts bis zum Ende durchmachen. Wenn eine Übung den Druck erhöht ode
 
 Schreib auf, was „gut genug“ in Bezug auf ein Ziel bedeuten würde.
 
-*Pass auf:* Es soll nicht niedriger sein, als es die Wirklichkeit verlangt.
+*Pass auf:* Leg den Maßstab nicht nach den Erwartungen anderer fest, sondern ausgehend von deiner eigenen Lage.
 
 ### 2. Heimlicher Erfolg
 
@@ -192,10 +194,14 @@ Sprich jemandem ehrliche Anerkennung für seine Arbeit aus.
 
 *Pass auf:* Es soll keine Konkurrenz darin stecken.
 
+## Wann lohnt es sich, Hilfe zu suchen?
+
+Wenn der Antrieb deine Kräfte erschöpft, dein Selbstwert völlig von Ergebnissen abhängt oder der Gedanke an Misserfolg unerträglich ist, lohnt es sich, eine Psychologin oder einen Psychologen aufzusuchen. Wenn die Nächte oder die Tage unerträglich werden oder Gedanken auftauchen, dir etwas anzutun, kannst du auf der seelischen Hilfe-Telefonlinie 116-123 (Ungarn) mit jemandem sprechen, bei Lebensgefahr kann die 112 angerufen werden. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+
 ## Literatur und Grenzen {d}
 
-[kutatás] Die verfeinerte Werttheorie haben Schwartz et al. (2012) ausgearbeitet; die Messung mit erzwungener Wahl (Lee et al., 2019) ergab in ihrer Struktur ein ähnliches Bild. In zwei italienischen Schülerstichproben fanden Vecchione und Schwartz (2022) nicht den Wert Leistung, sondern Selbstbestimmung im Denken und Regelbefolgung mit den Noten zusammenhängend.
+[kutatás] Die verfeinerte Werttheorie haben Schwartz et al. (2012) ausgearbeitet; die Messung mit erzwungener Wahl (Lee et al., 2019) ergab in ihrer Struktur ein ähnliches Bild. In zwei italienischen Gymnasiastenstichproben untersuchten Vecchione und Schwartz (2022) Selbstbestimmung im Denken und Regelbefolgung als Prädiktoren der Noten und fanden diese mit den Noten zusammenhängend; die Arbeit hebt den Wert Leistung nicht hervor, daher zeigt diese Studie nicht, wie er mit den Noten zusammenhängt.
 
 [magyarázat] Das ist ein Durchschnittsergebnis: Über einen individuellen Weg sagt es nichts.
 
-Für ein detailliertes Bild sind zwei Aussagen zu wenig, die ungarische Fassung habe ich nicht mit überprüfter Validierung gefunden, und der Text hatte keine fachliche Leserin und keinen fachlichen Leser. Sie bewertet weder deine Belastbarkeit noch deinen Wunsch und sagt nicht, dass Erfolg wünschenswert oder schädlich ist. Wenn der Antrieb deine Kräfte erschöpft oder dein Selbstwert völlig von Ergebnissen abhängt, lohnt es sich, eine Psychologin oder einen Psychologen aufzusuchen. Wenn die Nächte oder die Tage unerträglich werden, kannst du auf der seelischen Hilfe-Telefonlinie 116-123 (Ungarn) mit jemandem sprechen, bei Lebensgefahr kann die 112 angerufen werden. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+Für ein detailliertes Bild sind zwei Aussagen zu wenig, die ungarische Fassung ist nicht validiert, und der Text hatte keine fachliche Leserin und keinen fachlichen Leser. Sie bewertet weder deine Belastbarkeit noch deinen Wunsch und sagt nicht, dass Erfolg wünschenswert oder schädlich ist.

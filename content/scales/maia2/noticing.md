@@ -22,7 +22,7 @@ updated: 2026-12-15
 
 Négy önbevallásos állítás tartozik ide: a feszültség helyének észrevétele, a kényelmetlenség észrevétele, a kényelmes testrészek észrevétele és a légzés változásainak követése. Az elmúlt időszakban megszokott működésedre kérdez, nem egy pillanatnyi állapotra.
 
-[kutatás] A MAIA-2 nyolc skálás, 37 tételes önkitöltős kérdőív, amelyet Mehling és munkatársai 1090 londoni múzeumlátogatón értékeltek, és nyolctényezős szerkezetét megerősítették (Mehling és mtsai, 2018). Ez a nemzetközi mérőeszköz; az itt használt magyar szöveg helyi fordítás, és a magyar változat validációját nem találtam.
+[kutatás] A MAIA-2 nyolc skálás, 37 tételes önkitöltős kérdőív, amelyet Mehling és munkatársai 1090 londoni múzeumlátogatón értékeltek, és nyolctényezős szerkezetét megerősítették (Mehling és mtsai, 2018). Ez a nemzetközi mérőeszköz; az itt használt magyar szöveg helyi fordítás, és a magyar változat nem validált.
 
 Amit az Észrevevés mér, az az érzékelés gyakorisága, ahogy te látod magad. Nem mér pontosságot: aki szerint minden jelet észrevesz, tévedhet, aki szerint keveset, szintén. Garfinkel és munkatársai külön választották a szívverés-érzékelés tényleges pontosságát és az érzékelésbe vetett önbizalmat, és ezek nem esnek egybe (Garfinkel és mtsai, 2015). A skála nem jelez betegséget, érzelmi zavart vagy figyelemhiányt, és nem helyettesít orvosi vizsgálatot.
 
@@ -48,7 +48,7 @@ Az, hogy ma mennyire hallod a tested, több forrásból is táplálkozhat, és a
 
 Az észrevevés mögött a belső tájékozódás szükséglete áll: tudni szeretnéd, hol tartasz. Ha ez gyenge, a tested csak a hangosabb jelekkel tud szólni. Ha erős, de nincs mellé nyugalom, a figyelem könnyen túl sok lesz.
 
-Gyakori ellentmondás: „szeretném érezni magam” és „nincs időm arra, amit érezni fogok”. Aki sokat vállal, tudat alatt gyakran azért marad távol a testétől, mert a jelek követelnének valamit.
+Gyakori ellentmondás: „szeretném érezni magam” és „nincs időm arra, amit érezni fogok”. [modell] Aki sokat vállal, annál előfordulhat, hogy azért tartja távol magát a testétől, mert a jelek megállást vagy változtatást követelnének. Ez egy lehetséges magyarázat, nem tény.
 
 ## Tipikus automatikus gondolatok
 
@@ -60,11 +60,11 @@ Gyakori ellentmondás: „szeretném érezni magam” és „nincs időm arra, a
 
 ## Aktiváló helyzetek és fenntartó körök
 
-Az észrevevés romlik hosszú képernyőzésnél, határidő előtt, alváshiányban, ügyeletben, vitában, és bárhol, ahol a külső ingerek nagyok. Fenntartó kör: kevés jelet észlelsz, ezért a kimerülés későn derül ki, a későn jött jel erősebb, ezért ijesztőbb, és ezért még kevésbé szívesen nézel oda. Másik irányban: sok jelet észlelsz, ezért szorongsz, a szorongás újabb jeleket kelt, és a figyelem folyamatosan a testeden marad.
+[magyarázat] Az észrevevés romolhat hosszú képernyőzésnél, határidő előtt, alváshiányban, ügyeletben, vitában, és bárhol, ahol a külső ingerek nagyok. Fenntartó kör: kevés jelet észlelsz, ezért a kimerülés későn derül ki, a későn jött jel erősebb, ezért ijesztőbb, és ezért még kevésbé szívesen nézel oda. Másik irányban: sok jelet észlelsz, ezért szorongsz, a szorongás újabb jeleket kelt, és a figyelem folyamatosan a testeden marad.
 
 ## Életterületek
 
-**Munka.** Aki későn érzi meg a fáradtságot, hajlamos túlhúzni a napot. **Mozgás.** Az edzés közbeni jelek (feszülés, szívverés, ízületi nyomás) megkülönböztetése segít a terhelés beállításában. **Kapcsolatok.** A feszültség korai észrevétele időt ad arra, hogy ne a vita közepén vedd észre, hogy remegsz. **Alvás és étkezés.** Az éhség, a jóllakottság és az álmosság jeleinek követése a legegyszerűbb mindennapi gyakorlat.
+**Munka.** Aki későn érzi meg a fáradtságot, hajlamos túlhúzni a napot. A hétköznapi jelek: az éhség (korgó gyomor, remegés, ingerlékenység), a szomjúság (száraz száj, fejnehezség), a vizelési inger, amelyet sokan egy megbeszélés vagy egy műszak miatt órákig elnyomnak, és a feszülés a nyakban, az állkapocsban vagy a vállban. A jelek felismerése nem nemhez vagy életkorhoz kötött: egy gyerekekkel foglalkozó apa, egy ügyeletes orvos, egy hetven feletti kertész vagy egy gyesen lévő anya ugyanúgy elnyomhatja őket, és a jelek erőssége, jelentése és megszokott kezelése egyénenként nagyon eltér. **Mozgás.** Az edzés közbeni jelek (feszülés, szívverés, ízületi nyomás) megkülönböztetése segít a terhelés beállításában. **Kapcsolatok.** A feszültség korai észrevétele időt ad arra, hogy ne a vita közepén vedd észre, hogy remegsz. **Alvás és étkezés.** Az éhség, a jóllakottság és az álmosság jeleinek követése a legegyszerűbb mindennapi gyakorlat.
 
 ## Erősségek és vakfoltok
 
@@ -76,9 +76,11 @@ Az észrevevés romlik hosszú képernyőzésnél, határidő előtt, alváshiá
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A sávhatárok helyi megállapodások az olvasás megkönnyítésére; nem publikált klinikai határértékek, és a magyar változatra nincs normaadat.
+A sávhatárok az olvasás megkönnyítésére szolgálnak; nem publikált klinikai határértékek, és a magyar változatra nincs normaadat.
 
-**Alacsony (2,0 alatt).** A testi jeleket ritkán veszed észre, vagy ritkán gondolsz rájuk. Lehet, hogy kevés van belőlük, lehet, hogy a figyelmed máshol van. **Közepes (2,0–3,5).** Időnként észleled, főleg erősebb jelnél vagy csendes pillanatban. **Magas (3,5 fölött).** Gyakran követed a testi jeleket. Ez akkor előny, ha nem jár együtt aggodalommal; ha igen, nézd meg a Nem-aggódás eredményt.
+Az alkalmazás ugyanennél az alskálánál öt sávot használ (0–1, 1–2, 2–3, 3–4, 4–5 között), és a fejezet is ezeket követi.
+
+**Alacsony (1 alatt).** A testi jelek csak akkor jutnak el hozzád, ha már nagyon erősek. Ennek több oka lehet, például tartós hajszoltság; nem hiba, sok esetben alkalmazkodás. **Csökkent (1 – 2 alatt).** Néha észreveszed, néha lemarad; jellemző a „túl későn veszem észre, hogy fáradt vagy éhes vagyok” minta. **Közepes (2 – 3 alatt).** A fontosabb jeleket érzed, a finomabb árnyalatok kicsúszhatnak. **Jó (3 – 4 alatt).** Aktív testi figyelem: hamar észreveszed az energia, a feszültség és az érzelem korai jeleit. **Magas (4–5).** Gyakran követed a testi jeleket. Ez akkor előny, ha nem jár együtt aggodalommal; ha igen, nézd meg a Nem-aggódás eredményt.
 
 Ha az alskála átlaga alacsony, de rendszeres testi panaszod van, nem a kérdőív, hanem az orvosi vizsgálat dönt.
 
@@ -94,7 +96,7 @@ Dóra szerint a testével minden rendben, amíg a fejfájás meg nem érkezik. N
 > „Mikor szoktad utoljára megnézni, hogy a vállad hol tart?”
 > „Soha. Eszembe sem jut.”
 
-[példa] Dóra az órájára két hangjelzést állít be, és ilyenkor lehunyt szemmel megnézi: hol szorít, hol enged. Egy hónap múlva a fejfájás ritkább.
+[példa] Dóra az órájára két hangjelzést állít be, és ilyenkor lehunyt szemmel megnézi: hol szorít, hol enged. Egy hónap múlva Dóra úgy érzi, hogy a fejfájás ritkább; hogy ezt a gyakorlat okozta-e, vagy közrejátszott a kevesebb képernyőidő is, nem tudható.
 
 [kérdés] Melyik napszakban lenne a legkönnyebb három másodpercre beállítani egy ilyen „testellenőrzést”?
 
@@ -112,7 +114,7 @@ Imre elmegy a háziorvoshoz, aki ortopédhez küldi. Az észrevevés itt arra j�
 
 ### Eszter, 34 éves, általános iskolai tanár
 
-Eszter alig kerüli el a testi jeleket: a szívverése, a gyomra, a torka mind megjelenik a tudatában.
+Eszter alig tud eltekinteni a testi jelektől: a szívverése, a gyomra, a torka mind megjelenik a tudatában.
 
 > „Mintha mindig egy belső hangosbemondó szólna.”
 > „És ilyenkor mit gondolsz?”
@@ -134,6 +136,8 @@ Eszter alig kerüli el a testi jeleket: a szívverése, a gyomra, a torka mind m
 ## Gyakorlatok
 
 Ezek apró kísérletek, nem terápia. Ha valamelyik inkább felkavar, mint kinyugtat, tedd le.
+
+**Fontos óvatosság.** A testre irányuló figyelem nem mindenkinek nyugtató. Ha átéltél traumát, panikrohamaid vannak, erős a szorongásod, vagy étkezési zavarral küzdesz, a test belső jeleire figyelés felerősítheti a nyugtalanságot, a testkép feletti rágódást vagy az emlékképeket. Ilyenkor válassz rövidebb, külső pontra irányuló változatot: nézd meg, hol érinti a talpad a padlót, vagy nevezz meg a szobában öt tárgyat, és csak utána, ha jólesik, térj vissza egy-két másodpercre a testedhez. Ha ez is rossz érzést kelt, hagyd abba, és beszélj szakemberrel, mielőtt folytatod.
 
 ### 1. Háromszori testellenőrzés
 

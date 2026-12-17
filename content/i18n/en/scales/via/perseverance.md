@@ -17,7 +17,7 @@ title: Perseverance
 
 The scale consists of three statements: "I finish what I start", "I don't give up easily, even when there are obstacles", and "I am persistent, even if progress is slow". None of them has to be reversed; the sum of the five-point answers is between 3 and 15, and the interface shows it ranked among the twenty-four strengths.
 
-The VIA set here is an in-house abbreviation, not the official instrument; I do not claim it is identical to it, and I found no validation of the Hungarian translation. McGrath (2014) analyzed the long original on the answers of 458,998 adults, and also questioned the content unity of the individual scales.
+The VIA set here is an in-house abbreviation, not the official instrument; the items are local compilations and are not validated. McGrath (2014) analyzed the long original on the answers of 458,998 adults, and also pointed to the multidimensionality of the individual scales.
 
 What the scale does not reveal: why you persist, or when it would be better to let go. It does not distinguish perseverance from stubbornness, inner passion from duty, and it does not measure passion. The grit scale of Duckworth and Quinn (2009) is similar, but it has eight items and two factors; in the VIA, perseverance is a strength separate from this, so do not treat the two scores as identical.
 
@@ -27,7 +27,7 @@ What the scale does not reveal: why you persist, or when it would be better to l
 
 [kutatás] Duckworth and colleagues (2007) described grit as perseverance and passion for long-term goals, and across several samples it explained on average 4% of the variance in success outcomes. According to the meta-analysis of Credé and colleagues (2017), which summarized 88 independent samples (66,807 people), grit correlates only moderately with performance and very strongly with conscientiousness, and it is mainly the perseverance of effort that seems useful.
 
-[kutatás] According to Jachimowicz and colleagues (2018), the grit scale actually captures perseverance more, and adding passion predicts performance: in their meta-analysis of 127 studies, the effects were larger where participants were more passionate about the field.
+[kutatás] According to Jachimowicz and colleagues (2018), the grit scale captures only perseverance, not passion; perseverance alone did not predict performance, but together with attained passion it did. In their meta-analysis of 127 studies (n = 45,485), the associations were larger where participants were more passionate about the field, and two further studies of theirs also found the combination of perseverance and passion predictive.
 
 [magyarázat] These studies concern the grit construct, not VIA perseverance, but the common core, long-term effort, applies here too: perseverance alone is worth less if there is no value behind it.
 
@@ -40,6 +40,8 @@ Where perseverance comes from in your case cannot be read from the number; its p
 [modell] Alongside this, several paths are possible: the example, if you were surrounded by adults who did not give up even in difficulty; a small experience of success that showed that perseverance pays off; taking responsibility early; or, on the contrary, giving up having been experienced as failure or shame, and so you do not dare to get off.
 
 [magyarázat] The last path is a shadowy one: perseverance is sometimes not a free choice but fear that if you do not persist, you count as worthless.
+
+[magyarázat] Family or social expectations may also stand behind perseverance: "a woman must endure", "a man does not give up", "we persevere for the children". Such an expectation can turn perseverance into self-sacrifice and leaves little room for the question of what is good for you. If the situation is harmful (an abusive relationship, lasting burnout), perseverance is not a virtue but a risk, and it is worth asking for help.
 
 ## Unmet needs and inner conflict
 
@@ -55,7 +57,7 @@ Behind perseverance there can be a need for achievement, recognition, security, 
 
 ## Triggering situations and maintaining loops
 
-Perseverance is tested by a long project, slow recovery, the plateau of learning, routine work and every situation where there is no quick feedback. It is weakened by lack of sleep, loneliness, the lack of a clear goal.
+Perseverance is tested by a long project, slow recovery, the plateau of learning, routine work and every situation where there is no quick feedback. It can be weakened by lack of sleep, loneliness, the lack of a clear goal.
 
 [modell] Coping patterns. *Avoidance:* you put off the hard part and only find strength at the end. *Surrender:* you go through everything and do not ask whether it is worth it. *Overcompensation:* you persist for others too, and you get irritated when the rest give up.
 
@@ -85,11 +87,11 @@ A maintaining loop: perseverance earns recognition, the recognition reinforces i
 
 **Stubbornness.** Stubbornness is holding on without changing; perseverance is steadfastness for a worthwhile goal.
 
-**Compulsive traits or burnout.** If perseverance comes with compulsion, self-punishment, or already wears you out, it is worth talking to a professional.
+**Excessive self-restraint, perfectionism or burnout.** If perseverance comes with compulsion, self-punishment, or already wears you out, it is worth talking to a professional.
 
 ## Low, medium and high score {d}
 
-I drew the three ranges on the 3 to 15 total myself; there is no published norm behind them, and the interface rather highlights the order of the strengths among themselves.
+We drew the three ranges locally on the 3 to 15 total myself; there is no published norm behind them, and the interface rather highlights the order of the strengths among themselves.
 
 **Low (3–7).** You let go of hard things sooner, or find it hard to see through what you started. This can also be a clarifying of priorities, not only a lack.
 
@@ -171,6 +173,8 @@ Choose a long goal, and every day put only a ten-minute portion into it.
 
 Next to three long commitments of yours, write down: why it matters, what it costs, what I would give for it.
 
+A few questions can help the decision. What do I gain if I keep going, and what do I lose? What would I tell a friend in the same situation? Is there already exhaustion or harm in the situation (sleep, relationships, health)? Is the "just a little more" about the time already invested, or about what lies ahead? This is the "sunk cost trap": time and energy already spent are not a good argument for continuing. Finally: what could be the next small, testable step (a conversation, a week's trial) before you decide for good?
+
 *Be careful:* the judgment should not be harsh.
 
 ### 3. A rest in the plan
@@ -197,4 +201,4 @@ Think of something you let go of, and write down what it gave you and what it to
 
 [magyarázat] That is why perseverance alone is not desirable: flexible letting go is also a strength. The relation between perseverance and grit can only be carried over to the VIA scale with caution.
 
-Three items are too few for depth; I found no Hungarian validation, the ranges are in-house limits, and no professional has reviewed them. If constant drive wears you out, or nothing interests you anymore, a psychologist can help. In an unbearable moment you can dial 116-123 (Hungary; Lelki Elsősegély, mental health first aid), and in immediate danger 112. If you are outside Hungary, call your local emergency number (112 in the EU).
+Three items are too few for depth; there is no Hungarian validation, the ranges are in-house limits, and no professional has reviewed them. If constant drive wears you out, or nothing interests you anymore, a psychologist can help. In an unbearable moment you can dial 116-123 (Hungary; Lelki Elsősegély, mental health first aid), and in immediate danger 112. If you are outside Hungary, call your local emergency number (112 in the EU).

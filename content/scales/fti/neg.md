@@ -24,7 +24,9 @@ A pontszám a tíz válaszod összege, és kizárólag az önképedről árulkod
 
 A tíz állítás mások érzelmeinek és gesztusainak olvasásáról, beleérzésről, több szempontú látásról, intuícióról, a kapcsolatok mélységének fontosságáról, jó nyelvi képességről, idealizmusról, könnyű elérzékenyülésről, a sok tényező egyidejű mérlegeléséről és a bizalomépítés elsőbbségéről szól. Egytől ötig értékeled őket, az összeg tíz és ötven között van. Fordított tétel itt sincs.
 
-A jogvédett, ötvenhat tételes FTI-től ez a lista független, saját fogalmazású; azonos mérést nem állítok, a magyar változat validációját nem találtam. Vegyes tartalmú tételcsoport is: az empátia (érzelmi és kognitív), az intuíció és a nyelvi jártasság három különböző dolog.
+A jogvédett, ötvenhat tételes FTI-től ez a lista független, saját fogalmazású; ez nem azonos mérés; a tételek helyben készültek, validálatlanok. A tételcsoport vegyes tartalmú: az empátia (érzelmi és kognitív), az intuíció és a nyelvi jártasság három különböző dolog.
+
+[modell] A Fisher-féle modell négy vonáscsoportot ír le a neurokémiai rendszerekhez kötve: Felfedező (a szakcikkben „Kíváncsi/Energikus”, dopamin), Építő („Óvatos/Normakövető”, szerotonin), Irányító („Elemző/Kemény fejű”, tesztoszteron) és Közvetítő („Proszociális/Empatikus”, ösztrogén/oxitocin); a megfelelések hipotézisek. A modell szerint ezek nem kizárólagos típusok: mindenkiben mind a négy jelen van, különböző mértékben, és a skála csak a negyediket érinti. A fejezet ezért „Közvetítő típus” helyett vonásokról beszél (lásd a Szakirodalom szakaszt).
 
 [magyarázat] Az empátia tényleges megnyilvánulását nem méri. Magas pontszámnál valaki empatikusnak tartja magát, de hogy a környezete is így látja-e, vagy hogy pontosan olvassa-e mások érzéseit, az külön kérdés. Arról sem szól, hogy egy vitában mennyire tudsz közvetíteni.
 
@@ -32,13 +34,13 @@ A jogvédett, ötvenhat tételes FTI-től ez a lista független, saját fogalmaz
 
 [modell] Fisher az ösztrogén- és oxitocinrendszert a társas érzékenységgel, a verbális és hálózatos gondolkodással, valamint az empátiával kötötte össze. A modell szerint ez a rendszer segít abban, hogy a sok szál között lásd az összefüggéseket, és kapcsolatban gondolkodj.
 
-Egy tipikus lánc: társas helyzet adódik (kiváltó helyzet), a gondolat „mit érezhet a másik, mi van a háttérben?”, a testben fokozott éberség, finom ráhangolódás, a viselkedésben kérdezés, árnyalás, a konfliktus tompítása. A következmény: meleg kapcsolatok, de elfáradás és halogatott döntések, ha túl sok szempontot hordasz.
+[modell] Egy lehetséges lánc: társas helyzet adódik (kiváltó helyzet), a gondolat „mit érezhet a másik, mi van a háttérben?”, a testben fokozott éberség, finom ráhangolódás, a viselkedésben kérdezés, árnyalás, a konfliktus tompítása. A következmény lehet: meleg kapcsolatok, de elfáradás és halogatott döntések, ha túl sok szempontot hordasz.
 
-[kutatás] Fisher és munkatársai (2015) egy nagy online mintán negyedik dimenzióként azonosították a Proszociális/Empatikus csoportot, egyetemistáknál pedig a NEO-FFI-vel is összehasonlították. Hogy pontosan melyik Big Five-dimenzióhoz állt közel, az absztraktból nem látszik.
+[kutatás] Fisher és munkatársai (2015) egy nagy online mintán (egy amerikai társkereső oldal 39 913 tagja, más országokból további 70 000 felett) negyedik dimenzióként írták le a Proszociális/Empatikus csoportot, egy egyetemista mintán (n = 215) pedig a NEO-FFI-vel is összehasonlították, és konvergens érvényességet jeleztek. Hogy pontosan melyik Big Five-dimenzióhoz állt közel, az absztraktból nem látszik.
 
 [kutatás] Brown és munkatársai (2013) két fMRI-vizsgálatban azt találták, hogy a Proszociális/Empatikus pontszám az inferior frontális tekervény, az elülső insula és a fusiform gyrus aktivitásával járt együtt; ezeket a területeket a szerzők a tükörneuronokkal és az empátiával hozzák összefüggésbe, és az ösztrogén–oxitocin-hipotézis mellett szólónak értelmezik. Nem mértek oxitocint vagy ösztrogént. A tükörneuron-értelmezés ráadásul önmagában is vitatott terület.
 
-[kutatás] A közvetlen oxitocin-kutatás nehéz terep: Walum, Waldman és Young (2016) szerint az orrspray-s oxitocin-vizsgálatok többnyire alacsony statisztikai erejűek, és nagy a valószínűsége, hogy a publikált eredmények nagy része nem valódi hatás. A szerzők ezért javasolják az eredmények óvatos kezelését.
+[kutatás] A közvetlen oxitocin-kutatás nehéz terep: Walum, Waldman és Young (2016) szerint az orrspray-s oxitocin-vizsgálatok általában alacsony statisztikai erejűek, és nagy a valószínűsége, hogy a publikált intranazális oxitocin-eredmények többsége nem valódi hatást mutat. A szerzők ezért javasolják az eredmények óvatos kezelését.
 
 [magyarázat] Mindez azt jelenti: az „oxitocin-típus” címke ma nem támasztható alá megbízható adattal, és a „szeretethormon” népszerű képe sem ad alapot egy személyiségvonás magyarázatára.
 
@@ -48,7 +50,7 @@ A finom ráhangolódás eredetére tíz tételből nem lehet következtetni, és
 
 [modell] Temperamentum: sok gyerek már kicsiként érzékenyebben reagál mások hangulatára. Tanulás: ha a családban az érzések beszédtéma voltak, vagy ha neked kellett a felnőttek hangulatát figyelned (például egy feszült otthonban), a figyelem hamar hangolódott. Szerep: ápoló, tanító, mediátor foglalkozásban a vonás tovább erősödik.
 
-[kutatás] A hormonokkal való kapcsolatról a kutatás nagyrészt magzati tesztoszteronnal dolgozott: Chapman és munkatársai (2006) 193 gyerek körében az magzati tesztoszteronszint és az empátiamérők (EQ-C, Reading the Mind in the Eyes) között negatív összefüggést találtak. Ez nem az ösztrogénről vagy az oxitocinról szól, felnőttekre nem vonatkozik, és csoportszintű.
+[kutatás] A hormonokkal való kapcsolatról a kutatás nagyrészt magzati tesztoszteronnal dolgozott: Chapman és munkatársai (2006) 193, 6–8 éves gyerek körében a magzati tesztoszteronszint (a terhesség második harmadában végzett magzatvízvizsgálatból) és az empátiamérők (az anyák töltötte EQ-C és a gyerekek Reading the Mind in the Eyes feladata) között negatív összefüggést találtak. Ez nem az ösztrogénről vagy az oxitocinról szól, felnőttekre nem vonatkozik, és csoportszintű.
 
 [magyarázat] Az empátia előfordulása és erőssége tehát valószínűleg sokféle hatás eredménye. Ha magad nagyon ráhangolódónak érzed magad, ez lehet kora gyermekkori alkalmazkodás, különleges érzékenység, tanult szokás, vagy ezek keveréke; egyik sem „bizonyított”.
 
@@ -60,7 +62,7 @@ Másik konfliktus: a mélység és az üzleti, tárgyszerű döntés között. H
 
 ## Hogyan hangzik a hang a testben és a nyelvben
 
-Közvetítő hangvétel: kérdések, hasonlatok, „ha jól értem, te úgy érzed…”, „egyrészt… másrészt…”. A testben nyitott arc, rugalmas szemkontaktus, gyakori bólintás; fáradtságban a mellkas és a torok szorulása, a fej nehézsége.
+Közvetítő hangvétel: kérdések, hasonlatok, „ha jól értem, te úgy érzed…”, „egyrészt… másrészt…”. A testben nyitott arc, rugalmas szemkontaktus, gyakori bólintás; fáradtságban előfordulhat a mellkas és a torok szorulása, a fej nehézsége. Ez általános leírás, nem mért adat.
 
 ## Tipikus automatikus gondolatok
 
@@ -106,15 +108,17 @@ A Közvetítő vonások akkor erősödnek, ha feszült emberek vannak körülöt
 
 **Empátia és érzelmi fertőzés.** Aki átveszi a másik szorongását, nem feltétlenül érti jobban, és saját határai is elmosódnak.
 
+[modell] **Kognitív és affektív empátia, empátiás kimerülés.** A kognitív empátia azt jelenti, hogy érted, mit gondol és érez a másik; az affektív empátia azt, hogy te magad is átéled valamennyit belőle. A két oldal nem feltétlenül társul: valaki jól olvashatja a másikat anélkül, hogy megérinti, és fordítva, átérezhet valamit anélkül, hogy értené az okát. Ha a másik fájdalmát nap mint nap átveszed (például segítő munkában), az empátiás kimerülés vagy együttérzési fáradtság is kialakulhat: fáradtság, ingerlékenység, eltompulás. Ez nem az empátia fokozódása, hanem jel, hogy a töltődés elmaradt. A tíz állítás főleg az önképet kérdezi, a kognitív és az affektív oldalt nem választja szét. Kapcsolódó fejezetek: a bf.A (a barátságosság és a gondoskodás, de nem azonos az empátiával) és a bf.O (a nyitottság, vagyis az új nézőpontok iránti fogékonyság).
+
 ## Alacsony, közepes és magas pontszám {d}
 
 A tartományok az oldal helyi megállapodásai, norma és klinikai küszöb nélkül.
 
-**25 alatt.** Kevésbé jellemzőek rád a leírt jegyek: a mások belső állapotára való kiterjedt ráhangolódás és a nagy kép keresése nem a legerősebb oldalad.
+**10–24.** Kevésbé jellemzőek rád a leírt jegyek: a mások belső állapotára való kiterjedt ráhangolódás és a nagy kép keresése nem a legerősebb oldalad.
 
-**25 és 35 között.** Néha ráérzel a másikra és árnyalsz, máskor tárgyilagosan döntesz.
+**25–35.** Néha ráérzel a másikra és árnyalsz, máskor tárgyilagosan döntesz.
 
-**35 fölött.** Erősen jelen van a ráhangolódó, kapcsolatközpontú, többféle nézőpontot mérlegelő gondolkodás. Ügyelj a saját határaidra és arra, hogy tudj dönteni.
+**36–50.** Erősen jelen van a ráhangolódó, kapcsolatközpontú, többféle nézőpontot mérlegelő gondolkodás. Ügyelj a saját határaidra és arra, hogy tudj dönteni.
 
 Egyik sávból sem következik, mennyire vagy jó ember vagy mennyire pontosan olvasol másokat.
 
