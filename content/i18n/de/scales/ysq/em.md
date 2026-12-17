@@ -143,6 +143,10 @@ In Gesprächen über das Schema Verstrickung ist ein häufiges Missverständnis,
 
 **Unsichere Beziehung.** Wenn neben der Verstrickung Kontrolle, Drohung oder Gewalt besteht, ist das keine Schemafrage: Hol dir Hilfe.
 
+**Wenn Abstand schützt.** Wenn deine Familie oder dein Partner dich misshandelt, bedroht, einschüchtert oder fast jeden deiner Schritte kontrolliert (Zwangskontrolle), ist das Abrücken kein Verrat und kein Schema, sondern Selbstschutz. Dann hat Sicherheit Vorrang. Bei unmittelbarer Gefahr ruf die 112; für seelische Unterstützung und Rat ist die 116-123 rund um die Uhr erreichbar, und auch eine Familien- oder Opferhilfestelle kann helfen.
+
+**Ungarischer Kontext.** In Ungarn sind Mehrgenerationenhaushalte, die Pflege der Eltern und finanzielle Abhängigkeit häufig; für sich genommen sind das kein Schema, sondern eine Lebenssituation. Entscheidend ist, ob du in dieser Situation eine Wahl und eine eigene Stimme hast oder ob nur Zwang und Schuldgefühl sie aufrechterhalten. Dieser Absatz ist unsere eigene Beobachtung, kein Forschungsergebnis; auch die Studie von Jin und Roopnarine zeigt, dass die Bedeutung von Verstrickung je nach Kultur variiert.
+
 ## Niedriger, mittlerer und hoher Wert {d}
 
 Aus den sechsstufigen Items berechnen wir einen Durchschnitt. Das Band unter 2,7 und das Band über 4,3 sind die äußeren Drittel des Bereichs; diese Einteilung haben wir selbst festgelegt.

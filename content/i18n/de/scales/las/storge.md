@@ -15,6 +15,8 @@ title: Storge (freundschaftlicher Liebesstil)
 
 Die Storge-Skala besteht aus vier Items, dem Durchschnitt von Antworten, die von 1 bis 5 bewertet werden. Es gibt kein umgekehrt gepoltes Item, deshalb bedeutet eine höhere Zahl immer, dass Ursprung und Charakter der Freundschaft stärker sind. Die Items beziehen sich alle auf deine jetzige (oder letzte) Beziehung, auch in der Vergangenheitsform: darauf, wie ihr angefangen habt und was aus eurem Verhältnis geworden ist.
 
+Die Skala ist einer der sechs Liebesstile von John Alan Lee (1973): Eros (Leidenschaft), Ludus (Spiel), Storge (Freundschaft), Pragma (vernünftige Passung), Mania (besitzergreifendes, ängstliches Verlangen) und Agape (selbstlose Fürsorge). Die Kurzform der Love Attitudes Scale entwickelten Hendrick, Hendrick und Dicke (1998): Laut Abstract schufen sie in drei Studien mit über 2700 Teilnehmenden Kurzversionen mit 4 bzw. 3 Items pro Subskala. Ein allgemeines Muster zum Zusammenhang von Storge und Zufriedenheit lässt sich aus den hier verwendeten geprüften Quellen nicht ableiten, deshalb behaupten wir keines.
+
 [kutatás] Das Instrument ist eine Kurzfassung der Love Attitudes Scale; über ihre Formen mit 24 und 18 Items berichtete eine taiwanesische Studie mit 460 Studierenden mit ähnlicher Struktur (Huang, 1999).
 
 [magyarázat] Die Kurzform wird also international verwendet, für die Validierung der ungarischen Fassung habe ich jedoch keine Veröffentlichung gefunden. Hier läuft eine eigene Übersetzung, ohne Referenzwerte.
@@ -147,7 +149,21 @@ Edit lädt ihre Kinder zum Mittagessen ein, damit sie József kennenlernen.
 
 [kérdés] Wie schnell stürzt du dich gern hinein, und was hilft, dass es auch für andere verständlich wird?
 
+### Orsolya, 34 Jahre, Grafikerin
+
 **Was lehren die Geschichten von Márta, Tibor und Edit?** Márta suchte die Neuheit, die in der Freundschaft fehlte, Tibor die Wiederentdeckung jenseits der Aufgaben, Edit rang damit, wie eine langsam gewachsene Beziehung beurteilt wird. Storge ist kein Mangel, aber sie will gepflegt werden.
+
+[példa] Bei Orsolya zeigt der niedrige Storge-Wert keinen Mangel an, sondern dass sie anders begonnen hat, als die Skala fragt. Auch bei einer niedrigen Zahl kann die Beziehung gut sein.
+
+> „Früher dachte ich, etwas fehle, weil wir nicht zuerst Freunde waren.“
+> „Und jetzt?“
+> „Jetzt sehe ich, dass bei uns einfach die Reihenfolge anders ist.“
+
+Orsolya beschließt, die „Freundschaftsgeschichte“ nicht zu erzwingen, sondern zu schauen, was in der Beziehung der beiden funktioniert.
+
+[kérdés] Was funktioniert in deiner Beziehung gut, unabhängig davon, wie sie begonnen hat?
+
+**Was lehren die Geschichten von Márta, Tibor, Edit und Orsolya?** Márta suchte die in der Freundschaft fehlende Neuheit, Tibor das Wiederentdecken jenseits der Aufgaben, Edit rang damit, wie andere eine langsam gewachsene Beziehung beurteilen, und Orsolya damit, dass niedriges Storge kein Mangel ist. Auch hohes Storge ist keine fertig geschenkte Sicherheit: Es will gepflegt werden.
 
 ## Kommunikationsbeispiele
 

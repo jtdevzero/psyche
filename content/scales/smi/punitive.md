@@ -24,7 +24,7 @@ updated: 2026-12-15
 
 Az SMI a sématerápia módmodelljét követi, és tizenhárom belső állapotot különít el: gyermeki, megküzdő, szülői és egészséges felnőtt állapotokat. A „Büntető szülő” a szülői módok közé tartozik. Öt állításra felelsz 1-től (soha) 6-ig (mindig), a pontszám pedig a válaszok átlaga. Az állítások egy szigorú belső hangról, a „valami alapvetően rossz van bennem” érzéséről, a kis hibák miatti bűntudatról, a büntetés megérdemlésének gondolatáról és az önmagaddal szembeni szigorúságról szólnak.
 
-Az itteni változat saját fordítás, Young, Arntz és Atkinson (2007) kérdőívére építve, módonként öt tétellel. A kutatásokban sokat vizsgált 118 tételes Short Schema Mode Inventory más eszköz: Lobbestael és munkatársai 2010-ben egy 863 fős mintán elemezték, és tizennégy tényezőt találtak. Ezek az adatok az öttételes helyi változatról nem mondanak semmit. A tételeket külön nem ellenőriztük, normaadat nincs.
+Az itteni változat saját szerkesztésű, rövidített eszköz: a Young, Arntz és Atkinson (2007) kérdőív témáit követi, módonként öt tétellel, de a tételek szövege adaptált, nem szó szerinti fordítás, és a módok készlete (tizenhárom, köztük a Bölcs felnőtt) eltér a 118 tételes eszközétől. A tételek pontos eredetét forrásból nem tudtuk ellenőrizni. A kutatásokban sokat vizsgált 118 tételes Short Schema Mode Inventory más eszköz: Lobbestael és munkatársai 2010-ben 863 nem beteg, illetve I. és II. tengelyes beteg résztvevő adatán elemezték, és tizennégy tényezőt találtak. Ezek az adatok az öttételes helyi változatról nem mondanak semmit. A tételeket külön nem ellenőriztük, normaadat nincs.
 
 Arra nem ad választ, hogy a szüleid valóban büntetők voltak-e, vagy hogy a hang jogos-e. Depressziót vagy személyiségzavart sem jelez, és azt sem, hogyan viselkednél egy nehéz helyzetben. Mivel öt tételről van szó, egyetlen válasz egész pontot ront vagy javít az átlagon, így a 3,4 és a 3,8 közti különbségből ne következtess semmire.
 
@@ -34,7 +34,7 @@ A 2, 3, 4 és 5 körüli sávhatárokat a felület állapította meg magának, k
 
 A sématerápiás szemlélet szerint a módok pillanatnyi állapotok: az ember nem „büntető szülő”, hanem időnként abba az állapotba kerül. Ugyanaz a személy egy nyugodt vasárnap délelőtt barátságos, egy elrontott munkanap után pedig kegyetlen önmagával. A pontszám azt mutatja, hogy az utóbbi hat hónapban ez az állapot mennyire gyakran vette át az irányítást, nem azt, hogy ki vagy.
 
-A kör, ahogy a modell leírja, egy jól felismerhető sorból áll. Először jön egy kiváltó helyzet: hiba, kritika, egy kimondott szükséglet, egy jó nap után az „ez túl szép”. Ezt követi a hang: „elrontottad”, „nem érdemled meg”, „hogy lehetsz ilyen”. Az érzés szégyen, bűntudat, tehetetlen düh, olykor megkönnyebbülés, mert a büntetés legalább lezárja a feszültséget. A testben összehúzódás, torokszorítás, gyomorfeszülés, lehajtott fej és sekély légzés jelezheti. Viselkedésben három irány lehetséges: behódolsz a hangnak (megvonod magadtól a pihenést, az örömöt, az ételt, a társaságot), elkerülöd (elterelsz, elalszol, mást csinálsz), vagy túlkompenzálsz (mások ellen fordítod a szigort, vagy tökélyre hajtasz). A következmény ugyanaz: a hiba nem lesz világosabb, a javítás nehezebb, a belső légkör hidegebb.
+[modell] A kör jól felismerhető sorból áll. Először jön egy kiváltó helyzet: hiba, kritika, egy kimondott szükséglet, egy jó nap után az „ez túl szép”. Ezt követi a hang: „elrontottad”, „nem érdemled meg”, „hogy lehetsz ilyen”. Az érzés szégyen, bűntudat, tehetetlen düh, olykor megkönnyebbülés, mert a büntetés legalább lezárja a feszültséget. A testben összehúzódás, torokszorítás, gyomorfeszülés, lehajtott fej és sekély légzés jelezheti; ezek gyakori leírások, nem a módmodell részei. Viselkedésben három irány lehetséges: behódolsz a hangnak (megvonod magadtól a pihenést, az örömöt, az ételt, a társaságot), elkerülöd (elterelsz, elalszol, mást csinálsz), vagy túlkompenzálsz (mások ellen fordítod a szigort, vagy tökélyre hajtasz). A következmény ugyanaz: a hiba nem lesz világosabb, a javítás nehezebb, a belső légkör hidegebb.
 
 [kutatás] Gilbert és munkatársai 2004-ben 246 egyetemista nő bevonásával azt találták, hogy az önkritika nem egyetlen dolog. Az önmagunkkal szembeni kritikus megnyilvánulásoknak két formáját különítették el: az egyik a hibákon való rágódás és a megfelelés hiányának érzése, a másik az önmagunk bántásának vágya és az önutálat. A funkciók is kettéváltak: az önjavítás célú kritika elkülönült attól, amely büntetni, megtorolni akar. A szerzők szerint az utóbbi lehet különösen káros, és ezt az önutálat erősíti, a megnyugtatni tudás pedig gyengíti.
 
@@ -44,17 +44,21 @@ A kör, ahogy a modell leírja, egy jól felismerhető sorból áll. Először j
 
 [magyarázat] A kapcsolat mérsékelt, és csoportszintű: az önkritikus embereknél a terápia nehezebben haladhat, ez azonban nem jelenti, hogy nálad sem fog. Az önkritika (a hang) kezelhető célpont lehet.
 
+[kutatás] Az önegyüttérzés irányába két forrás szól. Wakelin és munkatársai (2022) 20 randomizált vizsgálatot találtak, és 19 közlemény, 1350 résztvevő adataiból közepes, szignifikáns önkritika-csökkenést számoltak az önegyüttérzés-alapú beavatkozások után a kontrollhoz képest (Hedges g = 0,51); a vizsgálatok minősége közepes, a heterogenitás nagy volt. MacBeth és Gumley (2012) 14 vizsgálat 20 mintájában nagy negatív összefüggést találtak az önegyüttérzés és a pszichopatológia között (r = −0,54).
+
+[magyarázat] Mindkettő csoportszintű; a második összefüggés irányt nem mutat. Annyit jelez, hogy a hanghoz való melegebb viszony kutatott irány, de a te útját nem jósolja meg.
+
 ## Honnan alakulhat ki {d}
 
 Az, hogy a te büntető hangod miből állt össze, a kérdőívből nem olvasható ki. Négy lehetséges út következik; keveredhetnek, rád pedig nem biztos, hogy bármelyik is illik.
 
-[modell] Az első út a hangok átvétele. A gyerek a szigorú mondatot ritkán érzékeli „szülői hangként”, inkább úgy éli meg, hogy így működik a világ. Ha otthon a hiba következménye gúny, hideg elfordulás, kiabálás vagy szeretetmegvonás volt, a gyerek megtanulhatta, hogy a biztonság ára a tökéletes viselkedés. Ez azonban nem kötelező forgatókönyv, és nem csak a szülőktől jöhet: tanár, testvér, edző, vallási közösség, kortársak is szólhattak olyan hangon, amely később belülről folytatódott.
+[modell] Az első út a hangok átvétele. A gyerek a szigorú mondatot ritkán érzékeli „szülői hangként”, inkább úgy éli meg, hogy így működik a világ. Ha otthon a hiba következménye gúny, hideg elfordulás, kiabálás vagy szeretetmegvonás volt, a gyerek megtanulhatta, hogy a biztonság ára a tökéletes viselkedés. Ez azonban nem kötelező forgatókönyv, és nem csak a szülőktől jöhet: tanár, testvér, edző, vallási közösség, kortársak is szólhattak olyan hangon, amely később belülről folytatódott. Lehetséges útvonal az is, hogy egy környezet, amely a bűntudatot vagy a szégyent a viselkedés szabályozásának fő eszközének tekintette (például szigorú vallási vagy kulturális normák mellett), a hibázást erkölcsi kérdéssé tette; ez lehetőség, nem kutatási eredmény, és nálad nem biztos, hogy érvényes.
 
 [modell] A második útvonal a magyarázatkeresés. A gyerek számára gyakran elviselhetőbb azt hinni, hogy ő rossz, mint azt, hogy a környezete kiszámíthatatlan vagy fáradt: az előbbiből ugyanis következik, hogy lehet tenni valamit (jobbnak kell lenni). Ebből a nézőpontból a belső büntető hang a kényszerű magyarázat maradványa lehet, bár ezt vizsgálatok nem igazolták ilyen pontossággal.
 
-[magyarázat] A harmadik út a temperamentum. Ha kritikára érzékenyebb vagy, a szégyent mélyebben éled meg, vagy nehezebben nyugszol meg, ugyanabból a házból erősebb belső bírót vihetsz tovább, mint a testvéred. Ez nem hiba, csak különbség.
+[modell] A harmadik út a temperamentum. Ha kritikára érzékenyebb vagy, a szégyent mélyebben éled meg, vagy nehezebben nyugszol meg, ugyanabból a házból erősebb belső bírót vihetsz tovább, mint a testvéred. Ez nem hiba, csak különbség.
 
-[magyarázat] A negyedik út a későbbi tapasztalat: egy bántó munkahely, egy megalázó kapcsolat, egy közösség, ahol a hiba nyilvános megszégyenítést hozott. Felnőttkorban is formálódhat hang, vagy erősödhet fel egy régi.
+[modell] A negyedik út a későbbi tapasztalat: egy bántó munkahely, egy megalázó kapcsolat, egy közösség, ahol a hiba nyilvános megszégyenítést hozott. Felnőttkorban is formálódhat hang, vagy erősödhet fel egy régi.
 
 [kutatás] A módmodell empirikus próbái közül Lobbestael és munkatársai 2008-ban 489 résztvevővel vizsgálták a módokat és a személyiségzavar-vonásokat, és a hipotetizált kapcsolatok többségét igazolták, ugyanakkor jelezték, hogy egyes zavaroknál sok mód mutatott összefüggést, ezért a modell specifikussága kérdéses. A tanulmány a módok és a vonások együttjárásáról szól, nem arról, hogyan jönnek létre.
 
@@ -68,9 +72,9 @@ A sématerápiás gondolkodás szerint erre a válasz az egészséges felnőtt m
 
 ## Hogyan hangzik a hang a testben és a nyelvben
 
-A büntető hang nem mindig szavakban érkezik. Van, akinél arc és tekintet („kinéz a szemem sarkából magamra”), van, akinél testi összehúzódás, van, akinél csak egy hirtelen elvékonyodó hangulat. A nyelvezete viszont jellegzetes: általánosít („mindig”, „soha”), a személyt támadja a viselkedés helyett („ostoba vagyok”, nem „ez a lépés hibás volt”), és jövőre is ítélkezik („úgysem fog menni”).
+[magyarázat] A büntető hang nem mindig szavakban érkezik. Van, akinél arc és tekintet („kinéz a szemem sarkából magamra”), van, akinél testi összehúzódás, van, akinél csak egy hirtelen elvékonyodó hangulat. A nyelvezete viszont jellegzetes: általánosít („mindig”, „soha”), a személyt támadja a viselkedés helyett („ostoba vagyok”, nem „ez a lépés hibás volt”), és jövőre is ítélkezik („úgysem fog menni”).
 
-Érdemes észrevenni, melyik testrészeden jelenik meg először. Sokaknál a gyomorban, másoknál a nyakban vagy a mellkasban. Ez a korai jelzés később kapukulcs lehet: ha a testedben korábban megjelenik, mint a gondolat, maradhat időd közbeavatkozni.
+Érdemes észrevenni, melyik testrészeden jelenik meg először. Sokaknál a gyomorban, másoknál a nyakban vagy a mellkasban. Ez a korai jelzés később segíthet: ha a testedben korábban megjelenik, mint a gondolat, maradhat időd közbeavatkozni.
 
 ## Tipikus automatikus gondolatok
 
@@ -82,7 +86,7 @@ A büntető hang nem mindig szavakban érkezik. Van, akinél arc és tekintet (�
 - „Ez a következménye annak, ahogy viselkedtem.”
 - „Az öröm után mindig jön a büntetés, jobb, ha előre törlesztek.”
 
-Egyik mondat sem véletlen: mindegyik valamilyen igazságot torzít el. A „tudnod kellett volna” a visszatekintés kényelmetlen előnyét használja, hiszen akkor nem tudhattad, amit most tudsz. Az „előre törlesztek” a bűnhődést a jövő rossz érzése ellen próbálja biztosítékként használni.
+Ezek a mondatok gyakran egy-egy igazságmagot torzítanak. A „tudnod kellett volna” a visszatekintés kényelmetlen előnyét használja, hiszen akkor nem tudhattad, amit most tudsz. Az „előre törlesztek” a bűnhődést a jövő rossz érzése ellen próbálja biztosítékként használni.
 
 ## Aktiváló helyzetek és fenntartó körök
 
@@ -96,19 +100,21 @@ A fenntartó kör három változatban jelenik meg. A behódolásnál a hang győ
 
 ## Életterületek
 
+[magyarázat] Az alábbiak lehetséges megjelenések, nem kutatási eredmények.
+
 **Párkapcsolat.** A büntető hang a közelségben is megszólal: „nem érdemelsz ilyen kedvességet”, „előbb-utóbb úgyis rájön”. Ez vagy elhúzódáshoz vezet, vagy ahhoz, hogy a partnered kedvességét visszautasítod. Ha a konfliktusban a hang kifelé fordul, a vita személyeskedéssé válhat.
 
 **Család.** Családi helyzetekben a régi mondatok könnyebben visszatérnek. Szülőként a hang gyakran két irányba hat: vagy a saját hibáidért ostoroz („rossz szülő vagyok”), vagy a gyereket kezded túl szigorúan korrigálni, mert félsz, hogy a hiba rajtad múlik.
 
 **Munka.** A kritikára adott reakciót befolyásolja: egy közepes visszajelzésből is vizsgálat lehet. Közben a munkahelyi kimerülés, a hibák titkolása és a segítségkérés kerülése is a kör része lehet.
 
-**Barátság.** A hang elhitetheti, hogy teher vagy, ezért kevesebbet kérsz, kevesebbet mondasz. A barátaid viszont gyakran jóval kedvesebbek hozzád, mint te magadhoz, és ezt nehéz elhinni.
+**Barátság.** A hang elhitetheti, hogy teher vagy, ezért kevesebbet kérsz, kevesebbet mondasz. Előfordulhat, hogy a barátaid kedvesebbek hozzád, mint te magadhoz, és ezt nehéz elhinni.
 
 **Egészség és test.** Az önbüntetés megmutatkozhat az öngondozás elhanyagolásában: nem mész orvoshoz, kihagyod a pihenést, nem eszel rendesen, mert „most nem járna”. Itt a hang nem zajos, csak következetes.
 
 ## Erősségek és vakfoltok
 
-*Erősségek.* A büntető hangnak van előtörténete, és bizonyos szempontból védeni akart: segített megelőzni a megszégyenülést, ráhangolt a környezet elvárásaira, fenntartott egy belső mércét. Aki ezt hozza, gyakran felelősségteljes, lelkiismeretes, érzékeny az igazságtalanságra, és komolyan veszi a hatását másokra.
+*Erősségek.* Lehet, hogy a büntető hangnak volt előtörténete, és bizonyos szempontból védeni akart: segített megelőzni a megszégyenülést, ráhangolt a környezet elvárásaira, fenntartott egy belső mércét. Aki ezt hozza, gyakran felelősségteljes, lelkiismeretes, érzékeny az igazságtalanságra, és komolyan veszi a hatását másokra.
 
 *Vakfoltok.* A hang megvonja azt, amire a fejlődéshez szükség van: a hibák biztonságos vizsgálatát. Aki fél a következménytől, kevésbé merészkedik új dolgokba, kevésbé kér segítséget, és hajlamosabb eltitkolni a hibát. A szigor ráadásul nem feltétlenül tesz felelősebbé: lehet, hogy csak elfoglalja azt az energiát, amellyel a javításra volna szükség.
 
@@ -118,11 +124,13 @@ A fenntartó kör három változatban jelenik meg. A behódolásnál a hang győ
 
 **Büntető és Követelő szülő.** A büntető hang a hibára reagál visszamenőleg és megtorol („ezt megérdemled”), a követelő hang előre hajt, és a mérce kielégíthetetlenségével nyomaszt („még többet kell”). A kettő egy személyben is megszólalhat: előbb követel, utána büntet, ha nem sikerült.
 
-**Büntető szülő és Sebezhető gyermek.** A sebezhető gyermek az érzést (árvaság, szorongás, magány) hordozza, a büntető szülő azt a hangot, amely ezt az érzést megszégyeníti. Gyakran egymás után aktiválódnak: a hang csap le, és utána a gyermek érzi a szégyent.
+**Büntető szülő és Sebezhető gyermek.** A sebezhető gyermek az érzést (például magány, félelem, kiszolgáltatottság) hordozza, a büntető szülő azt a hangot, amely ezt az érzést megszégyeníti. Gyakran egymás után aktiválódnak: a hang csap le, és utána a gyermek érzi a szégyent.
 
 **Egészséges felelősségvállalás.** A „hibáztam, és ezt rendbe hozom” nem büntető. Itt a hang pontos, arányos, jövőbe néző és megengedi a tanulást. Ha az érzésed ez, valószínűleg az egészséges felnőtt mód szólal meg.
 
 **Depressziós rágódás.** Lehangoltság idején a gondolatok hasonlóan szólhatnak, de a büntető mód nem depresszió, és a pontszám nem diagnózis. Ha a hangulatod hosszan rossz, vagy az alvásod és az étvágyad megváltozott, szakember segíthet.
+
+**Bűntudat és szégyen.** A bűntudat egy cselekedetre vonatkozik („ezt rosszul tettem”), a szégyen az egész énre („velem van baj”). A büntető hang mindkettőt használja, de a szégyen az, ami megbénít; a bűntudat inkább a jóvátételhez vezet. Az „Egészséges felelősségvállalás” a bűntudat felé áll közel.
 
 **A valódi szülők.** A mód neve szülői, de a hang nem a szüleid leírása. Lehetett szeretetteljes környezetből is ilyen hang, és szigorú környezetből egészen más is. A pontszámból soha nem következik, hogy a szüleid vagy bárki más „hibás” volna.
 
@@ -166,7 +174,7 @@ Mit érdemes megfigyelni? A változás itt nem a hang elnémítása volt, hanem 
 
 Gergő szigorúnak ismert. Ha egy rakomány hibásan indul, hangosan számon kéri a csapatot. Fiatalabb kollégái félnek tőle, a felesége viszont azt látja, hogy este, a hiba után, Gergő képes percekig a konyhában állni, és magában forgatni, mit rontott el. Egyszer, amikor a lánya hibázott egy dolgozatban, Gergő ezt mondta neki: „Ezt miért nem néztél át?”
 
-[példa] Gergőnél a hang kifelé fordul. A belső ítélet kellemetlen, ezért a hiba felelősségét gyorsan másra tolja, mielőtt ő érezné a súlyát. Az ilyen túlkompenzálás védi a szégyentől, de a csapat és a család viseli.
+[példa] Gergő hangos számonkérése kifelé irányul. Ez a sématerápiás irodalomban inkább a támadó, zaklató megküzdő módhoz áll közel; a mód forrásának a tartalmát nem tudtuk ellenőrizni. Az öt tétel ráadásul csak az önmagad felé irányuló hangot méri, ezért Gergő kifelé irányuló viselkedéséről a kérdőív nem mond semmit. Ami nála a büntető hangra utal, az az esti belső ítélet. Lehet, hogy a kifelé fordulás a szégyentől véd, de a csapat és a család viseli.
 
 Egy nehéz hét után az egyik tapasztalt kollégája négyszemközt azt mondja:
 
@@ -252,6 +260,6 @@ A büntető hang szinte mindenkinek ismerős, és önmagában nem betegség. Sza
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Hivatkozások témánként: a módok mérése és kapcsolata személyiségzavar-vonásokkal (Lobbestael 2008; Lobbestael 2010, a 118 tételes rövid SMI), az önkritika formái és funkciói (Gilbert 2004), a terápiás kimenetel (Löw 2020), a szégyen (Kelly és Carter 2013), az önkritika és az önegyüttérzés (Wakelin 2022; MacBeth és Gumley 2012; Neff 2023), a perfekcionizmus (Limburg 2017). Mind csoportszintű, többnyire kérdőíves adat; az okokról nem dönt.
+[kutatás] Hivatkozások témánként: a módok mérése és kapcsolata személyiségzavar-vonásokkal (Lobbestael 2008; Lobbestael 2010, a 118 tételes rövid SMI), az önkritika formái és funkciói (Gilbert 2004), a terápiás kimenetel (Löw 2020), a szégyen (Kelly és Carter 2013), az önkritika és az önegyüttérzés (Wakelin 2022 a beavatkozások hatásáról; MacBeth és Gumley 2012 az önegyüttérzés és a pszichopatológia összefüggéséről; Neff 2023 áttekintése), a perfekcionizmus (Limburg 2017). Mind csoportszintű, többnyire kérdőíves adat; az okokról nem dönt.
 
 A korlátok: a kérdőív öt tételes, helyi fordítás, normaadat nélkül; a sávokat mi húztuk meg, és szakember a szöveget nem lektorálta. A módok modellkonstrukciók, nem biológiai tények és nem diagnózisok, a „szülői” elnevezés pedig nem állítja, hogy a szüleid ilyenek voltak. Ha a hang tartósan kínoz, vagy önbántó gondolataid támadnak, keresd a háziorvosodat vagy egy pszichológust. Éjjel-nappal, ingyen hívható a 116-123 (Lelki Elsősegély), közvetlen veszélyben a 112.

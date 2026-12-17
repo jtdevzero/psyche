@@ -2,6 +2,14 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## 10.68 – Lektori javítások (11. csomag)
+
+- **Fejezetek (9):** audit.H, des.total, iief.EF, las.storge, obgy.LA, saps.D, smi.punitive, via.curiosity, ysq.em. A lektori jelentés minden észrevétele kezelve: a sávhatárok egységesítve a kérdőívfájlokkal (pl. „6 vagy több”, „30 vagy több”, „4 vagy több”, „16 vagy több”), a forrásállítások a PubMed- és Crossref-rekordok absztraktjához igazítva, a jelöletlen állítások rétegjelölést kaptak, a gyakorlatokhoz hiányzó „Vigyázz” megjegyzések, kényes helyeken a 116-123 / 112 keret.
+- **Bővítés:** járművezetés és hozzátartozói szakasz (audit.H), megkülönböztetés és földelés-alternatíva (des.total), biztonsági és nem közösülés-központú szakasz (iief.EF), Orsolya-eset (las.storge), tétel–szempont lista (obgy.LA), önkritika és kényszeres ellenőrzés (saps.D), önegyüttérzés-kutatás és bűntudat–szégyen (smi.punitive), online kíváncsiság és rangsor-óvatosság (via.curiosity), védő távolságtartás és magyar kontextus (ysq.em).
+- **Új források (a `content/sources.json`-ban, absztrakt alapján ellenőrizve):** `carlson1993` (a 30-as DES-szűrési érték; ugyanaz a bejegyzés, mint a feat/10.63-des-krizis ágon), `hendrick1998`, `chrysant2013`, `bernard2018`.
+- **Fordítások:** a módosított fejezetek en/de változatának blokk-szerkezete igazítva (42 új blokk gépi fordítással mindkét nyelven); a szövegében módosított, de szerkezetében azonos bekezdések fordítása elavult, lásd a PR-leírást.
+- **Nem változott:** pontozás, kérdőívfájlok, mentésformátum.
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

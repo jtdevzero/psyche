@@ -24,15 +24,15 @@ updated: 2026-12-15
 
 A Kíváncsiság blokkja három állításból áll: sok minden felkelti az érdeklődésedet, élvezed az újdonságokat akárhol találkozol velük, és szívesen fedezel fel új helyeket, ötleteket, tapasztalatokat. Az ötfokú válaszok (nem, inkább nem, néha, gyakran, nagyon) összege adja a nyers pontszámot.
 
-A helyi VIA-72 saját, rövidített tételkészlet; a felület is „nem hivatalos tételkészlet”-ként jelöli. A hivatalos VIA-Inventory-vel való egyezést nem állítom. Magyar validációját nem találtam.
+A helyi VIA-72 saját, rövidített tételkészlet; a felület is „nem hivatalos tételkészlet”-ként jelöli. A hivatalos VIA-Inventory-vel való egyezést nem állítjuk. Magyar validációját nem találtam.
 
-Három mondatból nem derül ki, milyen fajta kíváncsiságról van szó. A szakirodalomban a vonásszintű kíváncsiságnak legalább két oldalát írták le: Kashdan és mtsai (2009) tízételes CEI-II-jében az egyik a tudás és új tapasztalatok keresése, a másik az újszerű, bizonytalan helyzetek elfogadása. Két ember azonos összeggel is más-más módon lehet kíváncsi, és a kérdőív ezt nem választja szét.
+Három mondatból nem derül ki, milyen fajta kíváncsiságról van szó. A szakirodalomban a vonásszintű kíváncsiságnak legalább két oldalát írták le: Kashdan és mtsai (2009) tízételes CEI-II-jében az egyik a tudás és új tapasztalatok keresése, a másik az újszerű, bizonytalan helyzetek elfogadása. Két ember azonos összeggel is más-más módon lehet kíváncsi, és a kérdőív ezt nem választja szét. Kidd és Hayden (2015) szerint a kíváncsiságnak nincs egységes meghatározása, és célszerűbb az információkeresés mögötti motivációkat vizsgálni. [modell] Ez azt jelenti, hogy egy ismeretet kereső, egy élményt kereső és egy bizonytalanságot csökkenteni akaró ember ugyanazt a pontszámot kaphatja; a három tétel ezeket nem különíti el.
 
 ## Hogyan működik {d}
 
 [modell] A kíváncsiság egyszerű körként írható le: észreveszel egy hiányt a tudásodban, ez enyhe feszültséget kelt, a válasz megkeresése örömet ad, és az öröm a következő kérdést is megnyitja. Ha a hiány túl nagy, a kör nem indul be, ha túl kicsi, nincs mit megkeresni.
 
-[kutatás] Kidd és Hayden (2015) szerint a kíváncsiság a tanulás motorja és a döntéshozatalt is befolyásolja, de hiányzik az egységes meghatározása. Ők a kíváncsiságot az információkeresés mozgatórugójaként javasolják vizsgálni. Gruber és mtsai (2014) fMRI-vizsgálatában az érdeklődést keltő kérdések válaszait a résztvevők jobban megjegyezték, és a magas kíváncsiságú állapotban látott, mellékes anyagra is jobban emlékeztek, mind rögtön, mind egy nap múlva; az agyban a jutalmazási rendszer és a hippokampusz aktivitása járt ezzel.
+[kutatás] Kidd és Hayden (2015) szerint a kíváncsiság a tanulás motorja és a döntéshozatalt is befolyásolja, de hiányzik az egységes meghatározása. Ők a kíváncsiságot az információkeresés mozgatórugójaként javasolják vizsgálni. Gruber és mtsai (2014) fMRI-vizsgálatában az érdeklődést keltő kérdések válaszait a résztvevők jobban megjegyezték, és a magas kíváncsiságú állapotban látott, mellékes anyagra is jobban emlékeztek, mind azonnali, mind egy nappal késleltetett emlékezeti teszten; az agyban a középagy, a nucleus accumbens és a hippokampusz aktivitása járt ezzel.
 
 [magyarázat] A laboratóriumban egyszeri kérdésekre mért kíváncsiság más, mint a három tételes vonásmérés. De a hétköznapi tanulság közös: amit tényleg tudni akarsz, azt könnyebb megtanulnod.
 
@@ -42,7 +42,7 @@ Az eredetről a három válasz nem árul el semmit; több magyarázat is egyszer
 
 [modell] Lehetséges útvonal az alkat: egyes gyerekek kisbabakoruktól jobban vonzódnak az újhoz. Másik lehetséges útvonal a környezet: ahol a kérdezésre türelmes válasz jött, a kíváncsiság jutalmat kapott, ahol „ne kérdezz annyit” volt a válasz, ott a kérdések elcsendesedhettek, de az érdeklődés magánúton tovább élhetett. A harmadik az élethelyzet: felnőttként a munka és gondoskodás sokszor kiszorítja a fölösleges felfedezést.
 
-[kutatás] Kashdan és mtsai (2009) három mintán (311, 150 és 119 fő, főként egyetemisták) a vonásszintű kíváncsiságot pozitív kapcsolatban találták a személyes fejlődéssel, a nyitottsággal, az autonómiával, az élet céljával és a pszichológiai rugalmassággal. Ezek korrelációk, okságot nem bizonyítanak.
+[kutatás] Kashdan és mtsai (2009) három mintán (311, 150 és 119 fő; az elsőben egyetemisták) a vonásszintű kíváncsiságot pozitív kapcsolatban találták a személyes fejlődéssel, a nyitottsággal, az autonómiával, az élet céljával és a pszichológiai rugalmassággal. Ezek korrelációk, okságot nem bizonyítanak.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -62,9 +62,9 @@ Gyakori belső feszültség: egyfelől minden érdekel, másfelől korlátozott 
 
 A kíváncsiság felgyullad utazásnál, új emberek közt, váratlan tárgy vagy ellentmondás láttán, és lelassul fáradtságnál, éhségnél, szorongásnál, a mindig sietős napokon.
 
-[modell] Megküzdési minták. *Elkerülés:* a bizonytalan helyzeteket kihagyod, így a világ szűkebb marad. *Behódolás:* azt gondolod, a kérdéseid mások terhére vannak, és abbahagyod. *Túlkompenzálás:* végtelen információgyűjtésbe fogsz, mert a tudás biztonságot ad.
+[modell] Lehetséges megküzdési minták, feltevésként. *Elkerülés:* a bizonytalan helyzeteket kihagyhatod, így a világ szűkebb marad. *Behódolás:* ha azt tapasztaltad, hogy a kérdéseid terhek, abbahagyhatod. *Túlkompenzálás:* végtelen információgyűjtésbe is foghatsz, mert a tudás biztonságot ad. Ez nem mindenkire igaz, és a séma-megküzdési hármast itt csak szemléltetésnek használjuk.
 
-Fenntartó kör: a sok nyitott lap szétszórja a figyelmed, ez bűntudatot kelt, a bűntudat elől újabb érdekes témába menekülsz.
+Fenntartó kör: a sok nyitott lap szétszórhatja a figyelmed, ez bűntudatot kelthet, és a bűntudat elől újabb érdekes témába menekülhetsz. Online különösen könnyű ez: a végtelen görgetés és a „nyúllyuk”, amikor egyik érdekes cikkből a másikba esel, a kíváncsiságot ingerkereséssé alakíthatja. Ha az időd észrevétlenül elfogy, vagy a kíváncsiság helyét a kényszeres képernyőhasználat veszi át, érdemes időkorlátot szabni, és szükség esetén szakemberrel beszélni. A veszélyes helyzetek, szerek vagy kockázatos viselkedés keresése már nem a kíváncsiság erőssége, hanem külön téma; ha ebben bizonytalan vagy, kérj segítséget.
 
 ## Életterületek
 
@@ -80,7 +80,7 @@ Fenntartó kör: a sok nyitott lap szétszórja a figyelmed, ez bűntudatot kelt
 
 *Erősségek:* nyitottság az újra, jó kérdések, gyors tájékozódás, élménygazdag élet, a rugalmas alkalmazkodás.
 
-*Vakfoltok:* elaprózódó figyelem, a döntések halogatása újabb adatgyűjtés miatt, a mélység hiánya, mások türelmének túlfeszítése. A túl- és alulhasználat ilyen leírása modell, nem mért adat.
+*Vakfoltok:* elaprózódó figyelem, a döntések halogatása újabb adatgyűjtés miatt, a mélység hiánya, mások türelmének túlfeszítése. A vakfoltok modellszerű feltevések, nem mért adatok.
 
 ## Megkülönböztetés
 
@@ -94,62 +94,62 @@ Fenntartó kör: a sok nyitott lap szétszórja a figyelmed, ez bűntudatot kelt
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az oldal a huszonnégy erősséget sorba állítja, értelmező küszöböt nem ad. Az itt következő három tartomány az én ötletem arra, hogyan olvasd a 3–15-ös összeget; nem norma, és nem a hivatalos eszközből ered.
+Az oldal a huszonnégy erősséget sorba állítja, értelmező küszöböt nem ad. Az itt következő három tartomány a felület saját javaslata arra, hogyan olvasd a 3–15-ös összeget; nem norma, és nem a hivatalos eszközből ered.
 
-**Kisebb összeg (3–7).** Ezek az állítások kevésbé jellemzők rád. Ez lehet nyugodt, elmélyülő alkat, de átmeneti fáradtság vagy elfoglaltság is.
+**Kisebb összeg (3–7).** Ezek az állítások kevésbé jellemzők rád. Ez lehet nyugodt, elmélyülő alkat, de átmeneti fáradtság vagy elfoglaltság is. Ha szeretnéd, apró lépésekkel élesztheted: egy kérdés naponta, egy ismeretlen téma hetente; ha a nyugodt, elmélyülő alkatod jól működik, nem kell átalakulnod.
 
 **Köztes összeg (8–11).** Bizonyos témákban és helyzetekben érdeklődsz, máshol a megszokott is elég.
 
 **Nagyobb összeg (12–15).** Sok irányba nyitsz, és élvezed az új felfedezését. Érdemes figyelni a határokra: mire van idő, és mi marad meg belőle.
 
-A rangsorbeli hely többet mond, mint a nyers szám: ha a Kíváncsiság az első ötben van, az erősség valószínűleg hangsúlyos számodra, de ez nem „jobb”, csak jellemzőbb.
+A rangsorbeli hellyel óvatosan bánj: a huszonnégy erősséget három, 3 és 15 közötti összeg rangsorolja, ezért sok az azonos pontszám, és az eszköz az értékre rendez, így a sorrend részben önkényes. A rangsor ipszatív (egy ember erősségeit hasonlítja egymáshoz), és a válaszstílus is torzíthatja; nem validált. Ha a Kíváncsiság az első helyek között van, az jelezhet hangsúlyt, de nem „jobb”, csak jellemzőbb, és az azonos pontszámú erősségek közt nincs valódi sorrend.
 
 ## Esetek
 
-Réka, Tamás és Erzsi a képzeletemből valók, valós személyre nem utalnak. Az életed ettől bármennyire különbözhet.
+Panna, Marcell és Ilus kitalált alakok, valós személyre nem utalnak. Az életed ettől bármennyire különbözhet.
 
-### Réka, 29 éves, ápoló
+### Panna, 29 éves, ápoló
 
-Réka éjszakai műszak után is olvas a gyógyítás történetéről. A kollégái szeretik a kérdéseit, de a főnővér szerint a betegek előtt kevesebbet kellene kérdeznie.
+Panna éjszakai műszak után is olvas a gyógyítás történetéről. A kollégái szeretik a kérdéseit, de a főnővér szerint a betegek előtt kevesebbet kellene kérdeznie.
 
-[példa] Rékánál a kíváncsiság a kapcsolatot gazdagítja, de időnként az időkeretet feszegeti.
+[példa] Pannánál a kíváncsiság a kapcsolatot gazdagítja, de időnként az időkeretet feszegeti.
 
 > „Mikor kérdezel jól?”
 > „Amikor a beteg tényleg mesélni akar.”
 > „És mikor rosszul?”
 > „Amikor látom rajta, hogy fáradt, én meg mégis tovább megyek.”
 
-Réka megtanulja előbb megnézni, van-e a másiknak ereje a beszélgetéshez.
+Panna megtanulja előbb megnézni, van-e a másiknak ereje a beszélgetéshez.
 
 [kérdés] Honnan veszed észre, hogy a kérdésed már teher a másiknak?
 
-### Tamás, 41 éves, informatikus
+### Marcell, 41 éves, informatikus
 
-Tamás minden megbeszélésen a megoldás mellékágait boncolgatja. Értékeli a csapat, de a határidők elcsúsznak.
+Marcell minden megbeszélésen a megoldás mellékágait boncolgatja. Értékeli a csapat, de a határidők elcsúsznak.
 
-[példa] Tamásnál a kíváncsiság és a lezárás ütközik: sok a nyitott kérdés, kevés a döntés.
+[példa] Marcellnél a kíváncsiság és a lezárás ütközik: sok a nyitott kérdés, kevés a döntés.
 
 > „Melyik kérdés kell a megoldáshoz?”
 > „Talán kettő a tizenegyből.”
 > „És a többi?”
 > „Azok csak érdekesek.”
 
-Tamás egy „később” listát vezet a mellékkérdéseknek, és hetente egyszer foglalkozik velük.
+Marcell egy „később” listát vezet a mellékkérdéseknek, és hetente egyszer foglalkozik velük.
 
 [kérdés] Melyik kérdésed érdekes, de nem sürgős?
 
-### Erzsi, 72 éves, nyugdíjas könyvtáros
+### Ilus, 72 éves, nyugdíjas könyvtáros
 
-Erzsi unokájától tanult meg videóhívni, aztán nyelvi kurzust kezdett. Magányosabb lett a környéke, de a világa nem szűkült.
+Ilus unokájától tanult meg videóhívni, aztán nyelvi kurzust kezdett. Magányosabb lett a környéke, de a világa nem szűkült.
 
-[példa] Erzsinél a kíváncsiság az idősödő kor egyik erőforrása: új dolgok kötik a jelenhez.
+[példa] Ilusnál a kíváncsiság lehet az idősödő kor egyik erőforrása: új dolgok kötik a jelenhez; ez egy lehetséges megjelenés, nem szabály.
 
 > „Mi hajtott a kurzusra?”
 > „Hogy ne csak a múltról beszéljek.”
 > „Mit hoz ez?”
 > „Új ismerősöket és új kérdéseket.”
 
-Erzsi most egy helyi történeti körhöz csatlakozik.
+Ilus most egy helyi történeti körhöz csatlakozik.
 
 [kérdés] Mi tart a jelenben, most, az életed jelenlegi szakaszában?
 
@@ -202,7 +202,7 @@ Ha az érdeklődésed a közelmúltban eltűnt, semmi nem köt le, és ehhez ked
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Támaszkodtam a VIA-eszköz vizsgálataira (McGrath 2014, N = 458 998; McGrath 2023), a CEI-II tízételes kíváncsiság-mérőre (Kashdan és mtsai, 2009), egy memóriakísérletre (Gruber és mtsai, 2014) és Kidd és Hayden (2015) áttekintésére. McGrath (2014) szerint a hatfős erényszerkezet nem minden elemzésben igazolódott.
+[kutatás] A fejezet a VIA-eszköz vizsgálataira (McGrath 2014, N = 458 998; McGrath 2023), a CEI-II tízételes kíváncsiság-mérőre (Kashdan és mtsai, 2009), egy memóriakísérletre (Gruber és mtsai, 2014) és Kidd és Hayden (2015) áttekintésére támaszkodik. McGrath (2014) szerint a hatfős erényszerkezet nem minden elemzésben igazolódott.
 
 [magyarázat] A vizsgált csoportok gyakran egyetemisták voltak, a kérdőívek pedig mások, mint a három helyi állítás.
 

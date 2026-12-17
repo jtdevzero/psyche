@@ -5,7 +5,7 @@ instrument: ysq
 tier: A
 status: mintafejezet
 review: nincs
-sources: [schema, origins81, cohen2015, kivisto2015, jin2022, yap2015]
+sources: [schema, cohen2015, kivisto2015, jin2022, yap2015]
 related: [ysq.di, ysq.vh, ysq.sb, ysq.ab]
 updated: 2026-12-14
 ---
@@ -18,15 +18,15 @@ updated: 2026-12-14
 
 A szám az összefonódás ismerősségét mutatja. Nem mondja ki, hogy a kapcsolataid betegek: a közelség sok kultúrában és családban érték, a séma ott kezdődik, ahol az összefonódás az önállóság rovására megy.
 
-[magyarázat] Ennek ritkán van köze rossz kapcsolathoz; gyakran éppen a meleg, szoros kapcsolatokban jelenik meg, ahol a közös döntés természetesnek tűnik, és az egyéni vélemény kimondása árulásnak hat.
+[magyarázat] Ez megjelenhet meleg, szoros kapcsolatokban is, ahol a közös döntés természetesnek tűnik, és az egyéni vélemény kimondása árulásnak hat. Előfordulhat bántó vagy kontrolláló kapcsolatban is, ahol a közelséget a félelem tartja fenn; hogy melyikről van szó, azt a pontszám nem dönti el.
 
 [kérdés] Mikor tudtad utoljára, hogy mit szeretnél, anélkül, hogy végiggondoltad volna, ki mit szeretne?
 
 ## Mit mér a skála, és mit nem {d}
 
-A tételek azt kérdezik, mennyire érzed magad egybeforrva egy közeli emberrel, mennyire nehéz a saját érzéseidet és céljaidat elkülöníteni az övétől, és mennyire éreznéd magad elveszve távolságban. Hatfokú válaszokból átlag lesz. A háttér Young sématerápiás elmélete; a magyar szöveg saját fordítás, tételenként nem ellenőrzött.
+A Behálózottság skála tizenegy tétele elsősorban a szüleiddel és a partnereddel való összefonódásról szól: nehéz leválni, beleszóltok egymás életébe, bűntudat nélkül nehezen hallgattok el valamit, naponta beszéltek, nincs saját identitásod, a szüleid rajtad keresztül élnek, nehéz távolságot tartani, nehéz elkülöníteni a nézőpontodat, nincs független magánéleted, és a szüleid bánatát érzed, ha egyedül élnél. A tételek a barátokról és a gyerekeidről nem kérdeznek; ha ott él nálad ilyen minta, a kérdőív nem méri. A hatfokú válaszok átlaga adja a pontot. A háttér Young sématerápiás elmélete; a magyar szöveg saját fordítás, tételenként nem ellenőrzött.
 
-Három dolgot érdemes tisztán látni. Az összefonódás a pontszám szerint egy meggyőződés, nem a család vagy a kapcsolat minősítése: aki szoros családban él, és ezt jó érzéssel éli meg, nem feltétlenül magas pontszámú. Nem mond ítéletet a szüleidről vagy a partneredről: a séma a te belső élményedet jelzi. És nem választja szét, hogy a helyzet a te sémádból, a kapcsolat valós igényeiből (betegség, gondozás) vagy a kulturális hagyományból ered.
+Három dolgot érdemes tisztán látni. Az összefonódás a pontszám szerint egy meggyőződés, nem a család vagy a kapcsolat minősítése: aki szoros családban él, és ezt jó érzéssel éli meg, nem feltétlenül magas pontszámú; ugyanakkor a tételek (például a napi kötelező beszélgetés vagy a bűntudat nélküli titoktartás nehézsége) pozitív élmény mellett is magas pontot adhatnak, ezért a pontszám önmagában nem dönti el, hogy a közelség választott-e. Nem mond ítéletet a szüleidről vagy a partneredről: a séma a te belső élményedet jelzi. És nem választja szét, hogy a helyzet a te sémádból, a kapcsolat valós igényeiből (betegség, gondozás) vagy a kulturális hagyományból ered.
 
 ## Hogyan működik {d}
 
@@ -34,7 +34,7 @@ A séma olyan érzelmi „kapcsolt edényként” működik, amelyben a másik k
 
 [példa] A párod egy este rossz hangulatban érkezik. Anélkül, hogy kérdeznéd, te is lehangolt leszel, és elhalasztod a barátnőddel tervezett találkozót. Később a párod kijelenti, hogy már jobban van, és megkérdezi, miért nem mentél el. Te nem tudod megmondani, hogy valójában mit szerettél volna. A következő alkalommal már eleve nem szervezel semmit, mert „úgyis a másik kedve számít”.
 
-[kutatás] Egy vizsgálat bevezetője szerint az enmeshment séma (érzelmi túlzott bevonódás, a családtól való különbségtétel hiánya) magasabb szorongással, depresszióval és gyengébb kapcsolati elégedettséggel jár együtt. A vizsgálat maga azt találta, hogy a társas szorongás közvetítette az enmeshment és az életminőség kapcsolatát, különösen a személyes fejlődés, a társas működés és a teljesítmény területén. Az adat kérdőíves és korrelációs, ezért az irány nem dönthető el.
+[kutatás] Cohen és munkatársai (2015) közleménye az enmeshment sémát (érzelmi túlzott bevonódás, a családtól való különbségtétel hiánya) a szorongással, a depresszióval és a gyengébb kapcsolati elégedettséggel hozza összefüggésbe; ezt a bevezetőben a korábbi irodalomra hivatkozva állítják. A saját vizsgálatuk azt találta, hogy a társas szorongás közvetítette az enmeshment és az életminőség kapcsolatát, különösen a személyes fejlődés, a társas működés és a teljesítmény területén. Az adat kérdőíves és korrelációs, ezért az irány nem dönthető el.
 
 [magyarázat] Elképzelhető, hogy ha minden döntés a másik reakcióján át megy, kevesebb tér marad az önálló tapasztalatra, és ez a társas helyzetektől való félelmet is növelheti.
 
@@ -46,13 +46,13 @@ Az összefonódás történetét a kérdőív nem ismeri. A lentiek lehetséges 
 
 [modell] Az elmélet szerint a séma olyan családban alakulhat ki, ahol a gyerek érzelmi támasza volt egy szülőnek, ahol a határok elmosódtak, a magánszférát nem tisztelték, vagy ahol a közelség ára a lojalitás volt. Hatása lehet annak is, ha a gyerek hamar tudta, hogy a másik fél érzéseit kell kezelnie, vagy ha a családot kívülről fenyegetésnek érezték, és a belső összetartás volt a védelem.
 
-[kutatás] Egy 64 serdülőt vizsgáló kísérletben a családi összefonódást magasabbra értékelő fiatalok érzelmi szabályozási nehézségei nagyobbak voltak: negatívabban ítélték meg a distressztűrő képességüket, a feladat után erősebben romlott a hangulatuk, és alacsonyabb volt a nyugalmi vagus-tónusuk. A nemek között különbségek jelentkeztek: a lányok összességében negatívabban értékelték a megterhelést, az összefonódott fiúk pedig több szabályozási nehézséget mutattak. A minta kicsi, az eredmény nem általánosítható.
+[kutatás] Kivisto és munkatársai (2015) 64 serdülőt vizsgáló kísérletében a családi összefonódást magasabbra értékelő fiatalok érzelmi szabályozási nehézségei nagyobbak voltak: negatívabban ítélték meg a distressztűrő képességüket, a feladat után erősebben romlott a hangulatuk, és alacsonyabb volt a nyugalmi vagus-tónusuk. A nemek között különbségek jelentkeztek: a lányok összességében negatívabban értékelték a megterhelést, az összefonódott fiúk pedig több szabályozási nehézséget mutattak. A minta kicsi, az eredmény nem általánosítható.
 
-[kutatás] Egy 98 dél-koreai bevándorló családot vizsgáló tanulmány szerint a szoros családi összefonódás a 9–14 éves gyerekek szocioemocionális működésére inkább kedvező hatású volt, különösen az alacsonyabb akkulturációs szinten. A szerzők szerint az összefonódás jelentése kulturálisan változik, és nem értelmezhető mindenhol károsként.
+[kutatás] Jin és Roopnarine (2022) 98, az Egyesült Államokban élő dél-koreai bevándorló családot vizsgált; eredményük szerint a szoros családi összefonódás a 9–14 éves gyerekek szocioemocionális működésére inkább kedvező hatású volt, különösen az alacsonyabb akkulturációs szinten. A szerzők szerint az összefonódás jelentése kulturálisan változik, és nem értelmezhető mindenhol károsként.
 
 [magyarázat] Az utak keveredhetnek. Egy szoros, védelmező család a gyereknek biztonságot adhat, ugyanakkor kevesebb önálló teret. Egy beteg szülő mellett hamar kialakulhat az a szerep, amelyben a gyerek a gondozó. A kulturális háttér is számít: ami az egyik helyen ragaszkodás, a másikon összefonódás. Felnőttként egy domináns vagy érzelmileg igénylő partner is felerősítheti a mintát.
 
-[kutatás] A gyerekkori belső problémákról szóló áttekintés szerint a túlzott szülői bevonódás megbízhatóan együtt járt ezekkel a problémákkal; a felnőtt hangulati, szorongásos zavarokról szóló metaanalízis szerint az érintettek több túlvédést említettek. Mindkét kutatás korlátozottan általánosítható, és emlékezetre épül.
+[kutatás] Yap és Jorm (2015) 5–11 éves gyerekekről szóló szisztematikus áttekintése szerint a nagyobb szülői túlbevonódás a belsővé forduló (internalizáló) problémák egyik megbízhatóan összefüggő tényezője volt; a szorongásos kimenetelnél viszont semmilyen szülői tényezőre nem találtak szilárd bizonyítékot. Az áttekintés a kultúrák közötti általánosíthatóságot is korlátnak nevezi. Ez gyerekekről szól, nem a felnőtt sémáról, ezért inkább háttér.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -96,9 +96,9 @@ Leginkább ott lép működésbe, ahol a másik távolsága, kritikája vagy szo
 
 **Elkerülés.** A közelség elől menekülsz: kerülöd a közeli kapcsolatokat, vagy a nagy távolságban találod meg a biztonságot. Gyakran bűntudattal vagy magányérzettel jár.
 
-**Túlkompenzálás.** Hirtelen, éles határokat húzol, szakítasz, eltávolodsz, vagy kapcsolatot szakítasz a családdal. Ez gyakran fájdalmas, és később a mintázat más kapcsolatban újra megjelenhet.
+**Túlkompenzálás.** Hirtelen, éles határokat húzol, szakítasz, eltávolodsz, vagy kapcsolatot szakítasz a családdal. Ez gyakran fájdalmas, és később a mintázat más kapcsolatban újra megjelenhet. Fontos kivétel: ha a családod vagy a kapcsolatod bántalmazó vagy kényszerítően kontrolláló, a távolságtartás védő lehet, és nem a séma jele (lásd a Megkülönböztetés szakaszt).
 
-A közös vonás, hogy egyik stílus sem ad lehetőséget a középső útra: a közelségre a saját identitás megtartásával. Aki mindig alkalmazkodik, nem tudja meg, ki ő. Aki elmenekül, nem tudja meg, hogy a közelség kezelhető lett volna.
+A közös vonás, hogy egyik stílus sem ad lehetőséget a középső útra: a közelségre a saját identitás megtartásával. Aki mindig alkalmazkodik, nem tudja meg, ki ő. Aki elmenekül, nem biztos, hogy megtudja, hogy a közelség kezelhető lett volna; ez nem vonatkozik arra, aki bántalmazó kapcsolatból távolodik.
 
 ## Életterületek
 
@@ -126,7 +126,7 @@ Az összefonódás sémájáról szóló beszélgetésekben gyakori félreérté
 
 **A határ nem bűntudat nélküli.** A bűntudat jellemzően megjelenik, és nem azt jelzi, hogy rosszat teszel, hanem hogy a régi szabályokon változtatsz. Kibírható, és idővel alábbhagy.
 
-[példa] Egy nő megbeszéli az anyjával, hogy a heti telefon marad, de a ruhaválasztásról és az étkezésről többet nem kérdezik egymást. Az első hónap feszült, a harmadik hónapban az anya spontán érdeklődni kezd a munkájáról.
+[példa] Egy nő megbeszéli az anyjával, hogy a heti telefon marad, de a ruhaválasztásról és az étkezésről többet nem kérdezik egymást. Az első hónapok feszültek, az anya néha megsértődik. Idővel az anya néha a munkájáról kérdezi, máskor viszont újra visszatér a régi kérdésekhez; a változás nem egyenes vonalú.
 
 [kérdés] Mi az, amit a másik felé „elmondasz”, mert megszoktad, nem pedig mert ő kéri?
 
@@ -150,19 +150,23 @@ Az összefonódás sémájáról szóló beszélgetésekben gyakori félreérté
 
 **Nem biztonságos kapcsolat.** Ha az összefonódás mellett kontroll, fenyegetés vagy erőszak van, az nem séma-kérdés: kérj segítséget.
 
+**Amikor a távolságtartás védő.** Ha a családod vagy a partnered bántalmaz, fenyeget, megfélemlít vagy szinte minden lépésedet irányítja (kényszerítő kontroll), a távolodás nem árulás és nem séma, hanem védekezés. Ilyenkor a biztonság az első. Ha közvetlen veszélyben vagy, hívd a 112-t; lelki támogatásért és tanácsért a 116-123 éjjel-nappal hívható, és családsegítő vagy áldozatsegítő szolgálat is segíthet.
+
+**Magyar kontextus.** Hazánkban gyakori a többgenerációs együttélés, a szülők gondozása és az anyagi függés; ezek önmagukban nem séma, hanem élethelyzet. Ami számít, hogy van-e választásod és saját hangod ebben a helyzetben, vagy csak a kényszer és a bűntudat tartja fenn. Ez a bekezdés saját megfigyelés, nem kutatási eredmény; Jin és Roopnarine vizsgálata is azt mutatja, hogy az összefonódás jelentése kultúránként változik.
+
 ## Alacsony, közepes és magas pontszám {d}
 
-A hatfokú tételekből átlagot számolunk. A 2,7 alatti és a 4,3 fölötti sáv a tartomány szélső harmada, ezt a beosztást mi döntöttük el.
+A hatfokú tételekből átlagot számolunk. Az 1–6-os tartomány harmadai kb. 2,7-nél és 4,3-nál húzódnak (2,67 és 4,33); a 2,7 alatti és a 4,3 fölötti sáv a szélső harmad, ezt a beosztást mi döntöttük el, kutatási küszöb nincs mögötte. Az átlag mellett a YSQ eredményeknél kiegészítő mutatóként azt is megmutatjuk, hány tételre adtál 5-ös vagy 6-os választ és ez a tételek hányad része; ez nem határérték, hanem annak jelzése, hol sűrűsödnek a legerősebb válaszok.
 
-**Alacsony.** A közelség és az önállóság egyensúlyban van: a kapcsolataidban külön emberként tudsz maradni.
+**Alacsony (2,7 alatt).** A közelség és az önállóság egyensúlyban van: a kapcsolataidban külön emberként tudsz maradni.
 
-**Közepes.** Bizonyos kapcsolatokban (szülő, partner, közeli barát) erősebb az összefonódás, máshol nem. Érdemes megnézni, melyik kapcsolatban nehéz a határok megtartása.
+**Közepes (2,7 és 4,3 között).** Bizonyos kapcsolatokban (szülő, partner, közeli barát) erősebb az összefonódás, máshol nem. Érdemes megnézni, melyik kapcsolatban nehéz a határok megtartása.
 
-**Magas.** Az összefonódás érzése sokszor jelen van, és befolyásolja a döntéseidet. Ez nem betegség, és nem a kapcsolatod hibája; érdemes a saját hangoddal és határaiddal foglalkozni, szükség esetén szakemberrel. A kérdőív a pillanatnyi állapotot rögzíti: egy válság, betegség vagy veszteség átmenetileg megemelheti.
+**Magas (4,3 fölött).** Az összefonódás érzése sokszor jelen van, és befolyásolja a döntéseidet. Ez nem betegség, és nem a kapcsolatod hibája; érdemes a saját hangoddal és határaiddal foglalkozni, szükség esetén szakemberrel. A kérdőív a pillanatnyi állapotot rögzíti: egy válság, betegség vagy veszteség átmenetileg megemelheti.
 
 ## Esetek
 
-A szereplők kitaláltak; a helyzetek az összefonódás lehetséges megjelenéseit mutatják, nem a te életedet.
+A szereplők kitaláltak; a helyzetek az összefonódás lehetséges megjelenéseit mutatják, nem a te életedet. A skála tételei a szüleidre és a partneredre kérdeznek: Gabriella esete (szülő a felnőtt gyerekével) olyan helyzet, amelyet a skála közvetlenül nem mér, ezért csak szemléltetésként szerepel.
 
 ### Eszter, 28 éves, tanárnő
 
@@ -184,9 +188,9 @@ Mit érdemes megfigyelni? A bűntudat és a döntés különválasztása. A bűn
 
 ### Dániel, 36 éves, informatikus
 
-Dániel a párjával tizenkét éve él együtt. Mindent közösen csinálnak: a barátaik közösek, a hobbijuk közös, a döntések is. Amikor a párja egy hétvégére egyedül szeretne menni egy túrára, Dánielben pánik ébred. „Mit csináljak nélküled?”, kérdezi. A párja megsértődik.
+Dániel a párjával tizenkét éve él együtt. Mindent közösen csinálnak: a barátaik közösek, a hobbijuk közös, a döntések is. Amikor a párja egy hétvégére egyedül szeretne menni egy túrára, Dánielben pánikszerű feszültség jelenik meg. „Mit csináljak nélküled?”, kérdezi. A párja megsértődik.
 
-[példa] Dániel az összeolvadás és az elhagyatottságtól való félelem keverékét éli: a másik távolléte az identitását is megrendíti. A kapcsolat szeretetteljes, de a határok hiánya mindkettőjüket szorítja.
+[példa] Dánielnél látszik az összeolvadás és az elhagyatottságtól való félelem lehetséges keveréke, a pontszámok nélkül ez csak feltevés: a másik távolléte az identitását is megrendítheti. A kapcsolat szeretetteljes, de a határok hiánya mindkettőjüket szorítja.
 
 Egy pszichológus megkérdezi:
 
@@ -202,9 +206,9 @@ Mit érdemes megfigyelni? Az egyedül töltött idő nem üres, hanem feltölten
 
 ### Gabriella, 52 éves, könyvelő
 
-Gabriella a lányával nagyon szoros kapcsolatban él. A lány huszonhat éves, de Gabriella minden lépését követi, naponta többször ír neki, és nehezen viseli, ha a lánya nem válaszol. Amikor a lány elköltözik a párjához, Gabriella napokig nem tud aludni. Közben tudja, hogy ez nem helyes, de nem tud mit tenni.
+Gabriella a lányával nagyon szoros kapcsolatban él. A lány huszonhat éves, de Gabriella minden lépését követi, naponta többször ír neki, és nehezen viseli, ha a lánya nem válaszol. Amikor a lány elköltözik a párjához, Gabriella napokig nem tud aludni. Közben érzi, hogy ez nyomasztó a lányának, de nem tud mit tenni.
 
-[példa] Gabriella szülőként éli át az összefonódást: a lánya élete az ő identitása része lett. A séma és az anyai szeretet itt összeolvad, és a távolodás a saját értékének elvesztéseként jelenik meg.
+[példa] Gabriella szülőként éli át az összefonódást: a lánya élete az ő identitása része lett. Úgy tűnik, az anyai szeretet és a séma itt összeolvad, és a távolodás a saját értékének elvesztéseként jelenhet meg.
 
 A lánya egy hétvégén azt mondja:
 
@@ -240,7 +244,7 @@ A gyakorlatok kicsik. Ha túl nagy a bűntudat vagy a feszültség, állj meg, �
 
 Idézz fel egy helyzetet, amikor átvetted a másik hangulatát. Írd le két oszlopba: mit érzett a másik, és mit érzel te. Nézd meg, hol esik egybe, hol különbözik.
 
-*Biztonsági megjegyzés:* nem az együttérzést kell csökkenteni, az érték.
+*Biztonsági megjegyzés:* nem az együttérzést kell csökkenteni, hanem a bűntudatot és az automatikus átvételt; az együttérzés érték.
 
 ### 2. Saját döntés
 
@@ -276,12 +280,12 @@ Szervezz magadnak rendszeres, rövid, egyedül töltött időt, amely valamilyen
 
 **A közös érték megtartása.** A cél nem a távolodás: a közös ebédek, a napi hívások és a közös tervek maradhatnak, ha választásként maradnak, nem kötelességként.
 
-[kérdés] Ha holnap egyetlen döntést csak a saját véleményed alapján hoznál meg, melyik lenne az, és mitől félnél leginkább a kimondás előtt? A válasz megmutatja, hol a legerősebb az összefonódás hatása, és honnan érdemes elindulni.
+[kérdés] Ha holnap egyetlen döntést csak a saját véleményed alapján hoznál meg, melyik lenne az, és mitől félnél leginkább a kimondás előtt? A válasz segíthet kijelölni, honnan érdemes elindulni.
 
-**Gyakorlati megjegyzés a mérés értelmezéséhez.** A skála magas pontszáma nem jelenti, hogy a kapcsolataid károsak. Sok kulturális és családi környezetben a szoros összetartozás érték, és a séma ott kezdődik, ahol a közelség már nem választás, hanem kényszer vagy félelem.
+**Gyakorlati megjegyzés a mérés értelmezéséhez.** A skála magas pontszáma nem jelenti, hogy a kapcsolataid károsak. Sok kulturális és családi környezetben a szoros összetartozás érték.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet az enmeshment séma és a társas szorongás kapcsolatát (Cohen és mtsai), a családi összefonódás és a serdülők érzelmi szabályozását (64 fiatal), valamint a szoros családi kapcsolatok kulturálisan eltérő jelentését (98 koreai bevándorló család) vizsgáló kutatásokra épül, kiegészítve a szülői bevonódásról szóló áttekintésekkel. Kis és közepes mintákról van szó, többségük keresztmetszeti.
+[kutatás] A fejezet az enmeshment séma és a társas szorongás kapcsolatát (Cohen és mtsai, 2015), a családi összefonódás és a serdülők érzelmi szabályozását (Kivisto és mtsai, 2015; 64 fiatal), a szoros családi kapcsolatok kulturálisan eltérő jelentését (Jin és Roopnarine, 2022; 98 koreai bevándorló család), valamint a szülői bevonódásról szóló áttekintést (Yap és Jorm, 2015) használja. Kis és közepes mintákról van szó, többségük keresztmetszeti.
 
 Korlátok. A szöveg helyi fordításra épül, szakmai lektor nem nézte át, a sávok saját megállapodások. Az összefonódás kulturálisan eltérően értelmezhető, a fejezet nem normatív a családi közelségre. Nem diagnosztizál. Ha az összefonódás mellé kényszer, erőszak, tartós reménytelenség vagy önsértő gondolat társul, fordulj háziorvoshoz, pszichológushoz vagy bizalmas emberhez. A 116-123-as Lelki Elsősegély vonal éjjel-nappal hívható, közvetlen veszélyben a 112.

@@ -21,15 +21,19 @@ This domain contains six items. Four ask about frequency (does an erection occur
 
 The interface reads the total with the ranges published by Cappelleri et al. (1999): 26–30, 22–25, 17–21, 11–16, and 10 or less. That publication worked from the data of 1,151 men, all of whom attempted sexual activity, and most of whom took part in a clinical drug trial. One question therefore arises right away: if there was no occasion or partner in the past month, the zero points of "did not try" pull the total down, and this does not imply a functioning problem.
 
+The items ask about intercourse (penetration, maintaining the erection until the end of intercourse). If your life is not centered on intercourse, if you have a same-sex partner or no partner, or your intimacy takes other forms, the score says less about you, and the “did not attempt” answer is entirely understandable. The concept of sexual health (WHO) is generally broader than function, so do not read the result as a “performance measure”.
+
 It gives no diagnosis. It does not look for a cause either: it does not separate current exhaustion from a long-standing problem, and it does not know how much this weighs on you. I did not find a validation of the Hungarian version; the items were translated locally and were not compared with the official instrument.
 
 ## How it works {d}
 
 [modell] An erection is a bodily event, but not merely that: it is a nerve, blood-vessel, and hormonal process that attention, mood, and the situation also influence. That is why the same physical baseline can work differently on one evening than on another. The scale does not ask about this variability; it only gives the overall picture of the past four weeks.
 
-The accompanying cycles of performance anxiety are well known. After a harder evening, anticipation appears before the next one ("it won't work tonight either"), attention turns to the body, and the tension itself worsens the situation. The result confirms the fear, so the cycle strengthens. According to the review by Pyke (2020), sexual performance anxiety affects 9–25 percent of men and contributes to the development of psychogenic erectile dysfunction. The paper notes that there is no separate diagnosis for it, and the number of treatment studies is small.
+[modell] The cycle of performance anxiety is a familiar pattern. After a harder evening, before the next one, anticipation appears (“it won't work today either”), attention turns to the body, and the tension itself worsens the situation. The result confirms the fear, so the cycle strengthens.
 
 [kutatás] Rosen and colleagues (1997) linguistically validated the original IIEF in several languages, found five factors, and the internal reliability of the individual domains was above 0.73. Using data from a sildenafil study, Cappelleri et al. (2016) showed that as the EF score rises, the "success" of the items also rises; at a score of 22, for example, the probability of maintaining the erection was 67 percent and that of confidence was 32 percent.
+
+[kutatás] Rosen and colleagues (1997) linguistically validated the original IIEF in ten languages, found five factors, and the internal reliability of each domain (Cronbach's alpha) was 0.73 or higher. Cappelleri and colleagues (2016), using data from a sildenafil trial, showed that as the EF score rises, the “success” of the items also rises; at a score of 22, for example, the probability of a “successful” answer (one of the two most favourable categories) was 67 percent for maintaining the erection and 32 percent for confidence.
 
 [magyarázat] This suggests that confidence is the last of the indicators to return. Even after a successful evening, trust does not necessarily follow right away.
 
@@ -65,6 +69,8 @@ The trigger can be a new partner, the first time after a longer break, tiredness
 
 **Health.** If the change is lasting or appeared suddenly, it should also be looked into from a medical point of view.
 
+**Safety.** The content of “potency boosters” ordered online from unverified sources can be uncertain. Taking erection-aiding drugs together with nitrate-containing heart medication can cause a severe drop in blood pressure, so according to Chrysant (2013), taking them together is prohibited. Take medication only after a medical examination.
+
 **Work and stress.** Prolonged pressure and lack of sleep also alter the bodily response.
 
 **Self-image.** For many men, functioning is part of self-esteem; this raises the stakes.
@@ -91,15 +97,17 @@ The six items yield a total from 1 to 30. The lines below follow the ranges of t
 
 **11–16 and below 10.** The difficulty was frequent or continuous. It does not mean a diagnosis, but it is reasonable to make an appointment with your doctor. If "did not try" answers make up much of the score, the value is less informative.
 
+**11–16 and 10 or less.** The difficulty was frequent or constant. It does not mean a diagnosis, but making an appointment with your doctor is justified. If the “did not attempt” answers make up most of the score, the value is less informative.
+
 ## Cases
 
-Gergő, Tamás, and Zoltán are made-up characters. Your situation may differ from theirs.
+Máté, Tamás, and Zoltán are made-up characters. Your situation may differ from theirs.
 
-### Gergő, 29, developer
+### Máté, 29, developer
 
-Gergő has been in a new relationship for two months. After the first evening together he was afraid that "it won't work again," and on the following occasions it really did go less well.
+Máté has been in a new relationship for two months. After the first evening together he was afraid that "it won't work again," and on the following occasions it really did go less well.
 
-[példa] For Gergő, attention built from anticipation turned toward the body, and the cycle reinforced itself.
+[példa] For Máté, attention built from anticipation turned toward the body, and the cycle reinforced itself.
 
 His friend asks:
 
@@ -108,7 +116,7 @@ His friend asks:
 > "And the girl?"
 > "Not really on her."
 
-Gergő agrees with his partner that on the first occasions, "getting it done" is not the goal. Within a few weeks the tension eases.
+Máté agrees with his partner that on the first occasions, "getting it done" is not the goal. Within a few weeks the tension eases.
 
 [kérdés] What if next time you paid attention to the other person's touch instead of your own state?
 

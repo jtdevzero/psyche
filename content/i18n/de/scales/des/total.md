@@ -19,6 +19,8 @@ Der Fragebogen besteht aus achtundzwanzig Aussagen, die alle so beginnen: „Man
 
 Der Fragebogen stammt aus der Entwicklung von Bernstein und Putnam von 1986: Die Skala zeigte eine gute Zuverlässigkeit, und die Werte unterschieden sich zwischen gesunden Erwachsenen und verschiedenen klinischen Gruppen. Der DES-II wurde seither in vielen Sprachen verwendet, und an einer italienischen Stichprobe von 320 Personen (Menschen im Gefängnis und in der Gemeinschaft) fanden Saggino und Kollegen mit einem Rasch-Modell drei Aussagen, die sehr schlecht passten; nach ihrem Entfernen maß die Version mit 25 Aussagen gut, war zuverlässig und messtechnisch gleichmäßig. In der Erhebung wählten die Antwortenden eher die unteren Kategorien. Nach der Metaanalyse von Lyssenko und Kollegen über 216 Studien mit 15 219 Personen zeigten sich die höchsten DES-Mittelwerte bei dissoziativen Störungen (über 35), bei PTBS, Borderline-Persönlichkeitsstörung und Konversionsstörung (über 25); bei den meisten anderen psychischen Störungen lagen sie ebenfalls über 15, bei der bipolaren Störung bei 14,8.
 
+Wenn du bei den Items 25–26 (Spuren von Handlungen, an die du dich nicht erinnerst: Notizen, Belege) oder bei Item 27 (innere Stimmen, die sagen, was du tun sollst) oft mit Ja geantwortet hast, lohnt es sich, bald mit einer Fachperson darüber zu sprechen. Das ist kein Grund zur Panik: Es gibt viele mögliche Ursachen, und ein Gespräch hilft zu verstehen, welche bei dir zutrifft.
+
 Aus den achtundzwanzig Aussagen ist nicht zu erkennen, was hinter deinen Erlebnissen steht, und auch nicht, ob sie dich stören: Angenehmes Versunkensein und ein Aussetzer, der auf ein Problem hinweist, geben gleichermaßen Punkte. Die Skala misst kein Trauma, liefert keine Diagnose und trennt Aussetzer körperlichen Ursprungs (Schlafstörung, Epilepsie, Substanzwirkung) nicht von seelischen. Unser Text ist eine eigene Übersetzung, ihre ungarische Validierung ist nicht bekannt.
 
 ## Wie es funktioniert {d}
@@ -102,6 +104,8 @@ Der Kreislauf wird typischerweise durch die Verwirrung und Scham nach dem Ausset
 **Angst, gedrückte Stimmung.** Sie gehen oft mit Entfremdung einher; wenn anhaltende Angst oder Niedergeschlagenheit dahintersteht, ist die Abklärung Sache einer Fachperson.
 
 **Körperliche Ursachen.** Schlafstörungen, Migräne, Epilepsie, bestimmte Medikamente und Substanzen können alle Aussetzer verursachen. Wenn das Phänomen neu, unerwartet oder zunehmend ist, ist eine ärztliche Untersuchung nötig.
+
+**Panik, traumatische Erinnerungen, Schlafmangel, Substanzen und fokale Epilepsie.** Bei einer Panikattacke tritt die Entfremdung zusammen mit heftiger Angst auf und klingt meist innerhalb von Minuten ab. Wenn eine traumatische Erinnerung wachgerufen wird, ist der Flashback ein Wiedererleben der Vergangenheit in der Gegenwart, kein einfaches Versinken. Bei Schlafentzug nehmen die Aussetzer mit dem Schlafmangel zu und verschwinden im ausgeruhten Zustand. Bei Substanzen ist die Phase an die eingenommene Substanz gebunden. Eine fokale Epilepsie kann sich als kurze, plötzliche, stereotype Aussetzer zeigen, oft mit merkwürdigen Bewegungen oder Mundbewegungen, und nur eine ärztliche Untersuchung (zum Beispiel ein EEG) klärt das.
 
 **Schwierigkeit bei der Emotionsregulation.** Die DERS fragt, wie du mit deinen Gefühlen umgehst. Der DES fragt, wie Aufmerksamkeit und Gedächtnis unterbrochen werden. Beides kann auch zusammen auftreten.
 

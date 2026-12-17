@@ -27,6 +27,8 @@ Die Skala sagt nicht, wie viel du getrunken hast, warum du trinkst und auch nich
 
 [kutatás] Nach der Übersicht von Wetherill und Fromme erlebt etwa die Hälfte der untersuchten Trinkenden alkoholbedingte Gedächtnislücken, und auch Verletzungen gehen damit einher; nach Ansicht der Forschenden erhöhen nicht nur die konsumierte Menge, sondern auch individuelle Unterschiede die Wahrscheinlichkeit. Lee und Kollegen beschreiben, dass eine Gedächtnislücke vollständig oder bruchstückhaft sein kann und im bruchstückhaften Fall Anhaltspunkte beim Erinnern helfen können. Demnach bezeichnet Item 8 keinen Charakterfehler, sondern einen besonderen Ausfall des Gedächtnisses.
 
+[magyarázat] Item 8 weist also nicht auf einen Charakterfehler hin, sondern auf eine besondere Form des Gedächtnisausfalls. Häufige Erinnerungslücken zeigen aber auch, dass die Alkoholisierung damals hoch war und das Risiko für Verletzungen, Unfälle und andere riskante Situationen steigt. Schon das ist Grund genug für ein ruhiges Gespräch, etwa mit deiner Hausärztin oder deinem Hausarzt.
+
 [kutatás] In ihrer Untersuchung an 1599 Verletzten in den Notaufnahmen von Krankenhäusern in Sydney fanden Williams und Kollegen, dass das Verletzungsrisiko unter Trinkenden das 1,42-Fache von dem der Nichttrinkenden betrug und bei sehr hoher Zufuhr bei beiden Geschlechtern signifikant anstieg. Das zeigt den Hintergrund von Item 9, aber nicht, was an welchem Abend oder bei welcher Person geschehen wird.
 
 [magyarázat] All das sind Ergebnisse auf Gruppenebene. Deine Antworten zeigen, was dir geschehen ist, nicht, was du darüber denken „musst“.
@@ -43,7 +45,7 @@ Hinter den vier Folgen-Items können mehrere Wege stehen, und diese können sich
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
-Durch die Folgen hindurch zeigt sich oft das Bedürfnis, endlich auszuruhen, sich zu lösen oder irgendwo dazuzugehören. Das Trinken verspricht das schnell und zuverlässig, aber der Preis ist der nächste Tag.
+[magyarázat] Hinter den Folgen scheint oft das Bedürfnis durch, endlich auszuruhen, sich zu lösen oder irgendwo dazuzugehören. Alkohol verspricht das schnell und zuverlässig, aber der Preis kommt am nächsten Tag.
 
 Innen streiten zwei Stimmen. Die eine: „Ein bisschen Abschalten täte mir gut.“ Die andere: „Das hätte ich nicht tun sollen.“ Der Streit bringt Schuldgefühl hervor, das Schuldgefühl Anspannung, und die Anspannung wiederum den Wunsch nach Erleichterung.
 
@@ -72,11 +74,15 @@ Die Folgen zeigen sich oft bei besonderen Anlässen, nach einer langen Woche ode
 
 **Partnerschaft.** Eine Gedächtnislücke oder Sorge betrifft auch die andere Seite. Ein häufiger Streitpunkt ist, dass jemand sich „wieder nicht erinnert“, und Schweigen oder Abwehr bringen noch weiter auseinander.
 
+**Fahren und Maschinenbedienung.** Das ist besonders wichtig, wenn du beruflich fährst oder Maschinen bedienst. Der AUDIT-Leitfaden der WHO behandelt Alkohol und solche Arbeit als eigenen Risikobereich. Wenn du Item 9 mit Ja beantwortet hast oder am nächsten Tag noch die Wirkung des Alkohols vom Vorabend spürst, lohnt es sich zu überlegen, wann du dich ans Steuer setzt; das ist keine Frage der Moral, sondern der Sicherheit.
+
 **Arbeit.** Der Zustand am nächsten Tag kann sich in Leistung, Genauigkeit und Stimmung zeigen. An einem angespannteren Arbeitsplatz kann das Schuldgefühl allein erschöpfend sein.
 
 **Körperliche Gesundheit.** Verletzungen und Unwohlsein sind körperliche Folgen, mit denen sich ein Hausarzt oder eine Hausärztin befassen kann, ohne zu urteilen.
 
 **Freundschaft.** Wenn die gemeinsame Tätigkeit des Freundeskreises das Trinken ist, werden besorgte Worte nur schwer ausgesprochen oder enden leicht in peinlichem Schweigen.
+
+**Wenn du die besorgte Angehörige oder der besorgte Angehörige bist.** Item 10 fragt, ob jemand um dich besorgt war; auf der anderen Seite kannst auch du stehen. Nach den Interviews von Hellum und Kollegen trugen Angehörige die Last lange allein, und vielen fiel es am schwersten, Hilfe zu suchen. Auch du hast Anspruch auf Unterstützung: Hausarzt oder Hausärztin, eine Familienberatung oder eine Selbsthilfegruppe für Angehörige können helfen, und dafür muss die andere Person das Problem nicht zuerst einsehen. Bei Gewalt oder Drohungen kannst du die 112 rufen, und auch die 116-123 hört dir zu.
 
 ## Stärken und blinde Flecken
 
@@ -202,6 +208,8 @@ Frag jemanden, der sich um dich gesorgt hat: „Was hast du gesehen, das dich be
 *Pass auf:* Wenn das Gespräch in Geschrei umschlägt, brich es ab und setze es später fort.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
+
+Auch ein kurzes Gespräch kann zählen: Laut dem Cochrane-Review (Kaner und Kollegen) lag der durchschnittliche Konsum riskant Trinkender nach kurzer Beratung, Rückmeldung und gemeinsamer Planung in der Grundversorgung ein Jahr später um 20 Gramm pro Woche niedriger als in der Kontrollgruppe. Das ist ein moderater Effekt, kein Wundermittel, zeigt aber, dass der erste Schritt ein einfaches Gespräch sein kann; dafür braucht es keinen großen Vorsatz.
 
 Wiederkehrende Gedächtnislücken, Verletzungen oder die Sorge deines Umfelds, Scham rund ums Trinken oder eine hohe Summe des gesamten AUDIT sind alles Gründe, mit deinem Hausarzt oder deiner Hausärztin zu sprechen oder eine Suchtfachperson aufzusuchen. Wer regelmäßig viel trinkt, sollte sich vor einem plötzlichen Aufhören ärztlich beraten lassen, weil der Entzug gefährlich sein kann. Wenn du dich hoffnungslos fühlst oder dir etwas antun würdest, kannst du den Lelki Elsősegély Telefonszolgálat, den ungarischen seelischen Erste-Hilfe-Telefondienst, unter 116-123 (Ungarn) anrufen; bei unmittelbarer Lebensgefahr die 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
 

@@ -3794,11 +3794,33 @@
    "ref": "32090737",
    "year": 2020
   },
+  "bernard2018": {
+   "label": "Bernard és mtsai · Racial discrimination, racial identity, and impostor phenomenon: A profile approach",
+   "type": "Longitudinális vizsgálat (157 afroamerikai egyetemista)",
+   "ref": "28414495",
+   "year": 2018,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt (a megkülönböztetés tapasztalata magasabb későbbi impostor-szintet jósolt)",
+    "result": "alátámasztott"
+   }
+  },
   "patzak2017": {
    "label": "Patzak és mtsai · Buffering Impostor Feelings with Kindness: The Mediating Role of Self-compassion between Gender-Role Orientation and the Impostor Phenomenon",
    "type": "Keresztmetszeti vizsgálat (459 egyetemista)",
    "ref": "28798714",
    "year": 2017
+  },
+  "hendrick1998": {
+   "label": "Hendrick és mtsai · The Love Attitudes Scale: Short Form",
+   "type": "Skálafejlesztés (3 vizsgálat, több mint 2700 résztvevő)",
+   "ref": "https://doi.org/10.1177/0265407598152001",
+   "year": 1998,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "Crossref-rekord (absztrakt: négy tétel stílusonként, három vizsgálat, 2700 feletti résztvevő)",
+    "result": "alátámasztott"
+   }
   },
   "huang1999": {
    "label": "Huang · Cross-cultural similarity in the love attitudes scale: short form",
@@ -4417,6 +4439,17 @@
    "type": "Mérőeszköz-vizsgálat (1151 férfi, 4 klinikai vizsgálat és 2 kontrollminta)",
    "ref": "10443736",
    "year": 1999
+  },
+  "chrysant2013": {
+   "label": "Chrysant · Effectiveness and safety of phosphodiesterase 5 inhibitors in patients with cardiovascular disease and hypertension",
+   "type": "Áttekintés",
+   "ref": "23917809",
+   "year": 2013,
+   "claimCheck": {
+    "on": "2026-12-17",
+    "basis": "PubMed-absztrakt (a PDE5-gátlók és a nitrátok együttes adása súlyos értágulatot és vérnyomásesést okozhat, ezért tilos)",
+    "result": "alátámasztott"
+   }
   },
   "cappelleri2016": {
    "label": "Cappelleri és mtsai · Simplified Interpretation of the Erectile Function Domain of the International Index of Erectile Function",
@@ -5341,6 +5374,17 @@
    "type": "Szisztematikus áttekintés (63 vizsgálat)",
    "ref": "39611198",
    "year": 2024
+  },
+  "carlson1993": {
+   "label": "Carlson és mtsai · Validity of the Dissociative Experiences Scale in screening for multiple personality disorder: a multicenter study",
+   "type": "Többközpontú validációs vizsgálat (1051 fő)",
+   "ref": "8317572",
+   "year": 1993,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt (diszkriminanciaanalízis: 76% érzékenység, 76–85% specificitás, a 30-as határérték hasonló eredményt adott; a 30 pont vagy afeletti eredményt elérők 17%-ánál állt fenn a vizsgált rendellenesség, a 30 alattiak 99%-ánál nem)",
+    "result": "alátámasztott"
+   }
   },
   "bernstein1986": {
    "label": "Bernstein és Putnam · Development, reliability, and validity of a dissociation scale",

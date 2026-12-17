@@ -1,5 +1,5 @@
 // GENERÁLT FÁJL – ne szerkeszd. Forrás: content/sources.json. Generálja: node tools/build-index.mjs
-export const sourcesCheckedOn8="2026-12-16"
+export const sourcesCheckedOn8="2026-12-17"
 export const sourcesData8={
  "origins81": [
   "Pilkington és mtsai · Adverse childhood experiences and early maladaptive schemas in adulthood",
@@ -2329,11 +2329,23 @@ export const sourcesData8={
   "32090737",
   2020
  ],
+ "bernard2018": [
+  "Bernard és mtsai · Racial discrimination, racial identity, and impostor phenomenon: A profile approach",
+  "Longitudinális vizsgálat (157 afroamerikai egyetemista)",
+  "28414495",
+  2018
+ ],
  "patzak2017": [
   "Patzak és mtsai · Buffering Impostor Feelings with Kindness: The Mediating Role of Self-compassion between Gender-Role Orientation and the Impostor Phenomenon",
   "Keresztmetszeti vizsgálat (459 egyetemista)",
   "28798714",
   2017
+ ],
+ "hendrick1998": [
+  "Hendrick és mtsai · The Love Attitudes Scale: Short Form",
+  "Skálafejlesztés (3 vizsgálat, több mint 2700 résztvevő)",
+  "https://doi.org/10.1177/0265407598152001",
+  1998
  ],
  "huang1999": [
   "Huang · Cross-cultural similarity in the love attitudes scale: short form",
@@ -2952,6 +2964,12 @@ export const sourcesData8={
   "Mérőeszköz-vizsgálat (1151 férfi, 4 klinikai vizsgálat és 2 kontrollminta)",
   "10443736",
   1999
+ ],
+ "chrysant2013": [
+  "Chrysant · Effectiveness and safety of phosphodiesterase 5 inhibitors in patients with cardiovascular disease and hypertension",
+  "Áttekintés",
+  "23917809",
+  2013
  ],
  "cappelleri2016": [
   "Cappelleri és mtsai · Simplified Interpretation of the Erectile Function Domain of the International Index of Erectile Function",
@@ -3876,6 +3894,12 @@ export const sourcesData8={
   "Szisztematikus áttekintés (63 vizsgálat)",
   "39611198",
   2024
+ ],
+ "carlson1993": [
+  "Carlson és mtsai · Validity of the Dissociative Experiences Scale in screening for multiple personality disorder: a multicenter study",
+  "Többközpontú validációs vizsgálat (1051 fő)",
+  "8317572",
+  1993
  ],
  "bernstein1986": [
   "Bernstein és Putnam · Development, reliability, and validity of a dissociation scale",
