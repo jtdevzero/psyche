@@ -17,15 +17,17 @@ This scale is not a separate, published measuring instrument. The platform arran
 
 [kutatás] The eighteen questions were developed for the WHO, and the six-question screener part proved best in a community sample of 154 people: the sensitivity of the six-item version was 68.7% and its specificity 99.5%, versus 56.3% and 98.3% for the full eighteen-item total (Kessler et al., 2005). In a US health-insurer sample, the test–retest reliability of the six-item screener ranged between 0.58 and 0.77, and the AUC was 0.90 (Kessler et al., 2007). Both refer to the English original, and to the six-item screener, not to this nine-item total.
 
-We have not validated our translation, and this subscale has no published cut-off. What you get is a descriptive total of how frequent attentional and organisational difficulty is for you. It does not show whether this has been present since childhood, what causes it, or in which area of your life it causes trouble. Nor whether ADHD is involved.
+We have not validated our translation, and this subscale has no published cut-off. What you get is a descriptive total of how frequent attentional and organisational difficulty is for you. An important distinction: the first four items of the six-item screener (Part A of the ASRS) are attentional, and they are among your nine items too (1–4), but the screener result they give means something different from this total.
+
+What it means: how frequent attentional and organisational difficulty has been over the past six months, in a single total, as a starting point for conversation. What it does not mean: it is not the result of the six-item screener (that is given by the questionnaire's own summary), it does not show whether the difficulty has existed since childhood, and it is not an ADHD signal.
 
 ## How it works {d}
 
-Difficulty with attention rarely looks like being unable to pay attention. It is more typical that your attention attaches to momentary stimuli or more interesting thoughts, while less interesting but important tasks slip. The hard part of a task is easily done; finishing, tidying up and handling reminders run out.
+[modell] For many people, attention difficulty does not look like being unable to pay attention. It is more that attention attaches to momentary stimuli or more interesting thoughts, while less interesting but important tasks slip. It can happen that you manage the hard part of a task, but finishing, tidying up and handling reminders get left undone.
 
 [modell] According to Barkley's theory, the common root of the difficulties is a weakness of behavioural inhibition, and on it are built the weaker functioning of working memory, emotional-motivational self-regulation and inner speech (Barkley, 1997). Working memory is "holding the task in mind", so the forgotten appointment and the abandoned step can be understood from the same mechanism.
 
-[magyarázat] This is a theory that is promising according to research, but the author himself indicates that it needs further study. It is not evidence that this is exactly what is going on for you.
+[magyarázat] This is a theory: the author himself calls it only promising and stresses that far more research is needed on its predictions (Barkley, 1997). It is disputed and not every study supports it, so it is not evidence that this is exactly what is going on for you.
 
 ## Where it can come from {d}
 
@@ -33,7 +35,11 @@ Where your attention difficulty comes from, this page cannot decide; the routes 
 
 [kutatás] According to expert consensus, ADHD often begins in childhood, can also be persistent in adulthood, and is underdiagnosed in many European countries (Kooij et al., 2019). According to a review of the broader literature, many statements about the nature, course and causes of ADHD rest on strong evidence (Faraone et al., 2021).
 
-[magyarázat] Another route is current load: lack of sleep, too many parallel tasks, lasting worry or low mood all take attention away. In a sample of Chinese university students, inattention went together with depression (Tong et al., 2016); this is cross-sectional data and doesn't say which causes the other. A third possibility is a medical background (e.g. a thyroid or sleep disorder), which a doctor can rule out. A questionnaire does not decide which route applies.
+[magyarázat] Another route is current load: lack of sleep, too many parallel tasks, persistent worry or low mood all take attention away.
+
+[kutatás] In a sample of 1,870 university students in Shanghai, using the ASRS v1.1, inattention went together with a higher risk of depression (Tong et al., 2016); this is cross-sectional data and does not say which causes the other.
+
+[magyarázat] A third possibility is a medical background (e.g. a thyroid or sleep disorder), which a doctor can rule out. A questionnaire does not decide which route applies.
 
 ## Unmet needs and inner conflict
 
@@ -58,7 +64,7 @@ It is triggered mostly by long, monotonous work, paperwork consisting of many sm
 
 ## Strengths and blind spots
 
-With a high value, common strengths are quick switching of topics, enthusiasm and flexible thinking in new situations. The blind spot is that, because of the lack of a system, even the smallest chores look too big, and that you often attribute the same failure to your character, not to the circumstances. The strength of a low value is reliable, steady work; its blind spot can be that you expect the same of less organised people.
+[magyarázat] With a high score, it is possible that quick topic switching, enthusiasm and flexible adaptation to new situations are strengths of yours; this is not specific to ADHD, and not true of everyone. The blind spot is that, without a system, even the smallest tasks look too big, and that you often attribute the same failure to your character rather than to circumstances. The strength of a low score is steady, reliable work; its blind spot can be expecting the same from less organised people.
 
 ## Distinctions
 
@@ -87,7 +93,7 @@ For three years, at the end of every month Barnabás has rushed around in the sa
 
 When reading papers, Szilvia wanders off within minutes, but in the lab she is absorbed for hours. "If I'm interested, it works," she says. Because of money worries, she has slept little in recent months.
 
-[modell] Fluctuating attention is not the same as a deficit: with lack of sleep, this would be the pattern for anyone.
+[magyarázat] Fluctuating attention does not equal a deficit: with lack of sleep, attention declines for many people, and then the questionnaire result can be higher too.
 
 > "Maybe I should sort out my sleep first?"
 > "Maybe. If it doesn't get better after that, I'll ask the doctor."

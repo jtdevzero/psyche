@@ -13,7 +13,7 @@ title: Self-enhancement
 
 ## What the scale measures, and what it does not {d}
 
-The dimension is built from four portraits. The two achievement items: it is important to show your abilities and have people admire you, and to be very successful and have your achievements recognized. The two power items: it is important to be rich, to have a lot of money and expensive things, and to have others respect you and do what you say. The interface subtracts from the average of your four answers the average calculated over all 21 of your answers.
+The dimension is built from four portraits. The two achievement items: it is important to show one's abilities and be admired, and to be very successful and have one's achievements recognised. The two power items: it is important to be rich, with a lot of money and expensive things, and to be respected and have people do what one says. The interface subtracts your average over all 21 answers (answers run from 1 to 6) from the average of your four answers. This is called centring: the result shows whether these four values stand above or below the others for you, not how high you score overall. A numerical example: if the average of the four items is 4.2 and the average of your 21 answers is 3.6, the result is +0.6. This is not "high importance" but means these values rank above your other values; the same 4.2 for someone whose average is 4.5 would be −0.3.
 
 The translation is local work and follows the short questionnaire of the European Social Survey; I have not found a Hungarian validation, and there are no comparison data either. The first pair of items is about professional recognition, the second about wealth and authority, and the two do not necessarily go together. Someone who seeks recognition in their work but does not care about money may show up as medium in the number.
 
@@ -21,11 +21,13 @@ It does not reveal how much you work, how much you compete, or how you treat oth
 
 ## How it works {d}
 
-[modell] On the value circle, self-enhancement stands opposite self-transcendence, between openness and conservation. Someone who gives a lot to success and influence usually has less attention left for the well-being of others, but this is not an exclusive opposition: many people feel both are important.
+[modell] In the circle of values, self-enhancement stands opposite self-transcendence. According to the model, the motivations of the two sides can collide: what serves your own success sometimes runs against the well-being of others. This is not an exclusive opposition, however: many people find both important, and the centred score only shows which ranks higher in your order, not how much attention you have left for the other.
 
 [kutatás] According to the combined picture of 34 studies on Dark Triad traits, these traits went together most consistently with self-enhancing values, as opposed to self-transcendence (Petrov et al. 2026). The association concerns extreme traits; it does not follow that self-enhancement is a bad value.
 
 [kutatás] According to four experiments, consumption cues (for example the sight of desired objects) pushed thinking toward self-enhancing values in a short time, and increased competition and selfishness in a water-conservation situation (Bauer et al. 2012). So a value also depends on the environment, not only on the person.
+
+[kutatás] According to the meta-analysis by Boer and Fischer (2013), covering 91 samples and 31 countries, the link between values and social attitudes differs across cultures: individualism meant a stronger link between self-transcendence (as opposed to self-enhancement) values and attitudes. This also indicates that the meaning of a value is not one-to-one the same in every context.
 
 [magyarázat] If you mark a high score on the achievement items and a low one on power, that is not a contradiction: you may be looking for esteem but not control.
 
@@ -49,7 +51,7 @@ The typical shape of the inner conflict: "I want to achieve more" and "I'm tired
 
 The voice is mostly goal-directed and weighing: "I have to get it done", "they need to see what I'm capable of", "this is my responsibility". In the body there may be a tighter posture, a quicker pace, a clenched jaw.
 
-If success fails to come, the voice turns sharp: "then what's the point", "everyone else is ahead". The body may signal pressure in the stomach or chest.
+If success fails to come, the voice turns sharp: "then what's the point", "everyone else is ahead". Sometimes a pressure in the belly or chest can accompany it, but this is not general. If this pressure is strong, persistent or painful, or chest tightness and shortness of breath join it, that is a medical matter; with sudden, severe symptoms call 112.
 
 ## Typical automatic thoughts
 
@@ -68,7 +70,7 @@ There is truth in these; the distortion starts where your worth is tied entirely
 
 One form of the maintaining cycle: success gives brief relief, then the bar rises, so contentment does not come. Another: because esteem is missing you achieve even more, you get exhausted by it, and your relationships are pushed into the background.
 
-[kutatás] In the first experiment, merely looking at desired objects resulted in more negative emotions and less social engagement. The study is about triggering a materialistic orientation, not about the value in general.
+Part of the maintaining cycle is that merely seeing desired objects can be enough to worsen mood and reduce social involvement, as the first experiment of Bauer et al. (2012) showed. This is about triggering a materialistic mindset, not about the value in general.
 
 ## Areas of life
 
@@ -86,11 +88,13 @@ One form of the maintaining cycle: success gives brief relief, then the bar rise
 
 *Blind spots.* Competition can be exhausting, mistakes can seem unbearable, and the needs of others can be pushed into the background.
 
-[kutatás] In European data, benevolence was positively and universalism negatively related to life satisfaction (Nezlek 2023): even within the self-transcending side the picture is not uniform, so caution is needed when judging the opposite side too.
+[kutatás] In European data (nine ESS waves), benevolence was positively and universalism negatively related to life satisfaction (Nezlek 2023). This indicates that the self-transcendence side is not uniform either, and it is not worth treating self-enhancement as the worse side from the start.
 
 ## Telling it apart
 
 **Achievement and power.** Achievement seeks recognition of competence, power seeks rank and resources; the dimension brings the two together.
+
+**Self-transcendence.** Read together with the pvq.ho_ST chapter, you can see whether the two sides are opposed in you or both matter: if both are high, that is not a fault but shows you consider several perspectives important, and in your decisions you have to weigh them against each other.
 
 **Self-direction.** Its center is your own freedom of decision, whereas in our dimension it is the value seen in the eyes of others.
 
@@ -168,6 +172,19 @@ What is worth noticing? Success can turn into passed-on knowledge.
 
 [kérdés] What would you like to remain of what you have built?
 
+### Zoltán, 36, researcher
+
+Zoltán likes to work well, and it matters to him that his papers are recognised, but leadership roles, rank and money leave him cold. His achievement items are high, his power items low, yet their average looks medium.
+
+[példa] For Zoltán the medium number hides that the two values pull in different directions. For him achievement means professional recognition; power does not interest him.
+
+> "It's unfair that the management doesn't recognise it."
+> "Recognition matters to you, the position less so. That is a separate need."
+
+Zoltán asks his supervisor to evaluate his work concretely, but asks for nothing regarding rank.
+
+[kérdés] Which item pulls your average up, and which pulls it down?
+
 **Common thread.** Lilla drew her yardstick, Márton named his need, Judit gave her achievement a new form. None of them rejected the value.
 
 ## Communication examples
@@ -222,4 +239,4 @@ The desire for recognition and success is not a problem in itself. Seek a profes
 
 [kutatás] The chapter builds on these: Schwartz et al. 2012; Bauer et al. 2012; Petrov et al. 2026; Bojanowska and Urbańska 2021; Nezlek 2023; Boer and Fischer 2013.
 
-As a conclusion: this is the average of four Hungarianized statements, I have not found a validated Hungarian version, and no professional has read the text. It measures importance, not a character trait, and does not tell in advance what you will do.
+The score is the average of four Hungarianised statements, no validated Hungarian version is known, and no expert has read the text through. The PVQ-21 builds on the ten-value basic model of the European Social Survey, whereas Schwartz et al. (2012) describe the refined theory with nineteen values; the two are not identical, so the cited paper is not exactly a validation of this questionnaire. It measures importance, not a character trait, and does not predict what you will do.

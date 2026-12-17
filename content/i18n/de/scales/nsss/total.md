@@ -15,7 +15,7 @@ title: Sexuelle Zufriedenheit (NSSS-Gesamtwert)
 
 ## Was die Skala misst und was nicht {d}
 
-Der Fragebogen besteht aus zwanzig Items mit fünfstufiger Antwort: Die 1 ist „sehr unzufrieden“, die 5 „sehr zufrieden“. Die Items teilen sich in je zehn: Die eine Hälfte handelt vom eigenen inneren Erleben (zum Beispiel die Intensität meiner Erregung, die Qualität meiner Orgasmen, das Funktionieren meines Körpers, mein emotionales Sich-Öffnen), die andere Hälfte bezieht sich auf den Partner und die gemeinsame Aktivität (zum Beispiel die Initiative meines Partners, die Abwechslung, die Häufigkeit, das Gleichgewicht von Geben und Nehmen). Wenn du derzeit keinen Partner hast, kannst du nur die ersten zehn Items ausfüllen, und dann lässt sich der Gesamtwert nicht berechnen, nur die Subskala zum eigenen Erleben. Die Subskalen behandeln eigene Kapitel, hier ist die Summe das Thema.
+Der Fragebogen hat zwanzig Items mit fünfstufigen Antworten: 1 ist „sehr unzufrieden“, 5 „sehr zufrieden“. Die Items teilen sich in zwei Gruppen zu je zehn. Die ersten zehn betreffen die eigene Erfahrung: die Intensität der Erregung, Qualität und Häufigkeit der Orgasmen, das Loslassen, die Konzentration, das Funktionieren meines Körpers, meine emotionale Öffnung und meine Stimmung danach; zwei Items (wie ich sexuell auf meinen Partner reagiere und die Freude, die ich meinem Partner bereite) hängen auch mit dem Partner zusammen, daher kannst du sie ohne Partner im Gedanken an deinen aktuellen oder letzten Partner beantworten. Die zweiten zehn betreffen den Partner und die gemeinsame Aktivität: Qualität der Orgasmen des Partners, sein Loslassen, seine Kreativität, Verfügbarkeit und Initiative, Abwechslung und Häufigkeit meiner sexuellen Aktivitäten, das Gleichgewicht zwischen Geben und Nehmen, die emotionale Öffnung des Partners, die Orgasmusfähigkeit des Partners. In der App wird die Summe nur berechnet, wenn du alle zwanzig Items beantwortet hast; liegen nur die ersten zehn vor, erhältst du nur die Unterskala zur eigenen Erfahrung. Die Unterskalen haben eigene Kapitel; hier ist die Summe das Thema.
 
 Štulhofer und Kollegen entwickelten sie an sieben unabhängigen Stichproben mit mehr als zweitausend kroatischen und amerikanischen Teilnehmenden (18–55 Jahre). Sie gingen von fünf theoretischen Bereichen aus (Gefühle, Aufmerksamkeit, Austausch, emotionale Nähe, Aktivität), die Analyse zeigte schließlich zwei Faktoren: einen ichzentrierten und einen partner- und aktivitätszentrierten Teil. Die Zuverlässigkeit war in jeder Stichprobe zufriedenstellend, die Ein-Monats-Stabilität ist akzeptabel. Nach Ansicht der Autoren kann sie unabhängig von Geschlecht, Orientierung und Beziehungsstatus nützlich sein. Im Vergleich mit 425 Personen von Mark und Kollegen erhielt die Kurzfassung (NSSS-S) als zweidimensionales Maß die stärkste Unterstützung.
 
@@ -83,7 +83,7 @@ Die aufrechterhaltenden Kreisläufe sind Schweigen, Raten und das Erklären des 
 
 **Gesundheit.** Körperliche Gesundheit, Schmerz, Medikamente und hormonelle Veränderungen wirken auf das Erleben. Wenn die Veränderung neu ist, lohnt sich das Gespräch mit einer Ärztin oder einem Arzt.
 
-**Arbeit und Familie.** Erschöpfung und Zeitmangel sind vielleicht der häufigste, weniger auffällige Faktor.
+**Arbeit und Familie.** Erschöpfung und Zeitmangel spielen oft eine Rolle, auch wenn der Fragebogen nicht zeigt, wie stark bei dir.
 
 ## Stärken und blinde Flecken
 
@@ -174,6 +174,19 @@ Ilona schreibt in ein Notizbuch, was sie für wichtig hält.
 Was sieht man daran? Bei Zufriedenheit geht es nicht nur um den Partner, sondern darum, was du möchtest.
 
 [kérdés] Welche drei Dinge würdest du aufschreiben, die dir an Nähe wichtig sind?
+
+### Lilla, 38 Jahre, Lektorin
+
+Lilla und ihr Partner leben in zwei Städten und treffen sich an den Wochenenden. Lillas Lust ist vor den Treffen stark, die ihres Partners eher an Wochentagabenden. Ihr Wert ist mittel, die Partnerseite liegt niedriger als die eigene. „Ich weiß nicht, wer von uns beiden der ‚Normale‘ ist“, sagt sie.
+
+[példa] Bei Lilla und ihrem Partner liegt kein Fehler vor, sondern ein unterschiedlicher Rhythmus und die seltenere Zeit zu zweit, die die Entfernung mit sich bringt. Es gibt keinen „richtigen“ Grad an Lust, und sie müssen nicht unbedingt am selben Punkt landen.
+
+> „Wann fühlst du dich mir am nächsten?“
+> „Wenn wir keine Eile haben. An den Wochenenden, aber manchmal auch bei einem langen Abendtelefonat.“
+
+Aus dem Gespräch wurde keine Regel, nur die Erkenntnis, dass Nähe auch an Wochentagabenden Platz hat, ohne Druck.
+
+[kérdés] Wie sprecht ihr darüber, wenn ihr euch in unterschiedlichem Tempo nach der Nähe des anderen sehnt?
 
 **Zusammenfassung.** Réka wagte, über Präsenz zu sprechen, Gábor über Nähe, Ilona über ihre eigenen Wünsche. Alle drei sprachen etwas aus, das bis dahin nicht gesagt worden war.
 

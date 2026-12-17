@@ -19,6 +19,8 @@ Der Wert zeigt, wie sehr dein innerer Frieden von der Zustimmung anderer abhäng
 
 Die Items fragen danach, wie viel dir die Anerkennung anderer bedeutet, wie stark du dein Verhalten daran ausrichtest, wie du beurteilt wirst, und wie sehr du das Gefühl hast, dass dein Wert an äußeren Zeichen (Geld, Rang, Aussehen, Beliebtheit) hängt. Das Ergebnis ist der Durchschnitt der sechsstufigen Antworten. Der theoretische Hintergrund ist Youngs schematherapeutisches Modell; der ungarische Text ist eine lokale Übersetzung, eine geprüfte Validierung dazu habe ich nicht gefunden.
 
+Die vierzehn Items berühren grob vier Themen: dass alle dich mögen und gutheißen sollen, einen auf äußere Zeichen (Geld, Rang, Aussehen, Beliebtheit) gebauten Wert, das Anpassen an die Erwartungen anderer und den Gedanken, dass Kritik oder Schweigen nicht dein Verhalten, sondern deinen Wert betrifft. Neben dem Durchschnitt ist ein ergänzender Indikator, bei wie viel Prozent der Items du 5 oder 6 geantwortet hast; zum Beispiel sind 6 solche Antworten von 14 Items 43 %. Das ist kein Grenzwert und keine Diagnose; es zeigt nur, bei wie vielen Aussagen du gesagt hast, dass sie stark auf dich zutreffen, und kann ein anderes Bild als der Durchschnitt geben: Hinter einem mäßigen Durchschnitt können einige sehr starke Aussagen stehen.
+
 Sie misst nicht, ob du eitel bist, und sie ist auch kein Hinweis auf eine Persönlichkeitsstörung. Wer Rückmeldung mag, lebt noch nicht in diesem Schema: Die Frage ist, ob du es aushältst, wenn sie ausbleibt. Die Skala trennt nicht, ob das Bedürfnis nach Anerkennung von Unsicherheit, von der Kultur oder von deinem Beruf (Schauspieler:in, Verkäufer:in, Führungskraft) angetrieben wird. Sie misst auch keine zwanghafte Nutzung sozialer Medien, keine soziale Angst und keinen Narzissmus, obwohl sie mit diesen zusammenhängen kann.
 
 Die Skala unterscheidet nicht zwischen statusbasierter, aussehensbasierter und leistungsbasierter Anerkennung. Zwei Menschen mit demselben Durchschnitt können den Druck in verschiedenen Bereichen spüren: Für den einen zählt das Äußere, für die andere die fachliche Wertschätzung. Deshalb lohnt es sich, neben dem Ergebnis auch nachzusehen, bei welchen Items du hohe Werte angekreuzt hast.
@@ -40,6 +42,8 @@ Das Muster ist nicht immer auffällig. Viele erleben es als stille, fleißige Me
 Woher dieses Muster bei dir kommt, kann der Fragebogen nicht sagen. Von den folgenden Wegen können auch mehrere zutreffen, aber bei keinem ist es sicher.
 
 [modell] Der Theorie nach kann das Schema in einem Umfeld stärker werden, in dem Liebe oder Aufmerksamkeit an Bedingungen geknüpft waren: Das Kind wurde für Leistung, gutes Verhalten oder Aussehen gelobt, während Liebe „einfach so“ weniger erfahrbar war. Auf einem anderen Weg erhob die Familie Status, Autorität und die Sichtweise „was sollen die Nachbarn sagen“ zu einem besonderen Wert. Eine dritte Möglichkeit ist das Umfeld der Gleichaltrigen: Wo Akzeptanz in der Schule oder im Freundeskreis der Maßstab für alles war, kann sich auch das Ausrichten auf Rückmeldung verstärkt haben. Eine Minderheiten- oder unsichere Lage, in der der Einsatz für Akzeptanz hoch ist, kann ebenfalls eine Rolle spielen.
+
+[kutatás] Laut der Metaanalyse von Pilkington et al. (2021), die 33 Studien zusammenfasst, zeigten die Schema-Werte Erwachsener einen kleinen bis großen Zusammenhang mit Vernachlässigung und Misshandlung in der Kindheit, doch nur eine der Studien war eine Längsschnittstudie. Das sagt nicht, was dir geschehen ist, und bezieht sich nicht allein auf dieses eine Schema; bei dir kann der Ursprung auch auf anderen Wegen entstanden sein.
 
 [kutatás] In der Forschung zur sozialen Angst ist die Angst vor negativer Bewertung ein zentrales kognitives Element. Eine Metaanalyse von 2026, die 146 unabhängige Stichproben aus 143 Studien (N = 80 285) zusammenfasste, fand einen mittleren positiven Zusammenhang zwischen der Angst vor negativer Bewertung und sozialer Angst (r = 0,53; 95-%-KI: 0,50–0,55). Der Zusammenhang war in westlichen Stichproben stärker (r = 0,59) als in östlichen (r = 0,52). Die Heterogenität war groß (I² = 88,6 %).
 
@@ -99,17 +103,17 @@ Der aufrechterhaltende Kreislauf: Die Bestätigung beruhigt vorübergehend, was 
 
 **Familie.** Die Meinung der Eltern oder Verwandten kann auch im Erwachsenenalter bestimmend bleiben, und bei deinen Entscheidungen rückt das „Was sollen sie sagen“ in den Vordergrund.
 
-**Arbeit.** Du jagst der Anerkennung, dem Titel, dem Hervorgehobenwerden nach; stille, gut gemachte Arbeit befriedigt dich weniger. Die Kritik an einem Misserfolg schmerzt unverhältnismäßig.
+**Arbeit.** Du jagst Anerkennung, Titeln, dem Herausstechen nach; stille, gut gemachte Arbeit befriedigt dich weniger. Kritik an einem Misserfolg schmerzt unverhältnismäßig.
 
 **Freundschaft.** Du kannst viele Freunde haben, aber wenige, denen du dein wahres Gesicht zeigst. In der Gruppe schließt du dich in die beliebte Rolle ein.
 
-**Aussehen und Körper.** Hinter Kleidung, Training und Entscheidungen für plastische Eingriffe kann das Bedürfnis nach äußerer Akzeptanz stehen. Das ist an sich nicht schlimm, aber die Zufriedenheit hält selten an.
+**Aussehen und Körper.** Hinter Kleidung, Training oder der Gestaltung des Äußeren kann auch das Bedürfnis nach äußerer Anerkennung stehen, doch es sind viele andere Gründe möglich (Gesundheit, Freude, Ausdruck); das lässt sich aus dem Fragebogen nicht erfahren. Beherrschen Gedanken zum Körperbild deine Tage oder tritt ein Zwang rund um Essen oder Bewegung auf, lohnt es sich, eine Psychologin oder einen Hausarzt aufzusuchen; du musst nicht warten, bis es „schwer genug“ ist.
 
-**Online-Raum.** Soziale Medien geben sofortige, zahlenmäßige Rückmeldung und eignen sich deshalb besonders gut, das Streben nach Anerkennung aufrechtzuerhalten.
+**Online-Raum.** Soziale Medien geben sofortige, zahlenmäßige Rückmeldung und können deshalb das Streben nach Anerkennung aufrechterhalten. Löst das Kontrollieren der Online-Rückmeldungen Angst aus, nimmt es dir Schlaf- oder Arbeitszeit, oder kannst du nicht aufhören, lohnt es sich, mit einer Fachperson darüber zu sprechen.
 
 ## Stärken und blinde Flecken
 
-*Stärken.* Die Empfindlichkeit für Anerkennung geht oft mit sozialem Talent einher: Du spürst, was auf andere wirkt, kommunizierst gut, bist motiviert und zuverlässig. Viele Führungskräfte und Vortragende sind genau deshalb erfolgreich.
+*Stärken.* [magyarázat] Die Empfindlichkeit für Anerkennung kann mit einem fein abgestimmten sozialen Gespür einhergehen: Du bemerkst, was auf andere wirkt, und bist motiviert. Das trifft nicht auf alle Betroffenen zu und bedeutet nicht, dass das Schema vorteilhaft ist.
 
 *Blinde Flecken.* Am häufigsten bringen deine Erfolge keine Ruhe, weil das nächste Ziel immer wieder nach neuem Applaus verlangt. Ein weiterer: Du verlierst den Kontakt zu deinen eigenen Wünschen. Ein dritter: Deine Beziehungen werden durch die Rolle zusammengehalten, nicht durch ehrliche Anwesenheit, und selbst die engsten Menschen wissen nicht, was in dir vorgeht.
 
@@ -123,7 +127,7 @@ Der aufrechterhaltende Kreislauf: Die Bestätigung beruhigt vorübergehend, was 
 
 **Gesunder Ehrgeiz.** Wer motiviert ist und sich über Erfolg freut, aber auch nach einem Misserfolg er selbst bleibt, lebt nicht in diesem Schema.
 
-**Kulturelle Erwartungen.** In manchen Gemeinschaften ist es Pflicht, den „Gesichtsverlust“ zu vermeiden. Zu einem Schema wird es, wenn die Erwartung bereits Angst erzeugt und es keinen Ausweg gibt.
+**Kulturelle Erwartungen.** In manchen Gemeinschaften sind das Urteil der Gemeinschaft und das Vermeiden von „Scham“ und „Gesichtsverlust“ wichtige Werte, und das ist kein Schema, sondern die Norm der Gemeinschaft. Für Menschen, die unter Minderheiten-, Einwanderer- oder Gemeinschaftsdruck leben, kann der Einsatz der Akzeptanz tatsächlich höher sein. Zum Schema wird es, wenn die Erwartung anhaltende Angst erzeugt und auch dann nicht nachlässt, wenn die Gemeinschaft dich sonst akzeptieren würde. Der Fragebogen kann nicht entscheiden, wie weit deine Punktzahl ein individuelles Muster und wie weit eine reale Erwartung deines Umfelds ist; die Antwort lässt sich im Gespräch finden, eventuell mit einer kultursensiblen Fachperson.
 
 **Soziale Angst.** Die soziale Angst verbirgt eine ähnliche Furcht, aber dort stehen die Symptome (Erröten, Zittern, Vermeidung) im Mittelpunkt. Beides kann sich vermischen.
 
@@ -141,7 +145,7 @@ Es lohnt sich, dieses Abwägen auch im Tagebuch zu verfolgen: in welcher Situati
 
 ## Den inneren Maßstab aufbauen
 
-Bedingungsloser Wert lässt sich nicht bloß lernen, aber durch Erfahrungen stärken. Die folgenden Schritte können dabei helfen.
+[modell] Bedingungslosen Wert kann man kaum rein durch Lernen erwerben, durch Erfahrungen kann er jedoch wachsen. Die folgenden Schritte können dabei helfen, doch ihre Wirkung belegt dieses Kapitel nicht.
 
 **Eigene Werte klären.** Was ist dir wichtig, wenn es niemand sehen würde? Schreib drei Werte auf (zum Beispiel Ehrlichkeit, Neugier, Fürsorge) und sieh nach, in welcher deiner Entscheidungen sie diese Woche vorkamen.
 
@@ -179,7 +183,7 @@ Ein wichtiger Teil des Strebens nach Anerkennung ist der soziale Vergleich. Du m
 
 ## Wenn auch Erfolg nicht genügt
 
-Viele glauben, dass sie zur Ruhe kommen, wenn sie ein Ziel erreichen (Beförderung, Anerkennung, Beliebtheit). In der Funktionsweise des Schemas beruhigt Erfolg jedoch nur kurz, danach rutscht die Latte höher. Das wird oft „hedonische Tretmühle“ genannt, und in diesem Kapitel verwenden wir den Begriff nicht als klinische Aussage, sondern zur Veranschaulichung.
+Viele glauben, sie würden sich beruhigen, wenn sie ein Ziel erreichen (Beförderung, Anerkennung, Beliebtheit). [modell] Bei diesem Schema kann der Erfolg nur kurz beruhigen, danach kann die Messlatte höher rutschen. Dieser Alltagsvergleich wird meist „hedonische Tretmühle“ genannt; hier steht er nur als Veranschaulichung, nicht als Forschungsaussage, und eine Quelle wird dafür nicht angegeben.
 
 **Vertraute Zeichen.** Die Leere nach dem Erfolg, der schnelle Wechsel zum nächsten Ziel, dass du Lob herunterspielend annimmst („das ist nichts“) oder dass du fehlende Anerkennung als Kritik erlebst.
 

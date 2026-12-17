@@ -19,6 +19,8 @@ Die Subskala Vitalität enthält drei Aussagen: dass bei der Arbeit die Energie 
 
 Das ist ein Dreier-Ausschnitt aus der UWES mit neun Items, die Schaufeli und Kolleginnen und Kollegen entwickelt haben. Zur Validierung der ungarischen Sätze in der App habe ich keine geprüften Angaben, nimm sie also als lokale Übersetzung. Auch die Bereiche sind keine veröffentlichten ungarischen Normen: Die Orientierungswerte (2,88 und 4,66), die für die gesamte Skala aus einer nicht ungarischen Stichprobe stammen, verwende ich als ungefähre Anhaltspunkte auch für die Subskala, und das ist eine lokale Konvention.
 
+Die beiden anderen Subskalen sind Hingabe und Vertiefung; zusammen ergeben die drei das gesamte Engagement, daher lohnt es sich, die Vitalität gemeinsam mit ihnen zu lesen (uwes.DE, uwes.AB).
+
 Sie zeigt nicht, ob du gut arbeitest, wie ausgebrannt du bist oder warum deine Energie so ist, wie sie ist. Mit drei Items lassen sich körperliche Müdigkeit und Begeisterung oder ein Schlafproblem und ein Problem bei der Arbeit nicht zuverlässig unterscheiden. Deine Antwort gilt für den Moment, in dem du den Fragebogen ausfüllst.
 
 Eine methodische Anmerkung: Laut einer Übersicht über 21 Studien (Kulikowski, 2017) stützt nicht jede Analyse die Trennung der drei Komponenten, in manchen passte ein einziger gemeinsamer Faktor besser. Den Vitalitätswert liest du deshalb besser zusammen mit der ganzen Skala und nicht als eigenständigen Maßstab.
@@ -26,6 +28,8 @@ Eine methodische Anmerkung: Laut einer Übersicht über 21 Studien (Kulikowski, 
 ## Wie es funktioniert {d}
 
 Vitalität bedeutet, dass du bei der Arbeit Reserven hast: Du musst nicht jeden Schritt erzwingen, und bei Schwierigkeiten hast du etwas, womit du dich dagegenstemmen kannst.
+
+[modell] Nach dem Modell der Arbeitsanforderungen und Ressourcen (JD-R) verbrauchen die Anforderungen der Arbeit (Fristen, Druck, emotionale Belastung) Energie, während Ressourcen (Autonomie, Rückmeldung, Unterstützung, persönliche Reserven) sie nähren; Engagement und Energie sind am besten, wenn die Ressourcen für die Anforderungen ausreichen. Das ist ein Modell, das Forschungsergebnisse ordnet, keine individuelle Diagnose.
 
 [kutatás] In Sonnentags Tagebuchstudie von 2003 füllten 147 Beschäftigte an fünf Arbeitstagen kurze Fragebögen aus. An Tagen, an denen sie sich am Abend zuvor besser erholt hatten, waren ihr Arbeitsengagement und ihre Eigeninitiative höher. 2012 verfolgten Sonnentag und Kolleginnen und Kollegen das mit 111 Personen eine Woche lang weiter: Die Frische am Morgen sagte das Engagement im Tagesverlauf voraus, und das Engagement schützte davor, dass die Erholung bis zum Abend aufgebraucht war, aber nur dort, wo es wenige situative Hindernisse gab.
 
@@ -54,11 +58,13 @@ Bei hoher Vitalität ist das verborgene Bedürfnis das Maß: dass du deine Energ
 ## Typische automatische Gedanken
 
 **Bei niedriger Vitalität:**
+
 - „Alle halten das aus, nur ich werde müde.“
 - „Am Wochenende erhole ich mich schon wieder.“
 - „Diese Woche halte ich noch durch.“
 
 **Bei hoher Vitalität:**
+
 - „Jetzt läuft es gut, das muss ich nutzen.“
 - „Wenn ich langsamer mache, verliere ich den Schwung.“
 - „Zum Ausruhen ist später sowieso noch Zeit.“
@@ -81,17 +87,19 @@ Die Vitalität ins Wanken bringen können vor allem eine lange Frist, eine dring
 
 **Lernen.** In der Prüfungszeit kann die Vitalität niedriger sein, und das kann auch ein natürlicher Teil dieser Zeit sein.
 
-**Gesundheit.** Der Rhythmus von Schlaf, Bewegung und Essen wirkt sich unmittelbar darauf aus, wie viel Kraft du hast; bei anhaltender Müdigkeit kann auch eine medizinische Ursache in Frage kommen.
+**Gesundheit.** Der Rhythmus von Schlaf, Bewegung und Essen wirkt unmittelbar darauf, wie viel Kraft du hast. Hält die Müdigkeit seit Wochen an, lohnt es sich, beim Hausarzt zum Beispiel das Blutbild, die Schilddrüsenfunktion und die Schlafqualität abklären zu lassen; aus dem Fragebogen ergibt sich das nicht.
 
 **Geld und Alltag.** Finanzielle Sorgen und Haushaltslasten zehren von derselben Reserve, die auch die Arbeit beansprucht.
 
+**Unternehmen, Studium und Pflege.** Die Subskala bezieht sich laut Beschreibung auch auf das Lernen und die Selbstständigkeit; wenn du selbstständig bist, studierst oder ein Familienmitglied pflegst, kannst du statt „Arbeit“ an deine eigene Haupttätigkeit denken, denn bei dir verschwimmt die Grenze zwischen Ruhe und Arbeit oft.
+
 ## Stärken und blinde Flecken
 
-*Stärken hoher Vitalität.* Ausdauer, Initiative, Neugier, gute Stresstoleranz, Energie, die auch andere spüren.
+*Stärken hoher Vitalität.* Ausdauer, Initiative, Neugier, eine Energie, die auch andere spüren. [magyarázat] Es kann mit guter Belastbarkeit einhergehen, doch die Skala misst das nicht.
 
 *Blinde Flecken hoher Vitalität.* Die eigenen Grenzen zu überschreiten, die Erholung zu vernachlässigen und zu erwarten, dass auch andere dein Tempo mitgehen.
 
-*Stärken niedriger Vitalität.* Sparsamkeit mit den Ressourcen, ein gutes Gespür dafür, wann man innehalten muss, und, wenn du es dir bewusst machst, ein frühes Signal für das Bedürfnis nach Veränderung.
+*Stärken niedriger Vitalität.* Niedrige Vitalität ist keine Tugend und soll nicht schöngeredet werden: Auch Erschöpfung kann dahinterstehen. Man kann nur sagen, dass sie, wenn du sie bemerkst und ernst nimmst, anzeigen kann, dass deine Belastung oder deine Erholung eine Veränderung verlangt.
 
 *Blinde Flecken niedriger Vitalität.* Müdigkeit für normal zu halten, Rückzug, das Aufschieben von Entscheidungen, das Vermeiden der wirklichen Ursachen der Erschöpfung.
 
@@ -174,6 +182,19 @@ Nachdem die Aufgaben neu verteilt wurden, spürt Ilona in den Stunden mit den Ki
 Worauf kannst du achten? Es ist nicht sicher, dass das Alter die Energie aufzehrt; das Verhältnis von Belastung und Unterstützung zählt mindestens genauso viel.
 
 [kérdés] Welcher Teil deiner Arbeit gibt dir Energie, und welcher nimmt sie dir nur?
+
+### Dávid, 29 Jahre, Selbstständiger
+
+Dávid arbeitet allein als Grafiker. Er hat keinen Chef, keine feste Arbeitszeit und beantwortet an jedem Tag der Woche Aufträge. Seine Vitalität schwankt: Nach einem großen Auftrag hat er tagelang kaum Kraft.
+
+[példa] Bei Dávid gibt es keinen äußeren Rahmen, der die Erholung schützt, deshalb muss er die Grenze selbst ziehen.
+
+> „Wer bestimmt, wann der Arbeitstag zu Ende ist?“
+> „Niemand. Deshalb gibt es immer noch eine Mail.“
+
+Dávid wählt eine feste Feierabendzeit und legt die Annahme von Aufträgen auf zwei Tage der Woche.
+
+[kérdés] Wer oder was setzt bei dir das Ende der Arbeit?
 
 **Was zeigen die drei Geschichten zusammen?** Anna hat die Ordnung ihrer Erholung umgestaltet, Bence seine Grenzen, Ilona die Verteilung ihrer Aufgaben. Die Vitalität veränderte sich jedes Mal zusammen mit dem Umfeld und dem Rhythmus.
 

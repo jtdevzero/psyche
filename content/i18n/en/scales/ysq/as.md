@@ -19,6 +19,8 @@ The score shows how much your inner peace depends on other people's approval. It
 
 The items look for the answer to how much other people's recognition matters to you, how much you adjust your behavior to the way you are judged, and how much you feel that your worth hangs on outside signals (money, rank, looks, popularity). The result is the average of the six-point answers. Its theoretical background is Young's schema therapy model; the Hungarian text is a local translation, and I found no validated version of it.
 
+The fourteen items touch on roughly four themes: that everyone should like and approve of you, worth built on external signs (money, rank, looks, popularity), conforming to others' expectations, and the idea that criticism or silence concerns not your behaviour but your worth. Besides the average, a supplementary indicator is the share of items you answered 5 or 6; for example, 6 such answers out of 14 is 43%. This is not a cut-off and not a diagnosis; it only shows for how many statements you said they are strongly true of you, and it can give a picture different from the average: behind a moderate average there can be a few very strong statements.
+
 It does not measure whether you are vain, and it is not an indicator of a personality disorder. Someone who enjoys feedback does not yet live in this schema: the question is whether you can bear it when it fails to come. The scale does not separate whether the hunger for recognition is driven by insecurity, by culture or by your profession (actor, salesperson, manager). It also does not measure compulsive social media use, social anxiety or narcissism, although it may be connected to them.
 
 The scale does not separate status-based, appearance-based and performance-based recognition. Two people with the same average may feel the pressure in different areas: for one it is looks that matter, for the other professional esteem. That is why, besides the result, it is worth looking at which items you rated high.
@@ -40,6 +42,8 @@ The pattern is not always conspicuous. Many people live it as quiet, diligent pe
 The questionnaire cannot tell where this pattern comes from in your case. Several of the paths below may be true, but none of them is certain.
 
 [modell] According to the theory, the schema may grow stronger in an environment where love or attention was tied to conditions: the child was praised for performance, good behavior or looks, while love given "just like that" was less available to experience. On another path, the family elevated status, authority and the "what will the neighbors say" viewpoint to a prime value. A third possibility is the peer environment: where acceptance was the measure of things at school or among friends, tuning in to feedback may have grown stronger too. A minority or insecure position, in which the stakes of acceptance are high, may also play a part.
+
+[kutatás] According to the meta-analysis by Pilkington et al. (2021), summarising 33 studies, adult schema scores showed a small-to-large correlation with childhood neglect and abuse, but only one of the studies was longitudinal. This does not tell what happened to you, and it does not apply to this one schema alone; for you the origin may have developed along other paths too.
 
 [kutatás] In research on social anxiety, fear of negative evaluation is a central cognitive element. A 2026 meta-analysis, summarizing 146 independent samples from 143 studies (N = 80,285), found a moderate positive association between fear of negative evaluation and social anxiety (r = 0.53; 95% CI: 0.50–0.55). The relationship was stronger in Western samples (r = 0.59) than in Eastern ones (r = 0.52). Heterogeneity was large (I² = 88.6%).
 
@@ -99,17 +103,17 @@ The maintaining cycle: reassurance gives temporary calm, which confirms that out
 
 **Family.** The opinion of parents or relatives may remain decisive in adulthood, and in your decisions the "what will they say" comes to the foreground.
 
-**Work.** You chase recognition, the title, being singled out; quiet, well-done work satisfies you less. Criticism of a failure hurts disproportionately.
+**Work.** You chase recognition, titles, standing out; quiet, well-done work satisfies you less. Criticism of failure hurts disproportionately.
 
 **Friendship.** You may have many friends, but few to whom you show your real face. In the group you lock yourself into the well-liked role.
 
-**Appearance and body.** Behind clothing, training and cosmetic surgery decisions there may be a need for outside acceptance. This is not a problem in itself, but satisfaction is rarely lasting.
+**Appearance and body.** Behind the way you dress, exercise or shape your appearance there may be a need for outside acceptance, but many other reasons are possible too (health, joy, expression); the questionnaire cannot tell this. If thoughts about body image dominate your days, or a compulsion around eating or exercise appears, it is worth turning to a psychologist or family doctor; you do not need to wait until it is "serious enough".
 
-**Online space.** Social media gives instant, numerical feedback, which makes it especially suited to maintaining approval seeking.
+**Online space.** Social media gives instant, numerical feedback, so it can help sustain approval seeking. If checking online feedback causes anxiety, takes away your sleep or work time, or you cannot stop, it is worth talking to a professional about it.
 
 ## Strengths and blind spots
 
-*Strengths.* Sensitivity to recognition often goes together with social talent: you feel what affects others, you communicate well, you are motivated, reliable. Many leaders and speakers are successful precisely for this reason.
+*Strengths.* [magyarázat] Sensitivity to recognition may go together with a well-tuned social sense: you notice what affects others, and you are motivated. This is not true of everyone affected, and it does not mean the schema is advantageous.
 
 *Blind spots.* The most common is that your achievements do not bring peace, because the next goal always asks for more applause. Another is that you lose contact with your own wishes. The third is that your relationships are held together by the role, not by honest presence, and even the closest people do not know what is going on inside you.
 
@@ -123,7 +127,7 @@ The maintaining cycle: reassurance gives temporary calm, which confirms that out
 
 **Healthy ambition.** Someone who is motivated and enjoys success, but remains themselves even after a failure, does not live in this schema.
 
-**Cultural expectations.** In some communities it is a duty to avoid "losing face." It becomes a schema when the expectation already breeds anxiety and there is no way out.
+**Cultural expectations.** In some communities, the community's judgment and avoiding "shame" and "loss of face" are important values, and this is not a schema but the community's norm. For people living under minority, immigrant or community pressure, the stakes of acceptance can indeed be higher. It becomes a schema when the expectation causes lasting anxiety and does not let go even when the community would otherwise accept you. The questionnaire cannot decide how far your score is an individual pattern and how far a real expectation of your environment; the answer can be found in conversation, possibly with a culturally sensitive professional.
 
 **Social anxiety.** Social anxiety hides a similar fear, but there the symptoms (blushing, trembling, avoidance) are in the center. The two may mix.
 
@@ -141,7 +145,7 @@ It is worth tracking this weighing in a journal too: in what situation it switch
 
 ## Building the inner standard
 
-Unconditional worth cannot be merely learned, but it can be strengthened with experiences. The steps below may help with that.
+[modell] Unconditional worth is hard to learn merely by thinking, but it can grow through experience. The steps below may help with this, but this chapter does not prove their effect.
 
 **Clarifying your own values.** What matters to you if nobody would see it? Write down three values (for example honesty, curiosity, care), and see in which of your decisions they appeared this week.
 
@@ -179,7 +183,7 @@ Social comparison is an important part of approval seeking. It does not need to 
 
 ## When success is not enough either
 
-Many people believe that once they reach a goal (promotion, recognition, popularity), they will calm down. In how the schema works, however, success soothes only briefly, and then the bar slides higher. This is often called the "hedonic treadmill," and in this chapter we use it not as a clinical claim but as an illustration.
+Many people believe that once they reach a goal (promotion, recognition, popularity), they will calm down. [modell] In this schema, success may soothe for a short time, after which the bar can slide higher. This everyday analogy is usually called the "hedonic treadmill"; here it appears only as an illustration, not as a research claim, and no source is cited for it.
 
 **Familiar signs.** The emptiness after success, the quick switch to the next goal, receiving praise by playing it down ("it's nothing"), or experiencing the missing recognition as criticism.
 

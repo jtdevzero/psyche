@@ -24,28 +24,32 @@ Ez az állapot hullámzik: pihenéstől, terheléstől és attól függ, milyen 
 
 A lendület alskála három állítást tartalmaz: hogy munka közben árad belőled az energia, hogy erősnek és életerősnek érzed magad, és hogy reggel kedved van dolgozni menni. Mindhárom tételt 0-tól 6-ig válaszolod meg, a „soha” és a „minden nap” között, az alskála pontja a három válasz átlaga. Fordított tétel nincs.
 
-Ez a kilenc tételes UWES három tételes szelete, amelyet Schaufeli és munkatársai dolgoztak ki. A felületen olvasható magyar mondatok validációjáról nincs ellenőrzött adatom, kezeld őket helyi fordításnak. A sávok sem publikált magyar normák: a teljes skálára használt, nem magyar mintából származó tájékozódó értékeket (2,88 és 4,66) használom hozzávetőleges kapaszkodónak az alskálán is, ami helyi konvenció.
+Ez a kilenc tételes UWES három tételes szelete, amelyet Schaufeli és munkatársai dolgoztak ki. A felületen olvasható magyar mondatok validációja nem ismert, kezeld őket helyi fordításnak. A sávok sem publikált magyar normák: a kilenc tételes teljes skálára közölt, nem magyar mintából származó tájékozódó értékeket (2,88 és 4,66) használja az oldal hozzávetőleges kapaszkodónak az alskálán is, ami helyi konvenció; alskálánkénti normák is létezhetnek, de ezeket itt nem ellenőriztük.
+
+A másik két alskála az Elkötelezettség (dedikáció) és az Elmélyülés; a három együtt adja a teljes bevonódást, ezért a lendületet érdemes velük együtt olvasni (uwes.DE, uwes.AB).
 
 Nem mutatja meg, hogy jól dolgozol-e, hogy mennyire vagy kiégett, és hogy miért ennyi az energiád. Három tételből nem lehet megbízhatóan megkülönböztetni a fizikai fáradtságot a lelkesedéstől vagy az alvásproblémát a munkahelyi gonddal. A válaszod arra a pillanatra szól, amikor kitöltöd.
 
-Módszertani megjegyzés: egy 21 vizsgálatot áttekintő összefoglaló szerint (Kulikowski, 2017) a három összetevő elkülönítését nem minden elemzés támasztja alá, néhányban az egyetlen közös faktor illett jobban. A lendület pontszámot ezért érdemes az egész skála mellett olvasni, nem önálló mércének.
+Módszertani megjegyzés: egy 21 vizsgálatot áttekintő összefoglaló szerint (Kulikowski, 2017) a három összetevő elkülönítését nem minden elemzés támasztja alá, néhányban az egyetlen közös faktor illett jobban. A lendület pontszámot ezért érdemes az egész skála mellett olvasni, nem önálló mércének. Fontos: az alább idézett vizsgálatok többsége a teljes bevonódást mérte, nem csak a három tételes lendületet, ezért a lendületre csak óvatosan vonatkoztathatók.
 
 ## Hogyan működik {d}
 
 A lendület azt jelenti, hogy munka közben van tartalékod: nem kell minden lépést kierőszakolnod, és nehézségnél van mivel nekifeszülnöd.
 
-[kutatás] Sonnentag 2003-as naplós vizsgálatában 147 munkavállaló öt munkanapon át töltött ki rövid kérdőíveket. Azon a napon, amelyet előtte este jobban kipihentek, nagyobb volt a munkahelyi bevonódásuk és a kezdeményezőkészségük. 2012-ben Sonnentag és munkatársai 111 fővel egy hétig követték ezt: a reggeli frissesség előrejelezte a nap közbeni bevonódást, a bevonódás pedig megóvott attól, hogy a nap végére elfogyjon a regenerálódás, de csak ott, ahol kevés volt a helyzeti akadály.
+[modell] A munkahelyi igény–erőforrás (JD-R) modell szerint a munka igényei (határidő, nyomás, érzelmi terhelés) fogyasztják az energiát, az erőforrások (önállóság, visszajelzés, támogatás, személyes tartalékok) pedig táplálják; a bevonódás és az energia akkor a legjobb, ha az erőforrások elegendők az igényekhez. Ez egy modell, amely a kutatásokat rendezi, nem egyéni diagnózis.
 
-[magyarázat] Ez azt valószínűsíti, hogy a lendület napi szinten hullámzik, és részben azon múlik, mit kezdesz a munkaidőn kívüli órákkal. A vizsgálatok kis mintájúak és önbeszámolók, ezért okságot nem bizonyítanak.
+[kutatás] A következő vizsgálatok a teljes munkahelyi bevonódást mérték, nem csak a lendületet. Sonnentag 2003-as naplós vizsgálatában 147 munkavállaló öt munkanapon át töltött ki rövid kérdőíveket. Azon a napon, amelyet előtte este jobban kipihentek, nagyobb volt a munkahelyi bevonódásuk és a kezdeményezőkészségük. 2012-ben Sonnentag és munkatársai 111 fővel egy hétig követték ezt: a reggeli frissesség előrejelezte a nap közbeni bevonódást, a bevonódás pedig megóvott attól, hogy a nap végére elfogyjon a regenerálódás, de csak ott, ahol kevés volt a helyzeti akadály.
 
-[példa] Anna két egymást követő héten ugyanazt a projektet viszi. Az első héten korán fekszik, és este nem néz e-mailt, a másodikon az ügyfél miatt éjfélig ül. A két hét tartalma ugyanaz, mégis az elsőben azt írja a naplójába, hogy „jól haladok”, a másodikban azt, hogy „csak túlélem”.
+[magyarázat] Ez azt valószínűsíti, hogy a bevonódás, és vele valószínűleg a lendület is napi szinten hullámzik, és részben azon múlik, mit kezdesz a munkaidőn kívüli órákkal. A vizsgálatok kis mintájúak és önbeszámolók, ezért okságot nem bizonyítanak.
+
+[példa] Vera két egymást követő héten ugyanazt a projektet viszi. Az első héten korán fekszik, és este nem néz e-mailt, a másodikon az ügyfél miatt éjfélig ül. A két hét tartalma ugyanaz, mégis az elsőben azt írja a naplójába, hogy „jól haladok”, a másodikban azt, hogy „csak túlélem”.
 
 
 ## Honnan alakulhat ki {d}
 
 A pontszámból nem látszik, honnan ered az energiád. Az alábbi útvonalak csak lehetőségek, és együtt is érvényesülhetnek.
 
-[kutatás] Mazzetti és mtsai (2023) metaanalízise szerint a bevonódás összefüggése a személyes erőforrásoknál volt a legerősebb (r = ,48), utána a fejlődési lehetőségeknél (r = ,45), a munkahelyi erőforrásoknál (r = ,37) és a társas támogatásnál (r = ,36). Az elemzés keresztmetszeti és hosszmetszeti vizsgálatokat vett egybe, a kapcsolat nagyságrendjét adja meg, nem az irányát.
+[kutatás] Mazzetti és mtsai (2023) 113 független mintát összegző metaanalízise szerint a bevonódás (a teljes UWES) összefüggése a személyes erőforrásoknál volt a legerősebb (r = ,48), utána a fejlődési lehetőségeknél (r = ,45), a munkahelyi erőforrásoknál (r = ,37) és a társas támogatásnál (r = ,36). Az elemzés keresztmetszeti és hosszmetszeti vizsgálatokat vett egybe, a kapcsolat nagyságrendjét adja meg, nem az irányát.
 
 [modell] Az egyik lehetséges út a megbízható pihenés és az önhatékonyság, amely a tanulás, a mesterség és a sikeres feladatok során épül. A másik a környezet: az átlátható feladat, a visszajelzés és az, hogy számíthatsz a kollégáidra. A harmadik az életszakasz: kisgyerek, betegség vagy költözés mellett mindenki tartaléka másképp alakul.
 
@@ -89,17 +93,19 @@ A lendületet a hosszú határidő, a sürgős átszervezés, a konfliktus vagy 
 
 **Tanulás.** Vizsgaidőszakban a lendület alacsonyabb lehet, ez az időszak természetes velejárója is lehet.
 
-**Egészség.** Az alvás, a mozgás és az evés ritmusa közvetlenül hat arra, mennyi erőd van; tartós fáradtságnál orvosi ok is szóba jöhet.
+**Egészség.** Az alvás, a mozgás és az evés ritmusa közvetlenül hat arra, mennyi erőd van. Ha a fáradtság hetek óta tart, érdemes háziorvosnál kivizsgáltatni például a vérképet, a pajzsmirigy működését és az alvás minőségét; a kérdőívből ezek nem derülnek ki.
 
-**Pénz és mindennapok.** Az anyagi gond és a háztartási terhek ugyanabból a tartalékból vonnak le, amelyet a munka is használ.
+**Pénz és mindennapok.** Az anyagi gond és a háztartási terhek ugyanabból a tartalékból vonnak le.
+
+**Vállalkozás, tanulás és gondozás.** Az alskála a leírása szerint a tanulásra és a vállalkozásra is vonatkozik; aki egyéni vállalkozó, tanul vagy családtagot gondoz, a „munka” helyére a saját fő tevékenységét gondolhatja, hiszen náluk a pihenés és a munka határa gyakran elmosódik.
 
 ## Erősségek és vakfoltok
 
-*Magas lendület erősségei.* Kitartás, kezdeményezőkészség, kíváncsiság, jó stressztűrés, az emberek számára is érezhető energia.
+*Magas lendület erősségei.* Kitartás, kezdeményezőkészség, kíváncsiság, az emberek számára is érezhető energia. [magyarázat] Előfordulhat, hogy ez jó terhelhetőséggel jár együtt, de ezt a skála nem méri.
 
 *Magas lendület vakfoltjai.* A saját határok túllépése, a pihenés elhanyagolása, az, hogy a környezet a te tempódat várja el másoktól is.
 
-*Alacsony lendület erősségei.* Takarékosság az erőforrásokkal, jó érzék arra, hogy mikor kell megállni, és ha tudatosítod, a változás igényének korai jelzése.
+*Alacsony lendület erősségei.* Az alacsony lendület nem erény, és nem szabad szépíteni: kimerültség mögött is állhat. Annyit lehet mondani, hogy ha észreveszed és komolyan veszed, jelezheti, hogy a terhelés vagy a pihenés változtatást kér.
 
 *Alacsony lendület vakfoltjai.* A fáradtság normálisnak vétele, az elszigetelődés, a döntések elhalasztása, a kimerültség valódi okainak elkerülése.
 
@@ -113,27 +119,27 @@ A lendületet a hosszú határidő, a sürgős átszervezés, a konfliktus vagy 
 
 **Vérszegénység, pajzsmirigy, alvásproblémák.** A testi okok is csökkenthetik az energiát; orvosi kivizsgálás ilyenkor jogos.
 
-**Szélsőséges extraverzió vagy hipomán lendület.** A kiemelkedően magas, alvás nélküli energia szintén nem azonos a munkahelyi lendülettel.
+**Szélsőséges extraverzió vagy hipomán lendület.** A kiemelkedően magas, alvás nélküli energia szintén nem azonos a munkahelyi lendülettel. Ha napokig alig alszol, mégis tele vagy energiával, és ez szokatlan, vagy mások aggódnak miatta, beszélj háziorvossal vagy pszichiáterrel.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A lendület alskálán a felület nem ad saját sávot. A következő három tartományt a 0–6 átlaghoz a teljes skála tájékozódó értékeiből kölcsönzöm, nem normákból.
+A lendület alskálán a felület nem ad saját sávot. A következő három tartományt a 0–6 átlaghoz a teljes skála tájékozódó értékeiből (2,88 és 4,66) vettük át, nem alskála-normákból.
 
-**Alacsony (2,9 alatt).** Az energiád a munka közben gyakran fogy, a reggelek nehezek. Ez lehet a pillanatnyi túlterheltség jele is.
+**Alacsony (2,88 vagy alatta).** Az energiád a munka közben gyakran fogy, a reggelek nehezek. Ez lehet a pillanatnyi túlterheltség jele is.
 
-**Közepes (2,9–4,7).** Vannak jó és vannak nehéz napok, a tartalékod többnyire elegendő.
+**Közepes (2,88 fölött, 4,66-ig).** Vannak jó és vannak nehéz napok, a tartalékod többnyire elegendő.
 
-**Magas (4,7 fölött).** A munka többnyire energiával tölt, és általában van kedved nekiállni. Érdemes megfigyelni, hogy ez fenntartható-e.
+**Magas (4,66 fölött).** A munka többnyire energiával tölt, és általában van kedved nekiállni. Érdemes megfigyelni, hogy ez fenntartható-e.
 
 Egyik tartomány sem érdem vagy hiba. Annyit mutat, hogyan érezted magad az utóbbi időszakban.
 
 ## Esetek
 
-Anna, Bence és Ilona a képzelet szülöttei, élő emberhez nem köthetők. Három különböző pályát látsz bennük; a te helyzeted ezektől eltérhet.
+Kata, Bence, Ilona és Dávid a képzelet szülöttei, élő emberhez nem köthetők. Négy különböző pályát látsz bennük; a te helyzeted ezektől eltérhet.
 
-### Anna, 31 éves, ügyfélszolgálati vezető
+### Kata, 31 éves, ügyfélszolgálati vezető
 
-Anna a második hónapja vezeti a csapatot. Reggel már előre tart a hívásoktól, és délutánra úgy érzi, kiürült.
+Kata a második hónapja vezeti a csapatot. Reggel már előre tart a hívásoktól, és délutánra úgy érzi, kiürült.
 
 [példa] Annánál az alacsony lendület mögött a hiányzó regeneráció áll, nem a motiváció.
 
@@ -143,7 +149,7 @@ A társa megkérdezi:
 > „Talán a nyaraláson.”
 > „Mi lenne, ha heti két estét teljesen kikapcsolnál?”
 
-Anna két estét kijelöl. Két hét múlva a reggelek lassan könnyebbek.
+Kata két estét kijelöl. Két hét múlva a reggelek lassan könnyebbek.
 
 Mire figyelj? A javulást nem a munka tartalma, hanem a pihenés rendje hozta.
 
@@ -183,7 +189,20 @@ Mire figyelj? Nem biztos, hogy az életkor fogyasztja az energiát; legalább en
 
 [kérdés] Mi az a munkaelemed, amely energiát ad, és melyik az, amely csak elvesz?
 
-**Mit mutat a három történet együtt?** Anna a pihenés rendjét, Bence a határait, Ilona a feladatok elosztását formálta át. A lendület mindháromszor a környezettel és a ritmussal együtt változott.
+### Dávid, 29 éves, egyéni vállalkozó
+
+Dávid grafikusként dolgozik egyedül. Nincs főnöke, nincs fix munkaideje, és a hét minden napján rendelésekre válaszol. A lendülete hullámzik: egy-egy nagy megrendelés után napokig alig van ereje.
+
+[példa] Dávidnál nincs külső keret, ami megvédené a pihenést, ezért a határt neki kell meghúznia.
+
+> „Ki mondja meg, hogy mikor van vége a munkanapnak?”
+> „Senki. Ezért mindig van még egy levél.”
+
+Dávid fix zárási időt választ, és a rendelések fogadását a hét két napjára tolja.
+
+[kérdés] Ki vagy mi húzza meg nálad a munka végét?
+
+**Mit mutat a négy történet együtt?** Kata a pihenés rendjét, Bence a határait, Ilona a feladatok elosztását, Dávid a saját kereteit formálta át. A lendület mindig a környezettel és a ritmussal együtt változott.
 
 ## Kommunikációs példák
 
@@ -232,14 +251,14 @@ Péntek délután nézd át: melyik nap volt a legjobb, melyik a legrosszabb, é
 
 ## Mikor érdemes segítséget kérni?
 
-Hetek óta tartó, pihenéssel sem múló fáradtságnál, főleg ha lehangoltság, rossz alvás, szívdobogás vagy mellkasi szorítás is van, kérj orvosi vagy pszichológusi véleményt. Ugyanígy, ha a munkád vagy a kapcsolataid látják kárát. A kiindulópont lehet a háziorvosod vagy a munkahelyi orvos. Ha eszedbe jut, hogy bántsd magad, a 116-123-on a Lelki Elsősegély Telefonszolgálat munkatársa meghallgat; ha azonnali veszély van, hívd a 112-t.
+Hetek óta tartó, pihenéssel sem múló fáradtságnál, főleg ha lehangoltság vagy rossz alvás is van, kérj orvosi vagy pszichológusi véleményt. Ha hirtelen vagy erős mellkasi fájdalom, szorítás, légszomj vagy ájulásérzés lép fel, ne várj: hívd a 112-t. Ugyanígy, ha a munkád vagy a kapcsolataid látják kárát. A kiindulópont lehet a háziorvosod vagy a munkahelyi orvos. Ha eszedbe jut, hogy bántsd magad, a 116-123-on a Lelki Elsősegély Telefonszolgálat munkatársa meghallgat; ha azonnali veszély van, hívd a 112-t.
 
 ## Szakirodalom és korlátok {d}
 
 [kutatás] A fejezet fő forrásai: a regeneráció és a bevonódás napi kapcsolatáról Sonnentag (2003, 2012), az erőforrásokról és kimenetekről Mazzetti és mtsai (2023), a munkafüggőségtől való elkülönítésről Shimazu és mtsai (2012), a beavatkozásokról Knight és mtsai (2017), az UWES szerkezetéről Kulikowski (2017).
 
-[kutatás] Knight és munkatársai 20 kontrollált vizsgálatot áttekintve a bevonódást célzó beavatkozásoknál kis, de pozitív átlagos hatást találtak (Hedges g = 0,29), a csoportos beavatkozásoknál nagyobbat; a vizsgálatok között nagy volt az eltérés.
+[kutatás] Knight és munkatársai 20 kontrollált vizsgálatot találtak, és a metaanalízisben szereplő 14 vizsgálatban kis, de pozitív átlagos hatást kaptak a bevonódást célzó beavatkozásoknál (Hedges g = 0,29), a csoportos beavatkozásoknál nagyobbat; a vizsgálatok között nagy volt az eltérés.
 
 [magyarázat] A környezet és a szokások tehát alakíthatók, de egyik beavatkozás sem hoz mindenkinél ugyanolyan változást.
 
-Korlátok: rövid, 3 tételes alskála, helyi fordítás, nem magyar mintából származó határok, a szöveget szakember nem nézte át. A lendület nem diagnózis és nem érték. Ha a kimerültség tartósan fennáll, forduljatok szakemberhez; ha más nincs kéznél, a 116-123 és életveszélynél a 112 elérhető.
+Korlátok: rövid, 3 tételes alskála, helyi fordítás, nem magyar mintából származó határok, a szöveget szakember nem nézte át, és a hivatkozott vizsgálatok többsége a teljes bevonódást mérte. A lendület nem diagnózis és nem érték. Ha a kimerültség tartósan fennáll, fordulj szakemberhez; ha más nincs kéznél, a 116-123 és életveszélynél a 112 elérhető.

@@ -19,6 +19,8 @@ The vigor subscale has three statements: that you burst with energy at work, tha
 
 This is a three-item slice of the nine-item UWES, which was developed by Schaufeli and colleagues. I have no verified data on the validation of the Hungarian sentences shown in the app, so treat them as a local translation. The bands are not published Hungarian norms either: I use the orienting values (2.88 and 4.66) that were drawn from a non-Hungarian sample for the whole scale as approximate reference points on the subscale too, and that is a local convention.
 
+The other two subscales are Dedication and Absorption; together the three make up total engagement, so it is worth reading vigour together with them (uwes.DE, uwes.AB).
+
 It does not show whether you work well, how burnt out you are, or why your energy is what it is. From three items you cannot reliably tell physical tiredness from enthusiasm, or a sleep problem from a problem at work. Your answer refers to the moment when you fill it in.
 
 A methodological note: according to a summary reviewing 21 studies (Kulikowski, 2017), not every analysis supports separating the three components, and in some of them a single common factor fitted better. For this reason it is worth reading the vigor score alongside the whole scale, not as a standalone yardstick.
@@ -26,6 +28,8 @@ A methodological note: according to a summary reviewing 21 studies (Kulikowski, 
 ## How it works {d}
 
 Vigor means that you have reserve while you work: you don't have to force every step, and when something is difficult you have something to push against it with.
+
+[modell] According to the job demands–resources (JD-R) model, the demands of work (deadlines, pressure, emotional load) consume energy, while resources (autonomy, feedback, support, personal reserves) feed it; engagement and energy are best when resources are sufficient for the demands. This is a model that organises research findings, not an individual diagnosis.
 
 [kutatás] In Sonnentag's 2003 diary study, 147 employees filled in short questionnaires over five working days. On days when they had rested better the evening before, their work engagement and initiative were higher. In 2012, Sonnentag and colleagues followed this up with 111 people over a week: morning freshness predicted engagement during the day, and engagement protected against running out of recovery by the end of the day, but only where there were few situational obstacles.
 
@@ -54,11 +58,13 @@ With high vigor, the hidden need is for measure: that you don't have to keep pro
 ## Typical automatic thoughts
 
 **With low vigor:**
+
 - "Everyone copes, only I get tired."
 - "I'll rest it off at the weekend."
 - "I'll push through this week too."
 
 **With high vigor:**
+
 - "It's going well now, I have to make use of it."
 - "If I slow down, I'll lose the momentum."
 - "There will be time to rest later anyway."
@@ -81,17 +87,19 @@ Vigor is most easily shaken by a long deadline, an urgent reorganisation, confli
 
 **Studies.** In an exam period vigor may be lower, and this can also be a natural part of that period.
 
-**Health.** The rhythm of sleep, movement and eating affects directly how much strength you have; with lasting tiredness a medical cause may also come into question.
+**Health.** The rhythm of sleep, exercise and eating directly affects how much strength you have. If tiredness has lasted for weeks, it is worth having a family doctor check, for example, the blood count, thyroid function and sleep quality; the questionnaire cannot reveal these.
 
 **Money and everyday life.** Financial worries and household burdens draw on the same reserve that work uses.
 
+**Business, study and caregiving.** According to its description the subscale also applies to studying and running a business; if you are self-employed, a student or care for a family member, you can think of your own main activity in place of "work", since for you the line between rest and work is often blurred.
+
 ## Strengths and blind spots
 
-*Strengths of high vigor.* Persistence, initiative, curiosity, good stress tolerance, energy that other people can feel too.
+*Strengths of high vigour.* Persistence, initiative, curiosity, an energy that others also feel. [magyarázat] It may go together with good resilience, but the scale does not measure this.
 
 *Blind spots of high vigor.* Overstepping your own limits, neglecting rest, and expecting others to keep your pace as well.
 
-*Strengths of low vigor.* Thrift with resources, a good sense of when to stop, and, if you become aware of it, an early signal of the need for change.
+*Strengths of low vigour.* Low vigour is not a virtue and should not be sugar-coated: exhaustion may also lie behind it. All that can be said is that if you notice it and take it seriously, it may signal that your load or your rest asks for a change.
 
 *Blind spots of low vigor.* Taking tiredness as normal, isolation, postponing decisions, avoiding the real causes of the exhaustion.
 
@@ -174,6 +182,19 @@ After the tasks are redistributed, Ilona feels new energy in the hours she spend
 What to watch for? It is not certain that age is what drains the energy; the ratio of load to support matters at least as much.
 
 [kérdés] Which part of your work gives you energy, and which part only takes it away?
+
+### Dávid, 29, self-employed
+
+Dávid works alone as a graphic designer. He has no boss, no fixed working hours, and answers orders every day of the week. His vigour fluctuates: after a big order he has hardly any strength for days.
+
+[példa] For Dávid there is no external frame that would protect rest, so he has to draw the line himself.
+
+> "Who decides when the working day is over?"
+> "Nobody. That's why there's always one more email."
+
+Dávid chooses a fixed closing time and moves taking orders to two days of the week.
+
+[kérdés] Who or what draws the end of work for you?
 
 **What do the three stories show together?** Anna reshaped the order of her rest, Bence his limits, Ilona the distribution of her tasks. Each time, vigor changed together with the environment and the rhythm.
 

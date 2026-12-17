@@ -22,11 +22,11 @@ updated: 2026-12-15
 
 ## Mit mér a skála, és mit nem {d}
 
-A kérdőív húsz tételből áll, öt fokozatú válasszal: az 1 a „nagyon elégedetlen”, az 5 a „nagyon elégedett”. A tételek tíz-tíz részre oszlanak: az egyik fele a saját, belső élményről szól (például az izgalmam intenzitása, az orgazmusaim minősége, a testem működése, az érzelmi megnyílásom), a másik fele a partnerre és a közös tevékenységre vonatkozik (például a partnerem kezdeményezése, a változatosság, a gyakoriság, az adás és kapás egyensúlya). Ha nincs jelenleg partnered, csak az első tíz tételt tudod kitölteni, és ilyenkor az összpontszám nem számítható, csak a saját élményre vonatkozó alskála. Az alskálákat külön fejezetek tárgyalják, itt az összeg a téma.
+A kérdőív húsz tételből áll, öt fokozatú válasszal: az 1 a „nagyon elégedetlen”, az 5 a „nagyon elégedett”. A tételek tíz-tíz részre oszlanak. Az első tíz a saját élményre irányul: ilyen az izgalom intenzitása, az orgazmusok minősége és gyakorisága, az elengedés, a koncentráció, a testem működése, az érzelmi megnyílásom és a hangulatom utána; két tétel (a partnerre való reagálásom és a partnernek nyújtott öröm) viszont a partnerhez is kötődik, ezért partner nélkül az aktuális vagy a legutóbbi partnerre gondolva válaszolhatod meg őket. A második tíz a partnerre és a közös tevékenységre vonatkozik: a partner orgazmusainak minősége, elengedése, kreativitása, elérhetősége és kezdeményezése, a saját aktivitásaim változatossága és gyakorisága, az adás és kapás egyensúlya, a partner érzelmi megnyílása, a partner orgazmus-képessége. Az appban az összeg csak akkor számolódik, ha mind a húsz tételre válaszoltál; ha csak az első tíz megvan, csak a saját élményre vonatkozó alskálát kapod. Az alskálákat külön fejezetek tárgyalják, itt az összeg a téma.
 
-Štulhofer és munkatársai hét független mintán, kétezernél több (18–55 éves) horvát és amerikai résztvevővel dolgozták ki. Öt elméleti területből indultak (érzések, figyelem, csere, érzelmi közelség, aktivitás), az elemzés végül két tényezőt mutatott: egy énközpontú és egy partner- és aktivitásközpontú részt. A megbízhatóság minden mintában kielégítő volt, az egy hónapos stabilitás elfogadható. A szerzők szerint nemtől, irányultságtól és kapcsolati helyzettől függetlenül hasznos lehet. Mark és munkatársai 425 fős összehasonlításában a rövid változat (NSSS-S) kétdimenziós mérőként kapta a legerősebb támogatást.
+Štulhofer és munkatársai hét független mintán, kétezernél több (18–55 éves) horvát és amerikai résztvevővel dolgozták ki. Öt elméleti területből indultak (érzések, figyelem, csere, érzelmi közelség, aktivitás), az elemzés végül két tényezőt mutatott: egy énközpontú és egy partner- és aktivitásközpontú részt. A megbízhatóság minden mintában kielégítő volt, az egy hónapos stabilitás elfogadható. A szerzők szerint nemtől, irányultságtól és kapcsolati helyzettől függetlenül hasznos lehet. Mark és munkatársai 425 fős (211 férfi, 214 nő) összehasonlításában három kérdőív és egy egytételes mérés közül a rövid változat (NSSS-S) kapta a legerősebb támogatást kétdimenziós mérőként, de csak ebben a mintában.
 
-Vágyat és testi működést nem mér, ezekre más kérdőívek valók (IIEF, PEDT). Azt sem árulja el, mi okozza az elégedettséget vagy az elégedetlenséget. Az összeg a saját értékelésed, nem számlálás. Magyar szövegünk helyi fordítás, validációja ismeretlen; a hivatalos változattal való egyezést nem állítjuk.
+Vágyat és testi működést nem mér. Az appban erre a férfiaknak szóló IIEF és PEDT való; nőkre és nem bináris emberekre itt nincs külön működési kérdőív, ezért ha a testi működés aggaszt, orvos vagy szexuálterapeuta tud segíteni. Azt sem árulja el, mi okozza az elégedettséget vagy az elégedetlenséget. Az összeg a saját értékelésed, nem számlálás. A magyar szöveg helyi fordítás, validációja ismeretlen; a hivatalos változattal való egyezés nem állítható.
 
 ## Hogyan működik {d}
 
@@ -34,7 +34,7 @@ Vágyat és testi működést nem mér, ezekre más kérdőívek valók (IIEF, P
 
 Egy tipikus lánc ilyen. A mindennapi fáradtság és a rutin miatt ritkább az együttlét. A ritkább együttlét miatt nehezebb az önfeledtség. Ha az önfeledtség hiányzik, a másik tevékenysége is kevésbé tűnik jónak, és a beszélgetés a témáról elmarad. Az elmaradt beszélgetés pedig megerősíti a „már nem olyan, mint régen” érzést.
 
-[kutatás] Beaulieu és munkatársai 145 hosszú távú pár három időpontban, 13 hónapon át gyűjtött adatai szerint a közelséget kifejező viselkedések és a szexuális, valamint a kapcsolati elégedettség kétirányú kapcsolatban álltak: a nagyobb közelség később nagyobb elégedettséggel járt együtt, és a nagyobb elégedettség későbbi közelséggel is. Vasconcelos és munkatársai 63 vizsgálatot áttekintő szisztematikus összefoglalója szerint a szexuális egészség mutatói következetesen együtt jártak az alacsonyabb depresszióval és szorongással, valamint a nagyobb életminőséggel és életelégedettséggel.
+[kutatás] Beaulieu és munkatársai 145 hosszú távú pár (vegyes nemű és vegyes nemi összetételű párok) három időpontban, 13 hónapon át gyűjtött adatai szerint a közelséget kifejező viselkedések és a szexuális, valamint a kapcsolati elégedettség kétirányú kapcsolatban álltak: a nagyobb közelség később nagyobb elégedettséggel járt együtt, és a nagyobb elégedettség későbbi közelséggel is. Vasconcelos és munkatársai 63 vizsgálatot áttekintő szisztematikus összefoglalója szerint a szexuális egészség mutatói következetesen együtt jártak az alacsonyabb depresszióval és szorongással, valamint a nagyobb életminőséggel és életelégedettséggel.
 
 [magyarázat] Ezek az eredmények összefüggést mutatnak, nem bizonyítják, hogy az egyik okozza a másikat, és párokon, nem egyedül élőkön készültek. Az elégedettség tehát a kapcsolat és a jóllét része, de nem az egyetlen mérce, és nem is kötelező cél.
 
@@ -42,7 +42,7 @@ Egy tipikus lánc ilyen. A mindennapi fáradtság és a rutin miatt ritkább az 
 
 Hogy mi húzódik az elégedettséged mögött, azt egy kérdőív nem fedi fel, és több magyarázat is egyszerre állhat.
 
-[modell] Az első a kapcsolati közeg: mennyire kimondható, mit szeretnél és mit nem, mennyire van biztonság a közelségben, hogyan kezelitek a konfliktusokat. A második a testi tényező: egészség, hormonok, gyógyszerek, fájdalom, alvás, kor. A harmadik a lelki állapot: stressz, lehangoltság, szorongás, testkép, a múltban tanult hiedelmek a szexről és a szégyenről. A negyedik az életszakasz: kisgyermekes évek, betegség, költözés, munkahelyi terhelés, gyász. Az ötödik a megfelelés és a hiedelmek: az, hogy mit tartasz „normálisnak”, honnan vetted, és mennyire egyezik a saját igényeddel.
+[modell] Az első a kapcsolati közeg: mennyire kimondható, mit szeretnél és mit nem, mennyire van biztonság a közelségben, hogyan kezelitek a konfliktusokat. A második a testi tényező: egészség, hormonok, gyógyszerek, fájdalom, alvás, kor. A harmadik a lelki állapot: stressz, lehangoltság, szorongás, testkép, a múltban tanult hiedelmek a szexről és a szégyenről. A negyedik az életszakasz: kisgyermekes évek, betegség, költözés, munkahelyi terhelés, gyász. Testi oldalon a hormonális változások (például a menopauza vagy a pajzsmirigy működésének változása), a fájdalom és egyes gyógyszerek is befolyásolhatják a vágyat és az élményt; ezt érdemes orvossal átbeszélni, gyógyszert pedig ne hagyj el magadtól, egy esetleges mellékhatásról kérdezd az orvosodat. Ez nemtől és kapcsolati formától független. Az ötödik a megfelelés és a hiedelmek: az, hogy mit tartasz „normálisnak”, honnan vetted, és mennyire egyezik a saját igényeddel.
 
 [magyarázat] Ezek közül kérdőívből egyet sem lehet rád olvasni. A magas szám nem jelenti, hogy nincs mit tenned, az alacsony pedig nem hiba benned vagy a kapcsolatban. A te történeted ennél színesebb.
 
@@ -52,7 +52,7 @@ A háttérben többnyire a biztonság, az elfogadás, a kapcsolódás és az ör
 
 Az egyik belső szólam azt mondja: „szeretném, ha ez jó lenne mindkettőnknek”. A másik: „félek, hogy ha kérek valamit, azzal csalódást okozok”. Aki az utóbbit követi, az hamar a másik kedvében jár, és saját örömét elhalasztja.
 
-Egy másik konfliktus a közelség és az önállóság között van: közelebb szeretnél kerülni, de félsz, hogy elveszíted a mozgásteredet, vagy fordítva. Ez az, ami mögött gyakran a kötődési minta áll.
+Egy másik konfliktus a közelség és az önállóság között van: közelebb szeretnél kerülni, de félsz, hogy elveszíted a mozgásteredet, vagy fordítva. [modell] Ebben a feszültségben a kötődési mintád is szerepet játszhat (lásd az ECR-fejezeteket), de ez nem biztos.
 
 ## Tipikus automatikus gondolatok
 
@@ -86,11 +86,11 @@ A fenntartó körök a hallgatás, a találgatás és a másik viselkedésének 
 
 **Párkapcsolat.** Itt a legtöbb a tét. A két alskála közti eltérés (saját élmény és partneri oldal) sokszor egy ki nem mondott témára mutat.
 
-**Egyedül élőként.** Ha nincs jelenleg partnered, a saját élményed felől is lehet gondolkodni: mit tartasz fontosnak, mire vágysz, mi hiányzik. Friss szakítás után a partneri oldal átmenetileg mást mutat, ez nem tartós érték.
+**Egyedül élőként.** Ha nincs jelenleg partnered, a saját élményed felől is lehet gondolkodni: mit tartasz fontosnak, mire vágysz, mi hiányzik. Ilyenkor a kérdőív csak a saját oldalt számolja ki. Ha egy korábbi kapcsolatra gondolva a partneri tételeket is megválaszolod, az érték a múlt egy pillanatfelvétele, nem tartós jellemző.
 
 **Egészség.** A testi egészség, a fájdalom, a gyógyszerek és a hormonális változások hatnak az élményre. Ha új keletű a változás, orvossal érdemes átbeszélni.
 
-**Munka és család.** A kimerültség és az idő hiánya talán a leggyakoribb, kevésbé látványos tényező.
+**Munka és család.** A kimerültség és az idő hiánya gyakran szerepet játszik, bár a kérdőívből nem derül ki, nálad mennyire.
 
 ## Erősségek és vakfoltok
 
@@ -106,27 +106,27 @@ A fenntartó körök a hallgatás, a találgatás és a másik viselkedésének 
 
 **Kapcsolati elégedettség.** Összefügg a szexuálissal, de külön fogalom: egy kapcsolat lehet meleg kevés szex mellett, és fordítva.
 
-**Testtudatosság és jelenlét.** A MAIA-2 és a SAQ a testi érzékelést és a szexuális tudatosságot kérdezi. Az NSSS ezek eredményét.
+**Testtudatosság és jelenlét.** A MAIA-2 és a SAQ a testi érzékelést és a szexuális tudatosságot kérdezi. Az NSSS ezek eredményét, vagyis az elégedettséget értékeli.
 
 **Lehangoltság.** Ha a szexuális élet iránti érdeklődés elvesztésével tartós levertség, kimerültség jár együtt, az külön odafigyelést érdemel.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A 35, 50, 65 és 80 csak az oldal beosztása, nem szakmai küszöb. Magyar mintán nem tesztelték, és az elégedettségnek nincs elvárt szintje.
+A 35, 50, 65 és 80 csak az oldal beosztása, a 20–100 válaszskála tartományait írja le, nem szakmai küszöb és nem populációs átlag. Magyar mintán nem tesztelték, és az elégedettségnek nincs elvárt szintje.
 
 **Nagyon elégedetlen (35 alatt).** A tételek többségét alacsonyra értékeled. Ennek sokféle oka lehet, és nem jelent hibát sem benned, sem a kapcsolatban. Ha tartósan terhel, érdemes beszélni a partnereddel, vagy szexuálterapeutával, pszichológussal.
 
 **Elégedetlen (35–49).** Egyes területekkel elégedetlen vagy. Nézd meg, melyik alskála a gyengébb, és melyik tétel viszi lefelé.
 
-**Közepes (50–64).** Vegyes kép: vannak területek, amelyekkel elégedett vagy, és vannak, amelyekkel nem. Ez a leggyakoribb tartomány, és gyakran jó kiindulópont a beszélgetéshez.
+**Közepes (50–64).** Vegyes kép: vannak területek, amelyekkel elégedett vagy, és vannak, amelyekkel nem. Magyar normaadat nincs, ezért nem állítható, hogy ez a leggyakoribb tartomány; beszélgetéshez viszont gyakran jó kiindulópont.
 
-**Elégedett (65–79) és nagyon elégedett (80 fölött).** A többséggel elégedett vagy. Ez nem jelenti, hogy nincs min változtatni, és az sem baj, ha valamire még vágysz.
+**Elégedett (65–79) és nagyon elégedett (80-tól).** A többséggel elégedett vagy. Ez nem jelenti, hogy nincs min változtatni, és az sem baj, ha valamire még vágysz.
 
 Az összpontszám egy szám, a két alskála különbsége ennél többet mond: ha a saját élmény vagy a partneri oldal jóval alacsonyabb, ott érdemes keresni.
 
 ## Esetek
 
-Réka, Gábor és Ilona költött személyek, mindegyikük másféle helyzetben van.
+Réka, Gábor, Ilona és Lilla költött személyek, mindegyikük másféle helyzetben van.
 
 ### Réka, 31 éves, fogorvos
 
@@ -182,7 +182,20 @@ Mi látszik ebből? Az elégedettség nem csak a partnerről szól, hanem arról
 
 [kérdés] Milyen három dolgot írnál le, ami számodra fontos a közelségben?
 
-**Összegzés.** Réka a jelenlétről, Gábor a közelségről, Ilona a saját vágyairól mert beszélni. Mindhárman kimondtak valamit, ami addig nem hangzott el.
+### Lilla, 38 éves, szerkesztő
+
+Lilla és a párja két városban él, hétvégenként találkoznak. Lilla vágya a találkozások előtt erős, a párjáé inkább hétköznap este. A pontszáma közepes, a partneri oldal alacsonyabb a sajátnál. „Nem tudom, ki a »normális« kettőnk közül” – mondja.
+
+[példa] Lilláéknál nem hiba van, hanem eltérő ritmus és a távolság adta ritkább együttlét. Nincs „helyes” vágyszint, és nem kell mindenképpen ugyanarra jutniuk.
+
+> „Mikor érzed magad a legközelebb hozzám?”
+> „Amikor nem sietünk. Hétvégén, de néha egy hosszú esti telefonnál is.”
+
+A beszélgetésből nem lett szabály, csak annyi, hogy hétköznap este is van helye a közelségnek, nyomás nélkül.
+
+[kérdés] Hogyan beszéltek arról, ha más ütemben vágytok egymás közelségére?
+
+**Összegzés.** Réka a jelenlétről, Gábor a közelségről, Ilona a saját vágyairól, Lilla az eltérő ritmusról mert beszélni. Mindannyian kimondtak valamit, ami addig nem hangzott el.
 
 ## Kommunikációs példák
 
@@ -231,10 +244,10 @@ Nézd át a húsz tételt, és válaszd ki azt az egyet, amelyen a legtöbbet v�
 
 ## Mikor érdemes segítséget kérni?
 
-Keress orvost, szexuálterapeutát vagy pszichológust, ha az elégedetlenség hónapok óta fennáll, ha az együttlét fájdalmat vagy félelmet vált ki, ha új testi elváltozást veszel észre, vagy ha a kapcsolatban kényszer, nyomásgyakorlás vagy fenyegetés jelenik meg. Bántalmazásnál vagy önbántó gondolatnál még aznap beszélj valakivel: a Lelki Elsősegély Telefonszolgálat száma 116-123, közvetlen veszélyben a 112-t hívd.
+Keress orvost, szexuálterapeutát vagy pszichológust, ha az elégedetlenség hónapok óta fennáll, ha az együttlét fájdalmat vagy félelmet vált ki, ha új testi elváltozást veszel észre, vagy ha a kapcsolatban kényszer, nyomásgyakorlás vagy fenyegetés jelenik meg. Ha a szexualitás körül valaki olyat tett veled, amit nem akartál (kényszer, erőszak), vagy egy korábbi ilyen emlék elönt, akkor nem te vagy a hibás, és nem kötelező végigmenned ezen a kérdőíven vagy a gyakorlatokon; kihagyhatod őket. Fordulj olyan szakemberhez, aki trauma-érzékenyen dolgozik, vagy beszélj egy bizalmas emberrel. Bántalmazásnál vagy önbántó gondolatnál még aznap beszélj valakivel: a Lelki Elsősegély Telefonszolgálat száma 116-123, közvetlen veszélyben a 112-t hívd. Az áldozatsegítő szolgálatok elérhetőségét hivatalos forrásból ellenőrizd.
 
 ## Szakirodalom és korlátok {d}
 
 [kutatás] Források: az eszköz fejlesztése (Štulhofer 2010), a rövid változat összehasonlítása (Mark 2014), az elégedettség és a közelség kapcsolata párokban (Beaulieu 2023), a szexuális egészség és a jóllét összefüggése (Vasconcelos 2024), a WHO szexuális egészség fogalma. Mind csoportszintű.
 
-Az idézett vizsgálatok többnyire egyetemistákat, párokat és önkénteseket vontak be (horvát és amerikai mintákon), rövid időtávon, ezért egyéni okokra nem lehet belőlük következtetni. A húszállításos magyar szöveg saját fordítás, a validálásáról nem tudok, a sávokat mi osztottuk be, szakmai lektor nem olvasta át.
+Az idézett vizsgálatok többnyire egyetemistákat, párokat és önkénteseket vontak be (horvát és amerikai mintákon), rövid időtávon, ezért egyéni okokra nem lehet belőlük következtetni. A húsz tételes magyar szöveg helyi fordítás, validálása nem ismert, a sávok helyi beosztások, szakmai lektor nem olvasta át.

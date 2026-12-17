@@ -13,7 +13,7 @@ title: Selbststärkung
 
 ## Was die Skala misst und was nicht {d}
 
-Die Dimension baut sich aus vier Porträts auf. Die zwei Aussagen zur Leistung: Es ist wichtig, seine Fähigkeiten zu zeigen und von den Menschen bewundert zu werden, sowie sehr erfolgreich zu sein und für seine Ergebnisse anerkannt zu werden. Die zwei Aussagen zur Macht: Es ist wichtig, reich zu sein, viel Geld und teure Dinge zu haben, sowie dass andere einen respektieren und tun, was man sagt. Die Oberfläche zieht vom Mittelwert deiner vier Antworten den über alle deine 21 Antworten berechneten Mittelwert ab.
+Die Dimension besteht aus vier Porträts. Die zwei Leistungs-Items: Es ist wichtig, die eigenen Fähigkeiten zu zeigen und bewundert zu werden, sowie sehr erfolgreich zu sein und für die eigenen Leistungen Anerkennung zu bekommen. Die zwei Macht-Items: Es ist wichtig, reich zu sein, viel Geld und teure Dinge zu haben, sowie respektiert zu werden und dass Menschen tun, was man sagt. Die Oberfläche zieht den Durchschnitt über alle 21 deiner Antworten (die Antworten reichen von 1 bis 6) vom Durchschnitt deiner vier Antworten ab. Das nennt man Zentrierung: Das Ergebnis zeigt, ob diese vier Werte bei dir über oder unter den anderen stehen, nicht, wie hoch du insgesamt antwortest. Ein Zahlenbeispiel: Liegt der Durchschnitt der vier Items bei 4,2 und der deiner 21 Antworten bei 3,6, ist das Ergebnis +0,6. Das ist keine „hohe Wichtigkeit“, sondern bedeutet, dass diese Werte in deiner Rangfolge über den anderen stehen; dieselben 4,2 wären bei jemandem mit einem Durchschnitt von 4,5 −0,3.
 
 Die Übersetzung ist lokale Arbeit und folgt dem Kurzfragebogen des European Social Survey; eine ungarische Validierung habe ich nicht gefunden, Vergleichsdaten gibt es ebenfalls nicht. Das erste Aussagenpaar handelt von beruflicher Anerkennung, das zweite von Vermögen und Autorität, und beides geht nicht zwangsläufig zusammen. Wer in seiner Arbeit Anerkennung sucht, sich aber nicht für Geld interessiert, kann in der Zahl mittelmäßig erscheinen.
 
@@ -21,11 +21,13 @@ Es zeigt sich nicht, wie viel du arbeitest, wie sehr du konkurrierst oder wie du
 
 ## Wie es funktioniert {d}
 
-[modell] Auf dem Wertekreis steht die Selbststärkung der Selbsttranszendenz gegenüber, zwischen Offenheit und Bewahrung. Wer Erfolg und Einfluss viel Gewicht gibt, hat meist weniger Aufmerksamkeit für das Wohlergehen anderer übrig, doch das ist kein ausschließender Gegensatz: Viele Menschen empfinden beides als wichtig.
+[modell] Im Wertekreis steht Selbststärkung der Selbsttranszendenz gegenüber. Nach dem Modell können die Motivationen der beiden Seiten kollidieren: Was deinem eigenen Erfolg dient, läuft manchmal dem Wohl anderer zuwider. Das ist jedoch kein ausschließender Gegensatz: Viele Menschen halten beides für wichtig, und der zentrierte Wert zeigt nur, was in deiner Rangfolge weiter vorn steht, nicht, wie viel Aufmerksamkeit dir für den anderen bleibt.
 
 [kutatás] Nach dem zusammengefassten Bild von 34 Untersuchungen zu den Zügen der Dunklen Triade gingen diese Züge am konsequentesten mit selbststärkenden Werten einher, im Gegensatz zur Selbsttranszendenz (Petrov et al. 2026). Der Zusammenhang betrifft extreme Züge; daraus folgt nicht, dass Selbststärkung ein schlechter Wert ist.
 
 [kutatás] Nach vier Experimenten verschoben Konsumreize (zum Beispiel der Anblick begehrter Gegenstände) das Denken in kurzer Zeit hin zu selbststärkenden Werten und verstärkten Konkurrenz und Eigennutz in einer Situation des Wassersparens (Bauer et al. 2012). Ein Wert hängt also auch von der Umgebung ab, nicht nur von der Person.
+
+[kutatás] Laut der Metaanalyse von Boer und Fischer (2013) mit 91 Stichproben aus 31 Ländern unterscheidet sich der Zusammenhang zwischen Werten und sozialen Einstellungen je nach Kultur: Individualismus bedeutete eine stärkere Verbindung zwischen Selbsttranszendenz- (im Gegensatz zu Selbststärkungs-) Werten und Einstellungen. Das zeigt auch, dass die Bedeutung eines Werts nicht in jedem Umfeld eins zu eins dieselbe ist.
 
 [magyarázat] Wenn du bei den Leistungsaussagen einen hohen und bei der Macht einen niedrigen Wert angibst, ist das kein Widerspruch: Vielleicht suchst du Wertschätzung, aber nicht Verfügungsgewalt.
 
@@ -49,7 +51,7 @@ Die typische Gestalt des inneren Konflikts: „Ich will mehr erreichen" und „i
 
 Die Stimme ist meist zielgerichtet und abwägend: „Ich muss das schaffen", „man muss sehen, wozu ich fähig bin", „das ist meine Verantwortung". Im Körper können eine straffere Haltung, ein schnelleres Tempo und ein festerer Kiefer da sein.
 
-Bleibt der Erfolg aus, wird die Stimme scharf: „Wozu dann", „alle anderen sind weiter". Der Körper kann Druck im Bauch oder in der Brust melden.
+Bleibt der Erfolg aus, wird die Stimme scharf: „wozu dann“, „alle anderen sind weiter“. Manchmal kann ein Druck im Bauch oder in der Brust dazukommen, aber das ist nicht allgemein. Ist dieser Druck stark, anhaltend oder schmerzhaft, oder kommen Brustenge und Atemnot dazu, ist das eine medizinische Frage; bei plötzlichen, schweren Beschwerden ruf die 112 an.
 
 ## Typische automatische Gedanken
 
@@ -68,7 +70,7 @@ Darin steckt Wahrheit; die Verzerrung beginnt dort, wo dein Wert ganz an deine E
 
 Eine Form des aufrechterhaltenden Kreislaufs: Erfolg gibt kurze Beruhigung, dann steigt der Maßstab, sodass die Zufriedenheit ausbleibt. Eine andere: Weil Wertschätzung fehlt, leistest du noch mehr, erschöpfst dich dadurch, und deine Beziehungen rücken in den Hintergrund.
 
-[kutatás] Im ersten Experiment führte schon das bloße Betrachten begehrter Gegenstände zu negativeren Gefühlen und geringerer sozialer Einbindung. Die Untersuchung handelt vom Auslösen einer materialistischen Einstellung, nicht vom Wert im Allgemeinen.
+Zum aufrechterhaltenden Kreislauf gehört, dass schon der bloße Anblick begehrter Gegenstände genügen kann, um die Stimmung zu verschlechtern und das soziale Engagement zu verringern, wie das erste Experiment von Bauer et al. (2012) zeigte. Dabei geht es um das Auslösen einer materialistischen Haltung, nicht um den Wert im Allgemeinen.
 
 ## Lebensbereiche
 
@@ -86,11 +88,13 @@ Eine Form des aufrechterhaltenden Kreislaufs: Erfolg gibt kurze Beruhigung, dann
 
 *Blinde Flecken.* Konkurrenz kann erschöpfend sein, Fehler können unerträglich erscheinen, und die Bedürfnisse anderer können in den Hintergrund rücken.
 
-[kutatás] In europäischen Daten hing Wohlwollen positiv und Universalismus negativ mit der Lebenszufriedenheit zusammen (Nezlek 2023): Auch innerhalb der selbsttranszendenten Seite ist das Bild nicht einheitlich, deshalb ist auch bei der Beurteilung der Gegenseite Vorsicht nötig.
+[kutatás] In europäischen Daten (neun ESS-Wellen) hing Wohlwollen positiv und Universalismus negativ mit der Lebenszufriedenheit zusammen (Nezlek 2023). Das zeigt, dass auch die Selbsttranszendenz-Seite nicht einheitlich ist und man die Selbststärkung nicht von vornherein als die schlechtere Seite ansehen sollte.
 
 ## Abgrenzung
 
 **Leistung und Macht.** Leistung sucht die Anerkennung von Tüchtigkeit, Macht sucht Rang und Ressourcen; die Dimension fasst beides zusammen.
+
+**Selbsttranszendenz.** Zusammen mit dem Kapitel pvq.ho_ST gelesen zeigt sich, ob die beiden Seiten bei dir einander gegenüberstehen oder beide wichtig sind: Sind beide hoch, ist das kein Fehler, sondern zeigt, dass du mehrere Gesichtspunkte für wichtig hältst und sie bei Entscheidungen gegeneinander abwägen musst.
 
 **Selbstbestimmung.** Ihr Mittelpunkt ist die eigene Entscheidungsfreiheit, in unserer Dimension dagegen der Wert, der in den Augen anderer gesehen wird.
 
@@ -168,6 +172,19 @@ Was lohnt sich zu beobachten? Erfolg kann sich in weitergegebenes Wissen verwand
 
 [kérdés] Was möchtest du, dass von dem bleibt, was du aufgebaut hast?
 
+### Zoltán, 36 Jahre, Forscher
+
+Zoltán arbeitet gern gut, und es ist ihm wichtig, dass seine Aufsätze anerkannt werden, doch Führungsrollen, Rang und Geld lassen ihn kalt. Seine Leistungs-Items sind hoch, die Macht-Items niedrig, ihr Durchschnitt wirkt aber mittel.
+
+[példa] Bei Zoltán verdeckt die mittlere Zahl, dass die beiden Werte in verschiedene Richtungen ziehen. Leistung bedeutet für ihn fachliche Anerkennung; Macht interessiert ihn nicht.
+
+> „Es ist ungerecht, dass die Leitung es nicht anerkennt.“
+> „Anerkennung ist dir wichtig, die Position weniger. Das ist ein eigenes Bedürfnis.“
+
+Zoltán bittet seinen Betreuer, seine Arbeit konkret zu bewerten, will aber nichts in Bezug auf den Rang.
+
+[kérdés] Welches Item zieht bei dir den Durchschnitt nach oben, und welches nach unten?
+
 **Gemeinsamer Faden.** Lilla hat ihren Maßstab gesetzt, Márton hat sein Bedürfnis ausgesprochen, Judit hat ihrem Ergebnis eine neue Form gegeben. Keiner von ihnen hat den Wert verworfen.
 
 ## Kommunikationsbeispiele
@@ -222,4 +239,4 @@ Der Wunsch nach Anerkennung und Erfolg ist an sich kein Problem. Such eine Fachp
 
 [kutatás] Darauf baut das Kapitel auf: Schwartz et al. 2012; Bauer et al. 2012; Petrov et al. 2026; Bojanowska und Urbańska 2021; Nezlek 2023; Boer und Fischer 2013.
 
-Als Schlussfolgerung: Das ist der Mittelwert von vier ins Ungarische übertragenen Aussagen, eine validierte ungarische Fassung habe ich nicht gefunden, und eine Fachperson hat den Text nicht durchgelesen. Es misst Wichtigkeit, keinen Charakterzug, und sagt nicht im Voraus, was du tun wirst.
+Der Wert ist der Durchschnitt von vier ins Ungarische übertragenen Aussagen, eine validierte ungarische Version ist nicht bekannt, und kein Fachmensch hat den Text durchgesehen. Der PVQ-21 baut auf dem Zehn-Werte-Grundmodell des Europäischen Sozialsurveys auf, während Schwartz et al. (2012) die verfeinerte Theorie mit neunzehn Werten beschreiben; beides ist nicht identisch, daher ist die zitierte Arbeit nicht genau eine Validierung dieses Fragebogens. Er misst Wichtigkeit, keine Charaktereigenschaft, und sagt nicht voraus, was du tun wirst.
