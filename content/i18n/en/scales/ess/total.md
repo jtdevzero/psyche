@@ -27,6 +27,14 @@ What is measured is the general tendency to fall asleep, not tiredness, sleep de
 
 The two can add up: too little sleep together with disturbed breathing, or a stressful period with days propped up by coffee. This is why a high score alone does not tell you the cause.
 
+~~~ábra venn
+cím: Two routes to daytime sleepiness
+leírás: An illustrative model, not measured data. The two routes can add up, so a high score alone does not show the cause.
+halmaz: Too little sleep | you regularly sleep less than you need
+halmaz: Poor-quality night-time sleep | fragmented sleep, interrupted breathing
+metszet: Together | too little sleep with disturbed breathing
+~~~
+
 [kutatás] The link between apnoea and sleepiness is suggested by the fact that, in patients with apnoea, the ESS score correlated with night-time measures (Johns, 1991).
 
 ## Where it can come from {d}

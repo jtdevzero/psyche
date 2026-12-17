@@ -132,6 +132,14 @@ Ha egy feladat vitát vagy erős feszültséget szülne, tedd félre, és kérd 
 
 *Cél:* a kapcsolat két oldalának külön látása. *Időigény:* tizenöt perc. Jegyezz le három jó és három nehéz dolgot, és nézd meg, melyik lista hosszabb.
 
+~~~ábra template
+cím: Három jó, három nehéz
+leírás: A „Három jó, három nehéz” gyakorlat kitölthető változata. A jegyzet csak ezen az eszközön marad.
+mező: Három jó dolog | Három jó dolog a kapcsolatodban.
+mező: Három nehéz dolog | Három nehéz dolog a kapcsolatodban. Ne írj nevet, elég a szerep.
+mező: Melyik lista hosszabb | Csak nézd meg, nem kell értékelned.
+~~~
+
 ### 2. Heti beszélgetés
 
 *Cél:* a kapcsolat ápolása a teendőkön túl. *Időigény:* harminc perc hetente. Beszéljétek meg, mi esett jól, és mi hiányzott a héten.

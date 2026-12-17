@@ -183,6 +183,14 @@ Beszéljétek meg nyugodt időben, milyen szót vagy gesztust használtok, és m
 
 *Vigyázz:* ne küldd el azonnal, ha még forrsz; előbb olvasd át.
 
+~~~ábra template
+cím: Vita utáni három mondat
+leírás: A „Vita utáni három mondat” gyakorlat kitölthető változata. A jegyzet csak ezen az eszközön marad.
+mező: Az én részem | Mi volt az én részem a vitában? Ne írj nevet, elég a szerep.
+mező: Amit érzek | Egy-két mondat az érzésedről.
+mező: Amit kérek legközelebb | Konkrét kérés. Ha még forrsz, ne küldd el azonnal.
+~~~
+
 ### 3. Elfogadás gyakorlása
 
 *Cél:* a másik gesztusának befogadása. *Idő:* két hét.

@@ -23,6 +23,16 @@ What Noticing measures is the frequency of sensing, as you see yourself. It does
 
 Noticing is the first step of bodily signals becoming conscious. Information arrives from the body continuously: muscle tension, heartbeat, stomach, sense of warmth, breathing pattern. Only a fragment of this comes to the foreground, the rest remains background noise.
 
+~~~ábra body
+cím: Bodily signals you can notice
+leírás: Schematic figure, not anatomical and not diagnostic. It shows a few everyday signals named in the chapter; for you they may show up elsewhere too.
+zóna: fej | Head | a heavy head, for example when thirsty
+zóna: nyak | Neck | tension in the neck and jaw
+zóna: váll | Shoulder | tension in the shoulder
+zóna: mellkas | Chest | heartbeat, breathing pattern
+zóna: has | Abdomen | a rumbling stomach, hunger
+~~~
+
 [modell] Mehling and colleagues describe bodily awareness as a multidimensional concept in which noticing is the most basic layer (Mehling et al., 2009). The other layers (interpreting the sensation, reacting to it, directing attention) build on this: if something does not reach awareness, there is nothing to evaluate or regulate.
 
 [kutatás] According to the consensus overview by Khalsa and colleagues, disturbances of interoception may play a role in a number of mental states, but the different levels (neural signal, perception, belief, report) need to be examined separately (Khalsa et al., 2018).

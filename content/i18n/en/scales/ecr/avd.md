@@ -125,6 +125,14 @@ Strength and blind spot grow from the same root: independence is valuable, but i
 
 **Attachment anxiety.** The other dimension measures the fear of losing closeness. The two dimensions are independent: you can be high on both (in which case the wish for closeness and the fear of it are present together), low on both, or high on one.
 
+~~~ábra venn
+cím: Avoidance and anxiety: two separate dimensions
+leírás: An illustrative model, not measured data. The two dimensions are independent, so one person can be high on both.
+halmaz: Attachment avoidance | closeness and dependence feel uncomfortable
+halmaz: Attachment anxiety | fear of losing closeness
+metszet: High on both | the wish for closeness and the fear of it are present together
+~~~
+
 **Emotional deprivation (ysq.ed).** The schema is a lasting expectation that your needs will go unmet, while avoidance is a response to closeness. The two can be related, but they are not the same.
 
 **Emotional inhibition (ysq.ei).** This is a general restraint in expressing emotions; avoidance is directed at relational closeness and dependence.

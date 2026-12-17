@@ -137,6 +137,15 @@ If a family topic is too hard, you can leave the exercise unfinished and talk to
 
 *Goal:* to see what comes from them. *Time:* fifteen minutes. Write down who gives what: practical help, listening, advice, security.
 
+~~~ábra template
+cím: Support list
+leírás: This is the fillable version of the “Support list” exercise. The note stays on this device only.
+mező: Practical help | What do you get from your family? Write a role, not a name.
+mező: Being listened to | Who listens to you, and when?
+mező: Advice | What advice do you get, and from whom (a role)?
+mező: Security | What makes you feel secure with them?
+~~~
+
 ### 3. One boundary
 
 *Goal:* balancing care and independence. *Time:* five minutes. Think of a sentence with which you signal which decision you would like to make yourself.

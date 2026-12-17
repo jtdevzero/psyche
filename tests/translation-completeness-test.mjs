@@ -13,7 +13,7 @@ const LAYER=/\[(kutatás|modell|magyarázat|példa|kérdés)\]/g
 const PHRASES=[/Lelki[ -]Elsősegély(?:[ -](?:Telefonszolgálat|Szolgálat))?/g,/Kék Vonal/g]
 // 3) linkcélok és kódkulcsok: a Markdown-hivatkozás zárójeles célja, kódformázott részek
 // 3b) ábrablokk-kulcsok: a `~~~ábra` blokk szintaxisa (kulcsok és típusnevek) a rendszer kódja
-const FIGKEY=/^(~~~ábra [a-z]+|(cím|leírás|ikon|kiemelés|lépés|negyed|szelet|sáv|oszlop|min|max|x|y):)/gm
+const FIGKEY=/^(zóna:\s*[a-záéíóöőúüű]+\s*\||~~~ábra [a-z]+|(cím|leírás|ikon|kiemelés|lépés|negyed|szelet|sáv|oszlop|mező|halmaz|metszet|zóna|min|max|x|y):)/gm
 const LINK_TARGET=/\]\([^)]*\)/g, CODE=/`[^`]*`/g
 // 4) személynevek (kitalált példaszereplők és szerzők), a birtokos „s” toldással együtt
 const NAMES=new Set(`Gariépy Réka Dóra Gábor Tamás Péter Zoltán Nóra Márk Gergő Ildikó Zsófi Zsófia Máté Dávid Béla Bálint Márton Márta Barnabás Pál Noémi Dániel Kornél Kornélia Erzsébet Ágnes Mária Ákos Rozália Sándor Ádám Kovács István Éva Zalán Miklós Károly Kristóf Dezső Anikó Sára Kálmán Balázs Mónika Dénes Ágota Teréz Klára Józsi Flóra Ági Ottó Olivér Mihály László Krisztián Jolán Irén Tódor András Rózsa

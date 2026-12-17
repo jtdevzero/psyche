@@ -11,18 +11,21 @@ const cases={
  matrix:[...base,'x: X','y: Y','negyed: a | 1','negyed: b | 2','negyed: c | 3','negyed: d | 4','kiemelés: 3'],
  bands:[...base,'min: 0','max: 48','sáv: 9 | Alacsony','sáv: 28 | Közepes','sáv: 48 | Magas'],
  bars:[...base,'oszlop: Egy | 12 | 35','oszlop: Kettő | 20 | 25'],
- wheel:[...base,'szelet: A','szelet: B','szelet: C','szelet: D','kiemelés: 1,2']
+ wheel:[...base,'szelet: A','szelet: B','szelet: C','szelet: D','kiemelés: 1,2'],
+ venn:[...base,'halmaz: A | a','halmaz: B | b','metszet: Közös | c'],
+ body:[...base,'zóna: mellkas | Mellkas | szorítás','zóna: has | Has | feszülés','kiemelés: 1'],
+ template:[...base,'mező: Helyzet | Mi történt?','mező: Érzés | Mit éreztél?']
 }
 for(const t of FIG_TYPES){
  const h=figureHtml(mk(t,cases[t]))
  assert.match(h,new RegExp('^<figure class="fig10 figt-'+t),t)
  assert.match(h,/role="group" aria-label="Teszt"/,t+': név')
  assert.ok(h.includes('Leírás'),t+': leírás látszik')
- assert.ok(!/<script|onerror|javascript:/i.test(h),t)
+ assert.ok(!/<script|onerror|javascript:|\son\w+=/i.test(h),t+': nincs inline eseménykezelő (CSP)')
 }
 // escape: az ábra szövege soha nem lehet HTML
 for(const t of FIG_TYPES){
- const evil=cases[t].map(l=>l.replace(/(:\s*)/,'$1<img src=x onerror=alert(1)>"\''))
+ const evil=cases[t].map(l=>t==='body'&&l.startsWith('zóna:')?l.replace(/\|\s*/,'| <img src=x onerror=alert(1)>"\'' ):l.replace(/(:\s*)/,'$1<img src=x onerror=alert(1)>"\''))
  const h=figureHtml(mk(t,evil))
  assert.ok(!/<img/i.test(h)&&!/onerror=alert/.test(h.replace(/&lt;img[^&]*&gt;/g,'')),t+': escape')
 }
@@ -35,6 +38,13 @@ bad('matrix',[...base,'negyed: a','negyed: b','negyed: c','negyed: d'],/x és y/
 bad('bands',[...base,'sáv: 5 | a','sáv: 9 | b'],/max kell/)
 bad('flow',[...base,'lépés: a','lépés: b','ikon: nincs'],/ismeretlen ábra-ikon/)
 bad('flow',[...base,'lépés: a','lépés: b','furcsa: x'],/ismeretlen ábrakulcs/)
+bad('venn',[...base,'halmaz: a','metszet: b'],/2–3 halmaz/)
+bad('venn',[...base,'halmaz: a','halmaz: b','metszet: c','metszet: d'],/legfeljebb egy metszet/)
+bad('body',[...base,'zóna: farok | x','zóna: has | y'],/ismeretlen testzóna/)
+bad('template',base,/tételeinek száma/)
+assert.match(figureHtml(mk('template',cases.template)),/data-tpl-save/,'a sablon mentőgombot ad')
+assert.match(figureHtml(mk('venn',cases.venn)),/<circle class="fig-vc/,'venn körök')
+assert.match(figureHtml(mk('body',cases.body)),/class="fig-sil"/,'test alakja')
 // saját ikonok: érvényes SVG-részletek, emoji nincs
 for(const [k,v] of Object.entries(FIG_ICONS)){assert.ok(/^<(path|circle|rect)/.test(v),k);assert.ok(!/[\u{1F300}-\u{1FAFF}\u2600-\u27BF]/u.test(v),k+': emoji')}
 // a bands szélessége a határokból jön
@@ -49,7 +59,11 @@ for(const inst of readdirSync(root))for(const f of readdirSync(join(root,inst)).
   if(!/^~~~ábra/m.test(s))continue
   figs+=(s.match(/^~~~ábra/gm)||[]).length
   assert.ok(!/116-123|\b112\b/.test(s),slug+': ábra a segítségkérő/krízis szakaszban: '+s.split('\n')[0])
-  assert.ok(!/^(Gyakorlatok|Mikor érdemes segítséget kérni)/.test(s),slug+': ábra a Gyakorlatok vagy a segítségkérő szakaszban')
+  assert.ok(!/^Mikor érdemes segítséget kérni/.test(s),slug+': ábra a segítségkérő szakaszban')
+  // a Gyakorlatok szakaszban csak kitölthető sablon lehet (a magyarázó ábrák nem)
+  if(/^Gyakorlatok/.test(s))assert.ok((s.match(/^~~~ábra (\w+)/gm)||[]).every(x=>/ template$/.test(x)),slug+': a Gyakorlatok szakaszban csak template ábra lehet')
+  // a testalak és a sablon nem kerül szexuális, krízis- vagy kényes fejezetbe
+  if(/^(iief|sdi|saq|des|phq9|audit|bpns|asrs)\./.test(slug))assert.ok(!/^~~~ábra (body|template)/m.test(s),slug+': kényes fejezetben nincs testalak vagy sablon')
  }
  if(/^(phq9|des|audit)\./.test(slug))assert.ok(!/^~~~ábra/m.test(t),slug+': a krízis-érzékeny fejezetben nincs ábra')
 }

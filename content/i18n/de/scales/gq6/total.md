@@ -215,6 +215,14 @@ Schreib abends drei Dinge auf, die an dem Tag gut waren, und in einem Satz auch,
 
 *Pass auf:* Erzwinge es nicht. Wenn es nichts zu schreiben gibt, genügt eines: ein warmes Getränk, ein Lächeln.
 
+~~~ábra template
+cím: Drei gute Dinge
+leírás: Dies ist die ausfüllbare Fassung der Übung „Drei gute Dinge“. Die Notiz bleibt nur auf diesem Gerät.
+mező: Gutes Ding 1 | Was war heute gut, und in einem Satz: warum?
+mező: Gutes Ding 2 | Wenn es nicht mehr gibt, genügt eines: ein warmes Getränk, ein Lächeln.
+mező: Gutes Ding 3 | Auch dieses Feld darfst du leer lassen.
+~~~
+
 ### 2. Dankesnachricht
 
 *Ziel:* Dankbarkeit aussprechen. *Dauer:* eine pro Woche.

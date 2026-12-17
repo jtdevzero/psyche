@@ -125,6 +125,14 @@ Stärke und blinder Fleck wachsen aus einer Wurzel: Selbstständigkeit ist wertv
 
 **Bindungsangst.** Die andere Dimension misst die Furcht, Nähe zu verlieren. Die beiden Dimensionen sind unabhängig: Du kannst auf beiden hoch sein (dann sind der Wunsch nach Nähe und die Angst davor gemeinsam da), auf beiden niedrig oder auf einer hoch.
 
+~~~ábra venn
+cím: Vermeidung und Angst: zwei getrennte Dimensionen
+leírás: Ein veranschaulichendes Modell, keine Messdaten. Die beiden Dimensionen sind unabhängig, deshalb kann ein Mensch auf beiden hoch sein.
+halmaz: Bindungsvermeidung | Nähe und Abhängigkeit sind unangenehm
+halmaz: Bindungsangst | Furcht, Nähe zu verlieren
+metszet: Auf beiden hoch | der Wunsch nach Nähe und die Angst davor sind gemeinsam da
+~~~
+
 **Emotionale Entbehrung (ysq.ed).** Das Schema ist die dauerhafte Erwartung, dass Bedürfnisse unerfüllt bleiben, die Vermeidung dagegen ist eine Antwort auf Nähe. Die beiden können zusammenhängen, sind aber nicht identisch.
 
 **Emotionale Hemmung (ysq.ei).** Das ist eine allgemeine Zurückhaltung beim Ausdruck von Gefühlen; die Vermeidung richtet sich auf Beziehungsnähe und Abhängigkeit.

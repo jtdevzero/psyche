@@ -81,6 +81,7 @@ jobs:
           node tests/browser-radiogroup-test.mjs
           node tests/browser-h1-targets-test.mjs
           node tests/browser-fastfill-test.mjs
+          node tests/browser-figures-personal-test.mjs
           node tests/browser-chapter-test.mjs
           node tests/browser-bundle-test.mjs
           node tests/browser-therapist-test.mjs

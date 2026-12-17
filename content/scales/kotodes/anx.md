@@ -344,6 +344,15 @@ Ha a szorongás megjelenik, írd fel három oszlopba: mi történt valójában (
 
 *Vigyázz:* ne légy kemény magaddal, ha a történet marad. A gyakorlat a megfigyelésről szól.
 
+~~~ábra template
+cím: Jel, történet, test
+leírás: A „Jel, történet, test” gyakorlat kitölthető változata. A jegyzet csak ezen az eszközön marad.
+mező: Mi történt valójában | Amit egy kamera is felvenne.
+mező: Milyen történetet mondtam rá | Hogyan magyaráztad magadnak?
+mező: Mit éreztem a testemben | Hol és milyen jelzést éreztél?
+mező: Egy másik lehetséges történet | Keress egy másikat. Ha nem megy, nem baj.
+~~~
+
 ### 3. Kimondott igény a próba helyett
 
 *Cél:* a közvetett próbák kiváltása közvetlen kéréssel. *Idő:* egy hónap.

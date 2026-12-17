@@ -206,6 +206,14 @@ Schreibe auf, wann der Drang zum Rückzug kam, was ihn auslöste und was du geta
 
 *Achte darauf:* beobachten, nicht urteilen.
 
+~~~ábra template
+cím: Nähe-Tagebuch – ein Eintrag
+leírás: Dies ist die ausfüllbare Fassung der Übung „Nähe-Tagebuch“. Die Notiz bleibt nur auf diesem Gerät.
+mező: Wann der Impuls kam | Wann hattest du den Impuls, dich zurückzuziehen?
+mező: Was ihn auslöste | Was geschah unmittelbar davor?
+mező: Was ich tat | Beobachte, urteile nicht.
+~~~
+
 ### 4. Beziehungslandkarte
 
 *Ziel:* sehen, in welcher Beziehung es leichter oder schwerer ist und warum. *Dauer:* ein Mal, 15 Minuten.

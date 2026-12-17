@@ -224,6 +224,14 @@ Zeichne zwei Spalten: mein Anteil, der Anteil des anderen. Trag konkrete Tatsach
 
 *Pass auf:* Wenn die Spalten unverhältnismäßig sind, prüfe, ob nicht Selbstbeschuldigung oder Beschuldigung am Werk ist.
 
+~~~ábra template
+cím: Die Anteile trennen
+leírás: Dies ist die ausfüllbare Fassung der Übung „Die Anteile trennen“. Die Notiz bleibt nur auf diesem Gerät.
+mező: Mein Anteil | Konkrete Tatsachen, keine Absichten.
+mező: Der Anteil der anderen Person | Konkrete Tatsachen, keine Absichten. Schreib keinen Namen, die Rolle genügt.
+mező: Was ich am Verhältnis sehe | Wenn es unverhältnismäßig ist, prüfe, ob Selbstvorwurf oder Schuldzuweisung am Werk ist.
+~~~
+
 ### 4. Die Pause vor dem Verzeihen
 
 *Ziel:* Geduld mit dem Aussprechen der Verantwortung. *Zeit:* gelegentlich.

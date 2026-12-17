@@ -1,7 +1,7 @@
 // A nyomtatható riportkönyv és a kapcsolódó kérdőívek térképe. Tiszta függvények: paraméterből dolgoznak, állapotot nem érnek el.
 import {$} from '../core/dom.mjs'
 import {esc,clean,stamp,fmt,dateOnly,deltaText} from '../core/format.mjs'
-import {plot} from '../ui/charts.mjs'
+import {plot} from '../ui/charts-pure.mjs'
 import {seriesFor,reportPages} from '../../analysis.mjs'
 import {catalog as C} from '../../catalog.mjs'
 import {clusters} from '../../atlas6.mjs'

@@ -30,6 +30,16 @@ Amit az Észrevevés mér, az az érzékelés gyakorisága, ahogy te látod maga
 
 Az észrevevés a testi jelek tudatossá válásának első lépcsője. A testből folyamatosan érkezik információ: izomfeszülés, szívverés, gyomor, hőérzet, légzésmintázat. Ennek csak egy töredéke kerül előtérbe, a többi háttérzaj marad.
 
+~~~ábra body
+cím: Testi jelek, amelyeket észrevehetsz
+leírás: Sematikus ábra, nem anatómiai és nem diagnosztikai. A fejezetben szereplő hétköznapi jelekből mutat néhányat; nálad máshol is megjelenhetnek.
+zóna: fej | Fej | fejnehezség, például szomjúságnál
+zóna: nyak | Nyak | feszülés a nyakban és az állkapocsban
+zóna: váll | Váll | feszülés a vállban
+zóna: mellkas | Mellkas | szívverés, légzésmintázat
+zóna: has | Has | korgó gyomor, éhség
+~~~
+
 [modell] Mehling és munkatársai a testi tudatosságot többdimenziós fogalomként írják le, amelyben az észrevevés a legalapvetőbb réteg (Mehling és mtsai, 2009). A többi réteg (az érzet értelmezése, a rá adott reakció, a figyelem irányítása) erre épül: ha valami nem jut el a tudatig, nincs mit értékelni vagy szabályozni.
 
 [kutatás] Khalsa és munkatársai konszenzusos áttekintése szerint az interocepció zavarai számos mentális állapotban szerepet játszhatnak, de a különböző szintek (idegi jelzés, érzékelés, hit, beszámoló) külön vizsgálandók (Khalsa és mtsai, 2018).

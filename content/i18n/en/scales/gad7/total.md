@@ -93,6 +93,14 @@ lépés: Postponing, avoiding | relieves in the short term
 
 **Anxiety and low mood.** The symptoms partly overlap (sleep, concentration, tiredness). If joylessness or hopelessness is in the foreground, the assessment is a job for a professional.
 
+~~~ábra venn
+cím: Anxiety and low mood: partly overlapping symptoms
+leírás: An illustrative model, not measured data and not a diagnostic figure. The symptoms partly overlap; telling them apart is a job for a professional.
+halmaz: Anxiety | preparing for a feared harm
+halmaz: Low mood | joylessness and hopelessness can be in the foreground
+metszet: Overlapping symptoms | sleep, concentration, tiredness
+~~~
+
 **Anxiety and personality trait.** Emotional instability (neuroticism) is a long-term tendency; the GAD-7 is the state of the last two weeks.
 
 **Physical causes.** An overactive thyroid, heart rhythm disorders, caffeine and certain medications can also cause similar symptoms; a doctor can decide this.

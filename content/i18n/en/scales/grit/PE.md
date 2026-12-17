@@ -97,6 +97,14 @@ The test of perseverance is fatigue, slow progress, criticism, and setbacks. At 
 
 **Conscientiousness.** The two largely overlap: in 16-year-old British twins Rimfeld et al. (2016) found r = 0.53 and a genetic correlation of 0.86, and grit added little to predicting academic results beyond conscientiousness. In the pooled analysis of 88 samples by Credé et al. (2017), the correlation between grit and conscientiousness was also very strong, and the authors questioned grit as a separate trait; perseverance of effort, however, explained academic performance even after controlling for conscientiousness. So do not regard this scale as a "special strength" but as a very practical face of conscientiousness. Conscientiousness is broader: it also includes order, planning and caution.
 
+~~~ábra venn
+cím: Perseverance of effort and conscientiousness
+leírás: An illustrative model, not measured data. The two largely overlap, but conscientiousness is broader.
+halmaz: Perseverance of effort | the effort half of the Grit-S
+halmaz: Conscientiousness | order, planning and caution as well
+metszet: Largely overlapping | practical, persistent work
+~~~
+
 **Effort and consistency of interest.** The two halves of the Grit-S measure separately (see grit.CI). High effort and low consistency of interest can mean that you work hard but often switch goals; the reverse, that you stick with an interest for a long time but the work is slow to start. According to Jachimowicz et al. (2018), the grit scale captures only perseverance, and it predicted performance better when attained passion was also measured. The two subscales together show more than either alone.
 
 **Perfectionism.** Perfectionism is also about fear of mistakes; perseverance is not necessarily.

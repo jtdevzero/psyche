@@ -125,6 +125,14 @@ Wenn eine Aufgabe zu Streit oder starker Spannung führen würde, leg sie beisei
 
 *Ziel:* die beiden Seiten der Beziehung getrennt sehen. *Dauer:* fünfzehn Minuten. Halte drei gute und drei schwierige Dinge fest und sieh nach, welche Liste länger ist.
 
+~~~ábra template
+cím: Drei gute, drei schwierige
+leírás: Dies ist die ausfüllbare Fassung der Übung „Drei gute, drei schwierige“. Die Notiz bleibt nur auf diesem Gerät.
+mező: Drei gute Dinge | Drei gute Dinge in deiner Beziehung.
+mező: Drei schwierige Dinge | Drei schwierige Dinge in deiner Beziehung. Schreib keinen Namen, die Rolle genügt.
+mező: Welche Liste länger ist | Schau einfach nach, du musst nichts bewerten.
+~~~
+
 ### 2. Wöchentliches Gespräch
 
 *Ziel:* die Beziehung über die Erledigungen hinaus pflegen. *Dauer:* dreißig Minuten pro Woche. Besprecht, was sich gut anfühlte und was in der Woche fehlte.

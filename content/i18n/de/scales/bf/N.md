@@ -210,6 +210,14 @@ Die beiden Prozesse sind verwandt, aber nicht gleich und lassen sich unterschied
 
 **Was ist gemeinsam?** Beides beginnt fast unbemerkt und verschlingt Zeit. Der erste Schritt ist das Erkennen: „Ich drehe das schon wieder.“ Dieser Satz hält den Gedanken nicht an, gibt aber Raum für die Wahl.
 
+~~~ábra venn
+cím: Sorgen und Grübeln
+leírás: Ein veranschaulichendes Modell, keine Messdaten. Die beiden Prozesse sind verwandt, aber nicht gleich.
+halmaz: Sorgen | auf die Zukunft gerichtet: „Was ist, wenn …?“
+halmaz: Grübeln | auf Vergangenheit und Gegenwart gerichtet: „Warum ist mir das passiert?“
+metszet: Das Gemeinsame | beginnt fast unbemerkt und verschlingt Zeit
+~~~
+
 **Wann braucht es Hilfe?** Wenn Grübeln oder Sorgen täglich Stunden kosten, Schlafstörungen verursachen oder deine Stimmung dauerhaft schlechter wird. Dann kann eine Fachperson (Psychologe, Psychiater) auch einen behandelbaren Zustand erkennen.
 
 ## Wie sprichst du mit anderen über deine Gefühle?

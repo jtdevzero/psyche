@@ -23,6 +23,16 @@ Was das Bemerken misst, ist die Häufigkeit des Wahrnehmens, so wie du dich selb
 
 Das Bemerken ist die erste Stufe, auf der Körpersignale bewusst werden. Aus dem Körper kommt ständig Information: Muskelspannung, Herzschlag, Magen, Wärmeempfinden, Atemmuster. Nur ein Bruchteil davon tritt in den Vordergrund, der Rest bleibt Hintergrundrauschen.
 
+~~~ábra body
+cím: Körpersignale, die du bemerken kannst
+leírás: Schematische Darstellung, weder anatomisch noch diagnostisch. Sie zeigt einige alltägliche Signale aus dem Kapitel; bei dir können sie auch woanders auftreten.
+zóna: fej | Kopf | Schweregefühl im Kopf, zum Beispiel bei Durst
+zóna: nyak | Nacken | Verspannung im Nacken und im Kiefer
+zóna: váll | Schulter | Verspannung in der Schulter
+zóna: mellkas | Brust | Herzschlag, Atemmuster
+zóna: has | Bauch | knurrender Magen, Hunger
+~~~
+
 [modell] Mehling und Kollegen beschreiben Körperbewusstsein als mehrdimensionalen Begriff, in dem das Bemerken die grundlegendste Schicht ist (Mehling et al., 2009). Die anderen Schichten (die Deutung der Empfindung, die Reaktion darauf, das Lenken der Aufmerksamkeit) bauen darauf auf: Wenn etwas nicht ins Bewusstsein gelangt, gibt es nichts zu bewerten oder zu regulieren.
 
 [kutatás] Nach dem Konsensüberblick von Khalsa und Kollegen können Störungen der Interozeption bei zahlreichen psychischen Zuständen eine Rolle spielen, aber die verschiedenen Ebenen (neurales Signal, Wahrnehmung, Überzeugung, Bericht) müssen getrennt untersucht werden (Khalsa et al., 2018).

@@ -248,6 +248,14 @@ Every evening, note one small thing when someone was attentive to you: a questio
 
 *Safety note:* the goal is not to convince yourself that everything is fine. The goal is a more accurate picture.
 
+~~~ábra template
+cím: Looking for exceptions – today’s note
+leírás: This is the fillable version of the “Looking for exceptions” exercise. The note stays on this device only.
+mező: The small thing | A question, a gesture or a kind message you received today. Leave it empty if there was none.
+mező: What I noticed | One or two sentences on what it meant to you.
+mező: What I take for granted | At the end of the week, read back what you take for granted.
+~~~
+
 ### 4. A letter in a friend’s voice
 
 *Goal:* to give yourself emotional support. *Duration:* 15 minutes.

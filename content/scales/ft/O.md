@@ -203,6 +203,13 @@ Fogalmazz: „Ha kedden hazaérek, akkor húsz percet a tanfolyamra szánok.”
 
 *Vigyázz:* egyetlen kis lépést tervezz.
 
+~~~ábra template
+cím: Ha-akkor terv
+leírás: A „Ha-akkor terv” gyakorlat kitölthető változata. A jegyzet csak ezen az eszközön marad.
+mező: Ha… | Mikor és hol? Például: kedden, amikor hazaérek.
+mező: Akkor… | Egyetlen kis lépés a saját célodért.
+~~~
+
 ### 4. Egy nem
 
 *Cél:* a határ megtapasztalása. *Idő:* egy hét.

@@ -93,6 +93,14 @@ lépés: Aufschieben, Vermeiden | entlastet kurzfristig
 
 **Angst und gedrückte Stimmung.** Die Symptome überschneiden sich teilweise (Schlaf, Konzentration, Müdigkeit). Wenn Freudlosigkeit oder Hoffnungslosigkeit im Vordergrund stehen, ist die Abklärung Sache einer Fachperson.
 
+~~~ábra venn
+cím: Angst und gedrückte Stimmung: sich teilweise überschneidende Symptome
+leírás: Ein veranschaulichendes Modell, keine Messdaten und keine diagnostische Abbildung. Die Symptome überschneiden sich teilweise; die Abgrenzung ist Sache einer Fachperson.
+halmaz: Angst | Vorbereitung auf ein befürchtetes Unheil
+halmaz: Gedrückte Stimmung | Freudlosigkeit und Hoffnungslosigkeit können im Vordergrund stehen
+metszet: Überschneidende Symptome | Schlaf, Konzentration, Müdigkeit
+~~~
+
 **Angst und Persönlichkeitsmerkmal.** Emotionale Labilität (Neurotizismus) ist eine langfristige Neigung, der GAD-7 ist der Zustand der letzten zwei Wochen.
 
 **Körperliche Ursachen.** Eine Schilddrüsenüberfunktion, Herzrhythmusstörungen, Koffein und bestimmte Medikamente können ähnliche Symptome verursachen; das kann ein Arzt oder eine Ärztin entscheiden.

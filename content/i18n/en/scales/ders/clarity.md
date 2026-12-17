@@ -258,6 +258,14 @@ When you say: "I feel that you don't care about me", write down separately what 
 
 *Be careful:* don't argue with yourself about whether the thought is true. It is enough to separate them.
 
+~~~ábra template
+cím: Feeling or thought?
+leírás: This is the fillable version of the “Feeling or thought?” exercise. The note stays on this device only.
+mező: My sentence | The sentence you said to yourself, for example “I feel that you don’t care about me.”
+mező: The feeling in it | What is the feeling in it (for example sadness)?
+mező: The thought in it | What is the thought in it? You don’t have to decide whether it is true.
+~~~
+
 ### 4. Confirmation in conversation
 
 *Goal:* trying out naming with others. *Time:* two weeks.

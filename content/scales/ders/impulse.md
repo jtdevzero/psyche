@@ -234,6 +234,15 @@ Ha este visszanézel a napra, jegyezd fel a legerősebb késztetésedet: mi volt
 
 *Vigyázz:* ha a napló szégyent vált ki, elég három szó. A cél a minta, nem az önvád.
 
+~~~ábra template
+cím: Kiváltó-napló – egy esti bejegyzés
+leírás: A „Kiváltó-napló” gyakorlat kitölthető változata. A jegyzet csak ezen az eszközön marad.
+mező: Mi volt előtte | Helyzet, testi állapot, napszak.
+mező: Mit éreztem | A legerősebb késztetés és az érzés mellette.
+mező: Mit tettem | Csak a tény, ítélet nélkül.
+mező: Mi lett a következmény | Néhány szó elég. A cél a minta, nem az önvád.
+~~~
+
 ### 2. Tíz perc szabály
 
 *Cél:* időt nyerni a vágy és a cselekvés között. *Időtartam:* három hét, mindig, amikor a késztetés feltűnik.

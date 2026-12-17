@@ -216,6 +216,14 @@ A két folyamat rokon, de nem azonos, és másképp kezelhető.
 
 **Mi a közös?** Mindkettő szinte észrevétlenül indul, és elnyeli az időt. Az első lépés a felismerés: „Ezt most újra pörgetem.” Ez a mondat nem állítja meg a gondolatot, de teret ad a választásnak.
 
+~~~ábra venn
+cím: Aggódás és rágódás
+leírás: Szemléltető modell, nem mért adat. A két folyamat rokon, de nem azonos.
+halmaz: Aggódás | a jövőre irányul: „Mi lesz, ha…?”
+halmaz: Rágódás | a múltra és a jelenre irányul: „Miért történt ez velem?”
+metszet: A közös | szinte észrevétlenül indul, és elnyeli az időt
+~~~
+
 **Mikor kell segítség?** Ha a rágódás vagy az aggódás naponta órákat vesz el, alvászavart okoz, vagy a hangulatod tartósan romlik. Ilyenkor a szakember (pszichológus, pszichiáter) kezelhető állapotot is felismerhet.
 
 ## Hogyan beszélj az érzéseidről másokkal?

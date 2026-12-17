@@ -176,6 +176,14 @@ Write down: what was my part, what do I feel, what do I ask for next time.
 
 *Watch out:* do not send it right away if you are still boiling; read it through first.
 
+~~~ábra template
+cím: Three sentences after an argument
+leírás: This is the fillable version of the “Three sentences after an argument” exercise. The note stays on this device only.
+mező: My part | What was my part in the argument? Don’t write a name, a role is enough.
+mező: What I feel | One or two sentences about your feeling.
+mező: What I ask for next time | A concrete request. If you are still fuming, don’t send it right away.
+~~~
+
 ### 3. Practicing acceptance
 
 *Goal:* receiving the other person's gesture. *Time:* two weeks.

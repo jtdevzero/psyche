@@ -144,6 +144,15 @@ Ha egy családi téma túl nehéz, félbehagyhatod a gyakorlatot, és beszélhet
 
 *Cél:* látni, mi jön tőlük. *Időigény:* tizenöt perc. Írd le, ki mit ad: gyakorlati segítséget, meghallgatást, tanácsot, biztonságot.
 
+~~~ábra template
+cím: Támogatás-lista
+leírás: A „Támogatás-lista” gyakorlat kitölthető változata. A jegyzet csak ezen az eszközön marad.
+mező: Gyakorlati segítség | Mit kapsz a családtól? Szerepet írj, nevet ne.
+mező: Meghallgatás | Ki hallgat meg, és mikor?
+mező: Tanács | Milyen tanácsot kapsz, és kitől (szerep)?
+mező: Biztonság | Mitől érzed magad biztonságban náluk?
+~~~
+
 ### 3. Egy határ
 
 *Cél:* a gondoskodás és az önállóság egyensúlya. *Időigény:* öt perc. Találj ki egy mondatot, amellyel jelzed, melyik döntést szeretnéd te meghozni.
