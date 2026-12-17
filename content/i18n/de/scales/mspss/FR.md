@@ -27,6 +27,8 @@ Die Freunde-Subskala handelt von Verlässlichkeit und Mitteilbarkeit. Sie misst 
 
 [magyarázat] Nach Uchino (2009) lohnt es sich, getrennt zu betrachten, was du als Unterstützung wahrnimmst und was du tatsächlich erhältst: Sie können unterschiedliche Vorläufer und Mechanismen haben. Eine hohe Freunde-Punktzahl bedeutet deshalb nicht automatisch, dass du viel Hilfe bekommen hast.
 
+[magyarázat] Auch Online- und Fernfreundschaften können unterstützend sein: Ein Nachrichtenwechsel, ein gemeinsames Spiel oder ein Videoanruf kann ebenfalls das Gefühl geben, dass du auf jemanden zählen kannst. Der MSPSS unterscheidet nicht, ob du den Freund persönlich oder online erreichst, deshalb zeigt sich das im Wert nicht. Wenn die Frage ist, ob eine Online-Beziehung „zählt“, ist deine eigene Erfahrung maßgeblich: wie sehr du spürst, dass du auf sie zählen kannst.
+
 ## Woher es kommen kann {d}
 
 [modell] Ein Weg ist die Art, wie Freundschaften aufgebaut wurden: wem es in Kindheit und Jugend leichtfiel, die Initiative zu ergreifen, und was du darüber gelernt hast, wie riskant Ehrlichkeit ist. Der zweite ist die Lebenslage: Umzug, Kinder, Jobwechsel oder Krankheit können den Freundeskreis neu ordnen. Der dritte ist der Maßstab: Wenn wir von einem Freund perfekte Erreichbarkeit erwarten, werden wir leicht enttäuscht.
@@ -50,25 +52,35 @@ Nach einem Erfolg oder Misserfolg, an einem Geburtstag, nach einer längeren Pau
 
 ## Lebensbereiche
 
-**Partnerschaft:** Freunde können neben der Beziehung eigene Unterstützung geben, besonders bei Konflikten. **Arbeit:** Eine Freundschaft bei der Arbeit hilft, kann aber auch schwierig sein, wenn das Thema die Arbeit ist. **Familie:** Freunde ergänzen oft die Unterstützung der Familie. **Gemeinschaft:** Gruppen, Sport oder ein Hobby können ebenfalls Freundschaft bringen, die der MSPSS nicht von den übrigen unterscheidet.
+**Partnerschaft.** Freunde können neben der Beziehung eigene Unterstützung geben, besonders bei Konflikten: Manches lässt sich einer Freundin oder einem Freund leichter erzählen als dem Partner.
+
+**Arbeit.** Eine Freundschaft am Arbeitsplatz hilft, kann aber auch schwierig sein, wenn das Thema die Arbeit ist. Eine Kollegin, mit der du zu Mittag isst, ist zum Beispiel nicht unbedingt die, der du auch deine Sorge wegen des Chefs erzählst.
+
+**Familie.** Freunde ergänzen oft die Unterstützung der Familie, und mit ihnen kannst du Dinge teilen, wo es in der Familie schwerfällt.
+
+**Gemeinschaft.** Gruppen, Sport oder ein Hobby können ebenfalls Freundschaft bringen, zum Beispiel ein Laufclub oder ein Chor, was der MSPSS nicht von den übrigen unterscheidet.
 
 ## Stärken und blinde Flecken
 
-Bei hohem Mittelwert sind Freunde eine Ressource, und die gemeinsame Zeit kann für sich schon guttun. Der blinde Fleck: Hinter der Zufriedenheit kann Oberflächlichkeit stecken: Du verstehst dich mit allen gut, aber mit keinem tief. Bei niedrigerem Mittelwert sind Unabhängigkeit und selbstbewusstes Alleinsein Stärken; der blinde Fleck ist, dass du unbemerkt die Beziehungen auslässt, die sich vertiefen könnten.
+Bei einem hohen Mittelwert sind Freunde eine Ressource, und die gemeinsame Zeit kann für sich guttun. Der blinde Fleck ist, dass hinter der Zufriedenheit Oberflächlichkeit stecken kann: Du verstehst dich mit allen, bist aber mit niemandem tief verbunden.
 
-[magyarázat] Die vier Aussagen der Freunde-Subskala handeln von der Unterstützung aus dem Freundeskreis: Hilfe, emotionalem Rückhalt, Verlässlichkeit in der Not und davon, ob man mit Freunden die Sorgen besprechen kann. Diese Zahl ist deine eigene Wahrnehmung, keine Bewertung deiner Freundschaften. Wer mit vielen Menschen in Kontakt steht, kann ebenfalls das Gefühl haben, niemanden zu haben, auf den er zählen kann, und wer mit wenigen, kann es als genug empfinden.
+[magyarázat] Bei einem niedrigeren Mittelwert können auch Unabhängigkeit oder die Behaglichkeit des Alleinseins mitspielen, doch das ist nur eine Annahme, und sie schmälert die geringe wahrgenommene Unterstützung nicht: Steckt ein Gefühl des Mangels dahinter, nimm es ernst. Der blinde Fleck ist, dass du unbemerkt die Beziehungen auslassen kannst, die sich vertiefen könnten.
 
 [kérdés] Wer sind die Freunde, an die du dich nach einem schlechten Tag am leichtesten wendest, und wann hast du dich zuletzt zu diesem Zweck bei jemandem gemeldet?
 
 ## Abgrenzung
 
+**Freunde, Familie und bedeutsame Person.** Die mspss.FA und die mspss.SO entstehen auf derselben Skala von 1 bis 7, mit demselben Instrument und je vier Items, deshalb sind die Mittelwerte der drei Subskalen vergleichbar: Ist der Mittelwert der Freunde niedriger als der der Familie oder der bedeutsamen Person, zeigt das, dass sich deine wahrgenommene Unterstützung nicht gleichmäßig auf die drei Quellen verteilt. Das heißt nicht, dass eine Quelle „besser“ ist, sondern nur, wo du sie stärker spürst.
+
 **Freunde und Zahl der Freunde.** Der MSPSS zählt nicht die Menge der Beziehungen. **Freunde und soziale Angst.** Der BFNE-II misst die Furcht vor Beurteilung; sie kann das Sich-Öffnen hemmen, ist aber nicht dasselbe wie die Wahrnehmung von Unterstützung. **Freunde und Einsamkeit.** Das Gefühl des Mangels fragt der UCLA-3; jemand kann auch bei freundschaftlicher Unterstützung einsam sein, besonders wenn eine wichtige Beziehung fehlt.
 
 ## Niedrige, mittlere und hohe Punktzahl {d}
 
-Die drei Beschreibungen sind an gleiche Drittel der siebenstufigen Skala gebunden. Das ist unsere eigene Orientierungseinteilung, kein Grenzwert aus der Literatur.
+Die drei Beschreibungen knüpfen an gleiche Drittel der siebenstufigen Skala an: bis 3,0, über 3,0 bis 5,0 und über 5,0. Das ist eine eigene, lokale Orientierungseinteilung, kein Grenzwert aus der Literatur.
 
 **Niedrigerer Mittelwert:** Du hast im Moment wenig das Gefühl, auf deine Freunde zählen zu können, oder du hast wenige solche Beziehungen. **Mittlerer Mittelwert:** Es gibt Menschen, auf die du zählen kannst, aber nicht in jeder Situation oder nicht bei jedem. **Höherer Mittelwert:** Du kannst dich auf deine Freunde stützen und auch deine Schwierigkeiten mit ihnen teilen.
+
+Zwei konkrete Beispiele: 3,0 bedeutet, dass du bei den vier Aussagen im Durchschnitt bei „stimme eher nicht zu“ stehst, also derzeit wenig das Gefühl hast, auf deine Freunde zählen zu können; 6,5 bedeutet, dass deine Antwort bei fast allem „stimme stark zu“ oder „stimme sehr stark zu“ lautet. Beides bewertet nicht die Qualität deiner Freundschaften: Es zeigt, wie verfügbar du die Unterstützung empfindest.
 
 ## Fälle
 

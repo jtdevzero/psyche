@@ -101,7 +101,7 @@
    }
   },
   "regulation": {
-   "label": "Aldao és mtsai · Emotion-regulation strategies",
+   "label": "Aldao és mtsai · Emotion-regulation strategies across psychopathology: A meta-analytic review",
    "type": "Metaanalízis",
    "ref": "20015584",
    "year": 2010,
@@ -179,10 +179,15 @@
    }
   },
   "positive": {
-   "label": "Interventions fostering strengths and virtues",
+   "label": "Cebolla és mtsai · A synthesis of RCTs on psychological interventions fostering strengths and virtues: Evidence from 21 systematic reviews",
    "type": "21 áttekintés összegzése",
    "ref": "40825671",
-   "year": 2025
+   "year": 2025,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "plan": {
    "label": "Psychology of Planning",
@@ -2151,6 +2156,18 @@
     "result": "alátámasztott"
    }
   },
+  "gratz2004": {
+   "label": "Gratz és Roemer · Multidimensional Assessment of Emotion Regulation and Dysregulation: Development, Factor Structure, and Initial Validation of the Difficulties in Emotion Regulation Scale",
+   "type": "Mérőeszköz-vizsgálat",
+   "ref": "https://doi.org/10.1023/B:JOBA.0000007455.08539.94",
+   "year": 2004,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "Crossref-rekord (DOI)",
+    "result": "alátámasztott",
+    "note": "A szerzők, a cím és az évszám a Crossref-rekordból; az absztrakt nem volt letölthető, a fejezet csak a DERS származására hivatkozik."
+   }
+  },
   "kaufman2016": {
    "label": "Kaufman és mtsai · The Difficulties in Emotion Regulation Scale Short Form (DERS-SF): Validation and Replication in Adolescent and Adult Samples",
    "type": "Mérőeszköz-vizsgálat (5 minta)",
@@ -2451,6 +2468,11 @@
     "pmid": "22148996",
     "doi": "10.1037/a0026355",
     "journal": "Emotion"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
    }
   },
   "pond2012": {
@@ -2555,6 +2577,11 @@
     "pmid": "29399639",
     "doi": "10.1038/s41562-017-0238-7",
     "journal": "Nat Hum Behav"
+   },
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
    }
   },
   "nook2021": {
@@ -3386,19 +3413,34 @@
    "label": "Bancroft és mtsai · The dual control model: current status and future directions",
    "type": "Elméleti áttekintés",
    "ref": "19308839",
-   "year": 2009
+   "year": 2009,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "janssen2023": {
    "label": "Janssen és Bancroft · The Dual Control Model of Sexual Response: A Scoping Review, 2009-2022",
    "type": "Feltáró áttekintés (152 közlemény)",
    "ref": "37267113",
-   "year": 2023
+   "year": 2023,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "carpenter2008": {
    "label": "Carpenter és mtsai · Women's scores on the sexual inhibition/sexual excitation scales (SIS/SES): gender similarities and differences",
    "type": "Mérőeszköz-vizsgálat (2045 egyetemista)",
    "ref": "18321029",
-   "year": 2008
+   "year": 2008,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "nowosielski2021": {
    "label": "Nowosielski és mtsai · Sexual Inhibition and Sexual Excitation Scales in Men: Psychometric Properties of a Polish Adaptation",
@@ -3504,13 +3546,23 @@
    "label": "Bancroft és mtsai · Sexual risk-taking in gay men: the relevance of sexual arousability, mood, and sensation seeking",
    "type": "Empirikus vizsgálat (keresztmetszeti, kérdőíves)",
    "ref": "14574099",
-   "year": 2003
+   "year": 2003,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "bancroft2004": {
    "label": "Bancroft és mtsai · Sexual activity and risk taking in young heterosexual men: the relevance of sexual arousability, mood, and sensation seeking",
    "type": "Empirikus vizsgálat (keresztmetszeti, kérdőíves)",
    "ref": "15326543",
-   "year": 2004
+   "year": 2004,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "berenguer2019": {
    "label": "Berenguer és mtsai · Interoceptive Awareness, Alexithymia, and Sexual Function",
@@ -3736,7 +3788,12 @@
    "label": "Sportsman és Hamilton · Conflict management styles in the health professions",
    "type": "Keresztmetszeti vizsgálat (126 egészségügyi hallgató)",
    "ref": "17540319",
-   "year": 2007
+   "year": 2007,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "bruce2024": {
    "label": "Bruce és mtsai · Relationship of Conflict, Conflict Avoidance, and Conflict Resolution to Psychological Adjustment",
@@ -3748,7 +3805,12 @@
    "label": "Kulesa és mtsai · Evolution of conflict management style during first year of paediatric residency",
    "type": "Követéses vizsgálat (57, majd 45 rezidens)",
    "ref": "37491144",
-   "year": 2023
+   "year": 2023,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "gelfand2002": {
    "label": "Gelfand és mtsai · Culture and egocentric perceptions of fairness in conflict and negotiation",
@@ -4060,13 +4122,23 @@
    "label": "McGrath és Wallace · Cross-Validation of the VIA Inventory of Strengths-Revised and its Short Forms",
    "type": "Mérőeszköz-vizsgálat (743 és 631 fő)",
    "ref": "31868546",
-   "year": 2021
+   "year": 2021,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "soria2023": {
    "label": "Soria-Reyes és mtsai · Life Satisfaction and Character Strengths in Women With Breast Cancer: Zest and Hope as Predictors",
    "type": "Keresztmetszeti vizsgálat (117 nő)",
    "ref": "37799020",
-   "year": 2023
+   "year": 2023,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "aknin2013": {
    "label": "Aknin és mtsai · Prosocial spending and well-being: cross-cultural evidence for a psychological universal",
@@ -4078,7 +4150,12 @@
    "label": "Seligman és mtsai · Positive psychology progress: empirical validation of interventions",
    "type": "Áttekintés és randomizált internetes vizsgálat",
    "ref": "16045394",
-   "year": 2005
+   "year": 2005,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "sened2017": {
    "label": "Sened és mtsai · Empathic accuracy and relationship satisfaction: A meta-analytic review",
@@ -4108,7 +4185,12 @@
    "label": "Yan és Chan · A systematic review of the effects of character strengths-based intervention on the psychological well-being of patients suffering from chronic illnesses",
    "type": "Szisztematikus áttekintés (8 vizsgálat, 692 fő)",
    "ref": "32187708",
-   "year": 2020
+   "year": 2020,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "beal2003": {
    "label": "Beal és mtsai · Cohesion and performance in groups: a meta-analytic clarification of construct relations",
@@ -4333,7 +4415,12 @@
    "label": "Gottman és Levenson · Rebound from marital conflict and divorce prediction",
    "type": "Követéses vizsgálat (4 év)",
    "ref": "10526766",
-   "year": 1999
+   "year": 1999,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "carrere1999": {
    "label": "Carrère és Gottman · Predicting divorce among newlyweds from the first three minutes of a marital conflict discussion",
@@ -4391,7 +4478,12 @@
    "label": "Gottman és Tabares · The Effects of Briefly Interrupting Marital Conflict",
    "type": "Randomizált vizsgálat (94 pár)",
    "ref": "28656613",
-   "year": 2018
+   "year": 2018,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "schwartz2012": {
    "label": "Schwartz és mtsai · Refining the theory of basic individual values",
@@ -4403,7 +4495,12 @@
    "label": "Bardi és Schwartz · Values and behavior: strength and structure of relations",
    "type": "Három empirikus vizsgálat",
    "ref": "15189583",
-   "year": 2003
+   "year": 2003,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "parksleduc2015": {
    "label": "Parks-Leduc és mtsai · Personality traits and personal values: a meta-analysis",
@@ -4432,13 +4529,23 @@
    "label": "Vecchione és Schwartz · Personal values and academic achievement",
    "type": "Két vizsgálat (olasz középiskolások)",
    "ref": "35037246",
-   "year": 2022
+   "year": 2022,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "bardi2009": {
    "label": "Bardi és mtsai · The structure of intraindividual value change",
    "type": "Négy longitudinális vizsgálat",
    "ref": "19857010",
-   "year": 2009
+   "year": 2009,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "bardi2014": {
    "label": "Bardi és mtsai · Value stability and change during self-chosen life transitions: self-selection versus socialization effects",
@@ -4730,19 +4837,35 @@
    "label": "Russell és mtsai · Examining the dynamic impact of emotional apologies on forgiveness",
    "type": "Metaanalízis (22 vizsgálat)",
    "ref": "39964537",
-   "year": 2025
+   "year": 2025,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "beyens2015": {
    "label": "Beyens és mtsai · The strength of a remorseful heart: psychological and neural basis of how apology emolliates reactive aggression and promotes forgiveness",
    "type": "Laboratóriumi kísérlet",
    "ref": "26579005",
-   "year": 2015
+   "year": 2015,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott",
+    "note": "Az implicit attitűd előnye az absztrakt szerint csak a női résztvevőknél látszott; a fejezet ezt így írja."
+   }
   },
   "beltranmorillas2019": {
    "label": "Beltrán-Morillas és mtsai · Partner-Specific Dependency and Guilt as Predictors of Forgiveness in Spanish University Women",
    "type": "Kísérleti vizsgálat (173 egyetemista nő)",
    "ref": "31023389",
-   "year": 2019
+   "year": 2019,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "marazziti2010": {
    "label": "Marazziti és mtsai · Romantic attachment and subtypes/dimensions of jealousy",
@@ -5024,7 +5147,12 @@
    "label": "Toli és mtsai · Does forming implementation intentions help people with mental health problems to achieve goals? A meta-analysis of experimental studies with clinical and analogue samples",
    "type": "Metaanalízis (29 kísérlet)",
    "ref": "25965276",
-   "year": 2016
+   "year": 2016,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "burton2018": {
    "label": "Burton és mtsai · Effectiveness of peers in delivering programs or motivating older people to increase their participation in physical activity: Systematic review and meta-analysis",
@@ -5036,13 +5164,23 @@
    "label": "Ophir és mtsai · Cognitive control in media multitaskers",
    "type": "Kísérleti vizsgálatok",
    "ref": "19706386",
-   "year": 2009
+   "year": 2009,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "wiradhany2017": {
    "label": "Wiradhany és Nieuwenstein · Cognitive control in media multitaskers: Two replication studies and a meta-Analysis",
    "type": "Két ismétlés és metaanalízis",
    "ref": "28840547",
-   "year": 2017
+   "year": 2017,
+   "claimCheck": {
+    "on": "2026-12-16",
+    "basis": "PubMed-absztrakt",
+    "result": "alátámasztott"
+   }
   },
   "saunders1993": {
    "label": "Saunders és mtsai · Development of the Alcohol Use Disorders Identification Test (AUDIT): WHO Collaborative Project on Early Detection of Persons with Harmful Alcohol Consumption--II",

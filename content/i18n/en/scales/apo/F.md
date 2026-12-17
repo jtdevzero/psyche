@@ -23,23 +23,29 @@ The basic idea comes from Chapman and Thomas's book, but the paired choice here 
 
 ## How it works {d}
 
-For someone who speaks this language, closure is ritual-like: on one side a spoken request, on the other a decision. Without the question the hurt often remains pending, because forgiveness is not a feeling that has passed, but a choice, for which the other person's invitation is needed. The saying counts: the request acknowledges that forgiveness is in the hands of the person who was hurt.
+For someone who speaks this language, closure is ritual-like: on one side a spoken request, on the other a decision.
 
-The cycle: hurt, distance, apology, question and answer. If the question is left out, the hurt person often does not know how to step out of the offense, and the other does not know there is still resentment. If the question is asked, it comes to light faster whether there are items left open ("I don't know yet," "yes, but...").
+[modell] In this view, forgiveness is not a feeling that has passed but a choice, for which the other person's invitation is needed, and the request acknowledges that the decision is in the hands of the person who was hurt. In some situations, without the question the hurt may remain pending.
 
-[kutatás] According to Fehr and colleagues' meta-analysis (175 studies, 26,006 people), there was a moderate association between apology and forgiveness (r = 0.42), and situational factors, that is, what happened and how, explained more of the forgiveness outcome than the characteristics of the hurt person.
+The cycle: hurt, distance, apology, question and answer. If the question is left out, it can happen that the hurt person does not know how to step out of the offense, and the other does not know there is still resentment. If the question is asked, it comes to light faster whether there are items left open ("I don't know yet," "yes, but...").
+
+[kutatás] According to Fehr and colleagues' meta-analysis (175 studies, 26,006 people), there was a moderate association between apology and forgiveness (r = 0.42), and according to the authors situational factors, that is, what happened and how, explained more of the variance in forgiveness than the personal characteristics of the hurt person.
 
 [magyarázat] This does not say that an explicit request for forgiveness is separately better, but that the situation and the apology matter. No separate data about the role of the request can be read from this.
 
-[kutatás] In Beyens and colleagues' experiment, where participants received a painful stimulus in a competitive game, they punished the opponent who apologized less than the one who did not. Participants' implicit attitude was also more favorable toward the person who apologized.
+[kutatás] In Beyens and colleagues' experiment, participants in a competitive game received a stronger or weaker painful stimulus chosen by the opponent, and during the break they received a note from each of two opponents: one apologized, the other did not. After the roles were swapped, participants punished the apologizing opponent less. The more favorable implicit attitude (IAT) toward the apologizing person appeared only in the female participants.
 
 [magyarázat] A small laboratory situation, not a hurt in a relationship; it shows the effect of an apology, not that of the "will you forgive me?" question separately.
+
+[magyarázat] **If you are the one asking.** The question gives a real decision only if it does not press. Leave time between the apology and the question, and say in advance that "not yet" is also an acceptable answer. If the other person says no or asks for a delay, this is not the failure of the apology: it is their pace. Ask once, do not repeat it, and do not tie a deadline or a reward to the question.
 
 ## Where it may come from {d}
 
 Several explanations are conceivable, but none is certain. [modell] The first is the community or religious framework: where repentance and forgiveness are a spoken ritual, the request is a natural closure. The second is the family pattern: if arguments at home were closed with a formal "no hard feelings," you expect this as an adult too. The third comes from absence: if closure was missing long ago, the lack of the question may hurt now as well. The fourth is the personal need for autonomy: for someone who lived with a lot of control, the possibility of deciding is especially important.
 
 [magyarázat] None of the paths means that this is your "wound." It may simply be your style: you like clear closure.
+
+[magyarázat] The ritual of apology may differ by culture, community, and religion: elsewhere the gesture, a shared meal, mediation by a third person, or public acknowledgment carries what the spoken question carries here. So it is not certain that the other person "does not ask"; they may be asking in another language.
 
 ## Unmet needs and inner conflict
 
@@ -79,11 +85,15 @@ Behind the language of asking there is often the need for respect and self-deter
 
 **Asking for forgiveness and regret.** The apo.R pays attention to the emotion being released; here what counts is the invitation, so that you can decide.
 
+[kutatás] According to Russell and colleagues' meta-analysis (22 studies), an apology that expresses emotions generally promotes forgiveness compared with a neutral apology or one without emotional expression, but so far only a narrow range of emotions has been studied.
+
+[magyarázat] The spoken question is not examined separately by this.
+
 **Asking for forgiveness and taking responsibility.** The apo.A holds it credible when the other owns the mistake; the request, when they leave the decision to you.
 
 **Asking for forgiveness and forgiving.** Someone who waits for the question does not necessarily forgive: the language shows the way of closure, not the readiness to forgive.
 
-**Asking for forgiveness and submissiveness.** If you are always the one who asks for forgiveness to keep the peace, that may point more to conflict avoidance or anxious attachment (kotodes.anx).
+[magyarázat] **Asking for forgiveness and submissiveness.** If you are always the one who apologizes to keep the peace, this may be conflict avoidance or anxious attachment (kotodes.anx), but it is not the subject of the scale: the scale measures what you consider a credible apology, not how often you apologize.
 
 ## Low, medium and high scores {d}
 

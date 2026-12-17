@@ -24,7 +24,7 @@ updated: 2026-12-15
 
 A lelkesedés tételei egyszerű, hétköznapi mondatok: „Energikusan lépek az életbe”, „Lelkesedéssel csinálom, amit csinálok”, „Élvezem az életet”. A válaszlépcső: nem, inkább nem, néha, gyakran, nagyon. Fordított tétel nincs, vagyis a három állítás egyirányú, és a magas összeg mindig a lelkesebb önképet jelenti. A VIA besorolásában ez az erősség a bátorság erénycsoportba tartozik, a felület is így csoportosítja.
 
-Az alkalmazás változata rövidített, erősségenként három tétellel, nem a hivatalos VIA-kérdőív. Hogy mennyire egyezik vele, azt nem állítom. A hivatalos, átdolgozott VIA-inventory rövid formáit McGrath és Wallace (2021) 743 és 631 felnőttön tesztelte; szerintük az eszköz többnyire eleget tesz a pszichometriai elvárásoknak. Ez nem terjed ki a mi három tételünkre. Magyar validációról nincs tudomásom.
+Az alkalmazás változata rövidített, erősségenként három tétellel, nem a hivatalos VIA-kérdőív. Hogy mennyire egyezik vele, azt nem állítjuk. A hivatalos, átdolgozott VIA-inventory rövid formáit McGrath és Wallace (2021) 743 és 631 felnőttön tesztelte; szerintük az eszköz többnyire eleget tesz a pszichometriai elvárásoknak. Ez nem terjed ki a mi három tételünkre. Magyar validációról nem tudunk.
 
 A skála nem mutatja meg, honnan jön az energiád, és azt sem, hogy mennyibe kerül neked. A harmadik állítás („élvezem az életet”) szorosan hangulatfüggő: egy lehangolt időszakban mindhárom pontszám lecsúszhat anélkül, hogy a jellemed változna. Az sem látszik belőle, hogy a lelkesedésed mások számára is jól esik-e.
 
@@ -32,7 +32,7 @@ A skála nem mutatja meg, honnan jön az energiád, és azt sem, hogy mennyibe k
 
 [modell] A lelkesedés körforgásként is felfogható. Elindulsz valami felé, a tevékenység visszaad valamit (öröm, haladás, mások reakciója), ettől több energiád lesz, és könnyebb a következő lépés. A kör természetesen megszakadhat: kimerülés, veszteség, egyhangú munka vagy tartósan elutasító közeg lelassítja.
 
-[kutatás] Fredrickson (2004) bővítő-építő elmélete szerint az olyan pozitív érzelmek, mint az öröm vagy az érdeklődés, kiszélesítik a pillanatnyi gondolati és cselekvési repertoárt, ezáltal idővel erőforrásokat építenek. Az elmélet nem a lelkesedés VIA-erősségéről szól, de ugyanazt a mozgást írja le: az energia és az öröm nemcsak következmény, hanem eszköz is.
+[kutatás] Fredrickson (2004) bővítő-építő elmélete szerint az olyan pozitív érzelmek, mint az öröm vagy az érdeklődés, kiszélesítik a pillanatnyi gondolati és cselekvési repertoárt, ezáltal idővel erőforrásokat építenek. Az elmélet nem a lelkesedés VIA-erősségéről szól, hanem pozitív érzelmekről; a lelkesedésre csak hasonló mozgást ír le: az öröm és az érdeklődés idővel több lehetőséget és erőforrást nyithat.
 
 [kutatás] Egy spanyol keresztmetszeti vizsgálatban (Soria-Reyes és mtsai, 2023; 117 mellrákkal élő nő) a lelkesedés és a remény volt az életelégedettség két legerősebb előrejelzője a VIA-IS erősségei közül. Ez egy szűk, különleges minta, és keresztmetszeti adat: a kapcsolat irányát nem mutatja.
 
@@ -46,7 +46,13 @@ A pontszámból nem látszik, miért ilyen a lendületed. Többféle út is lehe
 
 [magyarázat] Mindez feltételezés. Alacsony pontszám mögött egyszerűen kimerültség is állhat, ami nem a jellemed része.
 
-[kutatás] Cebolla és munkatársai (2025) huszonegy áttekintést összegezve a kedvesség, humor, remény, perspektíva és hála fejlesztésére találtak a legerősebb kísérleti bizonyítékot. A lelkesedés ebben az öt között nincs, és a szerzők szerint a 24 erősségből a legtöbbre még kevés a megbízható RCT. Ez nem azt jelenti, hogy a lelkesedés nem fejleszthető, csak azt, hogy egyelőre nem ismert, melyik gyakorlat célozza a legjobban.
+[kutatás] Cebolla és munkatársai (2025) összegző áttekintése 162 randomizált vizsgálatot (33 032 résztvevő, 15 erősség) vett számba, és azt találta, hogy a legjobb bizonyíték a kedvesség, a humor, a remény, a perspektíva és a hála fejlesztésére van. A szerzők szerint a 24 erősség többségére még nincs elég bizonyíték.
+
+[magyarázat] A lelkesedés nincs a legjobban igazolt öt között. Ez nem azt jelenti, hogy nem fejleszthető, csak azt, hogy egyelőre nem ismert, melyik gyakorlat célozza a legjobban.
+
+[kutatás] Seligman és mtsai (2005) hat csoportos, véletlen besorolású online vizsgálatban öt feltételezett boldogság-gyakorlatot és egy kontrollfeladatot próbáltak ki: a gyakorlatok közül három tartósan növelte a boldogságot és csökkentette a depressziós tüneteket. Az absztrakt nem mondja meg, melyik három volt ez, és a vizsgálat nem a lelkesedésre irányult.
+
+[magyarázat] Ezért itt nem állítjuk, hogy a lelkesedés egy adott gyakorlattal bizonyítottan erősíthető; a lenti gyakorlatok kipróbálási lehetőségek, nem igazolt kezelések.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
@@ -80,6 +86,8 @@ Fenntartó kör: a túlhajtás kimerüléshez, a kimerülés lelkesedéshiányho
 
 **Munka.** A lelkesedés segít a szerepben, de nem helyettesíti a kereteket: pihenőt, kiszámítható terhelést, elismerést.
 
+**Egészség és test.** Az energiaszintet az alvás, a mozgás, a krónikus betegségek és a gyógyszerek is alakítják, ezért tartósan alacsony lendületnél a test is szóhoz jusson: beszélj orvossal. Yan és Chan (2020) áttekintése szerint a krónikus betegséggel élőknél az erősségalapú beavatkozások javíthatták az önbecsülést és az önhatékonyságot, és csökkenthették a depressziót; a vizsgálatok száma azonban csekély (nyolc, 692 beteg), és egymástól eltérnek, ezért óvatosan olvasd.
+
 ## Erősségek és vakfoltok
 
 *Erősségek:* kezdeményezőkészség, ragadós jókedv, gyors talpra állás, elköteleződés, mások energizálása.
@@ -92,13 +100,15 @@ Fenntartó kör: a túlhajtás kimerüléshez, a kimerülés lelkesedéshiányho
 
 **Remény és hála (via.hope).** A remény a jövőre, a lelkesedés a jelenlegi energiára épít.
 
+**Lelkesedés és kiégés.** A lelkesedés az energia és az öröm érzése; a kiégés kimerültséggel, cinizmussal és csökkenő hatékonyság-érzéssel jár. Aki kiégés felé tart, még sokáig tűnhet lelkesnek, miközben az ereje fogy; ezt a három tétel nem látja.
+
 **Hipomán vagy túlpörgött állapot.** Ha a nagy energia napokig tartó, kevés alvás mellett jelentkezik, a tevékenységszint szokatlanul megnő, és ezt mások is észreveszik, ez már más kérdés, és egészségügyi szakember tudja megítélni.
 
 **Lehangoltság.** Ha a három tétel nem egy rossz hét, hanem hetek óta fennálló üresség miatt alacsony, érdemes háziorvoshoz vagy pszichológushoz fordulni.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A felület nem ad sávokat, csak sorba állítja a 24 erősséget. Az alábbi olvasási tartományok ennek a fejezetnek a saját segédbeosztásai, forrással nem támasztottam alá őket.
+A felület nem ad sávokat, csak sorba állítja a 24 erősséget. Az alábbi olvasási tartományok ennek a fejezetnek a saját megállapodásai, forrással nem támasztjuk alá őket.
 
 **Alacsony (3–7).** Mostanában kevés lendületet vagy örömöt jelzel. Ez lehet fáradtság, élethelyzet, gyász, vagy hosszabb ideje fennálló állapot. Önmagában nem jellemhiba.
 
@@ -106,7 +116,7 @@ A felület nem ad sávokat, csak sorba állítja a 24 erősséget. Az alábbi ol
 
 **Magas (12–15).** Energikus, élvező életfelfogást jelzel. Ennek ára a túlvállalás és a lehangoltság eltakarása lehet. A legmagasabb három pont akár a pillanatnyi jókedv eredménye is.
 
-A rangsorban az azonos összegű erősségek közül az előbb szereplő kerül előre (a lelkesedés a lista elején van), ezért az ötödik hely sem tekinthető biztos különbségnek.
+A rangsorban az azonos összegű erősségek közül az előbb szereplő kerül előre (a lelkesedés a 24 erősség közül a kilencedik helyen áll, a lista közepén), ezért az ötödik hely sem tekinthető biztos különbségnek.
 
 ## Esetek
 
@@ -125,11 +135,11 @@ Dani szignatúra-erőssége a lelkesedés. A kollégák szeretik, de a negyedik 
 
 Dani két feladatot átad, és a hétvégét végre szabadon hagyja.
 
-[kérdés] Mit vállalsz el abból az érzésből, hogy neked mindig lelkesnek kell lenned?
+[kérdés] Mit engednél el abból az érzésből, hogy neked mindig lelkesnek kell lenned?
 
 ### Edit, 46 éves, könyvelő
 
-Edit a gyógyulása után alig talál kedvet semmihez, és a mostani pontszáma korábbi önmagához képest alacsony. Zavarja, hogy ő „már nem az, aki volt”.
+Edit egy betegségből gyógyulva alig talál kedvet semmihez, és a mostani pontszáma korábbi önmagához képest alacsony. Zavarja, hogy ő „már nem az, aki volt”. Ha ez az állapot hetekig tart, érdemes a háziorvosnak is elmondania, mert a lehangoltság vagy a fáradtság kivizsgálást érdemelhet.
 
 [példa] Edit alacsony pontszáma a lassú felépülés jele lehet, nem az alkaté.
 
@@ -208,4 +218,4 @@ Szánj egy meghatározott időt arra, hogy semmit se kelljen teljesítened.
 
 [magyarázat] A fenti kutatások más eszközökkel, hosszabb kérdéssorokkal dolgoztak, így a te három számodról legfeljebb sejtéseket engednek.
 
-Mit nem tud ez a fejezet? Három mondatból nem lesz árnyalt portré, ráadásul egyetlen válaszadási alkalom rossz napot is rögzíthet. Szakértő nem olvasta át, a magyar szöveg ellenőrizetlen, a tartományok kitaláltak. A lelkesedés sem érdem, sem diagnózis. Ha az energiád hetek óta tartósan elfogyott, vagy a lendület kontrollálhatatlanul túlszalad, keress fel háziorvost vagy pszichológust. Ha az estéid elviselhetetlenül nehezek, a 116-123-as Lelki Elsősegély vonal beszél veled; ha azonnali veszélyben vagy, tárcsázd a 112-t.
+Mit nem tud ez a fejezet? Három mondatból nem lesz árnyalt portré, ráadásul egyetlen válaszadási alkalom rossz napot is rögzíthet. Szakértő nem olvasta át, a magyar szöveg ellenőrizetlen, a tartományok saját megállapodások. A lelkesedés sem érdem, sem diagnózis. Ha az energiád hetek óta tartósan elfogyott, vagy a lendület kontrollálhatatlanul túlszalad, keress fel háziorvost vagy pszichológust. Ha az estéid elviselhetetlenül nehezek, a 116-123-as Lelki Elsősegély vonal beszél veled; ha azonnali veszélyben vagy, tárcsázd a 112-t.

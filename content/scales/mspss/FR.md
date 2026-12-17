@@ -14,7 +14,7 @@ updated: 2026-12-16
 
 [példa] Jó híred van, és egyből három barátodnak is írsz róla, mindenki visszaír. Amikor viszont egy hónapja nyomaszt valami, ugyanezeknek a barátoknak csak annyit mondasz, hogy minden rendben.
 
-[modell] A „barátok” alskála négy állításból áll: tényleg igyekeznek-e a barátaid segíteni, számíthatsz-e rájuk, ha rosszra fordulnak a dolgok, elmondhatod-e nekik, ami jó, és ami fáj, és beszélhetsz-e velük a gondjaidról. A válaszok egytől hétig mennek, az eredmény négy válasz egyszerű átlaga. A „barát” bármilyen nem családi, nem párkapcsolati közeli ember lehet.
+[modell] A „barátok” alskála négy állításból áll: tényleg igyekeznek-e a barátaid segíteni, számíthatsz-e rájuk, ha rosszra fordulnak a dolgok, elmondhatod-e nekik, ami jó, és ami fáj, és beszélhetsz-e velük a gondjaidról. A válaszok egytől hétig mennek, az eredmény négy válasz egyszerű átlaga. A skála a „barát” fogalmát nem határozza meg; itt helyi értelmezésként bármilyen nem családi, nem párkapcsolati közeli embert értünk alatta.
 
 [magyarázat] A skála a barátsággal kapcsolatos észlelt támogatásodat rögzíti. Azt nem mutatja meg, hányan vannak a barátaid, milyen gyakran találkoztok, és te mit adsz nekik. Egy-két bizalmas barát és egy tágabb baráti kör egyaránt adhat magas vagy alacsony pontszámot.
 
@@ -22,9 +22,9 @@ updated: 2026-12-16
 
 ## Mit mér a skála, és mit nem {d}
 
-Az MSPSS-t Zimet és mtsai (1988) dolgozták ki, és három forrásra bontották a támogatást, köztük a barátokéra. A későbbi mintákon kiderült, hogy a tételek stabilan három csoportra oszlanak (Zimet és mtsai, 1990), egy egyetemistákon végzett vizsgálat ráadásul nem talált jelet arra, hogy a válaszokat a társas kívánatosság torzítaná (Dahlem és mtsai, 1991).
+Az MSPSS-t Zimet és mtsai (1988) dolgozták ki, és három forrásra bontották a támogatást, köztük a barátokéra. A későbbi mintákon kiderült, hogy a tételek stabilan három csoportra oszlanak (Zimet és mtsai, 1990), egy 154 hallgatón végzett vizsgálat ráadásul nem talált jelet arra, hogy a válaszokat a társas kívánatosság torzítaná (Dahlem és mtsai, 1991).
 
-A barátok alskála a megbízhatóságról és a megoszthatóságról szól. Nem méri a barátságok számát, mélységét vagy tartósságát, az online és az élő kapcsolatot nem választja szét. Nem tudom, hogy létezik-e magyar mintán validált változat; sávhatárt az eredeti szövegből nem tudtam ellenőrizni, ezért ilyet nem alkalmazunk.
+A barátok alskála a megbízhatóságról és a megoszthatóságról szól. Nem méri a barátságok számát, mélységét vagy tartósságát, az online és az élő kapcsolatot nem választja szét. A PsycTESTS adatbázisban szerepel az MSPSS magyar változata (Papp-Zipernovszky, Kékesi és Jámbori, 2017-es rekord), de a validálási közleményt nem tudtuk ellenőrizni, az itteni tételszöveg pedig nem ebből, hanem helyi fordításból készült. Sávhatárt az eredeti szövegből nem tudtunk ellenőrizni, ezért ilyet nem alkalmazunk.
 
 ## Hogyan működik {d}
 
@@ -33,6 +33,8 @@ A barátok alskála a megbízhatóságról és a megoszthatóságról szól. Nem
 [modell] Lakey és Orehek (2011) elmélete szerint a barátok szabályozó hatása a hétköznapi együttlétekben is megjelenhet: egy közös séta, egy vicc vagy egy mindennapi beszélgetés is rendezheti a hangulatot, anélkül hogy a nehézségről szólna. Eszerint a „számíthatok rájuk” érzés nem kizárólag a megoldott problémákból épül.
 
 [magyarázat] Uchino (2009) szerint külön érdemes kezelni, mit érzékelsz támogatásnak, és mit kapsz ténylegesen: eltérő előzményeik és mechanizmusaik lehetnek. Ezért a magas barátpontszám nem jelenti automatikusan, hogy sok segítséget kaptál is.
+
+[magyarázat] Az online és a távolsági barátság is lehet támogató: egy üzenetváltás, egy közös játék vagy egy videóhívás is adhat azt az érzést, hogy számíthatsz valakire. Az MSPSS nem különbözteti meg, hogy a barátot élőben vagy online éred el, ezért a pontszámból ez nem derül ki. Ha az a kérdés, hogy az online kapcsolat „számít-e”, a saját tapasztalatod a mérvadó: mennyire érzed, hogy számíthatsz rá.
 
 ## Honnan alakulhat ki {d}
 
@@ -57,25 +59,35 @@ Egy sikeres vagy kudarcos esemény után, születésnapon, hosszabb közös szü
 
 ## Életterületek
 
-**Párkapcsolat:** a barátok külön támogatást adhatnak a párkapcsolat mellett, főleg konfliktusnál. **Munka:** a munkahelyi barátság segít, de nehéz is lehet, ha a téma a munkáról szól. **Család:** a barátok gyakran kiegészítik a családi támogatást. **Közösség:** csoportok, sport vagy hobbi barátságot is hozhat, amit az MSPSS nem különböztet meg a többitől.
+**Párkapcsolat.** A barátok külön támogatást adhatnak a párkapcsolat mellett, főleg konfliktusnál: van, amit könnyebb egy barátnak elmondani, mint a párnak.
+
+**Munka.** A munkahelyi barátság segít, de nehéz is lehet, ha a téma a munkáról szól. Például egy kolléga, akivel ebédelsz, nem biztos, hogy ugyanaz, akinek a főnökkel kapcsolatos aggodalmadat is elmondod.
+
+**Család.** A barátok gyakran kiegészítik a családi támogatást, és ott is megoszthatsz dolgokat, ahol a családban ez nehéz.
+
+**Közösség.** Csoportok, sport vagy hobbi barátságot is hozhat, például egy futóklub vagy egy kórus, amit az MSPSS nem különböztet meg a többitől.
 
 ## Erősségek és vakfoltok
 
-Magas átlagnál a barátok erőforrást jelentenek, és a közös idő önmagában is jót tehet. A vakfolt, hogy az elégedettség mögött lehet felszínesség: mindenkivel jóban vagy, de senkivel nem mélyen. Alacsonyabb átlagnál erősség a függetlenség és a magabiztos egyedüllét; a vakfolt, hogy észrevétlenül kihagyhatod azokat a kapcsolatokat, amelyek mélyülhetnének.
+Magas átlagnál a barátok erőforrást jelentenek, és a közös idő önmagában is jót tehet. A vakfolt, hogy az elégedettség mögött lehet felszínesség: mindenkivel jóban vagy, de senkivel nem mélyen.
 
-[magyarázat] A barátok alskála négy állítása a baráti kör felől érkező támogatásról szól: a segítségről, az érzelmi támaszról, a bajban való számíthatóságról és arról, hogy a barátokkal meg lehet-e beszélni a gondokat. Ez a szám a saját észleleted, nem a barátságaid értékelése. Aki sok emberrel tartja a kapcsolatot, az is érezheti úgy, hogy nincs, akire számíthat, és aki kevesekkel, az is érezheti elégnek.
+[magyarázat] Alacsonyabb átlagnál lehet, hogy a függetlenség vagy az egyedüllét komfortja is jelen van, de ez csak feltevés, és az alacsony észlelt támogatást nem kisebbíti: ha hiányérzet van mögötte, az komolyan veendő. A vakfolt, hogy észrevétlenül kihagyhatod azokat a kapcsolatokat, amelyek mélyülhetnének.
 
 [kérdés] Kik azok a barátaid, akikhez a legkönnyebb fordulnod egy rossz nap után, és mikor kerestél meg valakit utoljára ilyen céllal?
 
 ## Megkülönböztetés
 
+**Barátok, család és jelentős másik.** Az mspss.FA és az mspss.SO ugyanazon az 1–7 skálán, ugyanazzal az eszközzel, négy-négy tétellel készül, ezért a három alskála átlaga összevethető: ha a barátoké alacsonyabb, mint a családé vagy a jelentős másiké, az azt jelzi, hogy az észlelt támogatásod nem egyenletesen oszlik meg a három forrás közt. Ez nem jelenti, hogy az egyik forrás „jobb”, csak azt, hogy hol érzed erősebbnek.
+
 **Barátok és barátok száma.** Az MSPSS nem a kapcsolatok mennyiségét számolja. **Barátok és szociális szorongás.** A BFNE-II az ítélettől való félelmet méri; ez gátolhatja a nyílást, de nem azonos a támogatás észlelésével. **Barátok és magány.** A hiányérzetet az UCLA-3 kérdezi; baráti támogatás mellett is lehet magányos valaki, főleg ha egy fontos kapcsolat nincs jelen.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-A három leírás a hétfokozatú skála egyenlő harmadaihoz kötődik. Ez saját, tájékozódó felosztás, nem irodalmi határérték.
+A három leírás a hétfokozatú skála egyenlő harmadaihoz kötődik: legfeljebb 3,0, 3,0 fölött legfeljebb 5,0, illetve 5,0 fölött. Ez saját, helyi, tájékozódó felosztás, nem irodalmi határérték.
 
 **Alacsonyabb átlag:** a barátaidra most kevéssé érzed, hogy számíthatsz, vagy kevés ilyen kapcsolatod van. **Közepes átlag:** van, akire számíthatsz, de nem minden helyzetben vagy nem mindenkire. **Magasabb átlag:** a barátaidra támaszkodhatsz, és a nehézségeidet is meg tudod osztani velük.
+
+Két konkrét példa: a 3,0 azt jelenti, hogy a négy állításra átlagosan a „kissé nem értek egyet” válaszon állsz, vagyis a barátaidra most kevéssé érzed, hogy számíthatsz; a 6,5 azt, hogy szinte mindenre az „erősen” vagy „nagyon erősen egyetértek” a válaszod. Egyik sem a barátságaid minőségét minősíti: azt jelzi, hogy te mennyire érzed elérhetőnek a támogatást.
 
 ## Esetek
 
@@ -83,7 +95,7 @@ Réka, Péter és Ági kitalált alakok, akik más-más életszakaszban vannak.
 
 ### Réka, 31 éves, nemrég anyává lett
 
-Réka átlaga 3,0. A gyerek születése óta a barátai ritkábban jelentkeznek, és ő sem mer terhelni senkit.
+Réka átlaga 3,0. A gyerek születése óta a barátai ritkábban jelentkeznek, és ő sem mer terhelni senkit. Ha az elszigeteltség mellé tartós szomorúság vagy kimerültség is társul, a védőnővel vagy a háziorvossal is érdemes beszélnie.
 
 > „Biztosan ők is fáradtak, nem akarom még én is nyaggatni őket.”
 > „Mi lenne a legkisebb dolog, amiben egyik barátod segíthetne?”
@@ -111,7 +123,7 @@ Péter átlaga 6,5. Sok barátja van, de a munkahelyi nehézségeiről senkinek 
 ## Kommunikációs példák
 
 - Barátnak: „Hiányzik a hangod. Beszélhetnénk a héten egy kicsit?”
-- Magadnak: „Az őszinteség kockázat, de a barátság akkor mélyül, ha engedjük.”
+- Magadnak, ehelyett: „Úgysem értenék meg.” Próbáld így: „Megpróbálom elmondani, és megnézem, hogyan reagál.”
 - Ha ritkán jelentkezik: „Örülnék, ha gyakrabban beszélnénk. Neked mi lenne jó ritmus?”
 
 ## Gyakorlatok
@@ -132,7 +144,7 @@ Ha egy feladat inkább elbúsít, hagyd félbe, és fordulj valakihez.
 
 ### 4. Az őszinte mondat
 
-*Mire jó:* a mélyülés megpróbálására. *Mennyi:* tíz perc. Mondj el egy barátnak egy valódi, nem könnyű dolgot a mai napodról.
+*Cél:* a mélyülés megpróbálása. *Időigény:* tíz perc. Mondj el egy barátnak egy valódi, nem könnyű dolgot a mai napodról.
 
 ## Mikor érdemes segítséget kérni?
 
@@ -142,4 +154,4 @@ Ha a barátok hiánya vagy a visszahúzódás hetek óta kedvetlenséget, alvás
 
 [kutatás] A barátok alskála hátterét a skála alapcikke és két követő vizsgálat adja (Zimet és mtsai, 1988, 1990; Dahlem és mtsai, 1991). A társas kapcsolatok és a halálozás összefüggését Holt-Lunstad és mtsai (2010) metaanalízise mutatja be. Az észlelt és a kapott segítség szétválasztását Uchino (2009) javasolja, a mindennapi együttlétek hatását pedig Lakey és Orehek (2011) elmélete magyarázza. A tételek angol szövege Goulart és mtsai (2026) táblázatából, a válaszfokozatok Hayat és mtsai (2026) leírásából egyeztetett.
 
-Nem tudtam ellenőrizni a magyar fordítás érvényességét, az alapcikk szövegét és a sávhatárokat. Az eredmény nem diagnózis, és nem helyettesíti a beszélgetést.
+Nem tudtuk ellenőrizni a magyar fordítás érvényességét, az alapcikk szövegét és a sávhatárokat. Az eredmény nem diagnózis, és nem helyettesíti a beszélgetést.

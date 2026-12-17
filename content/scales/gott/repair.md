@@ -24,15 +24,15 @@ updated: 2026-12-15
 
 Öt, 1–5 között értékelhető állításból áll, fordított tétel nincs. Az első azt kérdezi, képes-e valamelyikőtök vita közben enyhíteni a feszültséget (humorral, érintéssel, bocsánatkéréssel). A második arról szól, megálltok-e és szünetet tartotok-e, ha elfajul a vita. A harmadik a te fogadókészségedre kérdez rá: elfogadod-e a párod békülési gesztusait. A negyedik szerint vita után vissza tudtok-e találni egymáshoz, az ötödik pedig azt, hogy vállalod-e a felelősséget a rád eső részért.
 
-A kérdőív tehát nem méri, hogy a javítási kísérletek célba érnek-e, és azt sem, hányszor próbálkozik a másik. Nem derül ki belőle, ki kezdeményez inkább, és az sem, hogy a javítás őszinte-e, vagy csak a vita lezárása. A tételek a Gottman-modell elemeit követő, helyi változat; nem az eredeti, szerzői jogvédett eszköz, a magyar változat validációját nem találtam.
+A kérdőív nem méri, hogy a javítási kísérletek célba érnek-e, és azt sem, hányszor próbálkozik a másik. Nem derül ki belőle, ki kezdeményez inkább, és az sem, hogy a javítás őszinte-e, vagy csak a vita lezárása. A tételek a Gottman-modell elemeit követő, helyi változat; nem az eredeti, szerzői jogvédett eszköz, a magyar változat validációjáról nem tudunk.
 
 ## Hogyan működik {d}
 
 [modell] A javítási kísérlet minden olyan szó vagy mozdulat, amely a vita közben megakadályozza a feszültség elszabadulását: egy tréfa, egy „bocs, ezt másképp akartam mondani”, egy rövid szünet. Működése attól függ, hogy a másik fel tudja-e fogadni, és ez a fogadókészség a kapcsolat előző napjaitól sem független.
 
-[kutatás] Gottman és Levenson egyik vizsgálatában a pároknak a vita után egy kellemes beszélgetést is folytatniuk kellett. A kutatók szerint a válást négy éven belül 82,6 százalékos pontossággal tudták jelezni a konfliktusbeszélgetés, és 92,7 százalékos pontossággal a pozitív „visszapattanás” beszélgetés érzelmi adataiból. Gottman és Tabares kísérletében 94 pár vett részt, és a rövid beavatkozásoknak (dicséret, illetve kritika) nem volt főhatása az érzelmi légkörre; az számított, ahogyan a pár a beavatkozást értelmezte.
+[kutatás] Gottman és Levenson egyik vizsgálatában a pároknak a vita után egy kellemes beszélgetést is folytatniuk kellett. A kutatók szerint a válást négy éven belül 82,6 százalékos pontossággal tudták jelezni a konfliktusbeszélgetés, és 92,7 százalékos pontossággal a pozitív „visszapattanás” beszélgetés érzelmi adataiból. Gottman és Tabares kísérletében 94 pár vett részt, és a két rövid beavatkozásnak (dicséret, illetve kritika) nem volt főhatása a vita érzelmi légkörére a kontrollcsoporthoz képest. Az előzetes érzelmi légkör és a házassági elégedettség viszont jelezte, hogyan értelmezték a párok a beavatkozást.
 
-[magyarázat] Ebből az következik, hogy a javítás nem technika, hanem értelmezés is: ugyanaz a gesztus megkönnyebbülés vagy sértés lehet. A pontossági százalékok az eredeti mintára vonatkoznak, nem általánosítható előrejelzések, és nem egyes emberekről szólnak.
+[magyarázat] Ez arra utalhat, hogy a javítás nem pusztán technika, hanem értelmezés is: ugyanaz a gesztus megkönnyebbülés vagy sértés lehet. Fontos, hogy a Gottman–Tabares vizsgálat a konfliktus rövid megszakítását vizsgálta, nem a javítási kísérleteket, ezért a következtetés óvatos. A pontossági százalékok az eredeti mintára vonatkoznak, nem általánosítható előrejelzések, és nem egyes emberekről szólnak.
 
 ## Honnan alakulhat ki {d}
 
@@ -68,11 +68,11 @@ A javítás legnehezebb ott, ahol sok az összekuszált téma (pénz, rokonok, h
 
 **Párkapcsolat.** A javításnak itt van a leglátványosabb szerepe, de a szokások a hétköznapi apróságokban formálódnak.
 
-**Szülő és gyerek.** Itt is van kibékülés, és a felnőtt dolga az első lépés.
+**Szülő és gyerek.** Itt is van kibékülés, és a felnőtt dolga az első lépés. Például egy kiabálós este után másnap reggel: „Tegnap túl hangos voltam, sajnálom. Ami fontos volt, azt még megbeszéljük.” A gyerek ebből tanulja, hogy a vita után vissza lehet térni egymáshoz.
 
-**Munkahely.** Egy kényes megbeszélés után egy rövid „rendben vagyunk?” hasonló szerepet tölt be.
+**Munkahely.** Egy kényes megbeszélés után egy rövid „rendben vagyunk?” hasonló szerepet tölt be. Kollégák közt gyakran egy szakmai mondat („Ebben igazad volt, javítom”) a legtermészetesebb javítás.
 
-**Barátság.** Barátoknál a javítás gyakran elmarad, ezért a kapcsolat némán elhalványul.
+[magyarázat] **Barátság.** Barátoknál a javítás időnként elmarad, ezért a kapcsolat némán elhalványulhat. Egy rövid üzenet („Gondolkodtam azon a beszélgetésen, hiányzol”) sokszor elég az újrakezdéshez.
 
 ## Erősségek és vakfoltok
 
@@ -80,7 +80,7 @@ A javítás legnehezebb ott, ahol sok az összekuszált téma (pénz, rokonok, h
 
 *Magasabb javítás vakfoltjai.* A gyors békülés elfedheti a valódi problémát; ha mindig te engedsz, nem javítás, hanem alkalmazkodás lehet.
 
-*Alacsonyabb javítás erősségei.* Kitartás a saját álláspont mellett, lassú, alapos feldolgozás.
+[magyarázat] *Alacsonyabb javítás erősségei.* Lehet, hogy ilyenkor a saját álláspont melletti kitartás vagy a lassabb feldolgozás is erősség, de ezt a pontszám nem mutatja meg.
 
 *Alacsonyabb javítás vakfoltjai.* Hosszan tartó sértődés, lezáratlan viták felgyülemlése, a másik gesztusainak félreolvasása.
 
@@ -132,6 +132,8 @@ Márk vita után napokig hallgat, mert úgy érzi, nem kellene ő kezdeményezze
 
 Márk megtanulja, hogy nem kell mindent megoldania, elég, ha szól: „Még gondolkodom, de nem haragszom.”
 
+A második napon a barátnője már hozott neki egy teát, Márk viszont szó nélkül félretolta. A barátnője legközelebb nem próbálkozott. Az elutasított javítás ára, hogy a másik fél kevésbé mer közeledni. Márk később így mondta ki: „Köszönöm a teát. Még nem tudok beszélni, de jólesett.” Így a gesztus nem veszett el, a határ is megmaradt.
+
 [kérdés] Mit mondanál egy vita utáni hallgatás megtöréséhez?
 
 ### Zsófi, 38 éves, könyvelő
@@ -176,9 +178,9 @@ Beszéljétek meg nyugodt időben, milyen szót vagy gesztust használtok, és m
 
 *Cél:* a másik gesztusának befogadása. *Idő:* két hét.
 
-Figyeld meg, mikor utasítod el a másik tréfáját vagy érintését, és próbáld meg legalább egyszer elfogadni.
+Figyeld meg, mikor utasítod el a másik tréfáját vagy érintését, és próbáld meg legalább egyszer elfogadni, ha biztonságban érzed magad.
 
-*Vigyázz:* ha a gesztus számodra bántó, mondd ki, hogy nem esik jól.
+*Vigyázz:* ha a gesztus számodra bántó, vagy a kapcsolatban félsz, kontrollt vagy megaláztatást élsz át, ne fogadj el semmit kötelességből; mondd ki, hogy nem esik jól, vagy hagyd ki a gyakorlatot.
 
 ### 4. Heti rövid visszatekintés
 
@@ -190,7 +192,7 @@ Nézzétek át, melyik vita maradt nyitva, és mi segítene lezárni.
 
 ## Mikor érdemes segítséget kérni?
 
-Ahol a vita mögött fenyegetés, kényszer, kontroll vagy bántalmazás áll, ott nem a jobb javítás a megoldás: ez biztonsági ügy. Mondd el egy bizalmas személynek vagy szakembernek, hívd a 116-123-as Lelki Elsősegélyt, ha pedig most van veszélyben az életed vagy a testi épséged, a 112-t. Tartós, kibékíthetetlen feszültségnél párterapeuta vagy pszichológus segíthet.
+Ahol a vita mögött fenyegetés, kényszer, kontroll vagy bántalmazás áll, ott nem a jobb javítás a megoldás: ez biztonsági ügy. Gyanús jel, ha félsz a párod haragjától, ha ellenőriz, elszigetel a barátaidtól, megaláz, vagy a „béke” ára mindig az, hogy te engedsz és hallgatsz. Ilyenkor a háziorvos, a családsegítő vagy a rendőrség (112) tud áldozatsegítő szolgálathoz irányítani. Mondd el egy bizalmas személynek vagy szakembernek, hívd a 116-123-as Lelki Elsősegélyt, ha pedig most van veszélyben az életed vagy a testi épséged, a 112-t. Tartós, kibékíthetetlen feszültségnél párterapeuta vagy pszichológus segíthet.
 
 ## Szakirodalom és korlátok {d}
 
