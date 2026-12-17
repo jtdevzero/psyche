@@ -14,7 +14,7 @@ updated: 2026-12-15
 
 [példa] A csörgő ébresztő reggel hatkor két ember számára két külön világot jelent. Az egyik már fél órája ébren van, és friss. A másik úgy érzi, mintha éjszaka lenne, és a kávé is csak lassan hat. Délután a szerepek felcserélődnek.
 
-[modell] A Horne–Östberg-féle kérdőív (MEQ) azt kérdezi, mikor szeretnél aludni, mikor érzed magad a legéberebbnek, és mikor lennél a legjobb formában, ha te dönthetnél. A tizenkilenc kérdés összege 16 és 86 közé esik: a magasabb érték reggelibb, az alacsonyabb esti hajlamot jelent. Közepe tájt vagy a köztes típusnál.
+[modell] A Horne–Östberg-féle kérdőív (MEQ) azt kérdezi, mikor szeretnél aludni, mikor érzed magad a legéberebbnek, és mikor lennél a legjobb formában, ha te dönthetnél. A tizenkilenc kérdés összege 16 és 86 közé esik: a magasabb érték reggelibb, az alacsonyabb esti hajlamot jelent. Közepe tájt vagy a köztes típusnál. A kategóriahatárok közelében 1–2 pont nem jelent típusváltást, és egy önbeszámoló pontszám két kitöltés között is ingadozhat néhány pontot.
 
 [magyarázat] Ez egy preferencia, nem érdem és nem hiba. Nem azt mondja meg, mennyire vagy fegyelmezett, hanem azt, hogy a napod melyik szakaszában működsz természetesen jobban. Ha a kötelezettségeid nem illenek ide, érdemes ezt tudni.
 
@@ -34,9 +34,9 @@ A skála nem alvászavart, nem ébrenléti zavart és nem a ténylegesen kialaku
 
 [kutatás] Adan és munkatársai áttekintése szerint a cirkadián tipológia összefügg az alvás-ébrenléti ciklussal, a testhőmérséklettel, a kortizollal és a melatoninnal, és a kutatók a személyiségjegyekkel és a pszichiátriai tünetekkel való kapcsolatát is áttekintették, módszertani korlátokat is jelezve.
 
-[kutatás] Jones és munkatársai 128 266 brit személy önbevallásán végzett, genomszintű vizsgálata több genetikai változatot talált a korai-késői típushoz kötve, vagyis a hajlam részben öröklött.
+[kutatás] Jones és munkatársai 128 266 brit személy önbevallásán (egyetlen, reggeli vagy esti típusra rákérdező kérdésen, nem a MEQ-n) végzett, genomszintű vizsgálata tizenhat genetikai változatot talált a kronotípushoz kötve, vagyis a hajlam részben öröklött.
 
-[magyarázat] Ez azt jelenti, hogy a kronotípus nem pusztán szokás, és nem lehet akarattal tetszés szerint átkapcsolni. A kor és az életszakasz mégis alakítja: fiatal felnőttkorban gyakoribb az esti hajlam.
+[magyarázat] Ez nem jelenti azt, hogy semmit sem lehet igazítani: az örökletes hajlam mellett a fény, a rutin és az életkor is alakítja a preferenciát, és a kor is eltolja a kronotípust (Adan és munkatársai áttekintése az életkort is a befolyásoló tényezők között tárgyalja), ezért a kategóriahatárokat nem szabad mereven venni. Fiatal felnőttkorban gyakoribb az esti hajlam.
 
 ## Honnan alakulhat ki {d}
 
@@ -44,7 +44,7 @@ A pontszámból nem derül ki, hogy a preferenciád mitől alakult ki. Több té
 
 [modell] Szerepe lehet az örökletes hajlamnak, az életkornak, a fényexpozíciónak és a mindennapi rutinnak. Aki sok évig kényszerű korai kelésben élt, annak a megélt preferenciája is elmozdulhat. A munkarend, a gyerekek vagy a tanulmányok pedig elnyomhatják a természetes hajlamot.
 
-[kutatás] Wittmann és munkatársai 501 önkéntesen azt találták, hogy a munkanapi és szabadnapi alvásidő közti eltérés, az úgynevezett társas jetlag, a késői típusoknál volt a legnagyobb, a legerősebb összefüggés pedig a késői típusok gyakoribb dohányzása volt; a szerzők ezt inkább a társas jetlag, mint maga a típus következményének tartották.
+[kutatás] Wittmann és munkatársai 501 önkéntesen azt találták, hogy a munkanapi és szabadnapi alvásidő közti eltérés, az úgynevezett társas jetlag, a késői típusoknál volt a legnagyobb; a kronotípus és a dohányzás közti összefüggést találták a leglátványosabbnak, a késői típusoknál volt gyakoribb a dohányzás. A szerzők ezt valószínűleg a társas jetlag, nem pusztán a típus következményének tartották.
 
 [magyarázat] Ezek társas és biológiai tényezők keveredései. A kérdőív pontszáma nem árulja el, milyen gyerekkori vagy családi háttér áll mögötte, és ilyet nem is kell keresni.
 
@@ -52,7 +52,7 @@ A pontszámból nem derül ki, hogy a preferenciád mitől alakult ki. Több té
 
 A kronotípus körül a legtöbb feszültség a függetlenség és a megfelelés között alakul: a belső óra egyet mond, a társas elvárás mást. A kielégítetlen szükséglet ilyenkor a pihenés és az, hogy az emberre ne mint lustára vagy túl korán kelőre nézzenek.
 
-A belső konfliktus: „Ilyenkor kellene teljesítenem” és „Most lennék a legjobb”. Az idő múlásával a két hang között feszülés alakulhat ki, amely fáradtságot és önváddal terhelt reggeleket hozhat.
+A belső konfliktus: „Ilyenkor kellene teljesítenem” és „Most lennék a legjobb”. Idővel a két hang között feszültség alakulhat ki, és a reggelek önváddal indulhatnak.
 
 ## Tipikus automatikus gondolatok
 
@@ -71,7 +71,7 @@ A feszültség a hétfő reggeli korai órákban, az éjszakai műszakoknál, az
 
 [modell] A kör: későn fekszel, korán kelsz, alvásdeficit keletkezik, a hétvégén pótolod, ezzel a hétfői beállás megint nehéz. A kerék a késői típusoknál különösen könnyen forog.
 
-[kutatás] Henderson és munkatársai hét vizsgálatot áttekintő szisztematikus áttekintése szerint a társas jetlag és a mentális egészség kapcsolata fiatalok körében nem egyértelmű, bár depresszióval vannak összefüggések, főleg nőknél és magas szélességi fokokon.
+[kutatás] Henderson és munkatársai hét vizsgálatot áttekintő szisztematikus áttekintése szerint a társas jetlag és a mentális egészség kapcsolata fiatalok körében nem egyértelmű, az eredmények ellentmondásosak voltak, de a klinikai és a szezonális depresszióval találtak összefüggést, női résztvevőknél és a magas szélességi fokú régiókban.
 
 [magyarázat] A kutatás tehát óvatosságra int: nem állítható, hogy a késői típus önmagában rosszabb lelki állapotot jelentene.
 
@@ -80,6 +80,8 @@ A feszültség a hétfő reggeli korai órákban, az éjszakai műszakoknál, az
 **Párkapcsolat.** Ha az egyik fél reggeli, a másik esti, a közös idő a nap közepére esik. Érdemes ezt előre megbeszélni, mert könnyen sérelemmé válik.
 
 **Munka.** A rugalmas munkaidő sokat segít. A tanuláshoz, a fontos megbeszélésekhez a saját csúcsidőszakod a legjobb.
+
+**Tanulás.** Fiatal felnőttkorban gyakoribb az esti hajlam, miközben az iskolák és egyetemi órák sokszor reggel kezdődnek. Hogy ez miként hat a jegyekre, azt itt nem állítjuk (nem vettünk át rá forrást): a saját tapasztalatod a mérvadó, például hogy mikor tanulsz a legjobban.
 
 **Testi egészség.** Az alváshiány hosszabb távon az egészségre is kihathat; tartós álmatlanságot orvossal érdemes megbeszélni.
 
@@ -109,7 +111,7 @@ A tartományok a MEQ szokásos öt kategóriáját követik, de ez itt csak olva
 
 **Köztes tartomány.** Rugalmasabban igazodsz, ezt a mintát gyakran látni.
 
-**Esti tartomány.** A késő délután és az este az erősebb szakaszod. A kora reggeli kötelezettségek nehezebbek, ha lehet, tegyél a fontos feladatokat később.
+**Esti tartomány.** A késő délután és az este az erősebb szakaszod. A kora reggeli kötelezettségek nehezebbek; ahol van mozgástered, a fontos feladatot tedd későbbre, de a vizsgát, a műszakot és a megbeszélt időpontokat nem te rendezed át. Álmosan ne vezess, és éjszakai vagy hajnali műszakban különösen ügyelj arra, hogy a hazaút előtt pihenj: ha elbóbiskolsz, állj meg és aludj egyet.
 
 ## Esetek
 
@@ -141,7 +143,7 @@ Katalin hajnali háromkor kel, és a nap végén gyakran fáradt. Pihenőnap-reg
 > „Nem tudok aludni, a testem így szokta meg.”
 > „Akkor használd ki a korai csendet.”
 
-Katalin szombaton hat órakor sétál egyet, délután pedig szundít.
+Katalin szombaton hat órakor sétál egyet, délután pedig szundít. Ügyel a rendszeres alvásra is, időben fekszik, és ha tartósan nem pihen ki, megbeszéli az orvosával.
 
 Mi látszik ebből? A rögzült ritmust nem harcolta le, hanem beépítette a pihenésbe.
 
@@ -163,7 +165,7 @@ Mi látszik ebből? A kérdés nem az volt, ki a „helyes”, hanem hogy mire v
 
 [kérdés] Mikor szeretnél igazán együtt lenni valakivel?
 
-**Közös szál.** Mindhárom esetben a ritmus megértése, nem a megváltoztatása hozott könnyebbséget.
+**Közös szál.** Ebben a három kitalált esetben a ritmus megértése hozott könnyebbséget; ez nem általános szabály, mert mindig számít, mennyire hajlítható a munkarend és mennyit alszol.
 
 ## Kommunikációs példák
 
@@ -174,7 +176,7 @@ Mi látszik ebből? A kérdés nem az volt, ki a „helyes”, hanem hogy mire v
 
 ## Gyakorlatok
 
-A következő négy gyakorlat önmegfigyelés, nem kezelés. Ha tartós alvászavar, erős fáradtság vagy nyomott hangulat áll fenn, kérj orvosi vagy szakmai segítséget, ne próbálkozz egyedül.
+A következő öt gyakorlat önmegfigyelés, nem kezelés. Ha tartós alvászavar, erős fáradtság vagy nyomott hangulat áll fenn, kérj orvosi vagy szakmai segítséget, ne próbálkozz egyedül.
 
 ### 1. Energiagörbe
 
@@ -200,7 +202,15 @@ Mondd el valakinek a napod legjobb részét, és kérdezd meg az övét.
 
 *Vigyázz:* nem kell mindenben egyeznetek.
 
-### 4. A hétvégi eltérés megfigyelése
+### 4. Fény és ébredési idő (önmegfigyelés)
+
+*Cél:* észrevenni, mit hoz a rendszeres ritmus. *Idő:* két hét.
+
+Próbáld ki, hogy két héten át hétköznap és hétvégén nagyjából ugyanakkor kelsz, és ébredés után fél órát természetes fényen töltesz. Jegyezd fel az éberségedet (1–10) és az elalvás idejét.
+
+*Vigyázz:* ez önmegfigyelés, nem kezelés, és nem állítjuk, hogy hat; ha tartós alvászavarod van, orvosi kérdés. Ha álmos vagy, ne vezess.
+
+### 5. A hétvégi eltérés megfigyelése
 
 *Cél:* a társas jetlag észrevétele. *Idő:* két hét.
 
@@ -214,6 +224,6 @@ Ha hetek óta nehezen alszol el, éjszaka többször felébredsz, nappal alig b�
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Forrásaim: az eredeti Horne–Östberg-közlemény, a magyar változat vizsgálata (Zavecz és mtsai), a cirkadián tipológia áttekintése (Adan és mtsai), a társas jetlagről szóló vizsgálat (Wittmann és mtsai) és fiatalokról szóló áttekintés (Henderson és mtsai), valamint egy genomszintű vizsgálat (Jones és mtsai).
+[kutatás] Források: az eredeti Horne–Östberg-közlemény, a magyar változat vizsgálata (Zavecz és mtsai), a cirkadián tipológia áttekintése (Adan és mtsai), a társas jetlagről szóló vizsgálat (Wittmann és mtsai) és fiatalokról szóló áttekintés (Henderson és mtsai), valamint egy genomszintű vizsgálat (Jones és mtsai).
 
 Ezek csoportátlagok, jórészt önbeszámolók, az okokat nem döntik el. Az oldal helyi változatot használ, a tartományok olvasási segédletek, és a MEQ nem diagnosztikai eszköz. Az eredmény nem alvászavar-szűrés.

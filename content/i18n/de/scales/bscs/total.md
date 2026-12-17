@@ -17,11 +17,9 @@ Die Zahl ist keine Charakterbewertung und zeigt nicht, ob du ein guter oder schl
 
 Die dreizehn Sätze decken mehrere Bereiche ab: dem Reiz widerstehen („Ich widerstehe Versuchungen gut“), schlechte Gewohnheiten ablegen, Konzentration, die Arbeit für langfristige Ziele und unüberlegtes Handeln. Neun Aussagen sind umgepolt, zum Beispiel „Ich bin faul“ oder „Ich wünschte, ich wäre disziplinierter“, sodass ein hoher Durchschnitt immer stärkere Selbstkontrolle bedeutet.
 
-Die Skala kennen wir aus der Arbeit von Tangney, Baumeister und Boone. Die ursprüngliche Veröffentlichung stellte das neue Maß in zwei großen Untersuchungen vor: Sie fand gute interne Zuverlässigkeit und Retest-Reliabilität und dass höhere Selbstkontrolle mit einem besseren Notendurchschnitt, weniger berichteten seelischen Symptomen, besseren Beziehungen und weniger Essanfall- oder Alkoholproblemen einherging. Die Autoren untersuchten auch die Nachteile übermäßiger Kontrolle und fanden keine.
+[kutatás] Die Skala kennen wir aus der Arbeit von Tangney, Baumeister und Boone. Die Originalarbeit stellte das neue Maß in zwei großen Untersuchungen vor: Sie fand gute innere Konsistenz und Retest-Reliabilität und zeigte, dass höhere Selbstkontrolle mit einem besseren Notendurchschnitt, weniger berichteten psychischen Symptomen, besseren Beziehungen und weniger Essanfällen oder Alkoholproblemen einherging. Die Autoren prüften auch die Nachteile übermäßiger Kontrolle und fanden keine. Die Ergebnisse beruhen auf Fragebogen-Selbstauskünften, die Studien stützen sich auf Studierende und nichtklinische Stichproben, und ein „besserer Notendurchschnitt“ bedeutet keine bessere Leistung im Beruf.
 
-[kutatás] Die Ergebnisse beruhen auf Selbstauskunft im Fragebogen.
-
-Die ungarischen Items auf dieser Seite sind eigene Übersetzungen, inländische Validierungsdaten dazu habe ich nicht gefunden. Die 2,67 und 3,67 ergeben sich aus der Drittelung der Skala von 1 bis 5; sie dürfen nicht als fachliche Grenze genommen werden. Der Fragebogen misst nicht die Willenskraft in einer bestimmten Situation, nicht die Motivation und auch nicht, ob deine Ziele überhaupt gut für dich sind.
+Die ungarischen Aussagen auf dieser Seite sind eigene Übersetzungen, ungarische Validierungsdaten dazu haben wir nicht. Die Werte 2,67 und 3,67 sind eine Festlegung dieser Seite (sie markieren keine gleichen Drittel: die Bereiche 1–2,67, 2,67–3,67 und 3,67–5 sind unterschiedlich breit) und dürfen nicht als fachliche Grenzwerte genommen werden. Der Fragebogen misst weder den Willen in einer bestimmten Situation noch die Motivation, und auch nicht, ob deine Ziele überhaupt gut für dich sind.
 
 ## Wie es funktioniert {d}
 
@@ -29,17 +27,17 @@ Die ungarischen Items auf dieser Seite sind eigene Übersetzungen, inländische 
 
 [kutatás] In der Metaanalyse von de Ridder und Mitarbeitenden mit 102 Studien (32.648 Personen) zeigten mit Skalen gemessene Unterschiede in der Selbstkontrolle einen kleinen bis mittleren positiven Zusammenhang mit dem Verhalten. Der Zusammenhang war bei automatischem Verhalten stärker als bei bewusstem, überlegtem Verhalten und unterschied sich je nach Lebensbereich stark.
 
-[magyarázat] Das legt nahe, dass Selbstkontrolle nicht bloß Willenskraft ist, sondern dass auch Gewohnheiten und die Umgebung dazugehören. Wer gute Selbstkontrolle zu haben scheint, hält sich oft nicht mit immer größerer Anstrengung in der Spur, sondern ist weniger Versuchungen ausgesetzt.
+[magyarázat] Das legt nahe, dass Selbstkontrolle nicht bloß Willenskraft ist, sondern dass auch Gewohnheiten und Umgebung dazugehören. Eine mögliche Deutung (die Metaanalyse sagt das nicht; das Bild von Gewohnheit und Umgebung stammt aus anderer Forschung): Wer gute Selbstkontrolle zu haben scheint, hält sich oft nicht mit immer größerer Anstrengung im Griff, sondern ist weniger Versuchungen ausgesetzt.
 
-Nach den Experimenten von Tice und Mitarbeitenden gaben Menschen in schlechter Stimmung dem momentanen Impuls öfter nach (Naschen, Aufschieben), aber nicht, weil sie sich weniger hätten kontrollieren können: Wenn sie glaubten, dass sich ihre schlechte Laune sowieso nicht bessern könne, verschwand dieser Effekt. Demnach ist das Nachgeben bei einem Impuls manchmal ein Mittel, das Gefühl zu verbessern.
+[kutatás] Nach den Experimenten von Tice und Kollegen gaben Menschen in schlechter Stimmung dem Impuls des Augenblicks häufiger nach (Naschen, Aufschieben), aber nicht, weil sie sich weniger hätten kontrollieren können: Wenn sie glaubten, dass sich ihre schlechte Stimmung ohnehin nicht bessern lässt, verschwand der Effekt. Demnach ist das Nachgeben manchmal ein Mittel, das Befinden zu verbessern.
 
 ## Woher es kommen kann {d}
 
 Aus dreizehn Sätzen geht nicht hervor, woher deine Gewohnheit stammt; mehrere Wege sind möglich.
 
-[modell] Es kann sein, dass dein Temperament von vornherein eher impulsiv ist. Es kann sein, dass du dich in einer berechenbaren, konsequenten Umgebung ans Aufschieben gewöhnt hast oder dass du wenig Übung hattest, weil Erwachsene jede Regel an deiner Stelle eingehalten haben. Auch eine aktuelle Belastung kann sie senken: Schlafmangel, Stress, Burnout, anhaltende Schmerzen.
+[modell] Es kann sein, dass dein Temperament eher impulsiv ist. Es kann sein, dass du dich in einer vorhersehbaren, konsequenten Umgebung ans Aufschieben gewöhnt hast, oder dass du wenig Übung darin hattest, die Regeln selbst einzuhalten, weil andere das für dich übernommen haben. Auch aktuelle Belastung kann sie senken: Schlafmangel, Stress, Burnout, anhaltende Schmerzen.
 
-[kutatás] Moffitt und Mitarbeitende begleiteten eine Gruppe von tausend Kindern bis zum Alter von 32 Jahren. Das Maß der Selbstkontrolle in der Kindheit sagte die körperliche Gesundheit, die finanzielle Lage und Straffälligkeit im Erwachsenenalter voraus, getrennt vom Einfluss von Intelligenz und familiärem Hintergrund; in einer Stichprobe von 500 Geschwisterpaaren erging es dem Geschwister mit der niedrigeren Selbstkontrolle schlechter.
+[kutatás] Moffitt und Kollegen begleiteten eine Gruppe von tausend Kindern bis zum Alter von 32 Jahren. Die Selbstkontrolle in der Kindheit sagte die körperliche Gesundheit, die finanzielle Lage und eine Vorstrafe im Erwachsenenalter voraus, unabhängig vom Einfluss von Intelligenz und familiärem Hintergrund; in einer Stichprobe von 500 Geschwisterpaaren erging es dem Geschwister mit der geringeren Selbstkontrolle schlechter.
 
 [magyarázat] Das ist ein Bild auf Gruppenebene; auf eine einzelne Person übertragen, sagt es weder etwas über dein Schicksal noch über deine Vergangenheit. Auch im Erwachsenenalter können Umgebung, Routine und Hilfe daran etwas ändern.
 
@@ -70,7 +68,7 @@ Die Kontrolle rutscht am häufigsten dann, wenn du müde, hungrig, angespannt od
 
 **Arbeit und Lernen.** Hier fallen das Aufschieben und die abschweifende Aufmerksamkeit am meisten auf.
 
-**Gesundheit.** Gewohnheiten bei Essen, Bewegung, Schlaf und Substanzkonsum. Tangney und Mitarbeitende fanden auch einen Zusammenhang mit Essanfällen und Alkoholproblemen.
+**Gesundheit.** Gewohnheiten bei Essen, Bewegung, Schlaf und Substanzgebrauch. Tangney und Kollegen fanden auch einen Zusammenhang mit Essanfällen und Alkoholproblemen. Alltägliche Beispiele für das Umgestalten der Umgebung: Naschsachen ins hohe Regal stellen oder gar nicht erst nach Hause bringen, das Handy nachts in ein anderes Zimmer legen, die Laufschuhe an die Tür stellen, statt des Abendkaffees vorbereiteten Tee. Eine Versuchung außer Sichtweite verlangt dir weniger Entscheidungen ab, besonders abends, wenn du müde bist.
 
 **Geld.** Impulskäufe und Sparen sind ein typisches Spiel von Impuls und Ziel.
 
@@ -82,23 +80,23 @@ Die Kontrolle rutscht am häufigsten dann, wenn du müde, hungrig, angespannt od
 
 *Stärken.* Wer gut kontrolliert, ist oft verlässlich, ausdauernd und plant gut. Bei geringerer Selbstkontrolle gibt es oft mehr Spontaneität, Verspieltheit, Improvisationsgeschick.
 
-*Blinde Flecken.* Ein hoher Wert heißt nicht, dass du dich wohlfühlst: Hinter starrer Kontrolle kann Anspannung und Erschöpfung stehen. Die Skala weiß nicht, ob dein Ziel dir dient. Die Selbstauskunft kann verzerrt sein, und Selbstkontrolle hängt auch von der Situation ab.
+*Blinde Flecken.* Ein hoher Wert heißt nicht, dass es dir gut geht, und er ist auch keine Tugend: Bei Überkontrolle können Starrheit, fehlende Muße und Spannung in Beziehungen auftreten, auch wenn Tangney und Kollegen das in ihrer Stichprobe nicht fanden. Hinter starrer Kontrolle kann Anspannung und Erschöpfung stecken. Die Skala weiß nicht, ob dein Ziel dir dient. Selbstauskunft kann verzerrt sein, und Selbstkontrolle hängt auch von der Situation ab.
 
 ## Abgrenzung
 
 **Ausdauer (Grit).** Ausdauer ist das Eintreten für langfristige Ziele; Selbstkontrolle ist der Umgang mit momentanen Impulsen.
 
-**Impulsivität.** Impulsivität ist die schnelle Umsetzung eines Impulses in Handeln; Selbstkontrolle kann ihr Gegenteil sein, aber die mit Aufmerksamkeitsstörungen einhergehenden Schwierigkeiten untersucht diese Skala nicht.
+**Impulsivität.** Impulsivität ist die schnelle Umsetzung eines Impulses in eine Handlung. Selbstkontrolle und Impulsivität sind keine Spiegelbilder voneinander, und die Skala misst nicht die Symptome von Aufmerksamkeitsschwierigkeiten (ADHS).
 
 **Angst oder Depression.** Wenn Disziplin und Aufmerksamkeit seit Wochen zusammenbrechen, kann auch gedrückte Stimmung dahinterstehen, die ein Arzt oder eine Psychologin beurteilen kann.
 
-**Erschöpfung der Willenskraft.** Nach der Metaanalyse von Hagger und Mitarbeitenden mit 83 Studien gab es einen Effekt dahingehend, dass Menschen nach einer Aufgabe, die Selbstkontrolle erforderte, bei der nächsten schlechter abschnitten, aber die Autoren selbst bringen auch andere Erklärungen ins Spiel (Motivation, Müdigkeit). Wie groß der Effekt ist und was ihn verursacht, kann ich in diesem Kapitel nicht sicher behaupten.
+**Ego-Depletion.** Laut der Metaanalyse von Hagger und Kollegen über 83 Studien gab es einen Effekt, dass Menschen nach einer Aufgabe, die Selbstkontrolle verlangt, bei der nächsten schlechter abschnitten, und die Autoren selbst verwiesen auf die Rolle von Motivation und Müdigkeit. In einer späteren präregistrierten Replikation in 23 Laboren mit 2.141 Personen war der Effekt jedoch klein (d = 0,04), und sein Konfidenzintervall schloss die Null ein. Ob der Effekt existiert und was ihn verursacht, ist heute umstritten; nimm aus diesem Kapitel nicht mit, dass die Willenskraft ausgeht, sondern dass Umgebung und Gewohnheiten viel ausmachen.
 
 **Perfektionismus.** Strenges Regelbefolgen ist nicht dasselbe wie Selbstkontrolle.
 
 ## Niedriger, mittlerer und hoher Wert {d}
 
-Die Bereiche zieht diese Seite an den Dritteln der Skala; eine veröffentlichte Schwelle steht nicht dahinter.
+Die Bereiche zieht diese Seite nach ihrer eigenen Festlegung (2,67 und 3,67); kein veröffentlichter Grenzwert steht dahinter. Der obere Bereich ist ein recht hoher Durchschnitt, kein „besserer Mensch“.
 
 **Schwächere Selbstkontrolle (unter 2,67).** Mehr Items treffen darauf zu, dass du bei Versuchungen abrutschst. Es lohnt sich nachzusehen, wo und wann, und wie sehr deine Umgebung dich unterstützt.
 
@@ -211,10 +209,10 @@ Nach einer schweren Aufgabe steht eine vorher festgelegte kleine Belohnung zu.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 
-Ein gelegentlicher Ausrutscher ist normal. Wenn der Kontrollverlust dir aber regelmäßig Gesundheit, Geld oder Beziehungen nimmt, Essen, Trinken, Substanzkonsum oder Glücksspiel dir entgleiten oder du gedrückt bist, such einen Hausarzt, eine Psychologin und nötigenfalls eine Suchtfachperson auf. Wenn dir Gedanken an Selbstverletzung oder daran, das Leben aufzugeben, im Kopf sind, sag es noch heute jemandem; die Lelki Elsősegély (seelische Erste Hilfe) ist auch unter 116-123 (Ungarn) erreichbar, und bei unmittelbarer Gefahr ist die Nummer 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
+Ein gelegentliches Ausrutschen gehört dazu. Wenn dir der Kontrollverlust aber regelmäßig Gesundheit, Geld oder Beziehungen kostet, Essen, Trinken, Substanzgebrauch oder Glücksspiel dir aus der Hand gleiten oder du niedergeschlagen bist, such eine Hausärztin oder einen Hausarzt, eine Psychologin oder einen Psychologen und bei Bedarf eine Suchtfachkraft auf. Das gilt auch für Glücksspiel: Wenn du durch Wetten oder Spielen Geld verlierst, dich verschuldest oder es vor deinem Umfeld verheimlichst, warte nicht, bis es sich von selbst ordnet; Suchtfachleute und deine Hausärztin oder dein Hausarzt können helfen. Wenn dir Gedanken an Selbstverletzung oder daran, das Leben aufzugeben, durch den Kopf gehen, sprich noch heute mit jemandem; der Lelki Elsősegély (ungarische Krisentelefon-Nummer) ist auch unter 116-123 erreichbar, und bei unmittelbarer Gefahr lautet die Nummer 112.
 
 ## Literatur und Grenzen {d}
 
 [kutatás] Quellen: der Ursprung der Skala (Tangney et al. 2004), der Zusammenhang von Selbstkontrolle und Verhalten (de Ridder et al. 2012), die Langzeitbeobachtung der Selbstkontrolle in der Kindheit (Moffitt et al. 2011), schlechte Stimmung und Impuls (Tice et al. 2001), Erschöpfung der Willenskraft (Hagger et al. 2010). Alle auf Gruppenebene.
 
-Die ungarischen Items sind lokale Übersetzungen, ihre inländische Bestätigung ist mir nicht bekannt; die zwei Schnittpunkte sind eine Entscheidung dieser Seite. Keine Fachperson hat es durchgelesen, die Zahl ist weder eine Diagnose noch ein Urteil.
+Die ungarischen Aussagen sind lokale Übersetzungen, ihre ungarische Validierung ist nicht bekannt; die beiden Grenzwerte sind eine Entscheidung dieser Seite. Keine Fachperson hat sie durchgesehen, und die Zahl ist weder eine Diagnose noch ein Urteil.

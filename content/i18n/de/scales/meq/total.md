@@ -7,7 +7,7 @@ title: Morgens oder abends? Der Chronotyp (MEQ)
 
 [példa] Ein Wecker, der morgens um sechs klingelt, bedeutet für zwei Menschen zwei verschiedene Welten. Der eine ist schon seit einer halben Stunde wach und frisch. Der andere fühlt sich, als wäre es mitten in der Nacht, und auch der Kaffee wirkt nur langsam. Am Nachmittag tauschen sich die Rollen.
 
-[modell] Der Fragebogen von Horne und Östberg (MEQ) fragt, wann du schlafen möchtest, wann du dich am wachsten fühlst und wann du in Bestform wärst, wenn du entscheiden könntest. Die Summe der neunzehn Fragen liegt zwischen 16 und 86: Ein höherer Wert bedeutet eine eher morgendliche, ein niedrigerer eine eher abendliche Neigung. Um die Mitte herum bist du beim Mischtyp.
+[modell] Der Horne-Östberg-Fragebogen (MEQ) fragt, wann du schlafen möchtest, wann du dich am wachsten fühlst und wann du in Bestform wärst, wenn du entscheiden könntest. Die Summe der neunzehn Fragen liegt zwischen 16 und 86: Ein höherer Wert bedeutet eher Morgentyp, ein niedrigerer eine Abendtendenz. Um die Mitte herum bist du beim Zwischentyp. In der Nähe der Kategoriegrenzen bedeuten 1–2 Punkte keinen Typwechsel, und ein Selbstauskunftswert kann zwischen zwei Ausfüllungen um einige Punkte schwanken.
 
 [magyarázat] Das ist eine Vorliebe, kein Verdienst und kein Fehler. Sie sagt nicht, wie diszipliniert du bist, sondern in welchem Abschnitt deines Tages du von Natur aus besser funktionierst. Wenn deine Verpflichtungen nicht dazu passen, lohnt es sich, das zu wissen.
 
@@ -27,9 +27,9 @@ Die Skala misst keine Schlafstörung, keine Wachstörung und nicht den Schlafzei
 
 [kutatás] Nach der Übersicht von Adan und Kollegen hängt die zirkadiane Typologie mit dem Schlaf-Wach-Rhythmus, der Körpertemperatur, dem Cortisol und dem Melatonin zusammen, und die Forschenden haben auch ihren Zusammenhang mit Persönlichkeitsmerkmalen und psychiatrischen Symptomen durchgesehen und dabei methodische Einschränkungen angemerkt.
 
-[kutatás] Die genomweite Studie von Jones und Kollegen, die auf der Selbstauskunft von 128 266 Britinnen und Briten beruht, verband mehrere genetische Varianten mit dem Früh-Spät-Typ, die Neigung ist also zum Teil erblich.
+[kutatás] Die genomweite Studie von Jones und Kollegen, die auf den Selbstauskünften von 128.266 Briten beruht (auf einer einzigen Frage nach Morgen- oder Abendtyp, nicht auf dem MEQ), brachte sechzehn Genvarianten mit dem Chronotyp in Verbindung, die Neigung ist also zum Teil vererbt.
 
-[magyarázat] Das bedeutet, dass der Chronotyp nicht bloß eine Gewohnheit ist und sich nicht nach Belieben per Willen umschalten lässt. Alter und Lebensphase prägen ihn dennoch: Im jungen Erwachsenenalter ist die abendliche Neigung häufiger.
+[magyarázat] Das heißt nicht, dass sich nichts anpassen lässt: Neben der erblichen Neigung prägen auch Licht, Routine und Alter die Präferenz, und das Alter verschiebt den Chronotyp ebenfalls (die Übersicht von Adan und Kollegen behandelt das Alter auch unter den Einflussfaktoren), deshalb sollten die Kategoriegrenzen nicht starr genommen werden. Im jungen Erwachsenenalter ist die Abendtendenz häufiger.
 
 ## Woher es kommen kann {d}
 
@@ -37,7 +37,7 @@ Aus dem Wert geht nicht hervor, wodurch deine Vorliebe entstanden ist. Mehrere F
 
 [modell] Eine Rolle können die erbliche Neigung, das Alter, die Lichtexposition und die tägliche Routine spielen. Wer viele Jahre mit erzwungenem frühem Aufstehen gelebt hat, bei dem kann sich auch die erlebte Vorliebe verschieben. Arbeitszeiten, Kinder oder das Studium können die natürliche Neigung wiederum unterdrücken.
 
-[kutatás] Wittmann und Kollegen fanden bei 501 Freiwilligen, dass der Unterschied zwischen den Schlafzeiten an Arbeitstagen und freien Tagen, der sogenannte soziale Jetlag, bei den späten Typen am größten war und der stärkste Zusammenhang das häufigere Rauchen bei späten Typen war; die Autoren hielten das eher für eine Folge des sozialen Jetlags als des Typs selbst.
+[kutatás] Wittmann und Kollegen fanden bei 501 Freiwilligen, dass der Unterschied zwischen der Schlafzeit an Arbeitstagen und freien Tagen, der sogenannte soziale Jetlag, bei Spättypen am größten war; den Zusammenhang zwischen Chronotyp und Rauchen fanden sie am auffälligsten, bei Spättypen wurde häufiger geraucht. Die Autoren hielten dies wahrscheinlich für eine Folge des sozialen Jetlags, nicht bloß des Typs.
 
 [magyarázat] Das sind Mischungen aus sozialen und biologischen Faktoren. Der Fragebogenwert verrät nicht, welcher kindliche oder familiäre Hintergrund dahintersteht, und einen solchen muss man auch nicht suchen.
 
@@ -45,7 +45,7 @@ Aus dem Wert geht nicht hervor, wodurch deine Vorliebe entstanden ist. Mehrere F
 
 Rund um den Chronotyp entsteht die meiste Spannung zwischen Unabhängigkeit und Anpassung: Die innere Uhr sagt das eine, die soziale Erwartung das andere. Das unerfüllte Bedürfnis ist dabei die Erholung und dass man dich nicht als faul oder als übermäßigen Frühaufsteher ansieht.
 
-Der innere Konflikt: „Jetzt sollte ich leisten“ und „Gerade jetzt wäre ich am besten“. Mit der Zeit kann sich zwischen den beiden Stimmen eine Spannung entwickeln, die Müdigkeit und mit Selbstvorwürfen beladene Morgen bringen kann.
+Der innere Konflikt: „Jetzt sollte ich leisten“ und „Jetzt wäre ich am besten“. Mit der Zeit kann zwischen den beiden Stimmen eine Spannung entstehen, und die Morgen können mit Selbstvorwürfen beginnen.
 
 ## Typische automatische Gedanken
 
@@ -64,7 +64,7 @@ Die Spannung kommt in den frühen Stunden der Montagmorgen, bei Nachtschichten, 
 
 [modell] Der Kreislauf: Du gehst spät schlafen, stehst früh auf, ein Schlafdefizit entsteht, du holst es am Wochenende nach, und damit ist das Einstellen am Montag wieder schwer. Das Rad dreht sich bei den späten Typen besonders leicht.
 
-[kutatás] Nach der systematischen Übersicht von Henderson und Kollegen über sieben Studien ist der Zusammenhang zwischen sozialem Jetlag und seelischer Gesundheit bei jungen Menschen nicht eindeutig, wenngleich es Zusammenhänge mit Depression gibt, vor allem bei Frauen und in hohen Breitengraden.
+[kutatás] Laut der systematischen Übersicht von Henderson und Kollegen über sieben Studien ist der Zusammenhang zwischen sozialem Jetlag und psychischer Gesundheit bei jungen Menschen nicht eindeutig; die Ergebnisse waren widersprüchlich, aber es zeigten sich Zusammenhänge mit klinischer und saisonaler Depression, bei weiblichen Teilnehmern und in Regionen mit hohen Breitengraden.
 
 [magyarázat] Die Forschung mahnt also zur Vorsicht: Man kann nicht behaupten, dass ein später Typ für sich genommen einen schlechteren seelischen Zustand bedeute.
 
@@ -73,6 +73,8 @@ Die Spannung kommt in den frühen Stunden der Montagmorgen, bei Nachtschichten, 
 **Partnerschaft.** Wenn der eine Partner ein Morgentyp und der andere ein Abendtyp ist, fällt die gemeinsame Zeit in die Mitte des Tages. Es lohnt sich, das im Voraus zu besprechen, weil es leicht zur Kränkung wird.
 
 **Arbeit.** Flexible Arbeitszeit hilft viel. Für das Lernen und für wichtige Besprechungen ist deine eigene Spitzenzeit die beste.
+
+**Lernen.** Im jungen Erwachsenenalter ist die Abendtendenz häufiger, während Schul- und Universitätsunterricht oft morgens beginnt. Wie sich das auf die Noten auswirkt, behaupten wir hier nicht (wir haben dafür keine Quelle übernommen): Deine eigene Erfahrung ist maßgeblich, zum Beispiel wann du am besten lernst.
 
 **Körperliche Gesundheit.** Schlafmangel kann sich auf lange Sicht auch auf die Gesundheit auswirken; anhaltende Schlaflosigkeit lohnt sich mit einer Ärztin oder einem Arzt zu besprechen.
 
@@ -102,7 +104,7 @@ Die Bereiche folgen den üblichen fünf Kategorien des MEQ, sind hier aber nur e
 
 **Intermediärer Bereich.** Du passt dich flexibler an; dieses Muster sieht man oft.
 
-**Abendlicher Bereich.** Später Nachmittag und Abend sind deine stärkere Phase. Frühe Verpflichtungen am Morgen sind schwerer; leg die wichtigen Aufgaben, wenn möglich, später.
+**Abendbereich.** Später Nachmittag und Abend sind dein stärkerer Abschnitt. Frühe Verpflichtungen fallen schwerer; wo du Spielraum hast, leg die wichtige Aufgabe später, doch Prüfungen, Schichten und feste Termine verlegst nicht du. Fahre nicht schläfrig Auto, und achte bei Nacht- oder Frühschichten besonders darauf, vor der Heimfahrt auszuruhen: Wenn du eindöst, halte an und schlaf.
 
 ## Fallbeispiele
 
@@ -134,7 +136,7 @@ Katalin steht um drei Uhr nachts auf und ist am Ende des Tages oft müde. An fre
 > „Ich kann nicht schlafen, mein Körper hat sich so daran gewöhnt.“
 > „Dann nutz die frühe Stille.“
 
-Am Samstag geht Katalin um sechs Uhr spazieren und macht nachmittags ein Nickerchen.
+Katalin geht samstags um sechs Uhr spazieren und macht nachmittags ein Nickerchen. Sie achtet auch auf regelmäßigen Schlaf, geht rechtzeitig ins Bett und bespricht es mit ihrer Ärztin, wenn sie sich dauerhaft nicht erholt.
 
 Was sieht man daran? Sie hat den festgefahrenen Rhythmus nicht bekämpft, sondern in ihre Erholung eingebaut.
 
@@ -156,7 +158,7 @@ Was sieht man daran? Die Frage war nicht, wer „richtig“ liegt, sondern was d
 
 [kérdés] Wann möchtest du wirklich mit jemandem zusammen sein?
 
-**Gemeinsamer Faden.** In allen drei Fällen brachte das Verstehen des Rhythmus, nicht seine Veränderung, Erleichterung.
+**Roter Faden.** In diesen drei erfundenen Fällen brachte das Verständnis des Rhythmus Erleichterung; das ist keine allgemeine Regel, denn es kommt immer darauf an, wie flexibel der Arbeitsplan ist und wie viel du schläfst.
 
 ## Beispiele für die Kommunikation
 
@@ -167,7 +169,7 @@ Was sieht man daran? Die Frage war nicht, wer „richtig“ liegt, sondern was d
 
 ## Übungen
 
-Die folgenden vier Übungen sind Selbstbeobachtung, keine Behandlung. Wenn eine anhaltende Schlafstörung, starke Müdigkeit oder gedrückte Stimmung besteht, such ärztliche oder fachliche Hilfe auf und versuch es nicht allein.
+Die folgenden fünf Übungen sind Selbstbeobachtung, keine Behandlung. Bei anhaltender Schlafstörung, starker Müdigkeit oder gedrückter Stimmung hol dir ärztliche oder fachliche Hilfe und versuche es nicht allein.
 
 ### 1. Energiekurve
 
@@ -193,7 +195,15 @@ Erzähl jemandem den besten Teil deines Tages und frag nach seinem.
 
 *Achtung:* Ihr müsst nicht in allem übereinstimmen.
 
-### 4. Den Wochenendunterschied beobachten
+### 4. Licht und Aufstehzeit (Selbstbeobachtung)
+
+*Ziel:* wahrnehmen, was ein regelmäßiger Rhythmus bringt. *Zeit:* zwei Wochen.
+
+Probiere zwei Wochen lang aus, werktags und am Wochenende ungefähr zur gleichen Zeit aufzustehen und nach dem Aufwachen eine halbe Stunde im natürlichen Licht zu verbringen. Notiere deine Wachheit (1–10) und die Einschlafzeit.
+
+*Pass auf:* Das ist Selbstbeobachtung, keine Behandlung, und wir behaupten nicht, dass es wirkt; bei anhaltender Schlafstörung ist es eine medizinische Frage. Wenn du schläfrig bist, fahre nicht Auto.
+
+### 5. Den Unterschied am Wochenende beobachten
 
 *Ziel:* den sozialen Jetlag bemerken. *Zeit:* zwei Wochen.
 
@@ -207,6 +217,6 @@ Wenn dir das Einschlafen seit Wochen schwerfällt, du nachts mehrmals aufwachst,
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Meine Quellen: die ursprüngliche Veröffentlichung von Horne und Östberg, die Untersuchung der ungarischen Fassung (Zavecz u. a.), die Übersicht zur zirkadianen Typologie (Adan u. a.), die Untersuchung zum sozialen Jetlag (Wittmann u. a.) und die Übersicht zu jungen Menschen (Henderson u. a.) sowie eine genomweite Studie (Jones u. a.).
+[kutatás] Quellen: die ursprüngliche Horne-Östberg-Arbeit, die Studie zur ungarischen Fassung (Zavecz et al.), die Übersicht zur zirkadianen Typologie (Adan et al.), die Studie zum sozialen Jetlag (Wittmann et al.) und eine Übersicht über junge Menschen (Henderson et al.) sowie eine genomweite Studie (Jones et al.).
 
 Das sind Gruppenmittelwerte, überwiegend Selbstberichte, sie entscheiden die Ursachen nicht. Die Seite verwendet eine lokale Fassung, die Bereiche sind Lesehilfen, und der MEQ ist kein diagnostisches Instrument. Das Ergebnis ist kein Screening auf Schlafstörungen.

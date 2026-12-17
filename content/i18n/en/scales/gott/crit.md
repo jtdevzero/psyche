@@ -7,9 +7,9 @@ title: Criticism in arguments (Gottman relationship map)
 
 [példa] You get home and the breakfast dishes are still in the sink. "You didn't put that away again" could still pass as a complaint. But "You never notice what needs doing, that's just how you are" is already a verdict on who the other person is, and the only thing they can usually do with that is defend themselves or go quiet.
 
-[modell] Three statements ask how much you phrase your complaints about your partner's personality rather than about one specific behavior, whether you feel there is something fundamentally wrong with them, and whether your complaints sound like accusations. The average falls between 1 and 5; on this scale a higher value means more risk, so its direction is the opposite of the previous two.
+[modell] Three statements ask how much you phrase your complaints about your partner's personality rather than a specific behavior, whether you feel there is something fundamentally wrong with them, and whether your complaints sound like accusations. The average falls between 1 and 5; on this scale a higher value means greater risk, unlike on the "foundations" scales.
 
-[magyarázat] The problem is not the complaint: that is a natural part of any relationship. In criticism, the complaint turns into an attack on the person.
+[magyarázat] The problem is not the complaint: that is a natural part of any relationship. In criticism, the complaint turns into an attack on the person. The three items together try to show this difference.
 
 [kérdés] What were you trying to achieve the last time you said to someone: "you always"?
 
@@ -17,25 +17,25 @@ title: Criticism in arguments (Gottman relationship map)
 
 Three items, a 1–5 response scale, no reverse-scored items. The first asks whether, in an argument, you tend to blame your partner's personality ("always", "never") or one specific behavior. The second is about whether you often feel that something is fundamentally off with your partner. The third asks whether your complaints come out as accusations. The average of the three answers is the result.
 
-The answers are your own report about yourself, and the line between a justified complaint and criticism is hard to draw. The scale does not measure how right you are in your complaint, nor what your partner hears in your tone. It is not Gottman's copyrighted original questionnaire: it is a short version written locally that follows the elements of the model, and I found no Hungarian validation of it.
+You give the answers about yourself, and the line between a justified complaint and criticism is hard to draw. It does not measure how right you are in the complaint, nor what your partner hears in your tone. This is not Gottman's copyrighted original questionnaire: it is a short version written locally that follows the elements of the model; we are not aware of a Hungarian validation.
 
 ## How it works {d}
 
-[modell] In Gottman's sequence, criticism is the first of the "four horsemen": the complaint tips over into a judgment of the other person's character. The listener then does not hear the request but the attack, so they defend themselves, counterattack, or withdraw, and the change you asked for does not happen.
+[modell] In the Gottman sequence, criticism is the first of the "four horsemen" (the other three are contempt, defensiveness and stonewalling; the gott.cont, gott.def and gott.stone chapters deal with them): the complaint turns into a judgment of the other's character. The listener then does not hear the request but the attack, so they defend themselves, counterattack or withdraw, and the requested change does not happen.
 
-[kutatás] Carrère and Gottman coded fifteen-minute conflict conversations of 124 newlywed couples, and the first three minutes of the conversation signaled divorce within six years: the tone at the start matters a lot. In an earlier study following 73 couples, Gottman and Levenson found that the unregulated couples showed more negative emotion and defensiveness. Hashemi and colleagues ran a network analysis of the four horsemen on questionnaire data from 780 Iranian couples, in which contempt turned out to be the most central element.
+[kutatás] Carrère and Gottman coded fifteen-minute conflict conversations of 124 newlywed couples, and the first three minutes of the conversation signaled divorce within six years: the tone of the start matters a lot. In an earlier study by Gottman and Levenson that followed 73 couples, the non-regulated couples (where the balance of negative and positive expressions was upset) expressed more negative emotion and were more defensive than the regulated couples. Hashemi and colleagues ran a network analysis of the four horsemen on questionnaire data from 780 Iranian couples, in which contempt showed the greatest strength and betweenness, and defensiveness the greatest expected influence.
 
-[magyarázat] None of this says that a single critical sentence ruins a relationship. These studies looked at lasting patterns in couples, not at a single argument, and not at one person.
+[kutatás] Gottman and Tabares tried out, in a randomized design with 94 couples, two brief interventions during conflict: in one the spouses gave compliments (raising positivity), in the other they criticized each other (raising negativity). There was no main effect on the emotional tone of the conversation between the two interventions and the control group; what mattered was how the couples interpreted the task.
+
+[magyarázat] None of this says that a single critical sentence ruins a relationship. They studied lasting patterns of couples, not a single argument, and not one person.
 
 ## Where it can come from {d}
 
-What lies behind a critical tone cannot be read from the number. I outline four possible directions, which may also mix.
+What lies behind a critical tone cannot be read from the number. We show four conceivable directions, which may also mix.
 
 [modell] One is a learned tone: if complaints were voiced at home as judgments, you may easily speak that way yourself. Another is an unmet need: if making a request did not seem allowed, anger breaks out as accusation. A third is an inner standard: someone who is strict with themselves may be strict with the other too (this is covered by smi.punitive and smi.demanding). A fourth is accumulated grievance: many unspoken complaints finally explode in a single sentence.
 
-[kutatás] Gottman and Tabares tried out two brief interventions, praise and criticism, with 94 couples and found no main effect; what decided the outcome was how the couples interpreted the intervention.
-
-[magyarázat] That is why it is not worth looking at criticism only as a "bad habit": exhaustion, a sense of lack, or fear may also be in the background.
+[magyarázat] That is why it is not worth looking at criticism only from the side of a "bad habit": lack, exhaustion or fear may also lie in the background. (This is this scale's own interpretation, not a research result.)
 
 ## Unmet needs and inner conflict
 
@@ -65,7 +65,7 @@ Criticism can be set off by tiredness, hunger, financial stress, a recurring top
 
 **Work.** In feedback from a manager, separating the person from the performance is just as important.
 
-**Toward yourself.** Someone who criticizes others at the level of personality often speaks to themselves the same way.
+**With yourself.** It may be that someone who criticizes others on the basis of personality also talks to themselves that way; the smi.punitive scale can say more about this, and here it is our own interpretation, not a research claim.
 
 ## Strengths and blind spots
 
@@ -79,7 +79,7 @@ Criticism can be set off by tiredness, hunger, financial stress, a recurring top
 
 ## Distinctions
 
-**Complaint and criticism.** One points to an action, the other to the person; the line sometimes blurs.
+**Complaint and criticism.** One points to an action, the other to the person; the line is sometimes blurred. Examples: "The dishes have been sitting there for three days" (complaint) versus "You are lazy" (criticism); "You missed Thursday's meeting and that hurt me" (complaint) versus "You can never be counted on" (criticism). A complaint contains what you would like done differently; in criticism the other has nothing to do but defend themselves.
 
 **Contempt (gott.cont).** Criticism attacks the behavior or the person, while contempt comes from looking down on someone.
 
@@ -99,41 +99,41 @@ The bands were drawn by this site, with no literature source behind them. On thi
 
 ## Cases
 
-Tamás, Lilla, and Gergely are made-up characters; your story may unfold differently.
+Lilla, Tamás and Gergely are fictional characters; your own story may turn out differently. Criticism and control can occur with a partner of any gender.
 
-### Tamás, 36, site manager
+### Lilla, 36, site manager
 
-Tamás gets home and his wife again hasn't put away his tools. He lashes out.
+Lilla gets home and her husband has once again not put away his tools. She lashes out.
 
 > "You're the messiest person I know."
 > "Why do you have to put it like that?"
 > "Because it drives me up the wall."
 
-Later Tamás says: "The mess isn't really the problem. I'm tired, and I don't want to tidy up on top of everything. Could you help me?"
+Later Lilla says: "It's not the mess that's the problem, it's that I'm tired and don't want to tidy up as well. Would you help?"
 
 [kérdés] What do you actually want when you criticize?
 
-### Lilla, 31, kindergarten teacher
+### Tamás, 31, kindergarten teacher
 
-Lilla feels she does everything at home. She says nothing for weeks, and then one evening she blows up.
+Tamás feels he does everything at home. For weeks he says nothing, then one evening he blows up.
 
 > "You never help, you always leave me with everything!"
 > "That's not true, I cooked twice this week."
 > "That's not what this is about!"
 
-Lilla makes a note of her specific requests. Next time she says: "I'd like you to take the kid on Tuesday."
+Tamás makes notes of his concrete requests. Next time he says: "I would like you to take the child on Tuesday."
 
 [kérdés] Which unspoken request is behind your anger?
 
 ### Gergely, 44, customer service manager
 
-Gergely regularly checks up on his wife and criticizes her: what she spent, who she talked to. His wife is already afraid to come home.
+Gergely regularly checks and criticizes his partner: what they spent, whom they talked to. His partner is already afraid to come home.
 
 > "Why didn't you tell me where you were going?"
 > "I don't like that you check up on me."
 > "I'm not checking up on you, I just want to know."
 
-This is no longer about a style of criticism but about control. If someone feels fear next to the other person, this cannot be sorted out with practice; help has to be sought.
+Here it is no longer a matter of the style of criticism but of control. If someone feels fear next to the other, this cannot be settled by practice; help must be sought. Sommer and colleagues found at group level that contempt was associated with both one's own and the partner's physical assault perpetration (anger only with one's own); this is, however, an association, not a cause, and says nothing about any single couple.
 
 [kérdés] What would you do differently if the other person could speak to you without fear?
 
@@ -169,7 +169,7 @@ Before you bring up a sensitive topic, think of one sentence with which you can 
 
 Before criticizing, ask yourself: what do I need right now?
 
-*Watch out:* do not be self-critical about this either.
+*Careful:* do not flog yourself even for being angry.
 
 ### 4. Appreciation journal
 
@@ -181,7 +181,7 @@ Write down each day what you valued in your partner. The aim is not to suppress 
 
 ## When is it worth seeking help?
 
-If the criticism turns into humiliation, threats, constant monitoring, or violence, it is no longer a communication issue but a safety situation. Turn to a professional or someone you trust; the Lelki Elsősegély helpline (116-123, Hungary) is available, and in immediate danger the thing to do is call 112. If you are outside Hungary, call your local emergency number (112 in the EU). Someone who notices that they are the one who controls or hurts should also look for a professional, not a home exercise.
+If criticism turns into humiliation, threats, constant monitoring or violence, it is no longer a communication matter but a safety situation. Turn to a professional or a trusted person; the Lelki Elsősegély line (116-123) is available, and in immediate danger the thing to do is call 112. If you are afraid of your partner, it is not your job to "communicate better": talk to a trusted person or a professional (family doctor, psychologist, family support service), and if you are in immediate danger, call 112; at 116-123 you can get support if you want to talk to someone. Anyone who notices that they are the one who controls or hurts should also seek a professional, not a home exercise.
 
 ## Literature and limitations {d}
 

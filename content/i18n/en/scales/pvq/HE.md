@@ -17,15 +17,15 @@ title: Hedonism (Schwartz values)
 
 The scale contains two statements. One says that it is important to the person to have a good time and that they like to pamper themselves. The other says that they seize every chance to enjoy themselves and do things that give them pleasure. On a six-step scale you mark how much the portrait resembles you; there is no reversed item.
 
-Your overall average is subtracted from the average of the hedonism pair; this gives a number between −3 and +3, alongside the raw average. For someone who gives high marks to everything, the difference restores the true order; the meta-analysis also warns about this (Parks-Leduc et al., 2015).
+The average of the hedonism pair has your overall average subtracted; so it will typically be a number between −3 and +3 (the scale could give more extreme values, the display shows this range), alongside the raw average. For someone who gives high scores to everything, the difference restores the real order; the meta-analysis of Parks-Leduc and colleagues (2015) also suggests correcting for individual scale use when studying values.
 
-The number doesn't measure your happiness, nor the way you arrive at pleasure, nor whether that is good for you. Two statements don't reveal whether you are thinking of food, rest or company. I found no validation of the Hungarian version, and there are no norms.
+The number does not measure your happiness, nor by what route you reach pleasure, nor whether it is good for you. From two statements it is not visible whether you mean food, rest or company. We do not know of a separate validation of the Hungarian version, and there is no norm: we do not rely on the Hungarian data of the European Social Survey here, so compare the number only with yourself.
 
 ## How it works {d}
 
-[modell] On the openness side of the circle, hedonism sits next to stimulation and also touches the values of self-enhancement (achievement). Opposite it are conformity, tradition and self-transcendence. This means that the balance between enjoying the present and a longer-term goal or one aimed at others can occasionally be strained.
+[modell] In the value circle, hedonism lies on the border between openness to change and self-enhancement (power, achievement), next to stimulation. Opposite it stand the values of conservation (conformity, tradition, security), and partly self-transcendence (benevolence, universalism). The balance between present enjoyment and a longer-term or other-directed goal can therefore at times be strained.
 
-[kutatás] In the studies by Bardi and Schwartz (2003), hedonism was moderately linked to the behaviors expressing it. This means the value shows to some extent in your days, but not unambiguously.
+[kutatás] In the studies of Bardi and Schwartz (2003), hedonism was moderately linked to the behaviors that express it. That is, the value shows somewhat in your days, but not unambiguously.
 
 [magyarázat] The link is loose partly because the expression of pleasure is shaped by the norms of the environment.
 
@@ -35,7 +35,7 @@ The number doesn't measure your happiness, nor the way you arrive at pleasure, n
 
 Why is pleasure important to you? A single number can't answer that; there can be several answers.
 
-[kutatás] According to the summary by Sagiv and Schwartz (2022), the origin of values is shaped jointly by culture, life circumstances and personality. In the meta-analysis by Parks-Leduc et al. (2015), traits explained values only moderately, so hedonism is not mere disposition.
+[kutatás] According to the summary by Sagiv and Schwartz (2022), values are shaped together by culture, life situation and personality. In the meta-analysis of Parks-Leduc and colleagues (2015), the relationship between personality traits and values was not generally large, so hedonism is not mere disposition.
 
 [modell] One path is the environment: where pleasure was a natural part of life, it is easier to enjoy without guilt. Another is lack: someone who lived in self-denial for a long time may seek pleasure more strongly later. A third is stress: in a draining period the longing for reward can intensify.
 
@@ -76,7 +76,7 @@ Maintaining cycle: stress creates a craving, pleasure eases it for a while, the 
 
 *Strengths:* enjoying the moment, taking care of yourself, cheerfulness, connection, knowing how to rest.
 
-*Blind spots:* procrastination, pushing future consequences into the background, seeking pleasure as an escape, the indignation of those around you.
+*Blind spots:* procrastination, pushing future consequences aside, pleasure-seeking as escape, and its consequence: the outrage or distancing of those around you.
 
 ## Telling it apart
 
@@ -100,7 +100,7 @@ The ranges are frames we made ourselves; there is no research cutoff behind them
 
 ## Cases
 
-Panna, Gábor and Edit are made-up people; what they go through is only illustration.
+Panna, Gábor and Ervin are made-up people; what they go through is only illustration.
 
 ### Panna, 31, baker
 
@@ -132,18 +132,18 @@ Gábor swaps the expensive outings for cheaper shared activities, keeping the la
 
 [kérdés] Which of your pleasures gives you the most for the least cost?
 
-### Edit, 58, nurse
+### Ervin, 58, nurse
 
-Edit has cared for others all her life, yet in the PVQ hedonism stands out. It embarrasses her that she longs for her own pleasure so much.
+Ervin has cared for others all his life, yet in the PVQ hedonism stands out. It embarrasses him how much he longs for his own pleasure.
 
-[példa] In Edit's case, the need for her own pleasure may have been hiding beneath the caregiver role.
+[példa] In Ervin's case, the need for his own pleasure may have been hiding beneath the caregiver role.
 
 > "When was the last time you did something just for yourself?"
 > "I don't even know. Years ago."
 > "What did you feel while doing it?"
 > "That it was pleasant, and I felt guilty."
 
-Edit books a massage once a week, and learns to treat the guilt as a polite guest.
+Ervin books a massage once a week, and learns to treat the guilt as a polite guest.
 
 [kérdés] What would you do for yourself if you didn't have to explain yourself?
 
@@ -192,7 +192,7 @@ Invite someone to a shared pleasure, and ask what they like.
 
 ## Literature and limitations {d}
 
-[kutatás] The description of the value circle rests on the work of Schwartz et al. (2012). With a different measurement method (forced choice, three studies), Lee et al. (2019) also confirmed the structure. Among Italian high school students, Vecchione and Schwartz (2022) found hedonism negatively related to grades.
+[kutatás] The description of the value circle rests on the work of Schwartz and colleagues (2012). With a different measurement method (best–worst scaling, three studies), Lee and colleagues (2019) also supported the structure of the refined value theory. In two studies of Italian high-school students, Vecchione and Schwartz (2022) found hedonism and stimulation negatively related to grades.
 
 [magyarázat] This is a group average, not a judgment on pleasure.
 

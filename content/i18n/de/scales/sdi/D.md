@@ -7,7 +7,7 @@ title: Partnerbezogenes (dyadisches) Verlangen (SDI-2)
 
 [példa] Deine Kollegin lacht in der Besprechung, und für einen Augenblick taucht etwas auf: Neugier, Anziehung, vielleicht ein flüchtiges Bild. Abends zu Hause sitzt du neben deinem Partner und fragst dich, wohin das verschwunden ist, was früher von selbst kam. Oder genau umgekehrt: Du denkst oft an Nähe, aber der andere hat seltener Lust.
 
-[modell] Die Skala des SDI-2 zum partnerbezogenen, anders gesagt dyadischen Verlangen misst, wie sehr dich das Verlangen auf jemand anderen hin beschäftigt und wie stark es in dir ist, also das Verlangen nach einem sexuellen Erleben, das nicht allein gelebt wird. Auf der Oberfläche gehören dazu acht Aussagen, sieben Fragen zur Häufigkeit und eine zur Intensität, mit Werten von 0 bis 8, die Summe liegt bei 0 bis 64.
+[modell] Die Skala für dyadisches (partnerbezogenes) Verlangen des SDI-2 misst, wie sehr dich das sexuelle Verlangen nach jemand anderem beschäftigt und wie stark es in dir ist, also nach einem nicht allein erlebten sexuellen Erleben. Die Bezeichnung auf der Oberfläche lautet „Partnerverlangen“, aber vier der acht Aussagen fragen nach attraktiven Fremden, daher ist die genauere Lesart: sexuelle Anziehung und Verlangen (partnerbezogen und allgemein). Auf der Oberfläche gehören acht Aussagen dazu, sieben Häufigkeits- und eine Intensitätsfrage, mit Werten von 0–8, die Summe 0–64.
 
 [magyarázat] Verlangen ist kein Schalter, sondern ein Zustand von wechselnder Stärke, den Lebensphase, Beziehung und die Ereignisse des Tages formen. Die Zahl ist eine Momentaufnahme eines Monats, kein Wesenszug.
 
@@ -17,23 +17,25 @@ title: Partnerbezogenes (dyadisches) Verlangen (SDI-2)
 
 Die acht Aussagen fragen nach dem vergangenen Monat. Sieben davon messen die Häufigkeit, zwischen „keine“ und „mehrmals täglich“ in neun Schritten: wie oft du eine gemeinsame sexuelle Aktivität beginnen wolltest, ob du beim Anblick einer attraktiven Person oder im Gespräch mit ihr Verlangen hattest, ob du dir sexuelle Situationen in einer Beziehung vorgestellt hast, ob du Lust verspürst, die Initiative zu ergreifen. Eine Aussage fragt nach der Stärke des Verlangens beim ersten Treffen mit einer attraktiven Person. Der Wert ist die Summe (0–64), und die Bereiche folgen den Fünfteln der Skala: bis 12 sehr niedrig, 13–25 niedrig, 26–38 mittel, 39–51 hoch, über 52 sehr hoch.
 
-Die Grundlage des Instruments ist der Fragebogen von Spector, Carey und Steinberg von 1996, der zwei Arten von Verlangen unterscheidet: partnerbezogenes und solitäres Verlangen (Spector et al., 1996). Die Aussagen und Antwortskalen der Fassung auf der Oberfläche sind lokal; ich kann nicht belegen, dass sie genaue ungarische Entsprechungen des veröffentlichten SDI-2 mit 13 bis 14 Aussagen sind, und eine ungarische Validierung habe ich nicht gefunden. Normwerte und offizielle Punktwerte sind deshalb nicht anwendbar.
+Das Messinstrument beruht auf dem Fragebogen von Spector, Carey und Steinberg von 1996, der zwei Arten von Verlangen unterscheidet: dyadisches und solitäres Verlangen (Spector et al., 1996). Die Aussagen und Antwortskalen der Oberflächenfassung sind lokal; es ist nicht belegt, dass sie die genauen ungarischen Entsprechungen des veröffentlichten SDI-2 sind, und eine ungarische Validierung ist uns nicht bekannt. Normen und offizielle Werte sind daher nicht anwendbar.
 
-Die Skala sagt nicht, auf wen sich dein Verlangen richtet, wie zufrieden du bist, und sie weiß nicht, wie viel es sein müsste. Auch nicht, ob hinter fehlendem Verlangen Müdigkeit, Medikamente, Depression, ein Beziehungsgrund oder einfach eine andere sexuelle Veranlagung steht. Eine niedrige Zahl ist kein Fehler, eine hohe keine Tugend. Weil vier der acht Aussagen sich auf attraktive Fremde beziehen, lohnt es sich nicht, den Wert als Verlangen nach deinem Partner zu lesen.
+Die Skala sagt nicht, auf wen sich dein Verlangen richtet, wie zufrieden du bist oder wie viel Verlangen du haben solltest. Auch nicht, ob hinter fehlendem Verlangen Müdigkeit, Medikamente, Depression, ein Beziehungsgrund oder schlicht eine andere sexuelle Veranlagung steht. Eine niedrige Zahl ist kein Fehler, eine hohe keine Tugend. Da vier der acht Aussagen attraktive Fremde betreffen, sollte der Wert nicht als Verlangen nach deinem Partner gelesen werden; die Bezeichnung „Partnerverlangen“ ist in diesem Kapitel der Oberflächenname des Fragebogens, keine genaue Beschreibung.
+
+Ein niedriger Wert bedeutet auch nicht, dass etwas fehlt: Bei manchen Menschen bedeutet Veranlagung oder sexuelle Orientierung (zum Beispiel Asexualität) von Anfang an geringes Verlangen, und das ist kein Fehler; die Skala trennt das nicht von anderen Ursachen. Entscheidend ist, wie du damit lebst.
 
 ## Wie es funktioniert {d}
 
-[kutatás] Spector und Kolleginnen und Kollegen fanden bei der Arbeit mit mehreren, aufeinanderfolgenden Stichproben mit insgesamt mehreren Hundert Männern und Frauen, dass sich der Verlangensfragebogen nicht in einen einzigen Faktor ordnete, die beiden Dimensionen, partnerbezogen und solitär, sich aber gut trennten. Die interne Reliabilität lag beim partnerbezogenen Verlangen bei 0,86, beim solitären bei 0,96 (Spector et al., 1996).
+[kutatás] In ihrer ersten Studie fanden Spector und Kollegen, dass der Fragebogen mehrfaktoriell war, aber keine der Faktorenlösungen gut passte; in der überarbeiteten Fassung zeichneten sich an den Daten von 249 Frauen und 131 Männern die zwei Dimensionen, dyadisches und solitäres Verlangen, ab. Die innere Zuverlässigkeit (Cronbachs Alpha) betrug 0,86 beim dyadischen und 0,96 beim solitären Verlangen (Spector et al., 1996).
 
 [kutatás] Moyano und Kolleginnen und Kollegen fanden an zwei spanischen Stichproben mit insgesamt mehr als viertausend Personen, dass sich das Verlangen in drei Faktoren aufteilt: das auf den Partner gerichtete partnerbezogene Verlangen, das partnerbezogene Verlangen nach einer generell attraktiven Person und das solitäre Verlangen. Ein Geschlechtsunterschied zeigte sich nur beim Letztgenannten, dem Verlangen nach einer attraktiven Person, wo Männer einen höheren Wert erreichten (Moyano et al., 2017). Callea und Rossi stützten an einer italienischen Stichprobe von 389 Personen die zweidimensionale Struktur (Callea und Rossi, 2021).
 
 [magyarázat] Die Fachliteratur ist sich also nicht einig, ob man das Verlangen in zwei oder drei Faktoren aufteilen sollte. Unsere acht Aussagen vermischen das Verlangen nach dem Partner und die allgemeine Anziehung, deshalb zeigt der Wert eher sexuelles Interesse als Verlangen nach der Beziehung an.
 
-Im Alltag speist sich das Verlangen aus mehreren Dingen. Es braucht Sicherheit und Ruhe, es braucht, dass der Körper nicht erschöpft ist, und es braucht eine Anregung oder Aufmerksamkeit, die auf das gerichtet ist, was du anziehend findest. Wenn im Alltag Aufgaben, Kinder oder Stress alles ausfüllen, tritt das Verlangen oft in den Hintergrund. Wenn es in der Beziehung Spannung oder eine unausgesprochene Kränkung gibt, ebenfalls.
+[modell] Im Alltag kann sich Verlangen aus mehreren Dingen speisen: Das ist eine allgemeine Deutung, kein Ergebnis der obigen Studien. Es braucht Sicherheit und Ruhe, es braucht, dass der Körper nicht erschöpft ist, und es braucht eine Anregung oder Aufmerksamkeit, die auf das gerichtet ist, was du anziehend findest. Wenn im Alltag Aufgaben, Kinder oder Stress alles ausfüllen, rückt das Verlangen oft in den Hintergrund. Ebenso, wenn in der Beziehung Spannung oder unausgesprochene Kränkung herrscht.
 
 [kutatás] Davies und Kolleginnen und Kollegen fanden bei 72 heterosexuellen Paaren in der Kennenlernphase, dass der Zusammenhang zwischen Verlangensunterschied und Beziehungsanpassung bei beiden Geschlechtern durch die sexuelle Zufriedenheit vermittelt wurde (Davies et al., 1999).
 
-[magyarázat] Das ist das Ergebnis einer kleinen Stichprobe von Paaren in der Kennenlernphase und lässt sich nicht direkt auf lange Beziehungen übertragen. Es legt nahe, dass der Schmerz des Verlangensunterschieds nicht der Unterschied an sich verursacht, sondern wie er sich auf das gemeinsame sexuelle Erleben auswirkt.
+[magyarázat] Das ist das Ergebnis einer kleinen Stichprobe von Paaren in Dating-Beziehungen und lässt sich nicht direkt auf lange Beziehungen übertragen. Es legt nahe, dass die sexuelle Zufriedenheit den Zusammenhang zwischen Verlangensunterschied und Beziehungszufriedenheit vermitteln kann: Nicht der Unterschied an sich zählt, sondern wie er sich auf das gemeinsame sexuelle Erleben auswirkt.
 
 ## Woher es kommen kann {d}
 
@@ -41,7 +43,7 @@ Einen einzigen Weg kann man dir nicht zuschreiben, und der Fragebogen gibt darau
 
 [modell] Biologische und gesundheitliche Faktoren: Schlaf, Hormonspiegel, Medikamente, Krankheit, Alter, Müdigkeit. Diese lassen sich abklären und oft behandeln. Psychische Faktoren: gedrückte Stimmung, Angst, Stress, Körperbild, Scham. Beziehungsfaktoren: Vertrauen, Wut, unausgesprochene Bedürfnisse, fehlende Neuheit, Lebensphase (Kleinkind, Umzug).
 
-[magyarázat] Erlernte und kulturelle Faktoren: was du über Sexualität, über deine Bedürfnisse, darüber gelernt hast, wer sich etwas wünschen darf. Darunter kann auch Erfahrung aus der Kindheit oder dem frühen Erwachsenenalter sein, aber aus diesem Fragebogen folgt dazu nichts, und das Maß des Verlangens ist kein Beweis für irgendein vergangenes Ereignis. Auch konstitutionelle Unterschiede gibt es: Bei manchen kommt das Verlangen spontan, bei anderen zeigt es sich als Reaktion, auf Berührung oder auf Stimmung.
+[magyarázat] Hormonelle und lebenssituative Faktoren können zum Beispiel die Zeit nach der Geburt, das Stillen, die Wechseljahre, hormonelle Verhütungsmittel und manche Medikamente (zum Beispiel SSRI) sein; wenn du vermutest, dass ein Mittel dein Verlangen beeinflusst, besprich es mit deinem Arzt, und setze ein Medikament niemals auf eigene Entscheidung ab oder um. Erlernte und kulturelle Faktoren: was du über Sexualität, deine Bedürfnisse und darüber gelernt hast, wer begehren darf. Dazu können Erfahrungen aus Kindheit oder frühem Erwachsenenalter gehören, aber daraus folgt aus dem Fragebogen nichts, und die Höhe des Verlangens ist kein Beweis für irgendein vergangenes Ereignis. Auch konstitutionelle Unterschiede gibt es: Bei manchen kommt das Verlangen spontan, bei anderen als Reaktion, auf Berührung oder Stimmung (das ist das Basson-Modell des reaktiven Verlangens; eine Quelle haben wir hier nicht übernommen, lies es daher als Deutung, nicht als gemessene Tatsache).
 
 ## Unerfüllte Bedürfnisse und innerer Konflikt
 
@@ -64,11 +66,11 @@ Das Verlangen wird meist durch Neuheit, Aufmerksamkeit, ruhige Zeit und körperl
 
 ## Lebensbereiche
 
-**Partnerschaft.** Ein Verlangensunterschied ist typisch und an sich kein Problem, wenn ihr darüber sprecht. **Arbeit.** Auf lange Sicht ist Erschöpfung einer der häufigsten Unterdrücker des Verlangens. **Gesundheit.** Medikamente, Schmerzen und hormonelle Veränderungen wirken sich auch auf das Verlangen aus; das solltest du mit einer Ärztin oder einem Arzt besprechen. **Als Single.** Das Verlangen existiert trotzdem, aber ein Teil der Fragen ist schwer zu deuten, wenn es keinen aktuellen Partner gibt.
+**Partnerschaft.** Ein Unterschied im Verlangen ist typisch und an sich kein Problem, wenn ihr darüber sprecht. **Arbeit.** Bei vielen kann anhaltende Erschöpfung das Verlangen dämpfen; das ist eine Erfahrungsbeobachtung, kein Ergebnis der obigen Studien. **Gesundheit.** Medikamente, Schmerzen und hormonelle Veränderungen wirken sich auch auf das Verlangen aus; das sollte man mit einem Arzt besprechen. **Alleinstehend.** Das Verlangen existiert trotzdem, aber manche Fragen sind schwer zu deuten, wenn es keinen aktuellen Partner gibt.
 
 ## Stärken und blinde Flecken
 
-*Stärke:* das offene Nachdenken über Verlangen kann bei hohem Wert Lebenslust und die Neigung zur Verbundenheit anzeigen. Bei niedrigem Wert ist die Bewusstheit schon eine Stärke. *Blinder Fleck:* die Häufigkeit des Verlangens ist nicht dasselbe wie die Beziehungsqualität, und Anziehung ersetzt weder das Einverständnis noch die Bedürfnisse des Partners.
+*Stärke:* offenes Nachdenken über Verlangen; der Wert sagt für sich nichts über Lebensfreude. Ist er niedrig, ist das Bewusstsein schon eine Stärke. *Blinder Fleck:* Die Häufigkeit des Verlangens ist nicht dasselbe wie die Beziehungsqualität, und Anziehung ersetzt weder Einvernehmen noch die Bedürfnisse des Partners.
 
 ## Abgrenzung
 
@@ -78,9 +80,9 @@ Das Verlangen wird meist durch Neuheit, Aufmerksamkeit, ruhige Zeit und körperl
 
 Die Grenzen (12, 25, 38, 51) haben wir aus den Fünfteln der möglichen Summe berechnet, nicht aus Normen und nicht aus klinischen Schwellenwerten, und einen wünschenswerten Bereich gibt es auch nicht.
 
-**Sehr niedrig und niedrig (25 Punkte oder weniger).** Im vergangenen Monat hast du selten oder nur schwach partnerbezogenes Verlangen gespürt. Dafür kann es körperliche, seelische oder partnerschaftliche Gründe geben, aber auch eine natürliche Veranlagung oder die Lebensphase. Wenn es dich dauerhaft stört oder wenn es sich plötzlich verändert hat, lohnt sich ein Gespräch mit einer Ärztin oder einem Arzt, einer Psychologin oder einem Psychologen oder einer Sexualtherapeutin oder einem Sexualtherapeuten.
+**Sehr niedrig und niedrig (25 Punkte oder weniger).** Im vergangenen Monat hast du selten oder schwach sexuelles Verlangen gespürt. Das kann körperliche, seelische oder partnerschaftliche Gründe haben, aber auch natürliche Veranlagung oder Lebensphase sein. Wenn es dich anhaltend stört oder sich plötzlich verändert hat, lohnt sich ein Gespräch mit einem Arzt, Psychologen oder Sexualtherapeuten.
 
-**Mittel (26–38).** Das Verlangen ist da, füllt aber deine Gedanken nicht aus. Viele Menschen leben hier, aber die Skala behauptet das nicht.
+**Mittel (26–38).** Das Verlangen ist da, füllt aber nicht deine Gedanken aus. Die Skala bietet keine Vergleichsbasis, sagt also nicht, wie häufig dieser Bereich ist.
 
 **Hoch und sehr hoch (über 39).** Das Verlangen ist häufig und stark. Das ist an sich kein Problem. Wenn du es aber als zwanghaft, als nicht zu unterdrücken erlebst oder es deine Entscheidungen oder Beziehungen mitreißt, lohnt es sich, es mit einer Fachperson zu besprechen.
 
@@ -90,13 +92,13 @@ Gábor, Eszter und Béla sind fiktive Figuren; sie zeigen drei verschiedene Schw
 
 ### Gábor, 33, Bauleiter
 
-Gábor denkt täglich an Nähe, aber seine Frau ist abends immer müde. Im Fragebogen hat er sich einen hohen Wert gegeben, und er findet das peinlich.
+Gábor denkt täglich an Nähe, aber seine Partnerin oder sein Partner ist abends immer müde. Im Fragebogen gab er sich einen hohen Wert, und das ist ihm peinlich.
 
 > „Ich weiß nicht, warum es zwischen uns immer diesen Unterschied gibt.“
 > „Was möchtest du von ihr, das du jetzt nicht bekommst?“
 > „Dass ich nicht immer derjenige sein muss, der fragt.“
 
-[példa] Gábor erkennt, dass neben dem Verlangen auch fehlt, begehrt zu werden. Er fängt an, seiner Frau ungezwungener zu sagen, was er an ihr schön findet, nicht nur vor dem Bett.
+[példa] Gábor erkennt, dass neben dem Verlangen auch fehlt, begehrt zu werden. Er beginnt, ungezwungener zu sagen, was er an seinem Partner schön findet, nicht nur vor dem Zubettgehen.
 
 ### Eszter, 45, Buchhalterin
 
@@ -106,17 +108,17 @@ Zwischen den langen Arbeitswochen und dem Abitur ihrer Tochter hat Eszter kaum V
 > „Wann hat es angefangen?“
 > „Vielleicht, als sich mein Medikament geändert hat.“
 
-[példa] Eszter spricht mit ihrem Hausarzt, und es stellt sich heraus, dass das Medikament schuld sein kann. Die beiden wechseln zu einem anderen Präparat, und das Verlangen kehrt allmählich zurück.
+[példa] Eszter spricht mit ihrem Hausarzt, und sie besprechen die Möglichkeiten; das Medikament setzt Eszter nicht eigenmächtig ab, die Entscheidung fällt gemeinsam mit dem Arzt. Ein Nachlassen des Verlangens kann mehrere Ursachen haben (das Medikament, Müdigkeit, das Abitur der Tochter), daher prüft der Hausarzt, was dahintersteckt, und es bessert sich mit der Zeit.
 
 ### Béla, 29, Grafiker
 
 Béla lebt in einer Beziehung, und sein Wert ist mittel. Manchmal verspürt er sexuelles Interesse an anderen, will sich aber nicht trennen und hat deswegen ein schlechtes Gewissen.
 
-> „Wenn ich mir das Gesicht einer anderen Frau vorstelle, bin ich dann schon untreu?“
+> „Wenn ich mir das Gesicht von jemand anderem vorstelle, bin ich dann schon untreu?“
 > „Was sagt dein eigenes Wertesystem dazu?“
-> „Dass die Tat zählt, nicht der Gedanke.“
+> „Für mich zählt die Tat, nicht der Gedanke.“
 
-[példa] Béla versteht, dass Anziehung ein momentanes Gefühl ist, eine Beziehung dagegen eine Reihe von Entscheidungen. Das schlechte Gewissen lässt nach, und er kann mehr von seinen Beziehungsbedürfnissen formulieren.
+[példa] Béla versteht, dass Anziehung ein momentanes Gefühl ist, eine Beziehung aber eine Reihe von Entscheidungen. Das ist sein Wertesystem; sein Partner kann ein anderes haben, daher lohnt es sich, gemeinsam auszusprechen, was als Untreue gilt. Das schlechte Gewissen lässt langsam nach.
 
 [kérdés] Wenn dein Verlangen in deiner Beziehung kein Maßstab sein könnte, was würdest du in ihr noch für wichtig halten?
 
@@ -136,7 +138,7 @@ Vier Versuche, kein Pflichtprogramm. Wenn du dich bei einem davon zu schämen od
 
 ### 2. Nähe ohne Druck
 
-*Ziel:* Berührung von Leistung trennen. *Zeit:* zweimal pro Woche. Vereinbart zehn Minuten Berührung, bei denen Sex nicht erwartet wird. Wenn du keinen Partner hast, kannst du auch deine eigene körperliche Ruhe üben.
+*Ziel:* Berührung von Leistung trennen. *Zeit:* zweimal pro Woche. Vereinbart zehn Minuten Berührung ohne Erwartung von Sex. Wenn du keinen Partner hast, kannst du auch deine eigene körperliche Ruhe üben. *Pass auf:* Wenn die Berührung unangenehme Erinnerungen, Scham oder Angst bringt oder wenn irgendein Zwang im Hintergrund steht, brich sofort ab und sprich mit einer Fachperson.
 
 ### 3. Was fehlt eigentlich?
 
@@ -152,6 +154,6 @@ Sprich mit einer Ärztin oder einem Arzt oder einer Fachperson, wenn dein Verlan
 
 ## Literatur und Grenzen {d}
 
-[kutatás] Das Kapitel stützt sich auf vier Artikel, und ich habe alle vier Abstracts durchgelesen: zur Konstruktion des Fragebogens (Spector et al., 1996), zur Drei-Faktoren-Aufteilung (Moyano et al., 2017), zur italienischen Überprüfung (Callea und Rossi, 2021) und zur Wirkung von Verlangensunterschieden auf die Beziehung (Davies et al., 1999).
+[kutatás] Das Kapitel beruht auf vier Arbeiten, und wir stützen uns auf die Zusammenfassungen der vier Veröffentlichungen: die Entwicklung des Fragebogens (Spector et al., 1996), die Dreifaktoren-Einteilung (Moyano et al., 2017), die italienische Überprüfung (Callea und Rossi, 2021) und die Beziehungswirkung von Verlangensunterschieden (Davies et al., 1999).
 
-Der Fragebogen, den du ausgefüllt hast, ist eine lokale Übersetzung und Zusammenstellung, und ich halte ihn nicht für identisch mit dem offiziellen SDI-2. Die Bereiche haben wir selbst gezogen, keine Fachperson hat sie geprüft, eine Diagnose darf nicht darauf gebaut werden.
+Der Fragebogen, den du ausgefüllt hast, ist eine lokale Übersetzung und Zusammenstellung; wir betrachten ihn nicht als identisch mit dem offiziellen SDI-2. Die Bereiche haben wir selbst gezogen, keine Fachperson hat sie geprüft, und auf ihnen kann keine Diagnose beruhen.
