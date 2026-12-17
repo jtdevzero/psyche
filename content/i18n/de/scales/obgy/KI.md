@@ -96,6 +96,8 @@ In der Gruppenarbeit leistet Lilla immer am meisten, weil sie nicht sagen will, 
 
 [példa] Bei der nächsten Besprechung zeichnet Lilla eine Tabelle und fragt: „Wer übernimmt welchen Teil?“ Die Gruppe akzeptiert das überraschend leicht.
 
+[kérdés] Wann war zuletzt eine einfache Frage mit weniger Widerstand verbunden, als du erwartet hattest?
+
 ### Péter, 36 Jahre, IT-Teamleiter
 
 In der Führungsbesprechung sagt Péter höflich, aber konsequent, wenn er nicht einverstanden ist. Er kennt den Ton, aber in seiner Familie tut er das nicht.
@@ -106,15 +108,17 @@ In der Führungsbesprechung sagt Péter höflich, aber konsequent, wenn er nicht
 
 [példa] Péter sagt seiner Mutter, dass er nicht umziehen will, und fragt, wie sie sich auf andere Weise näherkommen können. Das erste Gespräch ist schmerzhaft, aber die folgenden sind klarer.
 
-### Ilona, 63 Jahre, Rentnerin
+[kérdés] Wo bist du in Péters Lage: dort, wo es dir bei der Arbeit leichtfällt, für dich einzustehen, zu Hause aber schwer?
 
-Ilona fragt ihren Arzt seit Jahren nicht, wofür eines ihrer Medikamente gedacht ist.
+### Edit, 63 Jahre, Rentnerin
+
+Edit fragt ihren Arzt seit Jahren nicht, wofür eines ihrer Medikamente gedacht ist.
 
 > „Haben Sie verstanden, was ich über das Medikament gesagt habe?“
 > „Natürlich, Herr Doktor.“
 > „Haben Sie Fragen?“
 
-[példa] Ilona schreibt ihre drei Fragen auf einen Zettel und liest sie beim nächsten Mal vom Zettel ab. Der Arzt erklärt es, und Ilona spürt zum ersten Mal, dass sie Teil ihrer eigenen Behandlung ist.
+[példa] Edit schreibt ihre drei Fragen auf einen Zettel und liest sie beim nächsten Mal vom Zettel ab. Der Arzt erklärt es, und Edit spürt zum ersten Mal, dass sie Teil ihrer eigenen Behandlung ist.
 
 [kérdés] Welche Frage oder Bitte schiebst du schon lange vor dir her?
 
@@ -123,6 +127,8 @@ Ilona fragt ihren Arzt seit Jahren nicht, wofür eines ihrer Medikamente gedacht
 - Bei abweichender Meinung: „Ich sehe das anders, darf ich sagen, warum?“
 - Eine Bitte: „Ich würde das brauchen, wann kannst du es machen?“
 - Bei Ungerechtigkeit: „Das erscheint mir nicht angemessen, lass uns darüber sprechen.“
+
+Wenn dir die Formulierung schwerfällt, kannst du eine Struktur in drei Schritten nutzen: Situation, Wirkung, Bitte. Zum Beispiel: „Wenn du die Frist am letzten Tag änderst (Situation), habe ich keine Zeit, es ordentlich fertigzustellen (Wirkung). Bitte sag mir die Änderung früher (Bitte).“ Oder: „Wenn das Abspülen nach dem Abendessen immer an mir hängen bleibt, werde ich müde und beginne zu grollen. Ich möchte, dass wir abwechselnd spülen.“ Diese Struktur ist aus Kommunikationstrainings bekannt; die hier zitierten Quellen haben sie nicht untersucht, betrachte sie daher als praktische Idee, nicht als bewiesene Methode.
 
 ## Übungen
 

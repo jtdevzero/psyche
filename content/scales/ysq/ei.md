@@ -24,7 +24,9 @@ A pontszám azt mutatja, mennyire ismerős számodra ez a belső szabály. Nem m
 
 ## Mit mér a skála, és mit nem {d}
 
-A kérdések azt tapogatják, mennyire érzed kockázatosnak vagy nehéznek az érzések megmutatását, és mennyire becsülöd a józanságot, az önuralmat, a visszafogottságot. Hat fokú válaszokból átlag lesz. Elméleti alapja Young sématerápiája; a magyar mondatok helyi fordítások, az angol eredetivel tételenként nem vetették össze őket.
+A kérdések azt tapogatják, mennyire érzed kockázatosnak vagy nehéznek az érzések megmutatását, és mennyire becsülöd a józanságot, az önuralmat, a visszafogottságot. Hat fokú válaszokból átlag lesz. Elméleti alapja Young sématerápiája; a magyar mondatok helyi fordítások, az angol eredetivel tételenként nem vetették össze őket. A séma Young rendszerében az „Túlzott éberség és gátoltság” területhez tartozik, a Könyörtelen mércék (ysq.us), a Negativitás/Pesszimizmus és a Büntetés sémái mellett; a közeli rokonai közül a Könyörtelen mércék (ysq.us) a teljesítményre, az Érzelmi depriváció (ysq.ed) pedig a hiányra, a Fogyatékosság/Szégyen (ysq.ds) az önértékelésre kérdez.
+
+A tételek között három a haragtól és az uralom elvesztésétől való félelemről szól, például: „Aggódom, hogy valakit komolyan bántalmazok, ha elszabadul a haragom.” Ha ezt a mondatot látod, nem jelenti, hogy erőszakos hajlamod lenne: a séma része, hogy a harag veszélyesebbnek tűnik, mint amilyen valójában. Ha viszont tényleg bántalmazol vagy bántalmaznál valakit, ne várj: kérj segítséget (lásd a „Mikor érdemes segítséget kérni” szakaszt).
 
 A pontszám nem állítja, hogy nincsenek érzéseid, és nem azonos az érzelmi tompasággal vagy az alexitímiával, amelyek más jelenségek. Nem klinikai kategória, és nem mond ítéletet a kapcsolataid minőségéről. A kérdőív a pillanatnyi hozzáállást méri: egy nehéz időszak vagy egy új közeg megváltoztathatja.
 
@@ -38,7 +40,7 @@ A séma két lépésben dolgozik. Először egy érzés vagy késztetés jelentk
 
 [kutatás] Egy 2026-os áttekintés 29 vizsgálatot (összesen 8357 résztvevő) összegzett az érzelemkifejezés rugalmasságáról, vagyis arról, hogy valaki helyzettől függően fel tudja erősíteni vagy vissza tudja fogni a látható érzelmi reakcióit. A nagyobb rugalmasság általában kevesebb pszichés tünettel és jobb társas működéssel járt együtt; a depressziós tünetekkel mért összefüggés pontszáma r = –0,14, a szorongással r = –0,13 volt. Az eredmények nagy része keresztmetszeti, nem klinikai mintákból származik, a vizsgálatok között nagy volt az eltérés, és a szerzők szerint nem vonható le biztos következtetés az okokról.
 
-[magyarázat] A séma lényege tehát nem az, hogy visszafogod magad, hanem hogy ez a visszafogás nem helyzettől függ, hanem szabállyá vált.
+[modell] A sématerápia szerint a séma lényege az lehet, hogy a visszafogás nem helyzettől függ, hanem szabállyá vált. A rugalmassági áttekintés (Eilert) ezt nem bizonyítja, csak azt mutatja, hogy a nagyobb rugalmasság kevesebb tünettel járt együtt.
 
 ## Honnan alakulhat ki {d}
 
@@ -46,17 +48,19 @@ Az eredetről a kérdőív nem mond semmit. Ami következik, csak lehetséges ú
 
 [modell] Az elmélet szerint a séma olyan környezetben erősödhet, ahol az érzelemkifejezést csendes vagy hangos elutasítás követte: kinevették, megszégyenítették, „hisztinek” nevezték, vagy a családban a fegyelem és a józan viselkedés volt az érték. Máskor nem a büntetés, hanem a minta tanít: ha a felnőttek maguk sem mutattak érzelmet, a gyerek azt a következtetést vonhatja le, hogy ez így természetes. Egy harmadik út a védekezés: aki egyszer azt tapasztalta, hogy az érzelem kiszolgáltatottá teszi, megtanulhatta elrejteni.
 
-[kutatás] Egy 2026-os metaanalízis 124 független mintát vizsgált, és a gyermekkori érzelmi bántalmazás felnőttkori jelzett története az érzelemszabályozás nehézségeivel együtt járt: kerülő stratégiákkal (r = 0,32) és az érzelmek elutasító megjelenítésével (r = 0,24). Az elnyomó törekvésekkel kapcsolatos hatások általában nagyobbak voltak. Az adatok korrelációsak és részben az emlékezetre épülnek, ezért nem bizonyítják, hogy valakinél a gátoltság emiatt alakult ki.
+[kutatás] Pilkington és mtsai (2021) 33 vizsgálatot összegző metaanalízisében a sémák felnőttkorban kis-nagy mértékű összefüggést mutattak a gyermekkori érzelmi elhanyagolással, kis-mérsékelt összefüggést az érzelmi bántalmazással, és kis összefüggést a testi elhanyagolással, testi és szexuális bántalmazással; csak egy vizsgálat volt követéses, ezért ez csoportszintű, nem oksági eredmény. Külön az Érzelmi gátoltságra vonatkozó pontos értéket ebből nem emelünk ki.
+
+[kutatás] Egy 2026-os metaanalízis 124 független mintát vizsgált, és a gyermekkori érzelmi bántalmazás felnőttkori jelzett története az érzelemszabályozás nehézségeivel együtt járt: a kerülő stratégiák tágabb használatával (r = 0,32) és az érzelmek averzív, elutasító belső képével (r = 0,24). Az átlagos hatások általában nagyobbak voltak az elnyomó törekvéseknél. Az adatok korrelációsak és részben az emlékezetre épülnek, ezért nem bizonyítják, hogy valakinél a gátoltság emiatt alakult ki.
 
 [magyarázat] Nem mindenki, aki visszafogott, tapasztalt bántalmazást, és nem mindenki, akit bántottak, lesz visszafogott. A temperamentum, a kultúra és a családi légkör mind szerepet játszhat. Az is lehetséges, hogy a hallgatag környezet egyszerűen nem adott mintát az érzelmek megnevezéséhez.
 
-[magyarázat] Fontos a szakasz sorrendje is. A séma gyakran nem az erős érzelemmel, hanem a kimutatás következményeivel foglalkozik: attól fél, hogy mit szólnak, mit gondolnak majd, és ez után hogyan lehet tovább élni a közösségben. A szégyen és a kontrollvesztéstől való félelem így sokszor erősebb tényező, mint maga az érzés.
+[modell] A séma gyakran nem az erős érzelemmel, hanem a kimutatás következményeivel foglalkozik: attól fél, hogy mit szólnak, mit gondolnak majd, és ez után hogyan lehet tovább élni a közösségben. A szégyen és a kontrollvesztéstől való félelem így lehet erősebb tényező, mint maga az érzés; ez a modell szerinti olvasat, nem mért eredmény.
 
 ## Kielégítetlen szükségletek és belső konfliktus
 
 A mögöttes szükséglet a spontaneitás és az elfogadott önkifejezés: az a tapasztalat, hogy az érzéseid megmutathatók, és a kapcsolat ettől nem romlik el.
 
-**Biztonságos kifejezés.** A gyerek akkor tanulja meg az érzelmeit megismerni, ha valaki megnevezi és elfogadja őket.
+**Biztonságos kifejezés.** [modell] Egyes fejlődéslélektani elméletek szerint a gyerek könnyebben tanulja meg az érzelmeit megismerni, ha valaki megnevezi és elfogadja őket.
 
 **Játék és öröm.** A játékosság, a nevetés és a gyengédség ugyanúgy az önkifejezés része, mint a düh vagy a bánat.
 
@@ -66,7 +70,7 @@ A belső konfliktus abban áll, hogy az érzés nyomul kifelé, miközben a sém
 
 ## Hogyan néz ki az érzelmi gátoltság a testben
 
-A visszatartott érzelem testi nyomot hagyhat: összeszorított állkapocs, feszes nyak és váll, a mellkas szűkülése, a torok összeszorulása, sekély légzés. Sokan a hasukban érzik a feszültséget, vagy fáradtnak és kimerültnek mondják magukat, miközben pontosan nem tudják, mi nyomja őket.
+[modell] Előfordulhat, hogy a visszatartott érzelem testi nyomot hagy: összeszorított állkapocs, feszes nyak és váll, a mellkas szűkülése, a torok összeszorulása, sekély légzés. Sokan a hasukban érzik a feszültséget, vagy fáradtnak és kimerültnek mondják magukat, miközben pontosan nem tudják, mi nyomja őket. Ezek a testi jelek sokféle okból megjelenhetnek, az érzelmi eredet csak egy lehetséges magyarázat, és nem mért.
 
 Ha ezeket az érzéseket észreveszed, az nem baj: a test jelzi, hogy valami történik. Ha tartósan fennálló fájdalmad vagy szívpanaszod van, azt mindig orvossal is érdemes megnézetni, mert nem minden testi tünet lelki eredetű.
 
@@ -112,11 +116,11 @@ Leginkább akkor lép működésbe, amikor sebezhetőnek érzed magad: gyász, s
 
 [modell] A séma háromféle módon mutatkozhat meg.
 
-**Megadás.** Elfogadod a szabályt, és visszafogod az érzelmeidet. Kívülről nyugodtnak látszol, belül viszont sok minden történik.
+**Behódolás.** Elfogadod a szabályt, és visszafogod az érzelmeidet. Kívülről nyugodtnak látszol, belül viszont sok minden történik.
 
-**Elkerülés.** Kerülsz minden helyzetet, ahol az érzések előjöhetnek: szerelmes filmeket, mély beszélgetéseket, szoros kapcsolatokat. A munka és a tennivalók hasznos menedékek.
+**Elkerülés.** Kerülsz minden helyzetet, ahol az érzések előjöhetnek: szerelmes filmeket, mély beszélgetéseket, szoros kapcsolatokat. A munka és a tennivalók hasznos menedékek lehetnek, és az alkohol, az étel vagy a képernyő is szolgálhatja az érzések elkerülését vagy tompítását, amikor a feszültség nőne.
 
-**Túlkompenzálás.** Időnként robbansz: egy elfojtott feszültség váratlanul nagy dühként tör ki, vagy az alkohol, az étel, a képernyő vesz át egy darabot a feszültségből, és utána bűntudat jön.
+**Túlkompenzálás.** [modell] Lehet, hogy időnként robbansz: az elfojtott feszültség váratlanul nagy dühként törhet ki, és utána bűntudat jön. A kitörést a modell egyik leírása szerint a túlkompenzálás körébe sorolják, de más olvasatban a felgyülemlett feszültség levezetése is lehet.
 
 A fenntartó kör egyszerű: a visszafogás rövid távon csökkenti a kellemetlen helyzetet, a környezet pedig kevesebb érzelmet lát, ezért kevesebb kapcsolódást kínál, és a séma szabálya mintha igazolódna.
 
@@ -164,11 +168,11 @@ Sok munkahely, iskola és család jutalmazza az önuralmat. A nyugodt, kiszámí
 
 ## Mikor érdemes segítséget kérni
 
-Ha az érzelmek visszatartása mellett tartós lehangoltság, feszültségtől való fizikai rosszullét, alvászavar, indulatkitörések vagy egyedüllét-érzés jelentkezik, érdemes szakemberrel beszélni. A pszichoterápia megfelelő biztonságos terep az érzések megismerésére és kifejezésére, és a séma-fókuszú munka a belső szabályok felderítésében is segíthet. A segítségkérés nem a kontroll feladása, hanem egy tudatos lépés.
+Ha az érzelmek visszatartása mellett tartós lehangoltság, feszültségtől való fizikai rosszullét, alvászavar, indulatkitörések vagy egyedüllét-érzés jelentkezik, érdemes szakemberrel beszélni. A pszichoterápia biztonságos terep lehet az érzések megismerésére és kifejezésére, és a séma-fókuszú munka a belső szabályok felderítésében is segíthet. A segítségkérés nem a kontroll feladása, hanem egy tudatos lépés. Ha a harag vagy a kontrollvesztéstől való félelem mögött valós erőszakos impulzusok állnak (például valakit megütnél, vagy tartósan ilyen gondolataid vannak), ne várj: fordulj háziorvoshoz, pszichiáterhez vagy pszichológushoz, vagy hívd a 116-123-as számot (Lelki Elsősegély), azonnali veszélyben pedig a 112-t. Ha önsértés vagy az élet feladásának gondolata merül fel, ugyanezek a számok érvényesek. Módszert itt nem írunk le. Ha egy közeli személy elvesztése után hetekig tartó alvászavar vagy kimerültség marad, azt a háziorvos is nézze meg, mert a gyászhoz testi tünetek is társulhatnak, és az alvás segítséggel javítható.
 
 ## Alacsony, közepes és magas pontszám {d}
 
-Az eredmény az 1–6 közötti átlag. A határokat (2,7 és 4,3) a felület rajzolta meg a skála szélső harmadai szerint; nem publikált értékek.
+Az eredmény az 1–6 közötti átlag. A határokat (2,7 és 4,3) a felület rajzolta meg a skála szélső harmadai szerint (az 1–6 tartomány harmadolópontjai 2,67 és 4,33); nem publikált értékek. Az átlag mellett kiegészítő mutató az 5–6-os válaszok száma és aránya (itt: hány tétel a kilenc közül „erősen jellemző”); ez nem határérték és nem nyers klinikai jelzés, hanem azt mutatja, hány állítás illik rád a legerősebben. Az átlag és az 5–6-os arány eltérhet: lehet kis átlag mellett egy-két erős tétel, vagy közepes átlag mellett sok közepes válasz.
 
 **Alacsony.** Többnyire szabadon kifejezed az érzéseidet, és nem félsz tőlük. Az érzelmi nyitottság helyzetfüggő, ezért ez sem jelenti, hogy mindig mindent meg kell osztani.
 
@@ -188,52 +192,52 @@ Gergely a feleségével húsz éve él együtt. A munkáját szereti, otthon vis
 
 A felesége egy este megkérdezi:
 
-> „Hiányzik az apád?”
-> „Persze. De mit lehet tenni.”
-> „Nem azt kérdeztem, mit lehet tenni. Azt kérdeztem, hogy hiányzik-e.”
+> A felesége: „Hiányzik az apád?”
+> Gergely: „Persze. De mit lehet tenni.”
+> A felesége: „Nem azt kérdeztem, mit lehet tenni. Azt kérdeztem, hogy hiányzik-e.”
 
-Gergely hosszan hallgat, aztán azt mondja: „Nagyon.” Ennyit mond, a felesége pedig csak fogja a kezét. Ez az első alkalom hónapok óta, hogy sírt.
+Gergely hosszan hallgat, aztán azt mondja: „Nagyon.” Ennyit mond, a felesége pedig csak fogja a kezét. Gergely szeme megtelik könnyel, ami hónapok óta először történik meg előtte.
 
-Mit érdemes megfigyelni? A kérdés, amely nem megoldást kért, hanem érzést. A rövid, őszinte mondat többet tett, mint a három hónapnyi intézkedés.
+A kérdés nem megoldást kért, hanem érzést. A rövid, őszinte mondat ezúttal közelebb vitte őket egymáshoz, bár az alvászavar még hetekig megmaradt, és Gergely végül a háziorvosához fordult vele.
 
 [kérdés] Kinek a kérdése lenne az, amelyre egyetlen igaz szóval válaszolnál a megszokott megoldás helyett?
 
 ### Zsófia, 29 éves, grafikus
 
-Zsófia vidám, közvetlen ember, de a haragját sosem mutatja. Amikor a főnöke harmadszor módosítja utolsó pillanatban a megrendelést, mosolyog és vállalja. Hazaérve órákig dühöng, aztán másnap félrebeszél egy barátnőjének a beszélgetésről. Ha kérdezik, azt mondja: „Nem szeretek veszekedni.”
+Zsófia vidám, közvetlen ember, de a haragját sosem mutatja. Amikor a főnöke harmadszor módosítja utolsó pillanatban a megrendelést, mosolyog és vállalja. Hazaérve órákig dühöng, aztán másnap panaszkodik egy barátnőjének a beszélgetésről. Ha kérdezik, azt mondja: „Nem szeretek veszekedni.”
 
 [példa] Zsófia a haragot nem engedi a kapcsolatba, ezért az áttételesen mutatkozik meg: fáradtságban, cinikus megjegyzésekben, halogatásban. A főnöke nem tudja, hogy a módosítás neki mennyire sok.
 
 Egy kolléganője azt mondja:
 
-> „Szerintem szólnod kellene neki.”
-> „Majd megsértődik.”
-> „Lehet. De ha nem tudja, nem tud változtatni.”
+> A kolléganője: „Szerintem szólnod kellene neki.”
+> Zsófia: „Majd megsértődik.”
+> A kolléganője: „Lehet. De ha nem tudja, nem tud változtatni.”
 
-Zsófia egy héttel később leírja e-mailben: „A hirtelen módosításokat nehezen tudom befogadni. Kérem, hogy két napnál korábban jelezzék.” A főnök felelete rövid: „Rendben, köszi, hogy szóltál.”
+Zsófia egy héttel később leírja e-mailben: „A hirtelen módosításokat nehezen tudom befogadni. Kérem, hogy két napnál korábban jelezzék.” A főnök válasza rövid: „Rendben, köszi, hogy szóltál.”
 
-Mit érdemes megfigyelni? A harag információként szolgált, nem támadásként. Az e-mail lehetőséget adott a megfogalmazásra, ami a közvetlen beszélgetésnél nehezebb lett volna.
+A harag információként szolgált, nem támadásként. Az e-mail lehetőséget adott a megfogalmazásra, ami a közvetlen beszélgetésnél nehezebb lett volna; a következő módosításnál viszont Zsófia ismét hallgatott, és újra kellett kezdenie.
 
 [kérdés] Hol vezeted el a haragodat kerülő úton, és mi lenne az egyszerű, közvetlen mondat helyette?
 
-### Margit, 63 éves, nyugdíjas tanár
+### Hanna, 63 éves, nyugdíjas tanár
 
-Margit a nagymamája után tanulta meg, hogy „a rendes ember nem panaszkodik”. A gyerekei felnőttek, és a lánya egyszer azt mondta neki: „Anya, én sosem tudtam, hogy szeretsz-e.” Margit megrendült. Ő mindig is szerette őket, főzött, segített, de szavakkal soha nem mondta, mert számára az üres szó volt.
+Hanna a nagymamája után tanulta meg, hogy „a rendes ember nem panaszkodik”. A gyerekei felnőttek, és a lánya egyszer azt mondta neki: „Anya, én sosem tudtam, hogy szeretsz-e.” Hanna megrendült. Ő mindig is szerette őket, főzött, segített, de szavakkal soha nem mondta, mert számára az üres szó volt.
 
-[példa] A séma nála a szeretet kimondását zárja ki, nem magát a szeretetet. A gondoskodás tettei hűek, de a lány számára a hiányzó mondat hiányzik.
+[példa] A séma Hannánál a szeretet kimondását zárja ki, nem magát a szeretetet. A gondoskodás tettei hűek, de a lány számára a hiányzó mondat hiányzik.
 
-Margit másnap felhívja a lányát:
+Hanna másnap felhívja a lányát:
 
-> „Azt mondtad a minap, hogy nem tudtad, szeretlek-e. Én… szeretlek. Nehéz kimondanom.”
-> „Anya, ez nagyon sokat jelent.”
+> Hanna: „Azt mondtad a minap, hogy nem tudtad, szeretlek-e. Én… szeretlek. Nehéz kimondanom.”
+> A lánya: „Anya, ez nagyon sokat jelent.”
 
-A beszélgetés rövid és esetlen, de a lánya azóta gyakrabban hívja. Margit minden hívás után egy kis papírlapra leír egy mondatot, amit szeretne legközelebb elmondani.
+A beszélgetés rövid és esetlen, de a lánya azóta gyakrabban hívja. Hanna minden hívás után egy kis papírlapra leír egy mondatot, amit szeretne legközelebb elmondani.
 
-Mit érdemes megfigyelni? A változás nem kora kérdése: a hatvan feletti is gyakorolhat új módon kapcsolódni. A nehézség elismerése („nehéz kimondanom”) segít a másiknak is.
+A változás nem kora kérdése: a hatvan feletti is gyakorolhat új módon kapcsolódni. A nehézség elismerése („nehéz kimondanom”) segít a másiknak is.
 
 [kérdés] Van valaki, akinek már régen el kellene mondanod egy mondatot, amit csak tettekben mutattál meg?
 
-**Mit mutat a három történet együtt?** Gergely a feladatokba menekül, Zsófia megfelel és utólag dühöng, Margit tettekkel szeret, de szóban nem. Mindhármuknál volt valós oka a visszafogásnak, és mindhármuknál egy rövid, őszinte mondat adta a fordulatot. A változás nem az érzelmek hirtelen kiáradása volt, hanem egy kis, kontrollált megnyilvánulás.
+**Mit mutat a három történet együtt?** Gergely a feladatokba menekül, Zsófia megfelel és utólag dühöng, Hanna tettekkel szeret, de szóban nem. Mindhármuknál volt valós oka a visszafogásnak, és mindhármuknál egy rövid, őszinte mondat adta a fordulatot. A változás nem az érzelmek hirtelen kiáradása volt, hanem egy kis, kontrollált megnyilvánulás.
 
 ## Kommunikációs példák
 
@@ -269,7 +273,7 @@ Figyeld meg, hol érzed a testedben a feszültséget, és mondd magadban: „Itt
 
 *Cél:* a kifejezés gyakorlása alacsony tétben. *Időtartam:* egy hét.
 
-Válassz egy biztonságos embert, és mondj neki naponta egyetlen érzést vagy örömöt: „örültem, hogy írtál”, „ez nagyon jól esett”. Figyeld meg a reakciót és a saját testi állapotodat.
+Válassz egy biztonságos embert, és mondj neki naponta egyetlen érzést vagy örömöt: „örültem, hogy írtál”, „ez nagyon jól esett”. Figyeld meg a reakciót és a saját testi állapotodat. Ha szeretnél a fokozatokhoz igazodni, az első héten csak magadban nevezd meg az érzést (felismerés), a másodikon mondj ki egy rövid jelzést („ez nekem nehéz”), a harmadikon oszd meg, mi történt és mit kérnél, a negyediken pedig maradj ott a másik jelenlétében az érzéssel, amíg el nem csendesedik. Egy nehéz héten nyugodtan maradj az előző fokozatnál.
 
 *Biztonsági megjegyzés:* olyan embert válassz, akivel eddig is biztonságban érezted magad.
 
@@ -285,6 +289,6 @@ Válassz egy biztonságos embert, és mondj neki naponta egyetlen érzést vagy 
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] A fejezet három 2026-os áttekintésre épül: az érzelemkifejezési rugalmasság és a mentális egészség kapcsolatáról (29 vizsgálat), a gyermekkori érzelmi bántalmazás és a felnőttkori érzelemszabályozás összefüggéséről (124 minta) és az érzelemszabályozási nehézségekről a pszichiátriai állapotokban (188 vizsgálat). Mindhárom csoportszintű, nagyrészt keresztmetszeti adat; egyéni életútra nem vonatkoztatható, és az okok irányát nem döntik el.
+[kutatás] A fejezet három 2026-os áttekintésre épül, emellett Pilkington és mtsai (2021) metaanalízisére a gyermekkori élmények és sémák kapcsolatáról: az érzelemkifejezési rugalmasság és a mentális egészség kapcsolatáról (29 vizsgálat), a gyermekkori érzelmi bántalmazás és a felnőttkori érzelemszabályozás összefüggéséről (124 minta) és az érzelemszabályozási nehézségekről a pszichiátriai állapotokban (188 vizsgálat). Mindhárom csoportszintű, nagyrészt keresztmetszeti adat; egyéni életútra nem vonatkoztatható, és az okok irányát nem döntik el.
 
 Mit nem tud ez a fejezet? Nem diagnosztizál, lektor nem olvasta, és a sávok a felület saját húzásai. Ha a visszatartott érzések mellé elviselhetetlen feszültség, kilátástalanság vagy önsértés gondolata társul, szólj háziorvosnak, pszichológusnak vagy olyannak, akiben bízol. Segélyvonal: Lelki Elsősegély, 116-123, a nap bármely órájában. Azonnali veszélyben a 112 a megfelelő szám.

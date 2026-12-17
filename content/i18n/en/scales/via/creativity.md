@@ -17,6 +17,8 @@ title: Creativity
 
 The local VIA-72 version measures twenty-four strengths with three statements each. The statements for Creativity: your new ideas often surprise others, you enjoy immersing yourself in new and unusual thoughts, and others consider you creative. You mark on a five-point scale, the extremes being "not at all" and "very much", and the sum moves between three and fifteen. The app ranks the strengths in order and highlights the first five.
 
+Creativity here is not the same as art: it is also everyday creativity when someone finds a new way to solve a family or workplace task, while an outstanding creation that is new to others as well is a rarer, separate question. The three items mainly touch the former.
+
 This is not the official VIA questionnaire: the page itself calls it a model-based abbreviation. I found no data on Hungarian validation, so I do not claim a match with the official result either.
 
 The three sentences ask at the same time about your way of thinking and about the feedback from your environment. It does not show whether you really create, whether your ideas are usable, or everything you do differently from your surroundings. In a high-spirited week it may be higher, in an exhausted period lower.
@@ -183,7 +185,15 @@ Choose an everyday activity and change one element in it: the route, the order, 
 
 *Careful:* don't experiment in a safety-related or regulated situation.
 
-### 4. Asking for feedback
+### 4. Two incompatible things
+
+*Aim:* practising idea generation with combination and constraint. *Time:* ten minutes, any time.
+
+Choose at random two things or concepts far from each other (for example "umbrella" and "calendar"), and within ten minutes write down at least five ways in which they can be connected or how a new thing could be made of them. Set a time limit, and do not select while doing it.
+
+*Careful:* if the constraint causes anxiety, extend the time; the aim is play.
+
+### 5. Asking for feedback
 
 *Aim:* putting the idea out there. *Time:* one conversation.
 

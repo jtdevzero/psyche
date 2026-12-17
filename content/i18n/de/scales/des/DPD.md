@@ -11,8 +11,6 @@ title: Depersonalisation und Derealisation
 
 [magyarázat] Kurze, vorübergehende Entfremdung kommt bei vielen vor, wenn sie müde oder angespannt sind. Der Wert zeigt die Häufigkeit, nicht, was dahintersteht, und er bedeutet keine Diagnose.
 
-Wenn das ab und zu vorkommt, ist es meist vorübergehend und vergeht, wenn die körperliche Müdigkeit oder die Anspannung nachlässt.
-
 [kérdés] In welcher Situation löst sich die Welt bei dir am stärksten vom Wirklichkeitsgefühl?
 
 ## Was die Skala misst und was nicht {d}
@@ -20,6 +18,8 @@ Wenn das ab und zu vorkommt, ist es meist vorübergehend und vergeht, wenn die k
 Die Plattform ordnet hier die Items 7, 11, 12, 13, 22 und 27 zu. Sie fragen, ob du dich von außerhalb deines Körpers betrachtest, ob du im Spiegel fremd aussiehst, ob die Welt unwirklich erscheint, ob sich dein Körper nicht wie deiner anfühlt, ob du Dinge tust, die du nicht verstehst, als wärst du jemand anderes, und ob du in deinem Kopf anweisende oder kommentierende Stimmen hörst. In Zehnerschritten gibst du zwischen 0 und 100 % an, die Subskala ist der Durchschnitt davon.
 
 Es handelt sich nicht um ein diagnostisches Instrument. Eine ungarische Validierung habe ich nicht gefunden, und die Grenzen 15 und 30 sind die eigene Einteilung dieser Seite, keine veröffentlichten klinischen Werte. Einen Taxon- oder klinischen Schwellenwert gebe ich bewusst nicht an.
+
+Ein wichtiger Punkt, den man leicht falsch liest: In der Fachliteratur gilt beim DES ein Wert um 30 als Screening-Grenze für den Mittelwert der vollständigen 28-Item-Skala. Hier handelt es sich dagegen um eine Subskala mit sechs Items, deren Grenzen 15 und 30 nur die eigene Lesehilfe dieser Seite sind. Die beiden 30er bedeuten nicht dasselbe, und der Wert der Subskala lässt sich nicht mit der Screening-Grenze der Gesamtskala vergleichen.
 
 Die Subskala kann eine einmalige, durch Angst ausgelöste Entfremdung nicht von einem lang anhaltenden, störenden Zustand unterscheiden, und das letzte Item, das sich auf Stimmen bezieht, zeigt nicht immer Dissoziation an. Darüber kann nur eine persönliche Untersuchung entscheiden.
 
@@ -31,7 +31,7 @@ Die Subskala kann eine einmalige, durch Angst ausgelöste Entfremdung nicht von 
 
 [kutatás] In einer spanischen Untersuchung (Perona-Garcelán u. a., 2014) ging die Fähigkeit zu achtsamer Gegenwart mit geringerer Depersonalisation einher, belastende Kindheitserfahrungen mit höherer. Das ist ein Gruppendurchschnitt, keine individuelle Erklärung.
 
-[magyarázat] Der Wirkmechanismus ist also nicht eine einzelne Ursache, sondern eine Kette: Anspannung, Entfremdung, Schrecken vor der Entfremdung, neue Anspannung.
+[modell] Der Wirkmechanismus ist also nicht eine einzelne Ursache, sondern eine Kette: Anspannung, Entfremdung, Schrecken vor der Entfremdung, neue Anspannung.
 
 ## Woher sie kommen kann {d}
 
@@ -200,7 +200,17 @@ Notiere jedes Mal, was vorausging: Schlaf, Essen, Substanz, Stress, Ort.
 
 Wenn das Gefühl kommt, sag dir innerlich: „Das ist Entfremdung. Sie wird vergehen."
 
-*Pass auf:* Kämpfe nicht dagegen, denn das verstärkt es.
+[modell] Der Theorie zufolge kann das Ankämpfen, ständiges Beobachten und Kontrollieren das Erleben verstärken; das ist nicht bewiesen, aber das Benennen kann beruhigender sein als der Kampf.
+
+*Vorsicht:* Wenn das Gefühl anhält oder auch das Aussprechen des Namens es nicht lindert, bleib nicht allein damit.
+
+### 5. Fünf-vier-drei-zwei-eins
+
+*Was es geben kann:* die Aufmerksamkeit in die Gegenwart zurückholen. *Wie lange:* zwei Wochen, ein bis zwei Versuche am Tag.
+
+Benenne im Stillen fünf Dinge, die du siehst, vier, die du fühlst (zum Beispiel die Kleidung auf der Haut oder den Boden unter den Füßen), drei, die du hörst, zwei, die du riechst, und eines, das du schmeckst. Findest du keinen Geschmack, genügt ein langsamer Schluck Wasser. Du musst dich nicht beeilen, und es macht nichts, wenn nicht alles gelingt.
+
+*Vorsicht:* Wenn die Konzentration auf Körperempfindungen die Angst verstärkt oder schwierige Erinnerungen auftauchen, verkürze die Zeit, schau aus dem Fenster oder benenne Gegenstände der Außenwelt (nicht Körperempfindungen); bei einer traumatischen Vorgeschichte übe es in Begleitung einer Fachperson.
 
 ## Wann lohnt es sich, Hilfe zu suchen?
 

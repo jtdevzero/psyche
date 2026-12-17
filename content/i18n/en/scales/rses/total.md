@@ -21,6 +21,10 @@ On data from 503 American adults, Sinclair and colleagues found that the structu
 
 [magyarázat] So the same total can mean something different for someone in their twenties and someone in their sixties; a single yardstick is not fair. I found no Hungarian validation: a local translation is in use.
 
+The scale is associated with Rosenberg's name; we do not support its origin here from a cited source. Schmitt and Allik (2005) examined it in 53 countries, with 16,998 participants, in 28 languages: the structure was roughly the same, the mean of every country was above the theoretical midpoint, but in more collectivist cultures a pull towards neutral answers was more common, and the negatively worded items were interpreted differently from country to country. According to the authors, direct comparison of country scores is therefore of limited value. All this means that it is worth comparing your scores with your own earlier values, not with foreign averages.
+
+Self-esteem has an enduring, trait-like part and a momentary, situation-bound part: the scale asks about the general relation, so a bad week may shift it temporarily, but that is not what it mainly measures. The reversed items (five negatively worded statements) are also a methodological question: response style and language difficulty can play a stronger role in them, so it is worth filling the scale in slowly and reading each item separately.
+
 It does not reveal whether your self-image is well founded or inflated, how solid it is, or in which area you know a lot.
 
 ## How it works {d}
@@ -43,7 +47,7 @@ The roots cannot be read from the ten statements. There can be several paths, an
 
 ## Unmet needs and inner conflict
 
-At its depth there is often the need for acceptance and valued equality: the experience that you do not have to earn the right to exist. If this was not fulfilled stably enough, a person either keeps proving themselves or avoids situations in which a shortcoming might come to light.
+[modell] At its depth there is often the need for acceptance and valued equality: the experience that you do not have to earn the right to exist. If this was not fulfilled stably enough, a person either keeps proving themselves or avoids situations in which a shortcoming might come to light.
 
 One voice of the inner conflict is: "I have to measure up", another's is: "I'll never be enough anyway". Meanwhile a third voice may be present too: "it would be good to finally stop paying attention to this".
 
@@ -205,6 +209,14 @@ To a compliment say: "Thank you." Afterwards don't belittle it, and don't return
 After a mistake, write three lines: what happened, what I learned, what the next step is. The word "I" should appear only in the third.
 
 *Be careful:* if mistakes keep flooding you, it is worth talking to someone.
+
+### 5. Foundations
+
+*Goal:* keeping the basic conditions that support self-esteem in order. *Time:* two weeks.
+
+Look at how your sleep, eating and movement are going, and choose one that you would improve with a tiny step (for example going to bed an hour earlier on two evenings). Being hungry and exhausted can strengthen self-criticism, but this is a suggestion, not a proven link.
+
+*Be careful:* if sleep or eating is persistently upset, do not try to sort it out alone; mention it to your GP as well.
 
 ## When is it worth asking for help?
 

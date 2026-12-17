@@ -28,17 +28,17 @@ Ez a skála a kurzushoz készült saját, önreflexiós eszköz az oldalon, nem 
 
 ## Hogyan működik {d}
 
-A kiállás egy rövid belső döntési sorban dől el. Először észreveszed, hogy valami nem stimmel (a hozzáállás, az elosztás, a kérés). Aztán megmérlegeled a kimondás árát: ellenállás, kapcsolati feszültség, rossz benyomás. Végül vagy kimondod, vagy lenyeled. A kimondás jó esetben tisztázza a helyzetet, és megtanítja az agyadnak, hogy a félelem nagyobb volt a valós következménynél. A lenyelés nyugalmat ad, de a feszültség és a megoldatlan ügy megmarad.
+A kiállás egy rövid belső döntési sorban dől el. Először észreveszed, hogy valami nem stimmel (a hozzáállás, az elosztás, a kérés). Aztán megmérlegeled a kimondás árát: ellenállás, kapcsolati feszültség, rossz benyomás. Végül vagy kimondod, vagy lenyeled. [modell] A kimondás jó esetben tisztázhatja a helyzetet, és megtapasztalhatod, hogy a félelem nagyobb volt a valós következménynél, bár ez nem mindig így alakul. A lenyelés rövid távon nyugalmat adhat, de a feszültség és a megoldatlan ügy megmaradhat.
 
 [modell] Az önhatékonyság elmélete (Bandura, 1977) szerint a „meg tudom csinálni” érzése nagyrészt a saját, sikeres próbálkozásokból épül. Ebből az következik, hogy a kiállás gyakorlással erősödhet, és a kis lépések is számítanak. Ez elméleti gondolat, nem a kérdőíven mért eredmény.
 
-[kutatás] Tunéziai elsőéves orvostanhallgatókat (125 fő) vizsgált a Rathus-skálával Ben Cherifa és munkatársai (2022). Szerintük az asszertivitás szóródásának nagyjából egyharmadát az önértékelés, a világos üzenetküldés, a szorongás-depresszió és a nem együtt magyarázta.
+[kutatás] Tunéziai elsőéves orvostanhallgatókat (125 fő) vizsgált a Rathus-skálával Ben Cherifa és munkatársai (2022). Szerintük az asszertivitás pontszámainak szóródásából 31%-ot az önértékelés, a világos üzenetek küldése (kommunikációs készség), a szorongás vagy lehangoltság és a férfi nem együtt magyarázta.
 
 [magyarázat] A felmérés egyszeri keresztmetszet, az okokat nem bontja ki, és hallgatói mintáról szól. Annyit sugall, hogy a kiállás körül ott az önértékelés, a közlés módja és a hangulat is.
 
-[kutatás] Egy tizenegy vizsgálatot összegző metaanalízis szerint a strukturált asszertív kommunikációs képzés javította az ápolók és ápolóhallgatók megszólalási viselkedését a hibák jelzésekor (Chen és mtsai, 2023).
+[kutatás] Chen és mtsai (2023) áttekintése 11 vizsgálatot vett számba, ebből 9-et elemeztek metaanalízisben (összesen 804 résztvevő). A strukturált asszertív kommunikációs képzés csoportjában az ápolók és ápolóhallgatók megszólalási viselkedése a kontrollcsoporthoz képest jobb lett a gyógyítási hibák jelzésekor (SMD = 0,58), de a konfidenciaintervallum széles (0,14–1,03).
 
-[magyarázat] Ez munkahelyi, egészségügyi helyzetre vonatkozik, de jelzi, hogy a kiállás tanulható, különösen szervezett gyakorlással.
+[magyarázat] Ez munkahelyi, egészségügyi helyzetre vonatkozik, és a hatás becslése bizonytalan, de azt sugallja, hogy a kiállás szervezett gyakorlással javulhat.
 
 ## Honnan alakulhat ki {d}
 
@@ -46,7 +46,7 @@ Többféle útvonal lehetséges, és a kérdőív nem tudja eldönteni, nálad m
 
 [magyarázat] Hatnak a kulturális szabályok is (ki mondhat ellent kinek), a hierarchia, az anyagi függés, és az, hogy a környezet mit tekint „rendes viselkedésnek”. A fáradtság, a lehangoltság és az aktuális szorongás szintén megváltoztatja, mit mersz.
 
-[kutatás] Az Emran és munkatársai (2020) által áttekintett „silencing the self” elmélet a nők mentális egészségét a kapcsolatok felől nézi: középpontjában az áll, hogy a közeli kapcsolatok elsőbbsége miatt valaki elhallgat.
+[kutatás] Az Emran és munkatársai (2020) narratív áttekintésében szereplő „silencing the self” („önmagad elhallgattatása”) elmélet a nők mentális egészségét a kapcsolatok felől nézi: a közeli kapcsolatok elsőbbsége befolyásolja a nők mentális egészségét, és az áttekintés ezt a depresszió, az evészavar és a premenstruációs diszfória kapcsán vizsgálja. Kuang és mtsai (2025) kínai egyetemista mintán (2203 fő) azt találták, hogy a mások kedvében járás erősebb fokát gyengébb jóllét kísérte; ez nem oksági állítás.
 
 [magyarázat] Ez az elmélet női mintákra épül, ezért ne vedd magadra automatikusan; azt viszont jól mutatja, hogy a kiállás nem pusztán bátorság, hanem kapcsolati ár kérdése is.
 
@@ -69,7 +69,7 @@ Hierarchikus helyzetek (főnök, orvos, idősebb rokon), nyilvános terek, érze
 
 ## Életterületek
 
-**Párkapcsolat.** Itt gyakori, hogy a kis kérések (a házimunka, a szabadidő) maradnak ki. **Család.** A szülőkkel és a testvérekkel szemben gyakran régi szabályok élnek. **Munka.** Ide tartozik a fizetésemelés kérése, a határidők és a feladatmegosztás tisztázása. **Egészség.** Az orvosnál vagy a hivatalban való kérdezés is a kiállás egyik formája.
+**Párkapcsolat.** Itt gyakori, hogy a kis kérések (a házimunka, a szabadidő) maradnak ki. **Család.** A szülőkkel és a testvérekkel szemben gyakran régi szabályok élnek. **Munka.** Ide tartozik a fizetésemelés kérése, a határidők és a feladatmegosztás tisztázása. **Egészség.** Az orvosnál vagy a hivatalban való kérdezés is a kiállás egyik formája. **Kulturális és hierarchikus környezet.** Az, hogy ki mondhat ellent kinek, munkahelyenként és családonként eltér: egy szigorúan hierarchikus munkahelyen vagy családban a nyílt ellentmondás nagyobb árral járhat, és ez nem a te gyengeséged. Előfordulhat, hogy ugyanazt a határozott mondatot másként fogadják egy nőtől és egy férfitól, vagy egy fiatalabbtól és egy idősebbtől; ez lehetséges környezeti tényező, nem szabály, és nem jelenti, hogy valaki eleve másképp „viselkedik”.
 
 ## Erősségek és vakfoltok
 
@@ -77,7 +77,7 @@ Hierarchikus helyzetek (főnök, orvos, idősebb rokon), nyilvános terek, érze
 
 ## Megkülönböztetés
 
-**Kiállás és agresszió.** A kiállás a saját igény nyílt, tiszteletteljes kimondása; az agresszió a másikét semmibe veszi. **Kiállás és önbizalom.** A skála a viselkedést kérdezi, nem a hitedet. **Kiállás és határok.** A [határok](obgy.HA) területe a nemet mondásról és a határátlépés jelzéséről szól; a kettő sokszor egy irányba mozog, de nem azonos. **Kiállás és versengő konfliktusmód.** A [versengő](tki.comp) mód a győzelemre megy, a kiállás az igényed kimondására.
+**Kiállás és agresszió.** A kiállás a saját igény nyílt, tiszteletteljes kimondása; az agresszió a másikét semmibe veszi. Négy stílust érdemes szétválasztani. A passzív stílus hallgat vagy enged (a „Nekem mindegy” akkor is, ha nem az), az asszertív kimondja az igényt tisztelettel („Én ezt másképp szeretném, beszéljünk róla”), az agresszív a másik rovására érvényesít („Ez hülyeség, csináljuk, ahogy én mondom”), a passzív-agresszív pedig nem mondja ki, hanem közvetve jelzi a neheztelést (a hallgatás, a megjegyzés, az elmaradó segítség). A skála az első kettőre kérdez rá, a harmadikra és a negyedikre közvetve. **Kiállás és önbizalom.** A skála a viselkedést kérdezi, nem a hitedet. **Kiállás és határok.** A [határok](obgy.HA) területe a nemet mondásról és a határátlépés jelzéséről szól; a kettő sokszor egy irányba mozog, de nem azonos. **Kiállás és versengő konfliktusmód.** A [versengő](tki.comp) mód a győzelemre megy, a kiállás az igényed kimondására.
 
 ## Alacsony, közepes és magas pontszám {d}
 
@@ -97,31 +97,36 @@ Három kitalált szereplő, három különböző helyzet. A tiéd bármilyen leh
 
 Lilla a csoportmunkában mindig a legtöbbet dolgozik, mert nem akar szólni, hogy a többiek elmaradnak.
 
-> „Neked mennyi jutott ebből a feladatból?”
-> „Szinte az egész. De nem akartam reklamálni.”
-> „És ha egyszerűen megkérdeznéd, ki mit vállal?”
+> A szobatársa: „Neked mennyi jutott ebből a feladatból?”
+> Lilla: „Szinte az egész. De nem akartam reklamálni.”
+> A szobatársa: „És ha egyszerűen megkérdeznéd, ki mit vállal?”
 
-[példa] Lilla a következő megbeszélésen táblázatot rajzol, és azt kérdezi: „Ki melyik részt viszi?” A csoport meglepően könnyen elfogadja.
+[példa] Lilla a következő megbeszélésen táblázatot rajzol, és azt kérdezi: „Ki melyik részt viszi?” A csoport meglepően könnyen elfogadja, bár egyikük megsértődik, és Lilla napokig bizonytalan marad, jól döntött-e.
+
+[kérdés] Mikor volt utoljára olyan, hogy egy egyszerű kérdés kevesebb ellenállást váltott ki, mint amire számítottál?
 
 ### Péter, 36 éves, informatikus csapatvezető
 
 Péter a vezetői értekezleten udvariasan, de rendre elmondja, ha nem ért egyet. Tudja a hangnemet, de a családjában ezt nem teszi meg.
 
-> „Az anyád újra megkérdezte, mikor költözöl közelebb.”
-> „Mondtam neki, hogy gondolkodom.”
-> „Ezt már két éve mondod.”
+> Péter párja: „Az anyád újra megkérdezte, mikor költözöl közelebb.”
+> Péter: „Mondtam neki, hogy gondolkodom.”
+> Péter párja: „Ezt már két éve mondod.”
 
-[példa] Péter elmondja az anyjának, hogy nem tervez költözni, és megkérdezi, hogyan tudnak más módon közelebb kerülni. Az első beszélgetés fájdalmas, de a következők tisztábbak.
+[példa] Péter elmondja az anyjának, hogy nem tervez költözni, és megkérdezi, hogyan tudnak más módon közelebb kerülni. Az első beszélgetés fájdalmas, a következők tisztábbak, de az anyja egy ideig sértődötten reagál.
 
-### Ilona, 63 éves, nyugdíjas
+[kérdés] Hol vagy te Péter helyzetében: ott, ahol a munkában könnyű kiállnod, otthon pedig nehéz?
 
-Ilona évek óta nem kérdezi meg az orvosát, mire való az egyik gyógyszere.
+### Edit, 63 éves, nyugdíjas
 
-> „Értette, amit mondtam a gyógyszerről?”
-> „Persze, doktor úr.”
-> „Van kérdése?”
+Edit évek óta nem kérdezi meg az orvosát, mire való az egyik gyógyszere.
 
-[példa] Ilona felírja a három kérdését egy cetlire, és a következő alkalommal a cetliről olvassa fel őket. Az orvos elmagyarázza, és Ilona először érzi, hogy része a saját kezelésének.
+> Az orvos: „Értette, amit mondtam a gyógyszerről?”
+> Edit: „Persze, doktor úr.”
+> Az orvos: „Van kérdése?”
+> Edit: „Nincs, köszönöm.”
+
+[példa] Edit felírja a három kérdését egy cetlire, és a következő alkalommal a cetliről olvassa fel őket. Az orvos elmagyarázza, és Edit először érzi, hogy része a saját kezelésének.
 
 [kérdés] Melyik az a kérdés vagy kérés, amit már régóta halogatsz?
 
@@ -130,6 +135,10 @@ Ilona évek óta nem kérdezi meg az orvosát, mire való az egyik gyógyszere.
 - Eltérő véleménynél: „Én ezt máshogy gondolom, elmondhatom, miért?”
 - Kérés: „Szükségem lenne erre, mikor tudod megtenni?”
 - Igazságtalanságnál: „Ez nekem nem tűnik méltányosnak, beszéljünk róla.”
+- Nemet mondásnál: „Ezt most nem tudom vállalni, de a jövő héten tudok segíteni.”
+- Fizetésemelésnél: „Az elmúlt évben ezekkel a feladatokkal bővült a munkám. Szeretném megbeszélni, hogyan jelenik ez meg a fizetésemben.”
+
+Ha nehezen jön a megfogalmazás, használhatsz egy háromlépéses szerkezetet: helyzet, hatás, kérés. Például: „Amikor a határidőt az utolsó napon változtatod (helyzet), nekem nincs időm rendesen elkészíteni (hatás). Kérlek, jelezd előbb a változást (kérés).” Vagy: „Amikor a vacsora utáni mosogatás mindig rám marad, elfáradok, és neheztelni kezdek. Szeretném, hogy felváltva csináljuk.” Ez a szerkezet a kommunikációs gyakorlatokban ismert; az itt hivatkozott források nem vizsgálták, ezért gyakorlati ötletnek tekintsd, nem bizonyított módszernek.
 
 ## Gyakorlatok
 
@@ -137,11 +146,11 @@ Négy rövid kísérlet. Ha bármelyik túl nagy félelmet vagy önvádat vált 
 
 ### 1. Egy mondat naponta
 
-*Mire jó:* hogy a kimondás hétköznapivá váljon. *Mennyi:* két hétig naponta egy mondat. Mondj ki egy véleményt vagy kérést, amit eddig magadban tartottál, és írd le, mi lett belőle.
+*Mire jó:* hogy a kimondás hétköznapivá váljon. *Mennyi:* két hétig naponta egy mondat. Mondj ki egy véleményt vagy kérést, amit eddig magadban tartottál, és írd le, mi lett belőle. *Vigyázz:* ahol a másik agresszív, vagy a kimondás komoly kárral járhat (például bántalmazó kapcsolatban vagy kiszolgáltatott munkahelyi helyzetben), ne ott gyakorolj; előbb próbáld biztonságos helyen, egy megbízható embernél.
 
 ### 2. Előpróba
 
-*Cél:* a lámpaláz tompítása. *Idő:* tíz perc előtte. A tervezett mondatot írd le, vagy mondd el egyszer félhangosan, még a helyzet előtt.
+*Cél:* a lámpaláz tompítása. *Idő:* tíz perc előtte. A tervezett mondatot írd le, vagy mondd el egyszer félhangosan, még a helyzet előtt. *Vigyázz:* az előpróba a nyugodt, kiszámítható helyzetekre való; ha a másik fél bántalmazó vagy kiszámíthatatlan, ne próbáld egyedül, hanem kérj segítséget (lásd lent).
 
 ### 3. Kimondott kérés
 
@@ -149,14 +158,14 @@ Négy rövid kísérlet. Ha bármelyik túl nagy félelmet vagy önvádat vált 
 
 ### 4. Utóérzés napló
 
-*Cél:* a valós következmény összevetése a félelemmel. *Idő:* kimondás után tíz perc. Írd le, mit féltél, és mi történt valójában.
+*Cél:* a valós következmény összevetése a félelemmel. *Idő:* kimondás után tíz perc. Írd le, mit féltél, és mi történt valójában. *Vigyázz:* ha a valós következmény súlyos vagy ijesztő volt, ne elemezd egyedül, beszéld meg valakivel.
 
 ## Mikor érdemes segítséget kérni?
 
-Ha azért használnak ki vagy félemlítenek meg, mert nem állsz ki magadért, ha a kimondástól való félelem tartós szorongásba, kimerültségbe vagy lehangoltságba fordul, vagy önbántó gondolat jelenik meg, beszélj szakemberrel. Első beszélgetésre a háziorvos és a pszichológus is megfelel. Ha épp most kell valaki, a Lelki Elsősegély-vonal (116-123) hívható, életveszélyben a 112.
+Ha kihasználnak vagy megfélemlítenek, és ezért nehéz kiállnod magadért, ez nem a te hibád. Bántalmazó vagy kényszerítő kapcsolatban a kiállás gyakorlása nem biztonságos, és ott a biztonságod az első: keress meg egy szakembert vagy segélyvonalat (például a Lelki Elsősegély-vonalat, 116-123, vagy az országos áldozatsegítő vonalat, melynek számát az áldozatsegítő szolgálat hivatalos oldalán ellenőrizd). Beszélj szakemberrel akkor is, ha a kimondástól való félelem tartós szorongásba, kimerültségbe vagy lehangoltságba fordul, vagy önbántó gondolat jelenik meg. Első beszélgetésre a háziorvos és a pszichológus is megfelel. Ha épp most kell valaki, a Lelki Elsősegély-vonal (116-123) hívható, életveszélyben a 112.
 
 ## Szakirodalom és korlátok {d}
 
-[kutatás] Az itt idézett művek közül a viselkedés összefüggéseit Ben Cherifa és mtsai (2022), a tréninghatást Chen és mtsai (2023), a kapcsolati elhallgatást Emran és mtsai (2020) adja, ezek absztraktját elolvastam. Bandura (1977) elméleti közleményéhez a PubMed nem ad absztraktot, ezért csak a fogalmi hátteret vettem át. A Kuang és mtsai (2025) kínai egyetemista mintán (2203 fő) a mások kedvében járás erősebb fokát gyengébb jóllét kísérte, ez azonban nem oksági állítás, és csak a hátteret színezi.
+[kutatás] Az itt idézett művek közül a viselkedés összefüggéseit Ben Cherifa és mtsai (2022), a tréninghatást Chen és mtsai (2023), a kapcsolati elhallgatást Emran és mtsai (2020) adja, ezek absztraktja ellenőrzött. Bandura (1977) elméleti közleményéhez a PubMed nem ad absztraktot, ezért csak a fogalmi háttere szerepel. A Kuang és mtsai (2025) vizsgálat a „Honnan alakulhat ki” szakaszban jelenik meg, csak háttérként.
 
 A skála négy tétel, kurzushoz írt és nem validált, normaadat nincs mellette. A sávokat mi húztuk meg, a szöveget nem olvasta szakember, diagnózist belőle ne olvass ki.

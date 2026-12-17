@@ -27,7 +27,7 @@ Was der Punktwert nicht zeigt: Er misst keine Hyperaktivität, keine Aufmerksamk
 
 Das Funktionieren des Impulsiven Kindes lässt sich oft in einem Kreislauf aus vier Schritten beschreiben. Erstens tritt eine innere Anspannung auf: Langeweile, Angst, eine Kränkung, ein schmerzhaftes Schweigen. Zweitens verengt sich die Aufmerksamkeit, und das Ziel wird eine einzige Sache: die Anspannung zu beenden, möglichst jetzt. Drittens geschieht die Handlung (ein Kauf, eine Nachricht, Essen, das Verlassen einer Besprechung, noch eine Folge, noch ein Glas). Viertens folgt eine kurze Erleichterung, dann Bedauern oder Scham, die neue Anspannung bringen. Das macht den Kreislauf selbsterhaltend: Das Bedauern ist unangenehm, und das Unbehagen ruft denselben Schritt hervor.
 
-[példa] Réka arbeitet nach Mitternacht an einer Abgabe. Um halb zwölf öffnet sie schon das dritte Nachrichtenportal, weil der geplante Absatz schwer erscheint. Eine Stunde später öffnet sie einen neuen Tab und bestellt etwas, das am nächsten Tag ankommt. Ein Teil der Aufgabe ist auch geschafft, aber auch die Müdigkeit und die Scham sind da. Der Modus geht von der Schwierigkeit aus, nicht von Faulheit.
+[példa] Timea arbeitet nach Mitternacht an einer Abgabe. Um halb zwölf öffnet sie schon das dritte Nachrichtenportal, weil der geplante Absatz schwer erscheint. Eine Stunde später öffnet sie einen neuen Tab und bestellt etwas, das am nächsten Tag ankommt. Ein Teil der Aufgabe ist auch geschafft, aber auch die Müdigkeit und die Scham sind da. Der Modus geht von der Schwierigkeit aus, nicht von Faulheit.
 
 [kutatás] Die Überblicksarbeit von Cyders und Smith von 2008 beschreibt zwei verwandte Merkmale der „Dringlichkeit“ (Urgency): Der Mensch neigt zu übereiltem, schlecht durchdachtem Handeln, wenn er sich in einem starken positiven oder negativen Gefühlszustand befindet. Nach Ansicht der Autoren sind diese Merkmale von anderen Neigungen zu übereiltem Handeln getrennt und spielen eine eigene Rolle bei problematischen Verhaltensweisen wie Alkoholkonsum, Essanfällen, Drogenkonsum und riskantem Sexualverhalten.
 
@@ -46,6 +46,8 @@ Aus einem kurzen Fragebogen lässt sich nicht erkennen, warum du gerade in diese
 [modell] Nach der Modustheorie kann das Impulsive Kind stärker sein, wenn in der Kindheitsumgebung die Erfüllung der Bedürfnisse unvorhersehbar war oder wenn Grenzen entweder zu locker oder zu hart gehalten wurden. Nach dem einen Weg lernt das Kind nicht zu warten, weil jeder Wunsch erfüllt wird oder weil gar keiner erfüllt wird, und dann ist das „Jetzt“ der einzige sichere Moment. Ein anderer Weg ist, dass die Regeln willkürlich waren und Rebellion oder unberechenbares Nachgeben Teil des Musters wurden. Ein dritter: Das Kind kam einfach mit einem lebhaften, emotional starken Temperament zur Welt, an das man sich schwer anpassen konnte. Das sind bedingte Wege, und sie können auch zusammen auftreten.
 
 [kutatás] Die Modi wurden früh an klinischen Gruppen erprobt. Arntz und Kollegen fanden 2005 in der Borderline-Gruppe vier charakteristische Modi, darunter das Wütende/Impulsive Kind. Lobbestael und Kollegen fanden 2005 in einer kleineren Stichprobe (16–16–16 Personen) in der Borderline- und in der antisozialen Gruppe dieselben vier Modi, und beide Gruppen berichteten deutlich mehr frühe Misshandlung als Nichtpatienten.
+
+[magyarázat] Wichtig ist, dass es in der Literatur für die Borderline-Gruppe einen einzigen zusammengefassten Modus „Wütendes/Impulsives Kind“ gibt, während auf dieser Seite das Wütende Kind und das Impulsive Kind getrennte Modi sind. Ergebnisse zu klinischen Stichproben beschreiben also nicht dasselbe Konstrukt und lassen sich nicht auf diesen selbstreflexiven Modus verallgemeinern.
 
 [magyarázat] Das sind korrelative Ergebnisse aus kleinen klinischen Stichproben. Sie sagen nicht, dass der impulsive Zustand aus Misshandlung stammt, und es folgt aus ihnen auch nicht, dass du eine solche Vorgeschichte hättest, wenn du oft hastest. Ein solches Muster weist auf einen möglichen Zusammenhang hin, es beweist den Weg nicht.
 
@@ -99,6 +101,8 @@ Die überkompensierende Strenge ist besonders häufig: Der Modus des Strafenden 
 
 **Gesundheit und Gewohnheiten.** Essen, Alkohol, Bildschirmzeit. Dieser Bereich überschneidet sich mit dem Modus Distanzierter Selbstberuhiger. Wenn Alkohol- oder Substanzkonsum beunruhigend ist, kann der AUDIT-Fragebogen auf der Plattform helfen und bei Bedarf eine Fachperson.
 
+**Riskante Bereiche.** Impulsivität ist beim Glücksspiel (Online-Wetten, Spielautomaten, Kryptohandel), bei schnellem Fahren und bei plötzlichen riskanten Entscheidungen am schädlichsten, weil die Folge schnell eintritt und schwer rückgängig zu machen ist. Wenn du in diesen Bereichen mehrmals nicht einhalten konntest, was du dir vorgenommen hattest, oder wenn Schulden, Heimlichkeit oder Gefahr dazukommen, wende dich an deine Hausärztin oder deinen Hausarzt oder an eine Suchtberatung; Methoden beschreiben wir hier nicht, aber Hilfe zu suchen ist keine Schande.
+
 **Freundschaft.** Spontane Unternehmungen, Absagen verabredeter Treffen im letzten Moment. Die Impulsivität ist hier liebenswert (du bist der Motor der Runde), kann aber auch erschöpfend sein.
 
 ## Stärken und blinde Flecken
@@ -135,13 +139,13 @@ Das Ergebnis handelt von der letzten Zeit. Nach einem abgeschlossenen schweren h
 
 ## Fallbeispiele
 
-Dóra, Gergő und Margit sind erfundene Figuren. Sie zeigen drei mögliche Situationen, und deine kann ganz anders sein.
+Kamilla, Gergő, Margit und Ottó sind erfundene Figuren. Sie zeigen vier mögliche Situationen; deine kann ganz anders sein.
 
-### Dóra, 24, Studentin
+### Kamilla, 24, Studentin
 
-Mitten in der Prüfungszeit schaut Dóra nachts um drei Kleidung an und legt die Stücke in den Warenkorb, die sie „verdient“. In den nächsten Tagen kommen die Kleider an, aber der Lernstoff wird nicht weniger. Auch ihr Konto spürt es. Ihre Freundin fragt, warum sie nicht lieber weint oder schreit, wenn die Prüfung sie so belastet. Dóra lacht, dann verstummt sie.
+Mitten in der Prüfungszeit schaut Kamilla nachts um drei Kleidung an und legt die Stücke in den Warenkorb, die sie „verdient“. In den nächsten Tagen kommen die Kleider an, aber der Lernstoff wird nicht weniger. Auch ihr Konto spürt es. Ihre Freundin fragt, warum sie nicht lieber weint oder schreit, wenn die Prüfung sie so belastet. Kamilla lacht, dann verstummt sie.
 
-[példa] Bei Dóra flieht das Impulsive Kind vor der Prüfungsangst. Beim Einkaufen geht es nicht um Genuss, sondern darum, dass die Anspannung für zehn Minuten verschwindet. Später kommt Scham, und die Scham führt zurück zum Warenkorb.
+[példa] Bei Kamilla flieht das Impulsive Kind vor der Prüfungsangst. Beim Einkaufen geht es nicht um Genuss, sondern darum, dass die Anspannung für zehn Minuten verschwindet. Später kommt Scham, und die Scham führt zurück zum Warenkorb.
 
 Ihre Freundin fragt am nächsten Tag:
 
@@ -150,9 +154,9 @@ Ihre Freundin fragt am nächsten Tag:
 > „Und hat das Kleid geholfen?“
 > „Zehn Minuten lang.“
 
-Dóra führt eine Regel ein: Nach Mitternacht legt sie Dinge in den Warenkorb, bezahlt aber nicht und schaut am nächsten Abend noch einmal nach. In der ersten Woche kauft sie von neun Stücken drei. Die Anspannung bleibt auch, aber sie kann ihr schon einen Namen geben, bevor sie klickt.
+Kamilla führt eine Regel ein: Nach Mitternacht legt sie Dinge in den Warenkorb, bezahlt aber nicht und schaut am nächsten Abend noch einmal nach. In der ersten Woche kauft sie von neun Stücken drei. Die Anspannung bleibt auch, aber sie kann ihr schon einen Namen geben, bevor sie klickt.
 
-Was lohnt sich zu beobachten? Dóra hat nicht ihre Willenskraft gestärkt, sondern die Entscheidung und die Gelegenheit zeitlich getrennt.
+Was lohnt sich zu beobachten? Kamilla hat nicht ihre Willenskraft gestärkt, sondern die Entscheidung und die Gelegenheit zeitlich getrennt.
 
 [kérdés] Was würde die Anspannung, die die Suche in Gang gesetzt hat, sagen, anstelle des Gegenstands im Warenkorb?
 
@@ -194,7 +198,21 @@ Was lohnt sich zu beobachten? Die Heimlichkeit war der größte Treibstoff. Als 
 
 [kérdés] Wer ist der eine Mensch, dem du erzählen würdest, was du in letzter Zeit tust, wenn der Abend schwer ist?
 
-**Was zeigen die drei Geschichten zusammen?** Dóra trennte Wunsch und Entscheidung, Gergő setzte eine Pause vor das Ja, Margit sprach aus, was bisher ein Geheimnis war. Bei allen dreien stand hinter dem Modus ein Gefühl, und die Veränderung kam, als das Gefühl beim Namen genannt wurde.
+### Ottó, 29, Lagerarbeiter
+
+Nach der Schicht wettet Ottó auf seinem Handy. Anfangs begann er mit kleinen Einsätzen, jetzt geht der größte Teil seines Monatsgehalts dafür drauf, und vor dem Zahltag leiht er sich Geld. Wenn er verliert, setzt er sofort wieder, um „es zurückzugewinnen“. Seinen Freunden sagt er, alles sei in Ordnung, seine Partnerin hat aber schon mehrmals gefragt, wohin das Geld verschwindet.
+
+[példa] Bei Ottó verstärkt sich der impulsive Zustand um Verlust und Scham: Das „Ich muss es jetzt wiedergutmachen“ bringt den nächsten Einsatz. Wir haben diesen Fall beschrieben, damit das Impulsive Kind nicht nur mit Einkaufen oder Hast verbunden wird: Beim Glücksspiel sind die Folgen schwer und kommen schnell.
+
+> „Das Geld ist nicht das größte Problem. Sondern dass du es mir nicht sagst.“
+> „Ich wollte dir keine Angst machen.“
+> „Jetzt habe ich mehr Angst.“
+
+Als ersten Schritt ruft Ottó seinen Hausarzt an, der ihn an eine Suchtberatung überweist. Vorerst schafft er nur den ersten Termin; über die weiteren hat er noch nicht entschieden.
+
+[kérdés] Wenn eine Gewohnheit von dir finanziellen Schaden verursacht, wem würdest du es zuerst erzählen?
+
+**Was zeigen die vier Geschichten zusammen?** Kamilla trennte den Wunsch von der Entscheidung, Gergő setzte eine Pause vor das Ja, Margit sprach aus, was bisher ein Geheimnis war, Ottó kam bis zur ersten Bitte um Hilfe. Hinter dem Modus stand bei allen ein Gefühl, und neben der Veränderung zeigte sich auch der Rückfall.
 
 ## Beispiele für die Kommunikation
 
@@ -215,6 +233,8 @@ Vier Übungen zum Ausprobieren. Wenn deine Wünsche mit Selbstverletzung oder ge
 *Ziel:* eine Pause zwischen Wunsch und Handlung einfügen. *Dauer:* zwei Wochen, einmal täglich.
 
 Wenn du ein starkes Verlangen nach etwas Sofortigem spürst (Einkaufen, eine Nachricht, Essen), schreibe auf, was du möchtest, und stelle zehn Minuten ein. Entscheide nach zehn Minuten neu. Notiere, ob sich das Gefühl verändert hat. Du musst dir nichts verbieten: Das Ziel ist die Pause, nicht der Verzicht.
+
+[kutatás] Die Technik des „Urge Surfing“ beruht darauf, den Drang nicht zu unterdrücken, sondern wie eine Welle zu beobachten, die steigt, und sie vorbeiziehen zu lassen. In dem Experiment von Bowen und Marlatt (2009) mit 123 rauchenden Studierenden senkte eine kurze, aufmerksamkeitsbasierte Anleitung die Stärke des Dranges nicht nennenswert, aber während der siebentägigen Nachbeobachtung rauchte die Gruppe weniger Zigaretten; das legt nahe, dass die Technik eher die Reaktion auf den Drang verändern kann. Das ist ein vorläufiges Ergebnis in einem einzigen Rauchkontext, kein Beleg für Einkaufen oder andere Gewohnheiten. Versuche, die zehn Minuten aufmerksam zu verbringen: Wo spürst du den Sog im Körper, wird er stärker oder leiser?
 
 *Pass auf:* Wenn der Wunsch in eine gefährliche oder selbstverletzende Richtung zieht, warte nicht allein: Die Telefonseelsorge Lelki Elsősegély erreichst du unter 116-123 (Ungarn), bei unmittelbarer Gefahr unter 112. Wenn du dich außerhalb Ungarns befindest, wähle die lokale Notrufnummer (112 in der EU).
 

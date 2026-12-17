@@ -2,6 +2,17 @@
 
 A 10.2.1 előtti bejegyzések a korábbi README.md folyamszerű változásnaplójából kerültek ide, szövegük változatlan. A régi szövegben szereplő útvonalak és számok az akkori állapotot írják le, a jelenlegi állapotot az `AUDIT-CONTENT.md` és az `audit/content.json` mutatja.
 
+## Függőben: 10.68 – Lektori javítások (10. csomag; a VERSION-t az integráció emeli)
+
+- **Érintett fejezetek (9):** `audit.D`, `des.DPD`, `gse.total`, `las.pragma`, `obgy.KI`, `rses.total`, `smi.impulsive`, `via.creativity`, `ysq.ei` (10. lektori jelentés: 31 közepes, 47 kisebb, 32 ellenőrzendő, 30 bővítendő tétel). A pontozási kód és a VERSION változatlan.
+- **Tartalom:** sávhatárok egyeztetve a kóddal (las.pragma: <2 / 2–3 / 3–4 / ≥4; smi.impulsive: 4–4,99 magas, ≥5 nagyon magas), az audit.D és a YSQ 2,7/4,3 beosztás szerkesztői beosztásként jelölve; a DES teljes skálás 30-as szűrési határa és az alskála 15/30-as olvasási segédlete szétválasztva; forrásállítások az absztraktok szerint javítva (Lyssenko, Soffer-Dudek, Schönfeld, Orth, Chen, Ben Cherifa, Muris, Kim, Huang, Arntz/Lobbestael); párbeszédek `>` idézetblokkban, megnevezett beszélőkkel; ismétlődő nevek és tartalmak cserélve.
+- **Bővítés:** új eset (las.pragma: Ákos és Márton; smi.impulsive: Ottó), új gyakorlat (des.DPD: 5-4-3-2-1; rses.total: Alapok; via.creativity: Két összeférhetetlen dolog), kockázati, biztonsági és segítségkérési szövegek (audit.D, des.DPD, obgy.KI, smi.impulsive, ysq.ei), kulturális keret (las.pragma, obgy.KI, rses.total), DESC-szerű helyzet–hatás–kérés példa.
+- **Új források (2):** `schmitt2005` (PMID 16287423), `bowen2009` (PMID 20025372), `check`/`claimCheck` mezőkkel; `sofferdudek2017` típusleírása pontosítva.
+- **Fordítások:** az en/de változatban csak a szerkezet lett helyreállítva (blokksorrend, rétegjelölők, az új blokkok gépi fordítása); mind a 9 fejezet en/de szövege tartalmilag elavult a magyarhoz képest, lektorálásra vár.
+- **Nem ellenőrzött:** Carlson-féle DES-II 22. tétel faktorbesorolása, a GSE-bevezető átlag/szórás (≈29,5 / ≈5,3), Rosenberg 1965-ös eredet, a DESC-technika, Jack „silencing the self” szerzője, a magyar áldozatsegítő vonal száma (a szöveg a hivatalos oldalra mutat). A DES Carlson (1993) hivatkozását a 10.63 beolvasztása után kell forráskulccsal bekötni.
+- **Vizuális javaslatok** (nem megvalósítva): 22 tétel a lektori csomagban, `visual-10.md`.
+- **Ellenőrzés:** `content-audit` 264/264 szint-minimum, közös szöveg az oldalon 7,7%; `build-index`, `content-audit`, `content-trend`, `stamp-sw` `--check` rendben.
+
 ## 10.62 – Integrációs kiadás (2026-12-16)
 
 - Beolvasztva: 10.59 (forrásjegyzék lusta betöltése), 10.60 (billentyűzetes kérdőív, radarcímkék), 10.61 (en/de offline első használat, önálló fájl nyelve). A `sw.js`-ben mindhárom módosítása együtt van.

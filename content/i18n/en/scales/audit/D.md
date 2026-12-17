@@ -19,6 +19,8 @@ The scale consists of three items, all referring to the past year, asking for a 
 
 The AUDIT was presented in 1993 by Saunders and his team: it is the product of a WHO programme covering six countries, based on data from 1,888 people presenting in primary care. The full, ten-question version goes through consumption, drinking behaviour and alcohol-related harm. The 2007 summary by Reinert and Allen rated favourably, for example, test–retest reliability, and indicated that non-English versions still need to be examined.
 
+These three items are questions 4–6 of the AUDIT, the part closest to dependence symptoms. On their own they do not tell you what your drinking looks like as a whole: for that you also need to see the amount and the consequences. The full ten-question score is shown on a separate page by this repository's own zone scheme (audit.total), and it is worth reading the D score together with it.
+
 The text running on the page is a homemade translation, and I have not found a Hungarian validation. We assign no published threshold to these three questions either.
 
 The three items do not diagnose, and do not tell you whether dependence is present. It is based on self-report, and even a single outlying answer can be significant. High-scoring control questions are, however, signs worth taking seriously and discussing with a professional.
@@ -78,6 +80,8 @@ The maintaining cycle: loss of control, shame, a new intention, then tension, wh
 **Friendship.** Friends are sometimes the first to notice the change. If someone speaks to you, that is trust, not an attack.
 
 **Health.** Sleep, mood and the body may also be affected; a medical conversation can set physical safety in order.
+
+**Driving and medication.** If stopping is hard, driving and drinking together create a particularly risky situation, so it is worth deciding in advance how you will get home before you start drinking. With sedatives, sleeping pills or painkillers the effect of alcohol can be less predictable; ask your doctor or pharmacist about this.
 
 ## Strengths and blind spots
 
