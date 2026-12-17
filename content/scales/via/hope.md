@@ -3,8 +3,8 @@ id: via.hope
 title: Remény
 instrument: via
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [rasmussen2009, katsimigos2021, soria2023, snyder1991]
 related: [via.gratitude, via.zest, via.perseverance, via.spirituality, swls.total]
 updated: 2026-12-15

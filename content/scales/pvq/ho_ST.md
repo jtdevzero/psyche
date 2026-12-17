@@ -3,8 +3,8 @@ id: pvq.ho_ST
 title: Önmeghaladás (magasabb rendű érték-dimenzió)
 instrument: pvq
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [schwartz2012, sagiv2022, schwartz2000, fischer2015, russo2022, chmiel2025, bojanowska2021]
 related: [pvq.BE, pvq.UN, pvq.ho_SE, pvq.ho_CO, pvq.ho_OC, pvq.PO, pvq.AC, bf.A]
 updated: 2026-12-15

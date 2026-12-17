@@ -3,8 +3,8 @@ id: gott.fond
 title: Megbecsülés és csodálat (Gottman-térkép)
 instrument: gott
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [carrere2000, driver2004, gable2006, fredrickson2001, carrere1999, gottman1999, levenson1993]
 related: [gott.strength, gott.maps, gott.turn, gott.repair, gott.cont, gott.crit]
 updated: 2026-12-15

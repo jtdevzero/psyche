@@ -3,8 +3,8 @@ id: grit.CI
 title: Érdeklődés konzisztenciája
 instrument: grit
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [duckworth2007, duckworth2009, crede2017, jachimowicz2018, rimfeld2016, zhong2018, roberts2006, vukasovic2015]
 related: [grit.PE, grit.total, bf.C, bf.O, saps.S]
 updated: 2026-12-15

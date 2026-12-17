@@ -3,8 +3,8 @@ id: las.pragma
 title: Pragma (gyakorlatias szeretetstílus)
 instrument: las
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [huang1999, hammock2011, lacey2004, benfante2024, cho1995, clemente2020]
 related: [las.eros, las.storge, las.ludus, las.agape, bf.C]
 updated: 2026-12-15

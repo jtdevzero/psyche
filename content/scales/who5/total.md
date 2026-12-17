@@ -3,8 +3,8 @@ id: who5.total
 title: Jól-lét az elmúlt két hétben (WHO-5)
 instrument: who5
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [topp2015, nguyen2024, phq, cohen1983, bonanno2004]
 related: [pss.H, pss.E, cbi.P, cbi.W, brs.total, mlq.P, mlq.S, ders.total, scs.total, rses.total]
 updated: 2026-12-15

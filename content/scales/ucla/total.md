@@ -3,8 +3,8 @@ id: ucla.total
 title: Magányosság (UCLA-3 összpontszám)
 instrument: ucla
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [hughes2004, hawkley2010, holtlunstad2015, cacioppo2010, masi2011, curtis2025]
 related: [bf.E, ecr.avd, kotodes.avo, ders.total]
 updated: 2026-12-15

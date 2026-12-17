@@ -3,8 +3,8 @@ id: pvq.CO
 title: Konformitás
 instrument: pvq
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [schwartz2012, bardi2003, watanabe2020, sagiv2022, parksleduc2015]
 related: [pvq.TR, pvq.SE, pvq.SD, pvq.ST, pvq.PO, pvq.BE, bf.C, bf.A]
 updated: 2026-12-15

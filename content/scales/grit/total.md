@@ -3,8 +3,8 @@ id: grit.total
 title: Kitartás (Grit-S összpontszám)
 instrument: grit
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [duckworth2007, duckworth2009, crede2017, jachimowicz2018, rimfeld2016, wrosch2003]
 related: [grit.CI, grit.PE, bf.C, bf.O, saps.S, via.perseverance, uwes.total]
 updated: 2026-12-15

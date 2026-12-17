@@ -3,8 +3,8 @@ id: ders.total
 title: Érzelemszabályozási nehézségek (DERS-SF összpontszám)
 instrument: ders
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [kaufman2016, hallion2018, bjureberg2016, gouveia2022, sloan2026, regulation, gross2003, amini2026, chawla2007, kovacs2020, oliva2023, koelen2015, kim2011]
 related: [ders.strat, ders.nonacc, ders.impulse, ders.goals, ders.aware, ders.clarity, tas.total, scs.total, bf.N, smi.vuln, smi.detached, smi.impulsive, smi.angry, ecr.anx]
 updated: 2026-12-15

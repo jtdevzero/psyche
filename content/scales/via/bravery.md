@@ -3,8 +3,8 @@ id: via.bravery
 title: Bátorság
 instrument: via
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [sasse2022, ng2017, mcgrath2014]
 related: [via.honesty, via.perseverance, via.self_regulation, bf.E, bf.N, ecr.avd]
 updated: 2026-12-15

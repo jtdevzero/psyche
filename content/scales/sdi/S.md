@@ -3,8 +3,8 @@ id: sdi.S
 title: Szóló vágy (SDI-2)
 instrument: sdi
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [spector1996, moyano2017, callea2021]
 related: [sdi.D, iief.SD, iief.OS, ssss.PL, ssss.OD]
 updated: 2026-12-15

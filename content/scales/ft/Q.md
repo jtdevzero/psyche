@@ -3,8 +3,8 @@ id: ft.Q
 title: Kérdező (Questioner)
 instrument: ft
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [kirk2017]
 related: [ft.U, ft.O, ft.R, bf.O, bf.C]
 updated: 2026-12-15

@@ -3,8 +3,8 @@ id: obgy.HI
 title: Hibák, kudarc kezelése (Gyakorlati önbizalom)
 instrument: obgy
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [burnette2023, breines2012, flynn2025, limburg2017]
 related: [obgy.KI, obgy.KE, obgy.total, ysq.us, ysq.fa, smi.punitive, scs.SK, scs.CH, scs.OI]
 updated: 2026-12-15

@@ -3,8 +3,8 @@ id: ysq.sb
 title: Leigázottság
 instrument: ysq
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [origins81, bruysters2023, ryan2026, zeng2026, tariq2021]
 related: [ysq.ei, ysq.ss, ysq.di, ysq.em]
 updated: 2026-12-14

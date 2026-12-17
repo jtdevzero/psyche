@@ -3,8 +3,8 @@ id: iief.SD
 title: Szexuális vágy
 instrument: iief
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [rosen1997, nimbi2020]
 related: [iief.EF, iief.OF, iief.IS, iief.OS, ysq.ss, smi.detached, ders.total]
 updated: 2026-12-15

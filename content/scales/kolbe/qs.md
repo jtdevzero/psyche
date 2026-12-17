@@ -3,8 +3,8 @@ id: kolbe.qs
 title: Gyorsindító (Cselekvési módok)
 instrument: kolbe
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [baer2006tp, shihata2016]
 related: [kolbe.ff, kolbe.ft, kolbe.im, bf.O, bf.C, bf.N]
 updated: 2026-12-15

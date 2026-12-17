@@ -3,8 +3,8 @@ id: via.forgiveness
 title: Megbocsátás
 instrument: via
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [fehr2010, wade2014, rasmussen2019, davidson2015, gilbert2017, worthington2007, positive]
 related: [via.kindness, via.fairness, via.humility, via.self_regulation, bf.A, ders.total]
 updated: 2026-12-15

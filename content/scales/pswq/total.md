@@ -3,8 +3,8 @@ id: pswq.total
 title: Aggódás (PSWQ összpontszám)
 instrument: pswq
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [meyer1990, brown1992, bani2023, brosschot2006, hirsch2012, behar2009, ehring2011, khoury2013]
 related: [gad7.total, ius12.total, rrs.brood, ders.total, pss.total, bf.N]
 updated: 2026-12-16

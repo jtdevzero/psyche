@@ -3,8 +3,8 @@ id: ft.R
 title: Lázadó (Rebel)
 instrument: ft
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [steindl2015, stok2015, ng2012, kirk2017]
 related: [ft.U, ft.Q, ft.O, bf.O, bf.C, ysq.ei, smi.angry]
 updated: 2026-12-15

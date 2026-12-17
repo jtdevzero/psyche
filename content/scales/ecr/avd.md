@@ -3,8 +3,8 @@ id: ecr.avd
 title: Kötődési elkerülés
 instrument: ecr
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [fraley2000, fraley2003, fraley2011, fraley2019, mikulincer2012, zhang2022, hadden2014]
 related: [ecr.anx, kotodes.avo, ysq.ed, ysq.ei, smi.detached]
 updated: 2026-12-15

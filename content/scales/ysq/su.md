@@ -3,8 +3,8 @@ id: ysq.su
 title: Társas nemkívánatosság
 instrument: ysq
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [schema, origins81, kim2011, hofmann2007, swee2021, peng2026, spithoven2017, pauwels2018]
 related: [ysq.ds, ysq.si, ysq.ma, ysq.fa]
 updated: 2026-12-14

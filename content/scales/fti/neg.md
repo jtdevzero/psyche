@@ -3,8 +3,8 @@ id: fti.neg
 title: Közvetítő vonások (Fisher-temperamentum)
 instrument: fti
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [fisher2015, brown2013fmri, walum2016, chapman2006, gerlach2018]
 related: [fti.exp, fti.bld, fti.dir, bf.A, bf.O, bf.N, tas.total, scs.total, tki.acc]
 updated: 2026-12-15

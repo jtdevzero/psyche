@@ -3,8 +3,8 @@ id: fti.dir
 title: Irányító vonások (Fisher-temperamentum)
 instrument: fti
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [fisher2015, brown2013fmri, chapman2006, gerlach2018]
 related: [fti.exp, fti.bld, fti.neg, tas.total, bf.A, bf.O, tki.comp, smi.detached]
 updated: 2026-12-15

@@ -3,8 +3,8 @@ id: tki.coop
 title: Együttműködés-index (konfliktusmódok)
 instrument: tki
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [delak2022, kuang2025, emran2020, brown2013]
 related: [tki.assert, tki.coll, tki.acc, tki.comp, tki.avoid, tki.compr, obgy.HA, ysq.ss, ysq.us, bf.A]
 updated: 2026-12-15

@@ -3,8 +3,8 @@ id: gott.strength
 title: A kapcsolat alapjai (Gottman-térkép, alapok átlaga)
 instrument: gott
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [gottman1992, gottman1999, driver2004, gable2006, carrere2000, levenson1993, gottman2002, dekay2002, fredrickson2001]
 related: [gott.risk, gott.maps, gott.fond, gott.turn, gott.repair, ecr.anx, ecr.avd, kotodes.anx, kotodes.avo]
 updated: 2026-12-15

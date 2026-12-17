@@ -3,8 +3,8 @@ id: tfeq.UE
 title: Kontrollálatlan evés
 instrument: tfeq
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [karlsson2000, malkkikeinanen2024, delauzon2004, westenhoefer1994, giddens2023, timko2006, borm2025, chang2026, regulation]
 related: [tfeq.EE, tfeq.CR, ders.impulse, ders.strat, smi.impulsive, smi.soother, scs.MI]
 updated: 2026-12-15

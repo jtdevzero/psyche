@@ -3,8 +3,8 @@ id: ders.nonacc
 title: Érzelmek el nem fogadása
 instrument: ders
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [kaufman2016, hallion2018, raimondi2024, gouveia2022, hofmann2012, campbellsills2006, ford2018, shallcross2010, regulation, aldao2010, abramowitz2001, emotion, kim2011, chawla2007, sloan2026, macbeth2012]
 related: [ders.total, ders.strat, ders.aware, ders.clarity, ders.impulse, ders.goals, smi.punitive, smi.vuln, ysq.ei, ysq.ds, scs.SJ, scs.OI]
 updated: 2026-12-15

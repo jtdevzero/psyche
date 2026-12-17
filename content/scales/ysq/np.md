@@ -3,8 +3,8 @@ id: ysq.np
 title: Negativizmus és pesszimizmus
 instrument: ysq
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [schema, origins81, kovacs2020, tariq2021]
 related: [ysq.ds, ysq.ei, ysq.fa, ysq.pu]
 updated: 2026-12-14

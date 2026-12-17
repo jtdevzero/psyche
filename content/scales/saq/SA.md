@@ -3,8 +3,8 @@ id: saq.SA
 title: Vonzerő-tudatosság (SAQ – Sex-Appeal Consciousness)
 instrument: saq
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [snell1991, woertman2012, silva2016, dove2000, tavares2020]
 related: [saq.SC, saq.SM, saq.AS, maia2.noticing, maia2.body-listen, tas.DIF, ecr.anx]
 updated: 2026-12-15

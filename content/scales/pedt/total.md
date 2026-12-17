@@ -3,8 +3,8 @@ id: pedt.total
 title: Ejakuláció időzítése (PEDT összpontszám)
 instrument: pedt
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [symonds2007, symonds2007b, serefoglu2009, serefoglu2014, rosen2008, cooper2015, vasconcelos2024, sexuality]
 related: [nsss.total, ders.total, scs.total, bf.N]
 updated: 2026-12-15

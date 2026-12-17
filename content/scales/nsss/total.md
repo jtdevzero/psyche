@@ -3,8 +3,8 @@ id: nsss.total
 title: Szexuális elégedettség (NSSS összpontszám)
 instrument: nsss
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [stulhofer2010, mark2014, beaulieu2023, vasconcelos2024, sexuality]
 related: [nsss.EGO, nsss.PA, pedt.total, ecr.anx, ecr.avd, gott.cont]
 updated: 2026-12-15

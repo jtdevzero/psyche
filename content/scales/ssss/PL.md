@@ -3,8 +3,8 @@ id: ssss.PL
 title: Szenvedélyes-szerető szexuális önkép (SSSS)
 instrument: ssss
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [andersen1999, cyranowski1998, cyranowski1999, hill2007]
 related: [ssss.PI, ssss.OD, sdi.D, sdi.S, iief.OS, ecr.avd, ecr.anx]
 updated: 2026-12-15

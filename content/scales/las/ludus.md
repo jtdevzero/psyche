@@ -3,8 +3,8 @@ id: las.ludus
 title: Ludus (játékos szeretetstílus)
 instrument: las
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [hammock2011, benfante2024, parra1998, williams1994, lacey2004, erwin1999, erwin2011, huang1999]
 related: [las.eros, las.pragma, las.mania, las.storge, kotodes.avo, ecr.avd]
 updated: 2026-12-15

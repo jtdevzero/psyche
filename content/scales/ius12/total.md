@@ -3,8 +3,8 @@ id: ius12.total
 title: Bizonytalanság-intolerancia (IUS-12 összpontszám)
 instrument: ius12
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [carleton2007ius, carleton2016, mcevoy2012, dugas1998, buhr2002, bakos2024, shihata2016, feng2022]
 related: [ius12.pros, ius12.inh, pswq.total, gad7.total, rrs.brood, pss.total, bf.N]
 updated: 2026-12-16

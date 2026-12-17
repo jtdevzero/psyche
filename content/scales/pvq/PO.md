@@ -3,8 +3,8 @@ id: pvq.PO
 title: Hatalom
 instrument: pvq
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [schwartz2012, bardi2003, schwartz2000, sagiv2022, bardi2014]
 related: [pvq.AC, pvq.SE, pvq.CO, pvq.TR, pvq.BE, pvq.UN, pvq.SD, bf.A, bf.E]
 updated: 2026-12-15

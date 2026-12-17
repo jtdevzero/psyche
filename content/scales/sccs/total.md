@@ -3,8 +3,8 @@ id: sccs.total
 title: Énkép-tisztaság (SCCS összpontszám)
 instrument: sccs
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [campbell1996, lodismith2010, ayduk2009, weber2023, crocetti2016, filosa2025, luchies2010]
 related: [rses.total, scs.total, mlq.P, ecr.anx, bf.N, swls.total]
 updated: 2026-12-16

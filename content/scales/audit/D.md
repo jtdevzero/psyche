@@ -3,8 +3,8 @@ id: audit.D
 title: Kontroll elvesztése (AUDIT)
 instrument: audit
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [saunders1993, reinert2007, leeman2014, keyes2010, audit]
 related: [audit.C, audit.H, audit.total, ders.impulse, ders.strat, ysq.ss, ysq.is]
 updated: 2026-12-15

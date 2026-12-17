@@ -3,8 +3,8 @@ id: via.humor
 title: Humor
 instrument: via
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [ruch2010, jiang2020, martin2003]
 related: [via.zest, via.social_iq, via.gratitude, via.hope, smi.happy]
 updated: 2026-12-15

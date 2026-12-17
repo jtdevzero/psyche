@@ -3,8 +3,8 @@ id: fti.exp
 title: Felfedező vonások (Fisher-temperamentum)
 instrument: fti
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [fisher2015, brown2013fmri, munafo2008, he2018, gerlach2018]
 related: [fti.bld, fti.dir, fti.neg, bf.O, bf.E, bf.C, smi.impulsive, tki.comp]
 updated: 2026-12-15

@@ -3,8 +3,8 @@ id: via.learning
 title: Tanulás szeretete
 instrument: via
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [mcgrath2014, mcgrath2023, roediger2006, park2014, kashdan2009]
 related: [via.curiosity, via.creativity, via.judgment, grit.PE, bf.O]
 updated: 2026-12-15

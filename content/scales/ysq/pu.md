@@ -3,8 +3,8 @@ id: ysq.pu
 title: Büntető készenlét
 instrument: ysq
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [schema, origins81, low2020, wakelin2022, macbeth2012]
 related: [ysq.us, ysq.ds, ysq.fa, ysq.ei]
 updated: 2026-12-14

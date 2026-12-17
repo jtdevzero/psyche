@@ -3,8 +3,8 @@ id: ders.clarity
 title: Érzelmi tisztánlátás hiánya
 instrument: ders
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [kaufman2016, hallion2018, gouveia2022, bagby2020, preece2024, honkalampi2022, hogeveen2021, lieberman2007, lieberman2011, kircanski2012, niles2015, seah2022, pond2012, kashdan2010, tugade2004, hoemann2023, nook2017, nook2021, brewer2016, gaggero2021, ditzer2023, koelen2015, hill2012, chawla2007]
 related: [ders.total, ders.aware, ders.nonacc, ders.strat, ders.impulse, ders.goals, ysq.ei, ysq.ds, smi.detached, smi.vuln, bf.N, ecr.avd, kotodes.avo, scs.MI, scs.OI]
 updated: 2026-12-15

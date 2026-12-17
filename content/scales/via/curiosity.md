@@ -3,8 +3,8 @@ id: via.curiosity
 title: Kíváncsiság
 instrument: via
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [mcgrath2014, mcgrath2023, kashdan2009, gruber2014, kidd2015]
 related: [via.creativity, via.learning, via.judgment, bf.O, grit.CI]
 updated: 2026-12-15

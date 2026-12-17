@@ -3,8 +3,8 @@ id: mlq.S
 title: Az értelem keresése (MLQ)
 instrument: mlq
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [lijb2019, negrusubtirica2016, naghiyaee2020, qiu2022, park2010, heintzelman2014]
 related: [mlq.P, bf.O, bf.N, swls.total, who5.total, phq9.total, scs.total]
 updated: 2026-12-15

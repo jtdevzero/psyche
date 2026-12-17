@@ -3,8 +3,8 @@ id: scs.MI
 title: Tudatos jelenlét
 instrument: scs
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [raes2011, compassion, brown2003, baer2006, bernstein2015, fresco2007, teasdale2002, khoury2013, gu2015, kuyken2016, macbeth2012, zessin2015, neff2013, yamasaki2024, lieberman2007, guo2022, watkins2008, nolenhoeksema2008, grossmann2014]
 related: [scs.OI, scs.total, scs.SK, scs.SJ, scs.CH, scs.IS, ders.aware, ders.clarity, ders.nonacc, ders.total, bf.N, smi.detached, ecr.avd]
 updated: 2026-12-15

@@ -3,8 +3,8 @@ id: pss.total
 title: Észlelt stressz – összpontszám (PSS-10)
 instrument: pss
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [cohen1983, lee2012, yilmazkogar2024, milo2025, hamvai2021, jamieson2012, gu2015]
 related: [pss.H, pss.E, ders.total, bf.N]
 updated: 2026-12-15

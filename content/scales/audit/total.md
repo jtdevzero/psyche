@@ -3,8 +3,8 @@ id: audit.total
 title: Alkoholhasználat (AUDIT összpontszám)
 instrument: audit
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [saunders1993, reinert2007, audit, kotov2010, kashdan2010]
 related: [audit.C, audit.D, audit.H, ders.impulse, ders.total, smi.detached, bf.N]
 updated: 2026-12-15

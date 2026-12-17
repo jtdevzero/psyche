@@ -3,8 +3,8 @@ id: ysq.ab
 title: Elhagyatottság / instabilitás
 instrument: ysq
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [origins81, may2022, attach, eisenberger2012, spithoven2017, gazzellini2024, zhang2023, saggino2018]
 related: [ysq.ed, ysq.ma, ysq.su, ysq.si]
 updated: 2026-12-14

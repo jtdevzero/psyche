@@ -3,8 +3,8 @@ id: bpns.RF
 title: Kapcsolódás – frusztráció
 instrument: bpns
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [chen2015, pietrek2022, ferrand2021, heissel2023, jozefacka2026, szulawski2021]
 related: [bpns.RS, bpns.AF, bpns.CF, kotodes.anx, kotodes.avo, ecr.anx, ecr.avd, ysq.ed, ysq.si, ysq.su, smi.vuln, smi.detached]
 updated: 2026-12-15

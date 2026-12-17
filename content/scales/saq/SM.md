@@ -3,8 +3,8 @@ id: saq.SM
 title: Szexuális monitorozás (SAQ – Monitoring)
 instrument: saq
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [dove2000, tavares2020, silva2016, barlow1986, stephenson2017, woertman2012]
 related: [saq.SC, saq.SA, saq.AS, smi.compliant, smi.vuln, ecr.anx, maia2.not-worry, maia2.not-distract]
 updated: 2026-12-15

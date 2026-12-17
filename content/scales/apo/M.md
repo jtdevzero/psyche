@@ -3,8 +3,8 @@ id: apo.M
 title: Jóvátétel (bocsánatkérési nyelv)
 instrument: apo
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [komiya2018, witvliet2020, fehr2010, forster2021]
 related: [apo.R, apo.A, apo.P, apo.F, bpns.RF, smi.demanding, ysq.us, ysq.sb]
 updated: 2026-12-15

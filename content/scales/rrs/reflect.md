@@ -3,8 +3,8 @@ id: rrs.reflect
 title: Reflektálás (RRS-10, reflection)
 instrument: rrs
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [treynor2003, nolenhoeksema2008, watkins2008, sutterlin2012, lee2014, espinosa2022, regulation]
 related: [rrs.brood, pswq.total, ius12.total, scs.total, ders.total, bf.O]
 updated: 2026-12-16

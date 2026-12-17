@@ -1,9 +1,9 @@
 {
- "generatedOn": "2026-12-16",
+ "generatedOn": "2026-12-17",
  "networkRan": true,
- "total": 742,
- "verified": 742,
- "mismatched": 0,
+ "total": 779,
+ "verified": 778,
+ "mismatched": 1,
  "notRun": 0,
  "sources": {
   "origins81": {
@@ -161,7 +161,7 @@
    "detail": "Szerző és cím egyezik, az év egyezik (2002)."
   },
   "regulation": {
-   "label": "Aldao és mtsai · Emotion-regulation strategies",
+   "label": "Aldao és mtsai · Emotion-regulation strategies across psychopathology: A meta-analytic review",
    "type": "Metaanalízis",
    "ref": "20015584",
    "kind": "pubmed",
@@ -300,8 +300,8 @@
    "detail": "Szerző és cím egyezik, az év egyezik (2023)."
   },
   "positive": {
-   "label": "Interventions fostering strengths and virtues",
-   "type": "21 áttekintés összegzése",
+   "label": "Cebolla és mtsai · Interventions fostering strengths and virtues",
+   "type": "Szisztematikus áttekintés RCT-kről (162 RCT, 33 032 fő)",
    "ref": "40825671",
    "kind": "pubmed",
    "storedYear": 2025,
@@ -312,7 +312,7 @@
     "year": "2025",
     "journal": "Appl Psychol Health Well Being"
    },
-   "authorMatch": null,
+   "authorMatch": true,
    "yearMatch": true,
    "titleOverlap": 1,
    "detail": "Szerző és cím egyezik, az év egyezik (2025)."
@@ -458,7 +458,7 @@
   },
   "saggino2018": {
    "label": "Saggino és mtsai · Psychometric Properties of the Italian Version of the Young Schema Questionnaire L-3: Preliminary Results",
-   "type": "Mérőeszköz-vizsgálat (olasz változat)",
+   "type": "Mérőeszköz-vizsgálat (148 klinikai és 918 nem klinikai fő)",
    "ref": "29636710",
    "kind": "pubmed",
    "storedYear": 2018,
@@ -1411,7 +1411,7 @@
    "detail": "Szerző és cím egyezik, az év egyezik (2017)."
   },
   "vukasovic2015": {
-   "label": "Vukasović és mtsai · Heritability of personality: A meta-analysis of behavior genetic studies",
+   "label": "Vukasović és Bratko · Heritability of personality: A meta-analysis of behavior genetic studies",
    "type": "Metaanalízis",
    "ref": "25961374",
    "kind": "pubmed",
@@ -1465,7 +1465,7 @@
    "detail": "Szerző és cím egyezik, az év egyezik (2004)."
   },
   "poropat2009": {
-   "label": "Poropat és mtsai · A meta-analysis of the five-factor model of personality and academic performance",
+   "label": "Poropat · A meta-analysis of the five-factor model of personality and academic performance",
    "type": "Metaanalízis",
    "ref": "19254083",
    "kind": "pubmed",
@@ -1949,6 +1949,24 @@
    "yearMatch": true,
    "titleOverlap": 1,
    "detail": "Szerző és cím egyezik, az év egyezik (2014)."
+  },
+  "lobbestael2010": {
+   "label": "Lobbestael és mtsai · Reliability and validity of the short Schema Mode Inventory (SMI)",
+   "type": "Mérőeszköz-vizsgálat (N = 863)",
+   "ref": "20487590",
+   "kind": "pubmed",
+   "storedYear": 2010,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Reliability and validity of the short Schema Mode Inventory (SMI).",
+    "firstAuthor": "Lobbestael J",
+    "year": "2010",
+    "journal": "Behav Cogn Psychother"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2010)."
   },
   "dunne2018": {
    "label": "Dunne és mtsai · The role of aggression-related early maladaptive schemas and schema modes in aggression in a prisoner sample",
@@ -3317,6 +3335,22 @@
    "yearMatch": true,
    "titleOverlap": 1,
    "detail": "Szerző és cím egyezik, az év egyezik (2018)."
+  },
+  "gratz2004": {
+   "label": "Gratz és Roemer · Multidimensional Assessment of Emotion Regulation and Dysregulation: Development, Factor Structure, and Initial Validation of the Difficulties in Emotion Regulation Scale",
+   "type": "Mérőeszköz-vizsgálat",
+   "ref": "https://doi.org/10.1023/B:JOBA.0000007455.08539.94",
+   "kind": "doi",
+   "storedYear": 2004,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Multidimensional Assessment of Emotion Regulation and Dysregulation: Development, Factor Structure, and Initial Validation of the Difficulties in Emotion Regulation Scale",
+    "firstAuthor": "Gratz",
+    "year": 2004
+   },
+   "authorMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik."
   },
   "kaufman2016": {
    "label": "Kaufman és mtsai · The Difficulties in Emotion Regulation Scale Short Form (DERS-SF): Validation and Replication in Adolescent and Adult Samples",
@@ -6074,7 +6108,7 @@
   },
   "sofferdudek2017": {
    "label": "Soffer-Dudek · Daily Elevations in Dissociative Absorption and Depersonalization in a Nonclinical Sample Are Related to Daily Stress and Psychopathological Symptoms",
-   "type": "Naplóvizsgálat (184 egyetemista, 14 nap)",
+   "type": "Naplóvizsgálat (184 egyetemista, közülük 78 napi napló 14 napon át)",
    "ref": "29087250",
    "kind": "pubmed",
    "storedYear": 2017,
@@ -12102,6 +12136,22 @@
    "titleOverlap": 1,
    "detail": "Szerző és cím egyezik, az év egyezik (2015)."
   },
+  "acevedo2009": {
+   "label": "Acevedo és Aron · Does a long-term relationship kill romantic love?",
+   "type": "Áttekintés és metaanalízis (25 vizsgálat)",
+   "ref": "https://doi.org/10.1037/a0014226",
+   "kind": "doi",
+   "storedYear": 2009,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Does a Long-Term Relationship Kill Romantic Love?",
+    "firstAuthor": "Acevedo",
+    "year": 2009
+   },
+   "authorMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik."
+  },
   "campbell1996": {
    "label": "Campbell és mtsai · Self-concept clarity: Measurement, personality correlates, and cultural boundaries",
    "type": "Mérőeszköz-fejlesztés és validálás",
@@ -12225,6 +12275,22 @@
    "yearMatch": true,
    "titleOverlap": 1,
    "detail": "Szerző és cím egyezik, az év egyezik (2010)."
+  },
+  "papp2017mspss": {
+   "label": "Papp-Zipernovszky és mtsai · Multidimensional Scale of Perceived Social Support – Hungarian Version",
+   "type": "Mérőeszköz-nyilvántartás (PsycTESTS)",
+   "ref": "https://doi.org/10.1037/t65343-000",
+   "kind": "doi",
+   "storedYear": 2017,
+   "status": "eltér",
+   "resolved": {
+    "title": "Multidimensional Scale of Perceived Social Support--Hungarian Version",
+    "firstAuthor": "Orsolya",
+    "year": 2017
+   },
+   "authorMatch": false,
+   "titleOverlap": 1,
+   "detail": "A feloldott rekord eltér."
   },
   "zimet1988": {
    "label": "Zimet és mtsai · The Multidimensional Scale of Perceived Social Support",
@@ -12971,7 +13037,7 @@
   },
   "lee2014": {
    "label": "Lee és Kim · Cross-cultural adaptation, reliability, and validity of the revised korean version of ruminative response scale",
-   "type": "Pszichometriai vizsgálat (koreai RRS)",
+   "type": "Pszichometriai vizsgálat (koreai RRS-R, 79 depressziós beteg)",
    "ref": "24605125",
    "kind": "pubmed",
    "storedYear": 2014,
@@ -13272,6 +13338,584 @@
    "authorMatch": true,
    "titleOverlap": 1,
    "detail": "Szerző és cím egyezik."
+  },
+  "schwartz2002": {
+   "label": "Schwartz és mtsai · Maximizing versus satisficing: happiness is a matter of choice",
+   "type": "Kérdőíves és kísérleti vizsgálatok",
+   "ref": "12416921",
+   "kind": "pubmed",
+   "storedYear": 2002,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Maximizing versus satisficing: happiness is a matter of choice.",
+    "firstAuthor": "Schwartz B",
+    "year": "2002",
+    "journal": "J Pers Soc Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2002)."
+  },
+  "iyengar2006": {
+   "label": "Iyengar és mtsai · Doing better but feeling worse. Looking for the \"best\" job undermines satisfaction",
+   "type": "Követéses vizsgálat (végzős hallgatók álláskeresése)",
+   "ref": "16466422",
+   "kind": "pubmed",
+   "storedYear": 2006,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Doing better but feeling worse. Looking for the \"best\" job undermines satisfaction.",
+    "firstAuthor": "Iyengar SS",
+    "year": "2006",
+    "journal": "Psychol Sci"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2006)."
+  },
+  "somer2016": {
+   "label": "Somer és mtsai · Development and validation of the Maladaptive Daydreaming Scale (MDS)",
+   "type": "Mérőeszköz-vizsgálat (447 fő, 45 ország)",
+   "ref": "26707384",
+   "kind": "pubmed",
+   "storedYear": 2016,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Development and validation of the Maladaptive Daydreaming Scale (MDS).",
+    "firstAuthor": "Somer E",
+    "year": "2016",
+    "journal": "Conscious Cogn"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2016)."
+  },
+  "schmitt2005": {
+   "label": "Schmitt és Allik · Simultaneous administration of the Rosenberg Self-Esteem Scale in 53 nations: exploring the universal and culture-specific features of global self-esteem",
+   "type": "Kultúrák közti mérőeszköz-vizsgálat (53 ország, 16 998 fő)",
+   "ref": "16287423",
+   "kind": "pubmed",
+   "storedYear": 2005,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Simultaneous administration of the Rosenberg Self-Esteem Scale in 53 nations: exploring the universal and culture-specific features of global self-esteem.",
+    "firstAuthor": "Schmitt DP",
+    "year": "2005",
+    "journal": "J Pers Soc Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2005)."
+  },
+  "bowen2009": {
+   "label": "Bowen és Marlatt · Surfing the urge: brief mindfulness-based intervention for college student smokers",
+   "type": "Randomizált kísérlet (123 egyetemista dohányos)",
+   "ref": "20025372",
+   "kind": "pubmed",
+   "storedYear": 2009,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Surfing the urge: brief mindfulness-based intervention for college student smokers.",
+    "firstAuthor": "Bowen S",
+    "year": "2009",
+    "journal": "Psychol Addict Behav"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2009)."
+  },
+  "bernard2018": {
+   "label": "Bernard és mtsai · Racial discrimination, racial identity, and impostor phenomenon: A profile approach",
+   "type": "Longitudinális vizsgálat (157 afroamerikai egyetemista)",
+   "ref": "28414495",
+   "kind": "pubmed",
+   "storedYear": 2018,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Racial discrimination, racial identity, and impostor phenomenon: A profile approach.",
+    "firstAuthor": "Bernard DL",
+    "year": "2018",
+    "journal": "Cultur Divers Ethnic Minor Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2018)."
+  },
+  "hendrick1998": {
+   "label": "Hendrick és mtsai · The Love Attitudes Scale: Short Form",
+   "type": "Skálafejlesztés (3 vizsgálat, több mint 2700 résztvevő)",
+   "ref": "https://doi.org/10.1177/0265407598152001",
+   "kind": "doi",
+   "storedYear": 1998,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Love Attitudes Scale: Short Form",
+    "firstAuthor": "Hendrick",
+    "year": 1998
+   },
+   "authorMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik."
+  },
+  "chrysant2013": {
+   "label": "Chrysant · Effectiveness and safety of phosphodiesterase 5 inhibitors in patients with cardiovascular disease and hypertension",
+   "type": "Áttekintés",
+   "ref": "23917809",
+   "kind": "pubmed",
+   "storedYear": 2013,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Effectiveness and safety of phosphodiesterase 5 inhibitors in patients with cardiovascular disease and hypertension.",
+    "firstAuthor": "Chrysant SG",
+    "year": "2013",
+    "journal": "Curr Hypertens Rep"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2013)."
+  },
+  "taylor2015": {
+   "label": "Taylor és mtsai · Changes in attachment representations during psychological therapy",
+   "type": "Szisztematikus áttekintés",
+   "ref": "24559454",
+   "kind": "pubmed",
+   "storedYear": 2015,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Changes in attachment representations during psychological therapy.",
+    "firstAuthor": "Taylor P",
+    "year": "2015",
+    "journal": "Psychother Res"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2015)."
+  },
+  "yafi2016": {
+   "label": "Yafi és mtsai · Erectile dysfunction",
+   "type": "Áttekintés",
+   "ref": "27188339",
+   "kind": "pubmed",
+   "storedYear": 2016,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Erectile dysfunction.",
+    "firstAuthor": "Yafi FA",
+    "year": "2016",
+    "journal": "Nat Rev Dis Primers"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2016)."
+  },
+  "carrillo2019": {
+   "label": "Carrillo és mtsai · Effects of the Best Possible Self intervention: A systematic review and meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis",
+   "ref": "31545815",
+   "kind": "pubmed",
+   "storedYear": 2019,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Effects of the Best Possible Self intervention: A systematic review and meta-analysis.",
+    "firstAuthor": "Carrillo A",
+    "year": "2019",
+    "journal": "PLoS One"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2019)."
+  },
+  "hewitt1991": {
+   "label": "Hewitt és Flett · Perfectionism in the self and social contexts: conceptualization, assessment, and association with psychopathology",
+   "type": "Mérőeszköz- és személyiségvizsgálat",
+   "ref": "2027080",
+   "kind": "pubmed",
+   "storedYear": 1991,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Perfectionism in the self and social contexts: conceptualization, assessment, and association with psychopathology.",
+    "firstAuthor": "Hewitt PL",
+    "year": "1991",
+    "journal": "J Pers Soc Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (1991)."
+  },
+  "colquitt2001": {
+   "label": "Colquitt · On the dimensionality of organizational justice: a construct validation of a measure",
+   "type": "Mérőeszköz-vizsgálat",
+   "ref": "11419799",
+   "kind": "pubmed",
+   "storedYear": 2001,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "On the dimensionality of organizational justice: a construct validation of a measure.",
+    "firstAuthor": "Colquitt JA",
+    "year": "2001",
+    "journal": "J Appl Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2001)."
+  },
+  "serretti2009": {
+   "label": "Serretti és Chiesa · Treatment-emergent sexual dysfunction related to antidepressants: a meta-analysis",
+   "type": "Metaanalízis",
+   "ref": "19440080",
+   "kind": "pubmed",
+   "storedYear": 2009,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Treatment-emergent sexual dysfunction related to antidepressants: a meta-analysis.",
+    "firstAuthor": "Serretti A",
+    "year": "2009",
+    "journal": "J Clin Psychopharmacol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2009)."
+  },
+  "snell1991": {
+   "label": "Snell és mtsai · Development of the Sexual Awareness Questionnaire: Components, reliability, and validity",
+   "type": "Mérőeszköz-fejlesztés",
+   "ref": "https://doi.org/10.1007/bf00850140",
+   "kind": "doi",
+   "storedYear": 1991,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Development of the Sexual Awareness Questionnaire: Components, reliability, and validity",
+    "firstAuthor": "Snell",
+    "year": 1991
+   },
+   "authorMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik."
+  },
+  "worthington2007": {
+   "label": "Worthington és mtsai · Forgiveness, Health, and Well-Being: A Review of Evidence for Emotional Versus Decisional Forgiveness, Dispositional Forgivingness, and Reduced Unforgiveness",
+   "type": "Áttekintés",
+   "ref": "https://doi.org/10.1007/s10865-007-9105-8",
+   "kind": "doi",
+   "storedYear": 2007,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Forgiveness, Health, and Well-Being: A Review of Evidence for Emotional Versus Decisional Forgiveness, Dispositional Forgivingness, and Reduced Unforgiveness",
+    "firstAuthor": "Worthington",
+    "year": 2007
+   },
+   "authorMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik."
+  },
+  "snyder1991": {
+   "label": "Snyder és mtsai · The will and the ways: development and validation of an individual-differences measure of hope",
+   "type": "Mérőeszköz-fejlesztés és validálás (remény: akaraterő és utak)",
+   "ref": "2037968",
+   "kind": "pubmed",
+   "storedYear": 1991,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The will and the ways: development and validation of an individual-differences measure of hope.",
+    "firstAuthor": "Snyder CR",
+    "year": "1991",
+    "journal": "J Pers Soc Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (1991)."
+  },
+  "diener2006": {
+   "label": "Diener és mtsai · Beyond the hedonic treadmill: revising the adaptation theory of well-being",
+   "type": "Elméleti áttekintés",
+   "ref": "16719675",
+   "kind": "pubmed",
+   "storedYear": 2006,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Beyond the hedonic treadmill: revising the adaptation theory of well-being.",
+    "firstAuthor": "Diener E",
+    "year": "2006",
+    "journal": "Am Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2006)."
+  },
+  "diener1995": {
+   "label": "Diener és Diener · Cross-cultural correlates of life satisfaction and self-esteem",
+   "type": "Keresztmetszeti vizsgálat (31 ország, 13 118 egyetemista)",
+   "ref": "7738768",
+   "kind": "pubmed",
+   "storedYear": 1995,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Cross-cultural correlates of life satisfaction and self-esteem.",
+    "firstAuthor": "Diener E",
+    "year": "1995",
+    "journal": "J Pers Soc Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (1995)."
+  },
+  "martin2003": {
+   "label": "Martin és mtsai · Individual differences in uses of humor and their relation to psychological well-being: Development of the Humor Styles Questionnaire",
+   "type": "Mérőeszköz-fejlesztés (humorstílusok)",
+   "ref": "https://doi.org/10.1016/S0092-6566(02)00534-2",
+   "kind": "doi",
+   "storedYear": 2003,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Individual differences in uses of humor and their relation to psychological well-being: Development of the Humor Styles Questionnaire",
+    "firstAuthor": "Martin",
+    "year": 2003
+   },
+   "authorMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik."
+  },
+  "schmitt2014": {
+   "label": "Schmitt és mtsai · The consequences of perceived discrimination for psychological well-being: a meta-analytic review",
+   "type": "Metaanalízis (328 hatásméret, N = 144 246)",
+   "ref": "24547896",
+   "kind": "pubmed",
+   "storedYear": 2014,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The consequences of perceived discrimination for psychological well-being: a meta-analytic review.",
+    "firstAuthor": "Schmitt MT",
+    "year": "2014",
+    "journal": "Psychol Bull"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2014)."
+  },
+  "chen2015": {
+   "label": "Chen és mtsai · Basic psychological need satisfaction, need frustration, and need strength across four cultures",
+   "type": "Mérőeszköz-vizsgálat (négy kultúra)",
+   "ref": "https://doi.org/10.1007/s11031-014-9450-1",
+   "kind": "doi",
+   "storedYear": 2015,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Basic psychological need satisfaction, need frustration, and need strength across four cultures",
+    "firstAuthor": "Chen",
+    "year": 2014
+   },
+   "authorMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik."
+  },
+  "yogman2018": {
+   "label": "Yogman és mtsai · The Power of Play: A Pediatric Role in Enhancing Development in Young Children",
+   "type": "Klinikai állásfoglalás (AAP)",
+   "ref": "30126932",
+   "kind": "pubmed",
+   "storedYear": 2018,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Power of Play: A Pediatric Role in Enhancing Development in Young Children.",
+    "firstAuthor": "Yogman M",
+    "year": "2018",
+    "journal": "Pediatrics"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2018)."
+  },
+  "taras2010": {
+   "label": "Taras és mtsai · Examining the impact of Culture's consequences: a three-decade, multilevel, meta-analytic review of Hofstede's cultural value dimensions",
+   "type": "Metaanalízis (598 vizsgálat)",
+   "ref": "20476824",
+   "kind": "pubmed",
+   "storedYear": 2010,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Examining the impact of Culture's consequences: a three-decade, multilevel, meta-analytic review of Hofstede's cultural value dimensions.",
+    "firstAuthor": "Taras V",
+    "year": "2010",
+    "journal": "J Appl Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2010)."
+  },
+  "pauwels2018": {
+   "label": "Pauwels és mtsai · Validation of the Young Schema Questionnaire-Short Form in a Flemish Community Sample",
+   "type": "Mérőeszköz-vizsgálat (672 fő)",
+   "ref": "30479806",
+   "kind": "pubmed",
+   "storedYear": 2018,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Validation of the Young Schema Questionnaire-Short Form in a Flemish Community Sample.",
+    "firstAuthor": "Pauwels E",
+    "year": "2018",
+    "journal": "Psychol Belg"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2018)."
+  },
+  "franz2008": {
+   "label": "Franz és mtsai · Alexithymia in the German general population",
+   "type": "Reprezentatív felmérés (1859 fő, TAS-20 német változata)",
+   "ref": "17934682",
+   "kind": "pubmed",
+   "storedYear": 2008,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Alexithymia in the German general population.",
+    "firstAuthor": "Franz M",
+    "year": "2008",
+    "journal": "Soc Psychiatry Psychiatr Epidemiol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2008)."
+  },
+  "feng2026": {
+   "label": "Feng és mtsai · Exploring the relationship between social media use and loneliness in adolescents and young adults: a systematic review and meta-analysis",
+   "type": "Szisztematikus áttekintés és metaanalízis (59 vizsgálat)",
+   "ref": "42479167",
+   "kind": "pubmed",
+   "storedYear": 2026,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Exploring the relationship between social media use and loneliness in adolescents and young adults: a systematic review and meta-analysis.",
+    "firstAuthor": "Feng HP",
+    "year": "2026",
+    "journal": "Soc Psychiatry Psychiatr Epidemiol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2026)."
+  },
+  "ghazisaeedi2022": {
+   "label": "Ghazisaeedi és mtsai · Validity, Reliability, and Optimal Cut-off Scores of the WHO-5, PHQ-9, and PHQ-2 to Screen Depression Among University Students in Iran",
+   "type": "Mérőeszköz-vizsgálat (400 iráni egyetemista)",
+   "ref": "33495691",
+   "kind": "pubmed",
+   "storedYear": 2022,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Validity, Reliability, and Optimal Cut-off Scores of the WHO-5, PHQ-9, and PHQ-2 to Screen Depression Among University Students in Iran.",
+    "firstAuthor": "Ghazisaeedi M",
+    "year": "2022",
+    "journal": "Int J Ment Health Addict"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2022)."
+  },
+  "steel2010": {
+   "label": "Steel · Arousal, avoidant and decisional procrastinators: Do they exist?",
+   "type": "Mérőeszköz-közlés (IPS)",
+   "ref": "https://doi.org/10.1016/j.paid.2010.02.025",
+   "kind": "doi",
+   "storedYear": 2010,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Arousal, avoidant and decisional procrastinators: Do they exist?",
+    "firstAuthor": "Steel",
+    "year": 2010
+   },
+   "authorMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik."
+  },
+  "braun2024": {
+   "label": "Braun és mtsai · Mindful self-compassion for veteran women with a history of military sexual trauma: feasibility, acceptability, potential benefits, and considerations",
+   "type": "Programértékelés (9 fő)",
+   "ref": "38349003",
+   "kind": "pubmed",
+   "storedYear": 2024,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Mindful self-compassion for veteran women with a history of military sexual trauma: feasibility, acceptability, potential benefits, and considerations.",
+    "firstAuthor": "Braun TD",
+    "year": "2023",
+    "journal": "Eur J Psychotraumatol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2023)."
+  },
+  "kristensen2005": {
+   "label": "Kristensen és mtsai · The Copenhagen Burnout Inventory: A new tool for the assessment of burnout",
+   "type": "Mérőeszköz-fejlesztés (CBI)",
+   "ref": "https://doi.org/10.1080/02678370500297720",
+   "kind": "doi",
+   "storedYear": 2005,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "The Copenhagen Burnout Inventory: A new tool for the assessment of burnout",
+    "firstAuthor": "Kristensen",
+    "year": 2005
+   },
+   "authorMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik."
+  },
+  "martos2012": {
+   "label": "Martos és Konkolÿ Thege · Those who search and those who find – Assessing the presence of and search for the meaning in life with the Hungarian version of the Meaning in Life Questionnaire",
+   "type": "Mérőeszköz-adaptáció (magyar MLQ, négy minta, 1290 fő)",
+   "ref": "https://doi.org/10.1556/mpszle.67.2012.1.8",
+   "kind": "doi",
+   "storedYear": 2012,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Those who search and those who find – Assessing the presence of and search for the meaning in life with the Hungarian version of the Meaning in Life Questionnaire",
+    "firstAuthor": "Martos",
+    "year": 2012
+   },
+   "authorMatch": null,
+   "titleOverlap": 0.79,
+   "detail": "Szerző és cím egyezik."
+  },
+  "cowden2022": {
+   "label": "Cowden és mtsai · Religious/spiritual struggles and psychological distress: A test of three models in a longitudinal study of adults with chronic health conditions",
+   "type": "Követéses vizsgálat (302 felnőtt, krónikus betegség)",
+   "ref": "34398979",
+   "kind": "pubmed",
+   "storedYear": 2022,
+   "status": "ellenőrzött",
+   "resolved": {
+    "title": "Religious/spiritual struggles and psychological distress: A test of three models in a longitudinal study of adults with chronic health conditions.",
+    "firstAuthor": "Cowden RG",
+    "year": "2022",
+    "journal": "J Clin Psychol"
+   },
+   "authorMatch": true,
+   "yearMatch": true,
+   "titleOverlap": 1,
+   "detail": "Szerző és cím egyezik, az év egyezik (2022)."
   }
  }
 }

@@ -3,8 +3,8 @@ id: saps.S
 title: Magas mérce (SAPS)
 instrument: saps
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [rice2014, rice2024, stoeber2006, callaghan2024, hill2016, nakano2009, limburg2017, hewitt1991]
 related: [saps.D, bf.C, smi.demanding, ysq.us, ysq.ss, bpns.CS, bpns.CF, scs.SJ]
 updated: 2026-12-15

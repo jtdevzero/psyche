@@ -3,8 +3,8 @@ id: uwes.VI
 title: Munkahelyi lendület (vigor)
 instrument: uwes
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [sonnentag2003, sonnentag2012, mazzetti2023, shimazu2012, knight2017, kulikowski2017]
 related: [uwes.DE, uwes.AB, cbi.P, bf.C, bf.N]
 updated: 2026-12-15

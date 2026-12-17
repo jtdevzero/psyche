@@ -3,8 +3,8 @@ id: maia2.body-listen
 title: Test-hallgatás (MAIA-2)
 instrument: maia2
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [body, mehling2012, dunn2010, schumanolivier2024, dunne2021, garfinkel2015]
 related: [maia2.trusting, maia2.emotional-aware, maia2.noticing, maia2.self-reg, ders.clarity]
 updated: 2026-12-15

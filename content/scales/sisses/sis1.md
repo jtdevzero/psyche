@@ -3,8 +3,8 @@ id: sisses.sis1
 title: Teljesítményszorongásos gátlás (SIS1)
 instrument: sisses
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [janssen2002a, janssen2002b, bancroft2000, bancroft2009, janssen2023, nowosielski2021, louizos2014, barlow1986]
 related: [sisses.ses, sisses.sis2, ysq.ds, ysq.fa, smi.vuln, smi.demanding, scs.SJ, scs.SK, bf.N, ders.total]
 updated: 2026-12-15

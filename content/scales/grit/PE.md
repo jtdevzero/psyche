@@ -3,8 +3,8 @@ id: grit.PE
 title: Erőfeszítés kitartása
 instrument: grit
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [duckworth2007, duckworth2009, crede2017, jachimowicz2018, rimfeld2016, zhong2018, poropat2009, roberts2017]
 related: [grit.CI, grit.total, bf.C, brs.total, cbi.P]
 updated: 2026-12-15

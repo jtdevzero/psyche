@@ -3,8 +3,8 @@ id: love.E
 title: Fizikai érintés (szeretetnyelv)
 instrument: love
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [jakubiak2017, jakubiak2019, cohen2015hug, holtlunstad2008]
 related: [love.A, love.B, love.C, love.D, ecr.avd, ecr.anx, kotodes.avo, kotodes.anx, gott.turn, bpns.RF]
 updated: 2026-12-15

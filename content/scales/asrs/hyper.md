@@ -3,8 +3,8 @@ id: asrs.hyper
 title: Hiperaktivitás és impulzivitás (felnőttkori ADHD-szűrő)
 instrument: asrs
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [kessler2005, kessler2007, lundin2019, kooij2019, barkley1997, marx2021, beheshti2020, tong2016, cyders2008]
 related: [asrs.inatt, ders.impulse, ders.goals, bf.C, smi.impulsive]
 updated: 2026-12-15

@@ -3,8 +3,8 @@ id: las.agape
 title: Agape (önfeláldozó szeretetstílus)
 instrument: las
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [huang1999, hammock2011, benfante2024, righetti2020, horne2020, beltranmorillas2019]
 related: [las.eros, las.mania, las.storge, las.pragma, kotodes.anx, ecr.anx, bf.A]
 updated: 2026-12-15

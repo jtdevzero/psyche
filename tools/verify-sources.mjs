@@ -50,8 +50,9 @@ export async function verifyOne(key,entry,fetchFn){
   if(s.kind==='doi'){
    const r=await getJson(fetchFn,'https://api.crossref.org/works/'+encodeURIComponent(s.doi))
    if(r.status===404||!r.json?.message)return {...base,status:'nem található',detail:'A DOI nem oldódik fel.'}
-   const m=r.json.message,title=[].concat(m.title||[])[0]||'',first=m.author?.[0]?.family||'',year=m.issued?.['date-parts']?.[0]?.[0]
-   const authorOk=s.author?fold(first).includes(surname(s.author)):null,score=overlap(s.title,title)
+   const m=r.json.message,title=[].concat(m.title||[])[0]||'',first=m.author?.[0]?.family||'',firstGiven=m.author?.[0]?.given||'',year=m.issued?.['date-parts']?.[0]?.[0]
+   // Néhány Crossref-rekord (pl. APA PsycTests) felcseréli a név- és vezetéknevet: a keresztnév-mezőt is elfogadjuk.
+   const authorOk=s.author?(fold(first).includes(surname(s.author))||fold(firstGiven).includes(surname(s.author))):null,score=overlap(s.title,title)
    const ok=(authorOk!==false)&&score>=.5
    return {...base,status:ok?'ellenőrzött':'eltér',resolved:{title,firstAuthor:first,year},authorMatch:authorOk,titleOverlap:Math.round(score*100)/100,detail:ok?'Szerző és cím egyezik.':'A feloldott rekord eltér.'}
   }

@@ -3,8 +3,8 @@ id: pss.E
 title: Megküzdési bizalom (észlelt stressz)
 instrument: pss
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [cohen1983, yilmazkogar2024, schneider2020, bastianon2020, lee2012, milo2025, korten2017, schonfeld2019, bandura1977, jamieson2012]
 related: [pss.H, bf.N, ders.strat, ders.total]
 updated: 2026-12-15

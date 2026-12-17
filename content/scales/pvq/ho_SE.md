@@ -3,8 +3,8 @@ id: pvq.ho_SE
 title: Önérvényesítés
 instrument: pvq
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [schwartz2012, boer2013, bauer2012, petrov2026, bojanowska2021, nezlek2023]
 related: [pvq.AC, pvq.PO, pvq.ho_ST, pvq.BE, pvq.UN, pvq.ho_CO, bf.E, bf.C]
 updated: 2026-12-15

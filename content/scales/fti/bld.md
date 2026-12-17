@@ -3,8 +3,8 @@ id: fti.bld
 title: Építő vonások (Fisher-temperamentum)
 instrument: fti
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [fisher2015, brown2013fmri, schinka2004, sen2004, gerlach2018]
 related: [fti.exp, fti.dir, fti.neg, bf.C, bf.A, bf.O, smi.demanding, tki.avoid]
 updated: 2026-12-15

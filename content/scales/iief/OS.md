@@ -3,8 +3,8 @@ id: iief.OS
 title: Általános szexuális elégedettség (IIEF-15)
 instrument: iief
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [rosen1997, rosen2002, byers2005, beaulieu2023]
 related: [iief.EF, iief.OF, iief.SD, iief.IS, sdi.D, ssss.PL, ecr.avd, kotodes.anx]
 updated: 2026-12-15

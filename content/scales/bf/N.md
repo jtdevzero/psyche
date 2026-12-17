@@ -3,8 +3,8 @@ id: bf.N
 title: Neuroticizmus
 instrument: bf
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [lahey2009, jeronimus2016, rosenek2026, kotov2010, roberts2017, roberts2006, vukasovic2015, anglim2020]
 related: [bf.E, bf.C, bf.A, bf.O]
 updated: 2026-12-15

@@ -3,8 +3,8 @@ id: love.C
 title: Ajándék elfogadása
 instrument: love
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [coy2023, mostova2022, flicker2025, chen2025]
 related: [love.A, love.B, love.D, love.E, las.storge, las.ludus, kotodes.anx]
 updated: 2026-12-15

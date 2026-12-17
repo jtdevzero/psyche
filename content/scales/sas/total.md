@@ -3,8 +3,8 @@ id: sas.total
 title: Problémás telefonhasználat (SAS-SV összpontszám)
 instrument: sas
 tier: C
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [kwon2013, augner2023, yang2020, shahidin2022]
 related: [ders.total, ders.impulse, bscs.total, scs.total, pss.total, bf.N, smi.detached, ecr.anx]
 updated: 2026-12-15

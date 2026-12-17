@@ -3,8 +3,8 @@ id: cbi.P
 title: Személyes kiégés
 instrument: cbi
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [kristensen2005, borritz2006, montgomery2021, li2024, maslach2001, maslach2016, salvagioni2017, koutsimani2019, bianchi2015, demerouti2001]
 related: [cbi.W, grit.PE, pss.E, bf.N, bf.C]
 updated: 2026-12-15

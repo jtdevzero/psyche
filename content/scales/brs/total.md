@@ -3,8 +3,8 @@ id: brs.total
 title: Reziliencia: a talpra állás gyorsasága (BRS)
 instrument: brs
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [smith2008, chmitorz2018, kunzler2018, broll2024, bonanno2004, aburn2016, amstadter2014, ang2022, macbeth2012]
 related: [scs.total, ders.total, bf.N, kotodes.anx, smi.healthy, ysq.pu]
 updated: 2026-12-15

@@ -3,8 +3,8 @@ id: pvq.UN
 title: Univerzalizmus
 instrument: pvq
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [schwartz2012, cieciuch2012, nezlek2023, boer2013, bojanowska2021covid, parksleduc2015]
 related: [pvq.BE, pvq.ho_ST, pvq.PO, pvq.TR, pvq.CO, pvq.SD, bf.O, bf.A]
 updated: 2026-12-15

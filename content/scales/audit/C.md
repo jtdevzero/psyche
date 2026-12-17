@@ -3,8 +3,8 @@ id: audit.C
 title: Fogyasztás (AUDIT)
 instrument: audit
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [saunders1993, bush1998, reinert2007, nadkarni2019, audit, keyes2010]
 related: [audit.D, audit.H, audit.total, ders.total, ders.impulse, ysq.ss]
 updated: 2026-12-15

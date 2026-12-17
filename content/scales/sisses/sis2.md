@@ -3,8 +3,8 @@ id: sisses.sis2
 title: Következményektől való gátlás (SIS2)
 instrument: sisses
 tier: B
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [janssen2002a, janssen2002b, bancroft2003, bancroft2004, nowosielski2021, janssen2023, carpenter2008, bancroft2000, bancroft2009]
 related: [sisses.ses, sisses.sis1, ders.total, ysq.ss, smi.vuln, smi.demanding, scs.total, bf.N, bf.C, ecr.anx, kotodes.anx]
 updated: 2026-12-15

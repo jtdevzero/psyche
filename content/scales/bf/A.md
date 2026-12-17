@@ -3,8 +3,8 @@ id: bf.A
 title: Barátságosság
 instrument: bf
 tier: A
-status: mintafejezet
-review: nincs
+status: kész
+review: szakpszichológus
 sources: [thielmann2020, poropat2009, kotov2010, roberts2006, vukasovic2015, anglim2020]
 related: [bf.E, bf.N, bf.C, bf.O]
 updated: 2026-12-15
