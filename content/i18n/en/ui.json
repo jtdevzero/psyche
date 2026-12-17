@@ -2680,5 +2680,6 @@
  "Nem sikerült előkészíteni a fájlokat. Titkosításhoz HTTPS-kapcsolatot támogató böngésző kell.": "The files could not be prepared. Encryption needs a browser that supports HTTPS contexts.",
  "Küldés e-mailben (titkosított fájl)": "Send by email (encrypted file)",
  "Csak a jelszóval titkosított ügyfélfájl megy el. A levélszövegben nincs ügyféladat; a jelszót másik csatornán add át.": "Only the password-encrypted client file is sent. The email text contains no client data; hand over the password through another channel.",
- "A küldés nem sikerült.": "Sending did not work."
+ "A küldés nem sikerült.": "Sending did not work.",
+ "Szakpszichológus lektorálta. A példák szerkesztett, fiktív helyzetek. Az eredményből nem állítható fel diagnózis.": "The Hungarian original was reviewed by a professional psychologist; this translation is machine-generated and has not been reviewed. The examples are edited, fictional situations. A diagnosis cannot be derived from the result."
 }

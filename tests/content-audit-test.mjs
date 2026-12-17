@@ -15,7 +15,9 @@ assert.ok(chapterParts('---\nid: x\n---\n## A\n\nszöveg\n','x.md').errors.some(
 assert.ok(chapterParts(md.replace('[példa]','[valami]'),'x.md').errors.some(e=>/ismeretlen réteg/.test(e)))
 assert.throws(()=>chapterParts('nincs frontmatter','x.md'))
 // a tiers.json pontosan a 264 skálát fedi, és a commitolt kimutatás egyezik a számítással
-const {out,errors}=await audit()
+// az ellenőrzött forráskulcsok ugyanonnan jönnek, mint a CLI-ben (audit/sources.json): ettől függ a „kész” kapu
+const verifiedKeys=Object.entries(JSON.parse(readFileSync(new URL('../audit/sources.json',import.meta.url),'utf8')).sources||{}).filter(([,v])=>v.status==='ellenőrzött').map(([k])=>k)
+const {out,errors}=await audit({verifiedKeys})
 assert.equal(out.length,264);assert.deepEqual(errors,[])
 for(const o of out)assert.ok(TIERS[o.tier]&&o.words.detailed>0&&o.words.total>0,o.slug)
 const saved=JSON.parse(readFileSync(new URL('../audit/content.json',import.meta.url),'utf8'))

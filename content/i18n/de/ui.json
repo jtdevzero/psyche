@@ -2680,5 +2680,6 @@
  "Nem sikerült előkészíteni a fájlokat. Titkosításhoz HTTPS-kapcsolatot támogató böngésző kell.": "Die Dateien konnten nicht vorbereitet werden. Für die Verschlüsselung ist ein Browser mit HTTPS-Unterstützung nötig.",
  "Küldés e-mailben (titkosított fájl)": "Per E-Mail senden (verschlüsselte Datei)",
  "Csak a jelszóval titkosított ügyfélfájl megy el. A levélszövegben nincs ügyféladat; a jelszót másik csatornán add át.": "Es wird nur die passwortverschlüsselte Klientendatei gesendet. Der E-Mail-Text enthält keine Klientendaten; gib das Passwort über einen anderen Kanal weiter.",
- "A küldés nem sikerült.": "Das Senden hat nicht funktioniert."
+ "A küldés nem sikerült.": "Das Senden hat nicht funktioniert.",
+ "Szakpszichológus lektorálta. A példák szerkesztett, fiktív helyzetek. Az eredményből nem állítható fel diagnózis.": "Das ungarische Original wurde von einer Fachpsychologin bzw. einem Fachpsychologen geprüft; diese Übersetzung ist maschinell erstellt und nicht geprüft. Die Beispiele sind bearbeitete, fiktive Situationen. Aus dem Ergebnis lässt sich keine Diagnose ableiten."
 }
